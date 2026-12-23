@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-12-problem-shares-2-methylbutane from figs/O1/o1-12-problem-shares-2-methylbutane.py, function problem_shares; fig:rad-problem-shares -->
-<metadata id="m3-figure">{"name": "o1-12-problem-shares-2-methylbutane", "source": "figs/O1/o1-12-problem-shares-2-methylbutane.py", "function": "problem_shares", "labels": ["fig:rad-problem-shares"], "sha256": "5364bdab5d5c5847daa7afe7d4f9005c7c0a31b186ebda7e1269db9d7c34a351", "kind": "drawing", "alt": "2-Methylbutane with all its hydrogen atoms. Two carbon atoms with three hydrogens each have the letter a. The carbon between them, with one hydrogen, has the letter b. The next one, with two hydrogens, has the letter c, and the end, with three hydrogens, has the letter d."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-problem-shares-2-methylbutane", "source": "figs/O1/o1-12-problem-shares-2-methylbutane.py", "function": "problem_shares", "labels": ["fig:rad-problem-shares"], "sha256": "8252f550f5a6579ac7e17daff47d47ea8030e4ce074c531336ace053128698e9", "kind": "drawing", "alt": "2-Methylbutane with all its hydrogen atoms. Two carbon atoms with three hydrogens each have the letter a. The carbon between them, with one hydrogen, has the letter b. The next one, with two hydrogens, has the letter c, and the end, with three hydrogens, has the letter d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -37,9 +37,9 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 220.17 -46.37 L 231.82 -66.56 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 222.07 -39.09 L 241.97 -27.61 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 214.81 -37.11 L 203.16 -16.92 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 183.43 -92.78 L 158.97 -92.78 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 183.43 -95.41 L 163.53 -106.9 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 188.02 -97.4 L 188.02 -122.15 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
-<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 192.62 -92.78 L 217.08 -92.78 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
+<path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 192.62 -95.41 L 212.51 -106.9 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <g fill="#43474d">
 <use xlink:href="#glyph-0-0" x="128.856" y="64.004"/>
 </g>
@@ -83,13 +83,13 @@
 <use xlink:href="#glyph-0-1" x="199.595" y="17.668"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="153.287" y="97.909"/>
+<use xlink:href="#glyph-0-1" x="157.836" y="114.86"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="187.191" y="131.813"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="221.096" y="97.909"/>
+<use xlink:href="#glyph-0-1" x="216.547" y="114.86"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-2" x="221.299" y="33.245"/>

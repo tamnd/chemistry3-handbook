@@ -20,7 +20,7 @@ Radical clocks, as in @exr:rad-clock, have been used to look for radicals in the
 
 ## Where it goes
 
-Chapter 13 begins with a bottle of old ether, whose peroxides come from the wheel of this chapter. The speed of a chain, with its starts and ends in one equation, is a matter for P4. Volume M1 has rubber as a material, and M5 has the chains that grow. The ozone of @exr:rad-ozone-wheel comes back in E1.
+Chapter 13 begins with a bottle of old ether, whose peroxides come from the wheel of this chapter. The speed of a chain, with its starts and ends in one equation, is a matter for P4. Volume M1 has the chains that grow by radicals, and M4 has the rubber that stretches. The ozone of @exr:rad-ozone-wheel comes back in E2.
 
 ## Other books
 

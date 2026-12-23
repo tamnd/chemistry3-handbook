@@ -22,7 +22,7 @@ The chapter on one page: the start, the turn, the end, and the one who gives a h
 | ------------------------------ | ------------ | ------------------------------ |
 | the heats of the two turning steps add up to the whole | @eq:rad-turns-add-up | the chains are long, so that starts and ends hardly count |
 | the share goes with $n_i s_i$ | @eq:rad-share | little of the alkane has reacted, and the products do not change into each other |
-| the rate for one hydrogen depends on its kind | @eq:rad-rate | the same halogen, the same temperature; good to about 10 % |
+| the rate for one hydrogen depends on its kind | @eq:rad-rate | the same halogen, the same temperature; good to about 10 % for secondary hydrogens with chlorine |
 | light of $119{,}600/\lambda$ kJ/mol can break a bond | @eq:lin-photon | the molecule takes the light in |
 
 ## Five questions for tomorrow

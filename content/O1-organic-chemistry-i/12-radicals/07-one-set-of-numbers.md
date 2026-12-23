@@ -54,12 +54,12 @@ Finish your own list before you read on.
 - **The passes.** The bond energies differ by 10 kJ/mol between a primary and a secondary place, and by 19 between a primary and a tertiary one. For chlorine you found 3.2 and 3.9, a small part of both. For bromine you found 11.3 and 16.8, about as much as the whole. This is the early and the late pass again, seen in four numbers.
 - **The exchange.** With its shares exchanged, row A would give 2.45, row B 0.64 and row D 16.7. Row B would look wrong at once, for a secondary hydrogen would be *slower* than a primary one. Row D is your row E, and you know that story from @sec:rad-printed. But 2.45 for row A looks possible. Without rows B and C nobody would see the mistake.
 
-What have you shown? One number for each kind of hydrogen describes three alkanes and one atom to within about 10 %. It is a good tool. You have also seen what a check by arithmetic can do and what it cannot. It finds a mistake when the wrong answer is far from the others. It is blind when the wrong answer is a possible one.
+What have you shown? One number describes the secondary hydrogens of two alkanes to within about 10 %. For a tertiary hydrogen the table has only one alkane, so that number is not tested here. It is a good tool. You have also seen what a check by arithmetic can do and what it cannot. It finds a mistake when the wrong answer is far from the others. It is blind when the wrong answer is a possible one.
 
 One question stays open. A share depends on the temperature, and not every one of these pages says at which temperature its flask was.
 
 ## Change one thing
 
-- Foretell the three chlorides of pentane with the rate from row A. (You should get about 21, 52 and 26 %.) Which two of them could a gas chromatograph confuse most easily, and does the table help you there?
+- Foretell the three chlorides of pentane with the rate from row A. (You should get about 21 % 1-chloropentane, 52 % 2-chloropentane and 26 % 3-chloropentane.) Which two of them could a gas chromatograph confuse most easily, and does the table help you there?
 - Foretell the bromides of butane with the rate 97. How would the answer change with 83 or with 117?
 - Look for a sixth page about 2-methylpropane and chlorine, in any language. Does it print row D or row E? Write its author a polite letter with one line of arithmetic, if it is row E.

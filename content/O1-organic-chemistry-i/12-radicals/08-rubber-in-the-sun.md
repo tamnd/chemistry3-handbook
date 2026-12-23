@@ -54,7 +54,7 @@ The lab takes eight weeks, but you work on three days only, about 40 minutes eac
 
 **The four places.**
 
-1. *Sun:* four bands in the lid of the shoe box, on the inside of a closed window that gets much sun.
+1. *Sun:* four bands in the lid of the shoe box, on the sill of a closed window that gets much sun.
 2. *Under paper:* four bands in the same lid, beside the first ones, covered with the paper sheet. Tape holds the paper.
 3. *Drawer:* four bands on a sheet of paper in a dark drawer.
 4. *Jar:* four bands in the closed plastic jar, in the same drawer.
@@ -67,7 +67,7 @@ The lab takes eight weeks, but you work on three days only, about 40 minutes eac
 8. After 30 seconds read the length of the stretched band from the side. The ruler stands beside the load on the low table, and the face stays an arm's length away.
 9. The adult lifts the load off. Do the same with the other fifteen, and put each group back into its place.
 
-For each group of four write down the smallest, the middle and the largest length. Use this table.
+For each group of four write down the smallest, the middle and the largest length. Use this table, and write the length without the load (step 6) beside it in brackets.
 
 | Place | Start: length with load in mm | Four weeks | Eight weeks | What the photograph shows |
 | --- | --- | --- | --- | --- |

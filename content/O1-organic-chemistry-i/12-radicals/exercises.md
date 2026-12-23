@@ -60,7 +60,7 @@ The four halogens could all turn the same wheel with methane, whose C−H bond c
 
 1. Compute both turning steps and their sum for each halogen.
 2. For which halogen does the wheel not turn at all, and which of its two steps is to blame?
-3. A mixture of fluorine and methane explodes even in the dark. Which number of your table makes this plausible?
+3. Fluorine and methane react so violently that the mixture can explode, and you can foresee it from your table. Which numbers make this plausible?
 4. For iodine the sum is positive. What would happen to iodomethane and hydrogen iodide, if nothing else were there?
 :::
 

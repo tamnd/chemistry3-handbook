@@ -90,7 +90,7 @@ Step 5 is a turn by its count: one radical in, one radical out. But the count do
 ## Two ideas at once
 
 ::: answer exr:rad-four-halogens
-1. F: −131, −302, −433. Cl: +7, −107, −100. Br: +73, −103, −30. I: +141, −88, +53. 2. Iodine, step 1. 3. The −433. 4. They would go back to methane and iodine.
+1. F: −131, −302, −433. Cl: +7, −107, −100. Br: +73, −103, −30. I: +141, −88, +53. 2. Iodine, step 1. 3. Both steps go down, and the sum is −433. 4. They would go back to methane and iodine.
 :::
 
 ::: solution exr:rad-four-halogens
@@ -103,7 +103,7 @@ Step 5 is a turn by its count: one radical in, one radical out. But the count do
 | sum | −433 | −100 | −30 | +53 |
 
 2. Iodine. An iodine atom would have to climb at least 141 kJ/mol to take the hydrogen. Before it does, it meets another iodine atom.
-3. Each turn gives off 433 kJ/mol, and both steps go down. The heat of one turn can break further molecules of fluorine, whose bond costs only 158. So new chains start by themselves.
+3. Two facts of the table: both steps go down, by 131 and by 302 kJ/mol, and together one turn gives off 433. The heat of one turn can break further molecules of fluorine, whose bond costs only 158. So new chains start by themselves.
 4. The way back gives off 53 kJ/mol. Hydrogen iodide has a weak bond, and a methyl radical takes its hydrogen atom easily. So the wheel turns the other way.
 :::
 
@@ -168,7 +168,7 @@ B is right.
 :::
 
 ::: solution exr:rad-judge-three
-A has a full arrow. It claims that the *pair* of the C−H bond goes to chlorine together with the hydrogen, as if a proton moved. A chlorine atom with seven electrons has no place for a pair, and the methyl part would be left as a cation. In a gas this costs far too much (@sec:rad-two-ways).
+A has a full arrow. It claims that the *pair* of the C−H bond goes to chlorine together with the hydrogen, as if a hydride ion $\ce{H-}$ moved. A chlorine atom with seven electrons has no place for a pair, and the methyl part would be left as a cation. In a gas this costs far too much (@sec:rad-two-ways).
 
 C has hooks, and only two of them. One electron comes from chlorine and one from the bond. But the bond had two. Where is the second one? It is missing in the drawing, and so the dot on the methyl radical is missing too. Before the arrow the number of electrons is odd, so there must be a dot after it.
 
