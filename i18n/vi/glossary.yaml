@@ -2057,6 +2057,16 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: heat of combustion
+    vi: nhiệt cháy
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat of vaporisation
+    vi: nhiệt hoá hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp

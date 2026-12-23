@@ -18,7 +18,7 @@ readout:
     unit: "kJ/mol"
     digits: 1
   - key: gap
-    label: {en: "Reactants minus products", vi: "Chất đầu trừ sản phẩm"}
+    label: {en: "Reactants minus products", vi: "Chất phản ứng trừ sản phẩm"}
     unit: "J/K"
     digits: 1
 say:
