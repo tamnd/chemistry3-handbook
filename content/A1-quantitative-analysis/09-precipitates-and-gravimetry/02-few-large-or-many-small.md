@@ -13,7 +13,7 @@ Once a seed is there, everything is easier. An ion that comes along needs no com
 So each ion that has to leave the solution has two ways: help to start a new crystal, or join an old one (@fig:grv-seeds). If most of them join, you get few large crystals. If most of them start something new, you get a crowd of small ones.
 
 ::: figure fig:grv-seeds {fig=a1-09-seeds-or-growth interactive=slow-or-fast width=1}
-The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, and none finds enough ions to get large. (b) In a solution that is hardly too full two seeds begin, and they get everything. In the web edition you can choose how fast the two solutions come together.
+The same 72 pairs of ions. (a) In a crowded solution many seeds begin at once, and none finds enough ions to get large. (b) In a solution that is hardly too full two seeds begin, and they get everything. In the web edition you can choose how fast the two solutions come together. The numbers of crystals are chosen for the picture.
 :::
 
 What makes the difference is the crowd. We need a number for it.

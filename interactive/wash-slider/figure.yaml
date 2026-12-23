@@ -21,7 +21,7 @@ readout:
   - key: share
     label: {en: "Salt that is left", vi: "Lượng muối còn lại"}
     unit: "%"
-    digits: 1
+    digits: 2
 say:
   one:
     en: "All the water at once. The film that stays on the sand is as salty as the water that ran out."
@@ -30,8 +30,8 @@ say:
     en: "The same water, and less salt is left. One portion more was worth the work."
     vi: "Cùng một lượng nước mà muối còn lại ít hơn. Thêm một phần nữa là đáng công."
   little:
-    en: "The last portion more took away less than 1 percent of the salt."
-    vi: "Phần thêm sau cùng lấy đi chưa đến 1 phần trăm lượng muối."
+    en: "One portion more took away less than 1 percent of the salt."
+    vi: "Thêm một phần nữa chỉ lấy đi chưa đến 1 phần trăm lượng muối."
 checks:
   - in: {n: 1, r: 6}
     out: {each: 60, share: 10, say: one}

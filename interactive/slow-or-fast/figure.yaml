@@ -26,8 +26,8 @@ say:
     en: "More seeds share the same ions. Each crystal gets smaller, and more ions lie at an edge."
     vi: "Nhiều mầm hơn chia nhau cùng số ion đó. Mỗi tinh thể nhỏ đi, và nhiều ion hơn nằm ở rìa."
   many:
-    en: "Many seeds at once, and none finds enough ions to grow. Nearly every ion lies at an edge, where guests can sit."
-    vi: "Rất nhiều mầm cùng lúc, và không mầm nào có đủ ion để lớn. Gần như mọi ion nằm ở rìa, nơi các ion lạ có thể bám vào."
+    en: "Many seeds at once, and none finds enough ions to grow. Every ion lies at an edge, where guests can sit."
+    vi: "Rất nhiều mầm cùng lúc, và không mầm nào có đủ ion để lớn. Mọi ion đều nằm ở rìa, nơi các ion lạ có thể bám vào."
 checks:
   - in: {k: 1}
     out: {n: 1, pairs: 72, edge: 30.555555555555557, say: few}

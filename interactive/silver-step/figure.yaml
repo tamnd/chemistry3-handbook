@@ -23,14 +23,14 @@ say:
     en: "Nearly every silver ion finds a chloride ion. The solid grows, and pCl climbs slowly."
     vi: "Hầu như mỗi ion bạc đều gặp một ion chloride. Chất rắn nhiều lên, và pCl tăng chậm."
   near:
-    en: "Little chloride is left, so each drop changes its concentration by a large factor."
-    vi: "Còn lại rất ít chloride, nên mỗi giọt làm nồng độ của nó thay đổi nhiều lần."
+    en: "Little chloride is left, so each step takes a larger share of it than the step before."
+    vi: "Còn lại rất ít chloride, nên mỗi bước lấy đi một phần lớn hơn bước trước."
   end:
     en: "The end: as much silver as chloride. Both numbers are the same."
-    vi: "Điểm cuối: bạc bằng đúng chloride. Hai số bằng nhau."
+    vi: "Điểm tương đương: bạc bằng đúng chloride. Hai số bằng nhau."
   just:
-    en: "The end is passed. Now silver is left over, and the solid does not grow any more."
-    vi: "Đã qua điểm cuối. Giờ bạc còn dư, và chất rắn không tăng thêm nữa."
+    en: "The end is passed. Now silver is left over, and the solid hardly grows any more."
+    vi: "Đã qua điểm tương đương. Giờ bạc còn dư, và chất rắn hầu như không tăng thêm nữa."
   after:
     en: "Only free silver is added now. The curve is flat again, and the solid stays as it is."
     vi: "Giờ chỉ thêm ion bạc tự do. Đường cong lại nằm ngang, và lượng chất rắn giữ nguyên."

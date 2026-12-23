@@ -2,25 +2,25 @@
 # is figs/A1/a1-02-loss-builder.py.
 inputs:
   - key: a
-    label: {en: "Step 1 lets pass, %", vi: "Bước 1 giữ lại, %"}
+    label: {en: "Step 1 lets pass, %", vi: "Bước 1 cho qua, %"}
     min: 50
     max: 100
     step: 1
     start: 95
   - key: b
-    label: {en: "Step 2 lets pass, %", vi: "Bước 2 giữ lại, %"}
+    label: {en: "Step 2 lets pass, %", vi: "Bước 2 cho qua, %"}
     min: 50
     max: 100
     step: 1
     start: 95
   - key: c
-    label: {en: "Step 3 lets pass, %", vi: "Bước 3 giữ lại, %"}
+    label: {en: "Step 3 lets pass, %", vi: "Bước 3 cho qua, %"}
     min: 50
     max: 100
     step: 1
     start: 95
   - key: d
-    label: {en: "Step 4 lets pass, %", vi: "Bước 4 giữ lại, %"}
+    label: {en: "Step 4 lets pass, %", vi: "Bước 4 cho qua, %"}
     min: 50
     max: 100
     step: 1
@@ -46,7 +46,7 @@ say:
     vi: "Không bước nào trông tệ, nhưng kết quả vẫn thấp hơn 100 rõ rệt. Mất mát chỉ đi theo một chiều."
   bad:
     en: "The worst step decides. Whatever you do with the others, the end cannot be higher than this step lets pass."
-    vi: "Bước tệ nhất quyết định. Dù các bước khác thế nào, kết quả cuối không thể cao hơn phần mà bước này giữ lại."
+    vi: "Bước tệ nhất quyết định. Dù các bước khác thế nào, kết quả cuối không thể cao hơn phần mà bước này cho qua."
 checks:
   - in: {a: 95, b: 95, c: 95, d: 95}
     out: {end: 81.450625, lost: 18.549374999999998, say: add}

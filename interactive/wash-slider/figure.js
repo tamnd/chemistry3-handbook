@@ -19,14 +19,14 @@ chbFigure("wash-slider", (function () {
       return { each: ALL / v.n, share: now, say: v.n === 1 ? "one" : before - now > 1 ? "worth" : "little" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", out = [rect(0, 0, W, H, 'class="bg"')], i, j, x, y, k = 0, top = 1, p;
+      var vi = t.lang === "vi", out = [rect(0, 0, W, H, 'class="bg"')], i, j, x, y, k = 0, p;
       // the portions, each in its glass
       for (i = 0; i < v.n; i++) {
         x = 18 + 33 * i;
         out.push(rect(x, 50 - m.each * 0.55, 24, m.each * 0.55, 'fill="' + BLUE + '" fill-opacity="0.12"'));
         out.push('<path class="glass" d="M' + x + " 13L" + x + " 50L" + (x + 24) + " 50L" + (x + 24) + ' 13"/>');
       }
-      out.push(text("lab", 18, 68, v.n + " × " + String(Math.round(10 * m.each) / 10) + " mL", "start"));
+      out.push(text("lab", 18, 68, v.n + " × " + t.num(m.each, 0) + " mL", "start"));
       // the bed: water with what is left of the salt, and the grains
       out.push(rect(18, 82, 200, 126, 'fill="' + BLUE + '" fill-opacity="' + t.f2(0.05 + 0.5 * Math.min(1, m.share / 15)) + '"'));
       for (j = 0; j < 8; j++) {
@@ -37,13 +37,12 @@ chbFigure("wash-slider", (function () {
         }
       }
       out.push(rect(18, 82, 200, 126, 'class="box"'));
-      // what is left for one to six portions
-      for (i = 1; i <= 6; i++) top = Math.max(top, left(i, v.r));
+      // what is left for one to six portions; the full height is 15 percent, the most that any setting leaves
       out.push(text("lab", X0 - 8, 20, vi ? "muối còn lại, %" : "salt that is left, %", "start"));
       for (i = 1; i <= 6; i++) {
-        p = left(i, v.r); y = 134 * p / top; x = X0 + DX * (i - 1);
+        p = left(i, v.r); y = 134 * p / 15; x = X0 + DX * (i - 1);
         out.push(rect(x, Y0 - y, 17, y, 'fill="' + BLUE + '" fill-opacity="' + (i === v.n ? "0.85" : "0.2") + '"'));
-        if (i === v.n) out.push(text("num", x + 8.5, Y0 - y - 5, p.toFixed(1)));
+        if (i === v.n) out.push(text("num", x + 8.5, Y0 - y - 5, t.num(p, p < 1 ? 2 : 1)));
         out.push(text("num", x + 8.5, Y0 + 14, String(i)));
       }
       out.push('<path class="axis" d="M' + (X0 - 8) + " " + Y0 + "L" + (X0 + 6 * DX - 2) + " " + Y0 + '"/>');

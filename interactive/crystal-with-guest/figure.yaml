@@ -22,7 +22,7 @@ inputs:
     start: 20
 readout:
   - key: cl
-    label: {en: "Chloride ions, blue", vi: "Ion chloride, xanh"}
+    label: {en: "Chloride ions, blue", vi: "Ion chloride, xanh lam"}
     digits: 0
   - key: ag
     label: {en: "Silver ions, orange", vi: "Ion bạc, cam"}

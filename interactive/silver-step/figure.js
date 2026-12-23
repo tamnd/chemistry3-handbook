@@ -27,7 +27,7 @@ chbFigure("silver-step", (function () {
       var vi = t.lang === "vi", out = [rect(0, 0, W, H, 'class="bg"')], i, p, top = Y0 - 1.25 * (V0 + v.v), solid = 9 * m.mg / 100;
       // the glass: the liquid rises, and the solid gets more
       out.push(rect(18, top, 96, Y0 - top, 'fill="' + BLUE + '" fill-opacity="0.1"'), rect(18, Y0 - solid, 96, solid, 'fill="#F1F5F9" stroke="#64748B" stroke-width="0.9"'));
-      out.push('<path class="glass" d="M18 44L18 ' + Y0 + "L114 " + Y0 + 'L114 44"/>', text("lab", 66, Y0 + 18, "AgCl, " + m.mg.toFixed(0) + " mg"), text("lab", 66, 26, "+ " + v.v.toFixed(1) + " mL"));
+      out.push('<path class="glass" d="M18 44L18 ' + Y0 + "L114 " + Y0 + 'L114 44"/>', text("lab", 66, Y0 + 18, "AgCl, " + m.mg.toFixed(0) + " mg"), text("lab", 66, 26, "+ " + t.num(v.v, 1) + " mL"));
       out.push('<path class="fill-a" d="M66 32l3.4 6.5a3.8 3.8 0 1 1 -6.8 0Z"/>');
       for (i = 0; i <= 50; i += 10) out.push('<path class="tick" d="M' + X(i) + " " + Y0 + 'v4"/>', text("num", X(i), Y0 + 15, String(i)));
       for (p = 0; p <= 10; p += 2) out.push('<path class="grid" d="M' + X0 + " " + Y(p) + "L" + X1 + " " + Y(p) + '"/>', text("num", X0 - 6, Y(p) + 3.5, String(p), "end"));
