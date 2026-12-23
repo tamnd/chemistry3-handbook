@@ -22,7 +22,7 @@ If the floor holds water well, the drop runs flat and $\theta$ is small. If the 
 
 You need no instrument with a lens and a screen for this. A small drop is a piece of a ball, so its width $w$ and its height $h$ are enough (@fig:pan-angle):
 $$ \theta = 2 \arctan \frac{2h}{w}. $$
-On a calculator, arctan gives the angle that belongs to a slope. The formula is for small drops, not wider than about 4 mm. A larger drop is pressed flat by its own weight, and then the ruler gives an angle that is too small.
+On a calculator, arctan gives the angle that belongs to a slope. The formula is for small drops, not wider than about 4 mm. A larger drop is pressed flat by its own weight, and then the ruler gives an angle that is too small. @exr:pan-show-the-cap asks you to show where the formula comes from.
 
 ::: figure fig:pan-angle {fig=e1-06-angle-read-three-times width=1 interactive=drop-meter}
 Three drops with the same amount of water. The line that touches the edge of the drop makes the angle with the floor, through the water.
@@ -103,7 +103,7 @@ Take the lowest 0.1 mm of an egg of 10 °C, and ask when its upper side reaches 
 
 *A cold pan.* Now the egg lies in the pan from the start, and the pan gets warmer by 1 °C in each second, from 20 °C on. The thin layer follows the pan. When both start at 20 °C, it reaches 84 °C after about 64 s.
 
-In the cold pan the white has 700 times as long to creep into the scratches (@fig:pan-hot-first). This is a model with an even floor and no bubbles. It gives the size of the effect and not the time on your stove.
+In the cold pan the white has 700 times as long to creep into the scratches (@fig:pan-hot-first). This is a model with an even floor and no bubbles. It gives the size of the effect and not the time on your stove. @exr:pan-first-layer-again uses the formula.
 :::
 
 ::: figure fig:pan-hot-first {fig=e1-06-hot-before-food width=1}
