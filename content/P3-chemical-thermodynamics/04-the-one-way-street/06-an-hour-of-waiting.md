@@ -18,11 +18,14 @@ You need warm water from the tap, cold water, a handful of ice cubes, a pocket s
 
 - **Warm water, not hot:** 50 °C and never more. An adult takes it from the tap, reads the thermometer and pours. Water from a kettle has no place in this lab.
 - **Wear:** safety glasses, you and the adult, from the first water to the wiped table.
+- **The scale** runs on its battery and never on a cable. The adult fills each cup beside the scale and dries it outside before it is weighed.
+- **Nobody drinks the water** of the lab.
 - **Paper cups, no glass.** Cold water in a warm glass can break it. The jug for the ice is of plastic or metal.
 - **Water on the floor:** wipe it up at once, because people slip on it.
 - **The batteries:** the scale and the thermometer can each have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lids of the batteries stay closed, and after the lab the scale and the thermometer go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **No old thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
 - **A broken thermometer:** only the adult picks up the pieces, with thick paper and shoes on.
-- **Under 14 years:** an adult stays at the table.
+- **Under 14 years:** an adult stays at the table. No child under six is there, because of the warm water and the batteries.
 - **Throw away:** the water goes into the sink, the cups into the bin.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
