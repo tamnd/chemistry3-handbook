@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-06-answer-two-sides from figs/O2/o2-06-answer-two-sides.py, function answer; fig:alp-answer-two-sides -->
-<metadata id="m3-figure">{"name": "o2-06-answer-two-sides", "source": "figs/O2/o2-06-answer-two-sides.py", "function": "answer", "labels": ["fig:alp-answer-two-sides"], "sha256": "5b2008f1605dff327466934479556664981b4d1c82fc50b801f4d53c51db0c3c", "kind": "structure", "alt": "Two rows. Above, the enolate with C=C on the open side: the carbon atom with the methyl group still has its wedge and its H behind. A proton gives the (R) ketone, six of six. Below, the enolate with C=C at the carbon atom with the methyl group, which is flat. A proton gives the (R) ketone and the (S) ketone, three and three of six."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-answer-two-sides", "source": "figs/O2/o2-06-answer-two-sides.py", "function": "answer", "labels": ["fig:alp-answer-two-sides"], "sha256": "5522efbb4c3c47bbd483046bf74028748851e7a88a2006436b2623b07a594b57", "kind": "structure", "alt": "Two rows. Above, the enolate with C=C on the open side: the carbon atom with the methyl group still has its wedge and its H behind. A proton gives the (R) ketone, six of six. Below, the enolate with C=C at the carbon atom with the methyl group, which is flat. A proton gives the (R) ketone and the (S) ketone, three and three of six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure o2-06-ladder-of-bases from figs/O2/o2-06-ladder-of-bases.py, function ladder; fig:alp-bases -->
-<metadata id="m3-figure">{"name": "o2-06-ladder-of-bases", "source": "figs/O2/o2-06-ladder-of-bases.py", "function": "ladder", "labels": ["fig:alp-bases"], "sha256": "795f59c295511c7dfbbbc87837555a06206a04b95f4b7e069dad778ab1ad32b5", "kind": "graph", "alt": "Two upright lines with numbers from 8 to 37. Left, C-H acids: pentane-2,4-dione 8.95, ethyl 3-oxobutanoate 10.68, diethyl propanedioate 13.3, ethanal 16.7, acetone 19.3, ethyl acetate 25.6, acetamide 28.4. Right, bases at the number of their acid: phenoxide 9.99, hydroxide in water 14, ethoxide 15.9, the amide base 36. From ethoxide a full line goes down to ethyl 3-oxobutanoate, and a dashed line goes up to acetone."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-ladder-of-bases", "source": "figs/O2/o2-06-ladder-of-bases.py", "function": "ladder", "labels": ["fig:alp-bases"], "sha256": "93a51759a5e1064467488a0370fe0c3042d32da9c96b1e29218f436133aa98c2", "kind": "graph", "alt": "Two upright lines with numbers from 8 to 37. Left, C-H acids: pentane-2,4-dione 8.95, ethyl 3-oxobutanoate 10.68, diethyl propanedioate 13.3, ethanal 16.7, acetone 19.3, ethyl acetate 25.6, acetamide 28.4. Right, bases at the number of their acid: phenoxide 9.99, hydroxide in water 14, ethoxide 15.9, the amide base 36. From ethoxide a full line goes down to ethyl 3-oxobutanoate, and a dashed line goes up to acetone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

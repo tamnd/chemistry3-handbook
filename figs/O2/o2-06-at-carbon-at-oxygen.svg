@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-06-at-carbon-at-oxygen from figs/O2/o2-06-at-carbon-at-oxygen.py, function two; fig:alp-at-c-at-o -->
-<metadata id="m3-figure">{"name": "o2-06-at-carbon-at-oxygen", "source": "figs/O2/o2-06-at-carbon-at-oxygen.py", "function": "two", "labels": ["fig:alp-at-c-at-o"], "sha256": "0fba2ce402730575c3e16037ed2095be76a164b1c400df4528a2e5f399c669bf", "kind": "structure", "alt": "Left, the enolate of acetone with C=C and O minus, plus a partner R. Two arrows lead to the right. Above, R is bonded to the alpha carbon and C=O is there. Below, R is bonded to oxygen and C=C stays. The new bond is blue in both."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-at-carbon-at-oxygen", "source": "figs/O2/o2-06-at-carbon-at-oxygen.py", "function": "two", "labels": ["fig:alp-at-c-at-o"], "sha256": "1b5ca552c27b17aa4e4e720187d23dc6b70d9ba805204982f63059c2594e2313", "kind": "structure", "alt": "Left, the enolate of acetone with C=C and O minus, plus a partner R. Two arrows lead to the right. Above, R is bonded to the alpha carbon and C=O is there. Below, R is bonded to oxygen and C=C stays. The new bond is blue in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

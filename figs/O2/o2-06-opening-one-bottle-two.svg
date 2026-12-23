@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o2-06-opening-one-bottle-two from figs/O2/o2-06-opening-one-bottle-two.py, function opening; fig:alp-opening -->
-<metadata id="m3-figure">{"name": "o2-06-opening-one-bottle-two", "source": "figs/O2/o2-06-opening-one-bottle-two.py", "function": "opening", "labels": ["fig:alp-opening"], "sha256": "7e343a8e5601a7889f819e4665272ef0d33d42a6a189bfce96b56834854d3dbf", "kind": "drawing", "alt": "A bottle with a clear liquid and the label C5H8O2. A line leads from it to two fields. In the first field stands the enol form with a ring, 85 of 100 molecules: its marked H atom is on oxygen. In the second field stands the keto form, 15 of 100: its marked H atom is on the carbon atom in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-opening-one-bottle-two", "source": "figs/O2/o2-06-opening-one-bottle-two.py", "function": "opening", "labels": ["fig:alp-opening"], "sha256": "4ee79f63f3a2c677d6bcf78f577d314c7018494d15f99121725f30ac3fe7e879", "kind": "drawing", "alt": "A bottle with a clear liquid and the label C5H8O2. A line leads from it to two fields. In the first field stands the enol form with a ring, 85 of 100 molecules: its marked H atom is on oxygen. In the second field stands the keto form, 15 of 100: its marked H atom is on the carbon atom in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

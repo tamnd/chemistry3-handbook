@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o2-06-deuterium-in from figs/O2/o2-06-deuterium-in.py, function heavy; fig:alp-deuterium -->
-<metadata id="m3-figure">{"name": "o2-06-deuterium-in", "source": "figs/O2/o2-06-deuterium-in.py", "function": "heavy", "labels": ["fig:alp-deuterium"], "sha256": "02707689c554b106fe3a96ff539cb96ad0b0003fce5009b12649dbd26ca30c6a", "kind": "structure", "alt": "Pentan-3-one with all its atoms, two times. Left, all ten hydrogen atoms are grey with the letter H. Right, the four atoms on the two carbon atoms beside C=O are purple with the letter D, and the six atoms at the ends are still grey H."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-deuterium-in", "source": "figs/O2/o2-06-deuterium-in.py", "function": "heavy", "labels": ["fig:alp-deuterium"], "sha256": "94294d1d1d5a3317ed89681c99976b54b0517ee6192e7ef5603042f8bfb5339e", "kind": "structure", "alt": "Pentan-3-one with all its atoms, two times. Left, all ten hydrogen atoms are grey with the letter H. Right, the four atoms on the two carbon atoms beside C=O are purple with the letter D, and the six atoms at the ends are still grey H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

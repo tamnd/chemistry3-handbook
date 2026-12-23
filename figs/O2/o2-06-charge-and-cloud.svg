@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.27pt" viewBox="0 0 378.1 223.27">
 <!-- figure o2-06-charge-and-cloud from figs/O2/o2-06-charge-and-cloud.py, function maps; fig:alp-charge-and-cloud -->
-<metadata id="m3-figure">{"name": "o2-06-charge-and-cloud", "source": "figs/O2/o2-06-charge-and-cloud.py", "function": "maps", "labels": ["fig:alp-charge-and-cloud"], "sha256": "d5eb344f32d886b795ba6cccf229a04b845e1934423bc10749980eccad22411e", "kind": "orbital", "alt": "The same three atoms two times: the alpha carbon, the carbon atom and oxygen. Above, circles for the extra charge: a large red circle at oxygen with -0.79, a small blue one at carbon with +0.09 and a middle red one at the alpha carbon with -0.30. Below, green circles for the highest filled pair: 0.35 at oxygen, 0.11 at carbon and the largest one, 0.54, at the alpha carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-charge-and-cloud", "source": "figs/O2/o2-06-charge-and-cloud.py", "function": "maps", "labels": ["fig:alp-charge-and-cloud"], "sha256": "37636c9602d2d89619b44302d57a4efab2dfa83031620b9f3a2f781988b1acfd", "kind": "orbital", "alt": "The same three atoms two times: the alpha carbon, the carbon atom and oxygen. Above, circles for the extra charge: a large red circle at oxygen with -0.79, a small blue one at carbon with +0.09 and a middle red one at the alpha carbon with -0.30. Below, green circles for the highest filled pair: 0.35 at oxygen, 0.11 at carbon and the largest one, 0.54, at the alpha carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

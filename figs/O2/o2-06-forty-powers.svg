@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure o2-06-forty-powers from figs/O2/o2-06-forty-powers.py, function powers; fig:alp-powers -->
-<metadata id="m3-figure">{"name": "o2-06-forty-powers", "source": "figs/O2/o2-06-forty-powers.py", "function": "powers", "labels": ["fig:alp-powers"], "sha256": "06170456e40443fc33f0e3a0f805e8736fd767c953da0c0bf749cd56532b06dc", "kind": "graph", "alt": "A scale of acid numbers from 5 to 60 with seven C-H acids: pentane-2,4-dione 8.95, ethyl 3-oxobutanoate 10.68, ethanal 16.7, acetone 19.3, ethyl acetate 25.6, acetamide 28.4 and, far to the right, methane 56. A bar from acetone to methane is 36.7 powers of ten, or 210 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-forty-powers", "source": "figs/O2/o2-06-forty-powers.py", "function": "powers", "labels": ["fig:alp-powers"], "sha256": "4e05e3962e4047898e50d0b148b57ff41e77fe89514c94d952f78322da661469", "kind": "graph", "alt": "A scale of acid numbers from 5 to 60 with seven C-H acids: pentane-2,4-dione 8.95, ethyl 3-oxobutanoate 10.68, ethanal 16.7, acetone 19.3, ethyl acetate 25.6, acetamide 28.4 and, far to the right, methane 56. A bar from acetone to methane is 36.7 powers of ten, or 210 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

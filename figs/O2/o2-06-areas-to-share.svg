@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-06-areas-to-share from figs/O2/o2-06-areas-to-share.py, function areas; fig:alp-areas -->
-<metadata id="m3-figure">{"name": "o2-06-areas-to-share", "source": "figs/O2/o2-06-areas-to-share.py", "function": "areas", "labels": ["fig:alp-areas"], "sha256": "e87e6b60afa6f0c009a27a3cdc73816cefaccd361aa0c2111d8eb442c2307677", "kind": "spectrum", "alt": "Three steps from left to right. First two lines of a spectrum with filled areas: blue 0.85 from one H atom, brown 0.30 from two H atoms. Then each area is divided by its number of H atoms: 0.85 and 0.15. Then one bar with 85 parts blue and 15 parts brown."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-areas-to-share", "source": "figs/O2/o2-06-areas-to-share.py", "function": "areas", "labels": ["fig:alp-areas"], "sha256": "d3fbb1d606cc1f94cba00c26833de3aa84e2791389777cbba853da36f3b1fbac", "kind": "spectrum", "alt": "Three steps from left to right. First two lines of a spectrum with filled areas: blue 0.85 from one H atom, brown 0.30 from two H atoms. Then each area is divided by its number of H atoms: 0.85 and 0.15. Then one bar with 85 parts blue and 15 parts brown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

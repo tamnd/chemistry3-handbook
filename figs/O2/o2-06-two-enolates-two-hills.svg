@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-06-two-enolates-two-hills from figs/O2/o2-06-two-enolates-two-hills.py, function hills; fig:alp-two-hills -->
-<metadata id="m3-figure">{"name": "o2-06-two-enolates-two-hills", "source": "figs/O2/o2-06-two-enolates-two-hills.py", "function": "hills", "labels": ["fig:alp-two-hills"], "sha256": "7ae795b8d0023e94081d19310b2d20955414130a92d4000e73b54694241e4b60", "kind": "energy-profile", "alt": "A curve of energy with the ketone in a valley in the middle. To the left a low hill leads to a valley that is a little below the ketone: the enolate from the open side, formed faster. To the right a higher hill leads to a deeper valley: the enolate from the methyl side, more stable."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-two-enolates-two-hills", "source": "figs/O2/o2-06-two-enolates-two-hills.py", "function": "hills", "labels": ["fig:alp-two-hills"], "sha256": "6dc2b37eb7577f235c368f9ff611febc945d3eb8252d6026efbd2e97ac8f5aff", "kind": "energy-profile", "alt": "A curve of energy with the ketone in a valley in the middle. To the left a low hill leads to a valley that is a little below the ketone: the enolate from the open side, formed faster. To the right a higher hill leads to a deeper valley: the enolate from the methyl side, more stable."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

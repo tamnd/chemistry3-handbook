@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.44pt" height="219.67pt" viewBox="0 0 364.44 219.67">
 <!-- figure o2-06-enol-share from figs/O2/o2-06-enol-share.py, function bars; fig:alp-enol-share -->
-<metadata id="m3-figure">{"name": "o2-06-enol-share", "source": "figs/O2/o2-06-enol-share.py", "function": "bars", "labels": ["fig:alp-enol-share"], "sha256": "54e2c024567bc377f1088ddd877db6b342a73ff661b8cff869a3f61ca351cd8e", "kind": "graph", "alt": "Eight bars from 0 to 100 percent. Pentane-2,4-dione in cyclohexane 98 percent enol, as a gas 92, in toluene 91, in tetrahydrofuran 88, in deuterated chloroform 85, in dimethyl sulfoxide 67, in water 19. Ethanal in water has no bar that can be seen: 0.00006 percent. Beside each bar stands the energy."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-enol-share", "source": "figs/O2/o2-06-enol-share.py", "function": "bars", "labels": ["fig:alp-enol-share"], "sha256": "0dbfcbfff8ae34c51ff368a8546f944216c5a726cbf02ad39569564e6702e972", "kind": "graph", "alt": "Eight bars from 0 to 100 percent. Pentane-2,4-dione in cyclohexane 98 percent enol, as a gas 92, in toluene 91, in tetrahydrofuran 88, in deuterated chloroform 85, in dimethyl sulfoxide 67, in water 19. Ethanal in water has no bar that can be seen: 0.00006 percent. Beside each bar stands the energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

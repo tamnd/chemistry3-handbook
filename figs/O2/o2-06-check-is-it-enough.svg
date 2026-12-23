@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o2-06-check-is-it-enough from figs/O2/o2-06-check-is-it-enough.py, function pairs; fig:alp-check-enough -->
-<metadata id="m3-figure">{"name": "o2-06-check-is-it-enough", "source": "figs/O2/o2-06-check-is-it-enough.py", "function": "pairs", "labels": ["fig:alp-check-enough"], "sha256": "8ee69ef2950f3fe6bb8db7aac8be1d55919f405ee996999c6fd29f43ed67b08e", "kind": "drawing", "alt": "Four fields, each with a molecule and a base. A: acetone 19.3 with ethoxide 15.9. B: ethyl 3-oxobutanoate 10.68 with ethoxide 15.9. C: ethyl acetate 25.6 with the amide base 36. D: ethanal 16.7 with hydroxide in water 14."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-check-is-it-enough", "source": "figs/O2/o2-06-check-is-it-enough.py", "function": "pairs", "labels": ["fig:alp-check-enough"], "sha256": "7de8a7361e46fdb77d1b42695cb67c9b5557f6e8e624751f765667a7c21890db", "kind": "drawing", "alt": "Four fields, each with a molecule and a base. A: acetone 19.3 with ethoxide 15.9. B: ethyl 3-oxobutanoate 10.68 with ethoxide 15.9. C: ethyl acetate 25.6 with the amide base 36. D: ethanal 16.7 with hydroxide in water 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-06-racemate-in-time from figs/O2/o2-06-racemate-in-time.py, function time; fig:alp-racemate -->
-<metadata id="m3-figure">{"name": "o2-06-racemate-in-time", "source": "figs/O2/o2-06-racemate-in-time.py", "function": "time", "labels": ["fig:alp-racemate"], "sha256": "a628e0c75effd6626ae20018aee976cb375b099d109f09963d209841ccfe573f", "kind": "graph", "alt": "Three curves over 0 to 400 minutes. The blue share of R falls from 1 to 0.5. The brown share of S rises from 0 to 0.5. The grey dashed difference falls from 1 to 0. Dots at 69 minutes: 0.75, 0.25 and 0.50."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-racemate-in-time", "source": "figs/O2/o2-06-racemate-in-time.py", "function": "time", "labels": ["fig:alp-racemate"], "sha256": "15c48b69611d2df0d3ef701ac4050a5acfa718fe5337d03c5e276c7451e66698", "kind": "graph", "alt": "Three curves over 0 to 400 minutes. The blue share of R falls from 1 to 0.5. The brown share of S rises from 0 to 0.5. The grey dashed difference falls from 1 to 0. Dots at 69 minutes: 0.75, 0.25 and 0.50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

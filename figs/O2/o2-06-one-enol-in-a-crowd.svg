@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="173.07pt" viewBox="0 0 371.18 173.07">
 <!-- figure o2-06-one-enol-in-a-crowd from figs/O2/o2-06-one-enol-in-a-crowd.py, function crowd; fig:alp-crowd -->
-<metadata id="m3-figure">{"name": "o2-06-one-enol-in-a-crowd", "source": "figs/O2/o2-06-one-enol-in-a-crowd.py", "function": "crowd", "labels": ["fig:alp-crowd"], "sha256": "ea477fcfd76811c458ee70c6e3e41bc79282c12261253ba0e685d1a048cc9a40", "kind": "particles", "alt": "A field of 1724 small grey squares in 27 rows. One square is red and has a ring round it."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-one-enol-in-a-crowd", "source": "figs/O2/o2-06-one-enol-in-a-crowd.py", "function": "crowd", "labels": ["fig:alp-crowd"], "sha256": "21da9d22634af9ef44776d790f4a6dbed9163264ca6ae31957ecffc96b86d7ab", "kind": "particles", "alt": "A field of 1724 small grey squares in 27 rows. One square is red and has a ring round it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

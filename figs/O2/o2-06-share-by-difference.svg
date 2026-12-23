@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-06-share-by-difference from figs/O2/o2-06-share-by-difference.py, function curve; fig:alp-difference -->
-<metadata id="m3-figure">{"name": "o2-06-share-by-difference", "source": "figs/O2/o2-06-share-by-difference.py", "function": "curve", "labels": ["fig:alp-difference"], "sha256": "9e269cd6a30c93ef95727ca177b09e5d3b243c1212f152fb71539d25dfe31f1d", "kind": "graph", "alt": "A curve in the form of an S. Across, the number of the acid of the base minus the number of the C-H acid, from -8 to 8. Upward, the share of enolate from 0 to 100 percent. It is 50 percent at 0, near 1 percent at -4 and near 99 percent at 4. Marks for ethoxide: acetone 2 percent, ethanal 28 percent, ethyl 3-oxobutanoate almost 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-share-by-difference", "source": "figs/O2/o2-06-share-by-difference.py", "function": "curve", "labels": ["fig:alp-difference"], "sha256": "b019a86e892ade58e8c0bfe198d7d2b3e032920e6c0c9a33b85876b0115b6b9e", "kind": "graph", "alt": "A curve in the form of an S. Across, the number of the acid of the base minus the number of the C-H acid, from -8 to 8. Upward, the share of enolate from 0 to 100 percent. It is 50 percent at 0, near 1 percent at -4 and near 99 percent at 4. Marks for ethoxide: acetone 2 percent, ethanal 28 percent, ethyl 3-oxobutanoate almost 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

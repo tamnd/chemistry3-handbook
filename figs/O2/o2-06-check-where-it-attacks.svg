@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o2-06-check-where-it-attacks from figs/O2/o2-06-check-where-it-attacks.py, function pairs; fig:alp-check-attack -->
-<metadata id="m3-figure">{"name": "o2-06-check-where-it-attacks", "source": "figs/O2/o2-06-check-where-it-attacks.py", "function": "pairs", "labels": ["fig:alp-check-attack"], "sha256": "5d6c165f75187cd0410f6fa2436f97c07cb4aa1928ae41d4262a091d48ab53a8", "kind": "drawing", "alt": "Three fields. A: the enolate of cyclohexanone and bromoethane. B: the enolate of ethyl acetate and bromomethane. C: the enolate of pentane-2,4-dione and bromomethane. Each enolate has its minus at oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-check-where-it-attacks", "source": "figs/O2/o2-06-check-where-it-attacks.py", "function": "pairs", "labels": ["fig:alp-check-attack"], "sha256": "de28ed78c93e764e494200f6ba6c2e2cde424e2dc9588d425ef258c741de40f3", "kind": "drawing", "alt": "Three fields. A: the enolate of cyclohexanone and bromoethane. B: the enolate of ethyl acetate and bromomethane. C: the enolate of pentane-2,4-dione and bromomethane. Each enolate has its minus at oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
