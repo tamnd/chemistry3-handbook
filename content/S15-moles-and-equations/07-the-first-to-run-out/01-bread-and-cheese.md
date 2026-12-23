@@ -57,7 +57,7 @@ The *limiting reagent* is the reagent that runs out first. It decides how much p
 :::
 
 ::: definition def:run-excess (The reagent in excess)
-A *reagent in excess* is there in a larger amount than the limiting reagent needs. Some of it is left over at the end.
+A **reagent in excess** is there in a larger amount than the limiting reagent needs. Some of it is left over at the end.
 :::
 
 "Limiting" means that it sets the limit. In @ex:run-sandwiches the cheese is the limiting reagent, and the bread is in excess. When somebody gives you more bread, you make no sandwich more. One more slice of cheese gives you one more sandwich.

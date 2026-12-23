@@ -60,7 +60,7 @@ What went in and what is there afterwards, in grams. Both bars are equally long.
 :::
 
 ::: misconception mis:run-smaller-mass (The smaller mass runs out)
-*"There are fewer grams of it, so it is gone first."* This works for bread and bread. It fails when the pieces have different masses. A molecule of H₂ is so light that 4.00 g have nearly 2 mol of them.
+*"There are fewer grams of it, so it is gone first."* This works for bread and bread. It fails when the pieces have different masses. A molecule of H₂ is so light that 4.00 g have nearly 2 mol of them (@sec:run-smaller-mass).
 
 We found no study that counts how many learners make this slip. A near one has a number. In Cameroon 239 learners got 1 g of carbon and 1 g of oxygen for C + O₂ → CO₂. Forty-four in a hundred said that this is the right ratio [@ateba2025]. Now you can answer it. Take 1.0 g of each. The carbon is 0.083 mol and the oxygen is 0.031 mol of O₂. So the oxygen runs out, and more than half of the carbon stays.
 :::

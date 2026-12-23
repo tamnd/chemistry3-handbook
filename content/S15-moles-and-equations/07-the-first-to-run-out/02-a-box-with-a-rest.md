@@ -50,7 +50,7 @@ Two drawings of the same box after the reaction. The left one has forgotten some
 :::
 
 ::: misconception mis:run-nothing-left (At the end there is only product)
-*"The reaction is over, so there is only water in the box."* Count the atoms of O in @fig:run-wrong-after-box. Eight were there at the start. The left drawing has only six. Two atoms cannot vanish, so the drawing is wrong.
+*"The reaction is over, so there is only water in the box."* Count the atoms of O in @fig:run-wrong-after-box. Eight were there at the start. The left drawing has only six. Two atoms cannot vanish, so the drawing is wrong. @sec:run-draw-the-rest shows both drawings.
 
 The equation 2 H₂ + O₂ → 2 H₂O says nothing about a rest. It only tells what reacts with what, and how many of each. It does not know how much *you* have put in. Boxes with molecules are an old test for this. A study of 1987 compared such drawings with the sums of the same students [@nurrenbern1987]. A sum can be right while the picture behind it is wrong.
 :::
@@ -72,7 +72,7 @@ Three groups of partners, and one molecule without. The number of O₂ is smalle
 :::
 
 ::: misconception mis:run-fewer-runs-out (The one with fewer molecules runs out)
-*"Four is less than six, so the O₂ runs out."* This would be right if one went with one. Here two H₂ go with one O₂. So ask how many partners there are, and not which number is smaller.
+*"Four is less than six, so the O₂ runs out."* This would be right if one went with one. Here two H₂ go with one O₂. So ask how many partners there are, and not which number is smaller. The table in @sec:run-step-by-step counts it out.
 
 The opposite slip exists too: *"O₂ has the smaller number in front of it, so O₂ runs out."* A smaller coefficient means that less of it is used. A substance that is used slowly lasts longer, when the piles are equal.
 :::

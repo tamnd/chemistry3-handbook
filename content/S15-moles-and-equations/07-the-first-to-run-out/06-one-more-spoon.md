@@ -14,7 +14,7 @@ Draw the line first. Copy @fig:run-guess-the-line on squared paper, and draw int
 The table before the lab: five marked cups, the scale, the paper cups with the soda, and the spoon. A drawing, because nobody has done the lab yet.
 :::
 
-:::: lab lab:run-five-cups (Five cups and a corner) {kind=home kit=kitchen,measuring,pharmacy materials="baking-soda 16 g, vinegar 260 mL 5 %, water 1 L, pocket-scale 1 piece, safety-glasses 2 pieces"}
+:::: lab lab:run-five-cups (Five cups and a corner) {kind=home kit=kitchen,measuring,pharmacy materials="baking-soda 16 g, vinegar 250 mL 5 %, water 1 L, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You need five light plastic cups that are wide and low, for about 300 mL each. They have no lid. You also need five small dry paper cups for the soda, a dry spoon, a clock, and a pocket scale with a step of 0.01 g. Plan about two hours, because each cup must wait.
 
@@ -56,7 +56,7 @@ Read this first. The danger is a gas that needs a way out, drops of vinegar in a
 **Part 3: the last spoon.** All five cups are quiet, and they look the same.
 
 9. Say first what is left over in cup 1, and what in cup 5.
-10. Put 5 mL of vinegar into cup 5. Watch from the side.
+10. Take one spoon of the liquid from cup 1, about 5 mL, and tip it into cup 5. Watch from the side. You need no fresh vinegar for this, because cup 1 has acid to spare.
 11. Put 0.5 g of soda into cup 1. Watch from the side.
 
 **Part 4: the corner.**
