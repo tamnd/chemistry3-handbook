@@ -9,4 +9,6 @@ year: 2012
 pages: 252-259
 doi: 10.1119/1.3677653
 open: false
-note: "A survey with more than 200 students. The abstract, which we read, speaks of ten institutions. For Q1, Chapter 3, we read the free copy of the authors, arXiv 1602.05440, which says eleven."
+note: "A survey with 226 students at ten institutions. We read the version of the authors, arXiv 1602.05440."
+uses:
+  Q1/03: "Wrong ideas of students about eigenstates and measurements. The abstract speaks of ten institutions, the free copy of the authors of eleven."

@@ -49,31 +49,31 @@
   term:
     en: Schrödinger equation
     vi: phương trình Schrödinger
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/01-from-a-string-to-an-equation
   prerequisites: [wave-function]
 - id: normalization
   term:
     en: normalization
     vi: sự chuẩn hoá
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [wave-function]
 - id: particle-in-a-box
   term:
     en: particle in a box
     vi: hạt trong hộp
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/02-the-flat-box
   prerequisites: [schrodinger-equation]
 - id: tunnelling
   term:
     en: tunnelling
     vi: sự xuyên hầm
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/05-through-the-wall
   prerequisites: [schrodinger-equation]
 - id: degeneracy
   term:
     en: degeneracy
     vi: sự suy biến
-  home: Q1/02-waves-in-boxes
+  home: Q1/02-waves-in-boxes/06-rings-and-squares
   prerequisites: [energy-level]
 - id: operator
   term:
