@@ -12,7 +12,7 @@ Each reaction of this volume gets a word. Its letters are the moves, in the orde
 | --- | ------------------ | ------------------------------------ |
 | A | add | a pair comes in at the carbon atom of C=O, and the second bond of C=O goes to oxygen |
 | L | leave | a pair on oxygen comes back, and a group goes out |
-| H | take the proton | a base takes a hydrogen atom from the carbon atom beside C=O |
+| H | take the proton | a base takes H⁺ from the carbon atom beside C=O, and the pair of the bond stays there |
 | E | the enolate attacks | the carbon atom beside C=O gives a pair to a partner |
 
 So "A, L" is a group that adds and another one that leaves, and this is what happens to an ester in water. The letters stand in small coloured squares, and never in a formula. Protons that go on and off oxygen and nitrogen are not in the word. They are fast, they come between all moves, and the figures show them in grey. The full mechanisms draw each of them. @fig:o2-word is such a full mechanism.

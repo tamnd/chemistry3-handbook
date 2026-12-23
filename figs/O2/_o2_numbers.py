@@ -54,9 +54,9 @@ DOZENS = (
     ("a fatty acid grows by two carbons: the joining step", 7, "E* L"), ("a thiol adds to an enone at the far end", 8, "A"),
     ("a 1,3-diester, a base and an enone join at the far end", 8, "H E"))
 
-# Table G: bands of retinal in nm; the first two are open. Table H: specific rotations at 20 °C
+# Table G: bands of retinal in nm (Hong and Palczewski 2023, a review). Table H: specific rotations at 20 °C
 # (glucose: Isbell and Pigman 1937, Table 3) and the shares of fructose in heavy water at 20 °C (Barclay 2012)
-BAND = {"retinal": (380, "open"), "retinal, imine with a proton": (440, "open"), "rhodopsin": (498, "")}
+BAND = {"retinal": (380, ""), "retinal, imine with a proton": (440, ""), "rhodopsin": (498, "")}
 TURN = {"alpha-glucose": 112.2, "beta-glucose": 18.7, "glucose at equilibrium": 52.7, "sucrose": 66.5, "fructose": -92.0}
 FRUCTOSE = {"beta six-ring": 68.2, "alpha six-ring": 2.7, "beta five-ring": 22.4, "alpha five-ring": 6.2, "open": 0.5}
 
