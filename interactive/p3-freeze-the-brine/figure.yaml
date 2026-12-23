@@ -1,0 +1,49 @@
+# P3, chapter 11. The chemical potential of water in brine against ice, at a strength and a temperature that the reader chooses. The still picture
+# is figs/P3/p3-11-freeze-the-brine.py. The freezing points of brine are those of data/P3/freezing-lowerings-1928, straight between two rows. The
+# activity of the water is taken from the freezing point and held the same at all temperatures. Melting takes 6008 J/mol at 0 °C.
+inputs:
+  - key: b
+    label: {en: "Salt in 1 kg of water (mol)", vi: "Muối trong 1 kg nước (mol)"}
+    min: 0
+    max: 5
+    step: 0.1
+    start: 1
+  - key: t
+    label: {en: "Temperature (°C)", vi: "Nhiệt độ (°C)"}
+    min: -20
+    max: 4
+    step: 0.5
+    start: -8
+readout:
+  - key: f
+    label: {en: "First ice at", vi: "Nước đá bắt đầu có ở"}
+    unit: "°C"
+    digits: 1
+  - key: d
+    label: {en: "Water in brine minus ice", vi: "Nước trong nước muối trừ nước đá"}
+    unit: "J/mol"
+    digits: 0
+say:
+  grows:
+    en: "The water in the brine stands higher than ice. Ice grows. Add salt until its line falls below the ice."
+    vi: "Nước trong nước muối ở cao hơn nước đá. Nước đá lớn thêm. Hãy thêm muối cho đến khi đường của nó xuống dưới nước đá."
+  melts:
+    en: "The water in the brine stands lower than ice. Ice melts here, and nothing had to get warmer."
+    vi: "Nước trong nước muối ở thấp hơn nước đá. Nước đá tan ở đây mà không cần thứ gì ấm lên."
+  even:
+    en: "The two are close to equal. This is the freezing point of this brine, to within 0.3 °C."
+    vi: "Hai bên gần bằng nhau. Đây là điểm đông của nước muối này, sai lệch không quá 0,3 °C."
+# computed again in Python from the same table and the same heat of melting
+checks:
+  - in: {b: 0, t: 0}
+    out: {f: -0.0, d: 0.0, say: even}
+  - in: {b: 1, t: -8}
+    out: {f: -3.37, d: 99.38699684084058, say: grows}
+  - in: {b: 1, t: -3.5}
+    out: {f: -3.37, d: 2.832084623827569, say: even}
+  - in: {b: 3, t: -8}
+    out: {f: -10.815, d: -60.6240468467424, say: melts}
+  - in: {b: 5, t: -20}
+    out: {f: -20.075, d: -1.5544321546943252, say: even}
+  - in: {b: 2.5, t: 4}
+    out: {f: -8.81875, d: -286.72312209728284, say: melts}
