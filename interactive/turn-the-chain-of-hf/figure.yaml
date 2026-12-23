@@ -1,0 +1,50 @@
+# I1, chapter 4. Five molecules of hydrogen fluoride in a flat chain with corners. Inside a molecule 95 pm, from the hydrogen to the
+# next fluorine 155 pm. The corner of 120 degrees is drawn and not measured by us. The still picture is
+# figs/I1/i1-04-hydrogen-bond-3d.py.
+uses: space
+inputs:
+  - key: light
+    label: {en: "Light: 1 shared pairs, 2 hydrogen bonds", vi: "Bật sáng: 1 cặp dùng chung, 2 liên kết hydro"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 0
+readout:
+  - key: length
+    label: {en: "Length of each", vi: "Độ dài mỗi cái"}
+    unit: "pm"
+    digits: 0
+  - key: lines
+    label: {en: "How many you see", vi: "Số lượng nhìn thấy"}
+    unit: ""
+    digits: 0
+say:
+  pair:
+    en: "Each molecule has one shared pair, and it is short. It stays when the substance boils."
+    vi: "Mỗi phân tử có một cặp dùng chung, và nó ngắn. Nó vẫn còn khi chất sôi."
+  bridge:
+    en: "Each hydrogen bond leads to another molecule, and it is longer. Tilt the chain: it is flat."
+    vi: "Mỗi liên kết hydro dẫn sang một phân tử khác, và nó dài hơn. Hãy nghiêng chuỗi: nó phẳng."
+  edge:
+    en: "You look along the flat chain now, so the corners are gone. Turn it back."
+    vi: "Bây giờ bạn nhìn dọc theo mặt phẳng của chuỗi, nên các góc biến mất. Hãy xoay lại."
+# By hand: five molecules have 5 pairs, and between five there are 4 gaps.
+checks:
+  - in: {light: 1, turn: 0, tilt: 0}
+    out: {length: 95, lines: 5, say: pair}
+  - in: {light: 2, turn: 40, tilt: 20}
+    out: {length: 155, lines: 4, say: bridge}
+  - in: {light: 2, turn: 0, tilt: 88}
+    out: {length: 155, lines: 4, say: edge}

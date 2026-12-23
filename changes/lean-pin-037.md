@@ -1,0 +1,3 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.7.
+- Added: Lean boxes in F3 for the median (Section 10.2), the ceiling (Section 10.4), the two parts of a trial (Section 11.2), the limit for two results (Section 11.3) and the best votes (Section 11.5), and in F4 for rings and extra bonds (Section 5.5).
+- Fixed: In F3 Section 10.2 the median stays between the second and the fourth reading. It need not land on one of them.

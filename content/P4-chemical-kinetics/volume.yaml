@@ -5,7 +5,7 @@ description: >-
 slug: chemical-kinetics
 level: undergraduate
 year: 2
-budget: 400
+budget: 724                      # chapters 628 and solutions 64, from four drafts of chapters (plan, Section 2.3); front and back matter 30 and index 2 are from the plan
 prerequisites: [P2, F1]
 math3: [N4]
 phys3: []

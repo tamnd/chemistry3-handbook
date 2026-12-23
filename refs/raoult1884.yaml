@@ -1,0 +1,13 @@
+key: raoult1884
+type: article
+authors: [François-Marie Raoult]
+title: "The general law of the freezing of solvents"
+journal: Annales de chimie et de physique
+volume: 2
+year: 1884
+pages: "66"
+url: https://archive.org/details/moderntheoryofso00jonerich
+open: true
+note: "Sixth series. Read in English in Harry C. Jones (editor), The Modern Theory of Solution, Harper and Brothers, 1899, pages 71, 72 and 83 to 92. One mole of an organic substance in 100 g of water would lower the freezing point by about 18.5 degrees, and one mole of a salt of the alkali metals by about 37."
+uses:
+  P3/11: "The lowerings of organic substances and of salts, and the molar mass from a freezing point."
