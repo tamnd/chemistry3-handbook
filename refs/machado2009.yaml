@@ -1,0 +1,14 @@
+key: machado2009
+type: article
+authors: [Gustavo M. Machado, Manuel M. Oliveira, Leandro A. F. Fernandes]
+title: A Physiologically-based Model for Simulation of Color Vision Deficiency
+journal: IEEE Transactions on Visualization and Computer Graphics
+volume: 15
+number: 6
+year: 2009
+pages: "1291-1298"
+doi: 10.1109/TVCG.2009.113
+accessed: 2026-12-23
+note: We read only the page of the authors with the tables of the model, not the paper.
+uses:
+  F5/04: "The tables that turn a colour into the one that an eye without the green cone or without the red cone would see."

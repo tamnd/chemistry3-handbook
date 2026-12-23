@@ -1,0 +1,15 @@
+id: methyl-3-bromopropanoate
+name: "methyl 3-bromopropanoate"
+formula: C4H7BrO2
+charge: 0
+smiles: "BrCCC(=O)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [2.258, 0.215]
+    - [1.348, -0.2]
+    - [0.533, 0.38]
+    - [-0.376, -0.036]
+    - [-0.471, -1.031]
+    - [-1.191, 0.544]
+    - [-2.1, 0.129]

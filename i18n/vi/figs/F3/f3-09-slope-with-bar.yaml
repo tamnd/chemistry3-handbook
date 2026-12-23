@@ -1,0 +1,5 @@
+"distance from the asked value, in uncertainties": "khoảng cách đến giá trị được hỏi, tính bằng độ không đảm bảo"
+"ozone: is it 1?": "ozone: có phải là 1?"
+"iodide: is it 2?": "iodide: có phải là 2?"
+"iodide: is it 1?": "iodide: có phải là 1?"
+"An axis that counts uncertainties from the value asked for, with a shaded zone up to 2. The ozone slope lies 4.9 uncertainties from 1. The order in iodide lies 1.8 from 2, inside the zone, and 7.6 from 1.": "Một trục đếm số độ không đảm bảo từ giá trị được hỏi, với một vùng xám đến 2. Độ dốc của ozone cách 1 là 4,9 độ không đảm bảo. Bậc theo iodide cách 2 là 1,8, nằm trong vùng ấy, và cách 1 là 7,6."

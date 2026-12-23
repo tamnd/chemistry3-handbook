@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-04-check-which-formula from figs/A1/a1-04-check-which-formula.py, function field; fig:spc-check-formula -->
-<metadata id="m3-figure">{"name": "a1-04-check-which-formula", "source": "figs/A1/a1-04-check-which-formula.py", "function": "field", "labels": ["fig:spc-check-formula"], "sha256": "90ddec79a85b18a9e1731c19d9a6eef28ebcd147db89f34e95f96dd2e8fe3ee2", "kind": "graph", "alt": "The map with the green triangle. Point A: 0.1 mol/L, pKa 4.8, inside. Point B: 10^-3 mol/L, pKa 3.1, below the triangle. Point C: 10^-6 mol/L, pKa 9.2, above it at the right. Point D: 0.01 mol/L, pKa 9.2, inside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-check-which-formula", "source": "figs/A1/a1-04-check-which-formula.py", "function": "field", "labels": ["fig:spc-check-formula"], "sha256": "9fb824b29454966d5cc921219b5ca2337d21a3ea62a0244e1880fcb4b41e8e89", "kind": "graph", "alt": "The map with the green triangle. Point A: 0.1 mol/L, pKa 4.8, inside. Point B: 10^-3 mol/L, pKa 3.1, below the triangle. Point C: 10^-6 mol/L, pKa 9.2, above it at the right. Point D: 0.01 mol/L, pKa 9.2, inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-05-distance-of-constants from figs/A1/a1-05-distance-of-constants.py, function distance; fig:abt-distance -->
-<metadata id="m3-figure">{"name": "a1-05-distance-of-constants", "source": "figs/A1/a1-05-distance-of-constants.py", "function": "distance", "labels": ["fig:abt-distance"], "sha256": "86dfd1cdc5fcdf080069dfceb7717bac998d6a8589ea0b65a26e051b1c5b7ef2", "kind": "graph", "alt": "Three curves of an acid with two protons, the first constant is 3. With the second at 4 there is one cliff, at 50 mL. With the second at 6 a small step shows at 25 mL. With the second at 8 there is a clear step at 25 mL and a lower one at 50 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-distance-of-constants", "source": "figs/A1/a1-05-distance-of-constants.py", "function": "distance", "labels": ["fig:abt-distance"], "sha256": "a885390d7c4df4f4027c24c84b742aa0d50c1beaab86eebd9f813813212cf563", "kind": "graph", "alt": "Three curves of an acid with two protons, the first constant is 3. With the second at 4 there is one cliff, at 50 mL. With the second at 6 a small step shows at 25 mL. With the second at 8 there is a clear step at 25 mL and a lower one at 50 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

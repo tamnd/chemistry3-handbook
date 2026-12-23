@@ -224,7 +224,7 @@ Count heavy atoms before and after. None gets lost.
 By @eq:awt-delta a water with $n$ light atoms has $n R_\mathrm{std}(1 + \delta)$ heavy ones. Now two of them come together. The heavy atoms are $R_\mathrm{std}(n_1 + n_1\delta_1 + n_2 + n_2\delta_2)$ and the light ones are $n_1 + n_2$. Divide one by the other, then by $R_\mathrm{std}$, and take 1 away. What stays is the formula, and nothing was neglected. The mixture is a balance point again, with light atoms as the votes.
 
 Let $p$ be the part of tap water. Then $p = (16.2 - 2.0)/(16.2 + 16.8) = 0.43$. A doubt of 1.7 ‰ in the bottle moves $p$ by $1.7/33 = 0.052$. The same doubt in the juice counts with the part $1 - p$, and in the tap water with $p$. Together this is
-$$ 0.052\sqrt{1 + 0.57^2 + 0.43^2} = 0.06. $$
+$$ \qty{0.052}{}\sqrt{1 + \qty{0.57}{}^2 + \qty{0.43}{}^2} = \qty{0.06}{}. $$
 
 So the bottle lies far from this fresh juice. But is this juice the right one to compare with? Fresh juice from a cooler place could have $+2$ ‰ without one drop from the tap. You would need the juice and the rain of the place on the label, or the oxygen as a second witness. A delta can raise the question, and here it does not close it.
 :::
