@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-12-problem-shares-2-methylbutane from figs/O1/o1-12-problem-shares-2-methylbutane.py, function problem_shares; fig:rad-problem-shares -->
-<metadata id="m3-figure">{"name": "o1-12-problem-shares-2-methylbutane", "source": "figs/O1/o1-12-problem-shares-2-methylbutane.py", "function": "problem_shares", "labels": ["fig:rad-problem-shares"], "sha256": "8252f550f5a6579ac7e17daff47d47ea8030e4ce074c531336ace053128698e9", "kind": "drawing", "alt": "2-Methylbutane with all its hydrogen atoms. Two carbon atoms with three hydrogens each have the letter a. The carbon between them, with one hydrogen, has the letter b. The next one, with two hydrogens, has the letter c, and the end, with three hydrogens, has the letter d."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-problem-shares-2-methylbutane", "source": "figs/O1/o1-12-problem-shares-2-methylbutane.py", "function": "problem_shares", "labels": ["fig:rad-problem-shares"], "sha256": "a150c8cc30579fe313dd6a23a030d4cd08bcad42a49df20e8d9cedc0608be7a8", "kind": "drawing", "alt": "2-Methylbutane with all its hydrogen atoms. Two carbon atoms with three hydrogens each have the letter a. The carbon between them, with one hydrogen, has the letter b. The next one, with two hydrogens, has the letter c, and the end, with three hydrogens, has the letter d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

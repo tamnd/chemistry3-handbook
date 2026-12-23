@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure e1-10-wall-on-a-scale from figs/E1/e1-10-wall-on-a-scale.py, function scale; fig:glu-wall-on-a-scale -->
-<metadata id="m3-figure">{"name": "e1-10-wall-on-a-scale", "source": "figs/E1/e1-10-wall-on-a-scale.py", "function": "scale", "labels": ["fig:glu-wall-on-a-scale"], "sha256": "025ad768fbe0e064df508739451d9427a442876e9c6aa0cc87acf189cd250cc0", "kind": "graph", "alt": "A curve of mass against time over four hours. It begins at 135 g, falls steeply in the first hour to about 90 g, and then more and more slowly to 75 g, where it stays level. A dashed line marks 75 g with the words: the wall. An arrow from 135 g down to it has the words: 60 g go into the air."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-wall-on-a-scale", "source": "figs/E1/e1-10-wall-on-a-scale.py", "function": "scale", "labels": ["fig:glu-wall-on-a-scale"], "sha256": "ef2a2bfd93e9f4f1eeec1e814a63ac2db87cadc811ab7b6f888e89a7cec90155", "kind": "graph", "alt": "A curve of mass against time over four hours. It begins at 135 g, falls steeply in the first hour to about 90 g, and then more and more slowly to 75 g, where it stays level. A dashed line marks 75 g with the words: the wall. An arrow from 135 g down to it has the words: 60 g go into the air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

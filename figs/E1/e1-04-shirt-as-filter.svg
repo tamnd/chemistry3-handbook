@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-04-shirt-as-filter from figs/E1/e1-04-shirt-as-filter.py, function cloth; fig:sun-shirt -->
-<metadata id="m3-figure">{"name": "e1-04-shirt-as-filter", "source": "figs/E1/e1-04-shirt-as-filter.py", "function": "cloth", "labels": ["fig:sun-shirt"], "sha256": "7fca9e78d7c32281ea07fda4d89d584f4d9bb8d4e7bd0a68525e2baab0bd7958", "kind": "drawing", "alt": "Three pieces of cloth from the side, each a row of threads in section with light from above. The close weave has no gaps, and no wave passes. The open weave has gaps, and three of six waves pass. In the worn cloth the threads are thin, and two of six waves pass."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-shirt-as-filter", "source": "figs/E1/e1-04-shirt-as-filter.py", "function": "cloth", "labels": ["fig:sun-shirt"], "sha256": "0073ff301b67321c128c342443f10d8b47cdf47e8dc5b63f2e3e9cdb058d71c4", "kind": "drawing", "alt": "Three pieces of cloth from the side, each a row of threads in section with light from above. The close weave has no gaps, and no wave passes. The open weave has gaps, and three of six waves pass. In the worn cloth the threads are thin, and two of six waves pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

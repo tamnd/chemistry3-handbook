@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.02pt" height="101.07pt" viewBox="0 0 365.02 101.07">
 <!-- figure o1-06-check-from-angle-to-share from figs/O1/o1-06-check-from-angle-to-share.py, function scale; fig:mir-check-share -->
-<metadata id="m3-figure">{"name": "o1-06-check-from-angle-to-share", "source": "figs/O1/o1-06-check-from-angle-to-share.py", "function": "scale", "labels": ["fig:mir-check-share"], "sha256": "5eaded4d2fda79a77c2ed1378f8a006324a6afd07833aa82b9bc1dc240ba090e", "kind": "graph", "alt": "A scale from -40 to +40 with a mark at each 5. The pure hands stand at the two ends. Sample A stands at +30, sample B at -10 and sample C at 0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-check-from-angle-to-share", "source": "figs/O1/o1-06-check-from-angle-to-share.py", "function": "scale", "labels": ["fig:mir-check-share"], "sha256": "cbd66d91d8821e2a61cdf22183e12f0f1f3733a358b9f6cabd3c1b5361ebc11a", "kind": "graph", "alt": "A scale from -40 to +40 with a mark at each 5. The pure hands stand at the two ends. Sample A stands at +30, sample B at -10 and sample C at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

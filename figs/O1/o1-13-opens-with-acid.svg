@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-13-opens-with-acid from figs/O1/o1-13-opens-with-acid.py, function opens_with_acid; fig:oxy-opens-acid -->
-<metadata id="m3-figure">{"name": "o1-13-opens-with-acid", "source": "figs/O1/o1-13-opens-with-acid.py", "function": "opens_with_acid", "labels": ["fig:oxy-opens-acid"], "sha256": "f24ec1c83aad1b7ca18d56ab8ab323adfc6302429aef4ead658829d2630e6498", "kind": "mechanism", "alt": "Four states. 1: the oxygen atom of 2,2-dimethyloxirane takes a proton. 2: a lone pair of methanol goes to the carbon atom with two methyl groups, and the bond between this atom and the oxygen atom with the plus sign breaks. 3: methanol takes a proton from the new group. 4: 2-methoxy-2-methylpropan-1-ol, and the acid is there again."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-opens-with-acid", "source": "figs/O1/o1-13-opens-with-acid.py", "function": "opens_with_acid", "labels": ["fig:oxy-opens-acid"], "sha256": "85625d322f980c6001c1a2b3dd57cf06b6660afe49974b7d728e12b8f3fac22d", "kind": "mechanism", "alt": "Four states. 1: the oxygen atom of 2,2-dimethyloxirane takes a proton. 2: a lone pair of methanol goes to the carbon atom with two methyl groups, and the bond between this atom and the oxygen atom with the plus sign breaks. 3: methanol takes a proton from the new group. 4: 2-methoxy-2-methylpropan-1-ol, and the acid is there again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

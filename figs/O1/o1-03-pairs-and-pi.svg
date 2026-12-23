@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o1-03-pairs-and-pi from figs/O1/o1-03-pairs-and-pi.py, function pairs_and_pi; fig:whe-pi -->
-<metadata id="m3-figure">{"name": "o1-03-pairs-and-pi", "source": "figs/O1/o1-03-pairs-and-pi.py", "function": "pairs_and_pi", "labels": ["fig:whe-pi"], "sha256": "fabe0c587547be2e62e5f39436fb58cbde6865ea1e75c66ae5c588d2518c27a3", "kind": "orbital", "alt": "On the left a ball model of water with two red eggs on the side of oxygen that is turned away from the hydrogens. On the right a ball model of ethene, with one long red cloud above the plane of its atoms and one below it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-pairs-and-pi", "source": "figs/O1/o1-03-pairs-and-pi.py", "function": "pairs_and_pi", "labels": ["fig:whe-pi"], "sha256": "3805b2735af6607de6becfa59b1276132871b7b1404c25ca832590bcf4309cb3", "kind": "orbital", "alt": "On the left a ball model of water with two red eggs on the side of oxygen that is turned away from the hydrogens. On the right a ball model of ethene, with one long red cloud above the plane of its atoms and one below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
