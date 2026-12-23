@@ -14,7 +14,7 @@ Ketone, enol and enolate of ethanal as a triangle. On each side stands what goes
 - *The share.* From $K_\mathrm{E}$ comes the share of enol. It is $5.8 \times 10^{-7}$ for ethanal, and 19 to 98 % for pentane-2,4-dione, where a ring of hydrogen bond helps (@sec:alp-ring-of-hydrogen).
 - *The base.* The difference of two acid numbers gives the share of enolate (@der:alp-share-of-enolate). Ethoxide makes 2 % from acetone and nearly all from a dione.
 - *The two ends.* The charge is mostly on oxygen, and the highest filled cloud is largest at the alpha carbon. A partner with a poor carbon atom goes to the alpha carbon (@mod:alp-at-carbon).
-- *What it does.* A chain grows, a hand is lost, D moves in, or $\ce{CO2}$ moves out (@tbl:alp-four).
+- *What it does.* A chain grows, a hand is lost, D moves in, or $\ce{CO2}$ moves out (the table in @sec:alp-one-idea).
 
 ## The laws and their limits
 

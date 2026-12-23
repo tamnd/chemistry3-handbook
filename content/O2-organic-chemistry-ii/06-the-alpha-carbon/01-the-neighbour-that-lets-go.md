@@ -33,7 +33,7 @@ Seven C−H acids on one ladder. Move the line, and read how many powers of ten 
 ::: example ex:alp-powers
 **How many times stronger?** *Compare acetone, 19.3, with methane, 56. By which factor does the acid constant grow? And how much energy per mole is this at 25 °C?*
 
-*Solution.* The numbers are logarithms, so subtract them: $56 - 19.3 = 36.7$. The factor is $10^{36.7} = 5 \times 10^{36}$, a number with 37 digits. One power of ten is worth $\const{R}T\ln 10 = \qty{5.71}{kJ/mol}$. For 36.7 of them this makes about \qty{210}{kJ/mol}.
+*Solution.* The numbers are logarithms, so subtract them: $56 - 19.3 = 36.7$. The factor is $10^{36.7} = 5 \times 10^{36}$, a number with 37 digits. One power of ten is worth $RT\ln 10 = \qty{5.71}{kJ/mol}$. For 36.7 of them this makes about \qty{210}{kJ/mol}.
 
 *Check.* Is this a sensible energy? It is more than half of the strength of a C−C bond, so it is large, and it is not larger than what a single bond can hold. The value for methane is an estimate. If it is wrong by three units, the factor changes by a thousand, and the energy by only \qty{17}{kJ/mol}. The first digit of the factor means nothing. The size does.
 :::
@@ -86,7 +86,7 @@ Of several C−H bonds in a molecule, the one on a carbon atom *between two* C=O
 
 ## The push is back {#sec:alp-push}
 
-In Chapter 1 you put compounds with C=O in an order of readiness, and the reason was the push of the group beside C=O. Look at @tbl:alp-numbers. The same order comes back.
+In Chapter 1 you put compounds with C=O in an order of readiness, and the reason was the push of the group beside C=O. Look at this table. The same order comes back.
 
 | Compound | Partner at C=O | Acid number of the alpha C−H |
 | -------------------- | -------------------- | -------------------- |

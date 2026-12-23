@@ -53,7 +53,7 @@ The second formula is that of @sec:trn-shares. The whole is the keto form with o
 ::: example ex:alp-one-enol-in-how-many
 **One enol in how many?** *For ethanal in water $K_\mathrm{E} = 5.8 \times 10^{-7}$ [@wikipediaenol2026]. How many molecules do you look at until you meet one enol? And how much energy does the change cost?*
 
-*Solution.* The share is $5.8 \times 10^{-7}$, for the 1 in the denominator is so much larger. One over this number is 1.7 million. The energy is $-\const{R}T\ln K_\mathrm{E} = \qty{35.6}{kJ/mol}$ at 25 °C.
+*Solution.* The share is $5.8 \times 10^{-7}$, for the 1 in the denominator is so much larger. One over this number is 1.7 million. The energy is $-RT\ln K_\mathrm{E} = \qty{35.6}{kJ/mol}$ at 25 °C.
 
 *Check.* One power of ten is worth \qty{5.71}{kJ/mol}. The constant is a little more than six powers below one, and $6.24 \times 5.71 = 35.6$. (In water more than half of the ethanal has taken up water, as you saw in Chapter 2. These molecules are left out of this count. It compares only the two forms.)
 :::
@@ -80,7 +80,7 @@ Three things help this enol. The OH makes a hydrogen bond inside its own molecul
 
 Now you can foretell what the liquid does. In a solvent that offers no hydrogen bonds, the enol is well off, because it brings its own. In water the keto form is better off, because water makes hydrogen bonds to both of its free C=O groups. The measured numbers say the same [@wikipediaacetylacetone2026]:
 
-| Surroundings | $K_\mathrm{E}$ | Share of enol | $-\const{R}T\ln K_\mathrm{E}$ in kJ/mol |
+| Surroundings | $K_\mathrm{E}$ | Share of enol | $-RT\ln K_\mathrm{E}$ in kJ/mol |
 | -------------------- | ------------ | ------------ | ------------ |
 | cyclohexane | 42 | 98 % | −9.3 |
 | gas | 11.7 | 92 % | −6.1 |

@@ -79,7 +79,7 @@ You could also turn the formula round, as in @sec:buf-turn-round: the share is o
 
 It seems that the strong base always wins. But "all" is not always what you want. Think of the aldol of Chapter 7: an enolate attacks a molecule of the *same* ketone. If all of the ketone has become enolate, nobody is left to be attacked. With 2 % there are 49 partners for each enolate.
 
-When the partner is another substance, it is the other way round. Then you want no ketone left, for it would take part in the game. So the question is not "which base is strong enough?". It is "how much enolate do I want at one moment?" @tbl:alp-plan has the three cases.
+When the partner is another substance, it is the other way round. Then you want no ketone left, for it would take part in the game. So the question is not "which base is strong enough?". It is "how much enolate do I want at one moment?" The table below has the three cases.
 
 | Enolate at one moment | When | Base |
 | ------------------------ | ------------------------------ | -------------------- |

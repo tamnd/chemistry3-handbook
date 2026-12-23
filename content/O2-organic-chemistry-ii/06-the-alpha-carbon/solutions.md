@@ -224,7 +224,7 @@ Take the difference of the two energies. It is what the dione has and ethanal ha
 2. $41.7 - 15 = 27$ kJ/mol. This is a strong hydrogen bond. Between two molecules of water it is about 20.
 3. $35.6 - 3.6 = 32.0$ kJ/mol. This is 10 kJ/mol less than before. Water offers its own hydrogen bonds to the keto form, so the one inside the enol is worth less.
 4. When ethanal goes from the gas into water, its two forms are helped by water by different amounts. This is in the 35.6 and not in the −6.1. So the 41.7 is the gain by the ring *and* a part of the work of water. A better sum has both numbers from the gas, or both from water. Question 3 is the better one in this point.
-5. Two ways double the constant. This is worth $\const{R}T \ln 2 = 1.7$ kJ/mol. In a sum that is unsure by 5 or 10 kJ/mol it does not count.
+5. Two ways double the constant. This is worth $RT\ln 2 = 1.7$ kJ/mol. In a sum that is unsure by 5 or 10 kJ/mol it does not count.
 :::
 
 ::: hint exr:alp-three-in-a-ring

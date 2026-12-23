@@ -33,7 +33,7 @@ Draw each enol of these compounds. Do not count *E* and *Z* apart.
 :::
 
 ::: exercise exr:alp-which-base {level=1 kind=context}
-Hydroxide in water, ethoxide in ethanol, and an amide base with the number 36: these are the three bases on your paper. Take the acid numbers from @tbl:alp-numbers. Which base is enough, and is one of them too much?
+Hydroxide in water, ethoxide in ethanol, and an amide base with the number 36: these are the three bases on your paper. Take the acid numbers from the table in @sec:alp-push. Which base is enough, and is one of them too much?
 
 1. All of the pentane-2,4-dione is to become an enolate.
 2. Acetone needs only a trace of its enolate, for it is caught and made again.

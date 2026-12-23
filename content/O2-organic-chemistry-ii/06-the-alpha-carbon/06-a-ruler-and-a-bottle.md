@@ -22,7 +22,7 @@ Take half an hour. You need one sheet of stiff paper, a ruler, a pencil, and a p
 
 **The strips.** @fig:alp-ruler has both. Cut two strips from the long side of the sheet, each 3 cm wide.
 
-1. *The strip of acids.* Draw a line of 28 cm and make a mark at each centimetre. Write the numbers from 8 to 36 at the marks, one for each centimetre. Now enter the C−H acids of @tbl:alp-numbers above the line, each at its place. Pentane-2,4-dione is at 8.95 and ethyl acetate at 25.6.
+1. *The strip of acids.* Draw a line of 28 cm and make a mark at each centimetre. Write the numbers from 8 to 36 at the marks, one for each centimetre. Now enter the C−H acids of the table in @sec:alp-push above the line, each at its place. Pentane-2,4-dione is at 8.95 and ethyl acetate at 25.6.
 2. *The strip of shares.* Draw a line of 16 cm with a mark in the middle. Write "50 %" there and draw a long arrow. To the *left* of the arrow write 76 %, 91 %, 97 % and 99 % at 1, 2, 3 and 4 cm, and 99.9 % at 6 cm. To the *right* write 24 %, 9 %, 3 % and 1 % at 1, 2, 3 and 4 cm, and 0.1 % at 6 cm.
 
 **Your work.** To ask for a base, lay the long arrow at the number of *its* acid: 15.9 for ethoxide, 9.99 for the phenoxide ion, 36 for the amide base. Then look for the C−H acid on the first strip, and read the share of enolate beside it. Do it for these eight pairs, and write down each share.
@@ -99,4 +99,4 @@ For the second tube the CH and the $\ce{CH2}$ give $35.2/(35.2 + 5.5) = 86\ \%$,
 
 **What it shows.** Both substances have a C−H between two C=O groups. The dione is an enol to about 85 %, and the ester to about 6 %, in the same solvent. Why? In the ester the second C=O already takes the pair of an oxygen atom. So the cloud of the enol gains less from it, and it is a weaker partner for the hydrogen bond. It is the push of @sec:alp-push once more.
 
-**Change one thing.** What would you expect for the ester in water? Decide the direction from @tbl:alp-solvents first. A measured value is in the literature, and we have not read it, so we print none.
+**Change one thing.** What would you expect for the ester in water? Decide the direction from the table in @sec:alp-ring-of-hydrogen first. A measured value is in the literature, and we have not read it, so we print none.
