@@ -17,7 +17,7 @@ Bốn câu hỏi trước khi hạt muối đầu tiên nằm trên đĩa cân. 
 - *Một nét, ở nhiệt độ ghi trên thuỷ tinh.* Vạch vòng thành một nét khi mắt bạn ở ngang độ cao của nó. Nếu chất lỏng đã quá vạch thì làm lại từ đầu (@sec:mak-one-line).
 - *Trong chưa phải là đều.* Hãy lật chiếc bình đã đậy nút mười lần, và mỗi lần chờ cho bọt khí đi hết (@sec:mak-ten-turns).
 - *Từ đặc đến loãng.* Pipette lấy ra một thể tích, bình làm thể tích ấy lớn lên, và lượng chất thì ở nguyên. Chai gốc không bao giờ gặp pipette (@def:mak-stock, @sec:mak-not-into-the-bottle).
-- *Sai số đi theo cùng.* Trong một dãy nhiều bước, cái lỡ lặp lại thì cộng dồn. Những sai số đi về cả hai phía thì triệt tiêu nhau một phần (@sec:mak-three-in-a-row).
+- *Sai số đi theo cùng.* Trong một dãy nhiều bước, cái lỡ tay lặp lại thì cộng dồn. Những sai số đi về cả hai phía thì triệt tiêu nhau một phần (@sec:mak-three-in-a-row).
 - *Acid đi vào nước.* Lượng nước lớn nhận lấy nhiệt của từng giọt. Đó là việc của người đã qua huấn luyện (@sec:mak-acid-and-water).
 - *Thanh dài nhất quyết định.* Hãy tính phần của từng bước trước khi bắt đầu, và dành sự cẩn thận cho phần lớn nhất (@sec:mak-step-that-decides).
 - *Nhãn là một phần của dung dịch.* Trên nhãn có tên chất, nồng độ kèm đơn vị, ngày pha, tên người pha và mối nguy hiểm, và với vài dung dịch thì có cả ngày cuối cùng còn dùng được (@sec:mak-label, @sec:mak-what-keeps).

@@ -1,0 +1,11 @@
+key: cccbdbpolarizability2026
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: list of experimental polarizabilities"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/pollistx.asp
+accessed: 2026-12-23
+open: true
+note: A list of polarizabilities in cubic ångström, each with a short label of its source. The collections behind the labels were not opened. The value of hydrogen, 0.667, is that of the theory to all its digits.
+uses:
+  Q1/09: The polarizabilities of ten atoms in the data set soft-atoms, and those of N, N2 and H2.

@@ -127,6 +127,78 @@ symbols:
     concept: harmonic-oscillator
     volume: Q1/04-molecules-that-vibrate-and-turn
     local: false
+  - latex: \omega
+    macro: ""
+    meaning: angular frequency of a vibration, 2π times the number of swings in a second
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: false
+  - latex: b
+    macro: ""
+    meaning: length of the bell curve of a spring
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: q
+    macro: ""
+    meaning: distance from the middle in units of b
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: \epsilon
+    macro: ""
+    meaning: energy in units of ħω
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: \tilde\omega_\mathrm{e}
+    macro: ""
+    meaning: wavenumber of a vibration at the lowest point of the valley
+    concept: harmonic-oscillator
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: \tilde\omega_\mathrm{e}x_\mathrm{e}
+    macro: ""
+    meaning: correction that makes the steps of a bond smaller
+    concept: anharmonicity
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: I
+    macro: ""
+    meaning: moment of inertia of a molecule
+    concept: rigid-rotor
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: L_z
+    macro: ""
+    meaning: part of the angular momentum along one axis
+    concept: angular-momentum
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: false
+  - latex: M
+    macro: ""
+    meaning: number of the part of the angular momentum along one axis
+    concept: angular-momentum
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: Y
+    macro: ""
+    meaning: function of a direction in space, on a ball
+    concept: rigid-rotor
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: false
+  - latex: B
+    macro: ""
+    meaning: constant of a turning molecule, as a frequency
+    concept: rigid-rotor
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: D
+    macro: ""
+    meaning: how much a turning bond gives way, as a frequency
+    concept: rigid-rotor
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
   - latex: v
     macro: ""
     meaning: number of a vibration

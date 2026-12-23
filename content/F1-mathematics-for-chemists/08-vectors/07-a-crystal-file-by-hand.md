@@ -52,7 +52,7 @@ Stop here until your page is full. Step 6 has a surprise, and it is more fun to 
 **Another start.** The atom from D has O1 straight below it, at 2.765 Å. The three others are at 2.755 Å, a little above it: (2/3, 1/3, 0.5618), (−1/3, 1/3, 0.5618) and (2/3, 4/3, 0.5618). So this tetrahedron stands on its head. All four atoms of the box have the same surroundings, and two of them are upside down.
 
 **The next ones.** On the floor of O1 the nearest oxygen atom is one edge away, at 4.506 Å. There are six of them, because $x^2 + y^2 - xy = 1$ for the steps (1, 0), (0, 1), (1, 1) and their negatives. For (2/3, 1/3, 0.5618) the differences are 1/3, −1/3 and 1/2, and
-$$ d^2 = \frac{4.506^2}{3} + \frac{7.346^2}{4} = 6.768 + 13.491 = 20.259, \qquad d = \qty{4.501}{Å}. $$
+$$ d^2 = \frac{\qty{4.506}{}^2}{3} + \frac{\qty{7.346}{}^2}{4} = \qty{6.768}{} + \qty{13.491}{} = \qty{20.259}{}, \qquad d = \qty{4.501}{Å}. $$
 There are three such atoms above and three below. Twelve in all, at 4.50 to 4.51 Å, and the thirteenth is at 4.58 Å.
 
 Why twelve? Each of the four neighbours has three more neighbours of its own, and $4 \times 3 = 12$. @fig:vec-second-ring shows them. And the distance has to be near 4.50 Å: two steps of 2.755 Å at the angle of a tetrahedron end there, by the law of cosines.

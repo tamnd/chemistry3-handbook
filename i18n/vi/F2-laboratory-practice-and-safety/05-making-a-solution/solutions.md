@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:mak-strong-to-weak
 1. $V_1 = (0{,}0300 \times 50{,}0/0{,}150)\ \text{mL} = \qty{10.0}{mL}$.
-2. Muối vẫn là chừng ấy, còn thể tích bây giờ là 210 mL, nên $c = \qty{0.150}{mol/L} \times 200/210 = \qty{0.143}{mol/L}$. Những bình pha sau cái lỡ ấy đều sai. Nếu không ai ghi lại giờ thì mọi bình đều đáng ngờ.
+2. Muối vẫn là chừng ấy, còn thể tích bây giờ là 210 mL, nên $c = \qty{0.150}{mol/L} \times 200/210 = \qty{0.143}{mol/L}$. Những bình pha sau cái lỡ tay ấy đều sai. Nếu không ai ghi lại giờ thì mọi bình đều đáng ngờ.
 3. Mỗi bước chia cho năm: 0,0400; 0,00800 và 0,00160 mol/L. Ở mỗi bước, sai số lặp lại, nên bình thứ ba quá đặc theo hệ số $1{,}02^3 = 1{,}061$, tức khoảng 6 phần trăm.
 4. Bạn ấy bỏ quên câu hỏi: ai nhận nhiệt trên đường đi. Nếu acid vào sau cùng thì toàn bộ nước chia nhau nhiệt của từng giọt. Nếu nước vào sau cùng thì một giọt nước nhận hết nhiệt, và nó có thể sôi lên rồi làm acid bắn ra ngoài.
 :::
@@ -110,10 +110,10 @@ Trong cốc đã có 50 mL và cốc giữ lại 0,5 mL, vậy $s$ là 1 phần 
 :::
 
 ::: answer exr:mak-two-boxes
-Hộp thứ nhất: 10 ion natri, 10 ion chloride. Hộp thứ hai: 1 và 1. Cả hai hộp đều đầy nước, với lượng nước gần như bằng nhau. Hình của người bạn cũng đúng.
+Hộp thứ nhất: 10 ion sodium, 10 ion chloride. Hộp thứ hai: 1 và 1. Cả hai hộp đều đầy nước, với lượng nước gần như bằng nhau. Hình của người bạn cũng đúng.
 :::
 ::: solution exr:mak-two-boxes
-*Điều bạn thấy:* hai chất lỏng trong suốt, không khác gì nhau. *Các hạt:* một dung dịch trung hoà về điện có số ion chloride bằng số ion natri, nên mười cần mười. Chúng cách xa nhau và trải ra khắp hộp, không đi thành cặp và không nằm dưới đáy. Dung dịch loãng có một phần mười số ion trong cùng khoảng không gian, nên mỗi loại có một ion.
+*Điều bạn thấy:* hai chất lỏng trong suốt, không khác gì nhau. *Các hạt:* một dung dịch trung hoà về điện có số ion chloride bằng số ion sodium, nên mười cần mười. Chúng cách xa nhau và trải ra khắp hộp, không đi thành cặp và không nằm dưới đáy. Dung dịch loãng có một phần mười số ion trong cùng khoảng không gian, nên mỗi loại có một ion.
 
 *Nước:* trong hộp thứ nhất có khoảng 370 phân tử nước cho mỗi cặp ion, vậy là khoảng 3700. Trong hộp thứ hai cũng có chừng ấy, cho một cặp. Bạn không vẽ hết chúng được. Hãy viết điều đó bên cạnh hộp, vì khoảng trắng trông như không có gì, mà các ion thì không bơi trong chỗ không có gì.
 
@@ -180,7 +180,7 @@ Hãy lấy mỗi sai số dưới dạng phần trăm, rồi cộng các bình p
 
 Trong cả ba cách, pipette quyết định, và pipette nhỏ nhất là tệ nhất. Vì vậy hai bước tốt hơn một bước, dù có gấp đôi số việc để làm sai. Cách pha cả lít thắng, vì nó chỉ cần một pipette tốt. Nhưng nó cho ra 1000 mL, và nếu bạn cần 50 mL thì 950 mL kia là đồ bỏ. Với muối thì đó chỉ là nước muối. Với nhiều chất khác, đó là một cái chai mà ai đó phải trả tiền.
 
-Và có một điều không nằm trong phép tính: cái lỡ mà lần nào bạn cũng mắc theo cùng một kiểu. Cách hai bước làm nó lớn gấp đôi.
+Và có một điều không nằm trong phép tính: cái lỡ tay mà lần nào bạn cũng mắc theo cùng một kiểu. Cách hai bước làm nó lớn gấp đôi.
 :::
 
 ::: answer exr:mak-best-rinse

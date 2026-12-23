@@ -1,0 +1,8 @@
+"constants, 1/h": "hằng số, 1/h"
+"1 and 10": "1 và 10"
+"10 and 1": "10 và 1"
+"1 and 1": "1 và 1"
+"1 and 100": "1 và 100"
+"waits as A": "đợi ở dạng A"
+"waits as B": "đợi ở dạng B"
+"Four rows of bars, each with the wait as A and then the wait as B. For 1 and 10 per hour the row is 1 hour and 0.1 hours long, for 10 and 1 it is 0.1 and 1. Both are 1.1 hours. For 1 and 1 it is 2 hours, and for 1 and 100 it is 1.01 hours.": "Bốn hàng thanh ngang, mỗi hàng có lần đợi ở dạng A rồi đến lần đợi ở dạng B. Với 1 và 10 mỗi giờ, hàng gồm 1 giờ và 0,1 giờ, với 10 và 1 thì là 0,1 và 1. Cả hai đều dài 1,1 giờ. Với 1 và 1 là 2 giờ, và với 1 và 100 là 1,01 giờ."

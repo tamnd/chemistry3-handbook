@@ -45,11 +45,11 @@ Một cái cốc giữ lại 0,5 mL dung dịch trên thành. Bạn tráng nó b
 :::
 
 ::: exercise exr:mak-two-boxes {level=2 kind=context views=true}
-Hãy vẽ hai cái hộp to bằng nhau. Trong hộp thứ nhất là dung dịch gốc sodium chloride 0,150 mol/L, và trong hộp thứ hai là dung dịch 0,0150 mol/L pha từ đó. Hãy vẽ mười ion natri vào hộp thứ nhất, rồi vẽ mọi thứ phải đi kèm với chúng. Hãy nói bằng lời xem mỗi hộp phải có bao nhiêu nước. Một người bạn vẽ hộp thứ hai to gấp mười lần, với mười ion natri ở trong. Hình của bạn ấy có sai không?
+Hãy vẽ hai cái hộp to bằng nhau. Trong hộp thứ nhất là dung dịch gốc sodium chloride 0,150 mol/L, và trong hộp thứ hai là dung dịch 0,0150 mol/L pha từ đó. Hãy vẽ mười ion sodium vào hộp thứ nhất, rồi vẽ mọi thứ phải đi kèm với chúng. Hãy nói bằng lời xem mỗi hộp phải có bao nhiêu nước. Một người bạn vẽ hộp thứ hai to gấp mười lần, với mười ion sodium ở trong. Hình của bạn ấy có sai không?
 :::
 
 ::: exercise exr:mak-five-blues {level=2 kind=data}
-Từ một dung dịch gốc của phẩm màu xanh, người ta pha năm bình 100 mL, với 2, 4, 6, 8 và 10 mL dung dịch gốc, rồi thêm nước đến vạch. Một cảm biến ánh sáng cho một con số với mỗi màu xanh. Phẩm màu gấp đôi thì con số gấp đôi. Năm con số là 0,121; 0,239; 0,301; 0,482 và 0,599, như trong @fig:mak-problem-series. Chúng được nghĩ ra cho bài này. Bình nào sai? Thật ra trong đó có bao nhiêu dung dịch gốc? Một trong hai cái lỡ sau đây giải thích được: đọc nhầm pipette, hoặc thêm nước quá vạch. Cái nào thì không thể?
+Từ một dung dịch gốc của phẩm màu xanh, người ta pha năm bình 100 mL, với 2, 4, 6, 8 và 10 mL dung dịch gốc, rồi thêm nước đến vạch. Một cảm biến ánh sáng cho một con số với mỗi màu xanh. Phẩm màu gấp đôi thì con số gấp đôi. Năm con số là 0,121; 0,239; 0,301; 0,482 và 0,599, như trong @fig:mak-problem-series. Chúng được nghĩ ra cho bài này. Bình nào sai? Thật ra trong đó có bao nhiêu dung dịch gốc? Một trong hai cái lỡ tay sau đây giải thích được: đọc nhầm pipette, hoặc thêm nước quá vạch. Cái nào thì không thể?
 :::
 
 ::: figure fig:mak-problem-series {fig=f2-05-problem-series width=0.8}
@@ -61,7 +61,7 @@ Một bình 250 mL được thêm nước đến vạch ở 35 °C và lật mư
 :::
 
 ::: exercise exr:mak-dry-for-blue {level=2 kind=computation}
-Bạn cần 250 mL dung dịch copper(II) sulfate 0,0500 mol/L. Bạn làm phép tính với tinh thể, $\ce{CuSO4.5H2O}$, 249,7 g/mol. Nhưng thứ bột trong lọ là muối khan, 159,6 g/mol, và khi bình đã đầy bạn mới thấy điều đó. Bạn có nồng độ nào? Ở trang đầu của chương, cái lỡ đi theo chiều ngược lại. Vì sao cái lỡ của bạn dễ sửa hơn, và bạn sửa thế nào?
+Bạn cần 250 mL dung dịch copper(II) sulfate 0,0500 mol/L. Bạn làm phép tính với tinh thể, $\ce{CuSO4.5H2O}$, 249,7 g/mol. Nhưng thứ bột trong lọ là muối khan, 159,6 g/mol, và khi bình đã đầy bạn mới thấy điều đó. Bạn có nồng độ nào? Ở trang đầu của chương, cái lỡ tay đi theo chiều ngược lại. Vì sao cái lỡ tay của bạn dễ sửa hơn, và bạn sửa thế nào?
 :::
 
 ::: exercise exr:mak-wet-bottle {level=2 kind=context views=true}
