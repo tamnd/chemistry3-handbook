@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.78pt" height="234.27pt" viewBox="0 0 375.78 234.27">
 <!-- figure o1-13-alcohols-boil from figs/O1/o1-13-alcohols-boil.py, function alcohols_boil; fig:oxy-boil -->
-<metadata id="m3-figure">{"name": "o1-13-alcohols-boil", "source": "figs/O1/o1-13-alcohols-boil.py", "function": "alcohols_boil", "labels": ["fig:oxy-boil"], "sha256": "1453a275aec46e15b68ffb9500e04865a7ddfcc485a6206c87e2f2029934551f", "kind": "graph", "alt": "A graph of the boiling point in degrees Celsius over the molar mass from 20 to 170 grams per mole. The curve of the alcohols runs from 65 degrees for methanol to 232 degrees for decan-1-ol. The curve of the alkanes runs below it from minus 89 to 195 degrees, and four ethers lie on it. The gap is marked as 120 degrees at ethanol and as 37 degrees at decan-1-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-alcohols-boil", "source": "figs/O1/o1-13-alcohols-boil.py", "function": "alcohols_boil", "labels": ["fig:oxy-boil"], "sha256": "d95f40017a8939931ebeb3ec2815211223b888d917329bdf5566b987ab5de78d", "kind": "graph", "alt": "A graph of the boiling point in degrees Celsius over the molar mass from 20 to 170 grams per mole. The curve of the alcohols runs from 65 degrees for methanol to 232 degrees for decan-1-ol. The curve of the alkanes runs below it from minus 89 to 195 degrees, and four ethers lie on it. The gap is marked as 120 degrees at ethanol and as 37 degrees at decan-1-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

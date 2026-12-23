@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.47pt" height="147.67pt" viewBox="0 0 378.47 147.67">
 <!-- figure o1-13-problem-three-openings from figs/O1/o1-13-problem-three-openings.py, function three_openings; fig:oxy-problem-three -->
-<metadata id="m3-figure">{"name": "o1-13-problem-three-openings", "source": "figs/O1/o1-13-problem-three-openings.py", "function": "three_openings", "labels": ["fig:oxy-problem-three"], "sha256": "cde39de9135df85ca2b91b057de08a2864b4084651b1941e34e84f82608f9596", "kind": "mechanism", "alt": "Three drawings of the ring with a proton on its oxygen atom. A: a methoxide ion comes from below to the branched carbon atom. B: a methanol molecule comes from below to the branched carbon atom. C: a methanol molecule comes to the branched carbon atom from above, from the side of the ring oxygen atom. In all three the bond between this carbon atom and the ring oxygen atom breaks."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-problem-three-openings", "source": "figs/O1/o1-13-problem-three-openings.py", "function": "three_openings", "labels": ["fig:oxy-problem-three"], "sha256": "460f1a0037bdce49e5304f2f85d517112d5e7e6066bb034a4390732c0c4bdd51", "kind": "mechanism", "alt": "Three drawings of the ring with a proton on its oxygen atom. A: a methoxide ion comes from below to the branched carbon atom. B: a methanol molecule comes from below to the branched carbon atom. C: a methanol molecule comes to the branched carbon atom from above, from the side of the ring oxygen atom. In all three the bond between this carbon atom and the ring oxygen atom breaks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-10-three-views-orange-gone from figs/O1/o1-10-three-views-orange-gone.py, function three_views; fig:alk-three-views -->
-<metadata id="m3-figure">{"name": "o1-10-three-views-orange-gone", "source": "figs/O1/o1-10-three-views-orange-gone.py", "function": "three_views", "labels": ["fig:alk-three-views"], "sha256": "dd9207ab12e317f1fcced450d405655e000083da5aa30c2b2c1a4db1d03d6035", "kind": "three-views", "alt": "Three views of one test. What you see: a tube with an orange liquid, an arrow, and the same tube with a clear liquid. What the particles do: above, two molecules of ethene and two of bromine; below, two larger molecules, each with two carbon atoms, four hydrogen atoms and two bromine atoms. What the symbols say: C2H4 plus Br2 gives C2H4Br2."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-three-views-orange-gone", "source": "figs/O1/o1-10-three-views-orange-gone.py", "function": "three_views", "labels": ["fig:alk-three-views"], "sha256": "3a66a1020876c6fc720d9c28d5670eeb62bbbaaa75400156b0b102ad82a2f9c7", "kind": "three-views", "alt": "Three views of one test. What you see: a tube with an orange liquid, an arrow, and the same tube with a clear liquid. What the particles do: above, two molecules of ethene and two of bromine; below, two larger molecules, each with two carbon atoms, four hydrogen atoms and two bromine atoms. What the symbols say: C2H4 plus Br2 gives C2H4Br2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

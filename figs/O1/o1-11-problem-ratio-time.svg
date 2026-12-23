@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-11-problem-ratio-time from figs/O1/o1-11-problem-ratio-time.py, function ratio_time; fig:cjg-problem-time -->
-<metadata id="m3-figure">{"name": "o1-11-problem-ratio-time", "source": "figs/O1/o1-11-problem-ratio-time.py", "function": "ratio_time", "labels": ["fig:cjg-problem-time"], "sha256": "a54cde1f5483f0c54f4f724c3b54f6bd2e5b44694ba59e2b3886bd71c298b6cc", "kind": "graph", "alt": "The share of the near product in percent against the time in hours. It begins at 72, is 48 after 3 hours, 36 after 6 hours, 30 after 9 hours, 27 after 12 hours, and stays at 24 after a day."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-problem-ratio-time", "source": "figs/O1/o1-11-problem-ratio-time.py", "function": "ratio_time", "labels": ["fig:cjg-problem-time"], "sha256": "4bd102e466871dc59e306209252ddb15addb5ff91d11a1c9e3e40f51292ed619", "kind": "graph", "alt": "The share of the near product in percent against the time in hours. It begins at 72, is 48 after 3 hours, 36 after 6 hours, 30 after 9 hours, 27 after 12 hours, and stays at 24 after a day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

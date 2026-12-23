@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-12-oil-in-light-and-dark from figs/O1/o1-12-oil-in-light-and-dark.py, function oil; fig:rad-oil-light -->
-<metadata id="m3-figure">{"name": "o1-12-oil-in-light-and-dark", "source": "figs/O1/o1-12-oil-in-light-and-dark.py", "function": "oil", "labels": ["fig:rad-oil-light"], "sha256": "108ba80a41b99bb276db77a471e0896d70a0ed3e846d232e7bd22f81d272fbc3", "kind": "graph", "alt": "Four bars. In light and a clear bottle the oil has 56 and 44 milliequivalents of peroxide for each kilogram after six months. In the dark and a brown bottle it has 23 and 20. A dashed line at 10 marks the limit for food, and all four bars are above it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-oil-in-light-and-dark", "source": "figs/O1/o1-12-oil-in-light-and-dark.py", "function": "oil", "labels": ["fig:rad-oil-light"], "sha256": "897de4547c251113b6fe85c092dcac952cb78dd5ccf06b80bd1256d1932e5c4a", "kind": "graph", "alt": "Four bars. In light and a clear bottle the oil has 56 and 44 milliequivalents of peroxide for each kilogram after six months. In the dark and a brown bottle it has 23 and 20. A dashed line at 10 marks the limit for food, and all four bars are above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

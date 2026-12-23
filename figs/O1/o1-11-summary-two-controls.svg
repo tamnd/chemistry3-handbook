@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure o1-11-summary-two-controls from figs/O1/o1-11-summary-two-controls.py, function summary; fig:cjg-summary -->
-<metadata id="m3-figure">{"name": "o1-11-summary-two-controls", "source": "figs/O1/o1-11-summary-two-controls.py", "function": "summary", "labels": ["fig:cjg-summary"], "sha256": "481de01abad6c7485ed39f20837ec25b0878a7a30f38cfea64a0cc094709b87f", "kind": "drawing", "alt": "A map. A row of double and single bonds leads to two boxes. First: a proton makes a cation with the charge at two places; cold gives the near product by the lower hill, warm gives the far product by the lower valley. Second: the longer the row, the smaller the step, and from about eight on a colour."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-summary-two-controls", "source": "figs/O1/o1-11-summary-two-controls.py", "function": "summary", "labels": ["fig:cjg-summary"], "sha256": "9e6a8cd1dff6322a88dc74a3e15c93183dcaee13101645034d220de2bda8bb89", "kind": "drawing", "alt": "A map. A row of double and single bonds leads to two boxes. First: a proton makes a cation with the charge at two places; cold gives the near product by the lower hill, warm gives the far product by the lower valley. Second: the longer the row, the smaller the step, and from about eight on a colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

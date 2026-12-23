@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-12-quiet-radical from figs/O1/o1-12-quiet-radical.py, function quiet; fig:rad-quiet -->
-<metadata id="m3-figure">{"name": "o1-12-quiet-radical", "source": "figs/O1/o1-12-quiet-radical.py", "function": "quiet", "labels": ["fig:rad-quiet"], "sha256": "9b14620d935789be96609ec372e1862dc281a6a2c32a7d8d033744ad06df802f", "kind": "molecule-3d", "alt": "Two ball models with clouds above and below the atoms. Left, a small radical: one pair of large clouds at its oxygen atom. Right, a ring with an oxygen atom at each side: smaller clouds at the oxygen atom and at four atoms of the ring, and little ones at the others."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-quiet-radical", "source": "figs/O1/o1-12-quiet-radical.py", "function": "quiet", "labels": ["fig:rad-quiet"], "sha256": "f0b47d626a6f721153f79831e93d88985721d800797fc3b63d3c778347a515a0", "kind": "molecule-3d", "alt": "Two ball models with clouds above and below the atoms. Left, a small radical: one pair of large clouds at its oxygen atom. Right, a ring with an oxygen atom at each side: smaller clouds at the oxygen atom and at four atoms of the ring, and little ones at the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

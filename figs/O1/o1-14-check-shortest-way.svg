@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure o1-14-check-shortest-way from figs/O1/o1-14-check-shortest-way.py, function check_shortest_way; fig:map-check-way -->
-<metadata id="m3-figure">{"name": "o1-14-check-shortest-way", "source": "figs/O1/o1-14-check-shortest-way.py", "function": "check_shortest_way", "labels": ["fig:map-check-way"], "sha256": "95f2d20b6f4ed98138fd9efbfb8c2d559cab9e557610cae84fbf0b1765b814a1", "kind": "drawing", "alt": "Three rows. a: from alkyne to epoxide. b: from alcohol to alkane. c: from alkane to a molecule with C=O. Between the two boxes of each row there is an arrow of dashes with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-check-shortest-way", "source": "figs/O1/o1-14-check-shortest-way.py", "function": "check_shortest_way", "labels": ["fig:map-check-way"], "sha256": "6120cf265b965e8b96ee3d2a0bcc83e122ead77ca91b045e51072c9df9854f4a", "kind": "drawing", "alt": "Three rows. a: from alkyne to epoxide. b: from alcohol to alkane. c: from alkane to a molecule with C=O. Between the two boxes of each row there is an arrow of dashes with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-12-lab-four-bands from figs/O1/o1-12-lab-four-bands.py, function lab_four_bands; fig:rad-lab-places -->
-<metadata id="m3-figure">{"name": "o1-12-lab-four-bands", "source": "figs/O1/o1-12-lab-four-bands.py", "function": "lab_four_bands", "labels": ["fig:rad-lab-places"], "sha256": "26eb82761294308aeb630562ff948abfdcf9e9ed50897c8195630219bf2effff", "kind": "drawing", "alt": "Four places with four rubber bands each. On the sill of a sunny window: four bands lie open, and four lie beside them under a sheet of paper. In a dark drawer: four bands lie open, and four are in a closed jar. Only the first place has light. The first two are warm by day. The jar has no fresh air."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-lab-four-bands", "source": "figs/O1/o1-12-lab-four-bands.py", "function": "lab_four_bands", "labels": ["fig:rad-lab-places"], "sha256": "73cff8c5a19cf7c28298a130ef7814a3746644a4a0ecd2610f51513a1e44ed38", "kind": "drawing", "alt": "Four places with four rubber bands each. On the sill of a sunny window: four bands lie open, and four lie beside them under a sheet of paper. In a dark drawer: four bands lie open, and four are in a closed jar. Only the first place has light. The first two are warm by day. The jar has no fresh air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

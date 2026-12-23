@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o1-11-take-the-end-hydrogen from figs/O1/o1-11-take-the-end-hydrogen.py, function take; fig:cjg-take-hydrogen -->
-<metadata id="m3-figure">{"name": "o1-11-take-the-end-hydrogen", "source": "figs/O1/o1-11-take-the-end-hydrogen.py", "function": "take", "labels": ["fig:cjg-take-hydrogen"], "sha256": "a6c11f528d64f33ef6c1232c9e88414c4b4b0966b30a6763b808ec88811fee74", "kind": "mechanism", "alt": "The amide ion with an arrow from a lone pair to the end hydrogen of ethyne, and an arrow from the bond of this hydrogen to carbon. Then ammonia and the ethynide ion with a lone pair and a minus sign on the end carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-take-the-end-hydrogen", "source": "figs/O1/o1-11-take-the-end-hydrogen.py", "function": "take", "labels": ["fig:cjg-take-hydrogen"], "sha256": "8d443e2a00b417637d5c91dad3031cec8df30379416ebc7f8372907b7b2baa9a", "kind": "mechanism", "alt": "The amide ion with an arrow from a lone pair to the end hydrogen of ethyne, and an arrow from the bond of this hydrogen to carbon. Then ammonia and the ethynide ion with a lone pair and a minus sign on the end carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

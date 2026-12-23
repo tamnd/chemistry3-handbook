@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.6pt" height="230.47pt" viewBox="0 0 372.6 230.47">
 <!-- figure o1-10-cation-chooser from figs/O1/o1-10-cation-chooser.py, function chooser; fig:alk-cation-chooser -->
-<metadata id="m3-figure">{"name": "o1-10-cation-chooser", "source": "figs/O1/o1-10-cation-chooser.py", "function": "chooser", "labels": ["fig:alk-cation-chooser"], "sha256": "ebd499d08bab67fd85907499458f7a4d620e83875f3d9a342a66b201afdbf299", "kind": "drawing", "alt": "A table with three rows. Propene gives a secondary cation when the proton goes to the end and a primary cation when it goes to the middle. 2-Methylpropene gives a tertiary or a primary cation. 2-Methylbut-2-ene gives a tertiary or a secondary cation."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-cation-chooser", "source": "figs/O1/o1-10-cation-chooser.py", "function": "chooser", "labels": ["fig:alk-cation-chooser"], "sha256": "dc606f715cf374f51bc1ec70f5b42e516f4ce85353b5a3d697fcfbab16690d25", "kind": "drawing", "alt": "A table with three rows. Propene gives a secondary cation when the proton goes to the end and a primary cation when it goes to the middle. 2-Methylpropene gives a tertiary or a primary cation. 2-Methylbut-2-ene gives a tertiary or a secondary cation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

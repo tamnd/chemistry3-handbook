@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-12-gomberg-1900 from figs/O1/o1-12-gomberg-1900.py, function gomberg; fig:rad-gomberg -->
-<metadata id="m3-figure">{"name": "o1-12-gomberg-1900", "source": "figs/O1/o1-12-gomberg-1900.py", "function": "gomberg", "labels": ["fig:rad-gomberg"], "sha256": "44d827e31c5f3f422314554ba62dac0ae100d4d886e86c1e854ad1e415cb7e9a", "kind": "story", "alt": "Three pictures. First: the molecule he looked for, two carbon atoms with three benzene rings each. Second: a closed flask with a yellow solution. Third: a flask that is open to the air, with a solution without colour. The drawing of one carbon with three rings and one dot stands beside the yellow flask."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-gomberg-1900", "source": "figs/O1/o1-12-gomberg-1900.py", "function": "gomberg", "labels": ["fig:rad-gomberg"], "sha256": "c07f3d132a7c07fb8321b3e362aa933d3be928c4fc48ca223c5777fecf6ee641", "kind": "story", "alt": "Three pictures. First: the molecule he looked for, two carbon atoms with three benzene rings each. Second: a closed flask with a yellow solution. Third: a flask that is open to the air, with a solution without colour. The drawing of one carbon with three rings and one dot stands beside the yellow flask."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

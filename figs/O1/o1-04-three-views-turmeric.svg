@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.89pt" viewBox="0 0 378.07 131.89">
 <!-- figure o1-04-three-views-turmeric from figs/O1/o1-04-three-views-turmeric.py, function three_views; fig:psh-three-views -->
-<metadata id="m3-figure">{"name": "o1-04-three-views-turmeric", "source": "figs/O1/o1-04-three-views-turmeric.py", "function": "three_views", "labels": ["fig:psh-three-views"], "sha256": "3c970dc492cbf05ccdd95758de416dd8f315cd3a741deb5ead0dd619e3378114", "kind": "three-views", "alt": "Three views of the red colour. What you see: a yellow strip with a red field where the soap was. What the particles do: above, three yellow molecules of the dye with a proton each and three hydroxide ions; below, three red ions of the dye with no proton there and three water molecules. What the symbols say: the dye, HX, and OH minus become the ion X minus and H2O."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-three-views-turmeric", "source": "figs/O1/o1-04-three-views-turmeric.py", "function": "three_views", "labels": ["fig:psh-three-views"], "sha256": "155da06d3baef723ac276c183ac3d0dd7e73c2c582a20b683afabef18bcadaa8", "kind": "three-views", "alt": "Three views of the red colour. What you see: a yellow strip with a red field where the soap was. What the particles do: above, three yellow molecules of the dye with a proton each and three hydroxide ions; below, three red ions of the dye with no proton there and three water molecules. What the symbols say: the dye, HX, and OH minus become the ion X minus and H2O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

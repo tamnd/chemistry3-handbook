@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-08-answer-six-exchanges from figs/O1/o1-08-answer-six-exchanges.py, function answer_six; fig:sub-answer-six -->
-<metadata id="m3-figure">{"name": "o1-08-answer-six-exchanges", "source": "figs/O1/o1-08-answer-six-exchanges.py", "function": "answer_six", "labels": ["fig:sub-answer-six"], "sha256": "15cd3bf128aadb9ccc61195bcab841ec8964fa4f6abdacb96e7a1d0a7d06e67c", "kind": "structure", "alt": "Seven products. A: 1-iodobutane. B: 2-methylbutanenitrile, (R). C: octan-2-ol, (S). D: a ring of six with a methyl group and SCH3 at opposite corners, on opposite sides, trans. E: both hands of 3-methylhexan-3-ol, with a little more of (R). F: the ion CH3NH3 plus."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-answer-six-exchanges", "source": "figs/O1/o1-08-answer-six-exchanges.py", "function": "answer_six", "labels": ["fig:sub-answer-six"], "sha256": "5da244649fbc96b18366051428e63420ff5b95c4fd7b2c1cf273203e83bbbd76", "kind": "structure", "alt": "Seven products. A: 1-iodobutane. B: 2-methylbutanenitrile, (R). C: octan-2-ol, (S). D: a ring of six with a methyl group and SCH3 at opposite corners, on opposite sides, trans. E: both hands of 3-methylhexan-3-ol, with a little more of (R). F: the ion CH3NH3 plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

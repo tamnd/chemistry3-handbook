@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure o1-08-answer-three-exchanges from figs/O1/o1-08-answer-three-exchanges.py, function answer_three; fig:sub-answer-three -->
-<metadata id="m3-figure">{"name": "o1-08-answer-three-exchanges", "source": "figs/O1/o1-08-answer-three-exchanges.py", "function": "answer_three", "labels": ["fig:sub-answer-three"], "sha256": "6548891149bb8d007b2b4d673eeee6e18f5bc4aa95f5294b4b878644b02aaf67", "kind": "drawing", "alt": "Left, the hydroxide ion comes to the carbon atom from the side away from bromine, with one arrow from the pair of oxygen to carbon and one from the C-Br bond to bromine. In the middle, in square brackets, oxygen and bromine are both bound with dashed lines and the three other groups stand upright. Right, OH is on the left, the three groups have folded to the right, and the bromide ion has left."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-answer-three-exchanges", "source": "figs/O1/o1-08-answer-three-exchanges.py", "function": "answer_three", "labels": ["fig:sub-answer-three"], "sha256": "3db79a5ff81d5a250555c8011a802a38a8d0be70bd05f7fa79e7d2af9686e9a1", "kind": "drawing", "alt": "Left, the hydroxide ion comes to the carbon atom from the side away from bromine, with one arrow from the pair of oxygen to carbon and one from the C-Br bond to bromine. In the middle, in square brackets, oxygen and bromine are both bound with dashed lines and the three other groups stand upright. Right, OH is on the left, the three groups have folded to the right, and the bromide ion has left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.55pt" height="122.47pt" viewBox="0 0 360.55 122.47">
 <!-- figure o1-08-check-which-solvent from figs/O1/o1-08-check-which-solvent.py, function check_which_solvent; fig:sub-check-solvent -->
-<metadata id="m3-figure">{"name": "o1-08-check-which-solvent", "source": "figs/O1/o1-08-check-which-solvent.py", "function": "check_which_solvent", "labels": ["fig:sub-check-solvent"], "sha256": "3aef20551761035a21121183adc80bf6558c441669d5442d2127c652a47baf63", "kind": "drawing", "alt": "A table with three rows. A: 2-bromo-2-methylpropane and the solvent itself, in ethanol with 10 or with 50 percent water. B: bromomethane and cyanide ions, in methanol or in ethanenitrile. C: bromomethane and hydroxide ions, in ethanol with 20 or with 40 percent water."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-which-solvent", "source": "figs/O1/o1-08-check-which-solvent.py", "function": "check_which_solvent", "labels": ["fig:sub-check-solvent"], "sha256": "f1ad3fa9bf91ad5991c6665f089a17d3043f27f957024e60bebda80b330f668f", "kind": "drawing", "alt": "A table with three rows. A: 2-bromo-2-methylpropane and the solvent itself, in ethanol with 10 or with 50 percent water. B: bromomethane and cyanide ions, in methanol or in ethanenitrile. C: bromomethane and hydroxide ions, in ethanol with 20 or with 40 percent water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

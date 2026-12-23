@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-13-three-ways-out from figs/O1/o1-13-three-ways-out.py, function three_ways_out; fig:oxy-three-ways -->
-<metadata id="m3-figure">{"name": "o1-13-three-ways-out", "source": "figs/O1/o1-13-three-ways-out.py", "function": "three_ways_out", "labels": ["fig:oxy-three-ways"], "sha256": "57a31f213736dea9b6b650a692df4e4f9016827dd61f082236fca009d212de6b", "kind": "structure", "alt": "Three lines. A proton turns the OH of butan-1-ol into a group with two hydrogen atoms and a plus sign, and water leaves. Tosyl chloride turns it into a tosylate with a sulfur atom and a ring, and the ion of a sulfonic acid leaves. Phosphorus tribromide puts a phosphorus atom with two bromine atoms on the oxygen atom, and an ion with oxygen and phosphorus leaves. The part that leaves is marked."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-three-ways-out", "source": "figs/O1/o1-13-three-ways-out.py", "function": "three_ways_out", "labels": ["fig:oxy-three-ways"], "sha256": "7497c10aee308cf54d22add4aa1d54a6079335894bafa48c865127336d0f5442", "kind": "structure", "alt": "Three lines. A proton turns the OH of butan-1-ol into a group with two hydrogen atoms and a plus sign, and water leaves. Tosyl chloride turns it into a tosylate with a sulfur atom and a ring, and the ion of a sulfonic acid leaves. Phosphorus tribromide puts a phosphorus atom with two bromine atoms on the oxygen atom, and an ion with oxygen and phosphorus leaves. The part that leaves is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

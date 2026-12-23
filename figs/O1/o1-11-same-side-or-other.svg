@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-11-same-side-or-other from figs/O1/o1-11-same-side-or-other.py, function sides; fig:cjg-same-side -->
-<metadata id="m3-figure">{"name": "o1-11-same-side-or-other", "source": "figs/O1/o1-11-same-side-or-other.py", "function": "sides", "labels": ["fig:cjg-same-side"], "sha256": "519701b8934598d1411246c0d0d23efb84d14b48fc39abfe380a82c3bdc75fa5", "kind": "structure", "alt": "Hex-3-yne in the middle. An arrow to the left, hydrogen on a tired metal, leads to (Z)-hex-3-ene with both chains on one side. An arrow to the right, a metal dissolved in ammonia, leads to (E)-hex-3-ene with the chains on two sides."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-same-side-or-other", "source": "figs/O1/o1-11-same-side-or-other.py", "function": "sides", "labels": ["fig:cjg-same-side"], "sha256": "510ea50fa0fecbe4da1aa0e9d1c626c39b39607ea4ba11b3135b9b109c4eed33", "kind": "structure", "alt": "Hex-3-yne in the middle. An arrow to the left, hydrogen on a tired metal, leads to (Z)-hex-3-ene with both chains on one side. An arrow to the right, a metal dissolved in ammonia, leads to (E)-hex-3-ene with the chains on two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

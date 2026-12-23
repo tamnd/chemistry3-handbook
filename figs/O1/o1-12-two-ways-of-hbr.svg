@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-12-two-ways-of-hbr from figs/O1/o1-12-two-ways-of-hbr.py, function two_ways_of_hbr; fig:rad-two-ways-hbr -->
-<metadata id="m3-figure">{"name": "o1-12-two-ways-of-hbr", "source": "figs/O1/o1-12-two-ways-of-hbr.py", "function": "two_ways_of_hbr", "labels": ["fig:rad-two-ways-hbr"], "sha256": "f00dbc79db6c62f631d22ec9eaca4c1757f3dd294e8af22672b3b11d089cb314", "kind": "drawing", "alt": "Two rows that begin with propene. Upper row: a proton comes first and goes to the end carbon, which leaves a secondary cation; then bromide goes to the middle, and the product is 2-bromopropane. Lower row: a bromine atom comes first and goes to the end carbon, which leaves a secondary radical; then hydrogen goes to the middle, and the product is 1-bromopropane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-two-ways-of-hbr", "source": "figs/O1/o1-12-two-ways-of-hbr.py", "function": "two_ways_of_hbr", "labels": ["fig:rad-two-ways-hbr"], "sha256": "b9709cebe861f89b47a887a76da7ceb91c60432dd349fe9e8ab90efac96fbdc3", "kind": "drawing", "alt": "Two rows that begin with propene. Upper row: a proton comes first and goes to the end carbon, which leaves a secondary cation; then bromide goes to the middle, and the product is 2-bromopropane. Lower row: a bromine atom comes first and goes to the end carbon, which leaves a secondary radical; then hydrogen goes to the middle, and the product is 1-bromopropane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

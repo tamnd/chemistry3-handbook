@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-11-one-long-cloud from figs/O1/o1-11-one-long-cloud.py, function cloud; fig:cjg-one-long-cloud -->
-<metadata id="m3-figure">{"name": "o1-11-one-long-cloud", "source": "figs/O1/o1-11-one-long-cloud.py", "function": "cloud", "labels": ["fig:cjg-one-long-cloud"], "sha256": "26f242e9ce5b95fdd75ff94c54ccd099abdb3a0c9c61025937691e7c7c087b9c", "kind": "orbital", "alt": "Buta-1,3-diene twice, a flat zigzag of four carbon atoms with a ball above and a ball below each. On the left all balls above have one colour. On the right the balls of the third and fourth atom have changed their colours, so there is a break in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-one-long-cloud", "source": "figs/O1/o1-11-one-long-cloud.py", "function": "cloud", "labels": ["fig:cjg-one-long-cloud"], "sha256": "f5903fa5d161a6e1b1812b7becee1a1ef43eb704d96d91eb52f0f45e1beefe37", "kind": "orbital", "alt": "Buta-1,3-diene twice, a flat zigzag of four carbon atoms with a ball above and a ball below each. On the left all balls above have one colour. On the right the balls of the third and fourth atom have changed their colours, so there is a break in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

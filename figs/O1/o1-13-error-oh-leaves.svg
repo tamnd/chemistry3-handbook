@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="109.52pt" viewBox="0 0 348.56 109.52">
 <!-- figure o1-13-error-oh-leaves from figs/O1/o1-13-error-oh-leaves.py, function error_oh_leaves; fig:oxy-error -->
-<metadata id="m3-figure">{"name": "o1-13-error-oh-leaves", "source": "figs/O1/o1-13-error-oh-leaves.py", "function": "error_oh_leaves", "labels": ["fig:oxy-error"], "sha256": "42d54d52c1e6cad22889b932ee81e5f7b62310a3bc3291fcf3b36e3e04c1e4c8", "kind": "mechanism", "alt": "A wrong drawing. A red arrow goes from a bromide ion to the carbon atom of ethanol, and another one from the bond between carbon and oxygen to the oxygen atom. On the right stand bromoethane and a hydroxide ion, with a dashed ring round the hydroxide ion. The reaction arrow is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-error-oh-leaves", "source": "figs/O1/o1-13-error-oh-leaves.py", "function": "error_oh_leaves", "labels": ["fig:oxy-error"], "sha256": "599921905389baf98b9a336a04b5e3d9b571dd72ffb15cc78f6665de184e16bf", "kind": "mechanism", "alt": "A wrong drawing. A red arrow goes from a bromide ion to the carbon atom of ethanol, and another one from the bond between carbon and oxygen to the oxygen atom. On the right stand bromoethane and a hydroxide ion, with a dashed ring round the hydroxide ion. The reaction arrow is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

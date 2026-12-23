@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-13-vinegar-from-wine from figs/O1/o1-13-vinegar-from-wine.py, function vinegar_from_wine; fig:oxy-vinegar -->
-<metadata id="m3-figure">{"name": "o1-13-vinegar-from-wine", "source": "figs/O1/o1-13-vinegar-from-wine.py", "function": "vinegar_from_wine", "labels": ["fig:oxy-vinegar"], "sha256": "95acef42b3b717e8127256b97f63e06ca871af5fa8807836530d42745a8a4c00", "kind": "drawing", "alt": "Three steps that go up to the right. On the lowest one stands a glass of wine beside ethanol. On the middle one is ethanal. On the top one stands a bottle of vinegar beside ethanoic acid. In each molecule the carbon atom with the oxygen is marked, and the group CH3 stays the same."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-vinegar-from-wine", "source": "figs/O1/o1-13-vinegar-from-wine.py", "function": "vinegar_from_wine", "labels": ["fig:oxy-vinegar"], "sha256": "81aef6fc28b6f8c9e0079aea27c73f009566405eb730bcd32ab334acac673c05", "kind": "drawing", "alt": "Three steps that go up to the right. On the lowest one stands a glass of wine beside ethanol. On the middle one is ethanal. On the top one stands a bottle of vinegar beside ethanoic acid. In each molecule the carbon atom with the oxygen is marked, and the group CH3 stays the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

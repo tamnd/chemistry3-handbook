@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o1-10-margarine-story from figs/O1/o1-10-margarine-story.py, function story; fig:alk-margarine -->
-<metadata id="m3-figure">{"name": "o1-10-margarine-story", "source": "figs/O1/o1-10-margarine-story.py", "function": "story", "labels": ["fig:alk-margarine"], "sha256": "7f470db88439f30c1c55f47067899535b7b260ba7e7a547d417353eba9fa3336", "kind": "drawing", "alt": "Above, left: a drop of oil and a chain that is bent at a Z double bond. An arrow with the word hydrogen leads to a block of fat with two chains: one without a double bond and one that is straight although it has a double bond, the E form. Below, two dates: 2015, no longer recognised as safe in food, and 1 January 2021, the last date for the makers."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-margarine-story", "source": "figs/O1/o1-10-margarine-story.py", "function": "story", "labels": ["fig:alk-margarine"], "sha256": "25347cb0728f9df3c25cfaeec0b8b3cec8d5c893bdbcfd7ee863c97876560782", "kind": "drawing", "alt": "Above, left: a drop of oil and a chain that is bent at a Z double bond. An arrow with the word hydrogen leads to a block of fat with two chains: one without a double bond and one that is straight although it has a double bond, the E form. Below, two dates: 2015, no longer recognised as safe in food, and 1 January 2021, the last date for the makers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

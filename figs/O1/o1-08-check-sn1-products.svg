@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o1-08-check-sn1-products from figs/O1/o1-08-check-sn1-products.py, function check_products; fig:sub-check-products -->
-<metadata id="m3-figure">{"name": "o1-08-check-sn1-products", "source": "figs/O1/o1-08-check-sn1-products.py", "function": "check_products", "labels": ["fig:sub-check-products"], "sha256": "8d74b102e4914b268f4d81431ad32d3b81e9096e4ae042a8860c970416eeefdb", "kind": "structure", "alt": "A bromide with one hand: a chain of six carbon atoms with bromine and a methyl group at the third one. Then three alcohols. A has OH in the place of bromine, with the other hand; B has it with the same hand; C has OH at the second carbon atom of the chain, and only a methyl group and hydrogen at the third one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-check-sn1-products", "source": "figs/O1/o1-08-check-sn1-products.py", "function": "check_products", "labels": ["fig:sub-check-products"], "sha256": "7c02380729ea886ce44b42c3449a437ce3bda6fb5e2f46059c1bb239e342c5e6", "kind": "structure", "alt": "A bromide with one hand: a chain of six carbon atoms with bromine and a methyl group at the third one. Then three alcohols. A has OH in the place of bromine, with the other hand; B has it with the same hand; C has OH at the second carbon atom of the chain, and only a methyl group and hydrogen at the third one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

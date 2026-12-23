@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o1-13-is-it-what-i-made from figs/O1/o1-13-is-it-what-i-made.py, function three_questions; fig:oxy-three-questions -->
-<metadata id="m3-figure">{"name": "o1-13-is-it-what-i-made", "source": "figs/O1/o1-13-is-it-what-i-made.py", "function": "three_questions", "labels": ["fig:oxy-three-questions"], "sha256": "9a2a467804bcc338c5a293b17c7e50d852193f338485e8f6980db95a0307ca1c", "kind": "apparatus", "alt": "Three panels. 1, is the start gone: a plate with three lanes. 2, is it one substance: a thin tube with powder beside a thermometer. 3, is it the right substance: two powders, the product and a known sample, that are mixed before the melting point is taken."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-is-it-what-i-made", "source": "figs/O1/o1-13-is-it-what-i-made.py", "function": "three_questions", "labels": ["fig:oxy-three-questions"], "sha256": "f4ec6c305731dd324cab8ce2130dbb597b46ff69a626afa37928ce63f13a7210", "kind": "apparatus", "alt": "Three panels. 1, is the start gone: a plate with three lanes. 2, is it one substance: a thin tube with powder beside a thermometer. 3, is it the right substance: two powders, the product and a known sample, that are mixed before the melting point is taken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

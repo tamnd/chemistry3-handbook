@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-11-answer-build-on-paper from figs/O1/o1-11-answer-build-on-paper.py, function cut; fig:cjg-answer-build -->
-<metadata id="m3-figure">{"name": "o1-11-answer-build-on-paper", "source": "figs/O1/o1-11-answer-build-on-paper.py", "function": "cut", "labels": ["fig:cjg-answer-build"], "sha256": "7e3897b29e57a70d3603a601837e2fd2795dda1d55baba02d5fe09f9d27c4521", "kind": "structure", "alt": "Backwards in three steps: (Z)-tricos-9-ene could be made from tricos-9-yne, this from dec-1-yne and 1-bromotridecane, and dec-1-yne from ethyne and 1-bromooctane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-answer-build-on-paper", "source": "figs/O1/o1-11-answer-build-on-paper.py", "function": "cut", "labels": ["fig:cjg-answer-build"], "sha256": "9d42393ed8acf6f6ba59f59d5f1c9638a881990dd87c10693cd8ed0b543b69d9", "kind": "structure", "alt": "Backwards in three steps: (Z)-tricos-9-ene could be made from tricos-9-yne, this from dec-1-yne and 1-bromotridecane, and dec-1-yne from ethyne and 1-bromooctane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

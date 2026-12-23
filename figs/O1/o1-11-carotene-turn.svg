@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o1-11-carotene-turn from figs/O1/o1-11-carotene-turn.py, function carotene; fig:cjg-carotene -->
-<metadata id="m3-figure">{"name": "o1-11-carotene-turn", "source": "figs/O1/o1-11-carotene-turn.py", "function": "carotene", "labels": ["fig:cjg-carotene"], "sha256": "b58e62c8b2de59a395f9fe805b48da13dc676d57fa46dc72ac7d3c4d8a218ecf", "kind": "molecule-3d", "alt": "The forty carbon atoms of beta-carotene as balls and sticks, twice. From the front, a long gently waved chain with a ring at each end. From the edge, the chain is a thin flat band and only the rings stand out of it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-carotene-turn", "source": "figs/O1/o1-11-carotene-turn.py", "function": "carotene", "labels": ["fig:cjg-carotene"], "sha256": "c9134a73da2b10dc36a5c30a805d368ec0c38fb52d1f8cf370ff599cf82fc307", "kind": "molecule-3d", "alt": "The forty carbon atoms of beta-carotene as balls and sticks, twice. From the front, a long gently waved chain with a ring at each end. From the edge, the chain is a thin flat band and only the rings stand out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
