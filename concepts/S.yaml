@@ -11,12 +11,15 @@
     vi: vật liệu
   forms:
     en: [materials]
-  home: S1/02-what-is-it-made-of
+  home: S1/01-the-chocolate-teapot/02-a-thing-and-its-material
   prerequisites: []
 - id: fair-test
   term:
     en: fair test
-  home: S1/04-wet-and-dry
+    vi: thí nghiệm công bằng
+  forms:
+    en: [fair tests]
+  home: S1/04-wet-and-dry/02-keep-it-fair
   prerequisites: []
 
 # S2 Water, Ice and Steam
