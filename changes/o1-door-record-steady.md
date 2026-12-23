@@ -1,0 +1,1 @@
+- Fixed: the record of the picture of the five bromides (O1, Chapter 8) depends on its own molecules only, so a new mechanism of another chapter does not make it old.
