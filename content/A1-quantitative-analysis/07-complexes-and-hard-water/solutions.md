@@ -22,7 +22,7 @@ title: Answers
 1. $8.79 - 3.30 = 5.49$.
 2. $K'c = 10^{5.49} \times 0.0020 = 620$, so the free share is $1/\sqrt{620} = 0.04$. Four percent are free.
 3. C. From 12.40 to 12.60 mL it climbs by less than 0.1.
-4. The smell is the price of the pH. At pH 7 there is no cliff for magnesium. If the person wants calcium only and has none of the other metal in the water, pH 8 would do for that.
+4. pH 7 is no way out, for there is no cliff for magnesium. But nobody has to breathe the buffer: it belongs under a fume hood. If the person wants calcium only and has none of the other metal in the water, pH 8 would do for that.
 :::
 
 ::: answer chk:edt-which-colour

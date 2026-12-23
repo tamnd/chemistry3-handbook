@@ -22,7 +22,7 @@ Zinc and magnesium at pH 5 are 7.7 units apart, and that is plenty. Zinc and cal
 
 ## Let one fall out {#sec:edt-fall-out}
 
-Calcium and magnesium need another idea, and you have met it in Chapter 2 (@sec:sep-take-out). Raise the pH to 12. The hydroxide of magnesium dissolves only in traces, with $K_\mathrm{sp} = 6.9 \times 10^{-12}$ (@ex:sto-mgoh2). With 0.010 mol/L of hydroxide ions, no more than
+Calcium and magnesium need another idea, and you have met it in Chapter 2 (@sec:sep-take-out). A laboratory raises the pH to 12 with a strong base. Such a base burns skin and eyes, so this too is work with goggles and a trained person. At pH 12 the hydroxide of magnesium dissolves only in traces, with $K_\mathrm{sp} = 6.9 \times 10^{-12}$ (@ex:sto-mgoh2). With 0.010 mol/L of hydroxide ions, no more than
 $$ [\ce{Mg^2+}] = \frac{6.9 \times 10^{-12}}{(0.010)^2} = 6.9 \times 10^{-8}\ \mathrm{mol/L} $$
 can stay in the water. The water of the lower village had $9.0 \times 10^{-4}$. So of ten thousand magnesium ions, not even one is left. The others sit in a fine white solid at the bottom of the flask, and a claw at pH 12 leaves them there for the short time of a titration (@fig:edt-magnesium-out). Calcium hydroxide is far more soluble, and calcium stays.
 
