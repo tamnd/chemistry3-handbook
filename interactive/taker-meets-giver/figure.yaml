@@ -1,0 +1,37 @@
+# I1, chapter 7. Boron trifluoride and ammonia at any distance from 160 to 290 pm. The curve is the rule in the dissertation of G. Venter
+# (refs/venter2005.yaml): r = 158.0 - 44.1 log n, n = 9 times the square of the cosine of the angle N-B-F. The five points are measured
+# (data/I1/group-13/extract/meetings.csv). The still picture is figs/I1/i1-07-an-empty-place.py, empty-place.
+uses: space
+inputs:
+  - key: distance
+    label: {en: "From boron to nitrogen, pm", vi: "Từ boron đến nitơ, pm"}
+    min: 160
+    max: 290
+    step: 1
+    start: 290
+readout:
+  - key: fold
+    label: {en: "The fluorines are folded back by", vi: "Các fluorine cụp ra sau"}
+    unit: "°"
+    digits: 1
+say:
+  apart:
+    en: "Two molecules, and the taker is still nearly flat. The lone pair of nitrogen points at the empty place."
+    vi: "Hai phân tử riêng, và bên nhận còn gần như phẳng. Cặp electron riêng của nitơ hướng vào chỗ trống."
+  near:
+    en: "The pair comes near, and the umbrella turns. Some givers stop about here by themselves."
+    vi: "Cặp electron đến gần, và chiếc ô bắt đầu lật. Có những chất cho tự dừng lại ở khoảng này."
+  joined:
+    en: "The pair sits in the empty place. This is one molecule, and boron has four neighbours."
+    vi: "Cặp electron đã vào chỗ trống. Giờ đây là một phân tử, và boron có bốn hàng xóm."
+checks:
+  - in: {distance: 290}
+    out: {fold: 0.6087106609265458, say: apart}
+  - in: {distance: 247}
+    out: {fold: 1.8707176672820378, say: near}
+  - in: {distance: 201}
+    out: {fold: 6.227712066053804, say: near}
+  - in: {distance: 167}
+    out: {fold: 15.279906978227315, say: joined}
+  - in: {distance: 160}
+    out: {fold: 18.443878663228205, say: joined}

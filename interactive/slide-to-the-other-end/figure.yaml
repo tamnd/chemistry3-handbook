@@ -1,0 +1,48 @@
+# P4, chapter 15. The whole law of the clock with k2 = k3 = k4 = 1. The reader changes the peroxide and the iodide. The still picture is
+# figs/P4/p4-15-slide-to-the-other-end.py: both are 1.
+inputs:
+  - key: p
+    label: {en: "Peroxide: 10<sup>p</sup>, <var>p</var>", vi: "Peroxide: 10<sup>p</sup>, <var>p</var>"}
+    min: -2
+    max: 2
+    step: 0.25
+    start: 0
+  - key: i
+    label: {en: "Iodide: 10<sup>i</sup>, <var>i</var>", vi: "Iodide: 10<sup>i</sup>, <var>i</var>"}
+    min: -1
+    max: 1
+    step: 0.25
+    start: 0
+readout:
+  - key: back
+    label: {en: "HOI that goes back (percent)", vi: "HOI quay lại (phần trăm)"}
+    digits: 1
+  - key: op
+    label: {en: "Order in peroxide", vi: "Bậc theo peroxide"}
+    digits: 2
+  - key: oi
+    label: {en: "Order in iodide", vi: "Bậc theo iodide"}
+    digits: 2
+  - key: rate
+    label: {en: "Rate, in the unit of the model", vi: "Tốc độ, theo đơn vị của mô hình"}
+    digits: 3
+say:
+  first:
+    en: "The first end. The peroxide counts in full, as in the law of 2025."
+    vi: "Đầu thứ nhất. Peroxide tính đủ, như trong định luật năm 2025."
+  middle:
+    en: "In the middle. No order is a whole number: the fork is not decided."
+    vi: "Ở giữa. Không bậc nào là số nguyên: ngã rẽ chưa ngả hẳn về bên nào."
+  second:
+    en: "The second end. More peroxide hardly helps, as in the form of 2019."
+    vi: "Đầu thứ hai. Thêm peroxide hầu như không giúp gì, như dạng của năm 2019."
+# The numbers come from the formulas of the chapter, computed in Python.
+checks:
+  - in: {p: 0, i: 0}
+    out: {back: 50.0, op: 0.5, oi: 1.5, rate: 0.5, say: middle}
+  - in: {p: -2, i: 1}
+    out: {back: 0.09990009990009992, op: 0.9990009990009991, oi: 1.0009990009990009, rate: 0.0999000999000999, say: first}
+  - in: {p: 2, i: -1}
+    out: {back: 99.9000999000999, op: 0.000999000999000999, oi: 1.999000999000999, rate: 0.009990009990009993, say: second}
+  - in: {p: 0.5, i: 0}
+    out: {back: 75.97469266479578, op: 0.2402530733520421, oi: 1.759746926647958, rate: 0.7597469266479577, say: middle}

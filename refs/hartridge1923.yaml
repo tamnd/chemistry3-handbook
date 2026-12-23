@@ -1,0 +1,14 @@
+key: hartridge1923
+type: article
+authors: [Hamilton Hartridge, Francis John Worsley Roughton]
+title: "A Method of Measuring the Velocity of Very Rapid Chemical Reactions"
+journal: "Proceedings of the Royal Society of London, Series A"
+volume: 104
+number: 726
+year: 1923
+pages: 376-394
+doi: 10.1098/rspa.1923.0116
+open: false
+note: The first flow in which a length is a time. We saw only the title, and tell it after the lecture of Eigen.
+uses:
+  P4/13: "Named as the first paper on the flow, in the notes."

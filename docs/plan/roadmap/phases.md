@@ -59,7 +59,7 @@ Total: 8 volumes, 5,310 pages.
 
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
-| 1 | P3 Chemical Thermodynamics | 736 | 133 | P2, F1 |
+| 1 | P3 Chemical Thermodynamics | 460 | 133 | P2, F1 |
 | 2 | P4 Chemical Kinetics | 724 | 118 | P2, F1 |
 | 3 | O2 Organic Chemistry II | 500 | 104 | O1, P2 |
 | 4 | I1 Main Group Chemistry | 440 | 82 | P2 |
@@ -71,7 +71,7 @@ Total: 8 volumes, 5,310 pages.
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 400 | 2 | S20, S21 |
 
-Total: 11 volumes, 5,420 pages.
+Total: 11 volumes, 5,144 pages.
 
 ### Phase 5: year 3
 
