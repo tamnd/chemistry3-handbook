@@ -271,6 +271,21 @@ entries:
     home: S13
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: line spectrum
+    vi: quang phổ vạch
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spectroscope
+    vi: kính quang phổ
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electronvolt
+    vi: electronvolt
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # S14 Bonding and Structure
   - en: ionic lattice
     vi: mạng tinh thể ion
