@@ -7,7 +7,7 @@ title: Read the Sticks
 Empa, a research institute in Switzerland, measures traces of gases in the air. To recognize them it keeps a collection of spectra, one for each pure gas, and it has made the collection free for all [@empaei2025]. @fig:mas-ethanal is its spectrum of ethanal, $\ce{CH3CHO}$. Take your time with it.
 
 ::: figure fig:mas-ethanal {fig=a2-02-ethanal-sticks width=1}
-Ethanal, with all peaks that reach at least a twentieth of the tallest. Measured: Empa, record MSBNK-Empa_Air_Pollution-EAP__ACETALDEHYDE of MassBank, CC BY; we drew the bars again from the list.
+Ethanal, with all peaks that reach at least 3 percent of the tallest. Measured: Empa, record MSBNK-Empa_Air_Pollution-EAP__ACETALDEHYDE of MassBank, CC BY; we drew the bars again from the list.
 :::
 
 Read it from the bottom to the top. Along the bottom runs $m/z$. All ions here have one charge, so you can read it as the mass of the ion in u. The height of a bar says how many ions of this kind arrived. The number of ions depends on how much gas went in and how long somebody counted, so by itself it says little. The tallest bar gets the number 100, and the others are given in percent of it.

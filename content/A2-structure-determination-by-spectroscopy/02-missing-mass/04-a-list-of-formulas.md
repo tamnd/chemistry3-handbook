@@ -6,7 +6,7 @@ title: A List of Formulas
 
 So far you had four suspects, and somebody had told you their names. Usually nobody does. There is one number and an empty sheet of paper.
 
-An ion with one charge was measured at 166.0623. Of which atoms is it made? Say that we allow carbon, hydrogen, up to four nitrogen atoms and up to eight oxygen atoms. Then we can write down every formula with the whole number 166. There are 57 of them. Most fall at once, because their decimals are far away. How far is far? That depends on how much you trust the instrument.
+An ion with one charge was measured at 166.0623. Of which atoms is it made? Say that we allow carbon, hydrogen, up to four nitrogen atoms and up to eight oxygen atoms. Then we can write down every formula with the whole number 166. There are 59 of them, if none has more hydrogen than an ion can hold. Most fall at once, because their decimals are far away. How far is far? That depends on how much you trust the instrument.
 
 Think of a net. You hold it over the axis with its middle at the measured mass, and the *tolerance* says how wide it is open. Every formula inside the net stays on the list. Every formula outside is struck out. A tolerance of 5 ppm at 166 u reaches 0.0008 u to each side.
 
