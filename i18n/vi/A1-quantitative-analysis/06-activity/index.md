@@ -19,7 +19,7 @@ Chuyện gì đã xảy ra? Trước khi đọc tiếp, hãy bỏ phiếu cho m�
 3. Muối đã đẩy cân bằng, như mọi chất thêm vào đều làm.
 4. Máy đo đúng, và muối cũng chẳng có gì sai.
 
-Bạn có thể loại câu thứ hai bằng một cái cốc thứ hai. Cho cũng muối ấy vào nước tinh khiết, và pH không xuống như thế này. Câu thứ ba nghe có vẻ uyên bác. Nhưng cân bằng nào? Ion sodium và ion chloride không đứng ở vế nào của phương trình $\ce{H2PO4- + H2O <=> HPO4^2- + H3O+}$, nên nguyên lí Le Chatelier không có gì để nói về chúng. Câu thứ nhất có thể thử bằng một máy đo thứ hai của hãng khác. Một cái máy hỏng sẽ không khớp với nó.
+Bạn có thể loại câu thứ hai bằng một cái cốc thứ hai. Cho chính muối ấy vào nước tinh khiết, và pH không xuống như thế này. Câu thứ ba nghe có vẻ uyên bác. Nhưng cân bằng nào? Ion sodium và ion chloride không đứng ở vế nào của phương trình $\ce{H2PO4- + H2O <=> HPO4^2- + H3O+}$, nên nguyên lí Le Chatelier không có gì để nói về chúng. Câu thứ nhất có thể thử bằng một máy đo thứ hai của hãng khác. Một cái máy hỏng sẽ không khớp với nó.
 
 Vậy là câu thứ tư. Muối không tham gia phản ứng, thế mà nó vẫn làm thay đổi chỗ phản ứng dừng lại. Nó làm được thế vì nó là một đám đông. Cho đến giờ, cuốn sách này coi các ion như thể mỗi ion bơi một mình trong nước. Trong chương này, mỗi ion được trả lại những láng giềng của nó.
 

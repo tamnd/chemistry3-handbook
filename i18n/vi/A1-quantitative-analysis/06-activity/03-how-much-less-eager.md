@@ -107,7 +107,7 @@ Bower và Bates tìm được 5,08.
 Hãy thử nó trên cả đường cong chứ không chỉ ở một điểm: @fig:act-repaired lại có mười chín điểm đo được. Đường vẽ được tính với lực ion của từng điểm. Lực ion thay đổi từ 0,055 đến 0,137 mol/L, vì ngày càng nhiều ion có hai điện tích đi vào bình. Không điểm đo nào cách đường quá 0,02. Thế là tốt ngang với chính phép đo của họ.
 
 ::: figure fig:act-repaired {fig=a1-06-curve-repaired width=0.98}
-Các điểm của năm 1955 với hai đường cong tính được. Đường trên dùng hằng số của bảng nguyên như thế. Đường dưới dùng cũng hằng số ấy, đã hiệu chỉnh cho đám đông ở từng điểm. Số liệu: [@bower1955].
+Các điểm của năm 1955 với hai đường cong tính được. Đường trên dùng hằng số của bảng nguyên như thế. Đường dưới vẫn dùng hằng số ấy, đã hiệu chỉnh cho đám đông ở từng điểm. Số liệu: [@bower1955].
 :::
 
 Còn trang đầu? Dung dịch đệm loãng có $I = 0{,}004$ mol/L và một bậc là 0,030, nên máy đo chỉ $7{,}20 - 3 \times 0{,}030 = 7{,}11$. Với muối, $I = 0{,}104$, một bậc là 0,108, và máy đo chỉ $7{,}20 - 3 \times 0{,}108 = 6{,}88$. Chính muối đã làm điều đó, và máy đo lúc nào cũng đúng. @fig:act-correct vẽ con đường ấy thành bốn trạm.
