@@ -19,7 +19,7 @@ jobs:
   patch:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 350 # it waits for CI and Site, and then for Books; GitHub stops each job after 360 minutes
     permissions:
       contents: write # the commit of the release and its tag
       pull-requests: write # the pull request that brings the commit to main
