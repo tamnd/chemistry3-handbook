@@ -3,7 +3,7 @@
 "one decay, $k$ = 1.34, $r^2$ = 0.9987": "một phân rã, $k$ = 1,34, $r^2$ = 0,9987"
 "+ computed: $k$ = 1 and $k$ = 2, half each": "+ tính ra: $k$ = 1 và $k$ = 2, mỗi bên một nửa"
 "drawn 20 times larger": "vẽ to gấp 20 lần"
-"Above: 41 computed points that fall from 1 to 0.01 in 4 nanoseconds, and a curve that goes through nearly all of them. Below: what is left, twenty times larger. It begins at plus 0.023, dips to minus 0.007, comes back above zero at about 1.7 and stays there: one slow wave.": "Ở trên: 41 điểm tính ra, trong 4 nano giây giảm từ 1 xuống 0,01, và một đường cong đi qua gần hết các điểm. Ở dưới: phần còn lại, vẽ to gấp hai mươi lần. Phần này bắt đầu ở dương 0,023, xuống âm 0,007, trở lên trên số không ở khoảng 1,7 rồi ở lại đó: một làn sóng chậm."
+"Above: 41 computed points that fall from 1 to 0.01 in 4 nanoseconds, and a curve that goes through nearly all of them. Below: what is left, twenty times larger. It begins at plus 0.023, dips to minus 0.007, comes back above zero at about 1.7 and stays there: one slow wave.": "Ở trên: 41 điểm tính ra, trong 4 nanô giây giảm từ 1 xuống 0,01, và một đường cong đi qua gần hết các điểm. Ở dưới: phần còn lại, vẽ to gấp hai mươi lần. Phần này bắt đầu ở dương 0,023, xuống âm 0,007, trở lên trên số không ở khoảng 1,7 rồi ở lại đó: một làn sóng chậm."
 "$\\text{difference}$": "$\\text{hiệu}$"
 "four pairs, one line": "bốn cặp, một đường"
 "0.9 and 1.8": "0,9 và 1,8"
