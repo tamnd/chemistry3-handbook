@@ -42,7 +42,7 @@ Hãy đọc phần này trước. Bài thực hành dùng nước và muối ăn
 3. Tính tổng. Đánh dấu những dòng thay đổi từ lần đổ này sang lần đổ khác.
 
 ::: figure fig:bud-lab-parallax-jug {fig=f3-05-lab-parallax-jug width=0.9}
-Cùng một milimét trong hai dụng cụ. Trong cái ca rộng 10 cm, nó chứa 7,9 mL, tức 1,6 phần trăm của 500 mL. Trong thân ống tiêm hẹp của Chương 4, rộng 1,5 cm, nó chứa 0,18 mL.
+Cùng một milimét trong hai dụng cụ. Trong cái ca rộng 10 cm, nó chứa 7,9 mL, tức 1,6 phần trăm của 500 mL. Trong thân ống hẹp của Chương 4, rộng 1,5 cm, nó chứa 0,18 mL.
 :::
 
 | Dòng | Ta biết gì | Vì sao ta biết? | $u_i$, phần trăm | Mỗi lần một khác? |
