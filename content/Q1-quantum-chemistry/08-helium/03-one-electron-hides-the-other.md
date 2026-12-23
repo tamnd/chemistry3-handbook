@@ -33,7 +33,7 @@ The proof is one line. The slope of @eq:hli-three-bills is $2\zeta - 2Z + \tfrac
 
 ::: example ex:hli-second-step (The second step)
 *For helium* $\zeta = 2 - 0.3125 = 1.6875$, and
-$$ E = -1.6875^2 = -2.8477\ E_\mathrm{h} = -\qty{77.49}{eV}. $$
+$$ E = -\qty{1.6875}{}^2 = -\qty{2.8477}{}\ E_\mathrm{h} = -\qty{77.49}{eV}. $$
 Of the 4.17 eV that were missing, 2.66 are found, and 1.52 eV are left. The first electron now costs $77.49 - 54.42 = 23.07$ eV, and the table says 24.59 eV.
 
 *Who paid?*
