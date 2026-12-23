@@ -78,7 +78,7 @@ Your picture of the nucleus should show two protons and two neutrons that leave.
 :::
 
 ::: solution exr:dec-goiania-today
-$$ \frac{40 \text{ years}}{30.1 \text{ years}} = 1.33, \qquad \left(\tfrac{1}{2}\right)^{1.33} = 0.398 $$
+$$ \frac{40 \text{ years}}{\qty{30.1}{} \text{ years}} = \qty{1.33}{}, \qquad \left(\tfrac{1}{2}\right)^{\qty{1.33}{}} = \qty{0.398}{} $$
 After three half-lives 12.5 percent is left, and after four 6.25 percent. Four half-lives are about 120 years. This is why such a source needs a safe place for longer than one human life.
 :::
 
@@ -114,7 +114,7 @@ About 1000 years. Half a percent more or less makes about 50 years.
 
 ::: solution exr:dec-old-bone
 On the curve 0.885 lies near one thousand years. The test:
-$$ \frac{1000 \text{ years}}{5700 \text{ years}} = 0.175, \qquad \left(\tfrac{1}{2}\right)^{0.175} = 0.886 $$
+$$ \frac{1000 \text{ years}}{5700 \text{ years}} = \qty{0.175}{}, \qquad \left(\tfrac{1}{2}\right)^{\qty{0.175}{}} = \qty{0.886}{} $$
 That fits. For 0.880 the age is 1050 years, and for 0.890 it is 960 years. So the answer is 1000 years, give or take 50.
 :::
 
@@ -165,7 +165,7 @@ How many half-lives are 125 years? It is a small part of one. For the second que
 :::
 
 ::: solution exr:dec-radium-of-1901
-$$ \frac{125 \text{ years}}{1600 \text{ years}} = 0.0781, \qquad \left(\tfrac{1}{2}\right)^{0.0781} = 0.947 $$
+$$ \frac{125 \text{ years}}{1600 \text{ years}} = \qty{0.0781}{}, \qquad \left(\tfrac{1}{2}\right)^{\qty{0.0781}{}} = \qty{0.947}{} $$
 For the second question the share is 0.917 after 200 years and 0.878 after 300 years. For 240 years it is 0.901, and for 245 years 0.899. So the museum waits about 240 years, until the 2140s.
 :::
 
@@ -205,6 +205,6 @@ A coin that is still there has shown tails three times. The chances of coins tha
 
 ::: solution exr:dec-none-left
 One coin is still there with the chance $\tfrac12 \times \tfrac12 \times \tfrac12 = \tfrac18$. So it is gone with the chance $\tfrac78$. All 20 coins must be gone at the same time:
-$$ \left(\tfrac{7}{8}\right)^{20} = 0.069 $$
+$$ \left(\tfrac{7}{8}\right)^{20} = \qty{0.069}{} $$
 In 7 of 100 runs the tray is empty after three throws. In the other 93 at least one coin is left.
 :::
