@@ -88,7 +88,7 @@ The second case is higher, by a factor of about two. The unit is eV.
 :::
 
 ::: solution exr:spi-second-zero
-*(a)* The one at $0.3L$. It is the hole, and it comes from the sign alone. The other one, at $0.7L$, belongs to these two orbitals.
+*(a)* The one at $0.3L$. It is the hole, and it comes from nothing but the sign. The other one, at $0.7L$, belongs to these two orbitals.
 
 *(b)* Put $3\sin b - 4\sin^3 b$ for $\sin 3b$ and the same for $a$:
 $$ \sin a\,(3\sin b - 4\sin^3 b) - (3\sin a - 4\sin^3 a)\sin b = 4\sin^3 a\,\sin b - 4\sin a\,\sin^3 b . $$
@@ -220,5 +220,5 @@ Count the places: the number of orbitals times the number of answers.
 
 *(c)* Number 5, boron. It has four electrons in 1s and one outside.
 
-*(d)* Four electrons fit into one bonding orbital, so up to four hydrogen atoms could share one: think of H₄ and not of H₂. Oxygen has four electrons in 1s and four outside, with twelve places free in the second row. By counting alone it would take twelve hydrogen atoms. If they find room around it, counting does not tell.
+*(d)* Four electrons fit into one bonding orbital, so up to four hydrogen atoms could share one: think of H₄ and not of H₂. Oxygen has four electrons in 1s and four outside, with twelve places free in the second row. If only the count mattered, it would take twelve hydrogen atoms. If they find room around it, counting does not tell.
 :::

@@ -24,7 +24,7 @@ The energies in eV that take the electrons away one after the other [@kramida202
 
 1. **The sums.** Add up the prices of each element. With a minus sign the sum is the energy of the whole atom.
 2. **All inside.** Compute the energy of each atom with *all* its electrons in 1s, from @eq:spi-all-in-1s. Compare with your sums, in percent.
-3. **Two inside.** Now assume that only two electrons are in 1s. Compute the energy of these two alone, for Li⁺ and Be²⁺, with $N = 2$. Compare it with the sum of the *last two* prices of each element.
+3. **Two inside.** Now assume that only two electrons are in 1s. Compute the energy of these two, for Li⁺ and Be²⁺, with $N = 2$. Compare it with the sum of the *last two* prices of each element.
 4. **The jump.** For each element divide each price by the one before. Where is the largest jump?
 5. **The outer electron.** Two inner electrons should hide two charges of the lithium nucleus. So the third electron should feel the charge 1, and in the level $n = 2$ it should cost $13.606/4$ eV. Compare this with the measured price. What does the difference say?
 

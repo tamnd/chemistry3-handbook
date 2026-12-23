@@ -70,7 +70,7 @@ The spins form the singlet. The places form a simple product, like that of two d
 What is in one determinant and what is not. Left: electrons of equal spin have a hole. Right: electrons of opposite spin meet as if they had no charge, and only the average push is counted.
 :::
 
-There is a second thing that it does not do. Put one electron into 1s↑ and one into 2s↓ and write their determinant. It is neither the singlet nor the triplet. It is a mixture with half of each, because ↑↓ alone is not one of the four functions of @eq:spi-spin-functions. A real level of helium with these two orbitals needs *two* determinants. For the states with ↑↑ or ↓↓ one is enough.
+There is a second thing that it does not do. Put one electron into 1s↑ and one into 2s↓ and write their determinant. It is neither the singlet nor the triplet. It is a mixture with half of each, because ↑↓ by itself is not one of the four functions of @eq:spi-spin-functions. A real level of helium with these two orbitals needs *two* determinants. For the states with ↑↑ or ↓↓ one is enough.
 
 And yet nearly all calculations for molecules begin with one determinant. The function of a molecule is unknown, and a table of $N$ states is something that a computer can keep. How to find the best states for the table is the work of Chapter 13. What is missing after that has a chapter of its own, Chapter 14.
 

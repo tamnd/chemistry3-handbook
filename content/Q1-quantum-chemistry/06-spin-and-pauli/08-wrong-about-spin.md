@@ -23,7 +23,7 @@ It can be up, down, or anything between along your direction. In drawings the fi
 ::: misconception mis:spi-pairs-attract (Opposite spins do not attract each other)
 Two electrons of opposite spin share an orbital. Do they hold on to each other like two magnets?
 
-They have the same negative charge, and they push each other apart. With both electrons of helium in one orbital, this push costs almost 29 eV. The pull between two such tiny magnets would be far below a thousandth of one eV. A pair forms *although* the two push each other, because both want the same cheap orbital and the sign allows two in it (@fig:spi-error-opposite-spins-attract).
+They have the same negative charge, and they push each other apart. With both electrons of helium in one orbital, this push costs almost 29 eV. The pull between two such tiny magnets would be far below a thousandth of one eV. A pair forms *although* the two push each other, because both want the same cheap orbital and the sign allows two in it (@sec:spi-who-lowers, @fig:spi-error-opposite-spins-attract).
 :::
 
 ::: figure fig:spi-error-opposite-spins-attract {fig=q1-06-error-opposite-spins-attract width=0.9}
@@ -55,7 +55,7 @@ The middle. The push is larger in the triplet by about 0.5 eV. The pull of the n
 ::: misconception mis:spi-which-is-which (Electron 1 is not in 1s)
 A Slater determinant for lithium is written down. In which orbital is electron 1?
 
-The question has no answer. The numbers 1, 2, 3 are the names of rows, and each row runs through all the columns. You can say that 1s↑, 1s↓ and 2s↑ are *taken*. You cannot say by whom.
+The question has no answer. The numbers 1, 2, 3 are the names of rows, and each row runs through all the columns. You can say that 1s↑, 1s↓ and 2s↑ are *taken*. You cannot say by whom (@sec:spi-what-it-promises).
 :::
 
 For the last four ideas and for the pair of magnets we looked for a study and found none. They are mistakes that arrows, boxes and short explanations invite.
