@@ -1,6 +1,0 @@
-- Fixed: F4 Chapters 1 and 4: three pointers to a section of Chapter 3 name the right section, and mirror images are in Chapters 6 and 11.
-- Fixed: F4 Chapter 1: the size of the CAS register is the one that the register gives today, as in Chapter 12.
-- Fixed: F4 Chapter 3: the third number of sulfate is the formal charge from Volume P1, and Chapter 7 no longer has to bring it.
-- Fixed: F4 Chapter 5: the ångström is explained where it is used first, and the two forms of but-2-ene are in Chapter 11.
-- Fixed: F4 Chapter 12: the canonical line points to the section that explains it.
-- Changed: F4 Chapters 2 to 5: one word for the broken wedge and for the nonmetals, and stories of an earlier chapter say so.

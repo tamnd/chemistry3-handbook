@@ -1,2 +1,0 @@
-- Added: The daily build of the website uses the sliders and the buttons of each moving figure in Chrome, in English and in Vietnamese, and lists the faults in the summary of the run. One page with small pictures of all of them is an artifact of the run.
-- Changed: The checks use chb 0.1.10, which checks the whole book in a shorter time.

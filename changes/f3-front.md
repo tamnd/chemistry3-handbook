@@ -1,1 +1,0 @@
-- Added: F3, front and back matter: preface, how to use the book, the kit with the safety page, words that sound alike, a test of twelve questions with its answers, five tables with the symbols, a tree from the question to the tool, glossary and sources, with six figures.
