@@ -1,14 +1,14 @@
 ---
 title: Tấm bản đồ của các proton
 source: content/A2-structure-determination-by-spectroscopy/07-shielded-proton/03-the-map-of-the-protons.md
-source_hash: 265faa59
+source_hash: 020ae95a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
 ## Một tấm bản đồ có ranh giới mờ {#sec:shi-map}
 
-Bạn đã biết vì sao các tín hiệu dời chỗ. Muốn dùng điều đó, bạn cần biết các chỗ. @tbl:shi-ruler được lập từ nhiều phân tử đã đo [@wikipediahnmr2026]. Hãy đọc nó như sau: một $\ce{CH2}$ có mạch ở một bên và OH ở bên kia thì đứng gần 3,5 ppm.
+Bạn đã biết vì sao các tín hiệu dời chỗ. Muốn dùng điều đó, bạn cần biết các chỗ. Cây thước dưới đây được lập từ nhiều phân tử đã đo [@wikipediahnmr2026]. Hãy đọc nó như sau: một $\ce{CH2}$ có mạch ở một bên và OH ở bên kia thì đứng gần 3,5 ppm.
 
 | Nhóm ở bên cạnh | $\ce{CH3}$ | $\ce{CH2}$ | $\ce{CH}$ |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Bạn đã biết vì sao các tín hiệu dời chỗ. Muốn dùng điều đ�
 | O của một alcohol | 3,3 | 3,5 | 3,8 |
 | O của một ester | 3,6 | 4,1 | 5,0 |
 
-Table: Cây thước của các proton: độ chuyển dịch tính bằng ppm của một hydrogen trên nguyên tử carbon ở cạnh nhóm. Giá trị thật có thể lệch 0,2 ppm, đôi khi lệch nhiều hơn. {#tbl:shi-ruler}
+Table: Cây thước của các proton: độ chuyển dịch tính bằng ppm của một hydrogen trên nguyên tử carbon ở cạnh nhóm. Giá trị thật có thể lệch 0,2 ppm, đôi khi lệch nhiều hơn.
 
 Đừng học thuộc lòng. Hãy tìm trật tự trong bảng.
 
@@ -41,7 +41,7 @@ Tấm bản đồ cũng gạch bỏ được. Không có tín hiệu nào từ 9
 
 Nếu một $\ce{CH2}$ có nhóm kéo ở *cả hai* bên thì sao? Cách đơn giản nhất là để cả hai cùng kéo rồi cộng lại. Lấy bước mà mỗi nhóm tạo ra kể từ giá trị trên mạch, 1,3 ppm, rồi cộng cả hai bước:
 $$ \delta(\ce{X-CH2-Y}) \approx \qty{1.3}{} + (\delta_\mathrm{X} - \qty{1.3}{}) + (\delta_\mathrm{Y} - \qty{1.3}{}) . $$ {#eq:shi-two-steps}
-Ở đây $\delta_\mathrm{X}$ và $\delta_\mathrm{Y}$ là các số trong cột $\ce{CH2}$ của @tbl:shi-ruler. Quy tắc này không phải là một định luật của tự nhiên. Nó là một phỏng đoán còn phải qua thử thách.
+Ở đây $\delta_\mathrm{X}$ và $\delta_\mathrm{Y}$ là các số trong cột $\ce{CH2}$ của cây thước ở @sec:shi-map. Quy tắc này không phải là một định luật của tự nhiên. Nó là một phỏng đoán còn phải qua thử thách.
 
 ::: example ex:shi-place-it (Bốn phỏng đoán và bốn phép đo)
 Trong mỗi phân tử sau đây, có một $\ce{CH2}$ đứng giữa hai nhóm. Hãy đoán trước, rồi mới nhìn vào bản ghi của BMRB [@bmrb2026].

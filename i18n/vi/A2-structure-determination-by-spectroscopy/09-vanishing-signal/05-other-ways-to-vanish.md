@@ -1,7 +1,7 @@
 ---
 title: Những cách biến mất khác
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/05-other-ways-to-vanish.md
-source_hash: 4864739f
+source_hash: af31bbee
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Vậy máy đã làm $\ce{CH2}$ mệt lả thay cho nước, mà trong ống th�
 | 602 | 4,70 | OH ở 4,76 | 31 Hz | 0,2 trong 1 |
 | 612 | không có sóng | OH ở 4,77 | | 0,9 trong 1 |
 
-Table: Các tín hiệu gần chỗ của sóng radio. Ba alcohol của ba hàng cuối được đo trong DMSO. Các diện tích là của chúng tôi, với $\ce{CH2}$ bên cạnh OH được đặt bằng 2 [@bmrb2026]. {#tbl:exh-killed}
+Table: Các tín hiệu gần chỗ của sóng radio. Ba alcohol của ba hàng cuối được đo trong DMSO. Các diện tích là của chúng tôi, với $\ce{CH2}$ bên cạnh OH được đặt bằng 2 [@bmrb2026].
 
 Càng gần chỗ của sóng thì còn lại càng ít. Không có sóng thì tín hiệu có mặt. Bốn tờ phổ không phải là một chứng minh, nhưng phỏng đoán này đã có cơ hội để sai, và nó đã không sai.
 

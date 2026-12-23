@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/A2-structure-determination-by-spectroscopy/07-shielded-proton/exercises.md
-source_hash: 9f61a700
+source_hash: 335d0fb7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình vẽ, hoặc số liệu của người khác. Ba sao có thể mất cả một buổi tối, và mỗi bài ấy có một gợi ý trong phần lời giải. Bút chì, máy tính bỏ túi và @tbl:shi-ruler là đủ. Không bài nào cần đến một chất. Hãy tin cái bảng đến nửa ppm, đừng hơn.
+Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình vẽ, hoặc số liệu của người khác. Ba sao có thể mất cả một buổi tối, và mỗi bài ấy có một gợi ý trong phần lời giải. Bút chì, máy tính bỏ túi và cây thước của các proton ở @sec:shi-map là đủ. Không bài nào cần đến một chất. Hãy tin cây thước đến nửa ppm, đừng hơn.
 
 ## Những bước đầu tiên
 
@@ -52,7 +52,7 @@ Với mỗi tờ phổ, hãy viết "bị loại vì" hoặc "còn lại" bên c
 
 1. Trước hết dùng số tín hiệu. Nó gạch bỏ ai?
 2. Rồi đến diện tích. Chúng gạch bỏ ai? Chúng có phân biệt được hai nghi phạm cuối cùng không?
-3. Bây giờ đến các chỗ. Dùng @tbl:shi-ruler, đoán chỗ cho từng tín hiệu của hai nghi phạm cuối cùng rồi so sánh.
+3. Bây giờ đến các chỗ. Dùng cây thước ở @sec:shi-map, đoán chỗ cho từng tín hiệu của hai nghi phạm cuối cùng rồi so sánh.
 4. *Một* tín hiệu nào là đủ để chọn giữa hai nghi phạm cuối cùng?
 :::
 
@@ -122,7 +122,7 @@ Công thức là $\ce{C8H10O}$, và một tín hiệu đứng gần 3,8 ppm vớ
 ethoxybenzene, 2-phenylethanol, 1-phenylethanol, (4-methylphenyl)methanol, 1-methoxy-4-methylbenzene
 
 1. Vẽ cả năm. Những chất nào không có tín hiệu diện tích 2 ở gần một nguyên tử oxygen?
-2. Dùng @tbl:shi-ruler và @eq:shi-two-steps, đặt $\ce{CH2}$ cạnh nguyên tử oxygen trong những chất kia lên trục. Bạn gạch bỏ ai?
+2. Dùng cây thước ở @sec:shi-map và @eq:shi-two-steps, đặt $\ce{CH2}$ cạnh nguyên tử oxygen trong những chất kia lên trục. Bạn gạch bỏ ai?
 3. Một người bạn gạch bỏ ethoxybenzene, vì oxygen của nó không phải là O của một alcohol, cũng không phải là O của một ester. Như vậy có công bằng không?
 4. Trên cùng tờ phổ còn có một tín hiệu gần 1,4 với diện tích 3. Nó làm gì với danh sách của bạn?
 :::
@@ -185,7 +185,7 @@ Trong một hồ sơ có một tờ phổ (@fig:shi-break-it) với kết luận
 
 "Có bốn tín hiệu. 7,1 và 6,6 là của vòng, một cặp cạnh $\ce{CH3}$ và một cặp cạnh oxygen. 3,8 là một $\ce{OCH3}$, và 2,1 là một $\ce{CH3}$ trên vòng. Cả bốn chỗ đều hợp. Chất này là 1-methoxy-4-methylbenzene, $\ce{C8H10O}$. Vụ án khép lại."
 
-1. Kiểm tra các chỗ bằng @tbl:shi-ruler và @sec:shi-pushes. Có chỗ nào sai không?
+1. Kiểm tra các chỗ bằng cây thước ở @sec:shi-map và bằng @sec:shi-pushes. Có chỗ nào sai không?
 2. Các diện tích, từ trái sang phải, là 9,1; 18,2; 54,9 và 27,3. Theo kết luận thì chúng phải thế nào? Chúng nói gì?
 3. Bạn đề nghị công thức nào? Một phổ khối lượng trong ngăn kéo khác có ion phân tử ở 152,083. Nó có hợp với công thức của bạn không, và có hợp với kết luận kia không?
 4. Bây giờ vòng có ba hydrogen, và hai trong số đó như nhau. Hãy vẽ hai phân tử có các nhóm $\ce{OCH3}$ *như nhau* mà cho phép điều này. Trong một phân tử, không hydrogen nào của vòng có thể đứng xa về bên trái đến 7,1. Phân tử nào, và vì sao?

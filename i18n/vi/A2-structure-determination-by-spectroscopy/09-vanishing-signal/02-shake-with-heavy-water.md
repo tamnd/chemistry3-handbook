@@ -1,7 +1,7 @@
 ---
 title: Lắc với nước nặng
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/02-shake-with-heavy-water.md
-source_hash: 425d682a
+source_hash: 348a99a5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -72,7 +72,7 @@ Một hydrogen trên oxygen có bạn cặp mang những cặp electron tự do,
 | C của một mạch, một vòng hay một aldehyde | không |
 | C bên cạnh C=O | không, nếu chỉ có giọt nước; chậm, nếu có acid hoặc base |
 
-Table: Nước nặng làm gì với một hydrogen. Các từ "có" và "không" nói về một tờ phổ được đo trong vòng vài phút. {#tbl:exh-who}
+Table: Nước nặng làm gì với một hydrogen. Các từ "có" và "không" nói về một tờ phổ được đo trong vòng vài phút.
 
 Các hàng có "nhiều giờ" và "chậm" không phải là điểm yếu của phương pháp. Chúng là thêm những manh mối nữa. Một hydrogen rời đi sau một giờ ở một chỗ khác với một hydrogen rời đi ngay lập tức.
 

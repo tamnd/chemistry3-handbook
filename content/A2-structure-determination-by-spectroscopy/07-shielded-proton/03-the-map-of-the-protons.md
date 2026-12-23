@@ -4,7 +4,7 @@ title: The Map of the Protons
 
 ## A map with fuzzy borders {#sec:shi-map}
 
-You know why signals move. To use it, you need the places. @tbl:shi-ruler is made from many measured molecules [@wikipediahnmr2026]. Read it like this: a $\ce{CH2}$ with a chain on one side and an OH on the other side stands near 3.5 ppm.
+You know why signals move. To use it, you need the places. The ruler below is made from many measured molecules [@wikipediahnmr2026]. Read it like this: a $\ce{CH2}$ with a chain on one side and an OH on the other side stands near 3.5 ppm.
 
 | The group beside it | $\ce{CH3}$ | $\ce{CH2}$ | $\ce{CH}$ |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ You know why signals move. To use it, you need the places. @tbl:shi-ruler is mad
 | the O of an alcohol | 3.3 | 3.5 | 3.8 |
 | the O of an ester | 3.6 | 4.1 | 5.0 |
 
-Table: The ruler of the protons: shift in ppm of a hydrogen on the carbon atom beside the group. A real value can differ by 0.2 ppm, and sometimes by more. {#tbl:shi-ruler}
+Table: The ruler of the protons: shift in ppm of a hydrogen on the carbon atom beside the group. A real value can differ by 0.2 ppm, and sometimes by more.
 
 Do not learn it by heart. Look for the order in it.
 
@@ -37,7 +37,7 @@ The map also strikes things out. No signal between 9 and 10.5 ppm? Then an aldeh
 
 What if a $\ce{CH2}$ has a pulling group on *both* sides? The simplest thing is to let both pull and to add. Take the step that each group makes from the value on a chain, 1.3 ppm, and add both steps:
 $$ \delta(\ce{X-CH2-Y}) \approx \qty{1.3}{} + (\delta_\mathrm{X} - \qty{1.3}{}) + (\delta_\mathrm{Y} - \qty{1.3}{}) . $$ {#eq:shi-two-steps}
-Here $\delta_\mathrm{X}$ and $\delta_\mathrm{Y}$ are the numbers of the column $\ce{CH2}$ in @tbl:shi-ruler. This rule is no law of nature. It is a guess that has to pass a test.
+Here $\delta_\mathrm{X}$ and $\delta_\mathrm{Y}$ are the numbers of the column $\ce{CH2}$ in the ruler of @sec:shi-map. This rule is no law of nature. It is a guess that has to pass a test.
 
 ::: example ex:shi-place-it (Four guesses and four measurements)
 In each of these molecules one $\ce{CH2}$ stands between two groups. Guess first, then look at the record of the BMRB [@bmrb2026].

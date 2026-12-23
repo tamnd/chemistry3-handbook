@@ -1,7 +1,7 @@
 ---
 title: Những đồng xu đổi bên
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/06-coins-that-change-sides.md
-source_hash: 6a6a6d30
+source_hash: 26a4ae4c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Trong 20 phân tử, có bao nhiêu phân tử có số đếm từ 0 đến 8, 
 | vừa, đổi bên 1 trong 4 lần | 5,6 | 8,9 | 5,6 |
 | nhanh, đổi bên 1 trong 2 lần | 2,9 | 14,2 | 2,9 |
 
-Table: Kết quả trung bình của 20 phân tử. {#tbl:exh-heaps}
+Table: Kết quả trung bình của 20 phân tử.
 
 Chỉ với 20 phân tử, các con số của bạn sẽ khác những số này, và lệch ba hay bốn trong một ô của bảng thì không có gì đặc biệt. Muốn có một hình mượt hơn, hãy gộp dấu chéo của nhiều người lại.
 

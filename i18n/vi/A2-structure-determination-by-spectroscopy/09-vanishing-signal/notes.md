@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/notes.md
-source_hash: 10de413b
+source_hash: 4b1f9896
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Trong Chương 10, một tấm bản đồ cho thấy hydrogen nào ngồi trên
 
 ## Những cuốn sách khác
 
-Bài báo của Rabinovitz và Pines ngắn, và Bảng I của nó là nguồn của @tbl:exh-dmf-rates [@rabinovitz1969]. Hãy đọc cách các tác giả lập luận về sai số. Phần ấy hay không kém kết quả.
+Bài báo của Rabinovitz và Pines ngắn, và Bảng I của nó là nguồn của bảng ở @sec:exh-height [@rabinovitz1969]. Hãy đọc cách các tác giả lập luận về sai số. Phần ấy hay không kém kết quả.
 
 ## Cùng trao đổi
 

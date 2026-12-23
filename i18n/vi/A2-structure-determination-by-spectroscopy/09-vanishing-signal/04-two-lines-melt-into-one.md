@@ -1,7 +1,7 @@
 ---
 title: Hai vạch nhập thành một
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/04-two-lines-melt-into-one.md
-source_hash: 3d10f714
+source_hash: 73c9e6ee
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Mordecai Rabinovitz và Alexander Pines đã đo điều này rất cẩn thận
 | 119 (hai vạch nhập lại) | 15,61 |
 | 128 | 29,20 |
 
-Table: Sự trao đổi của hai nhóm methyl trong *N*,*N*-dimethylmethanamide lỏng. Sáu trong mười hai giá trị của bài báo. Bài báo tìm $k$ và khoảng cách của hai vạch cùng một lúc, từ toàn bộ đường cong [@rabinovitz1969]. {#tbl:exh-dmf-rates}
+Table: Sự trao đổi của hai nhóm methyl trong *N*,*N*-dimethylmethanamide lỏng. Sáu trong mười hai giá trị của bài báo. Bài báo tìm $k$ và khoảng cách của hai vạch cùng một lúc, từ toàn bộ đường cong [@rabinovitz1969].
 
 Một hằng số tốc độ và một nhiệt độ là đủ để có chiều cao của một ngọn đồi. Tập P4 cho hệ thức ấy trong @eq:pas-height. Chúng tôi nhắc lại nó ở đây:
 
@@ -122,7 +122,7 @@ $$ \frac{k_\mathrm{B}T}{h} = \frac{\qty{1.3806e-23}{J/K} \times \qty{392.15}{K}}
 *Ngọn đồi.* $\ln(8{,}17\times10^{12}/18{,}9) = 26{,}79$, và $RT = 8{,}314 \times 392{,}15 = \qty{3260}{J/mol}$. Vậy
 $$ \Delta G^\ddagger = \qty{3.260}{} \times \qty{26.79}{} = \qty{87.3}{kJ/mol}. $$
 
-*So sánh.* Toàn bộ đường cong cho 15,61 mỗi giây trong @tbl:exh-dmf-rates, và với tốc độ này ngọn đồi là $3{,}260 \times 26{,}98 = \qty{88.0}{kJ/mol}$. Quy tắc đã cho tốc độ cao hơn một phần năm, mà ngọn đồi chỉ thay đổi chưa đến 1 kJ/mol.
+*So sánh.* Toàn bộ đường cong cho 15,61 mỗi giây trong bảng ở trên, và với tốc độ này ngọn đồi là $3{,}260 \times 26{,}98 = \qty{88.0}{kJ/mol}$. Quy tắc đã cho tốc độ cao hơn một phần năm, mà ngọn đồi chỉ thay đổi chưa đến 1 kJ/mol.
 
 *Vì sao quy tắc lệch?* Nó đòi các vạch hẹp và không có tương tác. Ở đây hydrogen của H-C=O tách mỗi vạch ra một chút, 0,5 và 0,75 Hz. Phép tính của chúng tôi có kể các tương tác ấy cho 17 đến 18 mỗi giây. Vậy đó là một phần của câu trả lời, và phần còn lại vẫn để ngỏ. Một cái đỉnh gần như phẳng thì mắt cũng thấy là phẳng.
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/solutions.md
-source_hash: 518c02f6
+source_hash: 6e219bfe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -154,7 +154,7 @@ Giữa hai nguyên tử oxygen, bước dời do mỗi láng giềng gây ra c�
 2. Giữa 4,5 và 5,5, vì hai nguyên tử oxygen kéo. Vạch của HOD đứng ở đó, tại 4,79.
 3. Trong nước ấm, ở mỗi thời điểm có ít liên kết hydrogen đang níu hơn. Trung bình dời về phía OH tự do, tức là sang phải.
 4. "Ở 60 °C, một tín hiệu xuất hiện ở 4,78, diện tích 1, hai răng. Ở 25 °C, nó nấp dưới HOD. Nó có một láng giềng." Bây giờ sổ đã khớp cho các hydrogen trên carbon.
-5. Trong ống lạnh, các sóng sẽ trúng đúng tín hiệu mà người ấy đang tìm. Nếu trong ống ấm người ấy gửi chúng vào 4,40, tín hiệu đứng cách đó 0,38 ppm. Trong @tbl:exh-killed, một tín hiệu cách 31 Hz đã mất gần hết diện tích. Ở 500 MHz, 0,38 ppm là 190 Hz, nên tín hiệu này có cơ hội tốt hơn nhiều. Người ấy nên so diện tích khi có và khi không có các sóng.
+5. Trong ống lạnh, các sóng sẽ trúng đúng tín hiệu mà người ấy đang tìm. Nếu trong ống ấm người ấy gửi chúng vào 4,40, tín hiệu đứng cách đó 0,38 ppm. Trong bảng ở @sec:exh-killed, một tín hiệu cách 31 Hz đã mất gần hết diện tích. Ở 500 MHz, 0,38 ppm là 190 Hz, nên tín hiệu này có cơ hội tốt hơn nhiều. Người ấy nên so diện tích khi có và khi không có các sóng.
 :::
 
 ::: hint exr:exh-break-it

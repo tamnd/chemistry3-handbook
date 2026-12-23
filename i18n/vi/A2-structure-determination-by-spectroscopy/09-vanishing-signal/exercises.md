@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A2-structure-determination-by-spectroscopy/09-vanishing-signal/exercises.md
-source_hash: 3d15b335
+source_hash: 39093125
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -126,7 +126,7 @@ Cho @exr:exh-three-amines. Các ion phân tử sau khi ngâm. Tính riêng cho t
 ## Cho một buổi tối dài
 
 ::: exercise exr:exh-too-hot {level=3 kind=data}
-Đây là toàn bộ ngọn đồi của *N*,*N*-dimethylmethanamide trong một bài. Dùng sáu giá trị của @tbl:exh-dmf-rates [@rabinovitz1969]. @fig:exh-too-hot cho thấy các tờ phổ tính được cho năm giá trị trong số đó.
+Đây là toàn bộ ngọn đồi của *N*,*N*-dimethylmethanamide trong một bài. Dùng sáu giá trị của bảng ở @sec:exh-height [@rabinovitz1969]. @fig:exh-too-hot cho thấy các tờ phổ tính được cho năm giá trị trong số đó.
 
 1. Tính $\Delta G^\ddagger$ cho 80 và cho 128 °C.
 2. Tính $1/T$ và $\ln k$ cho cả sáu, và vẽ chúng trên giấy. Một đường thẳng cho bạn biết gì?
