@@ -94,11 +94,11 @@ Mỗi phút, 10 mL mang đến 5,0 mmol A. Thể tích tăng 10 mL, và để gi
 :::
 
 ::: answer exr:rat-noise-and-distance
-$h = u/(\sqrt{2}\,u_\text{độ dốc})$. Với 1 phần trăm thì đó là 120 s, lâu hơn cả đời của viên sủi.
+$h = u/(\sqrt{2}\,u_\mathrm{slope})$. Với 1 phần trăm thì đó là 120 s, lâu hơn cả đời của viên sủi.
 :::
 
 ::: solution exr:rat-noise-and-distance
-Từ @eq:rat-noise-of-slope, $h = u/(\sqrt{2}\,u_\text{độ dốc})$, và hai điểm cách nhau $2h$. Một phần trăm của 5 mg/s là 0,05 mg/s, nên $h = 8{,}5/(1{,}414 \times 0{,}05) = 120$ s. Viên sủi tan hết sau 90 s, nên không làm được. Một cái cân có thêm một chữ số sẽ cho $h$ = 12 s. Nhiều số đọc trên một đường thẳng cũng giúp: 41 giây trong @sec:rat-many-points cho 2,5 phần trăm. Và không độ dốc nào của một viên có thể đúng cho "các viên sủi" hơn mức mà các viên giống nhau.
+Từ @eq:rat-noise-of-slope, $h = u/(\sqrt{2}\,u_\mathrm{slope})$, và hai điểm cách nhau $2h$. Một phần trăm của 5 mg/s là 0,05 mg/s, nên $h = 8{,}5/(1{,}414 \times 0{,}05) = 120$ s. Viên sủi tan hết sau 90 s, nên không làm được. Một cái cân có thêm một chữ số sẽ cho $h$ = 12 s. Nhiều số đọc trên một đường thẳng cũng giúp: 41 giây trong @sec:rat-many-points cho 2,5 phần trăm. Và không độ dốc nào của một viên có thể đúng cho "các viên sủi" hơn mức mà các viên giống nhau.
 :::
 
 ::: answer exr:rat-run-11

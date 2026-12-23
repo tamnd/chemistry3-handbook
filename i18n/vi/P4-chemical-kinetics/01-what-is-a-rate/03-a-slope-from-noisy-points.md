@@ -72,8 +72,8 @@ Do các bước nhảy, phần sai là $\frac{0{,}005}{\sqrt{2}\,kh}$, và do ch
 Số đọc phân tán nửa phần trăm là số đọc tốt. Thế mà hai điểm sát nhau vẫn cho một độ dốc sai 18 phần trăm. Chỗ tốt nhất là chỗ không cái nào trong hai cái lớn, giữa 0,2 và 0,5.
 :::
 
-Chính xác là ở đâu? Gọi $a$ là độ không đảm bảo đo tương đối của một số đọc. Cộng bình phương của hai sai số, tìm tổng nhỏ nhất, và bạn được một quy tắc ngắn (@exr:rat-best-distance có các bước):
-$$ (kh)_\text{tốt nhất} = \sqrt[3]{3a}. $$ {#eq:rat-best-distance}
+Chính xác là ở đâu? Gọi $a$ là độ không đảm bảo đo tương đối của một số đọc. Cộng bình phương của hai sai số, tìm tổng nhỏ nhất, và bạn được một quy tắc ngắn (@exr:rat-best-distance có các bước; chữ nhỏ *best* nghĩa là "tốt nhất"):
+$$ (kh)_\mathrm{best} = \sqrt[3]{3a}. $$ {#eq:rat-best-distance}
 
 Với $a = 0{,}005$, kết quả là 0,25 (@fig:rat-two-errors-cross), và độ dốc khi đó đúng đến 1,8 phần trăm. Nếu chu kì bán huỷ là 10 phút thì $h$ là 3,6 phút. Vậy hai điểm cách nhau hơn bảy phút. Phần lớn mọi người không dám đi xa đến thế.
 
@@ -91,8 +91,8 @@ Căn bậc ba là tin vui. Nếu bạn đoán sai độ phân tán hai lần th�
 
 Hai điểm chỉ dùng hai số đọc. Đoạn phim có một số đọc cho mỗi giây. Các số đọc khác có giúp được không?
 
-Có, bằng một đường thẳng bình phương tối thiểu qua tất cả chúng (F3, Chương 9). Với năm điểm cách đều nhau một bước $h$ và cùng độ không đảm bảo đo $u$, độ dốc có
-$$ u_\text{độ dốc} = \frac{u}{\sqrt{10}\,h} = \qty{0.316}{}\,\frac{u}{h}. $$ {#eq:rat-line-through-five}
+Có, bằng một đường thẳng bình phương tối thiểu qua tất cả chúng (F3, Chương 9). Với năm điểm cách đều nhau một bước $h$ và cùng độ không đảm bảo đo $u$, độ dốc (*slope*) có
+$$ u_\mathrm{slope} = \frac{u}{\sqrt{10}\,h} = \qty{0.316}{}\,\frac{u}{h}. $$ {#eq:rat-line-through-five}
 
 Còn nếu bạn chỉ lấy điểm đầu và điểm cuối trong năm điểm? Khoảng cách của chúng là $4h$, nên độ dốc có $\sqrt{2}\,u/4h = 0{,}354\,u/h$. Ba điểm ở giữa chỉ làm nó tốt hơn một phần mười. Không nhiều. Thứ làm nên một độ dốc tốt là *độ trải*, và các điểm gần hai đầu làm gần như hết công việc.
 

@@ -29,7 +29,7 @@ Tín hiệu, lượng chất, độ tiến triển, tốc độ. Giữa hai tầ
 | $\frac{\mathrm{d}c}{\mathrm{d}t} = \nu r - \frac{c}{V}\frac{\mathrm{d}V}{\mathrm{d}t}$ | @eq:rat-volume-term | chất ấy không chảy vào cùng với chất lỏng |
 | $\frac{S_\infty - S}{S_\infty - S_0} = \frac{\xi_\infty - \xi}{\xi_\infty}$ | @eq:rat-linear-signal | tín hiệu là một tổng, có một phương trình, biết lúc cuối |
 | $u = \frac{u_S}{\sqrt{2}\,h}$ | @eq:rat-noise-of-slope | hai số đọc độc lập ở khoảng cách $h$ về mỗi phía |
-| $(kh)_\text{tốt nhất} = \sqrt[3]{3a}$ | @eq:rat-best-distance | một sự giảm bậc một, hai điểm, $a$ nhỏ hơn 1 nhiều |
+| $(kh)_\mathrm{best} = \sqrt[3]{3a}$ | @eq:rat-best-distance | một sự giảm bậc một, hai điểm, $a$ nhỏ hơn 1 nhiều |
 | $\frac{\text{cát tuyến}}{r_0} = \frac{X}{-\ln(1-X)}$ | @eq:rat-chord | bậc một, cát tuyến từ lúc bắt đầu |
 | $\frac{\mathrm{d}S}{\mathrm{d}t} = \frac{c - S}{\tau}$ | @eq:rat-late-sensor | một cảm biến có một thời gian đáp ứng |
 
