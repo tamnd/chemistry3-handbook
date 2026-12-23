@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.67pt" viewBox="0 0 378.1 194.67">
 <!-- figure a1-10-match-the-depth from figs/A1/a1-10-match-the-depth.py, function match; fig:bee-match -->
-<metadata id="m3-figure">{"name": "a1-10-match-the-depth", "source": "figs/A1/a1-10-match-the-depth.py", "function": "match", "labels": ["fig:bee-match"], "sha256": "783b9c1f6ff3f93f9ae930b2ee98a72fd19f80363049614f75f6dfd31efac46f", "kind": "drawing", "sidecar": "501d819a4c482378c4768050c6946f755d48fca2d6d86e7431b5408daec0a38f", "alt": "Three pairs of tubes with a blue liquid, seen from the side, with a round field above each. The left tube is 20 mm deep each time. The right one, with a stronger liquid, is 7, 12.5 and 20 mm deep. Only at 12.5 mm have both halves of the field the same blue."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-match-the-depth", "source": "figs/A1/a1-10-match-the-depth.py", "function": "match", "labels": ["fig:bee-match"], "sha256": "783b9c1f6ff3f93f9ae930b2ee98a72fd19f80363049614f75f6dfd31efac46f", "kind": "drawing", "sidecar": "6f4c855ba4d74ff2ea26cb832725bd4b4df7f29c65f8a0bfbf8aae7407749f88", "alt": "Three pairs of tubes with a blue liquid, seen from the side, with a round field above each. The left tube is 20 mm deep each time. The right one, with a stronger liquid, is 7, 12.5 and 20 mm deep. Only at 12.5 mm have both halves of the field the same blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

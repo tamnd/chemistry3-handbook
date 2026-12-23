@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-10-light-is-shared-not-subtracted from figs/A1/a1-10-light-is-shared-not-subtracted.py, function shared; fig:bee-shared -->
-<metadata id="m3-figure">{"name": "a1-10-light-is-shared-not-subtracted", "source": "figs/A1/a1-10-light-is-shared-not-subtracted.py", "function": "shared", "labels": ["fig:bee-shared"], "sha256": "7c1d5183e84281f3e037f7c05ea552dab885ef84218c4d33c6c9a7a704c6f810", "kind": "graph", "sidecar": "f3c883be3068cce8f65408b950de8bee7662e444d68f80def497212b2b20902c", "alt": "Six slices in a row. The bars for the light after each slice are 100, 50, 25, 12.5, 6.25, 3.13 and 1.56 percent. Below, the absorbance goes up like stairs: 0, 0.301, 0.602, 0.903, 1.204, 1.505 and 1.806."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-light-is-shared-not-subtracted", "source": "figs/A1/a1-10-light-is-shared-not-subtracted.py", "function": "shared", "labels": ["fig:bee-shared"], "sha256": "7c1d5183e84281f3e037f7c05ea552dab885ef84218c4d33c6c9a7a704c6f810", "kind": "graph", "sidecar": "263a44eef9d6d3286ca946344474371b3874656a9f108bc3f1995fefb9b633be", "alt": "Six slices in a row. The bars for the light after each slice are 100, 50, 25, 12.5, 6.25, 3.13 and 1.56 percent. Below, the absorbance goes up like stairs: 0, 0.301, 0.602, 0.903, 1.204, 1.505 and 1.806."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

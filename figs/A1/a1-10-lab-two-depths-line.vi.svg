@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a1-10-lab-two-depths-line from figs/A1/a1-10-lab-two-depths-line.py, function line; fig:bee-lab-line -->
-<metadata id="m3-figure">{"name": "a1-10-lab-two-depths-line", "source": "figs/A1/a1-10-lab-two-depths-line.py", "function": "line", "labels": ["fig:bee-lab-line"], "sha256": "ed25a5865738026f1ba0096f91be77e7abc5f7e0c9b2c28945f3f0c99ae9995b", "kind": "graph", "sidecar": "6cad9ede6123c98b2757b454597bb8a6d9d79ec1b9735a7514ac975b47dd3570", "alt": "Empty axes: one over the depth, from 0 to 0.06 per millimetre, against the share of strong tea from 0 to 1. A line goes from zero to 0.050 at 1, with a dashed line 10 percent above it and one 10 percent below. Light strips mark the shares 0.25, 0.40, 0.60 and 0.80."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-lab-two-depths-line", "source": "figs/A1/a1-10-lab-two-depths-line.py", "function": "line", "labels": ["fig:bee-lab-line"], "sha256": "ed25a5865738026f1ba0096f91be77e7abc5f7e0c9b2c28945f3f0c99ae9995b", "kind": "graph", "sidecar": "2871597875e81f2d5bd4aabf76b965f5940332cbfe42c6464ef45cfd760dbb9b", "alt": "Empty axes: one over the depth, from 0 to 0.06 per millimetre, against the share of strong tea from 0 to 1. A line goes from zero to 0.050 at 1, with a dashed line 10 percent above it and one 10 percent below. Light strips mark the shares 0.25, 0.40, 0.60 and 0.80."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

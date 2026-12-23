@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-10-slices-slider from figs/A1/a1-10-slices-slider.py, function slices; fig:bee-slices -->
-<metadata id="m3-figure">{"name": "a1-10-slices-slider", "source": "figs/A1/a1-10-slices-slider.py", "function": "slices", "labels": ["fig:bee-slices"], "sha256": "de9aad0bc0cb9877f703968c9a80135cb85b96788c6072763c566244fb2af1f0", "kind": "graph", "sidecar": "13b832e08b86e2594e1d2b53761206ce9d1e8c0d8f4e45d24fb610a57322165a", "alt": "Three rows. Light goes through two, four and eight equal slices. Behind them 64, 41 and 16.8 percent of it are left, and the bars of the absorbance are 0.194, 0.388 and 0.775 long."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-slices-slider", "source": "figs/A1/a1-10-slices-slider.py", "function": "slices", "labels": ["fig:bee-slices"], "sha256": "de9aad0bc0cb9877f703968c9a80135cb85b96788c6072763c566244fb2af1f0", "kind": "graph", "sidecar": "253d80e20c136ea254ba019e237e39e5b909e02547d648f6eb4057d6a968ef11", "alt": "Three rows. Light goes through two, four and eight equal slices. Behind them 64, 41 and 16.8 percent of it are left, and the bars of the absorbance are 0.194, 0.388 and 0.775 long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
