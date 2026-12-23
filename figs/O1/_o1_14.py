@@ -118,5 +118,47 @@ def the_map(c, colour, y0=0.0, arrows=True, numbers=True, strong=()):
     return b
 
 
-__all__ = ["ARROWS", "ASK", "FAMILY", "GATES", "KINDS", "PALE", "PLACES", "box", "INKS", "RIGHT", "STRUT", "WRONG", "backward", "bent", "both", "cross", "grid", "hook", "middle", "mol", "page", "plus",
+def cards(c, first, rows, top=8.95, high=1.77):
+    """Cards of the milestone, one under the other. first is the number of the first card. A row has the molecules (names of
+    records, or a tuple of name and size of a bond), and the partner: words, or the name of a record in a tuple of one."""
+    for k, (mols, partner, more) in enumerate(rows):
+        y = top - high * (k + 0.5)
+        c.rounded_rect(0.1, y - high / 2 + 0.08, 13.35, y + high / 2 - 0.08, 0.14, color="light", width=0.8)
+        c.circle((0.55, y), 0.27, fill=tint(INKS[0], 0.85), color=INKS[0], width=0.9)
+        c.text((0.55, y), str(first + k), color=INKS[0])
+        x = 1.15
+        for i, m in enumerate(mols):
+            name, bond = m if isinstance(m, tuple) else (m, 0.78)
+            if i:
+                words(c, x + 0.02, y, "and", "mutedtext", "right")
+                x += 0.82
+            x = mol(c, name, x, y, bond).box[2] + 0.12
+        plus(c, 7.65, y)
+        if isinstance(partner, tuple):
+            mol(c, partner[0], 8.0, y, 0.78)
+        elif more:
+            words(c, 8.0, y + 0.24, partner, "ink", "right")
+            words(c, 8.0, y - 0.24, more, "ink", "right")
+        else:
+            words(c, 8.0, y, partner, "ink", "right")
+        way(c, 11.9, y, 0.7)
+        words(c, 12.95, y, "?", "accent")
+
+
+def answers(c, first, rows, top=8.95, high=1.77, wide=6.72):
+    """Key drawings of the answers in two columns of five. A row has the molecules, and the words beside or under them."""
+    for k, (mols, lines) in enumerate(rows):
+        x0, y = 0.1 + wide * (k // 5), top - high * (k % 5 + 0.5)
+        words(c, x0 + 0.24, y, str(first + k), INKS[0])
+        x = x0 + 0.62
+        for m in mols:
+            name, bond = m if isinstance(m, tuple) else (m, 0.62)
+            x = mol(c, name, x, y, bond).box[2] + 0.35
+        for i, t in enumerate(lines):
+            words(c, x - 0.1, y + 0.42 * ((len(lines) - 1) / 2 - i), t, "mutedtext", "right")
+        if k % 5 < 4:
+            c.segment((x0, y - high / 2), (x0 + wide - 0.25, y - high / 2), color="light", width=0.5)
+
+
+__all__ = ["ARROWS", "ASK", "FAMILY", "GATES", "KINDS", "PALE", "PLACES", "answers", "box", "cards", "INKS", "RIGHT", "STRUT", "WRONG", "backward", "bent", "both", "cross", "grid", "hook", "middle", "mol", "page", "plus",
            "put", "ring", "state", "step", "the_map", "tint", "way", "words"]
