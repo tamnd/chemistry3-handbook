@@ -12,7 +12,7 @@ Write down two guesses first. At a depth of 10 cm the angle will be ______ degre
 
 ::: lab lab:mir-light-through-sugar (Light through syrup) {kind=home kit=kitchen,light,pharmacy adult=true materials="sugar 100 g, water 200 mL, salt 20 g, measuring-jug 1 piece, polarising-film 1 piece, safety-glasses 1 piece"}
 
-Take an hour. You need a tablet, a phone or a small screen that can lie flat and runs on its battery, and a clear bag that closes, big enough for it. You also need safety glasses, a kitchen scale, a tray, a ruler, card, a pencil and a clear straight glass that is about 5 cm wide inside and more than 10 cm high. The film can be the lens of polarising sunglasses.
+Take an hour. You need a tablet, a phone or a small screen that can lie flat and runs on its battery, and a clear bag that closes, big enough for it. You also need safety glasses, a kitchen scale, a tray, a ruler, card, a pencil and a clear straight glass that is about 5 cm wide inside and more than 10 cm high. Whole polarising sunglasses can take the place of the film. They stay whole: nobody breaks or takes out a lens. They do not take the place of the safety glasses.
 
 ::: safety
 
@@ -30,7 +30,7 @@ Take an hour. You need a tablet, a phone or a small screen that can lie flat and
 **Get ready.**
 
 1. Open a plain green picture on the screen and set the screen to its full brightness. Look at it through the film and turn the film slowly through half a turn. If the field gets dark at one position, your screen gives plane light. If it never gets dark, this screen does not work for the lab. Try another one. Now put the screen into the bag, close it, and look again. Some bags are made of stretched plastic that changes plane light. If the field does not get dark any more, turn the screen in the bag, or take another bag. For the same reason use a glass of real glass, and no plastic cup.
-2. Cut a round hole into a sheet of card, a little smaller than the film. Draw a circle of degrees round it, with a mark at each 10°. Tape a paper arrow to the edge of the film.
+2. Cut a round hole into a sheet of card, a little smaller than the film. Draw a circle of degrees round it, with a mark at each 10°. Tape a paper arrow to the edge of the film. With sunglasses, one lens lies over the hole and the arrow goes on the frame.
 3. Put 100 g of sugar into the jug. Fill it with warm tap water to about 180 mL and stir until all is clear. Then add water up to 200 mL. Wait until the bubbles are gone and the syrup is as warm as the room.
 
 ::: figure fig:mir-lab-set-up {fig=o1-06-lab-screen-set-up width=0.9}
