@@ -10,7 +10,7 @@ Can water leave one cup and climb into another, with no pipe between them? @sec:
 
 Write down your guess before you start: after one week the salt cup has gained ______ g, because ______.
 
-::: lab lab:pot-two-cups-one-box (Two cups under one box) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water 100 mL, salt 20 g, safety-glasses 1 piece"}
+::: lab lab:pot-two-cups-one-box (Two cups under one box) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water 100 mL, salt 20 g, thermometer 1 piece, safety-glasses 2 pieces"}
 
 The first day takes half an hour. After that it is five minutes a day, for two weeks.
 
@@ -18,19 +18,20 @@ The first day takes half an hour. After that it is five minutes a day, for two w
 
 Read this first. The salt water stands about for two weeks, and that is the main thing to think of.
 
-- **Wear:** safety glasses while you stir and when you pour away, because strong salt water stings in the eye.
+- **Wear:** safety glasses, one pair for each person at the table, whenever the box is open: while you stir, at each weighing and when you pour away. Strong salt water stings in the eye.
 - **The labels:** write "lab, do not drink" on both cups and on the box, before anything goes in. The cup with the clear water gets its label too.
 - **The place:** the box stands where no small child and no animal can reach it, and not among food. It must not stand in the sun or on a heater.
 - **The salt water:** nobody drinks or tastes it. It is much saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026].
 - **The cups and the box:** take light plastic cups that do not go back to the kitchen afterwards. The box does not go back to food either.
 - **The scale:** use one that runs on a battery, and wipe up drops at once. Small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after each reading the scale goes out of reach of small children.
+- **The thermometer:** use one with a display or with a coloured liquid. Never take an old one with mercury in it, because the vapour is poisonous when the glass breaks. One with a display can have a button battery too, so its lid stays closed and it goes out of reach with the scale.
 - **After each reading:** wash your hands.
 - **Throw away:** at the end both cups go down the sink with plenty of water, and not on plants. The empty cups go to the waste.
-- **If something goes wrong:** if somebody drank from the salt cup, call the poison centre at once, and make nobody throw up. If salt water is in an eye, rinse at once with plenty of running water and call while you rinse. When a child may have swallowed a battery, call the emergency number of your country at once. Write both numbers here before you start. Emergency: ______ Poison centre: ______
+- **If something goes wrong:** if somebody drank from the salt cup, call the poison centre at once, and make nobody throw up. If salt water is in an eye, take out contact lenses, rinse at once with plenty of running water for at least 15 to 20 minutes, and call while you rinse. When a child may have swallowed a battery, call the emergency number of your country at once, and do not make the child vomit. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
 
-**On the table.** Two equal plastic cups with a wide opening, and a clear plastic box that covers both, or a box with a lid. A tray, a spoon, a pen that writes on plastic, and a thermometer for the room. A kitchen scale with a step of 1 g or better 0.1 g. Water from the tap, and 20 g of table salt.
+**On the table.** Two equal plastic cups with a wide opening, and a clear plastic box that covers both, or a box with a lid. A tray, a spoon, a pen that writes on plastic, and the thermometer for the room. A kitchen scale with a step of 1 g or better 0.1 g. Water from the tap, and 20 g of table salt.
 
 1. Label everything as the safety box says. Weigh each empty cup and write its mass on it.
 2. Put 50 g of water into each cup. Stir 20 g of salt into one of them for some minutes. A little salt stays at the bottom, and that is right.
@@ -71,6 +72,8 @@ What the theory foresees, as a sketch with no numbers on the axis of time. The g
 - **Nothing in three days.** With a step of 1 g this can happen. We cannot tell you a rate, because it depends on the openings of the cups, on the height of the box and on the air in it. Wait longer, and do not call it a failure before the second week is over.
 
 ## Change one thing
+
+The safety box holds for these too, and both cups with salt water get the label.
 
 - A wider pair of cups. Does the rate grow with the area?
 - Half the salt, 10 g in 50 g of water, so that none stays at the bottom. The slope of $\mu$ is smaller. Is the rate smaller too?
