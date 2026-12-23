@@ -10,7 +10,7 @@ Chloroform and acetone obeyed two laws at the two ends of the table. One pair is
 
 ::: lab lab:mix-zawidzki (Two laws at two ends) {kind=data data=zawidzki-1900}
 
-Do not mix these liquids yourself. They belong in a laboratory. All the work here is with numbers.
+Do not mix these liquids yourself. Carbon disulfide is a poison, and the vapour of both catches fire easily, so they belong in a laboratory. All the work here is with numbers.
 
 A is carbon disulfide and B is acetone. The pure liquids have $p_\mathrm{A}^* = 512.3$ mmHg and $p_\mathrm{B}^* = 343.8$ mmHg [@zawidzki1900, Table 28].
 

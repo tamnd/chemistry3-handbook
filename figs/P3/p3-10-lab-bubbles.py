@@ -22,7 +22,7 @@ def cup(c, x, y, letter, bubbles):
 
 @figure("p3-10-lab-bubbles", size=(FULL, H), kind="apparatus",
         alt="From left to right: a warm bath at about 40 degrees Celsius with two open cups, W with bubbles and S without; a bath with ice and one open cup C with a "
-            "few bubbles; a pocket scale; and far away a bottle of sparkling water. Each cup has its own spoon.")
+            "few bubbles; a pocket scale; and a bottle of sparkling water that is back in the fridge. Each cup has its own spoon.")
 def lab(c):
     page(c, FULL, H)
     for x0, x1, colour, cups, words in ((0.4, 4.6, FIRST, ((1.6, "W", True), (3.35, "S", False)), ("warm bath, 40 °C",)),
@@ -43,7 +43,7 @@ def lab(c):
     c.path([(x - 0.5, 1.3), (x + 0.5, 1.3), (x + 0.5, 4.3), (x + 0.18, 4.95), (x + 0.18, 5.3), (x - 0.18, 5.3), (x - 0.18, 4.95), (x - 0.5, 4.3)], closed=True, width=1.1)
     c.path([(x - 0.24, 5.3), (x + 0.24, 5.3), (x + 0.24, 5.6), (x - 0.24, 5.6)], closed=True, fill="muted", width=0.8)
     lines(c, (x, 0.75), ("the bottle,",))
-    lines(c, (x, 0.3), ("far away",))
+    lines(c, (x, 0.3), ("back in the fridge",))
     c.segment((0.3, 1.22), (13.1, 1.22), width=0.8, color="muted")
     lines(c, (2.5, 5.3), ("W: sparkling, S: still",))
     lines(c, (6.6, 5.3), ("C: sparkling",))

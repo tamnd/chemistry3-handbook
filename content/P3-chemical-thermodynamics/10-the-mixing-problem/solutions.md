@@ -12,7 +12,7 @@ title: Solutions
 
 ::: answer chk:a-few-among-many
 1. R has the larger $k$, because more of it is in the water at the same pressure. So S has the larger $K_\mathrm{H}$. The two constants go opposite ways.
-2. The pressure rises. In warm water $k$ is smaller, so gas moves out of the water into the small space under the cap, until its pressure fits the new $k$. The gas that was there also presses more when it is warm.
+2. The pressure rises. In warm water $k$ is smaller, so gas moves out of the water into the small space under the cap, until its pressure fits the new $k$. The gas that was there also presses more when it is warm. A bottle holds this only up to a limit, so a closed one does not lie in the sun, on a heater or in a freezer.
 3. Step 5. The constant of the integration is $K_\mathrm{H}$. It would be $p_\mathrm{B}^*$ only if the range went on to pure B, and in a thin solution it does not.
 :::
 
@@ -75,7 +75,7 @@ About 0.05 mol or 2.3 g, which is 1.3 L. It fills between two and three such bot
 :::
 
 ::: solution exr:mix-gas-leaves
-Half a litre of water is 0.5 kg. It holds $0.035 \times 3 \times 0.5 = 0.0525$ mol, and nearly all of it goes in the end. As a gas at 1 bar and 298 K this is $V = nRT/p = 1.3$ L, between two and three bottles. The bottle does not burst, because dissolved molecules do not press like a gas. Only the gas under the cap presses on the wall, with 3 bar, and the plastic is made for more. The water is the store, and the small space on top sets the pressure.
+Half a litre of water is 0.5 kg. It holds $0.035 \times 3 \times 0.5 = 0.0525$ mol, and nearly all of it goes in the end. As a gas at 1 bar and 298 K this is $V = nRT/p = 1.3$ L, between two and three bottles. The bottle does not burst, because dissolved molecules do not press like a gas. Only the gas under the cap presses on the wall, with 3 bar, and the plastic is made for more. This has a limit too: keep a closed bottle away from sun, heaters and the freezer. The water is the store, and the small space on top sets the pressure.
 :::
 
 ::: answer exr:mix-p-to-a
@@ -155,7 +155,7 @@ First correct $k$ to 310.15 K. The pressure of nitrogen is 0.78 times the total 
 :::
 
 ::: answer exr:mix-diver
-(a) $k$ at 37 °C is 0.00055 mol/(kg bar). At the surface 0.43 mmol, at 30 m 1.71 mmol. (b) 1.28 mmol, which is 33 mL. (c) Henry's law is a straight line, and the pressure grows by 1 bar for each 10 m. When the pressure is taken away fast, the water holds more gas than it can keep at 1 bar, and bubbles can grow, as in the bottle. The sum leaves out, for example, that fat takes more nitrogen than water does, that blood carries the gas to the lungs, and that each part of the body needs its own time.
+(a) $k$ at 37 °C is 0.00055 mol/(kg bar). At the surface 0.43 mmol, at 30 m 1.71 mmol. (b) 1.28 mmol, which is 33 mL. (c) Henry's law is a straight line, and the pressure grows by 1 bar for each 10 m. When the pressure is taken away fast, the water holds more gas than it can keep at 1 bar, and bubbles can grow, as in the bottle. Such bubbles in a body can cripple or kill, so diving is learned with a trained teacher. The sum leaves out, for example, that fat takes more nitrogen than water does, that blood carries the gas to the lungs, and that each part of the body needs its own time.
 :::
 
 ::: hint exr:mix-vapour-to-excess

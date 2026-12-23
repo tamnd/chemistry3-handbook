@@ -38,4 +38,4 @@ Chapter 11 takes the solvent side of this chapter and moves a freezing point wit
 
 ## Other books
 
-The *International Critical Tables* of 1928 are free to read in scans, and volume III is full of pressures over mixtures [@ict1928]. Take a pair that you like and do @lab:mix-zawidzki again. Look first whether the table says $x$ as a mole fraction or as a weight.
+The *International Critical Tables* of 1928 are free to read in scans, and volume III is full of pressures over mixtures [@ict1928]. Take the numbers of a pair and do @lab:mix-zawidzki again. Look first whether the table says $x$ as a mole fraction or as a weight.

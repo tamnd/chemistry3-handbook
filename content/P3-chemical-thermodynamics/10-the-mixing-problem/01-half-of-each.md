@@ -2,7 +2,7 @@
 title: Half of each
 ---
 
-Take two liquids that are almost twins on paper: 1,2-dibromoethane and 1,2-dibromopropane. The second one has one $\ce{CH2}$ more. In 1900 Jan von Zawidzki kept them at 85.05 °C in a closed apparatus in Leipzig and read the pressure of the vapour [@zawidzki1900]. The first one gave 172.6 mmHg, the second one 127.2 mmHg. Then he mixed them.
+Take two liquids that are almost twins on paper: 1,2-dibromoethane and 1,2-dibromopropane. The second one has one $\ce{CH2}$ more. In 1900 Jan von Zawidzki kept them at 85.05 °C in a closed apparatus in Leipzig and read the pressure of the vapour [@zawidzki1900]. The first one gave 172.6 mmHg, the second one 127.2 mmHg. Then he mixed them. Both are poisons, so this is work for a laboratory.
 
 In one of the mixtures 52.6 % of the molecules were dibromopropane. Its part of the vapour had a pressure of 67.7 mmHg. That is 53 % of 127.2. The other substance, with 47.4 % of the molecules, gave 81.9 mmHg, and that is 47 % of 172.6. Half of the molecules, half of the pressure. He measured 17 mixtures of these two, and @fig:mix-ideal-lines has them all.
 

@@ -47,4 +47,6 @@ The fourth one is the vapour pressure of a liquid (Chapter 9). It depends on the
 
 At 35 °C chloroform has a vapour pressure of 293 mmHg, and acetone has 344. The old unit is the height of a column of mercury: 1 mmHg is 133.3 Pa. You mix the two so that half of the molecules are chloroform and half are acetone. What will the pressure over the mixture be: about 319 mmHg, in the middle? More? Less?
 
+Do this on paper only. Chloroform is a poison, and the vapour of acetone, which is in many nail polish removers, catches fire easily. Nobody mixes them at home.
+
 Write down your answer and a reason. @sec:mix-first-test has the measured value.
