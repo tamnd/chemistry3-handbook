@@ -29,7 +29,7 @@ def dew(c):
     dot(c, f(t, p), "ink", 0.1)
     dot(c, f(25, full), "ink", 0.08, True)
     words(c, *f(25.4, p - 0.0015), "0.0190 bar", pos="right")
-    words(c, *f(25.4, 0.0262), r"room for 40 \% more", HEAT, pos="right")
+    words(c, *f(25.4, 0.0262), r"room for 0.0127 bar more", HEAT, pos="right")
     words(c, *f(t - 0.4, 0.0215), "dew point 16.7 °C", ICE, pos="left")
     words(c, *f(9, 0.038), "liquid", WATER)
     words(c, *f(31, 0.008), "vapour", STEAM)

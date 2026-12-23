@@ -69,7 +69,7 @@ The set-up. Left: 5 mL of warm water, no air, the cap on. Right: the piston is p
 
 How do you know that it is vapour and not air? The force tells. Air would follow the gas law: twice the space, half the pressure. Vapour with its liquid has one freedom, and the temperature has used it up. So the pressure stays at 0.12 bar, however far you pull, and the force stays the same. If your arm says "equally hard at 7 and at 13 mL", you have felt the phase rule. The rubbing of the piston is there each time, and it is nearly the same each time.
 
-How much water went into the vapour? Take 10 mL of space at 0.124 bar and 323 K. The gas law gives $4.6 \times 10^{-5}$ mol, or 0.8 mg. For this the water gave 2.0 J, and 5 g of water get colder by 0.09 K. You cannot read that.
+How much water went into the vapour? At the mark of 13 mL the 5 mL of water leave 8 mL of space, at 0.124 bar and 323 K. The gas law gives $3.7 \times 10^{-5}$ mol, or 0.7 mg. For this the water gave 1.6 J, and 5 g of water get colder by 0.08 K. You cannot read that.
 
 ## It did not work? {#sec:ice-lab-trouble}
 

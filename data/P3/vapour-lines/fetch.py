@@ -69,6 +69,12 @@ def melting_pressure(T):
     return c["p"] * (1 + sum(c[f"a{i}"] * (1 - (T / c["T"]) ** c[f"b{i}"]) for i in (1, 2, 3)))
 
 
+def dense_ice_pressure(equation, T):
+    """The pressure in Pa at which ice III, V or VI melts at T, equations (2) to (4) of IAPWS R14-08."""
+    c = {r["symbol"]: float(r["value"]) for r in table("ice-line-coefficients") if r["equation"] == equation}
+    return 1e6 * c["p_MPa"] * (1 - c["a"] * (1 - (T / c["T"]) ** c["b"]))
+
+
 def sublimation_pressure(T):
     """The pressure in Pa of the vapour of ice at T, equation (6) of IAPWS R14-08."""
     c = {r["symbol"]: float(r["value"]) for r in table("ice-line-coefficients") if r["equation"] == "sublimation"}
@@ -93,7 +99,8 @@ def check():
             heat = b["H_vapour_kJ_per_mol"] - b["H_liquid_kJ_per_mol"]
             near(f"{name} at {b['T_K']:g} K, heat from the slope", -slope * grows / b["T_K"] / 1000, heat, 0.012 * heat)
     for r in table("check-values"):
-        got = {"melting": melting_pressure, "sublimation": sublimation_pressure}[r["equation"]](float(r["T_K"])) / 1e6
+        T = float(r["T_K"])
+        got = {"melting": melting_pressure, "sublimation": sublimation_pressure}.get(r["equation"], lambda T, name=r["equation"]: dense_ice_pressure(name, T))(T) / 1e6
         near(f"{r['equation']} at {r['T_K']} K", got, float(r["p_MPa"]), 0.6 * 10 ** (math.floor(math.log10(float(r["p_MPa"]))) - 5))
     near("two lines meet", sublimation_pressure(273.16), 611.657, 0.001)
     for r in table("formulas"):

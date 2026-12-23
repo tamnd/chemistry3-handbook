@@ -19,7 +19,7 @@ def walks(c):
     a, b = math.log10(1.01325), math.log10(0.003)
     c.arrow(tuple(f(120, a)), tuple(f(-20, a)), color=HEAT, width=2.2)
     c.arrow(tuple(f(120, b)), tuple(f(-20, b)), color=WORK, width=2.2)
-    words(c, *f(70, a + 0.28), "walk A", HEAT, size="small")
+    words(c, *f(30, a - 0.33), "walk A", HEAT, size="small")
     words(c, *f(108, b - 0.3), "walk B", WORK, size="small")
     words(c, *f(-15, 0.6), "ice", ICE, size="small")
     words(c, *f(45, 0.6), "water", WATER, size="small")

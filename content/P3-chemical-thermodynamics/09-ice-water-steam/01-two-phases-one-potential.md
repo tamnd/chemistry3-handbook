@@ -78,7 +78,7 @@ The two lines near 0 °C, at 1 bar and at 200 bar, seen against the line of wate
 So each pair of temperature and pressure has its own values of $\mu$. Draw $\mu$ over a floor with $T$ on one side and $p$ on the other, and each phase is a sheet that hangs over the floor (@fig:ice-two-planes). Two sheets cut each other in a line. On this line the two phases have the same potential, and there both can stay. Everywhere else one of them is lower. The line on the floor is a border on a map, and the map is a **phase diagram**. It has the axes $T$ and $p$, and each place on it tells which phase is lowest there.
 
 ::: figure fig:ice-two-planes {fig=p3-09-two-planes-cross width=1 interactive=p3-two-planes}
-The potential of ice and of water as two sheets over $T$ and $p$, with the differences drawn ten times too large. They cut in one line. Its shadow on the floor is the border between ice and water. In the moving figure you slide the pressure and see the cut.
+The potential of ice and of water as two sheets over $T$ and $p$. The sheet of water has its true slopes. The distance from it to the sheet of ice is drawn ten times too large, or you could not see it. For this reason the ice seems to climb to the warm side, although in truth both sheets fall. They cut in one line. Its shadow on the floor is the border between ice and water. In the moving figure you slide the pressure and see the cut.
 :::
 
 ::: check chk:ice-lines

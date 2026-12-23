@@ -1,5 +1,6 @@
 """P3, Chapter 9, fig:ice-three-views. Water that boils at 50 degrees in a syringe: seen, as molecules, and in symbols."""
 
+import math
 import random
 
 from _p3_09 import ICE, POOL, STEAM, STRUT, WATER, syringe, tint, vapour, water
@@ -26,9 +27,10 @@ def views(a, b, s):
             continue
         done.append((x, y))
         water(b, x, y, 0.3, rng.uniform(0, 360))
-    for x, y, t in ((3.6, 7.6, 30), (5.4, 8.2, 200), (6.6, 6.2, 120), (4.4, 5.2, 280), (5.8, 4.5, 10)):
+    for x, y, t, to in ((3.6, 7.4, 30, 200), (5.4, 8.2, 200, 20), (6.6, 6.2, 120, 285), (4.3, 5.4, 280, 110), (5.6, 4.6, 10, 235)):
         water(b, x, y, 0.3, t)
-        b.arrow((x + 0.45, y + 0.1), (x + 1.0, y + 0.5), color=STEAM, width=0.9)
+        u, v = math.cos(math.radians(to)), math.sin(math.radians(to))
+        b.arrow((x + 0.45 * u, y + 0.45 * v), (x + 1.1 * u, y + 1.1 * v), color=STEAM, width=0.9)
     b.text((5.0, 0.7), STRUT + "only water inside", color="mutedtext", size="footnotesize")
     assert round(vapour(323.15), 3) == 0.124
     s.text((5.0, 9.9), STRUT + "the vapour pushes", color=STEAM)

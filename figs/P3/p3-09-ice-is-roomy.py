@@ -16,7 +16,7 @@ def roomy(c):
     atoms = {}
     for col in range(4):
         for row in range(3):
-            x0, y0 = 1.05 + s * (col + 0.5 * (row % 2)), 1.7 + 1.5 * a * row
+            x0, y0 = 1.05 + s * (col + 0.5 * (row % 2)), 1.95 + 1.5 * a * row
             for k in range(6):
                 w = math.radians(30 + 60 * k)
                 p = (round(x0 + a * math.cos(w), 3), round(y0 + a * math.sin(w), 3))

@@ -15,3 +15,15 @@ sublimation,a3,-0.610598130e1
 sublimation,b1,0.333333333e-2
 sublimation,b2,0.120666667e1
 sublimation,b3,0.170333333e1
+melting-iii,T,251.165
+melting-iii,p_MPa,208.566
+melting-iii,a,0.299948
+melting-iii,b,60
+melting-v,T,256.164
+melting-v,p_MPa,350.1
+melting-v,a,1.18721
+melting-v,b,8
+melting-vi,T,273.31
+melting-vi,p_MPa,632.4
+melting-vi,a,1.07476
+melting-vi,b,4.6

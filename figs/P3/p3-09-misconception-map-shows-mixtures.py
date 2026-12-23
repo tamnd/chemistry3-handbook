@@ -29,6 +29,6 @@ def zone(c):
     for x, t in ((0.0, "0"), (0.5, "half"), (1.0, "all")):
         q = g(a + 6.01 * x, 0)
         c.segment((q[0], q[1] - 0.12), (q[0], q[1] + 0.12), color=WORK, width=1.4)
-        words(c, q[0] + (0.16 if x == 0 else 0), q[1] - 0.42, t, WORK, size="footnotesize")
+        words(c, q[0] + (0.3 if x == 0 else 0), q[1] - 0.42, t, WORK, size="footnotesize")
     words(c, *g(a + 3.0, -9.5), "share of the water", WORK, size="small")
     words(c, *g(a + 3.0, 4.5), "6.01 kJ/mol", WORK, size="small")

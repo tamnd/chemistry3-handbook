@@ -10,9 +10,9 @@
 | --- | --- |
 | `extract/lines.csv` | Pressure, volumes and enthalpies of the liquid and of the vapour that stand side by side, at 37 temperatures for water, 11 for carbon dioxide, 14 for ammonia and 12 for propane |
 | `extract/formulas.csv` | The constants of log10(p in bar) = A - B/(T + C) for liquid ethanol (Ambrose and Sprake 1970) and solid carbon dioxide (Giauque and Egan 1937), as the WebBook gives them, with the range |
-| `extract/ice-line-coefficients.csv` | The coefficients of equations (1) and (6) of the release: the pressure at which ice melts, from 251.165 K to 273.16 K, and the pressure of the vapour of ice, from 50 K to 273.16 K |
+| `extract/ice-line-coefficients.csv` | The coefficients of equations (1) to (4) and (6) of the release: the pressure at which common ice melts, from 251.165 K to 273.16 K, the same for ice III, V and VI up to 355 K, and the pressure of the vapour of ice, from 50 K to 273.16 K |
 | `extract/ice-triple-points.csv` | Table 1 of the release |
-| `extract/check-values.csv` | The two values of Table 3 of the release that test these equations |
+| `extract/check-values.csv` | The five values of Table 3 of the release that test these equations |
 | `extract/findlay-1904.csv` | The vapour pressure of cold water and of ice, and the pressures at which ice melts, as Findlay prints them |
 
 A program took the rows of the WebBook from its text tables, and nobody typed them. The coefficients of the release were typed once from the text of its PDF file. With them the equations give the check values in all the printed digits, and the two lines meet at the triple point.

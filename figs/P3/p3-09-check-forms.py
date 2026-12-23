@@ -8,11 +8,11 @@ ROWS = (("A", "yes", "no", ""), ("B", "no", "", "yes"), ("C", "", "yes", "no"), 
 
 
 @figure("p3-09-check-forms", size=(WIDE, 2.4), aspect="auto", kind="graph",
-        alt="A table with the columns: in its own field, a lower form exists, can change by itself. Row A: yes, no, gap. Row B: no, gap, yes. Row C: gap, yes, no. Row D: yes, no, yes.")
+        alt="A table with the columns: in its own field, a lower form exists, changed after a year. Row A: yes, no, gap. Row B: no, gap, yes. Row C: gap, yes, no. Row D: yes, no, yes.")
 def table(c):
     page(c, WIDE, 2.4)
     xs = (2.9, 5.9, 9.0)
-    for x, a, b in zip(xs, ("in its own", "a lower form", "can change"), ("field?", "exists?", "by itself?")):
+    for x, a, b in zip(xs, ("in its own", "a lower form", "changed"), ("field?", "exists?", "after a year?")):
         words(c, x, 5.65, a, size="small")
         words(c, x, 5.2, b, size="small")
     c.segment((0.2, 4.85), (10.6, 4.85), color="ink", width=1.0)

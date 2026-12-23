@@ -22,8 +22,10 @@ def loop(c):
     words(c, 5.5, 5.45, r"boiling at $T$", HEAT)
     words(c, 5.5, 3.1, r"back to liquid at $T-\mathrm{d}T$", ICE)
     words(c, 5.6, 4.3, "work of one round", WORK)
-    c.arrow((1.95, 3.6), (1.95, 5.0), color="ink", width=1.0, both=True)
-    words(c, 1.58, 4.3, r"$\mathrm{d}p$", pos="center", size="small")
+    c.path([(8.8, 5.0), (9.75, 5.0)], color="muted", width=0.8, dash="dashed")
+    c.path([(9.2, 3.6), (9.75, 3.6)], color="muted", width=0.8, dash="dashed")
+    c.arrow((9.6, 3.6), (9.6, 5.0), color="ink", width=1.0, both=True)
+    words(c, 9.8, 4.3, r"$\mathrm{d}p$", pos="right")
     c.arrow((2.3, 1.8), (8.7, 1.8), color="ink", width=1.0, both=True)
     words(c, 5.5, 2.15, r"$\Delta_{\mathrm{vap}}V$")
     for x, y in ((2.3, 3.6), (8.7, 5.0)):

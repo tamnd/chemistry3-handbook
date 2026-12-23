@@ -2,17 +2,17 @@
 
 import math
 
-from _p3_09 import HEAT, POOL, STEAM, WATER, WORK, page, rect, water, words
+from _p3_09 import HEAT, OXYGEN, POOL, STEAM, WATER, WORK, page, rect, water, words
 
 from chb.figlib import FULL, figure
 
 NITROGEN = "#2563EB"
 
 
-def pair(c, x, y, r, turn):
+def pair(c, x, y, r, turn, fill=NITROGEN):
     dx, dy = 0.62 * r * math.cos(turn), 0.62 * r * math.sin(turn)
     for s in (-1, 1):
-        c.circle((x + s * dx, y + s * dy), r, n=30, fill=NITROGEN, color="ink", width=0.6)
+        c.circle((x + s * dx, y + s * dy), r, n=30, fill=fill, color="ink", width=0.6)
 
 
 def crowd(c, x0, x1, holes):
@@ -27,7 +27,7 @@ def crowd(c, x0, x1, holes):
 
 
 @figure("p3-09-misconception-bubbles-are-air", size=(FULL, 3.1), aspect="auto", kind="particles",
-        alt="Left: a small bubble in warm water, with six pairs of blue balls, the molecules of air, and one water molecule. Right: a large bubble in boiling water, with only water molecules, far apart. The molecules of the liquid around both are the same, close together.")
+        alt="Left: a small bubble in warm water, with four pairs of blue balls and one pair of red balls, the nitrogen and the oxygen of the air, and one water molecule. Right: a large bubble in boiling water, with only water molecules, far apart. The molecules of the liquid around both are the same, close together.")
 def bubbles(c):
     page(c, FULL, 3.1)
     for x0, x1, hole, title, col in ((0.1, 6.45, (3.25, 3.35, 0.95), "warm water, 50 °C", WATER), (7.0, 13.35, (10.2, 3.5, 2.1), "boiling water, 100 °C", HEAT)):
@@ -35,8 +35,8 @@ def bubbles(c):
         crowd(c, x0, x1, [hole])
         c.circle(hole[:2], hole[2], n=90, fill="white", color=WATER, width=1.4)
         words(c, (x0 + x1) / 2, 6.75, title, col)
-    for x, y, t in ((2.75, 3.75, 0.4), (3.5, 3.9, 1.9), (2.8, 3.0, 2.6), (3.75, 3.25, 0.9), (3.3, 2.75, 0.2)):
-        pair(c, x, y, 0.12, t)
+    for k, (x, y, t) in enumerate(((2.75, 3.75, 0.4), (3.5, 3.9, 1.9), (2.8, 3.0, 2.6), (3.75, 3.25, 0.9), (3.3, 2.75, 0.2))):
+        pair(c, x, y, 0.12, t, OXYGEN if k == 3 else NITROGEN)          # one in five is oxygen
     water(c, 3.25, 3.4, 0.12, 40.0)
     for k, (x, y) in enumerate(((9.1, 4.4), (10.3, 4.9), (11.4, 4.2), (8.9, 3.1), (10.1, 3.6), (11.5, 2.9), (9.7, 2.2), (10.8, 2.0))):
         water(c, x, y, 0.13, 100.0 * k)

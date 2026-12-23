@@ -14,7 +14,7 @@ def account(m): return COST * border(m) - GAIN * m ** 3
 
 
 @figure("p3-09-small-start-costs", size=(FULL, 3.3), aspect="auto", kind="graph",
-        alt="Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls below zero at 27.")
+        alt="Left: cubes with 3, 10 and 27 molecules along an edge, cut to show the coloured border. In the smallest nearly all molecules are at the border. Right: the sum of cost and gain climbs to a hill at 18 molecules along the edge and falls from there, and it is below zero at 27.")
 def start(c):
     page(c, FULL, 3.3)
     best = max(range(3, 40), key=account)
@@ -39,7 +39,7 @@ def start(c):
     draw(c, f, [q for q in pts if q[1] > -1100], WORK, 2.4)
     dot(c, f(18, 494), WORK, 0.1)
     dot(c, f(27, account(27)), WORK, 0.1)
-    words(c, *f(13.5, 610), "the hill", WORK, size="small")
-    words(c, *f(26, -330), "from 27 on", WORK, pos="left", size="small")
-    words(c, *f(26, -540), "it can grow", WORK, pos="left", size="small")
+    words(c, *f(18, 610), "the top: 18", WORK, size="small")
+    words(c, *f(26, -330), "below zero", WORK, pos="left", size="small")
+    words(c, *f(26, -540), "from 27 on", WORK, pos="left", size="small")
     assert math.isfinite(account(2))

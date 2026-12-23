@@ -42,7 +42,7 @@ Frost goes from solid to gas too, on a cold and dry winter day. The vapour of wa
 The corner of carbon dioxide lies above the pressure of the air. At 1 bar you go from solid to gas. In a closed steel bottle the pressure is higher, and there the carbon dioxide is liquid. Data: [@nistvapour2026; @nistphase2026].
 :::
 
-@fig:ice-three-maps puts water, carbon dioxide and sulfur on one scale. Look at the lines of melting. All of them are nearly upright, since the volumes change little. Only that of water leans to the left. The vapour lines all bend in the same way, for @eq:ice-cc draws them.
+@fig:ice-three-maps puts water, carbon dioxide and sulfur on one scale. Look at the lines of melting. All of them are nearly upright, since the volumes change little. Only that of water leans to the left. The vapour lines of water and of carbon dioxide bend in the same way, for @eq:ice-cc draws both. Sulfur has such a line too, but its vapour is so thin that the line lies far under the lower edge of the picture.
 
 ::: figure fig:ice-three-maps {fig=p3-09-three-maps-one-scale width=1}
 Three substances on one scale. Solid lines are measured, and thin ones are computed from a slope. The pressure of 1 bar is dashed. It meets a liquid for water and for sulfur, and none for carbon dioxide. Data: [@nistvapour2026; @nistphase2026; @findlay1904].
@@ -83,7 +83,7 @@ This is the **phase rule**. It answers the question of the three laboratories. W
 @fig:ice-count makes the count for more than one component too. Salt water in an open cup has three freedoms: its temperature, its pressure and its strength. As soon as ice floats in it there are two. If you say the pressure and the strength, the temperature is no longer yours. This is the line that Chapter 11 follows on a winter road.
 
 ::: figure fig:ice-count {fig=p3-09-count-freedoms width=1}
-The count for six kinds of systems: unknowns, conditions, and what is left.
+The count for six kinds of systems. Each circle is one unknown. A crossed circle is used up by one condition, and the full ones are left. They are the freedoms.
 :::
 
 What is not a freedom? The *amounts*. Ten grams of ice in a litre of water and a kilogram of ice in a glass of water have the same temperature. The rule does not know how much there is. It counts only quantities of the kind that do not grow with the size.
@@ -92,10 +92,10 @@ Count the components with care when the substances react. In a lime kiln there a
 
 ## More ice than one {#sec:ice-high-ice}
 
-What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and the next form, ice VI, melts at 81.9 °C when the pressure is 2216 MPa [@iapwsmelting2011]. @fig:ice-high goes up to 1 GPa. This is ice that would burn your hand.
+What happens to ice if you go on pressing? The melting line leans to the left until 251.165 K and 208.6 MPa. There a second kind of ice begins, ice III, with a new corner. From there on the melting line leans to the *right*, since the new ices are denser than water. At 632 MPa it is back at 0 °C, and there ice VI begins. @fig:ice-high goes up to 1000 MPa, where this ice melts at 27 °C. At 2216 MPa it melts at 81.9 °C [@iapwsmelting2011]. This is ice that would burn your hand.
 
 ::: figure fig:ice-high {fig=p3-09-high-ice width=1}
-The melting line of water up to 1 GPa, in the numbers of the international release. Each dot is a triple point with two kinds of ice and water. The dashed parts are straight lines between the dots. Data: [@iapwsmelting2011].
+The melting line of water up to 1 GPa, in the numbers of the international release. Each dot is a triple point with two kinds of ice and water. Each kind of ice has its own formula for its part of the line. Data: [@iapwsmelting2011].
 :::
 
 ::: check chk:ice-freedom

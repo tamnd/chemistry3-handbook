@@ -33,8 +33,8 @@ title: Solutions
 :::
 
 ::: answer chk:ice-forms
-1. Row A: it cannot change by itself, "no", because no form is lower. Row B: a lower form exists, "yes". Row C: "yes".
-2. Row D. A substance in its own field has the lowest form already. Then no lower one exists.
+1. Row A: it cannot change by itself, "no", because no form is lower. Row B: a lower form exists, "yes". Row C: "no", because a lower form exists. It has not changed in a year, but that does not make the field its own.
+2. Row D. A substance in its own field has the lowest form already. Then no lower one exists, and it has nothing to change into.
 3. "Stable". Diamond at 1 bar is *metastable*: a lower form exists, and the way to it is far too slow. The second sentence may stay.
 4. From the ice to the water. Above 0 °C the ice has the higher potential, and so the higher vapour pressure. But it does not wait for the air: it melts where it is.
 :::
@@ -79,7 +79,7 @@ and $T = 365.9$ K, or 92.8 °C. This is 7 K less than at the sea. The table of w
 ::: solution exr:ice-room-air
 At 60 percent the water has 0.0190 bar. The gas law gives
 $$ n = \frac{\qty{1900}{Pa} \times \qty{50}{m^3}}{\qty{8.314}{J/(mol K)} \times \qty{298.15}{K}} = \qty{38}{mol}. $$
-This is 0.69 kg, a good bottle and three large glasses. Most people guess less, because the water in the air cannot be seen.
+This is 0.69 kg, about three large glasses. Most people guess less, because the water in the air cannot be seen.
 :::
 
 ## Two ideas
@@ -97,13 +97,15 @@ so 1.04 cm³ for one mole of atoms.
 :::
 
 ::: answer exr:ice-two-readings
-1. 41.9 kJ/mol. 2. 43.2 kJ/mol. 3. Ethanol has a smaller heat and a larger entropy of boiling, and both go in the same direction.
+1. 41.9 kJ/mol. 2. 43.2 kJ/mol. 3. The line of ethanol has a heat that is 3 percent smaller and an entropy that is 3 percent larger, and both pull the boiling point down.
 :::
 
 ::: solution exr:ice-two-readings
 1. $\ln(1.013/0.0585) = 2.852$, and $1/293.15 - 1/351.45 = 5.659 \times 10^{-4}$ 1/K. So $\Delta_\mathrm{vap}H = 8.314 \times 2.852/(5.659 \times 10^{-4}) = 41.9$ kJ/mol.
 2. $\ln(0.474/0.0234) = 3.009$, and $1/293.15 - 1/353.15 = 5.796 \times 10^{-4}$ 1/K. This gives 43.2 kJ/mol.
-3. A liquid boils where $\Delta H/T$ has become as small as $\Delta S$. With the values above, ethanol has $41{,}900/351.45 = 119$ J/(mol K) and water $43{,}200/373.12 = 116$. They are near each other, and the pressures of both reach 1 atm at $T = \Delta H/\Delta S$. A heat that is 3 percent smaller and an entropy that is 3 percent larger give together 6 percent, or 22 K. Each of the two differences is small, and the temperature shows their sum.
+3. The line of ethanol has $41{,}900/351.45 = 119$ J/(mol K) and that of water $43{,}200/373.12 = 116$. A heat that is 3 percent smaller and an entropy that is 3 percent larger give together 6 percent, or 22 K. Each of the two differences is small, and the temperature shows their sum.
+
+Be careful with the two entropies. They belong to the straight lines, so they are means over 60 K, and not the values at the boiling point. There the heat of water is only 40.65 kJ/mol, and $40{,}650/373.12 = 109$ J/(mol K). Heat and entropy both fall when a liquid gets hotter, and two readings cannot show that. So the 22 K are safe, and how they divide into heat and entropy is not.
 :::
 
 ::: answer exr:ice-brine

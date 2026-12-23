@@ -52,7 +52,7 @@ Ethanol has a vapour pressure of 0.0585 bar at 20 °C, and it boils at 78.3 °C 
 
 1. Find the heat of vaporization from these two readings.
 2. Water has 0.0234 bar at 20 °C and 0.474 bar at 80 °C. Do the same for water.
-3. The heats of the two liquids are nearly equal. Why does ethanol still boil 22 K lower? Look at the entropy of boiling, $\Delta_\mathrm{vap}H/T$, for both.
+3. The heats of the two liquids are nearly equal. Why does ethanol still boil 22 K lower? Each of your two straight lines reaches 1 atm at $T = \Delta H/\Delta S$. Find $\Delta S$ for both lines.
 :::
 
 ::: exercise exr:ice-brine {level=2 kind=computation}

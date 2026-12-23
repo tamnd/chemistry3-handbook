@@ -62,10 +62,10 @@ How many are at the border? Take a cube with $m$ molecules along each edge. It h
 | 30 | 27,000 | 5048 | 19 percent |
 | 100 | 1,000,000 | 58,808 | 6 percent |
 
-Now an account with an invented price. Each molecule that becomes ice at −10 °C brings 0.213 kJ/mol. Suppose that a molecule at the border costs 1 kJ/mol. For the small cube with 10 along the edge the gain is 213 and the cost 488, in the same unit. It loses. With 27 along the edge the gain is 4193 and the cost 4058, and for the first time the crystal is worth it. So small crystals melt away again, and only a lucky one gets large enough to grow. A speck of dust or a bit of ice gives a ready surface, and then the wait is over (@fig:ice-small-start).
+Now an account with an invented price. Each molecule that becomes ice at −10 °C brings 0.213 kJ/mol. Suppose that a molecule at the border costs 1 kJ/mol. For the small cube with 10 along the edge the gain is 213 and the cost 488, in the same unit. It loses. With 27 along the edge the gain is 4193 and the cost 4058, and for the first time the whole account is paid. But the turn comes earlier. The sum of cost and gain is largest at 18 along the edge. Below 18 each new layer costs more than it brings, and above 18 it brings more than it costs. So crystals below this size melt away again, and only a lucky one gets over the hill. From there on it grows. A speck of dust or a bit of ice gives a ready surface, and then the wait is over (@fig:ice-small-start).
 
 ::: figure fig:ice-small-start {fig=p3-09-small-start-costs width=1}
-Three cubes with their borders in colour, and the account for each size at −10 °C. The price of 1 kJ/mol for a border molecule is invented. The gain grows with the volume and the cost with the surface, so the sum climbs first and falls later.
+Three cubes with their borders in colour, and the account for each size at −10 °C. The price of 1 kJ/mol for a border molecule is invented. The gain grows with the volume and the cost with the surface, so the sum climbs first and falls later. The top is at 18 along the edge.
 :::
 
 This explains a rule that looks unfair at first. Water can wait below its melting point, but ice does not wait above it. Nobody had seen ice above 0 °C at 1 atm, says Findlay [@findlay1904, page 30]. Ice in air always has a surface, and a melt can begin there without a costly start.

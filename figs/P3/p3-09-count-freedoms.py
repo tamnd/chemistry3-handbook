@@ -13,7 +13,7 @@ def count(c):
     page(c, FULL, 3.4)
     for x, t in ((5.45, "$C$"), (6.35, "$P$"), (12.6, r"$\mathcal{F}$")):
         words(c, x, 8.2, t)
-    words(c, 9.2, 8.2, "unknowns, crossed out", "mutedtext")
+    words(c, 9.2, 8.2, "unknowns (crossed: used up)", "mutedtext")
     for k, (name, C, P) in enumerate(ROWS):
         y = 7.25 - 1.18 * k
         unknowns, conditions = 2 + P * (C - 1), C * (P - 1)

@@ -12,7 +12,7 @@ From two sheets to a border, from the border to a map, and from the map to a cou
 - *The slope.* On a border $\mathrm{d}p/\mathrm{d}T = \Delta H/(T\,\Delta V)$. This is exact for each pair of phases.
 - *The lean.* The sign of $\Delta V$ decides. Ice shrinks when it melts, so its line leans to the left, by 0.0075 K for 1 atm.
 - *The vapour line.* If the vapour is an ideal gas, $\ln p$ against $1/T$ is nearly a straight line with the slope $-\Delta_\mathrm{vap}H/R$. One reading and one heat give the pressure at other temperatures.
-- *Boiling.* A liquid boils where its vapour pressure is equal to the pressure outside. For water that is 71 °C on Everest, 120 °C in a pressure cooker, and 50 °C in a syringe.
+- *Boiling.* A liquid boils where its vapour pressure is equal to the pressure outside. For water that is 72 °C on Everest, 120 °C in a pressure cooker, and 50 °C in a syringe.
 - *The count.* $\mathcal{F} = C - P + 2$. A field of a pure substance has two freedoms, a line one, a corner none.
 - *Waiting.* The map tells which phase is lowest and not when it comes. Diamond, cold water and yellow needles of sulfur are metastable: a lower form exists, and the start is costly or the way is blocked.
 

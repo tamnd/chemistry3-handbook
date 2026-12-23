@@ -56,10 +56,10 @@ def maps(c):
             c.path(P([*a, *b[::-1]]), closed=True, fill="#B9CDF6", color=None)
             c.path(P([*b, (480, HI), (480, LO)]), closed=True, fill=LIQUID, color=None)
             thin = [(a, "solid"), (b, "solid")]
-            names = (("solid", 250, 1.8, ICE), ("liquid", 440, 1.8, WATER))
+            names = (("solid", 250, 1.8, ICE), ("liquid", 437, -1.4, WATER))
             c.segment(tuple(f(381, -1.4)), tuple(f(330, -1.4)), color=ICE, width=0.8)
             words(c, *f(326, -1.4), "second solid", ICE, pos="left", size="footnotesize")
-        f.axes("", "", "", "", xticks=(200, 300, 400), yticks=(-2, 0, 2), yticklabels=("0.01", "1", "100") if k == 0 else ("", "", ""), over=0.0)
+        f.axes("", "", "", "", xticks=(200, 300, 400), yticks=(-2, 0, 2), yticklabels=("0.01", "1", "100") if k == 0 else ("", "", ""), over=0.12)
         draw(c, f, [(150, y1), (480, y1)], WORK, 1.2, "dashed")
         for q in lines:
             draw(c, f, q, "ink", 2.2)

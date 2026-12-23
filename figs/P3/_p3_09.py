@@ -61,6 +61,12 @@ def melting(T):
     return _C["melting", "p"] * (1 + sum(_C["melting", f"a{i}"] * (1 - x ** _C["melting", f"b{i}"]) for i in (1, 2, 3)))
 
 
+def melting_dense(T):
+    """The pressure in Pa at which ice III, V or VI melts at T, from 251.165 to 355 K."""
+    name = "melting-iii" if T < _C["melting-v", "T"] else "melting-v" if T < _C["melting-vi", "T"] else "melting-vi"
+    return 1e6 * _C[name, "p_MPa"] * (1 - _C[name, "a"] * (1 - (T / _C[name, "T"]) ** _C[name, "b"]))
+
+
 def ice_vapour(T):
     """The pressure in Pa of the vapour of ice at T."""
     x = T / _C["sublimation", "T"]
@@ -178,5 +184,5 @@ def arrowhead(c, p, q, colour="ink", width=1.4, **kw):
 
 __all__ = ["ATM", "BLUE", "CP_ICE", "CP_STEAM", "CP_WATER", "ENTROPY", "GAS", "GIBBS", "GLASS", "GREY", "HEAT", "HYDROGEN", "ICE", "LINES", "LIQUID",
            "MATTER", "OXYGEN", "POOL", "R", "SOLID", "STEAM", "STEEL", "STOCK", "STRUT", "S_ICE", "S_STEAM", "S_WATER", "T0", "TB", "WATER", "WORK",
-           "arrowhead", "ball", "boiling", "bubble", "curve", "dot", "draw", "flame", "fluid", "gap", "graph", "grey", "ice_vapour", "melting", "mu", "note", "page",
+           "arrowhead", "ball", "boiling", "bubble", "curve", "dot", "draw", "flame", "fluid", "gap", "graph", "grey", "ice_vapour", "melting", "melting_dense", "mu", "note", "page",
            "panel", "physics", "pot", "rect", "spring", "syringe", "thermo", "tint", "top", "under", "vapour", "water", "words"]

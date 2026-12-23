@@ -68,10 +68,10 @@ $$ \frac{1}{T_2} = \frac{1}{T_1} - \frac{R}{\Delta_\mathrm{vap}H}\ln\frac{p_2}{p
 $$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{K}} + \frac{\qty{8.314}{J/(mol K)} \times 1.10}{\qty{40650}{J/mol}} = \qty{2.905e-3}{1/K}. $$
 - *The answer.* $T_2 = 344.2$ K, or 71.1 °C.
 
-The table of water reaches 0.337 bar at 71.8 °C [@nistvapour2026]. We are wrong by 0.7 K, since the heat is not constant between 72 and 100 °C.
+The table of water reaches 0.337 bar at 71.8 °C [@nistvapour2026]. So the water on Everest boils at 72 °C, and our half page says 71. It is wrong by 0.7 K, since the heat is not constant between 72 and 100 °C.
 :::
 
-Why do the potatoes stay hard? They cook by a chemical change, and in Chapter 6 of P2 you saw that such a change slows down when it gets colder. At 71 °C it is slow, and a stove cannot make the water hotter while it boils. @fig:ice-height goes from the sea to the summit.
+Why do the potatoes stay hard? They cook by a chemical change, and in Chapter 6 of P2 you saw that such a change slows down when it gets colder. At 72 °C it is slow, and a stove cannot make the water hotter while it boils. @fig:ice-height goes from the sea to the summit.
 
 ::: figure fig:ice-height {fig=p3-09-boil-at-height width=1 interactive=p3-boil-at-height}
 The pressure of the air and the boiling point of water against the height. The pressure is a formula for high mountains [@west1999], the boiling point follows from the table. In the moving figure you choose a height and look into the pot.
@@ -107,7 +107,7 @@ You can hold that with one arm. @sec:ice-lab-question is the lab.
 
 ## Dew, laundry and the rest of the air {#sec:ice-dew}
 
-In a room the vapour is not under its own pressure. Air is there too, and it adds 1 bar on the water. Does that change $p^*$? Only by a hair: @exr:ice-hundred-bar shows that 100 bar of gas raise it by 7 percent, so 1 bar raises it by less than a tenth of a percent. So the part of the pressure that comes from water, $p_\mathrm{w}$, can be compared with the same line as before.
+In a room the vapour is not under its own pressure. Air is there too, and it adds 1 bar on the water. Does that change $p^*$? Only by a hair: @exr:ice-hundred-bar shows that 100 bar of gas raise it by 8 percent, so 1 bar raises it by less than a tenth of a percent. So the part of the pressure that comes from water, $p_\mathrm{w}$, can be compared with the same line as before.
 
 The *relative humidity* is $p_\mathrm{w}/p^*$. If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew). Below it water falls out, as dew, as fog, or on a cold bottle.
 

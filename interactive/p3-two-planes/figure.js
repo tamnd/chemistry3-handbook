@@ -26,7 +26,7 @@ chbFigure("p3-two-planes", (function () {
     view: "0 0 476 250",
     model: function (v) { return { Tm: edge(v.p), ice: 1.965 * (v.p - 1), water: 1.802 * (v.p - 1), say: v.p < 10 ? "start" : v.p < 140 ? "little" : "more" }; },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", p = v.p, T = m.Tm, ice = vi ? "nước đá" : "ice", water = vi ? "nước lỏng" : "water", g = frame(300, 466, 26, 208, [-4, 2], [-100, 100], [[-4, "−4"], [-3, "−3"], [-2, "−2"], [-1, "−1"], [0, "0"], [1, "1"], [2, "2"]], [[-100, "−100"], [-50, "−50"], [0, "0"], [50, "50"], [100, "100"]]);
+      var vi = t.lang === "vi", p = v.p, T = m.Tm, ice = vi ? "nước đá" : "ice", water = vi ? "nước lỏng" : "water", g = frame(300, 466, 26, 208, [-4, 2], [-100, 120], [[-4, "−4"], [-3, "−3"], [-2, "−2"], [-1, "−1"], [0, "0"], [1, "1"], [2, "2"]], [[-100, "−100"], [-50, "−50"], [0, "0"], [50, "50"], [100, "100"]]);
       function ice_at(x) { return S * x + DV * (p - 1); }
       return '<rect class="bg" x="0" y="0" width="476" height="250"/>' +
         area([floor(-4, 1), floor(edge(1), 1), floor(edge(400), 400), floor(-4, 400)], ICE, 0.16) + area([floor(edge(1), 1), floor(2, 1), floor(2, 400), floor(edge(400), 400)], WATER, 0.16) +
@@ -34,7 +34,7 @@ chbFigure("p3-two-planes", (function () {
         path([floor(-4, p), floor(2, p)], "#475569", 1, 'stroke-dasharray="4 3"') + path([sheet(T, p, false), floor(T, p)], "#475569", 1, 'stroke-dasharray="4 3"') +
         path([sheet(-4, p, false), sheet(T, p, false)], WATER, 1.2) + path([sheet(T, p, true), sheet(2, p, true)], ICE, 1.2) + path([sheet(-4, p, true), sheet(T, p, true)], ICE, 3.4) + path([sheet(T, p, false), sheet(2, p, false)], WATER, 3.4) +
         dot(sheet(T, p, false), 4.5, "#111827") + dot(floor(T, p), 3.5, "#111827") + text(40, 248, ice, "", ICE) + text(130, 248, water, "", WATER) +
-        g.out + path([g.at([-4, 0]), g.at([T, 0])], WATER, 1.2) + path([g.at([T, 0]), g.at([2, 0])], WATER, 3.4) + path([g.at([-4, ice_at(-4)]), g.at([T, 0])], ICE, 3.4) + path([g.at([T, 0]), g.at([2, Math.min(100, ice_at(2))])], ICE, 1.2) +
+        g.out + path([g.at([-4, 0]), g.at([T, 0])], WATER, 1.2) + path([g.at([T, 0]), g.at([2, 0])], WATER, 3.4) + path([g.at([-4, ice_at(-4)]), g.at([T, 0])], ICE, 3.4) + path([g.at([T, 0]), g.at([2, Math.min(120, ice_at(2))])], ICE, 1.2) +
         dot(g.at([T, 0]), 4.5, "#111827") + text(g.x(1.1), g.y(0) + 17, water, 'text-anchor="middle"', WATER) + text(g.x(-3.3) + 8, g.y(ice_at(-3.3)) + 14, ice, "", ICE) +
         text(8, 13, (vi ? "hai tấm, lát cắt ở " : "two sheets, cut at ") + p + " bar") + text(262, 13, vi ? "lát cắt: μ trừ μ của nước lỏng, J/mol" : "the cut: μ minus μ of water, J/mol") +
         text(383, 246, vi ? "nhiệt độ, °C" : "temperature in °C", 'text-anchor="middle"');

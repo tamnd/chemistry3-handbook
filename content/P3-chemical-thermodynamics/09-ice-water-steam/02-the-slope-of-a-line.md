@@ -48,7 +48,7 @@ $\Delta H$ of melting is positive. So the sign of the slope is the sign of $\Del
 Ice is the odd one, and you can see why. In ice each molecule of water holds four others at fixed angles, and the net that they make has wide holes (@fig:ice-roomy). When ice melts, the net loses its order, and some molecules come to lie where the holes were. So water has a smaller volume.
 
 ::: figure fig:ice-roomy {fig=p3-09-ice-is-roomy width=0.9}
-The net of ice, seen along the channels. Each oxygen atom has four neighbours. The holes run through the whole crystal. The same number of molecules takes 8 percent less room as a liquid.
+The net of ice, seen along the channels. Each oxygen atom has four neighbours. You see three of them. The fourth stands exactly in front of the atom or behind it. The holes run through the whole crystal. The same number of molecules takes 8 percent less room as a liquid.
 :::
 
 @fig:ice-lean has nine changes from the book of Findlay, and seven of them lean to the right. One atmosphere moves the melting point of an organic solid by about 0.03 K, as a mean, and that of camphor by 0.13 K. Ice is the only melting line here that leans to the left. But look at ammonium nitrate. It changes from one *solid* form to another near 86 °C, and this line leans to the left too [@findlay1904, pages 26 to 68].

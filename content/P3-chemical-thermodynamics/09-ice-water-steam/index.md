@@ -6,9 +6,9 @@ title: "Ice, Water, Steam"
 A pot in the snow, high on a mountain. The water boils, and you could call it lukewarm for a cook. A drawing, until we have a free photograph.
 :::
 
-On the top of Everest water boils at about 71 °C. Tea is poor there, and potatoes stay hard, however long the pot stands on the stove. A bigger flame does not help. The water boils away faster, and it does not get hotter.
+On the top of Everest water boils at about 72 °C. Tea is poor there, and potatoes stay hard, however long the pot stands on the stove. A bigger flame does not help. The water boils away faster, and it does not get hotter.
 
-Nobody has to climb the mountain to learn the number 71. In October 1981 a team read a barometer on the summit, and it showed 253 torr, a third of the pressure at the sea [@west1999]. With this pressure and one heat from a table you can compute the 71 on half a page. You will do it in @ex:ice-everest.
+Nobody has to climb the mountain to learn this number. In October 1981 a team read a barometer on the summit, and it showed 253 torr, a third of the pressure at the sea [@west1999]. With this pressure and one heat from a table you can compute it on half a page, and you miss by less than 1 °C. You will do it in @ex:ice-everest.
 
 The same half page has other uses. It says how hot the water gets in a pressure cooker, when dew falls on a cold bottle, and why water of 50 °C can boil in a syringe in your hand. @fig:ice-three-views shows what happens there.
 
