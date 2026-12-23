@@ -1,7 +1,7 @@
 /* I1, chapter 6: a beryllium ion with four water molecules and a magnesium ion with six, to one scale, and a fifth one that the
    reader tries to put beside beryllium; the numbers are in figure.yaml. The still twin is the figure i1-06-four-around-beryllium. */
 chbFigure("four-around-beryllium", (function () {
-  var S = chbSpace, W = 440, H = 270, s = 1 / Math.sqrt(3), BE = 1.65, MG = 2.11;
+  var S = chbSpace, W = 440, H = 270, s = 1 / Math.sqrt(3), BE = 1.67, MG = 2.09;
   var FOUR = [[s, s, s], [-s, -s, s], [-s, s, -s], [s, -s, -s]], FIFTH = [-s, -s, -s], SIX = [[1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0], [0, 0, 1], [0, 0, -1]];
   function nearest(list, d) {
     var best = 1e9;
@@ -34,8 +34,8 @@ chbFigure("four-around-beryllium", (function () {
       crowd(115, v.fifth ? FOUR.concat([FIFTH]) : FOUR, BE, 0.42, "#D98C2B", "Be");
       crowd(320, SIX, MG, 0.74, "#7FB77E", "Mg");
       out += S.paint(parts);
-      out += '<text class="lab" x="115" y="258" text-anchor="middle">' + (v.fifth ? "4 + 1" : "4") + " H₂O, 165 pm</text>";
-      return out + '<text class="lab" x="320" y="258" text-anchor="middle">6 H₂O, 211 pm</text>';
+      out += '<text class="lab" x="115" y="258" text-anchor="middle">' + (v.fifth ? "4 + 1" : "4") + " H₂O, 167 pm</text>";
+      return out + '<text class="lab" x="320" y="258" text-anchor="middle">6 H₂O, 209 pm</text>';
     },
   };
 })());

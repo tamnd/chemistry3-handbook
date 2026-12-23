@@ -62,16 +62,16 @@ SIX = ((1, 0, 0), (-1, 0, 0), (0, 1, 0), (0, -1, 0), (0, 0, 1), (0, 0, -1))
 
 
 @figure("i1-06-four-around-beryllium", size=(FULL, 2.75), kind="molecule-3d",
-        alt="Two ions to one scale. Left, a tiny beryllium ion with four water molecules at the corners of a tetrahedron, with 165 pm to the oxygen. Right, a larger magnesium ion with six "
-            "water molecules above, below and on four sides, with 211 pm to the oxygen.")
+        alt="Two ions to one scale. Left, a tiny beryllium ion with four water molecules at the corners of a tetrahedron, with 167 pm to the oxygen. Right, a larger magnesium ion with six "
+            "water molecules above, below and on four sides, with 209 pm to the oxygen.")
 def four(c):
     page(c, FULL, 2.75)
     k = 0.0088
-    for x, m, r, places, d, name in ((3.2, "Be", 28, FOUR, 165, "four, at the corners of a tetrahedron"), (10.2, "Mg", 74, SIX, 211, "six, on six sides")):
+    for x, m, r, places, d, name in ((3.2, "Be", 28, FOUR, 167, "four, at the corners of a tetrahedron"), (10.2, "Mg", 74, SIX, 209, "six, on six sides")):
         crowd(c, x, 4.0, k, m, r, places, d)
         c.text((x, 0.28), STRUT + name, size="footnotesize")
     y = 0.78
-    for x, d in ((3.2, 165), (10.2, 211)):
+    for x, d in ((3.2, 167), (10.2, 209)):
         c.arrow((x - 2.5, y), (x - 2.5 + k * d, y), both=True, width=0.9)
         c.text((x - 2.35 + k * d, y), STRUT + f"{d} pm to the oxygen", pos="right", gap=0, size="footnotesize")
     for m, p, q in (("Be", (3.2, 6.3), (3.2, 4.15)), ("Mg", (8.6, 6.0), (9.85, 4.25))):

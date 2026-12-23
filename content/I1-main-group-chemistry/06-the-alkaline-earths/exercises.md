@@ -83,7 +83,7 @@ A hen lays about 300 eggs in a year, each with a shell of 6 g. How much calcium 
 :::
 
 ::: exercise exr:ear-beryllium-oxide {level=3 kind=derivation}
-Which one dissolves less in water, $\ce{BeO}$ or $\ce{MgO}$? Start with the sizes: the distances are 165 and 211 pm. By how many percent does the crystal of $\ce{BeO}$ pay more by @eq:cyc-kapustinskii? Water pays 3376 kJ/mol for $\ce{Be^2+}$ and 2815 for $\ce{Mg^2+}$, how many percent more is that? Can you answer the question from these two numbers? Now do it with the ladders. The free ions $\ce{M^2+}$ lie at 2993.2 and 2348.5 kJ/mol, and the oxides at −609.6 and −601.7.
+Which one dissolves less in water, $\ce{BeO}$ or $\ce{MgO}$? Start with the sizes: the distances are 165 and 211 pm. By how many kJ/mol does the crystal of $\ce{BeO}$ pay more by @eq:cyc-kapustinskii? Water pays 3376 kJ/mol for $\ce{Be^2+}$ and 2815 for $\ce{Mg^2+}$, both counted against hydrogen. Which of the two gains is larger? Why would percentages of 3376 and 2815 be a trap? Now do it with the measured ladders. The free ions $\ce{M^2+}$ lie at 2993.2 and 2348.5 kJ/mol, and the oxides at −609.6 and −601.7.
 :::
 
 ::: exercise exr:ear-three-labels {level=3 kind=context}

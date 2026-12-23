@@ -28,7 +28,7 @@ You need two hours in which you can come to the table every quarter of an hour.
 - **Not for food.** Nothing is eaten or drunk from this table. Write "not for drinking" on both cups. If they stand longer than your two hours, put them where no small child and no pet can reach them.
 - **The pocket scale** can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and afterwards the scale goes out of reach. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** the liquids go into the sink with water, one after the other. The shell goes into the bin. The cups do not go back to the kitchen.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::

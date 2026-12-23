@@ -30,7 +30,7 @@ The number 28 is not the size of a thing that you could hold. With shared electr
 Beryllium with four water molecules and magnesium with six, drawn to one scale. On the website you turn both, and you can try to put a fifth molecule beside beryllium.
 :::
 
-@fig:ear-four shows what this means in water. The four molecules sit close to a tiny ion with two charges. Water pays 3376 kJ/mol for it, 560 more than for magnesium. The pull on the oxygen atoms is so strong that the hydrogens of these molecules come off more easily. One of the four gives a proton to the water outside. This makes the solution acidic.
+@fig:ear-four shows what this means in water. The four molecules sit close to a tiny ion with two charges. Water pays 3376 kJ/mol for it, counted against hydrogen as in @fig:ear-two-pays, and that is 561 more than for magnesium. The distance to the oxygen atoms is 167 pm, and for magnesium it is 209 [@wikipediametalions2026]. The pull on the oxygen atoms is so strong that the hydrogens of these molecules come off more easily. In a few of these ions, one of the four gives a proton to the water outside. That is enough to make the solution acidic.
 
 And why does it share electrons in the chloride? Its two electrons cost 2669 kJ/mol, and for magnesium it is 2201. A chloride ion is large and cannot come close enough to pay this back in full. So beryllium and chlorine share, and each beryllium atom has four chlorine atoms around it. The electronegativity of beryllium is 1.57 and that of magnesium 1.31. These numbers name the habit. They do not explain it.
 

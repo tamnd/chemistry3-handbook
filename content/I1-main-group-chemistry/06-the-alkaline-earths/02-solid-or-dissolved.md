@@ -2,7 +2,7 @@
 title: Solid or dissolved
 ---
 
-A patient drinks a cup with barium in it and goes home well. Most other barium salts must never come near a mouth. Both salts are white, both contain the same ion, and both have two charges on each side. The whole difference is how much of it goes into the water. So what decides that?
+A patient drinks a cup with barium in it and goes home well. Most other barium salts must never come near a mouth. Take barium sulfate and barium carbonate. Both are white, both contain the same ion, and both have two charges on each side. The whole difference is how much of it goes into the water. So what decides that?
 
 ## Two giants and a small rest {#sec:ear-two-giants}
 
@@ -45,13 +45,13 @@ Fluoride is the close case. Crystal and water nearly cancel, and the order of th
 
 ## Small likes small {#sec:ear-size-match}
 
-Why does the crystal of a sulfate care so little about the metal? Look at @fig:ear-size-match.
+Why does the crystal of a sulfate lose less than the water does? Look at @fig:ear-size-match.
 
 ::: figure fig:ear-size-match {fig=i1-06-size-match width=1 interactive=match-the-ions}
 A small anion and a large one beside a small and a large metal ion. With the small anion the distance grows by 29 percent, and with the large one by 20. On the website you change both sizes and watch the two bars.
 :::
 
-The pull in a crystal goes with one over the distance, and the distance is the *sum* of two sizes. If the anion is small, the metal ion makes up much of this sum. A larger metal then costs the crystal dearly. If the anion is large, the sum is long anyway, and it hardly matters who sits in the middle. Think of two people who hold hands. Whether the second one has long or short fingers matters little when the first one has arms of two metres.
+The pull in a crystal goes with one over the distance, and the distance is the *sum* of two sizes. If the anion is small, the metal ion makes up much of this sum. A larger metal then costs the crystal dearly. If the anion is large, the sum is long anyway, and a larger metal adds a smaller part to it. So the crystal still loses, about 500 of our kilojoules, but less than the 617 of the water. Think of two people who hold hands. Whether the second one has long or short arms matters less when the first one has arms of two metres.
 
 Water does not care about the anion at all in this comparison. It loses its 617 in every case. So everything depends on whether the crystal loses more than this or less.
 
@@ -95,7 +95,7 @@ You learned rules of solubility once, by heart. @fig:ear-table-explained gives t
 Five rows of the old school table, and why each one holds. The last column names the giant that wins.
 :::
 
-The most important reason is in the first two rows. A single charge on one side makes both giants smaller, and the gain in order of the freed ions can cover what is left. With two charges on both sides each pair of ions pulls four times as hard (@mod:cyc-kapustinskii), and the water around such ions is in stricter order. So most salts with two and two are stones.
+The most important reason is in the first two rows. A single charge on one side makes both giants smaller, and the freedom that the ions gain can cover what is left. With two charges on both sides each pair of ions pulls four times as hard (@mod:cyc-kapustinskii), and the water around such ions is in stricter order. So most salts with two and two are stones.
 
 ::: misconception mis:ear-one-trend (One direction for all salts)
 "Solubility gets less down a group." You find this sentence in many notebooks, and for the sulfates it is right. We looked for a study that counts how often learners use it for every salt, and we found none.
@@ -104,7 +104,7 @@ The most important reason is in the first two rows. A single charge on one side 
 :::
 
 ::: figure fig:ear-one-trend {fig=i1-06-misconception-one-trend width=1}
-Left, the wrong picture: one arrow for all salts. Right, the measured roads of the hydroxides and the sulfates from magnesium to barium. Data: [@wagman1982].
+Left, the wrong picture: one arrow for all salts. Right, the measured roads of the hydroxides and the sulfates from magnesium to barium. The table has no value for strontium hydroxide, so its road has three points. Data: [@wagman1982].
 :::
 
 ::: misconception mis:ear-with-water (Dissolving makes no oxide)

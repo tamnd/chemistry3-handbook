@@ -1,5 +1,5 @@
-# I1, chapter 6. Water molecules around a beryllium and a magnesium ion. The distances from the ion to the oxygen are those of the solid
-# oxides, 165 and 211 pm. Four stand at the corners of a tetrahedron and six on the six sides of a cube. The fifth one stands in the
+# I1, chapter 6. Water molecules around a beryllium and a magnesium ion. The distances from the ion to the oxygen are those in
+# water, 167 and 209 pm (Wikipedia, Metal ions in aqueous solution). Four stand at the corners of a tetrahedron and six on the six sides of a cube. The fifth one stands in the
 # middle of a face of the tetrahedron, the best free place. The beryllium ball is drawn larger than its 28 pm, so that you find it.
 # The still picture is figs/I1/i1-06-beryllium.py.
 uses: space
@@ -38,9 +38,9 @@ say:
   five:
     en: "The fifth one, in red, has the best place that is left, and it runs into three others. It has no room there."
     vi: "Phân tử thứ năm, màu đỏ, đứng ở chỗ trống tốt nhất, và nó va vào ba phân tử khác. Ở đó không đủ chỗ cho nó."
-# By hand: 165 * sqrt(8/3) = 269.4 between two of the four, 165 * sqrt(4/3) = 190.5 from the fifth to its three neighbours, and 211 * sqrt(2) = 298.4.
+# By hand: 167 * sqrt(8/3) = 272.7 between two of the four, 167 * sqrt(4/3) = 192.8 from the fifth to its three neighbours, and 209 * sqrt(2) = 295.6.
 checks:
   - in: {fifth: 0, turn: 25, tilt: 16}
-    out: {beryllium: 269.443871706, magnesium: 298.399061661, say: four}
+    out: {beryllium: 272.709858030, magnesium: 295.570634536, say: four}
   - in: {fifth: 1, turn: 25, tilt: 16}
-    out: {beryllium: 190.525588833, magnesium: 298.399061661, say: five}
+    out: {beryllium: 192.834989909, magnesium: 295.570634536, say: five}

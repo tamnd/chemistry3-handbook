@@ -2,7 +2,7 @@
 title: Two electrons out
 ---
 
-Why are they called *earths*? The old chemists used the word for a powder that does not melt in the fire and does not dissolve in water. Lime was one, and so were magnesia and baryta. They made the water that touched them alkaline, so they became the alkaline earths. In 1789 Antoine Lavoisier listed the earths among the elements, and he added a doubt: they might be oxides of metals that nobody had seen [@wikipediaalkalineearthmetal2026]. He was right. In 1808 Humphry Davy took the oxides apart with an electric current, and there were the metals.
+Why are they called *earths*? The old chemists used the word for a powder that does not melt in the fire and does not dissolve in water. Lime was one, and so were magnesia and baryta. They made the water that touched them alkaline, so they became the alkaline earths. In 1789 Antoine Lavoisier listed the earths among the elements. Later he suggested that they might be oxides of metals [@wikipediaalkalineearthmetal2026]. He was right. In 1808 Humphry Davy took the oxides apart with an electric current, and there were the metals.
 
 ::: figure fig:ear-five-metals {fig=i1-06-five-earth-metals width=1}
 Five metals of group 2. Calcium, strontium and barium lie in glass under argon, because air would eat them. Beryllium and magnesium wear a thin tight skin of oxide and can lie in the open. Photographs: see the list of pictures.

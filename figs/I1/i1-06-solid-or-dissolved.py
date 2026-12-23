@@ -94,10 +94,10 @@ def match(c):
         words(c, x, 3.55, ("distance", f"{more}\\,\\% longer"), color=MARK)
 
 
-ROWS = (((r"salts of $\mathrm{Na^+}$ and $\mathrm{K^+}$",), "dissolve", ("one charge: both giants are smaller,", "and the freed ions gain order"), "the water"),
+ROWS = (((r"salts of $\mathrm{Na^+}$ and $\mathrm{K^+}$",), "dissolve", ("one charge: both giants are smaller,", "and the freed ions gain freedom"), "the water"),
         ((r"nitrates, $\mathrm{NO_3^-}$",), "dissolve", ("one charge again, on the anion", ""), "the water"),
-        (("sulfates of group 2",), "Mg yes, Ba no", ("large anion: the crystal hardly minds", "a larger metal, the water does"), "water, then crystal"),
-        (("carbonates and", "phosphates of group 2"), "stay solid", ("two or three charges on both sides", ""), "the crystal"),
+        (("sulfates of group 2",), "Mg yes, Ba no", ("large anion: with a larger metal the", "crystal loses less than the water"), "water, then crystal"),
+        (("carbonates and", "phosphates of group 2"), "stay solid", ("two charges on the metal,", "two or three on the anion"), "the crystal"),
         (("fluorides and", "hydroxides of group 2"), "Mg no, Ba better", ("small anion: with a larger metal", "the crystal loses its lead"), "the crystal, less and less"))
 
 

@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:solid-or-dissolved
 1. In glass 2 and in glass 3. For barium sulfate the product is $0.010 \times 0.010 = 10^{-4}$, a million times too much. For calcium fluoride it is $0.010 \times 0.010^2 = 10^{-6}$, and $1.5\times10^{-10}$ is the limit. In glass 1 and in glass 4 the product stays under the limit.
 2. One percent is 25 kJ/mol. $25/5.71 = 4.4$ powers of ten. This is why nobody can tell a solubility from the lattice and nothing else.
-3. Worse, like the sulfates. The anion is large, so the crystal hardly notices the size of the metal, and the water does.
+3. Worse, like the sulfates. The anion is large, so a larger metal costs the crystal less than it costs the water.
 4. The 617 is what the water pays less for the *metal ion*. The anions go into the same water in both cases, and their share is equal and cancels.
 :::
 
@@ -255,7 +255,7 @@ A hen that gets no calcium in its food cannot do this for long. That is why farm
 :::
 
 ::: hint exr:ear-beryllium-oxide
-Two percentages of two large numbers do not tell you which *difference* is larger. For the exact way, subtract: how much more does the crystal pay, and how much more the water?
+Subtract each time, and do not divide: how much more does the crystal pay, and how much more the water?
 :::
 
 ::: answer exr:ear-beryllium-oxide
@@ -263,9 +263,11 @@ Beryllium oxide. The crystal pays 653 kJ/mol more than in magnesium oxide, and t
 :::
 
 ::: solution exr:ear-beryllium-oxide
-By @eq:cyc-kapustinskii the ratio is
-$$ \frac{(1 - 34.5/165)/165}{(1 - 34.5/211)/211} = 1.21, $$
-so 21 percent more. The water pays $3376/2815 = 1.20$, or 20 percent more. The two are so close that this way gives no answer. Also, the model of balls is weak for beryllium, where electrons are shared.
+With $\nu = 2$ and charges of two, @eq:cyc-kapustinskii gives
+$$ \frac{971040}{165}\left(1 - \frac{34.5}{165}\right) - \frac{971040}{211}\left(1 - \frac{34.5}{211}\right) = 4655 - 3850 = \qty{805}{kJ/mol}. $$
+The water pays only 561 more, so the crystal wins already in this rough count. The model of balls is weak for beryllium, where electrons are shared, so we do not trust the 805 to better than a hundred or two.
+
+A percentage of 3376 and 2815 would tell you nothing. Both numbers are counted against hydrogen. Another zero shifts both by the same amount, and then the percentage changes. The difference stays.
 
 With the ladders: from the free metal ions down to the oxide it is $2993.2 + 609.6 = 3602.8$ for beryllium and $2348.5 + 601.7 = 2950.2$ for magnesium. The oxide ion is the same in both and cancels. The crystal of $\ce{BeO}$ pays 652.6 more. The water pays $3376.0 - 2815.4 = 560.6$ more.
 

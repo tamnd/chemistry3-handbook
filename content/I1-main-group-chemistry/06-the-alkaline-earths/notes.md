@@ -5,9 +5,9 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The word *earth* is older than the metals. An earth was a powder that no fire could change and that hardly dissolves in water. Lime and magnesia were such earths, and they made water alkaline. So they were the alkaline earths. In 1789 Antoine Lavoisier put them into his list of simple substances, with the remark that they might be oxides of metals that nobody had yet set free [@wikipediaalkalineearthmetal2026].
+The word *earth* is older than the metals. An earth was a powder that no fire could change and that hardly dissolves in water. Lime and magnesia were such earths, and they made water alkaline. So they were the alkaline earths. In 1789 Antoine Lavoisier put them into his list of simple substances. Later he suggested that they might be oxides of metals, and he called this a guess [@wikipediaalkalineearthmetal2026].
 
-He was right. In 1808 Humphry Davy sent an electric current through them and got magnesium, calcium, strontium and barium within a few months [@wikipediaalkalineearthmetal2026]. We do not describe how, because it is not work for a table at home.
+He was right. In 1808 Humphry Davy sent an electric current through them and got magnesium, calcium, strontium and barium, all in that year [@wikipediaalkalineearthmetal2026]. We do not describe how, because it is not work for a table at home.
 
 Strontium has its name from a village in Scotland, Strontian. In the mineral from its lead mines Adair Crawford and William Cruickshank saw in 1790 that it was not a salt of barium [@wikipediastrontium2026]. Beryllium was found as an oxide by Louis-Nicolas Vauquelin in 1798, in the gem beryl. Friedrich Wöhler and Antoine Bussy made the metal in 1828, each without knowing of the other [@wikipediaberyllium2026]. Its first name was glucinium, because its salts taste sweet. Do not envy the people who found that out.
 
@@ -23,7 +23,7 @@ The heart of the chapter is one step of thought: a solubility is a small rest of
 
 The opposite mistake is as common in our own drafts: to claim that the size rule computes something. It does not. One percent of a lattice enthalpy is four powers of ten. @mod:ear-size-match is a rule of order, and the numbers come from measured Gibbs energies.
 
-In @sec:ear-barium-meal we mention people who died of the wrong barium salt. Say it soberly. We give no dose, for barium or for beryllium, and we ask you to leave it out as well.
+@sec:ear-barium-meal tells why people can drink barium sulfate and why barium carbonate is a different matter: acid in the stomach sets its barium free, and that is a poison. We give no dose, for barium or for beryllium, and we ask you to leave it out as well.
 
 The lab @lab:ear-shell-on-a-scale has a second cup without a shell. Let the class find out why, and do not tell them before. Neither it nor @lab:ear-white-rings has been tried out with a class, and the readings are simulated. @lab:ear-two-roads can be done in a lesson. Its last step, where the order changes when you count moles, is worth ten minutes of talk.
 
