@@ -1704,7 +1704,7 @@
     vi: nhóm điểm
   forms:
     en: [point groups]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-operation]
 - id: principal-axis
   term:
@@ -1712,7 +1712,7 @@
     vi: trục chính
   forms:
     en: [principal axes]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-element]
 - id: piezoelectricity
   term:
