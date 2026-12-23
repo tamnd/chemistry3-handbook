@@ -34,7 +34,7 @@ reviewed_by: ""
 2. **Đồ thị.** Vẽ cái giá đo được theo chiều ngang và $-\varepsilon$ theo chiều đứng, cả hai từ 0 đến 1. Vẽ đường thẳng mà trên đó hai số bằng nhau.
 3. **Đường thẳng.** Đặt thước qua điểm 0 và qua giữa các điểm của bạn. Độ dốc của nó là bao nhiêu?
 4. **Nguyên tử kém nhất.** Với mỗi nguyên tử, chia $-\varepsilon$ cho cái giá đo được. Tỉ số nào xa 1 nhất? Về phía nào?
-5. **Chỗ trũng.** Từ nitrogen (nitơ) sang oxygen (oxi), cái giá giảm. Định lí có biết điều này không?
+5. **Chỗ trũng.** Từ nitơ (nitrogen) sang oxygen (oxi), cái giá giảm. Định lí có biết điều này không?
 6. **Cột cuối.** Ở đây ion được tính lại, với các orbital của riêng nó. Điều này xoá đi một trong hai sai số của định lí. Các con số có tốt hơn không? Tất cả chúng nằm về phía nào?
 7. **Lời kết luận của bạn.** Viết ba câu: tốt đến đâu, lệch về phía nào, và vì sao cách làm cẩn thận hơn lại không phải là cách tốt hơn.
 
@@ -47,7 +47,7 @@ Hãy làm phần của bạn trước.
 - **Đường thẳng.** Độ dốc chừng 1,04. Định lí đòi hơi nhiều, chừng 4 phần trăm.
 - **Nguyên tử kém nhất.** Beryllium (beri), với 0,90, và nó lệch về phía kia. Mọi nguyên tử từ boron (bo) đến neon nằm giữa 1,04 và 1,07.
 - **Chỗ trũng.** Có: 0,571 và 0,522. Trong oxygen, electron 2p thứ tư phải chung orbital với một electron khác, và định thức biết lực đẩy mà điều đó gây ra.
-- **Cột cuối.** Cả chín con số đều *quá nhỏ*. Với boron, carbon (cacbon) và nitrogen, chúng tốt hơn định lí. Với helium, beryllium, oxygen, fluorine (flo) và neon, chúng kém hơn.
+- **Cột cuối.** Cả chín con số đều *quá nhỏ*. Với boron, carbon (cacbon) và nitơ, chúng tốt hơn định lí. Với helium, beryllium, oxygen, fluorine (flo) và neon, chúng kém hơn.
 
 **Lí do.** Cách tính lại ion chỉ còn một sai số. Đám mây trung bình không thấy hai electron tránh nhau thế nào. Nguyên tử có nhiều cặp hơn ion, nên chính nguyên tử nằm quá cao, và cái giá ra quá nhỏ. Định lí thì có thêm một sai số thứ hai ngược dấu, vì nó không cho các electron khác lại gần hơn. Hai sai số gần như triệt tiêu nhau.
 
