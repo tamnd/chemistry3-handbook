@@ -11,7 +11,7 @@ Carbon dioxide crosses the surface both ways. When the air gets more of it, more
 How much is in the water when the streams are equal? With twice the pressure $p$ of the gas, twice as many go in each second. With twice the amount in the water, twice as many go out. So when the streams are equal, the amount and the pressure are proportional:
 $$ [\ce{CO2}] = K_0\,p. $$ {#eq:sea-gas}
 For sea water of 25 °C, $K_0 = \qty{0.0284}{mol/(kg.atm)}$ [@dickson2007]. (Sea chemists still use the atmosphere, 1 atm = \const{atm}, and we do as they do in this chapter.) With 425 millionths of an atmosphere above the glass we get
-$$ [\ce{CO2}] = 0.0284 \times 425\times10^{-6} = 12.1\times10^{-6}\ \text{mol/kg}, $$
+$$ [\ce{CO2}] = \qty{0.0284}{} \times 425\times10^{-6} = \qty{12.1e-6}{}\ \text{mol/kg}, $$
 or \qty{12}{\micro mol/kg}. This is little. If the story ended here, the sea could take up hardly anything.
 
 ## The rod has to bend {#sec:sea-rod-bends}
@@ -41,7 +41,7 @@ $$ \ce{CO2 + CO3^2- + H2O <=> 2HCO3-} $$
 Read it slowly. One carbon dioxide comes in. One carbonate *disappears*. Two hydrogencarbonates are there in the end. Take out your paper from the opening page: more carbon dioxide means *less* carbonate. The gas brings carbon, but it also brings an acid, and the acid uses carbonate up.
 
 How far does it go? Its constant is that of the first step divided by that of the second acid step, because we used the second one backwards. In sea water of 25 °C the two are $\mathrm{p}K_1 = 5.85$ and $\mathrm{p}K_2 = 8.97$ [@dickson2007], so
-$$ K = \frac{K_1}{K_2} = 10^{8.97 - 5.85} = 10^{3.12} = 1.3\times10^{3}. $$
+$$ K = \frac{K_1}{K_2} = 10^{\qty{8.97}{} - \qty{5.85}{}} = 10^{\qty{3.12}{}} = \qty{1.3e3}{}. $$
 The number has a plain meaning: $[\ce{HCO3-}]^2$ is 1300 times the product $[\ce{CO2}][\ce{CO3^2-}]$. So carbon dioxide and carbonate cannot both be plentiful in one water. As long as hydrogencarbonate stays nearly the same, one of the two can only go up when the other goes down.
 
 ## A hundred molecules {#sec:sea-hundred}
