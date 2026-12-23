@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s15-05-problem-crystal from figs/S15/s15-05-problem-crystal.py, function f; fig:pct-problem-crystal -->
-<metadata id="m3-figure">{"name": "s15-05-problem-crystal", "source": "figs/S15/s15-05-problem-crystal.py", "function": "f", "labels": ["fig:pct-problem-crystal"], "sha256": "9ff26f31ea3a152d449b49f2c8dbb846c95f47ba09d52e551dca5e72fed7d897", "kind": "graph", "alt": "Mass left of 100 g of crystals against the temperature from 40 to 360 degrees Celsius. The points fall slowly to 100 degrees, fast between 120 and 180 degrees, reach 56.6 g at 220 degrees, and fall slowly to 49.2 g at 360 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s15-05-problem-crystal", "source": "figs/S15/s15-05-problem-crystal.py", "function": "f", "labels": ["fig:pct-problem-crystal"], "sha256": "8776d239fea016d3536f3fa51cf1cefdf36fa45deecef652e02603d8d0c9c6a1", "kind": "graph", "alt": "Mass left of 100 g of crystals against the temperature from 40 to 360 degrees Celsius. The points fall slowly to 100 degrees, fast between 120 and 180 degrees, reach 56.6 g at 220 degrees, and fall slowly to 49.2 g at 360 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -116,6 +116,7 @@
 <path fill="#0f6868" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 302.86 -94.85 C 302.86 -93.72 301.95 -92.81 300.82 -92.81 C 299.69 -92.81 298.77 -93.72 298.77 -94.85 C 298.77 -95.98 299.69 -96.89 300.82 -96.89 C 301.95 -96.89 302.86 -95.98 302.86 -94.85 Z M 302.86 -94.85 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="#0f6868" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 318.62 -95.73 C 318.62 -94.6 317.7 -93.69 316.58 -93.69 C 315.45 -93.69 314.54 -94.6 314.54 -95.73 C 314.54 -96.85 315.45 -97.77 316.58 -97.77 C 317.7 -97.77 318.62 -96.85 318.62 -95.73 Z M 318.62 -95.73 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <path fill="#0f6868" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 334.38 -96.01 C 334.38 -94.88 333.47 -93.97 332.34 -93.97 C 331.21 -93.97 330.3 -94.88 330.3 -96.01 C 330.3 -97.14 331.21 -98.05 332.34 -98.05 C 333.47 -98.05 334.38 -97.14 334.38 -96.01 Z M 334.38 -96.01 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 222.01 -82.71 L 228.33 -65.05 " transform="matrix(0.996, 0, 0, -0.996, -4.723, 2.547)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="41.671" y="178.994"/>
 </g>
@@ -227,15 +228,24 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-19" x="77.617" y="13.29"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 240.52 72.18 L 218.4 72.18 C 217.85 72.18 217.41 72.62 217.41 73.17 L 217.41 81.75 C 217.41 82.29 217.85 82.74 218.4 82.74 L 240.52 82.74 C 241.07 82.74 241.52 82.29 241.52 81.75 L 241.52 73.17 C 241.52 72.62 241.07 72.18 240.52 72.18 Z M 240.52 72.18 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 270.66 55.9 L 224.7 55.9 C 224.15 55.9 223.71 56.35 223.71 56.9 L 223.71 65.48 C 223.71 66.02 224.15 66.47 224.7 66.47 L 270.66 66.47 C 271.21 66.47 271.65 66.02 271.65 65.48 L 271.65 56.9 C 271.65 56.35 271.21 55.9 270.66 55.9 Z M 270.66 55.9 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="218.896" y="79.122"/>
-<use xlink:href="#glyph-0-5" x="223.051" y="79.122"/>
-<use xlink:href="#glyph-0-21" x="227.205" y="79.122"/>
-<use xlink:href="#glyph-0-5" x="229.171" y="79.122"/>
+<use xlink:href="#glyph-0-20" x="225.195" y="62.852"/>
+<use xlink:href="#glyph-0-5" x="229.35" y="62.852"/>
+<use xlink:href="#glyph-0-21" x="233.504" y="62.852"/>
+<use xlink:href="#glyph-0-5" x="235.47" y="62.852"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="235.559" y="79.122"/>
+<use xlink:href="#glyph-0-19" x="241.858" y="62.852"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-12" x="248.559" y="62.852"/>
+<use xlink:href="#glyph-0-7" x="252.642" y="62.852"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-4" x="257.699" y="62.852"/>
+<use xlink:href="#glyph-0-4" x="261.854" y="62.852"/>
+<use xlink:href="#glyph-0-0" x="266.009" y="62.852"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 337.5 103.47 L 315.38 103.47 C 314.83 103.47 314.38 103.92 314.38 104.46 L 314.38 113.04 C 314.38 113.58 314.83 114.03 315.38 114.03 L 337.5 114.03 C 338.05 114.03 338.49 113.58 338.49 113.04 L 338.49 104.46 C 338.49 103.92 338.05 103.47 337.5 103.47 Z M 337.5 103.47 "/>
 <g fill="#1f2328">

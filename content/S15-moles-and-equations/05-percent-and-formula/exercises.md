@@ -77,5 +77,5 @@ A friend with a field says: "I buy the fertilizer with the most nitrogen, becaus
 :::
 
 ::: exercise exr:pct-blue-powder {level=3 kind=context}
-A museum has a small blue painting. The blue could be azurite, a mineral with the formula $\ce{Cu3(CO3)2(OH)2}$ [@wikipediaazurite2026], or Egyptian blue, $\ce{CaCuSi4O10}$, which people have made since about 4500 years ago [@wikipediaegyptianblue2026]. (a) What is the percent of copper in each? (b) A laboratory takes a crumb of 2.0 mg and finds 0.34 mg of copper. Which blue is it? (c) Another crumb has 40 % of copper. Give two explanations. (d) Which other element would you ask for, so that you need no weighing at all? (e) The museum does not want to lose a crumb. What would you tell its director?
+A museum has a small blue painting. The blue could be azurite, a mineral with the formula $\ce{Cu3(CO3)2(OH)2}$ [@wikipediaazurite2026], or Egyptian blue, $\ce{CaCuSi4O10}$, which people have made for at least 4500 years [@wikipediaegyptianblue2026]. (a) What is the percent of copper in each? (b) A laboratory takes a crumb of 2.0 mg and finds 0.34 mg of copper. Which blue is it? (c) Another crumb has 40 % of copper. Give two explanations. (d) Which other element would you ask for, so that you need no weighing at all? (e) The museum does not want to lose a crumb. What would you tell its director?
 :::

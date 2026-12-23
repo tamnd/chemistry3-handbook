@@ -23,5 +23,6 @@ def f(c):
     c.path([(X(a), Y(b)) for a, b in CURVE], color=MARK, width=1.1)
     for a, b in CURVE:
         c.circle((X(a), Y(b)), 0.075, fill=MARK, width=0.4)
-    c.text((X(220), Y(56.6) + 0.15), "56.6 g", pos="above right", gap=1, halo=True)
+    c.path([(X(220), Y(56.6) + 0.1), (X(228), Y(56.6) + 0.75)], width=0.5, color="muted")
+    c.text((X(228), Y(56.6) + 0.75), "56.6 g at 220", pos="above right", gap=1, halo=True)
     c.text((X(360), Y(49.2) - 0.15), "49.2 g", pos="below", gap=1, halo=True)

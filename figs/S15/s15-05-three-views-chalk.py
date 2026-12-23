@@ -11,7 +11,7 @@ P = shares({"Ca": 1, "C": 1, "O": 3})
 
 
 @figure("s15-05-three-views-chalk", size=(FULL, 2.5), panels=3, kind="three-views",
-        alt="Chalk in three views. What you see: a white lump. What the particles are: calcium ions and carbonate ions in turn, each carbonate with one C and three O. "
+        alt="Chalk in three views. What you see: a white lump. What the particles are: calcium ions and carbonate ions in turn, each carbonate with one C, three O and the charge 2 minus. "
             "What the symbols say: CaCO3, with Ca 40.0, C 12.0 and O 48.0 percent.")
 def views(see, do, symbols):
     ch.three_views(see, do, symbols, height=9.0)
@@ -29,6 +29,7 @@ def views(see, do, symbols):
                 for a in (90, 210, 330):
                     elements.atom(do, (x + 0.68 * math.cos(math.radians(a)), y + 0.68 * math.sin(math.radians(a))), "O", r=0.52, show="mark")
                 elements.atom(do, (x, y), "C", r=0.4, show="mark")
+                do.text((x + 1.0, y + 1.02), r"$2-$", size="small")
     symbols.label((5.0, 7.6), r"\mathrm{CaCO_3}", pos="center")
     for y, s in zip((5.6, 4.0, 2.4), P, strict=True):
         symbols.label((3.0, y), rf"\mathrm{{{s}}}", pos="center")
