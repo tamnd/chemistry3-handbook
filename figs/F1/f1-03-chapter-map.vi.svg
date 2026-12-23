@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.01pt" height="245.89pt" viewBox="0 0 375.01 245.89">
 <!-- figure f1-03-chapter-map from figs/F1/f1-03-chapter-map.py, function chapter_map; fig:bal-chapter-map -->
-<metadata id="m3-figure">{"name": "f1-03-chapter-map", "source": "figs/F1/f1-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:bal-chapter-map"], "sha256": "a02bc4a12fdee6ed99ebc73b70cd6a2479b2b4fc18d9629b93a624036dceebb9", "kind": "drawing", "sidecar": "df945240d6059fa9f3d26a0eb44bcd28d574305fdbe3c5840a55d96824ab9ded", "alt": "In the middle the atom table of propane times the column -1, -5, 3, 4 gives a column of zeros. Around it are six small pictures: a scale with charges, a table with ones on its diagonal, blue and green boxes, four burette readings with one marked, two arrows with their sum, and two curves with a flat sum."}</metadata>
+<metadata id="m3-figure">{"name": "f1-03-chapter-map", "source": "figs/F1/f1-03-chapter-map.py", "function": "chapter_map", "labels": ["fig:bal-chapter-map"], "sha256": "a02bc4a12fdee6ed99ebc73b70cd6a2479b2b4fc18d9629b93a624036dceebb9", "kind": "drawing", "sidecar": "a90cff2576097d70cd59cf44fdd60651de0cd66f4ecc271fc7d8c302f220b45f", "alt": "In the middle the atom table of propane times the column -1, -5, 3, 4 gives a column of zeros. Around it are six small pictures: a scale with charges, a table with ones on its diagonal, blue and green boxes, four burette readings with one marked, two arrows with their sum, and two curves with a flat sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
