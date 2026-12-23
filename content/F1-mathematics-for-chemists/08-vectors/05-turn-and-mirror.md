@@ -66,7 +66,7 @@ The third unit arrow goes to $(0, 0, -1)$, and the other two stay. This is a tab
 Do you remember a number with a sign that changed from one side to the other? The triple product was one, in @sec:vec-volume.
 
 ::: derivation der:vec-hand (The sign that tells a turn from a mirror)
-Take three arrows $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ that do not lie in one plane, and their triple product $T = \mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$.
+Take three arrows $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ that do not lie in one plane, and their triple product $T = \mathbf{a}\cdot(\mathbf{b}\times\mathbf{c})$. It is the same number as $(\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}$ in @eq:vec-volume, for you may take any side of the box as its floor.
 
 1. *The mirror.* Write $T$ with components. It is a sum of six products, and each of them has one first, one second and one third component, for example $a_1 b_2 c_3$. The mirror changes the sign of every third component. So each of the six products changes its sign once, and $T$ becomes $-T$.
 2. *The turn.* The size of $T$ is the volume of the box on the three arrows. The box keeps its edges and its angles, so this size stays. Only the sign could change. But you can make the turn slowly, from 0° to the full angle. $T$ then changes without a jump. To come from $+V$ to $-V$ it would have to pass through zero, and it never does. So the sign stays.

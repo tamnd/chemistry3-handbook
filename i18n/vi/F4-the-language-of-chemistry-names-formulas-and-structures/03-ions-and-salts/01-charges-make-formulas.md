@@ -36,10 +36,10 @@ Lấy một hạt muối ăn nặng 2,2 mg, cỡ một khối lập phương c�
 
 Bây giờ cứ một triệu ion chloride thì lấy đi một ion. Khi đó có $2{,}3 \times 10^{13}$ điện tích dương không còn bạn cặp. Mỗi điện tích là $\const{e}$, nên hạt muối tích điện $\qty{3.6e-6}{C}$.
 
-Quả cầu có cùng thể tích có bán kính 0,62 mm. Điện trường ở mặt quả cầu bằng điện tích chia cho bình phương bán kính, rồi nhân với $\qty{8.99e9}{V.m/C}$. Kết quả là khoảng $\qty{8e10}{V/m}$. Không khí thì chỉ chịu được đến khoảng $\qty{3e6}{V/m}$ là phóng tia lửa điện. Điện trường của hạt muối lớn gấp hơn hai mươi nghìn lần. Hạt muối sẽ hút điện tích từ không khí, từ cái thìa, từ tay bạn, cho đến khi không còn thiếu gì nữa.
+Quả cầu có cùng thể tích có bán kính 0,62 mm. Điện trường ở mặt quả cầu bằng điện tích chia cho bình phương bán kính, rồi nhân với $\qty{8.99e9}{V.m/C}$. Kết quả là khoảng $\qty{8e10}{V/m}$. Không khí chỉ chịu được đến khoảng $\qty{3e6}{V/m}$, quá mức ấy thì tia lửa điện phóng ra. Điện trường của hạt muối lớn gấp hơn hai mươi nghìn lần. Hạt muối sẽ hút điện tích từ không khí, từ cái thìa, từ tay bạn, cho đến khi không còn thiếu gì nữa.
 :::
 
-Vì thế chưa ai từng đổ ra khỏi gói một thứ muối tích điện. Thiếu chỉ một ion trong một triệu đã là quá nhiều. Với tỉ lệ trong công thức, không nghĩa là đúng bằng không.
+Vì thế chưa ai từng đổ ra khỏi gói một thứ muối tích điện. Thiếu chỉ một ion trong một triệu đã là quá nhiều. Với tỉ lệ trong công thức, tổng bằng không là đúng bằng không, không lệch một chút nào.
 
 ## Hai hàng dài bằng nhau {#sec:sal-tiles}
 
@@ -104,7 +104,7 @@ Con số trong công thức và con số ở ion nói hai điều khác nhau. Tr
 
 Hãy nhìn lại bột thứ ba trong @fig:sal-three-iron-oxides. Ta viết FeO, một với một. Năm 1933, hai nhà nghiên cứu dùng tia X khảo sát các mẫu của oxide này. Thành phần của chúng đi từ $\mathrm{Fe_{0{,}911}O}$ đến $\mathrm{Fe_{0{,}944}O}$ [@jette1933]. Vậy cứ 1000 ion oxide thì chỉ có từ 911 đến 944 ion sắt.
 
-Như thế có trái với @law:sal-neutral không? Nếu ion sắt nào cũng có hai điện tích thì có. Trong tinh thể thật, một số ion có ba. Cứ hai ion $\ce{Fe^3+}$ làm thay việc của ba ion $\ce{Fe^2+}$, và để trống một chỗ. Tổng điện tích vẫn bằng không. Cái không đúng nữa là niềm hi vọng của ta rằng tỉ lệ luôn gồm những số nguyên nhỏ. Với phần lớn các muối thì đúng là vậy, còn FeO là công thức của một tinh thể lí tưởng.
+Như thế có trái với @law:sal-neutral không? Nếu ion sắt nào cũng có hai điện tích thì có. Trong tinh thể thật, một số ion có ba. Cứ hai ion $\ce{Fe^3+}$ làm thay việc của ba ion $\ce{Fe^2+}$, và để trống một chỗ. Tổng điện tích vẫn bằng không. Điều không còn đúng là niềm hi vọng của ta rằng tỉ lệ luôn gồm những số nguyên nhỏ. Với phần lớn các muối thì đúng là vậy, còn FeO là công thức của một tinh thể lí tưởng.
 
 ::: check chk:charges
 1. Viết công thức muối của $\ce{K+}$ và $\ce{S^2-}$, và muối của $\ce{Al^3+}$ và $\ce{F-}$.

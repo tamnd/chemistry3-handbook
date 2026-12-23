@@ -51,7 +51,7 @@ A strip under the bend $c\,x^2$. The red part is too much. With one strip it is 
 
 Test it with the gas and two strips. The slope of $nRT/V$ is $-nRT/V^2$. In joules per litre and per litre, this is −24.79 at 10 L and −6.20 at 20 L. The slope grows by 18.59. Times $5^2/12$ this gives 38.7 J, and we found 37.6 J.
 
-The formula says more. It has a sign. A curve that bends upward (@sec:slo-bend), like a hanging chain, gives a sum that is too large, because each slanted top lies above it. A curve that bends downward gives a sum that is too small.
+The formula says more. It has a sign. A curve that bends upward (@sec:slo-bend), like a hanging chain, gives a sum that is too large, because each slanted top lies above it. A curve that bends downward, one that bulges upward like the curve of the ice, gives a sum that is too small.
 
 ## Use the error against itself {#sec:are-simpson}
 

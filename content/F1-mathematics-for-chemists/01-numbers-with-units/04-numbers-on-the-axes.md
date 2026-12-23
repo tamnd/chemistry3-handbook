@@ -52,7 +52,7 @@ Three rulers for one temperature. The first two are shifted against each other. 
 
 ## The thousand that got lost {#sec:uni-lost-thousand}
 
-Now a slope on such an axis. Take the logarithm of $D$, or rather of the number $D/(10^{-9}\,\mathrm{m^2/s})$, for the reason in @sec:the-logarithm-of-a-quantity. From 20 to 40 °C it goes from 0.704 to 1.176, and the axis below goes from 3.411 to 3.193:
+Now a slope on such an axis. Take the natural logarithm of $D$, the key ln on your calculator, or rather the logarithm of the number $D/(10^{-9}\,\mathrm{m^2/s})$. Chapter 2 tells what this logarithm is, and @sec:the-logarithm-of-a-quantity there has the reason for the division. From 20 to 40 °C it goes from 0.704 to 1.176, and the axis below goes from 3.411 to 3.193:
 $$ \frac{1.1756 - 0.7041}{3.1934 - 3.4112} = -2.16. $$
 
 The vertical axis has no unit now. But what is the unit of $-2.16$? Look at the name of the horizontal axis. One step of 1 on it is a step of $1/T$ by $10^{-3}\,\mathrm{K^{-1}}$. So the slope against $1/T$ is
@@ -65,7 +65,7 @@ This energy says how strongly the wandering of the molecules speeds up with the 
 Forget the thousand, and you have 18 J/mol. That is a common mistake with a loud alarm. At 25 °C the energy $RT$ of the random motion is 2479 J/mol. A hill of 18 J/mol would be no hill at all, and warming would hardly change $D$. But the table says that $D$ grows by more than half between 20 and 40 °C.
 
 ::: figure fig:uni-lost-thousand {fig=f1-01-lost-thousand width=1}
-The logarithm of $D$ for water against $10^3\,\mathrm{K}/T$, from 0 to 100 °C. The slope between 20 and 40 °C is the number −2.16, and the name of the axis turns it into −2160 K. The line through the two points misses the cold end and the warm end, so this energy is not the same at all temperatures.
+The natural logarithm of $D$ for water against $10^3\,\mathrm{K}/T$, from 0 to 100 °C. The slope between 20 and 40 °C is the number −2.16, and the name of the axis turns it into −2160 K. The line through the two points misses the cold end and the warm end, so this energy is not the same at all temperatures.
 :::
 
 ## A temperature or a difference? {#sec:uni-temperature-or-difference}

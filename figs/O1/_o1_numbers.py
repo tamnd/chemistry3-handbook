@@ -21,8 +21,8 @@ PKA = {
 
 # Table B: the energy to break a bond into two radicals, at 298 K, in kJ/mol
 BOND = {
-    "methyl-H": 439, "primary-H": 423, "secondary-H": 414, "tertiary-H": 404, "allylic-H": 372, "benzylic-H": 377,
-    "vitamin E-H": 323, "ethynyl-H": 556, "vinyl-H": 464, "phenyl-H": 473, "Cl-Cl": 242.6, "Br-Br": 193, "H-Cl": 431.6,
+    "methyl-H": 439, "primary-H": 423, "secondary-H": 413, "tertiary-H": 404, "allylic-H": 372, "benzylic-H": 376,
+    "vitamin E-H": 323, "ethynyl-H": 558, "vinyl-H": 463, "phenyl-H": 472, "Cl-Cl": 242.6, "Br-Br": 193, "H-Cl": 431.6,
     "H-Br": 366}
 
 # Table C: heats of formation of the gases at 298 K, in kJ/mol
