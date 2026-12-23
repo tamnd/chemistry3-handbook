@@ -2,40 +2,40 @@
 # The still picture is figs/E1/e1-08-three-ways-to-soften.py.
 inputs:
   - key: hard
-    label: {en: "Hardness of your water, mg/L", vi: "Độ cứng của nước, mg/L"}
+    label: {en: "Hardness of your water, mg/L", vi: "Độ cứng của nước nhà bạn, mg/L"}
     min: 0
     max: 400
     step: 10
     start: 250
   - key: litres
-    label: {en: "Litres in the wash", vi: "Số lít nước giặt"}
+    label: {en: "Litres in the wash", vi: "Số lít nước trong một mẻ giặt"}
     min: 5
     max: 20
     step: 1
     start: 10
 readout:
   - key: soda
-    label: {en: "Washing soda, g", vi: "Natri cacbonat (soda giặt), g"}
+    label: {en: "Washing soda, g", vi: "Soda giặt, g"}
     digits: 2
   - key: zeolite
-    label: {en: "Zeolite A, g", vi: "Zeolit A, g"}
+    label: {en: "Zeolite A, g", vi: "Zeolite A, g"}
     digits: 2
   - key: citrate
-    label: {en: "Sodium citrate, g", vi: "Natri xitrat, g"}
+    label: {en: "Sodium citrate, g", vi: "Sodium citrate, g"}
     digits: 2
   - key: soap
-    label: {en: "Soap lost without a builder, g", vi: "Xà phòng mất đi khi không có chất làm mềm, g"}
+    label: {en: "Soap lost without a builder, g", vi: "Xà phòng bị mất khi không có chất xây dựng, g"}
     digits: 1
 say:
   none:
     en: "There is no calcium here, so no builder is needed and no soap is lost."
-    vi: "Nước này không có canxi, nên không cần chất làm mềm và không mất xà phòng."
+    vi: "Nước này không có calcium, nên không cần chất xây dựng và không mất chút xà phòng nào."
   soft:
     en: "Soft water. The builder has little to do, and most of the dose is there for the dirt."
-    vi: "Nước mềm. Chất làm mềm có ít việc, phần lớn bột giặt dùng cho vết bẩn."
+    vi: "Nước mềm. Chất xây dựng có ít việc, và phần lớn liều bột giặt là dành cho chất bẩn."
   hard:
     en: "Compare the bars. Do they keep their order when you change the water?"
-    vi: "Hãy so sánh các cột. Khi bạn đổi loại nước, thứ tự của chúng có thay đổi không?"
+    vi: "Hãy so sánh các thanh. Khi bạn đổi loại nước, thứ tự của chúng có giữ nguyên không?"
 # By hand, for 250 mg/L and 10 L: 2.5 g / 100.09 = 0.024978 mol; times 105.99 = 2.647 g; times 2191.0/6 = 9.121 g; times 294.10 = 7.346 g; times 2 * 306.46 = 15.31 g.
 checks:
   - in: {hard: 250, litres: 10}

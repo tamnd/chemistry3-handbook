@@ -29,7 +29,7 @@ Two crystals at 25 °C. The springs of lead are soft and its atoms are heavy, so
 You can hear the difference on a guitar. The heavy string has a low tone, and the light one has a high tone. Low tones are cheap, and that is what entropy counts.
 
 For gases the mass has its own rule. @fig:low-size has 13 gases. The five noble gases lie on a line, if you give each step of the mass the same factor. Each of their molecules is one atom. It cannot turn or bend, so only the mass is different. The rule is $\tfrac{3}{2}R\ln M$. From helium to xenon the mass grows by a factor of 32.8, and
-$$ \tfrac{3}{2} \times 8.314 \times \ln 32.8 = \qty{43.5}{J/(mol K)}. $$
+$$ \tfrac{3}{2} \times \qty{8.314}{} \times \ln \qty{32.8}{} = \qty{43.5}{J/(mol K)}. $$
 The table has $169.69 - 126.15 = 43.5$.
 
 ::: figure fig:low-size {fig=p3-05-entropy-and-size width=1}
@@ -50,7 +50,7 @@ and each value is multiplied by its number in the equation.
 
 ::: example ex:low-ammonia-entropy (The entropy of making ammonia)
 For $\ce{N2(g) + 3H2(g) -> 2NH3(g)}$ at 25 °C:
-$$ \Delta S^\circ = 2 \times 192.77 - 191.609 - 3 \times 130.680 = \qty{-198.11}{J/(mol K)}. $$
+$$ \Delta S^\circ = 2 \times \qty{192.77}{} - \qty{191.609}{} - 3 \times \qty{130.680}{} = \qty{-198.11}{J/(mol K)}. $$
 *Is the sign right?* Four moles of gas become two. A mole of small gas molecules has about 100 to 200 J/(mol K), so two moles less cost a few hundred. The sign and the size are what you expect.
 :::
 

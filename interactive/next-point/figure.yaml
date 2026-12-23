@@ -1,0 +1,50 @@
+# F5, chapter 5. Eight simulated readings of e^-t from 0 to 1.75, each with a chance error (spread 0.02). The errors of the five runs were
+# drawn once with numpy (seeds 4, 0, 2, 6, 9) and rounded to thousandths. The reader chooses the degree of the polynomial. The right value
+# at 2.5 is 0.082. The still picture is in figs/F5/f5-05-models.py; it has run 1.
+inputs:
+  - key: degree
+    label: {en: "Degree of the polynomial", vi: "Bậc của đa thức"}
+    min: 1
+    max: 7
+    step: 1
+    start: 3
+  - key: run
+    label: {en: "Run", vi: "Lần đo"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: r2
+    label: {en: "r² on the eight points", vi: "r² trên tám điểm"}
+    digits: 4
+  - key: ahead
+    label: {en: "What the curve says for 2.5 (right: 0.08)", vi: "Đường cong cho gì tại 2,5 (đúng: 0,08)"}
+    digits: 2
+say:
+  stiff:
+    en: "A straight line is too stiff: it misses the points in a bow, and it goes below zero."
+    vi: "Đường thẳng quá cứng: nó lệch khỏi các điểm theo hình vòng cung, và xuống dưới số không."
+  middle:
+    en: "It goes well through the points. Look at the grey part, and then try the other runs."
+    vi: "Nó đi khá sát các điểm. Hãy nhìn phần màu xám, rồi thử các lần đo khác."
+  wild:
+    en: "Closer to the points than before, and farther from the next one. Change the run: the end of the curve jumps."
+    vi: "Sát các điểm hơn trước, và xa điểm kế tiếp hơn. Hãy đổi lần đo: phần cuối của đường cong nhảy lung tung."
+  all:
+    en: "Eight numbers for eight points: r² is 1, and the curve has learned each error by heart."
+    vi: "Tám con số cho tám điểm: r² bằng 1, và đường cong đã học thuộc từng sai số."
+# The checks come from another program (Python, 60 digits).
+checks:
+  - in: {degree: 1, run: 1}
+    out: {r2: 0.9463531734151, ahead: -0.2638201765321, say: stiff}
+  - in: {degree: 3, run: 1}
+    out: {r2: 0.9974413653876, ahead: 0.2729062711036, say: middle}
+  - in: {degree: 5, run: 1}
+    out: {r2: 0.9981459447481, ahead: -2.106600209018, say: wild}
+  - in: {degree: 7, run: 1}
+    out: {r2: 1, ahead: 69.1448394785, say: all}
+  - in: {degree: 2, run: 3}
+    out: {r2: 0.9887440131063, ahead: 0.3099801312025, say: middle}
+  - in: {degree: 6, run: 5}
+    out: {r2: 0.9999886728716, ahead: -18.66981614875, say: wild}

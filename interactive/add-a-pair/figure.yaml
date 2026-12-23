@@ -8,34 +8,34 @@ inputs:
     step: 1
     start: 1
   - key: pairs
-    label: {en: "Shared pairs", vi: "Số cặp electron chung"}
+    label: {en: "Shared pairs", vi: "Số cặp chung"}
     min: 1
     max: 3
     step: 1
     start: 1
 readout:
   - key: length
-    label: {en: "Length of the bond", vi: "Độ dài liên kết"}
+    label: {en: "Length of the bond", vi: "Độ dài của liên kết"}
     unit: pm
     digits: 1
   - key: price
-    label: {en: "Price of the bond", vi: "Năng lượng liên kết"}
+    label: {en: "Price of the bond", vi: "Giá của liên kết"}
     unit: eV
     digits: 2
   - key: each
-    label: {en: "Price for one pair", vi: "Năng lượng tính cho một cặp"}
+    label: {en: "Price for one pair", vi: "Giá cho một cặp"}
     unit: eV
     digits: 2
 say:
   one:
     en: "One pair holds the two. Add a second one and look at the ruler."
-    vi: "Một cặp giữ hai nguyên tử. Hãy thêm cặp thứ hai và nhìn thước đo."
+    vi: "Một cặp giữ hai nguyên tử. Hãy thêm cặp thứ hai và nhìn cái thước."
   closer:
     en: "One more pair: the nuclei are closer, and the bond is dearer. Is it twice the price?"
-    vi: "Thêm một cặp: hai hạt nhân gần nhau hơn và liên kết tốn nhiều năng lượng hơn để phá. Có gấp đôi không?"
+    vi: "Thêm một cặp: hai hạt nhân gần nhau hơn và liên kết đắt hơn. Có đắt gấp đôi không?"
   three:
     en: "Three pairs: the shortest and the dearest bond of these two atoms."
-    vi: "Ba cặp: liên kết ngắn nhất và khó phá nhất của hai nguyên tử này."
+    vi: "Ba cặp: liên kết ngắn nhất và đắt nhất của hai nguyên tử này."
   stop:
     en: "Two is the end here. With three shared pairs and a lone pair on each atom, O₂ needs 10 electrons, and with two lone pairs 14. It has 12."
     vi: "Ở đây hai cặp là hết. Với ba cặp chung và một cặp riêng ở mỗi nguyên tử, O₂ cần 10 electron, với hai cặp riêng thì cần 14. Nó có 12."
