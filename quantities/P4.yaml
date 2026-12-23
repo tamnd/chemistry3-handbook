@@ -222,6 +222,31 @@
   dim: L
   unit: m
   home: P4/02-the-shape-of-a-fading-line
+- symbol: \nu
+  name: number of a substance in one event of a step, positive when it is made
+  dim: 1
+  unit: 1
+  home: P4/04-one-step-or-many
+- symbol: w
+  name: how often a step runs for one turn of the equation
+  dim: 1
+  unit: 1
+  home: P4/04-one-step-or-many
+- symbol: k_3
+  name: rate constant of a step in which three partners meet
+  dim: L^6 N^-2 T^-1
+  unit: m^6/(mol^2 s)
+  home: P4/04-one-step-or-many
+- symbol: K_\mathrm{d}
+  name: equilibrium constant of the splitting of iodine, as a concentration
+  dim: N L^-3
+  unit: mol/m^3
+  home: P4/04-one-step-or-many
+- symbol: \alpha
+  name: part of the hydrogen iodide that is split
+  dim: 1
+  unit: 1
+  home: P4/04-one-step-or-many
 - symbol: a
   name: distance from the coming atom to the middle atom
   dim: L
