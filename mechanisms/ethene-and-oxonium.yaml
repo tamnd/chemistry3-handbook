@@ -1,0 +1,11 @@
+# The second line of ethene takes a proton of the oxonium ion, and the pair of the O-H bond stays with the oxygen atom.
+id: ethene-and-oxonium
+name: ethene and the oxonium ion
+states:
+  - smiles: "[CH2:1]=[CH2:2].[H:3][O+:4]([H:5])[H:6]"
+    xy: {1: [0, 0], 2: [1, 0], 3: [0, 1.2], 4: [1.0, 1.2], 5: [1.5, 2.066], 6: [2.0, 1.2]}
+    arrows:
+      - {from: 1-2, to: 1-3}
+      - {from: 3-4, to: 4}
+  - smiles: "[H:3][CH2:1][CH2+:2].[O:4]([H:5])[H:6]"
+    xy: {1: [0, 0], 2: [1, 0], 3: [0, 1], 4: [2.2, 0.8], 5: [2.2, 1.8], 6: [3.2, 0.8]}
