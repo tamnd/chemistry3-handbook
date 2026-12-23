@@ -18,7 +18,7 @@ For salt you know the first two answers: ions, and the pull between plus and min
 
 @fig:giv-salt-split-by-a-blade shows a block of salt with flat faces, and nobody polished them. Why does it not bend like a paper clip, and why does it not break into round lumps like a biscuit?
 
-::: figure fig:giv-salt-split-by-a-blade {fig=s14-02-salt-split-by-a-blade width=0.68}
+::: figure fig:giv-salt-split-by-a-blade {fig=s14-02-salt-split-by-a-blade width=0.71}
 Natural rock salt from a mine. It splits along flat faces that stand at right angles.
 :::
 
