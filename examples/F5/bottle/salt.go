@@ -14,7 +14,8 @@ func Davies(strength float64) float64 {
 
 // region salt
 // SolveWithSalt is Solve with the rule of Davies for ions in salt water.
-// It solves, finds the ionic strength, corrects the constants, and solves again until nothing moves.
+// It solves, finds the ionic strength, corrects the constants, and solves again
+// until nothing moves.
 func SolveWithSalt(species []Species, totals map[string]float64) (Result, error) {
 	r, err := Solve(species, totals)
 	if err != nil {
@@ -38,7 +39,8 @@ func SolveWithSalt(species []Species, totals map[string]float64) (Result, error)
 // endregion
 
 // corrected gives the list with constants for amounts in this salt water.
-// The stones push the constant one way with their charges, and the species pulls it back with its own.
+// The stones push the constant one way with their charges,
+// and the species pulls it back with its own.
 func corrected(species []Species, lg float64) []Species {
 	charge := map[string]int{}
 	for _, s := range species {

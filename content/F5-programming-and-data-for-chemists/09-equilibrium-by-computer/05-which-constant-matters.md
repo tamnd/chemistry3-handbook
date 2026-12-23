@@ -2,7 +2,7 @@
 title: Which constant matters
 ---
 
-A program with fifteen names and nine digits looks very sure of itself. It is as good as the list and the constants that somebody gave it. Which of them should we look at twice?
+A program with fifteen names and nine digits looks sure of itself. It is as good as the list and the constants that somebody gave it. Which of them should we look at twice?
 
 ## The answer to your prediction {#sec:eqc-predict-answer}
 
@@ -91,7 +91,8 @@ The size of the correction depends on all ions together, on the *ionic strength*
 
 ```go file=examples/F5/bottle/salt.go region=salt
 // SolveWithSalt is Solve with the rule of Davies for ions in salt water.
-// It solves, finds the ionic strength, corrects the constants, and solves again until nothing moves.
+// It solves, finds the ionic strength, corrects the constants, and solves again
+// until nothing moves.
 func SolveWithSalt(species []Species, totals map[string]float64) (Result, error) {
     r, err := Solve(species, totals)
     if err != nil {

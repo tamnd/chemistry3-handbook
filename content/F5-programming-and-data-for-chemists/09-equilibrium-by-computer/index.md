@@ -10,7 +10,7 @@ The water in this bottle comes from a well. Rain ran through a field and then th
 
 Nobody can put a spoon into the bottle and take out only the $\ce{HCO3-}$. What we know is what was put in, five totals. And we have a table with ten constants, which other people measured with great care. Fifteen amounts are unknown, and all of them hang together. If one of them changes, the other 14 change too.
 
-A program finds the 15 amounts in 14 steps. Its heart is a loop of twenty lines. The same program with one change finds, in its very first step, an amount of phosphate that is *below zero*. That is less than nothing in a bottle. What is the change?
+A program finds the 15 amounts in 14 steps. Its heart is a loop of twenty lines. The same program with one change finds, in its first step, an amount of phosphate that is *below zero*. That is less than nothing in a bottle. What is the change?
 
 ::: figure fig:eqc-three-views {fig=f5-09-three-views-bottle width=1}
 The same water in three views. You see a clear liquid. In it are ions, molecules and pairs of ions. On paper they are words that are made from a few letters.

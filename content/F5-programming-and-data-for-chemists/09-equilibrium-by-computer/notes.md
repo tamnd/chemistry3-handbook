@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-How do you find what is in a mixture at rest, when there are many reactions? In 1958 William White, Selmer Johnson and George Dantzig looked at it as a search for the lowest point of a landscape, the free energy of the mixture [@white1958]. We read only the abstract of their paper. The table with stones and species came into use for natural waters later, with programs that anybody could take and change. PHREEQC of the Geological Survey of the United States is one of them, and its data files are plain text [@parkhurst2013]. Our constants come from there. You can open such a file and read behind many constants who measured them.
+How do you find what is in a mixture at rest, when there are many reactions? In 1958 William White, Selmer Johnson and George Dantzig looked at it as a search for the lowest value of one number, the free energy of the mixture [@white1958]. We read only the abstract of their paper. The table with stones and species came into use for natural waters later, with programs that anybody could take and change. PHREEQC of the Geological Survey of the United States is one of them, and its data files are plain text [@parkhurst2013]. Our constants come from there. You can open such a file and read behind many constants who measured them.
 :::
 
 ## For teachers

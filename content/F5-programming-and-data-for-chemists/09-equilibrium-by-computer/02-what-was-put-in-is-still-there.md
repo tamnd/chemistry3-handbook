@@ -64,7 +64,7 @@ Three bottles with 1 mmol/L of something in them. The total of H⁺ is above zer
 The program does this count with the same table, so you cannot count in one way and calculate in another:
 
 ```go file=examples/F5/bottle/bottle.go region=totals
-// Totals says how much of each stone was put in. The recipe is written with names of the list.
+// Totals says how much of each stone was put in. The recipe uses names of the list.
 // Water in the recipe counts nothing, so leave it out.
 func Totals(species []Species, recipe map[string]float64) (map[string]float64, error) {
     totals := map[string]float64{}
@@ -93,7 +93,7 @@ It goes through the list. If a species is in the recipe, it adds the species' st
 Do we know enough? We look for 15 amounts, so we need 15 equations. Ten species are words with more than one letter, or with a minus. Each gives one equation with a constant. And there are five totals. Ten and five are fifteen.
 
 ::: figure fig:eqc-count {fig=f5-09-count-the-unknowns width=1}
-Fifteen unknowns and fifteen equations. If you know the five stones, you know everything. So there are really five unknowns.
+Fifteen unknowns and fifteen equations. If you know the five stones, you know everything. So there are only five unknowns.
 :::
 
 It gets better. Once you know the five numbers $x_j$, each of the 15 amounts follows from @eq:eqc-mass-action. So put the first law into the second one:
@@ -130,5 +130,5 @@ For the check: a recipe and three totals. One of the totals is wrong.
 1. Which of the three totals in @fig:eqc-check-totals is wrong, and what should it be?
 2. You blow 0.3 mmol of $\ce{CO2}$ into a litre of the well water. Which totals change, and by how much?
 3. You put 1 mmol of $\ce{NaCl}$ into a litre of the well water. Which of the five totals change? Why does the program not need sodium and chloride for the pH here?
-4. How many unknowns are there really in a bottle with 40 species from 7 stones?
+4. How many numbers do you need to know everything about a bottle with 40 species from 7 stones?
 :::

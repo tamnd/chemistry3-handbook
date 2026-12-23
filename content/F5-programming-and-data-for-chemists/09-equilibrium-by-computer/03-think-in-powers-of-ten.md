@@ -14,7 +14,7 @@ It sounds as if it must work. Try it with a bottle that is so simple that the pe
 
 ## Below zero {#sec:eqc-below-zero}
 
-::: example ex:eqc-below-zero (A very weak base)
+::: example ex:eqc-below-zero (A trace of a base)
 A litre of pure water gets 0.3 µmol of $\ce{NaOH}$. How much $\ce{H+}$ is in it?
 
 There is one stone, $\ce{H+}$, with the amount $h$. There are two species, $\ce{H+}$ with $h$ and $\ce{OH-}$ with $10^{-14}/h$. The total of $\ce{H+}$ is $-3 \times 10^{-7}$ mol/L, so
@@ -119,7 +119,8 @@ For the well water the slopes have a surprise. At the start there is only $10^{-
 The logarithm saved us from going below zero. It does not save us from going too high. So we need a second rule, and it is a rule for hikers in fog: do not take a longer step than you can see. If the longest of the five steps is more than one power of ten, we make all five shorter by the same factor. The direction stays, and only the length changes.
 
 ```go file=examples/F5/bottle/bottle.go region=shorten
-// shorten makes all changes smaller by the same factor, until the largest one is not longer than most.
+// shorten makes all changes smaller by the same factor.
+// The largest one is then not longer than most.
 func shorten(change []float64, most float64) {
     largest := 0.0
     for _, d := range change {
@@ -138,7 +139,7 @@ func shorten(change []float64, most float64) {
 How far the totals miss after each step, for four rules about the longest step. With one power of ten the walk arrives after 14 steps. With no rule it is lost in the first one. In the web edition you choose the rule. Computed.
 :::
 
-Why just one power of ten? It is a choice. With two it takes 13 steps and with a half 17. With five it takes 16, because the steps jump too far and have to come back.
+Why one power of ten and not two? It is a choice. With two it even takes 13 steps and with a half 17. With five it takes 16, because the steps jump too far and have to come back.
 
 Now the program in words, and then its heart.
 
@@ -196,7 +197,7 @@ func (t table) balances(x []float64) ([]float64, [][]float64) {
             x[j] = x[j] + change[j]
         }
     }
-    return Result{}, fmt.Errorf("after 100 steps the totals still miss by a share of %.2g", misses[100])
+    return Result{}, fmt.Errorf("after 100 steps the totals miss by %.2g", misses[100])
 ```
 
 The method `t.step` solves the five equations of @eq:eqc-step. They are straight lines, so it is the same work as balancing a reaction with several unknowns: one unknown after the other is taken out. We do not print it here.
@@ -215,7 +216,7 @@ Suppose that a friend starts with another guess. Can she find a second set of 15
 If the amounts are above zero and the five totals can be made from amounts above zero at all, there is one and only one set of amounts that fulfils @eq:eqc-mass-action and @eq:eqc-totals.
 :::
 
-We do not prove it here, but you can see why it is so. For one unknown the balance only ever rises with $x$, so it crosses zero one time (@sec:num-one-crossing). For five unknowns think of a bowl. The five balances are the slopes of a landscape over the five logarithms, and @eq:eqc-slope says that this landscape is curved upwards in every direction. Such a bowl has at most one lowest point. There all slopes are zero, and that is our water. The bowl has to do with the free energy, which is as low as it can be when everything is at rest. In 1958 White, Johnson and Dantzig used this and looked for the lowest point itself, to find what is in complex mixtures [@white1958].
+We do not prove it here, but you can see why it is so. For one unknown the balance only ever rises with $x$, so it crosses zero one time (@sec:num-one-crossing). For five unknowns think of a bowl. The five balances are the slopes of a surface over the five logarithms, and @eq:eqc-slope says that this surface is curved upwards in every direction. Such a bowl has at most one lowest point. There all slopes are zero, and that is our water. The bowl has to do with the free energy, which is as low as it can be when everything is at rest. In 1958 White, Johnson and Dantzig used this and looked for the lowest point itself, to find what is in complex mixtures [@white1958].
 
 ::: figure fig:eqc-check-step {fig=f5-09-check-step width=0.9}
 For the check: three steps, drawn on a ladder of powers of ten.

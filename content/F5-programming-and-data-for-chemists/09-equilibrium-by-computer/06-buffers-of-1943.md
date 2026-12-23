@@ -18,7 +18,7 @@ By our table all 16 should have a pH near 7.2 (@ex:eqc-phosphate). Did they?
 2. **Compute one pH by hand.** Use the constant 7.207 and the ratio of the two phosphates, and forget the salt.
 3. **Let the program do all 16.** Run `go run ./F5/cmd/09-buffers`, or read the output below. Compare the first two columns. How far is it off for A1, and how far for A16?
 4. **Draw.** Put the miss, computed minus measured, against the ionic strength in the last column. Do it for the pH without salt and for the pH with salt.
-5. **Explain the sign.** Two ions share the $\ce{H+}$ here, one with the charge $-1$ and one with $-2$. Which of the two likes salt better? In which direction must the pH go?
+5. **Explain the sign.** Two ions share the $\ce{H+}$ here, one with the charge $-1$ and one with $-2$. Which of the two gains more from the salt around it? In which direction must the pH go?
 6. **Find the limit.** Up to which ionic strength is the pH with salt right within 0.02? Up to which within 0.05?
 7. **Search for another culprit.** Could a wrong constant explain what is left? Think of A16 and of A1 at the same time.
 
@@ -55,7 +55,7 @@ A1 has $2 m_1 + 2 m_2 = 0.3608$ mol/L of $\ce{Na+}$, 0.0908 of $\ce{Cl-}$ and of
 
 The measured pH is 6.634. The difference is 0.57, so the $\ce{H+}$ is off by a factor of nearly four. For the thinnest mixture, A16, it is 0.20. So the pH without salt is wrong in all 16, always in the same direction, and more so when there is more salt. A chance error does not look like this.
 
-With the rule of Davies A16 comes out as 7.016 and measured is 7.003. A12 is off by 0.027 and A1 by 0.16. Within 0.02 the rule is good up to an ionic strength of about 0.05 mol/L, and within 0.05 up to a little below 0.15. The correction has the right direction, because $\ce{HPO4^{2-}}$ has two charges and likes the cloud of the salt more than $\ce{H2PO4-}$ does. So more $\ce{H2PO4-}$ gives its $\ce{H+}$ away, and the pH falls.
+With the rule of Davies A16 comes out as 7.016 and measured is 7.003. A12 is off by 0.027 and A1 by 0.16. Within 0.02 the rule is good up to an ionic strength of about 0.05 mol/L, and within 0.05 up to a little below 0.15. The correction has the right direction, because $\ce{HPO4^{2-}}$ has two charges, and the cloud of the salt holds it more strongly than $\ce{H2PO4-}$. So more $\ce{H2PO4-}$ gives its $\ce{H+}$ away, and the pH falls.
 
 And step 7? A wrong constant would move all 16 by the same amount. Our 7.207 is 0.009 above the 7.198 of the paper, and this explains most of the miss of A16. It cannot explain the 0.16 of A1. There the rule itself has come to its end, as @sec:act-three-rules shows for other salts.
 

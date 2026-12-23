@@ -42,7 +42,7 @@ func (r Result) PH() float64 {
 }
 
 // region totals
-// Totals says how much of each stone was put in. The recipe is written with names of the list.
+// Totals says how much of each stone was put in. The recipe uses names of the list.
 // Water in the recipe counts nothing, so leave it out.
 func Totals(species []Species, recipe map[string]float64) (map[string]float64, error) {
 	totals := map[string]float64{}
@@ -94,12 +94,13 @@ func Solve(species []Species, totals map[string]float64) (Result, error) {
 			x[j] = x[j] + change[j]
 		}
 	}
-	return Result{}, fmt.Errorf("after 100 steps the totals still miss by a share of %.2g", misses[100])
+	return Result{}, fmt.Errorf("after 100 steps the totals miss by %.2g", misses[100])
 	// endregion
 }
 
 // region shorten
-// shorten makes all changes smaller by the same factor, until the largest one is not longer than most.
+// shorten makes all changes smaller by the same factor.
+// The largest one is then not longer than most.
 func shorten(change []float64, most float64) {
 	largest := 0.0
 	for _, d := range change {

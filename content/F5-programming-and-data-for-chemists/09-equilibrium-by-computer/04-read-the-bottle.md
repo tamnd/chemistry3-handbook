@@ -89,7 +89,7 @@ With a program you can ask what happens *if*. Pour a little acid into the well w
 The well water with more and more acid. The pH falls slowly at first, because HCO₃⁻ takes the H⁺ and becomes CO₂. When the HCO₃⁻ is used up, at a bit more than 4 mmol/L, it falls fast. In the web edition you add the acid yourself. Computed, for a closed bottle from which no gas escapes.
 :::
 
-At 2 mmol/L of acid the pH is still 6.33. At 4 it is 4.79, and at 4.5 it is 3.40. So this water resists for a long time and then not at all. A lake in limestone and a lake in granite differ in just this point. The rain that hurts one of them is hardly noticed by the other.
+At 2 mmol/L of acid the pH is still 6.33. At 4 it is 4.79, and at 4.5 it is 3.40. So this water resists for a long time and then not at all. A lake in limestone and a lake in granite differ in this point. The rain that hurts one of them is hardly noticed by the other.
 
 And see what happened to the pairs with calcium. They fall apart, from 7.8 percent to nearly nothing, though nobody touched the calcium. The acid took away their partners.
 
