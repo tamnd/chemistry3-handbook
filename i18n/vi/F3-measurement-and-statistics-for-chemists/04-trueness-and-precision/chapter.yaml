@@ -1,0 +1,11 @@
+title: Độ đúng và độ chụm
+budget: 50
+concepts: [trueness, precision, bias, blank, repeatability]
+figures: [f3-04-opening, f3-04-four-targets, f3-04-targets-without-the-middle, f3-04-three-views-bias, f3-04-two-clocks, f3-04-floor-of-the-bias, f3-04-hidden-coin-sum, f3-04-offset-or-factor, f3-04-blank-bar, f3-04-known-addition, f3-04-roads-that-share, f3-04-ways-to-find-a-bias, f3-04-list-and-order, f3-04-signs-of-five, f3-04-forty-six-tosses, f3-04-fifty-differences, f3-04-two-plans, f3-04-drift-a-b-a, f3-04-globe-walks, f3-04-globe-three-ways, f3-04-order-mixed, f3-04-air-holds-up, f3-04-air-correction, f3-04-correct-or-carry, f3-04-label-of-the-rod, f3-04-dummy-globe, f3-04-one-flask-or-five, f3-04-three-sizes-of-scatter, f3-04-one-pipette-all-week, f3-04-pairs-of-many-samples, f3-04-duplicates-lie, f3-04-agree-and-off, f3-04-more-digits, f3-04-calibrated-at-points, f3-04-lab-pan, f3-04-known-volume-check, f3-04-lab-two-suspects, f3-04-lab-sign-table, f3-04-lab-by-bar, f3-04-lab-by-spot, f3-04-lab-shuffled, f3-04-summary-map, f3-04-problem-name-the-target, f3-04-problem-colour-blank, f3-04-problem-three-tests, f3-04-problem-eight-in-a-row, f3-04-problem-draw-the-crowd, f3-04-problem-speeding-drift]
+sims: []
+data: [youden-sp672, rayleigh-1894, rayleigh-1892-globe, nist-cadmium-2020]
+sources: [youden1984, jcgm2008, jcgm2012, rayleigh1893, rayleigh1894, rayleigh1892, rayleigh1895, barber2020, poisoncontrolbattery2026]
+source: content/F3-measurement-and-statistics-for-chemists/04-trueness-and-precision/chapter.yaml
+source_hash: d3bad51f
+translator: agent:vi-2026-12
+reviewed_by: ""

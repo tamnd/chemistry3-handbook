@@ -1,0 +1,12 @@
+key: olsen2017
+type: web
+authors: [James D. Olsen, Kirk T. McDonald]
+title: Classical Lifetime of a Bohr Atom
+publisher: Joseph Henry Laboratories, Princeton University
+year: 2017
+url: http://kirkmcd.princeton.edu/examples/orbitdecay.pdf
+accessed: 2026-12-23
+open: true
+note: A worked problem of a course, of March 7, 2005, updated on May 30, 2017. The electron on a circle gives its energy away as light by the law of the shaken charge, and the time of the fall from the Bohr radius to the nucleus is about 1.6 × 10⁻¹¹ s.
+uses:
+  Q1/01: The law of the light of a shaken charge, and the time of the fall, as a check of our own steps.

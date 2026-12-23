@@ -55,7 +55,7 @@ Cỏ xạ hương có mùi của 5-methyl-2-(propan-2-yl)phenol, tức là thymo
 
 *Công thức.* Phenol là $\ce{C6H6O}$. Nhóm methyl thay cho một H thì thêm $\ce{CH2}$, và nhóm propan-2-yl thì thêm $\ce{C3H6}$. Ta được $\ce{C10H14O}$.
 
-*Menthol* có đúng ba nhóm ấy ở đúng những vị trí ấy, 1, 2 và 5. Nó là $\ce{C10H20O}$, vậy có nhiều hơn sáu hydrogen, hai cho mỗi vạch đôi đã mất. Vòng của nó là một cyclohexane.
+*Menthol* có đúng ba nhóm ấy ở đúng những vị trí ấy, 1, 2 và 5. Nó là $\ce{C10H20O}$, vậy nó nhiều hơn thymol sáu hydrogen, hai cho mỗi vạch đôi đã mất. Vòng của nó là một cyclohexane.
 
 *Kiểm tra.* Theo @def:rin-lowest-in-a-ring, OH mang số 1 trong cả hai tên, một lần ẩn trong *phenol* và một lần viết rõ trong *cyclohexan-1-ol*.
 :::
@@ -80,7 +80,7 @@ Từ thứ nhựa ấy đã lớn lên cả một gia đình, và có thể nhà
 Benzoic acid và ba chất họ hàng trong bếp và trong phòng tắm.
 :::
 
-Benzoic acid và muối của nó là sodium benzoate (natri benzoat) giữ cho đồ uống và nước sốt không bị mốc và nấm men, và trên nhãn chúng là E210 và E211 [@wikipediabenzoicacid2026]. 2-Hydroxybenzoic acid thường được gọi là salicylic acid, theo *salix*, cây liễu. Nó có trong kem trị mụn [@wikipediasalicylic2026]. Methyl 4-hydroxybenzoate là một ester, như hai từ trong tên nó cho thấy, và trong các loại kem nó mang tên *methylparaben*. Trong từ này bạn nghe được *para* và *ben*: OH đối diện phần acid [@wikipediaparaben2026].
+Benzoic acid và muối của nó là sodium benzoate (natri benzoat) giữ cho đồ uống và nước sốt khỏi bị mốc và nấm men làm hỏng, và trên nhãn chúng là E210 và E211 [@wikipediabenzoicacid2026]. 2-Hydroxybenzoic acid thường được gọi là salicylic acid, theo *salix*, cây liễu. Nó có trong kem trị mụn [@wikipediasalicylic2026]. Methyl 4-hydroxybenzoate là một ester, như hai từ trong tên nó cho thấy, và trong các loại kem nó mang tên *methylparaben*. Trong từ này bạn nghe được *para* và *ben*: OH đối diện phần acid [@wikipediaparaben2026].
 
 Bốn chất ở @fig:rin-kitchen là dành cho cái mũi. Ở ba chất, vòng là phần chính. Ở chất thứ tư, nhóm được ở đuôi lại nằm trên mạch.
 

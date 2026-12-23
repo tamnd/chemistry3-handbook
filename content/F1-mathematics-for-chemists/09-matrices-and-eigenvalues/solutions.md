@@ -217,7 +217,7 @@ At the first standstill the two modes are half a swing apart. This takes 20 s, s
 
 ::: solution exr:eig-heavy-carbon
 1. The stiffness cancels in the ratio of the two frequencies:
-$$ \sqrt{\frac{1/15.995 + 2/13.003}{1/15.995 + 2/12.000}} = 0.9715, $$
+$$ \sqrt{\frac{1/\qty{15.995}{} + 2/\qty{13.003}{}}{1/\qty{15.995}{} + 2/\qty{12.000}{}}} = \qty{0.9715}{}, $$
 and $0.9715 \times 2349 = 2282$. The measured value is about 2280.
 2. Give the bonds a second constant $k'$, so that the force of a bond is $k s_1 + k' s_2$. In the antisymmetric stretch $s_2 = -s_1$, and the force is $(k - k')\,s_1$. So $\omega_\mathrm{a}^2 = (k - k')(1/m_\mathrm{O} + 2/m_\mathrm{C})$. The bracket with $k$ and $k'$ cancels in the ratio. The third number agrees, and this says that the springs do not know the isotope and that the masses stand in the right places. About $k'$ it says nothing. The simple model with one spring makes the same prediction.
 3. $\sqrt{(1/17.999 + 2/12)/(1/15.995 + 2/12)} \times 2349 = 2313$ cm⁻¹. We have not compared this number with a measurement. The 1333 belongs to $k/m_\mathrm{O}$, and there is no carbon in it. With ¹⁸O it would go down to about 1257.

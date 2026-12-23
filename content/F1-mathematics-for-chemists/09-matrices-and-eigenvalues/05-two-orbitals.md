@@ -105,7 +105,7 @@ The measured levels are 1285.40 and 1388.15 cm⁻¹, and for the stretch by itse
 
 *The coupling.* Half of the new gap is 51.375 cm⁻¹, and half of the old one is 3.775 cm⁻¹. In the triangle of @fig:eig-level-triangle we look for the second short side:
 <!-- chb:allow U003 the coupling is an energy here, and x and d are energies too, not lengths -->
-$$ |\beta| = \sqrt{51.375^2 - 3.775^2}\ \mathrm{cm^{-1}} = \qty{51.2}{cm^{-1}}. $$
+$$ |\beta| = \sqrt{\qty{51.375}{}^2 - \qty{3.775}{}^2}\ \mathrm{cm^{-1}} = \qty{51.2}{cm^{-1}}. $$
 
 *The shares.* Half a gap of 3.8 against 51.4 means shares of 0.54 and 0.46.
 

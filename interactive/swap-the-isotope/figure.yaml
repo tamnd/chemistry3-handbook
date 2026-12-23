@@ -1,0 +1,52 @@
+# Q1, chapter 4. The levels of the six molecules of light, heavy and superheavy hydrogen in one valley. The still picture is figs/Q1/q1-04-swap-the-isotope.py, and the
+# numbers come from the same program, figs/Q1/_q1_04h2.py: the wave equation of the two nuclei in the curve of data/P1/pachucki-2010.
+inputs:
+  - key: a
+    label: {en: "First nucleus: 1 = H, 2 = D, 3 = T", vi: "Hạt nhân thứ nhất: 1 = H, 2 = D, 3 = T"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Second nucleus: 1 = H, 2 = D, 3 = T", vi: "Hạt nhân thứ hai: 1 = H, 2 = D, 3 = T"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: rest
+    label: {en: "Lowest level above the bottom", vi: "Mức thấp nhất so với đáy"}
+    unit: kJ/mol
+    digits: 1
+  - key: need
+    label: {en: "Energy to break it", vi: "Năng lượng để phá vỡ"}
+    unit: kJ/mol
+    digits: 1
+  - key: gap
+    label: {en: "First step", vi: "Bậc đầu tiên"}
+    unit: kJ/mol
+    digits: 1
+say:
+  hh:
+    en: "The lightest pair sits highest above the bottom, and it needs the least energy to break."
+    vi: "Cặp nhẹ nhất nằm cao nhất so với đáy, và cần ít năng lượng nhất để phá vỡ."
+  mixed:
+    en: "Two different nuclei. The lowest level lies between those of the two equal pairs."
+    vi: "Hai hạt nhân khác nhau. Mức thấp nhất nằm giữa hai mức của hai cặp giống nhau."
+  dd:
+    en: "Twice the mass in the same valley. The levels sink, and the way out gets longer."
+    vi: "Khối lượng gấp đôi trong cùng một thung lũng. Các mức hạ xuống, và đường ra dài hơn."
+  tt:
+    en: "Three times the mass: the lowest level and the smallest steps of all. To reach the bottom, the atoms would have to be infinitely heavy."
+    vi: "Khối lượng gấp ba: mức thấp nhất và các bậc nhỏ nhất. Muốn chạm đáy, các nguyên tử phải nặng vô hạn."
+checks:
+  - in: {a: 1, b: 1}
+    out: {rest: 26.084, need: 432.002, gap: 49.805, say: hh}
+  - in: {a: 1, b: 2}
+    out: {rest: 22.623, need: 435.463, gap: 43.469, say: mixed}
+  - in: {a: 2, b: 1}
+    out: {rest: 22.623, need: 435.463, gap: 43.469, say: mixed}
+  - in: {a: 2, b: 2}
+    out: {rest: 18.505, need: 439.581, gap: 35.821, say: dd}
+  - in: {a: 3, b: 3}
+    out: {rest: 15.141, need: 442.945, gap: 29.488, say: tt}
