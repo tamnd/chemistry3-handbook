@@ -59,7 +59,7 @@ $$ [\mathrm{B}] = [\mathrm{A}]_0\;k\,t\;\mathrm{e}^{-kt}. $$ {#eq:req-equal}
 :::
 
 ::: lean der:req-equal
-**Một máy tính đã kiểm tra điều này.** Ngay từ đầu, Lean lấy một hằng số cho cả hai bước, nên chẳng lúc nào phải chia cho không. Lean đã kiểm tra @eq:req-equal, và kiểm tra rằng B có đỉnh tại $1/k$ chứ không ở chỗ nào khác, với $[\mathrm{A}]_0/\mathrm{e}$ ở đỉnh. Còn việc các đường cong của những hằng số gần bằng nhau nằm sát đường này thì không thuộc phần chứng minh. @fig:req-equal-constants cho thấy điều đó với hai tỉ số.
+**Một máy tính đã kiểm tra điều này.** Ngay từ đầu, Lean lấy một hằng số cho cả hai bước, nên chẳng lúc nào phải chia cho không. Lean đã kiểm tra @eq:req-equal, và kiểm tra rằng B có đỉnh tại $1/k$ chứ không ở chỗ nào khác, với $[\mathrm{A}]_0/\mathrm{e}$ ở đỉnh. Còn việc các đường cong của những hằng số gần bằng nhau nằm sát đường này thì không thuộc phần chứng minh. Hình tiếp theo cho thấy điều đó với hai tỉ số.
 :::
 
 Công thức này trông khác @eq:req-chain, vì bây giờ $t$ đứng ở phía trước như một thừa số. Có phải đúng ở tỉ số này hình dạng đột ngột đổi khác không? @fig:req-equal-constants cho thấy là không. Các đường cong ứng với tỉ số 0,9 và 1,1 nằm sát nó, mỗi bên một đường. Hãy lấy tỉ số 0,99 và 1,01, và bạn không phân biệt được ba đường cong nữa.

@@ -25,7 +25,7 @@ Bài này không có hoá chất nào.
 - **Trẻ nhỏ:** mảnh giấy hoặc nắp bút có thể mắc trong họng một em nhỏ. Vì vậy hãy làm bài này ở nơi không có trẻ dưới sáu tuổi trong phòng, và không ai cho mảnh giấy hay nắp bút vào miệng. Nếu có người không thở được, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Ghi số vào đây trước khi bắt đầu: ______
 - **Mép giấy:** giấy mới có thể cứa đứt da. Vì vậy hãy xé theo nếp gấp, và đừng kéo tờ giấy qua kẽ ngón tay.
 - **Mắt:** ở đây không cần kính bảo hộ, vì không có gì bắn hay văng ra.
-- **Bỏ đi:** làm xong thì đếm lại các mảnh giấy. Cả 64 mảnh vào thùng giấy vụn, và không mảnh nào nằm lại trên sàn.
+- **Vứt bỏ:** làm xong thì đếm lại các mảnh giấy. Cả 64 mảnh vào thùng giấy vụn, và không mảnh nào nằm lại trên sàn.
 
 :::
 
