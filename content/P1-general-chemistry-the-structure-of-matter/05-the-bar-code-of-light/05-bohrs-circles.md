@@ -42,7 +42,7 @@ A model must say something new. Bohr's says what happens when the nucleus has a 
 The nucleus now pulls twice as strongly. The circle becomes half as large. Twice the charge at half the distance gives *four* times the energy. For the nuclear charge number $Z$ the factor is $Z^2$:
 $$ E_n = -\qty{13.6}{eV} \times \frac{Z^2}{n^2} \qquad \text{for one electron.} $$ {#eq:lin-one-electron}
 
-@fig:lin-hydrogen-and-ion has the two ladders. To free the electron of $\ce{He+}$ should cost $4 \times 13.6 = 54.4$ eV. The tables of NIST say 54.418 eV [@sansonetti2005]. Is this a test of the model? No, because nobody measured this number. NIST computes it from the full theory of one electron, which also counts small effects that Bohr left out, and its database marks such values [@kramida2024]. The test is a line that somebody saw. The example has one.
+@fig:lin-hydrogen-and-ion has the two ladders. To free the electron of $\ce{He+}$ should cost $4 \times 13.6 = 54.4$ eV. The tables of NIST say 54.418 eV [@sansonetti2005]. Is this a test of the model? No, because this number was not measured. NIST computes it from the full theory of one electron, which also counts small effects that Bohr left out, and its database marks such values [@kramida2024]. The test is a line that somebody saw. The example has one.
 
 ::: figure fig:lin-hydrogen-and-ion {fig=p1-05-hydrogen-and-ion width=0.85}
 The ladders of $\ce{H}$ and $\ce{He+}$ on one scale. The second step of the ion lies as high as the first step of hydrogen. Which step of the ion lies as high as the second step of hydrogen?

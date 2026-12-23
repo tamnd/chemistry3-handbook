@@ -1,7 +1,7 @@
 ---
 title: Những vòng tròn của Bohr
 source: content/P1-general-chemistry-the-structure-of-matter/05-the-bar-code-of-light/05-bohrs-circles.md
-source_hash: ca26af9a
+source_hash: 6ab594d0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Một mô hình phải nói được điều gì mới. Mô hình của Bohr nó
 Bây giờ hạt nhân kéo mạnh gấp đôi. Vòng tròn nhỏ đi một nửa. Điện tích gấp đôi ở khoảng cách bằng một nửa cho năng lượng gấp *bốn*. Với số đơn vị điện tích hạt nhân $Z$, hệ số là $Z^2$:
 $$ E_n = -\qty{13.6}{eV} \times \frac{Z^2}{n^2} \qquad \text{khi có một electron.} $$ {#eq:lin-one-electron}
 
-@fig:lin-hydrogen-and-ion vẽ hai cái thang. Muốn giải phóng electron của $\ce{He+}$ thì phải tốn $4 \times 13{,}6 = 54{,}4$ eV. Các bảng của NIST ghi 54,418 eV [@sansonetti2005]. Đây có phải là một phép thử cho mô hình không? Không, vì chẳng ai đo con số này. NIST tính nó từ lí thuyết đầy đủ cho một electron, lí thuyết ấy tính cả những hiệu ứng nhỏ mà Bohr bỏ qua, và cơ sở dữ liệu của NIST đánh dấu những giá trị như thế [@kramida2024]. Phép thử là một vạch mà có người đã nhìn thấy. Ví dụ dưới đây có một vạch.
+@fig:lin-hydrogen-and-ion vẽ hai cái thang. Muốn giải phóng electron của $\ce{He+}$ thì phải tốn $4 \times 13{,}6 = 54{,}4$ eV. Các bảng của NIST ghi 54,418 eV [@sansonetti2005]. Đây có phải là một phép thử cho mô hình không? Không, vì con số này không phải là số đo. NIST tính nó từ lí thuyết đầy đủ cho một electron, lí thuyết ấy tính cả những hiệu ứng nhỏ mà Bohr bỏ qua, và cơ sở dữ liệu của NIST đánh dấu những giá trị như thế [@kramida2024]. Phép thử là một vạch mà có người đã nhìn thấy. Ví dụ dưới đây có một vạch.
 
 ::: figure fig:lin-hydrogen-and-ion {fig=p1-05-hydrogen-and-ion width=0.85}
 Cái thang của $\ce{H}$ và của $\ce{He+}$ trên cùng một thang đo. Bậc thứ hai của ion cao bằng bậc thứ nhất của hydrogen. Bậc nào của ion cao bằng bậc thứ hai của hydrogen?
