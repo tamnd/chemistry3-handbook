@@ -118,6 +118,6 @@ For @chk:wer-which. Four experiments, and what the chain and the bracket foretel
 @fig:wer-check-which lists four experiments on salts of this chapter.
 
 1. Which of them can decide between the chain and the bracket?
-2. One of them gives the *same* answer for both. Why might somebody do it all the same, and do it first?
+2. Experiment B gives the *same* answer for both. Why might somebody do it all the same, and do it first?
 3. In the last experiment the needle is read after a night. What is wrong with it?
 :::

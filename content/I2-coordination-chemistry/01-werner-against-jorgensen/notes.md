@@ -45,8 +45,8 @@ The salts of this chapter are numbers, drawings and crystals from a data bank. Y
 
 ## Credits for the pictures and the data {#sec:wer-credits}
 
-- *Sophus Mads Jørgensen*: painting by Herman Vedel, 1908, Frederiksborg Museum. Public domain, by way of Wikimedia Commons. We made it smaller.
-- *Alfred Werner*: photograph of about 1915, ETH-Bibliothek Zürich, Bildarchiv. Licence CC BY-SA 3.0, by way of Wikimedia Commons. We made it smaller, and our copy has the same licence.
+- *Sophus Mads Jørgensen*: painting by Herman Vedel, 1908, Frederiksborg Museum. Public domain, by way of Wikimedia Commons. Nothing is cut.
+- *Alfred Werner*: photograph of about 1915, ETH-Bibliothek Zürich, Bildarchiv. Licence CC BY-SA 3.0, by way of Wikimedia Commons. We made it smaller, in shades of grey, and our copy has the same licence.
 - *The page of 1893*: from the paper of Werner and Miolati [@wernermiolati1893]. Public domain.
 - *The numbers of 1893* are in the data set `werner-1893`. A program typed them twice from page images, and the two copies agree. No person has compared them with the page yet.
 - *The crystals* are from the Crystallography Open Database, whose records are in the public domain. We computed the distances from the cell and the places of the atoms.

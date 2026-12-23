@@ -26,7 +26,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:wer-which
-1. Only the one for which the two foretold numbers differ: the needle for $\ce{PtCl4.2NH3}$ at once after dissolving. The chain needs three ions and the bracket none.
+1. Only C, the one for which the two foretold numbers differ: the needle for $\ce{PtCl4.2NH3}$ at once after dissolving. The chain needs two or three ions and the bracket none.
 2. To test the needle itself. If the yellow salt did not give four ions, you would first repair the instrument or the salt.
 3. The salt may have changed in the night. Then the needle counts the ions of another substance.
 :::

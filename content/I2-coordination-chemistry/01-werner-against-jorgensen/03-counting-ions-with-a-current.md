@@ -79,7 +79,7 @@ Six known salts give you the groups. On the screen you choose a salt from the li
 :::
 
 ::: figure fig:wer-page {fig=i2-01-one-page-of-1893 width=1}
-A piece of page 43 of the paper of 1893, with the tables from which some of our points come. The first column has the litres, the next two have the two samples, and the last one has the mean. Public domain.
+A piece of page 43 of the paper of 1893, with the table from which our points of the purple bromide come. The first column has the litres, the next two have the two samples, and the last one has the mean. Public domain.
 :::
 
 There is one more check that we should make while the ruler is on the table. Silver counts loose chloride, the needle counts all loose pieces. For a salt with chloride and one large piece the needle should find exactly one more than silver.
