@@ -1,0 +1,48 @@
+# S15, chapter 2. A cube of gold with 10^n atoms, from one atom to one mole. Gold: 196.97 g/mol and 19.3 g/cm3 (pubchem2026). The last place of
+# the slider is one mole, 6.02 × 10^23 atoms. The cube is drawn at one size, with
+# the cube of the step before in its corner, and its real edge stands on a line of powers of ten. The eye begins at about 0.05 mm, a light microscope
+# at about 0.3 µm: both are round values.# The still picture is figs/S15/s15-02-atom-to-mole.py.
+inputs:
+  - key: n
+    label: {en: "Zeros behind the 1 (24 is one mole)", vi: "Số chữ số 0 sau số 1 (24 là một mol)"}
+    min: 0
+    max: 24
+    step: 1
+    start: 0
+readout:
+  - key: edge
+    label: {en: "Edge of the cube, in micrometres", vi: "Cạnh của khối, tính bằng micromet"}
+    digits: 4
+say:
+  atom:
+    en: "One atom of gold. Guess at which step you can first see the cube without a microscope."
+    vi: "Một nguyên tử vàng. Bạn đoán xem đến bước nào thì mắt thường bắt đầu thấy khối này?"
+  none:
+    en: "No light microscope shows this cube. It is smaller than a wave of light."
+    vi: "Không kính hiển vi quang học nào cho thấy khối này. Nó nhỏ hơn một bước sóng ánh sáng."
+  lens:
+    en: "A microscope shows the cube now. Your eye does not."
+    vi: "Bây giờ kính hiển vi thấy được khối này. Mắt bạn thì chưa."
+  speck:
+    en: "A speck. With good light you can see it."
+    vi: "Một hạt bụi. Đủ ánh sáng thì bạn thấy được nó."
+  grain:
+    en: "You can pick it up now. How many steps are left to one mole?"
+    vi: "Bây giờ bạn nhặt nó lên được. Còn mấy bước nữa đến một mol?"
+  mole:
+    en: "One mole, 6.02 × 10²³ atoms. The cube is about as wide as a finger, and it has the mass of 197 g."
+    vi: "Một mol, 6,02 × 10²³ nguyên tử. Khối này rộng cỡ một ngón tay và có khối lượng 197 g."
+# By hand: 196.97 / 19.3 is 10.206 cm3 for one mole, so the edge is 2.169 cm; one atom has 1.6947e-23 cm3 and the edge 2.569e-8 cm.
+checks:
+  - in: {n: 0}
+    out: {edge: 0.0002568604808, say: atom}
+  - in: {n: 9}
+    out: {edge: 0.2568604808, say: none}
+  - in: {n: 12}
+    out: {edge: 2.568604808, say: lens}
+  - in: {n: 16}
+    out: {edge: 55.33891304, say: speck}
+  - in: {n: 18}
+    out: {edge: 256.8604808, say: grain}
+  - in: {n: 24}
+    out: {edge: 21691.06747, say: mole}
