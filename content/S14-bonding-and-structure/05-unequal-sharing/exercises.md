@@ -61,7 +61,7 @@ The waves in a microwave oven "cause the water molecules in food to vibrate" [@f
 :::
 
 ::: exercise exr:une-film-with-hexane {level=2 kind=context}
-In a film a teacher holds a charged rod near a thin stream of hexane, $\ce{C6H14}$. This is work for a teacher under a hood, because hexane burns easily and one spark can light it.
+In a film a teacher holds a charged rod near a thin stream of hexane, $\ce{C6H14}$. This is work for a teacher under a hood, because hexane burns easily and one spark can light it. Nobody does it at home or in a class; you only watch the film.
 
 1. What do you foretell from the polarity of the molecule?
 2. What do you foretell from the charge that a stream can take up?

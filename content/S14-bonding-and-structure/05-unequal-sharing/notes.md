@@ -25,7 +25,7 @@ Many books and films use the bent stream as evidence for polar molecules. Ziaei-
 
 An uneven field, as it is near a balloon, does pull a little on turned molecules. So "turning adds nothing at all" would be wrong. By the summary of the paper the charge does the main work.
 
-Do the demonstration all the same. Ask for the reason before you give one. Then ask which test would tell two reasons apart. This is a better lesson than the one it is mostly used for.
+Do the demonstration with water all the same. A liquid that burns, such as hexane, does not belong near a charged balloon or rod. Ask for the reason before you give one. Then ask which test would tell two reasons apart. This is a better lesson than the one it is mostly used for.
 :::
 
 ## The numbers of this chapter
