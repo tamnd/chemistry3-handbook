@@ -51,6 +51,8 @@ In the pictures of an exchange, **blue** is the partner that comes, **teal** is 
 
 Each chapter has at least fifteen problems, on a ladder. The check questions inside the sections take a minute each. One star ★ uses one section. Two stars ★★ need two ideas together, or a choice. Three stars ★★★ need an idea of your own.
 
+Two pages with the title "Mixed problems" stand at the end of Chapters 4 and 6, and all of Chapter 14 is of this kind. They do not say which chapter helps. To find that out is half of the work.
+
 All problems have answers. Those with one and two stars have a full solution at the end of the volume, and those with three stars have a hint. Try for ten minutes before you look. If you look earlier, do the problem again tomorrow with the book closed.
 
 One kind of problem comes back in most chapters: **Judge three drawings**. You see three drawings of one thing, as three students might draw it. One of them is right. Say which, and then name the fault of each of the others in one sentence. The second half is worth more than the first. It is the same work that you do when you check your own page.
