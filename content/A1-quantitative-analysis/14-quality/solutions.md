@@ -152,14 +152,14 @@ Compare the scatter with the distance to the limit, and not with the result.
 :::
 
 ::: answer exr:qua-good-for-whom
-1. Fine at 2.0; no answer at 9.5. 2. The method is not fit for this. 3. 121 repeats; a bias would stay. 4. About 2 percent, and 32 percent.
+1. The first yes; for the second there is no answer yet. 2. The method is not fit for this. 3. 121 repeats; a bias would stay. 4. About 2.5 percent, and 32 percent.
 :::
 
 ::: solution exr:qua-good-for-whom
-1. 11 percent of 2.0 is 0.2. The limit is far away, and the method is good enough. At 9.5 one standard deviation is 1.0, and the true value could well lie above 10. The same method is not good enough now.
-2. 11 percent of 500 mg are 55 mg. The window is 25 mg on each side. Good tablets would often be thrown away, and bad ones would often pass.
+1. 11 percent of 1.0 g is 0.11 g. The limit is far away, and the method is good enough for the first truck. At 3.8 g one standard deviation is 0.4 g, and the true value could well lie above 4.0 g. The same method is not good enough for the second truck.
+2. 11 percent of 250 g are 28 g. The window is 5 g on each side. Good powder would often go back, and bad powder would often pass.
 3. $11/\sqrt{N} = 1$ gives $N = 121$. And repeats do not touch what is the same in all of them: a wrong standard or a loss on the way.
-4. For a mass fraction of 0.8 the rule gives $2 \times 0.8^{-0.15} = 2.1$ percent. For $10^{-8}$ it gives $2 \times 16 = 32$ percent.
+4. For a mass fraction of 0.25 the rule gives $2 \times 0.25^{-0.15} = 2.5$ percent. For $10^{-8}$ it gives $2 \times 16 = 32$ percent.
 :::
 
 ## An evening each

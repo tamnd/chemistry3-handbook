@@ -88,12 +88,12 @@ The points of @fig:qua-new-bottle are 50.2, 49.7, 50.4, 49.9, 50.1, 49.5, 50.3, 
 :::
 
 ::: exercise exr:qua-good-for-whom {level=2 kind=context}
-A method scatters by 11 percent.
+A mine measures copper with a method that scatters by 11 percent. The numbers of this mine are invented.
 
-1. The limit for a metal in a river is 10 units in a litre. The method finds 2.0. Would you call the river fine? And if it finds 9.5?
-2. A tablet should have 500 mg, and 475 to 525 mg are allowed. Somebody wants to test it with this method. What do you say?
+1. Rock goes to the mill when it has more than 4.0 g of copper in a kilogram, and to the waste heap when it has less. The method finds 1.0 g in one truck and 3.8 g in the next. Would you send both to the heap?
+2. The mill sells a powder with 250 g of copper in a kilogram, and the buyer accepts 245 to 255 g. Somebody wants to test it with this method. What do you say?
 3. How many repeats would bring the scatter of the mean down to 1 percent? Which error would still be there after all of them?
-4. What does the horn of Horwitz expect for the main substance of a tablet, and what for a mass fraction of $10^{-8}$? (@eq:man-horwitz)
+4. What does the horn of Horwitz expect for the copper of the powder, and what for a mass fraction of $10^{-8}$? (@eq:man-horwitz)
 :::
 
 ## An evening each
