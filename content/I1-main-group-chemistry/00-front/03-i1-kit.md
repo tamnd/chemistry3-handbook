@@ -38,17 +38,20 @@ The rules in eight pictures.
 
 ## If something goes wrong {#sec:i1-first-aid}
 
-- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do the same if somebody may have swallowed a button battery, or has a bean or a ball stuck in the throat. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the emergency number at once** if somebody has trouble breathing, does not wake up or has a fit. Do the same if somebody may have swallowed a button battery or a toothpick, has a bean or a ball stuck in the throat, or had a thread tight round the neck. Do not wait for signs, and do not make the person vomit [@poisoncontrolfirstaid2026].
+- **A toothpick or another thing is stuck in an eye:** do not pull it out, do not rub and do not rinse. Call the emergency number at once.
 - **Somebody has swallowed something else from a lab,** salt water above all: call the poison centre at once, also when the person feels well. Do not make the person vomit.
-- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre while you rinse. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **A splash in an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre while you rinse. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **A bean or a ball in the nose or the ear:** do not pull it out at home. See a doctor on the same day.
+- **A small cut from the scissors:** press a clean cloth on it and hold it. If it does not stop after ten minutes, or if the cut is wide, go to a doctor. When a cut bleeds heavily, call the emergency number.
 - **Bad air after two cleaning products met:** everybody goes out into fresh air at once, and somebody calls from there.
 - **If you are not sure, call.** Ten calls for nothing are better than one that was missed.
 
-After the lab the liquids go into the sink with water, one after another. Beans, shells and yarn go into the bin, and paper to the waste paper. What was used in a lab does not go back to the kitchen.
+After the lab the liquids go into the sink with water, one after another. Beans, shells and yarn go into the bin, and paper to the waste paper. Toothpicks go into a closed box or bag first, and then into the bin. Clay goes back into its pack, out of the reach of small children. What was used in a lab does not go back to the kitchen.
 
 ## Why this book leaves things out {#sec:i1-left-out}
 
-Many elements of this volume can hurt people, and a few can kill. You will read about fluorine, white phosphorus, lead, mercury and thallium. You will read what they did to workers, to children and to the chemists themselves. You will *not* read how any of these substances is made, how much of it harms, or under which conditions something catches fire or explodes.
+Many elements of this volume can hurt people, and a few can kill. You will read about fluorine, white phosphorus, lead, mercury and thallium. You will read what they did to workers, to children and to the chemists themselves. You will *not* find a recipe for any of these substances, an amount that would help somebody to do harm, or the conditions for an explosion. Limits that protect people, such as those for lead in blood, are in the book.
 
 That is no oversight, and we are not hiding that it exists. Three reasons stand behind it.
 

@@ -30,7 +30,7 @@ The volume has its test in two halves, and both are paper and pencil on measured
 
 ## What you need
 
-You need Volumes P1 and P2: the pull on the outer electron, bonds and shapes from the first, and heats, Gibbs energy, equilibrium and potentials from the second. @sec:i1-are-you-ready has twelve questions, and each one names the page that helps. The mathematics is addition, a mean, a square root and now and then a logarithm. For the home labs a kitchen is enough, with a small scale and safety glasses for two of them (@sec:i1-kit).
+You need Volumes P1 and P2: the pull on the outer electron, bonds and shapes from the first, and heats, Gibbs energy, equilibrium and potentials from the second. @sec:i1-are-you-ready has twelve questions, and each one names the page that helps. The mathematics is addition, a mean, a square root and now and then a logarithm. For the home labs a kitchen is enough, with a small scale for two of them and safety glasses for three (@sec:i1-kit).
 
 If you have had this subject once already, and all that is left of it is a bad conscience, begin with @sec:i1-if-you-hate-lists.
 
