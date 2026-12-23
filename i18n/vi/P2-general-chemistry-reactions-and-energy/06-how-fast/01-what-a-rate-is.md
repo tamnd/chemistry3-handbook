@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đồng hồ iodine chỉ cho bạn thấy một khoảnh khắc và giấu đi mọi điều trước đó. Vì vậy ta bắt đầu với một phản ứng cho thấy toàn bộ diễn biến của nó. Năm 1921, Farrington Daniels và Elmer Johnston nạp vào một bình thuỷ tinh một chất khí, dinitrogen pentoxide (đinitơ pentoxit), $\ce{N2O5}$, và giữ bình ở \qty{55}{°C} trong bể nước [@daniels1921]. Khí này phân huỷ thành nitrogen dioxide (nitơ đioxit) và oxygen (oxi).
+Đồng hồ iodine chỉ cho bạn thấy một khoảnh khắc và giấu đi mọi điều trước đó. Vì vậy ta bắt đầu với một phản ứng cho thấy toàn bộ diễn biến của nó. Năm 1921, Farrington Daniels và Elmer Johnston nạp vào một bình thuỷ tinh một chất khí, dinitrogen pentoxide (đinitơ pentaoxit), $\ce{N2O5}$, và giữ bình ở \qty{55}{°C} trong bể nước [@daniels1921]. Khí này phân huỷ thành nitrogen dioxide (nitơ đioxit) và oxygen (oxi).
 
 ::: reaction rxn:fas-n2o5 (Dinitrogen pentoxide phân huỷ)
 $$
@@ -72,7 +72,7 @@ Dấu trừ cho biết $\ce{N2O5}$ mất đi. Nó không nói rằng phản ứn
 
 Có một vấn đề. Hỏi cùng câu hỏi ấy về $\ce{NO2}$, bạn nhận được một con số khác. Mỗi khi hai $\ce{N2O5}$ biến mất, có bốn $\ce{NO2}$ xuất hiện. Vậy $\ce{NO2}$ tăng nhanh gấp đôi mức giảm của $\ce{N2O5}$, còn $\ce{O2}$ tăng chỉ bằng một nửa. Một phản ứng có ba độ dốc. Cái nào là tốc độ?
 
-Phương trình trả lời câu này. Gán cho mỗi chất J [số tỉ lượng]{.idx} $\nu_\mathrm{J}$ của nó. Đó là hệ số của chất trong phương trình, thêm dấu trừ nếu J bị tiêu thụ. Trong @rxn:fas-n2o5, các số này là $-2$ với $\ce{N2O5}$, $+4$ với $\ce{NO2}$ và $+1$ với $\ce{O2}$. Chia mỗi độ dốc cho số tỉ lượng của nó thì cả ba bằng nhau, như trong @fig:fas-one-rate-three-slopes. Ta viết $[\mathrm{J}]$ cho nồng độ của J.
+Phương trình trả lời câu này. Gán cho mỗi chất J [số tỉ lượng]{.idx} $\nu_\mathrm{J}$ của nó, như ở Chương 1. Đó là hệ số của chất trong phương trình, thêm dấu trừ nếu J bị tiêu thụ. Trong @rxn:fas-n2o5, các số này là $-2$ với $\ce{N2O5}$, $+4$ với $\ce{NO2}$ và $+1$ với $\ce{O2}$. Chia mỗi độ dốc cho số tỉ lượng của nó thì cả ba bằng nhau, như trong @fig:fas-one-rate-three-slopes. Ta viết $[\mathrm{J}]$ cho nồng độ của J.
 
 ::: figure fig:fas-one-rate-three-slopes {fig=p2-06-one-rate-three-slopes width=1}
 Ba độ dốc, một tốc độ. Kết quả tính toán cho 10 mmol/L $\ce{N2O5}$ lúc đầu, với tốc độ của lần chạy 26. (a) Ở phút 5, ba độ dốc khác nhau. (b) Chia mỗi độ dốc cho số tỉ lượng của nó thì chúng bằng nhau.

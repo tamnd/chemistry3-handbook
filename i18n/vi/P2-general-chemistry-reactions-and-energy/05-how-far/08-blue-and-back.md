@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chưa ai hâm ấm cốc nước này cho cuốn sách. Một chương trình đã làm ra các số đọc trên trang này, và số nào cũng được ghi rõ là mô phỏng. Chúng tôi cũng chưa biết cốc của bạn sẽ nhạt đến mức nào ở 40 °C. Đó là điều đầu tiên mà một bạn đọc làm thử sẽ cho chúng tôi biết.
+**Chưa có người nào làm thử.** Chưa ai hâm ấm cốc nước này cho cuốn sách. Một chương trình đã làm ra các số liệu trên trang này, và số nào cũng được ghi rõ là mô phỏng. Chúng tôi cũng chưa biết cốc của bạn sẽ nhạt đến mức nào ở 40 °C. Đó là điều đầu tiên mà một bạn đọc làm thử sẽ cho chúng tôi biết.
 
 ## Câu hỏi
 
@@ -50,7 +50,7 @@ Mọi thứ cho bài này. Hàng trên: những thứ bạn mua, và ba thứ n�
 4. Dùng ống tiêm cho 2 mL nước iodine vào cốc B, khuấy, rồi chờ một phút. Tráng ống tiêm và cho 2 mL nước thường vào cốc N.
 5. So sánh hai cốc trong một bức ảnh, như trong @sec:sol-phone. Bạn cần một màu xanh vừa phải. Nếu số đỏ của N ở gần 230 thì số của B nên ở gần 140. Cứ thêm 2 mL cho mỗi cốc cho đến khi được như thế.
 
-**Một lần đọc.** Tinh bột lắng xuống, nên hãy khuấy cả hai cốc trong năm giây, mỗi cốc một cái thìa riêng. Đọc nhiệt kế trong cốc B. Nhấc cả hai cốc lên tờ giấy trắng và chụp một bức ảnh hai cốc từ trên xuống, bằng ánh sáng ban ngày, không bật đèn flash. Đặt chúng trở lại bát và đậy lên mỗi cốc một cái đĩa nhỏ.
+**Một lần đo.** Tinh bột lắng xuống, nên hãy khuấy cả hai cốc trong năm giây, mỗi cốc một cái thìa riêng. Đọc nhiệt kế trong cốc B. Nhấc cả hai cốc lên tờ giấy trắng và chụp một bức ảnh hai cốc từ trên xuống, bằng ánh sáng ban ngày, không bật đèn flash. Đặt chúng trở lại bát và đậy lên mỗi cốc một cái đĩa nhỏ.
 
 **Lượt ấm dần.** Đặt hai cốc vào bát nước lạnh có đá cho đến khi cốc B ở khoảng 8 °C. Đọc một lần. Rồi đổ nước đá trong bát đi, cho vào một ít nước mát, và thêm nước ấm từng phần. Cứ đến gần một nhiệt độ của bảng thì đọc một lần. Lần nào cũng chờ cho đến khi nhiệt kế đã đứng yên được một phút.
 
@@ -65,9 +65,9 @@ Mọi thứ cho bài này. Hàng trên: những thứ bạn mua, và ba thứ n�
 | 20 | 0,39 | 0,37 | | |
 | 26 | 0,32 | 0,30 | | |
 | 32 | 0,26 | 0,25 | | |
-| 40 | 0,20 | cùng lần đọc ấy | | |
+| 40 | 0,20 | cùng lần đo ấy | | |
 
-Chương trình của chúng tôi cho mỗi số đọc một độ tản mát ngẫu nhiên 0,015. Nó cũng cho 5 phần trăm iodine bay đi mất trước lượt lạnh dần. Màu xanh phụ thuộc vào nhiệt độ mạnh đến đâu thì chỉ là phỏng đoán của chúng tôi, vì chúng tôi không tìm thấy giá trị đo nào mà mình đọc được.
+Chương trình của chúng tôi cho mỗi số đo một độ phân tán ngẫu nhiên 0,015. Nó cũng cho 5 phần trăm iodine bay đi mất trước lượt lạnh dần. Màu xanh phụ thuộc vào nhiệt độ mạnh đến đâu thì chỉ là phỏng đoán của chúng tôi, vì chúng tôi không tìm thấy giá trị đo nào mà mình đọc được.
 
 :::
 
@@ -90,7 +90,7 @@ Tinh bột nhiều hơn iodine rất nhiều, nên $[\mathrm{S}]$ hầu như kh�
 ## Phân tích
 
 ::: figure fig:far-starch-iodine-loop {fig=p2-05-starch-iodine-loop width=1}
-Độ hấp thụ ở lượt ấm dần và ở lượt lạnh dần. **Mô phỏng.** (a) Các số đọc. (b) Lạnh dần trừ ấm dần ở cùng nhiệt độ, với giá trị trung bình là đường nét đứt.
+Độ hấp thụ ở lượt ấm dần và ở lượt lạnh dần. **Mô phỏng.** (a) Các số đo. (b) Lạnh dần trừ ấm dần ở cùng nhiệt độ, với giá trị trung bình là đường nét đứt.
 :::
 
 1. **Nó có trở lại không?** Vẽ cả hai lượt trên một đồ thị, như trong @fig:far-starch-iodine-loop. Từ 8 đến 40 °C, cốc mô phỏng mất 0,27 trong số 0,47 của nó. Khi lạnh lại, nó có 0,44. Một màu bị nhiệt phá huỷ thì sẽ ở lại mức 0,20.
@@ -105,10 +105,10 @@ Tinh bột nhiều hơn iodine rất nhiều, nên $[\mathrm{S}]$ hầu như kh�
 | 0,70 | −39 | có |
 
 ::: figure fig:far-starch-iodine-heat {fig=p2-05-starch-iodine-heat width=0.8}
-Sáu số đọc của lượt ấm dần, tính với ba giá trị của $A_\mathrm{m}$. **Mô phỏng.** Mỗi lựa chọn cho một độ dốc khác, tức là một lượng nhiệt khác.
+Sáu số đo của lượt ấm dần, tính với ba giá trị của $A_\mathrm{m}$. **Mô phỏng.** Mỗi lựa chọn cho một độ dốc khác, tức là một lượng nhiệt khác.
 :::
 
-@fig:far-starch-iodine-heat cho thấy chỗ khó. Cùng sáu số đọc ấy cho 39 hay 57 kJ/mol, và cả hai đường thẳng đều khớp. Chương trình thì đã dùng 0,50 và 60. Vậy số liệu của bạn cho biết dấu của nhiệt chứ không cho biết độ lớn. Muốn biết độ lớn, bạn cần các số đọc trong nước lạnh hơn, nơi gần như ghế nào cũng có người ngồi.
+@fig:far-starch-iodine-heat cho thấy chỗ khó. Cùng sáu số đo ấy cho 39 hay 57 kJ/mol, và cả hai đường thẳng đều khớp. Chương trình thì đã dùng 0,50 và 60. Vậy số liệu của bạn cho biết dấu của nhiệt chứ không cho biết độ lớn. Muốn biết độ lớn, bạn cần các số đo trong nước lạnh hơn, nơi gần như ghế nào cũng có người ngồi.
 
 **Số liệu của bạn loại bỏ điều gì.** Nếu màu xanh đi theo nhiệt độ cả lúc ấm dần lẫn lúc lạnh dần thì nhiệt không phá huỷ nó. Nếu hai lượt khớp nhau ở mỗi nhiệt độ thì bạn cũng đã không đọc quá sớm. Một cốc chậm chạp sẽ đi sau nhiệt kế: nó sẽ quá xanh ở lượt ấm dần và quá nhạt ở lượt lạnh dần. Đây chính là phép thử từ hai phía của @sec:far-two-thirds.
 
@@ -126,7 +126,7 @@ Chưa có bạn đọc nào gửi kết quả về, nên đây là những nguy�
 
 - **Cốc vẫn sẫm ở 40 °C.** Có quá nhiều iodine trong đó. Hãy làm lại với màu xanh nhạt hơn. Đừng dùng nước nóng hơn.
 - **Cốc không bao giờ xanh.** Cồn iodine là loại không màu, không có phân tử iodine, hoặc nước vitamin C đã lọt vào cốc hay dính vào thìa.
-- **Các số đọc nhảy lung tung.** Tinh bột đã lắng, một đám mây bay qua, hoặc điện thoại tự đổi độ sáng. Bức ảnh nào cũng phải có cả hai cốc.
+- **Các số đo nhảy lung tung.** Tinh bột đã lắng, một đám mây bay qua, hoặc điện thoại tự đổi độ sáng. Bức ảnh nào cũng phải có cả hai cốc.
 
 ## Thay đổi một điều
 

@@ -44,8 +44,12 @@ The *[half-life]{.idx}* is the time after which half of the atoms are left, in t
 
 @fig:dec-half-and-half-again shows what this does to a sample, step by step.
 
-::: law law:dec-half (Half and half again) {evidence=lab:dec-1900 lean="none: an empirical law"}
+::: law law:dec-half (Half and half again) {evidence=lab:dec-1900}
 After each half-life half of what was there is left. After $n$ half-lives the share $(1/2)^n$ is left. The number $n$ need not be a whole number.
+:::
+
+::: lean law:dec-half
+**A computer checked this.** Lean checked that the law holds for every time, also between two whole half-lives. Three things went in as they are. An atom has no age, the share that is left changes without a jump, and it never becomes zero. The share is a mean of many cases. How many atoms are left in one box is up to chance.
 :::
 
 ::: figure fig:dec-half-and-half-again {fig=s13-12-half-and-half-again width=1}

@@ -25,7 +25,7 @@ One stack beside two rows of pieces. A larger piece goes into the stack fewer ti
 One piece of the second edge is
 $$ \frac{\qty{25.4}{mm}}{16} = \qty{1.5875}{mm}. $$
 The stack is \qty{12.4}{mm} thick, so the number of pieces is
-$$ \frac{\qty{12.4}{mm}}{\qty{1.5875}{mm}} = 7.8. $$
+$$ \frac{\qty{12.4}{mm}}{\qty{1.5875}{mm}} = \qty{7.8}{}. $$
 The unit is 1.5875 times as large as a millimetre, and so the number is 12.4 divided by 1.5875. Test: $7.8 \times \qty{1.5875}{mm} = \qty{12.4}{mm}$.
 :::
 

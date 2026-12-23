@@ -1,0 +1,42 @@
+# P4, chapter 3. The reader fits the orders 0, 1 and 2 to one invented run (order one, 0.06 per minute, scatter 1 percent of the
+# start) and chooses how long it is followed. The still picture is figs/P4/p4-03-residual-reader.py: order 2, 40 minutes.
+inputs:
+  - key: "n"
+    label: {en: "Order of the law", vi: "Bậc của định luật"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: T
+    label: {en: "Follow the run for (min)", vi: "Theo dõi lần đo trong (phút)"}
+    min: 8
+    max: 40
+    step: 2
+    start: 8
+readout:
+  - key: points
+    label: {en: "Points", vi: "Số điểm"}
+    digits: 0
+  - key: s
+    label: {en: "Scatter that is left over", vi: "Độ tản còn lại"}
+    digits: 1
+say:
+  hidden:
+    en: "The law is wrong, but the run is too short to show it. What is left over, {s}, could be noise."
+    vi: "Định luật này sai, nhưng lần đo quá ngắn để lộ ra. Phần còn lại, {s}, có thể chỉ là nhiễu."
+  pattern:
+    en: "Now the signs come in long groups, and the scatter is {s}. The law does not fit."
+    vi: "Giờ các dấu đi thành nhóm dài, và độ tản là {s}. Định luật này không khớp."
+  noise:
+    en: "The scatter is {s}, close to the 1 that we put in. The signs show no pattern that lasts."
+    vi: "Độ tản là {s}, gần số 1 mà ta đã đưa vào. Các dấu không cho thấy quy luật nào bền."
+# The scatters come from figs/P4/_p4_03.py, which does the same search with numpy.
+checks:
+  - in: {"n": 2, T: 40}
+    out: {points: 20, s: 5.993494456959861, say: pattern}
+  - in: {"n": 2, T: 8}
+    out: {points: 4, s: 1.3468932236207076, say: hidden}
+  - in: {"n": 1, T: 40}
+    out: {points: 20, s: 0.944043781819378, say: noise}
+  - in: {"n": 0, T: 20}
+    out: {points: 10, s: 3.2890636044229016, say: pattern}

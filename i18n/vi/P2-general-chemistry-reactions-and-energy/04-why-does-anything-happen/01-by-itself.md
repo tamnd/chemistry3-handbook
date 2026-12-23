@@ -32,7 +32,7 @@ Bây giờ cho phim chạy ngược. Bàn và không khí mất \qty{836}{J}, c�
 
 ## Xuống dốc không phải là quy tắc {#sec:why-downhill}
 
-Thử một ý khá hơn. Chỉ nhìn vào hệ, tức là phần đang biến đổi, và bỏ môi trường quanh nó ra ngoài. Chương 3 đã vẽ ranh giới này. Có lẽ một biến đổi tự xảy ra khi *hệ* đi xuống về năng lượng, như hòn đá trên sườn dốc.
+Thử một ý khá hơn. Chỉ nhìn vào hệ, tức là phần đang biến đổi, và bỏ môi trường quanh nó ra ngoài. Chương 3 đã vẽ ranh giới này. Có lẽ một biến đổi tự xảy ra khi năng lượng của *hệ* giảm, như hòn đá trên sườn dốc.
 
 Quy tắc này thường đúng. Nhiên liệu cháy, kim loại gỉ, thạch cao đông cứng và ấm lên. Nhưng để phá một quy tắc thì một ngoại lệ là đủ, và @fig:why-direction-table có năm.
 

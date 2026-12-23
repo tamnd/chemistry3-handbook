@@ -1,0 +1,48 @@
+# P4, chapter 7. One molecule of nitrogen at 25 °C and its way through eight meetings, in a window 1 micrometre wide. The eight lengths, in free
+# paths, and the eight directions are fixed, so that only the scale changes. Their mean is one free path. The still picture is
+# figs/P4/p4-07-fly-until-you-meet.py: 1 bar and 0.37 nm.
+inputs:
+  - key: p
+    label: {en: "Pressure (bar)", vi: "Áp suất (bar)"}
+    min: 0.02
+    max: 1
+    step: 0.01
+    start: 1
+  - key: d
+    label: {en: "Diameter of a molecule (nm)", vi: "Đường kính phân tử (nm)"}
+    min: 0.2
+    max: 0.6
+    step: 0.01
+    start: 0.37
+readout:
+  - key: path
+    label: {en: "Free path", vi: "Quãng đường tự do"}
+    unit: "nm"
+    digits: 0
+  - key: often
+    label: {en: "Meetings in one nanosecond", vi: "Số lần gặp trong một nanô giây"}
+    unit: ""
+    digits: 2
+  - key: met
+    label: {en: "Meetings in the window", vi: "Số lần gặp trong khung"}
+    unit: ""
+    digits: 0
+say:
+  all:
+    en: "The free path is {path} nm. All eight meetings lie in the window."
+    vi: "Quãng đường tự do là {path} nm. Cả tám lần gặp đều nằm trong khung."
+  some:
+    en: "The free path is {path} nm. The molecule leaves the window after {met} meetings."
+    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung sau {met} lần gặp."
+  none:
+    en: "The free path is {path} nm. The molecule leaves the window before its first meeting."
+    vi: "Quãng đường tự do là {path} nm. Phân tử rời khung trước lần gặp đầu tiên."
+# By hand at 1 bar and 0.37 nm: 1.380649e-23 x 298.15 / (1.41421 x 3.14159 x 0.1369e-18 x 1e5) = 6.768e-8 m, and 474.7/67.68 = 7.01. The first way
+# has 0.42 free paths at 18 degrees. It reaches the edge at 500/cos 18 = 525.7 nm, which is a free path of 1252 nm, below 0.054 bar.
+checks:
+  - in: {p: 1, d: 0.37}
+    out: {path: 67.67835243898168, often: 7.01405963491777, met: 8, say: all}
+  - in: {p: 0.05, d: 0.37}
+    out: {path: 1353.5670487796338, often: 0.35070298174588843, met: 0, say: none}
+  - in: {p: 0.06, d: 0.37}
+    out: {path: 1127.9725406496946, often: 0.42084357809506623, met: 1, say: some}

@@ -1008,7 +1008,7 @@
     vi: pha
   forms:
     en: [phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [state-function]
 - id: phase-diagram
   term:
@@ -1016,7 +1016,7 @@
     vi: giản đồ pha
   forms:
     en: [phase diagrams]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [phase, chemical-potential]
 - id: triple-point
   term:
@@ -1024,7 +1024,7 @@
     vi: điểm ba
   forms:
     en: [triple points]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: phase-rule
   term:
@@ -1032,7 +1032,7 @@
     vi: quy tắc pha
   forms:
     en: [rule of phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: clapeyron-equation
   term:
@@ -1040,7 +1040,7 @@
     vi: phương trình Clapeyron
   forms:
     en: [equation of Clapeyron]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/02-the-slope-of-a-line
   prerequisites: [phase-diagram]
 - id: vapour-pressure
   term:
@@ -1048,7 +1048,7 @@
     vi: áp suất hơi
   forms:
     en: [vapour pressures]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/03-the-vapour-line
   prerequisites: [phase-diagram]
 - id: activity
   term:
@@ -1096,14 +1096,14 @@
     vi: nồng độ molan
   forms:
     en: [molalities]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/01-the-line-goes-down
   prerequisites: [solution]
 - id: colligative-property
   term:
     en: colligative property
   forms:
     en: [colligative properties]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/01-the-line-goes-down
   prerequisites: [activity, molality]
 - id: osmotic-pressure
   term:
@@ -1111,14 +1111,14 @@
     vi: áp suất thẩm thấu
   forms:
     en: [osmotic pressures]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/04-push-through-a-wall
   prerequisites: [colligative-property]
 - id: eutectic
   term:
     en: eutectic
   forms:
     en: [eutectics, eutectic point, eutectic mixture]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/03-the-lowest-melting
   prerequisites: [phase-diagram, colligative-property]
 - id: ellingham-diagram
   term:
@@ -1149,7 +1149,7 @@
   term:
     en: steady-state approximation
     vi: phép gần đúng trạng thái dừng
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/02-the-steady-state
   prerequisites: [reaction-mechanism]
 - id: transition-state
   term:
@@ -1157,7 +1157,7 @@
     vi: trạng thái chuyển tiếp
   forms:
     en: [transition states]
-  home: P4/08-over-the-pass
+  home: P4/08-over-the-pass/01-a-map-in-place-of-a-hill
   prerequisites: [activation-energy]
 - id: initial-rate
   term:
@@ -1191,13 +1191,13 @@
     vi: cân bằng nhanh ở bước đầu
   forms:
     en: [pre-equilibria]
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/03-the-fast-first-balance
   prerequisites: [reaction-mechanism, detailed-balance]
 - id: rate-control
   term:
-    en: rate control
+    en: degree of rate control
     vi: mức kiểm soát tốc độ
-  home: P4/06-the-ingredient-that-you-never-see
+  home: P4/06-the-ingredient-that-you-never-see/04-which-step-controls
   prerequisites: [rate-determining-step]
 - id: collision-frequency
   term:
@@ -1205,7 +1205,7 @@
     vi: tần số va chạm
   forms:
     en: [collision frequencies]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/01-one-molecule-on-its-way
   prerequisites: [rate-constant]
 - id: steric-factor
   term:
@@ -1213,13 +1213,13 @@
     vi: thừa số không gian
   forms:
     en: [steric factors]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/04-the-steric-factor
   prerequisites: [collision-frequency, activation-energy]
 - id: eyring-equation
   term:
     en: Eyring equation
     vi: phương trình Eyring
-  home: P4/08-over-the-pass
+  home: P4/08-over-the-pass/02-counting-at-the-top
   prerequisites: [transition-state]
 - id: gibbs-energy-of-activation
   term:
@@ -1227,7 +1227,7 @@
     vi: năng lượng Gibbs hoạt hoá
   forms:
     en: [Gibbs energies of activation]
-  home: P4/08-over-the-pass
+  home: P4/08-over-the-pass/03-the-height-that-belongs-to-a-constant
   prerequisites: [eyring-equation]
 - id: entropy-of-activation
   term:
@@ -1235,7 +1235,7 @@
     vi: entropy hoạt hoá
   forms:
     en: [entropies of activation]
-  home: P4/08-over-the-pass
+  home: P4/08-over-the-pass/04-tight-and-loose
   prerequisites: [eyring-equation]
 - id: unimolecular-reaction
   term:
@@ -1327,7 +1327,7 @@
   term:
     en: autocatalysis
     vi: tự xúc tác
-  home: P4/14-back-and-forth
+  home: P4/14-back-and-forth/02-a-product-that-helps-itself
   prerequisites: [catalyst]
 - id: oscillating-reaction
   term:
@@ -1335,16 +1335,16 @@
     vi: phản ứng dao động
   forms:
     en: [oscillating reactions]
-  home: P4/14-back-and-forth
-  prerequisites: [autocatalysis, steady-state-approximation]
+  home: P4/14-back-and-forth/01-what-may-swing
+  prerequisites: [steady-state-approximation]
 - id: limit-cycle
   term:
     en: limit cycle
     vi: chu trình giới hạn
   forms:
     en: [limit cycles]
-  home: P4/14-back-and-forth
-  prerequisites: [oscillating-reaction]
+  home: P4/14-back-and-forth/04-a-loop-that-all-ways-reach
+  prerequisites: [autocatalysis, oscillating-reaction]
 
 # P7 Electrochemistry
 - id: nernst-equation

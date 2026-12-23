@@ -1,0 +1,7 @@
+"15 minutes apart": "cách nhau 15 phút"
+"30 minutes apart": "cách nhau 30 phút"
+"steepest": "dốc nhất"
+"flattest": "thoải nhất"
+"change of the turn (degrees)": "độ biến thiên của góc (độ)"
+"time (min)": "thời gian (min)"
+"Two graphs, each with two readings that have a bar of 0.1 degrees up and down. The steepest line goes from the top of the first bar to the foot of the second, and the flattest from the foot of the first to the top of the second. Between readings 15 minutes apart the two lines open wide. Between readings 30 minutes apart they lie closer together.": "Hai đồ thị, mỗi đồ thị có hai số đo với thanh sai số 0,1 độ lên và xuống. Đường dốc nhất đi từ đầu trên của thanh thứ nhất đến đầu dưới của thanh thứ hai, và đường thoải nhất đi từ đầu dưới của thanh thứ nhất đến đầu trên của thanh thứ hai. Khi hai số đo cách nhau 15 phút, hai đường mở rộng ra. Khi cách nhau 30 phút, chúng nằm gần nhau hơn."

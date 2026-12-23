@@ -14,7 +14,7 @@ SHELVES = {
 }
 DATA = """
 S1|What Things Are Made Of|elementary|1,2|200||||
-S2|Water, Ice and Steam|elementary|1,2|130||||
+S2|Water, Ice and Steam|elementary|1,2|200||||
 S3|Mixing and Separating|elementary|2,3|140|S1,S2|||
 S4|Cooking, Rusting and Burning|elementary|3,4|150|S3|||
 S5|Air, Rocks and Soil|elementary|3,4|150|S3|||
@@ -57,7 +57,7 @@ F16|Research in Chemistry Education|research||340|F13,F14|P2|F17|20
 P1|General Chemistry: The Structure of Matter|undergraduate|1|460|S18|||65,78
 P2|General Chemistry: Reactions and Energy|undergraduate|1|460|P1|N1||65,68,69
 P3|Chemical Thermodynamics|undergraduate|2|460|P2,F1|N2|T1|68,69
-P4|Chemical Kinetics|undergraduate|2|400|P2,F1|N4||67
+P4|Chemical Kinetics|undergraduate|2|724|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|420|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|420|P3,P4||E1|72
@@ -129,7 +129,7 @@ I12|The Chemistry of Superheavy Elements|research||360|I8,P10||H18|70,78
 I13|Photoactive Complexes of Earth-Abundant Metals|research||380|I6,P9|||74,78
 I14|Single-Molecule Magnets and Molecular Qubits|research||400|I8,I9,P15|||77
 I15|High-Pressure Chemistry|research||380|I5,M2||C7|78,69,75
-O1|Organic Chemistry I|undergraduate|1|500|F4,P1|||21,23
+O1|Organic Chemistry I|undergraduate|1|760|F4,P1|||21,23
 O2|Organic Chemistry II|undergraduate|2|500|O1,P2|||21,25
 O3|Physical Organic Chemistry|undergraduate|3|440|O2,P4|||22
 O4|Organic Synthesis|undergraduate|4|480|O3,A2|||21,23,24
@@ -201,7 +201,7 @@ M21|Nonequilibrium Self-Assembly|research||380|M6,O12,P17|||66,36
 M22|Carbon Nanostructures and On-Surface Synthesis|research||400|M5,O7,P13|||25,66
 M23|High-Entropy and Metastable Materials|research||400|M8,P18|||55,56,57
 M24|Low-Carbon Cement, Glass and Ceramics|research||380|M7|||57,58
-E1|Chemistry of Everyday Things|undergraduate|1|320|S20,S22|||62,46
+E1|Chemistry of Everyday Things|undergraduate|1|711|S20,S22|||62,46
 E2|Environmental Chemistry|undergraduate|2|440|P2|||59,61
 E3|Food Chemistry|undergraduate|3|420|B1|||17
 E4|Geochemistry|undergraduate|4|420|I1,P3|||53
@@ -353,7 +353,10 @@ PAGES_FROM_DRAFTS = {
  "F1": "13 chapters at the size of the built chapters of P2, with the solutions in the print (docs/plan/volumes/F1.md, section 2.3).",
  "F2": "14 chapters at the size of the built Chapter 4, with the labs and the solutions in the print (docs/plan/volumes/F2.md, section 2.3).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
+ "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
+ "P4": "from the drafts of four chapters with 44 pages each: 15 chapters 628, solutions 64 from their words; front and back matter 30 and index 2 from the plan (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
+ "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
