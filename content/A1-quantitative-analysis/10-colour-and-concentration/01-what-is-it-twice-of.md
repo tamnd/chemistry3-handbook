@@ -52,7 +52,7 @@ And here is the answer to the title. When you double the tea, you double the *ab
 
 ## The law, and what is new in it {#sec:bee-law}
 
-In Volume P2 we got $A = \varepsilon c l$ from two assumptions: each molecule acts by itself, and all the light has one colour. An assumption can be wrong, and in @sec:bee-broad and @sec:bee-bends they will be, one after the other. First we say the law in a form that can be tested.
+In Volume P2 we got $A = \varepsilon c l$ from two assumptions: each molecule acts by itself, and all the light has one colour. An assumption can be wrong, and in @sec:bee-broad and @sec:bee-bends they will be, one after the other. First we say the law in a form that can be tested. It has the name of two people, and most books call it the **Beer-Lambert law**.
 
 ::: law law:bee-beer-lambert (The law of Beer and Lambert) {evidence=lab:bee-two-depths lean="none: an empirical law with limits, which are the subject of the chapter; its mathematics is der:sol-absorbance of Volume P2"}
 For light of one colour, the absorbance of a clear solution is proportional to the concentration $c$ of the absorbing substance and to the length $l$ of the way through it:

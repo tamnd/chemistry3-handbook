@@ -71,16 +71,16 @@ In the thinned one $c = (0.482 - 0.0006)/0.1817 = 2.65$ mg/L. The sample was thi
 2. 0.0089 mol/L of chromium and 0.036 mol/L of cobalt. 3. He finds 0.0221 mol/L, 2.5 times too much. 4. Both metals behave nearly alike at both, so the two equations say nearly the same thing.
 :::
 
-::: solution exr:bee-two-dyes
+:::: solution exr:bee-two-dyes
 1. $15.2\,x + 5.60\,y = 0.336$ and $0.533\,x + 5.07\,y = 0.187$. There are two unknown numbers and two equations.
 2. Multiply the first by 5.07 and the second by 5.60, and subtract: $(77.06 - 2.98)\,x = 1.7035 - 1.0472$. So $x = 0.6563/74.08 = 0.00886$ mol/L. From the second equation $y = (0.187 - 0.0047)/5.07 = 0.0360$ mol/L.
 3. $0.336/15.2 = 0.0221$ mol/L, which is 2.5 times too much. @fig:bee-answer-two-dyes shows why: at 400 nm the cobalt takes more light than the chromium.
 4. The coefficients at 410 nm are nearly those at 400 nm. The two lines in the figure would then have nearly the same slope, and a small error in a reading would move their crossing point far away. Choose the wavelengths so that each substance is strong at one of them.
-:::
 
 ::: figure fig:bee-answer-two-dyes {fig=a1-10-answer-two-dyes width=1}
 For @exr:bee-two-dyes. Each reading by itself allows all mixtures on a line. The mixture that fits both is where the lines cross.
 :::
+::::
 
 ::: answer exr:bee-find-the-lie
 1. It falls when there is more dye. 2. The word "absorbance": the column is the transmittance. 3. 4.9 mg/L; the writer has 5.8, which is 19 percent too much.
@@ -113,7 +113,7 @@ For @exr:bee-two-dyes. Each reading by itself allows all mixtures on a line. The
 :::
 
 ::: answer exr:bee-beside-the-brown
-1. 2500, 26, 11, 26 and 1250 percent. 2. 664 nm; 11 percent too much. 3. About 4 percent too much. That the brown takes the same light at 740 and 664 nm, which is not quite true.
+1. 2500, 26, 11, 26 and 1250 percent. 2. 664 nm; 11 percent too much. 3. About 4 percent too much. That the brown takes the same light at 740 and 664 nm, which is only nearly true.
 :::
 
 ::: solution exr:bee-beside-the-brown

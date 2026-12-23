@@ -30,7 +30,7 @@ For $A = 1$ the light is $0.99 \cdot 0.100 + 0.01 = 0.109$, and the instrument s
 Go on to an infinite amount of dye. No true light is left, so $T_\text{read} = 0.01$ and $A = 2$. The instrument *cannot* say more than 2.
 :::
 
-So stray light builds a ceiling, at $-\log_{10} s$ (@fig:bee-ceiling). This is also how you find it. Put something quite black into the light, and see what the instrument says. If it says 2.6, then $s$ is $10^{-2.6}$, a quarter of a percent.
+So stray light builds a ceiling, at $-\log_{10} s$ (@fig:bee-ceiling). This is also how you find it. Put something fully black into the light, and see what the instrument says. If it says 2.6, then $s$ is $10^{-2.6}$, a quarter of a percent.
 
 ::: figure fig:bee-ceiling {fig=a1-10-ceiling-of-absorbance width=1}
 What an instrument reads against the true absorbance, for three shares of stray light. Each line leaves the straight one early and ends at a ceiling. Computed from @eq:bee-stray.
