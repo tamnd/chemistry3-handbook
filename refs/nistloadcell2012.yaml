@@ -1,0 +1,10 @@
+key: nistloadcell2012
+type: web
+title: "NIST/SEMATECH e-Handbook of Statistical Methods, Section 4.6.1: Load Cell Calibration"
+publisher: National Institute of Standards and Technology
+year: 2012
+doi: 10.18434/M32189
+url: https://www.itl.nist.gov/div898/handbook/pmd/section6/pmd61.htm
+accessed: 2026-12-23
+open: true
+note: "Forty points of a load cell, the line and the curve with a square that were fitted to them, and the plots of the residuals. The page does not name the unit of the load."
