@@ -23,7 +23,7 @@ $$ a = \sqrt{a_1^2 + a_2^2 + a_3^2}. $$ {#eq:vec-length}
 :::
 
 The signs of the components do not matter here, because the squares are never negative. For the O-H bond the length is
-$$ \sqrt{(-0.7572)^2 + (-0.5865)^2 + 0^2} = 0.958, $$
+$$ \sqrt{(-\qty{0.7572}{})^2 + (-\qty{0.5865}{})^2 + 0^2} = \qty{0.958}{}, $$
 in Å. That was the first half of what your friend said.
 
 The components must stand at right angles to each other. The box of Pythagoras has no leaning edges. Keep this in mind for the crystal.
@@ -80,7 +80,7 @@ The bonds are (−0.7572, −0.5865, 0) and (0.7572, −0.5865, 0), in Å.
 1. *Multiply and add.* The three products are −0.5734, 0.3440 and 0. Their sum is −0.2294.
 2. *The lengths.* Both bonds have the same length, and its square is $0.5734 + 0.3440 = 0.9173$.
 3. *Divide.*
-$$ \cos\theta = \frac{-0.2294}{0.9173} = -0.2500, \qquad \theta = 104.48°. $$
+$$ \cos\theta = \frac{-\qty{0.2294}{}}{\qty{0.9173}{}} = -\qty{0.2500}{}, \qquad \theta = \qty{104.48}{}°. $$
 
 *A test with other numbers.* The two H are 1.5144 Å apart. The law of cosines gives $1.5144^2 = 2 \times 0.9173 \times (1 - \cos\theta)$, so $\cos\theta = 1 - 2.2934/1.8347 = -0.2500$ again.
 :::
@@ -128,7 +128,7 @@ The carbon is at zero, so these are also the arrows of the four bonds.
 2. *The lengths.* Each one has the square $1 + 1 + 1 = 3$.
 3. *The scalar product.* For the first two arrows it is $1 \times 1 + 1 \times (-1) + 1 \times (-1) = -1$. Try any other pair. You always get two times $-1$ and one time $+1$, so the sum is $-1$ for all six pairs.
 4. *The angle.*
-$$ \cos\theta = \frac{-1}{\sqrt3\,\sqrt3} = -\frac13, \qquad \theta = 109.47°. $$ {#eq:vec-methane}
+$$ \cos\theta = \frac{-1}{\sqrt3\,\sqrt3} = -\frac13, \qquad \theta = \qty{109.47}{}°. $$ {#eq:vec-methane}
 :::
 
 There is no measurement in these four steps. P1 found the same number with a triangle in the cube (@eq:sha-tetrahedron). Here you did not even need the triangle.
