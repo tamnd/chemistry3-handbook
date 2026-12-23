@@ -1,7 +1,7 @@
 ---
 title: Một hệ số có đơn vị
 source: content/F3-measurement-and-statistics-for-chemists/02-the-units-of-chemistry/01-a-factor-with-units.md
-source_hash: ad6e7d40
+source_hash: bc94fd80
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
