@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure e1-11-points-of-a-screen from figs/E1/e1-11-points-of-a-screen.py, function points; fig:led-points-of-a-screen -->
-<metadata id="m3-figure">{"name": "e1-11-points-of-a-screen", "source": "figs/E1/e1-11-points-of-a-screen.py", "function": "points", "labels": ["fig:led-points-of-a-screen"], "sha256": "027783f3c851a4000a82592e4e1ca0740843b681fecdb36f221d700024a364f1", "kind": "photograph", "alt": "Left: a photograph of a white place of a screen from near, with red, green and blue points that all shine, and a drawing of three bright points R, G, B. Right: a photograph of a yellow place, with red and green points, and a drawing in which R and G are bright and B is dark."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-points-of-a-screen", "source": "figs/E1/e1-11-points-of-a-screen.py", "function": "points", "labels": ["fig:led-points-of-a-screen"], "sha256": "8b954461bb711f2ad678b62eae95bb25725dba0ecaf7f192115995d0459d075d", "kind": "photograph", "alt": "Left: a photograph of a white place of a screen from near, with red, green and blue points that all shine, and a drawing of three bright points R, G, B. Right: a photograph of a yellow place, with red and green points, and a drawing in which R and G are bright and B is dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -914,6 +914,30 @@ symbols:
     concept: molality
     volume: P3
     local: true
+  - latex: \Omega
+    macro: ""
+    meaning: interaction energy of a pair of liquids in the regular solution
+    concept: activity-coefficient
+    volume: P3/10-the-mixing-problem
+    local: true
+  - latex: \Delta_\mathrm{mix}G_\mathrm{m}
+    macro: ""
+    meaning: molar Gibbs energy of mixing
+    concept: gibbs-energy
+    volume: P3/10-the-mixing-problem
+    local: true
+  - latex: G_\mathrm{m}^\mathrm{E}
+    macro: ""
+    meaning: excess molar Gibbs energy
+    concept: activity-coefficient
+    volume: P3/10-the-mixing-problem
+    local: true
+  - latex: k
+    macro: ""
+    meaning: amount of a gas in 1 kg of water for each bar of this gas
+    concept: henry-law
+    volume: P3/10-the-mixing-problem
+    local: true
   - latex: K_\mathrm{f}
     macro: ""
     meaning: constant of freezing

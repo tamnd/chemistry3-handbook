@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-03-look-at-what-stays from figs/O1/o1-03-look-at-what-stays.py, function stays; fig:whe-what-stays -->
-<metadata id="m3-figure">{"name": "o1-03-look-at-what-stays", "source": "figs/O1/o1-03-look-at-what-stays.py", "function": "stays", "labels": ["fig:whe-what-stays"], "sha256": "b1d62e0eeac521d398b2706a74d6d0a883d1fbec1bf43524cca82501479efa30", "kind": "structure", "alt": "On the left the Lewis structure of ethanoic acid. An arrow leads to two things: a small grey H+ with the words the same for every acid, and the ethanoate ion in a large pale field with red spots at its two oxygen atoms and the words different for every acid."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-look-at-what-stays", "source": "figs/O1/o1-03-look-at-what-stays.py", "function": "stays", "labels": ["fig:whe-what-stays"], "sha256": "dd5e6eb29db182641f3ea7e89b155e19508677ccee319e0249be25a7d270f88e", "kind": "structure", "alt": "On the left the Lewis structure of ethanoic acid. An arrow leads to two things: a small grey H+ with the words the same for every acid, and the ethanoate ion in a large pale field with red spots at its two oxygen atoms and the words different for every acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

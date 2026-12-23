@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-04-half-the-amount from figs/E1/e1-04-half-the-amount.py, function answers; fig:sun-answers -->
-<metadata id="m3-figure">{"name": "e1-04-half-the-amount", "source": "figs/E1/e1-04-half-the-amount.py", "function": "answers", "labels": ["fig:sun-answers"], "sha256": "6b5237061365b7b1add0b80e51cbe69b3f507edb1e998bf0c9148f8445469c6c", "kind": "graph", "alt": "The number of a cream for 30 against the amount, from 0 to 2 milligrams on a square centimetre. A straight line gives 15 at 1 milligram. A curve that multiplies gives 5.5 there. A mark at 10 is the warning of the European text. At 2 milligrams all of them give 30."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-half-the-amount", "source": "figs/E1/e1-04-half-the-amount.py", "function": "answers", "labels": ["fig:sun-answers"], "sha256": "71b8aa78756fee5f317815513da99b14470a88e07b2944000ed6a98cac65ab78", "kind": "graph", "alt": "The number of a cream for 30 against the amount, from 0 to 2 milligrams on a square centimetre. A straight line gives 15 at 1 milligram. A curve that multiplies gives 5.5 there. A mark at 10 is the warning of the European text. At 2 milligrams all of them give 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
