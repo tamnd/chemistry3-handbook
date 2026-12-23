@@ -30,6 +30,7 @@ A class without programming can leave out all listings. For a short lesson take 
 - *Papers with bars.* The shares in @sec:plt-few and @sec:plt-three-bars are from one count of 703 papers, all from physiology and all from early 2014 [@weissgerber2015]. For chemistry we found no such count.
 - *Eyes.* How many people see colours in another way, and what a rainbow does, is from a paper on colour in science [@crameri2020]. The colours in @fig:plt-eyes are computed with the tables that Machado, Oliveira and Fernandes offer on their page [@machado2009]. We read the page and not the paper.
 - *Lightness.* The three steps are from two pages of Wikipedia, on the colours of screens and on the CIELAB space [@wikipediasrgb2026; @wikipediacielab2026].
+- *What we did not open.* The paper of Cleveland and McGill from 1984; the two standards behind the colours of screens and behind CIELAB; the paper of Machado, Oliveira and Fernandes, of which we read only the authors' page. No number and no rule of this chapter rests on the paper of 1984. The lightness rests on the two pages of Wikipedia, and the other eyes rest on the tables of the authors' page.
 - *Invented.* The firm and its catalyst, the readings of the dye, the groups in mg, the temperature of the room, the quantities M and N, the five shares, the weekly yields, the newspaper with its river, the paper with two bars, and all friends.
 
 ## Where it goes
