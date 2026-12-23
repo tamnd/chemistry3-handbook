@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.43pt" height="205.27pt" viewBox="0 0 336.43 205.27">
 <!-- figure q1-02-lab-led-curves from figs/Q1/q1-02-lab-led-curves.py, function curves; fig:box-lab-led-curves -->
-<metadata id="m3-figure">{"name": "q1-02-lab-led-curves", "source": "figs/Q1/q1-02-lab-led-curves.py", "function": "curves", "labels": ["fig:box-lab-led-curves"], "sha256": "c886efbd06b95ca07d30d25319b9850ff4c93820cb201d74cb99a25bb553553f", "kind": "graph", "alt": "Current in milliamperes against the voltage of the LED from 1.6 to 2.8 volts. Three steep curves, red near 1.9, green near 2.25 and blue near 2.55, each with five open rings. A dashed line stands a little to the right of each curve, at 1.97, 2.36 and 2.67 volts, the energy of the photon divided by e."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-lab-led-curves", "source": "figs/Q1/q1-02-lab-led-curves.py", "function": "curves", "labels": ["fig:box-lab-led-curves"], "sha256": "f66b236fbd74b187d1195bfda9e4869f8ce1ec302142bc56ed3e25ce96feabba", "kind": "graph", "alt": "Current in milliamperes against the voltage of the LED from 1.6 to 2.8 volts. Three steep curves, red near 1.9, green near 2.25 and blue near 2.55, each with five open rings. A dashed line stands a little to the right of each curve, at 1.97, 2.36 and 2.67 volts, the energy of the photon divided by e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -207,29 +207,29 @@
 <use xlink:href="#glyph-1-2" x="58.169" y="41.952"/>
 </g>
 <g fill="#c62828">
-<use xlink:href="#glyph-2-3" x="106.233" y="42.858"/>
+<use xlink:href="#glyph-2-3" x="106.233" y="39.698"/>
 </g>
 <g fill="#c62828">
-<use xlink:href="#glyph-2-4" x="109.494" y="42.858"/>
+<use xlink:href="#glyph-2-4" x="109.494" y="39.698"/>
 </g>
 <g fill="#c62828">
-<use xlink:href="#glyph-2-5" x="113.542" y="42.858"/>
+<use xlink:href="#glyph-2-5" x="113.542" y="39.698"/>
 </g>
 <g fill="#2e7d32">
-<use xlink:href="#glyph-2-6" x="189.772" y="40.848"/>
-<use xlink:href="#glyph-2-3" x="194.24" y="40.848"/>
+<use xlink:href="#glyph-2-6" x="189.772" y="39.698"/>
+<use xlink:href="#glyph-2-3" x="194.24" y="39.698"/>
 </g>
 <g fill="#2e7d32">
-<use xlink:href="#glyph-2-4" x="197.501" y="40.848"/>
+<use xlink:href="#glyph-2-4" x="197.501" y="39.698"/>
 </g>
 <g fill="#2e7d32">
-<use xlink:href="#glyph-2-4" x="201.548" y="40.848"/>
-<use xlink:href="#glyph-2-7" x="205.542" y="40.848"/>
+<use xlink:href="#glyph-2-4" x="201.548" y="39.698"/>
+<use xlink:href="#glyph-2-7" x="205.542" y="39.698"/>
 </g>
 <g fill="#1f4fd1">
-<use xlink:href="#glyph-2-8" x="260.402" y="42.858"/>
-<use xlink:href="#glyph-2-9" x="264.806" y="42.858"/>
-<use xlink:href="#glyph-2-10" x="267.165" y="42.858"/>
-<use xlink:href="#glyph-2-4" x="271.909" y="42.858"/>
+<use xlink:href="#glyph-2-8" x="260.402" y="39.698"/>
+<use xlink:href="#glyph-2-9" x="264.806" y="39.698"/>
+<use xlink:href="#glyph-2-10" x="267.165" y="39.698"/>
+<use xlink:href="#glyph-2-4" x="271.909" y="39.698"/>
 </g>
 </svg>

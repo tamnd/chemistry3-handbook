@@ -39,4 +39,4 @@ def curves(c):
         c.segment(f(HC / w, 0), f(HC / w, 12), color=col, width=0.9, dash="dashed")
         for n in range(1, 6):
             c.point(f(*circuit(w, n)), color=col, r=2.6, hollow=True)
-        text(c, *f(HC / w, 12), name, col, "above", gap=3)
+        text(c, *f(HC / w, 12), rf"\strut {name}", col, "above", gap=3)

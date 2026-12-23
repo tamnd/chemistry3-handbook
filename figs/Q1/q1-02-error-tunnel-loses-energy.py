@@ -32,4 +32,4 @@ def loses(c):
         c.segment(f(-1.45, 3.35), f(-1.55, a + 0.05), color=INK, width=0.5)
         if wrong:
             cross(c, *f(-1.9, 0.2), *f(1.9, 5.0))
-        text(c, *f(0, 0), "wrong" if wrong else "right", INK, "below", gap=6)
+        text(c, *f(0, 0), r"\strut wrong" if wrong else r"\strut right", INK, "below", gap=6)

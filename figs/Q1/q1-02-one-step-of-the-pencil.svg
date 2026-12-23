@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.35pt" height="190.87pt" viewBox="0 0 335.35 190.87">
 <!-- figure q1-02-one-step-of-the-pencil from figs/Q1/q1-02-one-step-of-the-pencil.py, function step; fig:box-one-step-of-the-pencil -->
-<metadata id="m3-figure">{"name": "q1-02-one-step-of-the-pencil", "source": "figs/Q1/q1-02-one-step-of-the-pencil.py", "function": "step", "labels": ["fig:box-one-step-of-the-pencil"], "sha256": "49a8198e6573a4a7167192a19c8cecb6f24811f146fa6ab76c6647d05d1dbb9e", "kind": "drawing", "alt": "A curve that bends down over an axis with three places, each one step s apart. A dashed straight line goes through the first two dots and on. At the third place an arrow goes down from the dashed line to the curve: the bend times s squared."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-one-step-of-the-pencil", "source": "figs/Q1/q1-02-one-step-of-the-pencil.py", "function": "step", "labels": ["fig:box-one-step-of-the-pencil"], "sha256": "35c2fe651d0f56971e9593523d4ffb408c6f0b906a9f91c43e880b18ae20adef", "kind": "drawing", "alt": "A curve that bends down over an axis with three places, each one step s apart. A dashed straight line goes through the first two dots and on. At the third place an arrow goes down from the dashed line to the curve: the bend times s squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -106,46 +106,46 @@
 <use xlink:href="#glyph-2-0" x="260.269" y="91.365"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="42.703" y="174.305"/>
-<use xlink:href="#glyph-1-2" x="47.213" y="174.305"/>
-<use xlink:href="#glyph-1-1" x="52.064" y="174.305"/>
+<use xlink:href="#glyph-1-4" x="42.703" y="175.715"/>
+<use xlink:href="#glyph-1-2" x="47.213" y="175.715"/>
+<use xlink:href="#glyph-1-1" x="52.064" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="58.301" y="174.305"/>
+<use xlink:href="#glyph-1-0" x="58.301" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="62.802" y="174.305"/>
-<use xlink:href="#glyph-1-5" x="66.803" y="174.305"/>
-<use xlink:href="#glyph-1-4" x="69.577" y="174.305"/>
-<use xlink:href="#glyph-1-6" x="74.087" y="174.305"/>
+<use xlink:href="#glyph-1-1" x="62.802" y="175.715"/>
+<use xlink:href="#glyph-1-5" x="66.803" y="175.715"/>
+<use xlink:href="#glyph-1-4" x="69.577" y="175.715"/>
+<use xlink:href="#glyph-1-6" x="74.087" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="77.354" y="174.305"/>
+<use xlink:href="#glyph-1-1" x="77.354" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="135.146" y="172.014"/>
-<use xlink:href="#glyph-1-4" x="139.996" y="172.014"/>
+<use xlink:href="#glyph-1-2" x="135.146" y="175.715"/>
+<use xlink:href="#glyph-1-4" x="139.996" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-7" x="144.453" y="172.014"/>
+<use xlink:href="#glyph-1-7" x="144.453" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="201.482" y="174.305"/>
-<use xlink:href="#glyph-1-9" x="204.31" y="174.305"/>
-<use xlink:href="#glyph-1-1" x="209.125" y="174.305"/>
+<use xlink:href="#glyph-1-8" x="201.482" y="175.715"/>
+<use xlink:href="#glyph-1-9" x="204.31" y="175.715"/>
+<use xlink:href="#glyph-1-1" x="209.125" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="215.362" y="174.305"/>
-<use xlink:href="#glyph-1-1" x="220.213" y="174.305"/>
+<use xlink:href="#glyph-1-2" x="215.362" y="175.715"/>
+<use xlink:href="#glyph-1-1" x="220.213" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="224.159" y="174.305"/>
-<use xlink:href="#glyph-1-8" x="228.544" y="174.305"/>
+<use xlink:href="#glyph-1-10" x="224.159" y="175.715"/>
+<use xlink:href="#glyph-1-8" x="228.544" y="175.715"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="233.6" y="174.305"/>
-<use xlink:href="#glyph-1-2" x="238.111" y="174.305"/>
-<use xlink:href="#glyph-1-1" x="242.961" y="174.305"/>
+<use xlink:href="#glyph-1-4" x="233.6" y="175.715"/>
+<use xlink:href="#glyph-1-2" x="238.111" y="175.715"/>
+<use xlink:href="#glyph-1-1" x="242.961" y="175.715"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="100.965" y="154.849"/>

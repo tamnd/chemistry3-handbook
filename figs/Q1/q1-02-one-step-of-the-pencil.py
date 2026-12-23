@@ -28,7 +28,7 @@ def step(c):
         c.point((x, h), color=INK, r=2.8, hollow=x == X[2])
     c.arrow((X[2], straight), (X[2], z + 0.1), color=KINETIC, width=1.6)
     text(c, X[2], (straight + z) / 2, r"bend $\times\, s^2$", KINETIC, "right", gap=5)
-    for x, t in zip(X, ("one before", "now", "the next one")):
+    for x, t in zip(X, (r"\strut one before", r"\strut now", r"\strut the next one")):
         text(c, x, Y0, t, INK, "below", gap=4)
     for l, r in zip(X, X[1:]):
         c.arrow((l + 1.2, Y0 + 0.35), (l + 0.08, Y0 + 0.35), color=WALL, width=0.7)

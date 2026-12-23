@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q1-02-error-tunnel-loses-energy from figs/Q1/q1-02-error-tunnel-loses-energy.py, function loses; fig:box-error-tunnel-loses-energy -->
-<metadata id="m3-figure">{"name": "q1-02-error-tunnel-loses-energy", "source": "figs/Q1/q1-02-error-tunnel-loses-energy.py", "function": "loses", "labels": ["fig:box-error-tunnel-loses-energy"], "sha256": "2437cb5f3b0befeba047af7f8fb895b14b407e5400d523cda0e2d318333fb7e5", "kind": "graph", "alt": "Two pictures of a wall with a wave. Left, crossed out: the line of the energy slopes down inside the wall and goes on lower, and the wave behind it is longer. Right: the line of the energy is straight from end to end, and the wave behind the wall is lower with the same length."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-error-tunnel-loses-energy", "source": "figs/Q1/q1-02-error-tunnel-loses-energy.py", "function": "loses", "labels": ["fig:box-error-tunnel-loses-energy"], "sha256": "6e452e36ee49474795ae545c6000df8e4bb7933dd99a77c5d0c7964d6a948613", "kind": "graph", "alt": "Two pictures of a wall with a wave. Left, crossed out: the line of the energy slopes down inside the wall and goes on lower, and the wave behind it is longer. Right: the line of the energy is straight from end to end, and the wave behind the wall is lower with the same length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -162,13 +162,13 @@
 <use xlink:href="#glyph-0-4" x="47.791" y="64.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="82.373" y="168.227"/>
-<use xlink:href="#glyph-0-2" x="89.055" y="168.227"/>
+<use xlink:href="#glyph-0-5" x="82.373" y="171.747"/>
+<use xlink:href="#glyph-0-2" x="89.055" y="171.747"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="92.319" y="168.227"/>
-<use xlink:href="#glyph-0-1" x="96.827" y="168.227"/>
-<use xlink:href="#glyph-0-3" x="101.675" y="168.227"/>
+<use xlink:href="#glyph-0-6" x="92.319" y="171.747"/>
+<use xlink:href="#glyph-0-1" x="96.827" y="171.747"/>
+<use xlink:href="#glyph-0-3" x="101.675" y="171.747"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="207.866" y="64.098"/>
@@ -179,10 +179,10 @@
 <use xlink:href="#glyph-0-4" x="228.509" y="64.098"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="266.044" y="170.338"/>
-<use xlink:href="#glyph-0-7" x="269.371" y="170.338"/>
-<use xlink:href="#glyph-0-3" x="271.795" y="170.338"/>
-<use xlink:href="#glyph-0-8" x="276.267" y="170.338"/>
-<use xlink:href="#glyph-0-9" x="281.079" y="170.338"/>
+<use xlink:href="#glyph-0-2" x="266.044" y="171.747"/>
+<use xlink:href="#glyph-0-7" x="269.371" y="171.747"/>
+<use xlink:href="#glyph-0-3" x="271.795" y="171.747"/>
+<use xlink:href="#glyph-0-8" x="276.267" y="171.747"/>
+<use xlink:href="#glyph-0-9" x="281.079" y="171.747"/>
 </g>
 </svg>
