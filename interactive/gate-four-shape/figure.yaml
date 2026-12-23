@@ -1,0 +1,42 @@
+# O1, chapter 14. The ion of 4-bromobutan-1-ol, bent so that its oxygen atom stands behind the carbon atom that holds bromine. The atoms are those of
+# figs/O1/o1-14-gate-four-shape.py, calculated with MMFF94, with O to C at 2.83 angstroms and the angle O-C-Br near 172 degrees. On the right the
+# step from mechanisms/bromobutanolate-closes.yaml.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Between your line of sight and the bond C-Br", vi: "Góc giữa hướng nhìn và liên kết C-Br"}
+    unit: "°"
+    digits: 0
+say:
+  along:
+    en: "You look along the bond C-Br. The atoms O, C and Br nearly cover each other, so the pair of oxygen can come to carbon from behind."
+    vi: "Bạn nhìn dọc theo liên kết C-Br. Các nguyên tử O, C và Br gần như che nhau, nên cặp electron của oxygen có thể đến với carbon từ phía sau."
+  between:
+    en: "Turn on, until oxygen, carbon and bromine cover each other."
+    vi: "Hãy xoay tiếp, cho đến khi oxygen, carbon và bromine che nhau."
+  side:
+    en: "You look from the side. The chain is bent like a horseshoe, and oxygen stands on the far side of the carbon atom from bromine."
+    vi: "Bạn nhìn từ bên cạnh. Mạch carbon cong như móng ngựa, và oxygen ở phía bên kia của nguyên tử carbon so với bromine."
+# By hand: the bond C-Br is (1.913, 0.515, -0.057), and its length is 1.982. At 0 and 0 degrees the angle is acos(0.057/1.982) = 88.4, and at 90
+# and 0 it is acos(1.913/1.982) = 15.2. The bond climbs by asin(0.515/1.982) = 15.1 degrees and leaves the plane by atan(0.057/1.913) = 1.7, so at
+# -90 and 15 about 1.65 is left. The long numbers come from the three coordinates with a Python program, which is not the model of the figure.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 88.3519542667, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 15.1552009664, say: between}
+  - in: {turn: -90, tilt: 15}
+    out: {angle: 1.6494235784, say: along}
