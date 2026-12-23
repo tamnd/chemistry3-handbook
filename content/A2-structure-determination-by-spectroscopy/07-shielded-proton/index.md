@@ -6,7 +6,7 @@ title: The Case of the Shielded Proton
 One substance, two tubes. Above: vanillin in deuterated DMSO. Below: vanillin in heavy water with a buffer. Measured: records 597 (by Francisca Jofre, Mark Anderson and John Markley) and 343 (by Qiu Cui, Ian Lewis, Francisca Jofre, Mark Anderson and John Markley) of the BMRB, 500 MHz [@bmrb2026]; we took means of 0.002 ppm, cut the tall signals and left out the solvent.
 :::
 
-Vanilla owes most of its smell to one molecule, vanillin. Somebody put it into a strong magnet and asked its hydrogens where they are. Five of them, or groups of them, answered, and each has its own place on the sheet: 9.77, 7.42, 7.39, 6.96 and 3.84.
+Vanilla owes most of its smell to one molecule, vanillin. Somebody put it into a strong magnet and asked its hydrogens where they are. Five of them, or groups of them, answered, and each has its own place on the sheet: 9.77, 7.42, 7.39, 6.96 and 3.84. A sixth signal, at 10.26, belongs to the OH. In the second tube it is missing, and Chapter 9 says why.
 
 Then other people measured the same substance in another tube. Again five answers came, and look at the numbers: 9.46, 7.41, 7.30, 6.81 and 3.83. Is it another molecule? Did somebody make an error? Or can one hydrogen have two addresses?
 

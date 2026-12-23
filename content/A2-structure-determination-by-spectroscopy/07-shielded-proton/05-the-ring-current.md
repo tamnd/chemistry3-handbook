@@ -28,7 +28,7 @@ So a hydrogen on the outside of the ring feels *more* than the big field gives. 
 
 Is the effect large enough? You can estimate it. Take the six electrons as a current in a circle as wide as the ring, and let the ring point in all directions, one after the other, as it does in a liquid. Then a hydrogen on the outside should move by about 1.8 ppm if you count the ring as a tiny magnet in the centre, and by 1.5 ppm if you put the current into two circles just above and below the atoms. The missing piece was 1.8 ppm. The model is rough, and the size is right.
 
-::: figure fig:shi-ring-in-space {fig=a2-07-ring-in-space width=1}
+::: figure fig:shi-ring-in-space {fig=a2-07-ring-in-space width=1 interactive=ring-current-turn}
 Benzene in space, with some field lines of the ring current. The six hydrogens sit where the lines come back up. Two marks sit above and below the middle, where a proton would be shielded. On the screen you can turn the ring.
 :::
 

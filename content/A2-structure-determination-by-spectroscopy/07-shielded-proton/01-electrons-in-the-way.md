@@ -75,7 +75,7 @@ Which neighbours pull? You know it from P1. The electronegativity says how stron
 More pull, more to the left. The four halogens lie on a straight line. Carbon and oxygen do not lie on it. On the screen you change the pull, and the signal walks along the axis.
 :::
 
-The four points lie on a line. Do you trust it? Then ask it for something that it has not seen. For a $\ce{CH3}$ beside another carbon atom (electronegativity 2.55) the line gives 2.0, and the measured value on a chain is 0.8. For oxygen (3.44) it gives 3.5, and an alcohol has 3.3. So the direction is right in every case, and the straight line is a gift of the four halogens. Electronegativity is not the whole story. The electrons of the neighbour itself also move in the field of the magnet, and a large atom like iodine has many of them.
+The four points lie on a line. Do you trust it? Then ask it for something that it has not seen. For a $\ce{CH3}$ beside another carbon atom (electronegativity 2.55) the line gives 2.0, and the measured value on a chain is 0.8. For oxygen (3.44) it gives 3.4, and an alcohol has 3.3. So the direction is right in every case, and the straight line is a gift of the four halogens. Electronegativity is not the whole story. The electrons of the neighbour itself also move in the field of the magnet, and a large atom like iodine has many of them.
 
 The pull also gets weaker with the distance. In a chain of single bonds the $\ce{CH3}$ beside a chlorine atom is at 3.0. In ethyl ethanoate the $\ce{CH2}$ next to the oxygen atom is at 4.12, and the $\ce{CH3}$ one carbon further away is only at 1.26 [@fulmer2010]. *A proton knows much about its nearest neighbour, a little about the next one, and almost nothing about the rest.*
 

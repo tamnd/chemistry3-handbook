@@ -4,7 +4,7 @@ title: Another Solvent, Another Place
 
 ## One molecule, two rooms {#sec:shi-other-room}
 
-Now back to the two sheets of the opening. Both tubes held vanillin, and all five signals stand at different places. In the first tube the solvent was dimethyl sulfoxide, DMSO. In the second it was heavy water with a buffer that holds the pH at 7.4. Here are the two lists side by side [@bmrb2026]:
+Now back to the two sheets of the opening. Both tubes held vanillin, and all five signals stand at different places. In the first tube the solvent was dimethyl sulfoxide, DMSO. In the second it was heavy water with a buffer that holds the pH at 7.4. Here are the two lists side by side [@bmrb2026]. The OH is not in them. In DMSO the curve has it at 10.26, and in heavy water it has no signal at all:
 
 | Hydrogen | in DMSO | in water, pH 7.4 | Move |
 | --- | --- | --- | --- |
