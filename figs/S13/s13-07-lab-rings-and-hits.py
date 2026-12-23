@@ -39,7 +39,9 @@ def lab(c):
     c.path([(x - 3.3, y - 3.3), (x + 3.3, y - 3.3), (x + 3.3, y + 3.3), (x - 3.3, y + 3.3)], closed=True, color="muted", width=0.6, fill="white", layer=0)
     for k in range(5, 0, -1):
         c.circle((x, y), 3 * k * s, color="muted", width=0.8, fill=tint("#0F6868", 0.82 if k % 2 else 0.95), layer=1)
-        c.label((x, y - ((3 * k - 1.5) * s if k > 1 else 0.38)), str(k), pos="center", size="footnotesize", color="mutedtext")
+        # The 1 stands in the largest gap between the crosses of ring 1.
+        spot = (x, y - (3 * k - 1.5) * s) if k > 1 else (x + 0.7 * s, y + 0.8 * s)
+        c.label(spot, str(k), pos="center", size="footnotesize", color="mutedtext")
     for u, v in DROPS:
         a, b, d = x + s * u, y + s * v, 0.065
         c.segment((a - d, b - d), (a + d, b + d), color=BALL, width=0.9, layer=3)

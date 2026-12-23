@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 The rows of the table were there long before the rooms. Chemists knew the numbers 2, 8, 8 and 18 from the habits of the elements. In 1925 Wolfgang Pauli looked at the lines of atoms in a magnetic field. He saw that one simple rule gives the numbers: no two electrons of an atom may agree in everything that describes them. In his lecture for the Nobel Prize, 21 years later, he said that he had never found a reason for the rule [@pauli1946]. He called this a deficiency.
 
-The letters s, p, d and f are older than the cloud. They are what is left of four words for kinds of lines in light. Nobody thought of balls and leaves then.
+The letters s, p, d and f are older than the cloud. They are what is left of four words for kinds of lines in light: *sharp*, *principal*, *diffuse* and *fundamental*. Nobody thought of balls and leaves then.
 :::
 
 ## Where the picture stops

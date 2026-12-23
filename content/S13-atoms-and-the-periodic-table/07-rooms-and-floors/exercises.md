@@ -41,7 +41,7 @@ The third shell has 18 places, and argon has only 8 electrons in it. Still argon
 :::
 
 ::: exercise exr:roo-four-mistakes {level=2 kind=context}
-Each line has one mistake. Find it, name the rule that is broken, and write the right line.
+Each line has one mistake. Find it, name the rule or the count that is wrong, and write the right line.
 
 1. Potassium: $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^6\,3\mathrm{s}^2\,3\mathrm{p}^6\,3\mathrm{d}^1$
 2. Sodium: $1\mathrm{s}^2\,2\mathrm{s}^3\,2\mathrm{p}^6$

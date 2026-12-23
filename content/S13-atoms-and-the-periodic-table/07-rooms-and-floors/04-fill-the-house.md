@@ -4,9 +4,9 @@ title: Fill the house
 
 You know the rooms. Now somebody gives you a number, say 15, and asks: where are the electrons of this atom? You need no instrument for the answer. You need the order in which the rooms fill.
 
-An atom sends out light when an electron falls to a lower step, as Chapter 5 showed. When it has fallen as far as it can, it stays there. So in an atom that is left in peace, each electron has the lowest energy that is still free. Think of guests who arrive one by one, and each new guest takes the cheapest free place.
+An atom sends out light when an electron falls to a lower step, as Chapter 5 showed. When it has fallen as far as it can, it stays there. So in an atom that is left in peace, each electron has the lowest energy that is still free. Think of guests who arrive one by one, and each new guest takes the lowest free place.
 
-Which place is the cheapest? @fig:roo-floor-plan-to-four has the list for the first 36 elements. It was found in measured light, and nobody made it up.
+Which place is the lowest? The lowest place is the one from which it costs most to take the electron away. @fig:roo-floor-plan-to-four has the list for the first 36 elements. It was found in measured light, and nobody made it up.
 
 ::: figure fig:roo-floor-plan-to-four {fig=s13-07-floor-plan-to-four width=1}
 The order in which the subshells fill. Only the order counts here: the real distances are not equal.
@@ -36,7 +36,7 @@ $$ 1.67\ \mathrm{eV} + 2.67\ \mathrm{eV} = 4.34\ \mathrm{eV}. $$
 The measured first price of potassium is 4.34 eV. So the electron is in 4s. A second witness is sodium. Its last electron is in 3s and costs 5.14 eV. The two prices are close, because each of the two electrons is the only one in a new shell.
 :::
 
-Why is 4s so low, although 4 is a higher floor than 3? Remember that the clouds lie over each other. An s cloud has some dots right beside the nucleus, and there the electron feels far more of the plus charge. A d cloud has almost none there. In potassium this counts for more than the number of the floor.
+Why is 4s so low, although 4 is a higher floor than 3? Remember that the clouds lie over each other. An s cloud has some dots right beside the nucleus, and there the electron feels far more of the plus charge. A p cloud has fewer there, which is why 2s comes before 2p, and a d cloud has almost none. In potassium this counts for more than the number of the floor.
 
 So the answer to your prediction is the second one. The third shell can hold more than eight. The last electron of potassium does not go there, because 4s has the lower energy.
 

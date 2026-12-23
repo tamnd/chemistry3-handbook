@@ -1,6 +1,7 @@
 """S13, Chapter 7, fig:roo-one-each-first. Carbon, nitrogen and oxygen: one electron in each room first."""
 
 from _s13 import page
+from _s13_07 import cross
 
 from chb.figlib import FULL, boxes, figure
 
@@ -20,5 +21,6 @@ def three(c):
         c.text((7.5, y + boxes.SIDE / 2), words, pos="right")
     y = 0.95
     c.segment((0.4, 2.07), (13.0, 2.07), color="muted", width=0.5, dash="dashed")
-    boxes.draw(c, "1s2 2s2 2p2", of="C", at=(0.4, y), title="carbon", space=1.9, arrows={"2p": "ud - -"}, wrong=True)
+    row = boxes.draw(c, "1s2 2s2 2p2", of="C", at=(0.4, y), title="carbon", space=1.9, arrows={"2p": "ud - -"}, excited=True)
+    cross(c, row.right + 0.4, y + boxes.SIDE / 2, s=0.2, width=2.2)
     c.text((7.5, y + boxes.SIDE / 2), "a pair first: this costs more energy", pos="right", color="#BE123C")

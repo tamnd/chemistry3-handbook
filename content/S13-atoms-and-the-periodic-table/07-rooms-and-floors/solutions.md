@@ -165,7 +165,7 @@ Shell 1 has one room. How many electrons fit in there now? In our world the seco
 :::
 
 ::: answer exr:roo-how-many-looks
-About 400 hits in ring 1, so about 2000 drops. That is 20 000 s, or five and a half hours. With 12 hits the doubt is about 3.5 hits, nearly 30 percent.
+About 400 hits in ring 1, so about 2000 drops. That is 20,000 s, or five and a half hours. With 12 hits the doubt is about 3.5 hits, nearly 30 percent.
 :::
 
 ::: hint exr:roo-how-many-looks
