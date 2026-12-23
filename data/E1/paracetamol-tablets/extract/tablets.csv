@@ -1,0 +1,8 @@
+# Six kinds of tablet with 500 mg of paracetamol. Marisa and others 2024, doi 10.1155/2024/9437835, Tables 1 and 4, CC BY 4.0.
+tablet,falls_apart_min,dissolved_15_min_percent,dissolved_30_min_percent,dissolved_45_min_percent,dissolved_60_min_percent,dissolved_75_min_percent,dissolved_90_min_percent,dissolved_120_min_percent
+A,1.0,67.4,97.8,98.4,99.6,100.0,100.0,100.0
+B,9.0,61.4,96.7,97.8,98.5,99.5,100.0,100.0
+C,0.2,95.0,97.9,99.8,100.0,100.0,100.0,100.0
+D,1.0,94.9,98.0,98.7,99.9,100.0,100.0,100.0
+E,0.3,94.9,98.6,98.7,100.0,100.0,100.0,100.0
+F,2.3,97.5,99.4,99.9,100.0,100.0,100.0,100.0
