@@ -18,18 +18,18 @@ readout:
     label: {en: "Minutes below pH 5.5", vi: "Số phút dưới pH 5,5"}
     digits: 0
   - key: falls
-    label: {en: "Falls of the pH", vi: "Số lần pH tụt xuống"}
+    label: {en: "Falls of the pH", vi: "Số lần pH giảm"}
     digits: 0
 say:
   one:
     en: "One fall. In this model it does not matter how many sweets are in it."
-    vi: "Một lần tụt. Trong mô hình này, có bao nhiêu viên kẹo trong đó cũng không quan trọng."
+    vi: "Một lần giảm. Trong mô hình này, có bao nhiêu viên kẹo trong đó cũng không quan trọng."
   joined:
     en: "The next sweet comes before the pH is back over 5.5. The falls run into one long one."
-    vi: "Viên kẹo kế tiếp đến trước khi pH trở lại trên 5,5. Các lần tụt nối thành một lần dài."
+    vi: "Viên kẹo kế tiếp đến trước khi pH trở lại trên 5,5. Các lần giảm nối thành một lần dài."
   apart:
     en: "Each sweet has its own fall below 5.5. The number of sweets counts in full."
-    vi: "Mỗi viên kẹo có một lần tụt riêng dưới 5,5. Số viên kẹo được tính đủ."
+    vi: "Mỗi viên kẹo có một lần giảm riêng dưới 5,5. Số viên kẹo được tính đủ."
 # By hand: one fall is under 5.5 from 7 * (1 - sqrt(1 - 1.5/1.9)) = 3.788 to 12 minutes, that is 8.212 minutes. Ten apart make 82.12; ten with a gap of 5 make 45 + 8.212.
 checks:
   - in: {n: 10, gap: 0}
