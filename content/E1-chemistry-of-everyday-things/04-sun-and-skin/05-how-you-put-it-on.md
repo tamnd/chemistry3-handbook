@@ -110,7 +110,7 @@ What to do first, second and third.
 
 Two numbers show why. The four hours round noon bring 55 percent of the reddening light of a clear June day. Somebody who spends them indoors has avoided more than half of it, on every part of the skin, with no bottle at all. And one forgotten tenth of the skin holds any cream below 10. A shirt has no forgotten tenth, it does not wash off in the sea, and no one puts on half a shirt.
 
-But not every shirt is a good filter. Light goes through the gaps between the threads (@fig:sun-shirt), so the weave matters more than the thickness. The NHS says close-weave fabrics that let no light through [@nhssun2026]. You can look for yourself without any instrument: hold the cloth against a lamp, and count the bright points. And cloth ages. Seven pieces of clothing that are sold as protection from the sun were washed 50 times, and two of them lost more than two thirds of their number. The five others stayed as good as before [@fernau2023].
+But not every shirt is a good filter. Light goes through the gaps between the threads (@fig:sun-shirt), so the weave matters more than the thickness. The NHS says close-weave fabrics that let no light through [@nhssun2026]. You can look for yourself without any instrument: hold the cloth up to a bright window with no sun in it, and count the bright points. Never look at the sun through cloth, and keep cloth away from a hot lamp. And cloth ages. Seven pieces of clothing that are sold as protection from the sun were washed 50 times, and two of them lost more than two thirds of their number. The five others stayed as good as before [@fernau2023].
 
 ::: figure fig:sun-shirt {fig=e1-04-shirt-as-filter width=1}
 Cloth from the side. The circles are threads, cut across.

@@ -61,7 +61,9 @@ Two hours of the same day in June, one early and one at noon, in units of the UV
 There is a deeper reason why nobody should do the brother's sum. A dose under the film adds up like a dose on bare skin, a little in each minute. A longer stay with a higher number can bring the same burn in the evening. The NHS puts it into one line: do not spend any longer in the sun than you would without sunscreen [@nhssun2026]. The cream is there to make the same afternoon safer. It is not there to buy a longer one.
 
 ::: pitfall pit:sun-red (Red is a late sign)
-Redness comes hours after the light. Somebody who waits for it on the beach will get the answer in the evening, when nothing can be changed any more. And the test looks only at redness. A dose that leaves no red spot is not a dose of nothing.
+Redness comes hours after the light. Somebody who waits for it on the beach will get the answer in the evening, when nothing can be changed any more. And the test looks only at redness. A dose that leaves no red spot is not a dose of nothing. On black or brown skin a sunburn may show no change of colour at all.
+
+Whoever has a sunburn goes out of the sun as soon as possible. The NHS says to ask for urgent help when the skin is blistered or swollen, when somebody has a high temperature, feels shivery, dizzy or sick or has a headache, and whenever a baby or a young child has a sunburn [@nhssunburn2025].
 :::
 
 ## The other half of the light {#sec:sun-uva}

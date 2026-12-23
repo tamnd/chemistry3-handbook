@@ -35,7 +35,7 @@ Why does the short end matter so much? Because of the photons. If you count phot
 **What do these numbers mean for a molecule?** To pull two carbon atoms apart that hold together by a single bond, one needs about 347 kJ for each mole of bonds [@bondenergies2026]. A photon of red light does not have this. A photon of 300 nm has more than enough.
 :::
 
-In @fig:sun-portion you see where the line is crossed: near 345 nm. All visible light is on the harmless side of it, and UVB is on the other side. A bright red lamp sends out many photons, and none of them is large enough. A weak UVB lamp sends few, and each one could break something. This is why nobody gets a sunburn from a reading lamp, however long the book is. And your eyes cannot warn you, because the light that burns is not the light that you see.
+In @fig:sun-portion you see where the line is crossed: near 345 nm. All visible light is on the side where the bonds hold, and UVB is on the other side. (For the eye this is not the whole story: light of any colour can harm it when it is bright enough, as that of the sun or of a laser is.) A bright red lamp sends out many photons, and none of them is large enough. A weak UVB lamp sends few, and each one could break something. This is why nobody gets a sunburn from a reading lamp, however long the book is. And your eyes cannot warn you, because the light that burns is not the light that you see.
 
 ::: figure fig:sun-portion {fig=e1-04-portion-size width=1}
 The energy of one mole of photons against the wavelength. The dashed line is the energy of one mole of single bonds between carbon atoms.
@@ -73,7 +73,7 @@ No observation in this chapter needs a look into the sun, and no filter from a k
 
 ## Glass and skin {#sec:sun-glass}
 
-Sit at a closed window on a sunny day for an hour. You will feel warm, and you will not become red. Yet a curtain at this window becomes pale over the years. Both have the same reason (@fig:sun-glass). Common window glass stops more than 90 percent of the light below 300 nm. Above 350 nm it lets about 90 percent through [@wikipediaultraviolet2026]. So nearly all of the UVB stays in the glass, and most of the UVA comes into the room.
+Somebody who sits at a closed window on a sunny day feels warm and hardly becomes red. Yet a curtain at this window becomes pale over the years. Both have the same reason (@fig:sun-glass). Common window glass stops more than 90 percent of the light below 300 nm. Above 350 nm it lets about 90 percent through [@wikipediaultraviolet2026]. So nearly all of the UVB stays in the glass, and most of the UVA comes into the room. This is why a window is no shade: the UVA still reaches the skin behind it, and you will read below what it does there.
 
 ::: figure fig:sun-glass {fig=e1-04-what-glass-does width=1}
 A window pane, cut open. UVB ends in the glass, and most of the UVA goes on into the room with the colours.
@@ -97,7 +97,7 @@ Multiply this curve by the sunlight on the ground, and you get a surprise. UVB i
 
 ::: check chk:light-you-cannot-see
 1. Put these in order of the energy of one photon: green light, UVA, red light, UVB.
-2. A lamp for a stage is so bright that you must turn away, and it gives no sunburn. Why not?
+2. A lamp for a stage gives only visible light. It is so bright that you must turn away, and it gives no sunburn. Why not?
 3. It is six in the evening in June, sunny and warm. The UV index is below 1. What has happened to the UVB on its way to you?
-4. Why does a curtain fade behind glass while a person behind the same glass does not become red?
+4. Why does a curtain fade behind glass while a person behind the same glass hardly becomes red?
 :::

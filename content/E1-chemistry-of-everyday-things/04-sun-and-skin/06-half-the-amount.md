@@ -63,5 +63,5 @@ One sentence that all five allow is this: with less cream than in the test the f
 ## Change one thing
 
 - Take a cream for 50 in place of 30. How far apart are the line and the root at 1 mg now?
-- Put on one and a half times the amount of the test. Which number does each rule give for the cream for 30? Which of them would you believe less, and why?
+- Suppose that somebody puts on one and a half times the amount of the test. Which number does each rule give for the cream for 30? Which of them would you believe less, and why?
 - Suppose that you may plan one new test with one cream and one amount, to decide between the two rules. Which cream and which amount do you choose? This is a plan on paper.

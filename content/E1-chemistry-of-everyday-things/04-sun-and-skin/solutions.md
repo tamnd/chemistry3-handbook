@@ -8,7 +8,7 @@ title: Solutions
 1. From small to large: red light, green light, UVA, UVB. The shorter the wave, the larger the photon.
 2. It sends out many photons, and each of them is too small. Brightness is about the number of photons, and a sunburn needs large ones.
 3. The low sun shines through the air on a long way. The ozone on this way has taken nearly all of the UVB. The visible light has lost much less, so it is still bright.
-4. Glass stops the UVB, which makes most of the redness. It lets most of the UVA through, and in a curtain that hangs there for years the UVA has time to break the dye.
+4. Glass stops the UVB, which makes most of the redness. It lets most of the UVA through, and in a curtain that hangs there for years the UVA has time to break the dye. The UVA reaches the person too, but it makes little redness, so nobody is warned.
 :::
 
 ::: answer chk:molecules-that-catch-light
@@ -246,7 +246,7 @@ Three sentences for the wall could be these:
 - They wear light clothes that cover the skin, and a hat.
 - We put no sunscreen on them unless a doctor and the parents have said so.
 
- Below stand the two sources with their dates, and a line that the advice of the health authority of your own country comes first. Somebody must also look at the pages again each year, because such advice changes.
+Below stand the two sources with their dates, and a line that the advice of the health authority of your own country comes first. Somebody must also look at the pages again each year, because such advice changes.
 :::
 
 ::: hint exr:sun-four-backs

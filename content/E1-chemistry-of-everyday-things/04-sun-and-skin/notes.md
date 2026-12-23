@@ -28,4 +28,4 @@ No statement of this chapter has a formal proof in Lean. Its sums are a line of 
 
 1. The number on the bottle is true for a film that hardly anybody wears. Should a bottle have the number for the amount that people do use? Who would gain, and who would lose?
 2. A cream could be sold with a spoon. Would this help more than a higher number? How would you find out?
-3. One thing to show: two sheets of clear foil and a felt pen. The speaker covers one sheet with ink and leaves one tenth of it free. Held against a lamp in the ceiling, the free strip is what everybody sees. Nobody needs glasses for this, nothing goes on the skin, and the foils go back into the folder for the next talk.
+3. One thing to show: two sheets of clear foil and a felt pen. The speaker covers one sheet with ink and leaves one tenth of it free. Then the speaker stands with both feet on the floor and holds the foils up in front of a white wall, away from any lamp. The free strip is what everybody sees. Nobody needs glasses for this, nothing goes on the skin, and the foils go back into the folder for the next talk.
