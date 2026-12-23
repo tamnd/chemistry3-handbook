@@ -1,0 +1,37 @@
+# S2, chapter 4. The child moves a red line to the place where the mountain of ice ends, and then pulls the sheet of paper away. Nine of
+# ten parts of the area hide under the water. The still picture is figs/S2/s2-04-iceberg-lift-the-sheet.py.
+inputs:
+  - key: guess
+    label: {en: "Move the red line: here it ends", vi: "Kéo vạch đỏ: núi băng hết ở đây"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: pull
+    label: {en: "Pull the sheet away", vi: "Kéo tờ giấy ra"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+say:
+  guess:
+    en: "The sheet covers the water. Move the red line to the place where the mountain ends. Then pull the sheet away."
+    vi: "Tờ giấy che phần nước. Hãy kéo vạch đỏ đến chỗ em nghĩ núi băng kết thúc. Rồi kéo tờ giấy ra."
+  more:
+    en: "Look, so much ice hides! It goes deeper than your line. Many people think that it is less."
+    vi: "Nhìn kìa, bao nhiêu băng ẩn dưới nước! Nó sâu hơn vạch của em. Nhiều người cũng đoán ít hơn."
+  right:
+    en: "Your line is at the end of the ice. Most of the mountain hides under the water."
+    vi: "Vạch của em nằm đúng chỗ băng kết thúc. Phần lớn núi băng ẩn dưới nước."
+  less:
+    en: "The ice ends before your line. Under it there is deep water. The mountain floats."
+    vi: "Băng kết thúc trước vạch của em. Bên dưới là nước sâu. Núi băng nổi."
+checks:
+  - in: {guess: 1, pull: 0}
+    out: {open: 0, say: guess}
+  - in: {guess: 2, pull: 1}
+    out: {open: 1, say: more}
+  - in: {guess: 5, pull: 1}
+    out: {open: 1, say: right}
+  - in: {guess: 6, pull: 1}
+    out: {open: 1, say: less}
