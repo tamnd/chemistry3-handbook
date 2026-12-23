@@ -1,7 +1,7 @@
 ---
 title: Vì sao nguyên tử không sụp vào trong
 source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/index.md
-source_hash: 0825c893
+source_hash: d9fd3f35
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Vậy thì cái chảo phải biến mất trước khi bạn đọc xong chữ 
 Hoá học lượng tử bắt đầu từ đây, và nó bắt đầu mà không cần phương trình nào khó. Bạn cần hai khoản năng lượng và một tổng. Đến cuối chương, bạn sẽ có kích thước của một nguyên tử và năng lượng giữ nó lại với nhau, cả hai đều tính bằng bút chì. Rồi bạn làm như thế cho những nguyên tử mà bạn sẽ không bao giờ thấy đựng trong lọ. @fig:col-three-views cho thấy ta đang đi tìm điều gì.
 
 ::: figure fig:col-three-views {fig=q1-01-three-views-hydrogen width=1}
-Hydrogen qua ba góc nhìn. Trong quả bóng bay là một chất khí nhẹ, để bao lâu cũng vẫn còn. Ở mức các hạt, electron là một đám mây quanh hạt nhân, nhỏ đến mức mắt không thể thấy. Trên trang giấy là tổng của hai khoản, và tổng ấy có một điểm thấp nhất.
+Hydrogen qua ba góc nhìn. Trong quả bóng bay là một chất khí nhẹ, để bao lâu cũng vẫn còn. Ở mức các hạt, electron là một đám mây quanh hạt nhân, nhỏ đến mức mắt không thể thấy. Trên trang giấy là tổng của hai khoản, và tổng ấy có một điểm thấp nhất. Hydrogen cháy được, nên bóng bay thật thì bơm helium.
 :::
 
 ## Mục tiêu
