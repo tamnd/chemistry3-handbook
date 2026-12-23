@@ -1,0 +1,39 @@
+# P4, chapter 14. One minute of run 1 of data/P4/bz-cell (CC BY 4.0). The reader moves a level and counts where the voltage goes up
+# through it. The still picture is figs/P4/p4-14-count-the-rounds.py: 650 mV.
+inputs:
+  - key: level
+    label: {en: "Level (mV)", vi: "Mức (mV)"}
+    min: 570
+    max: 730
+    step: 10
+    start: 650
+readout:
+  - key: n
+    label: {en: "Crossings upwards", vi: "Số lần đi lên qua mức"}
+    digits: 0
+  - key: period
+    label: {en: "Mean time from one to the next (s)", vi: "Thời gian trung bình giữa hai lần (s)"}
+    digits: 2
+say:
+  good:
+    en: "Twelve crossings. Over a wide range the level does not matter."
+    vi: "Mười hai lần. Trong một khoảng rộng, chọn mức nào cũng được."
+  low:
+    en: "Too near the lows. One round of the minute is missing."
+    vi: "Quá gần các đáy. Thiếu mất một vòng trong phút này."
+  peaks:
+    en: "Too near the peaks. Only the highest ones count, and the period is wrong."
+    vi: "Quá gần các đỉnh. Chỉ những đỉnh cao nhất được đếm, và chu kỳ sai."
+  none:
+    en: "The curve never goes up through this level."
+    vi: "Đường ghi không lần nào đi lên qua mức này."
+# The numbers come from the crossings of data/P4/bz-cell/extract/signals.csv, found in Python.
+checks:
+  - in: {level: 600}
+    out: {n: 11, period: 5.21115384615, say: low}
+  - in: {level: 650}
+    out: {n: 12, period: 5.18660698357, say: good}
+  - in: {level: 720}
+    out: {n: 4, period: 15.5550865801, say: peaks}
+  - in: {level: 730}
+    out: {n: 0, period: 0, say: none}
