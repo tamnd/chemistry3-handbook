@@ -42,7 +42,7 @@ The two sizes lie far apart, one above the charge of the nucleus and one near 1.
 Split the pair yourself in @fig:hli-split-the-pair. The energy falls at first, whichever way you pull. Too large a split costs again.
 
 ::: figure fig:hli-split-the-pair {fig=q1-08-split-the-pair width=0.97 interactive=split-the-pair}
-The energy against the split of the two sizes, left for helium and right for H⁻. The dashed line on the right is a hydrogen atom with the second electron far away. On the web page you pull the two sizes apart. Computed.
+The energy against the split $(a - b)/(a + b)$ of the two sizes, left for helium and right for H⁻. Each split has its best mean size. The dashed line on the right is a hydrogen atom with the second electron far away. On the web page you pull the two sizes apart. Computed.
 :::
 
 With any function that depends only on the two distances $r_1$ and $r_2$, however clever, helium stops at $-2.8790$ hartree. That is 0.67 eV above the goal. In and out is less than half of the story.
@@ -125,7 +125,7 @@ Give a hydrogen atom a second electron. The ion H⁻ has the same formula as hel
 The ion H⁻ with four functions. The line in the middle is a hydrogen atom with a free electron. Only what lies below it is an ion. Computed.
 :::
 
-For helium the correlation was a small correction. For H⁻ it decides about yes and no. The reason is in the sizes. One proton cannot hold two electrons in one tight cloud, because the push is nearly as strong as the pull. But it can hold one of them tightly, almost as in a hydrogen atom (1.039), and the other one far out and loosely (0.283). The loose one is out there, and it sees an atom that is neutral. What holds it then? The atom leans a little when a charge is near, and the inner cloud makes room on the side where the outer electron is. Chapter 9 computes how soft an atom is.
+For helium the correlation was a small correction. For H⁻ it decides about yes and no. The reason is in the sizes. One proton cannot hold two electrons in one tight cloud. In the cloud with one size the pull gives each electron 0.688 hartree. An electron that leaves takes the push with it, 0.430 hartree, so the push eats five eighths of the pull. In helium it eats less than a third. What is left for H⁻, 0.258 hartree, hardly pays for the motion of that electron, 0.236. But the proton can hold one of them tightly, almost as in a hydrogen atom (1.039), and the other one far out and loosely (0.283). The loose one is out there, and it sees an atom that is neutral. What holds it then? Two things. Its cloud reaches into the inner one, and there it feels the pull of the proton. This is enough for the function with two sizes. And the atom leans a little when a charge is near, and the inner cloud makes room on the side where the outer electron is. Chapter 9 computes how soft an atom is.
 
 This ion has one bound state and no other one [@milosevic2016]. A push or a light with a little more than 0.75 eV, and it is a hydrogen atom again.
 

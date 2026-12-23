@@ -21,9 +21,9 @@ Only the price of helium is measured. The other eight come from a complete theor
 
 **Your work.**
 
-1. **Make it a line.** For one electron the price is $13.606\ \mathrm{eV} \times Z^2$. So take the root, $\sqrt{I/13.606\ \mathrm{eV}}$, and draw it against $Z$.
+1. **Make it a line.** For one electron the price is $13.6057\ \mathrm{eV} \times Z^2$. So take the root, $\sqrt{I/13.6057\ \mathrm{eV}}$, and draw it against $Z$.
 2. **Read the line.** Find its slope between Li⁺ and O⁶⁺. Where does it cut the axis of $Z$?
-3. **Take the formula away.** Compute $\left[\left(Z - \tfrac5{16}\right)^2 - \tfrac12Z^2\right] \times 27.2114$ eV for each ion, and subtract it from the table.
+3. **Take the formula away.** Compute $\left[\left(Z - \tfrac5{16}\right)^2 - \tfrac12Z^2\right] \times 27.21138$ eV for each ion, and subtract it from the table.
 4. **Draw the rest.** Put it against $Z$. Where is it flat, and where does it leave the flat part?
 5. **Take the one electron as a witness.** The prices of the *second* electron are 54.418 (He⁺), 122.454 (Li²⁺), 489.993 (C⁵⁺), 871.410 (O⁷⁺), 1362.199 (Ne⁹⁺) and 5469.864 eV (Ca¹⁹⁺). Subtract $13.6057\ \mathrm{eV} \times Z^2$ from them. There is no partner here. What is this rest?
 6. **A second look.** What does the formula say for $Z = 1$?
@@ -40,7 +40,7 @@ Do your own work first. These are our numbers.
 
 - **The roots.** 1.344, 2.358, 3.363, 4.366, 5.368, 6.370, 7.372, 9.375 and 19.416.
 - **The line.** The slope between Li⁺ and O⁶⁺ is 1.003. The line cuts the axis near $Z = 0.65$. So the first electron costs about as much as in an atom with one electron and with 0.63 to 0.65 of a proton less.
-- **Is that $\tfrac5{16}$?** It is twice as much, $\tfrac58 = 0.625$. For large $Z$ @eq:hli-row is close to $\tfrac12\left(Z - \tfrac58\right)^2$: multiply both out, and the first two terms agree. So the table knows the fraction. It shows it doubled, because one electron leaves and the *other one* shrinks.
+- **Is that $\tfrac5{16}$?** It is twice as much, $\tfrac58 = 0.625$. For large $Z$ @eq:hli-row is close to $\tfrac12\left(Z - \tfrac58\right)^2$: multiply both out, and the first two terms agree. So the table knows the fraction. It shows it doubled, because the push belongs to the pair. In the size each electron has half of it, and the electron that leaves takes the whole push with it (@sec:hli-not-the-nucleus).
 - **The rest.** 1.52, 1.55, 1.58, 1.61, 1.67, 1.78, 1.96, 2.65 and 24.07 eV.
 - **The witness.** −0.005, 0.003, 0.19, 0.65, 1.63 and 27.6 eV. The first number is below zero, because the nucleus of helium moves a little.
 - **The second look.** −0.74 eV. By the formula H⁻ does not hold its second electron. With a rest of 1.52 eV it does.

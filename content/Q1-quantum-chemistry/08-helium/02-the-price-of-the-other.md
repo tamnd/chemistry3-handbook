@@ -70,7 +70,7 @@ The first area is what a point charge in the middle would cost. The other two ar
 The area that gives five eighths. The upper curve would be a point charge in the middle, with the area 1. The lower one is the cloud, with the area $\tfrac58$. Computed.
 :::
 
-For helium with $\zeta = 2$ the push costs 1.25 hartree, and that is 34.0 eV. What does this number stand for? Two point charges have this energy when they are 0.8 bohr or 42 pm apart. The densest shell of the cloud is at 26 pm. So the two electrons cost as much as if they stayed on nearly opposite sides of the atom. But do not take this as a picture of where they are. In this function each electron is anywhere, and it does not care where the other one is.
+For helium with $\zeta = 2$ the push costs 1.25 hartree, and that is 34.0 eV. What does this number stand for? Two point charges have this energy when they are 0.8 bohr or 42 pm apart. The densest shell of the cloud is at 26.5 pm. So the two electrons cost as much as if they stayed on nearly opposite sides of the atom. But do not take this as a picture of where they are. In this function each electron is anywhere, and it does not care where the other one is.
 
 ::: example ex:hli-first-order (The first step)
 *Helium without the push has $-4$ hartree. Add the average push.*

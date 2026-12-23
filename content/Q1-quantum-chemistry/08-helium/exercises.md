@@ -138,7 +138,7 @@ The rest in @ex:hli-row-of-ions is flat first and then grows. Try $R = u + wZ^4$
 
 - *(a)* Use He and Ca¹⁸⁺ to find $u$ and $w$.
 - *(b)* What does your formula say for C⁴⁺, O⁶⁺ and Ne⁸⁺? Compare.
-- *(c)* A fast electron in 1s has an energy of motion that relativity changes by about $\tfrac14\alpha^2Z^2$ of $\tfrac12Z^2$ hartree, with $\alpha = \tfrac1{137}$. Turn this into a number $w$, in eV. Is it the same as yours?
+- *(c)* For a fast electron in 1s relativity makes the level lower. The change is about $\tfrac14\alpha^2Z^2$ of its energy $\tfrac12Z^2$ hartree, with $\alpha = \tfrac1{137}$. Turn this into a number $w$, in eV. Is it the same as yours?
 - *(d)* Which of the two numbers would you use for an ion with 50 protons? Would you trust the formula there?
 :::
 
@@ -153,5 +153,5 @@ The light of a lamp with helium has two sets of lines (@fig:hli-problem-helium-t
 :::
 
 ::: figure fig:hli-problem-helium-tunes {fig=q1-08-problem-helium-tunes width=0.97}
-For @exr:hli-two-lamps-in-one. The strong lines of helium in the light that we see, in three rows. Computed from the levels [@kramida2024]. The heights say nothing about how bright a line is.
+For @exr:hli-two-lamps-in-one. Some strong lines of helium in the light that we see, in three rows. Computed from the levels [@kramida2024]. The heights say nothing about how bright a line is.
 :::

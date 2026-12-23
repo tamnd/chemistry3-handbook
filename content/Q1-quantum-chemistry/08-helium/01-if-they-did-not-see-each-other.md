@@ -81,7 +81,7 @@ Say it with chances. If $\Psi$ were a product, then a look at electron 1 would t
 "No formula" does not mean "no solution". The equation has an exact lowest energy, and you can compute it as sharply as you like. Our 50 terms give $-2.903724$ hartree, and more terms change only the digits behind it. What is missing is a short way, one line that you can write on a page. So the rest of the chapter does not look for the line. It asks a better question: how near do you get with one idea, with two, and with three?
 
 ::: check chk:hli-parting
-1. Which of the three problems in @fig:hli-check-parting falls apart into two easy ones as it stands? Which one does so after a clever choice of the two places?
+1. Which of the three problems in @fig:hli-check-parting fall apart into two easy ones as they stand? Which one does so after a clever choice of the two places?
 2. Leave the push out for Li⁺, which has a nucleus with three protons and two electrons. What is its energy in hartree?
 3. A friend says: "Helium without the push has $-108.85$ eV, that is lower than the real value, so the principle of Chapter 7 is wrong." What did he miss?
 4. In @fig:hli-two-pulls-one-push the motion got *cheaper* when the push came in. What does this say about the size of the cloud?
