@@ -49,4 +49,4 @@ Mỗi phần có 200 mL, thiosulfate có 0,0250 mol/L, và con sông có 18,0 °
 
 :::
 
-**So sánh.** Với cái chai này và thứ thiosulfate này, một mililít là một miligam trong một lít: 7,92, 8,86 và 8,02 mg/L. Chai 2 có một lỗi đã biết, và lỗi ấy đã được ghi lại. Lỗi ấy đẩy con số về đúng phía mà con số đã lệch. Vì vậy có thể bỏ nó ra, và bản báo cáo nói rõ: "Chai 2 có bong bóng khí và không được dùng." Nếu không ai thấy bong bóng nào thì con số 8,86 phải ở lại, dù nó gây bực mình đến đâu. Trung bình của hai chai kia là 7,97 mg/L, và đó là 84 phần trăm của mức bão hoà.
+**So sánh.** Với cái chai này và thứ thiosulfate này, một mililít là một miligam trong một lít: 7,92; 8,86 và 8,02 mg/L. Chai 2 có một lỗi đã biết, và lỗi ấy đã được ghi lại. Lỗi ấy đẩy con số về đúng phía mà con số đã lệch. Vì vậy có thể bỏ nó ra, và bản báo cáo nói rõ: "Chai 2 có bong bóng khí và không được dùng." Nếu không ai thấy bong bóng nào thì con số 8,86 phải ở lại, dù nó gây bực mình đến đâu. Trung bình của hai chai kia là 7,97 mg/L, và đó là 84 phần trăm của mức bão hoà.
