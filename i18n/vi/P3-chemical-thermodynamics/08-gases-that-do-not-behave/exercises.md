@@ -136,7 +136,7 @@ Cho @exr:fug-judge-two-equations. Carbon dioxide ở 48,1 °C: các giá trị �
 ::: exercise exr:fug-lever-in-the-tube {level=3 kind=data}
 Lấy bảng của Andrews trong @fig:fug-andrews-table.
 
-1. Dùng các thể tích ở hai góc, 220,3 và 38,5, để tính xem ở mỗi số đọc nằm giữa chúng, bao nhiêu phần là chất lỏng.
+1. Dùng các thể tích ở hai góc, 220,3 và 38,5, để tính xem ở mỗi số đo nằm giữa chúng, bao nhiêu phần là chất lỏng.
 2. *Ranh giới ở đâu?* Hãy vẽ nó quanh carbon dioxide. Trên cả đoạn nằm ngang, áp kế chỉ khoảng 48,6 bar, và thể tích mol giảm từ 0,293 xuống 0,0526 L. Bao nhiêu công đi qua ranh giới, và theo chiều nào?
 3. Nhiệt cũng đi qua. Ở gần 13 °C, áp suất sôi tăng 1,18 bar cho mỗi kelvin. Tìm nhiệt bằng phương trình Clapeyron, mà Chương 9 sẽ dẫn ra, $\mathrm{d}p/\mathrm{d}T = \Delta H/(T\,\Delta V)$. Nó đi theo chiều nào, và trong bộ dụng cụ của ông, cái gì mang nó đi?
 4. $U$ của một mol thay đổi bao nhiêu?

@@ -1,0 +1,15 @@
+id: methyl-butanoate
+name: methyl butanoate
+formula: C5H10O2
+charge: 0
+smiles: "CCCC(=O)OC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.227, -0.429]
+    - [-1.361, 0.071]
+    - [-0.495, -0.429]
+    - [0.371, 0.071]
+    - [0.371, 1.071]
+    - [1.237, -0.429]
+    - [2.103, 0.071]

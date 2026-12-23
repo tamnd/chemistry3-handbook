@@ -1,0 +1,15 @@
+key: gross2007
+type: article
+authors: [Ray A. Gross Jr.]
+title: "A Method for Analyzing A + 2 Isotope Patterns for Use in Undergraduate Organic Courses"
+journal: Journal of Chemical Education
+volume: 84
+number: 6
+pages: "987"
+year: 2007
+doi: 10.1021/ed084p987
+url: https://doi.org/10.1021/ed084p987
+open: false
+note: Known only from the abstract. The paper was not opened.
+uses:
+  A2/03: "A method for groups of peaks at A+2, written for undergraduates."
