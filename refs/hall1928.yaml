@@ -1,0 +1,13 @@
+key: hall1928
+type: chapter
+authors: [R. E. Hall, M. S. Sherrill]
+title: "Freezing-point lowerings of aqueous solutions"
+booktitle: "International Critical Tables of Numerical Data, Physics, Chemistry and Technology, Volume IV"
+publisher: McGraw-Hill
+year: 1928
+pages: "254-263"
+url: https://archive.org/details/international-critical-tables_1928_4
+open: true
+note: "Freezing points and lowest points of nine solutes, and the solubility of salt from page 235 of the same volume, are in data/P3/freezing-lowerings-1928."
+uses:
+  P3/11: "How far salt, sugar and seven other solutes lower the freezing point, and the lowest points of four salts."

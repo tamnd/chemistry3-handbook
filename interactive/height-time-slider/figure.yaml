@@ -1,0 +1,39 @@
+# P4, chapter 8. The reader moves the height of a pass and reads the half-life of a step of one molecule at three temperatures. The law is
+# k = (kB T/h) exp(-G/(R T)), and the half-life is ln 2/k. The still picture is figs/P4/p4-08-height-time-slider.py.
+inputs:
+  - key: g
+    label: {en: "Height ΔG‡ (kJ/mol)", vi: "Độ cao ΔG‡ (kJ/mol)"}
+    min: 60
+    max: 120
+    step: 1
+    start: 95
+readout:
+  - key: cold
+    label: {en: "Half-life at 0 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 0 °C, số mũ của mười (giây)"}
+    digits: 1
+  - key: room
+    label: {en: "Half-life at 25 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 25 °C, số mũ của mười (giây)"}
+    digits: 1
+  - key: hot
+    label: {en: "Half-life at 100 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 100 °C, số mũ của mười (giây)"}
+    digits: 1
+say:
+  blink:
+    en: "At 25 °C half of it is gone in less than a second. Move the height up by 6 kJ/mol and watch the time."
+    vi: "Ở 25 °C, một nửa đã mất trong chưa đến một giây. Hãy nâng độ cao thêm 6 kJ/mol và xem thời gian."
+  clock:
+    en: "At 25 °C you can follow this with a clock. Each 5.7 kJ/mol makes it ten times slower."
+    vi: "Ở 25 °C, bạn có thể theo dõi bằng đồng hồ. Cứ thêm 5,7 kJ/mol thì chậm đi mười lần."
+  calendar:
+    en: "At 25 °C you need a calendar. At 100 °C the same step is much faster: compare the two lines."
+    vi: "Ở 25 °C, bạn cần một cuốn lịch. Ở 100 °C, cùng bước này nhanh hơn nhiều: hãy so hai đường."
+# By hand at 95 kJ/mol and 25 °C: kB T/h = 6.2124e12 per second, exp(-38.324) = 2.27e-17, k = 1.41e-4 per second, half-life 4.9e3 s.
+checks:
+  - in: {g: 80}
+    out: {cold: 2.38374677312, room: 1.06295702055, hot: -1.85146741765, say: clock}
+  - in: {g: 95}
+    out: {cold: 5.25214985503, room: 3.69084332551, hot: 0.248235923695, say: clock}
+  - in: {g: 110}
+    out: {cold: 8.12055293693, room: 6.31872963047, hot: 2.34793926504, say: calendar}
+  - in: {g: 120}
+    out: {cold: 10.0328216582, room: 8.07065383377, hot: 3.7477414926, say: calendar}

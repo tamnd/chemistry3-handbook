@@ -142,6 +142,16 @@
   dim: L^-1
   unit: 1/cm
   home: A1/10-colour-and-concentration
+- symbol: S
+  name: slope of an electrode
+  dim: M L^2 T^-3 I^-1
+  unit: mV
+  home: A1/12-electrodes-in-use
+- symbol: \mathrm{pH}_0
+  name: pH at which an electrode gives no voltage
+  dim: 1
+  unit: 1
+  home: A1/12-electrodes-in-use
 - symbol: c_0
   name: concentration of the analyte before the titration
   dim: N L^-3
