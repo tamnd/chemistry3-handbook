@@ -1,0 +1,14 @@
+key: smoluchowski1918
+type: article
+authors: [Marian von Smoluchowski]
+title: Versuch einer mathematischen Theorie der Koagulationskinetik kolloider Lösungen
+journal: Zeitschrift für Physikalische Chemie
+volume: 92U
+number: 1
+year: 1918
+pages: 129-168
+doi: 10.1515/zpch-1918-9209
+open: false
+note: "How fast grains in water clump, with the stream to a ball. We read the summary of the paper at OpenAlex, not the paper."
+uses:
+  P4/12: "The stream to a ball, and what its author thought of chemical reactions. We read the summary only."
