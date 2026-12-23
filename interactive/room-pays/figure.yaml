@@ -1,0 +1,56 @@
+# P3, chapter 6. One mole changes at constant temperature and pressure. The entropy of the room is -dH/T, and -T times the sum is dG = dH - T dS.
+# The still picture is figs/P3/p3-06-room-pays.py. At the start stands the cold bag with rounded numbers.
+inputs:
+  - key: h
+    label: {en: "ΔH of the system, kJ", vi: "ΔH của hệ, kJ"}
+    min: -60
+    max: 60
+    step: 1
+    start: 26
+  - key: s
+    label: {en: "ΔS of the system, J/K", vi: "ΔS của hệ, J/K"}
+    min: -150
+    max: 150
+    step: 1
+    start: 109
+  - key: t
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 250
+    max: 400
+    step: 1
+    start: 298
+readout:
+  - key: room
+    label: {en: "ΔS of the room, J/K", vi: "ΔS của căn phòng, J/K"}
+    digits: 1
+  - key: sum
+    label: {en: "Sum of both, J/K", vi: "Tổng của cả hai, J/K"}
+    digits: 1
+  - key: g
+    label: {en: "ΔG, kJ", vi: "ΔG, kJ"}
+    digits: 1
+say:
+  level:
+    en: "The sum is almost zero. The change and its way back are nearly in balance, as with ice and water at 0 °C."
+    vi: "Tổng gần bằng không. Biến đổi và chiều ngược lại gần cân bằng, như nước đá và nước ở 0 °C."
+  stays:
+    en: "The sum is below zero and ΔG is above zero. This change does not run by itself. The way back does."
+    vi: "Tổng nhỏ hơn không và ΔG lớn hơn không. Biến đổi này không tự xảy ra. Chiều ngược lại thì có."
+  cold:
+    en: "The system takes heat, and the room loses entropy. The system gains more than the room loses, so the change can run."
+    vi: "Hệ lấy nhiệt, và căn phòng mất entropy. Hệ được nhiều hơn phần căn phòng mất, nên biến đổi có thể xảy ra."
+  runs:
+    en: "The system gives heat, and the room gains entropy. The sum is above zero, so the change can run."
+    vi: "Hệ toả nhiệt, và căn phòng được thêm entropy. Tổng lớn hơn không, nên biến đổi có thể xảy ra."
+# By hand: 26 kJ at 298 K take 26000/298 = 87.25 J/K from the room, 109 - 87.25 = 21.75 J/K, times -298 K is -6.482 kJ.
+checks:
+  - in: {h: 26, s: 109, t: 298}
+    out: {room: -87.2483221477, sum: 21.7516778523, g: -6.4820000000, say: cold}
+  - in: {h: 44, s: 119, t: 298}
+    out: {room: -147.6510067114, sum: -28.6510067114, g: 8.5380000000, say: stays}
+  - in: {h: 6, s: 22, t: 273}
+    out: {room: -21.9780219780, sum: 0.0219780220, g: -0.0060000000, say: level}
+  - in: {h: -60, s: -140, t: 298}
+    out: {room: 201.3422818792, sum: 61.3422818792, g: -18.2800000000, say: runs}
+  - in: {h: -20, s: -100, t: 330}
+    out: {room: 60.6060606061, sum: -39.3939393939, g: 13.0000000000, say: stays}

@@ -37,13 +37,13 @@ And a multiplication by one changes nothing. That is the whole method. To change
 
 ::: derivation der:uni-gas-constant (Four values of the gas constant) {lean="none: arithmetic with units"}
 Begin with the first book. The joule stands on top, so it must stand below in the factor:
-$$ 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{L\,bar}}{100\,\mathrm{J}} = 0.08314\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}}. $$
+$$ \qty{8.314}{}\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{L\,bar}}{100\,\mathrm{J}} = \qty{0.08314}{}\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}}. $$
 
 From the bar to the torr. Both 101,325 Pa and 760 Torr are the same pressure, and a bar is 100,000 Pa:
-$$ 0.08314\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}} \times \frac{100{,}000\,\mathrm{Pa}}{1\,\mathrm{bar}} \times \frac{760\,\mathrm{Torr}}{101{,}325\,\mathrm{Pa}} = 62.36\,\frac{\mathrm{L\,Torr}}{\mathrm{mol\,K}}. $$
+$$ \qty{0.08314}{}\,\frac{\mathrm{L\,bar}}{\mathrm{mol\,K}} \times \frac{\qty{100000}{}\,\mathrm{Pa}}{1\,\mathrm{bar}} \times \frac{760\,\mathrm{Torr}}{\qty{101325}{}\,\mathrm{Pa}} = \qty{62.36}{}\,\frac{\mathrm{L\,Torr}}{\mathrm{mol\,K}}. $$
 
 And from the joule to the calorie:
-$$ 8.314\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{cal}}{4.184\,\mathrm{J}} = 1.987\,\frac{\mathrm{cal}}{\mathrm{mol\,K}}. $$
+$$ \qty{8.314}{}\,\frac{\mathrm{J}}{\mathrm{mol\,K}} \times \frac{1\,\mathrm{cal}}{\qty{4.184}{}\,\mathrm{J}} = \qty{1.987}{}\,\frac{\mathrm{cal}}{\mathrm{mol\,K}}. $$
 All four books are right. They have one quantity in four units.
 :::
 
@@ -71,7 +71,7 @@ People who study the air count molecules in a cubic centimetre. People who study
 *Nitric oxide and ozone react in the air,* $\ce{NO + O3 -> NO2 + O2}$*. At 298 K the rate constant is* $k = 1.8 \times 10^{-14}$ *cm³/(molecule s) [@atkinson2004, page 1574]. What is it in L/(mol s)?*
 
 Two units have to go. The molecule stands below the line, and the mole must come to its place. Avogadro's constant says that $6.022 \times 10^{23}$ molecules are one mole. The cubic centimetre stands on top, and 1000 of them are one litre:
-$$ k = 1.8 \times 10^{-14}\,\frac{\mathrm{cm^3}}{\mathrm{molecule\ s}} \times \frac{6.022 \times 10^{23}\,\mathrm{molecules}}{1\,\mathrm{mol}} \times \frac{1\,\mathrm{L}}{1000\,\mathrm{cm^3}} = 1.1 \times 10^{7}\,\frac{\mathrm{L}}{\mathrm{mol\ s}}. $$
+$$ k = \qty{1.8}{} \times 10^{-14}\,\frac{\mathrm{cm^3}}{\text{molecule}\ \mathrm{s}} \times \frac{\qty{6.022}{} \times 10^{23}\,\text{molecules}}{1\,\mathrm{mol}} \times \frac{1\,\mathrm{L}}{1000\,\mathrm{cm^3}} = \qty{1.1}{} \times 10^{7}\,\frac{\mathrm{L}}{\mathrm{mol\ s}}. $$
 
 *Test:* The number has grown by a factor of $6 \times 10^{20}$. Is that possible? A mole is far more than a molecule, so a constant "per mole" must be far larger than one "per molecule". A litre is more than a cubic centimetre, and that makes the number a thousand times smaller. Both directions fit.
 :::
@@ -102,7 +102,7 @@ The second sort is easy to overlook, because chemists use it so often. A page on
 *Light of 500 nm is green. Which energy do its photons carry, for a mole of them?*
 
 The law is $E = hc/\lambda$ for one photon (@sec:light-comes-in-packets). With $h = 6.626 \times 10^{-34}$ J s and $c = 2.998 \times 10^{8}$ m/s:
-$$ \frac{hc}{\lambda} \times N_\mathrm{A} = \frac{6.626 \times 10^{-34}\,\mathrm{J\,s} \times 2.998 \times 10^{8}\,\mathrm{m/s}}{500 \times 10^{-9}\,\mathrm{m}} \times \frac{6.022 \times 10^{23}}{1\,\mathrm{mol}} = 2.39 \times 10^{5}\,\mathrm{\frac{J}{mol}}. $$
+$$ \frac{hc}{\lambda} \times N_\mathrm{A} = \frac{\qty{6.626}{} \times 10^{-34}\,\mathrm{J\,s} \times \qty{2.998}{} \times 10^{8}\,\mathrm{m/s}}{500 \times 10^{-9}\,\mathrm{m}} \times \frac{\qty{6.022}{} \times 10^{23}}{1\,\mathrm{mol}} = \qty{2.39}{} \times 10^{5}\,\mathrm{\frac{J}{mol}}. $$
 That is 239 kJ/mol. The metres cancel, and so do the seconds. The factor "nano" was put in as $10^{-9}$, because the speed of light has a metre and not a nanometre.
 
 *Test:* To break one mole of bonds between chlorine atoms takes 243 kJ (@sec:breaking-costs-making-pays). So green light is near this size, and blue light goes above it. A size of 239 J/mol or of 239,000 kJ/mol would fit nothing that light does.
