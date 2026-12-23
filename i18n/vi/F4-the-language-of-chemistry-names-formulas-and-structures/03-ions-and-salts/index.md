@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:sal-opening {fig=f4-03-opening-iron-tablet width=1}
-Một viên thuốc và ba khối lượng. Các con số lấy từ một nhãn thật ở Hoa Kì [@dailymed2021]. Cái lọ là hình chúng tôi vẽ, và nhãn hiệu này không có thật.
+Một viên thuốc và ba khối lượng. Các con số lấy từ một nhãn thật ở Hoa Kỳ [@dailymed2021]. Cái lọ là hình chúng tôi vẽ, và nhãn hiệu này không có thật.
 :::
 
 Trong nhà có người thiếu sắt, và bác sĩ dặn: mỗi ngày một viên. Bạn muốn biết trong viên thuốc có gì, và chỉ cần đọc nhãn trên cái lọ đậy kín là biết. @fig:sal-opening cho thấy nhãn ấy ghi gì.

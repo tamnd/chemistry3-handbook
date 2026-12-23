@@ -1,0 +1,15 @@
+key: bhatia2020
+type: article
+authors: [Anand K. Bhatia, William D. Pesnell]
+title: "A Note on the Opacity of the Sun's Atmosphere"
+journal: Atoms
+volume: 8
+number: 3
+year: 2020
+pages: "37"
+doi: 10.3390/atoms8030037
+open: true
+accessed: 2026-12-23
+note: Read as a web page. It says that Wildt suggested in 1939 that the hydrogen ion with two electrons is an important source of the opacity of the sun's atmosphere. Light that sets the second electron free explains the opacity between 4000 and 16,000 Å, and light that is taken by an electron passing a hydrogen atom explains it at longer waves. It prints the simple formula of Ohmura and Ohmura for the first process.
+uses:
+  Q1/08: The hydrogen ion with two electrons in the light of the sun, and the form of the curve in fig:hli-hydride-in-the-sun.

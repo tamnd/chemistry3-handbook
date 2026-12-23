@@ -1,0 +1,15 @@
+key: pdg2024
+type: article
+authors: [S. Navas, Particle Data Group]
+title: Review of Particle Physics
+journal: Physical Review D
+volume: 110
+year: 2024
+pages: "030001"
+doi: 10.1103/PhysRevD.110.030001
+url: https://pdg.lbl.gov
+accessed: 2026-12-23
+open: true
+note: The listing of the muon was read. Its mean life is 2.1969811(22) μs.
+uses:
+  Q1/01: The mean life of the muon and into what it falls apart.
