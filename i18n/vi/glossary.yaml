@@ -4164,3 +4164,18 @@ entries:
     home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: Fock matrix
+    vi: ma trận Fock
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error function
+    vi: hàm sai số
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gaussian function
+    vi: hàm hình chuông
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
