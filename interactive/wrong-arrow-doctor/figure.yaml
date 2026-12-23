@@ -1,0 +1,70 @@
+# O1, chapter 4. The eight drawings of fig:psh-eight-refused and the questions of the account: 1 a pair at the tail and a place at the head,
+# 2 each atom inside its limit, 3 the same number of electrons, 4 the same sum of charges. The reader asks the questions in this order.
+# The still picture is figs/O1/o1-04-eight-arrows-to-refuse.py. The faults are counted by hand.
+inputs:
+  - key: pic
+    label: {en: "The drawing", vi: "Hình"}
+    unit: ""
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: ask
+    label: {en: "The question: 1 tail and head, 2 limit, 3 electrons, 4 charges", vi: "Câu hỏi: 1 đuôi và đầu mũi tên, 2 giới hạn, 3 số electron, 4 điện tích"}
+    unit: ""
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: passed
+    label: {en: "Questions that this drawing passes", vi: "Số câu hỏi mà hình này vượt qua"}
+    unit: ""
+    digits: 0
+say:
+  fine:
+    en: "This question finds no fault. Ask the next one."
+    vi: "Câu hỏi này không tìm thấy lỗi nào. Hãy hỏi câu tiếp theo."
+  late:
+    en: "An earlier question has refused this drawing. Go back and find the first fault."
+    vi: "Một câu hỏi trước đó đã bác bỏ hình này. Hãy quay lại và tìm lỗi đầu tiên."
+  d1:
+    en: "Refused. The tail is at a proton, and a proton has no pair of its own. The pair is at nitrogen, so the arrow must start there."
+    vi: "Bị bác bỏ. Đuôi mũi tên ở một proton, mà proton không có cặp electron riêng. Cặp electron ở nitrogen, nên mũi tên phải bắt đầu từ đó."
+  d2:
+    en: "Refused. The tail is at a carbon atom with an empty place. The pair is at chloride, so the arrow must start there."
+    vi: "Bị bác bỏ. Đuôi mũi tên ở một nguyên tử carbon còn chỗ trống. Cặp electron ở ion chloride, nên mũi tên phải bắt đầu từ đó."
+  d3:
+    en: "Refused. The head is in the empty paper. The pair of the line C-Cl needs a home, and chlorine can hold it."
+    vi: "Bị bác bỏ. Đầu mũi tên chỉ vào chỗ trống trên giấy. Cặp electron của liên kết C-Cl cần một chỗ ở, và chlorine giữ được nó."
+  d4:
+    en: "Refused. The tail is in the empty paper. The pair that can go to the proton is in the double bond."
+    vi: "Bị bác bỏ. Đuôi mũi tên ở chỗ trống trên giấy. Cặp electron có thể đi đến proton nằm ở liên kết đôi."
+  d5:
+    en: "Refused. Nitrogen has four lines. With one more it would have 10 electrons, and there is room for 8."
+    vi: "Bị bác bỏ. Nitrogen đã có bốn liên kết. Thêm một liên kết nữa thì nó có 10 electron, mà chỉ có chỗ cho 8."
+  d6:
+    en: "Refused. Carbon would have five lines, and that is 10 electrons. A second arrow must take the line C-Cl away."
+    vi: "Bị bác bỏ. Carbon sẽ có năm liên kết, tức là 10 electron. Cần mũi tên thứ hai để lấy liên kết C-Cl đi."
+  d7:
+    en: "Refused. There are 22 outer electrons before and 20 after. One pair of chlorine is missing."
+    vi: "Bị bác bỏ. Trước phản ứng có 22 electron lớp ngoài, sau phản ứng chỉ còn 20. Chlorine thiếu một cặp."
+  d8:
+    en: "Refused. The sum of the charges is −1 before and 0 after. The electrons are all there, and chlorine needs its minus sign."
+    vi: "Bị bác bỏ. Tổng điện tích là −1 trước phản ứng và 0 sau phản ứng. Đủ số electron, nhưng chlorine còn thiếu dấu trừ."
+# By hand: HO- has 8 outer electrons and CH3Cl has 14, so 22 before. CH3OH has 14, and chlorine with three pairs has 6, so 20.
+checks:
+  - in: {pic: 1, ask: 1}
+    out: {passed: 0, say: d1}
+  - in: {pic: 3, ask: 2}
+    out: {passed: 0, say: late}
+  - in: {pic: 5, ask: 1}
+    out: {passed: 1, say: fine}
+  - in: {pic: 6, ask: 2}
+    out: {passed: 1, say: d6}
+  - in: {pic: 7, ask: 3}
+    out: {passed: 2, say: d7}
+  - in: {pic: 8, ask: 3}
+    out: {passed: 3, say: fine}
+  - in: {pic: 8, ask: 4}
+    out: {passed: 3, say: d8}

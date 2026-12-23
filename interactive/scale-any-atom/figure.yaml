@@ -1,0 +1,67 @@
+# Q1, chapter 1. The reader chooses the charge and the two partners. The size is a0 / (Z mu) and the energy 13.606 Z^2 mu in eV, with the
+# reduced mass mu in masses of the electron. The still picture is figs/Q1/q1-01-scale-any-atom.py.
+inputs:
+  - key: z
+    label: {en: "Charge of the heavy partner, <var>Z</var>", vi: "Điện tích của hạt nặng, <var>Z</var>"}
+    min: 1
+    max: 20
+    step: 1
+    start: 3
+  - key: light
+    label: {en: "Light partner: 1 electron, 2 muon", vi: "Hạt nhẹ: 1 electron, 2 muon"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: heavy
+    label: {en: "Other partner: 1 positron, 2 nucleus", vi: "Hạt kia: 1 positron, 2 hạt nhân"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: mu
+    label: {en: "Reduced mass, in masses of the electron", vi: "Khối lượng rút gọn, tính theo khối lượng electron"}
+    digits: 2
+  - key: size
+    label: {en: "Size", vi: "Kích thước"}
+    unit: "pm"
+    digits: 3
+  - key: hold
+    label: {en: "Energy that sets the light partner free", vi: "Năng lượng để bứt hạt nhẹ"}
+    unit: "eV"
+    digits: 1
+say:
+  hydrogen:
+    en: "Hydrogen, the atom from which all others are scaled."
+    vi: "Hydrogen, nguyên tử làm chuẩn để suy ra mọi nguyên tử khác."
+  ion:
+    en: "An ion with one electron. It is Z times smaller than hydrogen and holds its electron Z squared times as strongly."
+    vi: "Một ion còn một electron. Nó nhỏ hơn hydrogen Z lần và giữ electron mạnh gấp Z bình phương lần."
+  muon:
+    en: "A muon and a nucleus. The mass makes the atom small, and here the motion of the nucleus counts."
+    vi: "Một muon và một hạt nhân. Khối lượng làm nguyên tử nhỏ đi, và ở đây chuyển động của hạt nhân cũng đáng kể."
+  positronium:
+    en: "Positronium. Both partners pay the same price, so the atom is twice as large and is held half as strongly."
+    vi: "Positronium. Hai hạt trả cùng một giá, nên nguyên tử lớn gấp đôi và được giữ yếu bằng một nửa."
+  light:
+    en: "A positron and a muon. Now the muon is the heavy partner, and the atom is nearly as large as hydrogen."
+    vi: "Một positron và một muon. Bây giờ muon là hạt nặng, và nguyên tử gần lớn bằng hydrogen."
+  none:
+    en: "A positron has the charge 1 and no other. The formula gives a number, but there is no such atom."
+    vi: "Positron chỉ có điện tích 1. Công thức vẫn cho một con số, nhưng không có nguyên tử như vậy."
+# By hand. Lithium: the nucleus has 7 * 1822.89 = 12 760 masses, so the reduced mass is 0.99992 and the size 52.918 / 3 = 17.641 pm,
+# and the energy is 9 * 13.606 = 122.4 eV. A proton and a muon: 185.8, 0.285 pm and 2528 eV. Positronium: 0.5, 105.835 pm, 6.8 eV.
+checks:
+  - in: {z: 3, light: 1, heavy: 2}
+    out: {mu: 1.00, size: 17.641, hold: 122.4, say: ion}
+  - in: {z: 1, light: 1, heavy: 2}
+    out: {mu: 1.00, size: 52.947, hold: 13.6, say: hydrogen}
+  - in: {z: 1, light: 2, heavy: 2}
+    out: {mu: 185.84, size: 0.285, hold: 2528.5, say: muon}
+  - in: {z: 1, light: 1, heavy: 1}
+    out: {mu: 0.50, size: 105.835, hold: 6.8, say: positronium}
+  - in: {z: 1, light: 2, heavy: 1}
+    out: {mu: 1.00, size: 53.174, hold: 13.5, say: light}
+  - in: {z: 4, light: 1, heavy: 1}
+    out: {mu: 0.50, size: 26.459, hold: 108.8, say: none}
