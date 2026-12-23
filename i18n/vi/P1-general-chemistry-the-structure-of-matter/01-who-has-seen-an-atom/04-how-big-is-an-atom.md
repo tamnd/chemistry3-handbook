@@ -68,7 +68,7 @@ Hai mươi tám nhát. Hình mở đầu chương đã có tám. Nhiều ngườ
 Đến nhát thứ hai mươi chín thì sao? Mẩu giấy sẽ ngắn hơn một nguyên tử. Nguyên tử cũng có những phần bên trong, và Chương 4 của tập sách sẽ mở nó ra. Nhưng một phần của nguyên tử thì không còn là nhôm nữa. Giấy nhôm đã hết.
 
 ::: estimate est:ato-foil-layers (Giấy nhôm nhà bếp dày bao nhiêu nguyên tử?)
-Hãy cân một miếng giấy nhôm. Ta giả sử đó là hình vuông 30 cm x 30 cm nặng 4,0 g. Giấy của bạn có thể dày hơn hay mỏng hơn một chút.
+Hãy cân một miếng giấy nhôm. Ta giả sử đó là hình vuông cạnh 30 cm, nặng 4,0 g. Giấy của bạn có thể dày hơn hay mỏng hơn một chút.
 
 *Độ dày.* Thể tích là $4{,}0/2{,}70 = 1{,}48$ cm³. Chia cho diện tích 900 cm². Giấy dày $1{,}65\times10^{-3}$ cm, tức 16,5 µm.
 
@@ -89,9 +89,9 @@ Lá vàng nhìn từ bên cạnh. Bên trái là cả bề dày 88 nm, chia thà
 
 Có chừng 340 lớp. Như vậy là mỏng, nhưng còn xa mới đến điểm dừng. Dầu đi xa hơn.
 
-Năm 1774, Benjamin Franklin kể lại điều ông thấy trong một ngày gió bên ao Clapham, nay thuộc London. Ông nhỏ một ít dầu xuống mặt nước gợn sóng, "không quá một thìa trà". Sóng quanh đó lặng đi tức thì, và vùng lặng lan rộng đến khi phủ "có lẽ nửa mẫu Anh", trở nên "phẳng như mặt gương" [@franklin1774]. Ông không nói dầu dày bao nhiêu. Ta thì nói được, vì ta biết phải chia cái gì. Một thìa trà chứa chừng 5 mL, còn nửa mẫu Anh là chừng 2000 m². Vậy lớp dầu dày
+Năm 1774, Benjamin Franklin kể lại điều ông thấy trong một ngày gió bên ao Clapham, nay thuộc London. Ông nhỏ một ít dầu xuống mặt nước gợn sóng, "không quá một thìa trà". Sóng quanh đó lặng đi tức thì, và vùng lặng lan rộng đến khi phủ "có lẽ nửa mẫu Anh", trở nên "phẳng như mặt gương" [@franklin1774]. Ông không nói dầu dày bao nhiêu. Ta thì nói được, vì ta biết phải chia cái gì. Một thìa trà chứa chừng 5 mL, còn nửa mẫu Anh là chừng 2000 m². Vậy bề dày của lớp dầu chỉ là
 $$ \frac{5\times10^{-6}\ \text{m}^3}{2000\ \text{m}^2} = \qty{2.5e-9}{}\ \text{m} = \qty{2.5}{}\ \text{nm} $$
-thôi. Chừng đó bằng mười nguyên tử vàng xếp chồng. Phân tử dầu có những mạch dài, chừng 18 nguyên tử carbon nối thành hàng, và một mạch như thế dài khoảng 2 nm. Vậy dầu đã lan ra cho đến khi chỉ còn dày chừng một phân tử, như trong @fig:ato-oil-on-a-pond. Cái thìa, mép vùng lặng, độ đều của lớp dầu, thứ nào cũng chỉ áng chừng. Nhưng cỡ lớn thì đúng, và nó đã nằm sẵn trên mặt ao từ năm 1774.
+Chừng đó bằng mười nguyên tử vàng xếp chồng. Phân tử dầu có những mạch dài, chừng 18 nguyên tử carbon nối thành hàng, và một mạch như thế dài khoảng 2 nm. Vậy dầu đã lan ra cho đến khi chỉ còn dày chừng một phân tử, như trong @fig:ato-oil-on-a-pond. Cái thìa, mép vùng lặng, độ đều của lớp dầu, thứ nào cũng chỉ áng chừng. Nhưng cỡ lớn thì đúng, và nó đã nằm sẵn trên mặt ao từ năm 1774.
 
 ::: figure fig:ato-oil-on-a-pond {fig=p1-01-oil-on-a-pond width=1}
 Một thìa dầu trên mặt ao. Nửa mẫu Anh là một vùng tròn rộng chừng 50 m. Nhìn từ bên cạnh, lớp dầu là một hàng phân tử. Mỗi phân tử được vẽ với một mạch gấp khúc và một đầu tròn bám vào nước. Phân tử dầu ăn thật có ba mạch như thế.

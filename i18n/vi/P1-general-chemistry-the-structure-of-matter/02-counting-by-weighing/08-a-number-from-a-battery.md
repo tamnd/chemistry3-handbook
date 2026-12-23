@@ -148,7 +148,7 @@ Chưa có bạn đọc nào gửi kết quả về. Đây là những nguyên nh
 - **Con số của bạn chừng 12 lần $10^{23}$.** Hai dây bị nối ngược, và trong ống là oxygen, thể tích chỉ bằng một nửa. Hãy tháo pin, xả ống bên cửa sổ, rồi nối dây như ở bước 7.
 - **Đồng hồ đo không hiện gì.** Có cái kẹp không chạm vào than chì, hoặc cầu chì của đồng hồ đã đứt. Hãy cắm lại vào lỗ 10 A và xem có dòng điện không.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Bỏ thể tích của đầu ống ra khỏi phép tính. Con số của bạn xê dịch về phía nào, và bao nhiêu?
 - Chạy ở 80 mA rồi ở 50 mA, vào hai ngày khác nhau. Dòng điện làm thay đổi con số của bạn, hay chỉ làm thay đổi thời gian?

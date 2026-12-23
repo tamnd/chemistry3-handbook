@@ -68,6 +68,6 @@ Hãy gấp sách lại và trả lời vào ngày mai. Câu nào không nhớ ra
 1. Khối lượng trong hai hợp chất tỉ lệ 1 với 2. Điều đó nói gì về nguyên tử, và còn để ngỏ điều gì? (@sec:whole-numbers-of-something)
 2. Số cú va từ bên trái nhiều bằng số cú va từ bên phải. Vì sao hạt vẫn chuyển động? (@sec:grains-that-never-rest)
 3. Làm thế nào để cân một phân tử không khí bằng nhựa cây và kính hiển vi? (@sec:perrin-counts)
-4. Kim loại này đặc gấp bảy lần kim loại kia. Nguyên tử của nó phải to hơn, nhỏ hơn, hay chưa thể nói được? (@sec:how-big-is-an-atom)
+4. Kim loại này có khối lượng riêng gấp bảy lần kim loại kia. Nguyên tử của nó phải to hơn, nhỏ hơn, hay chưa thể nói được? (@sec:how-big-is-an-atom)
 5. Bức ảnh của kính hiển vi quét xuyên hầm cho thấy gì, và cái gì trong đó là màu tô? (@sec:to-see-with-a-needle)
 6. Vì sao Perrin gom mười ba cách, chứ không đếm nhiều hạt hơn gấp mười lần? (@sec:what-could-be-wrong)
