@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Với cuốn sách này, bạn sẽ làm việc này cả trăm lần, và sau đó còn cả nghìn lần nữa: bạn có một từ, và muốn biết từ ấy gọi chất nào. Câu trả lời nằm trong một bản ghi mở. Nơi chúng tôi hay dùng nhất là PubChem, một bộ sưu tập miễn phí của Thư viện Y khoa Quốc gia Hoa Kì [@pubchem2026]. Nó có một ô tìm kiếm, và ô ấy nhận cả bốn cách nói của chúng ta: tên, công thức, dòng chữ, và cả khoá hay số CAS.
+Với cuốn sách này, bạn sẽ làm việc này cả trăm lần, và sau đó còn cả nghìn lần nữa: bạn có một từ, và muốn biết từ ấy gọi chất nào. Câu trả lời nằm trong một bản ghi mở. Nơi chúng tôi hay dùng nhất là PubChem, một bộ sưu tập miễn phí của Thư viện Y khoa Quốc gia Hoa Kỳ [@pubchem2026]. Nó có một ô tìm kiếm, và ô ấy nhận cả bốn cách nói của chúng ta: tên, công thức, dòng chữ, và cả khoá hay số CAS.
 
 Nhìn vào một bản ghi, ta tưởng một người cẩn thận nào đó đã viết ra tất cả. Thật ra nó giống một bức tường dán đầy những mẩu giấy của hàng trăm bàn tay và vài chương trình. Có mẩu lúc nào cũng đúng, có mẩu thường đúng, có mẩu chỉ là lời đồn. Biết ai đã viết thì bạn phân biệt được, và @fig:f4-a-record cho thấy điều đó với một bản ghi.
 
