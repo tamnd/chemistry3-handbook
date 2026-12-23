@@ -95,7 +95,7 @@ And a body is not a bottle of oil. It uses radicals and peroxides for its own wo
 What large studies found, after a page of the National Institutes of Health of the United States from July 2023 [@nccih2023]. In the first two rows, some people got the pill and others did not. In the third row, people were only asked what they eat.
 :::
 
-Pills with beta-carotene, the colour of carrots, led to *more* lung cancer, most of all in smokers. Pills with vitamin E did not prevent cancer. A panel of experts in the United States advises against both for this purpose, most recently in 2022. People who eat much fruit and many vegetables are ill less often, but they also differ in other things, and so nobody knows how much of this is due to the antioxidants. There is one known exception: for a certain disease of the eye in old age, a mixture can slow it down. Whether a person needs a vitamin is a question for a doctor.
+Pills with beta-carotene, the colour of carrots, led to *more* lung cancer, most of all in smokers. Pills with vitamin E did not prevent cancer. A panel of experts in the United States advised against both for this purpose in 2014, and again in 2022. People who eat much fruit and many vegetables are ill less often, but they also differ in other things, and so nobody knows how much of this is due to the antioxidants. There is one known exception: for a certain disease of the eye in old age, a mixture can slow it down. Whether a person needs a vitamin is a question for a doctor.
 
 So "antioxidant" on a package tells you what a molecule can do to a chain of radicals. It does not tell you that the package makes you healthy.
 
