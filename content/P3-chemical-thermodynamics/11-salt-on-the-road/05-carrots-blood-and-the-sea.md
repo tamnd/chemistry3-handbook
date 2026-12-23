@@ -14,7 +14,7 @@ How the mass of a stick changes in sugar water. The numbers are invented for thi
 
 At this one strength no water moves. So $\mu$ of the water is the same in the cells and outside. You know the sugar water, because you mixed it. So you know the inside of the carrot as well. In our invented picture the zero lies at 0.35 mol/L, and $cRT$ at 20 °C gives 8.5 bar.
 
-What does the number stand for? Not for sugar alone. In the cells there are sugars, salts and acids, and only their number counts. A plant cell also has a firm wall around it. When water comes in, the cell gets tight and pushes back, and this push raises $\mu$ of the water inside. That is what makes a fresh carrot hard. So the crossing tells you $\mu$ of the water in the carrot as a whole, with the push of the walls in it. In @lab:osm-carrot you do this with a real one.
+What does the number stand for? Not only for sugar. In the cells there are sugars, salts and acids, and only their number counts. A plant cell also has a firm wall around it. When water comes in, the cell gets tight and pushes back, and this push raises $\mu$ of the water inside. That is what makes a fresh carrot hard. So the crossing tells you $\mu$ of the water in the carrot as a whole, with the push of the walls in it. In @lab:osm-carrot you do this with a real one.
 
 ## Cells without a wall {#sec:osm-red-cells}
 
@@ -76,7 +76,7 @@ Sea water of the usual strength freezes at −1.92 °C [@ioc2010]. How hard must
 $$ \Pi = -\frac{RT}{V_\mathrm{m}}\ln a_\mathrm{w} = \qty{1372}{bar} \times 0.01867 = \qty{25.6}{bar}. $$
 
 *The work.* To press the volume $V$ through the wall at the pressure $\Pi$ takes $\Pi V$:
-$$ w = \qty{2.56e6}{Pa} \times \qty{e-3}{m^3} = \qty{2.56}{kJ}. $$
+$$ w = \qty{2.56e6}{Pa} \times \qty{1e-3}{m^3} = \qty{2.56}{kJ}. $$
 For a cubic metre this is 2.56 MJ, or 0.71 kWh.
 
 *Is it right?* The work must be the same as the difference in $\mu$, and it is: $-RT\ln a_\mathrm{w} = \qty{46}{J/mol}$, and one litre has 55.3 mol.
@@ -84,7 +84,7 @@ For a cubic metre this is 2.56 MJ, or 0.71 kWh.
 
 This is the least work, and no machine that will ever be built can go below it. Why not? A machine with less work could be coupled to the flow of the U-tube, which *gives* this work, and the two together would run for ever from nothing.
 
-It is the least work for the *first* litre from a large sea. When you take more, the rest gets saltier, and its $\Pi$ climbs. If half of the water is taken, the mean work is 0.98 kWh for a cubic metre (@fig:osm-least-work). @exr:osm-half-the-water derives it.
+It is the least work for the *first* litre from a large sea. When you take more, the rest gets saltier, and its $\Pi$ climbs. If half of the water is taken, the mean work is 0.99 kWh for a cubic metre (@fig:osm-least-work). @exr:osm-half-the-water derives it.
 
 ::: figure fig:osm-least-work {fig=p3-11-least-work-of-water width=0.9}
 The least work for a cubic metre of drinking water, against the share of the sea water that is taken as drinking water. Computed for thin salt water with the $\Pi$ of @ex:osm-sea.

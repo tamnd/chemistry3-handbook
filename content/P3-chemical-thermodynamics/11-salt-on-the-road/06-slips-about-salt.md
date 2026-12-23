@@ -17,7 +17,7 @@ Two cups of ice in a warm room, a sketch and not a measurement. The plain cup st
 ::: misconception mis:osm-equal-amounts (Water moves until both sides are equal, and then it stops)
 Two wrong words in one sentence. Which ones?
 
-*Equal.* Sugar water and pure water never get equally strong, and equal volumes are not the end either. The flow ends when $\mu$ of the water is the same, and @fig:osm-tube shows what that looks like: two different levels.
+*Equal.* Sugar water and pure water never get equally strong, and equal volumes are not the end either. The flow ends when $\mu$ of the water is the same, and @fig:osm-tube shows what that looks like: two different levels (@sec:osm-stop).
 
 *Stops.* The levels come to rest, and the molecules do not. They pass the wall in both directions, and just as many go to the left as to the right (@fig:osm-traffic). Odom and Barrow made a test of diffusion and osmosis for students of biology in 1995 [@odom1995]. Fisher and others tried a new one in 2011 and got answers that were much like the old ones [@fisher2011]. (We read the abstracts only.)
 :::
@@ -27,7 +27,7 @@ The wall at the start and at the end. At the end the traffic goes on, with as ma
 :::
 
 ::: misconception mis:osm-sugar-out (In osmosis sugar goes out and water comes in)
-Many people tell osmosis as an exchange: water in, sugar out, until all is mixed. In a cup of tea this is what happens. At a semipermeable wall only one of the two can move (@fig:osm-only-water). If the sugar could pass too, both sides would become the same, and no pressure would be left at the end. The red cell in urea is just this case.
+Many people tell osmosis as an exchange: water in, sugar out, until all is mixed. In a cup of tea this is what happens. At a semipermeable wall only one of the two can move (@fig:osm-only-water). If the sugar could pass too, both sides would become the same, and no pressure would be left at the end. The red cell in urea is just this case (@sec:osm-red-cells).
 
 Another wrong picture says that the sugar *pulls* the water, or that water goes where there is less water in each litre. Kramer and Myers list five such pictures of osmosis that are common, also in books [@kramer2012]. (We read the abstract only.) The safe question is always the same one. Where is $\mu$ of the water lower?
 :::

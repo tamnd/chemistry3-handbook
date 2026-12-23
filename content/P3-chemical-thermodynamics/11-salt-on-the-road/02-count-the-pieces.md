@@ -27,7 +27,7 @@ Here $b$ counts the units that you weighed, and $i$ is the number of particles f
 Six units of three solutes in the same amount of water. Sugar gives 6 particles, table salt 12 and calcium chloride 18. The water itself is not drawn.
 :::
 
-## Not quite two {#sec:osm-not-quite-two}
+## A little less than two {#sec:osm-not-quite-two}
 
 Now turn the law round. Measure $\Delta T$, and $i$ follows. It is what a thermometer counts.
 
@@ -85,7 +85,7 @@ Now use the count for something else. You have a white powder, and you do not kn
 $$ M = \frac{K_\mathrm{f} \times \qty{100}{g/kg}}{\Delta T}. $$
 
 ::: figure fig:osm-molar-mass {fig=p3-11-molar-mass-from-ice width=0.95}
-What 10 g of a substance in 100 g of water do to the freezing point. The curve is the ideal rule for whole molecules. The dots are measured. Sugar, glucose, glycerol and ethanol lie near the curve, and salt lies far to the left of its place. Data: [@hall1928].
+What 10 g of a substance in 100 g of water do to the freezing point. The curve is the ideal rule for whole molecules. The dots are measured. Sugar, glucose, glycerol and ethanol lie near the curve. Table salt and calcium chloride lie far above it. Data: [@hall1928].
 :::
 
 @fig:osm-molar-mass has six substances. Glucose lowers by 1.05 K, and this gives 177 g/mol. The formula says 180. Cane sugar gives 332 and not 342, because 10 percent is not a thin solution. For salt you get 32 g/mol. No unit $\ce{NaCl}$ is so light! It is a little more than half of 58.4. The thermometer has told you that the unit is in two pieces.

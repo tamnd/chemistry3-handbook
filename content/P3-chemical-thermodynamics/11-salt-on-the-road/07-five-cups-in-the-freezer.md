@@ -10,7 +10,7 @@ Five cups hold the same water and 0, 2, 4, 6 and 10 g of salt. When does the fir
 
 Write down a guess before you start. The cup with 10 g of salt will freeze at ______ °C. If I had put 10 g of sugar into it, it would freeze at ______ °C, because ______.
 
-::: lab lab:osm-freezing (Five cups in the freezer) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water 500 mL, salt 22 g, pocket-scale 1 piece, thermometer 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
+::: lab lab:osm-freezing (Five cups in the freezer) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="water 500 mL, ice 200 g, salt 22 g, pocket-scale 1 piece, thermometer 1 piece, cloth 1 piece, safety-glasses 2 pieces"}
 
 Five open cups stand in a freezer, and every half hour somebody stirs them and measures. The first look comes after an hour. Plan an afternoon at home, with a few minutes of work each time.
 
@@ -22,7 +22,7 @@ Five open cups stand in a freezer, and every half hour somebody stirs them and m
 - **The salt water:** nobody drinks it or tastes it. The strongest cup is saltier than the sea, and too much salt can poison a person, above all a small one [@poisoncontrolsalt2026].
 - **The cups** are of plastic and open, hold 250 mL or more, and are not more than half full. Water grows when it freezes. A full or closed cup can burst, and glass would break. Write "lab, do not drink" on each.
 - **The tray:** all five stand on one flat tray with a rim, on the lowest shelf, away from food. Salt water that spills onto food spoils it.
-- **Cold metal:** touch the walls of the freezer and the tray only with dry hands or with a dry cloth, because wet skin sticks to very cold metal.
+- **Cold metal:** touch the walls of the freezer and the tray only with dry hands or with a dry cloth, because wet skin sticks to metal at −18 °C.
 - **No salt goes onto ice.** Salt goes only into water, at the table. Ice with much salt can fall to −21 °C, and this injures the skin like a burn. For the same reason no finger goes into the slush. Use the thermometer and a spoon.
 - **No thermometer with mercury,** because its vapour is poisonous. The scale and the thermometer can have a button battery, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lids of the batteries stay closed, and after the lab both things go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Afterwards:** let the ice melt at the table. The water goes down the sink with more water after it, and not onto plants. The cups and the spoon do not go back to the kitchen.

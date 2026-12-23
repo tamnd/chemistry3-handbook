@@ -240,7 +240,7 @@ Say that the volume $V$ of salt water is left, with $\Pi = \Pi_0 V_0/V$. To pres
 :::
 
 ::: answer exr:osm-half-the-water
-2. $\Pi_0$ for a very small $r$. It grows without limit for $r$ close to 1. 3. 0.85, 0.99 and 1.43 kWh. 4. 1.42 kWh. Press in steps.
+2. $\Pi_0$ when $r$ is near 0. It grows without limit for $r$ close to 1. 3. 0.85, 0.99 and 1.43 kWh. 4. 1.42 kWh. Press in steps.
 :::
 
 ::: solution exr:osm-half-the-water
@@ -248,8 +248,8 @@ Say that the volume $V$ of salt water is left, with $\Pi = \Pi_0 V_0/V$. To pres
 $$ w = \int_{(1 - r)V_0}^{V_0} \frac{\Pi_0 V_0}{V}\,\mathrm{d}V = \Pi_0 V_0 \ln\frac{1}{1 - r}. $$
 The drinking water has the volume $rV_0$. Divide by it, and the formula is there.
 2. For small $r$, $-\ln(1 - r) \approx r$, and the work is $\Pi_0$ for each volume, as in @ex:osm-sea. For $r \to 1$ the logarithm grows without limit. The last drops cost the most. But the thin rule fails long before.
-3. $\Pi_0 = \qty{2.56e6}{J/m^3} = \qty{0.711}{kWh/m^3}$. The factors are 1.19, 1.39 and 2.01, so 0.85, 0.99 and 1.43 kWh. (With unrounded numbers the middle one is 0.986.)
-4. At the end the pressure must be $\Pi_0/(1 - r) = 2\,\Pi_0$. Pressing with it all the time costs $2 \times 0.711 = \qty{1.42}{kWh}$ for a cubic metre, 44 percent more than the least. @fig:osm-solution-half has both as areas. If you press in two steps, first with a lower and then with the full pressure, you save a part of the difference.
+3. $\Pi_0 = \qty{2.56e6}{J/m^3}$, which is 0.711 kWh for a cubic metre. The factors are 1.19, 1.39 and 2.01, so 0.85, 0.99 and 1.43 kWh. (With unrounded numbers the middle one is 0.986.)
+4. At the end the pressure must be $\Pi_0/(1 - r) = 2\,\Pi_0$. Pressing with it all the time costs $2 \times 0.711 = 1.42$ kWh for a cubic metre, 44 percent more than the least. @fig:osm-solution-half has both as areas. If you press in two steps, first with a lower and then with the full pressure, you save a part of the difference.
 
 ::: figure fig:osm-solution-half {fig=p3-11-solution-half-the-water width=0.9}
 The answer to @exr:osm-half-the-water. The area under the curve is the least work for half of the water. The area up to the dashed line is what one single pressure costs.
@@ -265,7 +265,7 @@ Compare the claim with @exr:osm-half-the-water. Then ask which other forms of en
 :::
 
 ::: solution exr:osm-half-a-kilowatt-hour
-1. For $r = 0.5$ the least work is 0.99 kWh for a cubic metre. The claim is half of that. Even with $r$ near zero it would be 0.71 kWh. So no pump and no wall, however good, can do it with work alone.
+1. For $r = 0.5$ the least work is 0.99 kWh for a cubic metre. The claim is half of that. Even with $r$ near zero it would be 0.71 kWh. So no pump and no wall, however good, can do it with nothing but work.
 2. In the thin rule $\Pi_0$ is in proportion to the salt. $0.5/0.99 \times 35 = \qty{18}{g/kg}$. That is brackish water, and a plant would have to be perfect. Real plants need three to four times the least work. So water with about 5 g/kg is a fair guess for a real one.
 3. The least work counts *work*. A plant can also run on heat, for example by boiling the water or with vapour. Such a plant may take only a little electricity for its pumps, and most of the energy comes as heat from a power station. Then "0.5 kWh of electricity" may be true, and the sentence hides the larger part. But "all pumps included" and "electricity" together sound like everything. A fair sentence names the heat too.
 

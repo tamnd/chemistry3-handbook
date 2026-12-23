@@ -37,7 +37,7 @@ The chemical potential of the water on both sides, at the start and at the end. 
 You could also have pressed at once. Put a piston on the sugar side and push just so hard that no water moves. This push has a name.
 
 ::: definition def:osm-osmotic-pressure (Osmotic pressure) {lean="none: a definition, with nothing to prove"}
-The **osmotic pressure** $\Pi$ of a solution is the extra pressure that must stand on the solution so that the solvent in it is in balance with the pure solvent at the same temperature.
+The **osmotic pressure** $\Pi$ of a solution is the extra pressure that must stand on the solution for balance. In balance the solvent in it has the same $\mu$ as the pure solvent at the same temperature.
 :::
 
 Mind the name. A bottle of sugar water does not press on its glass with this pressure. $\Pi$ is not a pressure that is *in* the solution. It is the pressure that you would have to add at a wall with pure water behind it.

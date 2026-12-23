@@ -131,7 +131,7 @@ A plant presses drinking water out of a volume $V_0$ of sea water. The salt stay
 1. Show that the least work for each cubic metre of drinking water is
 $$ \frac{w}{V_\text{drink}} = \Pi_0\,\frac{-\ln(1 - r)}{r}, $$
 where $r$ is the share of the sea water that becomes drinking water.
-2. What comes out for a very small $r$? And for $r$ close to 1?
+2. What comes out when $r$ is near 0? And for $r$ close to 1?
 3. With $\Pi_0 = 25.6$ bar, compute the least work for $r = 0.3$, 0.5 and 0.8 in kWh for a cubic metre.
 4. A plant presses all the time with the pressure that it needs at the end. How much work does it take for $r = 0.5$, and what would you change?
 :::

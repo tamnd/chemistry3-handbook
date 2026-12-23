@@ -15,7 +15,7 @@ Before you start, write down a guess. For 1 mol of sugar in 1 kg of water at 25 
 @fig:osm-lab-morse is a page of his table, for three of his twelve temperatures. At 80 °C he has values for the three strongest solutions only.
 
 ::: figure fig:osm-lab-morse {fig=p3-11-lab-morse-page width=1}
-Osmotic pressures of cane sugar in atm. The first column has the moles of sugar in 1 kg of water, the second the volume of the solution for 1 kg of water at 0 °C, and the third the lowering of the freezing point. Data: [@morse1914].
+Osmotic pressures of cane sugar in atm. The first column has the moles of sugar in 1 kg of water. The second has the volume of the solution for 1 kg of water at 0 °C. The third has the lowering of the freezing point. Data: [@morse1914].
 :::
 
 **Your work.**

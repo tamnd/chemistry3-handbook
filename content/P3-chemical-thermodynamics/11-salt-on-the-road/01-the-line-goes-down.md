@@ -6,7 +6,7 @@ Look at the wet road again. There are three things on it: ice, salt, and a film 
 
 ## On which side does the salt stand? {#sec:osm-which-side}
 
-A crystal of ice is a frame of water molecules, and each molecule holds four others at fixed places. A sodium ion does not fit into such a place, and a chloride ion does not fit either (@fig:osm-pure-ice). So when salt water freezes slowly, the ice grows out of water alone. The ions stay behind in the liquid.
+A crystal of ice is a frame of water molecules, and each molecule holds four others at fixed places. A sodium ion does not fit into such a place, and a chloride ion does not fit either (@fig:osm-pure-ice). So when salt water freezes slowly, the ice grows out of nothing but water. The ions stay behind in the liquid.
 
 ::: figure fig:osm-pure-ice {fig=p3-11-why-ice-is-pure width=0.9}
 Ice that grows in salt water, a flat picture and not to scale. In the frame each place takes one molecule of water. The ions find no place and stay in the liquid.

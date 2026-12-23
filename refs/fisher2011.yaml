@@ -11,3 +11,5 @@ doi: 10.1187/cbe.11-04-0038
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3228659/
 open: true
 note: A test with 18 items for students of biology. The answers were much like those that a similar test got 15 years earlier.
+uses:
+  P3/11: How students answer questions about osmosis, for the section on wrong ideas.
