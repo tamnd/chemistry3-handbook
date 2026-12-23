@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-05-check-mark-the-link from figs/O2/o2-05-check-mark-the-link.py, function chains; fig:acy-check-link -->
-<metadata id="m3-figure">{"name": "o2-05-check-mark-the-link", "source": "figs/O2/o2-05-check-mark-the-link.py", "function": "chains", "labels": ["fig:acy-check-link"], "sha256": "183a072feff0dbb24f9c7dcfcac64f8bb9bb827f3166e28008858f7e23ef1a61", "kind": "structure", "alt": "Pieces of three chains, with dots on both sides. One: oxygen, a carbon atom with a CH3 branch, C=O, and this three times. Two: NH, CH2, C=O, NH, a carbon atom with a CH3 branch, C=O, and this twice. Three: oxygen, four CH2 groups, oxygen, C=O, a benzene ring, C=O, oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-check-mark-the-link", "source": "figs/O2/o2-05-check-mark-the-link.py", "function": "chains", "labels": ["fig:acy-check-link"], "sha256": "2bb36fbadcf31794d38f9e0f05615b382e523a9a4f4ba4cd5783b6930640b864", "kind": "structure", "alt": "Pieces of three chains, with dots on both sides. One: oxygen, a carbon atom with a CH3 branch, C=O, and this three times. Two: NH, CH2, C=O, NH, a carbon atom with a CH3 branch, C=O, and this twice. Three: oxygen, four CH2 groups, oxygen, C=O, a benzene ring, C=O, oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

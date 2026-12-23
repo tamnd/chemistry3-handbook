@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o2-05-three-views-old-tablet from figs/O2/o2-05-three-views-old-tablet.py, function three; fig:acy-three-views -->
-<metadata id="m3-figure">{"name": "o2-05-three-views-old-tablet", "source": "figs/O2/o2-05-three-views-old-tablet.py", "function": "three", "labels": ["fig:acy-three-views"], "sha256": "05207e4f0609d8f69e02c0a0db68474034622806428afc9328cea92464082d66", "kind": "three-views", "alt": "Three fields. Left, what you notice: an open bottle of tablets, and three wavy lines go up from it with the words smell of vinegar. Middle, what the molecules do: a water molecule stands above the C=O of an ester, and an arrow goes from its oxygen atom to the carbon atom; the group OR at this carbon atom is marked. Right, what a chemist writes: CH3CO-OR and H2O give CH3CO-OH and HO-R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-three-views-old-tablet", "source": "figs/O2/o2-05-three-views-old-tablet.py", "function": "three", "labels": ["fig:acy-three-views"], "sha256": "06b456e5bc7a8bea4c6c9436a039dd4a8cbcdc7297c4c68cea7edc4c31d2096e", "kind": "three-views", "alt": "Three fields. Left, what you notice: an open bottle of tablets, and three wavy lines go up from it with the words smell of vinegar. Middle, what the molecules do: a water molecule stands above the C=O of an ester, and a straight grey dashed line shows its way to the carbon atom; the group OR at this carbon atom is marked. Right, what a chemist writes: CH3CO-OR and H2O give CH3CO-OH and HO-R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,14 +141,14 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 186.67 -127.39 L 203.93 -137.34 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 213.59 -137.34 L 226.52 -129.88 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
 <path fill="none" stroke-width="1.096" stroke="#0f6868" stroke-miterlimit="10" d="M 192.05 -127.39 C 192.05 -124.42 189.64 -122.01 186.67 -122.01 C 183.69 -122.01 181.28 -124.42 181.28 -127.39 C 181.28 -130.37 183.69 -132.78 186.67 -132.78 C 189.64 -132.78 192.05 -130.37 192.05 -127.39 Z M 192.05 -127.39 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
+<path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 174.19 -71.97 L 182.66 -112.59 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
+<path fill="#6b7280" stroke-width="0.825" stroke="#6b7280" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.67 0 " transform="matrix(0.203, 0.975, 0.975, -0.203, 184.717, 112.817)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 318.33 -71.41 L 318.33 -99.63 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
 <path fill="#1f2328" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.85 L 2.15 0 L 1.37 -0.84 Z M 3.68 0 " transform="matrix(0, 0.996, 0.996, 0, 320.259, 99.866)"/>
 <path fill="#c30503" d="M 176.93 56 C 176.93 55.54 176.55 55.16 176.08 55.16 C 175.62 55.16 175.24 55.54 175.24 56 C 175.24 56.47 175.62 56.85 176.08 56.85 C 176.55 56.85 176.93 56.47 176.93 56 Z M 176.93 56 "/>
 <path fill="#c30503" d="M 179.92 57.75 C 179.92 57.29 179.54 56.91 179.07 56.91 C 178.61 56.91 178.23 57.29 178.23 57.75 C 178.23 58.22 178.61 58.6 179.07 58.6 C 179.54 58.6 179.92 58.22 179.92 57.75 Z M 179.92 57.75 "/>
 <path fill="#c30503" d="M 179.92 67.02 C 179.92 66.55 179.54 66.17 179.07 66.17 C 178.61 66.17 178.23 66.55 178.23 67.02 C 178.23 67.48 178.61 67.86 179.07 67.86 C 179.54 67.86 179.92 67.48 179.92 67.02 Z M 179.92 67.02 "/>
 <path fill="#c30503" d="M 176.93 68.77 C 176.93 68.3 176.55 67.92 176.08 67.92 C 175.62 67.92 175.24 68.3 175.24 68.77 C 175.24 69.23 175.62 69.61 176.08 69.61 C 176.55 69.61 176.93 69.23 176.93 68.77 Z M 176.93 68.77 "/>
-<path fill="none" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 171.36 -70.27 L 170.54 -71.46 L 169.83 -72.85 L 169.23 -74.44 L 168.72 -76.19 L 168.35 -78.12 L 168.07 -80.19 L 167.9 -82.37 L 167.81 -84.67 L 167.81 -87.03 L 167.9 -89.49 L 168.1 -91.99 L 168.35 -94.51 L 168.72 -97.03 L 169.14 -99.58 L 169.65 -102.08 L 170.22 -104.57 L 170.87 -106.98 L 171.58 -109.34 L 172.35 -111.57 L 173.17 -113.7 L 174.08 -115.71 L 175.01 -117.55 L 176.01 -119.26 L 177.05 -120.76 L 177.74 -121.41 " transform="matrix(0.996, 0, 0, -0.996, 3.162, 2.551)"/>
-<path fill="#0f6868" d="M 182.89 126.06 L 180.46 121.12 L 180.21 123.49 L 177.86 123.86 Z M 182.89 126.06 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="36.619" y="16.565"/>
 <use xlink:href="#glyph-0-1" x="43.291" y="16.565"/>

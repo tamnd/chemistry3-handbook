@@ -23,7 +23,7 @@ def crowd(c, x, y, marked, plain=0, step=0.42, cols=4):
 def back(c):
     page(c, FULL, H)
     panel(c, 0.1, 3.9, 3.0, 7.0)
-    words(c, 1.72, 6.6, "8 esters, all marked")
+    words(c, 1.55, 6.6, "8 marked esters")
     crowd(c, 0.92, 5.75, 8)
     way(c, 3.25, 5.45, 1.5, IN, "water in")
     panel(c, 5.0, 3.35, 8.5, 7.0, "accent", 0.95)

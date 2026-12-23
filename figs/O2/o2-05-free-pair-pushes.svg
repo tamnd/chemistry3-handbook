@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-05-free-pair-pushes from figs/O2/o2-05-free-pair-pushes.py, function gift; fig:acy-free-pair -->
-<metadata id="m3-figure">{"name": "o2-05-free-pair-pushes", "source": "figs/O2/o2-05-free-pair-pushes.py", "function": "gift", "labels": ["fig:acy-free-pair"], "sha256": "2aa08b541c74a1f6d7ebd64dadd20626e51d0896138611dfe365ca912ffe135c", "kind": "structure", "alt": "Four rows, for nitrogen, oxygen, sulfur and chlorine beside a C=O. Left the usual drawing with a lone pair at the neighbour; two arrows show how the pair moves to the carbon atom and a pair of the C=O goes to oxygen. Right the second drawing, with a double bond to the neighbour, a plus sign there and a minus sign at oxygen. The bars say how much the second drawing counts: nitrogen much, oxygen some, sulfur little, chlorine hardly."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-free-pair-pushes", "source": "figs/O2/o2-05-free-pair-pushes.py", "function": "gift", "labels": ["fig:acy-free-pair"], "sha256": "b152b0eea91e851783efb48169dcc53a495c423c595829ad13684f76e44e093c", "kind": "structure", "alt": "Four rows, for nitrogen, oxygen, sulfur and chlorine beside a C=O. Left the usual drawing with a lone pair at the neighbour; two arrows show how the pair moves to the carbon atom and a pair of the C=O goes to oxygen. Right the second drawing, with a double bond to the neighbour, a plus sign there and a minus sign at oxygen. The bars say how much the second drawing counts: nitrogen much, oxygen some, sulfur little, chlorine hardly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

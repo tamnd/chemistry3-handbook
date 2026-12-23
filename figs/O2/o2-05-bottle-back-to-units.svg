@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o2-05-bottle-back-to-units from figs/O2/o2-05-bottle-back-to-units.py, function circle; fig:acy-bottle-back -->
-<metadata id="m3-figure">{"name": "o2-05-bottle-back-to-units", "source": "figs/O2/o2-05-bottle-back-to-units.py", "function": "circle", "labels": ["fig:acy-bottle-back"], "sha256": "6deb7f4b3cc3fd17884cc35b13f6456f9ee5fd2157fa6e024911927e16d0226b", "kind": "drawing", "alt": "A circle with three stations. At the left single units, squares and rounds. At the top a chain in which squares and rounds take turns. At the right a bottle. An arrow goes from the units to the chain with the word water leaves, one from the chain to the bottle, and one along the bottom from the bottle back to the units. There stands: a partner comes in at each C=O; water gives an acid, an alcohol gives a small ester."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-bottle-back-to-units", "source": "figs/O2/o2-05-bottle-back-to-units.py", "function": "circle", "labels": ["fig:acy-bottle-back"], "sha256": "5ab34d66c0a7359d8a9c3f552f84b0835fc52be65e545db34c5504d36adec2be", "kind": "drawing", "alt": "A circle with three stations. At the left single units, squares and rounds. At the top a chain in which squares and rounds take turns. At the right a bottle. An arrow goes from the units to the chain with the word water leaves, one from the chain to the bottle, and one along the bottom from the bottle back to the units. There stands: a partner comes in at each C=O; water gives an acid, an alcohol gives a small ester."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

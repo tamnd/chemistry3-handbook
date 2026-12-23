@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o2-05-amine-and-acid-make-a-salt from figs/O2/o2-05-amine-and-acid-make-a-salt.py, function salt; fig:acy-salt -->
-<metadata id="m3-figure">{"name": "o2-05-amine-and-acid-make-a-salt", "source": "figs/O2/o2-05-amine-and-acid-make-a-salt.py", "function": "salt", "labels": ["fig:acy-salt"], "sha256": "f7d5e1dea371ef912b7b387fd51db8f5cb401445d2e2468bb25fd117588d6f9b", "kind": "mechanism", "alt": "Above, with a red cross: ammonia and acetic acid, with a pale arrow from the nitrogen atom to the carbon atom of C=O, and the word hoped for. Below: the lone pair of ammonia takes the proton of the acid. An acetate ion and an ammonium ion are left. Under them: no pair any more, and no room for a guest."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-amine-and-acid-make-a-salt", "source": "figs/O2/o2-05-amine-and-acid-make-a-salt.py", "function": "salt", "labels": ["fig:acy-salt"], "sha256": "eb62a1841bb1eadee4997867abb752876d80b0e36ad9f106ba7cce25c611cce5", "kind": "mechanism", "alt": "Above, with a red cross: ammonia and acetic acid, with a pale arrow from the nitrogen atom to the carbon atom of C=O, and the word hoped for. Below: the lone pair of ammonia takes the proton of the acid. An acetate ion and an ammonium ion are left. Under them: no pair any more, and no room for a guest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

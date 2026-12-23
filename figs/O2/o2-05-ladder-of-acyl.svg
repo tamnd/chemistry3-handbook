@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-05-ladder-of-acyl from figs/O2/o2-05-ladder-of-acyl.py, function ladder; fig:acy-ladder -->
-<metadata id="m3-figure">{"name": "o2-05-ladder-of-acyl", "source": "figs/O2/o2-05-ladder-of-acyl.py", "function": "ladder", "labels": ["fig:acy-ladder"], "sha256": "70466e80d2dfc08fb1d1fbfe5de48e123d4a27508d7a26cc4c4098c4ddf69314", "kind": "structure", "alt": "Six steps go down from left to right. On each step stand a general formula with R and C=O, the name and the group that leaves. From the top: acid chloride, chloride ion; anhydride, RCOO minus; thioester, RS minus; ester and acid, RO minus; amide, H2N minus; carboxylate, no group. An arrow beside the stairs says: down goes without help."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-ladder-of-acyl", "source": "figs/O2/o2-05-ladder-of-acyl.py", "function": "ladder", "labels": ["fig:acy-ladder"], "sha256": "8ea02542490e2e2c0623779e44a38449ef06e159609c9f311881ab402cc77103", "kind": "structure", "alt": "Six steps go down from left to right. On each step stand a general formula with R and C=O, the name and the group that leaves. From the top: acid chloride, chloride ion; anhydride, RCOO minus; thioester, RS minus; ester and acid, RO minus; amide, H2N minus; carboxylate, no group. An arrow beside the stairs says: down goes without help."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

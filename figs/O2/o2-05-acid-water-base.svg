@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.87pt" height="234.07pt" viewBox="0 0 356.87 234.07">
 <!-- figure o2-05-acid-water-base from figs/O2/o2-05-acid-water-base.py, function curves; fig:acy-acid-water-base -->
-<metadata id="m3-figure">{"name": "o2-05-acid-water-base", "source": "figs/O2/o2-05-acid-water-base.py", "function": "curves", "labels": ["fig:acy-acid-water-base"], "sha256": "185f9fa5140cc70a418311d77eb70cce134e692cd1931c914e8bcdeba65cf315", "kind": "graph", "alt": "The logarithm of the constant of hydrolysis against the pH from 0 to 14, for two esters. Both curves fall from about minus 4 at pH 0 and rise to minus 1 and 0 at pH 14. Ethyl acetate makes a V with its lowest point near pH 5.5. Phenyl acetate lies higher and has a flat floor from about pH 4 to pH 6. Dashed lines show the parts of acid, water and hydroxide for ethyl acetate."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-acid-water-base", "source": "figs/O2/o2-05-acid-water-base.py", "function": "curves", "labels": ["fig:acy-acid-water-base"], "sha256": "cc392fc4e823b664d9bdb5498324949690918ef4820340db979cc0602da23143", "kind": "graph", "alt": "The logarithm of the constant of hydrolysis against the pH from 0 to 14, for two esters. Both curves fall from about minus 4 at pH 0 and rise to minus 1 and 0 at pH 14. Ethyl acetate makes a V with its lowest point near pH 5.5. Phenyl acetate lies higher and has a flat floor from about pH 4 to pH 6. Dashed lines show the parts of acid, water and hydroxide for ethyl acetate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

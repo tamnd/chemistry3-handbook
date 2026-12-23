@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure o2-05-lab-table-of-1978 from figs/O2/o2-05-lab-table-of-1978.py, function table; fig:acy-lab-table -->
-<metadata id="m3-figure">{"name": "o2-05-lab-table-of-1978", "source": "figs/O2/o2-05-lab-table-of-1978.py", "function": "table", "labels": ["fig:acy-lab-table"], "sha256": "d92699f51ea008f4d67b56abd681ed9da166e947ee9d296ded1cc38f6039f80d", "kind": "graph", "alt": "Ten rows, one for each ester, with a dot at its half-life on a line of powers of ten. From the fastest: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, benzyl acetate 1.1 years, ethyl acetate 2 years, ethyl propanoate 2.5 years, ethyl butanoate 5.8 years, propan-2-yl acetate 8.4 years, ethyl 2-methylpropanoate 9.6 years, tert-butyl acetate 140 years. The last one is far to the right of the others."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-lab-table-of-1978", "source": "figs/O2/o2-05-lab-table-of-1978.py", "function": "table", "labels": ["fig:acy-lab-table"], "sha256": "c5ac465c32d405a78ca11eee94aa7cf71447dc965cc92a870b00329de22eb5d3", "kind": "graph", "alt": "Ten rows, one for each ester, with a dot at its half-life on a line of powers of ten. From the fastest: methyl dichloroacetate 38 minutes, methyl chloroacetate 14 hours, phenyl acetate 38 days, benzyl acetate 1.1 years, ethyl acetate 2 years, ethyl propanoate 2.5 years, ethyl butanoate 5.8 years, propan-2-yl acetate 8.4 years, ethyl 2-methylpropanoate 9.6 years, tert-butyl acetate 140 years. The last one is far to the right of the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,14 +119,6 @@
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 275.67 -213.25 L 275.67 -20.24 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
 <path fill="none" stroke-width="0.697" stroke="#c9ced6" stroke-miterlimit="10" d="M 334.89 -213.25 L 334.89 -20.24 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 135.92 -213.25 L 364.48 -213.25 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 142.5 -215.15 L 142.5 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 172.1 -215.15 L 172.1 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 201.69 -215.15 L 201.69 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 231.31 -215.15 L 231.31 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 260.9 -215.15 L 260.9 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 290.5 -215.15 L 290.5 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 320.12 -215.15 L 320.12 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
-<path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 349.72 -215.15 L 349.72 -211.32 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.581)"/>
 <path fill="#b45309" d="M 153.92 33.01 C 153.92 31.47 152.67 30.23 151.13 30.23 C 149.6 30.23 148.35 31.47 148.35 33.01 C 148.35 34.55 149.6 35.79 151.13 35.79 C 152.67 35.79 153.92 34.55 153.92 33.01 Z M 153.92 33.01 "/>
 <path fill="#b45309" d="M 193.23 51.56 C 193.23 50.02 191.98 48.78 190.44 48.78 C 188.91 48.78 187.66 50.02 187.66 51.56 C 187.66 53.1 188.91 54.34 190.44 54.34 C 191.98 54.34 193.23 53.1 193.23 51.56 Z M 193.23 51.56 "/>
 <path fill="#b45309" d="M 247.1 70.14 C 247.1 68.6 245.85 67.36 244.32 67.36 C 242.78 67.36 241.53 68.6 241.53 70.14 C 241.53 71.68 242.78 72.92 244.32 72.92 C 245.85 72.92 247.1 71.68 247.1 70.14 Z M 247.1 70.14 "/>

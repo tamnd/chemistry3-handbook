@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-05-stable-and-downhill from figs/O2/o2-05-stable-and-downhill.py, function high_pass; fig:acy-high-pass -->
-<metadata id="m3-figure">{"name": "o2-05-stable-and-downhill", "source": "figs/O2/o2-05-stable-and-downhill.py", "function": "high_pass", "labels": ["fig:acy-high-pass"], "sha256": "f04ba051d95fc4563bcfe9fa4610a310856290b21d2ace22a2a4e226a22ccb69", "kind": "energy-profile", "alt": "An energy profile. It starts at a level with the link R-CO-NH-R and water, rises over a high pass and ends at a level a little lower, with the pieces R-COOH and R-NH2. The step down is marked with 8 to 16 kilojoules per mole. The top is marked: high pass, drawn for the eye. A dashed lower curve is the way with an enzyme."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-stable-and-downhill", "source": "figs/O2/o2-05-stable-and-downhill.py", "function": "high_pass", "labels": ["fig:acy-high-pass"], "sha256": "8178b507847c8edbffce0cf3acf043fdc72a8295bdb0705be5872d081c10755f", "kind": "energy-profile", "alt": "An energy profile. It starts at a level with the link R-CO-NH-R and water, rises over a high pass and ends at a level a little lower, with the pieces R-COOH and R-NH2. The step down is marked with 8 to 16 kilojoules per mole. The top is marked: high pass, drawn for the eye. A dashed lower curve is the way with an enzyme."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

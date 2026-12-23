@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o2-05-problem-ring-ester from figs/O2/o2-05-problem-ring-ester.py, function ring_ester; fig:acy-problem-ring -->
-<metadata id="m3-figure">{"name": "o2-05-problem-ring-ester", "source": "figs/O2/o2-05-problem-ring-ester.py", "function": "ring_ester", "labels": ["fig:acy-problem-ring"], "sha256": "44570c176cbfd0d247d145d35566f33532c5de4b5e7ab7832006a4cef4bc3e6f", "kind": "structure", "alt": "Left, a zigzag chain of fifteen carbon atoms with an acid group at one end and an OH group at the other end. A double arrow leads to a ring of sixteen atoms with one oxygen atom in it and a C=O beside this atom, and one molecule of water."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-problem-ring-ester", "source": "figs/O2/o2-05-problem-ring-ester.py", "function": "ring_ester", "labels": ["fig:acy-problem-ring"], "sha256": "35df6389097ebfeef49444f4f07026853f51191246aa44bf763110b5d9890057", "kind": "structure", "alt": "Left, a zigzag chain of fifteen carbon atoms with an acid group at one end and an OH group at the other end. A double arrow leads to a ring of sixteen atoms with one oxygen atom in it and a C=O beside this atom, and one molecule of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
