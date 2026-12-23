@@ -1,0 +1,15 @@
+key: mangelsdorf1959
+type: article
+authors: [P. C. Mangelsdorf]
+title: "Convenient Plot for Exponential Functions with Unknown Asymptotes"
+journal: Journal of Applied Physics
+volume: 30
+number: 3
+year: 1959
+pages: 442-443
+doi: 10.1063/1.1735186
+open: false
+accessed: 2026-12-23
+note: Only the record of Crossref was read, not the paper.
+uses:
+  P4/03: "Named by its title in the notes on plots that need no end."
