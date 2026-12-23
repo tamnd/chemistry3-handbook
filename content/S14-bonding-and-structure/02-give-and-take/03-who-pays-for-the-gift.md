@@ -61,7 +61,7 @@ Now the question at the head of this section has an answer. Chlorine pays 3.61 o
 
 How do we know the 944 pm? There is a short rule for the energy of two charges.
 
-::: law law:giv-two-charges (The energy of a plus and a minus) {evidence="experiment: the force between two charges, measured in many ways since the time of Coulomb" lean="none: an empirical law; it is the law of the force between two charges, added up along the way"}
+::: law law:giv-two-charges (The energy of a plus and a minus) {evidence=lab:giv-eight-salts lean="none: an empirical law; it is the law of the force between two charges, added up along the way"}
 Two ions with the charges $+1$ and $-1$ at the distance $d$ have the energy
 $$ E = -\frac{\qty{1.44}{eV.nm}}{d}. $$ {#eq:giv-two-charges}
 Zero means that the ions are far apart and at rest. For the charges $+2$ and $-2$ the energy is four times as much at the same distance.
