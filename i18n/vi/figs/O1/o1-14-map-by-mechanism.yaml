@@ -7,7 +7,7 @@
 "diene": "diene"
 "ether": "ether"
 "with C=O": "có C=O"
-"N, S or CN": "N, S hoặc CN"
+"N, S or CN": "\\footnotesize N, S hoặc CN"
 "a pair comes and a group goes": "\\footnotesize một cặp đến và một nhóm đi"
 "a hydrogen and a group go": "\\footnotesize một hydrogen và một nhóm đi"
 "a cloud takes a proton or bromine": "\\footnotesize đám mây nhận proton hoặc bromine"
