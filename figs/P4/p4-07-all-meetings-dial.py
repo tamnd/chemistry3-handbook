@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-dial. All meetings in a millilitre of nitrogen against the pressure, both on powers of ten."""
 
-from _p4_07 import ALL, INK, MODEL, READY, WIDE, bar, frame, label, math, page
+from _p4_07 import ALL, INK, MODEL, READY, WIDE, frame, label, math, page
 
 from chb.figlib import figure
 
@@ -22,7 +22,7 @@ def all_meetings_dial(c):
     c.point(f(0, math.log10(z(1))), color=INK, r=2.4)
     label(c, *f(0, math.log10(z(1))), "your room", INK, "left", 8)
     c.point(f(-6, math.log10(z(1e-6))), color=INK, r=2.4)
-    label(c, *f(-5.6, 15.5), r"a millionth of the pressure, still $10^{17}$", INK)
+    label(c, *f(-5.75, 16.75), r"a millionth of the pressure, still $10^{17}$", INK)
     a, b, d = f(-3, math.log10(z(1e-3))), f(-4, math.log10(z(1e-3))), f(-4, math.log10(z(1e-4)))
     c.arrow(tuple(a), tuple(b), color=READY, width=1.0)
     c.arrow(tuple(b), tuple(d), color=READY, width=1.0)

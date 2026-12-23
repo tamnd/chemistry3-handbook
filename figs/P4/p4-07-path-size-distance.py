@@ -24,8 +24,8 @@ def path_size_distance(c):
     rnd = random.Random(11)
     for i in range(21):
         for j in range(-1, 2):
-            if (i, j) != (0, 0):
-                c.circle((at(EDGE * i + rnd.uniform(-0.9, 0.9)), Y + U * (EDGE * j + rnd.uniform(-0.9, 0.9)) + (0.06 if j == 0 and i < 20 else 0)), U * D / 2,
+            if j:
+                c.circle((at(EDGE * i + rnd.uniform(-0.9, 0.9)), Y + U * (EDGE * j + rnd.uniform(-0.9, 0.9)) ), U * D / 2,
                          n=16, color=None, fill=GREY)
     c.arrow((X0, Y), (at(LAM), Y), color=ONE, width=1.3)
     c.circle((X0, Y), U * D / 2, n=24, color=ONE, width=0.5, fill=ONE)

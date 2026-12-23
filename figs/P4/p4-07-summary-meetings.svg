@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p4-07-summary-meetings from figs/P4/p4-07-summary-meetings.py, function summary_meetings; fig:hit-summary -->
-<metadata id="m3-figure">{"name": "p4-07-summary-meetings", "source": "figs/P4/p4-07-summary-meetings.py", "function": "summary_meetings", "labels": ["fig:hit-summary"], "sha256": "512032f234ffd537d9f3d2bd9d57929bc5d5fce35929dde190610fc0e822ee46", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. The tube: sigma times the mean relative speed. The pairs: a table of pairs, and the Avogadro constant. The good share: the tail of an exponential. The factor P: for everything that balls do not know."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-summary-meetings", "source": "figs/P4/p4-07-summary-meetings.py", "function": "summary_meetings", "labels": ["fig:hit-summary"], "sha256": "56c2bde999af2453e634d95fda1ee851a1677ccec7d785a45f8236aabd7aa4cf", "kind": "drawing", "alt": "Four cards in a row, joined by arrows. The tube: sigma times the mean relative speed. The pairs: a table of pairs, and the Avogadro constant. The good share: the tail of an exponential. The factor P: for everything that balls do not know."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

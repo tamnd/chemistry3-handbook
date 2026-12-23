@@ -41,8 +41,12 @@ checks:
   - in: {turn: 0, tilt: 0}
     out: {end: 408.0185438009819, mid: 296.6586885631365, say: good}
   - in: {turn: 25, tilt: 20}
-    out: {end: 394.26221440289606, mid: 296.6586885631365, say: good}
-  - in: {turn: 90, tilt: 90}
+    out: {end: 396.513084827032, mid: 281.7802894557223, say: good}
+  - in: {turn: 0, tilt: -90}
+    out: {end: 257.23621527699936, mid: 344.65, say: bad}
+  - in: {turn: 90, tilt: 0}
     out: {end: 278.66376711011424, mid: 296.6586885631365, say: bad}
+  - in: {turn: 0, tilt: 90}
+    out: {end: 301.87621527699935, mid: 255.35000000000002, say: good}
   - in: {turn: 180, tilt: 0}
     out: {end: 408.0185438009819, mid: 296.6586885631365, say: good}

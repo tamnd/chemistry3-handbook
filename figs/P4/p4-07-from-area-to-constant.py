@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-area-to-constant. A disc, a tube, and the same tube for one mole: from an area to a rate constant."""
 
-from _p4_07 import FULL, INK, MODEL, NA, ONE, SIGMA, SPEED, area, bar, label, math, np, page, tint
+from _p4_07 import FULL, INK, MODEL, NA, ONE, SIGMA, SPEED, label, math, np, page, tint
 
 from chb.figlib import figure
 

@@ -12,7 +12,7 @@ NO = 1.15077                                              # the length: Huber an
 def turned(p):
     a, b = math.radians(TURN), math.radians(TILT)
     x, z = p[0] * math.cos(a) + p[2] * math.sin(a), p[2] * math.cos(a) - p[0] * math.sin(a)
-    return np.array([x, p[1] * math.cos(b) - z * math.sin(b), p[1] * math.sin(b) + z * math.cos(b)])
+    return np.array([x * math.cos(b) - p[1] * math.sin(b), x * math.sin(b) + p[1] * math.cos(b), z])
 def touch(p):
     """How far from the middle of ozone the nitrogen is when it touches the atom at p, on its way along x."""
     return math.sqrt(TOUCH ** 2 - p[1] ** 2 - p[2] ** 2) - p[0]
@@ -27,7 +27,7 @@ def turn_the_partner(c):
     xyz = np.array(ozone.record["space"]["xyz"], float)
     xyz = np.array([turned(p) for p in xyz - xyz.mean(axis=0)])
     far = [touch(p) for p in xyz]
-    assert int(np.argmax(far)) != 1 and [round(100 * d) for d in far] == [170, 285, 408]
+    assert int(np.argmax(far)) != 1 and [round(100 * d) for d in far] == [206, 282, 397]
     c.arrow((0.4, 3.2), (6.55, 3.2), color=INK, width=0.8, dash="dashed")
     models.molecule(c, ozone, scale=0.95, at=(5.3, 3.2), xyz=xyz)
     c.segment((1.9 - 0.95 * NO, 3.14), (1.9, 3.14), width=1.1)
@@ -35,7 +35,7 @@ def turn_the_partner(c):
     elements.atom(c, (1.9 - 0.95 * NO, 3.2), "O", 0.34, "symbol")
     elements.atom(c, (1.9, 3.2), "N", 0.34, "symbol")
     label(c, 3.5, 6.05, "from the side", INK, "center", size="")
-    label(c, 1.4, 1.75, "NO, nitrogen in front", INK, "center")
+    label(c, 1.85, 1.75, "NO, nitrogen in front", INK, "center")
     label(c, 5.3, 1.75, "ozone", INK, "center")
     c.segment((7.55, 0.9), (7.55, 6.1), color="muted", width=0.5)
     c.circle((10.4, 3.2), 1.9, n=60, color="muted", width=0.7, dash="dashed")

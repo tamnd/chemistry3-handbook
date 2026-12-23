@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-weak. How the uncertainty of the area and of the measured factor go into P."""
 
-from _p4_07 import FULL, INK, MODEL, NO_O3, ONE, READY, area, frame, label, math, page
+from _p4_07 import FULL, INK, MODEL, NO_O3, ONE, READY, frame, label, math, page
 
 from chb.figlib import figure
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p4-07-error-pressure-and-barrier from figs/P4/p4-07-error-pressure-and-barrier.py, function error_pressure_and_barrier; fig:hit-error-pressure -->
-<metadata id="m3-figure">{"name": "p4-07-error-pressure-and-barrier", "source": "figs/P4/p4-07-error-pressure-and-barrier.py", "function": "error_pressure_and_barrier", "labels": ["fig:hit-error-pressure"], "sha256": "3ff56a74a877edc22427b92f9f6ad0013176cf13c041a7ddb07817f0e82cd7ab", "kind": "drawing", "alt": "Two boxes with the same gas at one temperature: a box with five molecules at 1 bar and a box with fifty at 10 bar. Beside each box is the curve of the energy along the line, and the two curves with their filled tails are the same."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-error-pressure-and-barrier", "source": "figs/P4/p4-07-error-pressure-and-barrier.py", "function": "error_pressure_and_barrier", "labels": ["fig:hit-error-pressure"], "sha256": "e82d0874d5a2b98f98ac07afa2c5fe3735c5a813b46ca4fad8e4d1c880f2ffeb", "kind": "drawing", "alt": "Two boxes with the same gas at one temperature: a box with five molecules at 1 bar and a box with fifty at 10 bar. Beside each box is the curve of the energy along the line, and the two curves with their filled tails are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

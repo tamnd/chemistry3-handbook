@@ -10,7 +10,14 @@ chbFigure("turn-the-partner", (function () {
   function text(c, x, y, s) { return '<text class="' + c + '" x="' + x + '" y="' + y + '" text-anchor="middle">' + s + "</text>"; }
   // how far the nitrogen is from the middle of ozone when it touches the ball at p, on a straight way along x
   function touch(p) { return Math.sqrt(TOUCH * TOUCH - p[1] * p[1] - p[2] * p[2]) - p[0]; }
-  function turned(v) { return OZONE.map(function (p) { return S.view(p, v.turn, v.tilt); }); }
+  // first the turn about the upright axis, then the tilt in the plane of the picture, so that each side of ozone can come to the front
+  function turned(v) {
+    var a = v.turn * Math.PI / 180, b = v.tilt * Math.PI / 180;
+    return OZONE.map(function (p) {
+      var x = p[0] * Math.cos(a) + p[2] * Math.sin(a), z = p[2] * Math.cos(a) - p[0] * Math.sin(a);
+      return [x * Math.cos(b) - p[1] * Math.sin(b), x * Math.sin(b) + p[1] * Math.cos(b), z];
+    });
+  }
 
   return {
     view: "0 0 " + W + " " + H,

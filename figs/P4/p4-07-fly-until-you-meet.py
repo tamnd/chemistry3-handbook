@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-fly. The still picture of the moving figure: one molecule at 25 °C and 1 bar, eight meetings, a window of 1 µm."""
 
-from _p4_07 import FULL, INK, KB, ONE, READY, ROOM, SHAPE, SPEED, bar, both, label, math, page
+from _p4_07 import FULL, INK, KB, ONE, READY, ROOM, SHAPE, SPEED, both, label, math, page
 
 from chb.figlib import figure
 

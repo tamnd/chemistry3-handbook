@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p4-07-data-lab-air from figs/P4/p4-07-data-lab-air.py, function data_lab_air; fig:hit-lab -->
-<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "76e0f07d5b5677ba06ce1c78ca9eadeeb722c4068e57392758043c654ee5e97e", "kind": "graph", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "26f841f0a2406617aec69edb5e4dcfb0ee49c32d4d445f7d879641f0e248500d", "kind": "graph", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

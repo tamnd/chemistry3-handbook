@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-summary. Four steps from a size to a rate constant."""
 
-from _p4_07 import FULL, INK, MODEL, ONE, OTHER, READY, SHAPE, area, ball, bar, card, frame, label, math, np, page, share, tint
+from _p4_07 import FULL, INK, MODEL, ONE, OTHER, READY, SHAPE, area, ball, card, frame, label, math, np, page, tint
 
 from chb.figlib import figure
 from chb.figlib import particles as pt
@@ -15,7 +15,7 @@ def summary_meetings(c):
     page(c, FULL, H)
     y = 3.45
     for i, (head, foot, more, col) in enumerate((("the tube", r"$\sigma\,\bar v_\mathrm{r}$", "one molecule", ONE), ("the pairs", r"$\times\,N_\mathrm{A}[\mathrm{A}][\mathrm{B}]$", "all meetings", MODEL),
-                                                 ("the good share", r"$\times\,\mathrm{e}^{-E_0/RT}$", "enough along the line", READY), ("the factor", r"$\times\,P$", "all that balls lack", SHAPE))):
+                                                 ("the good share", r"$\times\,\mathrm{e}^{-E_0/RT}$", "enough energy", READY), ("the factor", r"$\times\,P$", "all that balls lack", SHAPE))):
         x0 = 0.25 + 3.33 * i
         card(c, x0, 0.4, x0 + 2.95, 5.95, color=col, fill=tint(col, 0.95))
         label(c, x0 + 1.47, 5.5, head, col, "center", size="")

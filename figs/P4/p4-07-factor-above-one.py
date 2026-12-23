@@ -7,7 +7,7 @@ from chb.figlib import figure
 H = 2.75
 SMALLEST, CAUGHT = 0.60, 4.9
 assert round(CAUGHT / SMALLEST) == 8
-def way(x0, y0, b, n=400, pull=1.15):
+def way(x0, y0, b, n=400, pull=5.8):
     """A model way in the plane: a pull with 1/r^3 toward (x0, y0), from the left, at the height b, until the touch."""
     p, v, out = np.array([-3.0, b]), np.array([1.0, 0.0]), []
     for _ in range(n * 40):
@@ -26,7 +26,7 @@ def way(x0, y0, b, n=400, pull=1.15):
             "nanometres.")
 def factor_above_one(c):
     page(c, FULL, H)
-    y, b, r1, r2 = 3.0, 1.35, 0.5, 0.34
+    y, b, r1, r2 = 3.0, 1.9, 0.5, 0.34
     label(c, 3.2, 6.5, "balls", INK, "center", size="")
     label(c, 10.1, 6.5, "an ion and a polar molecule", INK, "center", size="")
     c.segment((6.65, 0.6), (6.65, 6.4), color="muted", width=0.5)
@@ -44,7 +44,7 @@ def factor_above_one(c):
     ball(c, 1.1, y + b, r2, ONE, 0.55)
     path = way(10.2, y, b)
     c.path(path, color=ONE, width=1.3)
-    for i in (0.13, 1.0):
+    for i in (0.12, 1.0):
         px, py = path[min(int(i * len(path)), len(path) - 1)]
         d = np.array([10.2 - px, y - py]) / math.hypot(10.2 - px, y - py)
         ball(c, px, py, r2, ONE, 0.75)

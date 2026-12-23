@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-error-pressure. One gas at 1 and at 10 bar: more meetings, and the same curve of the energies."""
 
-from _p4_07 import FULL, INK, ONE, READY, area, ball, bar, crowd, frame, label, math, np, page, share
+from _p4_07 import FULL, INK, ONE, READY, area, ball, crowd, frame, label, math, np, page
 
 from chb.figlib import figure
 

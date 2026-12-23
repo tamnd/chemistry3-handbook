@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure p4-07-path-size-distance from figs/P4/p4-07-path-size-distance.py, function path_size_distance; fig:hit-three-lengths -->
-<metadata id="m3-figure">{"name": "p4-07-path-size-distance", "source": "figs/P4/p4-07-path-size-distance.py", "function": "path_size_distance", "labels": ["fig:hit-three-lengths"], "sha256": "6eb337b2d70b8f1c81298c86beef6e6100befb879d995ec383e3cda89bfe66c9", "kind": "drawing", "alt": "One long ruler of 70 nanometres. A molecule of nitrogen is a dot 0.37 nanometres wide. The neighbour is 3.4 nanometres away. The free path of 67 nanometres goes from one end of the ruler nearly to the other."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-path-size-distance", "source": "figs/P4/p4-07-path-size-distance.py", "function": "path_size_distance", "labels": ["fig:hit-three-lengths"], "sha256": "d8d6c17512b342610b5512de0861e60927f4e0e01c9f0920f27d3b48e93b6026", "kind": "drawing", "alt": "One long ruler of 70 nanometres. A molecule of nitrogen is a dot 0.37 nanometres wide. The neighbour is 3.4 nanometres away. The free path of 67 nanometres goes from one end of the ruler nearly to the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -200,29 +200,29 @@
 <use xlink:href="#glyph-0-9" x="339.803" y="93.866"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-10" x="172.81" y="91.315"/>
-<use xlink:href="#glyph-0-11" x="175.582" y="91.315"/>
+<use xlink:href="#glyph-0-10" x="196.589" y="91.315"/>
+<use xlink:href="#glyph-0-11" x="199.362" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-12" x="178.847" y="91.315"/>
+<use xlink:href="#glyph-0-12" x="202.626" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-12" x="182.898" y="91.315"/>
+<use xlink:href="#glyph-0-12" x="206.677" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-13" x="189.132" y="91.315"/>
-<use xlink:href="#glyph-0-14" x="193.774" y="91.315"/>
-<use xlink:href="#glyph-0-15" x="197.861" y="91.315"/>
-<use xlink:href="#glyph-0-16" x="200.687" y="91.315"/>
-<use xlink:href="#glyph-0-17" x="205.499" y="91.315"/>
+<use xlink:href="#glyph-0-13" x="212.911" y="91.315"/>
+<use xlink:href="#glyph-0-14" x="217.553" y="91.315"/>
+<use xlink:href="#glyph-0-15" x="221.64" y="91.315"/>
+<use xlink:href="#glyph-0-16" x="224.466" y="91.315"/>
+<use xlink:href="#glyph-0-17" x="229.278" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-6" x="209.702" y="91.315"/>
-<use xlink:href="#glyph-0-7" x="213.861" y="91.315"/>
+<use xlink:href="#glyph-0-6" x="233.481" y="91.315"/>
+<use xlink:href="#glyph-0-7" x="237.64" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="220.256" y="91.315"/>
-<use xlink:href="#glyph-0-9" x="225.103" y="91.315"/>
+<use xlink:href="#glyph-0-8" x="244.035" y="91.315"/>
+<use xlink:href="#glyph-0-9" x="248.882" y="91.315"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-14" x="17.876" y="18.253"/>

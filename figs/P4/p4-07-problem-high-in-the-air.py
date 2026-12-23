@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-high-air. The free path in the air at four heights up to 30 km."""
 
-from _p4_07 import ONE, WIDE, frame, math, page, text
+from _p4_07 import ONE, WIDE, frame, math, page
 
 from chb.figlib import figure
 

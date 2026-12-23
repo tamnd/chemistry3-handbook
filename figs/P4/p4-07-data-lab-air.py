@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-lab. The seven measured factors A with their uncertainties, and the factor of two balls for each pair."""
 
-from _p4_07 import FULL, INK, MODEL, PAIRS, READY, SHAPE, bar, frame, label, math, page
+from _p4_07 import FULL, INK, MODEL, PAIRS, READY, SHAPE, frame, label, math, page
 
 from chb.figlib import figure
 
@@ -29,6 +29,6 @@ def data_lab_air(c):
             c.segment(f(x - 0.07, a + s * u), f(x + 0.07, a + s * u), color=READY, width=1.3)
         c.point(f(x, a), color=READY, r=2.6)
         label(c, *f(x, -14), f"${p.tex}$", INK, "below", 6)
-    label(c, *f(3.6, -9.25), r"two balls, $\sqrt{\mathrm{e}}\,\sigma\bar v_\mathrm{r}$", MODEL)
+    label(c, *f(5.05, -9.2), r"two balls, $\sqrt{\mathrm{e}}\,\sigma\bar v_\mathrm{r}$", MODEL)
     label(c, *f(3.32, -10.75), r"$P$", SHAPE, "center", size="")
     label(c, *f(2.62, -12.6), "measured", READY)

@@ -13,7 +13,7 @@ H = 2.05
 def check_steric(c):
     page(c, FULL, H)
     y = 2.35
-    for i, words in enumerate(("two atoms", "an atom and a small molecule", "one place on each")):
+    for i, words in enumerate(("two atoms", "an atom, a small molecule", "one place on each")):
         x0 = 0.35 + 4.4 * i
         card(c, x0, 0.4, x0 + 4.05, 4.85)
         label(c, x0 + 2.02, 4.4, words, INK, "center")

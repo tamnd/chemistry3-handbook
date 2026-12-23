@@ -24,4 +24,4 @@ def answer_share(c):
     c.segment(tuple(a), tuple(b), color=INK, width=1.2)
     label(c, b[0], b[1] + 0.1, "21 times", INK, gap=4)
     label(c, *f(27, -2.4), "enough in all", ONE)
-    label(c, *f(23, -6.2), "enough along the line", READY, "center")
+    label(c, *f(15.5, -7), "enough along the line", READY, "center")

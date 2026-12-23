@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.82pt" height="176.19pt" viewBox="0 0 303.82 176.19">
 <!-- figure p4-07-problem-high-in-the-air from figs/P4/p4-07-problem-high-in-the-air.py, function problem_high_in_the_air; fig:hit-high-air -->
-<metadata id="m3-figure">{"name": "p4-07-problem-high-in-the-air", "source": "figs/P4/p4-07-problem-high-in-the-air.py", "function": "problem_high_in_the_air", "labels": ["fig:hit-high-air"], "sha256": "b748af90df6ad86f2b55445299a7acb9d80f076637811da4ccfbed434541d640", "kind": "graph", "alt": "Four points on a scale of powers of ten: the free path in the air is 66 nanometres on the ground, 0.91 micrometres at 20 km, 2.0 at 25 km and 4.4 at 30 km. A dashed line joins them."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-problem-high-in-the-air", "source": "figs/P4/p4-07-problem-high-in-the-air.py", "function": "problem_high_in_the_air", "labels": ["fig:hit-high-air"], "sha256": "ea50d1eaab6fc864d3332f0ef9caf83597cadb41346084b40653c8f4e550396e", "kind": "graph", "alt": "Four points on a scale of powers of ten: the free path in the air is 66 nanometres on the ground, 0.91 micrometres at 20 km, 2.0 at 25 km and 4.4 at 30 km. A dashed line joins them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

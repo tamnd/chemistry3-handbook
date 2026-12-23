@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure p4-07-which-number-is-weak from figs/P4/p4-07-which-number-is-weak.py, function which_number_is_weak; fig:hit-weak -->
-<metadata id="m3-figure">{"name": "p4-07-which-number-is-weak", "source": "figs/P4/p4-07-which-number-is-weak.py", "function": "which_number_is_weak", "labels": ["fig:hit-weak"], "sha256": "4d0bfc56b1d0e4577f94cfa1ac7529de67f046c9124baceb465a4692b75e51ff", "kind": "graph", "alt": "Three bars on a scale of powers of ten for the steric factor of nitrogen monoxide and ozone. The area can be wrong by a factor of 1.5, the measured factor A by a factor of 2.0. Both together give a range from 0.002 to 0.009 around 0.0041."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-which-number-is-weak", "source": "figs/P4/p4-07-which-number-is-weak.py", "function": "which_number_is_weak", "labels": ["fig:hit-weak"], "sha256": "5d37c4bedf2f9d1b48d15e7d8b1d7a426f79990bf9d2601d01bc7f97d93d4252", "kind": "graph", "alt": "Three bars on a scale of powers of ten for the steric factor of nitrogen monoxide and ozone. The area can be wrong by a factor of 1.5, the measured factor A by a factor of 2.0. Both together give a range from 0.002 to 0.009 around 0.0041."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

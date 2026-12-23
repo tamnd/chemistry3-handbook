@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.11pt" height="147.67pt" viewBox="0 0 369.11 147.67">
 <!-- figure p4-07-from-area-to-constant from figs/P4/p4-07-from-area-to-constant.py, function from_area_to_constant; fig:hit-area-to-constant -->
-<metadata id="m3-figure">{"name": "p4-07-from-area-to-constant", "source": "figs/P4/p4-07-from-area-to-constant.py", "function": "from_area_to_constant", "labels": ["fig:hit-area-to-constant"], "sha256": "0fdee93b124c3c941a65d9d516b092e9cc8514baba97dfe689ea0f4fc0886643", "kind": "drawing", "alt": "Three steps. A disc has an area of 0.43 square nanometres. Times the relative speed it becomes a tube, the space that one molecule sweeps in a second, 2.9 times ten to the minus 10 cubic centimetres. Times the Avogadro constant it becomes 1.7 times ten to the 11 litres per mole and second."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-from-area-to-constant", "source": "figs/P4/p4-07-from-area-to-constant.py", "function": "from_area_to_constant", "labels": ["fig:hit-area-to-constant"], "sha256": "c7b9cfb9d1571bf31bc336ac8de95f184f714e3db9b0f206a1ffa2c24a7d8bfb", "kind": "drawing", "alt": "Three steps. A disc has an area of 0.43 square nanometres. Times the relative speed it becomes a tube, the space that one molecule sweeps in a second, 2.9 times ten to the minus 10 cubic centimetres. Times the Avogadro constant it becomes 1.7 times ten to the 11 litres per mole and second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

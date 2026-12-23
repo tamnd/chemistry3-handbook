@@ -1,6 +1,6 @@
 """P4, Chapter 7, fig:hit-check-stops. Four cases on the left and four assumptions of the model on the right, to be matched."""
 
-from _p4_07 import FULL, INK, MODEL, READY, ball, card, label, page, tint
+from _p4_07 import FULL, INK, MODEL, READY, card, label, page, tint
 
 from chb.figlib import figure
 

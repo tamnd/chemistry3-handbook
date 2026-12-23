@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.49pt" height="184.5pt" viewBox="0 0 304.49 184.5">
 <!-- figure p4-07-free-path from figs/P4/p4-07-free-path.py, function free_path; fig:hit-free-path -->
-<metadata id="m3-figure">{"name": "p4-07-free-path", "source": "figs/P4/p4-07-free-path.py", "function": "free_path", "labels": ["fig:hit-free-path"], "sha256": "17f79c6bf815966bddb0338bdec60264f76e2cd56aca7b5a36c8262b10b96cf0", "kind": "graph", "alt": "Forty bars under each other, sorted by length, give a shape that falls like the exponential curve that is drawn over them. More than half of the bars end before the mean of 67 nanometres, and one goes beyond three times the mean."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-free-path", "source": "figs/P4/p4-07-free-path.py", "function": "free_path", "labels": ["fig:hit-free-path"], "sha256": "30727713b04f4c35a24afb82fd4650abb12c91e152f0356fbb94f1c823a3ba86", "kind": "graph", "alt": "Forty bars under each other, sorted by length, give a shape that falls like the exponential curve that is drawn over them. More than half of the bars end before the mean of 67 nanometres, and one goes beyond three times the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -302,18 +302,18 @@
 <use xlink:href="#glyph-2-5" x="216.213" y="88.971"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-1-3" x="122.172" y="124.927"/>
-<use xlink:href="#glyph-1-4" x="126.33" y="124.927"/>
+<use xlink:href="#glyph-1-3" x="136.703" y="121.677"/>
+<use xlink:href="#glyph-1-4" x="140.861" y="121.677"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-2-9" x="131.979" y="124.927"/>
+<use xlink:href="#glyph-2-9" x="146.51" y="121.677"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-3-0" x="135.976" y="121.574"/>
-<use xlink:href="#glyph-3-1" x="139.839" y="121.574"/>
+<use xlink:href="#glyph-3-0" x="150.507" y="118.323"/>
+<use xlink:href="#glyph-3-1" x="154.37" y="118.323"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-3-2" x="143.064" y="121.574"/>
-<use xlink:href="#glyph-3-3" x="146.194" y="121.574"/>
+<use xlink:href="#glyph-3-2" x="157.595" y="118.323"/>
+<use xlink:href="#glyph-3-3" x="160.725" y="118.323"/>
 </g>
 </svg>
