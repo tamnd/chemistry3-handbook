@@ -1,0 +1,5 @@
+"start": "đầu"
+"end": "cuối"
+"volume (L)": "thể tích (L)"
+"temperature (K)": "nhiệt độ (K)"
+"A map with the temperature from 0 to 700 kelvin across and the volume from 0 to 25 litres upwards, with thin lines of equal pressure. Way A goes straight up from 298 kelvin and 10 litres to 20 litres. Way B goes along a line of equal pressure to 596 kelvin and 20 litres, and then straight back to 298 kelvin. Way C goes first to 149 kelvin at 10 litres, and then along another line of equal pressure to the same end.": "Một bản đồ có nhiệt độ từ 0 đến 700 kelvin theo trục ngang và thể tích từ 0 đến 25 lít theo trục đứng, với các đường mảnh có áp suất như nhau. Đường A đi thẳng lên từ 298 kelvin và 10 lít đến 20 lít. Đường B đi dọc theo một đường có áp suất như nhau đến 596 kelvin và 20 lít, rồi đi thẳng về 298 kelvin. Đường C trước hết đến 149 kelvin ở 10 lít, rồi đi dọc theo một đường khác có áp suất như nhau đến cùng điểm cuối."

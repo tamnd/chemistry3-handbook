@@ -22,17 +22,17 @@ inputs:
     start: 4
 readout:
   - key: far
-    label: {en: "Distance from the corner", vi: "Khoảng cách tới góc"}
+    label: {en: "Distance from the corner", vi: "Khoảng cách đến góc của mặt đáy"}
     unit: "Å"
     digits: 2
   - key: square
-    label: {en: "Pythagoras without the angle", vi: "Pythagoras không tính góc"}
+    label: {en: "Pythagoras without the angle", vi: "Kết quả của Pythagoras, không kể góc"}
     unit: "Å"
     digits: 2
 say:
   same:
     en: "Here Pythagoras is right: the edges meet at a right angle, or one share is zero."
-    vi: "Ở đây Pythagoras đúng: hai cạnh vuông góc, hoặc một phần bằng không."
+    vi: "Ở đây Pythagoras đúng, vì hai cạnh vuông góc, hoặc vì một phần bằng không."
   shorter:
     en: "The shares are the same, but the second step goes back a little. The atom is nearer than Pythagoras says."
     vi: "Các phần vẫn như cũ, nhưng bước thứ hai đi lùi một chút. Nguyên tử gần hơn kết quả của Pythagoras."
