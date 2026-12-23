@@ -152,7 +152,7 @@ Tinh thể có $36{,}1 - 28{,}4 = 7{,}7$ g, vậy hiệu suất là $7{,}7/10{,}
 
 $$ \frac{\qty{7.6}{}}{\qty{10.05}{}} = \qty{75.6}{}\,\% \quad \text{và} \quad \frac{\qty{7.8}{}}{\qty{9.95}{}} = \qty{78.4}{}\,\%. $$
 
-Ngày thứ hai cho 79 phần trăm, nằm giữa 77,6 và 80,4 phần trăm. Hai khoảng chồng lên nhau, từ 77,6 đến 78,4 phần trăm. Vậy phía sau cả hai ngày có thể là cùng một hiệu suất thật. Câu nói thật thà là "77 và 79 phần trăm, và cân của chúng tôi không phân biệt được hai số ấy". Với bước số 0,01 g thì cân phân biệt được.
+Ngày thứ hai cho 79 phần trăm, nằm giữa 77,6 và 80,4 phần trăm. Hai khoảng chồng lên nhau, từ 77,6 đến 78,4 phần trăm. Vậy phía sau cả hai ngày có thể là cùng một hiệu suất thật. Câu nói trung thực là "77 và 79 phần trăm, và cân của chúng tôi không phân biệt được hai số ấy". Với bước số 0,01 g thì cân phân biệt được.
 
 Ngay cả khi đó, hai lượt vẫn là ít. Làm thêm mỗi loại một lượt nữa thì nói được nhiều hơn là thêm một chữ số.
 :::
@@ -169,7 +169,7 @@ Không có dòng đó, bạn có hai trang khác nhau 0,9 phần trăm và khôn
 :::
 
 ::: answer exr:nbk-three-numbers
-Gấp 0,5 lần, 3 lần và 100 lần giới hạn. Ba điều nên ghi là ngày, khối lượng của mẻ, và giới hạn viết ra bằng chữ.
+Gấp 0,5 lần, 3 lần và 100 lần giới hạn. Ba điều nên ghi là ngày, khối lượng của mẻ, và giới hạn được viết ra giấy.
 :::
 ::: solution exr:nbk-three-numbers
 $50/100 = 0{,}5$, $300/100 = 3$, còn 10 g là 10 000 mg, vậy $10\,000/100 = 100$.

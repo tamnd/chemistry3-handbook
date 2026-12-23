@@ -101,7 +101,7 @@ Còn một lí do thứ hai. Đôi khi chính *chỗ sửa* mới là chỗ sai.
 Hãy nhìn lại các trang của Marie Curie trong @fig:nbk-curie-spread một lần nữa. Ở trang bên phải, vài con số bị viết đè bằng số khác, và chúng tôi không đọc được số nằm bên dưới. Bà cũng có lúc như thế.
 
 ::: example ex:nbk-factor-of-ten (Mất chín mươi phần trăm?)
-Một sinh viên làm sạch 2,60 g một chất rắn trắng bằng cách cho nó kết tinh. Trang giấy kết thúc bằng "hiệu suất 0,25 g". Như thế thì
+Một sinh viên làm sạch 2,60 g một chất rắn trắng bằng cách cho nó kết tinh. Trang giấy kết thúc bằng "thu được 0,25 g". Như thế thì
 
 $$ \frac{\qty{0.25}{}}{\qty{2.60}{}} = \qty{0.096}{} = \qty{9.6}{}\,\%. $$
 
