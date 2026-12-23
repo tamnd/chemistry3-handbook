@@ -23,7 +23,7 @@ say:
     vi: "Không thẻ nào đứng dưới một thẻ có cùng số. Hãy chọn độ dài khác."
   all:
     en: "Every slip stands under a slip with the same number. Each column is a family."
-    vi: "Mọi thẻ đều đứng dưới một thẻ có cùng số. Mỗi cột là một họ."
+    vi: "Mọi thẻ đều đứng dưới một thẻ có cùng số. Mỗi cột là một gia đình."
 # By hand: with 7 in a row the pairs are Li-Na, Be-Mg, B-Al, C-Si, N-P, Na-K and Mg-Ca. With 8 they are Li-Mg, Be-Al, B-Si, C-P,
 # N-S and Na-Ca. O and F have no number, so a pair with one of them does not count.
 checks:

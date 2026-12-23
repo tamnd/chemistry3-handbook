@@ -1243,13 +1243,13 @@
     vi: phản ứng đơn phân tử
   forms:
     en: [unimolecular reactions]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/01-the-puzzle
   prerequisites: [molecularity]
 - id: fall-off
   term:
     en: fall-off
     vi: vùng suy giảm của hằng số tốc độ
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/03-falling-off
   prerequisites: [unimolecular-reaction]
 - id: third-body
   term:
@@ -1257,7 +1257,7 @@
     vi: hạt thứ ba
   forms:
     en: [third bodies]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/05-a-third-partner
   prerequisites: [elementary-step]
 - id: chain-length
   term:
@@ -1307,7 +1307,7 @@
     vi: thời gian hồi phục
   forms:
     en: [relaxation times]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/02-a-small-push
   prerequisites: [equilibrium-constant, rate-constant]
 - id: stopped-flow
   term:
@@ -1315,13 +1315,13 @@
     vi: phương pháp dòng dừng
   forms:
     en: [stopped-flow]
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/01-a-length-is-a-time
   prerequisites: [rate-constant]
 - id: flash-photolysis
   term:
     en: flash photolysis
     vi: quang phân bằng chớp sáng
-  home: P4/13-faster-than-mixing
+  home: P4/13-faster-than-mixing/04-the-flash
   prerequisites: [reaction-intermediate]
 - id: autocatalysis
   term:

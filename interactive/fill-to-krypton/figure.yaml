@@ -24,7 +24,7 @@ say:
     vi: "Phân lớp này đã đầy. Electron tiếp theo mở một phân lớp mới."
   chromium:
     en: "Chromium does not follow the list. The list gives 4 electrons in 3d and 2 in 4s. Measured are 5 and 1."
-    vi: "Crom không theo danh sách. Danh sách cho 4 electron ở 3d và 2 ở 4s. Đo được là 5 và 1."
+    vi: "Chromium không theo danh sách. Danh sách cho 4 electron ở 3d và 2 ở 4s. Đo được là 5 và 1."
   copper:
     en: "Copper does not follow the list. The list gives 9 electrons in 3d and 2 in 4s. Measured are 10 and 1."
     vi: "Đồng không theo danh sách. Danh sách cho 9 electron ở 3d và 2 ở 4s. Đo được là 10 và 1."
