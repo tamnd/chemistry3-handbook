@@ -13,7 +13,7 @@ A mark in school says how good something is. This number says how much more the 
 :::
 
 ::: figure fig:cal-error-r2 {fig=a1-11-error-r2-is-a-mark width=1}
-A bent set with $r^2 = 0.996$. Left, the line. Right, each glass is read back on the line of the left side, and the error is given in percent of what is really in it. Constructed.
+A bent set with $r^2 = 0.996$. Left, the line. Right, each glass is read back on the line of the left side, and the error is given in percent of what is in it. Constructed.
 :::
 
 ::: misconception mis:cal-instrument-knows (A good instrument needs no calibration)

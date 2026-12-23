@@ -39,7 +39,7 @@ title: Answers
 ::: answer chk:cal-which-way
 1. The mineral waters: the line made in water. The addition was found again, there are forty samples, and nothing else is needed.
 2. The sauce: standard additions. The slope is lower by a third, and there is no sauce without the substance in which you could make standards.
-3. The blood: an internal standard, added at the very beginning. In each run another share is lost, and only a friend on the same way tells you how much.
+3. The blood: an internal standard, added at the beginning. In each run another share is lost, and only a friend on the same way tells you how much.
 :::
 
 ::: answer chk:cal-report-it
@@ -104,10 +104,14 @@ title: Answers
 (a) $S = 0.152 + 0.0600\,x$, so 2.53 mg/L in the flask. (b) 6.3 mg/L. (c) 0.05 mg/L. (d) You subtract it from each reading, and the wine has 5.8 mg/L.
 :::
 
-::: solution exr:cal-iron-in-wine
+:::: solution exr:cal-iron-in-wine
 (a) The mean of the additions is 1.5, and the mean of the readings is 0.242. The slope is
 $$ \frac{(-1.5)(-0.090) + (-0.5)(-0.029) + (0.5)(0.028) + (1.5)(0.091)}{2.25 + 0.25 + 0.25 + 2.25} = \frac{0.300}{5.00} = 0.0600 . $$
 The height at zero is $0.242 - 1.5 \times 0.0600 = 0.152$, and $0.152/0.0600 = 2.53$ mg/L (@fig:cal-answer-additions).
+
+::: figure fig:cal-answer-additions {fig=a1-11-answer-additions width=1}
+For @exr:cal-iron-in-wine. The line runs back to $-2.53$ mg/L. The bar at the crossing is one uncertainty to each side. The dashed line is what is left after the colour of the wine is taken off.
+:::
 
 (b) The wine was thinned from 20 to 50 mL. $2.53 \times 50/20 = 6.3$ mg/L.
 
@@ -116,11 +120,7 @@ $$ u = \frac{0.0017}{0.0600}\sqrt{\frac{1}{4} + \frac{4.03^2}{5.00}} = 0.054\ \m
 For the wine this is 0.14 mg/L.
 
 (d) The colour of the wine is a shift. Additions do not mend it, and each reading is too high by 0.012. The line goes down by this amount and keeps its slope: $(0.152 - 0.012)/0.0600 = 2.33$ mg/L, and $5.8$ mg/L in the wine. The background made 9 percent, four times as much as the bar.
-:::
-
-::: figure fig:cal-answer-additions {fig=a1-11-answer-additions width=1}
-For @exr:cal-iron-in-wine. The line runs back to $-2.53$ mg/L. The bar at the crossing is one uncertainty to each side. The dashed line is what is left after the colour of the wine is taken off.
-:::
+::::
 
 ::: answer exr:cal-find-the-lie
 (a) $A = 0.0200 + 0.0451\,c$. (b) 1.26 and 9.21 by the report, 0.89 and 9.32 by the free line. (c) "No dye gives no signal." The blank reads 0.020.
@@ -129,7 +129,7 @@ For @exr:cal-iron-in-wine. The line runs back to $-2.53$ mg/L. The bar at the cr
 ::: solution exr:cal-find-the-lie
 (a) The mean of $c$ is 5, and the mean of $A$ is 0.2453. With $S_{cc} = 70$ the slope is $3.154/70 = 0.0451$, and the constant is 0.0200.
 
-(b) The line of the report has the slope $\sum cA/\sum c^2 = 0.0478$. It gives $0.060/0.0478 = 1.26$ and $0.440/0.0478 = 9.21$. The free line gives $(0.060 - 0.0200)/0.0451 = 0.89$ and $0.420/0.0451 = 9.32$. The strong sample is wrong by 1 percent and the weak one by 42 percent.
+(b) The line of the report has the slope $\sum cA/\sum c^2 = 0.0478$. It gives $0.060/0.0478 = 1.26$ and $0.440/0.0478 = 9.21$. The free line gives $(0.060 - 0.0200)/0.04506 = 0.89$ and $0.420/0.04506 = 9.32$. The strong sample is wrong by 1 percent and the weak one by 42 percent.
 
 (c) The glass without dye gives 0.020, and it stands in the table of the report itself. Perhaps the cell is a little cloudy. No dye gives no signal *of the dye*, and something else gives 0.020.
 
@@ -187,9 +187,9 @@ For @exr:cal-iron-in-wine. The line runs back to $-2.53$ mg/L. The bar at the cr
 
 (b) He knows only that there is less than 0.08, if he trusts one reading. A better sentence is: "In our water less than 0.08 mg/L was found, and 0.10 is allowed."
 
-(c) The limit is three widths, so one width is $0.08/3 = 0.027$ mg/L. The value 0.08 lies $0.02/0.027 = 0.75$ widths below 0.10. So 23 of 100 pools at the border would get the report "below 0.08". It looks like a comfortable distance and is not one.
+(c) The limit is three widths, so one width is $0.08/3 = 0.0267$ mg/L. The value 0.08 lies $0.02/0.0267 = 0.75$ widths below 0.10. So 23 of 100 pools at the border would get the report "below 0.08". It looks like a comfortable distance and is not one.
 
-(d) If the limit is half of what is allowed, then the allowed value lies three widths above the line. The method would miss it once in 740 times. Of course two readings of two samples are better still.
+(d) If the limit is half of what is allowed, then the allowed value lies three widths above the line. The method would miss it once in 740 times. Two readings of two samples are better still.
 :::
 
 ## Longer problems
@@ -227,7 +227,7 @@ A positive quantity is smallest where its square is smallest, and the square has
 $$ g(c) = \frac{p}{c^2} + \frac{(c - \bar{c})^2}{S_{cc}\,c^2} . $$
 With $z = 1/c$ this is $p z^2 + (1 - \bar{c} z)^2/S_{cc}$, a parabola in $z$. Its slope is zero when $2 p z = 2\bar{c}\,(1 - \bar{c} z)/S_{cc}$. Multiply by $S_{cc}\,c/2$ and you get $p\,S_{cc} = \bar{c}\,(c - \bar{c})$. This is the result.
 
-(c) $S_{cc}/\bar{c} = 14$. One reading: $5 + 14 \times 1.167 = 21.3$. Three readings: $5 + 14 \times 0.5 = 12.0$. Very many: $5 + 14/6 = 7.3$.
+(c) $S_{cc}/\bar{c} = 14$. One reading: $5 + 14 \times 1.167 = 21.3$. Three readings: $5 + 14 \times 0.5 = 12.0$. No end of readings: $5 + 14/6 = 7.3$.
 
 (d) As long as you stay between the glasses, the bar in percent falls all the way up to the last one. So the upper end is the best place there. It does *not* mean that you should read at 21 mg/L. The formula does not know whether the line is still a line there.
 :::
@@ -241,9 +241,9 @@ First find how many grams are in the drop.
 :::
 
 ::: solution exr:cal-molecules-at-the-limit
-(a) The drop is $5 \times 10^{-5}$ L, so it holds $5 \times 10^{-14}$ g. Divided by 793 g/mol this is $6.3 \times 10^{-17}$ mol. Times $6.022 \times 10^{23}$ per mol it gives $3.8 \times 10^{7}$ molecules. For lead it is $1.5 \times 10^{8}$ atoms.
+(a) The drop is $5 \times 10^{-5}$ L, so it holds $5 \times 10^{-14}$ g. Divided by 793 g/mol this is $6.3 \times 10^{-17}$ mol. Times $\const[4]{N_A}$ it gives $3.8 \times 10^{7}$ molecules. For lead it is $1.5 \times 10^{8}$ atoms.
 
-(b) One molecule has the mass $793/(6.022 \times 10^{23}) = 1.3 \times 10^{-21}$ g. In $5 \times 10^{-5}$ L this makes $2.6 \times 10^{-17}$ g/L.
+(b) One molecule has the mass $793/N_\mathrm{A} = 1.3 \times 10^{-21}$ g. In $5 \times 10^{-5}$ L this makes $2.6 \times 10^{-17}$ g/L.
 
 (c) If the best laboratory says "not found", then a single drop can still hold millions of molecules. That is no reason to be afraid. It says that "nothing" is not a word for a measurement. Whether so few molecules do any harm is another question, and Volume E8 asks it.
 :::

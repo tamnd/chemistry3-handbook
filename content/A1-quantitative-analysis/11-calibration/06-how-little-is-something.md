@@ -2,7 +2,7 @@
 title: How Little Is Something?
 ---
 
-A person asks a laboratory if there is lead in the water of a kitchen. The answer comes back: "0". That is a comfort. It is also a sentence that no laboratory in the world can stand behind. What did the instrument really say?
+A person asks a laboratory if there is lead in the water of a kitchen. The answer comes back: "0". That is a comfort. It is also a sentence that no laboratory in the world can stand behind. What did the instrument say?
 
 ## Nothing has a width {#sec:cal-blank-width}
 
@@ -44,7 +44,7 @@ The blank scatters with 0.0012, and the slope is 0.050 L/mg. How little dye does
 
 *To give a number.* At the limit the bar is a third of the value, and that is a poor number. Many laboratories ask for ten times the scatter, so that the bar is a tenth of the value: $10 \times 0.0012/0.050 = 0.24$ mg/L [@harveylimit2026].
 
-*Is it sensible?* The lowest standard of our line has 2 mg/L. The limit is 28 times lower, and there the line has not been tested. Before anybody believes the 0.072, one more glass with about 0.1 mg/L has to show that the instrument really sees it.
+*Is it sensible?* The lowest standard of our line has 2 mg/L. The limit is 28 times lower, and there the line has not been tested. Before anybody believes the 0.072, one more glass with about 0.1 mg/L has to show that the instrument sees it.
 :::
 
 Always say which factor you used. The guide for medicines takes 3.3 in place of 3 [@fdaq2r22024], and with 3.3 the same instrument has a limit of 0.079 mg/L. One way to get such a factor is this. You allow 5 percent of false alarms and 5 percent of misses. Then the line stands 1.645 widths above the blank, and the smallest amount that is still safe stands 1.645 widths above the line. Together that is 3.29.
@@ -59,7 +59,7 @@ The readings of this glass have their middle on the line. Half of them fall belo
 | --- | --: | --: | --: | --: | --: | --: |
 | Found, in percent of the readings | 0.1 | 2 | 16 | 50 | 84 | 99.9 |
 
-The limit protects you from a false "yes". It does not protect you from a false "no". If you need to be sure that nothing is missed, you must go to about twice the limit. There, 999 of 1,000 are found.
+The limit protects you from a false "yes". It does not protect you from a false "no". If you need to be sure that nothing is missed, you must go to about twice the limit. There, 999 of 1000 are found.
 
 So there are three zones, and in each of them you may say something else (@fig:cal-three-zones).
 
@@ -76,7 +76,7 @@ You can measure the limit of your own eye. Somebody prepares three glasses behin
 That is the difficulty. How many right answers do you need before we believe you?
 
 ::: example ex:cal-last-drop (Seven of ten)
-Somebody does ten rounds with the same trace and is right seven times. How likely is that by luck alone?
+Somebody does ten rounds with the same trace and is right seven times. How likely is that by luck?
 
 *By luck.* In each round the chance is $1/3$. Seven right and three wrong in one fixed order have the chance $(1/3)^7 (2/3)^3 = 8/59{,}049$. There are 120 orders, so exactly seven has the chance $960/59{,}049$. For eight, nine and ten right answers we get $180$, $20$ and $1$ of $59{,}049$. Together that is
 $$ \frac{960 + 180 + 20 + 1}{59{,}049} = \frac{1161}{59{,}049} = 0.020 . $$

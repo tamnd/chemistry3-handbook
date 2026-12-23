@@ -60,7 +60,7 @@ Your two sheets. Left, five points for the ruler. Right, the empty axes for what
 
 **The square.** $g = -1.249/17{,}556 = -7.114 \times 10^{-5}$ for a step of $k$. In millions of units this is $-7.114 \times 10^{-5}/0.15^2 = -0.003162$, the number in front of $L^2$ in @ex:cal-pontius.
 
-**What is left** at the five places is $-0.05$, $0.07$, $-0.17$, $-0.04$ and $-0.04$ thousandths. This is as small as the noise and has no shape. You are done, and a term with $k^3$ would only follow the noise.
+What is left at the five places is $-0.05$, $0.07$, $-0.17$, $-0.04$ and $-0.04$ thousandths. This is as small as the noise and has no shape. You are done, and a term with $k^3$ would only follow the noise.
 
 The institute publishes certified values for this set, so that people can test their computer programs. A program gave us 0.00067357 for the constant, 0.732059 for a million units and $-0.00316082$ for the square, and these agree with the certified ones [@nistloadcell2012].
 

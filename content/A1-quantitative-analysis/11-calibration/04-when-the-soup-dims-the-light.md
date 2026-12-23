@@ -70,7 +70,7 @@ A glass of soup gives the signal 0.080. In a second glass of the same soup you a
 *Is it sensible?* Could it be scatter? A step is the difference of two readings with 0.0012 each, so it is uncertain by $\sqrt{2} \times 0.0012 = 0.0017$. That is 2 percent of the step. The 20 percent that are missing are ten times as much. So it is real, and the water line is not allowed.
 :::
 
-The share of a known addition that you find again is called a *recovery*. Here it is 80 percent. You met the word in Chapter 2, where some of the substance was lost on the way to the clear solution. There the molecules were gone. Here all of them are in the glass, and some of them do not speak. One number cannot tell the two cases apart, and for a first test it does not have to. A recovery that is not near 100 percent means stop.
+The share of a known addition that you find again is called a *recovery*. Here it is 80 percent. You met the word in Chapter 2, where some of the substance was lost on the way to the clear solution. There the molecules were gone. Here all of them are in the glass, and some of them do not speak. @fig:cal-one-addition shows the two steps. One number cannot tell the two cases apart, and for a first test it does not have to. A recovery that is not near 100 percent means stop.
 
 ::: figure fig:cal-one-addition {fig=a1-11-one-known-addition width=1}
 The test with one addition. The dye is the same, and the step in the soup is shorter than the step in water.

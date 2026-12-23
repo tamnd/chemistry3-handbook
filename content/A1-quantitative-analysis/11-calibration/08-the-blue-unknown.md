@@ -23,8 +23,8 @@ You need a second person and about an hour and a half. @fig:cal-lab-setup shows 
 - **Cups:** take clear plastic and no glass, because wet hands drop things. The syringe has no needle.
 - **The floor:** wipe up each spill at once with a wet cloth, because a wet floor is slippery.
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit. A scale with a plug does not stand near the water.
-- **The bottle of food colour** stands where no small child can reach it.
-- **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **No child under six years is in the room,** because a small child can choke on the cap of the syringe. After the lab the syringe with its cap and the bottle of food colour go where no small child can reach them.
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Throw away:** all of the blue water goes into the sink straight after the pictures, with water after it.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

@@ -1,5 +1,5 @@
 ---
-title: Look at What Is Left
+title: What the Line Leaves
 ---
 
 Volume F3 told you to draw the residuals before you believe a line (F3, @sec:fit-four-shapes). Here you do it for a living. You have to decide whether you may use the line, and what you do when you may not.
@@ -23,9 +23,9 @@ The line through the forty points is $y = 0.00615 + 0.72210\,L$, with the load $
 
 The line gives
 $$ L = \frac{1.09146 - 0.00615}{0.72210} = 1.50299 . $$
-This is 1,502,990 units, and it is 2,990 too many. The curve gives 1,499,740 units, and it is wrong by 260.
+This is 1,502,990 units, and it is 2990 too many. The curve gives 1,499,740 units, and it is wrong by 260.
 
-*Is it sensible?* The points scatter around the curve with $2.05 \times 10^{-4}$, and divided by the slope this is 284 units. So an error of 260 is what one reading of this cell does. An error of 2,990 is ten times as much. At the small end it is worse: for the load of 150,000 the line says 144,080, and that is 4 percent less.
+*Is it sensible?* The points scatter around the curve with $2.05 \times 10^{-4}$, and divided by the slope this is 284 units. So an error of 260 is what one reading of this cell does. An error of 2990 is ten times as much. At the small end it is worse: for the load of 150,000 the line says 144,080, and that is 4 percent less.
 :::
 
 Ten times more error, and it is a gift: the arch is not in the cell. It is in the line that somebody laid through the points.
@@ -75,17 +75,17 @@ In A you may use the line. In B you need a curve. In C you must look for a glass
 
 The line has an arch. What now?
 
-**Take a curve.** One more term, $A = A_0 + B c + C c^2$, and a spreadsheet finds the three numbers. @fig:cal-line-or-square shows what it does with the load cell. The price is that you need more standards, at least six or seven, because a curve needs points in the middle that hold it. And stop at the square. A curve with five terms can pass through six points *exactly*, and between the points it swings about as it likes. Then nothing is left over, and there is nothing left that could warn you.
+**Take a curve.** One more term, $A = A_0 + B c + C c^2$, and a spreadsheet finds the three numbers. @fig:cal-line-or-square shows what it does with the load cell. The price is that you need more standards, at least six or seven, because a curve needs points in the middle that hold it. And stop at the square. A curve with five terms can pass through six points *exactly*, and between the points it swings about freely. Then nothing is left over, and there is nothing left that could warn you.
 
 ::: figure fig:cal-line-or-square {fig=a1-11-line-or-square width=1}
 What is left of the load cell after a line, and after a curve with a square. The scale is the same. Data: [@nistloadcell2012].
 :::
 
-**Take a shorter range.** Every curve looks straight if you take a piece that is short enough. With the loads up to 1,050,000 only, the largest error of the line falls from 5,600 units to about 600. If your samples all lie in this piece, you have no reason to calibrate the rest. The arch has not gone away, it has become smaller than you care about.
+**Take a shorter range.** Every curve looks straight if you take a piece that is short enough. With the loads up to 1,050,000 only, the largest error of the line falls from 5600 units to about 600. If your samples all lie in this piece, you have no reason to calibrate the rest. The arch has not gone away, it has become smaller than you care about.
 
 **Let the points speak with different voices.** This is the way out of the funnel. The point with 100 mg/L jumps ten times as far as the point with 10 mg/L, so it should have less to say. The rule comes from Volume F3: each squared residual is divided by the variance of its point (@eq:fit-weights). When all points have the same error in percent, the weight is $1/c^2$. This makes a large difference at the low end, and @exr:cal-funnel lets you find out how large.
 
-Which one do you take? Ask how good the answer must be. If somebody needs the load to 1 percent, then the straight line of Pontius does the work above 600,000 units, arch or no arch, and nobody should calibrate the cell again for the sake of beauty. If somebody needs it to 0.1 percent, the line fails nearly everywhere. A residual is not good or bad. It is smaller or larger than what you need.
+Which one do you take? Ask how good the answer must be. If somebody needs the load to 1 percent, then the straight line of Pontius does the work above 600,000 units, arch or no arch. Nobody should calibrate the cell again to get a prettier picture. If somebody needs it to 0.1 percent, the line fails nearly everywhere. A residual is not good or bad. It is smaller or larger than what you need.
 
 ::: check chk:cal-which-pattern
 @fig:cal-check-pattern shows what is left of four calibrations.

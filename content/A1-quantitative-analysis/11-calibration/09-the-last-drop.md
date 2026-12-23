@@ -8,7 +8,7 @@ title: The Last Drop
 
 Nobody has written a detection limit on your eye. *How little blue in a glass of water can you tell from no blue at all?* And how do you prove it to somebody who thinks that you only guessed?
 
-A person who knows which glass is blue will see it. This is not a lie, the eye is made like that. So you need a second person who knows, and you must not know. You also need a number of right answers that you agree on *before* the first look.
+A person who knows which glass is blue will see it. This is not a lie, the eye is made like that. So you need a second person who knows, and you must not know. And you two agree *before* the first look how many right answers will count as proof.
 
 Write down your guess: I can still see ______ drops of food colour in a bath tub of 100 litres.
 
@@ -25,14 +25,14 @@ You need a second person, a die and about an hour. You can do it on the same day
 - **Cups:** take clear plastic and no glass, because wet hands drop things. The syringe has no needle.
 - **The floor:** wipe up each spill at once with a wet cloth, because a wet floor is slippery.
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit. A scale with a plug does not stand near the water.
-- **The die and the bottle:** a small child can choke on the die, so it goes back into its box after the lab. The bottle of food colour stands where no small child can reach it.
-- **In an eye:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **No child under six years is in the room,** because a small child can choke on the die and on the cap of the syringe. After the lab the die, the syringe with its cap and the bottle of food colour go where no small child can reach them.
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Throw away:** all of the blue water goes into the sink, with water after it.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
-**On the table.** Three equal clear plastic cups, two plastic jugs, a kitchen scale, a syringe without a needle, blue food colour, a die, a sheet of white paper, a spoon, and a box or a large book as a screen.
+**On the table.** Three equal clear plastic cups, two plastic jugs, a spoon and a kitchen scale. A syringe without a needle and the blue food colour. A die, a sheet of white paper, and a box or a large book as a screen (@fig:cal-lab-glasses).
 
 **The four blues.** The *thin blue* is two drops of food colour in 200 g of water.
 
@@ -78,7 +78,7 @@ Fewer rounds need nearly all answers right. With eighteen rounds, ten are enough
 
 **Eye against phone.** In @sec:cal-blue-change the phone had a limit of about 0.2 mL of the thin blue in 100 g. That lies between blue 3 and blue 4. Where is yours? One millilitre of the thin blue in 100 g is about one drop of food colour in 10 litres. So blue 1 is ten drops in a bath tub, and you can compare this with your guess.
 
-**You see:** a cup that is not quite as white as the others. **The particles:** in blue 4, one drop of the colour has been shared out over 80 litres, and still every small drop of this water has a crowd of dye molecules in it (@exr:cal-molecules-at-the-limit). **The symbols:** the chance of seven or more is $1161/59{,}049$.
+**You see:** a cup that is a trace less white than the others. **The particles:** in blue 4, one drop of the colour has been shared out over 80 litres, and still every small drop of this water has a crowd of dye molecules in it (@exr:cal-molecules-at-the-limit). **The symbols:** the chance of seven or more is $1161/59{,}049$.
 
 ## Change one thing {#sec:cal-drop-change}
 

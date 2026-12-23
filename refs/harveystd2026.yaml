@@ -9,3 +9,5 @@ url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Ch
 accessed: 2026-12-23
 open: true
 note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: nothing is copied. One standard against several, external standards, standard additions and internal standards."
+uses:
+  A1/11: "Standards, additions and internal standards, among the other books."

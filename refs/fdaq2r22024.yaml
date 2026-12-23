@@ -7,3 +7,5 @@ url: "https://www.fda.gov/media/161201/download"
 accessed: 2026-12-23
 open: true
 note: "March 2024. Sections 3.2.2 and 3.2.3: at least five concentrations, a look at the residuals, and the detection limit as 3.3 times the scatter divided by the slope."
+uses:
+  A1/11: "At least five concentrations, and the factor 3.3."

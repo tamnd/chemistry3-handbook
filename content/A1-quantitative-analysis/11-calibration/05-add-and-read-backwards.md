@@ -77,7 +77,7 @@ One more thing belongs here, because it is so easy to forget. Each addition brin
 
 Some errors are different in each glass. A little of the sample stays in the funnel. The syringe draws 4 percent less this time. The flame flickers. Additions do not help against this, because each portion has its own bad luck.
 
-Think of a runner who wants to know if she is in good form today. The time alone does not say it, because there is wind. But if a friend runs beside her, a friend whose speed she knows, both run in the same wind. The difference between them tells her more than the clock (@fig:cal-runner).
+Think of a runner. Is she in good form today? The time by itself does not say it, because there is wind. But if a friend runs beside her, a friend whose speed she knows, both run in the same wind. The difference between them tells her more than the clock (@fig:cal-runner).
 
 ::: figure fig:cal-runner {fig=a1-11-runner-at-your-side width=1}
 Two substances go the same way and lose the same share. The amounts at the end say little, and their ratio says what the ratio was at the start.

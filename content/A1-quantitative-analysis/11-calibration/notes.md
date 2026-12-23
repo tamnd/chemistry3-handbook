@@ -36,6 +36,6 @@ David Harvey's free textbook has one section on standards, additions and interna
 
 1. A laboratory reports "below 0.08" to a person who is afraid of her water. How would you explain it to her in two sentences?
 2. Two teachers mark the same tests, and one is always 5 percent stricter. Is this a shift, a tilt or a scatter? How would you find out?
-3. Somebody says: "I have thrown out the bad point, and now the line is beautiful." What do you ask?
+3. Somebody says: "I have thrown out the bad point, and now the line is perfect." What do you ask?
 
 And one thing to show at a table, with paper only. Lay @fig:cal-opening before somebody, and cover the words under it. Ask which line that person would buy. Then uncover @fig:cal-look-here.

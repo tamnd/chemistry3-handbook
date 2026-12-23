@@ -9,7 +9,7 @@ To make the line you went from the amount to the signal. In the work of each day
 Two things are uncertain here, and neither knows of the other. The reading of the sample scatters. And the line is not exactly where you drew it, because the six points under it scattered too. So you do not go across from a height to a line. You go from a strip to a strip, and what comes down on the axis is a piece of the axis and not a point (@fig:cal-read-back).
 
 ::: figure fig:cal-read-back {fig=a1-11-read-back width=1}
-From the signal to the amount. The strip of the reading meets the strip of the line, and the shadow on the axis below is the answer. The scatter is drawn 40 times as large as in the example.
+From the signal to the amount. The strip of the reading meets the strip of the line, and the shadow on the axis below is the answer. The scatter is drawn 40 times as large as in the example. The bar is a little narrower than the crossing of the two strips, because two bad lucks rarely come together.
 :::
 
 ::: example ex:cal-read-back (A yellow drink, thinned)
@@ -53,7 +53,7 @@ The first two extra readings bring much. After that you pay more and more for le
 The bar at 4.60 mg/L against the number of readings of the sample, for a line of 6 and a line of 12 glasses. Each curve comes down to its own floor.
 :::
 
-For one sample the rule is simple. When $M$ equals $N$, the two terms are the same size, and then stop. For forty samples it is different. Now each extra reading costs you forty readings, and the line is made only once. With many samples, a better line is the cheaper way.
+For one sample the rule is simple. When $M$ equals $N$, the two terms are the same size, and then stop. For forty samples it is different. Now each extra reading costs you forty readings, and the line is made only once. With many samples, a better line is the cheaper way. @fig:cal-bar-numbers names the three terms, and beside each one what you can do about it.
 
 ::: figure fig:cal-bar-numbers {fig=a1-11-numbers-of-the-bar width=1}
 The three terms under the root, for the sample of the example. Each one asks for something else from you.
@@ -65,7 +65,7 @@ And what is a repeat? If you read one and the same glass three times, you averag
 
 Here is a case where the formula is too careful. Two drinks are read on the same line, each five times. They give 4.60 and 4.66 mg/L, and each has $u = 0.015$. Are they different?
 
-Your first idea is to add the squares: $\sqrt{0.015^2 + 0.015^2} = 0.021$. The difference is 0.06, not quite three times as much. But think of the line. If it lies too high, *both* results are too small, and by the same amount. In the difference this part goes away. What stays are the two sets of five readings:
+Your first idea is to add the squares: $\sqrt{0.015^2 + 0.015^2} = 0.021$. The difference is 0.06, a little less than three times as much. But think of the line. If it lies too high, *both* results are too small, and by the same amount. In the difference this part goes away. What stays are the two sets of five readings:
 $$ u(c_1 - c_2) = \frac{s}{B}\sqrt{\frac{1}{5} + \frac{1}{5}} = 0.024 \times 0.632 = 0.015\ \mathrm{mg/L} . $$
 The difference is four times its uncertainty, and that is a real difference.
 

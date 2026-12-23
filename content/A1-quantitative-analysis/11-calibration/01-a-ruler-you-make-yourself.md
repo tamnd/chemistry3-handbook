@@ -8,7 +8,7 @@ A ruler from a shop has its marks already. An instrument has none. It says 0.231
 
 This chapter has one example that goes all the way through. It is a yellow dye in water, read in a cell of 1 cm. The numbers are invented, but they are of the size that a good school or student instrument gives.
 
-You dissolve a weighed amount of the pure dye and thin it to five glasses with 2, 4, 6, 8 and 10 mg/L. These are the *standards*. Then you make a sixth glass with everything that the others have, the same water, the same drops of buffer, and with no dye. This is the *blank*. You read all six:
+You dissolve a weighed amount of the pure dye and thin it to five glasses with 2, 4, 6, 8 and 10 mg/L. These are the *standards*. Then you make a sixth glass with everything that the others have, the same water, the same drops of buffer, and with no dye. This is the *blank*. You read all six (@fig:cal-five-standards):
 
 | $c$ in mg/L | 0 | 2 | 4 | 6 | 8 | 10 |
 | --- | --: | --: | --: | --: | --: | --: |
@@ -18,11 +18,11 @@ You dissolve a weighed amount of the pure dye and thin it to five glasses with 2
 The six glasses of the calibration and the sample. The sample belongs between the standards and not at their end.
 :::
 
+@fig:cal-three-views shows why this can work at all: each molecule of dye takes away its share of the light, whoever its neighbours are. That is a promise about molecules, and the six glasses are the test of it.
+
 ::: figure fig:cal-three-views {fig=a1-11-three-views-standards width=1}
 The same thing in three views. More dye makes the glass darker, more molecules stand in the way of the light, and the number goes up in equal steps.
 :::
-
-@fig:cal-three-views shows why this can work at all: each molecule of dye takes away its share of the light, whoever its neighbours are. That is a promise about molecules, and the six glasses are the test of it.
 
 ::: definition def:cal-calibration-line (Calibration line) {lean="none: a definition of a word, with nothing to prove"}
 A **calibration line** is the line, or the curve, that gives the signal of an instrument for each concentration of one substance. It is found from standards, that is, from samples whose concentration is known. For a straight one,
@@ -47,7 +47,7 @@ Read the same glasses in the order 6, 0, 10, 4, 2, 8. Now the slope is 0.0501, w
 A drift of 0.002 for each reading. Left, the glasses were read in the order of their strength. Right, in a mixed order. Above the line, below what is left of each point. Computed.
 :::
 
-The institute whose data you will meet in the next section says the same about its own experiment: the loads were put on in rising order, and this makes it hard to see whether there was a drift [@nistloadcell2012]. Mix the order. Draw it with a die or with cards, and not by feeling. And after the last glass, read the first one again.
+The institute whose data you will meet in the next section says the same about its own experiment. The loads were put on in rising order, and so it is hard to see whether there was a drift [@nistloadcell2012]. Mix the order. Draw it with a die or with cards, and not by feeling. And after the last glass, read the first one again.
 
 ## One bottle or a staircase {#sec:cal-dilution}
 
@@ -57,7 +57,7 @@ There are two ways to make the five glasses. In the first way each glass gets it
 Two ways to thin a stock solution. An error at the red step reaches one glass on the left and all glasses below it on the right.
 :::
 
-On the staircase each step has its own small error, and each glass inherits the errors of all steps above it. If one step is good to 0.5 percent, the fifth glass is good to $\sqrt{5} \times 0.5 = 1.1$ percent. With one portion for each glass, every glass has 0.5 percent. So take portions from one stock when you can. Use the staircase when you must go down by a factor of 1,000, because nobody can take a thousandth of a glass with a good pipette in one step.
+On the staircase each step has its own small error, and each glass inherits the errors of all steps above it. If one step is good to 0.5 percent, the fifth glass is good to $\sqrt{5} \times 0.5 = 1.1$ percent. With one portion for each glass, every glass has 0.5 percent. So take portions from one stock when you can. Use the staircase when you must go down by a factor of 1000, because nobody can take a thousandth of a glass with a good pipette in one step.
 
 One error is the same in both ways, and it is the worst one. If the stock itself is 3 percent too strong, all glasses are 3 percent too strong. The points still lie on a perfect line, and nothing on the sheet of paper gives you a hint. There is only one help against it: a second stock, weighed on another day or by another person, and one glass of it among the others. If this glass does not lie on the line, one of the two stocks is wrong.
 

@@ -117,3 +117,98 @@
   dim: 1
   unit: 1
   home: A1/10-colour-and-concentration
+- symbol: c
+  name: mass of the substance in a volume of the solution
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: \bar{c}
+  name: mean concentration of the standards
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: A_0
+  name: signal of a sample with nothing in it
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: B
+  name: slope of the calibration line
+  dim: L^3 M^-1
+  unit: m^3/kg
+  home: A1/11-calibration
+- symbol: s
+  name: scatter of the points around the calibration line
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: s_0
+  name: scatter of the blank
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: S
+  name: signal, as an absorbance
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: S_{cc}
+  name: sum of the squared distances of the standards from their mean
+  dim: M^2 L^-6
+  unit: kg^2/m^6
+  home: A1/11-calibration
+- symbol: u
+  name: uncertainty of a concentration that is read back
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: M
+  name: number of readings of the sample
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: x
+  name: added concentration
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: c_0
+  name: concentration in the sample before an addition
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: k
+  name: slope of the line of the additions
+  dim: L^3 M^-1
+  unit: m^3/kg
+  home: A1/11-calibration
+- symbol: c_\mathrm{L}
+  name: detection limit
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: c_\mathrm{s}
+  name: concentration of the standard that is added
+  dim: M L^-3
+  unit: kg/m^3
+  home: A1/11-calibration
+- symbol: V_0
+  name: volume of the sample before an addition
+  dim: L^3
+  unit: m^3
+  home: A1/11-calibration
+- symbol: v
+  name: volume of the standard that is added
+  dim: L^3
+  unit: m^3
+  home: A1/11-calibration
+- symbol: L
+  name: load on the load cell, in the units of the source
+  dim: 1
+  unit: 1
+  home: A1/11-calibration
+- symbol: y
+  name: deflection of the load cell
+  dim: 1
+  unit: 1
+  home: A1/11-calibration

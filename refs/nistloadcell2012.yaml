@@ -8,3 +8,5 @@ url: https://www.itl.nist.gov/div898/handbook/pmd/section6/pmd61.htm
 accessed: 2026-12-23
 open: true
 note: "Forty points of a load cell, the line and the curve with a square that were fitted to them, and the plots of the residuals. The page does not name the unit of the load."
+uses:
+  A1/11: "The forty points, the line and the curve, and the note on the order of the loads."
