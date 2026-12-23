@@ -40,7 +40,7 @@ Nếu bạn không chắc trong giờ kiểm tra, đừng cố nhớ dấu nào.
 *"Trong pin mới, cực âm đầy electron. Khi tất cả đã chạy sang cực dương thì pin cạn."* Hãy nghĩ đến pin nhỏ của chúng ta, với 36 C cho một giờ ánh sáng. Giả sử số điện tích ấy nằm sẵn trong hai cốc, dương ở cốc này và âm ở cốc kia, cách nhau 10 cm. Chúng sẽ kéo nhau với một lực $1{,}2 \times 10^{15}$ N. Đó là trọng lượng của một khối đá hình lập phương có cạnh 3,5 km. Các cốc thật chẳng cảm thấy gì. Cả hai bên đều trung hoà điện, chỉ thừa hoặc thiếu vài triệu electron (@sec:ele-the-bridge).
 :::
 
-Thứ mà pin cất giữ là một cặp chất sẽ phản ứng với nhau nếu có thể. Electron thì đằng nào cũng có trong mọi mẩu kim loại, và một cục pin hết có đúng số electron của một cục pin mới. Bạn có thể gặp hình dung sai này ở những chỗ rất đáng tin: ngay sổ tay của một hãng làm pin cũng nói đến "electron được cất trữ" [@energizer2018, page 3]. Cái mà pin mới có là một chỗ thấp để electron rơi xuống.
+Thứ mà pin cất giữ là một cặp chất sẽ phản ứng với nhau nếu có thể. Electron thì đằng nào cũng có trong mọi mẩu kim loại, và một cục pin đã hết điện có đúng số electron của một cục pin mới. Bạn có thể gặp hình dung sai này ở những chỗ rất đáng tin: ngay sổ tay của một hãng làm pin cũng nói đến "electron được cất trữ" [@energizer2018, page 3]. Cái mà pin mới có là một chỗ thấp để electron rơi xuống.
 
 ## Có phải pin hết khi hai bên bằng nhau? {#sec:ele-equal-at-the-end}
 

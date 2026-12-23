@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.45pt" height="194.34pt" viewBox="0 0 377.45 194.34">
 <!-- figure p2-13-solver-steps from figs/P2/p2-13-solver-steps.py, function solver_steps; fig:sea-solver-steps -->
-<metadata id="m3-figure">{"name": "p2-13-solver-steps", "source": "figs/P2/p2-13-solver-steps.py", "function": "solver_steps", "labels": ["fig:sea-solver-steps"], "sha256": "6761df89a197cdd62c069f2044c708d5f4cffe42e71c3cf195e8590105d348c3", "kind": "graph", "sidecar": "b3b336fa7c10090f4ecfcf58911ccae7b1e232e811ec3f6e2ee5ab5b82dd5008", "alt": "Left: the alkalinity that the water would have, against the pH from 7.5 to 8.6, a rising curve, and a level line at the measured 2305. Numbered dots on the curve: 1 at pH 8, 2 at 8.5, 3 at 8.25, 4 at 8.125. Right: the bars that are left after each step, from 7 to 9 at the top, each half as long as the one before; they close on 8.038."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-solver-steps", "source": "figs/P2/p2-13-solver-steps.py", "function": "solver_steps", "labels": ["fig:sea-solver-steps"], "sha256": "6761df89a197cdd62c069f2044c708d5f4cffe42e71c3cf195e8590105d348c3", "kind": "graph", "sidecar": "bf1c62d9699dcdb8bbe973c99ecaf62e3246145aa57873f2c6237f3b618a6467", "alt": "Left: the alkalinity that the water would have, against the pH from 7.5 to 8.6, a rising curve, and a level line at the measured 2305. Numbered dots on the curve: 1 at pH 8, 2 at 8.5, 3 at 8.25, 4 at 8.125. Right: the bars that are left after each step, from 7 to 9 at the top, each half as long as the one before; they close on 8.038."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="171.61pt" viewBox="0 0 297.74 171.61">
 <!-- figure p2-06-the-clock-is-a-rate-meter from figs/P2/p2-06-the-clock-is-a-rate-meter.py, function rate_meter; fig:fas-the-clock-is-a-rate-meter -->
-<metadata id="m3-figure">{"name": "p2-06-the-clock-is-a-rate-meter", "source": "figs/P2/p2-06-the-clock-is-a-rate-meter.py", "function": "rate_meter", "labels": ["fig:fas-the-clock-is-a-rate-meter"], "sha256": "001084a28f8ea2de05c42b588ca58f3b6ff8f707754839257726f1963a54dde6", "kind": "graph", "sidecar": "1369de05f0f3758f7d820c5e8379f655a1f96f2b81d524633eb2b65a793ba087", "alt": "A graph of the concentration of vitamin C against time: a straight line falls from 3.263 mmol/L at the start to zero at 119.6 seconds. The height, the width and the slope of the triangle have their names."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-the-clock-is-a-rate-meter", "source": "figs/P2/p2-06-the-clock-is-a-rate-meter.py", "function": "rate_meter", "labels": ["fig:fas-the-clock-is-a-rate-meter"], "sha256": "001084a28f8ea2de05c42b588ca58f3b6ff8f707754839257726f1963a54dde6", "kind": "graph", "sidecar": "d9247b21e781a0e79efc7f88a13a1abf30a7562801381e0e399add3a7236d19c", "alt": "A graph of the concentration of vitamin C against time: a straight line falls from 3.263 mmol/L at the start to zero at 119.6 seconds. The height, the width and the slope of the triangle have their names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -299,23 +299,28 @@
 <use xlink:href="#glyph-2-4" x="84.493" y="128.81"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="165.89" y="117.012"/>
-<use xlink:href="#glyph-2-12" x="169.719" y="117.012"/>
-<use xlink:href="#glyph-2-11" x="174.228" y="117.012"/>
+<use xlink:href="#glyph-2-11" x="158.013" y="117.012"/>
+<use xlink:href="#glyph-2-12" x="161.842" y="117.012"/>
+<use xlink:href="#glyph-2-11" x="166.351" y="117.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="180.293" y="117.012"/>
-<use xlink:href="#glyph-2-13" x="184.122" y="117.012"/>
-<use xlink:href="#glyph-2-14" x="188.935" y="117.012"/>
-<use xlink:href="#glyph-2-15" x="193.685" y="117.012"/>
-<use xlink:href="#glyph-2-16" x="198.292" y="117.012"/>
-<use xlink:href="#glyph-2-9" x="202.291" y="117.012"/>
+<use xlink:href="#glyph-2-11" x="172.416" y="117.012"/>
+<use xlink:href="#glyph-2-13" x="176.245" y="117.012"/>
+<use xlink:href="#glyph-2-14" x="181.058" y="117.012"/>
+<use xlink:href="#glyph-2-15" x="185.808" y="117.012"/>
+<use xlink:href="#glyph-2-16" x="190.415" y="117.012"/>
+<use xlink:href="#glyph-2-9" x="194.414" y="117.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="209.377" y="117.012"/>
-<use xlink:href="#glyph-2-8" x="213.76" y="117.012"/>
-<use xlink:href="#glyph-2-9" x="217.849" y="117.012"/>
-<use xlink:href="#glyph-2-13" x="222.697" y="117.012"/>
+<use xlink:href="#glyph-2-17" x="201.5" y="117.012"/>
+<use xlink:href="#glyph-2-8" x="205.883" y="117.012"/>
+<use xlink:href="#glyph-2-9" x="209.971" y="117.012"/>
+<use xlink:href="#glyph-2-13" x="214.82" y="117.012"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-2-3" x="221.87" y="117.012"/>
+<use xlink:href="#glyph-2-8" x="224.231" y="117.012"/>
+<use xlink:href="#glyph-2-1" x="228.32" y="117.012"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="177.096" y="102.187"/>

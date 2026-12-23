@@ -2,10 +2,13 @@ key: harveyac21
 type: web
 authors:
   - "David Harvey"
-title: "Analytical Chemistry 2.1, Sections 7.1 and 7.2"
+title: "Analytical Chemistry 2.1"
 publisher: "LibreTexts"
 year: 2026
-url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)/07%3A_Obtaining_and_Preparing_Samples_for_Analysis"
+url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Chemistry_2.1_by_David_Harvey/Analytical_Chemistry_2.1_(Harvey)"
 accessed: 2026-12-23
 open: true
-note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: only numbers are taken, in our own words. Its sampling constant for the ash is printed as 6.06; it follows from rounded steps, and without them it is 6.04."
+note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: only numbers are taken, in our own words. Sections 7.1 and 7.2 are about samples. Its sampling constant for the ash is printed as 6.06; it follows from rounded steps, and without them it is 6.04."
+uses:
+  A1/03: "Section 5.1, the conditions of a primary standard and salts with water; Section 9.2, the first standards, and the base with carbon dioxide; Section 9.4, solutions that are standardised again; Section 16.8, the list of recommended primary standards."
+  A1/14: "Section 15.4, control charts with their rules and Shewhart; Section 14.2, the plan with eight runs for seven conditions."

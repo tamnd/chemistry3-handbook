@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một định luật không ai đọc {#sec:far-note-law}
 
-Năm 1775, nhà hoá học Thuỵ Điển Torbern Bergman gán cho mỗi cặp chất một con số chỉ độ mạnh của mối liên kết giữa chúng. Ông nói: nếu B giữ A chặt hơn C giữ A, thì B đẩy C ra khỏi hợp chất với A, và đẩy ra hết sạch [@nernst1904, p. 432]. Quy tắc ấy không chừa chỗ cho chuyện dừng lại giữa đường. Nó cũng không chừa chỗ cho câu hỏi *bao nhiêu B?*
+Năm 1775, nhà hoá học Thuỵ Điển Torbern Bergman gán cho mỗi cặp chất một con số cho biết độ mạnh của mối liên kết giữa chúng. Ông nói: nếu B giữ A chặt hơn C giữ A, thì B đẩy C ra khỏi hợp chất với A, và đẩy ra hết sạch [@nernst1904, p. 432]. Quy tắc ấy không chừa chỗ cho chuyện dừng lại giữa đường. Nó cũng không chừa chỗ cho câu hỏi *bao nhiêu B?*
 
 Claude Louis Berthollet đặt câu hỏi đó vào năm 1801. Với ông, lượng chất cũng có tiếng nói, không chỉ độ mạnh. Ông giải thích được cả những phản ứng đi đến cùng. Ở đó có một sản phẩm rời khỏi hỗn hợp, thành tinh thể hay thành khí, nên đường về bị chặn [@nernst1904, p. 432]. Đó chính là lò nung vôi có ống khói trong @sec:far-more-of-one. Nhưng ông không có phương trình nào cho các lượng.
 
@@ -28,7 +28,7 @@ Năm 1906, hai trong số những nhà hoá học giỏi nhất nước Đức k
 
 Ở áp suất thường, đây là cuộc tranh cãi về những lượng rất nhỏ. Năm 1908, đang giữa lúc làm việc ấy, Haber quay lại với một bài toán mà ông đã bỏ ba năm trước: ammonia từ không khí, với lượng đủ để có lãi. Bây giờ ông có một $K$ đáng tin, và từ đó ông tính được mỗi áp suất sẽ cho bao nhiêu. @sec:far-cold-far kể phần còn lại. Các con số của Larson và Dodge ở đó thì ra đời sau mười lăm năm.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Mùa hè, một cái hồ mất nước vào không khí và nhận nước từ một con suối, và mực nước của nó giữ nguyên. Đó có phải là cân bằng không? Để tìm câu trả lời, bạn có thể làm gì với cái hồ mà không làm được với một chai đậy kín?
 2. Hai người muốn làm thay đổi $K$ của một phản ứng. Một người dùng chất xúc tác, người kia làm nóng hỗn hợp. Một trong hai người đã nhầm. Bạn có giải thích được là ai mà không dùng công thức nào không?

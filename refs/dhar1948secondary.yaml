@@ -8,3 +8,5 @@ pages: "2058"
 doi: 10.1039/jr9480002058
 open: false
 note: "Four secondary bromides with a strong base. We read the tables in the scan. The numbers are in data/O1/elimination-1948."
+uses:
+  - "O1/09: Four secondary bromides and their shares of alkene, for the text and for three problems."

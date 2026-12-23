@@ -44,7 +44,7 @@ Một đường thẳng có dạng $y = b + mx$. Ở đây $y$ là $\ln N$, $x$ 
 Nhưng logarit chỉ nhận con số thuần tuý, mà $N$ có đơn vị. Vậy $\ln N$ là cách viết ngắn của $\ln (N/\qty{1}{mg})$. Nếu dùng gam thay cho miligam thì con số nào trong hàng cũng nhỏ đi $\ln 1000 = 6{,}9$. Cả đường thẳng hạ xuống, còn độ dốc vẫn như cũ. Chu kì bán huỷ không quan tâm đến đơn vị của bạn.
 
 ::: pitfall pit:lgs-paper (Các điểm thấp nói to quá)
-Giả sử một cái cân lệch 1 mg. Ở 100 mg bạn không nhận ra: $\ln 101 - \ln 100 = 0{,}01$. Ở 2 mg, cùng sai số ấy có thể cho ra 3 mg, và $\ln 3 - \ln 2 = 0{,}41$. Trên tờ giấy này, các điểm cuối của sự phân rã nhảy lên nhảy xuống, tuy không ai đo chúng kém cẩn thận hơn (@fig:lgs-low-points). Đường thẳng nào coi mọi điểm như nhau thì sẽ bị những điểm tệ nhất kéo đi. Còn số đọc bằng không thì không có chỗ nào trên tờ giấy. Không có luỹ thừa nào của mười bằng không.
+Giả sử một cái cân lệch 1 mg. Ở 100 mg bạn không nhận ra: $\ln 101 - \ln 100 = 0{,}01$. Ở 2 mg, cùng sai số ấy có thể cho ra 3 mg, và $\ln 3 - \ln 2 = 0{,}41$. Trên tờ giấy này, các điểm cuối của sự phân rã nhảy lên nhảy xuống, tuy không ai đo chúng kém cẩn thận hơn (@fig:lgs-low-points). Đường thẳng nào coi mọi điểm như nhau thì sẽ bị những điểm tệ nhất kéo đi. Còn số đo bằng không thì không có chỗ nào trên tờ giấy. Không có luỹ thừa nào của mười bằng không.
 :::
 
 ::: figure fig:lgs-low-points {fig=f1-02-low-points width=1}
@@ -95,7 +95,7 @@ Diện tích bề mặt và thể tích của một khối lập phương theo c
 
 ## Một năng lượng từ một độ dốc {#sec:lgs-vapour}
 
-Quần áo ướt khô nhanh hơn vào ngày ấm. Trong nước ấm có nhiều phân tử hơn đủ năng lượng để rời khỏi các phân tử bên cạnh. Trong một cái chai đóng kín, chúng tụ lại phía trên mặt nước cho đến khi số quay về bằng số rời đi. Áp suất mà chúng gây ra lúc ấy là *áp suất hơi*. Các giá trị sau lấy từ công thức của hiệp hội quốc tế về tính chất của nước và hơi nước [@iapws1992]:
+Quần áo ướt khô nhanh hơn vào ngày ấm. Trong nước ấm, số phân tử đủ năng lượng để rời khỏi các phân tử bên cạnh nhiều hơn. Trong một cái chai đóng kín, chúng tụ lại phía trên mặt nước cho đến khi số quay về bằng số rời đi. Áp suất mà chúng gây ra lúc ấy là *áp suất hơi*. Các giá trị sau lấy từ công thức của hiệp hội quốc tế về tính chất của nước và hơi nước [@iapws1992]:
 
 | Nhiệt độ, °C | 20 | 25 | 40 | 60 | 80 | 100 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ $$ \ln p = \text{hằng số} - \frac{\Delta_\mathrm{vap}H}{R}\,\frac{1}{T}. $$ 
 
 Ở đây $\Delta_\mathrm{vap}H$ là nhiệt mà bạn phải đưa vào để biến một mol chất lỏng thành hơi. Vậy một bảng áp suất có chứa một năng lượng, và năng lượng ấy ẩn trong một độ dốc.
 
-::: example ex:lgs-vapour (Giá của một mol hơi nước)
+::: example ex:lgs-vapour (Năng lượng cho một mol hơi nước)
 *Bảng nói gì về năng lượng cần để giải phóng một mol phân tử nước?*
 
 Hãy vẽ hàng cuối theo hàng ngay trên nó (@fig:lgs-vapour-line). Sáu điểm trông như nằm trên một đường thẳng. Trước hết lấy độ dốc từ hai đầu:

@@ -1,7 +1,7 @@
 ---
 title: Vì sao ấm hơn thì nhanh hơn
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/05-why-warm-is-faster.md
-source_hash: d2547b69
+source_hash: b432d7e7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

@@ -23,7 +23,7 @@ Không khí ở Mauna Loa theo từng tháng, đo từ các bình mẫu [@scripp
 Trong một triệu phân tử không khí khô có khoảng 420 phân tử $\ce{CO2}$. Đó là 420 [ppm]{.idx}, tức là phần triệu. Thêm một phân tử vào 420 phân tử thì dễ nhận ra. Nhưng trong một triệu ấy có đến 209 500 phân tử $\ce{O2}$, và bớt một phân tử trong số đông như vậy thì khó thấy. @fig:eqp-thousand-of-air vẽ một nghìn phân tử, và bạn có thể tìm $\ce{CO2}$ trong đó. Vì thế, phòng thí nghiệm so oxygen với nitơ trong cùng một bình, rồi so tỉ số ấy với tỉ số của một bình chứa không khí cũ. Kết quả là một độ thay đổi tương đối rất nhỏ, đếm bằng phần triệu, và tên của nó là [per meg]{.idx}. Giá trị $-400$ per meg nói rằng cứ một triệu phân tử oxygen thì 400 phân tử đã mất.
 
 ::: figure fig:eqp-thousand-of-air {fig=p2-01-thousand-of-air width=1}
-Một nghìn phân tử không khí khô [@noaa1976, Table 3], với lượng $\ce{CO2}$ của ngày nay. Số phân tử $\ce{CO2}$ chưa đến một nửa, chỉ 0,42. Trong chất khí thật, các phân tử cách nhau khoảng mười lần bề rộng của chính chúng.
+Một nghìn phân tử không khí khô [@noaa1976, Table 3], với lượng $\ce{CO2}$ của ngày nay. Trong đó $\ce{CO2}$ chưa được nửa phân tử, chỉ 0,42. Trong chất khí thật, các phân tử cách nhau khoảng mười lần bề rộng của chính chúng.
 :::
 
 Vậy đó là bao nhiêu ppm của không khí? Lửa không đụng đến nitơ, nên lượng nitơ giữ nguyên hoặc gần như giữ nguyên. Khi đó tỉ số chỉ thay đổi vì oxygen thay đổi:
@@ -46,7 +46,7 @@ Mỗi con số là trung bình của một năm.
 | 2010 | −463,3 | 389,84 | 2024 | −817,1 | 424,39 |
 | 2012 | −510,7 | 393,84 |  |  |  |
 
-**Phần việc của bạn.**
+**Việc của bạn.**
 
 1. **Phương trình nói gì.** Cân bằng phản ứng cháy của carbon, của octane $\ce{C8H18}$ thay cho xăng, và của methane (metan) $\ce{CH4}$ thay cho khí thiên nhiên. Mỗi phản ứng lấy bao nhiêu mol $\ce{O2}$ cho một mol $\ce{CO2}$?
 2. **Dự đoán.** Con người đốt cả ba. Vậy tỉ số của không khí phải nằm giữa hai số nào? Hãy viết ra.
@@ -60,7 +60,7 @@ Mỗi con số là trung bình của một năm.
 
 ## So sánh
 
-Hãy tự làm trước. Chương trình của các hình vẽ làm đúng những bước ấy, và chúng tìm được các con số dưới đây.
+Hãy làm xong phần của bạn trước đã. Chương trình của các hình vẽ làm đúng những bước ấy, và chúng tìm được các con số dưới đây.
 
 - **Các phương trình.** $\ce{C + O2 -> CO2}$ cần 1 mol. $\ce{2C8H18 + 25O2 -> 16CO2 + 18H2O}$ cần $25/16 = 1{,}56$ mol. $\ce{CH4 + 2O2 -> CO2 + 2H2O}$ cần 2 mol. Nhiên liệu càng nhiều hydrogen thì càng nhiều oxygen đi vào nước. Phòng thí nghiệm dùng 1,17 cho nhiên liệu rắn, 1,44 cho nhiên liệu lỏng và 1,95 cho khí đốt [@scripps2026]. Vậy trộn các ngọn lửa thế nào thì tỉ số cũng nằm giữa 1 và 2.
 - **Hai năm.** Carbon dioxide tăng 54,7 ppm và oxygen giảm 118 ppm. Tỉ số là 2,16.
@@ -81,11 +81,11 @@ Cho dù ngọn lửa nào cũng chỉ đốt methane tinh khiết thì cũng đ�
 
 **Có chắc là còn thiếu không?** Hai điều mà chúng tôi bỏ qua đều làm cho phần thiếu lớn hơn. Cây đang lớn trả oxygen lại cho không khí, và biển ấm lên thì để thoát ra một phần oxygen của nó. Vậy các ngọn lửa đã lấy nhiều hơn 118 ppm, và đã tạo ra nhiều carbon dioxide hơn các thanh của chúng tôi. Ngược lại, việc làm xi măng thải ra $\ce{CO2}$ mà không lấy oxygen, và điều này cũng làm cho phần thiếu lớn thêm.
 
-**Độ không chắc chắn nào mới trung thực?** Sai số chuẩn 0,014 chỉ nói về độ tản mát quanh một đường thẳng. Hãy khớp riêng các năm 2000 đến 2012, rồi 2012 đến 2024. Bạn được −2,22 và −2,13, chênh nhau gấp sáu lần sai số ấy. Không khí không nhất thiết phải đi theo một đường thẳng duy nhất, vì cách trộn nhiên liệu thay đổi và biển cũng thay đổi. Vậy hãy viết độ dốc là −2,2, với độ không chắc chắn chừng 0,05.
+**Độ không đảm bảo nào mới trung thực?** Sai số chuẩn 0,014 chỉ nói về độ phân tán quanh một đường thẳng. Hãy khớp riêng các năm 2000 đến 2012, rồi 2012 đến 2024. Bạn được −2,22 và −2,13, chênh nhau gấp sáu lần sai số ấy. Không khí không nhất thiết phải đi theo một đường thẳng duy nhất, vì cách trộn nhiên liệu thay đổi và biển cũng thay đổi. Vậy hãy viết độ dốc là −2,2, với độ không đảm bảo chừng 0,05.
 
 **Chúng ta có sắp hết khí để thở không?** Không. 118 ppm ấy lấy từ 209 500 ppm. Đó là một phân tử trong 1800 phân tử, sau 24 năm. Phổi của bạn không nhận ra. Một dụng cụ tốt thì nhận ra.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Lấy trung bình của mọi năm từ 1991 trở đi, trong `data/P2/scripps-o2-mlo/extract/yearly.csv`. Hai năm đầu chỉ có 7 và 9 tháng có số đo oxygen. Độ dốc có đổi không khi bạn bỏ hai năm ấy ra?
 - Hãy nhìn các răng cưa trong tệp theo tháng. Oxygen cao vào mùa thu, lúc carbon dioxide thấp. Phương trình nào đang chạy trong lá của những cánh rừng phương bắc, và nó cho tỉ số nào? Răng cưa của oxygen lớn hơn thế. Còn cái gì khác cũng có thể thở theo mùa?

@@ -188,7 +188,7 @@ $$ K = \frac{\qty{0.465}{} \times \qty{2.465}{}}{\qty{0.535}{}^2} = \qty{4.0}{}.
 
 ::: solution exr:cat-one-car
 1. 87 g trên 1,61 km là 54 g trên mỗi kilômét. Trong 15 năm, chiếc ô tô chạy 180 000 km, và $180\,000 \times 54$ g là 9,7 triệu gam, tức là khoảng 10 tấn. Một phần trăm của lượng này là 0,1 tấn, hay 100 kg.
-2. 12 L cho 100 km là 90 g xăng cho 1 km, với $0{,}85 \times 90 = 77$ g carbon. Trong 54 g CO có $54 \times 12/28 = 23$ g carbon. Vậy 30 phần trăm số carbon rời xe khi mới cháy dở. Điều này có thể xảy ra khi động cơ nhận quá ít không khí. Đó cũng là một sự lãng phí: lượng CO của một kilômét còn có thể cho $(54/28) \times 283 = 546$ kJ, mà người lái đã trả tiền cho số năng lượng ấy.
+2. 12 L cho 100 km là 90 g xăng cho 1 km, với $0{,}85 \times 90 = 77$ g carbon. Trong 54 g CO có $54 \times 12/28 = 23$ g carbon. Vậy 30 phần trăm số carbon ra khỏi xe khi mới cháy dở. Điều này có thể xảy ra khi động cơ nhận quá ít không khí. Đó cũng là một sự lãng phí: lượng CO của một kilômét còn có thể cho $(54/28) \times 283 = 546$ kJ, mà người lái đã trả tiền cho số năng lượng ấy.
 3. Động cơ cũng đã tốt lên. Chúng trộn xăng với không khí chính xác hơn, và nhờ thế ngay từ đầu chúng đã sinh ra ít CO hơn. Bạn sẽ phải đo khí ở trước và ở sau bộ chuyển đổi, khi động cơ nóng và khi động cơ nguội.
 :::
 

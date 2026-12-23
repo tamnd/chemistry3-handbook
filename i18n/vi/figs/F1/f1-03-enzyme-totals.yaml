@@ -1,0 +1,5 @@
+"$time$": "$\\text{thời gian}$"
+"$concentration$": "$\\text{nồng độ}$"
+"S + ES + P": "S + ES + P"
+"E + ES": "E + ES"
+"A graph of four concentrations against time. S falls from 3 to near 0, and P climbs from 0 to near 3. E falls fast from 1, stays low and comes back. ES climbs fast to about 0.6 and falls again. Two dashed level lines: S + ES + P at 3 and E + ES at 1.": "Đồ thị của bốn nồng độ theo thời gian. S giảm từ 3 đến gần 0, và P tăng từ 0 đến gần 3. E giảm nhanh từ 1, ở mức thấp rồi tăng trở lại. ES tăng nhanh đến khoảng 0,6 rồi giảm. Hai đường đứt nét nằm ngang: S + ES + P ở 3 và E + ES ở 1."

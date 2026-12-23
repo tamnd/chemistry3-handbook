@@ -7,3 +7,5 @@ url: "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=114258"
 accessed: 2026-12-23
 open: true
 note: 60 to 80 µm, after a review by Wolfram.
+uses:
+  S14/11: "The width of a hair, for the row of sizes."
