@@ -1,0 +1,6 @@
+"time in min": "thời gian, phút"
+"$h$ in mm": "$h$, mm"
+"the end height, $h_\\mathrm{e}$": "chiều cao cuối, $h_\\mathrm{e}$"
+"B, C: bare": "B, C: để trần"
+"F: with oil": "F: tẩm dầu"
+"Two graphs of simulated readings. Left: the height of the water in millimetres against the time from 0 to 120 minutes. The two bare wools B and C climb fast at first and reach 25 millimetres. The wool with oil, F, climbs slowly and is at 14 millimetres after 120 minutes. A dashed line marks the end height of 25 millimetres. Right: the logarithm of the part that is left against the time. The points of B and C lie near one steep line, and those of F near a flat one.": "Hai đồ thị của các số liệu mô phỏng. Bên trái: chiều cao của nước tính bằng milimét theo thời gian từ 0 đến 120 phút. Hai miếng bùi nhùi để trần B và C lúc đầu dâng nhanh và đạt 25 milimét. Miếng tẩm dầu F dâng chậm và ở 14 milimét sau 120 phút. Một đường đứt nét đánh dấu chiều cao cuối 25 milimét. Bên phải: logarit của phần còn lại theo thời gian. Các điểm của B và C nằm gần một đường thẳng dốc, còn các điểm của F gần một đường thoải."

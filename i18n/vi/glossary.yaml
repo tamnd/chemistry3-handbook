@@ -712,6 +712,21 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: stereodescriptor
+    vi: kí hiệu lập thể
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: E and Z isomers
+    vi: đồng phân E và Z
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: meso form
+    vi: dạng meso
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -996,6 +1011,26 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: block
     vi: khối
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: shielding
+    vi: hiệu ứng chắn
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: covalent radius
+    vi: bán kính cộng hoá trị
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: metallic radius
+    vi: bán kính kim loại
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: van der Waals radius
+    vi: bán kính van der Waals
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1639,6 +1674,36 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: salinity
     vi: độ muối
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cathodic protection
+    vi: bảo vệ cathode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overvoltage
+    vi: quá thế
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrolyser
+    vi: máy điện phân
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fuel cell
+    vi: pin nhiên liệu
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: alumina
+    vi: alumina
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Faraday's law
+    vi: định luật Faraday
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
