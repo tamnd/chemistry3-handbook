@@ -32,7 +32,7 @@ Six meetings of nitrogen monoxide with ozone. Only the first one can lead to the
 :::
 
 ::: figure fig:hit-turn {fig=p4-07-turn-the-partner width=1 interactive=turn-the-partner}
-Turn the pair and look along the way of the NO. From how many directions does the nitrogen see an end atom of ozone with nothing in between?
+Turn and tilt the ozone, and look along the way of the NO. From how many directions does the nitrogen see an end atom of ozone with nothing in between?
 :::
 
 But now be careful. Take the number from the picture. The right end of the NO comes first in about one half of the meetings. We turned a model of ozone into 400,000 directions at random, and in three of four an end atom was touched first. That gives 0.4, and measured is 0.004. So the picture explains a part of $P$, and not all of it. The two partners also have to turn, to bend and to give electrons to each other in the short time of a meeting. The steric factor collects *everything* that hard balls do not know. It is a repair factor with a nice name.

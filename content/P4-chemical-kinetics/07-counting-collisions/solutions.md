@@ -78,7 +78,7 @@ $N/V = \frac{0.05}{200} \times 6.02 \times 10^{23}/50 = 3.0 \times 10^{18}\ \mat
 :::
 
 ::: solution exr:hit-life-of-oh
-Air has $2.46 \times 10^{19}$ molecules per $\mathrm{cm^3}$, so there are $1.23 \times 10^{13}$ of hydrogen. The life is $1/(6.7 \times 10^{-15} \times 1.23 \times 10^{13}) = 12$ s. The meetings have $\sigma\bar v_\mathrm{r} = 6.5 \times 10^{-10}$, which gives 0.12 ms. So an HO meets a hundred thousand hydrogen molecules before one of them reacts. For ozone there are $9.8 \times 10^{11}$ per $\mathrm{cm^3}$, and $1/(7.3 \times 10^{-14} \times 9.8 \times 10^{11}) = 14$ s. The constant is eleven times larger and the amount twelve times smaller. In real air HO lives much shorter, because it finds better partners.
+Air has $2.46 \times 10^{19}$ molecules per $\mathrm{cm^3}$, so there are $1.23 \times 10^{13}$ of hydrogen. The life is $1/(6.7 \times 10^{-15} \times 1.23 \times 10^{13}) = 12$ s. The meetings have $\sigma\bar v_\mathrm{r} = 6.5 \times 10^{-10}$, which gives 0.12 ms. So an HO meets a hundred thousand hydrogen molecules before one of them reacts. For ozone there are $9.8 \times 10^{11}$ per $\mathrm{cm^3}$, and $1/(7.3 \times 10^{-14} \times 9.8 \times 10^{11}) = 14$ s. The constant is eleven times larger and the amount twelve times smaller.
 :::
 
 ::: answer exr:hit-two-numbers

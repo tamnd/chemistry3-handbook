@@ -41,7 +41,7 @@ chbFigure("factor-finder", (function () {
       for (i = -19; i <= -9; i += 2) out.push(text("num", X(Math.pow(10, i)), BASE + 17, '10<tspan dy="-4" font-size="8">−' + -i + "</tspan>"));
       out.push(line("axis", 24, BASE, 440, BASE), text("num", 230, BASE + 36, vi ? "hằng số tốc độ cho một cặp (cm³/s)" : "rate constant for one pair (cm³/s)"));
       [[a, 62, "#0F6868", vi ? "mọi lần gặp" : "all meetings", m.all * 1e-10], [b, 86, "#86198F", vi ? "đủ năng lượng" : "enough energy", m.good], [d, 110, "#334155", vi ? "đo được" : "measured", 0]].forEach(function (s) {
-        var left = s[0] > 290;
+        var left = s[4] !== 0;
         out.push(stroke(s[0], BASE, s[0], s[1] - 9, s[2], 2), text("num", s[0] + (left ? -6 : 6), s[1], s[3] + (s[4] ? " " + power(s[4], t) : ""), left ? "end" : "start"));
       });
       out.push(stroke(d, 138, b, 138, "#B45309", 1.6), stroke(d + 5, 134, d, 138, "#B45309", 1.6), stroke(d + 5, 142, d, 138, "#B45309", 1.6), text("lab", (b + d) / 2, 132, "P = " + t.num(m.factor, m.factor < 0.001 ? 5 : 4)));

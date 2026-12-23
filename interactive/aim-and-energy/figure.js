@@ -41,7 +41,7 @@ chbFigure("aim-and-energy", (function () {
       out.push(text("num", 236, 212, m.spot > 0 ? (vi ? "vùng tốt: đến " : "good spot: up to ") + t.num(m.spot, 2) + " d" : (vi ? "không có vùng tốt" : "no good spot"), "middle"));
       [[352, v.e, "#334155", vi ? "tất cả" : "all"], [412, m.part, "#86198F", vi ? "dọc đường nối tâm" : "along the line"]].forEach(function (b) {
         out.push('<rect x="' + (b[0] - 14) + '" y="' + (base - k * b[1]).toFixed(2) + '" width="28" height="' + (k * b[1]).toFixed(2) + '" fill="' + b[2] + '" fill-opacity="0.45" stroke="' + b[2] + '"/>');
-        out.push(text("num", b[0], base - k * b[1] - 5, t.num(b[1], 0)), text("num", b[0], base + 15, b[3]));
+        out.push(text("num", b[0], base - k * (b[1] > 38 && b[1] < 50 ? 50 : b[1]) - 5, t.num(b[1], 0)), text("num", b[0], base + 15, b[3]));
       });
       out.push(line("axis", 330, base, 444, base), stroke(330, base - k * GATE, 444, base - k * GATE, "#BE123C", 1.3, ' stroke-dasharray="4 3"'), text("num", 328, base - k * GATE + 4, "50", "end"));
       return out.join("");
