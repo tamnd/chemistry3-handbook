@@ -1,0 +1,14 @@
+key: cronyn2003
+type: article
+authors: [M. W. Cronyn]
+title: "The Proper Place for Hydrogen in the Periodic Table"
+journal: Journal of Chemical Education
+volume: 80
+number: 8
+pages: "947"
+year: 2003
+doi: 10.1021/ed080p947
+open: false
+note: "Only the title and the abstract were read. The paper proposes the place over carbon."
+uses:
+  I1/04: The proposal to put hydrogen over carbon.
