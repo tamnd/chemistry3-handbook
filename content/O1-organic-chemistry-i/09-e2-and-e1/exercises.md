@@ -124,7 +124,7 @@ The heavy hydrogen atom starts 4.6 kJ/mol deeper than the light one (@ex:eli-hea
 1. Derive a formula for the isotope effect at any temperature $T$.
 2. Compute the effect at 25, 55 and 100 °C.
 3. At which temperature would the effect be 4?
-4. A friend says that a very hot flask makes no difference between H and D. In which sense is the friend right?
+4. A friend says that a hot enough flask makes no difference between H and D. In which sense is the friend right?
 :::
 
 ::: exercise exr:eli-guess-a-ring {level=3 kind=estimation}

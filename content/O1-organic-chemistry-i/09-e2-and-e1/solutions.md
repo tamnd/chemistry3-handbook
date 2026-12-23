@@ -117,7 +117,7 @@ The stable chairs for @exr:eli-four-rings. The hydrogen atoms that can leave are
 
 B has an upright hydrogen atom on both neighbours. Both alkenes have two groups on the double bond, so the rule has nothing to choose.
 
-In D one neighbour holds the *tert*-butyl group. Its hydrogen atom is upright and can leave, and the alkene has three groups on the double bond. The rule gives the first place to it. But the hydrogen atom sits beside a very large group, and the base has to come there. This is the crowd of @sec:eli-large-base, so the rule could fail here. Without a measurement you cannot say which one wins.
+In D one neighbour holds the *tert*-butyl group. Its hydrogen atom is upright and can leave, and the alkene has three groups on the double bond. The rule gives the first place to it. But the hydrogen atom sits beside a group as large as this, and the base has to come there. This is the crowd of @sec:eli-large-base, so the rule could fail here. Without a measurement you cannot say which one wins.
 :::
 
 ::: answer exr:eli-judge-arrows

@@ -11,8 +11,8 @@ The four ways side by side. Each line has a question that you can ask a flask or
 - *Elimination.* Two groups leave from neighbour atoms, and a double bond stays (@def:eli-elimination). So look for hydrogen on the neighbours, and not on the carbon atom with the leaving group.
 - *E2.* One step with three arrows (@def:eli-e2). The rate grows with the base. A heavy hydrogen atom makes it slower by a factor near 7 (@def:eli-isotope-effect). The leaving group changes the rate as well. So both bonds are breaking on the pass.
 - *Which double bond.* Compare the ways for each hydrogen atom, for chance speaks for the larger number, and @eq:eli-preference takes this away. For 2-bromo-2-methylbutane an inner hydrogen atom counts as much as seven outer ones. The main alkene has more groups on the double bond (@mod:eli-zaitsev).
-- *When the rule fails.* A very large base takes the hydrogen atom that it can reach. A small bridge has no room for a flat double bond.
-- *The shape.* The hydrogen atom and the leaving group stand opposite to each other (@def:eli-antiperiplanar). In a chain this decides between *E* and *Z*. In a ring of six both must be upright, and without such a pair E2 is very slow or gives another alkene.
+- *When the rule fails.* A base as large as the *tert*-butoxide ion takes the hydrogen atom that it can reach. A small bridge has no room for a flat double bond.
+- *The shape.* The hydrogen atom and the leaving group stand opposite to each other (@def:eli-antiperiplanar). In a chain this decides between *E* and *Z*. In a ring of six both must be upright, and without such a pair E2 hardly runs, or it gives another alkene.
 - *E1.* The leaving group goes first, and the cation gives a proton away (@def:eli-e1). SN1 always runs beside it. Its share of alkene belongs to the cation and does not remember the leaving group.
 - *Shares.* The four streams add up, as in @eq:eli-four-streams. With much strong base the share of alkene is the E2 constant divided by the sum of the E2 and SN2 constants. This is @eq:eli-share. Ask for the carbon atom first, then for the partner, and for the temperature last.
 

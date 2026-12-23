@@ -21,8 +21,8 @@ def disc(c, o, r, names, start, at, colour, spots=()):
 
 
 @figure("o1-09-lab-two-discs", size=(FULL, 2.15), kind="drawing",
-        alt="Three drawings of paper discs. A large disc with the letters H, H and CH3 near its edge. A small disc with the letters Br, CH3 and H. The small disc on the large one: Br is at the top, and "
-            "one H of the large disc stands at the bottom, opposite to it.")
+        alt="Three drawings of paper circles. A large circle with the letters H, H and CH3 near its edge. A small circle with the letters Br, CH3 and H. The small circle on the large one: Br is at the top, and "
+            "one H of the large circle stands at the bottom, opposite to it.")
 def two_discs(c):
     page(c, FULL, 2.15)
     paper, light = tint("#D97706", 0.88), "white"
@@ -31,6 +31,6 @@ def two_discs(c):
     arrow(c, (7.75, 3.15), (8.65, 3.15))
     disc(c, (11.1, 3.15), 1.95, LARGE, 180, 1.62, paper, (0,))
     disc(c, (11.1, 3.15), 1.3, SMALL, 0, 0.85, light, (0,))
-    words(c, 2.15, 0.55, "large disc: the atom behind")
-    words(c, 6.2, 0.55, "small disc: in front")
+    words(c, 2.15, 0.55, "large circle: the atom behind")
+    words(c, 6.2, 0.55, "small circle: in front")
     words(c, 11.1, 0.55, "H opposite to Br")
