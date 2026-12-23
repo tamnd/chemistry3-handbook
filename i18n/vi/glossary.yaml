@@ -3904,6 +3904,176 @@ entries:
     vi: tính thơm
     home: O2
     source: university textbooks
+  - en: carbonyl group
+    vi: nhóm carbonyl
+    home: O2
+    source: choice of this project
+    note: "a carbon atom and an oxygen atom with a double bond, C=O. No textbook was opened for this term yet"
+  - en: acyl group
+    vi: nhóm acyl
+    home: O2
+    source: choice of this project
+    note: "a carbonyl group together with one carbon group, RCO. No textbook was opened for this term yet"
+  - en: hemiacetal
+    vi: hemiacetal
+    home: O2
+    source: choice of this project
+    note: "one OH and one OR on the same carbon atom. No textbook was opened for this term yet"
+  - en: acetal
+    vi: acetal
+    home: O2
+    source: choice of this project
+    note: "two OR on the same carbon atom. No textbook was opened for this term yet"
+  - en: protecting group
+    vi: nhóm bảo vệ
+    home: O2
+    source: choice of this project
+    note: "a group that hides another group for some steps. No textbook was opened for this term yet"
+  - en: imine
+    vi: imine
+    home: O2
+    source: choice of this project
+    note: "the group C=N. No textbook was opened for this term yet"
+  - en: enamine
+    vi: enamine
+    home: O2
+    source: choice of this project
+    note: "an amine on a carbon atom with a double bond. No textbook was opened for this term yet"
+  - en: organometallic reagent
+    vi: tác nhân cơ kim
+    home: O2
+    source: choice of this project
+    note: "a carbon group on a metal, used as a source of a carbon with a pair. No textbook was opened for this term yet"
+  - en: ylide
+    vi: ylide
+    home: O2
+    source: choice of this project
+    note: "a plus and a minus on two neighbour atoms of one molecule. No textbook was opened for this term yet"
+  - en: tetrahedral intermediate
+    vi: trung gian tứ diện
+    home: O2
+    source: choice of this project
+    note: "the short-lived state after a partner came to the acyl carbon atom. No textbook was opened for this term yet"
+  - en: acyl substitution
+    vi: phản ứng thế acyl
+    home: O2
+    source: choice of this project
+    note: "one group on the acyl carbon atom is exchanged for another. No textbook was opened for this term yet"
+  - en: hydrolysis of an ester
+    vi: thuỷ phân ester
+    home: O2
+    source: choice of this project
+    note: "water takes an ester apart. No textbook was opened for this term yet"
+  - en: alpha carbon
+    vi: carbon alpha
+    home: O2
+    source: choice of this project
+    note: "the carbon atom beside C=O. No textbook was opened for this term yet"
+  - en: tautomers
+    vi: đồng phân hỗ biến
+    home: O2
+    source: choice of this project
+    note: "two substances that change into each other by the move of a proton. No textbook was opened for this term yet"
+  - en: enolate
+    vi: enolate
+    home: O2
+    source: choice of this project
+    note: "the ion that is left when an alpha carbon atom has given its proton. No textbook was opened for this term yet"
+  - en: aldol reaction
+    vi: phản ứng aldol
+    home: O2
+    source: choice of this project
+    note: "an enolate or enol joins the carbon atom of an aldehyde or ketone. No textbook was opened for this term yet"
+  - en: Claisen condensation
+    vi: phản ứng ngưng tụ Claisen
+    home: O2
+    source: choice of this project
+    note: "two esters join and an alcohol leaves. No textbook was opened for this term yet"
+  - en: decarboxylation
+    vi: phản ứng decarboxyl hoá
+    home: O2
+    source: choice of this project
+    note: "a molecule loses carbon dioxide. No textbook was opened for this term yet"
+  - en: conjugate addition
+    vi: phản ứng cộng liên hợp
+    home: O2
+    source: choice of this project
+    note: "a partner adds to the far carbon atom of an enone. No textbook was opened for this term yet"
+  - en: enone
+    vi: enone
+    home: O2
+    source: choice of this project
+    note: "C=C beside C=O in one conjugated system. No textbook was opened for this term yet"
+  - en: electrophilic aromatic substitution
+    vi: phản ứng thế electrophile vào vòng thơm
+    home: O2
+    source: choice of this project
+    note: "an electrophile takes the place of a hydrogen on an aromatic ring. No textbook was opened for this term yet"
+  - en: arenium ion
+    vi: ion arenium
+    home: O2
+    source: choice of this project
+    note: "the cation after the electrophile came to the ring. No textbook was opened for this term yet"
+  - en: directing group
+    vi: nhóm định hướng
+    home: O2
+    source: choice of this project
+    note: "a group on the ring that decides the place of the next one. No textbook was opened for this term yet"
+  - en: nucleophilic aromatic substitution
+    vi: phản ứng thế nucleophile vào vòng thơm
+    home: O2
+    source: choice of this project
+    note: "a nucleophile takes the place of a leaving group on an aromatic ring. No textbook was opened for this term yet"
+  - en: diazonium ion
+    vi: ion diazonium
+    home: O2
+    source: choice of this project
+    note: "the group N2 with a plus on a carbon atom. No textbook was opened for this term yet"
+  - en: amine
+    vi: amine
+    home: O2
+    source: choice of this project
+    note: "a nitrogen atom with one, two or three carbon groups and a free pair. No textbook was opened for this term yet"
+  - en: anomers
+    vi: đồng phân anomer
+    home: O2
+    source: choice of this project
+    note: "the two forms of a sugar ring that differ at C1 only. No textbook was opened for this term yet"
+  - en: mutarotation
+    vi: hiện tượng quay hỗ biến
+    home: O2
+    source: choice of this project
+    note: "the turn of light changes with time while two anomers reach their balance. No textbook was opened for this term yet"
+  - en: glycosidic bond
+    vi: liên kết glycoside
+    home: O2
+    source: choice of this project
+    note: "the bond from C1 of a sugar to the oxygen of another group. No textbook was opened for this term yet"
+  - en: acyl transfer
+    vi: phản ứng chuyển nhóm acyl
+    home: O2
+    source: choice of this project
+    note: "an acyl group goes from one partner to another. No textbook was opened for this term yet"
+  - en: lactam
+    vi: lactam
+    home: O2
+    source: choice of this project
+    note: "an amide in a ring. No textbook was opened for this term yet"
+  - en: disconnection
+    vi: phép cắt liên kết
+    home: O2
+    source: choice of this project
+    note: "a bond that is cut on paper to find two simpler parts. No textbook was opened for this term yet"
+  - en: synthon
+    vi: synthon
+    home: O2
+    source: choice of this project
+    note: "a part on paper with a plus or a minus, for which a real substance is looked for. No textbook was opened for this term yet"
+  - en: convergent plan
+    vi: kế hoạch tổng hợp hội tụ
+    home: O2
+    source: choice of this project
+    note: "a plan in which branches are made apart and meet late. No textbook was opened for this term yet"
   # B1 Biochemistry
   - en: amino acid
     vi: amino acid
