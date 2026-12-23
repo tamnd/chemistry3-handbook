@@ -51,6 +51,14 @@ Two rings of six carbon atoms, seen a little from above. In the digital book you
 
 Lonsdale found a flat ring. In her crystal the rings lie flat on each other like plates, and the crystal splits most easily between them [@bhagavantam1929]. All six sides of the ring were equally long [@wikipediahexamethylbenzene2026]. Her letter appeared in *Nature* on 24 November 1928 [@lonsdale1928], and the long paper followed in 1929 [@lonsdale1929].
 
+How can rays tell a line from two levels? @fig:rng-in-step shows the idea, with the crystal meter of Chapter 3. The crystal turns a little at a time, and the chamber measures how strong the reflected ray is.
+
+::: figure fig:rng-in-step {fig=s14-07-in-step-or-not width=1}
+The idea of the measurement, from above. The box of lead keeps the X-rays in, because they harm living things. On the right one layer of rings, seen from the side. This is the method of Chapter 3 and not a drawing of Lonsdale's own instrument.
+:::
+
+When all atoms of a layer lie on one level, their waves leave in step, and the ray is strong. When half of the atoms stand higher, their waves have another way to go. The two halves are not in step, and the ray is weaker. So the strength of the rays tells where the atoms are in the box. One layer is not enough for this. You measure many, until only one arrangement of the atoms fits them all.
+
 You could have made a good guess, with the count from Chapter 6. In a flat ring of six equal sides each angle is 120°. This is what three groups want, and each carbon atom in benzene has three groups. Compare cyclohexane, $\ce{C6H12}$. It has a ring of six too, but each carbon atom holds two H. That makes four groups, and four groups do not stay in a plane. Its angles are 111.3°, and every second atom stands 46 pm higher than its neighbours [@nistgeometry2022]. This ring is the chair of the third person in the opening. It is a good drawing, but of another molecule.
 
 ::: figure fig:rng-side-view {fig=s14-07-side-view-is-a-line width=1}

@@ -46,14 +46,14 @@ The line over the $m$ says "mean". A share of 75.80 percent is written as 0.7580
 
 ::: example ex:iso-chlorine (The number on the wall for chlorine)
 Chlorine has two isotopes: 34.969 u with 75.80 percent and 36.966 u with 24.20 percent. By @eq:iso-weighted-mean
-$$ \overline{m} = 0.7580 \times \qty{34.969}{u} + 0.2420 \times \qty{36.966}{u} = \qty{26.507}{u} + \qty{8.946}{u} = \qty{35.45}{u}. $$
+$$ \overline{m} = \qty{0.7580}{} \times \qty{34.969}{u} + \qty{0.2420}{} \times \qty{36.966}{u} = \qty{26.507}{u} + \qty{8.946}{u} = \qty{35.45}{u}. $$
 
 *Does it fit?* The mean must lie between 34.97 and 36.97, and nearer to the isotope with the larger share. Both are true.
 :::
 
 ::: example ex:iso-neon (Three isotopes)
 Neon has 19.992 u with 90.48 percent, 20.994 u with 0.27 percent and 21.991 u with 9.25 percent. Now there are three products:
-$$ \overline{m} = 0.9048 \times \qty{19.992}{u} + 0.0027 \times \qty{20.994}{u} + 0.0925 \times \qty{21.991}{u} = \qty{20.18}{u}. $$
+$$ \overline{m} = \qty{0.9048}{} \times \qty{19.992}{u} + \qty{0.0027}{} \times \qty{20.994}{u} + \qty{0.0925}{} \times \qty{21.991}{u} = \qty{20.18}{u}. $$
 The wall says 20.180. The middle isotope adds only 0.057 u. If you forget it, the shares no longer add up to 1.
 :::
 

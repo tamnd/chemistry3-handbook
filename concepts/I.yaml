@@ -103,7 +103,7 @@
     vi: liên kết ba tâm
   forms:
     en: [three-centre bonds]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/02-a-bond-over-three-atoms
   prerequisites: [covalent-bond, molecular-orbital]
 - id: electron-deficient
   term:
@@ -111,13 +111,13 @@
     vi: thiếu electron
   forms:
     en: [electron deficiency]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/01-two-electrons-short
   prerequisites: [octet-rule]
 - id: amphoteric
   term:
     en: amphoteric
     vi: lưỡng tính
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/04-an-oxide-with-two-faces
   prerequisites: [acid, base]
 - id: silicate
   term:
@@ -146,6 +146,14 @@
     en: [interhalogens]
   home: I1/11-the-halogens
   prerequisites: [halogen]
+- id: noble-gas-compound
+  term:
+    en: noble-gas compound
+    vi: hợp chất của khí hiếm
+  forms:
+    en: [noble-gas compounds]
+  home: I1/12-the-noble-gases/03-lines-and-squares
+  prerequisites: [noble-gas, ionization-energy]
 - id: inert-pair-effect
   term:
     en: inert pair effect
