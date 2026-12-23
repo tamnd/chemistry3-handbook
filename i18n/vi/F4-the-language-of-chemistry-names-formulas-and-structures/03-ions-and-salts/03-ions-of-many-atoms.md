@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trên giá có hai cái chai. Một nhãn ghi sodium hypochlorite, nhãn kia ghi sodium chlorate. Cả hai muối đều gồm natri, chlorine (clo) và oxygen. Muối thứ nhất, hoà trong nhiều nước, là nước tẩy dùng để giặt đồ. Muối thứ hai nhả ra oxygen khi bị nóng, và với nó một ngọn lửa nhỏ thành đám cháy lớn. Trên nhãn, chỉ vài chữ cái phân biệt hai muối ấy.
+Trên giá có hai cái chai. Một nhãn ghi sodium hypochlorite, nhãn kia ghi sodium chlorate. Cả hai muối đều gồm natri, chlorine (clo) và oxygen. Muối thứ nhất, hoà trong nhiều nước, là nước tẩy quần áo, thường gọi là nước Javel. Muối thứ hai nhả ra oxygen khi bị nóng, và với nó một ngọn lửa nhỏ thành đám cháy lớn. Trên nhãn, chỉ vài chữ cái phân biệt hai muối ấy.
 
 Đi kèm chai thứ nhất có một lời cảnh báo. Nước tẩy không bao giờ được gặp một chất tẩy rửa khác, nhất là loại có acid hoặc có ammonia (amoniac), vì khi đó sinh ra khí độc.
 
@@ -84,7 +84,7 @@ Trên nhiều gói bạn vẫn đọc thấy sodium bicarbonate, hoặc natri bi
 
 ## Muối không có kim loại {#sec:sal-ammonium}
 
-Trong danh sách mười ion có một ion dương. Ammonia, $\ce{NH3}$, là một khí có mùi hắc. Khi phân tử này nhận một $\ce{H+}$, nó thành ion ammonium, $\ce{NH4+}$, tên cũ là amoni. Đuôi -ium là đuôi của sodium và calcium, và trong muối thì ion này đứng vào chỗ của chúng. @fig:sal-ammonium vẽ ion ấy trong ammonium chloride.
+Trong danh sách mười ion có một ion dương. Ammonia, $\ce{NH3}$, là một khí có mùi khai. Khi phân tử này nhận một $\ce{H+}$, nó thành ion ammonium, $\ce{NH4+}$, tên cũ là amoni. Đuôi -ium là đuôi của sodium và calcium, và trong muối thì ion này đứng vào chỗ của chúng. @fig:sal-ammonium vẽ ion ấy trong ammonium chloride.
 
 ::: figure fig:sal-ammonium {fig=f4-03-ammonium-is-one-ion width=1}
 Ammonium chloride. Năm nguyên tử làm thành một ion dương, và ion ấy tính là một thẻ dài 1. Trong muối này không có kim loại nào.

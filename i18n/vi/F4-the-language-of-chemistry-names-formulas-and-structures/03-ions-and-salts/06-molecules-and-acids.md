@@ -28,7 +28,7 @@ Vậy $\ce{CO2}$ là carbon dioxide và $\ce{CO}$ là carbon monoxide. Tên cũ 
 Từ một đến sáu. Từ chỉ số lượng đứng ngay trước nguyên tố mà nó đếm.
 :::
 
-Nguyên tố nào đứng trước? Nguyên tố hút các electron dùng chung yếu hơn. Fluorine hút mạnh nhất, rồi đến oxygen, rồi đến chlorine và nitơ. Vì thế trong oxide, oxygen đứng sau, còn $\ce{OF2}$ lại là oxygen difluoride. Có hai người bạn cũ không phải theo luật này: chẳng ai gọi nước là dihydrogen monoxide, trừ khi nói đùa, và ammonia vẫn là ammonia. Công thức bắt đầu bằng hydrogen cũng không có từ chỉ số lượng. Hydrogen chỉ cho được một điện tích, nên hydrogen chloride chỉ có thể là $\ce{HCl}$, và hydrogen sulfide chỉ có thể là $\ce{H2S}$.
+Nguyên tố nào đứng trước? Đó là nguyên tố hút electron dùng chung kém hơn. Fluorine hút mạnh nhất, rồi đến oxygen, rồi đến chlorine và nitơ. Vì thế trong oxide, oxygen đứng sau, còn $\ce{OF2}$ lại là oxygen difluoride. Có hai người bạn cũ không phải theo luật này: chẳng ai gọi nước là dihydrogen monoxide, trừ khi nói đùa, và ammonia vẫn là ammonia. Công thức bắt đầu bằng hydrogen cũng không có từ chỉ số lượng. Hydrogen chỉ cho được một điện tích, nên hydrogen chloride chỉ có thể là $\ce{HCl}$, và hydrogen sulfide chỉ có thể là $\ce{H2S}$.
 
 ::: example ex:sal-count-names (Đi và về)
 *Từ công thức đến tên.* $\ce{N2O}$ có hai nitơ và một oxygen: dinitrogen monoxide. $\ce{PCl3}$ là phosphorus trichloride. $\ce{S2Cl2}$ là disulfur dichloride.
