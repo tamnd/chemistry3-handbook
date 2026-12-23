@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.5pt" height="165.67pt" viewBox="0 0 295.5 165.67">
 <!-- figure p3-06-check-hot-or-cold from figs/P3/p3-06-check-hot-or-cold.py, function four_changes; fig:gib-check-hot-or-cold -->
-<metadata id="m3-figure">{"name": "p3-06-check-hot-or-cold", "source": "figs/P3/p3-06-check-hot-or-cold.py", "function": "four_changes", "labels": ["fig:gib-check-hot-or-cold"], "sha256": "185a514e67203cdb63ca5d46b3c4146a924a6e2a5fa13a7199b82d9850f29e98", "kind": "drawing", "alt": "A table of four changes at 25 degrees Celsius with delta H in kilojoules and delta S in joules per kelvin. Two NO2 to N2O4: minus 57.2 and minus 175.8. Water to vapour of 1 bar: plus 44.0 and plus 118.9. Ice to water: plus 6.01 and plus 22.0. Carbon and oxygen to carbon dioxide: minus 393.5 and plus 2.9. The last column has question marks."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-check-hot-or-cold", "source": "figs/P3/p3-06-check-hot-or-cold.py", "function": "four_changes", "labels": ["fig:gib-check-hot-or-cold"], "sha256": "728ed9f36069a0fcaa8c7db5d1def529e4d7ceb6de753f9ab186d24c67412221", "kind": "drawing", "alt": "A table of four changes at 25 degrees Celsius with delta H in kilojoules and delta S in joules per kelvin. Two NO2 to N2O4: minus 57.2 and minus 175.8. Water to vapour of 1 bar: plus 44.0 and plus 118.9. Ice to water: plus 6.01 and plus 22.0. Carbon and oxygen to carbon dioxide: minus 393.5 and plus 2.9. The last column has question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

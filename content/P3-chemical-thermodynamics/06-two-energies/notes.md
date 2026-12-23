@@ -7,7 +7,7 @@ title: Notes
 Willard Gibbs was born in New Haven in Connecticut on 11 February 1839, and he died there on 28 April 1903. His great paper on equilibrium came out in two parts, in 1876 and in 1878, in the *Transactions of the Connecticut Academy*. Together they fill more than three hundred pages. It took years until chemists knew what was in them. The preface of his collected papers gives the reason: the mathematics is hard to read, most of all for the students of chemistry whom it concerns most [@gibbs1906, p. xvii]. @fig:gib-gibbs-1876 has the dates.
 
 ::: figure fig:gib-gibbs-1876 {fig=p3-06-gibbs-1876 width=1}
-The way of a paper into the world. Each date is from the preface or the title pages of his collected papers.
+The way of a paper into the world. All dates are from his collected papers.
 :::
 
 One reader saw at once what it was worth. James Clerk Maxwell spent much time in the last years of his life on a model, with his own hands. It was a surface for a substance like water, with the volume, the entropy and the energy as its three directions. Shortly before his death he sent a cast of it to Gibbs [@gibbs1906, p. xvi]. A tangent plane on this surface does for $V$ and $S$ together what our ruler did for $S$. The slopes of the plane are the pressure and the temperature, and its foot is $G$.

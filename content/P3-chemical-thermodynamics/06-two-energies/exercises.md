@@ -58,7 +58,7 @@ How long could a lamp of 5 W burn with one gram of glucose, if a perfect cell tu
 :::
 
 ::: exercise exr:gib-diamond {level=2 kind=computation}
-At 25 °C and 1 bar one mole of graphite has a Gibbs energy that is lower by 2.90 kJ than that of diamond. Diamond has the volume 3.417 cm³ and graphite 5.312 cm³ for a mole [@handbookdiamond; @trucano1975]. At which pressure do both have the same $G$, if the volumes stay as they are? How deep in the Earth is this pressure reached, with rock of 3300 kg/m³ above? The answer is a lower limit for real diamonds. Which other thing changes with the depth?
+At 25 °C and 1 bar one mole of graphite has a Gibbs energy that is lower by 2.90 kJ than that of diamond. Diamond has the volume 3.417 cm³ and graphite 5.312 cm³ for a mole [@handbookdiamond; @trucano1975]. At which pressure do both have the same $G$, if the volumes stay as they are? At which depth in the Earth is this pressure reached, with rock of 3300 kg/m³ above? The answer is a lower limit for real diamonds. Which other thing changes with the depth?
 :::
 
 ::: exercise exr:gib-air-in-the-bottle {level=2 kind=context}
@@ -103,7 +103,7 @@ The vapour pressure of water is 6.11, 31.70, 123.5, 386.0 and 1014 mbar at 0, 25
 :::
 
 ::: exercise exr:gib-baker {level=3 kind=computation views=true}
-A baker who bakes $n$ loaves a day has the costs $K(n) = 40 + 0.005\,n^2$ in coins. A loaf sells for the price $P$, and she can sell as many as she likes.
+A baker who bakes $n$ loaves a day has the costs $K(n) = 40 + 0.005\,n^2$ in coins. A loaf sells for the price $P$, and every loaf that she bakes is sold.
 
 1. Draw $K$ against $n$ from 0 to 140 loaves. Draw the tangents with the slopes 0.8, 1.0 and 1.2, and read their feet.
 2. Show that at the price $P$ she earns most when the slope of the curve is $P$. What does the foot of this tangent tell her?

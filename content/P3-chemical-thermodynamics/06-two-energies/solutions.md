@@ -58,7 +58,7 @@ $+8.55$ kJ at 25 °C, −1.56 kJ at 110 °C, zero at 370 K or 97 °C. Washing dr
 ::: solution exr:gib-steam-at-two
 $44.0 - 298.15\times0.1189 = +8.55$ kJ and $44.0 - 383.15\times0.1189 = -1.56$ kJ. The zero is at $44000/118.9 = 370.1$ K, which is 97 °C. The true 99.6 °C is a little higher, because $\Delta H$ and $\Delta S$ both get smaller on the way from 25 °C, and we took them as constant.
 
-The number $+8.55$ kJ belongs to vapour of 1 bar. In a room the vapour has perhaps 0.015 bar. At a smaller pressure the $G$ of a gas is lower (@eq:gib-g-gas), by $8.314\times298.15\times\ln(1/0.015) = 10.4$ kJ. So $\Delta G$ is below zero, and the washing dries.
+The number $+8.55$ kJ belongs to vapour of 1 bar. In a room the vapour has perhaps 0.015 bar. By @eq:gib-g-gas the $G$ of a gas is lower at a smaller pressure, by $8.314\times298.15\times\ln(1/0.015) = 10.4$ kJ. So $\Delta G$ is below zero, and the washing dries.
 :::
 
 ::: answer exr:gib-tangent-to-table
@@ -136,7 +136,7 @@ One gram gives $2883/180 = 16.0$ kJ. A lamp of 5 W needs 5 J each second, so it 
 ::: solution exr:gib-diamond
 $G$ grows by $V\,\Delta p$. Graphite climbs faster by $5.312 - 3.417 = 1.895$ cm³ for a mole. It has to catch up 2900 J:
 $$ \Delta p = \frac{\qty{2900}{J}}{\qty{1.895e-6}{m^3}} = \qty{1.53e9}{Pa}. $$
-Rock presses with $\rho g h$, so $h = 1.53\times10^9/(3300\times9.81) = 47$ km. Deep in the Earth it is hot. Graphite has the larger entropy, 5.74 against 2.38 J/K, so its $G$ falls faster with the temperature. More pressure is needed to make up for it, and real diamonds come from greater depths.
+Rock presses with $\rho g h$, so $h = 1.53\times10^9/(3300\times9.81) = 47$ km. Far down in the Earth it is hot. Graphite has the larger entropy, 5.74 against 2.38 J/K, so its $G$ falls faster with the temperature. More pressure is needed to make up for it, and real diamonds come from greater depths.
 :::
 
 ::: answer exr:gib-air-in-the-bottle
@@ -195,7 +195,7 @@ $\Delta G^\circ/T = R\ln(\qty{1}{bar}/p)$. For the last question, a heat of reac
 :::
 
 ::: answer exr:gib-heat-from-pressures
-42.4, 28.7, 17.4, 7.9 and −0.1 J/K. The slopes are 44.6 kJ/mol from 0 to 25 °C and 41.7 kJ/mol from 75 to 100 °C. The heat falls by 2.9 kJ over 75 K, which is 38 J/(mol K). The heat capacities give $75 - 36 = 39$.
+42.4, 28.7, 17.4, 7.9 and −0.1 J/K. The slopes are 44.6 kJ/mol from 0 to 25 °C and 41.7 kJ/mol from 75 to 100 °C. The heat falls by 2.85 kJ over 75 K, which is 38 J/(mol K). The heat capacities give $75 - 36 = 39$.
 :::
 
 ::: hint exr:gib-baker

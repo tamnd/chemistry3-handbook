@@ -12,7 +12,7 @@ Think of a hill. Its slope to the north changes when you take a step to the east
 Four corners of a small tile on a hill. "The slope along one edge, minus the slope along the opposite edge" gives the same sum of heights for both pairs of edges.
 :::
 
-Now the hill is $G$, with $T$ to the east and $p$ to the north. Its slopes have names: $-S$ along $T$ and $V$ along $p$ (@eq:gib-slopes). So the rule says something about entropy and volume that nobody would guess.
+Now the hill is $G$, with $T$ to the east and $p$ to the north. By @eq:gib-slopes its slopes have names: $-S$ along $T$ and $V$ along $p$. So the rule says something about entropy and volume that nobody would guess.
 
 ::: derivation der:gib-maxwell (A relation of Maxwell) {lean="none: the theorem on mixed derivatives, applied to a function of state"}
 The slope of $G$ with $T$ is $-S$. Its change with $p$ is $-(\partial S/\partial p)_T$.
@@ -31,7 +31,7 @@ An equation of this kind is a **Maxwell relation**. There are four, one for each
 The four relations and the instruments for each side. The first two rows are the useful ones.
 :::
 
-Do we know this from anywhere else? Take an ideal gas. Its pressure is $nRT/V$, so $(\partial p/\partial T)_V = nR/V$. By @eq:gib-maxwell-a this is also how fast the entropy grows with the volume. Add it up from $V_1$ to $V_2$, and out comes $nR\ln(V_2/V_1)$, the result of Chapter 4 (@eq:one-gas-entropy). There it took a piston, a bath and a slow path. Here it took the gas law and one line.
+Do we know this from anywhere else? Take an ideal gas. Its pressure is $nRT/V$, so $(\partial p/\partial T)_V = nR/V$. By @eq:gib-maxwell-a this is also how fast the entropy grows with the volume. Add it up from $V_1$ to $V_2$, and out comes $nR\ln(V_2/V_1)$, the result @eq:one-gas-entropy of Chapter 4. There it took a piston, a bath and a slow path. Here it took the gas law and one line.
 
 ## Water under pressure {#sec:gib-water-squeezed}
 
@@ -48,7 +48,7 @@ $$ \Delta S = -4.7\times10^{-3}\times99\times0.1 = \qty{-0.047}{J/K}. $$
 **The heat** that goes to the bath is $298.15\times0.0469 = 14.0$ J.
 :::
 
-@fig:gib-ruler-for-entropy does the same for all temperatures from 2 to 60 °C and for five pressures. Warm water swells faster than cool water, so it also loses more entropy under pressure.
+@fig:gib-ruler-for-entropy does the same for all temperatures from 2 to 60 °C. Warm water swells faster than cool water, so it also loses more entropy under pressure.
 
 ::: figure fig:gib-ruler-for-entropy {fig=p3-06-ruler-for-entropy width=1 interactive=ruler-for-entropy}
 Left: the volume of one mole of water at two pressures. Right: the entropy that water loses from 1 to 100 bar. The line comes from the slopes on the left, the dots are the entropies of the table.
@@ -57,7 +57,7 @@ Left: the volume of one mole of water at two pressures. Right: the entropy that 
 At one place the line crosses the zero. Water has its smallest volume at 4 °C. Below this temperature it shrinks when it gets warmer, so the sign turns, and squeezed water *gains* entropy. At 2 °C the gain from 1 to 100 bar is 0.0028 J/K for a mole. That is small, but it says something about the inside. Cold water still has many places where each molecule holds four others at the corners of a tetrahedron, as in ice, and this order takes much room. Pressure breaks some of it down. The volume falls and the order falls with it. @fig:gib-water-below-four has the numbers.
 
 ::: figure fig:gib-water-below-four {fig=p3-06-water-below-four width=1}
-The first degrees, enlarged. Between 0 and 4 °C the volume falls with the temperature, and pressed water gains entropy. Both signs turn at the same place.
+The first degrees, enlarged. Between 0 and 4 °C the volume falls with the temperature, and pressed water gains entropy. The entropy turns its sign at 3 °C already, because water under pressure has its smallest volume at a lower temperature.
 :::
 
 ::: example ex:gib-heated-shut-bottle (A full bottle again)

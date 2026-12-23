@@ -30,7 +30,6 @@ def climbs(c):
     c.segment((0, 6.1), (BIG, 6.1), color=STOCK, width=0.9)
     x0, k = 12.9, 0.128
     c.segment((x0, 6.0), (x0, 0.45), color=STOCK, width=0.9)
-    say(c, x0, 0.4, "0", pos="below", gap=1)
     for i, (conc, words) in enumerate(ROWS):
         y = 5.5 - 1.05 * i
         say(c, 1.0, y, f"{conc:g}" if conc else "full", pos="left", gap=0)
@@ -39,4 +38,4 @@ def climbs(c):
         g = actual(conc)
         if g:
             c.polygon([(x0 + g * k, y - 0.3), (x0, y - 0.3), (x0, y + 0.3), (x0 + g * k, y + 0.3)], fill=tint(FREE, 0.5), color=FREE, width=0.9)
-        say(c, x0 + g * k, y, f"${signed(g)}$", FREE, "left", gap=3)
+        say(c, x0 + g * k, y, f"${signed(g) if g else 0}$", FREE, "left", gap=3)

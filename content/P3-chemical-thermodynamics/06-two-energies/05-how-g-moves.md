@@ -4,7 +4,7 @@ title: How G Moves
 
 ## With the temperature it falls {#sec:gib-g-against-t}
 
-$G$ decides, so it pays to know how it moves. The first slope is $-S$ (@eq:gib-slopes). An entropy counted from zero kelvin is never below zero. So the line of $G$ against $T$ falls for each substance, and it gets steeper as the entropy grows.
+$G$ decides, so it pays to know how it moves. By @eq:gib-slopes the first slope is $-S$. An entropy counted from zero kelvin is never below zero. So the line of $G$ against $T$ falls for each substance, and it gets steeper as the entropy grows.
 
 @fig:gib-g-against-t has water in its three forms at 1 bar. All three lines fall. Ice has the smallest entropy, so its line is the flattest. Steam has the largest, and it dives. At each temperature the lowest line wins, because at constant $T$ and $p$ the substance goes where $G$ is lowest. On the left this is ice, in the middle water, on the right steam.
 
@@ -76,8 +76,7 @@ This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Wa
 
 **The slope.** $1/T$ is 3.3540 and 2.8723 in units of $10^{-3}$ K⁻¹. So the slope is
 $$ \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
-and this is $\Delta H^\circ$.
-A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
+and this is $\Delta H^\circ$. A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
 :::
 
 @fig:gib-g-over-t has five such points. In Chapter 9 the same slope tells a chemist whether warmth helps a reaction, and in Chapter 14 a voltmeter takes the place of the gauge.
@@ -89,7 +88,7 @@ Water and its vapour from 0 to 100 °C. The points come from vapour pressures. T
 ::: check chk:gib-moves
 1. In @fig:gib-check-lines three lines of $G$ against $T$ belong to one substance. Which line is the gas? Between which temperatures is the liquid stable?
 2. Ten times the pressure costs 5.71 kJ at 25 °C. What does a thousand times cost?
-3. Why do diamonds form deep in the Earth? Diamond has the smaller volume.
+3. Why do diamonds form far down in the Earth? Diamond has the smaller volume.
 4. A line of $\Delta G/T$ against $1/T$ falls to the right. Does the change give heat or take it?
 :::
 

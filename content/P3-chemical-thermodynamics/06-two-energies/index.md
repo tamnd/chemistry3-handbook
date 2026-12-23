@@ -26,7 +26,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-From Chapter 4 you need the inequality of Clausius: a system that takes in the heat $\mathrm{d}q$ at the temperature $T$ gains at least the entropy $\mathrm{d}q/T$ (@eq:one-clausius). From Chapter 2 you need the enthalpy, $H = U + pV$. At constant pressure its change is the heat, when the only work is that of the air.
+From Chapter 4 you need the inequality of Clausius: a system that takes in the heat $\mathrm{d}q$ at the temperature $T$ gains at least the entropy $\mathrm{d}q/T$. It is @eq:one-clausius. From Chapter 2 you need the enthalpy, $H = U + pV$. At constant pressure its change is the heat, when the only work is that of the air.
 
 Volume P2 has used the rule $\Delta G = \Delta H - T\,\Delta S$ (@eq:why-gibbs). There it came out of two bars. Here we ask what it is good for, and where it stops.
 

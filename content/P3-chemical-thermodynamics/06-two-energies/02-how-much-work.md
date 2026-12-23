@@ -15,7 +15,7 @@ Chapter 4 has an answer for engines: the share is $1 - T_\mathrm{c}/T_\mathrm{h}
 ::: derivation der:gib-most-work (Work at one temperature) {lean="none: the two laws and one substitution"}
 **The first law.** The system gets heat and work: $\mathrm{d}U = \mathrm{d}q + \mathrm{d}w$. The work has two parts. One is the push of the air, $-p\,\mathrm{d}V$. The rest is all other work, for example electric work. We call it $\mathrm{d}w'$.
 
-**The second law.** The heat that comes in cannot be more than $T\,\mathrm{d}S$ (@eq:gib-clausius-turned). So
+**The second law.** By @eq:gib-clausius-turned the heat that comes in cannot be more than $T\,\mathrm{d}S$. So
 $$ \mathrm{d}U \le T\,\mathrm{d}S - p\,\mathrm{d}V + \mathrm{d}w'. $$
 
 **Constant $T$ and $p$.** Bring the first two terms to the left. There stands $\mathrm{d}(U + pV - TS)$, and this is $\mathrm{d}G$:

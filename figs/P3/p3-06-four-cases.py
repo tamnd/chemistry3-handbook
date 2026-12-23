@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 H = 3.2
 CASES = ((45, 0.15, HEAT, "solid", "runs when it is warm"), (-40, -0.1, COLD, "solid", "runs when it is cold"), (30, -0.06, MATTER, "dashed", "never runs"),
-         (-15, 0.06, WORK, "dashed", "runs at each $T$"))                       # kJ and kJ/K
+         (-15, 0.08, WORK, "dashed", "runs at each $T$"))                       # kJ and kJ/K
 assert round(45 / 0.15) == 300 and round(40 / 0.1) == 400
 
 
@@ -28,4 +28,4 @@ def cases(c):
         if h * s > 0:
             c.circle(f(h / s, 0), 0.11, color=col, fill="white", width=1.3)
     say(c, *f(135, -55), "the change can run", FREE)
-    say(c, *f(330, 57), "it cannot run by itself", GREY)
+    say(c, *f(150, 62), "it cannot run by itself", GREY)

@@ -29,7 +29,7 @@ From two accounts to one. The entropy of the room is a property of the bag in di
 :::
 
 ::: derivation der:gib-g-falls (Two energies that fall) {lean="none: the second law with one substitution"}
-**The border.** The system is all that is inside the wall. The room around it has the constant temperature $T$, and the only work is the push of the surroundings on the wall. The second law says for each small step (@eq:one-clausius)
+**The border.** The system is all that is inside the wall. The room around it has the constant temperature $T$, and the only work is the push of the surroundings on the wall. The second law, @eq:one-clausius, says for each small step
 $$ \mathrm{d}S \ge \frac{\mathrm{d}q}{T}, \qquad\text{so}\qquad \mathrm{d}q - T\,\mathrm{d}S \le 0. $$ {#eq:gib-clausius-turned}
 
 **An open cup.** The pressure is that of the air and it stays. Then the heat is the change of the enthalpy, $\mathrm{d}q = \mathrm{d}H$. Put it in:

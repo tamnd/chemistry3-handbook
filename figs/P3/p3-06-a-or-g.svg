@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.74pt" height="194.47pt" viewBox="0 0 297.74 194.47">
 <!-- figure p3-06-a-or-g from figs/P3/p3-06-a-or-g.py, function wall_decides; fig:gib-a-or-g -->
-<metadata id="m3-figure">{"name": "p3-06-a-or-g", "source": "figs/P3/p3-06-a-or-g.py", "function": "wall_decides", "labels": ["fig:gib-a-or-g"], "sha256": "720fbb869187da6f856532cf5fcee5a368ecb80df4a69a1ef62043e5ab56680b", "kind": "drawing", "alt": "Left: an open cup, and the air presses on the liquid. T and p are fixed, G falls. Right: a vessel with a thick wall and a screwed lid. T and V are fixed, A falls."}</metadata>
+<metadata id="m3-figure">{"name": "p3-06-a-or-g", "source": "figs/P3/p3-06-a-or-g.py", "function": "wall_decides", "labels": ["fig:gib-a-or-g"], "sha256": "2420c0b5cdd96c33c7aab3f23702c96734f25b3d872dd4d847b9ee52c60ed5c4", "kind": "drawing", "alt": "Left: an open cup, and the air presses on the liquid. T and p are fixed, G falls. Right: a vessel with a thick wall and a screwed lid. T and V are fixed, A falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
