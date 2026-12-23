@@ -23,5 +23,5 @@ def blocks(c):
     counts = {k: sum(v == k for v in kinds.values()) for k in "spdf"}
     assert counts == {"s": 14, "p": 36, "d": 40, "f": 28}, counts
     ptable(c, colours={s: "#" + style.tint(SUB[k].lstrip("#"), 0.72) for s, k in kinds.items()})
-    for k, x, y in (("s", 1.5, -7.95), ("p", 15.5, -0.9), ("d", 7.5, -2.2), ("f", 1.4, -9.0)):
+    for k, x, y in (("s", 3.7, -1.0), ("p", 15.0, -0.68), ("d", 7.5, -2.4), ("f", 10.0, -10.4)):
         c.label((x, y), rf"\textbf{{{k}}}\quad 2\times{ROOMS[k]}={2 * ROOMS[k]}", pos="center", color=SUB[k])

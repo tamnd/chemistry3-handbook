@@ -24,3 +24,17 @@ title: Solutions
 3. The shell has four rooms, so four arrows go up and four go down.
 4. 3s with 2 electrons and 3p with 6 are full. 3d is empty.
 :::
+
+::: answer chk:fill-the-house
+1. $1\mathrm{s}^2\,2\mathrm{s}^2\,2\mathrm{p}^6\,3\mathrm{s}^2\,3\mathrm{p}^2$, and short $[\ce{Ne}]\,3\mathrm{s}^2\,3\mathrm{p}^2$.
+2. Silicon has two: two electrons in 3p, each in its own room. Sulfur has four electrons in 3p. The fourth makes one pair, so two stay unpaired.
+3. $2 + 2 + 5 = 9$ electrons: fluorine.
+4. The friend filled 3d before 4s. The room 4s comes first in the list, so calcium is $[\ce{Ar}]\,4\mathrm{s}^2$.
+:::
+
+::: answer chk:read-the-address
+1. The highest shell is 3, so row 3. The last electron is in p, so the p block. There are $2 + 4 = 6$ outer electrons, so group $10 + 6 = 16$. It is sulfur.
+2. Row 4 and group 2 mean two electrons in 4s: $[\ce{Ar}]\,4\mathrm{s}^2$, calcium.
+3. Zinc is $[\ce{Ar}]\,3\mathrm{d}^{10}\,4\mathrm{s}^2$. The two electrons of the highest shell go, and the ion is $[\ce{Ar}]\,3\mathrm{d}^{10}$.
+4. The two electrons of helium fill the first shell. The two electrons of magnesium are in shell 3, and there are free places in 3p. The count does not say whether a shell is full.
+:::

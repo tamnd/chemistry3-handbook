@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
-<!-- figure s13-07-one-each-first from figs/S13/s13-07-one-each-first.py, function three; no label -->
-<metadata id="m3-figure">{"name": "s13-07-one-each-first", "source": "figs/S13/s13-07-one-each-first.py", "function": "three", "labels": [], "sha256": "b337474e2e9065831669cd08560265efbe087163203bb2eea42cec5f0455e95d", "kind": "orbital", "alt": "Boxes of 1s, 2s and 2p for three atoms. Carbon has two boxes of 2p with one arrow each and one empty box. Nitrogen has one arrow in each of the three. Oxygen has two arrows in the first box and one in each of the others. A last row shows carbon with both electrons in one box of 2p and a cross: this costs more energy."}</metadata>
+<!-- figure s13-07-one-each-first from figs/S13/s13-07-one-each-first.py, function three; fig:roo-one-each-first -->
+<metadata id="m3-figure">{"name": "s13-07-one-each-first", "source": "figs/S13/s13-07-one-each-first.py", "function": "three", "labels": ["fig:roo-one-each-first"], "sha256": "b337474e2e9065831669cd08560265efbe087163203bb2eea42cec5f0455e95d", "kind": "orbital", "alt": "Boxes of 1s, 2s and 2p for three atoms. Carbon has two boxes of 2p with one arrow each and one empty box. Nitrogen has one arrow in each of the three. Oxygen has two arrows in the first box and one in each of the others. A last row shows carbon with both electrons in one box of 2p and a cross: this costs more energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

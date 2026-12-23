@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
-<!-- figure s13-07-iron-loses-two from figs/S13/s13-07-iron-loses-two.py, function iron; no label -->
-<metadata id="m3-figure">{"name": "s13-07-iron-loses-two", "source": "figs/S13/s13-07-iron-loses-two.py", "function": "iron", "labels": [], "sha256": "11a13f9b71e87d1c982d4105a2d297f7b22090b1cb98248d33faf9e038cf4805", "kind": "orbital", "alt": "Boxes of 3d and 4s. The iron atom has six arrows in 3d and two marked arrows in 4s. An arrow leads down to the ion with two plus: six arrows in 3d and an empty box 4s."}</metadata>
+<!-- figure s13-07-iron-loses-two from figs/S13/s13-07-iron-loses-two.py, function iron; fig:roo-iron-loses-two -->
+<metadata id="m3-figure">{"name": "s13-07-iron-loses-two", "source": "figs/S13/s13-07-iron-loses-two.py", "function": "iron", "labels": ["fig:roo-iron-loses-two"], "sha256": "11a13f9b71e87d1c982d4105a2d297f7b22090b1cb98248d33faf9e038cf4805", "kind": "orbital", "alt": "Boxes of 3d and 4s. The iron atom has six arrows in 3d and two marked arrows in 4s. An arrow leads down to the ion with two plus: six arrows in 3d and an empty box 4s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

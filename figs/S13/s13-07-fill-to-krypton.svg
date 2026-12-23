@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="233.82pt" viewBox="0 0 372.43 233.82">
-<!-- figure s13-07-fill-to-krypton from figs/S13/s13-07-fill-to-krypton.py, function six; no label -->
-<metadata id="m3-figure">{"name": "s13-07-fill-to-krypton", "source": "figs/S13/s13-07-fill-to-krypton.py", "function": "six", "labels": [], "sha256": "ee42ccefb6223618205867b560d40c14a1e8dcdf98095d09f7707b8268ac8179", "kind": "orbital", "alt": "The boxes 1s to 4p in the order of filling for carbon, sodium, chlorine, potassium, iron and krypton. Carbon is filled up to two electrons in 2p, sodium to one in 3s, chlorine to five in 3p, potassium to one in 4s, iron to six in 3d, and krypton is full up to 4p."}</metadata>
+<!-- figure s13-07-fill-to-krypton from figs/S13/s13-07-fill-to-krypton.py, function six; fig:roo-fill-to-krypton -->
+<metadata id="m3-figure">{"name": "s13-07-fill-to-krypton", "source": "figs/S13/s13-07-fill-to-krypton.py", "function": "six", "labels": ["fig:roo-fill-to-krypton"], "sha256": "ee42ccefb6223618205867b560d40c14a1e8dcdf98095d09f7707b8268ac8179", "kind": "orbital", "alt": "The boxes 1s to 4p in the order of filling for carbon, sodium, chlorine, potassium, iron and krypton. Carbon is filled up to two electrons in 2p, sodium to one in 3s, chlorine to five in 3p, potassium to one in 4s, iron to six in 3d, and krypton is full up to 4p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
