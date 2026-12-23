@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-07-three-views-borax from figs/I1/i1-07-two-electrons-short.py, function borax; fig:bor-borax -->
-<metadata id="m3-figure">{"name": "i1-07-three-views-borax", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "borax", "labels": ["fig:bor-borax"], "sha256": "1297a5b225d250dd0dc6d8fbd240197a557d819ec02b6ef45df75a84393c6caf", "kind": "three-views", "alt": "Left, a dish with a heap of white crystals. Middle, the ion of borax drawn flat: four boron atoms and nine oxygen atoms. The upper and the lower boron atom are joined by one oxygen atom in the middle and hold four oxygen atoms each; the left and the right one hold three. Four of the oxygen atoms carry a hydrogen atom. Right, the formula Na2[B4O5(OH)4] with 8 H2O."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-three-views-borax", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "borax", "labels": ["fig:bor-borax"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "three-views", "alt": "Left, a dish with a heap of white crystals. Middle, the ion of borax drawn flat: four boron atoms and nine oxygen atoms. The upper and the lower boron atom are joined by one oxygen atom in the middle and hold four oxygen atoms each; the left and the right one hold three. Four of the oxygen atoms carry a hydrogen atom. Right, the formula Na2[B4O5(OH)4] with 8 H2O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

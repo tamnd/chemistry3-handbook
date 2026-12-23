@@ -6,13 +6,11 @@ def2-TZVPD. The energies are those of still atoms: the shaking of the atoms (zer
 It needs numpy, scipy and pyscf. It ran on 2026-12-23.
 
 usage:
-  python3 compute.py          compute, and write extract/computed-places.csv and extract/computed-energies.csv
-  python3 compute.py --scan   compute boron trifluoride and ammonia at five distances, and write extract/computed-scan.csv
+  python3 compute.py   compute, and write extract/computed-places.csv and extract/computed-energies.csv
 """
 
 import csv
 import os
-import sys
 
 import numpy as np
 from pyscf import dft, gto
@@ -37,19 +35,10 @@ def pyramid(x, arm, p):
     return [(x, (0, 0, 0))] + [(arm, (r * np.sin(a) * np.cos(t), r * np.sin(a) * np.sin(t), -r * np.cos(a))) for t in rad([0, 120, 240])]
 
 
-def adduct(p):
-    """Boron trifluoride and ammonia. p: B to N, B to F, angle of F to the axis / 50 degrees, N to H, angle of H to the axis / 50 degrees."""
-    bn, bf, ab, nh, an = p[0], p[1], rad(p[2] * 50), p[3], rad(p[4] * 50)
-    return ([("B", (0, 0, 0)), ("N", (0, 0, bn))]
-            + [("F", (bf * np.sin(ab) * np.cos(t), bf * np.sin(ab) * np.sin(t), -bf * np.cos(ab))) for t in rad([0, 120, 240])]
-            + [("H", (nh * np.sin(an) * np.cos(t), nh * np.sin(an) * np.sin(t), bn + nh * np.cos(an))) for t in rad([60, 180, 300])])
-
-
 #        name, form, middle atom, neighbour, first guess, charge
 JOBS = [("BF3", triangle, "B", "F", [1.31], 0), ("BF4-", tetrahedron, "B", "F", [1.41], -1),
         ("BH3", triangle, "B", "H", [1.19], 0), ("BH4-", tetrahedron, "B", "H", [1.24], -1),
         ("NH3", pyramid, "N", "H", [1.02, 1.35], 0)]
-SCAN = (1.9, 2.2, 2.6, 3.2, 1.673)                      # boron to nitrogen; the last is the measured distance in the gas
 
 
 def least(atoms, start, charge, stop=2e-4):
@@ -87,17 +76,10 @@ def write(name, head, rows):
 
 
 if __name__ == "__main__":
-    places, energies, scan = [], [], []
-    if sys.argv[1:] == ["--scan"]:
-        guess = [1.37, 1.50, 1.02, 1.40]
-        for bn in SCAN:
-            guess, small, large = least(lambda y, bn=bn: adduct([bn, *y]), guess, 0, 5e-4)
-            scan.append([round(100 * bn), *(f"{v:.2f}" for v in (100 * guess[0], 50 * guess[1], 100 * guess[2], 50 * guess[3])), f"{small:.6f}", f"{large:.6f}"])
-        write("computed-scan.csv", ["BN_pm", "BF_pm", "F_to_axis_deg", "NH_pm", "H_to_axis_deg", "E_small_hartree", "E_large_hartree"], sorted(scan))
-    else:
-        for name, form, x, arm, start, charge in JOBS:
-            p, small, large = least(lambda y, form=form, x=x, arm=arm: form(x, arm, y), start, charge)
-            places += [[name, s, *(f"{100 * float(v):.2f}" for v in q)] for s, q in form(x, arm, p)]
-            energies.append([name, charge, f"{small:.6f}", f"{large:.6f}"])
-        write("computed-places.csv", ["molecule", "atom", "x_pm", "y_pm", "z_pm"], places)
-        write("computed-energies.csv", ["molecule", "charge", "E_small_hartree", "E_large_hartree"], energies)
+    places, energies = [], []
+    for name, form, x, arm, start, charge in JOBS:
+        p, small, large = least(lambda y, form=form, x=x, arm=arm: form(x, arm, y), start, charge)
+        places += [[name, s, *(f"{100 * float(v):.2f}" for v in q)] for s, q in form(x, arm, p)]
+        energies.append([name, charge, f"{small:.6f}", f"{large:.6f}"])
+    write("computed-places.csv", ["molecule", "atom", "x_pm", "y_pm", "z_pm"], places)
+    write("computed-energies.csv", ["molecule", "charge", "E_small_hartree", "E_large_hartree"], energies)

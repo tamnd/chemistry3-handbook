@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.96pt" height="146.94pt" viewBox="0 0 370.96 146.94">
 <!-- figure i1-07-amphoteric-map from figs/I1/i1-07-an-oxide-with-two-faces.py, function table; fig:bor-map -->
-<metadata id="m3-figure">{"name": "i1-07-amphoteric-map", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "table", "labels": ["fig:bor-map"], "sha256": "93527f07cfc0213a5e78ff85177a86ba9b465a2fa8fd6f49bf9e89a5b6b0e504", "kind": "periodic-table", "alt": "The table of the elements without the two rows below. Dark cells: beryllium, aluminium, zinc, tin and lead. Light cells: scandium, titanium, chromium, iron, cobalt, copper, gallium, germanium, zirconium, silver, indium, antimony, tellurium, gold and bismuth. A thick stepped line divides metals and non-metals."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-amphoteric-map", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "table", "labels": ["fig:bor-map"], "sha256": "42bc917a7fdee754a73653877d4adc48cd3ad11b8a9e694ccdc786cd1a8861d2", "kind": "periodic-table", "alt": "The table of the elements without the two rows below. Dark cells: beryllium, aluminium, zinc, tin and lead. Light cells: scandium, titanium, vanadium, chromium, iron, cobalt, copper, gallium, germanium, zirconium, silver, indium, antimony, tellurium, gold and bismuth. A thick stepped line divides metals and non-metals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -190,7 +190,7 @@
 <path fill="#ffffff" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 27.86 -81.47 L 48.25 -81.47 L 48.25 -61.09 L 27.86 -61.09 Z M 27.86 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
 <path fill="#bfe0dc" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 48.25 -81.47 L 68.6 -81.47 L 68.6 -61.09 L 48.25 -61.09 Z M 48.25 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
 <path fill="#bfe0dc" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 68.6 -81.47 L 88.98 -81.47 L 88.98 -61.09 L 68.6 -61.09 Z M 68.6 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
-<path fill="#ffffff" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 88.98 -81.47 L 109.33 -81.47 L 109.33 -61.09 L 88.98 -61.09 Z M 88.98 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
+<path fill="#bfe0dc" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 88.98 -81.47 L 109.33 -81.47 L 109.33 -61.09 L 88.98 -61.09 Z M 88.98 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
 <path fill="#bfe0dc" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 109.33 -81.47 L 129.71 -81.47 L 129.71 -61.09 L 109.33 -61.09 Z M 109.33 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
 <path fill="#ffffff" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 129.71 -81.47 L 150.07 -81.47 L 150.07 -61.09 L 129.71 -61.09 Z M 129.71 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>
 <path fill="#bfe0dc" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 150.07 -81.47 L 170.45 -81.47 L 170.45 -61.09 L 150.07 -61.09 Z M 150.07 -81.47 " transform="matrix(1, 0, 0, -1, -5.262, 2.193)"/>

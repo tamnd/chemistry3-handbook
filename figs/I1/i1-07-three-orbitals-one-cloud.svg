@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-07-three-orbitals-one-cloud from figs/I1/i1-07-a-bond-over-three-atoms.py, function three; fig:bor-three-orbitals -->
-<metadata id="m3-figure">{"name": "i1-07-three-orbitals-one-cloud", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "three", "labels": ["fig:bor-three-orbitals"], "sha256": "d5ec293094475e62f1dd83fbb71602a3689824fdfcc67d5b37ad28cc184ba27b", "kind": "orbital", "alt": "Three panels, each with two boron atoms and the bridge hydrogen above their middle. First: one blue cloud over all three atoms, marked low. Second: a blue cloud on the left boron, an orange one on the right boron, nothing on hydrogen, and a broken line between them, marked as before. Third: an orange cloud round hydrogen between two blue ones, with a broken line on each side, marked high."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-three-orbitals-one-cloud", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "three", "labels": ["fig:bor-three-orbitals"], "sha256": "899070e4a741be5f0fac9117fe76e995c81b32412158155f8308693d02e747d1", "kind": "orbital", "alt": "Three panels, each with two boron atoms and the bridge hydrogen above their middle. First: one blue cloud over all three atoms, marked low. Second: a blue cloud on the left boron, an orange one on the right boron, nothing on hydrogen, and a broken line between them, marked as before. Third: an orange cloud round hydrogen between two blue ones, with a broken line on each side, marked high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

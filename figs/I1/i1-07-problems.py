@@ -95,7 +95,7 @@ def aluminium(c):
     size = {"Al": 0.36, "Cl": 0.33}
     atoms = [(p, "Al" if i < 2 else "Cl", size["Al" if i < 2 else "Cl"]) for i, p in enumerate(places)]
     k = 0.0100
-    model(c, (3.5, 3.4), k, atoms, [(i, j, MARK if n > 3 else STICK, 3.0) for n, (i, j) in enumerate(LINKS)], turn=20, tilt=12, show="symbol")
+    model(c, (3.5, 3.4), k, atoms, [(i, j, MARK if n > 3 else STICK, 3.0) for n, (i, j) in enumerate(LINKS)], turn=17, tilt=26, show="symbol")
     model(c, (9.85, 3.4), k, atoms, [(i, j, MARK if n > 3 else STICK, 3.0) for n, (i, j) in enumerate(LINKS)], turn=90, tilt=0, show="symbol")
     c.text((3.5, 0.45), "from the front", pos="center", gap=0, size=SMALL)
     c.text((9.85, 0.45), "along the two Al", pos="center", gap=0, size=SMALL)

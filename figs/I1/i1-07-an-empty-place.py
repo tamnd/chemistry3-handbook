@@ -49,13 +49,12 @@ def drop(c, p, up, long=1.0, wide=0.36, fill=LOBE, dash="dashed"):
 @figure("i1-07-empty-place", size=(FULL, 2.9), kind="molecule-3d",
         alt="Left, before: ammonia hangs over a flat molecule of boron trifluoride. The lone pair of nitrogen, two dots, points down to a pale empty "
             "lobe over boron. Right, after: nitrogen and boron are joined by a green stick, and the three fluorine atoms are bent down like the "
-            "ribs of an umbrella. Under both stands the length of the link from boron to fluorine.")
+            "ribs of an umbrella. Beside the new bond stands its length, 167 pm, and under the drawings: flat, and folded back by 15 degrees.")
 def umbrella(c):
     page(c, FULL, 2.9)
     k = 0.0118
-    joined = DATA.scan()[0]
-    assert joined[0] < 168
-    flat, amm, both = upright(DATA.places("BF3")), upright(DATA.places("NH3")), upright(DATA.together(joined))
+    bn = next(d for giver, state, d, _ in DATA.meetings() if (giver, state) == ("H3N", "gas"))
+    flat, amm, both = upright(DATA.places("BF3")), upright(DATA.places("NH3")), upright(DATA.together(bn))
     size = {"B": 0.4, "F": 0.36, "N": 0.38, "H": 0.25}
     turn, tilt = 14, 13
 
@@ -76,16 +75,16 @@ def umbrella(c):
         dot(c, (x + s, top - 0.92), 0.075)
     c.text((x + 0.62, 3.75), "an empty place", pos="right", gap=0, size=SMALL)
     c.text((x + 0.62, 4.75), "a lone pair", pos="right", gap=0, size=SMALL)
-    c.arrow((6.35, 3.7), (7.55, 3.7), width=1.8)
+    c.arrow((6.75, 3.7), (7.95, 3.7), width=1.8)
     x = 10.3
     i, j = (next(n for n, (s, _) in enumerate(both) if s == q) for q in "BN")
     draw(x, 2.95, both, [(i, j, MARK, 4.2)])
     q = [k * seen(both[n][1], turn, tilt) for n in (i, j)]
     m = np.array((x, 2.95)) + (q[0] + q[1])[:2] / 2
     c.segment(m + (0.12, 0), m + (0.75, 0), color="muted", width=0.7)
-    c.text(m + (0.8, 0), "the new bond", pos="right", gap=0, size=SMALL, color=MARK)
-    for x, r in ((3.4, DATA.link("BF3", "B", "F")), (10.3, joined[1])):
-        c.label((x, 0.35), rf"\mathrm{{B{{-}}F}}:\ {r:.0f}\ \mathrm{{pm}}", pos="center", gap=0)
+    c.text(m + (0.8, 0), f"the new bond, {bn:.0f} pm", pos="right", gap=0, size=SMALL, color=MARK)
+    c.text((3.4, 0.35), "flat", pos="center", gap=0)
+    c.text((10.3, 0.35), f"folded back by {DATA.fold(bn):.0f}°", pos="center", gap=0)
 
 
 def layer():
@@ -138,7 +137,7 @@ def faces(c):
     k = 0.0079
     size = {"Al": 0.31, "Cl": 0.28}
     pair = [(p, s, size[s]) for s, p in zip(["Al"] * 2 + ["Cl"] * 6, dimer(206.1, 225.0, 320, 123), strict=True)]
-    model(c, (7.35, 4.1), k, pair, [(i, j, STICK if j > 3 else MARK, 2.6) for i, j in LINKS], turn=22, tilt=16, show="symbol")
+    model(c, (7.35, 4.1), k, pair, [(i, j, STICK if j > 3 else MARK, 2.6) for i, j in LINKS], turn=17, tilt=26, show="symbol")
     third = [206 * np.array((math.cos(a), 0, math.sin(a))) for a in (0, 2 * math.pi / 3, 4 * math.pi / 3)]
     one = [((0, 0, 0), "Al", size["Al"])] + [(p, "Cl", size["Cl"]) for p in third]
     for at, turn, tilt in (((11.55, 5.2), 10, 60), ((11.8, 2.65), 40, 35)):

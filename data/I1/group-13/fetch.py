@@ -3,6 +3,7 @@
 Heats, Gibbs energies and entropies: D. D. Wagman, W. H. Evans, V. B. Parker and others, "Selected Values of Chemical
 Thermodynamic Properties", National Bureau of Standards Technical Note 270-3 (1968).
 Constants of the dissolved ions of aluminium: the database phreeqc.dat of the program PHREEQC, U.S. Geological Survey.
+Boron trifluoride with a giver: G. Venter, dissertation, University of Stellenbosch (2005), typed in from Table 2.1 and page 12.
 Prices and mines: U.S. Geological Survey, Scientific Investigations Report 2012-5188 and Mineral Commodity Summaries 2025.
 
 usage:
@@ -114,23 +115,27 @@ def energy(name):
     return next(float(r["E_large_hartree"]) for r in read("computed-energies.csv") if r["molecule"] == name) * HARTREE
 
 
-def scan():
-    """Boron trifluoride and ammonia: [(B to N, B to F, angle of F to the axis, N to H, angle of H to the axis, energy)], pm, degrees, kJ/mol.
-    The energy is counted from the two molecules far apart."""
-    zero = energy("BF3") + energy("NH3")
-    return [(*(float(r[k]) for k in ("BN_pm", "BF_pm", "F_to_axis_deg", "NH_pm", "H_to_axis_deg")), float(r["E_large_hartree"]) * HARTREE - zero)
-            for r in read("computed-scan.csv")]
+def meetings():
+    """Boron trifluoride with a giver, measured: [(giver, gas or crystal, B to N in pm, fold of the fluorines in degrees or None)]."""
+    return [(r["giver"], r["state"], float(r["BN_pm"]), float(r["NBF_deg"]) - 90 if r["NBF_deg"] else None) for r in read("meetings.csv")]
 
 
-def together(row):
-    """The atoms of one line of scan(): [(symbol, (x, y, z) in pm)], boron at zero and nitrogen above it on z."""
-    bn, bf, f, nh, h, _ = row
-    f, h = math.radians(f), math.radians(h)
-    out = [("B", (0, 0, 0)), ("N", (0, 0, bn))]
-    for r, tilt, z, turn, s in ((bf, f, 0, 0, "F"), (nh, h, bn, 60, "H")):
-        up = -1 if s == "F" else 1
-        out += [(s, (r * math.sin(tilt) * math.cos(t), r * math.sin(tilt) * math.sin(t), z + up * r * math.cos(tilt))) for t in map(math.radians, (turn, turn + 120, turn + 240))]
-    return out
+def fold(bn):
+    """How far the three fluorines are folded back when nitrogen is at a distance (pm), in degrees. The rule of Burns and others as Venter
+    prints it: r = 158.0 - 44.1 log n, where n is nine times the square of the cosine of the angle N-B-F."""
+    return math.degrees(math.asin(10 ** ((158.0 - bn) / 88.2) / 3))
+
+
+def together(bn):
+    """Boron trifluoride and ammonia at a distance, for drawings: [(symbol, (x, y, z) in pm)], boron at zero and nitrogen above it on z.
+    The fold is that of the rule. The links to fluorine grow from their length in BF3 towards that in BF4- as the fold grows. Ammonia keeps its shape."""
+    f = math.radians(fold(bn))
+    r = link("BF3", "B", "F") + (link("BF4-", "B", "F") - link("BF3", "B", "F")) * 9 * math.sin(f) ** 2
+    turns = [math.radians(t) for t in (0, 120, 240)]
+    ammonia = places("NH3")
+    down = -1 if ammonia[1][1][2] > 0 else 1
+    return ([("B", (0, 0, 0))] + [("F", (r * math.cos(f) * math.cos(t), r * math.cos(f) * math.sin(t), -r * math.sin(f))) for t in turns]
+            + [(s, (-x, -y, bn - down * z)) for s, (x, y, z) in ammonia])
 
 
 def numbers():
@@ -168,6 +173,7 @@ def numbers():
     dh = h["AlF3(cr)"] / 3 - h["AlF(g)"]
     ds = s["AlF3(cr)"] / 3 + 2 * s["Al(cr)"] / 3 - s["AlF(g)"]
     out["AlF, H"], out["AlF, S"], out["AlF, T"] = dh, ds, 1000 * dh / ds
+    out["fold at 167.3 pm"] = fold(167.3)
     price = dict(prices())
     out["price 1887 over 1897"] = price[1887] / price[1897]
     ore = {c: r / m for c, m, r in mines() if r}
@@ -184,7 +190,8 @@ PRINTED = {"B-H": 372, "B-F": 646, "Al-F": 589.3, "Al-Cl": 424.9, "one bridge of
            "energy behind 8.11": -478.5, "cell with carbon": 1981.7, "least with carbon, kWh/kg": 5.1,
            "least without carbon, kWh/kg": 8.1, "heat of a gram of Al": 31.05, "heat of a gram of B": 58.87,
            "heat of a gram of C": 32.8, "E of Al3+/Al": -1.68, "E in base": -2.31, "AlF, H": -243.2, "AlF, S": -173.9,
-           "AlF, T": 1400, "price 1887 over 1897": 20, "years of ore, Guinea": 57, "years of ore, Australia": 35,
+           "AlF, T": 1400, "fold at 167.3 pm": 15, "price 1887 over 1897": 20, "years of ore, Guinea": 57,
+           "years of ore, Australia": 35,
            "years of ore, China": 7.3, "years of ore, Vietnam": 738, "years of ore, world": 64}
 
 

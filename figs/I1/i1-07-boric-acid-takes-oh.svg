@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure i1-07-boric-acid-takes-oh from figs/I1/i1-07-an-empty-place.py, function boric; fig:bor-boric-acid -->
-<metadata id="m3-figure">{"name": "i1-07-boric-acid-takes-oh", "source": "figs/I1/i1-07-an-empty-place.py", "function": "boric", "labels": ["fig:bor-boric-acid"], "sha256": "c66604226b5e7ec81b6555bb1d292235e0fc7595f16baa2b141129aa21583a8b", "kind": "mechanism", "alt": "Boric acid, a boron atom with three OH groups, and a water molecule whose oxygen has a green ring, react to a boron atom with four OH groups and a minus sign, and a proton. The ringed oxygen is now the fourth arm of boron. All three hydrogens of boric acid are still there."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-boric-acid-takes-oh", "source": "figs/I1/i1-07-an-empty-place.py", "function": "boric", "labels": ["fig:bor-boric-acid"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "mechanism", "alt": "Boric acid, a boron atom with three OH groups, and a water molecule whose oxygen has a green ring, react to a boron atom with four OH groups and a minus sign, and a proton. The ringed oxygen is now the fourth arm of boron. All three hydrogens of boric acid are still there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

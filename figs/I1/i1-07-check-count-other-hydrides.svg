@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure i1-07-check-count-other-hydrides from figs/I1/i1-07-two-electrons-short.py, function count_these; fig:bor-check-count -->
-<metadata id="m3-figure">{"name": "i1-07-check-count-other-hydrides", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "count_these", "labels": ["fig:bor-check-count"], "sha256": "1297a5b225d250dd0dc6d8fbd240197a557d819ec02b6ef45df75a84393c6caf", "kind": "structure", "alt": "Four species drawn with letters and lines, with no lone pairs: CH4 and the ion BH4 minus with four lines each, B2H6 and Al2Cl6 with eight lines each, four at the ends and four over two bridges. Under each are three empty fields: outer electrons, links, electrons needed."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-check-count-other-hydrides", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "count_these", "labels": ["fig:bor-check-count"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "structure", "alt": "Four species drawn with letters and lines, with no lone pairs: CH4 and the ion BH4 minus with four lines each, B2H6 and Al2Cl6 with eight lines each, four at the ends and four over two bridges. Under each are three empty fields: outer electrons, links, electrons needed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -234,14 +234,14 @@
 <use xlink:href="#glyph-0-14" x="159.63" y="58.409"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="152.566" y="103.543"/>
-<use xlink:href="#glyph-0-12" x="157.813" y="103.543"/>
+<use xlink:href="#glyph-0-14" x="149.321" y="103.543"/>
+<use xlink:href="#glyph-0-12" x="154.569" y="103.543"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="164.328" y="105.417"/>
+<use xlink:href="#glyph-1-0" x="161.084" y="105.417"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="167.591" y="99.137"/>
+<use xlink:href="#glyph-2-0" x="164.346" y="99.137"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="212.306" y="58.409"/>

@@ -18,18 +18,18 @@ Left, the page of ethane with a pair of beans on each of its seven links. Right,
 
 ::: lab lab:bor-twelve-beans (Can twelve electrons hold eight atoms?) {kind=home kit=kitchen adult=true materials="dry-beans 10 g, paper 2 pieces"}
 
-You need 14 dry beans, 2 sheets of paper, a pencil and scissors. Take no kidney beans, because they are poisonous when they are raw. The lab takes about 30 minutes.
+You need 14 dry beans, a cup with a lid, 2 sheets of paper, a pencil and scissors. Take no kidney beans, because they are poisonous when they are raw. The lab takes about 30 minutes.
 
 ::: safety
 
 Read this first. The danger here is small things in small hands.
 
-- **The beans:** a bean can stick in the throat of a small child. So do the lab where no child under six years is in the room. No bean goes into the mouth, the nose or the ear. Count them before and after: all 14 must be there again. Nobody eats or cooks them later.
+- **The beans:** a bean can stick in the throat of a small child. So do the lab where no child under six years is in the room. No bean goes into the mouth, the nose or the ear. Keep them in the cup with the lid on. Count them before and after: all 14 must be there again. Nobody eats or cooks them later.
 - **Allergy:** a person with an allergy to beans does not touch them. Draw dots with a pencil.
 - **The scissors:** when a child does the lab, an adult cuts, or sits beside the child while it cuts.
 - **Eyes and hands:** safety glasses are not needed, because nothing splashes and nothing flies. Keep the beans dry. Wash your hands at the end.
 - **Throw away:** the beans go into the waste bin, and the paper to the paper recycling.
-- **If something goes wrong:** when somebody cannot breathe or has a bean stuck in the throat, call the emergency number of your country at once. Write the number here before you start: ______
+- **If something goes wrong:** when somebody cannot breathe or has a bean stuck in the throat, call the emergency number of your country at once. Write the number here before you start: ______ With a bean in the nose or in the ear, do not poke and do not rinse. Go to a doctor the same day.
 
 :::
 
@@ -41,7 +41,7 @@ Read this first. The danger here is small things in small hands.
 **Diborane, by the old rule.** The old rule says: *a pair lies on a link between two atoms.*
 
 3. On the second sheet draw two circles for boron, as far apart as before. Cut six small pieces from the other half of the first sheet, and write H on each. They are loose, so you can move them.
-4. Put two beans back into the box. Now try to hold all eight atoms in one piece with pairs on links. What is left loose each time? Write it down for two different trials.
+4. Put two beans back into the cup, and close it. Now try to hold all eight atoms in one piece with pairs on links. What is left loose each time? Write it down for two different trials.
 
 **Diborane, by a new rule.** The new rule says: *a pair may also lie at a hydrogen that touches both borons. Then it holds all three.* And a second one: *no boron has more than four pairs that touch it*, because it has only four outer orbitals.
 

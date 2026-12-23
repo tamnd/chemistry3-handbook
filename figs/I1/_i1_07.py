@@ -85,17 +85,18 @@ _prove()
 # ------------------------------------------------------------------------------------------------ balls and sticks
 def model(c, at, k, atoms, bonds=(), turn=24, tilt=17, stick=3.0, show="none", size=SMALL, pale=None):
     """Balls [(place, symbol, radius in cm)] and sticks [(i, j)] or [(i, j, colour, width)] around `at`, from back to front, with k cm
-    for one unit. A stick starts where it leaves the ball, so that it does not run over the letter of an atom behind it."""
+    for one unit. A stick starts at the rim of a ball as the eye sees it, so that it never runs over a letter."""
     q = [seen(p, turn, tilt) for p, _, _ in atoms]
     parts = [(v[2], 1, i) for i, v in enumerate(q)]
     parts += [((q[b[0]][2] + q[b[1]][2]) / 2, 0, b) for b in bonds]
     for _, what, d in sorted(parts, key=lambda t: t[:2]):
         if what == 0:
             i, j, colour, width = (*d, STICK, stick) if len(d) == 2 else d
-            u = (q[j] - q[i]) / np.linalg.norm(q[j] - q[i])
-            a, b = k * q[i] + 0.96 * atoms[i][2] * u, k * q[j] - 0.96 * atoms[j][2] * u
-            if np.dot((b - a)[:2], u[:2]) > 0:
-                c.segment(np.array(at) + a[:2], np.array(at) + b[:2], color=colour, width=width)
+            flat = (q[j] - q[i])[:2]
+            u = flat / max(np.linalg.norm(flat), 1e-9)
+            a, b = k * q[i][:2] + 0.98 * atoms[i][2] * u, k * q[j][:2] - 0.98 * atoms[j][2] * u
+            if np.dot(b - a, u) > 0:
+                c.segment(np.array(at) + a, np.array(at) + b, color=colour, width=width)
         else:
             _, s, r = atoms[d]
             place = np.array(at) + k * q[d][:2]

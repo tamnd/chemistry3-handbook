@@ -7,12 +7,14 @@ Put fluorine on boron and not hydrogen, and the trouble of the last section is g
 ## A pair for the asking {#sec:bor-takers}
 
 ::: figure fig:bor-empty-place {fig=i1-07-empty-place width=1 interactive=taker-meets-giver}
-Boron trifluoride and ammonia, before and after. Left, the flat molecule with its empty place, and ammonia with its lone pair. Right, the new bond. Both of its electrons come from nitrogen. Places and lengths were computed for this book.
+Boron trifluoride and ammonia, before and after. Left, the flat molecule with its empty place, and ammonia with its lone pair. Right, the new bond. Both of its electrons come from nitrogen. In the moving figure you bring the two together yourself.
 :::
 
 You met this pair of molecules in P1 (@sec:lew-too-few). Nitrogen has a lone pair, boron has a free chair. The pair sits down, and the two gases become one white solid. Such a bond is no worse than another. It only tells you who paid.
 
-Watch what it costs the taker. By itself, $\ce{BF3}$ is flat. With a fourth neighbour it must fold its three fluorines back like an umbrella in the wind, and its bonds grow longer, from 132 to @@BF1 pm in our computation (@fig:bor-empty-place). In the moving figure you bring the two molecules together yourself, and you see the umbrella turn.
+Watch what it costs the taker. By itself, $\ce{BF3}$ is flat. With a fourth neighbour it must fold its three fluorines back like an umbrella in the wind (@fig:bor-empty-place). In the gas the new bond is 167 pm long, and the umbrella has turned by about 15 degrees.
+
+How does it turn on the way? Nobody can hold two molecules halfway. But some givers stop halfway by themselves. In the gas the nitrogen of hydrogen cyanide stays 247 pm from boron, and the fluorines have hardly moved, by 1.5 degrees. The nitrogen of acetonitrile comes to 201 pm, and there it is 5.6 degrees. In their crystals the neighbours help. Both come as near as about 163 pm, and the umbrella turns by 15.6 degrees [@venter2005]. Put these molecules in a row, and they are like photographs of one meeting, taken at different times. The moving figure goes along the line through them.
 
 Ammonia is one giver among many. A fluoride ion has four lone pairs, and with $\ce{BF3}$ it makes $\ce{BF4-}$, a tetrahedron with a charge. A chloride ion does the same for $\ce{AlCl3}$ and makes $\ce{AlCl4-}$. You can go through a list of molecules and ask each one: are you a taker, a giver, or neither? In an acid of the usual kind a proton moves. Here nothing moves but a pair, and chemists call the taker a [Lewis acid]{.idx} all the same.
 
@@ -46,7 +48,7 @@ Left, how much longer a link to boron gets when a fourth neighbour comes, in per
 
 How large is this help? @fig:bor-why-single compares two links to boron. Hydrogen has no lone pair and cannot help. When $\ce{BH3}$ takes a fourth hydrogen, its links grow by 4 percent, for the place gets crowded. When $\ce{BF3}$ takes a fourth fluorine they grow by 7 percent, nearly twice as much. We read the other half as the help that was lost.
 
-Chlorine is larger, and its lone pairs fit less well over a small boron atom. So $\ce{BCl3}$ is the *stronger* taker of the two, although fluorine pulls harder at electrons. Many books give this reason. It is still argued about, and other explanations have been offered [@wikipediaborontrifluoride2026]. What nobody argues about is the order.
+Chlorine is larger, and its lone pairs fit less well over a small boron atom. So $\ce{BCl3}$ is the *stronger* taker of the two, although fluorine pulls harder at electrons. Many books give this reason. It is still argued about, and other explanations have been offered [@wikipediaborontrifluoride2026]. What nobody argues about is the order, for it was measured: by the heat that each of them gives with the same giver.
 
 ## An acid that gives nothing {#sec:bor-boric-acid}
 
@@ -57,7 +59,7 @@ How boric acid makes water acidic. It keeps its three hydrogens. It takes an $\c
 Boric acid, $\ce{B(OH)3}$, is a white powder and a weak acid. With three OH groups it looks like something that gives protons away. It does not. Follow the oxygen in @fig:bor-boric-acid. The free place takes a hydroxide ion from the water, and one proton of the *water* stays behind:
 $$ \ce{B(OH)3(aq) + H2O(l) <=> B(OH)4^-(aq) + H+(aq)} $$
 
-How do we know? One can ask the solution with light. In strongly basic water the light finds the ion $\ce{B(OH)4-}$ with four equal arms, and not a boric acid with a proton missing [@wikipediaboricacid2026]. The Gibbs energies of the table give the strength, $\mathrm{p}K_\mathrm{a} = 9.2$ [@wagman1968]. In a glass of water this acid is so weak that a drop of vinegar beats it by far.
+How do we know? One can ask the solution with light. In strongly basic water the light finds the ion $\ce{B(OH)4-}$, and not a boric acid with a proton missing [@wikipediaboricacid2026]. The Gibbs energies of the table give the strength, $\mathrm{p}K_\mathrm{a} = 9.2$ [@wagman1968]. In a glass of water this acid is so weak that a drop of vinegar beats it by far.
 
 Weak as an acid does not mean harmless. In the European Union boric acid carries the warning that it may damage fertility and the unborn child [@wikipediaboricacid2026]. Borax belongs to the same family. So this book has no home experiment with borax, and no slime.
 

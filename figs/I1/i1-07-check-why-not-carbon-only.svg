@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.7pt" height="234.07pt" viewBox="0 0 317.7 234.07">
 <!-- figure i1-07-check-why-not-carbon-only from figs/I1/i1-07-a-metal-beside-gold.py, function ellingham; fig:bor-check-carbon -->
-<metadata id="m3-figure">{"name": "i1-07-check-why-not-carbon-only", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "ellingham", "labels": ["fig:bor-check-carbon"], "sha256": "a7f9a713a7405aa51e7a2887da5b838a76117bac66449ca8e3bc6488f309c06a", "kind": "graph", "alt": "A graph of Gibbs energy for one mole of oxygen against the temperature from 0 to 2200 degrees. Three lines rise: iron oxide on top, zinc oxide in the middle, aluminium oxide far below. The line of carbon monoxide falls and crosses the line of iron oxide near 640, that of zinc oxide near 980 and that of aluminium oxide near 2040 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-check-why-not-carbon-only", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "ellingham", "labels": ["fig:bor-check-carbon"], "sha256": "b3d4e3b86d920474a87662b0358d39ca683ee176faf903f140407849f0166888", "kind": "graph", "alt": "A graph of Gibbs energy for one mole of oxygen against the temperature from 0 to 2200 degrees. Three lines rise: iron oxide on top, zinc oxide in the middle, aluminium oxide far below. The line of carbon monoxide falls and crosses the line of iron oxide near 640, that of zinc oxide near 980 and that of aluminium oxide near 2040 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

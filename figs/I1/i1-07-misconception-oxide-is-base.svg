@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-07-misconception-oxide-is-base from figs/I1/i1-07-an-oxide-with-two-faces.py, function rule; fig:bor-misconception-oxide -->
-<metadata id="m3-figure">{"name": "i1-07-misconception-oxide-is-base", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "rule", "labels": ["fig:bor-misconception-oxide"], "sha256": "93527f07cfc0213a5e78ff85177a86ba9b465a2fa8fd6f49bf9e89a5b6b0e504", "kind": "drawing", "alt": "A table of five oxides. Columns: the oxide, what the rule says, dissolves in acid, dissolves in a strong base. Calcium oxide and magnesium oxide: rule base, yes, no. Aluminium oxide and zinc oxide: rule base, yes, yes, and the rule is crossed out in red. Silicon oxide: rule acid, no, yes."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-misconception-oxide-is-base", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "rule", "labels": ["fig:bor-misconception-oxide"], "sha256": "42bc917a7fdee754a73653877d4adc48cd3ad11b8a9e694ccdc786cd1a8861d2", "kind": "drawing", "alt": "A table of five oxides. Columns: the oxide, what the rule says, dissolves in acid, dissolves in a strong base. Calcium oxide and magnesium oxide: rule base, yes, no. Aluminium oxide and zinc oxide: rule base, yes, yes, and the rule is crossed out in red. Silicon oxide: rule acid, no, yes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure i1-07-strong-oxide-weak-metal from figs/I1/i1-07-a-metal-beside-gold.py, function scratch; fig:bor-skin -->
-<metadata id="m3-figure">{"name": "i1-07-strong-oxide-weak-metal", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "scratch", "labels": ["fig:bor-skin"], "sha256": "a7f9a713a7405aa51e7a2887da5b838a76117bac66449ca8e3bc6488f309c06a", "kind": "story", "alt": "Three cuts through the surface of aluminium, joined by arrows. First a grey metal with a sand-coloured skin on top. Then a notch goes through the skin into the metal, and molecules of oxygen come to the bare place. Last the skin covers the notch too."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-strong-oxide-weak-metal", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "scratch", "labels": ["fig:bor-skin"], "sha256": "b3d4e3b86d920474a87662b0358d39ca683ee176faf903f140407849f0166888", "kind": "story", "alt": "Three cuts through the surface of aluminium, joined by arrows. First a grey metal with a sand-coloured skin on top. Then a notch goes through the skin into the metal, and molecules of oxygen come to the bare place. Last the skin covers the notch too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

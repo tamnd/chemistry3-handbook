@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure i1-07-bauxite-of-the-world from figs/I1/i1-07-a-metal-beside-gold.py, function world; fig:bor-bauxite -->
-<metadata id="m3-figure">{"name": "i1-07-bauxite-of-the-world", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "world", "labels": ["fig:bor-bauxite"], "sha256": "a7f9a713a7405aa51e7a2887da5b838a76117bac66449ca8e3bc6488f309c06a", "kind": "map", "alt": "A map of the world with a circle on each country that mines bauxite, its area as large as the amount. The largest circles lie on Guinea, 130, Australia, 100, and China, 93. Middle circles lie on Brazil, 33, Indonesia, 32, and India, 25. Small ones lie on Jamaica, 6, Vietnam, 4, and seven more."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-bauxite-of-the-world", "source": "figs/I1/i1-07-a-metal-beside-gold.py", "function": "world", "labels": ["fig:bor-bauxite"], "sha256": "b3d4e3b86d920474a87662b0358d39ca683ee176faf903f140407849f0166888", "kind": "map", "alt": "A map of the world with a circle on each country that mines bauxite, its area as large as the amount. The largest circles lie on Guinea, 130, Australia, 100, and China, 93. Middle circles lie on Brazil, 33, Indonesia, 32, and India, 25. Small ones lie on Jamaica, 6, Vietnam, 4, and seven more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-07-why-bf3-stays-single from figs/I1/i1-07-an-empty-place.py, function single; fig:bor-why-single -->
-<metadata id="m3-figure">{"name": "i1-07-why-bf3-stays-single", "source": "figs/I1/i1-07-an-empty-place.py", "function": "single", "labels": ["fig:bor-why-single"], "sha256": "c66604226b5e7ec81b6555bb1d292235e0fc7595f16baa2b141129aa21583a8b", "kind": "graph", "alt": "Two bar graphs. Left, by how many percent a link gets longer with a fourth neighbour: boron to fluorine 7.4, boron to hydrogen 3.7. Right, the heat when two flat molecules join, all below zero: aluminium fluoride 218, borane 165, aluminium chloride 124. For boron trifluoride there is no bar, and the words no pairs stand there."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-why-bf3-stays-single", "source": "figs/I1/i1-07-an-empty-place.py", "function": "single", "labels": ["fig:bor-why-single"], "sha256": "72ad8bc096a12888ce737ef664daa81e0dc76c5ff323d9f98a026d5503797492", "kind": "graph", "alt": "Two bar graphs. Left, by how many percent a link gets longer with a fourth neighbour: boron to fluorine 7.4, boron to hydrogen 3.7. Right, the heat when two flat molecules join, all below zero: aluminium fluoride 218, borane 165, aluminium chloride 124. For boron trifluoride there is no bar, and the words no pairs stand there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

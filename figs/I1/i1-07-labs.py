@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
 COLOURS = "real"
-BEAN = "#A8573A"
+BEAN = "#EFE7CB"
 
 
 def bean(c, p, angle=0.0, s=0.17):
@@ -17,8 +17,8 @@ def bean(c, p, angle=0.0, s=0.17):
     u, n = np.array((math.cos(a), math.sin(a))), np.array((-math.sin(a), math.cos(a)))
     pts = []
     for t in np.linspace(0, 2 * math.pi, 28, endpoint=False):
-        x, y = s * math.cos(t), 0.58 * s * math.sin(t)
-        pts.append(np.array(p) + x * u + (y + 0.5 * s * (0.4 - (x / s) ** 2) * (1 if y > 0 else 0.9)) * n)
+        x, y = s * math.cos(t), 0.52 * s * math.copysign(abs(math.sin(t)) ** 0.7, math.sin(t))
+        pts.append(np.array(p) + x * u + (y + 0.38 * s * (0.4 - (x / s) ** 2)) * n)
     c.polygon(pts, fill=BEAN, color="ink", width=0.5)
 
 

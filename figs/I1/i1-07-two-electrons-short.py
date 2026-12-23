@@ -40,7 +40,7 @@ def opening(c):
     assert 2 * 4 + 6 == 14 and 2 * 3 + 6 == 12
     for x, atoms, links, s, turn, tilt, words, total in (
             (3.3, ethane(153.5, 109), ETHANE_LINKS, "C", 28, 12, "ethane", r"2\cdot 4+6\cdot 1=14"),
-            (10.1, DIBORANE, LINKS, "B", 28, 16, "diborane", r"2\cdot 3+6\cdot 1=12")):
+            (10.1, DIBORANE, LINKS, "B", 17, 26, "diborane", r"2\cdot 3+6\cdot 1=12")):
         balls = [(p, s if i < 2 else "H", 0.42 if i < 2 else 0.3) for i, p in enumerate(atoms)]
         model(c, (x, 3.85), k, balls, [(i, j, STICK, 3.4) for i, j in links], turn=turn, tilt=tilt, show="symbol", size=SMALL)
         c.text((x, 1.25), words, pos="center", gap=0)
@@ -237,7 +237,7 @@ def count_these(c):
             c.segment(m, h, width=1.4)
             letters(c, h, end, 0.23)
         letters(c, m, middle, 0.24)
-        c.label((x, 3.45), ce(name), pos="center", gap=0)
+        c.label((x - 0.12 * ("-" in name), 3.45), ce(name), pos="center", gap=0)
     for x, middle, end, name in ((x0 + 5.65, "B", "H", "B2H6"), (x0 + 8.6, "Al", "Cl", "Al2Cl6")):
         q = [(-0.55, 0), (0.55, 0), (0, 0.72), (0, -0.72), (-1.1, 0.62), (-1.1, -0.62), (1.1, 0.62), (1.1, -0.62)]
         p = [np.array((x, 5.15)) + np.array(v) for v in q]

@@ -77,7 +77,7 @@ def ruler(c):
     c.text(b(131, 0.95), "six equal links", pos="right", gap=0, size=SMALL)
     for f, g in ((a, one), (b, two)):
         far = max(np.arange(235, 275, 1.0), key=g)
-        c.label(f(far, g(far) / top) + (0, 0.1), r"\mathrm{B\cdots H}", pos="above", gap=0, size=SMALL)
+        c.label(f(far, g(far) / top) + (0, 0.2), r"\mathrm{B\cdots H}", pos="above", gap=0, size=SMALL)
 
 
 @figure("i1-07-two-lengths", size=(0.95 * FULL, 2.9), kind="structure",
@@ -105,7 +105,7 @@ def lengths(c):
     c.arrow(p[0] + (0.5, 0), p[1] - (0.5, 0), both=True, width=1.0)
     c.label((p[0] + p[1]) / 2, "177.5", pos="above", gap=3)
     c.label((p[1] + p[2]) / 2 + (0.12, 0.1), "133.9", pos="above right", gap=2, color=MARK)
-    c.label((p[1] + ends[3]) / 2 + (-0.05, -0.12), "119.6", pos="below left", gap=1)
+    c.label((p[1] + ends[3]) / 2 + (-0.1, -0.35), "119.6", pos="below left", gap=2)
     c.text((m[0], 0.15), "all lengths in pm", pos="above", gap=0, size=SMALL)
 
 
@@ -118,7 +118,7 @@ def turned(c):
     page(c, w, 2.6)
     balls = [(p, "B" if i < 2 else "H", 0.42 if i < 2 else 0.3) for i, p in enumerate(DIBORANE)]
     sticks = [(i, j, STICK if j > 3 else MARK, 3.4) for i, j in LINKS]
-    model(c, (3.55, 3.75), 0.0145, balls, sticks, turn=24, tilt=16, show="symbol", size=SMALL)
+    model(c, (3.55, 3.75), 0.0145, balls, sticks, turn=17, tilt=26, show="symbol", size=SMALL)
     x = 9.3
     q = [seen(p, 90, 0) for p in DIBORANE]
     assert max(abs(v[0]) for v in q[:4]) < 1e-9 and max(abs(v[1]) for v in q[4:]) < 1e-9

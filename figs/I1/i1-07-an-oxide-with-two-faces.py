@@ -84,18 +84,18 @@ def valley(c):
 
 
 FIRST = ("Zn", "Sn", "Pb", "Al", "Be")
-LONGER = ("Ga", "In", "Sc", "Ti", "Zr", "Cr", "Fe", "Co", "Cu", "Ag", "Au", "Ge", "Sb", "Bi", "Te")
+LONGER = ("Ga", "In", "Sc", "Ti", "V", "Zr", "Cr", "Fe", "Co", "Cu", "Ag", "Au", "Ge", "Sb", "Bi", "Te")
 
 
 @figure("i1-07-amphoteric-map", size=(FULL, 2.1), kind="periodic-table",
         alt="The table of the elements without the two rows below. Dark cells: beryllium, aluminium, zinc, tin and lead. Light cells: scandium, titanium, "
-            "chromium, iron, cobalt, copper, gallium, germanium, zirconium, silver, indium, antimony, tellurium, gold and bismuth. A thick stepped line "
+            "vanadium, chromium, iron, cobalt, copper, gallium, germanium, zirconium, silver, indium, antimony, tellurium, gold and bismuth. A thick stepped line "
             "divides metals and non-metals.")
 def table(c):
     skip = {s for s in el.SYMBOLS if 57 <= el.SYMBOLS.index(s) + 1 <= 71 or 89 <= el.SYMBOLS.index(s) + 1 <= 103}
     only = {s for s in el.SYMBOLS if s not in skip}
     at = ptable.ptable(c, colours={**dict.fromkeys(LONGER, "#BFE0DC"), **dict.fromkeys(FIRST, MARK)}, only=only)
-    assert len(FIRST) + len(LONGER) == 20 and set(FIRST + LONGER) <= set(at)
+    assert len(FIRST) + len(LONGER) == 21 and set(FIRST + LONGER) <= set(at)
     corner = lambda s: (at[s][0] - 0.5, at[s][1] + 0.5)
     pts = [corner("B")]
     for a in ("Si", "As", "Te", "At"):

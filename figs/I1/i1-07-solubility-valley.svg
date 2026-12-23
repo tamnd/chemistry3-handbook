@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.84pt" height="224.99pt" viewBox="0 0 367.84 224.99">
 <!-- figure i1-07-solubility-valley from figs/I1/i1-07-an-oxide-with-two-faces.py, function valley; fig:bor-valley -->
-<metadata id="m3-figure">{"name": "i1-07-solubility-valley", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "valley", "labels": ["fig:bor-valley"], "sha256": "93527f07cfc0213a5e78ff85177a86ba9b465a2fa8fd6f49bf9e89a5b6b0e504", "kind": "graph", "alt": "A graph of dissolved aluminium against pH from 3 to 12, with powers of ten on the upright axis. A thick full line falls steeply from the left, has a round floor of about one hundredth of a millionth mole per litre near pH 6.3, and rises less steeply to the right. Two broken straight lines cross near pH 6 a little lower. The left one lies above the full line by a factor of 16, the right one close to it."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-solubility-valley", "source": "figs/I1/i1-07-an-oxide-with-two-faces.py", "function": "valley", "labels": ["fig:bor-valley"], "sha256": "42bc917a7fdee754a73653877d4adc48cd3ad11b8a9e694ccdc786cd1a8861d2", "kind": "graph", "alt": "A graph of dissolved aluminium against pH from 3 to 12, with powers of ten on the upright axis. A thick full line falls steeply from the left, has a round floor of about one hundredth of a millionth mole per litre near pH 6.3, and rises less steeply to the right. Two broken straight lines cross near pH 6 a little lower. The left one lies above the full line by a factor of 16, the right one close to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

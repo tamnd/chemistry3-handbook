@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure i1-07-old-drawings-that-failed from figs/I1/i1-07-two-electrons-short.py, function old; fig:bor-old-drawings -->
-<metadata id="m3-figure">{"name": "i1-07-old-drawings-that-failed", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "old", "labels": ["fig:bor-old-drawings"], "sha256": "1297a5b225d250dd0dc6d8fbd240197a557d819ec02b6ef45df75a84393c6caf", "kind": "structure", "alt": "Three drawings of diborane without a bridge. Left, a line between two boron atoms and three lines to hydrogen at each: 7 lines need 14 electrons, and there are 12. Middle, the same shape with two broken lines that change place: all six H alike, but light finds two kinds. Right, two separate BH3 with a dotted gap: a few kilojoules would part them, but it takes 165."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-old-drawings-that-failed", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "old", "labels": ["fig:bor-old-drawings"], "sha256": "2ce9003255f69ac287a48e4033366357ec1cc806afbb451b7bb49098433ce078", "kind": "structure", "alt": "Three drawings of diborane without a bridge. Left, a line between two boron atoms and three lines to hydrogen at each: 7 lines need 14 electrons, and there are 12. Middle, the same shape with two broken lines that change place: all six H alike, but light finds two kinds. Right, two separate BH3 with a dotted gap: a few kilojoules would part them, but it takes 165."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

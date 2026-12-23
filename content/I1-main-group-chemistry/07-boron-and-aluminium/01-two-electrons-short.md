@@ -60,7 +60,7 @@ A line of bulbs without air, after the idea of Stock and much simplified. The ga
 
 He found a whole family, from $\ce{B2H6}$ upwards. A colleague wrote later that all statements on these hydrides from before 1912, when Stock began with them, are untrue [@lipscomb1976]. Few people get such praise for being careful.
 
-The price was the mercury. It stood in open valves and pumps in his rooms, year after year, and its vapour has no smell. Stock had headaches, and he lost his memory for names and numbers. He took it for age or overwork. In 1923 he recognised that the metal had poisoned him, and he gave a good part of his later life to warnings: more than fifty papers on mercury and how to keep safe from it [@wikipediastock2026]. The danger in the bulbs he had seen from the first day. The danger that he breathed had stood beside it all the time, shining.
+The price was the mercury. It stood in the tubs, pumps and valves of his rooms for nearly 25 years, and its vapour has no smell. Stock had headaches, and in the end he could not remember numbers or the names of good friends. The doctors blamed his nose, and he let them operate on it. Only when two of his colleagues fell ill as well did a physician think of mercury, and it was found in the air of the rooms. In 1926 Stock wrote it all down, to save others from it [@stock1926]. More than fifty papers on mercury came from him [@wikipediastock2026]. The danger in the bulbs he had seen from the first day. The danger that he breathed had stood beside it all the time, shining.
 
 ::: figure fig:bor-check-count {fig=i1-07-check-count-other-hydrides width=0.95}
 For the check: four species with their links. The three fields under each are for you.

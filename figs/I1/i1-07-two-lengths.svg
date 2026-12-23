@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure i1-07-two-lengths from figs/I1/i1-07-a-bond-over-three-atoms.py, function lengths; fig:bor-two-lengths -->
-<metadata id="m3-figure">{"name": "i1-07-two-lengths", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "lengths", "labels": ["fig:bor-two-lengths"], "sha256": "d5ec293094475e62f1dd83fbb71602a3689824fdfcc67d5b37ad28cc184ba27b", "kind": "structure", "alt": "Diborane with the bridges in the plane of the page: two boron atoms side by side, one hydrogen above the middle and one below. A dimension line gives 177.5 pm from boron to boron. The links to the bridges are 133.9 pm long and those to the four ends 119.6 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-two-lengths", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "lengths", "labels": ["fig:bor-two-lengths"], "sha256": "899070e4a741be5f0fac9117fe76e995c81b32412158155f8308693d02e747d1", "kind": "structure", "alt": "Diborane with the bridges in the plane of the page: two boron atoms side by side, one hydrogen above the middle and one below. A dimension line gives 177.5 pm from boron to boron. The links to the bridges are 133.9 pm long and those to the four ends 119.6 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -144,11 +144,11 @@
 <use xlink:href="#glyph-1-5" x="226.318" y="62.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="247.693" y="131.52"/>
-<use xlink:href="#glyph-1-0" x="251.848" y="131.52"/>
-<use xlink:href="#glyph-1-5" x="256.002" y="131.52"/>
-<use xlink:href="#glyph-1-2" x="260.157" y="131.52"/>
-<use xlink:href="#glyph-1-6" x="262.123" y="131.52"/>
+<use xlink:href="#glyph-1-0" x="245.631" y="138.469"/>
+<use xlink:href="#glyph-1-0" x="249.786" y="138.469"/>
+<use xlink:href="#glyph-1-5" x="253.94" y="138.469"/>
+<use xlink:href="#glyph-1-2" x="258.095" y="138.469"/>
+<use xlink:href="#glyph-1-6" x="260.061" y="138.469"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="145.489" y="194.113"/>

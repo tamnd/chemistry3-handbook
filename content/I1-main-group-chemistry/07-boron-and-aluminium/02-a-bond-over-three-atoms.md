@@ -6,7 +6,7 @@ You cannot see a molecule of diborane, and you cannot hold a ruler to it. But a 
 
 ## Rings instead of a ruler {#sec:bor-rings}
 
-An electron is a wave as well as a particle. When it passes a molecule, each atom throws a small wave of its own, and the waves from two atoms add up or cancel. What comes out depends on the *distance* between the two atoms and on nothing else, for the molecules in a gas point in all directions. So the rings on the plate are a list of distances. A calculation turns the rings into hills on a line, one hill for each distance that occurs in the molecule.
+An electron is a wave as well as a particle. When it passes a molecule, each atom throws a small wave of its own, and the waves from two atoms add up or cancel. For the same two atoms, what comes out depends only on the *distance* between them, for the molecules in a gas point in all directions. So the rings on the plate are a list of distances. A calculation turns the rings into hills on a line, one hill for each distance that occurs in the molecule.
 
 ::: figure fig:bor-rings {fig=i1-07-electrons-as-a-ruler width=1}
 What such rings would give for two molecules, computed for this book from the places of the atoms. Upper curve: the real molecule with its bridges. Lower curve: a molecule built like ethane. The first hill is where they differ most.
@@ -23,7 +23,7 @@ Hedberg and Schomaker found 118.7 pm for the hydrogens at the ends, 133.4 pm for
 :::
 
 ::: figure fig:bor-two-lengths {fig=i1-07-two-lengths width=0.95}
-The middle of the molecule at one scale, with the lengths of 1965 in picometres. The four hydrogens at the ends lie in one plane with the two boron atoms. The two in the middle lie above this plane and below it.
+The middle of the molecule at one scale, with the lengths of 1965 in picometres. The bridges stand in the plane of the paper. The four ends in truth stick out of it, to the front and to the back. Here they are turned into the paper, so that you can compare the lengths.
 :::
 
 So the shape is this. Take two boron atoms and four end hydrogens and lay them flat on the table. Now put one hydrogen above the middle and one below it. @fig:bor-diborane-3d lets you turn the model until you believe it. Each boron has four neighbours, nearly as in a tetrahedron, and nobody has a stick to nowhere.
