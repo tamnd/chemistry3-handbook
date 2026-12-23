@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.2pt" height="252.41pt" viewBox="0 0 369.2 252.41">
 <!-- figure s1-06-problem-four-boxes from figs/S1/s1-06-problem-four-boxes.py, function problem_four_boxes; fig:flo-problem-four-boxes -->
-<metadata id="m3-figure">{"name": "s1-06-problem-four-boxes", "source": "figs/S1/s1-06-problem-four-boxes.py", "function": "problem_four_boxes", "labels": ["fig:flo-problem-four-boxes"], "sha256": "316a7f731ec13c5efb51b353937cc19a631f473b2bf7914aec7fa1ffc5f69a02", "kind": "drawing", "alt": "At the top are four cards: a log, a large anchor of metal, a pencil and a small stone. Under them is a table with four empty boxes. The columns are floats and sinks, and the rows are heavy and light."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-problem-four-boxes", "source": "figs/S1/s1-06-problem-four-boxes.py", "function": "problem_four_boxes", "labels": ["fig:flo-problem-four-boxes"], "sha256": "0c8339849647cadd96dadf7c4619b2d8713029aa9d0fbb5a7c34a06cd4e8d5a1", "kind": "drawing", "alt": "At the top are four cards: a log, a large anchor of metal, a pencil and a small stone. Under them is a table with four empty boxes. The columns are floats and sinks, and the rows are heavy and light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

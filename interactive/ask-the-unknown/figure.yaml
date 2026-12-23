@@ -1,0 +1,85 @@
+# S14, chapter 12. A hidden solid and four questions. The reader chooses which question to ask, and the structures that do not fit
+# go grey. A yes to the dry current keeps metal and giant, because graphite conducts. A no to the question of water takes nothing
+# away. The still picture is figs/S14/s14-12-path-of-questions.py.
+inputs:
+  - key: n
+    label: {en: "Hidden solid", vi: "Chất rắn ẩn"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: a
+    label: {en: "Ask question 1 (0 or 1)", vi: "Hỏi câu 1 (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: b
+    label: {en: "Ask question 2 (0 or 1)", vi: "Hỏi câu 2 (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: c
+    label: {en: "Ask question 3 (0 or 1)", vi: "Hỏi câu 3 (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: d
+    label: {en: "Ask question 4 (0 or 1)", vi: "Hỏi câu 4 (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: show
+    label: {en: "Show the name (0 or 1)", vi: "Hiện tên (0 hoặc 1)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: count
+    label: {en: "Questions asked", vi: "Số câu đã hỏi"}
+    unit: ""
+    digits: 0
+  - key: left
+    label: {en: "Structures left", vi: "Số cấu trúc còn lại"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "All four structures are still possible. Which question do you ask first?"
+    vi: "Cả bốn cấu trúc đều còn có thể. Bạn hỏi câu nào trước?"
+  more:
+    en: "More than one structure is left. Which question do the ones that are left answer in different ways?"
+    vi: "Còn hơn một cấu trúc. Câu hỏi nào mà các cấu trúc còn lại sẽ trả lời khác nhau?"
+  two:
+    en: "One structure is left after two questions. Fewer are not possible here. Show the name to compare."
+    vi: "Sau hai câu hỏi chỉ còn một cấu trúc. Ở đây không thể ít hơn. Hãy hiện tên để so sánh."
+  one:
+    en: "One structure is left. Can you get there with fewer questions?"
+    vi: "Chỉ còn một cấu trúc. Bạn có thể tới đó với ít câu hỏi hơn không?"
+  stuck:
+    en: "You have asked everything, and two structures still fit. The honest answer is: not sure."
+    vi: "Bạn đã hỏi hết mà vẫn còn hai cấu trúc phù hợp. Câu trả lời trung thực là: chưa chắc."
+# By hand, with the table of the chapter.
+checks:
+  - in: {n: 1}
+    out: {count: 0, left: 4, say: start}
+  - in: {n: 2, a: 1}
+    out: {count: 1, left: 3, say: more}
+  - in: {n: 2, a: 1, d: 1}
+    out: {count: 2, left: 1, say: two}
+  - in: {n: 2, a: 1, b: 1, c: 1}
+    out: {count: 3, left: 1, say: one}
+  - in: {n: 1, a: 1, b: 1}
+    out: {count: 2, left: 1, say: two}
+  - in: {n: 6, c: 1}
+    out: {count: 1, left: 4, say: more}
+  - in: {n: 3, a: 1, b: 1, c: 1, d: 1}
+    out: {count: 4, left: 2, say: stuck}
+  - in: {n: 8, a: 1, b: 1, c: 1, d: 1}
+    out: {count: 4, left: 2, say: stuck}
+  - in: {n: 4, b: 1, d: 1}
+    out: {count: 2, left: 1, say: two}

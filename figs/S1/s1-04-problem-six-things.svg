@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s1-04-problem-six-things from figs/S1/s1-04-problem-six-things.py, function problem_six_things; fig:wet-problem-six-things -->
-<metadata id="m3-figure">{"name": "s1-04-problem-six-things", "source": "figs/S1/s1-04-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:wet-problem-six-things"], "sha256": "8f9203afc3179b73b713ee627d69a9510fe58e2332f4d902000b60b8c922708f", "kind": "drawing", "alt": "Six cards with one falling drop over each thing: a window of glass, a violet shirt, a green rubber boot, a sheet of paper, a metal pan, and a pink towel."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-problem-six-things", "source": "figs/S1/s1-04-problem-six-things.py", "function": "problem_six_things", "labels": ["fig:wet-problem-six-things"], "sha256": "1f0b88577dbcac97cf41009e34191f798b56e73da690e4ba0df771ce6eddd751", "kind": "drawing", "alt": "Six cards with one falling drop over each thing: a window of glass, a violet shirt, a green rubber boot, a sheet of paper, a metal pan, and a pink towel."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.23 1.98 L 140 1.98 L 140 127 L 2.23 127 Z M 2.23 1.98 "/>

@@ -12,5 +12,7 @@ uses:
   P3/02: "The heat capacity of quartz, 44.59 J/(mol K) at 298.15 K, which is 0.742 J/(g K)."
   P3/05: "The entropy of diamond, of white tin and of the two crystals of sulfur at 25 °C."
   P3/12: "The Gibbs energies of formation of Cu2O, Fe2O3 and Al2O3, for the oxygen over an oxide."
+  P3/14: "The entropy, the enthalpy and the Gibbs energy of formation of eleven oxides from 298 K to 1800 K, in data/P3/oxides, and one value of magnetite at 1000 K, page 193. Read on 2026-12-23."
   S14/02: The melting points of six salts, in data/S14/eight-salts.
   S14/08: The densities and most of the melting points of twenty metals, in data/S14/twenty-metals.
+  S14/12: The melting points of four salts and of nitrogen.

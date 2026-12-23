@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s1-04-problem-which-graph from figs/S1/s1-04-problem-which-graph.py, function problem_which_graph; fig:wet-problem-which-graph -->
-<metadata id="m3-figure">{"name": "s1-04-problem-which-graph", "source": "figs/S1/s1-04-problem-which-graph.py", "function": "problem_which_graph", "labels": ["fig:wet-problem-which-graph"], "sha256": "2f3c2ab3e56268beac69b6fd1f6a21cb0523fbd28f42ebd422bc844136adf3f9", "kind": "graph", "alt": "Two graphs side by side with rows for sock, paper and towel. In graph one the sock has one spoon, the paper has four, and the towel has six. In graph two the sock has four spoons, the paper has one, and the towel has six."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-problem-which-graph", "source": "figs/S1/s1-04-problem-which-graph.py", "function": "problem_which_graph", "labels": ["fig:wet-problem-which-graph"], "sha256": "74f2fdc05b9b71233e4c32dbbec1adc52ebf27a49960ae6f6353d418c9e162a7", "kind": "graph", "alt": "Two graphs side by side with rows for sock, paper and towel. In graph one the sock has one spoon, the paper has four, and the towel has six. In graph two the sock has four spoons, the paper has one, and the towel has six."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
