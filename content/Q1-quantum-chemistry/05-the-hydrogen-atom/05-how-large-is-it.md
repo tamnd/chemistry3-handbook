@@ -17,7 +17,7 @@ The area under $P(r)$ between two distances is the chance to find the electron b
 The factor $r^2$ is the room of a thin shell (@fig:hat-room-in-each-shell). In the middle there is hardly any room, however dense the cloud is. So $P(r)$ is zero at the nucleus for each state. It grows with the room, it falls with the density, and in between it has a hill.
 
 ::: figure fig:hat-room-in-each-shell {fig=q1-05-room-in-each-shell width=1}
-Five shells of the same thickness. Below each: its room, in units of the innermost ball, the mean density of 1s in it, and the share of the electron. The room grows, the density falls, and the share has a hill.
+Five shells of the same thickness. Below each: its room, in units of the innermost ball, the mean density of 1s in it (100 at the nucleus), and the share of the electron. The room grows, the density falls, and the share has a hill.
 :::
 
 For 1s, $P(r) = 4r^2\mathrm{e}^{-2r/a_0}/a_0^3$. Its slope is zero where $2r - 2r^2/a_0 = 0$, and so at $r = a_0$. Bohr's orbit with 53 pm has come back as the top of a hill (@fig:hat-density-and-radial).

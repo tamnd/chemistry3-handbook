@@ -154,5 +154,5 @@ In the experiment of @sec:hat-seen-node hydrogen atoms were in a field of 808 V/
 :::
 
 ::: figure fig:hat-problem-measured-orbital {fig=q1-05-problem-measured-orbital width=1}
-For @exr:hat-rings-on-a-screen. Four patterns on a screen, computed. Dark means many electrons.
+For @exr:hat-rings-on-a-screen. Four patterns on a screen, computed. Bright means many electrons.
 :::

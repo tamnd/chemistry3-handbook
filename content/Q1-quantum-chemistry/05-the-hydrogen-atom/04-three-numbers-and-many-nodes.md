@@ -56,7 +56,7 @@ A cut through 3s, $3\mathrm{p}_z$ and $3\mathrm{d}_{xz}$ of hydrogen. Blue is pl
 How many states has a level? For each $\ell$ from 0 to $n - 1$ there are $2\ell + 1$ functions of the direction. The sum of the first $n$ odd numbers is $n^2$. P1 has the drawing that shows why (@der:orb-count). So the first four levels have 1, 4, 9 and 16 states (@fig:hat-sixteen-states).
 
 ::: figure fig:hat-sixteen-states {fig=q1-05-sixteen-states width=0.95}
-The states of the first four levels. In each square the columns belong to one $\ell$, with one box for each $m_\ell$. With two spins the numbers become 2, 8, 18 and 32.
+The states of the first four levels. In each square the boxes with one letter belong to one $\ell$, with one box for each $m_\ell$. With two spins the numbers become 2, 8, 18 and 32.
 :::
 
 The numbers 2, 8, 18 and 32 are the lengths of the shells that the periodic table is made of. They are twice the squares, because the electron has a spin with two values. That is the subject of the next chapter. What we have here is the larger part of the pattern, and it came from a wave that has to fit around a point.

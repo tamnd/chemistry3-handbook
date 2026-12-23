@@ -17,7 +17,7 @@ That is near. Is it good? The difference is 0.35 nm, one part in 1900. A grating
 We held the nucleus fast. Nothing holds it. When a child and an adult take each other by the hands and spin, both go around, the child on a large circle and the adult on a small one. The proton is the adult here, 1836 times as heavy as its partner (@fig:hat-both-partners-move).
 
 ::: figure fig:hat-both-partners-move {fig=q1-05-both-partners-move width=0.85}
-Two bodies that go around their common centre, here with the masses 1 and 4 so that you can see it. For the electron and the proton the small circle would be 1836 times smaller than the large one.
+Two bodies that go around their common centre, here with the masses 1 and 4 so that you can see it. The open circles are their places a moment earlier. For the electron and the proton the small circle would be 1836 times smaller than the large one.
 :::
 
 ::: derivation der:hat-reduced-mass (Two moving bodies are one) {lean="none: a sum of two energies"}
