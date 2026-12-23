@@ -332,7 +332,7 @@
     vi: ion phân tử
   forms:
     en: [molecular ions]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/01-weigh-by-racing
   prerequisites: [mass-spectrum, radical]
 - id: base-peak
   term:
@@ -340,7 +340,7 @@
     vi: pic cơ sở
   forms:
     en: [base peaks]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/02-read-the-sticks
   prerequisites: [mass-spectrum]
 - id: exact-mass
   term:
@@ -348,19 +348,19 @@
     vi: khối lượng chính xác
   forms:
     en: [exact masses]
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/03-four-decimals
   prerequisites: [isotope, molecular-ion]
 - id: mass-resolving-power
   term:
     en: resolving power of a mass spectrometer
     vi: năng suất phân giải khối
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/03-four-decimals
   prerequisites: [exact-mass]
 - id: nitrogen-rule
   term:
     en: nitrogen rule
     vi: quy tắc nitơ
-  home: A2/02-missing-mass
+  home: A2/02-missing-mass/05-odd-and-even
   prerequisites: [molecular-ion]
 - id: isotope-pattern
   term:
