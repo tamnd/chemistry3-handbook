@@ -77,10 +77,10 @@ Two cliffs for one substance are a check. Two cliffs for a *mixture* are two equ
 A bottle of sodium hydroxide stood open for a year. A sample of 25.00 mL is titrated with hydrochloric acid with 0.100 mol/L. The pink of phenolphthalein goes at 20.00 mL. Then methyl orange is added, and it changes at 25.00 mL. What is in the bottle? (The numbers are invented.)
 
 *Up to the first change* each hydroxide takes one proton and each carbonate takes one:
-$$ n(\ce{OH-}) + n(\ce{CO3^2-}) = 20.00 \times 0.100 = 2.00 \text{ mmol}. $$
+$$ n(\ce{OH-}) + n(\ce{CO3^2-}) = \qty{20.00}{} \times \qty{0.100}{} = \qty{2.00}{} \text{ mmol}. $$
 
 *From the first to the second change* only the hydrogencarbonate takes a proton, one for each carbonate that was there:
-$$ n(\ce{CO3^2-}) = 5.00 \times 0.100 = 0.50 \text{ mmol}. $$
+$$ n(\ce{CO3^2-}) = \qty{5.00}{} \times \qty{0.100}{} = \qty{0.50}{} \text{ mmol}. $$
 
 So the sample had 1.50 mmol of hydroxide and 0.50 mmol of carbonate. The bottle has 0.060 mol/L and 0.020 mol/L. When it was new, it had $0.060 + 2 \times 0.020 = 0.100$ mol/L of hydroxide. Each litre has taken 0.020 mol of $\ce{CO2}$ from the room, and this is the whole gas of 1.2 cubic metres of air.
 :::

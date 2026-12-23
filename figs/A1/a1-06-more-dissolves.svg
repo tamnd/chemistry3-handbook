@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="190.87pt" viewBox="0 0 369.46 190.87">
 <!-- figure a1-06-more-dissolves from figs/A1/a1-06-more-dissolves.py, function dissolves; fig:act-more-dissolves -->
-<metadata id="m3-figure">{"name": "a1-06-more-dissolves", "source": "figs/A1/a1-06-more-dissolves.py", "function": "dissolves", "labels": ["fig:act-more-dissolves"], "sha256": "0c1d15ac38709ef8b9d10ddca70d4135e7b7a518e7e44e5a50c844aaa1f89a86", "kind": "graph", "alt": "How many times more dissolves, against the potassium nitrate from 0 to 0.2 mol/L. Silver chloride rises from 1 to 1.27 at 0.1 mol/L, barium sulfate from 1 to about 2.6."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-more-dissolves", "source": "figs/A1/a1-06-more-dissolves.py", "function": "dissolves", "labels": ["fig:act-more-dissolves"], "sha256": "f1bf496d3fe2ad0eb04555b826fdbb62f4f3feaf22ea7809539579bb91e2cb5c", "kind": "graph", "alt": "How many times more dissolves, against the potassium nitrate from 0 to 0.2 mol/L. Silver chloride rises from 1 to 1.27 at 0.1 mol/L, barium sulfate from 1 to about 2.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ The acid of vinegar and an acid of bile, drawn at the same scale. The red band l
 How strongly does each of them push its proton onto hydrogencarbonate? The balance of such a step follows from two numbers that you know from P2 (@def:pro-ka). The acid that loses the proton has its $\mathrm{p}K_\mathrm{a}$, and so has the acid that is made, here carbon dioxide in water with 6.35:
 
 $$
-K = 10^{\,6.35 - \mathrm{p}K_\mathrm{a}}
+K = 10^{\,\qty{6.35}{} - \mathrm{p}K_\mathrm{a}}
 $$
 
 Ethanoic acid has 4.76 [@iupac2026], so $K = 10^{1.59}$, which is about 39. Cholic acid has 4.98 [@pubchem2026], so $K = 10^{1.37}$, about 23. The large molecule brings 61 more atoms with it, and the balance changes by less than a factor of two. Both numbers are larger than 1. And the carbon dioxide leaves as a gas, so the step goes on.

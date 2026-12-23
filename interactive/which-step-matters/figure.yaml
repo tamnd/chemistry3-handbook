@@ -1,0 +1,46 @@
+# F5, chapter 8. Clean air at noon after a computed morning. One of the 24 constants is 10 percent larger, and the figure shows how HO changes.
+# The numbers of figure.js are the results of 25 runs in Python; the Go program 08-weigh gives the same to 0.01. The still picture is figs/F5/f5-08-air.py.
+inputs:
+  - key: j
+    label: {en: "Number of the step in the list", vi: "Số thứ tự của phản ứng trong danh sách"}
+    min: 1
+    max: 24
+    step: 1
+    start: 1
+readout:
+  - key: o3
+    label: {en: "Change of ozone, O3", vi: "Thay đổi của ozone, O3"}
+    unit: "%"
+    digits: 2
+  - key: ho
+    label: {en: "Change of HO", vi: "Thay đổi của HO"}
+    unit: "%"
+    digits: 2
+  - key: hcho
+    label: {en: "Change of HCHO", vi: "Thay đổi của HCHO"}
+    unit: "%"
+    digits: 2
+say:
+  none:
+    en: "Nothing moves. This step is already so fast that it only waits for the step before it."
+    vi: "Không gì thay đổi. Phản ứng này đã nhanh đến mức chỉ còn chờ phản ứng trước nó."
+  little:
+    en: "The three traces change by less than 2 percent for 10 percent more of the constant."
+    vi: "Ba chất vết thay đổi chưa đến 2 phần trăm khi hằng số tăng 10 phần trăm."
+  much:
+    en: "HO changes by 2 percent or more. An error of this constant is felt at once."
+    vi: "HO thay đổi từ 2 phần trăm trở lên. Sai số của hằng số này lộ ra ngay."
+  elsewhere:
+    en: "HO hardly notices, but HCHO does. Which step matters depends on what you ask."
+    vi: "HO hầu như không đổi, nhưng HCHO thì có. Phản ứng nào quan trọng là tuỳ câu hỏi của bạn."
+checks:
+  - in: {j: 1}
+    out: {o3: -0.2340000000, ho: 5.7237000000, hcho: -0.4287000000, say: much}
+  - in: {j: 4}
+    out: {o3: 0.0096000000, ho: 0.2983000000, hcho: -2.0979000000, say: elsewhere}
+  - in: {j: 9}
+    out: {o3: 0, ho: 0, hcho: 0, say: none}
+  - in: {j: 12}
+    out: {o3: 0.1697000000, ho: -3.6649000000, hcho: 8.2812000000, say: much}
+  - in: {j: 22}
+    out: {o3: -0.0316000000, ho: -0.7877000000, hcho: 1.0994000000, say: little}

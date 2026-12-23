@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a1-05-five-strengths from figs/A1/a1-05-five-strengths.py, function strengths; fig:abt-five-strengths -->
-<metadata id="m3-figure">{"name": "a1-05-five-strengths", "source": "figs/A1/a1-05-five-strengths.py", "function": "strengths", "labels": ["fig:abt-five-strengths"], "sha256": "662942350e2457007356d795afb4dcfd89ef653bad66cb77a72908faa30f7c51", "kind": "graph", "alt": "Five titration curves with the same end at 25 mL. The strong acid begins at pH 1 and has a very high cliff. The acids with constants 3, 5, 7 and 9 begin higher, and their cliffs get lower. For 9 there is no steep part. After 25 mL all curves are one."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-five-strengths", "source": "figs/A1/a1-05-five-strengths.py", "function": "strengths", "labels": ["fig:abt-five-strengths"], "sha256": "26a72516810befff08c2fd5b34404889d7fafcc8ee44761fc6265e288f17bad0", "kind": "graph", "alt": "Five titration curves with the same end at 25 mL. The strong acid begins at pH 1 and has a very high cliff. The acids with constants 3, 5, 7 and 9 begin higher, and their cliffs get lower. For 9 there is no steep part. After 25 mL all curves are one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

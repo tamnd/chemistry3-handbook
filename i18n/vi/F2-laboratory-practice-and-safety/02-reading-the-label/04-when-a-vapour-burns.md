@@ -15,7 +15,7 @@ Mọi chất lỏng có hình ngọn lửa trên nhãn cũng thế. Chất lỏn
 Hãy nghĩ đến một cái chai đậy kín, chứa ethanol đến nửa chai. Có những phân tử rời chất lỏng và có những phân tử quay về, cho đến khi không khí trong chai chứa được nhiều nhất chừng nào ở nhiệt độ ấy thì chứa chừng ấy. Phần áp suất mà chúng tạo ra là áp suất hơi. Ở 20 °C, áp suất hơi của ethanol là 5,8 kPa [@pubchem2026, compound 702]. Không khí bình thường có áp suất 101,3 kPa. Vậy cứ 100 phân tử phía trên chất lỏng thì có khoảng 6 phân tử ethanol.
 
 ::: figure fig:lbl-air-over-a-liquid {fig=f2-02-air-over-a-liquid width=1}
-Một trăm phân tử của không khí phía trên ethanol, ở hai nhiệt độ. Xanh: ethanol. Xám: nitrogen, oxygen và phần còn lại của không khí. Các phân tử được vẽ to hơn thật rất nhiều, và chỉ có số lượng là đúng.
+Một trăm phân tử của không khí phía trên ethanol, ở hai nhiệt độ. Xanh: ethanol. Xám: nitơ, oxygen và phần còn lại của không khí. Các phân tử được vẽ to hơn thật rất nhiều, và chỉ có số lượng là đúng.
 :::
 
 @fig:lbl-air-over-a-liquid so một ngày lạnh với một ngày nóng. Ở 5 °C thì trong 100 có 2, và ở 30 °C thì có 10. Căn phòng nóng thêm 25 độ, còn không khí chứa hơi nhiều gấp khoảng năm lần. Áp suất hơi không tăng đều bước với nhiệt độ. Nó chạy vượt lên trước.

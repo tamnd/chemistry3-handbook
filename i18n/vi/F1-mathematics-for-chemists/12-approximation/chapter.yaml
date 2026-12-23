@@ -1,0 +1,10 @@
+title: Tính gần đúng
+budget: 42
+concepts: [linear-approximation]
+figures: [f1-12-first-month, f1-12-polonium, f1-12-tangent-three-views, f1-12-gap, f1-12-gap-loglog, f1-12-tangent-table, f1-12-range-strips, f1-12-terms, f1-12-zigzag, f1-12-repair, f1-12-bond-well, f1-12-spring, f1-12-pendulum, f1-12-three-terms, f1-12-acid-bars, f1-12-short-too-high, f1-12-test-after, f1-12-from-both-sides, f1-12-loop-of-steps, f1-12-where-it-holds, f1-12-crucible, f1-12-bad-difference, f1-12-two-forms, f1-12-difference-quotient, f1-12-three-errors, f1-12-proportional-to-all, f1-12-small-means-zero, f1-12-digit-sheet, f1-12-dying-nines, f1-12-prob-tangents, f1-12-prob-one-percent, f1-12-prob-regions, f1-12-prob-well, f1-12-prob-twice, f1-12-prob-best-step, f1-12-prob-excess, f1-12-prob-steps, f1-12-ans-draw-terms, f1-12-ans-best-step, f1-12-chapter-map]
+data: [pachucki-2010]
+sources: [iupac2026, lnhb, pachucki2010, vandooren2003, strang1991, goldberg1991, oconnormadhava, oconnortaylor]
+source: content/F1-mathematics-for-chemists/12-approximation/chapter.yaml
+source_hash: 44ed2ec3
+translator: agent:vi-2026-12
+reviewed_by: ""

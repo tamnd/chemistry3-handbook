@@ -3,14 +3,14 @@
 # figs/P4/p4-01-sensor-lag-slider.py: a reaction with 0.5 per second, faster than the sensor.
 inputs:
   - key: k
-    label: {en: "True constant of the reaction, <var>k</var> (1/s)", vi: "Hằng số đúng của phản ứng, <var>k</var> (1/s)"}
+    label: {en: "True constant of the reaction, <var>k</var> (1/s)", vi: "Hằng số thật của phản ứng, <var>k</var> (1/s)"}
     min: 0.02
     max: 1
     step: 0.02
     start: 0.04
 readout:
   - key: k
-    label: {en: "True constant", vi: "Hằng số đúng"}
+    label: {en: "True constant", vi: "Hằng số thật"}
     unit: "1/s"
     digits: 2
   - key: tail
@@ -20,13 +20,13 @@ readout:
 say:
   slow:
     en: "The reaction is slow for this sensor. The thick curve is a little late, and its tail gives the right constant."
-    vi: "Phản ứng này chậm so với cảm biến. Đường đậm chỉ trễ một chút, và phần đuôi của nó cho hằng số đúng."
+    vi: "Phản ứng này chậm so với cảm biến. Đường đậm chỉ đến muộn một chút, và phần đuôi của nó cho hằng số đúng."
   near:
     en: "The curve of the sensor is clearly late now. Its far tail still has the right constant, but the start is lost."
-    vi: "Đường của cảm biến bây giờ trễ rõ rệt. Phần đuôi xa vẫn cho hằng số đúng, nhưng phần đầu đã mất."
+    vi: "Đường của cảm biến bây giờ đến muộn rõ rệt. Phần đuôi xa vẫn cho hằng số đúng, nhưng phần đầu đã mất."
   equal:
     en: "The reaction and the sensor are equally fast. The curve has a flat start and no clean tail."
-    vi: "Phản ứng và cảm biến nhanh như nhau. Đường cong phẳng lúc đầu và không có phần đuôi rõ ràng."
+    vi: "Phản ứng và cảm biến nhanh như nhau. Đường cong nằm ngang lúc đầu và không có phần đuôi rõ ràng."
   fast:
     en: "The tail is the sensor, with 0.20 per second. The reaction is {times} times as fast as you would report."
     vi: "Phần đuôi là của cảm biến, với 0,20 mỗi giây. Phản ứng nhanh gấp {times} lần con số mà bạn sẽ báo cáo."
