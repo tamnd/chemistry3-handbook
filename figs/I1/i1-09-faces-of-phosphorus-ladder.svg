@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.63pt" height="225.51pt" viewBox="0 0 333.63 225.51">
 <!-- figure i1-09-faces-of-phosphorus-ladder from figs/I1/i1-09-a-light-in-1669.py, function ladder; fig:pho-ladder -->
-<metadata id="m3-figure">{"name": "i1-09-faces-of-phosphorus-ladder", "source": "figs/I1/i1-09-a-light-in-1669.py", "function": "ladder", "labels": ["fig:pho-ladder"], "sha256": "09cc95122bb3f271fe58dbd0510770850904335a30b91c27f67542e0cecf78f4", "kind": "energy-profile", "alt": "A ladder in kJ for one mole of phosphorus atoms. Black at minus 39.3, red at minus 17.6, white at 0, the vapour of cages at 14.7, the vapour of pairs at 72.2, and, above a break, single atoms at 314.6."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-faces-of-phosphorus-ladder", "source": "figs/I1/i1-09-a-light-in-1669.py", "function": "ladder", "labels": ["fig:pho-ladder"], "sha256": "0ac123194a875bc8b9d18aeb4713d53c7d8360fbb878001f908ee17c893b81bc", "kind": "energy-profile", "alt": "A ladder in kJ for one mole of phosphorus atoms. Black at minus 39.3, red at minus 17.6, white at 0, the vapour of cages at 14.7, the vapour of pairs at 72.2, and, above a break, single atoms at 314.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

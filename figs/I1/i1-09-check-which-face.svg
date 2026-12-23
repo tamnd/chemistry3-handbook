@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.35pt" height="66.85pt" viewBox="0 0 278.35 66.85">
 <!-- figure i1-09-check-which-face from figs/I1/i1-09-a-light-in-1669.py, function which_face; fig:pho-check-face -->
-<metadata id="m3-figure">{"name": "i1-09-check-which-face", "source": "figs/I1/i1-09-a-light-in-1669.py", "function": "which_face", "labels": ["fig:pho-check-face"], "sha256": "09cc95122bb3f271fe58dbd0510770850904335a30b91c27f67542e0cecf78f4", "kind": "drawing", "alt": "A table with three closed bottles, 1, 2 and 3. How it is kept: 1 dry, 2 under water, 3 dry. Conducts electric current: 1 no, 2 no, 3 yes. Gives off a vapour: 1 no, 2 yes, 3 no."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-check-which-face", "source": "figs/I1/i1-09-a-light-in-1669.py", "function": "which_face", "labels": ["fig:pho-check-face"], "sha256": "0ac123194a875bc8b9d18aeb4713d53c7d8360fbb878001f908ee17c893b81bc", "kind": "drawing", "alt": "A table with three closed bottles, 1, 2 and 3. How it is kept: 1 dry, 2 under water, 3 dry. Conducts electric current: 1 no, 2 no, 3 yes. Gives off a vapour: 1 no, 2 yes, 3 no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
