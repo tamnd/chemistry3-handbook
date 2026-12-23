@@ -1,0 +1,11 @@
+key: epamercuryhealth2026
+type: web
+title: "Health Effects of Exposures to Mercury"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/mercury/health-effects-exposures-mercury
+accessed: 2026-12-23
+open: true
+note: "No date on the page, so the year is the one of reading."
+uses:
+  I1/13: "Signs and targets of the three kinds of mercury."
