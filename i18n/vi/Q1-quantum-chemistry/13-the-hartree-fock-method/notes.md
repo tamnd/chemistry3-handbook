@@ -14,7 +14,7 @@ Douglas Hartree công bố phương pháp cho nguyên tử của mình năm 1927
 
 Năm 1951, Roothaan và Hall thay các bảng số bằng những cách trộn của các hàm cho trước, và phương trình trở thành phương trình của các ma trận [@wikipediaroothaan2026]. Với bài báo của Hall, chúng tôi đọc phần tóm tắt [@hall1951], và với bài của Boys về các hình chuông cũng vậy [@boys1950]. Bài báo của Koopmans có từ năm 1934. Chúng tôi đọc *về* nó chứ chưa đọc chính bài ấy [@wikipediakoopmans2026].
 
-Cuộc tìm kiếm $\ce{HeH+}$ trên bầu trời kéo dài mấy chục năm. Trong phòng thí nghiệm, ion này được tạo ra năm 1925. Vạch ở 149,1 micromét nằm trong một vùng mà không khí hấp thụ ánh sáng, nên máy đo phải bay trên một chiếc máy bay. Chúng tôi đọc phần tóm tắt của bài báo năm 2019 [@gusten2019]. Bài ấy nêu tên tinh vân NGC 7027.
+Cuộc tìm kiếm $\ce{HeH+}$ trên bầu trời kéo dài mấy chục năm. Trong phòng thí nghiệm, ion này được tạo ra năm 1925. Vạch ở 149,1 micrômét nằm trong một vùng mà không khí hấp thụ ánh sáng, nên máy đo phải bay trên một chiếc máy bay. Chúng tôi đọc phần tóm tắt của bài báo năm 2019 [@gusten2019]. Bài ấy nêu tên tinh vân NGC 7027.
 
 Các con số của chương này đến từ ba nơi. Các tấm thẻ và các vòng đến từ những chương trình của chúng tôi. Việc chọn ví dụ thì không: $\ce{HeH+}$ ở 1,4632 bohr với $\zeta$ = 2,0925 và 1,24 là ví dụ giải sẵn trong giáo trình *Modern Quantum Chemistry* của Szabo và Ostlund. Chúng tôi biết điều này qua người khác, không mở cuốn sách ấy, và không so các con số của mình với các con số trong đó. Các phép tính lớn được làm bằng chương trình tự do PySCF, phiên bản 2.15.1. Các con số đo được có ghi nguồn bên cạnh. @ex:scf-one-of-each đã được kiểm tra trên một lưới điểm.
 
