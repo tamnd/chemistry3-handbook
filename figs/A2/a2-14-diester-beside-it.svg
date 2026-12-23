@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure a2-14-diester-beside-it from figs/A2/a2-14-diester-beside-it.py, function diester_beside_it; fig:cld-diester -->
-<metadata id="m3-figure">{"name": "a2-14-diester-beside-it", "source": "figs/A2/a2-14-diester-beside-it.py", "function": "diester_beside_it", "labels": ["fig:cld-diester"], "sha256": "250f8eb7076adcf0f07b60c31dc8e3849e2ac4a07ffb76bb307497cee35a0b6f", "kind": "spectrum", "alt": "Two sheets, one above the other, to the same scales. The first case has nine carbon lines and five proton signals, with one at 5.65 ppm. The second case has seven carbon lines and four proton signals, and nothing near 5.65 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-diester-beside-it", "source": "figs/A2/a2-14-diester-beside-it.py", "function": "diester_beside_it", "labels": ["fig:cld-diester"], "sha256": "078c49dddc9d35e4556c6d1afe59ddea991258e043de80a4313949f58bb635f6", "kind": "spectrum", "alt": "Two sheets, one above the other, to the same scales. The first case has nine carbon lines and five proton signals, with one at 5.65 ppm. The second case has seven carbon lines and four proton signals, and nothing near 5.65 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

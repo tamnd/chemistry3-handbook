@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a2-14-sheet-27 from figs/A2/a2-14-sheet-27.py, function sheet; fig:cld-sheet-27 -->
-<metadata id="m3-figure">{"name": "a2-14-sheet-27", "source": "figs/A2/a2-14-sheet-27.py", "function": "sheet", "labels": ["fig:cld-sheet-27"], "sha256": "143b62f9c1a186c34eb02a0a2b2ffe6e09cf8bbc60acb8cb3af62cea7d465200", "kind": "spectrum", "alt": "A sheet with the carbon lines above and the proton lines below. File 27: 8 carbon lines at 200.5, 153.6, 148.9, 148.3, 128.1, 122.6, 26.0,  21.2 ppm; 5 proton signals at 8.57, 7.79, 7.48, 2.61, 2.40 ppm."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-sheet-27", "source": "figs/A2/a2-14-sheet-27.py", "function": "sheet", "labels": ["fig:cld-sheet-27"], "sha256": "a2f47c2b9dca8c91ccb02fff1b6f6e010aca2b819fbe0e33828fdd23f6196d66", "kind": "spectrum", "alt": "A sheet with the carbon lines above and the proton lines below. File 27: 8 carbon lines at 200.5, 153.6, 148.9, 148.3, 128.1, 122.6, 26.0,  21.2 ppm; 5 proton signals at 8.57, 7.79, 7.48, 2.61, 2.40 ppm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure a2-14-error-first-fit from figs/A2/a2-14-error-first-fit.py, function error_first_fit; fig:cld-first-fit -->
-<metadata id="m3-figure">{"name": "a2-14-error-first-fit", "source": "figs/A2/a2-14-error-first-fit.py", "function": "error_first_fit", "labels": ["fig:cld-first-fit"], "sha256": "f77a1444128e3838134f4cd614a8fdbfaf4dfb00ca97785223be6a2271ea417b", "kind": "drawing", "alt": "A table with three rivals in columns, the methylbenzaldehydes in 1,2, in 1,3 and in 1,4, and four questions in rows. A CHO, a CH3 and a ring: all three get a hook each time. Six carbon lines: only the one in 1,4 gets a hook, the other two have eight lines and get a cross."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-error-first-fit", "source": "figs/A2/a2-14-error-first-fit.py", "function": "error_first_fit", "labels": ["fig:cld-first-fit"], "sha256": "082388352e98f1a34d974f571a2a79b936ed1e10b311b2639caa686bcf7b2a91", "kind": "drawing", "alt": "A table with three rivals in columns, the methylbenzaldehydes in 1,2, in 1,3 and in 1,4, and four questions in rows. A CHO, a CH3 and a ring: all three get a hook each time. Six carbon lines: only the one in 1,4 gets a hook, the other two have eight lines and get a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

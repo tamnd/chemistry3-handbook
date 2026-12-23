@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure a2-14-three-views-file from figs/A2/a2-14-three-views-file.py, function three_views_file; fig:cld-three-views -->
-<metadata id="m3-figure">{"name": "a2-14-three-views-file", "source": "figs/A2/a2-14-three-views-file.py", "function": "three_views_file", "labels": ["fig:cld-three-views"], "sha256": "18280180c7a8da116f6e385f4e786c429fb4fd438eaa8f660f798e32b4d1b346", "kind": "three-views", "alt": "Three views of one file. Left: a carbon spectrum with three lines, A at 203.2, B at 37.3 and C at 6.0 ppm. Middle: the skeletal formula of propanal with the letters A, B and C on its three carbon atoms. Right: a table that joins each letter to its line and its atom."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-three-views-file", "source": "figs/A2/a2-14-three-views-file.py", "function": "three_views_file", "labels": ["fig:cld-three-views"], "sha256": "50a5a8e611739c9ce8558ad83b018acfacc518a5f41c336c6ce326ceea2bb42c", "kind": "three-views", "alt": "Three views of one file. Left: a carbon spectrum with three lines, A at 203.2, B at 37.3 and C at 6.0 ppm. Middle: the skeletal formula of propanal with the letters A, B and C on its three carbon atoms. Right: a table that joins each letter to its line and its atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

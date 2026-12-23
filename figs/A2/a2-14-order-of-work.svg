@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a2-14-order-of-work from figs/A2/a2-14-order-of-work.py, function order_of_work; fig:cld-order -->
-<metadata id="m3-figure">{"name": "a2-14-order-of-work", "source": "figs/A2/a2-14-order-of-work.py", "function": "order_of_work", "labels": ["fig:cld-order"], "sha256": "27fc6542212ffc25126d36fd1c1fae1cf1ad8d52dc12fc78e5e12f76a16b105e", "kind": "drawing", "alt": "Seven boxes in a row: formula, rings, groups, carbon count, proton pieces, joints, test. Brackets above them say: list, count, join, attack. Below them a bar of fifty minutes is cut into seven parts of 4, 3, 6, 8, 12, 10 and 7 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "a2-14-order-of-work", "source": "figs/A2/a2-14-order-of-work.py", "function": "order_of_work", "labels": ["fig:cld-order"], "sha256": "3e7fcddf54fe612971dba2420548abeb7249cdcc80282b2aca8202da7e9f470c", "kind": "drawing", "alt": "Seven boxes in a row: formula, rings, groups, carbon count, proton pieces, joints, test. Brackets above them say: list, count, join, attack. Below them a bar of fifty minutes is cut into seven parts of 4, 3, 6, 8, 12, 10 and 7 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,29 +172,31 @@
 <use xlink:href="#glyph-0-11" x="16.756" y="144.093"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="72.872" y="63.66"/>
-<use xlink:href="#glyph-0-12" x="76.198" y="63.66"/>
-<use xlink:href="#glyph-0-3" x="78.621" y="63.66"/>
-<use xlink:href="#glyph-0-13" x="83.466" y="63.66"/>
-<use xlink:href="#glyph-0-2" x="87.936" y="63.66"/>
-<use xlink:href="#glyph-0-14" x="91.422" y="63.66"/>
+<use xlink:href="#glyph-0-7" x="72.872" y="58.007"/>
+<use xlink:href="#glyph-0-12" x="76.198" y="58.007"/>
+<use xlink:href="#glyph-0-3" x="78.621" y="58.007"/>
+<use xlink:href="#glyph-0-13" x="83.466" y="58.007"/>
+<use xlink:href="#glyph-0-2" x="87.936" y="58.007"/>
+<use xlink:href="#glyph-0-14" x="91.422" y="58.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="58.815" y="74.965"/>
-<use xlink:href="#glyph-0-6" x="63.338" y="74.965"/>
-<use xlink:href="#glyph-0-8" x="67.844" y="74.965"/>
-<use xlink:href="#glyph-0-15" x="72.591" y="74.965"/>
-<use xlink:href="#glyph-0-9" x="76.998" y="74.965"/>
-<use xlink:href="#glyph-0-16" x="79.358" y="74.965"/>
+<use xlink:href="#glyph-0-4" x="70.861" y="69.312"/>
+<use xlink:href="#glyph-0-6" x="75.384" y="69.312"/>
+<use xlink:href="#glyph-0-8" x="79.89" y="69.312"/>
+<use xlink:href="#glyph-0-15" x="84.637" y="69.312"/>
+<use xlink:href="#glyph-0-9" x="89.044" y="69.312"/>
+<use xlink:href="#glyph-0-16" x="91.404" y="69.312"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="85.589" y="74.965"/>
+<use xlink:href="#glyph-0-15" x="72.202" y="80.589"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="90.085" y="74.965"/>
-<use xlink:href="#glyph-0-3" x="94.591" y="74.965"/>
-<use xlink:href="#glyph-0-4" x="99.436" y="74.965"/>
-<use xlink:href="#glyph-0-2" x="103.959" y="74.965"/>
+<use xlink:href="#glyph-0-6" x="76.69" y="80.589"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-3" x="81.204" y="80.589"/>
+<use xlink:href="#glyph-0-4" x="86.049" y="80.589"/>
+<use xlink:href="#glyph-0-2" x="90.573" y="80.589"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-17" x="63.53" y="42.407"/>
