@@ -97,7 +97,7 @@ The pH in a cup against the part of the way, with the colours of the cabbage. Th
 :::
 
 **The result.** Divide the mean of the lemon cups by the mean of the A cups, each as W for one gram. Then
-$$ \text{acid in the juice} = 0.0476 \cdot \frac{\text{W for 1 g of lemon juice}}{\text{W for 1 g of A}} . $$ {#eq:abt-lemon-result}
+$$ \text{acid in the juice} = \qty{0.0476}{} \cdot \frac{\text{W for 1 g of lemon juice}}{\text{W for 1 g of A}} . $$ {#eq:abt-lemon-result}
 
 ::: example ex:abt-lemon-result (A lemon on paper)
 The numbers are invented. The three cups with A used 2.012, 2.055 and 1.986 g of W for each gram, and the three with lemon 2.195, 2.130 and 2.172.

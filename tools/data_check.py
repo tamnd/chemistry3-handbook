@@ -7,10 +7,11 @@ usage:
 
 A folder has:
   fetch.py       gets the source and checks the numbers; with --check it only checks them, without the network
-  SHA256SUMS     the checksum of each file of extract/ and typed-again/, and of the source, which stays outside
+  SHA256SUMS     the checksum of each file of extract/, raw/ and typed-again/, and of the source, which stays outside
   LICENSE.md     the licence, with the date when somebody read it, as "Read on 2026-12-22"
   CITATION.md    the source with its DOI or address, and a section "## Uncertainty"
   extract/       the part that the books use, under 2 MB
+  raw/           in place of extract/, or beside it: files of the source byte for byte, with their faults; the form of a table is not checked
   typed-again/   for a table that was typed: the second typing, the same as the file of that name in extract/
 """
 
@@ -28,7 +29,7 @@ CODE = re.compile(r"^[A-Z][0-9]+$")
 NAME = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 READ = re.compile(r"\bRead on (\d{4}-\d{2}-\d{2})\b")
 FILES = ("fetch.py", "SHA256SUMS", "LICENSE.md", "CITATION.md")
-FOLDERS = ("extract", "typed-again")
+FOLDERS = ("extract", "raw", "typed-again")
 
 
 def visible(folder):
@@ -103,8 +104,8 @@ def check_csv(folder, name):
 def check_folder(folder):
     out = [f"no {n}" for n in FILES if not os.path.isfile(os.path.join(folder, n))]
     files = kept(folder)
-    if not any(n.startswith("extract/") for n in files):
-        out.append("no file in extract/")
+    if not any(n.startswith(("extract/", "raw/")) for n in files):
+        out.append("no file in extract/ or raw/")
     out += [f"{n} does not belong in a data folder" for n in visible(folder) if n not in FILES + FOLDERS]
     for name, test in (("LICENSE.md", check_licence), ("CITATION.md", check_citation)):
         path = os.path.join(folder, name)
@@ -121,11 +122,11 @@ def check_folder(folder):
         out += [f"SHA256SUMS: there is no file {n}" for n in want if "/" in n and n not in files]
         if not any("/" not in n for n in want):
             out.append("SHA256SUMS: the source has no checksum")
-    size = sum(os.path.getsize(os.path.join(folder, n)) for n in files if n.startswith("extract/"))
+    size = sum(os.path.getsize(os.path.join(folder, n)) for n in files if n.startswith(("extract/", "raw/")))
     if size >= LIMIT:
-        out.append(f"extract/ has {size} bytes, and the limit is {LIMIT}")
+        out.append(f"extract/ and raw/ have {size} bytes, and the limit is {LIMIT}")
     for n in files:
-        if n.endswith(".csv"):
+        if n.endswith(".csv") and not n.startswith("raw/"):
             out += check_csv(folder, n)
         if n.startswith("typed-again/"):
             first = "extract/" + n.split("/", 1)[1]

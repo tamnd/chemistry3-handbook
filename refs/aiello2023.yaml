@@ -1,0 +1,14 @@
+key: aiello2023
+type: article
+authors: [Federica Aiello, Gloria Uccello Barretta, Federica Balzano, Fabio Spiaggia]
+title: "The Phenomenon of Self-Induced Diastereomeric Anisochrony and Its Implications in NMR Spectroscopy"
+journal: Molecules
+volume: 28
+number: 19
+year: 2023
+pages: "6854"
+doi: 10.3390/molecules28196854
+open: true
+note: "Read for the exception: molecules that hold on to one another can show two sets of lines when the two hands are not equally many. First reported in 1969 for dihydroquinine."
+uses:
+  A2/12: "When two hands have two sets of lines without a helper."

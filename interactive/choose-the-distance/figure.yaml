@@ -10,24 +10,24 @@ inputs:
     start: 0.5
 readout:
   - key: jumps
-    label: {en: "Error from the jumps (%)", vi: "Sai số do số nhảy (%)"}
+    label: {en: "Error from the jumps (%)", vi: "Sai số do các bước nhảy (%)"}
     digits: 1
   - key: bend
-    label: {en: "Error from the bend (%)", vi: "Sai số do độ cong (%)"}
+    label: {en: "Error from the bend (%)", vi: "Sai số do chỗ uốn (%)"}
     digits: 1
   - key: both
-    label: {en: "Both together (%)", vi: "Cả hai cùng lúc (%)"}
+    label: {en: "Both together (%)", vi: "Cả hai gộp lại (%)"}
     digits: 1
 say:
   near:
     en: "The points are near. The curve is nearly straight between them, but the jumps cost {jumps} percent."
-    vi: "Hai điểm ở gần nhau. Đường cong giữa chúng gần như thẳng, nhưng số nhảy làm sai {jumps} phần trăm."
+    vi: "Hai điểm ở gần nhau. Đường cong giữa chúng gần như thẳng, nhưng các bước nhảy làm sai {jumps} phần trăm."
   good:
     en: "This is close to the best distance. The two errors together are {both} percent, and no other distance makes them much smaller."
     vi: "Đây là gần khoảng cách tốt nhất. Hai sai số gộp lại là {both} phần trăm, và không khoảng cách nào khác làm chúng nhỏ hơn nhiều."
   far:
     en: "The points are far. The jumps hardly matter now, but the bend makes the slope {bend} percent too steep."
-    vi: "Hai điểm ở xa nhau. Số nhảy hầu như không còn quan trọng, nhưng độ cong làm độ dốc lớn hơn {bend} phần trăm."
+    vi: "Hai điểm ở xa nhau. Các bước nhảy hầu như không còn quan trọng, nhưng chỗ uốn làm độ dốc lớn hơn {bend} phần trăm."
 # By hand at h = 2.5: x = k h = 0.25, 0.5/(1.41421 x 0.25) = 1.41421, and sinh(0.25)/0.25 - 1 = 0.010449. The text uses the first
 # term of the bend, x^2/6 = 0.010417.
 checks:
