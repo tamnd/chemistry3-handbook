@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.48pt" height="174.31pt" viewBox="0 0 300.48 174.31">
 <!-- figure f3-08-how-many-readings from figs/F3/f3-08-how-many-readings.py, function how_many_readings; fig:two-how-many-readings -->
-<metadata id="m3-figure">{"name": "f3-08-how-many-readings", "source": "figs/F3/f3-08-how-many-readings.py", "function": "how_many_readings", "labels": ["fig:two-how-many-readings"], "sha256": "3fb51850ad0c770fbee9c8c8b67e04f1c44137d944d570635c803353ee8c6ff2", "kind": "graph", "alt": "A falling straight row of six dots. At a gap of a quarter of s it takes 253 readings in each group, at half of s 64, at three quarters 29, at one s 17, at one and a half 9 and at two s 6."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-how-many-readings", "source": "figs/F3/f3-08-how-many-readings.py", "function": "how_many_readings", "labels": ["fig:two-how-many-readings"], "sha256": "076c11f887c543527cf7e9ce050fce085c0e95099c6a14621f7fa2b885d3dc2e", "kind": "graph", "alt": "A falling straight row of six dots. At a gap of a quarter of s it takes 253 readings in each group, at half of s 64, at three quarters 29, at one s 17, at one and a half 9 and at two s 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

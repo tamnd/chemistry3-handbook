@@ -20,11 +20,16 @@ Write down a guess before you open the file. The gap of 10.6 mg will move by at 
 
 1. **The fifteen.** Repeat the test of @ex:two-globe-test. In a spreadsheet, `T.TEST` with two sides and type 3 gives $P$. You make $u$, $t$ and $\nu$ with @eq:two-gap-uncertainty, @eq:two-t and @eq:two-welch.
 2. **More air.** Add the five fillings of the summer of 1892 to the seven, and test again.
-3. **Four small questions.** Test each of them:
+3. **Four small questions.** @fig:two-data-who-is-where shows the fillings that each one takes. Test each of them:
    - (a) the air of 1892 against the seven of 1893 and 1894
    - (b) hot copper against hot iron, only for air without electricity
    - (c) hot iron against ferrous hydrate, a compound of iron, again for this air
    - (d) nitrous oxide without electricity against the same gas with it
+
+::: figure fig:two-data-who-is-where {fig=f3-08-data-who-is-where width=1}
+Each card is one of the 24 fillings. The rows say where the nitrogen came from, and the columns what took the oxygen away. A purple line stands under the two groups that a question compares. Data: [@rayleigh1894].
+:::
+
 4. **The smallest of four.** Which of the four has the smallest $P$? What limit would you ask for, now that you have made four tests?
 5. **1 January.** Compute the mean and $s$ of all the air, with this filling and without it. By how many $s$ of the seven does it stand apart from their mean?
 6. **All of them.** Put everything made from compounds into one group and all the air into the other. Test it as you decided before you began, and then the other way.
@@ -60,7 +65,11 @@ All fourteen fillings with nitrogen from air. The open circle is the filling of 
 - **All of them.** With all 24 the gap is 10.52 mg, $u = 0.43$ mg and $t = 24.3$. Without 1 January it is 10.41 mg, $u = 0.42$ mg and $t = 24.8$.
 - **The cards.** Only one of the 6435 hands reaches the gap, and it is Rayleigh's own. So of a hundred readers who deal a thousand times, about 14 see a hit, and the others see none. A thousand deals without a hit do not say that $P$ is zero. They say that it is below about 0.003.
 
-In all these choices the gap stays between 10.4 and 10.7 mg. This is a better answer to the reader than any single $P$. A result that lives through all the reasonable choices does not hang on one of them.
+In all these choices the gap stays between 10.4 and 10.7 mg (@fig:two-data-gap-of-each-choice). This is a better answer to the reader than any single $P$. A result that lives through all the reasonable choices does not hang on one of them.
+
+::: figure fig:two-data-gap-of-each-choice {fig=f3-08-data-gap-of-each-choice width=1}
+The gap for four choices of the fillings. The bars reach one $u$ to each side. The choice moves the gap by less than its uncertainty, and zero is far away. Data: [@rayleigh1894].
+:::
 
 ## Go on
 
