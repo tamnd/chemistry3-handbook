@@ -16,7 +16,7 @@ Hãy vẽ một mũi tên cho mỗi liên kết phân cực, như trong @fig:une
 Ở trên là mũi tên của sách này, từ âm đến dương. Ở dưới là mũi tên của nhiều sách ở trường. Nó chỉ về đầu âm và có một dấu cộng nhỏ ở đầu dương. Cả hai nói cùng một điều. Trước khi đọc một hình vẽ, hãy xem nó dùng loại nào.
 :::
 
-::: model mod:une-arrows (Cộng các mũi tên) {lean="none: a rule for a first look; lone pairs and neighbours change the arrows"}
+::: model mod:une-arrows (Cộng các mũi tên) {lean="none: một quy tắc cho cái nhìn đầu tiên; các cặp riêng và các nguyên tử bên cạnh làm mũi tên thay đổi"}
 1. Vẽ phân tử theo đúng hình dạng thật của nó.
 2. Đặt một mũi tên lên mỗi liên kết phân cực, từ đầu âm đến đầu dương.
 3. Đi theo các mũi tên, hết mũi này đến mũi khác, như những bước chân trên sàn nhà. Đừng xoay chúng.
@@ -71,10 +71,10 @@ Carbon dioxide với một đầu dương và một đầu âm, như có ngườ
 
 ## Một bản đồ màu {#sec:une-map}
 
-@fig:une-map-of-six cho thấy sáu phân tử theo cách các nhà hoá học hay vẽ. Hãy hình dung bạn đưa một điện tích dương nhỏ lại gần phân tử. Ở chỗ màu xanh, nó bị hút vào, vì ở đó phần âm thắng. Ở chỗ màu đỏ, nó bị đẩy ra. Phần lớn các phần mềm hoá học dùng hai màu ngược lại, nên hãy đọc thang màu trước khi đọc bản đồ.
+@fig:une-map-of-six cho thấy sáu phân tử theo cách các nhà hoá học hay vẽ. Hãy hình dung bạn đưa một điện tích dương nhỏ lại gần phân tử. Ở chỗ màu xanh lam, nó bị hút vào, vì ở đó phần âm thắng. Ở chỗ màu đỏ, nó bị đẩy ra. Phần lớn các phần mềm hoá học dùng hai màu ngược lại, nên hãy đọc thang màu trước khi đọc bản đồ.
 
 ::: figure fig:une-map-of-six {fig=s14-05-map-of-six width=1}
-Sáu phân tử tô màu, được tính ra, cùng dùng một thang màu. Xanh là dư một chút âm, đỏ là dư một chút dương, và trắng là không bên nào. Trong HCl, hydrogen ở bên trái. Trong $\ce{H2O}$ và $\ce{NH3}$, các nguyên tử hydrogen ở dưới.
+Sáu phân tử tô màu, được tính ra, cùng dùng một thang màu. Xanh lam là dư một chút âm, đỏ là dư một chút dương, và trắng là không bên nào. Trong HCl, hydrogen ở bên trái. Trong $\ce{H2O}$ và $\ce{NH3}$, các nguyên tử hydrogen ở dưới.
 :::
 
 Hãy tìm hai đầu. $\ce{HCl}$, $\ce{H2O}$ và $\ce{NH3}$ có một phía đỏ và một phía xanh. $\ce{CO2}$ cũng có màu, nhưng nó xanh ở cả hai đầu và đỏ quanh phần giữa. $\ce{H2}$ có hai đầu giống nhau. $\ce{CCl4}$ có những mảng nhạt của cả hai màu ở khắp chung quanh, và không phía nào có nhiều một màu hơn.
@@ -82,7 +82,7 @@ Hãy tìm hai đầu. $\ce{HCl}$, $\ce{H2O}$ và $\ce{NH3}$ có một phía đ�
 Từ $\ce{CH4}$ đến $\ce{CCl4}$ là một phép thử hay cho các mũi tên. @fig:une-chlorines-one-by-one thay lần lượt từng H bằng Cl.
 
 ::: figure fig:une-chlorines-one-by-one {fig=s14-05-chlorines-one-by-one width=1}
-Moment lưỡng cực đo được, từ methane đến tetrachloromethane [@nelson1967]. Không có Cl nào thì bằng không, và có bốn Cl thì lại bằng không.
+Moment lưỡng cực đo được, từ methane đến tetrachloromethane [@nelson1967]. Không có Cl nào thì bằng 0, và có bốn Cl thì lại bằng 0.
 :::
 
 Với một Cl, mũi tên không có bạn cặp, và phân tử có hai đầu. Với bốn Cl, mỗi mũi tên có ba mũi tên khác triệt tiêu nó. Nhiều chlorine nhất không có nghĩa là phân cực nhất.
@@ -135,5 +135,5 @@ Nước quanh một ion sodium và quanh một ion chloride. Đầu âm, tức o
 ::: check chk:the-whole-molecule
 1. Phân tử nào trong số này có hai đầu: HBr, $\ce{CS2}$, $\ce{CH3Cl}$, $\ce{CCl4}$? Carbon disulfide thẳng như $\ce{CO2}$.
 2. Hai mũi tên 1,0 D làm với nhau một góc 120°. Tổng dài bao nhiêu? Hãy dùng hình vẽ, không dùng côsin: ba bước bằng nhau, cách nhau 120°, đưa bạn trở về chỗ xuất phát.
-3. Một phân tử $\ce{AB2}$ có các liên kết phân cực và moment lưỡng cực bằng không. Bạn biết gì về hình dạng của nó?
+3. Một phân tử $\ce{AB2}$ có các liên kết phân cực và moment lưỡng cực bằng 0. Bạn biết gì về hình dạng của nó?
 :::

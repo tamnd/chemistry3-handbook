@@ -19,7 +19,7 @@ Lạ thật. Khi được cọ, quả bóng nhận một điện tích. Nhưng n
 @fig:une-three-views-two-ends cho thấy lộ trình. Ta đi từ dòng nước đến phân tử, rồi từ phân tử đến một cặp electron.
 
 ::: figure fig:une-three-views-two-ends {fig=s14-05-three-views-two-ends width=1}
-Nước, ba lần: một dòng chảy, một số phân tử của nó, và một phân tử với các kí hiệu $\delta+$ và $\delta-$. Phía màu xanh dư một chút âm, các phía màu đỏ dư một chút dương. Ba hình có tỉ lệ khác nhau.
+Nước, ba lần: một dòng chảy, một số phân tử của nó, và một phân tử với các kí hiệu $\delta+$ và $\delta-$. Phía màu xanh lam dư một chút âm, các phía màu đỏ dư một chút dương. Ba hình có tỉ lệ khác nhau.
 :::
 
 ## Mục tiêu
