@@ -29,13 +29,13 @@ Giữa các ngôi sao có chất khí loãng, và ánh sáng sao trên đường
 
 Một vài dải thì đã có tên. Trong phòng thí nghiệm, ion $\ce{C60+}$, một quả bóng đá gồm 60 nguyên tử carbon thiếu mất một electron, nhận ánh sáng ở một vài bước sóng trong vùng hồng ngoại gần. Kính thiên văn Hubble đã tìm đúng những dải ấy trong ánh sáng của các ngôi sao nằm sau nhiều bụi, và thấy chúng ở đúng chỗ [@cordiner2019]. Đây là cách làm của Kirchhoff và Bunsen, sau một trăm sáu mươi năm: một quang phổ từ bầu trời đặt cạnh một quang phổ từ phòng thí nghiệm. Những phân tử nào tạo ra các dải còn lại vẫn là câu hỏi mở. Chúng tôi chỉ đọc phần tóm tắt của hai bài báo này.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 6 hỏi electron ở một mức thì làm gì, nếu nó không chạy theo vòng tròn. Chương 7 dùng ánh sáng có gói lớn hơn để cân xem mỗi electron của nguyên tử bị giữ chặt đến đâu, và nó cần hệ số 96,485 của chương này. Trong tập P2, Chương 2, phần ánh sáng mà dung dịch lấy đi cho bạn biết trong đó có bao nhiêu chất. Tập A5 đọc cả phân tử qua quang phổ của chúng, và tập M2 làm ra những thứ phát sáng.
 
-## Sách khác
+## Những cuốn sách khác
 
-Muốn nghe thêm một giọng kể khác, bạn có thể đọc *Chemical Principles* của Atkins, Jones và Laverman [@atkins2016], hoặc cuốn của Flowers và các tác giả khác, được đọc miễn phí [@flowers2019]. Hãy tìm các từ photon, spectrum và Bohr trong bảng tra cứu. Chúng tôi không lấy con số nào từ hai cuốn ấy. Một số sách viết cái thang với hằng số Rydberg dưới dạng năng lượng hoặc tần số. Hãy nhìn đơn vị trước, rồi các công thức lại khớp với nhau.
+Muốn đọc thêm một cách kể khác, bạn có thể đọc *Chemical Principles* của Atkins, Jones và Laverman [@atkins2016], hoặc cuốn của Flowers và các tác giả khác, được đọc miễn phí [@flowers2019]. Hãy tìm các từ photon, spectrum và Bohr trong bảng tra cứu. Chúng tôi không lấy con số nào từ hai cuốn ấy. Một số sách viết cái thang với hằng số Rydberg dưới dạng năng lượng hoặc tần số. Hãy nhìn đơn vị trước, rồi các công thức lại khớp với nhau.
 
 Người học làm gì với các vạch và các mức, điều đó đã được nghiên cứu. Lỗi hay gặp đầu tiên của chương này lấy từ một nghiên cứu với hơn một nghìn sinh viên [@ivanjek2015]. Một bài tổng quan 74 bài báo thấy rằng nhiều học sinh, sinh viên không rời bỏ được những hành tinh của Bohr [@krijtenburg2017].
 
@@ -43,6 +43,6 @@ Người học làm gì với các vạch và các mức, điều đó đã đư
 
 1. Balmer có bốn con số và không có lời giải thích nào. Quy tắc của ông có phải là khoa học không, khi chưa ai biết vì sao nó đúng?
 2. Bức tranh của Bohr sai, mà nó vẫn nằm trên tem thư, trên biển hiệu và trong sách giáo khoa. Nhà trường có nên vẽ nó nữa không? Bạn sẽ vẽ gì thay vào chỗ ấy?
-3. Chưa ai lên mặt trời, mà ta nói rằng trong đó có sodium. Ta có thể chắc đến đâu, và điều gì sẽ làm ta nghi ngờ?
+3. Chưa ai lên mặt trời, mà ta nói rằng trong đó có natri. Ta có thể chắc đến đâu, và điều gì sẽ làm ta nghi ngờ?
 
 Và một thứ để cho người khác xem, với một tờ giấy và một đồng xu. Hãy vẽ sáu bậc của một cái thang, không cách đều nhau: bậc thấp nhất ở tít dưới xa, các bậc trên ngày càng sát nhau. Hỏi một người xem nguyên tử này có thể cho bao nhiêu vạch. Câu đoán đầu tiên thường là sáu. Rồi đặt đồng xu lên bậc trên cùng, và để người ấy đếm các bước nhảy xuống, từ mỗi bậc đến từng bậc thấp hơn. Có mười lăm. Cuối cùng, hỏi có mấy bước nhảy kết thúc ở bậc thứ hai từ dưới lên. Có bốn, và đó chính là bốn vạch của ống hydrogen.
