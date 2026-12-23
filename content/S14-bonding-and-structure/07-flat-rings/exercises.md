@@ -11,7 +11,7 @@ The first four problems need one idea of the chapter. Those after them join two.
 :::
 
 ::: figure fig:rng-problem-five-rings {fig=s14-07-problem-five-rings width=1}
-For @exr:rng-five-rings. A corner with no letter is a carbon atom. The H atoms on the rings are written where you need them.
+For @exr:rng-five-rings. The letters at a corner say which atoms are there.
 :::
 
 ::: exercise exr:rng-the-mean {level=1 kind=computation}

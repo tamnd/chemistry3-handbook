@@ -59,8 +59,8 @@ Both rings from the side. The six carbon atoms of benzene lie on one line. Those
 
 ## A life in six dates {#sec:rng-a-life-in-six-dates}
 
-::: figure fig:rng-kathleen-lonsdale {fig=s14-07-kathleen-lonsdale width=1}
-Kathleen Lonsdale in 1968. The photograph is by F. C. Livingstone, from the archives of the Smithsonian Institution.
+::: figure fig:rng-plaque {fig=s14-07-plaque-for-lonsdale width=0.8}
+The plaque at a house in London, where Kathleen Lonsdale lived as a girl. It names the two things she worked for, crystals and peace.
 :::
 
 Kathleen Yardley was born in 1903 in Newbridge, Ireland, the youngest of ten children [@hodgkin1975]. She married in 1927 and moved to Leeds with her husband. When her first child came in 1929 she did her calculations at home [@leaney2018]. There was no computer for this work: it was done with paper, pencil and tables.
