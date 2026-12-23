@@ -17,7 +17,7 @@ reviewed_by: ""
 
 ::: answer chk:ten-degrees
 1. Lớn hơn. $E_\mathrm{a} = 8{,}314 \times \ln 3/(1{,}0884 \times 10^{-4}) = 83{,}9$ kJ/mol.
-2. Ít hơn. Nó là 2,0. Cũng mười độ ấy, nhưng ở trên cao thì chúng là một bước nhỏ hơn theo $1/T$.
+2. Nhỏ hơn. Nó là 2,0. Cũng mười độ ấy, nhưng ở trên cao thì chúng là một bước nhỏ hơn theo $1/T$.
 3. Quá cao. Với 52,9 kJ/mol, cả bước cho 21, vì cứ thêm mười độ nữa thì chúng lại đáng giá ít hơn.
 4. Đường B. Ở 35 °C nó đứng ở 2,8. Hai đường kia đứng ở 1,7 và 4,8.
 :::
@@ -25,7 +25,7 @@ reviewed_by: ""
 ::: answer chk:slope-and-factor-are-tied
 1. Ở giữa, gần 30 °C. Đúng ra là thấp hơn một chút, vì điểm giữa lấy theo $1/T$.
 2. Theo $\frac{900}{8{,}314 \times 300} = 0{,}36$ ở logarit, vậy theo thừa số 1,4.
-3. Khoảng $RT\ln 10 = 6{,}1$ kJ/mol. Chênh mười lần ở $A$ trông như một vụ tai tiếng, mà nó chỉ là sáu kilojoule ở độ dốc.
+3. Khoảng $RT\ln 10 = 6{,}1$ kJ/mol. Chênh mười lần ở $A$ trông như một vụ tai tiếng, mà nó chỉ là sáu kilôjun ở độ dốc.
 4. Cách thứ tư. Nó có đủ chữ số, có cả hai độ không đảm bảo đo và có mối buộc. Cách thứ ba trung thực với từng con số và giấu đi việc chúng đi cùng nhau. Cách thứ hai làm tròn cả hai số, và hằng số ở điểm giữa của nó nhỏ hơn 12 phần trăm so với mức đúng. Cách thứ nhất có những chữ số không ai đo.
 :::
 
@@ -90,7 +90,7 @@ $E_\mathrm{a} = 45{,}3 \pm 0{,}6$ kJ/mol. Ở điểm giữa, tại 25,7 °C, $k
 :::
 
 ::: solution exr:war-warder
-Khớp $\ln k$ theo $1/T$ được độ dốc $-5447$ K, vậy là 45,3 kJ/mol, với độ phân tán 1,7 phần trăm. Điểm giữa là $T_\mathrm{m} = 298{,}9$ K. Theo @eq:war-band, đường thẳng không chắc chắn 1,3 phần trăm ở 12,7 °C và 1,0 phần trăm ở 35,0 °C. Giá trị của Warder ở 12,7 °C nằm dưới đường thẳng 2 phần trăm, và giá trị ở 35,0 °C nằm trên nó 0,6 phần trăm. Một điểm mới đơn lẻ còn có độ phân tán riêng 1,7 phần trăm, nên bạn phải chờ đợi một khoảng cách chừng 2 phần trăm. Dải như thế là ổn. Con số của chính Arrhenius cho bộ này là 5579 K, tức là 46,4 kJ/mol. @fig:war-sugar-of-1889 có 47, vì nó dùng cả mười lăm giá trị của bộ, chứ không chỉ sáu giá trị này.
+Khớp $\ln k$ theo $1/T$ được độ dốc $-5447$ K, vậy là 45,3 kJ/mol, với độ phân tán 1,7 phần trăm. Điểm giữa là $T_\mathrm{m} = 298{,}9$ K. Theo @eq:war-band, đường thẳng không chắc chắn 1,3 phần trăm ở 12,7 °C và 1,0 phần trăm ở 35,0 °C. Giá trị của Warder ở 12,7 °C nằm dưới đường thẳng 2 phần trăm, và giá trị ở 35,0 °C cao hơn nó 0,6 phần trăm. Một điểm mới đơn lẻ còn có độ phân tán riêng 1,7 phần trăm, nên bạn phải chờ đợi một khoảng cách chừng 2 phần trăm. Dải như thế là ổn. Con số của chính Arrhenius cho bộ này là 5579 K, tức là 46,4 kJ/mol. @fig:war-sugar-of-1889 có 47, vì nó dùng cả mười lăm giá trị của bộ, chứ không chỉ sáu giá trị này.
 :::
 
 ::: answer exr:war-slopes-add
@@ -106,7 +106,7 @@ Phần nâu là 0,22; 0,50 và 0,75, và các độ dốc là 51, 65 và 78 kJ/m
 :::
 
 ::: solution exr:war-forty-and-ninety
-Tỉ số nâu trên trắng là $\exp\left[\frac{50\,000}{8{,}314}\left(\frac{1}{320} - \frac{1}{T}\right)\right]$: 0,286; 1 và 3,02. Các phần là $0{,}286/1{,}286 = 0{,}22$, rồi 0,50 và 0,75. Độ dốc ở 300 K là $0{,}78 \times 40 + 0{,}22 \times 90 = 51$ kJ/mol, rồi 65 và 78. *Hình phác hoạ:* hai đường thẳng cắt nhau ở 320 K, và một đường cong nằm trên cả hai, đi từ đường thoải ở phía lạnh sang đường dốc ở phía ấm. *Nhà máy* làm việc ở nhiệt độ thấp. Nó được sản phẩm trắng, và nó trả giá bằng thời gian: ở 300 K, chính con đường trắng chỉ nhanh bằng 0,37 lần so với ở 320.
+Tỉ số nâu trên trắng là $\exp\left[\frac{50\,000}{8{,}314}\left(\frac{1}{320} - \frac{1}{T}\right)\right]$: 0,286; 1 và 3,02. Các phần là $0{,}286/1{,}286 = 0{,}22$, rồi 0,50 và 0,75. Độ dốc ở 300 K là $0{,}78 \times 40 + 0{,}22 \times 90 = 51$ kJ/mol, rồi 65 và 78. *Hình phác hoạ:* hai đường thẳng cắt nhau ở 320 K, và một đường cong nằm phía trên cả hai, đi từ đường thoải ở phía lạnh sang đường dốc ở phía ấm. *Nhà máy* làm việc ở nhiệt độ thấp. Nó được sản phẩm trắng, và nó trả giá bằng thời gian: ở 300 K, chính con đường trắng chỉ nhanh bằng 0,37 lần so với ở 320.
 :::
 
 ::: answer exr:war-falls-when-warm

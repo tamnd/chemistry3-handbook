@@ -14,7 +14,7 @@ reviewed_by: ""
 
 ::: lab lab:war-five-temperatures (Năm điểm biết gì) {kind=data data=daniels-johnston-1921}
 
-Đừng điều chế chất này. Nó là một chất oxy hoá mạnh, và khí màu nâu thoát ra từ nó làm hại phổi. Mọi việc ở đây đều là với các con số.
+Đừng điều chế chất này. Nó là một chất oxi hoá mạnh, và khí màu nâu thoát ra từ nó làm hại phổi. Mọi việc ở đây đều là với các con số.
 
 Trung bình của các lần chạy ở mỗi nhiệt độ, cho $\ce{N2O5}$ ở thể khí [@daniels1921]:
 
