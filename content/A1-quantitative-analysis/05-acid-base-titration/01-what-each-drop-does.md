@@ -63,7 +63,7 @@ The equivalence point is a fact about the reaction. Nobody has ever seen one. Th
 In the red flask the equivalence point is at $247.5/100 = 2.475$ mL. This is 49.5 drops, so it lies in the middle of drop number 50. The end point is at 50 drops, 2.500 mL. The difference is half a drop, one percent of the whole. With drops of this size, nobody can do better with so small a volume. There are two ways out: let the titration need more titrant, or make the drops smaller.
 
 ::: figure fig:abt-burette-balance {fig=a1-05-burette-and-balance width=1}
-One titration, read in two ways. The burette gives a volume with an uncertainty of about 0.02 mL. The balance gives the mass that left the bottle, and it does not care about drops that hang on the wall or about the temperature.
+One titration, read in two ways. The burette gives a volume with an uncertainty of about 0.02 mL. The balance gives the mass that left the bottle, and it does not care about drops that hang on the wall or about the temperature. The readings are invented.
 :::
 
 There is also a third way, and it is on the right side of @fig:abt-burette-balance. Do not read the volume at all. Weigh the titrant before and after. One drop has a mass of about 0.05 g, and a scale that shows 0.01 g sees a fifth of a drop. We shall use this for the lemon.
