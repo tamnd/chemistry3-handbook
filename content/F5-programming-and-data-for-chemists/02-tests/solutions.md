@@ -200,7 +200,7 @@ Write down what each of the six rules needs: a symbol with two letters, a number
 :::
 
 ::: solution exr:tst-smallest-set
-(a) The formula needs a symbol with two letters (1), a number with two digits (2), a bracket with a number and with more than one atom in it (3 and 4), an element that comes twice (5), and water with a number (6). `Ca(CH3COO)2·10H2O` has all of them. The right list is Ca 1, C 4, H 26, O 14. We made up the ten water molecules for this test. For a parser that does not matter.
+(a) The formula needs a symbol with two letters (1), a number with two digits (2), a bracket with a number and with more than one atom in it (3 and 4), an element that comes twice in one piece (5), and water with a number (6). `Ca(CH3COO)2·10H2O` has all of them. The right list is Ca 1, C 4, H 26, O 14. We made up the ten water molecules for this test. For a parser that does not matter.
 
 (b) In a good formula there is nothing unknown to skip, and no bracket stays open. So these two lines of the program are never used, and what is never used cannot go wrong.
 
@@ -296,15 +296,15 @@ Count the choices for one place, and multiply six times. For (c), ask what you k
 :::
 
 ::: answer exr:tst-six-characters
-(a) $8.3 \times 10^{10}$. (b) 23 hours, 11 years and 50,000 years. (c) Mistakes 7 and 8 surely; the others only with a second way.
+(a) $8.3 \times 10^{10}$. (b) 23 hours, 11 years and 50 000 years. (c) Mistakes 7 and 8 surely; the others only with a second way.
 :::
 
 ::: solution exr:tst-six-characters
 (a) There are $26 + 26 + 10 + 2 + 2 = 66$ signs, and $66^6 = 8.3 \times 10^{10}$.
 
-(b) $8.3 \times 10^{10}/10^6 = 8.3 \times 10^4$ seconds, which is 23 hours. Two more characters make it $66^2 = 4356$ times longer: 11 years for eight, and about 50,000 years for ten.
+(b) $8.3 \times 10^{10}/10^6 = 8.3 \times 10^4$ seconds, which is 23 hours. Two more characters make it $66^2 = 4356$ times longer: 11 years for eight, and about 50 000 years for ten.
 
-(c) Reading a text is fast. Knowing the right answer is slow. For $8 \times 10^{10}$ texts nobody counts atoms. What you know without counting is this: a text with a sign or a symbol that does not exist must be refused, and so must a text whose brackets do not close. This finds the mistakes 7 and 8. For the mistakes 1 to 6 you need a second program or a rule of the second kind, such as "`(OH)2` has twice the atoms of `(OH)`", which finds mistake 3.
+(c) Reading a text is fast. Knowing the right answer is slow. For $8 \times 10^{10}$ texts nobody counts atoms. What you know without counting is this: a text with a sign or a symbol that does not exist must be refused, and so must a text whose brackets do not close. This finds the mistakes 7 and 8. For the mistakes 1 to 6 you need a second program or a rule of the second kind, such as "`(OH)2` has twice the atoms of `(OH)`", which finds the mistakes 3 and 4.
 
-(d) `CuSO4·5H2O` lies in the part that takes 50,000 years. Trying everything fails long before the formulas get interesting. The six chosen tests take less than a second. A choice with a reason is worth more than a fast machine.
+(d) `CuSO4·5H2O` lies in the part that takes 50 000 years. Trying everything fails long before the formulas get interesting. The six chosen tests take less than a second. A choice with a reason is worth more than a fast machine.
 :::

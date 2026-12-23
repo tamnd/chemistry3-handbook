@@ -74,7 +74,7 @@ There is another thing that must stay the same: the answer, when you change some
 The same five atoms, added from the front and from the back. The last digits differ, and they are allowed to.
 :::
 
-Does it? @fig:tst-order has the two sums, and they are not equal. They differ in the seventeenth digit. You know now what this is, and what to do: ask if they are near. If they differed in the third digit, you would have found a mistake.
+Does it? @fig:tst-order has the two sums, and they are not equal. They differ in the sixteenth digit. You know now what this is, and what to do: ask if they are near. If they differed in the third digit, you would have found a mistake.
 
 ## What must change, and how? {#sec:tst-change}
 
@@ -82,7 +82,7 @@ Put a formula into brackets and write a 2 behind it. The text `(C2H5OH)2` must h
 
 This gives you tests by the dozen, for nothing. Take any formula at all, even one that you have never seen. Twice the bracket means twice the mass. A `·H2O` at the end means 18.015 more. If the program ever says something else, one of the two answers is wrong, although you do not know which.
 
-In a program for gases, twice the amount at the same temperature and pressure has twice the volume. In a program for light, twice the concentration absorbs twice as much. Such rules are the first thing that you learn about a subject. Here they work for you.
+In a program for gases, twice the amount at the same temperature and pressure has twice the volume. In a program for light, twice the concentration has twice the absorbance. Such rules are the first thing that you learn about a subject. Here they work for you.
 
 ## Where do I know the answer? {#sec:tst-limit}
 
@@ -125,7 +125,7 @@ for _, time := range []float64{0, 5, 10, 12} {
   12 h  0.189465  0.189465  true
 ```
 
-The first three lines you know without a program: all, a half, a quarter. The fourth you do not know. But two ways that share no step agree on it (@fig:tst-two-ways).
+The first three lines you know without a program: all, a half, a quarter. The fourth you do not know. But two ways that share only the 5 and the 12 agree on it (@fig:tst-two-ways).
 
 ::: figure fig:tst-two-ways {fig=f5-02-two-ways-one-number width=1}
 From one question to one number, on two ways. A slip on one of them would show.

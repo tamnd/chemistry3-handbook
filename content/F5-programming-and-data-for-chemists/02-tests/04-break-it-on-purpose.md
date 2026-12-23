@@ -25,7 +25,7 @@ You said beforehand which lamp it would be, and it was this one. That is much mo
 
 ## The mistake that survives {#sec:tst-survivor}
 
-Not every mistake is caught. A digit is a character between `'0'` and `'9'`, and the program asks `r <= '9'`. Take the little line under the sign away, and it says `r < '9'`. Then 9 is no digit any more. It is the slip of one from @sec:hlo-slip, in a new dress.
+Not every mistake is caught. A digit is a character between `'0'` and `'9'`, and the program asks `r <= '9'`. Take the equals sign away, and it says `r < '9'`. Then 9 is no digit any more. It is the slip of one from @sec:hlo-slip, in a new dress.
 
 All six of our chosen tests stay green. Look at them once more: `C12H22O11`, `Ca(OH)2`, `CH3COOH`, `CuSO4·5H2O`, `Water`, `Ca(OH2`. There is no 9 in any of them.
 
@@ -73,7 +73,7 @@ We looked for a study that counts how many people hold this idea, and we found n
 :::
 
 ::: figure fig:tst-more {fig=f5-02-error-more-tests width=1}
-More tests, or better chosen ones? Each dot is a planted mistake, and a cross means that all lamps stayed green.
+More tests, or better chosen ones? Each ring is a planted mistake. A full ring was caught. At an empty one all lamps stayed green.
 :::
 
 Some teams go further and write the test first. They write it, run it, and see it red, because the program does not exist yet. Then they write the program until the lamp is green. So each test has been red once. You need not work like this every day. But for every test, see it red once.

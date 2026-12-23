@@ -235,7 +235,7 @@ def runs(c):
 
 
 @figure("f5-02-error-more-tests", size=(FULL, 2.35), kind="drawing",
-        alt="Two sets of tests against the same 24 planted mistakes, drawn as dots. Ten formulas of one kind, H2O, CO2, NH3 and seven more like them, catch 6 of 24. Six chosen tests catch 16 of 24.")
+        alt="Two sets of tests against the same 24 planted mistakes, drawn as rings, full for a mistake that was caught. Ten formulas of one kind, H2O, CO2, NH3 and seven more like them, catch 6 of 24. Six chosen tests catch 16 of 24.")
 def more(c):
     page(c, FULL, 2.35)
     for x, (_, tests, caught), head, body in ((0.05, WORTH[1], "ten formulas of one kind", ["H2O CO2 NH3 CH4 N2", "O2 SO2 SO3 N2O H2O2"]), (6.95, WORTH[2], "six chosen tests", ["C12H22O11 Ca(OH)2 CH3COOH", "CuSO4·5H2O Water Ca(OH2"])):
@@ -248,9 +248,7 @@ def more(c):
             xx, yy = x + 0.82 + 0.67 * (k % 8), 3.1 - 0.65 * (k // 8)
             on = k < caught
             c.circle((xx, yy), 0.22, color=GOOD if on else BAD, width=1.2, fill=tint(GOOD, 0.35) if on else "white")
-            if not on:
-                cross(c, xx, yy, 0.09)
-        c.text((x + 3.17, 0.6), STRUT + f"{caught} of 24 mistakes caught")
+        c.text((x + 3.17, 0.6), STRUT + f"{caught} of 24 mistakes caught (full rings)")
 
 
 @figure("f5-02-problem-read-test", size=(FULL, 1.75), kind="drawing",

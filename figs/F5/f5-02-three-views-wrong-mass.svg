@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="116.61pt" viewBox="0 0 373.2 116.61">
 <!-- figure f5-02-three-views-wrong-mass from figs/F5/f5-02-lamps.py, function three_views; fig:tst-three-views -->
-<metadata id="m3-figure">{"name": "f5-02-three-views-wrong-mass", "source": "figs/F5/f5-02-lamps.py", "function": "three_views", "labels": ["fig:tst-three-views"], "sha256": "f7b67990edb721d6c489981b3fca45403f6598335e20ab015dae5253b7cec96a", "kind": "three-views", "alt": "Three views of one wrong mass. What you see: a balance with a white powder that shows 5.81 g. What the particles do: a hundred units were planned, and only 78 of the 100 dots are filled. What the symbols say: the copy h reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-three-views-wrong-mass", "source": "figs/F5/f5-02-lamps.py", "function": "three_views", "labels": ["fig:tst-three-views"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "three-views", "alt": "Three views of one wrong mass. What you see: a balance with a white powder that shows 5.81 g. What the particles do: a hundred units were planned, and only 78 of the 100 dots are filled. What the symbols say: the wrong copy reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -443,15 +443,21 @@
 <use xlink:href="#glyph-1-3" x="303.121" y="36.886"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-28" x="328.313" y="36.886"/>
-<use xlink:href="#glyph-1-11" x="332.138" y="36.886"/>
-<use xlink:href="#glyph-1-26" x="336.642" y="36.886"/>
+<use xlink:href="#glyph-1-0" x="318.845" y="36.886"/>
+<use xlink:href="#glyph-1-16" x="325.52" y="36.886"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-21" x="341.226" y="36.886"/>
+<use xlink:href="#glyph-1-11" x="328.782" y="36.886"/>
+<use xlink:href="#glyph-1-2" x="333.286" y="36.886"/>
+<use xlink:href="#glyph-1-17" x="338.13" y="36.886"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-18" x="348.054" y="36.886"/>
+<use xlink:href="#glyph-1-28" x="344.823" y="36.886"/>
+<use xlink:href="#glyph-1-11" x="348.648" y="36.886"/>
+<use xlink:href="#glyph-1-26" x="353.152" y="36.886"/>
+</g>
+<g fill="#be123c">
+<use xlink:href="#glyph-1-21" x="357.736" y="36.886"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-29" x="288.899" y="47.284"/>

@@ -33,7 +33,7 @@ def opening(c):
 
 @figure("f5-02-three-views-wrong-mass", size=(FULL, 2.2), panels=3, kind="three-views",
         alt="Three views of one wrong mass. What you see: a balance with a white powder that shows 5.81 g. What the particles do: a hundred units were planned, and only 78 of the 100 dots are filled. What the symbols say: "
-            "the copy h reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole.")
+            "the wrong copy reads Ca(OH)2 as 1 Ca, 1 O and 2 H, with 58.093 in place of 74.092 gram per mole.")
 def three_views(see, do, symbols):
     ch.three_views(see, do, symbols, height=9)
     wrong, right = mass(parse("Ca(OH)2", 4)), mass(parse("Ca(OH)2"))
@@ -54,7 +54,7 @@ def three_views(see, do, symbols):
     do.text((5, 1.55), STRUT + "78 units for 100 planned", size=FINE)
     symbols.label((5, 7.4), r"\mathrm{Ca(OH)_2}", pos="center")
     symbols.text((3.0, 5.9), STRUT + "right", size=FINE, color=GOOD)
-    symbols.text((7.2, 5.9), STRUT + "copy h", size=FINE, color=BAD)
+    symbols.text((7.2, 5.9), STRUT + "wrong copy", size=FINE, color=BAD)
     for y, a, b in ((4.9, "Ca 1", "Ca 1"), (4.0, "O 2", "O 1"), (3.1, "H 2", "H 2"), (1.9, f"{right:.3f}", f"{wrong:.3f}")):
         symbols.text((3.0, y), STRUT + a, size=FINE)
         symbols.text((7.2, y), STRUT + b, size=FINE, color=BAD if a != b else "ink")
@@ -117,7 +117,7 @@ def pick(c):
 
 
 @figure("f5-02-smallest-input", size=(FULL, 2.2), kind="drawing",
-        alt="A formula gets shorter in four steps, and the lamp of copy h stays red: Al2(SO4)3, then Ca(OH)2, then (OH)2. The last step, OH2 with no bracket, is green. So the smallest input that fails is (OH)2.")
+        alt="A formula gets shorter in four steps, and the lamp of the wrong copy stays red: Al2(SO4)3, then Ca(OH)2, then (OH)2. The last step, OH2 with no bracket, is green. So the smallest input that fails is (OH)2.")
 def smallest(c):
     page(c, FULL, 2.2)
     rows = [("Al2(SO4)3", "a long formula from a list of salts"), ("Ca(OH)2", "one metal ion less, short names"),

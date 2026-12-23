@@ -37,7 +37,7 @@ After this chapter you can:
 3. How many significant digits has 18.015?
 4. This line stands in a round: `sum = sum + 0.1`. What does it do?
 
-The answers: in question 1 there are one Cu, one S, nine O and ten H (@sec:hlo-number-in-front). In question 2 an opening bracket puts an empty list on top, and a closing bracket takes the top list off and adds it to the list below (@alg:hlo-parse). In question 3 there are five (@def:rep-significant-digits). In question 4 it takes the number out of the box `sum`, adds 0.1 and puts the result back (@sec:hlo-box).
+The answers: in question 1 there are one Cu, one S, nine O and ten H (@sec:hlo-number-in-front). In question 2 an opening bracket puts an empty list on top, and a closing bracket takes the top list off, multiplies it by the number behind the bracket and adds it to the list below (@alg:hlo-parse). In question 3 there are five (@def:rep-significant-digits). In question 4 it takes the number out of the box `sum`, adds 0.1 and puts the result back (@sec:hlo-box).
 
 ## Predict
 

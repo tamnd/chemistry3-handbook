@@ -44,7 +44,7 @@ Let us open the eight copies and write down what is wrong in each. We number the
 2. Only the last digit of a number is read.
 3. The number behind a bracket is ignored.
 4. The number behind a bracket counts for the last atom only.
-5. When an element comes a second time, the new count replaces the old one.
+5. When an element comes a second time in the same piece, the new count replaces the old one. A bracket is a piece of its own, and so is what stands behind the dot.
 6. The number in front of the water of a hydrate is ignored.
 7. What the program does not know, it skips.
 8. Nobody asks at the end whether a bracket is still open.
@@ -147,7 +147,7 @@ Two lines from the same red lamp. The good one has the input, what came and what
 ## What green means {#sec:tst-green}
 
 ::: law law:tst-green-is-weak (A green lamp is weak) {evidence=lab:tst-hunt-eight-bugs lean="none: a rule about what a comparison can tell, shown on eight programs"}
-A green test shows that the program is right for this input. It shows nothing about an input that takes another way through the program. A red test shows that something is wrong: the program, or the wanted answer.
+A green test shows that the program is right for this input, as far as the test compares. It shows nothing about an input that takes another way through the program. A red test shows that something is wrong: the program, or the wanted answer.
 :::
 
 It is a strange kind of knowledge, and you know it from the laboratory. One black swan ends the sentence "all swans are white", and a thousand white ones do not prove it. So a test earns its place by the red lamp that it could show. Before you write one, ask what would have to be broken to turn it red. If you find nothing, it is a second glass of water.
