@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure s1-06-big-wood-little-wood from figs/S1/s1-06-big-wood-little-wood.py, function big_wood_little_wood; fig:flo-big-wood-little-wood -->
-<metadata id="m3-figure">{"name": "s1-06-big-wood-little-wood", "source": "figs/S1/s1-06-big-wood-little-wood.py", "function": "big_wood_little_wood", "labels": ["fig:flo-big-wood-little-wood"], "sha256": "dd233afa60ee0411d84beba05aee679af465b4e1eccb098da2f20f47561596d3", "kind": "drawing", "alt": "At the top lies a long wooden board with a dashed line where it was cut. Under it stands a wide clear tub with water. The large piece and the small piece of the board both lie at the top of the water."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-big-wood-little-wood", "source": "figs/S1/s1-06-big-wood-little-wood.py", "function": "big_wood_little_wood", "labels": ["fig:flo-big-wood-little-wood"], "sha256": "4a3446cbcb1677fd382f3741f01e66116fc57119f8c9f33792097be806541e0f", "kind": "drawing", "alt": "At the top lies a long wooden board with a dashed line where it was cut. Under it stands a wide clear tub with water. The large piece and the small piece of the board both lie at the top of the water."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 48 1.98 L 325 1.98 L 325 62 L 48 62 Z M 48 1.98 "/>

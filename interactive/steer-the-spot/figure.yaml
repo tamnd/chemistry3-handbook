@@ -3,7 +3,7 @@
 # The scale stands 110 mm behind the middle of the plates. The still picture is figs/S13/s13-01-steer-the-spot.py.
 inputs:
   - key: u
-    label: {en: "Voltage of the upper plate against the lower one (V)", vi: "Hiệu điện thế giữa bản trên và bản dưới (V)"}
+    label: {en: "Voltage of the upper plate against the lower one (V)", vi: "Điện áp giữa bản trên và bản dưới (V)"}
     min: -225
     max: 225
     step: 25
@@ -16,7 +16,7 @@ readout:
 say:
   rest:
     en: "No voltage, and the ray goes straight. Now give the upper plate a plus."
-    vi: "Không có hiệu điện thế, tia đi thẳng. Bây giờ hãy cho bản trên mang điện dương."
+    vi: "Không có điện áp, tia đi thẳng. Bây giờ hãy cho bản trên mang điện dương."
   up:
     en: "The upper plate is plus, and the spot goes up by {size} mm. The ray is pulled by plus. So its own charge is minus."
     vi: "Bản trên mang điện dương và vết sáng đi lên {size} mm. Điện dương hút tia. Vậy tia mang điện âm."

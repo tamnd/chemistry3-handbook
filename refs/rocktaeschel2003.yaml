@@ -11,3 +11,5 @@ doi: 10.1186/cc2333
 url: https://doi.org/10.1186/cc2333
 open: true
 note: The solubility of carbon dioxide in blood, 0.0307 mmol/(L mmHg), and the apparent acid constant, pK 6.105, that a blood gas machine uses.
+uses:
+  A1/06: "The constant that a blood gas machine uses, against a computed one."

@@ -1,0 +1,37 @@
+# P4, chapter 2. Four curves of the orders 0, 1/2, 1 and 2 with one start and one half-life of ten ticks. The reader pulls a sheet of
+# paper to the right. The still picture is figs/P4/p4-02-opening-four-curves.py: the paper lies at tick 10.
+inputs:
+  - key: t
+    label: {en: "The paper begins at tick", vi: "Tờ giấy bắt đầu ở nhịp"}
+    min: 1
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: a
+    label: {en: "Lowest curve", vi: "Đường thấp nhất"}
+    digits: 0
+  - key: d
+    label: {en: "Highest curve", vi: "Đường cao nhất"}
+    digits: 0
+  - key: apart
+    label: {en: "Distance between them", vi: "Khoảng cách giữa hai đường"}
+    digits: 0
+say:
+  hidden:
+    en: "Up to here the four curves are nowhere more than 9 apart. Points that jump by two or three make one curve of them."
+    vi: "Cho đến đây, không chỗ nào bốn đường cách nhau quá 9. Các điểm nhảy hai hay ba đơn vị sẽ làm chúng trông như một đường."
+  parting:
+    en: "Now they part, and the order of the curves has turned round: the one that was highest before ten ticks is the lowest now."
+    vi: "Bây giờ chúng tách ra, và thứ tự đã đảo lại: đường cao nhất trước nhịp mười nay là đường thấp nhất."
+  open:
+    en: "One curve is at zero. The highest one still has {d}. Now anybody can tell them apart."
+    vi: "Một đường đã về không. Đường cao nhất vẫn còn {d}. Bây giờ ai cũng phân biệt được chúng."
+# By hand at tick 15: 100 - 75 = 25; 1/2.5 = 0.4, so 40, and they are 15 apart.
+checks:
+  - in: {t: 15}
+    out: {a: 25, d: 40, apart: 15, say: parting}
+  - in: {t: 5}
+    out: {a: 66.66666666666666, d: 75, apart: 8.333333333333343, say: hidden}
+  - in: {t: 30}
+    out: {a: 0, d: 25, apart: 25, say: open}

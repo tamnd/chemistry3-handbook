@@ -1,0 +1,44 @@
+substance,field,value_C,printed_page,source
+nitrogen,melts,-210.0,,robie1995
+methane,melts,-182.48,585,rossini1952
+methane,gas,-161.49,585,rossini1952
+carbon dioxide,gas,-78.48,585,rossini1952
+ammonia,melts,-77.76,562,rossini1952
+ammonia,gas,-33.43,562,rossini1952
+methanol,melts,-97.90,586,rossini1952
+methanol,gas,64.7,586,rossini1952
+sulfur,melts,119,552,rossini1952
+sulfur,gas,444.60,552,rossini1952
+iodine,melts,113.6,551,rossini1952
+tin(IV) chloride,melts,-33.3,649,rossini1952
+tin(IV) chloride,gas,113,649,rossini1952
+aluminium chloride,gas,180.1,731,rossini1952
+sodium chloride,melts,808,788,rossini1952
+sodium chloride,gas,1465,788,rossini1952
+potassium chloride,melts,772,796,rossini1952
+potassium chloride,gas,1407,796,rossini1952
+potassium bromide,melts,735,796,rossini1952
+potassium bromide,gas,1383,796,rossini1952
+sodium fluoride,melts,995,788,rossini1952
+sodium fluoride,gas,1704,788,rossini1952
+calcium fluoride,melts,1418,778,rossini1952
+silver chloride,melts,455,677,rossini1952
+silver chloride,gas,1557,677,rossini1952
+mercury,melts,-38.87,672,rossini1952
+mercury,gas,356.57,672,rossini1952
+gallium,melts,29.780,657,rossini1952
+sodium,melts,98,788,rossini1952
+sodium,gas,889,788,rossini1952
+aluminium,melts,660,731,rossini1952
+aluminium,gas,2327,731,rossini1952
+copper,melts,1083.0,674,rossini1952
+copper,gas,2582,674,rossini1952
+iron,melts,1535,694,rossini1952
+iron,gas,2800,694,rossini1952
+tungsten,melts,3380,709,rossini1952
+silicon,melts,1412,,janaf1998
+silicon,gas,3232,,janaf1998
+magnesium oxide,melts,2825,,pubchem2026
+potassium chloride,melts,771,,pubchem2026
+potassium bromide,melts,730,,pubchem2026
+sodium fluoride,melts,993,,pubchem2026

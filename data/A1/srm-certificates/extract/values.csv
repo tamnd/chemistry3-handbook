@@ -2,3 +2,6 @@ material,page,quantity,unit,value,plus_minus
 SRM 1548b,1,aluminium,mg/kg,67.8,1.2
 SRM 1548b,1,calcium,mg/kg,1604,83
 SRM 84L,1,potassium hydrogen phthalate,%,99.9934,0.0076
+SRM 136f,1,potassium dichromate,%,99.9954,0.0044
+SRM 919b,1,sodium chloride,%,99.835,0.020
+SRM 186g,2,pH at 25 °C,1,6.8640,0.010

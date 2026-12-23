@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-04-lab-teddy-chart from figs/S1/s1-04-lab-teddy-chart.py, function lab_teddy_chart; fig:wet-teddy-chart -->
-<metadata id="m3-figure">{"name": "s1-04-lab-teddy-chart", "source": "figs/S1/s1-04-lab-teddy-chart.py", "function": "lab_teddy_chart", "labels": ["fig:wet-teddy-chart"], "sha256": "44a02c8f29ede80c65d360dd4a0b464c4eba11ed0a3b128fc10ba54055f14f32", "kind": "graph", "alt": "An empty graph with three rows: kitchen paper, cotton and plastic. Each row has a piece of the material, its name, and the outlines of ten spoons to colour."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-lab-teddy-chart", "source": "figs/S1/s1-04-lab-teddy-chart.py", "function": "lab_teddy_chart", "labels": ["fig:wet-teddy-chart"], "sha256": "be3bd424f5b8887139b358c0e21315ac4d5e68f564d8ac6643b7b228161810aa", "kind": "graph", "alt": "An empty graph with three rows: kitchen paper, cotton and plastic. Each row has a piece of the material, its name, and the outlines of ten spoons to colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

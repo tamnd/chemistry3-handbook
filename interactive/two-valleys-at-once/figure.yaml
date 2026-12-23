@@ -1,0 +1,56 @@
+# P3, chapter 12. One mole of steam over carbon at 1000 K and 1 bar, ideal gases, no methane.
+# Reaction 1: C + H2O = CO + H2, ΔG° = -7.685 kJ/mol. Reaction 2: CO + H2O = CO2 + H2, ΔG° = -3.021 kJ/mol (JANAF tables, 1998;
+# data/P3/water-gas). The extent of reaction 2 is held inside the triangle. The still picture is figs/P3/p3-12-two-valleys-at-once.py.
+inputs:
+  - key: a
+    label: {en: "Extent of reaction 1, carbon with steam (mol)", vi: "Tiến độ phản ứng 1, cacbon với hơi nước (mol)"}
+    min: 0.05
+    max: 0.95
+    step: 0.01
+    start: 0.4
+  - key: b
+    label: {en: "Extent of reaction 2, CO with steam (mol)", vi: "Tiến độ phản ứng 2, CO với hơi nước (mol)"}
+    min: 0.01
+    max: 0.49
+    step: 0.01
+    start: 0.3
+readout:
+  - key: g
+    label: {en: "Gibbs energy of the mixture", vi: "Năng lượng Gibbs của hỗn hợp"}
+    unit: "kJ"
+    digits: 2
+  - key: one
+    label: {en: "Slope of reaction 1", vi: "Độ dốc của phản ứng 1"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: two
+    label: {en: "Slope of reaction 2", vi: "Độ dốc của phản ứng 2"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  onon:
+    en: "Both slopes are negative. Both reactions go on."
+    vi: "Cả hai độ dốc đều âm. Cả hai phản ứng đều đi tiếp."
+  onback:
+    en: "Reaction 1 goes on, and reaction 2 goes back."
+    vi: "Phản ứng 1 đi tiếp, còn phản ứng 2 đi ngược lại."
+  backon:
+    en: "Reaction 1 goes back, and reaction 2 goes on."
+    vi: "Phản ứng 1 đi ngược lại, còn phản ứng 2 đi tiếp."
+  backback:
+    en: "Both slopes are positive. Both reactions go back."
+    vi: "Cả hai độ dốc đều dương. Cả hai phản ứng đều đi ngược lại."
+  both:
+    en: "Both slopes are nearly zero. You are at the bottom of the bowl."
+    vi: "Cả hai độ dốc đều gần bằng không. Bạn đang ở đáy của lòng chảo."
+checks:
+  - in: {a: 0.4, b: 0.3}
+    out: {b: 0.3, g: -17.89352040128406, one: -22.582517127344182, two: 13.158197192307206, say: onback}
+  - in: {a: 0.75, b: 0.13}
+    out: {b: 0.13, g: -22.01933995430863, one: 0.2534707770543543, two: 0.5562571090495383, say: both}
+  - in: {a: 0.9, b: 0.05}
+    out: {b: 0.05, g: -21.25173497074207, one: 10.108500116436424, two: -2.096218614712724, say: backon}
+  - in: {a: 0.6, b: 0.02}
+    out: {b: 0.02, g: -19.7226938737474, one: -12.05161092378589, two: -26.9479248830492, say: onon}
+  - in: {a: 0.5, b: 0.45}
+    out: {b: 0.45, g: -16.142352572080046, one: -11.48270066300802, two: 39.7291694348743, say: onback}
