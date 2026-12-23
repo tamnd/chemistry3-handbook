@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure f6-01-trade-of-steel from figs/F6/f6-01-trade-of-steel.py, function trade; fig:fcm-trade -->
-<metadata id="m3-figure">{"name": "f6-01-trade-of-steel", "source": "figs/F6/f6-01-trade-of-steel.py", "function": "trade", "labels": ["fig:fcm-trade"], "sha256": "96ca3c72a30ae94108ef4a8fbdf717814d4b0cd3f7ad57604321c1ab9743e008", "kind": "map", "alt": "A map from Egypt to India. One line joins the south of India with Alexandria, with the words Periplus, a handbook for sailors. A second line joins Golconda with Persia, with the words Tavernier, 1679. Damascus is a hollow mark without a line, with the words only the name."}</metadata>
+<metadata id="m3-figure">{"name": "f6-01-trade-of-steel", "source": "figs/F6/f6-01-trade-of-steel.py", "function": "trade", "labels": ["fig:fcm-trade"], "sha256": "d0cb1bea23590acc30f4239d89c17a89a8c69f361c19e1bec7d60f792f3cb6e1", "kind": "map", "alt": "A map from Egypt to India. One line joins the south of India with Alexandria, with the words Periplus, a handbook for sailors. A second line joins Golconda with Persia, with the words Tavernier, 1679. Damascus is a hollow mark without a line, with the words only the name."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,40 +161,40 @@
 <use xlink:href="#glyph-0-1" x="320.03" y="154.848"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="153.1" y="35.577"/>
-<use xlink:href="#glyph-0-2" x="157.938" y="35.577"/>
-<use xlink:href="#glyph-0-7" x="161.935" y="35.577"/>
-<use xlink:href="#glyph-0-16" x="165.261" y="35.577"/>
-<use xlink:href="#glyph-0-8" x="168.749" y="35.577"/>
-<use xlink:href="#glyph-0-4" x="171.172" y="35.577"/>
+<use xlink:href="#glyph-0-15" x="178.307" y="48.016"/>
+<use xlink:href="#glyph-0-2" x="183.145" y="48.016"/>
+<use xlink:href="#glyph-0-7" x="187.142" y="48.016"/>
+<use xlink:href="#glyph-0-16" x="190.468" y="48.016"/>
+<use xlink:href="#glyph-0-8" x="193.956" y="48.016"/>
+<use xlink:href="#glyph-0-4" x="196.379" y="48.016"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-17" x="82.02" y="40.468"/>
-<use xlink:href="#glyph-0-4" x="88.289" y="40.468"/>
-<use xlink:href="#glyph-0-14" x="92.375" y="40.468"/>
-<use xlink:href="#glyph-0-4" x="99.439" y="40.468"/>
-<use xlink:href="#glyph-0-16" x="103.526" y="40.468"/>
-<use xlink:href="#glyph-0-11" x="107.013" y="40.468"/>
-<use xlink:href="#glyph-0-13" x="110.84" y="40.468"/>
-<use xlink:href="#glyph-0-16" x="115.588" y="40.468"/>
-<use xlink:href="#glyph-0-18" x="119.076" y="40.468"/>
+<use xlink:href="#glyph-0-17" x="72.352" y="32.355"/>
+<use xlink:href="#glyph-0-4" x="78.62" y="32.355"/>
+<use xlink:href="#glyph-0-14" x="82.707" y="32.355"/>
+<use xlink:href="#glyph-0-4" x="89.771" y="32.355"/>
+<use xlink:href="#glyph-0-16" x="93.858" y="32.355"/>
+<use xlink:href="#glyph-0-11" x="97.345" y="32.355"/>
+<use xlink:href="#glyph-0-13" x="101.172" y="32.355"/>
+<use xlink:href="#glyph-0-16" x="105.92" y="32.355"/>
+<use xlink:href="#glyph-0-18" x="109.408" y="32.355"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-10" x="124.164" y="40.468"/>
-<use xlink:href="#glyph-0-5" x="128.671" y="40.468"/>
-<use xlink:href="#glyph-0-1" x="133.517" y="40.468"/>
-<use xlink:href="#glyph-0-19" x="135.878" y="40.468"/>
+<use xlink:href="#glyph-0-10" x="114.496" y="32.355"/>
+<use xlink:href="#glyph-0-5" x="119.002" y="32.355"/>
+<use xlink:href="#glyph-0-1" x="123.849" y="32.355"/>
+<use xlink:href="#glyph-0-19" x="126.21" y="32.355"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-20" x="142.719" y="40.468"/>
-<use xlink:href="#glyph-0-21" x="145.544" y="40.468"/>
-<use xlink:href="#glyph-0-2" x="150.355" y="40.468"/>
+<use xlink:href="#glyph-0-20" x="133.05" y="32.355"/>
+<use xlink:href="#glyph-0-21" x="135.876" y="32.355"/>
+<use xlink:href="#glyph-0-2" x="140.687" y="32.355"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-5" x="156.588" y="40.468"/>
-<use xlink:href="#glyph-0-4" x="161.434" y="40.468"/>
-<use xlink:href="#glyph-0-14" x="165.521" y="40.468"/>
-<use xlink:href="#glyph-0-2" x="172.585" y="40.468"/>
+<use xlink:href="#glyph-0-5" x="146.919" y="32.355"/>
+<use xlink:href="#glyph-0-4" x="151.766" y="32.355"/>
+<use xlink:href="#glyph-0-14" x="155.852" y="32.355"/>
+<use xlink:href="#glyph-0-2" x="162.917" y="32.355"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-8" x="142.415" y="133.843"/>
