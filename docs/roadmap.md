@@ -104,7 +104,7 @@ The roadmap has 248 volumes and 99,628 pages of budget.
 | elementary | 6 | 870 | 120 to 200 |
 | middle | 6 | 1,390 | 200 to 280 |
 | high | 13 | 4,220 | 250 to 400 |
-| undergraduate | 48 | 20,828 | 300 to 500, F1 has 604 and F3 has 504 |
+| undergraduate | 48 | 20,828 | 300 to 500, F1 has 756 and F3 has 698 |
 | graduate | 85 | 36,320 | 320 to 550 |
 | research | 90 | 36,000 | 300 to 500 |
 | total | 248 | 99,628 | |

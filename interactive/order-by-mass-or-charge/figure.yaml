@@ -24,10 +24,10 @@ say:
     vi: "Theo khối lượng, và chưa có chỗ nào sai. Hãy điền thêm ô."
   mass:
     en: "By the mass. Each red cell holds the element of the place before it or after it."
-    vi: "Theo khối lượng. Mỗi ô đỏ chứa nguyên tố của vị trí ngay trước hoặc ngay sau nó."
+    vi: "Theo khối lượng. Mỗi ô đỏ chứa nguyên tố của chỗ ngay trước hoặc ngay sau nó."
   charge:
     en: "By the proton number. Each element stands with its family."
-    vi: "Theo số proton. Mỗi nguyên tố đứng cùng họ của mình."
+    vi: "Theo số proton. Mỗi nguyên tố đứng cùng gia đình của mình."
 # By hand. Potassium (39.10) comes before argon (39.95): with 17 cells no mistake, with 18 one (potassium in the place of argon), with
 # 19 two. Nickel (58.69) before cobalt (58.93) makes four, iodine (126.90) before tellurium (127.60) six.
 checks:

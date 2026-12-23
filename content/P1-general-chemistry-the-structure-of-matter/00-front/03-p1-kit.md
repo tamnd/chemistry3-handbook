@@ -57,7 +57,7 @@ No child under six years is in the room while a lab runs, and animals stay outsi
 ## Throw away
 
 - **Into the sink, one cup after another, with much water:** the solutions of Chapters 2, 3 and 9, and the rubbing alcohol of Chapter 14. Each goes on the day of its own lab, before the next lab begins.
-- **Into the bin:** oil wiped up with paper, balloons and all their pieces, toothpicks wrapped in paper, and the crumbs of the pencils. Paper that is wet with rubbing alcohol is rinsed under the tap first.
+- **Into the bin:** balloons and all their pieces, toothpicks wrapped in paper, and the crumbs of the pencils. Paper with oil on it goes there too, wet with water and in a closed bag, because oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). Keep it away from anything hot. Paper that is wet with rubbing alcohol is rinsed under the tap first.
 - **To the collection of old batteries:** the 9 V battery with tape over its poles, because its two poles are close together and a coin can join them. The cells of 1.5 V go there too.
 - **Keep:** coins, clay, copper, film, scale and meter, dry and out of the reach of small children.
 

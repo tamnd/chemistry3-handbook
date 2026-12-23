@@ -1,0 +1,44 @@
+# S2, chapter 11. Twenty drops on the map, one step at a time. The numbers of the steps belong to the game and not to the Earth. The still
+# picture is figs/S2/s2-11-twenty-drops.py: the drops after three steps.
+inputs:
+  - key: step
+    label: {en: "One step on", vi: "Đi thêm một bước"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: all
+    label: {en: "All drops", vi: "Tất cả các giọt"}
+    digits: 0
+say:
+  start:
+    en: "All twenty drops are in the sea. The Sun shines on it. What will happen? Guess, then go one step on."
+    vi: "Cả hai mươi giọt đều ở trong biển. Mặt Trời chiếu xuống biển. Điều gì sẽ xảy ra? Hãy đoán, rồi đi thêm một bước."
+  evaporate:
+    en: "Evaporate: six drops went up into the air. Nobody can see them there."
+    vi: "Bay hơi: sáu giọt đã đi lên không khí. Ở đó không ai nhìn thấy chúng."
+  condense:
+    en: "Condense: four drops are in a cloud now. Two are still in the air."
+    vi: "Ngưng tụ: bốn giọt bây giờ ở trong mây. Hai giọt vẫn còn trong không khí."
+  fall:
+    en: "Fall: two drops came down as rain. They are in the river."
+    vi: "Rơi: hai giọt rơi xuống thành mưa. Chúng ở trong sông."
+  freeze:
+    en: "Freeze: two drops fell on the hill as snow."
+    vi: "Đông lại: hai giọt rơi xuống đồi thành tuyết."
+  melt:
+    en: "Melt: one drop of the snow ran down into the river. One is still snow."
+    vi: "Tan: một giọt từ tuyết chảy xuống sông. Một giọt vẫn là tuyết."
+  run:
+    en: "The river took three drops into the sea. Count them all. How many are there?"
+    vi: "Sông đưa ba giọt ra biển. Hãy đếm tất cả. Có bao nhiêu giọt?"
+checks:
+  - in: {step: 0}
+    out: {sea: 20, air: 0, cloud: 0, hill: 0, river: 0, all: 20, say: start}
+  - in: {step: 3}
+    out: {sea: 14, air: 2, cloud: 2, hill: 0, river: 2, all: 20, say: fall}
+  - in: {step: 5}
+    out: {sea: 14, air: 2, cloud: 0, hill: 1, river: 3, all: 20, say: melt}
+  - in: {step: 6}
+    out: {sea: 17, air: 2, cloud: 0, hill: 1, river: 0, all: 20, say: run}
