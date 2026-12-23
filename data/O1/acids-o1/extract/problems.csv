@@ -1,0 +1,19 @@
+acid,formula,halogen,halogens,pKa,record,constant,assessment,paper
+2-bromopropanoic acid,CH3CHBrCOOH,Br,1,3.01,serjeant2199,pKa1,approximate,S1
+3-bromopropanoic acid,CH2BrCH2COOH,Br,1,4.07,serjeant2200,pKa1,approximate,S1
+benzoic acid,C6H5COOH,,0,4.205,serjeant3388,pKa1,reliable,F18
+nitromethane,CH3NO2,,0,10.21,serjeant2009,pKa1,approximate,T67
+phenylmethylammonium ion,C6H5CH2NH3+,,0,9.35,perrin785,pKaH1,approximate,R24
+cyclohexylammonium ion,C6H11NH3+,,0,10.68,perrin347,pKaH1,approximate,G21
+4-nitroanilinium ion,O2NC6H4NH3+,,0,1.019,perrin_supp4530,pKaH1,reliable,B58
+diphenylammonium ion,(C6H5)2NH2+,,0,0.79,perrin603,pKaH1,approximate,P5
+3-methylphenol,CH3C6H4OH,,0,10.098,serjeant3418,pKa1,approximate,C40
+4-methylphenol,CH3C6H4OH,,0,10.27,serjeant3419,pKa1,approximate,H32
+3-methoxyphenol,CH3OC6H4OH,,0,9.652,serjeant3430,pKa1,reliable,B97
+4-methoxyphenol,CH3OC6H4OH,,0,10.21,serjeant3431,pKa1,approximate,B77
+3-chlorophenol,ClC6H4OH,Cl,1,9.119,serjeant2974,pKa1,reliable,B95
+4-chlorophenol,ClC6H4OH,Cl,1,9.42,serjeant2975,pKa1,approximate,B77
+3-bromophenol,BrC6H4OH,Br,1,9.031,serjeant2977,pKa1,reliable,B95
+4-bromophenol,BrC6H4OH,Br,1,9.36,serjeant2978,pKa1,approximate,B77
+3-cyanophenol,NCC6H4OH,,0,8.608,serjeant3522,pKa1,reliable,F12
+4-cyanophenol,NCC6H4OH,,0,7.967,serjeant3523,pKa1,reliable,F12

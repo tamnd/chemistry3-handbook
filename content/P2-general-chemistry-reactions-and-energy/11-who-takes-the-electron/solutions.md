@@ -121,7 +121,7 @@ $K = 3.6 \times 10^{15}$. About $5 \times 10^{-9}$ mol/L of $\ce{Ag+}$ is left, 
 
 ::: solution exr:ele-k-copper-silver
 With $z = 2$ we get $\log K = 2 \times 0.460/0.05916 = 15.55$. For $\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$ the constant is $K = [\ce{Cu^2+}]/[\ce{Ag+}]^2$, so
-$$ [\ce{Ag+}] = \sqrt{\frac{0.10}{3.6 \times 10^{15}}} = 5.3 \times 10^{-9} \text{ mol/L}. $$
+$$ [\ce{Ag+}] = \sqrt{\frac{\qty{0.10}{}}{\qty{3.6}{} \times 10^{15}}} = \qty{5.3}{} \times 10^{-9} \text{ mol/L}. $$
 The silver would pass, if you waited long enough. The 0.10 mol/L of copper would not: it harms water life, and it has to be collected.
 :::
 

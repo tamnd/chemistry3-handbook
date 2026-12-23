@@ -44,7 +44,11 @@ The bins are your choice, and the picture depends on them. @fig:sca-three-bins h
 One set of results and three stories. (a) The width is the last decimal of the readings. (b) Three times as wide: the two tallest bars have 37 results each. (c) Ten times as wide: 79, 20 and 1. Data: [@youden1984, Table 6].
 :::
 
-In (c) the hill is gone. You see that most results are below 0.0695 percent, and little more. All that happens inside a bin is lost, because the bar counts and forgets. The lone 0.082 has also become a harmless little bar at the edge. In (b) the hill is there, but it has a flat top. Does it? Move the edges of the bins down by 0.001 percent and keep the width. Now the counts are 6, 28, 45, 15, 4, 1, 0 and 1, and the top is a peak. The flat top came from the edges and not from the metal.
+In (c) the hill is gone. You see that most results are below 0.0695 percent, and little more. All that happens inside a bin is lost, because the bar counts and forgets. The lone 0.082 has also become a harmless little bar at the edge. In (b) the hill is there, but it has a flat top. Does it? Move the edges of the bins down by 0.001 percent and keep the width. Now the counts are 6, 28, 45, 15, 4, 1, 0 and 1, and the top is a peak. The flat top came from the edges and not from the metal (@fig:sca-shifted-edges).
+
+::: figure fig:sca-shifted-edges {fig=f3-03-shifted-edges width=1}
+The same results and the same width of the bins, 0.003 percent. In (b) each edge lies 0.001 percent lower than in (a), and the flat top is a peak. Data: [@youden1984, Table 6].
+:::
 
 And what about bins that are finer than the readings? With a width of 0.0005 percent, every second bin would be empty, for no result has a fourth decimal. The picture would look like a comb. It would show how the chemist rounds, and nothing about the rod.
 
