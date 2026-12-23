@@ -65,7 +65,7 @@ $$ \frac{\text{short}}{\text{exact}} = \frac{1 - 1/r}{1 - \mathrm{e}^{-(r-1)x}}.
 
 There are two parts in this, and they belong to two different troubles.
 
-- *The beginning.* The lower line starts at zero, so at first the short formula promises far too much B. After $5/k_2$ the exponential is below one percent, and this trouble is over. @fig:nev-short-beginning shows it in slow motion.
+- *The beginning.* The lower line starts at zero, so at first the short formula promises far too much B. For a large ratio the exponential is below one percent after $5/k_2$, and this trouble is over. @fig:nev-short-beginning shows it in slow motion.
 - *The rest of the time.* Then only $1 - 1/r$ is left. The short formula gives too *little* B, by the part $1/r$, and this does not get better with waiting.
 
 ::: figure fig:nev-short-beginning {fig=p4-06-the-short-beginning width=0.8}

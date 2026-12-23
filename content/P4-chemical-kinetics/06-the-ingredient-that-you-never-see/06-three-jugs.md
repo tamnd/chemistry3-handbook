@@ -63,7 +63,7 @@ Jug A on the left, jug B in the middle and the bowl C on the right, on a towel. 
 
 1. **The stop.** At which mark did B stop rising in each run? Divide it by 100 mL. For how many turns does a drop stay in B, on the average?
 2. **The flow.** How much went from B to C in turn 10? Does it depend on the share?
-3. **The beginning.** After how many turns was B within 10 mL of its last value? In which run did ten turns not suffice?
+3. **The beginning.** Divide 100 mL by the share. After how many turns was B, before pouring, within 10 mL of this number? In which run did ten turns not suffice?
 4. **The end.** In the three turns without water from A, by which factor did B fall each time?
 5. **The curve.** Plot B before pouring against the turn, for the three runs, as in @fig:nev-lab-counts.
 

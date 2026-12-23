@@ -144,7 +144,7 @@ Each B is a difference of three readings, with an uncertainty of about $0.1 \tim
 :::
 
 ::: answer exr:nev-which-is-dead
-Look at something that a flow must change, for example C or the heat. Or add a catcher of B, and look how fast the colour comes back or what happens to C. There are other good answers.
+Look at something that a flow must change, for example the amount of C, or the heat. There are other good answers.
 :::
 
 ::: solution exr:nev-which-is-dead
@@ -180,7 +180,7 @@ Multiply all constants, forward and back, by $1 + \varepsilon$. All equilibrium 
 
 On the other hand the change is the sum of the changes from each step: $\varepsilon = \sum_i X_i\,\varepsilon$. So $\sum_i X_i = 1$.
 
-$0.7 + 0.5 = 1.2$. The others must add up to −0.2. So at least one step makes the whole *slower* when it gets faster. This happens when a step leads a hidden substance away, into a dead end or to a side product. The two numbers need not be wrong, but they say that the list has a branch.
+$0.7 + 0.5 = 1.2$. The others must add up to −0.2. So at least one step makes the whole *slower* when it gets faster. This happens when a step leads a hidden substance away for good, to a side product. The two numbers need not be wrong, but they say that the list has a branch.
 :::
 
 ::: hint exr:nev-two-hidden

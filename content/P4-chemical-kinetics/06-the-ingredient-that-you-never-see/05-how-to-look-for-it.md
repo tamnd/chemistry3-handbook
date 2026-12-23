@@ -56,7 +56,7 @@ How can light fool you? It shows *something* with a colour. A dead end can have 
 
 If B is on the way from A to C, then B from any other source must turn into C as well, and at the speed that the mechanism needs. For $\ce{NO3}$ this has been done. Other reactions make it, without any $\ce{N2O5}$, and its steps were then measured one at a time [@atkinson2004, page 1580]. The numbers of this chapter for $\ce{NO3}$ come from there.
 
-This is the hardest of the four tests. A mechanism brings a list of steps, and each step brings a constant. Constants that were measured elsewhere, put together, must give the rate of the whole. There is no free number left with which to repair a bad mechanism.
+This is the hardest of the four tests. A mechanism brings a list of steps, and each step brings a constant. Constants that were measured elsewhere, put together, must give the rate of the whole. There is no free number left with which to repair a bad mechanism. For $\ce{N2O5}$ we cannot finish this test here, because we took the constant of step 2 from the rate of the whole (@ex:nev-n2o5).
 
 ## Add some of the product {#sec:nev-add-product}
 

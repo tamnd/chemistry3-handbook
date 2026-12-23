@@ -2,10 +2,10 @@
 title: Which step controls?
 ---
 
-Two taps sit one behind the other in the same hose. Which one controls the water? If one is nearly closed and the other wide open, the answer is easy. If both are half open, turning either of them helps a little. And if there is a side pipe between them that leads back to the tank, as in @fig:nev-which-step-controls, you have to try it out.
+Two taps sit one behind the other in the same hose. Which one controls the water? If one is nearly closed and the other wide open, the answer is easy. If both are half open, turning either of them helps a little. And if there is a side pipe between them, with a pump that sends water back to the tank, as in @fig:nev-which-step-controls, you have to try it out.
 
 ::: figure fig:nev-which-step-controls {fig=p4-06-which-step-controls width=1}
-Two taps in a row, with a pipe back to the tank between them. Water that has passed the first tap can still go home. A drawing.
+Two taps in a row. Between them a small pump lifts some of the water back into the tank. Water that has passed the first tap can still go home. A drawing.
 :::
 
 Trying it out is the whole trick of this section. Do not ask which step is slow. Make a step a little faster, and look at what the whole does.
@@ -77,7 +77,7 @@ In our profile the passes are 80 and 90 above A. So $E_\mathrm{a} = 0.017 \times
 
 The weights change with the temperature. If the two passes have different frequency factors, one step can control in the cold and the other in the warm, and then the plot of Arrhenius bends. So a bend is a sign that there is more than one step, and sometimes it is the first sign.
 
-And the gas of 1921? For $\ce{N2O5}$ the opening has a control of 1/1300, and the third step has none at all. Nearly all control is with the rare step in the middle, $\ce{NO2 + NO3}$, that nobody saw. Whoever wants to slow down this decay must know a step that happens once for 1300 openings.
+And the gas of 1921? For $\ce{N2O5}$ the opening has a control of 1/1300, and the third step has none at all. Nearly all control is with the rare step in the middle, $\ce{NO2 + NO3}$, that nobody saw. Whoever wants to slow down this decay must know a step that happens once for 2600 openings.
 
 ::: check chk:which-step-controls
 1. $k_1 = 2$, $k_{-1} = 6$ and $k_2 = 2$ per second. How large are the two controls? Which constant is the smallest?

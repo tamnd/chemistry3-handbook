@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Two papers of 1913 set a gain equal to a loss for something that nobody saw. David Chapman and L. K. Underhill wrote about a reaction that starts with light, and said that "in the steady state the gain and loss" of it "must be equal" [@chapmanunderhill1913, page 500]. What they counted was not an atom or a molecule. It was a kind of energy that the light puts into the gas. In the same year Max Bodenstein wrote, in German, that in the *stationary* state as much of the active thing forms in a unit of time as disappears [@bodenstein1913, page 343]. A few pages later he asks when this may be done, and he answers with times: the beginning must be short beside the whole [@bodenstein1913, page 347]. We read these pages, and not the whole papers.
+Two papers of 1913 set a gain equal to a loss for something that nobody saw. David Chapman and L. K. Underhill wrote about a reaction that starts with light, and said that "in the steady state the gain and loss" of it "must be equal" [@chapmanunderhill1913, page 500]. What they counted was not an atom or a molecule. It was a kind of energy that the light puts into the gas. In the same year Max Bodenstein wrote, in German, that in the *stationary* state as much of the active thing forms in a unit of time as disappears [@bodenstein1913, page 343]. A few pages later he says that this state sets in very fast after the light begins, at least as long as one looks at stretches of time that are small beside the whole reaction [@bodenstein1913, page 347]. We read these pages, and not the whole papers.
 :::
 
 ::: note {for=history}

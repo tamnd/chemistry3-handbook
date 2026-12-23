@@ -88,7 +88,7 @@ Look at C in @fig:nev-make-it-reactive while you move the constant. From $r = 10
 ::: check chk:small-and-busy
 1. A shop has 120 customers in an hour, and each stays for 5 minutes on the average (@fig:nev-check-stock). How many are in the shop?
 2. Two hidden substances have the same small concentration. One stays for a second, the other for a millisecond. What is different?
-3. Which is larger for $k_1 = 3$ and $k_2 = 30$ per minute: the most of B, or for $k_1 = 0.2$ and $k_2 = 2$ per year?
+3. One chain has $k_1 = 3$ and $k_2 = 30$ per minute. Another has $k_1 = 0.2$ and $k_2 = 2$ per year. In which one is the most of B larger?
 4. Someone finds a trace of B, a thousandth of A, and says: "B is a side matter. Only a thousandth of the reaction goes through it." What is wrong?
 :::
 

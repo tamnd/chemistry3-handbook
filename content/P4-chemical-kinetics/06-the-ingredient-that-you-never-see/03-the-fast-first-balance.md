@@ -116,7 +116,7 @@ Three times of one gas at 25 °C and 1 bar, on one axis of powers of ten: the st
 The last line of the example is worth a second look. Nobody measured $k_2$ there. The rate of a whole reaction, from 1921, and the two directions of one step, from modern instruments, together *foretell* a constant for a step that is too rare to be seen in that flask. The mechanism takes a risk with this number. Somebody can go and measure the step in another way, and if the number is far off, the mechanism is wrong.
 
 ::: check chk:the-fast-first-balance
-1. A mechanism has $k_1 = 2$, $k_{-1} = 50$ and $k_2 = 0.5$ per second. How much too large is the short way?
+1. A mechanism has $k_1 = 0.02$, $k_{-1} = 50$ and $k_2 = 0.5$ per second. How much too large is the short way?
 2. The short way gives 40 per second and $k_1$ is 3 per second. What do you say?
 3. In @eq:nev-composite, let $E_1 = 60$, $E_{-1} = 75$ and $E_2 = 10$ kJ/mol. What happens to the rate when it gets warmer?
 4. @fig:nev-check-short-way shows three mechanisms with arrows as wide as their constants. For which of them may you use the short way?
