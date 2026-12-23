@@ -1,0 +1,14 @@
+key: sanger1997
+type: article
+authors: [Michael J. Sanger, Thomas J. Greenbowe]
+title: "Students' Misconceptions in Electrochemistry Regarding Current Flow in Electrolyte Solutions and the Salt Bridge"
+journal: Journal of Chemical Education
+volume: 74
+number: 7
+year: 1997
+pages: "819"
+doi: 10.1021/ed074p819
+open: false
+note: Only the abstract was read, at ERIC (EJ548114).
+uses:
+  A1/12: "That students have known and new wrong ideas about the current in solutions and in the salt bridge."
