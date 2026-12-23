@@ -23,7 +23,7 @@
   term:
     en: variational principle
     vi: nguyên lí biến phân
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/01-any-guess-is-too-high
   prerequisites: [orbital]
 - id: perturbation-theory
   term:
@@ -220,7 +220,7 @@
     vi: hàm thử
   forms:
     en: [trial functions]
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/01-any-guess-is-too-high
   prerequisites: [wave-function]
 - id: overlap-integral
   term:
@@ -228,13 +228,13 @@
     vi: tích phân xen phủ
   forms:
     en: [overlap integrals]
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/04-matrices-of-any-size
   prerequisites: [orthogonality]
 - id: linear-variation
   term:
     en: linear variation
     vi: phép biến phân tuyến tính
-  home: Q1/07-the-variational-principle
+  home: Q1/07-the-variational-principle/04-matrices-of-any-size
   prerequisites: [variational-principle, eigenvalue]
 - id: polarizability
   term:
