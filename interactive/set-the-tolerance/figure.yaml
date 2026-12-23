@@ -1,0 +1,42 @@
+# F5, chapter 2. Five answers for the molar mass of blue vitriol. The reader moves the tolerance and sees good answers fail on one side
+# and wrong ones pass on the other. The still picture is figs/F5/f5-02-near.py (f5-02-set-the-tolerance).
+inputs:
+  - key: e
+    label: {en: "Tolerance, as a power of ten", vi: "Dung sai, theo lũy thừa của mười"}
+    min: -16
+    max: -1
+    step: 1
+    start: -4
+readout:
+  - key: good
+    label: {en: "Good answers that are near, of 2", vi: "Kết quả đúng được coi là gần, trên 2"}
+    unit: ""
+    digits: 0
+  - key: bad
+    label: {en: "Wrong answers that are near, of 3", vi: "Kết quả sai được coi là gần, trên 3"}
+    unit: ""
+    digits: 0
+say:
+  narrow:
+    en: "Too narrow. A good answer turns a lamp red, only because of rounding."
+    vi: "Quá hẹp. Một kết quả đúng làm đèn đỏ chỉ vì phép làm tròn."
+  right:
+    en: "Both good answers are near, and no wrong one is. Here you can give a reason for your choice."
+    vi: "Cả hai kết quả đúng đều gần, và không kết quả sai nào gần. Ở đây bạn nêu được lí do cho lựa chọn của mình."
+  wide:
+    en: "Too wide. Wrong answers that count as near: {bad} of 3."
+    vi: "Quá rộng. Số kết quả sai được coi là gần: {bad} trên 3."
+# By hand, as shares of 249.677: 0.003 gives 1.2e-5, 0.090 gives 3.6e-4, 1.008 gives 4.0e-3, 18.015 gives 7.2e-2.
+checks:
+  - in: {e: -4}
+    out: {good: 2, bad: 0, say: right}
+  - in: {e: -16}
+    out: {good: 0, bad: 0, say: narrow}
+  - in: {e: -10}
+    out: {good: 1, bad: 0, say: narrow}
+  - in: {e: -3}
+    out: {good: 2, bad: 1, say: wide}
+  - in: {e: -2}
+    out: {good: 2, bad: 2, say: wide}
+  - in: {e: -1}
+    out: {good: 2, bad: 3, say: wide}
