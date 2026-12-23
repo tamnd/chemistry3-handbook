@@ -4,7 +4,7 @@ title: Carbon with fluorine
 
 In 1938 a chemist named Roy Plunkett opened the valve of a small cylinder. It should have held a gas, tetrafluoroethylene, for work on new refrigerants. Nothing came out. But the cylinder weighed as much as before, so whatever had been in it was still there. He and his helper opened the cylinder and found a white powder. It stood heat, no chemical attacked it, and hardly anything held on to it [@plunkett2026].
 
-The small molecules of the gas had joined to long chains while nobody was looking. The substance is polytetrafluoroethylene, PTFE for short. Today it lies on most of the pans that we call nonstick.
+The small molecules of the gas had joined to long chains while nobody was looking. The substance is polytetrafluoroethylene, PTFE for short. Today it lies on many of the pans that we call nonstick.
 
 ## A chain in a coat {#sec:pan-fluorine-chain}
 
@@ -30,7 +30,7 @@ By mass, the coating of a pan is a coat with a bit of carbon in it.
 
 Think back to the steel. The open chain of the egg found ions there, and OH groups, and held on in many places. What does it find here?
 
-No ions, to begin with. The electrons in the bond between carbon and fluorine sit closer to the fluorine, so each fluorine has a small minus. But the whole outside is fluorine. A place with a plus finds no partner that sticks out, and water finds nothing better than other water.
+No ions, to begin with. The electrons in the bond between carbon and fluorine sit closer to the fluorine, so each fluorine has a small minus and the carbon has a plus. But the minus lies evenly all round the chain, and the plus lies close under it. From a little distance the two cancel. So a place with a plus feels hardly any pull, and water finds nothing better than other water.
 
 An oil needs no charge. Oil holds on to wax because electrons are a little loose. They shift, the neighbour's electrons shift with them, and for a moment there is a weak pull. All atoms have it. But fluorine holds its electrons so tight that they hardly shift, and the pull stays small [@araki2024]. So the surface gives nothing to water, nothing to oil, and little to an egg (@fig:pan-nothing). How large each of these reasons is, researchers still discuss [@araki2024].
 
@@ -85,7 +85,7 @@ A real pan loses some of its heat to the air. With a fair value for this loss th
 The temperature of a pan on the heat, computed with a loss of 20 W for each square metre and degree from a floor 24 cm wide. Two pans are empty. The third has 50 mL of water in it, and it waits near 100 °C until the last of it is gone.
 :::
 
-What do the fumes do? A person who breathes them can fall ill a few hours later with shivers, fever, headache and aching limbs, as in a flu. The illness has a name, polymer fume fever, and mostly it is over after one or two days. In rare cases the lungs were harmed. People with asthma are more at risk [@poisoncontrolfumes2026]. It is rare: poison centres in the United States counted a few hundred reports in 2023, although many cases may never be reported [@poisoncontrolfumes2026].
+What do the fumes do? A person who breathes them can fall ill a few hours later with shivers, fever, headache and aching limbs, as in a flu. The illness has a name, polymer fume fever, and mostly it is over after one or two days. In rare cases the lungs were harmed. People with asthma are more at risk [@poisoncontrolfumes2026]. Carbon monoxide from a flame that burns badly can feel much the same [@poisoncontrolfumes2026]. So whoever gets a headache beside a gas stove goes out into fresh air and calls for help from there. The fever from fumes is rare: poison centres in the United States counted a few hundred reports in 2023, although many cases may never be reported [@poisoncontrolfumes2026].
 
 For birds the same air can be deadly. In an experiment of 1982, small parrots breathed the fumes of an overheated pan with a coating, and many of them died within a short time. A second group, for comparison, was kept over a heated pan of bare aluminium. The authors blame the fumes of the coating [@wells1982]. So a bird has no place in a kitchen, whatever is on the stove (@fig:pan-bird).
 
@@ -107,7 +107,7 @@ Three sorts of substances with fluorine, and where they are when the pan stands 
 
 That answers the question of the cook. It does not answer the question of the river. Such substances leave factories, and nature can hardly break them down. For this reason the European Chemicals Agency published a proposal in February 2023 to ban the whole family, and the coating of pans would be a part of it [@bfrptfe2025]. A pan can be safe for the one who eats from it and still be a problem for somebody who lives beside the factory. Keep the two questions apart, and you can judge most of what is written about it.
 
-What remains for you is short (@fig:pan-rules). Food or fat goes in before the heat is on, and somebody stays with it. The heat is low or medium. A spoon of wood, plastic or silicone goes into the pan and no metal. Air moves through the kitchen. And a pan whose coating peels or is badly scratched is replaced, because it gives off more fumes when it gets too hot [@poisoncontrolfumes2026].
+What remains for you is short (@fig:pan-rules). Food or fat goes in before the heat is on, and somebody stays with it, because fat by itself does not hold the heat down. The heat is low or medium. A spoon of wood, plastic or silicone goes into the pan and no metal. Air moves through the kitchen. And a pan whose coating peels or is badly scratched is replaced, because it gives off more fumes when it gets too hot [@poisoncontrolfumes2026].
 
 ::: figure fig:pan-rules {fig=e1-06-rules-for-a-coated-pan width=1}
 Four rules for a pan with a coating, each with its reason.

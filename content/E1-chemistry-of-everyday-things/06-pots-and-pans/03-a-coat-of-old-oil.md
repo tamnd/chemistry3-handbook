@@ -5,7 +5,7 @@ title: A coat of old oil
 A new pan of bare cast iron is grey. A pan that a family has used for forty years is black, and it has a soft shine. Nobody painted it. The black is what became of the oil (@fig:pan-years).
 
 ::: figure fig:pan-years {fig=e1-06-iron-pan-through-the-years width=0.95}
-Two pans of cast iron. The left one is new, and its floor still shows the bare metal. The right one is black after long use.
+Two pans of cast iron. The left one is new and pale, with a light brown tint on its floor. The right one is black after long use.
 :::
 
 Iron has no skin that could save it. In @sec:pan-stops its rust grew as crumbs with gaps, and the water found a way in. So an iron pan gets a coat from outside. It is made of food, it costs almost nothing, and most of the cooks who made it did not know that they were making a plastic.
@@ -57,7 +57,7 @@ Unlike the skin of a steel pan, this coat does not mend itself. Its material doe
 
 ## Sour food {#sec:pan-sour-food}
 
-The second rule says: *no tomatoes in an iron pan*. This one is half true. Acid takes iron ions out of the metal and carries them into the food. A team in Guiyang in the south of China cooked tomato soup in an iron pot whose surface had been hardened with nitrogen, and measured the iron in the soup again and again. After 10 minutes it was 1.3 mg in each kilogram, and after an hour 5.2 mg (@fig:pan-tomato) [@shi2024].
+The second rule says: *no tomatoes in an iron pan*. This one is half true. Acid takes iron ions out of the metal and carries them into the food. A team in Guiyang in the south of China cooked tomato soup in an iron pot whose surface had been hardened with nitrogen, and measured the iron in the soup again and again. It was a thin soup, 200 g of tomato in 800 g of water, and a thick sauce may behave in another way. After 10 minutes it was 1.3 mg in each kilogram, and after an hour 5.2 mg (@fig:pan-tomato) [@shi2024].
 
 ::: figure fig:pan-tomato {fig=e1-06-tomato-on-iron width=1}
 Left: iron that went into tomato soup in an iron pot with a hardened surface. Right: iron in one litre of a weak citric acid after one hour just below the boiling point, in four pots. All values are from one study [@shi2024].
