@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-01-what-a-pot-must-do from figs/S1/s1-01-what-a-pot-must-do.py, function what_a_pot_must_do; fig:cho-what-a-pot-must-do -->
-<metadata id="m3-figure">{"name": "s1-01-what-a-pot-must-do", "source": "figs/S1/s1-01-what-a-pot-must-do.py", "function": "what_a_pot_must_do", "labels": ["fig:cho-what-a-pot-must-do"], "sha256": "1d875d676428bf007d029c0abc490fec50e45cec219410f13e8f7eae52295f75", "kind": "drawing", "alt": "Three pictures of a white teapot with a blue line. One: the pot is cut open, and brown tea stands in it. Two: the pot is full of hot tea, steam comes out, and its shape is the same as before. Three: a hand holds the handle."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-what-a-pot-must-do", "source": "figs/S1/s1-01-what-a-pot-must-do.py", "function": "what_a_pot_must_do", "labels": ["fig:cho-what-a-pot-must-do"], "sha256": "e51f1e8f31644247484bec766aa90d77000a264d4c7afb58de3f0ed08ae7f483", "kind": "drawing", "alt": "Three pictures of a white teapot with a blue line. One: the pot is cut open, and brown tea stands in it. Two: the pot is full of hot tea, steam comes out, and its shape is the same as before. Three: a hand holds the handle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

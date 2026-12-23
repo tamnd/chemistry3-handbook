@@ -1,0 +1,13 @@
+key: skell1945
+type: article
+authors: [P. S. Skell, C. R. Hauser]
+title: "The mechanism of beta-elimination with alkyl halides"
+journal: Journal of the American Chemical Society
+volume: 67
+year: 1945
+pages: "1661"
+doi: 10.1021/ja01226a013
+open: false
+note: "The loss of hydrogen bromide from (2-bromoethyl)benzene in heavy alcohol. The paper itself was not opened. Dhar and co-workers tell the experiment on page 2096 of their paper of 1948."
+uses:
+  - "O1/09: The bromide that is left takes up no heavy hydrogen."
