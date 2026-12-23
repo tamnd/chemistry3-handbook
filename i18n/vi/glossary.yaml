@@ -2122,6 +2122,76 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: mole fraction
+    vi: phần mol
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrochemical potential
+    vi: thế điện hoá
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electric potential
+    vi: điện thế
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: charge number
+    vi: số điện tích
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: nerve cell
+    vi: tế bào thần kinh
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sodium pump
+    vi: bơm sodium
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: humidity
+    vi: độ ẩm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs-Duhem law
+    vi: định luật Gibbs-Duhem
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: surface tension
+    vi: sức căng bề mặt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: water potential
+    vi: thế nước
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enthalpy of mixing
+    vi: enthalpy trộn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chord
+    vi: dây cung
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: osmosis
+    vi: thẩm thấu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: natural gas
+    vi: khí thiên nhiên
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
