@@ -14,8 +14,11 @@ def f(c):
     f.axes("", "", xticks=(30, 40, 50, 60, 70), yticks=(), over=0.2)
     words(c, 6.6, 0.3, "share of marks / \\%")
     words(c, 1.0, 5.65, "chance, each curve drawn to the same height", pos="right", color=GREY)
-    for name, n, at, col, dash in (("A", 100, 44.6, FACTOR, "solid"), ("B", 400, 47.1, MANY, "dashed"), ("C", 1600, 48.3, WAY, "solid")):
+    for name, n, at, col, dash in (("A", 100, 44.6, FACTOR, "solid"), ("B", 400, 47.1, MANY, "dashed"), ("C", 1600, 50, WAY, "solid")):
         s = 50 / sqrt(n)
         f.curve(lambda x, s=s: exp(-((x - 50) ** 2) / (2 * s * s)), 30, 70, color=col, dash=dash, n=400)
         y = exp(-((at - 50) ** 2) / (2 * s * s))
-        words(c, *(f(at, y) + (-0.12, 0.08)), name, pos="left", color=col)
+        if name == "C":                 # inside its own curve, for B is near on both sides
+            words(c, *f(50.6, 0.3), name, color=col)
+        else:
+            words(c, *(f(at, y) + (-0.12, 0.08)), name, pos="left", color=col)
