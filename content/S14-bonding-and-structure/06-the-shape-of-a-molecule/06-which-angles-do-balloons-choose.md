@@ -20,8 +20,8 @@ No chemical is used here, so there is no pictogram. The dangers are latex, small
 
 - **Latex.** Most balloons are made of natural rubber latex, and some people are allergic to it. Ask everybody who lives with you, and everybody who will come into the room. If one of them has a latex allergy, do not do this lab. A reaction can start within minutes, with a rash or with asthma, and in rare cases it is severe [@medlinelatex2026]. If somebody's skin itches or gets red, stop, and this person leaves the room and washes the hands. If breathing gets hard, or if the face, the lips or the tongue swell, call the emergency number at once [@nhsanaphylaxis2026]. Do not wait to see if it gets better.
 - **Choking.** An empty balloon or a piece of a burst one can block the breathing of a child [@cpsc5087]. Children under eight years and pets stay out of the room until all is in the bin. No piece of a balloon goes into a mouth, and nobody chews on a balloon.
-- **The adult counts.** Write down how many balloons come out of the bag: ______. When one bursts, the lab stops. The adult picks up all pieces at once, lays them together to see that none is missing, and throws them away. At the end the adult counts again.
-- **Only air, from an adult or from a pump.** No other gas goes into a balloon. A pump is better, because no balloon touches a mouth.
+- **The adult counts.** Write down how many balloons come out of the bag: ______. The adult then puts the bag with the other balloons away, where no child can reach it. When one bursts, the lab stops. The adult picks up all pieces at once, lays them together to see that none is missing, and throws them away. At the end the adult counts again.
+- **Only air, from an adult or from a pump.** No other gas goes into a balloon. A pump is better, because no balloon touches a mouth. Blowing up many balloons by mouth can make a person dizzy. So an adult without a pump takes a pause after each one.
 - **Not larger than 15 cm across.** A balloon that is not full is soft and seldom bursts. It is also a better model.
 - **Wear:** safety glasses, both of you, from the first balloon until the last one is empty. A balloon can burst near your face, and a piece of rubber is fast.
 - **No flame and no pin.** Hot lamps and sharp things stay away from the balloons too. The scissors go into a drawer before the first balloon is filled. Hold no balloon at an ear, because the bang is loud.
@@ -75,7 +75,7 @@ Three gauges of paper. A corner of a sheet has 90°. The triangle of the lab has
 | 3 | 120° | | |
 | 4 | near 109.5° | wider / same / narrower: | |
 
-**At the end.** The adult lets the air out. With glasses on, the adult makes a small cut close to the knot, where the rubber is thick and loose, and holds the balloon away from both faces. It may still burst. Then the adult counts, and everything goes into the bin.
+**At the end.** The adult lets the air out, one balloon at a time. Only now does the adult take the scissors out of the drawer. You stand back, with your glasses on, and hold nothing. With glasses on, the adult makes a small cut close to the knot, where the rubber is thick and loose, and holds the balloon away from the face. It may still burst. Then the adult counts, and everything goes into the bin.
 
 :::
 

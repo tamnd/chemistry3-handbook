@@ -12,7 +12,7 @@ Before you start, write down a guess: ______ of 20 forecasts will be right to wi
 
 ::: lab lab:shp-foretell-forty (Twenty molecules, first foretold and then looked up) {kind=activity materials=none}
 
-You need a pencil and a sheet of paper. The lab takes about 40 minutes, and nothing in it can hurt you. Cover the part "Compare" with a sheet of paper.
+You need a pencil and a sheet of paper. The lab takes about 40 minutes, and nothing in it can hurt you. Some of these substances are poisonous, as $\ce{H2S}$ and $\ce{HCN}$ are. We use only their formulas and their numbers, and nobody needs the substances for this lab. Cover the part "Compare" with a sheet of paper.
 
 | No. | Molecule | Angle | No. | Molecule | Angle |
 | ---- | ------------ | ------------ | ---- | ------------ | ------------ |
