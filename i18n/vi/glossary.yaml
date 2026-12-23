@@ -415,6 +415,21 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: vector product
+    vi: tích có hướng
+    home: F1
+    source: choice of this project
+    note: "the word of school mathematics for a × b. No textbook was opened for this term yet"
+  - en: triple product
+    vi: tích hỗn tạp
+    home: F1
+    source: choice of this project
+    note: "a · (b × c). No textbook was opened for this term yet"
+  - en: fractional coordinates
+    vi: toạ độ phân số
+    home: F1
+    source: choice of this project
+    note: "shares of the edges of a unit cell. No textbook was opened for this term yet"
   - en: normal mode
     vi: mode chuẩn
     home: F1
@@ -587,6 +602,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: blank
+    vi: mẫu trắng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repeatability
     vi: độ lặp lại
     home: F3
@@ -2302,6 +2322,11 @@ entries:
     note: "No textbook was opened for this term yet"
   - en: sampling error
     vi: sai số lấy mẫu
+    home: A1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: sampling constant
+    vi: hằng số lấy mẫu
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"

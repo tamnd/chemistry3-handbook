@@ -1,0 +1,12 @@
+id: 1z-prop-1-en-1-ol
+name: 1z-prop-1-en-1-ol
+formula: C3H6O
+charge: 0
+smiles: "C/C=C\\O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1, -0.433]
+    - [-0.5, 0.433]
+    - [0.5, 0.433]
+    - [1, -0.433]

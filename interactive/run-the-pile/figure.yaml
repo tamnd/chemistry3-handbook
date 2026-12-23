@@ -1,0 +1,52 @@
+# F5, chapter 1. The reader goes through a formula step by step, and the pile of lists grows and shrinks. The still picture is
+# figs/F5/f5-01-pile.py (f5-01-run-the-pile). Nothing moves by itself.
+inputs:
+  - key: which
+    label: {en: "Formula: 1 Ca(OH)2, 2 Al2(SO4)3, 3 ((CH3)3Si)2O", vi: "Công thức: 1 Ca(OH)2, 2 Al2(SO4)3, 3 ((CH3)3Si)2O"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "Steps done", vi: "Số bước đã làm"}
+    min: 0
+    max: 8
+    step: 1
+    start: 4
+readout:
+  - key: lists
+    label: {en: "Lists on the pile", vi: "Số danh sách trên chồng"}
+    digits: 0
+  - key: read
+    label: {en: "Characters read", vi: "Số kí tự đã đọc"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is read yet. One empty list lies there."
+    vi: "Chưa đọc gì cả. Có một danh sách rỗng nằm sẵn."
+  symbol:
+    en: "A symbol and its number went onto the top list."
+    vi: "Một kí hiệu cùng số của nó được ghi vào danh sách trên cùng."
+  open:
+    en: "An opening bracket: a new, empty list lies on top."
+    vi: "Ngoặc mở: một danh sách mới, còn rỗng, được đặt lên trên cùng."
+  close:
+    en: "A closing bracket: the top list was added to the one below, as many times as the number says."
+    vi: "Ngoặc đóng: danh sách trên cùng được cộng vào danh sách bên dưới, đúng số lần mà con số cho biết."
+  done:
+    en: "The formula is over, and one list is left. It is the answer."
+    vi: "Đã hết công thức và chỉ còn một danh sách. Đó là đáp số."
+# By hand: Ca ( O H )2 has 5 steps, Al2 ( S O4 )3 has 5, ( ( C H3 )3 Si )2 O has 8. A step behind the last one counts as the last.
+checks:
+  - in: {which: 1, step: 4}
+    out: {lists: 2, read: 5, say: symbol}
+  - in: {which: 1, step: 8}
+    out: {lists: 1, read: 7, say: done}
+  - in: {which: 2, step: 0}
+    out: {lists: 1, read: 0, say: start}
+  - in: {which: 3, step: 2}
+    out: {lists: 3, read: 2, say: open}
+  - in: {which: 3, step: 5}
+    out: {lists: 2, read: 7, say: close}
+  - in: {which: 3, step: 8}
+    out: {lists: 1, read: 12, say: done}

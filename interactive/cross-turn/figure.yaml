@@ -17,7 +17,7 @@ inputs:
     start: -25
 readout:
   - key: area
-    label: {en: "Upright part of a × b", vi: "Phần thẳng đứng của a × b"}
+    label: {en: "Upright part of a × b", vi: "Phần đứng thẳng của a × b"}
     unit: ""
     digits: 2
   - key: dot
@@ -33,10 +33,10 @@ say:
     vi: "Từ a đến b bạn quay như đóng nắp. Mũi tên a × b hướng xuống."
   line:
     en: "The two arrows lie on one line. There is no area, and a × b is zero."
-    vi: "Hai mũi tên nằm trên một đường thẳng. Không có diện tích, và a × b bằng không."
+    vi: "Hai mũi tên nằm trên cùng một đường thẳng. Không có diện tích, và a × b bằng không."
   right:
     en: "A right angle. The area is as large as it can be, and the scalar product is zero."
-    vi: "Góc vuông. Diện tích lớn nhất có thể, và tích vô hướng bằng không."
+    vi: "Góc vuông. Không thể có diện tích lớn hơn, và tích vô hướng bằng không."
 checks:
   - in: {angle: 30, turn: -25}
     out: {area: 3, dot: 5.196, say: up}
