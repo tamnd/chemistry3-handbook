@@ -190,7 +190,7 @@ Mỗi đốm có diện tích $0{,}246 \times 0{,}246 \times \frac{\sqrt3}{2} = 
 :::
 
 ::: answer exr:ato-thirteen
-1. 66,0. Một giá trị riêng lẻ thường cách trung bình 4,5, và trung bình có độ bất định 1,2. 2. Không, nó lệch gần gấp năm lần độ bất định ấy. 3. Không. 4. Chừng $10^{-18}$.
+1. 66,0. Một giá trị riêng lẻ thường cách trung bình 4,5, và trung bình có độ không đảm bảo 1,2. 2. Không, nó lệch gần gấp năm lần độ không đảm bảo ấy. 3. Không. 4. Chừng $10^{-18}$.
 :::
 
 ::: solution exr:ato-thirteen
@@ -254,7 +254,7 @@ Lập một bảng, mỗi chấm một dòng, và đọc hai toạ độ của c
 :::
 
 ::: answer exr:ato-perrin-track
-Từ vết đi ở giữa, chúng tôi tìm được trung bình của bình phương là 37 µm² và $N_\mathrm{A} = 7{,}6\times10^{23}$, độ bất định chừng 18 phần trăm. Muốn được 3 phần trăm thì cần hơn một nghìn khoảng cách. Sai số khi đọc làm trung bình của bình phương lớn lên.
+Từ vết đi ở giữa, chúng tôi tìm được trung bình của bình phương là 37 µm² và $N_\mathrm{A} = 7{,}6\times10^{23}$, độ không đảm bảo chừng 18 phần trăm. Muốn được 3 phần trăm thì cần hơn một nghìn khoảng cách. Sai số khi đọc làm trung bình của bình phương lớn lên.
 :::
 
 ::: solution exr:ato-perrin-track

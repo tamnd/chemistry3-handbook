@@ -1,0 +1,46 @@
+# S15, chapter 12. The prediction from 5.0 g of baking soda, give or take 0.05 g, is 2.593 g to 2.646 g of carbon dioxide (84.01 and 44.01 g/mol).
+# The still picture is figs/S15/s15-12-two-bands-meet.py, for a loss of 2.50 g and the half widths 0.01, 0.10 and 0.50 g.
+inputs:
+  - key: x
+    label: {en: "Loss on the scale", vi: "Khối lượng mất đi trên cân"}
+    unit: "g"
+    min: 2.3
+    max: 2.8
+    step: 0.01
+    start: 2.5
+  - key: w
+    label: {en: "Half width of the loss", vi: "Nửa bề rộng"}
+    unit: "g"
+    min: 0.01
+    max: 0.6
+    step: 0.01
+    start: 0.01
+readout:
+  - key: lo
+    label: {en: "Lower end of the result", vi: "Đầu dưới của kết quả"}
+    unit: "g"
+    digits: 2
+  - key: hi
+    label: {en: "Upper end of the result", vi: "Đầu trên của kết quả"}
+    unit: "g"
+    digits: 2
+say:
+  apart:
+    en: "The bands stay apart. Something is there that nobody has counted yet."
+    vi: "Hai dải tách rời nhau. Có điều gì đó chưa ai tính đến."
+  meet:
+    en: "The bands meet. The two numbers agree as well as anybody can tell."
+    vi: "Hai dải gặp nhau. Hai con số khớp nhau trong chừng mực ta biết được."
+  wide:
+    en: "They meet, but such a wide band would meet nearly everything. You have learned little."
+    vi: "Hai dải gặp nhau, nhưng dải rộng thế này thì gặp gần như mọi thứ. Ta học được rất ít."
+# By hand: 2.50 + 0.01 = 2.51 is under 2.593, so the bands are apart. 2.50 + 0.10 = 2.60 is over 2.593, so they meet. 2.75 - 0.05 = 2.70 is over 2.646, apart.
+checks:
+  - in: {x: 2.5, w: 0.01}
+    out: {lo: 2.49, hi: 2.51, say: apart}
+  - in: {x: 2.5, w: 0.1}
+    out: {lo: 2.4, hi: 2.6, say: meet}
+  - in: {x: 2.5, w: 0.5}
+    out: {lo: 2.0, hi: 3.0, say: wide}
+  - in: {x: 2.75, w: 0.05}
+    out: {lo: 2.7, hi: 2.8, say: apart}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.47pt" viewBox="0 0 378.1 133.47">
 <!-- figure a1-02-chain-of-shares from figs/A1/a1-02-chain-of-shares.py, function chain; fig:sep-chain -->
-<metadata id="m3-figure">{"name": "a1-02-chain-of-shares", "source": "figs/A1/a1-02-chain-of-shares.py", "function": "chain", "labels": ["fig:sep-chain"], "sha256": "dbb7227bf4cffb5cbe7d19a94f5135a645026cde3c4d72242fdec510a0947edb", "kind": "drawing", "alt": "Five fields of ten times ten small squares. In the first all hundred are blue. In each following field some more are empty and the newly lost ones have a cross: 95, 90, 86 and 81 blue squares are left after the steps dry, dissolve, filter and wash."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-chain-of-shares", "source": "figs/A1/a1-02-chain-of-shares.py", "function": "chain", "labels": ["fig:sep-chain"], "sha256": "8db7322beedeecc35e36e8b27686bc2a5358eb03ca69a72f5d7679a36918cb74", "kind": "drawing", "alt": "Five fields of ten times ten small squares. In the first all hundred are blue. In each following field some more are empty and the newly lost ones have a cross: 95, 90, 86 and 81 blue squares are left after the steps dry, dissolve, filter and wash."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

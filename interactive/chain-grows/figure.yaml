@@ -18,13 +18,13 @@ readout:
 say:
   start:
     en: "Water has taken hold of the first unit. The negative charge is at the other end."
-    vi: "Nước đã bám vào mắt xích đầu tiên. Điện tích âm nằm ở đầu kia."
+    vi: "Nước đã nắm lấy mắt xích đầu tiên. Điện tích âm nằm ở đầu kia."
   grow:
     en: "The charged end takes hold of the next unit, and the charge moves on to it."
-    vi: "Đầu mang điện bám vào mắt xích kế tiếp, và điện tích chuyển sang đó."
+    vi: "Đầu mang điện tích nắm lấy mắt xích tiếp theo, và điện tích dời sang đó."
   more:
     en: "The end looks the same after each step. So the next unit can come, and one more after it."
-    vi: "Sau mỗi bước, đầu mạch vẫn như cũ. Vì vậy mắt xích kế tiếp lại có thể bám vào, rồi thêm một mắt xích nữa."
+    vi: "Sau mỗi bước, đầu mạch trông vẫn như cũ. Vì vậy mắt xích tiếp theo đến được, rồi thêm một cái nữa."
 # By hand: ten units are 1251.27 g, and with 18.015 g of water 1269.285 g.
 checks:
   - in: {n: 0}

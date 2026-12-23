@@ -18,7 +18,7 @@ assert abs(LEAN[3] - 2.97) < 0.01 and abs(ONE - 0.215) < 0.001 and abs(LIMIT[3] 
             "climbs less and less, to 0.43 percent.")
 def walks(c):
     f = ph.Frame(c, (0, 4.9), (0, 4.4), box=(0, 0, 8.0, 5.0))
-    f.axes("step", "error", "", "\\%", xticks=(0, 1, 2, 3, 4), yticks=(0, 1, 2, 3, 4))
+    f.axes(r"\text{step}", r"\text{error (\%)}", "", "", xticks=(0, 1, 2, 3, 4), yticks=(0, 1, 2, 3, 4))
     for ys, colour, words, where in ((LEAN, PUSH, "the same slip each time", (2.35, 3.2)), (LIMIT, GOOD, "good glass", (2.6, 0.62))):
         c.path([f(n, y) for n, y in enumerate(ys)], color=colour, width=1.4)
         for n, y in enumerate(ys):
