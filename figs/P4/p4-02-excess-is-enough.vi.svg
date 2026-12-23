@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure p4-02-excess-is-enough from figs/P4/p4-02-excess-is-enough.py, function enough; fig:fad-excess-is-enough -->
-<metadata id="m3-figure">{"name": "p4-02-excess-is-enough", "source": "figs/P4/p4-02-excess-is-enough.py", "function": "enough", "labels": ["fig:fad-excess-is-enough"], "sha256": "5c45d0df841b61dd47ae94b6cd026af541b454c9e5e551b13172431bbf65a624", "kind": "graph", "sidecar": "2e965863cf97e03f6a78fca45a51c95a2cbb4e74c852fdae0c5a8046ed886bcf", "alt": "Left, the logarithm of A falls with time for 5, 10 and 100 times as much B. All three look straight, and with 5 times the line is the least steep. Right, the error in percent against the excess from 5 to 100. It is 10 percent at 5, 5 percent at 10, 2.4 at 20, 1 at 50 and 0.5 at 100, and the dots lie on the line of the formula."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-excess-is-enough", "source": "figs/P4/p4-02-excess-is-enough.py", "function": "enough", "labels": ["fig:fad-excess-is-enough"], "sha256": "5c45d0df841b61dd47ae94b6cd026af541b454c9e5e551b13172431bbf65a624", "kind": "graph", "sidecar": "b7b35b4c6ca0a1574e4987f9ccbe40f96276f1200150d47f1d7e3db1a9d6adf2", "alt": "Left, the logarithm of A falls with time for 5, 10 and 100 times as much B. All three look straight, and with 5 times the line is the least steep. Right, the error in percent against the excess from 5 to 100. It is 10 percent at 5, 5 percent at 10, 2.4 at 20, 1 at 50 and 0.5 at 100, and the dots lie on the line of the formula."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

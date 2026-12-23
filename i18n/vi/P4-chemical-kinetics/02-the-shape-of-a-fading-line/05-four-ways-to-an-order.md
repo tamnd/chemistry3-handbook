@@ -74,7 +74,7 @@ Tím tinh thể (crystal violet) là một thuốc nhuộm. Ion của nó có m�
 Ion màu tím, $\ce{C25H30N3+}$, nhận một hydroxide vào carbon ở giữa, và màu tím mất đi.
 :::
 
-Năm 2020, Nurudeen Salahudeen và Adamu Rasheed công bố những lần chạy như thế, kèm các con số và cho mọi người đọc tự do [@salahudeen2020]. Lúc đầu thuốc nhuộm có $\qty{2.6e-5}{mol/L}$. Hydroxide có 0,008, 0,016 hoặc 0,024 mol/L. Như vậy là nhiều gấp 300 đến 900 lần, nên đây là phương pháp cô lập ở mức tốt nhất. Sai số do lượng dư nhỏ hơn 0,2 phần trăm. Logarit của màu giảm theo những đường thẳng, và chu kì bán huỷ không đổi trong một lần chạy. Vậy bậc theo thuốc nhuộm là một. Ở 21 °C, họ tìm được các hằng số này.
+Năm 2020, Nurudeen Salahudeen và Adamu Rasheed công bố những lần chạy như thế, kèm các con số và cho mọi người đọc tự do [@salahudeen2020]. Lúc đầu thuốc nhuộm có $\qty{2.6e-5}{mol/L}$. Hydroxide có 0,008; 0,016 hoặc 0,024 mol/L. Như vậy là nhiều gấp 300 đến 900 lần, nên đây là phương pháp cô lập ở mức tốt nhất. Sai số do lượng dư nhỏ hơn 0,2 phần trăm. Logarit của màu giảm theo những đường thẳng, và chu kì bán huỷ không đổi trong một lần chạy. Vậy bậc theo thuốc nhuộm là một. Ở 21 °C, họ tìm được các hằng số này.
 
 | $[\ce{OH-}]_0$, mol/L | 0,008 | 0,016 | 0,024 |
 | --- | --- | --- | --- |

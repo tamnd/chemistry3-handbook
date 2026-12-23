@@ -26,7 +26,7 @@ reviewed_by: ""
 1. Một bậc thấp hơn một. Số liệu lúc đầu ở dưới đường cong, rồi ở trên, rồi lại ở dưới, nên chúng ít cong hơn một hàm mũ. Cũng hãy nhìn lúc bắt đầu: một khởi đầu chậm, như trong một cái bình còn lạnh, cũng để lại những dấu như thế.
 2. Các phần dư theo thời gian. Hãy hỏi thêm xem ở điểm cuối đã phản ứng được bao nhiêu.
 3. "Số liệu không quyết định được giữa bậc một và bậc hai." Sau đó cho hằng số của mỗi bậc, hoặc theo dõi lần chạy tiếp theo lâu hơn.
-4. Một thứ khác. Các điểm nhảy về cả hai phía của số không, nên định luật tốt. Càng về cuối chúng nhảy càng mạnh, nên sai số của các logarit không bằng nhau, và phiếu bằng nhau là sai.
+4. Một thứ khác. Các điểm nhảy về cả hai phía của số 0, nên định luật tốt. Càng về cuối chúng nhảy càng mạnh, nên sai số của các logarit không bằng nhau, và phiếu bằng nhau là sai.
 :::
 
 ::: answer chk:an-end-that-nobody-knows
@@ -88,15 +88,15 @@ Con số ±0,0001 của chương trình không xuất hiện, vì các lần ch�
 :::
 
 ::: answer exr:hon-r-squared-of-the-wrong-order
-Bậc một, với 0,9999 so với 0,9991 của bậc không và 0,9973 của bậc hai. Các phần dư quyết định được nhiều hơn những con số này, và một số đọc muộn thì quyết định tốt nhất.
+Bậc một, với 0,9999 so với 0,9991 của bậc 0 và 0,9973 của bậc hai. Các phần dư quyết định được nhiều hơn những con số này, và một số đọc muộn thì quyết định tốt nhất.
 :::
 
 ::: solution exr:hon-r-squared-of-the-wrong-order
 Đường thẳng của $c$ có $r^2$ = 0,9991, của $\ln c$ là 0,9999, và của $1/c$ là 0,9973. Cả ba trông đều đẹp. Chỗ khác nhau nằm ở chữ số thứ ba, và không ai nên cược vào đó.
 
-Bây giờ hãy khớp ba đường cong với chính $c$ và nhìn những gì còn lại, tính bằng mmHg. Bậc không để lại 0,7; −0,6; −0,8; 0,7. Bậc một để lại −0,3; 0,4; 0,2; −0,3. Bậc hai để lại −1,0; 1,5; 0,9; −1,4. Một áp kế được đọc đến 1 mmHg không loại được bậc không với bốn điểm này. Bậc hai thì khó xảy ra hơn, nhưng bạn cũng chưa nên thề điều đó.
+Bây giờ hãy khớp ba đường cong với chính $c$ và nhìn những gì còn lại, tính bằng mmHg. Bậc 0 để lại 0,7; −0,6; −0,8; 0,7. Bậc một để lại −0,3; 0,4; 0,2; −0,3. Bậc hai để lại −1,0; 1,5; 0,9; −1,4. Một áp kế được đọc đến 1 mmHg không loại được bậc 0 với bốn điểm này. Bậc hai thì khó xảy ra hơn, nhưng bạn cũng chưa nên thề điều đó.
 
-Các định luật tách nhau ra về sau. Ở phút 12, bậc không hứa 71 mmHg, bậc một 113 và bậc hai 134. Một số đọc ở đó là đủ, và lần chạy có 113,5. Ở phút 38, bậc một và bậc hai ở 10 và 56 mmHg, và thực tế còn lại 11,3. Vậy hãy lấy số đọc thật muộn, đừng lấy ở giữa các số đọc kia.
+Các định luật tách nhau ra về sau. Ở phút 12, bậc 0 hứa 71 mmHg, bậc một 113 và bậc hai 134. Một số đọc ở đó là đủ, và lần chạy có 113,5. Ở phút 38, bậc một và bậc hai ở 10 và 56 mmHg, và thực tế còn lại 11,3. Vậy hãy lấy số đọc thật muộn, đừng lấy ở giữa các số đọc kia.
 :::
 
 ::: answer exr:hon-end-from-three
@@ -170,13 +170,13 @@ $\delta k/k = -4\,\delta/c_0$ và $\delta c_0 = 0$.
 :::
 
 ::: hint exr:hon-limit-of-the-end
-Khi giá trị cuối quá lớn một lượng $\delta$, phép khớp nhận được các số đọc $c + \delta$. Hãy hỏi những thay đổi nhỏ nào của $c_0$ và $k$ bắt chước hằng số $\delta$ tốt nhất. Ở gần các giá trị đúng, đường cong thay đổi một lượng $\delta c_0\,\mathrm{e}^{-kt} - c_0\,\delta k\,t\,\mathrm{e}^{-kt}$. Hãy thay các tổng theo số đọc bằng các tích phân từ không đến vô cùng.
+Khi giá trị cuối quá lớn một lượng $\delta$, phép khớp nhận được các số đọc $c + \delta$. Hãy hỏi những thay đổi nhỏ nào của $c_0$ và $k$ bắt chước hằng số $\delta$ tốt nhất. Ở gần các giá trị đúng, đường cong thay đổi một lượng $\delta c_0\,\mathrm{e}^{-kt} - c_0\,\delta k\,t\,\mathrm{e}^{-kt}$. Hãy thay các tổng theo số đọc bằng các tích phân từ 0 đến vô cùng.
 :::
 
 ::: solution exr:hon-limit-of-the-end
 Viết $a = \delta c_0$ và $b = -c_0\,\delta k$. Ta tìm $a$ và $b$ làm cho
 $$ \int_0^\infty \big(\delta - a\,\mathrm{e}^{-kt} - b\,t\,\mathrm{e}^{-kt}\big)^2\,\mathrm{d}t $$
-nhỏ hết mức có thể. (Riêng tích phân của $\delta^2$ thì không có giới hạn, nhưng nó không phụ thuộc vào $a$ và $b$. Hãy lấy một thời gian dài thay cho vô cùng, và những gì viết sau đây không đổi.) Các độ dốc theo $a$ và theo $b$ phải bằng không:
+nhỏ hết mức có thể. (Riêng tích phân của $\delta^2$ thì không có giới hạn, nhưng nó không phụ thuộc vào $a$ và $b$. Hãy lấy một thời gian dài thay cho vô cùng, và những gì viết sau đây không đổi.) Các độ dốc theo $a$ và theo $b$ phải bằng 0:
 $$ \frac{a}{2k} + \frac{b}{4k^2} = \frac{\delta}{k}, \qquad \frac{a}{4k^2} + \frac{b}{4k^3} = \frac{\delta}{k^2}. $$
 Nhân phương trình thứ nhất với $2k$ và phương trình thứ hai với $4k^2$. Khi đó $a + b/2k = 2\delta$ và $a + b/k = 4\delta$. Hiệu của chúng cho $b = 4k\delta$, và vì vậy $a = 0$. Với $b = -c_0\,\delta k$, đây là $\delta k/k = -4\,\delta/c_0$.
 
@@ -194,7 +194,7 @@ Một phản ứng bậc một không thể tăng đến 93 rồi lại giảm. 
 ::: solution exr:hon-drifting-baseline
 Các phần dư đi cộng, trừ, cộng, trừ, và ba số cuối giảm dần. Chính các số đọc cũng giảm sau phút 45. Định luật bậc một không có cách nào làm được điều này. Vậy hoặc có một phản ứng thứ hai, hoặc số 0 của dụng cụ dời chỗ.
 
-Hãy lấy điều thứ hai làm giả định, và viết $x = E - A\,\mathrm{e}^{-kt} + gt$. Phép khớp cho $k$ = 0,098 ± 0,002 mỗi phút, $E$ = 100,5 ± 1,2 và $g$ = −0,158 ± 0,024 mỗi phút. Độ phân tán giảm từ 1,12 xuống 0,46. Nếu làm bằng tay, hãy thử vài giá trị của độ trôi, cộng bù nó vào các số đọc rồi khớp mỗi lần. Tổng các bình phương là 12,5 khi không có độ trôi, 3,2 với −0,10, 1,9 với −0,15 và 2,5 với −0,20.
+Hãy lấy điều thứ hai làm giả định, và viết $x = E - A\,\mathrm{e}^{-kt} + gt$. Phép khớp cho $k$ = 0,098 ± 0,002 mỗi phút, $E$ = 100,5 ± 1,2 và $g$ = −0,158 ± 0,024 mỗi phút. Độ phân tán giảm từ 1,12 xuống 0,46. Nếu làm bằng tay, hãy thử vài giá trị của độ trôi, cộng bù nó vào các số đọc rồi khớp mỗi lần. Tổng các bình phương là 12,5 khi không có độ trôi, 3,2 với −0,10; 1,9 với −0,15 và 2,5 với −0,20.
 
 Một cách khác là chỉ dùng 30 phút đầu. Cách này cho 0,104 ± 0,003. Nó gần sự thật hơn 0,111 và không cần định luật nào cho độ trôi, nhưng độ trôi vẫn còn trong đó.
 

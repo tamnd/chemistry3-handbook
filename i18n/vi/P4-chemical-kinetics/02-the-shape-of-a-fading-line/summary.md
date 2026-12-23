@@ -12,7 +12,7 @@ Bốn đường cong có cùng chỗ bắt đầu và cùng chu kì bán huỷ, 
 Năm bậc, mỗi bậc với đường cong của nó, cách nhìn làm nó thẳng, các chu kì bán huỷ và chỗ kết thúc.
 :::
 
-- *Bậc không* là một chiếc phà đầy khách. Nó phải gãy khi các chỗ trống dần, và bậc ở mỗi lúc là tỉ lệ các chỗ trống (@der:fad-empty-places).
+- *Bậc 0* là một chiếc phà đầy khách. Nó phải gãy khi các chỗ trống dần, và bậc ở mỗi lúc là tỉ lệ các chỗ trống (@der:fad-empty-places).
 - *Một định luật.* Luỹ thừa $1 - n$ của nồng độ chạy trên một đường thẳng (@law:fad-any-order). Bậc một là nơi luỹ thừa biến thành logarit.
 - *Chỗ kết thúc.* Một bậc dưới một thì đi đến chỗ hết sạch, còn một bậc bằng một hay lớn hơn thì không bao giờ.
 - *Hai nửa.* Chu kì bán huỷ thứ hai chia cho chu kì thứ nhất cho biết bậc. Mỗi phần trăm sai số của thời gian làm bậc sai 0,02 (@law:fad-half-lives).
@@ -53,7 +53,7 @@ Chữ $m$ có một việc thứ hai trong @eq:fad-excess-error. Ở đó nó l�
 
 Hãy gấp sách lại và trả lời chúng, một ngày sau hôm nay. Câu nào không nhớ ra thì đọc lại mục ghi trong ngoặc.
 
-1. Vì sao một đường thẳng bậc không phải uốn trước khi về 0? (@sec:when-less-does-not-matter)
+1. Vì sao một đường thẳng bậc 0 phải uốn trước khi về 0? (@sec:when-less-does-not-matter)
 2. Với bậc $n$, luỹ thừa nào của $c$ chạy trên một đường thẳng, và điều gì xảy ra ở $n = 1$? (@sec:one-law-for-every-order)
 3. Hai chu kì bán huỷ là 10 và 14 phút. Bậc là bao nhiêu, và bạn chắc đến đâu? (@sec:fad-half-lives)
 4. Khi có chất dư nhiều, một đường thẳng của logarit nói gì, và không nói gì? (@sec:one-partner-in-excess)

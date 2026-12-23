@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-P2 có một tấm thẻ với ba dòng: $c$ giảm theo một đường thẳng với bậc không, $\ln c$ với bậc một, và $1/c$ tăng theo một đường thẳng với bậc hai. Ba bậc, ba công thức, ba chu kì bán huỷ phải học. Bây giờ một lần chạy có bậc một phần hai xuất hiện, rồi một lần chạy có bậc ba phần hai. Bạn có muốn thêm hai dòng nữa vào thẻ không? Rồi thêm hai dòng nữa sau đó?
+P2 có một tấm thẻ với ba dòng: $c$ giảm theo một đường thẳng với bậc 0, $\ln c$ với bậc một, và $1/c$ tăng theo một đường thẳng với bậc hai. Ba bậc, ba công thức, ba chu kì bán huỷ phải học. Bây giờ một lần chạy có bậc một phần hai xuất hiện, rồi một lần chạy có bậc ba phần hai. Bạn có muốn thêm hai dòng nữa vào thẻ không? Rồi thêm hai dòng nữa sau đó?
 
 Hãy nhìn lại cả ba. $c$, $\ln c$, $1/c$. Hai cái là luỹ thừa của $c$: luỹ thừa một, và luỹ thừa trừ một. Cái thứ ba trông như người lạ. Ta hãy đặt một câu hỏi cho tất cả. *Luỹ thừa nào của $c$ giảm hay tăng theo một đường thẳng?*
 
@@ -50,7 +50,7 @@ Một chỗ bắt đầu, một chu kì bán huỷ, và một cái núm để ch
 
 Hãy xoay núm xuống dưới một, và có điều gì đó xảy ra ở chân đường cong: nó *chạm* đến 0. Khi $n$ nhỏ hơn một, số mũ $1 - n$ dương, và một đường thẳng đi xuống thì đến một lúc nào đó sẽ về 0. Từ @eq:fad-any-order, thời điểm ấy là
 $$ t_\mathrm{end} = \frac{c_0^{1-n}}{(1 - n)\,k}. $$ {#eq:fad-end}
-Với bậc không, đó là hai chu kì bán huỷ đầu tiên, còn với bậc một phần hai thì là 3,4 lần. Với bậc một và mọi bậc cao hơn thì không có lúc kết thúc.
+Với bậc 0, đó là hai chu kì bán huỷ đầu tiên, còn với bậc một phần hai thì là 3,4 lần. Với bậc một và mọi bậc cao hơn thì không có lúc kết thúc.
 
 ::: figure fig:fad-some-curves-end {fig=p4-02-some-curves-end width=0.9}
 Bao lâu thì còn một phần mười, và bao lâu thì còn một phần trăm, đếm bằng chu kì bán huỷ đầu tiên, cho sáu bậc. Bậc hai cần 99 chu kì để còn một phần trăm. Với bậc ba thì là 3333, xa tít bên ngoài hình.
@@ -60,7 +60,7 @@ Có chất nào đi đến một chỗ kết thúc như thế không? Không. @s
 
 ## Hai nửa cho biết bậc {#sec:fad-half-lives}
 
-P2 bảo bạn nhìn các chu kì bán huỷ. Chúng ngắn dần với bậc không, giữ nguyên với bậc một, và gấp đôi với bậc hai. Một cặp chu kì bán huỷ có cho bạn biết hơn thế không? Hãy đặt $c = c_0/2$ vào định luật.
+P2 bảo bạn nhìn các chu kì bán huỷ. Chúng ngắn dần với bậc 0, giữ nguyên với bậc một, và gấp đôi với bậc hai. Một cặp chu kì bán huỷ có cho bạn biết hơn thế không? Hãy đặt $c = c_0/2$ vào định luật.
 
 ::: law law:fad-half-lives (Chu kì bán huỷ và lúc bắt đầu) {evidence=lab:fad-three-points lean="none: đặt một nửa vào định luật"}
 Với mọi bậc khác một,
@@ -127,7 +127,7 @@ $$ \frac{\mathrm{d}h}{\mathrm{d}t} = -\frac{f\,a}{A}\sqrt{2g}\;h^{1/2} = -k\,h^{
 Đây là @eq:fad-any-order với $n = \tfrac{1}{2}$, nên $\sqrt{h} = \sqrt{h_0} - \tfrac{1}{2}kt$.
 :::
 
-Căn bậc hai giảm theo một đường thẳng và về 0 ở thời điểm $T$. Sau một nửa thời gian ấy, căn bậc hai bằng một nửa của lúc đầu. Còn chính độ cao? Nó bằng *một phần tư*. Đó là câu trả lời cho phần dự đoán. Nếu bạn nói một nửa thì bạn đã nghĩ đến bậc không.
+Căn bậc hai giảm theo một đường thẳng và về 0 ở thời điểm $T$. Sau một nửa thời gian ấy, căn bậc hai bằng một nửa của lúc đầu. Còn chính độ cao? Nó bằng *một phần tư*. Đó là câu trả lời cho phần dự đoán. Nếu bạn nói một nửa thì bạn đã nghĩ đến bậc 0.
 
 ::: figure fig:fad-three-views-tank-and-gas {fig=p4-02-three-views-tank-and-gas width=1}
 Phía trên là cái chai ở năm bước thời gian bằng nhau: mức nước hạ ngày càng ít, và phần cuối chảy chậm. Phía dưới là độ cao và căn bậc hai của nó. Sau một nửa thời gian, còn lại một phần tư độ cao. Tính cho một cái chai lí tưởng.

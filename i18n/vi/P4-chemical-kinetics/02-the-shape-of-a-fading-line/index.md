@@ -28,7 +28,7 @@ Sau chương này bạn có thể:
 
 - viết ra nồng độ giảm như thế nào với mọi bậc, từ một định luật;
 - tìm bậc từ hai chu kì bán huỷ, và nói con số ấy chắc chắn đến đâu;
-- nói vì sao một phản ứng bậc không không giữ mãi bậc không;
+- nói vì sao một phản ứng bậc 0 không giữ mãi bậc 0;
 - lấy dư một chất tham gia, nói dư bao nhiêu thì đủ, và tìm lại hằng số thật;
 - xử lí hai chất tham gia khi không chất nào dư nhiều;
 - chọn giữa bốn cách tìm bậc, và nói mỗi cách thất bại ở đâu.

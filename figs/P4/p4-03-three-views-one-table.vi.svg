@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure p4-03-three-views-one-table from figs/P4/p4-03-three-views-one-table.py, function views; fig:hon-three-views -->
-<metadata id="m3-figure">{"name": "p4-03-three-views-one-table", "source": "figs/P4/p4-03-three-views-one-table.py", "function": "views", "labels": ["fig:hon-three-views"], "sha256": "fa27378eba01b2e89500a09f9b2832eb3026e563e55332d03e44e555e963e1d0", "kind": "story", "sidecar": "2ee252d4798f6aa3094024cf642b9b124d5e1d4bb0829c5a02562ee93c265a8d", "alt": "Three pictures. First: a glass bulb with a brown gas in warm water, joined to a gauge with a needle. Second: two circles with molecules, many blue ones at first and few later. Third: points on a curve that falls, with short gaps between points and curve and the law c equals c zero times e to the minus k t."}</metadata>
+<metadata id="m3-figure">{"name": "p4-03-three-views-one-table", "source": "figs/P4/p4-03-three-views-one-table.py", "function": "views", "labels": ["fig:hon-three-views"], "sha256": "fa27378eba01b2e89500a09f9b2832eb3026e563e55332d03e44e555e963e1d0", "kind": "story", "sidecar": "fc20f07d0cf0c66e23c777448e65ff2e7312c5979edb2a3a3048aa165c69e913", "alt": "Three pictures. First: a glass bulb with a brown gas in warm water, joined to a gauge with a needle. Second: two circles with molecules, many blue ones at first and few later. Third: points on a curve that falls, with short gaps between points and curve and the law c equals c zero times e to the minus k t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

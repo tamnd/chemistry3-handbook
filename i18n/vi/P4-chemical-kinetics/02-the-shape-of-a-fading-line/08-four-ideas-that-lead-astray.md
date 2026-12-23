@@ -21,7 +21,7 @@ Hai người viết cùng một phản ứng với những con số khác nhau. 
 ::: misconception mis:fad-one-half-life (Chất mất dần nào cũng có một chu kì bán huỷ)
 Một cái nhãn ghi: "chu kì bán huỷ 6 giờ". Sau 12 giờ còn lại một phần tư. Đúng không?
 
-Chỉ đúng với bậc một. Khi đó chu kì bán huỷ thuộc về chất ấy, và bạn được phép in nó lên nhãn. Với mọi bậc khác, nó còn thuộc về *lượng lúc đầu*. Với bậc không, chu kì thứ hai là 3 giờ, và sau 12 giờ không còn gì. Với bậc hai, chu kì thứ hai dài đến 12 giờ. Vậy một chu kì bán huỷ không kèm bậc hay lượng lúc đầu là một câu nói dở dang (@sec:fad-half-lives). Một nghiên cứu hỏi 44 sinh viên về chu kì bán huỷ của một phản ứng bậc không. Phần tóm tắt của nó viết rằng cách hiểu của họ về chu kì bán huỷ "dường như chỉ giới hạn ở các phản ứng mất dần theo bậc một" [@bain2018a]. Chúng tôi chỉ đọc phần tóm tắt.
+Chỉ đúng với bậc một. Khi đó chu kì bán huỷ thuộc về chất ấy, và bạn được phép in nó lên nhãn. Với mọi bậc khác, nó còn thuộc về *lượng lúc đầu*. Với bậc 0, chu kì thứ hai là 3 giờ, và sau 12 giờ không còn gì. Với bậc hai, chu kì thứ hai dài đến 12 giờ. Vậy một chu kì bán huỷ không kèm bậc hay lượng lúc đầu là một câu nói dở dang (@sec:fad-half-lives). Một nghiên cứu hỏi 44 sinh viên về chu kì bán huỷ của một phản ứng bậc 0. Phần tóm tắt của nó viết rằng cách hiểu của họ về chu kì bán huỷ "dường như chỉ giới hạn ở các phản ứng mất dần theo bậc một" [@bain2018a]. Chúng tôi chỉ đọc phần tóm tắt.
 :::
 
 ::: misconception mis:fad-bends-so-first (Nó uốn cong, nên nó có bậc một)
@@ -35,7 +35,7 @@ Ba đường cong uốn, với các bậc một phần hai, một và hai. Phía
 :::
 
 ::: misconception mis:fad-excess-is-zero-order (Dư, nên nó không phản ứng)
-"B dư rất nhiều, nên B không tham gia phản ứng." Hoặc: "Bậc theo B là không." Có câu nào đúng không?
+"B dư rất nhiều, nên B không tham gia phản ứng." Hoặc: "Bậc theo B bằng 0." Có câu nào đúng không?
 
 Không câu nào. Mỗi A mất đi thì một B cũng mất đi. Chỉ là B nhiều đến mức bạn không thấy điều đó. Và tốc độ vẫn có thể phụ thuộc mạnh vào B. Cho vào gấp đôi, và lần chạy có thể nhanh gấp đôi (@ex:fad-undo). Lượng dư không làm cho B hết quan trọng. Nó làm cho B *im lặng* (@sec:fad-excess-hides). (Chúng tôi không tìm thấy nghiên cứu nào về ý này.)
 :::

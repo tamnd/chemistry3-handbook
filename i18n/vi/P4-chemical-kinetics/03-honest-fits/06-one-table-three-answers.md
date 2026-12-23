@@ -66,6 +66,6 @@ Vậy độ trải của bốn mẩu giấy có hai phần. Từ 0,0900 đến 0
 Trong mọi phép khớp biết tôn trọng các điểm đầu, phần dư lớn nhất nằm ở phút 9, −0,8 mmHg. Độ tăng áp suất mà bài báo in cho thời điểm này khớp với 539,0 chứ không khớp với 539,8. Đó là một lỗi in, hoặc một sơ suất của các tác giả (@sec:the-pressure-of-1921). Bỏ điểm này đi thì $k$ dời từ 0,0914 xuống 0,0913. Một phép khớp tốt không treo vào một điểm duy nhất, và một người đọc giỏi thì dù sao cũng tìm ra điểm ấy.
 :::
 
-**Số liệu loại trừ được gì.** Bậc không và bậc hai, với một thừa số bốn mươi trong các phần dư. Một hằng số dưới 0,090 hoặc trên 0,094 mỗi phút cho cái bình này, chừng nào các cặp còn đúng.
+**Số liệu loại trừ được gì.** Bậc 0 và bậc hai, với một thừa số bốn mươi trong các phần dư. Một hằng số dưới 0,090 hoặc trên 0,094 mỗi phút cho cái bình này, chừng nào các cặp còn đúng.
 
 **Số liệu không nói được gì.** Giá trị cuối, tốt hơn mức khoảng nửa milimét. Và liệu một cái bình khác có cho cùng hằng số không. Muốn biết điều đó, bạn cần một cái bình khác.

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:when-less-does-not-matter
 1. Một phần tư. Trên một đường thẳng, phần tư nào cũng mất cùng một thời gian.
 2. $8/(2 + 8)$ = 80 phần trăm số túi đang bận. Bậc là phần còn lại, 0,2.
-3. Lần chạy A đứt như một sợi chỉ bị cắt: nó đợi một giai đoạn khác. Lần chạy B theo đường thẳng một lúc lâu rồi uốn ở gần chỗ cuối: một bề mặt đầy. Lần chạy C rời đường thẳng ngay sau lúc bắt đầu và chưa bao giờ có bậc không.
+3. Lần chạy A đứt như một sợi chỉ bị cắt: nó đợi một giai đoạn khác. Lần chạy B theo đường thẳng một lúc lâu rồi uốn ở gần chỗ cuối: một bề mặt đầy. Lần chạy C rời đường thẳng ngay sau lúc bắt đầu và chưa bao giờ có bậc 0.
 4. Chuyện gì đã xảy ra ở 60 phần trăm còn lại của đoạn đường? Các điểm nhảy bao nhiêu? Và một lần chạy thứ hai từ một nửa lượng lúc đầu có cùng độ dốc không?
 :::
 
@@ -67,7 +67,7 @@ Một, hai, ba phần hai, không.
 :::
 
 ::: solution exr:fad-down-to-one-percent
-Bậc không mất 5 phần trăm của lượng lúc đầu trong một phút, nên 99 phần trăm mất 19,8 phút. Bậc một cần $\log_2 100 = 6{,}64$ chu kì bán huỷ, 66 phút. Bậc hai cần 99 chu kì bán huỷ, vì $1/c$ phải tăng từ 1 đến 100, và cứ mỗi 10 phút nó tăng 1. Các tỉ số là 3,4 và 15. Một phản ứng bậc hai "xong một nửa" sau 10 phút vẫn có thể gây phiền cho bạn vào sáng hôm sau.
+Bậc 0 mất 5 phần trăm của lượng lúc đầu trong một phút, nên 99 phần trăm mất 19,8 phút. Bậc một cần $\log_2 100 = 6{,}64$ chu kì bán huỷ, 66 phút. Bậc hai cần 99 chu kì bán huỷ, vì $1/c$ phải tăng từ 1 đến 100, và cứ mỗi 10 phút nó tăng 1. Các tỉ số là 3,4 và 15. Một phản ứng bậc hai "xong một nửa" sau 10 phút vẫn có thể gây phiền cho bạn vào sáng hôm sau.
 :::
 
 ::: answer exr:fad-excess-of-eight
@@ -79,7 +79,7 @@ $m = 8$, nên $1/(2m)$ = 6 phần trăm. (Một lần chạy tính bằng máy c
 :::
 
 ::: answer exr:fad-half-empty-tank
-Một nửa sau 7,0 phút, một phần tư sau 12 phút. Người ấy đã tin vào bậc không.
+Một nửa sau 7,0 phút, một phần tư sau 12 phút. Người ấy đã tin vào bậc 0.
 :::
 
 ::: solution exr:fad-half-empty-tank
@@ -123,7 +123,7 @@ Các bậc 0, 3/2 và 2 đều vẫn có thể. Hãy đọc xem còn lại bao n
 ::: solution exr:fad-went-home-early
 Ở 40 phần trăm, khoảng cách lớn nhất đến bậc hai là 1,7 phần trăm, còn đến các bậc 0 và 3/2 thì nhỏ hơn. Tất cả những khoảng cách ấy ẩn trong 2 phần trăm. Vậy báo cáo này không có bậc nào.
 
-Hãy để lần chạy tiếp tục. Ghi thời gian của nửa đầu, rồi đọc tín hiệu ở hai lần thời gian ấy. Bậc không thì không còn gì, bậc một còn 25 phần trăm, bậc 3/2 còn 30 và bậc hai còn 33. Một số đọc đúng đến 2 phần trăm của lượng lúc đầu phân biệt chắc chắn được 25 với 33, và phân biệt được 25 với 30 nếu làm cẩn thận.
+Hãy để lần chạy tiếp tục. Ghi thời gian của nửa đầu, rồi đọc tín hiệu ở hai lần thời gian ấy. Bậc 0 thì không còn gì, bậc một còn 25 phần trăm, bậc 3/2 còn 30 và bậc hai còn 33. Một số đọc đúng đến 2 phần trăm của lượng lúc đầu phân biệt chắc chắn được 25 với 33, và phân biệt được 25 với 30 nếu làm cẩn thận.
 :::
 
 ::: answer exr:fad-one-and-a-half

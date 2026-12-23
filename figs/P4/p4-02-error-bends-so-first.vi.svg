@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.43pt" height="183.67pt" viewBox="0 0 374.43 183.67">
 <!-- figure p4-02-error-bends-so-first from figs/P4/p4-02-error-bends-so-first.py, function bends; fig:fad-error-bends-so-first -->
-<metadata id="m3-figure">{"name": "p4-02-error-bends-so-first", "source": "figs/P4/p4-02-error-bends-so-first.py", "function": "bends", "labels": ["fig:fad-error-bends-so-first"], "sha256": "2243fb9a4e69653ab6a4384ba5a5517b33c629139102abe6993c80d5a1eca851", "kind": "graph", "sidecar": "70a672c7237c838c55b68f09004305bd3e54445415f6c3b1929a9b004dcf4109", "alt": "Three falling curves that look alike at first sight. Below each lies a bar of three pieces, its first three half-lives. For the order one half the pieces get shorter, 1, 0.71 and 0.5. For the order one they are equal. For the order two they are 1, 2 and 4."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-error-bends-so-first", "source": "figs/P4/p4-02-error-bends-so-first.py", "function": "bends", "labels": ["fig:fad-error-bends-so-first"], "sha256": "2243fb9a4e69653ab6a4384ba5a5517b33c629139102abe6993c80d5a1eca851", "kind": "graph", "sidecar": "545a7f5dea488f6ca7b499073a2dd534b54c74adbadad019ece6dd3f1aa39261", "alt": "Three falling curves that look alike at first sight. Below each lies a bar of three pieces, its first three half-lives. For the order one half the pieces get shorter, 1, 0.71 and 0.5. For the order one they are equal. For the order two they are 1, 2 and 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

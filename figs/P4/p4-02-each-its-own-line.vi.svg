@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.36pt" height="151.27pt" viewBox="0 0 372.36 151.27">
 <!-- figure p4-02-each-its-own-line from figs/P4/p4-02-each-its-own-line.py, function own; fig:fad-each-its-own-line -->
-<metadata id="m3-figure">{"name": "p4-02-each-its-own-line", "source": "figs/P4/p4-02-each-its-own-line.py", "function": "own", "labels": ["fig:fad-each-its-own-line"], "sha256": "7b158668b705895531298124428e337eb1e1b7d4f8974222482ae70d160717e2", "kind": "graph", "sidecar": "0d74640dd1dd120f28ea7518a4401c4a229d1af1948b0ea7e8641ae5614ca6a1", "alt": "Four small graphs against the time in ticks. In the first, c itself falls on a line for order zero. In the second, the root of c falls on a line for order one half. In the third, the logarithm falls on a line for order one. In the fourth, one over c rises on a line for order two. In each graph the other three curves are drawn in grey, and they bend."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-each-its-own-line", "source": "figs/P4/p4-02-each-its-own-line.py", "function": "own", "labels": ["fig:fad-each-its-own-line"], "sha256": "7b158668b705895531298124428e337eb1e1b7d4f8974222482ae70d160717e2", "kind": "graph", "sidecar": "f669c3dfaa19f2ddcb62d1d677292db564288231d26c898caa754e1c34ffbe10", "alt": "Four small graphs against the time in ticks. In the first, c itself falls on a line for order zero. In the second, the root of c falls on a line for order one half. In the third, the logarithm falls on a line for order one. In the fourth, one over c rises on a line for order two. In each graph the other three curves are drawn in grey, and they bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -67,7 +67,7 @@ $$ u_z^2 = \alpha^2 u_a^2 + \beta^2 u_b^2 + 2\,\alpha\,\beta\,r\,u_a\,u_b. $$ {#
 :::
 
 ::: derivation der:hon-tied-numbers (Số hạng thứ ba từ đâu mà ra) {lean="none: bình phương của một tổng, và một trung bình"}
-Gọi sai số của $a$ là $\delta_a$ và của $b$ là $\delta_b$. Sai số của $z$ là $\alpha\delta_a + \beta\delta_b$. Bình phương của nó là $\alpha^2\delta_a^2 + \beta^2\delta_b^2 + 2\alpha\beta\,\delta_a\delta_b$. Bây giờ lấy trung bình qua nhiều lần lặp lại. Hai trung bình đầu là $u_a^2$ và $u_b^2$. Trung bình của $\delta_a\delta_b$ bằng không khi hai con số không biết gì về nhau. Khi chúng bị buộc vào nhau thì nó khác không, và ta gọi nó là $r\,u_a u_b$. Độ tương quan chính là như vậy.
+Gọi sai số của $a$ là $\delta_a$ và của $b$ là $\delta_b$. Sai số của $z$ là $\alpha\delta_a + \beta\delta_b$. Bình phương của nó là $\alpha^2\delta_a^2 + \beta^2\delta_b^2 + 2\alpha\beta\,\delta_a\delta_b$. Bây giờ lấy trung bình qua nhiều lần lặp lại. Hai trung bình đầu là $u_a^2$ và $u_b^2$. Trung bình của $\delta_a\delta_b$ bằng 0 khi hai con số không biết gì về nhau. Khi chúng bị buộc vào nhau thì nó khác không, và ta gọi nó là $r\,u_a u_b$. Độ tương quan chính là như vậy.
 :::
 
 Với $r = 0$ bạn có quy tắc của F3, ở đó các bình phương cộng lại. Khi có ràng buộc, quy tắc của F3 có thể sai theo cả hai hướng, và dấu của $r$ cho bạn biết là hướng nào.
@@ -118,7 +118,7 @@ Ta chỉ dùng phần đầu của lần chạy 26 và thả giá trị cuối r
 | 16 min | 76 % | 0,0941 ± 0,0011 | 327,1 ± 1,7 |
 | 38 min | 97 % | 0,0923 ± 0,0003 | 330,2 ± 0,3 |
 
-Ở giữa đường, hằng số có độ không đảm bảo đo 6 phần trăm và giá trị cuối có 14 mmHg. Khi giữ giá trị cuối ở 331,3, 8 phút đầu cho 0,0918 ± 0,0003, và trông tốt hơn nhiều. Nó chỉ tốt bằng giá trị cuối ấy mà thôi.
+Ở giữa đường, hằng số có độ không đảm bảo đo 6 phần trăm và giá trị cuối có 14 mmHg. Khi giữ giá trị cuối ở 331,3 thì 8 phút đầu cho 0,0918 ± 0,0003, và trông tốt hơn nhiều. Nó chỉ tốt bằng giá trị cuối ấy mà thôi.
 :::
 
 ::: figure fig:hon-too-short-with-free-end {fig=p4-03-too-short-with-free-end width=1}
