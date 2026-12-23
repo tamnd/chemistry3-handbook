@@ -53,6 +53,12 @@
     vi: sự ngưng tụ
   home: S2/06-the-crying-can
   prerequisites: [evaporation]
+- id: water-cycle
+  term:
+    en: water cycle
+    vi: vòng tuần hoàn của nước
+  home: S2/11-the-long-journey/01-round-and-round
+  prerequisites: [evaporation, melting, freezing, condensation]
 
 # S3 Mixing and Separating
 - id: mixture
