@@ -21,12 +21,12 @@ def f(c):
     assert round(dens * 1e-24) == 24 and round(100 * spread(1e-7), 2) == 0.64 and f"{spread(1e-2):.1e}" == "2.0e-10"
     f = pl.Frame(c, (-8.3, -1.6), (-10.6, 0), box=(1.7, 1.3, 10.4, 6.1))
     f.axes("", "", xticks=(-8, -7, -6, -5, -4, -3, -2), yticks=(-10, -8, -6, -4, -2, 0),
-           xticklabels=[r"10\,\mathrm{nm}", "", r"1\,\mathrm{\mu m}", "", "", r"1\,\mathrm{mm}", r"1\,\mathrm{cm}"],
+           xticklabels=[r"10\,\mathrm{nm}", "", r"1\,\text{µm}", "", "", r"1\,\mathrm{mm}", r"1\,\mathrm{cm}"],
            yticklabels=["10^{-10}", "10^{-8}", "10^{-6}", "10^{-4}", "10^{-2}", "1"], over=0.2)
     words(c, 6.05, 0.35, "edge of the cube")
     words(c, 1.7, 6.55, "relative spread of the number", pos="right")
     f.curve(lambda x: log(spread(10**x)) / log(10), -8.3, -1.8, color=FACTOR)
-    for e, s in ((-8, "24 molecules: 20 %"), (-7, "24 000 molecules: 0.6 %"), (-6, "24 million: 0.02 %")):
+    for e, s in ((-8, "24 molecules: 20 \\%"), (-7, "24 000 molecules: 0.6 \\%"), (-6, "24 million: 0.02 \\%")):
         y = log(spread(10.0**e)) / log(10)
         c.point(f(e, y), color=FACTOR, r=2.2)
         words(c, *(f(e, y) + (0.15, 0.12)), s, pos="right")

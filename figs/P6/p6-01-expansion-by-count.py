@@ -11,7 +11,7 @@ from chb.figlib import figure
             "three atoms.")
 def f(c):
     page(c, FULL, 2.6)
-    W, H = 1.12, 0.62
+    W, H = 1.24, 0.62
     words(c, 0.9, 6.2, "before")
     words(c, 7.4, 6.2, "after the wall is gone")
 
@@ -32,6 +32,6 @@ def f(c):
         c.arrow((1.75, y + H / 2), (2.45, y + H / 2), color=GREY)
         for k in range(2**n):
             state = [(k >> i) & 1 for i in range(n)]
-            small(2.8 + 1.28 * (k % 4) + (0 if n < 3 else 0), y + 0.4 - 0.8 * (k // 4) if n == 3 else y, names, state, False)
+            small(2.75 + 1.38 * (k % 4), y + 0.4 - 0.8 * (k // 4) if n == 3 else y, names, state, False)
         c.label((8.6, y + H / 2), {1: r"2\text{ ways}", 2: r"2\times2 = 4\text{ ways}", 3: r"2\times2\times2 = 8\text{ ways}"}[n], pos="right", color=MANY)
     words(c, 6.7, 0.35, "a, b, c: the names of the atoms", color=GREY)

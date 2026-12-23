@@ -30,5 +30,5 @@ def f(c):
                 (a, b), (d, e) = f(x - w / 2, 0), f(x + w / 2, h)
                 rect(c, a, b, d, e, color=None, fill=MANY, k=0.25, layer=FILL)
         words(c, 1.65 + 3.4 * i, 5.4, f"{n} dice" if n > 1 else "1 die")
-        words(c, 1.65 + 3.4 * i, 4.5, f"spread {want} %", color=FACTOR)
+        words(c, 1.65 + 3.4 * i, 4.5, f"spread {want} \\%", color=FACTOR)
     words(c, 6.7, 0.35, "mean of all dice")

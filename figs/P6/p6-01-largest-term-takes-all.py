@@ -12,7 +12,7 @@ def f(c):
     page(c, FULL, 2.6)
     f = pl.Frame(c, (1, 4), (60, 100), box=(1.5, 1.3, 11.6, 5.6))
     f.axes("", "", xticks=(1, 2, 3, 4), xticklabels=["10", "100", "1000", "10^4"], yticks=(60, 70, 80, 90, 100), over=0.2)
-    words(c, 1.5, 6.05, "logarithm of the largest term, in % of the whole", pos="right")
+    words(c, 1.5, 6.05, "logarithm of the largest term, in \\% of the whole", pos="right")
     words(c, 6.5, 0.35, "number of squares")
     xs = [1 + 3 * k / 120 for k in range(121)]
     low = [100 * (1 - log(10**x + 1) / (10**x * log(2))) for x in xs]
@@ -22,7 +22,7 @@ def f(c):
     c.segment(f(1, 100), f(4, 100), color=FACTOR, width=1.1)
     part = [100 * ln_ways(n // 2, n // 2) / (n * log(2)) for n in (10, 100, 1000, 10000)]
     assert [round(q, 1) for q in part[:3]] == [79.8, 96.3, 99.5] and round(part[3], 2) == 99.93, part
-    for x, q, s in zip((1, 2, 3, 4), part, ("79.8 %", "96.3 %", "99.5 %", "99.93 %")):
+    for x, q, s in zip((1, 2, 3, 4), part, ("79.8 \\%", "96.3 \\%", "99.5 \\%", "99.93 \\%")):
         c.point(f(x, q), color=MANY, r=2.5)
         pos = {1: "above right", 2: "left", 3: "below right", 4: "below left"}[x]
         words(c, *(f(x, q) + ((0, 0) if x < 3 else (0, -0.1))), s, pos=pos, gap=5, color=MANY)

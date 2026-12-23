@@ -28,6 +28,6 @@ def f(c):
                 rect(c, max(a, f(0, 0)[0]), b, min(d, f(100, 0)[0]), e, color=None, fill=MANY, k=0.25, layer=FILL)
         inside = sum(chance(n, k) for k in range(n + 1) if 45 * n <= 100 * k <= 55 * n)
         words(c, 1.65 + 3.4 * i, 5.4, f"{n} squares")
-        words(c, 2.0 + 3.4 * i, 4.35, {10: "25 %", 40: "57 %", 200: "86 %", 1000: "99.9 %"}[n], pos="right", color=FACTOR)
+        words(c, 2.0 + 3.4 * i, 4.35, {10: "25 \\%", 40: "57 \\%", 200: "86 \\%", 1000: "99.9 \\%"}[n], pos="right", color=FACTOR)
         assert abs(inside - {10: 0.246, 40: 0.570, 200: 0.863, 1000: 0.9986}[n]) < 0.001, (n, inside)
-    words(c, 6.7, 0.35, "share of marks / %")
+    words(c, 6.7, 0.35, "share of marks / \\%")
