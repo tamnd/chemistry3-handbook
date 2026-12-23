@@ -10,7 +10,7 @@ from chb.figlib import FULL, figure
 COLOURS = "real"
 KETTLE_AT, SIZE = (2.35, 1.0), 1.55
 CLOUD_AT, CLOUD = (7.15, 5.0), 1.18
-RINGS = ((6.12, 4.72, 0.72, (6.35, 3.2), "steam"), (8.65, 5.5, 1.5, (10.0, 3.2), "white cloud"), (12.1, 6.2, 0.8, (12.1, 4.75), "air"))
+RINGS = ((6.12, 4.72, 0.72, (6.35, 3.2), "steam"), (8.65, 5.5, 1.5, (10.0, 3.2), "white cloud"), (12.1, 6.2, 0.8, (12.0, 4.75), "air"))
 
 
 @figure("s2-05-spout-large", size=(FULL, 3.0), kind="drawing",
@@ -25,5 +25,5 @@ def spout_large(c):
         ring(c, (x, y), r)
         d = ((t[0] - x) ** 2 + (t[1] - y) ** 2) ** 0.5
         Art(c).stroke([(x + (t[0] - x) * r / d, y + (t[1] - y) * r / d), t], INK, 1.4, soft=False)
-        tag(Art(c), t, words)
+        tag(Art(c), t, words, 1.25)                    # room for the longer words of a translation
 
