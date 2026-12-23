@@ -26,7 +26,7 @@ def two_groups(c):
         for x, same in ((4.2, True), (10.0, False)):
             one = "down"                                       # corner 0 is a high one, so its lower place is outward
             two = one if same else "up"
-            draw_chair(c, (x, y), {0: {one: "R"}, j: {two: "R"}}, 0.85, colors=(UPRIGHT, OUTWARD))
+            draw_chair(c, (x, y), {0: {one: "R"}, j: {two: "R"}}, 0.85, reach=0.72, colors=(UPRIGHT, OUTWARD))
             upright = (two == "up") == high[j]
             assert TEXT[j, same] == ("one outward, one upright" if upright else "both outward")
-            words(c, x, y - 1.25, TEXT[j, same])
+            words(c, x, y - 1.32, TEXT[j, same])

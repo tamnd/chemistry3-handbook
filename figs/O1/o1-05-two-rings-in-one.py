@@ -34,10 +34,10 @@ def drawing(c, name, at, tilt, turn, scale):
 
 @figure("o1-05-two-rings-in-one", size=(FULL, H), aspect="auto", kind="structure",
         alt="Two molecules of two chairs that share one bond. In trans-decalin the two hydrogen atoms at the shared bond stand on opposite sides and the "
-            "molecule is flat and long. In cis-decalin they stand on one side and the two rings make an angle.")
+            "molecule is flat and long. In cis-decalin they stand on one side and the two rings make an angle, as a roof does.")
 def two_rings(c):
     page(c, FULL, H)
     drawing(c, "structures/decalin-trans.yaml", np.array([3.4, 2.9]), 16, 12, 0.95)
-    drawing(c, "structures/decalin-cis.yaml", np.array([10.1, 2.9]), 16, 12, 0.95)
+    drawing(c, "structures/decalin-cis.yaml", np.array([10.1, 2.8]), 28, 150, 0.95)
     words(c, 3.4, 0.45, r"\textit{trans}: no flip")
     words(c, 10.1, 0.45, r"\textit{cis}: both rings flip together")

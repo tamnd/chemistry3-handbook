@@ -5,7 +5,7 @@ from _o1_05r import GAUCHE, OUTWARD, UPRIGHT, draw_chair, page, words
 from chb.figlib import FULL, figure
 
 H = 3.3
-CHAIRS = (("trans", {0: {"down": "CH3"}, 1: {"up": "CH3"}}, 1), ("trans", {0: {"up": "CH3"}, 1: {"down": "CH3"}}, 4),
+CHAIRS = (("trans", {1: {"up": "CH3"}, 2: {"down": "CH3"}}, 1), ("trans", {1: {"down": "CH3"}, 2: {"up": "CH3"}}, 4),
           ("cis", {0: {"down": "CH3"}, 1: {"down": "CH3"}}, 3), ("cis", {0: {"up": "CH3"}, 1: {"up": "CH3"}}, 3))
 assert [round(n * GAUCHE, 1) for *_, n in CHAIRS] == [3.8, 15.2, 11.4, 11.4]
 

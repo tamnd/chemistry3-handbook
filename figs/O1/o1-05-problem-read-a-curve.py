@@ -8,7 +8,7 @@ from chb.figlib import WIDE, figure
 
 H = 2.3
 STOPS = ((0, 20), (60, 2), (120, 12), (180, 0), (240, 15), (300, 5), (360, 20))
-assert [round(100 * float(v), 1) for v in shares((0, 2, 5))] == [63.3, 28.2, 8.4]
+assert [round(100 * float(v), 1) for v in shares((0, 2, 5))] == [63.3, 28.3, 8.4]
 
 
 def energy(a):

@@ -31,5 +31,5 @@ def frozen(c):
     c.segment((4.1, 0.9), (4.1, 5.0), color="muted", width=0.7)
     for k, t in enumerate(TURNS):
         o = np.array([5.35 + 1.78 * (k % 5), 4.05 - 1.75 * (k // 5)])
-        c.path([o + 0.33 * q for q in flat(t, float(DRAW.uniform(-40, 40)))], color="ink", width=1.2)
+        c.path([o + 0.29 * q for q in flat(t, float(DRAW.uniform(-40, 40)))], color="ink", width=1.2)
     words(c, 8.9, 0.45, "ten molecules at one moment")

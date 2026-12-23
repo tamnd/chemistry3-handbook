@@ -69,7 +69,7 @@ But the measured strain of cyclopentane is only 27 kJ/mol. So it cannot be flat!
 The carbon atoms of cyclobutane and cyclopentane in space.
 :::
 
-The ring of five has five corners, and any of them can be the one that is up. The fold runs around the ring like a wave, and it never stops.
+The ring of five has five corners, and any of them can be the one that is up. The fold runs around the ring like a wave, and it never stops [@wikipediaringstrain2026].
 
 Does strain matter outside a table? It is energy that comes free when the ring opens. A ring of three opens in reactions that leave a ring of six untouched, and in a later chapter of this volume a ring of two carbon atoms and one oxygen atom lives from this.
 

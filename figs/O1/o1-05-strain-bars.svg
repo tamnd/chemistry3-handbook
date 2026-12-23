@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="165.67pt" viewBox="0 0 302.5 165.67">
-<!-- figure o1-05-strain-bars from figs/O1/o1-05-strain-bars.py, function strain_bars; no label -->
-<metadata id="m3-figure">{"name": "o1-05-strain-bars", "source": "figs/O1/o1-05-strain-bars.py", "function": "strain_bars", "labels": [], "sha256": "bb90b230278280a8288b931dc011e5173fc11666d37ffd6b3410bd886ed65110", "kind": "graph", "alt": "Bars of the strain for each CH2 group in kilojoules per mole: 38.5 for the ring of three, 27.4 for four, 5.4 for five, 0.2 for six, 3.9 for seven and 4.9 for eight."}</metadata>
+<!-- figure o1-05-strain-bars from figs/O1/o1-05-strain-bars.py, function strain_bars; fig:trn-strain-bars -->
+<metadata id="m3-figure">{"name": "o1-05-strain-bars", "source": "figs/O1/o1-05-strain-bars.py", "function": "strain_bars", "labels": ["fig:trn-strain-bars"], "sha256": "ff75a7fc1a88e51927dd060159c73ec2260d629ce9fbadf8fe1513192599247e", "kind": "graph", "alt": "Bars of the strain for each CH2 group in kilojoules per mole: 38.5 for the ring of three, 27.4 for four, 5.4 for five, 0.2 for six, 3.9 for seven and 4.9 for eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

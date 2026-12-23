@@ -24,8 +24,7 @@ def frame(c):
     edge = np.stack([q[:, 0], q[:, 2], -q[:, 1]], axis=1)
     if edge[27, 1] < edge[8:27, 1].mean():
         edge, q = edge * (-1, -1, 1), q * (-1, 1, -1)
-        edge, q = edge * (1, 1, 1), q
-    models.molecule(c, mol, 0, 6, 0.55, (6.7, 5.5), hydrogens=False, xyz=edge)
-    models.molecule(c, mol, 0, 0, 0.55, (6.7, 2.3), hydrogens=False, xyz=q)
-    words(c, 1.0, 6.5, "from the edge")
-    words(c, 1.0, 3.7, "from the face")
+    models.molecule(c, mol, 0, 6, 0.53, (7.1, 5.5), hydrogens=False, xyz=edge)
+    models.molecule(c, mol, 0, 0, 0.53, (7.1, 2.3), hydrogens=False, xyz=q)
+    words(c, 1.4, 6.5, "from the edge")
+    words(c, 1.4, 3.7, "from the face")

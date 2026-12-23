@@ -64,7 +64,7 @@ Nature uses this lock. Cholesterol, in @fig:trn-cholesterol, has four rings in a
 The carbon and oxygen atoms of cholesterol, with the hydrogens left out. The chain at one end turns, and the four rings do not.
 :::
 
-So a molecule is as stiff as its rings make it. When chemists build a medicine that must fit into a protein, they often add a ring for this reason. The right shape is then one of a few, and not one of thousands.
+So a molecule is as stiff as its rings make it. Chemists who build a medicine that must fit into a protein can add a ring for this reason. The right shape is then one of a few, and not one of thousands.
 
 ::: check chk:trn-lock
 1. Two methyl groups stand in 1,3 on a ring and are *cis*. Can both be outward at the same time? Count the steps.
@@ -74,5 +74,5 @@ So a molecule is as stiff as its rings make it. When chemists build a medicine t
 :::
 
 ::: figure fig:trn-check-lock {fig=o1-05-check-lock-or-flip width=1}
-Three molecules with rings of six. In B and C wedges show the sides of the two hydrogens where the rings meet.
+Three molecules with rings of six. In B and C a full wedge comes toward you and a broken one goes away from you.
 :::

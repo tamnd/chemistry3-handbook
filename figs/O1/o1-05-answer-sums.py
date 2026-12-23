@@ -8,7 +8,7 @@ HIGH = 3.4
 FRONT, BACK = (CH3, CH3, H), (CH3, H, H)
 HILLS = [hidden_pairs(FRONT, BACK, k)[1] for k in range(3)]
 VALLEYS = [2 * GAUCHE, GAUCHE, GAUCHE]                    # at 60, 180 and 300 degrees: the gauche pairs of CH3 and CH3
-assert [round(v, 1) for v in HILLS] == [20.8, 20.8, 17.8]
+assert [round(v + 1e-9, 1) for v in HILLS] == [20.8, 20.8, 17.8]
 
 
 @figure("o1-05-answer-sums", size=(FULL, HIGH), aspect="auto", kind="drawing",
@@ -21,4 +21,4 @@ def answer_sums(c):
         angle = 120 * (k % 3) + (60 if k > 2 else 0)
         value = VALLEYS[k % 3] if k > 2 else HILLS[k % 3]
         circle(c, (x, y), FRONT, BACK, angle, 0.55, 1.2)
-        words(c, x, y - 1.95, rf"${angle}^\circ$: {value:.1f}")
+        words(c, x, y - 1.95, rf"${angle}^\circ$: {value + 1e-9:.1f}")
