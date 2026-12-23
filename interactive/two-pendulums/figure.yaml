@@ -8,18 +8,18 @@ inputs:
     step: 0.1
     start: 0
   - key: start
-    label: {en: "Start: 1 only the first, 2 side by side, 3 against each other", vi: "Lúc đầu: 1 chỉ con lắc thứ nhất, 2 cùng phía, 3 ngược phía"}
+    label: {en: "Start: 1 only the first, 2 side by side, 3 against each other", vi: "Lúc đầu: 1 chỉ con lắc thứ nhất, 2 cùng chiều, 3 ngược chiều"}
     min: 1
     max: 3
     step: 1
     start: 1
 readout:
   - key: first
-    label: {en: "Size of the swing, first pendulum", vi: "Biên độ của con lắc thứ nhất"}
+    label: {en: "Size of the swing, first pendulum", vi: "Độ rộng dao động của con lắc thứ nhất"}
     unit: "cm"
     digits: 1
   - key: second
-    label: {en: "Size of the swing, second pendulum", vi: "Biên độ của con lắc thứ hai"}
+    label: {en: "Size of the swing, second pendulum", vi: "Độ rộng dao động của con lắc thứ hai"}
     unit: "cm"
     digits: 1
 say:
@@ -28,13 +28,13 @@ say:
     vi: "Gần như toàn bộ chuyển động nằm ở con lắc thứ nhất."
   second:
     en: "Nearly all of the motion is in the second pendulum. The two modes are half a swing apart."
-    vi: "Gần như toàn bộ chuyển động nằm ở con lắc thứ hai. Hai mode lệch nhau nửa dao động."
+    vi: "Gần như toàn bộ chuyển động nằm ở con lắc thứ hai. Hai mode lệch nhau nửa lần dao động."
   both:
     en: "Both pendulums swing. The motion is on its way from one to the other."
     vi: "Cả hai con lắc đều dao động. Chuyển động đang đi từ con lắc này sang con lắc kia."
   mode:
     en: "This start is one mode by itself. The two swings keep their size, and nothing is exchanged."
-    vi: "Cách bắt đầu này chỉ là một mode. Hai dao động giữ nguyên biên độ và không có gì được trao đổi."
+    vi: "Điểm xuất phát này tự nó là một mode. Hai dao động vẫn rộng như cũ, và không có gì được trao đổi."
 checks:
   - in: {time: 0, start: 1}
     out: {first: 6, second: 0, say: first}

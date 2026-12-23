@@ -1,0 +1,9 @@
+key: nistwebbook2026f
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Propane, gas phase ion energetics data"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C74986&Units=SI&Mask=20
+accessed: 2026-12-23
+open: true
+note: "The ionization energy of propane, 10.94 eV with an uncertainty of 0.05 eV. The year is the year of reading."

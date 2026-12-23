@@ -1,0 +1,12 @@
+key: milosevic2016
+type: preprint
+authors: [M. Z. Milošević, N. S. Simonović]
+title: "Over-the-barrier electron detachment in the hydrogen negative ion"
+year: 2016
+arxiv: "1602.00275"
+url: https://arxiv.org/abs/1602.00275
+open: true
+accessed: 2026-12-23
+note: Read as text. It says that the bound hydrogen ion with two electrons was proposed by Bethe in 1929, that one function with one size gives no bound ion while it does for He, Li+ and Be2+, that the function of Chandrasekhar with the two sizes 1.03925 and 0.28309 binds, that the binding energy is 0.7542 eV, and that this ion has one bound state only.
+uses:
+  Q1/08: The binding energy of the hydrogen ion with two electrons, and a check of our two sizes.
