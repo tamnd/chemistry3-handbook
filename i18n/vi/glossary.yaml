@@ -4394,3 +4394,13 @@ entries:
     home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: Hückel's rule
+    vi: quy tắc Hückel
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pairing rule
+    vi: quy tắc ghép cặp
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
