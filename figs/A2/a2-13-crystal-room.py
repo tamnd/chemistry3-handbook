@@ -33,7 +33,7 @@ def crystal_room(c):
     for up in (0.75, 0.4, -0.45, -0.8):
         c.segment((4.45, y), (7.32, y + up), color=INFRARED, width=0.7, dash="dotted")
     c.text((4.9, 0.8), STRUT + "cabinet with doors of glass")
-    for x, on in ((1.6, True), (2.3, False)):
+    for x, on in ((1.6, True), (2.3, True)):
         c.circle((x, 6.68), 0.2, color="ink", width=0.9, fill=INFRARED if on else "white")
     c.text((2.7, 6.75), STRUT + "lamps: X-rays, shutter", pos="right", gap=0)
     c.rounded_rect(11.2, 0.35, 13.1, 6.0, 0.05, color="ink", width=1.1, fill="white")
