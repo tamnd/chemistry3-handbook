@@ -15,7 +15,7 @@ def pair(c):
     page(c, FULL, H)
     y = 2.75
     for x, n, r, formula, name, does, colour in (
-            (2.3, 0, 0.0, r"\mathrm{H^+}", "proton", "takes a pair", OUT), (6.73, 1, 0.62, r"\mathrm{H^\bullet}", "hydrogen atom", "wants one more", GREY),
+            (2.3, 0, 0.0, r"\mathrm{H^+}", "proton", "takes a pair", OUT), (6.73, 1, 0.62, r"\mathrm{H^\bullet}", "hydrogen atom", "has one electron", GREY),
             (11.15, 2, 0.95, r"\mathrm{H^-}", "hydride", "brings its pair", IN)):
         if r:
             c.circle((x, y), r, color=colour, width=0.8, fill=tint(colour, 0.82))

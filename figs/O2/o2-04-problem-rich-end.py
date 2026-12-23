@@ -45,4 +45,6 @@ def rich(c):
             c.label((x - 0.6, y + 0.3), r"\scriptstyle -", pos="center")
             c.label((x + 0.75, y), r"\mathrm{PPh_3}", pos="center")
             c.label((x + 0.53, y + 0.3), r"\scriptstyle +", pos="center")
-        c.circle(p, 0.47 if kind in ("mg", "br", "yl") else 0.27, color="#86198F", width=1.4)
+        if kind in ("mg", "br"):
+            p = (p[0] - 0.17, p[1])     # the ring stands round H3C and not round C
+        c.circle(p, {"mg": 0.42, "br": 0.42, "yl": 0.47}.get(kind, 0.27), color="#86198F", width=1.4)
