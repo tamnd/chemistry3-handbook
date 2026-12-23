@@ -1,0 +1,2 @@
+- Added: The working plan of volume S2, Water, Ice and Steam, with eleven chapters, eleven home labs and the rules for ice, the freezer and hand-warm water.
+- Changed: Chapter 7 of S2 is Rain in a Box. The plastic bag, the glove as an ice mould, the coin and the soap are out of its labs.
