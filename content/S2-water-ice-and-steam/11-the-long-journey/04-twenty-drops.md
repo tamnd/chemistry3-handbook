@@ -15,7 +15,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
 - **Stay:** you play too, and you are in arm's reach from the first card to the last. No child under six is in the room.
 - **The scissors:** cut the drops and the cards before the child comes. Then put the scissors away, because the child must not reach them.
-- **The drops:** make each drop as large as a playing card, and no smaller, because a small piece of paper can stop the breath. No paper goes into the mouth.
+- **The drops:** make each drop and each card as large as a playing card, and no smaller, because a small piece of paper can stop the breath. No paper goes into the mouth.
 - **The floor:** play on a table and pick up each paper that falls at once, because a person can slip on it.
 - **No water:** the game needs none. The drops are only of paper.
 - **Safety glasses:** nobody needs them, because nothing splashes and nothing breaks.

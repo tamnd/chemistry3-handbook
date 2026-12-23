@@ -11,7 +11,7 @@ COLOURS = "real"
 @figure("s2-11-lab-game-steps", size=(FULL, 2.4), kind="drawing",
         alt="Four pictures of one round. One: a pile of cards with their faces down, and beside it a card with the word evaporate. Two: four drops go "
             "along an arrow from the sheet with the word sea to the sheet with the word air. Three: one drop goes from the sheet with the word river to "
-            "the sheet with the word sea. Four: Mai counts all the drops with her finger.")
+            "the sheet with the word sea. Four: Mai counts all the drops with her finger, and the hand of a grown-up helps her from the side.")
 def lab_game_steps(c):
     page(c, FULL, 2.4)
     def behind(k, b):
@@ -45,3 +45,5 @@ def lab_game_steps(c):
         drop(Art(c), (x - 0.95 + 0.6 * (j % 4) + 0.12 * (j // 4), y + 1.78 - 0.4 * (j // 4)), 0.16, "#8CC8E8", "#1F557D")
     p = hold[0]
     _s1._arm(p, "mai", (0.72, 3.62), ((x + 0.35 - p.at[0]) / p.s, (y + 2.0 - p.at[1]) / p.s), 1)
+    g = Art(c, (b[2] - 0.19, y + 0.6), 0.66)
+    _s1._arm(g, "grandfather", (0.0, 0.0), (-0.85, 0.6), 1)

@@ -29,7 +29,7 @@ Old oil and wet wipes block the pipes. They go into the bin.
 Paint, old medicine and batteries go to a place that collects them. A grown-up takes them there.
 
 ::: note {for=parents}
-Ask: Who cleans our water? Do not say: Rain is clean, so you can drink it. The adult does the work with these things, and the child only points at the picture. Let old oil get cold first, because hot oil burns, and close it in a box for the bin. What goes into the bin and what goes to a collection point is different from town to town, so ask your town.
+Ask: Who cleans our water? Do not say: Rain is clean, so you can drink it. The adult does the work with these things, and the child only points at the picture. Until you take them away, old medicine, batteries and paint stand high up and locked, where no child reaches them. A child who swallowed medicine, paint or a battery needs help at once: call the poison centre or the emergency number, and do not make the child vomit [@poisoncontrolfirstaid2026]. A small round battery can do severe damage in two hours [@poisoncontrolbattery2026]. Let old oil get cold first, because hot oil burns, and close it in a box for the bin. What goes into the bin and what goes to a collection point is different from town to town, so ask your town.
 :::
 
 ::: check chk:keep-it-clean

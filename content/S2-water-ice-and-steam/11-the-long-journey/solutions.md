@@ -39,7 +39,7 @@ Three. You see ten in the sea, four in the cloud and three on the hill. That is 
 :::
 
 ::: solution exr:jrn-tap-or-bin
-The drain: the rest of a glass of water, and the water from washing hands. The bin: a wet wipe and old oil that is cold. The place that collects things: a battery and a pot of paint. A grown-up takes them there.
+The drain: the rest of a glass of water, and the water from washing hands. The bin: a wet wipe and old oil that is cold. The place that collects things: a battery and a pot of paint. You only point. A grown-up takes them there.
 :::
 
 ::: solution exr:jrn-true-or-silly
