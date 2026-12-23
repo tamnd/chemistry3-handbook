@@ -73,7 +73,7 @@ $$ Z_\mathrm{eff} \approx n\sqrt{\frac{E_\mathrm{i}}{\qty{13.6}{eV}}}. $$ {#eq:p
 
 ::: example ex:pul-sodium-potassium (Sodium against potassium)
 The prices are 5.139 eV for the 3s electron of sodium and 4.341 eV for the 4s electron of potassium. With 13.606 eV for hydrogen,
-$$ \begin{aligned} \text{Na:}\quad Z_\mathrm{eff} &= 3 \times \sqrt{\frac{5.139}{13.606}} = 1.84, \\ \text{K:}\quad Z_\mathrm{eff} &= 4 \times \sqrt{\frac{4.341}{13.606}} = 2.26. \end{aligned} $$
+$$ \begin{aligned} \text{Na:}\quad Z_\mathrm{eff} &= 3 \times \sqrt{\frac{\qty{5.139}{}}{\qty{13.606}{}}} = \qty{1.84}{}, \\ \text{K:}\quad Z_\mathrm{eff} &= 4 \times \sqrt{\frac{\qty{4.341}{}}{\qty{13.606}{}}} = \qty{2.26}{}. \end{aligned} $$
 
 So more of the pull is left in potassium, as you might expect from the larger nucleus. But look how little it is. Eight protons came in, and eight electrons came with them. Of the eight new protons, 7.6 are hidden and 0.4 are left over.
 
@@ -122,16 +122,16 @@ Between the two electrons in 1s the number is 0.30. You see the two rules for sh
 
 ::: example ex:pul-slater (Four atoms by the rules)
 *Sodium*, 2 and 8 and 1. The outer electron has nobody in its own shell:
-$$ \sigma = 8 \times 0.85 + 2 \times 1.00 = 8.80, \qquad Z_\mathrm{eff} = 11 - 8.80 = 2.20. $$
+$$ \sigma = 8 \times \qty{0.85}{} + 2 \times \qty{1.00}{} = \qty{8.80}{}, \qquad Z_\mathrm{eff} = 11 - \qty{8.80}{} = \qty{2.20}{}. $$
 
 *Magnesium*, 2 and 8 and 2. One more proton pulls, and one more electron stands in the same shell:
-$$ \sigma = 1 \times 0.35 + 8.80 = 9.15, \qquad Z_\mathrm{eff} = 12 - 9.15 = 2.85. $$
+$$ \sigma = 1 \times \qty{0.35}{} + \qty{8.80}{} = \qty{9.15}{}, \qquad Z_\mathrm{eff} = 12 - \qty{9.15}{} = \qty{2.85}{}. $$
 
 *Chlorine*, 2 and 8 and 7. The staircase of @fig:pul-slater-steps shows the sum:
-$$ \sigma = 6 \times 0.35 + 8.80 = 10.90, \qquad Z_\mathrm{eff} = 17 - 10.90 = 6.10. $$
+$$ \sigma = 6 \times \qty{0.35}{} + \qty{8.80}{} = \qty{10.90}{}, \qquad Z_\mathrm{eff} = 17 - \qty{10.90}{} = \qty{6.10}{}. $$
 
 *Potassium*, 2 and 8 and 8 and 1:
-$$ \sigma = 8 \times 0.85 + 10 \times 1.00 = 16.80, \qquad Z_\mathrm{eff} = 19 - 16.80 = 2.20. $$
+$$ \sigma = 8 \times \qty{0.85}{} + 10 \times \qty{1.00}{} = \qty{16.80}{}, \qquad Z_\mathrm{eff} = 19 - \qty{16.80}{} = \qty{2.20}{}. $$
 :::
 
 ::: figure fig:pul-slater-steps {fig=p1-08-slater-steps width=1}
@@ -180,7 +180,7 @@ The effective charge of the outer electron in two ways: from the measured price 
 They answer different questions. The rules tell how strongly the nucleus pulls on an electron *while it lives in the atom*. The price tells what you pay when it *leaves*. And when it leaves, the others do not sit still.
 
 Follow the money in chlorine, with @fig:pul-relaxation-bill. Held by a charge of 6.10, an outer electron would cost $13.6 \times 6.10^2/9 = 56$ eV. But the six others in its shell lose a neighbour that pushed them. For each of them $Z_\mathrm{eff}$ grows by 0.35, to 6.45. So each sinks deeper by $13.6 \times (6.45^2 - 6.10^2)/9 = 6.6$ eV, and the atom gets this energy back. The bill is
-$$ 56 - 6 \times 6.6 = 16\ \text{eV}. $$
+$$ 56 - 6 \times \qty{6.6}{} = 16\ \text{eV}. $$
 The measured value is 13 eV. A set of rules with three numbers in it comes within a quarter of the truth, and it explains why the two roads part. In sodium nobody else is in the outer shell, so nobody sinks, and the roads stay together.
 
 ::: figure fig:pul-relaxation-bill {fig=p1-08-relaxation-bill width=1}

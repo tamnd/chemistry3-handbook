@@ -37,7 +37,7 @@ def blanks(c):
     c.text(f(4.8, AT - MEAN[6] - 0.045), "measured later", pos="center", color=PUSH, size="footnotesize")
     c.text(f(0.55, -0.375), "(a)", pos="right", gap=0)
     g = ph.Frame(c, (1.5, 7.9), (2.5, 10), box=(6.6, 0, 11.6, 4.6))
-    g.axes("row", r"E_\mathrm{i}", "", "eV", xticks=range(2, 8), yticks=(3, 5, 7, 9), grid=False)
+    g.axes(r"\text{row}", r"E_\mathrm{i}", "", "eV", xticks=range(2, 8), yticks=(3, 5, 7, 9), grid=False)
     c.polygon([g(6.8, LOW), g(7.2, LOW), g(7.2, HIGH), g(6.8, HIGH)], fill=tint(LEFT, 0.55), color=LEFT, width=0.6)
     for es, colour, name, at in ((ONE, LEFT, "group 1", (2.3, 4.25)), (TWO, PULL, "group 2", (3.2, 8.3))):
         xs = tuple(range(2, 2 + len(es)))

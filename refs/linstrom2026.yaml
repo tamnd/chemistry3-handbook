@@ -18,5 +18,7 @@ uses:
   P1/11: The boiling temperatures of methane, water, hydrogen sulfide and carbon disulfide, and the equations of Antoine for ammonia (Stull 1947) and solid carbon dioxide (Giauque and Egan 1937).
   P1/12: The bond lengths of O2, H2 and the ion H2+, the energy to break H2 (36118.1 per centimetre) and the ionization energies of H and H2, from which the bond of H2+ follows as 2.65 eV.
   P1/14: The equations of Antoine for bromine and iodine (Stull 1947), which give their boiling points.
+  P3/10: The constants of Henry's law at 298 K for carbon dioxide (0.035 mol for a kilogram and one bar, 2400 K), oxygen (0.0013, 1700 K) and nitrogen (0.00065, 1300 K), and the vapour pressure of water. Read on 2026-12-23.
+  S14/01: The length, the depth and the swinging of the chlorine molecule and of the molecules in the problems, and the energy to break the ion H2+, 2.65 eV.
   S14/02: The temperature at which the table of liquid potassium fluoride starts, 1131 K. Read on 2026-12-23.
   S14/04: The heat of formation of diazene as a gas, 212.97 kJ/mol (Chase 1998, reviewed in 1965). Read on 2026-12-23.
