@@ -7,3 +7,5 @@ url: https://www.epa.gov/indoor-air-quality-iaq/carbon-monoxides-impact-indoor-a
 accessed: 2026-12-23
 open: true
 note: Last updated on 15 July 2026. No colour, no smell, can kill before one is aware of it; no car idles in a garage; no generator runs in a home or garage, even with open doors and windows.
+uses:
+  P3/12: "Carbon monoxide has no smell and kills; the warning at its first mention."
