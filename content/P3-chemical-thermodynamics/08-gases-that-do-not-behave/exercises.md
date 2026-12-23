@@ -67,7 +67,7 @@ For @exr:fug-b-from-slopes. Nitrogen at low pressure [@nistgas2026].
 :::
 
 ::: exercise exr:fug-how-close {level=2 kind=estimation}
-How far apart are the molecules of nitrogen at 25 °C, on average, at 1 bar and at 100 bar? The molar volume at 100 bar is 0.249 L/mol. Give each molecule a small cube of its own and take the edge. Compare with $\sigma = 0.37$ nm from @fig:fug-pair. Why is @eq:fug-virial-p with $B$ still good at 100 bar?
+How far apart are the molecules of nitrogen at 25 °C, on average, at 1 bar and at 100 bar? The molar volume at 100 bar is 0.249 L/mol. Give each molecule a small cube of its own and take the edge. Compare with $\sigma = 0.37$ nm from @fig:fug-pair. At 100 bar @eq:fug-virial-p gives 0.981 for $pV_\mathrm{m}/(RT)$, and the tables have 1.004. Which meetings of molecules does the short formula leave out?
 :::
 
 ::: exercise exr:fug-one-more-condition {level=2 kind=derivation}
