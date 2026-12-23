@@ -1,0 +1,42 @@
+# P3, chapter 1. Three gases in bulbs, boiling water and the triple point of water. The still picture is
+# figs/P3/p3-01-gas-line-to-zero.py. The lines are the straight lines through the points of data/P3/gas-thermometer (NIST Fluid
+# Properties): 1.36595 at density zero, and slopes of -0.0006, 0.0226 and 0.1076 for each mol/L.
+inputs:
+  - key: rho
+    label: {en: "Density of the gas in the bulb", vi: "Mật độ khí trong bầu"}
+    unit: "mol/L"
+    min: 0
+    max: 0.04
+    step: 0.002
+    start: 0.04
+readout:
+  - key: he
+    label: {en: "Boiling water by helium", vi: "Nước sôi theo heli"}
+    unit: "K"
+    digits: 2
+  - key: n2
+    label: {en: "Boiling water by nitrogen", vi: "Nước sôi theo nitơ"}
+    unit: "K"
+    digits: 2
+  - key: co2
+    label: {en: "Boiling water by carbon dioxide", vi: "Nước sôi theo cacbon đioxit"}
+    unit: "K"
+    digits: 2
+say:
+  apart:
+    en: "The three gases give three temperatures for the same bath. Make the gas thinner."
+    vi: "Ba khí cho ba nhiệt độ khác nhau của cùng một bể. Hãy làm khí loãng hơn."
+  near:
+    en: "The three numbers come together. The gas matters less and less."
+    vi: "Ba con số tiến lại gần nhau. Loại khí ngày càng ít quan trọng."
+  zero:
+    en: "At density zero no gas is left, and no gauge reads anything. The lines get there, and all three say 373.12 K."
+    vi: "Ở mật độ bằng không thì không còn khí, và áp kế không đo được gì. Các đường thẳng thì tới được đó, và cả ba cho 373,12 K."
+# By hand: 1.36595 x 273.16 K = 373.12 K. Carbon dioxide at 0.04 mol/L: 1.36595 + 0.04 x 0.1076 = 1.37025, times 273.16 K is 374.30 K.
+checks:
+  - in: {rho: 0.04}
+    out: {he: 373.1163461600, n2: 373.3698386400, co2: 374.2985826400, say: apart}
+  - in: {rho: 0.02}
+    out: {he: 373.1196240800, n2: 373.2463703200, co2: 373.7107423200, say: near}
+  - in: {rho: 0}
+    out: {he: 373.1229020000, n2: 373.1229020000, co2: 373.1229020000, say: zero}

@@ -76,9 +76,13 @@ Not all of the sheet is right. Some elements stand in a wrong line, and beside s
 
 What do you know about a card that is not there? You know its neighbours. Left and right they stand in the same row, and above and below they are of the same family. The missing card should be something in the middle.
 
-Before you trust such a method, try it on a card that you *have*. Mendeleev did this with selenium [@mendeleev1897]. Its four neighbours are sulfur above, tellurium below, arsenic on the left and bromine on the right. With his masses of that time the mean is
+Before you trust such a method, try it on a card that you *have*. Mendeleev did this with selenium [@mendeleev1897], as in @fig:men-try-it-on-selenium. Its four neighbours are sulfur above, tellurium below, arsenic on the left and bromine on the right. With his masses of that time the mean is
 
 $$ \frac{32 + 125 + 75 + 80}{4} = 78. $$
+
+::: figure fig:men-try-it-on-selenium {fig=s13-08-try-it-on-selenium width=1}
+Cover a card that you know, guess it from its four neighbours, and turn it over. The masses are the ones that Mendeleev used.
+:::
 
 Selenium has 79. "Near to the truth", he wrote. So the method works on a known card, and now it may speak about an unknown one.
 

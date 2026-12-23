@@ -86,7 +86,11 @@ All four samples of two in the world of 0 and 1. The true mean square is one qua
 
 Look at the sample 00. It says that nothing scatters at all, and in this world it turns up one time in four. A single small sample can be far off, whatever you divide by. The promise of $N - 1$ holds only on the average over many samples, and it holds for $s^2$.
 
-A small world is an example and not a proof. The result is true for each number $N$ and each kind of scatter, as long as one reading does not know of the other. A problem at the end of the chapter does the same in the next larger world. The thought behind the general proof is short. The $N$ distances add to zero, by @eq:sca-sum-of-distances. When you know $N - 1$ of them, you know the last one too. So only $N - 1$ of them bring something new, and one reading has been spent on finding the mean.
+A small world is an example and not a proof. The result is true for each number $N$ and each kind of scatter, as long as one reading does not know of the other. A problem at the end of the chapter does the same in the next larger world. The thought behind the general proof is short. The $N$ distances add to zero, by @eq:sca-sum-of-distances. When you know $N - 1$ of them, you know the last one too (@fig:sca-last-distance). So only $N - 1$ of them bring something new, and one reading has been spent on finding the mean.
+
+::: figure fig:sca-last-distance {fig=f3-03-last-distance width=0.8}
+The five distances of @fig:sca-distances, one after the other. The first four can be anything. The fifth has to close the way back to zero. Data: [@youden1984, Table 6].
+:::
 
 This also says what you can learn from a single reading. With $N = 1$ the formula asks for 0 divided by 0, and it gives no answer. One reading tells you nothing about its own scatter.
 

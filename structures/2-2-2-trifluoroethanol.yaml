@@ -1,0 +1,7 @@
+id: 2-2-2-trifluoroethanol
+name: 2,2,2-trifluoroethanol
+formula: C2H3F3O
+charge: 0
+smiles: "OCC(F)(F)F"
+pairs: [2, 0, 0, 3, 3, 3]
+layout: {by: hand, xy: [[-1.732, -0.5], [-0.866, 0], [0, -0.5], [0.866, -1], [0.5, 0.366], [-0.5, -1.366]]}
