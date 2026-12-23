@@ -1,0 +1,4 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.4.
+- Added: Lean boxes in F1 for the best angle of four bonds (Section 8.2), the dihedral angle (Section 8.3), the volume of a leaning box (Section 8.4) and the sign of a hand (Section 8.5).
+- Added: Lean boxes in F1 for the tangent (Section 12.1), the Morse curve and the sums of a series (Section 12.2), the short formula of a weak acid and its steps (Section 12.3) and the quadratic formula without a subtraction (Section 12.4).
+- Changed: Seven derivations of F1 Chapters 8 and 12 say why they have no Lean proof.

@@ -1,2 +1,0 @@
-- Added: Chapter 2 of F4, "Symbols and Formulas", in Vietnamese, with the Vietnamese labels of 42 figures.
-- Fixed: Chapter 2 of F4 said that the bars with the masses in the figure of glucose and aspirin stand on the left. They stand above the bars with the numbers of atoms.
