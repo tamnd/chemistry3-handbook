@@ -51,7 +51,11 @@ $$ s_\mathrm{R} = \sqrt{762 + 41.5} = 28.4\ \text{mg/kg}. $$
 Does it make sense? The long arrow is four times as long as the short one, as in the picture. Now look at the squares. Of 803 in $s_\mathrm{R}^2$, 762 come from the laboratories. That is 95 percent.
 :::
 
-What if every laboratory had made 100 repeats, and not three? Then the 14 that we took off would shrink to 0.4, and the means would still scatter by 27.6. For the common value of the trial, more repeats in the same houses are nearly useless. More houses help.
+What if every laboratory had made 100 repeats, and not three? Then the 14 that we took off would shrink to 0.4, and the means would still scatter by 27.6. For the common value of the trial, more repeats in the same houses are nearly useless. More houses help (@fig:man-more-repeats-or-more-houses).
+
+::: figure fig:man-more-repeats-or-more-houses {fig=f3-11-more-repeats-or-more-houses width=1}
+The uncertainty of the common value, computed from the two parts of @ex:man-iodine. Open circles: nine laboratories with one, two, three and more results each. Full dots: one result from each of 9, 18, 27 and more laboratories.
+:::
 
 @fig:man-two-sliders lets you set the two parts yourself.
 
