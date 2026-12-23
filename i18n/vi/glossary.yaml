@@ -692,6 +692,26 @@ entries:
     home: F2
     source: choice of this project
     note: "the way from the hazard to a body. In a sentence the text can say tiếp xúc. No textbook was opened for this term yet"
+  - en: heating bath
+    vi: bể gia nhiệt
+    home: F2
+    source: choice of this project
+    note: "the text says bể, bể nước, bể dầu, bể cát for short. No textbook was opened for this term yet"
+  - en: reflux
+    vi: hồi lưu
+    home: F2
+    source: choice of this project
+    note: "to boil under reflux is đun hồi lưu, and the ring of wet glass is vòng ngưng. No textbook was opened for this term yet"
+  - en: accumulation
+    vi: sự tích tụ chất phản ứng
+    home: F2
+    source: choice of this project
+    note: "the reagent that waits. In a sentence the text says đang chờ. No textbook was opened for this term yet"
+  - en: scale-up
+    vi: tăng quy mô
+    home: F2
+    source: choice of this project
+    note: "one batch is một mẻ. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
@@ -912,6 +932,31 @@ entries:
     home: F3
     source: TCVN
     note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: expanded uncertainty
+    vi: độ không đảm bảo đo mở rộng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: confidence interval
+    vi: khoảng tin cậy
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degrees of freedom
+    vi: bậc tự do
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: error bar
+    vi: thanh sai số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: probable error
+    vi: sai số xác suất
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: residual
     vi: phần dư
     home: F3
@@ -2865,6 +2910,31 @@ entries:
     home: A1
     source: choice of this project
     note: "No textbook was opened for this term yet"
+  - en: titrant
+    vi: chất chuẩn độ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: acid number
+    vi: chỉ số acid
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: speciation
+    vi: sự phân bố các dạng
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: proton balance
+    vi: cân bằng proton
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean charge
+    vi: điện tích trung bình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # A2 Structure Determination by Spectroscopy
   - en: molecular ion
     vi: ion phân tử
@@ -3348,6 +3418,151 @@ entries:
     home: O1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: electron-rich
+    vi: giàu electron
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron-poor
+    vi: nghèo electron
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformer
+    vi: đồng phân cấu dạng
+    home: O1
+    source: choice of this project
+    note: "one lasting shape of a molecule, at the foot of an energy valley. Some books write cấu dạng bền. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: chirality
+    vi: tính chiral
+    home: O1
+    source: choice of this project
+    note: "F4 uses chiral. Other words are tính bất đối and thủ tính. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: diastereomers
+    vi: đồng phân dia
+    home: O1
+    source: choice of this project
+    note: "stereoisomers that are not mirror images. Some books write đồng phân lập thể không đối quang. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: solvolysis
+    vi: phản ứng dung môi phân
+    home: O1
+    source: choice of this project
+    note: "substitution by the solvent itself. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: antiperiplanar
+    vi: anti đồng phẳng
+    home: O1
+    source: choice of this project
+    note: "the two bonds lie in one plane and point to opposite sides. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: hydroboration
+    vi: phản ứng hydrobor hoá
+    home: O1
+    source: choice of this project
+    note: "boron and hydrogen are added to a double bond. Some books write hydroboron hoá. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: gauche
+    vi: dạng gauche
+    home: O1
+    source: choice of this project
+    note: "the shape with 60 degrees between the two large groups. Some books write dạng lệch. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: anti conformation
+    vi: dạng anti
+    home: O1
+    source: choice of this project
+    note: "the shape with 180 degrees between the two large groups. Some books write dạng đối. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: twist form
+    vi: dạng thuyền xoắn
+    home: O1
+    source: choice of this project
+    note: "of a ring of six. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: A value
+    vi: giá trị A
+    home: O1
+    source: choice of this project
+    note: "the price in energy of a group in the axial place of a ring of six. No textbook was opened for this term yet"
+  - en: charge map
+    vi: bản đồ điện tích
+    home: O1
+    source: choice of this project
+    note: "a drawing with the electrostatic potential in colours. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: isomerism
+    vi: hiện tượng đồng phân
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: life force
+    vi: lực sống
+    home: O1
+    source: choice of this project
+    note: "the old belief that only living things can make organic substances. Some books write thuyết hoạt lực. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: heat of hydrogenation
+    vi: nhiệt hydrogen hoá
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: SN1 reaction
+    vi: phản ứng SN1
+    home: O1
+    source: choice of this project
+    note: "nucleophilic substitution with one particle in the slow step. No textbook was opened for this term yet"
+  - en: SN2 reaction
+    vi: phản ứng SN2
+    home: O1
+    source: choice of this project
+    note: "nucleophilic substitution with two particles in the slow step. No textbook was opened for this term yet"
+  - en: E1 reaction
+    vi: phản ứng E1
+    home: O1
+    source: choice of this project
+    note: "elimination with one particle in the slow step. No textbook was opened for this term yet"
+  - en: E2 reaction
+    vi: phản ứng E2
+    home: O1
+    source: choice of this project
+    note: "elimination with two particles in the slow step. No textbook was opened for this term yet"
+  - en: primary carbon
+    vi: carbon bậc một
+    home: O1
+    source: choice of this project
+    note: "a carbon that touches one other carbon. In the same way bậc hai and bậc ba. No textbook was opened for this term yet"
+  - en: backside attack
+    vi: sự tấn công từ phía sau
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ozonolysis
+    vi: phản ứng ozone phân
+    home: O1
+    source: choice of this project
+    note: "a double bond is cut with ozone. No textbook was opened for this term yet. Not sure: a native reader should choose"
+  - en: iodine number
+    vi: chỉ số iodine
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: alkoxide
+    vi: alkoxide
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: sulfonate ester
+    vi: ester sulfonate
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: peroxide
+    vi: peroxide
+    home: O1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Williamson synthesis
+    vi: phản ứng tổng hợp Williamson
+    home: O1
+    source: choice of this project
+    note: "an ether from an alkoxide and a halide. No textbook was opened for this term yet"
+  - en: retrosynthesis
+    vi: phân tích tổng hợp ngược
+    home: O1
+    source: choice of this project
+    note: "a plan that begins at the product. No textbook was opened for this term yet. Not sure: a native reader should choose"
   # O2 Organic Chemistry II
   - en: aromaticity
     vi: tính thơm

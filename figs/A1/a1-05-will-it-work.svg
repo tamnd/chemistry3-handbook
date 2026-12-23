@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-05-will-it-work from figs/A1/a1-05-will-it-work.py, function work; fig:abt-will-it-work -->
-<metadata id="m3-figure">{"name": "a1-05-will-it-work", "source": "figs/A1/a1-05-will-it-work.py", "function": "work", "labels": ["fig:abt-will-it-work"], "sha256": "ee4a1eccaae3172b957c1d0a69253243735e8f4daca0cb33daec433e69d3caa7", "kind": "map", "alt": "A map with the constant of the acid to the right and the concentration upwards. The upper left corner is green and marked with a dye. A band to the right of and below it is marked with a meter. The rest is grey. Ethanoic acid lies near the green line, boric acid far in the grey part."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-will-it-work", "source": "figs/A1/a1-05-will-it-work.py", "function": "work", "labels": ["fig:abt-will-it-work"], "sha256": "363058c0a25bf761639ea6466e2c4e6a127eb2c4f596bd8ded0578b16d635190", "kind": "map", "alt": "A map with the constant of the acid to the right and the concentration upwards. The upper left corner is green and marked with a dye. A band to the right of and below it is marked with a meter. The rest is grey. Ethanoic acid lies near the green line, boric acid far in the grey part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

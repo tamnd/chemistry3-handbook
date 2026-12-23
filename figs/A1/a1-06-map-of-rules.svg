@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.8pt" height="172.87pt" viewBox="0 0 376.8 172.87">
 <!-- figure a1-06-map-of-rules from figs/A1/a1-06-map-of-rules.py, function rules; fig:act-map -->
-<metadata id="m3-figure">{"name": "a1-06-map-of-rules", "source": "figs/A1/a1-06-map-of-rules.py", "function": "rules", "labels": ["fig:act-map"], "sha256": "9aa74869b24b460560d72c055b8092b78f1bfd309cdb6751c9176dbdffbae849", "kind": "map", "alt": "Three bars along the ionic strength from 0.0001 to 6.1 with shades for the error. Without a correction the error passes 5 percent near 0.002, with the limiting law near 0.04, with the rule of Davies near 0.4. Names above: Amazon, Mississippi, blood, sea, brine."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-map-of-rules", "source": "figs/A1/a1-06-map-of-rules.py", "function": "rules", "labels": ["fig:act-map"], "sha256": "407a696aa3ef6800155e77c879c3b2210a68686a91785e20c9ad44d9d360f326", "kind": "map", "alt": "Three bars along the ionic strength from 0.0001 to 6.1 with shades for the error. Without a correction the error passes 5 percent near 0.002, with the limiting law near 0.04, with the rule of Davies near 0.4. Names above: Amazon, Mississippi, blood, sea, brine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

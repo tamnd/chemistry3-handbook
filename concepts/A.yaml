@@ -533,7 +533,7 @@
     vi: hiệu ứng Overhauser hạt nhân
   forms:
     en: [nuclear Overhauser effects]
-  home: A2/11-spice-jar
+  home: A2/11-spice-jar/04-near-in-space
   prerequisites: [nmr-spectrum]
 - id: diastereotopic
   term:

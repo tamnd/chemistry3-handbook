@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-05-short-rules-on-exact-curve from figs/A1/a1-05-short-rules-on-exact-curve.py, function rules; fig:abt-short-rules -->
-<metadata id="m3-figure">{"name": "a1-05-short-rules-on-exact-curve", "source": "figs/A1/a1-05-short-rules-on-exact-curve.py", "function": "rules", "labels": ["fig:abt-short-rules"], "sha256": "925c11ef1344d9afd890890765f1797c2bfe5b0aafb6a25e7eeed559c401dfd1", "kind": "graph", "alt": "The exact curve as a wide grey band. On it a green line for the buffer rule from 1.54 to 24.98 mL, an orange line for the hydroxide rule from 25.02 mL on, a blue dot at the start with pH 2.88 and a violet dot at 25.00 mL with pH 8.73."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-short-rules-on-exact-curve", "source": "figs/A1/a1-05-short-rules-on-exact-curve.py", "function": "rules", "labels": ["fig:abt-short-rules"], "sha256": "4df4c5e8e946ca0d7dc2d1a24f4eb52505dfb3b7e294c4076a6cd69ee2be8db3", "kind": "graph", "alt": "The exact curve as a wide grey band. On it a green line for the buffer rule from 1.54 to 24.98 mL, an orange line for the hydroxide rule from 25.02 mL on, a blue dot at the start with pH 2.88 and a violet dot at 25.00 mL with pH 8.73."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

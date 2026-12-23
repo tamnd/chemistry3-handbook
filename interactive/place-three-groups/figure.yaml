@@ -1,0 +1,66 @@
+# A2, chapter 11. The reader puts OH, CH3 and propan-2-yl on the corners of a ring, and the list of the ten suspects shows which one it is.
+# The numbers are those of figs/A2/_a2_11.py (SUSPECTS). The still picture is figs/A2/a2-11-place-three-groups.py.
+inputs:
+  - key: oh
+    label: {en: "Corner with the OH", vi: "Đỉnh mang nhóm OH"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: me
+    label: {en: "Corner with the CH₃", vi: "Đỉnh mang nhóm CH₃"}
+    min: 1
+    max: 6
+    step: 1
+    start: 2
+  - key: pr
+    label: {en: "Corner with the propan-2-yl group", vi: "Đỉnh mang nhóm propan-2-yl"}
+    min: 1
+    max: 6
+    step: 1
+    start: 5
+readout:
+  - key: number
+    label: {en: "Number of the suspect (0: two groups on one corner)", vi: "Số của nghi phạm (0: hai nhóm trên cùng một đỉnh)"}
+    unit: ""
+    digits: 0
+  - key: large
+    label: {en: "Ring signals with a large step", vi: "Số tín hiệu của vòng có bước lớn"}
+    unit: ""
+    digits: 0
+say:
+  taken:
+    en: "Two groups cannot sit on one corner. Move one of them."
+    vi: "Hai nhóm không thể ngồi trên cùng một đỉnh. Hãy dời một nhóm."
+  row:
+    en: "The three groups are side by side: the pattern 1, 2, 3. Move all three by one corner. The number stays."
+    vi: "Ba nhóm nằm cạnh nhau: kiểu 1, 2, 3. Hãy dời cả ba đi một đỉnh. Số vẫn giữ nguyên."
+  apart:
+    en: "No two groups are side by side: the pattern 1, 3, 5. Only one suspect has it."
+    vi: "Không có hai nhóm nào cạnh nhau: kiểu 1, 3, 5. Chỉ một nghi phạm có kiểu này."
+  two:
+    en: "Two groups are side by side and one is apart: the pattern 1, 2, 4. Six suspects have it."
+    vi: "Hai nhóm cạnh nhau và một nhóm đứng riêng: kiểu 1, 2, 4. Sáu nghi phạm có kiểu này."
+# By hand: carvacrol is 2-methyl-5-(propan-2-yl)phenol, number 6. Corners 4, 5, 2 are the same ring turned by three corners, and 1, 6, 3 is the same ring
+# turned over. Thymol is 5-methyl-2-(propan-2-yl)phenol, number 5.
+checks:
+  - in: {oh: 1, me: 2, pr: 5}
+    out: {number: 6, large: 2, say: two}
+  - in: {oh: 4, me: 5, pr: 2}
+    out: {number: 6, large: 2, say: two}
+  - in: {oh: 1, me: 6, pr: 3}
+    out: {number: 6, large: 2, say: two}
+  - in: {oh: 1, me: 5, pr: 2}
+    out: {number: 5, large: 2, say: two}
+  - in: {oh: 3, me: 4, pr: 2}
+    out: {number: 1, large: 3, say: row}
+  - in: {oh: 6, me: 5, pr: 4}
+    out: {number: 2, large: 3, say: row}
+  - in: {oh: 2, me: 4, pr: 6}
+    out: {number: 4, large: 0, say: apart}
+  - in: {oh: 1, me: 4, pr: 3}
+    out: {number: 9, large: 2, say: two}
+  - in: {oh: 1, me: 3, pr: 4}
+    out: {number: 10, large: 2, say: two}
+  - in: {oh: 1, me: 1, pr: 5}
+    out: {number: 0, large: 0, say: taken}
