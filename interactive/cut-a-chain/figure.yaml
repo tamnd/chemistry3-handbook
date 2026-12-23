@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 0
   - key: ion
-    label: {en: "Chain: 0 the acid, 1 the ion with two charges", vi: "Mạch: 0 axit, 1 ion có hai điện tích"}
+    label: {en: "Chain: 0 the acid, 1 the ion with two charges", vi: "Mạch: 0 acid, 1 ion có hai điện tích"}
     min: 0
     max: 1
     step: 1
@@ -48,7 +48,7 @@ say:
     vi: "Nhiệt đo được: nhận lại thêm 22,3 kJ. Các liên kết mới, và nước quanh hai mảnh, giữ chặt hơn một chút."
   ion:
     en: "The measured heat for the ion: 28.1 kJ. The two charges add only about 6 to the heat of the acid."
-    vi: "Nhiệt đo được của ion: 28,1 kJ. Hai điện tích chỉ thêm khoảng 6 so với axit."
+    vi: "Nhiệt đo được của ion: 28,1 kJ. Hai điện tích chỉ thêm khoảng 6 so với acid."
 # From a second program (Python), written another way.
 checks:
   - in: {step: 0, ion: 0}

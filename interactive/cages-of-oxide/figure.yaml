@@ -43,8 +43,8 @@ say:
     en: "An oxygen has gone into each of the six edges, and the corners stand farther apart. No phosphorus touches another."
     vi: "Mỗi cạnh trong sáu cạnh đã nhận một oxygen, và các đỉnh cách xa nhau hơn. Không còn hai phosphorus nào nối nhau."
   p4o10:
-    en: "One more oxygen sits on each of the four corners. The cage inside is the same as before."
-    vi: "Thêm một oxygen ở mỗi đỉnh trong bốn đỉnh. Cái lồng bên trong vẫn như trước."
+    en: "One more oxygen sits on each of the four corners. The cage inside has the same plan, but its corners stand a little closer."
+    vi: "Thêm một oxygen ở mỗi đỉnh trong bốn đỉnh. Cái lồng bên trong vẫn cùng một kiểu, nhưng các đỉnh gần nhau hơn một chút."
 # From a second program (Python), written another way.
 checks:
   - in: {step: 0, turn: 35, tilt: 25}

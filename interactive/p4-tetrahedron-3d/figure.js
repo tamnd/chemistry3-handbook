@@ -27,6 +27,8 @@ chbFigure("p4-tetrahedron-3d", (function () {
       }
       for (k = 0; k <= 12; k++) { q = on(k / 12, 0.78); d += (k ? "L" : "M") + f2(q.x) + " " + f2(q.y); }
       mid = on(0.5, 0.78); tag = on(0.5, 1.12);
+      q = at.map(function (p) { return S.place(p, o); });
+      if (q.some(function (p, i) { return i !== FACE[0] && Math.hypot(p.x - tag.x, p.y - tag.y) < 30; })) tag = on(0.5, -0.62);   // no number on a ball: outside the corner then
       if (v.show === 1) {
         q = FACE.map(function (i) { return S.place(at[i], o); });
         parts.push({ z: Math.min(q[0].z, q[1].z, q[2].z) - 0.02, svg: '<path fill="' + MARK + '" fill-opacity="0.28" d="M' + q.map(function (p) { return f2(p.x) + " " + f2(p.y); }).join("L") + 'Z"/>' });
