@@ -51,6 +51,7 @@
     en: [molar volumes]
   home: P1/02-counting-by-weighing/04-counting-a-gas
   prerequisites: [mole]
+  first_met: S15
 - id: empirical-formula
   term:
     en: empirical formula
@@ -58,6 +59,7 @@
     en: [empirical formulas]
   home: P1/02-counting-by-weighing/03-molar-mass-and-formula
   prerequisites: [mole, chemical-formula]
+  first_met: S15
 - id: limiting-reagent
   term:
     en: limiting reagent
@@ -537,6 +539,7 @@
     en: [balanced equations]
   home: P2/01-what-does-an-equation-promise/02-atoms-and-charge
   prerequisites: [chemical-equation]
+  first_met: S15
 - id: extent-of-reaction
   term:
     en: extent of reaction
