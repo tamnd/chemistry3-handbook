@@ -111,9 +111,11 @@ In C₂H₄ carbon has 24 of 28 units: 24/28 = 0.857, or 86 percent. In CO it ha
 (a) All eight. (b) The three rows with 12 or 36: carbon monoxide, carbon dioxide and propylene. (c) None. (d) No row ever needs an odd number of sixes.
 :::
 
-::: solution exr:kar-a-table-with-thirteen
-*Hint.* Divide each share by the number of your friend. A row breaks when the result is not a whole number.
+::: hint exr:kar-a-table-with-thirteen
+Divide each share by the number of your friend. A row breaks when the result is not a whole number.
+:::
 
+::: solution exr:kar-a-table-with-thirteen
 (a) 12/13, 24/13, 36/13 and 48/13 are not whole numbers. Carbon monoxide would have less than one atom. A weighing with a doubt of one percent does not help, because 12 and 13 are eight percent apart.
 
 (b) 12/24 is one half, and 36/24 is one and a half. The rows with 24 and 48 stay good.
@@ -127,9 +129,11 @@ In C₂H₄ carbon has 24 of 28 units: 24/28 = 0.857, or 86 percent. In CO it ha
 About a quarter. Argon makes the result too high. The true part is 21 percent.
 :::
 
-::: solution exr:kar-air-of-a-city
-*Hint.* How far is 14.4 on the way from 13.9 to 15.9?
+::: hint exr:kar-air-of-a-city
+How far is 14.4 on the way from 13.9 to 15.9?
+:::
 
+::: solution exr:kar-air-of-a-city
 The whole way is 15.9 − 13.9 = 2.0. The air is at 14.4 − 13.9 = 0.5. So the part of oxygen is 0.5/2.0 = 0.25. Dry air has 20.95 percent of oxygen, 78.08 percent of nitrogen and 0.93 percent of argon [@williams2024]. Argon is heavier than oxygen, and it pulls the mean up. In your sum this looks like more oxygen. The three numbers are also rounded, and a step of 0.1 in one of them moves the result by 5 percent of the molecules.
 :::
 
@@ -137,9 +141,11 @@ The whole way is 15.9 − 13.9 = 2.0. The air is at 14.4 − 13.9 = 0.5. So the 
 Not new: the masses, the litres and Avogadro's idea as a sentence. New: one list of numbers that agrees with all of them.
 :::
 
-::: solution exr:kar-like-scales
-*Hint.* Ask what he could have looked up before, and what he could not.
+::: hint exr:kar-like-scales
+Ask what he could have looked up before, and what he could not.
+:::
 
+::: solution exr:kar-like-scales
 One possible answer: "Meyer had many facts, and they seemed to say different things. The small book brought no new weighing. It showed one way to read all of them, and then no fact was against another. So the doubt went away, and he calls this a feeling of certainty." A good answer keeps the feeling apart from the reason. A person can feel certain and be wrong. Here the table with its whole steps is the reason.
 :::
 
@@ -147,9 +153,11 @@ One possible answer: "Meyer had many facts, and they seemed to say different thi
 The number 24, and CH₄ for ethylene. Carbon monoxide or carbon dioxide would show the mistake.
 :::
 
-::: solution exr:kar-only-two-carbons
-*Hint.* Write down the shares of carbon for these four gases.
+::: hint exr:kar-only-two-carbons
+Write down the shares of carbon for these four gases.
+:::
 
+::: solution exr:kar-only-two-carbons
 The shares are 24, 24, 24 and 48. The smallest one is 24, and 48 is two times 24. So the law gives C = 24. In ethylene there are 24 of carbon and 4 of hydrogen, and he would write CH₄. One gas with 12 or 36 is enough: 12 is half of the "atom". The law can only be as good as its rows. For this reason Cannizzaro used as many gases as he could.
 :::
 
@@ -157,9 +165,11 @@ The shares are 24, 24, 24 and 48. The smallest one is 24, and 48 is two times 24
 A vote can settle (a), (c) and (e). It cannot settle (b) and (d).
 :::
 
-::: solution exr:kar-what-a-vote-can-do
-*Hint.* Would the world be different if the vote went the other way?
+::: hint exr:kar-what-a-vote-can-do
+Would the world be different if the vote went the other way?
+:::
 
+::: solution exr:kar-what-a-vote-can-do
 The bar is a sign, the number of the mole is a choice, and the unit for the masses is a choice too. For such questions it is good that all choose the same. The atoms in a molecule of water and the molecules in a litre are as they are. People can only find them out, and they can be wrong. Question (d) has a trap: its answer in *moles* depends on the choice in (c), but the number of molecules does not.
 :::
 
@@ -167,9 +177,11 @@ The bar is a sign, the number of the mole is a choice, and the unit for the mass
 11 molecules. The person finds 10.9, and 22 g/mol comes out in place of 28 g/mol.
 :::
 
-::: solution exr:kar-a-warm-bottle
-*Hint.* The same molecules now need 12.7 litres. How many of them are left in 10 litres?
+::: hint exr:kar-a-warm-bottle
+The same molecules now need 12.7 litres. How many of them are left in 10 litres?
+:::
 
+::: solution exr:kar-a-warm-bottle
 In the bottle stay 10/12.7 = 0.79 of the molecules, and 0.79 × 14 = 11. The hot nitrogen is thinner by the same factor. So the ratio is 13.9/1.27 = 10.9, and $M$ = 2.016 g/mol × 10.9 = 22 g/mol. No common gas has this number, but the scale does not tell that something is wrong. For this reason the law says "at the same temperature and the same pressure".
 :::
 
@@ -177,8 +189,10 @@ In the bottle stay 10/12.7 = 0.79 of the molecules, and 0.79 × 14 = 11. The hot
 Steam: 8 H and 4 O₂ give 8 HO, and 8 molecules fill two litres. Hydrogen chloride: 4 single atoms H cannot go into 8 molecules.
 :::
 
-::: solution exr:kar-only-the-steam
-*Hint.* Count the atoms of hydrogen that are there, and the molecules that need one.
+::: hint exr:kar-only-the-steam
+Count the atoms of hydrogen that are there, and the molecules that need one.
+:::
 
+::: solution exr:kar-only-the-steam
 Two litres of hydrogen have 8 atoms H, and one litre of oxygen has 4 molecules O₂. They make 8 molecules of HO, and these are two litres. All atoms are used, so the litres of steam agree with this person. Now take one litre of hydrogen, 4 atoms H, and one litre of chlorine. Two litres of hydrogen chloride have 8 molecules, and each of them needs hydrogen. There are only 4 atoms for 8 places. So a particle of hydrogen must have at least two parts, and then the two litres of steam have H₂O in them.
 :::

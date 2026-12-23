@@ -10,6 +10,7 @@ You are a judge in 1860. Two lists of numbers lie before you, and each one has g
 
 Guess first: after how many cards will you know? ______
 
+<!-- chb:allow H004 water is only a word on the cards, and nobody uses it in this lab -->
 ::: lab lab:kar-two-tables (Two tables on paper) {kind=home kit=kitchen materials="paper 2 pieces"}
 
 You need two sheets of paper, a pencil, and scissors if you like. The lab takes about 30 minutes.
@@ -20,7 +21,9 @@ This lab uses paper only. No gas and no other substance is needed.
 
 - **Who:** all readers. A reader under 14 has an adult at the table when scissors are used. You can also fold the paper and tear it.
 - **Only on paper:** the cards tell of gases, and some of them burn, explode or poison. Do not make them, and do not bring them together. Nobody mixes hydrogen with another gas at home.
+- **Eyes:** you need no safety glasses, because nothing here can splash or break.
 - **Scissors:** cut away from your fingers, and lay the scissors flat on the table when you are done.
+- **Afterwards:** keep the cards for a friend, or throw them away with the paper.
 - **If something goes wrong:** a small cut goes under clean running water, and then a plaster goes on it. A deep cut needs an adult at once. The emergency number of your country is ______, and the number of the poison centre is ______ .
 
 :::

@@ -68,7 +68,7 @@ Bottles of one litre at 25 °C and 1 bar. The first one always has hydrogen. The
 :::
 
 ::: definition def:kar-relative-gas-density (Relative gas density) {lean="none: a definition, with nothing to prove"}
-The *relative gas density* $d$ says how many times a gas is as heavy as the same volume of another gas, at the same temperature and pressure. The other gas is hydrogen or air, and you must say which.
+The **relative gas density** $d$ says how many times a gas is as heavy as the same volume of another gas, at the same temperature and pressure. The other gas is hydrogen or air, and you must say which.
 :::
 
 One molecule of a gas is $d$ times as heavy as one molecule of hydrogen. So one mole of it is $d$ times as heavy as one mole of hydrogen, and that is 2.016 g.
@@ -107,11 +107,11 @@ A gas is 14 times as heavy as hydrogen. A student writes: "Hydrogen has the numb
 :::
 
 ::: misconception mis:kar-heavier-has-more (A heavier gas has more molecules in it)
-*"The bottle of carbon dioxide is heavier, so more molecules are in it."* For one and the same gas this is right. For two gases it is not: compare @fig:kar-equal-bottles. Each molecule is heavier there, and the number is the same. We expect this mistake, but we have found no study that counts it.
+*"The bottle of carbon dioxide is heavier, so more molecules are in it."* For one and the same gas this is right. For two gases it is not: compare @fig:kar-equal-bottles. Each molecule is heavier there, and the number is the same, as @sec:kar-avogadro says. We expect this mistake, but we have found no study that counts it.
 :::
 
 ::: misconception mis:kar-one-and-one-is-one (One litre and one litre give one litre)
-*"One H₂ and one Cl₂ join, so one litre of hydrogen and one litre of chlorine give one litre."* Count in @fig:kar-misconception-half-the-litres. Two molecules go in, and two come out. They have changed partners. We have found no study on this one either.
+*"One H₂ and one Cl₂ join, so one litre of hydrogen and one litre of chlorine give one litre."* Count in @fig:kar-misconception-half-the-litres. Two molecules go in, and two come out. They have changed partners, as in @sec:kar-two-steps. We have found no study on this one either.
 :::
 
 ::: figure fig:kar-misconception-half-the-litres {fig=s15-04-misconception-half-the-litres width=0.95}
