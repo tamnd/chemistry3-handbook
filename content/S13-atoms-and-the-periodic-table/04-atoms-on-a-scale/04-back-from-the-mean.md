@@ -74,7 +74,7 @@ In 1914 the laboratory of Theodore Richards at Harvard weighed two kinds of lead
 Two kinds of lead. The bars on the left are measured. On the right only the mean was measured, and the bars are one mixture that has this mean. We computed it.
 :::
 
-Where does the extra lead-206 come from? Uranium changes into it, slowly, over thousands of millions of years. Chapter 12 tells how.
+Where does the extra lead-206 come from? Uranium changes into it, slowly, over billions of years. Chapter 12 tells how.
 
 ## The last figure {#sec:iso-last-figure}
 
