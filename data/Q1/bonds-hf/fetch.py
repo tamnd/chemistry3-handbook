@@ -21,6 +21,17 @@ SPIN = {"H": 1, "He": 0, "Li": 1, "Be": 0, "B": 1, "C": 2, "N": 3, "O": 2, "F": 
 CORE = {"H": 0, "He": 0, "Li": 1, "Be": 1, "B": 1, "C": 1, "N": 1, "O": 1, "F": 1, "Ne": 1, "Cl": 5}
 DISTANCES = (1, 1.2, 1.4, 1.6, 1.8, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75, 4, 4.5, 5, 5.5, 6, 7, 8, 9, 10)
 
+# What the table of the data lab prints: new pairs, strength computed and measured, length computed and measured, missing strength, error of the length, the same in percent
+LAB = {
+    "H2": (1, 3.63, 4.75, 73.4, 74.1, 1.12, -0.7, -0.9),
+    "HF": (1, 4.15, 6.13, 89.8, 91.7, 1.98, -1.9, -2.1),
+    "HCl": (1, 3.31, 4.62, 126.7, 127.5, 1.31, -0.8, -0.6),
+    "Cl2": (1, 0.76, 2.51, 198.4, 198.8, 1.75, -0.4, -0.2),
+    "O2": (1, 1.41, 5.21, 115.9, 120.8, 3.80, -4.9, -4.1),
+    "F2": (1, -1.61, 1.66, 132.9, 141.2, 3.27, -8.3, -5.9),
+    "CO": (2, 7.54, 11.24, 110.4, 112.8, 3.70, -2.4, -2.1),
+    "N2": (3, 4.96, 9.90, 106.7, 109.8, 4.94, -3.1, -2.8)}
+
 
 def read(name):
     with open(os.path.join(HERE, "extract", name + ".csv"), newline="", encoding="utf-8") as f:
@@ -367,7 +378,42 @@ def check():
         near(f"the length of {m}", measured[m]["length_pm"], float(length), 3)
         near(f"the computed depth of {m}", measured[m]["depth_eV"], float(depth), 3)
         near(f"the depth of {m}", measured[m]["depth_eV"], printed, 1)
-    # CHECKS
+    for m, one, cluster in (("N2", 5.0, 9.4), ("CO", 7.5, 10.9), ("HF", 4.2, 5.9), ("F2", -1.6, 1.5)):
+        near(f"one determinant for {m}", found[m]["D_one_eV"], one, 1)
+        near(f"coupled clusters for {m}", found[m]["D_cc_eV"], cluster, 1)
+    sums = [0, 0]
+    for m, (pairs, one, true, short, long, gone, less, percent) in LAB.items():
+        near(f"{m}: strength, computed", found[m]["D_one_eV"], one, 2)
+        near(f"{m}: strength, measured", measured[m]["depth_eV"], true, 2)
+        near(f"{m}: length, computed", found[m]["R_one_pm"], short, 1)
+        near(f"{m}: length, measured", measured[m]["length_pm"], long, 1)
+        near(f"{m}: missing strength", true - one, gone, 2)             # the chapter takes the rounded numbers of its own table
+        near(f"{m}: error of the length", short - long, less, 1)
+        near(f"{m}: the same in percent", 100 * (short - long) / long, percent, 1)
+if abs(found[m]["R_cc_pm"] - long) > 1 and m != "Cl2":
+            print(f"fault: the chapter says that coupled clusters give the length of {m} within one picometre")
+            faults += 1
+        sums = [sums[0] + pairs * pairs, sums[1] + pairs * gone]
+    near("coupled clusters make Cl2 too long, in pm", found["Cl2"]["R_cc_pm"] - measured["Cl2"]["length_pm"], 3, 0)
+    near("the slope of the line", sums[1] / sums[0], 1.9, 1)
+    curve = table("co-dipole", "R_angstrom")[1.128323]
+    near("the dipole of CO, by one determinant and by coupled clusters", curve["cc_debye"] - curve["one_debye"], 0.4, 1)
+    if not curve["one_debye"] < 0 < curve["cc_debye"]:
+        print("fault: the chapter says that one determinant turns the dipole of CO round")
+        faults += 1
+    near("the lowest place of F2, in pm", found["F2"]["R_one_pm"], 133, 0)
+    if min(r["one_eV"] for r in read("f2-curve")) < 0:
+        print("fault: the chapter says that the whole valley of F2 lies above two atoms")
+        faults += 1
+    water, weights = read("water-energy")[0], table("water-weights", "rank")
+    near("the determinants of water in 6-31G", water["determinants"], math.comb(13, 5) ** 2, 0)
+    near("the first weight of water in percent", 100 * weights[1]["weight"], 95.5, 1)
+    near("the second weight of water in percent", 100 * weights[2]["weight"], 0.3, 1)
+    near("the weights for 99 percent", water["n_for_99"], 106, 0)
+    near("the weights for 99.9 percent", water["n_for_999"], 463, 0)
+    for r, printed in zip(read("two-electron-ions"), (1.08, 1.13, 1.17, 1.19, 1.20, 1.21)):
+        near(f"the rest of two electrons at the charge {r['Z']:.0f}", (r["E_one"] - r["E_all"]) * EV, printed, 2)
+    # DATA
     curve = table("h2-curve", "R_bohr")
     for r, one, two in ((10, -0.7676, -0.9996),):
         near(f"H2 at {r} bohr, one determinant", curve[r]["E_one"], one, 4)
