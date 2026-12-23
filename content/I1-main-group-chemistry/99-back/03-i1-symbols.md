@@ -1,0 +1,61 @@
+---
+title: Symbols
+---
+
+The table lists the quantities of the volume with their symbols and their SI units. The chapters use handier units: kJ for one mole, picometres for a distance and volts for a height on the map. They say which one.
+
+::: quantities
+:::
+
+## One letter, more than one job {#sec:i1-letters}
+
+There are more ideas in this volume than letters. Some letters have two or three jobs, and the unit tells you which one is on duty.
+
+| Letter | Its jobs | Where |
+| --- | --- | --- |
+| $A$ | the constant of the short formula with the charges in it, in kJ pm/mol | Chapter 5 |
+| | the heat that a fluoride gives when it takes an electron | Chapter 12 |
+| $C$ | what two single charges at 1 pm are worth for one mole, 138,935 kJ pm/mol | Chapter 2 |
+| D | deuterium, the heavy hydrogen | Chapter 4 |
+| $D$ | a bond energy at zero kelvin | Chapter 4 |
+| $E$ | the potential of a pair, in V | Chapters 3, 7 and 11 |
+| | the energy of a bond, with the two atoms in brackets | Chapters 8, 9 and 12 |
+| | the energy of a photon, in eV | Chapters 5 and 11 |
+| $E_1$ | what the first electron costs | Chapters 1 and 12 |
+| $E_\mathrm{latt}$ | the lattice from an estimate, not from the ladder | Chapter 2 |
+| F | fluorine | everywhere |
+| $F$ | the Faraday constant, 96.485 kJ for each volt and mole | Chapter 3 |
+| $h$ | the height on the map of an element, in V | Chapter 3 |
+| | the constant of Planck | Chapters 4, 5 and 11 |
+| $k$ | the stiffness of a spring | Chapter 4 |
+| $K$ | an equilibrium constant, and K is potassium | everywhere |
+| $n$ | how sudden the push of two clouds is | Chapter 2 |
+| | the electrons of a step | Chapter 3 |
+| | the units in a chain of phosphate | Chapter 9 |
+| | the bare oxygens of an acid, or the small neighbours in $\ce{XY_n}$ | Chapter 11 |
+| $r$ | the size of an ion, or the sum of two sizes | Chapters 2, 5 and 6 |
+| $r_0$ | the shortest distance between two ions in a crystal | Chapter 2 |
+| $s$ | the shared corners of a tetrahedron | Chapter 8 |
+| $S$ | entropy, in J/(mol K) | from Chapter 5 on |
+| | the overlap of two clouds, no unit | Chapter 9 |
+| $T$ | temperature, in kelvin | everywhere |
+| $z$ | the oxidation number on the map | Chapter 3 |
+| | the charge of an ion, $z_+$ and $z_-$ | Chapters 2 and 7 |
+| $\beta$ | the coupling of two clouds side by side | Chapter 7 |
+| $\eta$ | viscosity, in Pa s | Chapter 8 |
+| $\nu$ | the number of ions in a formula | Chapter 2 |
+| | the frequency of a vibration | Chapter 4 |
+
+One rule helps with the signs. A ladder counts what the substance *gets*. So a step upwards has a plus and costs something, and a step downwards has a minus and gives heat to the surroundings.
+
+## One thing, two names {#sec:i1-two-names}
+
+- The *lattice enthalpy* is in this volume the price of taking a crystal apart, and it is positive. Many books count the other way, from the ions to the crystal. Then the number is the same and has a minus. "Lattice energy" is often used for both. The symbol is $\Delta H_\mathrm{latt}$, and in the long sums of Chapter 12 it is only $L$.
+- *Electron affinity* has two signs in the books as well. We say in words who gives the heat.
+- "Alkaline earth metals" and "group 2" are the same five metals and radium. An *earth* was once an oxide that does not melt in a fire and does not dissolve in water.
+- $\ce{Ca(OH)2}$ is calcium hydroxide, slaked lime, and "lime" on some sacks. But "lime" is also $\ce{CaO}$, which gets hot enough to burn skin with water. On a sack only the formula and the warning count.
+- *Silicon* is an element, *silica* is $\ce{SiO2}$, a *silicate* is a rock, and a *silicone* is a rubber or an oil. Three letters at the end make four worlds.
+- "Chlorine" on the label of a swimming pool means a compound in the water that does the work of chlorine. In table salt it means chloride, and that does no such work (@sec:hal-chlorine-or-chloride).
+- "Phosphorus" on a sack of fertiliser is mostly counted as $\ce{P2O5}$, though there is none in the sack (@sec:pho-label).
+- Perchloric, perbromic, permanganic: *per-* only means that one more oxygen fits than in the acid with the ordinary name.
+- "Inert gases" and "rare gases" are old names of group 18. Neither fits. Argon is not rare, and xenon is not inert.
