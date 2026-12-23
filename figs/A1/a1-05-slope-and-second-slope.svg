@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure a1-05-slope-and-second-slope from figs/A1/a1-05-slope-and-second-slope.py, function slopes; fig:abt-second-slope -->
-<metadata id="m3-figure">{"name": "a1-05-slope-and-second-slope", "source": "figs/A1/a1-05-slope-and-second-slope.py", "function": "slopes", "labels": ["fig:abt-second-slope"], "sha256": "c05133a70b4f2e1e76bc392f1f2354ba39390d66215f89f99ab8e5fad31407d9", "kind": "graph", "alt": "Three graphs one over the other from 24.7 to 25.3 mL. The pH climbs from 6.75 to 10.70. The slope has its peak of 25.5 between 24.95 and 25.05 mL. The slope of the slope goes from 208 at 24.95 mL to minus 207 at 25.05 mL and crosses zero at 25.00 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-slope-and-second-slope", "source": "figs/A1/a1-05-slope-and-second-slope.py", "function": "slopes", "labels": ["fig:abt-second-slope"], "sha256": "94a5337ede232c30dbf8fcb0dc86fb14a5cd3318c0d06543cd0e66bf85d16e89", "kind": "graph", "alt": "Three graphs one over the other from 24.7 to 25.3 mL. The pH climbs from 6.75 to 10.70. The slope has its peak of 25.5 between 24.95 and 25.05 mL. The slope of the slope goes from 208 at 24.95 mL to minus 207 at 25.05 mL and crosses zero at 25.00 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

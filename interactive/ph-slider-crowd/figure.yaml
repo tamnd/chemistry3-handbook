@@ -2,7 +2,7 @@
 # has lost. The constants are those of figs/A1/_a1_numbers.py. The still picture is figs/A1/a1-04-ph-slider-crowd.py.
 inputs:
   - key: acid
-    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide in water, 5 ethanoic", vi: "Axit: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide trong nước, 5 ethanoic"}
+    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide in water, 5 ethanoic", vi: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 carbon dioxide trong nước, 5 acetic"}
     min: 1
     max: 5
     step: 1
@@ -15,11 +15,11 @@ inputs:
     start: 3
 readout:
   - key: best
-    label: {en: "Protons lost by the most common form", vi: "Số proton đã mất của dạng nhiều nhất"}
+    label: {en: "Protons lost by the most common form", vi: "Số proton đã mất của dạng phổ biến nhất"}
     unit: ""
     digits: 0
   - key: top
-    label: {en: "Its share", vi: "Tỉ lệ của dạng đó"}
+    label: {en: "Its share", vi: "Tỉ phần của dạng ấy"}
     unit: "%"
     digits: 1
   - key: z
@@ -29,13 +29,13 @@ readout:
 say:
   alone:
     en: "Nearly the whole crowd is one form. Here you may write one formula and mean it."
-    vi: "Gần như cả đám là một dạng. Ở đây bạn có thể viết một công thức và hiểu đúng như vậy."
+    vi: "Gần như cả đám đông là một dạng. Ở đây bạn có thể viết một công thức và hiểu đúng như thế."
   mostly:
     en: "One form leads, and its neighbour is there too."
     vi: "Một dạng chiếm phần lớn, và dạng bên cạnh cũng có mặt."
   mixed:
     en: "No form has a clear majority. You are near a constant, where neighbours are equal."
-    vi: "Không dạng nào chiếm đa số rõ rệt. Bạn đang ở gần một hằng số, nơi hai dạng kề nhau bằng nhau."
+    vi: "Không dạng nào chiếm đa số rõ rệt. Bạn đang ở gần một hằng số, nơi hai dạng cạnh nhau có lượng bằng nhau."
 # By hand, citric acid at pH 5: the rungs are 10^1.872, 10^0.239 and 10^-1.396, the terms 1, 74.473, 129.12 and 5.1880,
 # the sum 209.78, so 61.55 percent have lost two and the mean is (74.473 + 258.24 + 15.564) / 209.78 = 1.6602.
 checks:

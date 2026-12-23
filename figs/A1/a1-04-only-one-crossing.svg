@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-04-only-one-crossing from figs/A1/a1-04-only-one-crossing.py, function cross; fig:spc-one-crossing -->
-<metadata id="m3-figure">{"name": "a1-04-only-one-crossing", "source": "figs/A1/a1-04-only-one-crossing.py", "function": "cross", "labels": ["fig:spc-one-crossing"], "sha256": "6b62f2cb476f75631cdb7761d5a6ad6ad45341e0feb7886bea13ca5c5d73e504", "kind": "graph", "alt": "The surplus of plus charge from -0.2 to 0.2 mol/L against the pH from 0 to 14. Three curves fall from the upper left to the lower right. They cross the zero line once each, at pH 2.24 without sodium, 2.97 with 0.020 mol/L and 5.58 with 0.100 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-only-one-crossing", "source": "figs/A1/a1-04-only-one-crossing.py", "function": "cross", "labels": ["fig:spc-one-crossing"], "sha256": "b151f20674f566e7803255080b10ef966b55c86b8e6203b7d0bcd902fc4a3957", "kind": "graph", "alt": "The surplus of plus charge from -0.2 to 0.2 mol/L against the pH from 0 to 14. Three curves fall from the upper left to the lower right. They cross the zero line once each, at pH 2.24 without sodium, 2.97 with 0.020 mol/L and 5.58 with 0.100 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

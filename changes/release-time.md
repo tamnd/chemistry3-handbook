@@ -1,0 +1,1 @@
+- Fixed: The release of the day has more time to build the website and the books, because the text is more than three times as long as at v0.1.13.

@@ -47,7 +47,7 @@ The **weighted mean** of several values is their mean with unequal votes, $\sum 
 One method gives 10.0(1) g and another 10.4(2) g for the same thing. What is the common value?
 
 The second uncertainty is twice the first, so the second value has a quarter of the weight. The votes are 4 and 1:
-$$ \bar{x} = \frac{4\times 10.0 + 1\times 10.4}{5} = \qty{10.08}{g}. $$
+$$ \bar{x} = \frac{4\times \qty{10.0}{} + 1\times \qty{10.4}{}}{5} = \qty{10.08}{g}. $$
 The uncertainty comes from @eq:man-join: $1/0.1^2 + 1/0.2^2 = 125$, and $1/\sqrt{125} = 0.09$ g. We write 10.08(9) g.
 
 Does it make sense? The result lies near the better value. Its uncertainty is a little smaller than the better one of the two. The poor value has helped, but not much. And the two do agree: they are 0.4 apart, and the uncertainty of this gap is $\sqrt{0.1^2+0.2^2} = 0.22$ g.

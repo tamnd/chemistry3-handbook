@@ -21,7 +21,7 @@ Kính bảo hộ gọng, kính bảo hộ kín, hay kính bảo hộ kín có th
 
 (d) Một người khách ghi chép vào sổ. Ở bàn bên cạnh, một dung dịch đang sôi.
 
-(e) Một người đã được đào tạo đổ nitrogen lỏng, lạnh đến −196 °C, vào một bình rộng miệng.
+(e) Một người đã được đào tạo đổ nitơ lỏng, lạnh đến −196 °C, vào một bình rộng miệng.
 :::
 
 ::: exercise exr:eha-four-measures {level=1 kind=context}

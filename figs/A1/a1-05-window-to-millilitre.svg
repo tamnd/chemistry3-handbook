@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-05-window-to-millilitre from figs/A1/a1-05-window-to-millilitre.py, function bars; fig:abt-window-ml -->
-<metadata id="m3-figure">{"name": "a1-05-window-to-millilitre", "source": "figs/A1/a1-05-window-to-millilitre.py", "function": "bars", "labels": ["fig:abt-window-ml"], "sha256": "a4eb61876908e911993fb73976f012a2bb145a39d026193b9879aaf83225c45e", "kind": "graph", "alt": "Four horizontal bars over the volume of base. Methyl orange from 0.95 to 7.62 mL, methyl red from 5.41 to 24.13 mL, bromothymol blue from 23.65 to 24.96 mL, and phenolphthalein as a thin line at 25 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-window-to-millilitre", "source": "figs/A1/a1-05-window-to-millilitre.py", "function": "bars", "labels": ["fig:abt-window-ml"], "sha256": "47a2a630f86b6759864bbea6cc44dc95911b50e48cfbeb87e3cf9d20c02e79e3", "kind": "graph", "alt": "Four horizontal bars over the volume of base. Methyl orange from 0.95 to 7.62 mL, methyl red from 5.41 to 24.13 mL, bromothymol blue from 23.65 to 24.96 mL, and phenolphthalein as a thin line at 25 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

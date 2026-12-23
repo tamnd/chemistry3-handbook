@@ -1,0 +1,47 @@
+title: "Plots"
+budget: 42
+concepts: [lightness]
+figures:
+  - f5-04-opening-two-bars
+  - f5-04-three-views-plot
+  - f5-04-number-to-pixel
+  - f5-04-down-is-more
+  - f5-04-plot-in-text
+  - f5-04-stretch-the-window
+  - f5-04-bank-to-45
+  - f5-04-check-pixel
+  - f5-04-good-ticks
+  - f5-04-one-two-five
+  - f5-04-log-axis-ticks
+  - f5-04-unit-on-the-axis
+  - f5-04-check-ticks
+  - f5-04-length-place-area
+  - f5-04-lift-the-floor
+  - f5-04-points-need-no-zero
+  - f5-04-same-mean-same-spread
+  - f5-04-show-each-point
+  - f5-04-two-axes-one-story
+  - f5-04-pie-against-points
+  - f5-04-area-that-shouts
+  - f5-04-check-which-plot
+  - f5-04-one-bar-three-meanings
+  - f5-04-bar-with-words
+  - f5-04-more-readings-shorter-bar
+  - f5-04-overlap-is-no-test
+  - f5-04-check-bars
+  - f5-04-colours-in-grey
+  - f5-04-rainbow-lies
+  - f5-04-eyes-of-others
+  - f5-04-letters-and-patterns
+  - f5-04-check-grey
+  - f5-04-bad-plot-from-the-drawer
+  - f5-04-repaired-plot
+  - f5-04-lab-seven-faults
+  - f5-04-error-plot-is-neutral
+  - f5-04-error-r-looks-good
+  - f5-04-problem-newspaper
+  - f5-04-answer-newspaper
+  - f5-04-summary-plots
+sims: []
+data: [scripps-o2-mlo]
+sources: [crameri2020, cumming2007, gospec2026, heer2010, machado2009, rougier2014, scripps2026, weissgerber2015, wikipediacielab2026, wikipediasrgb2026]
