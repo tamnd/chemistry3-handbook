@@ -1,0 +1,56 @@
+# Q1, chapter 11. The function A(1)B(2) + B(1)A(2) + w (A(1)A(2) + B(1)B(2)) with w = 1 - x: x = 0 is the first picture, x = 1 the
+# second one. The energy is (cc + 2 w ci + w^2 ii)/(n (1 + w^2) + 2 w m) + 1/d, from two free atoms. The five numbers of each
+# distance come from the program of data/Q1/h2-five-functions, at the size of the clouds that is best for the mixture there
+# (1.2005, 1.0437 and 0.9995 of a free atom at 1.4, 2.5 and 6 bohr). The size stays the same along each curve.
+inputs:
+  - key: x
+    label: {en: "Mixing, from the first picture (0) to the second (1)", vi: "Pha trộn, từ bức tranh thứ nhất (0) đến thứ hai (1)"}
+    min: 0
+    max: 1
+    step: 0.02
+    start: 0
+readout:
+  - key: ionic
+    label: {en: "Weight of the ionic terms", vi: "Trọng số của các số hạng ion"}
+    unit: ""
+    digits: 2
+  - key: near
+    label: {en: "Energy at 1.4 bohr", vi: "Năng lượng ở 1.4 bohr"}
+    unit: "eV"
+    digits: 2
+  - key: middle
+    label: {en: "Energy at 2.5 bohr", vi: "Năng lượng ở 2.5 bohr"}
+    unit: "eV"
+    digits: 2
+  - key: far
+    label: {en: "Energy at 6 bohr", vi: "Năng lượng ở 6 bohr"}
+    unit: "eV"
+    digits: 2
+say:
+  first:
+    en: "The first picture: all four corners have the same weight. Move away from it and watch all three energies."
+    vi: "Bức tranh thứ nhất: bốn góc có trọng số bằng nhau. Hãy rời khỏi nó và nhìn cả ba năng lượng."
+  before:
+    en: "The ionic corners become smaller, and all three energies go down."
+    vi: "Các góc ion nhỏ dần, và cả ba năng lượng đi xuống."
+  best:
+    en: "Here the energy at 1.4 bohr has its lowest place, near an ionic weight of 0.26."
+    vi: "Ở đây năng lượng tại 1.4 bohr có chỗ thấp nhất, gần trọng số ion 0.26."
+  after:
+    en: "Past the lowest place of 1.4 bohr. Farther apart, the lowest place comes later."
+    vi: "Đã qua chỗ thấp nhất của 1.4 bohr. Khi xa hơn, chỗ thấp nhất đến muộn hơn."
+  second:
+    en: "The second picture: the ionic corners are empty. Only at 6 bohr is this nearly the best."
+    vi: "Bức tranh thứ hai: các góc ion trống. Chỉ ở 6 bohr thì đây mới gần như là tốt nhất."
+# The checks come from the energies of the program of the data folder, in eV from two free atoms.
+checks:
+  - in: {x: 0}
+    out: {ionic: 1, near: -3.484845, middle: -0.878387, far: 5.569892, say: first}
+  - in: {x: 0.8}
+    out: {ionic: 0.2, near: -4.009858, middle: -2.14188, far: 0.407347, say: after}
+  - in: {x: 0.74}
+    out: {ionic: 0.26, say: best}
+  - in: {x: 0.4}
+    out: {ionic: 0.6, say: before}
+  - in: {x: 1}
+    out: {ionic: 0, near: -3.753204, middle: -1.904269, far: -0.013872, say: second}

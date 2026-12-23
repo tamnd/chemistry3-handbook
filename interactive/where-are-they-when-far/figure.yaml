@@ -1,0 +1,42 @@
+# Q1, chapter 11. The space is cut in the middle between two protons d bohr apart, and each half belongs to its atom. A 1s cloud has
+# the part q = exp(-d)(1 + d/2)/2 behind the cut, and S = exp(-d)(1 + d + d^2/3). For A(1)B(2) + B(1)A(2) both electrons are in the
+# same half with the chance (2q(1 - q) + S^2/2)/(1 + S^2). For two electrons in the sum of A and B the chance is 1/2 at any distance.
+# The clouds are those of free atoms. Electron 1 goes to the right and electron 2 upwards.
+inputs:
+  - key: d
+    label: {en: "Distance of the protons (bohr)", vi: "Khoảng cách hai proton (bohr)"}
+    min: 0.6
+    max: 10
+    step: 0.2
+    start: 1.4
+readout:
+  - key: first
+    label: {en: "Both at one atom, one orbital", vi: "Cả hai ở một nguyên tử, một orbital"}
+    unit: "%"
+    digits: 0
+  - key: second
+    label: {en: "Both at one atom, one at each atom", vi: "Cả hai ở một nguyên tử, mỗi nguyên tử một electron"}
+    unit: "%"
+    digits: 1
+say:
+  near:
+    en: "So near, the two pictures say nearly the same. Pull the atoms apart."
+    vi: "Khi gần như vậy, hai bức tranh nói gần như giống nhau. Hãy kéo hai nguyên tử ra xa."
+  between:
+    en: "The right sheet empties the two corners with both electrons at one atom. The left one cannot do it."
+    vi: "Tờ bên phải làm trống hai góc có cả hai electron ở một nguyên tử. Tờ bên trái không làm được."
+  far:
+    en: "Far apart, one electron is at each atom in the right sheet. In the left one every second look still finds two ions."
+    vi: "Khi ở xa, tờ bên phải có một electron ở mỗi nguyên tử. Ở tờ bên trái, cứ hai lần nhìn thì một lần vẫn thấy hai ion."
+# The checks come from data/Q1/h2-five-functions/extract/halves.csv, column atoms, and from its program.
+checks:
+  - in: {d: 1.4}
+    out: {first: 50, second: 39.2365018, say: near}
+  - in: {d: 0.6}
+    out: {second: 47.8290411, say: near}
+  - in: {d: 3}
+    out: {second: 15.8232286, say: between}
+  - in: {d: 5}
+    out: {second: 2.77098671, say: far}
+  - in: {d: 8}
+    out: {first: 50, second: 0.17275, say: far}

@@ -19,7 +19,7 @@ The way to this curve has a history that is worth a minute. In 1933 Hubert James
 Our best mixture has round atoms and two arrangements. It misses 0.72 eV. We gave the two electrons more and more functions and wrote down what each kind brings (@fig:pic-missing).
 
 ::: figure fig:pic-missing {fig=q1-11-what-is-still-missing width=1}
-Where the rest of the depth comes from, at 1.4 bohr. Each step allows the two electrons one more way to avoid each other. The order of the steps is ours, and with another order the steps have other sizes.
+Where the rest of the depth comes from, at 1.4 bohr. The first step gives the atoms a better shape. Each later step allows the two electrons one more way to avoid each other. The order of the steps is ours, and with another order the steps have other sizes.
 :::
 
 | What the function may do | Depth, eV | Step, eV |
