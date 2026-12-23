@@ -34,7 +34,13 @@ No class has tried the labs yet, and no person has tested them. The lab with the
 - *Places of the bands.* Two open tables [@wikipediairtable2026; @libretextsirtable2026]. Other books differ by ten or twenty at some places.
 - *Gases.* Water, heavy water, carbon monoxide, nitrogen and carbon dioxide are from the database of the National Institute of Standards and Technology [@nistwatervib2026; @nistheavywatervib2026; @nistcovib2026; @nistn2vib2026; @nistco2vib2026].
 - *Springs.* The round values in the text were chosen by us so that the computed notes come near the measured ones. They are no measurements.
+- *A mute triple bond.* In the figure with the two triple bonds the light in each window is divided by the light beside the valley, and both windows have the same scale. So a valley of the same depth takes the same share of the light.
+- *Thinning.* The slider for the alcohol uses a rule that we made for the page. If $f$ is the share of free O-H groups, then $f + x f^2 = 1$, with $x = 100$ for the alcohol that is not thinned and $x = 100/n$ when it is $n$ times thinner. The free band stands at 3640 and the wide one at 3340. We gave both bands the same height for one O-H, and this is not true for a real alcohol.
 - *Invented.* The curves in the figures for four C=O windows, for thinning an alcohol, for the two isomers in ultraviolet light, for the four isomers and for the old oil are invented. The words under each of them say so.
+
+## The file with a long chain
+
+The two springs of @sec:ifr-seven-change have 1181 N/m for 1710 and 1079 N/m for 1634. The acid has 1710 and the amide 1634. The nitrogen atom gives its lone pair more easily than oxygen does, so the C=O beside it is the softer one (@sec:ifr-softer). The amide lies even below the usual 1650. The authors of the record do not say why, and neither do we.
 
 ## Where it goes
 

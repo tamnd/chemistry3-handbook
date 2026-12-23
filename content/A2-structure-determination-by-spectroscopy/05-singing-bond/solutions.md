@@ -169,6 +169,10 @@ Pent-3-en-2-one, near 220 nm. Its C=O also lies lower in the infrared. The small
 
 ## A long walk
 
+::: hint exr:ifr-half-a-spring
+Let $L_1$ and $L_2$ be the distances of the two atoms from the point. Balance means $m_1 L_1 = m_2 L_2$, and $L_1 + L_2 = L$.
+:::
+
 ::: answer exr:ifr-half-a-spring
 Atom 1 hangs on the share $m_2/(m_1 + m_2)$ of the spring, with the force constant $k_\mathrm{f}(m_1 + m_2)/m_2$. Both atoms get $(2\pi\nu)^2 = k_\mathrm{f}(m_1 + m_2)/(m_1 m_2)$.
 :::
@@ -184,6 +188,10 @@ For atom 2 the two masses change their places, and the result is the same. It is
 *Check.* For two equal atoms each hangs on half a spring with $2k_\mathrm{f}$. In the section we said so without a proof.
 :::
 
+::: hint exr:ifr-how-far
+One packet has $E = hc\tilde{\nu}$, with $\tilde{\nu}$ in 1/m or $c$ in cm/s. Set half of it equal to the energy of the spring at the end of the swing.
+:::
+
 ::: answer exr:ifr-how-far
 $6.00 \times 10^{-20}$ J. About 11 pm and 19 pm, 10 and 17 percent of the bond. For C=O about 5 and 9 pm, 4 and 8 percent.
 :::
@@ -197,6 +205,10 @@ $6.00 \times 10^{-20}$ J. About 11 pm and 19 pm, 10 and 17 percent of the bond. 
 *Check.* A stiffer spring and a smaller packet both make the swing smaller, so C=O must swing less than C-H. It is an estimate, because a particle of quantum mechanics has no sharp point where it turns round. But the size is right. And the bond is far from breaking.
 :::
 
+::: hint exr:ifr-two-speakers
+Use $\sqrt{1 - x} \approx 1 - x/2$ for small $x$. For the other questions compute the spring from the note first, with @eq:ifr-back.
+:::
+
 ::: answer exr:ifr-two-speakers
 $k_\mathrm{f} = k_0 - w(k_0 - k_1)$. $w$ is 0.08 for the ketone on a ring and 0.13 for the amide. For the ester it is −0.04.
 :::
@@ -208,6 +220,10 @@ because $\sqrt{1 - x} \approx 1 - x/2$ for small $x$. Take $\tilde{\nu}_0$ away,
 2. *Ketone on a ring.* The spring is 1135 N/m, and $w = (1188 - 1135)/688 = 0.08$. *Amide.* The spring is $6.856 \times (1650/130.28)^2 = 1100$ N/m, and $w = 88/688 = 0.13$.
 3. *Ester.* The spring is 1216 N/m, and $w = -28/688 = -0.04$. A share cannot be negative. But $w$ counts from propanone, and we called propanone the pure double bond. It is not: the drawing $\ce{C^+-O^-}$ has some weight in propanone already. In the ester it has less.
 4. No. The formula tells you what a given $w$ does. It does not say how large $w$ is, and not even its sign, when one neighbour both gives and pulls. For that we had to ask the instrument.
+:::
+
+::: hint exr:ifr-strike-out
+Begin with the middle, as in @sec:ifr-order. One curve is empty there. Then look for the two weak bands of an aldehyde.
 :::
 
 ::: answer exr:ifr-strike-out
@@ -235,6 +251,10 @@ Curves 1 and 4 both have =C-H and a C=O. Curve 1 has the two weak bands at 2720 
 *The fifth witness* answers one question well: is there a row? Only pent-1-en-3-one has one, C=C beside C=O. It would have a strong hill near 215 to 220 nm, and the other three would have none.
 :::
 
+::: hint exr:ifr-break-the-verdict
+The spectrum speaks about the whole drop. How many different molecules can be in a drop?
+:::
+
 ::: answer exr:ifr-break-the-verdict
 "An O-H and a C=O together make COOH" is not true. They must sit at one carbon atom. The O-H of an acid would run from 2500 to 3300, and the report says nothing about this place.
 :::
@@ -246,7 +266,3 @@ Curves 1 and 4 both have =C-H and a C=O. Curve 1 has the two weak bands at 2720 
 4. A dry sample parts the wet ketone from the other two: the wide valley goes away with the water. Heavy water does *not* help, for the hydrogen atoms of water and of an alcohol both change places. To part a mixture from a pure substance the infrared needs help from another witness. The mass spectrum of a mixture has more than one heavy ion.
 5. "The sample contains at least one substance with an O-H and at least one with a C=O, and it can be the same one. An acid is unlikely, because the place from 2500 to 2800 is empty." The second sentence holds only if somebody has looked at that place.
 :::
-
-## The file with a long chain
-
-The two springs of @sec:ifr-seven-change have 1181 N/m for 1710 and 1079 N/m for 1634. The acid has 1710 and the amide 1634. The nitrogen atom gives its lone pair more easily than oxygen does, so the C=O beside it is the softer one (@sec:ifr-softer). The amide lies even below the usual 1650. The authors of the record do not say why, and neither do we.

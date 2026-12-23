@@ -51,4 +51,4 @@ We cannot say from these files *which* group does it in D. The $\ce{NH2}$ could 
 
 ## Change one thing {#sec:ifr-seven-change}
 
-One more file in the collection belongs to a long chain. At each of its ends stands an amide, then a C=C, then an acid. Its list has the bands 1710 and 1634 [@chemotionir2026]. Compute both springs. Which band do you give to the acid and which to the amide, and what in this chapter told you so? The answer is in the solutions.
+One more file in the collection belongs to a long chain. At each of its ends stands an amide, then a C=C, then an acid. Its list has the bands 1710 and 1634 [@chemotionir2026]. Compute both springs. Which band do you give to the acid and which to the amide, and what in this chapter told you so? The answer is in the notes of the chapter.

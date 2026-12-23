@@ -11,7 +11,7 @@ A laboratory has an acid with two COOH groups on a benzene ring, and wants each 
 Look at the left end instead (@fig:ifr-empty-place). The acid has its giant valley there, from 2500 to 3300. In the spectrum of the ester this place holds two small C-H bands and nothing else. No O-H, so no acid that this instrument can see.
 
 ::: figure fig:ifr-empty-place {fig=a2-05-empty-place width=1}
-Above, 2-bromobenzene-1,3-dicarboxylic acid. Below, its dimethyl ester. The box is drawn round a place where nothing is. Measured: Chemotion, <https://doi.org/10.14272/loicbodwtpyjiw-uhfffaoysa-n/chmo0000630> and <https://doi.org/10.14272/ghpomfombisjgm-uhfffaoysa-n/chmo0000630>, by J. Haug, CC BY 4.0; we cut the range from 3800 to 1500 cm⁻¹.
+Above, 2-bromobenzene-1,3-dicarboxylic acid. Below, its dimethyl ester. The box is drawn round the place where the wide valley of the acid is missing. Measured: Chemotion, <https://doi.org/10.14272/loicbodwtpyjiw-uhfffaoysa-n/chmo0000630> and <https://doi.org/10.14272/ghpomfombisjgm-uhfffaoysa-n/chmo0000630>, by J. Haug, CC BY 4.0; we cut the range from 3800 to 1500 cm⁻¹.
 :::
 
 Why is an empty place so strong? Because it speaks about *all* suspects with this bond at once. A band at 1727 leaves a long list: esters, aldehydes, ketones, acids. No band between 1650 and 1820 strikes them all out with one stroke.
@@ -30,10 +30,10 @@ No suspect of our list is left but the one with the bridge. Its oxygen atom has 
 
 Before you use an empty place, ask one question. *Would the band be loud if the bond were there?*
 
-Two molecules with a triple bond between carbon atoms show why. In 1-methyl-4-(2-phenylethynyl)benzene the two ends of the triple bond are a little different, because one ring has a $\ce{CH3}$ and the other has none. A weak band stands at 2208 cm⁻¹. In 1,4-bis[2-(4-methylphenyl)ethynyl]benzene there are even *two* triple bonds, each between two rings that are nearly alike, and near 2200 there is nothing to see (@fig:ifr-silent-triple). The authors of the record list no band there.
+Two molecules with a triple bond between carbon atoms show why. In 1-methyl-4-(2-phenylethynyl)benzene the two ends of the triple bond are a little different, because one ring has a $\ce{CH3}$ and the other has none. In 1,4-bis[2-(4-methylphenyl)ethynyl]benzene there are even *two* triple bonds, each between two rings that are nearly alike. Now look at @fig:ifr-silent-triple. Near 2210 each curve has a valley that takes less than two parts in a hundred of the light. The deepest valley of the same curve takes more than fifty. The authors of the records list a weak band at 2208 for the first molecule, and no band near 2200 for the second. In the whole spectrum, drawn on one page, you would pass both valleys and not stop.
 
 ::: figure fig:ifr-silent-triple {fig=a2-05-silent-triple width=1}
-The triple zone of two molecules. Above, one triple bond and a small valley. Below, two triple bonds and none. Measured: Chemotion, <https://doi.org/10.14272/lenvysamnkkwek-uhfffaoysa-n/chmo0000630> and <https://doi.org/10.14272/xopcwknvznrpkl-uhfffaoysa-n/chmo0000630>, by A. Vranic and S. Bräse, CC BY 4.0; we cut the range from 2400 to 2000 cm⁻¹ and drew both on the same scale.
+The triple zone of two molecules, stretched so far that the small waves of the measurement show too. Above, a molecule with one triple bond. Below, one with two. The bar at the left is one part in a hundred of the light. Measured: Chemotion, <https://doi.org/10.14272/lenvysamnkkwek-uhfffaoysa-n/chmo0000630> and <https://doi.org/10.14272/xopcwknvznrpkl-uhfffaoysa-n/chmo0000630>, by A. Vranic and S. Bräse, CC BY 4.0; we cut the range from 2400 to 2000 cm⁻¹ and drew both on the same scale.
 :::
 
 You know the reason from @sec:ifr-silent. A bond with nearly equal ends has nearly no dipole moment, and none that changes. So an empty triple zone strikes out a C≡N with some care, and does not strike out a C≡C in the middle of a molecule at all.

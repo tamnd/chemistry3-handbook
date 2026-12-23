@@ -10,7 +10,7 @@ White light goes into a glass of red water, and red light comes out. Did the wat
 
 Write your prediction before you start. In the light behind the red water I will miss the ______, and the red will be ______ than before.
 
-::: lab lab:ifr-colour-window (Which colours does red water take out of white light?) {kind=home kit=light,pharmacy adult=true materials="food-colour 1 mL, diffraction-film 1 piece, water 200 mL"}
+::: lab lab:ifr-colour-window (Which colours does red water take out of white light?) {kind=home kit=light,pharmacy,kitchen adult=true materials="food-colour 1 mL, diffraction-film 1 piece, water 200 mL, safety-glasses 2 pieces"}
 
 You need the box from @lab:lin-spectroscope. An adult is with you the whole time. Take about half an hour, after sunset. No child under six years and no pet is in the room.
 
@@ -18,13 +18,15 @@ You need the box from @lab:lin-spectroscope. An adult is with you the whole time
 
 The only chemical is food colour in water, so there is no pictogram. The dangers are strong light, and water beside a lamp.
 
+- **Wear:** safety glasses, both of you, from the first drop of colour until the water is in the sink.
 - **Never the sun, and never a laser.** The box does not point at them, not even for a moment. Such light can harm your eyes for life. Work after sunset. A laser pointer stays out of the room.
 - **The lamp.** Take a white LED lamp with a battery, or the torch of a second phone. Nobody looks into the bare lamp, with the eye or through the box. A sheet of white paper stands between the lamp and the water, and you look only at the paper. It is fixed with tape between two heavy books, so that it cannot fall, and the lamp goes on only when it stands. If it falls, switch the lamp off first. Take no lamp that gets hot, because paper burns, and no lamp that gives ultraviolet light.
 - **Batteries.** A small lamp can have a button battery in it, and a small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the lamp goes where no small child can reach it.
 - **Water and electricity.** A household lamp is only the second choice, and it has to be an LED lamp too. It stands where spilled water can reach neither the lamp nor its plug. Nobody touches a lamp or a plug with wet hands.
 - **The glass.** A clear plastic cup with straight walls is better than a glass. It stands in a tray with a rim, and it is filled only to three quarters. No cord lies near the tray. If a glass breaks, an adult picks up the pieces, with thick gloves and a wet paper towel.
-- **Nobody drinks it.** Write "not for drinking" on the cup. After the last photograph the water goes into the sink, with clear water after it, and the cup does not go back to the kitchen.
-- **Food colour** stains cloth, skin and wood. Wear old clothes. Take at most 1 mL, which is about 20 drops. A person who does not tolerate food colours does not do this lab.
+- **Nobody drinks it.** Write "not for drinking" on the cup. The cup does not go back to the kitchen.
+- **Throw away:** after the last photograph the coloured water goes into the sink, with clear water after it. The cup goes into the waste bin, or you keep it for labs.
+- **Stains.** Food colour stains cloth, skin and wood. Wear old clothes. Take at most 1 mL, which is about 20 drops. A person who does not tolerate food colours does not do this lab.
 - **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody else calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **The floor:** wipe up each spill at once, because the room is nearly dark.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______

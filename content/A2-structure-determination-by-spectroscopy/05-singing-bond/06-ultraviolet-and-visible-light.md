@@ -55,7 +55,7 @@ You read such a spectrum with three questions, and they are short.
 2. *Where does the last band lie?* The further to the right, the longer the row. At 220 nm the row is two long, near 290 nm four, and from 400 nm on you see a colour.
 3. *How strong is it?* This needs the amount in the light and the path, and the law from P2 (@def:sol-absorbance). A strong band is a row or a ring. Weak bands can have other reasons.
 
-The curve is drawn the other way round from the infrared. The [[absorbance]] goes *up*, so a band is a hill. The axis has nanometres, and they grow from left to right. And there are no needles. A liquid has one or two wide hills and not twenty, because a molecule can swing in many ways while the electron jumps, and all these steps lie close together.
+The curve is drawn the other way round from the infrared. The absorbance goes *up*, so a band is a hill. The axis has nanometres, and they grow from left to right. And there are no needles. A liquid has one or two wide hills and not twenty, because a molecule can swing in many ways while the electron jumps, and all these steps lie close together.
 
 ## Two isomers, two curves {#sec:ifr-uv-isomers}
 

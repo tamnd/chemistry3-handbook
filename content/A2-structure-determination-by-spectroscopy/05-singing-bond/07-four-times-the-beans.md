@@ -10,9 +10,9 @@ A rubber band holds a small bag, and the bag goes up and down. This is one ball 
 
 Write your prediction before you start. With four times as many beans the bag needs ______ times as long for one swing.
 
-::: lab lab:ifr-rubber (What do four times the mass do to a swing?) {kind=home kit=kitchen,measuring adult=true materials="rubber-band 2 pieces, dry-beans 80 pieces, safety-glasses 2 pieces"}
+::: lab lab:ifr-rubber (What do four times the mass do to a swing?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="rubber-band 2 pieces, dry-beans 20 g, safety-glasses 2 pieces"}
 
-Two people work together, and one of them is an adult. Take about half an hour. You need a thin rubber band and a second one of the same kind, a small light bag of cloth with a cord, 80 dry soybeans or mung beans, a chair with an open back, a cushion, a ruler, and a phone that films in slow motion.
+Two people work together, and one of them is an adult. Take about half an hour. You need a thin rubber band and a second one of the same kind, a small light bag of cloth with a cord, 80 dry soybeans, which weigh less than 20 g together, a chair with an open back, a cushion, a ruler, and a phone that films in slow motion.
 
 ::: safety
 
@@ -34,7 +34,7 @@ Read this first. The danger is in a band that snaps and in small pieces.
 1. The adult loops the band round the top bar of the back of the chair, while nothing hangs on it. Put the cushion on the floor below it.
 2. Count 20 beans into the bag and close it. The adult ties its cord to the band. Lower the bag with a hand under it until only the band carries it, and take the hand away. The floor of the bag is now a hand's width above the cushion. If it is not, change the length of the cord.
 3. Stand the ruler behind the bag, upright, and the phone one metre away on a stack of books (@fig:ifr-lab-rubber).
-4. Start the film in slow motion. Take the bag at its floor from the side, pull it down by about half a centimetre, and never by more than one. Let it go. If the bag hops, or if the cord gets slack, pull less.
+4. Start the film in slow motion. Take the bag at its floor from the side, pull it down by a few millimetres, and never by more than half a centimetre. Let it go. If the bag hops, or if the cord gets slack, pull less.
 5. Play the film. Count five swings, from the lowest place to the lowest place, and read from the film how long they take. A phone tells you how many times slower the film plays. You do not need this number, because only the ratio counts.
 6. Do steps 4 and 5 three times. Write down the three results.
 7. Put a hand under the bag, lift it until the band is slack, and add beans until there are 80. Lower it again, and look at the distance to the cushion. Then do steps 4 to 6.
@@ -57,7 +57,7 @@ Divide the time with 80 beans by the time with 20 beans. For one ball on a perfe
 
 You will probably find less than 2. Before you blame your counting, ask what else goes up and down.
 
-- **The bag has a mass too.** Say that a bean weighs half a gram and the bag weighs 10 g. Then you did not go from 10 g to 40 g, but from 20 g to 50 g, and the ratio is $\sqrt{50/20} = 1.6$. With a bag of 2 g it is $\sqrt{42/12} = 1.9$.
+- **The bag has a mass too.** Say that a bean weighs a fifth of a gram and the bag weighs 10 g. Then you did not go from 4 g to 16 g, but from 14 g to 26 g, and the ratio is $\sqrt{26/14} = 1.4$. With a bag of 2 g it is $\sqrt{18/6} = 1.7$. So take the lightest bag that you have.
 - **A rubber band is no perfect spring.** With a heavy load it is longer, and then it can be softer or stiffer than before.
 
 If you have a kitchen scale, weigh the full bag twice, and compare your ratio with the root of these two numbers. Does it fit better?
