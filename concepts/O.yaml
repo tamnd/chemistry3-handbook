@@ -222,12 +222,12 @@
     vi: phản ứng tách
   forms:
     en: [elimination reactions, elimination, eliminations]
-  home: O1/09-e2-and-e1
+  home: O1/09-e2-and-e1/01-a-base-takes-a-proton
   prerequisites: [leaving-group, pi-bond]
 - id: antiperiplanar
   term:
     en: antiperiplanar
-  home: O1/09-e2-and-e1
+  home: O1/09-e2-and-e1/03-the-shape-it-needs
   prerequisites: [elimination-reaction, conformation]
 - id: regioselectivity
   term:
@@ -235,7 +235,7 @@
     vi: tính chọn lọc vị trí
   forms:
     en: [regioselective]
-  home: O1/09-e2-and-e1
+  home: O1/09-e2-and-e1/02-which-double-bond
   prerequisites: [constitutional-isomers]
 - id: zaitsev-rule
   term:
@@ -243,7 +243,7 @@
     vi: quy tắc Zaitsev
   forms:
     en: [rule of Zaitsev]
-  home: O1/09-e2-and-e1
+  home: O1/09-e2-and-e1/02-which-double-bond
   prerequisites: [elimination-reaction, regioselectivity]
 - id: isotope-effect
   term:
@@ -251,7 +251,7 @@
     vi: hiệu ứng đồng vị động học
   forms:
     en: [kinetic isotope effects, isotope effect, isotope effects]
-  home: O1/09-e2-and-e1
+  home: O1/09-e2-and-e1/01-a-base-takes-a-proton
   prerequisites: [isotope, rate-constant]
 - id: addition-reaction
   term:

@@ -1,0 +1,55 @@
+# O1, chapter 9. Three bromides seen along the bond between the carbon atom with bromine (in front) and the one with the hydrogen atom (behind).
+# The slider turns the carbon atom behind with the clock. The still picture is figs/O1/o1-09-one-plane.py.
+inputs:
+  - key: pick
+    label: {en: "Bromide: 1 2-bromo-2,3-dimethylbutane, 2 and 3 two forms of 2-bromo-2,3-diphenylbutane, (2S,3R) and (2S,3S)", vi: "Bromide: 1 2-bromo-2,3-dimethylbutane, 2 và 3 là hai dạng của 2-bromo-2,3-diphenylbutane, (2S,3R) và (2S,3S)"}
+    unit: ""
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: angle
+    label: {en: "Turn the carbon atom behind", vi: "Xoay nguyên tử carbon phía sau"}
+    unit: "°"
+    min: 0
+    max: 360
+    step: 5
+    start: 60
+readout:
+  - key: gap
+    label: {en: "Angle between H and Br", vi: "Góc giữa H và Br"}
+    unit: "°"
+    digits: 0
+say:
+  closed:
+    en: "The two bonds do not stand opposite. The way to this alkene is closed. Turn on."
+    vi: "Hai liên kết không đối nhau. Đường đến alkene này đóng. Hãy xoay tiếp."
+  near:
+    en: "Nearly there. The clouds of the two bonds begin to stand side by side."
+    vi: "Gần tới rồi. Hai đám mây electron của hai liên kết bắt đầu đứng cạnh nhau."
+  same:
+    en: "H and Br hide each other. The bonds lie in one plane, but the molecule stands on top of a hill."
+    vi: "H và Br che nhau. Hai liên kết nằm trong một mặt phẳng, nhưng phân tử đang ở trên đỉnh dốc."
+  open:
+    en: "H stands opposite to Br, and E2 can happen."
+    vi: "H đứng đối diện Br, và E2 có thể xảy ra."
+  openE:
+    en: "H stands opposite to Br. The two phenyl groups are on opposite sides, and E forms."
+    vi: "H đứng đối diện Br. Hai nhóm phenyl ở hai phía khác nhau, và dạng E tạo thành."
+  openZ:
+    en: "H stands opposite to Br. The two phenyl groups are on one side, and Z forms."
+    vi: "H đứng đối diện Br. Hai nhóm phenyl ở cùng một phía, và dạng Z tạo thành."
+# The forms E and Z from the hands of the two centres were found a second time with rdkit, from the three-dimensional shapes.
+checks:
+  - in: {pick: 1, angle: 60}
+    out: {gap: 60, say: closed}
+  - in: {pick: 1, angle: 180}
+    out: {gap: 180, say: open}
+  - in: {pick: 2, angle: 180}
+    out: {gap: 180, say: openE}
+  - in: {pick: 3, angle: 180}
+    out: {gap: 180, say: openZ}
+  - in: {pick: 2, angle: 195}
+    out: {gap: 165, say: near}
+  - in: {pick: 1, angle: 360}
+    out: {gap: 0, say: same}
