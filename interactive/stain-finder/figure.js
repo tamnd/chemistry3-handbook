@@ -32,14 +32,14 @@ chbFigure("stain-finder", (function () {
     draw: function (v, m, t) {
       var words = WORDS[t.lang] || WORDS.en, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k;
       var a = 9 + 82 * (v.dirt - 1) + 37, b = 9 + 82 * (v.ground - 1) + 37;
-      out.push(line(a, 50, b, 98), line(b, 124, 210, 160));
+      out.push(line(a, 50, b, 98), line(b, 124, m.fits ? 210 : 107, 160));
       out.push(text(9, 16, words.one, "start"));
       for (k = 0; k < 5; k++) out.push(chip(9 + 82 * k, 24, 74, words.dirt[k], BLUE, k === v.dirt - 1));
       out.push(text(9, 90, words.two, "start"));
       for (k = 0; k < 5; k++) out.push(chip(9 + 82 * k, 98, 74, words.ground[k], GREY, k === v.ground - 1));
       out.push(text(9, 156, words.three, "start"));
-      out.push(chip(90, 164, 240, m.fits ? words.take[v.dirt - 1] : words.soap, m.fits ? GOOD : BAD, true));
-      out.push(text(210, 218, m.fits ? "✓" : "✗"));
+      if (m.fits) out.push(chip(90, 164, 240, words.take[v.dirt - 1] + " ✓", GOOD, true));
+      else out.push(chip(9, 164, 196, words.soap + " ✓", GOOD, true), chip(215, 164, 196, words.take[v.dirt - 1] + " ✗", BAD, true));
       return out.join("");
     },
   };

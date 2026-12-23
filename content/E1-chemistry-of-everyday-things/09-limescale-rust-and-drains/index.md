@@ -39,4 +39,4 @@ The answers: a warning; 1 gram; about 550 litres.
 
 Three drops dry on a clean glass. The first is tap water, the second is rain, the third is water from a bottle. Which of them leaves a ring? And if you wanted to take the ring away with one drop of something from the kitchen, what would you choose: oil, dish soap, vinegar or more water?
 
-Write down your answer and your reason. The first page of the next section has the answer for the rings.
+Write down your answer and your reason. The answer for the rings stands in the text before @sec:scl-gas-leaves.

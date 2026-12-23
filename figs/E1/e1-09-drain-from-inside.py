@@ -15,7 +15,7 @@ def inside(c):
     page(c, FULL, 2.7)
     x, y, r, wide = 3.0, 5.2, 1.0, 1.1
     pts, low = bend(x, y, r, 2.6, 1.2)
-    pipe(c, pts, wide, full(pts, low, x, r, 0.0))
+    pipe(c, pts, wide, full(pts, low, x, r, 0.24))
     basin(c, x, y, 4.6, 1.3, wide, 0.75)
     c.path([(x, y), (x, low + 0.02)], color=tint("#0284C7", 0.75), width=28.35 * (wide - 0.12), layer=FILL)
     for s in (-1, 1):

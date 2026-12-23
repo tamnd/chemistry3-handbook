@@ -26,6 +26,6 @@ def tree(c):
     link(c, two, three)
     end = box(c, x, 0.65, wide, 0.85, "One product. Then rinse.", GOOD, strong=True)
     link(c, three, end)
-    for q, y, words in ((one, 8.0, ["You do not know:", "water, dish soap, a cloth"]), (two, 4.35, ["Marble, shell, cracked", "enamel: no acid"]),
-                        (three, 2.5, ["No label, or no gloves", "at hand: not today"])):
-        link(c, q, box(c, out, y, 4.1, 1.05, words, BAD))
+    for q, y, words, colour in ((one, 8.0, ["You do not know:", "water, dish soap, a cloth"], GOOD), (two, 4.35, ["Marble, shell, cracked", "enamel: no acid"], BAD),
+                        (three, 2.5, ["No label, or no gloves", "at hand: not today"], BAD)):
+        link(c, q, box(c, out, y, 4.1, 1.05, words, colour))
