@@ -27,12 +27,12 @@ $$ \text{order in the gas} = 1 - \theta = \text{share of the empty places}. $$ {
 The pocket and the place side by side. Read each row from left to right. The last row is the difference: you can count enzymes by weighing, but the places of a surface you must measure.
 :::
 
-## Three gases on hot metal {#sec:hel-tungsten}
+## Three gases on a metal {#sec:hel-tungsten}
 
 In the 1920s people measured many such reactions. A tungsten or a gold wire hangs in a glass bulb, a current heats it, and a pressure gauge follows the gas. C. N. Hinshelwood collected the results in his book of 1929 [@hinshelwood1929]. Here are three of them, and they are the whole law in three pictures (@fig:hel-from-one-to-zero).
 
 ::: figure fig:hel-from-one-to-zero {fig=p4-11-from-one-to-zero width=1}
-Three gases that fall apart on hot metal. Left: nitrous oxide on gold, half gone after the same time each time. Middle: stibine on antimony, in between. Right: ammonia on tungsten, a straight line down. Points from [@hinshelwood1929], pages 201 to 205. Lines computed.
+Three gases that fall apart on a metal. Left: nitrous oxide on gold, half gone after the same time each time. Middle: stibine on antimony, in between. Right: ammonia on tungsten, a straight line down. Points from [@hinshelwood1929], pages 201 to 205. Lines computed.
 :::
 
 **Nitrous oxide on gold, 900 °C.** The first half goes in 53 minutes when you start with 200 mm of mercury, and in 52 minutes when you start with 400. The half-life does not care, so the order is one (@eq:fad-order-from-halves). The gold is nearly empty. Each molecule that lands finds a place.
@@ -61,7 +61,7 @@ Look at the middle picture once more. In the book, the stibine is described by a
 
 We fitted both to the 27 readings. The power law misses them by at most 0.4 percent of the start, and the law of the places by at most 0.8. Order one misses by 6 percent, and order zero by 11. So the simple orders are out. But between the other two these data hardly decide. Hinshelwood saw it: over a small range the two laws are nearly the same.
 
-This is a common thing, and it is useful to know. *A broken order like 0.6 is often no law of nature. It is a piece of a curve, seen through a small window.* If you go on to a hundred times lower pressure, the power law keeps its 0.6, and the law of the places goes to one. So a run at low pressure can decide what 27 close readings cannot. In @fig:hel-surface-fill-dial you can move the window.
+This is a common thing, and it is useful to know. *A broken order like 0.6 is often no law of nature. It is a piece of a curve, seen through a small window.* Go on to a hundred times lower pressure on paper. The power law keeps its 0.6, and the law of the places goes to one. So a run at low pressure can decide what 27 close readings cannot. In @fig:hel-surface-fill-dial you can move the window.
 
 ::: figure fig:hel-surface-fill-dial {fig=p4-11-surface-fill-dial width=1 interactive=surface-fill-dial}
 The share of the full places, both axes in powers of ten. The slope at each point is the order. In the reader you move the pressure over four powers of ten and read the order.

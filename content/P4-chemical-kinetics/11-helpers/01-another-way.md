@@ -53,7 +53,7 @@ So "a catalyst makes a reaction fast" is only half a sentence. It depends on how
 The share of the new way against the amount of the helper, for the numbers of @ex:hel-share. The axis goes in powers of ten. A hundredfold change of the helper takes the share from a tenth to nine tenths and a little more.
 :::
 
-Turn @eq:hel-ways-add into a plan for measuring. You do several runs with different amounts of the helper, and you draw $k'$ against $[\mathrm{C}]$. You get a straight line. Its slope is $k_\mathrm{c}$. And the place where it starts, at no helper at all, is $k_0$. *You can read the slow old way without waiting for it.* A foot of the line that is not zero says that there is a way without your helper, or a helper that you do not know about: a trace of metal, dust, the wall of the glass.
+Turn @eq:hel-ways-add into a plan for measuring. You do several runs with different amounts of the helper, and you draw $k'$ against $[\mathrm{C}]$. You get a straight line. Its slope is $k_\mathrm{c}$. And the place where it starts, at no helper at all, is $k_0$. *You can read the slow old way without waiting for it.* A foot of the line that is not zero says that there is a way without your helper. Or there is a helper that you do not know about: a trace of metal, dust, the wall of the glass.
 
 And if both ways have a barrier? Then the way with the high barrier gains more from heat. @law:war-two-ways has the slope of such a sum, and there is a problem on it at the end (@exr:hel-two-barriers).
 

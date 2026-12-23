@@ -42,7 +42,7 @@ title: Solutions
 ::: answer chk:two-on-one-surface
 1. At $a = 1 + b = 2$, with $2/16$ = 0.125. At $a$ = 20 it is $20/22^2$ = 0.041, a third.
 2. Minus one.
-3. Second, fourth, first and third, with 24, 4, 3 and 4 pairs that can react.
+3. Second, fourth, third, first, with 24, 8, 4 and 1 pairs that can react. The third surface is as full as the second, and it is of little use.
 4. The product stays on the places, or the helper dies. Put product in at the start. If it is slow from the first minute, the product is the brake.
 :::
 

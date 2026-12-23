@@ -36,7 +36,7 @@ Compare the last two. *The hydroxide ion is nearly forty thousand times as stron
 @fig:hel-three-constants takes the curve apart. Its axis for the rate goes in powers of ten, and then each of the three ways is a straight line. The way with acid falls by a factor of ten for each step of pH. The way with base rises by ten. The way with nothing is flat. The curve follows the highest of the three, and rounds the corners.
 
 ::: figure fig:hel-three-constants {fig=p4-11-three-constants width=1}
-The curve is a sum of three lines. Left arm: $k_\mathrm{H}[\mathrm{H^+}]$. Right arm: $k_\mathrm{OH}[\mathrm{OH^-}]$. Floor: $k_0$. An arm meets the floor where both are equal, at pH 1.4 and at pH 7.9.
+The curve is a sum of three lines. Left arm: $k_\mathrm{H}[\mathrm{H^+}]$. Right arm: $k_\mathrm{OH}[\mathrm{OH^-}]$. Floor: $k_0$. An arm meets the floor where both are equal, at pH 1.4 and at pH 7.8.
 :::
 
 So you can read such a picture in ten seconds. *Is there an arm on the left?* Then acid helps. *An arm on the right?* Then base helps. *Is there a flat floor?* Then the reaction has a way without either, with water only. And an arm with the slope one says that *one* proton, or one hydroxide ion, is there in the step that counts.
