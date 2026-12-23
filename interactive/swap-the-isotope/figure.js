@@ -49,7 +49,7 @@ chbFigure("swap-the-isotope", (function () {
       [[v.a, A - 16], [v.b, A + 16]].forEach(function (n) {
         out.push('<circle class="atom" cx="' + n[1] + '" cy="234" r="15" fill="' + BALL[n[0]] + '"/><text class="symbol" x="' + n[1] + '" y="238.5" font-size="13" fill="#1F2328" text-anchor="middle">' + NAME[n[0]] + "</text>");
       });
-      out.push(text("lab", X(118), Y(6), vi ? "nét đứt: H–H" : "dashed: H–H"));
+      out.push(text("lab", X(118), Y(6), vi ? "nét đứt: H₂" : "dashed: H₂"));
       return out.join("");
     },
   };
