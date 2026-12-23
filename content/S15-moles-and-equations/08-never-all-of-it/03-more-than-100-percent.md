@@ -23,7 +23,9 @@ The group writes: "1.12 g divided by 1.00 g is 1.12. Our yield is 112 percent."
 :::
 
 ::: misconception mis:yld-more-is-a-success (More than 100 percent is a success)
-*"We have more than the book says, so we were good."* A race with a time can have a record. A yield cannot have one over 100 percent. A number like this is a sign, as a red lamp is. It says: look again at what you have weighed.
+*"We have more than the book says, so we were good."* A race with a time can have a record. A yield cannot have one over 100 percent.
+
+A number like this is a sign, as a red lamp is. It says: look again at what you have weighed.
 
 This is an easy slip. We have found no study that counted it.
 :::
@@ -40,7 +42,9 @@ If you dry the powder now, the water leaves and the salt stays. The powder looks
 
 This has a price. The water of the washing also takes a little of the product with it. Too little washing makes the number too large, and too much makes it too small.
 
-A dirty product can hide. Suppose that 0.85 g of chalk has 0.05 g of salt in it. The scale shows 0.90 g, and the yield seems to be 90 percent. Nothing in this number warns you. So a yield below 100 percent does not prove that the powder is pure.
+A dirty product can hide.
+
+Suppose that 0.85 g of chalk has 0.05 g of salt in it. The scale shows 0.90 g, and the yield seems to be 90 percent. Nothing in this number warns you. So a yield below 100 percent does not prove that the powder is pure.
 
 ::: figure fig:yld-check-too-much {fig=s15-08-check-too-much width=1}
 For the second question at the end of this section. Four groups have made the same powder, and the promise was 2.50 g.
@@ -60,7 +64,9 @@ Weigh the powder, wait, and weigh it again. When it has lost mass, there was sti
 When to stop. The last two numbers are the same, so the water has gone. The numbers belong to the model in @fig:yld-still-a-little-wet.
 :::
 
-This rule has made history. In 1905 two chemists at Harvard wanted to know how heavy an atom of chlorine is. They made silver chloride from pure silver and weighed it. Their solid could hold on to a little of the salt that it was made from, up to one part in a thousand. So they left the whole solid in one dish from the start to the end, and none of it ever touched a filter [@richards1905].
+This rule has made history.
+
+In 1905 two chemists at Harvard wanted to know how heavy an atom of chlorine is. They made silver chloride from pure silver and weighed it. Their solid could hold on to a little of the salt that it was made from, up to one part in a thousand. So they left the whole solid in one dish from the start to the end, and none of it ever touched a filter [@richards1905].
 
 In ten runs, 100 g of silver gave 132.867 g of silver chloride on average. Five or six digits are worth something only when nothing sticks to the paper and nothing strange sticks to the solid.
 

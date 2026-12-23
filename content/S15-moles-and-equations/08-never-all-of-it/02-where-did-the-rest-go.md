@@ -18,13 +18,19 @@ Four places where the missing part can be. Two of them hold the product itself. 
 The water under the filter looks clear. It still has a few ions of the product in it, with the ions of the salt. We leave out the water molecules.
 :::
 
-**3. It has not reacted yet.** Think of a large stone in the kiln. Its outside is lime, and the middle was not hot enough for long enough. There it is still limestone.
+**3. It has not reacted yet.** Think of a large stone in the kiln.
+
+Its outside is lime, and the middle was not hot enough for long enough. There it is still limestone.
 
 ::: figure fig:yld-not-all-reacted {fig=s15-08-not-all-reacted width=1}
 Ten units of CaCO₃ at the start. Eight of them have changed, and two have not. The yield of lime is 80 percent, and all atoms are still there.
 :::
 
-**4. It has become something else.** Many reagents can react in more than one way. Glowing charcoal is carbon. With plenty of air it becomes carbon dioxide. With little air a part of it becomes carbon monoxide, CO. That gas is poisonous, and it has no colour and no smell [@epaco2026]. So nobody burns charcoal in a room.
+**4. It has become something else.** Many reagents can react in more than one way.
+
+Glowing charcoal is carbon. With plenty of air it becomes carbon dioxide. With little air a part of it becomes carbon monoxide, CO.
+
+That gas is poisonous, and it has no colour and no smell [@epaco2026]. So nobody burns charcoal in a room.
 
 ::: figure fig:yld-side-product {fig=s15-08-side-product width=1}
 One start and two products. Six atoms of carbon and five molecules of oxygen give four CO₂ and two CO. Of six atoms of carbon, four are in the CO₂.

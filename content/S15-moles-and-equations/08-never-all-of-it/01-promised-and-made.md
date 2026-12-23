@@ -83,9 +83,15 @@ A yield in three views: what you see, what the particles do, and what the symbol
 ## Say it right {#sec:yld-say-it-right}
 
 ::: misconception mis:yld-promise-is-measured (The theoretical yield comes from a careful measurement)
-*"The theoretical yield is what a careful person gets."* Nobody gets it from a scale. It comes from the equation and from the mass of the reagents. You know it before the lab begins. The mass on the scale is the other number.
+*"The theoretical yield is what a careful person gets."* Nobody gets it from a scale.
 
-This mix-up has been seen in class. A study in Zimbabwe tested 485 learners in the last years of school. More than eight in ten had trouble with theoretical yields, and learners took the number for something from an experiment [@shadreck2017]. A study in Ghana asked 78 students who were going to be teachers. There too, some did not know that the mass that is made is always measured, and that the theoretical yield is the largest one possible [@hanson2016].
+It comes from the equation and from the mass of the reagents. You know it before the lab begins. The mass on the scale is the other number.
+
+This mix-up has been seen in class.
+
+A study in Zimbabwe tested 485 learners in the last years of school. More than eight in ten had trouble with theoretical yields, and learners took the number for something from an experiment [@shadreck2017].
+
+A study in Ghana asked 78 students who were going to be teachers. There too, some did not know that the mass that is made is always measured, and that the theoretical yield is the largest one possible [@hanson2016].
 :::
 
 A good test is one question: *can I know this number before the lab?* When the answer is yes, it is the promise.

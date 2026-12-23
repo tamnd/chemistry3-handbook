@@ -16,7 +16,7 @@ The way of the salt. A drawing, because nobody has done the lab yet. The water l
 
 ::: lab lab:yld-salt-back (How much salt comes back?) {kind=home kit=kitchen,measuring materials="salt 10 g, water 50 mL, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need two cups, a spoon, a coffee filter, a wide flat plate of light plastic with a rim, a tray, a dry piece of paper, and a pocket scale with a step of 0.01 g. Plan half an hour on the first day. After that the plate stands for days, and at the end you need half an hour again.
+You need two cups, a spoon, a coffee filter, a tray and a dry piece of paper. You also need a wide flat plate of light plastic with a rim, and a pocket scale with a step of 0.01 g. Plan half an hour on the first day. After that the plate stands for days, and at the end you need half an hour again.
 
 First look at your scale. It must be able to carry the plate. If the plate is too heavy, take a lighter one.
 

@@ -8,7 +8,9 @@ A steel works has a yield of 100 percent on paper. All iron of the ore is in the
 
 ## Where do the atoms go? {#sec:yld-where-atoms-go}
 
-Iron ore has Fe₂O₃ in it. To get the iron, somebody must take the oxygen away. Two gases can do this. One is carbon monoxide, the poisonous gas from @sec:yld-four-places. The other is hydrogen:
+Iron ore has Fe₂O₃ in it. To get the iron, somebody must take the oxygen away.
+
+Two gases can do this. One is carbon monoxide, the poisonous gas from @sec:yld-four-places. The other is hydrogen:
 
 Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂.
 
@@ -21,7 +23,9 @@ Two ways to two atoms of iron. Each atom goes into the metal or into the gas. Th
 In both lines the iron is the same. What leaves with it is different. Now count in masses, because an atom of carbon is twelve times as heavy as an atom of hydrogen.
 
 ::: example ex:yld-two-routes (How much of the start is in the iron?)
-**With CO.** One mole of Fe₂O₃ has 159.7 g, and three moles of CO have 84.0 g. Together this is 243.7 g. Two moles of iron atoms have 111.7 g. So 111.7 divided by 243.7 is 0.458. Of all the mass at the start, 45.8 percent gets into the iron.
+**With CO.** One mole of Fe₂O₃ has 159.7 g, and three moles of CO have 84.0 g. Together this is 243.7 g.
+
+Two moles of iron atoms have 111.7 g. So 111.7 divided by 243.7 is 0.458. Of all the mass at the start, 45.8 percent gets into the iron.
 
 **With H₂.** Three moles of H₂ molecules have only 6.0 g. The start has 165.7 g, and the iron again has 111.7 g. This is 67.4 percent.
 
