@@ -33,7 +33,7 @@ Read this first. The lab uses water and table salt, and the trouble comes from w
 
 **Part one, the budget.** You need a pencil, the ruler and the empty jug.
 
-1. Measure how wide the jug is inside, at the height of the mark. For a width $w$, one millimetre of height holds $\pi w^2/4 \times 0.1$ cm of water. With $w = 10$ cm this is 7.9 mL (@fig:bud-lab-parallax-jug).
+1. Measure how wide the jug is inside, at the height of the mark. For a width $w$ in centimetres, one millimetre of height holds $\pi w^2/4 \times 0.1$ cubic centimetres of water. With $w = 10$ cm this is 7.9 mL (@fig:bud-lab-parallax-jug).
 2. Copy the table below without our numbers, and fill in what you know about each line. Turn each limit into $u_i$ with @eq:bud-flat, and give it in percent of 500 mL or 500 g.
 3. Compute the total. Mark the lines that change from one filling to the next.
 
