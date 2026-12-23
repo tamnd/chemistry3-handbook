@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:k-and-temperature
 1. Đường B đi xuống về phía lạnh, vậy hằng số của nó tăng khi nóng lên, và nó thu nhiệt. Đường A dốc nhất trong những đường đi lên, vậy nó toả nhiều nhiệt nhất.
 2. Từ (1,60; −1,0) đến (2,10; 2,0), độ dốc là 3,0 cho $0{,}50 \times 10^{-3}\,\unit{K^{-1}}$, vậy là 6000 K. $\Delta H^\circ = -8{,}314 \times 6000 = \qty{-49.9}{kJ/mol}$.
-3. Vẫn là 10, nếu nhiệt vẫn bằng không ở giữa hai nhiệt độ. Entropy đẩy nó đi: $\Delta S^\circ = R\ln 10 = \qty{19.1}{J/(K mol)}$.
+3. Vẫn là 10, nếu nhiệt vẫn bằng 0 ở giữa hai nhiệt độ. Entropy đẩy nó đi: $\Delta S^\circ = R\ln 10 = \qty{19.1}{J/(K mol)}$.
 4. Nửa đầu thì đúng. Một phản ứng không cần gì cả. Khi nó nhận nhiệt $q$, môi trường mất entropy $q/T$. Ở chỗ nóng, phần mất này nhỏ hơn, vậy cân bằng dịch về phía sản phẩm.
 :::
 

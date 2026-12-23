@@ -11,7 +11,7 @@ A quarter of an hour in two glasses. Full circles are α, open circles are β. T
 :::
 
 Now fill a third glass with 100 α and 50 β. You do not need a new measurement for it. The molecules are far apart, and none of them knows what else is in the glass. So the 100 α do what they did in the first glass, and the 50 β do half of what the 100 did in the second. Add the two:
-$$ 100 \begin{pmatrix} 0.80 \\ 0.20 \end{pmatrix} + 50 \begin{pmatrix} 0.11 \\ 0.89 \end{pmatrix} = \begin{pmatrix} 80 + 5.5 \\ 20 + 44.5 \end{pmatrix} = \begin{pmatrix} 85.5 \\ 64.5 \end{pmatrix}. $$
+$$ 100 \begin{pmatrix} \qty{0.80}{} \\ \qty{0.20}{} \end{pmatrix} + 50 \begin{pmatrix} \qty{0.11}{} \\ \qty{0.89}{} \end{pmatrix} = \begin{pmatrix} 80 + \qty{5.5}{} \\ 20 + \qty{44.5}{} \end{pmatrix} = \begin{pmatrix} \qty{85.5}{} \\ \qty{64.5}{} \end{pmatrix}. $$
 There are 150 molecules at the start and 150 at the end. A half of a molecule should not worry you: read the numbers as millimoles, or as a mean over many glasses.
 
 Two experiments were enough for *every* mixture. This is what makes a table of numbers strong.
@@ -32,7 +32,7 @@ $$ \mathsf{M}\mathbf{v} = \begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pma
 The last form is the rule of @sec:bal-machine: walk along a row and down the column, multiply, and add. The form before it says more. *The first column is the place where the unit arrow (1, 0) lands, and the second column is the place where (0, 1) lands.* To test it, put $x = 1$ and $y = 0$ into the equation. We print a matrix as a capital without serifs, $\mathsf{M}$, and an arrow in bold, $\mathbf{v}$. By hand you may write both as you like, if you know which is which.
 
 For the glucose, one quarter of an hour is
-$$ \mathsf{M} = \begin{pmatrix} 0.80 & 0.11 \\ 0.20 & 0.89 \end{pmatrix}. $$ {#eq:eig-sugar}
+$$ \mathsf{M} = \begin{pmatrix} \qty{0.80}{} & \qty{0.11}{} \\ \qty{0.20}{} & \qty{0.89}{} \end{pmatrix}. $$ {#eq:eig-sugar}
 Read a column downwards and you follow one form: what becomes of α. Read a row across and you collect one form: where the α at the end comes from. Each column has the sum 1, because no glucose is lost.
 
 The table of a turn in Chapter 8 is a matrix as well. Its two columns are the new places of the two unit arrows, and this is how you wrote it down. So the same rule turns molecules and ages a solution. What do the two have in common? @fig:eig-unit-square shows it on a whole sheet of squared paper.
@@ -50,7 +50,7 @@ A matrix fits when each molecule acts for itself. Suppose that two molecules mus
 ## Two machines in a row {#sec:eig-product}
 
 After the first quarter of an hour comes a second one. Pure α has become (0.80, 0.20). Put this into the machine again:
-$$ 0.80 \begin{pmatrix} 0.80 \\ 0.20 \end{pmatrix} + 0.20 \begin{pmatrix} 0.11 \\ 0.89 \end{pmatrix} = \begin{pmatrix} 0.662 \\ 0.338 \end{pmatrix}. $$
+$$ \qty{0.80}{} \begin{pmatrix} \qty{0.80}{} \\ \qty{0.20}{} \end{pmatrix} + \qty{0.20}{} \begin{pmatrix} \qty{0.11}{} \\ \qty{0.89}{} \end{pmatrix} = \begin{pmatrix} \qty{0.662}{} \\ \qty{0.338}{} \end{pmatrix}. $$
 Do the same with pure β, which has become (0.11, 0.89), and you get (0.186, 0.814). These two results are the columns of a new matrix. It does in one step what the old one did in two (@fig:eig-table-times-table).
 
 ::: definition def:eig-product (The product of two matrices)
@@ -70,7 +70,7 @@ Now the matrix of an hour costs one more multiplication, and that of two hours a
 ## The order counts {#sec:eig-order}
 
 With numbers, 3 times 5 is 5 times 3. With machines this is not so. Suppose that you have an enzyme that destroys β and does not touch α. You use it until half of the β is gone, so quickly that nothing else happens in this time. This step has a matrix too. Pure α goes to (1, 0), and pure β goes to (0, 0.5):
-$$ \mathsf{E} = \begin{pmatrix} 1 & 0 \\ 0 & 0.5 \end{pmatrix}. $$
+$$ \mathsf{E} = \begin{pmatrix} 1 & 0 \\ 0 & \qty{0.5}{} \end{pmatrix}. $$
 
 Take a glass of pure α, 100 parts. If you wait 15 minutes and then use the enzyme, you have (80, 20) and then (80, 10). If you use the enzyme first, it finds no β at all. Then you wait, and the end is (80, 20). @fig:eig-order-counts has both ways.
 
@@ -80,9 +80,9 @@ The same two steps in two orders, from the same start. The amount of α goes to 
 
 ::: example ex:eig-order (Both products)
 *Wait, then take.* The columns of $\mathsf{M}$ go through $\mathsf{E}$. It leaves the first component and halves the second:
-$$ \mathsf{E}\mathsf{M} = \begin{pmatrix} 0.80 & 0.11 \\ 0.10 & 0.445 \end{pmatrix}. $$
+$$ \mathsf{E}\mathsf{M} = \begin{pmatrix} \qty{0.80}{} & \qty{0.11}{} \\ \qty{0.10}{} & \qty{0.445}{} \end{pmatrix}. $$
 *Take, then wait.* The columns of $\mathsf{E}$ go through $\mathsf{M}$. The first one, (1, 0), gives the first column of $\mathsf{M}$. The second one, (0, 0.5), gives half of the second column:
-$$ \mathsf{M}\mathsf{E} = \begin{pmatrix} 0.80 & 0.055 \\ 0.20 & 0.445 \end{pmatrix}. $$
+$$ \mathsf{M}\mathsf{E} = \begin{pmatrix} \qty{0.80}{} & \qty{0.055}{} \\ \qty{0.20}{} & \qty{0.445}{} \end{pmatrix}. $$
 The two tables differ in two places. So $\mathsf{E}\mathsf{M}$ and $\mathsf{M}\mathsf{E}$ are different machines.
 :::
 

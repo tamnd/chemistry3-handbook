@@ -10,3 +10,5 @@ pages: 705-741
 doi: 10.1103/PhysRev.30.705
 accessed: 2026-12-22
 note: Read as a scan. Page 706 has the accident with the bottle of liquid air, pages 716 and 717 the beam of 54 volts at 50 degrees, page 722 Table I with 21 beams, and pages 724 and 725 the distance of 2.15 Å between the rows of atoms and Table II.
+uses:
+  Q1/01: The sixteen beams of Table II, as evidence for the wavelength from the momentum.

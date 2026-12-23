@@ -45,7 +45,7 @@ $$ \mathrm{d}U - T\,\mathrm{d}S \le 0, $$
 và vế trái là độ biến thiên của $U - TS$.
 
 **Kết quả.** Nếu không ai can thiệp, một hệ để ngoài không khí chỉ đi được theo chiều làm $H - TS$ nhỏ đi, còn một hệ trong bình thép chỉ đi được theo chiều làm $U - TS$ nhỏ đi:
-$$ \mathrm{d}G \le 0 \ \text{khi } T, p \text{ không đổi}; \qquad \mathrm{d}A \le 0 \ \text{khi } T, V \text{ không đổi}. $$ {#eq:gib-both-fall}
+$$ \mathrm{d}G \le 0 \ \text{khi giữ nguyên } T, p; \qquad \mathrm{d}A \le 0 \ \text{khi giữ nguyên } T, V. $$ {#eq:gib-both-fall}
 Khi hệ đứng yên thì có dấu bằng. Đại lượng ấy đã đến giá trị thấp nhất của nó.
 :::
 

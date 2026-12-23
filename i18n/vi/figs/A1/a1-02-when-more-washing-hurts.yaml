@@ -1,0 +1,7 @@
+"error, \\%": "sai số, \\%"
+"number of washes": "số lần rửa"
+"best: three washes": "tốt nhất: ba lần rửa"
+"the sum": "tổng"
+"dirt that is left": "chất bẩn còn lại"
+"solid that is washed away": "chất rắn bị rửa trôi"
+"Errors in percent against the number of washes from 1 to 8. The dirt falls fast to nothing. The loss of the solid rises in a straight line, 0.15 percent for each wash. The sum is smallest at three washes, 0.52 percent, and rises after that.": "Các sai số tính bằng phần trăm theo số lần rửa từ 1 đến 8. Chất bẩn giảm nhanh về không. Phần chất rắn bị mất tăng theo đường thẳng, 0,15 phần trăm cho mỗi lần rửa. Tổng nhỏ nhất ở ba lần rửa, 0,52 phần trăm, rồi tăng lên."

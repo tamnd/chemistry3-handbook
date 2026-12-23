@@ -1,0 +1,53 @@
+# A2, chapter 9. One ethanol among seven molecules of heavy water. In each odd step the OH swaps with one of the 14 hydrogens of the water, in each even step
+# two molecules of water swap with each other. The partners come from a fixed row of numbers for each lot. The still picture is figs/A2/a2-09-who-swaps.py.
+inputs:
+  - key: step
+    label: {en: "Swaps done", vi: "Số lần đổi đã xảy ra"}
+    min: 0
+    max: 40
+    step: 1
+    start: 0
+  - key: lot
+    label: {en: "Draw the lots anew", vi: "Bốc thăm lại từ đầu"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+readout:
+  - key: own
+    label: {en: "Swaps in which the ethanol took part", vi: "Số lần đổi có ethanol tham gia"}
+    digits: 0
+  - key: silent
+    label: {en: "Looks at which the ethanol held a D", vi: "Số lần nhìn thấy ethanol đang giữ D"}
+    digits: 0
+say:
+  start:
+    en: "The H with the ring sits on the ethanol. The instrument hears it as OH. Take the first swap."
+    vi: "Nguyên tử H có vòng đang ở trên ethanol. Máy nghe thấy nó là OH. Hãy cho đổi lần đầu tiên."
+  water:
+    en: "The H with the ring is in HOD now. The oxygen atom of the ethanol holds a D and is silent."
+    vi: "Nguyên tử H có vòng giờ nằm trong HOD. Nguyên tử oxygen của ethanol giữ D nên im lặng."
+  back:
+    en: "By lot the H is back on the ethanol. Over a long time this happens in about 1 of 15 looks."
+    vi: "Tình cờ H đã trở về ethanol. Về lâu dài, điều này xảy ra trong khoảng 1 trên 15 lần nhìn."
+  long:
+    en: "Look at the five H on carbon: none of them has moved. The one from the oxygen atom is still in the water."
+    vi: "Hãy nhìn năm nguyên tử H trên carbon: không nguyên tử nào di chuyển. Nguyên tử từ oxygen vẫn còn ở trong nước."
+# From the same rules in Python.
+checks:
+  - in: {step: 0, lot: 1}
+    out: {silent: 0, own: 0, say: start}
+  - in: {step: 1, lot: 1}
+    out: {silent: 1, own: 1, say: water}
+  - in: {step: 4, lot: 2}
+    out: {silent: 4, own: 2, say: water}
+  - in: {step: 7, lot: 3}
+    out: {silent: 7, own: 4, say: long}
+  - in: {step: 20, lot: 1}
+    out: {silent: 20, own: 10, say: long}
+  - in: {step: 39, lot: 5}
+    out: {silent: 35, own: 20, say: long}
+  - in: {step: 40, lot: 8}
+    out: {silent: 40, own: 20, say: long}
+  - in: {step: 21, lot: 1}
+    out: {silent: 20, own: 11, say: back}
