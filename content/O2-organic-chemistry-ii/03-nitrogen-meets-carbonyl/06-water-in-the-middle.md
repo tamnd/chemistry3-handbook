@@ -25,7 +25,7 @@ The slips to copy. A long slip is a piece with carbon atoms, and a short one is 
 3. Move L: take O with both H away. Two hands are free. Join them.
 4. Name the two things on the table. Count the hands once more.
 5. Go back. Which hand must open first, and where does O with its two H go?
-6. Now take the ketone piece and the ring piece with nitrogen, and give this nitrogen one H. Do step 2 and step 3 again. Which slip is missing to make water?
+6. Now take the ketone piece and the ring piece with nitrogen, and give this nitrogen one H. Do step 2 and step 3 again. Which slip is missing, so that O cannot leave with two H?
 7. You may cut one H off a slip with carbon atoms. Which one do you take, and where does the free hand of carbon go?
 
 :::

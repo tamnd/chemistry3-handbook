@@ -471,7 +471,7 @@
     vi: imine
   forms:
     en: [imines]
-  home: O2/03-nitrogen-meets-carbonyl
+  home: O2/03-nitrogen-meets-carbonyl/01-water-goes-out-nitrogen-stays
   prerequisites: [carbonyl-group]
 - id: enamine
   term:
@@ -479,7 +479,7 @@
     vi: enamine
   forms:
     en: [enamines]
-  home: O2/03-nitrogen-meets-carbonyl
+  home: O2/03-nitrogen-meets-carbonyl/03-when-nitrogen-has-no-hydrogen-left
   prerequisites: [imine]
 - id: organometallic-reagent
   term:

@@ -28,7 +28,7 @@ The word of this reaction is **A L H**. It has one letter more than the imine, a
 
 So the product hangs on one number, and you can read it before you draw a single arrow.
 
-::: rule rule:imi-count-the-hydrogens (Count the hydrogen atoms on nitrogen) {lean="none: a rule for mechanisms, with its reason in the text"}
+::: model mod:imi-count-the-hydrogens (Count the hydrogen atoms on nitrogen) {lean="none: a rule for mechanisms, with its reason in the text"}
 Take an amine and an aldehyde or a ketone, with a little acid.
 
 - *Two or three* hydrogen atoms on N: the product is an imine, C=N.
