@@ -27,7 +27,7 @@ After this chapter you can:
 ## Are you ready?
 
 1. What is the oxidation number of chlorine in $\ce{Cl2}$, in $\ce{Cl-}$ and in $\ce{ClO-}$?
-2. In acid, $\ce{Cl2}$ and $\ce{Cl-}$ have the standard potential 1.360 V, and $\ce{Fe^3+}$ and $\ce{Fe^2+}$ have 0.769 V. All four are in one glass. Who takes electrons from whom?
+2. In acid, $\ce{Cl2}$ and $\ce{Cl-}$ have the standard potential 1.360 V, and $\ce{Fe^3+}$ and $\ce{Fe^2+}$ have 0.769 V. Think of all four in one solution. Who takes electrons from whom?
 3. You write a half equation twice as large, with twice the electrons. What happens to $E^\circ$, and what to $\Delta G^\circ$?
 4. A weak acid has $\mathrm{p}K_\mathrm{a} = 7.5$. How much of it has given its proton away at pH 7.5?
 

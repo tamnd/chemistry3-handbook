@@ -153,7 +153,7 @@ Along the line: $(3 \times 1.700 + 2 \times 1.230)/5 = \qty{1.512}{V}$. On the m
 
 (b) Oxygen takes electrons at 1.229 V, iron(II) gives them at 0.769 V, and 0.460 V are left. Deep in the ground there was no air, and in the glass there is.
 
-(c) Well water has a pH near 7. There the oxygen has less pull, but $\ce{Fe^3+}$ does not stay free. It goes into a brown solid with $\ce{OH-}$, and this makes the way up cheaper. For a true sum you need the energy of the solid. The direction is right all the same, and your eyes have confirmed it.
+(c) Well water has a pH near 7. There the oxygen has less pull, but $\ce{Fe^3+}$ does not stay free. It goes into a brown solid with $\ce{OH-}$, and this makes the way up cheaper. For a true sum you need the energy of the solid. The direction is right all the same, and your eyes have confirmed it. The colour does not say if the water is good to drink. Only a test in a laboratory does.
 :::
 
 ## Two ideas together

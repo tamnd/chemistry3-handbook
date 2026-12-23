@@ -48,7 +48,7 @@ At pH 6 this is 97 percent, at pH 9 it is 3 percent.
 The shares of hypochlorous acid and of its ion against the pH, computed with @eq:fro-share-hclo.
 :::
 
-Is this only bookkeeping? No. The small neutral acid disinfects better than the ion. So waterworks add chlorine at a pH where @fig:fro-hypochlorite-share still has much of the acid, and the advice is to stay below pH 8 [@dwi2026].
+Is this only bookkeeping? No. The small neutral acid disinfects better than the ion. Using this is work for a waterworks, which sets the pH of a thin solution and measures it. At home nobody adds an acid to bleach to make it stronger. That is how chlorine gets into a room (@pit:fro-never-mix). So waterworks add chlorine at a pH where @fig:fro-hypochlorite-share still has much of the acid, and the advice is to stay below pH 8 [@dwi2026].
 
 A pool has its window for the same reason. The rules of California ask for a pH between 7.2 and 7.8 [@wilken2017]. @fig:fro-pool puts this window on the curve. At its lower end 69 percent is acid, at its upper end 36 percent. Farther up, less and less of the chlorine is the acid. The lower end must have other reasons, for there the share of the acid is larger. The report does not name them.
 

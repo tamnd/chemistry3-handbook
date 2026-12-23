@@ -36,7 +36,7 @@ say:
     vi: "Một thung lũng. Điểm nằm dưới đoạn thẳng nối hai hàng xóm. Chúng có thể thành nó, còn nó không tách thành chúng."
   number:
     en: "Read the number and the height. For the upper species of chlorine this page says no more."
-    vi: "Hãy đọc số oxi hoá và độ cao. Với các tiểu phân phía trên của clo, trang này không nói thêm."
+    vi: "Hãy đọc số oxi hoá và độ cao. Với các tiểu phân phía trên của chlorine, trang này không nói thêm."
 # From a second program (Python, over the data set). By hand for N2: the line from -2 to +1 passes 0.43 + 2/3 x (1.77 - 0.43) = 1.32 V at zero, above the point.
 checks:
   - in: {element: 1, point: 3}

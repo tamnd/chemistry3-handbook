@@ -36,7 +36,7 @@ say:
     vi: "Mỗi electron là một quả nặng treo ở thế của bước mình. Đòn cân bằng tại trung bình của mọi quả nặng."
   end:
     en: "The line ends at chloride. The landing place stays there."
-    vi: "Dãy kết thúc ở ion clorua. Điểm đến dừng lại ở đó."
+    vi: "Dãy kết thúc ở ion chloride. Điểm đến dừng lại ở đó."
 # From a second program (Python, over the data set). By hand for ClO3- to Cl2: 2 x 1.157 + 2 x 1.673 + 1.630 = 7.290, and 7.290/5 = 1.458.
 checks:
   - in: {from: 1, skip: 2}

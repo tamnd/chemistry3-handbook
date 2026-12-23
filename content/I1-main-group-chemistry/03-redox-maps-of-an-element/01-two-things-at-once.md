@@ -2,13 +2,13 @@
 title: Two things at once
 ---
 
-A glass of water with dissolved chlorine is pale green. Its smell reminds you of a swimming pool. If you count the molecules of chlorine in it, some are missing. More gas went in than there is now.
+Water with much dissolved chlorine is pale green. It stands in a closed bottle in a laboratory, and nobody smells at it. If you count the molecules of chlorine in it, some are missing. More gas went in than there is now.
 
 ## Where the chlorine went {#sec:fro-where-it-went}
 
 The missing part has met water:
 $$ \ce{Cl2(aq) + H2O <=> H+(aq) + Cl-(aq) + HClO(aq)}. $$ {#eq:fro-chlorine-water}
-On the right there are two species with chlorine. One is the chloride ion, which you know from salt. The other one is hypochlorous acid, a chlorine atom with an OH group. @fig:fro-three-views has the glass, the particles and the equation side by side.
+On the right there are two species with chlorine. One is the chloride ion, which you know from salt. The other one is hypochlorous acid, a chlorine atom with an OH group. @fig:fro-three-views has the bottle, the particles and the equation side by side.
 
 ::: figure fig:fro-three-views {fig=i1-03-three-views-chlorine-water width=1}
 Chlorine in water in three views. The particles are not to scale, and most of the water is left out. The arrow points both ways, because the reaction stops before the chlorine is used up.
@@ -26,7 +26,7 @@ In most redox reactions two elements share the work. One gives electrons and the
 In a **disproportionation** one species of an element turns into two others. In one of them the element has a higher oxidation number than before, and in the other one a lower number.
 :::
 
-To test a reaction for it, do the bookkeeping. Write the oxidation number over the element on both sides, once for each product. @fig:fro-bookkeeping does it for the glass of chlorine water. The electrons that go up and the electrons that come down must be the same number.
+To test a reaction for it, do the bookkeeping. Write the oxidation number over the element on both sides, once for each product. @fig:fro-bookkeeping does it for the bottle of chlorine water. The electrons that go up and the electrons that come down must be the same number.
 
 ::: figure fig:fro-bookkeeping {fig=i1-03-bookkeeping-of-one-element width=0.95}
 The books of chlorine, hydrogen and oxygen in @eq:fro-chlorine-water. Hydrogen and oxygen keep their numbers. Chlorine is in both columns.
@@ -100,7 +100,7 @@ Four reactions:
 | D | $\ce{2 Cu+ -> Cu + Cu^2+}$ |
 
 1. In which of them does one element go up and down at once? Write the oxidation numbers.
-2. Your cup of chlorine water has 0.01 mol/L, and 86 percent has turned. Somebody pours in as much clean water again. Does the share go up or down?
+2. A closed flask of chlorine water has 0.01 mol/L, and 86 percent has turned. In thought, take as much clean water again. Does the share go up or down?
 3. Why can neither $\ce{Cl-}$ nor $\ce{ClO4-}$ disproportionate?
 4. In A the oxygen of $\ce{H2O2}$ goes from −1 to −2 and to 0. How many electrons pass from one molecule to the other?
 :::
