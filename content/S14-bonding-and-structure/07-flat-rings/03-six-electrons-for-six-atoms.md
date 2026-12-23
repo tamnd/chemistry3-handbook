@@ -96,7 +96,7 @@ Lines count electrons, two for each line. A circle does not. In benzene it stand
 
 ## Ozone again {#sec:rng-ozone-again}
 
-In Chapter 4 there was a molecule that did not obey its drawing: ozone, $\ce{O3}$. The drawing has a single bond on one side and a double bond on the other. The ruler finds two equal bonds. Chapter 4 left the case open. Now you can close it.
+In @sec:shr-one-drawing there was a molecule that did not obey its drawing: ozone, $\ce{O3}$. The drawing has a single bond on one side and a double bond on the other. The ruler finds two equal bonds. Chapter 4 left the case open. Now you can close it.
 
 ::: example ex:rng-ozone (Two drawings of ozone)
 How many shared pairs has each bond in ozone, and how long should it be?

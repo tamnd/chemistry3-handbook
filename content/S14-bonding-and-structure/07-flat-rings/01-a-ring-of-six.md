@@ -12,7 +12,7 @@ Hexane is a liquid in petrol. Its formula is $\ce{C6H14}$: six carbon atoms in a
 Left, hexane, with no place free. Right, six carbon atoms and only six hydrogen atoms. What do the free places do?
 :::
 
-Count the electrons, as in Chapter 4. Each C brings 4 and each H brings 1. That gives $6 \times 4 + 6 \times 1 = 30$ electrons, or 15 pairs.
+Count the electrons, as in @sec:shr-the-four-steps. Each C brings 4 and each H brings 1. That gives $6 \times 4 + 6 \times 1 = 30$ electrons, or 15 pairs.
 
 Now join the atoms. Suppose that the six carbon atoms form a ring. Six lines hold the ring together, and six more hold the H. Twelve pairs are used, and three are left. No carbon atom has eight electrons yet, because each one has only three lines. So the three pairs must go into the ring as second lines. That gives three double bonds, one at every second side.
 
