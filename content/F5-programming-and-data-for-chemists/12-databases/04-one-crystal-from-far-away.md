@@ -31,10 +31,12 @@ fmt.Printf("density %.3f g/cm³\n", ask.Density(units, 18.015, volume))
 The program asks for the file, takes two numbers out of it, and prints the density. We ran it on 24 December 2026.
 
 ```text
-WAITS
+volume 129.171 Å³, units 4
+density 0.926 g/cm³
+2 questions went out
 ```
 
-Two questions went out: one for the page of rules, and one for the record. We started it a second time. Now the answer came from the store, and the last line was `WAITS`.
+Two questions went out: one for the page of rules, and one for the record. We started it a second time. Now the answer came from the store, and the last line was `0 questions went out`.
 
 The file is a plain text with 83 lines. @fig:dbs-cif shows some of them.
 

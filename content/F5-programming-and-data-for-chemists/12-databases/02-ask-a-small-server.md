@@ -63,7 +63,7 @@ $ go run ./F5/cmd/12-first
 *Break it.* Stop the server and ask again.
 
 ```text
-WAITS
+no answer: Get "http://127.0.0.1:8012/record/water": dial tcp 127.0.0.1:8012: connect: connection refused
 ```
 
 "Connection refused" sounds rude. It only means that nobody opened the door with this number. When you see it, first look whether the server is running.
@@ -184,7 +184,7 @@ func (r Record) Check() error {
 Here the work of Chapter 1 comes back. `formula.Parse` and `formula.Mass` know that $\ce{H2O}$ gives 18.015. For the record with the empty drawer, the program says:
 
 ```text
-WAITS
+water: the record says 0.000 g/mol, and the formula H2O gives 18.015
 ```
 
 ## Inside the server {#sec:dbs-small-server}

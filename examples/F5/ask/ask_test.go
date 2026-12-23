@@ -252,7 +252,7 @@ func TestReadAndCheck(t *testing.T) {
 	}
 }
 
-// 4 × 18.015 / (0.602214 × 129.171) = 0.92637, worked out with a calculator.
+// 4 × 18.015 / (0.602214 × 129.171) = 0.92636, worked out with a calculator.
 func TestCell(t *testing.T) {
 	file := "data_1538173\n_cell_formula_units_Z            4\n_cell_volume                     129.171\n_cell_length_a 4.506(2)\n"
 	volume, err := Field(file, "_cell_volume")
@@ -265,7 +265,7 @@ func TestCell(t *testing.T) {
 	if _, err := Field(file, "_cell_length_c"); err == nil {
 		t.Error("a missing line must be an error")
 	}
-	if d := Density(4, 18.015, volume); d < 0.92636 || d > 0.92638 {
+	if d := Density(4, 18.015, volume); d < 0.92635 || d > 0.92637 {
 		t.Errorf("density %v", d)
 	}
 }

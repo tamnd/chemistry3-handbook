@@ -50,7 +50,23 @@ Two things about these names. We took everyday substances, so that you know them
 Do your own steps first. This is what our program printed.
 
 ```text
-WAITS
+water H2O 18.015 g/mol <nil>
+salt NaCl 58.44 g/mol <nil>
+http://127.0.0.1:8012/record/table-salt: 301: the record moved to /record/salt; correct your list
+caffeine C8H10N4O2 194.194 g/mol <nil>
+... http://127.0.0.1:8012/record/sugar: too fast, we wait 1s
+... http://127.0.0.1:8012/record/sugar: too fast, we wait 2s
+sugar C12H22O11 324.297 g/mol sugar: the record says 324.297 g/mol, and the formula C12H22O11 gives 342.297
+... http://127.0.0.1:8012/record/ice: too fast, we wait 1s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 2s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 4s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 8s
+http://127.0.0.1:8012/record/ice: five times "too fast"; we stop here
+http://127.0.0.1:8012/record/aspirin: 200: a page came, and we wanted data
+http://127.0.0.1:8012/record/quartz: 500: the service has a fault of its own; try once more tomorrow
+http://127.0.0.1:8012/record/vinegar: 404: no such record; is the address right?
+http://127.0.0.1:8012/drafts/water: the rules of the place close this address; we do not ask
+16 questions went out; the answers are in /tmp/f5-ask-lab
 ```
 
 ::: figure fig:dbs-lab-log {fig=f5-12-lab-log-of-the-server width=1}
@@ -60,14 +76,30 @@ The log of the practice server as a graph. The time goes to the right, and each 
 And this is the whole log of that run.
 
 ```text
-WAITS
+the practice server listens at http://127.0.0.1:8012
+  0.0 s  200  /robots.txt         ask-lab/1.0
+  1.0 s  200  /record/water       ask-lab/1.0
+  2.0 s  200  /record/salt        ask-lab/1.0
+  3.0 s  301  /record/table-salt  ask-lab/1.0
+  4.0 s  200  /record/caffeine    ask-lab/1.0
+  8.4 s  429  /record/sugar       ask-lab/1.0
+  9.4 s  429  /record/sugar       ask-lab/1.0
+ 11.4 s  200  /record/sugar       ask-lab/1.0
+ 12.4 s  429  /record/ice         ask-lab/1.0
+ 13.5 s  429  /record/ice         ask-lab/1.0
+ 15.6 s  429  /record/ice         ask-lab/1.0
+ 19.7 s  429  /record/ice         ask-lab/1.0
+ 27.9 s  429  /record/ice         ask-lab/1.0
+ 29.1 s  200  /record/aspirin     ask-lab/1.0
+ 30.2 s  500  /record/quartz      ask-lab/1.0
+ 31.2 s  404  /record/vinegar     ask-lab/1.0
 ```
 
-- **Good records.** WAITS
-- **Questions.** WAITS
-- **The four kinds of waiting.** One second after each answer, because the rules ask for it. Three seconds for caffeine, because the answer was slow. One and two seconds for sugar, and then the third question worked. One, two, four and eight for ice, and then the program gave up.
+- **Good records.** Three names of the list passed everything: water, salt and caffeine. The other seven did not, and each of them for a reason of its own.
+- **Questions.** The program counted 16, and the log has 16 lines. The first one is the page of rules. The closed address `/drafts/water` is not in the log, because the program never asked it.
+- **The four kinds of waiting.** One second after each answer, because the rules ask for it. Three seconds for caffeine, because the answer was slow. One and two seconds for sugar, and then the third question worked. One, two, four and eight for ice, and then the program gave up. The times in the log are a little longer than these pauses, for our computer had other work to do.
 - **The refusal of `Check`.** The record of sugar came with 200, in good JSON, with a good number and a source. But 324.297 is not the mass of $\ce{C12H22O11}$. Two digits changed places. The three digits of the answer cannot know that.
-- **The second run.** WAITS
+- **The second run.** In the second run 10 questions went out. The program did not ask again for water, salt, caffeine and sugar, because their answers lay in the store. The page of rules came again, since a rule can change, and so did the old address of salt. The other new lines are the names that had no good answer: five times ice, then aspirin, quartz and vinegar.
 
 Is it right that the sugar with the wrong mass stays in the store? You can argue about this. The store keeps what the service said, and the service did say it. Our program checks it again each time it takes it out. If you prefer, let your program throw away a record that does not pass. Then it asks again tomorrow, and perhaps somebody has mended it. Write down which way you chose.
 

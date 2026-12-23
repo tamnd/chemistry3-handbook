@@ -7,9 +7,9 @@ from _f5_12 import CHOSEN, FINE, GOOD, LOST, PAPER, RAW, STRUT, Frame, box, dot,
 
 from chb.figlib import BACK, FULL, figure
 
-LOG = ((0.0, 200, "robots.txt"), (1.0, 200, "water"), (2.0, 200, "salt"), (3.0, 301, "table-salt"), (4.0, 200, "caffeine"), (8.0, 429, "sugar"),
-       (9.0, 429, "sugar"), (11.0, 200, "sugar"), (12.0, 429, "ice"), (13.0, 429, "ice"), (15.0, 429, "ice"), (19.0, 429, "ice"), (27.0, 429, "ice"),
-       (28.0, 200, "aspirin"), (29.0, 500, "quartz"), (30.0, 404, "vinegar"))
+LOG = ((0.0, 200, "robots.txt"), (1.0, 200, "water"), (2.0, 200, "salt"), (3.0, 301, "table-salt"), (4.0, 200, "caffeine"), (8.4, 429, "sugar"),
+       (9.4, 429, "sugar"), (11.4, 200, "sugar"), (12.4, 429, "ice"), (13.5, 429, "ice"), (15.6, 429, "ice"), (19.7, 429, "ice"), (27.9, 429, "ice"),
+       (29.1, 200, "aspirin"), (30.2, 500, "quartz"), (31.2, 404, "vinegar"))
 COLOUR = {200: GOOD, 301: CHOSEN, 404: LOST, 429: LOST, 500: LOST}
 
 
@@ -39,12 +39,12 @@ def windows(c):
 
 
 @figure("f5-12-lab-log-of-the-server", size=(FULL, 3.1), kind="graph",
-        alt="The log of the practice server as a graph. The time from 0 to 30 seconds goes to the right, and each address has a row. Sixteen dots, each with its three digits: the page of rules, water, salt and table-salt one second apart, caffeine at 4 s, sugar three times, ice "
-            "five times at 12, 13, 15, 19 and 27 s with longer and longer gaps, then aspirin, quartz and vinegar.")
+        alt="The log of the practice server as a graph. The time from 0 to 31 seconds goes to the right, and each address has a row. Sixteen dots, each with its three digits: the page of rules, water, salt and table-salt one second apart, caffeine at 4 s, sugar three times, ice "
+            "five times at 12, 14, 16, 20 and 28 s with longer and longer gaps, then aspirin, quartz and vinegar.")
 def log(c):
     page(c, FULL, 3.1)
     names = list(dict.fromkeys(name for _, _, name in LOG))
-    f = Frame(c, 2.35, 1.25, 10.7, 6.3, (-1.4, 32), (-0.6, len(names) - 0.4))
+    f = Frame(c, 2.35, 1.25, 10.7, 6.3, (-1.4, 33), (-0.6, len(names) - 0.4))
     f.bottom((0, 5, 10, 15, 20, 25, 30), name="time in the log, in seconds")
     where = {name: len(names) - 1 - k for k, name in enumerate(names)}
     for name, row in where.items():
@@ -58,12 +58,12 @@ def log(c):
             c.segment((before[name] + 0.09, y), (x - 0.09, y), color=LOST, width=2.0)
         before[name] = x
         dot(c, (x, y), 0.09, color=COLOUR[status])
-        c.text((x, y - 0.27 if t in (9.0, 13.0) else y + 0.27), STRUT + str(status), size=FINE, color=COLOUR[status])
+        c.text((x, y - 0.27 if t in (9.4, 13.5) else y + 0.27), STRUT + str(status), size=FINE, color=COLOUR[status])
     x0, y = f.at(4, where["caffeine"])
     x1, _ = f.at(7, where["caffeine"])
     c.segment((x0 + 0.09, y), (x1, y), color=GOOD, width=2.0)
     c.text((x1 + 0.12, y + 0.24), STRUT + "the answer takes 3 s", pos="right", gap=0, size=FINE)
-    x, y = f.at(23, where["ice"])
+    x, y = f.at(23.8, where["ice"])
     c.text((x, y - 0.27), STRUT + "waits 8 s", size=FINE)
-    x, y = f.at(17, where["ice"])
+    x, y = f.at(17.6, where["ice"])
     c.text((x, y - 0.27), STRUT + "waits 4 s", size=FINE)

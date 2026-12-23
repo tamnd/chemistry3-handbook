@@ -110,7 +110,11 @@ func Join(a, b []Row) (pairs []Pair, onlyA, onlyB []string) {
 The two maps are built first, so that a key is found at once and the program does not have to walk through the list each time. The first round fills a map with the values of `b`. In the second round each line of `a` looks for its partner. The third round goes through `b` once more, because the first list knows nothing about lines that only the second one has.
 
 ```text
-WAITS
+rows: 50 and 50
+keys that stand twice: [] []
+pairs by the number of the sample: 47
+only in the first list: ["W-07" "W-23" "W-41"]
+only in the second list: ["W23" "W-7" "w-41"]
 ```
 
 @fig:dbs-vanish shows what happened. Both lists have 50 lines, but only 47 found each other. Look at the lonely ones. One person wrote W-07 and the other W-7. For you it is the same bottle. For the program it is another text.
@@ -121,7 +125,7 @@ Fifty lines and fifty lines give 47 pairs. The three lines without a partner are
 
 Many programs join two lists and say nothing about the lines that fell out. You get 47 lines, they look fine, and the mean is a little wrong. So step 4 is the most important one of the five. A list that lost something must say so. Then a person mends the three keys, in the list and with a note, and joins again.
 
-And the name of the place? It gives WAITS pairs from 50 samples. That mistake at least is loud.
+And the name of the place? It gives 510 pairs from 50 samples. That mistake at least is loud.
 
 ## What you may take along {#sec:dbs-licence}
 

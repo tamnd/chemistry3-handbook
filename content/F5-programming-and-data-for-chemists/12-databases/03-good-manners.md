@@ -187,7 +187,11 @@ The practice server says "too fast" to every question for ice. How many question
 It asks once and gets 429. It waits 1 s and asks, 2 s and asks, 4 s and asks, 8 s and asks. These are 5 questions. The pauses add up to $1 + 2 + 4 + 8 = 15$ s. Then `wait` is 16 s, which is more than 8, and it stops:
 
 ```text
-WAITS
+... http://127.0.0.1:8012/record/ice: too fast, we wait 1s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 2s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 4s
+... http://127.0.0.1:8012/record/ice: too fast, we wait 8s
+http://127.0.0.1:8012/record/ice: five times "too fast"; we stop here
 ```
 
 It does not go on with another address or under another name. "Too fast" five times in a row is a no.
