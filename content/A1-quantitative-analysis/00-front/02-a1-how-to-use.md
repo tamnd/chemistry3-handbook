@@ -55,7 +55,7 @@ Did you find it? The weighings are fine. The powder had $31.40 - 21.40 = 10.00$ 
 
 ## Numbers and signs
 
-- The sign $\pm$ gives one *standard* uncertainty, as in Volume F3. When a page gives the wider range of a certificate, it says so in words.
+- The sign $\pm$ gives one *standard* uncertainty, as in Volume F3, when the page says nothing else. A certificate and the results of Chapter 13 give the wider one, $U$, with a factor $k = 2$, and the page says so.
 - The analyte is blue, the titrant orange, the product green, the indicator violet and the matrix grey, on every page. Where the real colour is the message, the caption says that the colours are real.
 - A constant has a temperature and a crowd of ions around it. @sec:a1-tables says for each one which. Two books can give two numbers for one constant, and both can be right. Chapter 6 has the reason.
 - A problem that plans an analysis with a strong acid or a silver salt is a sum on paper. The work belongs in a teaching laboratory.

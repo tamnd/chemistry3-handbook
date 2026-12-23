@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and no teacher has checked these words. Where the cell is empty, no word is fixed. A word that you do not find here is in the index, or it belongs to Volume P2, F2 or F3.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and nobody who teaches in Vietnamese has checked these words. Where the cell is empty, no word is fixed. A word that you do not find here is in the index, or it belongs to Volume P2, F2 or F3.
 
 ## The question and the sample {#sec:a1-words-question}
 
@@ -67,6 +67,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | method validation | showing before the first use that a method gives what the question needs | @sec:qua-three-people | thẩm định phương pháp |
 | quality control sample | a portion of a material that stays the same, measured again and again | @sec:qua-control-sample | mẫu kiểm soát chất lượng |
 | control chart | the results of a control sample in the order of time, with two limits | @sec:qua-chart | biểu đồ kiểm soát |
+| bone of a result | a line in a drawing for one cause of doubt; the bones come before the numbers | @sec:ubg-bones | |
 
 ## Three pairs that are easy to mix up {#sec:a1-words-pairs}
 

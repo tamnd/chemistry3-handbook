@@ -21,6 +21,7 @@ Fourteen chapters share one alphabet. Some letters have two or three jobs, and t
 | | the same in mg/L, when the standards are weighed | Chapter 11 |
 | $c_0$, $V_0$ | the sample before the first drop | Chapter 5 |
 | | the sample before the first addition | Chapter 11 |
+| $V_0$ | also the volume that a blank takes | Chapter 13 |
 | $c_\mathrm{T}$ | all forms of a substance together | from Chapter 4 on |
 | $c_\mathrm{L}$ | the detection limit | Chapter 11 |
 | $E$ | the potential of a pair, the voltage of a cell | Chapters 8 and 12 |
