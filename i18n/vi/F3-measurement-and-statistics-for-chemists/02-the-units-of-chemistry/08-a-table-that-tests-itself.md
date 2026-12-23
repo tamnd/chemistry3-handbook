@@ -63,7 +63,7 @@ Câu chuyện của chúng tôi về số sulfate năm 1963. Cả hai số in tr
 
 **Cái mà đơn vị bỏ sót.** Sông Amazon có 7,0 mg/L silica, tức 0,117 mmol/L. Đếm số hạt thì nó đứng thứ hai, sau hydrogencarbonate với 0,311 và trước calcium với 0,107. Theo meq/L thì nó không có chỗ nào cả, vì nó không mang điện tích. Cân bằng điện tích có thể hoàn hảo, trong khi gần một phần năm khối lượng chất tan vắng mặt trong danh sách của bạn.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Cài một chỗ sai vào bảng: đổi chỗ hai chữ số trong một số mg/L, như một người đang mệt hay làm. Nhờ một người bạn tìm ra nó. Phép thử có tìm ra *mọi* chỗ sai như thế không?
 - Nhãn trên một chai nước khoáng chỉ ghi mg/L. Với nó thì còn lại phép thử nào, và phép thử ấy tìm ra cái gì? @exr:usi-stained-label có một ví dụ.
