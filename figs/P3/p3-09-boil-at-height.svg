@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="205.27pt" viewBox="0 0 377.96 205.27">
 <!-- figure p3-09-boil-at-height from figs/P3/p3-09-boil-at-height.py, function height; fig:ice-height -->
-<metadata id="m3-figure">{"name": "p3-09-boil-at-height", "source": "figs/P3/p3-09-boil-at-height.py", "function": "height", "labels": ["fig:ice-height"], "sha256": "733dc29f5856f50b846a339788e1ecdf302680424786fcb3e82e0103646170c2", "kind": "graph", "alt": "Two graphs against the height from 0 to 9 kilometres. Left: the pressure falls from 1.01 to 0.33 bar in a bent line. Right: the boiling point falls from 100 to 72 degrees, nearly in a straight line. The summit of Everest is marked on both."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-boil-at-height", "source": "figs/P3/p3-09-boil-at-height.py", "function": "height", "labels": ["fig:ice-height"], "sha256": "e7005f38fd7d5c3fa56ab08f0e28fde46e1fffadf08747510c1e24af25b1d20d", "kind": "graph", "alt": "Two graphs against the height from 0 to 9 kilometres. Left: the pressure falls from 1.01 to 0.33 bar in a bent line. Right: the boiling point falls from 100 to 72 degrees, nearly in a straight line. The summit of Everest is marked on both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

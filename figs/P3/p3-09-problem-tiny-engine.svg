@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="205.27pt" viewBox="0 0 302.5 205.27">
 <!-- figure p3-09-problem-tiny-engine from figs/P3/p3-09-problem-tiny-engine.py, function loop; fig:ice-problem-engine -->
-<metadata id="m3-figure">{"name": "p3-09-problem-tiny-engine", "source": "figs/P3/p3-09-problem-tiny-engine.py", "function": "loop", "labels": ["fig:ice-problem-engine"], "sha256": "bc137c35aefe728ca06aef0607ebda7550e04c135bd63907dd9eb06b4cc78dc6", "kind": "graph", "alt": "Pressure against volume. A flat upper line goes to the right at temperature T, a flat lower line comes back at T minus dT. Two short steep lines close the loop. Its height is dp and its width is the change of volume of boiling."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-problem-tiny-engine", "source": "figs/P3/p3-09-problem-tiny-engine.py", "function": "loop", "labels": ["fig:ice-problem-engine"], "sha256": "324fb01912a795543286376907d4f69f32e950d2d09a4cabc16f0562ac8f24d8", "kind": "graph", "alt": "Pressure against volume. A flat upper line goes to the right at temperature T, a flat lower line comes back at T minus dT. Two short steep lines close the loop. Its height is dp and its width is the change of volume of boiling."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -112,9 +112,11 @@
 <path fill="#1f2328" stroke-width="1.049" stroke="#1f2328" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.277, 0.957, 0.957, -0.277, 250.899, 98.566)"/>
 <path fill="none" stroke-width="1.594" stroke="#1f2328" stroke-miterlimit="10" d="M 64.91 -102.33 L 67.39 -68.03 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
 <path fill="#1f2328" stroke-width="1.049" stroke="#1f2328" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.072, -0.994, -0.994, -0.072, 65.521, 72.788)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 58.03 -99.27 L 58.03 -67.36 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
-<path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0, 0.996, 0.996, 0, 56.364, 99.453)"/>
-<path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0, -0.996, -0.996, 0, 56.364, 71.673)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 246.73 -64.29 L 272.9 -64.29 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 257.76 -102.33 L 272.9 -102.33 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 268.76 -99.27 L 268.76 -67.36 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
+<path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0, 0.996, 0.996, 0, 266.348, 99.453)"/>
+<path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0, -0.996, -0.996, 0, 266.348, 71.673)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 70.73 -151.23 L 240.92 -151.23 " transform="matrix(0.996, 0, 0, -0.996, -1.456, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(-0.996, 0, 0, 0.996, 71.031, 153.241)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0.996, 0, 0, -0.996, 236.597, 153.241)"/>
@@ -229,10 +231,10 @@
 <use xlink:href="#glyph-0-18" x="186.131" y="87.747"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="41.426" y="87.618"/>
+<use xlink:href="#glyph-0-18" x="273.543" y="87.618"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="45.947" y="87.618"/>
+<use xlink:href="#glyph-1-2" x="278.064" y="87.618"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="143.407" y="145.083"/>

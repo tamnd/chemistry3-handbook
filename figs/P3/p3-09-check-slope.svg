@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure p3-09-check-slope from figs/P3/p3-09-check-slope.py, function slope; fig:ice-check-slope -->
-<metadata id="m3-figure">{"name": "p3-09-check-slope", "source": "figs/P3/p3-09-check-slope.py", "function": "slope", "labels": ["fig:ice-check-slope"], "sha256": "578fc99a6552c3d9029d0e61f455f553e660e83802affc0250327a5af46caa93", "kind": "graph", "alt": "Pressure against temperature with three melting lines. P leans to the right and is steep. Q leans to the left. R leans to the right and is the flattest. A cross stands to the left of the line of R."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-check-slope", "source": "figs/P3/p3-09-check-slope.py", "function": "slope", "labels": ["fig:ice-check-slope"], "sha256": "8b0e74fca3ca9e2127129f5657bdfed1f37f15086f1729a813a581197641fd43", "kind": "graph", "alt": "Pressure against temperature with three melting lines. P leans to the right and is steep. Q leans to the left. R leans to the right and is the flattest. A cross stands to the left of the line of R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

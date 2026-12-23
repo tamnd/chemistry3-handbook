@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-09-misconception-map-shows-mixtures from figs/P3/p3-09-misconception-map-shows-mixtures.py, function zone; fig:ice-no-zone -->
-<metadata id="m3-figure">{"name": "p3-09-misconception-map-shows-mixtures", "source": "figs/P3/p3-09-misconception-map-shows-mixtures.py", "function": "zone", "labels": ["fig:ice-no-zone"], "sha256": "5f3d085e373dad860716fbc33953b20ea245006a4f702911256d9e1572085d12", "kind": "graph", "alt": "Left: a map with a walk at 1 atmosphere that crosses the line of melting at one point. Right: temperature against heat for one mole. It climbs to 0 degrees, stays level for 6.01 kilojoules, and climbs again. In the middle of the step half of the ice is water."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-misconception-map-shows-mixtures", "source": "figs/P3/p3-09-misconception-map-shows-mixtures.py", "function": "zone", "labels": ["fig:ice-no-zone"], "sha256": "fa5bbeb94c1143260755826722f9be6e56b44a8bdb48b5a0bb30dfa46ca11b66", "kind": "graph", "alt": "Left: a map with a walk at 1 atmosphere that crosses the line of melting at one point. Right: temperature against heat for one mole. It climbs to 0 degrees, stays level for 6.01 kilojoules, and climbs again. In the middle of the step half of the ice is water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -344,7 +344,7 @@
 <use xlink:href="#glyph-1-10" x="242.872" y="25.632"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-18" x="227.44" y="120.499"/>
+<use xlink:href="#glyph-1-18" x="231.314" y="120.499"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-13" x="267.887" y="120.499"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.65pt" height="162.07pt" viewBox="0 0 373.65 162.07">
 <!-- figure p3-09-clapeyron-1834 from figs/P3/p3-09-clapeyron-1834.py, function time; fig:ice-clapeyron -->
-<metadata id="m3-figure">{"name": "p3-09-clapeyron-1834", "source": "figs/P3/p3-09-clapeyron-1834.py", "function": "time", "labels": ["fig:ice-clapeyron"], "sha256": "8717b28a67813fb8fb515541ead6a57f984ebf166b403f3123100008c2a16a06", "kind": "story", "alt": "A line of time with four marks: 1834 Clapeyron, the slope of the line with an unknown function; 1849 James Thomson, pressure must lower the melting point of ice; 1850 Clausius, the function is the absolute temperature; 1878 Gibbs, the potential and the count of freedoms."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-clapeyron-1834", "source": "figs/P3/p3-09-clapeyron-1834.py", "function": "time", "labels": ["fig:ice-clapeyron"], "sha256": "e03b0b083aa0a81c17dff76b6a2a9c89745aa5108f26098deed9effc50260c6c", "kind": "story", "alt": "A line of time with four marks: 1834 Clapeyron, the slope of the line with an unknown function; 1849 James Thomson, pressure must lower the melting point of ice; 1850 Clausius, the function is the absolute temperature; 1878 Gibbs, the potential and the count of freedoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

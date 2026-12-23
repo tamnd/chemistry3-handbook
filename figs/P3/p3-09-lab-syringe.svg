@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p3-09-lab-syringe from figs/P3/p3-09-lab-syringe.py, function lab; fig:ice-lab -->
-<metadata id="m3-figure">{"name": "p3-09-lab-syringe", "source": "figs/P3/p3-09-lab-syringe.py", "function": "lab", "labels": ["fig:ice-lab"], "sha256": "ee5ed3cc15ff32adfe78bfb399f24ca888ee12f7d95cfa6c2bfa0581d343f741", "kind": "apparatus", "alt": "Left: a syringe with the tip up and a cap on it, 5 millilitres of warm water and no air. Right: the same syringe with its piston pulled to 10 millilitres, vapour over the water and small bubbles in it. Beside them a pair of safety glasses."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-lab-syringe", "source": "figs/P3/p3-09-lab-syringe.py", "function": "lab", "labels": ["fig:ice-lab"], "sha256": "7cf02465b9387f48eabeaf6ef434343d7a08caf0d9ffd241735159936e9f4839", "kind": "apparatus", "alt": "Left: a syringe with the tip up and a cap on it, 5 millilitres of warm water and no air. Right: the same syringe with its piston pulled to 10 millilitres, vapour over the water and small bubbles in it. Beside them a pair of safety glasses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.67pt" height="205.27pt" viewBox="0 0 298.67 205.27">
 <!-- figure p3-09-pressure-pot from figs/P3/p3-09-pressure-pot.py, function cooker; fig:ice-pot -->
-<metadata id="m3-figure">{"name": "p3-09-pressure-pot", "source": "figs/P3/p3-09-pressure-pot.py", "function": "cooker", "labels": ["fig:ice-pot"], "sha256": "28238fea7536ecb31d496625ed8a9bf838ad74db28ed99badc98abc928767bae", "kind": "apparatus", "alt": "A thick pot with a locked lid over a flame. Water with bubbles stands in it, steam over the water. A weight sits on a small hole in the lid and lets a little steam out at 2.0 bar. The thermometer shows 120 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-pressure-pot", "source": "figs/P3/p3-09-pressure-pot.py", "function": "cooker", "labels": ["fig:ice-pot"], "sha256": "bae191433ebdeb487ab7d1a2a788c261a8ddde7b28cfdbbe34c4006c11aaf7b6", "kind": "apparatus", "alt": "A thick pot with a locked lid over a flame. Water with bubbles stands in it, steam over the water. A weight sits on a small hole in the lid and lets a little steam out at 2.0 bar. The thermometer shows 120 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

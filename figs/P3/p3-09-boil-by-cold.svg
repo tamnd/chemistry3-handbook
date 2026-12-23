@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-09-boil-by-cold from figs/P3/p3-09-boil-by-cold.py, function cold; fig:ice-flask-cold -->
-<metadata id="m3-figure">{"name": "p3-09-boil-by-cold", "source": "figs/P3/p3-09-boil-by-cold.py", "function": "cold", "labels": ["fig:ice-flask-cold"], "sha256": "c7da6354373087b0e41ee13f3fb6ec2adeb179b4778a3e5947f6b3dc926e9d58", "kind": "apparatus", "alt": "A round flask hangs upside down behind a screen, closed with a stopper. Its lower half is full of water with bubbles, over it is steam. A jug pours cold water on the round top, and drops hang inside under the glass."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-boil-by-cold", "source": "figs/P3/p3-09-boil-by-cold.py", "function": "cold", "labels": ["fig:ice-flask-cold"], "sha256": "7dbd7df6c93560cee1783703cd7e021e68a24660226dfc3f9c0ee041e0765171", "kind": "apparatus", "alt": "A round flask hangs upside down behind a screen, closed with a stopper. Its lower half is full of water with bubbles, over it is steam. A jug pours cold water on the round top, and drops hang inside under the glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

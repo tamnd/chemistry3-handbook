@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p3-09-lower-and-faster from figs/P3/p3-09-lower-and-faster.py, function rows; fig:ice-lower-faster -->
-<metadata id="m3-figure">{"name": "p3-09-lower-and-faster", "source": "figs/P3/p3-09-lower-and-faster.py", "function": "rows", "labels": ["fig:ice-lower-faster"], "sha256": "35d6cfb256b6f695b27baefba2531f6ad45b4ca09e7776cb6c0e7e499363e00e", "kind": "graph", "alt": "Four rows. Diamond at 25 degrees could fall by 2.90 kilojoules per mole, and nobody has seen it change. Water at minus 10 degrees could fall by 0.21 and waits for a seed. Needles of sulfur could fall by 0.08 and wait a while. Rhombic sulfur heated fast could fall by 0.02."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-lower-and-faster", "source": "figs/P3/p3-09-lower-and-faster.py", "function": "rows", "labels": ["fig:ice-lower-faster"], "sha256": "05c749647fbef474e38388513c2d175b2fd9a09b95e449e963c074cd74097ebf", "kind": "graph", "alt": "Four rows. Diamond at 25 degrees could fall by 2.90 kilojoules per mole, and nobody has seen it change. Water at minus 10 degrees could fall by 0.21 and waits for a seed. Needles of sulfur could fall by 0.08 and wait a while. Rhombic sulfur heated fast could fall by 0.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

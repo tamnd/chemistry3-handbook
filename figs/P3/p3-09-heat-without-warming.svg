@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.47pt" viewBox="0 0 378.1 205.47">
 <!-- figure p3-09-heat-without-warming from figs/P3/p3-09-heat-without-warming.py, function steps; fig:ice-heat-steps -->
-<metadata id="m3-figure">{"name": "p3-09-heat-without-warming", "source": "figs/P3/p3-09-heat-without-warming.py", "function": "steps", "labels": ["fig:ice-heat-steps"], "sha256": "09571d1476f13d2f647322be71a33c69fd83e9f4ee712c4820ce584adc57c819", "kind": "graph", "alt": "Temperature against heat for one mole of water. From minus 20 to 0 degrees with 0.75 kilojoules, flat at 0 degrees for 6.01, up to 100 degrees with 7.53, then flat at 100 degrees for 40.65, by far the longest part."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-heat-without-warming", "source": "figs/P3/p3-09-heat-without-warming.py", "function": "steps", "labels": ["fig:ice-heat-steps"], "sha256": "08b535176cc9d84e41262da85e9da62a84cef25e322f7e92d7a69f72ab60fd5a", "kind": "graph", "alt": "Temperature against heat for one mole of water. From minus 20 to 0 degrees with 0.75 kilojoules, flat at 0 degrees for 6.01, up to 100 degrees with 7.53, then flat at 100 degrees for 40.65, by far the longest part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

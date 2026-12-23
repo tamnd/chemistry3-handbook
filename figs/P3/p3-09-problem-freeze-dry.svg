@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure p3-09-problem-freeze-dry from figs/P3/p3-09-problem-freeze-dry.py, function chamber; fig:ice-problem-dry -->
-<metadata id="m3-figure">{"name": "p3-09-problem-freeze-dry", "source": "figs/P3/p3-09-problem-freeze-dry.py", "function": "chamber", "labels": ["fig:ice-problem-dry"], "sha256": "61a0d24ef2d4c4ed52b713b89042d2c895c502eb47a7c9c298866a484d4ed756", "kind": "apparatus", "alt": "A closed steel chamber. At the left a frozen brown block at minus 20 degrees lies on a shelf with a small heater under it. Arrows go through the thin vapour to a colder plate at minus 50 degrees at the right, which has a coat of ice. A pipe goes to a pump."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-problem-freeze-dry", "source": "figs/P3/p3-09-problem-freeze-dry.py", "function": "chamber", "labels": ["fig:ice-problem-dry"], "sha256": "c49af7c7cba226e5f5e0e208100e5cadc3c4639bb98b1a986015aec6cf8fc7ea", "kind": "apparatus", "alt": "A closed steel chamber. At the left a frozen brown block at minus 20 degrees lies on a shelf with a small heater under it. Arrows go through the thin vapour to a colder plate at minus 50 degrees at the right, which has a coat of ice. A pipe goes to a pump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

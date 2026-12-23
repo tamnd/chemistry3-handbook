@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-09-dry-ice from figs/P3/p3-09-dry-ice.py, function dry; fig:ice-dry-ice -->
-<metadata id="m3-figure">{"name": "p3-09-dry-ice", "source": "figs/P3/p3-09-dry-ice.py", "function": "dry", "labels": ["fig:ice-dry-ice"], "sha256": "7bd381aa2fbbf663db44c2d8fcb372261196dbf1c630aefb91ecb6141c8cb587", "kind": "phase-map", "alt": "Pressure on a logarithmic axis against temperature from 160 to 330 kelvin for carbon dioxide. The corner lies at 216.6 kelvin and 5.2 bar, over the dashed line of 1 bar. That line crosses only the border between solid and gas, at minus 78 degrees. A steel bottle at 20 degrees stands on the line between liquid and gas at 57 bar."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-dry-ice", "source": "figs/P3/p3-09-dry-ice.py", "function": "dry", "labels": ["fig:ice-dry-ice"], "sha256": "77bf5fc3ba4879c78ab08aef57919a5c84d3c4cc04bfa8b4074945d955836a36", "kind": "phase-map", "alt": "Pressure on a logarithmic axis against temperature from 160 to 330 kelvin for carbon dioxide. The corner lies at 216.6 kelvin and 5.2 bar, over the dashed line of 1 bar. That line crosses only the border between solid and gas, at minus 78 degrees. A steel bottle at 20 degrees stands on the line between liquid and gas at 57 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

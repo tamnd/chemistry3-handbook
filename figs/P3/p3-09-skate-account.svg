@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p3-09-skate-account from figs/P3/p3-09-skate-account.py, function skate; fig:ice-skate-account -->
-<metadata id="m3-figure">{"name": "p3-09-skate-account", "source": "figs/P3/p3-09-skate-account.py", "function": "skate", "labels": ["fig:ice-skate-account"], "sha256": "947b8b0fa3a61f82f56fbaf2c438674305741a114899e05b15e9d0580cddca6c", "kind": "graph", "alt": "Left: a blade on ice with an arrow down. Right: two bars on one scale, a tiny one of 0.92 megapascals for the skater and a long one of 60 for the melting of ice at minus 5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-skate-account", "source": "figs/P3/p3-09-skate-account.py", "function": "skate", "labels": ["fig:ice-skate-account"], "sha256": "24dd09b920514433f2d2723c56fa49cc711c8fc7e52273faad06e8f3a2962f98", "kind": "graph", "alt": "Left: a blade on ice with an arrow down. Right: two bars on one scale, a tiny one of 0.92 megapascals for the skater and a long one of 60 for the melting of ice at minus 5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

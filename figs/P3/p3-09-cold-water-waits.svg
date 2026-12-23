@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p3-09-cold-water-waits from figs/P3/p3-09-cold-water-waits.py, function waits; fig:ice-cold-water -->
-<metadata id="m3-figure">{"name": "p3-09-cold-water-waits", "source": "figs/P3/p3-09-cold-water-waits.py", "function": "waits", "labels": ["fig:ice-cold-water"], "sha256": "0985fc12578859bdc65bdb80badf6c2ba9ee9e955ce84118f8a8dd616b97438d", "kind": "graph", "alt": "Vapour pressure in millimetres of mercury from minus 20 to 0 degrees. The line of cold water runs above the line of ice, and they meet at 0 degrees at 4.6. Old readings lie on both lines. An arrow at minus 10 degrees goes from the line of water down to that of ice."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-cold-water-waits", "source": "figs/P3/p3-09-cold-water-waits.py", "function": "waits", "labels": ["fig:ice-cold-water"], "sha256": "d48b991e2efddbf619ea4669a8074bd5b5bafb98f26766549350f4aaa47785f8", "kind": "graph", "alt": "Vapour pressure in millimetres of mercury from minus 20 to 0 degrees. The line of cold water runs above the line of ice, and they meet at 0 degrees at 4.6. Old readings lie on both lines. An arrow at minus 10 degrees goes from the line of water down to that of ice."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,17 +245,17 @@
 <use xlink:href="#glyph-1-15" x="99.747" y="13.849"/>
 </g>
 <g fill="#0d7c72">
-<use xlink:href="#glyph-1-16" x="109.703" y="108.812"/>
-<use xlink:href="#glyph-1-12" x="113.531" y="108.812"/>
-<use xlink:href="#glyph-1-17" x="118.04" y="108.812"/>
-<use xlink:href="#glyph-1-18" x="120.401" y="108.812"/>
+<use xlink:href="#glyph-1-16" x="66.181" y="129.06"/>
+<use xlink:href="#glyph-1-12" x="70.009" y="129.06"/>
+<use xlink:href="#glyph-1-17" x="74.518" y="129.06"/>
+<use xlink:href="#glyph-1-18" x="76.879" y="129.06"/>
 </g>
 <g fill="#0d7c72">
-<use xlink:href="#glyph-1-19" x="127.164" y="108.812"/>
-<use xlink:href="#glyph-1-5" x="133.846" y="108.812"/>
-<use xlink:href="#glyph-1-0" x="137.934" y="108.812"/>
-<use xlink:href="#glyph-1-1" x="140.76" y="108.812"/>
-<use xlink:href="#glyph-1-4" x="144.759" y="108.812"/>
+<use xlink:href="#glyph-1-19" x="83.642" y="129.06"/>
+<use xlink:href="#glyph-1-5" x="90.324" y="129.06"/>
+<use xlink:href="#glyph-1-0" x="94.411" y="129.06"/>
+<use xlink:href="#glyph-1-1" x="97.238" y="129.06"/>
+<use xlink:href="#glyph-1-4" x="101.237" y="129.06"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-7" x="208.477" y="135.819"/>

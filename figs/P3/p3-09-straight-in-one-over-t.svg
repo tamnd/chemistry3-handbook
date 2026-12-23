@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p3-09-straight-in-one-over-t from figs/P3/p3-09-straight-in-one-over-t.py, function straight; fig:ice-one-over-t -->
-<metadata id="m3-figure">{"name": "p3-09-straight-in-one-over-t", "source": "figs/P3/p3-09-straight-in-one-over-t.py", "function": "straight", "labels": ["fig:ice-one-over-t"], "sha256": "853d1e9de1e8c34cda0a958eb3a1e8dc3a419771671f4af72d916d258a796cd2", "kind": "graph", "alt": "Three nearly straight lines that fall to the right, on a logarithmic scale of pressure against 1000 kelvin over temperature. Ammonia crosses the line of 1 atmosphere at minus 33 degrees, ethanol at 78 degrees and water at 100 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-straight-in-one-over-t", "source": "figs/P3/p3-09-straight-in-one-over-t.py", "function": "straight", "labels": ["fig:ice-one-over-t"], "sha256": "e401b6e1f8d1fceaf5caab78a8bbafe13f660e8f68871f8e6aba10a8695e3ca7", "kind": "graph", "alt": "Three nearly straight lines that fall to the right, on a logarithmic scale of pressure against 1000 kelvin over temperature. Ammonia crosses the line of 1 atmosphere at minus 33 degrees, ethanol at 78 degrees and water at 100 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

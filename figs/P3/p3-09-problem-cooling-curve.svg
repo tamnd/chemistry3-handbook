@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-09-problem-cooling-curve from figs/P3/p3-09-problem-cooling-curve.py, function walks; fig:ice-problem-cooling -->
-<metadata id="m3-figure">{"name": "p3-09-problem-cooling-curve", "source": "figs/P3/p3-09-problem-cooling-curve.py", "function": "walks", "labels": ["fig:ice-problem-cooling"], "sha256": "a4463dd31834a6a425bdf57d62e9c221cd7850542fff06232ba75a6d7fdb76da", "kind": "phase-map", "alt": "Left: the map of water from minus 30 to 130 degrees with two arrows to the left. Walk A at 1 atmosphere crosses two lines. Walk B at 0.003 bar crosses one line. Right: empty axes, temperature against lost heat from 0 to 60 kilojoules."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-problem-cooling-curve", "source": "figs/P3/p3-09-problem-cooling-curve.py", "function": "walks", "labels": ["fig:ice-problem-cooling"], "sha256": "c7233b925f5e0a6c09acbcfdc497ed85b1852a426a75c4545f98a9eab9e29b27", "kind": "phase-map", "alt": "Left: the map of water from minus 30 to 130 degrees with two arrows to the left. Walk A at 1 atmosphere crosses two lines. Walk B at 0.003 bar crosses one line. Right: empty axes, temperature against lost heat from 0 to 60 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -272,13 +272,13 @@
 <use xlink:href="#glyph-1-4" x="59.521" y="21.801"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-13" x="124.901" y="55.962"/>
-<use xlink:href="#glyph-1-5" x="131.583" y="55.962"/>
-<use xlink:href="#glyph-1-14" x="135.671" y="55.962"/>
-<use xlink:href="#glyph-1-15" x="138.033" y="55.962"/>
+<use xlink:href="#glyph-1-13" x="86.215" y="74.711"/>
+<use xlink:href="#glyph-1-5" x="92.897" y="74.711"/>
+<use xlink:href="#glyph-1-14" x="96.985" y="74.711"/>
+<use xlink:href="#glyph-1-15" x="99.346" y="74.711"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-16" x="144.849" y="55.962"/>
+<use xlink:href="#glyph-1-16" x="106.163" y="74.711"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-13" x="162.143" y="151.462"/>

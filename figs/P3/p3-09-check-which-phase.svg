@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure p3-09-check-which-phase from figs/P3/p3-09-check-which-phase.py, function lines; fig:ice-check-lines -->
-<metadata id="m3-figure">{"name": "p3-09-check-which-phase", "source": "figs/P3/p3-09-check-which-phase.py", "function": "lines", "labels": ["fig:ice-check-lines"], "sha256": "51bf311ff71bd860238d939173b4e2198a3f9278962e5feb9ff69b5a8f60a3c9", "kind": "graph", "alt": "Three falling lines from 150 to 450 kelvin. A is the least steep, B is steeper, C is steepest. A and B cross at 250 kelvin, B and C at 350 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-check-which-phase", "source": "figs/P3/p3-09-check-which-phase.py", "function": "lines", "labels": ["fig:ice-check-lines"], "sha256": "4ca2144e5ec1a0f13f0749421c2d415cff15b91b1b4f23f0979acacd2dfa810d", "kind": "graph", "alt": "Three falling lines from 150 to 450 kelvin. A is the least steep, B is steeper, C is steepest. A and B cross at 250 kelvin, B and C at 350 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

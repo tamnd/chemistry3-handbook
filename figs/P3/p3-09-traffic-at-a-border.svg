@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p3-09-traffic-at-a-border from figs/P3/p3-09-traffic-at-a-border.py, function traffic; fig:ice-traffic -->
-<metadata id="m3-figure">{"name": "p3-09-traffic-at-a-border", "source": "figs/P3/p3-09-traffic-at-a-border.py", "function": "traffic", "labels": ["fig:ice-traffic"], "sha256": "a95c9eb62eb4594e0554c76a660d0ad6a07bdeed652e02c50be8ad1cb2ef113e", "kind": "particles", "alt": "A closed box. The lower part is crowded with water molecules, the upper part has a few. Four molecules above the surface have arrows down into the liquid, and four have arrows up out of it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-traffic-at-a-border", "source": "figs/P3/p3-09-traffic-at-a-border.py", "function": "traffic", "labels": ["fig:ice-traffic"], "sha256": "a2022174acfd98131f945ff6da110d855d54f967e20c5e77f1d0f0e81ff97a8e", "kind": "particles", "alt": "A closed box. The lower part is crowded with water molecules, the upper part has a few. Four molecules above the surface have arrows down into the liquid, and four have arrows up out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

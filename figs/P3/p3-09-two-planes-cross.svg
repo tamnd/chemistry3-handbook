@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="242.09pt" height="249.57pt" viewBox="0 0 242.09 249.57">
 <!-- figure p3-09-two-planes-cross from figs/P3/p3-09-two-planes-cross.py, function planes; fig:ice-two-planes -->
-<metadata id="m3-figure">{"name": "p3-09-two-planes-cross", "source": "figs/P3/p3-09-two-planes-cross.py", "function": "planes", "labels": ["fig:ice-two-planes"], "sha256": "1605cfbee22fcf266c3e55880b282cd1d4dd56e99fd7976ca7eec697b1cdf33e", "kind": "graph", "alt": "A floor with temperature to the right and pressure to the back. Over it hang two sheets, one for ice and one for water, that cut each other in a line. Ice is lower on the cold side and water on the warm side. The shadow of the line on the floor leans to the cold side as the pressure grows, and it divides the floor into a part for ice and a part for water."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-two-planes-cross", "source": "figs/P3/p3-09-two-planes-cross.py", "function": "planes", "labels": ["fig:ice-two-planes"], "sha256": "40216e9cbc864ba814e4b34be45ee91fca5aa5bcdddb8a8bf037ec3a3915869d", "kind": "graph", "alt": "A floor with temperature to the right and pressure to the back. Over it hang two sheets, one for ice and one for water, that cut each other in a line. Ice is lower on the cold side and water on the warm side. The shadow of the line on the floor leans to the cold side as the pressure grows, and it divides the floor into a part for ice and a part for water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

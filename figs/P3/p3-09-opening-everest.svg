@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-09-opening-everest from figs/P3/p3-09-opening-everest.py, function opening; fig:ice-opening -->
-<metadata id="m3-figure">{"name": "p3-09-opening-everest", "source": "figs/P3/p3-09-opening-everest.py", "function": "opening", "labels": ["fig:ice-opening"], "sha256": "b346986691cd5ea19172eb3ca76cdfc390ed70a9be54087ac36f4e620c017b90", "kind": "drawing", "alt": "Snow in front, high peaks behind under a pale sky. A pot of water boils on a small gas stove. A thermometer in it shows 71 degrees Celsius. Beside it a barometer shows 253 torr."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-opening-everest", "source": "figs/P3/p3-09-opening-everest.py", "function": "opening", "labels": ["fig:ice-opening"], "sha256": "d17ad761495acf3356f8af2b42563a94da950626728d09acf5854f4ed0ec189e", "kind": "drawing", "alt": "Snow in front, high peaks behind under a pale sky. A pot of water boils on a small gas stove. A thermometer in it shows 71 degrees Celsius. Beside it a barometer shows 253 torr."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

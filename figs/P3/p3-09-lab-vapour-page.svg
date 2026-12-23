@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-09-lab-vapour-page from figs/P3/p3-09-lab-vapour-page.py, function paper; fig:ice-lab-paper -->
-<metadata id="m3-figure">{"name": "p3-09-lab-vapour-page", "source": "figs/P3/p3-09-lab-vapour-page.py", "function": "paper", "labels": ["fig:ice-lab-paper"], "sha256": "5177205d9e29264c49d612919e7e14d4f129085edb297feee39f9d99e1d4b5fe", "kind": "graph", "alt": "Squared paper. To the right 1000 kelvin divided by the temperature from 1.4 to 3.6, upward the logarithm of the pressure from minus 5 to 6. One point is drawn, at 3.411 and minus 3.755."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-lab-vapour-page", "source": "figs/P3/p3-09-lab-vapour-page.py", "function": "paper", "labels": ["fig:ice-lab-paper"], "sha256": "15cb4cade811d0846ccf8f24fbc9cb90009a96a768ef6c80fa9cfbf32c619548", "kind": "graph", "alt": "Squared paper. To the right 1000 kelvin divided by the temperature from 1.4 to 3.6, upward the logarithm of the pressure from minus 5 to 6. One point is drawn, at 3.411 and minus 3.755."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
