@@ -38,7 +38,7 @@ Only 1.6 percent of the salt, 0.08 g, stays, and 4.92 g come back.
 
 The same water, the same sand, the same patience, and six times less salt is lost. If you had chosen the second line of the prediction, you were careful, and still too careful.
 
-It looks like a trick, so ask where the gain comes from. In plan A all of the water leaves with the strength of the *last* moment. In plan B the first 14 mL carry away seven tenths of the salt at once, and the next portion meets a much weaker film. No water is wasted on salt that is already gone.
+It looks like a trick, so ask where the gain comes from. In plan A all of the water leaves with *one* strength, and the film that stays behind has this same strength. In plan B the first 14 mL carry away seven tenths of the salt at once, and the next portion meets a much weaker film. No water is wasted on salt that is already gone.
 
 ## The law of the washes {#sec:sep-law}
 
@@ -90,7 +90,7 @@ A solid with a film is only one case. When water that holds a dye is shaken with
 A dye between water and oil. In the picture, each portion of oil takes three quarters of what the water still holds. After three portions 1.6 percent are left.
 :::
 
-F2 has shown how it is done with the hands, and how $f$ follows from the volumes and from the liking of the dye for the oil (@law:dis-many-portions). For an analysis there is one more thought. A share $f$ of one quarter needs four portions for 99 percent, but it needs only the number $f$ to be the *same* each time. When the matrix changes, $f$ may change with it, and then the old number of portions is no longer enough. Soap in the sample would do it.
+F2 has shown how it is done with the hands, and how $f$ follows from the volumes and from the liking of the dye for the oil (@law:dis-many-portions). For an analysis there is one more thought. A share $f$ of one quarter needs four portions for 99 percent. This holds as long as $f$ stays the *same* from sample to sample. When the matrix changes, $f$ may change with it, and then the old number of portions is no longer enough. Soap in the sample would do it.
 
 Can one be cleverer than four times? Yes: let the portions meet the solid one after the other without a pause. A [column]{.idx} is a tube with a fine powder in it, and the liquid runs through from the top. Each thin layer of the powder does what a whole funnel does, and passes its liquid on to the next layer (@fig:sep-funnel-column).
 

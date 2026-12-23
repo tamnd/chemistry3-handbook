@@ -26,10 +26,10 @@ There are three ways out. You can find a question that only the analyte answers.
 
 ## Hide the neighbour {#sec:sep-masking}
 
-Iron is in a solution together with aluminium, and the partner takes both. Now fluoride ions come in. They sit down round the aluminium, up to six of them, and hold it so well that the partner finds no place any more (@fig:sep-mask). The aluminium is still in the glass. It has only stopped answering.
+Iron is in a solution together with aluminium, and the partner takes both. Now fluoride ions come in. They sit down round the aluminium, up to six of them, and hold it so well that the partner finds no place any more (@fig:sep-mask). The aluminium is still in the glass. It has only stopped answering. Fluoride binds iron(III) as well, but a good partner binds the iron more strongly still, and takes it back.
 
 ::: figure fig:sep-mask {fig=a1-02-mask-over-aluminium width=1}
-(a) The partner would take both metals. (b) With fluoride, the aluminium ion has a ring round it, and only the iron is free to answer. (c) The ion $\ce{AlF6^3-}$, with one fluoride at each of its six corners. Fluorides are poisonous.
+(a) The partner would take both metals. (b) With fluoride, the aluminium ion has a ring round it. The partner cannot open this ring, so only the iron answers. (c) The ion $\ce{AlF6^3-}$, with one fluoride at each of its six corners. Fluorides are poisonous.
 :::
 
 ::: definition def:sep-masking (Masking) {lean="none: a definition, with nothing to prove"}
@@ -40,7 +40,7 @@ This one is a real case from a textbook: fluoride hides aluminium and leaves the
 
 A word on the danger. Fluorides are poisonous when they are swallowed [@pubchem2026], and together with an acid they make hydrofluoric acid. This acid is one of the worst substances in any laboratory, because it goes through the skin and harms the body deep inside [@pubchem2026]. A laboratory that uses fluoride as a mask has rules for it that are written down, and trained people. At home a mask of this kind has no place, and no lab of this book uses one.
 
-A good mask has to pass two tests. It must hold the neighbour *more strongly* than the partner does. And it must not touch the *analyte*. Oxalate fails the second one here, because it binds aluminium and iron alike. A mask that hides both is a curtain in front of the whole stage. Chapter 7 puts numbers to "more strongly".
+A good mask has to pass two tests. It must hold the neighbour *more strongly* than the partner does. And it must hold the *analyte* less strongly than the partner does. Oxalate fails the second one here, because it hides aluminium and iron alike. A mask that hides both is a curtain in front of the whole stage. Chapter 7 puts numbers to "more strongly".
 
 ## Take it out {#sec:sep-take-out}
 

@@ -20,7 +20,7 @@ $$ 0.95^4 = 0.815, \qquad 0.98^5 = 0.904 . $$
 So 81.5 percent arrive with the first method and 90.4 percent with the second one.
 :::
 
-The second method has one step more and still brings more home. And note the direction. Scatter goes up and down, so it gets smaller when you take a mean. A loss goes only down. Ten careful repeats of a method that loses 18 percent give a steady mean that is 18 percent too low.
+The second method has one step more and still brings more home. And note the direction. Scatter goes up and down, so it gets smaller when you take a mean. A loss goes only down. Ten careful repeats of the first method give a steady mean that is almost a fifth too low.
 
 @fig:sep-loss-builder lets one step get worse while the others stay.
 
@@ -95,7 +95,7 @@ A result was 4.10, and the report says 4.56. Is this science or make-up?
 
 It depends on three things. Is the recovery *known*, from several additions, or from one? Is it *steady*, about the same on Monday and on Friday, in salad and in cheese? And does the reader *see* it? A corrected result with the words "corrected for a recovery of 90 percent" tells more than an uncorrected one, because each reader can go back. A corrected result without these words is a small lie.
 
-How low may a recovery be? No number holds for everything, because it depends on what will be decided. For traces of pesticides in food, a method may be used in the European Union when its mean recovery lies between 70 and 120 percent, and a result does not have to be corrected as long as the shift is less than 20 percent [@sante2021]. That sounds generous. But the question there is whether a farmer stayed far below a limit. For a tablet, 80 percent would be a disaster: a good tablet would be thrown away, or a bad one sold.
+How low may a recovery be? No number holds for everything, because it depends on what will be decided. For traces of pesticides in food, a method may be used in the European Union when its mean recovery lies between 70 and 120 percent, and a result does not have to be corrected when the shift is less than 20 percent and the uncertainty stays within the 50 percent that the guide allows [@sante2021]. That sounds generous. But the question there is whether a farmer stayed far below a limit. For a tablet, 80 percent would be a disaster: a good tablet would be thrown away, or a bad one sold.
 
 And a recovery *above* 100 percent? Something has come in, or something else answers. The method did not become better than perfect. A scatter of a few percent around 100 is normal, though, so do not search for a ghost behind 101.
 
