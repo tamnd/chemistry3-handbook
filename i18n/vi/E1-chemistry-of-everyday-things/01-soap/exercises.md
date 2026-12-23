@@ -99,7 +99,7 @@ Một quả cầu gồm $N$ phân tử chất hoạt động bề mặt có ph�
 1. Vì sao bán kính của lõi không thể lớn hơn $l$?
 2. Hãy chứng tỏ rằng trên mặt của một lõi có bán kính $r$, mỗi cái đầu có diện tích $3v/r$.
 3. Với một đuôi 12 nguyên tử carbon, $l = \qty{1.51}{nm}$. Lấy $v$ bằng chỗ mà một phân tử dodecane (đođecan), $\ce{C12H26}$, chiếm ở thể lỏng: chất này có 170,3 g/mol và 0,7495 g/mL ở 20 °C [@pubchem2026]. Tính $v$. Một quả cầu tròn có nhiều nhất bao nhiêu phân tử? Diện tích nhỏ nhất cho mỗi cái đầu là bao nhiêu?
-4. Trong một lớp kép phẳng, mỗi cái đầu có diện tích $v/l$. Hãy tính nó. Calcium kéo hai cái đầu lại gần nhau. Bạn chờ đợi cặn có hình dạng gì?
+4. Trong một lớp kép phẳng, mỗi cái đầu có diện tích $v/l$. Hãy tính nó. Calcium kéo hai cái đầu lại gần nhau. Bạn dự đoán cặn có hình dạng gì?
 :::
 
 ::: exercise exr:soa-three-waters {level=3 kind=data}

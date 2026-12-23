@@ -11,7 +11,7 @@ Hãy xem từng ý một trước khi đọc câu trả lời, và nói bạn ng
 ::: misconception mis:soa-soap-eats-fat (Xà phòng ăn hết mỡ)
 Một cái chảo dính mỡ được rửa bằng xà phòng. Một phút sau mỡ ở đâu: mất hẳn, biến thành thứ khác, hay ở trong nước?
 
-Nó ở trong nước, và vẫn là mỡ. @fig:soa-three-steps vẽ cùng một lượng mỡ trước và sau, lúc đầu là một mảng, sau đó là nhiều giọt nhỏ. Nói "mỡ tan ra" cũng không đúng. Muối thì tan, và khi ấy mỗi ion ở riêng một mình. Còn một giọt mỡ giữ hàng triệu triệu phân tử thành một khối, và bạn thấy các giọt dưới dạng nước đục. Để nước rửa bát nguội đi, một phần mỡ lại nổi lên trên (@sec:soa-off-the-plate).
+Nó ở trong nước, và vẫn là mỡ. @fig:soa-three-steps vẽ cùng một lượng mỡ trước và sau, lúc đầu là một mảng, sau đó là nhiều giọt nhỏ. Nói "mỡ tan ra" cũng không đúng. Muối thì tan, và khi ấy mỗi ion ở riêng một mình. Còn một giọt mỡ giữ rất nhiều triệu phân tử thành một khối, và bạn thấy các giọt dưới dạng nước đục. Để nước rửa bát nguội đi, một phần mỡ lại nổi lên trên (@sec:soa-off-the-plate).
 
 Có một thứ đúng là cắt chất béo thành từng mảnh, đó là xút (@sec:soa-not-at-home). Vì thế chỗ của nó là trong nhà máy chứ không phải trên bồn rửa nhà bạn.
 :::

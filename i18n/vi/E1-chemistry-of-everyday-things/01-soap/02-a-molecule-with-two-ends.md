@@ -100,5 +100,5 @@ Trông như thể xà phòng đẩy. Nhưng hãy nhìn một hạt. Nước sạ
 1. Phần nào của $\ce{CH3(CH2)10COO-}$ là đầu, và cả ion có bao nhiêu nguyên tử carbon?
 2. Sáp nến có những cái đuôi dài và nổi trên nước. Vì sao nó không phải là chất hoạt động bề mặt?
 3. Vẽ một giọt dầu trong nước với tám phân tử xà phòng ở ranh giới. Các đuôi quay về phía nào? Rồi vẽ một giọt nước trong dầu.
-4. Bạn làm lại trò hạt tiêu với một ngón tay dính dầu và không có xà phòng. Bạn chờ đợi điều gì, và điều gì sẽ làm bạn ngạc nhiên?
+4. Bạn làm lại trò hạt tiêu với một ngón tay dính dầu và không có xà phòng. Bạn dự đoán điều gì, và điều gì sẽ làm bạn ngạc nhiên?
 :::
