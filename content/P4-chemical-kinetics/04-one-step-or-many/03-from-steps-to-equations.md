@@ -72,7 +72,7 @@ Are there more? Five substances have five rows. If three of the columns are inde
 For the check questions 1 and 2. The table of a list with a helper E. One row is missing.
 :::
 
-In a list with a catalyst you find one sum more than you have kinds of atoms. The helper is somewhere all the time, free or bound, so *free plus bound* is constant. This sum carries half of Chapter 11.
+In a list with a catalyst one of the sums counts the helper. It is somewhere all the time, free or bound, so *free plus bound* is constant. This sum carries half of Chapter 11.
 
 ::: check chk:from-steps-to-equations
 1. Fill in the missing row of @fig:ste-check-one-row.

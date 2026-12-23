@@ -41,7 +41,7 @@ Say that "there" means closer than one diameter of a small molecule. We take $d 
 $$ n = \frac{p}{\const{k_B}\,T} = \frac{\qty{1.00e5}{Pa}}{\qty{1.381e-23}{J/K} \times \qty{298}{K}} = \qty{2.43e25}{m^{-3}} $$
 molecules in a cubic metre. The sphere with the radius $d$ has the volume $\tfrac{4}{3}\pi d^3 = \qty{2.12e-28}{m^3}$. The product is 0.0052.
 
-So a third one is near in about 1 of 190 meetings. This is a rough number. With 0.30 nm for $d$ it is 1 of 370, and with 0.40 nm it is 1 of 150. But it is not one half, and it is not one in a million.
+So a third one is near in about 1 of 190 meetings. This is a rough number. With 0.30 nm for $d$ it is 1 of 360, and with 0.40 nm it is 1 of 150. But it is not one half, and it is not one in a million.
 :::
 
 Two things follow. A step with three partners is rare and still possible. When two atoms join, they need the third one, because somebody has to carry the energy away. Chapter 9 is about this. And the number goes with the pressure: at a tenth of the pressure a third partner is ten times as rare. For four partners you multiply by such a factor once more. We know of no step with four, and an equation with five molecules on the left is a sum.
@@ -54,7 +54,7 @@ The chance that a third molecule is within 0.37 nm when two have met, at 25 °C,
 
 For a sum you must measure the law. For a step you can write it down, and here is why. Take a step $\ce{A + B -> C}$, and put twice as many A into the vessel. Nothing about a single event has changed. There are twice as many pairs of an A and a B, and so twice as many events in each second.
 
-::: law law:ste-rate-of-a-step (The rate of an elementary step) {evidence=lab:ste-the-iodide-of-1899 lean="none: a statement about nature, for a mixture in which the partners are spread at random"}
+::: law law:ste-rate-of-a-step (The rate of an elementary step) {evidence=lab:ste-counters lean="none: a statement about nature, for a mixture in which the partners are spread at random"}
 The rate of an elementary step is a constant times the concentration of each particle that takes part, each counted as often as it takes part. For steps with one and with two particles:
 $$ \ce{A ->}:\; r = k\,[\mathrm{A}], \qquad \ce{A + B ->}:\; r = k\,[\mathrm{A}][\mathrm{B}], \qquad \ce{2A ->}:\; r = k\,[\mathrm{A}]^2. $$ {#eq:ste-rate-of-a-step}
 The constant depends on the temperature, and not on the concentrations.

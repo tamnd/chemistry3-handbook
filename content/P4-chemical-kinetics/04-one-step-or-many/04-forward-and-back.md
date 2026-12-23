@@ -8,6 +8,8 @@ Watch a film of one event. A molecule $\ce{H2}$ and a molecule $\ce{I2}$ come to
 Four pictures from the film of one step. Read from the left it is $\ce{H2 + I2 -> 2HI}$, read from the right it is the way back. The middle of the film is the same for both. Drawn, not computed.
 :::
 
+In this section we take hydrogen and iodine as one step. @sec:what-a-law-cannot-say asks if that is true. The ratio of the two constants comes out the same if the way goes through iodine atoms, because then each step of that list is balanced.
+
 So each step has a way back that goes over the same places in the opposite order. In a fresh mixture you do not see it, because there are no products yet. Later both ways are busy.
 
 ::: figure fig:ste-two-streams {fig=p4-04-two-streams width=1}

@@ -14,7 +14,7 @@ This is a data set to analyse, and nobody should repeat the work at home.
 
 - Concentrations count the gas at 0 °C and 760 mm of mercury as 1, so 1 is 1/22.414 mol/L. Times are in minutes.
 - The rate law of the paper is dx/dt = k1 (a - x/2)(b - x/2) - k x², with x for HI, a for hydrogen and b for iodine at the start. The constants k1 and k both count the HI. The rate of H2 + I2 → 2 HI, as this book defines it, is half of dx/dt, so its two constants are half of k1 and of k. We checked this with the printed runs: only this reading gives the printed x.
-- ξ is the part of the HI that has fallen apart at the balance. K = [H2][I2]/[HI]² = ξ²/(4(1 - ξ)²), and k/K is the constant of the way together that the other two numbers give.
+- ξ is the part of the HI that has fallen apart at the balance. K = [H2][I2]/[HI]² = ξ²/(4(1 - ξ)²), and k/K is the constant of the way together that the other two numbers give. Chapter 4 of P4 turns this round: it writes α for ξ, and its K is [HI]²/([H2][I2]), so it multiplies k with K.
 - T is t + 273, as in the paper.
 
 ## Files
