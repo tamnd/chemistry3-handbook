@@ -16,7 +16,7 @@ Cũng một dòng nước ấy lấy đá đi ở chỗ này và để đá lạ
 - *Tích số tan.* Thứ đứng yên là tích các ion tự do, mỗi ion mang số mũ bằng số lượng của nó. Từng nồng độ riêng thì không cố định.
 - *Độ tan.* Đếm các ion thì từ tích số bạn tính ra được bao nhiêu muối tan. Chỉ xếp thứ tự hai muối theo $K_\mathrm{sp}$ khi chúng cùng loại.
 - *Ion chung.* Một ion đã có sẵn trong nước đẩy ion kia ra ngoài.
-- *Tỉ số bão hoà.* $\Omega$ dưới 1: chất rắn tan. Trên 1: chất rắn có thể hình thành, nhưng có thể còn chờ. Sỏi thận và những giọt nước trong sống trong phòng chờ ấy.
+- *Tỉ số bão hoà.* $\Omega$ dưới 1: chất rắn tan. Trên 1: chất rắn có thể hình thành, nhưng có thể còn chờ. Sỏi thận và nước quá bão hoà mà vẫn trong veo đều ở trong phòng chờ ấy.
 - *Acid.* Nó lấy ion âm đi khi ion ấy là một base, như carbonate và hydroxide. Số ion quay về ít hơn số ion rời đi, nên chất rắn tan.
 - *Hang động và ấm nước.* Carbon dioxide hoà tan đá vôi. Khi khí rời đi, hoặc khi nước nóng lên, đá quay lại.
 - *Phức chất.* Một phối tử giữ lấy ion kim loại. Vẫn là chỗ rò rỉ ấy, ở phía bên kia.

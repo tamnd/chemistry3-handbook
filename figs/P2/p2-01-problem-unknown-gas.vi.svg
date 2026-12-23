@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.66pt" height="171.74pt" viewBox="0 0 281.66 171.74">
 <!-- figure p2-01-problem-unknown-gas from figs/P2/p2-01-problem-unknown-gas.py, function problem_unknown_gas; fig:eqp-problem-unknown-gas -->
-<metadata id="m3-figure">{"name": "p2-01-problem-unknown-gas", "source": "figs/P2/p2-01-problem-unknown-gas.py", "function": "problem_unknown_gas", "labels": ["fig:eqp-problem-unknown-gas"], "sha256": "1f3e10037ad0b2c9b2c8f85c9858bf09e507aeda457babc324cd4c06f3906d47", "kind": "graph", "sidecar": "bdbb05411bf1f441777d9b2e5622e0b012eaedb4b66e02cf2043da1136e4984b", "alt": "Graph of the loss of mass against the mass of the powder. Five points for 1 to 5 g lie on a straight line that does not go through the origin: 0.28, 0.69, 1.10, 1.50, 1.92 g. Simulated."}</metadata>
+<metadata id="m3-figure">{"name": "p2-01-problem-unknown-gas", "source": "figs/P2/p2-01-problem-unknown-gas.py", "function": "problem_unknown_gas", "labels": ["fig:eqp-problem-unknown-gas"], "sha256": "1f3e10037ad0b2c9b2c8f85c9858bf09e507aeda457babc324cd4c06f3906d47", "kind": "graph", "sidecar": "cdd6cd41d9423dd1145c72ac4def4cc85f1003d5e36ff1b8060aa9a06b27f61f", "alt": "Graph of the loss of mass against the mass of the powder. Five points for 1 to 5 g lie on a straight line that does not go through the origin: 0.28, 0.69, 1.10, 1.50, 1.92 g. Simulated."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
