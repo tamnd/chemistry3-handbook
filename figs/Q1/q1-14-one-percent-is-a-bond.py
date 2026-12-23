@@ -25,9 +25,9 @@ def one_percent(c):
     bar(c, 10.6, y, 1.9, BOND * big, TRUE, 0.4)
     for a, b in ((y + h, y), (y + h + REST * k, y + REST * big)):
         c.segment((3.1, a), (6.3, b), color=KINETIC, width=0.8, dash="dashed")
-    text(c, 4.35, 5.2, "200 times", KINETIC)
+    text(c, 5.25, 5.2, "200 times", KINETIC)
     text(c, 7.3, y + REST * big / 2, "15 eV", INK, size="small")
-    text(c, 10.6, y + BOND * big / 2, "9.9 eV", INK, size="small")
+    text(c, 10.6, y + BOND * big, "9.9 eV", INK, "above", size="small", gap=4)
     text(c, 7.3, 0.45, "the rest", INK)
     text(c, 10.6, 0.45, "the bond", INK)
     text(c, 4.0, y + h + 0.45, "the rest is this thin strip", KINETIC, "right", gap=0)

@@ -42,7 +42,7 @@ def summary(c):
     text(c, 6.6, 1.45, r"$\mathrm{H_2}$ at 10 bohr", INK)
     for y in (7.15, 2.85):
         c.arrow((9.1, y), (9.8, y), color=WALL, width=1.5)
-        c.arrow((3.35, 5.0), (4.1, 5.0 + 0.6 * (y - 5.0)), color=WALL, width=1.2)
+        c.arrow((3.55, 5.0), (4.1, 5.0 + 0.6 * (y - 5.0)), color=WALL, width=1.2)
     for y, lines in ((7.15, ("Q3: more", "configurations", "Q4: the density")), (2.85, ("Q3: begin with", "two or more", "determinants"))):
         for i, t in enumerate(lines):
             text(c, 9.95, y + 0.5 - 0.5 * i, t, INK, "right", gap=0)

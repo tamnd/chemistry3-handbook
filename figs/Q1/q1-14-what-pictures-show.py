@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 H = 2.65
 T = np.linspace(-1, 1, 91)
-Z, X = np.meshgrid(3.4 * T, 3.4 * T, indexing="ij")
+Z, X = np.meshgrid(4.2 * T, 4.2 * T, indexing="ij")
 
 
 def hill(z0):
@@ -19,7 +19,7 @@ def hill(z0):
 F = hill(1.04) + hill(-1.04)
 F[0, :] = F[-1, :] = F[:, 0] = F[:, -1] = 0
 F /= abs(F).max()
-assert np.allclose(F, F[::-1, :]) and F[45, 45] * F[45 + 27, 45] < 0
+assert np.allclose(F, F[::-1, :]) and F[45, 45] * F[45 + 22, 45] < 0
 
 
 @figure("q1-14-what-pictures-show", size=(FULL, H), kind="graph",
@@ -37,9 +37,9 @@ def show(c):
     electron(c, 7.6, 5.85, 0.17, INK)
     c.arrow((6.55, 5.12), (7.42, 5.72), color=KINETIC, width=1.2)
     text(c, 7.8, 5.85, "one electron leaves", INK, "right", gap=4)
-    w = 3.9
+    w = 3.9 * 4.2 / 3.4
     contours(c, F, (6.73 - w / 2, 3.0 - w / 2, w, w), PLUS, levels=(0.12, 0.3, 0.55))
     contours(c, -F, (6.73 - w / 2, 3.0 - w / 2, w, w), MINUS, levels=(0.12, 0.3, 0.55))
     for t, words in ((0, r"$-$" if F[45, 45] < 0 else "+"), (1.62, "+" if F[45, 45] < 0 else r"$-$"), (-1.62, "+" if F[45, 45] < 0 else r"$-$")):
-        text(c, 6.73 + w / 2 * t / 3.4, 3.0, words, INK)
+        text(c, 6.73 + w / 2 * t / 4.2, 3.0, words, INK)
     text(c, 6.73, 0.5, "the difference of two states", INK, size="small")

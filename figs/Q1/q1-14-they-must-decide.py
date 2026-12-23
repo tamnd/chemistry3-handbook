@@ -8,7 +8,7 @@ H = 3.1
 
 
 @figure("q1-14-they-must-decide", size=(FULL, H), kind="graph",
-        alt="Two graphs one above the other, with two nuclei 6 bohr apart and one electron at the left one. Above, one determinant: the second electron has two equal peaks, one at each nucleus. Below, all configurations: only the peak at the right nucleus, twice as high.")
+        alt="Two graphs one above the other, with two nuclei 6 bohr apart and one electron at the left one. Above, one determinant: the second electron has two equal peaks, one at each nucleus. Below, all configurations: only the peak at the right nucleus, three times as high.")
 def decide(c):
     page(c, FULL, H)
     r = [q for q in read("decide") if q["R_bohr"] == 6]
@@ -18,7 +18,7 @@ def decide(c):
         y = 4.75 - 3.55 * i
         f = frame(c, (-3, 9), (0, 1.05 * top), (0.5, y, 10.4, y + 2.7))
         v = [q[k] for q in r]
-        f.curve(([a for a in z if a <= 9], [b for a, b in zip(z, v) if a <= 9]), color=col, width=2.0, dash=dash)
+        f.curve(([a for a in z if -3 <= a <= 9], [b for a, b in zip(z, v) if -3 <= a <= 9]), color=col, width=2.0, dash=dash)
         c.segment(f(-3, 0), f(9, 0), color=INK, width=0.8)
         nucleus(c, *f(0, 0), 0.17)
         nucleus(c, *f(6, 0), 0.17)

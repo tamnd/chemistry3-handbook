@@ -24,4 +24,4 @@ def ladder(c):
         box(c, x, 5.75, 4.15, 1.9, col, lines)
         a, b = (6.73 + 0.33 * (x - 6.73), 1.72), (6.73 + 0.88 * (x - 6.73), 4.7)
         c.arrow(a, b, color=col, width=1.8)
-        text(c, a[0] + 0.55 * (b[0] - a[0]), a[1] + 0.55 * (b[1] - a[1]), word, INK, "left" if x < 6 else "right", gap=8)
+        text(c, a[0] + 0.55 * (b[0] - a[0]), a[1] + 0.55 * (b[1] - a[1]), word, INK, "left" if x < 6 else "right", gap=16)

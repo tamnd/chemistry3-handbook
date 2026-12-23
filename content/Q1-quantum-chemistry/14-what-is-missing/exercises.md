@@ -79,12 +79,12 @@ Atoms and ions with two electrons, computed with a large set that was fitted to 
 
 | Ion | $Z$ | One determinant, $E_\mathrm{h}$ | All configurations, $E_\mathrm{h}$ |
 | --- | --- | --- | --- |
-| $\ce{H-}$ | 1 | IONS |
-| $\ce{He}$ | 2 | IONS |
-| $\ce{Li+}$ | 3 | IONS |
-| $\ce{Be^2+}$ | 4 | IONS |
-| $\ce{B^3+}$ | 5 | IONS |
-| $\ce{C^4+}$ | 6 | IONS |
+| $\ce{H-}$ | 1 | −0.4879 | −0.5276 |
+| $\ce{He}$ | 2 | −2.8616 | −2.9032 |
+| $\ce{Li+}$ | 3 | −7.2363 | −7.2792 |
+| $\ce{Be^2+}$ | 4 | −13.6110 | −13.6546 |
+| $\ce{B^3+}$ | 5 | −21.9858 | −22.0298 |
+| $\ce{C^4+}$ | 6 | −32.3606 | −32.4049 |
 
 - *(a)* Compute the rest of each, in eV. How does it change along the row?
 - *(b)* How does the whole energy change along the row?

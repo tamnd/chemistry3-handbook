@@ -15,6 +15,6 @@ def kinds(c):
         ("other name", "dynamic", "static"),
         ("where", ["in every atom and molecule,", "at every distance"], ["pulled bonds, close levels,", "many atoms of metals"]),
         ("the curve", ["a gap to the truth that", "hardly changes"], ["a gap that grows when", "you pull"]),
-        ("the function", ["one weight near 1, and", "very many tiny ones"], "two or more large weights"),
+        ("the function", ["one weight near 1, and", "many tiny ones"], "two or more large weights"),
         ("the cure", ["many small additions", "to one determinant"], ["begin with more than one", "determinant"])],
         head=("", "electrons dodge", "electrons must decide"))

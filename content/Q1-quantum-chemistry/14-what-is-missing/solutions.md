@@ -102,7 +102,15 @@ title: Solutions
 :::
 
 ::: solution exr:mis-row-of-ions
-IONSOL
+*(a)* 1.08, 1.13, 1.17, 1.19, 1.20 and 1.21 eV. It grows a little, and it comes close to a fixed value.
+
+*(b)* It falls faster and faster, from $-0.5$ to $-32.4\ E_\mathrm{h}$, nearly as $-Z^2$.
+
+*(c)* The distance of the levels. In a cloud that is $Z$ times as small all pushes are $Z$ times as large, and the ties between the configurations are pushes. But the energies of the orbitals grow as $Z^2$, and so do the distances between a filled and an empty one. The gain is about "tie squared, divided by the distance". That is $Z^2/Z^2$, so nothing of $Z$ is left.
+
+*(d)* One determinant gives $-0.4879\ E_\mathrm{h}$. This is above $-0.5$, so the second electron would leave. In truth the ion lies $0.0276\ E_\mathrm{h}$ or 0.75 eV below the atom, and it holds its second electron. This is a second case, after $\ce{F2}$, where the answer is wrong in kind.
+
+*(e)* No. The rest is 7.5 percent of the whole for $\ce{H-}$ and 0.1 percent for $\ce{C^4+}$. The share of the first configuration grows from 0.944 to 0.999. The same rest is a large fault in a loose cloud and a small one in a tight cloud.
 :::
 
 ::: solution exr:mis-pair-of-beryllium

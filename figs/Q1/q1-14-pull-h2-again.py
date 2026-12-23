@@ -24,7 +24,7 @@ def pull(c):
     for k, col in (("E_one", ONE), ("E_two", SQUARE), ("E_all", BETTER)):
         assert now["E_one"] > now["E_two"] > now["E_all"]
         c.circle(f(AT, now[k]), 0.1, n=30, color=col, fill="white" if k == "E_two" else col, width=1.2)
-    text(c, *f(6.6, -0.825), "one determinant", ONE, "left", gap=0)
+    text(c, *f(5.6, -0.785), "one determinant", ONE, "left", gap=0)
     text(c, *f(4.4, -1.035), "two configurations", SQUARE, "right", gap=0)
     text(c, *f(3.6, -1.075), "all configurations", BETTER, "right", gap=0)
     text(c, *f(9.9, -0.975), "two atoms", INK, "left", gap=0)
