@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure f5-02-order-of-files from figs/F5/f5-02-break.py, function files; fig:tst-files -->
-<metadata id="m3-figure">{"name": "f5-02-order-of-files", "source": "figs/F5/f5-02-break.py", "function": "files", "labels": ["fig:tst-files"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "sidecar": "44028ff6d058ce8d33cc1bc08529ee3759c581380e86eaa91be1cd50a560a5d8", "alt": "Six invented shapes of a molecule, listed as a person counts: 1, 2, 3, 10, 11, 12, each with its share. On the right the shift files in the order of a computer: 1, 10, 11, 12, 2, 3. Lines that join equal names cross. Paired by name the mean is 172.89. Paired by place it is 172.23."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-order-of-files", "source": "figs/F5/f5-02-break.py", "function": "files", "labels": ["fig:tst-files"], "sha256": "8e1e1dadd26a68056f764f8461deeda53c8a01feabb3f151f2d2dc863c186c4b", "kind": "drawing", "sidecar": "28606120992dc59f5ee772f80e7963b22850dc6c877c18c7d1aec90da139a104", "alt": "Six invented shapes of a molecule, listed as a person counts: 1, 2, 3, 10, 11, 12, each with its share. On the right the shift files in the order of a computer: 1, 10, 11, 12, 2, 3. Lines that join equal names cross. Paired by name the mean is 172.89. Paired by place it is 172.23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

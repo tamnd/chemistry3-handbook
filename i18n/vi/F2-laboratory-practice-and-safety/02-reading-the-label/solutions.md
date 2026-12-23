@@ -72,7 +72,7 @@ Khó nhất là hình thứ hai và hình thứ tư. Người ta dễ gán cho d
 :::
 
 ::: solution exr:lbl-high-village
-Phần hơi là $5{,}8/70 = 0{,}083$ ở ngôi làng và $5{,}8/101{,}3 = 0{,}057$ ở ngang mực nước biển. Chia cho 0,033 thì được 2,5 và 1,7. Ở cả hai nơi, các phân tử ethanol rời chất lỏng với cùng một tốc độ, nên trong mỗi lít phía trên chất lỏng có cùng một số phân tử ethanol. Ở ngôi làng, giữa chúng có ít phân tử nitrogen và oxygen hơn. Vì thế không khí phía trên chất lỏng đủ hơi ở một nhiệt độ thấp hơn, và trên núi thì điểm chớp cháy thấp hơn một chút.
+Phần hơi là $5{,}8/70 = 0{,}083$ ở ngôi làng và $5{,}8/101{,}3 = 0{,}057$ ở ngang mực nước biển. Chia cho 0,033 thì được 2,5 và 1,7. Ở cả hai nơi, các phân tử ethanol rời chất lỏng với cùng một tốc độ, nên trong mỗi lít phía trên chất lỏng có cùng một số phân tử ethanol. Ở ngôi làng, giữa chúng có ít phân tử nitơ và oxygen hơn. Vì thế không khí phía trên chất lỏng đủ hơi ở một nhiệt độ thấp hơn, và trên núi thì điểm chớp cháy thấp hơn một chút.
 :::
 
 ::: answer exr:lbl-lost-corner

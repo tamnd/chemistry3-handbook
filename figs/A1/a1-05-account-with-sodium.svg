@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-05-account-with-sodium from figs/A1/a1-05-account-with-sodium.py, function account; fig:abt-account -->
-<metadata id="m3-figure">{"name": "a1-05-account-with-sodium", "source": "figs/A1/a1-05-account-with-sodium.py", "function": "account", "labels": ["fig:abt-account"], "sha256": "67318ce3fb6a50a6e191f742f658c8d240d7675e4fcc54ce1188a411a17d2764", "kind": "graph", "alt": "Two pairs of bars in mmol/L. At pH 5 the plus bar is sodium with 38.9, and the minus bar is ethanoate with 38.9. At pH 10 sodium has 50.05, and ethanoate has 49.95 with a thin piece of 0.10 for hydroxide."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-account-with-sodium", "source": "figs/A1/a1-05-account-with-sodium.py", "function": "account", "labels": ["fig:abt-account"], "sha256": "fb938460e50ba0da47aaf0364ff53bbeba0bce8a8d2386e043e089b80e65929e", "kind": "graph", "alt": "Two pairs of bars in mmol/L. At pH 5 the plus bar is sodium with 38.9, and the minus bar is ethanoate with 38.9. At pH 10 sodium has 50.05, and ethanoate has 49.95 with a thin piece of 0.10 for hydroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

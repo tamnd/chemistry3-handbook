@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-02-order-does-not-matter from figs/F5/f5-02-unknown.py, function order; fig:tst-order -->
-<metadata id="m3-figure">{"name": "f5-02-order-does-not-matter", "source": "figs/F5/f5-02-unknown.py", "function": "order", "labels": ["fig:tst-order"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "04437e95050f459fd8cdad9235b4c525cd2d4b26131aafa7d4f6d45695a17bcd", "alt": "The masses of the five atoms of Ca(OH)2 added in two orders. From calcium on: 40.078, 56.077, 72.076, 73.084, 74.092. From hydrogen on: 1.008, 2.016, 18.015, 34.014, 74.09200000000001. The two last numbers differ in the last digit only."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-order-does-not-matter", "source": "figs/F5/f5-02-unknown.py", "function": "order", "labels": ["fig:tst-order"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "be4fb2790a6e98b25878df7ae88ad3380135e2317963d9a66552c53cb424dd18", "alt": "The masses of the five atoms of Ca(OH)2 added in two orders. From calcium on: 40.078, 56.077, 72.076, 73.084, 74.092. From hydrogen on: 1.008, 2.016, 18.015, 34.014, 74.09200000000001. The two last numbers differ in the last digit only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

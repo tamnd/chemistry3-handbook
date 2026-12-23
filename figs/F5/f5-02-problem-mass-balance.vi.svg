@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-02-problem-mass-balance from figs/F5/f5-02-unknown.py, function mass_balance; fig:tst-problem-balance -->
-<metadata id="m3-figure">{"name": "f5-02-problem-mass-balance", "source": "figs/F5/f5-02-unknown.py", "function": "mass_balance", "labels": ["fig:tst-problem-balance"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "04437e95050f459fd8cdad9235b4c525cd2d4b26131aafa7d4f6d45695a17bcd", "alt": "A table for an equation: one permanganate ion with charge minus 1, one iron ion with charge plus 2 and eight hydrogen ions give one manganese ion with charge plus 2, one iron ion with charge plus 3 and four water molecules. Before and after stand Mn 1 and 1, O 4 and 4, H 8 and 8, Fe 1 and 1. The line of the charge has two empty boxes."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-problem-mass-balance", "source": "figs/F5/f5-02-unknown.py", "function": "mass_balance", "labels": ["fig:tst-problem-balance"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "drawing", "sidecar": "be4fb2790a6e98b25878df7ae88ad3380135e2317963d9a66552c53cb424dd18", "alt": "A table for an equation: one permanganate ion with charge minus 1, one iron ion with charge plus 2 and eight hydrogen ions give one manganese ion with charge plus 2, one iron ion with charge plus 3 and four water molecules. Before and after stand Mn 1 and 1, O 4 and 4, H 8 and 8, Fe 1 and 1. The line of the charge has two empty boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

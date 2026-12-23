@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-02-atoms-in-atoms-out from figs/F5/f5-02-unknown.py, function atoms_in; fig:tst-atoms -->
-<metadata id="m3-figure">{"name": "f5-02-atoms-in-atoms-out", "source": "figs/F5/f5-02-unknown.py", "function": "atoms_in", "labels": ["fig:tst-atoms"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "particles", "sidecar": "04437e95050f459fd8cdad9235b4c525cd2d4b26131aafa7d4f6d45695a17bcd", "alt": "The atoms on both sides of C3H8 plus 4 O2 gives 3 CO2 plus 4 H2O, sorted in rows. Before: 3 carbon, 8 hydrogen, 8 oxygen. After: 3 carbon, 8 hydrogen, 10 oxygen. Two oxygen atoms on the right come from nowhere, so the coefficient of O2 is wrong."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-atoms-in-atoms-out", "source": "figs/F5/f5-02-unknown.py", "function": "atoms_in", "labels": ["fig:tst-atoms"], "sha256": "b40338938aaed918bd8283b29f59a526b562e1950e80039f40aa74c3714d63e8", "kind": "particles", "sidecar": "be4fb2790a6e98b25878df7ae88ad3380135e2317963d9a66552c53cb424dd18", "alt": "The atoms on both sides of C3H8 plus 4 O2 gives 3 CO2 plus 4 H2O, sorted in rows. Before: 3 carbon, 8 hydrogen, 8 oxygen. After: 3 carbon, 8 hydrogen, 10 oxygen. Two oxygen atoms on the right come from nowhere, so the coefficient of O2 is wrong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

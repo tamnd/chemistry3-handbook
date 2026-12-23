@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure a1-05-check-one-row from figs/A1/a1-05-check-one-row.py, function row; fig:abt-check-row -->
-<metadata id="m3-figure">{"name": "a1-05-check-one-row", "source": "figs/A1/a1-05-check-one-row.py", "function": "row", "labels": ["fig:abt-check-row"], "sha256": "2531a0c7524931e471e9b10b6e07966bf00a36b11057d61ba5dc0eae4ff5da7c", "kind": "graph", "alt": "A titration curve that is interrupted between 7 and 24 mL. In the gap, at pH 4, stand five numbered marks, at 9.0, 12.5, 16.0, 19.5 and 23.0 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-one-row", "source": "figs/A1/a1-05-check-one-row.py", "function": "row", "labels": ["fig:abt-check-row"], "sha256": "57b9b1426081500d07eb59600439dac8e4f8891dc775421e61fbe516f770784c", "kind": "graph", "alt": "A titration curve that is interrupted between 7 and 24 mL. In the gap, at pH 4, stand five numbered marks, at 9.0, 12.5, 16.0, 19.5 and 23.0 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

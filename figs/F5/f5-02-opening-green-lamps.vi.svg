@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure f5-02-opening-green-lamps from figs/F5/f5-02-lamps.py, function opening; fig:tst-opening -->
-<metadata id="m3-figure">{"name": "f5-02-opening-green-lamps", "source": "figs/F5/f5-02-lamps.py", "function": "opening", "labels": ["fig:tst-opening"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "drawing", "sidecar": "df6374c87c759d58b704595536485e4bb569804a43f13cb94904cf9b13fd639e", "alt": "One input, H2O, goes to eight boxes named a to h. Each box prints 18.015 and has a green lamp above it. Under the row stands: each of the eight has a mistake."}</metadata>
+<metadata id="m3-figure">{"name": "f5-02-opening-green-lamps", "source": "figs/F5/f5-02-lamps.py", "function": "opening", "labels": ["fig:tst-opening"], "sha256": "465bb265c8f881379eb38c8c6eabcbff429e06764f0ca0fd126f9ab785390142", "kind": "drawing", "sidecar": "80f8693b75bb6502d48d2dca4c942f6bf956b3b74aadb505bae33fb727fa0d16", "alt": "One input, H2O, goes to eight boxes named a to h. Each box prints 18.015 and has a green lamp above it. Under the row stands: each of the eight has a mistake."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
