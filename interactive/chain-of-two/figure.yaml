@@ -19,7 +19,7 @@ readout:
     unit: "min"
     digits: 1
   - key: a
-    label: {en: "A left at this time", vi: "A còn lại lúc đó"}
+    label: {en: "A left at this time", vi: "A còn lại lúc ấy"}
     unit: "%"
     digits: 0
   - key: b
@@ -29,13 +29,13 @@ readout:
 say:
   piles:
     en: "The first step is much faster. B piles up to {b} percent, and {a} percent of A are left at the top."
-    vi: "Bước đầu nhanh hơn nhiều. B dồn lại đến {b} phần trăm, và ở đỉnh còn {a} phần trăm A."
+    vi: "Bước thứ nhất nhanh hơn nhiều. B dồn lại đến {b} phần trăm, và ở đỉnh còn {a} phần trăm A."
   near:
     en: "The two constants are not far apart. At the top of B, {a} percent of A are still there."
     vi: "Hai hằng số không khác nhau nhiều. Ở đỉnh của B, vẫn còn {a} phần trăm A."
   low:
     en: "The second step is much faster. B goes away nearly as soon as it comes and never has more than {b} percent."
-    vi: "Bước hai nhanh hơn nhiều. B mất đi gần như ngay khi vừa sinh ra và không bao giờ vượt quá {b} phần trăm."
+    vi: "Bước thứ hai nhanh hơn nhiều. B vừa đến là gần như đi ngay, và không bao giờ vượt quá {b} phần trăm."
 # By hand: for k2/k1 = 1.5 the top has 4/9 A, 8/27 B, 7/27 C, at ln(1.5)/0.05 min. For equal constants it has 1/e A and 1/e B at 1/k.
 checks:
   - in: {p: 0.1, q: 0.15}
