@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-01-same-gram-two-grinds from figs/A1/a1-01-same-gram-two-grinds.py, function grinds; fig:qst-two-grinds -->
-<metadata id="m3-figure">{"name": "a1-01-same-gram-two-grinds", "source": "figs/A1/a1-01-same-gram-two-grinds.py", "function": "grinds", "labels": ["fig:qst-two-grinds"], "sha256": "30d9fb42e2aca283621ee5a5a0190e5c070b301e5c6b27ef83d305dda1feaeb6", "kind": "particles", "alt": "Two squares with the same share of blue material, one part in 24. On the left it sits in a few large grains, on the right in many small ones. Three rings, the spoons, lie on each square. On the left they have 0, 7, 0 percent of blue, on the right 4, 3, 4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-same-gram-two-grinds", "source": "figs/A1/a1-01-same-gram-two-grinds.py", "function": "grinds", "labels": ["fig:qst-two-grinds"], "sha256": "334e5b4bccdecc01c419f6b4f43eef5504ebbc9e41387fd1839f182179f1238c", "kind": "particles", "alt": "Two squares with the same share of blue material, one part in 24. On the left it sits in a few large grains, on the right in many small ones. Three rings, the spoons, lie on each square. On the left they have 0, 7, 0 percent of blue, on the right 4, 3, 4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

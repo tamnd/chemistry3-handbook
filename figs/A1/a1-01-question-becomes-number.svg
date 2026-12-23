@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.76pt" height="158.47pt" viewBox="0 0 374.76 158.47">
 <!-- figure a1-01-question-becomes-number from figs/A1/a1-01-question-becomes-number.py, function table; fig:qst-question -->
-<metadata id="m3-figure">{"name": "a1-01-question-becomes-number", "source": "figs/A1/a1-01-question-becomes-number.py", "function": "table", "labels": ["fig:qst-question"], "sha256": "42f3f0e5373f8787b0268e7a262229985726f4cbbd339611933ffcfe854b833a", "kind": "drawing", "alt": "A table of three questions. Is this maize safe: aflatoxin, in the ship, 20 micrograms in a kilogram, unload it or send it back. Are these tablets right: the active substance, in one tablet, 475 to 525 milligrams, sell the box or destroy it. May I water my beans: table salt, in the well in August, 1 gram in a litre, water or wait for rain."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-question-becomes-number", "source": "figs/A1/a1-01-question-becomes-number.py", "function": "table", "labels": ["fig:qst-question"], "sha256": "5e41bce2fdb9195c2e32c613b9a0b77a4254dd9eb0fffaeb3f8135c5d14dbf4f", "kind": "drawing", "alt": "A table of three questions. Is this maize safe: aflatoxin, in the ship, 20 micrograms in a kilogram, unload it or send it back. Are these tablets right: the active substance, in one tablet, 475 to 525 milligrams, sell the box or destroy it. May I water my beans: table salt, in the well in August, 1 gram in a litre, water or wait for rain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

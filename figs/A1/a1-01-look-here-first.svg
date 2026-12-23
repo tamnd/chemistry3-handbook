@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="61.27pt" viewBox="0 0 378.1 61.27">
 <!-- figure a1-01-look-here-first from figs/A1/a1-01-look-here-first.py, function look; fig:qst-look-here -->
-<metadata id="m3-figure">{"name": "a1-01-look-here-first", "source": "figs/A1/a1-01-look-here-first.py", "function": "look", "labels": ["fig:qst-look-here"], "sha256": "3ef7b1789d08663a85fa62043526b254cde2b603010cf5a03f831ca73739bc96", "kind": "drawing", "alt": "A strip of seven arrows: ask, sample, prepare, separate, measure, compare, tell. The first two are in colour. Under them stands: this chapter."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-look-here-first", "source": "figs/A1/a1-01-look-here-first.py", "function": "look", "labels": ["fig:qst-look-here"], "sha256": "8cd5228ceeb05f06176825f35b084b657079df9e947f746d0ece0af48f0ca36a", "kind": "drawing", "alt": "A strip of seven arrows: ask, sample, prepare, separate, measure, compare, tell. The first two are in colour. Under them stands: this chapter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

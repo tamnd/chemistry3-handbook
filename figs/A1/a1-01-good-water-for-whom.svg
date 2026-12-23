@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-01-good-water-for-whom from figs/A1/a1-01-good-water-for-whom.py, function water; fig:qst-good-water -->
-<metadata id="m3-figure">{"name": "a1-01-good-water-for-whom", "source": "figs/A1/a1-01-good-water-for-whom.py", "function": "water", "labels": ["fig:qst-good-water"], "sha256": "01af129c5b9bae796c98ea29c64d5610245824787d885d61afba4c3ce346c325", "kind": "drawing", "alt": "A glass of water in the middle and four people round it. The mother of a baby asks about germs and nitrate, the brewer about calcium, the gardener about salt, and the judge about one substance and how sure the laboratory is."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-good-water-for-whom", "source": "figs/A1/a1-01-good-water-for-whom.py", "function": "water", "labels": ["fig:qst-good-water"], "sha256": "476ad0cee2252801f142058bd90cdef73b864a385ae6abd561efed2526febe1b", "kind": "drawing", "alt": "A glass of water in the middle and four people round it. The mother of a baby asks about germs and nitrate, the brewer about calcium, the gardener about salt, and the judge about one substance and how sure the laboratory is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

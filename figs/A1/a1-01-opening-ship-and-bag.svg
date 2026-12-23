@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.65pt" height="147.67pt" viewBox="0 0 370.65 147.67">
 <!-- figure a1-01-opening-ship-and-bag from figs/A1/a1-01-opening-ship-and-bag.py, function opening; fig:qst-opening -->
-<metadata id="m3-figure">{"name": "a1-01-opening-ship-and-bag", "source": "figs/A1/a1-01-opening-ship-and-bag.py", "function": "opening", "labels": ["fig:qst-opening"], "sha256": "44b26ab9f214618609fbadc6829303f7c3a709d2da0fe210e8e6cb3f4e8ed66a", "kind": "drawing", "alt": "Four things from left to right. A cargo ship full of yellow maize, 25,000 tonnes. A truck, 25 tonnes. A bag, 5 kilograms. A small heap of meal on a dish, 50 grams. Between them stand the factors 1000, 5000 and 100."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-opening-ship-and-bag", "source": "figs/A1/a1-01-opening-ship-and-bag.py", "function": "opening", "labels": ["fig:qst-opening"], "sha256": "1d2aa9ffab2ea471aca861efc7586e7379f651eeb3a24034b36a26d9718fedad", "kind": "drawing", "alt": "Four things from left to right. A cargo ship full of yellow maize, 25,000 tonnes. A truck, 25 tonnes. A bag, 5 kilograms. A small heap of meal on a dish, 50 grams. Between them stand the factors 1000, 5000 and 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

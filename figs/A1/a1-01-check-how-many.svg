@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.47pt" viewBox="0 0 378.1 158.47">
 <!-- figure a1-01-check-how-many from figs/A1/a1-01-check-how-many.py, function spoons; fig:qst-check-how-many -->
-<metadata id="m3-figure">{"name": "a1-01-check-how-many", "source": "figs/A1/a1-01-check-how-many.py", "function": "spoons", "labels": ["fig:qst-check-how-many"], "sha256": "65e07cd12dfc1aaec0a639085d46bffcb83efd8bf7765d7621e08eeee16157ac", "kind": "particles", "alt": "Three spoons from above. A has 10 large grains, 2 of them dark. B has 45 smaller grains, 9 of them dark. C has 180 small grains, 36 of them dark."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-check-how-many", "source": "figs/A1/a1-01-check-how-many.py", "function": "spoons", "labels": ["fig:qst-check-how-many"], "sha256": "8cae726acb7912838696bdca3697bd89ac0c41bc75d96b8748f16f22f5aeb3bb", "kind": "particles", "alt": "Three spoons from above. A has 10 large grains, 2 of them dark. B has 45 smaller grains, 9 of them dark. C has 180 small grains, 36 of them dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

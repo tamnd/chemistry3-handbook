@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure a1-01-plan-against-stripe from figs/A1/a1-01-plan-against-stripe.py, function stripes; fig:qst-stripe -->
-<metadata id="m3-figure">{"name": "a1-01-plan-against-stripe", "source": "figs/A1/a1-01-plan-against-stripe.py", "function": "stripes", "labels": ["fig:qst-stripe"], "sha256": "dc965e4cfdb1247f5fe3085fac2defdf2f8cd29b41581b9246e27bcd953f2d04", "kind": "map", "alt": "Two walks over the same striped field. With a step of 6 metres all ten spoons fall into a dark stripe, and the mean is 90. With a step of 5 metres four spoons fall into dark stripes and six between them, and the mean is 54. The mean of the field is 50."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-plan-against-stripe", "source": "figs/A1/a1-01-plan-against-stripe.py", "function": "stripes", "labels": ["fig:qst-stripe"], "sha256": "0957ae25bb94438b317318681d6b5213994a65adeb24a9f3f81c56a67418a464", "kind": "map", "alt": "Two walks over the same striped field. With a step of 6 metres all ten spoons fall into a dark stripe, and the mean is 90. With a step of 5 metres four spoons fall into dark stripes and six between them, and the mean is 54. The mean of the field is 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

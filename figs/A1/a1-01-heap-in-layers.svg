@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.25pt" height="136.87pt" viewBox="0 0 370.25 136.87">
 <!-- figure a1-01-heap-in-layers from figs/A1/a1-01-heap-in-layers.py, function heap; fig:qst-heap -->
-<metadata id="m3-figure">{"name": "a1-01-heap-in-layers", "source": "figs/A1/a1-01-heap-in-layers.py", "function": "heap", "labels": ["fig:qst-heap"], "sha256": "3731a3e5bb7fa6ed521295a4e43ac28ae9aeac91c0da21ff681db67e639b2c64", "kind": "drawing", "alt": "A heap of grains, cut open. Large yellow grains lie at the two feet, small dark ones in the middle. Three rings show scoops from the top, from the middle and from the foot, and bars beside them show how much of each scoop is large grains: least in the middle, nearly all at the foot."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-heap-in-layers", "source": "figs/A1/a1-01-heap-in-layers.py", "function": "heap", "labels": ["fig:qst-heap"], "sha256": "298ec3d4cfb79da91eceb784dfffb61f109bd6930aec041d8829df345b36baad", "kind": "drawing", "alt": "A heap of grains, cut open. Large yellow grains lie at the two feet, small dark ones in the middle. Three rings show scoops from the top, from the middle and from the foot, and bars beside them show how much of each scoop is large grains: least in the middle, nearly all at the foot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

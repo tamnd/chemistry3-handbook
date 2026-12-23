@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-01-check-where-to-spend from figs/A1/a1-01-check-where-to-spend.py, function labs; fig:qst-check-spend -->
-<metadata id="m3-figure">{"name": "a1-01-check-where-to-spend", "source": "figs/A1/a1-01-check-where-to-spend.py", "function": "labs", "labels": ["fig:qst-check-spend"], "sha256": "19e787b93883cfc34c0517e44608600fc77d6c5ef461feac84f094777e4dc275", "kind": "drawing", "alt": "Three triangles with a square corner. A: the flat side is 1, the standing side is 4. B: the flat side is 4, the standing side is 1. C: both sides are 3."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-check-where-to-spend", "source": "figs/A1/a1-01-check-where-to-spend.py", "function": "labs", "labels": ["fig:qst-check-spend"], "sha256": "4cbf3af71cff92faa3a65e026ce2718567558bd93561b7a1cf405bcc90651549", "kind": "drawing", "alt": "Three triangles with a square corner. A: the flat side is 1, the standing side is 4. B: the flat side is 4, the standing side is 1. C: both sides are 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

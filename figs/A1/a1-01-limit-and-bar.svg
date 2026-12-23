@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-01-limit-and-bar from figs/A1/a1-01-limit-and-bar.py, function limit; fig:qst-limit -->
-<metadata id="m3-figure">{"name": "a1-01-limit-and-bar", "source": "figs/A1/a1-01-limit-and-bar.py", "function": "limit", "labels": ["fig:qst-limit"], "sha256": "639a27944c0a44757aa8bebd78371da6d700c3a7c9d2a09512d249514b71e0da", "kind": "graph", "alt": "Four results against a limit of 20 micrograms in a kilogram. 12 plus or minus 2 lies far below, the answer is yes. 19 and 21.5, each plus or minus 2, have thin bars that cross the limit, the answer is: we cannot say. 28 plus or minus 2 lies far above, the answer is no."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-limit-and-bar", "source": "figs/A1/a1-01-limit-and-bar.py", "function": "limit", "labels": ["fig:qst-limit"], "sha256": "ed8cc4ba320fd225c2deda0b6dbca97448983157045207e1a1967af8ade7f9fa", "kind": "graph", "alt": "Four results against a limit of 20 micrograms in a kilogram. 12 plus or minus 2 lies far below, the answer is yes. 19 and 21.5, each plus or minus 2, have thin bars that cross the limit, the answer is: we cannot say. 28 plus or minus 2 lies far above, the answer is no."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

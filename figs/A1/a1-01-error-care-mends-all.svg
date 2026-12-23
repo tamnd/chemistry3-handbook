@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-01-error-care-mends-all from figs/A1/a1-01-error-care-mends-all.py, function care; fig:qst-care -->
-<metadata id="m3-figure">{"name": "a1-01-error-care-mends-all", "source": "figs/A1/a1-01-error-care-mends-all.py", "function": "care", "labels": ["fig:qst-care"], "sha256": "28ab2ad11a6d7694203fb32ab0472793ab5a82ef5f453dae5820fb70fee9ef14", "kind": "drawing", "alt": "Left: a heap with small dark grains in the middle and large yellow ones at the foot, and a scoop that takes only large ones at the foot, with a red cross. An arrow leads to a balance in a glass case. It shows 50.0000 grams, with a green hook."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-error-care-mends-all", "source": "figs/A1/a1-01-error-care-mends-all.py", "function": "care", "labels": ["fig:qst-care"], "sha256": "ef14fd35a6c3e9c393a2e08f068b3c785cd883df52f4730e0af448c2a8d57e53", "kind": "drawing", "alt": "Left: a heap with small dark grains in the middle and large yellow ones at the foot, and a scoop that takes only large ones at the foot, with a red cross. An arrow leads to a balance in a glass case. It shows 50.0000 grams, with a green hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
