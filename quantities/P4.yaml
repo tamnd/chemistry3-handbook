@@ -252,3 +252,18 @@
   dim: M L^2 T^-1
   unit: J s
   home: P4/08-over-the-pass
+- symbol: F
+  name: factor by which a true curve of fall-off lies below the law of Lindemann
+  dim: 1
+  unit: 1
+  home: P4/09-a-molecule-alone
+- symbol: F_\mathrm{c}
+  name: the same factor at the centre of the fall-off
+  dim: 1
+  unit: 1
+  home: P4/09-a-molecule-alone
+- symbol: \nu
+  name: swings of a spring in one second
+  dim: T^-1
+  unit: 1/s
+  home: P4/09-a-molecule-alone
