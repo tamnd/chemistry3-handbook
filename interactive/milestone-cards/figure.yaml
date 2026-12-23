@@ -2,30 +2,34 @@
 # The still picture is figs/F4/f4-13-milestone-cards.py, which has the first card with all four lines.
 inputs:
   - key: card
-    label: {en: "The card"}
+    label: {en: "The card", vi: "Tấm thẻ số"}
     min: 1
     max: 6
     step: 1
     start: 1
   - key: line
-    label: {en: "The line"}
+    label: {en: "The line", vi: "Dòng số"}
     min: 1
     max: 4
     step: 1
     start: 1
 readout:
   - key: atoms
-    label: {en: "Atoms that the line writes, hydrogens left out"}
+    label: {en: "Atoms that the line writes, hydrogens left out", vi: "Số nguyên tử có trong dòng, không kể hydrogen"}
     digits: 0
 say:
   same:
     en: "The two keys are equal. The line is right, wherever it begins."
+    vi: "Hai khoá giống nhau. Dòng này đúng, dù nó bắt đầu từ nguyên tử nào."
   isomer:
     en: "The formula is the same and the key is not. This is another molecule."
+    vi: "Công thức giống nhau mà khoá thì khác. Đây là một phân tử khác."
   formula:
     en: "Another key, and another formula too. Count the letters of the line."
+    vi: "Khoá khác, và công thức cũng khác. Hãy đếm các chữ cái trong dòng."
   hand:
     en: "The first block is the same and the second is not. The atoms are joined in the same way, but this is the other hand."
+    vi: "Phần đầu của khoá giống nhau, phần thứ hai thì khác. Các nguyên tử nối với nhau như cũ, nhưng đây là tay bên kia."
 checks:
   - in: {card: 1, line: 1}
     out: {atoms: 6, say: same}

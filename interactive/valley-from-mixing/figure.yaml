@@ -1,0 +1,40 @@
+# P3, chapter 12. One mole of A turns into B, both ideal gases in one box at 25 °C and 1 bar.
+# G/kJ = x ΔG° + RT [x ln x + (1 - x) ln(1 - x)] with RT = 2.479 kJ/mol. The lowest point has x/(1 - x) = K.
+# The still picture is figs/P3/p3-12-valley-from-mixing.py.
+inputs:
+  - key: g
+    label: {en: "Standard Gibbs energy ΔG° (kJ/mol)", vi: "Năng lượng Gibbs chuẩn ΔG° (kJ/mol)"}
+    min: -6
+    max: 6
+    step: 0.5
+    start: 2
+readout:
+  - key: x
+    label: {en: "Share of B at the lowest point", vi: "Phần mol của B ở điểm thấp nhất"}
+    digits: 3
+  - key: k
+    label: {en: "Constant K", vi: "Hằng số K"}
+    digits: 3
+  - key: low
+    label: {en: "Height of the lowest point", vi: "Độ cao của điểm thấp nhất"}
+    unit: "kJ"
+    digits: 2
+say:
+  up:
+    en: "B is uphill in the table. Still the lowest point has {percent} percent of B, because a little of it gains more by mixing than it costs."
+    vi: "Theo bảng thì B nằm trên dốc. Vậy mà điểm thấp nhất vẫn có {percent} phần trăm B, vì một ít B được lợi nhờ trộn lẫn nhiều hơn cái giá phải trả."
+  level:
+    en: "The line is level, and only mixing is left. The lowest point is in the middle, with K = 1."
+    vi: "Đường thẳng nằm ngang, chỉ còn lại phần trộn lẫn. Điểm thấp nhất ở chính giữa, với K = 1."
+  down:
+    en: "B is downhill in the table. The lowest point has {percent} percent of B, and the rest of A stays."
+    vi: "Theo bảng thì B nằm dưới dốc. Điểm thấp nhất có {percent} phần trăm B, phần A còn lại vẫn ở đó."
+checks:
+  - in: {g: 2}
+    out: {k: 0.4462879484694151, x: 0.3085747543853318, low: -0.9147357348892118, percent: 30.9, say: up}
+  - in: {g: -6}
+    out: {k: 11.25005179624861, x: 0.9183676921018216, low: -6.211101615905385, percent: 91.8, say: down}
+  - in: {g: 0}
+    out: {k: 1, x: 0.5, low: -1.7182820757664836, percent: 50, say: level}
+  - in: {g: 5}
+    out: {k: 0.1330570524045055, x: 0.11743190876588236, low: -0.309669665969281, percent: 11.7, say: up}

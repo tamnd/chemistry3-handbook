@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s1-04-spot-the-unfair from figs/S1/s1-04-spot-the-unfair.py, function spot_the_unfair; fig:wet-spot-the-unfair -->
-<metadata id="m3-figure">{"name": "s1-04-spot-the-unfair", "source": "figs/S1/s1-04-spot-the-unfair.py", "function": "spot_the_unfair", "labels": ["fig:wet-spot-the-unfair"], "sha256": "166b305dec2567fddcc1a9f5b31ad654e65f14503463c81fe9b3316f60dd418a", "kind": "drawing", "alt": "Three numbered pictures with two bowls each, violet cotton in the upper sieve and pink wool in the lower one, and a wooden spoon beside each bowl. In picture one the piece of cotton is large, the piece of wool is small, and the spoons are equal. In picture two all is equal except the cloth. In picture three the spoon beside the cotton is large, and the spoon beside the wool is small."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-spot-the-unfair", "source": "figs/S1/s1-04-spot-the-unfair.py", "function": "spot_the_unfair", "labels": ["fig:wet-spot-the-unfair"], "sha256": "5702482413713bebacf54a3db542bfff793f2d12d26abad72cef037c8cf04a67", "kind": "drawing", "alt": "Three numbered pictures with two bowls each, violet cotton in the upper sieve and pink wool in the lower one, and a wooden spoon beside each bowl. In picture one the piece of cotton is large, the piece of wool is small, and the spoons are equal. In picture two all is equal except the cloth. In picture three the spoon beside the cotton is large, and the spoon beside the wool is small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

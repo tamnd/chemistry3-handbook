@@ -20,7 +20,7 @@ Một bộ thử có đèn, dùng theo ba cách. Dòng điện phải đi qua kh
 
 ## Vì sao dùng đèn đỏ?
 
-Đèn LED nhiều nhất cho một photon với mỗi electron, và năng lượng lấy từ hiệu điện thế. Một photon ánh sáng đỏ có bước sóng 630 nm mang năng lượng $hc/\lambda = 1{,}97$ eV, nên đèn LED đỏ cần khoảng 2 V. Đèn LED trắng trước hết tạo ra ánh sáng xanh lam, gần 450 nm, và việc này cần 2,76 eV. Hai viên pin cho 3 V. Với đèn LED trắng, hầu như không còn gì cho nước. Với đèn đỏ thì còn khoảng 1 V. @fig:bon-why-a-red-lamp so sánh hai loại.
+Với mỗi electron, đèn LED cho nhiều nhất một photon, và năng lượng lấy từ hiệu điện thế. Một photon ánh sáng đỏ có bước sóng 630 nm mang năng lượng $hc/\lambda = 1{,}97$ eV, nên đèn LED đỏ cần khoảng 2 V. Đèn LED trắng trước hết tạo ra ánh sáng xanh lam, gần 450 nm, và việc này cần 2,76 eV. Hai viên pin cho 3 V. Với đèn LED trắng, hầu như không còn gì cho nước. Với đèn đỏ thì còn khoảng 1 V. @fig:bon-why-a-red-lamp so sánh hai loại.
 
 ::: figure fig:bon-why-a-red-lamp {fig=p1-09-why-a-red-lamp width=0.8}
 Hai viên pin 1,5 V cho bao nhiêu, và mỗi loại đèn LED lấy ít nhất bao nhiêu trong đó, tính từ màu ánh sáng của nó.

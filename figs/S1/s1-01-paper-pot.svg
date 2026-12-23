@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s1-01-paper-pot from figs/S1/s1-01-paper-pot.py, function paper_pot; fig:cho-paper-pot -->
-<metadata id="m3-figure">{"name": "s1-01-paper-pot", "source": "figs/S1/s1-01-paper-pot.py", "function": "paper_pot", "labels": ["fig:cho-paper-pot"], "sha256": "9b1dab890a59b4c1d592d0cddbb38c937b0e0d84edb7e0dd075a1355b636dde8", "kind": "story", "alt": "Three pictures. One: hot tea runs from a steel pot into the white paper pot. Two: the paper has dark wet places. Teddy opens his mouth. Three: the paper pot has a hole near its foot, and the tea runs out over the table. Teddy is sad."}</metadata>
+<metadata id="m3-figure">{"name": "s1-01-paper-pot", "source": "figs/S1/s1-01-paper-pot.py", "function": "paper_pot", "labels": ["fig:cho-paper-pot"], "sha256": "bef49c29b30e69a6aec6eb44904230a08a0474909c318cb7f10fcd6d02cd406e", "kind": "story", "alt": "Three pictures. One: hot tea runs from a steel pot into the white paper pot. Two: the paper has dark wet places. Teddy opens his mouth. Three: the paper pot has a hole near its foot, and the tea runs out over the table. Teddy is sad."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

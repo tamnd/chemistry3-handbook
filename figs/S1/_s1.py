@@ -321,12 +321,26 @@ def bowl(a, level=0.0):
     a.stroke(np.array([*(right[::-1] * (-1, 1)), *right]), line, soft=False)
 
 
+def below(poly, y):
+    """The part of a polygon under the height y, all in centimetres of the page: water in a pot that leans has a flat top."""
+    q, out = np.asarray(poly, float), []
+    for a, b in zip(q, np.roll(q, -1, axis=0), strict=True):
+        if a[1] <= y:
+            out.append(a)
+        if (a[1] < y) != (b[1] < y):
+            out.append(a + (b - a) * (y - a[1]) / (b[1] - a[1]))
+    return np.array(out)
+
+
 def jug(a, water=True):
-    """A clear plastic jug, 2.4 units high, with the lip on the right."""
+    """A clear plastic jug, 2.4 units high, with the lip on the right. In a jug that leans, the water stands at the lip, with a flat top."""
     a.stroke([(-0.6, 1.9), (-1.25, 1.75), (-1.2, 0.8), (-0.6, 0.55)], "#46505C", 3.4)
-    body = [(-0.65, 0.0), (0.65, 0.0), (0.72, 1.9), (1.0, 2.3), (-0.7, 2.3)]
-    a.shape(np.array(body), "#EDF6FA", "#46505C", 1.2)
-    if water:
+    body = np.array([(-0.65, 0.0), (0.65, 0.0), (0.72, 1.9), (1.0, 2.3), (-0.7, 2.3)])
+    a.shape(body, "#EDF6FA", "#46505C", 1.2)
+    if water and a.turn:
+        Art(a.c).shape(below(a.T(body), a.T((1.0, 2.3))[0][1] - 0.03), WATER, None)
+        a.shape(body, "none", "#46505C", 1.2)
+    elif water:
         a.shape(np.array([(-0.64, 0.05), (0.64, 0.05), (0.68, 1.1), (-0.66, 1.1)]), WATER, None)
 
 
