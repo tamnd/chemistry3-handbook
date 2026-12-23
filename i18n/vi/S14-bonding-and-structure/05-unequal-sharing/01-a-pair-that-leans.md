@@ -25,7 +25,7 @@ Cặp electron lệch thì kéo theo điều gì? Một nguyên tử chlorine t�
 Chỉ *hơi* thôi, vì không có electron nào dời hẳn sang bên kia. Các nhà hoá học viết điều đó bằng chữ Hi Lạp $\delta$ (đọc là đen-ta), kèm theo dấu:
 $$ \overset{\delta+}{\ce{H}}\!-\!\overset{\delta-}{\ce{Cl}} $$
 
-Hãy đọc là "một chút dương" và "một chút âm". Chữ ấy không nói là bao nhiêu. Hai đầu cộng lại bằng không, vì phân tử có số electron bằng số proton.
+Hãy đọc là "một chút dương" và "một chút âm". Chữ ấy không nói là bao nhiêu. Hai đầu cộng lại bằng 0, vì phân tử có số electron bằng số proton.
 
 Vậy một phân tử không mang điện vẫn có thể có hai *đầu* mang điện. Đó là nửa đầu của câu trả lời cho câu đố về dòng nước.
 

@@ -75,7 +75,7 @@ Trong một đoạn phim, một giáo viên đưa cây đũa tích điện lại
 ## Những bài cần nhiều thời gian hơn
 
 ::: exercise exr:une-sulfur-trioxide {level=3 kind=derivation}
-Sulfur trioxide, $\ce{SO3}$, có một nguyên tử lưu huỳnh với ba nguyên tử oxygen chung quanh. Các liên kết phân cực và giống nhau. Moment lưỡng cực bằng không. Bạn loại được những hình dạng nào, và hình dạng nào còn lại? Hãy so sánh với $\ce{SO2}$ và với $\ce{NH3}$.
+Sulfur trioxide, $\ce{SO3}$, có một nguyên tử lưu huỳnh với ba nguyên tử oxygen chung quanh. Các liên kết phân cực và giống nhau. Moment lưỡng cực bằng 0. Bạn loại được những hình dạng nào, và hình dạng nào còn lại? Hãy so sánh với $\ce{SO2}$ và với $\ce{NH3}$.
 :::
 
 ::: exercise exr:une-another-water {level=3 kind=computation}

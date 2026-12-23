@@ -31,7 +31,7 @@ Hãy viết ra dự đoán của bạn. Trong 20 phân tử, tôi sẽ đúng __
 
 **Việc của bạn.**
 
-1. **Phân loại.** Với mỗi phân tử, hãy hỏi: các mũi tên có triệt tiêu nhau không? Lập hai danh sách, "bằng không" và "khác không". Đừng nhìn xuống dưới khi chưa xong cả hai danh sách.
+1. **Phân loại.** Với mỗi phân tử, hãy hỏi: các mũi tên có triệt tiêu nhau không? Lập hai danh sách, "bằng 0" và "khác 0". Đừng nhìn xuống dưới khi chưa xong cả hai danh sách.
 2. **Nêu lí do.** Bên cạnh mỗi số không, hãy viết vài từ, ví dụ "thẳng, hai đầu bằng nhau".
 3. **Kiểm tra.** So sánh với bảng ở @sec:une-twenty-values. Đếm số lần đúng.
 4. **Vẽ đồ thị.** Lấy bốn phân tử của hydrogen với một halogen. Đặt $\Delta\chi$ trên trục ngang và moment lưỡng cực trên trục đứng của @fig:une-data-lab-dipoles. Đọc moment lưỡng cực trong bảng, và tự tính các hiệu.
@@ -60,9 +60,9 @@ Hãy lập hai danh sách của riêng bạn trước. Mọi giá trị đều l
 
 - **Sáu số không.** $\ce{CO2}$, $\ce{CH4}$, $\ce{CCl4}$, $\ce{CF4}$, $\ce{BF3}$ và $\ce{SF6}$. Trong mỗi phân tử ấy, các hàng xóm giống nhau đứng khắp quanh nguyên tử giữa, và nguyên tử giữa không có cặp riêng.
 - **Cái bẫy OCS.** Nó thẳng như $\ce{CO2}$. Nhưng hai đầu của nó khác nhau, nên hai mũi tên không dài bằng nhau.
-- **Cái bẫy** $\ce{PH3}$. Hiệu giữa P và H là 0,01. Theo các mũi tên của liên kết, bạn sẽ chờ một số gần bằng không, vậy mà nó có 0,58 D. Phosphorus có một cặp riêng, và cặp riêng là một đám mây âm ở một phía của phân tử. Quy tắc mũi tên của chúng ta bỏ qua nó.
+- **Cái bẫy** $\ce{PH3}$. Hiệu giữa P và H là 0,01. Theo các mũi tên của liên kết, bạn sẽ chờ một số gần bằng 0, vậy mà nó có 0,58 D. Phosphorus có một cặp riêng, và cặp riêng là một đám mây âm ở một phía của phân tử. Quy tắc mũi tên của chúng ta bỏ qua nó.
 - **Bốn điểm.** Các hiệu là 1,78; 0,96; 0,76 và 0,46. Các moment lưỡng cực là 1,82; 1,08; 0,82 và 0,44 D. Ở điểm nào hai con số cũng gần như nhau. Vậy quy tắc có thể là: hãy đọc hiệu như thể nó là số debye.
-- **Phép thử.** Với CO, quy tắc nói 0,89 D. Đo được là 0,11 D. Quy tắc sai tám lần.
+- **Phép thử.** Với CO, quy tắc nói 0,89 D. Đo được là 0,11 D. Quy tắc cho một con số lớn gấp tám lần.
 
 CO có gì khác? Nó có một cặp riêng ở carbon, có ba cặp giữa hai nguyên tử, và một trong ba cặp ấy chỉ do oxygen đưa ra (@sec:shr-carbon-monoxide). Các đám mây của nó có hình dạng khác với đám mây của HCl. Bốn điểm kia là bốn thành viên của cùng một họ, và một quy tắc rút ra từ một họ thì chưa phải là định luật.
 

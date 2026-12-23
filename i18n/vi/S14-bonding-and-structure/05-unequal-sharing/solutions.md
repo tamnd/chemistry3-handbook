@@ -80,7 +80,7 @@ Natri là một kim loại. Quy tắc thấy hiệu bằng 0 và nghĩ đến $\
 ::: solution exr:une-cross-of-four
 Trái và phải triệt tiêu nhau, trên và dưới triệt tiêu nhau, nên bạn trở về chỗ xuất phát. Thiếu mũi tên chỉ lên trên thì không còn gì triệt tiêu mũi tên chỉ xuống dưới. Vì vậy tổng dài bằng mũi tên ấy. Với một mũi tên dài bằng một nửa, bạn đi ngược lại được nửa quãng xuống dưới.
 
-Bạn có thể rút ra một quy tắc. Nếu tất cả các mũi tên bằng nhau cộng lại được không, thì khi thiếu một mũi tên, phần còn lại cho đúng cái ngược với mũi tên bị thiếu.
+Bạn có thể rút ra một quy tắc. Nếu tất cả các mũi tên bằng nhau cộng lại bằng 0, thì khi thiếu một mũi tên, phần còn lại cho đúng cái ngược với mũi tên bị thiếu.
 :::
 
 ::: answer exr:une-share-in-hbr
@@ -96,7 +96,7 @@ Hai mũi tên trong OCS ngược chiều nhưng không dài bằng nhau. Độ d
 :::
 
 ::: solution exr:une-two-straight-ones
-Trong một phân tử thẳng, hai mũi tên nằm trên cùng một đường, nên tổng của chúng là hiệu của hai độ dài. Trong $\ce{CO2}$, hai độ dài bằng nhau, và hiệu bằng không. Trong OCS, hiệu là 0,71 D.
+Trong một phân tử thẳng, hai mũi tên nằm trên cùng một đường, nên tổng của chúng là hiệu của hai độ dài. Trong $\ce{CO2}$, hai độ dài bằng nhau, và hiệu bằng 0. Trong OCS, hiệu là 0,71 D.
 
 Bảng cho 0,89 với C-O và 0,03 với C-S. Vì vậy bạn chờ một mũi tên dài cho C-O và gần như không có mũi tên nào cho C-S, với đầu âm ở oxygen. Con số đo được không có dấu. Nó cho biết hai đầu mạnh đến đâu, chứ không cho biết đầu nào là đầu âm.
 :::
@@ -106,7 +106,7 @@ A là $\ce{CH3Cl}$, B là $\ce{BF3}$ và C là $\ce{SO2}$. $\ce{BF3}$ không có
 :::
 
 ::: solution exr:une-map-without-names
-Hãy tìm hình dạng trước. $\ce{BF3}$ có ba góc bằng nhau và phần giữa màu đỏ, và nhìn từ ba phía nó đều giống nhau. $\ce{SO2}$ gãy khúc, với hai góc màu xanh ở oxygen và một chỗ đỏ ở lưu huỳnh. $\ce{CH3Cl}$ có hai đầu không giống nhau. Một đầu là quả cầu chlorine với màu xanh, còn ở đầu kia, ba nguyên tử hydrogen tạo thành một phần màu đỏ.
+Hãy tìm hình dạng trước. $\ce{BF3}$ có ba góc bằng nhau và phần giữa màu đỏ, và nhìn từ ba phía nó đều giống nhau. $\ce{SO2}$ gãy khúc, với hai góc màu xanh lam ở oxygen và một chỗ đỏ ở lưu huỳnh. $\ce{CH3Cl}$ có hai đầu không giống nhau. Một đầu là quả cầu chlorine với màu xanh lam, còn ở đầu kia, ba nguyên tử hydrogen tạo thành một phần màu đỏ.
 
 Có màu chưa có nghĩa là phân tử phân cực. $\ce{BF3}$ có cả hai màu, nhưng xét cả phân tử thì không phía nào có nhiều một màu hơn phía đối diện.
 :::
@@ -116,7 +116,7 @@ Trong phân tử có moment lưỡng cực, hai nguyên tử Cl ở cùng một 
 :::
 
 ::: solution exr:une-two-forms
-Hãy vẽ C=C như một thanh nằm ngang. Trong phân tử thứ nhất, cả hai Cl hướng lên trên, một sang trái và một sang phải. Trái và phải triệt tiêu nhau, còn cả hai mũi tên đều có một phần theo cùng một chiều, nên các phần ấy cộng lại. Trong phân tử thứ hai, một Cl hướng lên trên sang trái, còn Cl kia hướng xuống dưới sang phải. Hai mũi tên này ngược nhau hoàn toàn, và hai liên kết C-H cũng vậy. Tổng bằng không.
+Hãy vẽ C=C như một thanh nằm ngang. Trong phân tử thứ nhất, cả hai Cl hướng lên trên, một sang trái và một sang phải. Trái và phải triệt tiêu nhau, còn cả hai mũi tên đều có một phần theo cùng một chiều, nên các phần ấy cộng lại. Trong phân tử thứ hai, một Cl hướng lên trên sang trái, còn Cl kia hướng xuống dưới sang phải. Hai mũi tên này ngược nhau hoàn toàn, và hai liên kết C-H cũng vậy. Tổng bằng 0.
 
 Chỉ một phép đo giữa hai bản là phân biệt được hai chất, và không ai cần nhìn thấy các phân tử.
 :::
@@ -198,7 +198,7 @@ Từ 3,1 đến 3,4. Đoán 3,2 là hợp lí. Bảng không có con số ấy v
 :::
 
 ::: solution exr:une-no-number-for-argon
-*Từ bên trái.* Bước từ bromine đến krypton là $+0{,}04$, và từ iodine đến xenon là $-0{,}06$. Vậy bước sang một khí hiếm gần bằng không. Từ chlorine, bạn đi đến khoảng 3,1 hoặc 3,2.
+*Từ bên trái.* Bước từ bromine đến krypton là $+0{,}04$, và từ iodine đến xenon là $-0{,}06$. Vậy bước sang một khí hiếm gần bằng 0. Từ chlorine, bạn đi đến khoảng 3,1 hoặc 3,2.
 
 *Từ bên dưới.* Đi lên trên, các con số tăng: xenon 2,60, krypton 3,00. Bước này là 0,40. Từ iodine đến bromine là 0,30, và từ bromine đến chlorine là 0,20. Các bước nhỏ dần, nên hãy cộng thêm 0,2 hoặc 0,3 vào con số của krypton. Kết quả là 3,2 hoặc 3,3.
 
