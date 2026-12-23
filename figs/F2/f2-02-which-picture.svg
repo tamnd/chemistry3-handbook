@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.87pt" height="90.07pt" viewBox="0 0 360.87 90.07">
 <!-- figure f2-02-which-picture from figs/F2/f2-02-which-picture.py, function which; fig:lbl-which-picture -->
-<metadata id="m3-figure">{"name": "f2-02-which-picture", "source": "figs/F2/f2-02-which-picture.py", "function": "which", "labels": ["fig:lbl-which-picture"], "sha256": "e3a93722b401e7506b43f1337d1bc9d0c5c7fbdff455f45c061ee63ce5b1843b", "kind": "drawing", "alt": "Four labels with an empty red diamond each. A: Highly flammable liquid and vapour. B: Toxic if swallowed. C: May intensify fire; oxidiser. D: Causes skin irritation."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-which-picture", "source": "figs/F2/f2-02-which-picture.py", "function": "which", "labels": ["fig:lbl-which-picture"], "sha256": "cb51390dcc9f9f373e79e042a4edb5f2e1a9457b16263062de47fa66b2150a8e", "kind": "drawing", "alt": "Four labels with an empty red diamond each. A: Highly flammable liquid and vapour. B: Toxic if swallowed. C: May intensify fire; oxidiser. D: Causes skin irritation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -201,37 +201,37 @@
 <use xlink:href="#glyph-0-1" x="100.203" y="16.203"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="101.172" y="66.005"/>
+<use xlink:href="#glyph-1-20" x="126.106" y="65.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-17" x="105.92" y="66.005"/>
+<use xlink:href="#glyph-1-17" x="130.854" y="65.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="110.331" y="66.005"/>
-<use xlink:href="#glyph-1-1" x="114.679" y="66.005"/>
-<use xlink:href="#glyph-1-22" x="117.084" y="66.005"/>
+<use xlink:href="#glyph-1-21" x="135.264" y="65.818"/>
+<use xlink:href="#glyph-1-1" x="139.613" y="65.818"/>
+<use xlink:href="#glyph-1-22" x="142.018" y="65.818"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="123.092" y="66.005"/>
-<use xlink:href="#glyph-1-23" x="125.497" y="66.005"/>
+<use xlink:href="#glyph-1-1" x="112.132" y="77.031"/>
+<use xlink:href="#glyph-1-23" x="114.537" y="77.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-24" x="130.467" y="66.005"/>
-<use xlink:href="#glyph-1-25" x="133.928" y="66.005"/>
-<use xlink:href="#glyph-1-7" x="140.558" y="66.005"/>
-<use xlink:href="#glyph-1-4" x="144.614" y="66.005"/>
-<use xlink:href="#glyph-1-4" x="146.957" y="66.005"/>
-<use xlink:href="#glyph-1-17" x="149.3" y="66.005"/>
+<use xlink:href="#glyph-1-24" x="119.507" y="77.031"/>
+<use xlink:href="#glyph-1-25" x="122.968" y="77.031"/>
+<use xlink:href="#glyph-1-7" x="129.598" y="77.031"/>
+<use xlink:href="#glyph-1-4" x="133.654" y="77.031"/>
+<use xlink:href="#glyph-1-4" x="135.996" y="77.031"/>
+<use xlink:href="#glyph-1-17" x="138.339" y="77.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="153.719" y="66.005"/>
+<use xlink:href="#glyph-1-25" x="142.759" y="77.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="160.278" y="66.005"/>
+<use xlink:href="#glyph-1-10" x="149.317" y="77.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-13" x="164.298" y="66.005"/>
-<use xlink:href="#glyph-1-19" x="168.788" y="66.005"/>
+<use xlink:href="#glyph-1-13" x="153.338" y="77.031"/>
+<use xlink:href="#glyph-1-19" x="157.828" y="77.031"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="188.213" y="16.218"/>

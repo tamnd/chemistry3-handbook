@@ -13,8 +13,12 @@ uses:
   I1/01: The heats of lithium carbonate, its oxide and carbon dioxide, and the heats behind the prices of single and multiple bonds.
   I1/02: The heats behind the ladders of the data set salt-ladders, from parts 3, 4, 6 and 8.
   I1/03: The Gibbs energies of the data set heats-i1, from parts 3 and 4 with the revisions of part 8.
+  I1/05: "The heats, Gibbs energies and entropies of the five metals, their ions, their oxides and four salts, from parts 3 and 8."
   I1/07: "Heats and Gibbs energies of the compounds of boron and aluminium."
   I1/08: "The heats and entropies of the data set group-14, from part 3: bonds of carbon to germanium, the two tins, the oxides and chlorides."
+  I1/09: "The heats and entropies of the data set group-15, from part 3."
+  I1/10: "The heats and Gibbs energies of the data set oxygen-sulfur, from part 3."
+  I1/13: "Heats of groups 12 to 15 for the data set heavy-ones, and the ions of zinc, cadmium and thallium."
   P3/12: "The Gibbs energies of water vapour and liquid water, for the humidity over copper sulfate."
   P4/04: "The heats and the entropies of I2 and of I, for the constant of the splitting of iodine near 700 K."
   S14/01: The heat of formation of methane, for the price of the bond C-H.
