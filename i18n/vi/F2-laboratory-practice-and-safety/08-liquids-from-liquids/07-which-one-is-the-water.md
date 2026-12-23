@@ -24,7 +24,7 @@ Cái chai ở bốn trạng thái. Đến (c) thì đồng hồ bắt đầu ch�
 
 Một cái chai có nắp vặn thay cho phễu chiết, và dầu ăn thay cho dung môi. Bài này mất khoảng nửa giờ.
 
-**Trên bàn.** Một chai nhựa trong loại nửa lít có nắp, và một cái khay lót giấy bếp. Một cái cân nhà bếp hoặc một ca đong có vạch, và một cái thìa. Một đồng hồ chỉ giây, và một điện thoại có máy ảnh.
+**Trên bàn.** Một chai nhựa trong loại nửa lít có nắp, và một cái khay lót giấy bếp. Một cái cân nhà bếp hoặc một cái ca có vạch, và một cái thìa. Một đồng hồ chỉ giây, và một điện thoại có máy ảnh.
 
 ::: safety
 
