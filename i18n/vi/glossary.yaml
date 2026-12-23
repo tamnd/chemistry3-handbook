@@ -912,6 +912,26 @@ entries:
     home: F2
     source: choice of this project
     note: "nitơ is one of the names of elements that stay Vietnamese. No textbook was opened for this term yet"
+  - en: laboratory notebook
+    vi: sổ thí nghiệm
+    home: F2
+    source: choice of this project
+    note: "sổ for short; its eight fields are ô. No textbook was opened for this term yet"
+  - en: raw data
+    vi: số liệu thô
+    home: F2
+    source: choice of this project
+    note: "the numbers as they were read, before any calculation. No textbook was opened for this term yet"
+  - en: standard operating procedure
+    vi: quy trình thao tác chuẩn
+    home: F2
+    source: choice of this project
+    note: "SOP stays as the short form; the sheet itself is tờ quy trình. No textbook was opened for this term yet"
+  - en: electronic notebook
+    vi: sổ điện tử
+    home: F2
+    source: choice of this project
+    note: "the paper one is sổ giấy. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
