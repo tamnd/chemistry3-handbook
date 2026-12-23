@@ -17,7 +17,7 @@ The second half of the volume is about rings. Benzene has three double bonds in 
 - Say why the carbon atom of C=O is poor in electrons, and show from which side a pair comes.
 - Foretell which compounds hold water at C=O, and write each step of an acetal with its protons.
 - Put acyl compounds in the order of their patience, from seconds to thousands of years.
-- Find the acidic hydrogen atom beside C=O, and say with a number whether a base takes it.
+- Find the acidic hydrogen atom beside C=O, and say with a number whether a base takes its proton.
 - Foretell the products of the reactions that join carbon atoms, and take such a product apart again.
 - Say what is aromatic and what is not, with a count and with a measurement.
 - Foretell the place of the next group on a ring from the drawings of one cation.
@@ -37,7 +37,7 @@ At the end of Chapter 8 you take one large sheet of paper and draw two dozen rea
 
 ## What this book leaves out
 
-This volume names no substance under legal control and no substance that was made to do harm, and it gives no way to one. A nitro group appears only on a molecule that has it already. A reaction stands on these pages with the name of its reagent, and without amounts, times or temperatures, because the pages teach how to think about it and are no instruction. Anyone who wants to do such a reaction learns it in a laboratory, from a person.
+This volume gives no way to a drug under legal control or to a poison made to do harm. A nitro group appears only on a molecule that has it already. A reaction stands on these pages with the name of its reagent, and without amounts, times or temperatures, because the pages teach how to think about it and are no instruction. Anyone who wants to do such a reaction learns it in a laboratory, from a person.
 
 ## How this book was made and checked
 

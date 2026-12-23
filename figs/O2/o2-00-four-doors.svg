@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure o2-00-four-doors from figs/O2/o2-00-four-doors.py, function four_doors; no label -->
-<metadata id="m3-figure">{"name": "o2-00-four-doors", "source": "figs/O2/o2-00-four-doors.py", "function": "four_doors", "labels": [], "sha256": "16d728f55f92caf6e4ca2dfb7166cbaaf53ba3e7359b8eb70e3a850a3c710684", "kind": "drawing", "alt": "Left: a skeleton with C=O in the middle, a carbon atom with a hydrogen atom on its left and a group Z on its right. Four coloured squares stand at it. A, add, at the carbon atom of C=O. L, leave, at Z. H, take the proton, at the hydrogen atom. E, the enolate attacks, at the carbon atom beside C=O. Right: six reactions with their words. water on an aldehyde: A. an imine: A, L. an ester and hydroxide: A, L. a Grignard reagent and an ester: A, L, A. the aldol: H, E. the Claisen reaction: H, E, L, H."}</metadata>
+<!-- figure o2-00-four-doors from figs/O2/o2-00-four-doors.py, function four_doors; fig:o2-doors -->
+<metadata id="m3-figure">{"name": "o2-00-four-doors", "source": "figs/O2/o2-00-four-doors.py", "function": "four_doors", "labels": ["fig:o2-doors"], "sha256": "b214410c785d8ff3aa700ecf8fbd86a151f4ba7caa17815f1b0ccd2f053a3f40", "kind": "drawing", "alt": "Left: a skeleton with C=O in the middle, a carbon atom with a hydrogen atom on its left and a group Z on its right. Four coloured squares stand at it. A, add, at the carbon atom of C=O. L, leave, at Z. H, take the proton, at the hydrogen atom. E, the enolate attacks, at the carbon atom beside C=O. Right: six reactions with their words. water on an aldehyde: A. an imine: A, L. an ester and hydroxide: A, L. a Grignard reagent and an ester: A, L, A. the aldol: H, E. the Claisen reaction: H, E, L, H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -383,31 +383,20 @@
 <use xlink:href="#glyph-0-5" x="246.437" y="135.965"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="253.19" y="135.965"/>
+<use xlink:href="#glyph-0-4" x="253.19" y="135.965"/>
+<use xlink:href="#glyph-0-15" x="257.278" y="135.965"/>
+<use xlink:href="#glyph-0-5" x="262.127" y="135.965"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="256.455" y="135.965"/>
-<use xlink:href="#glyph-0-4" x="260.454" y="135.965"/>
-<use xlink:href="#glyph-0-24" x="264.542" y="135.965"/>
-<use xlink:href="#glyph-0-7" x="269.014" y="135.965"/>
-<use xlink:href="#glyph-0-15" x="273.013" y="135.965"/>
-<use xlink:href="#glyph-0-9" x="277.861" y="135.965"/>
+<use xlink:href="#glyph-0-4" x="268.889" y="135.965"/>
+<use xlink:href="#glyph-0-15" x="272.977" y="135.965"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="282.915" y="135.965"/>
-<use xlink:href="#glyph-0-15" x="287.003" y="135.965"/>
-<use xlink:href="#glyph-0-5" x="291.851" y="135.965"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="298.614" y="135.965"/>
-<use xlink:href="#glyph-0-15" x="302.701" y="135.965"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="309.786" y="135.965"/>
-<use xlink:href="#glyph-0-17" x="313.784" y="135.965"/>
-<use xlink:href="#glyph-0-9" x="317.273" y="135.965"/>
-<use xlink:href="#glyph-0-7" x="320.1" y="135.965"/>
-<use xlink:href="#glyph-0-13" x="324.098" y="135.965"/>
+<use xlink:href="#glyph-0-7" x="280.061" y="135.965"/>
+<use xlink:href="#glyph-0-17" x="284.06" y="135.965"/>
+<use xlink:href="#glyph-0-9" x="287.548" y="135.965"/>
+<use xlink:href="#glyph-0-7" x="290.375" y="135.965"/>
+<use xlink:href="#glyph-0-13" x="294.374" y="135.965"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-1-0" x="330.368" y="136.712"/>
