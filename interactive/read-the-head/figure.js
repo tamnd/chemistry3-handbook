@@ -28,7 +28,7 @@ chbFigure("read-the-head", (function () {
       out += '<rect x="12" y="24" width="216" height="140" class="axis" style="fill:none"/>';
       out += word(x, 56, top, WHOLE) + '<line class="axis" x1="' + (x - 62) + '" y1="66" x2="' + (x + 62) + '" y2="66"/>' + word(x, 87, low, UNIT);
       out += '<line class="axis" x1="20" y1="104" x2="220" y2="104"/>' + word(x, 141, cell(m.power), NUMBER, m.power < -14 ? 13 : 16);
-      out += word(242, 72, t.lang === "vi" ? "đầu cột" : "head", "", 14, "start") + word(242, 141, t.lang === "vi" ? "ô" : "cell", "", 14, "start");
+      out += word(242, 72, t.lang === "vi" ? "tiêu đề" : "head", "", 14, "start") + word(242, 141, t.lang === "vi" ? "ô" : "cell", "", 14, "start");
       out += word(12, 200, t.lang === "vi" ? "D = 2,296 × 10⁻⁹ m²/s" : "D = 2.296 × 10⁻⁹ m²/s", WHOLE, 16, "start");
       return out;
     },

@@ -9,7 +9,7 @@ reviewed_by: ""
 Hãy tưởng tượng hai chai carvone trong một phòng thí nghiệm. Một chai được làm từ bạc hà lục, chai kia từ caraway, và cả hai nhãn đều đã bong mất. Nhà hoá học cân chúng, đo xem chúng sôi ở nhiệt độ nào, và không thấy gì khác nhau. @fig:han-three-views cho thấy vì sao. Hai phân tử có cùng các nguyên tử, cùng các liên kết, cùng độ dài và góc. Cái gì ở phân tử này nằm bên trái thì ở phân tử kia nằm bên phải.
 
 ::: figure fig:han-three-views {fig=f4-11-three-views-carvone width=1}
-Hai carvone trong ba cách nhìn. Đường đứt nét giữa hai mô hình là một tấm gương nhìn từ cạnh.
+Hai carvone trong ba cách nhìn. Đường nét đứt giữa hai mô hình là một tấm gương nhìn từ cạnh.
 :::
 
 Đó có phải là khác nhau thật không, hay chỉ cần xoay mô hình này một lúc là nó giống mô hình kia? Hãy thử bằng mắt với @fig:han-pair. Hai mô hình đứng đối mặt nhau, giữa chúng là một tấm gương. Hãy xoay mô hình bên phải nửa vòng, để nguyên tử oxygen của nó chỉ sang phải như ở mô hình bên trái. Bây giờ cái trước đây ở phía trước lại ra phía sau. Được chỗ này thì hỏng chỗ kia, lần nào cũng thế.

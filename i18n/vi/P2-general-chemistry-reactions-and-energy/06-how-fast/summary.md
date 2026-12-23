@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/summary.md
-source_hash: 6b279d39
+source_hash: e00e1364
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Hai chất lỏng, hai phút im lặng, và một cốc chuyển sang màu xanh 
 - *Cơ chế.* Các giai đoạn sơ cấp cộng lại thành phương trình. Một phương trình tốc độ phản ứng đo được có thể loại một cơ chế. Nó không thể chứng tỏ rằng cơ chế ấy đúng.
 - *Giai đoạn chậm nhất.* Nếu một giai đoạn chậm hơn các giai đoạn khác rất nhiều, tốc độ phụ thuộc vào giai đoạn này và vào những gì đến trước nó.
 - *Ít và nhiều.* Đồng hồ của một hộp có vài phân tử cho một thời gian khác nhau ở mỗi lần chạy. Một cốc có nhiều phân tử đến mức bạn không thấy được chút ngẫu nhiên nào.
-- *Các bài thực hành.* Những cốc của chính bạn cho các bậc của đồng hồ iodine (@lab:fas-clock). Các số đo in năm 1921 cho chu kì bán huỷ và năng lượng hoạt hoá của $\ce{N2O5}$ (@lab:fas-n2o5).
+- *Các bài thực hành.* Những cốc của chính bạn cho các bậc của đồng hồ iodine (@lab:fas-clock). Các con số in năm 1921 cho chu kì bán huỷ và năng lượng hoạt hoá của $\ce{N2O5}$ (@lab:fas-n2o5).
 
 ## Các công thức và giới hạn của chúng
 
