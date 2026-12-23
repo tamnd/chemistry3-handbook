@@ -29,7 +29,7 @@ You know this list. It is the page of the notebook with its eight fields (@sec:n
 
 ## Three files, one substance {#sec:fil-three-settings}
 
-Is a setting worth a line in the file? Look at three records from an open collection of mass spectra, MassBank [@horai2010]. All three come from one laboratory and one instrument, and the substance is caffeine each time. In a [[mass-spectrum]] the instrument gives molecules a charge, lets them hit a gas so that some of them break, and weighs the pieces. Each piece is a line, and the place of the line says how heavy it is.
+Is a setting worth a line in the file? Look at three records from MassBank, an open collection of spectra from instruments that weigh molecules [@horai2010]. All three come from one laboratory and one instrument, and the substance is caffeine each time. Such an instrument gives molecules a charge, lets them hit a gas so that some of them break, and weighs the pieces. Each piece is a line, and the place of the line says how heavy it is.
 
 ::: figure fig:fil-three-settings {fig=f5-03-three-settings width=1}
 Three spectra of caffeine from one instrument. The largest line of each is set to 999. Only one setting was changed, the energy of the collision. Data: Eawag, in MassBank [@eawagcaffeine].
