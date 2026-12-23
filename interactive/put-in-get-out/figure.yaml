@@ -1,0 +1,46 @@
+# S14, chapter 1. The bill of 2 H2 + O2 -> 2 H2O, one bond at a time: three bonds are broken, and then four are made. Two piles of
+# energy grow. The prices are those of figs/S14/_s14_01.py, in eV for one bond. The still picture is figs/S14/s14-01-bill-of-water.py.
+inputs:
+  - key: step
+    label: {en: "Bonds broken and made", vi: "Số liên kết đã phá và đã tạo"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+readout:
+  - key: paid
+    label: {en: "Put in", vi: "Đưa vào"}
+    unit: "eV"
+    digits: 2
+  - key: got
+    label: {en: "Got out", vi: "Thu được"}
+    unit: "eV"
+    digits: 2
+say:
+  start:
+    en: "Two molecules of hydrogen and one of oxygen. Nothing is paid yet, and nothing comes out."
+    vi: "Hai phân tử hydrogen và một phân tử oxygen. Chưa đưa vào gì, và cũng chưa thu được gì."
+  breaking:
+    en: "Each break costs. {paid} eV went in so far, and nothing came out."
+    vi: "Mỗi lần phá đều tốn năng lượng. Đến giờ đã đưa vào {paid} eV, và chưa thu được gì."
+  single:
+    en: "All six atoms are single. This is the most that you must pay: {paid} eV."
+    vi: "Cả sáu nguyên tử đều đứng riêng. Đây là số năng lượng nhiều nhất phải đưa vào: {paid} eV."
+  making:
+    en: "Each new bond gives. {got} eV came out so far, for the {paid} eV that went in."
+    vi: "Mỗi liên kết mới đều cho năng lượng. Đến giờ thu được {got} eV, so với {paid} eV đã đưa vào."
+  done:
+    en: "Two molecules of water. {got} eV came out for {paid} eV that went in. The {more} eV more are the heat of the flame."
+    vi: "Hai phân tử nước. Thu được {got} eV, đã đưa vào {paid} eV. Phần dư {more} eV là nhiệt của ngọn lửa."
+# By hand: 4.52, 9.04, 9.04 + 5.17 = 14.21, then 4.80, 9.60, 14.40, 19.20, and 19.20 - 14.21 = 4.99.
+checks:
+  - in: {step: 0}
+    out: {paid: 0, got: 0, say: start}
+  - in: {step: 2}
+    out: {paid: 9.04, got: 0, say: breaking}
+  - in: {step: 3}
+    out: {paid: 14.21, got: 0, say: single}
+  - in: {step: 5}
+    out: {paid: 14.21, got: 9.6, say: making}
+  - in: {step: 7}
+    out: {paid: 14.21, got: 19.2, more: 4.99, say: done}

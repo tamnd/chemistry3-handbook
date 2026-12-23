@@ -21,7 +21,7 @@ Hãy dành hai mươi phút. Bạn cần một tờ giấy cứng, một cây th
 ::: safety
 
 - **Kéo:** ngồi xuống khi cắt, và giữ mũi kéo xa mình, xa người khác. Trẻ em chỉ cắt khi có người lớn ngồi bên cạnh. Cất kéo đi trước khi gấp.
-- **Mắt:** giấy không cần kính bảo hộ. Hãy để dành kính cho mọi bài thực hành có thứ bắn ra hoặc vỡ được.
+- **Mắt:** làm với giấy thì không cần kính bảo hộ. Kính dành cho mọi bài thực hành có thứ có thể bắn ra hoặc vỡ.
 - **Đổ bỏ:** giấy vụn thì bỏ vào chỗ giấy cũ. Hãy kẹp cái vòng vào cuốn sách này.
 - **Nếu có chuyện không ổn:** ấn một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hãy gọi người lớn, hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Ghi số vào đây trước khi bắt đầu: ______.
 
@@ -29,7 +29,7 @@ Hãy dành hai mươi phút. Bạn cần một tờ giấy cứng, một cây th
 
 **Việc của bạn.**
 
-1. Vẽ hình mẫu của @fig:dep-paper-chair: một hình chữ nhật 6,5 cm nhân 4,0 cm, và trên mỗi cạnh dài một tam giác có mũi nhô ra 2,3 cm tính từ giữa cạnh. Khi ấy cả sáu mép đều dài 4,0 cm. Đó là liên kết.
+1. Vẽ hình mẫu của @fig:dep-paper-chair: một hình chữ nhật 6,5 cm nhân 4,0 cm, và trên mỗi cạnh dài một tam giác có mũi nhô ra 2,3 cm tính từ giữa cạnh. Khi ấy cả sáu mép đều dài 4,0 cm. Mỗi mép là một liên kết.
 2. Đánh số các đỉnh theo chiều kim đồng hồ. Vẽ một chấm đỏ ở 1, 3 và 5, một chấm xanh ở 2, 4 và 6.
 3. Cắt cái vòng ra. Lật úp nó và đánh số các đỉnh ở cả mặt này, sao cho mỗi đỉnh chỉ có một số. Ở mặt này các chấm đổi lại: xanh ở 1, 3 và 5, đỏ ở 2, 4 và 6.
 4. Đo từ đỉnh 1 đến đỉnh 4 khi tờ giấy còn phẳng.

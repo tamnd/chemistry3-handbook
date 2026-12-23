@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Trúng một lần có thể là may. Ở @sec:orb-how-long, một điện áp và một góc đã khớp với sóng của de Broglie đến một phần trăm. Bạn có dám đặt hết tiền tiết kiệm vào một định luật mới qua một lần thử không? Bài báo của Davisson và Germer có hai bảng với 37 lần đọc, và bạn sẽ bắt định luật đi qua tất cả những lần đọc có ghi góc. Ở bảng thứ nhất, nó làm tốt. Bảng thứ hai sẽ gây rắc rối, và phần rắc rối ấy là nửa hay hơn của bài này.
+Trúng một lần có thể là may. Ở @sec:orb-how-long, một điện áp và một góc đã khớp với sóng của de Broglie đến một phần trăm. Bạn có dám đặt hết tiền tiết kiệm vào một định luật mới qua một lần thử không? Bài báo của Davisson và Germer có hai bảng với 37 số đo, và bạn sẽ đem định luật ra thử với mọi số đo có ghi góc. Ở bảng thứ nhất, nó làm tốt. Bảng thứ hai sẽ gây rắc rối, và phần rắc rối ấy là nửa hay hơn của bài này.
 
 **Một bài thực hành trên giấy.** Bạn cần hai bảng dưới đây, một máy tính có phím sin và căn bậc hai, giấy kẻ ô và một cây thước. Bảng tính trên máy làm cùng việc ấy nhanh hơn. Các con số được gõ lại từ ảnh chụp những trang in, và một chương trình nhỏ đã tính ra kết quả của chúng tôi. Chưa có người nào làm thử bài này.
 
@@ -18,7 +18,7 @@ Các electron chiếu vuông góc vào mặt tinh thể, và cái hộp tìm ch�
 Cùng những nguyên tử ấy trên mặt tinh thể, nhìn từ trên xuống và chia thành hàng theo hai cách. Cái hộp di chuyển theo hướng cắt ngang các hàng. Ở lớp thứ nhất, hướng 1 và hướng 2 giống nhau. Các lớp nằm dưới, không vẽ ở đây, làm chúng khác nhau.
 :::
 
-Mỗi lần đọc cho một bước sóng theo hai cách, và hai cách ấy không biết gì về nhau. Góc cho ta bước sóng mà tinh thể *thấy*, theo quy tắc của cách tử, @eq:lin-grating. Điện áp cho ta bước sóng mà de Broglie *đoán trước*, theo quy tắc ngắn ở @sec:orb-how-long:
+Mỗi số đo cho một bước sóng theo hai cách, và hai cách ấy không biết gì về nhau. Góc cho ta bước sóng mà tinh thể *thấy*, theo quy tắc của cách tử, @eq:lin-grating. Điện áp cho ta bước sóng mà de Broglie *đoán trước*, theo quy tắc ngắn ở @sec:orb-how-long:
 $$ \lambda_\text{thấy} = d\,\sin\theta, \qquad \lambda_\text{đoán trước} = \frac{1226}{\sqrt{V}}. $$
 Ở đây $d$ là khoảng cách giữa các hàng, và $V$ là số vôn. Cả hai bước sóng đều ra pm.
 
@@ -51,7 +51,7 @@ $$ \lambda_\text{thấy} = d\,\sin\theta, \qquad \lambda_\text{đoán trước} 
 **Việc của bạn.**
 
 1. **Nhìn trước khi tính.** Hãy đọc ba cột của Bảng A từ trên xuống. Có một con số lạc nhịp so với các số bên cạnh. Số nào?
-2. **Phép thử.** Với mỗi lần đọc của Bảng A, hãy tính bước sóng thấy được, bước sóng đoán trước, rồi lấy số thứ nhất chia cho số thứ hai. Trung bình của 16 tỉ số là bao nhiêu?
+2. **Phép thử.** Với mỗi số đo của Bảng A, hãy tính bước sóng thấy được, bước sóng đoán trước, rồi lấy số thứ nhất chia cho số thứ hai. Trung bình của 16 tỉ số là bao nhiêu?
 3. **Hai đối thủ.** Một người bạn nói: "Điện áp lớn hơn thì sóng ngắn hơn, bạn mới cho thấy có thế thôi. Biết đâu nó đi theo một chia cho điện áp, hay một chia cho căn bậc bốn." Hãy cho cả hai quy tắc ấy bắt đầu ở 32,0 V với 214 pm. Chúng đoán trước bao nhiêu cho 112,5 V, và ở đó thấy được bao nhiêu?
 4. **Hằng số Planck.** Nhân mỗi bước sóng thấy được với $\sqrt{V}$ rồi lấy trung bình. Theo de Broglie, số ấy là $h/\sqrt{2 m_\mathrm{e} e}$. Viết trung bình theo đơn vị $\text{m}\sqrt{\text{V}}$ rồi nhân với $5{,}40\times10^{-25}$. Bạn được $h$ tính bằng J s.
 5. **Nhiều hơn một sóng.** Tính tỉ số của bước 2 cho các chùm của Bảng B. Nhiều tỉ số không gần 1. Chúng gần những số nào?
@@ -65,12 +65,12 @@ Hãy làm xong phần của mình trước đã.
 
 **Bước 1.** Cột nào cũng phải tăng dần, vì góc nhỏ hơn thì cần sóng ngắn hơn. Ở hướng 1, con số cuối cùng lại tụt từ 36,5 xuống 35,0. Hãy để mắt đến nó.
 
-**Bước 2.** Tỉ số trung bình là 0,990. Mười lăm tỉ số nằm giữa 0,97 và 1,01. Lần đọc lạc nhịp ở bước 1 cho 0,94. Nó tệ nhất trong tất cả, và bài báo không nói vì sao. Chúng tôi vẫn để nó trong bảng và trong trung bình. Không có nó thì trung bình là 0,993.
+**Bước 2.** Tỉ số trung bình là 0,990. Mười lăm tỉ số nằm giữa 0,97 và 1,01. Số đo lạc nhịp ở bước 1 cho 0,94. Nó tệ nhất trong tất cả, và bài báo không nói vì sao. Chúng tôi vẫn để nó trong bảng và trong trung bình. Không có nó thì trung bình là 0,993.
 
-**Bước 3.** Ở 112,5 V và $65^\circ$, tinh thể thấy $124 \times \sin 65^\circ = 112$ pm. Quy tắc một chia cho điện áp đoán 61 pm, còn quy tắc một chia cho căn bậc bốn đoán 156 pm. De Broglie đoán 116 pm. Những lần đọc ở gần 35 V không thể cho bạn biết điều này. Ở đó, cả ba đường cong của @fig:orb-lab-three-rules đều đi qua cùng một cụm chấm nhỏ. Hướng 3 mới phân định được, vì các hàng của nó sát nhau hơn và cần điện áp gấp ba. Muốn thử một quy tắc, hãy đi thật xa khỏi chỗ mà người ta đã chỉnh cho nó khớp.
+**Bước 3.** Ở 112,5 V và $65^\circ$, tinh thể thấy $124 \times \sin 65^\circ = 112$ pm. Quy tắc một chia cho điện áp đoán 61 pm, còn quy tắc một chia cho căn bậc bốn đoán 156 pm. De Broglie đoán 116 pm. Những số đo ở gần 35 V không thể cho bạn biết điều này. Ở đó, cả ba đường cong của @fig:orb-lab-three-rules đều đi qua cùng một cụm chấm nhỏ. Hướng 3 mới phân định được, vì các hàng của nó sát nhau hơn và cần điện áp gấp ba. Muốn thử một quy tắc, hãy đi thật xa khỏi chỗ mà người ta đã chỉnh cho nó khớp.
 
 ::: figure fig:orb-lab-three-rules {fig=p1-06-lab-three-rules width=0.8}
-16 bước sóng của Bảng A theo điện áp. Đường cong đen không hề được chỉnh theo các chấm. Hai đường cong nét đứt được cho bắt đầu ở lần đọc thứ nhất.
+16 bước sóng của Bảng A theo điện áp. Đường cong đen không hề được chỉnh theo các chấm. Hai đường cong nét đứt được cho bắt đầu ở số đo thứ nhất.
 :::
 
 **Bước 4.** Trung bình là $1{,}213\times10^{-9}\,\text{m}\sqrt{\text{V}}$, và $h$ tính ra là $6{,}55\times10^{-34}$ J s. Giá trị ngày nay là $\const[3]{h}$. Bạn thấp hơn nó 1 phần trăm. Ở @sec:lin-one-straight-line, cũng hằng số ấy đã được rút ra từ ánh sáng chiếu vào kim loại. Ở đây không dùng đến ánh sáng, chỉ có một điện áp, các hàng của một tinh thể và một góc.

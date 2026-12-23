@@ -6,6 +6,7 @@ slug: chemistry-of-everyday-things
 level: undergraduate
 year: 1
 budget: 320                      # the plan counts 614; Chapters 1 and 12 are built and counted first (docs/plan/volumes/E1.md, Section 2.3)
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 prerequisites: [S20, S22]
 math3: []
 phys3: []

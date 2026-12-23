@@ -55,7 +55,11 @@ Most probably not. Our picture of what we know is a bell with its middle at the 
 The mean of the four weighings as a spreadsheet prints it, and how far to believe it. The number under a digit is the chance that the true value and the mean are equal when both are rounded at this place. It is computed for a bell with $u = 0.0009$ g.
 :::
 
-So why do we write a digit that is wrong 96 times in 100? Because the digits of a result are not a list of safe ones. They say where the middle of a range lies. If you cut the 1 because it is not certain, and then the third zero because it is only a coin toss, you arrive at 2.30 g. That moves nothing here, by luck. With 2.3047 ± 0.0009 g it would move the middle by five uncertainties. The doubt belongs into the uncertainty, and the value stays where the readings put it.
+So why do we write a digit that is wrong 96 times in 100? Because the digits of a result are not a list of safe ones. They say where the middle of a range lies. If you cut the 1 because it is not certain, and then the third zero because it is only a coin toss, you arrive at 2.30 g. That moves nothing here, by luck. With 2.3047 ± 0.0009 g it would move the middle by five uncertainties. The doubt belongs into the uncertainty, and the value stays where the readings put it (@fig:rep-cut-to-the-safe-digits).
+
+::: figure fig:rep-cut-to-the-safe-digits {fig=f3-07-cut-to-the-safe-digits width=0.85}
+Two values with the same standard uncertainty of 0.0009 g, and the place where a cut to 2.30 g puts them. The first moves by a tenth of its bar. The second moves by five bars. Only the first value is from Rayleigh.
+:::
 
 ::: example ex:rep-three-ends (Three ends for one mean)
 Write the mean 2.3000775 g with the scatter of one weighing, with the standard uncertainty of the mean, and with the wide range of the third chemist. The machine gives 0.0018192, 0.00090962 and 0.0028944 g for them.

@@ -1,0 +1,4 @@
+- Added: P1 Chapter 7, Why Does the Table Have This Shape?, in Vietnamese, with its 44 figures.
+- Changed: P1 Chapter 7, one displayed equation in the solutions writes its numbers with `\qty`, so that each language gets its own decimal sign. The values are the same.
+- Changed: P1 Chapters 1 to 5 in Vietnamese say "độ phân tán" for the scatter of measured values, the word that pupils know from statistics at school.
+- Changed: P1 Chapter 6 in Vietnamese, eleven sentences after the second reading. A measured value is a "số đo", and the felt-tip pen of the lab in Section 6.9 is a "bút dạ (bút lông)".
