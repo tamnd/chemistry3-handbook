@@ -1,0 +1,44 @@
+# O1, chapter 12. The reader moves the chain of chlorine and methane step by step and watches the numbers of the molecules.
+# The still picture is figs/O1/o1-12-turn-the-wheel.py.
+inputs:
+  - key: steps
+    label: {en: "Steps since the light", vi: "Số bước kể từ khi có ánh sáng"}
+    min: 0
+    max: 20
+    step: 1
+    start: 0
+readout:
+  - key: radicals
+    label: {en: "Radicals in the box", vi: "Số gốc tự do trong hộp"}
+    digits: 0
+  - key: made
+    label: {en: "Molecules of chloromethane", vi: "Số phân tử chloromethane"}
+    digits: 0
+  - key: heat
+    label: {en: "Heat of all steps so far, kJ/mol", vi: "Nhiệt của mọi bước cho đến lúc này, kJ/mol"}
+    digits: 0
+say:
+  start:
+    en: "The light has made one chlorine atom for this box. Move the slider by one, and it takes a hydrogen atom."
+    vi: "Ánh sáng đã tạo ra một nguyên tử chlorine cho chiếc hộp này. Hãy kéo thanh trượt một bước, và nó lấy một nguyên tử hydrogen."
+  methyl:
+    en: "Step 1 has run. A methyl radical is on the wheel now, and there is one more HCl."
+    vi: "Bước 1 vừa xong. Bây giờ gốc methyl ở trên bánh xe, và có thêm một HCl."
+  atom:
+    en: "Step 2 has run, and a turn is complete. A chlorine atom is back, and it came out of a chlorine molecule."
+    vi: "Bước 2 vừa xong, và một vòng đã trọn. Lại có một nguyên tử chlorine, và nó đến từ một phân tử chlorine."
+  last:
+    en: "Ten turns, and one radical is still there. In a real flask it goes on until it meets another radical."
+    vi: "Đã qua mười vòng mà vẫn còn một gốc tự do. Trong bình thật, nó đi tiếp cho đến khi gặp một gốc khác."
+# By hand: step 1 costs 7 and step 2 gives 107, so after 2n steps the heat is -100n, and after 2n + 1 steps it is 7 - 100n.
+checks:
+  - in: {steps: 0}
+    out: {radicals: 1, made: 0, heat: 0, say: start}
+  - in: {steps: 1}
+    out: {radicals: 1, made: 0, heat: 7, say: methyl}
+  - in: {steps: 2}
+    out: {radicals: 1, made: 1, heat: -100, say: atom}
+  - in: {steps: 7}
+    out: {radicals: 1, made: 3, heat: -293, say: methyl}
+  - in: {steps: 20}
+    out: {radicals: 1, made: 10, heat: -1000, say: last}

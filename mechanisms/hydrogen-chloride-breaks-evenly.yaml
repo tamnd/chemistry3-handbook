@@ -1,0 +1,11 @@
+# The bond of hydrogen chloride breaks evenly: one electron stays with each atom.
+id: hydrogen-chloride-breaks-evenly
+name: hydrogen chloride breaks evenly
+states:
+  - smiles: "[H:1][Cl:2]"
+    xy: {1: [0, 0], 2: [1.1, 0]}
+    arrows:
+      - {from: 1-2, to: 1, electrons: 1}
+      - {from: 1-2, to: 2, electrons: 1}
+  - smiles: "[H:1].[Cl:2]"
+    xy: {1: [0, 0], 2: [1.6, 0]}

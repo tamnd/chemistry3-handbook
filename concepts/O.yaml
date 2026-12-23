@@ -314,7 +314,7 @@
     vi: sự phân cắt đồng li
   forms:
     en: [homolyses]
-  home: O1/12-radicals
+  home: O1/12-radicals/01-one-electron-each
   prerequisites: [fishhook-arrow, covalent-bond]
 - id: radical
   term:
@@ -322,7 +322,7 @@
     vi: gốc tự do
   forms:
     en: [radicals]
-  home: O1/12-radicals
+  home: O1/12-radicals/01-one-electron-each
   prerequisites: [homolysis]
 - id: chain-reaction
   term:
@@ -330,7 +330,7 @@
     vi: phản ứng dây chuyền
   forms:
     en: [chain reactions]
-  home: O1/12-radicals
+  home: O1/12-radicals/02-a-chain-in-the-light
   prerequisites: [radical]
 - id: antioxidant
   term:
@@ -338,7 +338,7 @@
     vi: chất chống oxy hoá
   forms:
     en: [antioxidants]
-  home: O1/12-radicals
+  home: O1/12-radicals/05-air-light-and-rescue
   prerequisites: [chain-reaction]
 - id: epoxide
   term:
