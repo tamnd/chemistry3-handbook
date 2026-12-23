@@ -40,7 +40,7 @@ A tube holds 10 mg of 2-phenylethanol in deuterated chloroform. A drop of 0.05 m
 *Atoms of D.* The drop weighs $0.05 \times 1.11 = \qty{0.055}{g}$. With 20.0 g/mol this is 2.77 mmol, and each molecule has two D: 5.5 mmol.
 
 *Share the pot.* All atoms that can swap are mixed at random. The share of H is
-$$ \frac{0.082}{0.082 + 5.5} = 0.015. $$
+$$ \frac{\qty{0.082}{}}{\qty{0.082}{} + \qty{5.5}{}} = \qty{0.015}{}. $$
 
 So 1.5 percent of the signal stays, and nobody sees it in the noise. We have taken for granted here that an oxygen atom holds H and D equally well. This is nearly true, and it is good enough for a drop.
 :::
