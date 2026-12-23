@@ -1,0 +1,1 @@
+- Added: Chapter 2 of S1, "What Is It Made Of?", in Vietnamese, with the Vietnamese labels of 16 figures.

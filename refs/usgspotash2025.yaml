@@ -1,0 +1,12 @@
+key: usgspotash2025
+type: report
+authors: [Stephen M. Jasinski]
+title: "Mineral Commodity Summaries 2025: Potash"
+publisher: "U.S. Geological Survey"
+year: 2025
+url: "https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-potash.pdf"
+accessed: 2026-12-23
+open: true
+note: "Production and reserves by country, in thousand tonnes of K2O."
+uses:
+  I1/14: "48 million t of potash in 2024, counted as K2O, and its producers."

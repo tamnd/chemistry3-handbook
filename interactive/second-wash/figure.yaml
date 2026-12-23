@@ -2,14 +2,14 @@
 # half-lives of lnhb (2.7479 d and 6.0067 h), with washes that take out everything. The still picture is figs/F1/f1-07-generator-curve.py.
 inputs:
   - key: h
-    label: {en: "Hours from the first wash to the second", vi: "Số giờ từ lần rửa đầu đến lần hai"}
+    label: {en: "Hours from the first wash to the second", vi: "Số giờ từ lần rửa thứ nhất đến lần thứ hai"}
     min: 1
     max: 23
     step: 1
     start: 6
 readout:
   - key: one
-    label: {en: "The second wash gives", vi: "Lần rửa hai cho"}
+    label: {en: "The second wash gives", vi: "Lần rửa thứ hai cho"}
     unit: "%"
     digits: 0
   - key: two
@@ -23,13 +23,13 @@ readout:
 say:
   early:
     en: "The second wash comes early. It finds {one} percent, and the next morning still has {two}."
-    vi: "Lần rửa hai đến sớm. Nó lấy được {one} phần trăm, và sáng hôm sau vẫn có {two}."
+    vi: "Lần rửa thứ hai đến sớm. Nó lấy được {one} phần trăm, và sáng hôm sau vẫn có {two}."
   middle:
     en: "Both washes find more than half. Together they give {sum} percent, against 100 for one wash a day."
-    vi: "Cả hai lần đều lấy được hơn một nửa. Tổng cộng là {sum} phần trăm, so với 100 khi chỉ rửa một lần mỗi ngày."
+    vi: "Cả hai lần đều lấy được hơn một nửa. Cộng lại là {sum} phần trăm, so với 100 khi mỗi ngày rửa một lần."
   late:
     en: "The second wash comes late. It finds {one} percent, but only {two} percent have come back by the morning."
-    vi: "Lần rửa hai đến muộn. Nó lấy được {one} phần trăm, nhưng đến sáng chỉ có lại {two} phần trăm."
+    vi: "Lần rửa thứ hai đến muộn. Nó lấy được {one} phần trăm, nhưng đến sáng chỉ có lại {two} phần trăm."
 # Worked out again in a script by small steps: after 6 h 61.3 percent, and 18 h later 0.9389 times 98.2 percent.
 checks:
   - in: {h: 6}

@@ -1,0 +1,48 @@
+title: The Alkali Metals
+budget: 42
+concepts: [solvated-electron, crown-ether, superoxide]
+figures:
+  - i1-05-opening-blue-and-bronze
+  - i1-05-five-soft-metals
+  - i1-05-melting-and-density
+  - i1-05-one-electron-above-a-shell
+  - i1-05-data-flame-lines
+  - i1-05-who-is-in-the-sea
+  - i1-05-check-which-metal
+  - i1-05-order-that-surprises
+  - i1-05-three-steps-to-an-ion
+  - i1-05-small-ion-many-waters
+  - i1-05-small-ion-drags
+  - i1-05-heat-against-haste
+  - i1-05-misconception-more-active-more-heat
+  - i1-05-fast-spikes-of-metal
+  - i1-05-check-deep-or-fast
+  - i1-05-three-views-blue
+  - i1-05-same-blue-three-metals
+  - i1-05-hole-for-an-electron
+  - i1-05-band-of-the-blue
+  - i1-05-misconception-blue-ions
+  - i1-05-thin-to-strong
+  - i1-05-conductivity-dips
+  - i1-05-electron-in-water-too
+  - i1-05-check-who-makes-blue
+  - i1-05-three-anions-of-oxygen
+  - i1-05-three-oxides-map
+  - i1-05-large-with-large
+  - i1-05-mask-with-superoxide
+  - i1-05-check-three-formulas
+  - i1-05-pedersen-by-product
+  - i1-05-ring-and-five-balls
+  - i1-05-ring-in-gas-and-water
+  - i1-05-salt-in-oil
+  - i1-05-electride
+  - i1-05-why-lithium-in-a-battery
+  - i1-05-brine-and-rock
+  - i1-05-lab-clay-ring
+  - i1-05-problem-unknown-chloride
+  - i1-05-problem-oxide-ladder
+  - i1-05-problem-ring-selectivity
+  - i1-05-summary-alkali
+sims: []
+data: [I1/alkali-metals]
+sources: [ballnature2015, choi2012, chuev2007, hayamizu2021, herbert2017, kramida2024, kraus1922, linstrom2026, pedersen1987, pubchemelements2026, sansonetti2005, shkrob2005, taber2003, taber2009, usgslithium2025, wagman1968, wagman1982, wikipedia18crown62026, wikipediaabundances2026, wikipediaalkalide2026, wikipediaalkalimetal2026, wikipediaammonia2026, wikipediaelectride2026, wikipediapotassiumsuperoxide2026, wikipediasodiumlamp2026, wikipediasolvatedelectron2026, wikipediasuperoxide2026]

@@ -35,7 +35,7 @@ Two arrows are equal when their three components are equal. It does not matter w
 In print an arrow is a bold letter, $\mathbf{r}$. By hand you draw a small arrow above the letter. The components have a unit, and here it is Å.
 
 For the bond from O to the first H, tip minus tail is
-$$ (-0.7572 - 0,\; -0.4692 - 0.1173,\; 0 - 0) = (-0.7572,\; -0.5865,\; 0). $$
+$$ (-\qty{0.7572}{} - 0\text{,}\; -\qty{0.4692}{} - \qty{0.1173}{}\text{,}\; 0 - 0) = (-\qty{0.7572}{}\text{,}\; -\qty{0.5865}{}\text{,}\; 0). $$
 The minus signs carry the direction: to the left, and down. If you go back from H to O, all three signs change.
 
 ## Tip to tail {#sec:vec-tip-to-tail}
@@ -79,7 +79,7 @@ The bond from O to the second H, drawn from the zero of the axes. Its shadow on 
 Water has a bond length of 0.9578 Å and an angle of 104.48°. Let the line that cuts the angle in half point straight down. Then each bond is $104.48°/2 = 52.24°$ away from this line, and so it is $90° - 52.24° = 37.76°$ below the horizontal.
 
 For the second H the angle is $\alpha = -37.76°$, because it is measured downward:
-$$ x = 0.9578 \times \cos(-37.76°) = 0.757, \qquad y = 0.9578 \times \sin(-37.76°) = -0.587, $$
+$$ x = \qty{0.9578}{} \times \cos(-\qty{37.76}{}°) = \qty{0.757}{}, \qquad y = \qty{0.9578}{} \times \sin(-\qty{37.76}{}°) = -\qty{0.587}{}, $$
 both in Å. The first H has the same $y$ and the opposite $x$. Then move everything up by 0.117 Å, and you have the list.
 :::
 
@@ -91,7 +91,7 @@ Say that each O-H bond of water has a small dipole along the bond, from the nega
 
 ::: example ex:vec-dipole (Water again, from the list)
 Add the two bonds, component by component:
-$$ (-0.7572,\; -0.5865,\; 0) + (0.7572,\; -0.5865,\; 0) = (0,\; -1.173,\; 0). $$
+$$ (-\qty{0.7572}{}\text{,}\; -\qty{0.5865}{}\text{,}\; 0) + (\qty{0.7572}{}\text{,}\; -\qty{0.5865}{}\text{,}\; 0) = (0\text{,}\; -\qty{1.173}{}\text{,}\; 0). $$
 The parts to the left and to the right cancel. What is left points straight down and is 1.173 Å long. The measured dipole moment of water is 1.85 D [@nelson1967], so the number is $1.85/1.173 = 1.577$, in debye per angstrom. One bond is 0.9578 Å long, and its dipole is $1.577 \times 0.9578 = 1.51$ in debye. This is the value of P1, found in another way.
 :::
 
