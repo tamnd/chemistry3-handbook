@@ -32,7 +32,7 @@ The numbers are 102 and 100. The axis on the left of @fig:plt-opening begins at 
 The ink says 2, and the table says 1.02. With the axis from 0 the lengths are 102 and 100, and both say the same.
 :::
 
-::: law law:plt-bar-from-zero (A bar begins at zero) {evidence=ex:plt-cut-bar lean="none: a rule for drawing; the step behind it is one division"}
+::: law law:plt-bar-from-zero (A bar begins at zero) {lean="none: a rule for drawing; the step behind it is one division"}
 A bar shows its number by its length. Two bars have the ratio of their numbers only if both begin at zero. So the axis of a bar begins at zero, or there is no bar.
 :::
 

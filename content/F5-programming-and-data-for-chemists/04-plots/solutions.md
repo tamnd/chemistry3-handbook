@@ -145,10 +145,10 @@ For example: "temperature in °C"; "$c$ in mol/L" or "$c$ in mmol/L" with the ri
 (d) @fig:plt-newspaper-good has one way. The points stand at their true years, and the axis has a name and a unit. We began it at 0, because somebody whose tap water is made from the river wants to know how much there is. If the question is whether the nitrate grows, a window from 23 to 26 mg/L with points is fair as well, together with the uncertainty of one value.
 
 (e) With $f = 2l - h$ the lengths are $h - f = 2h - 2l$ and $l - f = h - l$. The first is twice the second, whatever $h$ and $l$ are. For 102 and 100 we get $f = 200 - 102 = 98$. This is the floor of the firm on the first page.
-:::
 
 ::: figure fig:plt-newspaper-good {fig=f5-04-answer-newspaper width=1}
 The six values of the river as points, at their true years.
+:::
 :::
 
 ::: answer exr:plt-points-or-bars
