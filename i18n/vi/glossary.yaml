@@ -362,6 +362,26 @@ entries:
     home: S14
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  # S15 Moles and Equations
+  - en: relative gas density
+    vi: tỉ khối của chất khí
+    home: S15
+    source: GDPT 2018
+  - en: reagent in excess
+    vi: chất dư
+    home: S15
+    source: choice of this project
+    note: "beside chất phản ứng hết, the reagent that runs out"
+  - en: theoretical yield
+    vi: khối lượng sản phẩm theo lí thuyết
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: parts per million
+    vi: phần triệu
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -395,6 +415,21 @@ entries:
     home: F1
     source: GDPT 2018
     note: the word of school geometry; the handbook uses it for the angle between two planes of bonds too
+  - en: vector product
+    vi: tích có hướng
+    home: F1
+    source: choice of this project
+    note: "the word of school mathematics for a × b. No textbook was opened for this term yet"
+  - en: triple product
+    vi: tích hỗn tạp
+    home: F1
+    source: choice of this project
+    note: "a · (b × c). No textbook was opened for this term yet"
+  - en: fractional coordinates
+    vi: toạ độ phân số
+    home: F1
+    source: choice of this project
+    note: "shares of the edges of a unit cell. No textbook was opened for this term yet"
   - en: normal mode
     vi: mode chuẩn
     home: F1
@@ -487,6 +522,41 @@ entries:
     home: F2
     source: choice of this project
     note: "something went wrong and nobody was hurt. No textbook was opened for this term yet"
+  - en: signal word
+    vi: từ cảnh báo
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the two words are Nguy hiểm and Cảnh báo. The circular was read in a copy that is not on a page of the government"
+  - en: hazard statement
+    vi: câu cảnh báo nguy cơ
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says câu cảnh báo for short. The sentences H200 to H420 are those of the circular, with the spelling of this project"
+  - en: precautionary statement
+    vi: câu phòng ngừa
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the P sentences are translations of this project"
+  - en: safety data sheet
+    vi: phiếu an toàn hoá chất
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "the text says tờ phiếu for short. A section of a sheet is phần, and Mục is a section of the book"
+  - en: flash point
+    vi: điểm chớp cháy
+    home: F2
+    source: Circular 01/2026/TT-BCT of the Ministry of Industry and Trade of Vietnam
+    note: "closed cup is cốc kín, open cup is cốc hở"
+  - en: flammable range
+    vi: khoảng bắt cháy
+    home: F2
+    source: choice of this project
+    note: "its ends are giới hạn dưới and giới hạn trên. No textbook was opened for this term yet"
+  - en: undiluted
+    vi: chưa pha loãng
+    home: F2
+    source: choice of this project
+    note: "an acid as it is sold for a laboratory. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -532,6 +602,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994"
+  - en: blank
+    vi: mẫu trắng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repeatability
     vi: độ lặp lại
     home: F3
