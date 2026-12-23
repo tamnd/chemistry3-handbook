@@ -61,7 +61,7 @@ $$ k[\ce{B}]_0\,t_{1/2} = \frac{\ln(2 - 1/m)}{1 - 1/m}. $$ {#eq:fad-scarce-half}
 Hàng thứ nhất đi từ 1 xuống đến 0,693 và không bao giờ rời khỏi lối hẹp này. Vậy muốn đoán nhanh, hãy lấy 0,8 chia cho $k[\ce{B}]_0$. Bạn không bao giờ sai quá 20 phần trăm.
 
 ::: figure fig:fad-scarce-partner {fig=p4-02-scarce-partner width=1}
-Chất ít là A, với lượng B gấp 1, 1,5, 3 và 100 lần. Thời gian được đếm bằng $1/(k[\ce{B}]_0)$. Mọi đường cong bắt đầu với cùng một độ dốc. Khi hai lượng bằng nhau thì phần đuôi dài, vì B cũng trở nên khan hiếm.
+Chất ít là A, với lượng B gấp 1; 1,5; 3 và 100 lần. Thời gian được đếm bằng $1/(k[\ce{B}]_0)$. Mọi đường cong bắt đầu với cùng một độ dốc. Khi hai lượng bằng nhau thì phần đuôi dài, vì B cũng trở nên khan hiếm.
 :::
 
 Bây giờ hãy nhìn hàng cuối và nhớ lại @sec:fad-half-lives. Khi B gấp 1,5 lần, hai chu kì bán huỷ có tỉ lệ 1 với 1,41. Quy tắc hai nửa nói: bậc 3/2! Nói thế là sai. Phương trình tốc độ có bậc một theo A và bậc một theo B, và trong nó không có ba phần hai nào cả. Phép thử bằng chu kì bán huỷ được làm ra cho *một* chất mất dần. Khi có hai chất, nó chỉ công bằng nếu chất kia đứng yên hoặc giảm cùng nhịp.

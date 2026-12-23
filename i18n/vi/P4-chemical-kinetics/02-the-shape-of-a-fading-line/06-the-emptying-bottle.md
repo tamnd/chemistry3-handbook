@@ -47,10 +47,10 @@ Cái chai trong chậu. Các vạch tính từ lỗ chứ không từ đáy chai
 1. Chai đứng thẳng trong chậu, và lỗ của nó hướng dọc theo cạnh dài. Băng dính che kín lỗ. Đổ nước vào đến 1 cm phía trên vạch 16. Nắp chai đã tháo ra.
 2. Điện thoại đứng trước cạnh dài của chậu và quay phim các vạch, có một cái đồng hồ trong hình hoặc dùng thời gian của đoạn phim.
 3. Kéo băng dính khỏi lỗ. Nước chảy.
-4. Giây không là lúc mức nước đi qua vạch 16. Ghi thời gian ở mỗi vạch cho đến 4. Hãy đọc mép dưới của mặt nước cong, lần nào cũng theo cùng một cách.
+4. Giây 0 là lúc mức nước đi qua vạch 16. Ghi thời gian ở mỗi vạch cho đến 4. Hãy đọc mép dưới của mặt nước cong, lần nào cũng theo cùng một cách.
 5. Không chạm vào chai cho đến khi mức nước đã đi qua vạch 4. Với một lỗ 1 đến 1,5 mm, việc này mất từ 10 đến 20 phút.
 
-**Lần chạy thứ hai.** Lau khô chỗ ấy, che lỗ lại, và đổ nước vào chai đến 1 cm phía trên vạch 8. Bây giờ giây không là vạch 8. Ghi các thời gian cho đến 4. Lần chạy này có câu hỏi của riêng nó: nước ở mức 8 cm có *biết* rằng nó đã đi từ 16 xuống không?
+**Lần chạy thứ hai.** Lau khô chỗ ấy, che lỗ lại, và đổ nước vào chai đến 1 cm phía trên vạch 8. Bây giờ giây 0 là vạch 8. Ghi các thời gian cho đến 4. Lần chạy này có câu hỏi của riêng nó: nước ở mức 8 cm có *biết* rằng nó đã đi từ 16 xuống không?
 
 **Bảng số.** Các hàng ở giữa là những lần chạy tự đặt ra của chúng tôi, với một lỗ 1,2 mm.
 
@@ -76,7 +76,7 @@ Lần chạy thứ nhất tự đặt ra trong ba cách nhìn, mỗi cách có m
 
 **Bộ số tự đặt ra cho kết quả gì.** $T_1 = 474$ s và $T_2 = 375$ s, nên tỉ số là 0,79 và bậc là 0,66. Một vạch đọc được đến khoảng nửa milimét, và ở gần 4 cm mức nước cần 6 s để đi hết khoảng ấy. Vậy $T_1$ đúng đến khoảng 1 phần trăm, $T_2$ đến 2 phần trăm, và bậc đến 0,03. Đường thẳng cho $h$ lệch khỏi các điểm đến 7 phần trăm của toàn khoảng, đường cho $\ln h$ đến 4, và đường cho $\sqrt{h}$ đến 2. Hai lần chạy từ 8 xuống 4 cm mất 375 và 365 s. Chúng chênh nhau 3 phần trăm, và một vạch được một người đọc hai lần cũng có thể gây ra chừng đó.
 
-Vậy bậc không phải là không, cũng không phải là một. Nhưng nó cũng không phải là một phần hai, lệch đến năm lần sai số. Công thức của chúng ta đã quên điều gì?
+Vậy bậc không phải là 0, cũng không phải là 1. Nhưng nó cũng không phải là một phần hai, lệch đến năm lần sai số. Công thức của chúng ta đã quên điều gì?
 
 ## Lớp da của tia nước {#sec:fad-skin}
 
@@ -93,7 +93,7 @@ Hãy thử: vẽ $\sqrt{h - 1{,}6}$ theo thời gian. Phần dư của đường
 | 2,0 | 0,9 | 0,74 | 0,57 |
 | rất rộng | 0 | 0,71 | 0,50 |
 
-**Số liệu của bạn loại trừ điều gì.** Bậc không cần $T_2/T_1 = 0{,}5$, và bậc một cần 1,0. Nếu tỉ số của bạn nằm giữa 0,70 và 0,85 thì cả hai đều bị loại.
+**Số liệu của bạn loại trừ điều gì.** Bậc 0 cần $T_2/T_1 = 0{,}5$, và bậc một cần 1,0. Nếu tỉ số của bạn nằm giữa 0,70 và 0,85 thì cả hai đều bị loại.
 
 **Số liệu không nói được điều gì.** Chúng không cho bạn biết *vì sao* bậc là như thế. Luỹ thừa 0,35 khớp với bản ghi của chúng tôi tốt hơn căn bậc hai, với phần dư 1 phần trăm. Bạn có in ra một định luật với luỹ thừa 0,35 không? Con số ấy là tổng của nước rơi và một lớp da. Một đường cong trơn thì lịch sự với mọi công thức có một con số tự do.
 

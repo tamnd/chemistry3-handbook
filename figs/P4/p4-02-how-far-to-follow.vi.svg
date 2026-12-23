@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p4-02-how-far-to-follow from figs/P4/p4-02-how-far-to-follow.py, function far; fig:fad-how-far-to-follow -->
-<metadata id="m3-figure">{"name": "p4-02-how-far-to-follow", "source": "figs/P4/p4-02-how-far-to-follow.py", "function": "far", "labels": ["fig:fad-how-far-to-follow"], "sha256": "a14305f3f59866c98ba2b3d66f5d2ffe5a6d1de6df1a3cf6729e523fdf0e2a01", "kind": "graph", "sidecar": "b1851ef9c400ca33dcd3ab8366d3fe540e63ef3fdee8d8052b55030dd22d3124", "alt": "The largest gap in percent against the part that has reacted, for a truth of order 2, 3/2 and 0. All three start flat near zero and then climb. A line across at 1 percent is crossed at about 32 percent by the orders 2 and 0 and at 43 percent by the order 3/2. At 80 percent the gaps are 9.2, 4.6 and 8.0."}</metadata>
+<metadata id="m3-figure">{"name": "p4-02-how-far-to-follow", "source": "figs/P4/p4-02-how-far-to-follow.py", "function": "far", "labels": ["fig:fad-how-far-to-follow"], "sha256": "a14305f3f59866c98ba2b3d66f5d2ffe5a6d1de6df1a3cf6729e523fdf0e2a01", "kind": "graph", "sidecar": "80fea775fb6c01588f98abe3d6408ed46b7606179e57fadd0ca072e0fdedb17d", "alt": "The largest gap in percent against the part that has reacted, for a truth of order 2, 3/2 and 0. All three start flat near zero and then climb. A line across at 1 percent is crossed at about 32 percent by the orders 2 and 0 and at 43 percent by the order 3/2. At 80 percent the gaps are 9.2, 4.6 and 8.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

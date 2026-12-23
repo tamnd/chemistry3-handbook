@@ -12,10 +12,10 @@ Vậy một phép khớp tốt để lại những phần dư nhàm chán. Nhữ
 
 ## Ba bậc trước toà {#sec:hon-three-orders}
 
-Chương 2 có các đường cong của bậc không, bậc một và bậc hai (@sec:fad-the-power). Ta khớp cả ba với lần chạy 26, mỗi đường với lượng lúc đầu tốt nhất và hằng số tốt nhất của riêng nó. Định luật nào cũng có cơ hội tốt nhất mà nó có thể có.
+Chương 2 có các đường cong của bậc 0, bậc một và bậc hai (@sec:fad-the-power). Ta khớp cả ba với lần chạy 26, mỗi đường với lượng lúc đầu tốt nhất và hằng số tốt nhất của riêng nó. Định luật nào cũng có cơ hội tốt nhất mà nó có thể có.
 
 ::: figure fig:hon-residuals-of-three-orders {fig=p4-03-residuals-of-three-orders width=1}
-Lần chạy 26 với ba định luật, và bên dưới mỗi định luật là những gì còn lại. Bậc không dừng ở số không và để lại những khoảng hở đến 32 mmHg. Bậc hai để lại đến 28. Bậc một để lại chưa đến 1 mmHg, và phần dư của nó được vẽ cùng tỉ lệ với các hình khác.
+Lần chạy 26 với ba định luật, và bên dưới mỗi định luật là những gì còn lại. Bậc 0 dừng ở 0 và để lại những khoảng hở đến 32 mmHg. Bậc hai để lại đến 28. Bậc một để lại chưa đến 1 mmHg, và phần dư của nó được vẽ cùng tỉ lệ với các hình khác.
 :::
 
 ::: example ex:hon-order-by-residual (Tìm bậc từ những gì còn lại)

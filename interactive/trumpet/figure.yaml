@@ -9,7 +9,7 @@ inputs:
     start: 4
 readout:
   - key: scatter
-    label: {en: "scatter between laboratories", vi: "độ tản giữa các phòng thí nghiệm"}
+    label: {en: "scatter between laboratories", vi: "độ phân tán giữa các phòng thí nghiệm"}
     unit: "%"
     digits: 1
   - key: low
@@ -21,13 +21,13 @@ readout:
 say:
   much:
     en: "Much of the substance. Good laboratories agree within some percent."
-    vi: "Có nhiều chất. Các phòng thí nghiệm tốt khớp nhau trong vài phần trăm."
+    vi: "Có nhiều chất. Các phòng thí nghiệm tốt hợp nhau trong vòng vài phần trăm."
   little:
     en: "A small amount, as a vitamin in a tablet. The laboratories differ by some percent more."
     vi: "Một lượng nhỏ, như vitamin trong viên thuốc. Các phòng thí nghiệm lệch nhau thêm vài phần trăm."
   trace:
     en: "A trace. The last digits of such a report say next to nothing."
-    vi: "Một lượng vết. Các chữ số cuối của báo cáo như vậy hầu như không nói lên điều gì."
+    vi: "Một vết chất. Các chữ số cuối của báo cáo như vậy hầu như không nói lên điều gì."
 # By hand: 2^1 = 2. With 6 steps 2^4 = 16. With 9 steps 2^5.5 = 45.25.
 checks:
   - in: {less: 0}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.54pt" height="153.84pt" viewBox="0 0 358.54 153.84">
 <!-- figure p4-03-one-value from figs/P4/p4-03-one-value.py, function joined; fig:hon-one-value -->
-<metadata id="m3-figure">{"name": "p4-03-one-value", "source": "figs/P4/p4-03-one-value.py", "function": "joined", "labels": ["fig:hon-one-value"], "sha256": "bd85b13ef1cdea12b86e292070f2b52aa71e8a19bd55111c1c361af5384e1af1", "kind": "graph", "sidecar": "0083dadea21f337003e0da86d11f64b8feaee7a77894706a395d28a8f67ed780", "alt": "Two plots of three runs at 45 °C, 30.9, 29.3 and 29.4 in units of 0.001 per minute, with bars of 0.3 percent. Left, a thin red band at 29.9 that no run touches. Right, a green band from 29.3 to 30.4 that lies among the runs."}</metadata>
+<metadata id="m3-figure">{"name": "p4-03-one-value", "source": "figs/P4/p4-03-one-value.py", "function": "joined", "labels": ["fig:hon-one-value"], "sha256": "bd85b13ef1cdea12b86e292070f2b52aa71e8a19bd55111c1c361af5384e1af1", "kind": "graph", "sidecar": "6965455a4aee7c844f5b9eb1649c9dcd68fb80d71253509a563367cb5f49e15a", "alt": "Two plots of three runs at 45 °C, 30.9, 29.3 and 29.4 in units of 0.001 per minute, with bars of 0.3 percent. Left, a thin red band at 29.9 that no run touches. Right, a green band from 29.3 to 30.4 that lies among the runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

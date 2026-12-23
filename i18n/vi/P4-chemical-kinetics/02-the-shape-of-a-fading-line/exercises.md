@@ -55,7 +55,7 @@ Cho @exr:fad-full-enzyme. Chất ấy với cùng một enzyme, từ ba lượng
 :::
 
 ::: exercise exr:fad-a-foot {level=2 kind=computation}
-Ít A và nhiều B cho các hằng số này: 0,0042, 0,0074 và 0,0138 1/s ở 0,050, 0,100 và 0,200 mol/L của B. Hãy tìm xem A làm gì khi không có B, và tìm hằng số thật của con đường có B. Ở 0,050 mol/L của B, bao nhiêu phần của A đi theo mỗi con đường? Có người chỉ đo ở 0,100 mol/L rồi chia. Người ấy sai bao nhiêu?
+Ít A và nhiều B cho các hằng số này: 0,0042; 0,0074 và 0,0138 1/s ở 0,050; 0,100 và 0,200 mol/L của B. Hãy tìm xem A làm gì khi không có B, và tìm hằng số thật của con đường có B. Ở 0,050 mol/L của B, bao nhiêu phần của A đi theo mỗi con đường? Có người chỉ đo ở 0,100 mol/L rồi chia. Người ấy sai bao nhiêu?
 :::
 
 ::: exercise exr:fad-went-home-early {level=2 kind=context}
@@ -104,5 +104,5 @@ Cho @exr:fad-order-that-moves. Sáu tốc độ trên hai trục logarit, và đ
 :::
 
 ::: exercise exr:fad-next-cold-run {level=3 kind=context}
-Ở 6 °C, thuốc nhuộm trong @sec:fad-dye chỉ có hai hằng số: 0,147 mỗi phút ở 0,016 mol/L hydroxide và 0,189 ở 0,024 [@salahudeen2020]. Hãy kẻ một đường thẳng và một luỹ thừa qua hai điểm. Tính xem mỗi định luật nói gì ở 0,002, 0,004, 0,008, 0,048 và 0,08 mol/L. Bạn được xin thêm hai lần chạy. Một lần chạy đúng đến 2 phần trăm, cứ 30 giây có một số đọc, và bạn muốn có ít nhất năm số đọc trong chu kì bán huỷ đầu tiên. Lượng dư phải đủ lớn để sai số dưới 1 phần trăm. Bạn chọn hai lần nào, và bạn sẽ nói gì với từng kết quả có thể xảy ra?
+Ở 6 °C, thuốc nhuộm trong @sec:fad-dye chỉ có hai hằng số: 0,147 mỗi phút ở 0,016 mol/L hydroxide và 0,189 ở 0,024 [@salahudeen2020]. Hãy kẻ một đường thẳng và một luỹ thừa qua hai điểm. Tính xem mỗi định luật nói gì ở 0,002; 0,004; 0,008; 0,048 và 0,08 mol/L. Bạn được xin thêm hai lần chạy. Một lần chạy đúng đến 2 phần trăm, cứ 30 giây có một số đọc, và bạn muốn có ít nhất năm số đọc trong chu kì bán huỷ đầu tiên. Lượng dư phải đủ lớn để sai số dưới 1 phần trăm. Bạn chọn hai lần nào, và bạn sẽ nói gì với từng kết quả có thể xảy ra?
 :::

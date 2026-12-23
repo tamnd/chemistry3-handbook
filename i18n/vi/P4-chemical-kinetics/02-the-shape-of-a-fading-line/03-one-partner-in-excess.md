@@ -80,7 +80,7 @@ Ba lần chạy với ít A cho kết quả này.
 B gấp đôi thì $k'$ gấp đôi, và gấp ba thì gấp ba. Đường thẳng đi qua gốc toạ độ, nên $k = 0{,}0120/0{,}100 = 0{,}120$ L/(mol s). Hãy nhìn đơn vị. $k'$ có 1/s, còn $k$ có đơn vị của bậc hai. Bậc toàn phần là hai, và không lần nào trong ba lần chạy cho bạn biết điều đó. Mỗi lần đều là một bậc một hoàn hảo.
 :::
 
-## Phần dư che giấu điều gì {#sec:fad-excess-hides}
+## Chất dư che giấu điều gì {#sec:fad-excess-hides}
 
 Một thứ đứng yên thì không thể thấy được trong một lần chạy. Vì vậy chất dư che giấu toàn bộ vai trò của B. Nếu chỉ chạy một lần, bạn không biết gì về bậc theo B. Một đường thẳng của logarit nói "bậc một theo A, trong hỗn hợp này", và không thêm một chữ nào.
 

@@ -94,7 +94,7 @@ Butane: $2877.5/58.12 = 49.51$ kJ/g. 2-Methylpropane: $2869.0/58.12 = 49.36$ kJ/
 
 ::: solution exr:car-drop-in-the-sea
 $1.3 \times 10^{18}\ \text{m}^3$ is $1.3 \times 10^{21}$ L. The drop has $3.1 \times 10^{19}$ molecules, so
-$$ \frac{3.1 \times 10^{19}}{1.3 \times 10^{21}\ \text{L}} = 0.024\ \text{molecules in each litre}. $$
+$$ \frac{\qty{3.1e19}{}}{\qty{1.3e21}{}\ \text{L}} = \qty{0.024}{}\ \text{molecules in each litre}. $$
 That is one molecule in about 40 litres, a big bucket or a small bath. A molecule of oil is large. A drop of water in the same game gives more than a molecule in each litre, because it has about fifty times as many molecules.
 :::
 
@@ -181,7 +181,7 @@ With one substance a week for each chemist, 73 years for $\ce{C20H42}$ and 820,0
 
 ::: solution exr:car-how-many-made
 We say one substance a week, and 50 weeks a year. That is generous, for each step needs its own work. Then 100 chemists make 5000 in a year.
-$$ \frac{366{,}319}{5000 \text{ per year}} = 73 \text{ years}. $$
+$$ \frac{\qty{366319}{}}{5000 \text{ per year}} = 73 \text{ years}. $$
 For $\ce{C30H62}$ it is $4.11 \times 10^9/5000 = 820{,}000$ years. If you said one a day, you get about 15 years and 160,000 years.
 
 The plan "we try them all" fails for molecules of 20 carbons already. Whoever looks for a medicine must choose, and for a choice you need a rule about what a group in a molecule does. This is one reason to learn the next 13 chapters.

@@ -30,7 +30,7 @@ Mọi việc ở đây chỉ làm với các con số. Đừng tìm mua thuốc 
 2. **Luỹ thừa.** Vẽ $\ln k'$ theo $\ln[\ce{OH-}]_0$, kẻ đường thẳng tốt nhất qua ba điểm, và viết ra $k' = K\,[\ce{OH-}]_0^{\,m}$.
 3. **Đường thẳng.** Vẽ $k'$ theo $[\ce{OH-}]_0$, và viết ra $k' = a + b\,[\ce{OH-}]_0$. Nếu $a$ là có thật thì nó có nghĩa gì?
 4. **Ai lệch bao nhiêu?** Tính xem mỗi định luật nói gì ở ba điểm, rồi trừ đi các hằng số đo được. Bài báo cho sai số của bốn lần lặp lại một thí nghiệm là 1,4 phần trăm. Bạn có loại được một trong hai định luật không?
-5. **Một lần chạy nữa.** Tính xem cả hai định luật nói gì ở 0,002, 0,004, 0,04 và 0,08 mol/L. Ở đâu chúng cách xa nhau nhất, tính bằng phần trăm? Bây giờ hãy nghĩ cả đến đồng hồ: các tác giả đọc màu 30 giây một lần. Bạn sẽ xin lần chạy nào?
+5. **Một lần chạy nữa.** Tính xem cả hai định luật nói gì ở 0,002; 0,004; 0,04 và 0,08 mol/L. Ở đâu chúng cách xa nhau nhất, tính bằng phần trăm? Bây giờ hãy nghĩ cả đến đồng hồ: các tác giả đọc màu 30 giây một lần. Bạn sẽ xin lần chạy nào?
 6. **Các lần chạy lạnh.** Làm bước 3 với hai điểm ở 6 °C. Hãy nhìn hai tung độ gốc của bạn, và hai độ dốc của bạn. Có gì lạ không?
 
 :::
@@ -67,7 +67,7 @@ Và có một câu hỏi không tốn kém bao nhiêu. Hai định luật nói g
 
 - **Các lần chạy lạnh.** Hai điểm cho $k' = 0{,}063 + 5{,}25\,[\ce{OH-}]_0$. Độ dốc bằng một nửa độ dốc ở 21 °C, đúng như bạn chờ đợi ở một phản ứng khi lạnh. Còn tung độ gốc? Nó là 0,063, bằng đúng khi nước ấm! Nếu tung độ gốc là một phản ứng riêng thì cái lạnh cũng phải làm nó chậm lại. Vậy có lẽ tung độ gốc không phải là một phản ứng. Nó có thể thuộc về máy đo hoặc về lúc trộn, hoặc định luật thật là một đường cong mà ở đây chỉ trông giống một đường thẳng. Hai điểm ở 6 °C không nói được là cái nào.
 
-**Số liệu loại trừ điều gì.** Bậc không theo hydroxide, vì $k'$ tăng hơn gấp đôi. Và bậc một *không có* tung độ gốc, vì hydroxide gấp ba chỉ cho hằng số gấp 2,1 lần.
+**Số liệu loại trừ điều gì.** Bậc 0 theo hydroxide, vì $k'$ tăng hơn gấp đôi. Và bậc một *không có* tung độ gốc, vì hydroxide gấp ba chỉ cho hằng số gấp 2,1 lần.
 
 **Số liệu không nói được điều gì.** Rằng bậc có thật là một số lẻ hay không. "0,76" trông như một phép đo có hai chữ số. Nó là câu trả lời của hai điểm cho một câu hỏi có hai câu trả lời.
 

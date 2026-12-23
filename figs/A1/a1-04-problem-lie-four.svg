@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-04-problem-lie-four from figs/A1/a1-04-problem-lie-four.py, function table; fig:spc-problem-lie -->
-<metadata id="m3-figure">{"name": "a1-04-problem-lie-four", "source": "figs/A1/a1-04-problem-lie-four.py", "function": "table", "labels": ["fig:spc-problem-lie"], "sha256": "a0002da79aef6ab8d10a02e8e0896fce5e6091e8c23dd1185264ff64cc5ab849", "kind": "drawing", "alt": "A table of the shares of phosphoric acid in percent, for H3PO4, H2PO4 minus, HPO4 two minus and PO4 three minus. pH 2: 58.5, 41.5, 0.0, 0.0. pH 4: 1.4, 98.5, 0.1, 0.0. pH 7: 0.0, 38.7, 61.3, 0.0. pH 10: 0.0, 0.2, 99.4, 0.4. pH 12: 0.0, 0.0, 69.1, 30.9."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-problem-lie-four", "source": "figs/A1/a1-04-problem-lie-four.py", "function": "table", "labels": ["fig:spc-problem-lie"], "sha256": "bc8114549305a3e8817c5fc56a6c024e16d1f96429f2205cb494a053b75b81f8", "kind": "drawing", "alt": "A table of the shares of phosphoric acid in percent, for H3PO4, H2PO4 minus, HPO4 two minus and PO4 three minus. pH 2: 58.5, 41.5, 0.0, 0.0. pH 4: 1.4, 98.5, 0.1, 0.0. pH 7: 0.0, 38.7, 61.3, 0.0. pH 10: 0.0, 0.2, 99.4, 0.4. pH 12: 0.0, 0.0, 69.1, 30.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

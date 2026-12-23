@@ -10,7 +10,7 @@ Một chiếc phà nhỏ chở hai mươi người qua sông, và mỗi giờ n�
 
 Tối muộn, có bảy người đợi. Phà chạy với bảy người.
 
-Bậc không chỉ có thế. Nó không phải là một phản ứng kì lạ. Nó là một chiếc phà đầy khách, và nó chấm dứt khi phà không còn đầy.
+Bậc 0 chỉ có thế. Nó không phải là một phản ứng kì lạ. Nó là một chiếc phà đầy khách, và nó chấm dứt khi phà không còn đầy.
 
 ## Chỗ nào cũng đầy {#sec:fad-full-places}
 
@@ -31,12 +31,12 @@ Cộng dồn cả hai vế từ lúc bắt đầu đến thời điểm $t$. S�
 $$ (c_0 - c) + K_\mathrm{M}\ln\frac{c_0}{c} = r_\mathrm{max}\,t. $$ {#eq:fad-busy-time}
 :::
 
-Hai người bạn cũ đứng cạnh nhau trong dòng này. Phần $c_0 - c$ là đường thẳng của bậc không, và logarit là bậc một. Lúc đầu, $c_0 - c$ tăng nhanh còn logarit hầu như không nhúc nhích. Lúc cuối thì ngược lại.
+Hai người bạn cũ đứng cạnh nhau trong dòng này. Phần $c_0 - c$ là đường thẳng của bậc 0, và logarit là bậc một. Lúc đầu, $c_0 - c$ tăng nhanh còn logarit hầu như không nhúc nhích. Lúc cuối thì ngược lại.
 
 ::: example ex:fad-line-breaks (Còn lại gì khi đường thẳng bảo là hết?)
 Một chất bắt đầu ở $c_0 = 100$ đơn vị, và một enzyme có $K_\mathrm{M} = 5$ đơn vị lấy đi được $r_\mathrm{max} = 5$ đơn vị trong một phút. Nửa đầu mất bao lâu? Và sau 20 phút còn lại gì?
 
-*Một phản ứng bậc không thuần tuý* cần 10 phút cho một nửa, và sau 20 phút không còn gì.
+*Một phản ứng bậc 0 thuần tuý* cần 10 phút cho một nửa, và sau 20 phút không còn gì.
 
 *Nửa đầu* theo @eq:fad-busy-time: $(50 + 5\ln 2)/5 = 53{,}5/5 = 10{,}7$ phút. Như vậy chỉ nhiều hơn đường thẳng 7 phần trăm.
 
@@ -44,10 +44,10 @@ Một chất bắt đầu ở $c_0 = 100$ đơn vị, và một enzyme có $K_\m
 :::
 
 ::: figure fig:fad-line-that-must-break {fig=p4-02-line-that-must-break width=1}
-Chất trong @ex:fad-line-breaks. Đường thẳng là bậc không. Đường cong từ từ rời khỏi nó rồi uốn, và không bao giờ chạm đến 0. Hình nhỏ vẽ cùng đường cong ấy trên một trục logarit: ở đó thì *phần cuối* thẳng. Tính với các số tự đặt ra.
+Chất trong @ex:fad-line-breaks. Đường thẳng là bậc 0. Đường cong từ từ rời khỏi nó rồi uốn, và không bao giờ chạm đến 0. Hình nhỏ vẽ cùng đường cong ấy trên một trục logarit: ở đó thì *phần cuối* thẳng. Tính với các số tự đặt ra.
 :::
 
-Vì sao một đường thẳng bậc không phải gãy? Hãy hỏi định luật ở chỗ cuối. Nó nói rằng chất ấy mất đi với tốc độ lớn nhất chừng nào còn chút gì, rồi dừng khựng lại khi không còn gì. Khi đó một phân tử duy nhất phải làm cho mọi chỗ đều bận. Không phân tử nào làm được.
+Vì sao một đường thẳng bậc 0 phải gãy? Hãy hỏi định luật ở chỗ cuối. Nó nói rằng chất ấy mất đi với tốc độ lớn nhất chừng nào còn chút gì, rồi dừng khựng lại khi không còn gì. Khi đó một phân tử duy nhất phải làm cho mọi chỗ đều bận. Không phân tử nào làm được.
 
 ## Bậc là tỉ lệ các chỗ trống {#sec:fad-empty-places}
 
@@ -58,7 +58,7 @@ Logarit của @eq:fad-busy-rate là $\ln r = \ln r_\mathrm{max} + \ln c - \ln(K_
 $$ n = \frac{\mathrm{d}\ln r}{\mathrm{d}\ln c} = 1 - \frac{c}{K_\mathrm{M} + c} = \frac{K_\mathrm{M}}{K_\mathrm{M} + c}. $$ {#eq:fad-empty-places}
 :::
 
-Hãy đọc lại kết quả lần nữa. Tỉ lệ các chỗ có khách là $c/(K_\mathrm{M} + c)$. Phần còn lại, $K_\mathrm{M}/(K_\mathrm{M} + c)$, là tỉ lệ các chỗ *trống*. Vậy trên một bề mặt đầy thì bậc là không, trên một bề mặt trống thì bậc là một, và khi một nửa số chỗ có khách thì bậc là một phần hai. Bậc không phải là một tính chất của chất ấy. Nó cho bạn biết còn bao nhiêu chỗ trống.
+Hãy đọc lại kết quả lần nữa. Tỉ lệ các chỗ có khách là $c/(K_\mathrm{M} + c)$. Phần còn lại, $K_\mathrm{M}/(K_\mathrm{M} + c)$, là tỉ lệ các chỗ *trống*. Vậy trên một bề mặt đầy thì bậc là 0, trên một bề mặt trống thì bậc là 1, và khi một nửa số chỗ có khách thì bậc là một phần hai. Bậc không phải là một tính chất của chất ấy. Nó cho bạn biết còn bao nhiêu chỗ trống.
 
 ::: figure fig:fad-order-is-room {fig=p4-02-order-is-room width=0.9}
 Bậc theo nồng độ, với đơn vị là $K_\mathrm{M}$. Ở nồng độ $K_\mathrm{M}$, bậc là một phần hai. Phải đến 19 lần $K_\mathrm{M}$ thì bậc mới xuống đến 0,05.
@@ -72,15 +72,15 @@ Một chất trong máu với một enzyme đã đầy (bên trái), và một c
 
 ## Hai lí do cho một số không {#sec:fad-two-zeros}
 
-Còn một cách khác để có bậc không, và bạn đã thấy nó rồi. Trong đồng hồ iodine, vitamin C giảm theo một đường thẳng (@sec:what-the-clock-measures). Ở đó không có chỗ nào đầy. Vitamin C đợi iodine, và iodine đến từ một giai đoạn chậm mà vitamin C không tham gia. Một đường thẳng như thế không uốn ở chỗ cuối. Nó đứt ngang, và cả cốc chuyển sang màu xanh ngay lập tức.
+Còn một cách khác để có bậc 0, và bạn đã thấy nó rồi. Trong đồng hồ iodine, vitamin C giảm theo một đường thẳng (@sec:what-the-clock-measures). Ở đó không có chỗ nào đầy. Vitamin C đợi iodine, và iodine đến từ một giai đoạn chậm mà vitamin C không tham gia. Một đường thẳng như thế không uốn ở chỗ cuối. Nó đứt ngang, và cả cốc chuyển sang màu xanh ngay lập tức.
 
-Vậy hãy nhìn phần mười cuối cùng của một đường thẳng. Nếu nó uốn, có cái gì đó đã đầy và đang trống dần. Nếu nó kết thúc như một sợi chỉ bị cắt, chất ấy không tham gia vào giai đoạn chậm. Cả hai đều có bậc không ở giữa lần chạy. Chỗ cuối phân biệt chúng, và trong chương này đây không phải là lần cuối cùng mà chỗ cuối làm được như vậy.
+Vậy hãy nhìn phần mười cuối cùng của một đường thẳng. Nếu nó uốn, có cái gì đó đã đầy và đang trống dần. Nếu nó kết thúc như một sợi chỉ bị cắt, chất ấy không tham gia vào giai đoạn chậm. Cả hai đều có bậc 0 ở giữa lần chạy. Chỗ cuối phân biệt chúng, và trong chương này đây không phải là lần cuối cùng mà chỗ cuối làm được như vậy.
 
 ::: check chk:when-less-does-not-matter
-1. Với bậc không thuần tuý, một phần tư cuối cùng của chất cần bao nhiêu phần của toàn bộ thời gian?
+1. Với bậc 0 thuần tuý, một phần tư cuối cùng của chất cần bao nhiêu phần của toàn bộ thời gian?
 2. Một enzyme có $K_\mathrm{M}$ = 2 mmol/L, và chất có nồng độ 8 mmol/L. Bao nhiêu phần các túi đang bận? Bậc lúc này là bao nhiêu?
-3. @fig:fad-check-order-zero có ba lần chạy đều bắt đầu trên cùng một đường thẳng. Lần nào có một bề mặt đầy, lần nào đợi một giai đoạn khác, và lần nào chưa bao giờ có bậc không?
-4. Có người thấy một đường thẳng xuống đến 60 phần trăm và báo cáo là bậc không. Bạn sẽ hỏi gì?
+3. @fig:fad-check-order-zero có ba lần chạy đều bắt đầu trên cùng một đường thẳng. Lần nào có một bề mặt đầy, lần nào đợi một giai đoạn khác, và lần nào chưa bao giờ có bậc 0?
+4. Có người thấy một đường thẳng xuống đến 60 phần trăm và báo cáo là bậc 0. Bạn sẽ hỏi gì?
 :::
 
 ::: figure fig:fad-check-order-zero {fig=p4-02-check-order-zero width=0.9}

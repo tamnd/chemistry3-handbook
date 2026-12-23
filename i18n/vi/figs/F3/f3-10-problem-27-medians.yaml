@@ -1,0 +1,4 @@
+"first throw $-1$": "lần đầu ra $-1$"
+"first throw 0": "lần đầu ra 0"
+"first throw $+1$": "lần đầu ra $+1$"
+"Three square tables of nine cells, one for each result of the first throw, minus 1, 0 and plus 1. The rows are the second throw, the columns the third. Each cell has the middle one of the three throws. In the first table five cells have minus 1, in the middle one seven cells have 0, and in the last five cells have plus 1.": "Ba bảng vuông, mỗi bảng chín ô, mỗi bảng cho một kết quả của lần gieo thứ nhất, âm 1, 0 và cộng 1. Các hàng là lần gieo thứ hai, các cột là lần thứ ba. Mỗi ô có số đứng giữa của ba lần gieo. Trong bảng thứ nhất, năm ô có âm 1, trong bảng giữa, bảy ô có 0, và trong bảng cuối, năm ô có cộng 1."
