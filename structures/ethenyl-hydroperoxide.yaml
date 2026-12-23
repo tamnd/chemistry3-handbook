@@ -1,0 +1,12 @@
+id: ethenyl-hydroperoxide
+name: ethenyl-hydroperoxide
+formula: C2H4O2
+charge: 0
+smiles: "OOC=C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.32, 0.091]
+    - [0.4, -0.301]
+    - [-0.4, 0.301]
+    - [-1.32, -0.091]
