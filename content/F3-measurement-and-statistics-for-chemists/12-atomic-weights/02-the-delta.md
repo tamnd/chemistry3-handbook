@@ -80,9 +80,13 @@ The numbers behind this example are from a guide of the American institute of st
 
 Both glasses are from Florida. An orange tree drinks the same rain that fills the taps. Where does it get more heavy hydrogen?
 
-It does not get more. It loses the light. Water leaves the warm leaves as vapour, and a molecule with a heavy atom goes a little less easily. What stays in the tree is richer in ²H. The report of a survey of isotopes in nature says that the water in orange juice can be up to 40 ‰ above the rain and the ground water of the place [@usgsranges2002, p. 6]. Our juice is 33 ‰ above the tap.
+It does not get more. It loses the light. Water leaves the warm leaves as vapour, and a molecule with a heavy atom goes a little less easily. What stays in the tree is richer in ²H (@fig:awt-orange-tree). The report of a survey of isotopes in nature says that the water in orange juice can be up to 40 ‰ above the rain and the ground water of the place [@usgsranges2002, p. 6]. Our juice is 33 ‰ above the tap.
 
 This has a use. Some orange juice is thickened to a syrup, shipped, and filled up again with tap water far away. The juice tastes the same, but the water in it never went through a tree, and its delta tells. Natural juice and refilled juice were told apart in this way as early as 1973 [@usgsranges2002, p. 6].
+
+::: figure fig:awt-orange-tree {fig=f3-12-orange-tree width=1}
+The tree loses more of the light water than of the heavy. We chose the numbers of dots so that this is easy to see. In nature about one hydrogen atom in 6400 is heavy, and the change is a few percent of that. On the right are a juice as it was pressed, and one that was thickened and filled up again. Nearly all the water in the second glass is tap water, so we give it the delta of our tap. Deltas: [@possolo2015, example E33].
+:::
 
 So the atomic weight of hydrogen depends on the tree, the kettle and the weather. Then what can a table print?
 

@@ -1072,11 +1072,13 @@
 - id: ortho-meta-para
   term:
     en: ortho, meta and para
+    vi: ortho, meta và para
   home: F4/10-rings-and-trivial-names/01-one-ring-two-groups
   prerequisites: [locant]
 - id: heterocycle
   term:
     en: heterocycle
+    vi: dị vòng
   forms:
     en: [heterocycles]
   home: F4/10-rings-and-trivial-names/03-rings-with-other-atoms
@@ -1084,6 +1086,7 @@
 - id: bicyclic-name
   term:
     en: bicyclic name
+    vi: tên bicyclo
   forms:
     en: [bicyclic names]
   home: F4/10-rings-and-trivial-names/04-two-rings-share-atoms

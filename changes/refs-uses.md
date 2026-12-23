@@ -1,0 +1,1 @@
+- Changed: The records of PubChem and of the NIST Chemistry WebBook say under `uses` what each chapter takes from them. So the list of sources of a chapter prints only its own part.
