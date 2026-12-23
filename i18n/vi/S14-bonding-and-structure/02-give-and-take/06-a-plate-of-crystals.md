@@ -18,7 +18,7 @@ Hãy viết phỏng đoán của bạn trước khi bắt đầu. Trong 20 tinh 
 
 ::: lab lab:giv-plate-of-crystals (Một đĩa tinh thể) {kind=home kit=kitchen,pharmacy adult=true materials="salt 5 g, epsom-salt 5 g, warm-water 40 mL, safety-glasses 2 pieces"}
 
-Bạn hoà tan hai chất muối, để hai vũng nước khô đi, rồi đếm các góc. Bài này mất 20 phút trong ngày đầu và 20 phút lúc cuối. Ở giữa là ba đến năm ngày chờ.
+Bạn hoà tan hai chất muối, để hai vũng dung dịch khô đi, rồi đếm các góc. Bài này mất 20 phút trong ngày đầu và 20 phút lúc cuối. Ở giữa là ba đến năm ngày chờ.
 
 ::: safety
 
@@ -44,13 +44,13 @@ Bạn hoà tan hai chất muối, để hai vũng nước khô đi, rồi đếm
 | Muối Epsom | khoảng 5 g, một thìa cà phê gạt ngang | mua ở hiệu thuốc: magnesium sulfate |
 | Nước ấm | 2 lần 20 mL | nhiều nhất là 50 °C |
 | Cốc cũ và thìa cũ | mỗi thứ 2 cái | mỗi chất muối một cốc và một thìa |
-| Đĩa cũ | 1 | lòng đĩa phẳng rộng 20 cm, màu tối để bạn thấy được tinh thể trắng |
+| Đĩa ăn đã cũ | 1 | lòng đĩa phẳng rộng 20 cm, màu tối để bạn thấy được tinh thể trắng |
 | Kính bảo hộ | mỗi người 1 chiếc | |
 
 Bạn cũng cần băng dính, bút, thước và một chiếc điện thoại có máy ảnh. @fig:giv-lab-plate-of-crystals cho thấy cái đĩa sẽ trông như thế nào.
 
 ::: figure fig:giv-lab-plate-of-crystals {fig=s14-02-lab-plate-of-crystals width=1}
-Cái đĩa với hai vũng nước và mảnh giấy ghi chú. Hai vũng không bao giờ chạm nhau.
+Cái đĩa với hai vũng dung dịch và mảnh giấy ghi chú. Hai vũng không bao giờ chạm nhau.
 :::
 
 **Ngày đầu tiên.**
@@ -59,8 +59,8 @@ Cái đĩa với hai vũng nước và mảnh giấy ghi chú. Hai vũng không 
 2. Cho một thìa cà phê gạt ngang muối ăn vào cốc của nó. Làm như vậy với muối Epsom và cốc thứ hai.
 3. Người lớn rót 20 mL nước ấm vào mỗi cốc. Đó là bốn thìa cà phê.
 4. Khuấy mỗi cốc bằng thìa riêng của nó cho đến khi không còn thấy hạt nào.
-5. Múc hai thìa cà phê nước ở cốc thứ nhất cho vào bên trái đĩa.
-6. Múc hai thìa cà phê nước ở cốc thứ hai cho vào bên phải. Để hai vũng cách nhau 5 cm.
+5. Múc hai thìa cà phê dung dịch ở cốc thứ nhất cho vào bên trái đĩa.
+6. Múc hai thìa cà phê dung dịch ở cốc thứ hai cho vào bên phải. Để hai vũng cách nhau 5 cm.
 7. Ghi lên mảnh giấy bên nào là muối nào. Mang đĩa đến chỗ an toàn của nó.
 8. Đổ phần còn lại của cả hai cốc xuống bồn rửa.
 
