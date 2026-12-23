@@ -3,11 +3,11 @@
 Heats of atoms and crystals: D. D. Wagman, W. H. Evans, V. B. Parker and others, "Selected Values of Chemical
 Thermodynamic Properties", National Bureau of Standards Technical Note 270, parts 3, 4, 6 and 8 (1968 to 1981).
 Cells: H. E. Swanson and others, "Standard X-ray Diffraction Powder Patterns", National Bureau of Standards Circular 539,
-volumes 1 to 4 and 7 (1953 to 1957).
+volumes 1 to 5 and 7 (1953 to 1957).
 Ionization energies: NIST Atomic Spectra Database. Electron affinities: NIST Chemistry WebBook.
 
 usage:
-  python3 -I fetch.py DIR       download the nine reports to DIR and check their sums, then check the numbers
+  python3 -I fetch.py DIR       download the ten reports to DIR and check their sums, then check the numbers
   python3 -I fetch.py --check   check the numbers only, without the network
   python3 -I fetch.py --ladders print the ladder of each salt and the heat of the twelve formulas of the milestone
 
@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NOTE = "https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote270-{}.pdf"
 CIRC = "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v{}.pdf"
 FILES = {f"nbstechnicalnote270-{p}.pdf": NOTE.format(p) for p in "3468"} | {
-    f"nbscircular539v{v}.pdf": CIRC.format(v) for v in "12347"}
+    f"nbscircular539v{v}.pdf": CIRC.format(v) for v in "123457"}
 CAL = 4.184                                             # J, the calorie of the source
 EV = 96.48533212                                        # kJ/mol for 1 eV
 HEAT = 2.5 * 8.314462618e-3 * 298.15                    # kJ/mol, 5/2 RT at 25 °C
@@ -37,11 +37,12 @@ C = 138935.46                                           # kJ pm/mol, N_A e^2 / (
 PATTERN = {"NaCl": (1.747565, 2), "CsCl": (1.762675, 3 ** 0.5 / 2), "ZnS": (1.638055, 3 ** 0.5 / 4),
            "CaF2": (2.519392, 3 ** 0.5 / 4)}            # Madelung constant, shortest distance as a part of the edge
 NOBLE = {"Li": 5, "F": 7, "Na": 7, "Mg": 7, "O": 7, "Cl": 9, "K": 9, "Ca": 9, "Cu": 9, "Br": 10, "Rb": 10, "Ag": 10,
-         "I": 12, "Cs": 12, "Tl": 12}
-CHARGE = {"MgO": 4, "CaO": 4, "CaF2": 2}
+         "I": 12, "Cs": 12, "Tl": 12, "Sr": 10, "Ba": 12}
+CHARGE = {"MgO": 4, "CaO": 4, "CaF2": 2, "SrF2": 2, "BaF2": 2}
 PRINTED = {"H+": 1536.2, "H-": 139.0, "Li+": 685.8, "Li2+": 7990.1, "Na+": 609.4, "Na2+": 5177.0, "K+": 514.3,
            "K2+": 3572.3, "Rb+": 490.1, "Cs+": 458.0, "Mg+": 891.6, "Mg2+": 2348.5, "Mg3+": 10087.3, "Ca+": 774.3,
-           "Ca2+": 1925.9, "Al+": 909.4, "Al2+": 2732.2, "Al3+": 5483.2, "Cu+": 1090.0, "Ag+": 1021.7, "Tl+": 777.8,
+           "Ca2+": 1925.9, "Sr2+": 1790.5, "Ba2+": 1660.4, "Al+": 909.4, "Al2+": 2732.2, "Al3+": 5483.2, "Cu+": 1090.0,
+           "Ag+": 1021.7, "Tl+": 777.8,
            "Ne+": 2087.0, "Ar+": 1526.8, "Xe+": 1176.5, "F-": -255.4, "Cl-": -233.1, "Br-": -219.1, "I-": -197.0}
 LOANS = [("Na", 2, "Cl", "MgCl2", 2187), ("K", 2, "Cl", "CaCl2", 851), ("Li", 2, "F", "MgF2", 4518),
          ("Mg", 3, "Cl", "AlCl3", 3900), ("Mg", 1, "Cl", "NaCl", -129), ("Ca", 1, "Cl", "KCl", -177),

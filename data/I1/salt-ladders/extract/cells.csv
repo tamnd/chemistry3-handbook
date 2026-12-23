@@ -23,5 +23,7 @@ volume,page,salt,pattern,a_A
 4,37,CuBr,ZnS,5.6905
 4,38,CuI,ZnS,6.0507
 1,70,CaF2,CaF2,5.4626
+5,68,SrF2,CaF2,5.7996
+1,71,BaF2,CaF2,6.2001
 1,39,MgO,NaCl,4.213
 1,44,CaO,NaCl,4.8105

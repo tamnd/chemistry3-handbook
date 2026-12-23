@@ -61,7 +61,7 @@ Now go back to the salt that is not there. In Section 2.2 its lattice was a loan
 What makes a crystal strong? @fig:cyc-small-and-charged puts the measured lattices of the halides of two groups into one picture. They lie on two curves. Inside a curve, smaller ions hold more strongly. But the step from one curve to the other is larger than anything that size can do.
 
 ::: figure fig:cyc-small-and-charged {fig=i1-02-small-and-charged width=1}
-The lattice enthalpy against the distance of the neighbours. Below, salts with ions of one charge. Above, fluorides with a metal ion of two charges. The lines are the short formula. Data: [@wagman1982] and the distances of Section 2.4.
+The lattice enthalpy against the distance of the neighbours. Below, salts with ions of one charge. Above, fluorides with a metal ion of two charges. The lines are the short formula. For the fluorides the distance is the sum of the two sizes. Data: [@wagman1982; @swanson1953a; @swanson1955a] and the distances of Section 2.4.
 :::
 
 You can see it in @eq:cyc-kapustinskii. From $\ce{CsI}$ to $\ce{LiF}$ the distance shrinks from 396 to 201 pm, nearly by half. This gives a factor of 1.7. Doubling both charges gives 4 at once. So when you compare two salts, look at the charges first, then at the number of ions, and then at the sizes. In this way you can rank eight solids in your head:

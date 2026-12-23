@@ -3,7 +3,7 @@ title: Why Salts Have Their Formulas
 ---
 
 ::: figure fig:cyc-opening {fig=i1-02-opening-sodium-and-chlorine width=1}
-A chemist lets sodium burn in chlorine, behind glass and under a hood. Above, the yellow light. Below, what is left in the vessel when all the metal is gone: white salt, and still some green gas. The picture is drawn.
+A chemist lets sodium burn in chlorine, behind glass and under a hood. On the left, the yellow light. On the right, what is left in the vessel when all the metal is gone: white salt, and still some green gas. The picture is drawn.
 :::
 
 A small piece of sodium burns in a glass vessel full of chlorine. The light is so yellow that it hurts. Then it goes out, and a white crust covers the glass. The crust is common salt. Both partners are dangerous, the metal and the gas, so this is work for a chemist behind a shield. What they make together, you put on your egg.
