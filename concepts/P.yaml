@@ -1126,14 +1126,14 @@
     vi: giản đồ Ellingham
   forms:
     en: [Ellingham diagrams, diagram of Ellingham]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/02-a-map-of-oxides
   prerequisites: [gibbs-energy, chemical-equilibrium]
 - id: coupled-reactions
   term:
     en: coupled reactions
   forms:
     en: [coupled reaction]
-  home: P3/14-one-reaction-pulls-another
+  home: P3/14-one-reaction-pulls-another/01-add-two-reactions
   prerequisites: [equilibrium-constant]
 
 # P4 Chemical Kinetics

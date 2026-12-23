@@ -251,6 +251,26 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: electric charge
+    vi: điện tích
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: neutral (without charge)
+    vi: trung hoà về điện
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: coulomb
+    vi: culông
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: voltage
+    vi: điện áp
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # S14 Bonding and Structure
   - en: ionic lattice
     vi: mạng tinh thể ion
@@ -1086,6 +1106,11 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: van der Waals radius
     vi: bán kính van der Waals
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: delocalization
+    vi: sự giải toả electron
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
