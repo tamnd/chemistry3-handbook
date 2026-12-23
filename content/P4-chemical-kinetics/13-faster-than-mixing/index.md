@@ -8,7 +8,7 @@ A ruler lies across this page, and it measures time. At its left end stands a bo
 A ruler of times from 10 femtoseconds to the age of the Earth. Each step to the right is ten times as long. The band with the hand is what a person with a stopwatch can follow. The marks are from this chapter, and the last one is rounded.
 :::
 
-Your hand and a stopwatch cover a small piece of it, about seven steps. At the short end you need a second or two to pour and to look. At the long end somebody must sit and wait. The speech at the Nobel ceremony of 1967 put this end at the length of a doctoral thesis, about a hundred million seconds [@nobelchemistry1967].
+Your hand and a stopwatch cover a small piece of it, about seven steps. At the short end you need a few seconds to pour and to look. At the long end somebody must sit and wait. The speech at the Nobel ceremony of 1967 put this end at the length of a doctoral thesis, about a hundred million seconds [@nobelchemistry1967].
 
 Seven steps of 31. For a long time chemists had the rest of the left side only as a rumour. When an acid meets a base in water, the reaction is over before the drops have mixed. So how fast is it? A good textbook of the time answered with two words: *immeasurably fast* [@eigen1967].
 

@@ -10,7 +10,7 @@ Chapter 6 had a trouble with hidden substances. They are few, because each of th
 In **flash photolysis** a strong, short flash splits or excites many molecules at the same moment. A second light, weaker and with a known delay, shows what is there.
 :::
 
-The word *photolysis* means a cutting by light. @fig:jum-two-flashes shows both flashes. For a moment there is as much of the hidden substance as never before, and in this moment its spectrum can be written down.
+The word *photolysis* means a cutting by light. @fig:jum-two-flashes shows both flashes. For a moment there is more of the hidden substance than ever before, and in this moment its spectrum can be written down.
 
 ::: figure fig:jum-two-flashes {fig=p4-13-two-flashes width=1}
 The first flash makes the hidden substance everywhere in the cell. The second flash comes a little later, goes through the cell, and a prism spreads it into colours. The dark bands tell what is there at this moment. A drawing.
@@ -46,7 +46,7 @@ Four moments after the flash. In the reader you move the second flash along the 
 ::: example ex:jum-flash (From five numbers to a constant)
 The height of a hidden band after a flash is 64, 39, 24, 14 and 5 at 1, 2, 3, 4 and 6 µs. (Invented.) Is it one step of the first order, and how long does the substance live?
 
-*The logarithms* are 4.16, 3.66, 3.14, 2.64 and 1.61. For each microsecond they fall by 0.50, 0.52, 0.50 and, over the last two, 0.52. That is a straight line within the reading.
+*The logarithms* are 4.16, 3.66, 3.18, 2.64 and 1.61. For each microsecond they fall by 0.50, 0.48, 0.54 and, over the last two, 0.52. That is a straight line within the reading.
 
 *The constant.* From the first to the last point: $(4.16 - 1.61)/5.0$ = 0.51 per µs. So $k = \qty{5.1e5}{s^{-1}}$, and the mean life is 2.0 µs.
 
@@ -63,7 +63,7 @@ George Porter and Ronald Norrish in Cambridge wanted to see free radicals, and f
 Two flashes and a wheel. In the first instrument a turning wheel closed one contact after the other, and so it set the delay between the flashes. A plate took the picture. A drawing, after the lectures of [@norrish1967; @porter1967].
 :::
 
-The first flashes were long, two to three thousandths of a second [@norrish1967]. The delay came from a turning wheel with two contacts, as in @fig:jum-norrish-and-porter. The lamp was strong. The speaker at the ceremony put it at 600,000 kilowatts, more than all of Stockholm used on a winter afternoon, and that for about a millionth of a second [@nobelchemistry1967]. (Such a flash harms the eyes, and the people who work with it never look into its light.)
+The first flashes were long, two to three thousandths of a second [@norrish1967]. The delay came from a turning wheel with two contacts, as in @fig:jum-norrish-and-porter. The lamp was strong, and later lamps were stronger still. The speaker at the ceremony put them at 600,000 kilowatts, more than all of Stockholm used on a winter afternoon, and that for about a millionth of a second [@nobelchemistry1967]. (Such a flash harms the eyes, and the people who work with it never look into its light.)
 
 What did they see? In chlorine gas the bands of the molecules were gone after the flash, and they came back in some milliseconds, as the atoms found each other again [@norrish1967]. And once a spectrum turned up that nobody had asked for. It belonged to $\ce{ClO}$. An ordinary measurement would have found nothing at all, because a few milliseconds later everything was back at its start [@porter1967]. *A flask in which nothing happens can be a flask in which much happened, and you came late.*
 

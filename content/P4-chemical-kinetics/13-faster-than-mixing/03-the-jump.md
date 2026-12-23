@@ -50,7 +50,7 @@ For water all three are fulfilled, even if the last one looks weak. Warm water h
 The $\ce{H+}$ in pure water against the temperature, and as much $\ce{OH-}$. The line goes up, and this is why a push works. Points computed from Table 3 of [@iapws2024].
 :::
 
-In fact Eigen and Leo De Maeyer took a *field* for water, and not a warmth. A pulse of a strong field pulls some more molecules apart, and when it ends, the extra ions join. It needed the purest water that anybody could make, because any dirt brings ions of its own [@eigen1967]. The time that they found is the same that a jump would show.
+In fact Eigen and Leo De Maeyer took a *field* for water, and not a warmth. A strong field pulls some more molecules apart. When the field changes, the ions must find their new amounts. It needed the purest water that anybody could make, because any dirt brings ions of its own [@eigen1967]. The time that they found is the same that a jump would show.
 
 ::: example ex:jum-water (From 36 microseconds to the fastest reaction in water)
 After the push the ions in pure water at 25 °C go home with $\tau$ = 36 µs. Which rate constant does the meeting of $\ce{H+}$ and $\ce{OH-}$ have?
@@ -64,7 +64,7 @@ $$ k_1 = \frac{1}{\qty{36e-6}{s} \times \qty{2.0e-7}{mol/L}} = \qty{1.4e11}{L/(m
 
 *The way back.* At rest as many molecules split as ions join. That is $1.4 \times 10^{11} \times (1.0 \times 10^{-7})^2 = \qty{1.4e-3}{mol/(L.s)}$. A litre has 55.3 mol of water, so one molecule splits with $1.4 \times 10^{-3}/55.3 = \qty{2.5e-5}{s^{-1}}$. This is $k_{-1}$. Against $1/\tau$ = 28,000 per second it is nothing, and we were right to leave it out.
 
-*In hours.* One molecule waits on average $1/(2.5 \times 10^{-5})$ = 40,000 s, or 11 hours, until it splits. And when it has, its ions are on their own for some hundredth of a millisecond.
+*In hours.* One molecule waits on average $1/(2.5 \times 10^{-5})$ = 40,000 s, or 11 hours, until it splits. And when it has, its ions are on their own for less than a tenth of a millisecond.
 :::
 
 So the answer to the question on the first page is 40 *microseconds*. If you wrote 40 milliseconds, you were in good company. It is hard to guess that so few ions find each other so soon.

@@ -14,7 +14,7 @@ Eigen himself tells who came before him. Albert Einstein showed how sound in a g
 
 ## One open question
 
-After a flash a whole hall of molecules claps in step, and we see what all do together. After some rounds they fall out of step, and the steps in the signal wash out. But each molecule goes on. What does *one* molecule do in a liquid, between the moment in which it has enough energy and the moment in which it is something else? People can now follow single molecules for seconds, and many molecules for femtoseconds. Nobody can yet follow a single one through its reaction with the sharpness of a femtosecond. Is this a question of better instruments? Or does the light that would show it change the molecule each time?
+After a flash a whole hall of molecules claps in step, and we see what all do together. After some rounds they fall out of step, and the steps in the signal wash out. But each molecule goes on. What does *one* molecule do in a liquid, between the moment in which it has enough energy and the moment in which it is something else? People can now follow single molecules for seconds, and many molecules for femtoseconds. We know of nobody who can follow a single one through its reaction with the sharpness of a femtosecond. Is this a question of better instruments? Or does the light that would show it change the molecule each time?
 
 ## Where it goes
 

@@ -12,7 +12,7 @@ Take three reactions of the first order, with 0.05, 0.5 and 5 per second. In you
 Three reactions and three seconds of pouring. The grey part is over before the first look. Of the third reaction nothing remains to be seen. Computed.
 :::
 
-So each way of mixing draws a border: a reaction with a half-life much shorter than the mixing is not for you. A stirred beaker needs a second or more. Two thin jets that crash into each other need about a thousandth of a second. Not much more is possible, because the last bit of all mixing is done by molecules that wander from one thread of liquid to the next.
+So each way of mixing draws a border: a reaction with a half-life much shorter than the mixing is not for you. A stirred beaker needs a second or more. Two thin jets that crash into each other need about a thousandth of a second. It is hard to get far below this, because the last bit of all mixing is done by molecules that wander from one thread of liquid to the next.
 
 Can you not make the reaction slower? For two partners you can. Take less of both, and they meet less often.
 
@@ -99,4 +99,4 @@ The part that is left at the first look, for three dead times. In the reader you
 For check question 1. The stream runs with 5.0 m/s.
 :::
 
-A thousandth of a second is a wall. In his lecture of 1967 Manfred Eigen counted the powers of ten between this wall and the quickest reactions in water, and he came to seven or eight. It is "the same span as between a millisecond and a day" [@eigen1967]. Jets do not cross it. Somebody had to ask another question.
+A thousandth of a second is a wall. In his lecture of 1967 Manfred Eigen counted the powers of ten between this wall and the quickest reactions in water, and he came to seven or eight. It is "the same span as between a millisecond and a day" [@eigen1967]. The jets of his time did not cross it. Somebody had to ask another question.

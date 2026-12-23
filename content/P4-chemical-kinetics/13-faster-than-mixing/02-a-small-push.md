@@ -62,7 +62,7 @@ The product $([\mathrm{A}] + x)([\mathrm{B}] + x)$ as an area. Two strips are pr
 ::: law law:jum-relaxation (Two constants from one line) {lean="none: follows from the derivation der:jum-relaxation"}
 For $\ce{A + B <=> C}$ and a small push,
 $$ \frac{1}{\tau} = k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}, $$
-with the concentrations at the new rest. So $1/\tau$ against $[\mathrm{A}] + [\mathrm{B}]$ is a straight line. Its slope is $k_1$, and it starts at $k_{-1}$.
+with the concentrations at the new rest. The constants $k_1$ and $k_{-1}$ are those *after* the push, so at the new temperature or the new pressure. So $1/\tau$ against $[\mathrm{A}] + [\mathrm{B}]$ is a straight line. Its slope is $k_1$, and it starts at $k_{-1}$.
 :::
 
 Both ways, forward and back, are in one measured time. Many people find this odd at first. But both pull in the same direction: more A than at rest means more meetings, and less C than at rest means less falling apart. *Both help to close the gap, so their constants add.* You know this from @der:req-return in F1, where a mixture $\ce{A <=> B}$ comes home with $k_1 + k_{-1}$.
@@ -89,7 +89,7 @@ A push on $\ce{A + B <=> C}$ at three mixtures gave three times. (Invented.)
 *And a gift.* The two constants together give the equilibrium constant, $K = k_1/k_{-1}$ = 1000 L/mol. If somebody has measured $K$ from the amounts at rest, both numbers must agree. If they do not, the mechanism is not $\ce{A + B <=> C}$.
 :::
 
-That last line is worth a second look. A mixing method gives you $k_1$ and has trouble with the way back. A push gives you both at once, and a test on top of it.
+That last line is worth a second look. A stopped flow with much B can give a line of this kind too, but it must mix first. A push mixes nothing. So it gives you both constants even for reactions that are over before any mixer is done, and a test on top of it.
 
 In @fig:jum-push-the-mixture you can move the sum and the size of the push, and see what the time does.
 

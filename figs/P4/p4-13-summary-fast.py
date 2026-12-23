@@ -6,11 +6,11 @@ from chb.figlib import figure
 
 
 @figure("p4-13-summary-fast", size=(FULL, 2.75), kind="drawing",
-        alt="Four cards. A tube with a colour that fades: mixing starts it, the length is the clock, from 1 millisecond. A curve that goes home: a push starts it, electronics are the clock, from 1 microsecond or less. Two lamps: "
+        alt="Four cards. A tube with a colour that fades: mixing starts it, the length is the clock, from 1 millisecond. A curve that goes home: a push starts it, electronics are the clock, from 0.3 microseconds. Two lamps: "
             "the first flash starts it, the delay is the clock, from 10 microseconds. A mirror on a rail: a flash starts it, a way of light is the clock, from 10 femtoseconds.")
 def four(c):
     page(c, FULL, 2.75)
-    heads = (("stream", "start: mixing", "clock: a length", "from 1 ms"), ("push", "start: a push", "clock: electronics", "below 1 µs"), ("two lamps", "start: a flash", "clock: a delay", "from 10 µs"),
+    heads = (("stream", "start: mixing", "clock: a length", "from 1 ms"), ("push", "start: a push", "clock: electronics", "from 0.3 µs"), ("two lamps", "start: a flash", "clock: a delay", "from 10 µs"),
              ("mirror", "start: a flash", "clock: a way of light", "from 10 fs"))
     for i, (head, a, b, d) in enumerate(heads):
         x0 = 0.03 + 3.37 * i
