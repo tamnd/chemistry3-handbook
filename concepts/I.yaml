@@ -72,7 +72,7 @@
     vi: hydride
   forms:
     en: [hydrides]
-  home: I1/04-hydrogen
+  home: I1/04-hydrogen/02-hydrogen-with-a-minus
   prerequisites: [oxidation-number]
 - id: solvated-electron
   term:
