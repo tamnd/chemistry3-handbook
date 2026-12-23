@@ -56,7 +56,7 @@ The **Hill number** $n_\mathrm{H}$ is the exponent that makes @eq:hbn-hill fit a
 
 Read this with care. Nobody has seen 2.7 molecules of oxygen arrive together. The equation of Hill is a *fit*: a formula with a good shape. It says how steep the curve is, and not what the molecule does. A value of 2.7 between 1 and 4 says that the seats work together strongly, but not all or none.
 
-::: figure fig:hbn-slide-hill {fig=b1-06-slide-hill width=1}
+::: figure fig:hbn-slide-hill {fig=b1-06-slide-hill width=1 interactive=hill-of-blood}
 Binding curves with the same half pressure and four Hill numbers. On the web page you can step through them and read what is delivered.
 :::
 

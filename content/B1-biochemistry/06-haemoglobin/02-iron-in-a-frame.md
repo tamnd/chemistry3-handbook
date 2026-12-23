@@ -22,7 +22,7 @@ The iron is iron(II), and it has room for six neighbours. Four are the nitrogen 
 - The oxygen molecule does not stand straight on the iron. It leans, with an angle of 116° at the first oxygen atom.
 - A second histidine is near to the seat. It does not touch the iron. Its N-H group is 2.8 Å from the second oxygen atom, the right distance for a hydrogen bond.
 
-::: figure fig:hbn-pocket {fig=b1-06-myoglobin-pocket width=1}
+::: figure fig:hbn-pocket {fig=b1-06-myoglobin-pocket width=1 interactive=pocket-of-the-guest}
 The seat in myoglobin with its guest, from 1MBO. Below the ring a histidine holds the iron. Above it the oxygen molecule leans to one side, where the second histidine meets it. On the web page you can turn it.
 :::
 
@@ -39,7 +39,7 @@ In a crystal of haemoglobin without oxygen, the four irons stand 0.39, 0.35, 0.3
 :::
 
 ::: figure fig:hbn-iron-steps {fig=b1-06-iron-steps-in width=1}
-The iron from the side, ten times the distances of the page before. Left: without oxygen it stands below the ring. Right: with oxygen it lies in the ring, and the histidine follows it.
+The iron from the side, drawn to scale with the mean distances of the two crystals. Left: without oxygen it stands below the ring. Right: with oxygen it lies in the ring, and the histidine has followed it.
 :::
 
 Why does it step in? The usual explanation is one of size. Without oxygen the iron is a little too wide for the hole between the four nitrogen atoms. When oxygen is bound, the electrons of the iron arrange themselves in another way, and the atom fits. Which electrons do this is a question for the chemistry of metals, and Volume I4 takes it up. Here we need only the step, and the step is measured.
@@ -73,7 +73,7 @@ Look at the red end of @fig:hbn-colour. At 660 nm the form without oxygen takes 
 Dark blood is *not* empty blood. At 5.3 kPa it still has three of four seats taken. You will see this number in the next section.
 
 ::: remark rem:hbn-carbon-monoxide (A gas that takes the same seat)
-Carbon monoxide sits down on the same iron atom and holds on much longer than oxygen does. The seat is then lost for oxygen. This gas has no colour and no smell, so nobody notices it. A fire, a grill or an engine never belongs into a closed room. An alarm for carbon monoxide belongs into a home. If it sounds, or if several people in one room feel ill at once, everybody goes out into the open air at once and calls the emergency number from there [@nhscarbonmonoxide2025].
+Carbon monoxide sits down on the same iron atom and holds on much longer than oxygen does. The seat is then lost for oxygen. This gas has no colour and no smell, so nobody notices it. A fire, a grill or an engine never belongs in a closed room. An alarm for carbon monoxide belongs in a home. If it sounds, or if several people in one room feel ill at once, everybody goes out into the open air at once and calls the emergency number from there. Nobody goes back in without advice [@nhscarbonmonoxide2025].
 :::
 
 ::: check chk:hbn-iron

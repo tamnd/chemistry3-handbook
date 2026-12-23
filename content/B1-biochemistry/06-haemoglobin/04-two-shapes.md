@@ -8,7 +8,7 @@ The iron moves by a third of an ångström. The next iron in the same molecule i
 
 Put the crystal of haemoglobin without oxygen beside the one with oxygen. The four chains form two pairs. In each pair an α chain and a β chain lie firmly together, and the pair hardly changes. What changes is how the two *pairs* lie against each other. When you lay the first pairs of both crystals on top of each other, the second pair has turned by 14 degrees (computed from 2DN2 and 2DN1).
 
-::: figure fig:hbn-switch {fig=b1-06-two-shapes-switch width=1}
+::: figure fig:hbn-switch {fig=b1-06-two-shapes-switch width=1 interactive=two-shapes-of-blood}
 All residues of haemoglobin as small balls, without oxygen and with it, from 2DN2 and 2DN1. The α chains are pale and the β chains dark. The four haems have their iron marked. The gap between the two β chains is wide in the first shape and narrow in the second. On the web page you can change from one to the other.
 :::
 
@@ -23,7 +23,7 @@ In the crystals the irons of the two β chains are 39.5 Å apart without oxygen 
 :::
 
 ::: figure fig:hbn-iron-distances {fig=b1-06-iron-distances width=1}
-The four irons and their distances in ångström, without oxygen and with it. The longest line shrinks most. The drawing is to scale, seen along the axis of the molecule.
+The four irons and their distances in ångström, without oxygen and with it. The longest line, from β to β, shrinks most. You look along the axis of the molecule. The two diagonals are to scale. The other lines also run into the depth, so they look too short.
 :::
 
 ## How the news travels {#sec:hbn-news}
@@ -69,6 +69,6 @@ This is a good example of what a model can do and what it cannot do. Two differe
 ::: check chk:hbn-two-shapes
 1. Why is the first molecule of oxygen held less firmly than the last one?
 2. The irons of an α chain and a β chain of the *same* pair are 36.4 Å apart in one shape and 34.8 Å in the other. The irons of the two β chains change by 4.6 Å. Where does the molecule move more, inside a pair or between the pairs?
-3. Somebody makes a haemoglobin with a chain that lacks the contact at the border, so that it always stays in the R shape. What does its binding curve look like?
+3. Suppose that a haemoglobin always stays in the R shape. What does its binding curve look like?
 4. Can the shape of a binding curve show which of the two models is right?
 :::
