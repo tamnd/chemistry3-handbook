@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.88pt" height="183.67pt" viewBox="0 0 344.88 183.67">
 <!-- figure f1-09-prob-unequal from figs/F1/f1-09-prob-unequal.py, function prob_unequal; fig:eig-prob-unequal -->
-<metadata id="m3-figure">{"name": "f1-09-prob-unequal", "source": "figs/F1/f1-09-prob-unequal.py", "function": "prob_unequal", "labels": ["fig:eig-prob-unequal"], "sha256": "2ee4fed1fcb8e282586e7a53543159b964b112f2bb6ff20a92825e78d8f49d40", "kind": "graph", "alt": "Two curves against the time from 0 to 80 seconds. In the upper one the swing dies down to nothing at 33 seconds and is full again at 65. In the lower one it only shrinks to about 4 of its 6 centimetres, at 24 seconds, and is full again at 47."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-unequal", "source": "figs/F1/f1-09-prob-unequal.py", "function": "prob_unequal", "labels": ["fig:eig-prob-unequal"], "sha256": "36796257425d8632ca3f4302b92a6fdfa141a34169286f83ffb7dd476e61b27a", "kind": "graph", "alt": "Two curves against the time from 0 to 80 seconds. In the upper one the swing dies down to nothing at 33 seconds and is full again at 65. In the lower one it only shrinks to about 4 of its 6 centimetres, at 24 seconds, and is full again at 47."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

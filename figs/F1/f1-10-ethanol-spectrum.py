@@ -34,7 +34,7 @@ def ethanol_spectrum(c):
     for v in (0, -500, -1000, -1500):
         x = f(HIGH - (v + CARRIER) / MHZ, 0)[0]
         c.tick((x, -1.35), (0, 1), color=SECOND)
-        c.text((x, -1.35), f"{v:,}".replace("-", "−"), pos="below", gap=4, color=SECOND, tick=True)
+        c.text((x, -1.35), str(v).replace("-", "−"), pos="below", gap=4, color=SECOND, tick=True)
     c.text((13.9, -1.7), "Hz", pos="right", gap=2, color=SECOND)
     for centre, words, side in ((CH2, "two hydrogens\nat 3.645 ppm", 0.42), (CH3, "three hydrogens\nat 1.175 ppm", 0.7)):
         x = f(HIGH - (centre + CARRIER) / MHZ, 0)[0]

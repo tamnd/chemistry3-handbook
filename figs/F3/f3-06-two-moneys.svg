@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375pt" height="89.18pt" viewBox="0 0 375 89.18">
 <!-- figure f3-06-two-moneys from figs/F3/f3-06-two-moneys.py, function two_moneys; fig:prp-two-moneys -->
-<metadata id="m3-figure">{"name": "f3-06-two-moneys", "source": "figs/F3/f3-06-two-moneys.py", "function": "two_moneys", "labels": ["fig:prp-two-moneys"], "sha256": "38e66830c0944219db2aa2dc67cd0b3b3ebcdf058155532a8dca3eab85f78173", "kind": "graph", "alt": "A way in steps. Full jug, 649 plus or minus 0.29 grams, and empty jug, 142 plus or minus 0.29 grams, give the water, 507 plus or minus 0.41 grams. Then the money is changed: 0.08 percent. With the volume, 500 millilitres and 1.46 percent, this gives the density, 1.014 grams in a millilitre and 1.46 percent, which is 0.015."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-two-moneys", "source": "figs/F3/f3-06-two-moneys.py", "function": "two_moneys", "labels": ["fig:prp-two-moneys"], "sha256": "a1a4979831f35dfe27db355a01f6fea8be74dcb155770d39520edfa5f953dc41", "kind": "graph", "alt": "A way in steps. Full jug, 649 plus or minus 0.29 grams, and empty jug, 142 plus or minus 0.29 grams, give the water, 507 plus or minus 0.41 grams. Then the money is changed: 0.08 percent. With the volume, 500 millilitres and 1.46 percent, this gives the density, 1.014 grams in a millilitre and 1.46 percent, which is 0.015."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

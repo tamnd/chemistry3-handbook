@@ -4,7 +4,7 @@ title: The number e
 
 Radon-222 is a radioactive gas. Tables of nuclear data give two numbers for its decay. The first is the half-life, 3.8232 days [@lnhb]. The second is a constant, and it says that radon is lost at 18.13 % per day.
 
-Take 1,000 atoms of radon and wait for one day. How many are lost? It sounds like 181. But a count would give about 166. The half-life agrees with the 166. Is the 18.13 % wrong?
+Take 1000 atoms of radon and wait for one day. How many are lost? It sounds like 181. But a count would give about 166. The half-life agrees with the 166. Is the 18.13 % wrong?
 
 It is right. The words "per day" have led us into a trap. A car leaves a town at 50 kilometres per hour, and it slows down all the time. After an hour it is not 50 km away. The 50 is a *speed*, and it was true at the start. The 18.13 % per day is a speed too. It is a share of the atoms that are there *now*, and during the day there are fewer and fewer of them.
 
@@ -18,9 +18,9 @@ $$ 0.90935 \times 0.90935 = 0.8269. $$
 
 So 827 atoms are left. With one single piece there were 819. Go on, with four pieces, with 24 hours, with a thousand:
 
-| Pieces of the day | 1 | 2 | 4 | 24 | 1,000 |
+| Pieces of the day | 1 | 2 | 4 | 24 | 1000 |
 | --- | --- | --- | --- | --- | --- |
-| Left of 1,000 atoms | 818.7 | 826.9 | 830.7 | 833.6 | 834.2 |
+| Left of 1000 atoms | 818.7 | 826.9 | 830.7 | 833.6 | 834.2 |
 
 The numbers climb, but they do not climb for ever. They settle at 834.2. So 165.8 atoms are lost, on average, as the count says.
 
@@ -147,7 +147,7 @@ $$ \frac{N}{N_0} = \mathrm{e}^{-1.813} = 0.163. $$
 So 16.3 % is left. Count half-lives to see if this can be true: 10 days are $10/3.8232 = 2.6$ half-lives. After two of them a quarter is left, and after three an eighth, which is 12.5 %. The answer lies between.
 
 <!-- chb:allow U003 n is a count of half-lives, a pure number -->
-*When is a thousandth left?* We need $\left(\frac12\right)^n = \frac{1}{1{,}000}$. Take the decimal logarithm of both sides: $-0.3010\,n = -3$, so $n = 9.97$ half-lives. That is $9.97 \times \qty{3.8232}{d} = \qty{38.1}{d}$. This is worth keeping in mind for every decay: ten half-lives leave about a thousandth, since $2^{10} = 1{,}024$.
+*When is a thousandth left?* We need $\left(\frac12\right)^n = \frac{1}{1000}$. Take the decimal logarithm of both sides: $-0.3010\,n = -3$, so $n = 9.97$ half-lives. That is $9.97 \times \qty{3.8232}{d} = \qty{38.1}{d}$. This is worth keeping in mind for every decay: ten half-lives leave about a thousandth, since $2^{10} = 1024$.
 :::
 
 @fig:lgs-same-curve has one decay in three spellings. The substance has lost nine tenths after 10 hours. In tens it is $10^{-t/10\,\mathrm{h}}$. In half-lives it is $\left(\frac12\right)^{t/3.01\,\mathrm{h}}$, because $0.301 \times 10 = 3.01$. With the speed in sight it is $\mathrm{e}^{-0.2303\,t/\mathrm{h}}$. All three draw the same line.

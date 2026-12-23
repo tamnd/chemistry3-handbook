@@ -10,7 +10,7 @@ C = 299792458.0
 THINGS = [                         # words, frequency in Hz, height of the words, colour
     ("pendulum of 1 m\n0.50 Hz, 2.0 s", 1 / (2 * math.pi * math.sqrt(1 / 9.81)), 1.0, FIRST),
     ("tuning fork\n440 Hz, 2.3 ms", 440.0, 2.6, FIRST),
-    ("ethanol, the hum\n1,410 Hz, 0.71 ms", -CH3, 1.0, SECOND),
+    ("ethanol, the hum\n1410 Hz, 0.71 ms", -CH3, 1.0, SECOND),
     ("hydrogen nuclei\n400 MHz, 2.5 ns", MHZ * 1e6, 1.0, SECOND),
     ("carbon dioxide\n70.4 THz, 14.2 fs", C * 234900, 2.6, SECOND),
     ("green light\n545 THz, 1.8 fs", C / 550e-9, 1.0, FIRST)]
@@ -24,7 +24,7 @@ assert [f"{1 / f:.3g}" for _, f, _, _ in THINGS] == ["2.01", "0.00227", "0.00070
 def ladder(c):
     u = 0.9
     c.path([(-0.9 * u, 0), (15.9 * u, 0)], width=1.0, arrow="->")
-    for k, (above, below) in enumerate((("1 Hz", "1 s"), ("1 kHz", "1 ms"), ("1 MHz", "1 µs"), ("1 GHz", "1 ns"), ("1 THz", "1 ps"), ("1,000 THz", "1 fs"))):
+    for k, (above, below) in enumerate((("1 Hz", "1 s"), ("1 kHz", "1 ms"), ("1 MHz", "1 µs"), ("1 GHz", "1 ns"), ("1 THz", "1 ps"), ("1000 THz", "1 fs"))):
         x = 3 * k * u
         c.tick((x, 0), (0, 1), length=7, width=0.9)
         c.text((x, 0), above, pos="below", gap=6)

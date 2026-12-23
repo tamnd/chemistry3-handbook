@@ -1,4 +1,4 @@
-"""P2, Chapter 8, fig:pro-rain. One CO2 among about 2,350 molecules of air, a drop of rain, and its place on the pH scale."""
+"""P2, Chapter 8, fig:pro-rain. One CO2 among about 2350 molecules of air, a drop of rain, and its place on the pH scale."""
 
 import math
 
@@ -15,7 +15,7 @@ assert COLS * ROWS == round(1 / AIR)
 
 
 @figure("p2-08-rain", size=(FULL, 2.6), kind="drawing", aspect="auto",
-        alt="Left: about 2,350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: "
+        alt="Left: about 2350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: "
             "a drop that holds carbon dioxide, hydrogencarbonate and H3O+. Right: a pH scale from 3 to 8. Pure water is "
             "at 7, normal rain at 5.6 and acid rain between 4.2 and 4.4.")
 def rain(c):
@@ -26,7 +26,7 @@ def rain(c):
                 c.circle((0.042 * i, 0.042 * j), 0.0105, n=8, color=None, fill="#9AA5B1")
     x, y = 0.042 * hot[0], 0.042 * hot[1]
     c.circle((x, y), 0.034, n=24, color=None, fill=PROTON)
-    c.text((1.0, 2.1), "air, 2,350 molecules", pos="above", tick=True)
+    c.text((1.0, 2.1), "air, 2350 molecules", pos="above", tick=True)
     c.label((1.0, -0.04), "\\mathrm{one\\ is\\ CO_2}", pos="below", color=PROTON)
     c.segment((2.02, y), (2.38, y), width=1.1, arrow="->")
     cx, cy, r = 2.92, 0.82, 0.5

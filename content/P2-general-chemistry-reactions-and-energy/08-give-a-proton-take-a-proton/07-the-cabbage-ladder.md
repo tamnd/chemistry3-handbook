@@ -23,6 +23,7 @@ The pictogram is the exclamation mark. It stands for two powders, washing soda a
 - **Work:** all cups stay open. Citric acid, vinegar and lemon juice make gas with both sodas. Never pull an acid and a soda into one syringe, because a closed syringe with gas can burst. Pour the sparkling water into an open cup, and never shake or close it.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup, also not as the unknown. You need the materials of the list and nothing else.
 - **Not for food.** Nobody drinks from the row, and nobody tastes the juice. The cups, the jar and the syringes do not go back to the kitchen.
+- **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth, with the gloves on.
 - **Throw away:** pour one cup after another into the sink while the water runs. The acid cups foam when they meet the soda cups. The cabbage goes to the food waste, and the paper strips go into the bin.
 - **In an eye:** vinegar and lemon juice too. Take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
@@ -90,7 +91,7 @@ Red sits where the ring closes. If a red cup gives you less than 20, add 360, or
 
 ::: example ex:pro-hue (One cup under a yellow lamp)
 A blue cup reads 57, 83, 110, and the card reads 245, 215, 160. Then $r = 57/245 = 0.233$, $g = 83/215 = 0.386$ and $b = 110/160 = 0.688$. Blue is the largest, and $d = 0.688 - 0.233 = 0.455$, so
-$$ h = 60\left(4 + \frac{0.233 - 0.386}{0.455}\right) = 220. $$
+$$ h = 60\left(4 + \frac{\qty{0.233}{} - \qty{0.386}{}}{\qty{0.455}{}}\right) = 220. $$
 Without the card you would get 211. The yellow of the lamp moves the hue by nine degrees.
 :::
 

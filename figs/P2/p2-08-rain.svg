@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.62pt" height="180.26pt" viewBox="0 0 371.62 180.26">
 <!-- figure p2-08-rain from figs/P2/p2-08-rain.py, function rain; fig:pro-rain -->
-<metadata id="m3-figure">{"name": "p2-08-rain", "source": "figs/P2/p2-08-rain.py", "function": "rain", "labels": ["fig:pro-rain"], "sha256": "5684fc050141d38059e7fe99d94789a9ad07ce7079186c88608a5df02a108200", "kind": "drawing", "alt": "Left: about 2,350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: a drop that holds carbon dioxide, hydrogencarbonate and H3O+. Right: a pH scale from 3 to 8. Pure water is at 7, normal rain at 5.6 and acid rain between 4.2 and 4.4."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-rain", "source": "figs/P2/p2-08-rain.py", "function": "rain", "labels": ["fig:pro-rain"], "sha256": "84e26c27045cba655cd3209d343c7ba73f6915cc9965e66d18f29a2a2b11f459", "kind": "drawing", "alt": "Left: about 2350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: a drop that holds carbon dioxide, hydrogencarbonate and H3O+. Right: a pH scale from 3 to 8. Pure water is at 7, normal rain at 5.6 and acid rain between 4.2 and 4.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -2471,32 +2471,31 @@
 <path fill="none" stroke-width="1.993" stroke="#1f2328" stroke-miterlimit="10" d="M 309.86 -49.49 L 320.54 -49.49 " transform="matrix(0.996, 0, 0, -0.996, -1.764, 1.141)"/>
 <path fill="none" stroke-width="1.993" stroke="#0f6868" stroke-miterlimit="10" d="M 309.86 -88.44 L 320.54 -88.44 " transform="matrix(0.996, 0, 0, -0.996, -1.764, 1.141)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="43.871" y="10.604"/>
-<use xlink:href="#glyph-0-1" x="47.952" y="10.604"/>
-<use xlink:href="#glyph-0-2" x="50.372" y="10.604"/>
+<use xlink:href="#glyph-0-0" x="44.853" y="10.604"/>
+<use xlink:href="#glyph-0-1" x="48.934" y="10.604"/>
+<use xlink:href="#glyph-0-2" x="51.354" y="10.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="53.176" y="10.604"/>
+<use xlink:href="#glyph-0-3" x="54.158" y="10.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="57.364" y="10.604"/>
-<use xlink:href="#glyph-0-3" x="61.516" y="10.604"/>
-<use xlink:href="#glyph-0-5" x="63.48" y="10.604"/>
-<use xlink:href="#glyph-0-6" x="67.633" y="10.604"/>
-<use xlink:href="#glyph-0-7" x="71.785" y="10.604"/>
+<use xlink:href="#glyph-0-4" x="58.346" y="10.604"/>
+<use xlink:href="#glyph-0-5" x="62.498" y="10.604"/>
+<use xlink:href="#glyph-0-6" x="66.651" y="10.604"/>
+<use xlink:href="#glyph-0-7" x="70.803" y="10.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="78.17" y="10.604"/>
-<use xlink:href="#glyph-0-9" x="85.224" y="10.604"/>
-<use xlink:href="#glyph-0-10" x="89.725" y="10.604"/>
-<use xlink:href="#glyph-0-11" x="92.082" y="10.604"/>
+<use xlink:href="#glyph-0-8" x="77.188" y="10.604"/>
+<use xlink:href="#glyph-0-9" x="84.242" y="10.604"/>
+<use xlink:href="#glyph-0-10" x="88.743" y="10.604"/>
+<use xlink:href="#glyph-0-11" x="91.1" y="10.604"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="96.136" y="10.604"/>
-<use xlink:href="#glyph-0-13" x="99.958" y="10.604"/>
-<use xlink:href="#glyph-0-10" x="104.7" y="10.604"/>
-<use xlink:href="#glyph-0-11" x="107.058" y="10.604"/>
-<use xlink:href="#glyph-0-14" x="111.049" y="10.604"/>
+<use xlink:href="#glyph-0-12" x="95.154" y="10.604"/>
+<use xlink:href="#glyph-0-13" x="98.976" y="10.604"/>
+<use xlink:href="#glyph-0-10" x="103.718" y="10.604"/>
+<use xlink:href="#glyph-0-11" x="106.075" y="10.604"/>
+<use xlink:href="#glyph-0-14" x="110.067" y="10.604"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-9" x="59.701" y="174.165"/>

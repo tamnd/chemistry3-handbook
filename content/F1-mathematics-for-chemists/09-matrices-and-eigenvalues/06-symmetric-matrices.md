@@ -12,7 +12,7 @@ A matrix is called *symmetric* if it does not change when you exchange rows and 
 Three tables of this chapter, with a fold along the diagonal. In the first two each number meets an equal one. In the third 0.20 meets a zero.
 :::
 
-::: derivation der:eig-orthogonal (Why the corner fits) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-orthogonal (Why the corner fits)
 *Step 1. A symmetric matrix can change sides.* Let $\mathbf{u}$ and $\mathbf{v}$ be two arrows. Send $\mathbf{v}$ through the matrix with the rows $(a, b)$ and $(b, d)$, and take the scalar product with $\mathbf{u}$:
 $$ \mathbf{u}\cdot(\mathsf{M}\mathbf{v}) = a\,u_1v_1 + b\,(u_1v_2 + u_2v_1) + d\,u_2v_2. $$
 Exchange $\mathbf{u}$ and $\mathbf{v}$ on the right. Nothing changes, because $b$ stands before both products. So $\mathbf{u}\cdot(\mathsf{M}\mathbf{v}) = (\mathsf{M}\mathbf{u})\cdot\mathbf{v}$.
@@ -26,6 +26,10 @@ If the two eigenvalues are different, the scalar product is zero. By @sec:vec-le
 :::
 
 Step 1 is the same for a table with three rows or with thirty: each number beside the diagonal has a partner of the same size. So the corner fits there too, with three arrows like the edges of a box. @fig:eig-right-angle-pair shows the two cases side by side.
+
+::: lean der:eig-orthogonal
+**A computer checked this.** Lean checked this for a symmetric matrix of real numbers with any number of rows. Two eigenvectors with different eigenvalues have the scalar product zero. When two eigenvalues are equal, the proof says nothing about their directions.
+:::
 
 ::: figure fig:eig-right-angle-pair {fig=f1-09-right-angle-pair width=1}
 Left: a circle of arrows and its image under the symmetric matrix of the two unequal orbitals. The image is an ellipse, and both eigenvectors lie along its axes. Right: the same for A and B in the chain. The two eigenvectors are 37° apart, and the axes of the ellipse do not show them. The ellipse on the right is drawn about seven times too large against its circle.

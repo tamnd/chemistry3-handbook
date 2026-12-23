@@ -63,7 +63,7 @@ $$ \ce{N2O4(g) <=> 2NO2(g)} $$
 takes in
 $$ \Delta H^\circ = (2 \times 33.18 - 9.16)\ \unit{kJ/mol} = \qty{57.20}{kJ/mol}. $$
 From 25 °C to 50 °C the difference of $1/T$ is $-2.595\times10^{-4}$ per kelvin, so
-$$ \ln\frac{K_2}{0.148} = \frac{57200}{8.314} \times 2.595\times10^{-4} = 1.785, \qquad K_2 = 0.88. $$
+$$ \ln\frac{K_2}{0.148} = \frac{57{,}200}{8.314} \times 2.595\times10^{-4} = 1.785, \qquad K_2 = 0.88. $$
 :::
 
 That is six times as large, for 25 degrees. And it can be tested. The brothers Natanson measured the density of the gas at 49.7 °C, and their five points gave 0.88 in @fig:far-alpha-against-pressure. The table on which we stand was made from heats and entropies at 25 °C. The two agree, and @fig:far-van-t-hoff-line shows it for more points.

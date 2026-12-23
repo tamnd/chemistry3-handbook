@@ -51,7 +51,7 @@ You may think that the acid is there for the show, and that a base like ethanoat
 A dot is the start. The arrows show where \qty{1.0}{mmol} of strong acid or of strong base sends the pH of 100 mL. The last row has room for two short bars only.
 :::
 
-The second row has a partner for the base only. Acid goes straight through, and the pH ends where it ends in water. The third row is its mirror. It takes all the acid in, as you hoped, and still the pH drops by more than three steps. Why does it, if no free proton is left? Because at the start there was almost no ethanoic acid in the glass, and now there is a millimole. That is 1,300 times as much as before. In the last row the same millimole joins ten that were there before, and nobody notices.
+The second row has a partner for the base only. Acid goes straight through, and the pH ends where it ends in water. The third row is its mirror. It takes all the acid in, as you hoped, and still the pH drops by more than three steps. Why does it, if no free proton is left? Because at the start there was almost no ethanoic acid in the glass, and now there is a millimole. That is 1300 times as much as before. In the last row the same millimole joins ten that were there before, and nobody notices.
 
 That is the whole trick, and it has two halves. Each partner takes one kind of visitor. And because there is much of *both*, one more or one less is a small change.
 

@@ -89,5 +89,5 @@ Two small effects remain. Water takes 0.2 percent more room at 25 °C than at 15
 2. One packet of 1.0 g of glucose ($M = \qty{180}{g/mol}$) and one packet of 1.0 g of vitamin C ($M = \qty{176}{g/mol}$) each go into a litre. Which solution has more molecules in a drop?
 3. What are $[\ce{Na+}]$ and $[\ce{SO4^2-}]$ in \qty{0.050}{mol/L} of $\ce{Na2SO4}$?
 4. A friend dissolved 58.44 g of salt in exactly 1 L of water and wrote "1.000 mol/L" on the bottle. Is the true number larger or smaller?
-5. A vitamin C tablet has 1,000 mg in it. You make 100 mL of solution with it. Find $c$. The molar mass is 176.12 g/mol.
+5. A vitamin C tablet has 1000 mg in it. You make 100 mL of solution with it. Find $c$. The molar mass is 176.12 g/mol.
 :::

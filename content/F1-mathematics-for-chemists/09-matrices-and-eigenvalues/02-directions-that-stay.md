@@ -64,7 +64,7 @@ A calculation returns the eigenvector (1, −1), and you think that a mixture wi
 
 For the glucose we guessed both directions from the chemistry. What if you have only the four numbers? The trouble is that @eq:eig-value has three unknowns, $x$, $y$ and $\lambda$, in two equations. The way out is to ask first for which $\lambda$ there is an answer at all.
 
-::: derivation der:eig-determinant (When two equations have an answer that is not zero) {lean="none: a planned statement that is not checked yet"}
+::: derivation der:eig-determinant (When two equations have an answer that is not zero)
 <!-- chb:allow U003 the letters are pure numbers here -->
 Bring everything in $\mathsf{M}\mathbf{v} = \lambda\mathbf{v}$ to the left side:
 <!-- chb:allow U003 the letters are pure numbers here -->
@@ -88,6 +88,10 @@ $$ (a - \lambda)(d - \lambda) - bc = 0. $$ {#eq:eig-determinant}
 The number $ad - bc$ of a matrix is its [determinant]{.idx}. It has a meaning that you can see: it is the area of the shape that the unit square turns into (@fig:eig-unit-square). To see it, put the shape into a rectangle that is $a + b$ wide and $c + d$ high, and cut off the corners: $(a + b)(c + d) - ac - bd - 2bc = ad - bc$. A minus says that the sheet was turned over, as by a mirror. For three components the same is true of volumes, and the determinant is the triple product of the three columns (@der:vec-hand).
 
 Now @eq:eig-determinant has a picture as well. Take $\lambda$ away from the two numbers on the diagonal. If the area is not zero, the new matrix sends no arrow to zero except the arrow (0, 0). If the area is zero, both columns lie on one line. The whole sheet is pressed onto it, and one direction is pressed to nothing. That is the one we want. @fig:eig-determinant-zero shows four values of $\lambda$ for the glucose.
+
+::: lean der:eig-determinant
+**A computer checked this.** Lean checked both directions of @eq:eig-determinant. If the bracket is zero, there is an arrow that keeps its direction and is not (0, 0). If the bracket is not zero, there is no such arrow. This holds for every matrix with two rows of real numbers and for every real $\lambda$. Larger matrices are not a part of the proof.
+:::
 
 ::: figure fig:eig-determinant-zero {fig=f1-09-determinant-zero width=1}
 The two columns of the glucose matrix after λ is taken away from the diagonal. At 0.69 they point the same way, and at 1 they are opposite. Both times they lie on one line, and the area is zero.

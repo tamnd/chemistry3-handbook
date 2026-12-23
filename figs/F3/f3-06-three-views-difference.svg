@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure f3-06-three-views-difference from figs/F3/f3-06-three-views-difference.py, function three_views_difference; fig:prp-three-views-difference -->
-<metadata id="m3-figure">{"name": "f3-06-three-views-difference", "source": "figs/F3/f3-06-three-views-difference.py", "function": "three_views_difference", "labels": ["fig:prp-three-views-difference"], "sha256": "71d30ff7219c8d0e728377ff427e4be63dcb04f24d665ae470ebc223a23bf612", "kind": "three-views", "alt": "Three pictures. What you see: two glass globes with 2.3102 and 2.2995 grams. What the particles do: two boxes full of pairs of dots, and in the first one single larger red dot. What the symbols say: the first mass minus the second is 0.0107 grams, and the square of its doubt is the sum of the two squares."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-three-views-difference", "source": "figs/F3/f3-06-three-views-difference.py", "function": "three_views_difference", "labels": ["fig:prp-three-views-difference"], "sha256": "e34e9588afcb0171411bde23ae7b5dc4b21e5f1979d8d75979e882fcf8a19e51", "kind": "three-views", "alt": "Three pictures. What you see: two glass globes with 2.3102 and 2.2995 grams. What the particles do: two boxes full of pairs of dots, and in the first one single larger red dot. What the symbols say: the first mass minus the second is 0.0107 grams, and the square of its doubt is the sum of the two squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

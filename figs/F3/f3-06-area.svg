@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="230.26pt" height="154.54pt" viewBox="0 0 230.26 154.54">
 <!-- figure f3-06-area from figs/F3/f3-06-area.py, function area; fig:prp-area -->
-<metadata id="m3-figure">{"name": "f3-06-area", "source": "figs/F3/f3-06-area.py", "function": "area", "labels": ["fig:prp-area"], "sha256": "e4c056d569926852ce586e2e211301e85f255ded05f7f4101f0e2a01ebcb196f", "kind": "graph", "alt": "A square with a strip of 1 percent at its right side, a strip of 2 percent on its top, and a small dark corner of 0.02 percent where the two strips meet."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-area", "source": "figs/F3/f3-06-area.py", "function": "area", "labels": ["fig:prp-area"], "sha256": "e9b2643ab728f27956c03154e7b2ff22caaa88eb24304909124907338319b652", "kind": "graph", "alt": "A square with a strip of 1 percent at its right side, a strip of 2 percent on its top, and a small dark corner of 0.02 percent where the two strips meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

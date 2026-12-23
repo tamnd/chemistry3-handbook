@@ -309,6 +309,16 @@ turmeric:
   buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
   disposal: {en: "the sink with water, and the paper into the waste bin", vi: "phần nước đổ vào bồn rửa rồi xả nước, giấy bỏ thùng rác"}
   note: "It stains cloth, skin and wood, so the reader wears old clothes and works on an old plate or a tray. Not eaten from the lab, and nothing of the lab goes back to the food. Ask everybody for allergies first. Keep it away from the eyes: safety glasses for everybody."
+carrot:
+  name: {en: "carrot", vi: "cà rốt"}
+  words: {en: ["carrot", "grated carrot"], vi: ["cà rốt", "cà rốt bào"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 10 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin; the oil is taken up with paper first, and it does not go into the sink", vi: "thùng rác; thấm hết dầu bằng giấy trước, không đổ vào bồn rửa"}
+  note: "Raw, and never heated. An adult grates it, because a grater cuts the skin. In oil or water it is thrown away on the same day: a raw vegetable under oil can make a poison (botulism) that nobody can see, smell or taste. Nobody tastes it or keeps the oil for the kitchen, and no child under six years is in the room."
 soap:
   name: {en: "bar soap for the hands", vi: "bánh xà phòng rửa tay"}
   words: {en: ["bar soap", "soap flakes", "flakes of soap"], vi: ["bánh xà phòng", "vụn xà phòng"]}

@@ -43,7 +43,7 @@ Stop here until you have three means on your page.
 
 ## Compare {#sec:wav-lab-compare}
 
-**The window.** One round is 1,130 Hz, so the window goes from $-565$ to $+565$ Hz. The record lasts 7.08 ms, and the frequencies of the sieve are 141 Hz apart.
+**The window.** One round is 1130 Hz, so the window goes from $-565$ to $+565$ Hz. The record lasts 7.08 ms, and the frequencies of the sieve are 141 Hz apart.
 
 **The three runners.** The turned arrows, with their first and second shadow:
 
@@ -79,22 +79,22 @@ You knew the true place. Would you have noticed without it? Nothing in your thre
 
 ## A second record {#sec:wav-second-record}
 
-Now suppose that you do *not* know the true places. @fig:wav-second-record is the spectrum of another record of the same hum, with a step of 600 µs and 32 readings. One round is now 1,667 Hz.
+Now suppose that you do *not* know the true places. @fig:wav-second-record is the spectrum of another record of the same hum, with a step of 600 µs and 32 readings. One round is now 1667 Hz.
 
 ::: figure fig:wav-second-record {fig=f1-10-second-record width=1}
 The length of the mean arrow for a record with the step 600 µs. The small marks are 20 Hz apart.
 :::
 
-Read the two high peaks. Then list for each line of the first record the places where it can come from: the reading, plus or minus 1,130 Hz, and so on. Do the same for the second record with 1,667 Hz. Look for places that stand in both lists. A line may be off by some 10 Hz, since your steps were coarse.
+Read the two high peaks. Then list for each line of the first record the places where it can come from: the reading, plus or minus 1130 Hz, and so on. Do the same for the second record with 1667 Hz. Look for places that stand in both lists. A line may be off by some 10 Hz, since your steps were coarse.
 
 The peaks are at about $-423$ and $+257$ Hz. The small waves between them come from the sudden end of the record. The lists:
 
 | line | possible places (Hz) |
 | :--- | ---: |
-| first record, $-424$ | −1,554, **−424**, 706, 1,836 |
-| second record, $-423$ | −2,090, **−423**, 1,244 |
-| first record, $-282$ | **−1,412**, −282, 848, 1,978 |
-| second record, $+257$ | **−1,410**, 257, 1,924 |
+| first record, $-424$ | −1554, **−424**, 706, 1836 |
+| second record, $-423$ | −2090, **−423**, 1244 |
+| first record, $-282$ | **−1412**, −282, 848, 1978 |
+| second record, $+257$ | **−1410**, 257, 1924 |
 
 One line has stayed where it was, so this place is the true one. The other line has moved, so at least one of its places was false. The lists agree only at $-1410$ Hz. A tone still further out could lie many rounds away and fit as well, but in these lists there is no other pair.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.6pt" height="201.35pt" viewBox="0 0 363.6 201.35">
 <!-- figure p2-13-how-far-how-fast from figs/P2/p2-13-how-far-how-fast.py, function how_far_how_fast; fig:sea-how-far-how-fast -->
-<metadata id="m3-figure">{"name": "p2-13-how-far-how-fast", "source": "figs/P2/p2-13-how-far-how-fast.py", "function": "how_far_how_fast", "labels": ["fig:sea-how-far-how-fast"], "sha256": "9a1791f6aa90c9bdbf391c5d887246919da0b474948d9d9959b987daadf7ca35", "kind": "graph", "alt": "Five columns. Of an extra amount of 100 of carbon dioxide all is in the air at the start. After some tens of years 50 to 67 are left, after 1000 years 15 to 40, after 10000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: sea and plants, the sea, lime and rock."}</metadata>
+<metadata id="m3-figure">{"name": "p2-13-how-far-how-fast", "source": "figs/P2/p2-13-how-far-how-fast.py", "function": "how_far_how_fast", "labels": ["fig:sea-how-far-how-fast"], "sha256": "b8434bc67994e199683008a76a07daf5e71be79e4afbd36f44cf47bb5fa99a88", "kind": "graph", "alt": "Five columns. Of an extra amount of 100 of carbon dioxide all is in the air at the start. After some tens of years 50 to 67 are left, after 1000 years 15 to 40, after 10,000 years 10 to 25, and after some hundred thousand years none. Between the columns stands what takes them: sea and plants, the sea, lime and rock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -53,13 +53,13 @@
 <path d="M 3.84 -1.95 L 3.09 -1.95 L 3.09 -4.56 C 3.09 -5.02 3.09 -5.36 3.12 -5.44 L 3.09 -5.45 L 2.81 -5.45 C 2.75 -5.45 2.7 -5.39 2.67 -5.36 C 2.11 -4.67 1.08 -3.19 0.25 -1.91 C 0.28 -1.78 0.33 -1.53 0.59 -1.53 L 2.42 -1.53 L 2.42 -0.72 C 2.42 -0.3 2.08 -0.3 1.7 -0.28 C 1.64 -0.22 1.64 -0.03 1.7 0.02 C 1.98 0.02 2.34 0 2.75 0 C 3.09 0 3.44 0.02 3.73 0.02 C 3.78 -0.03 3.78 -0.22 3.73 -0.28 C 3.28 -0.31 3.09 -0.3 3.09 -0.72 L 3.09 -1.53 L 3.72 -1.53 C 3.84 -1.53 3.98 -1.7 3.98 -1.81 C 3.98 -1.91 3.94 -1.95 3.84 -1.95 Z M 2.42 -4.53 L 2.42 -1.95 L 0.72 -1.95 C 1.17 -2.69 1.81 -3.69 2.42 -4.53 Z M 2.42 -4.53 "/>
 </g>
 <g id="glyph-0-16">
-<path d="M 0.92 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.28 -0.84 0.92 -0.84 Z M 0.92 -0.84 "/>
-</g>
-<g id="glyph-0-17">
 <path d="M 1.83 1.44 C 1.97 1.19 2.08 0.92 2.19 0.66 C 2.91 -1.06 3.31 -1.98 3.77 -2.98 C 3.95 -3.36 4.08 -3.5 4.5 -3.56 C 4.55 -3.61 4.55 -3.8 4.5 -3.86 C 4.31 -3.84 4.11 -3.83 3.86 -3.83 C 3.59 -3.83 3.31 -3.84 3.05 -3.86 C 3 -3.8 3 -3.61 3.05 -3.56 C 3.33 -3.53 3.62 -3.48 3.48 -3.16 L 2.59 -1.11 C 2.53 -0.97 2.45 -0.94 2.38 -1.12 L 1.58 -2.97 C 1.42 -3.36 1.38 -3.52 1.88 -3.56 C 1.94 -3.61 1.94 -3.8 1.88 -3.86 C 1.55 -3.84 1.19 -3.83 0.86 -3.83 C 0.56 -3.83 0.33 -3.84 0.14 -3.86 C 0.09 -3.8 0.09 -3.61 0.14 -3.56 C 0.5 -3.52 0.61 -3.44 0.84 -2.89 L 1.86 -0.53 C 1.94 -0.36 2.08 0.05 1.98 0.3 C 1.88 0.59 1.77 0.84 1.64 1.12 C 1.53 1.31 1.41 1.39 1.19 1.39 C 1.06 1.39 1.03 1.36 0.92 1.36 C 0.67 1.36 0.53 1.62 0.53 1.75 C 0.53 1.94 0.72 2.08 0.95 2.08 C 1.14 2.08 1.5 2 1.83 1.44 Z M 1.83 1.44 "/>
 </g>
-<g id="glyph-0-18">
+<g id="glyph-0-17">
 <path d="M 0.55 -4.19 C 0.55 -4 0.72 -3.83 0.91 -3.83 C 1.05 -3.83 1.33 -4 1.33 -4.19 C 1.33 -4.27 1.31 -4.31 1.28 -4.38 C 1.27 -4.44 1.22 -4.52 1.22 -4.59 C 1.22 -4.81 1.45 -5.14 2.09 -5.14 C 2.42 -5.14 2.88 -4.92 2.88 -4.06 C 2.88 -3.48 2.67 -3.02 2.14 -2.48 L 1.48 -1.83 C 0.61 -0.94 0.47 -0.52 0.47 0.02 C 0.47 0.02 0.92 0 1.2 0 L 2.77 0 C 3.06 0 3.47 0.02 3.47 0.02 C 3.58 -0.45 3.67 -1.12 3.69 -1.39 C 3.62 -1.44 3.52 -1.45 3.42 -1.44 C 3.27 -0.8 3.12 -0.58 2.8 -0.58 L 1.2 -0.58 C 1.2 -1.02 1.83 -1.62 1.88 -1.66 L 2.77 -2.53 C 3.28 -3.02 3.67 -3.42 3.67 -4.09 C 3.67 -5.06 2.88 -5.45 2.16 -5.45 C 1.16 -5.45 0.55 -4.72 0.55 -4.19 Z M 0.55 -4.19 "/>
+</g>
+<g id="glyph-0-18">
+<path d="M 0.92 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.28 -0.84 0.92 -0.84 Z M 0.92 -0.84 "/>
 </g>
 <g id="glyph-0-19">
 <path d="M 2.91 -3.56 C 3.39 -3.52 3.44 -3.42 3.25 -2.95 L 2.53 -1.2 C 2.39 -0.86 2.34 -0.86 2.2 -1.23 L 1.56 -2.95 C 1.39 -3.39 1.36 -3.5 1.83 -3.56 C 1.89 -3.61 1.89 -3.8 1.83 -3.86 C 1.53 -3.84 1.22 -3.83 0.92 -3.83 C 0.64 -3.83 0.36 -3.84 0.09 -3.86 C 0.05 -3.8 0.05 -3.61 0.09 -3.56 C 0.58 -3.5 0.64 -3.36 0.81 -2.91 L 1.95 -0.08 C 2.02 0.05 2.06 0.11 2.19 0.11 C 2.27 0.11 2.33 0.05 2.39 -0.09 L 3.58 -2.89 C 3.75 -3.28 3.86 -3.52 4.36 -3.56 C 4.41 -3.61 4.41 -3.8 4.36 -3.86 C 4.17 -3.84 3.95 -3.83 3.73 -3.83 C 3.44 -3.83 3.12 -3.84 2.91 -3.86 C 2.84 -3.8 2.84 -3.61 2.91 -3.56 Z M 2.91 -3.56 "/>
@@ -164,20 +164,19 @@
 <use xlink:href="#glyph-0-1" x="182.456" y="8.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="152.279" y="194.369"/>
-<use xlink:href="#glyph-0-16" x="156.435" y="194.369"/>
-<use xlink:href="#glyph-0-1" x="158.401" y="194.369"/>
-<use xlink:href="#glyph-0-1" x="162.557" y="194.369"/>
-<use xlink:href="#glyph-0-1" x="166.713" y="194.369"/>
+<use xlink:href="#glyph-0-0" x="153.262" y="194.369"/>
+<use xlink:href="#glyph-0-1" x="157.418" y="194.369"/>
+<use xlink:href="#glyph-0-1" x="161.574" y="194.369"/>
+<use xlink:href="#glyph-0-1" x="165.73" y="194.369"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="173.103" y="194.369"/>
+<use xlink:href="#glyph-0-16" x="172.12" y="194.369"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="177.643" y="194.369"/>
-<use xlink:href="#glyph-0-2" x="181.638" y="194.369"/>
-<use xlink:href="#glyph-0-7" x="185.723" y="194.369"/>
-<use xlink:href="#glyph-0-6" x="189.048" y="194.369"/>
+<use xlink:href="#glyph-0-5" x="176.66" y="194.369"/>
+<use xlink:href="#glyph-0-2" x="180.655" y="194.369"/>
+<use xlink:href="#glyph-0-7" x="184.74" y="194.369"/>
+<use xlink:href="#glyph-0-6" x="188.064" y="194.369"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="232.56" y="8.961"/>
@@ -188,19 +187,19 @@
 <use xlink:href="#glyph-0-9" x="245.93" y="8.961"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="252.669" y="8.961"/>
+<use xlink:href="#glyph-0-17" x="252.669" y="8.961"/>
 <use xlink:href="#glyph-0-8" x="256.825" y="8.961"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="224.569" y="194.369"/>
 <use xlink:href="#glyph-0-1" x="228.725" y="194.369"/>
-<use xlink:href="#glyph-0-16" x="232.881" y="194.369"/>
+<use xlink:href="#glyph-0-18" x="232.881" y="194.369"/>
 <use xlink:href="#glyph-0-1" x="234.848" y="194.369"/>
 <use xlink:href="#glyph-0-1" x="239.004" y="194.369"/>
 <use xlink:href="#glyph-0-1" x="243.159" y="194.369"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="249.55" y="194.369"/>
+<use xlink:href="#glyph-0-16" x="249.55" y="194.369"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="254.09" y="194.369"/>
@@ -230,13 +229,13 @@
 <use xlink:href="#glyph-0-0" x="310.782" y="195.155"/>
 <use xlink:href="#glyph-0-1" x="314.938" y="195.155"/>
 <use xlink:href="#glyph-0-1" x="319.094" y="195.155"/>
-<use xlink:href="#glyph-0-16" x="323.25" y="195.155"/>
+<use xlink:href="#glyph-0-18" x="323.25" y="195.155"/>
 <use xlink:href="#glyph-0-1" x="325.216" y="195.155"/>
 <use xlink:href="#glyph-0-1" x="329.372" y="195.155"/>
 <use xlink:href="#glyph-0-1" x="333.528" y="195.155"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="339.918" y="195.155"/>
+<use xlink:href="#glyph-0-16" x="339.918" y="195.155"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="344.459" y="195.155"/>
@@ -248,7 +247,7 @@
 <use xlink:href="#glyph-0-6" x="41.819" y="119.822"/>
 <use xlink:href="#glyph-0-5" x="45.305" y="119.822"/>
 <use xlink:href="#glyph-0-2" x="49.3" y="119.822"/>
-<use xlink:href="#glyph-0-16" x="53.384" y="119.822"/>
+<use xlink:href="#glyph-0-18" x="53.384" y="119.822"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-21" x="57.585" y="119.822"/>

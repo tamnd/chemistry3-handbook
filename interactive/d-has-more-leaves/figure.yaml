@@ -1,0 +1,48 @@
+# S13, chapter 7. The five d clouds of energy step 3 of hydrogen, to turn with a finger. For the eye, and not for learning by
+# heart. The still picture is figs/S13/s13-07-d-has-more-leaves.py.
+uses: space
+inputs:
+  - key: k
+    label: {en: "Cloud, 1 to 5", vi: "Đám mây, 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: leaves
+    label: {en: "Leaves", vi: "Số cánh"}
+    unit: ""
+    digits: 0
+  - key: rings
+    label: {en: "Rings", vi: "Số vành"}
+    unit: ""
+    digits: 0
+say:
+  four:
+    en: "Four leaves between two of the axes. Turn the cloud until they stand as a cross."
+    vi: "Bốn cánh nằm giữa hai trục. Hãy xoay đám mây đến khi chúng tạo thành hình chữ thập."
+  "on":
+    en: "Four leaves again, and here they lie on the axes x and y. Look down from above to see it."
+    vi: "Lại là bốn cánh, nhưng ở đây chúng nằm trên trục x và trục y. Hãy nhìn từ trên xuống để thấy điều đó."
+  ring:
+    en: "Two leaves and a ring. It looks different, and it has the same energy as the other four."
+    vi: "Hai cánh và một vành. Hình trông khác, nhưng năng lượng bằng bốn đám mây kia."
+checks:
+  - in: {k: 1}
+    out: {leaves: 4, rings: 0, say: four}
+  - in: {k: 4}
+    out: {leaves: 4, rings: 0, say: "on"}
+  - in: {k: 5}
+    out: {leaves: 2, rings: 1, say: ring}
