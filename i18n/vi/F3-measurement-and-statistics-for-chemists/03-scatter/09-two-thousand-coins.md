@@ -76,9 +76,9 @@ Chúng tôi không biết nguyên nhân của cả hai chuyện. Những đồng
 
 Bạn vừa dùng một phép so sánh mà các nhà hoá học làm hằng tuần: độ phân tán bên trong các nhóm so với độ phân tán giữa các nhóm. Chương 11 biến nó thành một phương pháp.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Dời nhát cắt. Bỏ 5, 10 hoặc 20 đồng xu đầu của mỗi gói, rồi cắt phần còn lại thành chín phần 25 đồng. Con số 1,6 còn lại bao nhiêu?
 - Cắt các gói thành những phần 5, 10 và 50 đồng xu. Với cỡ nào thì độ phân tán vượt định luật xa nhất?
 - Lấy từ mỗi gói một đồng xu, tám đồng cả thảy, và tính trung bình của chúng. Làm thế với đồng thứ nhất, thứ hai, thứ ba của mỗi gói, và cứ tiếp tục. 250 trung bình này phân tán thế nào, và định luật nói gì?
-- Cân 20 đồng xu cùng loại từ ví của bạn trên cái cân có bước số 0,01 g. $s$ của chúng có lớn hơn 0,034 g không? Đồng xu của bạn đã trải qua điều gì mà những đồng xu kia chưa trải qua? Không bao giờ cho đồng xu vào miệng, và để chúng xa trẻ nhỏ, vì trẻ có thể bị nghẹn. Rửa tay sau khi làm.
+- Cân 20 đồng xu cùng loại từ ví của bạn trên cái cân có bước số 0,01 g. $s$ của chúng có lớn hơn 0,034 g không? Đồng xu của bạn đã trải qua điều gì mà những đồng xu kia chưa trải qua? Không bao giờ cho đồng xu vào miệng, và để chúng xa trẻ nhỏ, vì trẻ có thể bị hóc. Rửa tay sau khi làm.
