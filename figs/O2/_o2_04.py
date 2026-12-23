@@ -150,6 +150,22 @@ def phenyls(c, d, atoms, words=r"\mathrm{Ph}"):
         c.label(d.at[i] + u * (0.13 + (wide - 0.1) * abs(u[0])), words, pos="center")
 
 
+def flat(c, x, y, right, back, front, colour=GREY, long=1.0, plate=True):
+    """A flat C=O group seen from the front and a little from above, on its plate: the oxygen atom at the right, one group at the back left and one at
+    the front left. Each of back and front is the words of the group. From above the way right, back, front goes round against the clock."""
+    a, b, d = (x + long, y), (x - 0.62 * long, y + 0.42 * long), (x - 0.72 * long, y - 0.44 * long)
+    if plate:
+        c.polygon([(x - 1.75 * long, y - 0.78 * long), (x + 1.25 * long, y - 0.78 * long), (x + 1.75 * long, y + 0.78 * long), (x - 1.25 * long, y + 0.78 * long)],
+                  color=colour, width=0.8, fill=tint(colour, 0.85), layer=FILL)
+    for s in (-0.045, 0.045):
+        c.segment((x + 0.06, y + s), (a[0] - 0.17, y + s), color="ink", width=1.1)
+    c.segment((x, y), b, color="ink", width=1.1)
+    c.segment((x, y), d, color="ink", width=1.6)
+    c.label(a, right, pos="center", color="ink")
+    c.label((b[0] - 0.06, b[1]), back, pos="left", gap=1, color="ink")
+    c.label((d[0] - 0.06, d[1]), front, pos="left", gap=1, color="ink")
+
+
 def slab(c, x, y, w, h, colour, words="", ink=None, lean=0.0):
     """A flat thing seen from the side: a leaning four-sided plate with words on it."""
     c.polygon([(x - w / 2 - lean, y - h / 2), (x + w / 2 - lean, y - h / 2), (x + w / 2 + lean, y + h / 2), (x - w / 2 + lean, y + h / 2)], color=colour, width=0.9,
@@ -168,5 +184,5 @@ def hill(p, q, top, n=60, at=0.5):
     return up + down[1:]
 
 
-__all__ = ["GREY", "WATER", "backward", "band", "cut", "disc", "ends", "field", "giver", "go", "halo", "hill", "hydride", "new", "phenyls", "plus", "put", "reagent",
+__all__ = ["GREY", "WATER", "backward", "band", "cut", "disc", "ends", "field", "flat", "giver", "go", "halo", "hill", "hydride", "new", "phenyls", "plus", "put", "reagent",
            "rec", "rich_atom", "say", "sign", "sk", "slab", "tag"]

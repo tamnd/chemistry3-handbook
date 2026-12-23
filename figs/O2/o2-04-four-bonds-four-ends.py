@@ -8,7 +8,7 @@ from chb.figlib import FULL, elements, figure
 H = 2.35
 C = 2.55                                     # Pauling values as the table of PubChem gives them
 PARTNERS = (("O", 3.44), ("Cl", 3.16), ("Mg", 1.31), ("Li", 0.98))
-UNIT = 2.35                                  # cm for a difference of 1
+UNIT = 1.75                                  # cm for a difference of 1
 
 
 @figure("o2-04-four-bonds-four-ends", size=(FULL, H), kind="drawing",
@@ -17,7 +17,7 @@ UNIT = 2.35                                  # cm for a difference of 1
             "right, where carbon pulls more and is rich, with a minus.")
 def four_bonds(c):
     page(c, FULL, H)
-    zero = 7.6
+    zero = 7.0
     say(c, zero - 0.25, 5.55, "the partner pulls more", "mutedtext", "left")
     say(c, zero + 0.25, 5.55, "carbon pulls more", "mutedtext", "right")
     for k, (partner, value) in enumerate(PARTNERS):

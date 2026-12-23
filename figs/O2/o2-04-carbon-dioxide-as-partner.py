@@ -9,7 +9,7 @@ H = 1.2
 
 
 @figure("o2-04-carbon-dioxide-as-partner", size=(FULL, H), kind="structure",
-        alt="Propylmagnesium bromide plus carbon dioxide gives butanoic acid, with the words: then an acid with water, over the arrow. The carbon atom of carbon dioxide has a pale spot, and "
+        alt="Propylmagnesium bromide plus carbon dioxide gives butanoic acid after a second step. The carbon atom of carbon dioxide has a pale spot, and "
             "the same atom has it in the acid. The new bond is thick.")
 def co2(c):
     page(c, FULL, H)
@@ -18,7 +18,7 @@ def co2(c):
     plus(c, 3.95, y)
     d = sk(c, "carbon-dioxide", 5.5, y, 0.85)
     halo(c, d.atom(2), r=0.28)
-    go(c, 7.05, y, 1.9, "then acid")
+    go(c, 7.05, y, 1.9, "two steps")
     d = sk(c, "butanoic-acid", 11.2, y, 0.78)
     new(c, d, 3, 4)
     halo(c, d.atom(4), r=0.28)
