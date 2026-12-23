@@ -80,10 +80,14 @@ Why one percent becomes three. A cube of 100 parts whose edges grow by one perce
 
 In our run the two roads are 1.4 joint uncertainties apart. Nobody would be worried. The width gives the shorter bar, and so most people would trust it more.
 
-Now we open the program. It had a ball of 14.7 cm³ (@fig:con-lab-two-roads). The road with the *shorter* bar is the one that is wrong, by three and a half of its bars! The reason was built in on purpose. The books in the program leaned outwards a little, and each width came out 0.3 mm too large. Ten widths, or a hundred, do not show this, for all of them have it. It makes the volume 3 percent too large, and the bar has only 1 percent.
+Now we open the program. It had a ball of 14.7 cm³ (@fig:con-lab-two-roads). The road with the *shorter* bar is the one that is wrong, by three and a half of its bars! The reason was built in on purpose. The books in the program leaned outwards a little, and each width came out 0.3 mm too large (@fig:con-lab-leaning-books). Ten widths, or a hundred, do not show this, for all of them have it. It makes the volume 3 percent too large, and the bar has only 1 percent.
 
 ::: figure fig:con-lab-two-roads {fig=f3-13-lab-two-roads width=0.95}
 The simulated run. Each bar is one standard uncertainty to each side. The line is the ball that the program used.
+:::
+
+::: figure fig:con-lab-leaning-books {fig=f3-13-lab-leaning-books width=1}
+Left: the books stand upright, and the distance between them is the width $D$ of the ball. Right: they lean outwards, and above the ball the distance is too large. The lean is drawn larger than it was.
 :::
 
 You have seen this before. The ten directions are the many balls of @sec:con-a-second-ball, and the lean of the books is the doubt that they share. Only the water could give a hint, because no book stands in it. Its bar was longer, and its value was better.
