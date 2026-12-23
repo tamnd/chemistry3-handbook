@@ -36,7 +36,7 @@ title: Solutions
 1. The square root of 16 is 4, and the square root of 4 is 2. So 4 with half the cream, and 2 with a quarter.
 2. It stays below 5, because one fifth of the light arrives whatever the cream does.
 3. It brings more cream, so the film comes closer to the 2 mg. And it covers places that the first layer has missed.
-4. Put it on again at once. The towel has rubbed a part of it off, and the 80 minutes on the label are for water and not for towels.
+4. It is time to put on a new film at once. The towel has rubbed a part of it off, and the 80 minutes on the label are for water and not for towels.
 :::
 
 ## First steps

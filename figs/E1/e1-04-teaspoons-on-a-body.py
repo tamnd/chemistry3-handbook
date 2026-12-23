@@ -20,4 +20,4 @@ def spoons(c):
     lines(c, 3.1, 3.4, ("NHS, 2026: 6 to 8 teaspoons for the entire body",), pos="right")
     for k in range(8):
         spoon(c, (3.55 + 1.2 * k, 2.55), 0.5, "#FBE7B5" if k < 6 else "white")
-    lines(c, 3.1, 1.2, ("1.8 square metres of skin, with 2 mg on each square centimetre:", "18 000 times 2 mg is 36 g."), pos="right", colour="accent")
+    lines(c, 3.1, 1.2, ("1.8 square metres of skin, with 2 mg on each square centimetre:", "18,000 times 2 mg is 36 g."), pos="right", colour="accent")

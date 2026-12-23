@@ -58,7 +58,7 @@ One sentence that all five allow is this: with less cream than in the test the f
 
 **What your data rule out.** They rule out that the label holds for any amount. Not one of the texts says that a thin film keeps its number.
 
-**What they do not show.** They do not tell you the number on your own arm. For this one would have to know your cream, your amount and your valleys. No kitchen has the lamp for it, and nobody should use the sun and the own skin as the instrument.
+**What they do not show.** They do not tell you the number on your own arm. For this one would have to know your cream, your amount and your valleys. No kitchen has the lamp for it, and nobody should use the sun and their own skin as the instrument.
 
 ## Change one thing
 

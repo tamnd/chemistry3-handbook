@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure e1-04-teaspoons-on-a-body from figs/E1/e1-04-teaspoons-on-a-body.py, function spoons; fig:sun-spoons -->
-<metadata id="m3-figure">{"name": "e1-04-teaspoons-on-a-body", "source": "figs/E1/e1-04-teaspoons-on-a-body.py", "function": "spoons", "labels": ["fig:sun-spoons"], "sha256": "521e0568cc479eb3435671acb280bb3b199cd8fe98ed2c8bb5808dfb8fdff214", "kind": "drawing", "alt": "A person beside two rows of teaspoons with cream. The European text of 2006 gives six teaspoons, about 36 grams, for the whole body of an average adult. The NHS gives six to eight teaspoons."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-teaspoons-on-a-body", "source": "figs/E1/e1-04-teaspoons-on-a-body.py", "function": "spoons", "labels": ["fig:sun-spoons"], "sha256": "2db18d6ccbc853937b795d51950510370adf6aeda37fb7e146e0ac7989d349e8", "kind": "drawing", "alt": "A person beside two rows of teaspoons with cream. The European text of 2006 gives six teaspoons, about 36 grams, for the whole body of an average adult. The NHS gives six to eight teaspoons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -450,36 +450,35 @@
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-30" x="87.865" y="161.882"/>
 <use xlink:href="#glyph-0-28" x="92.025" y="161.882"/>
+<use xlink:href="#glyph-0-2" x="96.184" y="161.882"/>
+<use xlink:href="#glyph-0-4" x="98.152" y="161.882"/>
+<use xlink:href="#glyph-0-4" x="102.312" y="161.882"/>
+<use xlink:href="#glyph-0-4" x="106.471" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="98.421" y="161.882"/>
-<use xlink:href="#glyph-0-4" x="102.58" y="161.882"/>
-<use xlink:href="#glyph-0-4" x="106.739" y="161.882"/>
+<use xlink:href="#glyph-0-7" x="112.867" y="161.882"/>
+<use xlink:href="#glyph-0-29" x="115.693" y="161.882"/>
+<use xlink:href="#glyph-0-33" x="118.118" y="161.882"/>
+<use xlink:href="#glyph-0-8" x="125.184" y="161.882"/>
+<use xlink:href="#glyph-0-10" x="129.183" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-7" x="113.135" y="161.882"/>
-<use xlink:href="#glyph-0-29" x="115.962" y="161.882"/>
-<use xlink:href="#glyph-0-33" x="118.386" y="161.882"/>
-<use xlink:href="#glyph-0-8" x="125.452" y="161.882"/>
-<use xlink:href="#glyph-0-10" x="129.451" y="161.882"/>
+<use xlink:href="#glyph-0-3" x="134.907" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-3" x="135.176" y="161.882"/>
+<use xlink:href="#glyph-0-33" x="141.303" y="161.882"/>
+<use xlink:href="#glyph-0-17" x="148.37" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-33" x="141.571" y="161.882"/>
-<use xlink:href="#glyph-0-17" x="148.638" y="161.882"/>
+<use xlink:href="#glyph-0-29" x="155.078" y="161.882"/>
+<use xlink:href="#glyph-0-10" x="157.503" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-29" x="155.347" y="161.882"/>
-<use xlink:href="#glyph-0-10" x="157.771" y="161.882"/>
+<use xlink:href="#glyph-0-16" x="163.227" y="161.882"/>
+<use xlink:href="#glyph-0-5" x="167.387" y="161.882"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-16" x="163.496" y="161.882"/>
-<use xlink:href="#glyph-0-5" x="167.655" y="161.882"/>
-</g>
-<g fill="#0f6868">
-<use xlink:href="#glyph-0-17" x="174.051" y="161.882"/>
-<use xlink:href="#glyph-0-31" x="178.523" y="161.882"/>
+<use xlink:href="#glyph-0-17" x="173.783" y="161.882"/>
+<use xlink:href="#glyph-0-31" x="178.255" y="161.882"/>
 </g>
 </svg>
