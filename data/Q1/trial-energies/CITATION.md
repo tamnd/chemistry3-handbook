@@ -1,6 +1,6 @@
 # Citation
 
-Computed for Chemistry 3.0 with numpy and scipy by the program `fetch.py` in this folder. Nothing was measured, and nothing was downloaded.
+Computed for Chemistry 3.0 with numpy and scipy by the program `fetch.py` in this folder. Nothing was measured, and nothing was downloaded. The energies of the matrices come from the function `eigh`, described at <https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.eigh.html>. Cite the set as "trial energies, Chemistry 3.0, data set trial-energies".
 
 ## What the numbers are
 
