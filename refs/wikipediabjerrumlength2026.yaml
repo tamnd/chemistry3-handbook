@@ -1,0 +1,11 @@
+key: wikipediabjerrumlength2026
+type: web
+title: "Bjerrum length"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Bjerrum_length
+accessed: 2026-12-23
+open: true
+note: "The distance at which the energy of two single charges is RT. Our value is computed."
+uses:
+  P4/12: "The name of the distance."

@@ -1,0 +1,6 @@
+"one strip": "một dải"
+"too much: 1/6": "thừa: 1/6"
+"two strips": "hai dải"
+"too much: 2 × 1/48 = 1/24": "thừa: 2 × 1/48 = 1/24"
+"x in strip widths, height in units of the last height": "x tính bằng bề rộng dải, độ cao tính theo độ cao cuối"
+"The curve c times x squared from 0 to one strip width, twice. On the left one straight line joins the two ends, and a red sliver between the line and the curve is too much. On the right two straight lines over strips of half the width leave two thin slivers, together a quarter of the first one.": "Đường cong c nhân x bình phương từ 0 đến một bề rộng dải, vẽ hai lần. Bên trái, một đoạn thẳng nối hai đầu mút, và mảnh màu đỏ giữa đoạn thẳng và đường cong là phần thừa. Bên phải, hai đoạn thẳng trên hai dải rộng bằng một nửa để lại hai mảnh mỏng, cộng lại bằng một phần tư mảnh kia."

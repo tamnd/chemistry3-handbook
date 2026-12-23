@@ -7,3 +7,5 @@ url: https://www1.eere.energy.gov/manufacturing/resources/aluminum/pdfs/al_theor
 accessed: 2026-12-22
 open: true
 note: The cell, its voltages at 960 C (Figure 5.7), the least energy (Section 5.3.1), the ore, and the energy of recycled metal (Section 8 and Appendix F). Numbers of 2003 for the United States.
+uses:
+  I1/07: "14.4 kWh in the cell for one kilogram of aluminium."
