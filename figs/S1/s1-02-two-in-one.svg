@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-02-two-in-one from figs/S1/s1-02-two-in-one.py, function two_in_one; fig:mat-two-in-one -->
-<metadata id="m3-figure">{"name": "s1-02-two-in-one", "source": "figs/S1/s1-02-two-in-one.py", "function": "two_in_one", "labels": ["fig:mat-two-in-one"], "sha256": "6a1aa2a813c89cc9aa92af67a7893e570f14ef980702e09e5790660899b0dec0", "kind": "drawing", "alt": "Three cards. A pan: its round part shines and is marked metal, and its handle has brown lines and is marked wood. A window: the clear middle with a frame that has brown lines. A green boot: at the top a violet edge of cloth looks out."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-two-in-one", "source": "figs/S1/s1-02-two-in-one.py", "function": "two_in_one", "labels": ["fig:mat-two-in-one"], "sha256": "1d1c4d9ecc45d4742f069932a74cc1f74300cccf945c51f2b3801da8a423175a", "kind": "drawing", "alt": "Three cards. A pan: its round part shines and is marked metal, and its handle has brown lines and is marked wood. A window: the clear middle with a frame that has brown lines. A green boot: at the top a violet edge of cloth looks out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
