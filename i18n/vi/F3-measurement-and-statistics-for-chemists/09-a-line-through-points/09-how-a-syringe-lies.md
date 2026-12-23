@@ -107,7 +107,7 @@ Một kết quả mô phỏng. Trái: mười khối lượng và đường th�
 | $u_A$, g | 0,04 | |
 | Độ phân tán $u$ của một lần bơm, g | 0,057 | |
 
-Trong mô phỏng, cả hai cái sai đều lộ ra. Độ dốc thấp hơn 0,997 là 0,021, hơn ba lần độ không đảm bảo của nó. Vậy một mililít theo vạch chứa 0,979 mL, hoặc cân chỉ thiếu hai phần trăm. Đường thẳng không phân biệt được hai điều này, vì cả hai đều nằm trong độ dốc. Một đồng xu mà bạn biết khối lượng thì phân biệt được (@sec:what-repeating-cannot-do). Hằng số nằm dưới số 0 ba độ không đảm bảo. Mỗi lần bơm thiếu $0{,}13/0{,}976 = 0{,}13$ mL.
+Trong mô phỏng, cả hai cái sai đều lộ ra. Độ dốc thấp hơn 0,997 là 0,021, hơn ba lần độ không đảm bảo của nó. Vậy một mililít theo vạch chứa 0,979 mL, hoặc số hiện của cân thấp hơn hai phần trăm. Đường thẳng không phân biệt được hai điều này, vì cả hai đều nằm trong độ dốc. Một đồng xu mà bạn biết khối lượng thì phân biệt được (@sec:what-repeating-cannot-do). Hằng số nằm dưới số 0 ba độ không đảm bảo. Mỗi lần bơm thiếu $0{,}13/0{,}976 = 0{,}13$ mL.
 
 Và bây giờ bạn sửa được ống tiêm của mình trên giấy. Nếu cần $y$ gam, hãy hút đến vạch $x = (y - A)/B$. Đây lại là @sec:reading-back.
 

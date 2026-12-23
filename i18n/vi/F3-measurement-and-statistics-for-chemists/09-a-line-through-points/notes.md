@@ -34,4 +34,4 @@ Sổ tay các phương pháp thống kê của NIST đọc miễn phí trên m�
 2. Một người bạn đo sáu điểm và bỏ một điểm ra, "vì nó sai". Bây giờ độ dốc khớp với sách. Bạn nói gì, và đáng lẽ bạn ấy phải ghi lại điều gì?
 3. Điểm cuối của một đường thẳng có lá phiếu lớn hơn điểm ở giữa. Như thế có công bằng không? Khi nào bạn muốn thay đổi điều đó?
 
-Và một thứ để cho người khác xem. Hãy vẽ năm điểm của đồng hồ lên giấy, không ghi số. Nhờ ba người đặt thước vào chỗ mà họ cho là đường thẳng tốt nhất, và đánh dấu từng câu trả lời. Rồi hỏi từng người vì sao. Hãy so các lí do ấy với lí do của 33 sinh viên của Casey (@sec:fit-three-candidates).
+Và một thứ để cho người khác xem. Hãy vẽ năm điểm của đồng hồ lên giấy, không ghi số. Nhờ ba người đặt thước vào chỗ mà họ cho là đường thẳng tốt nhất, và đánh dấu từng câu trả lời. Rồi hỏi từng người vì sao. Hãy so các lí do ấy với lí do của 33 học sinh của Casey (@sec:fit-three-candidates).

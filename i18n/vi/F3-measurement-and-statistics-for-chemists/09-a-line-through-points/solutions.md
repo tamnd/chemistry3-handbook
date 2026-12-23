@@ -33,7 +33,7 @@ reviewed_by: ""
 1. Một hình cung mở lên trên. Các điểm đi theo một đường cong, nên hãy dùng một khoảng ngắn hơn hoặc tìm một đường cong. Vì chỉ có tám điểm, trước hết hãy kiểm tra xem hình cung có lớn hơn độ phân tán của các số đọc lặp lại không.
 2. Chúng cộng lại bằng 0, nên nếu một phần dư dương thì ít nhất một phần dư khác âm.
 3. Nó bằng 0. Mười điểm ở $x = 8$ chỉ giữ độ cao của đường thẳng ở đó, tại trung bình của chúng. Điểm ở xa giữ phần còn lại, nên đường thẳng đi đúng qua nó.
-4. Máy đo có thể đã trôi trong lúc làm. Vì nồng độ tăng theo thời gian, chị không phân biệt được một đường cong với sự trôi. Đáng lẽ chị nên đo các mẫu chuẩn theo thứ tự xáo trộn, hoặc đo lại vài mẫu ở cuối.
+4. Máy đo có thể đã trôi trong lúc làm. Vì nồng độ tăng theo thời gian, bạn ấy không phân biệt được một đường cong với sự trôi. Đáng lẽ bạn ấy nên đo các mẫu chuẩn theo thứ tự xáo trộn, hoặc đo lại vài mẫu ở cuối.
 :::
 
 ::: answer chk:reading-back
@@ -142,7 +142,7 @@ Có hằng số: $(1{,}50 - 0{,}02)/0{,}250 = 5{,}92$ và $(0{,}10 - 0{,}02)/0{,
 :::
 
 ::: solution exr:fit-lever
-Hãy coi đường cũ là số 0, và các điểm là 0, 0, 0, 0 và 10. Trung bình tăng $10/5 = 2$. Độ dốc tăng bằng lá phiếu của điểm cuối nhân 10, tức $\frac{2}{10} \times 10 = 2$. Ở $x = 5$, đường thẳng đã tăng $2 + 2 \times 2 = 6$. Phần dư của năm điểm là $+2$, 0, $-2$, $-4$ và $+4$. Vậy đường thẳng chạy theo điểm sai và đi được hơn nửa đường. Trong hình của các phần dư, điểm có lỗi trông không tệ hơn điểm bên cạnh, và cả năm trông như độ phân tán thật thà. Một lỗi ở đầu một đường thẳng ngắn thì biết trốn. Ở giữa, tại $x = 3$, cùng lỗi ấy dời đường thẳng 2 và để lại phần dư 8.
+Hãy coi đường cũ là số 0, và các điểm là 0, 0, 0, 0 và 10. Trung bình tăng $10/5 = 2$. Độ dốc tăng bằng lá phiếu của điểm cuối nhân 10, tức $\frac{2}{10} \times 10 = 2$. Ở $x = 5$, đường thẳng đã tăng $2 + 2 \times 2 = 6$. Phần dư của năm điểm là $+2$, 0, $-2$, $-4$ và $+4$. Vậy đường thẳng chạy theo điểm sai và đi được hơn nửa đường. Trong hình của các phần dư, điểm có lỗi trông không tệ hơn điểm bên cạnh, và cả năm trông như độ phân tán bình thường. Một lỗi ở đầu một đường thẳng ngắn thì biết trốn. Ở giữa, tại $x = 3$, cùng lỗi ấy dời đường thẳng 2 và để lại phần dư 8.
 :::
 
 ::: answer exr:fit-two-methods

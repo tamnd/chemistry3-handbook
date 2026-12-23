@@ -66,4 +66,4 @@ Hãy gấp sách lại, và một ngày sau mới trả lời. Mục cần xem l
 3. Vì sao bạn chia cho $N - 2$, và ba điểm cho bạn biết được gì? (@sec:how-sure-is-the-slope)
 4. Bạn tìm bốn hình dạng nào trong các phần dư, và mỗi hình cho bạn biết điều gì? (@sec:look-at-what-is-left)
 5. Bạn được đo thêm mười số đọc. Khi nào bạn dành chúng cho mẫu chưa biết, và khi nào cho các mẫu chuẩn? (@sec:reading-back)
-6. Làm sao có được một đường thẳng tồi với $r^2 = 0{,}99$, và một đường thẳng thật thà với 0,67? (@sec:what-r-squared-says)
+6. Làm sao có được một đường thẳng tồi với $r^2 = 0{,}99$, và một đường thẳng trung thực với 0,67? (@sec:what-r-squared-says)
