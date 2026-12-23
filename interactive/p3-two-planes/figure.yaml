@@ -1,0 +1,43 @@
+# P3, chapter 9. The chemical potential of ice and of water as two sheets over temperature and pressure, and the cut at one pressure. The still
+# picture is figs/P3/p3-09-two-planes-cross.py. Numbers: 22.0 J/(mol K) for the entropy of melting, 19.65 and 18.02 cm³/mol for the volumes. The
+# sheets are flat here, and their distance from each other is drawn too large.
+inputs:
+  - key: p
+    label: {en: "Pressure (bar)", vi: "Áp suất (bar)"}
+    min: 1
+    max: 400
+    step: 1
+    start: 200
+readout:
+  - key: Tm
+    label: {en: "The two are equal at", vi: "Hai bên bằng nhau ở"}
+    unit: "°C"
+    digits: 2
+  - key: ice
+    label: {en: "Ice went up by", vi: "Nước đá tăng thêm"}
+    unit: "J/mol"
+    digits: 0
+  - key: water
+    label: {en: "Water went up by", vi: "Nước lỏng tăng thêm"}
+    unit: "J/mol"
+    digits: 0
+say:
+  start:
+    en: "At 1 bar the two lines of the cut cross at 0 °C. Slide the pressure up and look at the crossing."
+    vi: "Ở 1 bar hai đường của lát cắt gặp nhau ở 0 °C. Hãy kéo áp suất lên và nhìn chỗ gặp nhau."
+  little:
+    en: "Both sheets went up, and ice went up more, for a mole of ice has more room. The crossing moved to the cold side, by less than 1 °C."
+    vi: "Cả hai tấm đều đi lên, và nước đá lên nhiều hơn, vì một mol nước đá chiếm nhiều chỗ hơn. Chỗ gặp nhau dời về phía lạnh, chưa đến 1 °C."
+  more:
+    en: "The crossing is more than 1 °C on the cold side. Its shadow on the floor is one point of the border between ice and water."
+    vi: "Chỗ gặp nhau đã dời hơn 1 °C về phía lạnh. Bóng của nó trên sàn là một điểm của đường biên giữa nước đá và nước lỏng."
+# computed again in Python: -0.163 (p - 1)/22.0, 1.965 (p - 1) and 1.802 (p - 1)
+checks:
+  - in: {p: 1}
+    out: {Tm: -0.0, ice: 0.0, water: 0.0, say: start}
+  - in: {p: 100}
+    out: {Tm: -0.7335, ice: 194.535, water: 178.398, say: little}
+  - in: {p: 200}
+    out: {Tm: -1.4744090909090912, ice: 391.035, water: 358.598, say: more}
+  - in: {p: 400}
+    out: {Tm: -2.956227272727273, ice: 784.035, water: 718.998, say: more}
