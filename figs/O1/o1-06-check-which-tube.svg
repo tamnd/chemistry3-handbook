@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-06-check-which-tube from figs/O1/o1-06-check-which-tube.py, function four; fig:mir-check-tubes -->
-<metadata id="m3-figure">{"name": "o1-06-check-which-tube", "source": "figs/O1/o1-06-check-which-tube.py", "function": "four", "labels": ["fig:mir-check-tubes"], "sha256": "7a3b3aab6e8dfd63966e6442a1c6b53d2b0623649481e9b9f962c362f3ffa15c", "kind": "apparatus", "alt": "Four tubes with sugar water. Tube 1: 10 cm, 0.10 g in each mL. Tube 2: 20 cm, 0.10 g/mL. Tube 3: 10 cm, 0.25 g/mL. Tube 4: 5 cm, 0.15 g/mL."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-check-which-tube", "source": "figs/O1/o1-06-check-which-tube.py", "function": "four", "labels": ["fig:mir-check-tubes"], "sha256": "893bf2ef8f9862dcbd5c9c5d7717c8c3211c9d2f33c37fb3acc10a01fe670f7d", "kind": "apparatus", "alt": "Four tubes with sugar water. Tube 1: 10 cm, 0.10 g in each mL. Tube 2: 20 cm, 0.10 g/mL. Tube 3: 10 cm, 0.25 g/mL. Tube 4: 5 cm, 0.15 g/mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

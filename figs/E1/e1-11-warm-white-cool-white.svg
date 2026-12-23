@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-11-warm-white-cool-white from figs/E1/e1-11-warm-white-cool-white.py, function warm_cool; fig:led-warm-white-cool-white -->
-<metadata id="m3-figure">{"name": "e1-11-warm-white-cool-white", "source": "figs/E1/e1-11-warm-white-cool-white.py", "function": "warm_cool", "labels": ["fig:led-warm-white-cool-white"], "sha256": "2054acc06933533d0299228a9ececc04d422ec69848c0c0b8b935c470aa006dd", "kind": "spectrum", "alt": "Two halves. Left, warm white: a blue chip under a thick yellow layer with many grains, and a curve with a low blue peak and a high hill in the yellow and red. Right, cool white: the same chip under a thin layer with few grains, and a curve with a high blue peak and a low hill."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-warm-white-cool-white", "source": "figs/E1/e1-11-warm-white-cool-white.py", "function": "warm_cool", "labels": ["fig:led-warm-white-cool-white"], "sha256": "9054465acdbd52812e50008fea5fe1ad6f42ae52abfba15ed08e3132a62b6f0a", "kind": "spectrum", "alt": "Two halves. Left, warm white: a blue chip under a thick yellow layer with many grains, and a curve with a low blue peak and a high hill in the yellow and red. Right, cool white: the same chip under a thin layer with few grains, and a curve with a high blue peak and a low hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

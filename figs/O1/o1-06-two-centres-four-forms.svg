@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure o1-06-two-centres-four-forms from figs/O1/o1-06-two-centres-four-forms.py, function four; fig:mir-four-forms -->
-<metadata id="m3-figure">{"name": "o1-06-two-centres-four-forms", "source": "figs/O1/o1-06-two-centres-four-forms.py", "function": "four", "labels": ["fig:mir-four-forms"], "sha256": "5203bffd91496e187b0d4f199d48728aef65fcdf4d32414c9b0ff9007f6d0bc3", "kind": "structure", "alt": "Four drawings of 2-bromo-3-chlorobutane with wedges at both centres: (2R,3R), (2R,3S), (2S,3R) and (2S,3S)."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-two-centres-four-forms", "source": "figs/O1/o1-06-two-centres-four-forms.py", "function": "four", "labels": ["fig:mir-four-forms"], "sha256": "52891f8550298d015ad6024507ba3a9206689dfb833ed86fef3f4dc1000b4241", "kind": "structure", "alt": "Four drawings of 2-bromo-3-chlorobutane with wedges at both centres: (2R,3R), (2R,3S), (2S,3R) and (2S,3S)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
