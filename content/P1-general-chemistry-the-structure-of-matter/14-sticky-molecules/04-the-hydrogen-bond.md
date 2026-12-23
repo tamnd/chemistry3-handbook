@@ -14,7 +14,7 @@ Boiling points of the compounds with hydrogen in groups 14 to 17 [@rossini1952].
 
 ::: example ex:sti-water-line (A line, and how far it misses)
 For the water column, let $n$ be the number of the period. The three points lie at $n = 3$, 4 and 5. Their mean is $(-60.3 - 41.3 - 2.3)/3 = -34.6$ °C, and it belongs to $n = 4$. The line rises by $(-2.3 + 60.3)/2 = 29.0$ degrees with each period. For $n = 2$ go back two steps:
-$$ -34.6 - 2\times 29.0 = -92.6. $$
+$$ -\qty{34.6}{} - 2\times \qty{29.0}{} = -\qty{92.6}{}. $$
 Without rounding on the way it is $-92.7$ °C. Water boils 193 degrees above this line. The same sum for the other groups gives 132 degrees for $\ce{HF}$ and 93 for $\ce{NH3}$. Methane does not lie above its line. It is 18 degrees below.
 :::
 

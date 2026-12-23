@@ -15,7 +15,7 @@ FOUND = (("metal", "a shared pool", "copper"), ("ions", "opposite charges", "sal
             "leads down to molecules, as ice. No leads to a net of shared pairs, as quartz.")
 def four_solids_table(c):
     c.fixed = 1.0                                       # one unit is 1 cm
-    w, gap = 2.7, 0.7
+    w, gap = 2.7, 0.82
     for k, (name, glue, example) in enumerate(FOUND):
         x = k * (w + gap)
         c.rounded_rect(x, 0, x + w, 1.75, 0.12, fill=tint(PULL, 0.85), width=0.8)
@@ -35,4 +35,4 @@ def four_solids_table(c):
     c.path([(2 * (w + gap) + w, 3.65), (x, 3.65)], width=1.4)
     c.arrow((x, 3.65), (x, 1.75), width=1.4)
     c.text((x - 0.9, 3.75), "no", pos="above")
-    c.view(-0.05, 12.95, -0.1, 4.4)
+    c.view(-0.05, 13.31, -0.1, 4.4)
