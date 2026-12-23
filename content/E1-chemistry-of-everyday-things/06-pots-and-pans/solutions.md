@@ -132,7 +132,7 @@ The heat pulls water molecules away from each other: $\ce{H2O(l) -> H2O(g)}$.
 (a) $\qty{10}{m^2} = \qty{100000}{cm^2}$, and $\qty{15}{\micro m} = \qty{0.0015}{cm}$. The volume is 150 cm³, and the mass is $150 \times \qty{2.70}{g} = \qty{405}{g}$.
 
 (b) The foil has two sides, so the skin covers 200,000 cm². Its height is \qty{4e-7}{cm}, and
-$$ 200{,}000 \times 4 \times 10^{-7} \times \qty{4}{g} = \qty{0.32}{g}. $$
+$$ \qty{200000}{cm^2} \times \qty{4e-7}{cm} \times \qty{4}{g/cm^3} = \qty{0.32}{g}. $$
 
 (c) Two skins make 8 nm, and the foil has 15,000 nm. That is one part in 1875. In @ex:pan-oxide the floor of the pan was 750,000 times as thick as its one skin. The thinner the metal, the larger the part that is not metal any more.
 :::
@@ -211,7 +211,7 @@ For (b), bring erf to one side: $\operatorname{erf}(z) = (150 - 84)/140$. Then l
 (b) $\operatorname{erf}(z) = 66/140 = 0.471$. This lies between 0.428 and 0.521, at $0.043/0.093 = 0.46$ of the way. So $z = 0.4 + 0.46 \times 0.1 = 0.446$.
 
 (c) From $z = d/(2\sqrt{\alpha t})$ comes $\sqrt{\alpha t} = d/(2z)$, and squaring gives $t = d^2/(4\alpha z^2)$. With $d = \qty{1e-4}{m}$:
-$$ t = \frac{(\qty{1e-4}{m})^2}{4 \times \qty{1.4e-7}{m^2/s} \times 0.446^2} = \qty{0.09}{s}. $$
+$$ t = \frac{(\qty{1e-4}{m})^2}{4 \times \qty{1.4e-7}{m^2/s} \times \qty{0.446}{}^2} = \qty{0.09}{s}. $$
 This is the value of @ex:pan-first-layer.
 
 (d) Ten times the height takes a hundred times as long, 9 s. For 1 cm it would be 15 minutes. So the lower side of a thick egg is brown before its upper side is firm, if the pan stays that hot. A low heat gives the upper side its time, and a lid helps from above.

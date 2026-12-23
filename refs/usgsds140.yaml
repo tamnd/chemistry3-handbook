@@ -1,0 +1,11 @@
+key: usgsds140
+type: web
+title: "Historical Statistics for Mineral and Material Commodities in the United States"
+publisher: U.S. Geological Survey
+year: 2026
+url: https://pubs.usgs.gov/publication/ds140
+accessed: 2026-12-23
+open: true
+note: "Data Series 140. The rows for mercury were read from an open copy of its tables, github.com/datasets/us-mineral-statistics."
+uses:
+  I1/13: "Mercury from the mines of the world, 1900 to 2022."
