@@ -51,7 +51,7 @@ The largest gap between the best curve of order one and the truth, against the p
 :::
 
 ::: figure fig:fad-follow-longer {fig=p4-02-follow-longer width=1 interactive=follow-longer}
-The same points with the best curves of order one and order two. Move the end of the run. On the left both curves go through all points. When do you begin to believe one of them?
+The same invented points with the best curves of order one and order two. Move the end of the run. On the left both curves go through all points. When do you begin to believe one of them?
 :::
 
 So an answer such as "order one, by a run to 40 percent" is no answer. It is a wish. Before you stop a run, ask which other law you want to rule out, and go on until it *must* show. Two half-lives, or 75 percent, are a good habit. Chapter 3 shows how to look at the points when they do not all lie on the curve.

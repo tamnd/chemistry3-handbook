@@ -63,7 +63,7 @@ The order against the concentration, in units of $K_\mathrm{M}$. At a concentrat
 A drug at a high dose can behave in this way: twice the amount stays more than twice as long. That is a good reason to read the paper in the box and to ask a doctor or a pharmacist, and never to work out a dose from a law. All numbers in this chapter that sound like medicine are invented.
 
 ::: figure fig:fad-busy-enzyme {fig=p4-02-busy-enzyme width=1}
-A substance in the blood with an enzyme that is full (left), and one with an enzyme that has much room (right), each from a start and from twice the start. On the left, twice the amount needs nearly twice the time. On the right, it needs one half-life more. Invented numbers.
+A substance in the blood with an enzyme that is full (left), and one with an enzyme that has much room (right), each from a start and from twice the start. On the left, twice the amount needs a little more than twice the time. On the right, it needs one half-life more. Invented numbers.
 :::
 
 ## Two reasons for a zero {#sec:fad-two-zeros}

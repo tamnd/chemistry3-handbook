@@ -25,23 +25,23 @@ Water runs out of a small hole in a plastic bottle, and a phone films the level 
 - **Not for drinking.** Nobody drinks from this bottle, not now and not later.
 - **Safety glasses:** the adult puts them on before the pin goes in. Water from the tap needs none.
 - **Under 14 years:** an adult stays with you. No child under six years and no animal is in the room.
-- When you are done, pour the water down the sink or give it to the plants. The bottle goes to the recycling.
+- **A small child can drown in a few centimetres of water.** Somebody stays with the basin as long as there is water in it, also while the phone films. After the last run pour the water away at once, down the sink or on the plants. The bottle goes to the recycling.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
-**On the table.** You need an empty bottle of 1.5 litres with a smooth, straight side. You need sticky tape, a ruler, a pen that writes on tape and a phone, and a jug with water that stood in the room for an hour. You also need a sink or a wide basin that holds two litres and is longer than 25 cm, because the jet flies up to 15 cm.
+**On the table.** You need an empty bottle of 1.5 litres with a smooth, straight side. You need sticky tape, a ruler, a pen that writes on tape and a phone, and a plastic jug with water that stood in the room for an hour. You also need a sink or a wide basin that holds two litres and is longer than 25 cm, because the jet flies up to 15 cm.
 
-**Before the lab.** The adult makes one hole, about 3 cm above the foot, where the side is straight. Then the adult dries the place and puts a piece of tape over the hole. Put a long strip of tape beside the hole, from bottom to top. Mark the height of the hole with 0, and then every centimetre up to 16. If your bottle has no straight side up to 16 cm, take the height that you have, and use a start, its half and its quarter. @fig:fad-lab-bottle-setting shows the marks.
+**Before the lab.** The adult makes one hole, about 3 cm above the foot, where the side is straight. Then the adult dries the place and puts a piece of tape over the hole. Put a long strip of tape on the side of the bottle, a quarter of the way round from the hole, from bottom to top. Mark the height of the hole with 0, and then every centimetre up to 16. If your bottle has no straight side up to 16 cm, take the height that you have, and use a start, its half and its quarter. @fig:fad-lab-bottle-setting shows the marks.
 
 ::: figure fig:fad-lab-bottle-setting {fig=p4-02-lab-bottle-setting width=0.9}
-The bottle in the basin. The marks count from the hole and not from the foot. The camera stands at the height of the marks in the middle. A drawing.
+The bottle in the basin. The marks count from the hole and not from the foot. The camera is at the height of the marks in the middle. It is drawn at one end here, but in the lab it stands in front of the long side of the basin and looks at the marks.
 :::
 
 **The first run.**
 
 1. The bottle stands in the basin, upright, and its hole looks along the long side. The tape covers the hole. The water goes in up to 1 cm above the mark 16. The cap is off.
-2. The phone films the marks, with a clock in the picture or with the time of the film.
+2. The phone stands in front of the long side of the basin and films the marks, with a clock in the picture or with the time of the film.
 3. Pull the tape off the hole. The water runs.
 4. Second zero is the moment when the level passes the mark 16. Write down the time at each mark down to 4. Read the lower edge of the curved surface, always in the same way.
 5. Do not touch the bottle until the level has passed the mark 4. With a hole of 1 to 1.5 mm this takes between 10 and 20 minutes.
@@ -97,7 +97,7 @@ Try it: draw $\sqrt{h - 1.6}$ against the time. The rest of the line falls from 
 
 These are the causes that we expect. No reader has sent a result yet.
 
-- **The water does not run, or it only drips.** The hole is too small or has a rag of plastic in it. Pour the water out, dry the bottle, and the adult pushes the pin through the same hole once more, in the same way as the first time.
+- **The water does not run, or it only drips.** The hole is too small or has a rag of plastic in it. Pour the water out, dry the bottle, and the adult pushes the pin through the same hole once more, in the same way as the first time. The adult counts the pins again.
 - **The jet stops and starts.** The cap is on, or air bubbles sit at the hole. Take the cap off.
 - **The jet runs down the side of the bottle.** The skin holds it. The level still counts. If it bothers you, begin higher.
 - **The curve has a kink.** The side of the bottle is not straight there. Only marks where the bottle has the same width count. Leave the others out, and say so.

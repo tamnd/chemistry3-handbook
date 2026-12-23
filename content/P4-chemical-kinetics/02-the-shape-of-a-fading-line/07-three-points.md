@@ -10,7 +10,7 @@ How much can three points tell? The dye of @sec:fad-dye fades faster with more h
 
 ::: lab lab:fad-three-points (Three points and two laws) {kind=data data=crystal-violet-2020}
 
-All the work here is with numbers. Do not get the dye or the hydroxide for it: the dye is harmful, and the hydroxide burns eyes.
+All the work here is with numbers. Do not get the dye or the hydroxide for it: the dye is harmful, and the hydroxide burns skin and eyes.
 
 **The constants** [@salahudeen2020, Table 1]. The dye had $\qty{2.6e-5}{mol/L}$ at the start in each run.
 
@@ -59,7 +59,7 @@ Most people reach for the strongest solution first. But look at the last column.
 How far the two laws are apart, in percent, against the hydroxide. Between the measured points they agree within 2 percent. On both sides they part. The grey region has half-lives under a minute, too fast for a reading each 30 seconds.
 :::
 
-And there is one question that costs nothing. What do the two laws say for *no* hydroxide? The power says that the dye keeps its colour. The line says that half of it is gone in 11 minutes. You could put the dye in water, and wait. The paper does not say that anybody did.
+And there is one question that costs little. What do the two laws say for *no* hydroxide? The power says that the dye keeps its colour. The line says that half of it is gone in 11 minutes. Somebody with a laboratory could put the dye in water, and wait. The paper does not say that anybody did.
 
 - **The cold runs.** The two points give $k' = 0.063 + 5.25\,[\ce{OH-}]_0$. The slope is half of the slope at 21 °C, as you expect of a reaction in the cold. And the foot? It is 0.063, the same as in the warm water! If the foot were a reaction of its own, the cold should slow it down as well. So perhaps the foot is no reaction. It may belong to the instrument or to the mixing, or the true law is a curve that only looks like a line here. Two points at 6 °C cannot say which.
 

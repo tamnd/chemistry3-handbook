@@ -6,8 +6,8 @@ Four curves lie on the desk. Somebody forgot to write the names on them. All of 
 
 You know what they are, because the list lies beside them. One is a substance in the blood that an enzyme takes apart. One is a gas whose molecules break up by themselves. One is a substance whose molecules must meet in pairs. And one is no chemistry at all: it is the height of the water in a bottle with a hole.
 
-::: figure fig:fad-opening-four-curves {fig=p4-02-opening-four-curves width=1}
-Four curves with one start and one half-life. A sheet of paper hides everything after ten ticks. Computed.
+::: figure fig:fad-opening-four-curves {fig=p4-02-opening-four-curves width=1 interactive=pull-the-paper}
+Four curves with one start and one half-life. A sheet of paper hides everything after ten ticks. Computed. On the web page you can pull the sheet to the right.
 :::
 
 Which is which? Take a minute, and do not read on.

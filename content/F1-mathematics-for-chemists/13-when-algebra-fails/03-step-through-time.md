@@ -121,7 +121,7 @@ The walk does not care how many boxes there are, or how strange the rules are. T
 How good must a computed number be? Better than the measured one, and there is no need for more. @fig:num-n2o5-steps puts our steps beside the run of 1921.
 
 ::: figure fig:num-n2o5-steps {fig=f1-13-n2o5-steps width=1}
-Nitrogen pentoxide at 55 °C. Large points: measured, as a pressure in mmHg (mm of mercury, an old unit of pressure). Black: the formula. Small points: steps of 2 minutes from the measured value at 4 minutes. Data: [@daniels1921], run 26.
+Nitrogen pentoxide at 55 °C. Large points: the experiment, read from the curve through the readings, as a pressure in mmHg (mm of mercury, an old unit of pressure). Black: the formula. Small points: steps of 2 minutes from the value of the experiment at 4 minutes. Data: [@daniels1921], run 26.
 :::
 
 At 14 minutes 94.9 mmHg of pentoxide were left. The formula says 96.1 and the steps say 87.6. The two chemists read their pressure to about 1 mmHg. So the formula agrees with the experiment about as well as one can ask, and our steps of 2 minutes do not. If you did not know better, you might blame the experiment, or the rate law. The guilty one is the step.
