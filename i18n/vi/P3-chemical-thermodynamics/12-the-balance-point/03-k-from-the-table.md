@@ -134,7 +134,7 @@ Một hằng số không có phương trình của nó giống như một cái g
 
 ::: check chk:k-from-the-table
 1. @fig:ext-check-factor cho thấy $\ln K$ của hai phản ứng ở 25 °C trên một trục. $\Delta G^\circ$ của chúng khác nhau bao nhiêu?
-2. Khi cân bằng, số nào trong các số này bằng không: $\Delta G$, $\Delta G^\circ$, $\ln Q_\mathrm{r}$, $\ln(Q_\mathrm{r}/K)$?
+2. Khi cân bằng, số nào trong các số này bằng 0: $\Delta G$, $\Delta G^\circ$, $\ln Q_\mathrm{r}$, $\ln(Q_\mathrm{r}/K)$?
 3. Với $\ce{CO2 + H2 <=> CO + H2O}$ ở 1000 K, $\Delta G^\circ$ và $K$ bằng bao nhiêu?
 4. Ở 1100 K, $\Delta G^\circ$ của phản ứng khí than ướt là +0,11 kJ/mol. Có người kết luận rằng trên 1097 K, $\ce{CO}$ và hơi nước không phản ứng. Bạn trả lời thế nào?
 :::

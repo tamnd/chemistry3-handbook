@@ -47,7 +47,7 @@ Hãy tự làm phần của bạn trước.
 | 0,9 | 4,500 | −0,806 | +3,694 |
 | 1 | 5,000 | 0 | +5,000 |
 
-**Sợi dây.** Bạn cần năm giá trị, từ 0,1 đến 0,5. Nhìn từ hai đầu, sợi dây giống nhau, vì $x$ và $1-x$ đổi chỗ cho nhau. Hai đầu bằng 0 vì $x\ln x$ tiến đến không cùng với $x$: số phân tử ít đi một triệu lần thì thắng một logarit chỉ thấp hơn 14.
+**Sợi dây.** Bạn cần năm giá trị, từ 0,1 đến 0,5. Nhìn từ hai đầu, sợi dây giống nhau, vì $x$ và $1-x$ đổi chỗ cho nhau. Hai đầu bằng 0 vì $x\ln x$ tiến đến 0 cùng với $x$: số phân tử ít đi một triệu lần thì thắng một logarit chỉ thấp hơn 14.
 
 **Điểm thấp nhất.** Ở 0,05 tổng là −0,242, và ở 0,15 là −0,298. Với 0,12 bạn được −0,310, với 0,11 và 0,13 là −0,309 và −0,308. Vậy vị trí là 0,12, hơn kém 0,01. Công thức nói 0,117. Đáy thung lũng phẳng, và vì thế hình vẽ cho độ cao của nó rất tốt nhưng cho vị trí của nó thì kém.
 

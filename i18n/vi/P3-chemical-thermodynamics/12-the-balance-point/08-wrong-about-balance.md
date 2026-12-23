@@ -37,7 +37,7 @@ Cốc nước có gas khi cân bằng, đếm theo ba cách. Các lượng chấ
 ## Vòng tròn nhỏ
 
 ::: misconception mis:ext-standard-is-now (Giá trị trong bảng là của hỗn hợp của tôi)
-*"$\Delta G$ là −3,0 kJ/mol ở 1000 K, tôi đã tra bảng."* Cái bạn tra được là $\Delta G^\circ$. Nó đúng khi mỗi khí trong bốn khí đều ở 1 bar, và hiếm có hỗn hợp nào như thế. Hỗn hợp của bạn có $\Delta G$ riêng của nó, và số ấy thay đổi trong lúc phản ứng chạy, từ âm vô cùng ở đầu con đường đến không khi cân bằng (@sec:ext-road). @fig:ext-misconception-standard-is-now đặt hai số cạnh nhau.
+*"$\Delta G$ là −3,0 kJ/mol ở 1000 K, tôi đã tra bảng."* Cái bạn tra được là $\Delta G^\circ$. Nó đúng khi mỗi khí trong bốn khí đều ở 1 bar, và hiếm có hỗn hợp nào như thế. Hỗn hợp của bạn có $\Delta G$ riêng của nó, và số ấy thay đổi trong lúc phản ứng chạy, từ âm vô cùng ở đầu con đường đến 0 khi cân bằng (@sec:ext-road). @fig:ext-misconception-standard-is-now đặt hai số cạnh nhau.
 :::
 
 ::: figure fig:ext-misconception-standard-is-now {fig=p3-12-misconception-standard-is-now width=1}
