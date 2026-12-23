@@ -1,0 +1,34 @@
+# P4, chapter 14. The reader chooses how little of the helper B is there at the start of A + B -> 2B. The still picture is
+# figs/P4/p4-14-seed-the-start.py: one part in a hundred.
+inputs:
+  - key: n
+    label: {en: "B at the start: 1 part in 10<sup>n</sup>, <var>n</var>", vi: "B lúc đầu: 1 phần trong 10<sup>n</sup>, <var>n</var>"}
+    min: 1
+    max: 6
+    step: 0.5
+    start: 2
+readout:
+  - key: ts
+    label: {en: "Steepest moment, in 1/(<var>k</var> <var>a</var>₀)", vi: "Lúc dốc nhất, theo 1/(<var>k</var> <var>a</var>₀)"}
+    digits: 1
+  - key: four
+    label: {en: "Reacted at the time 4 (percent)", vi: "Đã phản ứng ở thời điểm 4 (phần trăm)"}
+    digits: 1
+say:
+  soon:
+    en: "Much helper: the steep part comes at once."
+    vi: "Nhiều chất tự giúp: đoạn dốc đến ngay."
+  wait:
+    en: "A wait, and then the same steep part as before."
+    vi: "Phải chờ, rồi vẫn là đoạn dốc như trước."
+  dead:
+    en: "It looks dead for a long time. The steep part still comes."
+    vi: "Trông như không có gì trong một lúc lâu. Đoạn dốc rồi vẫn đến."
+# The numbers come from the formulas of the chapter, computed in Python.
+checks:
+  - in: {n: 1}
+    out: {ts: 2.0932591754491323, four: 87.97168341801246, say: soon}
+  - in: {n: 3}
+    out: {ts: 6.90085442455758, four: 5.10202063692288, say: wait}
+  - in: {n: 5}
+    out: {ts: 11.51281033686686, four: 0.05357108401202519, say: dead}

@@ -1,0 +1,14 @@
+helper,concentration_mol_per_L,k_log10_per_min,k_computed_log10_per_min,who
+OH,2.2e-06,0.0326,0.0310,Osaka
+OH,3.3e-06,0.0382,0.0418,Osaka
+OH,3.1e-06,0.0446,0.0398,Osaka
+OH,4.4e-06,0.0494,0.0486,Osaka
+OH,5.5e-06,0.0640,0.0632,Osaka
+OH,6.6e-06,0.0705,0.0739,Osaka
+water,1.2e-07,0.0106,0.0108,Hudson
+H,0.001,0.0098,0.0099,Hudson
+H,0.005,0.0112,0.0109,Hudson
+H,0.01,0.0121,0.0122,Hudson
+H,0.03,0.0169,0.0173,Hudson
+H,0.06,0.0253,0.0250,Hudson
+H,0.1,0.0354,0.0354,Hudson

@@ -1,0 +1,14 @@
+key: boothroyd1996
+type: article
+authors: [Arnold I. Boothroyd, William J. Keogh, Peter G. Martin, Michael R. Peterson]
+title: "A refined H3 potential energy surface"
+journal: "The Journal of Chemical Physics"
+volume: 104
+number: 18
+year: 1996
+pages: 7139-7152
+doi: 10.1063/1.471430
+open: false
+note: "The energy of three hydrogen atoms for each arrangement, as one formula fitted to thousands of computed points. We read a part of the preprint."
+uses:
+  P4/08: "The height of the pass of H3, 9.61 kcal/mol, from the preprint."
