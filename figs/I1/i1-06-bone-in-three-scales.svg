@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-06-bone-in-three-scales from figs/I1/i1-06-shell-and-bone.py, function scales; fig:ear-bone-scales -->
-<metadata id="m3-figure">{"name": "i1-06-bone-in-three-scales", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "scales", "labels": ["fig:ear-bone-scales"], "sha256": "7cfd658b9df63fa0472335744e83e27fb1f29692e20282800e103aa87513d71f", "kind": "drawing", "alt": "Three pictures joined by lines. First a whole long bone. Then long wavy fibres of protein with small flat plates of mineral between them. Then a lattice of calcium ions, phosphate ions and hydroxide ions in one plate."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-bone-in-three-scales", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "scales", "labels": ["fig:ear-bone-scales"], "sha256": "1f0970a68427ef129444be1259757c80a893d421d33c0a109c1e47d3478addeb", "kind": "drawing", "alt": "Three pictures joined by lines. First a whole long bone. Then long wavy fibres of protein with small flat plates of mineral between them. Then a lattice of calcium ions, phosphate ions and hydroxide ions in one plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

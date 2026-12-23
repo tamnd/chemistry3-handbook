@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.42pt" height="136.87pt" viewBox="0 0 327.42 136.87">
 <!-- figure i1-06-check-bone-formula from figs/I1/i1-06-shell-and-bone.py, function gaps; fig:ear-check-bone -->
-<metadata id="m3-figure">{"name": "i1-06-check-bone-formula", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "gaps", "labels": ["fig:ear-check-bone"], "sha256": "7cfd658b9df63fa0472335744e83e27fb1f29692e20282800e103aa87513d71f", "kind": "drawing", "alt": "A table with gaps. Calcium: 10 in the box, charge open. Phosphate: number open, charge 18 minus. Hydroxide: 2 in the box, charge open. Sum of the charges open. Mass of one mole of the box open."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-check-bone-formula", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "gaps", "labels": ["fig:ear-check-bone"], "sha256": "1f0970a68427ef129444be1259757c80a893d421d33c0a109c1e47d3478addeb", "kind": "drawing", "alt": "A table with gaps. Calcium: 10 in the box, charge open. Phosphate: number open, charge 18 minus. Hydroxide: 2 in the box, charge open. Sum of the charges open. Mass of one mole of the box open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

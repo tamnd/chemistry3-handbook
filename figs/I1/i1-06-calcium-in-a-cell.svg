@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-06-calcium-in-a-cell from figs/I1/i1-06-shell-and-bone.py, function cell; fig:ear-cell -->
-<metadata id="m3-figure">{"name": "i1-06-calcium-in-a-cell", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "cell", "labels": ["fig:ear-cell"], "sha256": "7cfd658b9df63fa0472335744e83e27fb1f29692e20282800e103aa87513d71f", "kind": "mechanism", "alt": "A wall with the outside above it and the inside of a cell below. Many calcium ions outside, and two inside. A pump pushes a calcium ion out against the crowd and takes energy. A closed gate beside it, and an open gate through which many calcium ions stream in."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-calcium-in-a-cell", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "cell", "labels": ["fig:ear-cell"], "sha256": "1f0970a68427ef129444be1259757c80a893d421d33c0a109c1e47d3478addeb", "kind": "mechanism", "alt": "A wall with the outside above it and the inside of a cell below. Many calcium ions outside, and two inside. A pump pushes a calcium ion out against the crowd and takes energy. A closed gate beside it, and an open gate through which many calcium ions stream in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

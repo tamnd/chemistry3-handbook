@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.16pt" height="216.87pt" viewBox="0 0 367.16 216.87">
 <!-- figure i1-06-tooth-and-ph from figs/I1/i1-06-shell-and-bone.py, function tooth; fig:ear-tooth-ph -->
-<metadata id="m3-figure">{"name": "i1-06-tooth-and-ph", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "tooth", "labels": ["fig:ear-tooth-ph"], "sha256": "7cfd658b9df63fa0472335744e83e27fb1f29692e20282800e103aa87513d71f", "kind": "graph", "alt": "Calcium in the water on a scale of powers of ten over the pH from 4 to 8.3. The line of apatite falls from 19.5 mmol/L at pH 4 to 0.06 at pH 7 and 0.01 at pH 8. The line of calcite in open air is steeper and lies far higher: 168 at pH 7 and 1.7 at pH 8. Two measured points lie close to the line of apatite."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-tooth-and-ph", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "tooth", "labels": ["fig:ear-tooth-ph"], "sha256": "1f0970a68427ef129444be1259757c80a893d421d33c0a109c1e47d3478addeb", "kind": "graph", "alt": "Calcium in the water on a scale of powers of ten over the pH from 4 to 8.3. The line of apatite falls from 19.5 mmol/L at pH 4 to 0.06 at pH 7 and 0.01 at pH 8. The line of calcite in open air is steeper and lies far higher: 168 at pH 7 and 1.7 at pH 8. Two measured points lie close to the line of apatite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

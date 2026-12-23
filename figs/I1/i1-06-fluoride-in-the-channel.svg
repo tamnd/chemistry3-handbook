@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-06-fluoride-in-the-channel from figs/I1/i1-06-shell-and-bone.py, function fluoride; fig:ear-fluoride -->
-<metadata id="m3-figure">{"name": "i1-06-fluoride-in-the-channel", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "fluoride", "labels": ["fig:ear-fluoride"], "sha256": "7cfd658b9df63fa0472335744e83e27fb1f29692e20282800e103aa87513d71f", "kind": "energy-profile", "alt": "Left a step of 62.9 kJ/mol down from hydroxyapatite and fluoride in water to fluorapatite and hydroxide in water. Right two triangles of calcium ions: the fluoride ion lies in the plane of the first, and the hydroxide ion stands beside the plane of the second, with its hydrogen pointing away."}</metadata>
+<metadata id="m3-figure">{"name": "i1-06-fluoride-in-the-channel", "source": "figs/I1/i1-06-shell-and-bone.py", "function": "fluoride", "labels": ["fig:ear-fluoride"], "sha256": "1f0970a68427ef129444be1259757c80a893d421d33c0a109c1e47d3478addeb", "kind": "energy-profile", "alt": "Left a step of 62.9 kJ/mol down from hydroxyapatite and fluoride in water to fluorapatite and hydroxide in water. Right two triangles of calcium ions: the fluoride ion lies in the plane of the first, and the hydroxide ion stands beside the plane of the second, with its hydrogen pointing away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
