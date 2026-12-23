@@ -23,7 +23,7 @@ readout:
 say:
   blind:
     en: "The scale shows 0.0 g. It does not see so few grains, and the bag can have any number above {low}."
-    vi: "Cân chỉ 0,0 g. Ít hạt như vậy thì cân không thấy được, và túi có thể có bất kỳ số hạt nào trên {low}."
+    vi: "Cân chỉ 0,0 g. Ít hạt như vậy thì cân không thấy được, và túi có thể có bất kì số hạt nào trên {low}."
   wide:
     en: "The scale sees the grains, but its step is large beside {shown} g. The band is wide."
     vi: "Cân đã thấy các hạt, nhưng bước của cân lớn so với {shown} g. Dải số hạt còn rộng."

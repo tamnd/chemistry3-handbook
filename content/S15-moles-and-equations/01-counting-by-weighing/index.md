@@ -12,7 +12,7 @@ Now think about how you could find out. You could count. With one grain each sec
 
 It needs the three things in @fig:gra-bag-and-spoon. Somebody has counted 100 grains, and no more. The scale shows 2.0 g for them. Look at the picture until you see how to go on.
 
-Chemists live from this trick. The particles in a drop of water are far too many to count, and each one is far too small to see. But a drop has a mass, and a scale can show it. This chapter teaches the trick with things that you can hold: rice, coins, beans and foil. In the next chapter the same trick counts atoms.
+Chemists live by this trick. The particles in a drop of water are far too many to count, and each one is far too small to see. But a drop has a mass, and a scale can show it. This chapter teaches the trick with things that you can hold: rice, coins, beans and foil. In the next chapter the same trick counts atoms.
 
 ## Goals
 

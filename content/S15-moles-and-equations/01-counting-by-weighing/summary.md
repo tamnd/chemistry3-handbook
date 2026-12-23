@@ -27,5 +27,7 @@ Three questions for one scale: how many, as many as, and how thick.
 | $m_1$ | the mass of one | 0.020 g |
 | $V$ | the volume | 0.16 cm³ |
 | $\rho$ | the density, mass divided by volume | 2.70 g/cm³ for aluminium |
+| $A$ | the area | 100 cm² |
+| $d$ | the thickness, volume divided by area | 0.0016 cm |
 | $10^{-3}$ | three steps to the left of 1 | 0.001 |
 | µm | micrometre, a thousandth of a millimetre | foil has 16 µm |

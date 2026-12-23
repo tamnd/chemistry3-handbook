@@ -21,7 +21,7 @@ You need a helper, a pocket scale with a step of 0.01 g, and about half an hour.
 - **Small things, small children.** A coin or a bean can stick in the throat of a small child. Nobody under six is in the room while coins, beans or the scale are on the table. Nothing goes into a mouth, a nose or an ear.
 - **Count.** Count the coins before the lab and after it. Coins: ______ before, ______ after. The beans are counted in the lab. Look under the table at the end, too.
 - **Which beans.** Take soybeans or mung beans. Take no kidney beans, because they are poisonous when they are raw. Nobody eats the beans, and nobody cooks them later. A person with an allergy to soy or to other beans does not touch them.
-- **The scale.** Small scales often have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
+- **The scale.** Small scales often have a button battery. One that sticks in the throat of a child can do severe damage in two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
 - **The bag.** Take a paper bag and no plastic bag, because a small child can pull a plastic bag over the head.
 - **Wear:** nothing special. Nothing splashes or flies. Wash your hands at the end, because coins pass through many hands.
 - **Throw away:** the beans go into the waste bin, and the bag goes to the waste paper. The coins go back to the purse.
@@ -97,4 +97,4 @@ These are the causes that we expect. No reader has sent a result yet.
 
 - Weigh 2 coins in place of 10 for $m_1$, and then all 20. How much does your number for the bag change?
 - Weigh 40 beans in place of 10 for the mean. Do you come nearer?
-- Your helper takes coins of two kinds. Can you still say the number? @exr:gra-mixed-bag is about this.
+- Your helper takes coins of two kinds, not more than twenty in all. Count both kinds before and after. Can you still say the number? @exr:gra-mixed-bag is about this.

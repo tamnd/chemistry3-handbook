@@ -22,7 +22,7 @@ There is a second way to say the same thing. First find the mass of one grain:
 $$ \frac{2.0\ \text{g}}{100} = 0.020\ \text{g}. $$
 Then ask how often this mass fits into the bag: $1000 / 0.020 = 50{,}000$. Take the way that you like better. We use the second one from now on, because it fits into one short line.
 
-::: law law:gra-count-by-weight (Count by weight) {evidence=lab:gra-coins-in-a-bag lean="none: a division; that the things are alike is a matter of experience"}
+::: law law:gra-count-by-weight (Count by weight) {evidence=lab:gra-two-thousand-coins lean="none: a division; that the things are alike is a matter of experience"}
 The number of things is the mass of all of them, divided by the mass of one:
 $$ N = \frac{m}{m_1}. $$ {#eq:gra-count-by-weight}
 Here $N$ is the number of things, $m$ is the mass of all, and $m_1$ is the mass of one.
@@ -65,7 +65,7 @@ One, ten and one hundred grains on the same scale, and what each weighing says a
 
 With 100 grains the scale shows 2.0 g. The true mass can be anything from 1.95 g to 2.05 g, because the scale rounds. For the bag this means from 48,800 to 51,300 grains. So "about 50,000" is an honest answer, and "50,000 exactly" is not.
 
-There is another reason to be careful. Rice is not rice. In one study 1000 grains of eight kinds from a market in Kyrgyzstan had from 19.7 g to 27.2 g [@nadvornikova2018]. With the heaviest kind a bag of 1 kg has only 36,800 grains. So count and weigh the rice that is in *your* bag.
+There is another reason to be careful. One kind of rice is not like another. In one study 1000 grains of eight kinds from a market in Kyrgyzstan had from 19.7 g to 27.2 g [@nadvornikova2018]. With the heaviest kind a bag of 1 kg has only 36,800 grains. So count and weigh the rice that is in *your* bag.
 
 ## One step further: when the things are not all alike {#sec:gra-spread}
 

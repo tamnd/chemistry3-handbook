@@ -39,7 +39,7 @@ title: Solutions
 :::
 
 ::: solution exr:gra-box-of-screws
-Five screws have 20 g, so one has 4.0 g. Take away the empty box: $640 - 40 = 600$ g. Then $600 / 4.0 = 150$. Who forgets the box finds 160.
+Five screws have 20 g, so one has 4.0 g. Take away the empty box: $640 - 40 = 600$ g. Then $600 / 4.0 = 150$. If you forget the box, you find 160.
 :::
 
 ::: answer exr:gra-four-numbers
@@ -115,7 +115,7 @@ About ten million times as wide, $10^7$. The drop would be about 45 km wide.
 :::
 
 ::: solution exr:gra-drop-three-times
-In the first drawing the drop is as wide as a pea. In the second it is 4.6 cm wide, and you still see only water, with a smooth edge. For the third one the 0.31 nm must become 3 mm. This is $3 \times 10^{-3} / 3.1 \times 10^{-10} = 9.7 \times 10^6$, about $10^7$. The drop is then $4.6 \times 10^{-3} \times 9.7 \times 10^6 = 4.5 \times 10^4$ m wide, or 45 km. Draw molecules close together over the whole paper, and write below it "a small part of the drop". There is no edge in this picture, because the edge is kilometres away.
+In the first drawing the drop is as wide as a pea. In the second it is 4.6 cm wide, and you still see only water, with a smooth edge. For the third one the 0.31 nm must become 3 mm. This is $(3 \times 10^{-3}) / (3.1 \times 10^{-10}) = 9.7 \times 10^6$, about $10^7$. The drop is then $4.6 \times 10^{-3} \times 9.7 \times 10^6 = 4.5 \times 10^4$ m wide, or 45 km. Draw molecules close together over the whole paper, and write below it "a small part of the drop". There is no edge in this picture, because the edge is kilometres away.
 :::
 
 ::: answer exr:gra-find-the-error
@@ -179,9 +179,9 @@ Write the ratio as a fraction with $N$ above and below. In (b) the number is $N 
 :::
 
 ::: hint exr:gra-atoms-in-the-foil
-(b) is the sum of the foil again: from a mass to a volume. For (c) you need a number that gives 16.6 when you multiply it by itself three times over. Try 2.5 and 2.6, and write $1.66 \times 10^{-23}$ as $16.6 \times 10^{-24}$.
+(b) is the sum of the foil again: from a mass to a volume. For (c) you need a number that gives 16.6 in $a \times a \times a$. Try 2.5 and 2.6, and write $1.66 \times 10^{-23}$ as $16.6 \times 10^{-24}$.
 :::
 
 ::: solution exr:gra-atoms-in-the-foil
-(a) $0.43 / 4.48 \times 10^{-23} = 9.6 \times 10^{21}$. (b) $4.48 \times 10^{-23} / 2.70 = 1.66 \times 10^{-23}$ cm³. (c) Write it as $16.6 \times 10^{-24}$. The edge has $10^{-8}$ cm times a number that gives 16.6 when three of it are multiplied: $2.5 \times 2.5 \times 2.5 = 15.6$ and $2.55 \times 2.55 \times 2.55 = 16.6$. So the edge is $2.55 \times 10^{-8}$ cm, or 0.255 nm. (d) $1.6 \times 10^{-3} / 2.55 \times 10^{-8} = 6.3 \times 10^4$. In the real metal the atoms are balls that lie in the hollows of the next layer. So the real number of layers is a bit larger, but it has the same size.
+(a) $0.43 / (4.48 \times 10^{-23}) = 9.6 \times 10^{21}$. (b) $4.48 \times 10^{-23} / 2.70 = 1.66 \times 10^{-23}$ cm³. (c) Write it as $16.6 \times 10^{-24}$. The edge has $10^{-8}$ cm times a number that gives 16.6 when three of it are multiplied: $2.5 \times 2.5 \times 2.5 = 15.6$ and $2.55 \times 2.55 \times 2.55 = 16.6$. So the edge is $2.55 \times 10^{-8}$ cm, or 0.255 nm. (d) $(1.6 \times 10^{-3}) / (2.55 \times 10^{-8}) = 6.3 \times 10^4$. In the real metal the atoms are balls that lie in the hollows of the next layer. So the real number of layers is a bit larger, but it has the same size.
 :::

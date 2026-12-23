@@ -26,7 +26,7 @@ Two things happen. The *difference* grows: 3 g, 15 g, 30 g. The *ratio* stays: t
 The number is the same in each row. The masses grow, and the last column does not move.
 :::
 
-::: law law:gra-same-ratio (Equal numbers, equal ratio) {evidence=lab:gra-coins-in-a-bag lean="none: the number N cancels in a fraction"}
+::: law law:gra-same-ratio (Equal numbers, equal ratio) {evidence=lab:gra-two-thousand-coins lean="none: the number N cancels in a fraction"}
 Take equal numbers of two kinds of things. Their masses have the same ratio as the masses of two single things:
 $$ \frac{m_A}{m_B} = \frac{m_{1,A}}{m_{1,B}}. $$ {#eq:gra-same-ratio}
 :::
@@ -52,7 +52,7 @@ Remember this picture when you see "10 g of iron and 10 g of sulfur" on a page. 
 In the volume *Atoms and the Periodic Table* you met the masses of single atoms. An atom of oxygen has 16.0 u, and an atom of hydrogen has 1.0 u. The unit u is tiny, but we do not need it now. Only the ratio counts: one atom of oxygen is 16 times as heavy as one atom of hydrogen.
 
 ::: figure fig:gra-sixteen-to-one {fig=s15-01-sixteen-to-one width=0.95}
-Eight atoms of oxygen and eight atoms of hydrogen. Below: what follows for a heap on a scale. The atoms are drawn far too large.
+Eight atoms of oxygen and eight atoms of hydrogen. Below: what follows for a heap on a scale. The atoms are drawn far too large. Both elements are gases, so a real weighing needs a closed flask. The lumps on the scales stand only for the mass.
 :::
 
 Take equal numbers of both, as in @fig:gra-sixteen-to-one. By the rule the masses have the ratio 16 to 1, for eight atoms, for a million atoms, and for any number at all. Now read it from right to left. Weigh 16 g of oxygen and 1 g of hydrogen. *These two heaps have the same number of atoms.* You do not know the number yet. But you know that it is the same, and you found it with a scale and no microscope.

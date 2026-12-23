@@ -17,13 +17,13 @@ The size is the same, and the masses are far apart. So the mass of 1 cm³ is a m
 ::: definition def:gra-density (Density) {lean="none: a definition, with nothing to prove"}
 The density of a material is the mass of one cubic centimetre of it. You find it when you divide the mass of a piece by its volume:
 $$ \rho = \frac{m}{V}. $$ {#eq:gra-density}
-The unit is g/cm³, "gram for each cubic centimetre". The sign $\rho$ is a Greek letter, and you say "roh".
+The unit is g/cm³, "gram for each cubic centimetre". The sign $\rho$ is a Greek letter, and you say "rho", like "row".
 :::
 
 The density also says what floats. A lump sinks in water when its density is larger than that of water, 1.00 g/cm³. @fig:gra-sink-or-float has three cubes in a glass.
 
 ::: figure fig:gra-sink-or-float {fig=s15-01-sink-or-float width=0.85}
-Three cubes in water. Ice has 0.92 g/cm³ and floats, and most of it is below the surface. Aluminium and gold sink.
+Three cubes in water. Ice at 0 °C has 0.92 g/cm³ [@iapws2009] and floats, and most of it is below the surface. Aluminium and gold sink.
 :::
 
 ## Let the units lead you {#sec:gra-units}
@@ -45,7 +45,7 @@ A square of kitchen foil is 10.0 cm long and 10.0 cm wide. It has a mass of 0.43
 
 *Solve.* From the mass find the volume. One cubic centimetre has 2.70 g:
 $$ V = \frac{0.43\ \text{g}}{2.70\ \text{g/cm}^3} = 0.16\ \text{cm}^3. $$
-The foil is a flat box. Its volume is the area times the thickness, and the area is $10.0 \times 10.0 = 100$ cm². So the thickness is
+The foil is a flat box. Its volume is the area times the thickness, and the area is $10.0 \times 10.0 = 100$ cm². So the thickness is the volume divided by the area:
 $$ \frac{0.16\ \text{cm}^3}{100\ \text{cm}^2} = 0.0016\ \text{cm} = 1.6 \times 10^{-3}\ \text{cm}. $$
 
 *Look back.* That is 0.016 mm, or 16 µm. (One micrometre, 1 µm, is a thousandth of a millimetre.) The foil has about a quarter of the thickness of a hair. Makers say the same number: household foil is typically 0.016 mm thick [@wikipediaaluminiumfoil2026].
@@ -55,9 +55,9 @@ $$ \frac{0.16\ \text{cm}^3}{100\ \text{cm}^2} = 0.0016\ \text{cm} = 1.6 \times 1
 From a mass to a volume, and from the volume to a thickness. The box on the right is drawn far too thick.
 :::
 
-You have measured a length with a scale. No ruler in the house can do that.
+In one line, with $d$ for the thickness and $A$ for the area, this is $d = m / (\rho A)$. You have measured a length with a scale. No ruler in the house can do that.
 
-How many atoms is that? @fig:gra-three-views-foil shows the foil in three views. Give each atom of aluminium a small cube of its own. From the density and the mass of one atom, the edge of such a cube is $2.55 \times 10^{-8}$ cm. (@exr:gra-atoms-in-the-foil shows how.) So $1.6 \times 10^{-3} / 2.55 \times 10^{-8}$, or about 60,000 atoms, lie one on another. That is thin for a foil and high for a tower: it has a few more floors than our bag of rice has grains.
+How many atoms is that? @fig:gra-three-views-foil shows the foil in three views. Give each atom of aluminium a small cube of its own. From the density and the mass of one atom, the edge of such a cube is $2.55 \times 10^{-8}$ cm. (@exr:gra-atoms-in-the-foil shows how.) So $(1.6 \times 10^{-3}) / (2.55 \times 10^{-8})$, or about 60,000 atoms, lie one on another. That is thin for a foil and high for a tower: it has more floors than our bag of rice has grains.
 
 ::: figure fig:gra-three-views-foil {fig=s15-01-three-views-foil width=1}
 One foil in three views. Only a few of the layers of atoms are drawn. The atoms sit closer together in the real metal than in this simple picture.
