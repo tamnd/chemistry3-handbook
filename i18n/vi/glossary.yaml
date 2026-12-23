@@ -535,6 +535,56 @@ entries:
     home: F1
     source: GDPT 2018
     note: the programme of informatics also has phân phối nhị thức; phân bố is the word of the mathematics programme and of TCVN
+  - en: probability
+    vi: xác suất
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: independent results
+    vi: các kết quả độc lập
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: factorial
+    vi: giai thừa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Pascal's triangle"
+    vi: tam giác Pascal
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Stirling's formula"
+    vi: công thức Stirling
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Boltzmann's law"
+    vi: định luật Boltzmann
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bell curve
+    vi: đường cong hình chuông
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: drunken walk
+    vi: chuyến đi của người say rượu
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: plate number
+    vi: số đĩa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: atom matrix
     vi: ma trận nguyên tử
     home: F1
@@ -677,6 +727,66 @@ entries:
     home: F2
     source: choice of this project
     note: "the text says cái thang, and bậc for one step. No textbook was opened for this term yet"
+  - en: tare
+    vi: bì
+    home: F2
+    source: choice of this project
+    note: "the button that takes the tare away is nút trừ bì. No textbook was opened for this term yet"
+  - en: weighing by difference
+    vi: cân lấy hiệu
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: analytical balance
+    vi: cân phân tích
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: weighing boat
+    vi: thuyền cân
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: weighing bottle
+    vi: lọ cân
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: meniscus
+    vi: mặt khum
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: parallax
+    vi: thị sai
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: measuring cylinder
+    vi: ống đong
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: "to contain, to deliver"
+    vi: "để chứa, để xả ra"
+    home: F2
+    source: choice of this project
+    note: "the marks In or TC, and Ex or TD, on the glass stay as they are. No textbook was opened for this term yet"
+  - en: tolerance
+    vi: dung sai
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: pipette filler
+    vi: quả bóp
+    home: F2
+    source: choice of this project
+    note: "the word that P2 uses too. No textbook was opened for this term yet"
+  - en: buoyancy correction
+    vi: hiệu chỉnh lực đẩy của không khí
+    home: F2
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -693,6 +803,16 @@ entries:
     home: F3
     source: TCVN
     note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: propagation of uncertainty
+    vi: sự lan truyền độ không đảm bảo
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlated uncertainties
+    vi: độ không đảm bảo tương quan
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: base unit
     vi: đơn vị cơ bản
     home: F3

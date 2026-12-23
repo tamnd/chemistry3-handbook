@@ -18,7 +18,7 @@ From Math 3.0 the shelf uses groups and their representations (math3:A3, math3:A
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| I1 | Main Group Chemistry | undergraduate | 2 | P2 | 440 | The formula, colour and stability of a salt or oxide predicted from cycles and Frost diagrams |
+| I1 | Main Group Chemistry | undergraduate | 2 | P2 | 751 | The formula, colour and stability of a salt or oxide predicted from cycles and Frost diagrams |
 | I2 | Coordination Chemistry | undergraduate | 3 | I1, F7 | 440 | Structure, colour, spin and stability of a complex from the crystal field and its constants |
 | I3 | Organometallic Chemistry | undergraduate | 4 | I2, O2 | 440 | A full catalytic cycle with electron counts, and a structure from its CO bands |
 | I4 | Bioinorganic Chemistry | graduate | | I2, B1 | 450 | The oxygen machines of life explained from the spectra of their metals |
@@ -49,7 +49,7 @@ prereqs: [P2]
 math3: []
 phys3: []
 cas: [78]
-pages: 440
+pages: 751
 status: planned
 ```
 

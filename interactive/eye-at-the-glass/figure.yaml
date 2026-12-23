@@ -3,20 +3,20 @@
 # the light bends by the law of Snell with n = 1.33.
 inputs:
   - key: up
-    label: {en: "Angle of the eye above the level, in degrees", vi: "Góc của mắt so với mặt ngang, theo độ"}
+    label: {en: "Angle of the eye above the level, in degrees", vi: "Mắt cao hơn mặt nước một góc, độ"}
     min: -30
     max: 30
     step: 1
     start: 20
   - key: wide
-    label: {en: "Width of the tube inside, in mm", vi: "Đường kính trong của ống, theo mm"}
+    label: {en: "Width of the tube inside, in mm", vi: "Bề rộng bên trong của ống, mm"}
     min: 10
     max: 40
     step: 1
     start: 28
 readout:
   - key: slip
-    label: {en: "Slip on the scale", vi: "Lệch trên thang đo"}
+    label: {en: "Slip on the scale", vi: "Lỡ trên thang đo"}
     unit: "mm"
     digits: 1
   - key: one
@@ -30,13 +30,13 @@ readout:
 say:
   level:
     en: "The eye is level. The reading is right in a tube of any width."
-    vi: "Mắt ở ngang mực nước. Số đọc đúng với ống có đường kính bất kỳ."
+    vi: "Mắt ngang mặt nước. Ống rộng hay hẹp thì số đọc cũng đúng."
   above:
     en: "The eye is too high, and it reads too much. A wide tube makes it worse twice: the middle is farther away, and each millimetre holds more."
-    vi: "Mắt quá cao nên số đọc quá lớn. Ống rộng làm sai thêm hai lần: tâm ống ở xa hơn, và mỗi milimét chứa nhiều nước hơn."
+    vi: "Mắt cao quá nên đọc quá nhiều. Ống rộng làm sai thêm vì hai lẽ: chỗ giữa ở xa hơn, và mỗi milimét chứa nhiều nước hơn."
   below:
     en: "The eye is too low, and it reads too little. The light bends as it leaves the water, so the slip is smaller than from above."
-    vi: "Mắt quá thấp nên số đọc quá nhỏ. Ánh sáng bị gãy khi ra khỏi nước, nên độ lệch nhỏ hơn so với khi nhìn từ trên."
+    vi: "Mắt thấp quá nên đọc quá ít. Ánh sáng gãy đi khi ra khỏi nước, nên phần lỡ nhỏ hơn so với khi nhìn từ trên xuống."
 checks:
   - in: {up: 20, wide: 28}
     out: {slip: 5.095583279726833, one: 0.6157521601035995, wrong: 3.1376164114795815, say: above}

@@ -1,6 +1,6 @@
 # I1 Main Group Chemistry (quantities/README.md)
 #
-# I1 takes the letters of P1 and P2 for energies, potentials and constants. All energies of the ladders are per mole. The lattice enthalpy is the molar enthalpy of one change, so it stands as \Delta_\mathrm{L}H and has no entry of its own. The writer of a chapter adds its own.
+# I1 takes the letters of P1 and P2 for energies, potentials and constants. All energies of the ladders are per mole. The lattice enthalpy is the molar enthalpy of one change, so it stands as \Delta H_\mathrm{latt} and has no entry of its own. The writer of a chapter adds its own.
 
 - symbol: T
   name: temperature
