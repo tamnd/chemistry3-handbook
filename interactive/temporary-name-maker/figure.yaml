@@ -2,38 +2,43 @@
 # that fall out. The still picture is figs/F4/f4-13-number-roots.py, with the same ten roots.
 inputs:
   - key: a
-    label: {en: "First digit"}
+    label: {en: "First digit", vi: "Chữ số thứ nhất"}
     min: 1
     max: 9
     step: 1
     start: 1
   - key: b
-    label: {en: "Second digit"}
+    label: {en: "Second digit", vi: "Chữ số thứ hai"}
     min: 0
     max: 9
     step: 1
     start: 1
   - key: c
-    label: {en: "Third digit"}
+    label: {en: "Third digit", vi: "Chữ số thứ ba"}
     min: 0
     max: 9
     step: 1
     start: 9
 readout:
   - key: z
-    label: {en: "Atomic number"}
+    label: {en: "Atomic number", vi: "Số hiệu nguyên tử"}
     digits: 0
 say:
   named:
     en: "This element has a name of its own now. The name in the picture is the one that it had, or would have had, before."
+    vi: "Nguyên tố này bây giờ đã có tên riêng. Tên trong hình là tên tạm thời mà nó đã mang trước đó, hoặc đáng lẽ đã mang."
   plain:
     en: "Nobody has made this element yet. Three roots and the ending stand side by side, and no letter falls out."
+    vi: "Chưa ai tạo ra được nguyên tố này. Ba gốc từ và đuôi đứng cạnh nhau, không chữ cái nào mất đi."
   nn:
     en: "The root enn meets the root nil. One n of three falls out."
+    vi: "Gốc từ enn gặp gốc từ nil. Có ba chữ n thì một chữ mất đi."
   ii:
     en: "The last root ends in i, and the ending begins with i. One of the two falls out."
+    vi: "Gốc từ cuối kết thúc bằng i, mà đuôi lại bắt đầu bằng i. Một trong hai chữ mất đi."
   both:
     en: "Both rules are at work: one n falls out in the middle and one i at the end."
+    vi: "Cả hai quy tắc cùng có mặt: một chữ n mất đi ở giữa và một chữ i mất đi ở cuối."
 checks:
   - in: {a: 1, b: 1, c: 7}
     out: {z: 117, say: named}

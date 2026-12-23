@@ -36,7 +36,7 @@ chbFigure("temporary-name-maker", (function () {
         text(x + w / 2, 56, part[0] + (part[1] ? '<tspan dy="9" dx="3" style="font-size:12px;opacity:0.7">' + part[1] + "</tspan>" : ""), 16);
         if (i < 3) text(x + w / 2, 88, ROOTS[d[i]].charAt(0), 13);
       });
-      text(x0 + 3.5 * w, 88, "the ending", 12);
+      text(x0 + 3.5 * w, 88, t.lang === "vi" ? "đuôi" : "the ending", 12);
       var name = p.map(function (q) { return q[0]; }).join("");
       var symbol = d.map(function (k) { return ROOTS[k].charAt(0); }).join("");
       text(W / 2 - 55, 142, name, 21);

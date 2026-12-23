@@ -1,0 +1,31 @@
+substance,formula,kind,melts_C,gas_C,gas_how,density_g_cm3,in_water,solid_conducts,solid_source,liquid_conducts,liquid_S_cm,liquid_K,liquid_source
+nitrogen,N2,molecular,-210,-196,boils,0.804,no,no,general,no,,,general
+methane,CH4,molecular,-183,-162,boils,,no,no,general,no,,,general
+carbon dioxide,CO2,molecular,,-78,sublimes,1.56,a little,no,general,no liquid,,,
+ammonia,NH3,molecular,-78,-33,boils,0.68,yes,no,general,no,,,general
+methanol,CH3OH,molecular,-98,65,boils,0.79,yes,no,general,no,,,general
+water,H2O,molecular,0,100,boils,1.0,is water,no,general,no,,,general
+sulfur,S8,molecular,115,445,boils,2.07,no,no,wikipediaresistivity2026,no,,,general
+iodine,I2,molecular,114,184,boils,4.93,no,no,wikipediaresistivity2026,no,,,general
+sugar,C12H22O11,molecular,186,,breaks up,1.58,yes,no,general,no liquid,,,
+tin(IV) chloride,SnCl4,molecular,-33,114,boils,2.26,reacts,no,general,no,,,general
+aluminium chloride,AlCl3,between,,180,sublimes,2.48,reacts,no,general,hardly,,,wikipediaaluminiumchloride2026
+sodium chloride,NaCl,ionic,801,1465,boils,2.17,yes,no,general,yes,3.596,1080,"janz1968, Table 20"
+potassium chloride,KCl,ionic,770,1407,boils,1.99,yes,no,general,yes,2.203,1060,"janz1968, Table 21"
+potassium bromide,KBr,ionic,734,1435,boils,2.74,yes,no,general,yes,1.639,1020,"janz1968, Table 63"
+sodium fluoride,NaF,ionic,996,1704,boils,2.78,yes,no,general,yes,4.937,1270,"janz1968, Table 2"
+calcium fluoride,CaF2,ionic,1418,2500,boils,3.18,no,no,general,not found,,,
+magnesium oxide,MgO,ionic,2852,3600,boils,3.6,no,no,general,not found,,,
+silver chloride,AgCl,ionic,455,1547,boils,5.56,no,no,general,yes,3.868,740,"janz1968, Table 44"
+ammonium chloride,NH4Cl,ionic,,338,sublimes,1.52,yes,no,general,no liquid,,,
+mercury,Hg,metallic,-39,357,boils,13.53,no,yes,wikipediaresistivity2026,yes,,,wikipediaresistivity2026
+gallium,Ga,metallic,30,2400,boils,5.9,no,yes,wikipediaresistivity2026,yes,,,wikipediaresistivity2026
+sodium,Na,metallic,98,881,boils,0.97,reacts,yes,wikipediaresistivity2026,yes,,,general
+aluminium,Al,metallic,660,2327,boils,2.7,no,yes,wikipediaresistivity2026,yes,,,general
+copper,Cu,metallic,1083,2595,boils,8.94,no,yes,wikipediaresistivity2026,yes,,,general
+iron,Fe,metallic,1538,2861,boils,7.87,no,yes,wikipediaresistivity2026,yes,,,general
+tungsten,W,metallic,3410,5900,boils,19.3,no,yes,wikipediaresistivity2026,yes,,,general
+graphite,C,giant,,3642,sublimes,2.27,no,yes,wikipediaresistivity2026,no liquid,,,
+silicon,Si,giant,1410,3265,boils,2.33,no,a little,wikipediaresistivity2026,yes,13300,1683,okada2012
+quartz,SiO2,giant,1710,2230,boils,2.65,no,no,general,not found,,,
+silicon carbide,SiC,giant,,2600,breaks up,3.23,no,a little,general,no liquid,,,

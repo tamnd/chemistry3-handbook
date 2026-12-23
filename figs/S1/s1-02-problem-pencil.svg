@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.11pt" height="75.67pt" viewBox="0 0 345.11 75.67">
 <!-- figure s1-02-problem-pencil from figs/S1/s1-02-problem-pencil.py, function problem_pencil; fig:mat-problem-pencil -->
-<metadata id="m3-figure">{"name": "s1-02-problem-pencil", "source": "figs/S1/s1-02-problem-pencil.py", "function": "problem_pencil", "labels": ["fig:mat-problem-pencil"], "sha256": "1498a69c72a836dc9c3eee597393c50965164d87d80c46e35157bff7aa020e7d", "kind": "drawing", "alt": "A long pencil, green on the outside. At its left end the wood with brown lines is cut to a point, and a dark grey tip looks out of the wood. A grey line runs away from the tip."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-problem-pencil", "source": "figs/S1/s1-02-problem-pencil.py", "function": "problem_pencil", "labels": ["fig:mat-problem-pencil"], "sha256": "3d182c38c72da4ea949b63ce1dd2b400860d63981f92407c29d07fb36ba78ebc", "kind": "drawing", "alt": "A long pencil, green on the outside. At its left end the wood with brown lines is cut to a point, and a dark grey tip looks out of the wood. A grey line runs away from the tip."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.29 12 L 54 12 L 54 73.36 L 2.29 73.36 Z M 2.29 12 "/>

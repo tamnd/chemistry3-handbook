@@ -1,0 +1,25 @@
+# S1, chapter 7. The child switches the magnet of the crane on and off. The model counts the things that hang from it. The still
+# picture is figs/S1/s1-07-crane-goes-on.py, with the same seven things.
+inputs:
+  - key: magnet
+    label: {en: "The switch: 0 is off, 1 is on", vi: "Công tắc: 0 là tắt, 1 là bật"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: up
+    label: {en: "Things in the air", vi: "Số đồ vật ở trên không"}
+    digits: 0
+say:
+  magnet-off:
+    en: "The magnet is off. All seven things are on the ground. Which ones will go up?"
+    vi: "Nam châm đang tắt. Cả bảy đồ vật nằm trên mặt đất. Những đồ vật nào sẽ được nhấc lên?"
+  magnet-on:
+    en: "The magnet is on. The steel can, the bucket and the pan go up. The other four things stay."
+    vi: "Nam châm đang bật. Lon thép, cái xô và cái chảo được nhấc lên. Bốn đồ vật kia ở lại."
+checks:
+  - in: {magnet: 0}
+    out: {up: 0, say: magnet-off}
+  - in: {magnet: 1}
+    out: {up: 3, say: magnet-on}

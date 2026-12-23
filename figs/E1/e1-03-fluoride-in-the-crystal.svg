@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure e1-03-fluoride-in-the-crystal from figs/E1/e1-03-fluoride-in-the-crystal.py, function swap; fig:tee-swap -->
-<metadata id="m3-figure">{"name": "e1-03-fluoride-in-the-crystal", "source": "figs/E1/e1-03-fluoride-in-the-crystal.py", "function": "swap", "labels": ["fig:tee-swap"], "sha256": "097ec5fc64be0a8ab841d581032c2547f1612b3caf8de4343d7187ac2a491261", "kind": "crystal", "alt": "Two pipes with four flat triangles of calcium ions, seen from the side. Left, a hydroxide ion stands somewhat under each triangle. Right, a fluoride ion lies in the middle of each triangle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-fluoride-in-the-crystal", "source": "figs/E1/e1-03-fluoride-in-the-crystal.py", "function": "swap", "labels": ["fig:tee-swap"], "sha256": "0e95a9300f4c5586cefb19b912e1b98ad5753d3f81b4dfd66bc3d3f1a108a2a4", "kind": "crystal", "alt": "Two pipes with four flat triangles of calcium ions, seen from the side. Left, a hydroxide ion stands somewhat under each triangle. Right, a fluoride ion lies in the middle of each triangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+card,substance,formula,kind,melts_C,gas_C,gas_how,density_g_cm3,in_water,solid_conducts,solid_source,liquid_conducts,liquid_S_cm,liquid_K,liquid_source
+A,potassium iodide,KI,ionic,681,1323,boils,3.12,yes,no,general,yes,1.36,1000,"janz1968, Table 86"
+B,urea,urea,molecular,133,,breaks up,1.32,yes,no,general,not found,,,
+C,germanium,Ge,giant,937,2700,boils,5.32,no,a little,wikipediaresistivity2026,yes,16700,1211,rhim2001
+D,aluminium oxide,Al2O3,ionic,2054,3000,boils,3.97,no,no,general,not found,,,
+E,mercury(II) chloride,HgCl2,molecular,277,302,boils,5.6,yes,no,general,hardly,3.175e-05,550,"janz1968, Table 48"
+F,tin,Sn,metallic,232,2507,boils,7.27,no,yes,wikipediaresistivity2026,yes,,,general
+G,boron,B,giant,2075,4000,boils,2.35,no,a little,wikipediaresistivity2026,not found,,,
+H,zinc chloride,ZnCl2,between,290,732,boils,2.91,yes,no,general,hardly,0.0027,600,"janz1968, Table 45"
+I,naphthalene,naphthalene,molecular,80,218,boils,1.16,no,no,general,no,,,general
+J,lithium fluoride,LiF,ionic,848,1673,boils,2.64,a little,no,general,yes,8.602,1140,"janz1968, Table 1"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-06-rope-in-a-fence from figs/O1/o1-06-rope-in-a-fence.py, function ropes; fig:mir-rope -->
-<metadata id="m3-figure">{"name": "o1-06-rope-in-a-fence", "source": "figs/O1/o1-06-rope-in-a-fence.py", "function": "ropes", "labels": ["fig:mir-rope"], "sha256": "f68dcdc2d867a24604c0496cb6ae71b02369b228be285c0de42a77dbbc5facb4", "kind": "drawing", "alt": "Twice a rope that runs through the slot between two upright boards. On the left the rope swings up and down before and behind the fence. On the right it swings from side to side before the fence, and behind the fence it is straight."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-rope-in-a-fence", "source": "figs/O1/o1-06-rope-in-a-fence.py", "function": "ropes", "labels": ["fig:mir-rope"], "sha256": "dccabe4948c77ec1f87b53293e8c38f6f5641452bce1c23386a6c63665860868", "kind": "drawing", "alt": "Twice a rope that runs through the slot between two upright boards. On the left the rope swings up and down before and behind the fence. On the right it swings from side to side before the fence, and behind the fence it is straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

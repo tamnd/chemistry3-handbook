@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.27pt" viewBox="0 0 378.1 162.27">
 <!-- figure o1-06-opening-three-looks from figs/O1/o1-06-opening-three-looks.py, function three_looks; fig:mir-opening -->
-<metadata id="m3-figure">{"name": "o1-06-opening-three-looks", "source": "figs/O1/o1-06-opening-three-looks.py", "function": "three_looks", "labels": ["fig:mir-opening"], "sha256": "53ccfddc4a9b1f1721047af202d67269166faf35b2170f7b1b42c848c1259772", "kind": "drawing", "alt": "The same screen three times. First it is black. Then a glass of sugar water stands in front of it, and the field behind the glass is green while the rest is black. At last the sunglasses are turned with the clock: the field behind the glass is black, and the rest of the screen is green."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-opening-three-looks", "source": "figs/O1/o1-06-opening-three-looks.py", "function": "three_looks", "labels": ["fig:mir-opening"], "sha256": "49b0f479f1fb43fe823a0ac5d36451d9c27dcd319623655087c25a9aa421cd21", "kind": "drawing", "alt": "The same screen three times. First it is black. Then a glass of sugar water stands in front of it, and the field behind the glass is green while the rest is black. At last the sunglasses are turned with the clock: the field behind the glass is black, and the rest of the screen is green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
