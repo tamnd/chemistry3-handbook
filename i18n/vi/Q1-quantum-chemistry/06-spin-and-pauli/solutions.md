@@ -92,7 +92,7 @@ Trường hợp thứ hai cao hơn, chừng hai lần. Đơn vị là eV.
 :::
 
 ::: solution exr:spi-second-zero
-*(a)* Số không ở $0{,}3L$. Đó là lỗ trống, và nó chỉ do cái dấu mà ra. Số không kia, ở $0{,}7L$, là của riêng hai orbital này.
+*(a)* Chỗ bằng không ở $0{,}3L$. Đó là lỗ trống, và nó chỉ do cái dấu mà ra. Chỗ kia, ở $0{,}7L$, là của riêng hai orbital này.
 
 *(b)* Thay $\sin 3b$ bằng $3\sin b - 4\sin^3 b$, và làm như thế với $a$:
 $$ \sin a\,(3\sin b - 4\sin^3 b) - (3\sin a - 4\sin^3 a)\sin b = 4\sin^3 a\,\sin b - 4\sin a\,\sin^3 b . $$
@@ -208,7 +208,7 @@ Trước hết tìm thể tích cho hai electron, rồi tìm cạnh của một 
 
 *(c)* $3 \times 0{,}376/(0{,}00135)^2 = 6{,}2 \times 10^5$ eV, tức là 620 keV.
 
-*(d)* Nó lớn hơn một nghìn lần 490 eV. Không hạt nhân nào giữ được một electron có năng lượng này. Không có nguyên tử, chỉ có các hạt nhân trong một biển electron chung.
+*(d)* Nó gấp hơn một nghìn lần 490 eV. Không hạt nhân nào giữ được một electron có năng lượng này. Không có nguyên tử, chỉ có các hạt nhân trong một biển electron chung.
 
 *(e)* Năng lượng chuyển động lớn hơn $m_\mathrm{e}c^2$. Vậy các electron nhanh gần bằng ánh sáng, và công thức của ta không còn đúng. Với công thức đúng, năng lượng chỉ tăng theo $1/L$, và năng lượng của trọng lượng cũng tăng như thế. Khi đó một ngôi sao quá nặng không tìm được kích thước nào để đứng vững. Giới hạn nằm gần 1,44 lần khối lượng Mặt Trời [@wikipediawhitedwarf2026].
 :::

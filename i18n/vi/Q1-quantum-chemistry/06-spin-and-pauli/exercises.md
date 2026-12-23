@@ -55,10 +55,10 @@ Proton có spin một phần hai và dấu trừ, như electron. Một phân t�
 ::: exercise exr:spi-second-zero {level=2 kind=computation views=true}
 Hai electron cùng spin ở các trạng thái 1 và 3 của một cái hộp. Electron thứ nhất được tìm thấy ở $0{,}3L$ (@fig:spi-problem-second-zero).
 
-- *(a)* Đường cong của electron thứ hai có hai số không ở trong hộp. Số không nào phải có với hai orbital bất kì?
+- *(a)* Đường cong của electron thứ hai bằng không ở hai chỗ trong hộp. Chỗ nào phải có với hai orbital bất kì?
 - *(b)* Hãy chỉ ra rằng $\sin a\,\sin 3b - \sin 3a\,\sin b = 4\sin a\,\sin b\,(\sin^2 a - \sin^2 b)$. Bạn cần $\sin 3b = 3\sin b - 4\sin^3 b$.
-- *(c)* Biểu thức này bằng không ở đâu? Hãy vẽ mọi số không lên mặt phẳng của hai electron.
-- *(d)* Nếu cái hộp thay đổi một chút, số không thứ hai có còn không?
+- *(c)* Biểu thức này bằng không ở đâu? Hãy vẽ mọi chỗ bằng không lên mặt phẳng của hai electron.
+- *(d)* Nếu cái hộp thay đổi một chút, chỗ bằng không thứ hai có còn đó không?
 :::
 
 ::: figure fig:spi-problem-second-zero {fig=q1-06-problem-second-zero width=0.9}

@@ -46,7 +46,7 @@ Hãy tự làm trước. Đây là các con số của chúng tôi.
 
 - **Các tổng.** 79,005; 203,486 và 399,149 eV.
 - **Tất cả ở bên trong.** 77,5; 230,2 và 510,4 eV. Helium thấp hơn số đo 2 %, lithium cao hơn 13 % và beryllium cao hơn 28 %.
-- **Hai electron ở bên trong.** Li⁺: 196,5 eV so với 198,1 đo được. Be²⁺: 370,0 so với 371,6. Cả hai khớp đến dưới 1 %, và cả hai đều hơi *thấp*, như helium.
+- **Hai electron ở bên trong.** Li⁺: 196,5 eV so với 198,1 đo được. Be²⁺: 370,0 so với 371,6. Cả hai lệch chưa đến 1 %, và cả hai đều hơi *thấp*, như helium.
 - **Bước nhảy.** Lithium: gấp 14 lần giữa giá thứ nhất và giá thứ hai. Beryllium: 2,0, rồi 8,5, rồi 1,4. Lần nào bước nhảy lớn cũng đến khi chỉ còn lại hai electron.
 - **Electron ngoài.** 3,40 eV so với 5,39 đo được. Nó đắt hơn, vậy nó cảm thấy nhiều hơn một điện tích. Đám mây của nó vào đến giữa hai electron trong, và ở đó chúng che hạt nhân ít hơn.
 

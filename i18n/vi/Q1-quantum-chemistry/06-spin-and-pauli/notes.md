@@ -13,7 +13,7 @@ Pauli tìm ra quy tắc của mình vào đầu năm 1925 và phát biểu nó v
 :::
 
 ::: note {for=history}
-Tấm kính của Stern và Gerlach cho thấy hai vệt vào năm 1922, ba năm trước khi có người đề nghị đến spin, và người ta coi đó là thắng lợi của một thuyết cũ hơn (@xp:orb-stern-gerlach). Một kết quả đúng có thể đứng nhiều năm cạnh một lí do sai. Bài báo của Phipps và Taylor về hydrogen ra năm 1927 [@phipps1927]. Chúng tôi biết nhan đề của nó và những gì người khác viết về nó, nhưng chưa đọc nó.
+Tấm kính của Stern và Gerlach cho thấy hai vệt vào năm 1922, ba năm trước khi có người đề xuất ý tưởng spin, và người ta coi đó là thắng lợi của một thuyết cũ hơn (@xp:orb-stern-gerlach). Một kết quả đúng có thể đứng nhiều năm cạnh một lí do sai. Bài báo của Phipps và Taylor về hydrogen ra năm 1927 [@phipps1927]. Chúng tôi biết nhan đề của nó và những gì người khác viết về nó, nhưng chưa đọc nó.
 :::
 
 ::: note {for=history}

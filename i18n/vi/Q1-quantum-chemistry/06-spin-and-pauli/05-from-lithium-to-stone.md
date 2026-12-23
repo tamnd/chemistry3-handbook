@@ -10,7 +10,7 @@ Thế giới sẽ trông thế nào nếu các electron không ngại ở chung?
 
 ## Lithium lẽ ra có thể có {#sec:spi-lithium-that-could-be}
 
-Bây giờ cả ba electron của lithium vào 1s. Chúng đẩy nhau, nên mỗi electron cảm thấy ít hơn toàn bộ hạt nhân một chút. Chương 8 chỉ cách tìm đám mây tốt nhất cho helium, và phép tính ấy dùng được cho một số electron bất kì trong một orbital. Ở đây ta chỉ dùng kết quả của nó. Với $N$ electron trong một hàm 1s quanh điện tích $Z$,
+Bây giờ cả ba electron của lithium vào 1s. Chúng đẩy nhau, nên mỗi electron cảm thấy một điện tích nhỏ hơn điện tích của hạt nhân một chút. Chương 8 chỉ cách tìm đám mây tốt nhất cho helium, và phép tính ấy dùng được cho một số electron bất kì trong một orbital. Ở đây ta chỉ dùng kết quả của nó. Với $N$ electron trong một hàm 1s quanh điện tích $Z$,
 $$ \zeta = Z - \tfrac{5}{16}(N - 1), \qquad E = -N\zeta^2 \times \qty{13.606}{}\ \mathrm{eV} . $$ {#eq:spi-all-in-1s}
 Con số $\zeta$ là điện tích mà đám mây dường như cảm thấy, và ngọn đồi của đám mây nằm ở $52{,}9\ \mathrm{pm}/\zeta$.
 
@@ -34,7 +34,7 @@ Hãy đi tiếp dọc theo các nguyên tố, và luôn cho mọi electron vào 
 18 nguyên tố đầu tiên của một thế giới mà ở đó các electron không ngại ở chung. Con số là giá của electron thứ nhất, tính bằng eV, theo @eq:spi-all-in-1s. Vòng tròn cho thấy kích thước của đám mây. Các chỗ là của bảng tuần hoàn thật, nhưng không có gì lặp lại.
 :::
 
-Bây giờ hãy nhìn các giá đo được (@fig:spi-ionization-in-a-row). Chúng tăng lên, rồi rơi xuống, sau helium, sau neon và sau argon (lần rơi sau argon không có trong hình). Mỗi lần rơi là một electron thấy mọi trạng thái rẻ đã có người ở và phải mở một mức mới ở xa hơn. Mức $n$ có $n^2$ orbital (Chương 5), và mỗi orbital nhận hai electron. Vậy có 2 chỗ với $n = 1$ và 8 chỗ với $n = 2$. Hai hàng đầu của bảng tuần hoàn dài 2 và 8.
+Bây giờ hãy nhìn các giá đo được (@fig:spi-ionization-in-a-row). Chúng tăng lên, rồi rơi xuống, sau helium, sau neon và sau argon (lần rơi sau argon không có trong hình). Mỗi lần rơi là một electron thấy mọi trạng thái rẻ đã đầy và phải mở một mức mới ở xa hơn. Mức $n$ có $n^2$ orbital (Chương 5), và mỗi orbital nhận hai electron. Vậy có 2 chỗ với $n = 1$ và 8 chỗ với $n = 2$. Hai hàng đầu của bảng tuần hoàn dài 2 và 8.
 
 ::: figure fig:spi-ionization-in-a-row {fig=q1-06-ionization-in-a-row width=1}
 Các năng lượng ion hoá thứ nhất từ hydrogen đến argon. Chấm: đo được [@kramida2024]. Nét đứt: các electron mang dấu cộng, tính ra. Hai bên khớp nhau ở hai nguyên tố đầu, rồi không bao giờ khớp nữa.

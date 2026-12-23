@@ -1,7 +1,7 @@
 ---
 title: Giữ khoảng cách mà không cần đẩy
 source: content/Q1-quantum-chemistry/06-spin-and-pauli/03-room-without-a-push.md
-source_hash: 973af23f
+source_hash: 45218775
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Một cặp trong cùng một orbital luôn là singlet. Khi đó hàm của v�
 
 ## Bật điện tích lên {#sec:spi-charge-on}
 
-Bây giờ đến helium. Trạng thái thấp nhất của nó có cả hai electron trong 1s, một singlet. Nâng một electron lên 2s, và hai electron ở hai orbital khác nhau. Khi đó cả hai kiểu đều có thể có, nên có hai mức. Cả hai đều đã được đo. Singlet nằm trên trạng thái thấp nhất 20,616 eV và triplet nằm trên nó 19,820 eV, thấp hơn 0,796 eV [@kramida2024]. Các spin là những nam châm tí hon, nhưng lực giữa chúng yếu hơn mức cần thiết cho khoảng chênh ấy hơn mười nghìn lần. Vậy cái gì gây ra nó?
+Bây giờ đến helium. Trạng thái thấp nhất của nó có cả hai electron trong 1s, một singlet. Nâng một electron lên 2s, và hai electron ở hai orbital khác nhau. Khi đó cả hai kiểu đều có thể có, nên có hai mức. Cả hai đều đã được đo. Singlet nằm trên trạng thái thấp nhất 20,616 eV và triplet nằm trên nó 19,820 eV, thấp hơn 0,796 eV [@kramida2024]. Các spin là những nam châm tí hon, nhưng lực giữa chúng quá yếu: phải mạnh hơn thế trên mười nghìn lần mới gây ra được khoảng chênh ấy. Vậy cái gì gây ra nó?
 
 Dấu ấy đưa các electron đến những chỗ khác nhau, và lực đẩy giữa các *điện tích* phụ thuộc vào các chỗ ấy. Hãy tính trung bình của lực đẩy cho cả hai kiểu.
 
@@ -135,7 +135,7 @@ Hãy đi qua từng bước.
 Lỗ trống vẫn còn đó, và nó vẫn là lí do. Chỉ có bước cuối của câu chuyện đi qua hạt nhân. Với các nguyên tử và các phân tử nhỏ, người ta biết điều này từ những năm 1970, khi làm được các phép tính tốt [@wikipediahund2026]. Bạn cứ giữ bản ngắn để đoán nhanh thứ tự. Khi có người hỏi bạn *vì sao*, hãy dùng bản dài.
 
 ::: remark
-**Chẳng phải ta đã nói các electron cùng spin ở xa nhau hơn sao?** Ta nói thế về hai electron không có điện tích và với các hàm cố định, và ở đó điều ấy đúng hoàn toàn. Trong helium, đám mây của triplet và của singlet không còn là cùng những đám mây. Lỗ trống ở khoảng cách ngắn thì trường hợp nào cũng còn. Khoảng cách *trung bình* còn phụ thuộc vào kích thước của nguyên tử.
+**Chẳng phải ta đã nói các electron cùng spin ở xa nhau hơn sao?** Ta nói thế về hai electron không có điện tích và với các hàm cố định, và ở đó điều ấy đúng hoàn toàn. Trong helium, đám mây của triplet và của singlet không còn là cùng những đám mây. Lỗ trống của triplet ở khoảng cách ngắn thì vẫn còn, có điện tích hay không. Khoảng cách *trung bình* còn phụ thuộc vào kích thước của nguyên tử.
 :::
 
 ::: check chk:spi-hole
