@@ -10,13 +10,13 @@ You draw electrons from level 2 of a box, one after the other. How many do you n
 
 Write down your prediction first: after ______ draws I shall see two hills, because ______.
 
-::: lab lab:ope-draw-from-a-cloud (Sixty electrons from one function) {kind=activity materials=none}
+::: lab lab:ope-draw-from-a-cloud (Sixty electrons from one function) {kind=activity kit=kitchen materials="dice 2 pieces"}
 
 You need squared paper, a pencil and two dice with ten sides, in two colours. One die gives the first digit and the other one the second, so each throw gives a number from 00 to 99. Without such dice use the printed list below. The lab takes half an hour, and two people are quicker than one.
 
 ::: safety {ghs=none}
 
-No chemical, no heat and no tool is used, so there is no pictogram. One thing only: a small die in the mouth of a small child can block its breath. Nobody under six plays along, and you count the dice at the end.
+No chemical, no heat and no tool is used, so there is no pictogram. One thing only: a small die in the mouth of a small child can block its breath. Nobody under six plays along, and you count the dice before you begin and at the end.
 
 :::
 
