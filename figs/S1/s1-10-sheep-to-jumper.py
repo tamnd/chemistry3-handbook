@@ -10,13 +10,13 @@ COLOURS = "real"
 
 @figure("s1-10-sheep-to-jumper", size=(FULL, 3.5), kind="story",
         alt="Four pictures. One: a worker cuts the wool from a sheep. A part of the back has no wool. Two: a worker washes the white wool in a large vat. "
-            "Three: a worker sits behind a wheel that turns wool into yarn. Four: a worker knits a red jumper, and a ball of red yarn lies near her.")
+            "Three: a worker stands beside a wheel that turns wool into yarn. Four: a worker knits a red jumper, and a ball of red yarn lies on the floor.")
 def sheep_to_jumper(c):
     page(c, FULL, 3.5)
     b1, b2, b3, b4 = four(c, 3.5)
     floor(c, b1, 0.8, GRASS)
     x, y = b1[0], b1[1]
-    p = person(c, "shearer", (x + 4.6, y + 0.75), 0.5, left=(-2.6, 3.1), right=(1.1, 2.4), mood="calm", look=(-0.9, -0.6))
+    p = person(c, "shearer", (x + 4.6, y + 0.75), 0.5, left=(-2.6, 3.1), right=(1.1, 2.4), look=(-0.9, -0.6))
     hat(p, "shearer")
     sheep(Art(c, (x + 2.75, y + 0.45), 1.0), shorn=0.42)
     q = Art(c, (x + 3.05, y + 2.35))

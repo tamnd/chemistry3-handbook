@@ -1,6 +1,6 @@
 """S1, Chapter 10, fig:frm-lab-label-steps. Four steps: the clothes on the table, a label, a card, the count."""
 
-from _s1 import TABLE, Art, box, page, person, thing
+from _s1 import TABLE, Art, box, page, person, thing, tube
 from _s1_10 import cardpic, floor, four, jumper, table_card
 
 from chb.figlib import FULL, figure
@@ -39,7 +39,6 @@ def lab_label_steps(c):
     thing(Art(c, (x + 3.4, y + 0.3), 1.72), "shirt", "cloth")
     table_card(c, (x + 3.4, y + 1.95), 1.45, 1.9, "cotton")
     q = Art(c)
-    from _s1 import tube
     q.shape(tube([(x + 6.3, y + 0.6), (x + 5.2, y + 1.2)], 0.95, 0.75), "#E4483C")
     q.shape(tube([(x + 5.2, y + 1.2), (x + 4.45, y + 1.6)], 0.42, 0.36), "#F4CFA6")
     q.dot((x + 4.25, y + 1.68), 0.3, "#F4CFA6", "#2B2B33", 1.1)

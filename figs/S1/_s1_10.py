@@ -255,10 +255,9 @@ def clay(a, w=1.0):
 
 
 def rawcup(a, fill="#B9765A", line="#6E3F2B"):
-    """A cup of clay that is not fired yet."""
-    a.shape(tube([(0.62, 1.3), (1.12, 1.25), (1.1, 0.65), (0.55, 0.5)], 0.2), fill, line, 1.2)
+    """A cup of clay on the wheel, not fired yet. It has no handle, because a handle cannot turn on a wheel between two hands."""
     a.shape(spline([(-0.75, 1.55), (-0.68, 0.6), (-0.42, 0.08), (0, 0.02), (0.42, 0.08), (0.68, 0.6), (0.75, 1.55), (0, 1.5)]), fill, line, 1.3)
-    a.shape(oval((0, 1.55), 0.75, 0.17), line, line, 1.1, opacity=0.5)
+    a.shape(oval((0, 1.55), 0.75, 0.17), "#8A5540", line, 1.1)
 
 
 def redrock(a, w=1.0):

@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s1-10-clay-to-cup", size=(FULL, 2.6), kind="story",
-        alt="Three pictures. One: a lump of wet brown clay. Two: a worker makes a cup of clay on a wheel that turns. Three: a white cup with a blue line.")
+        alt="Three pictures. One: a lump of wet brown clay. Two: a worker makes a cup of clay on a wheel that turns. Three: a white cup with a handle.")
 def clay_to_cup(c):
     page(c, FULL, 2.6)
     b1, b2, b3 = strip(c, 3, FULL, 2.6)
