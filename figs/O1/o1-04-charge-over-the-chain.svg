@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="250.4pt" viewBox="0 0 386.72 250.4">
 <!-- figure o1-04-charge-over-the-chain from figs/O1/o1-04-charge-over-the-chain.py, function charge_over_the_chain; fig:psh-charge-chain -->
-<metadata id="m3-figure">{"name": "o1-04-charge-over-the-chain", "source": "figs/O1/o1-04-charge-over-the-chain.py", "function": "charge_over_the_chain", "labels": ["fig:psh-charge-chain"], "sha256": "802b1f8deaff83d07d15a2fb0479808cb4296f257e6efda91c1ac8c70f984e8e", "kind": "mechanism", "alt": "Two drawings of one half of the dye without its proton, joined by a double-headed arrow. In the upper one the minus sign is at the oxygen atom on the ring, and five curved arrows lead from there over the ring and the chain. In the lower one the minus sign is at the oxygen atom at the far end of the chain."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-charge-over-the-chain", "source": "figs/O1/o1-04-charge-over-the-chain.py", "function": "charge_over_the_chain", "labels": ["fig:psh-charge-chain"], "sha256": "9daee0cfc8281dd5943e97a74d0fee8b85f546ac8cbe6ccee93e9f104926865e", "kind": "mechanism", "alt": "Two drawings of one half of the dye without its proton, joined by a double-headed arrow. In the upper one the minus sign is at the oxygen atom on the ring, and five curved arrows lead from there over the ring and the chain. In the lower one the minus sign is at the oxygen atom at the far end of the chain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

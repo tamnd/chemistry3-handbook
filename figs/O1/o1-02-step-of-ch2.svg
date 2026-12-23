@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-02-step-of-ch2 from figs/O1/o1-02-step-of-ch2.py, function step_of_ch2; fig:drw-step -->
-<metadata id="m3-figure">{"name": "o1-02-step-of-ch2", "source": "figs/O1/o1-02-step-of-ch2.py", "function": "step_of_ch2", "labels": ["fig:drw-step"], "sha256": "9a4f431b502cf8a036d6df51df47233dd2413f905fae77ad7d850bf15562d423", "kind": "graph", "alt": "Left, two pairs of zigzag chains, of 4 and of 5 carbon atoms, each pair with a band of contact between them; the longer pair has a longer band. Right, bars for the step of the boiling point for each new CH2: 47 degrees after ethane, 36 after butane, and 21 at the end."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-step-of-ch2", "source": "figs/O1/o1-02-step-of-ch2.py", "function": "step_of_ch2", "labels": ["fig:drw-step"], "sha256": "24b4a53d2c3d6a24ed197e8a7272a31545de73354471e3324a28904d54504409", "kind": "graph", "alt": "Left, two pairs of zigzag chains, of 4 and of 5 carbon atoms, each pair with a band of contact between them; the longer pair has a longer band. Right, bars for the step of the boiling point for each new CH2: 47 degrees after ethane, 36 after butane, and 21 at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

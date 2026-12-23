@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.31pt" height="194.47pt" viewBox="0 0 359.31 194.47">
 <!-- figure o1-02-solid-against-double-bonds from figs/O1/o1-02-solid-against-double-bonds.py, function solid_against; fig:drw-double-bonds -->
-<metadata id="m3-figure">{"name": "o1-02-solid-against-double-bonds", "source": "figs/O1/o1-02-solid-against-double-bonds.py", "function": "solid_against", "labels": ["fig:drw-double-bonds"], "sha256": "93b7c4fcfebc9b7bb2dd52787e4c8ef903d0ccc18f1dcbe981267739ea34bf4d", "kind": "graph", "alt": "Melting point against the number of double bonds. Without a double bond 69 degrees, with one cis double bond 16, with two minus 7, with three minus 17. The trans form with one double bond melts at 44 degrees. Two lines show a room at 20 and a refrigerator at 4 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-solid-against-double-bonds", "source": "figs/O1/o1-02-solid-against-double-bonds.py", "function": "solid_against", "labels": ["fig:drw-double-bonds"], "sha256": "78d4b9fb38f93775274ec86888772f3998c2c408179a9f7809d943836d29d1bd", "kind": "graph", "alt": "Melting point against the number of double bonds. Without a double bond 69 degrees, with one cis double bond 16, with two minus 7, with three minus 17. The trans form with one double bond melts at 44 degrees. Two lines show a room at 20 and a refrigerator at 4 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

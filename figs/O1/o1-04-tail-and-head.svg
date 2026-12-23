@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-04-tail-and-head from figs/O1/o1-04-tail-and-head.py, function tail_and_head; fig:psh-tail-and-head -->
-<metadata id="m3-figure">{"name": "o1-04-tail-and-head", "source": "figs/O1/o1-04-tail-and-head.py", "function": "tail_and_head", "labels": ["fig:psh-tail-and-head"], "sha256": "cfc6269a46caffdd8199a49334209ed30ed63107d9bafe73461243b0f4737801", "kind": "mechanism", "alt": "A chloride ion and a carbon atom with three methyl groups and a plus sign. One curved arrow starts at a lone pair of chlorine and ends at carbon. The box at the tail says: here is a pair, it stands at chlorine now. The box at the head says: here is room, the pair will be a bond to carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-tail-and-head", "source": "figs/O1/o1-04-tail-and-head.py", "function": "tail_and_head", "labels": ["fig:psh-tail-and-head"], "sha256": "87f7c7ad161d98c50fbe7d414c1cbdd3bf60e2de42032782c1eb0322b894b2e6", "kind": "mechanism", "alt": "A chloride ion and a carbon atom with three methyl groups and a plus sign. One curved arrow starts at a lone pair of chlorine and ends at carbon. The box at the tail says: here is a pair, it stands at chlorine now. The box at the head says: here is room, the pair will be a bond to carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

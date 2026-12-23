@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o1-02-packed-and-loose from figs/O1/o1-02-packed-and-loose.py, function packed_and_loose; fig:drw-packed -->
-<metadata id="m3-figure">{"name": "o1-02-packed-and-loose", "source": "figs/O1/o1-02-packed-and-loose.py", "function": "packed_and_loose", "labels": ["fig:drw-packed"], "sha256": "db083609e9790ad4c0ebfca0de83699756097da66a001d8a50b71098ddb7c309", "kind": "particles", "alt": "Two boxes of the same size. In the left one straight chains lie side by side in close rows. In the right one bent chains lie in all directions with holes between them, and there are fewer of them."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-packed-and-loose", "source": "figs/O1/o1-02-packed-and-loose.py", "function": "packed_and_loose", "labels": ["fig:drw-packed"], "sha256": "c007debbdbec8fab87a91b47f966611b5ad4c4d8b563e8ce61d9ec20607b7942", "kind": "particles", "alt": "Two boxes of the same size. In the left one straight chains lie side by side in close rows. In the right one bent chains lie in all directions with holes between them, and there are fewer of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

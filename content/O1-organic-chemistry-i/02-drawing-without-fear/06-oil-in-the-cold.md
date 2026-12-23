@@ -20,8 +20,9 @@ You need butter, olive oil and common sunflower oil. You also need three clear p
 - **On the floor:** oil and butter on a floor make people fall. Wipe them up at once with paper, and then with soap and water.
 - **Plastic, not glass:** the cups lean, and one can slide away. A plastic cup does not break into sharp pieces.
 - **No heat.** Nothing here is warmed on a stove, in a microwave oven or in hot water, because hot fat burns the skin and can catch fire. The cups become warm by standing in the room.
-- **Not food any more.** Each cup has the words "LAB, NOT FOOD" and the date of the first day on it. Nobody eats or tastes what is in the cups, on any day.
-- **In the cold:** in the refrigerator the cups stand covered on a tray, away from food, where no child under six years and no animal can reach them. Tell everybody who uses the refrigerator what they are.
+- **Not food any more.** Each cup has the words "LAB, NOT FOOD" on it, with the dates of the first and the last day. Nobody eats or tastes what is in the cups, on any day.
+- **Nothing is mixed in.** Only the plain fat from the shop goes into a cup: no water, no garlic, no herbs and no vegetable. A raw vegetable or herb under fat can make a poison that nobody sees or smells.
+- **In the cold:** in the refrigerator the cups stand covered on a tray, away from food, where no child under six years and no animal can reach them. Tell everybody who uses the refrigerator what they are. A cup with mould, or one that smells bad, goes into the bin at once, and nobody opens it first.
 - **Throw away,** at the latest after five days: scrape the fats into paper, and put the paper, the cups and the spoon into a bag. Close it, and put it into the waste bin on the same day. Fat does not go into the sink, because it becomes solid in the pipe. Then wash your hands with soap.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody calls the poison centre while you rinse [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, and ask the poison centre. Do not make the person throw up [@poisoncontrolfirstaid2026]. If somebody has trouble breathing, for example from an allergy, call the emergency number at once.
@@ -29,7 +30,7 @@ You need butter, olive oil and common sunflower oil. You also need three clear p
 
 :::
 
-1. Write on the cups: B for butter, O for olive oil, S for sunflower oil. Write "LAB, NOT FOOD" and the date on each one.
+1. Write on the cups: B for butter, O for olive oil, S for sunflower oil. Write "LAB, NOT FOOD" and the dates of the first and the last day on each one. The last day is five days from now, or earlier.
 2. Put 20 g of butter into cup B. On most packets there are marks for the weight. Press it flat with the spoon, so that it covers the floor of the cup.
 3. Put 20 mL of olive oil into cup O and 20 mL of sunflower oil into cup S. The spoon and your eye are good enough, if both cups are equally full.
 4. **The first test, in the warm room.** Put the book on the tray. Mark with the pen how high the fat stands at the side that you will tilt down. Lean the cup on the book and wait for 60 seconds. Mark on the same side how far the front of the fat has moved. Do the same with the other two cups, one after the other.
@@ -83,5 +84,5 @@ These are the causes that we expect. No reader has sent a result yet.
 
 Each of these is the lab again, so the whole safety box holds from its first line to its last.
 
-- Put a tiny piece of the cold butter, as large as a grain of rice, into the olive oil before it goes into the cold. Does the cloud come sooner?
+- Put the tray on the lowest shelf in place of the middle one. It is often colder there. Does the cloud come sooner?
 - Use another olive oil in cup O and nothing else. Is the kind of oil more important than the number of days?

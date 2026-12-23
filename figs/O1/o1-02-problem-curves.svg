@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-02-problem-curves from figs/O1/o1-02-problem-curves.py, function problem_curves; fig:drw-problem-curves -->
-<metadata id="m3-figure">{"name": "o1-02-problem-curves", "source": "figs/O1/o1-02-problem-curves.py", "function": "problem_curves", "labels": ["fig:drw-problem-curves"], "sha256": "b8d66fe1ddf47b578487283ba7fc7e05fd7738cbf322f22b9c97d3373d4663f2", "kind": "graph", "alt": "Boiling point against molar mass for three families P, Q and R. Q lies highest, P in the middle and R lowest. One point of P, near 88 grams per mole, lies under the line of its neighbours."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-problem-curves", "source": "figs/O1/o1-02-problem-curves.py", "function": "problem_curves", "labels": ["fig:drw-problem-curves"], "sha256": "19a5ba7343169d1c4767af3e71aa1551a3818bce5b486c7a69dbedfa88c76202", "kind": "graph", "alt": "Boiling point against molar mass for three families P, Q and R. Q lies highest, P in the middle and R lowest. One point of P, near 88 grams per mole, lies under the line of its neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

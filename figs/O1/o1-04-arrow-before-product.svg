@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o1-04-arrow-before-product from figs/O1/o1-04-arrow-before-product.py, function before_product; fig:psh-before-product -->
-<metadata id="m3-figure">{"name": "o1-04-arrow-before-product", "source": "figs/O1/o1-04-arrow-before-product.py", "function": "before_product", "labels": ["fig:psh-before-product"], "sha256": "4b77805329dfc825cc53577ca0278c97727785dd8afd390c15731981b201e8f7", "kind": "mechanism", "alt": "Three rows with water and hydrogen chloride on the left. In the first row there is no arrow and a card with a question mark covers the product. In the second row the two curved arrows are drawn and the card still lies there. In the third row the card has moved, and the oxonium ion and the chloride ion are there."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-arrow-before-product", "source": "figs/O1/o1-04-arrow-before-product.py", "function": "before_product", "labels": ["fig:psh-before-product"], "sha256": "76ad020bd2da003e36d1d303c41420c07986433591dffd7adc0ac6dcfb24cc73", "kind": "mechanism", "alt": "Three rows with water and hydrogen chloride on the left. In the first row there is no arrow and a card with a question mark covers the product. In the second row the two curved arrows are drawn and the card still lies there. In the third row the card has moved, and the oxonium ion and the chloride ion are there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.5pt" viewBox="0 0 370.05 194.5">
 <!-- figure o1-08-methyl-to-neopentyl from figs/O1/o1-08-methyl-to-neopentyl.py, function methyl_to_neopentyl; fig:sub-methyl-to-neopentyl -->
-<metadata id="m3-figure">{"name": "o1-08-methyl-to-neopentyl", "source": "figs/O1/o1-08-methyl-to-neopentyl.py", "function": "methyl_to_neopentyl", "labels": ["fig:sub-methyl-to-neopentyl"], "sha256": "3cd8fe4a1c0912d1afaf85d53fb9f19100131299d4a988ab9523f0bbc29e9a46", "kind": "graph", "alt": "Five points on an axis with powers of ten from 10 to the minus 9 to 1. Bromomethane 0.0344, bromoethane 0.00195, 1-bromopropane 0.000547, 1-bromo-2-methylpropane 0.000058, and 1-bromo-2,2-dimethylpropane 0.00000000826, which is far to the left. Beside them stand the skeletons."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-methyl-to-neopentyl", "source": "figs/O1/o1-08-methyl-to-neopentyl.py", "function": "methyl_to_neopentyl", "labels": ["fig:sub-methyl-to-neopentyl"], "sha256": "663dcab0fa90deffc49cb3a9e30d3c7a9414804d398b50925103a2acfabffeec", "kind": "graph", "alt": "Five points on an axis with powers of ten from 10 to the minus 9 to 1. Bromomethane 0.0344, bromoethane 0.00195, 1-bromopropane 0.000547, 1-bromo-2-methylpropane 0.000058, and 1-bromo-2,2-dimethylpropane 0.00000000826, which is far to the left. Beside them stand the skeletons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
