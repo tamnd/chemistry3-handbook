@@ -49,7 +49,7 @@ After each half-life half of what was there is left. After $n$ half-lives the sh
 :::
 
 ::: lean law:dec-half
-**A computer checked this.** Lean checked that the law holds for every time, also between two whole half-lives. Two things went in as they are. An atom has no age, and the share that is left changes without a jump. The share is a mean of many cases. How many atoms are left in one box is up to chance.
+**A computer checked this.** Lean checked that the law holds for every time, also between two whole half-lives. Three things went in as they are. An atom has no age, the share that is left changes without a jump, and it never becomes zero. The share is a mean of many cases. How many atoms are left in one box is up to chance.
 :::
 
 ::: figure fig:dec-half-and-half-again {fig=s13-12-half-and-half-again width=1}

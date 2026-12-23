@@ -36,13 +36,13 @@ Is this so on every floor, or only on the first three? You can see the reason on
 
 ::: derivation der:roo-square (Why the rooms fill a square)
 1. The first shell has one flat with one room. That is a square of 1 × 1 tiles.
-2. Now make a square one row and one column larger. A square with the side 2 needs 2 + 2 + 1 = 5 new tiles. A square with the side $n$ needs $n + n + 1$, and that is $2n + 1$.
-3. The new flat of the next shell has exactly that many rooms. After 1 come 3, 5 and 7, always two more. So each new flat makes the square one step larger.
-4. So shell $n$ has $n \times n$ rooms. With two electrons in each room it has $2n^2$ places.
+2. Now make a square one row and one column larger. A square with the side 2 needs 2 tiles for the new row, 2 for the new column and 1 for the corner. That is 5, the brown tiles in @fig:roo-twice-the-square. A square with the side $n$ needs $n + n + 1$, and that is $2n + 1$.
+3. The next shell has the same flats as the shell below and one new flat. The new flats have 3, 5 and 7 rooms, always two more. The new tiles are 3, 5 and 7 too, and $2n + 1$ grows by 2 each time $n$ grows by 1. So the new flat always fills the new row and the new column, and the square of side $n$ becomes the square of side $n + 1$.
+4. We begin with 1 × 1, and each step keeps the square. So shell $n$ has $n \times n$ rooms. With two electrons in each room it has $2n^2$ places.
 :::
 
 ::: lean der:roo-square
-**A computer checked this.** Lean checked both numbers for every shell $n$. That the flats have 1, 3, 5 rooms and so on, and that each room has two places, went in as it is. No proof can tell you that, only the atoms.
+**A computer checked this.** Lean checked both numbers for every shell $n$. That the flats have 1, 3, 5 rooms and so on, and that each room has two places, went in as they are. This proof cannot tell you why. The atoms tell you that it is so.
 :::
 
 ::: example ex:roo-places (The places of the third shell)

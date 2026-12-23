@@ -43,7 +43,7 @@ One number cannot tell you two unknown shares. Take one atom from each end and p
 The way forward always works: from the shares to the mean, there is one answer. The way back works with two isotopes only.
 
 ::: lean law:iso-weighted-mean
-**A computer checked this.** Lean checked the way back. With two isotopes of different mass, there is one mixture for each mean. With three such isotopes, all of them present, there is always another mixture with the same mean.
+**A computer checked this.** Lean checked the way back. With two isotopes of different mass, no two mixtures have the same mean. With three such isotopes, all of them present, there is always another mixture with the same mean.
 :::
 
 ## Two atoms joined {#sec:iso-chlorine-molecule}
