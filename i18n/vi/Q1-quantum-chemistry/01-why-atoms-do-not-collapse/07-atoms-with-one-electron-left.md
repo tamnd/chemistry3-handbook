@@ -55,7 +55,7 @@ Hãy tự làm trước. Đây là các số của chúng tôi.
 | $\ce{Al^12+}$ | 1729,0 | 10,231 |
 | $\ce{Ar^17+}$ | 3323,0 | 10,256 |
 
-- **Có nằm ngang không.** Từ $Z^2 = 1$ đến $Z^2 = 324$, năng lượng tăng từ 10 lên 3323 eV, mà tỉ số chỉ dời nửa phần trăm. Làm câu trả lời đầu tiên thì định luật này xuất sắc. Nhưng phần tăng là có thật. Với argon, độ không đảm bảo đo của bước sóng làm tỉ số xê dịch chưa đến 0,0001 eV, còn phần tăng là 0,057 eV.
+- **Có nằm ngang không.** Từ $Z^2 = 1$ đến $Z^2 = 324$, năng lượng tăng từ 10 lên 3323 eV, mà tỉ số chỉ dời chừng nửa phần trăm. Làm câu trả lời đầu tiên thì định luật này xuất sắc. Nhưng phần tăng là có thật. Với argon, độ không đảm bảo đo của bước sóng làm tỉ số xê dịch chưa đến 0,0001 eV, còn phần tăng là 0,057 eV.
 - **Đường thẳng.** Phép khớp cho $E/Z^2 = 10{,}2013 + 1{,}68 \times 10^{-4}\,Z^2$ (@fig:col-lab-line). Một phần nhỏ của các bước đầu, đến chừng 0,005 eV, là do khối lượng rút gọn: hạt nhân lithium (liti) nặng hơn proton nên ít nhúc nhích hơn.
 - **Phần tăng.** Argon cao hơn hydrogen 0,56 phần trăm, còn $(v/c)^2 = (18/137)^2$ là 1,73 phần trăm. Vậy phần tăng bằng chừng một phần ba của $(v/c)^2$. Với bước nhảy này, lí thuyết đầy đủ cho $\tfrac{5}{16}$ của nó, tức 0,54 phần trăm, và khối lượng rút gọn thêm vài phần trăm của một phần trăm.
 - **Lưu huỳnh.** Đường thẳng cho $E = 10{,}2444 \times 256 = 2622{,}6$ eV và 0,47276 nm. Cơ sở dữ liệu có một vạch đo được ở 0,47276(4) nm. Nếu bỏ qua phần tăng, bạn đã nói 0,4749 nm, và sai gấp năm mươi lần độ không đảm bảo đo.

@@ -37,7 +37,7 @@ Viết $x = 1/r$. Khi đó tổng là $E = Ax^2 - Bx$, một parabol. Hãy viế
 :::
 
 ::: exercise exr:col-inner-electron {level=2 kind=derivation}
-Electron trong cùng thấy gần như trọn điện tích $Ze$ của hạt nhân, và nó xuất phát ở $a_0/Z$. Hãy làm lại @der:col-fall-time với lực hút $ZK$, và chứng tỏ rằng thời gian rơi đi theo $1/Z^4$. Thời gian ấy là bao nhiêu với sắt, $Z$ = 26, và với oxygen (oxi)?
+Electron trong cùng thấy gần như trọn điện tích $Ze$ của hạt nhân, và nó xuất phát ở $a_0/Z$. Hãy làm lại @der:col-fall-time với lực hút $ZK$, và chứng tỏ rằng thời gian rơi tỉ lệ với $1/Z^4$. Thời gian ấy là bao nhiêu với sắt, $Z$ = 26, và với oxygen (oxi)?
 :::
 
 ::: exercise exr:col-proton-antiproton {level=2 kind=computation}
@@ -56,7 +56,7 @@ Một hạt chạy gần bằng tốc độ ánh sáng có năng lượng $pc$. 
 Đặt một mẩu vật chất vào một máy ép mạnh. Lúc đầu nó còn lún một chút, về sau thì hầu như không lún nữa.
 
 - *Bạn thấy gì.* Hãy nói trong một câu: cái cân và cây thước sẽ cho thấy điều gì?
-- *Các hạt làm gì.* Căn phòng của mỗi electron thay đổi ra sao, và ai trả tiền?
+- *Các hạt làm gì.* Căn phòng của mỗi electron thay đổi ra sao, và ai trả giá?
 - *Kí hiệu nói gì.* Lấy một nguyên tử hydrogen bị ép còn 40 pm. Hãy tìm độ dốc $\mathrm{d}E/\mathrm{d}r$ ở đó. Chia nó cho diện tích $4\pi r^2$ để được áp suất, rồi đổi ra bar (1 eV = 1,602 × 10⁻¹⁹ J).
 
 Đây chỉ là một nguyên tử trong một quả cầu, chưa phải chất rắn thật. Hãy nói vì sao độ lớn của câu trả lời vẫn có giá trị.

@@ -64,7 +64,7 @@ Dùng cho câu 3 của phần tự kiểm tra. Bốn nguyên tử, mỗi nguyên
 
 ## Hạt nhân nhẹ bằng electron {#sec:col-positron}
 
-Positron là hạt đối của electron, mang điện tích $+e$ và có cùng khối lượng. Trước khi huỷ nhau, hai hạt có thể tạo thành một nguyên tử, gọi là *positronium*. Hạt nào là hạt nhân? Không hạt nào cả. Chúng chạy quanh điểm ở chính giữa hai hạt (@fig:col-positron).
+Positron là phản hạt của electron, mang điện tích $+e$ và có cùng khối lượng. Trước khi huỷ nhau, hai hạt có thể tạo thành một nguyên tử, gọi là *positronium*. Hạt nào là hạt nhân? Không hạt nào cả. Chúng chạy quanh điểm ở chính giữa hai hạt (@fig:col-positron).
 
 ::: figure fig:col-positron {fig=q1-01-positron-as-a-nucleus width=0.9}
 Hai hạt nặng bằng nhau. Điểm đứng yên nằm ở chính giữa, và cả hai trả cùng một giá.
@@ -92,7 +92,7 @@ Trong hydrogen, tốc độ này chưa bằng một phần trăm tốc độ án
 Tốc độ tại điểm thấp nhất, tính theo phần của tốc độ ánh sáng, cho hạt nhân có một electron. Đường thẳng là @eq:col-speed. Từ chừng một nửa trở lên thì bạn không nên tin nó.
 :::
 
-Hạt chạy nhanh không theo $p^2/(2m)$. Điều đó lộ ra trong ánh sáng. Nếu định luật đúng mãi mãi thì năng lượng chia cho $Z^2$ phải như nhau ở mọi nguyên tử. Trong @fig:col-over-z, lúc đầu nó gần như không đổi, rồi nó đi lên. Ở argon, nó cao hơn nửa phần trăm, mà các chấm được đo chính xác hơn thế nhiều. Vậy ở đây bạn *nhìn thấy* công thức có giới hạn, và thấy nhờ ánh sáng của những nguyên tử chỉ còn một electron. Trong bài thực hành với số liệu của chương này, bạn sẽ tự tìm ra điều ấy. Bộ sách Q trở lại chuyện này trong tập Q6.
+Hạt chạy nhanh không theo $p^2/(2m)$. Điều đó lộ ra trong ánh sáng. Nếu định luật đúng mãi mãi thì năng lượng chia cho $Z^2$ phải như nhau ở mọi nguyên tử. Trong @fig:col-over-z, lúc đầu nó gần như không đổi, rồi nó đi lên. Ở argon, nó cao hơn chừng nửa phần trăm, mà các chấm được đo chính xác hơn thế nhiều. Vậy ở đây bạn *nhìn thấy* công thức có giới hạn, và thấy nhờ ánh sáng của những nguyên tử chỉ còn một electron. Trong bài thực hành với số liệu của chương này, bạn sẽ tự tìm ra điều ấy. Bộ sách Q trở lại chuyện này trong tập Q6.
 
 ::: figure fig:col-over-z {fig=q1-01-energies-over-z-squared width=0.9}
 Năng lượng của bước nhảy từ mức 1 lên mức 2, chia cho $Z^2$. Các chấm là số đo của tám nguyên tử, còn đường cong lấy từ lí thuyết đầy đủ [@kramida2024]. Đường nằm ngang là @eq:col-scaling.

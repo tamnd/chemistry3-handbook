@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy cho electron lại gần hơn. Nó được lợi năng lượng nhờ lực hút, và phải trả tiền cho căn phòng nhỏ hơn. Ta cần hai cột số và tổng của chúng.
+Hãy cho electron lại gần hơn. Nó được lợi năng lượng nhờ lực hút, và phải trả giá cho căn phòng nhỏ hơn. Ta cần hai cột số và tổng của chúng.
 
 ## Hai khoản, một tổng {#sec:col-two-costs}
 

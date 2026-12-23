@@ -14,7 +14,7 @@ Hai khoản, một tổng, và ba con số thu được.
 
 - *Bức tranh cũ hỏng.* Điện tích chạy vòng tròn thì phát ra ánh sáng. Hydrogen sẽ chỉ sống được 16 ps và sẽ phát sáng đủ mọi màu.
 - *Giá của căn phòng.* Sóng trong căn phòng cỡ $r$ có động lượng chừng $\hbar/r$. Nó tốn $\hbar^2/(2m_\mathrm{e}r^2)$. Phòng nhỏ đi một nửa thì giá gấp bốn.
-- *Không ai đẩy cả.* Hạt nhân chỉ hút. Lực hút trả tiền cho căn phòng, và ở gần hạt nhân thì nó trả không đủ.
+- *Không ai đẩy cả.* Hạt nhân chỉ hút. Lực hút trả giá cho căn phòng, và ở gần hạt nhân thì nó trả không đủ.
 - *Kích thước tốt nhất.* Tổng có một điểm thấp nhất, ở $a_0$ = 52,9 pm và −13,6 eV. Tại đó năng lượng chuyển động, lực hút và tổng theo tỉ lệ $+1$, $-2$, $-1$.
 - *Các nguyên tử khác.* Kích thước đi theo $1/(Zm_\mathrm{r})$ và năng lượng đi theo $Z^2m_\mathrm{r}$. Điều này đúng từ positronium đến argon, và ở argon thì lệch nửa phần trăm.
 - *Các giới hạn.* Hệ số đứng trước là do khéo chọn, không phải do suy ra. Chỉ riêng quy tắc Heisenberg thì chưa chứng minh được gì. Hình dạng của đám mây, các mức khác và electron thứ hai còn ở phía trước.

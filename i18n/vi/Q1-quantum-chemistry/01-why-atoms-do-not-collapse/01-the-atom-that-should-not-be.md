@@ -34,7 +34,7 @@ $$ P = \frac{2}{3}\cdot\frac{e^2}{4\pi\varepsilon_0}\cdot\frac{a^2}{c^3}. $$ {#e
 ::: derivation der:col-fall-time (Thời gian rơi) {lean="none: đạo hàm của một luỹ thừa, và một định luật vật lí lấy từ bên ngoài"}
 Viết $K$ thay cho $e^2/(4\pi\varepsilon_0)$. Gia tốc trên vòng tròn là $a = K/(m_\mathrm{e}r^2)$.
 
-Năng lượng @eq:col-circle-energy là $E = -K/(2r)$. Khi $r$ thay đổi theo thời gian, quy tắc hàm hợp của F1 cho
+Năng lượng @eq:col-circle-energy là $E = -K/(2r)$. Khi $r$ thay đổi theo thời gian, quy tắc dây chuyền của F1 cho
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = \frac{K}{2r^2}\,\frac{\mathrm{d}r}{\mathrm{d}t}. $$
 Vế này phải bằng $-P$, vì electron mất bao nhiêu thì ánh sáng mang đi bấy nhiêu:
 $$ \frac{K}{2r^2}\,\frac{\mathrm{d}r}{\mathrm{d}t} = -\frac{2}{3}\cdot\frac{K}{c^3}\cdot\frac{K^2}{m_\mathrm{e}^2r^4}. $$
