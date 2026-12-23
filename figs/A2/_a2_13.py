@@ -184,23 +184,28 @@ SPACE_BONDS = (("2", "3", 1), ("3", "10", 1), ("10", "9", 1), ("9", "2", 1), ("1
 SQUARE = ("2", "3", "9", "10")
 
 
+def _put(p, turn, tilt, scale, at):
+    """The point of the page, the depth and the factor of the perspective."""
+    q = models.view(p, turn, tilt)
+    f = models.EYE / (models.EYE - q[2])
+    return np.asarray(at, float) + scale * f * q[:2], float(q[2]), f
+
+
 def space(c, places, links, turn, tilt, scale, at, colour=RIGHT):
     """Balls and sticks from places with names, painted from back to front. The square of four carbon atoms is in colour with its
     numbers, the bonds between its corners are thick."""
     kind = {k: k[0] if k[0] in "OH" else "C" for k in places}
-    spot = {}
-    for k, p in places.items():
-        q = models.view(p, turn, tilt)
-        f = models.EYE / (models.EYE - q[2])
-        spot[k] = np.asarray(at, float) + scale * f * q[:2], float(q[2]), f
+    spot = {k: _put(p, turn, tilt, scale, at) for k, p in places.items()}
     parts = []
     for a, b, order in links:
-        p, q = spot[a][0], spot[b][0]
+        u, v = np.asarray(places[a], float), np.asarray(places[b], float)
+        cut = models.radius(kind[a]) / np.linalg.norm(v - u), 1 - models.radius(kind[b]) / np.linalg.norm(v - u)
+        p, q = (_put(u + s * (v - u), turn, tilt, scale, at)[0] for s in cut)
         on = a in SQUARE and b in SQUARE
         n = np.array([-(q - p)[1], (q - p)[0]]) / (np.linalg.norm(q - p) + 1e-9) * 0.09 * scale
         for k in range(order):
             s = (2 * k - order + 1) * n
-            parts.append(((spot[a][1] + spot[b][1]) / 2 - 0.05, lambda p=p + s, q=q + s, on=on: c.segment(p, q, color=colour if on else "ink", width=4.0 if on else 1.3)))
+            parts.append(((spot[a][1] + spot[b][1]) / 2, lambda p=p + s, q=q + s, on=on: c.segment(p, q, color=colour if on else "ink", width=4.0 if on else 1.3)))
     for k, (p, z, f) in spot.items():
         r = scale * f * models.radius(kind[k])
         if k in SQUARE:

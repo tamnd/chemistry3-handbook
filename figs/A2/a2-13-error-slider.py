@@ -1,10 +1,10 @@
-"""A2, Chapter 13, fig:wrg-slider. The odds of A against B on a scale of powers of ten, for errors from 1.5 to 10 ppm."""
+"""A2, Chapter 13, fig:wrg-slider. The odds of A against B on a scale of powers of ten, for errors from 1.6 to 10 ppm."""
 
 from _a2_13 import A, FULL, GREY, STRUT, S_A, S_B, Graph, figure, math, page
 
 
 @figure("a2-13-error-slider", size=(FULL, 2.9), aspect="auto", kind="graph",
-        alt="A falling curve. Across stands the error from 1.5 to 10 ppm, up the odds of A against B in powers of ten, from 1 to "
+        alt="A falling curve. Across stands the error from 1.6 to 10 ppm, up the odds of A against B in powers of ten, from 1 to "
             "ten thousand million. Three stops are marked: 1.6 million to 1 at 2 ppm, 35 to 1 at 4 ppm and 2.4 to 1 at 8 ppm.")
 def error_slider(c):
     page(c, FULL, 2.9)

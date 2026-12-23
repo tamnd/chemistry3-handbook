@@ -63,7 +63,7 @@ Three suspects A, B and C have the sums of squares 12, 40 and 44 ppm².
 :::
 
 ::: figure fig:wrg-two-bad {fig=a2-13-problem-one-bad-line width=1}
-Ten carbon atoms: the measured shift across, the computed one up. Two points leave the line. How do they lie to each other? Invented for this page.
+Ten carbon atoms: the measured shift across, the computed one up. Two points leave the line. How do they lie to each other? Nine points are drawn. The tenth, at 171.8, lies near the line outside the picture. Invented for this page.
 :::
 
 ::: exercise exr:wrg-which-map {level=2 kind=context}
