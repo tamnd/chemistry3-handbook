@@ -41,7 +41,7 @@ A museum at the University of Queensland has one from a biochemist's laboratory.
 In @fig:bee-match you are the hand on the knob.
 
 ::: figure fig:bee-match {fig=a1-10-match-the-depth interactive=match-the-depth width=1}
-The left tube has a known solution, 20 mm thick. The right one has the unknown. Move it until the halves of the circle are the same. In print you see three positions: too thin, equal, too thick. In the web edition you move the depth, and a new unknown is mixed for you each time. The colours are computed for the blue food colour.
+The left tube has a known solution, 20 mm thick. The right one has the unknown. Move it until the halves of the circle are the same. In print you see three positions: too thin, equal, too thick. In the web edition you choose one of six unknowns and move the depth. The colours are computed for the blue food colour.
 :::
 
 ## What an eye can see {#sec:bee-eye}
@@ -56,10 +56,10 @@ Below: how far off the depth can be before an eye sees it, if the eye notices 5 
 
 So match dark colours and not pale ones, says the picture. But not black ones: the eye needs some light, and the curve does not know this. The rule from the old laboratories was the same as yours will be: choose the thickness so that the colour is easy to see, and repeat the match many times, from above and from below.
 
-People worked like this for a long time. The history has a small puzzle in it. The museum in Queensland says that the instrument was invented in 1870. Other places give 1854, with a better form in 1868. We could not open a paper of Duboscq, so @fig:bee-in-time leaves the year open. From the 1930s and 1940s on a cell with a current took the place of the eye [@harveyac21spec]. The eye had one great virtue that the new instruments lost. It cannot say "0.4137". It can only say "equal", and nobody ever trusted it with four digits.
+People worked like this for a long time. The history has a small puzzle in it. The museum in Queensland says that the instrument was invented in 1870. Our search gave us earlier years too, and we could not open a paper of Duboscq. So @fig:bee-in-time leaves the year open. From the 1930s and 1940s on a cell with a current took the place of the eye [@harveyac21spec]. The eye had one great virtue that the new instruments lost. It cannot say "0.4137". It can only say "equal", and nobody ever trusted it with four digits.
 
 ::: figure fig:bee-in-time {fig=a1-10-colorimeters-in-time width=1}
-Five ways to read a colour, in the order in which they came. The years of the law and of the first electric instruments are from [@harveyac21spec]. The year of the colorimeter is not the same in all books.
+Five ways to read a colour, in the order in which they came. The years of the law and of the first electric instruments are from [@harveyac21spec]. The year of the colorimeter is left open, as the text says.
 :::
 
 ::: check chk:bee-which-tea

@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Pierre Bouguer found in 1729 that light which goes through a clear body gets weaker by the same *factor* for each equal layer. Johann Lambert put it into the form of a law in 1760. August Beer added the concentration in 1852 [@harveyac21spec]. So the length has been in the law for more than a century longer than the amount. Some books write all three names.
+Pierre Bouguer found in 1729 that light which goes through a clear body gets weaker by the same *factor* for each equal layer. Johann Lambert put it into the form of a law in 1760. August Beer added the concentration in 1852 [@harveyac21spec]. So the length was in the law for more than a century before the amount. Some books write all three names.
 :::
 
 ::: note {for=history}
@@ -14,9 +14,9 @@ Jules Duboscq was a maker of optical instruments in Paris. His colorimeter, with
 
 ## Where it is used today
 
-A nurse puts a clip on a finger, and a number for the oxygen in the blood appears. The clip sends two colours of light through the finger. Blood with oxygen and blood without it take them differently, so two readings can tell the two forms apart, as in @exr:bee-two-dyes. The finger itself takes much more light than the blood does. The trick is that the blood in the arteries beats and the rest of the finger does not. The part that changes with the pulse is measured against the part that stays, and so the finger is its own blank.
+A nurse puts a clip on a finger, and a number for the oxygen in the blood appears. The clip sends two colours of light through the finger. One is red, near 660 nm, and the other is infrared, near 940 nm. Blood with oxygen and blood without it take them differently, so two readings can tell the two forms apart, as in @exr:bee-two-dyes. Skin and bone take light too, but they do not beat, and the blood in the arteries does. The part that changes with the pulse is separated from the part that stays [@wikipediapulseoximetry2026]. So the finger is its own blank.
 
-Water works, food laboratories and hospitals measure a large part of their numbers with a colour that they make themselves. The substance they look for has no colour, so they add a helper that turns it into something with a strong one, as the iron in @exr:bee-iron-orange.
+Laboratories for water and for food often make the colour that they measure. The substance they look for has no colour, or too little, so they add a helper that turns it into something with a strong one, as the iron in @exr:bee-iron-orange.
 
 ## Where it goes
 

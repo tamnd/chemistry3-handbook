@@ -221,7 +221,7 @@ Twice the way against twice the concentration first, then the slit, then somethi
 | 3 | $2c$ | 1 cm | 20 nm | twice the concentration |
 | 4 | $c$ | 1 cm | 2 nm | with 5: is it the band? |
 | 5 | $2c$ | 1 cm | 2 nm | with 4: is the line straight now? |
-| 6 | a very strong one | 1 cm | 2 nm | the ceiling |
+| 6 | the strongest one | 1 cm | 2 nm | the ceiling |
 
 The first three come first, because they decide between the bottle and the instrument.
 

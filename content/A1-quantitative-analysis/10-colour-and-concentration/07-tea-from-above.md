@@ -16,7 +16,7 @@ Two equal glasses on white paper near a window. Each has a sleeve of dark paper,
 
 ::: lab lab:bee-two-depths (Two depths, one colour) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="tea-bag 2 pieces, warm-water 400 mL, water, food-colour 1 mL, paper 4 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need two bags of black tea, tap water, two equal clear glasses with straight sides and a flat bottom, at least 10 cm high and about 6 cm wide, a large jug, four small jugs or jars, a spoon, a ruler with millimetres, white paper, dark paper, a pocket scale, and a pencil. For the last section you also need a food colour. Take glasses that need not go back to the kitchen. The lab takes about an hour and a half, and an adult is there the whole time.
+You need two equal clear glasses with straight sides and a flat bottom, at least 10 cm high and about 6 cm wide. You also need two bags of black tea, tap water, a large jug, four small jugs or jars, a spoon, a ruler with millimetres, white paper, dark paper, a pocket scale, and a pencil. The last section needs a food colour too. Take glasses that need not go back to the kitchen. The lab takes about an hour and a half, and an adult is there the whole time.
 
 ::: safety
 
@@ -29,7 +29,7 @@ Read this first. The danger is a cup that looks like something to drink.
 - **The floor and the cloth:** spilled water makes a floor slippery, so wipe it up at once. Tea and food colour stain cloth. Wear something old.
 - **The scale** runs on a battery and not on a cable, because water is near. **Its battery:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** all liquids go into the sink with water, and the bags go into the waste bin. The glasses, the jugs and the spoon do not go back to the kitchen. Wipe the table and wash your hands.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes [@poisoncontrol2026]. Take out contact lenses only after the water has begun to run. Then call the poison centre.
 - **If something goes wrong,** call the poison centre or the emergency number of your country. Write the number here before you start: ______
 
 :::
@@ -79,7 +79,7 @@ Do your own table first.
 Room for your four points. The line is the law, and the two dashed lines are 10 percent away from it. Computed, not measured.
 :::
 
-**The scatter.** Take $s$ in percent of the mean. If your eye notices a difference of 5 percent of the light, and if the strong tea takes three quarters of the light on its way down and up, then a match can be off by $0.022/0.60$, about 4 percent. In the row with the share 0.40 the depth is 50 mm, and this is 2 mm. We expect something between 3 and 10 percent from most people. It is a sum on paper, and your eye is the judge.
+**The scatter.** Take $s$ in percent of the mean. Suppose that your eye notices a difference of 5 percent of the light, and that the strong tea takes three quarters of the light on its way down and up. Then a match can be off by $0.022/0.60$, about 4 percent. In the row with the share 0.40 the depth is 50 mm, and this is 2 mm. We expect something between 3 and 10 percent from most people. It is a sum on paper, and your eye is the judge.
 
 **The shift.** Now compare the mean with $20/x$. Its scatter is $s/\sqrt5$, less than half of $s$. If the mean lies further away than twice this, luck does not explain it. There are three usual suspects. The light comes from one side, and the glass at the window looks clearer: this is why the glasses change places. The deep glass gets less light at its bottom, because its walls take some. Or the tea is not clear. A cloudy tea throws light back up, and the law does not know this.
 

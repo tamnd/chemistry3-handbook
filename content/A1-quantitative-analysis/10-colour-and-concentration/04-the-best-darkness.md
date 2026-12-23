@@ -40,7 +40,7 @@ $$ \frac{\Delta c}{c} = \frac{\Delta A}{A} = \frac{0.434\,\Delta T}{T \cdot A} .
 
 Read the fraction as a sentence. The product $T \cdot A$ stands below. In a clear sample $A$ is small, and in a dark one $T$ is small. Both are fatal, and the best place is where their product is largest. @exr:bee-best-darkness finds it with a derivative.
 
-## Where the best place really is {#sec:bee-best-darkness}
+## Where the best place is {#sec:bee-best-darkness}
 
 You will read "the best absorbance is 0.434" in many books. Now you can see what stands behind it: an instrument whose error is *the same number of light* at each darkness. Such an error comes from a scale that somebody reads, or from electric noise in the detector. It was the main error of the old instruments, and it is so in a cheap photometer today.
 
@@ -73,7 +73,7 @@ The habit of a good analyst is a small one. Look at the absorbance *before* you 
 
 1. The first one has $A = 2.3$ in a cell of 1 cm. You have water, a pipette of 5 mL, flasks of 25 and 50 mL, and a cell of 2 mm. Name two things that you can do.
 2. The second one has $A = 0.02$. A friend says: "Thin it, then it is easier to see through." What do you say?
-3. An instrument shows 0.434 for each sample that you put in. Are you happy?
+3. An instrument shows 0.434 for each sample that you put in. Do you believe it?
 :::
 
 ::: figure fig:bee-check-todo {fig=a1-10-check-what-to-do width=1}

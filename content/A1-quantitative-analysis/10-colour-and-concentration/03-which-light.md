@@ -9,7 +9,7 @@ An eye that says "equal" may look at all colours at once. An instrument that say
 Send light of one colour after the other through the same blue liquid, and write down the absorbance each time. The curve that you get is a **spectrum**, and @fig:bee-spectrum has a real one. The dye is methylene blue, which laboratories use to stain cells and which hospitals use as a medicine. Scott Prahl measured it in water, and he put a value for every second nanometre on the web, for everybody to use [@prahlmb].
 
 ::: figure fig:bee-spectrum {fig=a1-10-spectrum-and-colour width=1}
-Methylene blue in water, 10 µmol/L in a cell of 1 cm. The dye takes red light, with a top near 664 nm. Blue light, near 450 nm, comes through almost untouched, and this is the light that you see. The colours below the axis are near to real ones. Data from [@prahlmb].
+Methylene blue in water, 10 µmol/L in a cell of 1 cm. The dye takes red light, with a top near 664 nm. Blue light, near 450 nm, comes through almost untouched, and this is the light that you see. The small tooth at 656 nm is in the table of the source too; a dye in water has no band as narrow as this, so it probably comes from the measurement. The colours below the axis are near to real ones. Data from [@prahlmb].
 :::
 
 Read the figure from right to left. At 760 nm the dye does nothing. At 664 nm it takes four fifths of the light. At 450 nm it lets 97 parts in a hundred through. White light without its red looks blue. So if you want to measure a *blue* dye, you must look with *red* light. Beginners often choose the colour that they see. That is the light the dye does not touch: at 450 nm twice the dye changes the light from 97 to 95 parts.
@@ -40,20 +40,20 @@ Now make the liquid twice as strong. The two absorbances are 2 and 1, the lights
 Three bands of light on the spectrum of methylene blue, and what they do to the line. A band of 20 nm at the top reads 4 to 5 percent too low, and its line is nearly straight. The same band on the flank bends the line. A band of 2 nm on the flank is good. Computed from the data of [@prahlmb]; the light is taken as equally strong in the whole band.
 :::
 
-The table has the numbers of @fig:bee-slit. In its head stands the absorbance that light of one colour, at the middle of the band, would give. Look at the last column. At the top the reading is 4.6 percent too low for the strongest solution and 4.0 percent for the weakest. That is a slope which is a little smaller, and nobody minds: you measure your slope yourself. On the flank the same slit begins 1 percent too high and ends 28 percent too low.
+The table has the numbers of @fig:bee-slit. In its head stands the absorbance that light of one colour, at the middle of the band, would give. Look at the last column. At the top the reading is 4.6 percent too low for the strongest solution and 4.1 percent for the weakest. That is a slope which is a little smaller, and nobody minds: you measure your slope yourself. On the flank the same slit begins 1 percent too high and ends 28 percent too low.
 
 | Band | $A = 0.25$ | $A = 0.5$ | $A = 1$ | $A = 1.5$ | $A = 2$ |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2 nm at 665 nm | 0.250 | 0.500 | 1.000 | 1.500 | 2.000 |
-| 20 nm at 665 nm | 0.240 | 0.479 | 0.956 | 1.433 | 1.908 |
+| 20 nm at 665 nm | 0.240 | 0.479 | 0.957 | 1.434 | 1.909 |
 | 2 nm at 685 nm | 0.250 | 0.499 | 0.998 | 1.494 | 1.990 |
-| 20 nm at 685 nm | 0.253 | 0.474 | 0.847 | 1.161 | 1.443 |
+| 20 nm at 685 nm | 0.253 | 0.474 | 0.848 | 1.164 | 1.447 |
 
 ::: figure fig:bee-slit-slider {fig=a1-10-slit-slider interactive=slit-slider width=1}
 Open the slit and watch the line. In print you see bands of 2, 10, 20 and 40 nm at 685 nm. In the web edition you choose the width of the band and its place on the spectrum of methylene blue.
 :::
 
-How narrow is narrow enough? Compare the band of the light with the band of the *dye*. The textbook of Harvey says that a tenth is good enough [@harveyac21]. The people at the National Bureau of Standards in the United States, who make the solutions with which others test their instruments, computed it for a band of the usual bell shape [@nbs26054]. With a tenth, the top reads 0.5 percent too low, and with a twentieth 0.1 percent. For most dyes in water, whose bands are 50 nm wide or more, a slit of 2 to 5 nm is fine. For the sharp lines of atoms in a flame it is hopeless, and they need another kind of lamp (Volume A3).
+How narrow is narrow enough? Compare the band of the light with the band of the *dye*. The textbook of Harvey says that a tenth is good enough [@harveyac21spec]. The people at the National Bureau of Standards in the United States, who make the solutions with which others test their instruments, computed it for a band of the usual bell shape [@nbs26054]. With a tenth, the top reads 0.5 percent too low, and with a twentieth 0.1 percent. For most dyes in water, whose bands are 50 nm wide or more, a slit of 2 to 5 nm is fine. For the sharp lines of atoms in a flame it is hopeless, and they need another kind of lamp (Volume A3).
 
 A slit is a bargain, too. Narrow gives a straight line, and it gives little light, so that the last digits begin to jump. Wide gives much light and a bend. You open it as far as the dye allows, and not further.
 
@@ -87,7 +87,7 @@ In @fig:bee-two-spectra you see two pictures, each with two curves. One pair is 
 Left and right: two solutions each. Below: the same curves, each divided by its own highest value. One pair becomes one curve, and that pair is one dye. The dyes are invented.
 :::
 
-Height is not a sign of a substance, because height is how much there is. Shape is. If one curve is the other one times a number *at each wavelength*, it can be the same dye. Divide the two curves, point by point: one dye gives a flat line. In a study at Valencia, 25 to 40 percent of the students took the thinned solution for a second substance [@domenech2010]. The mistake is easy to make in one more way. If the picture shows $T$ and not $A$, the curves of one dye do *not* differ by a factor, and then nothing fits.
+Height is not a sign of a substance, because height is how much there is. Shape is. If one curve is the other one times a number *at each wavelength*, it can be the same dye. Divide the two curves, point by point: one dye gives a flat line. In a study at Valencia, 25 to 40 percent of the students did not see that two such curves can be one dye at two concentrations [@domenech2010]. The mistake is easy to make in one more way. If the picture shows $T$ and not $A$, the curves of one dye do *not* differ by a factor, and then nothing fits.
 
 ::: check chk:bee-choose-a-light
 @fig:bee-check-light has the spectra of two invented dyes, P and Q, for 1 mg/L of each.

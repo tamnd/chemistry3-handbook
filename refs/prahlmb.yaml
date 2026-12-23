@@ -1,0 +1,13 @@
+key: prahlmb
+type: web
+authors:
+  - "Scott Prahl"
+title: "Optical Absorption of Methylene Blue"
+publisher: "Oregon Medical Laser Center"
+year: 1998
+url: "https://omlc.org/spectra/mb/mb-water.html"
+accessed: 2026-12-23
+open: true
+note: "A table of the molar coefficient in water from 200 to 800 nm in steps of 2 nm, measured at 10 µmol/L in a cell of 1 cm. The notes of the page are of March 1998. The values that we use are in data/A1/methylene-blue."
+uses:
+  A1/10: "The spectrum of methylene blue, and what a slit makes of it."

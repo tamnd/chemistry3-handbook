@@ -64,7 +64,7 @@ The law itself is not broken here. For each *form* it holds as it did before. Wh
 
 @sec:bee-five-strengths has a real pair, the two ions of chromium(VI), and there you find the chemistry in the third digit of an old table.
 
-Two more things can bend a line when a solution is really strong, above about 0.01 mol/L. The molecules are then so close that they change each other's colour. And the solution bends light in another way than the solvent does. Harvey calls this the fundamental limit of the law [@harveyac21]. In thin solutions you may forget it.
+Two more things can bend a line when a solution is strong, above about 0.01 mol/L. The molecules are then so close that they change each other's colour. And the solution bends light in another way than the solvent does. Harvey calls this the fundamental limit of the law [@harveyac21spec]. In thin solutions you may forget it.
 
 ## Which of the three is it? {#sec:bee-which-bend}
 
