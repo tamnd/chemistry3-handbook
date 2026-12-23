@@ -135,7 +135,7 @@ So for each hundred molecules below there are 13 or 14 above. The same calculati
 | ----------- | ------: | ------: | ------: | ------: |
 | 1 kJ/mol | 0.300 | 0.670 | 0.887 | 0.961 |
 | 5 kJ/mol | 0.0024 | 0.135 | 0.548 | 0.818 |
-| 10 kJ/mol | 0.000 006 | 0.018 | 0.300 | 0.670 |
+| 10 kJ/mol | $6\times10^{-6}$ | 0.018 | 0.300 | 0.670 |
 
 *Look back.* Ten kilojoules at 3000 K give the same number as one kilojoule at 300 K. Only the quotient of the two counts.
 :::

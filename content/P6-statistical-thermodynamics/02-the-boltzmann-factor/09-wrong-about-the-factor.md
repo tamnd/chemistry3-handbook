@@ -7,7 +7,7 @@ Five sentences that you will hear, or say. Answer each question before you read 
 ::: misconception mis:bol-equal-share (Equal chance means equal share)
 Energy is handed round at random. So after a while each molecule has about the same?
 
-No. The even distribution is one way of many millions. In @sec:bol-three-players it is one of ten already for three players. A fair rule makes all *ways* equally frequent, and in most ways the energy lies with a few. After 200 fair draws four of our ten players had nothing.
+No. The even distribution is one way of many millions. In @sec:bol-three-players it is one of ten already for three players. A fair rule makes all *ways* equally frequent, and in most ways a small part of the players holds a large part of the energy. After 200 fair draws four of our ten players had nothing.
 :::
 
 ::: misconception mis:bol-mean-energy (Most molecules have the mean energy)
@@ -29,7 +29,7 @@ Smith, Mountcastle and Thompson found that many students do not see when the fac
 :::
 
 ::: misconception mis:bol-one-level (High levels are empty)
-At 300 K a level with $\varepsilon = 10\,kT$ has the factor 0.000 045. So nobody is there?
+At 300 K a level with $\varepsilon = 10\,kT$ has the factor $4.5\times10^{-5}$. So nobody is there?
 
 One in 22,000 is there (@sec:bol-turn has the table for other gaps). In a millimole these are more than $10^{16}$ molecules. The share is tiny and the number is huge, and much of chemistry is made by this number. A reaction does not wait until *most* molecules have enough energy (@eq:fas-arrhenius).
 :::

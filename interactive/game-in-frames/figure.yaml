@@ -19,7 +19,7 @@ readout:
     digits: 0
 say:
   start:
-    en: "The even start. It is one way of 211 915 132."
+    en: "The even start. It is one way of 211,915,132."
     vi: "Khởi đầu chia đều. Đó là một cách trong 211 915 132 cách."
   early:
     en: "The even start falls apart. No draw favours anybody, and still the columns grow apart."

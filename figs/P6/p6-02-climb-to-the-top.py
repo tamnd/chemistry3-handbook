@@ -31,7 +31,7 @@ def f(c):
     for u, v in step.items():
         c.circle(g(u, v), 0.06, color=FACTOR, width=0.5, fill=FACTOR, layer=MARK)
     words(c, 7.4, 6.6, "factor of one more exchange", pos="right")
-    words(c, *g(59.5, 0.5), "more ways", color=MANY, size=SMALL)
-    words(c, *g(74, 1.6), "fewer ways", color=MANY, size=SMALL)
+    words(c, *g(62.5, 2.75), "more ways", color=MANY, size=SMALL)
+    words(c, *g(75.5, 0.7), "fewer ways", color=MANY, size=SMALL)
     words(c, 3.6, 0.45, "molecules on level 3")
     words(c, 10.4, 0.45, "molecules on level 3")

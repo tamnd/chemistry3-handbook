@@ -24,10 +24,10 @@ All the work is with numbers. Perrin made two such counts with grains of one res
 A cubic centimetre of the resin weighs 0.2067 g more than one of water. This was measured for the larger grains. Take it for both, since it is the same resin. The text gives 20 °C for the larger grains [@perrin1910], and it prints no temperature for the smaller ones. Take 20 °C for both, as in P1.
 
 1. *One share for equal steps.* For each series divide each number by the one before it. Do you get the same share each time?
-2. *A share for each micrometre.* From the first and the last number find $s$ in $n = n_0\,\mathrm{e}^{-sy}$ for both series.
-3. *The price goes with the mass.* A grain is a sphere, so its mass goes as the cube of the radius. Which quotient of the two $s$ do you expect? Which one do you find?
-4. *Now with today's $k$.* Compute $mg/(kT)$ for both grains. Compare it with your two $s$.
-5. *Look for the culprit.* In step 4 something is wrong, in both series. Think of the four things that went in: radius, density, temperature, counting. Which of them could spoil both series by nearly the same factor and leave step 3 as good as it is?
+2. *A share for each micrometre.* From the first and the last number find $a$ in $n = n_0\,\mathrm{e}^{-ay}$ for both series.
+3. *The price goes with the mass.* A grain is a sphere, so its mass goes as the cube of the radius. Which quotient of the two $a$ do you expect? Which one do you find?
+4. *Now with today's $k$.* Compute $mg/(kT)$ for both grains. Compare it with your two $a$.
+5. *Look for the culprit.* In step 4 something is wrong, in both series. Think of the four things that went in: radius, difference of the densities, temperature, counting. Which of them could spoil both series by nearly the same factor and leave step 3 as good as it is?
 
 :::
 
@@ -53,7 +53,7 @@ The factor says 0.55 for each step, and he found about 0.49.
 
 **The constant.** Today's $k$ gives 0.0200 for the larger grains and 0.0058 for the smaller ones. Both measured falls are steeper, by 18 % and by 20 %. In a table of Perrin's time this made the number of molecules 18 % too large.
 
-**The culprit.** Counting errors would push the two series in different directions. The temperature would have to be 45 or 50 degrees lower, and then the water is ice. A density that is too small by 18 % would do it, for both series at once. So would a radius that is about 6 % too small in both. The data cannot tell which of the two it was. But they do tell that the *law* is right and one *input* is wrong. That is worth more than a single good number.
+**The culprit.** Counting errors would push the two series in different directions. The temperature would have to be 45 or 50 degrees lower, and then the water is ice. A larger difference of the densities would do it, for both series at once: 0.244 g for each cubic centimetre, and not 0.207. For the resin itself this is an error of only 3 %. So would a radius that is about 6 % too small in both. The data cannot tell which of the two it was. But they do tell that the *law* is right and one *input* is wrong. That is worth more than a single good number.
 
 ## Read it as a thermometer {#sec:bol-lab-thermometer}
 

@@ -14,7 +14,7 @@ The same ten players at the start and after 200 draws. The names were drawn with
 
 Three players have 26 of the 30 squares. Four have nothing at all. Yet the rules were the same for everybody, up to the last draw. If you let the game go on, the rich become poor and others become rich. But the picture as a whole stays like this: some with nothing, a few with one or two, and one or two with a pile. The even start never comes back.
 
-This is not a story about people. The players are molecules, and the squares are packets of energy. Molecules in a liquid or a gas pass energy to each other at each collision, and no collision asks who has enough. So most of the energy lies with a few, at each moment, in every sample that you have ever touched. The few are the ones that react, that leave the liquid, and that conduct in the chip of your phone.
+This is not a story about people. The players are molecules, and the squares are packets of energy. Molecules in a liquid or a gas pass energy to each other at each collision, and no collision asks who has enough. So a small part of the molecules holds a large part of the energy, at each moment, in every sample that you have ever touched. They are the ones that react, that leave the liquid, and that conduct in the chip of your phone.
 
 ::: figure fig:bol-three-views {fig=p6-02-three-views-warming width=1}
 Warm water seen in three ways. Left: a thermometer shows one number. Middle: the molecules sit on a ladder of energies, many low and few high. Right: the curve that falls by the same share for each step.
