@@ -126,7 +126,7 @@ def row(name, small=False):
     """A row in TeX: T2g gives an upright T with 2g below, and small=True the small letter of an orbital."""
     bare = name.rstrip("'")
     letter = bare[0].lower() if small else bare[0]
-    return r"\mathrm{" + letter + ("_{" + bare[1:] + "}" if bare[1:] else "") + "}" + name[len(bare):]
+    return r"\mathrm{" + letter + ("_{" + bare[1:] + "}" if bare[1:] else "") + name[len(bare):] + "}"
 
 
 SETS = [("x", "y", "z"), ("R_x", "R_y", "R_z"), ("xy", "xz", "yz"), ("x", "y"), ("R_x", "R_y"), ("z^2", "x^2 - y^2"), ("x^2 - y^2", "xy"), ("xz", "yz")]
@@ -190,7 +190,7 @@ def table(c, x, y, g, only=None, w=0.95, h=0.56, first=1.15, more=True, turns=Tr
 
 def check():
     assert move("C2'", 3) == "3C_{2}'" and move("s(xz)") == r"\sigma(xz)" and move("sd", 6) == r"6\sigma_\mathrm{d}" and move("i") == "i"
-    assert row("T2g") == r"\mathrm{T_{2g}}" and row("A2''") == r"\mathrm{A_{2}}''" and row("E", True) == r"\mathrm{e}"
+    assert row("T2g") == r"\mathrm{T_{2g}}" and row("A2''") == r"\mathrm{A_{2}''}" and row("E", True) == r"\mathrm{e}"
     assert group("C2v") == r"\mathrm{C_{2v}}" and group("Oh") == r"\mathrm{O_{h}}" and group("O") == r"\mathrm{O}"
     assert functions("C2v")["B1"] == ("x, R_y", "xz") and functions("Oh")["A1g"] == ("", "x^2 + y^2 + z^2")
     assert functions("C3v")["E"] == ("(x, y), (R_x, R_y)", "(x^2 - y^2, xy), (xz, yz)") and functions("Td")["T2"] == ("(x, y, z)", "(xy, xz, yz)")
