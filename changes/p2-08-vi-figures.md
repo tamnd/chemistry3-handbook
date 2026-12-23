@@ -1,0 +1,1 @@
+- Fixed: six Vietnamese pictures of P2 Chapter 8 are drawn again with the new form of the large numbers.
