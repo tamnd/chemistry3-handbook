@@ -9,8 +9,8 @@ BALLS = ((1.0, 3.75, 0), (2.8, 3.95, 70), (4.55, 3.65, 140), (1.9, 2.3, 200), (3
 
 
 @figure("e1-06-protein-opens", size=(FULL, 2.3), kind="particles",
-        alt="Left raw egg white: six small tangles apart from each other in water. Each has dark dots at its outside and brown dots in its middle. An "
-            "arrow with the word heat leads to the right: there long open chains with dark and brown dots cross and touch, and they form a net.")
+        alt="Left raw egg white: six small tangles apart from each other in water. Each has blue dots at its outside and brown dots in its middle. An "
+            "arrow with the word heat leads to the right: there long open chains with blue and brown dots cross and touch, and they form a net.")
 def opens(c):
     page(c, FULL, 2.3)
     for x in (0.0, 7.4):

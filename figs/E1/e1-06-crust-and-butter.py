@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure, photo
 
 @figure("e1-06-crust-and-butter", size=(FULL, 2.3), kind="photograph",
         alt="Left a shiny steel pan from above. Dark brown and black crusts of meat stick to its floor, and between them the bare metal shows. "
-            "Right a black pan with a coating. A piece of butter has slid over the floor and has left a wet shiny track.")
+            "Right a black pan with a coating. A piece of butter has slid over the floor and has left a white track of foam.")
 def opening(c):
     page(c, FULL, 2.3)
     photo.show(c, photo.read("photos/steel-pan-crust"), 6.5, (0, 5.75), credit=False)

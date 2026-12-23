@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.1pt" height="165.67pt" viewBox="0 0 349.1 165.67">
 <!-- figure e1-06-metal-under-its-skin from figs/E1/e1-06-metal-under-its-skin.py, function under; fig:pan-under -->
-<metadata id="m3-figure">{"name": "e1-06-metal-under-its-skin", "source": "figs/E1/e1-06-metal-under-its-skin.py", "function": "under", "labels": ["fig:pan-under"], "sha256": "010e77e997012fce29760c3a904556658e8163b988e27ce7bbf6bcca4d039175", "kind": "particles", "alt": "A cut through the surface of stainless steel. Below are five rows of metal atoms in order, most of them grey iron and about one in five purple chromium. On them lies a layer of red oxygen ions and metal ions, most of these purple, without neat rows. Two molecules of oxygen float in the air above."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-metal-under-its-skin", "source": "figs/E1/e1-06-metal-under-its-skin.py", "function": "under", "labels": ["fig:pan-under"], "sha256": "b58b05c88f40e70ab4a7d473c351d93bdac498dd54c79d06494a432d08755ecd", "kind": "particles", "alt": "A cut through the surface of stainless steel. Below are six rows of metal atoms in order, most of them grey iron and about one in six purple chromium. On them lies a layer of red oxygen ions and metal ions, most of these purple, without neat rows. Two molecules of oxygen float in the air above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

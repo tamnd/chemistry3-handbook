@@ -97,8 +97,10 @@ def wavy(x0, x1, y, swing=0.16, wave=1.1, seed=0, n=90):
     return [(x0 + (x1 - x0) * k / n, y + swing * math.sin(2 * math.pi * (x1 - x0) * k / n / wave + seed) + 0.4 * swing * math.sin(5.1 * k / n * (x1 - x0) + 2 * seed)) for k in range(n + 1)]
 
 
-def oxide(c, x0, x1, y, rows, r=0.13, share=0.8, seed=6, groups=False):
-    """Rows of ions of the skin, with 2 metal ions for 3 of oxygen, placed by chance. Gives the oxygen ions of the upper row."""
+def oxide(c, x0, x1, y, rows, r=0.13, share=0.8, seed=6, metal=None):
+    """Rows of ions of the skin, with 2 metal ions for 3 of oxygen, placed by chance. Gives the oxygen ions of the upper row.
+
+    The list metal takes the metal ions of the upper row."""
     rng, top = random.Random(seed), []
     step = 2.02 * r
     for j in range(rows):
@@ -112,6 +114,8 @@ def oxide(c, x0, x1, y, rows, r=0.13, share=0.8, seed=6, groups=False):
                     top.append(p)
             else:
                 atom(c, p, 0.8 * r, CHROME if rng.random() < share else IRON)
+                if metal is not None and j == rows - 1:
+                    metal.append(p)
     return top
 
 

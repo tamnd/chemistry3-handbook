@@ -38,7 +38,7 @@ def field(c, x0, y0, x, seed, cols=13, rows=13, r=0.142):
 @figure("e1-06-chromium-from-eleven", size=(FULL, 2.25), kind="graph",
         alt="Left a flat field of grey iron atoms with nine purple chromium atoms, of which only two touch. Middle the same field with 32 "
             "chromium atoms, and bars join 23 of them to groups. Right a graph: the mean number of chromium neighbours goes up from 0 to "
-            "1.7 when the chromium rises from 0 to 20 percent of the mass, and it crosses 1 at 11.8 percent.")
+            "1.7 when the chromium rises from 0 to 20 percent of the mass, and it crosses 1 at 11.7 percent.")
 def eleven(c):
     page(c, FULL, 2.25)
     field(c, 0.0, 1.15, 0.05, 1)
@@ -50,9 +50,9 @@ def eleven(c):
     f = ph.Frame(c, (0, 20), (0, 2), box=(9.3, 1.15, 13.2, 4.95))
     f.axes("", "", "", "", xticks=[0, 5, 10, 15, 20], yticks=[0, 0.5, 1, 1.5, 2])
     f.curve(lambda x: 8 * share(x / 100), 0, 20, color=CHROME)
-    c.segment(f(0, 1), f(11.8, 1), color="mutedtext", width=0.7, dash="dashed")
-    c.segment(f(11.8, 0), f(11.8, 1), color="mutedtext", width=0.7, dash="dashed")
+    c.segment(f(0, 1), f(11.74, 1), color="mutedtext", width=0.7, dash="dashed")
+    c.segment(f(11.74, 0), f(11.74, 1), color="mutedtext", width=0.7, dash="dashed")
     c.text((9.0, 5.5), "chromium neighbours", pos="right", gap=0)
     c.text((11.25, 0.25), "percent of the mass", pos="center")
-    c.circle(f(11.8, 1), 0.07, fill=CHROME, color=CHROME)
-    c.text(f(11.3, 1.16), "11.8", pos="left")
+    c.circle(f(11.74, 1), 0.07, fill=CHROME, color=CHROME)
+    c.text(f(11.3, 1.16), "11.7", pos="left")

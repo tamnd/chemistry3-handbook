@@ -7,12 +7,14 @@ from chb.figlib import FILL, FULL, figure
 
 
 @figure("e1-06-protein-holds", size=(0.95 * FULL, 2.2), kind="particles",
-        alt="Below lies grey steel, on it an oxide of red oxygen ions and purple metal ions. A long teal chain lies along the oxide. At eight of its dark "
-            "dots a dashed line leads down to an ion of the oxide. In one place the chain has let go and makes an arch away from the oxide.")
+        alt="Below lies grey steel, on it an oxide of red oxygen ions and purple metal ions. A long teal chain lies along the oxide. At eleven of its blue "
+            "dots a dashed line leads down to an ion of the oxide, red or purple. In one place the chain has let go and makes an arch away from the oxide.")
 def holds(c):
     page(c, 0.95 * FULL, 2.2)
     quad(c, 0.2, 0.3, 9.4, 1.0, color=None, fill=tint(STEEL, 0.55), layer=FILL)
-    top = sorted(oxide(c, 0.2, 9.4, 1.0, 3, 0.17, 0.85, 4))
+    metal = []
+    top = oxide(c, 0.2, 9.4, 1.0, 3, 0.17, 0.85, 4, metal=metal)
+    ends = [(q, 0.12) for q in top] + [(q, 0.10) for q in metal]
     knots = [(0.3, 2.75), (0.9, 2.35), (1.6, 2.5), (2.2, 2.3), (2.9, 2.55), (3.5, 2.3), (4.1, 2.9), (4.6, 3.8), (5.2, 4.2), (5.8, 3.7), (6.2, 2.85), (6.7, 2.3), (7.3, 2.5), (7.9, 2.3),
              (8.5, 2.5), (9.2, 2.35)]
     pts = []
@@ -25,8 +27,8 @@ def holds(c):
     chain(c, pts, places, 0.085, 1.9)
     for p, sort in places:
         if sort == "hold" and p[1] < 2.75:
-            q = min(top, key=lambda s: (s[0] - p[0]) ** 2 + (s[1] - p[1]) ** 2)
-            c.segment(p, (q[0], q[1] + 0.12), color=HOLD, width=1.1, dash="densely dashed", layer=MARK)
+            q, up = min(ends, key=lambda s: (s[0][0] - p[0]) ** 2 + (s[0][1] - p[1]) ** 2)
+            c.segment(p, (q[0], q[1] + up), color=HOLD, width=1.1, dash="densely dashed", layer=MARK)
     c.text((7.5, 4.5), "one place has let go,", pos="center")
     c.text((7.75, 4.05), "the others still hold", pos="center")
     c.text((2.3, 3.4), "an open chain of a protein", pos="center")

@@ -1,7 +1,7 @@
 /* E1, chapter 6: a drop as a piece of a ball, from its width and its height. The line at the right edge touches the drop, and the arc through
    the water is the contact angle. Below the drop lies its measure in millimetres. See figure.yaml. */
 chbFigure("drop-meter", (function () {
-  var W = 400, H = 230, FLOOR = 172, MID = 200, MM = 30, BLUE = "#0284C7", LINE = "#86198F", STEEL = "#5B6470";
+  var W = 400, H = 230, FLOOR = 172, MID = 200, MM = 54, BLUE = "#0284C7", LINE = "#86198F", STEEL = "#5B6470";
   var WORDS = { en: ["width", "height"], vi: ["bề rộng", "chiều cao"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
@@ -13,7 +13,7 @@ chbFigure("drop-meter", (function () {
     model: function (v) {
       var angle = 2 * Math.atan(2 * v.height / v.width) * 180 / Math.PI, half = v.width / 2;
       var volume = Math.PI * v.height * (3 * half * half + v.height * v.height) / 6;
-      return { angle: angle, volume: volume, say: Math.abs(angle - 90) < 0.01 ? "half" : angle > 90 ? "tall" : angle > 60 ? "middle" : "flat" };
+      return { angle: angle, volume: volume, say: volume > 10 ? "heavy" : Math.abs(angle - 90) < 0.01 ? "half" : angle > 90 ? "tall" : angle > 60 ? "middle" : "flat" };
     },
     draw: function (v, m, t) {
       var words = WORDS[t.lang] || WORDS.en, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, pts = [];
@@ -33,10 +33,10 @@ chbFigure("drop-meter", (function () {
       out.push('<text class="lab" x="' + at(Math.min(372, right + 22)) + '" y="' + (FLOOR - 8) + '" text-anchor="middle">' + Math.round(m.angle) + "°</text>");
       out.push('<line x1="' + at(MID - half) + '" x2="' + at(right) + '" y1="196" y2="196" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>');
       [MID - half, right].forEach(function (x) { out.push('<line x1="' + at(x) + '" x2="' + at(x) + '" y1="191" y2="201" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>'); });
-      out.push('<text class="lab" x="' + MID + '" y="216" text-anchor="middle">' + words[0] + " " + v.width.toFixed(1) + " mm</text>");
+      out.push('<text class="lab" x="' + MID + '" y="216" text-anchor="middle">' + words[0] + " " + v.width.toFixed(2) + " mm</text>");
       out.push('<line x1="28" x2="28" y1="' + FLOOR + '" y2="' + at(FLOOR - h) + '" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>');
       [FLOOR, FLOOR - h].forEach(function (y) { out.push('<line x1="23" x2="33" y1="' + at(y) + '" y2="' + at(y) + '" stroke-width="1.6" style="' + ink("stroke", STEEL) + '"/>'); });
-      out.push('<text class="lab" x="16" y="' + at(Math.max(22, FLOOR - h - 10)) + '">' + words[1] + " " + v.height.toFixed(1) + " mm</text>");
+      out.push('<text class="lab" x="16" y="' + at(Math.max(22, FLOOR - h - 10)) + '">' + words[1] + " " + v.height.toFixed(2) + " mm</text>");
       return out.join("");
     },
   };

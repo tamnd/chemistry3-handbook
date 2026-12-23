@@ -9,8 +9,8 @@ from chb.figlib import FULL, figure
 
 
 @figure("e1-06-metal-under-its-skin", size=(0.95 * FULL, 2.35), kind="particles",
-        alt="A cut through the surface of stainless steel. Below are five rows of metal atoms in order, most of them grey iron and about "
-            "one in five purple chromium. On them lies a layer of red oxygen ions and metal ions, most of these purple, without neat rows. "
+        alt="A cut through the surface of stainless steel. Below are six rows of metal atoms in order, most of them grey iron and about "
+            "one in six purple chromium. On them lies a layer of red oxygen ions and metal ions, most of these purple, without neat rows. "
             "Two molecules of oxygen float in the air above.")
 def under(c):
     page(c, 0.95 * FULL, 2.35)
