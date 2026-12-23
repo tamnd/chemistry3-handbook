@@ -10,7 +10,7 @@ The tile of chlorine says 35.45. Somebody had to find this number with a balance
 
 In silver chloride, AgCl, there is one chlorine atom for each silver atom. So the masses of the two elements stand to each other as the masses of their atoms.
 
-You take the mass of silver as given, 107.87. What do their weighings say about chlorine, and how many digits have they earned?
+You take today's mass of silver as given, 107.87. What do their weighings say about chlorine, and how many digits have they earned?
 
 ::: lab lab:sig-whose-number (Ten times silver, ten times chlorine) {kind=data data=A1/richards-1905}
 
@@ -69,6 +69,6 @@ The mean is 35.4533. The smallest number is 35.4484 and the largest is 35.4568.
 
 **The silver counts too.** You took 107.87 as given. If it were 107.875, your mean would be 35.455. The number for chlorine leans on the number for silver, and it cannot be better than that.
 
-**Step 6.** The tile says 35.45, and all ten experiments give 35.45 or 35.46 when you round them there. Two people with a balance and much patience had it in 1905.
+**Step 6.** The tile says 35.45, and all ten experiments give 35.45 or 35.46 when you round them there. In 1905 the two people took 107.920 for silver, and so they printed 35.470 for chlorine. Their ratio was right. The number for silver has moved since, and the number for chlorine moved with it.
 
 The numbers in our file were typed two times from the pages of the book. The same reader did both, and no person has compared them with the page yet.

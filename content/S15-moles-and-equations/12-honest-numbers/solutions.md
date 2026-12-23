@@ -110,7 +110,7 @@ Six dots each time. The kitchen scale says 5 g both times. With 0.002 mol for a 
 :::
 
 ::: solution exr:sig-same-dots
-5.0/84.01 = 0.0595 mol, which is 5.95 dots. 5.4/84.01 = 0.0643 mol, which is 6.43 dots. Both round to 6. Whole dots hide the difference, as whole grams do on the kitchen scale. The two amounts differ by 0.0048 mol. For two dots a dot may be 0.002 mol at most: 0.0595/0.002 = 29.8 and 0.0643/0.002 = 32.1, so 30 and 32 dots. A drawing with dots has a step too, and half of it is its half width.
+5.0/84.01 = 0.0595 mol, which is 5.95 dots. 5.4/84.01 = 0.0643 mol, which is 6.43 dots. Both round to 6. Whole dots hide the difference, as whole grams do on the kitchen scale. The two amounts differ by 0.0048 mol. For two dots a dot may be 0.0024 mol at most. We take the round value 0.002 mol: 0.0595/0.002 = 29.8 and 0.0643/0.002 = 32.1, so 30 and 32 dots. A drawing with dots has a step too, and half of it is its half width.
 :::
 
 ::: answer exr:sig-exactly
@@ -146,7 +146,7 @@ The mass of soda at the corner goes with the mass of acid, so the percents add.
 :::
 
 ::: solution exr:sig-who-runs-out
-2 mL of 50 mL are 4 percent, and with the 1 percent of the acid this makes 5 percent. 5 percent of 3.51 g is 0.18 g. So the corner lies between 3.33 g and 3.69 g. 3.0 g lies to the left of the whole band and 4.0 g to the right of it. These two answers are safe. 3.5 g lies inside. The honest answer is: "The two are so close to each other that I cannot say which one runs out." The mass of the gas is safe all the same. It is about 1.8 g in both cases.
+2 mL of 50 mL are 4 percent, and with the 1 percent of the acid this makes 5 percent. 5 percent of 3.51 g is 0.18 g. So the corner lies between 3.33 g and 3.69 g. 3.0 g lies to the left of the whole band and 4.0 g to the right of it. These two answers are safe. 3.5 g lies inside. The honest answer is: "The two are so close to each other that I cannot say which one runs out." The mass of the gas is safe all the same. It lies between 1.7 g and 1.8 g, whichever runs out.
 :::
 
 ::: answer exr:sig-ten-times-better

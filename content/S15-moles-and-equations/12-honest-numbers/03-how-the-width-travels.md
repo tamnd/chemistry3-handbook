@@ -38,7 +38,7 @@ A reader uses a kitchen scale with steps of 1 g. The cup has 118 g before the bu
 
 When you multiply or divide, grams and millilitres meet, and you cannot add 0.05 g to 0.05 mL. But you can add percents.
 
-Take the piece of metal from @ex:sig-density again. The 24.0 g have a half width of 0.05 g, and this is 0.2 percent. The 8.9 mL have a half width of 0.09 mL, and this is 1 percent. In the worst case the mass is too large and the volume is too small. Then the density is too large by both, 1.2 percent together.
+Take the piece of metal from @ex:sig-density again. The 24.0 g have a half width of 0.05 g, and this is 0.2 percent. The 8.9 mL come from two readings of the cylinder, with 0.05 mL for each. So they have a half width of 0.1 mL, and this is 1.1 percent. In the worst case the mass is too large and the volume is too small. Then the density is too large by both, 1.3 percent together.
 
 ::: figure fig:sig-percents-add {fig=s15-12-percents-add width=1}
 The bars of doubt of the mass and of the volume, laid end to end. The volume gives most of the length.
