@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.92pt" height="205.27pt" viewBox="0 0 334.92 205.27">
 <!-- figure p4-08-line-of-eyring from figs/P4/p4-08-line-of-eyring.py, function eyring; fig:pas-line-of-eyring -->
-<metadata id="m3-figure">{"name": "p4-08-line-of-eyring", "source": "figs/P4/p4-08-line-of-eyring.py", "function": "eyring", "labels": ["fig:pas-line-of-eyring"], "sha256": "8f205be76c9ee09f8f22ca4948c97551ac03dc43435e0a6190720613e4d704dd", "kind": "graph", "alt": "The logarithm of k over T against 1000 over T. Five filled points lie on a falling straight line, from minus 11.1 at 65 degrees to minus 16.0 at 25 degrees. A step under the line shows the slope: it falls by 3.04 over 0.25. The slope gives 101.0 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p4-08-line-of-eyring", "source": "figs/P4/p4-08-line-of-eyring.py", "function": "eyring", "labels": ["fig:pas-line-of-eyring"], "sha256": "607b783869b3bcc792a8a8b70aed9d80b11b0c8682b1bbb38450ce227b682ae0", "kind": "graph", "alt": "The logarithm of k over T against 1000 over T. Five filled points lie on a falling straight line, from minus 11.1 at 65 degrees to minus 16.0 at 25 degrees. A step under the line shows the slope: it falls by 3.04 over 0.25. The slope gives 101.0 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -353,72 +353,72 @@
 <use xlink:href="#glyph-2-4" x="139.826" y="139.119"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-7" x="49.619" y="152.048"/>
-<use xlink:href="#glyph-1-8" x="55.301" y="152.048"/>
+<use xlink:href="#glyph-1-7" x="49.619" y="158.376"/>
+<use xlink:href="#glyph-1-8" x="55.301" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-1" x="62.431" y="148.697"/>
+<use xlink:href="#glyph-3-1" x="62.431" y="155.025"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-9" x="68.912" y="152.048"/>
+<use xlink:href="#glyph-1-9" x="68.912" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-10" x="77.176" y="152.048"/>
+<use xlink:href="#glyph-1-10" x="77.176" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-11" x="84.521" y="152.048"/>
+<use xlink:href="#glyph-1-11" x="84.521" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-12" x="107.342" y="146.866"/>
-<use xlink:href="#glyph-1-13" x="111.497" y="146.866"/>
-<use xlink:href="#glyph-1-1" x="113.462" y="146.866"/>
-<use xlink:href="#glyph-1-14" x="117.617" y="146.866"/>
+<use xlink:href="#glyph-1-12" x="107.342" y="153.193"/>
+<use xlink:href="#glyph-1-13" x="111.497" y="153.193"/>
+<use xlink:href="#glyph-1-1" x="113.462" y="153.193"/>
+<use xlink:href="#glyph-1-14" x="117.617" y="153.193"/>
 </g>
-<path fill="none" stroke-width="0.583" stroke="#86198f" stroke-miterlimit="10" d="M -35.23 71.77 L 14.95 71.77 " transform="matrix(0.996, 0, 0, -0.996, 124.66, 221.243)"/>
+<path fill="none" stroke-width="0.583" stroke="#86198f" stroke-miterlimit="10" d="M -35.23 71.77 L 14.95 71.77 " transform="matrix(0.996, 0, 0, -0.996, 124.66, 227.57)"/>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-1" x="89.556" y="158.303"/>
-<use xlink:href="#glyph-1-13" x="93.711" y="158.303"/>
-<use xlink:href="#glyph-1-15" x="95.677" y="158.303"/>
-<use xlink:href="#glyph-1-16" x="99.831" y="158.303"/>
-</g>
-<g fill="#86198f">
-<use xlink:href="#glyph-1-11" x="105.969" y="158.303"/>
+<use xlink:href="#glyph-1-1" x="89.556" y="164.63"/>
+<use xlink:href="#glyph-1-13" x="93.711" y="164.63"/>
+<use xlink:href="#glyph-1-15" x="95.677" y="164.63"/>
+<use xlink:href="#glyph-1-16" x="99.831" y="164.63"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="109.811" y="158.303"/>
-<use xlink:href="#glyph-1-1" x="113.966" y="158.303"/>
+<use xlink:href="#glyph-1-11" x="105.969" y="164.63"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-0" x="118.125" y="155.533"/>
-<use xlink:href="#glyph-3-2" x="121.984" y="155.533"/>
+<use xlink:href="#glyph-1-0" x="109.811" y="164.63"/>
+<use xlink:href="#glyph-1-1" x="113.966" y="164.63"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-0" x="126.74" y="158.303"/>
+<use xlink:href="#glyph-3-0" x="118.125" y="161.86"/>
+<use xlink:href="#glyph-3-2" x="121.984" y="161.86"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-0" x="132.431" y="155.533"/>
-<use xlink:href="#glyph-3-3" x="136.291" y="155.533"/>
+<use xlink:href="#glyph-2-0" x="126.74" y="164.63"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-9" x="143.23" y="152.048"/>
+<use xlink:href="#glyph-3-0" x="132.431" y="161.86"/>
+<use xlink:href="#glyph-3-3" x="136.291" y="161.86"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-0" x="151.495" y="152.048"/>
-<use xlink:href="#glyph-1-1" x="155.649" y="152.048"/>
-<use xlink:href="#glyph-1-0" x="159.804" y="152.048"/>
-<use xlink:href="#glyph-1-13" x="163.958" y="152.048"/>
-<use xlink:href="#glyph-1-1" x="165.924" y="152.048"/>
+<use xlink:href="#glyph-1-9" x="143.23" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-12" x="171.575" y="152.048"/>
-<use xlink:href="#glyph-2-13" x="176.15" y="152.048"/>
+<use xlink:href="#glyph-1-0" x="151.495" y="158.376"/>
+<use xlink:href="#glyph-1-1" x="155.649" y="158.376"/>
+<use xlink:href="#glyph-1-0" x="159.804" y="158.376"/>
+<use xlink:href="#glyph-1-13" x="163.958" y="158.376"/>
+<use xlink:href="#glyph-1-1" x="165.924" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-1-2" x="179.027" y="152.048"/>
+<use xlink:href="#glyph-2-12" x="171.575" y="158.376"/>
+<use xlink:href="#glyph-2-13" x="176.15" y="158.376"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-2-14" x="183.717" y="152.048"/>
-<use xlink:href="#glyph-2-15" x="190.776" y="152.048"/>
-<use xlink:href="#glyph-2-1" x="195.279" y="152.048"/>
+<use xlink:href="#glyph-1-2" x="179.027" y="158.376"/>
+</g>
+<g fill="#86198f">
+<use xlink:href="#glyph-2-14" x="183.717" y="158.376"/>
+<use xlink:href="#glyph-2-15" x="190.776" y="158.376"/>
+<use xlink:href="#glyph-2-1" x="195.279" y="158.376"/>
 </g>
 </svg>
