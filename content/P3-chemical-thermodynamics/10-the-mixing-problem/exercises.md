@@ -25,7 +25,7 @@ A glass holds water with a little sugar and a little dissolved oxygen, and ice s
 ## Two ideas in each {#sec:mix-two-ideas}
 
 ::: exercise exr:mix-henry-from-rows {level=2 kind=data}
-At the other end of the table in @sec:mix-eleven-rows acetone is rare. Compute $p_\mathrm{B}/x_\mathrm{B}$ for the rows with $x_\mathrm{A}$ = 0.6622, 0.8022 and 0.9177. Find Henry's constant of acetone in chloroform by going on to $x_\mathrm{B} = 0$, once with a line through the last two rows, once with a line through the first and the last. How sure is your result? What is $\gamma$ of very little acetone, counted from pure acetone?
+At the other end of the table in @sec:mix-eleven-rows acetone is rare. Compute $p_\mathrm{B}/x_\mathrm{B}$ for the rows with $x_\mathrm{A}$ = 0.6622, 0.8022 and 0.9177. Find Henry's constant of acetone in chloroform by going on to $x_\mathrm{B} = 0$, once with a line through the last two rows, once with a line through the first and the last. How sure is your result? What is $\gamma$ of a trace of acetone, counted from pure acetone?
 :::
 
 ::: exercise exr:mix-gas-leaves {level=2 kind=estimation}
@@ -52,8 +52,8 @@ In a certain mixture the measured values follow $\ln\gamma_\mathrm{A} = \Omega\,
 A pair of liquids follows @mod:mix-regular. The two layers have the compositions $x$ and $1 - x$, where @eq:mix-first-slope is zero. (a) Show that $\Omega/(RT) = \ln\frac{1-x}{x}/(1 - 2x)$. (b) Compute $\Omega/(RT)$ for $x$ = 0.02, 0.07, 0.15, 0.25, 0.35 and 0.45. (c) With $\Omega = 6.0$ kJ/mol, turn each value into a temperature and draw the region of two layers. (d) You mix the two half and half at 0 °C. What are the layers?
 :::
 
-::: exercise exr:mix-a-paper {level=2 kind=judge}
-A made-up abstract: "We measured the vapour over mixtures of the liquids A and B at 298 K. At $x_\mathrm{A} = 0.50$ both activity coefficients are 0.80, counted from the pure liquids. The strong interaction of the unlike molecules leads to a hump in the Gibbs energy of mixing, and the mixture parts into two layers below 310 K." Compute $G_\mathrm{m}^\mathrm{E}$ and, with the one-number rule, $\Omega/(RT)$. Which sentence cannot be true together with the numbers? Say which single measurement you would ask the authors for.
+::: exercise exr:mix-a-paper {level=2 kind=data}
+**Judge a paper.** A made-up abstract: "We measured the vapour over mixtures of the liquids A and B at 298 K. At $x_\mathrm{A} = 0.50$ both activity coefficients are 0.80, counted from the pure liquids. The strong interaction of the unlike molecules leads to a hump in the Gibbs energy of mixing, and the mixture parts into two layers below 310 K." Compute $G_\mathrm{m}^\mathrm{E}$ and, with the one-number rule, $\Omega/(RT)$. Which sentence cannot be true together with the numbers? Say which single measurement you would ask the authors for.
 :::
 
 ## Take your time {#sec:mix-take-your-time}
@@ -68,36 +68,20 @@ A made-up abstract: "We measured the vapour over mixtures of the liquids A and B
 How far apart are the two results, and which path do you trust more?
 :::
 
-::: hint
-Solve the equation for $\mathrm{d}\ln\gamma_\mathrm{B}$. Its factor is $x_\mathrm{A}/x_\mathrm{B}$. Take the mean of this factor over each step and multiply it by the change of $\ln\gamma_\mathrm{A}$. In pure acetone $\ln\gamma_\mathrm{B}$ is zero.
-:::
-
 ::: exercise exr:mix-azeotrope {level=3 kind=derivation}
 Show that a mixture of two liquids has a highest or a lowest total pressure exactly where $x_\mathrm{A} = y_\mathrm{A}$. Start from @eq:mix-duhem-pressures, and take the vapour as ideal.
-:::
-
-::: hint
-Write $p_\mathrm{A} = y_\mathrm{A}\,p$ and $p_\mathrm{B} = (1 - y_\mathrm{A})\,p$, take the logarithms and put them in. Collect the terms with $\mathrm{d}\ln p$ on one side.
 :::
 
 ::: exercise exr:mix-diver {level=3 kind=context}
 This is a sum on paper about a cup of water and not a rule for a dive. At a depth of 30 m the pressure is 4 bar, and air is 78 % nitrogen. For nitrogen in water $k$ is 0.00065 mol/(kg bar) at 25 °C, and with the temperature it changes by the factor $\exp[1300\,\mathrm{K}\,(1/T - 1/298.15\,\mathrm{K})]$. (a) How much nitrogen does 1 kg of water hold at 37 °C, at the surface and at 30 m, when it had time to come into balance? (b) How many millilitres of gas is the difference, at 37 °C and 1 bar? (c) @fig:mix-diver shows the line. Why is it straight, and what happens in the water when somebody takes the pressure away fast? Name one thing in a body that this sum leaves out.
 :::
 
-::: hint
-First correct $k$ to 310.15 K. The pressure of nitrogen is 0.78 times the total pressure. For (c) think of the bottle in @sec:mix-bottle-account.
-:::
-
 ::: figure fig:mix-diver {fig=p3-10-diver width=0.8}
-For @exr:mix-diver. The most nitrogen that 1 kg of water at 37 °C holds, against the depth. Computed for water. A body is not water alone.
+For @exr:mix-diver. The most nitrogen that 1 kg of water at 37 °C holds, against the depth. Computed for water. A body is more than water.
 :::
 
 ::: exercise exr:mix-vapour-to-excess {level=3 kind=data views=true}
 @fig:mix-problem-vapour-to-excess has the two parts of the pressure over mixtures of a pair Q and R at 300 K, and an empty paper beside it. (a) Read both parts at $x_\mathrm{Q}$ = 0.25, 0.50 and 0.75 and compute $G_\mathrm{m}^\mathrm{E}$. (b) Draw the three points on the paper and a curve through them. (c) Does one $\Omega$ fit all three? (d) Say in one sentence what the molecules do. (e) Will the pair part into two layers when it is cooled to 250 K, if $\Omega$ stays the same?
-:::
-
-::: hint
-Read the pressures of the pure liquids at the two edges first. For (e) compare $\Omega$ with $2RT$ at 250 K.
 :::
 
 ::: figure fig:mix-problem-vapour-to-excess {fig=p3-10-problem-vapour-to-excess width=1}
@@ -106,8 +90,4 @@ For @exr:mix-vapour-to-excess. Left: the parts of the pressure at 300 K, for an 
 
 ::: exercise exr:mix-regular {level=3 kind=derivation}
 Start from $G_\mathrm{m}^\mathrm{E} = \Omega\,x_\mathrm{A}x_\mathrm{B}$ and find $\ln\gamma_\mathrm{A}$ and $\ln\gamma_\mathrm{B}$. The excess for any amounts is $G^\mathrm{E} = \Omega\,n_\mathrm{A}n_\mathrm{B}/(n_\mathrm{A} + n_\mathrm{B})$, and $RT\ln\gamma_\mathrm{A}$ is its slope when a little A is added and $n_\mathrm{B}$ is kept. Check your result with @eq:mix-duhem-gamma. Then use it to say how a coefficient behaves near $x_\mathrm{A} = 1$: does the curve arrive at 1 with a slope or flat? Which law of this chapter follows from the answer?
-:::
-
-::: hint
-Use the rule for the slope of a quotient. For the second part look at the square in your result.
 :::

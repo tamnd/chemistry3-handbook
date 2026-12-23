@@ -41,7 +41,7 @@ If the second or the third one gave you trouble, here is what you need from Chap
 - For an ideal gas $\mu_\mathrm{B} = \mu_\mathrm{B}^\circ + RT\ln(p_\mathrm{B}/p^\circ)$, where $p_\mathrm{B}$ is the pressure of B in the gas and $p^\circ$ is 100000 Pa.
 - At constant temperature and pressure the prices of two substances are coupled by the law of Gibbs and Duhem: $x_\mathrm{A}\,\mathrm{d}\mu_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0$. When one price falls, the other rises.
 
-The fourth one is the [[vapour pressure]] of a liquid (Chapter 9). It depends on the temperature and not on the size of the glass.
+The fourth one is the vapour pressure of a liquid (Chapter 9). It depends on the temperature and not on the size of the glass.
 
 ## Predict
 

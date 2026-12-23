@@ -38,7 +38,7 @@ If the strangers hold B harder than B holds itself, $K_\mathrm{H}$ is smaller th
 
 ::: example ex:mix-henry-constant (Where does the line point?)
 Henry's law holds in the limit of no chloroform. So take $K = p/x$ for two rare mixtures and go on to zero with a straight line. At $x_1 = 0.0595$ it is $K_1 = \qty{9.3}{mmHg}/x_1 = \qty{156.3}{mmHg}$, and at $x_2 = 0.1217$ it is $K_2 = \qty{20.1}{mmHg}/x_2 = \qty{165.2}{mmHg}$. The slope is
-$$ s = \frac{K_2 - K_1}{x_2 - x_1} = \qty{143}{mmHg}, $$
+$$ s = \frac{K_2 - K_1}{x_2 - x_1} = \qty{142}{mmHg}, $$
 and at zero the line has the value
 $$ K_\mathrm{H} = K_1 - s\,x_1 = \qty{148}{mmHg}. $$
 
@@ -66,7 +66,7 @@ $$ x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = \mathrm{d}x_\mathrm{B}, \qquad \ma
 *Step 5. Integrate.* Two logarithms with equal steps differ by a constant. Call this constant $\ln K_\mathrm{H}$. Then $\ln p_\mathrm{B} = \ln x_\mathrm{B} + \ln K_\mathrm{H}$, and so
 $$ p_\mathrm{B} = K_\mathrm{H}\,x_\mathrm{B}. $$
 
-Why is the constant not always $p_\mathrm{B}^*$? We could find it only at $x_\mathrm{B} = 1$, where B is pure. Our range does not reach so far. If it does, A obeys everywhere, then the constant is $p_\mathrm{B}^*$, and B obeys Raoult too. One ideal partner is never alone.
+Why is the constant not always $p_\mathrm{B}^*$? We could find it only at $x_\mathrm{B} = 1$, where B is pure. Our range does not reach so far. If it does, A obeys everywhere, then the constant is $p_\mathrm{B}^*$, and B obeys Raoult too. One ideal partner makes the other one ideal.
 :::
 
 Step 1 needs a constant pressure, and the total pressure over the liquid changes a little with the composition. The error is as small as the one in @der:mix-raoult-to-mu, and for the same reason.
@@ -116,7 +116,7 @@ The most oxygen that fresh water holds under air at 1 atm, from the formula of [
 ::: misconception mis:mix-warm-holds-more (Warm water holds more gas)
 *"Sugar dissolves better in hot water, so gas does too. And you see it: when water gets warm, bubbles come."*
 
-The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils, because the air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
+The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils, because the air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it with the constants of @sec:mix-gas-in-water. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
 :::
 
 ::: figure fig:mix-misconception-gas-hides-in-warm {fig=p3-10-misconception-gas-hides-in-warm width=1}
@@ -130,7 +130,7 @@ Now you can answer the question of the first page. In the closed bottle there is
 The cap comes off. The gas above the water goes into the room, where carbon dioxide has a pressure of only about 0.0004 bar. The water is the same as before, and so is the $\mu$ of $\ce{CO2}$ in it. But the $\mu$ of $\ce{CO2}$ *above* the water has fallen. A substance moves when its $\mu$ is different in two places, and now it is (@fig:mix-bottle-account). What changed is not the liquid. It is the other side of the balance.
 
 ::: example ex:mix-bottle (How much gas is in the bottle?)
-Say that the gas under the cap has a pressure of 3.0 bar at 25 °C. We chose this number, it is the pressure of Henry's strongest experiment. In 1 kg of water there is
+Say that the gas under the cap has a pressure of 3.0 bar at 25 °C. A soft drink has 3 to 5 bar under its cap [@kuntzleman2021], and we take the low end. In 1 kg of water there is
 $$ b = \qty{0.035}{mol/(kg bar)} \times \qty{3.0}{bar} = \qty{0.105}{mol/kg}, $$
 and with $M = \qty{44.01}{g/mol}$ this is $b\,M = \qty{4.6}{g/kg}$. When the water has come into balance with the air of the room, there is
 $$ b_2 = \qty{0.035}{mol/(kg bar)} \times \qty{4e-4}{bar} = \qty{1.4e-5}{mol/kg} $$

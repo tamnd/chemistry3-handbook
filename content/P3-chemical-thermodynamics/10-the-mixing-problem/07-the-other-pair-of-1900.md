@@ -10,7 +10,7 @@ Chloroform and acetone obeyed two laws at the two ends of the table. One pair is
 
 ::: lab lab:mix-zawidzki (Two laws at two ends) {kind=data data=zawidzki-1900}
 
-Do not mix these liquids yourself. Carbon disulfide is a poison and catches fire easily. All the work here is with numbers.
+Do not mix these liquids yourself. They belong in a laboratory. All the work here is with numbers.
 
 A is carbon disulfide and B is acetone. The pure liquids have $p_\mathrm{A}^* = 512.3$ mmHg and $p_\mathrm{B}^* = 343.8$ mmHg [@zawidzki1900, Table 28].
 
@@ -43,7 +43,7 @@ Write down your five results before you read on.
 :::
 
 ::: figure fig:mix-lab-zawidzki-page {fig=p3-10-lab-zawidzki-page width=1}
-Paper for step 1. Raoult's lines are drawn from the two pure liquids alone. Your dots will not lie on them.
+Paper for step 1. Raoult's lines need only the pressures of the two pure liquids. Your dots will not lie on them.
 :::
 
 ## Compare

@@ -1056,7 +1056,7 @@
     vi: hoạt độ
   forms:
     en: [activities]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/03-two-lines-to-measure-from
   prerequisites: [fugacity]
 - id: activity-coefficient
   term:
@@ -1064,7 +1064,7 @@
     vi: hệ số hoạt độ
   forms:
     en: [activity coefficients]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/03-two-lines-to-measure-from
   prerequisites: [activity]
 - id: ideal-solution
   term:
@@ -1072,7 +1072,7 @@
     vi: dung dịch lí tưởng
   forms:
     en: [ideal solutions]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/01-half-of-each
   prerequisites: [solution, chemical-potential]
 - id: raoult-law
   term:
@@ -1080,7 +1080,7 @@
     vi: định luật Raoult
   forms:
     en: [law of Raoult]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/01-half-of-each
   prerequisites: [ideal-solution, vapour-pressure]
 - id: henry-law
   term:
@@ -1088,7 +1088,7 @@
     vi: định luật Henry
   forms:
     en: [law of Henry]
-  home: P3/10-the-mixing-problem
+  home: P3/10-the-mixing-problem/02-a-few-among-many
   prerequisites: [raoult-law]
 - id: molality
   term:

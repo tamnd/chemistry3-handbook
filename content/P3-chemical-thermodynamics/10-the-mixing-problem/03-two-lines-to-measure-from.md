@@ -65,7 +65,7 @@ The mountain of chloroform. The level of $\mu$ is a fact about the liquid. The t
 ::: misconception mis:mix-activity-is-a-repair (Activity is concentration with a small error in it)
 *"The activity is the effective concentration. It is the true concentration with a small correction, and for most purposes you can forget it."*
 
-In @ex:mix-one-liquid-two-numbers the liquid has one mole fraction, 0.4934, and two activities, 0.381 and 0.754. A corrected concentration could not be two numbers. The activity tells you how high $\mu$ stands above the level that you chose. It has a simple value, equal to the mole fraction, only near the line. And the difference need not be small: Section 10.4 has a substance with an activity six times as large as its mole fraction. We found no study that says how many learners hold this idea.
+In @ex:mix-one-liquid-two-numbers the liquid has one mole fraction, 0.4934, and two activities, 0.381 and 0.754. A corrected concentration could not be two numbers. The activity tells you how high $\mu$ stands above the level that you chose. It has a simple value, equal to the mole fraction, only near the line. And the difference need not be small: @sec:mix-below-above has a substance with an activity six times as large as its mole fraction. We found no study that says how many learners hold this idea.
 :::
 
 ## A table of reference states {#sec:mix-reference-states}

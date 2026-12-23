@@ -31,7 +31,7 @@ title: Solutions
 ::: answer chk:friends-and-strangers
 1. Only at temperature 3, because only this curve has a hump. Temperature 1 is the highest: its curve is the deepest, because the entropy counts more when it is hot.
 2. No. At 25 °C $2RT = 4.96$ kJ/mol, and 6.0 is more. The answer changes at $T_\mathrm{c} = 6000/(2 \times 8.314) = 361$ K, which is 88 °C, if $\Omega$ stays the same.
-3. It is a pure liquid that one of the two bottles held alone, or it is an azeotrope. Boil it under another pressure: the composition of an azeotrope moves, and a pure liquid stays pure. How it bends light, compared with the two pure liquids, also tells.
+3. It is one of the two pure liquids, or it is an azeotrope. Boil it under another pressure: the composition of an azeotrope moves, and a pure liquid stays pure. How it bends light, compared with the two pure liquids, also tells.
 :::
 
 ## Problems
@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: solution exr:mix-ideal-vapour
-$p_\mathrm{A} = 0.8005 \times 127.2 = 101.8$ mmHg and $p_\mathrm{B} = 0.1995 \times 172.6 = 34.4$ mmHg. Their sum is 136.3 mmHg, and $y_\mathrm{A} = 101.8/136.3 = 0.747$. The measured 102.5 is 0.7 mmHg more, which is 0.7 %. For B, 34.3 and 34.4 differ by 0.4 %. Zawidzki gives ±0.2 mmHg for the pressure and an error of one or two thousandths for a composition. The second one alone can move $p_\mathrm{A}$ by 0.2 mmHg. So 0.7 is a little more than his error, and the pair is nearly ideal but not fully.
+$p_\mathrm{A} = 0.8005 \times 127.2 = 101.8$ mmHg and $p_\mathrm{B} = 0.1995 \times 172.6 = 34.4$ mmHg. Their sum is 136.3 mmHg, and $y_\mathrm{A} = 101.8/136.3 = 0.747$. The measured 102.5 is 0.7 mmHg more, which is 0.7 %. For B, 34.3 and 34.4 differ by 0.4 %. Zawidzki gives ±0.2 mmHg for the pressure and an error of one or two thousandths for a composition. The second one can by itself move $p_\mathrm{A}$ by 0.2 mmHg. So 0.7 is a little more than his error, and the pair is nearly ideal but not fully.
 :::
 
 ::: answer exr:mix-river
@@ -67,7 +67,7 @@ $p_\mathrm{B}/x_\mathrm{B}$ = 234, 192 and 163 mmHg. Both lines go to about 140 
 ::: solution exr:mix-henry-from-rows
 The fractions of acetone are 0.3378, 0.1978 and 0.0823. The ratios are $79.1/0.3378 = 234$, $37.9/0.1978 = 192$ and $13.4/0.0823 = 163$ mmHg. The line through the last two has the slope $(191.6 - 162.8)/(0.1978 - 0.0823) = 249$ mmHg and arrives at $162.8 - 249 \times 0.0823 = 142$ mmHg. The line through the first and the last arrives at 140 mmHg.
 
-That two lines agree does not make the result sure to 2 mmHg. The rarest row has only 13.4 mmHg of acetone, and the two runs behind it have 13.0 and 13.9. This alone moves the end by about 7 mmHg. So write $140 \pm 10$ mmHg. Then $\gamma_\mathrm{B} = 140/344.5 = 0.41$. A rare acetone molecule in chloroform is held harder than a rare chloroform molecule in acetone, which has 0.50.
+That two lines agree does not make the result sure to 2 mmHg. The rarest row has only 13.4 mmHg of acetone, and the two runs behind it have 13.0 and 13.9. This by itself moves the end by about 7 mmHg. So write $140 \pm 10$ mmHg. Then $\gamma_\mathrm{B} = 140/344.5 = 0.41$. A rare acetone molecule in chloroform is held harder than a rare chloroform molecule in acetone, which has 0.50.
 :::
 
 ::: answer exr:mix-gas-leaves
@@ -130,10 +130,18 @@ $G_\mathrm{m}^\mathrm{E} = RT\,(0.5\ln 0.8 + 0.5\ln 0.8) = 2.479 \times (-0.223)
 There is a second fault. If the pair parts below 310 K, then at 298 K half and half could not be one liquid, and its coefficients would not be those of one mixture. Perhaps a sign was lost, and the coefficients are 1/0.80. But 1.25 gives only $+0.89$, still below 2. So ask the simplest question first: were there two layers in the glass at 298 K?
 :::
 
+::: hint exr:mix-two-paths
+Solve the equation for $\mathrm{d}\ln\gamma_\mathrm{B}$. Its factor is $x_\mathrm{A}/x_\mathrm{B}$. Take the mean of this factor over each step and multiply it by the change of $\ln\gamma_\mathrm{A}$. In pure acetone $\ln\gamma_\mathrm{B}$ is zero.
+:::
+
 ::: answer exr:mix-two-paths
 Path 1: $\gamma_\mathrm{B} = 143.9/(344.5 \times 0.5066) = 0.825$. Path 2 with the seven rows of the table: $\ln\gamma_\mathrm{B} = -0.162$, so $\gamma_\mathrm{B} = 0.850$. The two differ by 3 %.
 
 The steps of path 2: $\ln\gamma_\mathrm{A}$ is −0.683 at the start and then −0.629, −0.574, −0.526, −0.444, −0.378, −0.329 and −0.259. The factor $x_\mathrm{A}/x_\mathrm{B}$ is 0, 0.063, 0.139, 0.225, 0.366, 0.566, 0.736 and 0.974. The sum of mean factor times change is 0.162, with a minus sign. Path 1 is the better one: it needs two pressures, each good to about 0.2 %, and one composition. Path 2 carries the errors of seven rows, and of a constant that we trust to 3 %. But the paths share no pressure of acetone, and so an agreement within 3 % is a real test of the table.
+:::
+
+::: hint exr:mix-azeotrope
+Write $p_\mathrm{A} = y_\mathrm{A}\,p$ and $p_\mathrm{B} = (1 - y_\mathrm{A})\,p$, take the logarithms and put them in. Collect the terms with $\mathrm{d}\ln p$ on one side.
 :::
 
 ::: answer exr:mix-azeotrope
@@ -142,12 +150,24 @@ $$ \mathrm{d}\ln p = \left(\frac{x_\mathrm{B}}{1 - y_\mathrm{A}} - \frac{x_\math
 At a highest or lowest pressure $\mathrm{d}\ln p = 0$ while $y_\mathrm{A}$ still changes, so $y_\mathrm{A} = x_\mathrm{A}$. And where $y_\mathrm{A} = x_\mathrm{A}$, the slope of $p$ is zero. The formula says more: as long as the vapour is richer in A than the liquid, more A in the vapour means a higher pressure. The step uses that $y_\mathrm{A}$ rises with $x_\mathrm{A}$, which is so for every mixture that does not part.
 :::
 
+::: hint exr:mix-diver
+First correct $k$ to 310.15 K. The pressure of nitrogen is 0.78 times the total pressure. For (c) think of the bottle in @sec:mix-bottle-account.
+:::
+
 ::: answer exr:mix-diver
 (a) $k$ at 37 °C is 0.00055 mol/(kg bar). At the surface 0.43 mmol, at 30 m 1.71 mmol. (b) 1.28 mmol, which is 33 mL. (c) Henry's law is a straight line, and the pressure grows by 1 bar for each 10 m. When the pressure is taken away fast, the water holds more gas than it can keep at 1 bar, and bubbles can grow, as in the bottle. The sum leaves out, for example, that fat takes more nitrogen than water does, that blood carries the gas to the lungs, and that each part of the body needs its own time.
 :::
 
+::: hint exr:mix-vapour-to-excess
+Read the pressures of the pure liquids at the two edges first. For (e) compare $\Omega$ with $2RT$ at 250 K.
+:::
+
 ::: answer exr:mix-vapour-to-excess
 (a) The pure liquids have 200 and 120 mmHg. The parts are about 138 and 101, 157 and 94, 168 and 83 mmHg. The coefficients are 2.76 and 1.12, 1.57 and 1.57, 1.12 and 2.76. $G_\mathrm{m}^\mathrm{E}$ is about 0.84, 1.13 and 0.84 kJ/mol. (c) Yes: divided by $x_\mathrm{Q}x_\mathrm{R}$ all three give 4.5 kJ/mol. (d) Each kind holds its own kind harder than the other. (e) Yes. $2RT$ is 4.99 kJ/mol at 300 K, more than 4.5, so there is one liquid. At 250 K it is 4.16 kJ/mol, less than 4.5, and the pair parts, into 27 % and 73 % of Q.
+:::
+
+::: hint exr:mix-regular
+Use the rule for the slope of a quotient. For the second part look at the square in your result.
 :::
 
 ::: answer exr:mix-regular

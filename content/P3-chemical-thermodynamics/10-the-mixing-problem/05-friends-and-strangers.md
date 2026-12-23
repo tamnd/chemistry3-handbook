@@ -24,7 +24,7 @@ $$ \Delta_\mathrm{mix}G_\mathrm{m} = RT\,(x_\mathrm{A}\ln x_\mathrm{A} + x_\math
 The first bracket is the same for all mixtures. The second one holds everything that is special, and it is $g$ from @eq:mix-g-reduced.
 :::
 
-Look at the first part alone. It is the whole answer for an ideal solution, and it is always negative, because the logarithm of a fraction is negative. At half and half and 35 °C it is $-RT\ln 2 = -1.78$ kJ/mol. How does it change with the temperature? The slope of $G$ with $T$ is minus the entropy (Chapter 6), so
+Look at the first part. It is the whole answer for an ideal solution, and it is always negative, because the logarithm of a fraction is negative. At half and half and 35 °C it is $-RT\ln 2 = -1.78$ kJ/mol. How does it change with the temperature? The slope of $G$ with $T$ is minus the entropy (Chapter 6), so
 
 $$ \Delta_\mathrm{mix}S_\mathrm{m} = -R\,(x_\mathrm{A}\ln x_\mathrm{A} + x_\mathrm{B}\ln x_\mathrm{B}), \qquad \Delta_\mathrm{mix}H_\mathrm{m} = \Delta_\mathrm{mix}G_\mathrm{m} + T\Delta_\mathrm{mix}S_\mathrm{m} = 0. $$ {#eq:mix-ideal-entropy}
 

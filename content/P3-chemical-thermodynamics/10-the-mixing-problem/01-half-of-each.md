@@ -7,7 +7,7 @@ Take two liquids that are almost twins on paper: 1,2-dibromoethane and 1,2-dibro
 In one of the mixtures 52.6 % of the molecules were dibromopropane. Its part of the vapour had a pressure of 67.7 mmHg. That is 53 % of 127.2. The other substance, with 47.4 % of the molecules, gave 81.9 mmHg, and that is 47 % of 172.6. Half of the molecules, half of the pressure. He measured 17 mixtures of these two, and @fig:mix-ideal-lines has them all.
 
 ::: figure fig:mix-ideal-lines {fig=p3-10-ideal-lines width=1}
-Two similar liquids at 85.05 °C. The dots are measured [@zawidzki1900, Table 30]. The three lines are drawn from the two pure liquids alone: each part goes straight from zero to the pressure of the pure liquid, and the total is their sum.
+Two similar liquids at 85.05 °C. The dots are measured [@zawidzki1900, Table 30]. The three lines need only the pressures of the two pure liquids: each part goes straight from zero to the pressure of the pure liquid, and the total is their sum.
 :::
 
 ## Fewer can leave {#sec:mix-fewer-leave}
@@ -115,7 +115,11 @@ We neglected one small thing. Pure B and the mixture stand under slightly differ
 A mixture is an **ideal solution** when each of its substances has the chemical potential $\mu_\mathrm{B} = \mu_\mathrm{B}^* + RT\ln x_\mathrm{B}$ at every composition.
 :::
 
-The logarithm of a number below 1 is negative. So a substance in an ideal mixture always stands lower than it does alone, and by the same amount for every substance: with $x_\mathrm{B} = 0.5$ at 25 °C it is 1.72 kJ/mol. No force pulls it down. There are more ways to place the molecules in a mixture, and a gas in a mixture had the same term in Chapter 7.
+The logarithm of a number below 1 is negative. So a substance in an ideal mixture always stands lower than in its pure liquid, and by the same amount for every substance: with $x_\mathrm{B} = 0.5$ at 25 °C it is 1.72 kJ/mol. No force pulls it down. There are more ways to place the molecules in a mixture, and a gas in a mixture had the same term in Chapter 7. @fig:mix-three-views-solution shows one such mixture in three ways.
+
+::: figure fig:mix-three-views-solution {fig=p3-10-three-views-solution width=1}
+One ideal mixture in three views: what stands on the table, what the molecules do, and how high each substance stands. Both have come down from their pure liquid by the same 1.72 kJ/mol.
+:::
 
 Why do our two bromides obey, and which other pairs will? Look at one molecule and its neighbours (@fig:mix-what-ideal-means). If an A holds a B as hard as A holds A and B holds B, then a molecule cannot tell who stands beside it. It needs the same energy to leave, from the pure liquid and from the mixture. Then only the count of places is left, and that is the law. The molecules must also have about the same size, so that one can take the place of another. Two bromides with one $\ce{CH2}$ of difference come near to that. An ideal gas has no forces at all. An ideal solution has forces everywhere, and they are all alike.
 

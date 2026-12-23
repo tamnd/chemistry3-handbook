@@ -12,7 +12,7 @@ Three numbers are enough. The vapour is nearly ideal, so $p_\mathrm{A} = y_\math
 
 ## Eleven rows {#sec:mix-eleven-rows}
 
-Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. A misprint of 1900, found by one line of arithmetic.
+Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
 
 | $x_\mathrm{A}$ | $p_\mathrm{A}$, mmHg | $p_\mathrm{B}$, mmHg | $p$, mmHg |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Both coefficients for chloroform and acetone at 35.17 °C, counted from the pure
 
 ## Below one, above one {#sec:mix-below-above}
 
-A coefficient below 1 says: the substance has less push to leave than its number of molecules would give. Something holds it. In our mixture the something has an address. The hydrogen atom of chloroform sits on a carbon atom with three chlorine atoms, which pull electrons away from it, so it carries a small plus charge. The oxygen atom of acetone has two free pairs and a small minus charge. The two meet as in @fig:mix-chloroform-holds-acetone, in a weak [[hydrogen bond]]. Pure chloroform has no such oxygen, and pure acetone has no such hydrogen. Only the mixture can do it.
+A coefficient below 1 says: the substance has less push to leave than its number of molecules would give. Something holds it. In our mixture the something has an address. The hydrogen atom of chloroform sits on a carbon atom with three chlorine atoms, which pull electrons away from it, so it carries a small plus charge. The oxygen atom of acetone has two free pairs and a small minus charge. The two meet as in @fig:mix-chloroform-holds-acetone, in a weak [[hydrogen-bond|hydrogen bond]]. Pure chloroform has no such oxygen, and pure acetone has no such hydrogen. Only the mixture can do it.
 
 ::: figure fig:mix-chloroform-holds-acetone {fig=p3-10-chloroform-holds-acetone width=0.8}
 Why the pressure is low. A hydrogen bond from the C-H of chloroform to the oxygen of acetone. Neither of the pure liquids has one.
@@ -65,7 +65,7 @@ Why the pressure is low. A hydrogen bond from the C-H of chloroform to the oxyge
 
 The pressures do not prove this picture. They say only that the unlike neighbours hold harder. The hydrogen bond is an explanation that agrees with them.
 
-The opposite happens too. Zawidzki mixed carbon disulfide with acetone at almost the same temperature, 35.17 °C. Alone they have 512.3 and 343.8 mmHg. Nearly half and half ($x = 0.4933$ of carbon disulfide) the pressure is 646.0 mmHg, more than either liquid has alone [@zawidzki1900, Table 28]. The coefficients are 1.60 and 1.39. A molecule of acetone in much carbon disulfide has lost the acetone neighbours to which its dipole held, and it leaves easily: with 96.9 % carbon disulfide its coefficient is 5.9. @fig:mix-raoult-and-real has the three mixtures of this chapter side by side.
+The opposite happens too. Zawidzki mixed carbon disulfide with acetone at almost the same temperature, 35.17 °C. Pure, they have 512.3 and 343.8 mmHg. Nearly half and half ($x = 0.4933$ of carbon disulfide) the pressure is 646.0 mmHg, more than either pure liquid has [@zawidzki1900, Table 28]. The coefficients are 1.60 and 1.39. A molecule of acetone in much carbon disulfide has lost the acetone neighbours to which its dipole held, and it leaves easily: with 96.9 % carbon disulfide its coefficient is 5.9. @fig:mix-raoult-and-real has the three mixtures of this chapter side by side.
 
 ::: figure fig:mix-raoult-and-real {fig=p3-10-raoult-and-real width=1}
 Three mixtures from one paper [@zawidzki1900], each with Raoult's lines. Left: unlike neighbours hold harder, and the pressure is low. Middle: all hold alike. Right: unlike neighbours hold less, and the pressure is high.
@@ -105,7 +105,7 @@ But know what this test sees. In the ratio $\gamma_\mathrm{A}/\gamma_\mathrm{B}$
 
 $$ \frac{\gamma_\mathrm{A}}{\gamma_\mathrm{B}} = \frac{y_\mathrm{A}\,x_\mathrm{B}\,p_\mathrm{B}^*}{y_\mathrm{B}\,x_\mathrm{A}\,p_\mathrm{A}^*}. $$
 
-If the gauge showed 5 % too much for all mixtures and for the pure liquids too, the areas would still agree. The test checks the compositions and the two pure liquids. A table that fails it is wrong. A table that passes is only not proved wrong. The sharper test takes one substance alone, computes the other from it step by step, and compares row by row. @exr:mix-two-paths does this.
+If the gauge showed 5 % too much for all mixtures and for the pure liquids too, the areas would still agree. The test checks the compositions and the two pure liquids. A table that fails it is wrong. A table that passes is only not proved wrong. The sharper test takes one substance only, computes the other from it step by step, and compares row by row. @exr:mix-two-paths does this.
 
 ::: figure fig:mix-check-gamma {fig=p3-10-check-gamma width=0.8}
 For the questions. Activity coefficients from three laboratories for three different mixtures, each counted from the pure liquids.
