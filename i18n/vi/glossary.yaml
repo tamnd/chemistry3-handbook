@@ -2102,6 +2102,26 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: Legendre transform
+    vi: phép biến đổi Legendre
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tangent line
+    vi: tiếp tuyến
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hand warmer
+    vi: túi giữ ấm tay
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: natural variable
+    vi: biến riêng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
