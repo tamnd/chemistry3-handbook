@@ -29,6 +29,8 @@ After this chapter you can:
 - read a period and its scatter from a real record;
 - tell the history of these reactions, with its price, from sources that you can open.
 
+The chapter gives no way to make such a mixture, and that is on purpose. These mixtures hold an oxidizer and a strong acid. @sec:with-a-teacher tells what a class sees when a trained teacher shows one.
+
 ## Are you ready?
 
 1. A reaction stands at the lowest point of its Gibbs energy. What does it do next?
