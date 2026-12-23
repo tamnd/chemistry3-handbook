@@ -4,7 +4,7 @@ from _f6_01 import FULL, GREY, SLIP, SOURCE, WOOD, card, figure, land, page, say
 
 PLACES = ((1, "Belovode, copper", "about 5000 BCE", (21.4, 44.3)), (2, "Egypt, blue", "about 3250 BCE", (31.5, 26.5)), (3, "Mijiaya, a drink", "about 3000 BCE", (109.1, 34.3)),
           (4, "Assur, perfume", "about 1230 BCE", (43.3, 35.5)), (5, "Timna, copper", "about 1000 BCE", (35.0, 30.6)), (6, "Kodumanal, steel", "about 300 BCE", (77.5, 11.1)),
-          (7, "Zawar, zinc", "from about 1100", (73.7, 24.4)), (8, "Basel, the book", "1556", (7.6, 47.6)), (9, "Niari Basin, copper", "about 1450 to 1650", (13.5, -4.2)))
+          (7, "Zawar, zinc", "from about 1100", (73.7, 24.4)), (8, "Basel, the book", "1556", (7.6, 47.6)), (9, "Niari, copper", "1450 to 1650", (13.5, -4.2)))
 
 
 def number(c, x, y, k):
