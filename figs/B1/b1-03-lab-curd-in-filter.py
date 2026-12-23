@@ -4,7 +4,6 @@ import math
 
 import numpy as np
 from _b1 import STRUT, page
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

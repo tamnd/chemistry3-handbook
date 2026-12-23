@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import GROUPS, page
 from _b1_03 import graph
 from _b1_numbers import FREE, with_proton
-
 from chb.figlib import FULL, figure
 
 

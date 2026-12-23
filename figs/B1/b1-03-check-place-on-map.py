@@ -2,7 +2,6 @@
 
 from _b1 import page
 from _b1_03 import amino, graph
-
 from chb.figlib import FULL, figure
 
 PLACES = {"a": (62, 3.4), "b": (143, 3.8), "c": (84, -3.4), "d": (146, -3.7)}

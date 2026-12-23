@@ -3,7 +3,6 @@
 from _b1 import STRUT, page
 from _b1_03 import balls
 from _b1_03_space import solid
-
 from chb.figlib import FULL, figure
 
 

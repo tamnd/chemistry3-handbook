@@ -3,7 +3,6 @@
 import numpy as np
 from _b1 import STRUT, page, tint
 from _b1_03 import bar, graph
-
 from chb.figlib import WIDE, figure
 
 

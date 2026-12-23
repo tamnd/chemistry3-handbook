@@ -3,7 +3,6 @@
 from _b1 import GROUPS, badge, key, page
 from _b1_03 import ORDER, SCALE, VOLUME, graph
 from _b1_numbers import GROUP
-
 from chb.figlib import FULL, figure
 
 PLACE = {"Asp": "left", "Asn": "below", "Glu": "above", "Gln": "below", "Val": "left", "Cys": "left", "Ala": "left", "Trp": "left"}

@@ -3,7 +3,6 @@
 from _b1 import GROUPS, STRUT, page, tint
 from _b1_03 import ORDER, VOLUME, WORDS, amino, bar
 from _b1_numbers import GROUP
-
 from chb.figlib import FULL, figure
 
 NAMES = sorted((n for n in ORDER if GROUP[n] == "oily"), key=lambda n: (VOLUME[n], n != "Leu"))

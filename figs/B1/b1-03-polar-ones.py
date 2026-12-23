@@ -4,7 +4,6 @@ import math
 
 from _b1 import STRUT, page
 from _b1_03 import WORDS, amino
-
 from chb.figlib import FULL, figure
 
 # name: the place of the α carbon, the atom of the side chain with the bond, its direction, and whether the side chain gives the hydrogen

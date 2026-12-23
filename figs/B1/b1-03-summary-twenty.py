@@ -3,7 +3,6 @@
 from _b1 import GROUPS, SAY, STRUT, badge, page, tint
 from _b1_03 import ORDER, bar
 from _b1_numbers import GROUP, LETTER
-
 from chb.figlib import FULL, figure
 
 SECOND = {"His": "plus", "Tyr": "oily", "Cys": "oily", "Trp": "polar"}

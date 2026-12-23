@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_03 import hand, star
-
 from chb.figlib import WIDE, figure
 
 ONE = [(90, "COO-", 0), (0, "VAL", 0), (180, "NH3+", 0), (270, "H", 1)]

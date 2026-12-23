@@ -5,7 +5,6 @@ import math
 import numpy as np
 from _b1 import GROUPS, STRUT, page, tint
 from _b1_03 import bar
-
 from chb.figlib import FULL, figure
 
 R = 0.36

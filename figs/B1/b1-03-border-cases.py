@@ -3,7 +3,6 @@
 from _b1 import GROUPS, STRUT, badge, page
 from _b1_03 import amino, write
 from _b1_numbers import CHAIN, PH_CELL, with_proton
-
 from chb.figlib import FULL, figure
 
 FACES = {

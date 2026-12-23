@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import GROUPS, STRUT, page
 from _b1_03 import graph
 from _b1_numbers import CHAIN, PLUS_WHEN_FULL, charge, with_proton
-
 from chb.figlib import FULL, figure
 
 PEPTIDE = ["His", "Glu", "Lys", "Ala"]

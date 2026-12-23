@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import page
 from _b1_03 import graph, signed
 from _b1_numbers import charge, isoelectric
-
 from chb.figlib import WIDE, figure
 
 PEPTIDE = ["His", "Glu", "Lys", "Ala"]

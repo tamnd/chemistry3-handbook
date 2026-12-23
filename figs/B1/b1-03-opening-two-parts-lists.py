@@ -2,7 +2,6 @@
 
 from _b1 import GROUPS, STRUT, page, tint
 from _b1_03 import bar
-
 from chb.figlib import FULL, figure
 
 # Counted from the sequences: UniProt P05790, all 5263 letters, and P00698, letters 19 to 147

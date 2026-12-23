@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_03 import WORDS, amino
-
 from chb.figlib import FULL, figure
 
 

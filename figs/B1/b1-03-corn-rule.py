@@ -4,7 +4,6 @@ import math
 
 from _b1 import STRUT, page
 from _b1_03 import _go, bond, hand, write
-
 from chb.figlib import WIDE, figure
 
 

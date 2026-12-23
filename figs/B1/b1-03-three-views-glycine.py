@@ -7,7 +7,6 @@ from _b1 import GROUPS, badge, page
 from _b1_03 import amino, balls
 from _b1_03_space import solid
 from _b1_numbers import FREE, with_proton
-
 from chb.figlib import FULL, figure
 
 

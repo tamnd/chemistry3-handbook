@@ -16,7 +16,6 @@ import numpy as np
 from _b1 import GROUPS, STRUT, tint
 from _b1_03_space import ROWS, solid
 from _b1_numbers import GROUP
-
 from chb.figlib import elements
 
 ORDER = list(ROWS)                                         # the order of the table in the text
@@ -300,5 +299,23 @@ def signed(z, digits=0):
     return f"${z:+.{digits}f}$"
 
 
-__all__ = ["B", "GROUP", "ORDER", "SCALE", "SIDE", "VOLUME", "WORDS", "amino", "balls", "bar", "bond", "graph", "hand", "side_chain", "signed", "solid",
-           "star", "write"]
+__all__ = [
+    "GROUP",
+    "ORDER",
+    "SCALE",
+    "SIDE",
+    "VOLUME",
+    "WORDS",
+    "B",
+    "amino",
+    "balls",
+    "bar",
+    "bond",
+    "graph",
+    "hand",
+    "side_chain",
+    "signed",
+    "solid",
+    "star",
+    "write",
+]

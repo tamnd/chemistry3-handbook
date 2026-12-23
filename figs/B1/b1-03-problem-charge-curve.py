@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import page
 from _b1_03 import graph
 from _b1_numbers import charge, isoelectric
-
 from chb.figlib import WIDE, figure
 
 SECRET = ["Lys", "Gly", "His"]
@@ -16,6 +15,6 @@ SECRET = ["Lys", "Gly", "His"]
 def draw(c):
     page(c, WIDE, 2.6)
     assert round(isoelectric(SECRET), 1) == 9.2 and round(charge(SECRET, 0)) == 3 and round(charge(SECRET, 14)) == -1
-    at = graph(c, 1.3, 1.35, 9.0, 4.3, (0, 14), (-2.3, 3.4), range(0, 15), range(-2, 4), "pH", "mean charge",
+    at = graph(c, 1.3, 1.35, 9.0, 4.3, (0, 14), (-2.3, 3.4), range(15), range(-2, 4), "pH", "mean charge",
                fy=lambda v: f"${v:+d}$" if v else "$0$", zero=True)
     c.path([at(x, charge(SECRET, x)) for x in np.linspace(0, 14, 281)], color="accent", width=2.0)

@@ -3,7 +3,6 @@
 from _b1 import STRUT, badge, page, tint
 from _b1_03 import bar
 from _b1_numbers import charge
-
 from chb.figlib import FULL, figure
 
 SPOTS = {"1": ("Asp", -38), "2": ("Gly", 0), "3": ("His", 19), "4": ("Lys", 39)}          # mm from the line, invented

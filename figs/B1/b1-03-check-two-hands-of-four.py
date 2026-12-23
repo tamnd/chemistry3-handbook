@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, page
 from _b1_03 import hand, star
-
 from chb.figlib import FULL, figure
 
 SHOW = {

@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, badge, page
 from _b1_03 import WORDS, amino
-
 from chb.figlib import FULL, figure
 
 ROWS = {"Asp": (1.0, (3, 4)), "Glu": (3.95, (4, 5)), "Lys": (7.1, (5,)), "Arg": (10.4, (4, 5, 6, 7))}

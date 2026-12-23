@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import GROUPS, chain, page
 from _b1_03 import graph
 from _b1_numbers import GROUP, charge, isoelectric
-
 from chb.figlib import FULL, figure
 
 CHAINS = ((("Asp", "Ser", "Glu"), "minus", 3.2), (("Ala", "His", "Gly"), "ink", 5.9), (("Lys", "Val", "Arg"), "plus", 11.4))

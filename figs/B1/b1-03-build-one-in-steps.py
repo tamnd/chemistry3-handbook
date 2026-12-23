@@ -2,7 +2,6 @@
 
 from _b1 import GROUPS, page
 from _b1_03 import CUT, _go, amino, bar, bond, write
-
 from chb.figlib import FULL, figure
 
 Y = 1.8

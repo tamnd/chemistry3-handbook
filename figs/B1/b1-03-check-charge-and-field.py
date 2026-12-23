@@ -2,7 +2,6 @@
 
 from _b1 import STRUT, badge, page, tint
 from _b1_03 import bar
-
 from chb.figlib import FULL, figure
 
 ROWS = (("A", "lysine", 9.74, 7.0, 1), ("B", "aspartic acid", 2.77, 5.0, -1), ("C", "a protein", 4.6, 7.0, 1), ("D", "lysozyme", 11.35, 7.0, 1))

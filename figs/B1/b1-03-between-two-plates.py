@@ -3,7 +3,6 @@
 from _b1 import GROUPS, STRUT, badge, page, tint
 from _b1_03 import bar, signed
 from _b1_numbers import GROUP, charge, isoelectric
-
 from chb.figlib import FULL, figure
 
 STEP = 1.85                                                # cm for a mean charge of one

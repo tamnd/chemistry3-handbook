@@ -4,7 +4,6 @@ import numpy as np
 from _b1 import GROUPS, page
 from _b1_03 import graph
 from _b1_numbers import CHAIN, with_proton
-
 from chb.figlib import WIDE, figure
 
 COUNT = {"Lys": 6, "Arg": 11, "His": 1, "Asp": 7, "Glu": 2, "Tyr": 3}          # the eight Cys are joined in pairs

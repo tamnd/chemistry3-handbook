@@ -2,7 +2,6 @@
 
 from _b1 import GROUPS, STRUT, page
 from _b1_03 import hand, star
-
 from chb.figlib import WIDE, figure, tint
 
 RANKS = {"serine": (("NH3+", 1), ("COO-", 2), ("CH2OH", 3)), "cysteine": (("NH3+", 1), ("CH2SH", 2), ("COO-", 3))}

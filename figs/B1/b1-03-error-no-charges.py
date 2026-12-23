@@ -3,7 +3,6 @@
 from _b1 import GROUPS, STRUT, WRONG, cross, page, tint
 from _b1_03 import CUT, _go, bar, bond, write
 from _b1_numbers import FREE, with_proton
-
 from chb.figlib import FULL, figure
 
 

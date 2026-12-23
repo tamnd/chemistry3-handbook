@@ -2,7 +2,6 @@
 
 from _b1 import page
 from _b1_03 import amino
-
 from chb.figlib import FULL, figure
 
 
