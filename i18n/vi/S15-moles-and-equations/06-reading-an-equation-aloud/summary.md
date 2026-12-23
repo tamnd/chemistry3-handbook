@@ -9,7 +9,7 @@ reviewed_by: ""
 Hai gam và một gam không làm thành hai gam. Người thứ ba trong hình đầu tiên đã đọc sai, và bây giờ bạn nói được vì sao.
 
 - *Không có gì mất đi.* Trong một phản ứng, các nguyên tử xếp thành nhóm mới, và mỗi loại giữ nguyên số lượng (@law:lou-same-atoms). Khi một cái cốc nhẹ đi, một chất khí đã rời khỏi nó (@sec:lou-cup).
-- *Hai loại số.* Số viết nhỏ dựng nên hạt. Số viết to, tức hệ số, đếm các hạt (@sec:lou-two-jobs).
+- *Hai loại số.* Số viết nhỏ cho biết hạt gồm những gì. Số viết to, tức hệ số, đếm các hạt (@sec:lou-two-jobs).
 - *Cân bằng.* Viết đúng các công thức, rồi chỉ đổi các số viết to (@law:lou-balance).
 - *Bắt đầu từ đâu.* Lấy nguyên tử có trong ít công thức nhất, và để O₂ đến cuối (@sec:lou-fewest).
 - *Hai cách đọc.* Các hệ số cho biết tỉ lệ số phân tử và tỉ lệ số mol, nhưng không cho biết tỉ lệ số gam (@law:lou-two-readings).
