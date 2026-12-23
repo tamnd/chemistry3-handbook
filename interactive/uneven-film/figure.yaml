@@ -1,0 +1,51 @@
+# E1, chapter 4. A film for the number on the label, and the number that is left when a part of the cream moves from one half of the skin to the
+# other half. A film with the share t of the right thickness divides the light by N to the power t, which is the law of the absorbance. It is
+# a model with two flat halves, and real skin has hills. The still picture is figs/E1/e1-04-uneven-film.py.
+inputs:
+  - key: spf
+    label: {en: "Number on the label", vi: "Chỉ số trên nhãn"}
+    min: 10
+    max: 50
+    step: 5
+    start: 30
+  - key: s
+    label: {en: "Cream that moves to the other half", vi: "Phần kem chuyển sang nửa kia"}
+    unit: "%"
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: thin
+    label: {en: "Passes the thin half", vi: "Đi qua nửa mỏng"}
+    unit: "%"
+    digits: 1
+  - key: thick
+    label: {en: "Passes the thick half", vi: "Đi qua nửa dày"}
+    unit: "%"
+    digits: 1
+  - key: left
+    label: {en: "Number of the whole film", vi: "Chỉ số của cả lớp kem"}
+    unit: ""
+    digits: 1
+say:
+  even:
+    en: "The film is even, and it has the number of the label."
+    vi: "Lớp kem đều, và nó có đúng chỉ số trên nhãn."
+  uneven:
+    en: "The mass of cream is the same, and the number has fallen from {spf} to {left}. Of the light that passes, {share} percent goes through the thin half."
+    vi: "Khối lượng kem vẫn như cũ, còn chỉ số đã giảm từ {spf} xuống {left}. Trong phần ánh sáng đi qua, {share} phần trăm đi qua nửa mỏng."
+  bare:
+    en: "One half is bare, so half of the light arrives. The number cannot be more than 2, whatever the label says."
+    vi: "Một nửa để trần, nên một nửa ánh sáng đi tới da. Chỉ số không thể lớn hơn 2, dù nhãn ghi gì."
+# By hand, label 30 and 50 percent: 30^-0.5 = 0.18257 and 30^-1.5 = 0.0060858; the mean is 0.0943304, and 1/0.0943304 = 10.601.
+# The share of the thin half is 0.18257/0.18866 = 97 percent. With 100 percent: 1 and 1/900, mean 0.500556, and 1/0.500556 = 1.99778.
+checks:
+  - in: {spf: 30, s: 0}
+    out: {thin: 3.3333333333333335, thick: 3.3333333333333335, left: 30.0, share: 50, say: even}
+  - in: {spf: 30, s: 50}
+    out: {thin: 18.257418583505537, thick: 0.6085806194501846, left: 10.601081758164506, share: 97, say: uneven}
+  - in: {spf: 30, s: 100}
+    out: {thin: 100.0, thick: 0.1111111111111111, left: 1.9977802441731412, share: 100, say: bare}
+  - in: {spf: 50, s: 50}
+    out: {thin: 14.142135623730951, thick: 0.282842712474619, left: 13.86483884679505, share: 98, say: uneven}

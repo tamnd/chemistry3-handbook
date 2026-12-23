@@ -19,10 +19,10 @@ The twelve chapters. A line on the left joins a chapter to a later one that need
 ## How a chapter goes
 
 1. **The opening:** one picture and one question. Then a few questions to see if you are ready, and a prediction for you to write down.
-2. **The sections.** Each one is short and has one new idea. It ends with two or three questions to check yourself.
+2. **The sections.** Each one is short and has one new idea. It ends with two or three questions to check yourself. In one of the sections you go back to your prediction.
 3. **The labs.** One is for the hands or for scissors and paper. Another one uses numbers that somebody has measured.
-4. **The summary**, on one page, and your prediction again.
-5. **The problems**, and **the notes** on where the story comes from. The answers to the questions of the sections stand at the end of the chapter.
+4. **The notes** on where the story comes from, and **the summary**, on one page.
+5. **The problems.** After them stand the answers to the questions of the sections and the list of the works that the chapter uses.
 
 ## Three views
 
