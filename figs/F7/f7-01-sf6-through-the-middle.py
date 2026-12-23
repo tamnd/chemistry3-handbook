@@ -26,9 +26,7 @@ def pairs(c):
             P = _spot(xyz[j], *v)[0]
             d = np.array(P) - v[3]
             d = d / np.linalg.norm(d)
-            off = d * 0.52
-            if abs(d[0]) < 0.3:
-                off = np.array([0.52, 0.0])
+            off = np.array([0.52, 0.0]) if abs(d[0]) < 0.3 else np.array([0.12 * np.sign(d[0]), 0.55 * np.sign(d[1])])
             more.append((9, lambda P=P, off=off, n=n: c.text((P[0] + off[0], P[1] + off[1]), str(n + 1), gap=0)))
             out = np.array(P) + d * (0.4 if abs(d[0]) < 0.3 else 0.85)
             back = np.array(P) + d * 0.3

@@ -16,9 +16,9 @@ def pairs(c):
     page(c, FULL, 1.6)
     for k, (name, one, two) in enumerate(PAIRS):
         x = 1.7 + 3.35 * k
-        for (turn, left), at in ((one, (x - 0.7, 1.95)), (two, (x + 0.75, 1.95))):
+        for (turn, left), at in ((one, (x - 0.8, 1.95)), (two, (x + 0.85, 1.95))):
             a = math.radians(turn)
-            flag(c, (at[0] + 0.65 * math.sin(a), at[1] - 0.65 * math.cos(a)), turn, left, h=1.3)
+            flag(c, (at[0] + 0.65 * math.sin(a), at[1] - 0.65 * math.cos(a)), turn, left, h=1.15)
         c.text((x, 0.35), name)
         if k:
             c.segment((x - 1.68, 0.3), (x - 1.68, 3.7), color="light", width=0.6)
