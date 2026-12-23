@@ -28,7 +28,7 @@ $$ Q_\mathrm{r} = \prod_\mathrm{B}\left(\frac{x_\mathrm{B}\,p}{p^\circ}\right)^{
 
 *Dòng 2.* Ép khối khí nhanh đến mức chưa phân tử nào kịp phản ứng, và giữ nguyên nhiệt độ. Các phần mol giữ nguyên, nên $Q_x$ cũng vậy. Nếu áp suất tăng $f$ lần thì thương số tăng $f^{\Delta\nu}$ lần.
 
-*Dòng 3.* Trước đó, độ dốc $\Delta G = RT\ln(Q_\mathrm{r}/K)$ bằng không. Bây giờ nó là
+*Dòng 3.* Trước đó, độ dốc $\Delta G = RT\ln(Q_\mathrm{r}/K)$ bằng 0. Bây giờ nó là
 $$ \Delta G = \Delta\nu\,RT\ln f. $$ {#eq:sqz-slope-after}
 Với $f > 1$, nó có dấu của $\Delta\nu$. Phản ứng đi về bên có ít phân tử khí hơn, cho đến khi $Q_\mathrm{r}$ lại bằng $K$.
 :::
@@ -56,7 +56,7 @@ Bây giờ đến câu hỏi ở đầu chương. Argon đi vào bình, và áp 
 ::: derivation der:sqz-inert-gas (Một chất khí không phản ứng) {lean="none: vẫn là tích như trước, thêm một lượng chất vào tổng"}
 *Dòng 1.* Thương số chứa các áp suất riêng phần của những khí *có trong phương trình*. Argon không có ở đó.
 
-*Dòng 2, thể tích không đổi.* Với khí lí tưởng, $p_\mathrm{B} = n_\mathrm{B}RT/V$. Argon không làm thay đổi $n_\mathrm{B}$, không làm thay đổi $V$, cũng không làm thay đổi $T$. Vậy mỗi $p_\mathrm{B}$ giữ nguyên, $Q_\mathrm{r}$ giữ nguyên, độ dốc vẫn bằng không, và *không có gì xảy ra*.
+*Dòng 2, thể tích không đổi.* Với khí lí tưởng, $p_\mathrm{B} = n_\mathrm{B}RT/V$. Argon không làm thay đổi $n_\mathrm{B}$, không làm thay đổi $V$, cũng không làm thay đổi $T$. Vậy mỗi $p_\mathrm{B}$ giữ nguyên, $Q_\mathrm{r}$ giữ nguyên, độ dốc vẫn bằng 0, và *không có gì xảy ra*.
 
 *Dòng 3, áp suất không đổi.* Bây giờ $p_\mathrm{B} = p\,n_\mathrm{B}/(n + n_\mathrm{Ar})$, trong đó $n$ đếm các khí tham gia phản ứng. Mọi áp suất riêng phần của chúng giảm theo cùng một hệ số $g = n/(n + n_\mathrm{Ar})$, vậy thương số trở thành
 $$ Q_\mathrm{r} = K\,g^{\Delta\nu}. $$ {#eq:sqz-inert}
