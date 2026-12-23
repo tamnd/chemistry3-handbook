@@ -18,7 +18,7 @@ Hãy đặt mắt ở một đầu của liên kết như trong @fig:dep-look-al
 Butane, với con mắt đặt ở đầu liên kết giữa. Nhìn từ bên cạnh, bạn thấy mạch bị vặn. Nhìn từ đầu, bạn thấy nó vặn bao nhiêu: ở đây là 60°.
 :::
 
-Cách nhìn này có một chỗ dở. Kim nào thuộc về carbon nào? Trông như tất cả bắt đầu từ một chỗ. Năm 1955, nhà hoá học Hoa Kì Melvin Newman công bố một cách viết cho việc này [@newman1955], và đến nay người ta vẫn dùng.
+Cách nhìn này có một chỗ dở. Kim nào thuộc về carbon nào? Trông như tất cả bắt đầu từ một chỗ. Năm 1955, nhà hoá học Hoa Kỳ Melvin Newman công bố một cách viết cho việc này [@newman1955], và đến nay người ta vẫn dùng.
 
 ::: definition def:dep-newman (Công thức chiếu Newman) {lean="none: một quy ước về cách vẽ, không có gì để chứng minh"}
 **Công thức chiếu Newman** vẽ một phân tử khi nhìn dọc theo một liên kết của nó.

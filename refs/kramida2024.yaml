@@ -10,6 +10,7 @@ accessed: 2026-12-22
 open: true
 note: The form of the citation is the one that the database asks for. For P1, Chapter 9, the first ionization energy of sodium, 5.13907696 eV, the second ionization energy of sodium, 47.28636 eV, the first of caesium, 3.8939 eV, and the first two of magnesium, 7.646236 and 15.035271 eV. For P1, Chapter 7, the first ionization energies of the elements, their ground configurations, and the lowest levels of the ions with one hole in an inner subshell. For P1, Chapter 8, the ionization energies of the neutral atoms and of the ions of Na to Cl, and the energies of the levels 2p of lithium and 3p and 3d of sodium, read as single values.
 uses:
+  P1/05: The mark that the ionization energy of the helium ion is computed from theory and not measured.
   I1/01: All ionization energies, up to the fifth, in the data set ionization-i1.
   I1/02: Up to three ionization energies of 15 elements, from lithium to thallium.
   I1/04: The first ionization energies of hydrogen and of the elements from lithium to fluorine.
@@ -17,4 +18,11 @@ uses:
   I1/06: The first three ionization energies of magnesium and calcium, and the strong line of radium.
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
   I1/13: "One to five ionization energies of 17 elements, from aluminium to bismuth."
+  Q1/01: Nine measured wavelengths of ions with one electron, eleven calculated energies of the same step, and single ionization energies.
   Q1/03: "The level 5370.10 1/cm of the ion Kr II, which is the distance between its two lowest levels. Read on 2026-12-23."
+  Q1/05: "The first four Balmer lines of hydrogen and of deuterium in vacuum, with their uncertainties, in data/Q1/hydrogen-lines, and the ionization energy of hydrogen, 13.5984 eV. Read on 2026-12-23."
+  Q1/06: "The first ionization energies from hydrogen to argon, all of helium, lithium, beryllium and magnesium, and the levels 1s2s of helium, in data/Q1/ionization-energies. Read on 2026-12-23."
+  Q1/08: The ionization energies of nine atoms and ions with two electrons and of the same nuclei with one, and the levels of helium up to 1s4p, in the data set helium-like-ions.
+  Q1/09: The ionization energies of ten atoms in the data set soft-atoms, those of He to C4+, and the fine gaps of the second level of hydrogen.
+  Q1/11: "The ionization energies of hydrogen, lithium and fluorine."
+  Q1/13: "The total energies of the atoms from hydrogen to neon as sums of all their ionization energies, and nine first ionization energies, in data/Q1/atoms-hf. Read on 2026-12-23."

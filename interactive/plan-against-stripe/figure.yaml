@@ -26,10 +26,10 @@ readout:
 say:
   trap:
     en: "All ten agree, and all ten are wrong. The step fits the stripes. The mean of the field is 50."
-    vi: "Cả mười thìa đều giống nhau, và cả mười đều sai. Bước đi trùng với các dải. Trung bình của cánh đồng là 50."
+    vi: "Cả mười thìa đều giống nhau, và cả mười đều sai. Bước đi trùng với các dải. Trung bình của thửa ruộng là 50."
   near:
     en: "The spoons do not agree, and their mean is close to 50, the mean of the field."
-    vi: "Các thìa không giống nhau, và trung bình của chúng gần 50, trung bình của cánh đồng."
+    vi: "Các thìa không giống nhau, và trung bình của chúng gần 50, trung bình của thửa ruộng."
   common:
     en: "The spoons do not agree, and their mean is off by 10 or more. The step still has something in common with the stripes."
     vi: "Các thìa không giống nhau, và trung bình lệch từ 10 trở lên. Bước đi vẫn còn điểm chung với các dải."

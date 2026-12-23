@@ -93,7 +93,7 @@ Dùng cho @exr:sal-count-a-cell. Các ion được vẽ nhỏ lại để bạn 
 :::
 
 ::: exercise exr:sal-spinach {level=2 kind=data}
-Rau bina (cải bó xôi) nổi tiếng là nhiều sắt. Bộ Nông nghiệp Hoa Kì có hai con số cho 100 g rau bina sống. Bảng cũ ghi 2,71 mg. Bảng mới ghi 1,05 mg, là trung bình của tám mẫu nằm giữa 0,63 và 1,62 mg [@usdafdc2025].
+Rau bina (cải bó xôi) nổi tiếng là nhiều sắt. Bộ Nông nghiệp Hoa Kỳ có hai con số cho 100 g rau bina sống. Bảng cũ ghi 2,71 mg. Bảng mới ghi 1,05 mg, là trung bình của tám mẫu nằm giữa 0,63 và 1,62 mg [@usdafdc2025].
 
 Cần bao nhiêu gam rau bina sống để có lượng sắt bằng viên thuốc ở đầu chương, với 65 mg sắt? Hãy tính cho giá trị trung bình mới và cho hai đầu của khoảng ấy. Hai cái bảng cho bạn biết gì về câu "rau bina có 2,7 mg sắt"?
 :::

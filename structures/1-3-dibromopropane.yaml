@@ -1,0 +1,13 @@
+id: 1-3-dibromopropane
+name: 1,3-dibromopropane
+formula: C3H6Br2
+charge: 0
+smiles: "BrCCCBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, 0.200]
+    - [-0.866, -0.300]
+    - [0.000, 0.200]
+    - [0.866, -0.300]
+    - [1.732, 0.200]
