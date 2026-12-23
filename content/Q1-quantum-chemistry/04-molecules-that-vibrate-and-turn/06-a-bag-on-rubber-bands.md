@@ -10,7 +10,7 @@ title: A bag on rubber bands
 
 Write your prediction before you start. The bag with 50 g needs about ______ seconds for ten swings, and the bag with 200 g needs about ______ seconds.
 
-::: lab lab:vib-bag-on-bands (The time of a swing) {kind=home kit=kitchen,measuring adult=true materials="salt 200 g, rubber-band 8 pieces, safety-glasses 2 pieces, pocket-scale 1 piece"}
+::: lab lab:vib-bag-on-bands (The time of a swing) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="salt 200 g, rubber-band 8 pieces, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
 A small cloth bag with salt hangs on a chain of rubber bands and swings up and down. Two persons do this lab, one for the bag and one for the watch, and one of them is an adult. It takes about an hour.
 

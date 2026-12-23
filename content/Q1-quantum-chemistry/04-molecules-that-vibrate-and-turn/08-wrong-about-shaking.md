@@ -17,13 +17,13 @@ The average energy of the shaking of $\ce{H2}$ against the temperature. The cros
 ::: misconception mis:vib-use-it-up (The zero-point energy can be used up)
 There are 26 kJ in each mole of cold hydrogen. Why does nobody build an engine that runs on them?
 
-An engine takes energy from a system and leaves it in a lower state. Below the lowest state there is none. You can *change* the zero-point energy when you change the valley. When $\ce{H2}$ and $\ce{D2}$ react, the difference is a part of the heat, and it is counted in each table already. But as a store that you could empty it does not exist (@def:vib-zero-point-energy).
+An engine takes energy from a system and leaves it in a lower state. Below the lowest state there is none. You can *change* the zero-point energy when you change the valley. When $\ce{H2}$ and $\ce{D2}$ react, the difference is a part of the heat, and it is counted in each table already (@sec:vib-isotopes). But as a store that you could empty it does not exist (@def:vib-zero-point-energy).
 :::
 
 ::: misconception mis:vib-stronger-spring (The heavier isotope has a stronger spring)
 $\ce{D2}$ needs 7.5 kJ/mol more to break than $\ce{H2}$. So is its spring stiffer?
 
-The electrons make the spring, and they do not feel the mass of the nucleus. Both molecules have 575 N/m within the errors of the table. The heavy one begins lower in the same valley, so its way out is longer (@fig:vib-same-curve-two-masses). When you say "stronger bond", say which one you mean: the energy to break it, or the force that pulls it back.
+The electrons make the spring, and they do not feel the mass of the nucleus. Both molecules have 575 N/m within the errors of the table. The heavy one begins lower in the same valley, so its way out is longer (@sec:vib-isotopes, @fig:vib-same-curve-two-masses). When you say "stronger bond", say which one you mean: the energy to break it, or the force that pulls it back.
 :::
 
 ::: misconception mis:vib-spring-is-real (There is a small spring between the atoms)
