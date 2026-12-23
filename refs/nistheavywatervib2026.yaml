@@ -1,0 +1,11 @@
+key: nistheavywatervib2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Deuterium oxide, vibrational energy levels"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7789200&Mask=800"
+accessed: 2026-12-23
+open: true
+note: "The table of T. Shimanouchi (1972) for the gas: symmetric stretch 2671, bend 1178, antisymmetric stretch 2788 per centimetre. The year is the year of reading."
+uses:
+  A2/05: "The three vibrations of heavy water in the gas, beside the computed ones."

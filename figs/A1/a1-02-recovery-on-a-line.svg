@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-02-recovery-on-a-line from figs/A1/a1-02-recovery-on-a-line.py, function line; fig:sep-recovery-line -->
-<metadata id="m3-figure">{"name": "a1-02-recovery-on-a-line", "source": "figs/A1/a1-02-recovery-on-a-line.py", "function": "line", "labels": ["fig:sep-recovery-line"], "sha256": "8776e45d6870b33da03ace8d5a82151c2f7a7ea3c487ae691ef1c1dd338cd7ac", "kind": "graph", "alt": "Found iron against added iron, both in milligrams. Seven points from 0 to 6 added lie on a line that starts at 4.10 and rises by 0.90 for each milligram. A dashed line from the same start rises by 1 for each milligram."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-recovery-on-a-line", "source": "figs/A1/a1-02-recovery-on-a-line.py", "function": "line", "labels": ["fig:sep-recovery-line"], "sha256": "96ea64f1a9a12f7372b05c24f861eff7adfad02f2706591f5a99d91dceb13dfb", "kind": "graph", "alt": "Found iron against added iron, both in milligrams. Seven points from 0 to 6 added lie on a line that starts at 4.10 and rises by 0.90 for each milligram. A dashed line from the same start rises by 1 for each milligram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
