@@ -1,0 +1,43 @@
+# P4, chapter 3. The reader stops run 26 (1921, 55 °C) early and fits it with the end free, or held at the 331.3 mmHg of the paper.
+# The still picture is figs/P4/p4-03-free-the-end.py: the first 10 minutes, end free.
+inputs:
+  - key: free
+    label: {en: "End: 0 held, 1 free", vi: "Điểm cuối: 0 giữ, 1 thả"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: T
+    label: {en: "Follow the run for (min)", vi: "Theo dõi lần đo trong (phút)"}
+    min: 8
+    max: 38
+    step: 2
+    start: 38
+readout:
+  - key: k
+    label: {en: "Rate constant <var>k</var> (1/min)", vi: "Hằng số tốc độ <var>k</var> (1/phút)"}
+    digits: 4
+  - key: u
+    label: {en: "Its uncertainty from the scatter (1/min)", vi: "Độ bất định của nó từ độ tản (1/phút)"}
+    digits: 4
+  - key: E
+    label: {en: "End of the curve (mmHg)", vi: "Điểm cuối của đường cong (mmHg)"}
+    digits: 1
+say:
+  wide:
+    en: "The run is too short for a free end. The end is a guess of the curve, {E} mmHg, and the interval of the constant is wide."
+    vi: "Lần đo quá ngắn để thả điểm cuối. Điểm cuối {E} mmHg là do đường cong đoán, và khoảng của hằng số thì rộng."
+  enough:
+    en: "The late points hold the end at {E} mmHg. The run tells you the constant and the end."
+    vi: "Các điểm muộn giữ điểm cuối ở {E} mmHg. Lần đo cho bạn cả hằng số lẫn điểm cuối."
+  held:
+    en: "The interval is narrow, because you gave the end. When 331.3 mmHg is wrong, this interval does not know it."
+    vi: "Khoảng này hẹp vì bạn đã cho sẵn điểm cuối. Nếu 331,3 mmHg là sai, khoảng này không hề biết."
+# The numbers come from jumps of Gauss and Newton with numpy, a second way to the same lowest place.
+checks:
+  - in: {free: 1, T: 10}
+    out: {k: 0.08792796720955476, u: 0.0024836854947711726, E: 340.5829822701195, say: wide}
+  - in: {free: 0, T: 10}
+    out: {k: 0.0921900987052403, u: 0.00026790268788182706, E: 331.3, say: held}
+  - in: {free: 1, T: 38}
+    out: {k: 0.09231430531870173, u: 0.0003217551979502935, E: 330.1673037741633, say: enough}

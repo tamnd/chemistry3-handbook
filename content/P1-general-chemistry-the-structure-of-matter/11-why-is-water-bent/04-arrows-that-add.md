@@ -27,7 +27,7 @@ The unit would be coulomb times metre, and for a molecule that gives tiny number
 In @sec:bon-share you compared each measured value with 4.803 D for one whole charge over 100 pm. Now you can compute this number:
 $$ \frac{\const[4]{e} \times \qty{100e-12}{m}}{\qty{3.33564e-30}{C m}} = \qty{4.803}{}. $$
 Go the other way for hydrogen chloride. Its nuclei are 127.5 pm apart, and it has 1.08 D [@nelson1967]. The charge at each end is
-$$ \frac{1.08 \times \qty{3.33564e-30}{C m}}{\qty{127.5e-12}{m}} = \qty{2.83e-20}{C}, $$
+$$ \frac{\qty{1.08}{} \times \qty{3.33564e-30}{C m}}{\qty{127.5e-12}{m}} = \qty{2.83e-20}{C}, $$
 and this is 0.18 of the charge of an electron. The bond behaves as if 18 % of an electron had moved.
 :::
 
@@ -59,7 +59,7 @@ The measured dipole moment of water is 1.85 D [@nelson1967], and the angle betwe
 1. *The middle.* The two bonds are alike, so their arrows have the same length $\mu_1$. The sum lies on the line that cuts the angle in half. Each bond makes $104.48°/2 = 52.24°$ with this line.
 2. *One part.* Along the line each arrow gives $\mu_1 \cos 52.24°$. Across it the two parts cancel.
 3. *The sum.* So $2\,\mu_1 \cos 52.24° = 1.85$ D. The cosine of 52.24° is 0.6124, and
-$$ \frac{1.85}{2 \times 0.6124} = \qty{1.51}{}, $$
+$$ \frac{\qty{1.85}{}}{2 \times \qty{0.6124}{}} = \qty{1.51}{}, $$
 so $\mu_1$ is 1.51 D.
 4. *A test with a limit.* If the angle were 180°, the cosine would be 0, and the sum would be zero for any $\mu_1$. That is carbon dioxide.
 :::
@@ -94,7 +94,7 @@ Replace the H of methane by Cl, one after the other. Each time you add an arrow 
 Chloromethane, $\ce{CH3Cl}$, has 1.87 D. Take this as the arrow for one Cl in place of an H.
 
 *Two Cl.* The arrows make the tetrahedral angle, so each has half of 109.47° to the middle line. The cosine of this half is 0.5774. In debye the sum is
-$$ 2 \times 1.87 \times 0.5774 = \qty{2.16}{}. $$
+$$ 2 \times \qty{1.87}{} \times \qty{0.5774}{} = \qty{2.16}{}. $$
 *Three Cl.* Four equal arrows to the corners of a tetrahedron have the sum zero. So three of them give the fourth one, turned round: 1.87 D.
 
 *Four Cl.* Zero.

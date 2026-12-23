@@ -1,0 +1,15 @@
+key: nbs26054
+type: report
+authors:
+  - "R. W. Burke"
+  - "R. Mavrodineanu"
+title: "Standard Reference Materials: Certification and Use of Acidic Potassium Dichromate Solutions as an Ultraviolet Absorbance Standard, SRM 935"
+publisher: "National Bureau of Standards"
+number: "Special Publication 260-54"
+year: 1977
+url: "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication260-54.pdf"
+accessed: 2026-12-23
+open: true
+note: "NBS Special Publication 260-54. Tables 2 to 5 were typed from the pages, and the values are in data/A1/nbs-dichromate. A work of the government of the United States."
+uses:
+  A1/10: "The measured dichromate solutions of the data lab, and what the width of a band does to a reading."

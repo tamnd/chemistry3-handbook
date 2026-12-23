@@ -76,7 +76,7 @@ The dictionary of measurement calls this the [definitional uncertainty]{.idx}. I
 We want the density of pure water near 20 °C, and a doubt of \qty{0.05}{kg/m^3} is all that we allow. How well must we know the temperature?
 
 From 19 to 21 °C the density falls from 998.41 to \qty{998.00}{kg/m^3}. That is \qty{0.41}{kg/m^3} for two degrees, or \qty{0.21}{kg/m^3} for one. A doubt of \qty{0.05}{kg/m^3} therefore allows
-$$ \frac{\qty{0.05}{kg/m^3}}{\qty{0.21}{kg/m^3}} = 0.24 $$
+$$ \frac{\qty{0.05}{kg/m^3}}{\qty{0.21}{kg/m^3}} = \qty{0.24}{} $$
 of a degree. So "at 20 °C" is good enough only if the thermometer and the water agree to about a quarter of a degree. @fig:val-how-sharp reads the same from the line.
 :::
 

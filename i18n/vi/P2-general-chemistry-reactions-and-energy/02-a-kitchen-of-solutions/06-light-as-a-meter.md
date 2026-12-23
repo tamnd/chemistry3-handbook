@@ -63,7 +63,7 @@ Ngoài ra, nhiều điện thoại còn chỉnh ảnh cho đẹp hơn, và bạn
 
 ## Bảy cốc bạn đã biết {#sec:sol-known-glasses}
 
-Bạn không biết trong lọ của mình có bao nhiêu phẩm màu, cũng không biết điện thoại xử lí màu đỏ ra sao. Bạn không cần biết cả hai. Hãy gọi cốc đầu tiên là dung dịch gốc, rồi pha các cốc có 0, 2, 4 và cứ thế đến 12 phần trăm của nó, như ở mục pha loãng. Đo độ hấp thụ của từng cốc và vẽ nó theo tỉ lệ phần trăm. Đó là một [[calibration-line>|đường chuẩn]]. @fig:sol-calibration-line có một đường như thế, do máy tính tạo ra.
+Bạn không biết trong lọ của mình có bao nhiêu phẩm màu, cũng không biết điện thoại xử lí màu đỏ ra sao. Bạn cũng không cần biết hai điều ấy. Hãy gọi cốc đầu tiên là dung dịch gốc, rồi pha các cốc có 0, 2, 4 và cứ thế đến 12 phần trăm của nó, như ở mục pha loãng. Đo độ hấp thụ của từng cốc và vẽ nó theo tỉ lệ phần trăm. Đó là một [[calibration-line>|đường chuẩn]]. @fig:sol-calibration-line có một đường như thế, do máy tính tạo ra.
 
 ::: figure fig:sol-calibration-line {fig=p2-02-calibration-line width=1}
 Mô phỏng, không phải đo. Phía trên: bảy cốc đã biết, đường thẳng qua chúng, và một cốc chưa biết được đọc nhờ đường ấy. Phía dưới: mỗi điểm nằm cách đường thẳng bao xa. Chương trình đã cho 7,0 phần trăm vào cốc chưa biết.
@@ -85,7 +85,7 @@ Một phần ánh sáng đến được điện thoại mà không đi qua phẩ
 
 Số đỏ của điện thoại còn một nhược điểm thứ hai. Nó gom cả một dải màu rộng, mà phẩm màu nuốt vài màu trong đó rất tốt và vài màu khác rất kém. Những màu bị nuốt kém cứ đi qua và gây tác dụng như ánh sáng lạc.
 
-Quy tắc làm việc thì ngắn. Giữ độ hấp thụ trong khoảng từ 0,1 đến 1. Khi một cốc quá tối, hãy pha loãng nó một số lần đã biết rồi đo lại. Cái giá phải trả chỉ là dùng @eq:sol-dilution thêm một lần.
+Quy tắc làm việc thì ngắn. Giữ độ hấp thụ trong khoảng từ 0,1 đến 1. Khi một cốc quá tối, hãy pha loãng nó một số lần đã biết rồi đo lại. Đổi lại, bạn chỉ phải dùng @eq:sol-dilution thêm một lần.
 
 Và chất lỏng phải trong. Trong một chất lỏng đục, các hạt hắt ánh sáng sang bên, và máy đo tính phần ấy như đã bị nuốt. Đám mây trắng magnesium carbonate sẽ có độ hấp thụ lớn mà chẳng có màu gì.
 

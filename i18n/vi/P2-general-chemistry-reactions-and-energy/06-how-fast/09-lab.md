@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Bạn trộn hai chất lỏng trong. Nhiều phút liền không có gì xảy ra, rồi cả cốc chuyển sang màu xanh. Thời gian chờ phụ thuộc thế nào vào vitamin C, vào iodine, vào nước oxy già và vào nhiệt độ? Bạn có đoán trước được thời gian chờ của một hỗn hợp mà bạn chưa pha bao giờ không?
+Bạn trộn hai chất lỏng trong. Nhiều phút liền không có gì xảy ra, rồi cả cốc chuyển sang màu xanh lam. Thời gian chờ phụ thuộc thế nào vào vitamin C, vào iodine, vào nước oxy già và vào nhiệt độ? Bạn có đoán trước được thời gian chờ của một hỗn hợp mà bạn chưa pha bao giờ không?
 
 Hãy viết dự đoán trước khi bắt đầu: khi lượng iodine gấp đôi, thời gian chờ bằng ______ lần, vì ______.
 
@@ -27,7 +27,7 @@ Việc đầu tiên: một người lớn ngồi ở bàn từ lúc mở chai đ
 - **Không bao giờ trộn.** Cồn iodine và nước oxy già không bao giờ gặp ammonia (amoniac), thuốc tẩy hay bất cứ chất tẩy rửa nào khác. Chỉ dùng nước oxy già 3 phần trăm, không dùng loại đặc hơn.
 - **Không dùng cho đồ ăn.** Cốc, lọ, thìa, ống tiêm và nhiệt kế của bài này không được đem dùng lại trong bếp. Không ai uống hỗn hợp. Không ai ăn viên vitamin.
 - **Khi đổ ra ngoài:** rót dung dịch vitamin C lên chỗ đổ đến khi mất màu, rồi lau bằng khăn ướt. Dung dịch này cũng tẩy vết màu trên da.
-- **Đổ bỏ:** dồn chất lỏng của tất cả các cốc và phần dung dịch I còn thừa vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già. Đậy kín chai cồn iodine và chai nước oxy già, rồi cất ở nơi trẻ em không với tới.
+- **Đổ bỏ:** dồn chất lỏng của tất cả các cốc và phần dung dịch I còn thừa vào một lọ để hở. Thêm dung dịch vitamin C đến khi chất lỏng không còn màu xanh lam hay nâu. Đổ ngay vào bồn rửa với nhiều nước. Để lâu nó có thể xanh trở lại, vì vẫn còn nước oxy già. Đậy kín chai cồn iodine và chai nước oxy già, rồi cất ở nơi trẻ em không với tới.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** gọi ngay, và không gây nôn [@kasilo1991].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
@@ -69,7 +69,7 @@ Các lượng này theo ba phiên bản nhà bếp đã công bố [@wright2002a
 2. **Cốc B:** cho nước oxy già và 4,5 mL nước tinh bột. Cốc số 8 thêm 1,5 mL nước.
 3. Với cốc 9 và 10, đặt cả hai cốc A và B vào bát đến khi cốc A có nhiệt độ ghi trong bảng. Để cốc trong bát suốt thời gian chờ.
 4. Rót B vào A, bấm giờ và lắc xoay trong 3 giây. Đặt cốc lên giấy trắng.
-5. Dừng đồng hồ khi thấy màu xanh đầu tiên. Ghi thời gian và nhiệt độ của chất lỏng.
+5. Dừng đồng hồ khi thấy màu xanh lam đầu tiên. Ghi thời gian và nhiệt độ của chất lỏng.
 6. Làm các cốc 1 đến 11. Làm phần phân tích cho đến dự đoán. Sau đó mới làm các cốc 12 đến 14.
 
 | Cốc | V, mL | I, mL | Nước trong A, mL | Nước oxy già, mL | $\theta$, °C | Mô phỏng, định luật 2019, s | Mô phỏng, định luật 2025, s | Thời gian của bạn, s |
@@ -93,9 +93,9 @@ Hai cột mô phỏng do chương trình `P2/vitamin-c-clock` tính, cho phòng 
 
 ## Bạn thấy gì, các hạt làm gì, kí hiệu nói gì
 
-**Bạn thấy:** một chất lỏng trong, hơi đục vì tinh bột. Sau nhiều phút nó chuyển sang xanh đậm trong vài giây.
+**Bạn thấy:** một chất lỏng trong, hơi đục vì tinh bột. Sau nhiều phút nó chuyển sang xanh lam đậm trong vài giây.
 
-**Các hạt:** hydrogen peroxide chậm rãi biến ion iodide thành phân tử iodine. Một phân tử vitamin C gặp mỗi phân tử iodine mới và biến nó trở lại thành hai ion iodide. Khi vitamin C đã hết, iodine ở lại, và tinh bột có iodine thì màu xanh.
+**Các hạt:** hydrogen peroxide chậm rãi biến ion iodide thành phân tử iodine. Một phân tử vitamin C gặp mỗi phân tử iodine mới và biến nó trở lại thành hai ion iodide. Khi vitamin C đã hết, iodine ở lại, và tinh bột có iodine thì có màu xanh lam.
 
 **Các kí hiệu:** gọi $c_0$ là vitamin C, $b_0$ là phân tử iodine và $m_0$ là tất cả nguyên tử iodine lúc đầu, đều tính bằng mol/L trong 15 mL. Ở cốc A, các phân tử iodine dùng hết một phần vitamin C, nên còn lại $c_0 - b_0$. Giai đoạn chậm dùng phần này với tốc độ đều $r$, và cốc đổi màu ở thời điểm $t_\mathrm{s}$:
 
@@ -107,7 +107,7 @@ Trước khi đổi màu, hầu hết iodine ở dạng iodide, nên $[\mathrm{I
 
 **Các nồng độ.** Dung dịch V có $c = \qty{0.0284}{}$ mol/L (1,000 g, 176,12 g/mol, 0,200 L). Cồn iodine có 20 g/L iodine và 24 g/L sodium iodide (natri iotua) [@dailymed2023] cho dung dịch I có 0,00788 mol/L $\mathrm{I_2}$ và 0,0318 mol/L nguyên tử iodine. Nếu nhãn của bạn ghi số khác, hãy chia lượng iodine cho 253,81 g/mol và lượng iodide cho khối lượng mol của chính nó. Nhân với số mililít rồi chia cho 15. Cốc 1 có $c_0 = \qty{0.00454}{}$, $b_0 = \qty{0.00158}{}$ và $m_0 = \qty{0.00635}{}$ mol/L.
 
-**Độ bất định của một cốc.** Bạn đọc ống tiêm chính xác đến khoảng 0,1 mL. Với cốc 1, điều này cho 7 phần trăm ở $c_0 - b_0$ và 3 phần trăm ở $m_0$. Một độ làm tốc độ thay đổi khoảng 8 phần trăm. Vì vậy độ tản mát 10 phần trăm của $t_\mathrm{s}$ không có gì lạ: các cặp số đo năm 2019 cũng thế [@kerr2019]. So sánh cốc 1 và cốc 11. Lấy số lớn hơn làm sai số tương đối $s$ của mỗi thời gian. Trên đồ thị của $\ln r$, thanh sai số khi đó bằng $s$ cho mọi điểm.
+**Độ không đảm bảo của một cốc.** Bạn đọc ống tiêm chính xác đến khoảng 0,1 mL. Với cốc 1, điều này cho 7 phần trăm ở $c_0 - b_0$ và 3 phần trăm ở $m_0$. Một độ làm tốc độ thay đổi khoảng 8 phần trăm. Vì vậy độ phân tán 10 phần trăm của $t_\mathrm{s}$ không có gì lạ: các cặp số đo năm 2019 cũng thế [@kerr2019]. So sánh cốc 1 và cốc 11. Lấy số lớn hơn làm sai số tương đối $s$ của mỗi thời gian. Trên đồ thị của $\ln r$, thanh sai số khi đó bằng $s$ cho mọi điểm.
 
 1. **Vitamin C, các cốc 1 đến 4 và 11.** Vẽ $t_\mathrm{s}$ theo $c_0$. Có phải đường thẳng không? Đường này cắt trục $c_0$ tại $b_0$. So với $b_0$ tính từ nhãn.
 2. **Iodine, các cốc 1, 5, 6, 7 và 11.** Vẽ $\ln r$ theo $\ln m_0$ và khớp một đường thẳng. Độ dốc là $n$. Vẽ các phần dư: nếu chúng cong thì một luỹ thừa không đủ.
@@ -115,7 +115,7 @@ Trước khi đổi màu, hầu hết iodine ở dạng iodide, nên $[\mathrm{I
 4. **Nhiệt độ, các cốc 1, 9, 10 và 11.** Vẽ $\ln r$ theo $1/T$, với $T$ tính bằng kelvin. Độ dốc là $-E_\mathrm{a}/R$.
 5. **Dự đoán, các cốc 12 đến 14.** Đọc $\ln r$ tại $\ln m_0 = \ln \qty{0.00593}{}$ trên đường thẳng ở bước 2. Tính $t_\mathrm{s} = (c_0 - b_0)/r$ với $c_0 - b_0 = \qty{0.00231}{}$ mol/L. Viết thời gian và khoảng của nó ra giấy trước khi rót. Sau đó so với trung bình của ba cốc.
 
-**Một bộ số đo nói được gì.** Chúng tôi cho các thời gian mô phỏng một độ tản mát ngẫu nhiên 10 phần trăm và làm các bước này 2000 lần. Độ lệch chuẩn của $n$ là 0,21, của $p$ là 0,18 và của $E_\mathrm{a}$ là 4 kJ/mol. Trong 96 trên 100 bộ, trung bình của ba cốc mới lệch dự đoán không quá 15 phần trăm. Một bộ mô phỏng cho:
+**Một bộ số đo nói được gì.** Chúng tôi cho các thời gian mô phỏng một độ phân tán ngẫu nhiên 10 phần trăm và làm các bước này 2000 lần. Độ lệch chuẩn của $n$ là 0,21, của $p$ là 0,18 và của $E_\mathrm{a}$ là 4 kJ/mol. Trong 96 trên 100 bộ, trung bình của ba cốc mới lệch dự đoán không quá 15 phần trăm. Một bộ mô phỏng cho:
 
 | | $n$ | $p$ | $E_\mathrm{a}$, kJ/mol |
 | --- | --- | --- | --- |
@@ -145,10 +145,10 @@ Tốc độ ở 10, 22 và 35 °C, với các thời gian mô phỏng và $r$ t�
 
 - **Cốc A vẫn nâu.** Có quá ít vitamin C: dung dịch đã cũ, hoặc V và I bị lẫn. Pha dung dịch V mới.
 - **Cốc xanh ngay lập tức.** Cốc B đã rót vào một cốc không có V, hoặc nước tinh bột lọt vào lọ I.
-- **Sau 40 phút vẫn không xanh.** Nước oxy già đã cũ, tinh bột nằm lại ở đáy, hoặc cồn iodine là loại không màu, không có phân tử iodine. Nhỏ một giọt dung dịch I vào nước tinh bột: nó phải chuyển sang xanh.
+- **Sau 40 phút vẫn không xanh.** Nước oxy già đã cũ, tinh bột nằm lại ở đáy, hoặc cồn iodine là loại không màu, không có phân tử iodine. Nhỏ một giọt dung dịch I vào nước tinh bột: nó phải chuyển sang xanh lam.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
-- Dùng nước máy, rồi dùng nước cất. Thời gian chờ có thay đổi nhiều hơn độ tản mát của bạn không?
+- Dùng nước máy, rồi dùng nước cất. Thời gian chờ có thay đổi nhiều hơn độ phân tán của bạn không?
 - Vào một ngày khác, làm cốc 1 ở năm nhiệt độ từ 10 đến 40 °C, với dung dịch I mới. $\ln r$ theo $1/T$ có còn là đường thẳng không?
-- Làm cốc 1 với 1,0, 2,0 và 4,0 mL nước oxy già và vẫn 15 mL tổng cộng. $p$ của bạn có như nhau trong cả khoảng không?
+- Làm cốc 1 với 1,0; 2,0 và 4,0 mL nước oxy già và vẫn 15 mL tổng cộng. $p$ của bạn có như nhau trong cả khoảng không?

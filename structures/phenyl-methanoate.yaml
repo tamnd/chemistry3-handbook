@@ -1,0 +1,17 @@
+id: phenyl-methanoate
+name: phenyl methanoate
+formula: C7H6O2
+charge: 0
+smiles: "O=COc1ccccc1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, -0.722]
+    - [-1.732, -0.222]
+    - [-0.866, -0.722]
+    - [0, -0.222]
+    - [0.866, -0.722]
+    - [1.732, -0.222]
+    - [1.732, 0.778]
+    - [0.866, 1.278]
+    - [0, 0.778]
