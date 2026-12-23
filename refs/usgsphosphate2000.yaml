@@ -1,0 +1,11 @@
+key: usgsphosphate2000
+type: report
+title: Mineral Commodity Summaries 2000
+publisher: U.S. Geological Survey
+year: 2000
+url: https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/mcs/mcs2000.pdf
+accessed: 2026-12-23
+open: true
+note: The page Phosphate Rock, with production and reserves of 1999. The sheets of 2005, 2010, 2011, 2015, 2020, 2021 and 2023 of the same series were read too, and the data set group-15 has the address of each.
+uses:
+  I1/09: "The first of the nine yearly sheets behind the years of rock."

@@ -10,3 +10,5 @@ pages: 971-987
 doi: 10.1002/kin.550231103
 open: false
 note: The rate in tubes of steel, titanium and Teflon from 100 to 280 °C. Only the abstract was read.
+uses:
+  I1/10: "The hill of 62 kJ/mol on the wall of a steel tube."

@@ -2,7 +2,7 @@
 # The ten grey lines are the metals of 1913, from data/P1/moseley-1914. The still picture is figs/S13/s13-09-stretch-the-line.py.
 inputs:
   - key: place
-    label: {en: "Place", vi: "Vị trí"}
+    label: {en: "Place", vi: "Chỗ"}
     min: 19
     max: 32
     step: 1
