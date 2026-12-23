@@ -10,6 +10,17 @@ You are a judge in 1860. Two lists of numbers lie before you, and each one has g
 
 Guess first: after how many cards will you know? ______
 
+These lines come from the people who weighed:
+
+| Substance | What the scale says |
+| ------------------- | ------------------------------------------ |
+| water | 1 g of hydrogen with 8 g of oxygen |
+| hydrogen chloride | 1 g of hydrogen with 35.5 g of chlorine |
+| ammonia | 3 g of hydrogen with 14 g of nitrogen |
+| methane | 1 g of hydrogen with 3 g of carbon |
+| carbon monoxide | 3 g of carbon with 4 g of oxygen |
+| carbon dioxide | 3 g of carbon with 8 g of oxygen |
+
 ::: lab lab:kar-two-tables (Two tables on paper) {kind=home kit=kitchen materials="paper 2 pieces"}
 
 You need two sheets of paper, a pencil, and scissors if you like. The lab takes about 30 minutes.
@@ -29,19 +40,9 @@ This lab uses paper only. No gas and no other substance is needed.
 
 **Part 1: the cards of the scale.**
 
-1. Make six cards. Copy one line of the table on each of them.
-
-| Substance | What the scale says |
-| ------------------- | ------------------------------------------ |
-| water | 1 g of hydrogen with 8 g of oxygen |
-| hydrogen chloride | 1 g of hydrogen with 35.5 g of chlorine |
-| ammonia | 3 g of hydrogen with 14 g of nitrogen |
-| methane | 1 g of hydrogen with 3 g of carbon |
-| carbon monoxide | 3 g of carbon with 4 g of oxygen |
-| carbon dioxide | 3 g of carbon with 8 g of oxygen |
-
+1. Make six cards. Copy one line of the table before this lab on each of them.
 2. Draw two columns under each line, "old list" and "new list". The old list has C = 6 and O = 8. The new list has C = 12 and O = 16. Both have H = 1, N = 14 and Cl = 35.5.
-3. Find the simplest formula for each card with the old list. Then do it with the new list. For water the old list gives HO, because 1 and 8 are the numbers of one H and one O.
+3. Find the simplest formula for each card with the old list. Then do it with the new list. For the first card the old list gives HO, because 1 and 8 are the numbers of one H and one O.
 4. Does one of the lists fail at a card? Write down what you find.
 
 **Part 2: the cards of the volumes.**
