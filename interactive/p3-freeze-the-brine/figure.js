@@ -39,7 +39,8 @@ chbFigure("p3-freeze-the-brine", (function () {
       var out = '<rect class="bg" x="0" y="0" width="476" height="250"/>' + g.out + path([g.at([-20, 0]), g.at([4, 0])], ICE, 3) + path(pure, WATER, 1.8, 'stroke-dasharray="5 3"') + path(salt, BRINE, 2.8) +
         path([[P[0], 26], [P[0], 208]], "#475569", 1, 'stroke-dasharray="2 3"') + path([O, P], m.d < 0 ? BRINE : ICE, 4) + dot(P, 5, BRINE) + dot(g.at([m.f, 0]), 4.5, "#111827") +
         text(8, 13, vi ? "μ của nước trừ μ của nước đá, J/mol" : "μ of water minus μ of ice, J/mol") + text(204, 246, vi ? "nhiệt độ, °C" : "temperature in °C", 'text-anchor="middle"') +
-        text(362, g.y(0) + 4, vi ? "nước đá" : "ice", "", ICE) + text(362, 40, vi ? "- - nước tinh khiết" : "- - pure water", "", WATER) + text(362, 58, vi ? "— nước muối" : "— water in brine", "", BRINE);
+        text(362, g.y(0) + 4, vi ? "nước đá" : "ice", "", ICE) + path([[362, 36], [378, 36]], WATER, 1.8, 'stroke-dasharray="5 3"') + text(382, 40, vi ? "nước tinh khiết" : "pure water", "", WATER) +
+        path([[362, 54], [378, 54]], BRINE, 2.8) + text(382, 58, vi ? "nước muối" : "water in brine", "", BRINE);
       /* a cup: the ice in it is large or small */
       var side = m.say === "melts" ? 20 : m.say === "grows" ? 44 : 32;
       out += area([[380, 208], [460, 208], [460, 160], [380, 160]], BRINE, 0.2) + path([[380, 146], [380, 208], [460, 208], [460, 146]], "#111827", 2.2) +
