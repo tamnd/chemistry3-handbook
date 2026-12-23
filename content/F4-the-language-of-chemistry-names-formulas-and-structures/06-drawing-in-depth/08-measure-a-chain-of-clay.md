@@ -21,7 +21,7 @@ Take half an hour. You need modelling clay in two colours, toothpicks that are 6
 - **No small child is in the room, and none under six years.** A small child can choke on a ball of clay or a piece of wood. Keep both away from animals too.
 - **Not for food:** the clay and these toothpicks do not go back to the kitchen. Wash your hands at the end.
 - **Throw away:** count the toothpicks at the end, and look for broken ones. Wrap them in paper before they go into the waste bin. Press the clay flat and look for bits of wood before you keep it.
-- **If something goes wrong:** wash a small wound with water and cover it. If a piece of wood stays in the skin, or if something hits an eye, let a doctor look at it. In an emergency call the emergency number of your country. Write the number here before you start: ______.
+- **If something goes wrong:** wash a small wound with water and cover it. If a piece of wood stays in the skin, or if something hits an eye, let a doctor look at it. If somebody cannot breathe, call the emergency number at once. Write the number of your country here before you start: ______.
 
 :::
 

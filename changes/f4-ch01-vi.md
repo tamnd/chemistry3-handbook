@@ -1,0 +1,1 @@
+- Added: Chapter 1 of F4, "Why Names Fail", in Vietnamese, with the Vietnamese labels of 40 figures.

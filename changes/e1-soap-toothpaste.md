@@ -1,0 +1,1 @@
+- Safety: Bar soap for the hands and toothpaste are materials for a home lab from the undergraduate level, up to 5 g each for one reader and one run, with an adult, and with the rules for eyes, closed jars, fluoride and children in their notes. The safety reader agreed; the author reviews the file before a release.

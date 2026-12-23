@@ -46,7 +46,7 @@ No page can tell you what is in your kitchen. These are things to look for in yo
 - **Did you write down words that nobody can check?** "The stove is dangerous" is a feeling. "The handle of the pan points into the room" is something that you can change.
 - **What was on neither list?** Ask a third person, or look again in a week.
 
-How good is the estimate? We let a program look at a kitchen with 17 things, where each of two people sees each thing with a chance of 6 in 10. In 20 000 kitchens the middle of the estimates was close to 17, and half of them lay between 15 and 19. With such small numbers you learn whether you missed a few or many, and no more.
+How good is the estimate? We let a program look at a kitchen with 17 things, where each of two people sees each thing with a chance of 6 in 10. In 20,000 kitchens the middle of the estimates was close to 17, and half of them lay between 15 and 19. With such small numbers you learn whether you missed a few or many, and no more.
 
 ## Change one thing
 

@@ -22,7 +22,7 @@ Before the first drop, a chemist fills in a sheet with a few questions. Chapter 
 | Where does it go when I am finished? | into the sink with water |
 | What would make me stop? | a splash in an eye, or a small child at the table |
 
-::: lab lab:mak-two-routes (Two routes to one blue) {kind=home kit=kitchen,pharmacy,measuring materials="water, food-colour 5 mL, coin 1 piece, safety-glasses 2 pieces"}
+::: lab lab:mak-two-routes (Two routes to one blue) {kind=home kit=kitchen,pharmacy materials="water, food-colour 5 mL, coin 1 piece, safety-glasses 2 pieces"}
 
 You make one blue on two routes, and then another person looks for the difference. @fig:mak-lab-routes has the two routes. It takes about an hour.
 

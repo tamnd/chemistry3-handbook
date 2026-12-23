@@ -1,0 +1,1 @@
+- Added: The frame of volume O1, Organic Chemistry I: the notation and the quantities of the volume, 41 new concepts with Vietnamese terms for most of them, and the first helpers for its figures: maps of ideas, charge maps on one scale, the signs of the arrows, and the shared numbers.

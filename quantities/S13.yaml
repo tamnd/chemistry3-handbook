@@ -1,0 +1,74 @@
+# S13 Atoms and the Periodic Table (quantities/README.md)
+#
+# S13 has few quantities. An energy belongs to one atom, in eV in the text, so its dimension has no "per mole". The writer of a chapter adds its own.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: S13
+- symbol: t
+  name: time
+  dim: T
+  unit: s
+  home: S13
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S13
+- symbol: q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: S13
+- symbol: Z
+  name: atomic number
+  dim: 1
+  unit: 1
+  home: S13
+- symbol: N
+  name: number of neutrons
+  dim: 1
+  unit: 1
+  home: S13
+- symbol: A
+  name: mass number
+  dim: 1
+  unit: 1
+  home: S13
+- symbol: A_\mathrm{r}
+  name: relative atomic mass
+  dim: 1
+  unit: 1
+  home: S13
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: S13
+- symbol: E_1
+  name: first ionization energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S13
+- symbol: E_2
+  name: second ionization energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S13
+- symbol: E_3
+  name: third ionization energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S13
+- symbol: f
+  name: frequency
+  dim: T^-1
+  unit: Hz
+  home: S13
+- symbol: T_{1/2}
+  name: radioactive half-life
+  dim: T
+  unit: s
+  home: S13/12-unstable-hearts

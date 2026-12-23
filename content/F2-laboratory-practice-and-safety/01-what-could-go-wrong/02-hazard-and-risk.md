@@ -105,7 +105,7 @@ Then somebody multiplies the marks. It looks like a measurement, and here you sh
 ::: example ex:rsk-grid (Two fives)
 A small cut happens about once in a week, mark 5, and it costs a plaster, mark 1. A gas leak in the night is rare, about once in 1000 years for one kitchen, mark 1, and it kills, mark 5. The products are
 $$ 5 \times 1 = 5 \qquad\text{and}\qquad 1 \times 5 = 5. $$
-Are the two equal? In 1000 years the first gives 52 000 small cuts, and the second gives one death. Ask which of the two you would rather have, and you have your answer: no number of plasters adds up to a life.
+Are the two equal? In 1000 years the first gives 52,000 small cuts, and the second gives one death. Ask which of the two you would rather have, and you have your answer: no number of plasters adds up to a life.
 
 They also ask for different work. Against the cuts you change a habit: a sharper knife, a board that does not slide. Against the gas you cannot practise. You have the boiler looked at each year, and you hang up a device that warns you while you sleep.
 :::

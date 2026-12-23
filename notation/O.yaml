@@ -1,0 +1,153 @@
+# The notation of shelf O, Organic chemistry (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has these fields:
+#
+#   latex:   the symbol as the text writes it in math
+#   macro:   the macro of the math table of chb, or "" when the text writes the symbol with plain LaTeX
+#   meaning: the quantity that the symbol stands for
+#   concept: the id of the concept in concepts/<shelf>.yaml, or "" when the symbol has no concept
+#   volume:  the volume, and the chapter folder, where the symbol is first used
+#   local:   true when the meaning holds only in the chapter of `volume`; false when it holds in the whole shelf
+#
+# quantities/ gives the dimension and the SI unit of each symbol. This file gives the conventions and the meaning in the text. O1 is the first volume of the shelf. It takes the letters of P1 and P2 and the signs of F4. Later volumes add their own below.
+
+conventions:
+  - "The systematic name is the first name, and the old name stands beside it at the first use, as in 2-chloro-2-methylpropane (*tert*-butyl chloride). A haloalkane is not called an alkyl halide after Chapter 8."
+  - "Primary, secondary and tertiary count the carbon neighbours of a carbon."
+  - "R and R′ are any carbon group, X is a halogen or the group that leaves, Nu is a nucleophile and B is a base. All four are upright. The descriptors *R*, *S*, *E* and *Z* are italic and stand in round brackets before a name."
+  - "A curved arrow is the way of a pair of electrons, from its place to its new place. A hook with half a head is the way of one electron. The sign ↔ joins two drawings of one molecule and is never a reaction. The sign ⇒ says \"could be made from\"."
+  - "The signs δ+ and δ− are parts of a charge. A charge map has red for rich and blue for poor, with a sign in the area."
+  - "A transition state stands in square brackets with the sign ‡. These brackets are no concentration."
+  - "SN1, SN2, E1 and E2 are printed on the line. The figure is the number of molecules in the slow step and not the number of steps."
+  - "The signs (+) and (−) before a name say how a sample turns plane light. They come from a measurement and never from a drawing."
+  - "Energies are in kJ/mol and lengths of bonds are in Å. A number of an old paper in kcal/mol stands once beside the new one."
+  - "The first-order constant is k in 1/s and the second-order constant is k_2 in L/(mol s), as in P2. Two rate constants are compared only at the same temperature and in the same solvent."
+  - "The acid constant of water is 14.00 and that of H_3O^+ is 0.0 as pK_a, as in P2."
+  - "An arrow of a reaction in a figure carries the name of the reagent and, where the reaction needs it, acid, light or cold. It has no amounts, no times and no work-up."
+  - "The atom or group that comes in, the one that leaves and the carbon between them have one colour each on every page. The helper figs/O1/_o1.py has the three colours, and a letter or a line repeats each colour."
+  - "The arrows, the energy profile and the view in space of one reaction have the same numbers for their steps."
+  - "When two routes compete, the text gives the shares in percent with the conditions, or it says that no number was found."
+  - "An atom does not want, like or try. A pair of electrons moves because the new place is lower in energy, or the text says that we do not give a reason."
+
+symbols:
+  # O1 Organic Chemistry I
+  - latex: \mathrm{p}K_\mathrm{a}
+    macro: ""
+    meaning: "strength of an acid: a small number is a strong acid; at 25 °C in water unless the text says another thing"
+    concept: acid-constant
+    volume: O1/03-where-the-electrons-are
+    local: false
+  - latex: K_\mathrm{a}
+    macro: ""
+    meaning: "acid constant"
+    concept: acid-constant
+    volume: O1/03-where-the-electrons-are
+    local: false
+  - latex: K
+    macro: ""
+    meaning: "equilibrium constant"
+    concept: equilibrium-constant
+    volume: O1/03-where-the-electrons-are
+    local: false
+  - latex: \varphi
+    macro: ""
+    meaning: "turn angle of a bond; 0° when the two ends hide each other"
+    concept: dihedral-angle
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: \Delta H
+    macro: ""
+    meaning: "enthalpy of reaction for one mole"
+    concept: enthalpy
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: \Delta G
+    macro: ""
+    meaning: "Gibbs energy of reaction for one mole"
+    concept: gibbs-energy
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: \Delta G^\ddagger
+    macro: ""
+    meaning: "height of the hill, from the valley to the pass"
+    concept: activation-energy
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: T
+    macro: ""
+    meaning: "temperature in kelvin"
+    concept: ""
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: R
+    macro: ""
+    meaning: "gas constant; an upright R in a formula is any carbon group"
+    concept: ""
+    volume: O1/05-molecules-that-turn
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: "measured rotation of plane light, in degrees; plus is to the right for a person who looks into the light"
+    concept: ""
+    volume: O1/06-left-and-right
+    local: false
+  - latex: '[\alpha]_\mathrm{D}'
+    macro: ""
+    meaning: "specific rotation at the yellow line of sodium, in degree mL/(g dm), with its temperature and its solvent"
+    concept: specific-rotation
+    volume: O1/06-left-and-right
+    local: false
+  - latex: l
+    macro: ""
+    meaning: "length of the tube, in dm, with the length in cm beside it"
+    concept: ""
+    volume: O1/06-left-and-right
+    local: true
+  - latex: \rho
+    macro: ""
+    meaning: "mass of dissolved substance in a volume, in g/mL"
+    concept: ""
+    volume: O1/06-left-and-right
+    local: true
+  - latex: e
+    macro: ""
+    meaning: "excess of one hand: its share minus the share of the other, in percent"
+    concept: enantiomeric-excess
+    volume: O1/06-left-and-right
+    local: false
+  - latex: E_\mathrm{a}
+    macro: ""
+    meaning: "activation energy"
+    concept: activation-energy
+    volume: O1/07-the-energy-hill
+    local: false
+  - latex: r
+    macro: ""
+    meaning: "rate of reaction"
+    concept: rate-of-reaction
+    volume: O1/07-the-energy-hill
+    local: false
+  - latex: k
+    macro: ""
+    meaning: "rate constant of a first-order reaction, in 1/s"
+    concept: rate-constant
+    volume: O1/07-the-energy-hill
+    local: false
+  - latex: k_2
+    macro: ""
+    meaning: "rate constant of a second-order reaction, in L/(mol s)"
+    concept: rate-constant
+    volume: O1/07-the-energy-hill
+    local: false
+  - latex: t_{1/2}
+    macro: ""
+    meaning: "half-life"
+    concept: half-life
+    volume: O1/07-the-energy-hill
+    local: false
+  - latex: x
+    macro: ""
+    meaning: "number of acts of exchange for each molecule, as a mean"
+    concept: ""
+    volume: O1/08-sn2-and-sn1
+    local: true
