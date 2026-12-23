@@ -43,7 +43,7 @@ Có hai khung hiểu lầm nói rằng chúng tôi không biết nghiên cứu n
 - *Apatite.* Ô mạng lấy từ [@cod9001233]. Đường cong của @fig:ear-tooth-ph tính cho tinh thể tinh khiết ở 37 °C và không kể việc các ion che chắn nhau. Ở phần acid, hai điểm đo nằm dưới đường cong và cho thấy cách tính ấy tốt đến đâu [@mcdowell1977]. Xương và men răng có carbonate, magnesium và những chỗ khuyết bên trong, và chúng dễ tan hơn khoáng chất tinh khiết.
 - *Calcium tự do trong tế bào.* Có bài viết cho tỉ số 12 000 giữa bên ngoài và bên trong [@wikipediacalciuminbiology2026]. Bài khác cho 20 000 và hơn nữa. Con số thay đổi theo tế bào, và chúng tôi in con số nhỏ nhất.
 - *Xi măng và carbon dioxide.* Các phần trăm làm tròn lấy từ một bách khoa thư có nêu nguồn [@wikipediaconcreteimpact2026], còn số tấn lấy từ một báo cáo hằng năm [@usgscement2025]. Chúng tôi không mở các báo cáo đứng sau những phần trăm ấy.
-- *Beryllium và bệnh tật.* Lấy từ một bách khoa thư và từ Viện Ung thư Quốc gia Mỹ [@wikipediaberylliosis2026; @ncberyllium2026]. Con số 1 đến 6 phần trăm là cho người làm việc với kim loại này.
+- *Beryllium và bệnh tật.* Lấy từ một bách khoa thư và từ Viện Ung thư Quốc gia Hoa Kỳ [@wikipediaberylliosis2026; @ncberyllium2026]. Con số 1 đến 6 phần trăm là cho người làm việc với kim loại này.
 - *Vẽ chứ không đo.* Các electron lệch đi trong @fig:ear-small-pulls, các giai đoạn của mạch vữa, hình ở giữa của khúc xương, các chấm của tế bào, các vòng trên đĩa, cái nhãn và mọi số đọc của các bài thực hành.
 
 ## Chương này dẫn đến đâu

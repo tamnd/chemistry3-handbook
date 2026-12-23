@@ -112,11 +112,11 @@ Bạn cần mười phút buổi tối và mười phút buổi sáng.
 
 :::
 
-Bạn còn cần một cái đĩa cũ màu sẫm, một cái thìa cà phê sạch, ba mẩu giấy, một cái đèn, và chai nước khoáng còn nhãn. Ba thứ nước là nước máy, nước khoáng và nước cất mua ở cửa hàng. Nước mưa sạch mà bạn hứng bằng cốc cũng tốt.
+Bạn còn cần một cái đĩa màu sẫm mà nhà bạn không dùng để ăn nữa, một cái thìa cà phê sạch, ba mẩu giấy, một cái đèn, và chai nước khoáng còn nhãn. Ba thứ nước là nước máy, nước khoáng và nước cất mua ở cửa hàng. Nước mưa sạch mà bạn hứng bằng cốc cũng tốt.
 
 1. Rửa đĩa, tráng nó bằng nước cất rồi lau khô.
 2. Đặt ba mẩu giấy cạnh đĩa: "máy", "khoáng", "cất".
-3. Cho mười giọt của mỗi thứ nước rơi từ thìa xuống cùng một chỗ. Giữa hai lần, tráng thìa bằng thứ nước kế tiếp.
+3. Với mỗi thứ nước, cho mười giọt rơi từ thìa xuống một chỗ riêng của nó. Giữa hai lần, tráng thìa bằng thứ nước kế tiếp.
 4. Đặt đĩa vào chỗ an toàn của nó và để yên đến sáng.
 5. Nhìn các vòng dưới đèn, từ bên cạnh. Vẽ từng cái. Xếp chúng theo thứ tự từ dày đến mỏng.
 6. Chép từ nhãn, tính bằng mg trong một lít: calcium ______, hydrogencarbonate ______, sulfate ______, natri ______, chloride ______, và cặn khô ______.
@@ -147,10 +147,10 @@ Bạn cần bút chì, máy tính bỏ túi và giấy kẻ ô. Việc này mấ
 
 1. Tính $\Delta G$ khi mỗi chất rắn tan: các ion trừ chất rắn. Đừng quên rằng fluoride tính hai lần.
 2. Chia mỗi kết quả cho −5,708. Đó là logarit cơ số mười của tích số tan.
-3. Vẽ đồ thị với bốn kim loại trên một trục và logarit trên trục kia, từ −12 đến +6. Nối các điểm của sulfate bằng một đường, các điểm của fluoride bằng một đường khác.
-4. Đọc xem hai đường cắt nhau giữa hai kim loại nào.
+3. Vẽ đồ thị với bốn kim loại trên một trục và logarit trên trục kia, từ −12 đến +6. Nối các điểm của sulfate bằng một nét, các điểm của fluoride bằng một nét khác.
+4. Đọc xem hai nét cắt nhau giữa hai kim loại nào.
 5. Tích số tan với một anion và tích số tan với hai anion không đếm cùng một thứ. Hãy tính số mol tan trong một lít, cho sulfate và fluoride của strontium và của barium. Bây giờ thì ở kim loại nào fluoride vượt lên trước sulfate?
 
 :::
 
-**Đối chiếu.** Các logarit của bạn phải là 5,0; −4,2; −6,5 và −10,0 cho sulfate, và −10,1; −9,8; −8,4 và −6,7 cho fluoride. Hai đường cắt nhau giữa strontium và barium. Ở bước 5 bạn được $5{,}9\times10^{-4}$ và $1{,}0\times10^{-5}$ mol cho các sulfate, và $1{,}0\times10^{-3}$ và $3{,}6\times10^{-3}$ cho các fluoride. Vậy tính theo mol thì ngay ở strontium fluoride đã đi trước. Một đồ thị có thể đúng mà vẫn trả lời một câu hỏi khác với câu của bạn.
+**Đối chiếu.** Các logarit của bạn phải là 5,0; −4,2; −6,5 và −10,0 cho sulfate, và −10,1; −9,8; −8,4 và −6,7 cho fluoride. Hai nét cắt nhau giữa strontium và barium. Ở bước 5 bạn được $5{,}9\times10^{-4}$ và $1{,}0\times10^{-5}$ mol cho các sulfate, và $1{,}0\times10^{-3}$ và $3{,}6\times10^{-3}$ cho các fluoride. Vậy tính theo mol thì ngay ở strontium fluoride đã đi trước. Một đồ thị có thể đúng mà vẫn trả lời một câu hỏi khác với câu của bạn.

@@ -84,7 +84,7 @@ Với $\ce{BaSO4}$, bảng cho $K_\mathrm{sp} = 1{,}1\times10^{-10}$. Mỗi ion 
 $$ [\ce{Ba^2+}] = \sqrt{\qty{1.1e-10}{}} = \qty{1.0e-5}{mol/L}. $$
 Với 137,3 g/mol thì đó là 1,4 mg barium trong một lít. Dưới đáy cốc có 87 hay 435 g cũng không quan trọng. Một lít no đầy vẫn giữ đúng 1,4 mg ấy.
 
-Hãy so với nước uống. Luật của nước Mỹ cho phép 2 mg barium trong một lít, và lí do luật nêu ra là huyết áp [@epadrinkingwater2026].
+Hãy so với nước uống. Luật của Hoa Kỳ cho phép 2 mg barium trong một lít, và lí do luật nêu ra là huyết áp [@epadrinkingwater2026].
 :::
 
 Vậy câu đoán thứ ba đúng. Lượng trong *cốc* thì lớn, còn lượng vào *cơ thể* thì rất nhỏ, vì tinh thể không nhả gì ra. Chuyện này không do muối nặng. Nếu thành ruột có lỗ thủng thì bác sĩ không dùng nó, vì khi đó chính chất rắn có thể lọt vào chỗ không phải của nó [@dailymedbarium2017].

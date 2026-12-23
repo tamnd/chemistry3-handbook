@@ -43,7 +43,7 @@ Còn vì sao trong chloride nó lại góp chung electron? Hai electron của n�
 Beryllium vừa nhẹ vừa cứng. Khối lượng riêng của nó là 1,85 g/cm³, hơn magnesium một chút và kém thép rất xa, mà nó cứng hơn thép chừng một phần ba [@wikipediaberyllium2026].
 
 ::: figure fig:ear-mirror {fig=i1-06-beryllium-mirror width=0.62}
-Một mảnh gương thử cho kính viễn vọng không gian Webb. Beryllium giữ hình dạng, còn lớp vàng dày 100 nm lo phần soi sáng. Ảnh: xem danh sách ảnh.
+Một mảnh gương thử cho kính viễn vọng không gian Webb. Beryllium giữ hình dạng, còn lớp vàng dày 100 nm lo phần phản chiếu. Ảnh: xem danh sách ảnh.
 :::
 
 @fig:ear-mirror cho thấy một mảnh thử. Chiếc gương trong không gian có 18 mảnh như thế, mỗi mảnh rộng 1,32 m [@wikipediawebb2026] mà chỉ có chừng 20 kg beryllium [@nasawebbmirrors2026]. Trong bóng của tấm chắn, kính viễn vọng lạnh hơn −223 °C. Một chiếc gương cong đi khi lạnh thì không cho ảnh nét, và ở đó beryllium vẫn giữ nguyên hình dạng.
@@ -58,7 +58,7 @@ Một miếng kim loại đặc nằm trong máy không thả gì vào không kh
 Một căn bệnh phải mất công mới tìm ra: người ta đã thấy gì, và khi nào họ hành động. Số liệu: [@wikipediaberylliosis2026].
 :::
 
-@fig:ear-dust kể chuyện ấy trong bốn bước. Vào những năm 1930, các công nhân tinh chế beryllium ở Đức và Nga mắc bệnh phổi. Ở Mỹ, đến năm 1946 thì lộ ra một chùm ca bệnh trong những người làm đèn huỳnh quang. Bột trong đèn có beryllium. Năm 1949 các hãng làm đèn thôi dùng nó, và giới hạn cho không khí ở nơi làm việc có vào khoảng năm 1950 [@wikipediaberylliosis2026].
+@fig:ear-dust kể chuyện ấy trong bốn bước. Vào những năm 1930, các công nhân tinh chế beryllium ở Đức và Nga mắc bệnh phổi. Ở Hoa Kỳ, đến năm 1946 thì lộ ra một chùm ca bệnh trong những người làm đèn huỳnh quang. Bột trong đèn có beryllium. Năm 1949 các hãng làm đèn thôi dùng nó, và giới hạn cho không khí ở nơi làm việc có vào khoảng năm 1950 [@wikipediaberylliosis2026].
 
 Vì sao phải lâu đến thế? Đây không phải kiểu ngộ độc thường gặp, trong đó liều càng lớn thì ai cũng càng nặng. Ở một số người, hệ miễn dịch của cơ thể học cách tấn công beryllium, như trong bệnh dị ứng. Trong số công nhân hít phải nó, từ 1 đến 6 phần trăm phát bệnh, và bệnh có thể bắt đầu nhiều tháng hoặc hàng chục năm sau lần hít bụi đầu tiên. Không ai đi tìm nguyên nhân của một cơn ho trong một nhà máy đã đóng cửa mười năm trước. Về sau người ta biết rõ thêm rằng công nhân hít phải beryllium cũng có nguy cơ ung thư phổi cao hơn [@ncberyllium2026].
 

@@ -29,7 +29,7 @@ $\ce{CaF3}$ có tồn tại không? Các ion tự do $\ce{Ca^3+}$ và ba ion $\c
 :::
 
 ::: exercise exr:ear-barium-and-sulfate {level=2 kind=computation}
-Nước của một con suối có 96 mg sulfate trong một lít. Trong đó nhiều nhất bao nhiêu barium còn tan được, tính bằng mg cho một lít? Rồi lật ngược câu hỏi: bao nhiêu sulfate thì đủ giữ barium ở mức 2 mg mà luật của nước Mỹ cho phép [@epadrinkingwater2026]? Vì sao những thứ nước có nhiều barium lại hầu như không có sulfate?
+Nước của một con suối có 96 mg sulfate trong một lít. Trong đó nhiều nhất bao nhiêu barium còn tan được, tính bằng mg cho một lít? Rồi lật ngược câu hỏi: bao nhiêu sulfate thì đủ giữ barium ở mức 2 mg mà luật của Hoa Kỳ cho phép [@epadrinkingwater2026]? Vì sao những thứ nước có nhiều barium lại hầu như không có sulfate?
 :::
 
 ::: exercise exr:ear-strontium-kiln {level=2 kind=computation}
