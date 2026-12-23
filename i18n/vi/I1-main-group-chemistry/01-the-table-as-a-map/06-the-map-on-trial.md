@@ -32,7 +32,7 @@ Hãy đọc phần này trước. Thứ nguy hiểm ở đây là cái kéo.
 - **Giấy:** hãy dùng giấy viết sạch. Cạnh của tờ giấy mới có thể cứa đứt ngón tay, nên hãy cầm giấy chậm rãi. Không cho giấy vào miệng. Để mọi thứ xa lửa và lò sưởi.
 - **Mắt và tay:** không cần kính bảo hộ, vì không có gì bắn lên và không có gì văng ra. Làm xong thì rửa tay.
 - **Trẻ nhỏ:** hãy làm bài ở chỗ mà trẻ dưới sáu tuổi không với tới được kéo và các dải giấy.
-- **Bỏ đi:** giấy được bỏ vào thùng giấy tái chế.
+- **Vứt bỏ:** giấy được bỏ vào thùng giấy tái chế.
 - **Nếu có chuyện không ổn:** ấn một miếng vải sạch lên vết cắt nhỏ và giữ yên. Nếu sau mười phút máu vẫn chưa cầm, hoặc nếu vết cắt rộng, hãy đi khám bác sĩ. Khi vết cắt chảy máu nhiều, hãy gọi số cấp cứu của nước bạn. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
