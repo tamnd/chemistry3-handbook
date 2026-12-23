@@ -52,7 +52,7 @@ Một mẩu của nước chanh có soda, không vẽ nước. Có 60 ion sodium
 
 ## Bằng nhau đến mức nào? {#sec:spc-how-equal}
 
-Cân bằng ấy có phải chỉ đúng phỏng chừng? Giả sử một lít dung dịch có thừa điện tích dương một phần triệu của một milimol. Đó là $10^{-9}$ mol, ít hơn rất nhiều so với mức mà cái cân hay cái burette nào nhận ra. Hãy coi lít ấy là một quả cầu bán kính 6,2 cm. Điện tích là $10^{-9} \times 96\,485 = 9{,}6 \times 10^{-5}$ coulomb, và một quả cầu cỡ này với điện tích ấy có điện thế 14 triệu vôn so với mặt đất. Sét sẽ đánh từ cái cốc của bạn xuống bàn.
+Cân bằng ấy có phải chỉ đúng phỏng chừng? Giả sử một lít dung dịch có thừa điện tích dương một phần triệu của một milimol. Đó là $10^{-9}$ mol, ít hơn rất nhiều so với mức mà cái cân hay cái burette nào nhận ra. Hãy coi lít ấy là một quả cầu bán kính 6,2 cm. Điện tích là $10^{-9} \times 96\,485 = 9{,}6 \times 10^{-5}$ culông, và một quả cầu cỡ này với điện tích ấy có điện thế 14 triệu vôn so với mặt đất. Sét sẽ đánh từ cái cốc của bạn xuống bàn.
 
 ::: derivation der:spc-fourteen-million (Điện thế của một nanomol thừa) {lean="none: một ước lượng trên giấy"}
 Một quả cầu bán kính $r$ mang điện tích $Q$ có điện thế $U = Q/(4\pi\varepsilon_0 r)$. Một lít là $10^{-3}$ m³, nên $r = (3 \times 10^{-3}/4\pi)^{1/3} = 0{,}062$ m. Với $1/(4\pi\varepsilon_0) = 8{,}99 \times 10^{9}$ V m/C,
