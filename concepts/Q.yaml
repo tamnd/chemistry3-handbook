@@ -16,7 +16,7 @@
   term:
     en: Pauli principle
     vi: nguyên lí Pauli
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [quantum-number]
   first_met: S13
 - id: variational-principle
@@ -29,7 +29,7 @@
   term:
     en: perturbation theory
     vi: lí thuyết nhiễu loạn
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/01-the-first-guess
   prerequisites: [energy-level]
 - id: huckel-method
   term:
@@ -41,7 +41,7 @@
   term:
     en: Hartree-Fock method
     vi: phương pháp Hartree-Fock
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [pauli-principle, variational-principle]
 
 # New with the plan of Q1 (docs/plan/volumes/Q1.md, section 4.3)
@@ -151,7 +151,7 @@
   term:
     en: Bohr radius
     vi: bán kính Bohr
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/03-a-problem-on-a-line
   prerequisites: [orbital]
 - id: spherical-harmonic
   term:
@@ -159,7 +159,7 @@
     vi: hàm cầu điều hoà
   forms:
     en: [spherical harmonics]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/02-shapes-of-the-angle
   prerequisites: [angular-momentum]
 - id: radial-distribution
   term:
@@ -167,7 +167,7 @@
     vi: phân bố theo bán kính
   forms:
     en: [radial distributions]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [electron-density]
 - id: atomic-units
   term:
@@ -175,7 +175,7 @@
     vi: đơn vị nguyên tử
   forms:
     en: [atomic unit]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [bohr-radius]
 - id: reduced-mass
   term:
@@ -183,12 +183,12 @@
     vi: khối lượng rút gọn
   forms:
     en: [reduced masses]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/06-the-test-with-light
 - id: antisymmetry
   term:
     en: antisymmetry
     vi: tính phản đối xứng
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [wave-function, electron-spin]
 - id: slater-determinant
   term:
@@ -196,7 +196,7 @@
     vi: định thức Slater
   forms:
     en: [Slater determinants]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/04-a-table-that-keeps-the-sign
   prerequisites: [antisymmetry]
 - id: exchange-energy
   term:
@@ -204,7 +204,7 @@
     vi: năng lượng trao đổi
   forms:
     en: [exchange energies]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [antisymmetry]
 - id: singlet-and-triplet
   term:
@@ -212,7 +212,7 @@
     vi: singlet và triplet
   forms:
     en: [singlet, triplet]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [electron-spin]
 - id: trial-function
   term:
@@ -242,13 +242,13 @@
     vi: độ phân cực hoá
   forms:
     en: [polarizabilities]
-  home: Q1/09-small-disturbances
+  home: Q1/09-small-disturbances/03-an-atom-in-a-field
   prerequisites: [perturbation-theory]
 - id: born-oppenheimer-approximation
   term:
     en: Born-Oppenheimer approximation
     vi: gần đúng Born-Oppenheimer
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/01-let-the-nuclei-stand
   prerequisites: [schrodinger-equation]
 - id: potential-energy-curve
   term:
@@ -256,13 +256,13 @@
     vi: đường cong thế năng
   forms:
     en: [potential energy curves]
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/01-let-the-nuclei-stand
   prerequisites: [born-oppenheimer-approximation]
 - id: virial-theorem
   term:
     en: virial theorem
     vi: định lí virial
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/04-weigh-the-two-costs
   prerequisites: [expectation-value]
 - id: valence-bond-theory
   term:
@@ -296,7 +296,7 @@
   term:
     en: self-consistent field
     vi: trường tự hợp
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [hartree-fock-method]
 - id: basis-set
   term:
@@ -304,7 +304,7 @@
     vi: bộ hàm cơ sở
   forms:
     en: [basis sets]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/04-a-card-of-numbers
   prerequisites: [linear-variation]
 - id: density-matrix
   term:
@@ -312,13 +312,13 @@
     vi: ma trận mật độ
   forms:
     en: [density matrices]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [self-consistent-field]
 - id: koopmans-theorem
   term:
     en: Koopmans' theorem
     vi: định lí Koopmans
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [hartree-fock-method, ionization-energy]
 - id: correlation-energy
   term:

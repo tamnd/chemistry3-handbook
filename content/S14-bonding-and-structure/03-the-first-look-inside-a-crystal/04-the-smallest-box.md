@@ -71,7 +71,7 @@ The mass in the box is $4 \times 58.44 \times 1.6605 \times 10^{-24} = 3.882 \ti
 The volume of the box is $(5.64 \times 10^{-8})^3 = 1.794 \times 10^{-22}$ cm³.
 
 The density is
-$$ \frac{3.882 \times 10^{-22}}{1.794 \times 10^{-22}} = 2.16\ \mathrm{g/cm^3}. $$
+$$ \frac{\qty{3.882e-22}{}}{\qty{1.794e-22}{}} = \qty{2.16}{}\ \mathrm{g/cm^3}. $$
 A balance and a measuring cylinder give 2.17 g/cm³ [@pubchemsalt2026].
 :::
 
