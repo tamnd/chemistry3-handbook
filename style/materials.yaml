@@ -801,7 +801,7 @@ drink-bottle:
     undergraduate: {amount: 1 piece}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the collection of plastic, with the cap on", vi: "thùng gom nhựa tái chế, vặn nắp lại"}
-  note: "Empty and clean, of 1.5 L at most, of thin clear plastic. Never of glass, never one that held a cleaner or another product that is no drink, and never one with a sports cap, because a small child can choke on its parts. In T1 it holds water from the cold tap only. It is never closed with a gas or with ice in it, because it can burst. Nobody drinks from it again."
+  note: "Empty and clean, of 1.5 L at most, of thin clear plastic. Never of glass, never one that held a cleaner or another product that is no drink, and never one with a sports cap, because a small child can choke on its parts. It holds water from the cold tap only. The one exception is the salt water of lab:rec-salt-and-sand: there the old label comes off first, 'salt water, not for drinking' stands on the bottle, and the bottle is emptied and thrown away at the end of the lab. It is never closed with a gas or with ice in it, because it can burst. Nobody drinks from it again."
 drawing-pin:
   name: {en: "drawing pin", vi: "đinh ghim"}
   words: {en: ["drawing pin", "drawing pins"], vi: ["đinh ghim"]}
