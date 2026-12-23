@@ -143,7 +143,7 @@ A helpful sentence for B is: "Put your pencil on a pair of electrons before you 
 :::
 
 ::: answer exr:eli-amyl-pair
-1. 8.9 kJ/mol. 2. 45.7 %. 3. About 4 of the 9 parts. 4. It moves between 4 and 13 kJ/mol. The claim is neither shown nor shot down by this pair.
+1. 8.9 kJ/mol. 2. 45.7 %. 3. About 4 of the 9 parts. 4. It moves between 4 and 13 kJ/mol. This pair neither supports the claim nor rules it out.
 :::
 
 ::: solution exr:eli-amyl-pair
