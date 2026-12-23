@@ -1,11 +1,11 @@
 title: Những con thuyền nước đá
-budget: 18
+budget: 26
 concepts: []
 figures: [s2-04-covered-iceberg, s2-04-block-in-a-bowl, s2-04-ice-stone-wood, s2-04-line-before-and-after, s2-04-ten-and-eleven, s2-04-same-weight, s2-04-burst-bottle, s2-04-iceberg-lift-the-sheet, s2-04-ten-parts, s2-04-ship-and-ice, s2-04-pond-in-winter, s2-04-pond-upside-down, s2-04-lab-line-steps-1, s2-04-lab-line-steps-2, s2-04-problem-where-is-the-line, s2-04-problem-hidden-part, s2-04-problem-balance, s2-04-problem-too-full]
 sims: []
 data: []
 sources: [poisoncontrolfirstaid2026, safekidswater2026, nhsfrostbite2026, nhschoking2026, wikipediaice2026, wikipediaiceberg2026, rlsswinter2026]
 source: content/S2-water-ice-and-steam/04-ice-boats/chapter.yaml
-source_hash: 74d376e3
+source_hash: d1153726
 translator: agent:vi-2026-12
 reviewed_by: ""
