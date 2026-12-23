@@ -14,6 +14,7 @@ uses:
   A1/11: "The battery of the scale, in the labs with food colour."
   A1/14: "The two hours after which a swallowed button battery has done severe damage, for the scale of the home lab."
   I1/02: "The button battery of the scale, in the lab with salt crystals."
+  I1/06: The button battery of the scale, in the lab with an eggshell.
   P3/02: "The button battery of the scale and of the thermometer, in the lab with sand."
   P3/05: "The two hours after which a swallowed button battery has done severe damage."
   P3/09: The warning about button batteries in the lab with warm water.
