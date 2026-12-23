@@ -208,7 +208,7 @@ $m = 2n + 2$. Ít hơn hai nguyên tử hydrogen có nghĩa là thêm một cặ
 Có $W = 8n + 2m$ chỗ và $A = 4n + m$ electron. Vậy có $(8n + 2m - 4n - m)/2 = (4n + m)/2$ cặp dùng chung. Trong số đó, $m$ cặp giữ các nguyên tử hydrogen. Phần còn lại là
 $$ \frac{4n + m}{2} - m = \frac{4n - m}{2}. $$
 
-Một mạch $n$ nguyên tử không có vòng thì có $n - 1$ mối nối. Mỗi mối nối một cặp, nên $(4n - m)/2 = n - 1$, vậy $m = 2n + 2$. Nếu $m$ nhỏ hơn hai thì số cặp nhiều hơn một. Hoặc hai nguyên tử dùng chung một cặp thứ hai, hoặc hai đầu mạch nối với nhau thành một vòng.
+Một mạch $n$ nguyên tử không có vòng thì có $n - 1$ mối nối. Mỗi mối nối một cặp, nên $(4n - m)/2 = n - 1$, vậy $m = 2n + 2$. Nếu $m$ giảm đi hai thì số cặp tăng thêm một. Hoặc hai nguyên tử dùng chung một cặp thứ hai, hoặc hai đầu mạch nối với nhau thành một vòng.
 
 $\ce{C2H4}$ có $(8 - 4)/2 = 2$ cặp cho một mối nối: một liên kết đôi. Benzene có $(24 - 6)/2 = 9$ cặp. Vòng sáu nguyên tử có sáu mối nối, và còn lại ba cặp. Công thức không phân biệt được vòng với liên kết đôi, và khi $m$ lẻ thì nó nói rằng còn thừa một electron độc thân.
 :::

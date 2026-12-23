@@ -61,7 +61,7 @@ Trong nitric acid, ba liên kết từ N đến O dài 140,6; 121,1 và 119,9 pm
 :::
 
 ::: exercise exr:lew-same-count {level=2 kind=context}
-$\ce{N2}$ và CO có cùng số electron, cùng số cặp và độ dài liên kết gần như nhau. Cả đời bạn hít thở nitơ. Còn carbon monoxide làm chết người, vì nó bám vào sắt trong máu chắc hơn oxygen hơn 200 lần [@kinoshita2020]. Hai hình vẽ có gì chung? Chúng khác nhau ở đâu, và bạn đoán nguyên tử sắt sẽ ở đầu nào của CO?
+$\ce{N2}$ và CO có cùng số electron, cùng số cặp và độ dài liên kết gần như nhau. Cả đời bạn hít thở nitơ. Còn carbon monoxide làm chết người, vì nó bám vào sắt trong máu chắc gấp hơn 200 lần so với oxygen [@kinoshita2020]. Hai hình vẽ có gì chung? Chúng khác nhau ở đâu, và bạn đoán nguyên tử sắt sẽ ở đầu nào của CO?
 :::
 
 ::: exercise exr:lew-two-lids {level=2 kind=computation}

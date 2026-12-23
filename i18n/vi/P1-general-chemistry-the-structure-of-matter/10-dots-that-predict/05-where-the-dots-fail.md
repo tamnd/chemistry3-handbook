@@ -14,7 +14,7 @@ Nitrogen monoxide, NO, có $5 + 6 = 11$ electron. Mười một dấu chấm kh�
 
 Lewis đã biết những "phân tử lẻ" này, và năm 1916 ông nêu tên NO, $\ce{NO2}$ và $\ce{ClO2}$ [@lewis1916]. Chúng không nhiều. Phần lớn phân tử có số electron lẻ tìm được bạn ghép đôi ngay lập tức, vì hai electron độc thân có thể tạo thêm một liên kết. Một phân tử vẫn còn electron độc thân gọi là [gốc tự do]{.idx}, và nói chung nó phản ứng nhanh.
 
-@fig:lew-odd-electron cho thấy trường hợp của nitrogen dioxide, một chất khí màu nâu có hại cho phổi. Nó có 17 electron. Khi làm lạnh, hai phân tử của nó nối với nhau, và màu nâu nhạt đi. Việc này cho 57,2 kJ với mỗi mol $\ce{N2O4}$, quá ít cho một liên kết [@wagman1968]. Liên kết mới cũng dài: 178,2 pm, trong khi liên kết N-N của hydrazine dài 144,6 pm [@nistgeometry2022]. Các dấu chấm đã báo trước rằng một liên kết sẽ hình thành. Chúng không báo trước rằng nó sẽ yếu.
+@fig:lew-odd-electron cho thấy trường hợp của nitrogen dioxide, một chất khí màu nâu có hại cho phổi. Nó có 17 electron. Khi làm lạnh, hai phân tử của nó nối với nhau, và màu nâu nhạt đi. Việc này cho 57,2 kJ với mỗi mol $\ce{N2O4}$, như thế là ít đối với một liên kết [@wagman1968]. Liên kết mới cũng dài: 178,2 pm, trong khi liên kết N-N của hydrazine dài 144,6 pm [@nistgeometry2022]. Các dấu chấm đã báo trước rằng một liên kết sẽ hình thành. Chúng không báo trước rằng nó sẽ yếu.
 
 ::: figure fig:lew-odd-electron {fig=p1-10-odd-electron width=1}
 Những số đếm lẻ. Bên trái là nitrogen monoxide. Ở giữa là nitrogen dioxide với electron độc thân trên nitơ; một cách vẽ thứ hai có liên kết đôi ở phía bên kia. Bên phải, hai phân tử ấy đã nối với nhau, và mọi electron đều có đôi.

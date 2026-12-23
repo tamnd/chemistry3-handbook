@@ -28,7 +28,7 @@ Vậy không phân tử ozone nào giống cách vẽ bên trái, và cũng khô
 
 Cách nói này gọi là **cộng hưởng**. Các hình vẽ là những [công thức cộng hưởng]{.idx} của cùng một phân tử, và giữa chúng có một mũi tên hai đầu. Chữ "cộng hưởng" làm ta nghĩ đến cái đu hay sợi dây đàn, và thật không may, vì ở đây chẳng có gì đu đưa cả. Việc một cặp electron trải ra trên hơn hai nguyên tử gọi là **sự giải toả electron**. Đó mới là bản thân sự việc. Cộng hưởng là cách viết nó ra.
 
-Hãy nghĩ đến sơn màu tím. Bạn có thể nói với một người bạn rằng nó có chút đỏ và có chút xanh. Người ấy sẽ hiểu, và sẽ không nghĩ rằng bức tường đỏ vào thứ hai và xanh vào thứ ba.
+Hãy nghĩ đến sơn màu tím. Bạn có thể nói với một người bạn rằng nó có chút đỏ và có chút xanh lam. Người ấy sẽ hiểu, và sẽ không nghĩ rằng bức tường đỏ vào thứ hai và xanh lam vào thứ ba.
 
 ::: misconception mis:lew-jumping (Phân tử nhảy qua nhảy lại giữa các hình vẽ)
 *"Liên kết đôi của ozone chạy qua chạy lại, nhanh đến mức bạn chỉ thấy giá trị trung bình."* Trong một nghiên cứu với 180 sinh viên, phần lớn không hiểu các hình vẽ liên quan thế nào với phân tử thật. Lớp có giảng viên nói về giới hạn của các hình vẽ thì làm tốt hơn [@xue2020].

@@ -30,7 +30,7 @@ Carbon dioxide và thạch anh qua ba cách nhìn. Hàng trên là những phân
 | tổng của mọi $q$ = điện tích của toàn thể | @der:lew-charge-sum | luôn đúng; nếu không đúng thì hình vẽ có sai số electron |
 | số cặp mỗi liên kết = số cặp dùng chung / số liên kết | @sec:lew-two-drawings | các liên kết như nhau, như trong ozone, nitrate và benzene |
 
-Dòng thứ nhất là một quy tắc có ngoại lệ, và bản đồ các ngoại lệ nằm ở @sec:lew-map. Dòng thứ hai là một định nghĩa, nên có khi nó vô ích, nhưng không thể sai. Dòng thứ ba suy ra từ dòng thứ hai. Dòng thứ tư là một mô hình. Nó cho thứ tự các độ dài chứ không cho chính các độ dài.
+Hàng thứ nhất là một quy tắc có ngoại lệ, và bản đồ các ngoại lệ nằm ở @sec:lew-map. Hàng thứ hai là một định nghĩa, nên có khi nó vô ích, nhưng không thể sai. Hàng thứ ba suy ra từ hàng thứ hai. Hàng thứ tư là một mô hình. Nó cho thứ tự các độ dài chứ không cho chính các độ dài.
 
 ## Kí hiệu
 
