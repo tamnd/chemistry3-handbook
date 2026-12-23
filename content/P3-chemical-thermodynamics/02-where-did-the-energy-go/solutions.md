@@ -119,16 +119,19 @@ In step 2 of the derivation replace the small d by a finite step: $\Delta T/T = 
 
 ::: solution exr:acc-small-steps
 1. $\Delta V/V = -0.01$ and $\gamma - 1 = 0.40$, so $\Delta T/T = +0.0040$.
-2. | Step | $V/V_1$ | $T$, K |
-| --- | --- | --- |
-| 0 | 1.0000 | 300.00 |
-| 1 | 0.9900 | 301.20 |
-| 2 | 0.9801 | 302.40 |
-| 3 | 0.9703 | 303.61 |
-| 4 | 0.9606 | 304.83 |
-| 5 | 0.9510 | 306.05 |
+2. The table:
 
-The formula gives $300 \times 0.9510^{-0.40} = \qty{306.09}{K}$.
+   | Step | $V/V_1$ | $T$, K |
+   | --- | --- | --- |
+   | 0 | 1.0000 | 300.00 |
+   | 1 | 0.9900 | 301.20 |
+   | 2 | 0.9801 | 302.40 |
+   | 3 | 0.9703 | 303.61 |
+   | 4 | 0.9606 | 304.83 |
+   | 5 | 0.9510 | 306.05 |
+
+   The formula gives $300 \times 0.9510^{-0.40} = \qty{306.09}{K}$.
+
 3. $300 \times 1.004^{69} = \qty{395.1}{K}$ at $0.99^{69} = 0.4998$. The formula gives 395.9 K. The sum is too low, because each step uses the pressure at its start. During the step the pressure already grows, so the true work is a little larger. Steps of 0.1 percent would come ten times closer.
 :::
 
@@ -171,12 +174,14 @@ In one hour the inside of the fridge does not change. So its heat out is its hea
 ::: solution exr:acc-map-to-clock
 1. A: $2.5 \times 10/0.08314 = \qty{301}{K}$. B has twice the volume at the same pressure, so 601 K. C lies on one curve with A, so 301 K.
 2. Up from 301 K to 601 K, down to 301 K, then flat. In the first two parts you must guess, because the map has no clock. Only the ends are sure. The flat part is sure.
-3. | Part | $q$, kJ | $w$, kJ | $\Delta U$, kJ |
-| --- | --- | --- | --- |
-| A to B | +8.75 | −2.50 | +6.25 |
-| B to C | −6.25 | 0 | −6.25 |
-| C to A | −1.73 | +1.73 | 0 |
-| round | +0.77 | −0.77 | 0 |
+3. The table:
+
+   | Part | $q$, kJ | $w$, kJ | $\Delta U$, kJ |
+   | --- | --- | --- | --- |
+   | A to B | +8.75 | −2.50 | +6.25 |
+   | B to C | −6.25 | 0 | −6.25 |
+   | C to A | −1.73 | +1.73 | 0 |
+   | round | +0.77 | −0.77 | 0 |
 
 4. The area that the three lines enclose, 0.77 kJ. The gas gives this work in each round, because it grows at a high pressure and is pushed back at a lower one.
 :::
