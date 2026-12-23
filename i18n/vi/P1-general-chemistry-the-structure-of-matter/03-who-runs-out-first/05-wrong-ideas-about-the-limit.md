@@ -53,6 +53,6 @@ Lấy lại năm cốc lúc đã lặng, và giả sử cốc nào cũng nhận 
 Lượng khí mới khi mỗi cốc đã lặng nhận thêm 0,50 g citric acid. Số tính được. Cốc 3 còn một chút xíu soda, cốc 4 và cốc 5 không còn gì.
 :::
 
-Hai cốc đầu vẫn cho nhiều khí như thường. Cốc 3 cho 0,02 g, vì chút soda cuối cùng tan đi. Ở cốc 4 và 5 không có gì xảy ra. Thêm gấp mười lần acid cũng vẫn vậy.
+Hai cốc đầu vẫn cho nhiều khí như thường. Cốc 3 cho 0,02 g, vì chút soda cuối cùng phản ứng nốt. Ở cốc 4 và 5 không có gì xảy ra. Thêm gấp mười lần acid cũng vẫn vậy.
 
 Vậy "thêm thì được nhiều hơn" đúng với chất phản ứng hết, và sai với chất kia. Ngoài hoá học cũng thế. Một tiệm bánh chỉ có một cái lò thì thuê thêm người thợ thứ ba cũng không ra bánh nhanh hơn. Trước hết hãy hỏi đang thiếu cái gì.

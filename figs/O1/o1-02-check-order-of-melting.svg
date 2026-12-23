@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o1-02-check-order-of-melting from figs/O1/o1-02-check-order-of-melting.py, function check_order; fig:drw-order -->
-<metadata id="m3-figure">{"name": "o1-02-check-order-of-melting", "source": "figs/O1/o1-02-check-order-of-melting.py", "function": "check_order", "labels": ["fig:drw-order"], "sha256": "6fb75c9ee1437d5cfc31525c7e9517d1944a70d4252ac975da75551036b02b7b", "kind": "structure", "alt": "Four acids with 18 carbon atoms. A has two cis double bonds and two bends. B is a straight zigzag. C has one double bond and is straight. D has one double bond and one bend."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-check-order-of-melting", "source": "figs/O1/o1-02-check-order-of-melting.py", "function": "check_order", "labels": ["fig:drw-order"], "sha256": "58d89f3a79dbede7dd1f56a36c5d3f0ee8d8b3135629cd63fb04fc94ac81157e", "kind": "structure", "alt": "Four acids with 18 carbon atoms. A has two cis double bonds and two bends. B is a straight zigzag. C has one double bond and is straight. D has one double bond and one bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

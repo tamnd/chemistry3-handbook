@@ -32,7 +32,7 @@ This short formula is a little too large always, because it leaves $s$ out of th
 
 ::: example ex:sto-agcl-salt (Silver chloride in salt water)
 Take $x = 1.0 \times 10^{-4}$, about 6 mg of table salt in a litre. Then
-$$ s = \frac{1.8 \times 10^{-10}}{1.0 \times 10^{-4}} = 1.8 \times 10^{-6}. $$
+$$ s = \frac{\qty{1.8}{} \times 10^{-10}}{\qty{1.0}{} \times 10^{-4}} = \qty{1.8}{} \times 10^{-6}. $$
 In pure water it was $1.3 \times 10^{-5}$. A trace of salt makes the silver seven times less.
 :::
 
@@ -64,7 +64,7 @@ A glass has 10 mL of tap water with 20 mg of chloride in a litre. One drop, 0.05
 *The dilution.* The drop goes into 200 times its volume, so $[\ce{Ag+}] = 0.10 \times 0.05/10.05 = 5.0 \times 10^{-4}$. The chloride hardly changes: $0.020/35.45 = 5.6 \times 10^{-4}$.
 
 *The quotient.* $Q_\mathrm{r} = 5.0 \times 10^{-4} \times 5.6 \times 10^{-4} = 2.8 \times 10^{-7}$, and
-$$ \Omega = \frac{2.8 \times 10^{-7}}{1.8 \times 10^{-10}} = 1.6 \times 10^{3}. $$
+$$ \Omega = \frac{\qty{2.8}{} \times 10^{-7}}{\qty{1.8}{} \times 10^{-10}} = \qty{1.6}{} \times 10^{3}. $$
 The water is too full by a factor of more than a thousand. It turns cloudy.
 :::
 
@@ -77,7 +77,7 @@ A solution holds chloride and iodide, \qty{0.010}{mol/L} of each. Silver ions co
 Each of them starts when its own $\Omega$ passes 1. For the iodide that is at $[\ce{Ag+}] = 8.5 \times 10^{-17}/0.010 = 8.5 \times 10^{-15}$. The chloride waits until $1.8 \times 10^{-10}/0.010 = 1.8 \times 10^{-8}$, two million times more. So yellow silver iodide falls first, and with each drop the iodide in the water becomes less.
 
 What is left of the iodide when the first chloride falls? Then $[\ce{Ag+}] = 1.8 \times 10^{-8}$, and
-$$ [\ce{I-}] = \frac{8.5 \times 10^{-17}}{1.8 \times 10^{-8}} = 4.7 \times 10^{-9}. $$
+$$ [\ce{I-}] = \frac{\qty{8.5}{} \times 10^{-17}}{\qty{1.8}{} \times 10^{-8}} = \qty{4.7}{} \times 10^{-9}. $$
 Of the iodide, one part in two million is still in the water. The two have parted. @fig:sto-who-falls-first follows both ions.
 
 ::: figure fig:sto-who-falls-first {fig=p2-10-who-falls-first width=0.95}

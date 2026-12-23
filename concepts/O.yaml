@@ -398,6 +398,13 @@
     en: [epoxides]
   home: O1/13-alcohols-ethers-and-epoxides/05-a-ring-of-three
   prerequisites: [functional-group]
+- id: retrosynthetic-step
+  term:
+    en: retrosynthetic step
+    vi: bước tổng hợp ngược
+  forms:
+    en: [retrosynthetic steps]
+  home: O1/14-the-map-of-volume-one/03-think-backwards
 
 # O2 Organic Chemistry II
 - id: aromaticity

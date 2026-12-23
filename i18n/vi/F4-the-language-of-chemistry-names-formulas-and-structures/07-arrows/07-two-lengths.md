@@ -61,6 +61,6 @@ Hai liên kết từ carbon đến oxygen trong bốn tinh thể. Độ không �
 
 ## Thay đổi một điều
 
-- Giả sử ion thật sự nhảy qua lại giữa hai hình vẽ, và tia X chỉ thấy trung bình. Từ hai liên kết của acid, bạn chờ đợi trung bình là bao nhiêu? Nó cách trung bình của ion bao xa? Vì sao chỉ một con số này không phân định được câu hỏi?
+- Giả sử ion thật sự nhảy qua lại giữa hai hình vẽ, và tia X chỉ thấy trung bình. Từ hai liên kết của acid, theo bạn, trung bình phải là bao nhiêu? Nó cách trung bình của ion bao xa? Vì sao chỉ một con số này không trả lời được câu hỏi?
 - Trong acid, nguyên tử carbon của nhóm $\ce{CH3}$ ở chỗ $x = 0{,}41068$, $y = 0{,}6160$ và $z = 0{,}3537$. Hãy tính độ dài của liên kết C-C, và so sánh nó với hai liên kết kia.
 - Hãy tìm một acetate khác trong cơ sở dữ liệu tinh thể mở và ghi lại hai độ dài của nó. Hai nguyên tử oxygen có những láng giềng nào?
