@@ -1,5 +1,5 @@
 title: E2 and E1
-budget: 44
+budget: 46   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [elimination-reaction, isotope-effect, regioselectivity, zaitsev-rule, antiperiplanar]
 figures: [o1-09-opening-notebook, o1-09-three-views-elimination, o1-09-three-arrows-e2, o1-09-no-exchange-in-the-rest, o1-09-three-panels-e2, o1-09-heavy-hydrogen, o1-09-find-the-hydrogens, o1-09-error-wrong-hydrogen, o1-09-check-all-alkenes, o1-09-chance-against-measured, o1-09-more-branches-lower, o1-09-two-alkenes-two-hills, o1-09-a-large-base, o1-09-not-on-the-bridge, o1-09-check-main-alkene, o1-09-clouds-become-pi, o1-09-one-plane, o1-09-two-hydrogens-two-forms, o1-09-hand-decides-e-or-z, o1-09-upright-or-nothing, o1-09-check-which-circle]
 sources: [cooper1948temperature, dhar1948, dhar1948secondary, dhar1948tertiary, farmer2022isotope, farmer2022ring, linstrom2026, mcdermott2024, reusch2023e2, skell1945, wikipediabredt2026, wikipediazaitsev2026]
