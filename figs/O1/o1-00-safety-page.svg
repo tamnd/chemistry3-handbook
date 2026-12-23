@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="179.17pt" viewBox="0 0 378.1 179.17">
-<!-- figure o1-00-safety-page from figs/O1/o1-00-safety-page.py, function page; no label -->
-<metadata id="m3-figure">{"name": "o1-00-safety-page", "source": "figs/O1/o1-00-safety-page.py", "function": "page", "labels": [], "sha256": "0fdb1d8953545d471114a5fdcfbfabbc02c2d34cc9a1691e7599010dd0ffbeef", "kind": "drawing", "alt": "Eight small pictures. Safety glasses. A cup with a label that says lab, not food. A small child and a cat, crossed out. A flame, crossed out. A bottle of a cleaning product, crossed out. A toothpick that goes into a ball of clay on the table. A question mark over a carrot. A sheet with the words poison centre and a line for the number."}</metadata>
+<!-- figure o1-00-safety-page from figs/O1/o1-00-safety-page.py, function page; fig:o1-safety-page -->
+<metadata id="m3-figure">{"name": "o1-00-safety-page", "source": "figs/O1/o1-00-safety-page.py", "function": "page", "labels": ["fig:o1-safety-page"], "sha256": "0fdb1d8953545d471114a5fdcfbfabbc02c2d34cc9a1691e7599010dd0ffbeef", "kind": "drawing", "alt": "Eight small pictures. Safety glasses. A cup with a label that says lab, not food. A small child and a cat, crossed out. A flame, crossed out. A bottle of a cleaning product, crossed out. A toothpick that goes into a ball of clay on the table. A question mark over a carrot. A sheet with the words poison centre and a line for the number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

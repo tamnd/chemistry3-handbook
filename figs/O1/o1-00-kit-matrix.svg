@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="256.07pt" viewBox="0 0 378.1 256.07">
-<!-- figure o1-00-kit-matrix from figs/O1/o1-00-kit-matrix.py, function matrix; no label -->
-<metadata id="m3-figure">{"name": "o1-00-kit-matrix", "source": "figs/O1/o1-00-kit-matrix.py", "function": "matrix", "labels": [], "sha256": "bdf15dadd1a18e651b629920c009a48bbd48d91dd82a61697099f321b2324ce0", "kind": "map", "alt": "A table of dots with twenty-two things of the kit against the nine chapters that have a home lab, and the amount for the whole volume. Clay serves in Chapters 1 and 5, 160 g in all, vegetable oil in 2 and 11, the kitchen scale in 6 and 12. Safety glasses serve in all chapters but 7 and 10. Most other things serve in one chapter only."}</metadata>
+<!-- figure o1-00-kit-matrix from figs/O1/o1-00-kit-matrix.py, function matrix; fig:o1-kit-matrix -->
+<metadata id="m3-figure">{"name": "o1-00-kit-matrix", "source": "figs/O1/o1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:o1-kit-matrix"], "sha256": "bdf15dadd1a18e651b629920c009a48bbd48d91dd82a61697099f321b2324ce0", "kind": "map", "alt": "A table of dots with twenty-two things of the kit against the nine chapters that have a home lab, and the amount for the whole volume. Clay serves in Chapters 1 and 5, 160 g in all, vegetable oil in 2 and 11, the kitchen scale in 6 and 12. Safety glasses serve in all chapters but 7 and 10. Most other things serve in one chapter only."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

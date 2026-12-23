@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="172.87pt" viewBox="0 0 373.99 172.87">
-<!-- figure o1-00-five-questions from figs/O1/o1-00-five-questions.py, function five_questions; no label -->
-<metadata id="m3-figure">{"name": "o1-00-five-questions", "source": "figs/O1/o1-00-five-questions.py", "function": "five_questions", "labels": [], "sha256": "2b1272638ddbeac4074b24f212d573b59e0f2c91c42866d7b063e5ae43f40e5b", "kind": "drawing", "alt": "A path with five gates, and an answer for hydroxide and bromomethane under each. Electrons: which pairs are rich? Those on oxygen, with three lone pairs and one minus charge. Places: where can a pair go? To the carbon atom with the bromine. Charges: what is left behind? A bromide ion, which is stable. Shape: can the ends meet? Only from behind, away from bromine. Hill: which pass is the lowest? There is one pass, 84 kJ/mol high."}</metadata>
+<!-- figure o1-00-five-questions from figs/O1/o1-00-five-questions.py, function five_questions; fig:o1-five-questions -->
+<metadata id="m3-figure">{"name": "o1-00-five-questions", "source": "figs/O1/o1-00-five-questions.py", "function": "five_questions", "labels": ["fig:o1-five-questions"], "sha256": "2b1272638ddbeac4074b24f212d573b59e0f2c91c42866d7b063e5ae43f40e5b", "kind": "drawing", "alt": "A path with five gates, and an answer for hydroxide and bromomethane under each. Electrons: which pairs are rich? Those on oxygen, with three lone pairs and one minus charge. Places: where can a pair go? To the carbon atom with the bromine. Charges: what is left behind? A bromide ion, which is stable. Shape: can the ends meet? Only from behind, away from bromine. Hill: which pass is the lowest? There is one pass, 84 kJ/mol high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
-<!-- figure o1-00-chapter-graph from figs/O1/o1-00-chapter-graph.py, function graph; no label -->
-<metadata id="m3-figure">{"name": "o1-00-chapter-graph", "source": "figs/O1/o1-00-chapter-graph.py", "function": "graph", "labels": [], "sha256": "3e83f1ad48c17328e91d6856a2f4c032aaebb52b742e79213b44412c4626d7cc", "kind": "map", "alt": "A list of the fourteen chapters in three parts, with a dot for each one. Arcs on the left join a chapter to the later chapters that use it. Chapters 7 and 10 serve four later chapters each, more than any other. Three columns on the right mark three reading paths. All of it has fourteen full dots. Biology soon has 2, 3, 4, 6, 7, 8 and 13. Back again has 4, 7, 8, 9 and 14, and rings for the rest."}</metadata>
+<!-- figure o1-00-chapter-graph from figs/O1/o1-00-chapter-graph.py, function graph; fig:o1-chapter-graph -->
+<metadata id="m3-figure">{"name": "o1-00-chapter-graph", "source": "figs/O1/o1-00-chapter-graph.py", "function": "graph", "labels": ["fig:o1-chapter-graph"], "sha256": "3e83f1ad48c17328e91d6856a2f4c032aaebb52b742e79213b44412c4626d7cc", "kind": "map", "alt": "A list of the fourteen chapters in three parts, with a dot for each one. Arcs on the left join a chapter to the later chapters that use it. Chapters 7 and 10 serve four later chapters each, more than any other. Three columns on the right mark three reading paths. All of it has fourteen full dots. Biology soon has 2, 3, 4, 6, 7, 8 and 13. Back again has 4, 7, 8, 9 and 14, and rings for the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
