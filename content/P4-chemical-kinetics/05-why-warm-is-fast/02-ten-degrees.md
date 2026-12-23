@@ -9,7 +9,7 @@ title: Ten degrees
 Write the law for two temperatures and divide. The factor $A$ drops out:
 $$ \frac{k(T_2)}{k(T_1)} = \exp\!\left[\frac{E_\mathrm{a}}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right)\right]. $$ {#eq:war-factor}
 
-For a step of ten degrees we call this number the **ten-degree factor** of the reaction. It depends on two things, the slope and the place where you stand. For which slope is it 2?
+For a step of ten degrees we call this number the *ten-degree factor* of the reaction. It depends on two things, the slope and the place where you stand. For which slope is it 2?
 
 ::: derivation der:war-barrier-of-two (The barrier that doubles) {lean="none: the logarithm of a quotient, solved for one number"}
 Set the left side of @eq:war-factor to 2 and take the logarithm:

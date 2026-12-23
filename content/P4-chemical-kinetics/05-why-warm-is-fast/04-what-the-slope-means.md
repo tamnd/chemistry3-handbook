@@ -15,7 +15,7 @@ Three things that are easy to mix up. An energy belongs to one molecule at one m
 We need a definition that does not depend on any picture of a hill. Take what you can measure, the change of $\ln k$ with the temperature, and give it a name.
 
 ::: definition def:war-measured-slope (The activation energy as a slope) {lean="none: a definition of a measured quantity"}
-The **activation energy** of a reaction at the temperature $T$ is
+The *activation energy* of a reaction at the temperature $T$ is
 $$ E_\mathrm{a} = RT^2\,\frac{\mathrm{d}\ln k}{\mathrm{d}T} = -R\,\frac{\mathrm{d}\ln k}{\mathrm{d}(1/T)}. $$ {#eq:war-measured-slope}
 :::
 
