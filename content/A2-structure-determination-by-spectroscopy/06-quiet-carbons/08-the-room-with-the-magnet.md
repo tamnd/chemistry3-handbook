@@ -18,8 +18,8 @@ The room from above, as a drawing without a scale. The line on the floor marks w
 
 - **Hazard: a field that nobody sees.** It is there day and night. It can disturb a pacemaker or an implant, so whoever has one stays out of the room and speaks to the staff first [@standrewsnmr2026; @udelnmr2026].
 - **Hazard: iron that flies.** Keys, tools, watches and gas bottles are pulled towards the magnet, faster the nearer they come. Anybody in between is hit. All of it stays outside, and staff treat each metal as magnetic until it is shown that it is not [@standrewsnmr2026].
-- **Hazard: cold liquids.** Liquid helium and liquid nitrogen burn the skin like fire. Only trained staff handle them, with eye protection and loose gloves.
-- **Hazard: no air.** If the magnet loses its cold, the liquids turn to gas and push the air out of the room. Low oxygen gives no sign that a person can feel. When the alarm sounds or a white cloud comes out, everybody leaves at once, and nobody goes back in, not even for a friend, until the staff say that it is safe.
+- **Hazard: cold liquids.** Liquid helium and liquid nitrogen burn the skin like fire. Only trained staff handle them, with eye protection and loose gloves [@standrewsnmr2026].
+- **Hazard: no air.** If the magnet loses its cold, the liquids turn to gas and push the air out of the room. Low oxygen can be there with no sign that anybody sees [@standrewsnmr2026]. When the alarm sounds or a white cloud comes out, everybody leaves at once, and nobody goes back in, not even for a friend, until the staff say that it is safe [@standrewsnmr2026; @udelnmr2026].
 - **Wear:** safety glasses, wherever the thin tubes are handled. The tubes are of glass and break easily.
 - **Throw away:** staff collect broken tubes in the box for glass waste and the solvents in the bottle for waste with chlorine.
 - **Emergency:** the number hangs at the door. Somebody who is burned by cold, cut, or feels faint needs help at once. Staff call it from outside the room.

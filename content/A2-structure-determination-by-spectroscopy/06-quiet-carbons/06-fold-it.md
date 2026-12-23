@@ -26,7 +26,7 @@ Read this first. Part 1 is paper and pencil. In Part 2 the danger is in sharp po
 - **Not for eating.** No clay and no toothpick goes into a mouth. Some clay has wheat in it. If you have an allergy, read the label first. Wash your hands at the end.
 - **No heat.** Keep paper and models away from flames and out of the oven.
 - **Put away on the same day.** Count the balls and the 11 toothpicks. Wrap the toothpicks in paper and put them into the waste bin. Look for bits of wood in the clay before you keep it.
-- **If something goes wrong:** wash a small prick with water and cover it. Get medical help if a piece of wood stays in the skin or if something has hit an eye, and do not rub the eye. If somebody cannot breathe, call for help at once. Write the emergency number of your country here before you start: ______
+- **If something goes wrong:** wash a small prick with water and cover it. Get medical help if a piece of wood stays in the skin or if something has hit an eye, and do not rub the eye. If somebody cannot breathe, call the emergency number at once. Write this number here before you start: ______
 
 :::
 

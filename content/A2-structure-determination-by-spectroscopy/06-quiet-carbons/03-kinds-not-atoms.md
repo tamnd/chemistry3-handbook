@@ -34,7 +34,7 @@ Look at step 3 again. It makes the clue one-sided. If a file has seven lines, al
 
 ## Three xylenes {#sec:cnm-three-xylenes}
 
-Here is the answer to the prediction. The three dimethylbenzenes have the old name xylene, and paint thinner has them in it. Their formula is the same, $\ce{C8H10}$, and nearly everything in a table of properties is close.
+Here is the answer to the prediction. The three dimethylbenzenes have the old name xylene, and paint thinner has them in it. They burn easily and their vapour is harmful, so a bottle of paint thinner stays closed [@pubchem2026]. Their formula is the same, $\ce{C8H10}$, and nearly everything in a table of properties is close.
 
 ::: example ex:cnm-xylenes (Counting parts them)
 *1,4-Dimethylbenzene.* Two mirrors. The kinds are the two $\ce{CH3}$, the two ring atoms that carry them, and the four others: 3 kinds. Measured: 134.70, 128.92 and 20.98. Three lines.
