@@ -1,0 +1,14 @@
+key: perrin1919
+type: article
+authors: [Jean Perrin]
+title: "Matière et lumière"
+journal: "Annales de Physique"
+volume: 9
+number: 11
+year: 1919
+pages: 5-108
+doi: 10.1051/anphys/191909110005
+open: false
+note: "A long paper on matter and light, a source of the idea that light drives chemical change. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/09: "Named as the paper of the idea that the light of warm walls gives the energy."

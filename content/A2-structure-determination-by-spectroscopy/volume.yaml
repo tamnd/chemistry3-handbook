@@ -1,0 +1,30 @@
+code: A2
+title: Structure Determination by Spectroscopy
+description: >-
+  A bottle has no label, and the liquid in it has no colour. What is it? This volume gives you sealed files instead of names. Four witnesses speak in each of them: a balance for single molecules, the light that makes bonds swing, and a magnet that asks each carbon and each hydrogen where it sits. You write down all suspects, and you let each clue strike some of them out. You learn to count rings from a formula, to read chlorine from two peaks and neighbours from a comb of lines, and to join the pieces with maps of two dimensions. You also learn where a spectrum is silent. At the end you open the file of a substance with twelve carbon atoms, write one structure, and say how sure you are.
+slug: structure-determination-by-spectroscopy
+level: undergraduate
+year: 2
+budget: 440                      # the plan counts 574; Chapters 1 and 6 are built and counted first (docs/plan/volumes/A2.md, Section 2.3)
+prerequisites: [O1]
+math3: []
+phys3: []
+cas: [73, 80]
+units: SI
+lean_lib: A2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-two-colourless-liquids
+  - 02-missing-mass
+  - 03-twin-peaks
+  - 04-broken-vase
+  - 05-singing-bond
+  - 06-quiet-carbons
+  - 07-shielded-proton
+  - 08-talking-neighbours
+  - 09-vanishing-signal
+  - 10-map-of-the-crime
+  - 11-spice-jar
+  - 12-two-hands
+  - 13-wrong-verdicts
+  - 14-cold-cases
