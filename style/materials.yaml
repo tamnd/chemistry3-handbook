@@ -449,6 +449,17 @@ vitamin-c:
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
   note: "A tablet of a lab is not eaten."
+effervescent-tablet:
+  name: {en: "effervescent vitamin C tablet", vi: "viên sủi vitamin C"}
+  words: {en: ["effervescent tablet", "effervescent tablets", "effervescent vitamin C tablet", "effervescent vitamin C tablets"], vi: ["viên sủi", "viên sủi vitamin C"]}
+  kit: pharmacy
+  limits:
+    middle: {amount: 3 tablets}
+    undergraduate: {amount: 6 tablets}
+  adult: true
+  buy: {en: "a pharmacy", vi: "nhà thuốc"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Vitamin C only, never a tablet with a pain medicine or another medicine in it. One tablet in one open cup. Never water in the tube of the tablets, and never a wet tablet in a bottle or a box with a lid, because the gas bursts it. Nobody drinks it. The tube is closed and out of the reach of children, because a tablet looks like a sweet."
 hydrogen-peroxide:
   name: {en: "hydrogen peroxide, 3 percent", vi: "nước oxy già 3 %"}
   words: {en: ["hydrogen peroxide"], vi: ["hydrogen peroxide", "nước oxy già", "oxy già"]}
