@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-05-lab-1955-gran from figs/A1/a1-05-lab-1955-gran.py, function gran; fig:abt-gran -->
-<metadata id="m3-figure">{"name": "a1-05-lab-1955-gran", "source": "figs/A1/a1-05-lab-1955-gran.py", "function": "gran", "labels": ["fig:abt-gran"], "sha256": "ac314d1d81e73aaff86fca233a1bf984a54275e566309238986101db54976733", "kind": "graph", "alt": "Eight points from 28.8 to 43.7 mL on a straight line that falls. The line goes on as a dashed line and meets the axis at 50.2 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-lab-1955-gran", "source": "figs/A1/a1-05-lab-1955-gran.py", "function": "gran", "labels": ["fig:abt-gran"], "sha256": "e311dac58801efd76da29c1db99aa587565ec8a739f13889f2a6d7a077676eaf", "kind": "graph", "alt": "Eight points from 28.8 to 43.7 mL on a straight line that falls. The line goes on as a dashed line and meets the axis at 50.2 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

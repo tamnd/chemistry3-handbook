@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.6pt" height="204.48pt" viewBox="0 0 362.6 204.48">
 <!-- figure a1-04-shelf-of-acids from figs/A1/a1-04-shelf-of-acids.py, function shelf; fig:spc-shelf -->
-<metadata id="m3-figure">{"name": "a1-04-shelf-of-acids", "source": "figs/A1/a1-04-shelf-of-acids.py", "function": "shelf", "labels": ["fig:spc-shelf"], "sha256": "9f559e8f91337f8ec2f5ce265db39e22b2f800edc7925c7831836623d245da10", "kind": "graph", "alt": "Eight rows on a scale of pH from 1.5 to 5. Bars: vinegar 2.40 to 3.40, lemon juice 2.00 to 2.60, grapefruit juice 2.90 to 3.25, orange juice 3.30 to 4.19, apple 3.30 to 4.00, Concord grapes 2.80 to 3.00, sherry 3.37, a cola 2.37. A dark mark in each row is the first constant of the acid: ethanoic acid 4.76, citric acid 3.13, tartaric acid 3.04, phosphoric acid 2.15, malic acid 3.46. Bars are light on the left of the mark and dark on its right."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-shelf-of-acids", "source": "figs/A1/a1-04-shelf-of-acids.py", "function": "shelf", "labels": ["fig:spc-shelf"], "sha256": "8b8915e109050704c31c793659858bb55ec8b975d0445d577c386079f3d0fa2a", "kind": "graph", "alt": "Eight rows on a scale of pH from 1.5 to 5. Bars: vinegar 2.40 to 3.40, lemon juice 2.00 to 2.60, grapefruit juice 2.90 to 3.25, orange juice 3.30 to 4.19, apple 3.30 to 4.00, Concord grapes 2.80 to 3.00, sherry 3.37, a cola 2.37. A dark mark in each row is the first constant of the acid: ethanoic acid 4.76, citric acid 3.13, tartaric acid 3.04, phosphoric acid 2.15, malic acid 3.46. Bars are light on the left of the mark and dark on its right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 # as squares. The still picture is figs/F3/f3-11-extra-scatter.py.
 inputs:
   - key: extra
-    label: {en: "Extra scatter for each institute", vi: "Độ tản thêm cho mỗi viện"}
+    label: {en: "Extra scatter for each institute", vi: "Độ phân tán thêm cho mỗi viện"}
     unit: "µg/kg"
     min: 0
     max: 3
@@ -21,18 +21,18 @@ readout:
     label: {en: "chi squared (5 is expected)", vi: "khi bình phương (mong đợi 5)"}
     digits: 1
   - key: most
-    label: {en: "votes of NIST, of 100", vi: "số phiếu của NIST, trên 100"}
+    label: {en: "votes of NIST, of 100", vi: "số lá phiếu của NIST, trên 100"}
     digits: 0
 say:
   short:
     en: "The bars are too short. The values scatter more than they allow."
-    vi: "Các vạch quá ngắn. Các giá trị tản nhiều hơn mức chúng cho phép."
+    vi: "Các thanh sai số quá ngắn. Các giá trị phân tán nhiều hơn mức các thanh cho phép."
   fit:
     en: "Now the bars fit the scatter of the six values."
-    vi: "Bây giờ các vạch khớp với độ tản của sáu giá trị."
+    vi: "Bây giờ các thanh sai số hợp với độ phân tán của sáu giá trị."
   long:
     en: "The bars are longer than they need to be."
-    vi: "Các vạch dài hơn mức cần thiết."
+    vi: "Các thanh sai số dài hơn mức cần thiết."
 # By hand. Without extra: the weights 0.943, 2.100, 1.452, 11.891, 6.250 and 6.925 add up to 29.56, the mean is 33.30, 1/sqrt(29.56) =
 # 0.184, chi squared 68.2, and NIST has 11.891/29.56 = 0.40. With 1.4 each square grows by 1.96: the weights add up to 2.555, the
 # uncertainty is 0.626 and chi squared 5.03. With 3 the squares lie between 9.08 and 10.06, and the mean is near the plain one, 33.64.

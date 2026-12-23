@@ -1,0 +1,11 @@
+key: ukpoisonslist2026
+type: web
+title: "List of chemicals (regulated and reportable explosives precursors and poisons)"
+publisher: "Home Office, GOV.UK"
+year: 2026
+url: https://www.gov.uk/government/publications/supplying-explosives-precursors/list-of-chemicals
+accessed: 2026-12-24
+open: true
+note: "Updated 3 July 2026. Under the regulated poisons it has phenols, among them the cresols, from 60 % by mass."
+uses:
+  A2/14: "Files 7 and 8 are on the list of regulated poisons. The other names of the thirty were compared, and none is there."

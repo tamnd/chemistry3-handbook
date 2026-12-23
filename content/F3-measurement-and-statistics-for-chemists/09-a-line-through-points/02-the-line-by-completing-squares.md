@@ -60,7 +60,7 @@ The five points of the vitamin C clock have the sums $\sum x_i = 459$ and $\sum 
 | **sum** | | 0 | 9862.8 | 14,237.2 |
 
 The third column adds to zero. If yours does not, look for the slip there before you go on. Then
-$$ B = \frac{14{,}237.2}{9862.8} = 1.4435, \qquad A = 125.2 - 1.4435 \times 91.8 = -7.3. $$
+$$ B = \frac{\qty{14237.2}{}}{\qty{9862.8}{}} = \qty{1.4435}{}, \qquad A = \qty{125.2}{} - \qty{1.4435}{} \times \qty{91.8}{} = \qty{-7.3}{}. $$
 The best line is $y = -7.3 + 1.444\,x$. This is line (c) of the last section. For each milligram of vitamin C the blue comes 1.44 s later.
 
 Does it make sense? The line through the first and the last point has the slope 1.448, so we are close to it. At $x = 91.8$ the line has the height $-7.3 + 132.5 = 125.2$, as it must.
@@ -93,7 +93,7 @@ From this it also follows that the residuals of a best line add up to zero. The 
 For five points a pencil is enough. For fifty it is not, and a spreadsheet does the same sums. In a spreadsheet such as LibreOffice Calc or Excel, put the $x$ in A1 to A5 and the $y$ in B1 to B5. Then `SLOPE(B1:B5, A1:A5)` gives $B$ and `INTERCEPT(B1:B5, A1:A5)` gives $A$. Note the order: the $y$ come first. If you swap them, the sheet gives you another line and no warning.
 
 Give it the numbers of the table as they are, 41.667 mg and 45.84 s and so on, and the machine finds
-$$ B = 1.448\ \mathrm{s/mg}, \qquad A = -7.7\ \mathrm{s}. $$
+$$ B = \qty{1.448}{}\ \mathrm{s/mg}, \qquad A = \qty{-7.7}{}\ \mathrm{s}. $$
 By hand, with rounded numbers, we had 1.444 and $-7.3$. The two differ by 0.3 percent in the slope. Was it wrong to round? That depends on how well five points know a slope. If they know it to 5 percent, then 0.3 percent is nothing.
 
 ::: check chk:the-line-by-completing-squares
