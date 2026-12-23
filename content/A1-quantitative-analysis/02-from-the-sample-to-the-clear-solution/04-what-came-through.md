@@ -28,9 +28,9 @@ The second method has one step more and still brings more home. And note the dir
 Three methods with four steps. The bars show what is left after each step. One bad step is enough, and no good step after it brings anything back.
 :::
 
-## Send a known amount along {#sec:sep-recovery}
+## A known amount goes along {#sec:sep-recovery}
 
-You know the witness from F3: a known addition (@sec:tru-known-addition). There it was a test for the measurement. Here it walks the whole way. Take two equal portions of the sample. To one of them, *before the first step*, comes a known amount of the analyte. From then on, both are treated the same (@fig:sep-twin).
+You know the witness from F3: a known addition (@sec:tru-known-addition). There it was a test for the measurement. Here it walks the whole way. The chemist weighs two equal portions of the sample. To one of them, *before the first step*, comes a known amount of the analyte. From then on, both are treated the same (@fig:sep-twin).
 
 ::: figure fig:sep-twin {fig=a1-02-known-addition-twin width=1}
 Two equal portions on the same way. One gets a known addition at the start. What is different at the end can only come from the addition.

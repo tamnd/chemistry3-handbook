@@ -84,7 +84,7 @@ The dirt goes down in factors, and the loss goes up in equal steps. So there is 
 
 ## The same law with two liquids {#sec:sep-two-layers}
 
-A solid with a film is only one case. Shake water that holds a dye with a little oil, and the dye shares itself between the two. Let them stand, take the oil away, and give the water fresh oil. Each time the water keeps the same share, so $f^n$ is back (@fig:sep-two-layers).
+A solid with a film is only one case. When water that holds a dye is shaken with a little oil, the dye shares itself between the two. The layers part, the oil is taken away, and the water gets fresh oil. Each time the water keeps the same share, so $f^n$ is back (@fig:sep-two-layers).
 
 ::: figure fig:sep-two-layers {fig=a1-02-two-layers width=1}
 A dye between water and oil. In the picture, each portion of oil takes three quarters of what the water still holds. After three portions 1.6 percent are left.
