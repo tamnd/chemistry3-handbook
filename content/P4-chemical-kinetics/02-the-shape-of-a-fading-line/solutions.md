@@ -113,7 +113,7 @@ From 0.050 to 0.100 mol/L $k'$ grows by 0.0032, and from 0.100 to 0.200 by 0.006
 :::
 
 ::: answer exr:fad-went-home-early
-None of the orders 0, 3/2 and 2. Read how much is left after twice the first half-life.
+The orders 0, 3/2 and 2 are all still possible. Read how much is left after twice the first half-life.
 :::
 
 ::: solution exr:fad-went-home-early
