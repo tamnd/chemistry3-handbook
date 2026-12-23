@@ -43,7 +43,7 @@ reviewed_by: ""
 1. $(16 + 2 - 8)/2 = 5$: một vòng, ba vạch đôi trong vòng, và vạch đôi với O.
 2. Con số là $(10 + 2 - 8)/2 = 2$. Không có vòng thì đó là hai liên kết đôi hoặc một liên kết ba.
 3. $(28 + 2 + 1 - 11 - 2)/2 = 9$. Hình vẽ có hai vòng, sáu vạch đôi trong hai vòng, và một vạch đôi với O.
-4. Con số là $(14 + 2 + 1 - 8)/2 = 4{,}5$. Phân tử trung hoà có các lớp vỏ đủ không thể có công thức này, nên người đọc nên đếm lại. Thêm một hydrogen thì $\ce{C7H9N}$ cho 4.
+4. Con số là $(14 + 2 + 1 - 8)/2 = 4{,}5$. Phân tử trung hoà có lớp ngoài cùng đủ electron không thể có công thức này, nên người đọc nên đếm lại. Thêm một hydrogen thì $\ce{C7H9N}$ cho 4.
 5. Nhóm ấy mang theo hydrogen của mình thay cho cái đã ra đi. Trong công thức chỉ có một oxygen là mới, mà oxygen không thêm chỗ nào.
 :::
 
@@ -93,7 +93,7 @@ Nếu ở số 5 bạn vẽ bốn carbon và N thành một hàng thẳng, hãy 
 :::
 
 ::: answer exr:ske-mistakes
-1: carbon có năm liên kết. 2: thiếu H ở N. 3: không có đỉnh. 4: thiếu H ở O. 5: thiếu các vạch đôi. 6: thừa chữ H ở đầu mút. Các hình 3, 5 và 6 chỉ những phân tử khác, còn 1, 2 và 4 không chỉ chất nào có số liên kết như thế mà không mang điện tích.
+1: carbon có năm liên kết. 2: thiếu H ở N. 3: không có đỉnh. 4: thiếu H ở O. 5: thiếu các vạch đôi. 6: thừa chữ H ở đầu mút. Các hình 3, 5 và 6 là hình của những phân tử khác, còn 1, 2 và 4 không phải là hình của chất nào có số liên kết như thế mà không mang điện tích.
 :::
 
 ::: solution exr:ske-mistakes
@@ -104,7 +104,7 @@ Nếu ở số 5 bạn vẽ bốn carbon và N thành một hàng thẳng, hãy 
 5. Hình lục giác trống là cyclohexane, $\ce{C6H12}$. Benzene có ba vạch đôi bên trong.
 6. Vạch dừng ở một hydrogen, nên có ba carbon: một đầu mút và hai đỉnh. Đó là propane, $\ce{C3H8}$, với một hydrogen được vẽ ra. Muốn có $\ce{C4H10}$ thì bỏ chữ H đi.
 
-Nhóm thứ hai, tức 3, 5 và 6, nguy hiểm hơn. Một hình không chỉ chất nào thì làm người đọc phải hỏi lại. Một hình chỉ một phân tử khác thì không.
+Nhóm thứ hai, tức 3, 5 và 6, nguy hiểm hơn. Một hình không phải của chất nào thì khiến người đọc phải hỏi lại. Một hình của một phân tử khác thì không.
 :::
 
 ::: answer exr:ske-speed
@@ -304,7 +304,7 @@ Mỗi carbon có bốn liên kết, mỗi oxygen có hai và mỗi hydrogen có 
 
 Có nitơ thì tổng là $4C + 3N + 2O + H$. Tổng vẫn chẵn, nên $3N + H$ chẵn, nghĩa là $N$ và $H$ cùng chẵn hoặc cùng lẻ. Caffeine có 4 và 10, còn paracetamol có 1 và 9. Đây chính là phép thử ở @sec:ske-half nói bằng lời khác: số lẻ một nửa xuất hiện khi $N + H$ lẻ.
 
-Trong phép chứng minh, ta không dùng gì đến các vòng hay thứ tự của các nguyên tử. Nó đúng khi các liên kết là những liên kết thông thường và electron nào cũng có bạn cặp. Nitrogen monoxide có $N + H = 1$, và đúng là nó có một electron độc thân.
+Trong phép chứng minh, ta không dùng gì đến các vòng hay thứ tự của các nguyên tử. Nó đúng khi các liên kết là những liên kết thông thường và electron nào cũng ghép đôi. Nitrogen monoxide có $N + H = 1$, và đúng là nó có một electron độc thân.
 :::
 
 ::: answer exr:ske-any-atoms

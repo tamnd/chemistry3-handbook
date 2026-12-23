@@ -1,0 +1,11 @@
+id: ethanethiolate
+name: ethanethiolate ion
+formula: C2H5S
+charge: -1
+smiles: "CC[S-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]

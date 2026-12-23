@@ -110,7 +110,7 @@ In the cold pan the white has 700 times as long to creep into the scratches (@fi
 How long the lowest 0.1 mm of an egg stays liquid. Left: the egg meets a hot pan. Right: egg and pan are heated together. Look at the numbers on the two time axes. Computed.
 :::
 
-Do not take this too far. The pan of this example has 150 °C and not more. The fat goes in first and gets hot together with the pan, and somebody stays beside it the whole time. With a coated pan there is no other way at all, because such a pan must never get hot while it is empty.
+Do not take this too far. The pan of this example has 150 °C and not more. The fat goes in first and gets hot together with the pan, and somebody stays beside it the whole time. With a coated pan there is no other way at all, because such a pan must never get hot while it is empty (@sec:pan-empty-clock).
 
 In a pan that is much hotter the oil smokes, and in the end it burns. Water never goes on burning oil, because it sinks, boils at once and throws the burning oil out of the pan. The heat goes off if that is safe, and a metal lid over the pan puts the fire out [@usfacooking2026]. The pan stays where it is. If the lid is not at hand or the fire goes on, everybody leaves the room, closes the door and calls the fire service [@lfbpanfires2026].
 

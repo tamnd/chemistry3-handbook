@@ -114,6 +114,40 @@ number of particles from one unit of solute: số hạt từ một đơn vị ch
 osmotic pressure: áp suất thẩm thấu
 Gibbs energy of a system in which a reaction runs: năng lượng Gibbs của hệ có phản ứng
 
+# P4 Chemical Kinetics
+
+signal of an instrument: tín hiệu của dụng cụ đo
+initial rate: tốc độ đầu
+time after which the distance from the end has fallen to 1/e: thời gian để khoảng cách tới giá trị cuối giảm còn 1/e
+rate constant of step 1, first order: hằng số tốc độ của bước 1, bậc một
+rate constant of the way back of step 1, first order: hằng số tốc độ của chiều ngược của bước 1, bậc một
+rate constant of step 2, first order: hằng số tốc độ của bước 2, bậc một
+lowest molar energy that is enough: năng lượng mol nhỏ nhất đủ để phản ứng
+meetings of one molecule in a unit of time: số va chạm của một phân tử trong một đơn vị thời gian
+meetings of all molecules in a volume and a unit of time: số va chạm của mọi phân tử trong một thể tích và một đơn vị thời gian
+cross section of a meeting: tiết diện va chạm
+distance at which two partners touch: khoảng cách khi hai hạt chạm nhau
+reduced mass: khối lượng rút gọn
+steric factor: thừa số không gian
+molar Gibbs energy of activation: năng lượng Gibbs hoạt hoá mol
+molar enthalpy of activation: enthalpy hoạt hoá mol
+molar entropy of activation: entropy hoạt hoá mol
+share of the molecules that pass and do not come back: phần phân tử đi qua đỉnh mà không quay lại
+low limit of the constant of a unimolecular reaction, divided by the concentration of the partners: giới hạn áp suất thấp của hằng số của phản ứng đơn phân tử, chia cho nồng độ hạt va chạm
+high limit of the constant of a unimolecular reaction: giới hạn áp suất cao của hằng số của phản ứng đơn phân tử
+number of springs: số lò xo
+turns of a chain for each start: số vòng của dây chuyền cho mỗi lần khơi mào
+branches minus ends of a chain in a unit of time: số nhánh trừ số lần tắt của dây chuyền trong một đơn vị thời gian
+rate constant of the way with acid: hằng số tốc độ của đường có acid
+rate constant of the way with base: hằng số tốc độ của đường có base
+share of the places of a surface that are taken: phần chỗ trên bề mặt đã bị chiếm
+viscosity: độ nhớt
+speed limit of a reaction by diffusion: giới hạn tốc độ của phản ứng do khuếch tán
+rate constant when the partners are together: hằng số tốc độ khi hai hạt đã ở cạnh nhau
+ionic strength: lực ion
+first concentration of a model that oscillates, without a unit: nồng độ thứ nhất của mô hình dao động, không có đơn vị
+second concentration of a model that oscillates, without a unit: nồng độ thứ hai của mô hình dao động, không có đơn vị
+
 # E1 Chemistry of Everyday Things
 
 sun protection factor: chỉ số chống nắng
@@ -147,6 +181,14 @@ distance between two nuclei: khoảng cách giữa hai hạt nhân
 angle between the ray and the layer: góc giữa tia và lớp
 edge of the unit cell: cạnh của ô mạng cơ sở
 
+# A1 Quantitative Analysis
+
+sampling constant: hằng số lấy mẫu
+recovery: độ thu hồi
+ionic strength: lực ion
+conditional constant: hằng số bền điều kiện
+gravimetric factor: hệ số chuyển
+transmittance: độ truyền qua
 # I1 Main Group Chemistry
 
 molar ionization energy: năng lượng ion hoá mol

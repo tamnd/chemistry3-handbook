@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure o1-04-richest-pair from figs/O1/o1-04-richest-pair.py, function richest_pair; fig:psh-richest -->
-<metadata id="m3-figure">{"name": "o1-04-richest-pair", "source": "figs/O1/o1-04-richest-pair.py", "function": "richest_pair", "labels": ["fig:psh-richest"], "sha256": "4aba450b1db279091a1bc68d2c69c05c5e3c5181508772e91bcd785b9e2299cf", "kind": "drawing", "alt": "The anion of the amino acid serine, with rings around three places that have lone pairs: 1 at nitrogen, 2 at the oxygen atom with the minus sign, 3 at the oxygen atom of the OH group. A table gives a relative of each: methylamine with the acid methylammonium and a pKa of 10.66, the ethanoate ion with ethanoic acid and 4.76, water with the oxonium ion and 0.0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-richest-pair", "source": "figs/O1/o1-04-richest-pair.py", "function": "richest_pair", "labels": ["fig:psh-richest"], "sha256": "b7ebe671ed5d3179c375be780ca0752764bd1551142d14fc5ef8351052ad3989", "kind": "drawing", "alt": "The anion of the amino acid serine, with rings around three places that have lone pairs: 1 at nitrogen, 2 at the oxygen atom with the minus sign, 3 at the oxygen atom of the OH group. A table gives a relative of each: methylamine with the acid methylammonium and a pKa of 10.66, the ethanoate ion with ethanoic acid and 4.76, water with the oxonium ion and 0.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

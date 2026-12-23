@@ -1,0 +1,63 @@
+# O1, chapter 11. A kit for chains on paper: ethyne, one bromide of 1 to 4 carbon atoms on each side, and then two hydrogen atoms on one
+# side (Z), on two sides (E) or none. The numbers of atoms are counted. The still picture is figs/O1/o1-11-builder-of-chains.py.
+inputs:
+  - key: left
+    label: {en: "Carbon atoms of the bromide on the left", vi: "Số carbon của bromide bên trái"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: right
+    label: {en: "Carbon atoms of the bromide on the right", vi: "Số carbon của bromide bên phải"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: last
+    label: {en: "Last step: 0 none, 1 tired metal and H₂, 2 sodium in liquid ammonia", vi: "Bước cuối: 0 không, 1 kim loại đã giảm hoạt tính và H₂, 2 natri trong ammonia lỏng"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: carbon
+    label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}
+    unit: ""
+    digits: 0
+  - key: hydrogen
+    label: {en: "Hydrogen atoms", vi: "Số nguyên tử hydrogen"}
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "Ethyne, with a hydrogen atom at each end. Add a chain on one side."
+    vi: "Ethyne, mỗi đầu có một nguyên tử hydrogen. Hãy nối thêm một mạch ở một bên."
+  one:
+    en: "One side is built. The other end still has its hydrogen atom, so a base can take it."
+    vi: "Một bên đã xong. Đầu kia vẫn còn nguyên tử hydrogen, nên một base có thể lấy nó đi."
+  alkyne:
+    en: "Both sides are built. The triple bond and its two neighbours lie on one straight line."
+    vi: "Cả hai bên đã xong. Liên kết ba và hai nguyên tử bên cạnh nằm trên một đường thẳng."
+  z:
+    en: "Both hydrogen atoms came from the surface, on the same side. This is the Z alkene."
+    vi: "Cả hai nguyên tử hydrogen đến từ bề mặt, ở cùng một phía. Đây là alkene Z."
+  e:
+    en: "The two hydrogen atoms came on opposite sides. This is the E alkene."
+    vi: "Hai nguyên tử hydrogen đến ở hai phía đối nhau. Đây là alkene E."
+  neither:
+    en: "At the end of a chain a double bond has only one form. There is nothing to choose between Z and E."
+    vi: "Ở đầu mạch, liên kết đôi chỉ có một dạng. Không có gì để chọn giữa Z và E."
+# By hand: an alkyne with n carbon atoms has 2n - 2 hydrogen atoms, and the alkene has two more. Hex-3-yne is C6H10.
+checks:
+  - in: {left: 0, right: 0, last: 0}
+    out: {carbon: 2, hydrogen: 2, say: start}
+  - in: {left: 2, right: 0, last: 0}
+    out: {carbon: 4, hydrogen: 6, say: one}
+  - in: {left: 2, right: 2, last: 0}
+    out: {carbon: 6, hydrogen: 10, say: alkyne}
+  - in: {left: 2, right: 2, last: 1}
+    out: {carbon: 6, hydrogen: 12, say: z}
+  - in: {left: 4, right: 4, last: 2}
+    out: {carbon: 10, hydrogen: 20, say: e}
+  - in: {left: 0, right: 3, last: 1}
+    out: {carbon: 5, hydrogen: 10, say: neither}

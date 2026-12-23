@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure o1-02-family-ladder from figs/O1/o1-02-family-ladder.py, function family_ladder; fig:drw-ladder -->
-<metadata id="m3-figure">{"name": "o1-02-family-ladder", "source": "figs/O1/o1-02-family-ladder.py", "function": "family_ladder", "labels": ["fig:drw-ladder"], "sha256": "29657add7429a3e53eefe7872156356702bab09c0f883c43ff2fd9ef93ce4dd8", "kind": "graph", "alt": "Boiling point in degrees Celsius against the number of carbon atoms. The alkanes climb from minus 162 to 216 for 1 to 12 carbon atoms. The alcohols lie higher, from 65 to 232 for 1 to 10. The acids lie highest, from 101 to 204 for 1 to 6. All three curves bend and come nearer to each other."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-family-ladder", "source": "figs/O1/o1-02-family-ladder.py", "function": "family_ladder", "labels": ["fig:drw-ladder"], "sha256": "7efbf70ac9a24282c2b0cbe6900aa39e30aa8dde826bf13c500bc83f275183de", "kind": "graph", "alt": "Boiling point in degrees Celsius against the number of carbon atoms. The alkanes climb from minus 162 to 216 for 1 to 12 carbon atoms. The alcohols lie higher, from 65 to 232 for 1 to 10. The acids lie highest, from 101 to 204 for 1 to 6. All three curves bend and come nearer to each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

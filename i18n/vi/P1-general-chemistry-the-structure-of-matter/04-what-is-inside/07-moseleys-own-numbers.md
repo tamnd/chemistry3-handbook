@@ -74,7 +74,7 @@ Vạch yếu của mười kim loại như bài báo năm 1914 in ra. Vòng trò
 
 **Bước 3.** Cột thứ nhất có các căn 7,22; 7,43; 7,85; 8,05 và 8,27. Cột thứ hai có 11,22; 11,65; 11,86; 12,07 và 12,51. Cột thứ ba có 12,94; 14,02; 14,20; 14,65 và 14,88. Các bậc gần bằng 1, 2, 1, 1, 14, 2, 1, 1, 2, 2, 5, 1, 2 và 1 vị trí. Kém nhất là bậc từ tantalum đến tungsten: 0,86 vị trí. Vậy năm kim loại đầu ở các vị trí 41, 42, 44, 45 và 46. Rồi đến 60, 62, 63, 64, 66 và 68, và cuối cùng là 73, 74, 76 và 77.
 
-Bậc dài từ palladium đến neodymium phải làm bạn cẩn thận. Chúng tôi chia nó cho 0,21 và được 14,05. Chia cho 0,20 thì sẽ là 15, và mọi vị trí phía sau sẽ sai đi một. Các kim loại khác trong bảng của ông nằm ở quãng giữa ấy và làm cho cây cầu vững chắc.
+Bậc dài từ palladium đến neodymium phải làm bạn cẩn thận. Chúng tôi chia nó cho 0,21 và được 14,05. Chia cho 0,20 thì sẽ là 15, và mọi vị trí phía sau sẽ sai đi một. Các kim loại khác trong bảng của ông nằm ở quãng giữa ấy và giúp ta đếm chắc chắn qua quãng ấy.
 
 **Bước 4.** Những chỗ trống là 43, rồi 61, 65, 67, 69, 70, 71, 72 và 75. Phần lớn đã được biết, chỉ là các vạch của chúng không có trong bảng. Bốn nguyên tố chưa được biết: 43, 61, 75 và cả 72, chỗ mà danh sách của Moseley không ghi là trống. Đường thẳng của bạn không phân biệt được hai loại chỗ trống ấy. Nó nói "ở đây có một chỗ", còn đã tìm ra thứ gì cho chỗ ấy chưa thì nhà hoá học phải trả lời. @fig:nuc-lab-number-the-steps vẽ đoạn này của đường thẳng.
 
@@ -104,6 +104,6 @@ Vậy khi các điểm khớp tốt, điều đó có hai ý nghĩa mà bạn ph
 
 ## Thay đổi một điều {#sec:nuc-lab-change}
 
-- Argon không có trong bảng, vì nó là chất khí. Chlorine có vạch mạnh ở 475,0 pm, potassium (kali) ở 375,9 pm. Hãy tìm vạch của argon ở vị trí 18. (Chúng tôi được 421 pm.) Argon nặng hơn potassium. Nếu lấy nguyên tử khối làm thước thì chuyện gì đã xảy ra với đường thẳng?
-- Giả sử tấm kính của sắt bị đọc sai, khiến sắt trông như cao hơn nửa vị trí. Bước sóng của nó phải sai bao nhiêu phần trăm mới như thế? Điều đó có dễ xảy ra không, khi mười điểm chỉ lệch nhau một phần nhỏ của một phần trăm?
+- Argon không có trong bảng, vì nó là chất khí. Chlorine có vạch mạnh ở 475,0 pm, kali (potassium) ở 375,9 pm. Hãy tìm vạch của argon ở vị trí 18. (Chúng tôi được 421 pm.) Argon nặng hơn kali. Nếu lấy nguyên tử khối làm thước thì chuyện gì đã xảy ra với đường thẳng?
+- Giả sử tấm kính của sắt bị đọc sai, khiến sắt trông như cao hơn nửa vị trí. Bước sóng của nó phải sai bao nhiêu phần trăm mới như thế? Điều đó có dễ xảy ra không, khi cả mười điểm chỉ lệch khỏi đường thẳng một phần rất nhỏ của một phần trăm?
 - Hãy dùng nguyên tử khối ngày nay thay cho nguyên tử khối năm 1913. Đồ thị thứ hai của bước 1 có thành đường thẳng không?

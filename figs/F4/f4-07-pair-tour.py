@@ -22,7 +22,8 @@ def ring(c, p, a, b, turn):
 
 
 @figure("f4-07-pair-tour", size=(FULL, H), aspect="auto", kind="structure",
-        alt="A Lewis structure of acetic acid with all its pairs. Three rings: X")
+        alt="A Lewis structure of acetic acid with all its pairs. Three places are marked: a lone pair of an oxygen atom, held by one atom; "
+            "the second line of C=O, shared by two atoms; and the single line O-H, shared by two atoms.")
 def pair_tour(c):
     page(c, FULL, H)
     assert outer(ACID) == 24 and sum(b.order for b in ACID.bonds) + 4 == 12

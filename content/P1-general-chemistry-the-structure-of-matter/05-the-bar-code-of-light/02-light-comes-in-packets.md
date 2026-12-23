@@ -33,7 +33,7 @@ Six measurements on sodium, read by us from the printed graph in [@millikan1917,
 The points lie on a straight line. It says that light hands its energy over in portions, one portion to one electron. The size of the portion grows in step with the frequency. A part of it pays for leaving the metal, always the same amount, and the fastest electrons keep all the rest. If the portion is smaller than the price, no electron leaves. A second portion does not help, because it comes to another electron or much too late.
 
 Albert Einstein wrote this down in 1905, before anyone had such a line. The slope is the same for every metal, since it belongs to the light. In Millikan's graph the energy rises by 0.4124 eV when the frequency rises by $10^{14}$ Hz. So the slope is $4.124\times10^{-15}$ eV for each hertz, and in joules
-$$ 4.124\times10^{-15}\ \mathrm{V\,s} \times \const[4]{e} = 6.61\times10^{-34}\ \mathrm{J\,s}. $$
+$$ \qty{4.124}{}\times10^{-15}\ \mathrm{V\,s} \times \const[4]{e} = \qty{6.61}{}\times10^{-34}\ \mathrm{J\,s}. $$
 The value in use today is $\const[4]{h}$. This number is the [constant of Planck]{.idx}, $h$. His slope, with the charge of the electron that we use today, gives a value that is lower by 0.3 percent. He himself printed $6.56\times10^{-34}$ J s for sodium [@millikan1917, p. 210], because his value of $e$ was a little low too.
 
 ::: law law:lin-photon (The packet of light) {evidence=xp:lin-photoelectric lean="none: an empirical law"}
@@ -101,7 +101,7 @@ If light comes in packets, why does a lamp not flicker?
 A laser pointer sends out 1.0 mW, which is $\qty{1.0e-3}{J}$ in each second, at 650 nm. One photon has
 $$ E = \frac{\const[4]{h} \times \const[4]{c}}{\qty{650}{nm}} = \qty{3.06e-19}{J}. $$
 The number of photons in one second is
-$$ N = \frac{\qty{1.0e-3}{J}}{\qty{3.06e-19}{J}} = 3.3\times10^{15}. $$
+$$ N = \frac{\qty{1.0e-3}{J}}{\qty{3.06e-19}{J}} = \qty{3.3}{}\times10^{15}. $$
 That is three thousand million million. On the wall, where the beam makes its spot, your eye sees no gaps between them, as your hand feels no single molecules in the wind. Look only at the spot, and never into the beam.
 :::
 

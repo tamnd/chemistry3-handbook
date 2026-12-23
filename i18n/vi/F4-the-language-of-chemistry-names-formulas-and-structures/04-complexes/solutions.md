@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Muối thứ nhất cho hai: hai chloride ở ngoài, hai là phối tử. Muối thứ hai không cho đơn vị nào. Cả bốn chlorine của $\ce{K2[PtCl4]}$ nằm ở platinum, và bên ngoài chỉ có potassium.
 2. Có hai $\ce{K+}$ ở ngoài, nên ion là $\ce{[PtCl4]^2-}$. Ở muối kia có hai $\ce{Cl-}$ ở ngoài, và ion là $\ce{[Pt(NH3)4]^2+}$.
 3. Không mất gì cả. Công thức có ba nguyên tử chlorine cho một cobalt, và phép phân tích đầy đủ tìm thấy cả ba. Silver nitrate chỉ đếm những chloride tự do trong nước. Hai chloride kia bám vào cobalt.
-4. Công thức thứ hai: chỉ số ở ngoài phải là 2, không phải 3. Lí do thứ nhất là điện tích. Với một chlorine ở trong và ba ở ngoài, cobalt phải mang 4 điện tích, mà trong dãy này không có muối nào như vậy. Lí do thứ hai là phép đo. Ở 1000 L, 261,3 là giá trị của muối có hai ion ở ngoài, còn muối cam, có ba ion, thì có 431,6. Trang 507 của chính bài báo ấy in công thức này với số 2.
+4. Công thức thứ hai: chỉ số ở ngoài phải là 2, không phải 3. Lí do thứ nhất là điện tích. Với một chlorine ở trong và ba ở ngoài, cobalt phải mang 4 điện tích, mà trong dãy này không có muối nào như vậy. Lí do thứ hai là phép đo. Ở 1000 L, 261,3 là giá trị của muối có hai ion ở ngoài, còn muối cam, có ba ion ở ngoài, thì có 431,6. Trang 507 của chính bài báo ấy in công thức này với số 2.
 :::
 
 ::: answer chk:names-of-ligands
@@ -226,7 +226,7 @@ Chúng tôi đã lấy lượng cao nhất mà luật cho phép. Con số này d
 1. Lượng haemoglobin là $5{,}5 \times 160 = 880$ g, và lượng sắt là $880 \times 3{,}47 = 3054$ mg. Đó là $3{,}054/55{,}845 = 0{,}0547$ mol, tức là $0{,}0547 \times 6{,}022 \times 10^{23} = 3{,}3 \times 10^{22}$ nguyên tử.
 2. Mỗi sắt giữ một phân tử oxygen thì có 0,0547 mol, và $0{,}0547 \times 24 = 1{,}3$ L. Đó là lượng nhiều nhất mà máu giữ được theo cách này. Trong tĩnh mạch, một phần các chỗ để trống.
 3. $55{,}845/0{,}00347 = 16\,100$ g haemoglobin chứa một mol sắt. Mỗi phân tử có bốn heme, nên một mol haemoglobin có $4 \times 16\,100 = 64\,400$ g.
-4. Bạn sẽ phải đoán thể tích máu. Hai con số kia cũng khác nhau ở mỗi người, và xét nghiệm máu cho biết con số 160. Nếu thể tích máu của bạn là 4 L thì mọi kết quả của phần 1 và phần 2 đều nhỏ đi, chỉ còn $4/5{,}5$ lần, còn phần 3 không đổi chút nào.
+4. Bạn sẽ phải đoán thể tích máu. Hai con số kia cũng khác nhau ở mỗi người, và xét nghiệm máu cho biết con số 160. Nếu thể tích máu của bạn là 4 L thì mọi kết quả của phần 1 và phần 2 đều nhỏ đi, chỉ còn bằng $4/5{,}5$ giá trị cũ, còn phần 3 không đổi chút nào.
 :::
 
 ## Cho một buổi tối dài

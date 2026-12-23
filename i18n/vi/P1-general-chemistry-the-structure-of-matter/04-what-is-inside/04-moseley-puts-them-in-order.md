@@ -24,11 +24,11 @@ Trước khi xem các tấm kính, bạn hãy đoán thử. Mười kim loại t
 Hai vạch của mười kim loại, vẽ ở các góc trong [@moseley1913, Table I]. Scandium có trong hàng, nhưng ông không có tấm kính nào của nó.
 :::
 
-Các vạch này chẳng biết gì về màu sắc hay nhiệt độ nóng chảy. Chúng đi xuống một cái cầu thang, và nguyên tố nào cũng có hai vạch giống như nguyên tố bên cạnh, chỉ dịch đi một bậc. Giữa calcium và titanium, các vạch nhảy một lần qua hai bậc, vì ở đó thiếu một nguyên tố.
+Các vạch này chẳng biết gì về màu sắc hay nhiệt độ nóng chảy. Chúng đi xuống một cái cầu thang, và nguyên tố nào cũng có hai vạch giống như nguyên tố bên cạnh, chỉ dịch đi một bậc. Hai vạch này là một họ vạch. Giữa calcium và titanium, các vạch nhảy một lần qua hai bậc, vì ở đó thiếu một nguyên tố.
 
 ## Một vạch biết đếm {#sec:nuc-a-line-that-counts}
 
-Mỗi bậc cao bao nhiêu? Các góc và các bước sóng không thay đổi những lượng bằng nhau. Vậy hãy thử tần số $\nu = c/\lambda$, trong đó $c$ là tốc độ ánh sáng. Cứ hai nguyên tố lấy một, với bước sóng của vạch mạnh trong [@moseley1914, Table I]:
+Mỗi bậc cao bao nhiêu? Từ nguyên tố này sang nguyên tố kế tiếp, góc và bước sóng không thay đổi đều. Vậy hãy thử tần số $\nu = c/\lambda$, trong đó $c$ là tốc độ ánh sáng. Cứ hai nguyên tố lấy một, với bước sóng của vạch mạnh trong [@moseley1914, Table I]:
 
 | | Ca | Ti | Cr | Fe | Ni | Zn |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Mỗi bậc cao bao nhiêu? Các góc và các bước sóng không thay đổi 
 | Tần số $\nu$, $10^{17}$ Hz | 8,90 | 10,87 | 13,03 | 15,41 | 18,04 | 20,75 |
 | Căn bậc hai $\sqrt{\nu}$, $10^{8}\,\sqrt{\text{Hz}}$ | 9,43 | 10,43 | 11,41 | 12,41 | 13,43 | 14,40 |
 
-Tần số tăng mỗi lúc một nhanh: lúc đầu 1,97, về cuối 2,71. Thứ gì tăng như vậy thì có thể là một bình phương, nên hãy lấy căn bậc hai. Bây giờ nhìn dòng cuối. Nó tăng 1,00; 0,98; 1,00; 1,02 và 0,97. Đi hai chỗ trong hàng là lên một bậc chừng 1, và từ calcium đến kẽm bậc nào cũng như vậy. @fig:nuc-moseley-line có tất cả các nguyên tố mà ông đo được vạch này. Ta viết $Z$ cho vị trí trong hàng.
+Tần số tăng mỗi lúc một nhanh: lúc đầu 1,97, về cuối 2,71. Thứ gì tăng như vậy thì có thể là một bình phương, nên hãy lấy căn bậc hai. Bây giờ nhìn hàng cuối. Nó tăng 1,00; 0,98; 1,00; 1,02 và 0,97. Đi hai chỗ trong hàng là lên một bậc chừng 1, và từ calcium đến kẽm bậc nào cũng như vậy. @fig:nuc-moseley-line có tất cả các nguyên tố mà ông đo được vạch này. Ta viết $Z$ cho vị trí trong hàng.
 
 ::: figure fig:nuc-moseley-line {fig=p1-04-moseley-line width=0.85}
 Căn bậc hai của tần số vạch mạnh, tính bằng $10^8\,\sqrt{\text{Hz}}$, của 21 nguyên tố [@moseley1914, Table I]. Đường xanh lam là đường thẳng khớp nhất với mười bốn điểm đầu.
@@ -51,7 +51,7 @@ Hai số $\nu_1 = \qty{2.459e15}{Hz}$ và $\sigma = 0{,}963$ là như nhau cho m
 
 Định luật có giới hạn của nó. Từ yttrium trở đi, các điểm nhích lên trên đường thẳng một chút. Với bạc, ở vị trí 47, đường thẳng cho 47,6. Moseley cũng thấy điều này, và ông không giấu.
 
-Đảo định luật lại, và một vạch tia X nói cho bạn biết vị trí của một nguyên tố. Với cobalt nó cho 27,00, với nickel 28,05. Vậy cobalt đứng trước, đúng như các nhà hoá học đã nói, và khối lượng là thứ không nên dùng để đếm. @fig:nuc-weight-order-fails cho thấy hai cách xếp cùng sáu điểm ấy thành hàng.
+Dùng định luật theo chiều ngược lại, một vạch tia X cho bạn biết vị trí của một nguyên tố. Với cobalt nó cho 27,00, với nickel 28,05. Vậy cobalt đứng trước, đúng như các nhà hoá học đã nói, và khối lượng là thứ không nên dùng để đếm. @fig:nuc-weight-order-fails cho thấy hai cách xếp cùng sáu điểm ấy thành hàng.
 
 ::: figure fig:nuc-weight-order-fails {fig=p1-04-weight-order-fails width=1}
 Căn bậc hai của tần số, tính bằng $10^8\,\sqrt{\text{Hz}}$, của sáu kim loại. (a) Xếp theo nguyên tử khối dùng năm 1913, nickel quá cao còn cobalt quá thấp. (b) Xếp theo vị trí trong hàng, mọi điểm nằm trên một đường thẳng.
@@ -84,7 +84,7 @@ $$ \lambda = \frac{\const{c}}{\qty{2.459e15}{Hz} \times (21 - \qty{0.963}{})^2} 
 
 Vậy có thể đi tìm một nguyên tố còn thiếu khi trong tay đã có các vạch của nó. Moseley viết rằng giữa nhôm và vàng còn "ba, và chỉ ba" nguyên tố chưa tìm ra: số 43, 61 và 75 [@moseley1914, p. 712]. Số 75, rhenium, được phát hiện nhờ các vạch tia X vào năm 1925 [@ciaaw2026].
 
-Nhưng ông đếm chưa đúng. Ông đã tin một báo cáo nói rằng thulium là hai nguyên tố, và cho nó hai chỗ 69 và 70. Thế là ytterbium và lutetium bị đẩy lên cao một chỗ, và lutetium ngồi vào chỗ 72. Thật ra chỗ 72 đang trống. Dirk Coster và George de Hevesy tìm thấy hafnium ở đó vào năm 1923 [@ciaaw2026]. Định luật thì tốt, chỉ có một mục trong danh sách là sai. Moseley không kịp sửa. Ông ngã xuống ở Dardanelles trong Chiến tranh thế giới thứ nhất [@nobel1924].
+Nhưng ông đếm chưa đúng. Ông đã tin một báo cáo nói rằng thulium là hai nguyên tố, và cho nó hai chỗ 69 và 70. Thế là ytterbium và lutetium bị đẩy lên cao một chỗ, và lutetium ngồi vào chỗ 72. Thật ra chỗ 72 đang trống. Dirk Coster và George de Hevesy tìm thấy hafnium ở đó vào năm 1923 [@ciaaw2026]. Định luật thì tốt, chỉ có một mục trong danh sách là sai. Moseley không kịp sửa. Ông tử trận ở Dardanelles trong Chiến tranh thế giới thứ nhất [@nobel1924].
 
 Lần này phải bỏ điều gì? Khối lượng phải nhường chỗ, nó không còn là con số nói một nguyên tử thuộc nguyên tố nào. Giờ thì một câu hỏi cũ trở lại, và còn khó hơn trước. Nếu $Z$ tăng từng bậc bằng nhau, sao khối lượng lại không như thế? Và sao cobalt, kém một điện tích, lại nặng hơn nickel?
 

@@ -27,7 +27,7 @@ Hãy nhìn @fig:mol-problem-which-mole. Thứ nào trong bốn thứ *không* ph
 :::
 
 ::: figure fig:mol-problem-which-mole {fig=p1-02-problem-which-mole width=1}
-Cho @exr:mol-which-mole. Bốn thứ, không vẽ theo cùng một tỉ lệ. Helium ở 25 °C và \qty{1}{bar}.
+Dùng cho @exr:mol-which-mole. Bốn thứ, không vẽ theo cùng một tỉ lệ. Helium ở 25 °C và \qty{1}{bar}.
 :::
 
 ::: exercise exr:mol-bags {level=1 kind=data}
@@ -35,7 +35,7 @@ Một đồng xu một euro nặng 7,52 g, một đồng hai euro nặng 8,50 g.
 :::
 
 ::: figure fig:mol-problem-bags {fig=p1-02-problem-bags width=1}
-Cho @exr:mol-bags. Bốn túi buộc kín trên bốn cái cân. Các khối lượng là tự đặt ra.
+Dùng cho @exr:mol-bags. Bốn túi buộc kín trên bốn cái cân. Các khối lượng là tự đặt ra.
 :::
 
 ::: exercise exr:mol-washing-soda {level=1 kind=computation}
@@ -53,7 +53,7 @@ Một viên sủi tan trong nước. @fig:mol-problem-tablet cho số chỉ củ
 :::
 
 ::: figure fig:mol-problem-tablet {fig=p1-02-problem-tablet width=1}
-Cho @exr:mol-fizz. (a) Cốc nước và viên sủi. (b) Vẫn cốc ấy khi đã hết sủi. Các khối lượng là tự đặt ra.
+Dùng cho @exr:mol-fizz. (a) Cốc nước và viên sủi. (b) Vẫn cốc ấy khi đã hết sủi. Các khối lượng là tự đặt ra.
 :::
 
 ::: exercise exr:mol-find-the-factor {level=2 kind=computation}
@@ -69,7 +69,7 @@ Ba cái hộp trong @fig:mol-problem-boxes to bằng nhau và có cùng nhiệt 
 :::
 
 ::: figure fig:mol-problem-boxes {fig=p1-02-problem-boxes width=1}
-Cho @exr:mol-three-boxes. (a) Nitơ. (b) Oxygen và hydrogen, hai khí không phản ứng với nhau khi không có tia lửa. (c) Carbon dioxide. Các phân tử vẽ to hơn thật rất nhiều.
+Dùng cho @exr:mol-three-boxes. (a) Nitơ. (b) Oxygen và hydrogen, hai khí không phản ứng với nhau khi không có tia lửa. (c) Carbon dioxide. Các phân tử vẽ to hơn thật rất nhiều.
 :::
 
 ::: exercise exr:mol-proust {level=2 kind=data}
@@ -81,7 +81,7 @@ Năm 1799, Joseph-Louis Proust viết rằng 100 pao đồng lần nào cũng ch
 :::
 
 ::: figure fig:mol-problem-proust {fig=p1-02-problem-proust width=1}
-Cho @exr:mol-proust. Những gì 100 pao đồng cho ra năm 1799 [@proust1799]. Phần màu đỏ, 25, là oxygen. $\ce{CO2}$ là phần còn thiếu để đủ 180.
+Dùng cho @exr:mol-proust. Những gì 100 pao đồng cho ra năm 1799 [@proust1799]. Phần màu đỏ, 25, là oxygen. $\ce{CO2}$ là phần còn thiếu để đủ 180.
 :::
 
 ::: exercise exr:mol-soup {level=2 kind=estimation}
@@ -113,7 +113,7 @@ trong đó $\rho$ là khối lượng riêng. Tính nó cho nước, với $\rho
 ## Cho một buổi tối dài
 
 ::: exercise exr:mol-three-causes {level=3 kind=data}
-Có người đã làm lần chạy của @ex:mol-battery với cùng số đọc của đồng hồ đo và đồng hồ bấm giờ, nhưng trong ống có 5,4 mL. Số hạt trong một mol ra quá nhỏ.
+Có người đã làm lại lần đo của @ex:mol-battery với cùng số chỉ của đồng hồ đo và đồng hồ bấm giờ, nhưng trong ống có 5,4 mL. Số hạt trong một mol ra quá nhỏ.
 
 1. Hãy tính nó. Nó lệch bao nhiêu phần trăm, và gấp mấy lần mức 3,3 phần trăm của bảng kê?
 2. Nêu ba nguyên nhân đẩy về phía này, và một sai sót quen thuộc đẩy về phía kia.
@@ -128,13 +128,13 @@ Hãy rải đều một mol hạt gạo lên toàn bộ Trái Đất, cả đấ
 Đây là một cách tìm số hạt trong một mol mà không cần chất khí nào. Ta chỉ làm trên giấy. Trong @fig:mol-problem-silver, một đồng xu bằng bạc nguyên chất treo trong dung dịch có ion bạc. Pin kéo electron ra khỏi đồng xu. Cứ một electron thì một nguyên tử rời đồng xu ở dạng $\ce{Ag+}$, và ở tấm bạc bên kia một ion khác trở thành nguyên tử. Dòng điện là 100 mA trong 3600 s, và đồng xu mất 0,401 g. Các con số là tự đặt ra.
 
 1. Tính $N_\mathrm{A}$.
-2. Đồng hồ đo có thể sai 2 phần trăm, đồng hồ bấm giờ sai 2 s, và mỗi lần trong hai lần cân sai 0,001 g. Hãy lập bảng kê sai số. Bạn sẽ cải thiện số đọc nào trước?
+2. Đồng hồ đo có thể sai 2 phần trăm, đồng hồ bấm giờ sai 2 s, và mỗi lần trong hai lần cân sai 0,001 g. Hãy lập bảng kê sai số. Bạn sẽ cải thiện số đo nào trước?
 3. Vì sao *tấm bạc* cho thêm một câu trả lời nữa mà không tốn gì? Khi hai câu trả lời không khớp, bạn biết được điều gì?
 4. Phần lớn đồng xu bạc có pha một ít đồng, và mỗi nguyên tử đồng khi rời đi để lại hai electron. Khi đó kết quả quá lớn hay quá nhỏ?
 :::
 
 ::: figure fig:mol-problem-silver {fig=p1-02-problem-silver width=1}
-Cho @exr:mol-silver-coin. Hình vẽ cho một phép tính trên giấy, không phải bản hướng dẫn thí nghiệm. Muối bạc thường dùng làm bỏng da và hại mắt [@pubchem2026].
+Dùng cho @exr:mol-silver-coin. Hình vẽ cho một phép tính trên giấy, không phải bản hướng dẫn thí nghiệm. Muối bạc thường dùng làm bỏng da và hại mắt [@pubchem2026].
 :::
 
 ::: exercise exr:mol-how-well-hydrogen {level=3 kind=data}

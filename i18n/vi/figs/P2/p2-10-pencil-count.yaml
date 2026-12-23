@@ -1,0 +1,6 @@
+"$\\text{time}\\;(\\mathrm{\\text{min}})$": "$\\text{phút}$"
+"$\\text{ions in the water}$": "$\\text{số ion trong nước}$"
+"$\\text{ions in each minute}$": "$\\text{số ion mỗi phút}$"
+"leave": "rời đi"
+"come back": "quay về"
+"Two graphs against the time in minutes, from 0 to 50. Left: the ions in the water rise from 0, fast at first, and come near to a dashed line at 100. Right: the ions that leave are a flat line at 10 in a minute; those that come back rise from 0 to nearly 10.": "Hai đồ thị theo thời gian tính bằng phút, từ 0 đến 50. Bên trái: số ion trong nước tăng từ 0, lúc đầu nhanh, rồi tiến gần đến một đường đứt nét ở 100. Bên phải: số ion rời đi là một đường nằm ngang ở 10 mỗi phút; số ion quay về tăng từ 0 đến gần 10."

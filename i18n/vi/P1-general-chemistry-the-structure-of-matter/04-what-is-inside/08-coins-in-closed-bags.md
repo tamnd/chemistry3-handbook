@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình nhỏ. Chưa ai cân những cái túi này cho cuốn sách, nên mọi số đọc trên cân in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình nhỏ. Chưa ai cân những cái túi này cho cuốn sách, nên mọi số chỉ của cân in ở đây đều là số mô phỏng.
 
 ## Câu hỏi {#sec:nuc-lab-bags-question}
 
@@ -32,20 +32,20 @@ Trên bàn này có hai vật nhỏ nguy hiểm với trẻ nhỏ: những đồ
 
 :::
 
-**Bạn của bạn làm, trong lúc bạn đợi ở ngoài.** @fig:nuc-lab-bags cho thấy từng túi được làm gì.
+**Người giấu làm, trong lúc bạn đợi ở ngoài.** Người giấu là người bạn cùng chơi. @fig:nuc-lab-bags cho thấy từng túi được làm gì.
 
 1. Viết lên mỗi túi một chữ cái, từ A đến E. Cân từng túi khi còn rỗng, rồi ghi khối lượng lên túi.
-2. Bỏ vào mỗi túi từ hai đến sáu đồng xu. Hai túi có thể có số đồng bằng nhau. Bạn tự quyết định, và có 20 đồng cho cả năm túi. Ghi các số ra một tờ giấy rồi giấu đi.
+2. Bỏ vào mỗi túi từ hai đến sáu đồng xu. Hai túi có thể có số đồng bằng nhau. Người giấu tự quyết định, và có 20 đồng cho cả năm túi. Ghi các số ra một tờ giấy rồi giấu đi.
 3. Gấp miệng túi hai lần để không ai nhìn vào được.
 
 **Bạn làm.**
 
 4. Cân từng túi. Không bóp và không lắc túi: ngón tay và đôi tai của bạn có thể đếm được. Trừ đi khối lượng của túi rỗng, rồi ghi khối lượng các đồng xu.
-5. Làm phần phân tích ở dưới. Nói to khối lượng của một đồng xu và năm con số. Chỉ khi ấy bạn của bạn mới đưa tờ giấy ra.
+5. Làm phần phân tích ở dưới. Nói to khối lượng của một đồng xu và năm con số. Chỉ khi ấy người giấu mới đưa tờ giấy ra.
 6. Mở các túi. Cân mười đồng xu một lượt rồi chia cho mười. Bạn đã sai bao nhiêu phần trăm?
 
 ::: figure fig:nuc-lab-bags {fig=p1-04-lab-bags width=1}
-Từng túi được làm gì. Bạn của bạn làm bước 1, bước 2 rồi gấp miệng túi, còn bạn cân cái túi đã đóng kín. Không có hai túi giấy nào nặng đúng bằng nhau, nên túi nào cũng được ghi khối lượng riêng của nó.
+Từng túi được làm gì. Người giấu làm bước 1, bước 2 rồi gấp miệng túi, còn bạn cân cái túi đã đóng kín. Không có hai túi giấy nào nặng đúng bằng nhau, nên túi nào cũng được ghi khối lượng riêng của nó.
 :::
 
 | Túi | Rỗng, g, mô phỏng | Đóng kín, g, mô phỏng | Đồng xu, g | Túi rỗng của bạn, g | Túi kín của bạn, g | Đồng xu của bạn, g |
@@ -73,7 +73,7 @@ Cái lược 3,76 g cũng khớp, với 10, 4, 12, 6 và 6 răng. Cái lược 1
 
 ## Đến lượt bạn giấu đồng xu {#sec:nuc-lab-bags-even}
 
-Bây giờ bạn giấu đồng xu, và một người khác phải tìm ra đơn vị. Từ bước 6, bạn của bạn đã biết khối lượng một đồng xu, nên trò này cần một người chưa có mặt lúc trước. Nếu ở nhà không còn ai khác, hãy chơi với chính người bạn ấy, nhưng lấy mười hai đồng xu của một loại khác mà chưa ai cân.
+Bây giờ bạn giấu đồng xu, và một người khác phải tìm ra đơn vị. Từ bước 6, người giấu lúc trước đã biết khối lượng một đồng xu, nên trò này cần một người chưa có mặt lúc trước. Nếu ở nhà không còn ai khác, hãy chơi với chính người ấy, nhưng lấy mười hai đồng xu của một loại khác mà chưa ai cân.
 
 Trước hết hãy đọc to khung an toàn. Rồi bỏ bốn đồng xu vào một túi, hai đồng vào túi khác và sáu đồng vào túi thứ ba, trong lúc người chơi mới đợi ở ngoài. Hãy nói rằng mọi đồng xu cùng một loại, và đừng nói các con số của bạn có gì đặc biệt. Cuối buổi, hãy đếm cả những đồng xu này.
 
@@ -89,7 +89,7 @@ Bạn đạt mục tiêu khi có hai thứ: một khối lượng sai không đ�
 
 ## Điều bạn thấy, điều ở bên trong, điều kí hiệu nói {#sec:nuc-lab-bags-three}
 
-**Bạn thấy:** những túi kín và năm con số trên cân. Không túi nào nói cho bạn rằng bên trong là những thứ rời từng cái một.
+**Bạn thấy:** những túi kín và năm con số trên cân. Không túi nào nói cho bạn rằng bên trong là những vật rời nhau, đếm được từng cái.
 
 **Bên trong:** những đồng xu riêng rẽ, đồng nào cũng gần giống nhau. Khối lượng của chúng tản mát chừng nửa phần trăm.
 
@@ -102,11 +102,11 @@ Có một điểm mà đồng xu thua electron. Đồng xu mòn nhẹ hơn đồ
 Chưa có bạn đọc nào gửi kết quả. Đây là những nguyên nhân mà chúng tôi nghĩ có thể gặp.
 
 - **Hiệu nào cũng khác nhau.** Trong túi có hai loại đồng xu, hoặc các túi rỗng bị ghi nhầm chữ cái. Hãy cân lại một túi rỗng.
-- **Đơn vị gấp hai hay ba lần khối lượng một đồng xu.** Tình cờ mọi con số của bạn đều chia hết cho 2 hoặc cho 3. Hãy nhờ bạn của bạn làm thêm một túi.
+- **Đơn vị gấp hai hay ba lần khối lượng một đồng xu.** Tình cờ mọi con số của bạn đều chia hết cho 2 hoặc cho 3. Hãy nhờ người giấu làm thêm một túi.
 - **Bạn tìm ra một đơn vị nhỏ hơn đồng xu nhiều.** Khi các bậc nhỏ, khối lượng nào cũng gần một bậc nào đó. Hãy trở lại với đơn vị lớn nhất còn khớp với cả năm túi.
 
 ## Thay đổi một điều
 
-- Làm tròn cả mười số đọc trong bảng của chúng tôi đến gam, như một cái cân nhà bếp rẻ tiền sẽ hiện ra. Thử hai hiệu nhỏ nhất làm đơn vị, rồi thử cả vài đơn vị ở giữa chúng. Đơn vị tìm được có còn đúng trong vòng 1 phần trăm không?
+- Làm tròn cả mười số chỉ trong bảng của chúng tôi đến gam, như một cái cân nhà bếp rẻ tiền sẽ hiện ra. Thử hai hiệu nhỏ nhất làm đơn vị, rồi thử cả vài đơn vị ở giữa chúng. Đơn vị tìm được có còn đúng trong vòng 1 phần trăm không?
 - Đừng trừ khối lượng của túi rỗng. Các hiệu sẽ sai ra sao, còn các thương thì sai ra sao?
-- Nhờ bạn của bạn dùng hai loại đồng xu, mỗi túi chỉ một loại. Làm sao bạn nhận ra điều đó?
+- Nhờ người giấu dùng hai loại đồng xu, mỗi túi chỉ một loại. Làm sao bạn nhận ra điều đó?

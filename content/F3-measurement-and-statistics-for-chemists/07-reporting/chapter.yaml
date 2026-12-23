@@ -1,5 +1,5 @@
 title: Reporting
-budget: 44
+budget: 48   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [significant-digits, coverage-factor, confidence-interval]
 figures: [f3-07-opening, f3-07-one-digit-or-two, f3-07-cost-of-rounding, f3-07-digits-in-grey, f3-07-school-rule-fails, f3-07-four-meanings, f3-07-back-to-u, f3-07-same-number, f3-07-hundred-intervals, f3-07-two-readings, f3-07-chance-to-bracket, f3-07-fat-tails, f3-07-factor-of-student, f3-07-width-of-the-range, f3-07-three-views-interval, f3-07-round-early, f3-07-rounded-to-steps, f3-07-bad-table, f3-07-good-table, f3-07-constants-by-digits, f3-07-bars-that-say-nothing, f3-07-bars-overlap, f3-07-close-to-nothing, f3-07-three-ways-to-hide-it, f3-07-mean-of-hidden-zeros, f3-07-sentence, f3-07-impossible-range, f3-07-two-ranges, f3-07-shake-the-inputs, f3-07-problem-name-the-bar, f3-07-problem-repair-table, f3-07-cover-of-two-u, f3-07-problem-draw-the-crowd, f3-07-problem-letter, f3-07-problem-ten-wells, f3-07-lab-scales, f3-07-lab-tea-bags, f3-07-summary-map, f3-07-one-more, f3-07-probable-error, f3-07-cost-of-many, f3-07-columns-from-zero, f3-07-gap-with-a-bar]
 sims: []

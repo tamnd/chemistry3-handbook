@@ -9,7 +9,7 @@ reviewed_by: ""
 Trong @fig:nuc-summary-three-views có ba khung hình về cùng một chất khí. Hãy bắt đầu từ khung bên phải. Bạn có nói được cái phổ nhỏ ấy suy ra từ mười sáu phân tử như thế nào không, và vì sao mắt bạn chỉ thấy một chất khí màu vàng lục duy nhất?
 
 ::: figure fig:nuc-summary-three-views {fig=p1-04-summary-three-views width=1}
-Khí chlorine, các phân tử của nó, và điều các dụng cụ nói. Trong (b), chín phân tử có hai nguyên tử nhẹ, sáu phân tử có mỗi loại một, và một phân tử có hai nguyên tử nặng. Đó là điều mà các phần cho ra với mười sáu phân tử.
+Khí chlorine, các phân tử của nó, và điều các dụng cụ nói. Trong (b), chín phân tử có hai nguyên tử nhẹ, sáu phân tử có mỗi loại một, và một phân tử có hai nguyên tử nặng. Phần của hai đồng vị cho đúng những con số ấy khi có mười sáu phân tử.
 :::
 
 **Người ta đã đo được gì.** Năm thí nghiệm, mỗi thí nghiệm một con số, và lần nào cũng phải bỏ đi một điều gì đó. Chúng nằm trong @fig:nuc-evidence-table. Hãy lấy tay che cột bên phải rồi tự điền vào.

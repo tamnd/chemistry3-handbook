@@ -1,0 +1,61 @@
+# O1, chapter 11. Beta-carotene that turns: the forty carbon atoms without the hydrogen atoms. The places are those of
+# structures/beta-carotene.yaml, a calculated shape. The row runs from the double bond in one ring to the double bond in the other one.
+# The still picture is figs/O1/o1-11-carotene-turn.py.
+uses: space
+inputs:
+  - key: row
+    label: {en: "Show: 0 all alike, 1 the row marked", vi: "Hiện: 0 như nhau, 1 đánh dấu dãy"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: shown
+    label: {en: "Carbon atoms marked", vi: "Số nguyên tử carbon được đánh dấu"}
+    unit: ""
+    digits: 0
+  - key: double
+    label: {en: "Double bonds in the row", vi: "Số liên kết đôi trong dãy"}
+    unit: ""
+    digits: 0
+  - key: seen
+    label: {en: "Length of the row as you see it", vi: "Độ dài của dãy khi nhìn từ phía này"}
+    unit: "Å"
+    digits: 1
+say:
+  front:
+    en: "You see the chain from its flat side. Tilt it by 90° to look at the edge."
+    vi: "Bạn đang nhìn mặt phẳng của mạch. Hãy nghiêng 90° để nhìn từ cạnh."
+  edge:
+    en: "From the edge the chain is thin, and only the rings stand out of it."
+    vi: "Nhìn từ cạnh thì mạch rất mỏng, chỉ có hai vòng nhô ra."
+  row:
+    en: "The row has 22 carbon atoms and 11 double bonds. The first and the last one sit in the rings."
+    vi: "Dãy có 22 nguyên tử carbon và 11 liên kết đôi. Liên kết đầu và liên kết cuối nằm trong hai vòng."
+  end:
+    en: "You look along the rod. From here one ring hides the other one."
+    vi: "Bạn nhìn dọc theo thanh. Từ phía này, vòng này che vòng kia."
+  turning:
+    en: "Turn it slowly. Which part stays flat, and which part does not?"
+    vi: "Hãy xoay chậm. Phần nào vẫn phẳng, và phần nào không?"
+# By hand: the ends of the row are at (11.863, 0.796, -1.177) and (-11.863, -0.797, -1.177). From the front the row is
+# the root of 23.726^2 + 1.593^2 = 23.779 long, and from the edge (tilt 90) 23.726.
+checks:
+  - in: {row: 0, turn: 0, tilt: 0}
+    out: {shown: 0, double: 11, seen: 23.779418096328598, say: front}
+  - in: {row: 0, turn: 0, tilt: 90}
+    out: {double: 11, seen: 23.726, say: edge}
+  - in: {row: 1, turn: 0, tilt: 0}
+    out: {shown: 22, double: 11, say: row}

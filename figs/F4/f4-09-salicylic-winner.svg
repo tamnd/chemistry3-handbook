@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f4-09-salicylic-winner from figs/F4/f4-09-salicylic-winner.py, function salicylic_winner; fig:grp-salicylic -->
-<metadata id="m3-figure">{"name": "f4-09-salicylic-winner", "source": "figs/F4/f4-09-salicylic-winner.py", "function": "salicylic_winner", "labels": ["fig:grp-salicylic"], "sha256": "97555f38fea6bbd916d9b53038b7b56ce85f77cad6d673adeccde79e1ae2ea58", "kind": "drawing", "alt": "Salicylic acid twice. On the left the ring is numbered from the carbon with the acid group, the OH is at carbon 2, and the name 2-hydroxybenzoic acid has a hook. On the right the ring is numbered from the carbon with the OH, as if the OH had won, and the name 2-carboxyphenol has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-salicylic-winner", "source": "figs/F4/f4-09-salicylic-winner.py", "function": "salicylic_winner", "labels": ["fig:grp-salicylic"], "sha256": "658e3d179c69056d7b0c152986be933da47f39b512dd351cdf9eb4f4b8b1466d", "kind": "drawing", "alt": "Salicylic acid twice. On the left the ring is numbered from the carbon with the acid group, the OH is at carbon 2, and the name 2-hydroxybenzoic acid has a hook. On the right the ring is numbered from the carbon with the OH, as if the OH had won, and the name 2-carboxyphenol has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

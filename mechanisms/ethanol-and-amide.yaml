@@ -1,0 +1,11 @@
+# The lone pair of the amide ion takes the proton of the OH, and the pair of the O-H bond stays with oxygen.
+id: ethanol-and-amide
+name: the amide ion takes the proton of ethanol
+states:
+  - smiles: "[N-:1]([H:2])[H:3].[H:4][O:5][CH2:6][CH3:7]"
+    xy: {1: [0, 0], 2: [-0.5, 0.866], 3: [-0.5, -0.866], 4: [1.7, 0], 5: [2.7, 0], 6: [3.2, 0.866], 7: [4.2, 0.866]}
+    arrows:
+      - {from: 1, to: 1-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[N:1]([H:2])([H:3])[H:4].[O-:5][CH2:6][CH3:7]"
+    xy: {1: [0, 0], 2: [-0.5, 0.866], 3: [-0.5, -0.866], 4: [1, 0], 5: [2.5, 0], 6: [3.0, 0.866], 7: [4.0, 0.866]}

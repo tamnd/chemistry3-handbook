@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f4-07-pair-tour from figs/F4/f4-07-pair-tour.py, function pair_tour; fig:arr-pair-tour -->
-<metadata id="m3-figure">{"name": "f4-07-pair-tour", "source": "figs/F4/f4-07-pair-tour.py", "function": "pair_tour", "labels": ["fig:arr-pair-tour"], "sha256": "496d775b09bb3ffcbdc9c86b66c28abb1a71259adec2e475798f0cd30d9670b1", "kind": "structure", "alt": "A Lewis structure of acetic acid with all its pairs. Three rings: X"}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-pair-tour", "source": "figs/F4/f4-07-pair-tour.py", "function": "pair_tour", "labels": ["fig:arr-pair-tour"], "sha256": "a11e8db459745a17101528e6a132e4652783cf89d1ed769f278ec6ea00618e76", "kind": "structure", "alt": "A Lewis structure of acetic acid with all its pairs. Three places are marked: a lone pair of an oxygen atom, held by one atom; the second line of C=O, shared by two atoms; and the single line O-H, shared by two atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure o1-08-which-end-is-poor from figs/O1/o1-08-which-end-is-poor.py, function poor_end; fig:sub-poor-end -->
-<metadata id="m3-figure">{"name": "o1-08-which-end-is-poor", "source": "figs/O1/o1-08-which-end-is-poor.py", "function": "poor_end", "labels": ["fig:sub-poor-end"], "sha256": "1dffa665770d65294bf50abf044c1a1ed5c5999a1efc1a4ecd0f026bab9138c1", "kind": "drawing", "alt": "A model of chloromethane with its skin coloured by charge. The end with chlorine, on the right, is red with a minus sign. The end with carbon and the hydrogen atoms, on the left, is blue with a plus sign. A negative ion on the left has an arrow toward the molecule, and a negative ion on the right has an arrow away from it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-which-end-is-poor", "source": "figs/O1/o1-08-which-end-is-poor.py", "function": "poor_end", "labels": ["fig:sub-poor-end"], "sha256": "7e80bd2f3003c9819a9bab6feabe6c943fa9afed33c934aa67c1fb102a11b030", "kind": "drawing", "alt": "A model of chloromethane with its skin coloured by charge. The end with chlorine, on the right, is red with a minus sign. The end with carbon and the hydrogen atoms, on the left, is blue with a plus sign. A negative ion on the left has an arrow toward the molecule, and a negative ion on the right has an arrow away from it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

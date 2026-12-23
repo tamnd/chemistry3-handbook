@@ -1,0 +1,13 @@
+# The worse plan for 2-methoxy-2-methylpropane: methoxide takes a proton from a neighbour carbon atom, a double bond forms, and
+# the bromide ion leaves in the same step.
+id: methoxide-and-tertiary-bromide
+name: the methoxide ion and 2-bromo-2-methylpropane
+states:
+  - smiles: "[CH3:1][O-:2].[H:3][CH2:4][C:5]([CH3:6])([CH3:7])[Br:8]"
+    xy: {1: [-1.0, 0], 2: [0, 0], 3: [1.7, 0], 4: [2.6, 0], 5: [3.2, 0.95], 6: [2.3, 1.55], 7: [3.75, 1.85], 8: [4.3, 0.55]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-8, to: 8}
+  - smiles: "[CH3:1][O:2][H:3].[CH2:4]=[C:5]([CH3:6])[CH3:7].[Br-:8]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0.6, 0.8], 4: [2.0, 0], 5: [3.0, 0], 6: [3.5, 0.866], 7: [3.5, -0.866], 8: [4.9, 0]}

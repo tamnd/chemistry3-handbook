@@ -12,7 +12,7 @@ Khung bỏ bớt nhiều thứ, và nó còn thêm vào vài thứ không có th
 2. Khung A và khung D trong @fig:ske-problem-same trông khác nhau, nên chúng cần hai cái lọ.
 3. Các góc trong hình vẽ là 120°, nên trong phân tử chúng cũng là 120°.
 
-Cả ba đều sai. Còn một khung hiểu lầm thứ tư, về hai hình vẽ của benzene, nằm ở @sec:ske-benzene.
+Cả ba đều sai. Còn một điều hiểu lầm thứ tư, về hai hình vẽ của benzene, nằm ở @sec:ske-benzene.
 
 ::: misconception mis:ske-no-hydrogens (Không vẽ thì không có)
 *"Trong hình không có H, vậy trong phân tử không có hydrogen."*

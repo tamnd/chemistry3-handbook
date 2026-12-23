@@ -1,0 +1,56 @@
+# O1, chapter 12. Five molecules. The reader sets an energy, and every bond that costs no more than that lights up.
+# The still picture is figs/O1/o1-12-weakest-bond-finder.py.
+inputs:
+  - key: pick
+    label: {en: "1 ethane, 2 propane, 3 2-methylpropane, 4 propene, 5 toluene", vi: "1 ethane, 2 propane, 3 2-methylpropane, 4 propene, 5 toluene"}
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+  - key: energy
+    label: {en: "Energy for one bond", vi: "Năng lượng cho một liên kết"}
+    unit: "kJ/mol"
+    min: 360
+    max: 480
+    step: 1
+    start: 360
+readout:
+  - key: weakest
+    label: {en: "The weakest bond costs, kJ/mol", vi: "Liên kết yếu nhất tốn, kJ/mol"}
+    digits: 0
+  - key: open
+    label: {en: "Bonds that this energy can break", vi: "Số liên kết mà năng lượng này phá được"}
+    digits: 0
+say:
+  none:
+    en: "This is not enough for any bond. Move the energy up, and see which bond lights up first."
+    vi: "Chừng này chưa đủ cho liên kết nào. Hãy tăng năng lượng và xem liên kết nào sáng lên trước."
+  chain:
+    en: "The chain breaks first. Every C−H bond of this molecule still holds."
+    vi: "Mạch carbon đứt trước. Mọi liên kết C−H của phân tử này vẫn còn nguyên."
+  hydrogen:
+    en: "The hydrogen atoms beside the double bond or beside the ring go first. The chain still holds."
+    vi: "Các nguyên tử hydrogen ở cạnh liên kết đôi hoặc cạnh vòng rời đi trước. Mạch carbon vẫn còn nguyên."
+  both:
+    en: "Now there is enough for bonds of both kinds."
+    vi: "Bây giờ đủ cho cả hai loại liên kết."
+  strong:
+    en: "Now there is enough for bonds of both kinds. The double bond and the ring bonds have no number here, for they cost much more."
+    vi: "Bây giờ đủ cho cả hai loại liên kết. Liên kết đôi và liên kết trong vòng không ghi số, vì chúng tốn nhiều hơn hẳn."
+# By hand from Tables 1 and 2 of Blanksby and Ellison (2003), times 4.184. Ethane: one C-C at 377, six C-H at 423. Propane: two C-C at 372,
+# two C-H at 413, six at 423. 2-Methylpropane: three C-C at 371, one C-H at 404, nine at 423. Propene: three C-H at 372, C-C 424, three
+# C-H at 463. Toluene: three C-H at 376, C-C 433, five C-H at 472.
+# The numbers for the hydrogens on the double bond (463) and on the ring (472) are those of ethene and benzene.
+checks:
+  - in: {pick: 1, energy: 400}
+    out: {weakest: 377, open: 1, say: chain}
+  - in: {pick: 2, energy: 413}
+    out: {weakest: 372, open: 4, say: both}
+  - in: {pick: 3, energy: 370}
+    out: {weakest: 371, open: 0, say: none}
+  - in: {pick: 3, energy: 423}
+    out: {weakest: 371, open: 13, say: both}
+  - in: {pick: 4, energy: 400}
+    out: {weakest: 372, open: 3, say: hydrogen}
+  - in: {pick: 5, energy: 480}
+    out: {weakest: 376, open: 9, say: strong}

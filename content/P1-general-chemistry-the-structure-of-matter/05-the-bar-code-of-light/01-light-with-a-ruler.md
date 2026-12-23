@@ -36,7 +36,7 @@ You may own such a row of lines. If you hold it into the light, use a lamp and n
 A lamp stands behind a card with a slit. Its light falls straight on a disc that is 500 mm from the card. Where on the card do the red line and the blue green line of hydrogen appear? See @fig:lin-disc-on-the-wall.
 
 For the red line, with $\lambda = \qty{656.28}{nm}$ and $d = \qty{1600}{nm}$,
-$$ \sin\theta = \frac{\lambda}{d} = \frac{656.28}{1600} = 0.4102, \qquad \theta = 24.2^\circ. $$
+$$ \sin\theta = \frac{\lambda}{d} = \frac{\qty{656.28}{}}{1600} = \qty{0.4102}{}, \qquad \theta = \qty{24.2}{}^\circ. $$
 The line stands at $500 \times \tan 24.2^\circ = 225$ mm from the slit. For the blue green line, with 486.13 nm, the angle is $17.7^\circ$ and the distance 159 mm.
 
 Turn it around. You measure 225 mm and 500 mm with a school ruler, and you know the wavelength of a colour. It is as good as your value for the tracks, a few parts in a hundred.

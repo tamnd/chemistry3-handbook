@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình. Chưa có ai làm nó, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này trên giấy và bằng một chương trình. Chưa có ai làm nó, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -24,7 +24,7 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 
 - **Mặc và đeo:** kính bảo hộ suốt buổi, và găng tay mỗi khi pha hoặc chạm vào dung dịch.
 - **Không có lửa.** Cửa sổ mở. Trong phòng không có nến, bếp ga hay thuốc lá nào đang cháy.
-- **Bốn giới hạn.** Một viên pin 9 V. Nhiều nhất 100 mA. Nhiều nhất 5 mL khí trong ống. Nhiều nhất 25 phút có dòng điện, tính chung cả hai lần chạy và phần khởi động. Chạm đến giới hạn nào trước thì tháo pin ngay lúc đó.
+- **Bốn giới hạn.** Một viên pin 9 V. Nhiều nhất 100 mA. Nhiều nhất 5 mL khí trong ống. Nhiều nhất 25 phút có dòng điện, tính chung cả hai lần đo và phần khởi động. Chạm đến giới hạn nào trước thì tháo pin ngay lúc đó.
 - **Chỉ cây bút chì âm đứng dưới ống.** Cây kia sinh ra oxygen. Hydrogen và oxygen trong cùng một ống có thể nổ. Cây bút chì dương luôn cách miệng ống ít nhất 5 cm, và khí của nó bay ra không khí (@fig:mol-lab-one-pencil).
 - **Đầu dưới của ống luôn luôn hở.** Trong suốt bài, pit-tông nằm ngoài vỏ ống tiêm. Miệng rộng của ống luôn để hở và chìm dưới nước. Như vậy khí đẩy được nước ra, và áp suất không tăng lên.
 - **Chỉ dùng soda giặt. Không bao giờ dùng muối ăn.** Nước muối có dòng điện chạy qua sinh ra chlorine (clo), thứ khí làm hại phổi. Nếu có muối rơi vào bát, hoặc nếu bạn ngửi thấy mùi bể bơi, hãy tháo pin, ra khỏi phòng và để không khí trong phòng thay hết. Sau đó mới đổ nước đi.
@@ -69,23 +69,23 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 9. Lỗ 10 A cho thấy 60 mA rất thô. Khi dòng điện đã dưới 100 mA, hãy tháo pin. Chuyển phích cắm của đồng hồ sang lỗ mA, chọn thang 200 mA, rồi nối pin lại.
 10. Để dòng điện chạy 5 phút. Khí bay ra không khí. Nước quanh bút chì B nhận lấy một ít hydrogen, nên lát nữa nó lấy của ống ít hơn.
 
-**Một lần chạy.**
+**Một lần đo.**
 
 11. Dịch miệng rộng của ống trùm lên bút chì B, và chỉ trùm lên bút chì B. Toàn bộ phần đầu nhọn màu đen phải nằm dưới miệng ống, vì khí chỉ thoát ra từ than chì. Khi không còn bọt nào nổi lên ở ngoài ống, hãy bấm giờ.
 12. Đọc dòng điện sau 15 s, rồi cứ 30 s đọc một lần. Dừng sau 10 phút, hoặc sớm hơn nếu khí đã đến 5 mL. Ghi thời gian.
 13. Tháo pin. Gõ nhẹ vào ống để những bọt bám trên thành nổi lên.
 14. Dịch ống lên xuống cho đến khi mực nước trong và ngoài bằng nhau. Đọc thể tích ở điểm thấp nhất của mặt cong. Nếu mực nước bên trong cao hơn 1 cm thì áp suất của khí thấp hơn không khí 0,1 kPa. Điều đó chỉ làm kết quả thay đổi 0,1 phần trăm.
 15. Nhấc ống lên bên cửa sổ đang mở và gỡ đất nặn ra. Hydrogen bay đi.
-16. Đổ đầy nước vào ống lần nữa và chạy lần thứ hai. Dừng khi dòng điện đã chạy tất cả 25 phút, kể cả khi ống chưa đầy.
+16. Đổ đầy nước vào ống lần nữa và đo lần thứ hai. Dừng khi dòng điện đã chạy tất cả 25 phút, kể cả khi ống chưa đầy.
 
-| Lần chạy | Thời gian, s | Dòng điện trung bình, mA | Thể tích, mL | Nước, °C | Không khí, kPa |
+| Lần đo | Thời gian, s | Dòng điện trung bình, mA | Thể tích, mL | Nước, °C | Không khí, kPa |
 | --- | --- | --- | --- | --- | --- |
 | 1 | | | | | |
 | 2 | | | | | |
 
 :::
 
-Một lần chạy mất bao lâu? Ở 25 °C và 100 kPa, để có 4,8 mL, chúng tôi tính ra 12,1 phút với 50 mA, 10,0 phút với 60 mA, 7,5 phút với 80 mA và 6,0 phút với 100 mA. Ở 50 mA thì 10 phút hết trước, lúc đó trong ống có 4,0 mL. Chừng ấy là đủ.
+Một lần đo mất bao lâu? Ở 25 °C và 100 kPa, để có 4,8 mL, chúng tôi tính ra 12,1 phút với 50 mA, 10,0 phút với 60 mA, 7,5 phút với 80 mA và 6,0 phút với 100 mA. Ở 50 mA thì 10 phút hết trước, lúc đó trong ống có 4,0 mL. Chừng ấy là đủ.
 
 ## Bạn thấy gì, bên trong có gì, kí hiệu nói gì
 
@@ -108,15 +108,15 @@ Bạn cần dòng điện trung bình $I$ tính bằng ampe, thời gian $t$ tí
 $$ V_\mathrm{dry} = V \times \frac{p - p_\mathrm{w}}{\qty{100}{kPa}} \times \frac{\qty{298}{K}}{T}, \qquad n = \frac{V_\mathrm{dry}}{V_\mathrm{m}}. $$ {#eq:mol-lab-dry}
 Chương 13 cho biết vì sao cả hai phép hiệu chỉnh chỉ là những tỉ số đơn giản.
 3. **Số hạt trong một mol.** Chia: $N_\mathrm{A} = N/n$.
-4. **Bảng kê sai số.** Viết ra mỗi số đọc của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần chạy mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm.
+4. **Bảng kê sai số.** Viết ra mỗi số đo của bạn có thể sai bao nhiêu, rồi cộng các bình phương như trong @eq:mol-budget. Với lần đo mà chúng tôi dự tính, thể tích góp 2,1 phần trăm, dòng điện 2,0, nhiệt độ 1,1, áp suất 1,0 và thời gian 0,3. Gộp lại được 3,3 phần trăm.
 
-Bạn đã đến đích khi có hai thứ: một giá trị từ 5,4 đến 6,6 lần $10^{23}$, và một bảng kê cho biết số đọc nào đang hạn chế bạn.
+Bạn đã đến đích khi có hai thứ: một giá trị từ 5,4 đến 6,6 lần $10^{23}$, và một bảng kê cho biết số đo nào đang hạn chế bạn.
 
 ## Không có đồng hồ đo? Mười gian bếp cho bạn
 
-Không có bộ đồ thì bạn vẫn phân tích được. Một chương trình đã tạo ra mười lần chạy này với các sai số trong bảng kê của chúng tôi. Chúng là số mô phỏng. Chưa có ai đọc chúng trên một cái bàn thật. Thể tích ở đây đã gồm cả đầu ống.
+Không có bộ đồ thì bạn vẫn phân tích được. Một chương trình đã tạo ra mười lần đo này với các sai số trong bảng kê của chúng tôi. Chúng là số mô phỏng. Chưa có ai đọc chúng trên một cái bàn thật. Thể tích ở đây đã gồm cả đầu ống.
 
-| Lần chạy | Dòng điện, mA | Thời gian, s | Thể tích, mL | Nước, °C | Không khí, kPa |
+| Lần đo | Dòng điện, mA | Thời gian, s | Thể tích, mL | Nước, °C | Không khí, kPa |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 75,1 | 479 | 4,5 | 21 | 100,0 |
 | 2 | 72,0 | 482 | 4,6 | 26 | 97,5 |
@@ -133,10 +133,10 @@ Không có bộ đồ thì bạn vẫn phân tích được. Một chương trì
 $$ V_\mathrm{dry} = \qty{4.5}{mL} \times \frac{\qty{100.0}{} - \qty{2.49}{}}{100} \times \frac{298}{294} = \qty{4.45}{mL}. $$
 Đó là $1{,}794\times10^{-4}$ mol, và thương là $6{,}26\times10^{23}$.
 
-Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ phân tán 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần chạy.
+Hãy làm hai lần khác, rồi so với @fig:mol-ten-runs. Mười kết quả của chúng tôi có trung bình $6{,}10\times10^{23}$ và độ tản mát 0,19, tức 3,1 phần trăm. Ba thanh không chạm tới giá trị thật. Chẳng có gì đáng ngại. Một thanh loại này vốn chỉ bắt trúng nó trong khoảng hai trên ba lần đo.
 
 ::: figure fig:mol-ten-runs {fig=p1-02-ten-runs width=1}
-Mười lần chạy mô phỏng và kết quả phân tích của từng lần. Thanh nào cũng rộng 3,3 phần trăm về mỗi phía. Đường nét đứt là con số trong bảng. Lần chạy của chính bạn sẽ vào hình này với số 11.
+Mười lần đo mô phỏng và kết quả phân tích của từng lần. Thanh nào cũng rộng 3,3 phần trăm về mỗi phía. Đường nét đứt là con số trong bảng. Lần đo của chính bạn sẽ vào hình này với số 11.
 :::
 
 ## Không thành công?

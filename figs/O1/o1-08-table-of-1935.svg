@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.66pt" height="162.27pt" viewBox="0 0 361.66 162.27">
 <!-- figure o1-08-table-of-1935 from figs/O1/o1-08-table-of-1935.py, function table_1935; fig:sub-table-1935 -->
-<metadata id="m3-figure">{"name": "o1-08-table-of-1935", "source": "figs/O1/o1-08-table-of-1935.py", "function": "table_1935", "labels": ["fig:sub-table-1935"], "sha256": "1c344634c469136aa5a082d21696cd57165dee09b2094aa621fec344522a5bdb", "kind": "drawing", "alt": "Two rows of points on one axis from 2 to 4. The first clock, new iodine, has five runs: 2.43, 3.04, 3.06, 3.15 and 3.32, with the mean 3.00 and a band of 0.25 on each side. The second clock, pairs, has three runs: 2.86, 2.88 and 2.89, with the mean 2.88 and a narrow band of 0.03. The second mean lies in the band of the first one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-table-of-1935", "source": "figs/O1/o1-08-table-of-1935.py", "function": "table_1935", "labels": ["fig:sub-table-1935"], "sha256": "6ee97501105debc4271f5ef728c03b1dc14a4afefafc1493b848954143941b07", "kind": "drawing", "alt": "Two rows of points on one axis from 2 to 4. The first clock, new iodine, has five runs: 2.43, 3.04, 3.06, 3.15 and 3.32, with the mean 3.00 and a band of 0.25 on each side. The second clock, pairs, has three runs: 2.86, 2.88 and 2.89, with the mean 2.88 and a narrow band of 0.03. The second mean lies in the band of the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

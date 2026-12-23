@@ -1,0 +1,13 @@
+id: 1-bromobut-2-ene
+name: (E)-1-bromobut-2-ene
+formula: C4H7Br
+charge: 0
+smiles: "C/C=C/CBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.732, -0.2]
+    - [-0.866, 0.3]
+    - [0, -0.2]
+    - [0.866, 0.3]
+    - [1.732, -0.2]

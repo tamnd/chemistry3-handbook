@@ -30,7 +30,7 @@ Hai câu trả lời của bạn nên là: cân lấy 58,44 g muối, và trong 
 
 Nhiều người nghĩ như vậy. Ở Ghana, người ta hỏi 300 học sinh rằng các em có thường coi mol là khối lượng không. Khoảng 31 phần trăm đồng ý, thêm 14 phần trăm không chắc [@adugyamfi2022]. Lí do rất gần. Trong bài toán nào bạn cũng đặt gam lên cân, và không bao giờ nhìn thấy số hạt.
 
-Hãy so hai nửa của @fig:mol-mole-or-mass. Bên trái, *số hạt* của cả ba bằng nhau, còn khối lượng đi từ một ngụm nước đến một túi đường. Bên phải, *khối lượng* bằng nhau, còn số hạt hơn kém nhau 19 lần. Ai lẫn hai nửa ấy với nhau sẽ cho rằng đường thắng ở cả hai bên.
+Hãy so hai nửa của @fig:mol-mole-or-mass. Bên trái, *số hạt* của cả ba bằng nhau, còn khối lượng thì từ một ngụm nước đến cả một túi đường. Bên phải, *khối lượng* bằng nhau, còn số hạt hơn kém nhau 19 lần. Ai lẫn hai nửa ấy với nhau sẽ cho rằng đường thắng ở cả hai bên.
 
 ::: figure fig:mol-mole-or-mass {fig=p1-02-mole-or-mass width=1}
 Nước, muối và đường. (a) Mỗi thứ một mol: số hạt bằng nhau, khối lượng khác nhau. (b) Mỗi thứ 100 g: khối lượng bằng nhau, số hạt khác nhau.

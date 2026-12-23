@@ -12,7 +12,7 @@ Bạn không đếm được nguyên tử bằng ngón tay. Bạn đếm đượ
 Ba cách đếm những thứ bạn không nhìn thấy. Trên: muối, theo khối lượng. Giữa: một chất khí ở 25 °C và \qty{1}{bar}, theo thể tích. Dưới: electron, theo dòng điện và thời gian. Các hạt không vẽ theo tỉ lệ.
 :::
 
-- *Đếm bằng cân.* Những vật giống nhau đếm được theo khối lượng: chia khối lượng của tất cả cho khối lượng của một cái. Muốn đếm $N$ vật thì phải biết khối lượng trung bình chính xác đến khoảng nửa phần của $N$ phần.
+- *Đếm bằng cân.* Những vật giống nhau đếm được theo khối lượng: chia khối lượng của tất cả cho khối lượng của một cái. Muốn đếm $N$ vật thì khối lượng trung bình chỉ được sai chừng một nửa của một phần $N$.
 - *Cùng một số đếm.* Hai đống có cùng số nguyên tử khi tỉ số khối lượng của chúng bằng tỉ số các nguyên tử khối. Bạn nói được điều này mà không cần biết con số.
 - *Mol.* Một mol là một số đếm, như một tá (@def:mol-mole). Nó biến khối lượng một nguyên tử tính bằng u thành đúng những chữ số ấy tính bằng gam.
 - *Nói rõ bạn đếm cái gì.* Một mol $\ce{O}$ nặng 16,00 g, một mol $\ce{O2}$ nặng 32,00 g.
@@ -21,7 +21,7 @@ Ba cách đếm những thứ bạn không nhìn thấy. Trên: muối, theo kh�
 - *Chất khí.* Ở cùng nhiệt độ và áp suất, những thể tích bằng nhau có số phân tử bằng nhau. Một mol chiếm 24,79 L ở 25 °C và \qty{1}{bar}.
 - *Electron.* Dòng điện nhân thời gian là điện tích, và điện tích chia cho $e$ là số electron. Hai electron làm ra một phân tử hydrogen. Vậy một viên pin và một cái ống đo được số hạt trong một mol, chính xác đến chừng 3 phần trăm.
 - *Tinh thể.* Một ô mạng silicon có tám nguyên tử. Cạnh ô mạng và khối lượng riêng cho số hạt trong một mol, và những phép đo tốt nhất cho đến tám chữ số.
-- *Sai số.* Cho mỗi số đọc một sai số, tìm xem nó làm kết quả xê dịch bao nhiêu, rồi cộng các bình phương. Phần lớn nhất cho biết bạn nên bỏ công vào đâu.
+- *Sai số.* Cho mỗi số đo một sai số, tìm xem nó làm kết quả xê dịch bao nhiêu, rồi cộng các bình phương. Phần lớn nhất cho biết bạn nên bỏ công vào đâu.
 - *Năm 2019.* Số hạt trong một mol bây giờ được ấn định bằng một thoả thuận. Thứ phải đo là khối lượng của một nguyên tử tính bằng gam.
 
 ## Các công thức và giới hạn của chúng

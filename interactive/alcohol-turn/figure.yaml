@@ -1,0 +1,50 @@
+# O1, chapter 13. Water, methanol and methoxymethane with the calculated charge on their skin. The charges are those of the force field MMFF94 (rdkit
+# 2026.09.3), which counts the hydrogen atoms on carbon as 0, and the places of the atoms are those of the records in structures/. The skin is at 1.2 times
+# the radius of each atom. The still picture is figs/O1/o1-13-alcohol-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the molecules, degrees", vi: "Xoay các phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: water
+    label: {en: "Clear blue on the skin that you see: water", vi: "Phần xanh rõ trên bề mặt nhìn thấy: nước"}
+    unit: "%"
+    digits: 0
+  - key: methanol
+    label: {en: "Methanol", vi: "Methanol"}
+    unit: "%"
+    digits: 0
+  - key: ether
+    label: {en: "Methoxymethane", vi: "Methoxymethane"}
+    unit: "%"
+    digits: 0
+say:
+  seen:
+    en: "The hydrogen atom of OH is in view, and it is the clear blue place of methanol."
+    vi: "Nhìn thấy nguyên tử hydrogen của nhóm OH: đó là chỗ xanh rõ của methanol."
+  hidden:
+    en: "From here you do not see the OH hydrogen atom of methanol. What is left looks like the ether."
+    vi: "Từ phía này không thấy nguyên tử hydrogen của nhóm OH trong methanol. Phần còn lại trông giống ether."
+  back:
+    en: "You look at the lone pairs. From here all three molecules look alike."
+    vi: "Bạn đang nhìn vào các cặp electron riêng. Từ phía này cả ba phân tử trông giống nhau."
+# The part of the visible skin with a potential above 0.05 e/angstrom, counted on a grid of 0.1 angstrom.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {water: 30.950446791226646, methanol: 9.77683315621679, ether: 0, say: seen}
+  - in: {turn: 90, tilt: 20}
+    out: {water: 23.020928116469516, methanol: 0, ether: 0, say: hidden}
+  - in: {turn: 0, tilt: 90}
+    out: {water: 2.657218777679362, methanol: 0.743281875357347, ether: 0, say: back}
+  - in: {turn: 180, tilt: -30}
+    out: {water: 51.16472545757072, methanol: 18.524416135881104, ether: 0, say: seen}
