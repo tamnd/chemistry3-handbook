@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-09-fat-stone-colour-germs from figs/E1/e1-09-fat-stone-colour-germs.py, function bathroom; fig:scl-bathroom -->
-<metadata id="m3-figure">{"name": "e1-09-fat-stone-colour-germs", "source": "figs/E1/e1-09-fat-stone-colour-germs.py", "function": "bathroom", "labels": ["fig:scl-bathroom"], "sha256": "48ba181156aa84e48725c69a984cc976ba1a0f44dd5f7e6687726ba2bd1dc54e", "kind": "drawing", "sidecar": "74c7e130c7a3e4478957c457bb0bdee27217b5af652df5d77ec9bfcb4af958ae", "alt": "A bathroom with a tub, a towel and a toilet. Number 1 is a pale crust at the tap of the tub, number 2 a brown band on the wall of the tub, number 3 a spot of colour on the towel, number 4 the handle of the toilet, where nothing is seen."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-fat-stone-colour-germs", "source": "figs/E1/e1-09-fat-stone-colour-germs.py", "function": "bathroom", "labels": ["fig:scl-bathroom"], "sha256": "48ba181156aa84e48725c69a984cc976ba1a0f44dd5f7e6687726ba2bd1dc54e", "kind": "drawing", "sidecar": "6d7f29140f984d0aeeee56467b24bec7501341fcb66a21444f49c2cd763bb82b", "alt": "A bathroom with a tub, a towel and a toilet. Number 1 is a pale crust at the tap of the tub, number 2 a brown band on the wall of the tub, number 3 a spot of colour on the towel, number 4 the handle of the toilet, where nothing is seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -127,20 +127,20 @@
 <use xlink:href="#glyph-0-1" x="80.871" y="114.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="85.808" y="114.423"/>
-<use xlink:href="#glyph-0-6" x="92.861" y="114.423"/>
-<use xlink:href="#glyph-0-7" x="97.334" y="114.423"/>
+<use xlink:href="#glyph-0-5" x="85.067" y="114.423"/>
+<use xlink:href="#glyph-0-6" x="92.12" y="114.423"/>
+<use xlink:href="#glyph-0-7" x="96.593" y="114.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="101.53" y="114.423"/>
-<use xlink:href="#glyph-0-9" x="105.905" y="114.423"/>
+<use xlink:href="#glyph-0-8" x="100.039" y="114.423"/>
+<use xlink:href="#glyph-0-9" x="104.414" y="114.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="112.217" y="114.423"/>
-<use xlink:href="#glyph-0-11" x="116.85" y="114.423"/>
-<use xlink:href="#glyph-0-12" x="121.653" y="114.423"/>
-<use xlink:href="#glyph-0-13" x="126.153" y="114.423"/>
-<use xlink:href="#glyph-0-14" x="130.992" y="114.423"/>
+<use xlink:href="#glyph-0-10" x="109.985" y="114.423"/>
+<use xlink:href="#glyph-0-11" x="114.618" y="114.423"/>
+<use xlink:href="#glyph-0-12" x="119.421" y="114.423"/>
+<use xlink:href="#glyph-0-13" x="123.921" y="114.423"/>
+<use xlink:href="#glyph-0-14" x="128.76" y="114.423"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="245.647" y="77.776"/>
