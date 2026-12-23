@@ -14,7 +14,7 @@ Three views of the blue liquid: what you would see, what the particles do, and h
 
 *First, the colour does not depend on the metal.* A thin solution of lithium, sodium, potassium or caesium has the same blue, and its spectrum has the same band [@chuev2007]. @fig:alm-same-blue shows it. What do the solutions have in common? The ammonia, and the electron. Ammonia has no colour.
 
-::: figure fig:alm-same-blue {fig=i1-05-same-blue-three-metals width=0.9}
+::: figure fig:alm-same-blue {fig=i1-05-same-blue-three-metals width=0.92}
 Three metals, three different ions, and one band of light that is swallowed. A drawing.
 :::
 

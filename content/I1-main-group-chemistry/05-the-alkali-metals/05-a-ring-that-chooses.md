@@ -90,7 +90,7 @@ Lithium has a second strength, the potential of −3.040 V from the beginning of
 
 The price is that lithium is rare in the places where we can get it. In 2024 the world produced about 240,000 tonnes, and 87 percent of the lithium goes into batteries [@usgslithium2025]. It comes from two sources (@fig:alm-brine). In Australia it is dug from hard rock. In Chile and Argentina salt water from under a desert stands in ponds until the sun has taken most of the water. The price jumped from 14,200 dollars for a tonne of the carbonate in 2021 to 71,100 in 2022, and in 2024 it was back at 14,000.
 
-::: figure fig:alm-brine {fig=i1-05-brine-and-rock width=0.8}
+::: figure fig:alm-brine {fig=i1-05-brine-and-rock width=0.92}
 Ponds in the Salar de Atacama in Chile, seen from a satellite on 4 November 2018. Picture: NASA Earth Observatory, Lauren Dauphin, public domain.
 :::
 

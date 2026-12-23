@@ -34,7 +34,7 @@ So one weak electron explains three trends at once. The atoms get larger, the gl
 
 Now read the last column. The first electron of sodium costs 496 kJ/mol and the second one 4562. @fig:alm-one-above-a-shell has both on one scale.
 
-::: figure fig:alm-one-above-a-shell {fig=i1-05-one-electron-above-a-shell width=0.9}
+::: figure fig:alm-one-above-a-shell {fig=i1-05-one-electron-above-a-shell width=0.92}
 The prices of two electrons, on one scale. The second one comes out of a full shell much closer to the nucleus.
 :::
 
