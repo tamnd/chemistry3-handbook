@@ -1,0 +1,11 @@
+key: libretextsirtable2026
+type: web
+title: "Infrared Spectroscopy Absorption Table"
+publisher: "LibreTexts, Chemistry"
+year: 2026
+url: "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Spectroscopic_Reference_Tables/Infrared_Spectroscopy_Absorption_Table"
+accessed: 2026-12-23
+open: true
+note: "Ranges of the bands: vinyl and phenyl esters 1770 to 1780, esters 1735 to 1750, unsaturated esters 1715 to 1730, primary amines two bands between 3300 and 3500. CC BY-NC-SA, and single values only are used. The year is the year of reading."
+uses:
+  A2/05: "The esters of a phenol, and N-H with two bands."

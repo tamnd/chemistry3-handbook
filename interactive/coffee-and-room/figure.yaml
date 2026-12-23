@@ -7,7 +7,7 @@ inputs:
     step: 1
     start: 80
   - key: room
-    label: {en: "Room, °C", vi: "Phòng, °C"}
+    label: {en: "Room, °C", vi: "Căn phòng, °C"}
     min: 5
     max: 35
     step: 1
@@ -17,7 +17,7 @@ readout:
     label: {en: "Entropy of the coffee, J/K", vi: "Entropy của cà phê, J/K"}
     digits: 1
   - key: room_
-    label: {en: "Entropy of the room, J/K", vi: "Entropy của phòng, J/K"}
+    label: {en: "Entropy of the room, J/K", vi: "Entropy của căn phòng, J/K"}
     digits: 1
   - key: sum
     label: {en: "Both together, J/K", vi: "Cả hai, J/K"}
@@ -25,13 +25,13 @@ readout:
 say:
   hot:
     en: "The coffee cools and loses entropy. The room gains more than that."
-    vi: "Cà phê nguội đi và mất entropy. Phòng nhận được nhiều hơn thế."
+    vi: "Cà phê nguội đi và mất entropy. Căn phòng nhận được nhiều hơn thế."
   rest:
     en: "Nothing happens, and the sum is zero. This is the lowest place of the curve."
     vi: "Không có gì xảy ra, và tổng bằng không. Đây là điểm thấp nhất của đường cong."
   cold:
     en: "Cold coffee gets warm. Now the room loses entropy, and the coffee gains more. Can you find a start with a sum below zero?"
-    vi: "Cà phê lạnh ấm lên. Bây giờ phòng mất entropy, và cà phê nhận nhiều hơn. Bạn có tìm được lúc đầu nào có tổng dưới không?"
+    vi: "Cà phê lạnh ấm lên. Bây giờ căn phòng mất entropy, và cà phê nhận nhiều hơn. Bạn có tìm được nhiệt độ lúc đầu nào cho tổng nhỏ hơn không?"
 # By hand: 1045 J/K times ln(293.15/353.15) is -194.59 J/K, and 62,700 J over 293.15 K are +213.88 J/K.
 checks:
   - in: {start: 80, room: 20}

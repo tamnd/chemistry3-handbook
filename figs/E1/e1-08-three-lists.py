@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 PACKS = (("FOR WHITE, 75 g", "box", "#0F6868", ("15 to 30 \\%: zeolites", "5 to 15 \\%: anionic", "surfactants, oxygen-", "based bleaching agents", "less than 5 \\%:", "non-ionic surfactants,",
                                               "polycarboxylates, soap", "Enzymes (protease,", "amylase, lipase,", "cellulase), optical", "brighteners, perfume")),
          ("COLOURS, 60 g", "bottle", "#B45309", ("5 to 15 \\%: anionic", "surfactants, non-ionic", "surfactants", "less than 5 \\%: soap,", "phosphonates", "Enzymes (protease,", "amylase), perfume,", "preservatives")),
-         ("WOOL, 50 g", "bottle", "#86198F", ("5 to 15 \\%: non-ionic", "surfactants", "less than 5 \\%: anionic", "surfactants, amphoteric", "surfactants", "Perfume, preservatives")))
+         ("WOOL, 50 g", "bottle", "#86198F", ("5 to 15 \\%: non-ionic", "surfactants", "less than 5 \\%:", "anionic surfactants,", "amphoteric surfactants", "Perfume, preservatives")))
 
 
 @figure("e1-08-three-lists", size=(FULL, 2.95), kind="drawing",

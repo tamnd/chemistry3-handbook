@@ -8,19 +8,19 @@ inputs:
     step: 20
     start: 20
   - key: half
-    label: {en: "Half-life (min)", vi: "Chu kì bán rã (min)"}
+    label: {en: "Half-life (min)", vi: "Chu kì bán rã (phút)"}
     min: 1
     max: 20
     step: 1
     start: 5
   - key: t
-    label: {en: "Time (min)", vi: "Thời gian (min)"}
+    label: {en: "Time (min)", vi: "Thời gian (phút)"}
     min: 0
     max: 20
     step: 0.5
     start: 5
   - key: run
-    label: {en: "Run", vi: "Lần chạy"}
+    label: {en: "Run", vi: "Lượt"}
     min: 1
     max: 20
     step: 1
@@ -31,7 +31,7 @@ readout:
     unit: ""
     digits: 0
   - key: rule
-    label: {en: "Half and half again gives", vi: "Quy tắc một nửa cho"}
+    label: {en: "Half and half again gives", vi: "Một nửa, rồi lại một nửa cho"}
     unit: ""
     digits: 1
   - key: gap
@@ -44,13 +44,13 @@ say:
     vi: "Lúc bắt đầu, mọi nguyên tử đều còn. Hãy cho thời gian chạy."
   few:
     en: "With few atoms the steps are rough. Change the run: other atoms go, at other times."
-    vi: "Với ít nguyên tử, các bậc rất thô. Hãy đổi lần chạy: các nguyên tử khác phân rã, vào lúc khác."
+    vi: "Với ít nguyên tử, các bậc rất thô. Hãy đổi lượt: các nguyên tử khác phân rã, vào lúc khác."
   some:
     en: "The steps are close to the line now. Change the run, and look at how much the gap changes."
-    vi: "Bây giờ các bậc đã gần đường cong. Hãy đổi lần chạy và xem độ lệch thay đổi bao nhiêu."
+    vi: "Bây giờ các bậc đã gần đường cong. Hãy đổi lượt và xem độ lệch thay đổi bao nhiêu."
   many:
     en: "With so many atoms every run looks the same. Each atom is still pure chance."
-    vi: "Với nhiều nguyên tử như vậy, lần chạy nào trông cũng giống nhau. Mỗi nguyên tử vẫn hoàn toàn ngẫu nhiên."
+    vi: "Với nhiều nguyên tử như vậy, lượt nào trông cũng giống nhau. Mỗi nguyên tử vẫn hoàn toàn ngẫu nhiên."
 # The counts were computed a second time in Python with the same generator. By hand: 20 atoms after one half-life, 10; 2000 atoms after
 # 10 minutes with a half-life of 5, 500.
 checks:

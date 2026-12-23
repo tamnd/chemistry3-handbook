@@ -13,7 +13,7 @@ The account of a flame that loses nothing. Cold gas comes in, hot gas goes out, 
 :::
 
 Look at the nitrogen. It does not burn, but it must be warmed too. In air there are 3.76 molecules of nitrogen for each molecule of oxygen (we count the argon with it). So the full equation is
-$$ \ce{CH4 + 2O2} + 7.52\,\ce{N2} \longrightarrow \ce{CO2 + 2H2O(g)} + 7.52\,\ce{N2}. $$
+$$ \ce{CH4 + 2O2} + \qty{7.52}{}\,\ce{N2} \longrightarrow \ce{CO2 + 2H2O(g)} + \qty{7.52}{}\,\ce{N2}. $$
 
 ::: example ex:tab-flame (The hottest methane flame, if nothing falls apart)
 *Inside the border:* the gas of one mole of methane with its air. *Across it:* no heat. The pressure stays, so $\Delta H = 0$ from cold gas to hot gas.

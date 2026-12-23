@@ -1,0 +1,13 @@
+key: usgsphone2016
+type: report
+authors: [U.S. Geological Survey]
+title: "A World of Minerals in Your Mobile Device"
+publisher: "U.S. Geological Survey"
+number: "General Information Product 167"
+year: 2016
+url: "https://pubs.usgs.gov/gip/0167/gip167.pdf"
+accessed: 2026-12-23
+open: true
+note: "A sheet of two pages with a drawing of a phone, the elements of its parts, and a map of the countries that led in producing them."
+uses:
+  I1/14: "Which elements a phone needs and in which part they sit."

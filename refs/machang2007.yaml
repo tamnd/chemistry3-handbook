@@ -1,0 +1,15 @@
+key: machang2007
+type: article
+authors: [Che Ma, Geoffrey Chang]
+title: "Retraction for Ma and Chang, Structure of the multidrug resistance efflux transporter EmrE from Escherichia coli"
+journal: Proceedings of the National Academy of Sciences
+volume: 104
+number: 9
+year: 2007
+pages: "3668"
+doi: 10.1073/pnas.0700711104
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1805606/
+open: true
+note: "The notice with which the authors withdrew their paper of 2004. A program of their own laboratory had changed the sign of the anomalous differences, and so the structure was reported in the wrong hand. We read the notice and not the paper of 2004."
+uses:
+  F5/02: "The second story of wrong numbers: two columns that changed places."

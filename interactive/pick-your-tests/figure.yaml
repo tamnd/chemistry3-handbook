@@ -1,0 +1,93 @@
+# F5, chapter 2. Nine tests against the eight copies of the hunt. The reader chooses the tests and sees which mistakes get through. The
+# crosses come from examples/F5/cmd/02-matrix. The still picture is figs/F5/f5-02-lamps.py (f5-02-pick-your-tests).
+inputs:
+  - key: a
+    label: {en: "Test H2O", vi: "Phép thử H2O"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Test NaCl", vi: "Phép thử NaCl"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: c
+    label: {en: "Test C12H22O11", vi: "Phép thử C12H22O11"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: d
+    label: {en: "Test Ca(OH)2", vi: "Phép thử Ca(OH)2"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: e
+    label: {en: "Test CH3COOH", vi: "Phép thử CH3COOH"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: f
+    label: {en: "Test CuSO4·5H2O", vi: "Phép thử CuSO4·5H2O"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: g
+    label: {en: "Test Al2(SO4)3", vi: "Phép thử Al2(SO4)3"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: h
+    label: {en: "Test Water", vi: "Phép thử Water"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: i
+    label: {en: "Test Ca(OH2", vi: "Phép thử Ca(OH2"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: tests
+    label: {en: "Tests chosen", vi: "Số phép thử đã chọn"}
+    unit: ""
+    digits: 0
+  - key: caught
+    label: {en: "Mistakes seen, of 8", vi: "Số lỗi bị phát hiện, trên 8"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "No lamp is red. All eight wrong copies pass."
+    vi: "Không đèn nào đỏ. Cả tám bản sai đều lọt qua."
+  some:
+    en: "{caught} of 8 mistakes turn a lamp red. Look at a column that says missed, and find the test that has a dot there."
+    vi: "{caught} trên 8 lỗi làm đèn đỏ. Hãy nhìn một cột ghi chữ lọt và tìm phép thử có dấu chấm ở đó."
+  best:
+    en: "All eight are seen, with {tests} tests. With these nine inputs it cannot be done with fewer."
+    vi: "Thấy đủ tám lỗi với {tests} phép thử. Với chín dữ liệu này thì không thể ít hơn."
+  all:
+    en: "All eight are seen, with {tests} tests. Take one out. Does something get through now?"
+    vi: "Thấy đủ tám lỗi với {tests} phép thử. Thử bỏ bớt một phép. Bây giờ có lỗi nào lọt không?"
+# By hand from the table of the text: H2O sees nothing, Ca(OH)2 sees 1, 3 and 4, Water sees 7.
+checks:
+  - in: {a: 1, b: 0, c: 0, d: 1, e: 0, f: 0, g: 0, h: 1, i: 0}
+    out: {tests: 3, caught: 4, say: some}
+  - in: {a: 1, b: 0, c: 0, d: 0, e: 0, f: 0, g: 0, h: 0, i: 0}
+    out: {tests: 1, caught: 0, say: none}
+  - in: {a: 0, b: 0, c: 1, d: 1, e: 1, f: 1, g: 0, h: 1, i: 1}
+    out: {tests: 6, caught: 8, say: best}
+  - in: {a: 0, b: 0, c: 1, d: 0, e: 1, f: 1, g: 1, h: 1, i: 1}
+    out: {tests: 6, caught: 8, say: best}
+  - in: {a: 1, b: 1, c: 1, d: 1, e: 1, f: 1, g: 1, h: 1, i: 1}
+    out: {tests: 9, caught: 8, say: all}
+  - in: {a: 0, b: 1, c: 0, d: 1, e: 0, f: 0, g: 1, h: 0, i: 0}
+    out: {tests: 3, caught: 3, say: some}

@@ -1,0 +1,56 @@
+# A2, chapter 4. The reader changes a carbonyl compound near the C=O and far from it, and sees which of the two moves the peak of the ion after
+# a McLafferty rearrangement. Whole numbers only, no heights. The still picture is figs/A2/a2-04-mclafferty-builder.py.
+inputs:
+  - key: beside
+    label: {en: "Beside the C=O: 1 H, 2 CH₃, 3 OCH₃, 4 C₂H₅", vi: "Cạnh nhóm C=O: 1 H, 2 CH₃, 3 OCH₃, 4 C₂H₅"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: two
+    label: {en: "CH₃ groups on carbon 2", vi: "Số nhóm CH₃ trên carbon 2"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: far
+    label: {en: "Carbon atoms behind carbon 4", vi: "Số nguyên tử carbon sau carbon 4"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: whole
+    label: {en: "The whole molecule", vi: "Cả phân tử"}
+    unit: "u"
+    digits: 0
+  - key: ion
+    label: {en: "The ion that stays", vi: "Ion ở lại"}
+    unit: "u"
+    digits: 0
+  - key: alkene
+    label: {en: "The alkene that leaves", vi: "Alkene rời đi"}
+    unit: "u"
+    digits: 0
+say:
+  short:
+    en: "The shortest chain that can do it. Carbon 4 is the end, and ethene leaves."
+    vi: "Mạch ngắn nhất làm được việc này. Carbon 4 là đầu mạch, và ethene rời đi."
+  far:
+    en: "The longer chain makes the alkene heavier. The peak of the ion does not move."
+    vi: "Mạch dài hơn làm alkene nặng hơn. Đỉnh của ion không dịch chuyển."
+  near:
+    en: "A CH₃ group on carbon 2 stays with the ion. Each one moves the peak up by 14."
+    vi: "Nhóm CH₃ trên carbon 2 ở lại với ion. Mỗi nhóm đẩy đỉnh lên thêm 14."
+# By hand: CH2=C(OH)- is 43, and H, CH3, OCH3 and C2H5 add 1, 15, 31 and 29. Hexanal: 44 + 56 = 100. Methyl butanoate: 74 + 28 = 102.
+checks:
+  - in: {beside: 1, two: 0, far: 2}
+    out: {whole: 100, ion: 44, alkene: 56, say: far}
+  - in: {beside: 1, two: 0, far: 0}
+    out: {whole: 72, ion: 44, alkene: 28, say: short}
+  - in: {beside: 3, two: 0, far: 0}
+    out: {whole: 102, ion: 74, alkene: 28, say: short}
+  - in: {beside: 1, two: 1, far: 0}
+    out: {whole: 86, ion: 58, alkene: 28, say: near}
+  - in: {beside: 4, two: 2, far: 4}
+    out: {whole: 184, ion: 100, alkene: 84, say: near}

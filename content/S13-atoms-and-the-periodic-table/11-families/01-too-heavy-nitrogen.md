@@ -14,11 +14,11 @@ An electric current makes the new gas glow. The colours of its light belong to n
 
 ::: example ex:fam-rayleigh (Does argon explain the 11 milligrams?)
 A paper of 1895 gives the means of all weighings: 2.3102 g for nitrogen from the air and 2.2990 g for nitrogen from chemicals [@rayleighramsay1895]. The difference is
-$$ 2.3102 - 2.2990 = 0.0112 $$
+$$ \qty{2.3102}{} - \qty{2.2990}{} = \qty{0.0112}{} $$
 in grams. That is $0.0112/2.2990 = 0.0049$, so 0.49 percent.
 
 Now foretell it. Dry air has 78.08 percent nitrogen and 0.93 percent argon [@noaa1976]. When only the oxygen is gone, argon makes up
-$$ \frac{0.93}{78.08 + 0.93} = 0.0118 $$
+$$ \frac{\qty{0.93}{}}{\qty{78.08}{} + \qty{0.93}{}} = \qty{0.0118}{} $$
 of the rest, or 1.18 percent. An argon atom has the mass 39.95 u and a nitrogen molecule 28.01 u. So argon is $39.95/28.01 = 1.426$ times as heavy. That is 0.426 times more. The mixture is heavier than pure nitrogen by $0.0118 \times 0.426 = 0.0050$, or 0.50 percent.
 
 Measured 0.49 and computed 0.50 percent: argon explains the two rows.
@@ -32,7 +32,7 @@ A hundred particles of dry air, in whole numbers. The air also has a little carb
 
 ::: example ex:fam-room (Argon in your room)
 A room has 50 m³ of air. How much of it is argon? The share is 0.934 percent, so
-$$ 50 \times 0.00934 = 0.467 $$
+$$ 50 \times \qty{0.00934}{} = \qty{0.467}{} $$
 in cubic metres. That is 467 litres, as much as three bathtubs.
 :::
 
