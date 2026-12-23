@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure a2-10-problem-ester-way-round from figs/A2/a2-10-problem-ester-way-round.py, function esters; fig:crs-ester -->
-<metadata id="m3-figure">{"name": "a2-10-problem-ester-way-round", "source": "figs/A2/a2-10-problem-ester-way-round.py", "function": "esters", "labels": ["fig:crs-ester"], "sha256": "cdbf55c03376ce60042794aaa23f452669dfce0d28c5435af166eb1109d3ba65", "kind": "structure", "alt": "Three cards with the skeletons of methyl propanoate, ethyl ethanoate and propyl methanoate."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-ester-way-round", "source": "figs/A2/a2-10-problem-ester-way-round.py", "function": "esters", "labels": ["fig:crs-ester"], "sha256": "ce7ecd67f757f167dc9fbeea19af8b2ae9f3679f7efb23d6d2a17a1c502debcd", "kind": "structure", "alt": "Three cards with the skeletons of methyl propanoate, ethyl ethanoate and propyl methanoate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

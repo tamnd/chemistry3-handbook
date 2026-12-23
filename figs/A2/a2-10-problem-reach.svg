@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure a2-10-problem-reach from figs/A2/a2-10-problem-reach.py, function reach; fig:crs-in-reach -->
-<metadata id="m3-figure">{"name": "a2-10-problem-reach", "source": "figs/A2/a2-10-problem-reach.py", "function": "reach", "labels": ["fig:crs-in-reach"], "sha256": "609df912408da9684da544b6c4713e828c6ccf78765f6467a5e0b7351e35cd9f", "kind": "structure", "alt": "The skeleton of 4-methylpentan-2-one with the numbers 1 to 6 at its carbon atoms: 1 is the CH3 beside the C=O, 2 the C=O, 3 the CH2, 4 the CH, and 5 and 6 are the two CH3 on it."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-reach", "source": "figs/A2/a2-10-problem-reach.py", "function": "reach", "labels": ["fig:crs-in-reach"], "sha256": "0f938c689311c59e9f94d10a876a1b86d87f505a2ad22ebd9317024e30405315", "kind": "structure", "alt": "The skeleton of 4-methylpentan-2-one with the numbers 1 to 6 at its carbon atoms: 1 is the CH3 beside the C=O, 2 the C=O, 3 the CH2, 4 the CH, and 5 and 6 are the two CH3 on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

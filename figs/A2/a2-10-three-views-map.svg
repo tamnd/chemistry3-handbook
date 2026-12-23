@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure a2-10-three-views-map from figs/A2/a2-10-three-views-map.py, function three; fig:crs-three-views -->
-<metadata id="m3-figure">{"name": "a2-10-three-views-map", "source": "figs/A2/a2-10-three-views-map.py", "function": "three", "labels": ["fig:crs-three-views"], "sha256": "1fb627395a952f343c7ec726e2b01b6bf04f0aea222793ca77b01ddeb47f1b33", "kind": "three-views", "alt": "Three frames. What the particles do: two carbon atoms with one hydrogen atom each, and a blue arrow from hydrogen to hydrogen along the three bonds between them. What you see: a map with a at 1.06 and b at 2.45 on the diagonal and one spot at 1.06/2.45. What you write: two cards, CH3 and CH2, with a thread."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-three-views-map", "source": "figs/A2/a2-10-three-views-map.py", "function": "three", "labels": ["fig:crs-three-views"], "sha256": "5c12676442bff8d63b0dfc75c43c8194cbde8f9ee1060ad62e19d2d7348dea03", "kind": "three-views", "alt": "Three frames. What the particles do: two carbon atoms with one hydrogen atom each, and a blue arrow from hydrogen to hydrogen along the three bonds between them. What you see: a map with a at 1.06 and b at 2.45 on the diagonal and one spot at 1.06/2.45. What you write: two cards, CH3 and CH2, with a thread."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

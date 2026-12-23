@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a2-10-field-what-is-joined from figs/A2/a2-10-field-what-is-joined.py, function field; fig:crs-field -->
-<metadata id="m3-figure">{"name": "a2-10-field-what-is-joined", "source": "figs/A2/a2-10-field-what-is-joined.py", "function": "field", "labels": ["fig:crs-field"], "sha256": "547e157b198a674aa9f0fc58a4b14ca0c90489ffe73e52b388b72fc73a0290c5", "kind": "drawing", "alt": "On top the strip of the fourteen questions, with what is joined in colour. Below two frames with the same nine rings for the proton signals a to i and the same ten filled circles for the carbon lines A to J. In the left frame, a list, nothing joins them. In the right frame, a map, nine green threads go from the rings to the circles, and B and E have none."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-field-what-is-joined", "source": "figs/A2/a2-10-field-what-is-joined.py", "function": "field", "labels": ["fig:crs-field"], "sha256": "0d888528f50a7888258875f63989ce52c0ae985f1efe3ec3b2bd501017d554da", "kind": "drawing", "alt": "On top the strip of the fourteen questions, with what is joined in colour. Below two frames with the same nine rings for the proton signals a to i and the same ten filled circles for the carbon lines A to J. In the left frame, a list, nothing joins them. In the right frame, a map, nine green threads go from the rings to the circles, and B and E have none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

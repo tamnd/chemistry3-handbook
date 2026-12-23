@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure a2-10-two-and-three-bonds from figs/A2/a2-10-two-and-three-bonds.py, function reach; fig:crs-two-and-three -->
-<metadata id="m3-figure">{"name": "a2-10-two-and-three-bonds", "source": "figs/A2/a2-10-two-and-three-bonds.py", "function": "reach", "labels": ["fig:crs-two-and-three"], "sha256": "a2f0930ffee85c4338ddc8fa0b08a21ec9a1daf3b2a35471b87fef8917e0563a", "kind": "structure", "alt": "The skeleton of linalool with the letters of its carbon lines. The CH3 G has a green mark and the number 1. The carbon atom E has the number 2 in orange. A, F have the number 3 in orange, with dashed arrows from G. The oxygen atom has a 3 too, but no spot. D and I have a grey 4, C a grey 5, and B, H and J more."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-two-and-three-bonds", "source": "figs/A2/a2-10-two-and-three-bonds.py", "function": "reach", "labels": ["fig:crs-two-and-three"], "sha256": "af0ec52401c294ee3eabeb714e0d6c644afe0581cb6c8fb0978e9dfc75acab25", "kind": "structure", "alt": "The skeleton of linalool with the letters of its carbon lines. The CH3 G has a green mark and the number 1. The carbon atom E has the number 2 in orange. A, F have the number 3 in orange, with dashed arrows from G. The oxygen atom has a 3 too, but no spot. D and I have a grey 4, C a grey 5, and B, H and J more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

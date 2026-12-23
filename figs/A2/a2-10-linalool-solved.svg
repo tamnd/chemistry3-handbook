@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="235.52pt" viewBox="0 0 386.72 235.52">
 <!-- figure a2-10-linalool-solved from figs/A2/a2-10-linalool-solved.py, function solved; fig:crs-solved -->
-<metadata id="m3-figure">{"name": "a2-10-linalool-solved", "source": "figs/A2/a2-10-linalool-solved.py", "function": "solved", "labels": ["fig:crs-solved"], "sha256": "a9b8ed75d20b5764c1c298add1fa31a52ec03710456aae09437403e7b2a7604a", "kind": "structure", "alt": "The skeleton of linalool with the letters A to J at its carbon atoms. Blue threads run between A and D, between I and C and between I and F. Dashed orange arrows run from D to E, from G to A, from G to F, from F to G and from I to B."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-linalool-solved", "source": "figs/A2/a2-10-linalool-solved.py", "function": "solved", "labels": ["fig:crs-solved"], "sha256": "17fcee7a42f8a72f8e442b4fc31c5ce41382d7ef27dbea196407eb1bc43811f0", "kind": "structure", "alt": "The skeleton of linalool with the letters A to J at its carbon atoms. Blue threads run between A and D, between I and C and between I and F. Dashed orange arrows run from D to E, from G to A, from G to F, from F to G and from I to B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,7 +137,7 @@
 <use xlink:href="#glyph-0-2" x="348.435" y="109.752"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-3" x="286.489" y="91.845"/>
+<use xlink:href="#glyph-0-3" x="289.261" y="70.713"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-4" x="249.605" y="130.459"/>

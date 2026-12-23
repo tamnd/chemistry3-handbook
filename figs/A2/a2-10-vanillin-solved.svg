@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure a2-10-vanillin-solved from figs/A2/a2-10-vanillin-solved.py, function solved; fig:crs-vanillin-solved -->
-<metadata id="m3-figure">{"name": "a2-10-vanillin-solved", "source": "figs/A2/a2-10-vanillin-solved.py", "function": "solved", "labels": ["fig:crs-vanillin-solved"], "sha256": "bd26d236baf086befca9a816fe86bc7011874c25e1eb20bd5b094fc39788296b", "kind": "structure", "alt": "The skeleton of vanillin with the letters: A at the CHO, D, E, F, B, C, G around the ring, H at the OCH3. A blue thread joins E and F. Dashed arrows go from A to E and to G, from E to B and to G, from G to B and to E, from F to C, and from H to C."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-vanillin-solved", "source": "figs/A2/a2-10-vanillin-solved.py", "function": "solved", "labels": ["fig:crs-vanillin-solved"], "sha256": "83ffec1d19a22c37ce9329f88d3221c085e91cc9a4eae14c97ab76cc835a533e", "kind": "structure", "alt": "The skeleton of vanillin with the letters: A at the CHO, D, E, F, B, C, G around the ring, H at the OCH3. A blue thread joins E and F. Dashed arrows go from A to E and to G, from E to B and to G, from G to B and to E, from F to C, and from H to C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

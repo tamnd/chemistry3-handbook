@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure a2-10-summary-three-maps from figs/A2/a2-10-summary-three-maps.py, function summary; fig:crs-summary -->
-<metadata id="m3-figure">{"name": "a2-10-summary-three-maps", "source": "figs/A2/a2-10-summary-three-maps.py", "function": "summary", "labels": ["fig:crs-summary"], "sha256": "f7fa0fddd8a81f24747d1af61b56b6e3fa81715333892b7b0e46b1be976bd70a", "kind": "drawing", "alt": "Three frames with the same chain of three carbon atoms and hydrogen atoms on them. COSY: a blue solid thread between two hydrogen atoms, three bonds. HSQC: a green thread from a hydrogen atom to its own carbon atom, one bond. HMBC: dashed orange arrows from a hydrogen atom to the next carbon atom and to the one after it, two and three bonds."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-summary-three-maps", "source": "figs/A2/a2-10-summary-three-maps.py", "function": "summary", "labels": ["fig:crs-summary"], "sha256": "3537e0710f7b25bc8a1d3663044b34dd680f850b052ca07130da469bb04c58b4", "kind": "drawing", "alt": "Three frames with the same chain of three carbon atoms and hydrogen atoms on them. COSY: a blue solid thread between two hydrogen atoms, three bonds. HSQC: a green thread from a hydrogen atom to its own carbon atom, one bond. HMBC: dashed orange arrows from a hydrogen atom to the next carbon atom and to the one after it, two and three bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

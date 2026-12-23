@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure a2-10-problem-wrong-thread from figs/A2/a2-10-problem-wrong-thread.py, function wrong; fig:crs-break-it -->
-<metadata id="m3-figure">{"name": "a2-10-problem-wrong-thread", "source": "figs/A2/a2-10-problem-wrong-thread.py", "function": "wrong", "labels": ["fig:crs-break-it"], "sha256": "5723820da08acef37f1ccd5ead569d6470b137c186d79a1afe16e0e9d38d56bf", "kind": "drawing", "alt": "A board. Left a card with the skeleton of 1-(4-methylphenyl)propan-1-one. Right the protons a to e in one column and the carbon lines 197.8, 150.0, 134.9 and 28.9 in another. A blue thread joins c with e. Dashed threads join a with 197.8, c with 150.0, d with 134.9, d with 197.8 and e with 28.9."}</metadata>
+<metadata id="m3-figure">{"name": "a2-10-problem-wrong-thread", "source": "figs/A2/a2-10-problem-wrong-thread.py", "function": "wrong", "labels": ["fig:crs-break-it"], "sha256": "ff807accb08f93f0431422963f58fe26f6b8d405252ec77fd273ec37afbe01c0", "kind": "drawing", "alt": "A board. Left a card with the skeleton of 1-(4-methylphenyl)propan-1-one. Right the protons a to e in one column and the carbon lines 197.8, 150.0, 134.9 and 28.9 in another. A blue thread joins c with e. Dashed threads join a with 197.8, c with 150.0, d with 134.9, d with 197.8 and e with 28.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
