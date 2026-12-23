@@ -98,7 +98,7 @@ The probe takes $30 \times 0.45 = \qty{13.5}{J}$ for each kelvin.
 
 ::: solution exr:zer-sauna-and-pot
 1. In the air: $(1450 \times 32 + 5.5 \times 90)/1455.5 = \qty{32.2}{°C}$. In the water: $(1450 \times 32 + 1650 \times 90)/3100 = \qty{62.9}{°C}$.
-2. The factor is $1450 \times 1650/3100 = 772$ for water and $1450 \times 5.5/1455.5 = 5.48$ for air. So about 140 times more. (In a real sauna the air moves, the walls send heat too, and the sweat takes much of it away. The model says only why the first moment is harmless.)
+2. The factor is $1450 \times 1650/3100 = 772$ for water and $1450 \times 5.5/1455.5 = 5.48$ for air. So about 140 times more. (In a real sauna the air moves, the walls send heat too, and the sweat takes much of it away. The model says only why the first moment does not burn.)
 3. On the pine to $(1450 \times 32 + 331 \times 80)/1781 = \qty{40.9}{°C}$, and on the steel to $(1450 \times 32 + 7200 \times 80)/8650 = \qty{72}{°C}$.
 4. The law speaks about bodies that have come to equilibrium. The air and the water would be in equilibrium with each other, for both have 90 °C. The skin is in equilibrium with neither of them.
 :::

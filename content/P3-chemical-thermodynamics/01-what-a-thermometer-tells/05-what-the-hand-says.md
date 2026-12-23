@@ -17,7 +17,7 @@ Cold air can come in through a window, and this is matter. But through a closed 
 :::
 
 ::: figure fig:zer-cold {fig=p3-01-misconception-cold-is-a-thing width=1}
-An ice pack on a warm hand. Left, the picture in our language. Right, what crosses the border.
+An ice pack on a warm hand, with a thin cloth between them that is not drawn. Left, the picture in our language. Right, what crosses the border.
 :::
 
 ::: misconception mis:zer-heat-inside (A hot body has much heat in it)

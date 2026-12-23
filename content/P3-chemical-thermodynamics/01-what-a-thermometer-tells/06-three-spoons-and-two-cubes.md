@@ -10,7 +10,7 @@ A steel spoon, a wooden spoon and a plastic spoon have lain on one table for a n
 
 Write it down before you start: the cube on the steel pot will melt ______ (faster / slower / just as fast) than the cube on the wooden board, because ______.
 
-::: lab lab:zer-three-spoons (Three spoons and two cubes of ice) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="ice 100 g, water 100 g, paper 3 pieces, cloth 1 piece, pocket-scale 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
+::: lab lab:zer-three-spoons (Three spoons and two cubes of ice) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="ice 100 g, water 100 g, paper 3 pieces, cloth 1 piece, pocket-scale 1 piece, thermometer 1 piece, safety-glasses 3 pieces"}
 
 You rank three spoons by hand and by thermometer. Then you let two equal cubes of ice melt, one on steel and one on wood, and weigh what is left after 15 and after 30 minutes. One person handles the ice and one writes.
 
@@ -18,13 +18,13 @@ You rank three spoons by hand and by thermometer. Then you let two equal cubes o
 
 An adult stays at the table the whole time.
 
-- **Wear:** safety glasses for everybody at the table. A cube that slips off the pot can break into sharp pieces.
+- **Wear:** safety glasses, one pair for each person at the table. A cube that slips off the pot can break into sharp pieces.
 - **Ice from the freezer can stick to dry skin and hurt it.** So nobody takes it with bare fingers. Tip the cubes onto a plate, and wait about five minutes until they are wet all over. Then move them with the plastic spoon.
 - **Nothing is heated.** The stove stays off, and the pot is empty and has the temperature of the room.
 - **A wet floor is slippery.** Pot and board stand on a tray that catches the water. Keep a cloth beside it, and wipe up each spill at once.
 - **No thermometer with mercury in it.** When the glass breaks, the vapour is poisonous.
-- **The scale and the thermometer:** one with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
-- **Ice is not a sweet.** A small child can choke on a cube, so no cube stays where a small child can reach it. The ice of this lab does not go into a drink.
+- **The scale and the thermometer:** one with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, the scale runs on its battery and never on a cable, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
+- **Ice is not a sweet.** A small child can choke on a cube, so no cube stays where a small child can reach it. A child who has a cube in the throat and cannot breathe or speak needs help at once, and somebody calls the emergency number. The ice of this lab does not go into a drink.
 - **Throw away:** the ice and the water go into the sink. Wash the spoons, the pot and the board, and they go back to the kitchen.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
 

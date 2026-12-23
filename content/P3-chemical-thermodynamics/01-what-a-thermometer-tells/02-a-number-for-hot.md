@@ -27,7 +27,7 @@ But what do we mean by "true temperature" in the first row? If each liquid has i
 
 ## A bulb of gas {#sec:zer-bulb}
 
-Take a hollow bulb and fill it with a little gas. A narrow tube joins it to a pressure gauge. The volume of the gas stays the same. Now put the bulb into a bath and read the pressure (@fig:zer-constant-volume). This is a [gas thermometer]{.idx}.
+In a laboratory somebody fills a hollow bulb with a little gas. A narrow tube joins it to a pressure gauge. The volume of the gas stays the same. Now the bulb goes into a bath, and the gauge shows the pressure (@fig:zer-constant-volume). This is a [gas thermometer]{.idx}.
 
 One bath is always the same: water, ice and steam together in a closed cell. These three can stand side by side at one temperature only, the [triple point]{.idx} of water. It does not depend on the weather, as the boiling point does. So we compare each bath with this one, and we look at the *ratio* of the two pressures. Call the pressure at the triple point $p_3$.
 
