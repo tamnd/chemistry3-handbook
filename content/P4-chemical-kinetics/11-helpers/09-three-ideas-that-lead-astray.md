@@ -17,7 +17,7 @@ Left, the wrong picture: one way, and its hill sinks. Right, what happens: the o
 ::: misconception mis:hel-more-is-always-faster (More is not always faster)
 An enzyme has $K_\mathrm{M}$ = 5 mmol/L. You go from 20 to 40 mmol/L of S. Is it twice as fast? And at 5 mmol/L, is the enzyme full?
 
-Not twice. The rate goes from 80 to 89 percent of the top, a factor of 1.1. And at $K_\mathrm{M}$ the enzyme is *half* full, for that is what $K_\mathrm{M}$ says. In interviews, 14 students of biochemistry knew what the two constants mean and what the plot with a straight line is for. They needed help to connect the pictures with the idea behind them [@rodriguez2019]. So do not begin with the formula. Think of twenty pockets and ask how many are empty. Empty pockets are what more S can use. On a surface with two kinds of guests it can even get worse with more (@sec:hel-a-top, and @fig:hel-error-more-is-always-faster).
+Not twice. The rate goes from 80 to 89 percent of the top, a factor of 1.1. And at $K_\mathrm{M}$ the enzyme is *half* full, for that is what $K_\mathrm{M}$ says. In interviews, 14 students of biochemistry knew what the two constants mean and what the plot with a straight line is for. They needed help to connect the pictures with the idea behind them [@rodriguez2019a]. So do not begin with the formula. Think of twenty pockets and ask how many are empty. Empty pockets are what more S can use. On a surface with two kinds of guests it can even get worse with more (@sec:hel-a-top, and @fig:hel-error-more-is-always-faster).
 :::
 
 ::: figure fig:hel-error-more-is-always-faster {fig=p4-11-error-more-is-always-faster width=1}
