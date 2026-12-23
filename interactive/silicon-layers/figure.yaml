@@ -25,10 +25,10 @@ say:
     en: "The atoms look like a cloud. Turn the block until they fall into upright rows."
     vi: "Các nguyên tử trông như một đám mây. Hãy xoay khối này cho đến khi chúng xếp thành hàng dọc."
   side:
-    en: "You look along an edge of the cell. The rows are 136 picômétres apart."
+    en: "You look along an edge of the cell. The rows are 136 picometres apart."
     vi: "Bạn đang nhìn dọc theo một cạnh của ô. Các hàng cách nhau 136 picômét."
   layers:
-    en: "Now the rows are 192 picômétres apart. Each row is a layer of atoms, seen from its edge. X-rays measure this distance."
+    en: "Now the rows are 192 picometres apart. Each row is a layer of atoms, seen from its edge. X-rays measure this distance."
     vi: "Lúc này các hàng cách nhau 192 picômét. Mỗi hàng là một lớp nguyên tử nhìn từ cạnh. Tia X đo khoảng cách này."
 # By hand: at 45 degrees the 64 atoms have 7 different places across the picture, from -3/4 to 3/4 of the diagonal, around the middle, in steps of
 # a/sqrt(8). At 0 degrees they have 8, at 0, 1/4, 1/2 and 3/4 of each of the two cells.
