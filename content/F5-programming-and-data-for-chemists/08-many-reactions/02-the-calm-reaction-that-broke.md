@@ -99,13 +99,13 @@ Something is still strange. With 0.001 s the limit of @eq:mny-longest is crossed
 
 Because the storm of B is not free to grow. When B jumps up, it meets more B, and the step $\ce{2 B}$ pulls it down harder. So B swings in a band of a certain width, and for seconds the band grows slowly. This is the dark band of @fig:mny-opening. You can see its lower edge sink. At 3.4 seconds it goes below zero.
 
-A negative amount is nonsense, but the program does not know this. It multiplies $b \times b$, and the product of two negative numbers is positive. For small negative values step 1 still brings enough new B to lift it. There is an edge, though. A little below −0.00009 the three steps together pull B further *down*, and each round pulls harder than the last. Beyond the edge the amounts square themselves in each step. $10^{-4}$, $10^{-3}$, 1, 1000: a few steps later the machine has no number left. It writes `NaN`.
+A negative amount is nonsense, but the program does not know this. It multiplies $b \times b$, and the product of two negative numbers is positive. For small negative values step 1 still brings enough new B to lift it. There is an edge, though. Near −0.00009 the three steps together pull B further *down*, and each round pulls harder than the last. Beyond the edge the amounts square themselves in each step. $10^{-4}$, $10^{-3}$, 1, 1000: a few steps later the machine has no number left. It writes `NaN`.
 
 ::: figure fig:mny-when-it-breaks {fig=f5-08-when-it-breaks width=1}
 Four lengths of the step, and where each run ends. The last one is below the limit all the way.
 :::
 
-The exact moment depends on the last digits. Another machine that rounds in another way may break a few thousandths of a second earlier or later. A storm is no place for precise numbers.
+The exact moment depends on the last digits. Another machine that rounds in another way may break some hundredths of a second earlier or later, or even a tenth. A storm is no place for precise numbers.
 
 ::: example ex:mny-sum (The test that saw nothing)
 Before each run you decide on a test. Yours is: A + B + C must be 1.

@@ -32,7 +32,7 @@ say:
     vi: "HO thay đổi từ 2 phần trăm trở lên. Sai số của hằng số này lộ ra ngay."
   elsewhere:
     en: "HO hardly notices, but HCHO does. Which step matters depends on what you ask."
-    vi: "HO hầu như không đổi, nhưng HCHO thì có. Phản ứng nào quan trọng là tùy câu hỏi của bạn."
+    vi: "HO hầu như không đổi, nhưng HCHO thì có. Phản ứng nào quan trọng là tuỳ câu hỏi của bạn."
 checks:
   - in: {j: 1}
     out: {o3: -0.2340000000, ho: 5.7237000000, hcho: -0.4287000000, say: much}

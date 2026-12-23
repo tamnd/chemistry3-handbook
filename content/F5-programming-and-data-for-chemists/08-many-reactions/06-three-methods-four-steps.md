@@ -57,7 +57,7 @@ Then read the last row from right to left. The step grows forty times, and the a
 
 And now the columns. With 0.001 s two methods break and one arrives. With 0.0005 s all three arrive, and then `end` is the worst of them. So the answer to the question is no single name. It depends on the step, and the step depends on the fastest part.
 
-**It did not work?** If your run breaks at 9.387 or 9.389 s, nothing is wrong: the last digits of a storm depend on the machine. If a run says that it cannot find the file with the three steps, you are in the wrong folder. If `end` prints a value of A below 0.7158, you have read another row.
+**It did not work?** If your run breaks at 9.3 or 9.4 s, nothing is wrong: the last digits of a storm depend on the machine. If a run says that it cannot find the file with the three steps, you are in the wrong folder. If `end` prints a value of A below 0.7158, you have read another row.
 
 **Change one thing.** Run `end` with a step of 4 s. This is ten steps, and A becomes 0.7282. Then try one single step of 40 s. The program refuses, since its guesses do not settle. What could you give it as a better first guess?
 

@@ -95,16 +95,16 @@ def wild(c):
     page(c, FULL, 2.2)
     t, y = plain(1e-3, 40)
     keep = list(range(0, len(t) - 12, 7)) + list(range(len(t) - 12, len(t)))
-    a = Axes(c, (1.2, 1.2, 6.0, 4.4), (0, 10), (-10, 6), marks((0, 5, 10)), marks((-10, -5, 0, 5)), "time in s", "")
+    a = Axes(c, (1.2, 1.2, 6.0, 4.1), (0, 10), (-10, 6), marks((0, 5, 10)), marks((-10, -5, 0, 5)), "time in s", "B, in hundred-thousandths")
     a.line(t[keep], 1e5 * y[keep, 1], color=BAD, width=0.8)
-    b = Axes(c, (7.7, 1.2, 12.5, 4.4), (0, 10), (-10, 6), marks((0, 5, 10)), marks((-10, -5, 0, 5)), "time in s", "")
+    b = Axes(c, (7.7, 1.2, 12.5, 4.1), (0, 10), (-10, 6), marks((0, 5, 10)), marks((-10, -5, 0, 5)), "time in s", "B, in hundred-thousandths")
     u, z = long_run()
     ok = u <= 10
     b.line(u[ok], 1e5 * z[ok, 1], color=GOOD, width=2.0)
-    cross(c, 1.5, 5.05)
-    tick(c, 8.0, 5.05)
-    say(c, 1.9, 5.05, "what the program printed", color=BAD, size=FINE)
-    say(c, 8.4, 5.05, "what the rate laws say", color=GOOD, size=FINE)
+    cross(c, 1.5, 5.2)
+    tick(c, 8.0, 5.2)
+    say(c, 1.9, 5.2, "what the program printed", color=BAD, size=FINE)
+    say(c, 8.4, 5.2, "what the rate laws say", color=GOOD, size=FINE)
 
 
 # The error at 40 s of A -> B with 0.04 per second, for 10, 100, ... 10^8 steps. SHORT is the output of examples/F5/cmd/08-digits,

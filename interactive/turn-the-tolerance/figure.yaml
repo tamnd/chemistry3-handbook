@@ -22,8 +22,8 @@ readout:
     digits: 0
 say:
   rough:
-    en: "Few steps. The second or the third digit after the point is already wrong."
-    vi: "Ít bước. Chữ số thứ hai hoặc thứ ba sau dấu phẩy đã sai."
+    en: "Few steps. The third digit after the point is already wrong."
+    vi: "Ít bước. Chữ số thứ ba sau dấu phẩy đã sai."
   figure:
     en: "Good enough for a figure: nobody sees this error in a curve."
     vi: "Đủ tốt cho một hình vẽ: không ai thấy sai số này trên đường cong."

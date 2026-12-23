@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-08-problem-four-steps from figs/F5/f5-08-lab.py, function four; fig:mny-problem-four -->
-<metadata id="m3-figure">{"name": "f5-08-problem-four-steps", "source": "figs/F5/f5-08-lab.py", "function": "four", "labels": ["fig:mny-problem-four"], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "drawing", "alt": "For the problem. Four lines of a list: A and B give C, C gives A and B, C gives D, D and B give E. Beside them stands an empty table with the columns A, B, C, D, E and four rows."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-problem-four-steps", "source": "figs/F5/f5-08-lab.py", "function": "four", "labels": ["fig:mny-problem-four"], "sha256": "2eea2074ad78c2c8da7ef1147fe64d6beef3c2835b54e55c1dab6f9c53557fca", "kind": "drawing", "alt": "For the problem. Four lines of a list: A and B give C, C gives A and B, C gives D, D and B give E. Beside them stands an empty table with the columns A, B, C, D, E and four rows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

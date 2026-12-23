@@ -303,9 +303,12 @@ Think of somebody who opens the file in ten years, when both of you have forgott
 ```text
 # Ozone in sunlight. Made by (name), (date). For learning only.
 # Particles in a cubic centimetre, and seconds. 298 K and 1 bar.
-O3 -> O2 + O ; 3e-4             # light at noon; source: (paper, page)
-O + O2 -> O3 ; 1.5e-14          # contains the air at 1 bar; source: (paper, page)
-NO + O3 -> NO2 + O2 ; 1.8e-14   # source: (paper, page)
+# light at noon; source: (paper, page)
+O3 -> O2 + O ; 3e-4
+# contains the air at 1 bar; source: (paper, page)
+O + O2 -> O3 ; 1.5e-14
+# source: (paper, page)
+NO + O3 -> NO2 + O2 ; 1.8e-14
 ```
 
 (e) For example: count the atoms of each line. Then give one set of amounts and the slopes that you computed by hand from them, so that another program must print the same. A third one: say what the sum of all nitrogen atoms is at the start and at the end.

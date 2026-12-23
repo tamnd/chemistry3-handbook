@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-08-sum-is-one-in-the-storm from figs/F5/f5-08-lab.py, function sum_is_one; fig:mny-sum -->
-<metadata id="m3-figure">{"name": "f5-08-sum-is-one-in-the-storm", "source": "figs/F5/f5-08-lab.py", "function": "sum_is_one", "labels": ["fig:mny-sum"], "sha256": "db9087cabd900cb2a207a83b506de12e4f67ac94d27c21facc1c2029b9efeeb5", "kind": "graph", "alt": "Two plots over the same ten seconds, for steps of 0.001 seconds. Above, B swings in a growing band and shoots out of the picture at about 9.4 seconds. Below, the sum of A, B and C is a level line at 1 until the same moment."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-sum-is-one-in-the-storm", "source": "figs/F5/f5-08-lab.py", "function": "sum_is_one", "labels": ["fig:mny-sum"], "sha256": "2eea2074ad78c2c8da7ef1147fe64d6beef3c2835b54e55c1dab6f9c53557fca", "kind": "graph", "alt": "Two plots over the same ten seconds, for steps of 0.001 seconds. Above, B swings in a growing band and shoots out of the picture at about 9.4 seconds. Below, the sum of A, B and C is a level line at 1 until the same moment."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
