@@ -1,0 +1,11 @@
+key: dailymedwater2022
+type: web
+title: "Sterile Water for Injection, Fresenius Kabi, drug label"
+publisher: DailyMed, U.S. National Library of Medicine
+year: 2022
+url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b45e9f1d-9c48-4b46-8541-d846b89540df
+accessed: 2026-12-23
+open: true
+note: "The label is of October 2022. It warns that the water breaks red blood cells if nothing is dissolved in it first."
+uses:
+  P3/11: "Why pure water does not go into a vein."

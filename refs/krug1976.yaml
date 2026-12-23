@@ -1,0 +1,13 @@
+key: krug1976
+type: article
+authors: [R. R. Krug, W. G. Hunter, R. A. Grieger]
+title: "Statistical interpretation of enthalpy-entropy compensation"
+journal: "Nature"
+volume: 261
+year: 1976
+pages: 566-567
+doi: 10.1038/261566a0
+open: false
+note: "Errors of measurement tie an enthalpy to its entropy and draw a line where the chemistry has none. We read the abstract."
+uses:
+  P4/08: "Two short quotes and the test, from the abstract."

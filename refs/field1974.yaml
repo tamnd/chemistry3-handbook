@@ -10,3 +10,5 @@ pages: 1877-1884
 doi: 10.1063/1.1681288
 open: false
 note: The model of three hidden substances with a limit cycle. We read the abstract.
+uses:
+  P4/14: "The model with a helper, a brake and a signal, and that it has a limit cycle."

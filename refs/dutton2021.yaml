@@ -1,0 +1,14 @@
+key: dutton2021
+type: article
+authors: [Kaitlyn G. Dutton, Mark C. Lipke]
+title: "Correcting Frost diagram misconceptions using interactive Frost diagrams"
+journal: Journal of Chemical Education
+volume: 98
+number: 8
+year: 2021
+pages: 2578-2583
+doi: 10.1021/acs.jchemed.1c00557
+open: false
+note: "Read in full as the authors' preprint of 20 May 2021 (ChemRxiv, doi 10.26434/chemrxiv.14602803.v1, CC BY-NC-ND 4.0); of the printed paper only the abstract. It tells what textbooks say and has no test with students. What it says about Frost's paper of 1951 is taken from it."
+uses:
+  I1/03: The lowest point of a Frost map is favoured only at the potential of the hydrogen electrode, and the two signs that are in use on its axis.

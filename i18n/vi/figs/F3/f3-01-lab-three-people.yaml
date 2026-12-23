@@ -1,0 +1,5 @@
+"first person": "người thứ nhất"
+"second person": "người thứ hai"
+"third person": "người thứ ba"
+"Distance from the mean of the three (steps of the jug)": "Độ lệch khỏi trung bình của ba người (bước chia của ca)"
+"Three rows of ten dots, one row for each person. The horizontal axis is the distance from the mean of the three, in steps of the jug. All dots of the first person lie to the right of zero, most of the second to the left, and those of the third on both sides.": "Ba hàng, mỗi hàng mười chấm cho một người. Trục ngang là độ lệch khỏi trung bình của ba người, tính bằng bước chia của ca. Mọi chấm của người thứ nhất nằm bên phải số không, phần lớn chấm của người thứ hai nằm bên trái, và chấm của người thứ ba nằm ở cả hai bên."
