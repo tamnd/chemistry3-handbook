@@ -1,0 +1,11 @@
+key: pubchemfile012026
+type: web
+title: PubChem, compound 7859, GHS classification
+publisher: National Center for Biotechnology Information, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/7859#section=GHS-Classification
+accessed: 2026-12-23
+open: true
+note: "The page collects the hazard classes from several places. Shares that it names for the reports to the European Chemicals Agency: H226 in 100%, H301 in 95.2%, H310 in 51%, H311 in 49%, H314 in 100%, H318 in 50.7%, H330 in 39.4%, H331 in 60.6%, H373 in 33.2%."
+uses:
+  A2/14: "The hazard line of file 1. Read through the open interface of PubChem, section GHS Classification."

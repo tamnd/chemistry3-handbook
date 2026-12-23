@@ -62,7 +62,7 @@ Vậy không phải là 98 trong một trăm, mà là khoảng hai trong một t
 Muốn đánh giá một độ lớn thì phải có cái để so. Vài điểm là đủ. @fig:usi-size-ruler có một số điểm cho nồng độ của các chất trong nước.
 
 ::: figure fig:usi-size-ruler {fig=f3-02-size-ruler width=1}
-Trong một lít có bao nhiêu mol của một chất, trên một cây thước mà mỗi vạch nhỏ là gấp mười lần. Đầu bên phải là chính nước, đầu bên trái là một phân tử duy nhất trong cả lít. Chloride là của nước biển, glucose là của máu trong @ex:usi-glucose, nitrate là của sông Mississippi, còn arsenic là giới hạn cho nước uống ở Hoa Kì. Dữ liệu: [@ioc2010; @hem1985; @epadrinking2026].
+Trong một lít có bao nhiêu mol của một chất, trên một cây thước mà mỗi vạch nhỏ là gấp mười lần. Đầu bên phải là chính nước, đầu bên trái là một phân tử duy nhất trong cả lít. Chloride là của nước biển, glucose là của máu trong @ex:usi-glucose, nitrate là của sông Mississippi, còn arsenic là giới hạn cho nước uống ở Hoa Kỳ. Dữ liệu: [@ioc2010; @hem1985; @epadrinking2026].
 :::
 
 Cây thước có hai đầu, và cả hai đều có ích. Một lít đủ chỗ cho 55 mol nước, mà phần lớn các phân tử khác cần nhiều chỗ hơn phân tử nước. Vì vậy một dung dịch "có 80 mol/L đường" là một chỗ nhầm. Ở đầu bên trái, một lít mà có chưa đến một phân tử thì chẳng chứa gì cả.
@@ -70,7 +70,7 @@ Cây thước có hai đầu, và cả hai đều có ích. Một lít đủ ch�
 Giữa hai đầu có nhiều chỗ hơn phần lớn chúng ta tưởng. Giới hạn của arsenic là một lượng vết, vậy mà tính từ chính nước thì nó mới đi xuống một phần ba cây thước. Hai phần ba còn lại vẫn nằm bên dưới nó.
 
 ::: example ex:usi-arsenic (Một lượng vết là bao nhiêu nguyên tử?)
-Giới hạn của arsenic trong nước uống ở Hoa Kì là 0,010 mg trong một lít [@epadrinking2026], và arsenic có 74,92 g/mol. Theo @eq:usi-mass-to-amount, đó là
+Giới hạn của arsenic trong nước uống ở Hoa Kỳ là 0,010 mg trong một lít [@epadrinking2026], và arsenic có 74,92 g/mol. Theo @eq:usi-mass-to-amount, đó là
 $$ \frac{\qty{0.010}{mg/L}}{\qty{74.92}{mg/mmol}} = \qty{1.33e-4}{mmol/L} = \qty{133}{nmol/L}. $$
 Vậy một lít nước ở đúng giới hạn có
 $$ \qty{1.33e-7}{mol}\times\qty{6.022e23}{mol^{-1}} = \qty{8.0e16}{}\ \text{nguyên tử}. $$

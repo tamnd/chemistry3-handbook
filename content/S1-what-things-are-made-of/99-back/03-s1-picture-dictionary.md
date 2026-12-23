@@ -40,15 +40,15 @@ Twelve words that say what a material is like.
 | hard | your nail leaves no mark | @sec:hard-and-soft | cứng |
 | soft | your finger sinks in | @sec:hard-and-soft | mềm |
 | bendy | it bends and does not break | @sec:bendy-and-stretchy | dễ uốn |
-| stiff | it does not bend | @sec:bendy-and-stretchy | cứng, khó uốn |
+| stiff | it does not bend | @sec:bendy-and-stretchy | khó uốn |
 | stretchy | it gets longer, and then it goes back | @sec:bendy-and-stretchy | co giãn |
 | rough | your finger feels bumps | @sec:a-word-for-the-job | nhám |
 | smooth | your finger slides | @sec:a-word-for-the-job | nhẵn |
 | waterproof | no water comes through | @sec:rain-on-teddy | không thấm nước |
-| soak up | take water in | @sec:rain-on-teddy | thấm nước |
+| soak up | take water in | @sec:rain-on-teddy | hút nước |
 | clear | you see all of the cat | @sec:can-you-see-the-cat | trong suốt |
 | cloudy | you see a shape | @sec:can-you-see-the-cat | mờ |
-| dark | you see no cat | @sec:can-you-see-the-cat | không nhìn qua được |
+| dark | you see no cat | @sec:can-you-see-the-cat | kín |
 
 ## What it does {#sec:s1-words-does}
 
@@ -63,10 +63,10 @@ In the water, at the magnet, in your hands and on a tray.
 | pull | what a magnet does to a steel can | @sec:pull-or-no-pull | hút |
 | no pull | the magnet does nothing | @sec:pull-or-no-pull | không hút |
 | squash | press it together | @sec:four-hand-moves | bóp |
-| bend | bring the two ends together | @sec:four-hand-moves | uốn cong |
+| bend | bring the two ends together | @sec:four-hand-moves | uốn |
 | twist | turn the two ends, each its own way | @sec:four-hand-moves | vặn |
 | stretch | pull it longer | @sec:four-hand-moves | kéo giãn |
-| runny | it lies flat by itself | @sec:flat-or-heap | chảy được |
+| runny | it lies flat by itself | @sec:flat-or-heap | lỏng |
 | grain | one small piece of sand or salt | @sec:look-closer | hạt |
 | lump | one big piece | @sec:lump-grains-powder | cục |
 | powder | pieces too small to see one by one | @sec:lump-grains-powder | bột |

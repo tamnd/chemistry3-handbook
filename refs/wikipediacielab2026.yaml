@@ -1,0 +1,11 @@
+key: wikipediacielab2026
+type: web
+title: "CIELAB color space"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/CIELAB_color_space
+accessed: 2026-12-23
+open: true
+note: "The lightness from the share of light, with the root and the straight piece near black. The standards that the page cites were not opened."
+uses:
+  F5/04: "The rule from the share of light to the lightness."

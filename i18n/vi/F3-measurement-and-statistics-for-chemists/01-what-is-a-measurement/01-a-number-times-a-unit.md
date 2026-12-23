@@ -19,7 +19,7 @@ Dấu nhân ở đây là dấu nhân thật, dù không ai viết nó ra. Bề 
 
 ## Một hàng mảnh khác {#sec:val-another-row}
 
-Nhiều cây thước ở Hoa Kì có một cạnh thứ hai, trên đó mỗi inch được chia thành 16 mảnh. Một inch dài đúng 25,4 mm, không sai một chút nào [@thompson2008, Appendix B.8]. Nếu đo bằng cạnh ấy thì B. G. đã đọc được số nào? @fig:val-count-of-pieces đặt cả hai cạnh bên xấp giấy của em.
+Nhiều cây thước ở Hoa Kỳ có một cạnh thứ hai, trên đó mỗi inch được chia thành 16 mảnh. Một inch dài đúng 25,4 mm, không sai một chút nào [@thompson2008, Appendix B.8]. Nếu đo bằng cạnh ấy thì B. G. đã đọc được số nào? @fig:val-count-of-pieces đặt cả hai cạnh bên xấp giấy của em.
 
 ::: figure fig:val-count-of-pieces {fig=f3-01-count-of-pieces width=1}
 Một xấp giấy bên hai hàng mảnh. Mảnh lớn hơn thì xếp vào xấp giấy được ít lần hơn. Trong cả hai trường hợp, xấp giấy dày như nhau.

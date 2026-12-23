@@ -9,34 +9,34 @@ inputs:
     step: 0.1
     start: 2
   - key: pk
-    label: {en: "pKa of the weak acid (ethanoic acid 4.76)", vi: "pKa của axit yếu (ethanoic acid 4,76)"}
+    label: {en: "pKa of the weak acid (ethanoic acid 4.76)", vi: "pKa của acid yếu (acetic acid 4,76)"}
     min: 2
     max: 10
     step: 0.01
     start: 4.76
 readout:
   - key: strong
-    label: {en: "pH of the strong acid", vi: "pH của axit mạnh"}
+    label: {en: "pH of the strong acid", vi: "pH của acid mạnh"}
     unit: ""
     digits: 2
   - key: weak
-    label: {en: "pH of the weak acid", vi: "pH của axit yếu"}
+    label: {en: "pH of the weak acid", vi: "pH của acid yếu"}
     unit: ""
     digits: 2
   - key: water
-    label: {en: "Oxonium from the water, with the weak acid", vi: "Oxonium do nước cho, với axit yếu"}
+    label: {en: "Oxonium from the water, with the weak acid", vi: "Oxonium do nước cho, với acid yếu"}
     unit: "%"
     digits: 1
 say:
   apart:
     en: "The strong acid has given all its protons, the weak one a part of them."
-    vi: "Axit mạnh đã cho hết proton, axit yếu chỉ cho một phần."
+    vi: "Acid mạnh đã cho hết proton, acid yếu chỉ cho một phần."
   same:
     en: "So thin that the weak acid has given nearly all its protons too. The two are the same now."
-    vi: "Loãng đến mức axit yếu cũng đã cho gần hết proton. Bây giờ hai axit như nhau."
+    vi: "Loãng đến mức acid yếu cũng đã cho gần hết proton. Bây giờ hai acid như nhau."
   water:
     en: "Most of the oxonium comes from the water. The pH stays below 7, because an acid takes no protons away."
-    vi: "Phần lớn oxonium đến từ nước. pH vẫn dưới 7, vì axit không lấy đi proton nào."
+    vi: "Phần lớn oxonium đến từ nước. pH vẫn dưới 7, vì acid không lấy đi proton nào."
 # By hand: 1e-8 mol/L of a strong acid has h = (1e-8 + sqrt(1e-16 + 4e-14)) / 2 = 1.0512e-7, pH 6.978. For 0.01 mol/L of the
 # weak acid h^2 = Ka (c - h) with Ka = 1.7378e-5 gives h = 4.0828e-4, pH 3.389.
 checks:

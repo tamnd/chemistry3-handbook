@@ -1,0 +1,42 @@
+# F5, chapter 3, the lab. Computed red numbers of ten glasses when the camera mends each picture by a chosen share of the way to
+# a steady mean. The still picture is figs/F5/f5-03-lab.py (f5-03-lab-camera-that-helps), and the start is its dashed line.
+inputs:
+  - key: help
+    label: {en: "How much the camera mends, %", vi: "Máy ảnh tự chỉnh bao nhiêu, %"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: first
+    label: {en: "Red number of glass 1", vi: "Số đỏ của cốc 1"}
+    digits: 0
+  - key: last
+    label: {en: "Red number of glass 10", vi: "Số đỏ của cốc 10"}
+    digits: 0
+  - key: fall
+    label: {en: "Fall from glass 1 to glass 10", vi: "Mức giảm từ cốc 1 đến cốc 10"}
+    digits: 0
+say:
+  none:
+    en: "Not at all. The camera keeps one choice for all glasses, and the numbers can be compared."
+    vi: "Không chỉnh gì. Máy ảnh giữ một lựa chọn cho mọi cốc, nên các con số so sánh được với nhau."
+  some:
+    en: "A little. The row still looks fine, and it falls less than the water does."
+    vi: "Có chỉnh. Dãy số trông vẫn ổn, nhưng nó giảm ít hơn so với nước."
+  full:
+    en: "Completely. The mean of each picture stays the same, and more than half of the fall is gone."
+    vi: "Chỉnh hoàn toàn. Trung bình của mỗi ảnh giữ nguyên, và hơn một nửa mức giảm đã biến mất."
+# Worked out in Python: light 0.80 * 10^(-0.06 n) in the glass, which fills three quarters of the picture, and 0.80 in the paper;
+# the camera multiplies by (mean of glass 1 / mean of glass n)^share; then the rule of sRGB, times 255.
+checks:
+  - in: {help: 0}
+    out: {first: 217.4017028532, last: 123.8271258914, fall: 93.5745769618, say: none}
+  - in: {help: 25}
+    out: {first: 217.4017028532, last: 134.6078462136, fall: 82.7938566395, say: some}
+  - in: {help: 50}
+    out: {first: 217.4017028532, last: 146.2316723634, fall: 71.1700304898, say: some}
+  - in: {help: 75}
+    out: {first: 217.4017028532, last: 158.7645394001, fall: 58.6371634531, say: some}
+  - in: {help: 100}
+    out: {first: 217.4017028532, last: 172.2775388322, fall: 45.1241640210, say: full}

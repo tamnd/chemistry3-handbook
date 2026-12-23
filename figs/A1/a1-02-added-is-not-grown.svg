@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-02-added-is-not-grown from figs/A1/a1-02-added-is-not-grown.py, function grown; fig:sep-added -->
-<metadata id="m3-figure">{"name": "a1-02-added-is-not-grown", "source": "figs/A1/a1-02-added-is-not-grown.py", "function": "grown", "labels": ["fig:sep-added"], "sha256": "ce8a361dab22d69b675ba4fa8a5281b84dcfd75478131ad98a8deb747a615228", "kind": "particles", "alt": "Left: a grain with eight full dots inside and eight rings on its outside. Middle: after a short wash the grain still has seven of its full dots and no ring. Right: a cup with all eight rings and one full dot. Below: 8 of 8 rings came back, and 1 of 8 dots."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-added-is-not-grown", "source": "figs/A1/a1-02-added-is-not-grown.py", "function": "grown", "labels": ["fig:sep-added"], "sha256": "f34e69b1041aa9f964613f3c122f644bf997157df863931fc019df076e042e3f", "kind": "particles", "alt": "Left: a grain with eight full dots inside and eight rings on its outside. Middle: after a short wash the grain still has seven of its full dots and no ring. Right: a cup with all eight rings and one full dot. Below: 8 of 8 rings came back, and 1 of 8 dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

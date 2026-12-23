@@ -1,0 +1,13 @@
+key: atkinson2006
+type: article
+authors: [R. Atkinson, D. L. Baulch, R. A. Cox, J. N. Crowley, R. F. Hampson, R. G. Hynes, M. E. Jenkin, M. J. Rossi, J. Troe]
+title: "Evaluated kinetic and photochemical data for atmospheric chemistry: Volume II - gas phase reactions of organic species"
+journal: Atmospheric Chemistry and Physics
+volume: 6
+year: 2006
+pages: 3625-4055
+doi: 10.5194/acp-6-3625-2006
+open: true
+note: The second volume of the evaluation, for molecules with carbon. We read the first page and the rows of the summary table that we use (3626 to 3629).
+uses:
+  F5/08: "Eight constants of the list of 24 steps, from the summary table on pages 3626 to 3629."

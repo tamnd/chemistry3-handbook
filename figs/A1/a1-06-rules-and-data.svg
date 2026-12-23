@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-06-rules-and-data from figs/A1/a1-06-rules-and-data.py, function rules; fig:act-rules -->
-<metadata id="m3-figure">{"name": "a1-06-rules-and-data", "source": "figs/A1/a1-06-rules-and-data.py", "function": "rules", "labels": ["fig:act-rules"], "sha256": "d8b72f9401863af86e233372714425ba7fd9df6d6b328ea089ae1238978acca7", "kind": "graph", "alt": "The activity coefficient of table salt from 0 to 3 mol/kg. Dots fall to 0.655 at 1.2 and rise slowly to 0.71 at 3. The limiting law falls below 0.2. The rule with one correction falls to 0.48. The rule of Davies turns at 0.4 and leaves the picture at the top."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-rules-and-data", "source": "figs/A1/a1-06-rules-and-data.py", "function": "rules", "labels": ["fig:act-rules"], "sha256": "d1a08a8d249561f49f369b48c41574a8778a35a48c08514f42b9390d3e3e29ae", "kind": "graph", "alt": "The activity coefficient of table salt from 0 to 3 mol/kg. Dots fall to 0.655 at 1.2 and rise slowly to 0.71 at 3. The limiting law falls below 0.2. The rule with one correction falls to 0.48. The rule of Davies turns at 0.4 and leaves the picture at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

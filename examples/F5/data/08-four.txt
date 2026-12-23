@@ -1,0 +1,5 @@
+# invented: four steps for a problem of Chapter 8; no substance has these constants
+A + B -> C ; 2
+C -> A + B ; 0.5
+C -> D ; 0.3
+D + B -> E ; 5
