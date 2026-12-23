@@ -1,1 +1,0 @@
-- Fixed: The prefaces of F4, P1 and P2 say now that an AI agent, and not a person, made the second reading of the safety sentences.
