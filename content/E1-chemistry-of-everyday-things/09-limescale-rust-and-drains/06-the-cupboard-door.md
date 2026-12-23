@@ -29,7 +29,7 @@ This is a lab for the eyes and a pencil. The adult opens the door, and nobody op
 - **Wear:** safety glasses, both of you. Nothing should splash, but a bottle can fall.
 - **Small children:** they stay out of the room while the door is open. Close and lock it whenever you go away, also for a minute.
 - **Throw away:** nothing today. What nobody uses any more goes where its label and your town say, and the adult brings it there, closed, in its own bottle. Wash your hands with soap at the end.
-- **If something goes wrong:** what gets on the skin or into an eye is rinsed off at once with running water, for at least 20 minutes, and somebody calls while you rinse. If somebody has swallowed something, call at once and do not make this person throw up. @sec:scl-if has all first steps. Write the number of the poison centre or the emergency number of your country here before you start: ______
+- **If something goes wrong:** what gets on the skin or into an eye is rinsed off at once with a lot of running water. Somebody calls while you rinse, and you do not stop until they tell you to. If nobody can call, rinse for at least 20 minutes first. If somebody has swallowed something, call at once and do not make this person throw up. @sec:scl-if has all first steps. Write the number of the poison centre or the emergency number of your country here before you start: ______
 
 :::
 

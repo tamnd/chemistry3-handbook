@@ -1,0 +1,45 @@
+# P4, chapter 2. A and B react one for one with r = k[A][B], and B starts with m times as much as A. The constant is the slope of the
+# line through ln A until 75 percent of A are gone, over k[B]0. The still picture is figs/P4/p4-02-excess-slider.py: m = 5.
+inputs:
+  - key: m
+    label: {en: "B for each A, <var>m</var>", vi: "Số B cho mỗi A, <var>m</var>"}
+    min: 1
+    max: 100
+    step: 1
+    start: 5
+readout:
+  - key: left
+    label: {en: "Left of B at the end", vi: "B còn lại lúc cuối"}
+    unit: "%"
+    digits: 1
+  - key: low
+    label: {en: "The constant is too small by", vi: "Hằng số nhỏ hơn giá trị đúng"}
+    unit: "%"
+    digits: 1
+  - key: rule
+    label: {en: "The rule 1/(2<var>m</var>) says", vi: "Quy tắc 1/(2<var>m</var>) cho"}
+    unit: "%"
+    digits: 1
+say:
+  equal:
+    en: "Equal amounts. This is no excess at all: the curve is of order two, and one constant for a line through its logarithm means nothing."
+    vi: "Hai lượng bằng nhau. Đây không phải là dư: đường cong có bậc hai, và một hằng số lấy từ đường thẳng qua logarit của nó không có nghĩa."
+  small:
+    en: "A small excess. B falls to {left} percent on the way, and the constant comes out {low} percent too small."
+    vi: "Dư ít. Trên đường đi B giảm còn {left} phần trăm, và hằng số đọc được nhỏ hơn {low} phần trăm."
+  ten:
+    en: "To the eye the two curves are one. The constant is still {low} percent too small, and nothing in this run tells you so."
+    vi: "Nhìn bằng mắt, hai đường là một. Hằng số vẫn nhỏ hơn {low} phần trăm, và không gì trong lần chạy này cho bạn biết điều đó."
+  large:
+    en: "B hardly moves. The constant is within {low} percent of the true one."
+    vi: "B gần như không đổi. Hằng số chỉ lệch {low} phần trăm so với giá trị đúng."
+# The first number was found with a second program (numpy, 200 points): 0.90265 for m = 5. The rule says 1 - 1/10 = 0.9.
+checks:
+  - in: {m: 5}
+    out: {left: 80, read: 0.9026528052780954, low: 9.734719472190456, rule: 10, say: small}
+  - in: {m: 1}
+    out: {left: 0, read: 0.43482170552681326, low: 56.51782944731867, rule: 50, say: equal}
+  - in: {m: 10}
+    out: {left: 90, read: 0.9519186808939154, low: 4.808131910608459, rule: 5, say: ten}
+  - in: {m: 100}
+    out: {left: 99, read: 0.9952415481460197, low: 0.4758451853980272, rule: 0.5, say: large}
