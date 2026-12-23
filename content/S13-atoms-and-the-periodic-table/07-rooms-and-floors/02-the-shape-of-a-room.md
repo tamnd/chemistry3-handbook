@@ -18,9 +18,11 @@ Both clouds have one thing in common. They look the same from each side, like a 
 An [orbital]{.idx} is the rule that says how often the electron is found at each place. To each orbital belong one cloud and one energy. Its name has the number of the shell and a letter for the form, for example 1s or 2s.
 :::
 
+Step 2 of Chapter 5 and shell 2 of Chapter 6 have the same number, and this number stands before the letter.
+
 An orbital is a rule and not a box with walls. All the same we will often call it a *room*. The word helps with the question that comes next: how many electrons fit in?
 
-You may ask what the letter s stands for. More than a hundred years ago it was a word for a kind of line in the light of metals. The word is forgotten and the letter has stayed. If it helps you, think of "sphere".
+You may ask what the letter s stands for. It stood for *sharp*. More than a hundred years ago this was the name of a kind of line in the light of metals. The name has nothing to do with the cloud, and only the letter has stayed. If it helps you, think of "sphere".
 
 ## A cloud with two halves {#sec:roo-two-halves}
 
