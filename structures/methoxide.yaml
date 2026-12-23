@@ -1,0 +1,10 @@
+id: methoxide
+name: methoxide ion
+formula: CH3O
+charge: -1
+smiles: "C[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.5, 0]
+    - [0.5, 0]

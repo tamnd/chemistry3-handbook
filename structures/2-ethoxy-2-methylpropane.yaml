@@ -1,0 +1,15 @@
+id: 2-ethoxy-2-methylpropane
+name: 2-ethoxy-2-methylpropane
+formula: C6H14O
+charge: 0
+smiles: "CCOC(C)(C)C"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.979, -0.429]
+    - [-1.113, 0.071]
+    - [-0.247, -0.429]
+    - [0.619, 0.071]
+    - [1.119, -0.795]
+    - [0.119, 0.937]
+    - [1.485, 0.571]
