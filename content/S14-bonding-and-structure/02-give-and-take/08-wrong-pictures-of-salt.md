@@ -19,7 +19,7 @@ On the left the wrong idea, with one bond and three weaker forces in a flat laye
 ::: misconception mis:giv-moving-is-the-bond (The ionic bond is the electron that moved)
 *"An ionic bond is when a metal gives an electron to a non-metal."* Pupils in a study said it like this, and more advanced students spoke of the lattice in its place [@coll2003].
 
-A question: pour two salt solutions together, one with $\ce{Ag+}$ and one with $\ce{Cl-}$. White silver chloride falls to the bottom. Which electron moved?
+A question: suppose that somebody in a laboratory pours two salt solutions together, one with $\ce{Ag+}$ and one with $\ce{Cl-}$. White silver chloride falls to the bottom. Which electron moved?
 
 None did. The ions were ions before, each in its own bottle. Yet they form a solid, and the hold in it is ionic. So the moving of an electron is one way to get ions, and it is not the hold. The hold is the pull (@sec:giv-the-pull-pays).
 :::

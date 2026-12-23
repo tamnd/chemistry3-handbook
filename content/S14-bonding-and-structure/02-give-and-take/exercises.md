@@ -27,7 +27,7 @@ For @exr:giv-who-are-they. The number in the middle is the number of protons.
 :::
 
 ::: exercise exr:giv-three-jars {level=1 kind=data views=true}
-Three jars have the labels $\ce{KCl(s)}$, $\ce{KCl(l)}$ and $\ce{KCl(aq)}$. One of them stands in an oven at 800 °C. Which one? Draw for each jar six ions as you think they are arranged. In which jars does a lamp shine when you put in two plates with a battery?
+This problem is only for paper (see @pit:giv-no-cell-at-home). Three jars have the labels $\ce{KCl(s)}$, $\ce{KCl(l)}$ and $\ce{KCl(aq)}$. One of them stands in an oven at 800 °C. Which one? Draw for each jar six ions as you think they are arranged. In which jars does a lamp shine when you put in two plates with a battery?
 :::
 
 ## Two ideas at once
@@ -61,7 +61,7 @@ In a salt mine a worker puts a blade on a clear block and taps on it once. The b
 :::
 
 ::: exercise exr:giv-lamp-test {level=2 kind=data}
-A white solid is tested with a lamp and a battery three times. Cold and dry: dark. Melted at 780 °C: bright. In water at 20 °C: bright. Sugar gives dark, dark and dark. What are the particles of the white solid? Which state symbol belongs to each test? Could the solid be KBr, KCl or NaCl? Use the table of @lab:giv-eight-salts.
+A teacher reports a test, and you do it only on paper (see @pit:giv-no-cell-at-home). A white solid is tested with a lamp and a battery three times. Cold and dry: dark. Melted at 780 °C: bright. In water at 20 °C: bright. Sugar gives dark, dark and dark. What are the particles of the white solid? Which state symbol belongs to each test? Could the solid be KBr, KCl or NaCl? Use the table of @lab:giv-eight-salts.
 :::
 
 ::: exercise exr:giv-neighbours-of-chloride {level=2 kind=derivation}

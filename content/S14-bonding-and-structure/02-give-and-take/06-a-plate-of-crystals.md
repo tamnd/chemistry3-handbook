@@ -19,7 +19,7 @@ You dissolve two salts, let two puddles dry, and count corners. It takes 20 minu
 ::: safety
 
 - **Who:** an adult pours the warm water. If you are under 14, an adult is beside you for the whole lab.
-- **Wear:** safety glasses while you stir and pour, and again at the end when you wash the crust off.
+- **Wear:** safety glasses, both of you, while you stir and pour, and again at the end when you wash the crust off.
 - **The water is warm and not hot:** 50 °C at most. Water from the warm tap is enough. No kettle and no stove.
 - **Nobody eats or tastes anything.** Epsom salt is a medicine, and too much of it makes you ill. Put a note beside the plate: "salts, not food".
 - **The place:** the plate stands open for days. Choose a place that no small child and no pet can reach, and not the kitchen table.
@@ -27,8 +27,8 @@ You dissolve two salts, let two puddles dry, and count corners. It takes 20 minu
 - **Nothing else goes into the cups:** no cleaner, no vinegar and no wires. A current through table salt and water can make chlorine, a poisonous gas.
 - **Cleaning:** wash the crust off with water. Do not scrape it, because splinters can fly.
 - **Throw away:** both salts go down the sink with much water. Wash your hands.
-- **In an eye:** rinse at once with running water for at least 15 to 20 minutes [@poisoncontrol2026].
-- **If somebody eats from the plate or drinks from a cup,** call the poison centre of your country, also when the person feels well. Write the number here before you start: ______
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **If somebody eats from the plate or drinks from a cup,** call the poison centre of your country, also when the person feels well. Write the number here before you start: ______ If the person is very sleepy, has a seizure or does not breathe well, call the emergency number at once.
 
 :::
 
@@ -89,11 +89,11 @@ One plate does not prove the rule for all salts. It shows that this plate did no
 No reader has sent a result yet. These are the causes that we expect.
 
 - **Only a white crust, no single crystals.** The water left too fast. Try again in a cooler place, and lay a sheet of paper loosely over the plate.
-- **The Epsom side stays wet.** The air is damp, or the room is warm and wet like a bathroom. Wait two days more in a dry room.
+- **The Epsom side stays wet.** The air is damp, or the room is warm and wet like a bathroom. Wait two days more in a dry room, again in a place that no small child and no pet can reach.
 - **The squares are so small that you cannot count.** Take a thinner film of liquid for tiny crystals and a deeper puddle for larger ones. So use three teaspoons in place of two.
 - **Needles on both sides.** Perhaps the two spoons changed places. Then the liquids are mixed, and you start with clean cups.
 
 ## Change one thing
 
-- Take a second plate of another material. Do the cubes stay cubes?
+- Take a second old plate of another material, and put it in the same safe place. It stays with your lab things too. Do the cubes stay cubes?
 - Cover one of two equal plates with paper, so that it dries more slowly. On which one are the crystals larger?
