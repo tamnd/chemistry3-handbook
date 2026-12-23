@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.85pt" height="52.32pt" viewBox="0 0 308.85 52.32">
 <!-- figure f3-06-density-in-the-head from figs/F3/f3-06-density-in-the-head.py, function density_in_the_head; fig:prp-density-in-the-head -->
-<metadata id="m3-figure">{"name": "f3-06-density-in-the-head", "source": "figs/F3/f3-06-density-in-the-head.py", "function": "density_in_the_head", "labels": ["fig:prp-density-in-the-head"], "sha256": "65f3b9c5ebdb9f94afaf5d39531a84f2fc39d75c76ef0909da82ea91b031f0cf", "kind": "graph", "alt": "Three groups of bars for mass, volume and density, in percent. With 0.1 and 1 the density has 1.00. With 1 and 2 it has 2.24. With 1 and 1 it has 1.41."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-density-in-the-head", "source": "figs/F3/f3-06-density-in-the-head.py", "function": "density_in_the_head", "labels": ["fig:prp-density-in-the-head"], "sha256": "06d1cc55ff6b121993ca2d6e421981bacb1e73004eb38a0874b0a9b56a5fbf98", "kind": "graph", "alt": "Three groups of bars for mass, volume and density, in percent. With 0.1 and 1 the density has 1.00. With 1 and 2 it has 2.24. With 1 and 1 it has 1.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

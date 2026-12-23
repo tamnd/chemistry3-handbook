@@ -21,7 +21,7 @@ STUFF = materials()
 # Things that a lab lists under "You need" and not in the head of its block: {name: {chapter: a phrase of the chapter that shows it}}.
 MORE = {"kitchen-scale": {5: "| Kitchen scale | steps of 1 g", 6: "| Measuring jug, or a kitchen scale |", 8: "A kitchen scale or a jug with marks",
                           13: "| Kitchen scale | steps of 1 g"},
-        "thermometer": {6: "| Kitchen thermometer with a display |"}, "measuring-jug": {5: "| Plastic jug for 500 mL or more |"}}
+        "thermometer": {6: "| Kitchen thermometer with a display |", 10: "| Electronic kitchen thermometer, no glass one |"}, "measuring-jug": {5: "| Plastic jug for 500 mL or more |"}}
 for key, where in MORE.items():
     for chapter, words in where.items():
         text = ""
@@ -47,7 +47,7 @@ TABLE = [(name, sorted(STUFF[key]), total(key)) for key, name in ROWS]
 assert dict((n, t) for n, _, t in TABLE)["clean sand"] == "60 g"
 
 ALT = ("A table of dots with seventeen things of the kit against the fourteen chapters, and the amount for all labs. Food colour and the "
-       "measuring jug serve in the most chapters. Most dots stand under Chapter 7. Chapters 1, 2, 10, 11, 13 and 14 have few or none.")
+       "measuring jug serve in the most chapters. Most dots stand under Chapter 7. Chapters 1, 2, 11, 13 and 14 have few or none. Chapter 10 has four: salt, ice, the pocket scale and the thermometer.")
 
 DX, DY = 0.5, 0.44
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.48pt" height="114.64pt" viewBox="0 0 384.48 114.64">
 <!-- figure f1-09-prob-squares from figs/F1/f1-09-prob-squares.py, function prob_squares; fig:eig-prob-squares -->
-<metadata id="m3-figure">{"name": "f1-09-prob-squares", "source": "figs/F1/f1-09-prob-squares.py", "function": "prob_squares", "labels": ["fig:eig-prob-squares"], "sha256": "6c968cb7d84e98eb699bf15fbe7493b32dfe76d3a527cf36790da7a4734ac360", "kind": "drawing", "alt": "Three grids with a dashed unit square. In the first the blue side ends at (2, 1) and the red-brown one at (0, 1). In the second the blue side ends at (1, 0) and the red-brown one at (1, 1). In the third the blue side ends at (0, 1) and the red-brown one at (1, 0)."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-prob-squares", "source": "figs/F1/f1-09-prob-squares.py", "function": "prob_squares", "labels": ["fig:eig-prob-squares"], "sha256": "c71df728ece489488f2e39e28d44e256a19dc9e32cd669d184ff2ca31494d79c", "kind": "drawing", "alt": "Three grids with a dashed unit square. In the first the blue side ends at (2, 1) and the red-brown one at (0, 1). In the second the blue side ends at (1, 0) and the red-brown one at (1, 1). In the third the blue side ends at (0, 1) and the red-brown one at (1, 0)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

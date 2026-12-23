@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.87pt" height="164.69pt" viewBox="0 0 352.87 164.69">
 <!-- figure f1-02-candle-or-atoms from figs/F1/f1-02-candle-or-atoms.py, function candle_or_atoms; fig:lgs-candle-or-atoms -->
-<metadata id="m3-figure">{"name": "f1-02-candle-or-atoms", "source": "figs/F1/f1-02-candle-or-atoms.py", "function": "candle_or_atoms", "labels": ["fig:lgs-candle-or-atoms"], "sha256": "f73cca4bdd2f5b8a02857059ea8936f6d4e145b2cde9578eb3b9a96b7d820782", "kind": "drawing", "alt": "Two rows of pictures for the days 0, 4, 8 and 12. A candle has its full height, then half, and at 8 days it is gone. Of 32 atoms there are 16 after 4 days, 8 after 8 days and 4 after 12 days."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-candle-or-atoms", "source": "figs/F1/f1-02-candle-or-atoms.py", "function": "candle_or_atoms", "labels": ["fig:lgs-candle-or-atoms"], "sha256": "e7598338f9d31cdadeaacdf59e6567e50189067e7c7a7d68addc03c3f37515cb", "kind": "drawing", "alt": "Two rows of pictures for the days 0, 4, 8 and 12. A candle has its full height, then half, and at 8 days it is gone. Of 32 atoms there are 16 after 4 days, 8 after 8 days and 4 after 12 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Đếm
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/02-counting.md
-source_hash: fa90a4dd
+source_hash: 5db6f77f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Dãy mười đồng xu nào khó gặp hơn, NNNNNNNNNN hay NSSNSNNSSN? Chẳng
 
 Nếu bạn đã chọn dãy thứ nhất, thì sau câu trả lời sai có một ý đúng. Bạn đã thấy dãy thứ hai là một trong cả một đám đông. Nó có năm mặt ngửa, và 252 trong 1024 dãy có năm mặt ngửa. Chỉ một dãy có mười. *Dãy* này cũng hiếm như dãy kia. *Loại dãy* thì không. Ta cần hai từ để khỏi lẫn hai điều ấy.
 
-::: definition def:why-ways (Cách sắp xếp, cách chia và số cách) {lean="none: các từ cho một phép đếm; bản thân phép đếm đến cùng với quy tắc về số cách"}
+::: definition def:why-ways (Cách sắp xếp, cách chia và số cách)
 Một [cách sắp xếp]{.idx} nói mỗi đồng xu hiện mặt nào, hoặc mỗi hạt ở đâu. Một cách chia chỉ nói mỗi loại có bao nhiêu. Số cách $W$ của một cách chia là số cách sắp xếp của nó.
 :::
 

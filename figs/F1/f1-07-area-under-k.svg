@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="141.1pt" viewBox="0 0 375.73 141.1">
 <!-- figure f1-07-area-under-k from figs/F1/f1-07-area-under-k.py, function area_under_k; fig:req-area-under-k -->
-<metadata id="m3-figure">{"name": "f1-07-area-under-k", "source": "figs/F1/f1-07-area-under-k.py", "function": "area_under_k", "labels": ["fig:req-area-under-k"], "sha256": "ba67d2ea5cc9de8e19b406c966d02d771d8b3b04009a9e5f0dbdae8e090e9206", "kind": "graph", "alt": "Five blocks side by side over the day from 0 to 630 minutes. Their heights are the constant in thousandths per minute. The block from 240 to 330 minutes is the highest with 3.8, and the last one is the lowest with 2.8. A dashed line at 3.15 is the constant of the first two hours."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-area-under-k", "source": "figs/F1/f1-07-area-under-k.py", "function": "area_under_k", "labels": ["fig:req-area-under-k"], "sha256": "8e961df4a095447c9fdb95f54cde4ff5090c90533cf5b9b22a232e935cd544f9", "kind": "graph", "alt": "Five blocks side by side over the day from 0 to 630 minutes. Their heights are the constant in thousandths per minute. The block from 240 to 330 minutes is the highest with 3.8, and the last one is the lowest with 2.8. A dashed line at 3.15 is the constant of the first two hours, from the best line through the first nine readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

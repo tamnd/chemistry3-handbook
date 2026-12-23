@@ -1,4 +1,5 @@
 "(a)~4 particles": "(a)~4 hạt"
 "(b)~20 particles": "(b)~20 hạt"
 "(c)~100 particles": "(c)~100 hạt"
-"Three bar charts of the number of ways against the particles in the left half. With 4 particles the bars are 1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184756 ways at the top. With 100 particles they form a narrow peak around 50 with 1.0 times 10 to the 29 ways at the top.": "Ba biểu đồ cột về số cách theo số hạt ở nửa trái. Với 4 hạt, các cột là 1, 4, 6, 4, 1. Với 20 hạt, các cột làm thành một ngọn đồi quanh 10, với 184756 cách ở đỉnh. Với 100 hạt, chúng làm thành một đỉnh hẹp quanh 50, với 1,0 nhân 10 mũ 29 cách ở đỉnh."
+"Three bar charts of the number of ways against the particles in the left half. With 4 particles the bars are 1, 4, 6, 4, 1. With 20 particles the bars form a hill around 10 with 184,756 ways at the top. With 100 particles they form a narrow peak around 50 with 1.0 times 10 to the 29 ways at the top.": "Ba biểu đồ cột về số cách theo số hạt ở nửa trái. Với 4 hạt, các cột là 1, 4, 6, 4, 1. Với 20 hạt, các cột làm thành một ngọn đồi quanh 10, với 184 756 cách ở đỉnh. Với 100 hạt, chúng làm thành một đỉnh hẹp quanh 50, với 1,0 nhân 10 mũ 29 cách ở đỉnh."
+"$184{,}756$": "$184\\,756$"

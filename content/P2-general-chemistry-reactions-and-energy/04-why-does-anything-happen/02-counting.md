@@ -6,7 +6,7 @@ Which row of ten coins is less likely, HHHHHHHHHH or HTTHTHHTTH? Neither. The fi
 
 If you chose the first row, there was a good thought behind the wrong answer. You saw that the second row is one of a crowd. It has five heads, and 252 of the 1024 rows have five heads. Only one row has ten. The *row* is as rare as the other. The *kind of row* is not. We need two words to keep the two apart.
 
-::: definition def:why-ways (Arrangement, split and ways) {lean="none: words for a count; the count itself comes with the rule for ways"}
+::: definition def:why-ways (Arrangement, split and ways)
 An [arrangement]{.idx} says for each coin which side it shows, or for each particle where it is. A split says only how many there are of each sort. The number of ways $W$ of a split is the number of its arrangements.
 :::
 
@@ -105,7 +105,7 @@ The packets go from A to B, though no step has a preference. At the start 21 pla
 Let the program run for a long time and note how often each split occurs. @fig:why-ways-of-sharing compares this with the count of the ways. The two agree, and this is a check of the program, because it starts from steps and the count starts from arrangements.
 
 ::: figure fig:why-ways-of-sharing {fig=p2-04-ways-of-sharing width=1}
-How often solid A holds a given number of the 50 packets. Bars: 100 runs of `two-blocks` with 20 000 steps each. Dots: the number of ways of the split, divided by all ways. Left: 25 and 25 places. Right: 10 and 40 places.
+How often solid A holds a given number of the 50 packets. Bars: 100 runs of `two-blocks` with 20,000 steps each. Dots: the number of ways of the split, divided by all ways. Left: 25 and 25 places. Right: 10 and 40 places.
 :::
 
 On the right solid A has 10 places and B has 40. Now the peak is not at one half of the energy. It is near 10 packets for A and 40 for B, and that is one packet for each place in both. The small solid has less energy than the large one, and still no more heat flows between them.

@@ -19,5 +19,5 @@ def half_or_thousand(c):
             low = y + 1.1 * (1 - k)
             c.polygon([(0, low), (w, low), (w, low + 0.7), (0, low + 0.7)], fill=colour, color=colour, width=0.3)
             c.text((-0.3, low + 0.35), ("cleaner, pH 3", "shampoo, pH 6")[k], pos="left", gap=0)
-            c.text((w + 0.3, low + 0.35), words or ("1,000", "1")[k], pos="right", gap=0, color=colour)
+            c.text((w + 0.3, low + 0.35), words or ("1000", "1")[k], pos="right", gap=0, color=colour)
         c.text((0, y + 2.15), what, pos="right", gap=0, color="muted")

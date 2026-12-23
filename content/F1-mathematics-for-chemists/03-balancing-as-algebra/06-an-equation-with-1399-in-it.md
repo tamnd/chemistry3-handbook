@@ -1,5 +1,5 @@
 ---
-title: An equation with 1,399 in it
+title: An equation with 1399 in it
 ---
 
 **A lab on paper.** You need this page, a pencil and half an hour. No person has tested it yet.
@@ -15,7 +15,7 @@ Nobody claims that this reaction runs in any flask. It is a puzzle about countin
 
 Before you start, write down two guesses. How many numbers are free? And how large is the number in front of $\ce{H2SO4}$?
 
-::: lab lab:bal-long (An equation with 1,399 in it) {kind=activity materials=none}
+::: lab lab:bal-long (An equation with 1399 in it) {kind=activity materials=none}
 
 1. **Read the monster.** Call it G. Count its atoms of Cr, N, H, C and O. The number 6 outside the round bracket multiplies all that is in it, and so does the 4 outside the square bracket.
 2. **Write the table.** One row for each element, one column for each substance. How many rows are there? Is a row for the charge needed?
@@ -60,7 +60,7 @@ $$ 2.5m = 294g, \qquad m = 117.6g. $$
 
 **Whole numbers.** $117.6$ is $588/5$, so $g$ must be a multiple of 5. The $3.5g$ needs an even $g$. The smallest number that is both is 10. That is where the 10 comes from. With it,
 
-$$ \nu = (-10,\ -1{,}176,\ -1{,}399,\ 35,\ 1{,}176,\ 420,\ 660,\ 223,\ 1{,}879). $$ {#eq:bal-long}
+$$ \nu = (-10,\ -1176,\ -1399,\ 35,\ 1176,\ 420,\ 660,\ 223,\ 1879). $$ {#eq:bal-long}
 
 **The test.** @fig:bal-long-check adds up the oxygen. Both sides have 10,540 atoms.
 
@@ -78,6 +78,6 @@ How near was your guess for $\ce{H2SO4}$? Most people think that the numbers in 
 
 ## Change one thing
 
-- Suppose you miscount the monster and find 95 H in place of 96. Go through the lines again with $47.5g$ for the hydrogen. You get $m = 117.4g$, and with $g = 10$ the numbers are whole again: 1,174 of $\ce{KMnO4}$ and 1,396 of $\ce{H2SO4}$. Your test of the oxygen will be perfect. What does that say about such a test?
+- Suppose you miscount the monster and find 95 H in place of 96. Go through the lines again with $47.5g$ for the hydrogen. You get $m = 117.4g$, and with $g = 10$ the numbers are whole again: 1174 of $\ce{KMnO4}$ and 1396 of $\ce{H2SO4}$. Your test of the oxygen will be perfect. What does that say about such a test?
 - Leave the $\ce{CO2}$ out of the list. How many numbers are free now? What does the row of carbon say?
 - Put $\ce{NO2}$ on the list as a tenth substance. How many numbers are free, and who has to choose?

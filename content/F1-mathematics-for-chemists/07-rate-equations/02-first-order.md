@@ -102,7 +102,7 @@ That is four o'clock in the next morning. *Check:* three half-lives are 18 h and
 
 Only the quotient counts, and each further factor of ten costs the same time (@fig:req-factors-of-ten).
 
-| Share that is left | 1/2 | 1/e | 1/10 | 1/100 | 1/1,000 |
+| Share that is left | 1/2 | 1/e | 1/10 | 1/100 | 1/1000 |
 | --- | --- | --- | --- | --- | --- |
 | Time in units of $1/k$ | 0.693 | 1 | 2.303 | 4.605 | 6.908 |
 | For the bottle | 6.0 h | 8.7 h | 20.0 h | 39.9 h | 59.9 h |
@@ -142,7 +142,7 @@ $$ \ln\frac{c}{c_0} = -\int_0^t k\,\mathrm{d}t'. $$ {#eq:req-k-varies}
 So the logarithm keeps count of the *area* under $k$ (@fig:req-area-under-k). Between 240 and 330 minutes, on the way to the warmest reading, the logarithm falls by 0.0038 per minute. In the last three hours it falls by 0.0028. The curve needs no new law. It needs a room with a steady temperature. Wilhelmy says so himself: he explains the small deviations by the irregularities of the temperature [@wilhelmy1850; @leicester1952].
 
 ::: figure fig:req-area-under-k {fig=f1-07-area-under-k width=1}
-The constant in five parts of the day, from the readings of 1850. The area of all blocks together is 2.03, and this is $\ln(100/13.1)$. The dashed line is the constant of the first two hours. The three temperatures are those that Wilhelmy gives [@wilhelmy1850].
+The constant in five parts of the day, from the readings of 1850. The area of all blocks together is 2.03, and this is $\ln(100/13.1)$. The dashed line is the constant of the first two hours, 3.15, from the best line through the first nine readings. The three temperatures are those that Wilhelmy gives [@wilhelmy1850].
 :::
 
 This is a good habit: when a solution does not fit, do not throw the equation away at once. Go through the derivation and ask of each step what it needed.

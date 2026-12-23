@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.66pt" height="172.48pt" viewBox="0 0 374.66 172.48">
 <!-- figure f1-07-fit-valley from figs/F1/f1-07-fit-valley.py, function fit_valley; fig:req-fit-valley -->
-<metadata id="m3-figure">{"name": "f1-07-fit-valley", "source": "figs/F1/f1-07-fit-valley.py", "function": "fit_valley", "labels": ["fig:req-fit-valley"], "sha256": "121fae6fbb243db8d90c9bbb4d499defa2339bd1e647223957edad127a51d4a0", "kind": "graph", "alt": "Left: a map with the half-life of the first step across and that of the second step upwards, both from 20 to 1,500 minutes on logarithmic axes. A light band runs in an arch and has two dark places, one at 660 and 55 and one at 55 and 660. Right: the six readings with two curves that lie on each other and pass through them, and a third one for 660 and 90 minutes that runs too low."}</metadata>
+<metadata id="m3-figure">{"name": "f1-07-fit-valley", "source": "figs/F1/f1-07-fit-valley.py", "function": "fit_valley", "labels": ["fig:req-fit-valley"], "sha256": "a0a8dd9a533d9855b5d187874c14fc912ad49bc072b0befff946001363874ae1", "kind": "graph", "alt": "Left: a map with the half-life of the first step across and that of the second step upwards, both from 20 to 1500 minutes on logarithmic axes. A light band runs in an arch and has two dark places, one at 660 and 55 and one at 55 and 660. Right: the six readings with two curves that lie on each other and pass through them, and a third one for 660 and 90 minutes that runs too low."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

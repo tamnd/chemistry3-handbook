@@ -22,12 +22,12 @@ def share_of_heads(a, b):
     assert abs(sum(ends) / len(ends)) < 3 * 50 / len(ends) ** 0.5 and 44 < (sum(x * x for x in ends) / len(ends)) ** 0.5 < 56
     ks = range(0, N + 1, STEP)
     a.caption = "heads minus half"
-    pl.plot_frame(a, 0, N, -100, 100, x=r"\text{throws}", y="", xticks=(0, 5000, 10000), xticklabels=("0", "5,000", "10,000"), yticks=(-100, -50, 0, 50, 100))
+    pl.plot_frame(a, 0, N, -100, 100, x=r"\text{throws}", y="", xticks=(0, 5000, 10000), xticklabels=("0", "5000", "10,000"), yticks=(-100, -50, 0, 50, 100))
     a.polygon([(k, math.sqrt(k) / 2) for k in ks] + [(k, -math.sqrt(k) / 2) for k in reversed(ks)], fill=tint(MARK, 0.75), color="none", width=0)
     a.segment((0, 0), (N, 0), width=0.8)
     a.path([(k, line[k]) for k in ks], color=HEAVY, width=1.1)
     b.caption = "share of heads"
-    pl.plot_frame(b, 0, N, 0.4, 0.6, x=r"\text{throws}", y="", xticks=(0, 5000, 10000), xticklabels=("0", "5,000", "10,000"), yticks=(0.4, 0.45, 0.5, 0.55, 0.6))
+    pl.plot_frame(b, 0, N, 0.4, 0.6, x=r"\text{throws}", y="", xticks=(0, 5000, 10000), xticklabels=("0", "5000", "10,000"), yticks=(0.4, 0.45, 0.5, 0.55, 0.6))
     cut = [k for k in range(25, N + 1, 25)]
     b.polygon([(k, 0.5 + 0.5 / math.sqrt(k)) for k in cut] + [(k, 0.5 - 0.5 / math.sqrt(k)) for k in reversed(cut)], fill=tint(MARK, 0.75),
               color="none", width=0)

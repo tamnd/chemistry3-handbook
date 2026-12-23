@@ -1,0 +1,1 @@
+- Safety: The list of materials allows tea bags in warm water, at most three in one run, with an adult who pours; tea from a lab table is no drink.

@@ -143,7 +143,7 @@ Five of the six lines go straight on, as far as a pencil can show it. Only numbe
 :::
 
 ::: solution exr:nuc-draw-paths
-In the left atom the push is far too soft to turn a particle of 7.69 MeV: the top of the hill is at 0.0027 MeV. In the right atom number 1 is far from the centre, and you will have drawn it straight. Many people draw number 2 with a sharp bend, and the point invites you to do it. But from the count in @sec:nuc-large-turns-are-rare the target is 5,600 times narrower than the atom. In your drawing that is thinner than the line of the pencil, and number 2 misses it by hundreds of its widths. It goes straight on. Number 3 runs into the centre, stops 29.6 fm before it, and returns the way it came. If your drawing has more bends than this, it is to be blamed on the dot, which is far too large.
+In the left atom the push is far too soft to turn a particle of 7.69 MeV: the top of the hill is at 0.0027 MeV. In the right atom number 1 is far from the centre, and you will have drawn it straight. Many people draw number 2 with a sharp bend, and the point invites you to do it. But from the count in @sec:nuc-large-turns-are-rare the target is 5600 times narrower than the atom. In your drawing that is thinner than the line of the pencil, and number 2 misses it by hundreds of its widths. It goes straight on. Number 3 runs into the centre, stops 29.6 fm before it, and returns the way it came. If your drawing has more bends than this, it is to be blamed on the dot, which is far too large.
 :::
 
 ::: answer exr:nuc-glass-of-water
@@ -151,7 +151,7 @@ $2.6\times10^{21}$ atoms, with a mass of about 9 mg.
 :::
 
 ::: solution exr:nuc-glass-of-water
-$250/18.015 = 13.9$ mol of water has 27.8 mol of hydrogen atoms. Divide by 6,420, and 0.0043 mol are ²H. Times the Avogadro constant, that is $2.6\times10^{21}$ atoms, and $0.0043 \times 2.014 = 0.0087$ g. As for your neighbour: ²H is stable, it was in every glass that he has ever drunk, and it is in his own body with the water there. A word on a label is not a danger. The question is what the atom does, and this one does nothing.
+$250/18.015 = 13.9$ mol of water has 27.8 mol of hydrogen atoms. Divide by 6420, and 0.0043 mol are ²H. Times the Avogadro constant, that is $2.6\times10^{21}$ atoms, and $0.0043 \times 2.014 = 0.0087$ g. As for your neighbour: ²H is stable, it was in every glass that he has ever drunk, and it is in his own body with the water there. A word on a label is not a danger. The question is what the atom does, and this one does nothing.
 :::
 
 ::: answer exr:nuc-two-circles

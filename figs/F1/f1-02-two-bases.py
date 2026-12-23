@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure, tint
 
 
 @figure("f1-02-two-bases", size=(FULL, 1.75), kind="graph",
-        alt="A ruler. The numbers 1, 10, 100 and 1,000 stand above it. Its upper edge has the decimal logarithm, 0 to 3, and its lower edge "
+        alt="A ruler. The numbers 1, 10, 100 and 1000 stand above it. Its upper edge has the decimal logarithm, 0 to 3, and its lower edge "
             "has the natural logarithm, 0 to 6, with marks that are 2.303 times as close. The 1 above stands over 2.303 below.")
 def two_bases(c):
     unit, lo, hi = 6.0, 1.3, 3.7

@@ -19,7 +19,7 @@ So two things pull against each other. The density falls on the way out, and the
 | Distance, pm | Density, $10^{-6}$ per $\text{pm}^3$ | Room of the shell, $\text{pm}^3$ | Dots of 10,000 |
 |---:|---:|---:|---:|
 | 5 | 1.78 | 314 | 5.6 |
-| 20 | 1.01 | 5,030 | 51 |
+| 20 | 1.01 | 5030 | 51 |
 | 53 | 0.291 | 35,200 | 102 |
 | 100 | 0.0491 | 126,000 | 62 |
 | 200 | 0.00112 | 503,000 | 5.6 |

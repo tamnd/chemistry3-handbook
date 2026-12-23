@@ -1,0 +1,11 @@
+title: "Cho một proton, nhận một proton"
+budget: 60
+concepts: [acid, base, ph, acid-constant]
+figures: [p2-08-opening, p2-08-three-views-acid, p2-08-proton-handover, p2-08-pairs, p2-08-ethanoic-hydroxide-arrows, p2-08-proton-relay, p2-08-hydronium-3d, p2-08-water-ions-count, p2-08-kw-hyperbola, p2-08-kw-with-temperature, p2-08-ph-ladder, p2-08-factor-of-ten, p2-08-cabbage-spectrum, p2-08-dye-two-forms, p2-08-strong-weak-grid, p2-08-same-ph-two-bottles, p2-08-pka-ruler, p2-08-weak-acid-bars, p2-08-cubic-root, p2-08-short-formula-error, p2-08-split-against-dilution, p2-08-ph-against-log-c, p2-08-spread-charge, p2-08-chloro-ethanoic, p2-08-down-the-halogens, p2-08-carbonic-two-steps, p2-08-carbonate-fractions, p2-08-rain, p2-08-misconception-strong, p2-08-misconception-stomach, p2-08-summary-three-views, p2-08-problem-unknown-box, p2-08-solution-box, p2-08-ammonium-pk, p2-08-ammonium-van-t-hoff, p2-08-lab-setup, p2-08-lab-hue, p2-08-energy-of-pulling, p2-08-ph-and-poh, p2-08-count-the-constant, p2-08-very-dilute, p2-08-soda-for-two, p2-08-split-in-a-thousand, p2-08-ammonia-mirror, p2-08-hue-two-errors, p2-08-ammonia-share, p2-08-misconception-count-h, p2-08-problem-aspirin, p2-08-which-formula, p2-08-labels-with-zeros, p2-08-which-hydrogen, p2-08-half-or-thousand, p2-08-glass-cell, p2-08-two-axes-two-misses]
+sims: [ph-solver]
+data: [bates-pinching-1949]
+sources: [wu2022, swanson2007, scorsin2025, nistwebbook2026, codata2022, iapws2024, eigen1967, nistfluid2026, pubchem2026, fda2007, reddy2016, tarun2014, dressman1990, noaa2026, zhang2021, iupac2026, wagman1968, bates1945, nistwebbook2026a, cox1989, lan2026, epa2026, mcclary2011, smith1996, ross1991, bates1949, bronsted1923, lowry1923, atkins2016, flowers2019, poisoncontrol2026, ukhsa2024, poisoncontrolbattery2026]
+source: content/P2-general-chemistry-reactions-and-energy/08-give-a-proton-take-a-proton/chapter.yaml
+source_hash: d24f4690
+translator: agent:vi-2026-12
+reviewed_by: ""

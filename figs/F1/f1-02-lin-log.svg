@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.8pt" height="153.52pt" viewBox="0 0 373.8 153.52">
 <!-- figure f1-02-lin-log from figs/F1/f1-02-lin-log.py, function lin_log; fig:lgs-lin-log -->
-<metadata id="m3-figure">{"name": "f1-02-lin-log", "source": "figs/F1/f1-02-lin-log.py", "function": "lin_log", "labels": ["fig:lgs-lin-log"], "sha256": "29d95e3890787b810939b378d0e8243c5abf6a96dcb2ada07a50ee2efb65d52f", "kind": "graph", "alt": "Two graphs of the same two substances against the time from 0 to 14 hours. On the left the axis goes evenly from 0 to 100 mg, and both are falling curves which meet at the start and at 10 hours. On the right the axis goes in powers of ten. One is a straight line, and the other falls steeply and then bends to the level. Two steps of 3.0 hours are marked on the straight line."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-lin-log", "source": "figs/F1/f1-02-lin-log.py", "function": "lin_log", "labels": ["fig:lgs-lin-log"], "sha256": "4c04c44469334272fb242d3898016114ff46413ac3f4f3a8e7b237cd66064964", "kind": "graph", "alt": "Two graphs of the same two substances against the time from 0 to 14 hours. On the left the axis goes evenly from 0 to 100 mg, and both are falling curves which meet at the start and at 10 hours. On the right the axis goes in powers of ten. One is a straight line, and the other falls steeply and then bends to the level. Two steps of 3.0 hours are marked on the straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

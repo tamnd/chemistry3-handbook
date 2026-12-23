@@ -1,0 +1,9 @@
+key: nistattenuation2026
+type: web
+title: "X-Ray Mass Attenuation Coefficients, Table 1: Material constants for elemental media"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html
+accessed: 2026-12-23
+open: true
+note: Read as a single value, the density of aluminium, 2.699 g/cm3. The page says that some of its densities are only nominal. The year is the year of reading.

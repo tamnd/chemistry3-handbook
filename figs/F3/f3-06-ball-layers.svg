@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.94pt" height="132.5pt" viewBox="0 0 336.94 132.5">
 <!-- figure f3-06-ball-layers from figs/F3/f3-06-ball-layers.py, function ball_layers; fig:prp-ball-layers -->
-<metadata id="m3-figure">{"name": "f3-06-ball-layers", "source": "figs/F3/f3-06-ball-layers.py", "function": "ball_layers", "labels": ["fig:prp-ball-layers"], "sha256": "1fc8baf61a73d1fe2f5d124e70df697f604b4ea5b71365d720025e7231bc9ee3", "kind": "graph", "alt": "On the left a ball with a radius of 15 millimetres and a thin red skin of 0.15 millimetres. On the right the skin as a flat square plate, 53 millimetres on a side and 0.15 millimetres thick: 0.42 cubic centimetres, 3 percent of the ball."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-ball-layers", "source": "figs/F3/f3-06-ball-layers.py", "function": "ball_layers", "labels": ["fig:prp-ball-layers"], "sha256": "45e090a11b9fd8fa91aa928d1f20160692b9bef86d4307f72e660807cf1c0ba9", "kind": "graph", "alt": "On the left a ball with a radius of 15 millimetres and a thin red skin of 0.15 millimetres. On the right the skin as a flat square plate, 53 millimetres on a side and 0.15 millimetres thick: 0.42 cubic centimetres, 3 percent of the ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

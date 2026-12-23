@@ -43,7 +43,7 @@ The smallest energy that is enough, $E_\mathrm{a}$, is the **activation energy**
 The model does not contain a rate law. It speaks of single balls. What does a whole crowd of them do?
 
 ::: simulation sim:fas-collide (A crowd of discs) {sim=collide}
-The program puts 1,000 discs of A and 1,000 of B in a flat box and lets them fly. It has only the laws of motion and the rule of @mod:fas-collision. It counts the reactions in each picosecond, for different numbers of A and of B.
+The program puts 1000 discs of A and 1000 of B in a flat box and lets them fly. It has only the laws of motion and the rule of @mod:fas-collision. It counts the reactions in each picosecond, for different numbers of A and of B.
 
 The counts follow the law $r = k\,[\mathrm{A}]^a\,[\mathrm{B}]^b$ with $a = 1.006 \pm 0.019$ and $b = 0.992 \pm 0.019$. The orders are one and one. Nobody told the program so.
 :::

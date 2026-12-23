@@ -62,7 +62,7 @@ The amount and the volume are fixed, so the pressure goes with $T$. The law spea
 :::
 
 ::: solution exr:gas-room-air
-A cubic metre is 1000 L, so $n = \frac{101.3 \times 50\,000}{8.314 \times 293.15} = 2078$ mol. Times 28.97 g/mol that is 60.2 kg. Most people guess far less, because nobody ever had to carry air. While the room warms, $p$ and $V$ stay, so $n$ goes with $1/T$. What stays is $288.15/298.15 = 0.966$ of the air. The rest, 3.4 percent or 2.0 kg, creeps out under the door.
+A cubic metre is 1000 L, so $n = \frac{101.3 \times 50{,}000}{8.314 \times 293.15} = 2078$ mol. Times 28.97 g/mol that is 60.2 kg. Most people guess far less, because nobody ever had to carry air. While the room warms, $p$ and $V$ stay, so $n$ goes with $1/T$. What stays is $288.15/298.15 = 0.966$ of the air. The rest, 3.4 percent or 2.0 kg, creeps out under the door.
 :::
 
 ::: answer exr:gas-name-the-gas
@@ -143,7 +143,7 @@ The same air at three depths, without the change of the temperature. The volume 
 :::
 
 ::: solution exr:gas-helium-gone
-1. For one mole $\frac{mv^2}{2k_\mathrm{B}T} = \frac{Mv^2}{2RT}$. With $M = 0.004003$ kg/mol the helium gives $\frac{0.004003 \times 11\,000^2}{2 \times 8.314 \times 1000} = 29.1$. Hydrogen has half the mass and half the exponent, 14.7. Nitrogen has seven times the mass, 204.
+1. For one mole $\frac{mv^2}{2k_\mathrm{B}T} = \frac{Mv^2}{2RT}$. With $M = 0.004003$ kg/mol the helium gives $\frac{0.004003 \times 11{,}000^2}{2 \times 8.314 \times 1000} = 29.1$. Hydrogen has half the mass and half the exponent, 14.7. Nitrogen has seven times the mass, 204.
 2. The three numbers are in the answer. The full share of the molecules above 11 km/s is a few times larger, because the first factor $v^2$ is large out there: about $2\times10^{-6}$ for hydrogen and $1.4\times10^{-12}$ for helium. For nitrogen even $10^{44}$ molecules times $10^{-88}$ or so is far below one. No nitrogen leaves in this way.
 3. The share is small, but it is never used up. When the fast atoms have gone, the hits below make new fast ones, and the Earth has had thousands of millions of years. So you must know how many atoms reach the thin air in a year, and how many come out of the ground. A tiny share, taken often enough, empties a sky. There are other ways out too, with electric fields and charged atoms, and we leave them out.
 :::
@@ -153,7 +153,7 @@ About $5\times10^{25}$ hits, or 90 mol, or 2.6 kg in each second. The force is a
 :::
 
 ::: solution exr:gas-hand-hits
-A palm with fingers has about 150 cm², or 0.015 m². The force on it is $101\,300 \times 0.015 = 1520$ N. For the flight toward the hand @eq:gas-kinetic gives a third of the energy, so $v_x$ is about $\sqrt{RT/M} = \sqrt{8.314 \times 293/0.02897} = 290$ m/s. One molecule of air has $0.02897/(6.022\times10^{23}) = 4.81\times10^{-26}$ kg, and one hit gives $2mv_x = 2.8\times10^{-23}$ N s. So there are $1520/(2.8\times10^{-23}) = 5.4\times10^{25}$ hits in a second. That is 90 mol, or 2.6 kg of air, once each second.
+A palm with fingers has about 150 cm², or 0.015 m². The force on it is $101{,}300 \times 0.015 = 1520$ N. For the flight toward the hand @eq:gas-kinetic gives a third of the energy, so $v_x$ is about $\sqrt{RT/M} = \sqrt{8.314 \times 293/0.02897} = 290$ m/s. One molecule of air has $0.02897/(6.022\times10^{23}) = 4.81\times10^{-26}$ kg, and one hit gives $2mv_x = 2.8\times10^{-23}$ N s. So there are $1520/(2.8\times10^{-23}) = 5.4\times10^{25}$ hits in a second. That is 90 mol, or 2.6 kg of air, once each second.
 
 The true number is a fifth smaller, because the hits of fast molecules count twice, as in step 3 of @der:gas-hits. For an estimate this does not matter. 1520 N is the weight of 155 kg. You do not feel it, for the air on the back of your hand pushes with the same force the other way.
 :::
@@ -183,7 +183,7 @@ The true number is a fifth smaller, because the hits of fast molecules count twi
 :::
 
 ::: solution exr:gas-scuba
-1. With 200 bar = 20 000 kPa, $n = \frac{20\,000 \times 12}{8.314 \times 300} = 96.2$ mol.
+1. With 200 bar = 20,000 kPa, $n = \frac{20{,}000 \times 12}{8.314 \times 300} = 96.2$ mol.
 2. The number 1.06 says that the gas takes 6 percent more room than by the law. So less goes into the bottle: $96.2/1.06 = 90.8$ mol. That is $90.8 \times 28.97 = 2630$ g. The molecules are now so close that their size wins. Who pays for the filling by the simple law pays for air that is not there.
 3. At 1 bar and 300 K these 90.8 mol take $\frac{90.8 \times 8.314 \times 300}{100} = 2265$ L, enough for 151 minutes. At 20 m each breath has the same volume, and the pressure is three times as high, so each breath takes three times as many molecules. The bottle lasts 50 minutes. The diver must also come up, and slowly, and a friend may need air. So the last part of the bottle is not for planning.
 :::

@@ -18,7 +18,7 @@ and at 25 °C
 <!-- chb:allow N006 from the Gibbs energies of the table; its enthalpies and entropies give a value 0.06 kJ/mol away -->
 $$ K = \mathrm{e}^{32.90/2.479} = 5.8\times10^{5}. $$
 For 450 °C, or 723 K, use @eq:far-van-t-hoff. The difference of $1/T$ is $-1.971\times10^{-3}$ per kelvin:
-$$ \ln\frac{K_2}{5.8\times10^{5}} = -\frac{92220}{8.314} \times 1.971\times10^{-3} = -21.86, \qquad K_2 = 1.9\times10^{-4}. $$
+$$ \ln\frac{K_2}{5.8\times10^{5}} = -\frac{92{,}220}{8.314} \times 1.971\times10^{-3} = -21.86, \qquad K_2 = 1.9\times10^{-4}. $$
 :::
 
 From 25 °C to 450 °C the constant falls by a factor of three thousand million. The reason is the usual one. The reaction gives out heat, and four molecules of gas become two. Its entropy falls, and the hotter it is, the more this loss counts. In @fig:far-ammonia-zero you see the two sides. Near 190 °C $\Delta G^\circ$ goes through zero, and $K$ is 1.

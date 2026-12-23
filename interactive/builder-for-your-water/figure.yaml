@@ -1,0 +1,46 @@
+# E1, chapter 8. The least grams of three builders for the calcium of a wash, and the soap that is lost without one (ex:lau-ten-litres).
+# The still picture is figs/E1/e1-08-three-ways-to-soften.py.
+inputs:
+  - key: hard
+    label: {en: "Hardness of your water, mg/L", vi: "Độ cứng của nước, mg/L"}
+    min: 0
+    max: 400
+    step: 10
+    start: 250
+  - key: litres
+    label: {en: "Litres in the wash", vi: "Số lít nước giặt"}
+    min: 5
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: soda
+    label: {en: "Washing soda, g", vi: "Natri cacbonat (soda giặt), g"}
+    digits: 2
+  - key: zeolite
+    label: {en: "Zeolite A, g", vi: "Zeolit A, g"}
+    digits: 2
+  - key: citrate
+    label: {en: "Sodium citrate, g", vi: "Natri xitrat, g"}
+    digits: 2
+  - key: soap
+    label: {en: "Soap lost without a builder, g", vi: "Xà phòng mất đi khi không có chất làm mềm, g"}
+    digits: 1
+say:
+  none:
+    en: "There is no calcium here, so no builder is needed and no soap is lost."
+    vi: "Nước này không có canxi, nên không cần chất làm mềm và không mất xà phòng."
+  soft:
+    en: "Soft water. The builder has little to do, and most of the dose is there for the dirt."
+    vi: "Nước mềm. Chất làm mềm có ít việc, phần lớn bột giặt dùng cho vết bẩn."
+  hard:
+    en: "Compare the bars. Do they keep their order when you change the water?"
+    vi: "Hãy so sánh các cột. Khi bạn đổi loại nước, thứ tự của chúng có thay đổi không?"
+# By hand, for 250 mg/L and 10 L: 2.5 g / 100.09 = 0.024978 mol; times 105.99 = 2.647 g; times 2191.0/6 = 9.121 g; times 294.10 = 7.346 g; times 2 * 306.46 = 15.31 g.
+checks:
+  - in: {hard: 250, litres: 10}
+    out: {soda: 2.64736736937, zeolite: 9.12095780464, citrate: 7.34588870017, soap: 15.30922170047, say: hard}
+  - in: {hard: 100, litres: 15}
+    out: {soda: 1.58842042162, zeolite: 5.47257468279, citrate: 4.40753322010, soap: 9.18553302028, say: soft}
+  - in: {hard: 0, litres: 10}
+    out: {soda: 0, zeolite: 0, citrate: 0, soap: 0, say: none}

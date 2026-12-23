@@ -53,14 +53,14 @@ The acid constant, counted with the particles of the two boxes. Above the line a
 :::
 
 Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.76$ at 25 °C [@iupac2026], so
-$$ K_\mathrm{a} = 10^{-4.76} = 1.74\times10^{-5}. $$
+$$ K_\mathrm{a} = 10^{-\qty{4.76}{}} = \qty{1.74e-5}{}. $$
 A small $K_\mathrm{a}$ is a large $\mathrm{p}K_\mathrm{a}$, for the same reason as with pH. A step of one is again a factor of ten.
 
 A weak acid is split only in part, so its constant has to come into the calculation. Most acids are weak. The strong ones make a short list: hydrochloric, hydrobromic and hydroiodic acid, nitric acid, perchloric acid, and sulfuric acid for its first proton. Each of them holds its proton less well than $\ce{H3O+}$ does. In water they all hand it over, so in water they all look equally strong. The acid that is left in the bottle is $\ce{H3O+}$ itself.
 
 ::: example ex:pro-strong (The pH of a strong acid)
 What is the pH of hydrochloric acid with \qty{0.020}{mol/L}? All of it is split, so $[\ce{H3O+}] = 0.020$ and
-$$ \mathrm{pH} = -\log_{10} 0.020 = 1.70. $$
+$$ \mathrm{pH} = -\log_{10} \qty{0.020}{} = \qty{1.70}{}. $$
 There is no equilibrium to solve. Compare ethanoic acid at the same concentration, with pH 3.24. It has 34 times fewer oxonium ions.
 :::
 
@@ -70,7 +70,7 @@ Hydrochloric acid is diluted to \qty{1.0e-8}{mol/L}. Is the pH 8? Then you would
 The water was forgotten. It brings about ten times more oxonium than this acid does. Write $c$ and $h$ for the numbers of mol/L of the acid and of the oxonium. The charges must balance, so $h = c + [\ce{OH-}]$, and $[\ce{OH-}] = K_\mathrm{w}/h$:
 $$ h = c + \frac{K_\mathrm{w}}{h} \quad\Rightarrow\quad h^2 - c\,h - K_\mathrm{w} = 0. $$
 The positive root is
-$$ h = \frac{c + \sqrt{c^2 + 4K_\mathrm{w}}}{2} = \frac{1.0\times10^{-8} + \sqrt{(1.0\times10^{-8})^2 + 4 \times 1.0\times10^{-14}}}{2} = 1.05\times10^{-7}, $$
+$$ h = \frac{c + \sqrt{c^2 + 4K_\mathrm{w}}}{2} = \frac{\qty{1.0e-8}{} + \sqrt{(\qty{1.0e-8}{})^2 + 4 \times \qty{1.0e-14}{}}}{2} = \qty{1.05e-7}{}, $$
 and the pH is 6.98. This is a hair under 7, as it should be for a trace of acid. The water matters when $c$ is below about \qty{1e-6}{mol/L}. Above that you can leave it out. @fig:pro-very-dilute shows where the acid hands over to the water.
 :::
 
@@ -84,9 +84,9 @@ The pH of hydrochloric acid that is made more and more dilute, computed at 25 °
 Vinegar with \qty{0.83}{mol/L} has pH 2.42. Which concentration of hydrochloric acid has the same?
 
 A strong acid is all split, so its concentration is its oxonium:
-$$ c = 10^{-2.42} = 0.0038, $$
+$$ c = 10^{-\qty{2.42}{}} = \qty{0.0038}{}, $$
 in mol/L. The ratio is
-$$ \frac{0.83}{0.0038} = 218, $$
+$$ \frac{\qty{0.83}{}}{\qty{0.0038}{}} = 218, $$
 or about 220. The hydrochloric acid holds less than a hundredth of what the vinegar holds, and in fact less than a two-hundredth. Did you choose this answer at the start of the chapter? Most people who miss it think that the pH says how much acid is in the bottle.
 :::
 
@@ -116,7 +116,7 @@ Its constant is the [base constant]{.idx} $K_\mathrm{b} = [\ce{NH4+}][\ce{OH-}]/
 Take any pair $\ce{HA}$ and $\ce{A-}$. Multiply the constant of the acid by the constant of its base:
 $$ K_\mathrm{a} K_\mathrm{b} = \frac{[\ce{H3O+}][\ce{A-}]}{[\ce{HA}]} \times \frac{[\ce{HA}][\ce{OH-}]}{[\ce{A-}]} = [\ce{H3O+}][\ce{OH-}] = K_\mathrm{w}. $$ {#eq:pro-ka-kb}
 The acid and the base cancel, and only the ions of water are left. Take the logarithm and turn the signs:
-$$ \mathrm{p}K_\mathrm{a} + \mathrm{p}K_\mathrm{b} = 14.00 \quad\text{at 25 °C}. $$
+$$ \mathrm{p}K_\mathrm{a} + \mathrm{p}K_\mathrm{b} = \qty{14.00}{} \quad\text{at 25 °C}. $$
 Nothing was assumed but the two equilibria and the one of water, so this holds for each pair in water. At another temperature the sum is another $\mathrm{p}K_\mathrm{w}$.
 :::
 

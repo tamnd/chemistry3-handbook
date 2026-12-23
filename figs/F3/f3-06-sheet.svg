@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="132.86pt" viewBox="0 0 377.76 132.86">
 <!-- figure f3-06-sheet from figs/F3/f3-06-sheet.py, function sheet; fig:prp-sheet -->
-<metadata id="m3-figure">{"name": "f3-06-sheet", "source": "figs/F3/f3-06-sheet.py", "function": "sheet", "labels": ["fig:prp-sheet"], "sha256": "18d79c26982cc814e9b41cc3f159155f655a86c65eb66c290618117cf120c568", "kind": "graph", "alt": "A table. The rows are full jug, empty jug, volume, result, and piece. The columns are u, best, and one column for each input moved by its u. The moved cells are red. Results 1.0140, 1.0146, 1.0134, 0.9994. Pieces plus 0.0006, minus 0.0006, minus 0.0146. The root of the squares is 0.0146."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-sheet", "source": "figs/F3/f3-06-sheet.py", "function": "sheet", "labels": ["fig:prp-sheet"], "sha256": "c2269e3714e5afc6098746a1160c363d36811c477f1b2a235ddbb97945063b22", "kind": "graph", "alt": "A table. The rows are full jug, empty jug, volume, result, and piece. The columns are u, best, and one column for each input moved by its u. The moved cells are red. Results 1.0140, 1.0146, 1.0134, 0.9994. Pieces plus 0.0006, minus 0.0006, minus 0.0146. The root of the squares is 0.0146."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

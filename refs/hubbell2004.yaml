@@ -1,0 +1,11 @@
+key: hubbell2004
+type: report
+authors: [J. H. Hubbell, S. M. Seltzer]
+title: "Tables of X-Ray Mass Attenuation Coefficients and Mass Energy-Absorption Coefficients"
+publisher: National Institute of Standards and Technology
+number: NISTIR 5632
+year: 2004
+url: https://physics.nist.gov/PhysRefData/XrayMassCoef/tab1.html
+accessed: 2026-12-23
+open: true
+note: Table 1 has a density for each element. S13 takes those of scandium, rubidium and thallium from it.

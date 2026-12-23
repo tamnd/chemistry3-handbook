@@ -3,7 +3,7 @@
 # The still picture is figs/F1/f1-11-share-of-heads.py; figs/F1/_f1_11c.py has the same random rule.
 inputs:
   - key: stage
-    label: {en: "Throws: 1 is 100, 2 is 1,000, 3 is 10,000", vi: "Số lần tung: 1 là 100, 2 là 1000, 3 là 10 000"}
+    label: {en: "Throws: 1 is 100, 2 is 1000, 3 is 10,000", vi: "Số lần tung: 1 là 100, 2 là 1000, 3 là 10 000"}
     min: 1
     max: 3
     step: 1
@@ -30,7 +30,7 @@ say:
     en: "After 100 throws the number of heads strays by about 5, and the share by 5 %."
     vi: "Sau 100 lần tung, số mặt ngửa lệch khoảng 5, và phần mặt ngửa lệch khoảng 5 %."
   some:
-    en: "After 1,000 throws the number strays by about 16. That is more, and yet the share strays by only 1.6 %."
+    en: "After 1000 throws the number strays by about 16. That is more, and yet the share strays by only 1.6 %."
     vi: "Sau 1000 lần tung, số mặt ngửa lệch khoảng 16. Như vậy là nhiều hơn, nhưng phần mặt ngửa chỉ lệch 1,6 %."
   many:
     en: "After 10,000 throws the number strays by about 50, and the share by 0.5 %. Try other runs: some end above and some below."

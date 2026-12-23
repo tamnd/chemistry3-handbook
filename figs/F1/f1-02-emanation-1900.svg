@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.06pt" height="145.79pt" viewBox="0 0 370.06 145.79">
 <!-- figure f1-02-emanation-1900 from figs/F1/f1-02-emanation-1900.py, function emanation_1900; fig:lgs-emanation-1900 -->
-<metadata id="m3-figure">{"name": "f1-02-emanation-1900", "source": "figs/F1/f1-02-emanation-1900.py", "function": "emanation_1900", "labels": ["fig:lgs-emanation-1900"], "sha256": "aa1d575e20aa7a166a7b91b46b8fc82222c40485f592cbd06107bf1a0cfcffe3", "kind": "graph", "alt": "The same eight points on two graphs against the time from 0 to 400 seconds. On the left the current falls from 1 to near zero in a curve. On the right the current has an axis of powers of ten, and the points lie near a straight line. A curve for a half-life of 50 seconds passes below the last points."}</metadata>
+<metadata id="m3-figure">{"name": "f1-02-emanation-1900", "source": "figs/F1/f1-02-emanation-1900.py", "function": "emanation_1900", "labels": ["fig:lgs-emanation-1900"], "sha256": "c30c94b4a066d24d217f27ce221ad55b702c0ccf1e9faa624c2815bef3cb361c", "kind": "graph", "alt": "The same eight points on two graphs against the time from 0 to 400 seconds. On the left the current falls from 1 to near zero in a curve. On the right the current has an axis of powers of ten, and the points lie near a straight line. A curve for a half-life of 50 seconds passes below the last points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
