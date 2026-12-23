@@ -12,7 +12,7 @@ A small dish with a few grams of a solid cannot burn cleanly in air. A part of i
 The steel vessel in its bucket, cut open. A thin wire lights the sample. The oxygen goes in through the valve in the lid. In the moving figure you turn the vessel. A drawing for the idea and not a plan: such a vessel is for trained people only.
 :::
 
-::: figure fig:tab-parts {fig=p3-03-parts-of-1915 width=0.95}
+::: figure fig:tab-parts {fig=p3-03-parts-of-1915 width=0.8}
 The real parts, in the paper of 1915. B at the right is the steel vessel, and C is the bucket that holds it and the water. The tall coil T at the left keeps the temperature of the jacket [@dickinson1915, page 213].
 :::
 

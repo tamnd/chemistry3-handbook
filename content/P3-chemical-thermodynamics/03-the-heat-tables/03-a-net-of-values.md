@@ -19,7 +19,7 @@ So the small number at the top hangs on the large ones. And the heat of burning 
 @fig:tab-net has a small piece of it. Each line is a measurement that somebody made with a calorimeter. Each knot is a value in the table. The knots have no numbers of their own. They hang from "the elements" by the lines.
 
 ::: figure fig:tab-net {fig=p3-03-net-of-values width=1}
-A piece of the net. A full line is a measured heat in kJ/mol. A dashed line is a value that was found by going round. Values from [@cox1989; @wagman1968; @jessup1942].
+A piece of the net. A line is a measured heat in kJ/mol. A dashed box has a value that was found by going round. Values from [@cox1989; @wagman1968; @jessup1942].
 :::
 
 Follow one path with a finger. Ammonia burns with oxygen to nitrogen and liquid water. The water hangs on hydrogen. Go along both lines and you have the ammonia, with no ammonia plant.
@@ -38,13 +38,13 @@ $$ -382.8 = -428.7 - \Delta_\mathrm{f}H^\circ, \qquad \Delta_\mathrm{f}H^\circ =
 The heat of 382.8 is computed back from the table for this example. The size of the trouble is real. A small number was found as the difference of two large ones, as with diamond in P2 (@pit:hea-small-difference), and @fig:tab-small shows it as bars. We shall pay for these 0.35 kJ. In Chapter 13 they decide how well we can predict the yield of the ammonia factory.
 
 ::: figure fig:tab-small {fig=p3-03-small-difference-of-large width=0.95}
-Two large heats and the small one between them. The lower row has the part around the ends, forty times larger. An error of 0.1 % of the long bar is a wide band beside the short one.
+Two large heats and the small one between them. The lower row has the end of the middle bar, forty times larger. The dark band is an error of 0.1 % of this long bar. The short bar gets the same error, and there it counts.
 :::
 
 In @fig:tab-loop you can pull on the net yourself.
 
 ::: figure fig:tab-loop {fig=p3-03-table-loop width=1 interactive=p3-table-loop}
-A loop with four stations. All around, the sum must be zero. In the moving figure you slide the measured heat of burning, and you see how far the formation value moves.
+A loop with three stations. All around, the sum must be zero. In the moving figure you slide the measured heat of burning, and you see how far the formation value moves.
 :::
 
 ## An error walks along {#sec:tab-error}

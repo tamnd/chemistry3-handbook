@@ -40,15 +40,15 @@ Five reactions and their gas. Only the substances with (g) count. The last colum
 The reaction to ammonia loses half of its gas and has a small heat. So here the step is five percent. For methane it is half a percent. For carbon it is nothing at all. In @fig:tab-bars you can see how little the two heats differ, and why a chemist who works to one percent often forgets to say which one she means. A table may not forget it.
 
 ::: figure fig:tab-bars {fig=p3-03-u-and-h-bars width=1}
-$\Delta U$ and $\Delta H$ for the five reactions. On this scale the two bars of a pair look the same, except for the last pairs. Computed with @eq:tab-u-to-h from the enthalpies in [@wagman1968; @wagman1969; @cox1989].
+$\Delta U$ and $\Delta H$ for the five reactions. On this scale the two bars of a pair are almost the same, and you need a ruler to tell them apart. Computed with @eq:tab-u-to-h from the enthalpies in [@wagman1968; @cox1989].
 :::
 
 ## Did we lose the solids? {#sec:tab-solids}
 
-We left out $pV$ of the solids and liquids. Is that honest? Compute one. A mole of water has 18 mL. At 1 bar its $pV$ is $\qty{1.0e5}{Pa} \times \qty{1.8e-5}{m^3} = \qty{1.8}{J}$. A mole of gas has 2479 J. @fig:tab-condensed has two more. The mistake is one part in a thousand of a correction that is small already.
+We left out $pV$ of the solids and liquids. Is that honest? Compute one. A mole of water has 18 mL. At 1 bar its $pV$ is $\qty{1.0e5}{Pa} \times \qty{1.8e-5}{m^3} = \qty{1.8}{J}$. A mole of gas has 2479 J. @fig:tab-condensed has one more, a stone. The mistake is one part in a thousand of a correction that is small already.
 
 ::: figure fig:tab-condensed {fig=p3-03-condensed-hardly-matters width=0.95}
-$pV$ of one mole at 1 bar and 25 °C. The gas has more than a hundred times as much as any of the others.
+$pV$ of one mole at 1 bar and 25 °C. The gas has more than a hundred times as much as the water or the stone. Volumes from [@robie1995].
 :::
 
 So you may drop them at pressures around that of the air. At the bottom of the sea, or in the factory of Chapter 13, you would look again.

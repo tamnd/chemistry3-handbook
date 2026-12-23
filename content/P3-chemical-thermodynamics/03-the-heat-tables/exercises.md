@@ -71,7 +71,7 @@ A value $x$ is known with the error $s$.
 :::
 
 ::: exercise exr:tab-net-to-table {level=2 kind=data views=true}
-Make a table out of @fig:tab-net. For each knot write the formula, the state, $\Delta_\mathrm{f}H^\circ$ and the lines on which it hangs. Work out the dashed values yourself and do not read them off. Which knot hangs on most lines?
+Make a table out of @fig:tab-net. For each knot write the formula, the state, $\Delta_\mathrm{f}H^\circ$ and the lines on which it hangs. Work out the values in the dashed boxes yourself and do not read them off. Which knot hangs on most lines?
 :::
 
 ::: exercise exr:tab-pellets {level=2 kind=context}
