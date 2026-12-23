@@ -1,0 +1,47 @@
+title: Cho và nhận
+budget: 38
+concepts: [ionic-lattice, state-symbol]
+figures:
+  - s14-02-look-for-a-molecule
+  - s14-02-three-views-salt
+  - s14-02-electron-moves-over
+  - s14-02-four-ways-to-give
+  - s14-02-charge-from-the-group
+  - s14-02-dot-and-cross-salt
+  - s14-02-check-which-ion
+  - s14-02-tiles-that-fit
+  - s14-02-formula-in-three-steps
+  - s14-02-ions-with-more-atoms
+  - s14-02-valence-card
+  - s14-02-the-bill-of-giving
+  - s14-02-when-the-gift-pays
+  - s14-02-pair-row-floor-block
+  - s14-02-pulls-win-over-pushes
+  - s14-02-rule-of-one-forty-four
+  - s14-02-check-bill-of-kcl
+  - s14-02-six-the-same
+  - s14-02-nacl-is-a-count
+  - s14-02-four-drawings-of-salt
+  - s14-02-what-each-one-hides
+  - s14-02-ions-to-scale
+  - s14-02-pair-in-the-hot-gas
+  - s14-02-salt-split-by-a-blade
+  - s14-02-slide-and-snap
+  - s14-02-melting-against-pull
+  - s14-02-water-takes-ions-away
+  - s14-02-solid-melt-solution
+  - s14-02-lab-plate-of-crystals
+  - s14-02-lab-corner-count
+  - s14-02-data-lab-eight-salts
+  - s14-02-misconception-one-partner
+  - s14-02-summary-give
+  - s14-02-problem-unknown-salt
+  - s14-02-problem-wrong-lattice
+  - s14-02-solution-floor
+sims: []
+data: [eight-salts]
+sources: [coll2003, handbookepsomite, kramida2024, libretexts2026b, linstrom2026, luxford2014, poisoncontrol2026, robie1995, schneider1963, smith2011, swanson1953, swanson1953a, swanson1955, taber1998, taber2012]
+source: content/S14-bonding-and-structure/02-give-and-take/chapter.yaml
+source_hash: 71b7b02d
+translator: agent:vi-2026-12
+reviewed_by: ""
