@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-The beaker of the first page still says 6.87. You can now compute this number, and you know that the meter is not broken. @fig:act-summary has the way from the crowd to the number.
+The beaker of the first page still says 6.88. You can now compute this number, and you know that the meter is not broken. @fig:act-summary has the way from the crowd to the number.
 
 ::: figure fig:act-summary {fig=a1-06-summary-from-crowd-to-number width=1}
 From the crowd to the corrected constant in four steps, with the numbers of the beaker from the first page.

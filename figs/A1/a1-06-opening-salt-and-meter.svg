@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure a1-06-opening-salt-and-meter from figs/A1/a1-06-opening-salt-and-meter.py, function opening; fig:act-opening -->
-<metadata id="m3-figure">{"name": "a1-06-opening-salt-and-meter", "source": "figs/A1/a1-06-opening-salt-and-meter.py", "function": "opening", "labels": ["fig:act-opening"], "sha256": "75d98fd1e8d5d0fbc47010b704ef1c1a1ad6868c0c41998b94c1148b4df4bba6", "kind": "drawing", "alt": "Two beakers with the same clear liquid. The meter in the left one shows pH 7.11. A teaspoon of table salt, 5.8 g, goes into the liquid, and the meter in the right one shows pH 6.87."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-opening-salt-and-meter", "source": "figs/A1/a1-06-opening-salt-and-meter.py", "function": "opening", "labels": ["fig:act-opening"], "sha256": "8739fed63b8c97f357f951d6cacda18ecef8554014ea33b71df3bcccdb0a4108", "kind": "drawing", "alt": "Two beakers with the same clear liquid. The meter in the left one shows pH 7.11. A teaspoon of table salt, 5.8 g, goes into the liquid, and the meter in the right one shows pH 6.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,7 +181,7 @@
 <use xlink:href="#glyph-0-18" x="301.908" y="24.267"/>
 <use xlink:href="#glyph-0-3" x="306.056" y="24.267"/>
 <use xlink:href="#glyph-0-19" x="308.018" y="24.267"/>
-<use xlink:href="#glyph-0-2" x="312.166" y="24.267"/>
+<use xlink:href="#glyph-0-19" x="312.166" y="24.267"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-10" x="260.74" y="170.18"/>

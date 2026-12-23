@@ -5,8 +5,9 @@ from _a1_06 import CITRIC, ONE, PKA, STRUT, THREE, TWO, W, page, step
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
-SUMS = [[k - 2 * (n + 1) * step(i) for n, k in enumerate(PKA["citric acid"])] for i in (0.1, 1.0)]
-assert [[f"{v:.2f}" for v in r] for r in SUMS] == [["2.91", "4.33", "5.75"], ["2.92", "4.35", "5.79"]]
+CONSTANTS = [round(k, 2) for k in PKA["citric acid"]]  # as printed in the table of the text
+SUMS = [[k - 2 * (n + 1) * step(i) for n, k in enumerate(CONSTANTS)] for i in (0.1, 1.0)]
+assert [[f"{v:.2f}" for v in r] for r in SUMS] == [["2.92", "4.33", "5.76"], ["2.93", "4.35", "5.79"]]
 
 
 @figure("a1-06-data-lab-citric", size=(FULL, 2.85), aspect="auto", kind="graph",
@@ -20,7 +21,7 @@ def citric(c):
     c.text((1.4, 6.85), r"$\mathrm{p}K'$", pos="right", gap=0)
     xs = [1.5 * (k / 150) ** 2 for k in range(151)]
     for n, ink in enumerate((ONE, TWO, THREE)):
-        k0 = PKA["citric acid"][n]
+        k0 = CONSTANTS[n]
         c.path(f.pts(xs, [k0 - 2 * (n + 1) * step(x) if x else k0 for x in xs]), color=ink, width=1.5)
         c.text(f(1.5, k0 - 2 * (n + 1) * step(1.5)), STRUT + ("first", "second", "third")[n] + " proton", pos="right", color=ink)
         for i, ks in CITRIC.items():

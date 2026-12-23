@@ -60,7 +60,7 @@ A buffer has 0.010 mol/L of $\ce{NaH2PO4}$ and 0.010 mol/L of $\ce{Na2HPO4}$. Th
 
 1. What is its ionic strength, and what does a meter say?
 2. Table salt goes in until its concentration is 0.10 mol/L. What does the meter say now?
-3. The buffer of the first page was ten times thinner, and the same salt moved it by 0.24. Why does this one move less?
+3. The buffer of the first page was ten times thinner, and the same salt moved it by 0.23. Why does this one move less?
 :::
 
 ::: exercise exr:act-ten-moments {level=2 kind=data views=true}

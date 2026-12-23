@@ -6,7 +6,7 @@ title: Activity
 One litre of a thin buffer, before and after a teaspoon of table salt. A drawing. The two numbers on the meter are computed in this chapter.
 :::
 
-On the bench stands one litre of a buffer. It holds one millimole of $\ce{H2PO4-}$ and one millimole of $\ce{HPO4^2-}$, and the meter in it says 7.11. Now somebody stirs in a teaspoon of table salt, 5.8 g. Table salt is not an acid, and it is not a base. It gives no proton and it takes none. The salt is gone after a few seconds, the liquid is as clear as before, and the meter says 6.87 (@fig:act-opening).
+On the bench stands one litre of a buffer. It holds one millimole of $\ce{H2PO4-}$ and one millimole of $\ce{HPO4^2-}$, and the meter in it says 7.11. Now somebody stirs in a teaspoon of table salt, 5.8 g. Table salt is not an acid, and it is not a base. It gives no proton and it takes none. The salt is gone after a few seconds, the liquid is as clear as before, and the meter says 6.88 (@fig:act-opening).
 
 What happened? Before you read on, vote for one of the four:
 
@@ -19,7 +19,7 @@ You can rule out the second answer with a second beaker. Put the same salt into 
 
 So it is the fourth. The salt takes no part in the reaction, and still it changes where the reaction stops. It does so by being a crowd. Until now, this book has treated ions as if each one swam in the water by itself. In this chapter each ion gets its neighbours back.
 
-You have met the trace of this already. In Chapter 5, the curves from the computer lay above the points that two chemists measured in 1955. When half of the acid phthalate was used up, the measured pH was 5.08, and the table of constants says 5.41. A third of a unit is more than a factor of two in the acidity. The meter of 1955 was fifteen times better than that.
+You have met the trace of this already. In Chapter 5, the curves from the computer lay above the points that two chemists measured in 1955. When half of the acid phthalate was used up, the measured pH was 5.08, and the table of constants says 5.41. A third of a unit is more than a factor of two in the acidity. The measurement of 1955 was fifteen times better than that.
 
 In the strip of the seven verbs (@fig:act-look-here) this chapter belongs to the field "compare". A constant from a table is what you compare with, and you will see that the table was made for another water than yours.
 

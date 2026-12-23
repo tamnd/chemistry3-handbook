@@ -6,7 +6,7 @@ Most drawings of a salt solution show one ion with water round it. That is a goo
 
 ## A mean and not a shell {#sec:act-cloud}
 
-Two things act on the ions. Their charges sort them: a chloride ion near a sodium ion has less energy than far away, and another sodium ion has more. And the heat mixes them again, all the time. If the charges won, you would have a crystal. If the heat won, each kind would be everywhere in equal numbers. In a solution neither of them wins. Take the place at 0.5 nm from a sodium ion in 0.1 mol/L of table salt. The simple theory of the crowd says that you find a chloride ion there 2.3 times more often than by chance, and another sodium ion only 0.4 times as often. At 2 nm the difference is 5 percent (@fig:act-cloud).
+Two things act on the ions. Their charges sort them: a chloride ion near a sodium ion has less energy than far away, and another sodium ion has more. And the heat mixes them again, all the time. If the charges won, you would have a crystal. If the heat won, each kind would be everywhere in equal numbers. In a solution neither of them wins. Take the place at 0.5 nm from a sodium ion in 0.1 mol/L of table salt. The simple theory of the crowd says that you find a chloride ion there 2.3 times more often than by chance, and another sodium ion only 0.4 times as often. At 2 nm each kind is within 5 percent of chance (@fig:act-cloud).
 
 ::: figure fig:act-cloud {fig=a1-06-cloud-round-one-ion width=1}
 Left: the mean of many thousand moments round one plus ion, as shades of the surplus of minus. Right: the same as two curves for 0.1 mol/L of salt with single charges. A value of 1 means "as often as by chance". Computed with the simplest theory, for ions without a size.

@@ -5,12 +5,12 @@ from _a1_06 import PKA, STRUT, W, davies, ion, meter, page, panel, step
 
 from chb.figlib import FULL, figure
 
-K, I = PKA["phosphoric acid"][1], 0.104
-assert f"{K:.2f} {step(I):.3f} {K - 3 * step(I):.2f}" == "7.20 0.108 6.87"
+K, I = round(PKA["phosphoric acid"][1], 2), 0.104
+assert f"{K:.2f} {step(I):.3f} {K - 3 * step(I):.2f}" == "7.20 0.108 6.88"
 
 
 @figure("a1-06-summary-from-crowd-to-number", size=(FULL, 2.1), aspect="auto", kind="map",
-        alt="Four fields joined by arrows. A crowd of ions. The ionic strength, 0.104 mol/L. The step, 0.108, with the activity coefficient 0.78 for one charge. The meter: 7.20 minus 3 times 0.108 is 6.87.")
+        alt="Four fields joined by arrows. A crowd of ions. The ionic strength, 0.104 mol/L. The step, 0.108, with the activity coefficient 0.78 for one charge. The meter: 7.20 minus 3 times 0.108 is 6.88.")
 def way(c):
     page(c, FULL, 2.1)
     wide = 2.95
@@ -31,5 +31,5 @@ def way(c):
     c.text((m, 1.75), rf"$\gamma = {davies(1, I):.2f},\ {davies(2, I):.2f}$")
     m = 10.42 + wide / 2
     c.text((m, 3.55), r"$7.20 - 3 \times 0.108$")
-    meter(c, m, 2.2, "pH 6.87")
+    meter(c, m, 2.2, "pH 6.88")
     c.text((W / 2, 0.35), STRUT + "from three squares and one sum to the reading of the meter", color="mutedtext")

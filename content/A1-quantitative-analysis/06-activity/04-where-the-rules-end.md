@@ -37,7 +37,7 @@ Three rules and the measured values of table salt. Each rule leaves the data at 
 | Rule | 1 percent wrong at | 5 percent wrong at | 20 percent wrong at |
 | --- | --- | --- | --- |
 | limiting law | 0.006 | 0.04 | 0.21 |
-| with $1 + \sqrt I$ only | 0.02 | 0.19 | 1.5 |
+| with $1 + \sqrt I$ only | 0.03 | 0.19 | 1.5 |
 | Davies | 0.15 | 0.38 | 0.98 |
 
 The table is for table salt, in mol/kg, and the numbers are read between the measured values. For potassium nitrate, Davies is wrong by 5 percent at 0.08 already, and for hydrochloric acid only at 3.4. So 0.98 is not "the limit of Davies". It is his limit for one salt.

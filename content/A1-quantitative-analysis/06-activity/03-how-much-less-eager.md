@@ -100,13 +100,13 @@ $$ \mathrm{pH} = 5.41 - 3 \times 0.107 = 5.09. $$
 Bower and Bates found 5.08.
 :::
 
-Try it on the whole curve and not only on one point: @fig:act-repaired has the nineteen measured points again. The line is computed with the ionic strength of each point. It changes from 0.055 to 0.137 mol/L, because more and more ions with two charges come into the flask. No measured point is more than 0.02 away from the line. That is as good as the meter of the authors.
+Try it on the whole curve and not only on one point: @fig:act-repaired has the nineteen measured points again. The line is computed with the ionic strength of each point. It changes from 0.055 to 0.137 mol/L, because more and more ions with two charges come into the flask. No measured point is more than 0.02 away from the line. That is as good as their measurement.
 
 ::: figure fig:act-repaired {fig=a1-06-curve-repaired width=0.98}
 The points of 1955 with two computed curves. The upper one has the constant from the table as it is. The lower one has the same constant, corrected for the crowd at each point. Data: [@bower1955].
 :::
 
-And the opening? The thin buffer has $I = 0.004$ mol/L and a step of 0.030, so the meter says $7.20 - 3 \times 0.030 = 7.11$. With the salt, $I = 0.104$, the step is 0.108, and the meter says $7.20 - 3 \times 0.108 = 6.87$. The salt did it, and the meter was right all the time. @fig:act-correct has the way in four stations.
+And the opening? The thin buffer has $I = 0.004$ mol/L and a step of 0.030, so the meter says $7.20 - 3 \times 0.030 = 7.11$. With the salt, $I = 0.104$, the step is 0.108, and the meter says $7.20 - 3 \times 0.108 = 6.88$. The salt did it, and the meter was right all the time. @fig:act-correct has the way in four stations.
 
 ::: figure fig:act-correct {fig=a1-06-correct-a-constant width=1}
 From the table to the glass: the four stations of a correction, with the numbers of the phthalate.

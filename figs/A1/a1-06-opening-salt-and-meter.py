@@ -4,14 +4,14 @@ from _a1_06 import GREY, PKA, STRUT, W, beaker, davies, meter, page, probe, step
 
 from chb.figlib import FULL, figure
 
-K2 = PKA["phosphoric acid"][1]
+K2 = round(PKA["phosphoric acid"][1], 2)
 BEFORE, AFTER = K2 - 3 * step(0.004), K2 - 3 * step(0.104)
-assert f"{BEFORE:.2f} {AFTER:.2f}" == "7.11 6.87" and davies(1, 0) == 1
+assert f"{BEFORE:.2f} {AFTER:.2f}" == "7.11 6.88" and davies(1, 0) == 1
 
 
 @figure("a1-06-opening-salt-and-meter", size=(FULL, 2.55), aspect="auto", kind="drawing",
         alt="Two beakers with the same clear liquid. The meter in the left one shows pH 7.11. A teaspoon of table salt, 5.8 g, goes into the liquid, and "
-            "the meter in the right one shows pH 6.87.")
+            "the meter in the right one shows pH 6.88.")
 def opening(c):
     page(c, FULL, 2.55)
     for x, ph, foot in ((2.6, BEFORE, "one litre of a thin buffer"), (10.86, AFTER, "the same litre with salt")):
