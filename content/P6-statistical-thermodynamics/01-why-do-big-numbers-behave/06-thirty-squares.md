@@ -12,7 +12,7 @@ You need one sheet of paper, a pencil, a ruler, scissors with round ends, and a 
 
 ::: safety {}
 
-- **Scissors cut fingers too.** Cut at a table, sitting, and keep the other hand behind the blades. Put the scissors away before the first throw.
+- **Scissors cut fingers too.** Cut at a table, sitting, and keep the other hand behind the blades. A child cuts only beside an adult. Put the scissors away before the first throw.
 - **Small children:** do the lab where no child under six years is in the room. A small child puts a square of paper into the mouth.
 - **The floor:** paper on a smooth floor is slippery. Pick up each square that falls down at once.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.

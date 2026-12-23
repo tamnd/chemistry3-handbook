@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-01-largest-term-takes-all from figs/P6/p6-01-largest-term-takes-all.py, function f; fig:thr-largest-term -->
-<metadata id="m3-figure">{"name": "p6-01-largest-term-takes-all", "source": "figs/P6/p6-01-largest-term-takes-all.py", "function": "f", "labels": ["fig:thr-largest-term"], "sha256": "dc5fd3c63f5ddbdd758cf8bb832cfbdcd03c76fb98835661d29d10bee6115301", "kind": "graph", "alt": "Points for 10, 100, 1000 and 10 000 squares at 79.8, 96.3, 99.5 and 99.93 percent. A shaded region between a rising curve and the line at 100 percent shows where the bound allows them."}</metadata>
+<metadata id="m3-figure">{"name": "p6-01-largest-term-takes-all", "source": "figs/P6/p6-01-largest-term-takes-all.py", "function": "f", "labels": ["fig:thr-largest-term"], "sha256": "29641478fe1d8c544c95d9ac37fab87c49bb8a31f52b5acb08fa62962042ca69", "kind": "graph", "alt": "Points for 10, 100, 1000 and 10,000 squares at 79.8, 96.3, 99.5 and 99.93 percent. A shaded region between a rising curve and the line at 100 percent shows where the bound allows them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

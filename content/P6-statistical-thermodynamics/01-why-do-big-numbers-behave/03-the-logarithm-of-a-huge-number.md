@@ -56,7 +56,7 @@ Things with the shares 40, 30, 20 and 10 %. The formula from the shares against 
 ::: example ex:thr-four-shares (Forty, thirty, twenty, ten)
 For the shares 0.4, 0.3, 0.2 and 0.1 the sum over the shares is
 $$ -(0.4\ln0.4 + 0.3\ln0.3 + 0.2\ln0.2 + 0.1\ln0.1) = \qty{1.280}{}. $$
-So $\ln W$ is about 1.280 for each thing. For ten things that gives 12.80. The true value is $\ln 12\,600 = 9.44$, which is bad. For a hundred things it is 128.0 against 121.3. For a million it is 1 279 854 against 1 279 834, and nobody could tell the two apart with an instrument.
+So $\ln W$ is about 1.280 for each thing. For ten things that gives 12.80. The true value is $\ln 12{,}600 = 9.44$, which is bad. For a hundred things it is 128.0 against 121.3. For a million it is 1,279,854 against 1,279,834, and nobody could tell the two apart with an instrument.
 :::
 
 @fig:thr-shares-to-ways shows the four sizes together. Two things are worth your attention. The formula gets better with the size of the crowd, and what stays of $W$ in the end is *one number for each thing*, which depends only on the shares. Two litres of a gas have twice the $\ln W$ of one litre, because the shares are the same. In P3 you called such a quantity extensive, and you had to believe it. Now you can count it.
@@ -92,9 +92,9 @@ In the logarithm it is right. Compare two numbers, both exact. The even split ha
 $$ N\ln2 - \ln(N+1) \;\le\; \ln W_\text{max} \;\le\; N\ln2. $$ {#eq:thr-largest}
 
 ::: example ex:thr-one-term-is-enough (How much is lost?)
-With 10 squares $\ln W_\text{max} = \ln252 = \qty{5.53}{}$, and $10\ln2 = \qty{6.93}{}$. The largest term holds 80 % of the logarithm. For 100 squares it is 96.3 %, for 1000 it is 99.5 %, and for 10 000 it is 99.93 %.
+With 10 squares $\ln W_\text{max} = \ln252 = \qty{5.53}{}$, and $10\ln2 = \qty{6.93}{}$. The largest term holds 80 % of the logarithm. For 100 squares it is 96.3 %, for 1000 it is 99.5 %, and for 10,000 it is 99.93 %.
 
-For $10^{22}$ molecules the loss is at most $\ln(10^{22}) = \qty{50.7}{}$, and $\ln W$ is $7\times10^{21}$. The loss would show in the twentieth digit.
+For $10^{22}$ molecules the loss is at most $\ln(10^{22}) = \qty{50.7}{}$, and $\ln W$ is $7\times10^{21}$. The first twenty digits would not change.
 :::
 
 ::: figure fig:thr-largest-term {fig=p6-01-largest-term-takes-all width=1}

@@ -13,7 +13,7 @@ $$ \text{ratio} = \frac{\text{variance of the counts}}{\text{mean of the counts}
 
 Pure chance gives 1. If the atoms took turns, as people at a counter do, the counts would be too even, and the ratio would be below 1. If one atom could set off its neighbours, the flashes would come in bursts, and the ratio would be above 1.
 
-**The table.** In 2608 intervals of 7.5 seconds they counted 10 097 flashes. The paper gives the table in four parts, for four lengths of the paper tape.
+**The table.** In 2608 intervals of 7.5 seconds they counted 10,097 flashes. The paper gives the table in four parts, for four lengths of the paper tape.
 
 | Part | Intervals | Flashes | Mean | Variance | Ratio |
 | ---- | --------: | ------: | ---: | -------: | ----: |
@@ -21,7 +21,7 @@ Pure chance gives 1. If the atoms took turns, as people at a counter do, the cou
 | 2 | 596 | 2334 | 3.916 | 3.778 | |
 | 3 | 632 | 2373 | 3.755 | 3.676 | |
 | 4 | 588 | 2211 | 3.760 | 3.441 | |
-| All | 2608 | 10 097 | 3.872 | 3.695 | |
+| All | 2608 | 10,097 | 3.872 | 3.695 | |
 
 1. Compute the five ratios.
 2. A ratio from few intervals strays by itself. For $n$ intervals it strays by about $\sqrt{2/n}$ (the same reason as in @der:sca-s-of-s). Compute this for each part and for all.
@@ -37,8 +37,8 @@ Variance divided by mean for the four parts and for all intervals. Points: from 
 :::
 
 ::: example ex:thr-flashes (All 2608 intervals)
-The mean is $m = 10\,097/2608 = \qty{3.872}{}$, and the variance is $s = \qty{3.695}{}$. So the ratio is
-$$ \frac{s}{m} = \qty{0.954}{}, $$
+The mean is $m = 10{,}097/2608 = \qty{3.872}{}$, and the variance is $\sigma^2 = \qty{3.695}{}$. So the ratio is
+$$ \frac{\sigma^2}{m} = \qty{0.954}{}, $$
 and with $n = \qty{2608}{}$ intervals it may stray by
 $$ \sqrt{\frac{2}{n}} = \qty{0.028}{}. $$
 The gap to 1 is 0.046, or 1.7 spreads. A gap of this size or more comes by chance about once in ten times.

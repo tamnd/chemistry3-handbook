@@ -44,7 +44,7 @@ You may have read that entropy is disorder. In 2007 Judith Bennett and Mustafa S
 Three boards with eight marks on sixteen fields. Each board is one way. Below each board stands a rule that it obeys, and the number of boards that obey the rule.
 :::
 
-Look at the boards in @fig:thr-tidy-or-many. Which has the largest entropy? The question has no answer. Each board is *one* way, and one way has $\ln 1 = 0$. Entropy belongs to a rule, the rule that says which ways you would count as the same. "Eight marks anywhere" has 12 870 ways. "Two marks in each row" has 1296. "Two in each row and two in each column" has 90, and the board for it may look rather messy.
+Look at the boards in @fig:thr-tidy-or-many. Which has the largest entropy? The question has no answer. Each board is *one* way, and one way has $\ln 1 = 0$. Entropy belongs to a rule, the rule that says which ways you would count as the same. "Eight marks anywhere" has 12,870 ways. "Two marks in each row" has 1296. "Two in each row and two in each column" has 90, and the board for it may look rather messy.
 
 So the word "disorder" asks your eyes, and the count asks how many. Sometimes the two agree. When water freezes in a bottle that was cooled below 0 °C, your eyes see order grow out of nothing. The ways of the water do get fewer. But the heat that is set free goes into the room, and the ways of the room grow by more (@ex:why-ice). In the count of both together there is no contradiction.
 

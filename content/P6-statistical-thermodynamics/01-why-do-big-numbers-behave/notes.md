@@ -26,7 +26,7 @@ Why does the one assumption work? A real sample sees only a trace of its ways, s
 
 ## Where it goes
 
-Chapter 2 gives each state a price in energy, and then the even spread is no longer the best. From this comes the factor $\mathrm{e}^{-\varepsilon/kT}$. Chapter 4 takes the marks off the molecules. Chapter 12 looks at the small swings that we threw away here. In P4 the question is how fast a sample gets to the many ways.
+Chapter 2 gives each state a price in energy, and then the even spread is no longer the best. From this comes the factor $\mathrm{e}^{-\varepsilon/(kT)}$. Chapter 4 takes the marks off the molecules. Chapter 12 looks at the small swings that we threw away here. In P4 the question is how fast a sample gets to the many ways.
 
 ## Other books
 
