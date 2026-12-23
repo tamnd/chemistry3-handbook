@@ -29,7 +29,7 @@ Bạn chỉ đọc nhãn, ngoài ra không làm gì khác. Hãy lấy một cây
 **Việc của bạn.**
 
 1. **Chọn.** Lấy một trong bốn chất ấy, không lấy chất khác. Nếu chưa biết chọn chất nào, hãy lấy chất mà bạn đã gọi được bằng hai thứ tiếng.
-2. **Tìm.** Tìm ba sản phẩm có chất ấy. Chúng phải là ba thứ khác nhau, chẳng hạn một thứ nước uống, một hũ mứt và một gói bột sủi, chứ không phải ba nhãn hiệu của cùng một thứ. Bạn thử kệ nào trước, và vì sao?
+2. **Tìm.** Tìm ba sản phẩm có chất ấy. Chúng phải là ba thứ khác nhau, chẳng hạn một lon đồ uống, một hũ mứt và một gói bột sủi, chứ không phải ba nhãn hiệu của cùng một thứ. Bạn thử kệ nào trước, và vì sao?
 3. **Ghi.** Chép đúng từng chữ cái từ có trên mỗi nhãn, cùng với thứ tiếng, các chữ hoa và mã của nó. Ghi cả chỗ của từ ấy: in to ở mặt trước, hay nằm trong dòng chữ nhỏ.
 4. **Chứng minh.** Gõ từng từ vào PubChem [@pubchem2026] hoặc Wikidata rồi mở bản ghi. Ghi lại số CAS và khoá. Ba từ có dẫn đến cùng một bản ghi không?
 5. **Thử.** Làm phép tính chữ số kiểm tra cho số CAS mà bạn đã chép.
