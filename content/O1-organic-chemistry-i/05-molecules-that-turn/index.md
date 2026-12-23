@@ -39,4 +39,4 @@ The answers are the front carbon and the back carbon; staggered and eclipsed; si
 
 ## Predict
 
-A ring of six carbon atoms has the form of a chair. One of them carries a methyl group, and this group can point outward or upright. The ring turns over about a hundred thousand times in a second [@wikipediarotamer2026], and each time the group changes its place. For which part of the time does it stand upright: 50, 25 or 5 percent? Write down a number and a reason. The answer comes in the second half of the chapter.
+A ring of six carbon atoms has the form of a chair. One of them carries a methyl group, and this group can point outward or upright. The ring turns over about a hundred thousand times in a second [@wikipediarotamer2026], and each time the group changes its place. For which part of the time does it stand upright: 50, 25 or 5 percent? Write down a number and a reason. The answer comes in @sec:trn-upright-place.
