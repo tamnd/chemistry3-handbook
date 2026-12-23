@@ -32,7 +32,15 @@ Some of the troubles have a cure that takes a minute. Write paths that begin at 
 
 We have promised a test in @sec:onc-fixed. A processor may multiply and add in one step, or in two, and the last digit can depend on it. Do our five files stay the same?
 
-@@OTHER@@
+We looked in two ways. First we told Go to make the program for newer processors of the same family, so that it may multiply and add in one step where the lines allow it. The five files came out with the five checksums of the book.
+
+Then we took the other big family, arm64. It sits in nearly every phone and in many laptops. Go can make a program for a processor that is not there: two settings, `GOOS=linux GOARCH=arm64`, stand in front of `go build`. In the program that came out we found 56 instructions that multiply and add in one step. For the test we did not use a real computer of this kind. We ran the program in an *emulator*, a program that plays another processor, instruction by instruction. That is slow. What takes seconds took twelve minutes on a busy server. The last line was the one we had hoped for:
+
+```text
+5 files made, and all have the checksums of the book
+```
+
+So the last digits of the numbers inside may differ, but none of them reached a printed digit. This is a test and no guarantee. An emulator is not a phone, and with other readings one value could lie at the edge between two printed digits. That is why the program compares each time and does not trust our word.
 
 ## What if the laptop is gone? {#sec:onc-homes}
 
