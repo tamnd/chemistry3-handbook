@@ -31,7 +31,7 @@ readout:
 say:
   locked:
     en: "The piston is locked. The pressure and the temperature change, and the gas gives no work."
-    vi: "Pít-tông bị khoá. Áp suất và nhiệt độ thay đổi, còn khí không sinh công."
+    vi: "Pit-tông bị khoá. Áp suất và nhiệt độ thay đổi, còn khí không sinh công."
   moves:
     en: "The gas lifts the piston under a constant pressure. The green field grows with each litre."
     vi: "Khí nâng pit-tông dưới áp suất không đổi. Vùng màu xanh lục lớn lên theo từng lít."
