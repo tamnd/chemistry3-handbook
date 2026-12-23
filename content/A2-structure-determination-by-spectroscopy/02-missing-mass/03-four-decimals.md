@@ -107,7 +107,7 @@ The same sum for the other three:
 | $\ce{C2H4O^{.+}}$ | 44.02567 | +12 |
 | $\ce{C3H8^{.+}}$ | 44.06205 | −814 |
 
-The other peaks of this instrument miss by 10 to 40 ppm. An error of 584 ppm does not happen to it. So this clue excludes three of the four gases, and ethanal is still on the list.
+Most of the known peaks of this instrument miss by less than 40 ppm. An error of 584 ppm does not happen to it. So this clue excludes three of the four gases, and ethanal is still on the list.
 :::
 
 Notice what the clue did *not* say. A sum of masses has no memory of how the atoms were joined. Oxirane, a gas with a ring of two carbon atoms and one oxygen atom, is also $\ce{C2H4O}$ and has the same exact mass to the last digit. No resolving power of the world parts the two. You need another witness for it, or the pieces.

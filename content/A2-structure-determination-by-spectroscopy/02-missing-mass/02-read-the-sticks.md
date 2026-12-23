@@ -16,7 +16,7 @@ Read it from the bottom to the top. Along the bottom runs $m/z$. All ions here h
 The **base peak** of a mass spectrum is its tallest peak. Its height is set to 100, and all other heights are given in percent of it.
 :::
 
-In a text we write a peak with its height in brackets. So ethanal has the peaks 29 (100), 44 (94), 43 (52), 42 (16), 41 (7), 26 (6), 27 (5) and 28 (4).
+In a text we write a peak with its height in brackets. So ethanal has the peaks 29 (100), 44 (95), 43 (52), 42 (16), 41 (7), 26 (6), 27 (5) and 28 (4).
 
 Where is the molecule? Two carbon atoms, four hydrogen atoms and one oxygen atom have the mass 44 u. At 44 stands a tall bar, but it is not the tallest. Everything to the left of it is a piece. One hydrogen atom has gone from the ions at 43. At 29 the ion has lost 15 u, and $\ce{CHO^+}$ fits this mass: the bond between the two carbon atoms is broken, and the $\ce{CH3}$ is gone. In the source this happened more often than anything else.
 
@@ -77,7 +77,7 @@ How tall the molecular ion is depends on how the molecule is built. In @fig:mas-
 The molecular ion of decane, methylbenzene and benzene, in the colour of the witness. All other peaks are pale. Measured: Empa, records DECANE, TOLUENE and BENZENE of MassBank, CC BY; we drew the bars again from the lists.
 :::
 
-Decane is a chain with nine bonds between carbon atoms. If one of them breaks, two pieces fly apart, and the molecule is gone. Its molecular ion has 11 percent. In benzene the carbon atoms form a ring. If one bond of a ring breaks, the ion is still in one piece, with the same mass. And the electrons between the ring atoms are spread over the whole ring, so one electron less weakens each bond only a little. Here the molecular ion is also the base peak. Methylbenzene (toluene) has a ring with a short arm: its molecular ion has 56, and the base peak at 91 has lost one hydrogen atom of the arm.
+Decane is a chain with nine bonds between carbon atoms. If one of them breaks, two pieces fly apart, and the molecule is gone. Its molecular ion has 11 percent. In benzene the carbon atoms form a ring. If one bond of a ring breaks, the ion is still in one piece, with the same mass. And the electrons between the ring atoms are spread over the whole ring, so one electron less weakens each bond only a little. Here the molecular ion is also the base peak. Methylbenzene (toluene) has a ring with a short arm: its molecular ion has 56, and the base peak at 91 has lost one hydrogen atom.
 
 This gives a rule of thumb. A tall molecular ion fits a molecule with rings. A small one, or none, fits a chain, and it fits a weak bond at a branch or at a heavy atom, too.
 

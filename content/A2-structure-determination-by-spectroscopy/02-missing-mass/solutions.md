@@ -17,7 +17,7 @@ title: Answers
 
 ::: answer chk:mas-find-m
 1. 96, 112 and $12 + 1 + 3 \times 35 = 118$.
-2. In A the bar at 96, which is also the base peak. In B the bar at 112. In C there is no bar at 118 in the figure. The record has about 1 percent there, too small to draw.
+2. In A the bar at 96, which is also the base peak. In B the bar at 112. In C the bar at 118 is almost lost: it has about 2 percent.
 3. The bar at 114 with 31 percent is the same molecule with ³⁷Cl.
 4. In C. There the last tall bars are 83, 85 and 87. They are $\ce{CHCl2^+}$, and the beginner loses a whole chlorine atom, 35 u.
 :::

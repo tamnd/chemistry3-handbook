@@ -13,10 +13,13 @@ def lens(c):
     page(c, FULL, 3.55)
     for k, r in enumerate((1000, 3000, 10000)):
         y = 6.3 - 2.55 * k
-        s = Sheet(c, (3.0, 13.1, y, y + 1.95), 43.95, 44.10, "", (43.96, 43.98, 44, 44.02, 44.04, 44.06, 44.08) if k == 2 else (),
+        s = Sheet(c, (3.0, 13.1, y, y + 1.95), 43.95, 44.10, "", (43.96, 43.98, 44.02, 44.04, 44.06, 44.08) if k == 2 else (),
                   "mass of the ion in u" if k == 2 else "", MASS, gap=0.82)
+        if k == 2:
+            c.tick((s.x(44), y), (0, 1), length=5)
+            c.label((s.x(44), y), "44.00", pos="below", size="footnotesize", gap=3.4, tick=True)
         curve(c, s, IONS, r)
-        c.text((0.2, y + 1.0), STRUT + f"$R$ = {r}" if r < 10000 else STRUT + "$R$ = 10\\,000", pos="right", gap=0)
+        c.text((0.2, y + 1.0), STRUT + f"$R$ = {r}" if r < 10000 else STRUT + "$R$ = 10{,}000", pos="right", gap=0)
         c.text((0.2, y + 0.5), STRUT + ("one hump", "three hills", "four hills")[k], pos="right", gap=0, color="mutedtext")
         for _, f, _ in GASES:
             x = s.x(exact(f, True))

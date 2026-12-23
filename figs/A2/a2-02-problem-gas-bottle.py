@@ -8,7 +8,9 @@ from _a2_02 import FULL, GASES, GREY, MASS, STRUT, Sheet, curve, exact, figure, 
             "the four gases: carbon dioxide 43.9893, dinitrogen monoxide 44.0005, ethanal 44.0257 and propane 44.0621.")
 def gas_bottle(c):
     page(c, FULL, 2.7)
-    s = Sheet(c, (0.7, 12.8, 2.35, 6.0), 43.98, 44.07, "", (43.98, 44, 44.02, 44.04, 44.06), "", MASS)
+    s = Sheet(c, (0.7, 12.8, 2.35, 6.0), 43.98, 44.07, "", (43.98, 44.02, 44.04, 44.06), "", MASS)
+    c.tick((s.x(44), 2.35), (0, 1), length=5)
+    c.label((s.x(44), 2.35), "44.00", pos="below", size="footnotesize", gap=3.4, tick=True)
     curve(c, s, [(44.0007, 100), (43.9895, 8)], 15000, n=900)
     s.name(44.0007, 1, "44.0007 (100)")
     s.name(43.9895, 0.08, "43.9895 (8)", dy=0.3)

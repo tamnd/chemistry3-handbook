@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.07pt" viewBox="0 0 378.1 191.07">
 <!-- figure a2-02-problem-gas-bottle from figs/A2/a2-02-problem-gas-bottle.py, function gas_bottle; fig:mas-lying-bottle -->
-<metadata id="m3-figure">{"name": "a2-02-problem-gas-bottle", "source": "figs/A2/a2-02-problem-gas-bottle.py", "function": "gas_bottle", "labels": ["fig:mas-lying-bottle"], "sha256": "7953ebe8ca8fa133feda182e6a1049ee9d0c62295ce56e65fd8224835ef4979e", "kind": "spectrum", "alt": "An axis from 43.98 to 44.07. A tall hill stands at 44.0007 and a small hill at 43.9895. Below the axis marks show the places of the four gases: carbon dioxide 43.9893, dinitrogen monoxide 44.0005, ethanal 44.0257 and propane 44.0621."}</metadata>
+<metadata id="m3-figure">{"name": "a2-02-problem-gas-bottle", "source": "figs/A2/a2-02-problem-gas-bottle.py", "function": "gas_bottle", "labels": ["fig:mas-lying-bottle"], "sha256": "269f796a66459c775a6b6fb151d7613e4064856d2174d8e23a59c51b0853feb8", "kind": "spectrum", "alt": "An axis from 43.98 to 44.07. A tall hill stands at 44.0007 and a small hill at 43.9895. Below the axis marks show the places of the four gases: carbon dioxide 43.9893, dinitrogen monoxide 44.0005, ethanal 44.0257 and propane 44.0621."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -137,20 +137,16 @@
 <path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-miterlimit="10" d="M 329.33 -155.03 L 329.33 -141.2 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
 <path fill="#6b7280" stroke-width="0.857" stroke="#6b7280" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.88 Z M 3.82 0 " transform="matrix(0, -0.995, -0.995, 0, 326.465, 145.066)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 23.73 -121.38 L 23.73 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
-<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 98.22 -121.38 L 98.22 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 172.72 -121.38 L 172.72 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 247.21 -121.38 L 247.21 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 321.71 -121.38 L 321.71 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
+<path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 98.22 -121.38 L 98.22 -116.39 " transform="matrix(0.995, 0, 0, -0.995, -1.273, 2.545)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="14.09" y="130.764"/>
 <use xlink:href="#glyph-0-1" x="17.778" y="130.764"/>
 <use xlink:href="#glyph-0-2" x="21.466" y="130.764"/>
 <use xlink:href="#glyph-0-3" x="23.211" y="130.764"/>
 <use xlink:href="#glyph-0-4" x="26.899" y="130.764"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="92.785" y="130.764"/>
-<use xlink:href="#glyph-0-0" x="96.473" y="130.764"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="162.359" y="130.764"/>
@@ -172,6 +168,13 @@
 <use xlink:href="#glyph-0-2" x="318.004" y="130.772"/>
 <use xlink:href="#glyph-0-5" x="319.749" y="130.772"/>
 <use xlink:href="#glyph-0-7" x="323.437" y="130.772"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="88.224" y="130.764"/>
+<use xlink:href="#glyph-0-0" x="91.912" y="130.764"/>
+<use xlink:href="#glyph-0-2" x="95.6" y="130.764"/>
+<use xlink:href="#glyph-0-5" x="97.345" y="130.764"/>
+<use xlink:href="#glyph-0-5" x="101.033" y="130.764"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="75.641" y="21.454"/>

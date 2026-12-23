@@ -138,7 +138,7 @@ Take the clues one after the other. For each suspect write "excluded because" or
 :::
 
 ::: exercise exr:mas-net-at-500 {level=3 kind=estimation}
-@fig:mas-net-500 shows all formulas of C, H, up to four N and up to eight O with a whole $D$, near 166 u and near 500 u. Both axes show 100 ppm to each side of the middle.
+@fig:mas-net-500 shows all formulas of C, H, up to four N and up to eight O with a whole $D$, near 166 u and near 500 u. Every formula in this problem has at least one C. Both axes show 100 ppm to each side of the middle.
 
 1. Count the lines on both axes.
 2. How many of them does a net of 5 ppm to each side hold on average, at 166 u and at 500 u?
