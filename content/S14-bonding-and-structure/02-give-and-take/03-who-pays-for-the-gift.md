@@ -44,7 +44,7 @@ A magnet can hold one nail, and the second nail hangs from the first. A charge d
 @fig:giv-pair-row-floor-block shows what this is worth. For each picture we give the energy that belongs to one plus with one minus. A pair in a long row is held more strongly than a lonely pair. In a floor it is held still better, and best of all in a block.
 
 ::: figure fig:giv-pair-row-floor-block {fig=s14-02-pair-row-floor-block width=1}
-The energy for each $\ce{Na+}$ with one $\ce{Cl-}$, always at the distance of 282 pm. The row, the floor and the block go on without an end. The ions are counted here as points with a charge. The push of their clouds would shorten each bar by about a tenth.
+The energy for each $\ce{Na+}$ with one $\ce{Cl-}$, always at the distance of 282 pm. The row, the floor and the block go on without an end. The ions are counted here as points with a charge. The push of their clouds would shorten the bars, and the last one the most: by a little less than a tenth.
 :::
 
 But wait. In a block there are also neighbours with the *same* sign, and they push. Why does the block not fly apart? Count the lines in @fig:giv-pulls-win-over-pushes.

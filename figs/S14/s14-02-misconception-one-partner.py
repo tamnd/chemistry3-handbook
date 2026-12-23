@@ -24,7 +24,7 @@ def misconception_one_partner(c):
                 ion(c, x + D * 1.35 * dx, y + D * 1.35 * dy, True, 0.32, pale=True)
         ion(c, x, y, True, 0.34)
         c.text((x, 0.35), STRUT + words, color=PUSH if k == 0 else MARK)
-    c.text((5.35, 3.85), STRUT + "“the bond”", pos="right", color=PUSH, size="footnotesize", gap=0)
+    c.text((4.0, 3.62), STRUT + "“the bond”", pos="right", color=PUSH, size="footnotesize", gap=0)
     c.segment((0.35, 4.95), (0.95, 4.35), color=PUSH, width=2.4)
     c.segment((0.35, 4.35), (0.95, 4.95), color=PUSH, width=2.4)
     c.path([(7.35, 4.6), (7.55, 4.38), (7.95, 4.95)], color=MARK, width=2.4)

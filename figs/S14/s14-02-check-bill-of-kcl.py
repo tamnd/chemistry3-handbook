@@ -14,5 +14,5 @@ def check_bill_of_kcl(c):
     left, *_ = bill(c, f, 4.34, GIVEN, "", "", False)
     c.text(f(1.2, -0.47), STRUT + "K and Cl")
     c.label(f(4.25, 4.34 + 0.42), r"\mathrm{K^{+}},\ \text{one electron, Cl}", pos="center")
-    c.label(f(7.45, left + 0.42), r"\mathrm{K^{+}}\ \text{and}\ \mathrm{Cl^{-}}", pos="center")
+    c.label(f(7.8, left + 0.42), r"\mathrm{K^{+}}\ \text{and}\ \mathrm{Cl^{-}}", pos="center")
     c.label(f(8.9, left / 2), "?", pos="center", color=MARK, size="Large")

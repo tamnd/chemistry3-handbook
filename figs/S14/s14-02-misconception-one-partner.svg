@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s14-02-misconception-one-partner from figs/S14/s14-02-misconception-one-partner.py, function misconception_one_partner; fig:giv-misconception-one-partner -->
-<metadata id="m3-figure">{"name": "s14-02-misconception-one-partner", "source": "figs/S14/s14-02-misconception-one-partner.py", "function": "misconception_one_partner", "labels": ["fig:giv-misconception-one-partner"], "sha256": "068d7766d80aef34768fb71a6756172d011f96c74a48cd96d382aa084c14598b", "kind": "crystal", "alt": "Two flat layers with a sodium ion in the middle. Left, crossed out: one thick line to one chloride ion, called the bond, and three thin dashed lines to the others. Right: four equal lines to the four chloride ions of the layer."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-misconception-one-partner", "source": "figs/S14/s14-02-misconception-one-partner.py", "function": "misconception_one_partner", "labels": ["fig:giv-misconception-one-partner"], "sha256": "e9b0de8caa5562399893a775c0948802b604cc933091b04234ea164e1a2ba029", "kind": "crystal", "alt": "Two flat layers with a sodium ion in the middle. Left, crossed out: one thick line to one chloride ion, called the bond, and three thin dashed lines to the others. Right: four equal lines to the four chloride ions of the layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,18 +172,18 @@
 <use xlink:href="#glyph-0-9" x="301.13" y="137.642"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-16" x="147.258" y="44.306"/>
-<use xlink:href="#glyph-0-0" x="150.613" y="44.306"/>
-<use xlink:href="#glyph-0-1" x="153.44" y="44.306"/>
-<use xlink:href="#glyph-0-2" x="158.253" y="44.306"/>
+<use xlink:href="#glyph-0-16" x="111.253" y="50.444"/>
+<use xlink:href="#glyph-0-0" x="114.608" y="50.444"/>
+<use xlink:href="#glyph-0-1" x="117.435" y="50.444"/>
+<use xlink:href="#glyph-0-2" x="122.248" y="50.444"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-17" x="164.489" y="44.306"/>
+<use xlink:href="#glyph-0-17" x="128.484" y="50.444"/>
 </g>
 <g fill="#b3471b">
-<use xlink:href="#glyph-0-5" x="168.989" y="44.306"/>
-<use xlink:href="#glyph-0-6" x="173.498" y="44.306"/>
-<use xlink:href="#glyph-0-9" x="178.347" y="44.306"/>
-<use xlink:href="#glyph-0-18" x="182.874" y="44.306"/>
+<use xlink:href="#glyph-0-5" x="132.984" y="50.444"/>
+<use xlink:href="#glyph-0-6" x="137.493" y="50.444"/>
+<use xlink:href="#glyph-0-9" x="142.342" y="50.444"/>
+<use xlink:href="#glyph-0-18" x="146.869" y="50.444"/>
 </g>
 </svg>

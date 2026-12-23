@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.6pt" height="194.67pt" viewBox="0 0 369.6 194.67">
 <!-- figure s14-02-melting-against-pull from figs/S14/s14-02-melting-against-pull.py, function melting_against_pull; fig:giv-melting-against-pull -->
-<metadata id="m3-figure">{"name": "s14-02-melting-against-pull", "source": "figs/S14/s14-02-melting-against-pull.py", "function": "melting_against_pull", "labels": ["fig:giv-melting-against-pull"], "sha256": "53742a211f2d8a2b5d113eac53e4982c3f1eea329c43f1ee16e61a8746889d9a", "kind": "graph", "alt": "A graph in two parts. To the right the pull of two neighbours, upward the melting point in degrees C. KBr, KCl, NaCl and NaF rise from 734 to 996 degrees, CaO and MgO stand far to the right at 2614 and 2852 degrees. AgBr and AgCl lie low, at 430 and 455 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-melting-against-pull", "source": "figs/S14/s14-02-melting-against-pull.py", "function": "melting_against_pull", "labels": ["fig:giv-melting-against-pull"], "sha256": "e4dc659e65aa2323b44b698d9d8a0935442cdc900d5ccb0b8d3490def29b376f", "kind": "graph", "alt": "A graph in two parts. To the right the pull of two neighbours, upward the melting point in degrees C. KBr, KCl, NaCl and NaF rise from 734 to 996 degrees, CaO and MgO stand far to the right at 2614 and 2852 degrees. AgBr and AgCl lie low, at 430 and 455 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -152,8 +152,8 @@
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 235.99 -162.03 L 235.99 -21.26 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 294.21 -162.03 L 294.21 -21.26 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
 <path fill="none" stroke-width="0.498" stroke="#c9ced6" stroke-miterlimit="10" d="M 352.41 -162.03 L 352.41 -21.26 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 219.21 -166.91 L 223.01 -157.15 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 224.62 -166.91 L 228.42 -157.15 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 222.72 -166.91 L 226.52 -157.15 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 227.06 -166.91 L 230.85 -157.15 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
 <path fill="#0f6868" stroke-width="1.494" stroke="#0f6868" stroke-miterlimit="10" d="M 67.24 -127.59 C 67.24 -126.24 66.15 -125.15 64.8 -125.15 C 63.45 -125.15 62.36 -126.24 62.36 -127.59 C 62.36 -128.93 63.45 -130.03 64.8 -130.03 C 66.15 -130.03 67.24 -128.93 67.24 -127.59 Z M 67.24 -127.59 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
 <path fill="#0f6868" stroke-width="1.494" stroke="#0f6868" stroke-miterlimit="10" d="M 81.21 -125.92 C 81.21 -124.57 80.12 -123.48 78.78 -123.48 C 77.43 -123.48 76.34 -124.57 76.34 -125.92 C 76.34 -127.26 77.43 -128.36 78.78 -128.36 C 80.12 -128.36 81.21 -127.26 81.21 -125.92 Z M 81.21 -125.92 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>
 <path fill="#ffffff" stroke-width="1.494" stroke="#b3471b" stroke-miterlimit="10" d="M 108.23 -141.87 C 108.23 -140.53 107.14 -139.44 105.79 -139.44 C 104.45 -139.44 103.35 -140.53 103.35 -141.87 C 103.35 -143.22 104.45 -144.31 105.79 -144.31 C 107.14 -144.31 108.23 -143.22 108.23 -141.87 Z M 108.23 -141.87 " transform="matrix(0.998, 0, 0, -0.998, -5.878, 2.553)"/>

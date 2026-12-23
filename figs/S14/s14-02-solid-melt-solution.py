@@ -9,6 +9,9 @@ from chb.figlib import FILL, FULL, figure
 from chb.figlib import physics as ph
 
 W, HIGH, BASE = 3.7, 2.35, 1.1
+# the melt: places by hand, with room for the arrow of each ion. The last entry says whether it is a plus.
+MELT = ((0.72, 2.05, 1), (1.66, 1.98, 1), (2.46, 2.03, 0), (0.92, 1.5, 1), (1.6, 1.42, 0), (2.78, 1.46, 0), (0.48, 0.92, 0), (1.86, 0.86, 1), (2.92, 0.9, 1), (0.8, 0.36, 1),
+        (1.5, 0.33, 0), (2.76, 0.36, 0))
 
 
 def spread(radii, seed, x0, avoid=0.06):
@@ -75,12 +78,12 @@ def solid_melt_solution(c):
                     plus = (i + j) % 2 == 0
                     ion(c, x + 0.42 + 0.572 * j, BASE + 0.32 + 0.572 * i, plus, 0.2 if plus else 0.29)
         elif k == 1:
-            radii = [0.29] * 7 + [0.2] * 7
-            # the arrow counts as a part of the ion, so that no arrow hides under another ball
-            walk(c, spread([r + 0.13 for r in radii], 14, x, avoid=-0.06), lambda i: i > 6, lambda i, q=radii: q[i])
+            assert sum(q[2] for q in MELT) == 6
+            assert all(math.dist(a[:2], b[:2]) > (0.2 if a[2] else 0.29) + (0.2 if b[2] else 0.29) for a in MELT for b in MELT if a != b)
+            walk(c, [(x + u, BASE + v) for u, v, _ in MELT], lambda i: MELT[i][2], lambda i: 0.2 if MELT[i][2] else 0.29)
         else:
-            radii = [0.45, 0.45, 0.36, 0.36] + [0.21] * 17
-            spots = spread(radii, 6, x, avoid=0.0)
+            radii = [0.45, 0.45, 0.36, 0.36] + [0.24] * 12
+            spots = spread(radii, 2, x, avoid=0.0)
             for i, p in enumerate(spots[4:]):
                 molecule(c, *p, 77 * i)
             walk(c, spots[:4], lambda i: i > 1, lambda i: 0.29 if i < 2 else 0.2)

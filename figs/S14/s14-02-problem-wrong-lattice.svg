@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.24pt" height="172.87pt" viewBox="0 0 224.24 172.87">
 <!-- figure s14-02-problem-wrong-lattice from figs/S14/s14-02-problem-wrong-lattice.py, function problem_wrong_lattice; fig:giv-problem-wrong-lattice -->
-<metadata id="m3-figure">{"name": "s14-02-problem-wrong-lattice", "source": "figs/S14/s14-02-problem-wrong-lattice.py", "function": "problem_wrong_lattice", "labels": ["fig:giv-problem-wrong-lattice"], "sha256": "98e69cb8dcc66db859fe0b4f3c659f0593c0c7d20c02341531d4f8bb73b3063a", "kind": "crystal", "alt": "A floor of 30 ions in five rows of six. In the second row the third ion is a minus and the fourth is a plus, and the other ions take turns without a mistake."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-problem-wrong-lattice", "source": "figs/S14/s14-02-problem-wrong-lattice.py", "function": "problem_wrong_lattice", "labels": ["fig:giv-problem-wrong-lattice"], "sha256": "93f7f6bb63ba06f64708fd93073638dd789ebbeeb114880637af1879040a28f0", "kind": "crystal", "alt": "A floor of 30 ions in five rows of six. In the second row the third ion is a plus and the fourth is a minus, and the other ions take turns without a mistake."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 12 137 L 47 137 L 47 170.53 L 12 170.53 Z M 12 137 "/>

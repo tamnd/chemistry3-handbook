@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.43pt" height="113.12pt" viewBox="0 0 358.43 113.12">
 <!-- figure s14-02-ions-with-more-atoms from figs/S14/s14-02-ions-with-more-atoms.py, function ions_with_more_atoms; fig:giv-ions-with-more-atoms -->
-<metadata id="m3-figure">{"name": "s14-02-ions-with-more-atoms", "source": "figs/S14/s14-02-ions-with-more-atoms.py", "function": "ions_with_more_atoms", "labels": ["fig:giv-ions-with-more-atoms"], "sha256": "926067a48a93a770fd3f58a504dfc6bf086a3dbc2362b87884f9deb1ecb38f13", "kind": "particles", "alt": "Six cards. Each has a small group of balls and the formula with the charge: nitrate with one minus, carbonate and sulfate with 2 minus, phosphate with 3 minus, hydroxide with one minus, and ammonium with one plus."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-ions-with-more-atoms", "source": "figs/S14/s14-02-ions-with-more-atoms.py", "function": "ions_with_more_atoms", "labels": ["fig:giv-ions-with-more-atoms"], "sha256": "03166375ae9391d483970d0fcde4b46ca7c929336f225453717532eb72d43409", "kind": "particles", "alt": "Six cards. Each has a small group of balls and the formula with the charge: nitrate with one minus, carbonate and sulfate with 2 minus, phosphate with 3 minus, hydroxide with one minus, and ammonium with one plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

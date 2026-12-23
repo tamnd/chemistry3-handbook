@@ -23,4 +23,5 @@ def rule_of_one_forty_four(c):
     for d in (1.0, 0.5, 0.25):
         c.path([f(d, -7), f(d, energy(d)), f(0, energy(d))], color=MARK, width=0.8, dash="dashed")
         f.point(d, energy(d), color=MARK)
-        c.label(f(d, energy(d)), rf"{energy(d):.2f}\,\mathrm{{eV}}", pos="right" if d < 0.9 else "below right", color=MARK, gap=5)
+        # the lowest number stands to the right of the dashed line at 0.5 nm, so that no line runs through it
+        c.label(f(d if d > 0.3 else 0.5, energy(d)), rf"{energy(d):.2f}\,\mathrm{{eV}}", pos="right" if d < 0.3 else "below right", color=MARK, gap=5)

@@ -1,13 +1,19 @@
 """S14, Chapter 2, fig:giv-lab-plate-of-crystals. The plate with two puddles, seen from above, and its note."""
 
+import math
+
 from _s14_02 import MARK, PAPER, STRUT, page
 
 from chb.figlib import FULL, figure
 
 
 def puddle(c, x, y):
-    c.path([(x - 1.05, y + 0.05), (x - 0.75, y + 0.85), (x, y + 1.08), (x + 0.8, y + 0.8), (x + 1.05, y), (x + 0.7, y - 0.85), (x - 0.05, y - 1.05), (x - 0.82, y - 0.75)],
-           closed=True, fill="#8FB9D6", color="white", width=1.0)
+    edge = []
+    for k in range(60):
+        a = 2 * math.pi * k / 60
+        r = 1.0 + 0.04 * math.cos(3 * a + x) + 0.03 * math.sin(5 * a)
+        edge.append((x + r * math.cos(a), y + r * math.sin(a)))
+    c.path(edge, closed=True, fill="#8FB9D6", color="white", width=1.0)
 
 
 @figure("s14-02-lab-plate-of-crystals", size=(FULL, 2.4), kind="apparatus",

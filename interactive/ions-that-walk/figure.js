@@ -15,24 +15,34 @@ chbFigure("ions-that-walk", (function () {
       a = (turn + 52 * k) * Math.PI / 180;
       out += '<circle cx="' + (x + 7 * Math.cos(a)).toFixed(1) + '" cy="' + (y + 7 * Math.sin(a)).toFixed(1) + '" r="3.6" fill="#fff" stroke="#6B7280" stroke-width="0.8"/>';
     }
-    return out + '<circle cx="' + x + '" cy="' + y + '" r="5.6" fill="#C7CDD4" stroke="#6B7280" stroke-width="0.8"/>';
+    return out + '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="5.6" fill="#C7CDD4" stroke="#6B7280" stroke-width="0.8"/>';
+  }
+  /* a water molecule moves out of the way of an ion */
+  function aside(x, y, ions) {
+    for (var k = 0; k < 3; k++) ions.forEach(function (q) {
+      var dx = x - q[0], dy = y - q[1] || 0.5, d = Math.sqrt(dx * dx + dy * dy), need = q[2] ? 21 : 24;
+      if (d < need) { x = q[0] + dx * need / d; y = q[1] + dy * need / d; }
+      x = Math.min(X1 - 14, Math.max(X0 + 14, x));
+      y = Math.min(LOW - 11, Math.max(TOP + 11, y));
+    });
+    return [x, y];
   }
   /* each ion of the melt and of the water keeps its own row, so that no ball runs over another one */
   function place(v, i, j, drift) {
     if (v.state === 1) return [X0 + 40 + 48 * j, TOP + 22 + 42 * i, (i + j) % 2 === 0];
     var plus = i % 2 === 0, step = v.state === 2 ? 60 : 200, shake = 3 * Math.sin(1.7 * i + 2.3 * j + 1.9 * v.time);
     var from = plus ? X1 - 26 - step * j - 11 * ((i * 5 + j * 3) % 3) : X0 + 26 + step * j + 11 * ((i * 7 + j * 2) % 3);
-    return [from + (plus ? -1 : 1) * drift, TOP + (v.state === 2 ? 16 + 27.6 * i : 16 + 27.6 * i) + shake, plus];
+    return [from + (plus ? -1 : 1) * drift, TOP + 16 + 27.6 * i + shake, plus];
   }
 
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var ions = v.state === 3 ? 6 : 24;
-      return { ions: ions, walk: v.battery && v.state > 1 ? ions : 0, say: !v.battery ? "off" : ["solid", "melt", "water"][v.state - 1] };
+      return { ions: ions, walk: v.battery && v.state > 1 ? ions : 0, say: !v.battery ? "open" : ["solid", "melt", "water"][v.state - 1] };
     },
     draw: function (v, m, t) {
-      var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, j, p, drift = m.walk ? (v.state === 2 ? 9 : 17) * v.time : 0, lit = m.walk > 0;
+      var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, j, p, ions = [], drift = m.walk ? (v.state === 2 ? 9 : 30) * v.time : 0, lit = m.walk > 0;
       if (v.state === 3) out.push('<rect x="' + X0 + '" y="' + TOP + '" width="' + (X1 - X0) + '" height="' + (LOW - TOP) + '" fill="#7FB7E6" fill-opacity="0.22"/>');
       out.push('<path fill="none" stroke-width="1.6" ' + ink() + ' d="M' + X0 + " " + TOP + "V34H140M160 34H" + (v.battery ? "236" : "190M214 34H236") + "M272 34H" + X1 + "V" + TOP + '"/>');
       if (!v.battery) out.push('<line x1="190" y1="34" x2="211" y2="20" stroke-width="2" ' + ink() + "/>");
@@ -44,11 +54,12 @@ chbFigure("ions-that-walk", (function () {
       }
       [X0, X1].forEach(function (x) { out.push('<line stroke-width="6" ' + ink() + ' x1="' + x + '" x2="' + x + '" y1="' + (TOP - 6) + '" y2="' + LOW + '"/>'); });
       if (v.battery) out.push('<text class="lab" x="' + (X0 - 16) + '" y="' + (TOP + 14) + '" text-anchor="middle">\u2212</text><text class="lab" x="' + (X1 + 16) + '" y="' + (TOP + 14) + '" text-anchor="middle">+</text>');
-      if (v.state === 3) for (i = 0; i < 6; i++) for (j = 0; j < 7; j++) if ((i + j) % 2) out.push(water(X0 + 34 + 42 * j, TOP + 30 + 27.6 * i > LOW - 9 ? LOW - 12 : TOP + 30 + 27.6 * i, 50 * i + 80 * j));
-      for (i = 0; i < (v.state === 1 ? 4 : 6); i++) for (j = 0; j < (v.state === 1 ? 6 : v.state === 2 ? 4 : 1); j++) {
-        p = place(v, i, j, drift);
-        out.push(ball(p[0], p[1], p[2], v.state === 1 ? (p[2] ? 14 : 20) : p[2] ? 10 : 13));
+      for (i = 0; i < (v.state === 1 ? 4 : 6); i++) for (j = 0; j < (v.state === 1 ? 6 : v.state === 2 ? 4 : 1); j++) ions.push(place(v, i, j, drift));
+      if (v.state === 3) for (i = 0; i < 6; i++) for (j = 0; j < 7; j++) if ((i + j) % 2) {
+        p = aside(X0 + 34 + 42 * j, TOP + 28 + 25 * i, ions);
+        out.push(water(p[0], p[1], 50 * i + 80 * j));
       }
+      ions.forEach(function (q) { out.push(ball(q[0], q[1], q[2], v.state === 1 ? (q[2] ? 14 : 20) : q[2] ? 10 : 13)); });
       return out.join("");
     },
   };

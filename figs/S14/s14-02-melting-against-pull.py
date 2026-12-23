@@ -34,7 +34,7 @@ def melting_against_pull(c):
     for t in (4.5, 5.0, 5.5):
         c.segment(g(t, 0), g(t, 3000), color="light", width=0.5)
         c.label(g(t, 0), f"{t:.1f}", pos="below", size="footnotesize", gap=2.6, tick=True)
-    for x in (7.85, 8.05):
+    for x in (7.98, 8.14):
         c.segment((x - 0.07, 0.82), (x + 0.07, 1.18), color="ink", width=1.0)
     c.text((6.9, 0.22), STRUT + "pull of two neighbours, NaCl has 1")
     c.text((1.5, 6.62), STRUT + "melting point, in °C", pos="right", gap=0)

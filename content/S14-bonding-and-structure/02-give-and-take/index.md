@@ -3,7 +3,7 @@ title: Give and Take
 ---
 
 ::: figure fig:giv-look-for-a-molecule {fig=s14-02-look-for-a-molecule width=1}
-A search for one molecule of salt. Each new block has half the edge of the one before. The first picture is a photograph, and the other three are drawn.
+A search for one molecule of salt. The first picture is a photograph. The other three are drawn, with 8, 4 and 2 ions along each edge.
 :::
 
 Take one grain of table salt. It is a cube, about 0.3 mm wide. Somebody told you that salt is NaCl, so there must be a molecule of NaCl in it. Let us go and find one.

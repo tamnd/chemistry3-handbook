@@ -15,7 +15,7 @@ def the_bill_of_giving(c):
     left, *_ = bill(c, f, TAKEN, GIVEN, "", "", True)
     c.text(f(1.2, -0.45), STRUT + "Na and Cl")
     c.label(f(4.25, TAKEN + 0.42), r"\mathrm{Na^{+}},\ \text{one electron, Cl}", pos="center")
-    c.label(f(7.45, left + 0.42), r"\mathrm{Na^{+}}\ \text{and}\ \mathrm{Cl^{-}}", pos="center")
+    c.label(f(7.75, left + 0.42), r"\mathrm{Na^{+}}\ \text{and}\ \mathrm{Cl^{-}}", pos="center")
     c.arrow(f(8.2, 0), f(8.2, left), color=MARK, width=1.4)
     c.arrow(f(8.2, left), f(8.2, 0), color=MARK, width=1.4)
     c.label(f(8.75, left / 2), rf"{left:.2f}\,\mathrm{{eV}}\ \text{{missing}}", pos="right", color=MARK)

@@ -30,7 +30,7 @@ readout:
     unit: ""
     digits: 0
 say:
-  off:
+  open:
     en: "The battery is not joined, so nothing drives the ions to one side. The lamp is dark."
     vi: "Pin chưa nối, nên không có gì đẩy các ion về một phía. Đèn tối."
   solid:
@@ -51,4 +51,4 @@ checks:
   - in: {state: 3, battery: 1, time: 0}
     out: {ions: 6, walk: 6, say: water}
   - in: {state: 2, battery: 0, time: 4}
-    out: {ions: 24, walk: 0, say: "off"}
+    out: {ions: 24, walk: 0, say: open}

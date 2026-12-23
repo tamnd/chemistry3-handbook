@@ -21,7 +21,7 @@ def ions_with_more_atoms(c):
         x, colour = 0.12 + 2.226 * k, PLUS if plus else MINUS
         c.rounded_rect(x, 0.75, x + w, 4.0, 0.12, color=colour, width=1.1, fill=tint(colour, 0.93))
         m, y = x + w / 2, 2.95
-        big, small = (0.36, 0.33) if others[0] == "O" else (0.36, 0.24)
+        _, small = (0.36, 0.33) if others[0] == "O" else (0.36, 0.24)
         d = 0.56 if others[0] == "O" else 0.5
         at = [(m + d * math.cos(math.radians(90 + 360 * j / len(others))), y + d * math.sin(math.radians(90 + 360 * j / len(others)))) for j in range(len(others))]
         for p, s in zip(at, others, strict=True):

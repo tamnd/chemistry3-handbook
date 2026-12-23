@@ -23,7 +23,7 @@ def crystal(c, x, y, a, b, turn, touched):
 
 
 @figure("s14-02-lab-corner-count", size=(4.75, 2.05), kind="apparatus",
-        alt="Left: square crystals on a dark ground with a ruler across the picture. Four crystals touch the ruler, and they have a number. Right: the corner of a sheet of paper lies on the corner of one large crystal, and it fits.")
+        alt="Left: square crystals on a dark ground with a ruler across the picture. Four crystals touch the ruler, and they have a number. Right: the corner of a sheet of paper lies on the corner of a crystal. On the first one it fits, and the second one sticks out on the left.")
 def lab_corner_count(c):
     page(c, 4.75, 2.05)
     c.polygon([(0.15, 0.85), (6.5, 0.85), (6.5, 4.95), (0.15, 4.95)], fill="#4B5563", color="ink", width=1.0)
@@ -36,10 +36,14 @@ def lab_corner_count(c):
     for k, q in enumerate(q for q in CRYSTALS if q[-1]):
         c.text((q[0], 1.68), str(k + 1), color=MARK)
     c.text((3.3, 0.4), STRUT + "take those that touch")
-    x, y = 8.0, 1.7
-    c.polygon([(x, y), (x + 1.75, y), (x + 1.75, y + 1.75), (x, y + 1.75)], fill="#E5E7EB", color="ink", width=1.4)
-    c.polygon([(x + 0.4, y + 0.4), (x + 1.35, y + 0.4), (x + 1.35, y + 1.35), (x + 0.4, y + 1.35)], color="muted", width=0.7)
-    c.path([(x + 1.79, y + 3.2), (x + 1.79, y + 1.79), (x - 0.7, y + 1.79), (x - 0.7, y + 3.2)], fill="#FFF9E5", color=None)
-    c.path([(x + 1.79, y + 3.2), (x + 1.79, y + 1.79), (x - 0.7, y + 1.79)], color="#B45309", width=1.8)
-    c.text((x + 0.55, y + 2.55), STRUT + "paper", color="#B45309")
-    c.text((9.2, 0.4), STRUT + "test the corner")
+    for x, lean, words in ((7.3, 0.0, "it fits"), (10.0, 0.55, "it does not")):
+        y = 1.6
+        shape = [(x, y), (x + 1.3, y), (x + 1.3 - lean, y + 1.4), (x - lean, y + 1.4)]
+        c.polygon(shape, fill="#C3C9D1", color="ink", width=1.4)
+        # the corner of the paper lies on the corner of the crystal, and its lower edge runs along the lower side
+        c.polygon([(x, y), (x + 1.9, y), (x + 1.9, y + 2.6), (x, y + 2.6)], fill="#FFF9E5", color="#B45309", width=1.6)
+        c.path(shape, closed=True, color="muted", width=0.8, dash="dashed")
+        c.text((x + 0.95, y + 2.05), STRUT + "paper", color="#B45309", size="footnotesize")
+        c.text((x + 0.8, 1.15), STRUT + words, color=MARK if lean == 0 else "#B45309", size="footnotesize")
+
+    c.text((9.5, 0.4), STRUT + "test the corner")

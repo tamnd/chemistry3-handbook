@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.68pt" height="176.47pt" viewBox="0 0 330.68 176.47">
 <!-- figure s14-02-the-bill-of-giving from figs/S14/s14-02-the-bill-of-giving.py, function the_bill_of_giving; fig:giv-the-bill-of-giving -->
-<metadata id="m3-figure">{"name": "s14-02-the-bill-of-giving", "source": "figs/S14/s14-02-the-bill-of-giving.py", "function": "the_bill_of_giving", "labels": ["fig:giv-the-bill-of-giving"], "sha256": "b9f984c71a4094958c1fe309393a5bd0e7ff58b862dbefcde23ea91a173974e5", "kind": "energy-profile", "alt": "Three levels of energy. From the level of the two atoms a long arrow of 5.14 eV goes up. From there a shorter arrow of 3.61 eV goes down. It ends above the first level, and the gap of 1.53 eV is marked as missing."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-the-bill-of-giving", "source": "figs/S14/s14-02-the-bill-of-giving.py", "function": "the_bill_of_giving", "labels": ["fig:giv-the-bill-of-giving"], "sha256": "35ff0d4f7cc493a97abc90d48d872e77dbd34ca6a2767b1d4dd3bb2cc46d66d2", "kind": "energy-profile", "alt": "Three levels of energy. From the level of the two atoms a long arrow of 5.14 eV goes up. From there a shorter arrow of 3.61 eV goes down. It ends above the first level, and the gap of 1.53 eV is marked as missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,23 +164,23 @@
 <use xlink:href="#glyph-1-7" x="168.331" y="30.836"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="196.027" y="109.064"/>
-<use xlink:href="#glyph-1-3" x="202.276" y="109.064"/>
+<use xlink:href="#glyph-1-2" x="204.195" y="109.064"/>
+<use xlink:href="#glyph-1-3" x="210.444" y="109.064"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="206.361" y="105.712"/>
+<use xlink:href="#glyph-2-0" x="214.529" y="105.712"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="212.955" y="109.064"/>
-<use xlink:href="#glyph-1-4" x="217.04" y="109.064"/>
-<use xlink:href="#glyph-1-5" x="221.885" y="109.064"/>
+<use xlink:href="#glyph-1-3" x="221.122" y="109.064"/>
+<use xlink:href="#glyph-1-4" x="225.208" y="109.064"/>
+<use xlink:href="#glyph-1-5" x="230.053" y="109.064"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="228.643" y="109.064"/>
-<use xlink:href="#glyph-1-7" x="234.418" y="109.064"/>
+<use xlink:href="#glyph-1-6" x="236.811" y="109.064"/>
+<use xlink:href="#glyph-1-7" x="242.586" y="109.064"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="236.778" y="105.712"/>
+<use xlink:href="#glyph-2-1" x="244.946" y="105.712"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-2" x="257.774" y="133.195"/>

@@ -5,7 +5,7 @@ from _s14_02 import MARK, STRUT, floor, page, tint
 from chb.figlib import FULL, figure
 
 WAY = (("the column", "how many outer electrons"), ("the charge", r"$\mathrm{Na^{+}},\ \mathrm{O^{2-}}$"), ("the formula", "the sum is zero"))
-ENDS = (("it snaps", "plus over plus"), ("it melts late", "each ion has many holds"), ("it dissolves", "water takes the ions"), ("it conducts", "when the ions can walk"))
+ENDS = (("it snaps", "plus over plus"), ("it melts late", "many holds for each"), ("it dissolves", "water takes the ions"), ("it conducts", "when ions can walk"))
 
 
 def box(c, x, y, w, h, head, below, colour):

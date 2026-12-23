@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.85pt" height="183.87pt" viewBox="0 0 330.85 183.87">
 <!-- figure s14-02-rule-of-one-forty-four from figs/S14/s14-02-rule-of-one-forty-four.py, function rule_of_one_forty_four; fig:giv-rule-of-one-forty-four -->
-<metadata id="m3-figure">{"name": "s14-02-rule-of-one-forty-four", "source": "figs/S14/s14-02-rule-of-one-forty-four.py", "function": "rule_of_one_forty_four", "labels": ["fig:giv-rule-of-one-forty-four"], "sha256": "4a2ae9a16b45dfa9729cd8d2e5ebad2787b826a95a6a2bcaf27ca96701069434", "kind": "graph", "alt": "A graph with the distance from 0 to 2 nm to the right and the energy in eV upward, all below zero. The curve passes minus 1.44 eV at 1 nm, minus 2.88 eV at 0.5 nm, and minus 5.76 eV at 0.25 nm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-rule-of-one-forty-four", "source": "figs/S14/s14-02-rule-of-one-forty-four.py", "function": "rule_of_one_forty_four", "labels": ["fig:giv-rule-of-one-forty-four"], "sha256": "84cac0cd33278e7d2d30e9c930470178961d5f95a94d658246259aaf3d66500e", "kind": "graph", "alt": "A graph with the distance from 0 to 2 nm to the right and the energy in eV upward, all below zero. The curve passes minus 1.44 eV at 1 nm, minus 2.88 eV at 0.5 nm, and minus 5.76 eV at 0.25 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -295,25 +295,25 @@
 <use xlink:href="#glyph-1-18" x="202.209" y="62.166"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="109.753" y="80.919"/>
-<use xlink:href="#glyph-2-4" x="115.559" y="80.919"/>
-<use xlink:href="#glyph-2-2" x="119.725" y="80.919"/>
-<use xlink:href="#glyph-2-5" x="121.696" y="80.919"/>
-<use xlink:href="#glyph-2-5" x="125.863" y="80.919"/>
+<use xlink:href="#glyph-2-0" x="108.308" y="89.077"/>
+<use xlink:href="#glyph-2-4" x="114.114" y="89.077"/>
+<use xlink:href="#glyph-2-2" x="118.281" y="89.077"/>
+<use xlink:href="#glyph-2-5" x="120.252" y="89.077"/>
+<use xlink:href="#glyph-2-5" x="124.418" y="89.077"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-7" x="131.523" y="80.919"/>
-<use xlink:href="#glyph-1-18" x="135.528" y="80.919"/>
+<use xlink:href="#glyph-1-7" x="130.078" y="89.077"/>
+<use xlink:href="#glyph-1-18" x="134.083" y="89.077"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-0" x="75.704" y="134.764"/>
-<use xlink:href="#glyph-2-6" x="81.51" y="134.764"/>
-<use xlink:href="#glyph-2-2" x="85.676" y="134.764"/>
-<use xlink:href="#glyph-2-7" x="87.648" y="134.764"/>
-<use xlink:href="#glyph-2-8" x="91.814" y="134.764"/>
+<use xlink:href="#glyph-2-0" x="109.753" y="134.764"/>
+<use xlink:href="#glyph-2-6" x="115.559" y="134.764"/>
+<use xlink:href="#glyph-2-2" x="119.725" y="134.764"/>
+<use xlink:href="#glyph-2-7" x="121.696" y="134.764"/>
+<use xlink:href="#glyph-2-8" x="125.863" y="134.764"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-7" x="97.474" y="134.764"/>
-<use xlink:href="#glyph-1-18" x="101.479" y="134.764"/>
+<use xlink:href="#glyph-1-7" x="131.523" y="134.764"/>
+<use xlink:href="#glyph-1-18" x="135.528" y="134.764"/>
 </g>
 </svg>
