@@ -49,7 +49,7 @@ One molecule in 1 fL is 1.66 nmol/L. Five copies are $5 \times 1.66 = 8.3$ nmol/
 ::: solution exr:cel-six-formulas
 (d) has phosphorus and nitrogen: a nucleotide. It is ATP, and Chapter 14 is about it. (c) has one N and two O on three C: an amino acid, alanine. (b) and (e) have the pattern $\ce{(CH2O)_n}$ of simple sugars: glucose and ribose. (a) and (f) have only a few O on many C: palmitic acid and triolein, the main part of olive oil.
 
-In the drawings you look for: a tail of 15 carbon atoms with a COOH at its end in (a); a ring with five OH in (b); $\ce{NH3+}$ and $\ce{COO-}$ on one carbon atom in (c); three phosphate groups, a sugar ring and a flat double ring in (d); a smaller ring with four OH in (e); three long tails that meet at three neighbouring carbon atoms in (f).
+This is what you look for in the drawings. In (a) there is a tail of 15 carbon atoms with a COOH at its end, and in (b) a ring with five OH. In (c) one carbon atom carries $\ce{NH3+}$ and $\ce{COO-}$. In (d) you see three phosphate groups, a sugar ring and a flat double ring. In (e) there is a smaller ring with four OH, and in (f) three long tails meet at three neighbouring carbon atoms.
 
 The *lipids* stand at one end. They have about one O for eight or nine C. Water holds on to O and N, and there are hardly any. A formula shows a family often, but not always: $\ce{C6H12O6}$ is also the formula of molecules that are no sugars.
 :::
@@ -81,11 +81,11 @@ In A each protein has $10^9/10^6 = 1000$ nm³, so $d = 10$ nm. In B it has $2 \t
 :::
 
 ::: answer exr:cel-sodium
-About 2 $\ce{Na+}$ and 24 $\ce{K+}$ for each protein. In the bacterium there are 36 $\ce{K+}$.
+About 2 $\ce{Na+}$ and 24 $\ce{K+}$ for each protein. In the bacterium there are 37 $\ce{K+}$.
 :::
 
 ::: solution exr:cel-sodium
-In 1 fL, 10 mmol/L are $0.010 \times 10^{-15} \times 6.02 \times 10^{23} = 6.0$ million ions, and divided by 2.5 million proteins this is 2.4. For potassium it is ten times as many, 24. In the bacterium it is $110/3.0 = 36$. Any piece of a solution that one can handle has as many plus as minus charges. If the proteins, the RNA and the small acids of the cell carry minus charges, ions with plus must be there to balance them. Most of these are $\ce{K+}$. They stay near the minus charges, but none of them belongs to one protein.
+In 1 fL, 10 mmol/L are $0.010 \times 10^{-15} \times 6.02 \times 10^{23} = 6.0$ million ions, and divided by 2.5 million proteins this is 2.4. For potassium it is ten times as many, 24. In the bacterium it is $110/3.0 = 37$. Any piece of a solution that one can handle has as many plus as minus charges. If the proteins, the RNA and the small acids of the cell carry minus charges, ions with plus must be there to balance them. Most of these are $\ce{K+}$. They stay near the minus charges, but none of them belongs to one protein.
 :::
 
 ::: answer exr:cel-bars
@@ -115,7 +115,7 @@ $120^2/(6 \times 10) = 240$ s, and $120^2/(6 \times 200) = 12$ s. In one second 
 
 *(c)* The scale is now $0.5 \times 10^{-3}/(5.5 \times 10^{-15}) = 9 \times 10^{10}$. The atom is 31 m wide, a grain of salt in the middle of a large house. The bacterium is 180 km long.
 
-*(d)* At any scale that has room for a cell, a nucleus is far too small for a dot, and what the molecules of a cell feel of each other is the outer part of their atoms.
+*(d)* At any scale that has room for a cell, a nucleus is far too small for a dot. And what the molecules of a cell feel of each other is the outer part of their atoms.
 :::
 
 ::: answer exr:cel-droplet

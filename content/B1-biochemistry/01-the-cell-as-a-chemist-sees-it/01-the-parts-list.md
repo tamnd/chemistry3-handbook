@@ -12,7 +12,7 @@ Take a bacterium, dry it, and measure what is left. For each atom of nitrogen th
 The periodic table as a parts list. Six tiles in full colour: these elements build the large molecules. The pale tiles are thirteen elements that a human body also needs, most of them as ions and some only in traces.
 :::
 
-Are these just the elements that lie around? No. The crust of the Earth is made of oxygen, silicon and aluminium, and carbon is only the seventeenth on its list [@bionumberselements2026]. @fig:cel-crust puts a human body beside it. Only oxygen is plentiful in both.
+Are these only the elements that lie around? No. The crust of the Earth is made of oxygen, silicon and aluminium, and carbon is only the seventeenth on its list [@bionumberselements2026]. @fig:cel-crust puts a human body beside it. Only oxygen is plentiful in both.
 
 ::: figure fig:cel-crust {fig=b1-01-cell-against-crust width=1}
 Out of 100 atoms, how many are of each element? Above, a human body [@wikipediacompositionbody2026]. Below, the crust of the Earth [@bionumberselements2026]. Each square is one atom.
@@ -37,7 +37,7 @@ Small part, larger molecule, finished thing: four rows, four families. In the fi
 A **biomolecule** is a molecule that a living thing makes and uses. The large ones belong to four families: *proteins*, *nucleic acids*, *carbohydrates* and *lipids*. The small ones, such as amino acids, sugars, nucleotides and fatty acids, are their parts, or fuel, or messengers.
 :::
 
-A plan of this kind has a great advantage. With twenty parts and a chain of 300 there are $20^{300}$ different chains, a number with 391 digits. No cell and no planet has used more than a tiny part of them. A small number of parts, a single kind of link and a long chain are enough for everything that a protein can do.
+A plan of this kind has a great advantage. With twenty parts and a chain of 300 there are $20^{300}$ different chains, a number with 391 digits. No cell and no planet has used more than a tiny part of them. A small number of parts, one type of link and a long chain are enough for everything that a protein can do.
 
 You will also meet a unit here. The mass of a large molecule is often given in *daltons*: a protein of 33,000 g/mol has a mass of 33,000 daltons, or 33 kDa. One dalton is one gram per mole, said for a single molecule. This volume writes g/mol.
 

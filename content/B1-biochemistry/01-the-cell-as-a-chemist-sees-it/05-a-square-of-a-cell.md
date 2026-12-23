@@ -33,7 +33,7 @@ You need two sheets of paper, a compass or a coin about 17 mm wide to draw round
 3. Drop the other thirty-five onto the square from the height of your hand. Where two lie on each other, push them apart, only as far as they need. Push back those that fell outside (@fig:cel-lab-square).
 4. Try to lay the large circle into the square so that it touches no small one. Do not move the small ones. Does it fit?
 5. Close your eyes and let the grain of rice fall onto the square. Could the guest lie there with its middle, without touching another circle or the border? Test it with the guest. Do this ten times and count the yes. If the grain falls outside or nearer than 9 mm to the border, the try does not count.
-6. Collect the small circles, drop them again, and repeat steps 3 to 5 three more times. Now you have forty tries.
+6. Collect the small circles, drop them again, and repeat steps 3 to 5 three more times. Now you have forty throws.
 7. Lay the ribosome down first, and drop the thirty-five circles around it. Is there room for all?
 
 :::
@@ -50,7 +50,7 @@ Do your own work first.
 
 *The large circle.* A program dropped the circles two thousand times (simulated, places at random without overlap). In only one of these cases did the ribosome find a free place.
 
-*The guest.* In the same way the program computed where the middle of a small circle could be. It is 30 percent of the sheet. So we expect about 12 yes in your 40 tries, and anything from 6 to 18 is ordinary luck. For a molecule of water the free part is 74 percent.
+*The guest.* In the same way the program computed where the middle of a small circle could be. It is 30 percent of the sheet. So we expect about 12 yes in your 40 throws, and anything from 6 to 18 is ordinary luck. For a molecule of water the free part is 74 percent.
 
 This is the lesson of the lab. *The free room is there, but it lies in small pieces.* The same sheet is 74 percent open for water, 30 percent open for a protein and closed for a ribosome.
 
