@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ các con số của chương và từ một chương trình máy tính. Chưa ai pha những chiếc cốc này. Mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ các con số của chương và từ một chương trình máy tính. Chưa ai pha những chiếc cốc này. Mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -100,20 +100,20 @@ Nếu không có tấm bìa, bạn sẽ được 211. Màu vàng của ngọn đ
 :::
 
 ::: figure fig:pro-lab-hue {fig=p2-08-lab-hue width=1}
-Trái: góc màu, và đường đi của nước bắp cải từ acid sang base. Phải: mười hai cốc với các số đọc mô phỏng, và một cốc chưa biết có góc màu 161. Các góc màu theo những sắc độ trong hình vẽ của chúng tôi. Nước bắp cải của bạn và điện thoại của bạn sẽ cho một đường cong khác, và vì thế bạn phải tự làm lấy đường cong của mình.
+Trái: góc màu, và đường đi của nước bắp cải từ acid sang base. Phải: mười hai cốc với các số liệu mô phỏng, và một cốc chưa biết có góc màu 161. Các góc màu theo những sắc độ trong hình vẽ của chúng tôi. Nước bắp cải của bạn và điện thoại của bạn sẽ cho một đường cong khác, và vì thế bạn phải tự làm lấy đường cong của mình.
 :::
 
 1. **Đường cong của bạn.** Với các cốc 1 đến 12, vẽ góc màu theo pH đọc trên giấy. Nối các điểm cạnh nhau bằng những đoạn thẳng.
 2. **Cốc chưa biết.** Tìm hai cốc có góc màu nằm hai bên góc màu của X, rồi đi dọc theo đoạn thẳng. Trong hàng mô phỏng, đó là cốc 9 với 196 ở pH 8,5 và cốc 10 với 126 ở pH 9,5. Cốc chưa biết có 161, đúng ở giữa, nên pH của nó là 9,0.
-3. **Chắc đến đâu?** Ở đây có hai sai số gặp nhau. Ba tấm ảnh cho bạn thấy góc màu tản mát bao nhiêu, trong hàng của chúng tôi là 4 độ. Trong một bậc, đường cong giảm 70 độ, nên 4 độ bằng 0,06 bậc. Giấy pH chỉ đọc được đến nửa bậc, nên nó có thể lệch 0,25. Giấy là khâu yếu (@fig:pro-hue-two-errors), và một chiếc điện thoại tốt hơn cũng không giúp được. Hãy viết câu trả lời của bạn là 9,0 ± 0,3.
+3. **Chắc đến đâu?** Ở đây có hai sai số gặp nhau. Ba tấm ảnh cho bạn thấy góc màu phân tán bao nhiêu, trong hàng của chúng tôi là 4 độ. Trong một bậc, đường cong giảm 70 độ, nên 4 độ bằng 0,06 bậc. Giấy pH chỉ đọc được đến nửa bậc, nên nó có thể lệch 0,25. Giấy là khâu yếu (@fig:pro-hue-two-errors), và một chiếc điện thoại tốt hơn cũng không giúp được. Hãy viết câu trả lời của bạn là 9,0 ± 0,3.
 4. **Sự thật.** Bây giờ người thứ hai đưa tờ giấy giấu kín ra. Tờ của chúng tôi ghi 8 mL B và 1 mL W, và cốc như thế phải có pH từ 8,9 đến 9,3.
-5. **Chỗ bắp cải không nhìn thấy.** Hãy nhìn các cốc 1 đến 4. Khi pH đổi một bậc, góc màu đổi bao nhiêu độ? Trong hàng của chúng tôi là khoảng 2 độ, nhỏ hơn độ tản mát, nên mọi giá trị pH đến 3,5 trông đều như nhau.
+5. **Chỗ bắp cải không nhìn thấy.** Hãy nhìn các cốc 1 đến 4. Khi pH đổi một bậc, góc màu đổi bao nhiêu độ? Trong hàng của chúng tôi là khoảng 2 độ, nhỏ hơn độ phân tán, nên mọi giá trị pH đến 3,5 trông đều như nhau.
 
 ::: figure fig:pro-hue-two-errors {fig=p2-08-hue-two-errors width=1}
-Hai sai số của bước 3 trên trục pH. Dải hẹp là do góc màu tản mát, dải rộng là do giấy pH. Hàng cốc là mô phỏng.
+Hai sai số của bước 3 trên trục pH. Dải hẹp là do góc màu phân tán, dải rộng là do giấy pH. Hàng cốc là mô phỏng.
 :::
 
-Chúng tôi làm bước 1 và bước 2 bốn nghìn lần, mỗi lần với độ tản mát mô phỏng mới. Với một cốc chưa biết từ pH 5 đến 11, câu trả lời sai không quá nửa bậc trong 92 trên 100 hàng cốc. Với một cốc từ pH 2 đến 4, chỉ có 54 trên 100.
+Chúng tôi làm bước 1 và bước 2 bốn nghìn lần, mỗi lần với độ phân tán mô phỏng mới. Với một cốc chưa biết từ pH 5 đến 11, câu trả lời sai không quá nửa bậc trong 92 trên 100 hàng cốc. Với một cốc từ pH 2 đến 4, chỉ có 54 trên 100.
 
 **Số liệu của bạn loại bỏ được điều gì.** Nhiều người coi màu là lượng acid. Hãy so sánh cốc 3 với cốc 4. Một cốc có lượng acid gấp mười, vậy mà cả hai đều đỏ. Công thức gần đúng cho hai cốc cách nhau nửa bậc, vì $\mathrm{pH}$ của một acid yếu chứa $\tfrac12 \log_{10} c$. Hai mẩu giấy của bạn hợp với nửa bậc hay với một bậc? Bạn đã gặp điều này với giấm và hydrochloric acid (@sec:strong-is-not-concentrated).
 

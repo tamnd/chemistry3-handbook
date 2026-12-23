@@ -90,7 +90,7 @@ Một mol nặng \qty{46.069}{g}. Mỗi gam ethanol cho ra
 $$ \frac{\qty{1366.82}{kJ/mol}}{\qty{46.069}{g/mol}} = \qty{29.67}{kJ/g}. $$
 :::
 
-@fig:hea-fuels đặt nó cạnh năm nhiên liệu khác. Hydrogen dẫn đầu rất xa, vì các nguyên tử của nó quá nhẹ. (Nó cũng là một chất khí cần một bình chứa to và nặng, mà cái thanh trong hình không biết điều đó.) Những nhiên liệu còn lại theo một quy tắc. Hãy so octane với ethanol. Trong phân tử ethanol đã có sẵn một nguyên tử oxygen. Nguyên tử ấy làm nó nặng thêm. Và nó đã liên kết với carbon và hydrogen rồi, nên phần nhiệt của nó đã toả ra từ trước khi bạn mua nhiên liệu. Có thể nói ethanol là một nhiên liệu đã cháy dở một phần. Gỗ có nhiều oxygen hơn nữa, và cho ít nhiệt hơn nữa.
+@fig:hea-fuels đặt nó cạnh năm nhiên liệu khác. Hydrogen dẫn đầu rất xa, vì các nguyên tử của nó quá nhẹ. (Nó cũng là một chất khí cần một bình chứa to và nặng, mà cái thanh trong hình không biết điều đó.) Những nhiên liệu còn lại theo một quy tắc. Hãy so octane với ethanol. Trong phân tử ethanol đã có sẵn một nguyên tử oxygen. Nguyên tử ấy làm nó nặng thêm. Và nó đã liên kết với carbon và hydrogen rồi, nên phần nhiệt của nó đã toả ra từ trước khi bạn mua nhiên liệu. Có thể nói ethanol là một nhiên liệu đã cháy sẵn một phần. Gỗ có nhiều oxygen hơn nữa, và cho ít nhiệt hơn nữa.
 
 ::: figure fig:hea-fuels {fig=p2-03-fuels-per-gram width=0.8}
 Nhiệt của mỗi gam nhiên liệu, khi sản phẩm là nước lỏng. Octane đại diện cho xăng, vốn là hỗn hợp của nhiều chất lỏng như thế. Năm giá trị đầu là tính ra, từ [@wagman1968], riêng octane từ [@nistoctane2026]. Gỗ vân sam thì được đốt trong một nhiệt lượng kế kín: 18,7 ± 0,4 kJ/g [@xu2022, table 1].

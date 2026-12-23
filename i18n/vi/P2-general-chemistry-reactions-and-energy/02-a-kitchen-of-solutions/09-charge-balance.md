@@ -49,7 +49,7 @@ Có người đưa cho bạn một danh sách: ngần này sodium, ngần này c
 
 ## So sánh
 
-Hãy tự làm trước đã.
+Hãy làm xong phần của bạn trước đã.
 
 - **Biển.** Hai tổng là 605,4 mmol dương và 604,9 mmol âm, và khoảng hụt chưa đến 0,1 phần trăm. Với đủ 13 ion của bảng đầy đủ thì nó bằng không, 605,6 mmol với 605,6 mmol (@fig:sol-sea-water-balance).
 - **Muối của biển.** Sodium và chloride chiếm 86 phần trăm khối lượng. Cứ mỗi ion magnesium có 9 ion sodium. Gam làm ta không thấy hết phần của magnesium (@fig:sol-grams-to-charge). Ion của nó nhẹ và có hai điện tích, nên với nửa khối lượng của sulfate, nó đem đến số điện tích gần gấp đôi.

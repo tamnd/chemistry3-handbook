@@ -1,7 +1,7 @@
 ---
 title: Vì sao lại là proton này
 source: content/P2-general-chemistry-reactions-and-energy/08-give-a-proton-take-a-proton/06-why-this-proton.md
-source_hash: bb6728f8
+source_hash: eb657368
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Khi ra đi, proton không mang theo electron nào. Cả hai electron của liên
 
 Điều đầu tiên cần xét là nguyên tử. Oxygen có [[electronegativity>|độ âm điện]] lớn hơn carbon, nên một điện tích âm nằm trên oxygen thì có năng lượng thấp hơn. Vì vậy ba proton trên carbon ở yên tại chỗ.
 
-Bây giờ đến ethanol. Khi proton của nó đi, điện tích cũng nằm trên oxygen. Bạn có thể đo cái giá phải trả mà không có nước xen vào. Ở thể khí, kéo proton ấy ra khỏi ethanol tốn \qty{1587}{kJ/mol} [@nistwebbook2026a], còn với acetic acid là \qty{1457}{kJ/mol} [@nistwebbook2026]. Có điều gì đó trong ion acetate tiết kiệm được \qty{130}{kJ/mol}. Acetate có gì mà ethoxide không có?
+Bây giờ đến ethanol. Khi proton của nó đi, điện tích cũng nằm trên oxygen. Bạn có thể đo năng lượng cần cho việc ấy mà không có nước xen vào. Ở thể khí, kéo proton ấy ra khỏi ethanol tốn \qty{1587}{kJ/mol} [@nistwebbook2026a], còn với acetic acid là \qty{1457}{kJ/mol} [@nistwebbook2026]. Có điều gì đó trong ion acetate tiết kiệm được \qty{130}{kJ/mol}. Acetate có gì mà ethoxide không có?
 
 Nó có nguyên tử oxygen thứ hai. @fig:pro-spread-charge cho thấy nguyên tử này làm được gì.
 
