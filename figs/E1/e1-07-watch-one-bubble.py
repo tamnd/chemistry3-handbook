@@ -1,5 +1,7 @@
 """E1, Chapter 7, fig:bak-watch-one-bubble. One bubble at five equal steps of time. Its width grows evenly, and its speed grows as the square of the width."""
 
+from itertools import pairwise
+
 from _e1_07 import WATER, page
 
 from chb.figlib import BACK, FILL, WIDE, figure, tint
@@ -18,7 +20,7 @@ def climb(k, n=2000):
 
 
 UP = [DEEP * climb(k) / climb(STEPS - 1) for k in range(STEPS)]
-assert all(q > p for p, q in zip([b - a for a, b in zip(UP, UP[1:], strict=False)], [b - a for a, b in zip(UP[1:], UP[2:], strict=False)], strict=False))
+assert all(q > p for p, q in pairwise([b - a for a, b in pairwise(UP)]))
 assert abs((radius(4) / radius(2)) - 0.39 / 0.22) < 0.01
 
 

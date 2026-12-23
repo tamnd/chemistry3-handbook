@@ -1,5 +1,7 @@
 """E1, Chapter 7, fig:bak-cold-night-dough. One dough that is ready in two hours or in the morning, as a scheme."""
 
+from itertools import pairwise
+
 from _e1_07 import dough, page
 
 from chb.figlib import BACK, FULL, figure, tint
@@ -24,5 +26,5 @@ def cold_night_dough(c):
         for i, (x, level, words) in enumerate(row):
             dough(c, x, y, 1.7, 2.6, level, n=14 + 3 * i, seed=3 + i, r=(0.05 * level ** 0.6, 0.12 * level))
             c.text((x, y - 0.38), words)
-        for (x, *_), (z, *_) in zip(row, row[1:], strict=False):
+        for (x, *_), (z, *_) in pairwise(row):
             c.path([(x + 1.0, y + 0.8), (z - 1.0, y + 0.8)], color="ink", width=0.8, arrow="->")

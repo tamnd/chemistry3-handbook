@@ -2,7 +2,7 @@
 title: Walls That Stretch
 ---
 
-## Gas alone is not bread {#sec:bak-walls}
+## Gas without a wall is no bread {#sec:bak-walls}
 
 Yeast in a glass of sugar water makes as much gas as yeast in a dough. The water stays where it is, and the gas is gone. A dough rises because its gas cannot get out. So the wall is half of the story, and this section is about the wall.
 
@@ -16,7 +16,7 @@ This is also why a baker folds and presses a risen dough. It looks as if the wor
 
 ## A net of protein
 
-When wheat flour gets wet and is kneaded, two of its proteins find each other. The long ones, called glutenin, join to a net, and at each joint two sulfur atoms are bonded. The short round ones, called gliadin, sit between the threads and let them slide [@wikipediagluten2026]. The two together are **gluten**. The net pulls back like rubber, and the short ones make it soft like honey. A dough has both, and @fig:bak-net-of-gluten shows it at rest and stretched.
+When wheat flour gets wet and is kneaded, two of its proteins find each other. The long ones, called glutenin, join to a net, and at each joint two sulfur atoms are bonded. The short round ones, called gliadin, sit between the threads and let them slide [@wikipediagluten2026]. The two together are called gluten. The net pulls back like rubber, and the short ones make it soft like honey. A dough has both, and @fig:bak-net-of-gluten shows it at rest and stretched.
 
 ::: figure fig:bak-net-of-gluten {fig=e1-07-net-of-gluten width=1}
 Gluten as a scheme. (a) At rest the long chains lie in loops, joined at a few points. (b) When a bubble grows, the loops open and the joints hold. The small round proteins let the chains slide.

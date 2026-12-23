@@ -6,7 +6,7 @@ title: How Much Gas Is in a Spoon
 
 A level teaspoon of baking soda is about 5 g. How much gas can it give, if there is acid enough?
 
-A scale cannot count molecules, but it can do nearly the same. Chemists count in moles, and a mole is a number of particles, as a dozen is. A dozen is 12, a mole is $6.022 \times 10^{23}$. One mole of baking soda has a mass of 84.0 g. One mole of any gas, whatever it is, fills about 24.5 L in a warm room. That is all you need.
+A scale cannot count molecules, but it can do nearly the same. Chemists count in moles, and a mole is a certain number, as a dozen is. A dozen is 12, a mole is $6.022 \times 10^{23}$. One mole of baking soda has a mass of 84.0 g. One mole of any gas, whatever it is, fills about 24.5 L in a warm room. That is all you need.
 
 ::: example ex:bak-spoon (One spoon of baking soda)
 How many litres of carbon dioxide come from 5 g of baking soda?
@@ -29,7 +29,7 @@ A teaspoon of baking soda as a cube of 5 mL, and its gas as a cube of 1.46 L, bo
 :::
 
 ::: law law:bak-one-for-one (One for one with acid, one for two by heat) {evidence=lab:nam-two-powders lean="none: a count of particles in two equations; the atoms are checked by the book program"}
-With enough acid, each unit of baking soda gives one molecule of carbon dioxide. By heat alone, two units give one molecule, so the same spoon gives half of the gas.
+With enough acid, each unit of baking soda gives one molecule of carbon dioxide. By heat and no acid, two units give one molecule, so the same spoon gives half of the gas.
 :::
 
 The second sentence is new. Baking soda can do something without an acid too, but it needs heat. Between 80 and 100 °C it slowly falls apart by itself [@wikipediabakingsoda2026]:
@@ -38,7 +38,7 @@ $$ \ce{2 NaHCO3 -> Na2CO3 + H2O + CO2} $$
 
 Count the carbon atoms. There are two on the left, and only one of them leaves as a gas. The other one stays in the cake as $\ce{Na2CO3}$, sodium carbonate. In the laundry room this substance has another name, washing soda. Nobody puts washing soda in a cake on purpose. It is a stronger base than baking soda, and it tastes bitter and soapy.
 
-So heat alone is a bad deal: 0.73 L instead of 1.46 L, and a taste that stays.
+So heat without an acid is a bad deal: 0.73 L instead of 1.46 L, and a taste that stays.
 
 ## The right amount of acid
 
@@ -94,7 +94,7 @@ Three cakes from the same bowl of flour, as a scheme. With too much baking soda 
 
 The colour in @fig:bak-cake-too-brown comes from the base as well. A crust gets brown when proteins and sugars react in the heat, and in a batter with more base this starts at a lower temperature [@wikipediasodiumcarbonate2026]. Some breads and noodles use the effect on purpose. In a sponge cake it is a sign that the spoon was wrong.
 
-A spoon of **baking powder** makes much less gas than a spoon of baking soda with its acid. Only 30 of 100 g in it are baking soda. So 5 g of the powder hold 1.5 g of baking soda, and they give about 0.44 L. If you compare two recipes, compare the baking soda in them, not the spoons.
+A spoon of baking powder makes much less gas than a spoon of baking soda with its acid. Only 30 of 100 g in it are baking soda. So 5 g of the powder hold 1.5 g of baking soda, and they give about 0.44 L. If you compare two recipes, compare the baking soda in them, not the spoons.
 
 ## The oven helps twice
 
@@ -111,7 +111,7 @@ At 70 °C the litre has grown to 1.6 L, and at 95 °C it would be 7.3 L. No cake
 How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. The best cake had 2.75 g. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The bubbles grew too large for their walls and broke. So more powder is not more cake, and @sec:bak-walls is about the walls.
 
 ::: check chk:bak-spoon
-1. How many litres of gas do 10 g of baking soda give with enough acid, and how many with heat alone?
+1. How many litres of gas do 10 g of baking soda give with enough acid, and how many with heat and no acid?
 2. A recipe has 5 g of baking soda and 3.8 g of citric acid. You double only the citric acid. What changes?
 3. Why does a cake grow in the oven when all baking soda is used up?
 4. Which leaves more washing soda in a cake: too little acid or too much?

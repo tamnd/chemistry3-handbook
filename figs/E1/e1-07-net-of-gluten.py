@@ -1,6 +1,7 @@
 """E1, Chapter 7, fig:bak-net-of-gluten. Chains of protein with joints, at rest and stretched to one and a half times, as a scheme."""
 
 import math
+from itertools import pairwise
 
 from _e1_07 import CRUST, page
 
@@ -14,7 +15,7 @@ CHAINS, MESHES = 5, 3
 def length(wave, height, n=2000):
     """The length of one wave of a chain."""
     pts = [(wave * i / n, height * math.cos(2 * math.pi * i / n)) for i in range(n + 1)]
-    return sum(math.dist(p, q) for p, q in zip(pts, pts[1:], strict=False))
+    return sum(math.dist(p, q) for p, q in pairwise(pts))
 
 
 REST, TALL = 1.25, 0.46

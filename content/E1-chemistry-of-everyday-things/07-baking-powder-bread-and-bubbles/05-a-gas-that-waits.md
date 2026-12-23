@@ -57,7 +57,7 @@ Why does it grow? The first idea is the pressure: deep water presses harder, and
 ::: misconception mis:bak-bubbles-are-air (Bubbles in a drink are air)
 *"The bubbles in cola are air, and so are the bubbles in boiling water."*
 
-The bubbles in cola are carbon dioxide with a little water vapour. Air was only the seed in the scratch. In boiling water the large bubbles are water itself, as a vapour. Only the first small ones, which sit on the wall of the pot long before the water boils, come from air that was dissolved. The thought that a boiling liquid falls apart into something else is well known from studies in schools [@schmidt2009]. We found no study that asks about cola.
+The bubbles in cola are carbon dioxide with a little water vapour. Air was only the seed in the scratch (@sec:bak-gas-that-waits). In boiling water the large bubbles are water itself, as a vapour. Only the first small ones, which sit on the wall of the pot long before the water boils, come from air that was dissolved. The thought that a boiling liquid falls apart into something else is well known from studies in schools [@schmidt2009]. We found no study that asks about cola.
 :::
 
 ## Why it goes flat

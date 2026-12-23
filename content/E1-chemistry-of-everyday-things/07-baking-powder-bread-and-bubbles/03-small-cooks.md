@@ -15,7 +15,7 @@ Yeast cells in a light microscope. A small cell grows out of the side of a large
 @fig:bak-yeast-near shows the whole cook. It has no mouth and no hands. Sugar goes in through its skin, and carbon dioxide and alcohol come out. For a cell this is a way to get energy without oxygen. For us it is bread and beer.
 
 ::: definition def:bak-fermentation (Fermentation) {lean="none: a definition in words"}
-In a **fermentation** small living cells take sugar apart without using oxygen and live on the energy that this gives; yeast leaves carbon dioxide and alcohol.
+In a fermentation small living cells take sugar apart without using oxygen and live on the energy that this gives; yeast leaves carbon dioxide and alcohol.
 :::
 
 The sugar that a cell uses first is glucose, $\ce{C6H12O6}$. One molecule of it becomes two of alcohol and two of carbon dioxide, as @fig:bak-sugar-to-gas-and-alcohol shows:
@@ -44,7 +44,7 @@ A spoon of sugar and a spoon of baking soda lift equally well. The difference is
 
 ## Where the sugar comes from
 
-A plain bread recipe has no sugar in it. What do the cells eat then? Flour is mostly starch, and starch is sugar in chains. A polymer is a very long molecule made of many equal small parts, and in starch each part is a glucose. Yeast cannot use the chain, because it is too large to get in.
+A plain bread recipe has no sugar in it. What do the cells eat then? Flour is mostly starch, and starch is sugar in chains. A polymer is a long molecule made of many equal small parts, and in starch each part is a glucose. Yeast cannot use the chain, because it is too large to get in.
 
 The flour brings the tool for this itself. A grain of wheat is a seed, and a seed has to turn its store of starch into sugar when it grows. It has enzymes for that.
 

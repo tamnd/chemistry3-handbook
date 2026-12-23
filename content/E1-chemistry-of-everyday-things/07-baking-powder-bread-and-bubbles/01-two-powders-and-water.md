@@ -10,7 +10,7 @@ The small print on a tin of baking powder is short, but it names more than one t
 What a tin of baking powder holds, sorted by job. The shares are those of one common kind. The rest of the tin is starch.
 :::
 
-The first heap is **baking soda**, about 30 g in 100 g of powder. Its chemical name is sodium hydrogencarbonate. All the gas will come from it.
+The first heap is baking soda, about 30 g in 100 g of powder. Its chemical name is sodium hydrogencarbonate. All the gas will come from it.
 
 The second heap is an acid, and often it is two. It is not a liquid like vinegar. It is a dry salt that turns the water sour when it dissolves. On the pack stands a name such as monocalcium phosphate, sodium aluminium sulfate or sodium pyrophosphate, or only a number with an E.
 
@@ -53,7 +53,7 @@ Atoms are the smallest building stones, and a molecule is a group of atoms that 
 One heap has not been used yet: the sodium ions. They stay in the water with what is left of the acid. A cake with baking powder therefore always has some salt from it, and you taste a little of it when the spoon was too full.
 
 ::: definition def:bak-leavening (Leavening) {lean="none: a definition in words"}
-**Leavening** is all that makes a dough or a batter light: a gas forms in it, or air is beaten into it, and soft walls hold the gas until they are stiff.
+The word **leavening** stands for all that makes a dough or a batter light: a gas forms in it, or air is beaten into it, and soft walls hold the gas until they are stiff.
 :::
 
 @fig:bak-cake-in-three-views puts the three views of a rising cake side by side. You see the first one on the plate. The other two are the reason for it.
@@ -90,7 +90,7 @@ At the back of the shelf stands a tin that somebody opened two winters ago. Is i
 Carbon dioxide from 100 g of a baking powder, in paper sachets, before and after storage [@lubasch2018]. Two bars stand for 90 days: one sachet lay in the store, the other in warm and damp air.
 :::
 
-In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in very damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.
+In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.
 
 The simple test is the one in @fig:bak-foam-in-hot-water. Cooks stir a little of the powder into a cup of hot water. A good powder foams at once.
 
