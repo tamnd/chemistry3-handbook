@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-13-what-must-be-fixed from figs/F5/f5-13-sums.py, function fixed; fig:onc-fixed -->
-<metadata id="m3-figure">{"name": "f5-13-what-must-be-fixed", "source": "figs/F5/f5-13-sums.py", "function": "fixed", "labels": ["fig:onc-fixed"], "sha256": "f1c6a43dca4ed8f41978d0f6fb018c1fbd10a945b93eb8ca64d790c4a736f294", "kind": "drawing", "alt": "Six cards. Data: a checksum holds them. Program: the history holds it. Versions: they are written into a file. Seed: 1921. Order: sort the files. Digits: print the ones that mean something, 180.156. In the middle below them a table that is the same letter by letter."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-what-must-be-fixed", "source": "figs/F5/f5-13-sums.py", "function": "fixed", "labels": ["fig:onc-fixed"], "sha256": "939e9f485892589abc50dcbf176682e72eb8abb8461e7868b0ff145838925c52", "kind": "drawing", "alt": "Six cards. Data: a checksum holds them. Program: the history holds it. Versions: they are written into a file. Seed: 1921. Order: sort the files. Digits: print the ones that mean something, 180.156. In the middle below them a table that is the same letter by letter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

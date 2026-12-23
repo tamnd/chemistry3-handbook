@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-13-list-of-checksums from figs/F5/f5-13-sums.py, function listing; fig:onc-list -->
-<metadata id="m3-figure">{"name": "f5-13-list-of-checksums", "source": "figs/F5/f5-13-sums.py", "function": "listing", "labels": ["fig:onc-list"], "sha256": "f1c6a43dca4ed8f41978d0f6fb018c1fbd10a945b93eb8ca64d790c4a736f294", "kind": "drawing", "alt": "On the left a sheet with five lines, each with eight signs and the name of a file: rates.csv 9702200f, rate.svg b141a5d7, straight.svg 98f9e113, whole.svg 41372758 and table.txt 80ad16f9. On the right the five files with a broken edge. An arrow leads from each line to its file, with a tick."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-list-of-checksums", "source": "figs/F5/f5-13-sums.py", "function": "listing", "labels": ["fig:onc-list"], "sha256": "939e9f485892589abc50dcbf176682e72eb8abb8461e7868b0ff145838925c52", "kind": "drawing", "alt": "On the left a sheet with five lines, each with eight signs and the name of a file: rates.csv 9702200f, rate.svg b141a5d7, straight.svg 98f9e113, whole.svg 41372758 and table.txt 80ad16f9. On the right the five files with a broken edge. An arrow leads from each line to its file, with a tick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

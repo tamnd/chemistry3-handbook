@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-13-last-digit-differs from figs/F5/f5-13-sums.py, function digits; fig:onc-digits -->
-<metadata id="m3-figure">{"name": "f5-13-last-digit-differs", "source": "figs/F5/f5-13-sums.py", "function": "digits", "labels": ["fig:onc-digits"], "sha256": "f1c6a43dca4ed8f41978d0f6fb018c1fbd10a945b93eb8ca64d790c4a736f294", "kind": "drawing", "alt": "Two ways to add the mass of glucose. The first adds element by element and the second goes along the molecule. With all digits they print 180.15599999999992 and 180.156, and the checksums 601cdc5e and 88be75c8 are different. With three digits both print 180.156 and both have the checksum 88be75c8."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-last-digit-differs", "source": "figs/F5/f5-13-sums.py", "function": "digits", "labels": ["fig:onc-digits"], "sha256": "939e9f485892589abc50dcbf176682e72eb8abb8461e7868b0ff145838925c52", "kind": "drawing", "alt": "Two ways to add the mass of glucose. The first adds element by element and the second goes along the molecule. With all digits they print 180.15599999999992 and 180.156, and the checksums 601cdc5e and 88be75c8 are different. With three digits both print 180.156 and both have the checksum 88be75c8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-13-check-same-file from figs/F5/f5-13-sums.py, function check; fig:onc-check-same-file -->
-<metadata id="m3-figure">{"name": "f5-13-check-same-file", "source": "figs/F5/f5-13-sums.py", "function": "check", "labels": ["fig:onc-check-same-file"], "sha256": "f1c6a43dca4ed8f41978d0f6fb018c1fbd10a945b93eb8ca64d790c4a736f294", "kind": "drawing", "alt": "Four pairs of files. A: run3.csv and copy.csv, all 64 signs are the same. B: run3.csv twice, both with 6 kilobytes, the signs begin with 7c21e0fa and e90b14d3. C: two files, only the first two signs are known, 7c and 7c. D: the signs begin with 7c21e0fa and 7c21e0f8."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-check-same-file", "source": "figs/F5/f5-13-sums.py", "function": "check", "labels": ["fig:onc-check-same-file"], "sha256": "939e9f485892589abc50dcbf176682e72eb8abb8461e7868b0ff145838925c52", "kind": "drawing", "alt": "Four pairs of files. A: run3.csv and copy.csv, all 64 signs are the same. B: run3.csv twice, both with 6 kilobytes, the signs begin with 7c21e0fa and e90b14d3. C: two files, only the first two signs are known, 7c and 7c. D: the signs begin with 7c21e0fa and 7c21e0f8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
