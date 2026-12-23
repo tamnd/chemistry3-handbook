@@ -23,12 +23,12 @@
   unit: 1
   home: T1/02-units-flow-and-composition
 - symbol: x
-  name: mole fraction in a liquid
+  name: mole fraction in the liquid
   dim: 1
   unit: 1
   home: T1/02-units-flow-and-composition
 - symbol: y
-  name: mole fraction in a gas
+  name: mole fraction in the gas
   dim: 1
   unit: 1
   home: T1/02-units-flow-and-composition
