@@ -94,7 +94,7 @@ Cũng công thức ấy có sẵn một món quà. Đặt thể tích của ch�
 Nhờ định luật các trạng thái tương ứng, bạn không phải tính lại từ đầu cho mỗi chất khí. @fig:fug-phi-map có $\phi$ cho các phân tử tròn, với cả hai trục tính bằng đơn vị tới hạn.
 
 ::: figure fig:fug-phi-map {fig=p3-08-phi-map width=1}
-$\phi$ của một chất khí có $\omega = 0$, theo phương trình Peng-Robinson. Hãy tìm nhiệt độ và áp suất của bạn theo đơn vị tới hạn. Với argon, methane và nitơ, số đọc hơi thấp: thấp hơn từ 2 đến 4 phần trăm ở áp suất tới hạn, và từ 5 đến 6 phần trăm ở áp suất gấp ba lần thế.
+$\phi$ của một chất khí có $\omega = 0$, theo phương trình Peng-Robinson. Hãy tìm nhiệt độ và áp suất của bạn theo đơn vị tới hạn. Với argon, methane và nitơ, số bạn đọc được hơi thấp: thấp hơn từ 2 đến 4 phần trăm ở áp suất tới hạn, và từ 5 đến 6 phần trăm ở áp suất gấp ba lần thế.
 :::
 
 Hãy đọc nó từ trái sang phải: ở áp suất thấp, $\phi$ là 1. Ở gần nhiệt độ tới hạn, nó tụt nhanh. Trên khoảng ba lần nhiệt độ tới hạn, nó ở sát 1 rồi vượt lên trên 1.

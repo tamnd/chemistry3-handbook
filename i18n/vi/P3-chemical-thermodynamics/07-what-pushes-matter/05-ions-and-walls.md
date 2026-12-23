@@ -27,7 +27,7 @@ Phần còn lại giống như trong @der:pot-downhill. Trong một bước tự
 $\tilde\mu$ được gọi là *thế điện hoá*. Với một chất không có điện tích, $z = 0$, nó lại là $\mu$. Hai dung dịch nước có cùng điểm xuất phát $\mu^\circ$ cho ion, nên điểm xuất phát mất đi khi lấy hiệu. Với @eq:pot-solute, một ion đi từ "trong" ra "ngoài" có
 $$ \Delta\tilde\mu = RT\ln\frac{c_\mathrm{out}}{c_\mathrm{in}} + zF\,(\varphi_\mathrm{out} - \varphi_\mathrm{in}). $$ {#eq:pot-ion-crossing}
 
-Số hạng thứ hai lớn bao nhiêu? Với một volt, nó là $\qty{96485}{C/mol} \times \qty{1}{V} = \qty{96.5}{kJ/mol}$, bằng cả một phản ứng mạnh. Một tế bào có chưa đến một phần mười volt. Với 0,1 V, nó là 9,65 kJ/mol, và con số này đáng để nhớ (@fig:pot-volt-and-kilojoule).
+Số hạng thứ hai lớn bao nhiêu? Với một vôn, nó là $\qty{96485}{C/mol} \times \qty{1}{V} = \qty{96.5}{kJ/mol}$, bằng cả một phản ứng mạnh. Một tế bào có chưa đến một phần mười vôn. Với 0,1 V, nó là 9,65 kJ/mol, và con số này đáng để nhớ (@fig:pot-volt-and-kilojoule).
 
 ::: figure fig:pot-volt-and-kilojoule {fig=p3-07-volt-and-kilojoule width=1}
 Từ một điện áp đến một năng lượng, cho một mol ion có số điện tích 1 và 2. Dải màu đánh dấu các điện áp thường gặp giữa hai bên của bức tường tế bào.

@@ -27,7 +27,7 @@ def syrup(a, b):
     a.caption = "two concentrations"
     f = ph.Frame(a, (0, 1950), (0, 5.9), box=(0, 0, 7.0, 4.8))
     a.text((3.5, -0.75), "grams of sugar in 1 L of water", pos="below")
-    f.axes("", "concentration", "", "mol/L", xticks=(0, 500, 1000, 1500), yticks=(0, 1, 2, 3, 4, 5))
+    f.axes("", r"\text{concentration (mol/L)}", "", "", xticks=(0, 500, 1000, 1500), yticks=(0, 1, 2, 3, 4, 5))
     for k, colour in ((1, PUSH), (2, GOOD)):
         a.path([f(p[0], p[k]) for p in POINTS], color=colour, width=1.2)
         for p in POINTS:
@@ -37,7 +37,7 @@ def syrup(a, b):
     b.caption = "how much too weak"
     f = ph.Frame(b, (0, 5.8), (0, 60), box=(0, 0, 7.0, 4.8))
     b.text((3.5, -0.75), "careless concentration, mol/L", pos="below")
-    f.axes("", "mistake", "", "\\%", xticks=(0, 1, 2, 3, 4, 5), yticks=(0, 10, 20, 30, 40, 50))
+    f.axes("", r"\text{mistake (\%)}", "", "", xticks=(0, 1, 2, 3, 4, 5), yticks=(0, 10, 20, 30, 40, 50))
     room = 0.62 * MOLE / 1000
     b.path([f(x / 20, 100 * room * x / 20 / (1 + room * x / 20)) for x in range(113)], color="muted", width=1.0)
     for p in POINTS:

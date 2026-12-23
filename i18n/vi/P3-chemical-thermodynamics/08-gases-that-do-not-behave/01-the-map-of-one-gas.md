@@ -13,7 +13,7 @@ Andrews để lại các bảng số, nên bạn có thể đứng sau lưng ôn
 @fig:fug-points có năm loạt số đo của ông. Mỗi màu là một nhiệt độ, và trong cùng một màu, chỉ có cái vít là thay đổi.
 
 ::: figure fig:fug-points {fig=p3-08-points-of-andrews width=1}
-Các số đọc của Andrews ở năm nhiệt độ. Thể tích là của một mol, tính từ thang đo của chính ông. Áp suất là số trên áp kế không khí của ông. Các đường chỉ nối các điểm lại với nhau [@andrews1869].
+Các số đo của Andrews ở năm nhiệt độ. Thể tích là của một mol, tính từ thang đo của chính ông. Áp suất là số trên áp kế không khí của ông. Các đường chỉ nối các điểm lại với nhau [@andrews1869].
 :::
 
 Hãy bắt đầu ở bên phải của loạt 13,1 °C và đi sang trái. Chất khí nhỏ lại và áp suất tăng. Ở 48,9 atm, các điểm rẽ ngoặt. Từ đó, thể tích giảm từ 0,289 xuống 0,050 L/mol, và trên cả quãng ấy áp suất chỉ tăng hơn một atmôtphe một chút. Rồi các điểm lại rẽ ngoặt và vọt lên. Ở góc thứ nhất, trong ống có hạt sương chất lỏng đầu tiên. Ở góc thứ hai, trong ống còn lại bọt khí cuối cùng.

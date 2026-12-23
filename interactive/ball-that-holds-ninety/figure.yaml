@@ -1,0 +1,48 @@
+# Q1, chapter 5. A ball around the nucleus grows, and the share of the electron inside it is read from a curve. The share is exact, from the area under u^2 up to the radius.
+# The 600 dots are drawn by a computer from the square of the function with a fixed seed. The still picture is figs/Q1/q1-05-ball-that-holds-ninety.py.
+uses: space
+inputs:
+  - key: state
+    label: {en: "State (1 1s, 2 2s, 3 2p)", vi: "Trạng thái (1 là 1s, 2 là 2s, 3 là 2p)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: radius
+    label: {en: "Radius of the ball, pm", vi: "Bán kính quả cầu, pm"}
+    min: 5
+    max: 800
+    step: 1
+    start: 53
+readout:
+  - key: share
+    label: {en: "Share inside", vi: "Phần bên trong"}
+    unit: "%"
+    digits: 1
+  - key: left
+    label: {en: "Share outside", vi: "Phần bên ngoài"}
+    unit: "%"
+    digits: 1
+say:
+  less:
+    en: "The ball holds less than 90 %. Make it larger until the curve meets the dashed line."
+    vi: "Quả cầu chứa chưa đến 90 %. Hãy làm nó lớn lên đến khi đường cong gặp đường nét đứt."
+  ninety:
+    en: "This ball holds 90 %. In one of ten looks the electron is still outside."
+    vi: "Quả cầu này chứa 90 %. Cứ mười lần tìm thì vẫn có một lần electron ở bên ngoài."
+  more:
+    en: "The ball holds more than 90 %. No radius gives 100 %: the cloud has no edge."
+    vi: "Quả cầu chứa hơn 90 %. Không bán kính nào cho đủ 100 %: đám mây không có mép."
+checks:
+  - in: {state: 1, radius: 53}
+    out: {share: 32.416528563016, left: 67.583471436984, say: less}
+  - in: {state: 1, radius: 141}
+    out: {share: 90.046276310988, left: 9.9537236890123, say: ninety}
+  - in: {state: 2, radius: 106}
+    out: {share: 5.2653018021996, left: 94.7346981978, say: less}
+  - in: {state: 2, radius: 483}
+    out: {share: 90.011453506664, left: 9.9885464933363, say: ninety}
+  - in: {state: 3, radius: 423}
+    out: {share: 89.999723881874, left: 10.000276118126, say: ninety}
+  - in: {state: 3, radius: 700}
+    out: {share: 99.682723389859, left: 0.31727661014078, say: more}

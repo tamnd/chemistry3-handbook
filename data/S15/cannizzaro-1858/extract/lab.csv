@@ -1,0 +1,14 @@
+gas,density_to_hydrogen,molecule,H,C,N,O,P,Cl
+hydrogen,1,2,2,,,,,
+chlorine,35.5,71,,,,,,71
+hydrogen chloride,18.25,36.5,1,,,,,35.5
+water,9,18,2,,,16,,
+ammonia,8.5,17,3,,14,,,
+dinitrogen monoxide,22,44,,,28,16,,
+nitrogen monoxide,15,30,,,14,16,,
+carbon monoxide,14,28,,12,,16,,
+carbon dioxide,22,44,,12,,32,,
+ethylene,14,28,4,24,,,,
+acetic acid,30,60,4,24,,32,,
+diethyl ether,37,74,10,48,,16,,
+phosphorus trichloride,69.25,138.5,,,,,32,106.5

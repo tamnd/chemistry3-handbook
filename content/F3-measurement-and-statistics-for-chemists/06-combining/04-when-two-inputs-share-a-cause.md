@@ -85,7 +85,7 @@ So this is the test. If you have repeated pairs, do not combine the two scatters
 Now we can answer a question that we left open. In @ex:prp-diamond we got $1.896 \pm 0.106$ kJ/mol for the step from graphite to diamond. The authors have the same value with ±0.085. Did they make a mistake?
 
 They did not use two separate heats. Diamond and graphite had been burned in the same calorimeter, and so the experiment gave the *ratio* of the two heats, $1.004820 \pm 0.000216$ [@prosen1944]. All that is wrong with this calorimeter is in both, and it cancels. The heat of the diamond in our table was computed from this ratio and from the heat of graphite, $H$:
-$$ H_\mathrm{diamond} - H_\mathrm{graphite} = (1.004820 - 1)\,H_\mathrm{graphite}. $$
+$$ H_\mathrm{diamond} - H_\mathrm{graphite} = (\qty{1.004820}{} - 1)\,H_\mathrm{graphite}. $$
 
 ::: example ex:prp-diamond-again (One cell for graphite)
 *Move the ratio.* $0.000216 \times 393.447 = 0.085$ kJ/mol.

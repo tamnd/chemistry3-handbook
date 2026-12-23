@@ -1,0 +1,44 @@
+# S15, chapter 3. The atoms of a formula go to a scale for one mole, kind by kind. The masses are the numbers on the tiles of the wall
+# table, with four digits: H 1.008, C 12.01, O 16.00, Ca 40.08. The still picture is figs/S15/s15-03-add-up-the-formula.py.
+inputs:
+  - key: thing
+    label: {en: "Formula: 1 water, 2 carbon dioxide, 3 chalk, 4 calcium hydroxide", vi: "Công thức: 1 nước, 2 carbon dioxide, 3 đá phấn, 4 calcium hydroxide"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: atoms
+    label: {en: "Atoms on the scale", vi: "Số nguyên tử trên cân"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: sum
+    label: {en: "The scale shows", vi: "Cân chỉ"}
+    unit: "g"
+    digits: 3
+say:
+  none:
+    en: "The scale is empty. Guess the sum before you add the first atom."
+    vi: "Cân đang trống. Hãy đoán tổng trước khi thêm nguyên tử đầu tiên."
+  part:
+    en: "The formula is not complete. Say aloud what the next atom adds."
+    vi: "Công thức chưa đủ. Hãy nói to nguyên tử tiếp theo thêm bao nhiêu."
+  all:
+    en: "All atoms of the formula are on the scale. {sum} g is the mass of one mole."
+    vi: "Mọi nguyên tử của công thức đã lên cân. {sum} g là khối lượng của một mol."
+# By hand: 2 x 1.008 + 16.00 = 18.016; 12.01 + 2 x 16.00 = 44.01; 40.08 + 12.01 + 48.00 = 100.09; 40.08 + 32.00 + 2.016 = 74.096.
+checks:
+  - in: {thing: 1, atoms: 3}
+    out: {sum: 18.016, left: 0, say: all}
+  - in: {thing: 2, atoms: 5}
+    out: {sum: 44.01, left: 0, say: all}
+  - in: {thing: 3, atoms: 5}
+    out: {sum: 100.09, left: 0, say: all}
+  - in: {thing: 4, atoms: 5}
+    out: {sum: 74.096, left: 0, say: all}
+  - in: {thing: 3, atoms: 2}
+    out: {sum: 52.09, left: 3, say: part}
+  - in: {thing: 1, atoms: 0}
+    out: {sum: 0, left: 3, say: none}

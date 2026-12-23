@@ -1,0 +1,17 @@
+key: koth2006
+type: article
+authors:
+  - "Daniel Koth"
+  - "Michael Gottschaldt"
+  - "Helmar Görls"
+  - "Karolin Pohle"
+title: "The first salen-type ligands derived from 3',5'-diamino-3',5'-dideoxythymidine and -dideoxyxylothymidine and their corresponding copper(II) complexes"
+journal: "Beilstein Journal of Organic Chemistry"
+volume: "2"
+year: 2006
+pages: "17"
+doi: "10.1186/1860-5397-2-17"
+open: true
+note: "The page and the supporting file on the Karplus relation were read."
+uses:
+  A2/08: "The numbers 7.76, -1.10 and 1.40 Hz for a Karplus curve of a sugar."
