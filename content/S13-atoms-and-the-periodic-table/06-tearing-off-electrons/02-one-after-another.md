@@ -24,9 +24,9 @@ The same eleven prices on a scale of tens. Between two leaps the price climbs sl
 
 ::: example ex:tea-share-of-the-bill (Who has the largest part of the bill?)
 How much do all eleven electrons cost together? Add the prices:
-$$ 5.14 + 47.29 + 71.62 + 98.94 + 138.40 + 172.23 + 208.50 + 264.19 + 299.86 + 1465.10 + 1648.70 = 4419.97 $$
+$$ \qty{5.14}{} + \qty{47.29}{} + \qty{71.62}{} + \qty{98.94}{} + \qty{138.40}{} + \qty{172.23}{} + \qty{208.50}{} + \qty{264.19}{} + \qty{299.86}{} + \qty{1465.10}{} + \qty{1648.70}{} = \qty{4419.97}{} $$
 So the whole bill is 4420 eV. The last two electrons cost $1465.10 + 1648.70 = 3113.80$, or 3114 eV. Their share is
-$$ \frac{3114}{4420} = 0.70. $$
+$$ \frac{3114}{4420} = \qty{0.70}{}. $$
 Two electrons of eleven take 70 percent of the bill. The first electron has only a tenth of a percent.
 :::
 

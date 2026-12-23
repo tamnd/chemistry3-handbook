@@ -457,6 +457,21 @@ entries:
     home: F2
     source: choice of this project
     note: "a series of dilutions is dãy pha loãng. No textbook was opened for this term yet"
+  - en: layers of protection
+    vi: các lớp bảo vệ
+    home: F2
+    source: choice of this project
+    note: "measures that stand one behind another. The text says lớp for one of them. No textbook was opened for this term yet"
+  - en: exposure
+    vi: sự phơi nhiễm
+    home: F2
+    source: choice of this project
+    note: "the way from the hazard to a body. In a sentence the text can say tiếp xúc. No textbook was opened for this term yet"
+  - en: near miss
+    vi: lần suýt gặp nạn
+    home: F2
+    source: choice of this project
+    note: "something went wrong and nobody was hurt. No textbook was opened for this term yet"
   # F3 Measurement and Statistics for Chemists
   - en: measurand
     vi: đại lượng đo
@@ -2796,6 +2811,41 @@ entries:
     home: E1
     source: choice of this project
     note: 'on a pack also "thành phần". no textbook was opened for this term yet'
+  - en: cationic surfactant
+    vi: chất hoạt động bề mặt cation
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: detergent builder
+    vi: chất xây dựng
+    home: E1
+    source: choice of this project
+    note: 'takes the calcium out of the washing water. no textbook was opened for this term yet'
+  - en: limescale
+    vi: cặn vôi
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: chelator
+    vi: chất tạo chelate
+    home: E1
+    source: choice of this project
+    note: 'holds one metal ion with two or more atoms. no textbook was opened for this term yet'
+  - en: cohesion
+    vi: sự cố kết
+    home: E1
+    source: choice of this project
+    note: 'inside one material. no textbook was opened for this term yet'
+  - en: phosphor
+    vi: bột huỳnh quang
+    home: E1
+    source: choice of this project
+    note: 'of a white lamp. no textbook was opened for this term yet'
+  - en: product claim
+    vi: lời công bố về sản phẩm
+    home: E1
+    source: choice of this project
+    note: 'the words on the front of a pack. no textbook was opened for this term yet'
   # E2 Environmental Chemistry
   - en: partition coefficient
     vi: hệ số phân bố
