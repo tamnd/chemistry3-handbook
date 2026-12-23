@@ -69,7 +69,7 @@ def dash(c, p, q, colour="muted", width=0.7):
     c.segment(p, q, color=colour, width=width, dash="dashed")
 
 
-def seen(places, radii, turn, tilt, h=0.05):
+def seen(places, radii, turn, tilt, h=0.03):
     """The part of each ball that a reader sees, as closed curves in angstroms: the places on the page where it is in front."""
     p = models.view(np.asarray(places, float), turn, tilt)
     r = np.asarray(radii, float)
@@ -77,13 +77,16 @@ def seen(places, radii, turn, tilt, h=0.05):
     x, y = np.arange(lo[0], hi[0] + h, h), np.arange(lo[1], hi[1] + h, h)
     X, Y = np.meshgrid(x, y)
     d2 = (X[..., None] - p[:, 0]) ** 2 + (Y[..., None] - p[:, 1]) ** 2
-    front = np.where(d2 < r ** 2, p[:, 2] + np.sqrt(np.maximum(r ** 2 - d2, 0)), -50.0)
+    front = p[:, 2] + np.sqrt(np.maximum(r ** 2 - d2, 0))
     rim = r - np.sqrt(d2)
     out = []
-    for i in range(len(r)):
-        others = np.delete(front, i, axis=-1).max(axis=-1)
-        gap = np.where(front[..., i] > -49, front[..., i] - others, -1.0)
-        out.append(_contours(x, y, np.minimum(rim[..., i], gap)))
+    for i in range(len(r)):                          # how far inside the visible part: the distance to the own rim or to that of a ball in front
+        f = rim[..., i].copy()
+        for j in range(len(r)):
+            if j != i:
+                g = np.where(rim[..., j] > 0, np.maximum(front[..., i] - front[..., j], -rim[..., j]), np.where(front[..., j] > front[..., i], -rim[..., j], 9.0))
+                f = np.where(rim[..., i] > 0, np.minimum(f, g), f)
+        out.append(_contours(x, y, f))
     return p, out
 
 
@@ -137,6 +140,63 @@ def carry(mol, centre, axis, to=(-1.0, 0.0, 0.0), roll=None):
     return full, p
 
 
+DOORS = ("bromomethane", "bromoethane", "1-bromopropane", "1-bromo-2-methylpropane", "1-bromo-2-2-dimethylpropane")
+
+
+def share(full, places, i):
+    """The part of the disc of atom i (from 0) that a reader sees from the front, on a grid."""
+    r = np.array([RADIUS[a.symbol] for a in full.atoms])
+    g = (np.arange(160) + 0.5) / 80 - 1
+    X, Y = np.meshgrid(places[i][0] + r[i] * g, places[i][1] + r[i] * g)
+    d2 = (X[..., None] - places[:, 0]) ** 2 + (Y[..., None] - places[:, 1]) ** 2
+    front = np.where(d2 < r ** 2, places[:, 2] + np.sqrt(np.maximum(r ** 2 - d2, 0)), -50.0)
+    inside = d2[..., i] < r[i] ** 2
+    return float((front.argmax(axis=-1) == i)[inside].mean())
+
+
+def door(name):
+    """A bromide seen from the side away from its bromine atom, which lies straight behind the carbon atom at the origin. The next atom
+    stands above it. The chain has a staggered shape, the one in which the reader sees most of that carbon atom. Gives the record, the full molecule, the places, the numbers (from 1)
+    of the carbon atom and of the next one, the atoms that turn with the chain, and the visible part."""
+    record = molecules.structure(f"structures/{name}.yaml")
+    full, _ = mo.solid(record)
+    near = lambda i: [b.b if b.a == i else b.a for b in full.bonds if i in (b.a, b.b)]
+    bromine = next(i for i, a in enumerate(full.atoms) if a.symbol == "Br")
+    first = near(bromine)[0]
+    nexts = [j for j in near(first) if full.atoms[j].symbol == "C"]
+    if len(nexts) != 1:
+        full, p = carry(record, first + 1, bromine + 1, to=(0, 0, -1), roll=near(first)[0] + 1 if near(first)[0] != bromine else near(first)[1] + 1)
+        return record, full, p, first + 1, None, [], share(full, p, first)
+    second = nexts[0]
+    full, p = carry(record, first + 1, bromine + 1, to=(0, 0, -1), roll=second + 1)
+    moving, todo = {second}, [second]
+    while todo:
+        for j in near(todo.pop()):
+            if j != first and j not in moving:
+                moving.add(j)
+                todo.append(j)
+    moving = sorted(moving - {second})
+    around = [j for j in near(second) if j != first]
+    shapes = [chain(p, first, second, moving, 180 - torsion(p[bromine], p[first], p[second], p[j])) for j in around]
+    best = max(shapes, key=lambda q: round(share(full, q, first), 4))
+    return record, full, best, first + 1, second + 1, [i + 1 for i in moving], share(full, best, first)
+
+
+def torsion(a, b, c, d):
+    """The angle in degrees between the bonds b-a and c-d, seen along b-c, and counted as `chain` turns."""
+    axis = (c - b) / np.linalg.norm(c - b)
+    u, v = (a - b) - (a - b) @ axis * axis, (d - c) - (d - c) @ axis * axis
+    return math.degrees(math.atan2(np.cross(u, v) @ axis, u @ v))
+
+
+def chain(p, first, second, moving, angle):
+    """The places after a turn of the atoms `moving` about the bond first-second, all numbers from 0."""
+    axis = (p[second] - p[first]) / np.linalg.norm(p[second] - p[first])
+    t, q, v = math.radians(angle), p.copy(), p[moving] - p[first]
+    q[moving] = p[first] + v * math.cos(t) + np.cross(axis, v) * math.sin(t) + np.outer(v @ axis, axis) * (1 - math.cos(t))
+    return q
+
+
 def ball(c, p, r, colour, text="", ink="white", edge="ink"):
     c.circle(p, r, fill=colour, color=edge, width=0.6, n=48)
     if text:
@@ -187,5 +247,5 @@ def umbrella(n):
     return [(-far(1.43, n), 0.0, 0.0), (0.0, 0.0, 0.0), (far(1.94, 1 - n), 0.0, 0.0), *hydrogens]
 
 
-__all__ = ["CENTRE", "COMPARED", "EXCHANGE", "HAND", "IN", "OUT", "PAINT", "R", "RADIUS", "RIGHT", "STRUT", "TURNED", "TURNING", "WRONG", "arrow", "ball",
-           "carry", "crowd", "dash", "mark", "page", "pieces", "put", "roles", "seen", "state", "step", "table", "tint", "umbrella", "way", "words"]
+__all__ = ["CENTRE", "COMPARED", "DOORS", "EXCHANGE", "HAND", "IN", "OUT", "PAINT", "R", "RADIUS", "RIGHT", "STRUT", "TURNED", "TURNING", "WRONG", "arrow", "ball",
+           "carry", "chain", "crowd", "dash", "door", "mark", "page", "pieces", "put", "roles", "seen", "share", "state", "step", "table", "tint", "umbrella", "way", "words"]

@@ -1,0 +1,60 @@
+# O1, chapter 8. Five bromides seen from the side on which the nucleophile arrives, with each atom as large as the room that it takes (van der Waals
+# radii: H 1.10, C 1.70, Br 1.85 angstroms). The places of the atoms are those of the records in structures/, calculated shapes. The second slider turns
+# the chain about its first bond, and 0 is a staggered shape. The still picture is figs/O1/o1-08-door-models.py.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Bromide, 1 to 5 as in the still picture", vi: "Bromide số, theo thứ tự trong hình tĩnh"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: chain
+    label: {en: "Turn the chain, degrees", vi: "Xoay mạch carbon, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Turn the molecule, degrees", vi: "Xoay phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: open
+    label: {en: "Part of the green atom that you see from here", vi: "Phần nguyên tử xanh nhìn thấy từ phía này"}
+    unit: "%"
+    digits: 0
+say:
+  s1:
+    en: "Bromomethane. Three small hydrogen atoms stand round the green carbon atom, and the door is open."
+    vi: "Bromomethane. Ba nguyên tử hydrogen nhỏ đứng quanh nguyên tử carbon xanh, và cửa để mở."
+  s2:
+    en: "Bromoethane. One group stands at the side of the door."
+    vi: "Bromoethane. Một nhóm đứng ở bên cửa."
+  s3:
+    en: "1-bromopropane. The chain can turn so that only a hydrogen atom stands at the door."
+    vi: "1-bromopropane. Mạch carbon có thể xoay để chỉ còn một nguyên tử hydrogen đứng ở cửa."
+  s4:
+    en: "1-bromo-2-methylpropane. One turn of the chain in three leaves only a hydrogen atom at the door."
+    vi: "1-bromo-2-methylpropane. Cứ ba vị trí xoay của mạch thì có một vị trí chỉ để một nguyên tử hydrogen ở cửa."
+  s5:
+    en: "1-bromo-2,2-dimethylpropane. Turn the chain as you like: a methyl group always stands at the door."
+    vi: "1-bromo-2,2-dimethylpropane. Xoay mạch thế nào cũng có một nhóm methyl đứng ở cửa."
+# Counted on a grid of 160 by 160 points. figs/O1/_o1_08.py counts the same in Python (the function share): 0.5798, 0.3528, 0.3566, 0.3509 and 0.1858.
+checks:
+  - in: {pick: 1, chain: 0, turn: 0, tilt: 0}
+    out: {open: 57.976924607121546, say: s1}
+  - in: {pick: 3, chain: 0, turn: 0, tilt: 0}
+    out: {open: 35.67734235130296, say: s3}
+  - in: {pick: 4, chain: 0, turn: 0, tilt: 0}
+    out: {open: 35.09548438432465, say: s4}
+  - in: {pick: 5, chain: 0, turn: 0, tilt: 0}
+    out: {open: 18.584642928187787, say: s5}

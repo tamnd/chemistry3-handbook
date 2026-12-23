@@ -15,7 +15,8 @@ Such an axis hides how large the differences are, so let us turn the constants i
 ::: example ex:sub-half-life
 **From seconds to years.** *Each bromide gets the same large amount of ethoxide, 1 mol/L, at 55 °C. How long is the half-life of each?*
 
-*Solution.* With much more ethoxide than bromide, its amount stays nearly the same, and @eq:sub-second-order becomes a law of the first order with the constant $k_2 c_\mathrm{Nu}$. The half-life is $t_{1/2} = 0.693/(k_2 c_\mathrm{Nu})$. For bromomethane, $k_2 = \qty{0.0344}{L/(mol.s)}$, and so
+*Solution.* With much more ethoxide than bromide, its amount stays nearly the same, and @eq:sub-second-order becomes a law of the first order with the constant $k_2 c_\mathrm{Nu}$. The half-life is $0.693$, divided by $k_2 c_\mathrm{Nu}$. For bromomethane, $k_2 = \qty{0.0344}{L/(mol.s)}$, and so
+<!-- chb:allow U003 the numbers stand without their units, which cancel to seconds -->
 $$ t_{1/2} = \frac{0.693}{0.0344 \times 1} = \qty{20}{s}. $$
 In the same way bromoethane needs 6 minutes, 1-bromopropane 21 minutes, 1-bromo-2-methylpropane 3.3 hours, and 1-bromo-2,2-dimethylpropane 2.7 years.
 
@@ -26,10 +27,10 @@ From 20 seconds to 2.7 years: the same bond breaks, and the same bond is made. W
 
 ## Look from behind {#sec:sub-from-behind}
 
-Turn the five molecules in @fig:sub-doors and look at them from the side on which the ethoxide ion arrives. You look for the carbon atom that has the bromine. It is marked. How much of it can you see?
+@fig:sub-doors shows the five molecules from the side on which the ethoxide ion arrives. Look for the carbon atom that has the bromine. It is green. How much of it can you see?
 
-::: figure fig:sub-doors {fig=o1-08-door-models width=1 interactive=o1-08-door-models}
-Five bromides seen from behind, with each atom drawn as large as the room that it takes. The carbon atom with the bromine is green, and the bromine is hidden on the far side.
+::: figure fig:sub-doors {fig=o1-08-door-models width=1 interactive=door-models}
+Five bromides seen from behind, with each atom drawn as large as the room that it takes. The bromine is hidden on the far side. Each chain is turned to the staggered shape that leaves the door most open.
 :::
 
 In bromomethane the green atom is open. In bromoethane one group stands at the side of the door. In 1-bromo-2,2-dimethylpropane a methyl group stands in the door itself.
@@ -58,11 +59,11 @@ A rate can be small for two reasons, and you know them from the equation of Arrh
 Left: branches at the carbon atom itself, with hydroxide in watery ethanol. Right: how many times slower than bromomethane, split into the part of the hill and the part of the meetings, with ethoxide in dry ethanol.
 :::
 
-Take the slowest molecule. Its hill is 110 kJ/mol high (26.2 kcal/mol in the paper), and that of bromomethane is 84 kJ/mol (20.0 kcal/mol). At 55 °C this alone makes it 13 000 times slower. Its factor $A$ is 313 times smaller. Both together give $13\,000 \times 313 \approx 4$ million, and that is the number that we saw above.
+Take the slowest molecule. Its hill is 110 kJ/mol high (26.2 kcal/mol in the paper), and that of bromomethane is 84 kJ/mol (20.0 kcal/mol). At 55 °C the higher hill makes it 13 000 times slower. Its factor $A$ is 313 times smaller. Both together give $13\,000 \times 313 \approx 4$ million, and that is the number that we saw above.
 
 So most of it is the hill. In the transition state five partners stand round the carbon atom in place of four, and the atoms are pressed together. The smaller part is the direction. Of all the ways in which the two particles can meet, fewer lead through the door. The authors warn that $A$ and $E_\mathrm{a}$ come from only two temperatures, and they do not claim great accuracy.
 
-One more doubt is left. The ions in a flask are wrapped in solvent. Perhaps the wrapping gets stuck in the door, and not the ion itself. You can test this if you take the solvent away.
+One more doubt is left. The ions in a flask are wrapped in solvent. Perhaps the wrapping gets stuck in the door, and not the ion itself. You can test this if you take the solvent away, as in @fig:sub-gas.
 
 ::: figure fig:sub-gas {fig=o1-08-gas-tells-the-same width=1}
 Cyanide ions with three iodides in a gas at low pressure, without any solvent. For the last one the paper gives only an upper limit, so its bar is open.
@@ -70,7 +71,7 @@ Cyanide ions with three iodides in a gas at low pressure, without any solvent. F
 
 In the gas, each cyanide ion meets one molecule and nothing else. The constants for iodomethane, iodoethane and 2-iodo-2-methylpropane are 12.8, 2.99 and less than 0.1, in $10^{-11}$ cm³/s [@hamlin2018]. The order is the same as in the flask. So the crowd is made by the molecule itself, and the solvent is not the reason.
 
-Now a puzzle for the next section. If crowding only slowed things down, then 2-bromo-2-methylpropane, with three branches at the carbon atom, would be the slowest of all in every flask. But in watery ethanol, with no base at all, half of it is gone in 69 seconds at 55 °C [@bateman1940]. Nothing came through the back door. So how did the bromine get out?
+Now a puzzle for the next section. If crowding only slowed things down, then 2-bromo-2-methylpropane, with three branches at the carbon atom, would be the slowest of all in every flask. But in watery ethanol, with no base at all, half of it is gone in 69 seconds at 55 °C [@bateman1940]. Here the solvent itself takes the place of the bromine. Such a substitution is called **solvolysis**. The back door is shut, and no strong nucleophile knocks. So how does the bromine get out?
 
 ::: check chk:sub-doors
 1. Order the five skeletons of @fig:sub-check-doors from the fastest to the slowest in an SN2 reaction with the same partner.

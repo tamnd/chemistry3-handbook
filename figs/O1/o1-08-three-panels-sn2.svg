@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o1-08-three-panels-sn2 from figs/O1/o1-08-three-panels-sn2.py, function three_panels; fig:sub-three-panels -->
-<metadata id="m3-figure">{"name": "o1-08-three-panels-sn2", "source": "figs/O1/o1-08-three-panels-sn2.py", "function": "three_panels", "labels": ["fig:sub-three-panels"], "sha256": "cd2287e9a3ef2e765fff116ee633ec21b6c952dccf93062cb687c411b3537642", "kind": "drawing", "alt": "Three rows with the moments 1, 2 and 3 side by side. Arrows: hydroxide and bromomethane with two curved arrows, then the state on top with two dashed bonds, then methanol and bromide. Energy: a curve that starts at 1, goes over one hill of 84 kJ/mol at 2, and ends lower at 3. Space: in 1 the three hydrogen atoms lean to the left, toward the oxygen atom that comes; in 2 they stand upright; in 3 they lean to the right."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-three-panels-sn2", "source": "figs/O1/o1-08-three-panels-sn2.py", "function": "three_panels", "labels": ["fig:sub-three-panels"], "sha256": "6324763da500a0bdd4ebbb96b6346f88408f7603b73cd028f402fed4f751b36c", "kind": "drawing", "alt": "Three rows with the moments 1, 2 and 3 side by side. Arrows: hydroxide and bromomethane with two curved arrows, then the state on top with two dashed bonds, then methanol and bromide. Energy: a curve that starts at 1, goes over one hill of 84 kJ/mol at 2, and ends lower at 3. Space: in 1 the three hydrogen atoms lean to the left, toward the oxygen atom that comes; in 2 they stand upright; in 3 they lean to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

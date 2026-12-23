@@ -78,6 +78,7 @@ Divide each constant by its amount of iodide. This gives $2.57 \times 10^{-3}$ a
 
 The turn itself falls in the way of a first-order reaction. In a graph of its logarithm against time, the points of each run lie on a straight line. So the amount of 2-iodooctane counts too. With the letters RX for the molecule with its leaving group and Nu for the nucleophile, the rate is
 
+<!-- chb:allow U003 c is an amount in each litre, and the check reads the speed of light -->
 $$ r = k_2\,c_\mathrm{RX}\,c_\mathrm{Nu}. $$ {#eq:sub-second-order}
 
 ::: definition def:sub-sn2 {lean="none: a definition, with nothing to prove"}

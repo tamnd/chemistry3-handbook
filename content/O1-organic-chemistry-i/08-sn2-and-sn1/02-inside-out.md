@@ -14,7 +14,7 @@ In moment 1 three hydrogen atoms lean away from the bromine atom, to the left. I
 
 Move the partner in @fig:sub-umbrella by hand. Watch the three bonds that nobody touches.
 
-::: figure fig:sub-umbrella {fig=o1-08-umbrella-turns width=1 interactive=o1-08-umbrella-turns}
+::: figure fig:sub-umbrella {fig=o1-08-umbrella-turns width=1 interactive=umbrella-turns}
 The three other bonds fold over while the oxygen atom comes nearer. The places between the start and the end are computed with a simple rule, and not measured.
 :::
 
@@ -40,11 +40,13 @@ So the light fades in the first case and not in the second one. In the flask it 
 
 ## Two clocks {#sec:sub-two-clocks}
 
+Who did this work, and how? @fig:sub-five-people shows the five chemists and their two rooms.
+
 ::: figure fig:sub-five-people {fig=o1-08-five-people-1935 width=1}
 How the work was shared, and why the first clock was a hurry. After 24 minutes half of the radioactive iodine is gone, and after 72 minutes one eighth is left.
 :::
 
-The paper has five names [@hughes1935]. Three of the authors, Juliusburger, Topley and Weiss, counted the exchange with radioactive iodine. Two of them, Hughes and Masterman, watched the light. The first group had no time to lose. Their iodine had a half-life of 24 minutes, as @fig:sub-five-people shows, and in this time they had to let the reaction run, stop it, separate the molecules from the ions, and count both.
+The paper has five names [@hughes1935]. Three of the authors, Juliusburger, Topley and Weiss, counted the exchange with radioactive iodine. Two of them, Hughes and Masterman, watched the light. The first group had no time to lose. Their iodine had a half-life of 24 minutes, and in this time they had to let the reaction run, stop it, separate the molecules from the ions, and count both.
 
 This is a story of a laboratory of 1935 and not an experiment to repeat. Work with radioactive substances belongs to trained people in special rooms.
 
@@ -65,15 +67,15 @@ Ten molecules of one hand turn the light by ten units. One of them is turned ove
 That is the heart of the matter. Now we do it for a whole flask, where the acts hit the molecules by chance.
 
 ::: derivation der:sub-factor-two (One act costs two) {lean="none: it has a chance in it, that each molecule is hit equally often"}
-At the start all molecules have the same hand. Let $L$ be the number that have this hand at some moment, and $R$ the number of turned ones. The turn of the light goes with the difference $L - R$.
+At the start all molecules have the same hand. At some later moment, let $N_1$ be the number of molecules with this first hand, and $N_2$ the number of turned ones. The turn of the light goes with the difference $N_1 - N_2$.
 
-Wait for a short time, in which a small part $d$ of all molecules has an act. Each act turns its molecule. The left hand loses $dL$ molecules and gains $dR$. The right hand loses $dR$ and gains $dL$. So the difference changes from $L - R$ to
-$$ (L - dL + dR) - (R - dR + dL) = (1 - 2d)\,(L - R). $$
-The difference falls by $2d$ of itself, when only $d$ of the molecules had an act. This is the factor two.
+Wait for a short time, in which a small part $q$ of all molecules has an act. Each act turns its molecule. The first hand loses $q N_1$ molecules and gets $q N_2$ back. The turned hand loses $q N_2$ and gets $q N_1$. So the difference changes from $N_1 - N_2$ to
+$$ (N_1 - q N_1 + q N_2) - (N_2 - q N_2 + q N_1) = (1 - 2q)\,(N_1 - N_2). $$
+The difference falls by the part $2q$, when only the part $q$ of the molecules had an act. This is the factor two.
 
-Now repeat this in $n$ small steps, until each molecule has had $x$ acts, counted as a mean. Then $d = x/n$, and the difference is multiplied by $(1 - 2x/n)^n$. With smaller and smaller steps this number goes to $\mathrm{e}^{-2x}$, as F1 shows for the exponential function. So the part of the rotation that is left is
+Now repeat this in $n$ small steps, until each molecule has had $x$ acts, counted as a mean. Then $q$ is $x$ divided by $n$, and the difference is multiplied by $(1 - 2x/n)^n$. With smaller and smaller steps this number goes to $\mathrm{e}^{-2x}$, as F1 shows for the exponential function. So the part of the rotation that is left is
 $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-2x}. $$ {#eq:sub-turned}
-Suppose now that only half of the acts turn a molecule. Then $d$ becomes $d/2$, and
+Suppose now that only half of the acts turn a molecule. Then $q$ becomes $q/2$, and
 $$ \frac{\alpha}{\alpha_0} = \mathrm{e}^{-x}. $$ {#eq:sub-half-turned}
 And if no act turns the molecule, nothing changes, and the part that is left is 1.
 :::
@@ -89,14 +91,16 @@ The error of the first clock is $0.25/3.00 = 8.3$ %, and that of the second one 
 
 The value 2 is inside this range. The value 1 is $0.92/0.16 = 5.8$ errors away, and 0 is much farther. Each act turns the molecule.
 
-*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. In the flask with 0.182 mol/L of iodide the rotation has fallen to one half after 1484 s. From the first clock, $k_2 = 3.00 \times 10^{-5}/(0.1377 \times 0.160) = 1.36 \times 10^{-3}$ L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35.
+*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. In the flask with 0.182 mol/L of iodide the rotation has fallen to one half after 1484 s. The rate of the first clock, $3.00 \times 10^{-5}$, divided by the two concentrations 0.1377 and 0.160 mol/L, gives $k_2 = 1.36 \times 10^{-3}$ L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35.
 :::
+
+@fig:sub-three-ideas puts all of this into one graph.
 
 ::: figure fig:sub-three-ideas {fig=o1-08-three-ideas-three-curves width=1}
 Three ideas, three curves, and nine angles from one run of 1935. The acts for each molecule come from the first clock, and the angles from the second one. No number was fitted.
 :::
 
-In @fig:sub-three-ideas the nine points follow the lowest curve. The two others miss them by far. This is the best kind of test: two teams, two instruments, and one number that must come out as 2.
+The nine points follow the lowest curve. The two others miss them by far. No test could be better: two teams, two instruments, and one number that must come out as 2.
 
 ::: example ex:sub-half-act
 **Half an act.** *After 0.5 acts for each molecule, how much of the rotation is left if each act turns the molecule? How much if the acts give half and half?*
@@ -108,19 +112,19 @@ In @fig:sub-three-ideas the nine points follow the lowest curve. The two others 
 
 You can try both rules in @fig:sub-clocks-run. Let the acts happen one after the other, and watch the two dials.
 
-::: figure fig:sub-clocks-run {fig=o1-08-two-clocks-run width=1 interactive=o1-08-two-clocks-run}
-Sixty simulated molecules after 30 acts. A dot in a ring has a new iodine. A blue molecule has the first hand and a red one is turned. The acts are chosen by chance with a fixed start of the random numbers.
+::: figure fig:sub-clocks-run {fig=o1-08-two-clocks-run width=1 interactive=two-clocks-run}
+Sixty simulated molecules after 30 acts. The iodine is the small ball. It stands on the right of a molecule with the first hand (blue) and on the left of a turned one (red). A filled iodine is a new one. The acts are chosen by chance with a fixed start of the random numbers.
 :::
 
 ## What the clocks do not show {#sec:sub-not-shown}
 
-The clocks say that each act turns the centre. They do not show a picture of the moment itself. The drawing with three partners in one line comes from other work. One reason for it lies in the clouds.
+The clocks say that each act turns the centre. They do not show a picture of the moment itself. The drawing with three partners in one line comes from other work. One reason for it lies in the clouds of @fig:sub-full-cloud.
 
 ::: figure fig:sub-full-cloud {fig=o1-08-full-cloud-behind width=1}
 The full cloud of the nucleophile and the empty cloud of the C-Br bond. The empty cloud has its larger lobe behind the carbon atom. The shapes are drawn by hand from the model of P1, Chapter 12.
 :::
 
-A bond has a full cloud and also an empty one, which no electrons use. In @fig:sub-full-cloud the empty cloud of the bond between carbon and bromine has a dashed edge. When a pair goes into this empty cloud, the old bond gets weak and breaks. The cloud has its large lobe *behind* the carbon atom, and there the pair of the nucleophile can reach it best. In front, the leaving group is in the way, and its own pairs push the newcomer off. Computed energies for many such reactions agree with this [@hamlin2018].
+A bond has a full cloud and also an empty one, which no electrons use. In the figure, the empty cloud of the bond between carbon and bromine has a dashed edge. When a pair goes into this empty cloud, the old bond gets weak and breaks. The cloud has its large lobe *behind* the carbon atom, and there the pair of the nucleophile can reach it best. In front, the leaving group is in the way, and its own pairs push the newcomer off. Computed energies for many such reactions agree with this [@hamlin2018].
 
 So you have two kinds of support. The measurement says that the centre turns. The model says why. Keep them apart in your mind, for a model can be changed and the numbers of 1935 stay.
 
