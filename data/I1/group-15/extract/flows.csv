@@ -1,0 +1,13 @@
+flow,Mt_P
+mined,17.5
+to fertilizer,14.9
+to feed,0.9
+to other industry,1.8
+fertilizer to fields,14
+manure to fields,8
+taken up by crops,12
+harvested,7
+crops to animals,2.6
+crops to food,3.5
+animals to food,0.6
+eaten,3

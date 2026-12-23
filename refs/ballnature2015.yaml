@@ -1,0 +1,13 @@
+key: ballnature2015
+type: web
+authors: [Philip Ball]
+title: "Sodium's explosive secrets revealed"
+publisher: Nature
+year: 2015
+doi: 10.1038/nature.2015.16771
+url: https://www.nature.com/articles/nature.2015.16771
+accessed: 2026-12-23
+open: true
+note: "A news report about the paper of P. E. Mason and co-authors in Nature Chemistry, which was not opened. It has the time of 0.4 milliseconds, the spikes, the computer model and the dark blue colour."
+uses:
+  I1/05: "What the camera and the computer model of 2015 saw at a drop of metal in water."
