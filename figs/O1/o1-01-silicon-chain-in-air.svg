@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-01-silicon-chain-in-air from figs/O1/o1-01-silicon-chain-in-air.py, function silicon; fig:car-silicon -->
-<metadata id="m3-figure">{"name": "o1-01-silicon-chain-in-air", "source": "figs/O1/o1-01-silicon-chain-in-air.py", "function": "silicon", "labels": ["fig:car-silicon"], "sha256": "a86ce4649feb2478512565261eb04320b26eea188034705f65fcdd282f75b732", "kind": "drawing", "alt": "Two chains with all their hydrogens, pressed flat and drawn to one scale. Left, three carbon atoms. The water molecule stops at two hydrogens, and its oxygen atom stays farther from the carbon than a bond is long. Right, three silicon atoms. They are larger, and between two hydrogens the oxygen atom reaches the silicon atom in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-silicon-chain-in-air", "source": "figs/O1/o1-01-silicon-chain-in-air.py", "function": "silicon", "labels": ["fig:car-silicon"], "sha256": "c2f829663145bb6629f52bb72e389b856be7fc00badf6f455f8fc78c6f8b5c34", "kind": "drawing", "alt": "Two chains with all their hydrogens, pressed flat and drawn to one scale. Left, three carbon atoms. The water molecule stops at two hydrogens, and its oxygen atom stays farther from the carbon than a bond is long. Right, three silicon atoms. They are larger, and between two hydrogens the oxygen atom reaches the silicon atom in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
