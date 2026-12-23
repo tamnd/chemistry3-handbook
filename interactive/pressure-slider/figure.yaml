@@ -1,0 +1,46 @@
+# P4, chapter 9. The opening of N2O5 at the pressure and the temperature of the air, from the ground to 40 km. The air is the standard atmosphere, and the constants are
+# computed from the parameters of atkinson2004 with nitrogen as the partner. The still picture is figs/P4/p4-09-pressure-slider.py.
+inputs:
+  - key: h
+    label: {en: "Height, km", vi: "Độ cao, km"}
+    min: 0
+    max: 40
+    step: 1
+    start: 0
+readout:
+  - key: p
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "hPa"
+    digits: 1
+  - key: deg
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    digits: 1
+  - key: wait
+    label: {en: "Mean wait of a molecule", vi: "Thời gian chờ trung bình của một phân tử"}
+    unit: "h"
+    digits: 2
+say:
+  ground:
+    en: "Near the ground a molecule waits a little more than a minute. Even here the opening is below its limit."
+    vi: "Gần mặt đất, một phân tử chờ hơn một phút. Ngay ở đây, phản ứng mở ra cũng chưa tới giới hạn."
+  colder:
+    en: "It gets colder and thinner. The cold does the most: fewer hits bring enough energy."
+    vi: "Không khí lạnh hơn và loãng hơn. Cái lạnh có tác dụng lớn nhất: ít va chạm mang đủ năng lượng."
+  coldest:
+    en: "This is the coldest part. A molecule waits for months or longer."
+    vi: "Đây là tầng lạnh nhất. Một phân tử chờ nhiều tháng hoặc lâu hơn."
+  warmer:
+    en: "It gets warmer again, so the wait falls. The air is thin, and the share of the limit goes on falling."
+    vi: "Không khí ấm trở lại, nên thời gian chờ giảm. Không khí loãng, và phần đạt được của giới hạn tiếp tục giảm."
+checks:
+  - in: {h: 0}
+    out: {p: 1013.25, deg: 15, share: 66.2050900141, wait: 0.0217450679667, say: ground}
+  - in: {h: 12}
+    out: {p: 193.309543605, deg: -56.5, share: 63.707152884, wait: 7546.29904397, say: coldest}
+  - in: {h: 30}
+    out: {p: 11.7195614886, deg: -46.5, share: 24.3264985449, wait: 2060.25015458, say: warmer}
+  - in: {h: 40}
+    out: {p: 2.77549642273, deg: -22.1, share: 8.94338327878, wait: 47.9278849296, say: warmer}
+  - in: {h: 6}
+    out: {p: 471.81646151, deg: -24, share: 65.7086105413, wait: 9.14044179596, say: colder}
