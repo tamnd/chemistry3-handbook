@@ -1,7 +1,7 @@
 package rebuild
 
 // region day
-// FirstBad looks for the first bad one of n steps by halving. After it, all steps are bad.
+// FirstBad looks for the first bad one of n steps by halving, if all later ones are bad.
 // It gives this step, and the steps at which it looked.
 func FirstBad(n int, good func(step int) bool) (int, []int) {
 	first, last := 1, n

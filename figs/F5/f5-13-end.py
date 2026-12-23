@@ -1,6 +1,6 @@
 """F5, Chapter 13, the lab, two problems, and the whole volume on one page."""
 
-from _f5_13 import CHOSEN, FILL, FULL, GOOD, LOST, PAPER, RAW, YELLOW, arrow, card, cuvette, figure, mid, page, row, runs, say, screen, sheet, tick, tint, tt
+from _f5_13 import CHOSEN, FULL, GOOD, LOST, PAPER, RAW, YELLOW, arrow, card, cuvette, figure, mid, page, row, runs, say, screen, sheet, tick, tint, tt
 
 
 @figure("f5-13-lab-rebuild-page", size=(FULL, 2.9), kind="apparatus",
@@ -41,7 +41,7 @@ def lost(c):
         mid(c, 0.75, y - 0.22, str(k + 1), color=CHOSEN)
         say(c, 1.35, y, one, 8)
         say(c, 1.35, y - 0.48, two, 4, color=RAW)
-        c.rounded_rect(9.2, y - 0.6, 13.0, y + 0.15, 0.12, color=CHOSEN, width=1.0, fill="white", layer=FILL)
+        c.rounded_rect(9.2, y - 0.6, 13.0, y + 0.15, 0.12, color=CHOSEN, width=1.0, fill="white")
         mid(c, 11.1, y - 0.22, value, 3.6)
 
 

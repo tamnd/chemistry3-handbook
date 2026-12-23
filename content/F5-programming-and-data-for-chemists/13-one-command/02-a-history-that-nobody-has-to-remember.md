@@ -91,7 +91,7 @@ Halving a history of ten steps. Grey steps are out of the question. On the site 
 Go through @fig:onc-find-the-day with a finger, and then read the function that does it.
 
 ```go file=examples/F5/rebuild/day.go region=day
-// FirstBad looks for the first bad one of n steps by halving. After it, all steps are bad.
+// FirstBad looks for the first bad one of n steps by halving, if all later ones are bad.
 // It gives this step, and the steps at which it looked.
 func FirstBad(n int, good func(step int) bool) (int, []int) {
     first, last := 1, n
@@ -109,7 +109,7 @@ func FirstBad(n int, good func(step int) bool) (int, []int) {
 }
 ```
 
-`first` and `last` are the two ends of what is still in question. At the start they are 1 and 10. The middle is 5, because a division of whole numbers drops the half. Step 5 is good, so `first` becomes 6. Step 8 is bad. It may be the first bad one, so `last` becomes 8 and not 7. When both ends meet, one step is left.
+`first` and `last` are the two ends of what is still in question. At the start they are 1 and 10. The middle is 5, because a division of whole numbers drops the half. Step 5 is good, so `first` becomes 6. Step 8 is bad. It may be the first bad one, so `last` becomes 8 and not 7. When both ends meet, one step is left. The whole program is in the folder `examples/F5/rebuild` of the repository of this book, and the commands of this chapter are typed in the folder `examples`.
 
 You know this halving from the computation of a pH (@sec:eqc-one-answer). There it looked for a place where a curve goes through zero. Here it looks for a day.
 
@@ -125,7 +125,7 @@ The repair in @fig:onc-what-changed sets the clock back, and it is step 11. Now 
 
 ## Two people, one line {#sec:onc-two-people}
 
-You are not alone any more. An helps you. Each of you has a copy of the folder with its history, and both of you work. In the evening the two histories are put together. If An wrote on the first page and you changed a plot, there is nothing to decide, and the program lays both changes into one folder. But what if both of you changed the same line?
+Now you are two. An helps you. Each of you has a copy of the folder with its history, and both of you work. In the evening the two histories are put together. If An wrote on the first page and you changed a plot, there is nothing to decide, and the program lays both changes into one folder. But what if both of you changed the same line?
 
 ::: figure fig:onc-two-people {fig=f5-13-two-people-one-line width=1}
 Two changes of one line. The program does not choose. It writes both into the file and asks. The two people and their numbers are invented.
@@ -153,7 +153,7 @@ A history forgets nothing. That is its purpose, and sometimes it is a trouble. I
 Three things that never go into a history, and where they go.
 :::
 
-- *Secrets.* Passwords and keys stay outside of the folder. If one has slipped in, it is no use to hide it. Make a new password.
+- *Secrets.* Passwords stay outside of the folder. If one has slipped in, it is no use to hide it. Make a new password.
 - *People.* Names of patients, addresses, anything that a person told you and not the world. Such data have their own rules and their own locked places, and a number in the place of a name is often not enough to hide who it was.
 - *Large raw files.* The archive of our enzyme has 136 megabytes. A history keeps each version of each file, so it would swell. Put the raw data into an archive, and put the address and the checksum into the history. How a checksum helps here comes next.
 

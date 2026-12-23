@@ -1,5 +1,5 @@
 ---
-title: One command
+title: One line that you type
 ---
 
 In 2023 three people in Liège wrote a paper with a friendly message: you do not need the first seconds of a reaction to measure an enzyme. One reading in the middle of the run is enough, if you use the right law [@frere2023]. They showed it with 18 runs of their own, and they put all 18 on the web. So we do not have to believe them. We can make their figure again.
@@ -240,7 +240,7 @@ So a rebuild is the first rung of a ladder. Above it somebody takes the same rea
 For the check: another chain, for a melting curve. Each arrow means that the file on the right is made from the ones on the left. It is invented.
 :::
 
-::: check chk:one-command
+::: check chk:one-line-that-you-type
 1. Look at @fig:onc-check-chain. The label on an axis of the plot is wrong, and you mend the program that draws. Which files must be made again? And if you change the baseline?
 2. Compute the dot of run 403 for plot B: the start divided by the rate. What is its unit?
 3. Somebody says: "Deleting the results first is a waste. I only make again what has changed." Name one danger, and one case in which he is right.

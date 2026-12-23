@@ -146,6 +146,20 @@ Look at the six steps of @fig:onc-chain and the five files that the program make
 Four sentences from the methods of a paper, and the number that each of them gives. The paper is invented.
 :::
 
+::: exercise exr:onc-one-acid {level=3 kind=computation}
+A folder is about acetic acid in water, 0.020 mol/L. Five programs of this volume work in it. Do the work of each of them with a pencil.
+
+(a) *Chapter 11.* The program reads the line `CC(=O)O`. Which formula does it print, and which molar mass comes out of the parser of Chapter 1? (C 12.011, H 1.008, O 15.999 g/mol)
+
+(b) *Chapter 9.* The constant is $\mathrm{p}K_\mathrm{a} = 4.76$. Which pH does the program print, with two decimals?
+
+(c) *Chapter 8.* In the same glass an ester makes more acid, in three hours. The protons go to and fro, and a small push on them dies out with a speed of $5 \times 10^{7}$ per second (a rounded, invented value). How long may a step of Euler be, and how many steps are three hours? What do you do in place of this?
+
+(d) *Chapter 7.* An infrared record of the solution was read in steps of 4.0 µm. A band of the acid is at 1700 per centimetre. Where does it stand in the spectrum?
+
+(e) *Chapter 12.* In another table the constant is 4.757. Which of your four answers change if the program takes this one? What should the folder say about the constant?
+:::
+
 ::: exercise exr:onc-your-last-result {level=3 kind=context views=true}
 Take a result of your own: a number from a school lab, a plot, a table for a talk. If you have none, take the end absorbance of run 403 in this chapter.
 

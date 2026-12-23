@@ -25,7 +25,7 @@ title: Solutions
 4. If the readings are other ones, all that follows is about other data. The comparison at the end would also stop, but it could not tell you why. An error is cheap at the place where it begins.
 :::
 
-::: answer chk:one-command
+::: answer chk:one-line-that-you-type
 1. For the label only the plot is made again. For the baseline all that stands behind it: the table without its floor, the table of constants, and the plot.
 2. $22.00/11.77 = 1.87$, and the unit is µmol/L divided by µmol/(L min), so minutes. It is the time that the reaction would need for all the dye at this mean rate.
 3. The danger is an old file that nobody makes any more and that still looks like a result. He is right when one of the steps takes hours. Then a program may keep the results of the long step, together with the checksum of what went in.
@@ -200,12 +200,16 @@ See the solution. Steps (a) and (c) change numbers.
 
 ## One step further
 
+::: hint exr:onc-lost-paper
+Put yourself in the place of the person who must type the program. At which word would you have to ask? The six questions of @sec:cur-six-questions help with the second sentence.
+:::
+
 ::: answer exr:onc-lost-paper
 See the solution. All four sentences lack a choice that a person made.
 :::
 
 ::: solution exr:onc-lost-paper
-(a) *The area:* where the floor was drawn and where the peak begins and ends (@def:pks-baseline). *The two decays:* the start of the fit, whether the end was free, what one decay alone would have given, and a ± with a word on what it contains (@sec:cur-six-questions). *The trials:* how many there were, the seed, and the ± of the mean (@law:rnd-root-n). *The boiling points:* which database, on which day, and which value was taken if there were several.
+(a) *The area:* where the floor was drawn and where the peak begins and ends (@def:pks-baseline). *The two decays:* the start of the fit, whether the end was free, what a single decay would have given, and a ± with a word on what it contains (@sec:cur-six-questions). *The trials:* how many there were, the seed, and the ± of the mean (@law:rnd-root-n). *The boiling points:* which database, on which day, and which value was taken if there were several.
 
 (b) The floor can change an area by a large share when two peaks touch. The start can lead into another valley, and then the constant is another number altogether. The seed moves the mean only inside its ±, so this gap is harmless as soon as the number of trials is known. The database can matter little for water and much for a substance with two values that do not agree.
 
@@ -214,6 +218,30 @@ See the solution. All four sentences lack a choice that a person made.
 *Dear Dr. N., we read your paper with pleasure and would like to make Figure 2 again for our class. Could you help us with four small things? Where did you draw the floor under the peak at 6.2 minutes? With which values did the fit of the two decays begin? How many random trials did you average? And from which database, and when, did you take the boiling points? If it is easier to send us the program, we would be glad about that too. Many thanks, and best wishes.*
 
 A person can answer this in ten minutes. That is why it gets an answer.
+:::
+
+::: hint exr:onc-one-acid
+In (a) carbon has four bonds and oxygen two. In (b) one unknown is enough. In (c) you need @eq:mny-longest, and in (d) the page is folded at half the rate (@law:fou-half-the-rate).
+:::
+
+::: answer exr:onc-one-acid
+(a) $\ce{C2H4O2}$, 60.052 g/mol. (b) 3.24. (c) $4 \times 10^{-8}$ s, and $2.7 \times 10^{11}$ steps. (d) At 800 per centimetre. (e) Only (b) changes, to 3.23.
+:::
+
+::: solution exr:onc-one-acid
+(a) The line has two C and two O. Count the hands (@sec:gph-missing-hands). The first C has one bond and gets three hydrogens. The second C has four bonds and gets none. The O with the double bond gets none, and the last O gets one. So the formula is $\ce{C2H4O2}$, and the mass is $2 \times 12.011 + 4 \times 1.008 + 2 \times 15.999 = 60.052$ g/mol.
+
+(b) Each acid that breaks gives one $\ce{H+}$ and one ion, so both are $x$, in mol/L, and $x^2/(0.020 - x) = 10^{-4.76} = 1.738 \times 10^{-5}$. This gives $x = 5.81 \times 10^{-4}$, which is 2.9 percent of the acid, and the pH is 3.236. The program prints 3.24.
+
+(c) The step must be shorter than $2/\lambda = 2/(5 \times 10^{7}) = 4 \times 10^{-8}$ s (@eq:mny-longest). Three hours are 10,800 s, and this makes $2.7 \times 10^{11}$ steps for a curve that hardly bends. Take a step that asks for the slope at the place where it lands (@sec:mny-from-the-end), and let the program choose its length.
+
+(d) The half rate is $1/(2 \times 4.0 \times 10^{-4}\ \text{cm}) = 1250$ per centimetre (@law:fou-half-the-rate). The band is 450 beyond it, and so it stands 450 before it, at 800. Nothing in the record tells you this. Read again with a shorter step, and the band jumps to its place.
+
+(e) The pH becomes 3.234, and the program prints 3.23. The two results differ by 0.002, and it looks like more because the edge of the rounding lies between them (@sec:onc-fixed). The formula and the step of the record do not know the constant. The speed in (c) was given. The folder should say from which table the constant is, on which day somebody took it, and for which temperature and which salt it holds (@sec:dbs-way).
+:::
+
+::: hint exr:onc-your-last-result
+Walk backwards from the page, one station at a time, as in @fig:onc-way. Stop at the first place where you have to remember something.
 :::
 
 ::: answer exr:onc-your-last-result
@@ -227,10 +255,14 @@ There is no single answer. The solution has the way of the end absorbance of run
 The way of one end absorbance, and the places where a stranger has to ask.
 :::
 
-(b) At the question how long they waited for the end. This is not in our extract. Everything else follows from the file.
+(b) He stops at the question how long they waited for the end. This is not in our extract. Everything else follows from the file.
 
 (c) He would see a yellow solution that is red a few minutes later. A ring in the dye was opened by the enzyme, one molecule after the other, until none was left. Between the two stands $c = (A_\text{end} - A)/0.015$. The formula was in the program. Most people forget to write down the first of the three, because it was in front of their eyes.
 ::::
+
+::: hint exr:onc-too-short
+In (a) put each file beside each other one, and do not count a pair twice. In (b) each pair agrees with the chance $1/16^k$.
+:::
 
 ::: answer exr:onc-too-short
 (a) 253 pairs. (b) About $n^2/(2 \times 16^k)$, which is one at $n = \sqrt{2 \times 16^k}$. (c) It fits within a factor of two. (d) About $1.5 \times 10^{16}$ years. (e) See the solution.
@@ -257,6 +289,10 @@ It is chance, so the numbers jump about the formula. The size is right each time
 (e) Then it depends on the rule. Somebody who looks does not throw dice. He uses weak places in the recipe, if there are any. So take a rule that people still trust, and ask again in ten years.
 :::
 
+::: hint exr:onc-first-reading
+In (a) divide $V$ by 60 and by the enzyme. In (b) and (d) compare each change with the ± of 39.
+:::
+
 ::: answer exr:onc-first-reading
 (a) 918, 911, 908 and 906. (b) Little. (c) A slow trend. (d) 838, and no. (e) See the solution.
 :::
@@ -271,6 +307,10 @@ It is chance, so the numbers jump about the formula. The size is right each time
 (d) $30.16/60/(6.0 \times 10^{-4}) = 838$. $K_\mathrm{M}$ is 29.25, only 1.0 below the first row and well inside its ±. So who looks only at $K_\mathrm{M}$ is content. The turnover is two ± away. Look at all the numbers that a program gives.
 
 (e) "All readings were used. If the first one to three readings of each run are left out, the turnover falls by at most 12 per second."
+:::
+
+::: hint exr:onc-page-for-the-cup
+Take the five questions of @sec:onc-first-page one by one. For (b) ask of each line: did a person measure this, or did a program make it?
 :::
 
 ::: answer exr:onc-page-for-the-cup

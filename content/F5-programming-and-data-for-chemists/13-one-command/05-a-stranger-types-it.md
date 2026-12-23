@@ -59,7 +59,7 @@ The three homes of @fig:onc-homes have different enemies. A second disk in the s
 ::: misconception mis:onc-safe-on-my-laptop (My data are safe on my laptop)
 *The idea:* I have the file. It is on my disk, and I know where. When somebody asks, I send it.
 
-*What is true:* A group asked the authors of 516 articles for their data. The articles were 2 to 22 years old. For each year of age the odds that the data still existed fell by 17 percent. The odds of finding an address that still worked fell by 7 percent a year [@vines2014]. Nobody had thrown the data away in anger. The computer was changed, the stick was somewhere, the student had left. In @fig:onc-error-safe you see how a file is lost without any accident.
+*What is true:* A group asked the authors of 516 articles for their data. The articles were 2 to 22 years old. For each year of age the odds that the data still existed fell by 17 percent. The odds of finding an address that still worked fell by 7 percent a year [@vines2014]. Nobody had thrown the data away in anger. The computer was changed, the stick was somewhere, the student had left. In @fig:onc-error-safe you see how a file is lost without any accident. The cure is a second and a third home (@sec:onc-homes).
 :::
 
 ::: figure fig:onc-error-safe {fig=f5-13-error-safe-on-my-laptop width=1}
@@ -80,7 +80,7 @@ The runs of the enzyme have the number 10.5281/zenodo.10059024. Type `https://do
 
 The folder is on the web now, anyone can open it, and so anyone can use it. Is this so?
 
-No. What a person writes belongs to him or her from the first minute, and nothing has to be said for that. If you give away a program without a word on the rights, other people may look at it, and they may not copy, change or pass it on [@choosealicense2026]. This is mostly not what you meant. You meant to be kind. So write one sentence that says what is allowed. Such a sentence is a *licence*, and nobody writes it alone. There are ready ones.
+No. What a person writes belongs to him or her from the first minute, and nothing has to be said for that. If you give away a program without a word on the rights, other people may look at it, and they may not copy, change or pass it on [@choosealicense2026]. This is mostly not what you meant. You meant to be kind. So write one sentence that says what is allowed. Such a sentence is a *licence*, and you do not have to invent it. There are ready ones.
 
 ::: figure fig:onc-licence {fig=f5-13-licence-ladder width=1}
 Four steps, from "all is forbidden" to "all is free", for texts, pictures and data. In each step the words say what a stranger may do.

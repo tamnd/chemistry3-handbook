@@ -95,7 +95,7 @@ def follow(c):
     arrow(c, (p[0] + 0.3, p[1] + 0.13), (6.4, 5.2), color=LOST)
     # the readings
     card(c, 6.5, 0.35, 13.35, 3.7, fill="#F3F4F6", color=RAW)
-    say(c, 6.75, 3.3, tt("readings.csv"), color=RAW)
+    say(c, 10.6, 3.3, tt("readings.csv"), 2.6, color=RAW)
     for j, y in ((-1, 2.65), (0, 2.05), (1, 1.45), (2, 0.85)):
         line, i = r.line + j, r.near + j
         words = f"403,{r.t[i]:.1f},{r.a[i]}"
@@ -104,7 +104,7 @@ def follow(c):
             assert (line, words) == (179, "403,48.0,0.2387")
         row(c, 6.75, y, str(line), color=LOST if j == 0 else RAW, pitch=0.2)
         row(c, 7.95, y, words, color="ink" if j == 0 else RAW, pitch=0.2)
-    arrow(c, (7.05 + 0.8, 4.9), (7.05 + 0.1, 2.35), color=LOST)
+    arrow(c, (7.85, 4.9), (7.5, 2.2), color=LOST)
     say(c, 8.3, 4.22, "the line in the file", 5, color=LOST)
 
 
@@ -188,8 +188,8 @@ def ours(c):
     assert f"{k:.1f} {big:.1f} {kc:.1f} {vc:.1f}" == "48.7 37.7 29.1 32.3"
     a = ph.Frame(c, (22, 56), (0, 3), (2.65, 1.15, 8.0, 6.2))
     b = ph.Frame(c, (30, 41), (0, 3), (8.75, 1.15, 12.9, 6.2))
-    a.axes(r"K_\mathrm{M}", "", "µmol/L", "", xticks=(25, 30, 35, 40, 45, 50, 55), yticks=(), over=0.12)
-    b.axes("V", "", "", "", xticks=(30, 32, 34, 36, 38, 40), yticks=(), over=0.12)
+    a.axes("", "", xticks=(25, 30, 35, 40, 45, 50, 55), yticks=(), over=0.12)
+    b.axes("", "", xticks=(30, 32, 34, 36, 38, 40), yticks=(), over=0.12)
     for f in (a, b):
         c.segment(f(f.xr[0], 0) + (0, 0.02), f(f.xr[0], 3) + (0, 0.2), color="white", width=4)
     for j, (one, two, pk, ok, pv, ov) in enumerate(rows):
@@ -205,7 +205,8 @@ def ours(c):
                 c.point(f(m, y + d), color=color, r=2.5)
     say(c, 2.75, 6.95, "grey, above: the paper", 5, color=RAW)
     say(c, 7.45, 6.95, "blue, below: ours", 5, color=CHOSEN)
-    mid(c, 11.9, 0.28, "µmol/L in a minute", 3.2)
+    mid(c, 5.3, 0.28, r"$K_\mathrm{M}$ (µmol/L)", 4)
+    mid(c, 10.8, 0.28, "$V$ (µmol/L in a minute)", 4.6)
 
 
 def bent(s, v):

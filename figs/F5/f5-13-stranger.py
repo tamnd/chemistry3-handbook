@@ -76,8 +76,9 @@ def homes(c):
         for x, ok in zip(xs, marks, strict=True):
             tick(c, x, y, r=0.24) if ok else cross(c, x, y, r=0.2)
     # laptop, disk, archive
-    screen(c, 0.55, 4.2, 1.55, 4.85, fill="white")
-    c.polygon([(0.25, 3.78), (1.85, 3.78), (1.65, 3.98), (0.45, 3.98)], fill="#9AA3AF", color="ink", width=0.8)
+    c.rounded_rect(0.42, 4.08, 1.68, 4.98, 0.08, color="ink", width=1.1, fill="#3F4754")
+    c.polygon([(0.52, 4.17), (1.58, 4.17), (1.58, 4.88), (0.52, 4.88)], fill="white", color="ink", width=0.7)
+    c.polygon([(0.2, 3.84), (1.9, 3.84), (1.68, 4.08), (0.42, 4.08)], fill="#9AA3AF", color="ink", width=0.9)
     c.rounded_rect(0.6, 2.35, 1.5, 3.15, 0.1, color="ink", width=1.1, fill=tint(RAW, 0.6))
     c.point((1.3, 2.52), color=GOOD, r=1.6)
     for j in range(3):

@@ -33,8 +33,8 @@ func Compare(folder, list string, names ...string) error {
 			return err
 		}
 		if !strings.Contains(string(lines), sum+"  "+name+"\n") {
-			return fmt.Errorf("%s/%s: its checksum begins with %s, and this is not in %s; is it another version?",
-				folder, name, sum[:8], list)
+			return fmt.Errorf("%s/%s: its checksum begins with %s, and this is not in %s; "+
+				"is it another version?", folder, name, sum[:8], list)
 		}
 	}
 	return nil
