@@ -70,7 +70,7 @@ $$ \Psi(\ldots 2 \ldots 1 \ldots) = -\,\Psi(\ldots 1 \ldots 2 \ldots) . $$ {#eq:
 
 This property of the function is called **antisymmetry**. From it the old rule follows in one line.
 
-::: rule rule:spi-pauli (No two in one state)
+::: theorem thm:spi-pauli (No two in one state) {lean="none: one line from the law before it"}
 Two electrons are never in the same state, spin included. In an atom they never share all four numbers $n$, $\ell$, $m_\ell$, $m_s$. For if they did, an exchange would change nothing and would also have to change the sign.
 :::
 

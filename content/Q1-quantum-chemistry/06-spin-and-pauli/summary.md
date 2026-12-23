@@ -10,7 +10,7 @@ The sign on the plane of two electrons, the hole, the rows of the table, and the
 
 - *Spin.* A measurement along any direction gives one of two answers (@law:spi-half). Two shares describe a spin, and the arrow of the shares turns by half the angle of the magnet (@der:spi-half-angle).
 - *No names.* An exchange of two electrons changes nothing that you can measure. So the function stays as it is or changes its sign (@sec:spi-exchange).
-- *The sign of electrons.* For electrons it is minus, with places and spins exchanged together (@law:spi-antisymmetry). Two of them are never in one state (@rule:spi-pauli).
+- *The sign of electrons.* For electrons it is minus, with places and spins exchanged together (@law:spi-antisymmetry). Two of them are never in one state (@thm:spi-pauli).
 - *The hole.* Electrons with equal spin are never found at the same place, also without any charge. Two that form a singlet are found close together more often than two with names (@ex:spi-two-in-a-box).
 - *Singlet and triplet.* Spin part and place part have opposite signs (@def:spi-singlet-triplet). With fixed orbitals the levels are $2K_{ab}$ apart, and the triplet is lower (@der:spi-exchange).
 - *Why the triplet is lower.* In real helium the outer electron of the triplet comes nearer to the nucleus. The pull wins, and the push is even a little larger (@sec:spi-who-lowers).
