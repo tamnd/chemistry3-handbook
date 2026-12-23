@@ -11,7 +11,7 @@ You see a C with a double line to an O and a single line to an OH. What do you *
 The same group two times: as a word to learn, and as a place with three things to say.
 :::
 
-"That is an acid" is true, and it is only a label, as on the left of @fig:drw-group-is-label. The right side says what a label cannot. There are lone pairs that hold water. The O−H gives its proton. The carbon atom is poor in electrons. You can work all of this out from the drawing. This use is easy to miss. Students still have trouble with the drawing itself, and many do not connect the skill with the reasons for learning it [@cooper2010]. A survey with 3203 students was made to see whether they connect a structure with the properties of the substance [@cooper2012]. The cure is one more question at each group: what can it *do* here? @sec:drw-twelve has the three questions for it.
+"That is an acid" is true, and it is only a label, as on the left of @fig:drw-group-is-label. The right side says what a label cannot. There are lone pairs that hold water. The O−H gives its proton. The carbon atom is poor in electrons. You can work all of this out from the drawing. This use is easy to miss. Students still have trouble with the drawing itself, and many do not connect the skill with the reasons for learning it [@cooper2010]. Another paper says that many students cannot read from a structure what it tells about the substance. Its authors made a survey for this question and gave it to 3203 students [@cooper2012]. The cure is one more question at each group: what can it *do* here? @sec:drw-twelve has the three questions for it.
 :::
 
 ::: misconception mis:drw-any-h (Not every H makes a hydrogen bond)
