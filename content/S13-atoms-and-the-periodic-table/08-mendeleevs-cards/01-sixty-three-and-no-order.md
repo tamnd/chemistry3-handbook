@@ -38,12 +38,12 @@ Here are the twelve with their answers.
 | 6 | magnesium | yes | bends | good |
 | 7 | selenium | a little | breaks | almost none |
 | 8 | lead | yes, when freshly cut | bends | good |
-| 9 | carbon, as graphite | a little | breaks | good |
+| 9 | carbon, as graphite | a little | breaks | fair |
 | 10 | aluminium | yes | bends | good |
-| 11 | antimony | yes | breaks | fair |
+| 11 | antimony | yes | breaks | good |
 | 12 | iron | yes | bends | good |
 
-Six are metals: copper, tin, magnesium, lead, aluminium and iron. Sulfur, iodine and selenium are non-metals. Three do not fit. Graphite conducts and breaks, and it counts as a non-metal. Silicon and antimony stand somewhere *between*. They shine and they break, and the current gets through, but not well.
+Six are metals: copper, tin, magnesium, lead, aluminium and iron. Sulfur, iodine and selenium are non-metals. Three do not fit. Graphite conducts and breaks, and it counts as a non-metal. Silicon and antimony stand somewhere *between*. Both shine and both break. Silicon lets only a little current through. Antimony lets through more than mercury does, and mercury is a metal [@wikipediaresistivity2026].
 
 ::: misconception mis:men-hard-and-shining (A metal is hard and shines)
 *"Metals are hard, heavy and shining."* Look at the samples again. Iodine shines and is no metal. Lead is a metal, and it is soft. Sodium is a metal that a knife cuts like cheese, and it is lighter than water. Mercury is a metal, and it is a liquid.
@@ -58,7 +58,7 @@ So metal and non-metal are two heaps, with a few elements between the heaps. Tha
 @fig:men-known-in-1869 counts the known elements. In 1789 the French chemist Lavoisier printed a list of simple substances, and 23 of them are elements for us too [@lavoisier1790]. Eighty years later there were 63.
 
 ::: figure fig:men-known-in-1869 {fig=s13-08-known-in-1869 width=1}
-How many elements were known, from four lists [@lavoisier1790; @mendeleev1869; @mendeleev1897a; @ciaaw2026]. The straight lines only join the points.
+How many elements were known, from four lists [@lavoisier1790; @mendeleev1869; @mendeleev1897a; @ciaaw2026]. The straight lines only join the points. One of the 63, didymium, was later split into two elements.
 :::
 
 In that year Dmitri Mendeleev was writing a book for his students in Saint Petersburg. How do you write about 63 elements? You could go from A to Z. You could begin with the useful ones. You could put the metals first. Each of these ways makes a book, and none of them tells the reader anything new.
