@@ -16,7 +16,7 @@ The question of the middle was settled with heavy oxygen. A paper by Myron Bende
 
 Bottles, shirts, ropes and stitches are held together by the two links of this chapter. The makers of plastics ask of them what you asked in @exr:acy-gone-in-a-year: hold here, and fall apart there. And whoever wants to know how long a new substance stays in a river needs what you needed: a constant for the acid, one for the water and one for the base.
 
-In your body acyl groups travel from sulfur to oxygen and to nitrogen all day long, and each protein of yours was made in this way [@soderbergacylorder2024].
+In your body acyl groups travel from sulfur to oxygen and to nitrogen all day long, and each protein of yours was made in this way [@soderberg2024reactivity].
 
 ## Where it goes
 
@@ -24,7 +24,7 @@ In Chapter 6 the C=O does something new: it makes the hydrogen atoms *beside* it
 
 ## Other books
 
-*Organic Chemistry with a Biological Emphasis* by Tim Soderberg is free to read. Its chapter on this reaction starts in the cell and not in the flask, and it is a good second view [@soderbergacylorder2024; @soderbergacyllab2022]. We took facts from it, and no exercise and no drawing.
+*Organic Chemistry with a Biological Emphasis* by Tim Soderberg is free to read. Its chapter on this reaction starts in the cell and not in the flask, and it is a good second view [@soderberg2024reactivity; @soderbergacyllab2022]. We took facts from it, and no exercise and no drawing.
 
 What do students find hard here? Flynn and Featherstone looked at the arrows that students draw [@flynn2017]. Popova and Bretz asked students about energy profiles, and some of them mixed up the pass and the valley between two passes [@popova2018]. We read the abstracts only.
 

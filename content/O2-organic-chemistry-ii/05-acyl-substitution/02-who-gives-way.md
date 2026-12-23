@@ -47,7 +47,7 @@ Here is the order that experience gives. The least patient compound stands at th
 The ladder of acyl compounds. At each step stand the general formula, with R for any chain, and the group that has to leave. The highest step reacts first. How far apart the steps are does not stand in the drawing.
 :::
 
-An acid chloride and an anhydride react with water by themselves. A thioester waits, but it reacts sooner than an ester. Then comes the ester, together with the acid itself, then the amide, and last the carboxylate ion [@soderbergacylorder2024]. Chemists had this order from their flasks long before they could explain it.
+An acid chloride and an anhydride react with water by themselves. A thioester waits, but it reacts sooner than an ester. Then comes the ester, together with the acid itself, then the amide, and last the carboxylate ion [@soderberg2024reactivity]. Chemists had this order from their flasks long before they could explain it.
 
 @fig:acy-ladder gives you more than an order. It gives a direction.
 
@@ -89,7 +89,7 @@ A living cell is mostly water. An acid chloride would be gone in it at once. An 
 An ester and a thioester, drawn alike. The pair of the sulfur atom is larger and further out, and it overlaps badly with the C=O. The group on the right also leaves more easily: 10.61 for ethanethiol against 15.9 for ethanol.
 :::
 
-The best known one is acetyl coenzyme A. It carries the two carbon atoms of acetic acid on a sulfur atom, and it hands them on [@wikipediathioester2026]. From a thioester the cell makes esters directly, and not the other way [@soderbergacylorder2024]. The way back up to a thioester costs something, and the cell pays with ATP (@fig:acy-activate shows how).
+The best known one is acetyl coenzyme A. It carries the two carbon atoms of acetic acid on a sulfur atom, and it hands them on [@wikipediathioester2026]. From a thioester the cell makes esters directly, and not the other way [@soderberg2024reactivity]. The way back up to a thioester costs something, and the cell pays with ATP (@fig:acy-activate shows how).
 
 It is a coin. You can carry it around, it keeps its worth for a while, and every shop takes it.
 

@@ -26,7 +26,7 @@ What would you do? The acid is too patient because its $\ce{OH}$ leaves badly an
 The same trick in a flask and in a cell. First the acid is lifted to a higher step of the ladder, and something else pays for it. Then the nitrogen atom comes, and the way goes down. Z is a group that leaves well.
 :::
 
-This is called *activation*. In the laboratory a reactive substance pays, and it is used up. In a cell ATP pays. It gives the acid a phosphate group as Z, or the acid goes on to a sulfur atom, and then the partner comes [@soderbergacylorder2024; @wikipediathioester2026]. Your cells do this for each amide link of each protein, one amino acid after the other. Chapter 14 follows them.
+This is called *activation*. In the laboratory a reactive substance pays, and it is used up. In a cell ATP pays. It gives the acid a phosphate group as Z, or the acid goes on to a sulfur atom, and then the partner comes [@soderberg2024reactivity; @wikipediathioester2026]. Your cells do this for each amide link of each protein, one amino acid after the other. Chapter 14 follows them.
 
 So there are two ways down to an amide. One is from an activated acid. The other one starts from an ester: ammonia comes in, and the alcohol leaves (@fig:acy-which-group-leaves, second row). An ester has no acid proton to lose, and so nothing makes a salt.
 
