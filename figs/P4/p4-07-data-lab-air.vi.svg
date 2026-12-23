@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p4-07-data-lab-air from figs/P4/p4-07-data-lab-air.py, function data_lab_air; fig:hit-lab -->
-<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "ed8725db6458909cf6c27965a83a89fdd6a1355ba4923f1acd423cad7cb7a3ec", "kind": "graph", "sidecar": "286ad673ada58fd91b8421c36352e6d8daf650a1d62e52bb2ef2adae56aba6f1", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "ed8725db6458909cf6c27965a83a89fdd6a1355ba4923f1acd423cad7cb7a3ec", "kind": "graph", "sidecar": "35fed5ec6767591afcefbab36960bdb04a67e395523da270aca89a677d6cd4a7", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

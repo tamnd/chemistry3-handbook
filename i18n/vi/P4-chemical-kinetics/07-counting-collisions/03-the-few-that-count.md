@@ -94,7 +94,7 @@ Năng lượng dọc theo đường nối tâm, tính cho một mol cuộc gặp
 
 Mô hình có một ngưỡng $E_0$. Thí nghiệm cho một độ dốc $E_\mathrm{a}$. Chúng có phải là một không? Không hẳn, vì tốc độ $\bar v_\mathrm{r}$ cũng tăng theo nhiệt độ.
 
-::: derivation der:hit-slope-of-the-model (Độ dốc của mô hình) {lean="none: đạo hàm của một lôgarit"}
+::: derivation der:hit-slope-of-the-model (Độ dốc của mô hình) {lean="none: đạo hàm của một logarit"}
 Độ dốc đo được là $E_\mathrm{a} = RT^2\,\frac{\mathrm{d}\ln k}{\mathrm{d}T}$. Trong @eq:hit-line-of-centres, tốc độ đi theo $\sqrt T$, nên $\ln k = \text{hằng số} + \tfrac12\ln T - \frac{E_0}{RT}$. Đạo hàm là $\frac{1}{2T} + \frac{E_0}{RT^2}$, và
 $$ E_\mathrm{a} = E_0 + \tfrac12 RT. $$ {#eq:hit-half-rt}
 Hãy đặt nó trở lại vào định luật Arrhenius, $k = A\,\mathrm{e}^{-E_\mathrm{a}/RT}$. Một nửa $RT$ cho thừa số $\mathrm{e}^{-1/2}$, và $A$ phải trả lại nó:

@@ -14,7 +14,7 @@ Bốn chặng từ một kích thước đến một hằng số tốc độ: c�
 
 - *Một phân tử.* Nó quét một cái ống có diện tích $\sigma = \pi d^2$. Trong một căn phòng, nó gặp phân tử khác 7 tỉ lần trong một giây, và giữa hai lần nó bay khoảng 67 nm, gấp 180 lần kích thước của chính nó (@sec:one-molecule-on-its-way).
 - *Mọi cuộc gặp.* Hãy đếm các cặp. Tăng gấp đôi cả hai bên thì được gấp bốn lần. Nếu mọi cuộc gặp đều có tác dụng thì một hằng số tốc độ sẽ ở gần $10^{11}$ L/(mol s), và đó là giới hạn tốc độ cho hai phân tử trung hoà (@sec:all-meetings).
-- *Số ít.* Chỉ năng lượng dọc theo đường nối hai tâm mới ép được. Phần nằm trên ngưỡng là $\mathrm{e}^{-E_0/RT}$, hai trong một tỉ với 50 kJ/mol (@der:hit-line-of-centres).
+- *Số ít.* Chỉ năng lượng dọc theo đường nối hai tâm mới ép được. Phần ở phía trên ngưỡng là $\mathrm{e}^{-E_0/RT}$, hai trong một tỉ với 50 kJ/mol (@der:hit-line-of-centres).
 - *Độ dốc.* Trong mô hình, nó lớn hơn ngưỡng một nửa $RT$, tức 1,2 kJ/mol trong một căn phòng (@der:hit-slope-of-the-model).
 - *Thừa số không gian.* Số đo được chia cho số tính được. Với bảy cặp của không khí, nó nằm giữa 0,02 và 0,0005. Nó là một thừa số sửa chữa, chứ không chỉ là chuyện các phía (@def:hit-steric-factor).
 - *Chỗ hình ảnh này dừng.* Một ion thì kéo, và $P$ lớn hơn 1. Hai phân tử có thể ở lại với nhau, và một phản ứng có thể chậm lại khi nóng lên. Các quả cầu không có hình dạng, không có lò xo, không có lực kéo và không có entropy (@sec:where-the-picture-stops).

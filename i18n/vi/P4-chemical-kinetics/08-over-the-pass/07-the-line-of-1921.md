@@ -14,7 +14,7 @@ Trong Chương 5, năm hằng số này cho một độ dốc và một thừa s
 
 ::: lab lab:pas-eyring-1921 (Hai con số tồi và một con số tốt) {kind=data data=daniels-johnston-1921}
 
-Đừng điều chế chất này. Nó là một chất oxy hoá mạnh, và khí màu nâu thoát ra từ nó làm hại phổi. Mọi việc ở đây đều là với các con số.
+Đừng điều chế chất này. Nó là một chất oxi hoá mạnh, và khí màu nâu thoát ra từ nó làm hại phổi. Mọi việc ở đây đều là với các con số.
 
 Daniels và Johnston đo xem khí $\ce{N2O5}$ phân huỷ nhanh đến đâu [@daniels1921]. Đây là trung bình của các lần chạy của họ. Cột cuối là sai số chuẩn tính từ hai hoặc ba lần chạy ở mỗi nhiệt độ, nên chính nó cũng không được biết rõ.
 
