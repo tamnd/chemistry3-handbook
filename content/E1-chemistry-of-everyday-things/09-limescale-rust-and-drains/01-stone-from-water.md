@@ -121,12 +121,12 @@ It is quicker, and that is all. The count of @ex:scl-on-paper does not ask how s
 An acid cannot read. It does not know that the crust in the kettle is dirt and the marble beside the basin is a floor. Both are calcium carbonate. Lemon juice and vinegar dull a polished marble or limestone, and pearls and shells are sensitive to acids in the same way [@naturalstone2026]. @fig:scl-marble has three things that need care.
 
 ::: figure fig:scl-marble {fig=e1-09-marble-is-stone-too width=1}
-Three things that stay away from an acid. Two of them are made of the same substance as limescale. The third is iron under a thin coat of glass. A crack in the coat lets the acid in, and the pack or the maker of the tub says which cleaner the coat can stand.
+Three things that stay away from an acid. Two of them are made of the same substance as limescale. The third is enamel, iron under a thin coat of glass. A crack in the coat lets the acid in, and the pack or the maker of the tub says which cleaner the coat can stand.
 :::
 
 A dull spot on marble is no stain, and no cleaner takes it off. The shine was the smooth surface of the crystals, and it has gone with the gas. So the first question at a crust is not "what takes it?" It is "what is *under* it?"
 
-And there is one more thing that the acid must not touch. It never meets bleach, in no bucket, no toilet and no pipe, because the two make a poisonous gas. Section 9.4 has the whole rule, and vinegar counts as an acid there [@poisoncontrolvinegar2026].
+And there is one more thing that the acid must not touch. It never meets bleach, in no bucket, no toilet and no pipe, because the two make a poisonous gas. @sec:scl-rule has the whole rule, and vinegar counts as an acid there [@poisoncontrolvinegar2026].
 
 ::: check chk:stone-from-water
 1. A glass dries after a wash with rain water, another one after a wash with hard tap water. Which one has spots, and what are they made of?
