@@ -27,7 +27,7 @@ Bạn cần tám mảnh giấy nhỏ và một cây bút chì. Phiên toà mất
 | Thẻ | Hydrogen | Lithium | Fluorine | Carbon |
 | ---------------------- | ---------- | ---------- | ---------- | ---------- |
 | 1. Số electron lớp ngoài, trên số chỗ | 1 trên 2 | 1 trên 8 | 7 trên 8 | 4 trên 8 |
-| 2. Ion đơn giản trong các muối | $\ce{H-}$, và $\ce{H+}$ đậu trên một bạn cặp | $\ce{Li+}$ | $\ce{F-}$ | hầu như không có |
+| 2. Ion đơn giản trong các hợp chất | $\ce{H-}$, và $\ce{H+}$ đậu trên một bạn cặp | $\ce{Li+}$ | $\ce{F-}$ | hầu như không có |
 | 3. Đơn chất ở 25 °C | khí, $\ce{H2}$ | kim loại | khí, $\ce{F2}$ | chất rắn, mạng khổng lồ |
 | 4. Với chlorine | $\ce{HCl}$ | $\ce{LiCl}$ | $\ce{ClF}$ | $\ce{CCl4}$ |
 | 5. Với oxygen | $\ce{H2O}$ | $\ce{Li2O}$ | $\ce{OF2}$ | $\ce{CO2}$ |
@@ -71,11 +71,11 @@ Bạn cần bút chì, máy tính bỏ túi và bảng dưới đây. Bài này 
 | Nhiệt làm một mol ấm lên một độ (J) | 75,29 | 84,35 | |
 
 1. Đổi hai nhiệt độ sang kelvin. Vì sao bạn không được chia chúng khi còn tính bằng °C?
-2. Tính sáu tỉ số, nước nặng chia cho nước thường, với bốn chữ số thập phân.
-3. Giả sử phân tử của hai thứ nước chiếm chỗ đúng bằng nhau. Khi đó $\ce{D2O}$ có khối lượng riêng bao nhiêu?
+2. Tính sáu tỉ số, $\ce{D2O}$ chia cho $\ce{H2O}$, với bốn chữ số thập phân.
+3. Giả sử phân tử của hai chất chiếm chỗ đúng bằng nhau. Khi đó $\ce{D2O}$ có khối lượng riêng bao nhiêu?
 4. Chia tỉ số đo được của khối lượng riêng cho tỉ số của khối lượng. Còn dư bao nhiêu phần trăm? Phân tử nào trong hai loại chiếm nhiều chỗ hơn một chút?
 5. Hãy nhìn điểm nóng chảy, điểm sôi và nhiệt bay hơi. Tỉ số của chúng có đi theo khối lượng không? Ba tính chất này có gì chung?
-6. Hàng cuối có tỉ số gần với tỉ số khối lượng. Hãy tính nhiệt cho một *gam* của mỗi thứ nước. Bạn có nói rằng khối lượng giải thích được nó không?
+6. Hàng cuối có tỉ số gần với tỉ số khối lượng. Hãy tính nhiệt cho một *gam* của mỗi chất. Bạn có nói rằng khối lượng giải thích được nó không?
 7. Viết một câu: "Khối lượng giải thích ______, và không giải thích ______."
 
 :::
