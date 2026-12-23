@@ -183,7 +183,7 @@ A sample gives a weak line, and one scan of 10 s is much too noisy. There are th
 
 (a) Compute the noise for A and for B, in parts of the noise of one scan in your room.
 
-(b) Compute it for C. When is C better than A, and when is it worse?
+(b) Compute it for C. When is C better than A, and what does it lose?
 
 (c) The lamp loses 1 percent of its light in each hour. For which of the offers does this matter most, and what can you do about it?
 

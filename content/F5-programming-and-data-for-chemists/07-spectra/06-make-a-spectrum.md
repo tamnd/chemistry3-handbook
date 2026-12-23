@@ -101,6 +101,6 @@ How do you know that the small peak is no noise? Look where no line is. Below 90
 
 **Look at yourself, too.** Did you mark 1042 in the first spectrum, after you had seen it in the third? It is easy to find a line that one knows. That is why step 4 comes before this page.
 
-**It did not work?** If your program finds the lines at 250 and not at 1000, you have used the step of one wave of the red light with a file that has every fourth. If the soft spectrum looks worse than the hard one, look whether the weight 1 falls on the middle of the record. If the program stops with a message, it says in which line of the file it could not read a number.
+**It did not work?** If your program finds the lines near 4000 and not near 1000, you have used the step of one wave of the red light with a file that has every fourth. If the soft spectrum looks worse than the hard one, look whether the weight 1 falls on the middle of the record. If the program stops with a message, it says in which line of the file it could not read a number.
 
 **Change one thing.** Smooth the *record* with a mean of five points, and make the spectrum again. What happens to all the lines? Think about it first: from one reading to the next, a wave with 1000 per centimetre makes a quarter of a turn, and the mean of five points in a row leaves only a fifth of it.

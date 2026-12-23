@@ -26,7 +26,7 @@ title: Solutions
 :::
 
 ::: answer chk:a-soft-end
-1. B is the box: it has dips below zero. A and C have none. C is the one from half of the record, because its lines are twice as wide as those of A. Look at the feet first, then at the width.
+1. B is the box: it has dips below zero. A and C have only shallow ones. C is the one from half of the record, because its lines are twice as wide as those of A. Look at the feet first, then at the width.
 2. $0.5 \times 1.000/0.603 = 0.83$ per centimetre.
 3. The record was cut off with a hard end. A window that fades out cures it and makes the lines wider. A longer record does not cure it: the dips move nearer to the line and stay as large.
 4. The zeros put four times as many points on the same curve. Ask how far the mirror went.
@@ -80,11 +80,11 @@ title: Solutions
 :::
 
 ::: answer exr:fou-which-window
-(a) The window of Hann. (b) The box. (c) Nothing changes in any of the three. The change happens in the program.
+(a) The window of Hann. The triangle can show it too, but not as well. (b) The box. (c) Nothing changes in any of the three. The change happens in the program.
 :::
 
 ::: solution exr:fou-which-window
-(a) At $5/L$ the box still has feet of about 3 percent, three times the height of the trace. Hann leaves about 0.05 percent there. The triangle has its highest foot at 4.7 percent and gets better further out, but Hann is the safe choice.
+(a) At $5/L$ the box still has feet of about 3 percent, three times the height of the trace. Hann leaves about 0.05 percent there. The triangle has its highest foot at 4.7 percent, but at $5/L$ its feet are down to about 0.5 percent. The trace stands out, but not as well. Hann is the safe choice.
 
 (b) The box. Its line is $0.603/L$ wide, less than the distance. With Hann each line is $1.000/L$ wide, more than the distance, and the two are one hill.
 
@@ -216,11 +216,11 @@ For (b) multiply the sum by $1 - \mathrm{e}^{\mathrm{i}\alpha}$ and see what can
 :::
 
 ::: hint exr:fou-four-hours
-Each offer has its count of scans $n$ and its noise for one scan. For C, ask how high the line is in the spectrum, if the instrument makes it wider than it is.
+Each offer has its count of scans $n$ and its noise for one scan. For C, count the noisy readings too: half the readings in one scan bring only $1/\sqrt2$ of the noise into the spectrum. Then ask how high the line is, if the instrument makes it wider than it is.
 :::
 
 ::: answer exr:fou-four-hours
-(a) Both 0.026, or 1/38. (b) 0.019. C is better if the line is much wider than $1/L$, and worse if it is narrower, because then it loses about half of its height. (c) For the long ones: record the empty beam often, in between. (d) B, if the lamp drifts or the sample changes. The number of scans, the length of the record, the window and the smoothing.
+(a) Both 0.026, or 1/38. (b) 0.013, half of A: twice as many scans give $1/\sqrt2$, and half as many noisy readings in each scan give $1/\sqrt2$ again. A line much wider than $1/L$ keeps its height, so C is twice as good. A line narrower than $1/L$ loses about half of its height, so C is as good as A for finding it. But C draws it twice as wide, and two near lines run together. (c) For the long ones: record the empty beam often, in between. (d) B, if the lamp drifts or the sample changes. The number of scans, the length of the record, the window and the smoothing.
 :::
 
 ::: hint exr:fou-one-wavenumber-apart

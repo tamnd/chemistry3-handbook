@@ -76,17 +76,17 @@ TINTS = ["#7F1D1D", "#B45309", "#4D7C0F", "#0F766E", "#0E7490", "#1D4ED8", "#6D2
 
 
 @figure("f5-07-burst-in-the-middle", size=(FULL, 2.9), kind="graph",
-        alt="Seven waves with 620 to 2450 swings per centimetre, one above the other, from minus 30 to 30 micrometres of path difference. All have a crest at zero, marked with a dashed line. Below them their sum: a high burst at zero and small swings elsewhere.")
+        alt="Seven waves with 620 to 2450 swings per centimetre, one above the other, from minus 28 to 28 micrometres of path difference. All have a crest at zero, marked with a dashed line. Below them their sum: a high burst at zero and small swings elsewhere.")
 def burst(c):
     page(c, FULL, 2.9)
     for k, (place, _) in enumerate(SEVEN):
-        p = Plot(c, (3.2, 3.55 + 0.52 * k, 13.0, 3.95 + 0.52 * k), (-32, 32), (-1, 1))
+        p = Plot(c, (3.2, 3.55 + 0.52 * k, 13.0, 3.95 + 0.52 * k), (-28, 28), (-1, 1))
         p.curve(lambda x, place=place: np.cos(2 * np.pi * place * x * 1e-4), color=TINTS[k], width=1.0)
         words(c, 2.95, 3.75 + 0.52 * k, str(place), pos="left", size=FINE)
     lines(c, 0.1, 5.6, ["waves per", "centimetre"])
-    p = Plot(c, (3.2, 1.1, 13.0, 3.3), (-32, 32), (-3.6, 7.1))
+    p = Plot(c, (3.2, 1.1, 13.0, 3.3), (-28, 28), (-3.6, 7.1))
     p.curve(lambda x: wave(SEVEN)(x * 1e-4), width=1.4)
-    p.axes((-30, -20, -10, 0, 10, 20, 30), xlabel=r"path difference in $\mu$m", left=False, zero=True)
+    p.axes((-20, -10, 0, 10, 20), xlabel=r"path difference in $\mu$m", left=False, zero=True)
     words(c, 0.1, 1.9, "their sum", pos="right")
     x = p.at(0, 0)[0]
     c.segment((x, 1.1), (x, 7.15), color=RAW, width=0.7, dash="dashed", layer=BACK)
