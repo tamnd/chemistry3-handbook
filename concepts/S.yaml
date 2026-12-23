@@ -466,7 +466,7 @@
     vi: hệ số
   forms:
     en: [coefficients]
-  home: S15/06-reading-an-equation-aloud
+  home: S15/06-reading-an-equation-aloud/02-the-large-and-the-small-number
   prerequisites: [chemical-equation]
 - id: reagent-in-excess
   term:
@@ -482,7 +482,7 @@
     vi: khối lượng sản phẩm theo lí thuyết
   forms:
     en: [theoretical yields]
-  home: S15/08-never-all-of-it
+  home: S15/08-never-all-of-it/01-promised-and-made
   prerequisites: [limiting-reagent]
 - id: parts-per-million
   term:

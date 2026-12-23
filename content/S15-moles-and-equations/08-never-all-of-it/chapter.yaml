@@ -1,0 +1,41 @@
+title: Never All of It
+budget: 34
+concepts: [theoretical-yield]
+figures:
+  - s15-08-chocolate
+  - s15-08-promise-and-scale
+  - s15-08-lime-kiln-in-numbers
+  - s15-08-promised-bar
+  - s15-08-which-one-counts
+  - s15-08-three-views-yield
+  - s15-08-check-yield
+  - s15-08-four-places
+  - s15-08-some-stays-dissolved
+  - s15-08-not-all-reacted
+  - s15-08-side-product
+  - s15-08-balance-of-mass
+  - s15-08-misconception-atoms-gone
+  - s15-08-five-steps-down
+  - s15-08-chain-table
+  - s15-08-check-find-the-rest
+  - s15-08-wet-is-heavy
+  - s15-08-dirty-is-heavy-too
+  - s15-08-check-too-much
+  - s15-08-still-a-little-wet
+  - s15-08-dry-until-it-stands
+  - s15-08-two-ways-to-iron
+  - s15-08-product-and-waste
+  - s15-08-four-routes
+  - s15-08-yield-against-economy
+  - s15-08-waste-can-be-water
+  - s15-08-lab-salt-back
+  - s15-08-lab-salt-table
+  - s15-08-data-lab-yields
+  - s15-08-school-precipitate
+  - s15-08-problem-places
+  - s15-08-problem-chain
+  - s15-08-solution-chain
+  - s15-08-summary-promise
+sims: []
+data: [P1/ord-yields]
+sources: [ahman2018, ciaaw2026, epaco2026, epagreen2026, hanson2016, kearnes2021, ord1976, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, poisoncontrolsalt2026, richards1905, shadreck2017]
