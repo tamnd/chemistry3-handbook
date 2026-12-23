@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="178.71pt" viewBox="0 0 372.91 178.71">
 <!-- figure p1-02-current-log from figs/P1/p1-02-current-log.py, function current_log; fig:mol-current-log -->
-<metadata id="m3-figure">{"name": "p1-02-current-log", "source": "figs/P1/p1-02-current-log.py", "function": "current_log", "labels": ["fig:mol-current-log"], "sha256": "996571e8b7d21b4621f4f2d3080dc0478428dad61fbeed070bf9c2710dd4e687", "kind": "graph", "sidecar": "93a7bedebaf30600117b11405c50b6b87d5cc67d82ae89a649d696d61702d2ac", "alt": "A graph of the current in milliampere against the time from 0 to 600 seconds, simulated. Twenty readings fall slowly from about 62 to 58. Under each one is a bar, 30 seconds wide, that starts at zero. One bar is darker, with its width of 30 s and its height of 60.3 mA."}</metadata>
+<metadata id="m3-figure">{"name": "p1-02-current-log", "source": "figs/P1/p1-02-current-log.py", "function": "current_log", "labels": ["fig:mol-current-log"], "sha256": "996571e8b7d21b4621f4f2d3080dc0478428dad61fbeed070bf9c2710dd4e687", "kind": "graph", "sidecar": "03cd751c59530b863a7c492b73b274938049b86f994f478cdc1779e028d25a2c", "alt": "A graph of the current in milliampere against the time from 0 to 600 seconds, simulated. Twenty readings fall slowly from about 62 to 58. Under each one is a bar, 30 seconds wide, that starts at zero. One bar is darker, with its width of 30 s and its height of 60.3 mA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

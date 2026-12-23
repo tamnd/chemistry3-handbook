@@ -1,0 +1,1 @@
+- Changed: The page budget of S13 is counted in the draft of the whole volume: 514 pages, of which 438 are the twelve chapters, 38 the front matter, the back matter and the index, and 38 the solutions. The volume has the status of a draft until a person has tested its labs.

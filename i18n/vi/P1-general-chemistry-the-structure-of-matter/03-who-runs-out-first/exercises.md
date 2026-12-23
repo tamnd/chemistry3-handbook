@@ -34,7 +34,7 @@ Nitrogen monoxide, $\ce{NO}$, và oxygen tạo thành nitrogen dioxide, $\ce{NO2
 :::
 
 ::: figure fig:lim-problem-box {fig=p1-03-problem-box width=0.5}
-Dùng cho @exr:lim-draw-the-box. Xanh có vạch trắng là nitrogen, đỏ có chấm trắng là oxygen.
+Dùng cho @exr:lim-draw-the-box. Xanh có vạch trắng là nitơ, đỏ có chấm trắng là oxygen.
 :::
 
 ::: exercise exr:lim-find-the-mistake {level=1 kind=computation}
@@ -103,7 +103,7 @@ Một thứ bột trắng là hỗn hợp của baking soda, $\ce{NaHCO3}$, và 
 
 1. 10,00 g baking soda tinh khiết cho bao nhiêu khí, và 10,00 g soda giặt tinh khiết cho bao nhiêu? Trong @fig:lim-problem-carbonates, hai con số ấy là hai đầu của một đoạn thẳng.
 2. Đọc phần của baking soda từ hình, rồi tính lại.
-3. Vì sao phải lấy dư acid? Nếu acid hết trước thì bạn sẽ tìm ra con số sai thế nào?
+3. Vì sao phải lấy dư acid? Nếu acid hết trước thì con số bạn tính ra sẽ lệch về phía nào?
 :::
 
 ::: figure fig:lim-problem-carbonates {fig=p1-03-problem-carbonates width=0.86}
@@ -166,6 +166,6 @@ Trong @fig:lim-chimney, bạn đã đọc lượng không khí của đầu đ�
 
 1. Viết bảng ban đầu, thay đổi, cuối cho methane, oxygen, carbon dioxide và phần còn lại của không khí.
 2. Chứng tỏ rằng phần oxygen trong khí khô là $\frac{2(k-1)}{9{,}547\,k - 1}$.
-3. Tìm $k$ khi cảm biến chỉ 4,0 phần trăm, và khi nó chỉ 10,0 phần trăm.
+3. Tìm $k$ khi cảm biến báo 4,0 phần trăm, và khi nó báo 10,0 phần trăm.
 4. Phần $\ce{CO2}$ lớn nhất mà khí khô có thể có là bao nhiêu, và ở $k$ nào?
 :::

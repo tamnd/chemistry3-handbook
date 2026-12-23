@@ -113,7 +113,7 @@ trong đó $\rho$ là khối lượng riêng. Tính nó cho nước, với $\rho
 ## Cho một buổi tối dài
 
 ::: exercise exr:mol-three-causes {level=3 kind=data}
-Có người đã làm lại lần đo của @ex:mol-battery với cùng số đọc của đồng hồ đo và đồng hồ bấm giờ, nhưng trong ống có 5,4 mL. Số hạt trong một mol ra quá nhỏ.
+Có người đã làm lại lần đo của @ex:mol-battery với cùng số chỉ của đồng hồ đo và đồng hồ bấm giờ, nhưng trong ống có 5,4 mL. Số hạt trong một mol ra quá nhỏ.
 
 1. Hãy tính nó. Nó lệch bao nhiêu phần trăm, và gấp mấy lần mức 3,3 phần trăm của bảng kê?
 2. Nêu ba nguyên nhân đẩy về phía này, và một sai sót quen thuộc đẩy về phía kia.
@@ -128,7 +128,7 @@ Hãy rải đều một mol hạt gạo lên toàn bộ Trái Đất, cả đấ
 Đây là một cách tìm số hạt trong một mol mà không cần chất khí nào. Ta chỉ làm trên giấy. Trong @fig:mol-problem-silver, một đồng xu bằng bạc nguyên chất treo trong dung dịch có ion bạc. Pin kéo electron ra khỏi đồng xu. Cứ một electron thì một nguyên tử rời đồng xu ở dạng $\ce{Ag+}$, và ở tấm bạc bên kia một ion khác trở thành nguyên tử. Dòng điện là 100 mA trong 3600 s, và đồng xu mất 0,401 g. Các con số là tự đặt ra.
 
 1. Tính $N_\mathrm{A}$.
-2. Đồng hồ đo có thể sai 2 phần trăm, đồng hồ bấm giờ sai 2 s, và mỗi lần trong hai lần cân sai 0,001 g. Hãy lập bảng kê sai số. Bạn sẽ cải thiện số đọc nào trước?
+2. Đồng hồ đo có thể sai 2 phần trăm, đồng hồ bấm giờ sai 2 s, và mỗi lần trong hai lần cân sai 0,001 g. Hãy lập bảng kê sai số. Bạn sẽ cải thiện số đo nào trước?
 3. Vì sao *tấm bạc* cho thêm một câu trả lời nữa mà không tốn gì? Khi hai câu trả lời không khớp, bạn biết được điều gì?
 4. Phần lớn đồng xu bạc có pha một ít đồng, và mỗi nguyên tử đồng khi rời đi để lại hai electron. Khi đó kết quả quá lớn hay quá nhỏ?
 :::

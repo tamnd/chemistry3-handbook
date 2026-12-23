@@ -93,7 +93,7 @@ Nếu ở số 5 bạn vẽ bốn carbon và N thành một hàng thẳng, hãy 
 :::
 
 ::: answer exr:ske-mistakes
-1: carbon có năm liên kết. 2: thiếu H ở N. 3: không có đỉnh. 4: thiếu H ở O. 5: thiếu các vạch đôi. 6: thừa chữ H ở đầu mút. Các hình 3, 5 và 6 chỉ những phân tử khác, còn 1, 2 và 4 không chỉ chất nào có số liên kết như thế mà không mang điện tích.
+1: carbon có năm liên kết. 2: thiếu H ở N. 3: không có đỉnh. 4: thiếu H ở O. 5: thiếu các vạch đôi. 6: thừa chữ H ở đầu mút. Các hình 3, 5 và 6 là hình của những phân tử khác, còn 1, 2 và 4 không phải là hình của chất nào có số liên kết như thế mà không mang điện tích.
 :::
 
 ::: solution exr:ske-mistakes
@@ -104,7 +104,7 @@ Nếu ở số 5 bạn vẽ bốn carbon và N thành một hàng thẳng, hãy 
 5. Hình lục giác trống là cyclohexane, $\ce{C6H12}$. Benzene có ba vạch đôi bên trong.
 6. Vạch dừng ở một hydrogen, nên có ba carbon: một đầu mút và hai đỉnh. Đó là propane, $\ce{C3H8}$, với một hydrogen được vẽ ra. Muốn có $\ce{C4H10}$ thì bỏ chữ H đi.
 
-Nhóm thứ hai, tức 3, 5 và 6, nguy hiểm hơn. Một hình không chỉ chất nào thì làm người đọc phải hỏi lại. Một hình chỉ một phân tử khác thì không.
+Nhóm thứ hai, tức 3, 5 và 6, nguy hiểm hơn. Một hình không phải của chất nào thì khiến người đọc phải hỏi lại. Một hình của một phân tử khác thì không.
 :::
 
 ::: answer exr:ske-speed

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-09-chain-holds-the-winner from figs/F4/f4-09-chain-holds-the-winner.py, function chain_holds_the_winner; fig:grp-winner-chain -->
-<metadata id="m3-figure">{"name": "f4-09-chain-holds-the-winner", "source": "figs/F4/f4-09-chain-holds-the-winner.py", "function": "chain_holds_the_winner", "labels": ["fig:grp-winner-chain"], "sha256": "379b87210add7f9ca3f6f5e043ba3a324fe5d26e137f765737d6ba65a05ed05e", "kind": "drawing", "alt": "The skeleton of 2-ethylbutan-1-ol twice. On the left a band covers the longest chain of five carbons, which does not touch the carbon with the OH, and there is a cross. On the right a band covers the chain of four carbons that begins at the carbon with the OH, and there is a hook with the name 2-ethylbutan-1-ol."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-chain-holds-the-winner", "source": "figs/F4/f4-09-chain-holds-the-winner.py", "function": "chain_holds_the_winner", "labels": ["fig:grp-winner-chain"], "sha256": "660ca826e7c6b2547778cb2358647cefcf9085e664fff04f6b046d6c570bbd0a", "kind": "drawing", "alt": "The skeleton of 2-ethylbutan-1-ol twice. On the left a band covers the longest chain of five carbons, which does not touch the carbon with the OH, and there is a cross. On the right a band covers the chain of four carbons that begins at the carbon with the OH, and there is a hook with the name 2-ethylbutan-1-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

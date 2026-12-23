@@ -43,7 +43,7 @@ Một độ dài, cộng với một số nguyên cho mỗi vạch, cho ra hai m
 Quy tắc được làm ra từ bốn vạch, nên bốn vạch không kiểm tra được nó. Phải có vạch thứ năm.
 
 ::: experiment xp:lin-fifth-line (Vạch mà ông chưa biết)
-Với $n = 7$, phân số là 49/45, và Balmer tính ra 396,97 nm. Ông không biết có vạch nào như thế. Ông nói con số của mình với một giáo sư tên là Hagenbach, và vị này có tin cho ông. Hermann Vogel và William Huggins đã đo thêm nhiều vạch của hydrogen, trong vùng tím và vùng tử ngoại; các vạch của Huggins tìm được trong ánh sáng của những ngôi sao trắng. Một vạch của Vogel nằm ở 396,9 nm. Những vạch khác khớp với các số 8, 9, 10 và 11 [@balmer1885].
+Với $n = 7$, phân số là 49/45, và Balmer tính ra 396,97 nm. Ông không biết có vạch nào như thế. Ông nói con số của mình với một giáo sư tên là Hagenbach, và vị này báo cho ông một tin. Hermann Vogel và William Huggins đã đo thêm nhiều vạch của hydrogen, trong vùng tím và vùng tử ngoại; các vạch của Huggins tìm được trong ánh sáng của những ngôi sao trắng. Một vạch của Vogel nằm ở 396,9 nm. Những vạch khác khớp với các số 8, 9, 10 và 11 [@balmer1885].
 :::
 
 Bước sóng đo được ngày nay cho $n = 7$ là 397,01 nm [@sansonetti2005].
@@ -61,7 +61,7 @@ Bảy vạch đo được của hydrogen, từ $n = 3$ đến 9, với bước s
 
 Bạn đọc được cùng một con số từ độ dốc và từ điểm đầu của đường thẳng. Con số này, $4/\lambda_\infty$, là [hằng số Rydberg]{.idx} của hydrogen, $R_\mathrm{H} = \qty{1.09678e7}{1/m}$. Nó mang tên Johannes Rydberg. Hãy dùng nó với bước sóng trong chân không. Bảng ở trên ghi bước sóng trong không khí, và chúng ngắn hơn ba phần vạn.
 
-Điều gì xảy ra khi $n$ lớn? Số hạng $1/n^2$ tiến về không, và các vạch tiến lại ngày càng gần $1/\lambda = R_\mathrm{H}/4$. Trong không khí đó là 364,6 nm, chính độ dài mà Balmer đã bắt đầu. Nó là vạch ứng với một số lớn vô cùng, nên ta đã viết $\lambda_\infty$. @fig:lin-crowd-at-the-limit cho thấy cảnh chen chúc ấy. Có 44 vạch nằm giữa 365 và 370 nm. Từ 365 nm đến chỗ tận cùng thì không có vạch nào là vạch cuối, còn bên kia chỗ tận cùng thì không có vạch nào.
+Điều gì xảy ra khi $n$ lớn? Số hạng $1/n^2$ tiến về không, và các vạch tiến lại ngày càng gần $1/\lambda = R_\mathrm{H}/4$. Trong không khí đó là 364,6 nm, chính độ dài mà Balmer đã bắt đầu. Nó là vạch ứng với một số lớn vô cùng, nên ta đã viết $\lambda_\infty$. @fig:lin-crowd-at-the-limit cho thấy cảnh chen chúc ấy. Có 44 vạch nằm giữa 365 và 370 nm. Giữa 365 nm và chỗ tận cùng còn vô số vạch, không vạch nào là vạch cuối; bên kia chỗ tận cùng thì không có vạch nào.
 
 ::: figure fig:lin-crowd-at-the-limit {fig=p1-05-crowd-at-the-limit width=1}
 Các vạch cho đến $n = 30$, tính bằng công thức. Ở dưới, đầu tử ngoại được kéo giãn chín lần. Những vạch màu tím nhạt là tử ngoại, hoặc gần tử ngoại đến mức mắt hầu như không thấy.
@@ -91,7 +91,7 @@ Mọi vạch có $n_1 = 1$ đều nằm trong vùng tử ngoại. Theodore Lyman
 Ba dãy của hydrogen, tính cho chân không. Số bên cạnh mỗi tên là $n_1$. Mỗi dãy chen chúc về một giới hạn riêng, ở 91,2, 364,7 và 820,6 nm. Những vạch bạn thấy cùng thuộc một dãy chỉ là tình cờ: mắt chúng ta làm việc đúng ở vùng ấy.
 :::
 
-Quy tắc này dùng được đến đâu? Nó đúng cho *nguyên tử* hydrogen, từ tử ngoại qua vùng nhìn thấy đến hồng ngoại. (Hydrogen có một vạch vô tuyến nổi tiếng, ở 21 cm, sinh ra từ nguyên nhân khác, và công thức không cho ra nó.) Nó không đúng cho phân tử hydrogen, vốn có hàng nghìn vạch khác. Nó không đúng cho helium, sodium hay bất cứ nguyên tử trung hoà nào khác. Có điều gì đó ở một electron và một hạt nhân làm mọi chuyện đơn giản.
+Quy tắc này dùng được đến đâu? Nó đúng cho *nguyên tử* hydrogen, từ tử ngoại qua vùng nhìn thấy đến hồng ngoại. (Hydrogen có một vạch vô tuyến nổi tiếng, ở 21 cm, sinh ra từ nguyên nhân khác, và công thức không cho ra nó.) Nó không đúng cho phân tử hydrogen, vốn có hàng nghìn vạch khác. Nó không đúng cho helium, natri hay bất cứ nguyên tử trung hoà nào khác. Có điều gì đó ở một electron và một hạt nhân làm mọi chuyện đơn giản.
 
 Một công thức chưa phải là một lời giải thích. Nhưng hãy nhìn dáng của nó. Mỗi vạch là hiệu của hai số hạng, và mỗi số hạng chứa một số nguyên. Mà từ @sec:light-comes-in-packets bạn đã biết $1/\lambda$ là gì. Nó là một năng lượng, chỉ khác một thừa số $hc$. Cái gì có một năng lượng chứa số nguyên, và khi cho đi thì cho đi một hiệu?
 

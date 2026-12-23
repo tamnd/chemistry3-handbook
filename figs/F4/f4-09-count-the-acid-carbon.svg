@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure f4-09-count-the-acid-carbon from figs/F4/f4-09-count-the-acid-carbon.py, function count_the_acid_carbon; fig:grp-acid-carbon -->
-<metadata id="m3-figure">{"name": "f4-09-count-the-acid-carbon", "source": "figs/F4/f4-09-count-the-acid-carbon.py", "function": "count_the_acid_carbon", "labels": ["fig:grp-acid-carbon"], "sha256": "216e2f4e4d2efef2ed4855072a06635984bd3336b868c5a1dce5344133013588", "kind": "drawing", "alt": "On the left butanoic acid with the numbers 1 to 4 at its carbons; the group has number 1. On the right benzoic acid with the numbers 1 to 6 at the carbons of the ring; number 1 is the carbon that holds the group, and the carbon of the group has no number."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-count-the-acid-carbon", "source": "figs/F4/f4-09-count-the-acid-carbon.py", "function": "count_the_acid_carbon", "labels": ["fig:grp-acid-carbon"], "sha256": "23ba6fd6befa6da8b791b07876f1436e610e7a8cf2f9b139852d2451cfbad265", "kind": "drawing", "alt": "On the left butanoic acid with the numbers 1 to 4 at its carbons; the group has number 1. On the right benzoic acid with the numbers 1 to 6 at the carbons of the ring; number 1 is the carbon that holds the group, and the carbon of the group has no number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
