@@ -89,7 +89,7 @@ Each chapter ends with its own notes, where a claim or a story has its source, a
 Not all the volumes behind these doors are written yet. The plan of the series is at github.com/tamnd/chemistry3-handbook, and it says what is ready.
 
 - *What about the middle of the table?* The metals from scandium to zinc have colours, magnets and many oxidation numbers. Volume I2 has them, and there the clouds of the d shell come into their own.
-- *How does a crystal hold together, and why does it conduct?* Volume I5 has the solids. The two solids of tin and the skin of aluminium come back there.
+- *How does a crystal hold together, and why does it conduct?* Volume M2, Solid State Chemistry. The salt of Chapter 2 comes back there, with the size of its smallest tile.
 - *Where does the potential come from, and how does one measure it?* Volume P7, Electrochemistry. The maps of Chapter 3 are its tables, folded another way.
 - *Why is one reaction quiet for years and another one over in a flash?* Volume P4, Chemical Kinetics. This volume could only say which way is downhill.
 - *And carbon?* It got one chapter here and has whole volumes to itself, from O1 on.

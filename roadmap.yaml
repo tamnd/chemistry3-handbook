@@ -1239,7 +1239,7 @@ volumes:
     shelf: I
     level: undergraduate
     year: 2
-    budget: 440
+    budget: 751
     prerequisites: [P2]
     math3: []
     phys3: []
