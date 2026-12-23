@@ -377,7 +377,7 @@
     vi: ion mảnh
   forms:
     en: [fragment ions]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/01-the-charge-stays-on-one-side
   prerequisites: [molecular-ion]
 - id: neutral-loss
   term:
@@ -385,7 +385,7 @@
     vi: phần trung hoà bị mất
   forms:
     en: [neutral losses]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/02-the-weight-of-what-left
   prerequisites: [fragment-ion]
 - id: mclafferty-rearrangement
   term:
@@ -393,7 +393,7 @@
     vi: chuyển vị McLafferty
   forms:
     en: [McLafferty rearrangements]
-  home: A2/04-broken-vase
+  home: A2/04-broken-vase/04-a-hydrogen-that-jumps
   prerequisites: [fragment-ion]
 - id: infrared-spectrum
   term:
