@@ -1504,6 +1504,51 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: half-reaction
+    vi: nửa phản ứng
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: salt bridge
+    vi: cầu muối
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: anode
+    vi: anode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cathode
+    vi: cathode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reducing agent
+    vi: chất khử
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: oxidising agent
+    vi: chất oxi hoá
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cell diagram
+    vi: sơ đồ pin
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard hydrogen electrode
+    vi: điện cực hydrogen chuẩn
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Faraday constant
+    vi: hằng số Faraday
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học
