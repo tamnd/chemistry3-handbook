@@ -274,7 +274,7 @@ Compute the time for a half three times and put it into minutes.
 ::: solution exr:fil-missing-unit
 (a) $0.693/4.2 = 0.165$. In the three units this is 0.165 s, 0.165 min = 9.9 s, and 0.165 h = 9.9 min. Only 1/h fits "about ten minutes".
 
-(b) The head says that $10^3 k = 4.2$, so $k = \qty{4.2e-3}{}\,\mathrm{s^{-1}}$. The time for a half is $0.693/0.0042 = \qty{165}{s}$, not quite three minutes. Some people read such a head the other way round and make 4200 of it. A head like $k / (10^{-3}\,\mathrm{s^{-1}})$ is safer.
+(b) The head says that $10^3 k = 4.2$, so $k = \qty{4.2e-3}{}\,\mathrm{s^{-1}}$. The time for a half is $0.693/0.0042 = \qty{165}{s}$, a little less than three minutes. Some people read such a head the other way round and make 4200 of it. A head like $k / (10^{-3}\,\mathrm{s^{-1}})$ is safer.
 
 (c) Into the field `1/h`. Onto the card: "The paper gives no unit. We took 1/h, because the text says that half was gone after about ten minutes." So everybody can see that it is a conclusion and what it rests on.
 
