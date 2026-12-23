@@ -1,0 +1,51 @@
+# A1, chapter 1. The scatter of the sampling and the scatter of the method as two sides of a right triangle.
+# The still picture is figs/A1/a1-01-improve-slider.py.
+inputs:
+  - key: sampling
+    label: {en: "Scatter of the sampling", vi: "Độ tản do lấy mẫu"}
+    unit: "%"
+    min: 0
+    max: 6
+    step: 0.1
+    start: 5
+  - key: method
+    label: {en: "Scatter of the method", vi: "Độ tản do phương pháp"}
+    unit: "%"
+    min: 0
+    max: 6
+    step: 0.1
+    start: 1
+readout:
+  - key: total
+    label: {en: "Together", vi: "Cả hai"}
+    unit: "%"
+    digits: 2
+  - key: without
+    label: {en: "Together, if the shorter side were zero", vi: "Cả hai, nếu cạnh ngắn hơn bằng không"}
+    unit: "%"
+    digits: 2
+say:
+  sampling:
+    en: "The sampling is more than three times the method. A better instrument changes nothing that you can see."
+    vi: "Độ tản do lấy mẫu lớn hơn ba lần độ tản của phương pháp. Máy đo tốt hơn không thay đổi được gì thấy rõ."
+  method:
+    en: "The method is more than three times the sampling. Now a better method pays, and a larger sample does not."
+    vi: "Độ tản của phương pháp lớn hơn ba lần độ tản do lấy mẫu. Lúc này cần phương pháp tốt hơn, mẫu lớn hơn không giúp gì."
+  both:
+    en: "Both sides count. Begin with the longer one."
+    vi: "Cả hai cạnh đều đáng kể. Hãy bắt đầu với cạnh dài hơn."
+  zero:
+    en: "With no scatter on both sides there is no triangle. No real analysis is like this."
+    vi: "Nếu cả hai cạnh bằng không thì không có tam giác. Không có phép phân tích thật nào như vậy."
+# By hand: sqrt(25 + 1) = 5.10, sqrt(6.25 + 1) = 2.69, sqrt(1 + 1) = 1.41, sqrt(1 + 16) = 4.12.
+checks:
+  - in: {sampling: 5, method: 1}
+    out: {total: 5.0990195135927845, without: 5, say: sampling}
+  - in: {sampling: 2.5, method: 1}
+    out: {total: 2.692582403567252, without: 2.5, say: both}
+  - in: {sampling: 1, method: 1}
+    out: {total: 1.4142135623730951, without: 1, say: both}
+  - in: {sampling: 1, method: 4}
+    out: {total: 4.123105625617661, without: 4, say: method}
+  - in: {sampling: 0, method: 0}
+    out: {total: 0, without: 0, say: zero}

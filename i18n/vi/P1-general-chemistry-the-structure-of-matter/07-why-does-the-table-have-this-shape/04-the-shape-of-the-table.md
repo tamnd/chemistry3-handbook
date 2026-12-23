@@ -73,7 +73,7 @@ Còn một chi tiết chưa ngã ngũ, và bạn sẽ gặp những cuốn sách
 
 ## Vì sao mỗi cột là một gia đình
 
-Bây giờ hãy nhìn dọc một cột. Trong @fig:per-outer-electrons, từ trên xuống dưới, cột đầu tiên đều có một electron trong phòng s cuối cùng. Cột 17 có hai electron ở s và năm electron ở p. Phần lõi bên trong mỗi lúc một lớn, nhưng nó nằm ngoài tầm với: không ngọn lửa nào, không thứ nước nào có đủ năng lượng để chạm đến nó.
+Bây giờ hãy nhìn dọc một cột. Trong @fig:per-outer-electrons, từ trên xuống dưới, cột đầu tiên đều có một electron trong phòng s cuối cùng. Cột 17 có hai electron ở s và năm electron ở p. Phần lõi bên trong mỗi lúc một lớn, nhưng nó nằm ngoài tầm với: ngọn lửa hay nước đều không có đủ năng lượng để chạm đến nó.
 
 ::: figure fig:per-outer-electrons {fig=p1-07-outer-electrons-column width=1}
 Các electron ngoài cùng của hai cột. Con số bên phải cột 1 là năng lượng để lấy đi electron cuối cùng [@kramida2024].

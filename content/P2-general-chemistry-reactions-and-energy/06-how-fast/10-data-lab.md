@@ -12,7 +12,7 @@ Dinitrogen pentoxide, $\mathrm{N_2O_5}$, falls apart in a warm closed vessel and
 
 Do not make this substance. It is a strong oxidizer, and the brown gas that comes out of it damages the lungs. All the work here is with numbers.
 
-**Run 26, at 55 °C.** The table gives $c$, the pressure of $\mathrm{N_2O_5}$ that is left. At one temperature it is proportional to the concentration. The run began with 331.3 mmHg.
+**Run 26, at 55 °C.** The table gives $c$, the pressure of $\mathrm{N_2O_5}$ that is left. At one temperature it is proportional to the concentration. These are not 16 readings of a gauge. The authors plotted their readings, drew a curve through them, and took the pressures from the curve (page 56). Nobody read the start either, because some of the gas had reacted before anybody could read a pressure. The authors computed it from the pressure at the end, and it came out as 331.3 mmHg (pages 58 and 59).
 
 | Time, min | $c$, mmHg | Time, min | $c$, mmHg |
 | --- | --- | --- | --- |
@@ -28,10 +28,10 @@ Do not make this substance. It is a strong oxidizer, and the brown gas that come
 The paper prints what has reacted, and $c$ is 331.3 mmHg less that number. @fig:fas-table-of-1921 shows how to read its table.
 
 ::: figure fig:fas-table-of-1921 {fig=p2-06-table-of-1921 width=1}
-A part of the table for run 26, typed again and not a photograph [@daniels1921, Table II]. Each $k$ comes from two readings, one after the other. The last row gives all the $\ce{N2O5}$ of the start. At 9 minutes the pressure and its rise do not agree; 539.0 mmHg would fit.
+A part of the table for run 26, typed again and not a photograph [@daniels1921, Table II]. Each $k$ comes from two rows, one after the other. The last row has the pressure at the end and the start that the authors computed from it. At 9 minutes the pressure and its rise do not agree; 539.0 mmHg would fit.
 :::
 
-**The 14 runs.** Each run has its pressure at the start and the average rate constant of the authors.
+**The 14 runs.** Each run has its pressure at the start, as the authors computed it, and their average rate constant.
 
 | $\theta$, °C | Start, mmHg | 1000 $k$, 1/min |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ A part of the table for run 26, typed again and not a photograph [@daniels1921, 
 **Your work.**
 
 1. **The order of one run.** Order one gives a straight line for $\ln c$ against the time, and order two gives one for $1/c$. Plot both for run 26. Which one is straight?
-2. **The rate constant.** Fit a line to $\ln c$ and give $k$ with its standard error. Fit again with the first eleven readings only, where at least a fifth is left. Do the two results agree within their errors?
+2. **The rate constant.** Fit a line to $\ln c$ and give $k$ with its standard error. Fit again with the first eleven points only, where at least a fifth is left. Do the two results agree within their errors?
 3. **A small error at the start.** Add 1 mmHg to each $c$ and fit again. Then take 1 mmHg off. How far does $k$ move?
 4. **The order between the runs.** With order one, $k$ does not depend on the pressure at the start. With order two, a constant from a line of $\ln c$ grows with it. What do the 14 runs say?
 5. **The activation energy.** Plot $\ln k$ against $1/T$ for the six temperatures, with $T$ in kelvin. The slope is $-E_\mathrm{a}/R$. Give $E_\mathrm{a}$ with its standard error.
@@ -76,8 +76,8 @@ A spreadsheet gives both with the function LINEST. This error holds the scatter 
 Do your own work first. The program `P2/arrhenius-1921` does the same steps, and it found the numbers below.
 
 - **Order.** For run 26 the line of $\ln c$ misses 0.01 percent of the spread of the points, and the line of $1/c$ misses 16 percent. The second one bends. So this run rules out order two.
-- **Rate constant.** All 16 readings give 0.0900 ± 0.0003 per minute, and the first eleven give 0.0912 ± 0.0002. The two differ by more than their errors. The authors have 0.0909, the average of the intervals.
-- **The start.** With 1 mmHg more or less, $k$ becomes 0.0881 or 0.0921. That is 2 percent, and the fit states 0.3 percent. Late in the run little is left, so a small error there counts for much. The authors read the pressure to about 1 mmHg.
+- **Rate constant.** All 16 points give 0.0900 ± 0.0003 per minute, and the first eleven give 0.0912 ± 0.0002. The two differ by more than their errors. The authors have 0.0909, the average of the intervals.
+- **The start.** With 1 mmHg more or less, $k$ becomes 0.0881 or 0.0921. That is 2 percent, and the fit states 0.3 percent. Late in the run little is left, so a small error there counts for much. The authors read the pressure to about 1 mmHg, and their start is a computed number. It can be no better than the balance of the pairs that went into it (@sec:fas-gauge).
 - **Between the runs.** From 33 to 696 mmHg the constant does not grow with the pressure (@fig:fas-fourteen-runs). The highest value belongs to the lowest pressure at 65 °C, and the authors left this run out of their average.
 - **Activation energy.** The six points give 103.1 ± 0.5 kJ/mol. The authors have 24,700 cal/mol, which is 103.3 kJ/mol. The two agree.
 - **Prediction.** The line of the five upper temperatures gives \qty{7.5e-7}{1/s} at 0 °C, uncertain by 8 percent. The paper has \qty{7.9e-7}{1/s}, which is 5 percent more. The line passed this test, 25 degrees below its last point.
@@ -87,10 +87,10 @@ Do your own work first. The program `P2/arrhenius-1921` does the same steps, and
 The 14 runs of 1921 against the pressure of $\ce{N2O5}$ at the start [@daniels1921, Table II]. Above: each level line is the mean of one temperature. The dashed line shows how the constant at 35 °C would grow with order two. Below: the distance of each run from its mean.
 :::
 
-**Which uncertainty is honest?** The fit of one run states 0.3 percent. The three runs at 35 °C differ by 16 percent from the lowest to the highest. A repeat shows errors that one run hides, as a start that was read wrong or a small leak. So give the scatter between the runs, and say how many runs there were.
+**Which uncertainty is honest?** The fit of one run states 0.3 percent. But its points come from a drawn curve, and the drawing has already taken out some of the scatter of the readings. The three runs at 35 °C differ by 16 percent from the lowest to the highest. A repeat shows errors that one run hides, as a wrong start or a small leak. So give the scatter between the runs, and say how many runs there were.
 
 ## Change one thing
 
 - Leave out each temperature in turn. Which one moves $E_\mathrm{a}$ the most, and why?
-- Do steps 1 to 3 for run 11, at 35 °C. Its readings are in `data/P2/daniels-johnston-1921/extract/run-11.csv`. The two fits of step 2 then differ by more than 4 percent.
+- Do steps 1 to 3 for run 11, at 35 °C. Its points are in `data/P2/daniels-johnston-1921/extract/run-11.csv`. The two fits of step 2 then differ by more than 4 percent.
 - The time was read to 1 or 2 seconds. At which temperature does this matter most?
