@@ -32,6 +32,12 @@ figures:
   - s13-07-address-of-germanium
   - s13-07-outer-shell-tells
   - s13-07-iron-loses-two
+  - s13-07-lab-rings-and-hits
+  - s13-07-lab-hits-per-ring
+  - s13-07-lab-prices-and-subshells
+  - s13-07-problem-judge-boxes
+  - s13-07-problem-who-am-i
+  - s13-07-summary-floor-flat-room
 sims: []
-data: []
-sources: [harrison1996, park2009, taber2003, krijtenburg2017, pauli1946, kramida2024]
+data: [P1/moore-1958]
+sources: [harrison1996, park2009, taber2003, krijtenburg2017, pauli1946, kramida2024, moore1958]
