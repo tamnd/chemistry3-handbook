@@ -6,7 +6,7 @@ The shelf has 31 volumes. Six are undergraduate. T1 teaches the accounts of mass
 
 One rule holds on the whole shelf. **A number comes with its owner.** A design capacity is not a production figure, a target is not a cost, and a company statement is not a measurement. Each volume says who measured or claimed a number, in which year, and on which basis. The volumes also tell the accidents. Flixborough, Seveso, Bhopal, Texas City, T2 Laboratories and Beirut are taught from their public investigation reports, because process safety was learned there and because the people who died are part of the history of chemistry. The binding hazard policy holds everywhere: accidents are explained by their failed barriers, and no volume gives a route, a quantity or a condition that would help a person to do harm. T16 and T31 stay with energy, medicine, waste and safeguards at the level of open textbooks.
 
-The borders are these. The rate law has its home on shelf P (P4), the elementary step on a clean surface on P13, the electrode on P12, and the metal complex on I3; this shelf uses them to choose, run and judge a process. The material itself belongs to shelf M (battery materials M13, polymer synthesis M1, cement M24); how it is made, shaped and recycled belongs here. The fate of a substance in air, water and soil belongs to shelf E, and the plant that keeps it out of them to T17. Enzymes as molecules are on shelf B; enzymes and cells in steel tanks are in T13. X7 joins the research volumes of this shelf in one question about a whole industry without fossil carbon.
+The borders are these. The rate law has its home on shelf P (P4), the elementary step on a clean surface on P13, the electrode on P7 and P12, and the metal complex on I3; this shelf uses them to choose, run and judge a process. The material itself belongs to shelf M (battery materials M13, polymer synthesis M1, cement M24); how it is made, shaped and recycled belongs here. The fate of a substance in air, water and soil belongs to shelf E, and the plant that keeps it out of them to T17. Enzymes as molecules are on shelf B; enzymes and cells in steel tanks are in T13. X7 joins the research volumes of this shelf in one question about a whole industry without fossil carbon.
 
 From Math 3.0 the shelf takes differential equations (`math3:N4`), numerical analysis (`math3:C1`), linear algebra (`math3:A1`), optimization (`math3:C4`) and control (`math3:C24`). From Physics 3.0 it takes heat (`physics3:T1`), fluids (`physics3:M5`) and nuclear energy (`physics3:B9`). It recalls their results and does not derive them again.
 
@@ -621,7 +621,7 @@ state: 2026-12
 
 **Lean.** Lean checks the reversible and the thermoneutral voltage as consequences of the Gibbs relation and Faraday's law, the bound on work, the solution of the linear porous electrode with its hyperbolic cotangent, and the diffusion series in a sphere. The Kramers-Kronig relations hold for causal, linear and stable systems, and the theorem says why a drifting cell breaks them. Life forecasts are statistics.
 
-**Links.** Uses M3 and P7. P12 is the home of the Butler-Volmer equation. Opens T22, T26, T30 and M13, which is the home of electrode materials. T19 has the catalysts, E16 the reason for all of it, and physics3:B2 the grid.
+**Links.** Uses M3 and P7. P7 is the home of the Butler-Volmer equation. Opens T22, T26, T30 and M13, which is the home of electrode materials. T19 has the catalysts, E16 the reason for all of it, and physics3:B2 the grid.
 
 ### T16 Nuclear Chemical Technology
 
@@ -777,7 +777,7 @@ state: 2026-12
 
 **Lean.** Lean checks that with ΔG(OOH) − ΔG(OH) = 3.2 eV the largest of the four steps is at least 1.60 eV, hence the bound of 0.37 V, for all values of the other binding energy. It is an inequality, and its premise is an observed trend. Lean also checks the Tafel slopes of a four-step scheme under quasi-equilibrium, and the carbon limits of 50 and 25 percent as stoichiometry. Binding energies carry errors of 0.1 to 0.3 eV that no proof removes.
 
-**Links.** Uses P12 and T7. The Butler-Volmer equation and Marcus theory are recalled from P12, and P25 goes deeper into the interface. T20 is the home of nitrogen reduction claims and T21 of carbon dioxide plants. T25 has the search for sites, T22 the light, I11 the molecular side, X7 the industry that waits for it.
+**Links.** Uses P12 and T7. The Butler-Volmer equation is recalled from P7 and Marcus theory from P12, and P25 goes deeper into the interface. T20 is the home of nitrogen reduction claims and T21 of carbon dioxide plants. T25 has the search for sites, T22 the light, I11 the molecular side, X7 the industry that waits for it.
 
 ### T20 Green Ammonia and Low-Carbon Fertilizer
 

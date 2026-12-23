@@ -6,7 +6,7 @@ The shelf starts with things that you can do at a kitchen table. A1 Quantitative
 
 The graduate volumes each take one family of instruments to the depth that a user in a research laboratory needs. A4 separates mixtures, A5 weighs molecules, A6 reads crystals, A7 turns chemistry into volts and currents, A8 looks at surfaces and single atoms, and A9 uses light. A10 and A11 are about trust: evidence that must stand in court, and numbers that must agree between laboratories all over the world. The research volumes then follow the instruments to the edge of 2026: all proteins of a cell (A12), one cell and one molecule (A13), protein structures from frozen water (A14), diagnosis on a strip of paper (A15), maps of molecules (A16), the unknown compounds around us (A17), and the brightest X-ray sources (A18).
 
-The borders are these. Shelf A owns the measurement: how the signal forms, how large its error is, and what the result can and cannot say. The theory of spectra is in P5, the spin physics of magnetic resonance in P15, electrode kinetics in P12 and the science of clean surfaces in P13. The statistics of a measurement start in F3, and many-variable data analysis is in F8. Biology that uses the instruments is on shelf B, pollutants and their fate are on shelf E.
+The borders are these. Shelf A owns the measurement: how the signal forms, how large its error is, and what the result can and cannot say. The theory of spectra is in P5, the spin physics of magnetic resonance in P15, electrode kinetics in P7 and P12 and the science of clean surfaces in P13. The statistics of a measurement start in F3, and many-variable data analysis is in F8. Biology that uses the instruments is on shelf B, pollutants and their fate are on shelf E.
 
 Two rules hold on the whole shelf. First, open data come with a licence that somebody has read. The Protein Data Bank, the Electron Microscopy Data Bank, the image archive EMPIAR and the Crystallography Open Database give their data under CC0. MassBank gives each record its own licence, and a part of them forbids commercial use. GNPS puts spectra that were given to it directly under CC0 by default, but imported libraries keep their own terms. The data of nmrshiftdb2 are under an extended Open Database License. SDBS is free to look at, asks for at most 50 items a day and keeps all rights, so the handbook links to it and never copies it. The spectra of the NIST Chemistry WebBook also carry copyright notices, so they are linked too. Second, a home laboratory is a real laboratory. The kitchen experiments of A1 to A3 have calibration lines, blanks and uncertainties, and only materials that are safe at home.
 
@@ -304,7 +304,7 @@ state: 2026-12
 
 **Lean.** Lean can check the Nernst slope as an identity from equal electrochemical potentials, the Cottrell current from the solution of the diffusion equation on a half line, and the monotone response of a Langmuir or Michaelis-Menten layer. Uniqueness for the diffusion problem has only part of its tools in Mathlib. Drift and fouling are facts of the world with no theorem.
 
-**Links.** Uses A3 and P7. Opens A15. P12 is the home of electrode kinetics, B6 of the enzyme rates, B13 of antibodies. Physics 3.0: physics3:E2 for amplifiers, physics3:C5 for transistors.
+**Links.** Uses A3 and P7. Opens A15. P7 is the home of the rate at an electrode, P12 of its full theory, B6 of the enzyme rates, B13 of antibodies. Physics 3.0: physics3:E2 for amplifiers, physics3:C5 for transistors.
 
 ### A8 Electron Microscopy and Surface Analysis
 
