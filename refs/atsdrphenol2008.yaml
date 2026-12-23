@@ -1,0 +1,11 @@
+key: atsdrphenol2008
+type: report
+title: "Toxicological Profile for Phenol"
+publisher: "Agency for Toxic Substances and Disease Registry, Atlanta"
+year: 2008
+url: "https://www.atsdr.cdc.gov/toxprofiles/tp115.pdf"
+accessed: 2026-12-24
+open: true
+note: "Read in parts: the table of the physical and chemical properties."
+uses:
+  E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."

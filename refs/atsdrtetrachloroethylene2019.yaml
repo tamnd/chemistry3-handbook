@@ -1,0 +1,11 @@
+key: atsdrtetrachloroethylene2019
+type: report
+title: "Toxicological Profile for Tetrachloroethylene"
+publisher: "Agency for Toxic Substances and Disease Registry, Atlanta"
+year: 2019
+url: "https://www.atsdr.cdc.gov/toxprofiles/tp18.pdf"
+accessed: 2026-12-24
+open: true
+note: "Read in parts: the table of the physical and chemical properties."
+uses:
+  E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."

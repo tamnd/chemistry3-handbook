@@ -1,0 +1,11 @@
+key: atsdrnaphthalene2025
+type: report
+title: "Toxicological Profile for Naphthalene, 1-Methylnaphthalene, and 2-Methylnaphthalene"
+publisher: "Agency for Toxic Substances and Disease Registry, Atlanta"
+year: 2025
+url: "https://www.atsdr.cdc.gov/toxprofiles/tp67.pdf"
+accessed: 2026-12-24
+open: true
+note: "Read in parts: the table of the physical and chemical properties."
+uses:
+  E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."
