@@ -320,6 +320,7 @@
 - id: personal-protective-equipment
   term:
     en: personal protective equipment
+    vi: phương tiện bảo vệ cá nhân
   forms:
     en: [PPE]
   home: F2/03-eyes-hands-and-air/01-two-eyes
@@ -327,6 +328,7 @@
 - id: breakthrough-time
   term:
     en: breakthrough time
+    vi: thời gian thấm qua
   forms:
     en: [breakthrough times]
   home: F2/03-eyes-hands-and-air/02-what-a-glove-knows
@@ -334,6 +336,7 @@
 - id: fume-hood
   term:
     en: fume hood
+    vi: tủ hút
   forms:
     en: [fume hoods, hood, hoods]
   home: F2/03-eyes-hands-and-air/03-a-wall-of-air
@@ -341,6 +344,7 @@
 - id: air-change
   term:
     en: air change
+    vi: lần thay khí
   forms:
     en: [air changes]
   home: F2/03-eyes-hands-and-air/03-a-wall-of-air
@@ -348,6 +352,7 @@
 - id: hierarchy-of-controls
   term:
     en: hierarchy of controls
+    vi: thứ bậc các biện pháp kiểm soát
   forms:
     en: []
   home: F2/03-eyes-hands-and-air/04-the-ladder
