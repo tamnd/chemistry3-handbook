@@ -91,7 +91,7 @@ The error of the first clock is $0.25/3.00 = 8.3$ %, and that of the second one 
 
 The value 2 is inside this range. The value 1 is $0.92/0.16 = 5.8$ errors away, and 0 is much farther. Each act turns the molecule.
 
-*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. In the flask with 0.182 mol/L of iodide the rotation has fallen to one half after 1484 s. The rate of the first clock, $3.00 \times 10^{-5}$, divided by the two concentrations 0.1377 and 0.160 mol/L, gives $k_2 = 1.36 \times 10^{-3}$ L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35.
+*Check.* Use another way. By @eq:sub-turned the half-life of the rotation comes at $2x = 0.693$, so at $x = 0.35$. In the flask with 0.182 mol/L of iodide the rotation has fallen to one half after 1484 s. The rate of the first clock, $3.00 \times 10^{-5}$, divided by the two concentrations 0.1377 and 0.160 mol/L, gives a constant $k_2$ of 0.00136 L/(mol s). So in 1484 s each molecule has had $x = 1.36 \times 10^{-3} \times 0.182 \times 1484 = 0.37$ acts. This is close to 0.35.
 :::
 
 @fig:sub-three-ideas puts all of this into one graph.
