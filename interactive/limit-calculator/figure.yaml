@@ -1,0 +1,56 @@
+# P4, chapter 12. The limit of a reaction in a liquid, k = 8RT/(3 eta), and the mean life 1/(k [B]) of a partner A. A liquid is given by
+# how many powers of ten it is thicker than water of the same temperature. The still picture is figs/P4/p4-12-limit-calculator.py.
+inputs:
+  - key: thick
+    label: {en: "Thicker than water, in powers of ten (ethanol 0.1, olive oil 1.8, glycerol 3.2 at 25 °C)", vi: "Đặc hơn nước, tính theo lũy thừa của mười (etanol 0,1, dầu ô liu 1,8, glyxerol 3,2 ở 25 °C)"}
+    min: -0.5
+    max: 3.5
+    step: 0.1
+    start: 0
+  - key: warm
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 0
+    max: 80
+    step: 5
+    start: 25
+  - key: partner
+    label: {en: "Partner B in mol/L, as a power of ten", vi: "Nồng độ của B theo mol/L, viết dưới dạng số mũ của mười"}
+    min: -6
+    max: 0
+    step: 1
+    start: -3
+readout:
+  - key: eta
+    label: {en: "Viscosity <var>η</var>", vi: "Độ nhớt <var>η</var>"}
+    unit: "mPa s"
+    digits: 2
+  - key: limit
+    label: {en: "The limit, in billions", vi: "Giới hạn, tính theo tỉ"}
+    unit: "L/(mol s)"
+    digits: 3
+say:
+  water:
+    en: "A liquid about as thin as water. Partners of any size have this limit."
+    vi: "Một chất lỏng loãng gần như nước. Các chất tham gia có kích thước bất kỳ đều có giới hạn này."
+  warm:
+    en: "Warm water is thinner, and the limit goes up. No hill between the partners was needed for that."
+    vi: "Nước ấm loãng hơn, và giới hạn tăng lên. Điều đó không cần một ngọn đồi nào giữa hai chất."
+  thin:
+    en: "Thinner than water, like hexane. The way is short work here."
+    vi: "Loãng hơn nước, như hexan. Ở đây quãng đường không tốn nhiều thời gian."
+  thick:
+    en: "Ten times as thick, a tenth of the limit. In such a liquid even eager partners wait for the way."
+    vi: "Đặc gấp mười lần thì giới hạn chỉ còn một phần mười. Trong chất lỏng như thế, cả những chất rất dễ phản ứng cũng phải chờ quãng đường."
+# From the functions of the figure programs in Python (figs/P4/_p4_12.py).
+checks:
+  - in: {thick: 0, warm: 25, partner: -3}
+    out: {eta: 0.889996773678783, limit: 7.427613531106734, life: 0.13463274520302046, say: water}
+  - in: {thick: 0, warm: 60, partner: -3}
+    out: {eta: 0.4660392941469922, limit: 15.849669078550749, life: 0.06309279992181624, say: warm}
+  - in: {thick: 1.8, warm: 25, partner: -3}
+    out: {eta: 56.15500009163045, limit: 0.11771974121683114, life: 8.494751939337627, say: thick}
+  - in: {thick: -0.5, warm: 25, partner: 0}
+    out: {eta: 0.28144169150263487, limit: 23.48817633778319, life: 4.257461224826532e-05, say: thin}
+  - in: {thick: 3.2, warm: 25, partner: -6}
+    out: {eta: 1410.5498279158583, limit: 0.004686507309412253, life: 213378.52135461892, say: thick}

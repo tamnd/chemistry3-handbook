@@ -1,0 +1,50 @@
+# P4, chapter 12. A chain of five water molecules with one proton too many, to turn and to tilt. The marked protons move over one after the
+# other. An ideal chain with computed positions. The still picture is figs/P4/p4-12-protons-hand-to-hand.py: before the first and after the last.
+uses: space
+inputs:
+  - key: handed
+    label: {en: "Protons that have moved over", vi: "Số proton đã chuyển sang"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 16
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: place
+    label: {en: "The molecule with three protons, counted from the first", vi: "Phân tử có ba proton, đếm từ phân tử đầu"}
+    digits: 0
+  - key: far
+    label: {en: "Way of the charge", vi: "Quãng đường của điện tích"}
+    unit: "nm"
+    digits: 2
+say:
+  start:
+    en: "The first molecule has three protons. Let the marked ones move over, one after the other."
+    vi: "Phân tử đầu tiên có ba proton. Hãy cho các proton được đánh dấu chuyển sang, lần lượt từng proton."
+  middle:
+    en: "Each marked proton makes one short step. The charge is now {far} nm from the start."
+    vi: "Mỗi proton được đánh dấu chỉ đi một bước ngắn. Điện tích giờ cách chỗ đầu {far} nm."
+  end:
+    en: "The charge is at the other end, {far} nm away, and no oxygen atom has moved."
+    vi: "Điện tích đã ở đầu kia, cách {far} nm, và không nguyên tử oxy nào di chuyển."
+# From the functions of the figure programs in Python (figs/P4/_p4_12.py).
+checks:
+  - in: {handed: 0, turn: 16, tilt: 20}
+    out: {place: 1, far: 0.0, say: start}
+  - in: {handed: 1, turn: 16, tilt: 20}
+    out: {place: 2, far: 0.27599999999999997, say: middle}
+  - in: {handed: 2, turn: 16, tilt: 20}
+    out: {place: 3, far: 0.45070271786790467, say: middle}
+  - in: {handed: 4, turn: 16, tilt: 20}
+    out: {place: 5, far: 0.9014054357358093, say: end}
