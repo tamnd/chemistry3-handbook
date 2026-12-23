@@ -11,12 +11,15 @@
     vi: vật liệu
   forms:
     en: [materials]
-  home: S1/02-what-is-it-made-of
+  home: S1/01-the-chocolate-teapot/02-a-thing-and-its-material
   prerequisites: []
 - id: fair-test
   term:
     en: fair test
-  home: S1/04-wet-and-dry
+    vi: thí nghiệm công bằng
+  forms:
+    en: [fair tests]
+  home: S1/04-wet-and-dry/02-keep-it-fair
   prerequisites: []
 
 # S2 Water, Ice and Steam
@@ -190,10 +193,10 @@
   prerequisites: [atom]
 - id: proton-number
   term:
-    en: atomic number
+    en: proton number
     vi: số hiệu nguyên tử
   forms:
-    en: [atomic numbers]
+    en: [proton numbers, atomic number, atomic numbers]
   home: S13/03-the-number-that-names/01-count-the-plus
   prerequisites: [atomic-nucleus]
 - id: electron-shell

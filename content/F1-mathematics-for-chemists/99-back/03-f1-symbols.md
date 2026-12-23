@@ -9,7 +9,7 @@ The table lists the quantities of the book with their symbols and their SI units
 
 ## One letter, more than one job
 
-The alphabet is short. In mathematics one letter may stand for anything, and in chemistry nearly each letter has a job already. This book stands in both houses, so some letters have three jobs. The chapter tells you which one is on duty, and a unit tells you too.
+The alphabet is short. In mathematics one letter may stand for anything, and in chemistry nearly every letter has a job already. This book stands in both houses, so some letters have three jobs. The chapter tells you which one is on duty, and a unit tells you too.
 
 | Letter | Its jobs | Where |
 | ---------- | -------------------------------------------- | ------------------ |

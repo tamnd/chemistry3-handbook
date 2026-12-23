@@ -34,7 +34,7 @@ Chỉ còn một nguyên nhân, và nó nằm ngay trong nước. Nếu nước 
 
 Cô bạn phản đối. "Số cú va phải nhiều khủng khiếp, bên trái bao nhiêu thì bên phải bấy nhiêu. Chúng triệt tiêu nhau. Hạt phải đứng yên chứ."
 
-Bấy nhiêu, nhưng không *đúng* bấy nhiêu. Hãy tung một đồng xu một trăm lần. Bạn chờ 50 lần ngửa, nhưng nếu lần nào cũng ra đúng 50 thì chính bạn sẽ ngạc nhiên. Bạn được 47, hoặc 54. Các cú va vào hạt cũng vậy. Lúc này bên trái nhiều hơn vài cú, hạt giật sang phải. Lúc sau lại đến phía khác, như trong @fig:ato-kicks.
+Bấy nhiêu, nhưng không *đúng* bấy nhiêu. Hãy tung một đồng xu một trăm lần. Bạn đoán sẽ được 50 lần ngửa, nhưng nếu lần nào cũng ra đúng 50 thì chính bạn sẽ ngạc nhiên. Bạn được 47, hoặc 54. Các cú va vào hạt cũng vậy. Lúc này bên trái nhiều hơn vài cú, hạt giật sang phải. Lúc sau lại đến phía khác, như trong @fig:ato-kicks.
 
 ::: figure fig:ato-kicks {fig=p1-01-kicks-on-a-grain width=1}
 Một hạt giữa đám đông phân tử, ở hai thời điểm. Mũi tên mảnh là lực đẩy của các cú va tại chỗ đó, mũi tên đậm là tổng của tất cả. Hình không vẽ theo tỉ lệ: một hạt thật cỡ 1 µm rộng bằng ba nghìn phân tử nước xếp thành hàng.
@@ -89,7 +89,7 @@ Một ô tô và một hạt, sau 30 s đều cách chỗ cũ 6 µm. Sau 120 s, 
 :::
 
 ::: example ex:ato-grain-time (Bao xa và bao lâu?)
-Một hạt thường rời chỗ cũ 6,0 µm trong 30 s. Trong 120 s, nó đi được bao xa? Muốn đi 1 mm, nó cần bao lâu?
+Trong 30 s, khoảng cách điển hình của một hạt là 6,0 µm. Trong 120 s, nó đi được bao xa? Muốn đi 1 mm, nó cần bao lâu?
 
 *Bao xa.* Thời gian dài gấp $120/30 = 4$ lần. Trung bình của bình phương lớn gấp 4, nên khoảng cách lớn gấp $\sqrt 4 = 2$ lần:
 $$ 2 \times \qty{6.0}{\micro m} = \qty{12}{\micro m}. $$
@@ -97,7 +97,7 @@ $$ 2 \times \qty{6.0}{\micro m} = \qty{12}{\micro m}. $$
 *Bao lâu.* Một milimét là 1000 µm, tức xa gấp $1000/6{,}0 = 167$ lần. Thời gian phải dài gấp $167^2 = 2{,}8\times10^4$ lần. Như vậy là $2{,}8\times10^4 \times 30$ s, tức $8{,}3\times10^5$ s, chừng mười ngày.
 :::
 
-Hạt cần nửa phút để đi 6 µm và mười ngày để đi một milimét. Để bị hích lung tung như thế thì đi rất nhanh mà chẳng đến đâu. Vì vậy không ai ngồi chờ đường tự lan ra khắp tách trà. Ta khuấy.
+Hạt cần nửa phút để đi 6 µm và mười ngày để đi một milimét. Bị hích lung tung như thế, hạt chuyển động rất nhanh mà chẳng đi được đến đâu. Vì vậy không ai ngồi chờ đường tự lan ra khắp tách trà. Ta khuấy.
 
 ::: simulation sim:ato-random-walk (Mười nghìn đồng xu) {sim=random-walk}
 Chương trình cho 10 000 người đi tung đồng xu trước mỗi bước. Sau mỗi bước, nó in ra vị trí trung bình và trung bình của bình phương vị trí, bên cạnh giá trị theo định luật.
@@ -125,7 +125,7 @@ Bụi mà bạn thấy lơ lửng trong tia nắng không nhảy múa vì các c
 
 ::: check chk:grains-that-never-rest
 1. Một người đi đã tung đồng xu 25 lần. Khoảng cách điển hình từ chỗ xuất phát là bao nhiêu? Cần bao nhiêu lần tung để khoảng cách ấy tăng gấp đôi?
-2. Một hạt thường rời chỗ cũ 6,0 µm trong 30 s. Trong một giây, nó đi được bao xa?
+2. Trong 30 s, khoảng cách điển hình của một hạt là 6,0 µm. Trong một giây, nó đi được bao xa?
 3. Có người lấy 6,1 µm của hạt Perrin chia cho 30 s rồi nói: "Hạt chuyển động với tốc độ 0,2 µm mỗi giây." Hãy so với 11,6 µm trong 120 s. Ý nghĩ ấy sai ở đâu?
 4. Một người bạn cho rằng đèn của kính hiển vi làm ấm nước và khuấy các hạt lên. Bạn đề nghị phép thử nào?
 :::

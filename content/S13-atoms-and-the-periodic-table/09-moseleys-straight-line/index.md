@@ -41,4 +41,4 @@ Cobalt has the mass 58.93, and nickel has 58.69. Both are grey metals. Both make
 - B: cobalt, although it is heavier.
 - C: nobody can say, because their salts are built alike.
 
-Write down your letter, and how sure you are. Do not look at a table. Section 9.2 has a measurement that settles it.
+Write down your letter, and how sure you are. Do not look at a table. @sec:a-staircase-of-x-rays has a measurement that settles it.

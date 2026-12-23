@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="212.53pt" viewBox="0 0 377.17 212.53">
 <!-- figure p2-07-both-barriers-fall from figs/P2/p2-07-both-barriers-fall.py, function both_barriers_fall; fig:cat-both-barriers-fall -->
-<metadata id="m3-figure">{"name": "p2-07-both-barriers-fall", "source": "figs/P2/p2-07-both-barriers-fall.py", "function": "both_barriers_fall", "labels": ["fig:cat-both-barriers-fall"], "sha256": "d4321bb593c9064e8c8826d10ccf94acd7ddaeb12492da49dc2ab5c9be9979d7", "kind": "energy-profile", "alt": "An energy profile. Hydrogen and iodine lie at zero, hydrogen iodide 17 kilojoule per mole lower. The hill without a catalyst is 167 high from the left and 184 from the right. The hill on gold is 88 from the left and 105 from the right. From both sides it is 79 lower."}</metadata>
+<metadata id="m3-figure">{"name": "p2-07-both-barriers-fall", "source": "figs/P2/p2-07-both-barriers-fall.py", "function": "both_barriers_fall", "labels": ["fig:cat-both-barriers-fall"], "sha256": "76fa65f5f467368bacc7a63e7f62245a30b3f11f94db220a0402853c12426a6e", "kind": "energy-profile", "alt": "An energy profile. Hydrogen and iodine lie at zero, hydrogen iodide 17 kilojoule per mole lower. The hill without a catalyst is 167 high from the left and 184 from the right. The hill on gold is 88 from the left and 105 from the right. From both sides it is 79 lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -187,14 +187,14 @@
 <use xlink:href="#glyph-0-5" x="202.911" y="9.722"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-2" x="174.949" y="107.206"/>
-<use xlink:href="#glyph-0-12" x="179.458" y="107.206"/>
+<use xlink:href="#glyph-0-2" x="174.949" y="120.132"/>
+<use xlink:href="#glyph-0-12" x="179.458" y="120.132"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-3" x="186.543" y="107.206"/>
-<use xlink:href="#glyph-0-2" x="191.017" y="107.206"/>
-<use xlink:href="#glyph-0-13" x="195.526" y="107.206"/>
-<use xlink:href="#glyph-0-14" x="197.888" y="107.206"/>
+<use xlink:href="#glyph-0-3" x="186.543" y="120.132"/>
+<use xlink:href="#glyph-0-2" x="191.017" y="120.132"/>
+<use xlink:href="#glyph-0-13" x="195.526" y="120.132"/>
+<use xlink:href="#glyph-0-14" x="197.888" y="120.132"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="41.834" y="172.256"/>

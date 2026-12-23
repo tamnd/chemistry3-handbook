@@ -1,0 +1,2 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.6.
+- Added: Lean boxes in F4 for the hydrogens of an alkane (Section 8.6) and the three forms of a ring with two groups (Section 10.1).

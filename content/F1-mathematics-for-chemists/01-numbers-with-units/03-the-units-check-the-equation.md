@@ -147,7 +147,7 @@ The constant $a$ was put into the law because molecules pull at each other. An e
 ::: check chk:the-units-check-the-equation
 1. The same way of 1 cm, but in warm water of 60 °C, where $D = 4.772 \times 10^{-9}$ m²/s. How long does it take, more or less?
 2. A friend remembers $t = D/x^2$. What do the units say?
-3. The heat for warming a thing is $q = C\,\Delta T$, with $q$ in J and $\Delta T$ in K. What is the unit of $C$?
+3. The heat for warming a thing is $q = C\,\Delta T$, with $q$ in J and $\Delta T$, the rise of the temperature, in K. What is the unit of $C$?
 4. A rate constant is given as $0.013\,\mathrm{L^2/(mol^2\,s)}$. What is the order?
 5. In $c = c_0\,\mathrm{e}^{-kt}$ the exponent is a pure number. What is the unit of $k$ when $t$ is in hours?
 :::

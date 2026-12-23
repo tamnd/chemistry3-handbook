@@ -42,7 +42,7 @@ The wave is 653 nm long, and the light is red.
 
 Try it with other heights in @fig:led-height-to-colour.
 
-::: figure fig:led-height-to-colour {fig=e1-11-height-to-colour width=1}
+::: figure fig:led-height-to-colour {fig=e1-11-height-to-colour width=1 interactive=step-to-colour}
 Four steps and the light that comes from them. The wavelength is 1240 divided by the height in eV.
 :::
 

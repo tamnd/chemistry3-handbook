@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure e1-13-everything-is-a-chemical from figs/E1/e1-13-everything-is-a-chemical.py, function views; fig:cla-everything -->
-<metadata id="m3-figure">{"name": "e1-13-everything-is-a-chemical", "source": "figs/E1/e1-13-everything-is-a-chemical.py", "function": "views", "labels": ["fig:cla-everything"], "sha256": "930b9f9f5340f532fdc9cc70cb3d0900224ebaa2060e1f6d62ab788b7a7d2f67", "kind": "drawing", "alt": "Three views of water. First a glass of water. Then a circle with eight water molecules, each with one large ball and two small ones. Then one large molecule with its atoms named: one oxygen and two hydrogens."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-everything-is-a-chemical", "source": "figs/E1/e1-13-everything-is-a-chemical.py", "function": "views", "labels": ["fig:cla-everything"], "sha256": "f03feee27aff70ad4d6dbc504e2b41220e352573257d5ad789eb76d817bc7e09", "kind": "three-views", "alt": "Three views of water. First a glass of water. Then a circle with eight water molecules, each with one large ball and two small ones. Then one large molecule with its atoms named: one oxygen and two hydrogens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

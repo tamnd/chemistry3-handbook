@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-04-hydrogen-can-only-hold-two from figs/O1/o1-04-hydrogen-can-only-hold-two.py, function hydrogen_can_only_hold_two; fig:psh-hydrogen-two -->
-<metadata id="m3-figure">{"name": "o1-04-hydrogen-can-only-hold-two", "source": "figs/O1/o1-04-hydrogen-can-only-hold-two.py", "function": "hydrogen_can_only_hold_two", "labels": ["fig:psh-hydrogen-two"], "sha256": "f4bdc7767d502f052dd509ebdbf462ac7a06e3f2c9bd0d5f2299704ca4283970", "kind": "mechanism", "alt": "A hydroxide ion and an oxonium ion, twice. Left, with one arrow, from hydroxide to the hydrogen atom: 2 old and 2 new electrons make 4 at this atom. Right, with a second arrow from the old line to oxygen: 2 new electrons, and the 2 old ones leave."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-hydrogen-can-only-hold-two", "source": "figs/O1/o1-04-hydrogen-can-only-hold-two.py", "function": "hydrogen_can_only_hold_two", "labels": ["fig:psh-hydrogen-two"], "sha256": "21022d78e01b5648a41862ed2729c41be85804cabb4091b666fa2a818683f084", "kind": "mechanism", "alt": "A hydroxide ion and an oxonium ion, twice. Left, with one arrow, from hydroxide to the hydrogen atom: 2 old and 2 new electrons make 4 at this atom. Right, with a second arrow from the old line to oxygen: 2 new electrons, and the 2 old ones leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

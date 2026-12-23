@@ -24,7 +24,7 @@ Two salts as particles, not to scale. Count the plus charges and the minus charg
 
 Plus and minus pull on each other, and that holds the crystal together. Count the charges, and the sum is zero.
 
-A calcium ion has the charge +2. So the sum is zero only with two chloride ions for each calcium ion, as in the drawing on the right. In this book we say *salt* for each solid that is made of ions, with charges that add up to zero. Table salt is only one of them. Chalk is another, and so is the plaster on a broken arm.
+A calcium ion has the charge +2. So the sum is zero only with two chloride ions for each calcium ion, as in the drawing on the right. In this book we say *[salt]{.idx}* for each solid that is made of ions, with charges that add up to zero. Table salt is only one of them. Chalk is another, and so is the plaster on a broken arm.
 
 ::: check chk:fla-magnesium-chloride
 A magnesium ion has the charge +2. How many chloride ions belong to five magnesium ions?
@@ -38,12 +38,12 @@ Now the flames can have their names. They stand in @fig:fla-flames-with-names.
 The flames of the opening, with the metal in each salt. The first six salts are chlorides, and the last one is copper sulfate.
 :::
 
-Learn five of them: lithium, sodium, potassium, calcium and copper. Two pairs are hard to tell apart. Lithium and strontium are both red, so for a red flame your answer is: lithium or strontium. Barium and copper are both green. The eye is not good enough here, and Section 5.2 has a better tool.
+Learn five of them: lithium, sodium, potassium, calcium and copper. Two pairs are hard to tell apart. Lithium and strontium are both red, so for a red flame your answer is: lithium or strontium. Barium and copper are both green. The eye is not good enough here, and @sec:light-on-a-ruler has a better tool.
 
 There is one more trap. Sodium is nearly everywhere: in sweat, in dust, in the air at the sea. Kirchhoff and Bunsen spread a little of a sodium salt in the air of a room. Less than a millionth of a milligram of sodium in the flame was enough to see it [@kirchhoff1860]. The strong yellow covers a weak colour. So a yellow flame tells you that *some* sodium is there. It does not tell you that nothing else is.
 
 ::: pitfall pit:fla-copper-with-chlorine (The partner can have a say)
-Copper sulfate and copper chloride have the same metal, but their flames in @fig:fla-one-metal-two-colours are not the same. Tables of flame colours have two lines for copper, one with chlorine and one without [@wikipediaflametest2026]. So "the colour goes with the metal" is a good first rule and not a law. It holds best for lithium, sodium and potassium. In the flames of calcium, strontium and barium it is mostly small molecules with the metal in them that shine [@bulewicz1956]. Section 5.2 shows how you can tell. When you have only the colour, say "this may be copper".
+Copper sulfate and copper chloride have the same metal, but their flames in @fig:fla-one-metal-two-colours are not the same. Tables of flame colours have two lines for copper, one with chlorine and one without [@wikipediaflametest2026]. So "the colour goes with the metal" is a good first rule and not a law. It holds best for lithium, sodium and potassium. In the flames of calcium, strontium and barium it is mostly small molecules with the metal in them that shine [@bulewicz1956]. @sec:light-on-a-ruler shows how you can tell. When you have only the colour, say "this may be copper".
 :::
 
 ::: figure fig:fla-one-metal-two-colours {fig=s13-05-one-metal-two-colours width=0.5}

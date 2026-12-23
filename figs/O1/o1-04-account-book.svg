@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure o1-04-account-book from figs/O1/o1-04-account-book.py, function account_book; fig:psh-account -->
-<metadata id="m3-figure">{"name": "o1-04-account-book", "source": "figs/O1/o1-04-account-book.py", "function": "account_book", "labels": ["fig:psh-account"], "sha256": "6468187280ccc049ee4f7d80915b8e0def5c027eed44d395b1ec3c50a52227a0", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with two arrows, then methanol and a chloride ion. The table below: each of the three atoms has 8 electrons around it before and after. The charge of oxygen goes from minus 1 to 0, that of carbon stays 0, that of chlorine goes from 0 to minus 1. All outer electrons: 22 and 22. All charges: minus 1 and minus 1."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-account-book", "source": "figs/O1/o1-04-account-book.py", "function": "account_book", "labels": ["fig:psh-account"], "sha256": "8bc73397870b8a517e4691cd6cf3942ca6ff5f6d13db0161f29e1867a80a91fc", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with two arrows, then methanol and a chloride ion. The table below: each of the three atoms has 8 electrons around it before and after. The charge of oxygen goes from minus 1 to 0, that of carbon stays 0, that of chlorine goes from 0 to minus 1. All outer electrons: 22 and 22. All charges: minus 1 and minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

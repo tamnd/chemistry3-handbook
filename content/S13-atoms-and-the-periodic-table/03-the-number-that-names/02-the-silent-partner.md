@@ -47,7 +47,7 @@ What do the neutrons do? The protons in a nucleus push each other away. All part
 ## Two counts and a law {#sec:zed-two-counts}
 
 ::: informal (In this book we say)
-The *mass number* $A$ is the number of protons and neutrons together. It is a count, so it is a whole number and has no unit. It is not the mass, but it comes close to the mass in u. Volume P1 uses the same word and the same sign.
+The *[mass number]{.idx}* $A$ is the number of protons and neutrons together. It is a count, so it is a whole number and has no unit. It is not the mass, but it comes close to the mass in u. Volume P1 uses the same word and the same sign.
 :::
 
 ::: law law:zed-count (Count an atom) {lean="none: two sums that follow from what the words mean"}
@@ -88,7 +88,7 @@ The nucleus of a gold atom, sorted into rows. In the real nucleus the particles 
 
 ## Three numbers around one sign {#sec:zed-read-a-symbol}
 
-The **symbol of an atom** can carry all this. @fig:zed-read-a-symbol takes one apart. The mass number stands up on the left. The atomic number stands below it. The charge stands up on the right, and nobody writes a zero there.
+The **symbol of an atom** can carry all this. @fig:zed-read-a-symbol takes one apart. The mass number stands up on the left. The proton number stands below it. The charge stands up on the right, and nobody writes a zero there.
 
 ::: figure fig:zed-read-a-symbol {fig=s13-03-read-a-symbol width=1}
 A symbol with all its numbers. N has no place in it. You find it as 35 − 17.

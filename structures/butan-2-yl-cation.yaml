@@ -1,0 +1,13 @@
+id: butan-2-yl-cation
+name: butan-2-yl cation
+formula: C4H9
+charge: 1
+smiles: "C[CH+]CC"
+open: [2]
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.299, -0.25]
+    - [-0.433, 0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]

@@ -130,7 +130,7 @@ In (b) both bonds get longer together, and the carbon rests. In (c) the carbon g
 1. The sum of the diagonal is $-(k_\mathrm{f} + k_\mathrm{r})$, and the determinant is $k_\mathrm{f}k_\mathrm{r} - k_\mathrm{r}k_\mathrm{f} = 0$. If the product is zero, one eigenvalue is zero, and the other one is the sum.
 2. For 0 the first row says $k_\mathrm{f}[\mathrm{A}] = k_\mathrm{r}[\mathrm{B}]$: as much goes there as comes back. This is equilibrium, and the arrow is $(k_\mathrm{r}, k_\mathrm{f})$. For the other eigenvalue the first row gives [A] + [B] = 0. So the arrow is (1, −1). It is no flask. It says how much too much A there is, and how much too little B.
 3. Every start is the mixture at rest plus some multiple of (1, −1). Only this second part changes, and it has the factor $\mathrm{e}^{-(k_\mathrm{f} + k_\mathrm{r})t}$. The way back does not speed up the way there. It makes the *goal* nearer: with a fast way back less B is needed until both ways are equal. And the surplus is used up by both arrows at once.
-4. The arrow at rest is (3, 2), so 40 % is B. The surplus has the constant 0.050 per minute, and $\ln 2/0.050 = 13.9$ minutes. With only $k_\mathrm{f}$ you would get 35 minutes. The glucose of @sec:eig-parts has 0.024 per minute for both ways together, and a half-life of 29 minutes.
+4. The arrow at rest is (3, 2), so 40 % is B. The surplus has the constant 0.050 per minute, and $\ln 2/0.050 = 13.9$ minutes. With only $k_\mathrm{f}$ you would get 35 minutes. The glucose of @sec:eig-parts has 0.025 per minute for both ways together, and a half-life of 28 minutes.
 :::
 
 ::: answer exr:eig-three-places

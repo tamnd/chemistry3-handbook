@@ -972,6 +972,7 @@
 - id: degree-of-unsaturation
   term:
     en: degree of unsaturation
+    vi: độ bất bão hoà
   forms:
     en: [degrees of unsaturation]
   home: F4/05-skeletons/05-count-before-you-draw

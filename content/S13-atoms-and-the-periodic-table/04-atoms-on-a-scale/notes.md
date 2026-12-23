@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 The story of neon in this chapter follows the book that F. W. Aston wrote in 1922 [@aston1922]. He tells it as one who was there. J. J. Thomson saw the second line in 1912, and it took until 1919 before a better machine settled the case.
 
-The word "isotope" is older than the proof with neon. It comes from the study of radioactive substances, where chemists had found atoms with the same chemistry and different masses. The two kinds of lead belong to that story. Stefanie Horovitz did the weighing in Vienna [@raynercanham2000].
+The word "isotope" is older than the proof with neon. It comes from the study of radioactive substances, where chemists had found atoms with the same chemistry and different masses. The two kinds of lead belong to that story. In 1914 two laboratories weighed lead from uranium ores at almost the same time. Theodore Richards worked at Harvard. Otto Hönigschmid, who had studied there, worked with Stefanie Horovitz. Five years later Richards told the story himself. By then the purest lead of this kind had given 206.08 [@richards1919].
 :::
 
 ## Another unit

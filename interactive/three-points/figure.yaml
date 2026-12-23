@@ -1,0 +1,60 @@
+# E1, chapter 11. The points of a screen from near, and the colour that the eye makes of them from far. The still picture is
+# figs/E1/e1-11-points-that-glow.py. The steps are steps of the number that a program sends to the screen, not of the light.
+inputs:
+  - key: r
+    label: {en: "Red, from 0 to 4", vi: "Đỏ, từ 0 đến 4"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+  - key: g
+    label: {en: "Green, from 0 to 4", vi: "Lục, từ 0 đến 4"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+  - key: b
+    label: {en: "Blue, from 0 to 4", vi: "Lam, từ 0 đến 4"}
+    min: 0
+    max: 4
+    step: 1
+    start: 4
+readout:
+  - key: kinds
+    label: {en: "Kinds of points that shine", vi: "Số loại điểm đang sáng"}
+    digits: 0
+say:
+  white:
+    en: "White: all three shine with full light. Predict: which one must go dark so that the patch turns yellow?"
+    vi: "Trắng: cả ba cùng sáng hết mức. Hãy đoán: phải tắt màu nào để ô chuyển sang vàng?"
+  grey:
+    en: "Grey is white with less light. All three points are on, each as strong as the others."
+    vi: "Xám là trắng với ít ánh sáng hơn. Cả ba điểm đều sáng, mạnh như nhau."
+  black:
+    en: "Black is no light at all. On a screen whose points glow by themselves, this place needs no energy."
+    vi: "Đen là không có ánh sáng. Trên màn hình có điểm tự phát sáng, chỗ này không tốn năng lượng."
+  one:
+    en: "Only one kind of point shines. From near and from far you see the same colour."
+    vi: "Chỉ một màu. Nhìn gần hay nhìn xa đều như nhau."
+  yellow:
+    en: "Yellow, and no yellow point anywhere. Red and green together give your eye the same message as a yellow light."
+    vi: "Màu vàng, nhưng không có điểm nào màu vàng. Đỏ và lục cùng nhau báo cho mắt giống như ánh sáng vàng."
+  two:
+    en: "Two kinds of points shine. From far the eye makes one new colour of them."
+    vi: "Hai loại điểm đang sáng. Nhìn từ xa, mắt gộp chúng thành một màu mới."
+  mixed:
+    en: "All three shine, but not equally. The strongest ones give the tint, and the rest makes it paler."
+    vi: "Cả ba đều sáng nhưng không đều. Màu mạnh nhất quyết định sắc, phần còn lại làm màu nhạt đi."
+checks:
+  - in: {r: 4, g: 4, b: 4}
+    out: {kinds: 3, say: white}
+  - in: {r: 4, g: 4, b: 0}
+    out: {kinds: 2, say: yellow}
+  - in: {r: 0, g: 0, b: 0}
+    out: {kinds: 0, say: black}
+  - in: {r: 2, g: 2, b: 2}
+    out: {kinds: 3, say: grey}
+  - in: {r: 0, g: 4, b: 4}
+    out: {kinds: 2, say: two}
+  - in: {r: 4, g: 1, b: 1}
+    out: {kinds: 3, say: mixed}
