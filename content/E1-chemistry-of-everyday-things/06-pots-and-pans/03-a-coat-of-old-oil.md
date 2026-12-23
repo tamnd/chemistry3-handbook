@@ -22,7 +22,11 @@ An artist who paints with linseed oil has to wait for days until the picture is 
 Left, three chains of an oil, each with two double bonds. Oxygen comes in from the air. Right, the same chains after it, tied together by three sorts of bridges. Each corner of a line is a carbon atom, and red marks oxygen.
 :::
 
-In an oven the same thing takes an hour. When a cook *seasons* a pan, a thin film of oil is rubbed on the clean iron, and the pan lies upside down in the oven for one hour at about 230 °C. Two or three such layers make a coat [@okeefe2024]. Which oil is good for it? One with many double bonds, such as the oil of soybeans or of flax, which is linseed oil by another name. Coconut oil has few of them, and it does not work as well [@okeefe2024].
+In an oven the same thing takes an hour. When a cook *seasons* a pan, a thin film of oil is rubbed on the clean iron, and the pan lies upside down in the oven for one hour at about 230 °C. Two or three such layers make a coat [@okeefe2024]. This is work for an adult with a window open, because hot oil smokes, and a pan with a nonstick coating never goes through it, for the reason in @sec:pan-empty-clock. Which oil is good for it? One with many double bonds, such as the oil of soybeans or of flax. Coconut oil has few of them, and it does not work as well [@okeefe2024].
+
+The oil for a pan comes from the food shop. The painter's linseed oil is pressed from flax too, but the oil that is sold for paint or for wood never goes on a pan, because it can contain other substances that are not for food.
+
+And there is the cloth. An oil that takes up oxygen gives off heat, and in a heap of oily cloths or paper towels this heat cannot get out. Such a heap can catch fire by itself, as @sec:air-heap tells. So a cloth with such an oil never lies in a heap or in a bin with other waste. It is spread flat outdoors until it is dry and hard, and then it can be thrown away [@woolington2018].
 
 ::: example ex:pan-oil-film (Half a millilitre)
 A cook rubs half a millilitre of oil on the floor of a pan. The floor is 24 cm wide. How thick is the film?
@@ -61,7 +65,7 @@ Left: iron that went into tomato soup in an iron pot with a hardened surface. Ri
 
 Look at the right side as well. The pot of stainless steel gave iron too, less than half as much as the pot of cast iron, but not nothing. Its skin is slow in an acid, and it is not a wall.
 
-Does this harm anybody? Iron is a part of food, and the body needs some. The food scientist from Virginia sees two dangers in a pan of cast iron, and neither is in the soup. The pan is heavy enough to break a glass stove when it falls, and it stays hot for so long that people burn their hands on it [@okeefe2024]. But the acid also attacks the coat, and it has the more time for it the longer a sauce simmers. A quick dish with a little lemon does no harm. For the long sauce, a pot with enamel or of stainless steel is the better choice.
+Does this harm anybody? Iron is a part of food, and the body needs some. A person whose body stores too much iron asks the doctor about such a pot. The food scientist from Virginia sees two dangers in a pan of cast iron, and neither is in the soup. The pan is heavy enough to break a glass stove when it falls, and it stays hot for so long that people burn their hands on it [@okeefe2024]. But the acid also attacks the coat, and it has the more time for it the longer a sauce simmers. A quick dish with a little lemon does no harm. For the long sauce, a pot with enamel or of stainless steel is the better choice.
 
 ::: check chk:a-coat-of-old-oil
 1. We say of an oil painting and of wet washing that they dry. What is the difference?

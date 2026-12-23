@@ -12,7 +12,7 @@ COAT, WOOD = "#3F4650", "#B4824A"
 
 @figure("e1-06-rules-for-a-coated-pan", size=(FULL, 2.1), kind="drawing",
         alt="Four small pictures of a coated pan. First a pan with an egg in it over a flame: food goes in first, because it holds the heat down. "
-            "Second a pan over a small flame: low or medium heat, because the coating breaks down above 260 degrees. Third a wooden spoon in the pan: no "
+            "Second a pan with an egg in it over a small flame: low or medium heat, because the coating breaks down above 260 degrees. Third a wooden spoon in the pan: no "
             "metal, because it cuts the coating. Fourth a pan whose coating peels: replace it, because it gives off more fumes when it gets too hot.")
 def rules(c):
     page(c, FULL, 2.1)
@@ -23,6 +23,7 @@ def rules(c):
         if k < 3:
             c.segment((x + 0.1, y + 0.19), (x + 1.6, y + 0.19), color=COAT, width=2.6, layer=MARK)
     egg(c, 1.3, y + 0.21, 1.2, 0.3)
+    egg(c, 4.7, y + 0.21, 1.2, 0.3)
     flame(c, 1.3, y - 0.8, 0.45)
     flame(c, 4.7, y - 0.5, 0.25)
     c.text((5.0, y - 0.35), "low", pos="right", gap=0)

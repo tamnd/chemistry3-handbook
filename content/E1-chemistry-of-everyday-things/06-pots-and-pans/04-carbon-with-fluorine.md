@@ -66,7 +66,7 @@ Where is the limit? Two authorities give two numbers. The National Capital Poiso
 A ladder of temperatures for a coated pan. With food in it, a pan stays on the lower steps. An empty pan climbs past all of them.
 :::
 
-Why is the empty pan the dangerous one? As long as there is water in the pan, the heat goes into steam, and the floor stays not far above 100 °C. An egg, a sauce and a piece of fish are mostly water. They hold the temperature down. In an empty pan the heat has only the metal to go into. Oil has no such brake: a pan with only oil in it goes on getting hotter, and the oil begins to smoke.
+Why is the empty pan the dangerous one? As long as there is water in the pan, the heat goes into steam, and the floor stays not far above 100 °C. An egg, a sauce and a piece of fish are mostly water. They hold the temperature down. In an empty pan the heat has only the metal to go into. Oil has no such brake: a pan with only oil in it goes on getting hotter, the oil begins to smoke, and in the end it burns. @sec:pan-hot-first says what to do then, and that water is never the answer.
 
 ::: example ex:pan-empty (The clock of an empty pan)
 An aluminium pan has 0.8 kg. How long does it take from 20 °C to 260 °C, if the stove gives 1 kW to the metal? And with 2 kW?
@@ -76,7 +76,7 @@ $$ \qty{0.8}{kg} \times \qty{0.958}{kJ/(kg.K)} \times \qty{240}{K} = \qty{184}{k
 
 A kilowatt is a kilojoule in each second. At 1 kW this takes 184 s, about three minutes. At 2 kW it takes 92 s, a minute and a half.
 
-A real pan loses some of its heat to the air. With a fair value for this loss the times become 207 s and 97 s. That is no comfort: a phone call is longer.
+A real pan loses some of its heat to the air. With a fair value for this loss the times become 207 s and 97 s. That is no comfort: a phone call is longer. This is a sum on paper. Nobody tests it on a stove, because the fumes at its end are the harm that it warns of.
 :::
 
 @fig:pan-clock shows the curves. You can move the mass, the power and the water, and see how the clock changes.
@@ -93,7 +93,7 @@ For birds the same air can be deadly. In an experiment of 1982, small parrots br
 If a coated pan was forgotten on the heat: what to do, from left to right.
 :::
 
-If it happened, do this. Turn off the heat and leave the pan where it is. Open the windows. Then everybody goes out of the kitchen, the animals too. If somebody gets a fever, shivers, a tight chest or a cough in the hours after it, call the poison centre of your country or a doctor, and say that a coated pan was overheated. If somebody has trouble breathing, call the emergency number at once. The pan has had its day, and when it is cold it goes into the waste.
+If it happened, do this. Turn off the heat and leave the pan where it is. Open the windows. A bird goes out first, because it is in the greatest danger, and everybody else follows at once. Nobody goes back before the kitchen is full of fresh air. If somebody gets a fever, shivers, a tight chest or a cough in the hours after it, call the poison centre of your country or a doctor, and say that a coated pan was overheated. If somebody has trouble breathing, call the emergency number at once. We advise you not to use that pan again: when it is cold, it goes into the waste.
 
 ## Made with it, or made of it? {#sec:pan-made-with}
 
