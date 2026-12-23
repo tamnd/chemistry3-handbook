@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="240.54pt" viewBox="0 0 378.1 240.54">
 <!-- figure a1-04-far-and-near-constants from figs/A1/a1-04-far-and-near-constants.py, function two; fig:spc-far-near -->
-<metadata id="m3-figure">{"name": "a1-04-far-and-near-constants", "source": "figs/A1/a1-04-far-and-near-constants.py", "function": "two", "labels": ["fig:spc-far-near"], "sha256": "2f2cd7a293406c75c394b4aa48b987eb7c39ea96460d6b9bc19ddb62ef3cb0a0", "kind": "graph", "alt": "Two graphs of the shares against the pH from 0 to 14. For phosphoric acid each of the four forms has a wide plain at the top, with a bracket. For citric acid only the first and the last form reach 90 percent; the two in the middle are hills of 77 percent close together."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-far-and-near-constants", "source": "figs/A1/a1-04-far-and-near-constants.py", "function": "two", "labels": ["fig:spc-far-near"], "sha256": "4f2001fbd5964634c42cc3889137975b3f225b285f381f359d65cdb7b3b53caa", "kind": "graph", "alt": "Two graphs of the shares against the pH from 0 to 14. For phosphoric acid each of the four forms has a wide plain at the top, with a bracket. For citric acid only the first and the last form reach 90 percent; the two in the middle are hills of 77 percent close together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
