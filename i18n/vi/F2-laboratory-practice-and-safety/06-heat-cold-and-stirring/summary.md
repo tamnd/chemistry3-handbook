@@ -19,7 +19,7 @@ Năm câu hỏi trước khi bật bếp.
 - *Thanh khuấy.* Hãy nhìn thanh khuấy, đừng nhìn núm của nó. Nó quay trước, rồi mới bật nhiệt. Lúc kết thúc thì tắt nhiệt trước.
 - *Hồi lưu.* Hơi thành chất lỏng trở lại trên một bức thành lạnh rồi chảy về. Nước vào ở nhánh dưới, đầu trên để hở, và vòng ngưng ở một phần ba dưới cùng.
 - *Đường nằm ngang.* Chất lỏng đang sôi và nước đá đang tan tự giữ nhiệt độ của mình. Suốt thời gian đó nhiệt vẫn chảy.
-- *Lạnh.* Đá có nước thì chạm vào bình ở khắp nơi. Đá khô và nitrogen lỏng có thể làm bàn tay bị thương, và khí của chúng chiếm chỗ của không khí.
+- *Lạnh.* Đá có nước thì chạm vào bình ở khắp nơi. Đá khô và nitơ lỏng có thể làm bàn tay bị thương, và khí của chúng chiếm chỗ của không khí.
 - *Chất phản ứng đang chờ.* Nhiệt kế yên lặng thì có hai cách giải thích. Trước khi cho phần tiếp theo, nhà hoá học tìm cho ra đó là cách nào.
 - *Kích cỡ.* Nhiệt tăng theo thể tích, còn lối ra tăng theo bề mặt. Vì vậy bình lớn hơn cần nhiều thời gian hơn.
 - *Đường lui.* Bình treo trong một cái kẹp, và bể hạ xuống được. Người ta lắp phần này trước tiên.
@@ -42,7 +42,7 @@ Năm câu hỏi trước khi bật bếp.
 | để làm bay hơi một gam nước ở 100 °C | 2257 J |
 | bình đầy đến đâu trước khi đun | nhiều nhất là một nửa |
 | vòng ngưng nên đứng ở đâu | ở một phần ba dưới cùng |
-| đá khô, nitrogen lỏng | −78,5 °C, −196 °C |
+| đá khô, nitơ lỏng | −78,5 °C, −196 °C |
 | bề mặt tính cho mỗi lít khi kích cỡ gấp mười | bằng 0,46 lúc trước |
 
 ## Kí hiệu

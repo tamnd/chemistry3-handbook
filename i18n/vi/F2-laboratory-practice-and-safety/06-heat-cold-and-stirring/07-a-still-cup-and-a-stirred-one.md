@@ -62,10 +62,10 @@ Hãy đọc phần này trước.
 **Lượt 1, đứng yên, đo ở trên.**
 
 1. Người lớn rót 150 mL nước 45 °C vào cốc. Ghi nhiệt độ lại.
-2. Đặt cốc vào bát. Đây là lúc số không.
+2. Đặt cốc vào bát. Đây là phút 0.
 3. Giữ mũi nhiệt kế ở dưới mặt nước khoảng 1 cm, ở giữa cốc. Cứ 30 giây đọc một lần, trong 6 phút. Nếu sau 6 phút vẫn còn trên 20 °C thì đọc tiếp mỗi phút một lần cho đến khi xuống đó. Đừng di chuyển mũi nhiệt kế và đừng chạm vào bát.
 
-**Lượt 2, đứng yên, đo ở đáy.** Làm như thế với nước ấm mới, cùng nhiệt độ. Bây giờ mũi nhiệt kế ở phía trên đáy cốc một chút, và được đưa vào trước lúc số không.
+**Lượt 2, đứng yên, đo ở đáy.** Làm như thế với nước ấm mới, cùng nhiệt độ. Bây giờ mũi nhiệt kế ở phía trên đáy cốc một chút, và được đưa vào trước phút 0.
 
 **Lượt 3, có khuấy.** Làm như thế một lần nữa. Lần này cái thìa quay chậm, mỗi giây một vòng, suốt cả 6 phút. Mũi nhiệt kế ở đâu cũng được. Hãy thử xem.
 
