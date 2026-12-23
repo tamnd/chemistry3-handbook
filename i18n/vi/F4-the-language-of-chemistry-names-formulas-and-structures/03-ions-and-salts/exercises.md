@@ -43,7 +43,7 @@ Vẽ ba đơn vị công thức của calcium chloride thành một mẩu nhỏ 
 :::
 
 ::: exercise exr:sal-five-molecules {level=1 kind=computation}
-Viết công thức và tên của mỗi phân tử trong @fig:sal-problem-molecules. Trong năm công thức có một công thức chia được. Bạn có chia không?
+Viết công thức và tên của mỗi phân tử trong @fig:sal-problem-molecules. Trong năm công thức có một công thức rút gọn được. Bạn có rút gọn không?
 :::
 
 ::: figure fig:sal-problem-molecules {fig=f4-03-problem-five-molecules width=1}
@@ -93,7 +93,7 @@ Dùng cho @exr:sal-count-a-cell. Các ion được vẽ nhỏ lại để bạn 
 :::
 
 ::: exercise exr:sal-spinach {level=2 kind=data}
-Rau bina nổi tiếng là nhiều sắt. Bộ Nông nghiệp Hoa Kì có hai con số cho 100 g rau bina sống. Bảng cũ ghi 2,71 mg. Bảng mới ghi 1,05 mg, là trung bình của tám mẫu nằm giữa 0,63 và 1,62 mg [@usdafdc2025].
+Rau bina (cải bó xôi) nổi tiếng là nhiều sắt. Bộ Nông nghiệp Hoa Kì có hai con số cho 100 g rau bina sống. Bảng cũ ghi 2,71 mg. Bảng mới ghi 1,05 mg, là trung bình của tám mẫu nằm giữa 0,63 và 1,62 mg [@usdafdc2025].
 
 Cần bao nhiêu gam rau bina sống để có lượng sắt bằng viên thuốc ở đầu chương, với 65 mg sắt? Hãy tính cho giá trị trung bình mới và cho hai đầu của khoảng ấy. Hai cái bảng cho bạn biết gì về câu "rau bina có 2,7 mg sắt"?
 :::
@@ -119,9 +119,9 @@ Một muối của hai ion có thể có công thức $\ce{X2Y5}$ không? Tìm m
 :::
 
 ::: exercise exr:sal-missing-iron {level=3 kind=data}
-Ở @sec:sal-not-whole bạn đã gặp những tinh thể từ $\mathrm{Fe_{0{,}911}O}$ đến $\mathrm{Fe_{0{,}944}O}$ [@jette1933]. Mọi sắt trong đó đều là $\ce{Fe^2+}$ hoặc $\ce{Fe^3+}$.
+Ở @sec:sal-not-whole bạn đã gặp những tinh thể từ $\mathrm{Fe_{0{,}911}O}$ đến $\mathrm{Fe_{0{,}944}O}$ [@jette1933]. Mọi ion sắt trong đó đều là $\ce{Fe^2+}$ hoặc $\ce{Fe^3+}$.
 
-1. Trong mỗi tinh thể ấy, phần sắt nào là $\ce{Fe^3+}$?
+1. Trong mỗi tinh thể ấy, bao nhiêu phần của sắt là $\ce{Fe^3+}$?
 2. Viết $\mathrm{Fe}_y\mathrm{O}$, và tìm phần ấy dưới dạng công thức theo $y$. Với $y$ nào thì phần ấy bằng 0, và với $y$ nào thì bằng 1? Bạn có biết hai oxide này không?
 3. Magnetite có $y$ bằng bao nhiêu, và công thức của bạn có cho đúng phần sắt ấy không?
 :::

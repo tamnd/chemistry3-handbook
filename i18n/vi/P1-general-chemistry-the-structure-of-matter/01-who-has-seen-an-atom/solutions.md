@@ -116,7 +116,7 @@ Một tháng có $30 \times 86\,400 = 2{,}59\times10^6$ s. Vậy mỗi giây mó
 ::: solution exr:ato-iron-oxides
 $38{,}20/28{,}65 = 1{,}333 = \frac43$ và $42{,}97/28{,}65 = 1{,}500 = \frac32$. Với sáu nguyên tử sắt có 6, 8 và 9 nguyên tử oxygen. Vậy X là $\ce{FeO}$, Y là $\ce{Fe6O8}$, viết gọn là $\ce{Fe3O4}$, còn Z là $\ce{Fe6O9}$, tức $\ce{Fe2O3}$.
 
-Berzelius nghĩ rằng trong mỗi oxide chỉ có *một* nguyên tử sắt. Khi đó oxygen phải tăng từng nguyên tử một, 1 rồi 2 rồi 3, và nửa nguyên tử là chuyện vô nghĩa. Vì thế ông chờ đợi một oxide chưa biết, chứa ít oxygen hơn X. Có một lối ra đơn giản hơn. Hai nguyên tử sắt có thể đi với hai nguyên tử oxygen hoặc ba. Định luật cho phép mọi số nguyên nhỏ, như @eq:ato-whole-atoms nói, chứ không chỉ các bội của số đầu tiên.
+Berzelius nghĩ rằng trong mỗi oxide chỉ có *một* nguyên tử sắt. Khi đó oxygen phải tăng từng nguyên tử một, 1 rồi 2 rồi 3, và nửa nguyên tử là chuyện vô nghĩa. Vì thế ông cho rằng phải còn một oxide chưa ai biết, chứa ít oxygen hơn X. Có một lối ra đơn giản hơn. Hai nguyên tử sắt có thể đi với hai nguyên tử oxygen hoặc ba. Định luật cho phép mọi số nguyên nhỏ, như @eq:ato-whole-atoms nói, chứ không chỉ các bội của số đầu tiên.
 
 Nếu dãy là 4, 5, 6 thì Y có $28{,}65 \times \frac54 = 35{,}8$ g. Con số 37,8 của Gay-Lussac chỉ thấp hơn con số 38,2 ngày nay một phần trăm, và cách xa 35,8. Phép phân tích tốt. Cái dở là lời đoán về các số nguyên. Hãy để ý $\frac54$ và $\frac43$ gần nhau đến thế nào: các số nguyên càng lớn thì cân càng phải tốt. Oxide đen X có thật là một trong các chất rắn của @rem:ato-small-numbers. Nó thiếu một ít sắt, nên không ai cân ra đúng 28,65.
 :::
@@ -126,7 +126,7 @@ Khoảng 1,6 triệu. Hàng dấu chấm dài chừng 640 m.
 :::
 
 ::: solution exr:ato-full-stop
-Chúng tôi lấy 0,4 mm cho dấu chấm và 0,25 nm cho một nguyên tử, như trong @ex:ato-copper. Vậy bề ngang dấu chấm có $0{,}4\times10^{-3}/(0{,}25\times10^{-9}) = 1{,}6\times10^6$ nguyên tử. Hàng có chừng ấy dấu chấm, mỗi dấu rộng 0,4 mm: $1{,}6\times10^6 \times 0{,}4$ mm $= 640$ m. Phải ra đến phố. Nếu bạn đo được 0,5 mm, bạn sẽ có 2 triệu nguyên tử và một kilômét. Bề ngang dấu chấm được dùng hai lần, nên thay đổi nó một chút cũng đáng kể.
+Chúng tôi lấy 0,4 mm cho dấu chấm và 0,25 nm cho một nguyên tử, như trong @ex:ato-copper. Vậy bề ngang dấu chấm có $0{,}4\times10^{-3}/(0{,}25\times10^{-9}) = 1{,}6\times10^6$ nguyên tử. Hàng có chừng ấy dấu chấm, mỗi dấu rộng 0,4 mm: $1{,}6\times10^6 \times 0{,}4$ mm $= 640$ m. Phải ra đến phố. Nếu bạn đo được 0,5 mm, bạn sẽ có 2 triệu nguyên tử và một kilômét. Bề ngang dấu chấm được dùng hai lần, nên nó chỉ đổi một chút là kết quả đã khác nhiều.
 :::
 
 ::: answer exr:ato-dust
@@ -194,7 +194,7 @@ Mỗi đốm có diện tích $0{,}246 \times 0{,}246 \times \frac{\sqrt3}{2} = 
 :::
 
 ::: solution exr:ato-thirteen
-Tổng là 857,6, chia cho 13 được 66,0. Căn bậc hai của trung bình bình phương các khoảng cách là 4,5, với 12 ở chỗ của 13. Nếu chỉ có ngẫu nhiên tác động, trung bình lệch chừng $4{,}5/\sqrt{13} = 1{,}2$. Vậy mà nó cao hơn 60,2 tới 5,8. Mười một trong mười ba giá trị nằm trên giá trị ngày nay, hai giá trị còn lại ở sát nó.
+Tổng là 857,6, chia cho 13 được 66,0. Căn bậc hai của trung bình bình phương các khoảng cách là 4,5; ở đây tổng các bình phương được chia cho 12, không phải 13. Nếu chỉ có ngẫu nhiên tác động, trung bình lệch chừng $4{,}5/\sqrt{13} = 1{,}2$. Vậy mà nó cao hơn 60,2 tới 5,8. Mười một trong mười ba giá trị nằm trên giá trị ngày nay, hai giá trị còn lại ở sát nó.
 
 Vậy có cái gì đó đã đẩy phần lớn các giá trị về cùng một phía. Các cách khác nhau nhưng không tách rời nhau hẳn: chúng dùng chung một số hằng số và thói quen, và cách nào cũng có chỗ yếu riêng. Thêm một trăm giá trị cùng loại sẽ cho trung bình gần 66 với độ lệch nhỏ hơn, và làm ta tin hơn vào một chữ số sai.
 

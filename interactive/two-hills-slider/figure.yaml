@@ -1,0 +1,50 @@
+# O1, chapter 7. One valley with two passes: the difference of the heights and the temperature give the shares, with
+# ratio = exp(difference/RT). The still picture is figs/O1/o1-07-ratio-from-two-hills.py.
+inputs:
+  - key: d
+    label: {en: "How much lower the left pass is", vi: "Đèo bên trái thấp hơn bao nhiêu"}
+    unit: "kJ/mol"
+    min: -10
+    max: 20
+    step: 0.1
+    start: 5.7
+  - key: c
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: -80
+    max: 200
+    step: 5
+    start: 25
+readout:
+  - key: ratio
+    label: {en: "Molecules to the left for one to the right", vi: "Số phân tử sang trái ứng với một phân tử sang phải"}
+    digits: 1
+  - key: share
+    label: {en: "Share of B, percent", vi: "Phần trăm B"}
+    digits: 1
+say:
+  same:
+    en: "Two passes of the same height share the molecules evenly."
+    vi: "Hai đèo cao bằng nhau chia đều các phân tử."
+  both:
+    en: "Two products in one flask, and both can be seen."
+    vi: "Hai sản phẩm trong một bình, và thấy được cả hai."
+  main:
+    en: "One main product with some of the other. Make it colder and the lower pass takes more."
+    vi: "Một sản phẩm chính và một ít sản phẩm kia. Hạ nhiệt độ thì đèo thấp hơn nhận nhiều hơn."
+  only:
+    en: "Fewer than one in a hundred goes over the higher pass."
+    vi: "Chưa đến một phần trăm số phân tử đi qua đèo cao hơn."
+# By hand with RT = 2.47896 kJ/mol at 25 °C: exp(5.7/2.47896) = 9.97, a share of 9.97/10.97 = 90.88 %. At -80 °C, RT = 1.60594 and
+# exp(5.7/1.60594) = 34.79, a share of 97.21 %. exp(20/2.47896) = 3191.
+checks:
+  - in: {d: 5.7, c: 25}
+    out: {ratio: 9.9677421713, share: 90.8823531372, say: main}
+  - in: {d: 0, c: 25}
+    out: {ratio: 1, share: 50, say: same}
+  - in: {d: 5.7, c: -80}
+    out: {ratio: 34.7898804618, share: 97.2059141101, say: main}
+  - in: {d: 2, c: 25}
+    out: {ratio: 2.24070581205, share: 69.1425245611, say: both}
+  - in: {d: 20, c: 25}
+    out: {share: 99.9686660252, say: only}

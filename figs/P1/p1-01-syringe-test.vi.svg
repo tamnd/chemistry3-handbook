@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.2pt" height="125.46pt" viewBox="0 0 372.2 125.46">
 <!-- figure p1-01-syringe-test from figs/P1/p1-01-syringe-test.py, function syringe_test; fig:ato-syringe-test -->
-<metadata id="m3-figure">{"name": "p1-01-syringe-test", "source": "figs/P1/p1-01-syringe-test.py", "function": "syringe_test", "labels": ["fig:ato-syringe-test"], "sha256": "68569773727ef6e66800bdbd815f6806e95cab6713e43aaae2f91924bc249735", "kind": "particles", "sidecar": "fd0b67f3bd4d45855d133210dd2305d1c05545ddbb3d749103a0d08194345350", "alt": "Four closed syringes. Above, air: fourteen dots far apart fill the barrel, and after a push the same fourteen dots are in half the length. Below, water: the dots touch each other, and after the same push the piston is where it was."}</metadata>
+<metadata id="m3-figure">{"name": "p1-01-syringe-test", "source": "figs/P1/p1-01-syringe-test.py", "function": "syringe_test", "labels": ["fig:ato-syringe-test"], "sha256": "68569773727ef6e66800bdbd815f6806e95cab6713e43aaae2f91924bc249735", "kind": "particles", "sidecar": "72e724314b9d4f4919980846b8d6fb8fecfca3d16241041be836e79ce192e9a3", "alt": "Four closed syringes. Above, air: fourteen dots far apart fill the barrel, and after a push the same fourteen dots are in half the length. Below, water: the dots touch each other, and after the same push the piston is where it was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

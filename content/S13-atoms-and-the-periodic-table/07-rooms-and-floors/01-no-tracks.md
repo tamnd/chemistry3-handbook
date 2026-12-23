@@ -39,7 +39,7 @@ No dot of the first run has a partner in the second one. You can never say where
 @fig:roo-three-views-hydrogen-atom puts this cloud beside the things that you know already. You will learn to read the signs at the right in the next sections.
 
 ::: figure fig:roo-three-views-hydrogen-atom {fig=s13-07-three-views-hydrogen-atom width=1}
-Hydrogen in three views. The glow is the red light of Chapter 5. The cloud is one electron, looked at many times. The nucleus is drawn far too large.
+Hydrogen in three views. The pink glow is the light of Chapter 5. The cloud is one electron, looked at many times. The nucleus is drawn far too large.
 :::
 
 ## A cloud has no edge {#sec:roo-no-edge}

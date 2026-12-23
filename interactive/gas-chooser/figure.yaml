@@ -1,0 +1,43 @@
+# E1, chapter 7. The gas of baking soda with cream of tartar at 25 °C and 1 atm, and what is left over when the smaller number is used up.
+# Only the mixing is counted, not the oven. The still picture is figs/E1/e1-07-gas-chooser.py, with 5 g of baking soda.
+inputs:
+  - key: soda
+    label: {en: "Baking soda, g", vi: "Baking soda, g"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 5
+  - key: acid
+    label: {en: "Cream of tartar, g", vi: "Cream of tartar, g"}
+    min: 0
+    max: 25
+    step: 0.1
+    start: 11.2
+readout:
+  - key: gas
+    label: {en: "Gas, L", vi: "Khí, L"}
+    digits: 2
+  - key: sodaleft
+    label: {en: "Baking soda left over, g", vi: "Baking soda còn thừa, g"}
+    digits: 1
+  - key: acidleft
+    label: {en: "Cream of tartar left over, g", vi: "Cream of tartar còn thừa, g"}
+    digits: 1
+say:
+  little:
+    en: "Too little acid. More acid gives more gas now, and more baking soda gives none."
+    vi: "Quá ít axit. Lúc này thêm axit thì có thêm khí, còn thêm baking soda thì không."
+  right:
+    en: "You are at the corner: hardly anything is left over. Double both and see what the gas does."
+    vi: "Bạn đang ở góc gãy: hầu như không còn thừa gì. Hãy tăng gấp đôi cả hai và xem lượng khí thay đổi thế nào."
+  much:
+    en: "Too much acid. The gas stays the same, and the cake gets sour."
+    vi: "Quá nhiều axit. Lượng khí không đổi, còn bánh thì chua."
+# By hand: 5 g / 84.007 = 0.05952 mol; times 24.465 = 1.456 L; it needs 0.05952 * 188.177 = 11.200 g. 5 g of acid are 0.02657 mol: 0.650 L, and 5 - 2.232 = 2.768 g are left.
+checks:
+  - in: {soda: 5, acid: 11.2}
+    out: {gas: 1.4561424691, sodaleft: 0.0000350734, acidleft: 0, say: right}
+  - in: {soda: 5, acid: 5}
+    out: {gas: 0.6500636023, sodaleft: 2.7678728006, acidleft: 0, say: little}
+  - in: {soda: 3, acid: 20}
+    out: {gas: 0.8736916101, sodaleft: 0, acidleft: 13.2799528611, say: much}

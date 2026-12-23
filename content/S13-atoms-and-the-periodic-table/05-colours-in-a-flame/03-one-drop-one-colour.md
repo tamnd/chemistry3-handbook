@@ -26,9 +26,9 @@ What does the energy turn into when an electron drops? Into light, and then alwa
 Two steps of a sodium atom. The electron drops, and the packet has the energy between the two steps. This picture is wrong about the size: the wave of the packet is more than a thousand times longer than the atom.
 :::
 
-One packet of light is called a *photon*. Its energy depends on the colour and on nothing else. A brighter lamp sends more packets, and not larger ones.
+One packet of light is called a *[photon]{.idx}*. Its energy depends on the colour and on nothing else. A brighter lamp sends more packets, and not larger ones.
 
-For so small a thing we need a small unit. An *electronvolt*, 1 eV, is the energy that one electron gets from a battery of 1 volt. A small battery for a torch has 1.5 volts, so it gives each electron 1.5 eV.
+For so small a thing we need a small unit. An *[electronvolt]{.idx}*, 1 eV, is the energy that one electron gets from a battery of 1 volt. A small battery for a torch has 1.5 volts, so it gives each electron 1.5 eV.
 
 Short waves have large packets, and long waves have small ones. The rule is a division.
 
@@ -55,7 +55,7 @@ For lithium, $E = 1240/671 = 1.85$ eV. For mercury, $E = 1240/436 = 2.84$ eV. Th
 @fig:fla-packet-calculator has the rule for all the colours that you see.
 
 ::: figure fig:fla-packet-calculator {fig=s13-05-packet-calculator width=1 interactive=packet-calculator}
-The energy of one packet for each wavelength. The five points are lines from Section 5.2. Which two of them belong to mercury? On the web page you can move the point.
+The energy of one packet for each wavelength. The five points are lines from @sec:light-on-a-ruler. Which two of them belong to mercury? On the web page you can move the point.
 :::
 
 ::: check chk:fla-larger-packet

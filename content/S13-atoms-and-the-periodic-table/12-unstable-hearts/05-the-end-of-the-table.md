@@ -70,7 +70,7 @@ A decay changes a nucleus a little. Two other events change it much more. @fig:d
 Fission and fusion. Uranium-235 can break in many ways, and this is one of them. All balls are counted right, but the nuclei are drawn far too large.
 :::
 
-In *fission* a heavy nucleus breaks into two large parts, and some neutrons fly out. Power stations use the fission of uranium-235. In *fusion* two light nuclei become one. This makes the Sun shine. Both give much more energy than burning, and both obey the two sums. How they work is a story for physics.
+In *[fission]{.idx}* a heavy nucleus breaks into two large parts, and some neutrons fly out. Power stations use the fission of uranium-235. In *[fusion]{.idx}* two light nuclei become one. This makes the Sun shine. Both give much more energy than burning, and both obey the two sums. How they work is a story for physics.
 
 One question of this volume is still open. Is there a box 119? Nobody has seen it yet. When you are older than your parents are now, the answer may stand on the wall of a classroom.
 

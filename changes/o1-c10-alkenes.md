@@ -1,0 +1,1 @@
+- Added: Chapter 10 of volume O1, Alkenes: the cloud of a double bond and who comes to it, heats of hydrogenation, two hills from propene, the bridge of bromine, two ways to an alcohol and eight additions in one table, with 48 figures, four of which move, a paper lab, a lab with data and a page to watch.

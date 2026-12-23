@@ -42,7 +42,7 @@ Không. Người nghe biết calcium có hai điện tích và chloride có mộ
 Tên không nói số 2, và các điện tích trả số ấy lại. Một cái tên có chữ "di" (hai) sẽ không sai, chỉ dài hơn.
 :::
 
-Dù vậy vẫn có người nói "calcium dichloride". Nhà hoá học nào cũng hiểu. Nhưng cái tên ấy ngụ ý rằng có nhiều khả năng, rằng trong lọ bên cạnh có thể là calcium monochloride. Không có cái lọ nào như thế. Ở Mục 3.6 bạn sẽ gặp những chất mà ở đó thật sự có nhiều khả năng, và khi ấy từ chỉ số lượng phải ở lại.
+Dù vậy vẫn có người nói "calcium dichloride". Nhà hoá học nào cũng hiểu. Nhưng cái tên ấy ngụ ý rằng còn có lựa chọn khác, rằng trong lọ bên cạnh có thể là calcium monochloride. Không có cái lọ nào như thế. Ở Mục 3.6 bạn sẽ gặp những chất mà ở đó thật sự có nhiều khả năng, và khi ấy từ chỉ số lượng phải ở lại.
 
 ## Đi rồi quay về {#sec:sal-road}
 

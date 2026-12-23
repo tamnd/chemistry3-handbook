@@ -81,7 +81,7 @@ $$ x_1 = \frac{m_2 - \overline{m}}{m_2 - m_1}. $$ {#eq:nuc-share}
 The masses are $m_1 = \qty{34.96885}{u}$ and $m_2 = \qty{36.96590}{u}$ [@ciaaw2026], and the shares are 0.758 and 0.242.
 
 *Solve.* Put them into @eq:nuc-mean-mass:
-$$ \overline{m} = 0.758 \times m_1 + 0.242 \times m_2 = \qty{35.45}{u}. $$
+$$ \overline{m} = \qty{0.758}{} \times m_1 + \qty{0.242}{} \times m_2 = \qty{35.45}{u}. $$
 
 *Look back.* A quick test: the heavy kind is 2.00 u heavier and has 24 percent of the atoms, so the mean must be $0.24 \times 2.00 = 0.48$ u above the light one. That gives 35.45 u again. The beam in @fig:nuc-weighted-balance does the same with two heaps.
 :::
@@ -117,7 +117,7 @@ The spectrometer cannot tell the two middle rows apart, because they have the sa
 
 ::: example ex:nuc-cl2 (The three lines of Cl₂)
 With $x_1 = 0.758$ and $x_2 = 0.242$ the shares are
-$$ x_1^2 = 0.575, \qquad 2x_1x_2 = 0.367, \qquad x_2^2 = 0.059. $$
+$$ x_1^2 = \qty{0.575}{}, \qquad 2x_1x_2 = \qty{0.367}{}, \qquad x_2^2 = \qty{0.059}{}. $$
 
 *Look back.* The mean of the mass numbers is $70 \times 0.575 + 72 \times 0.367 + 74 \times 0.059 = 71.0$, twice 35.5, as it must be. The printed shares add up to 1.001 because each one is rounded.
 :::

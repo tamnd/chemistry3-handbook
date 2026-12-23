@@ -84,7 +84,7 @@ Forty substances in their groups. Each circle has the number of the table. Three
 
 **Two groups.** There are three. Acetic acid (1) and formic acid (17) are acids that burn. The matrix says "ask" for the first, and the second is like it. Nitric acid (22) is an acid and an oxidizer, and it gets a place of its own. You did not need its codes for that, but they say the same: H272 and H314 stand side by side.
 
-The common list is the least that a label must show, and a maker can add codes. A label of propanoic acid (28) can also have H226. Then it is an acid that burns, and it is judged like acetic acid.
+The common list is the least that a label must show, and a maker can add codes. For propanoic acid (28) it has only H314, but in the reports of companies that PubChem sums up, one in five adds H226 [@pubchempropanoic2026]. With that code it is an acid that burns, and it is judged like acetic acid.
 
 **No group.** Dichloromethane (12) and trichloromethane (37) are liquids with chlorine in them. No code for fire stands on them, and they are neither acids nor bases. For their waste there was a bottle in @sec:was-five, and the store needs a place for them as well. Ethane-1,2-diol (14) is a liquid with no more than H302. Sodium (31) has the flame on its label, like acetone. But its code is H260, and it says that water is the danger, so it does not belong beside anything that is a solution. Sodium hypochlorite (35) is what bleach is made of. It stays apart from each acid, and @sec:was-kitchen said the same for the cupboard at home.
 

@@ -8,7 +8,7 @@ This file gives how Chemistry 3.0 knows that a chapter and a volume are right, s
 
 ### What chb checks today
 
-These checks are in chb 0.1.11.
+These checks are in chb 0.1.12.
 
 | Check | Codes | What it finds |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ These are not in `chb` yet. The check of the data folders is a script of this re
 | The figure bar | A chapter or a page under the bar of its level ([writing.md](writing.md), section 10): a warning until the volume is released, then a fault | v0.3.0 |
 | Data | A data folder without its script, checksums, licence or citation; an extract over 2 MB; two typings that differ; a `fetch.py --check` that fails | in CI |
 
-`scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests, and `chb check` and `chb check --lang vi --no-web` with the version that `EDITION` pins. The figures and the books build on a server (D21).
+`scripts/ci.sh` is the script that CI runs: the roadmap checks, the dash check, the Go tests, and `chb check` and `chb check --lang vi --no-web` with the version that `EDITION` pins. In a pull request `chb check` has the option `--changed-since`: a fault that main has too, in a volume that the pull request does not change, is printed as "already on main" and does not make the pull request red. On main and before a release every fault counts. The figures and the books build on a server (D21).
 
 A machine cannot see whether a chapter is clear, whether a picture misleads, or whether a mechanism is the right one. People and careful second readers do that.
 

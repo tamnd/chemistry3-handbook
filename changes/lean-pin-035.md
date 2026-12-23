@@ -1,0 +1,4 @@
+- Changed: The Lean pin moves to chemistry3-lean v0.3.5.
+- Added: Lean boxes in F1 for the third slope (Section 6.2), the work that no quantity gives (Section 6.3) and the best line (Section 6.5).
+- Added: Lean boxes in F1 for the choices (Section 11.1), the spread of a count and the law for rare events (Section 11.2), the logarithm of a factorial (Section 11.3), the price of energy (Section 11.4) and the bell curve (Section 11.5).
+- Changed: Two derivations of F1 Chapters 6 and 11 say why they have no Lean proof.

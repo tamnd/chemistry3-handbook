@@ -13,7 +13,7 @@ Ba cách gây nhầm. Cách thứ nhất tốn thời gian. Hai cách kia có th
 :::
 
 - *Nhiều tên, một chất.* Mỗi nghề gọi một thứ theo việc mà mình dùng nó. Cái tên ở bên ngoài thứ bột, còn công thức nói bên trong có gì.
-- *Một tên, nhiều chất.* "Soda" có thể chỉ bốn thứ, và một thứ trong đó làm bỏng da. Hãy hỏi công thức, rồi hỏi con số, rồi hỏi người đã đổ vào chai. Nếu không ai biết thì không ai dùng.
+- *Một tên, nhiều chất.* "Soda" có thể chỉ bốn thứ, và một thứ trong đó làm bỏng da. Hãy hỏi công thức, rồi hỏi con số, rồi hỏi người đã đổ chất ấy vào chai. Nếu không ai biết thì không ai dùng.
 - *Cái cân quyết định được.* Khi đủ acid, cùng một khối lượng baking soda và soda giặt cho khối lượng carbon dioxide khác nhau. Thứ bột ít natri hơn cho nhiều khí hơn.
 - *Tên cũ.* Chúng kể về một vị, một vẻ ngoài, một nơi chốn, một hành tinh hay một con người. Vài tên cho bạn một kim loại, nếu bạn biết rằng Mặt Trăng là bạc và Sao Thổ là chì. Không tên nào cho bạn toàn bộ thành phần.
 - *Kế hoạch năm 1787.* Từ thứ nhất lấy từ acid, từ thứ hai lấy từ base, và cái đuôi cho biết bên nào có nhiều oxygen hơn. Vài từ làm nên nhiều tên. Cách này chỉ dùng được khi có người biết thành phần.

@@ -9,7 +9,7 @@ A sodium atom loses one electron. The nucleus is drawn far too large. The rings 
 :::
 
 ::: informal (In this book we say)
-An *ion* is an atom, or a group of atoms, with a charge. It has more electrons than protons, or fewer. Volume S8 meets the ions first, and Chapter 6 of this volume tells what it costs to make one.
+An *[ion]{.idx}* is an atom, or a group of atoms, with a charge. It has more electrons than protons, or fewer. Volume S8 meets the ions first, and Chapter 6 of this volume tells what it costs to make one.
 :::
 
 Do not say that the sodium has "become positive" because it got a plus. It got nothing. It lost a minus. The plus was there before, and now one part of it is not balanced.
@@ -82,6 +82,6 @@ Which two are ions? From left to right the answers are: atom, ion with the charg
 
 ::: check chk:electrons-come-and-go
 1. An ion has 19 protons and 18 electrons. Write its symbol.
-2. How many electrons does $\ce{S^2-}$ have? The atomic number of sulfur is 16.
+2. How many electrons does $\ce{S^2-}$ have? The proton number of sulfur is 16.
 3. "The sodium atom got a plus." Say it better.
 :::

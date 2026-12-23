@@ -1,0 +1,25 @@
+code: S1
+title: What Things Are Made Of
+description: >-
+  Look around you. A spoon, a sock, a window, a wall. Somebody chose what each one is made of, and in this book you find out how to choose well. You feel, bend, wet and squash things, build a raincoat for a teddy bear, and learn why nobody drinks tea from a teapot made of chocolate. For children of six to eight. An adult reads it aloud and finds one line of help on each spread.
+slug: what-things-are-made-of
+level: elementary
+grades: [1, 2]
+budget: 130
+prerequisites: []
+math3: []
+phys3: []
+cas: []
+units: SI
+chapters:
+  - 01-the-chocolate-teapot
+  - 02-what-is-it-made-of
+  - 03-hard-soft-bendy-stretchy
+  - 04-wet-and-dry
+  - 05-see-through-or-not
+  - 06-float-or-sink
+  - 07-sticks-to-a-magnet
+  - 08-squash-bend-twist-stretch
+  - 09-runny-lumpy-powdery
+  - 10-from-the-ground-from-plants-from-animals
+  - 11-used-again

@@ -88,7 +88,7 @@ Say "e to the i theta", and see an arrow of the length 1 at the angle $\theta$. 
 
 You may ask whether we are allowed to write an $\mathrm{i}$ in a power at all. Volume math3:N1, Chapter 15, has the way without pictures: a sum of powers that works for ordinary and for complex numbers alike, and gives the same arrow.
 
-As a by-product you have the slopes of the two waves. The arrow $\mathrm{i}z$ is $-\sin\theta + \mathrm{i}\cos\theta$. So the slope of $\cos\theta$ is $-\sin\theta$, and the slope of $\sin\theta$ is $\cos\theta$.
+As a by-product you have the slopes of the two waves. The arrow $\mathrm{i}z$ is $-\sin\theta + \mathrm{i}\cos\theta$. So the slope of $\cos\theta$ is $-\sin\theta$, and the slope of $\sin\theta$ is $\cos\theta$. Take the slope twice, and $\cos\theta$ comes back with a minus sign. With $\theta = \omega_0 t$ each slope brings one factor $\omega_0$, so the slope of the slope of $\cos\omega_0 t$ is $-\omega_0^2\cos\omega_0 t$. This is the rule of the pendulum in @sec:eig-sum, whatever the size of the swing.
 
 ::: example ex:wav-arrow (Three arrows)
 For $\theta = \pi/3$, which is 60°:
