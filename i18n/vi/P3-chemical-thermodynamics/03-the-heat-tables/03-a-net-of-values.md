@@ -26,14 +26,14 @@ Vậy con số nhỏ ở trên cùng treo vào hai con số lớn. Mà nhiệt c
 Một mảnh của tấm lưới. Mỗi sợi là một lượng nhiệt đo được, tính bằng kJ/mol. Ô có viền nét đứt là giá trị tìm ra nhờ đi vòng. Các giá trị lấy từ [@cox1989; @wagman1968; @jessup1942].
 :::
 
-Hãy lấy ngón tay lần theo một con đường. Ammonia cháy với oxygen thành nitrogen và nước lỏng. Nước lại treo vào hydrogen. Đi dọc hai sợi ấy là bạn có ammonia, chẳng cần nhà máy ammonia nào.
+Hãy lấy ngón tay lần theo một con đường. Ammonia cháy với oxygen thành nitơ và nước lỏng. Nước lại treo vào hydrogen. Đi dọc hai sợi ấy là bạn có ammonia, chẳng cần nhà máy ammonia nào.
 
 ::: example ex:tab-ammonia-by-burning (Ammonia, tìm ra bằng cách đốt nó)
-*Bên trong ranh giới:* ammonia và oxygen trong một bình kín, về sau là nitrogen và nước. *Đi qua ranh giới:* nhiệt.
+*Bên trong ranh giới:* ammonia và oxygen trong một bình kín, về sau là nitơ và nước. *Đi qua ranh giới:* nhiệt.
 
 Giả sử sau đủ năm bước, một nhiệt lượng kế cho
 $$ \ce{NH3(g) + 3/4 O2(g) -> 1/2 N2(g) + 3/2 H2O(l)} \qquad \Delta H^\circ = \qty{-382.8}{kJ/mol}. $$
-$\Delta_\mathrm{f}H^\circ$ của ammonia là bao nhiêu? Gọi nó là $x$. Các sản phẩm đáng giá $1{,}5 \times (-285{,}83) = -428{,}7$, vì nitrogen có số không. Vậy
+$\Delta_\mathrm{f}H^\circ$ của ammonia là bao nhiêu? Gọi nó là $x$. Các sản phẩm đáng giá $1{,}5 \times (-285{,}83) = -428{,}7$, vì nitơ có số không. Vậy
 $$ -\qty{382.8}{} = -\qty{428.7}{} - x, \qquad x = \qty{-45.9}{kJ/mol}. $$
 
 *Chắc chắn đến đâu?* Cứ cho là nhiệt cháy đúng đến 0,1 phần trăm. Như thế là 0,38 kJ/mol. Nước thêm vào $1{,}5 \times 0{,}04 = 0{,}06$. Gộp lại, sai số là 0,39 kJ/mol. Trong kết quả, đó là 0,8 phần trăm, không phải 0,1. Bảng ghi $-45{,}94 \pm 0{,}35$ [@cox1989].

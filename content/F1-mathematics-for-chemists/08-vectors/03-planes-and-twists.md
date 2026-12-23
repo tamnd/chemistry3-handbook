@@ -65,9 +65,9 @@ The nitrogen is at zero. The three hydrogen atoms are at (−0.9377, −0.3816, 
 
 1. *Two arrows in the plane.* From the first H to the other two: $\mathbf{a} = (1.4066, 0, 0.8121)$ and $\mathbf{b} = (1.4066, 0, -0.8121)$.
 2. *The upright arrow.* The first and the third component of $\mathbf{a}\times\mathbf{b}$ are zero, because $a_2 = b_2 = 0$. The second one is
-$$ a_3 b_1 - a_1 b_3 = 0.8121 \times 1.4066 + 1.4066 \times 0.8121 = 2.2846. $$
+$$ a_3 b_1 - a_1 b_3 = \qty{0.8121}{} \times \qty{1.4066}{} + \qty{1.4066}{} \times \qty{0.8121}{} = \qty{2.2846}{}. $$
 3. *The shadow.* The arrow from the N to the first H is the bond, (−0.9377, −0.3816, 0). Its shadow on the upright direction is
-$$ \frac{0 + (-0.3816) \times 2.2846 + 0}{2.2846} = -0.3816. $$
+$$ \frac{0 + (-\qty{0.3816}{}) \times \qty{2.2846}{} + 0}{\qty{2.2846}{}} = -\qty{0.3816}{}. $$
 
 So the hydrogen atoms lie 0.382 Å below the nitrogen. You can see this in the list, because the second coordinate of all three H is −0.3816. We chose an easy list as a test. The three steps work in the same way when the molecule is turned, and then no eye can read the height from the numbers.
 
@@ -124,7 +124,7 @@ Here are the four atoms in the order of the chain, all in Å:
 1. *Along the chain.* $\mathbf{a} = (-0.1670, -0.5181, -0.7932)$, $\mathbf{b} = (-1.4518, 0, 0)$, $\mathbf{c} = (-0.1670, 0.5181, -0.7932)$.
 2. *Upright.* $\mathbf{m} = (0, 1.1516, -0.7522)$ and $\mathbf{n} = (0, -1.1516, -0.7522)$.
 3. *The angle.* The scalar product is $-1.3261 + 0.5658 = -0.7604$. Both arrows have the square $1.3261 + 0.5658 = 1.8919$. So
-$$ \cos\varphi = \frac{-0.7604}{1.8919} = -0.4019, \qquad \varphi = 113.7°. $$
+$$ \cos\varphi = \frac{-\qty{0.7604}{}}{\qty{1.8919}{}} = -\qty{0.4019}{}, \qquad \varphi = \qty{113.7}{}°. $$
 4. *The sign.* $\mathbf{a}\cdot\mathbf{n} = 0.5966 + 0.5966 = 1.193$. It is positive, so you turn with the clock.
 
 *A second way.* The O-O bond lies on the first axis. Look along this axis, and the first coordinate disappears. What you see of the O-H bonds is (0.5181, 0.7932) and (0.5181, −0.7932). Each makes the angle $\arctan(0.7932/0.5181) = 56.85°$ with the second axis, one above it and one below it. Together this is 113.7°.

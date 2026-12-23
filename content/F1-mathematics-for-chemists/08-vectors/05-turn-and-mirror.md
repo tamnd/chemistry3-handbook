@@ -39,7 +39,7 @@ Put the third axis upright through the nitrogen, and ammonia has the hydrogen at
 - H3: (0.4689, 0.8121, −0.3816).
 
 Turn by 120° about the upright axis. The table has $\cos 120° = -0.5$ and $\sin 120° = 0.86603$. For H1 we get
-$$ x' = (-0.9377)(-0.5) - 0 = 0.4689, \qquad y' = (-0.9377)(0.86603) + 0 = -0.8121. $$
+$$ x' = (-\qty{0.9377}{})(-\qty{0.5}{}) - 0 = \qty{0.4689}{}, \qquad y' = (-\qty{0.9377}{})(\qty{0.86603}{}) + 0 = -\qty{0.8121}{}. $$
 This is the old place of H2. In the same way H2 comes to the place of H3, and H3 to the place of H1. The nitrogen at zero does not move. @fig:vec-turn-120 has the picture.
 :::
 
@@ -92,7 +92,7 @@ You can test a table in the same way. Take its three columns as arrows and compu
 
 ::: example ex:vec-alanine (Which alanine is it?)
 In alanine a carbon atom in the middle has four different neighbours: N, the C of $\ce{COOH}$, the C of $\ce{CH3}$, and H. We take the first three as arrows from the middle, in this order. The order is the ranking of @ex:han-rank-alanine. The places of the atoms in both files are calculated, not measured. From the first file the arrows are, in Å,
-$$ \mathbf{a} = (-0.617, -1.257, 0.483), \quad \mathbf{b} = (1.497, 0.051, 0.337), \quad \mathbf{c} = (-0.729, 1.187, 0.614). $$
+$$ \mathbf{a} = (-\qty{0.617}{}\text{,}\; -\qty{1.257}{}\text{,}\; \qty{0.483}{}), \quad \mathbf{b} = (\qty{1.497}{}\text{,}\; \qty{0.051}{}\text{,}\; \qty{0.337}{}), \quad \mathbf{c} = (-\qty{0.729}{}\text{,}\; \qty{1.187}{}\text{,}\; \qty{0.614}{}). $$
 
 1. *The vector product.* $\mathbf{b}\times\mathbf{c} = (-0.369, -1.165, 1.814)$.
 2. *The triple product.* $T = 0.227 + 1.464 + 0.876 = +2.57$, in $\text{Å}^3$.

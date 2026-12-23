@@ -69,7 +69,7 @@ Left: the two exponentials for 0.10 and 0.15 per minute. The height of the grey 
 ::: example ex:req-chain (Sixty-four molecules)
 Let $k_1 = 0.10$ and $k_2 = 0.15$ per minute, with 64 molecules of A at the start. *How many are A, B and C after 5 minutes?*
 
-$$ [\mathrm{A}] = 64\,\mathrm{e}^{-0.50} = 38.8, \qquad [\mathrm{B}] = 64 \times \frac{0.10}{0.05}\left(\mathrm{e}^{-0.50} - \mathrm{e}^{-0.75}\right) = 128 \times 0.1342 = 17.2. $$
+$$ [\mathrm{A}] = 64\,\mathrm{e}^{-\qty{0.50}{}} = \qty{38.8}{}, \qquad [\mathrm{B}] = 64 \times \frac{\qty{0.10}{}}{\qty{0.05}{}}\left(\mathrm{e}^{-\qty{0.50}{}} - \mathrm{e}^{-\qty{0.75}{}}\right) = 128 \times \qty{0.1342}{} = \qty{17.2}{}. $$
 The rest is C: $64 - 38.8 - 17.2 = 8.0$. The same for other times:
 
 | Time, min | 0 | 5 | 8 | 15 | 30 |
@@ -114,11 +114,11 @@ One detail of the nucleus is new. Of 100 molybdenum nuclei only 87.6 turn into t
 
 ::: example ex:req-generator (How full is the column at two in the afternoon?)
 *When is it fullest?* By @eq:req-tmax
-$$ t_\mathrm{max} = \frac{\ln(0.115396/0.010510)}{(0.115396 - 0.010510)/\mathrm{h}} = \frac{2.3960}{0.104886/\mathrm{h}} = \qty{22.8}{h}. $$
+$$ t_\mathrm{max} = \frac{\ln(\qty{0.115396}{}/\qty{0.010510}{})}{(\qty{0.115396}{} - \qty{0.010510}{})/\mathrm{h}} = \frac{\qty{2.3960}{}}{\qty{0.104886}{}/\mathrm{h}} = \qty{22.8}{h}. $$
 That is a little before seven o'clock the next morning.
 
 *What share of this is there after 6 hours?* The fraction in front of @eq:req-chain is the same at both times, so we compare the brackets:
-$$ \mathrm{e}^{-0.0631} - \mathrm{e}^{-0.6924} = 0.9389 - 0.5004 = 0.4385 \quad\text{at 6 h}, \qquad 0.7866 - 0.0716 = 0.7149 \quad\text{at 22.8 h}. $$
+$$ \mathrm{e}^{-\qty{0.0631}{}} - \mathrm{e}^{-\qty{0.6924}{}} = \qty{0.9389}{} - \qty{0.5004}{} = \qty{0.4385}{} \quad\text{at 6 h}, \qquad \qty{0.7866}{} - \qty{0.0716}{} = \qty{0.7149}{} \quad\text{at 22.8 h}. $$
 The quotient is 0.613. *At two in the afternoon the column holds 61 percent of its highest amount.* Answer 3 of the vote was right.
 
 | Hours after the wash | 3 | 6 | 12 | 24 | 48 | 72 |
@@ -145,7 +145,7 @@ We compared the technetium with its highest amount after this wash. You can also
 What happens if nobody washes the column for days? The term $\mathrm{e}^{-k_2t}$ dies away quickly, and after two days it is 0.4 percent. What remains is $\mathrm{e}^{-k_1t}$, the exponential of the *molybdenum*. So the technetium, with its half-life of 6 hours, now falls with a half-life of 66 hours. It has not become more stable. Each nucleus still goes with the same chance per hour. But new ones come, and the supply sets the pace (@fig:req-daughter-follows).
 
 People in a hospital do not count nuclei. They measure the *activity*, the number of nuclei that change per second. It is $k$ times the number of nuclei, so $k_1N_1$ for the molybdenum and $k_2N_2$ for the technetium. With the factor 0.876, the quotient of the two is
-$$ \frac{k_2N_2}{k_1N_1} = 0.876\,\frac{k_2}{k_2 - k_1}\left(1 - \mathrm{e}^{-(k_2 - k_1)t}\right). $$ {#eq:req-activity}
+$$ \frac{k_2N_2}{k_1N_1} = \qty{0.876}{}\,\frac{k_2}{k_2 - k_1}\left(1 - \mathrm{e}^{-(k_2 - k_1)t}\right). $$ {#eq:req-activity}
 After a long time the bracket is 1, and the quotient rests at $0.876 \times 0.115396/0.104886 = 0.964$. Both activities go down, and they go down together, like a mother who walks away with a child at her hand.
 
 ::: figure fig:req-daughter-follows {fig=f1-07-daughter-follows width=1}

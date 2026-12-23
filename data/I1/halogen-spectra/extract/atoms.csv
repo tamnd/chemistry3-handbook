@@ -1,0 +1,6 @@
+element,period,ionization_eV,affinity_eV,source
+F,2,17.42282,3.401191,webbook
+Cl,3,12.96764,3.612709,webbook
+Br,4,11.81381,3.363583,webbook
+I,5,10.45126,3.05900,webbook
+At,6,9.31751,2.41578,rothe2013 leimbach2020

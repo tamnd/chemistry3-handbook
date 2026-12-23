@@ -1,0 +1,16 @@
+key: dunlop2023
+type: article
+authors: [David Dunlop, Lucie Ludvíková, Ambar Banerjee, Henrik Ottosson, Tomáš Slanina]
+title: "Excited-State (Anti)Aromaticity Explains Why Azulene Disobeys Kasha's Rule"
+journal: Journal of the American Chemical Society
+volume: 145
+number: 39
+year: 2023
+pages: 21569-21575
+doi: 10.1021/jacs.3c07625
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10557139/"
+accessed: 2026-12-23
+open: true
+note: "The full text is open at PubMed Central. Its opening tells the usual reason for the blue colour."
+uses:
+  Q1/12: "The two border functions of azulene sit on different atoms, and so two electrons in them push each other little."

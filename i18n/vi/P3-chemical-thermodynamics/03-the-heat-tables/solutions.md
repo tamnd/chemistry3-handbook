@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:tab-flame
-1. Ngọn lửa với oxygen nóng nhất, vì nó không phải làm nóng nitrogen. Ngọn lửa dưới chiếc nồi nguội nhất, vì có nhiệt đi vào nồi.
+1. Ngọn lửa với oxygen nóng nhất, vì nó không phải làm nóng nitơ. Ngọn lửa dưới chiếc nồi nguội nhất, vì có nhiệt đi vào nồi.
 2. Nóng hơn, nhưng ít hơn 375 K. Nhiệt của không khí nóng được chia cho tất cả sản phẩm, và khí nóng thì làm nóng thêm lại tốn hơn. Phép tính cho khoảng 240 K.
 3. Nó nguội đi. Phần không khí thừa là một gánh nặng: phải làm nóng nó mà nó không cho lại gì.
 4. $10 \times 9 + 50 \times 4 + 10 \times 4 = 330$ kcal.
@@ -232,7 +232,7 @@ Ammonia cho 382,8 kJ/mol. 0,35 là bao nhiêu phần của số ấy? Độ tăn
 ::: solution exr:tab-how-exact
 $0{,}35/382{,}8 = 0{,}09$ phần trăm, và với 3 K thì đó là 0,0027 K. Dickinson đọc tinh hơn 27 lần. Vậy cái khó không nằm ở nhiệt kế.
 
-Nó nằm ở những chuyện khác. Bao nhiêu ammonia đã cháy? Đó là chất khí, và khí thì khó cân. Nó tinh khiết đến đâu, khô đến đâu? Có phải tất cả đã thành nitrogen và nước, hay một phần thành nitric acid? Và nhiệt dung của nhiệt lượng kế có biết được chính xác đến thế không? Mỗi thứ đều phải đúng đến dưới một phần nghìn.
+Nó nằm ở những chuyện khác. Bao nhiêu ammonia đã cháy? Đó là chất khí, và khí thì khó cân. Nó tinh khiết đến đâu, khô đến đâu? Có phải tất cả đã thành nitơ và nước, hay một phần thành nitric acid? Và nhiệt dung của nhiệt lượng kế có biết được chính xác đến thế không? Mỗi thứ đều phải đúng đến dưới một phần nghìn.
 :::
 
 ::: hint exr:tab-newton
