@@ -18,11 +18,11 @@ Giá trị thật là 100 °C, và cây thước sai 193 độ. Chúng ta đã l
 
 ::: example ex:sti-water-line (Một đường thẳng, và nó trượt bao xa)
 Với cột của nước, gọi $n$ là số thứ tự của chu kì. Ba điểm nằm ở $n = 3$, 4 và 5. Trung bình của chúng là $(-60{,}3 - 41{,}3 - 2{,}3)/3 = -34{,}6$ °C, và nó ứng với $n = 4$. Mỗi chu kì, đường thẳng tăng $(-2{,}3 + 60{,}3)/2 = 29{,}0$ độ. Với $n = 2$, hãy lùi lại hai bước:
-$$ \qty{-34.6}{} - 2\times \qty{29.0}{} = \qty{-92.6}{}. $$
+$$ -\qty{34.6}{} - 2\times \qty{29.0}{} = -\qty{92.6}{}. $$
 Nếu không làm tròn giữa chừng thì được $-92{,}7$ °C. Nước sôi cao hơn đường này 193 độ. Cũng phép tính ấy cho các nhóm khác: 132 độ với $\ce{HF}$ và 93 độ với $\ce{NH3}$. Methane thì không nằm trên đường của nó. Nó thấp hơn 18 độ.
 :::
 
-Vậy cây thước không tồi. Với methane, nó chỉ trượt một chút. Nó thất bại với ba phân tử, là hydride của nitrogen, oxygen và fluorine. Ba phân tử này có điều gì mà methane không có, và hydrogen sulfide cũng không có?
+Vậy cây thước không tồi. Với methane, nó chỉ trượt một chút. Nó thất bại với ba phân tử, là hydride của nitơ, oxygen và fluorine. Ba phân tử này có điều gì mà methane không có, và hydrogen sulfide cũng không có?
 
 ## Một phía trống và một cặp electron riêng
 

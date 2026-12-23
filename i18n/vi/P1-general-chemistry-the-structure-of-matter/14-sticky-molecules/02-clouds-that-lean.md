@@ -12,6 +12,7 @@ Làm lạnh argon đến 87 K thì nó thành chất lỏng. Các nguyên tử c
 
 ## Một thung lũng nông
 
+<!-- chb:allow W006 the depth of a valley is a number in kJ/mol -->
 Trong @sec:bon-where-the-pull bạn đã theo dõi hai nguyên tử hydrogen tiến lại gần nhau. Năng lượng đi xuống một thung lũng sâu 458 kJ/mol. Hai nguyên tử argon cũng có một thung lũng. @fig:sti-shallow-valley cho thấy cả hai.
 
 ::: figure fig:sti-shallow-valley {fig=p1-14-shallow-valley width=1}
@@ -52,7 +53,7 @@ Láng giềng của nó làm gì? Hãy nhìn @fig:sti-clouds-lean, và lấy ng�
 Ba khoảnh khắc của hai nguyên tử không mang điện tích. Chấm đen là hạt nhân, còn đĩa tròn là đám mây electron. Độ nghiêng được vẽ quá lớn so với thật rất nhiều. Khi một đám mây nghiêng thì đám mây kia nghiêng theo, và các mũi tên chỉ lực hút.
 :::
 
-Thế nếu đám mây bên trái nghiêng về phía kia? Khi ấy phía âm của nó đối diện với láng giềng và đẩy các electron ở đó ra xa. Láng giềng nghiêng sang phải, và lại dương đối diện với âm. Hướng nghiêng không quan trọng. Nếu hai đám mây nghiêng mà không để ý đến nhau, thì chúng sẽ đẩy nhau nhiều lần bằng hút nhau. Nhưng láng giềng nghiêng theo, nên lần nghiêng nào cũng kết thúc bằng một lực hút.
+Thế nếu đám mây bên trái nghiêng về phía kia? Khi ấy phía âm của nó đối diện với láng giềng và đẩy các electron ở đó ra xa. Láng giềng nghiêng sang phải, và lại dương đối diện với âm. Hướng nghiêng không quan trọng. Nếu hai đám mây nghiêng mà không để ý đến nhau, thì chúng sẽ đẩy nhau cũng nhiều như hút nhau. Nhưng láng giềng nghiêng theo, nên lần nghiêng nào cũng kết thúc bằng một lực hút.
 
 Khoảng cách được tính hai lần. Tác động của một lưỡng cực nhỏ lên một đám mây yếu đi tám lần khi khoảng cách tăng gấp đôi. Vậy láng giềng nghiêng ít đi tám lần. Rồi độ nghiêng ấy phải tác động ngược lại qua cùng khoảng cách, và thế là mất thêm một thừa số tám nữa. Năng lượng giảm $8 \times 8 = 64 = 2^6$ lần. Luỹ thừa sáu trong @eq:sti-well từ đó mà ra.
 

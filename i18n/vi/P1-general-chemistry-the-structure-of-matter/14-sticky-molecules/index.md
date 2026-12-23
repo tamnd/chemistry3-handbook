@@ -30,7 +30,7 @@ Học xong chương này, bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Phân tử nước gãy khúc, còn phân tử carbon dioxide thì thẳng. Phân tử nào có moment lưỡng cực? Lí do nằm ở Chương 11.
-2. Trong muối ăn, cái gì giữ natri và chlorine lại với nhau, và trong kim cương, cái gì giữ các nguyên tử? Hãy xem lại Chương 9.
+2. Trong muối ăn, cái gì giữ sodium và chlorine lại với nhau, và trong kim cương, cái gì giữ các nguyên tử? Hãy xem lại Chương 9.
 3. Năng lượng bay của một mol khí là $\tfrac32RT$. Ở 25 °C nó bằng bao nhiêu? Công thức có trong Chương 13.
 4. $-196$ °C là bao nhiêu kelvin?
 

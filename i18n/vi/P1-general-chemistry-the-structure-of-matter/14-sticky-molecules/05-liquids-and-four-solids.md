@@ -81,7 +81,7 @@ Hai lưỡng cực của nước ở khoảng cách này có $-15{,}3$ kJ/mol. I
 Quanh một ion có chỗ cho nhiều phân tử nước, và phân tử nào cũng quay đúng phía về nó. @fig:sti-ion-in-water cho thấy điều này với hai ion của muối ăn. Cùng nhau, chúng có thể bù được năng lượng của các liên kết trong tinh thể. Có bù đủ hay không thì mỗi muối một khác. Muối ăn tan tốt. Phấn cũng làm bằng ion, mà hầu như không tan chút nào vào nước. Quy tắc của chúng ta không nói được vì sao. Tập P2 đo xem tan được bao nhiêu.
 
 ::: figure fig:sti-ion-in-water {fig=p1-14-ion-in-water width=1}
-Một lát cắt phẳng qua nước muối, với vị trí do tay người chọn. (a) Một ion natri: các nguyên tử oxygen, mang phía âm, quay về nó. (b) Một ion chloride: mỗi láng giềng quay một hydrogen về nó. Còn có những phân tử khác ở phía trước và phía sau lát cắt.
+Một lát cắt phẳng qua nước muối, với vị trí do tay người chọn. (a) Một ion sodium: các nguyên tử oxygen, mang phía âm, quay về nó. (b) Một ion chloride: mỗi láng giềng quay một hydrogen về nó. Còn có những phân tử khác ở phía trước và phía sau lát cắt.
 :::
 
 ## Bốn chất rắn, bốn loại keo

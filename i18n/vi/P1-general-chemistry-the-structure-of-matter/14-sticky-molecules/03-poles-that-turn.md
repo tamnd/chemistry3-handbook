@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Nitrogen và carbon monoxide gần như là hai anh em sinh đôi. Cả hai phân tử đều có hai nguyên tử, 14 electron và khối lượng 28 u. Chỉ có một điều phân biệt chúng. $\ce{N2}$ có hai đầu giống nhau, còn $\ce{CO}$ có moment lưỡng cực, một moment nhỏ, 0,112 D [@nelson1967]. Carbon monoxide là một chất khí độc, nên phép so sánh này đến từ các phòng thí nghiệm. Khi làm lạnh hai khí, carbon monoxide thành chất lỏng ở 81,7 K và nitrogen ở 77,3 K. Lưỡng cực ấy đáng giá bốn độ.
+Nitơ và carbon monoxide gần như là hai anh em sinh đôi. Cả hai phân tử đều có hai nguyên tử, 14 electron và khối lượng 28 u. Chỉ có một điều phân biệt chúng. $\ce{N2}$ có hai đầu giống nhau, còn $\ce{CO}$ có moment lưỡng cực, một moment nhỏ, 0,112 D [@nelson1967]. Carbon monoxide là một chất khí độc, nên phép so sánh này đến từ các phòng thí nghiệm. Khi làm lạnh hai khí, carbon monoxide thành chất lỏng ở 81,7 K và nitrogen ở 77,3 K. Lưỡng cực ấy đáng giá bốn độ.
 
 Như thế không nhiều. Nhưng 0,112 D cũng không nhiều. Lưỡng cực lớn hơn thì có được lợi hơn không? @fig:sti-polar-or-not-pairs có bảy cặp phân tử. Trong mỗi cặp, hai khối lượng gần bằng nhau, và một phân tử có moment lưỡng cực lớn hơn phân tử kia.
 
@@ -127,7 +127,7 @@ Vậy đây là cách xếp thứ tự hai phân tử, và mức độ chắc ch
 2. Nếu kích thước bằng nhau thì so lưỡng cực. Phân tử phân cực sôi cao hơn, trong phần lớn trường hợp là vài chục độ.
 3. Nếu một phân tử lớn hơn còn phân tử kia phân cực hơn, hãy nói rằng bạn không biết, rồi đi tra.
 
-Bây giờ đến hai cái bình ở đầu chương. Ethanol có 1,69 D và dimethyl ether 1,30 D [@nelson1967]. Kích thước của chúng bằng nhau và lưỡng cực không cách nhau xa. Theo bảy cặp kia, bạn sẽ chờ ethanol cao hơn mười hay ba mươi độ. Thực tế là 103. Còn formaldehyde, với 2,33 D, sôi ở $-19$ °C, trong khi nước chỉ có 1,85 D, phân tử lại nhỏ hơn, mà sôi ở 100 °C. Vẫn còn thiếu một thứ.
+Bây giờ đến hai cái bình ở đầu chương. Ethanol có 1,69 D và dimethyl ether 1,30 D [@nelson1967]. Kích thước của chúng bằng nhau và lưỡng cực không cách nhau xa. Theo bảy cặp kia, bạn sẽ đoán ethanol sôi cao hơn mười hay ba mươi độ. Thực tế là 103. Còn formaldehyde, với 2,33 D, sôi ở $-19$ °C, trong khi nước chỉ có 1,85 D, phân tử lại nhỏ hơn, mà sôi ở 100 °C. Vẫn còn thiếu một thứ.
 
 ::: check chk:poles-that-turn
 1. Hai lưỡng cực trên một đường thẳng được đưa từ 300 pm ra 600 pm. Còn lại bao nhiêu phần năng lượng? Nếu là hai ion thì còn lại bao nhiêu?

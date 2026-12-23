@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-hydrogen-bond
-1. Trong $\ce{CH3OH}$ và $\ce{N2H4}$. Trong $\ce{CH3F}$, mọi hydrogen đều ở trên carbon. Trong $\ce{(CH3)3N}$ cũng vậy, nên cặp electron riêng của nitrogen chẳng có gì để nhận. $\ce{H2S}$ không có N, O hay F.
+1. Trong $\ce{CH3OH}$ và $\ce{N2H4}$. Trong $\ce{CH3F}$, mọi hydrogen đều ở trên carbon. Trong $\ce{(CH3)3N}$ cũng vậy, nên cặp electron riêng của nitơ chẳng có gì để nhận. $\ce{H2S}$ không có N, O hay F.
 2. Có. Nước đưa một hydrogen cho một cặp electron riêng trên oxygen của ether. Trong hình vẽ, O, H và oxygen của ether đứng trên một đường thẳng.
 3. Methanol có hai cặp electron riêng nhưng chỉ có một hydrogen trên oxygen. Vì vậy trong đám đông của nó, tính ra mỗi phân tử có một liên kết hydrogen, còn trong nước thì có hai. Điều này đáng giá hơn đám mây lớn hơn của methanol.
 4. Làm tan tốn 6,01 kJ/mol, còn tách hẳn các phân tử ra tốn tất cả 51,06 kJ/mol. Vậy khi nước đá đã tan, chỉ khoảng 12 phần trăm lực hút mất đi.
@@ -57,7 +57,7 @@ Hỗn hợp 1 và 3: có. Hỗn hợp 2 và 4: không. Trong các chất nguyên
 ::: solution exr:sti-who-can
 Cần một hydrogen trên N, O hoặc F, và một cặp electron riêng trên N, O hoặc F để nhận nó.
 
-1. Có, theo cả hai chiều. Ammonia đưa một H trên nitrogen cho oxygen của nước, còn nước đưa một H trên oxygen cho cặp electron riêng của ammonia. Liên kết thứ hai mạnh hơn, nhưng quy tắc của chúng ta không cho bạn biết điều đó.
+1. Có, theo cả hai chiều. Ammonia đưa một H trên nitơ cho oxygen của nước, còn nước đưa một H trên oxygen cho cặp electron riêng của ammonia. Liên kết thứ hai mạnh hơn, nhưng quy tắc của chúng ta không cho bạn biết điều đó.
 2. Không. Các hydrogen của methane ở trên carbon, và nó không có cặp electron riêng nào. Nước ở lại với nước, và rất ít methane tan vào.
 3. Có, theo một chiều. Oxygen của acetone có hai cặp electron riêng, và nước đưa hydrogen. Mọi hydrogen của acetone đều ở trên carbon, nên nó không đưa cái nào.
 4. Không. Cả hai chỉ biết nhận. Dù vậy chúng vẫn trộn được với nhau, vì trong chất lỏng kia, mỗi phân tử gặp cùng những đám mây và những cực như trong chất lỏng của mình.
