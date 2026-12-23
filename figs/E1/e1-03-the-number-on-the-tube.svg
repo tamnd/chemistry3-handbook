@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-03-the-number-on-the-tube from figs/E1/e1-03-the-number-on-the-tube.py, function tube; fig:tee-tube -->
-<metadata id="m3-figure">{"name": "e1-03-the-number-on-the-tube", "source": "figs/E1/e1-03-the-number-on-the-tube.py", "function": "tube", "labels": ["fig:tee-tube"], "sha256": "ca618434d3ca0f1278198b1a7701f9addfcaac1a0eb3e649fffa2fe8a4e8d7e1", "kind": "drawing", "alt": "The back of a tube of toothpaste. Its list begins with Aqua, Hydrated Silica and Sorbitol and has Sodium Fluoride in it. The line 1450 ppm F has a coloured ground, and a circle beside the tube shows it large."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-the-number-on-the-tube", "source": "figs/E1/e1-03-the-number-on-the-tube.py", "function": "tube", "labels": ["fig:tee-tube"], "sha256": "941cbf498eef904998d4eb0705b73dd6e59565c8ef7c311c8ea810bc4c4645c2", "kind": "drawing", "alt": "The back of a tube of toothpaste. Its list begins with Aqua, Hydrated Silica and Sorbitol and has Sodium Fluoride in it. The line 1450 ppm F has a coloured ground, and a circle beside the tube shows it large."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

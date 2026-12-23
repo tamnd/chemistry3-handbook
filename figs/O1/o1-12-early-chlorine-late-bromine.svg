@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-12-early-chlorine-late-bromine from figs/O1/o1-12-early-chlorine-late-bromine.py, function early_and_late; fig:rad-early-late -->
-<metadata id="m3-figure">{"name": "o1-12-early-chlorine-late-bromine", "source": "figs/O1/o1-12-early-chlorine-late-bromine.py", "function": "early_and_late", "labels": ["fig:rad-early-late"], "sha256": "da43bd5ddd57ee9924ce159a3d4c36532718e8071df84c5be822e1ee3d9950b2", "kind": "energy-profile", "alt": "Two panels with one energy scale. Chlorine: both curves go over a low pass near the start and end below it, at minus 9 and minus 19; the passes differ by 4. Bromine: both curves climb to a high pass near the end and stay high, at plus 57 and plus 47; the passes differ by 9."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-early-chlorine-late-bromine", "source": "figs/O1/o1-12-early-chlorine-late-bromine.py", "function": "early_and_late", "labels": ["fig:rad-early-late"], "sha256": "8ee6c83f840ede79a6a4f286df7cabc34aee8fe95abd5396a04a55419398b0a4", "kind": "energy-profile", "alt": "Two panels with one energy scale. Chlorine: both curves go over a low pass near the start and end below it, at minus 9 and minus 19; the passes differ by 4. Bromine: both curves climb to a high pass near the end and stay high, at plus 57 and plus 47; the passes differ by 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
