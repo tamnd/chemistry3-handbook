@@ -107,6 +107,8 @@ for attempt in 1 2 3; do
     git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
       tag --annotate "v$version" --message "Chemistry 3.0 v$version" "$commit"
     git push --quiet origin "v$version"
+    # The website of the release, for a deploy with no build. Nothing here waits for it, and the books do not need it.
+    gh workflow run site.yml --ref "v$version" || say "The workflow Site did not start at v$version. Start it by hand: gh workflow run site.yml --ref v$version"
     start_run books.yml "v$version" "$commit"
     wait_run "$run_id"
     gh release view "v$version" --json url,assets --jq '.url, (.assets[] | "- " + .name)' | while read -r line; do say "$line"; done
