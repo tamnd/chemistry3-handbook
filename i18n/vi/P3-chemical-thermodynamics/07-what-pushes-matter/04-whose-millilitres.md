@@ -14,7 +14,7 @@ Thể tích là một hàm trạng thái, và nó gấp đôi khi hệ gấp đ�
 
 ::: definition def:pot-partial-molar (Đại lượng mol riêng phần) {lean="none: một định nghĩa, không có gì để chứng minh"}
 Cho $Z$ là một đại lượng gấp đôi khi hệ gấp đôi, như thể tích, enthalpy hay năng lượng Gibbs. **Đại lượng mol riêng phần** của chất B là độ dốc của $Z$ theo lượng chất B, khi nhiệt độ, áp suất và mọi lượng chất khác giữ nguyên:
-$$ Z_\mathrm{B} = \left(\frac{\partial Z}{\partial n_\mathrm{B}}\right)_{T,\,p,\,\text{các } n \text{ khác}}. $$ {#eq:pot-partial}
+$$ Z_\mathrm{B} = \left(\frac{\partial Z}{\partial n_\mathrm{B}}\right)_{T,\,p,\,\text{các chất khác: } n}. $$ {#eq:pot-partial}
 :::
 
 Thế hoá học là một thành viên của gia đình này: nó là năng lượng Gibbs mol riêng phần. *Thể tích mol riêng phần* $V_\mathrm{B}$ cho biết thể tích của một hồ hỗn hợp lớn tăng bao nhiêu khi thêm vào một mol B nữa. Hãy đặt $V$ vào chỗ của $G$ trong @der:pot-plain-sum, và bước nào cũng vẫn đúng:

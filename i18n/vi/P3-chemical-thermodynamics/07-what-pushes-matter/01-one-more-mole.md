@@ -25,7 +25,7 @@ Trong một tổng như thế, chỉ số B chạy qua tất cả các chất. �
 
 ::: definition def:pot-chemical-potential (Thế hoá học) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Thế hoá học** của chất B trong một hỗn hợp là độ dốc của năng lượng Gibbs theo lượng chất B, khi nhiệt độ, áp suất và mọi lượng chất khác giữ nguyên:
-$$ \mu_\mathrm{B} = \left(\frac{\partial G}{\partial n_\mathrm{B}}\right)_{T,\,p,\,\text{các } n \text{ khác}}. $$ {#eq:pot-mu}
+$$ \mu_\mathrm{B} = \left(\frac{\partial G}{\partial n_\mathrm{B}}\right)_{T,\,p,\,\text{các chất khác: } n}. $$ {#eq:pot-mu}
 Đơn vị của nó là jun trên mol, J/mol.
 :::
 
