@@ -1977,6 +1977,66 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: zeroth law of thermodynamics
+    vi: định luật thứ không của nhiệt động lực học
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal effusivity
+    vi: hệ số thấm nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: touch factor
+    vi: hệ số chạm
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: gas thermometer
+    vi: nhiệt kế khí
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Boltzmann constant
+    vi: hằng số Boltzmann
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: open system
+    vi: hệ mở
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: closed system
+    vi: hệ kín
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isolated system
+    vi: hệ cô lập
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: equation of state
+    vi: phương trình trạng thái
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: extensive quantity
+    vi: đại lượng quảng tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intensive quantity
+    vi: đại lượng cường tính
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: state of a system
+    vi: trạng thái của một hệ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
