@@ -44,8 +44,8 @@ What you would see, what the particles do, and what you write. The page has five
 
 **Gate 4, shape.** Now there is a pair on oxygen that is as rich as the hydroxide ion, and it is *tied to its own target*. Four carbon atoms away there is a poor carbon with a bromine atom on it. Can the pair reach it? It must come from behind, on the line of the C-Br bond. Take a model, or turn the one in @fig:map-bite. The chain bends round, the oxygen atom comes in from the far side, and nothing has to be forced. Five atoms stand in a ring, and a ring of five is nearly free of strain.
 
-::: figure fig:map-bite {fig=o1-14-gate-four-shape width=0.9}
-The chain bites its own tail. Oxygen stands behind the carbon atom, in one line with the bond to bromine.
+::: figure fig:map-bite {fig=o1-14-gate-four-shape width=1}
+The chain bites its own tail. Oxygen stands behind the carbon atom, nearly in one line with the bond to bromine. The model is computed, and the two curved arrows on the right are the step.
 :::
 
 **Gate 5, hill.** What else could happen? A hydroxide ion could do the same exchange from outside. An alkoxide ion of a second chain could do it, and a long chain would grow. A base could take the hidden hydrogen atom. The first two need two particles that meet, and the ring needs only one that turns. You expect the ring.

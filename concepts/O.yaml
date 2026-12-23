@@ -348,6 +348,12 @@
     en: [epoxides]
   home: O1/13-alcohols-ethers-and-epoxides
   prerequisites: [functional-group]
+- id: retrosynthetic-step
+  term:
+    en: retrosynthetic step
+  forms:
+    en: [retrosynthetic steps]
+  home: O1/14-the-map-of-volume-one/03-think-backwards
 
 # O2 Organic Chemistry II
 - id: aromaticity

@@ -1,7 +1,7 @@
 """O1, Chapter 14, fig:map-cut-here. Four targets, and the bonds that a reaction of this volume can make."""
 
 import numpy as np
-from _o1_14 import WRONG, mol, page, words
+from _o1_14 import mol, page, words
 
 from chb.figlib import FULL, figure
 
@@ -37,5 +37,5 @@ def cut_here(c):
         for p, q in found:
             m, v = (p + q) / 2, (q - p) / np.linalg.norm(q - p)
             w = np.array([-v[1], v[0]]) * 0.45
-            c.segment(m - w, m + w, color=WRONG, width=1.5, dash="dashed")
+            c.segment(m - w, m + w, color="accent", width=1.5, dash="dashed")
         words(c, (d.box[0] + d.box[2]) / 2, d.box[1] - 0.6, say, "mutedtext")

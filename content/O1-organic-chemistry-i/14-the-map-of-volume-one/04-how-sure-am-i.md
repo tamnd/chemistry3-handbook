@@ -4,7 +4,7 @@ title: How Sure Am I?
 
 A mechanism is a story about things that nobody has watched. You draw a pair that moves, and a pass that lasts for less than a millionth of a millionth of a second. How can anybody be sure of it?
 
-In one way you cannot. No experiment ever proves a mechanism. But an experiment can *kill* one, and that is worth a great deal. If ten people try to kill a story in ten different ways, and it still stands, you may build on it. So the question is not "Is it true?" It is "What would have shown me that it is false, and did somebody look?"
+In one way you cannot. A theorem of mathematics can be made certain by a proof, and a mechanism cannot be made certain by an experiment. But an experiment can *kill* one, and that is worth a great deal. If ten people try to kill a story in ten different ways, and it still stands, you may build on it. So the question is not "Is it true?" It is "What would have shown me that it is false, and did somebody look?"
 
 ## Five witnesses {#sec:map-witnesses}
 
@@ -41,13 +41,13 @@ Three answers in three parts. Cover the last column and find a test of your own.
 Compare two people. One says: "The product is the inner alkene." The other says: "I expect mostly the inner alkene, because the more branched double bond lies lower and the base is small. I would test it by the shares of both alkenes in the product." For 2-bromo-2-methylbutane with ethoxide the shares are 71 to 29. The first person is wrong for more than a quarter of the molecules. The second one is right, and knew where to look.
 
 ::: example ex:map-two-answers
-**A case with two products.** *Buta-1,3-diene takes up one hydrogen bromide. A friend wants to know "the product". What do you say?*
+**A case with two products.** *Buta-1,3-diene takes up one hydrogen bromide. A friend asks you for "the product". What do you say?*
 
 *Solution.* Gate 1: the pairs of the two double bonds. Gate 2: the proton of hydrogen bromide. Gate 3: the proton goes to the end, and the plus sign is shared by two carbon atoms. So the bromide ion has two places. Gate 4: both are open. Gate 5: which pass is lower, and which product?
 
 These are two questions, and they have two answers. In the cold the products cannot go back, and the lower pass decides: 71 % of 3-bromobut-1-ene and 29 % of 1-bromobut-2-ene. In the warm they can go back, and the lower valley decides: 15 % and 85 %.
 
-So you say: "I expect both. In the cold mostly 3-bromobut-1-ene, because the pass to it is lower. In the warm mostly 1-bromobut-2-ene, because it lies lower. I would test it by taking the mixture from the cold, making it warm with the acid still in it, and looking at the shares again." If the shares move from the first pair to the second, the reaction can run back, and your story has lived through a test that could have killed it.
+So you say: "I expect both. In the cold mostly 3-bromobut-1-ene, because the pass to it is lower. In the warm mostly 1-bromobut-2-ene, because it lies lower. I would test it with the mixture from the cold. I would warm it with the acid still in it and look at the shares again." If the shares move from the first pair to the second, the reaction can run back, and your story has lived through a test that could have killed it.
 
 *Check.* $71 + 29 = 100$ and $15 + 85 = 100$. Without the word "cold" or "warm" the question has no answer.
 :::

@@ -42,7 +42,7 @@ Here are twelve small steps. Do each one in your head, in one breath. If you hes
 | 11 | propan-2-ol meets an oxidant | Chapter 13 |
 | 12 | oxirane meets methoxide | Chapter 13 |
 
-The answers: a proton moves, and ethanoate and water form; pentanenitrile; mostly 2-methylpropan-2-ol; 2-methylpropene; 2-bromo-2-methylpropane; *trans*-1,2-dibromocyclohexane, both hands; butan-1-ol; the ion with its pair at the end of the triple bond, and ammonia; mostly 3-bromobut-1-ene; 2-bromo-2-methylpropane; propan-2-one; 2-methoxyethan-1-ol after a proton has come.
+The answers for 1 to 4: a proton moves, and ethanoate and water form; pentanenitrile; mostly 2-methylpropan-2-ol; 2-methylpropene. For 5 to 8: 2-bromo-2-methylpropane; *trans*-1,2-dibromocyclohexane, both hands; butan-1-ol; the ion with its pair at the end of the triple bond, and ammonia. For 9 to 12: mostly 3-bromobut-1-ene; 2-bromo-2-methylpropane; propan-2-one; 2-methoxyethan-1-ol after a proton has come.
 
 ## Predict
 

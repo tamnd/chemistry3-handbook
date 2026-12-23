@@ -8,24 +8,24 @@ Molecules are the same. From but-1-ene you can go to dozens of places. But if so
 
 ## The arrow that points back {#sec:map-back}
 
-::: definition def:map-retrosynthetic-step
+::: definition def:map-retrosynthetic-step (Reading a step backwards) {lean="none: a word for a way of reading"}
 A **retrosynthetic step** is a step that you read from the product to a possible starting material. It is written with the open arrow ⇒, which you read as "could be made from".
 :::
 
 The open arrow is no reaction. Nothing flows along it, and no flask knows it. It is a question on paper: "Which molecule, one reaction earlier, could give me this one?" In @fig:map-arrow-back you see it beside the other three arrows of this volume.
 
 ::: figure fig:map-arrow-back {fig=o1-14-arrow-backwards width=1}
-Four arrows and what each one says. Only the first one stands for something that happens in a flask.
+Four arrows and what each one says. The first two stand for something that happens in a flask, and the last two are for paper.
 :::
 
 Behind each open arrow there must stand a real reaction, forwards. If you cannot name it, or cannot draw its curved arrows, the step is a wish. So write the forward step under each backward one. This is the whole craft of this section. The art of choosing among a hundred good plans has a volume of its own, O4.
 
 ## Where to cut {#sec:map-cut}
 
-Look at a target and ask: *beside which atom would one of my reactions make a bond?* In this volume the answer is nearly always "beside the group". An ether was made at one of its two C-O bonds. A nitrile was made between the chain and the carbon atom of the C≡N group. An alkyne chain grew beside the triple bond. The long quiet part of a chain, where only C-C and C-H bonds are, gives you no place to cut.
+Look at a target and ask: *beside which atom would one of my reactions make a bond?* In this volume the answer is nearly always "beside the group". An ether was made at one of its two C-O bonds. A nitrile was made between the chain and the carbon atom of the C≡N group. An alkyne chain grew beside the triple bond. The long quiet part of a chain, where only C-C and C-H bonds are, gives you no place to cut. @fig:map-cut-here shows four targets with their cuts.
 
 ::: figure fig:map-cut-here {fig=o1-14-cut-here width=1}
-Four targets, with a scissor line at each bond that a reaction of this volume can make. The grey parts give no place to cut.
+Four targets, with a broken line across each bond that a reaction of this volume can make. The bonds without such a line give no place to cut.
 :::
 
 After the cut you have two pieces, and each bond had a pair. So give the pair to one piece. This piece becomes the partner with the rich pair, and the other becomes the partner with the poor place. For an ether, oxygen takes the pair and becomes the alkoxide. The carbon atom gets a leaving group, and bromine is a good choice.
@@ -61,20 +61,20 @@ Read forwards: but-1-ene, borane and then peroxide, to butan-1-ol; a proton and 
 :::
 
 ::: figure fig:map-three-plan {fig=o1-14-plan-of-three-steps width=1}
-The plan for pentanenitrile, read backwards with open arrows. The forward step stands under each one.
+The plan for pentanenitrile, read backwards with open arrows. The forward step stands above each arrow.
 :::
 
-This is a plan on paper and no recipe. A person who does it in a laboratory needs much more than the arrows, and cyanide is one of the substances for which a trained person, a hood and a written procedure are the least that one needs.
+This is a plan on paper and no recipe. A person who does it in a laboratory needs much more than the arrows. Cyanide in particular is a poison, and it is work for trained people with a hood and a written procedure.
 
 ## Groups that disturb {#sec:map-disturb}
 
-A plan can be right step by step and still fail. The fault is often in a part of the molecule that you were not looking at.
+A plan can be right step by step and still fail. The fault is often in a part of the molecule that you were not looking at. @fig:map-disturb has such a case.
 
 ::: figure fig:map-disturb {fig=o1-14-groups-that-disturb width=1}
-The plan wants the pair to go to carbon. The proton at the other end of the same molecule is nearer to every pair.
+In the plan the pair goes to carbon. But the proton at the other end of the same molecule is nearer to every pair.
 :::
 
-In @fig:map-disturb somebody wants to lengthen a chain. The ion of propyne is to push the bromide out of 3-bromopropan-1-ol. The carbon atom with bromine is open, bromide leaves well, and all gates look good. But the molecule has an O-H group too. The acid of the ion is an alkyne with 25, and the alcohol has about 16. So the ion takes the proton of the O-H group, at nearly every meeting. The rich pair is gone before it sees the carbon atom.
+Here somebody hopes to lengthen a chain. The ion of propyne is to push the bromide out of 3-bromopropan-1-ol. The carbon atom with bromine is open, bromide leaves well, and all gates look good. But the molecule has an O-H group too. The acid of the ion is an alkyne with 25, and the alcohol has about 16. So the ion takes the proton of the O-H group, at nearly every meeting. The rich pair is gone before it sees the carbon atom.
 
 So here is the last question for any plan. *Which other places in my molecule can my partner reach as well, or better?* A strong base finds each O-H group. An acid finds each double bond. An oxidant finds each alcohol. Chemists have ways round this. One can cover a group for a time and uncover it later. O4 tells you how. In this volume a plan with such a fault gets a cross.
 
@@ -94,7 +94,7 @@ No step gives everything. A part goes another way, and a part sticks to the glas
 What is left after one to ten steps, for steps that give 95, 80 and 60 %.
 :::
 
-This is why the shorter plan is nearly always the better one, and why a plan-maker tries to make the two halves of a molecule side by side and to join them late. A plan with ten steps in a row pays ten times. Two halves of five steps each, joined at the end, pay only six times along the longest way.
+This is why the shorter plan is nearly always the better one. It is also why people who make plans build the two halves of a molecule side by side and join them late. A plan with ten steps in a row pays ten times. Two halves of five steps each, joined at the end, pay only six times along the longest way.
 
 ::: check chk:map-plan
 1. In @fig:map-check-plan you see two plans for one ether. Which one do you take, and at which gate does the other one stop?
