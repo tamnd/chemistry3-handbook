@@ -35,15 +35,23 @@ class Streams(dict):
 
     def table(self, c, at, rows, order=None, digits=0, left=None, sums="sum", height=0.46, widths=None, blank=""):
         """The table of the streams with its upper left corner at `at`: a column for each stream, a row for each substance,
-        and the sum in the last row. blank stands where a stream has none of a substance."""
+        and the sum in the last row. blank stands where a stream has none of a substance. The program stops when a
+        stream has a substance without a row, and when an amount is so small that it would be printed as zero."""
         order = list(order or self)
+        lost = {x for n in order for x, v in self[n].items() if v} - set(rows)
+        if lost:
+            raise ValueError(f"no row for {sorted(lost)}")
 
         def number(v):
-            t = f"{v:,.{digits}f}"
-            return t if t.strip("0.") else blank
+            if not v:
+                return blank
+            t = f"{v:,.{digits}f}" if round(abs(v), digits) >= 10000 else f"{v:.{digits}f}"
+            if not t.strip("-0."):
+                raise ValueError(f"{v:g} is printed as {t}: give the table more digits")
+            return t
 
         body = [[number(self[n].get(r, 0)) for n in order] for r in rows]
-        body.append([f"{self.total(n):,.{digits}f}" for n in order])
+        body.append([number(self.total(n)) for n in order])
         t = Table(c, body, head=[str(n) for n in order], left=[*(left or rows), sums], at=at, height=height, widths=widths)
         c.segment((t.x[0], t.bottom + height), (t.x[-1], t.bottom + height), color="muted", width=0.4)
         return t
@@ -60,7 +68,7 @@ class Sheet:
     """The drawing. Units have a key, so that a stream can name them."""
 
     def __init__(self, c):
-        self.c, self.box, self.way = c, {}, {}
+        self.c, self.box, self.way = c, {}, []        # way: (number or None, points)
 
     def unit(self, key, x, y, text="", w=1.9, h=0.85, colour=GREY, k=0.9, line=0.38, strong=False):
         """A box with its middle at (x, y) and upright words, one line or a list of lines."""
@@ -86,7 +94,7 @@ class Sheet:
         q = self.port(b, into, enter) if isinstance(b, str) else tuple(b)
         pts = [p, *via, q]
         arrow(self.c, pts, kind, colour, width, dash)
-        self.way[n] = pts
+        self.way.append((n, pts))
         long = [math.dist(s, t) for s, t in zip(pts, pts[1:])]
         left = at * sum(long)
         for (s, t), d in zip(zip(pts, pts[1:]), long):
@@ -124,14 +132,15 @@ class Sheet:
         return x0, y0, x1, y1
 
     def crossing(self, box):
-        """The numbers of the streams that cross the line `box` = (x0, y0, x1, y1), as (in, out): the program counts them."""
+        """The numbers of the streams that cross the line `box` = (x0, y0, x1, y1), as (in, out): the program counts them.
+        A stream without a number stands in the lists as None."""
         x0, y0, x1, y1 = box
 
         def inside(p):
             return x0 < p[0] < x1 and y0 < p[1] < y1
 
-        ins = [n for n, w in self.way.items() if not inside(w[0]) and inside(w[-1])]
-        outs = [n for n, w in self.way.items() if inside(w[0]) and not inside(w[-1])]
+        ins = [n for n, w in self.way if not inside(w[0]) and inside(w[-1])]
+        outs = [n for n, w in self.way if inside(w[0]) and not inside(w[-1])]
         return ins, outs
 
 
