@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-03-cp-of-five-gases from figs/P3/p3-03-cp-of-five-gases.py, function five; fig:tab-cp -->
-<metadata id="m3-figure">{"name": "p3-03-cp-of-five-gases", "source": "figs/P3/p3-03-cp-of-five-gases.py", "function": "five", "labels": ["fig:tab-cp"], "sha256": "958e299edbc6e7db742c50f145b77b2b19a5a300bf16197aa05f9a36c250e407", "kind": "graph", "sidecar": "07b870eec2beff8dbafdb57df3c6367dd132f3791c0f649f28b3dbcb5a5b1176", "alt": "Heat capacity against temperature from 298 to 1000 K. Hydrogen stays between 29 and 30, nitrogen climbs from 29 to 33, steam from 34 to 41, ammonia from 36 to 56, and carbon dioxide from 37 to 54 J for one mole and one kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-cp-of-five-gases", "source": "figs/P3/p3-03-cp-of-five-gases.py", "function": "five", "labels": ["fig:tab-cp"], "sha256": "958e299edbc6e7db742c50f145b77b2b19a5a300bf16197aa05f9a36c250e407", "kind": "graph", "sidecar": "3a2c415a197ea89afd88a5fbc589afbe20d68d25a789f12f3b5584f935359704", "alt": "Heat capacity against temperature from 298 to 1000 K. Hydrogen stays between 29 and 30, nitrogen climbs from 29 to 33, steam from 34 to 41, ammonia from 36 to 56, and carbon dioxide from 37 to 54 J for one mole and one kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

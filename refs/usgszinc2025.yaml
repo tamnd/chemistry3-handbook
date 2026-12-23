@@ -1,0 +1,11 @@
+key: usgszinc2025
+type: report
+title: "Mineral Commodity Summaries 2025: Zinc"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-zinc.pdf
+accessed: 2026-12-23
+open: true
+note: "Two pages on the year 2024."
+uses:
+  I1/13: "Most zinc covers steel."

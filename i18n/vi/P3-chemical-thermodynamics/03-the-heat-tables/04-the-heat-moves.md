@@ -10,13 +10,13 @@ Hãy trở lại với dự đoán của bạn. Ở 25 °C, phản ứng tạo a
 
 ## Hai đường đến cùng một đích {#sec:tab-two-ways}
 
-Bắt đầu từ nitrogen và hydrogen nguội, kết thúc ở ammonia nóng. @fig:tab-two-ways có hai cách đi.
+Bắt đầu từ nitơ và hydrogen nguội, kết thúc ở ammonia nóng. @fig:tab-two-ways có hai cách đi.
 
 ::: figure fig:tab-two-ways {fig=p3-03-two-ways-at-723 width=1}
 Từ khí nguội đến ammonia nóng. Một đường làm ấm bốn mol khí trước. Đường kia cho phản ứng trước, rồi làm ấm hai mol. Tính bằng kJ, đúng tỉ lệ, từ các bảng của [@janaf1998].
 :::
 
-- *Làm ấm trước.* Bạn phải làm ấm 1 mol nitrogen và 3 mol hydrogen từ 298 K lên 723 K. Việc này tốn 49,9 kJ. Rồi chúng phản ứng ở 723 K, với lượng nhiệt mà ta đang tìm.
+- *Làm ấm trước.* Bạn phải làm ấm 1 mol nitơ và 3 mol hydrogen từ 298 K lên 723 K. Việc này tốn 49,9 kJ. Rồi chúng phản ứng ở 723 K, với lượng nhiệt mà ta đang tìm.
 - *Phản ứng trước.* Phản ứng ở 298 K toả 91,8 kJ. Rồi bạn làm ấm 2 mol ammonia lên 723 K. Việc này tốn 36,0 kJ.
 
 Hai đường có cùng điểm đầu và cùng điểm cuối, nên hai tổng bằng nhau:
@@ -48,13 +48,13 @@ Phương trình này mang tên Gustav Kirchhoff. Ta gọi tên nó một lần, 
 Lấy $\Delta C_p$ ở đâu? Bạn cần nhiệt dung của từng khí, và @fig:tab-cp có năm khí.
 
 ::: figure fig:tab-cp {fig=p3-03-cp-of-five-gases width=1}
-Nhiệt dung của năm chất khí ở áp suất không đổi. Đến 700 K, hydrogen và nitrogen hầu như không thay đổi. Ammonia thì đi lên. Các điểm và các đường lấy từ các bảng của [@janaf1998].
+Nhiệt dung của năm chất khí ở áp suất không đổi. Đến 700 K, hydrogen và nitơ hầu như không thay đổi. Ammonia thì đi lên. Các điểm và các đường lấy từ các bảng của [@janaf1998].
 :::
 
 ::: example ex:tab-kirchhoff-ammonia (Phản ứng tạo ammonia ở 450 °C)
 *Bên trong ranh giới:* các khí của phản ứng, tất cả ở cùng nhiệt độ. *Đi qua ranh giới:* nhiệt, ở áp suất không đổi.
 
-Ở 298 K, nhiệt dung là 29,12 với nitrogen, 28,84 với hydrogen và 35,65 với ammonia, tính bằng J/(mol K). Vậy
+Ở 298 K, nhiệt dung là 29,12 với nitơ, 28,84 với hydrogen và 35,65 với ammonia, tính bằng J/(mol K). Vậy
 $$ \Delta C_p = 2 \times \qty{35.65}{} - \qty{29.12}{} - 3 \times \qty{28.84}{} = \qty{-44.3}{J/(mol K)}. $$
 *Câu trả lời thứ nhất.* Cứ làm như con số này không đổi. Từ 298 K đến 723 K là 425 K, nên
 $$ \Delta H(\qty{723}{K}) = -\qty{91.8}{} - \qty{0.0443}{} \times 425 = \qty{-110.6}{kJ/mol}. $$
@@ -64,7 +64,7 @@ $$ \Delta H(\qty{723}{K}) = -\qty{91.8}{} - \qty{13.9}{} = \qty{-105.7}{kJ/mol}.
 :::
 
 ::: figure fig:tab-area {fig=p3-03-delta-cp-as-area width=1}
-Đường trên là phần làm ấm chất phản ứng tốn, 1 mol nitrogen và 3 mol hydrogen. Đường dưới là phần làm ấm 2 mol ammonia tốn. Diện tích ở giữa là phần thay đổi của $\Delta H$. Tính từ [@janaf1998].
+Đường trên là phần làm ấm chất phản ứng tốn, 1 mol nitơ và 3 mol hydrogen. Đường dưới là phần làm ấm 2 mol ammonia tốn. Diện tích ở giữa là phần thay đổi của $\Delta H$. Tính từ [@janaf1998].
 :::
 
 @fig:tab-with-temperature có cả hai câu trả lời, ở mọi nhiệt độ từ 298 K đến 800 K. Với một bước một trăm kelvin, câu trả lời đơn giản đủ tốt cho phần lớn công việc. Với một lò nung thì không.
@@ -75,7 +75,7 @@ Nhiệt của phản ứng tạo ammonia theo nhiệt độ. Đường liền n�
 
 ## Vì sao đường của ammonia đi lên? {#sec:tab-store}
 
-@fig:tab-store vẽ ý này bằng hình. Khi bạn làm ấm hydrogen hay nitrogen, các phân tử bay nhanh hơn và xoay nhanh hơn. Ở những nhiệt độ này chúng chỉ làm được có thế. Phân tử ammonia còn biết gập, như chiếc ô trước gió. Ở dưới nhiệt độ phòng, nó hầu như không gập. Khí càng nóng thì càng nhiều phân tử gập, và việc gập lấy một phần nhiệt. Vì vậy thêm một kelvin nữa lại tốn hơn.
+@fig:tab-store vẽ ý này bằng hình. Khi bạn làm ấm hydrogen hay nitơ, các phân tử bay nhanh hơn và xoay nhanh hơn. Ở những nhiệt độ này chúng chỉ làm được có thế. Phân tử ammonia còn biết gập, như chiếc ô trước gió. Ở dưới nhiệt độ phòng, nó hầu như không gập. Khí càng nóng thì càng nhiều phân tử gập, và việc gập lấy một phần nhiệt. Vì vậy thêm một kelvin nữa lại tốn hơn.
 
 ::: figure fig:tab-store {fig=p3-03-why-more-ways-to-store width=1}
 Nhiệt đi đâu trong hai chất khí. Cả hai phân tử đều bay và xoay. Ammonia còn gập, khí càng nóng càng gập nhiều. Các mũi tên chỉ để gợi ý, không theo tỉ lệ.

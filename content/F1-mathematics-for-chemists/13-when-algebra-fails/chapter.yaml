@@ -1,5 +1,5 @@
 title: When Algebra Fails
-budget: 44
+budget: 52
 concepts: [numerical-solution, stiff-equation]
 figures: [f1-13-lemon, f1-13-three-guesses, f1-13-halving, f1-13-halving-table, f1-13-log-axis-helps, f1-13-citric-acid, f1-13-shares, f1-13-two-curves-cross, f1-13-charge-scale, f1-13-no-steps, f1-13-lemon-three-views, f1-13-tangent-jump, f1-13-digits-double, f1-13-tangent-fails, f1-13-both-together, f1-13-gas-jump, f1-13-one-step, f1-13-euler-steps, f1-13-heun, f1-13-error-and-step, f1-13-chain-in-steps, f1-13-n2o5-steps, f1-13-blow-up, f1-13-three-steps, f1-13-stiff-pair, f1-13-hare-and-tortoise, f1-13-backward, f1-13-three-factors, f1-13-program-says, f1-13-four-tests, f1-13-total-drifts, f1-13-half-the-step, f1-13-what-was-missing, f1-13-kitchen-setup, f1-13-kitchen-row, f1-13-too-short, f1-13-to-and-fro, f1-13-chapter-map, f1-13-prob-roots, f1-13-prob-next-step, f1-13-prob-table, f1-13-prob-steps, f1-13-prob-fixed-point, f1-13-prob-base, f1-13-prob-heun, f1-13-prob-keeps-the-sum]
 sources: [iupac2026, penniston2008, fda2007, mactutorabel, scipybrentq2026, daniels1921, curtiss1952, rastigejev2007, matthews2007, ward2007, usdafdc2025, strang1991]

@@ -1,0 +1,8 @@
+"A graph of the temperature across four plates, from 12 cm left of the middle to 12 cm right. All have two humps of 200 degrees at 6 cm. The copper line hardly sinks between them, to 192 degrees in the middle. Aluminium has 187, iron 158 and stainless steel only 87 degrees in the middle. At the edge the order is the same.": "Đồ thị nhiệt độ dọc theo bốn tấm kim loại, từ 12 cm bên trái tâm đến 12 cm bên phải. Đường nào cũng có hai đỉnh 200 độ ở 6 cm. Đường của đồng hầu như không hạ xuống giữa hai đỉnh, còn 192 độ ở tâm. Ở tâm, nhôm có 187, sắt 158 và thép không gỉ chỉ 87 độ. Ở mép, thứ tự cũng như thế."
+"temperature of the plate, °C": "nhiệt độ của tấm kim loại, °C"
+"distance from the middle, cm": "khoảng cách tới tâm, cm"
+"copper": "đồng"
+"aluminium": "nhôm"
+"iron": "sắt"
+"stainless steel": "thép không gỉ"
+"flame": "lửa"

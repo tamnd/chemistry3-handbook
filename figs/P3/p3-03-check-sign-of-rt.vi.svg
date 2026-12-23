@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="158.47pt" viewBox="0 0 378.1 158.47">
 <!-- figure p3-03-check-sign-of-rt from figs/P3/p3-03-check-sign-of-rt.py, function check; fig:tab-check-sign -->
-<metadata id="m3-figure">{"name": "p3-03-check-sign-of-rt", "source": "figs/P3/p3-03-check-sign-of-rt.py", "function": "check", "labels": ["fig:tab-check-sign"], "sha256": "adbd065c84a9e6ac643ed7d3d9c339b301603aaa495784f1b31df0548b7d877b", "kind": "particles", "sidecar": "3c16f66b293e0d00216da154e68d411ea6348c1f2fa4e29289970086c96332df", "alt": "Reaction A: a liquid of four molecules of hydrogen peroxide under a lid, and after it four molecules of water with two of oxygen as a gas. Reaction B: a gas of two nitrogen and six hydrogen molecules under a lid, and after it four molecules of ammonia. The later place of the lid is a question."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-check-sign-of-rt", "source": "figs/P3/p3-03-check-sign-of-rt.py", "function": "check", "labels": ["fig:tab-check-sign"], "sha256": "adbd065c84a9e6ac643ed7d3d9c339b301603aaa495784f1b31df0548b7d877b", "kind": "particles", "sidecar": "d1bc19adc859a4fef45f7f30850e371e875a900695219c952a4ef5f677e015d1", "alt": "Reaction A: a liquid of four molecules of hydrogen peroxide under a lid, and after it four molecules of water with two of oxygen as a gas. Reaction B: a gas of two nitrogen and six hydrogen molecules under a lid, and after it four molecules of ammonia. The later place of the lid is a question."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

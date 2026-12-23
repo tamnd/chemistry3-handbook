@@ -1,9 +1,11 @@
 key: wikipediaperey2026
 type: web
 title: "Marguerite Perey"
-publisher: Wikipedia
+publisher: "Wikipedia"
 year: 2026
-url: https://en.wikipedia.org/wiki/Marguerite_Perey
+url: "https://en.wikipedia.org/wiki/Marguerite_Perey"
 accessed: 2026-12-23
 open: true
-note: "Read for the dates of her life, for her post as an assistant without a degree, for the Academy and for her work on safety. The year is the year of reading."
+note: "Element 87 was announced by another person, since she was a laboratory assistant. In 1962 she was the first woman to be elected to the French Academy of Sciences."
+uses:
+  I1/14: "Marguerite Perey, francium, and who read her paper aloud."

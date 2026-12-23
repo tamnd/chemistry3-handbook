@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p3-03-nitrogen-is-a-load from figs/P3/p3-03-nitrogen-is-a-load.py, function load; fig:tab-nitrogen -->
-<metadata id="m3-figure">{"name": "p3-03-nitrogen-is-a-load", "source": "figs/P3/p3-03-nitrogen-is-a-load.py", "function": "load", "labels": ["fig:tab-nitrogen"], "sha256": "3c9722f09dc67c208bc2936be0644c7606ce6fc7e8337226689f3a0194881ce8", "kind": "particles", "sidecar": "13b1aa70dcf8e52ace0a1ad44b04b8227d973864cc91c94588110d7ee5a56325", "alt": "Two boxes of products. With air: one carbon dioxide, two water and between seven and eight nitrogen molecules, 2327 K. With oxygen: only one carbon dioxide and two water, 5210 K by the simple account."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-nitrogen-is-a-load", "source": "figs/P3/p3-03-nitrogen-is-a-load.py", "function": "load", "labels": ["fig:tab-nitrogen"], "sha256": "3c9722f09dc67c208bc2936be0644c7606ce6fc7e8337226689f3a0194881ce8", "kind": "particles", "sidecar": "f977fdd3da683b14713fd4dd0a75375b30eb1d7a10c5e82a13be86864c1a719f", "alt": "Two boxes of products. With air: one carbon dioxide, two water and between seven and eight nitrogen molecules, 2327 K. With oxygen: only one carbon dioxide and two water, 5210 K by the simple account."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

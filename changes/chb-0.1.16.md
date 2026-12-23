@@ -1,0 +1,1 @@
+- Changed: The books use chb 0.1.16. The name of a volume of Mathematics 3.0 or Physics 3.0 is printed in words. The volumes for young children have a larger type. A heading right after a figure does not run over the foot of a page.

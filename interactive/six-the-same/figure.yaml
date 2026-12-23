@@ -10,13 +10,13 @@ inputs:
     step: 1
     start: 0
   - key: test
-    label: {en: "Test a neighbour, 1 to 6 (0 none)", vi: "Thử một ion bên cạnh, 1 đến 6 (0: không)"}
+    label: {en: "Test a neighbour, 1 to 6 (0 none)", vi: "Thử một hàng xóm, 1 đến 6 (0: không)"}
     min: 0
     max: 6
     step: 1
     start: 0
   - key: touch
-    label: {en: "Balls: 0 small, 1 so large that they touch", vi: "Quả cầu: 0 nhỏ, 1 lớn đến mức chạm nhau"}
+    label: {en: "Balls: 0 small, 1 so large that they touch", vi: "Quả bóng: 0 nhỏ, 1 to đến mức chạm nhau"}
     min: 0
     max: 1
     step: 1
@@ -51,7 +51,7 @@ say:
     vi: "Ion số {test} trái dấu và cách {r} pm. Có {other} ion khác cũng như vậy. Không có gì cho thấy nó là bạn cặp."
   touch:
     en: "Now the balls touch, as the ions do. You see less, because the outer ions hide the middle one. No gap parts one pair from the rest."
-    vi: "Bây giờ các quả cầu chạm nhau, như các ion thật. Bạn thấy ít hơn, vì các ion ngoài che ion ở giữa. Không khe nào tách một cặp khỏi phần còn lại."
+    vi: "Bây giờ các quả bóng chạm nhau, như các ion thật. Bạn thấy ít hơn, vì các ion ngoài che ion ở giữa. Không khe nào tách một cặp khỏi phần còn lại."
 # By hand: 564.02 / 2 = 282.01, and 6 - 1 = 5.
 checks:
   - in: {middle: 0, test: 0, touch: 0}
