@@ -27,7 +27,7 @@ The size of $d$ has dropped out.
 :::
 
 ::: lean der:odd-ceiling
-**A computer checked this.** Lean checked @eq:odd-ceiling for any number of readings that are not all equal. It also checked the least case of step 2. When all readings but one are equal, that one lies just at the ceiling, near or far.
+**A computer checked this.** Lean checked @eq:odd-ceiling for any number of readings that are not all equal. It also checked the least case of step 2. When all readings but one are equal, that one lies exactly at the ceiling, near or far.
 :::
 
 @fig:odd-ceiling-balance shows the least case for five readings: $s$ is at least $d\sqrt{5}/4 = 0.56\,d$, and $G$ is at most 1.79.
