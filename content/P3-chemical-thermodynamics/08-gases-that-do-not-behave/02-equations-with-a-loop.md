@@ -119,7 +119,7 @@ Look at @eq:fug-reduced again. There is no $a$ and no $b$ in it. If van der Waal
 $pV_\mathrm{m}/(RT)$ of six gases at 1.1, 1.2 and 1.5 of their critical temperatures. Each gas is measured in its own critical units [@nistgas2026]. The dashed curves are @eq:fug-reduced.
 :::
 
-Argon, methane and nitrogen fall on one curve almost perfectly. Carbon dioxide is close. Ammonia and water go a little way on their own. The dashed curves have the right form and lie too high. This is the *law of corresponding states*. Know two numbers of a gas, $T_\mathrm{c}$ and $p_\mathrm{c}$, and you know roughly all of its map.
+Argon, methane and nitrogen fall on one curve almost perfectly. Carbon dioxide is close. Ammonia and water go a little way on their own. The dashed curves have the right form. For argon they miss by up to 0.11, and for water by up to 0.22. This is the *law of corresponding states*. Know two numbers of a gas, $T_\mathrm{c}$ and $p_\mathrm{c}$, and you know roughly all of its map.
 
 Engineers wanted it better than roughly. They added a third number, the *acentric factor* $\omega$. It says how far the pressure of boiling at $0.7\,T_\mathrm{c}$ is below that of argon, in powers of ten:
 $$ \omega = -1 - \log_{10}\frac{p_\mathrm{s}(0.7\,T_\mathrm{c})}{p_\mathrm{c}}. $$
