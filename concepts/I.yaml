@@ -10,12 +10,12 @@
     en: diagonal relationship
   forms:
     en: [diagonal relationships]
-  home: I1/01-the-table-as-a-map
+  home: I1/01-the-table-as-a-map/03-one-step-right-one-step-down
   prerequisites: [electronegativity, atomic-radius]
 - id: secondary-periodicity
   term:
-    en: alternation down a group
-  home: I1/01-the-table-as-a-map
+    en: secondary periodicity
+  home: I1/01-the-table-as-a-map/04-two-steps-forward-one-back
   prerequisites: [periodic-law, shielding]
 - id: born-haber-cycle
   term:

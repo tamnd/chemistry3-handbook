@@ -12,4 +12,5 @@ open: true
 note: The last edition of the tables of the Bureau, in kilojoules at 25 degrees Celsius. It is free to read, but its tables have a copyright notice, so this book cites single values and prints no table from it.
 uses:
   A1/03: "The Gibbs energies of sodium carbonate with ten waters and with one, of sodium hydrogencarbonate, and of iodide and iodine in water, for the balances with the air at 25 °C."
+  I1/01: The heats and entropies behind the potentials of perchlorate, perbromate and periodate.
   I1/02: The heats of formation of the atoms, of the ions in the gas and in water, and of the salts.
