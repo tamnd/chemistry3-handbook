@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-pair-in-drain. The first product waits in the bend, and a card at the tap says so."""
+"""E1, Chapter 9, fig:scl-pair. The first product waits in the bend, and a card at the tap says so."""
 
 from _e1 import page
 from _e1_09 import BAD, GOOD

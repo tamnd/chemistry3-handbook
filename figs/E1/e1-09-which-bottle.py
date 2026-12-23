@@ -6,12 +6,12 @@ from _e1_ideas import box, link, question
 
 from chb.figlib import FULL, figure
 
-KINDS = (("stone", "an acid"), ("rust", "a chelator"), ("fat", "a surfactant"), ("colour", "a bleach"), ("germs", "disinfectant"))
+KINDS = (("stone", "an acid"), ("rust", "a chelator"), ("fat", "a surfactant"), ("colour", "a bleach"), ("germs", "clean first"))
 
 
 @figure("e1-09-which-bottle", size=(FULL, 3.4), kind="graph",
         alt="A tree with three questions. First: what kind of dirt is it? Five boxes follow, stone with an acid, rust with a chelator, fat with a "
-            "surfactant, colour with a bleach, germs with a disinfectant. Second: what is under it? Third: what does the label say? Each "
+            "surfactant, colour with a bleach, germs with the words clean first. Second: what is under it? Third: what does the label say? Each "
             "question has a way out at the right. At the end stands: one product, then rinse.")
 def tree(c):
     page(c, FULL, 3.4)

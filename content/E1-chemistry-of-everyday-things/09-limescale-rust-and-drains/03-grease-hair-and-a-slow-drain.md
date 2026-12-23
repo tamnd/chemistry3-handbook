@@ -10,7 +10,7 @@ The water in the basin goes down more slowly each week. One morning it stands. N
 A blocked drain, cut open. Three kinds of dirt hold each other: hair, fat, and the grey crumbs that soap makes with hard water.
 :::
 
-So the plug is a mixture. No one cleaner of this chapter fits all of it. But a hand does not ask what the plug is made of, and that is why the hand comes first.
+So the plug is a mixture. No single cleaner of this chapter fits all of it. But a hand does not ask what the plug is made of, and that is why the hand comes first.
 
 ## Why the pipe has a bend {#sec:scl-trap}
 
@@ -35,7 +35,7 @@ Four helpers without a warning on them. In the fourth picture a bucket stands un
 All four have one condition: there is no drain cleaner in the pipe. A plunger throws up what stands there, and an open bend lets it run over the hands. So ask everybody in the house first. If somebody has poured a cleaner in, or if nobody can say for sure, this drain is a job for a plumber who is told so.
 
 ::: pitfall pit:scl-soda-drain (Baking soda and vinegar open a drain)
-It foams, and it looks like work. The foam is carbon dioxide, the gas of @sec:scl-acid. A drain is open at the top, so the gas goes out where it finds no plug, and it does not push. What is left in the pipe is salty water, and a poison centre writes that the mixture is not likely to be strong enough for fat [@poisoncontroldrain2026]. The acid has used up the base. Two cleaners together were not two cleaners. They were none.
+It foams, and it looks like work. The foam is carbon dioxide, the gas of @sec:scl-acid. A drain is open at the top, so the gas goes out where it finds no plug, and it does not push. What is left in the pipe is water with a salt in it, sodium acetate, and a poison centre writes that the mixture is not likely to be strong enough for fat [@poisoncontroldrain2026]. The acid and the base have used each other up. Two cleaners together were not two cleaners. They were none.
 :::
 
 ## Three kinds in one shelf {#sec:scl-kinds}
@@ -51,7 +51,7 @@ The first kind is a strong base, most often sodium hydroxide, which is also call
 How strong is strong? The pH says it. One step of pH is a factor of ten in hydrogen ions (@sec:pro-factor). @fig:scl-ladder puts the bottle on one ladder with things that you know.
 
 ::: figure fig:scl-ladder {fig=e1-09-ladder-of-the-house width=1}
-The pH of things in a house. Bars and the full point are measured: lemon and vinegar [@fda2007], the tap water of one city [@reddy2016], bath soap [@tarun2014]. Open points are computed for a solution in water. In the red fields European law takes a product as one that burns the skin, unless a test shows something else [@clp2008, Annex I, 3.2].
+The pH of things in a house. Bars and the full point are measured: lemon and vinegar [@fda2007], the tap water of one city [@reddy2016], bath soap [@tarun2014]. Open points are computed for a solution in water: 0.10 mol of washing soda in a litre, and 40 g of caustic soda in a litre. For baking soda the amount hardly matters. In the red fields European law takes a product as one that burns the skin, unless a test shows something else [@clp2008, Annex I, 3.2].
 :::
 
 ::: example ex:scl-ph-ladder (From the salad to the drain)
@@ -59,7 +59,7 @@ How many steps lie between vinegar at pH 2.4 and a strong base at pH 14, and wha
 
 *The steps.* $14 - 2.4 = 11.6$. So it is more than eleven steps.
 
-*The factor.* Eleven steps are ten multiplied by itself eleven times, $10^{11}$. With the last part of a step it is $10^{11.6} = 4 \times 10^{11}$.
+*The factor.* Eleven steps are eleven tens multiplied together, $10^{11}$. The last six tenths of a step are a factor of $10^{0.6} = 4$. So the whole factor is $4 \times 10^{11}$.
 
 *Does that make sense?* Vinegar has \qty{0.0040}{mol/L} of hydrogen ions, because $10^{-2.4} = 0.0040$, and the base has \qty{1e-14}{mol/L}. The first divided by the second is $4 \times 10^{11}$ again.
 
@@ -72,15 +72,15 @@ In the middle of the ladder is water, and what is far away from it on either sid
 
 What does the base do to the fat? It cuts each molecule of fat into parts, and the larger parts are soap. It is the way in which soap is made, and Chapter 1 has a whole section on it. In a pipe this is a double gain. The fat is gone, and what came out of it goes away with water.
 
-Your skin has fat in it too, and hair and skin are both made of protein. A cleaner that takes fat and hair out of a pipe finds the same two things in a hand, and it finds water there as well (@fig:scl-skin). Skin that has met a strong base feels slippery, like soap, because soap is what it is turning into. The longer the base stays, the deeper it goes through the layers of the skin [@poisoncontroloven2026]. So with a base each second counts, and nobody should wait to see whether it gets worse.
+Your skin has fat in it too, and hair and skin are both made of protein. A cleaner that takes fat and hair out of a pipe finds the same two things in a hand, and it finds water there as well (@fig:scl-skin). Skin that has met a strong base feels slippery, like soap, because its fat is turning into soap. The longer the base stays, the deeper it goes through the layers of the skin [@poisoncontroloven2026]. So with a base each second counts, and nobody should wait to see whether it gets worse.
 
 ::: figure fig:scl-skin {fig=e1-09-skin-becomes-soap width=1}
 One change in two places. The base cannot know which fat is meant.
 :::
 
-This is why the label talks about gloves and goggles before it talks about the drain. The eye has no time at all.
+This is why the label talks about gloves and goggles before it talks about the drain. The eye has the least time of all.
 
-Read @fig:scl-label from the back to the front. The picture in the diamond shows a liquid that eats into a hand and into a bar of metal. There are only two signal words, "Warning" and "Danger", and this is the stronger one. The cap is part of the label too. The law asks for a closure that a child cannot open, and for a raised mark that a blind person can feel [@clp2008, Annex II, 3].
+Read @fig:scl-label from the back to the front. The picture in the diamond shows a liquid that eats into a hand and into a bar of metal. There are only two signal words, "Warning" and "Danger", and this is the stronger one. The cap is part of the label too. The law asks for a closure that is hard for a child to open, and for a raised mark that a blind person can feel [@clp2008, Annex II, 3]. Hard is not impossible. The closure wins time, and the bottle stands locked away all the same.
 
 ::: figure fig:scl-label {fig=e1-09-label-of-a-drain-cleaner width=1}
 The label of a drain cleaner, drawn after European rules. The product is invented. The words "Danger" and "Causes severe skin burns and eye damage" are those of the law [@clp2008].
@@ -100,7 +100,7 @@ It springs back. When the pipe is shut, a liquid that is poured in has nowhere t
 
 It is still there. If it did not open the drain, it stands in the bend. Whatever comes next meets it. A second product may be the other kind, an acid on a base. The two give off heat when they meet, and a full pipe has only one way out. A health department in New Jersey says it in three words about drain cleaners of different brands: "Never mix them" [@njbleach2026]. This is why a second bottle never follows the first.
 
-Our advice is dull: a sieve in the drain, and the hook when it gets slow. For the rest there is the plumber, who costs less than an eye. If an adult in your house uses such a product after all, the label is the only instruction. It says what to wear, how much, how long, and with how much water it is washed away. Children and animals are out of the room, a window is open, and the number of the poison centre is at hand. If it gets on the skin or in the eye, running water comes first, at once and for at least 15 minutes, and somebody calls while you rinse. If it is swallowed, call at once. @sec:scl-if has all first steps.
+Our advice is dull: a sieve in the drain, and the hook when it gets slow. For the rest there is the plumber. If an adult in your house uses such a product after all, the label is the only instruction. It says what to wear, how much, how long, and with how much water it is washed away. Children and animals are out of the room, a window is open, and the number of the poison centre is at hand. If it gets on the skin or in the eye, running water comes first, at once and for at least 20 minutes, and somebody calls while you rinse. If it is swallowed, call at once. @sec:scl-if has all first steps.
 
 ::: check chk:a-slow-drain
 1. Name the three things in a plug, and say for each where it came from.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="80.72pt" viewBox="0 0 386.72 80.72">
 <!-- figure e1-09-clean-then-disinfect from figs/E1/e1-09-clean-then-disinfect.py, function words; fig:scl-clean -->
-<metadata id="m3-figure">{"name": "e1-09-clean-then-disinfect", "source": "figs/E1/e1-09-clean-then-disinfect.py", "function": "words", "labels": ["fig:scl-clean"], "sha256": "e81f1269488b93900c290495990a0febe11b433dd88292640b8f0bbf53d26c86", "kind": "graph", "alt": "A table with three words. To clean takes dirt away with a detergent and water. To sanitize kills bacteria. To disinfect kills bacteria and viruses. The last two come after cleaning and rinsing, with a product that says so."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-clean-then-disinfect", "source": "figs/E1/e1-09-clean-then-disinfect.py", "function": "words", "labels": ["fig:scl-clean"], "sha256": "320e3980af4dedefcd14cc902d2dbf96c7d9ae2e2416e07e709c5772d6247929", "kind": "graph", "alt": "A table with three words. To clean takes dirt away with a detergent and water. To sanitize kills bacteria. To disinfect kills bacteria and viruses. The last two come after cleaning and rinsing, with a product that says so."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

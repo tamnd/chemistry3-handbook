@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-09-bleach-alone from figs/E1/e1-09-bleach-alone.py, function alone; fig:scl-alone -->
-<metadata id="m3-figure">{"name": "e1-09-bleach-alone", "source": "figs/E1/e1-09-bleach-alone.py", "function": "alone", "labels": ["fig:scl-alone"], "sha256": "4791573471ef6823442d2bc4a3c63061f2ed124ea052c92678951282550b8639", "kind": "drawing", "alt": "One closed bottle of bleach on a shelf of its own. Three reasons stand beside it: with an acid it gives chlorine, with ammonia it gives chloramines, and the label of another cleaner may hide one of the two."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-bleach-alone", "source": "figs/E1/e1-09-bleach-alone.py", "function": "alone", "labels": ["fig:scl-alone"], "sha256": "5fe67090c05ae49226a22a2c231675d84c30594fed0cc2667ab04df1bcf8cb09", "kind": "drawing", "alt": "One closed bottle of bleach on a shelf of its own. Three reasons stand beside it: with an acid it gives chlorine, with ammonia it gives chloramines, and the label of another cleaner may hide one of the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

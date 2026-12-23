@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-bleach-alone. One bottle on its own shelf, and three reasons."""
+"""E1, Chapter 9, fig:scl-alone. One bottle on its own shelf, and three reasons."""
 
 from _e1 import page
 from _e1_09 import BAD, IRON

@@ -30,7 +30,7 @@ Citrate does the same, the ion of citric acid. So a citric acid cleaner can take
 
 The substances in rust removers differ, and so do their dangers. The acid of the oxalate in the figure is oxalic acid. By the European list it is harmful when it is swallowed and when it comes on the skin [@clp2026, Annex VI]. Some removers for rust contain hydrofluoric acid. The same list gives this acid the words "fatal in contact with skin" and "causes severe skin burns and eye damage". It also attacks each kind of stone, granite too [@naturalstone2026].
 
-Such an acid may not hurt at first. After a thin solution the burn can show itself up to a day later [@ukhsa2024]. If a rust remover has touched the skin and you do not know what is in it, do not wait for pain. Take off what is wet, rinse at once with much running water, and call the emergency number while you rinse.
+Such an acid may not hurt at first. After a thin solution the burn can show itself up to a day later [@ukhsa2024]. If a rust remover has touched the skin and you do not know what is in it, do not wait for pain. Take off what is wet, rinse at once with plenty of running water, and call the emergency number while you rinse.
 
 The front of the pack may say "rust" in friendly letters in both cases. The difference is in the small print on the back.
 

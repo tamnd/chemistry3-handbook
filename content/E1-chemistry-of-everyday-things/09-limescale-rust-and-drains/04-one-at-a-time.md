@@ -2,9 +2,9 @@
 title: One at a time
 ---
 
-A person who worked in a restaurant in New Jersey opened the dishwasher one day, and strong fumes came out. The person had asthma, and died. The machine was not broken. A product against limescale and a bleach had met inside it [@njbleach2026]. Each of the two was in the house for a good reason, and each had a label. Nobody had wanted to mix anything.
+A person who worked in a restaurant in New Jersey opened the dishwasher one day, and strong fumes came out. The person had asthma, and died. A product against limescale and a bleach had met inside it [@njbleach2026]. Both are products that a kitchen uses. The report does not say who put them in, or when.
 
-Such an accident needs no mad scientist with two flasks. It needs one person after another, or one bottle after another, for the sake of a cleaner sink. So this section has two laws. The first tells you what to take. The second tells you what to leave.
+Such an accident needs no mad scientist with two flasks. One person after another is enough, or one bottle after another, for the sake of a cleaner sink. So this section has two laws. The first tells you what to take. The second tells you what to leave.
 
 ## Like the dirt {#sec:scl-kinds-of-dirt}
 
@@ -39,7 +39,7 @@ The second question is the one that people forget. An acid that fits the crust a
 
 *The button of the toilet* looks clean. Many hands touch it, so germs are the question. It is cleaned first and wiped with clear water, and a disinfectant comes after that if one is needed.
 
-*The order.* None of the four products may meet another one. So it is not one round with four bottles. It is one product, much water, and the next one on another day. Most weeks the dish soap is enough for all.
+*The order.* None of the four products may meet another one. So it is not one round with four bottles. It is one product, plenty of water, and the next one on another day. Most weeks the dish soap is enough for all.
 :::
 
 ::: figure fig:scl-bathroom {fig=e1-09-fat-stone-colour-germs width=1}
@@ -48,15 +48,15 @@ Four stains with four names. None of them asks for a "strong" cleaner.
 
 ## Clean is one word, disinfected is another {#sec:scl-disinfect}
 
-"It kills 99.9 percent of all bacteria" stands on many bottles. Does it clean, then? The two words mean two things (@fig:scl-clean).
+"It kills 99.9 percent of all bacteria" stands on many bottles. Does it clean, then? To clean and to disinfect are two things (@fig:scl-clean).
 
 ::: figure fig:scl-clean {fig=e1-09-clean-then-disinfect width=1}
 Three words with three meanings, after the Environmental Protection Agency of the United States [@epaclean2026].
 :::
 
-To clean is to take the dirt away, and many germs leave with it. To disinfect is to kill what has stayed. A disinfectant works on what it touches. Under a layer of fat it touches the fat. So cleaning comes first, and a disinfectant on a dirty table is mostly wasted. Then the cleaner is rinsed away with water, and only then comes the disinfectant. A disinfectant is often a bleach, and bleach does not meet dish soap either.
+To clean is to take the dirt away, and many germs leave with it. To disinfect is to kill what has stayed. Some labels say "sanitize": this kills bacteria, and it does not promise to kill viruses. A disinfectant works on what it touches. Where fat lies over the germs, it touches only the fat. So cleaning comes first, and a disinfectant on a dirty table is mostly wasted. Then the cleaner is rinsed away with water, and only then comes the disinfectant. A disinfectant is often a bleach, and bleach does not meet dish soap either.
 
-It also needs time. The label gives a *contact time*, which is how long the surface must stay wet [@epaclean2026]. Who wipes it dry after five seconds has wetted the germs and gone away.
+It also needs time. The label gives a *contact time*, which is how long the surface must stay wet [@epaclean2026]. Whoever wipes it dry after five seconds has wetted the germs and gone away.
 
 Most homes need cleaning each day and a disinfectant on few days, for example when somebody is ill. And the smell says nothing about either. A smell is a substance in the air. It tells you that some of the product has left the table and gone to your nose.
 
@@ -67,6 +67,8 @@ One product in the table can be a cleaner of colour, a disinfectant and a poison
 With an acid it gives off chlorine, a poisonous gas. With ammonia, which is in some glass cleaners, it gives off chloramines, and these are poisonous gases too [@njbleach2026]. Both attack the eyes and the lungs, and in a small bathroom there is no place to stand where they are not.
 
 The third reason in @fig:scl-alone is about words. Suppose that you know the first two by heart. You take a new product, and its label says neither "acid" nor "ammonia". It has a long name in its place. Do you know whether the name belongs to one of the two? Few people do. So the rule does not ask you to know it. Bleach meets no other cleaner, and that includes dish soap.
+
+There are other bleaches, with oxygen in place of chlorine, and the label says which one you have. The rule of the bucket holds for them too. Hydrogen peroxide is one of them, and the health department of New Jersey names it with vinegar among the pairs that are dangerous [@njbleach2026].
 
 ::: figure fig:scl-alone {fig=e1-09-bleach-alone width=1}
 Bleach on a shelf of its own, with the three reasons.
@@ -88,9 +90,9 @@ A poster for the inside of the cupboard door. The rule is large and the examples
 
 Because there is none. A shop has thousands of products, and their makers change them. Somebody with a list looks for a pair, does not find it, and takes this for a yes. The rule works the other way round. What is not allowed on the label is not allowed. You need to know nothing about the products, and a child can keep it.
 
-Three more pairs have nothing to do with a bucket, but the rule holds for them in the same way. A tincture of iodine never meets a cleaning product. Hair colours from two packs never meet, because the parts of a pack are made only for each other. And two medicines can have the same active ingredient under two names, so that the amounts add up. There the leaflet and the pharmacist decide.
+Two more pairs have nothing to do with a bucket, but the rule holds for them in the same way. Hair colours from two packs never meet, because the parts of a pack are made only for each other. And two medicines can have the same active ingredient under two names, so that the amounts add up. There the leaflet and the pharmacist decide.
 
-How well do people know this? In May 2020 a health agency in the United States asked 502 adults [@gharpure2020]. Of each 100 of them, 58 knew that bleach must not be mixed with ammonia, and 35 knew it about vinegar. And 39 had done at least one risky thing with a cleaner in the month before, to keep the coronavirus away: bleach on food, for example, or a household cleaner on the skin.
+How well do people know this? In May 2020 a health agency in the United States asked 502 adults on the internet [@gharpure2020]. Of each 100 of them, 58 knew that bleach must not be mixed with ammonia, and 35 knew it about vinegar. And 39 said that they, or somebody in their home, had done at least one risky thing with a cleaner in the month before. They had done it to keep the coronavirus away. Some had put bleach on food, for example, and some had used a household cleaner on the skin.
 
 Vinegar has the lower number, and this is no wonder. It is a food. How should it be a danger? By itself it hardly is. But an acid is an acid, also when it comes from apples [@poisoncontrolvinegar2026]. @fig:scl-hidden has it among its relatives.
 
@@ -134,7 +136,7 @@ Three accidents and what comes first. The call goes to the poison centre or to t
 
 **Bad air.** Go out at once and take the others with you. Leave the bottles where they are. Call from outside. Nobody goes back in, not to close a cap and not to pour something away. If somebody is still inside, say so first when you call.
 
-**In the eye or on the skin.** Rinse at once with running water, for at least 15 minutes, and take off what is wet. A poison centre says 15 to 20 minutes for the eye [@poisoncontrol2026]. It feels long. Somebody else can call while you rinse.
+**In the eye or on the skin.** Rinse at once with running water, for at least 20 minutes, and take off what is wet. This is what a poison centre says for the skin [@poisoncontroloven2026], and for the eye it says 15 to 20 minutes [@poisoncontrol2026]. It feels long. Somebody else can call while you rinse.
 
 **Swallowed.** Call at once, and do not make the person throw up [@poisoncontrolfirstaid2026]. What burned on the way down burns again on the way up. Have the bottle in your hand when you call, because they will ask for the name on it.
 

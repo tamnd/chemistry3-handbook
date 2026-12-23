@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure e1-09-stain-by-kind from figs/E1/e1-09-stain-by-kind.py, function kinds; fig:scl-dirt -->
-<metadata id="m3-figure">{"name": "e1-09-stain-by-kind", "source": "figs/E1/e1-09-stain-by-kind.py", "function": "kinds", "labels": ["fig:scl-dirt"], "sha256": "3d51a7899cf4b5388df9b638ce2cb9e429706c1ffbd514c83873505632f9b0cb", "kind": "graph", "alt": "A table with five kinds of dirt. Stone is pale and hard, and an acid takes it. Rust is brown, and a chelator takes it. Water rolls off fat, and a surfactant takes it. Colour sits flat in the threads, and a bleach takes it. Germs are not seen: first clean, then use a disinfectant."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-stain-by-kind", "source": "figs/E1/e1-09-stain-by-kind.py", "function": "kinds", "labels": ["fig:scl-dirt"], "sha256": "b890661d33c34a54d37a612427bce4c974b492e8d2588400e365fe815ab85432", "kind": "graph", "alt": "A table with five kinds of dirt. Stone is pale and hard, and an acid takes it. Rust is brown, and a chelator takes it. Water rolls off fat, and a surfactant takes it. Colour sits flat in the threads, and a bleach takes it. Germs are not seen: first clean, then use a disinfectant."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

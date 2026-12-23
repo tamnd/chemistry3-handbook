@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-splash. Two reasons for goggles and gloves, and why a second product is never the answer."""
+"""E1, Chapter 9, fig:scl-lid. Two reasons for goggles and gloves, and why a second product is never the answer."""
 
 from _e1 import page
 from _e1_09 import BAD

@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-kinds-of-dirt. Five kinds of dirt, and what takes each of them."""
+"""E1, Chapter 9, fig:scl-dirt. Five kinds of dirt, and what takes each of them."""
 
 from _e1 import page
 

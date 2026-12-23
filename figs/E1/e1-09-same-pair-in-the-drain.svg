@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-09-same-pair-in-the-drain from figs/E1/e1-09-same-pair-in-the-drain.py, function drain; fig:scl-pair -->
-<metadata id="m3-figure">{"name": "e1-09-same-pair-in-the-drain", "source": "figs/E1/e1-09-same-pair-in-the-drain.py", "function": "drain", "labels": ["fig:scl-pair"], "sha256": "717ab7e5d31a078dcfb41c63bd496a420075b33f79dd78b3a96524f9f2baefee", "kind": "drawing", "alt": "Three frames of one drain. First a product stands in the pipe and has not opened it. Then the next day it still stands in the bend, though the basin looks empty. Last, a card at the basin says what is in the drain and since when, and no second product comes."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-same-pair-in-the-drain", "source": "figs/E1/e1-09-same-pair-in-the-drain.py", "function": "drain", "labels": ["fig:scl-pair"], "sha256": "1bc0f5eb6f52c577b38c291497a3eebb7162e0796ad5b161bc3f9f65861d1c05", "kind": "drawing", "alt": "Three frames of one drain. First a product stands in the pipe and has not opened it. Then the next day it still stands in the bend, though the basin looks empty. Last, a card at the basin says what is in the drain and since when, and no second product comes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

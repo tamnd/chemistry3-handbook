@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-hidden-acid. Four invented packs, and an acid in each of them."""
+"""E1, Chapter 9, fig:scl-hidden. Four invented packs, and an acid in each of them."""
 
 from _e1 import page
 from _e1_label import pack

@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-clean-disinfect. Three words that are not the same."""
+"""E1, Chapter 9, fig:scl-clean. Three words that are not the same."""
 
 from _e1 import page
 

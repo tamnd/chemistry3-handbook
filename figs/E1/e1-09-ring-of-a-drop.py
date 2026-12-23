@@ -1,4 +1,4 @@
-"""E1, Chapter 9, fig:scl-tap. Rings of dried drops on a tap."""
+"""E1, Chapter 9, fig:scl-ring. Rings of dried drops on a tap."""
 
 from _e1 import page
 from _e1_09 import name_in_photo

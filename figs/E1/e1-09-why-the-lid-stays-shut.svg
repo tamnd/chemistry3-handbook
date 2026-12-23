@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure e1-09-why-the-lid-stays-shut from figs/E1/e1-09-why-the-lid-stays-shut.py, function splash; fig:scl-lid -->
-<metadata id="m3-figure">{"name": "e1-09-why-the-lid-stays-shut", "source": "figs/E1/e1-09-why-the-lid-stays-shut.py", "function": "splash", "labels": ["fig:scl-lid"], "sha256": "751ded616a7498fa5049ae04b2ae1b86cbe00d411585c15a1ed8c1e23f557f6e", "kind": "drawing", "alt": "Three frames of a blocked drain in section. One: the pipe gets hot. Two: drops spring back out of the basin. Three: the first product still stands in the bend when somebody thinks of a second one, with a red bar across the drain."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-why-the-lid-stays-shut", "source": "figs/E1/e1-09-why-the-lid-stays-shut.py", "function": "splash", "labels": ["fig:scl-lid"], "sha256": "32aa7d97c46cb5eb8ef8016ab6e8126e0820348b5db477e5e77206bd61480900", "kind": "drawing", "alt": "Three frames of a blocked drain in section. One: the pipe gets hot. Two: drops spring back out of the basin. Three: the first product still stands in the bend when somebody thinks of a second one, with a red bar across the drain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
