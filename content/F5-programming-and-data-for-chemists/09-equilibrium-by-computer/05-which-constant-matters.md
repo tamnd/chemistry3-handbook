@@ -74,7 +74,7 @@ The phosphate of the well water with the full list and with a list that lacks on
 ::: misconception mis:eqc-not-listed (What the program does not list is not there)
 *The idea:* the program would tell me if there were something else in the water.
 
-*What is true:* the program knows the 15 names that you gave it, and it divides the totals among them. If a species is missing, its share goes to the others, and every balance still closes. A program can find amounts. It cannot find names. For these you need chemistry, a second list to compare with, or a measurement (@lab:eqc-phosphate-buffers). We found no study on this idea.
+*What is true:* the program knows the 15 names that you gave it, and it divides the totals among them. If a species is missing, its share goes to the others, and every balance still closes. A program can find amounts. It cannot find names. For these you need chemistry, a second list to compare with, or a measurement (@lab:eqc-phosphate-buffers). And a balance that closes does not say that the water is good to drink: germs and nitrate are not on this list. We found no study on this idea.
 :::
 
 ::: figure fig:eqc-error-found {fig=f5-09-error-program-found-it width=0.95}

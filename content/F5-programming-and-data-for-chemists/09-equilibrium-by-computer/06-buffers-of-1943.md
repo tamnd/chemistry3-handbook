@@ -61,4 +61,4 @@ And step 7? A wrong constant would move all 16 by the same amount. Our 7.207 is 
 
 **Look at yourself, too.** After step 2 you had 7.20, a good number with a good reason. Would you have doubted it without the measurement? It is wrong by half a unit of pH, and nothing in the calculation looked strange.
 
-**Change one thing.** Mix one part of A1 with nine parts of water. Many people learn that a buffer keeps its pH when it is diluted. Give the program a tenth of each amount: with the rule of Davies the pH goes from 6.79 to 6.95. The solution A14 in the table is nearly this mixture, and it was measured at 6.940. The ratio of the two phosphates did not change. The salt did.
+**Change one thing.** Let the program mix one part of A1 with nine parts of water. Many people learn that a buffer keeps its pH when it is diluted. With a tenth of each amount and the rule of Davies, the pH goes from 6.79 to 6.95. The solution A14 in the table is nearly this mixture, and it was measured at 6.940. The ratio of the two phosphates did not change. The salt did.
