@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure f5-03-photo-knows from figs/F5/f5-03-card.py, function photo; fig:fil-photo-knows -->
-<metadata id="m3-figure">{"name": "f5-03-photo-knows", "source": "figs/F5/f5-03-card.py", "function": "photo", "labels": ["fig:fil-photo-knows"], "sha256": "f324753a99045c35a5dc3dd0398ff26d263b124f19b7fea71836109fc91077c2", "kind": "drawing", "alt": "Left a photograph of a glass with blue water. Right the head of its file with invented values: time 2026-05-05 14:12, exposure time 1/60 s, sensitivity ISO 200, model of the phone, and the place, which is marked with the words: take it out before you share the file."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-photo-knows", "source": "figs/F5/f5-03-card.py", "function": "photo", "labels": ["fig:fil-photo-knows"], "sha256": "02a37fa0959937c8473dfba779f34e2280ffcd11b2d269808eb8a095dc99c605", "kind": "drawing", "alt": "Left a photograph of a glass with blue water. Right the head of its file with invented values: time 2026-05-05 14:12, exposure time 1/60 s, sensitivity ISO 200, model of the phone, and the place, which is marked with the words: take it out before you share the file."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-03-one-lost-character from figs/F5/f5-03-packed.py, function one_lost; fig:fil-one-lost-character -->
-<metadata id="m3-figure">{"name": "f5-03-one-lost-character", "source": "figs/F5/f5-03-packed.py", "function": "one_lost", "labels": ["fig:fil-one-lost-character"], "sha256": "440ab5a30f13d51ac54172d20f1143883b3f928eb4ab5d1e1e5f19462a7db388", "kind": "graph", "alt": "Two graphs of the 53 readings. Left, one character was lost in the packed line: from the 37th reading on all 17 dots lie 19 below the true line and end at 109. Right, one digit was lost in the plain numbers: a single dot has fallen from 35 to 5, and all others lie on the line."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-one-lost-character", "source": "figs/F5/f5-03-packed.py", "function": "one_lost", "labels": ["fig:fil-one-lost-character"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "Two graphs of the 53 readings. Left, one character was lost in the packed line: from the 37th reading on all 17 dots lie 19 below the true line and end at 109. Right, one digit was lost in the plain numbers: a single dot has fallen from 35 to 5, and all others lie on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

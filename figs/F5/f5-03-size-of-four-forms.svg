@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.23pt" height="160.09pt" viewBox="0 0 362.23 160.09">
 <!-- figure f5-03-size-of-four-forms from figs/F5/f5-03-packed.py, function four_forms; fig:fil-size-of-four-forms -->
-<metadata id="m3-figure">{"name": "f5-03-size-of-four-forms", "source": "figs/F5/f5-03-packed.py", "function": "four_forms", "labels": ["fig:fil-size-of-four-forms"], "sha256": "440ab5a30f13d51ac54172d20f1143883b3f928eb4ab5d1e1e5f19462a7db388", "kind": "graph", "alt": "Four bars for the same 53 readings. Plain numbers with a blank between them take 139 characters, letters in place of the blanks 87, steps 56, and steps with a count of what repeats 53."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-size-of-four-forms", "source": "figs/F5/f5-03-packed.py", "function": "four_forms", "labels": ["fig:fil-size-of-four-forms"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "Four bars for the same 53 readings. Plain numbers with a blank between them take 139 characters, letters in place of the blanks 87, steps 56, and steps with a count of what repeats 53."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

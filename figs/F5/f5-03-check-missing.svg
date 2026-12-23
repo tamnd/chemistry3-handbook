@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure f5-03-check-missing from figs/F5/f5-03-card.py, function check_missing; fig:fil-check-missing -->
-<metadata id="m3-figure">{"name": "f5-03-check-missing", "source": "figs/F5/f5-03-card.py", "function": "check_missing", "labels": ["fig:fil-check-missing"], "sha256": "f324753a99045c35a5dc3dd0398ff26d263b124f19b7fea71836109fc91077c2", "kind": "drawing", "alt": "A sheet with seven lines: sample;blue 3, instrument;lamp box 2, date;04-05-26, nm;A, 500;0.112, 520;0.236, 540;0.351."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-check-missing", "source": "figs/F5/f5-03-card.py", "function": "check_missing", "labels": ["fig:fil-check-missing"], "sha256": "02a37fa0959937c8473dfba779f34e2280ffcd11b2d269808eb8a095dc99c605", "kind": "drawing", "alt": "A sheet with seven lines: sample;blue 3, instrument;lamp box 2, date;04-05-26, nm;A, 500;0.112, 520;0.236, 540;0.351."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
