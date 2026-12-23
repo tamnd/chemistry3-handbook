@@ -16,16 +16,18 @@ Four saucers with labels on a high shelf, the scale, and the sheet for the numbe
 
 ::: lab lab:std-three-saucers (Three saucers) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="sugar 5 g, salt 5 g, baking-soda 5 g, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-You need four small flat saucers, 5 g each of sugar, table salt and baking soda, paper and a pencil for labels, a clean dry spoon, safety glasses, and a pocket scale that shows 0.01 g. Each saucer must be lighter than the largest load that is printed on the scale. Choose a shelf that is dry, quiet, and out of the reach of children and animals. The first day takes 20 minutes, and each day after it takes 5. An adult is there each time.
+You need four small flat saucers and 5 g each of sugar, table salt and baking soda. You also need paper and a pencil for labels, a clean dry spoon, safety glasses, and a pocket scale that shows 0.01 g. Each saucer must be lighter than the largest load that is printed on the scale. Choose a shelf that is dry, quiet, and out of the reach of children and animals. The first day takes 20 minutes, and each day after it takes 5. An adult is there each time.
 
 ::: safety
 
 Read this first. Three white powders that look the same stand in a home for a week. That is the danger.
 
+- **Who is there:** no child under six years and no animal is in the room while the powders or the scale are on the table.
 - **Labels:** write the label before the powder goes into the saucer. Each label says what it is and also "Lab, not food".
 - **The place:** a high shelf, out of the reach of children and animals, for the whole week. Not in the kitchen, and not beside food. For a small child even a few spoons of salt are dangerous [@poisoncontrolsalt2026].
 - **Nobody eats.** Not from the saucers and not at the end.
-- **Eyes:** powder in an eye hurts. Everybody at the table wears safety glasses while powder is poured or thrown away. If powder gets into an eye, rinse it at once with plenty of water and do not rub it. If it still hurts afterwards, see a doctor.
+- **If a child has eaten from a saucer:** call the poison centre at once, and do not make the child vomit. If the child is awake and breathes normally, give water to drink. If the child cannot be woken, does not breathe or has a seizure, call the emergency number [@poisoncontrolsalt2026]. Write both numbers here before you start: ______ and ______.
+- **Eyes:** powder in an eye hurts. Everybody at the table wears safety glasses while powder is poured or thrown away. If powder gets into an eye, take out contact lenses, and rinse at once with running water for at least 15 to 20 minutes. Do not rub. Then call the poison centre [@poisoncontrol2026].
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After each weighing the scale goes where no small child can reach it. If a child has swallowed a battery, call the emergency number of your country at once, and do not make the child vomit.
 - **Three powders and no more.** No washing soda, no cleaner, no drain opener and no unknown powder. Washing soda falls to a fine dust in the open air, which irritates the eyes, and it looks like the sugar beside it. Its line in this chapter is calculated.
 - **Nothing is mixed.** Each powder has its own saucer.
