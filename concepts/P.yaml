@@ -1008,7 +1008,7 @@
     vi: pha
   forms:
     en: [phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [state-function]
 - id: phase-diagram
   term:
@@ -1016,7 +1016,7 @@
     vi: giản đồ pha
   forms:
     en: [phase diagrams]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/01-two-phases-one-potential
   prerequisites: [phase, chemical-potential]
 - id: triple-point
   term:
@@ -1024,7 +1024,7 @@
     vi: điểm ba
   forms:
     en: [triple points]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: phase-rule
   term:
@@ -1032,7 +1032,7 @@
     vi: quy tắc pha
   forms:
     en: [rule of phases]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/04-maps-and-freedom
   prerequisites: [phase-diagram]
 - id: clapeyron-equation
   term:
@@ -1040,7 +1040,7 @@
     vi: phương trình Clapeyron
   forms:
     en: [equation of Clapeyron]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/02-the-slope-of-a-line
   prerequisites: [phase-diagram]
 - id: vapour-pressure
   term:
@@ -1048,7 +1048,7 @@
     vi: áp suất hơi
   forms:
     en: [vapour pressures]
-  home: P3/09-ice-water-steam
+  home: P3/09-ice-water-steam/03-the-vapour-line
   prerequisites: [phase-diagram]
 - id: activity
   term:
