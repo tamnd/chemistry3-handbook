@@ -151,7 +151,7 @@ Mặt của một cái bếp điện ở 300 °C. Bên cạnh nó có bốn ch�
 Trong @ex:bat-how-much-waits, vài con số được đưa ra mà không suy ra từ đâu. Đây là phần còn thiếu. Một chất phản ứng đi vào đều đặn trong thời gian $T$. Gọi $a(t)$ là phần chất, so với toàn bộ chất phản ứng, đang ở trong bình lúc $t$ mà chưa phản ứng. Nó bị dùng hết với chu kì bán rã $t_{1/2}$, nên trong một khoảng thời gian ngắn $\Delta t$ thì phần $k\,a\,\Delta t$ biến mất, với $k = 0{,}693/t_{1/2}$.
 
 1. Viết ra $a$ thay đổi thế nào trong một khoảng ngắn $\Delta t$ khi đang cho chất.
-2. Chứng tỏ rằng $a(t) = \dfrac{1 - e^{-kt}}{kT}$ là nghiệm và bắt đầu từ không.
+2. Chứng tỏ rằng $a(t) = \dfrac{1 - e^{-kt}}{kT}$ là nghiệm và bắt đầu từ 0.
 3. Tính $a$ ở cuối lần cho chất với $T = \qty{30}{min}$ và chu kì bán rã 1, 10 và 60 phút. So sánh với chương.
 4. Chu kì bán rã là 10 phút. Lúc cuối còn bao nhiêu đang chờ, nếu việc cho chất kéo dài 60 hoặc 120 phút? Muốn giảm một nửa lượng đang chờ thì phải trả bằng gì?
 :::

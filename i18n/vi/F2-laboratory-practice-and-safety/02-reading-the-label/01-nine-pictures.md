@@ -40,7 +40,7 @@ Hình tiếp theo trông gần như giống hệt, và rất dễ nhầm hai hì
 (a) Ngọn lửa và ngọn lửa trên vòng tròn. (b) Một ngọn nến trong không khí. (c) Vẫn ngọn nến ấy, vẽ trong không khí có thêm oxygen.
 :::
 
-Bình khí nói về áp suất. Khí bên trong có thể là nitrogen, thứ chiếm phần lớn không khí bạn thở, vậy mà cái bình vẫn có thể nổ tung khi bị nóng: "Chứa khí dưới áp suất; có thể nổ nếu gia nhiệt".
+Bình khí nói về áp suất. Khí bên trong có thể là nitơ, thứ chiếm phần lớn không khí bạn thở, vậy mà cái bình vẫn có thể nổ tung khi bị nóng: "Chứa khí dưới áp suất; có thể nổ nếu gia nhiệt".
 
 Bình xịt cũng chịu áp suất, và ở đây có một cái bẫy nhỏ. Trên nhãn của nó không có hình bình khí. Quy tắc xếp bình xịt vào một nhóm riêng, và nhóm ấy có hình ngọn lửa cùng một câu: "Thùng chứa chịu áp lực: Có thể nổ nếu gia nhiệt" [@clp2026, Annex I, 2.3]. @fig:lbl-bottle-under-pressure cho thấy vì sao phải để ý đến nhiệt. Trong nhiều bình xịt, thứ khí dùng để đẩy có một phần ở thể lỏng. Khi bình nóng lên, thêm chất lỏng ấy bay hơi, và áp suất tăng nhanh hơn nhiều so với khi bên trong chỉ có khí. Vì vậy nhãn ghi rằng bình không được nóng quá 50 °C. Chiếc ô tô đóng kín giữa trời nắng và cái kệ ngay trên bếp đều là chỗ không nên để bình xịt.
 
@@ -102,7 +102,7 @@ Nhầm theo chiều ngược lại còn tệ hơn: không có hình thì không 
 
 - **Có những tác hại chỉ có câu mà không có hình.** "Có hại đối với sinh vật thuỷ sinh với ảnh hưởng kéo dài" là một câu như thế. Bình xịt gần như không cháy thì có câu về chuyện nổ bình mà không có ngọn lửa.
 - **Danh mục có chỗ trống.** Một chất có thể không có tên trong đó vì chưa ai phân loại nó cho danh mục chung. Khi ấy nhà cung cấp phải tự xét. Danh mục không nói gì về muối ăn, mà cũng không nói gì về những chất chẳng hiền như muối, ví dụ aspirin.
-- **Có những tác hại không thuộc về hoá học.** Nước nóng không có hình thoi nào. Nitrogen chỉ có hình dành cho cái bình, vậy mà nếu bình rò trong một căn phòng nhỏ đóng kín, nó có thể đẩy hết không khí mà bạn thở ra ngoài.
+- **Có những tác hại không thuộc về hoá học.** Nước nóng không có hình thoi nào. Nitơ chỉ có hình dành cho cái bình, vậy mà nếu bình rò trong một căn phòng nhỏ đóng kín, nó có thể đẩy hết không khí mà bạn thở ra ngoài.
 
 ::: check chk:nine-pictures
 1. Trong @fig:lbl-which-picture thiếu mất các hình cảnh báo. Mỗi hình thoi trống phải có hình nào?

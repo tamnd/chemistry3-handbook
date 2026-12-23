@@ -56,7 +56,7 @@ Nam châm dưới mặt bếp quay ở cả hai hình, và cả hai núm chỉ 4
 
 Vậy làm sao biết là nó đang khuấy? Hãy nhìn thanh khuấy, đừng nhìn núm. Nếu không nhìn thấy thanh khuấy vì chất lỏng sẫm màu, hãy nhìn một thứ di chuyển cùng chất lỏng: một chỗ lõm nhỏ trên mặt, vài bọt khí, một mẩu chất rắn chạy vòng quanh. Nếu không thấy gì chuyển động, thì có lẽ chẳng có gì chuyển động cả.
 
-Thanh khuấy đã tuột thì chỉ có một cách để đưa nó trở lại. Hạ tốc độ xuống đến không, thanh khuấy tìm lại nam châm của mình và nằm yên, rồi tăng tốc độ lên từ từ. Quay nhanh hơn thì không bao giờ có ích. Làm thế, nam châm dưới mặt bếp chỉ chạy khỏi thanh khuấy nhanh hơn.
+Thanh khuấy đã tuột thì chỉ có một cách để đưa nó trở lại. Hạ tốc độ xuống đến 0, thanh khuấy tìm lại nam châm của mình và nằm yên, rồi tăng tốc độ lên từ từ. Quay nhanh hơn thì không bao giờ có ích. Làm thế, nam châm dưới mặt bếp chỉ chạy khỏi thanh khuấy nhanh hơn.
 
 Nhanh đến đâu là vừa? Mặt chất lỏng nên có một chỗ lõm nông, và mọi thứ cần trộn phải chuyển động. Một cái phễu ở giữa, sâu xuống tận thanh khuấy, trông như làm được nhiều hơn, nhưng khi ấy thanh khuấy đánh không khí vào chất lỏng và có thể đập vào thuỷ tinh. Nếu trong bình có chất rắn, phép thử là xem nó có rời khỏi đáy không. Cả ba trường hợp có trong @fig:bat-vortex-too-deep.
 
