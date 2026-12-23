@@ -14,7 +14,7 @@ On the page a length is the long side of a right triangle. An arrow in space has
 The length of an arrow in a box takes two right triangles. The first one lies on the floor. The second one stands on its long side.
 :::
 
-::: derivation der:vec-length (The length of an arrow)
+::: derivation der:vec-length (The length of an arrow) {lean="none: Lean defines the length of an arrow by this formula, so there is nothing left to prove"}
 1. *On the floor.* The first two components make a right triangle. Its long side $s$ has $s^2 = a_1^2 + a_2^2$.
 2. *Upright.* The side $s$ and the third component make a second right triangle, because the edge of the box stands at a right angle on the floor. Its long side is the arrow, and its length $a$ has $a^2 = s^2 + a_3^2$.
 
@@ -32,7 +32,7 @@ The components must stand at right angles to each other. The box of Pythagoras h
 
 Now the angle. Two bonds start at the same atom. Join their ends, and you have a triangle. You know its three sides, because each is the length of an arrow. So how large is the angle?
 
-::: derivation der:vec-cosines (The law of cosines)
+::: derivation der:vec-cosines (The law of cosines) {lean="none: the argument is two right triangles in a drawing, and each step uses Pythagoras"}
 Two sides $a$ and $b$ meet at the angle $\theta$. The third side is $d$. Drop a line from the end of $b$ onto the side $a$, at a right angle, as in @fig:vec-law-of-cosines.
 
 1. This line has the length $b\sin\theta$. It meets the side $a$ at the distance $b\cos\theta$ from the corner.
@@ -55,7 +55,7 @@ You could stop here: three lengths, three square roots, then @eq:vec-cosines. Bu
 
 Write the third side with components. It goes from the tip of $\mathbf{a}$ to the tip of $\mathbf{b}$, so it is the arrow $\mathbf{b} - \mathbf{a}$.
 
-::: derivation der:vec-dot (The angle from the components)
+::: derivation der:vec-dot (The angle from the components) {lean="none: Lean defines the angle by this formula, so a proof would go in a circle"}
 1. The square of the third side is
 $$ d^2 = (b_1 - a_1)^2 + (b_2 - a_2)^2 + (b_3 - a_3)^2. $$
 2. Multiply out and collect:
@@ -66,7 +66,7 @@ $$ a_1 b_1 + a_2 b_2 + a_3 b_3 = ab\cos\theta. $$ {#eq:vec-dot}
 
 On the left there are three products and a sum, with no root and no angle. On the right stands the angle. This number has a name.
 
-::: definition def:vec-dot (Scalar product)
+::: definition def:vec-dot (Scalar product) {lean="none: a definition, with nothing to prove"}
 The **scalar product** of two arrows $\mathbf{a}$ and $\mathbf{b}$ is the number
 $$ \mathbf{a}\cdot\mathbf{b} = a_1 b_1 + a_2 b_2 + a_3 b_3. $$ {#eq:vec-dot-def}
 It is equal to $ab\cos\theta$, where $\theta$ is the angle between the arrows when both start at the same point.
@@ -151,6 +151,10 @@ $$ 4 + 2\,(\cos\theta_{12} + \cos\theta_{13} + \cos\theta_{14} + \cos\theta_{23}
 4. So the six cosines add up to $-2$ or more, and their mean is $-\frac13$ or more. Not all of them can lie below the mean. At least one is $-\frac13$ or larger, and its angle is 109.47° or smaller.
 
 So in every arrangement at least one angle is 109.47° or smaller. In the cube all six are exactly 109.47°. No arrangement does better.
+:::
+
+::: lean der:vec-best-four
+**A computer checked this.** Lean checked this for arrows of any length, and also for more or fewer than four of them. Among $n$ arrows from one point, with $n$ at least 2, some two make an angle whose cosine is $-\frac{1}{n-1}$ or more. For three arrows this angle is 120° or smaller, and for four it is 109.47° or smaller. If no angle is smaller than that, all of them are equal to it. Lean also checked the six pairs of @der:vec-methane. That the bonds of a molecule keep as far apart as they can is chemistry, and it is not a part of the proof.
 :::
 
 So the answer to the question about the four sticks is 109.5°. And in step 3 you see when the best case comes: the sum of the arrows must be zero. With six equal angles the line reads $4 + 12\cos\theta = 0$, and this gives $-\frac13$ for the third time.
