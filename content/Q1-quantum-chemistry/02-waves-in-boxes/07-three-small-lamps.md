@@ -18,13 +18,13 @@ You light three small lamps, one after the other, and you read a voltage. Take a
 
 Read this box to its end before the first step. No chemical is used here, so there is no pictogram. The dangers are light near an eye, a warm battery, and small parts. You need no safety glasses, because nothing here can splash or fly.
 
-- **Only ordinary small LEDs,** one red, one green, one blue, as in the front of a radio. Never an ultraviolet LED, never one of high power, never one out of a lamp or a torch, and never a laser.
+- **Only ordinary small LEDs,** one red, one green, one blue, as in the front of a radio. The last part of the lab has a fourth one, a small white LED of the same kind. Never an ultraviolet LED, never one of high power, never one out of a lamp or a torch, and never a laser.
 - **Do not look into an LED from near.** Each lamp lies on the table and points at a sheet of white paper. You look at the light on the paper. This holds most of all for the blue one.
 - **The resistor first.** At least one resistor of 100 ohm is always in the circuit. An LED never touches the batteries without it.
 - **Two batteries of 1.5 V in a holder, and no other source.** No 9 V battery, no button cell, no charger and no socket in the wall.
 - **Never join one end of a battery to its other end** with a wire. The wire and the battery get hot. If something gets warm or smells, take the batteries out of the holder.
 - **The meter stays on volts.** Its plugs are in the sockets for volts, and you never turn it to amperes in this lab. On amperes it is like a bare wire.
-- **Small parts.** Nobody under six is in the room. Count the parts before and after: three LEDs, five resistors, two batteries. When somebody has swallowed one of them, call the emergency number at once.
+- **Small parts.** Nobody under six is in the room. Count the parts before and after: three LEDs (four with the white one), five resistors, two batteries. When somebody has swallowed one of them, call the emergency number at once.
 - **Afterwards:** take the batteries out of the holder. Keep the parts for the next lab where small children cannot reach them. Throw nothing of this lab into the waste bin: old batteries and old LEDs go to the collection for them.
 - **If something goes wrong:** if an eye still sees spots after some minutes, a doctor must look at it. Write the emergency number of your country here before you start: ______
 
@@ -33,6 +33,7 @@ Read this box to its end before the first step. No chemical is used here, so the
 **On the table.**
 
 - A red, a green and a blue LED. Write down the wavelength from the packet or from the page of the shop. The usual ones are near 630, 525 and 465 nm.
+- For the last part of the lab, if you do it: a small white LED of the same kind.
 - Five resistors of 100 ohm.
 - A holder with two batteries of 1.5 V, and wires with clips.
 - A multimeter on its range for direct voltage up to 20 V.
@@ -107,5 +108,5 @@ These are the causes that we expect, because no reader has sent a result yet.
 ## Change one thing
 
 - Read all three lamps at the *same* current of 2 mA from your curves. Does the slope get better?
-- Hold the red LED with its circuit for ten minutes in a cold place that is dry. Does its voltage go up or down? Ask first what the warmth paid.
-- Use a white LED. Its voltage is that of a blue one. What does this tell you about how it makes white light?
+- Lay the red LED with its circuit for ten minutes in a cold place that is dry. Stay with it, and take the batteries out after it. Does its voltage go up or down? Ask first what the warmth paid.
+- Use a small white LED of the same kind, never one out of a lamp or a torch. It needs its resistor, and it shines on the white paper, like the blue one. Its voltage is that of a blue one. What does this tell you about how it makes white light?
