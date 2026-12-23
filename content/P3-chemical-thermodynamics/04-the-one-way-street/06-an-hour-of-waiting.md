@@ -93,6 +93,6 @@ No reader has sent a result yet. These are the causes that we expect.
 
 ## Change one thing
 
-- Mix 150 g of warm water with 50 g of cold water. Is the sum larger or smaller? Compute it first.
+- Mix 150 g of warm water with 50 g of cold water. Is the sum larger or smaller? Compute it first, as in @exr:one-other-cups.
 - Let two cups with 25 °C and 25 °C meet. What is the sum now, and what does it say about @fig:one-coffee-and-room?
-- On paper: how much ice must be in the warm water so that the end is 0 °C, and what is the sum then?
+- On paper: how much ice must be in the warm water so that the end is 0 °C, and what is the sum then? This is the last part of @exr:one-other-cups.

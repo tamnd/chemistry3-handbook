@@ -100,7 +100,7 @@ One of the two roads used a thermometer, a pressure gauge and a bath. It did not
 
 $$ w_\mathrm{lost} = T_\mathrm{room}\,\Delta S_\mathrm{total} = \qty{293.15}{K}\times\qty{19.3}{J/K} = \qty{5660}{J}. $$ {#eq:one-lost-work}
 
-This is about 9 % of the heat of the coffee. Nobody took it, and the chance is gone. So the new entropy has a price tag: times the temperature of the room, it is the work that somebody could have had. For the jump of the piston in @sec:one-sand it is the same. Thomson called this the dissipation of energy [@thomson1882, p. 514]. The energy is all there, but it has moved to a place where nobody can use it.
+This is about 9 % of the heat of the coffee. Nobody took it, and the chance is gone. So the new entropy has a price tag: times the temperature of the room, it is the work that somebody could have had. For the jump of the piston in @sec:one-sand it is the same. The gas gains $\const[4]{R}\times\ln2 = 5.763$ J/K, and the bath loses $1240/298.15 = 4.159$ J/K. The rest is 1.604 J/K, and $298.15\times1.604 = 478$ J is the light area of @fig:one-the-lost-area. Thomson called this the dissipation of energy [@thomson1882, p. 514]. The energy is all there, but it has moved to a place where nobody can use it.
 
 ## And life? {#sec:one-life}
 

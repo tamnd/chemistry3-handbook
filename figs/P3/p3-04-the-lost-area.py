@@ -6,12 +6,12 @@ from chb.figlib import FULL, figure
 
 H = 2.6
 JUMP = 100 * (HIGH - LOW)
-assert round(JUMP) in (1239, 1240) and round(SLOW - JUMP) == 479
+assert round(SLOW) == 1718 and abs(JUMP - 1240) < 1           # the text prints 1718 - 1240 = 478
 
 
 @figure("p3-04-the-lost-area", size=(FULL, H), kind="graph",
         alt="Pressure against volume from 12.4 to 24.8 litres. A dark rectangle of the height 1 bar is the work of the jump, 1240 joules. Above it, up to the curve of "
-            "the slow path, lies a light area of 479 joules.")
+            "the slow path, lies a light area of 478 joules.")
 def lost(c):
     page(c, FULL, H)
     f = ph.Frame(c, (8, 30), (0, 2.2), box=(1.0, 0.85, 12.3, 5.5))
@@ -24,6 +24,6 @@ def lost(c):
     for v, p, pos in ((LOW, 2, 45), (HIGH, 1, 45)):
         c.circle(f(v, p), 0.09, color=None, fill="ink")
     say(c, *f(18.6, 0.5), "won in the jump: 1240 J")
-    say(c, *f(20.3, 1.85), "lost chance: 479 J", WORK, "right")
+    say(c, *f(20.3, 1.85), "lost chance: 478 J", WORK, "right")
     c.segment(f(20.3, 1.83), f(16.2, 1.25), color=WORK, width=0.6)
     say(c, *f(11.9, 1.2), "", pos="left")

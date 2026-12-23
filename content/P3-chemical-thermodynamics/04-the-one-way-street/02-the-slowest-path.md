@@ -6,7 +6,7 @@ title: The Slowest Path
 
 Is there any event that can run back? Look for one where hardly anything happens at each moment.
 
-One mole of a thin gas stands in a cylinder at 25 °C, and the air around it keeps it at this temperature. Sand lies on the piston and presses. At the start the gas has a pressure of 2 bar and a volume of 12.4 L. Now somebody takes away half of the weight in one grab. The piston jumps up, the gas fills 24.8 L, and it presses with 1 bar. The gas has pushed against 1 bar all the way, so the work that it did is
+One mole of a thin gas stands in a cylinder at 25 °C, and a large bath of water around it keeps it at this temperature. Above the piston there is no air, so only the weight on the piston presses. This weight is sand. At the start the gas has a pressure of 2 bar and a volume of 12.4 L. Now somebody takes away half of the weight in one grab. The piston jumps up, the gas fills 24.8 L, and it presses with 1 bar. The gas has pushed against 1 bar all the way, so the work that it did is
 $$ \qty{1}{bar}\times(\qty{24.79}{L}-\qty{12.39}{L}) = \qty{1240}{J}. $$
 
 To get the gas back, the person puts the whole weight on again. The piston falls, and this time 2 bar press over the same way. That costs 2479 J. The gas is where it was, and the person has paid 1240 J more than the gas gave. The money for the way back is not in the till.
@@ -54,16 +54,16 @@ For a reversible path the gap has to be as small as you like, and the time has n
 
 ## How far from the slowest path? {#sec:one-scale}
 
-@fig:one-the-lost-area shows a fast way out beside the slow one. The area that is missing is work that nobody got. It is not missing in the account. The gas has done less work, so it took in less heat from the air, and the energy stayed out there. No joule disappears. What disappears is a chance. This energy is now heat in a large bath of one temperature, and the sentence of Kelvin says that no engine in rounds makes work out of that.
+@fig:one-the-lost-area shows a fast way out beside the slow one. The area that is missing is work that nobody got. It is not missing in the account. The gas has done less work, so it took in less heat from the bath, and the energy stayed out there. No joule disappears. What disappears is a chance. This energy is now heat in a large bath of one temperature, and the sentence of Kelvin says that no engine in rounds makes work out of that.
 
 ::: figure fig:one-the-lost-area {fig=p3-04-the-lost-area width=1}
-One mole at 25 °C goes from 2 bar to 1 bar. The dark area is the work of the jump, 1240 J. The light area on top is what is missing to the 1718 J of the slow path.
+One mole at 25 °C goes from 2 bar to 1 bar. The dark area is the work of the jump, 1240 J. The light area on top, 478 J, is what is missing to the 1718 J of the slow path.
 :::
 
 We can put real events on a scale. Let the gas go out and back between the same two states, and ask which part of the work for the way in had come out on the way out. For the slowest path it is all of it. @fig:one-real-events-on-a-scale has some others.
 
 ::: figure fig:one-real-events-on-a-scale {fig=p3-04-real-events-on-a-scale width=1}
-How much of the work for the way back was won on the way out? The gas goes between 2 bar and 1 bar at 25 °C. The first four values are computed with equal steps. On the left end the gas streams into an empty flask and does no work at all.
+How much of the work for the way back was won on the way out? The gas goes between 2 bar and 1 bar at 25 °C. Where the figure names steps, they are equal. On the left end the gas streams into an empty flask and does no work at all.
 :::
 
 At the left end stands a gas that streams into an empty flask. Nothing pushes against it, so its work is zero, and all the work of the way back has to come from somebody. A tyre that bursts, a match and a falling glass are near this end. At the right end the scale has a mark and no event. A good piston in a slow engine comes near it, and so does a battery that gives a tiny current. Chapter 6 uses this.

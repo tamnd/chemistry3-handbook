@@ -9,7 +9,7 @@ Three sentences sound right after a first course on heat. Read each one and deci
 ::: misconception mis:one-entropy-kept (The entropy of the world stays the same)
 *"The coffee loses 194.6 J/K, so the room gains 194.6 J/K."*
 
-This is how energy behaves, and mass, and electric charge. In a physics course in the United States nearly two thirds of the students reasoned about entropy in this way, and the lessons changed little [@christensen2009]. But the room gains 213.9 J/K. The heat is the same on both sides and the temperatures are not, so $q/T$ cannot be the same. Entropy can be made, and it cannot be destroyed (@sec:one-coffee). For energy the first half of this is false, for entropy it is true, and @fig:one-misconception-entropy-kept shows both on one cup.
+This is how energy behaves, and mass, and electric charge. In a physics course in the United States nearly two thirds of the students reasoned about entropy in this way, and the lessons changed little [@christensen2009]. But the room gains 213.9 J/K. The heat is the same on both sides and the temperatures are not, so $q/T$ cannot be the same. Energy can be neither made nor destroyed. Entropy can be made, but it cannot be destroyed (@sec:one-coffee). @fig:one-misconception-entropy-kept shows both on one cup.
 :::
 
 ::: figure fig:one-misconception-entropy-kept {fig=p3-04-misconception-entropy-kept width=1}

@@ -46,7 +46,7 @@ A house needs 7000 J of heat each second. Outside it is 0 °C. One neighbour buy
 ## Two ideas at once
 
 ::: exercise exr:one-steel-in-oil {level=2 kind=computation}
-A piece of steel with a heat capacity of 600 J/K comes out of a furnace at 800 °C and goes into a large tank of oil at 40 °C, as in @fig:one-problem-cooling-steel. Compute the change of entropy of the steel, of the oil and of both. Then read the figure: which area is the heat, and which area shows that the total is above zero?
+A piece of steel with a heat capacity of 600 J/K comes out of a furnace at 800 °C and goes into a large tank of oil at 40 °C, as in @fig:one-problem-cooling-steel. Compute the change of entropy of the steel, of the oil and of both. Then read the figure: which area is the heat, and which length on the axis of $S$ shows that the total is above zero?
 :::
 
 ::: figure fig:one-problem-cooling-steel {fig=p3-04-problem-cooling-steel width=1}
@@ -79,12 +79,20 @@ $$ \Delta S = m c \ln\frac{(T_1+T_2)^2}{4T_1T_2}, $$
 where $c$ is the heat capacity of one gram. Show that this is above zero for any two different temperatures. Test the formula with the numbers of @lab:one-ice-and-water.
 :::
 
+::: exercise exr:one-other-cups {level=2 kind=computation}
+Take the water of @lab:one-ice-and-water, and let no heat get lost.
+
+1. You mix 150 g of water of 50 °C with 50 g of 0 °C. Compute the end and the sum of the two entropies. Is it larger or smaller than the +2.95 J/K of two equal cups?
+2. Two cups with 100 g each, both of 25 °C, meet. What is the sum?
+3. Ice of 0 °C is put into 100 g of water of 50 °C. How much ice melts until the water has 0 °C, and what is the sum then? One gram of ice needs 334 J to melt.
+:::
+
 ::: exercise exr:one-hand-and-cup {level=2 kind=estimation}
 You hold a cup with 200 g of cold tea. The skin of your hand has 33 °C, and the tea warms from 10 °C to 12 °C. How much entropy was made? Estimate first whether it is nearer to 0.004, 0.4 or 40 J/K.
 :::
 
 ::: exercise exr:one-real-stations {level=2 kind=data}
-@fig:one-real-power-stations gives for Heysham 727 K, 288 K and a share of 40 %, for West Thurrock 838 K, 298 K and 36 %, and for Calder Hall 583 K, 298 K and 19 %. For 1000 J of heat from the hot side, compute how much entropy each station makes in one round. Which station makes the least? Does the station with the largest share always make the least entropy?
+@fig:one-real-power-stations gives for Heysham 727 K, 288 K and a share of 40 %, and for Sizewell B 581 K, 288 K and 36 %. West Thurrock has 838 K, 298 K and 36 %, and Calder Hall has 583 K, 298 K and 19 %. For 1000 J of heat from the hot side, compute how much entropy each station makes in one round. Which station makes the least? Does the station with the largest share always make the least entropy?
 :::
 
 ## An evening each
@@ -115,5 +123,5 @@ On one square metre of leaves fall 500 J of light each second. In an hour the le
 :::
 
 ::: figure fig:one-problem-ts-loop {fig=p3-04-problem-ts-loop width=0.85}
-The round of @exr:one-ts-to-pv. The entropy counts from A.
+The round of @exr:one-ts-to-pv. The entropy counts from A. The axis of $T$ starts at 240 K, so the areas down to the edge of the figure are not the heats.
 :::
