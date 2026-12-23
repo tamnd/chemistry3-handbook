@@ -20,6 +20,7 @@ Read this first. The lab uses only cold water, but water on the floor, a bucket 
 - **The jug:** take one of plastic, because wet hands drop things and broken glass cuts.
 - **Eyes:** cold water needs no safety glasses, because nothing burns, breaks or flies.
 - **The phone:** it lies away from the basin and is not on a cable.
+- **The basin:** its drain is open the whole time.
 - **The floor:** spilled water on the floor is wiped up at once, because a wet floor is slippery.
 - **The bucket:** it holds at most 5 L, never stands where a small child can reach it, and is emptied at once onto the plants or into the sink, because a small child can drown in a few centimetres of water.
 - **Who is there:** no child under six years is in the room.
@@ -67,7 +68,7 @@ The places. The jug is under the tap, the phone lies on a dry place, and the buc
 
 **The particles:** in each second about three moles of water leave the tap. They do not know that you are measuring. The differences come from your hand, your eye and the clock.
 
-**The symbols:** you divide a volume by a time, $\dot V = V/t$. An error of 0.15 s in the time changes the volume by the water that runs in 0.15 s, for a short run and for a long run alike. In the long run it is the same error in a number that is twice as large.
+**The symbols:** you divide a volume by a time, $\dot V = V/t$. Your finger is late, and your eye misses the line a little. An error of 0.15 s in the time changes the volume by the water that runs in 0.15 s, for a short run and for a long run alike. In the long run it is the same error in a number that is twice as large.
 
 ## The analysis
 
@@ -89,7 +90,7 @@ Invented readings, made by a computer with a fixed start of its random numbers. 
 | Long runs: spread $s$, L/min | 0.07 | |
 | Long runs: $s$ in percent of the mean | 2.0 | |
 
-The two means agree, because the tap was the same. The spread is about half as large for twice the time. This is what the symbols said: the finger is as bad as before, but its error is shared by more water. With ten readings the spread itself is uncertain by about a quarter, so your ratio may well be 1.5 or 3.
+The two means agree, because the tap was the same. The spread is about half as large for twice the time. This is what the symbols said: the finger and the eye are as bad as before, but their error is shared by more water. With ten readings the spread itself is uncertain by about a quarter, so your ratio may well be 1.5 or 3.
 
 **The drip.** Say the jug reached the line for 50 mL after 17 minutes. That is 2.9 mL in a minute. A year has 525,600 minutes, so
 $$ \qty{2.9}{mL/min} \times \qty{525600}{min} = \qty{1.5e6}{mL} , $$

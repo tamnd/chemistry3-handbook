@@ -7,7 +7,7 @@ from _t1 import BACK, GREY, MASS, SUGAR, WATER, page, tint, words
 from chb.figlib import FULL, figure
 
 H = 2.6
-TOWNS = {"mass": ((2.1, 5.2), MASS, "kg"), "amount": ((11.3, 5.2), SUGAR, "mol"), "volume": ((6.7, 1.25), WATER, "L")}
+TOWNS = {"mass": ((2.1, 5.2), MASS, "g or kg"), "amount": ((11.3, 5.2), SUGAR, "mol"), "volume": ((6.7, 1.25), WATER, "L")}
 
 
 def road(c, a, b, gap=1.0):
@@ -22,7 +22,7 @@ def road(c, a, b, gap=1.0):
 
 
 @figure("t1-02-three-roads", size=(FULL, H), kind="drawing",
-        alt="Three towns in a triangle: mass in kilograms, amount in moles, volume in litres. The road from mass to amount is the molar mass M: divide by M, back multiply by M. The road from mass to volume is the density rho: divide by rho, back multiply. The road from amount to volume is the molar volume V m: multiply, back divide. At this road stands a note: for a gas, ask for temperature and pressure.")
+        alt="Three towns in a triangle: mass in grams or kilograms, amount in moles, volume in litres. The road from mass to amount is the molar mass M: divide by M, back multiply by M. The road from mass to volume is the density rho: divide by rho, back multiply. The road from amount to volume is the molar volume V m: multiply, back divide. At this road stands a note: for a gas, ask for temperature and pressure.")
 def way(c):
     page(c, FULL, H)
     road(c, "mass", "amount", 1.55)

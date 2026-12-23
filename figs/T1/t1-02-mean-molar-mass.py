@@ -23,8 +23,7 @@ def way(c):
     c.path([(X0, y), (X1, y), (X1, y - 0.16), (X0, y - 0.16)], closed=True, width=1.1, fill=tint(GREY, 0.6))
     for m in range(A, B + 1, 2):
         c.segment((at(m), y - 0.16), (at(m), y - 0.32), width=0.8)
-        if m not in (28, 30):
-            words(c, at(m), y - 0.6, str(m))
+        words(c, at(m), y - 0.6, str(m))
     for name, share, m, colour in AIR:
         h = 4.2 * share
         c.path([(at(m) - 0.5, y), (at(m) + 0.5, y), (at(m) + 0.5, y + h), (at(m) - 0.5, y + h)], closed=True, color=colour, width=1.0,

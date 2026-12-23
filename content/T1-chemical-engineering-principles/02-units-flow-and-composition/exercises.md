@@ -100,7 +100,7 @@ A garden hose is 19 mm wide inside and 20 m long. It carries 15 L of water in a 
 
 - *(a)* How fast is the water in the hose?
 - *(b)* The nozzle at its end has an opening of 6 mm. How fast is the water there? Do it once with the area and once with @thm:ucf-continuity.
-- *(c)* The hose has been lying in the sun, and the water in it is hot. How many seconds does it take until cool water comes out?
+- *(c)* The hose has been lying in the sun, and the water in it is hot enough to burn the skin. How many seconds does it take until cool water comes out?
 - *(d)* Now the pipeline of @sec:ucf-narrow-and-wide. It is 1288 km long and 1.22 m wide. In 1988 it carried up to 323,000 m³ of oil in a day. How many days was the oil on its way? The source says four and a half [@wikipediatransalaska2026].
 :::
 
@@ -161,7 +161,7 @@ In air the oxygen has a larger share of the mass than of the molecules.
 - *(a)* Show that for each substance in a mixture $w_i = y_i\,M_i/\bar M$.
 - *(b)* When is the share by mass larger, when smaller, and when equal?
 - *(c)* Can *all* substances of a mixture have a larger share by mass than by moles? Give a reason in words and one with the formula.
-- *(d)* You add a little of a heavy gas to air. Argon was heavier than the mean before. Can it become lighter than the mean, although no argon atom has changed?
+- *(d)* You add a heavy gas to air. Argon was heavier than the mean before. Can it become lighter than the mean, although no argon atom has changed?
 :::
 
 ::: exercise exr:ucf-water-of-a-day {level=3 kind=estimation}

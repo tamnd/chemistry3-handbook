@@ -58,7 +58,7 @@ $$ A_1 v_1 = A_2 v_2 . $$ {#eq:ucf-continuity}
 
 The rule belongs to *liquids*, because a liquid keeps its volume. A gas can be pressed together on its way, and then its litres change. For a gas the *mass* flow is the same at each place, as long as nothing is stored.
 
-Does the rule hold in a real pipe? Here is one that is 1288 km long. It carries oil through Alaska, and it is 1.22 m wide. In 2015 it carried 80,836 m³ of oil in a day [@wikipediatransalaska2026]. That is 0.936 m³ in each second. The opening has 1.17 m², so the oil should run with 0.80 m/s, the speed of a slow walk. From one end to the other it would need
+Does the rule hold in a real pipe? Here is one that is 1288 km long. It carries oil through Alaska, and it is 1.22 m wide. In 2015 it carried 80,836 m³ of oil in a day [@wikipediatransalaska2026]. That is 0.936 m³ in each second. The opening has 1.17 m², so the oil should run with 0.80 m/s, the speed of a stroll. From one end to the other it would need
 $$ \frac{\qty{1288000}{m}}{\qty{0.80}{m/s}} = \qty{1.61e6}{s} , $$
 nearly 19 days. The same source says that in 2018, with about the same flow, a drop of oil was on its way for 18 days. In 1988, when the pipe was at its fullest, it was four and a half. You can check that one with the flow of that year in @exr:ucf-hose.
 
@@ -93,7 +93,7 @@ Engineers have a habit that helps, and that can also confuse. They count the gas
 
 ## Three towns {#sec:ucf-three-towns}
 
-You have met three ways to say how much: mass, volume and amount. @fig:ucf-three-roads draws them as three towns with a road between each two. The road from mass to volume is the density. The road from mass to amount is the molar mass $M$. The road from amount to volume is the molar volume, and for a gas you have to look at the weather before you take it.
+You have met three ways to say how much: mass, volume and amount. @fig:ucf-three-roads draws them as three towns with a road between each two. The road from mass to volume is the density. The road from mass to amount is the molar mass $M$. It is in g/mol, so a mass in kilograms becomes grams first. The road from amount to volume is the molar volume, and for a gas you have to look at the weather before you take it.
 
 ::: figure fig:ucf-three-roads {fig=t1-02-three-roads width=1}
 Mass, volume and amount as three towns. Each road is a number that you look up. In one direction you multiply, in the other you divide.

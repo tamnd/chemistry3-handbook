@@ -76,7 +76,7 @@ There is a cheap way to do better. Hold the finger just as badly, but wait longe
 
 A flow can be small and still be a large amount in the end. A tap that drips once in each second loses 86,400 drops in a day. If twenty drops make a millilitre, that is
 $$ \frac{86{,}400}{20} \times \qty{1}{mL} = \qty{4320}{mL} , $$
-about 4.3 L in a day and nearly 1600 L in a year. The environment agency of the United States gives a much larger number for such a tap, more than 3000 gallons a year [@epaleakweek2026]. That is more than 11,000 L. The two do not contradict each other as badly as they seem to: whoever counts drops has to say how large a drop is. Drops from a thick tap are larger than drops from a thin tip.
+about 4.3 L in a day and nearly 1600 L in a year. The environment agency of the United States gives a much larger number for such a tap, more than 3000 gallons a year [@epaleakweek2026]. That is more than 11,000 L. Its drop must have about a third of a millilitre, seven times as much as ours. That is too large for a drop at a tap, and the page does not say how it was counted. So do not take our number or theirs. Measure your own drip, as in @lab:ucf-tap.
 
 ::: figure fig:ucf-ladder-of-flows {fig=t1-02-ladder-of-flows width=1}
 Five volume flows on one ruler. Each step to the right is ten times more. The drip and the tap are our round numbers. The pipeline is a mean of 2015, and the rivers are means over many years [@wikipediatransalaska2026; @wikipediariverdischarge2026].
