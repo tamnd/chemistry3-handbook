@@ -7,7 +7,7 @@ from chb.figlib import FULL, figure
 
 @figure("s14-01-who-takes-the-energy", size=(FULL, 2.3), kind="particles",
         alt="Two rows of three pictures. In the upper row two hydrogen atoms fly together, meet, and fly apart as fast as they came. In the lower row a "
-            "grey particle is near when they meet. It leaves with a long arrow, and the two atoms stay together.")
+            "grey particle touches them when they meet. It leaves with a long arrow, and the two atoms stay together.")
 def takes(c):
     page(c, FULL, 2.3)
     s, w, h = 0.0085, 3.55, 2.3
@@ -19,9 +19,10 @@ def takes(c):
             x = 3.75 + k * (w + 0.2)
             panel(c, x - w / 2, y - h / 2, x + w / 2, y + h / 2)
             if row:
-                q = ((x - 1.2, y + 0.75), (x - 0.35, y + 0.75), (x + 0.45, y + 0.75))[k]
+                q = ((x - 1.2, y + 0.75), (x - 0.31, y + 0.42), (x + 0.45, y + 0.75))[k]
                 c.circle(q, 0.2, color=PASSER, fill=tint(PASSER, 0.6), width=0.8)
-                c.arrow((q[0] + 0.25, q[1]), (q[0] + (0.7 if k < 2 else 1.2), q[1]), color=PASSER, width=1.0 if k < 2 else 2.0)
+                if k != 1:
+                    c.arrow((q[0] + 0.25, q[1]), (q[0] + (0.7 if k < 2 else 1.2), q[1]), color=PASSER, width=1.0 if k < 2 else 2.0)
             v = y - 0.25 if row else y
             if k == 1 or (row and k == 2):
                 molecule(c, (x, v), r, s * 37)

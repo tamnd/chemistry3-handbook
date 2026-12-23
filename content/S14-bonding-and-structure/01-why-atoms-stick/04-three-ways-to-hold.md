@@ -52,7 +52,7 @@ And the violet elements? Silicon looks like a metal and holds like carbon. For t
 
 ## The loners {#sec:tie-loners-sec}
 
-Five gases stay single at room temperature: helium, neon, argon, krypton and xenon. @fig:tie-loners shows them.
+Five gases stay single at room temperature: helium, neon, argon, krypton and xenon. @fig:tie-loners shows them. A sixth one, radon, is radioactive.
 
 ::: figure fig:tie-loners {fig=s14-01-loners width=1}
 Particles of five gases at room temperature. No atom has a partner. The atoms are drawn in one size, and in truth xenon is the largest.

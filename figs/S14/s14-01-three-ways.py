@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 
 @figure("s14-01-three-ways", size=(FULL, 2.75), kind="particles",
         alt="Three panels. Give: a sodium atom hands its outer electron to a chlorine atom, and a plus ion stands beside a minus ion. Share: two hydrogen "
-            "atoms hold one pair of electrons between them. Pool: nine plus ions of copper stand in rows, and the electrons are everywhere between them.")
+            "atoms hold one pair of electrons between them. Pool: nine plus ions of copper stand in rows, and nine electrons are everywhere between them.")
 def ways(c):
     page(c, FULL, 2.75)
     w = 4.3
@@ -45,7 +45,7 @@ def ways(c):
     # pool
     x = 9.1
     c.rounded_rect(x + 0.35, 1.15, x + 3.95, 5.95, 0.2, color=tint(MINUS, 0.5), width=0.8, fill=tint(MINUS, 0.88))
-    spots = ((0.75, 2.6), (1.6, 1.45), (1.7, 3.25), (2.75, 2.9), (2.65, 1.4), (3.65, 2.5), (0.7, 4.3), (1.6, 4.7), (2.65, 4.4), (3.6, 4.0), (2.2, 5.75), (0.65, 5.65))
+    spots = ((0.75, 2.6), (1.6, 1.45), (1.65, 2.75), (2.75, 2.9), (3.65, 2.5), (0.7, 4.3), (1.6, 4.4), (2.65, 4.4), (3.65, 5.6))
     for i in range(3):
         for j in range(3):
             q = (x + 1.15 + i * 1.0, 1.95 + j * 1.55)

@@ -42,7 +42,7 @@ chbFigure("choose-two-elements", (function () {
           x = 226 + 34 * i; y = 36 + 35 * j;
           out.push('<circle fill="var(--paper, #fff)" stroke-width="1.4" ' + ink("stroke", NON) + ' cx="' + x + '" cy="' + y + '" r="11"/>' + text("lab", x, y + 4.5, "+"));
         }
-        [[243, 24], [277, 53], [312, 30], [345, 55], [372, 88], [260, 88], [294, 90], [328, 121], [226, 53], [243, 120]].forEach(function (p) { out.push(ball(p[0], p[1], 4, false)); });
+        [[243, 24], [277, 53], [312, 30], [345, 55], [372, 88], [260, 88], [294, 90], [328, 121], [226, 53], [243, 120], [311, 64], [345, 90], [362, 121], [345, 22], [294, 121]].forEach(function (p) { out.push(ball(p[0], p[1], 4, false)); });
       } else {
         out.push(text("lab", 236, 66, NAME[first - 1], 24) + text("lab", 352, 90, NAME[second - 1], 24));
         out.push('<line class="ref" x1="294" y1="24" x2="294" y2="122"/>');

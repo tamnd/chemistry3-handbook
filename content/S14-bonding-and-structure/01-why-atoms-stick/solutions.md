@@ -47,7 +47,7 @@ Six pulls and four pushes. The count does not decide whether there is a bond.
 :::
 
 ::: solution exr:tie-count-h-and-he
-There are two nuclei and three electrons. Each nucleus pulls on each electron: $2 \times 3 = 6$ pulls. The two nuclei push each other, one push. Three electrons make three pairs, three pushes. Together that is four. The pulls to the nucleus of helium are twice as strong, because it has +2, so the count is not even fair. What decides is where the electrons can be. The place between has room for two. The third electron is left outside and pulls the nuclei apart.
+There are two nuclei and three electrons. Each nucleus pulls on each electron: $2 \times 3 = 6$ pulls. The two nuclei push each other, one push. Three electrons make three pairs, three pushes. Together that is four. The pulls to the nucleus of helium are twice as strong, because it has +2, so the count is not even fair. What decides is where the electrons can be. The place between has room for two. The third electron must stay outside, and there it works against the bond. How much the first two win and the third one loses, no count can tell. For hydrogen with helium nothing is left over.
 :::
 
 ::: answer exr:tie-order-four

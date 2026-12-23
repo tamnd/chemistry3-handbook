@@ -18,7 +18,7 @@ So the newspaper has it upside down. A bond is not a full tank. It is more like 
 
 ## What the grey particle is for {#sec:tie-third-particle}
 
-Now the film from the beginning can be explained. Two hydrogen atoms fall into the valley and get faster and faster. At the bottom they have 4.5 eV of motion. Where can it go? If nobody is near, it cannot go anywhere. The atoms run through the bottom, up the wall, and out again. A moment later they are apart. The upper row of @fig:tie-who-takes shows it.
+Now the film from the beginning can be explained. Two hydrogen atoms fall into the valley and get faster and faster. At the bottom they have 4.75 eV of motion, the whole depth of the valley. Where can it go? If nobody is near, it cannot go anywhere. The atoms run through the bottom, up the wall, and out again. A moment later they are apart. The upper row of @fig:tie-who-takes shows it.
 
 ::: figure fig:tie-who-takes {fig=s14-01-who-takes-the-energy width=1}
 Two hydrogen atoms meet. Without a third particle they fly apart again. In the lower row a grey particle hits them at the right moment and flies on faster than before. The energy goes with it, and the atoms stay.

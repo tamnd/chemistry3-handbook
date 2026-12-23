@@ -57,5 +57,5 @@ Finish your own table first.
 ## Change one thing {#sec:tie-lab-change}
 
 - Take the shaking at −186 °C. It is about 0.0075 eV. What is the last column now for argon? (We get 1.6. This is where argon becomes a liquid.)
-- A fourth curve has the length 121 pm. Which depth do you expect?
-- Suppose the axis of the energy had no numbers. Which of the three names could you still give, and which not?
+- A fourth curve has the length 121 pm. Which depth do you expect? (About 5.2 eV, because only $\ce{O2}$ has this length.)
+- Suppose the axis of the energy had no numbers. Which of the three names could you still give? (All three, because no two pairs in the table have the same length.)

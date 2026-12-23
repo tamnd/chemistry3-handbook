@@ -49,7 +49,7 @@ The pull wins when the atoms are some distance apart. Does it win at every dista
 The two forces on one nucleus of $\ce{H2}$, in billionths of a newton (calculated). Blue is the pull of both electrons toward the other atom. Striped orange is the push of the other nucleus.
 :::
 
-- **Far, at 200 pm.** The pull is 8.2 and the push 5.8. The pull wins, and the atoms come closer.
+- **Far, at 200 pm.** (1 pm is a billionth of a millimetre.) The pull is 8.2 and the push 5.8. The pull wins, and the atoms come closer.
 - **Right, at 74 pm.** Both are 42. The forces are large, but they cancel. Nothing moves the nuclei.
 - **Too near, at 50 pm.** The pull has grown to 58, but the push has grown to 92. The nuclei are driven apart.
 
