@@ -9,7 +9,7 @@ from chb.figlib import figure
 
 @figure("p6-01-tidy-or-many", size=(FULL, 2.45), kind="drawing",
         alt="Three boards of four by four fields with eight marks each. The first has its marks in the two upper "
-            "rows; its rule is eight marks anywhere, with 12 870 ways. The second has two marks in each row, with "
+            "rows; its rule is eight marks anywhere, with 12,870 ways. The second has two marks in each row, with "
             "1296 ways. The third has two in each row and two in each column, with 90 ways, and it looks messy.")
 def f(c):
     page(c, FULL, 2.45)
@@ -20,7 +20,7 @@ def f(c):
     boards = (((0, 1, 2, 3), (0, 1, 2, 3), (), ()), ((0, 1), (0, 1), (1, 2), (0, 1)), ((0, 1), (1, 3), (0, 2), (2, 3)))
     assert boards[1] in all_boards and boards[2] in latin and all(sum(map(len, b)) == 8 for b in boards)
     for i, (b, rule, extra, n) in enumerate(zip(boards, ("eight marks", "two in each row", "two in each row"),
-                                                ("anywhere", "", "and in each column"), ("12 870 ways", "1296 ways", "90 ways"))):
+                                                ("anywhere", "", "and in each column"), ("12,870 ways", "1296 ways", "90 ways"))):
         x0 = 1.1 + 4.4 * i
         for r in range(4):
             for col in range(4):

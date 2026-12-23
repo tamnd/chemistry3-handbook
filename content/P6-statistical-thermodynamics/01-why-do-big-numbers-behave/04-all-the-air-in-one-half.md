@@ -16,7 +16,7 @@ which is about 4 million million years. If you are content with either half, the
 The mean time until all atoms are in the left half, with ten thousand million looks each second. Each new atom doubles it.
 :::
 
-Follow the line in @fig:thr-waiting-time. With 30 atoms you wait a tenth of a second. With 40 you wait two minutes, with 50 a day and a half, and with 60 almost four years. Somewhere on this line, between a wait that you can sit through and one that nobody will ever see, the word "never" is born. No law forbids the empty half. There are too few ways to it.
+Follow the line in @fig:thr-waiting-time. With 30 atoms you wait a tenth of a second. With 40 you wait two minutes, with 50 a day and a third, and with 60 almost four years. Somewhere on this line, between a wait that you can sit through and one that nobody will ever see, the word "never" is born. No law forbids the empty half. There are too few ways to it.
 
 ## Twice the room, three times the room {#sec:thr-more-room}
 
@@ -71,7 +71,7 @@ $$ \frac{N_1}{x} - \frac{N_2}{L-x} = 0. $$
 A tube with 30 atoms on the left of a sliding wall and 10 on the right. Curve: the number of ways for each place of the wall, compared with the best place. In the moving figure you choose the atoms.
 :::
 
-With 30 and 10 atoms the wall stands at three quarters of the tube, as @fig:thr-wall-that-slides shows. But it does not stand still. With 40 atoms the hill is wide, and the wall wanders by a few parts in a hundred to each side. Put 400 or 4000 atoms in the moving figure and the hill gets narrow. The wall of a real gas pump has $10^{22}$ atoms on each side. It stands.
+With 30 and 10 atoms the wall stands at three quarters of the tube, as @fig:thr-wall-that-slides shows. But it does not stand still. With 40 atoms the hill is wide, and the wall wanders by about seven parts in a hundred of the tube to each side. Put 400 or 4000 atoms in the moving figure and the hill gets narrow. The wall of a real gas pump has $10^{22}$ atoms on each side. It stands.
 
 No atom knew the pressure on the other side, and nothing "wanted" to be equal. The wall was pushed at random from both sides, and it ended where most ways are.
 

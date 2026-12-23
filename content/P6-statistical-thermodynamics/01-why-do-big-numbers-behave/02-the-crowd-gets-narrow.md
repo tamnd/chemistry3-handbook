@@ -13,7 +13,7 @@ For a thousand coins the ways from 450 to 550 heads have to be added. A program 
 :::
 
 ::: figure fig:thr-two-bets {fig=p6-01-two-bets width=1}
-The chance of each number of heads, for 10 coins and for 1000. The part that wins the bet is dark with oblique lines. The lower axis is the share of heads in both pictures.
+The chance of each number of heads, for 10 coins and for 1000. The part that wins the bet is dark with oblique lines. For 1000 coins nearly the whole needle wins. The lower axis is the share of heads in both pictures.
 :::
 
 In @fig:thr-two-bets both axes at the bottom show the *share* of heads. Drawn like this, the thousand coins are a needle. Your bicycle is not safe, even with a chance of 0.9986. With ten thousand coins the same bet loses less than once in $10^{20}$ times, and you may add the house.
@@ -53,7 +53,7 @@ Now put in the $N$ of chemistry. One cubic centimetre of a gas at 25 °C and 1 b
 How much the number of molecules in a small open cube of a gas goes up and down, at 25 °C and 1 bar. Computed as one divided by the root of the mean number.
 :::
 
-@fig:thr-needle-stands-still goes the other way, to small samples. A cube with an edge of 0.1 µm holds about 24 000 molecules, and their number changes by 0.6 % from look to look. A cube of 10 nm has only 24, and there "the density of the gas" is a word without a fixed value. The laws of P3 are laws for crowds. They do not say where a crowd begins, but this picture does.
+@fig:thr-needle-stands-still goes the other way, to small samples. A cube with an edge of 0.1 µm holds about 24,000 molecules, and their number changes by 0.6 % from look to look. A cube of 10 nm has only 24, and there "the density of the gas" is a word without a fixed value. The laws of P3 are laws for crowds. They do not say where a crowd begins, but this picture does.
 
 ## The price of a gap {#sec:thr-price}
 

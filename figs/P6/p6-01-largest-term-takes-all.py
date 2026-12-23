@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 
 @figure("p6-01-largest-term-takes-all", size=(FULL, 2.6), kind="graph",
-        alt="Points for 10, 100, 1000 and 10 000 squares at 79.8, 96.3, 99.5 and 99.93 percent. A shaded region "
+        alt="Points for 10, 100, 1000 and 10,000 squares at 79.8, 96.3, 99.5 and 99.93 percent. A shaded region "
             "between a rising curve and the line at 100 percent shows where the bound allows them.")
 def f(c):
     page(c, FULL, 2.6)

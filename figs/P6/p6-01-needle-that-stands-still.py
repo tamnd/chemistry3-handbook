@@ -26,7 +26,7 @@ def f(c):
     words(c, 6.05, 0.35, "edge of the cube")
     words(c, 1.7, 6.55, "relative spread of the number", pos="right")
     f.curve(lambda x: log(spread(10**x)) / log(10), -8.3, -1.8, color=FACTOR)
-    for e, s in ((-8, "24 molecules: 20 \\%"), (-7, "24 000 molecules: 0.6 \\%"), (-6, "24 million: 0.02 \\%")):
+    for e, s in ((-8, "24 molecules: 20 \\%"), (-7, "24,000 molecules: 0.6 \\%"), (-6, "24 million: 0.02 \\%")):
         y = log(spread(10.0**e)) / log(10)
         c.point(f(e, y), color=FACTOR, r=2.2)
         words(c, *(f(e, y) + (0.15, 0.12)), s, pos="right")

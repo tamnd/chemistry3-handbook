@@ -117,7 +117,7 @@ On average 15, with the spread $\tfrac12\sqrt{30} = 2.7$. This takes each half o
 
 *(b)* $10^{-6}\ \mathrm{m}/(400\ \mathrm{m/s}) = 2.5$ ns.
 
-*(c)* About $1024\times2.5$ ns, or 2.6 µs. In one second it happens some hundred thousand times. With 100 atoms you wait $2^{100}\times2.5$ ns, which is $10^{14}$ years. (The estimate takes atoms that do not feel each other.)
+*(c)* About $1024\times2.5$ ns, or 2.6 µs. In one second it happens almost 400,000 times. With 100 atoms you wait $2^{100}\times2.5$ ns, which is $10^{14}$ years. (The estimate takes atoms that do not feel each other.)
 :::
 
 ## An evening each
@@ -175,5 +175,5 @@ The spread of one throw is $\tfrac12\sqrt{30}$, and the mean of 20 throws strays
 
 *(c)* No. A way with $k$ dots has the chance $0.6^k\,0.4^{30-k}$. Ways with more dots are more likely. All ways with the *same* $k$ still have equal chances.
 
-*(d)* Its chance is $0.6^{30} = 2\times10^{-7}$, and only one way shows 30 dots. There are $1.5\times10^8$ ways with 15 dots and $8.6\times10^7$ ways with 18 dots. Each of them is less likely, but there are so many. The most likely single way is not the most likely distribution. In Chapter 2 this happens to molecules: the lowest level is the most likely one, and still most of the sample is somewhere else.
+*(d)* Its chance is $0.6^{30} = 2\times10^{-7}$, and only one way shows 30 dots. There are $1.6\times10^8$ ways with 15 dots and $8.6\times10^7$ ways with 18 dots. Each of them is less likely, but there are so many. The most likely single way is not the most likely distribution. In Chapter 2 this happens to molecules: the lowest level is the most likely one, and still most of the sample is somewhere else.
 :::
