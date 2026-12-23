@@ -362,6 +362,26 @@ entries:
     home: S14
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  # S15 Moles and Equations
+  - en: relative gas density
+    vi: tỉ khối của chất khí
+    home: S15
+    source: GDPT 2018
+  - en: reagent in excess
+    vi: chất dư
+    home: S15
+    source: choice of this project
+    note: "beside chất phản ứng hết, the reagent that runs out"
+  - en: theoretical yield
+    vi: khối lượng sản phẩm theo lí thuyết
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: parts per million
+    vi: phần triệu
+    home: S15
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
