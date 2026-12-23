@@ -15,7 +15,7 @@ Two levels with the gap $\Delta E$ between them. The way down is always open. Th
 In 1953 five people at Los Alamos had one of the first computers and a question about the molecules in a liquid [@metropolis1953]. They needed a rule that moves molecules by chance and still gives a hot liquid more energy than a cold one. Their rule fits into two lines, and it bears the name of the first of them, Nicholas Metropolis.
 
 ::: law law:rnd-metropolis (The rule of Metropolis) {lean="none: a rule for a program; what follows from it is the derivation of the balance"}
-Try a move that is chosen by chance. If the energy falls or stays the same, keep the move. If the energy rises by $\Delta E$, keep the move with the chance
+Try a move that is chosen by chance, so that the way back is tried as often as the way there. If the energy falls or stays the same, keep the move. If the energy rises by $\Delta E$, keep the move with the chance
 
 $$ \mathrm{e}^{-\Delta E/k_\mathrm{B}T} $$
 
@@ -128,7 +128,7 @@ The share of the upper level against the temperature, which is counted in units 
 
 For two levels the formula was easier than the program. So why the dice? Because the rule asks for so little. It compares the place where you are with the place where you may go. It never needs the sum over all places, and for a liquid nobody can work out that sum.
 
-Take a ladder with ten steps, each $0.5\,k_\mathrm{B}T$ higher than the one before. A coin says whether the molecule tries to go up or down. The rest of the rule is the same.
+Take a ladder with ten steps, each $0.5\,k_\mathrm{B}T$ higher than the one before. A coin says whether the molecule tries to go up or down. A step off the end of the ladder is refused, and the place counts once more. Do not send the molecule inwards in its place: then the move from the end to its neighbour would be tried twice as often as the way back, and the shares would come out wrong. The rest of the rule is the same.
 
 ::: figure fig:rnd-ladder {fig=f5-10-ladder-of-levels width=1}
 Ten levels with equal gaps of half a $k_\mathrm{B}T$. The bars are the shares after 200,000 moves of the program, and the rings are the law of Boltzmann.

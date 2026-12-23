@@ -12,7 +12,7 @@ A molecule is too small to watch, but a card is not. In this lab thirty cards pl
 
 Write down your guess before you begin: ______ throws.
 
-:::: lab lab:rnd-thirty-cards (Until the last card) {kind=activity kit=kitchen adult=true materials="paper 5 pieces"}
+:::: lab lab:rnd-thirty-cards (Until the last card) {kind=activity kit=kitchen adult=true materials="paper 1 piece"}
 
 The game is for everybody from eight years on. You need stiff paper, a pencil, a box with a lid such as an empty shoe box, and a table with some free space. An adult needs scissors for a few minutes. Ten games take about half an hour. No substance is needed.
 

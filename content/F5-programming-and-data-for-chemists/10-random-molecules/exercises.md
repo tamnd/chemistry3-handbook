@@ -23,7 +23,7 @@ Read these chances from @fig:rnd-check-how-often, for a cell that had 30 copies 
 
 (b) Between 14 and 16 copies are left.
 
-(c) Fewer than 12 are left. Which other question has the same answer, because the picture is the same on both sides?
+(c) Fewer than 12 are left. The picture does not draw these bars. Which other question has the same answer, and can you read it from the bars that are drawn?
 :::
 
 ::: exercise exr:rnd-twelve-left {level=1 kind=computation}
@@ -170,7 +170,7 @@ Forty marked molecules are followed for six hours. The counts are invented. A pr
 
 (b) How many should be left after 3 hours, and with what spread? Does the count agree?
 
-(c) From hour 3 on, all counts are too high. A friend says: "So the law is wrong, or the program is." Why do the counts after hour 3 not give four separate reasons for doubt?
+(c) The law gives 31.7, 25.2, 20.0, 15.9, 12.6 and 10.0 for the hours 1 to 6. From hour 2 on, all counts are too high. A friend says: "So the law is wrong, or the program is." Why do these five counts not give five separate reasons for doubt?
 
 (d) With how many molecules is the count after one half-life right to 1 percent?
 :::

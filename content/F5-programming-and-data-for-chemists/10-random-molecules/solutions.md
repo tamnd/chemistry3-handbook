@@ -60,7 +60,7 @@ title: Solutions
 ::: solution exr:rnd-read-the-bars
 (b) $13.5 + 14.4 + 13.5$ is 41.4 from the rounded bars, and 41.5 with more digits.
 
-(c) The bars for 11, 10, 9, 8, 7 and 6 add up to $5.1 + 2.8 + 1.3 + 0.5 + 0.2 + 0.1 = 10.0$ percent. A copy is left or gone with the same chance. So "fewer than 12 left" and "fewer than 12 gone" are equally likely, and fewer than 12 gone means more than 18 left.
+(c) After one half-life a copy is left or gone with the same chance. So "fewer than 12 left" and "fewer than 12 gone" are equally likely, and fewer than 12 gone means more than 18 left. The bars from 19 to 24 are drawn, and they add up to $5.1 + 2.8 + 1.3 + 0.5 + 0.2 + 0.1 = 10.0$ percent.
 :::
 
 ::: answer exr:rnd-twelve-left
@@ -214,7 +214,7 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 :::
 
 ::: hint exr:rnd-forty-marked
-(b) The spread is $\sqrt{N \times 0.5 \times 0.5}$. (c) Ask how many of the molecules counted at hour 4 were already counted at hour 3. (d) Divide the spread by the count.
+(b) The spread is $\sqrt{N \times 0.5 \times 0.5}$. (c) Ask how many of the molecules counted at hour 3 were already counted at hour 2. (d) Divide the spread by the count.
 :::
 
 ::: answer exr:rnd-forty-marked
@@ -226,7 +226,7 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 
 (b) $\sqrt{40 \times 0.5 \times 0.5} = 3.2$. The count is 2 too high, and this is less than one spread. In about one of three such experiments 22 or more are left.
 
-(c) Once two molecules too many are there at hour 3, they do not vanish at hour 4. A cell that is late stays late for a while. The counts at hours 4, 5 and 6 repeat the same piece of luck. If you want four separate reasons, you need four separate groups of molecules.
+(c) Once two molecules too many are there at hour 2, they do not vanish at hour 3. A cell that is late stays late for a while. The counts at hours 3, 4, 5 and 6 mostly repeat the same piece of luck. If you want five separate reasons, you need five separate groups of molecules.
 
 (d) After one half-life the spread is $0.5\sqrt N$ and the count is $0.5\,N$. The one divided by the other is $1/\sqrt N$, and it is 0.01 for $N = 10{,}000$.
 :::

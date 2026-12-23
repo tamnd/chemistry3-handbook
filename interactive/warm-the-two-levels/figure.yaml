@@ -13,7 +13,7 @@ readout:
     label: {en: "Share on the upper level", vi: "Phần ở mức trên"}
     digits: 3
   - key: climb
-    label: {en: "Chance that a move up is kept", vi: "Khả năng một bước đi lên được giữ"}
+    label: {en: "Chance that a move up is kept", vi: "Xác suất để một bước đi lên được giữ"}
     digits: 3
   - key: up
     label: {en: "Of 100 molecules on the upper level", vi: "Trong 100 phân tử, số ở mức trên"}

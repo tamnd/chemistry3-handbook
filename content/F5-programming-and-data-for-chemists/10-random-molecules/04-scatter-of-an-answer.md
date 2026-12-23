@@ -87,7 +87,7 @@ Why does anybody use the method, then? Because the law of the root does not ask 
 ## How to say it {#sec:rnd-say-it}
 
 ::: figure fig:rnd-answer {fig=f5-10-answer-with-scatter width=1}
-Two ways to print the same run of 1600 points. The upper one has seven digits, and five of them are noise. The lower one can be checked by a stranger.
+Two ways to print the same run of 1600 points. The upper one has seven digits after the point, and five of them are noise. The lower one can be checked by a stranger.
 :::
 
 An answer from random trials is complete when it has four things: the number, its scatter, the number of trials, and the seed. For our run with 1600 points write: 3.17 ± 0.04 (1600 points, seed 10). The digits after that belong to these dice and not to $\pi$.
