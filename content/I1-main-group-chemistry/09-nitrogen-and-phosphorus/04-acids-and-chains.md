@@ -60,8 +60,8 @@ The same kinds and the same numbers! With one price for each kind of bond, the b
 For the ion the table gives a little more: $\ce{H2P2O7^2- + H2O -> 2 H2PO4-}$ has $\qty{-28.1}{kJ/mol}$.
 :::
 
-::: figure fig:pho-cut-a-chain {fig=i1-09-cut-a-chain width=1}
-The way over the free atoms, drawn to scale for $\ce{H4P2O7}$ and one $\ce{H2O}$. The step up is large, the step down is a little larger, and the small rest is the heat. The price of $\ce{P-O}$ is the 366 of @sec:pho-cages.
+::: figure fig:pho-cut-a-chain {fig=i1-09-cut-a-chain width=1 interactive=cut-a-chain}
+The way over the free atoms, drawn to scale for $\ce{H4P2O7}$ and one $\ce{H2O}$. The step up is large, the step down is a little larger, and the small rest is the heat. The price of $\ce{P-O}$ is the 366 of @sec:pho-cages. In the web edition you can pay the bill bond by bond, for the acid and for the ion.
 :::
 
 Look at the two long arrows in @fig:pho-cut-a-chain. To break the two bonds takes about 830 kJ, and the two new ones bring about 852. What you feel as heat is the last 22. That is less than three parts in a hundred of what is moved up and down.

@@ -95,7 +95,7 @@ Divide by $F$: $\ce{Tl+}$ stands at $-32.40/96.485 = \qty{-0.336}{V}$ and $\ce{T
 
 The straight line from the metal to $\ce{Tl^3+}$ passes $z = 1$ at $2.224/3 = \qty{0.741}{V}$. The point of $\ce{Tl+}$ is far below it, in a valley. With potentials: the step down gives −0.336 V, the step up costs $(2.224 + 0.336)/2 = \qty{1.280}{V}$, and $-0.336 - 1.280 = \qty{-1.616}{V}$.
 
-So thallium stays at +1, although its neighbours higher in the group live as +3. Chapter 7 looks for the reason.
+So thallium stays at +1, although its neighbours higher in the group live as +3. Chapter 13 looks for the reason.
 :::
 
 ::: answer exr:fro-oxygen-two-maps

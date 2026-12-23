@@ -72,7 +72,7 @@ Bây giờ hãy nhìn kết quả mà một mình B. G. đã có: $0{,}0770 \pm 
 
 Và cả 24 người không biết điều gì? Nếu mọi cây thước của họ đều hơi ngắn, cả lớp khớp với nhau và cùng nhau sai. Thêm học sinh cũng không giúp được gì. Đó là đề tài của Chương 4.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Dùng *trung vị* thay cho trung bình: xếp cả 96 kết quả, kể cả số lạc loài, rồi lấy điểm giữa của hai số đứng chính giữa. Chúng tôi được 0,07735 mm, và 0,0775 mm nếu bỏ số lạc loài. Số lạc loài làm trung vị thay đổi bao nhiêu, và làm trung bình thay đổi bao nhiêu?
 - Bỏ học sinh D ra và xáo lại. Cả lớp có còn trải rộng hơn các hỗn hợp của nó không? Bạn học được gì về việc kết quả phụ thuộc nhiều đến đâu vào một người?

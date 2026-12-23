@@ -1,0 +1,5 @@
+"first error": "sai số thứ nhất"
+"second": "thứ hai"
+"(a)~the sum": "(a)~tổng"
+"(b)~the difference": "(b)~hiệu"
+"Two squares of four boxes each. The columns are the first error, plus 1 or minus 1, the rows the second. In the sum the boxes hold 2 and 0 in the upper row, 0 and minus 2 in the lower. In the difference they hold 0 and minus 2, then 2 and 0. The boxes that are not zero are coloured: two in each square.": "Hai hình vuông, mỗi hình có bốn ô. Các cột là sai số thứ nhất, cộng 1 hoặc trừ 1, các hàng là sai số thứ hai. Ở tổng, các ô có 2 và 0 ở hàng trên, 0 và âm 2 ở hàng dưới. Ở hiệu, các ô có 0 và âm 2, rồi 2 và 0. Những ô khác không được tô màu: mỗi hình vuông có hai ô."
