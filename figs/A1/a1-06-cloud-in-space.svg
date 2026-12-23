@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-06-cloud-in-space from figs/A1/a1-06-cloud-in-space.py, function space; fig:act-space -->
-<metadata id="m3-figure">{"name": "a1-06-cloud-in-space", "source": "figs/A1/a1-06-cloud-in-space.py", "function": "space", "labels": ["fig:act-space"], "sha256": "8777d7ea22af4cc3503e6fc660520610858f4f8be637c92001e956c55c2f3c10", "kind": "particles", "alt": "One plus ion in the middle of a ball with 61 other ions, 31 minus and 30 plus, seen from two sides. An inner ball with a radius of 2 nm holds only a few of them."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-cloud-in-space", "source": "figs/A1/a1-06-cloud-in-space.py", "function": "space", "labels": ["fig:act-space"], "sha256": "b3d1e76878113ba307192f1479ce7ac9f2dac94fc43a586136a2e469ca956c75", "kind": "particles", "alt": "One plus ion in the middle of a ball with 61 other ions, 31 minus and 30 plus, seen from two sides. An inner ball with a radius of 2 nm holds only a few of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

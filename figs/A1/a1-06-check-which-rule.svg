@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-06-check-which-rule from figs/A1/a1-06-check-which-rule.py, function line; fig:act-check-rule -->
-<metadata id="m3-figure">{"name": "a1-06-check-which-rule", "source": "figs/A1/a1-06-check-which-rule.py", "function": "line", "labels": ["fig:act-check-rule"], "sha256": "f9c98b593fb734b6185154b77e180e7aea8ff587882be4019b2bc3c216399b3e", "kind": "drawing", "alt": "A line of the ionic strength from 0.01 to 10 mol/L with three small vessels: blood at 0.15, sea water at 0.72 and a salty sauce at 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-check-which-rule", "source": "figs/A1/a1-06-check-which-rule.py", "function": "line", "labels": ["fig:act-check-rule"], "sha256": "a8c8cbbae9d99ee182395c478a6ca9272b810404dfb17a361431746a0dcfb8be", "kind": "drawing", "alt": "A line of the ionic strength from 0.01 to 10 mol/L with three small vessels: blood at 0.15, sea water at 0.72 and a salty sauce at 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-06-data-lab-table from figs/A1/a1-06-data-lab-table.py, function table; fig:act-lab-table -->
-<metadata id="m3-figure">{"name": "a1-06-data-lab-table", "source": "figs/A1/a1-06-data-lab-table.py", "function": "table", "labels": ["fig:act-lab-table"], "sha256": "933fb3a65bf0e16e3fb7d2e3e6f9633996e24f636f4bf4ffa3f2f1d2e2ff2a98", "kind": "drawing", "alt": "A table with seven columns: the molality, its root, the measured value, the limiting law with its error, Davies with its error. The rows for 0.01 and 0.1 are done, the rows for 0.5 and 1.0 are empty."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-data-lab-table", "source": "figs/A1/a1-06-data-lab-table.py", "function": "table", "labels": ["fig:act-lab-table"], "sha256": "0bfdb539d13c163d6d9700c1baeed7c1f3170c9bee1e723dc6d7069826a0f4ce", "kind": "drawing", "alt": "A table with seven columns: the molality, its root, the measured value, the limiting law with its error, Davies with its error. The rows for 0.01 and 0.1 are done, the rows for 0.5 and 1.0 are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

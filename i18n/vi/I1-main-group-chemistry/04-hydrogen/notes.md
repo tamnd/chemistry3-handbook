@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: note {for=history}
 Việc tìm ra deuterium dựa trên một con số sai, mà kết quả lại đúng. Hai cách tìm khối lượng nguyên tử của hydrogen không khớp nhau, và Raymond Birge cùng Donald Menzel coi đó là dấu hiệu của một đồng vị nặng. Họ chờ một nguyên tử nặng trong 4500 nguyên tử. Năm 1931 Urey bắt tay đi tìm. Về sau một trong hai giá trị kia hoá ra là sai, vậy dấu hiệu ấy chưa từng có [@wikipediaharoldurey2026]. Nhưng đồng vị thì có.
 
-Phần cặn hydrogen lỏng đầu tiên từ Washington gây thất vọng vì một lí do khác. Khí ấy được làm từ nước bằng điện, và trong một bình điện phân như thế hydrogen nhẹ đi ra trước. Mẫu này *nghèo* loại nặng hơn cả hydrogen thường. Cũng tác động ấy, lật ngược lại, thì gom được nước nặng: phần nước còn lại trong bình giàu dần loại nặng.
+Phần hydrogen lỏng còn lại đầu tiên từ Washington gây thất vọng vì một lí do khác. Khí ấy được làm từ nước bằng điện, và trong một bình điện phân như thế hydrogen nhẹ đi ra trước. Mẫu này *nghèo* loại nặng hơn cả hydrogen thường. Cũng tác động ấy, lật ngược lại, thì gom được nước nặng: phần nước còn lại trong bình giàu dần loại nặng.
 
 Năm 1935 Urey hỏi nước nặng có vị gì, và ông cùng một đồng nghiệp cho biết không thấy khác gì. Một bài báo năm 2021 nói rằng người ta có nhận ra: nó hơi ngọt [@wikipediaheavywater2026]. Đừng làm lại điều này. Không ai nếm bất cứ thứ gì của phòng thí nghiệm.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-06-check-correct-it from figs/A1/a1-06-check-correct-it.py, function read; fig:act-check-correct -->
-<metadata id="m3-figure">{"name": "a1-06-check-correct-it", "source": "figs/A1/a1-06-check-correct-it.py", "function": "read", "labels": ["fig:act-check-correct"], "sha256": "5de6d9341ec18292d9fcaf6f133e91dbcd69675cd103128fbff30f3f8f9d1135", "kind": "graph", "alt": "The rule of Davies from 0 to 0.10 mol/L on a fine grid. The curve for one charge falls from 1 to 0.78, the curve for two charges from 1 to 0.37."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-check-correct-it", "source": "figs/A1/a1-06-check-correct-it.py", "function": "read", "labels": ["fig:act-check-correct"], "sha256": "b44005dcba04814f3a4858828b411522fced23d56183229455b5e7f5d1a157dc", "kind": "graph", "alt": "The rule of Davies from 0 to 0.10 mol/L on a fine grid. The curve for one charge falls from 1 to 0.78, the curve for two charges from 1 to 0.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

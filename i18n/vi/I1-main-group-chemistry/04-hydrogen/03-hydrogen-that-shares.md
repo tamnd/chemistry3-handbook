@@ -30,7 +30,7 @@ Bao nhiêu nhiệt đi vào khi một mol hydride hình thành từ các nguyên
 
 ## Một lực hút sang láng giềng {#sec:hyd-between-two}
 
-Trong nước, ammonia và hydrogen fluoride, hydrogen nghèo, và nó không có electron lớp trong nào để che proton của mình. Một cặp electron riêng của láng giềng có thể đến gần nó. Bạn biết lực hút này: đó là liên kết hydrogen (@sec:the-hydrogen-bond). @fig:hyd-boiling-again nhắc lại điều nó làm: nó nâng điểm sôi của nước lên cao hơn đường của các chị em nặng hơn 193 độ.
+Trong nước, ammonia và hydrogen fluoride, hydrogen nghèo, và nó không có electron lớp trong nào để che proton của mình. Một cặp electron riêng của láng giềng có thể đến gần nó. Bạn biết lực hút này: đó là liên kết hydrogen (@sec:the-hydrogen-bond). @fig:hyd-boiling-again nhắc lại điều nó làm: nó nâng điểm sôi của nước lên cao hơn 193 độ so với đường của các chị em nặng hơn.
 
 ::: figure fig:hyd-boiling-again {fig=i1-04-boiling-again width=0.85}
 Điểm sôi của các hydride thuộc nhóm 14, 16 và 17. Đường nét đứt đi qua ba hydride nặng hơn của nhóm 16 và dự báo −93 °C cho nước. Số liệu: [@rossini1952].

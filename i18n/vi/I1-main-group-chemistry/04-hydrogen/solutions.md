@@ -118,7 +118,7 @@ Chừng 136 pm trong $\ce{LiH}$, so với 145 pm trong $\ce{NaH}$. Ion hydride m
 ::: solution exr:hyd-size-from-a-crystal
 Đi dọc theo cạnh ô mạng trong @fig:hyd-problem-cell-of-lih, bạn đi từ một ion qua láng giềng của nó đến ion cùng loại kế tiếp. Vậy hai láng giềng cách nhau $408{,}3/2 = \qty{204.2}{pm}$, và $\ce{H-}$ được $204{,}2 - 68 = \qty{136}{pm}$.
 
-Cũng ion ấy có 145 pm khi đứng cạnh sodium. Với $\ce{F-}$, chúng ta đã đặt 133 pm trong mọi muối, và chỉ lệch vài picômét. Ở đây hình ảnh những quả bóng cứng trượt mất 9. Một proton giữ hai electron một cách lỏng lẻo, nên ion lithium nhỏ, vốn đến rất gần, ép đám mây lại hoặc kéo một phần của nó về phía mình.
+Cũng ion ấy có 145 pm khi đứng cạnh ion sodium. Với $\ce{F-}$, chúng ta đã đặt 133 pm trong mọi muối, và chỉ lệch vài picômét. Ở đây hình ảnh những quả bóng cứng trượt mất 9. Một proton giữ hai electron một cách lỏng lẻo, nên ion lithium nhỏ, vốn đến rất gần, ép đám mây lại hoặc kéo một phần của nó về phía mình.
 
 Trong cả hai muối, ion hydride đều to hơn fluoride một chút. Câu này vẫn đứng vững.
 :::

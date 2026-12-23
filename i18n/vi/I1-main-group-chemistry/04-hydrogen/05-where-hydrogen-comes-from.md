@@ -40,7 +40,7 @@ vậy là 5,5 kg carbon dioxide. Đó là chưa tính đến nhiệt. Nếu đ�
 
 Con đường kia bắt đầu với nước và điện:
 $$ \ce{2H2O(l) -> 2H2 + O2}, \qquad \Delta H = \qty{+571.7}{kJ/mol}. $$
-Cho mỗi mol hydrogen, đó là 285,8 kJ, gấp bảy lần con số 41,2 của con đường từ methane. Oxygen giữ hydrogen chặt đến thế. Trong P2 bạn đã tính tiền điện (@ex:cor-hydrogen): ít nhất 33 kWh cho một kilôgam, và với bình điện phân thật thì gần 50.
+Cho mỗi mol hydrogen, đó là 285,8 kJ, gấp bảy lần con số 41,2 của con đường từ methane. Oxygen giữ hydrogen chặt đến thế. Trong P2 bạn đã tính lượng điện (@ex:cor-hydrogen): ít nhất 33 kWh cho một kilôgam, và với bình điện phân thật thì gần 50.
 
 Vì sao có người chịu trả gấp bảy? Vì trong phương trình không có carbon. Nhưng điện cũng phải từ đâu đó mà ra. Nếu nó đến từ nhà máy điện than thì carbon dioxide thoát ra ở đấy. Phương trình nói chuyện gì xảy ra trong bình điện phân, chứ không nói chuyện gì xảy ra ở đầu kia của dây cáp.
 
