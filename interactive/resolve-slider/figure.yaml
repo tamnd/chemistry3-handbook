@@ -1,0 +1,45 @@
+# A2, chapter 2. Four hills of equal height near mass 44; the full width of each at half its height is m/R. The still picture is
+# figs/A2/a2-02-four-under-the-lens.py.
+inputs:
+  - key: power
+    label: {en: "Resolving power", vi: "Năng suất phân giải khối"}
+    min: 500
+    max: 20000
+    step: 100
+    start: 1000
+readout:
+  - key: width
+    label: {en: "Width of a hill in u", vi: "Bề rộng của một pic, u"}
+    digits: 4
+  - key: n
+    label: {en: "Hills that can be told apart", vi: "Số pic tách được"}
+    digits: 0
+say:
+  one:
+    en: "One hill. Four different ions hide under it, and nobody can say so from the curve."
+    vi: "Chỉ một pic. Bốn ion khác nhau nấp dưới nó, mà nhìn đường cong thì không ai biết được."
+  two:
+    en: "Two tops. Propane has come out on the right, and the other three still share a hill."
+    vi: "Hai đỉnh. Propane đã tách ra ở bên phải, còn ba ion kia vẫn chung một pic."
+  three:
+    en: "Three tops. Only carbon dioxide and dinitrogen monoxide still share a hill."
+    vi: "Ba đỉnh. Chỉ còn carbon dioxide và dinitrogen monoxide chung một pic."
+  four:
+    en: "Four tops. Each hill is {width} u wide at half its height, and the closest pair is 0.0112 u apart."
+    vi: "Bốn đỉnh. Mỗi pic rộng {width} u ở nửa chiều cao, còn hai pic gần nhau nhất cách nhau 0,0112 u."
+# By a separate program that sums the four hills on a finer grid: 2 tops from 1200, 3 from 1700, 4 from 3400. The width is 44/R.
+checks:
+  - in: {power: 1000}
+    out: {width: 0.044, n: 1, say: one}
+  - in: {power: 1100}
+    out: {width: 0.04, n: 1, say: one}
+  - in: {power: 1200}
+    out: {width: 0.0366666666667, n: 2, say: two}
+  - in: {power: 1700}
+    out: {width: 0.0258823529412, n: 3, say: three}
+  - in: {power: 3300}
+    out: {width: 0.0133333333333, n: 3, say: three}
+  - in: {power: 3400}
+    out: {width: 0.0129411764706, n: 4, say: four}
+  - in: {power: 20000}
+    out: {width: 0.0022, n: 4, say: four}
