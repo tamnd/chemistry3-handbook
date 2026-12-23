@@ -27,19 +27,19 @@ readout:
 say:
   none:
     en: "No metal is above the line. The protons hold nearly all the claws."
-    vi: "Không kim loại nào ở trên vạch. Proton giữ gần hết các càng."
+    vi: "Không kim loại nào ở trên vạch. Các proton giữ gần hết các càng."
   one:
     en: "Iron(III) is above the line, and no other metal. At this pH it can be titrated beside the others."
     vi: "Chỉ sắt(III) ở trên vạch. Ở pH này có thể chuẩn độ nó bên cạnh các kim loại khác."
   two:
     en: "Iron(III) and zinc are above the line. Calcium and magnesium are too weakly held."
-    vi: "Sắt(III) và kẽm ở trên vạch. Calcium và magnesium bị giữ quá yếu."
+    vi: "Sắt(III) và kẽm ở trên vạch. Calcium và magnesium được giữ quá yếu."
   three:
     en: "Only magnesium is still below the line. But do not forget that iron and zinc fall out in basic water without a partner."
-    vi: "Chỉ còn magnesium ở dưới vạch. Nhưng nhớ rằng sắt và kẽm sẽ kết tủa trong nước có tính bazơ nếu không có chất giữ."
+    vi: "Chỉ còn magnesium ở dưới vạch. Nhưng đừng quên rằng sắt và kẽm kết tủa trong nước có tính base nếu không có bạn cặp."
   four:
     en: "All four are above the line. For calcium and magnesium this is the pH of the hardness of water."
-    vi: "Cả bốn đều ở trên vạch. Với calcium và magnesium, đây là vùng pH để đo độ cứng của nước."
+    vi: "Cả bốn đều ở trên vạch. Với calcium và magnesium, đây là pH để đo độ cứng của nước."
   solid:
     en: "The lines are flat now, for the claws have lost their protons. But magnesium falls out as its hydroxide here, and no line shows that."
     vi: "Các đường giờ đã phẳng, vì các càng đã mất hết proton. Nhưng ở đây magnesium kết tủa thành hydroxide, và không đường nào cho thấy điều đó."

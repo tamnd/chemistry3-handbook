@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure a1-09-no-calibration-line from figs/A1/a1-09-no-calibration-line.py, function chains; fig:grv-no-line -->
-<metadata id="m3-figure">{"name": "a1-09-no-calibration-line", "source": "figs/A1/a1-09-no-calibration-line.py", "function": "chains", "labels": ["fig:grv-no-line"], "sha256": "988ab95539393ac74434ed3cc58a0ea81be343faa3defaddbaa84cd3d835e95d", "kind": "drawing", "alt": "Two chains. Upper one: five known solutions, a line through five points, the signal of the sample, the concentration. Lower one: the solid on a balance, the formula of the solid, the mass of the ion. The lower chain has no known solutions."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-no-calibration-line", "source": "figs/A1/a1-09-no-calibration-line.py", "function": "chains", "labels": ["fig:grv-no-line"], "sha256": "5a3b59d029f396ac4bbd535f1db64b8560b8bdcea1be47e5d9634f3ad8c50826", "kind": "drawing", "alt": "Two chains. Upper one: five known solutions, a line through five points, the signal of the sample, the concentration. Lower one: the solid on a balance, the formula of the solid, the mass of the ion. The lower chain has no known solutions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

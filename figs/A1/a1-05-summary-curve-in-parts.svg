@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure a1-05-summary-curve-in-parts from figs/A1/a1-05-summary-curve-in-parts.py, function parts; fig:abt-summary -->
-<metadata id="m3-figure">{"name": "a1-05-summary-curve-in-parts", "source": "figs/A1/a1-05-summary-curve-in-parts.py", "function": "parts", "labels": ["fig:abt-summary"], "sha256": "70823cb562604fa22f9a57979d667a2a8798003fe9f0c95fc50fa94f15964681", "kind": "graph", "alt": "A titration curve with four marked points and a box with a crowd over each: at 0 mL all circles are full, at 12.5 mL half of them, at 25 mL all are open, at 35 mL all are open with dark dots between them. The questions are: how strong is it, which constant, how much was there, how much too much."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-summary-curve-in-parts", "source": "figs/A1/a1-05-summary-curve-in-parts.py", "function": "parts", "labels": ["fig:abt-summary"], "sha256": "52037ce5ec1a4c319077f718dee6ae5b63bc529d207ac94e524535ab764af61b", "kind": "graph", "alt": "A titration curve with four marked points and a box with a crowd over each: at 0 mL all circles are full, at 12.5 mL half of them, at 25 mL all are open, at 35 mL all are open with dark dots between them. The questions are: how strong is it, which constant, how much was there, how much too much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure a1-06-ionic-strength-bars from figs/A1/a1-06-ionic-strength-bars.py, function bars; fig:act-bars -->
-<metadata id="m3-figure">{"name": "a1-06-ionic-strength-bars", "source": "figs/A1/a1-06-ionic-strength-bars.py", "function": "bars", "labels": ["fig:act-bars"], "sha256": "7a8f503cbaa0fd63d8168ffbce829cd5795ee71fb4cb8de21bcf156da9d873d8", "kind": "graph", "alt": "Bars for the ionic strength of five waters on an axis with factors of ten: the Amazon 0.0006, the Mississippi 0.0055, the salt solution for blood 0.154, sea water 0.72 and a full brine 6.14."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-ionic-strength-bars", "source": "figs/A1/a1-06-ionic-strength-bars.py", "function": "bars", "labels": ["fig:act-bars"], "sha256": "c582e6edf9982aeff8c57dcab03247012681f34fb5f5318592b0ebb3f40d1fcc", "kind": "graph", "alt": "Bars for the ionic strength of five waters on an axis with factors of ten: the Amazon 0.0006, the Mississippi 0.0055, the salt solution for blood 0.154, sea water 0.72 and a full brine 6.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

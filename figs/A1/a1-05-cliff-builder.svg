@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-05-cliff-builder from figs/A1/a1-05-cliff-builder.py, function builder; fig:abt-cliff-builder -->
-<metadata id="m3-figure">{"name": "a1-05-cliff-builder", "source": "figs/A1/a1-05-cliff-builder.py", "function": "builder", "labels": ["fig:abt-cliff-builder"], "sha256": "9931da44a0fbfd518eece72a8e516acdc7534569f29c7c634424685bc1416862", "kind": "graph", "alt": "Three small titration curves. Constant 4 with 0.1 mol/L has a cliff of 2.70 units. Constant 4 with 0.001 mol/L has 0.78. Constant 8 with 0.1 mol/L has 0.10."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-cliff-builder", "source": "figs/A1/a1-05-cliff-builder.py", "function": "builder", "labels": ["fig:abt-cliff-builder"], "sha256": "57a901f11f3b40685749f4ad45083fe58beca641c1fcc390c6479303a12f9a83", "kind": "graph", "alt": "Three small titration curves. Constant 4 with 0.1 mol/L has a cliff of 2.70 units. Constant 4 with 0.001 mol/L has 0.78. Constant 8 with 0.1 mol/L has 0.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
