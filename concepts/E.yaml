@@ -116,13 +116,19 @@
   term:
     en: film formation
     vi: sự tạo màng
-  home: E1/10-paint-glue-and-plastic
+  home: E1/10-paint-glue-and-plastic/01-a-liquid-becomes-a-wall
   prerequisites: [polymer, evaporation]
 - id: adhesion
   term:
     en: adhesion
     vi: sự bám dính
-  home: E1/10-paint-glue-and-plastic
+  home: E1/10-paint-glue-and-plastic/03-why-two-things-hold
+  prerequisites: [intermolecular-force]
+- id: cohesion
+  term:
+    en: cohesion
+    vi: sự cố kết
+  home: E1/10-paint-glue-and-plastic/03-why-two-things-hold
   prerequisites: [intermolecular-force]
 - id: phosphor
   term:
