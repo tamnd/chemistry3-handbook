@@ -27,4 +27,4 @@ def angles(c):
     c.text((X(85), Y(10.6)), "closes for every thing", pos="right")
     c.circle((X(83), Y(9.4)), 0.1, fill="white", color=MIRROR, width=1.4)
     c.text((X(85), Y(9.4)), "only for two like halves", pos="right")
-    c.text((X(131), Y(2)), "angle", pos="above left")
+    c.text((X(105), Y(2) - 0.6), "angle", pos="center")

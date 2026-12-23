@@ -25,5 +25,5 @@ The same idea in its second form. Neither the windmill nor the sign with three a
 
 *What is true:* only the end counts. The turn and the mirror are our way to *describe* one move, as "two streets on and one to the left" describes one place. In @ex:kal-s4-numbers not one atom is right after the first step, and all of them are right at the end.
 
-This move is the one that gets lost. Two chemists interviewed seven students of inorganic chemistry on symmetry and counted what they spoke of or showed with their hands. Of 590 such places 138 were about a mirror plane, and 14 about an improper turn. With five of the seven it did not come up once [@markut2024]. The authors write that the two parts in one move may be the reason. We read their paper in parts. A box with four marks, as in @sec:kal-s4, is the best help that we know.
+This move is the one that gets lost. Two chemists interviewed seven students of inorganic chemistry on symmetry and counted the movements of the hands that went with an idea. Of 590 such movements 138 went with a mirror plane, and 14 with an improper turn. Five of the seven students never showed it with a hand [@markut2024]. The authors write that the two parts in one move may be the reason. We read their paper in parts. A box with four marks, as in @sec:kal-s4, is the best help that we know.
 :::

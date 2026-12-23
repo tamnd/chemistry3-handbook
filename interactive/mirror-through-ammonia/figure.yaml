@@ -22,15 +22,15 @@ inputs:
     start: 35
 readout:
   - key: gap
-    label: {en: "A mirror picture is away from the nearest hydrogen atom by, Å", vi: "Ảnh trong gương cách nguyên tử hydro gần nhất, Å"}
+    label: {en: "A mirror picture is away from the nearest hydrogen atom by, Å", vi: "Ảnh trong gương cách nguyên tử hydrogen gần nhất, Å"}
     digits: 2
 say:
   move:
     en: "Each orange ring lies round a hydrogen atom. One atom lies in the mirror and stays, and two change places."
-    vi: "Mỗi vòng cam đều bao quanh một nguyên tử hydro. Một nguyên tử nằm trong gương và đứng yên, hai nguyên tử đổi chỗ."
+    vi: "Mỗi vòng cam đều bao quanh một nguyên tử hydrogen. Một nguyên tử nằm trong gương và đứng yên, hai nguyên tử đổi chỗ."
   wrong:
     en: "The orange rings are the pictures of the hydrogen atoms in the mirror. Some of them are empty: this mirror is no move."
-    vi: "Các vòng cam là ảnh của các nguyên tử hydro trong gương. Có vòng trống: gương này không phải là phép đối xứng."
+    vi: "Các vòng cam là ảnh của các nguyên tử hydrogen trong gương. Có vòng trống: gương này không phải là phép đối xứng."
 checks:
   - in: {at: 0, turn: 0, tilt: 0}
     out: {gap: 0, say: move}

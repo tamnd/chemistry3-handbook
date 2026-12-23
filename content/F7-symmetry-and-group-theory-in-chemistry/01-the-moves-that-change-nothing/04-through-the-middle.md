@@ -60,7 +60,7 @@ For the check: methane, ethane, benzene and water.
 1. Which of the four molecules in @fig:kal-has-centre have a centre? For each of the others name one atom with no partner.
 2. The place of an atom is (1.2, −0.7, 0.3), and the centre is at the zero. Where is its partner? Where would a half turn about the $z$ axis send it?
 3. Can $\ce{CHCl3}$ have a centre? Use only the formula.
-4. The letters S and N have a half turn in the plane. Cut them from thick card. Does the thick letter have a centre too?
+4. The letters S and N have a half turn in the plane. Think of them cut from thick card. Does the thick letter have a centre too?
 :::
 
 We have used turns, mirrors and the inversion, and each time the whole move could be seen in one look. The last kind of move has two steps, and it is the one that people overlook.

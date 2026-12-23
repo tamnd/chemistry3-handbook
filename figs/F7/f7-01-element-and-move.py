@@ -1,6 +1,6 @@
 """F7, Chapter 1, fig:kal-element. One axis, the element, and the three moves that are done about it."""
 
-from _f7 import SAME, TURN, around, axis, mark, page
+from _f7 import SAME, TURN, around, axis, page
 from _f7_01 import DARK, polar
 
 from chb.figlib import FULL, elements, figure, models, molecules
@@ -22,8 +22,7 @@ def element(c):
             c.segment(at, p, width=1.3)
             c.circle(p, 0.27, fill="white", color=DARK, width=0.9)
             c.text(p, str(j + 1), gap=0, size="footnotesize", tick=True)
-        elements.atom(c, at, "N", 0.3, "none")
-        mark(c, at, 3, 0.15)
+        elements.atom(c, at, "N", 0.3)
         if k:
             around(c, at, 1.4, 90, 120 * k)
         c.label((at[0], 0.65), name, pos="center", color=color)
