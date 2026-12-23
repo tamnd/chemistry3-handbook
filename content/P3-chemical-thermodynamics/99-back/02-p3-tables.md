@@ -16,7 +16,7 @@ The last column is the one to read first.
 | $\Delta H = \Delta U + \Delta n_\mathrm{gas}RT$ | @eq:acc-dn-gas | constant $T$, ideal gases, volumes of liquids and solids left out |
 | $\mathrm{d}\,\Delta H/\mathrm{d}T = \Delta C_p$ | @eq:tab-kirchhoff | constant pressure, no melting and no boiling on the way |
 | $\mathrm{d}S = \mathrm{d}q_\mathrm{rev}/T$ | @eq:one-entropy | the heat of the *slowest* path |
-| $\mathrm{d}S \ge \mathrm{d}q/T$ | @eq:one-clausius | closed system; equal only on the slowest path |
+| $\mathrm{d}S \ge \mathrm{d}q/T$ | @eq:one-clausius | closed system; $T$ is that of the bath; equal only on the slowest path |
 | share of work $\le 1 - T_\mathrm{c}/T_\mathrm{h}$ | @eq:one-carnot | an engine between two baths |
 | $\Delta S^\circ = \sum S^\circ(\text{products}) - \sum S^\circ(\text{reactants})$ | @eq:low-reaction | all from one table, each times its number in the equation |
 | $\Delta G = \Delta H - T\,\Delta S$, and it falls | @def:gib-gibbs-energy | constant $T$ and $p$, no work but that of the pressure |
@@ -146,7 +146,7 @@ $\ce{CO + H2O <=> CO2 + H2}$, from the JANAF tables [@janaf1998]. The last line 
 
 ## Oxides {#sec:p3-table-oxides}
 
-$\Delta G^\circ$ in kJ/mol, each time for *one mole of oxygen*, from the bulletin of the USGS [@robie1995]. This is the map of @sec:cou-same-mole in numbers. A metal further down in the table takes the oxygen from one further up, as long as nothing leaves as a gas. Where a cell is empty, the bulletin has no value for this solid.
+$\Delta G^\circ$ in kJ/mol, each time for *one mole of oxygen*, from the bulletin of the USGS [@robie1995]. This is the map of @sec:cou-same-mole in numbers. In one column, the metal with the more negative number takes the oxygen from the other, as long as nothing leaves as a gas. So read the numbers and not the order of the rows: tin has the lower number at 600 K, and iron has it at 1000 K. Where a cell is empty, the bulletin has no value for this solid.
 
 | One mole of $\ce{O2}$ turns into | 298 K | 600 K | 1000 K | 1200 K | 1400 K |
 | --- | --: | --: | --: | --: | --: |
