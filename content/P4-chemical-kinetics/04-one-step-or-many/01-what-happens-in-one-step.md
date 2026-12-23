@@ -68,7 +68,7 @@ Three steps, their laws, and the rate when you add more A. All numbers are compa
 
 Two remarks about the last form. For $\ce{2A -> P}$ the rate $r$ counts events, and each event uses two A. So A falls at $2r = 2k\,[\mathrm{A}]^2$. Some authors put the 2 into the constant. When you copy a constant of such a step, look which way the author counts (@sec:rat-two-equations).
 
-The second remark is about the condition. The partners must be spread at random, and the events must not disturb the crowd. In a thick liquid, where partners need a long time to find each other, the law has to be looked at again (Chapter 12). For a molecule that breaks alone in a thin gas, $k$ falls with the pressure (Chapter 9). For the steps of this chapter the law is good.
+The second remark is about the condition. The partners must be spread at random, and the events must not disturb the crowd. In a thick liquid, where partners need a long time to find each other, the law has to be looked at again (Chapter 12). For a molecule that breaks by itself in a thin gas, $k$ falls with the pressure (Chapter 9). For the steps of this chapter the law is good.
 
 ## Can it be one step? {#sec:ste-can-it-be}
 

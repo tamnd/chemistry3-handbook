@@ -30,7 +30,7 @@ The constants of the two steps are known, and so is the constant of the direct s
 
 In the list for $\ce{N2O5}$ in P2 (@mech:fas-n2o5) one step runs twice for each turn of the equation. There we saw it by looking. For a longer list you need a method.
 
-Let step $j$ run $s_j$ times. A hidden substance must come out even: made as often as used. For $\ce{NO3}$ step 1 makes one, step 2 uses one and step 3 uses one. So $s_1 - s_2 - s_3 = 0$. For $\ce{NO}$ step 2 makes one and step 3 uses one, so $s_2 - s_3 = 0$. The smallest whole numbers are $s_2 = s_3 = 1$ and $s_1 = 2$. With them the sum is
+Let step $j$ run $w_j$ times. A hidden substance must come out even: made as often as used. For $\ce{NO3}$ step 1 makes one, step 2 uses one and step 3 uses one. So $w_1 - w_2 - w_3 = 0$. For $\ce{NO}$ step 2 makes one and step 3 uses one, so $w_2 - w_3 = 0$. The smallest whole numbers are $w_2 = w_3 = 1$ and $w_1 = 2$. With them the sum is
 $$ \ce{2N2O5 + 2NO2 -> 4NO2 + O2 + 2NO2}, $$
 and two $\ce{NO2}$ cancel. The equation of the pupil comes out.
 

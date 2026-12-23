@@ -35,10 +35,10 @@ The second line is a count, and it cannot fail if the list is right. The first i
 | $r_j$ | rate of step $j$, mol/(L s) | @sec:from-steps-to-equations |
 | $\nu_{ij}$ | particles of substance $i$ that one event of step $j$ makes, no unit | @sec:from-steps-to-equations |
 | $k_j$, $k_{-j}$ | constant of step $j$ and of its way back; 1/s or L/(mol s) | @sec:what-happens-in-one-step |
-| $s_j$ | how often step $j$ runs for one turn of the equation, no unit | @sec:steps-that-add-up |
+| $w_j$ | how often step $j$ runs for one turn of the equation, no unit | @sec:steps-that-add-up |
 | $K$ | equilibrium constant of a step, with concentrations | @sec:forward-and-back |
 | $K_\mathrm{d}$ | equilibrium constant of $\ce{I2 <=> 2I}$, mol/L | @sec:what-a-law-cannot-say |
-| $\xi$ | part of the HI that is split, no unit | @sec:the-iodide-of-1899 |
+| $\alpha$ | part of the HI that is split, no unit | @sec:the-iodide-of-1899 |
 
 ## Six questions for tomorrow
 

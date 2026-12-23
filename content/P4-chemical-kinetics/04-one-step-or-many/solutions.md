@@ -116,7 +116,7 @@ The rows are E: −1, +1, +1. S: −1, +1, 0. ES: +1, −1, −1. P: 0, 0, +1. R
 ::: solution exr:ste-backward-1899
 $K = 4(1 - 0.2100)^2/0.2100^2 = 56.6$. So the way back should have $0.0659/56.6 = 0.00116$. He found 0.00137, which is 18 percent more. Such a difference is what his runs at this temperature allow, but not by much.
 
-For a step in which two HI meet, with a constant that counts the HI, half of it is gone after $1/(k\,c_0) = 1/0.00116 = 860$ minutes. But the hydrogen and the iodine come back. The reaction stops at 21 percent, and the half is never reached. A half-life that you compute from one direction alone is a number for a mixture that does not exist.
+For a step in which two HI meet, with a constant that counts the HI, half of it is gone after $1/(k\,c_0) = 1/0.00116 = 860$ minutes. But the hydrogen and the iodine come back. The reaction stops at 21 percent, and the half is never reached. A half-life that you compute from one direction only is a number for a mixture that does not exist.
 :::
 
 ::: answer exr:ste-dead-twice
@@ -198,7 +198,7 @@ The way back: $185.7 \pm 1.8$ kJ/mol. From $K$: $11.9 \pm 0.7$ kJ/mol. From the 
 ::: solution exr:ste-numbers-of-1899
 With one weight for each temperature the way back has the slope $185.7 \pm 1.8$ and the way forward $165.7 \pm 2.5$ kJ/mol for the nine points. $\ln K$ rises with $1/T$ with a slope of $11.9 \pm 0.7$ kJ/mol. The ratio of the measured constants gives $20.0 \pm 2.0$. If detailed balance holds, $\ln(k_1/k_{-1}) = \ln K$ at every temperature, and so the two slopes must be equal.
 
-The difference is $8.2 \pm 2.0$ kJ/mol. This is four uncertainties. So something is wrong, and a chance of the reading alone does not explain it. What may you conclude? That the numbers have a drift that the scatter does not show. The two cold points make most of it. A temperature that is off by a few kelvin in one of the baths would do it, and Bodenstein names this himself. You may not conclude that detailed balance fails. It stands on much more than these nine points, and an error in a bath of 1899 is the cheaper explanation. The right next step is a new measurement at the cold end, and not a new law.
+The difference is $8.2 \pm 2.0$ kJ/mol. This is four uncertainties. So something is wrong, and a chance of the reading by itself does not explain it. What may you conclude? That the numbers have a drift that the scatter does not show. The two cold points make most of it. A temperature that is off by a few kelvin in one of the baths would do it, and Bodenstein names this himself. You may not conclude that detailed balance fails. It stands on much more than these nine points, and an error in a bath of 1899 is the cheaper explanation. The right next step is a new measurement at the cold end, and not a new law.
 :::
 
 ::: hint exr:ste-what-next

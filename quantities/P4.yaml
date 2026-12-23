@@ -227,7 +227,7 @@
   dim: 1
   unit: 1
   home: P4/04-one-step-or-many
-- symbol: s
+- symbol: w
   name: how often a step runs for one turn of the equation
   dim: 1
   unit: 1
@@ -242,7 +242,7 @@
   dim: N L^-3
   unit: mol/m^3
   home: P4/04-one-step-or-many
-- symbol: \xi
+- symbol: \alpha
   name: part of the hydrogen iodide that is split
   dim: 1
   unit: 1

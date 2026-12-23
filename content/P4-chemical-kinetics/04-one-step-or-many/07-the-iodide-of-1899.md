@@ -2,7 +2,7 @@
 title: The iodide of 1899
 ---
 
-**A lab on paper.** You need the table below and a calculator, or a spreadsheet. A program typed the numbers from pictures of the printed pages, and a second typing, also by a program, agrees with it. No person has compared them with the paper yet.
+**A lab on paper.** You need the table of this section and a calculator, or a spreadsheet. A program typed the numbers from pictures of the printed pages, and a second typing, also by a program, agrees with it. No person has compared them with the paper yet.
 
 ## The question
 
@@ -12,9 +12,9 @@ Is each step balanced by its own way back? Max Bodenstein measured the three num
 
 Do not repeat this experiment. Hot closed glass with hydrogen in it can burst, and hydrogen iodide and iodine attack the eyes and the lungs. All the work here is with numbers.
 
-**The numbers.** The first constant is for the way forward, from hydrogen and iodine. The second one is for the way back. Both count how fast HI changes. The unit of concentration is that of a gas at 0 °C and 1 atm (1/22.414 mol/L), and the unit of time is the minute. The last column is the part of the HI that is split at the balance, $\xi$.
+**The numbers.** The first constant is for the way forward, from hydrogen and iodine. The second one is for the way back. Both count how fast HI changes. The unit of concentration is that of a gas at 0 °C and 1 atm (1/22.414 mol/L), and the unit of time is the minute. The last column is the part of the HI that is split at the balance, $\alpha$.
 
-| $t$, °C | $T$, K | $k$ forward | $k$ back | $\xi$ |
+| $t$, °C | $T$, K | $k$ forward | $k$ back | $\alpha$ |
 | --- | --- | --- | --- | --- |
 | 508 | 781 | 3.58 | 0.1059 | 0.2408 |
 | 443 | 716 | 0.375 | 0.00670 | 0.2198 |
@@ -28,7 +28,7 @@ Do not repeat this experiment. Hot closed glass with hydrogen in it can burst, a
 
 **Your work.**
 
-1. **The balance.** Show that $K = 4(1 - \xi)^2/\xi^2$ for $\ce{H2 + I2 <=> 2HI}$, and compute it for each row.
+1. **The balance.** Show that $K = 4(1 - \alpha)^2/\alpha^2$ for $\ce{H2 + I2 <=> 2HI}$, and compute it for each row.
 2. **The second way.** Multiply the constant of the way back with $K$. This is the forward constant that detailed balance demands.
 3. **The ratio.** Divide the result of step 2 by the measured forward constant. Draw the nine ratios against the temperature. What would you see if all were perfect?
 4. **A trend?** Take the mean of the ratios from 781 to 629 K, and of the two at 575 and 556 K. Is the difference larger than the scatter?
@@ -45,7 +45,7 @@ For the comparison, after your own work. Left, the forward constant found in two
 
 Do your own work first. These are our numbers.
 
-- **The balance.** Of 1 mol HI the part $1 - \xi$ is left, and $\xi/2$ of each element is there. So $K = (1-\xi)^2/(\xi/2)^2$. The nine values are 39.8, 50.4, 52.9, 56.6, 59.6, 63.2, 68.5, 81.3 and 84.5.
+- **The balance.** Of 1 mol HI the part $1 - \alpha$ is left, and $\alpha/2$ of each element is there. So $K = (1-\alpha)^2/(\alpha/2)^2$. The nine values are 39.8, 50.4, 52.9, 56.6, 59.6, 63.2, 68.5, 81.3 and 84.5.
 - **The second way** gives 4.21, 0.338, 0.164, 0.0776, 0.0350, 0.0145, 0.00554, 0.000265 and 0.0000796.
 - **The ratio** is 1.18, 0.90, 0.95, 1.18, 0.92, 1.04, 0.82, 0.75 and 0.67.
 - **The trend.** The first seven have the mean 1.00 with a standard deviation of 0.14. The two cold ones have the mean 0.71. That is two standard deviations below, twice. It is more than one likes to call chance.
