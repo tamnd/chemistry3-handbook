@@ -12,9 +12,9 @@ Cùng một viên đá ở hai nơi. Trong phòng nó nhận nhiệt và tan ra.
 
 Bạn cầm một viên đá. Tay bạn lạnh và ướt. Nhiệt chảy từ tay bạn vào nước đá, và nước đá biến thành nước. Bạn không bỏ công nào ra, và có muốn nó dừng lại cũng không được.
 
-Một hòn đá lăn xuống dốc và cho đi năng lượng. Một que diêm cháy và toả nhiệt. Từ những chuyện như thế người ta rút ra một quy tắc: một biến đổi tự xảy ra khi nó đi xuống về năng lượng. Viên đá trong tay bạn phá quy tắc ấy. Nước có nhiều năng lượng hơn nước đá, khoảng 6,0 kJ cho mỗi mol. Nước đá đã đi lên, mà không ai đẩy nó.
+Một hòn đá lăn xuống dốc và cho đi năng lượng. Một que diêm cháy và toả nhiệt. Từ những chuyện như thế người ta rút ra một quy tắc: một biến đổi tự xảy ra khi năng lượng của nó giảm. Viên đá trong tay bạn phá quy tắc ấy. Nước có nhiều năng lượng hơn nước đá, khoảng 6,0 kJ cho mỗi mol. Nước đá đã đi lên, mà không ai đẩy nó.
 
-Bây giờ hãy để một viên vào tủ đông ở −10 °C, như trong @fig:why-opening. Nó không tan. Không có nhiệt cho nó sao? Có thừa. Không khí trong tủ ở 263 K, và nó có thể nhường nhiệt cho bất cứ thứ gì lạnh hơn. Bậc thang từ nước đá lên nước vẫn còn đó, và cao gần như cũ. Trong phòng nước đá leo lên bậc ấy, trong tủ đông thì không. Vậy điều gì quyết định? Hãy bỏ phiếu:
+Bây giờ hãy để một viên vào tủ đông ở −10 °C, như trong @fig:why-opening. Nó không tan. Vì thiếu nhiệt chăng? Nhiệt thì thừa. Không khí trong tủ ở 263 K, và nó có thể nhường nhiệt cho bất cứ thứ gì lạnh hơn. Bậc thang từ nước đá lên nước vẫn còn đó, và cao gần như cũ. Trong phòng nước đá leo lên bậc ấy, trong tủ đông thì không. Vậy điều gì quyết định? Hãy bỏ phiếu:
 
 1. Rốt cuộc vẫn là năng lượng quyết định, và nước có ít năng lượng hơn ta tưởng.
 2. Nước đá cần một nhiệt độ nhất định để bắt đầu, như que diêm cần một tia lửa.

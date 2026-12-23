@@ -54,7 +54,7 @@ Vẽ ra là thấy ngay. Hãy cắt mỗi đống thành từng phần, sao cho 
 Hai đống bột vẽ thành hai dải. Chiều dài là khối lượng, và mỗi vết cắt đánh dấu một phần ứng với 1 g $\ce{CO2}$. Baking soda nhiều gam hơn mà lại ít phần hơn.
 :::
 
-Công thức nấu ăn nào cũng làm được như vậy. Mười quả trứng và một kilôgam bột mì chưa cho bạn biết thứ nào sẽ hết trước khi làm bánh rán. Bạn phải hỏi chừng ấy trứng đủ cho bao nhiêu cái bánh, và chừng ấy bột đủ cho bao nhiêu cái.
+Công thức nấu ăn nào cũng làm được như vậy. Có mười quả trứng và một kilôgam bột mì để làm bánh rán, bạn chưa biết thứ nào sẽ hết trước. Bạn phải hỏi chừng ấy trứng đủ cho bao nhiêu cái bánh, và chừng ấy bột đủ cho bao nhiêu cái.
 
 ## Cân bằng được thì xảy ra được? {#sec:eqp-it-happens}
 

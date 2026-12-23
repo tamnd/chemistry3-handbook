@@ -19,7 +19,7 @@ Từ carbon đến carbon dioxide trong một bước, hoặc trong hai bước 
 Bước mà không ai thực hiện riêng được chính là hiệu của hai bước kia:
 $$ \Delta H^\circ = \qty{-393.51}{} - (\qty{-282.99}{}) = \qty{-110.52}{kJ/mol}. $$
 
-Đốt carbon thành monoxide chỉ cho 28 phần trăm nhiệt của một ngọn lửa cháy trọn vẹn. 72 phần trăm còn lại ra đi cùng với khí chưa cháy. Vì thế một cái bếp lò thiếu không khí sưởi rất kém. Nó còn làm chết người nữa, vì carbon monoxide không có mùi và chiếm chỗ của oxygen trong máu [@pubchem2026].
+Đốt carbon thành carbon monoxide chỉ cho 28 phần trăm nhiệt của một ngọn lửa cháy trọn vẹn. 72 phần trăm còn lại ra đi cùng với khí chưa cháy. Vì thế một cái bếp lò thiếu không khí sưởi rất kém. Nó còn làm chết người nữa, vì carbon monoxide không có mùi và chiếm chỗ của oxygen trong máu [@pubchem2026].
 
 ## Một định luật, và chỗ đứng của nó {#sec:hea-hess-law}
 

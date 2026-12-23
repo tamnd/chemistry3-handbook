@@ -45,7 +45,7 @@ Nhưng những chai thật thì có mất peroxide, một cách chậm chạp. N
 Bốn năng lượng hoạt hoá, và bên cạnh mỗi số là nó gấp bao nhiêu lần $RT$. Phần các lần gặp có đủ năng lượng là $e$ mũ trừ số ấy.
 :::
 
-Cũng bài viết ấy cho 75 kJ/mol với peroxide "không có chất xúc tác", và bạn sẽ gặp con số này trong nhiều cuốn sách khác. Nó nhỏ hơn nhiều so với cái giá của liên kết. Vậy trong chất lỏng đó, các phân tử cũng hầu như không tự vượt qua ngọn đồi 210 kJ/mol. Có thứ gì đó đã giúp chúng, có lẽ là thành bình, dù không ai cố ý đặt nó vào.
+Cũng bài viết ấy cho 75 kJ/mol với peroxide "không có chất xúc tác", và bạn sẽ gặp con số này trong nhiều cuốn sách khác. Nó nhỏ hơn nhiều so với năng lượng cần để cắt liên kết. Vậy trong chất lỏng đó, các phân tử cũng hầu như không tự vượt qua ngọn đồi 210 kJ/mol. Có thứ gì đó đã giúp chúng, có lẽ là thành bình, dù không ai cố ý đặt nó vào.
 
 Dòng cuối của bảng đưa ta trở lại với men. [Catalase]{.idx} là một [enzyme]{.idx}, tức là một protein mà tế bào sống làm ra để một phản ứng diễn ra nhanh hơn. Trong tế bào, peroxide sinh ra như một sản phẩm phụ và gây hại, và hầu như mọi tế bào sống ngoài không khí đều có catalase để chống lại nó. Men làm bánh mì có hai loại [@martins2019]. @fig:cat-three-views-peroxide cho thấy men theo ba cách nhìn.
 

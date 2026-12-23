@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc đại học.** Sodium hydroxide phá huỷ da và mắt. Trang này cho biết thí nghiệm cho thấy điều gì, nó hoạt động ra sao và xử lí các con số của nó thế nào. Hướng dẫn thao tác và kế hoạch an toàn là của phòng thí nghiệm nơi bạn học. Các số đọc dưới đây là số mô phỏng: một chương trình đã tạo ra chúng, không ai đo cả.
+**Chỉ dành cho phòng thí nghiệm của trường phổ thông hoặc đại học.** Sodium hydroxide phá huỷ da và mắt. Trang này cho biết thí nghiệm cho thấy điều gì, nó hoạt động ra sao và xử lí các con số của nó thế nào. Hướng dẫn thao tác và kế hoạch an toàn là của phòng thí nghiệm nơi bạn học. Các số liệu dưới đây là số mô phỏng: một chương trình đã tạo ra chúng, không ai đo cả.
 
 ::: lab lab:sol-vinegar (Năm lần chuẩn độ giấm) {kind=supervised data=vinegar-titration}
 
@@ -29,7 +29,7 @@ reviewed_by: ""
 
 :::
 
-**Các số đọc mô phỏng.** Mỗi lần chuẩn độ có hai lần đọc burette. @fig:sol-burette-reading có ba số đọc để bạn luyện tập.
+**Các số liệu mô phỏng.** Mỗi lần chuẩn độ có hai số chỉ của burette. @fig:sol-burette-reading có ba số chỉ để bạn luyện đọc.
 
 ::: figure fig:sol-burette-reading {fig=p2-02-burette-reading width=1}
 Đọc mỗi thang ở điểm thấp nhất của mặt cong, đến nửa vạch chia nhỏ nhất. Các con số tăng dần từ trên xuống. Hai số đầu là lúc bắt đầu và lúc kết thúc của lần chuẩn độ 4.
@@ -64,10 +64,10 @@ Chúng tôi đã chọn những sai số này. Dụng cụ thuỷ tinh của b�
 
 ## So sánh
 
-- **Các số đọc.** (a) là 0,40 mL, (b) là 21,20 mL và (c) là 41,95 mL. Lần thử cho bạn biết phải làm chậm lại từ đâu. Nó đã chạy quá điểm cuối một lượng không rõ là bao nhiêu.
+- **Các số chỉ.** (a) là 0,40 mL, (b) là 21,20 mL và (c) là 41,95 mL. Lần thử cho bạn biết phải làm chậm lại từ đâu. Nó đã chạy quá điểm cuối một lượng không rõ là bao nhiêu.
 - **Các thể tích chuẩn độ.** 20,90; 20,85; 20,85; 20,80 và 20,95 mL. Trung bình là 20,87 mL, và sai số chuẩn của nó là 0,03 mL.
-- **Nồng độ.** Giấm pha loãng có \qty{0.0835}{mol/L}, và giấm trong chai có \qty{0.835}{mol/L}. Đó là 5,01 g trong 100 mL. Chương trình tạo ra các số đọc đã cho vào 0,834 mol/L.
-- **Các sai số.** Tính bằng phần trăm: burette 0,24, pipette 0,24, giấm 0,2, bình định mức 0,1, sodium hydroxide 0,5. Cộng các bình phương rồi lấy căn: 0,64 phần trăm. Độ tản mát thêm vào 0,12 phần trăm, và gần như không làm thay đổi gì. Vậy kết quả là $5{,}01 \pm 0{,}03$ g. Trong @fig:sol-tool-errors bạn thấy vì sao những sai số nhỏ hầu như không đáng kể.
+- **Nồng độ.** Giấm pha loãng có \qty{0.0835}{mol/L}, và giấm trong chai có \qty{0.835}{mol/L}. Đó là 5,01 g trong 100 mL. Chương trình tạo ra các số đo đã cho vào 0,834 mol/L.
+- **Các sai số.** Tính bằng phần trăm: burette 0,24, pipette 0,24, giấm 0,2, bình định mức 0,1, sodium hydroxide 0,5. Cộng các bình phương rồi lấy căn: 0,64 phần trăm. Độ phân tán thêm vào 0,12 phần trăm, và gần như không làm thay đổi gì. Vậy kết quả là $5{,}01 \pm 0{,}03$ g. Trong @fig:sol-tool-errors bạn thấy vì sao những sai số nhỏ hầu như không đáng kể.
 - **Nhãn** phù hợp với kết quả này. Nó cũng sẽ phù hợp với 4,95 g, vì một cái nhãn chỉ có một chữ số thì nói được rất ít.
 - **Lần chuẩn độ 5.** Nó cách giá trị gặp nhiều nhất 0,10 mL, và độ lệch chuẩn là 0,06 mL. Như thế chưa phải là lí do để bỏ. Lời ghi chú là lí do để xem kĩ: màu hồng đầu tiên rồi mất đi là chuyện bình thường khi làm, và thêm một giọt là đúng. Hãy giữ nó lại.
 
@@ -75,7 +75,7 @@ Chúng tôi đã chọn những sai số này. Dụng cụ thuỷ tinh của b�
 Các sai số không liên quan đến nhau thì cộng lại như những diện tích. Cạnh của mỗi hình vuông là sai số tính bằng phần trăm. Sodium hydroxide chiếm sáu phần mười hình vuông cuối cùng.
 :::
 
-**Năm lần chuẩn độ tốt che giấu điều gì.** Trung bình tản mát 0,12 phần trăm, còn toàn bộ độ không đảm bảo thì lớn gấp năm lần. Phần lớn nhất đến từ một con số ghi trên chai, 0,100 mol/L của sodium hydroxide. Làm thêm lần thứ sáu không cải thiện được nó. Một chai tốt hơn thì được, hoặc một phép chuẩn độ sodium hydroxide với một acid đã cân.
+**Năm lần chuẩn độ tốt che giấu điều gì.** Trung bình phân tán 0,12 phần trăm, còn toàn bộ độ không đảm bảo thì lớn gấp năm lần. Phần lớn nhất đến từ một con số ghi trên chai, 0,100 mol/L của sodium hydroxide. Làm thêm lần thứ sáu không cải thiện được nó. Một chai tốt hơn thì được, hoặc một phép chuẩn độ sodium hydroxide với một acid đã cân.
 
 ## Thay đổi một điều
 

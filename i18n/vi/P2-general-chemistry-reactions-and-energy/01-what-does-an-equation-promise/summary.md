@@ -14,7 +14,7 @@ Cái cốc, các hạt của nó và sổ cái. Trong (c), nước có sẵn tro
 
 **Điều chắc chắn.** Trong một phản ứng, không nguyên tử nào và không điện tích nào xuất hiện hay biến mất, nên tổng khối lượng giữ nguyên (@law:eqp-conservation). Phản ứng hạt nhân nằm ngoài định luật này.
 
-**Cách tìm các con số.** Các hệ số là nghiệm của $A\nu = 0$, mỗi nguyên tố một dòng và điện tích một dòng; xem @eq:eqp-kernel. Một số tự do nghĩa là một phương trình cân bằng. Hai số tự do nghĩa là hai phản ứng, và khi đó không một phương trình nào mô tả được cả hỗn hợp.
+**Cách tìm các con số.** Các hệ số là nghiệm của $A\nu = 0$, mỗi nguyên tố một hàng và điện tích một hàng; xem @eq:eqp-kernel. Một số tự do nghĩa là một phương trình cân bằng. Hai số tự do nghĩa là hai phản ứng, và khi đó không một phương trình nào mô tả được cả hỗn hợp.
 
 **Cách dùng chúng.** Một con số điều khiển mọi lượng chất, và chất phản ứng có $n_{\mathrm{J},0}/|\nu_\mathrm{J}|$ nhỏ nhất kết thúc phản ứng:
 $$ n_\mathrm{J} = n_{\mathrm{J},0} + \nu_\mathrm{J}\,\xi, \qquad 0 \le \xi \le \xi_\text{max}. $$

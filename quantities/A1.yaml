@@ -122,6 +122,26 @@
   dim: 1
   unit: 1
   home: A1/10-colour-and-concentration
+- symbol: P_0
+  name: light that comes out of the cell with the blank
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/10-colour-and-concentration
+- symbol: P
+  name: light that comes out of the cell with the sample
+  dim: M L^2 T^-3
+  unit: W
+  home: A1/10-colour-and-concentration
+- symbol: s
+  name: share of stray light
+  dim: 1
+  unit: 1
+  home: A1/10-colour-and-concentration
+- symbol: a
+  name: absorbance in one centimetre divided by the concentration in grams per kilogram
+  dim: L^-1
+  unit: 1/cm
+  home: A1/10-colour-and-concentration
 - symbol: S
   name: slope of an electrode
   dim: M L^2 T^-3 I^-1
