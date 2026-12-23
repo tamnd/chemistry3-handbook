@@ -31,7 +31,7 @@ Three weighings: the dry powder, the drink, and what is left of 50 g of the drin
 Somebody makes filter coffee from 15.0 g of powder. The drink weighs 250 g. A sample of 50.0 g of it leaves a crust of 0.63 g.
 
 **What is the strength?** The crust is what was dissolved in the sample:
-$$ \frac{\qty{0.63}{g}}{\qty{50.0}{g}} = 0.0126 = \qty{1.26}{%}. $$
+$$ \frac{\qty{0.63}{g}}{\qty{50.0}{g}} = \qty{0.0126}{} = \qty{1.26}{%}. $$
 
 **How much is dissolved in the whole cup?** $0.0126 \times \qty{250}{g} = \qty{3.15}{g}$.
 
