@@ -21,6 +21,7 @@ uses:
   P1/14: The equations of Antoine for bromine and iodine (Stull 1947), which give their boiling points.
   P3/10: The constants of Henry's law at 298 K for carbon dioxide (0.035 mol for a kilogram and one bar, 2400 K), oxygen (0.0013, 1700 K) and nitrogen (0.00065, 1300 K), and the vapour pressure of water. Read on 2026-12-23.
   S14/01: The length, the depth and the swinging of the chlorine molecule and of the molecules in the problems, and the energy to break the ion H2+, 2.65 eV.
+  P3/05: "The melting point of carbon monoxide and the entropy of solid sucrose."
   S14/02: The temperature at which the table of liquid potassium fluoride starts, 1131 K. Read on 2026-12-23.
   S14/04: The heat of formation of diazene as a gas, 212.97 kJ/mol (Chase 1998, reviewed in 1965). Read on 2026-12-23.
   S14/09: "The boiling points of neon, ethene, 2-methylpropane, 2,2-dimethylbutane, decane, undecane and 2-propanol (neon from the equation of Antoine of Stull 1947), the melting points of fluorine and chlorine, the heat of boiling of 2-propanol (45 kJ/mol, give or take 3) and the melting points of eicosane and 2,2-dimethylpropane. Read on 2026-12-23."
