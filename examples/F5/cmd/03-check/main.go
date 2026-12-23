@@ -36,7 +36,7 @@ func main() {
 	fmt.Println("small tables")
 	for _, text := range []string{
 		"a;b\n1;2\n", "a;b\n1;2\n\n3;4\n", "a;b\n1;2;3\n", "a,b\n1,5,2,5\n", "0;1\n1;2\n", "a;a\n1;2\n", "a;\n1;2\n",
-		"a;b\n1;2 mV\n", "a;b\n1;1.091.667\n", "a;b\n1;NaN\n", "a;b\n1;O.5\n", "", "a;b\n", "a b\n1 2\n", "a\tb\n1\t\n",
+		"a;b\n1;2 mV\n", "a;b\n1;1.091.667\n", "a;b\n1;NaN\n", "a;b\n1;Inf\n", "a;b\n1;O.5\n", "", "a;b\n", "a b\n1 2\n", "a\tb\n1\t\n",
 	} {
 		t, err := table.Read(strings.NewReader(text))
 		fmt.Printf("%q: %v %v\n", text, t.Columns, err)

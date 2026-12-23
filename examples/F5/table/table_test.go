@@ -135,8 +135,8 @@ func TestRead(t *testing.T) {
 }
 
 func TestLineEnds(t *testing.T) { // an instrument on Windows ends each line with two signs
-	table, err := Read(strings.NewReader("a;b\r\n1;2\r\n3;\r\n"))
-	if err != nil || table.Columns["b"][0] != 2 || !math.IsNaN(table.Columns["b"][1]) {
+	table, err := Read(strings.NewReader("a;b\r\n1;2\r\n3;\r\n4;nan\r\n"))
+	if err != nil || table.Columns["b"][0] != 2 || !math.IsNaN(table.Columns["b"][1]) || !math.IsNaN(table.Columns["b"][2]) {
 		t.Errorf("%v %v", table, err)
 	}
 }
@@ -152,7 +152,7 @@ func TestBadTables(t *testing.T) {
 		"a;b\n1;2 mV\n":      `line 2, column 2: found "2 mV", and a number was expected`,
 		"a;b\n1;3,14\n":      `line 2, column 2: found "3,14", and a number was expected; is this a decimal comma?`,
 		"a;b\n1;1.091.667\n": `line 2, column 2: found "1.091.667", and a number was expected; it has 2 points, and one is allowed`,
-		"a;b\n1;NaN\n":       `line 2, column 2: found "NaN", and a number was expected`,
+		"a;b\n1;Inf\n":       `line 2, column 2: found "Inf", and a number was expected`,
 		"a;b\n1;0x1p-2\n":    `line 2, column 2: found "0x1p-2", and a number was expected`,
 		"a;b\n1;1e999\n":     `line 2, column 2: found "1e999", and a number was expected`,
 		"":                   "after line 0: the file ends, and no line has the names of the columns",

@@ -11,9 +11,10 @@ import (
 const signs = "0123456789+-.eE"
 
 // region number
-// number reads one field. An empty field is a gap, and a gap is NaN, "not a number".
+// number reads one field. An empty field or the word nan is a gap. A gap is NaN, "not a
+// number".
 func number(field string) (float64, error) {
-	if field == "" {
+	if field == "" || strings.ToLower(field) == "nan" {
 		return math.NaN(), nil
 	}
 	x, err := strconv.ParseFloat(field, 64)
