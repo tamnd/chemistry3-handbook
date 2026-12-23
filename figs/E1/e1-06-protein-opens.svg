@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-06-protein-opens from figs/E1/e1-06-protein-opens.py, function opens; fig:pan-opens -->
-<metadata id="m3-figure">{"name": "e1-06-protein-opens", "source": "figs/E1/e1-06-protein-opens.py", "function": "opens", "labels": ["fig:pan-opens"], "sha256": "c69e999fd53c70ca71324b19259a79777fa8ffa76a93b5822f27f6a8312f196d", "kind": "particles", "alt": "Left raw egg white: six small tangles apart from each other in water. Each has dark dots at its outside and brown dots in its middle. An arrow with the word heat leads to the right: there long open chains with dark and brown dots cross and touch, and they form a net."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-protein-opens", "source": "figs/E1/e1-06-protein-opens.py", "function": "opens", "labels": ["fig:pan-opens"], "sha256": "96ed569418c006e1a707a1a4a28aee467224dba4d458202728dcc0ef9ac8306e", "kind": "particles", "alt": "Left raw egg white: six small tangles apart from each other in water. Each has blue dots at its outside and brown dots in its middle. An arrow with the word heat leads to the right: there long open chains with blue and brown dots cross and touch, and they form a net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
