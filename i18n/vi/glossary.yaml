@@ -576,6 +576,11 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: mass fraction
+    vi: phần khối lượng
+    home: F3
+    source: university textbooks
+    note: "the same words as for the quantity w in quantities.yaml. The mole fraction is phần mol"
   # F4 The Language of Chemistry: Names, Formulas and Structures
   - en: skeletal formula
     vi: công thức khung phân tử
@@ -1171,6 +1176,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: energy distribution
     vi: sự phân bố năng lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dispersion force
+    vi: lực phân tán
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dipole-dipole force
+    vi: lực lưỡng cực-lưỡng cực
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surface tension
+    vi: sức căng bề mặt
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet

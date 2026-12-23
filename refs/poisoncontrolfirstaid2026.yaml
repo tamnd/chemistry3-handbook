@@ -14,4 +14,6 @@ uses:
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S2/01: A child who chokes needs the emergency number at once, in the lab with two wet stars.
   S2/03: A child who chokes needs the emergency number at once, in the lab with three blocks of ice.
+  S2/05: A child who cannot breathe needs the emergency number at once, in the lab with two spoons.
   S2/09: A child who chokes needs the emergency number at once, in the lab with drops of water.
+  S2/10: A child who chokes needs the emergency number at once, in the lab with the slice that shrinks.
