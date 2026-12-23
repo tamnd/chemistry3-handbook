@@ -1,0 +1,1 @@
+- Safety: butter is in the list of materials for home labs, at most 20 g, from the first university year up, never heated, for the lab of O1 Chapter 2 on fats in a refrigerator.

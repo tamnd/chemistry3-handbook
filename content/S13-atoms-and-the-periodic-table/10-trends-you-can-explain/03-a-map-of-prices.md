@@ -58,7 +58,7 @@ The metals are in the cheap corner, at the left and at the bottom. In the rows s
 
 The border is a stair, because the two walks pull against each other. One step to the right makes the electron dearer, and one step down makes it cheaper. So you stay near the border when you go one step right and one step down.
 
-There is one more word that you will meet. When two atoms share electrons, one of them often pulls on the shared electrons harder than the other. In this book we say *electronegativity* for how strongly an atom pulls on electrons that it shares. It grows toward the upper right, for the same three reasons. Volume S14 gives it numbers.
+There is one more word that you will meet. When two atoms share electrons, one of them often pulls on the shared electrons harder than the other. In this book we say *[electronegativity]{.idx}* for how strongly an atom pulls on electrons that it shares. It grows toward the upper right, for the same three reasons. Volume S14 gives it numbers.
 
 ::: check chk:tre-metal-or-not
 An element of row 4 has a first ionization energy of \qty{6.1}{eV}. An element of the same row has \qty{11.8}{eV}. Which one is probably a metal? Which one has the larger atoms?

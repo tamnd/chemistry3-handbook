@@ -20,7 +20,7 @@ def both_barriers_fall(c):
     p = ch.profile(c, (0, TOP, END), source="hinshelwood1929", color=PEROXIDE, **kw)
     q = ch.profile(c, (0, GOLD, END), axes=False, color=MARK, dash="dashed", **kw)
     c.text(p.at(1), "in the gas", pos="above", color=PEROXIDE, gap=4)
-    c.text(q.at(1), "on gold", pos="below", color=MARK, gap=5)
+    c.text(q.at(1), "on gold", pos="below", color=MARK, gap=18)
     c.label(p.at(0), r"\mathrm{H_2 + I_2}", pos="above", gap=4)
     c.label(p.at(2), r"\mathrm{2\,HI}", pos="below", gap=4)
     (xa, y0), (xm, y1), (xb, y2), yg = p.at(0), p.at(1), p.at(2), q.at(1)[1]

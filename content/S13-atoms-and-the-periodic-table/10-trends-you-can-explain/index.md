@@ -34,7 +34,7 @@ After this chapter you can:
 2. What does the first ionization energy of an atom tell you?
 3. Sodium and chlorine stand in the same row of the periodic table. What do their atoms have in common?
 
-The answers are: 2, 8 and 1; the energy that takes one electron out of an atom that stands far from all others; the number of shells in use, here three. The first two are in Chapter 6, and the third is in Chapter 8.
+The answers are: 2, 8 and 1; the energy that takes one electron out of an atom that stands far from all others; the number of shells in use, here three. The first two are in Chapter 6, and the third is in Chapter 7.
 
 ## Predict
 

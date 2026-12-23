@@ -145,7 +145,7 @@ Còn nếu 3 phần trăm chưa đủ tốt? Ống tốt hơn sẽ cho bạn th�
 
 ::: check chk:electrons-that-count-for-us
 1. Dòng điện \qty{100}{mA} chạy trong một phút. Bao nhiêu electron đi qua, và chúng làm ra được bao nhiêu phân tử hydrogen?
-2. Hai dây bị nối nhầm, và ống gom oxygen. Một phân tử $\ce{O2}$ cần bốn electron. Sau 600 s với 60,0 mA, bạn chờ đợi thể tích chừng bao nhiêu?
+2. Hai dây bị nối nhầm, và ống gom oxygen. Một phân tử $\ce{O2}$ cần bốn electron. Sau 600 s với 60,0 mA, bạn dự đoán thể tích chừng bao nhiêu?
 3. Có người được $6{,}7\times10^{23}$. Cách giải thích nào hợp hơn: quên hơi nước, hay bọt khí đi trượt ra ngoài ống?
 4. Một cô bạn mua đồng hồ bấm giờ chính xác đến 0,01 s. Con số 3,3 phần trăm sẽ ra sao?
 5. Vì sao đồng hồ đo có thể nằm ở đầu kia căn phòng?

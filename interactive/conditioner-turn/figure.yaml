@@ -1,0 +1,43 @@
+# E1, chapter 2. The plus ion of behentrimonium chloride, which turns. The places of the atoms are those of
+# structures/docosyltrimethylazanium.yaml, a calculated shape with a stretched chain. The still picture is
+# figs/E1/e1-02-conditioner-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -15
+readout:
+  - key: c
+    label: {en: "Carbon atoms (grey)", vi: "Nguyên tử carbon (xám)"}
+    unit: ""
+    digits: 0
+  - key: h
+    label: {en: "Hydrogen atoms (white)", vi: "Nguyên tử hydrogen (trắng)"}
+    unit: ""
+    digits: 0
+  - key: n
+    label: {en: "Nitrogen atoms (blue)", vi: "Nguyên tử nitrogen (xanh lam)"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: a tail of 22 carbon atoms with its hydrogens, and a small head with nitrogen and three short arms. Turn it until you look along the tail."
+    vi: "Nhìn từ bên cạnh: một đuôi 22 nguyên tử carbon có hydrogen bám quanh, và một đầu nhỏ gồm nitrogen với ba nhánh ngắn. Hãy xoay cho đến khi nhìn dọc theo đuôi."
+  end:
+    en: "Along the tail: the three arms round the nitrogen are wider than the tail behind them."
+    vi: "Nhìn dọc theo đuôi: ba nhánh quanh nitrogen rộng hơn cái đuôi ở phía sau."
+# By hand: C22H45-N(CH3)3 with a plus has 22 + 3 = 25 carbon, 45 + 9 = 54 hydrogen and 1 nitrogen atom.
+checks:
+  - in: {turn: -25}
+    out: {c: 25, h: 54, n: 1, say: side}
+  - in: {turn: 90}
+    out: {c: 25, h: 54, n: 1, say: end}

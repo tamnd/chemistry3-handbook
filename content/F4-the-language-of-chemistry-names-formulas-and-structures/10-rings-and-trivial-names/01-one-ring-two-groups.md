@@ -48,12 +48,16 @@ But are there only three? And could two of the three be one molecule in two draw
 All 15 ways to put two equal groups on a hexagon, in three heaps. In a heap each drawing becomes each other one if you turn or flip the paper.
 :::
 
-::: derivation der:rin-three (Three forms, no more and no fewer) {lean="none: planned for the Lean text of the volume, not part of this edition"}
+::: derivation der:rin-three (Three forms, no more and no fewer)
 Turn the ring until one of the two groups is at corner 1. The other group is then at 2, 3, 4, 5 or 6. Now flip the ring over the line through the corners 1 and 4. Corner 1 stays where it is, 2 changes places with 6, and 3 with 5. So 6 gives the same molecule as 2, and 5 the same as 3. What is left is 2, 3 and 4. *There are at most three forms.*
 
 Next, count the steps between the two groups along the ring, the short way. For 2 it is one step, for 3 two and for 4 three. If you turn or flip a ring, the number of steps does not change. So none of the three can become another one, and *there are at least three*.
 
 Nothing in this used that the two groups are equal. With chlorine at corner 1 and a methyl group somewhere else the count is three again.
+:::
+
+::: lean der:rin-three
+**A computer checked this.** Lean checked that two drawings show the same molecule exactly when the two groups are the same number of steps apart, the short way. It checked that the groups can change places without a new molecule. On six corners there are three forms. The proof is written for a ring with any number of equal corners. That the six corners of benzene are equal went in as it is, and this is chemistry.
 :::
 
 If you predicted six, you may have counted the places on the paper. If you predicted two, you may have thought of neighbours and of opposite corners, and *meta* is easy to overlook.

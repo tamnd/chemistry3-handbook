@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/01-why-names-fail/solutions.md
-source_hash: 236f8359
+source_hash: 4f4f5418
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Từ thứ nhất cho nửa sau của tên ngày nay, và chỉ *muriate* là ph
 :::
 
 ::: solution exr:nam-less-salt
-$10{,}0 / 84{,}006 = 0{,}1190$ mol baking soda có bấy nhiêu mol ion sodium, và $0{,}1190 \times 22{,}990 = 2{,}74$ g.
+$10{,}0 / 84{,}006 = 0{,}1190$ mol baking soda. Số mol ion sodium cũng bằng thế, và $0{,}1190 \times 22{,}990 = 2{,}74$ g.
 
 Một mol soda giặt có hai mol ion sodium. Vậy chỉ cần một nửa lượng ấy, 0,0595 mol, và $0{,}0595 \times 105{,}988 = 6{,}31$ g. Để thử lại, hãy lấy @ex:nam-two-sodas: cùng một gam, soda giặt có lượng natri gấp khoảng 1,6 lần, và $10{,}0 / 1{,}585 = 6{,}31$.
 :::
@@ -165,7 +165,7 @@ Người mua "soda" theo kilôgam có thể đang trả tiền cho nước: nư�
 
 ::: solution exr:nam-hartshorn
 1. Ngăn "nơi chốn" là gần nhất, vì nó giữ những cái tên nói một thứ từ đâu đến. Một ngăn mới cho động vật và cây cối cũng tốt như vậy.
-2. Từ điển cho biết người ta muốn nói gì bằng từ ấy. Nó không thể cho biết ai đó đã đổ gì vào cái lọ này, và vào lúc nào. Cô có thể hỏi người đã đổ vào lọ, tìm một đơn đặt hàng hay một bản kê của kho có ghi công thức hoặc con số, và tìm xem dưới tấm nhãn thứ nhất có tấm thứ hai không. Còn bản thân thứ bột thì chỉ phòng thí nghiệm mới kiểm tra được, vì ngửi một thứ bột lạ hay nhỏ một giọt acid lên nó là việc nguy hiểm.
+2. Từ điển cho biết người ta muốn nói gì bằng từ ấy. Nó không thể cho biết ai đó đã đổ gì vào cái lọ này, và vào lúc nào. Cô có thể hỏi người đã đổ chất ấy vào lọ, tìm một đơn đặt hàng hay một bản kê của kho có ghi công thức hoặc con số, và tìm xem dưới tấm nhãn thứ nhất có tấm thứ hai không. Còn bản thân thứ bột thì chỉ phòng thí nghiệm mới kiểm tra được, vì ngửi một thứ bột lạ hay nhỏ một giọt acid lên nó là việc nguy hiểm.
 3. Cô không viết "ammonium carbonate". Cô viết điều đã biết: "bột trắng không rõ là gì, nhãn cũ ghi salt of hartshorn", kèm ngày tháng. Một tấm nhãn mới ghi điều phỏng đoán còn tệ hơn tấm cũ, vì người đọc sau sẽ tin nó.
 :::
 
@@ -208,7 +208,7 @@ Với phần khó hơn, hãy đánh số các tên từ 1 đến 500 và rút ng
 
 Với tám trên mười, phỏng đoán tốt nhất là $0{,}8 \times 500 = 400$. Nó tốt đến đâu? Người bạn rút mười tên khác có thể được sáu hoặc chín. Một công thức thống kê hay dùng cho mẫu nhỏ như vậy cho khoảng từ 49 đến 94 phần trăm, tức là từ khoảng 250 đến 470 muối. Với bốn mươi tên và cùng tỉ lệ có thật, khoảng ấy co lại còn chừng 330 đến 450. Gấp bốn công sức thì được khoảng hẹp bằng một nửa.
 
-Còn một chỗ chưa rõ mà đếm bao nhiêu cũng không gỡ được. Một muối chỉ tồn tại trong nước, hoặc chỉ tồn tại dưới điểm đông đặc, thì có "thật" không? Bạn phải quyết định điều này trước khi bắt đầu. Chúng tôi chưa làm việc tra cứu ấy, và tám trên mười là con số tự đặt ra.
+Còn một chỗ chưa rõ mà đếm bao nhiêu cũng không gỡ được. Một muối chỉ tồn tại trong nước, hoặc chỉ tồn tại dưới điểm đông đặc, thì có "thật" không? Bạn phải quyết định điều này trước khi bắt đầu. Chúng tôi chưa làm việc tra cứu ấy, và tám trên mười là con số do chúng tôi đặt ra.
 :::
 
 ::: answer exr:nam-one-for-two
@@ -247,7 +247,7 @@ Hãy chia nó thành một chuỗi: số người trong thành phố, tỉ lệ 
 | số người trong thành phố | 50 000 | 50 000 | 50 000 |
 | tỉ lệ hôm nay nấu ăn, dọn dẹp hoặc đi chợ | 0,4 | 0,6 | 0,8 |
 | tỉ lệ trong số đó đã dùng một từ như thế | 0,2 | 0,5 | 0,9 |
-| số người đã dùng một từ như thế | 4 000 | 15 000 | 36 000 |
+| số người đã dùng một từ như thế | 4000 | 15 000 | 36 000 |
 | tỉ lệ có hai thứ như vậy trong tầm tay mà không thấy nhãn | 0,0001 | 0,001 | 0,01 |
 | số người gặp nguy hiểm | 0,4 | 15 | 360 |
 
