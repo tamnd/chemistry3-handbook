@@ -1,0 +1,49 @@
+# A1, chapter 5. 25.00 mL of ethanoic acid with 0.100 mol/L (pKa 4.757), and strong base with 0.100 mol/L. An invented dye
+# changes its colour over two units of pH. The still picture is figs/A1/a1-05-choose-the-window.py.
+inputs:
+  - key: middle
+    label: {en: "Middle of the window, pH", vi: "Giữa của khoảng đổi màu, pH"}
+    min: 4
+    max: 11.5
+    step: 0.1
+    start: 5
+readout:
+  - key: from
+    label: {en: "The colour begins to change at", vi: "Màu bắt đầu đổi ở"}
+    unit: "mL"
+    digits: 2
+  - key: to
+    label: {en: "It is over at", vi: "Đổi xong ở"}
+    unit: "mL"
+    digits: 2
+  - key: width
+    label: {en: "The change takes", vi: "Sự đổi màu kéo dài"}
+    unit: "mL"
+    digits: 2
+say:
+  early:
+    en: "The colour has changed before the acid is used up. Your result is too low, and it is the same each time."
+    vi: "Màu đã đổi xong trước khi hết axit. Kết quả của bạn quá thấp, và lần nào cũng vậy."
+  half:
+    en: "The colour begins to change too early and goes on to the cliff. Only its last shade is the right one."
+    vi: "Màu bắt đầu đổi quá sớm và kéo dài đến đoạn dốc đứng. Chỉ sắc màu cuối cùng là đúng."
+  cliff:
+    en: "The whole change is over within about one drop at the equivalence point. This dye fits the acid."
+    vi: "Toàn bộ sự đổi màu nằm trong khoảng một giọt quanh điểm tương đương. Chất chỉ thị này hợp với axit."
+  late:
+    en: "The colour goes on changing after the equivalence point. Your result is too high."
+    vi: "Màu còn tiếp tục đổi sau điểm tương đương. Kết quả của bạn quá cao."
+# By another way: the volume is found by halving, from a pH that is itself found by halving, with 50 digits.
+checks:
+  - in: {middle: 5}
+    out: {from: 3.694432236, to: 23.64805504, width: 19.9536228, say: early}
+  - in: {middle: 7}
+    out: {from: 23.64805504, to: 24.98621606, width: 1.338161022, say: half}
+  - in: {middle: 8.5}
+    out: {from: 24.95504432, to: 25.0153643, width: 0.06031998232, say: cliff}
+  - in: {middle: 8.7}
+    out: {from: 24.9717667, to: 25.02478663, width: 0.05301992145, say: cliff}
+  - in: {middle: 9}
+    out: {from: 24.98621606, to: 25.04990699, width: 0.06369093044, say: cliff}
+  - in: {middle: 10.5}
+    out: {from: 25.0153643, to: 26.63276693, width: 1.617402631, say: late}
