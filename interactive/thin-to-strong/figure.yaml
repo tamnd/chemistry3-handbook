@@ -1,0 +1,35 @@
+# I1, chapter 5. From single electrons to a liquid metal: a box with one hundred particles, some of them atoms of lithium, the others
+# molecules of ammonia. The limits (about 4 in 100 for the two layers, 7 to 8 in 100 for the metal) are those of the text
+# (refs/wikipediasolvatedelectron2026.yaml, refs/chuev2007.yaml). At 20 in 100 the liquid is full: four ammonia molecules for each atom.
+# The still picture is figs/I1/i1-05-the-blue-electron.py, thin-to-strong. The picture is a scheme and not a computation of the liquid.
+inputs:
+  - key: share
+    label: {en: "Atoms of metal in 100 particles", vi: "Số nguyên tử kim loại trong 100 hạt"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: ammonia
+    label: {en: "Ammonia molecules for each atom of metal", vi: "Số phân tử ammonia cho mỗi nguyên tử kim loại"}
+    digits: 1
+say:
+  thin:
+    en: "Each electron has a hole of its own. The liquid is blue, and it conducts as a salt solution does."
+    vi: "Mỗi electron có một hốc riêng. Chất lỏng màu xanh và dẫn điện như dung dịch muối."
+  layers:
+    en: "The holes come close. Around this share the liquid can split into two layers, bronze on top of blue."
+    vi: "Các hốc tới gần nhau. Quanh tỉ lệ này, chất lỏng có thể tách thành hai lớp, lớp màu đồng nằm trên lớp xanh."
+  metal:
+    en: "The holes run into each other. The electrons belong to all, and the liquid is a metal that shines like bronze."
+    vi: "Các hốc nhập vào nhau. Electron là của chung, và chất lỏng là một kim loại ánh màu đồng."
+# By hand: 99/1 = 99, 95/5 = 19, 92/8 = 11.5, 80/20 = 4.
+checks:
+  - in: {share: 1}
+    out: {ammonia: 99, say: thin}
+  - in: {share: 5}
+    out: {ammonia: 19, say: layers}
+  - in: {share: 8}
+    out: {ammonia: 11.5, say: metal}
+  - in: {share: 20}
+    out: {ammonia: 4, say: metal}
