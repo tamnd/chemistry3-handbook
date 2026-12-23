@@ -6,7 +6,7 @@ Now it is your turn. The eight copies from the beginning of the chapter are in t
 
 ## The hunt {#sec:tst-hunt}
 
-**Not yet tested by a person.** The programs of this lab were run, and the table at the end is what they printed. Nobody has played the hunt for us yet, neither with a computer nor on paper.
+**Not yet tested by a person.** A program has done the steps on the computer, line by line, and the table at the end is what was printed. No person has played the hunt for us yet, neither with a computer nor on paper.
 
 **The question.** How many tests do you need until all eight lamps are red and the right parser is still green?
 
@@ -72,7 +72,7 @@ Read such a line slowly. Sodium chloride has become carbon and nitrogen, and the
 
 On paper there is a trick. One long formula can show several mistakes at once, and each of them gives another list. Have a look at @exr:tst-smallest-set after you have played.
 
-**It did not work?** If a copy stays green after ten tests, look at what your tests have in common. Most people have no bad input among the first six. If the program does not start at all, read the first line of the message of the compiler. Often a comma is missing at the end of your new line.
+**It did not work?** If a copy stays green after ten tests, look at what your tests have in common. Is there a text among them that must be refused? If the program does not start at all, read the message of the compiler. Its first line only names the folder. The second names the file and the line, and it says something like `possibly missing comma`. Then look at the end of your new line.
 
 **Change one thing.** There is a ninth folder, `mine`. The parser in it is right. Put a mistake of your own into it, one sign only, and let a friend hunt for it. A good one is hard to find and easy to explain. When you have found out what your friend needed, put the test into your own list. (Is it hard to think of one? Have a look at the list of 24 changes in `examples/F5/cmd/02-plant/main.go`.)
 
