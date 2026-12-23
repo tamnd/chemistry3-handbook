@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s13-08-three-tests from figs/S13/s13-08-three-tests.py, function tests; fig:men-three-tests -->
-<metadata id="m3-figure">{"name": "s13-08-three-tests", "source": "figs/S13/s13-08-three-tests.py", "function": "tests", "labels": ["fig:men-three-tests"], "sha256": "86455231140134d245d1abfd722aa62805f74bd8e65661ca32371f3716e266db", "kind": "drawing", "alt": "Three tests in three fields. First: a bright piece throws light back, a dull piece does not. Second: a strip of metal bends, a stick of sulfur breaks in two. Third: a lamp shines when a metal is in the circuit, and stays dark with a non-metal."}</metadata>
+<metadata id="m3-figure">{"name": "s13-08-three-tests", "source": "figs/S13/s13-08-three-tests.py", "function": "tests", "labels": ["fig:men-three-tests"], "sha256": "45840a134790b6fd221482800b786e66b94863df57255fc5f030f61623e6a5c5", "kind": "apparatus", "alt": "Three tests in three fields. First: a bright piece throws light back, a dull piece does not. Second: a strip of metal bends, a stick of sulfur breaks in two. Third: a lamp shines when a metal is in the circuit, and stays dark with a non-metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
