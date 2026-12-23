@@ -1,14 +1,15 @@
 """A1, Chapter 4, the figure of the problem with a false row. The shares of phosphoric acid at five values of the pH, and one row is wrong on purpose."""
 
-from _a1_04 import GREY, PHOS, PHOSPHORIC, STRUT, page, shares
+from _a1_04 import GREY, PHOS, STRUT, page, shares
 
 from chb.figlib import FULL, figure
 
 PHS = (2, 4, 7, 10, 12)
+PHOSPHORIC = (2.15, 7.20, 12.35)                                 # the constants as the problem prints them
 ROWS = [[round(100 * a, 1) for a in shares(PHOSPHORIC, p)] for p in PHS]
 assert ROWS[2] == [0.0, 61.3, 38.7, 0.0]
 ROWS[2] = [0.0, 38.7, 61.3, 0.0]                                 # the lie of the problem
-assert all(abs(sum(r) - 100) < 0.11 for r in ROWS)
+assert all(abs(sum(r) - 100) < 0.01 for r in ROWS)
 
 
 @figure("a1-04-problem-lie-four", size=(FULL, 1.75), aspect="auto", kind="drawing",

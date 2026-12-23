@@ -11,7 +11,7 @@ Four questions, always in this order. The numbers belong to citric acid. The bar
 - *A substance is what somebody weighed. A form is what swims there* (@def:spc-speciation).
 - *The ladder gives all shares.* Begin with 1, multiply by $10^{\mathrm{pH} - \mathrm{p}K_i}$ on each rung, and divide by the sum (@der:spc-shares).
 - *The shares add to one* (@law:spc-shares-add-to-one). This check is necessary, and it is not enough. Look at the nearest constant, too.
-- *One number for the whole crowd:* the mean charge $\bar{z}$ says how many protons a molecule has lost on the mean (@def:spc-mean-charge).
+- *One number for the whole crowd:* the mean charge $\bar{z}$ says how many protons a molecule has lost on average (@def:spc-mean-charge).
 - *Mass:* what was weighed is there, in all its forms together (@sec:spc-mass).
 - *Charge:* plus and minus are equal, and an ion with two charges counts twice (@law:spc-charge-balance).
 - *The water gives too.* Write $K_\mathrm{w}/h$ down each time (@sec:spc-water-gives).

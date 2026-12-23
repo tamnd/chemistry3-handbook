@@ -55,7 +55,7 @@ Two drawings and three crossings. Left, ethanoic acid and its sodium salt, 0.1 m
 
 With a middle form it is no harder. Hydrogencarbonate has $[\ce{H3O+}] + [\ce{CO2}] = [\ce{CO3^2-}] + [\ce{OH-}]$ (@ex:spc-soda-alone). The two highest lines are $\ce{CO2}$ and $\ce{CO3^2-}$, and they cross half way between the two corners, at pH 8.34. You can also read how much there is of both: 2 units under the top, so 1 percent each. No formula told you that.
 
-A buffer is read the other way round. You know what you put in, for example ten times as much acid as salt. Then the two lines must stand one unit apart, with the acid on top. This is so one unit to the left of the corner, at pH 3.76.
+A buffer is read the other way round. You know what you put in, for example ten times as much acid as salt. Then the two lines must stand one unit apart, with the acid on top. That happens one unit to the left of the corner, at pH 3.76.
 
 ::: example ex:spc-two-more-crossings (Ammonium chloride and ammonia)
 Push the strip to 9.25 and the height $-1$, for 0.1 mol/L.
@@ -71,12 +71,12 @@ Push the strip to 9.25 and the height $-1$, for 0.1 mol/L.
 
 Two things can spoil the reading, and you see both on the paper.
 
-- *The crossing lies near the corner.* There the straight lines are too high, by up to 0.30. The place of the crossing then moves by half of the error or less.
+- *The crossing lies near the corner.* There the straight lines are too high, by up to 0.30. Where two slanting lines cross, the pH then moves by about half of the error. Where one of the two is level, it moves by all of it.
 - *A third line passes close to the crossing.* Then two terms of the balance count, and not one.
 
-If the crossing is at least one unit away from the corner, and the next line is at least one unit below it, each of the two moves the pH by about 0.02. So the drawing is good to 0.05. Your pencil is not better than that. If one of the two is closer, draw the bend, or take the line of @sec:spc-line and halve.
+If the crossing is at least one unit away from the corner, and the next line is at least one unit below it, each of the two moves the pH by 0.02, or by 0.04 if one of the crossing lines is level. So the drawing is good to 0.05, and to 0.1 with a level line. Your pencil is hardly better than that. If one of the two is closer, draw the bend, or take the line of @sec:spc-line and halve.
 
-This is the same map as @fig:spc-error-map. The left side of its green field is the corner, and the right side is the hydroxide.
+This is the same map as @fig:spc-error-map. The lower border of its green field is the corner: too many molecules are split. The upper border is the hydroxide.
 
 ::: check chk:spc-read-a-ph
 @fig:spc-check-read-a-ph is the drawing of an acid HA with one proton.

@@ -89,7 +89,7 @@ title: Answers
 ## Two ideas at once
 
 ::: answer exr:spc-phthalate
-(a) $0.010 + h = 0.010\,\bar{z} + K_\mathrm{w}/h$. (b) The pH is 4.20. (c) The $\ce{H3O+}$ in the water makes the difference of 0.02.
+(a) $0.010 + h = 0.010\,\bar{z} + K_\mathrm{w}/h$. (b) The pH is 4.21. (c) The $\ce{H3O+}$ in the water makes the difference of 0.03.
 :::
 
 ::: solution exr:spc-phthalate
@@ -99,11 +99,11 @@ title: Answers
 
 | pH | $\bar{z}$ | $h$, mol/L | surplus, mol/L |
 | --- | --- | --- | --- |
-| 4.10 | 0.9807 | 0.0000794 | $+0.00027$ |
-| 4.20 | 1.0051 | 0.0000631 | $+0.00001$ |
-| 4.30 | 1.0297 | 0.0000501 | $-0.00025$ |
+| 4.10 | 0.9805 | 0.0000794 | $+0.00027$ |
+| 4.20 | 1.0049 | 0.0000631 | $+0.00001$ |
+| 4.30 | 1.0294 | 0.0000501 | $-0.00024$ |
 
-The sign changes between 4.2 and 4.3, and close to 4.2. The line gives 4.205.
+The sign changes between 4.2 and 4.3, and close to 4.2. The line gives 4.206.
 
 (c) If there were no $h$ in the balance, $\bar{z}$ would have to be 1. This is so half way between the constants, at 4.18, where the first and the last form are equally common. But $\ce{H3O+}$ carries a little of the plus charge. So the phthalate must carry a little more than one charge each, and this needs a slightly higher pH.
 :::
@@ -212,7 +212,7 @@ The product of the two ratios is $K_2/K_1 = 10^{-\Delta}$, and it does not depen
 
 (b) $2 \times 10^{-\Delta/2} = 1/0.99 - 1 = 0.0101$, so $\Delta = 2 \log_{10} 198 = 4.59$.
 
-(c) For citric acid, $10^{-0.815} = 0.153$ and $1/1.306 = 77$ percent. The third neighbour, which the formula leaves out, takes a little of this. For phosphoric acid, $10^{-2.525} = 0.0030$ and $1/1.006 = 99.4$ percent. So $\ce{H2PO4-}$ is nearly by itself in the water, and sodium dihydrogen citrate gives a mixture.
+(c) For citric acid, $10^{-0.815} = 0.153$ and $1/1.306 = 77$ percent. The fourth form, which the formula leaves out, takes a little of this. For phosphoric acid, $10^{-2.525} = 0.0030$ and $1/1.006 = 99.4$ percent. So $\ce{H2PO4-}$ is nearly by itself in the water, and sodium dihydrogen citrate gives a mixture.
 
 (d) The middle form is no longer the most common one when each neighbour has a ratio above 1, so when $\Delta$ is below 0. Then the second proton is easier to give away than the first. For $\Delta = 0$ all three are equal at the best place, one third each. None of the acids in this chapter comes near to this.
 :::
@@ -258,24 +258,24 @@ The shares of the three forms of glycine. The constants are more than seven unit
 
 (c) The mean charge is zero when the first and the last form are equally common. This is half way between the constants, at $(2.35 + 9.78)/2 = 6.06$. With @exr:spc-middle-share the share of the middle is $1/(1 + 2 \times 10^{-3.71}) = 99.96$ percent.
 
-(d) Your ten molecules should all look the same: a plus on nitrogen and a minus on the acid group. Each of them has *two* charges, and their sum is zero. So the words "no charge on the mean" hide twenty charges. This has a consequence: glycine makes crystals with strong forces between plus and minus, like a salt, and it dissolves well in water.
+(d) Your ten molecules should all look the same: a plus on nitrogen and a minus on the acid group. Each of them has *two* charges, and their sum is zero. So the words "no charge on average" hide twenty charges. This has a consequence: glycine makes crystals with strong forces between plus and minus, like a salt, and it dissolves well in water.
 :::
 
-::: hint exr:spc-ten-to-minus-eight
+::: hint exr:spc-ten-to-minus-seven
 The chloride is the only fixed ion. The balance becomes a quadratic equation for $h$.
 :::
 
-::: answer exr:spc-ten-to-minus-eight
-(b) $h = 1.05 \times 10^{-7}$, pH 6.98. (c) One tenth of it. (d) From about $6.5 \times 10^{-7}$ mol/L.
+::: answer exr:spc-ten-to-minus-seven
+(b) $h = 1.62 \times 10^{-7}$, pH 6.79. (c) 62 percent of it. (d) From about $6.5 \times 10^{-7}$ mol/L.
 :::
 
-::: solution exr:spc-ten-to-minus-eight
-(a) An acid cannot make water basic, because it only brings protons.
+::: solution exr:spc-ten-to-minus-seven
+(a) Pure water already has pH 7. An acid only brings protons, so with it the pH must be lower.
 
-(b) $h = 10^{-8} + K_\mathrm{w}/h$, where $10^{-8}$ is the chloride. Multiply by $h$: $h^2 - 10^{-8} h - 10^{-14} = 0$. The positive answer is
-$$ h = \frac{10^{-8} + \sqrt{10^{-16} + 4 \times 10^{-14}}}{2} = 1.05 \times 10^{-7} . $$
+(b) $h = 10^{-7} + K_\mathrm{w}/h$, where $10^{-7}$ is the chloride. Multiply by $h$: $h^2 - 10^{-7} h - 10^{-14} = 0$. The positive answer is
+$$ h = \frac{10^{-7} + \sqrt{10^{-14} + 4 \times 10^{-14}}}{2} = 1.62 \times 10^{-7} . $$
 
-(c) The acid gave $10^{-8}$ of the $1.05 \times 10^{-7}$, about one tenth. The rest is from the water. Pure water would have given $1.00 \times 10^{-7}$. So the water gives less when an acid is there: $0.95 \times 10^{-7}$.
+(c) The acid gave $1.00 \times 10^{-7}$ of the $1.62 \times 10^{-7}$, which is 62 percent. The rest is from the water. Pure water would have given $1.00 \times 10^{-7}$. So the water gives less when an acid is there: $0.62 \times 10^{-7}$.
 
 (d) The quick answer says $h = c$. The whole one says $h = c + K_\mathrm{w}/h$. A difference of 0.01 in the pH is 2.3 percent in $h$. So $K_\mathrm{w}/h^2 = 0.023$, and $h = 6.6 \times 10^{-7}$. The concentration is 2.3 percent smaller, $6.5 \times 10^{-7}$ mol/L. A real glass of water also takes up carbon dioxide from the air, and this moves its pH more than the acid of this problem.
 :::

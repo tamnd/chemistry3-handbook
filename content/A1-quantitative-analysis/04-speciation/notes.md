@@ -14,7 +14,7 @@ A computer solves the line of @sec:spc-line for a hundred substances at the same
 
 ## Where the numbers come from
 
-The constants of the acids are from the appendix of a textbook [@harveyacpka2026]. They hold for 25 °C and for water with hardly any ions in it. In a real drink or in blood they are different by a few tenths. Chapter 6 shows why, and how to correct them. So take our shares for foods and for blood as a first picture and not as a measurement.
+The constants of the acids are from the appendix of a textbook [@harveyacpka2026]. They hold for 25 °C and for water with hardly any ions in it. In a real drink or in blood they are different by a few tenths. Chapter 6 shows why, and how to correct them. The last constant of citric acid moves most: in blood it is lower by about 0.6. Then 98 percent of the acid is bare there and not 91, so what we said about blood stays true. Take our shares for foods and for blood as a first picture and not as a measurement.
 
 We computed all shares and all values of the pH with a small program, and the values of the worked examples a second time by hand. No person has done the lab with the two strips yet.
 

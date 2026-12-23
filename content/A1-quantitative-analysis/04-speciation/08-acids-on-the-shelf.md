@@ -23,6 +23,8 @@ The third column names an acid that the food is known for [@wikipediacitricacid2
 | sherry wine | 3.37 | tartaric acid | |
 | a cola | 2.37 | phosphoric acid | 2.148, 7.199, 12.35 |
 
+This table is for thinking and not for filling jars. Whether food keeps safely in a closed jar needs a tested recipe.
+
 1. *The border.* At which pH do the first two forms of an acid change places? Write this number for each of the five acids.
 2. *Three groups.* Sort the eight foods. In the first group the whole molecule wins in the whole range. In the second group the form with one charge wins in the whole range. In the third group the border lies inside the range, and you cannot say.
 3. *Is there a third form?* In which food does $\mathrm{HCit^{2-}}$ come closest to winning? Compute its shares at the upper end of the range.

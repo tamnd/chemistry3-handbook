@@ -19,7 +19,7 @@ def curves(c):
     c.text((0.1, 5.65), STRUT + "share, \\%", pos="right", color="mutedtext")
     f.axes("", "", "", "", xticks=range(0, 15, 2), yticks=(0, 25, 50, 75, 100), grid=True)
     c.segment(f(MID, 0), f(MID, 104), color="#B45309", width=1.3, dash="dashed")
-    c.text(f(MID, 112), STRUT + "no charge on the mean: 6.06", color="#B45309", size="small")
+    c.text(f(MID, 112), STRUT + "no charge on average: 6.06", color="#B45309", size="small")
     for k in range(3):
         f.curve(lambda p, k=k: 100 * shares(GLY, p)[k], color=LINE[(0, 2, 3)[k]], width=2.4, n=300)
     for x, words, ink in ((0.85, "plus one", "#4F74C4"), (4.8, "plus and minus", LINE[2]), (12.3, "minus one", LINE[3])):

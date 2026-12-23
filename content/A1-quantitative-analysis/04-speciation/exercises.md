@@ -47,7 +47,7 @@ Potassium hydrogen phthalate is a salt that laboratories weigh to test a pH mete
 :::
 
 ::: exercise exr:spc-find-the-lie {level=2 kind=data}
-@fig:spc-problem-lie is a table from a report on phosphoric acid. The constants are 2.15, 7.20 and 12.35. In each row the shares add to 100, and still one row is false.
+@fig:spc-problem-lie is a table from a report on phosphoric acid. The constants are 2.15, 7.20 and 12.35. In each row the shares add to 100, up to the rounding, and still one row is false.
 
 (a) Find it without computing a single share.
 
@@ -157,7 +157,7 @@ One drop of water is about 0.05 mL.
 
 (c) How many $\ce{OH-}$ ions are in the drop of lemonade? Is it right to say "there is no hydroxide in an acid"?
 
-(d) Make the drop smaller and smaller. At which size does a drop of pure water have one $\ce{H3O+}$ on the mean? Is it larger or smaller than a bacterium, which is about 1 µm wide?
+(d) Make the drop smaller and smaller. At which size does a drop of pure water have one $\ce{H3O+}$ on average? Is it larger or smaller than a bacterium, which is about 1 µm wide?
 :::
 
 ::: exercise exr:spc-glycine {level=3 kind=computation views=true}
@@ -176,10 +176,10 @@ Glycine is the smallest amino acid. It has a group that can give a proton and a 
 For @exr:spc-glycine. The three forms of glycine in water.
 :::
 
-::: exercise exr:spc-ten-to-minus-eight {level=3 kind=computation}
-Hydrochloric acid gives all its protons away. This is a sum on paper: a solution has $10^{-8}$ mol/L of it.
+::: exercise exr:spc-ten-to-minus-seven {level=3 kind=computation}
+Hydrochloric acid gives all its protons away. This is a sum on paper: a solution has $10^{-7}$ mol/L of it.
 
-(a) A quick answer is "pH 8". Say in one sentence why this cannot be right.
+(a) A quick answer is "pH 7". Say in one sentence why this cannot be right.
 
 (b) Write the balance of charge, and solve it for $h$.
 

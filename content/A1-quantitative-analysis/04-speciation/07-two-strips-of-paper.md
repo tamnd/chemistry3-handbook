@@ -21,7 +21,7 @@ What you draw. Left, the sheet with the two lines of $\ce{H3O+}$ and $\ce{OH-}$.
 
 **The strip.**
 
-3. Mark a corner in the middle of a piece of baking paper, which lets the lines below it show through. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side.
+3. Mark a corner in the middle of a piece of baking paper, which lets the lines below it show through. From it, draw a level line of 7 cm to each side. From the same corner, draw two lines down at 45 degrees, one to each side, 7 cm across and 7 cm down.
 4. Write HA at the level arm on the left and at the falling arm on the right. Write A at the other two arms. Use two colours.
 5. Mark the point 0.3 cm below the corner. Round off both lines so that they go through it, and let them join the arms about one centimetre from the corner.
 6. Make a second strip in the same way, or trace the first one.
@@ -61,4 +61,4 @@ The third one is the interesting one. Its crossing is 0.85 units from the corner
 
 ## Change one thing {#sec:spc-strips-change}
 
-Now lay *both* strips on the sheet, one with its corner at 4.76 and one at 9.25, both at the height $-1$. This is a solution of ammonium ethanoate, 0.1 mol/L. The starting line is $\ce{NH4+}$, $\ce{CH3COO-}$ and $\ce{H2O}$. Write the proton balance. Which two lines cross, and at which pH? For control: the result does not depend on the height of the strips, as long as both have the same.
+Now lay *both* strips on the sheet, one with its corner at 4.76 and one at 9.25, both at the height $-1$. This is a solution of ammonium ethanoate, 0.1 mol/L. The starting line is $\ce{NH4+}$, $\ce{CH3COO-}$ and $\ce{H2O}$. Write the proton balance. Which two lines cross, and at which pH? For control: the crossing is at pH 7.0, and this result does not depend on the height of the strips, as long as both have the same.
