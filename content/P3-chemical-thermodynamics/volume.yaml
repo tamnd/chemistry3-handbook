@@ -1,0 +1,31 @@
+code: P3
+title: Chemical Thermodynamics
+description: >-
+  A steel spoon and a wooden spoon spend a night on one table. In the morning the steel feels colder, and it is not. From this spoon the volume goes to a number of 1923: how much ammonia stands in balance with nitrogen and hydrogen at 450 °C and 100 atm? You build the way yourself, with four laws and one account book. You find where the energy of a bicycle pump goes, why coffee cools and never warms by itself, what salt does to ice on a road, and why a fizzy bottle goes flat. Each letter of the subject comes with the question that needs it and with the instrument that measures it. At the end you compute the ammonia, compare it with the measured value, and say how sure you are.
+slug: chemical-thermodynamics
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [P2, F1]
+math3: [N2]
+phys3: [T1]
+cas: [68, 69]
+units: SI
+lean_lib: P3
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-what-a-thermometer-tells
+  - 02-where-did-the-energy-go
+  - 03-the-heat-tables
+  - 04-the-one-way-street
+  - 05-down-to-zero
+  - 06-two-energies
+  - 07-what-pushes-matter
+  - 08-gases-that-do-not-behave
+  - 09-ice-water-steam
+  - 10-the-mixing-problem
+  - 11-salt-on-the-road
+  - 12-the-balance-point
+  - 13-heat-it-or-squeeze-it
+  - 14-one-reaction-pulls-another
