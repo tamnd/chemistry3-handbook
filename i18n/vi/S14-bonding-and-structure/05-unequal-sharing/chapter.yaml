@@ -1,0 +1,11 @@
+title: Chung mà không đều
+budget: 34
+concepts: []
+figures: [s14-05-stream-that-bends, s14-05-three-views-two-ends, s14-05-equal-and-unequal, s14-05-little-plus-little-minus, s14-05-clouds-of-hcl-and-nacl, s14-05-rope-is-wrong, s14-05-check-which-end, s14-05-pauling-table, s14-05-up-and-to-the-right, s14-05-five-bonds-in-order, s14-05-who-made-the-numbers, s14-05-share-of-a-charge, s14-05-slope-not-a-step, s14-05-school-rule, s14-05-where-the-rule-fails, s14-05-check-place-a-bond, s14-05-arrow-from-minus-to-plus, s14-05-straight-cancels, s14-05-bent-adds, s14-05-add-the-arrows, s14-05-misconception-polar-bonds, s14-05-map-of-six, s14-05-chlorines-one-by-one, s14-05-turn-in-a-field, s14-05-what-the-stream-shows, s14-05-plus-end-minus-end-salt, s14-05-lab-two-streams, s14-05-lab-bend-against-distance, s14-05-data-lab-dipoles, s14-05-problem-four-molecules, s14-05-problem-colour-map, s14-05-solution-four-molecules, s14-05-summary-two-questions]
+sims: []
+data: [P1/dipoles-1967, P1/bond-clouds, S14/polarity-maps]
+sources: [cox1989, cpsc5087, fdamicrowave2023, furio1996, libretextspolarity2026, linstrom2026, medlinelatex2026, nelson1967, nhsanaphylaxis2026, nistgeometry2022, peterson1989, pubchem2026, robie1995, rossini1952, sproul2020, woolington2018, ziaeimoayyed2000]
+source: content/S14-bonding-and-structure/05-unequal-sharing/chapter.yaml
+source_hash: 95e84624
+translator: agent:vi-2026-12
+reviewed_by: ""
