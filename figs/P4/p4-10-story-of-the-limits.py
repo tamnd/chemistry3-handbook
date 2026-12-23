@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 STOPS = ((1.35, "18th century", GREY, ("phosphorus glows", "in air, and not", "in pure oxygen")),
          (4.0, "1923", HIDDEN, ("Christiansen and", "Kramers: one", "carrier gives two")),
-         (6.7, "1926", BACK, ("Khariton and Valta:", "a sharp border.", "Bodenstein: it", "must be wrong")),
+         (6.7, "1926", BACK, ("Khariton, Valta:", "a sharp border.", "Bodenstein: it", "must be wrong")),
          (9.4, "then", BACK, ("Semenov and", "Hinshelwood: a", "second border at", "high pressure")),
          (12.1, "1956", FORWARD, ("Nobel Prize", "for Semenov and", "Hinshelwood")))
 

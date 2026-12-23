@@ -17,4 +17,4 @@ def half(c):
            yticklabels=["1", "2", "4"], over=0.25)
     f.curve(lambda x: x / 2, 0, 4, color=HIDDEN)
     rings(c, f, EXPONENTS, [i / 2 for i in EXPONENTS], HIDDEN, r=2.4)
-    c.text(f(2.9, 0.55), "invented", pos="right", gap=0, color="muted")
+    c.text((8.1, f(0, 1)[1]), "invented", pos="right", gap=0, color="muted")

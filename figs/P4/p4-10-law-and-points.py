@@ -25,5 +25,5 @@ def rate(c):
     f.curve((TS, FREE), color=BACK, dash="dashed")
     f.curve((TS, RATE), color=FORWARD)
     dots(c, f, MID, V, USED, r=2.2)
-    lines(c, f(96, 0)[0], f(0, 3.3)[1], "without the brake", color=BACK, pos="right")
+    lines(c, f(150, 0)[0] + 0.15, f(0, float(FREE[-1]))[1] + 0.2, "without", "the brake", color=BACK, pos="right")
     lines(c, f(10, 0)[0], f(0, 1.35)[1], "the law", color=FORWARD, pos="right")

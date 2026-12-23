@@ -13,8 +13,8 @@ def wrong(c):
     p, r = (3.1, 3.35), 1.45
     c.text((3.1, 6.35), "a catalyst comes back", pos="center", color=FORWARD)
     c.text((10.0, 6.35), "an inhibitor is spent", pos="center", color=BACK)
-    ring(c, p, r, 65, -60)
-    ring(c, p, r, -120, -245)
+    ring(c, p, r, 45, -60)
+    ring(c, p, r, -120, -225)
     pill(c, p[0], p[1] + r, "catalyst", FORWARD, 0.95)
     lines(c, p[0], p[1] - r + 0.15, "at work", color=FORWARD)
     way(c, (p[0] + 2.7, p[1] + 1.0), (p[0] + r + 0.1, p[1] + 0.35), width=1.2)
@@ -25,7 +25,7 @@ def wrong(c):
     for i in range(4):
         x, spent = 7.6 + 1.6 * i, i < 3
         colour = GREY if spent else BACK
-        c.rounded_rect(x - 0.62, 2.35, x + 0.62, 4.6, 0.12, color=colour, width=1.0, fill="white")
+        c.rounded_rect(x - 0.62, 2.35, x + 0.62, 4.6, 0.12, color=colour, width=1.0)
         ball(c, x, 2.95, "In", colour, 0.36)
         if spent:
             ball(c, x, 3.78, "X", HIDDEN, 0.36)

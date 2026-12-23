@@ -19,4 +19,4 @@ def check(c):
     c.point(f(1, 1), r=2.2)
     c.text(f(4.6, math.sqrt(4.6)), "P", pos="above", gap=4, color=FORWARD)
     c.text(f(2.6, 2.6), "Q", pos="above left", gap=3, color=BACK)
-    c.text(f(3.4, 0.5), "invented", pos="right", gap=0, color="muted")
+    c.text(f(3.07, 0.5), "invented", pos="right", gap=0, color="muted")

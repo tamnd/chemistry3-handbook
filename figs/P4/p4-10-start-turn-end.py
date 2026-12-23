@@ -15,10 +15,14 @@ for _, _, _a, _b, _ in ROWS:
 
 
 def side(c, x, y, what):
+    edge = x - 0.3
     for i, s in enumerate(what):
-        q = x + 1.3 * i
         if i:
-            c.label((q - 0.65, y), "+", pos="center")
+            c.label((edge + 0.33, y), "+", pos="center")
+            edge += 0.66
+        half = {"H2": 0.4, "HBr": 0.48, "Br2": 0.56}.get(s, 0.29)
+        q = edge + half
+        edge += 2 * half
         if s == "M":
             ball(c, q, y, "M", GREY, 0.27)
         else:

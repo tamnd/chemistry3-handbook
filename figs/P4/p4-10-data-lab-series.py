@@ -29,5 +29,5 @@ def lab(c):
             f.curve((t[::25], x[::25]), color=colour, **({"dash": dash} if dash else {}))
         dots(c, f, ts, xs, color=USED, r=2.2)
         c.text((x0 + 2.4, 6.5), words, pos="center")
-    c.text((3.75, 1.75), "without the brake", pos="right", gap=0, color=GREY)
-    c.segment((3.1, 1.75), (3.65, 1.75), color=GREY, width=1.2, dash="dashed")
+    c.text((5.8, 0.25), "without the brake", pos="right", gap=0, color=GREY)
+    c.segment((5.1, 0.25), (5.7, 0.25), color=GREY, width=1.2, dash="dashed")

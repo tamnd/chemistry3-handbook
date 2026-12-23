@@ -1,6 +1,6 @@
 """P4, Chapter 10, fig:whl-trace. Product against time, free and with a trace of an inhibitor. Computed for an invented chain."""
 
-from _p4_10 import BACK, FORWARD, FULL, frame, math, page
+from _p4_10 import BACK, FORWARD, FULL, frame, lines, math, page
 
 from chb.figlib import figure
 
@@ -36,9 +36,9 @@ def trace(c):
     f.curve(lambda t: FREE * 60 * t * 1e6, 0, 60, color=FORWARD, dash="dashed")
     some = RUN[::40]
     f.curve(([t / 60 for t, *_ in some], [m * 1e6 for _, m, _ in some]), color=BACK)
-    c.text(f(30, 360), "without a brake", pos="above left", gap=5, color=FORWARD)
-    c.text(f(47, 200), "with a trace", pos="below right", gap=5, color=BACK)
+    c.text(f(60, 720), "without a brake", pos="right", gap=5, color=FORWARD)
+    c.text(f(60, RUN[-1][1] * 1e6), "with a trace", pos="right", gap=5, color=BACK)
     y = f(0, 70)[1]
     c.path([(f(0, 0)[0] + 0.05, y), (f(30, 0)[0] - 0.05, y)], width=0.8, arrow="<->")
     c.text((f(15, 0)[0], y), "the wait", pos="above", gap=3)
-    c.text(f(44, 720), "computed, invented", pos="left", gap=0, color="muted")
+    lines(c, f(60, 0)[0] + 0.18, 2.35, "computed,", "invented", pos="right", color="muted")

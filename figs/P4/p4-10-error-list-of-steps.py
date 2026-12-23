@@ -19,8 +19,8 @@ def slip(c):
     c.text((2.5, 6.55), "the wrong reading", pos="center", color=BACK)
     c.text((9.3, 6.55), "what happens", pos="center", color=FORWARD)
     p, r = (9.3, 3.55), 1.45
-    ring(c, p, r, 60, -60)
-    ring(c, p, r, -120, -240)
+    ring(c, p, r, 45, -45)
+    ring(c, p, r, -135, -225)
     pill(c, p[0], p[1] + r, "step 2", FORWARD, 0.8, 0.36)
     pill(c, p[0], p[1] - r, "step 3", FORWARD, 0.8, 0.36)
     c.text(p, "about 200 times", pos="center")

@@ -26,6 +26,6 @@ def turn(c):
             far, near = (x + s * 1.35, P[1] + y), (x + s * 0.12, P[1] + 0.42 * y)
             way(c, *((far, near) if comes else (near, far)), color=colour, width=1.3)
             gas(c, x + s * 1.95, P[1] + y, what, r=0.36)
-            c.text((x + s * 2.6, P[1] + y), words, pos="right" if s > 0 else "left", gap=0, color=colour)
+            c.text((x + s * 2.8, P[1] + y), words, pos="right" if s > 0 else "left", gap=0, color=colour)
         c.text((x + s * 0.45, P[1] - 0.02), step, pos="right" if s > 0 else "left", gap=0, color="muted")
     c.text((P[0] + 0.95, P[1] + R + 0.3), "before the turn and after it", pos="right", gap=0, color="muted")

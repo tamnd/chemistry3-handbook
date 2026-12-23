@@ -27,9 +27,9 @@ def back(c):
                                            (1.75, BACK, "HBr", "H2", ("the wheel goes back,", "one product is lost"))):
         card(c, 6.0, y - 1.35, 13.35, y + 1.35, colour)
         gas(c, 6.7, y + 0.6, "H")
-        c.label((7.4, y + 0.6), "+", pos="center")
-        gas(c, 8.15, y + 0.6, meets)
-        way(c, (8.95, y + 0.6), (9.95, y + 0.6), color=colour, width=1.5)
+        c.label((7.27, y + 0.6), "+", pos="center")
+        gas(c, 8.2, y + 0.6, meets)
+        way(c, (9.05, y + 0.6), (9.98, y + 0.6), color=colour, width=1.5)
         gas(c, 10.7, y + 0.6, gives)
         c.label((11.5, y + 0.6), "+", pos="center")
         gas(c, 12.2, y + 0.6, "Br")
