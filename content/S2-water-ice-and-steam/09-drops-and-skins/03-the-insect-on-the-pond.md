@@ -14,7 +14,7 @@ Look at the water under the foot. It bends, but it does not tear. The water hold
 
 The insect is light, and its legs are long. That helps, because each foot presses only a little.
 
-What does soap do? At home Grandfather shows it to Mai on baking paper.
+What does soap do? At home Grandfather puts one small drop of soap on a hill of water.
 
 ::: figure fig:drp-soap-lies-flat {fig=s2-09-soap-lies-flat width=1}
 A hill of water, one drop of soap, and then?

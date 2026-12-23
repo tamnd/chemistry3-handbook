@@ -21,7 +21,7 @@ title: Answers
 
 ::: answer chk:count-the-drops
 1. For example: the size of the circle, the paper and the water.
-2. On the baking paper.
+2. Into the writing paper.
 :::
 
 ## The problems
@@ -79,7 +79,7 @@ It is wider, and a part of it lies outside the line.
 :::
 
 ::: solution exr:drp-last-drop
-The hill does not get higher with each drop. It gets wider, until its edge goes over the line.
+The hill hardly gets higher now. It gets wider, until its edge goes over the line.
 :::
 
 ::: answer exr:drp-on-the-window

@@ -3,7 +3,7 @@ title: Drops and Skins
 ---
 
 ::: figure fig:drp-insect-on-pond {fig=s2-09-insect-on-pond width=1}
-Who stands on the pond?
+Who stands on the pond? It is much smaller than in the picture.
 :::
 
 Mai and Grandfather go to the pond, hand in hand. An insect stands on the water.

@@ -18,7 +18,7 @@ More drops fall on the hill. What does it do?
 One drop, five drops, ten drops.
 :::
 
-The hill gets wide, but it does not get high. Its edge stays round.
+The hill gets wider and wider. In the end it hardly gets higher. Its edge stays round.
 
 After the rain Sam finds round drops on a leaf too.
 

@@ -60,7 +60,7 @@ A drop runs down the window. It touches another drop on its way. What happens th
 :::
 
 ::: exercise exr:drp-be-a-drop {level=1 kind=context}
-A game for three or more. You are drops and walk slowly. Two who meet take hands and go on as one drop. How many drops are there at the end?
+A game for three or more. You are drops and walk slowly. Two drops who meet, also large ones, take hands and go on as one. How many drops are there at the end?
 :::
 
 ::: exercise exr:drp-soap-and-pond {level=1 kind=context}

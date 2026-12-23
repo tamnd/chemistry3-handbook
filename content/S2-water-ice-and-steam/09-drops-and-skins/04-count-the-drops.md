@@ -30,7 +30,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 **You need.** A sheet of baking paper and a sheet of writing paper. A pencil. A plastic cup with a little cold water. A plastic pipette or a small plastic spoon. A towel. It takes a quarter of an hour.
 
-1. The grown-up draws three circles on the baking paper. Each is 1.5 cm wide, like a grown-up's thumbnail. The sheet lies flat on the table.
+1. The grown-up draws three circles on the back of the baking paper. Each is 1.5 cm wide, like a grown-up's thumbnail. Then the sheet is turned over and lies flat on the table. The lines show through and stay dry.
 2. Take a little water into the pipette, or on the tip of the spoon.
 3. Hold the tip a finger's width over the middle of the first circle. Let one drop fall.
 
@@ -52,7 +52,7 @@ Count, look from the side, stop.
 Copy this on your sheet. One box is one drop.
 :::
 
-8. The grown-up draws a circle of the same size on the writing paper. Let the drops fall there too. What is different?
+8. The grown-up draws a circle of the same size on the writing paper. Let five drops fall there. Look at once. Count to a hundred and look again.
 
 :::
 
@@ -64,7 +64,7 @@ Did you get three different numbers? That is no mistake. One drop is a little la
 
 Did the water run over the line after a few drops? Then the sheet was not flat, or the drops fell beside the hill. Take a dry circle and try again.
 
-On the writing paper the water holds on to the paper too. So the hill can be flatter, and the sheet gets wet.
+At first the drops can stand on the writing paper too. Then the water goes into the paper, and the sheet gets wet.
 
 ::: note {for=parents}
 Ask: What did the hill look like before the last drop? Do not say: Your number is wrong. There is no right number, because it depends on the pipette and on the paper. Does the water lie flat on your baking paper as well? Then take the other side of the sheet.
@@ -72,5 +72,5 @@ Ask: What did the hill look like before the last drop? Do not say: Your number i
 
 ::: check chk:count-the-drops
 1. What was the same in your three tries?
-2. On which paper does the hill stand better?
+2. Into which paper does the water go?
 :::
