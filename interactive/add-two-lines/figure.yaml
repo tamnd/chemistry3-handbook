@@ -20,7 +20,7 @@ readout:
     unit: kJ/mol
     digits: 1
   - key: burn
-    label: {en: "Carbon burns to CO", vi: "Cacbon cháy thành CO"}
+    label: {en: "Carbon burns to CO", vi: "Carbon cháy thành CO"}
     unit: kJ/mol
     digits: 1
   - key: sum
