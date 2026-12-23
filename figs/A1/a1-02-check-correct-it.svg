@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-02-check-correct-it from figs/A1/a1-02-check-correct-it.py, function check; fig:sep-check-correct -->
-<metadata id="m3-figure">{"name": "a1-02-check-correct-it", "source": "figs/A1/a1-02-check-correct-it.py", "function": "check", "labels": ["fig:sep-check-correct"], "sha256": "d36dee051ba77d336719ead67022f626ab5e28d527ed752347d7fcb4530b7bb8", "kind": "graph", "alt": "Three bars that lie on their sides, iron found in micrograms: the blank 0.6, the portion 5.4, an equal portion with 5.0 micrograms added 9.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-check-correct-it", "source": "figs/A1/a1-02-check-correct-it.py", "function": "check", "labels": ["fig:sep-check-correct"], "sha256": "c7baaca981559d9b87c345377b9791a6ffcb319abc335253b452c04f157f5289", "kind": "graph", "alt": "Three bars that lie on their sides, iron found in micrograms: the blank 0.6, the portion 5.4, an equal portion with 5.0 micrograms added 9.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
