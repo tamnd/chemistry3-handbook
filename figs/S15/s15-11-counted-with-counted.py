@@ -13,11 +13,11 @@ def f(c):
     c.text((0.2, 3.55), r"H$^+$ in the glass", pos="right", gap=0)
     c.text((0.2, 1.35), r"OH$^-$ from the tube", pos="right", gap=0)
     for i in range(7):
-        x = 4.3 + 1.3 * i
+        x = 4.3 + 1.3 * i + (0.35 if i == 6 else 0)                 # the last one stands apart
         if i < 6:
             c.segment((x, 1.75), (x, 3.2), color=MARK, width=1.0)
             ion(c, x, 3.55, "H+", 0.36)
         ion(c, x, 1.35, "OH-", 0.33)
         c.text((x, 0.45), f"{i + 1}")
-    over(c, 12.2, 1.38, 1.5, 1.2)
-    words(c, 12.1, 2.35, "left over", color=MARK)
+    over(c, 12.5, 1.38, 1.4, 1.2)
+    words(c, 12.45, 2.35, "left over", color=MARK)

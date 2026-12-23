@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure s15-11-parts-of-a-burette from figs/S15/s15-11-parts-of-a-burette.py, function f; fig:bur-parts-of-a-burette -->
-<metadata id="m3-figure">{"name": "s15-11-parts-of-a-burette", "source": "figs/S15/s15-11-parts-of-a-burette.py", "function": "f", "labels": ["fig:bur-parts-of-a-burette"], "sha256": "d596030a54f754407c21c333def00bb5934741c85ec95527bb91f2902608dd51", "kind": "apparatus", "alt": "A long narrow tube held upright by a stand. Its scale has 0 at the top and 50 at the bottom. The tube is filled with a clear liquid up to the line 0. At its lower end is a tap and a narrow tip, which points into the neck of a flask with some liquid. Under the flask lies white paper."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-parts-of-a-burette", "source": "figs/S15/s15-11-parts-of-a-burette.py", "function": "f", "labels": ["fig:bur-parts-of-a-burette"], "sha256": "5120d5471d0c5a0929c29d96ad121f17f310610b5ecec1e3f92d1f96874c3060", "kind": "apparatus", "alt": "A long narrow tube held upright by a stand. Its scale has 0 at the top and 50 at the bottom. The tube is filled with a clear liquid up to the line 0. At its lower end is a tap and a narrow tip, which points into the neck of a flask with some liquid. Under the flask lies white paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,22 +96,7 @@
 <path clip-rule="nonzero" d="M 143 1.98 L 176 1.98 L 176 163 L 143 163 Z M 143 1.98 "/>
 </clipPath>
 <clipPath id="clip-3">
-<path clip-rule="nonzero" d="M 2.16 19 L 370.3 19 L 370.3 21 L 2.16 21 Z M 2.16 19 "/>
-</clipPath>
-<clipPath id="clip-4">
-<path clip-rule="nonzero" d="M 2.16 86 L 370.3 86 L 370.3 88 L 2.16 88 Z M 2.16 86 "/>
-</clipPath>
-<clipPath id="clip-5">
-<path clip-rule="nonzero" d="M 2.16 139 L 370.3 139 L 370.3 141 L 2.16 141 Z M 2.16 139 "/>
-</clipPath>
-<clipPath id="clip-6">
-<path clip-rule="nonzero" d="M 2.16 133 L 370.3 133 L 370.3 185 L 2.16 185 Z M 2.16 133 "/>
-</clipPath>
-<clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 32 161 L 370.3 161 L 370.3 238.56 L 32 238.56 Z M 32 161 "/>
-</clipPath>
-<clipPath id="clip-8">
-<path clip-rule="nonzero" d="M 128 188 L 370.3 188 L 370.3 238.56 L 128 238.56 Z M 128 188 "/>
+<path clip-rule="nonzero" d="M 185 211 L 246 211 L 246 238.56 L 185 238.56 Z M 185 211 "/>
 </clipPath>
 </defs>
 <path fill="#e1edf4" d="M 177.98 226.55 L 179.93 224.09 L 179.45 220.64 L 174.62 208.15 L 136.18 208.15 L 131.35 220.64 L 130.87 224.09 L 132.82 226.55 Z M 177.98 226.55 "/>
@@ -161,23 +146,13 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 166.17 -132.89 L 162.4 -132.89 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 166.17 -137.71 L 158.63 -137.71 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <path fill="none" stroke-width="1.793" stroke="#6b7280" stroke-miterlimit="10" d="M 99.73 -58.31 L 153.58 -58.31 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 180.37 -17.37 L 240.55 -17.37 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 168.07 -84.76 L 240.55 -84.76 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 183.12 -137.71 L 240.55 -137.71 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 173.54 -155.2 L 240.55 -160.95 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 180.37 -208.8 L 240.55 -196.5 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 <g clip-path="url(#clip-3)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 6.75 -17.37 L 374.86 -17.37 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-</g>
-<g clip-path="url(#clip-4)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 6.75 -84.76 L 374.86 -84.76 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-</g>
-<g clip-path="url(#clip-5)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 6.75 -137.71 L 374.86 -137.71 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-</g>
-<g clip-path="url(#clip-6)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 6.75 -140.91 L 374.86 -172.46 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-</g>
-<g clip-path="url(#clip-7)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 46.69 -236.16 L 374.86 -169.03 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
-</g>
-<g clip-path="url(#clip-8)">
-<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 142.73 -236.16 L 374.86 -195.93 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
+<path fill="none" stroke-width="0.697" stroke="#0f6868" stroke-miterlimit="10" d="M 199.53 -226.32 L 240.55 -219.21 " transform="matrix(0.997, 0, 0, -0.997, -3.995, 2.549)"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="165.989" y="22.554"/>

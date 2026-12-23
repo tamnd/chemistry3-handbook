@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure s15-11-one-drop-too-many from figs/S15/s15-11-one-drop-too-many.py, function f; fig:bur-one-drop-too-many -->
-<metadata id="m3-figure">{"name": "s15-11-one-drop-too-many", "source": "figs/S15/s15-11-one-drop-too-many.py", "function": "f", "labels": ["fig:bur-one-drop-too-many"], "sha256": "721f000a5e71dfc3bec9ae7197282d42932f8e9daf2a7b54518977a78f4ee724", "kind": "drawing", "alt": "Three times the same glass. On the left the liquid is clear and nothing falls in. In the middle a drop falls in, and under it is a small pink cloud in the clear liquid. On the right a drop falls in, and the whole liquid is pale pink."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-one-drop-too-many", "source": "figs/S15/s15-11-one-drop-too-many.py", "function": "f", "labels": ["fig:bur-one-drop-too-many"], "sha256": "84e5e7483f976690abe61694be755b40d3d59c6f012d1d4d2d4f32c566f8dc0e", "kind": "drawing", "alt": "Three times the same glass. On the left the liquid is clear and nothing falls in. In the middle a drop falls in, and under it is a small pink cloud in the clear liquid. On the right a drop falls in, and the whole liquid is pale pink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -74,12 +74,12 @@
 <path fill="#fbdce9" d="M 262.92 122.53 L 340.37 122.53 L 340.37 69.11 L 262.92 69.11 Z M 262.92 122.53 "/>
 <path fill="none" stroke-width="0.797" stroke="#0369a1" stroke-miterlimit="10" d="M 32.8 -66.95 L 110.72 -66.95 " transform="matrix(0.994, 0, 0, -0.994, -6.391, 2.542)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 32.8 -40.08 L 32.8 -120.67 L 110.72 -120.67 L 110.72 -40.08 " transform="matrix(0.994, 0, 0, -0.994, -6.391, 2.542)"/>
-<path fill="#ee7fb4" d="M 182.48 78.47 C 182.48 74.05 178.89 70.47 174.47 70.47 C 170.05 70.47 166.47 74.05 166.47 78.47 C 166.47 82.89 170.05 86.48 174.47 86.48 C 178.89 86.48 182.48 82.89 182.48 78.47 Z M 182.48 78.47 "/>
-<path fill="#ee7fb4" d="M 200.12 79.74 C 200.12 74.87 196.17 70.92 191.3 70.92 C 186.43 70.92 182.48 74.87 182.48 79.74 C 182.48 84.61 186.43 88.56 191.3 88.56 C 196.17 88.56 200.12 84.61 200.12 79.74 Z M 200.12 79.74 "/>
-<path fill="#ee7fb4" d="M 191.3 75.26 C 191.3 70.84 187.71 67.25 183.29 67.25 C 178.88 67.25 175.29 70.84 175.29 75.26 C 175.29 79.68 178.88 83.26 183.29 83.26 C 187.71 83.26 191.3 79.68 191.3 75.26 Z M 191.3 75.26 "/>
-<path fill="#ee7fb4" d="M 190.91 88.08 C 190.91 82.77 186.6 78.47 181.29 78.47 C 175.98 78.47 171.68 82.77 171.68 88.08 C 171.68 93.39 175.98 97.7 181.29 97.7 C 186.6 97.7 190.91 93.39 190.91 88.08 Z M 190.91 88.08 "/>
-<path fill="#ee7fb4" d="M 195.72 91.92 C 195.72 88.6 193.04 85.91 189.72 85.91 C 186.41 85.91 183.72 88.6 183.72 91.92 C 183.72 95.23 186.41 97.92 189.72 97.92 C 193.04 97.92 195.72 95.23 195.72 91.92 Z M 195.72 91.92 "/>
-<path fill="#ee7fb4" d="M 180.5 92.88 C 180.5 90 178.17 87.66 175.29 87.66 C 172.41 87.66 170.07 90 170.07 92.88 C 170.07 95.75 172.41 98.09 175.29 98.09 C 178.17 98.09 180.5 95.75 180.5 92.88 Z M 180.5 92.88 "/>
+<path fill="#ee7fb4" d="M 182.48 82.73 C 182.48 78.31 178.89 74.72 174.47 74.72 C 170.05 74.72 166.47 78.31 166.47 82.73 C 166.47 87.15 170.05 90.73 174.47 90.73 C 178.89 90.73 182.48 87.15 182.48 82.73 Z M 182.48 82.73 "/>
+<path fill="#ee7fb4" d="M 200.12 84.02 C 200.12 79.15 196.17 75.2 191.3 75.2 C 186.43 75.2 182.48 79.15 182.48 84.02 C 182.48 88.9 186.43 92.85 191.3 92.85 C 196.17 92.85 200.12 88.9 200.12 84.02 Z M 200.12 84.02 "/>
+<path fill="#ee7fb4" d="M 191.3 79.52 C 191.3 75.09 187.71 71.51 183.29 71.51 C 178.88 71.51 175.29 75.09 175.29 79.52 C 175.29 83.94 178.88 87.52 183.29 87.52 C 187.71 87.52 191.3 83.94 191.3 79.52 Z M 191.3 79.52 "/>
+<path fill="#ee7fb4" d="M 190.91 92.34 C 190.91 87.03 186.6 82.73 181.29 82.73 C 175.98 82.73 171.68 87.03 171.68 92.34 C 171.68 97.65 175.98 101.95 181.29 101.95 C 186.6 101.95 190.91 97.65 190.91 92.34 Z M 190.91 92.34 "/>
+<path fill="#ee7fb4" d="M 195.72 96.2 C 195.72 92.89 193.04 90.2 189.72 90.2 C 186.41 90.2 183.72 92.89 183.72 96.2 C 183.72 99.52 186.41 102.2 189.72 102.2 C 193.04 102.2 195.72 99.52 195.72 96.2 Z M 195.72 96.2 "/>
+<path fill="#ee7fb4" d="M 180.5 97.16 C 180.5 94.28 178.17 91.95 175.29 91.95 C 172.41 91.95 170.07 94.28 170.07 97.16 C 170.07 100.04 172.41 102.38 175.29 102.38 C 178.17 102.38 180.5 100.04 180.5 97.16 Z M 180.5 97.16 "/>
 <path fill="none" stroke-width="0.797" stroke="#0369a1" stroke-miterlimit="10" d="M 151.83 -66.95 L 229.72 -66.95 " transform="matrix(0.994, 0, 0, -0.994, -6.391, 2.542)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 151.83 -40.08 L 151.83 -120.67 L 229.72 -120.67 L 229.72 -40.08 " transform="matrix(0.994, 0, 0, -0.994, -6.391, 2.542)"/>
 <path fill="#e1edf4" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 190.77 -19.73 L 186.84 -27.04 L 186.44 -27.92 L 186.24 -28.86 L 186.24 -29.82 L 186.44 -30.76 L 186.84 -31.61 L 187.37 -32.4 L 188.08 -33.03 L 188.93 -33.51 L 189.84 -33.79 L 190.77 -33.9 L 191.74 -33.79 L 192.65 -33.51 L 193.47 -33.03 L 194.17 -32.4 L 194.74 -31.61 L 195.11 -30.76 L 195.31 -29.82 L 195.31 -28.86 L 195.11 -27.92 L 194.74 -27.04 Z M 190.77 -19.73 " transform="matrix(0.994, 0, 0, -0.994, -6.391, 2.542)"/>

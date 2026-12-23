@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s15-11-corner-again from figs/S15/s15-11-corner-again.py, function f; fig:bur-corner-again -->
-<metadata id="m3-figure">{"name": "s15-11-corner-again", "source": "figs/S15/s15-11-corner-again.py", "function": "f", "labels": ["fig:bur-corner-again"], "sha256": "2b961dbb61cb3eefb636d0b09f093a96ca7af7b8f0f725693c64053ae7932bbf", "kind": "graph", "alt": "A graph. Across is the volume of NaOH from 0 to 25 mL, upward the amount in mmol from 0 to 2. A line for H+ begins at 1.75 and falls straight to zero at 17.5 mL, and stays at zero. A dashed line for OH- is zero up to this corner and then rises."}</metadata>
+<metadata id="m3-figure">{"name": "s15-11-corner-again", "source": "figs/S15/s15-11-corner-again.py", "function": "f", "labels": ["fig:bur-corner-again"], "sha256": "a2628261b4183fdc7fefc98edf465dc9291498ca7f7eac8f53f5d2fbec164664", "kind": "graph", "alt": "A graph. Across is the volume of NaOH from 0 to 25 mL, upward the amount in mmol from 0 to 2. A line for H+ begins at 1.75 and falls straight to zero at 17.5 mL, and stays at zero. A dashed line for OH- is zero up to this corner and then rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,7 +114,7 @@
 <path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 49.09 -47.62 L 231.14 -151.91 L 309.15 -151.91 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="1.594" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 231.14 -151.91 L 309.15 -107.21 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#0f6868" stroke-width="0.996" stroke="#0f6868" stroke-miterlimit="10" d="M 233.86 -151.91 C 233.86 -150.41 232.64 -149.19 231.14 -149.19 C 229.64 -149.19 228.42 -150.41 228.42 -151.91 C 228.42 -153.41 229.64 -154.63 231.14 -154.63 C 232.64 -154.63 233.86 -153.41 233.86 -151.91 Z M 233.86 -151.91 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
-<path fill="none" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 231.14 -91.11 L 231.14 -143.17 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="none" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 231.14 -110.18 L 231.14 -143.17 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#0f6868" stroke-width="0.921" stroke="#0f6868" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.999, 0.999, 0, 225.081, 143.467)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="41.078" y="165.203"/>
@@ -202,26 +202,26 @@
 <use xlink:href="#glyph-0-20" x="69.788" y="29.403"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-8" x="130.205" y="89.868"/>
+<use xlink:href="#glyph-0-8" x="136.437" y="82.135"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-0" x="136.746" y="86.508"/>
+<use xlink:href="#glyph-1-0" x="142.978" y="78.774"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-21" x="143.355" y="89.868"/>
-<use xlink:href="#glyph-0-22" x="145.783" y="89.868"/>
+<use xlink:href="#glyph-0-21" x="149.587" y="82.135"/>
+<use xlink:href="#glyph-0-22" x="152.015" y="82.135"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-13" x="152.88" y="89.868"/>
-<use xlink:href="#glyph-0-14" x="155.711" y="89.868"/>
-<use xlink:href="#glyph-0-15" x="160.532" y="89.868"/>
+<use xlink:href="#glyph-0-13" x="159.112" y="82.135"/>
+<use xlink:href="#glyph-0-14" x="161.943" y="82.135"/>
+<use xlink:href="#glyph-0-15" x="166.764" y="82.135"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-23" x="166.777" y="89.868"/>
-<use xlink:href="#glyph-0-20" x="171.257" y="89.868"/>
-<use xlink:href="#glyph-0-6" x="173.623" y="89.868"/>
-<use xlink:href="#glyph-0-24" x="177.717" y="89.868"/>
-<use xlink:href="#glyph-0-24" x="181.212" y="89.868"/>
+<use xlink:href="#glyph-0-23" x="173.009" y="82.135"/>
+<use xlink:href="#glyph-0-20" x="177.489" y="82.135"/>
+<use xlink:href="#glyph-0-6" x="179.855" y="82.135"/>
+<use xlink:href="#glyph-0-24" x="183.949" y="82.135"/>
+<use xlink:href="#glyph-0-24" x="187.444" y="82.135"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-7" x="309.632" y="112.224"/>
@@ -231,22 +231,22 @@
 <use xlink:href="#glyph-1-1" x="322.463" y="108.864"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-25" x="196.33" y="84.939"/>
-<use xlink:href="#glyph-0-11" x="200.165" y="84.939"/>
-<use xlink:href="#glyph-0-10" x="204.681" y="84.939"/>
-<use xlink:href="#glyph-0-22" x="208.015" y="84.939"/>
-<use xlink:href="#glyph-0-15" x="212.871" y="84.939"/>
-<use xlink:href="#glyph-0-10" x="216.876" y="84.939"/>
-<use xlink:href="#glyph-0-26" x="220.21" y="84.939"/>
+<use xlink:href="#glyph-0-25" x="196.33" y="105.079"/>
+<use xlink:href="#glyph-0-11" x="200.165" y="105.079"/>
+<use xlink:href="#glyph-0-10" x="204.681" y="105.079"/>
+<use xlink:href="#glyph-0-22" x="208.015" y="105.079"/>
+<use xlink:href="#glyph-0-15" x="212.871" y="105.079"/>
+<use xlink:href="#glyph-0-10" x="216.876" y="105.079"/>
+<use xlink:href="#glyph-0-26" x="220.21" y="105.079"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-2" x="225.308" y="84.939"/>
-<use xlink:href="#glyph-0-27" x="229.475" y="84.939"/>
-<use xlink:href="#glyph-0-4" x="233.641" y="84.939"/>
-<use xlink:href="#glyph-0-1" x="235.612" y="84.939"/>
+<use xlink:href="#glyph-0-2" x="225.308" y="105.079"/>
+<use xlink:href="#glyph-0-27" x="229.475" y="105.079"/>
+<use xlink:href="#glyph-0-4" x="233.641" y="105.079"/>
+<use xlink:href="#glyph-0-1" x="235.612" y="105.079"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-12" x="242.019" y="84.939"/>
-<use xlink:href="#glyph-0-19" x="249.098" y="84.939"/>
+<use xlink:href="#glyph-0-12" x="242.019" y="105.079"/>
+<use xlink:href="#glyph-0-19" x="249.098" y="105.079"/>
 </g>
 </svg>
