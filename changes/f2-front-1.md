@@ -1,1 +1,0 @@
-- Added: the front matter of F2: a preface, how to use the book with three ways through it and three kinds of lab, the kit and the safety page, where a hazard line comes from, and a test of twelve questions with its answers at the back.

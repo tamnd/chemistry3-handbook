@@ -1,1 +1,0 @@
-- Fixed: A new structure record does not make the picture of the four bicyclo skeletons in F4 old any more.

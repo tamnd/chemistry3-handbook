@@ -132,6 +132,11 @@ From $h^2 = K_\mathrm{a}(c - h)$ comes $K_\mathrm{a}/h = h/(c - h) = f/(1 - f)$.
 $$ -\frac{f}{2\,(1 - f)}. $$ {#eq:apx-factor}
 :::
 
+::: lean der:apx-steps
+<!-- chb:allow U003 pure numbers, and not the quantities with these letters elsewhere -->
+**A computer checked this.** Lean checked that the number in @eq:apx-factor is the slope of one step at the true value. It checked that a value that is too high gives one that is too low, and the other way round. When less than half of the acid has split, the steps come to the true value from every start between 0 and $c$. For @der:apx-weak-acid it checked that $s/h$ is always more than $1 + f/2$, and that it is less than $1 + f$ as long as not more than 60 percent has split. The equation $h^2 = K_\mathrm{a}(c - h)$ went in as it is. It leaves out the few oxonium ions that water makes by itself.
+:::
+
 The minus sign is the jump to the other side. The size tells how fast it goes. With 12 percent split the factor is −0.070: an error of 6.8 percent becomes 0.5, and then 0.03. With 34 percent split it is −0.26, and each step still removes three quarters of the error.
 
 But the factor grows with $f$, and at $f = 2/3$ it is −1. There the values jump back and forth and never settle. Beyond this share they run away. Then the other person of the first page has the better start: drop $h^2$, begin with $h = c$, and repair *that*.

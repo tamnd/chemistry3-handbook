@@ -1,1 +1,0 @@
-- Fixed: ten moving figures that turn (among them glucose, alanine, peroxide and three medicines) stay inside their pictures at each turn. Some atoms were cut off at the top and at the bottom.
