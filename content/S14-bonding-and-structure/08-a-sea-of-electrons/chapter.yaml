@@ -1,0 +1,43 @@
+title: A Sea of Electrons
+budget: 34
+concepts: [metallic-bond]
+figures:
+  - s14-08-wire-and-crystal
+  - s14-08-three-views-copper
+  - s14-08-cores-in-a-pool
+  - s14-08-one-two-three-in-the-pool
+  - s14-08-melting-of-three
+  - s14-08-pool-or-pairs
+  - s14-08-check-which-is-metal
+  - s14-08-pool-and-salt
+  - s14-08-two-ways-to-lay-coins
+  - s14-08-layer-on-layer
+  - s14-08-stack-three-layers
+  - s14-08-drawn-to-a-wire
+  - s14-08-cube-of-copper
+  - s14-08-density-from-the-cell
+  - s14-08-check-neighbours
+  - s14-08-bronze-knives
+  - s14-08-coin-of-another-size
+  - s14-08-hardness-of-alloys
+  - s14-08-carbon-in-iron
+  - s14-08-alloy-is-a-mixture
+  - s14-08-check-alloy
+  - s14-08-walk-in-the-pool
+  - s14-08-all-start-together
+  - s14-08-hot-end-shakes
+  - s14-08-spoon-and-hand
+  - s14-08-what-the-pool-cannot-say
+  - s14-08-lab-coins-on-a-tray
+  - s14-08-lab-push-a-row
+  - s14-08-data-lab-twenty-metals
+  - s14-08-misconception-no-hold
+  - s14-08-summary-pool
+  - s14-08-problem-four-patterns
+  - s14-08-problem-two-layers
+  - s14-08-problem-cell-of-iron
+  - s14-08-problem-one-mistake
+  - s14-08-solution-two-layers
+sims: []
+data: [twenty-metals]
+sources: [beil2023, benzvi1986, coll2003a, ho1972, nbs1918a, nbs1943, robie1995, swanson1953a, swanson1955, taber2003a, wagman1969, wikipediaacsr2026, wikipediacementite2026, wikipediaresistivity2026, wikipediathermalconductivities2026]

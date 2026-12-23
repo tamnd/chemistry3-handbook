@@ -1,0 +1,11 @@
+key: wikipediathermalconductivities2026
+type: web
+title: List of thermal conductivities
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/List_of_thermal_conductivities
+accessed: 2026-12-23
+open: true
+note: Measured values of how well many materials conduct heat, with the condition of the sample. Stainless steels have about 16 to 24 watts per metre and kelvin, and different woods with some water in them about 0.1 to 0.4. We did not open the handbooks that the page cites.
+uses:
+  S14/08: Stainless steel against wood for the two spoons.

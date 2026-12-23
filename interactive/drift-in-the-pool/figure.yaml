@@ -1,0 +1,52 @@
+# S14, chapter 8. One electron of the pool makes 24 steps of equal length. Without a battery the steps undo each other. A battery
+# adds a tenth of a step for each unit of its strength to every step, much more than in a real wire. The directions are
+# fixed in the program, so every reader sees the same way. The still picture is figs/S14/s14-08-walk-in-the-pool.py.
+inputs:
+  - key: battery
+    label: {en: "Battery: 0 none, 3 strongest", vi: "Pin: 0 không có, 3 mạnh nhất"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 24
+    step: 1
+    start: 0
+readout:
+  - key: nearer
+    label: {en: "Nearer to the right end, in steps", vi: "Đã lại gần đầu bên phải, tính bằng bước"}
+    unit: ""
+    digits: 1
+  - key: drift
+    label: {en: "Part that comes from the battery", vi: "Phần do pin gây ra"}
+    unit: ""
+    digits: 1
+say:
+  start:
+    en: "The electron has not moved yet. Let it make steps, first without a battery."
+    vi: "Electron chưa di chuyển. Hãy cho nó đi vài bước, trước hết khi không có pin."
+  none:
+    en: "It runs here and there. Sometimes it is on the right and sometimes on the left. Nothing pulls it to one side."
+    vi: "Nó chạy chỗ này chỗ kia. Khi thì ở bên phải, khi thì ở bên trái. Không có gì kéo nó về một phía."
+  back:
+    en: "After 24 steps it is back at its first place. It has run all the time, and no charge has got from one end to the other."
+    vi: "Sau 24 bước nó trở về chỗ đầu. Nó chạy suốt, mà không có điện tích nào đi từ đầu này sang đầu kia."
+  some:
+    en: "Each step gets a small extra to the right. In a single step you hardly see it. Go on."
+    vi: "Mỗi bước được thêm một chút sang phải. Trong một bước bạn khó thấy điều đó. Hãy tiếp tục."
+  far:
+    en: "The zigzag is the same as without a battery. But the small extras add up to {drift} steps. This is the drift."
+    vi: "Đường gấp khúc giống như khi không có pin. Nhưng những phần thêm nhỏ cộng lại thành {drift} bước. Đó là sự trôi."
+# By hand: the 24 steps add up to zero, so 24 times 0.1 for each unit of the battery is left. One step at 35 degrees goes
+# cos 35 = 0.819 to the right.
+checks:
+  - in: {battery: 0, steps: 24}
+    out: {nearer: 0, drift: 0, say: back}
+  - in: {battery: 0, steps: 1}
+    out: {nearer: 0.819, drift: 0, say: none}
+  - in: {battery: 3, steps: 24}
+    out: {nearer: 7.2, drift: 7.2, say: far}
+  - in: {battery: 1, steps: 24}
+    out: {nearer: 2.4, drift: 2.4, say: far}

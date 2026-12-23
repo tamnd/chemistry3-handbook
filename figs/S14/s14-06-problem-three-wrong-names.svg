@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure s14-06-problem-three-wrong-names from figs/S14/s14-06-problem-three-wrong-names.py, function cards; fig:shp-problem-three-wrong-names -->
-<metadata id="m3-figure">{"name": "s14-06-problem-three-wrong-names", "source": "figs/S14/s14-06-problem-three-wrong-names.py", "function": "cards", "labels": ["fig:shp-problem-three-wrong-names"], "sha256": "fe22aeba2285bf0e64cb81004ad8bad63a794f212f181151f8720ba36833e6f0", "kind": "structure", "alt": "Three cards. A, phosphorus trichloride with a Lewis structure with one lone pair at P: tetrahedron, because P has four groups. B, methanal with a double bond: tetrahedron, because C has four lines, so four groups. C, sulfur dioxide with a lone pair at S: straight, because it has the same pattern as carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-problem-three-wrong-names", "source": "figs/S14/s14-06-problem-three-wrong-names.py", "function": "cards", "labels": ["fig:shp-problem-three-wrong-names"], "sha256": "d4e72e0e475548683829ac44abb996ec10aa69699686d772b940a2fc1441e22e", "kind": "structure", "alt": "Three cards. A, phosphorus trichloride with a Lewis structure with one lone pair at P: tetrahedron, because P has four groups. B, methanal with a double bond: tetrahedron, because C has four lines, so four groups. C, sulfur dioxide with a lone pair at S: straight, because it has the same pattern as carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

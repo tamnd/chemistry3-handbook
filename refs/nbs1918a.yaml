@@ -1,0 +1,14 @@
+key: nbs1918a
+type: report
+title: Copper
+authors: [National Bureau of Standards]
+publisher: Bureau of Standards, U.S. Department of Commerce
+number: Circular of the Bureau of Standards No. 73
+year: 1918
+doi: 10.6028/nbs.circ.73
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular73.pdf
+accessed: 2026-12-23
+open: true
+note: The properties of copper, collected from the papers of many laboratories. Pages 38 and 39 have the density of weighed samples. Annealed copper has 8.89 grams per cubic centimetre at 20 degrees Celsius. Good copper usually lies between 8.87 and 8.91, and some samples had 8.83 or 8.94. Small flaws and oxygen in the metal make the difference.
+uses:
+  S14/08: The density of weighed copper beside the density from the cell.
