@@ -19,5 +19,5 @@ Là năm, nhiều hơn năm, hay ít hơn năm? Em đừng tính tường và s�
 ## Mục tiêu
 
 - Em gọi tên được chín vật liệu.
-- Em nói được vì sao em nhận ra một vật liệu.
+- Em nói được nhờ đâu em nhận ra một vật liệu.
 - Em tìm được một đồ vật làm bằng hai vật liệu.

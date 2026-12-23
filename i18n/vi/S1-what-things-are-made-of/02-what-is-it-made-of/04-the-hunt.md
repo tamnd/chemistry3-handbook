@@ -56,5 +56,5 @@ Hỏi: Hàng nào dài nhất? Đừng nói: Cái đó không tính. Khi một �
 
 ::: check chk:the-hunt
 1. Em có mười thẻ nhỏ. Em tô mấy ô?
-2. Có một hàng trống. Hàng ấy cho em biết điều gì?
+2. Có một hàng trống. Điều đó nghĩa là gì?
 :::

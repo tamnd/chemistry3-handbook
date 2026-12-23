@@ -9,7 +9,7 @@ reviewed_by: ""
 ::: note {for=parents}
 **Chương này để làm gì.** Trẻ học hai câu hỏi: đây là cái gì, và nó làm bằng gì? Câu thứ hai là câu mới. Trong một nghiên cứu với 84 trẻ từ 3 đến 13 tuổi, các em nhỏ hơn xếp nhóm khi thì theo đồ vật, khi thì theo vật liệu, không tách bạch hai cách ấy [@krnel2003]. Vì vậy hãy hỏi cả hai câu thật thường xuyên. Ý thứ hai của @sec:made-of-cup, rằng chỉ thứ để xây nhà mới là vật liệu, là phỏng đoán của chúng tôi, không dựa trên nghiên cứu nào.
 
-**Từ "vật liệu".** Trong đời thường, từ này hay đi với việc xây nhà: vật liệu xây dựng. Trong sách này, nó là thứ làm ra bất cứ đồ vật nào, kể cả chiếc ấm. Ý trong bản tiếng Anh hơi khác, vì ở đó từ "material" hay được hiểu là vải. Chương trình của nước Anh dạy từ này ngay ở lớp 1 [@dfescience2013].
+**Từ "vật liệu".** Trong đời thường, từ này hay đi với việc xây nhà: vật liệu xây dựng. Trong sách này, nó là thứ làm ra bất cứ đồ vật nào, kể cả chiếc ấm. Ý trong bản tiếng Anh hơi khác, vì ở đó từ "material" hay được hiểu là vải. Chương trình của nước Anh dạy từ này ngay ở năm học thứ nhất (Year 1, trẻ 5 đến 6 tuổi) [@dfescience2013].
 
 **Khi trẻ tìm ra một ngoại lệ.** Hãy nói "mình cùng xem nào", đừng nói "sai rồi". Một đồ vật có thể làm bằng hai vật liệu, như bút chì vỏ gỗ có ruột màu xám. Quai của ấm kim loại có thể nóng quá, nên nhiều ấm có quai bằng nhựa hoặc gỗ.
 

@@ -30,7 +30,7 @@ Sáu chiếc ấm sau khi rót trà nóng. Hai chiếc nào vẫn còn tốt?
 
 Chiếc ấm kim loại có quai bằng gỗ. Vì sao thế? Vì kim loại nóng y như trà.
 
-Len không hợp để làm ấm, nhưng rất hợp để làm tất. Vật liệu tốt là vật liệu làm được việc.
+Len không hợp để làm ấm, nhưng rất hợp để làm tất. Vật liệu tốt là vật liệu làm được việc cần làm.
 
 ::: note {for=parents}
 Hỏi: Chiếc ấm phải làm được những gì? Đừng nói: Ấm thì xưa nay vẫn làm như thế. Ấm sứ được ba dấu. Ấm sô-cô-la không được dấu nào, vì quai của nó cũng mềm ra.

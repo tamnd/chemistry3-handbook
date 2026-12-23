@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=parents}
-**Chương này để làm gì.** Trẻ học tên của chín vật liệu và, quan trọng hơn, học cách nhận ra chúng. Một cái tên có dấu hiệu đi kèm đáng giá hơn một lần đoán trúng. Chương trình của Việt Nam nói đến đồ dùng bằng nhựa, thuỷ tinh và sứ ở lớp 1 [@vietnamtnxh2018]. Chương trình của nước Anh nói đến gỗ, nhựa, thuỷ tinh, kim loại, nước và đá ở lớp 1 [@dfescience2013].
+**Chương này để làm gì.** Trẻ học tên của chín vật liệu và, quan trọng hơn, học cách nhận ra chúng. Một cái tên có dấu hiệu đi kèm đáng giá hơn một lần đoán trúng. Chương trình của Việt Nam nói đến đồ dùng bằng nhựa, thuỷ tinh và sứ ở lớp 1 [@vietnamtnxh2018]. Chương trình của nước Anh nói đến gỗ, nhựa, thuỷ tinh, kim loại, nước và đá ở năm học thứ nhất (Year 1, trẻ 5 đến 6 tuổi) [@dfescience2013]. Sách dùng từ "sứ" như chương trình của Việt Nam và như cách nói hằng ngày. Nói cho đúng thì nhiều đồ bằng đất sét nung là đồ gốm, và Chương 10 dùng cả hai từ.
 
 **Nhựa rất khó gọi tên.** Nhựa có thể trông giống thuỷ tinh, vải, cao su hoặc gỗ. Vì vậy "con không chắc" là một câu trả lời tốt, và bạn cũng có thể nói như thế.
 
