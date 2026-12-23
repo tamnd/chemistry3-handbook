@@ -1,7 +1,7 @@
 ---
 title: Cao bao nhiêu, lâu bấy nhiêu
 source: content/O1-organic-chemistry-i/07-the-energy-hill/02-how-high-how-long.md
-source_hash: 553feefd
+source_hash: 568e80ed
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

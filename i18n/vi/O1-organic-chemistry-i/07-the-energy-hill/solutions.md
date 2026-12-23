@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/O1-organic-chemistry-i/07-the-energy-hill/solutions.md
-source_hash: 935814df
+source_hash: 9f9720ee
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

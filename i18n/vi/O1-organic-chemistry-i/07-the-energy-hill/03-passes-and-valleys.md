@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một con đường vượt qua hai ngọn đèo, ở giữa là một thung lũng trên cao. Buổi tối, người đi bộ đến thung lũng ấy. Ngôi làng ở đó nhỏ và gió thì lạnh, nhưng cô dựng được lều và ngủ lại một đêm. Trên chính ngọn đèo thì không. Trước mặt cô đất dốc xuống, sau lưng cô đất cũng dốc xuống, và một bước về phía nào cũng đưa cô đi xuống.
 
-Nhiều phản ứng vượt qua hai ngọn đèo. Chỗ ở giữa có một cái tên, và đỉnh đèo cũng có tên. Trên giản đồ, học sinh lẫn hai thứ này với nhau nhiều hơn bất cứ thứ gì khác [@popova2018]. Nghĩ đến người đi bộ thì dễ cảm thấy chỗ khác nhau.
+Nhiều phản ứng vượt qua hai ngọn đèo. Chỗ ở giữa có một cái tên, và đỉnh đèo cũng có tên. Trên giản đồ, sinh viên lẫn hai thứ này với nhau nhiều hơn bất cứ thứ gì khác [@popova2018]. Nghĩ đến người đi bộ thì dễ cảm thấy chỗ khác nhau.
 
 ## Không gì ở lại trên đèo {#sec:hil-nothing-stays}
 
