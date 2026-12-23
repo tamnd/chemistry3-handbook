@@ -1,0 +1,47 @@
+# Q1, chapter 1. The reader pushes the size of hydrogen away from its best place and reads the price, the pull, the sum and the height
+# above the lowest place. The still picture is figs/Q1/q1-01-ball-in-the-cost-valley.py.
+inputs:
+  - key: r
+    label: {en: "Size of the atom, <var>r</var>, in pm", vi: "Kích thước của nguyên tử, <var>r</var>, tính bằng pm"}
+    min: 25
+    max: 200
+    step: 1
+    start: 53
+readout:
+  - key: price
+    label: {en: "Price of the room", vi: "Giá của căn phòng"}
+    unit: "eV"
+    digits: 1
+  - key: pull
+    label: {en: "Pull", vi: "Lực hút"}
+    unit: "eV"
+    digits: 1
+  - key: sum
+    label: {en: "Sum", vi: "Tổng"}
+    unit: "eV"
+    digits: 1
+  - key: up
+    label: {en: "Above the best place", vi: "Cao hơn chỗ tốt nhất"}
+    unit: "eV"
+    digits: 1
+say:
+  inside:
+    en: "Too near. The price of the room has grown more than the pull has gained, so this step in must be paid."
+    vi: "Quá gần. Giá của phòng tăng nhiều hơn phần lực hút đem lại, nên bước vào này phải trả năng lượng."
+  best:
+    en: "The best place. Every step from here, in or out, needs energy."
+    vi: "Chỗ tốt nhất. Mọi bước từ đây, vào hay ra, đều cần năng lượng."
+  outside:
+    en: "Too far. The pull has lost more than the price has fallen, so this step out must be paid."
+    vi: "Quá xa. Lực hút mất nhiều hơn phần giá giảm đi, nên bước ra này phải trả năng lượng."
+# By hand. 53 pm: 13.6 - 27.2 = -13.6 eV. 35 pm: 38 100 / 1225 = 31.1 and 1440 / 35 = 41.1, the sum is -10.0, 3.6 above the lowest.
+# 100 pm: 3.8 - 14.4 = -10.6 eV, 3.0 above it.
+checks:
+  - in: {r: 53}
+    out: {price: 13.6, pull: -27.2, sum: -13.6, up: 0, say: best}
+  - in: {r: 35}
+    out: {price: 31.1, pull: -41.1, sum: -10.0, up: 3.6, say: inside}
+  - in: {r: 100}
+    out: {price: 3.8, pull: -14.4, sum: -10.6, up: 3.0, say: outside}
+  - in: {r: 200}
+    out: {price: 1.0, pull: -7.2, sum: -6.2, up: 7.4, say: outside}

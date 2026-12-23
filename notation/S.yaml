@@ -17,7 +17,7 @@ conventions:
   - "The charge of an ion has the number first and the sign last, as in Mg^{2+}. The number 1 is not written, as in Na^+."
   - "An isotope is written with its mass number at the upper left, as ^{35}Cl, and read as chlorine-35. The proton number stands at the lower left only where a nucleus changes."
   - "S13 says proton number, the name that says what is counted. The name atomic number stands beside it at the first use, and P1 uses that one."
-  - "Mass is in u and energy is in eV, for one atom. S13 has no g/mol and no kJ/mol in its main text, because the mole comes in S16."
+  - "Mass is in u and energy is in eV, for one atom. S13 has no g/mol and no kJ/mol in its main text, because the mole comes in S15."
   - "The shells are written from the inside, with commas and no brackets, as 2, 8, 1. In an electron configuration, as 1s^2 2s^2 2p^6 3s^1, the small raised number is a count of electrons and not a power."
   - "The frequency is f in this shelf. P1, P2 and F1 write \\nu for it."
   - "An axis and the head of a table have the name of the quantity and its unit in brackets, as \"Time (min)\", the form of P1 and P2."
@@ -34,6 +34,15 @@ conventions:
   - "An angle in a molecule is named by its three atoms, as H-O-H, and has no sign of its own in this shelf."
   - "Bond is the word for the strong hold in a molecule, a metal, a salt or a giant structure. The weak hold between molecules is a force between molecules, and the hydrogen bond is one of these."
   - "The four kinds of structure, ionic, metallic, giant covalent and molecular, have one colour and one pattern each. The helpers in figs/S14/_s14.py have them."
+  - "In S15 N is a number of things: coins, grains or molecules. Chapter 1 of S15 says once that S13 uses N for the number of neutrons."
+  - "A mole is a number of things, and the text always says of what: O atoms or O_2 molecules, never \"one mole of oxygen\"."
+  - "The large number in front of a formula counts molecules or moles. The small number inside belongs to the molecule and never changes to make a sum come out. They have the two colours COUNTS and BUILDS of figs/S15/_s15.py."
+  - "Mass, number of particles, volume of a gas and volume of a solution lead to the amount n in the middle, and each sum goes through it. No page has a triangle to cover with a finger."
+  - "The volume of one mole of a gas has its state beside it: 24.79 L/mol at 25 °C and 1 bar."
+  - "The concentration c counts moles in each litre of the solution, and not of the water. The text says ppm of what: mg for each kg."
+  - "The sign ± means give or take. The number behind it is a half width, and the text says each time where it comes from."
+  - "Molar masses have four digits in the table and three in a sum. A result has as many digits as the weakest number that went in."
+  - "A reagent runs out; it does not lose. In each picture it has a dashed border."
   - "The Vietnamese page uses the decimal comma, and the terms of i18n/vi/glossary.yaml."
 
 symbols:
@@ -170,4 +179,71 @@ symbols:
     meaning: dipole moment of a molecule
     concept: dipole-moment
     volume: S14/05-unequal-sharing
+    local: false
+  # S15 Moles and Equations
+  - latex: N
+    macro: ""
+    meaning: number of things, as coins, grains or molecules
+    concept: ""
+    volume: S15/01-counting-by-weighing
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount of substance, how many moles
+    concept: amount-of-substance
+    volume: S15/02-the-chemists-dozen
+    local: false
+  - latex: N_\mathrm{A}
+    macro: ""
+    meaning: Avogadro constant, the number of things in each mole
+    concept: avogadro-constant
+    volume: S15/02-the-chemists-dozen
+    local: false
+  - latex: M
+    macro: ""
+    meaning: molar mass, the mass of one mole
+    concept: molar-mass
+    volume: S15/03-from-table-to-balance
+    local: false
+  - latex: d_{A/B}
+    macro: ""
+    meaning: how many times gas A is as heavy as gas B at the same volume
+    concept: relative-gas-density
+    volume: S15/04-the-quarrel-at-karlsruhe
+    local: false
+  - latex: w
+    macro: ""
+    meaning: mass fraction, written as a percent
+    concept: mass-fraction
+    volume: S15/05-percent-and-formula
+    local: false
+  - latex: c
+    macro: ""
+    meaning: amount concentration, moles in each litre of the solution
+    concept: amount-concentration
+    volume: S15/09-moles-in-water
+    local: false
+  - latex: c_0
+    macro: ""
+    meaning: amount concentration before the water is added
+    concept: amount-concentration
+    volume: S15/09-moles-in-water
+    local: false
+  - latex: V_\mathrm{m}
+    macro: ""
+    meaning: molar volume, the room of one mole of a gas in one stated state
+    concept: molar-volume
+    volume: S15/10-moles-of-gas
+    local: false
+  - latex: T
+    macro: ""
+    meaning: temperature
+    concept: ""
+    volume: S15/10-moles-of-gas
+    local: false
+  - latex: p
+    macro: ""
+    meaning: pressure
+    concept: ""
+    volume: S15/10-moles-of-gas
     local: false

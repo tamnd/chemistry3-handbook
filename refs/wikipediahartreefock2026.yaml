@@ -1,0 +1,11 @@
+key: wikipediahartreefock2026
+type: web
+title: "Hartree-Fock method"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Hartree%E2%80%93Fock_method"
+accessed: 2026-12-23
+open: true
+note: "The method of Hartree of 1927, the exchange of Slater and Fock in 1930, and how little the method was used before electronic computers. The page was read in part, and the papers that it cites were not opened."
+uses:
+  Q1/13: "The history of the method and the words self-consistent field."
