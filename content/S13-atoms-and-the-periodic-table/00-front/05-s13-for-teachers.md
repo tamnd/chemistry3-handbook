@@ -2,7 +2,7 @@
 title: For teachers and parents
 ---
 
-The book is for readers of 14 to 16. It fits grade 7 and grade 10 in Viet Nam and the first years of a GCSE course. A reader at home can use it without a teacher. This page says which part covers which topic, and what we chose and why.
+The book is for readers of 14 to 16. It fits grade 7 and grade 10 in Viet Nam and the first years of a GCSE course. A reader can also use it at home, with an adult beside the labs. This page says which part covers which topic, and what we chose and why.
 
 ## Where a topic stands
 
