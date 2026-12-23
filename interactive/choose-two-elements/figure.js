@@ -47,7 +47,7 @@ chbFigure("choose-two-elements", (function () {
         out.push(text("lab", 236, 66, NAME[first - 1], 24) + text("lab", 352, 90, NAME[second - 1], 24));
         out.push('<line class="ref" x1="294" y1="24" x2="294" y2="122"/>');
       }
-      out.push(text("lab", 294, 156, m.way === 0 ? (vi ? "không có liên kết" : "no bond") : m.way === 1 ? (vi ? "cho nhận" : "give") : m.way === 2 ? (vi ? "dùng chung" : "share") : (vi ? "góp chung" : "pool"), 15));
+      out.push(text("lab", 294, 156, m.way === 0 ? (vi ? "không có liên kết" : "no bond") : m.way === 1 ? (vi ? "cho đi" : "give") : m.way === 2 ? (vi ? "dùng chung" : "share") : (vi ? "góp chung" : "pool"), 15));
       return out.join("");
     },
   };
