@@ -34,14 +34,14 @@ def squares(c):
         c.polygon([tuple(a), (a[0] + d, a[1]), (a[0] + d, b[1]), tuple(b)], fill=tint(LOST, 0.7), color=LOST, width=1.0)
     f.curve(lambda t: np.exp(-0.3 * t), 0, 3.6, color=CHOSEN)
     rings(c, f, T4, Y4, color="ink")
-    c.text(f(1.2, 0.93), STRUT + "curve for k = 0.3", pos="right", gap=0, color=CHOSEN)
+    c.text(f(1.2, 0.93), STRUT + "curve for $k$ = 0.3", pos="right", gap=0, color=CHOSEN)
     c.text(f(0.12, 0.13), STRUT + "points: invented", pos="right", gap=0, color=RAW)
     c.arrow((9.2, 3.1), (9.9, 3.1), color="ink", width=1.4)
     for k, w in enumerate(("0", "0.0198", "0.0221", "0.0427")):
         c.text((12.6, 4.75 - 0.55 * k), STRUT + w, pos="left", gap=0, color="muted" if k == 0 else LOST)
     assert [f"{(y - np.exp(-0.3 * t)) ** 2:.4f}" for t, y in zip(T4, Y4, strict=True)] == ["0.0000", "0.0198", "0.0221", "0.0427"]
     c.segment((10.6, 2.75), (12.7, 2.75), color="ink", width=0.9)
-    c.text((12.6, 2.4), STRUT + "S = 0.0846", pos="left", gap=0)
+    c.text((12.6, 2.4), STRUT + "$S$ = 0.0846", pos="left", gap=0)
     c.text((11.65, 1.6), STRUT + "one number for", color=RAW)
     c.text((11.65, 1.15), STRUT + "the whole plot", color=RAW)
 
@@ -103,8 +103,8 @@ def hand(c):
                 c.arrow(f(t, z), f(t, y + 0.02 * (1 if z > y else -1)), color=LOST, width=1.4)
         f.curve(lambda t, k=k: np.exp(-k * t), 0, 3.3, color=CHOSEN)
         rings(c, f, T4, Y4, color="ink")
-        c.text((x0 + 3.35, 4.2), STRUT + f"k = {k:.3f}", pos="left", gap=0, color=CHOSEN)
-        c.text((x0 + 3.35, 3.68), STRUT + f"S = {s4(k):.4f}", pos="left", gap=0)
+        c.text((x0 + 3.35, 4.2), STRUT + f"$k$ = {k:.3f}", pos="left", gap=0, color=CHOSEN)
+        c.text((x0 + 3.35, 3.68), STRUT + f"$S$ = {s4(k):.4f}", pos="left", gap=0)
         c.text((x0 + 1.7, 5.4), STRUT + ("the start", "after one step", "after two steps")[i], color=RAW)
 
 

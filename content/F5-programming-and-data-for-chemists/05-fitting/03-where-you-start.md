@@ -140,7 +140,7 @@ Most chemists never fit a wave by hand, and yet they use such fits each week. Th
 
 It is worth remembering as a general plan. *First something coarse that cannot get lost, then something fine that can.* A table of $S$ at a hundred places, a plot with a ruler, a line of logarithms: all of them are coarse, and all of them are good starts.
 
-::: figure fig:cur-check-start {fig=f5-05-check-start width=0.95}
+::: figure fig:cur-check-start {fig=f5-05-check-start width=1}
 For the check: a signal that rises to an end. The points are invented.
 :::
 

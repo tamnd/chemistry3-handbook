@@ -66,7 +66,7 @@ title: Solutions
 
 (c) The steps shrink from 0.145 to 0.024, a sixth. The one after that is 0.0003. The best value is 0.6695 per minute. @fig:cur-answer-valley shows the way.
 
-::: figure fig:cur-answer-valley {fig=f5-05-answer-valley width=0.9}
+::: figure fig:cur-answer-valley {fig=f5-05-answer-valley width=1}
 The valley for the three points, with the start at 0.5 and the first three places of the walk.
 :::
 ::::

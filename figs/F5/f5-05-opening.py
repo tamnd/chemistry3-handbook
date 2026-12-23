@@ -37,8 +37,8 @@ def plot(c):
     a, b = f(0.018, 1), f(0.018, 0.012)
     c.path([a, b, f(4, 0.012)], color=LOST, width=1.8, dash="dashed")
     pluses(c, f, T21, Y21)
-    c.text(f(1.25, 0.42), STRUT + "k = 1.000: through all the points", pos="right", gap=0, color=CHOSEN)
-    c.text(f(0.55, 0.13), STRUT + "k = 67,084: on the floor", pos="right", gap=0, color=LOST)
+    c.text(f(1.25, 0.42), STRUT + "$k$ = 1.000: through all the points", pos="right", gap=0, color=CHOSEN)
+    c.text(f(0.55, 0.13), STRUT + "$k$ = 67,084: on the floor", pos="right", gap=0, color=LOST)
     cross(c, *f(0.44, 0.13), r=0.13, color=LOST)
     c.text(f(2.35, 0.9), STRUT + "+  computed points", pos="right", gap=0, color=RAW)
 

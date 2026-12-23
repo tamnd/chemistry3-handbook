@@ -1,6 +1,6 @@
 """F5, Chapter 5, Section 2, second half: walks from good and bad starts, a step made smaller, and a long thin valley."""
 
-from _f5_05 import CHOSEN, FILL, FULL, LOST, RAW, STRUT, T21, Y21, cross, dye_left, enzyme, figure, fit_runs, frame, np, page, tint, total, whole
+from _f5_05 import CHOSEN, FILL, FULL, LOST, RAW, STRUT, T21, Y21, cross, dye_left, enzyme, figure, fit_runs, frame, lines, np, page, tint, total, whole
 
 # "height from 1 and k from 6" as the Go program prints it: the numbers from the second step on are made by rounding (see the text)
 PRINTED = (6, -6.514, -6.514, -6.266, -5.614, -2.482)
@@ -47,8 +47,8 @@ def walks(c):
         x, y = f(i, k)
         c.polygon([(x - 0.09, y - 0.09), (x + 0.09, y - 0.09), (x + 0.09, y + 0.09), (x - 0.09, y + 0.09)], fill=LOST, color=LOST, width=0.5)
     c.arrow(f(5, -2.48), tuple(up), color=LOST, width=1.4)
-    c.text(f(6.4, 5.6), STRUT + "height and k: 67,084, lost", pos="right", gap=0, color=LOST)
-    c.text(f(18.2, -3.3), STRUT + "k alone: home after 30 steps", pos="right", gap=0, color=CHOSEN)
+    c.text(f(6.4, 5.6), STRUT + "height and $k$: 67,084, lost", pos="right", gap=0, color=LOST)
+    c.text(f(18.2, -3.3), STRUT + "$k$ alone: home after 30 steps", pos="right", gap=0, color=CHOSEN)
 
 
 PARTS = [(6 + p * (FAR[1] - 6), p) for p in (1, 0.5, 0.25)]
@@ -123,8 +123,8 @@ WALK = fit_runs(tuple(enzyme()), start=(12, 0.3)).way
 def map_of_two(c):
     page(c, FULL, 2.8)
     w = whole()
-    f = frame(c, (8, 52), (0.25, 0.76), (1.2, 0.95, 11.0, 6.2))
-    f.axes(r"K_\mathrm{M}", "V", "µmol/L", "µmol/(L s)", xticks=(10, 20, 30, 40, 50), yticks=(0.3, 0.4, 0.5, 0.6, 0.7), over=0.2)
+    f = frame(c, (8, 59), (0.25, 0.8), (1.2, 0.95, 11.0, 6.2))
+    f.axes(r"K_\mathrm{M}", "V", "µmol/L", r"µmol/(L\,s)", xticks=(10, 20, 30, 40, 50), yticks=(0.3, 0.4, 0.5, 0.6, 0.7), over=0.2)
     for times, shade in ((8, 0.88), (4, 0.78), (2, 0.62), (1.2, 0.4)):
         c.path([tuple(f(*p)) for p in ring(times * w.s)], closed=True, color=RAW, width=0.7, fill=tint(RAW, shade), layer=FILL)
     c.path([tuple(f(*p)) for p in WALK], color=CHOSEN, width=1.0)
@@ -132,8 +132,7 @@ def map_of_two(c):
         f.point(*p, color=CHOSEN, r=2.2)
     cross(c, *f(*w.p), r=0.13, color="ink")
     c.text(f(13.0, 0.29), STRUT + "start", pos="right", gap=0, color=CHOSEN)
-    c.text(f(29.8, 0.4), STRUT + "lowest place", pos="right", gap=0)
-    c.text(f(29.8, 0.37), STRUT + "30.2 and 0.551", pos="right", gap=0)
+    lines(c, *f(29.8, 0.4), ("lowest place", "30.2 and 0.551"))
     c.arrow(f(33, 0.42), f(30.8, 0.535), color="ink", width=0.9)
 
 
@@ -145,10 +144,10 @@ def three_places(c):
     f.axes("k", "S", "", "", xticks=(), yticks=(), over=0.2)
 
     def s(k):
-        return 0.82 * (1 - np.exp(-0.9 * (k - 2.6))) ** 2 + 0.06
+        return 0.76 * (1 - np.exp(-0.9 * (k - 2.6))) ** 2 + 0.13
     a = next(k for k in np.linspace(0, 3, 900) if s(k) < 1)
     f.curve(s, a, 10, color="ink", width=1.6)
-    for k, name, pos in ((1.95, "A", "right"), (2.85, "B", "below right"), (8.6, "C", "below")):
+    for k, name, pos in ((1.95, "A", "right"), (2.85, "B", "below"), (8.6, "C", "below")):
         f.point(k, s(k), color=CHOSEN, r=2.8)
         c.text(f(k, s(k)), r"\textbf{" + name + "}", pos=pos, gap=6)
-    c.text(f(5.1, 0.12), STRUT + "invented", color=RAW)
+    c.text(f(5.6, 0.2), STRUT + "invented", color=RAW)

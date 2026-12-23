@@ -18,7 +18,7 @@ $ go run ./F5/cmd/05-enzyme
 one fit:    K 30.2 ± 0.45   V 0.551 ± 0.004   tied 0.967
 ```
 
-The starts were 30 and 0.5, and the answer came in less than a second. $K_\mathrm{M} = \qty{30.2 \pm 0.45}{\micro mol/L}$, $V = \qty{0.551 \pm 0.004}{\micro mol/(L.s)}$. That is an uncertainty of 1.5 percent for one and of 0.7 percent for the other. The typical miss of a reading is 0.30 µmol/L, and the curves run through the points as if they were painted. Would you print it?
+The starts were 30 and 0.5, and the answer came in less than a second. $K_\mathrm{M} = 30.2 \pm 0.45$ µmol/L, $V = 0.551 \pm 0.004$ µmol/(L s). That is an uncertainty of 1.5 percent for one and of 0.7 percent for the other. The typical miss of a reading is 0.30 µmol/L, and the curves run through the points as if they were painted. Would you print it?
 
 ## Where does the ± come from? {#sec:cur-where-from}
 
@@ -142,7 +142,7 @@ Each dot is one bag: a pair of constants from 18 drawn runs. The cloud is long a
 
 Look at the shape of the cloud. A bag with a large $K_\mathrm{M}$ has a large $V$ too. It is the long valley of @fig:cur-valley-of-two, and now the runs themselves walk along it.
 
-So the report says: $K_\mathrm{M} = \qty{30 \pm 2}{\micro mol/L}$ and $V = \qty{0.55 \pm 0.02}{\micro mol/(L.s)}$, from 18 runs, by drawing whole runs again. The authors of the paper used another way and give $31 \pm 3$ µmol/L [@frere2023]. The two agree. With ± 0.45 an honest reader would have looked for a difference that is not there.
+So the report says: $K_\mathrm{M} = 30 \pm 2$ µmol/L and $V = 0.55 \pm 0.02$ µmol/(L s), from 18 runs, by drawing whole runs again. The authors of the paper used another way and give $31 \pm 3$ µmol/L [@frere2023]. The two agree. With ± 0.45 an honest reader would have looked for a difference that is not there.
 
 ::: figure fig:cur-two-uncertainties {fig=f5-05-two-uncertainties width=1}
 The same constant with the ± of the program, with the ± of the bags, and as the authors give it. Data: Frère and others 2023 [@frere2023].
@@ -164,7 +164,7 @@ And then there are the digits. A program holds numbers with sixteen of them, and
 Sixteen digits on the screen, and two that the runs can carry.
 :::
 
-::: figure fig:cur-check-uncertainty {fig=f5-05-check-uncertainty width=0.95}
+::: figure fig:cur-check-uncertainty {fig=f5-05-check-uncertainty width=1}
 For the check: a line from an invented report.
 :::
 

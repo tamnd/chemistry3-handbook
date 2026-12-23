@@ -367,7 +367,7 @@ For the height and the $k$ of our 21 points, $\rho = 0.64$ and the factor is 1.3
 Lines of equal $S$ for two numbers of an enzyme, $K_\mathrm{M}$ and $V$, fitted to 18 runs. A larger $K_\mathrm{M}$ pays for a larger $V$. The dots are the steps of the walk. Data: Frère and others 2023 [@frere2023].
 :::
 
-::: figure fig:cur-check-walk {fig=f5-05-check-walk width=0.9}
+::: figure fig:cur-check-walk {fig=f5-05-check-walk width=1}
 For the check: a curve of $S$ with three places. Invented.
 :::
 

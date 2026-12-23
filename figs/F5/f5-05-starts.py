@@ -46,9 +46,10 @@ def flat(c):
     f.axes("k", "S", "1/min", "", xticks=(-1, 0, 1, 2, 3, 4), yticks=(0, 1, 2), over=0.2, xticklabels=("0.1", "1", "10", "100", "1000", "10^4"))
     lo = next(x for x in np.linspace(-1, 0, 400) if s21(10 ** x) < 2.55) if s21(0.1) > 2.55 else -1
     f.curve(lambda x: s21(10 ** x), lo, 4, color="ink", width=1.5, n=400)
-    for k, colour, words, pos in ((20, CHOSEN, "20: comes home", "below right"), (300, LOST, "300: no step", "below")):
+    for k, colour, words, y in ((20, CHOSEN, "start 20: comes home", 1.25), (300, LOST, "start 300: no step", 1.65)):
         f.point(np.log10(k), s21(k), color=colour, r=2.8)
-        c.text(f(np.log10(k), s21(k)), STRUT + words, pos=pos, gap=5, color=colour)
+        c.segment(f(np.log10(k), s21(k) - 0.08), f(np.log10(k), y + 0.13), color=colour, width=0.8)
+        c.text(f(np.log10(k) - 0.1, y), STRUT + words, pos="right", gap=0, color=colour)
     c.text(f(2.6, 2.03), STRUT + "2.03 everywhere", pos="above", gap=4, color=RAW)
 
 

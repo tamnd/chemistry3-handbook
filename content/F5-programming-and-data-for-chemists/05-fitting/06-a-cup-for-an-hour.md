@@ -39,7 +39,7 @@ This lab is for everybody from ten years on. You need warm water from the tap, n
 
 ::::
 
-::: figure fig:cur-lab-cup {fig=f5-05-lab-cup width=0.95}
+::: figure fig:cur-lab-cup {fig=f5-05-lab-cup width=1}
 The table of the lab: the cup on its tray with the probe in it, the clock, and the paper with the times already written down.
 :::
 

@@ -176,6 +176,6 @@ def bar(c, a, b, color="ink", cap=0.09, width=1.2):
                   width=width)
 
 
-__all__ = ["BAD", "CHOSEN", "END26", "FILL", "FINE", "FULL", "GOOD", "LOST", "P26", "PAPER", "RAW", "SOFT", "STRUT", "T21", "T26", "T4", "Y21",
+__all__ = ["BAD", "CHOSEN", "END26", "FILL", "FINE", "FULL", "GOOD", "LOST", "P26", "PAPER", "RAW", "ROOT", "SOFT", "STRUT", "T21", "T26", "T4", "Y21",
            "Y4", "bags", "bar", "card", "code", "cross", "dots", "dye_left", "enzyme", "figure", "fit", "fit_runs", "frame", "lines", "np",
            "page", "pluses", "r2", "rings", "row", "sticks", "tick", "tint", "total", "tt", "whole", "zero"]

@@ -1,7 +1,49 @@
 title: "Fitting"
 budget: 44
 concepts: [nonlinear-fit, starting-values, false-minimum, overfitting, bootstrap]
-figures: []
+figures:
+  - f5-05-opening-two-outputs
+  - f5-05-plot-shows-it
+  - f5-05-three-views-fit
+  - f5-05-line-of-logarithms
+  - f5-05-line-through-a-curve
+  - f5-05-check-line-fair
+  - f5-05-squares-to-a-number
+  - f5-05-sum-against-k
+  - f5-05-slope-at-the-place
+  - f5-05-two-steps-by-hand
+  - f5-05-code-of-the-step
+  - f5-05-walk-of-the-fit
+  - f5-05-step-made-smaller
+  - f5-05-when-to-stop
+  - f5-05-valley-of-two
+  - f5-05-check-walk
+  - f5-05-read-the-start
+  - f5-05-flat-far-away
+  - f5-05-many-valleys
+  - f5-05-ten-starts
+  - f5-05-false-wave
+  - f5-05-check-start
+  - f5-05-two-decays-one-line
+  - f5-05-pairs-that-agree
+  - f5-05-mix-two-decays
+  - f5-05-r-square-ladder
+  - f5-05-next-point
+  - f5-05-error-high-r
+  - f5-05-keep-some-back
+  - f5-05-check-models
+  - f5-05-within-a-run-between-runs
+  - f5-05-draw-again
+  - f5-05-bag-of-runs
+  - f5-05-two-uncertainties
+  - f5-05-error-more-digits
+  - f5-05-check-uncertainty
+  - f5-05-lab-cup
+  - f5-05-lab-cup-two-laws
+  - f5-05-problem-free-end
+  - f5-05-problem-log-weights
+  - f5-05-answer-valley
+  - f5-05-summary-fitting
 sims: []
 data: [P2/daniels-johnston-1921, P4/frere-enzyme]
 sources: [anscombe1973, daniels1921, frere2023, nhsburns2026, poisoncontrolbattery2026, spiess2010]
