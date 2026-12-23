@@ -1,0 +1,160 @@
+# Q1 Quantum Chemistry (quantities/README.md)
+#
+# The letters of P1 hold here too: n, \ell, Z, Z_\mathrm{eff}, \lambda and E_\mathrm{i}. The wave function \psi has no row, because the text gives it no unit. The exponents \zeta and g are pure numbers that go with lengths in bohr. The letter J is the number of the turn in Chapter 4 and the Coulomb integral, with two indices, from Chapter 6 on; the chapters after Chapter 6 add their own row for it when they need one. The writer of a chapter adds its own.
+
+- symbol: E_\mathrm{k}
+  name: average kinetic energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: E_\mathrm{p}
+  name: average potential energy
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: V
+  name: potential energy at a place
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/02-waves-in-boxes
+- symbol: L
+  name: length of the box
+  dim: L
+  unit: m
+  home: Q1/02-waves-in-boxes
+- symbol: j
+  name: number of a level
+  dim: 1
+  unit: 1
+  home: Q1/02-waves-in-boxes
+- symbol: \kappa
+  name: fall of the function in a wall
+  dim: L^-1
+  unit: 1/m
+  home: Q1/02-waves-in-boxes
+- symbol: p
+  name: momentum
+  dim: M L T^-1
+  unit: kg m/s
+  home: Q1/03-states-and-operators
+- symbol: k
+  name: wave number
+  dim: L^-1
+  unit: 1/m
+  home: Q1/03-states-and-operators
+- symbol: k_\mathrm{f}
+  name: force constant of a bond
+  dim: M T^-2
+  unit: N/m
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: \omega
+  name: angular frequency
+  dim: T^-1
+  unit: 1/s
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: v
+  name: number of the vibration
+  dim: 1
+  unit: 1
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: J
+  name: number of the turn
+  dim: 1
+  unit: 1
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: I
+  name: moment of inertia
+  dim: M L^2
+  unit: kg m^2
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: T
+  name: thermodynamic temperature
+  dim: Θ
+  unit: K
+  home: Q1/04-molecules-that-vibrate-and-turn
+- symbol: m_\mathrm{r}
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: Q1
+- symbol: R
+  name: distance of two nuclei
+  dim: L
+  unit: m
+  home: Q1
+- symbol: r
+  name: distance from the nucleus
+  dim: L
+  unit: m
+  home: Q1
+- symbol: P
+  name: radial distribution
+  dim: L^-1
+  unit: 1/m
+  home: Q1/05-the-hydrogen-atom
+- symbol: S
+  name: overlap of two functions
+  dim: 1
+  unit: 1
+  home: Q1
+- symbol: H
+  name: energy integral between two functions
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: J
+  name: Coulomb integral
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/06-spin-and-pauli
+  chapters: [Q1/08-helium, Q1/11-two-pictures-of-h2, Q1/13-the-hartree-fock-method, Q1/14-what-is-missing]
+- symbol: K
+  name: exchange integral
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: \zeta
+  name: exponent of a function of an atom
+  dim: 1
+  unit: 1
+  home: Q1
+- symbol: g
+  name: exponent of a bell curve
+  dim: 1
+  unit: 1
+  home: Q1
+- symbol: \alpha_\mathrm{p}
+  name: polarizability
+  dim: I^2 T^4 M^-1
+  unit: C^2 m^2/J
+  home: Q1/09-small-disturbances
+- symbol: \mathcal{E}
+  name: electric field
+  dim: M L T^-3 I^-1
+  unit: V/m
+  home: Q1/09-small-disturbances
+- symbol: \alpha
+  name: energy integral of one atom
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: \beta
+  name: resonance integral between two neighbours
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
+- symbol: p
+  name: bond order between two atoms
+  dim: 1
+  unit: 1
+  home: Q1/12-huckel-theory
+- symbol: q
+  name: number of electrons at an atom
+  dim: 1
+  unit: 1
+  home: Q1/12-huckel-theory
+- symbol: \varepsilon
+  name: energy of an orbital
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1
