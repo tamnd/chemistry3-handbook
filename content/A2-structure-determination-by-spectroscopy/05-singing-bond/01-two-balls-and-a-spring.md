@@ -2,7 +2,7 @@
 title: Two Balls and a Spring
 ---
 
-Hang a small weight on a rubber band, pull it down a little and let go. It goes up and down in its own time, whatever you do. Pull it further, and it moves faster but takes the same time for one swing. Two things decide about this time: how stiff the band is, and how heavy the weight. You do this in @lab:ifr-rubber.
+A small bag hangs on a rubber band. Somebody pulls it down a little and lets go. It goes up and down in its own time. After a slightly longer pull it moves faster, but it takes the same time for one swing. Two things decide about this time: how stiff the band is, and how heavy the bag. You do this in @lab:ifr-rubber, with safety glasses and an adult.
 
 Two atoms with a bond between them do the same.
 
