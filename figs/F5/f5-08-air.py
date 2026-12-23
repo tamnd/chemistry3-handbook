@@ -48,7 +48,7 @@ def sub(name):
         alt="Traces of clean air as rounded boxes with arrows between them. Light takes ozone apart, and with water this gives HO. HO attacks CO, CH4 and HCHO. These paths lead to HO2 and CH3O2. NO turns HO2 back into HO and becomes NO2, and light gives NO back. H2O2, CH3OOH and HNO3 are the ends.")
 def network(c):
     page(c, FULL, 3.0)
-    spots = {"O3": (1.0, 6.3), "O*": (3.9, 6.3), "HO": (6.8, 6.3), "CO": (9.6, 6.9), "CH4": (9.6, 5.9), "HO2": (6.8, 3.6), "CH3O2": (11.6, 5.0), "HCHO": (11.6, 2.9),
+    spots = {"O3": (1.0, 6.3), "O*": (3.9, 6.3), "HO": (6.8, 6.3), "CO": (9.3, 4.75), "CH4": (9.6, 6.3), "HO2": (6.8, 3.6), "CH3O2": (11.6, 5.0), "HCHO": (11.6, 2.9),
              "NO": (2.6, 4.4), "NO2": (2.6, 2.4), "H2O2": (6.8, 1.1), "CH3OOH": (11.6, 1.1), "HNO3": (2.6, 0.9)}
     ends = {"H2O2", "CH3OOH", "HNO3"}
     light = {"O3", "NO2", "HCHO"}
@@ -110,7 +110,7 @@ def one_day(c):
 
 
 @figure("f5-08-twenty-powers-of-ten", size=(FULL, 2.4), kind="graph",
-        alt="Eighteen substances of the list at noon on one axis with powers of ten, from 0.03 particles in a cubic centimetre for O star to 5 times 10 to the 18 for oxygen.")
+        alt="Nineteen substances of the list at noon on one axis with powers of ten, from 0.03 particles in a cubic centimetre for O star to 5 times 10 to the 18 for oxygen.")
 def twenty(c):
     page(c, FULL, 2.4)
     y = whole_day()[1][NOON]
@@ -131,9 +131,10 @@ def twenty(c):
     for name, level in levels.items():
         v = y[at(name)]
         px, py = x(v), 3.0 + 0.68 * level
-        c.segment((px, 3.0), (px, py - (0.22 if level > 0 else -0.22)), color=RAW, width=0.6)
+        tx = px + {"NO": -0.3, "CH3O2": -0.45, "HCHO": 0.05}.get(name, 0)
+        c.segment((px, 3.0), (tx, py - (0.22 if level > 0 else -0.22)), color=RAW, width=0.6)
         c.circle((px, 3.0), 0.08, color=CHOSEN, fill=CHOSEN, width=0.8)
-        c.text((px, py), "\\strut " + sub(name), size=FINE)
+        c.text((tx, py), "\\strut " + sub(name), size=FINE)
 
 
 @functools.lru_cache(None)
@@ -190,7 +191,7 @@ def check_air(c):
     page(c, FULL, 2.2)
     t, y = whole_day()
     a = Axes(c, (2.2, 1.2, 10.8, 4.9), (0, 24), (0, 1.08), marks((0, 6, 12, 18, 24)), marks((0, 0.5, 1), 1), "hour of the day", "share of the greatest value")
-    for name, color, dash, hour, dy, words in (("HO", CHOSEN, "solid", 12, -0.35, "P"), ("NO", LOST, "dashed", 6.3, 0.12, "Q"), ("HCHO", GOOD, "solid", 1.5, 0.28, "R")):
+    for name, color, dash, hour, dy, words in (("HO", CHOSEN, "solid", 12, -0.55, "P"), ("NO", LOST, "dashed", 6.3, 0.12, "Q"), ("HCHO", GOOD, "solid", 1.5, 0.28, "R")):
         v = y[:, at(name)] / y[:, at(name)].max()
         a.line(t, v, color=color, width=1.9, dash=dash)
         p = a(hour, float(np.interp(hour, t, v)))

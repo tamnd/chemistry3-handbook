@@ -110,10 +110,10 @@ def two_methods(c):
 
 
 @figure("f5-08-calm-is-not-exact", size=(FULL, 2.2), kind="graph",
-        alt="The error of A in thousandths against time from 0 to 40 seconds. With steps of 1 second it climbs smoothly to 3.4 thousandths. With steps of 0.1 seconds it climbs to 0.35 thousandths. Neither curve shakes.")
+        alt="The error of A in thousandths against time from 0 to 40 seconds. With steps of 1 second it climbs to 6.6 thousandths and falls to 3.4. With steps of 0.1 seconds it stays below 1 and falls to 0.35. Neither curve shakes.")
 def calm(c):
     page(c, FULL, 2.2)
-    a = Axes(c, (1.4, 1.2, 9.6, 4.9), (0, 40), (0, 4), marks(range(0, 41, 10)), marks(range(5)), "time in s", "error of A, in thousandths")
+    a = Axes(c, (1.4, 1.2, 9.6, 4.9), (0, 40), (0, 8), marks(range(0, 41, 10)), marks((0, 2, 4, 6, 8)), "time in s", "error of A, in thousandths")
     for h, color in ((1.0, LOST), (0.1, CHOSEN)):
         n = round(40 / h)
         ends = np.arange(1, n + 1) * h
@@ -133,7 +133,7 @@ def calm(c):
         alt="For the check. Two runs of one decay with the same step. The points of P are 1, minus 0.4, 0.16, minus 0.064. The points of Q are 1, 0.417, 0.174, 0.072.")
 def check_implicit(c):
     page(c, FULL, 2.0)
-    a = Axes(c, (3.0, 1.2, 10.0, 4.5), (0, 4.4), (-0.6, 1.1), marks(range(5)), marks((-0.5, 0, 0.5, 1), 1), "number of the step", "amount")
+    a = Axes(c, (3.0, 1.0, 10.0, 4.5), (0, 4.4), (-0.75, 1.1), marks(range(5)), marks((-0.5, 0, 0.5, 1), 1), "number of the step", "amount")
     p = a(0, 0)
     c.segment(p, (10.0, p[1]), color=RAW, width=0.8, dash="dashed")
     for f, name, color, dash in ((-0.4, "P", CHOSEN, "solid"), (1 / 2.4, "Q", LOST, "dashed")):
@@ -142,4 +142,4 @@ def check_implicit(c):
         for m, v in enumerate(y):
             a.dot(m, v, color)
         q = a(1, f)
-        c.text((q[0] + (0.1 if name == "P" else 0.45), q[1] + (-0.33 if name == "P" else 0.2)), "\\strut " + name + ": " + num(f, 3 if name == "Q" else 1), color=color, size=FINE)
+        c.text((q[0] + (0.85 if name == "P" else 0.65), q[1] + (-0.12 if name == "P" else 0.25)), "\\strut " + name + ": " + num(f, 3 if name == "Q" else 1), color=color, size=FINE)

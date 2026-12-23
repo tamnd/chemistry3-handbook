@@ -60,7 +60,8 @@ func (n Network) Day(c []float64, hours int, tol Tolerance) ([][]float64, Work, 
 // endregion
 
 // region atoms
-// Atoms counts the atoms that step j makes out of nothing (more than zero) or loses (less than zero).
+// Atoms counts the atoms that step j makes out of nothing (more than zero)
+// or loses (less than zero).
 // A balanced step gives an empty map.
 func (n Network) Atoms(j int) (map[string]float64, error) {
 	sum := map[string]float64{}

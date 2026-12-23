@@ -23,6 +23,8 @@ from _f5_08 import (
 )
 from chb.figlib import FULL, figure
 
+STOPS = (0.4, 4, 40, 400, 4e3, 4e4, 4e5)                   # a step that is cut short at one of these times gets no dot
+
 
 @figure("f5-08-one-and-two-halves", size=(FULL, 2.3), kind="drawing",
         alt="A decay from 1 over a time with kh equal to 1.2. One long step lands at 0.455, two half steps land at 0.391. An open ring at 0.327, as far again below, is close to the right value 0.301.")
@@ -37,7 +39,7 @@ def halves(c):
     for x, y, color in ((0, 1, CHOSEN), (0.6, 1 / 1.6, CHOSEN), (1.2, two, CHOSEN), (1.2, one, LOST)):
         a.dot(x, y, color)
     a.dot(1.2, 2 * two - one, GOOD, r=0.1, open_=True)
-    for v, words, color, y in ((one, "one step: 0.455", LOST, 0.49), (two, "two half steps: 0.391", CHOSEN, 0.40), (2 * two - one, "as far again: 0.327", GOOD, 0.325), (0, "right: 0.301", RAW, 0.255)):
+    for v, words, color, y in ((one, "one step: 0.455", LOST, 0.50), (two, "two half steps: 0.391", CHOSEN, 0.41), (2 * two - one, "as far again: 0.327", GOOD, 0.32), (0, "right: 0.301", RAW, 0.23)):
         say(c, 8.2, a(0, y)[1], words, color=color, size=FINE)
     say(c, 8.2, 4.6, "the difference 0.064", size=FINE)
     say(c, 8.2, 4.1, "shows the size of the error", size=FINE)
@@ -50,27 +52,26 @@ def longer(c):
     a = Axes(c, (1.4, 1.2, 9.6, 5.3), (1e-9, 4e5), (1e-10, 1e5), powers(-9, 3, 3), powers(-9, 3, 3), "time in s", "length of the step in s", True, True)
     steps, refused = chosen(1e-4)
     assert (len(steps), refused) == (867, 4)
-    stops = (0.4, 4, 40, 400, 4e3, 4e4)
     for k, (t, g, _) in enumerate(steps):
-        if k % 6 == 0 and min(abs(t / s - 1) for s in stops) > 1e-9:
+        if k % 6 == 0 and t > 2e-9 and min(abs(t / s - 1) for s in STOPS) > 1e-9:
             a.dot(t, g, GOOD, r=0.045)
     t, y = long_run()
     keep = [k for k in range(1, len(t)) if t[k] > 2e-5]
     a.line(t[keep], [2 / speeds(y[k])[0] for k in keep], color=BAD, width=2.0)
-    say(c, 9.9, a(1, 3e3)[1], "the program chose", color=GOOD, size=FINE)
-    say(c, 9.9, a(1, 3e2)[1], "867 steps", color=GOOD, size=FINE)
-    say(c, 9.9, a(1, 6e-4)[1], "longest safe step", color=BAD, size=FINE)
-    say(c, 9.9, a(1, 6e-5)[1], "from the beginning", color=BAD, size=FINE)
+    say(c, 9.9, a(1, 6e3)[1], "the program chose", color=GOOD, size=FINE)
+    say(c, 9.9, a(1, 2.5e2)[1], "867 steps", color=GOOD, size=FINE)
+    say(c, 9.9, a(1, 1e-3)[1], "longest safe step", color=BAD, size=FINE)
+    say(c, 9.9, a(1, 4e-5)[1], "from the beginning", color=BAD, size=FINE)
 
 
 @figure("f5-08-turn-the-tolerance", size=(FULL, 2.4), kind="graph",
-        alt="Steps that the program chose with the tolerance 0.001, on axes with powers of ten: one dot for each step, from tiny steps to steps of 16,000 seconds. Beside it stand 285 steps, 3 refused, A at 40 seconds 0.715926. In the interactive version you change the tolerance and see the error and the work.")
+        alt="Steps that the program chose with the tolerance 0.001, on axes with powers of ten: one dot for a step, from tiny steps to steps of 16,000 seconds. Beside it stand 285 steps, 3 refused, A at 40 seconds 0.715926. In the interactive version you change the tolerance and see the error and the work.")
 def turn(c):
     page(c, FULL, 2.4)
     a = Axes(c, (1.4, 1.2, 8.4, 5.3), (1e-9, 4e5), (1e-10, 1e5), powers(-9, 3, 3), powers(-9, 3, 3), "time in s", "length of the step in s", True, True)
     steps, refused = chosen(1e-3)
     assert (len(steps), refused) == (285, 3)
-    for t, g, _ in steps:
+    for t, g, _ in (s for s in steps if s[0] > 2e-9 and min(abs(s[0] / x - 1) for x in STOPS) > 1e-9):
         a.dot(t, g, CHOSEN, r=0.045)
     at = next(v[0] for t, g, v in steps if abs(t - 40) < 1e-6)
     say(c, 8.9, 4.9, r"tolerance $10^{-3}$", color=CHOSEN)

@@ -1,0 +1,43 @@
+# F5, chapter 8. The program that chooses its steps, for the three invented steps of A, B and C to 400,000 s. The reader turns the tolerance.
+# The checks were computed in Python (figs/F5/_f5_08.py, chosen). The still picture is figs/F5/f5-08-choose.py (f5-08-turn-the-tolerance).
+inputs:
+  - key: p
+    label: {en: "Tolerance: 1 is 0.1, 2 is 0.01, 3 is 0.001, and so on", vi: "Dung sai: 1 là 0,1, 2 là 0,01, 3 là 0,001, và cứ thế"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+readout:
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    digits: 0
+  - key: refused
+    label: {en: "Refused steps", vi: "Số bước bị từ chối"}
+    digits: 0
+  - key: a
+    label: {en: "A at 40 s (right: 0.715827)", vi: "A lúc 40 s (đúng: 0,715827)"}
+    digits: 6
+  - key: miss
+    label: {en: "Error of A there, in millionths", vi: "Sai số của A ở đó, tính bằng phần triệu"}
+    digits: 0
+say:
+  rough:
+    en: "Few steps. The second or the third digit after the point is already wrong."
+    vi: "Ít bước. Chữ số thứ hai hoặc thứ ba sau dấu phẩy đã sai."
+  figure:
+    en: "Good enough for a figure: nobody sees this error in a curve."
+    vi: "Đủ tốt cho một hình vẽ: không ai thấy sai số này trên đường cong."
+  fine:
+    en: "Many more steps for a smaller error. Do you need these digits?"
+    vi: "Thêm rất nhiều bước để sai số nhỏ hơn. Bạn có cần những chữ số ấy không?"
+checks:
+  - in: {p: 1}
+    out: {steps: 45, refused: 0, a: 0.7180120009957, miss: 2184.931995741, say: rough}
+  - in: {p: 2}
+    out: {steps: 102, refused: 3, a: 0.7164283630902, miss: 601.2940902004, say: rough}
+  - in: {p: 3}
+    out: {steps: 285, refused: 3, a: 0.7159260938278, miss: 99.02482780866, say: figure}
+  - in: {p: 4}
+    out: {steps: 867, refused: 4, a: 0.7158386760404, miss: 11.60704044012, say: fine}
+  - in: {p: 5}
+    out: {steps: 2712, refused: 3, a: 0.7158282793934, miss: 1.210393368756, say: fine}

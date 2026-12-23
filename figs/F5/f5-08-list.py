@@ -111,15 +111,15 @@ def list_to_table(c):
 def one_loop(c):
     page(c, FULL, 2.0)
     code = ("for j, rate := range n.Rates(c) {", "    for i, change := range n.Change[j] {", "        slopes[i] = slopes[i] + change*rate", "    }", "}", "return slopes")
-    card(c, 0.1, 0.5, 8.35, 4.75, fill="#F6F4EE")
+    card(c, 0.1, 0.5, 8.5, 4.75, fill="#F6F4EE")
     for k, words in enumerate(code):
-        row(c, 0.3, 4.3 - 0.66 * k, words, color=CHOSEN if k == 2 else "ink", pitch=0.187)
-    say(c, 8.7, 4.4, "in the round j = 1:", size=FINE, color=RAW)
-    say(c, 8.7, 3.8, r"row: \ \ 0, \ $-1$, \ $+1$")
-    say(c, 8.7, 3.1, r"times the rate 0.012")
-    c.arrow((10.4, 2.75), (10.4, 2.1), width=1.2, color=CHOSEN)
-    say(c, 8.7, 1.7, r"0, \ $-0.012$, \ $+0.012$", color=CHOSEN)
-    say(c, 8.7, 1.0, "added to the slopes", size=FINE, color=RAW)
+        row(c, 0.3, 4.3 - 0.66 * k, words, color=CHOSEN if k == 2 else "ink", pitch=0.18)
+    say(c, 8.9, 4.4, "in the round j = 1:", size=FINE, color=RAW)
+    say(c, 8.9, 3.8, r"row: \ \ 0, \ $-1$, \ $+1$")
+    say(c, 8.9, 3.1, r"times the rate 0.012")
+    c.arrow((10.6, 2.75), (10.6, 2.1), width=1.2, color=CHOSEN)
+    say(c, 8.9, 1.7, r"0, \ $-0.012$, \ $+0.012$", color=CHOSEN)
+    say(c, 8.9, 1.0, "added to the slopes", size=FINE, color=RAW)
 
 
 @figure("f5-08-tanks-and-pipes", size=(FULL, 1.85), kind="drawing",

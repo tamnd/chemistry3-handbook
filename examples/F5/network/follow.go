@@ -6,7 +6,8 @@ import (
 )
 
 // region tolerance
-// A Tolerance says which error of one step we accept: a share of the amount, plus the floor.
+// A Tolerance says which error of one step we accept: a share of the amount,
+// plus the floor.
 type Tolerance struct {
 	Share float64 // 1e-4 is one part in ten thousand
 	Floor float64 // what may be wrong even where the amount is zero
