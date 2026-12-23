@@ -1,0 +1,44 @@
+title: Atoms on a Scale
+budget: 32
+concepts: [relative-atomic-mass, isotope-share]
+figures:
+  - s13-04-poster-cell-chlorine
+  - s13-04-gram-is-too-large
+  - s13-04-weigh-against-carbon
+  - s13-04-one-u
+  - s13-04-coin-count
+  - s13-04-check-how-many-times
+  - s13-04-sort-balls-by-wind
+  - s13-04-why-ions
+  - s13-04-spectrometer-parts
+  - s13-04-ions-in-flight
+  - s13-04-neon-first-two-lines
+  - s13-04-spectrum-neon
+  - s13-04-spectrum-chlorine
+  - s13-04-peak-is-not-size
+  - s13-04-spectrum-lead
+  - s13-04-three-views-chlorine-gas
+  - s13-04-hundred-atoms
+  - s13-04-plain-or-weighted
+  - s13-04-seesaw-of-chlorine
+  - s13-04-weights-on-a-bar
+  - s13-04-mean-between-ends
+  - s13-04-misconception-each-atom
+  - s13-04-bromine-trap
+  - s13-04-copper-back
+  - s13-04-mix-to-match
+  - s13-04-chlorine-pairs
+  - s13-04-lead-from-two-mines
+  - s13-04-last-figure
+  - s13-04-lab-beans
+  - s13-04-lab-beans-table
+  - s13-04-lab-four-spectra
+  - s13-04-problem-read-spectrum
+  - s13-04-problem-judge-means
+  - s13-04-problem-unknown-spectrum
+  - s13-04-problem-two-leads
+  - s13-04-bromine-pairs
+  - s13-04-summary-from-peaks-to-mean
+sims: []
+data: []
+sources: [schmidt2003, codata2022, aston1922, iaealivechart2026, raynercanham2000, usgsbelt1984, ciaaw2026, poisoncontrolbattery2026]

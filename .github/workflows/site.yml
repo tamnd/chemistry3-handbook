@@ -2,6 +2,7 @@ name: Site
 
 # The full build of the website with its checks, and no deploy: each figure, each page of the reader in each language, the mathematics with KaTeX, then
 # the links, the anchors, the text rules and the Content-Security-Policy (check_site.py and csp.py of chb). `chb check` does not see all of these faults.
+# After the build, `chb site figures` opens each moving figure in Chrome, in each language, and uses its sliders and buttons.
 #   Each day on main, so that a fault shows before the release of the day.
 #   By hand at a branch or a tag: scripts/patch-release.sh runs it on the commit of a release before the tag.
 #   A pull request that changes this file.
@@ -56,7 +57,16 @@ jobs:
         working-directory: handbook
         run: |
           pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
-          uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
+          uv tool install --python "$(pin python)" "chb[browser] @ git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
           uv tool dir --bin >>"$GITHUB_PATH"
       - name: Build the website and check it
         run: chb site sync --root handbook --site site
+      - name: Use each moving figure in Chrome
+        # The list of faults goes to the summary of the run. When the list of main is empty for the first time, add --fail here.
+        run: chb site figures --site site --summary "$GITHUB_STEP_SUMMARY" --sheet figures.html
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: ${{ !cancelled() && hashFiles('figures.html') != '' }}
+        with:
+          name: figures # one page with small pictures of each moving figure
+          path: figures.html
+          retention-days: 14

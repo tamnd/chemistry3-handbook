@@ -1,7 +1,7 @@
 ---
 title: Hai mươi từ trong bếp
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/01-why-names-fail/06-twenty-words-from-the-kitchen.md
-source_hash: 5a7be9dd
+source_hash: e74d9ef2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bạn cần vài gói thực phẩm, một cây bút, và một máy tính hoặ
 
 1. **Hỏi trước.** Chọn ba thứ bột trắng trong bếp, mỗi thứ ở nguyên trong gói của nó: thứ ngọt, thứ để nêm canh và thứ để làm bánh. Bao bì cho bạn biết thứ nào là thứ nào, và không ai nếm để biết. Cửa hàng in tên gì, người nấu bếp nói tên gì, và nhà hoá học viết tên gì? Hãy viết ra chín câu trả lời của bạn.
 2. **Gom.** Ghi hai mươi thành phần từ bốn, năm gói, đúng bằng chữ và mã trên nhãn.
-3. **Phân loại.** Đặt chữ C cạnh mỗi từ mà bạn cho là một chất, và chữ H cạnh mỗi từ là hỗn hợp, như bột mì. Chỗ nào không biết thì đặt dấu hỏi.
+3. **Phân loại.** Đặt chữ C cạnh mỗi từ mà bạn cho là một chất, và chữ H cạnh mỗi từ là hỗn hợp, như bột cà ri. Chỗ nào không biết thì đặt dấu hỏi.
 4. **Tra cứu.** Gõ từng từ có chữ C hoặc dấu hỏi vào ô tìm kiếm của PubChem [@pubchem2026]. Trang này dùng tiếng Anh, nên với một từ tiếng Việt bạn hãy tìm tên quốc tế hoặc mã E trước. Mở hồ sơ. Ghi tiêu đề, công thức, và những mục dưới chữ "Synonyms" (tên đồng nghĩa) mà một người có thể nói thành tiếng. Bỏ qua các con số và mã. Được bốn tên thì bạn có thể dừng.
 5. **Đếm.** Trong hai mươi từ, bao nhiêu từ có hơn ba tên? Bao nhiêu từ không có hồ sơ của một chất nào? Có từ nào dẫn bạn đến nhầm hồ sơ không?
 

@@ -1,0 +1,33 @@
+symbol,quantity,value,unit,source,page
+He,boiling,4.216,K,rossini1952,542
+Ne,melting,24.57,K,rossini1952,543
+Ne,boiling,27.10,K,linstrom2026,
+Ar,melting,83.85,K,rossini1952,544
+Ar,boiling,87.29,K,rossini1952,544
+Kr,melting,115.95,K,rossini1952,545
+Kr,boiling,119.93,K,rossini1952,545
+Xe,melting,161.3,K,rossini1952,546
+Xe,boiling,165.1,K,rossini1952,546
+Rn,melting,202,K,rossini1952,547
+Rn,boiling,211,K,rossini1952,547
+P,boiling,553,K,rossini1952,570
+S,boiling,717.76,K,rossini1952,552
+Ga,melting,302.94,K,rossini1952,657
+In,melting,430,K,rossini1952,660
+Li,melting,453.61,K,narayana2024,5
+Li,boiling,1617.2,K,narayana2024,5
+Na,melting,370.93,K,narayana2024,5
+Na,boiling,1156.09,K,narayana2024,5
+K,melting,336.84,K,narayana2024,5
+K,boiling,1030.87,K,narayana2024,5
+Rb,melting,312.46,K,narayana2024,5
+Rb,boiling,960,K,narayana2024,5
+Cs,melting,301.66,K,narayana2024,5
+Cs,boiling,941.4,K,narayana2024,5
+Fr,melting,300,K,narayana2024,5
+Fr,boiling,936,K,narayana2024,5
+Sc,density,2.989,g/cm3,hubbell2004,table 1
+Rb,density,1.532,g/cm3,hubbell2004,table 1
+Tl,density,11.72,g/cm3,hubbell2004,table 1
+Ga,density,5.907,g/cm3,swanson1953,11
+In,density,7.286,g/cm3,swanson1954,12

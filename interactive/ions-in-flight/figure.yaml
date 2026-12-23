@@ -1,0 +1,38 @@
+# S13, chapter 4. Three ions with 12, 20 and 28 u and the same charge enter a magnet with the same energy. The radius of the
+# circle is R0 * sqrt(m / 20) / b, with b the strength of the magnet against the setting for 20 u. The slit is where the ion of
+# 20 u lands at b = 1. The still picture is figs/S13/s13-04-ions-in-flight.py.
+inputs:
+  - key: b
+    label: {en: "Strength of the magnet, percent", vi: "Độ mạnh của nam châm, phần trăm"}
+    min: 75
+    max: 125
+    step: 1
+    start: 100
+readout:
+  - key: mass
+    label: {en: "Mass that finds the slit", vi: "Khối lượng đi qua khe"}
+    unit: "u"
+    digits: 1
+say:
+  light:
+    en: "A weaker magnet. Now the ion with 12 u finds the slit."
+    vi: "Nam châm yếu hơn. Bây giờ ion 12 u đi qua khe."
+  middle:
+    en: "The ion with 20 u goes through. The other two hit the wall."
+    vi: "Ion 20 u đi qua khe. Hai ion kia đập vào tường."
+  heavy:
+    en: "A stronger magnet. Now the ion with 28 u finds the slit."
+    vi: "Nam châm mạnh hơn. Bây giờ ion 28 u đi qua khe."
+  none:
+    en: "All three ions hit the wall. The machine counts nothing at this mass."
+    vi: "Cả ba ion đều đập vào tường. Máy không đếm được gì ở khối lượng này."
+# By hand: 20 * 0.77^2 = 11.858, 20 * 1.18^2 = 27.848, 20 * 1.1^2 = 24.2.
+checks:
+  - in: {b: 100}
+    out: {mass: 20, say: middle}
+  - in: {b: 77}
+    out: {mass: 11.858, say: light}
+  - in: {b: 118}
+    out: {mass: 27.848, say: heavy}
+  - in: {b: 110}
+    out: {mass: 24.2, say: none}
