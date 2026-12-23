@@ -63,7 +63,7 @@ Take the four rows as a way to read reports. A report of 2.05 percent salt in bu
 Look for a needle in one straw, in a hundred straws and in ten thousand (@fig:man-why-less-is-harder). In the big heap you need more steps. You sort, you sieve, you go through it again. Each step can lose the needle, and each can bring in something that looks like one.
 
 ::: figure fig:man-why-less-is-harder {fig=f3-11-why-less-is-harder width=1}
-One dark straw among 1, among 100 and among 10 000. The third square is only a corner of the heap.
+One dark straw among 1, among 100 and among 10,000. The third square is only a corner of the heap.
 :::
 
 It is the same with a trace. To see 1 µg in a kilogram, a chemist first has to remove nearly all of the kilogram. Something of the trace gets lost on the way. A little of it also comes in, from the acid, from the flask or from the last sample, and the blank of @sec:tru-blank must be taken off. With a gram of the substance nobody would notice such amounts. How much is lost and how much comes in differs from laboratory to laboratory. So less substance means a larger share for the errors of the house.

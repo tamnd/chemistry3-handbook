@@ -52,7 +52,7 @@ For the last line we add the squares of all steps to the left, which gives 104 d
 
 ## Ask ten thousand bottles {#sec:prp-crowd}
 
-You could test it if you had many bottles in many refrigerators. We have a computer. It makes up 10 000 bottles. For each one it draws three numbers from three bells: a time around 30 days, an energy around 80 kJ/mol and a temperature around 5 °C. It puts them into @eq:prp-shelf-life and writes down the answer. Then we look at all the answers together. This is a [Monte Carlo calculation]{.idx}, and @fig:prp-crowd-through shows it.
+You could test it if you had many bottles in many refrigerators. We have a computer. It makes up 10,000 bottles. For each one it draws three numbers from three bells: a time around 30 days, an energy around 80 kJ/mol and a temperature around 5 °C. It puts them into @eq:prp-shelf-life and writes down the answer. Then we look at all the answers together. This is a [Monte Carlo calculation]{.idx}, and @fig:prp-crowd-through shows it.
 
 ::: figure fig:prp-crowd-through {fig=f3-06-crowd-through width=1}
 Ten thousand simulated bottles. (a) What goes in: three bells. (b) What comes out: a heap that leans to the left and has a long tail to the right. Two thirds of all bottles lie between the dashed lines.
@@ -78,5 +78,5 @@ Do not start with the crowd because it is always right. Start with the rules in 
 1. You know $x = 10 \pm 5$. Find both ends of $1/x$. How would you write the result?
 2. Paper strips show pH 5 ± 0.5. Between which concentrations of hydrogen ions are you?
 3. Why does the heap in @fig:prp-crowd-through lean, although all three bells are the same on both sides?
-4. A program with 10 000 members gives 300 days. A friend runs it again and gets 302. Who is right?
+4. A program with 10,000 members gives 300 days. A friend runs it again and gets 302. Who is right?
 :::
