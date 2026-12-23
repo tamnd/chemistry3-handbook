@@ -1,0 +1,55 @@
+# Q1, chapter 3. Places of electrons in a level of the box, drawn by lot from the square of the function and sorted into 20 strips.
+# By hand, level 2: strip 5 has the chance 9.7 percent, and the left half has one half. With 1 dot the left half holds all or nothing.
+# The lot is a small generator of whole numbers (mulberry32); the checks were computed a second time in Python.
+# The still picture is figs/Q1/q1-03-throw-the-electron.py: 60 dots of level 2 (from another lot).
+inputs:
+  - key: n
+    label: {en: "Electrons thrown, one in each box", vi: "Số electron đã ném, mỗi hộp một"}
+    min: 1
+    max: 3000
+    step: 1
+    start: 60
+  - key: level
+    label: {en: "Level", vi: "Mức"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: run
+    label: {en: "Another series", vi: "Loạt khác"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Dots in the left half", vi: "Số chấm ở nửa trái"}
+    unit: "%"
+    digits: 1
+  - key: mean
+    label: {en: "Average place, <var>x/L</var>", vi: "Vị trí trung bình, <var>x/L</var>"}
+    unit: ""
+    digits: 3
+  - key: worst
+    label: {en: "Largest gap between a bar and the curve", vi: "Khoảng lệch lớn nhất giữa cột và đường"}
+    unit: "%"
+    digits: 1
+say:
+  few:
+    en: "With so few dots nobody can guess the function."
+    vi: "Với ít chấm như vậy không ai đoán được hàm."
+  some:
+    en: "The hills begin to show, but many bars are far from the curve."
+    vi: "Các ngọn đồi bắt đầu hiện ra, nhưng nhiều cột còn xa đường cong."
+  many:
+    en: "The bars lie near the curve. Four times as many dots halve the gap, on average."
+    vi: "Các cột nằm gần đường cong. Trung bình, số chấm gấp bốn thì khoảng lệch giảm một nửa."
+checks:
+  - in: {n: 60, level: 2, run: 1}
+    out: {left: 46.666666666666664, mean: 0.5209302378663172, worst: 3.7758457992032897, say: some}
+  - in: {n: 1, level: 1, run: 3}
+    out: {left: 0, mean: 0.709967675851658, worst: 94.2210402636236, say: few}
+  - in: {n: 400, level: 3, run: 2}
+    out: {left: 53.5, mean: 0.4867559666145826, worst: 4.007683684434548, say: some}
+  - in: {n: 2000, level: 2, run: 5}
+    out: {left: 48.9, mean: 0.5039128334190464, worst: 1.3091791325366335, say: many}
