@@ -38,6 +38,10 @@ $$ \overline{m} = x_1 m_1 + x_2 m_2 + x_3 m_3 + \dots $$ {#eq:iso-weighted-mean}
 The shares add up to 1.
 :::
 
+::: lean law:iso-weighted-mean
+**A computer checked this.** Lean checked that this mean always lies between the lightest and the heaviest isotope. It did so for any number of isotopes, when each of them has some share and their masses are not all equal.
+:::
+
 The line over the $m$ says "mean". A share of 75.80 percent is written as 0.7580 here.
 
 ::: example ex:iso-chlorine (The number on the wall for chlorine)

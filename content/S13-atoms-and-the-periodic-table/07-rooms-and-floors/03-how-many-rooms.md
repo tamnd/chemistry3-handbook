@@ -32,6 +32,19 @@ Look at the numbers 1, 4, 9 once more. They are 1 × 1, 2 × 2 and 3 × 3. You c
 Each tile is a room with two electrons. The rooms of a floor fill a square.
 :::
 
+Is this so on every floor, or only on the first three? You can see the reason on the tiles.
+
+::: derivation der:roo-square (Why the rooms fill a square)
+1. The first shell has one flat with one room. That is a square of 1 × 1 tiles.
+2. Now make a square one row and one column larger. A square with the side 2 needs 2 + 2 + 1 = 5 new tiles. A square with the side $n$ needs $n + n + 1$, and that is $2n + 1$.
+3. The new flat of the next shell has just as many rooms. After 1 come 3, 5 and 7, always two more. So each new flat makes the square one step larger.
+4. So shell $n$ has $n \times n$ rooms. With two electrons in each room it has $2n^2$ places.
+:::
+
+::: lean der:roo-square
+**A computer checked this.** Lean checked both numbers for every shell $n$. That the flats have 1, 3, 5 rooms and so on, and that each room has two places, went in as it is. No proof can tell you that, only the atoms.
+:::
+
 ::: example ex:roo-places (The places of the third shell)
 Shell 3 has the subshells 3s, 3p and 3d. The rooms are
 $$ 1 + 3 + 5 = 9 = 3 \times 3. $$
