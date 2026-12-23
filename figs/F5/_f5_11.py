@@ -160,7 +160,7 @@ def net(c, graph, at, r=0.2, atoms=None, bonds=None, colours=None, widths=None, 
     for k, (words, angle, *colour) in (numbers or {}).items():
         if k <= n:
             t = np.radians(angle)
-            c.text(np.asarray(at[k - 1]) + (r + 0.17) * np.array([np.cos(t), np.sin(t)]), words, size=FINE, color=colour[0] if colour else CHOSEN)
+            c.text(np.asarray(at[k - 1]) + (r + (0.17 if len(words) < 2 else 0.26)) * np.array([np.cos(t), np.sin(t)]), words, size=FINE, color=colour[0] if colour else CHOSEN)
 
 
 def ring(n, at, r, start=90.0, way=-1):
@@ -213,6 +213,42 @@ for _line, _formula, _n, _m, _r in ((CHOLESTEROL, "C27H46O", 28, 31, 4), (MENTHO
     _g = Graph(_line)
     assert (_g.formula(), len(_g.atoms), len(_g.bonds), len(_g.rings())) == (_formula, _n, _m, _r), _line
 
-__all__ = ["BAD", "CAFFEINE", "CHOLESTEROL", "CHOSEN", "FILL", "FINE", "GOOD", "Graph", "LOST", "MARK", "MENTHOL", "NAPHTHALENE", "PAPER", "PITCH",
-           "RAW", "STRUT", "SUCROSE", "bare", "beside", "card", "code", "cross", "layout", "lines", "link", "net", "outward", "page", "pairs", "put", "ring", "row",
-           "strip", "tags", "tick", "tint", "tt"]
+__all__ = [
+    "BAD",
+    "CAFFEINE",
+    "CHOLESTEROL",
+    "CHOSEN",
+    "FILL",
+    "FINE",
+    "GOOD",
+    "LOST",
+    "MARK",
+    "MENTHOL",
+    "NAPHTHALENE",
+    "PAPER",
+    "PITCH",
+    "RAW",
+    "STRUT",
+    "SUCROSE",
+    "Graph",
+    "bare",
+    "beside",
+    "card",
+    "code",
+    "cross",
+    "layout",
+    "lines",
+    "link",
+    "net",
+    "outward",
+    "page",
+    "pairs",
+    "put",
+    "ring",
+    "row",
+    "strip",
+    "tags",
+    "tick",
+    "tint",
+    "tt",
+]

@@ -33,7 +33,7 @@ def usual(c):
                 c.segment((x, 2.95), beside((x, 2.95), a, 0.85), color=CHOSEN, width=2.0)
             c.circle((x, 2.95), 0.36, fill="white", color="ink", width=1.1)
             c.label((x, 2.95), rf"\mathrm{{{s}}}", pos="center", color=el.word_colour(s))
-        c.text((x, 0.95), STRUT + " or ".join(str(n) for n in numbers), size="large")
+        c.text((x, 0.95), STRUT + (" or ".join(str(n) for n in numbers) if len(numbers) < 3 else "2, 4 or 6"), size="large")
         c.text((x, 0.45), STRUT + ("bond" if numbers == (1,) else "bonds"), size=FINE, color=RAW)
 
 
@@ -54,7 +54,7 @@ def add(c):
             break
         at = put(base, (x0 + 2.23, 3.05), 1.15)
         words = [str(n) for n in used] if k == 0 else [str(HANDS[s][0]) + "-" + str(n) for s, n in zip(g.atoms, used, strict=True)]
-        where = {1: 90, 2: 270, 3: 90, 4: 180}
+        where = {1: 90 if k == 0 else 270, 2: 270, 3: 90 if k == 0 else 270, 4: 180}
         net(c, g, at, r=0.3)
         for j in range(1, 5):
             if k == 0:
@@ -94,7 +94,7 @@ def small(c):
                 q = beside(at[k - 1], a + d, 0.85)
                 c.segment(beside(at[k - 1], a + d, 0.24), beside(at[k - 1], a + d, 0.67), color=RAW, width=1.1)
                 c.label(q, r"\mathrm{H}", pos="center", size=FINE)
-        c.label((x, 0.95), rf"{sums}\ \ \mathrm{{hydrogen\ for\ each}}", pos="center", color=colour)
+        c.label((x, 0.95), rf"{sums}\ \ \mathrm{{for\ each\ C}}", pos="center", color=colour)
         c.label((x, 0.38), formula, pos="center")
     assert Graph("C1CCCCC1").formula() == "C6H12" and Graph("c1ccccc1").formula() == "C6H6"
     c.segment((6.73, 0.3), (6.73, 6.6), color="light", width=1.0)

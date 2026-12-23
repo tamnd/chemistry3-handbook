@@ -3,8 +3,8 @@
 import math
 
 import numpy as np
-from _f5_11 import (BAD, CHOSEN, FINE, GOOD, LOST, RAW, STRUT, Graph, bare, beside, card, code, cross, layout, lines, net, page, put, ring, row, strip, tags, tick,
-                    tint, tt)
+from _f5_11 import (BAD, CHOSEN, FINE, GOOD, LOST, RAW, STRUT, Graph, bare, beside, card, cross, layout, lines, net, page, put, ring, strip, tick,
+                    tint)
 
 from chb.figlib import FULL, figure, molecules
 
@@ -30,10 +30,10 @@ def four(c):
         for j, p in ((end, (x + 0.6, 1.55)), (middle, (x + 1.61, 2.15)), (oxygen, (x + 2.62, 1.55))):
             at[j - 1] = np.array(p)
         net(c, g, at, r=0.27, numbers={end: (str(end), 270), middle: (str(middle), 270), oxygen: (str(oxygen), 270)})
-        c.text((x + 1.61, 0.45), STRUT + ("the numbers are others" if k else "atoms from left to right"), size=FINE, color=RAW)
+        c.text((x + 1.61, 0.45), STRUT + ("other numbers" if k else "from left to right"), size=FINE, color=RAW)
 
 
-@figure("f5-11-work-grows", size=(0.95 * FULL, 2.7), kind="plot",
+@figure("f5-11-work-grows", size=(0.95 * FULL, 2.7), kind="graph",
         alt="A plot. To the right the number of atoms n from 0 to 30, upwards the number of ways to pair them on a scale with the lines 1, 10 to the 12, 10 to the 24 and 10 to the 36. The points rise ever more steeply: 3.6 million at 10 atoms, about 2 times "
             "10 to the 18 at 20, about 3 times 10 to the 29 at 28, the size of cholesterol.")
 def grows(c):
@@ -58,13 +58,13 @@ def grows(c):
     for p in pts:
         c.circle(p, 0.06, n=20, fill=CHOSEN, color=CHOSEN)
     assert math.factorial(10) == 3628800 and f"{math.factorial(20):.1e}" == "2.4e+18" and f"{math.factorial(28):.0e}" == "3e+29"
-    for n, words, dx, dy in ((3, r"3\ \mathrm{atoms:}\ 6", 0.1, 1.1), (10, r"10\ \mathrm{atoms:}\ 3{,}628{,}800", -0.3, 1.25), (20, r"20\ \mathrm{atoms:}\ 2 \times 10^{18}", 0.6, -1.0),
-                             (28, r"\mathrm{cholesterol,}\ 28{:}\ 3 \times 10^{29}", -3.1, 0.75)):
+    for n, words, dx, dy in ((3, "3 atoms: 6", 0.1, 1.1), (10, "10 atoms: 3,628,800", -0.3, 1.25), (20, r"20 atoms: $2 \times 10^{18}$", 0.6, -1.0),
+                             (28, r"cholesterol, 28 atoms: $3 \times 10^{29}$", -3.9, 0.3)):
         p = at(n, math.factorial(n))
         q = (p[0] + dx, p[1] + dy)
-        c.segment(p, (q[0], q[1] + (0.22 if dy < 0 else -0.22)), color=LOST, width=1.0)
+        c.segment(p, (q[0] + 2.2, q[1]) if n == 28 else (q[0], q[1] + (0.22 if dy < 0 else -0.22)), color=LOST, width=1.0)
         c.circle(p, 0.11, n=24, fill="white", color=LOST, width=1.6)
-        c.label(q, words, pos="center", color=LOST)
+        c.text(q, STRUT + words, color=LOST)
 
 
 @figure("f5-11-numbers-that-spread", size=(FULL, 2.35), kind="drawing",
@@ -85,14 +85,10 @@ def spread(c):
             c.text(p, STRUT + str(numbers[j - 1]))
         c.text((x - 3.2, y + 0.85), STRUT + ("start" if not k else f"round {k}"), pos="right", gap=0, color=RAW)
     at = put(WINGS, (3.95, 4.55), 1.15)
-    for j, a in ((1, 90), (3, 270), (2, 90), (4, 270), (5, 90)):
-        c.text(beside(at[j - 1], outside(at, j, a), 0.56), STRUT + f"atom {j}" if j in (1, 3) else "", size=FINE, color=CHOSEN)
+    for j in (1, 3):
+        c.text(at[j - 1] + (0.45, 0), STRUT + f"atom {j}", pos="right", gap=0, size=FINE, color=CHOSEN)
     c.segment((6.73, 0.2), (6.73, 5.8), color="light", width=1.0)
     c.segment((0.2, 3.02), (13.26, 3.02), color="light", width=1.0)
-
-
-def outside(at, j, angle):
-    return angle
 
 
 @figure("f5-11-same-numbers-other-molecule", size=(FULL, 2.45), kind="drawing",
@@ -197,7 +193,7 @@ def check(c):
     for g, at in ((a1, p1), (a2, p2), (b1, q1), (b2, q2)):
         net(c, g, at, r=0.13, letters=False)
     ring_ = Graph("CC1CCCC(O)C1")
-    for y, start, way, methyl, oxygen in ((5.05, 150, -1, 150, 30), (1.95, 330, -1, 330, 210)):
+    for y, start, way, methyl, oxygen in ((5.6, 150, -1, 150, 270), (1.7, 330, -1, 330, 90)):
         hexa = ring(6, (xs[2], y), 0.78, start=start, way=way)
         at = [beside(hexa[0], methyl, 0.8), *hexa[:5], beside(hexa[4], oxygen, 0.8), hexa[5]]
         bare(c, ring_, at)

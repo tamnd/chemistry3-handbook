@@ -11,7 +11,7 @@ import numpy as np
 from _f5_11 import BAD, CHOSEN, FINE, GOOD, LOST, RAW, STRUT, Graph, link, net, page, ring, tint
 
 from chb.figlib import FULL, figure, molecules
-from chb.figlib import molecules as mo
+from chb.molecule import solid
 
 ROUND = molecules.structure("structures/cholesterol.yaml")
 CAGE = molecules.structure("structures/adamantane.yaml")
@@ -19,7 +19,7 @@ CAGE = molecules.structure("structures/adamantane.yaml")
 
 def heavy(mol):
     """The atoms besides hydrogen in space, and their bonds from 0."""
-    full, places = mo.solid(mol)
+    full, places = solid(mol)
     keep = [i for i, a in enumerate(full.atoms) if a.symbol != "H"]
     new = {i: k for k, i in enumerate(keep)}
     return np.asarray(places, float)[keep], [(new[b.a], new[b.b]) for b in full.bonds if b.a in new and b.b in new], [full.atoms[i].symbol for i in keep]
@@ -101,7 +101,7 @@ def counts(c):
     side = q[near[top][0]] - up * (q[near[top][0]] @ up)
     side /= np.linalg.norm(side)
     q = np.stack([q @ side, q @ up, q @ np.cross(side, up)], axis=1)
-    q = see(q, 22, 12)
+    q = see(q, 22, 21)
     cage(c, q, bonds, np.array([2.75, 3.5]), 1.05, 0.2)
     c.text((2.75, 0.95), STRUT + "10 atoms, 12 bonds")
     for k, lit in enumerate(six):

@@ -74,8 +74,8 @@ def twice(c):
 @figure("f5-11-check-table", size=(0.8 * FULL, 1.75), kind="drawing",
         alt="A table of neighbours. Atom 1, a carbon, has the neighbour 2. Atom 2, a carbon, has 1, 3 with the sign of a double bond, and 4. Atom 3, an oxygen, has 2 with the sign of a double bond. Atom 4, an oxygen, has 2.")
 def check(c):
-    w = 0.8 * FULL
-    page(c, w, 1.75)
+    w = 2.54 * 0.8 * FULL
+    page(c, 0.8 * FULL, 1.75)
     g = Graph("CC(=O)O")
     table.Table(c, [[str(k), s, entries(g, k)] for k, s in enumerate(g.atoms, 1)], head=["atom", "symbol", "neighbours"], widths=[1.8, 1.9, 3.2], height=0.75, at=(w / 2 - 3.45, 4.1))
     assert g.formula() == "C2H4O2" and entries(g, 2) == "1, =3, 4"

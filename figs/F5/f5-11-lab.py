@@ -75,7 +75,7 @@ def lab_strings(c):
         disc(c, p, k, "C")
     for y in (3.9, 3.0):
         c.path([(9.3, y), (9.9, y + 0.22), (10.7, y - 0.2), (11.4, y + 0.05)], color=STRING, width=2.2, smooth=True)
-    c.text((10.35, 4.75), STRUT + "two strings beside it")
+    c.text((10.35, 4.75), STRUT + "two strings lie beside it")
     c.label((10.35, 2.0), r"8 - 7 + 1 = 2", pos="center")
     c.text((6.73, 0.33), STRUT + "7 circles hang together on 6 strings")
 
@@ -134,8 +134,8 @@ def summary(c):
     g = Graph(MENTHOL)
     c.text((4.75, 5.5), STRUT + "11 atoms")
     c.text((8.7, 5.5), STRUT + "11 bonds")
-    c.text((4.75, 4.98), tt("1 C, 2 C, 3 C, ..."), size=FINE)
-    c.text((8.7, 4.98), tt("1-2, 2-3, 2-4, ..."), size=FINE)
+    c.text((4.75, 4.98), tt("1 C, 2 C, ..."), size=FINE)
+    c.text((8.7, 4.98), tt("1-2, 2-3, ..."), size=FINE)
     c.text((6.73, 4.52), STRUT + "two lists, and no shape", size=FINE, color=RAW)
     assert (len(g.atoms), len(g.bonds), g.formula(), len(g.rings())) == (11, 11, "C10H20O", 1)
     cards = (("Who are my neighbours?", "4 C: 2, 5, 10", "Section 1", CHOSEN), ("Which formula?", r"$\mathrm{C_{10}H_{20}O}$", "Section 3", GOOD), ("How many rings?", "$11 - 11 + 1 = 1$", "Section 4", LOST),

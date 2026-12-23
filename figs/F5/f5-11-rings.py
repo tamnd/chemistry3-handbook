@@ -25,7 +25,7 @@ def walk(g, k=1, seen=None):
 
 
 @figure("f5-11-walk-over-all-atoms", size=(FULL, 2.3), kind="drawing",
-        alt="Naphthalene as ten numbered carbon discs with eleven bonds. Nine bonds are thick and blue and have small arrows in the direction of the walk. Two bonds are orange and broken. The key says: nine led to a new atom, two "
+        alt="Naphthalene as ten numbered carbon discs with eleven bonds. Nine bonds are thick and blue, and the walk goes over them from 1 to 10. Two bonds are orange and broken. The key says: nine led to a new atom, two "
             "lead to an atom that has a mark.")
 def over_all(c):
     page(c, FULL, 2.3)

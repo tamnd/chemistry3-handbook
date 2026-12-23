@@ -1,6 +1,6 @@
 """F5, Chapter 11, the opening and the first figure: a line of letters, its rings, caffeine three times, ethanol three times."""
 
-from _f5_11 import CAFFEINE, CHOLESTEROL, CHOSEN, FINE, RAW, STRUT, Graph, card, layout, lines, net, page, pairs, put, tags, tint, tt
+from _f5_11 import CAFFEINE, CHOLESTEROL, FINE, RAW, STRUT, Graph, card, layout, net, page, pairs, put, tags, tt
 
 from chb.figlib import FULL, figure, models, molecules, style, table
 from chb.figlib import chem as ch
@@ -20,9 +20,7 @@ def opening(c):
     pitch = 13.0 / 47
     for k, ch_ in enumerate(CHOLESTEROL):
         c.text((0.23 + (k + 0.5) * pitch, 6.22), tt(ch_))
-    d = molecules.skeletal(c, ROUND, (3.0, 3.0), bond=0.95)
-    x0, y0, x1, y1 = d.box
-    print("box", d.box)
+    molecules.skeletal(c, ROUND, (9.26, 0.96), bond=0.95)
 
 
 @figure("f5-11-three-views-caffeine", size=(FULL, 2.95), panels=3, kind="three-views",
@@ -47,9 +45,9 @@ def three_views(see, do, symbols):
     symbols.text((0.75, 5.4), STRUT + "atoms")
     symbols.text((2.95, 5.4), STRUT + "bonds")
     for k, s in enumerate(g.atoms):
-        symbols.text((0.4 + 0.75 * (k // 7), 4.85 - 0.5 * (k % 7)), tt(f"{k + 1:2d} {s}"), size=FINE)
+        symbols.text((0.45 + 0.7 * (k // 7), 4.85 - 0.5 * (k % 7)), tt(f"{k + 1:2d} {s}"), size=FINE)
     for k, (a, b) in enumerate(pairs(g)):
-        symbols.text((2.05 + 0.92 * (k // 5), 4.85 - 0.5 * (k % 5)), tt(f"{a},{b}"), size=FINE)
+        symbols.text((1.98 + 0.78 * (k // 5), 4.85 - 0.5 * (k % 5)), tt(f"{a},{b}"), size=FINE)
     assert g.formula() == "C8H10N4O2"
     symbols.label((2.18, 0.6), r"\mathrm{C_8H_{10}N_4O_2}", pos="center")
 
@@ -70,5 +68,3 @@ def three_times(c):
         c.arrow((x - 0.3, 2.3), (x + 0.3, 2.3), color="muted", width=1.6)
     assert [g.near(k) for k in (1, 2, 3)] == [[2], [1, 3], [2]]
 
-
-__all__ = ["CHOSEN", "lines", "tint"]

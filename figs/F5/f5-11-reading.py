@@ -60,24 +60,24 @@ def branch(c):
 
 
 @figure("f5-11-digit-waits", size=(FULL, 2.5), kind="drawing",
-        alt="Two states of menthol. Left, after eight signs: four atoms, and in the place for the digit 1 stands atom 4. Right, after the second 1: ten atoms, the place is empty again, and a green bond from "
+        alt="Two states of menthol. Left, after seven signs: four atoms, and in the place for the digit 1 stands atom 4. Right, after the second 1: ten atoms, the place is empty again, and a green bond from "
             "atom 10 to atom 4 closes a ring with six corners.")
 def waits(c):
     page(c, FULL, 2.5)
     g = PEPPERMINT
-    for x, n, atoms, words in ((3.2, 7, 4, "the first 1: atom 4 waits"), (10.1, 15, 10, "the second 1: a bond from 10 to 4")):
+    for x, n, atoms, words in ((3.2, 7, 4, "the first 1: atom 4 waits"), (10.1, 16, 10, "the second 1: a bond from 10 to 4")):
         step = after(g, n)
         assert step[0] == "1" and step[2] == atoms
         at = put(PLACES, (x - 0.3, 2.95), 0.92)
         end = g.steps[n][1]
         marks = {i: tint(CHOSEN, 0.8) for i in range(end)} | {i: tint(GOOD, 0.55) for i in range(end) if g.line[i] == "1"}
         strip(c, x - 3.0, 5.7, g.line, w=0.36, h=0.5, fills=marks)
-        closed = {step[3] - 1: GOOD} if n == 15 else {}
-        net(c, g, at, r=0.23, atoms=atoms, bonds=step[3], colours=closed, widths={k: 3.4 for k in closed}, inks={step[4]: CHOSEN} | ({4: GOOD} if n == 15 else {}),
+        closed = {step[3] - 1: GOOD} if n == 16 else {}
+        net(c, g, at, r=0.23, atoms=atoms, bonds=step[3], colours=closed, widths={k: 3.4 for k in closed}, inks={step[4]: CHOSEN} | ({4: GOOD} if n == 16 else {}),
             fills={step[4]: tint(CHOSEN, 0.8)}, numbers=tags(g, at))
         cloak(c, x + 0.65, 4.75, step[6])
         c.text((x, 0.35), STRUT + words, color=GOOD)
-    assert g.bonds[after(g, 15)[3] - 1][:2] == (4, 10)
+    assert g.bonds[after(g, 16)[3] - 1][:2] == (4, 10)
     c.segment((6.73, 0.3), (6.73, 6.1), color="light", width=1.0)
 
 
@@ -139,16 +139,14 @@ def alcohol(line, corners, methyl, oxygen, at, r=0.92, start=90.0):
     places = []
     k = 0
     for j, s in enumerate(g.atoms, 1):
-        if j == 1:
-            places.append(None)
-        elif s == "O":
+        if j == 1 or s == "O":
             places.append(None)
         else:
             places.append(p[k])
             k += 1
     assert k == corners
     for j, angle in ((1, methyl), (g.atoms.index("O") + 1, oxygen)):
-        places[j - 1] = beside(places[g.near(j)[0] - 1], angle, 0.95)
+        places[j - 1] = beside(places[g.near(j)[0] - 1], angle, 0.8)
     return g, places
 
 
@@ -157,10 +155,10 @@ def alcohol(line, corners, methyl, oxygen, at, r=0.92, start=90.0):
             "the groups. D: four corners, the groups at corners across from each other.")
 def check(c):
     page(c, FULL, 1.75)
-    kinds = (("A", "CC1CCCC1O", 5, 162, 54, 162), ("B", "CC1CCCC(O)C1", 6, 150, 30, 150), ("C", "CC1CCC(O)C1", 5, 198, -18, 198), ("D", "CC1CC(O)C1", 4, 180, 0, 180))
+    kinds = (("A", "CC1CCCC1O", 5, 18, 90, 18), ("B", "CC1CCCC(O)C1", 6, -30, 90, -30), ("C", "CC1CCC(O)C1", 5, 198, -18, 198), ("D", "CC1CC(O)C1", 4, 180, 0, 180))
     for k, (name, line, corners, methyl, oxygen, start) in enumerate(kinds):
         x = 1.75 + 3.35 * k
-        g, at = alcohol(line, corners, methyl, oxygen, (x - 0.1, 2.35), start=start)
+        g, at = alcohol(line, corners, methyl, oxygen, (x - 0.1, 2.2), start=start)
         bare(c, g, at)
         c.text((x - 0.1, 0.4), STRUT + name)
         assert len(g.rings()) == 1
