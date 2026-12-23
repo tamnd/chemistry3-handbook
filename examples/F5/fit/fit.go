@@ -64,7 +64,7 @@ func allSlopes(f Model, p, x []float64) map[int][]float64 {
 }
 
 // region share
-// Share says how often the list a must be taken to come as close to the list r as it can.
+// Share says how often to take the list a to come as close to the list r as it can.
 func Share(a, r []float64) float64 {
 	above, below := 0.0, 0.0
 	for i := range a {
@@ -79,7 +79,7 @@ func Share(a, r []float64) float64 {
 
 // endregion
 
-// region own
+// region without
 // without takes out of the list a all that the list b can do as well.
 func without(a, b []float64) []float64 {
 	n := Share(b, a)
@@ -89,6 +89,8 @@ func without(a, b []float64) []float64 {
 	}
 	return rest
 }
+
+// endregion
 
 // own gives the slopes of the number j, without all that the other numbers can do as well.
 func own(all map[int][]float64, j int) []float64 {
@@ -107,10 +109,8 @@ func own(all map[int][]float64, j int) []float64 {
 	return mine
 }
 
-// endregion
-
 // region step
-// Step gives the next step of each number, from the slopes of all numbers and from the misses r.
+// Step gives the next step of each number, from all slopes and from the misses r.
 func Step(all map[int][]float64, r []float64) []float64 {
 	d := []float64{}
 	for j := range len(all) {

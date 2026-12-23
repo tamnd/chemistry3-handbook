@@ -1,0 +1,7 @@
+title: "Fitting"
+budget: 44
+concepts: [nonlinear-fit, starting-values, false-minimum, overfitting, bootstrap]
+figures: []
+sims: []
+data: [P2/daniels-johnston-1921, P4/frere-enzyme]
+sources: [anscombe1973, daniels1921, frere2023, nhsburns2026, poisoncontrolbattery2026, spiess2010]

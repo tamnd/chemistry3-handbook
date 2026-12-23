@@ -35,7 +35,7 @@ func columns(name string, names ...string) ([][]float64, error) {
 }
 
 // region left
-// left gives what is left of a start s0 (µmol/L) after t seconds, when k is K_M and v is V.
+// left gives what is left of a start s0 (µmol/L) after t seconds. k is K_M and v is V.
 // It solves s0 - s + k ln(s0/s) = v t with Newton's method.
 func left(s0, k, v, t float64) float64 {
 	s := s0 * math.Exp(-v*t/k)

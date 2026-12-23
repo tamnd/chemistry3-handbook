@@ -84,13 +84,13 @@ func main() {
 		walkBoth(t, y, 1, k)
 	}
 	fmt.Println("the careful walk")
-	for _, k := range []float64{0.3, 3, 6, 20, 300} {
+	for _, k := range []float64{0.3, 3, 6, 20, 300, 5000} {
 		best, err := fit.Fit(fading, t, y, []float64{1, k})
 		if err != nil {
 			fmt.Println(err)
 			continue
 		}
-		fmt.Printf("from %3.4g  steps %d  height %.4f  k %.4f ± %.2g\n",
+		fmt.Printf("from %4.4g  steps %d  height %.4f  k %.4f ± %.2g\n",
 			k, best.Steps, best.P[0], best.P[1], best.U[1])
 	}
 }

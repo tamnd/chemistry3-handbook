@@ -19,7 +19,7 @@ func Dice(seed int) func(n int) int {
 // endregion
 
 // region draw
-// Draw takes n times one of the numbers 0 to n-1 out of a bag, and puts it back each time.
+// Draw takes n times one of the numbers 0 to n-1 from a bag, and puts it back each time.
 func Draw(n int, die func(n int) int) []int {
 	drawn := []int{}
 	for range n {
@@ -57,7 +57,7 @@ func Line(x, y []float64) (float64, float64, float64, error) {
 }
 
 // region rsquare
-// RSquare says which part of the scatter of y a model takes away. S is what the model leaves.
+// RSquare says which part of the scatter of y a model takes away. It leaves the sum s.
 func RSquare(y []float64, s float64) float64 {
 	_, scatter := Scatter(y)
 	return 1 - s/(scatter*scatter*float64(len(y)-1))
