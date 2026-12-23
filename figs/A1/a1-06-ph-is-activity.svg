@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure a1-06-ph-is-activity from figs/A1/a1-06-ph-is-activity.py, function two; fig:act-ph -->
-<metadata id="m3-figure">{"name": "a1-06-ph-is-activity", "source": "figs/A1/a1-06-ph-is-activity.py", "function": "two", "labels": ["fig:act-ph"], "sha256": "82ce6b650d62e098b4f696b3b462ad662cc928cbfcc0b52135e00cc0a2475465", "kind": "drawing", "alt": "A flask with a meter that reads pH 5.08. How eager are the hydronium ions? The activity is 8.3 times ten to the minus 6. How many are there? The concentration is 1.06 times ten to the minus 5 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-ph-is-activity", "source": "figs/A1/a1-06-ph-is-activity.py", "function": "two", "labels": ["fig:act-ph"], "sha256": "b4f9a80217f21440e14869d0abe1487bfec1bd6765100d83e1b41c0d0dfcbe46", "kind": "drawing", "alt": "A flask with a meter that reads pH 5.08. How eager are the hydronium ions? The activity is 8.3 times ten to the minus 6. How many are there? The concentration is 1.06 times ten to the minus 5 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

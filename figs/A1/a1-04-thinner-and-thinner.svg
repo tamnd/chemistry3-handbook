@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="168.99pt" viewBox="0 0 378.1 168.99">
 <!-- figure a1-04-thinner-and-thinner from figs/A1/a1-04-thinner-and-thinner.py, function thin; fig:spc-thinner -->
-<metadata id="m3-figure">{"name": "a1-04-thinner-and-thinner", "source": "figs/A1/a1-04-thinner-and-thinner.py", "function": "thin", "labels": ["fig:spc-thinner"], "sha256": "1e583c0a5c7e940d27d5719c9992421ad1b189557a3b10c82844895e879f7535", "kind": "graph", "alt": "Four rows on a pH scale from 1 to 8, with a line at 7. At 10^-2 mol/L the strong acid stands at 2.00 and the weak one at 3.39. At 10^-4: 4.00 and 4.47. At 10^-6: 6.00 and 6.02. At 10^-8 both stand at 6.98."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-thinner-and-thinner", "source": "figs/A1/a1-04-thinner-and-thinner.py", "function": "thin", "labels": ["fig:spc-thinner"], "sha256": "951490c93d0656b2af1f0de529c883e5ea2b01de5ae9a1cefbb70c1c9d14753e", "kind": "graph", "alt": "Four rows on a pH scale from 1 to 8, with a line at 7. At 10^-2 mol/L the strong acid stands at 2.00 and the weak one at 3.39. At 10^-4: 4.00 and 4.47. At 10^-6: 6.00 and 6.02. At 10^-8 both stand at 6.98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

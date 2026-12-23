@@ -1,0 +1,47 @@
+# F5, chapter 4. One curve, 0.2217 exp(-0.01628 t) from 5 s to 60 s, and a window for the absorbance whose two ends the reader moves. The curve does not change.
+# The still picture is figs/F5/f5-04-place.py (f5-04-stretch-the-window).
+inputs:
+  - key: lo
+    label: {en: "Lower end of the axis", vi: "Đầu dưới của trục"}
+    min: 0
+    max: 0.08
+    step: 0.02
+    start: 0
+  - key: hi
+    label: {en: "Upper end of the axis", vi: "Đầu trên của trục"}
+    min: 0.25
+    max: 1
+    step: 0.05
+    start: 0.25
+readout:
+  - key: fall
+    label: {en: "The absorbance falls by", vi: "Độ hấp thụ giảm"}
+    unit: "%"
+    digits: 1
+  - key: share
+    label: {en: "The curve falls over this part of the height", vi: "Đường cong hạ xuống trên phần chiều cao"}
+    unit: "%"
+    digits: 1
+say:
+  flat:
+    en: "Now it looks as if almost nothing happened. The first number says that the absorbance still falls by {fall} %."
+    vi: "Giờ trông như gần như không có gì xảy ra. Số thứ nhất cho biết độ hấp thụ vẫn giảm {fall} %."
+  middle:
+    en: "The fall takes about half of the height. The eye sees a curve, and both ends can be read."
+    vi: "Phần hạ xuống chiếm khoảng một nửa chiều cao. Mắt nhìn thấy đường cong, và đọc được cả hai đầu."
+  steep:
+    en: "Now the curve drops steeply. The dye does not fade faster than before. Only the window is smaller."
+    vi: "Giờ đường cong dốc hẳn. Thuốc nhuộm không phai nhanh hơn trước. Chỉ có khung nhìn hẹp lại."
+checks:
+  - in: {lo: 0, hi: 0.25}
+    out: {fall: 59.15558117144, share: 48.35816792693, say: middle}
+  - in: {lo: 0.08, hi: 0.25}
+    out: {fall: 59.15558117144, share: 71.11495283372, say: steep}
+  - in: {lo: 0, hi: 1.0}
+    out: {fall: 59.15558117144, share: 12.08954198173, say: flat}
+  - in: {lo: 0.04, hi: 0.5}
+    out: {fall: 59.15558117144, share: 26.28161300377, say: flat}
+  - in: {lo: 0.02, hi: 0.3}
+    out: {fall: 59.15558117144, share: 43.17693564904, say: middle}
+  - in: {lo: 0.08, hi: 1.0}
+    out: {fall: 59.15558117144, share: 13.14080650188, say: flat}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-05-check-how-many-cliffs from figs/A1/a1-05-check-how-many-cliffs.py, function cliffs; fig:abt-check-cliffs -->
-<metadata id="m3-figure">{"name": "a1-05-check-how-many-cliffs", "source": "figs/A1/a1-05-check-how-many-cliffs.py", "function": "cliffs", "labels": ["fig:abt-check-cliffs"], "sha256": "75b9ca336b4935b201f66d00c3a91d6a0d604cc14a4e6137ccabe3b6b67c31ec", "kind": "graph", "alt": "Three small graphs, A, B and C, from 0 to 75 mL. A begins at pH 3.7 and has a low step at 25 mL. B begins at pH 1.5 and has a step at 25 mL and one at 50 mL. C begins at pH 2 and has one cliff, at 50 mL."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-how-many-cliffs", "source": "figs/A1/a1-05-check-how-many-cliffs.py", "function": "cliffs", "labels": ["fig:abt-check-cliffs"], "sha256": "03ff8325b421aab6ec104337741230421b9edd76e230a698881bc8eaf60163f3", "kind": "graph", "alt": "Three small graphs, A, B and C, from 0 to 75 mL. A begins at pH 3.7 and has a low step at 25 mL. B begins at pH 1.5 and has a step at 25 mL and one at 50 mL. C begins at pH 2 and has one cliff, at 50 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,17 @@
+id: 1-pyridin-2-yl-ethanone
+name: "1-(pyridin-2-yl)ethanone"
+formula: C7H7NO
+charge: 0
+smiles: "CC(=O)c1ccccn1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.722, -0.866]
+    - [1.222, 0]
+    - [1.722, 0.866]
+    - [0.222, 0]
+    - [-0.278, 0.866]
+    - [-1.278, 0.866]
+    - [-1.778, 0]
+    - [-1.278, -0.866]
+    - [-0.278, -0.866]
