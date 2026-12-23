@@ -25,7 +25,7 @@ Four guests at the surface. Oxygen comes from above, and the other three come fr
 
 The oxygen explains why the skin lies on top and not at the bottom. At the surface the air is near. It also explains why the skin comes slowly. In the laboratory it needed about an hour until it became no stronger.
 
-What the skin consists of is known only in part: mostly large brown molecules, with islands of calcium carbonate, the stuff of limestone [@giacomin2023].
+What the skin consists of is known only in part: mostly large brown molecules, with islands of calcium carbonate, the substance of limestone [@giacomin2023].
 
 ## How thin is it? {#sec:tea-thin}
 
@@ -34,7 +34,7 @@ The researchers measured the skin with light and found about 20 nanometres after
 ::: estimate est:tea-skin (The mass of a skin)
 A cup is 8 cm wide, so its surface is $3.14 \times \qty{4}{cm} \times \qty{4}{cm} = \qty{50}{cm^2}$. The skin is $\qty{20}{nm} = \qty{2.0e-6}{cm}$ thick:
 $$ \qty{50}{cm^2} \times \qty{2.0e-6}{cm} = \qty{1.0e-4}{cm^3}. $$
-A cubic centimetre of such stuff weighs somewhere between one and two grams. So the whole skin weighs between a tenth and a fifth of a milligram. That is less than a grain of table salt with an edge of half a millimetre, which weighs 0.27 mg.
+A cubic centimetre of such a film weighs somewhere between one and two grams. So the whole skin weighs between a tenth and a fifth of a milligram. That is less than a grain of table salt with an edge of half a millimetre, which weighs 0.27 mg.
 :::
 
 Four thousand such skins on top of each other are as thick as a hair. And you can see it. It is the shine that you see, light that comes back from a smooth and stiff surface with cracks in it.

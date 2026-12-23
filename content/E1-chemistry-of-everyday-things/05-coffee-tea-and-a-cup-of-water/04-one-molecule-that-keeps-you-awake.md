@@ -12,13 +12,13 @@ It is ten in the morning, and an office is quiet. Then the coffee machine hums. 
 Caffeine and theobromine. The marked methyl group is the whole difference. Each corner without a letter is a carbon atom.
 :::
 
-The molecule on the right is theobromine. It has one methyl group less, and it is the one that chocolate has most of. Your liver makes the same change: it cuts one methyl group off caffeine, and with it the caffeine is no caffeine any more. In most cases it takes another of the three groups than the one in the figure, and in about one case of eight it makes theobromine [@wikipediacaffeine2026].
+The molecule on the right is theobromine. It has one methyl group less, and it is the one that chocolate has most of. Your liver makes the same change: it cuts one methyl group off caffeine, and with it the caffeine is no caffeine any more. In most cases it takes another of the three groups than the one in the figure, and in about one case of eight it makes theobromine [@wikipediacaffeine2026]. @fig:tea-caffeine-hand has caffeine as a model.
 
 ::: figure fig:tea-caffeine-hand {fig=e1-05-caffeine-in-your-hand width=1 interactive=caffeine-models}
 The same molecule as a model, seen from the front and from the edge. Only hydrogen atoms of the methyl groups stand out of the plane. On the website you can turn it.
 :::
 
-Turn the page in your thoughts and look at the molecule from its edge (@fig:tea-caffeine-hand). It is flat like a coin. Remember this for a moment, because the next molecule is flat in the same way.
+From its edge the molecule is flat like a coin. Remember this for a moment, because the next molecule is flat in the same way.
 
 ## The place of another one {#sec:tea-place}
 
@@ -43,7 +43,7 @@ Caffeine in seven servings, in milligrams, from the page of the European Food Sa
 ::: example ex:tea-a-day (One day in milligrams)
 Somebody drinks two cups of filter coffee of 200 mL and one cup of black tea, and eats 50 g of plain chocolate in the evening.
 
-**What is the sum?** $2 \times 90 + 50 + 25 = \qty{255}{mg}$.
+**What is the sum?** $2 \times \qty{90}{mg} + \qty{50}{mg} + \qty{25}{mg} = \qty{255}{mg}$.
 
 **How sure is it?** The table gives usual contents. The next example shows how far a real cup can be from the usual one.
 :::
@@ -72,7 +72,7 @@ A cup of 237 mL with and without caffeine, from the page of the FDA [@fdacaffein
 
 How much is too much? This book does not answer the question for you. It shows who has answered it, for whom, and when.
 
-EFSA gave an opinion in May 2015. For healthy adults who are not pregnant it found no safety concern in up to 400 mg on one day, spread over the day, and up to 200 mg at one time. It also says that 100 mg close to bedtime can disturb the sleep of some adults. For other people it has other lines (@fig:tea-others). The opinion does not cover people with a disease or people who take medicines [@efsacaffeine2015].
+EFSA gave an opinion in May 2015. For healthy adults who are not pregnant it found no safety concern in up to 400 mg on one day, spread over the day, and up to 200 mg at one time. It also says that 100 mg close to bedtime can disturb the sleep of some adults. @fig:tea-four-hundred shows what the larger number means in cups. For other people EFSA has other lines (@fig:tea-others). The opinion does not cover people with a disease or people who take medicines [@efsacaffeine2015].
 
 ::: figure fig:tea-four-hundred {fig=e1-05-four-hundred width=1}
 What 400 mg are, with the contents of the EFSA page. The number is from the opinion of 2015 for healthy adults who are not pregnant. It is not a goal, and it is not a line for children.
@@ -91,7 +91,7 @@ One more line, and it is a warning. Pure caffeine as a powder is not for a home.
 ::: example ex:tea-label (Who must warn?)
 In the European Union a drink with more than 150 mg of caffeine in a litre must have a line beside its name: "High caffeine content. Not recommended for children or pregnant or breast-feeding women", and after it the caffeine in mg for 100 mL. Drinks made from coffee or tea are free of this rule when the word coffee or tea is in the name [@euregulation1169].
 
-**A can says 32 mg in 100 mL. Must it warn?** That is 320 mg in a litre, more than twice the limit. Yes.
+**The can in @fig:tea-can says 32 mg in 100 mL. Must it warn?** That is 320 mg in a litre, more than twice the limit. Yes.
 
 **What about filter coffee?** 90 mg in 200 mL are 450 mg in a litre. This is more than the can has, and no cup in a café warns you.
 :::

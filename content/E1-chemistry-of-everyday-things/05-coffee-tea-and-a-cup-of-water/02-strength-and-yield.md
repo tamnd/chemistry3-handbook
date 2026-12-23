@@ -60,9 +60,9 @@ Is it true that more powder leaves the yield where it was? In a laboratory in Ca
 The same coffee with little and with much water. The strength falls, and the yield stays near 20 percent. Computed from the strengths in [@liang2021].
 :::
 
-All of the powders gave about a fifth of their mass, 20.7 percent on average. The authors explain it with a picture that you know from a wet towel: what is dissolved sits partly in the water and partly on the walls of the rooms, and it goes to and fro. At the end as much sits down in each second as goes off.
+All of the powders gave about a fifth of their mass, 20.7 percent on average. The authors explain it like this. What can dissolve is partly in the water and partly on the walls of the rooms, and it goes to and fro. At the end as much sits down in each second as goes off.
 
-On the website you can turn the two knobs yourself.
+On the website you can turn the two knobs yourself (@fig:tea-planner).
 
 ::: figure fig:tea-planner {fig=e1-05-brew-planner width=1 interactive=brew-planner}
 A pot of coffee on its powder, after a long wait. More coffee, or less water, moves the strength along the curve. The yield stays at 20.7 percent [@liang2021].
