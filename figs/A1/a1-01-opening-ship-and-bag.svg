@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.65pt" height="147.67pt" viewBox="0 0 370.65 147.67">
 <!-- figure a1-01-opening-ship-and-bag from figs/A1/a1-01-opening-ship-and-bag.py, function opening; fig:qst-opening -->
-<metadata id="m3-figure">{"name": "a1-01-opening-ship-and-bag", "source": "figs/A1/a1-01-opening-ship-and-bag.py", "function": "opening", "labels": ["fig:qst-opening"], "sha256": "9407a7dc4ebb71960a8dc712db50316503a3b03a3e8f04a7a8175e4fe1efb5b4", "kind": "drawing", "alt": "Four things from left to right. A cargo ship full of yellow maize, 25,000 tonnes. A truck, 25 tonnes. A bag, 5 kilograms. A small heap of meal on a dish, 50 grams. Between them stand the factors 1,000, 5,000 and 100."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-opening-ship-and-bag", "source": "figs/A1/a1-01-opening-ship-and-bag.py", "function": "opening", "labels": ["fig:qst-opening"], "sha256": "44b26ab9f214618609fbadc6829303f7c3a709d2da0fe210e8e6cb3f4e8ed66a", "kind": "drawing", "alt": "Four things from left to right. A cargo ship full of yellow maize, 25,000 tonnes. A truck, 25 tonnes. A bag, 5 kilograms. A small heap of meal on a dish, 50 grams. Between them stand the factors 1000, 5000 and 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -71,12 +71,9 @@
 <path d="M 0.94 1.8 L 4.27 -6.45 C 4.19 -6.53 3.86 -6.53 3.78 -6.45 L 0.45 1.8 C 0.53 1.88 0.84 1.88 0.94 1.8 Z M 0.94 1.8 "/>
 </g>
 <g id="glyph-1-2">
-<path d="M 0.94 -0.84 C 0.66 -0.84 0.45 -0.66 0.45 -0.41 C 0.45 -0.14 0.69 -0.05 0.84 -0.02 C 1.02 0 1.17 0.05 1.17 0.27 C 1.17 0.45 0.84 0.86 0.39 0.97 C 0.39 1.06 0.41 1.12 0.47 1.19 C 1 1.09 1.52 0.66 1.52 0.03 C 1.52 -0.5 1.3 -0.84 0.94 -0.84 Z M 0.94 -0.84 "/>
-</g>
-<g id="glyph-1-3">
 <path d="M 2.05 0.09 C 2.73 0.09 3.78 -0.61 3.78 -2.72 C 3.78 -3.59 3.56 -4.36 3.17 -4.88 C 2.94 -5.19 2.56 -5.47 2.08 -5.47 C 1.19 -5.47 0.34 -4.41 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.14 -0.28 C 1.39 -0.03 1.69 0.09 2.05 0.09 Z M 2.08 -5.14 C 2.23 -5.14 2.38 -5.09 2.48 -5 C 2.75 -4.77 3 -4.08 3 -2.89 C 3 -2.06 2.97 -1.5 2.84 -1.03 C 2.66 -0.3 2.22 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.53 C 1.12 -4.73 1.67 -5.14 2.08 -5.14 Z M 2.08 -5.14 "/>
 </g>
-<g id="glyph-1-4">
+<g id="glyph-1-3">
 <path d="M 2.86 -1.69 C 2.86 -0.84 2.41 -0.22 1.88 -0.22 C 1.53 -0.22 1.42 -0.44 1.28 -0.62 C 1.16 -0.77 1.02 -0.91 0.83 -0.91 C 0.66 -0.91 0.48 -0.75 0.48 -0.58 C 0.48 -0.2 1.25 0.09 1.75 0.09 C 2.86 0.09 3.66 -0.72 3.66 -1.86 C 3.66 -2.72 3.05 -3.5 2.05 -3.5 C 1.67 -3.5 1.33 -3.42 1.17 -3.36 L 1.36 -4.86 C 1.69 -4.81 1.97 -4.77 2.41 -4.77 C 2.67 -4.77 2.97 -4.8 3.34 -4.83 L 3.48 -5.44 L 3.42 -5.47 C 2.91 -5.42 2.42 -5.38 1.95 -5.38 C 1.62 -5.38 1.3 -5.39 0.98 -5.42 L 0.69 -2.84 C 1.16 -3.02 1.5 -3.05 1.81 -3.05 C 2.41 -3.05 2.86 -2.67 2.86 -1.69 Z M 2.86 -1.69 "/>
 </g>
 </g>
@@ -224,28 +221,26 @@
 <use xlink:href="#glyph-0-14" x="359.349" y="140.583"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="133.985" y="118.771"/>
-<use xlink:href="#glyph-1-1" x="138.145" y="118.771"/>
-<use xlink:href="#glyph-1-0" x="142.842" y="118.771"/>
-<use xlink:href="#glyph-1-2" x="147.002" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="148.97" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="153.13" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="157.29" y="118.771"/>
+<use xlink:href="#glyph-1-0" x="134.969" y="118.771"/>
+<use xlink:href="#glyph-1-1" x="139.129" y="118.771"/>
+<use xlink:href="#glyph-1-0" x="143.826" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="147.986" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="152.146" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="156.306" y="118.771"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-0" x="227.462" y="118.771"/>
-<use xlink:href="#glyph-1-1" x="231.622" y="118.771"/>
-<use xlink:href="#glyph-1-4" x="236.319" y="118.771"/>
-<use xlink:href="#glyph-1-2" x="240.479" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="242.447" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="246.607" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="250.767" y="118.771"/>
+<use xlink:href="#glyph-1-0" x="228.446" y="118.771"/>
+<use xlink:href="#glyph-1-1" x="232.606" y="118.771"/>
+<use xlink:href="#glyph-1-3" x="237.303" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="241.463" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="245.623" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="249.783" y="118.771"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-0" x="298.265" y="118.771"/>
 <use xlink:href="#glyph-1-1" x="302.425" y="118.771"/>
 <use xlink:href="#glyph-1-0" x="307.122" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="311.282" y="118.771"/>
-<use xlink:href="#glyph-1-3" x="315.442" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="311.282" y="118.771"/>
+<use xlink:href="#glyph-1-2" x="315.442" y="118.771"/>
 </g>
 </svg>

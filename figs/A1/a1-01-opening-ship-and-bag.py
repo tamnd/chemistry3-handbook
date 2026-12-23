@@ -13,7 +13,7 @@ assert STEPS == [1000, 5000, 100] and round(GRAMS[0] / GRAMS[-1]) == 500_000_000
 
 @figure("a1-01-opening-ship-and-bag", size=(FULL, 2.1), aspect="auto", kind="drawing",
         alt="Four things from left to right. A cargo ship full of yellow maize, 25,000 tonnes. A truck, 25 tonnes. A bag, 5 kilograms. A small heap "
-            "of meal on a dish, 50 grams. Between them stand the factors 1,000, 5,000 and 100.")
+            "of meal on a dish, 50 grams. Between them stand the factors 1000, 5000 and 100.")
 def opening(c):
     page(c, FULL, 2.1)
     sea = 1.75
@@ -47,4 +47,4 @@ def opening(c):
         c.text((x, 0.24), STRUT + name, color="mutedtext")
     for a, b, k in zip((4.0, 8.05, 10.75), (6.7, 9.55, 11.85), STEPS, strict=True):
         c.arrow((a, 0.72), (b, 0.72), color="muted", width=0.8)
-        c.text(((a + b) / 2, 0.76), f"$1/{k:,}$".replace(",", "{,}"), pos="above", color="mutedtext")
+        c.text(((a + b) / 2, 0.76), f"$1/{k}$", pos="above", color="mutedtext")

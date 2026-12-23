@@ -20,7 +20,7 @@ assert DOTS == [400, 3600, 39600]
 
 
 @figure("a1-01-scatter-against-count", size=(FULL, 2.75), aspect="auto", kind="graph",
-        alt="Three straight falling lines on scales by tens, for shares of 1 in 2, 1 in 10 and 1 in 100. They cross the dashed line of 5 percent at 400, 3,600 "
+        alt="Three straight falling lines on scales by tens, for shares of 1 in 2, 1 in 10 and 1 in 100. They cross the dashed line of 5 percent at 400, 3600 "
             "and 39,600 grains. Each line falls by a factor of ten when the number of grains goes up by a hundred.")
 def lines(c):
     page(c, FULL, 2.75)
@@ -44,7 +44,7 @@ def lines(c):
         x = math.log10(n)
         c.circle(f(x, y(x)), 0.12, n=24, fill=colour, color="white", width=0.7)
         q = f(x, y(x))
-        c.text((q[0] + 0.1, q[1] + 0.05), STRUT + f"{n:,}", pos="above right", color=colour)
+        c.text((q[0] + 0.1, q[1] + 0.05), STRUT + (f"{n:,}" if n > 9999 else str(n)), pos="above right", color=colour)
         t = {1 / 2: 1.55, 1 / 10: 2.35, 1 / 100: 3.35}[p]
         q = f(t, y(t))
         c.text((q[0] + 0.05, q[1] + 0.05), STRUT + name, pos="above right", color=colour)

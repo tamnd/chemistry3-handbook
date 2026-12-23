@@ -6,7 +6,7 @@ title: Two Colours in a Bag
 
 ## The question {#sec:qst-lab-question}
 
-You know the truth this time: in the bag are 80 small beans and 20 large ones, so the share is 20 in 100. How large must a sample be before it tells you so? And what happens to the scatter when a second error comes on top of the first?
+You know the truth this time: in the bag are 80 small beans and 20 large ones, so the share is 20 in 100. How large must a sample be before it tells you so? And what happens to the scatter when a second error comes on top of the first? @fig:qst-lab-setup shows what you need for it.
 
 Write your prediction down first. In ten samples of 5 beans, the number of large ones will go from ______ to ______ . In ten samples of 50 beans, it will go from ______ to ______ .
 
@@ -80,7 +80,7 @@ What ten samples should do. The bars reach one standard deviation to each side o
 
 **Part three.** If the large beans ran farther than the small ones, you found more than 4 in all three trials. This is a shift, and it does not go away with more trials. If you found about 4, the two kinds ran alike on your tray, and that is a result as well. Write down which.
 
-And look at your means in part one. If they lie above 20 percent for all three sizes, your spoon likes large beans.
+And look at your means in part one. If they lie above 20 percent for all three sizes, your spoon takes the large beans more easily.
 
 ## Change one thing {#sec:qst-lab-change}
 

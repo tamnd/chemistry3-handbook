@@ -17,13 +17,13 @@ If the luck of the sampling and the errors of the method are separate, the squar
 $$ s^2 = s_\text{samp}^2 + s_\text{meth}^2 . $$ {#eq:qst-two-scatters}
 :::
 
-With the old instrument $s = \sqrt{5^2 + 1^2} = 5.10$ percent. With the new one $s = \sqrt{5^2 + 0.1^2} = 5.00$ percent. The new instrument is ten times better, and the result is better by one fiftieth.
+With the old instrument $s = \sqrt{5^2 + 1^2} = 5.10$ percent. With the new one $s = \sqrt{5^2 + 0.1^2} = 5.00$ percent. The new instrument is ten times better, and the result is better by one fiftieth. @fig:qst-better-instrument puts it beside two other ways to spend the money.
 
 ::: figure fig:qst-better-instrument {fig=a1-01-better-instrument-no-help width=1}
 What helps? Three ways to spend the money, and the scatter that is left. The first bar is today, with 5 percent from the sampling and 1 percent from the method.
 :::
 
-If they take four samples and not one, the 5 percent becomes 2.5 percent, and $s = \sqrt{2.5^2 + 1^2} = 2.69$ percent. This costs a longer walk and three more bags.
+If they take four samples and not one, the 5 percent becomes 2.5 percent, and $s = \sqrt{2.5^2 + 1^2} = 2.69$ percent. This costs a longer walk and three more bags. @fig:qst-improve shows how the long side follows.
 
 ::: figure fig:qst-improve {fig=a1-01-improve-slider interactive=improve-slider width=1}
 The triangle for the numbers of your choice. In print, the sampling falls from 5 to 2.5 and to 1 percent while the method stays at 1. In the web edition you move both sides.
@@ -74,7 +74,7 @@ Four samples, analysed one by one or from one pot. The mean is the same. The pot
 
 If the method is much better than the sampling, this is nearly as good as four analyses, for a quarter of the price. But look at what you lose in the picture. One of the four samples has 70 mg/kg, and the limit is 50. The pot says 28, and everybody sleeps well. The mean was the right answer to "How much is in the field?" and the wrong one to "Is there a bad corner?".
 
-You see where this ends: at the first verb. Whether you may mix samples depends on what somebody wants to know.
+You see where this ends: at the first verb. Whether you may mix samples depends on the question that somebody has asked.
 
 ::: check chk:qst-where-to-spend
 @fig:qst-check-spend has three triangles from three laboratories.

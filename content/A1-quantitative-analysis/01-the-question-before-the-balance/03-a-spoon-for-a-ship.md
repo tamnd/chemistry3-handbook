@@ -86,7 +86,7 @@ Try the step of 5 m, and the trap is gone. So is a trap that you never knew of, 
 
 The bag of 5 kg is home. The analysis needs 50 g. You now have a small ship on the table, and all the troubles come back: the bag was carried, so it was shaken, and the fine part is at the bottom. A spoon from the top is wrong for the same reason as a scoop from the foot.
 
-@fig:qst-quarter shows the old way that needs nothing but a shovel and a clean floor. One heaps up the material to a cone, always over the same point, so that it falls evenly to all sides. The cone is pressed flat to a cake, and the cake is cut into four quarters. Two quarters that lie opposite go away, and the other two are mixed and make the next cone [@wikipediaconing2026]. Each round halves the mass. The cone is sorted, of course, like each poured heap. But it is sorted from the middle to the edge, and a quarter goes from the middle to the edge, too. So each quarter has its share of everything.
+@fig:qst-quarter shows the old way that needs nothing but a shovel and a clean floor. One heaps up the material to a cone, always over the same point, so that it falls evenly to all sides. The cone is pressed flat to a cake, and the cake is cut into four quarters. Two quarters that lie opposite go away, and the other two are mixed and make the next cone [@wikipediaconing2026]. Each round halves the mass. The cone is sorted, like each poured heap. But it is sorted from the middle to the edge, and a quarter goes from the middle to the edge, too. So each quarter has its share of everything.
 
 ::: figure fig:qst-quarter {fig=a1-01-cone-and-quarter width=1}
 A cone, a cake, four quarters. Large grains lie outside in every quarter, so every quarter has the same share of them.
@@ -95,7 +95,7 @@ A cone, a cake, four quarters. Large grains lie outside in every quarter, so eve
 A mill does more. It makes many small grains from each large one, and after this a spoon holds millions of grains and not a hundred. Why that helps so much needs a little arithmetic, and it is the subject of the next section.
 
 ::: check chk:qst-which-plan
-@fig:qst-check-plan shows three places and what somebody wants to know about each.
+@fig:qst-check-plan shows three places and the question that somebody has about each.
 
 1. Choose a plan for each: by chance, by a grid, by layers, or by a cup in the stream.
 2. A lorry with gravel has stood at the end of a bumpy road. Why is the scoop from the top too coarse?

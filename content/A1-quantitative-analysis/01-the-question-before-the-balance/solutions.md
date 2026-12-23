@@ -49,7 +49,7 @@ Lead in the paint of toys, in mg/kg. Honey: "pure" has no analyte. Air at eight:
 :::
 
 ::: answer exr:qst-ten-percent
-400 beans; 4,900 beans.
+400 beans; 4900 beans.
 :::
 
 ::: solution exr:qst-ten-percent
@@ -57,7 +57,7 @@ From @eq:qst-relative, $N = (1-p)/(p R^2)$.
 
 With $p = 0.2$ and $R = 0.10$: $N = 0.8/(0.2 \cdot 0.01) = 400$, and you expect 80 dark ones.
 
-With $p = 0.02$: $N = 0.98/(0.02 \cdot 0.01) = 4{,}900$, and you expect 98. The number of dark ones is nearly the same in both cases. It has to be about a hundred.
+With $p = 0.02$: $N = 0.98/(0.02 \cdot 0.01) = 4900$, and you expect 98. The number of dark ones is nearly the same in both cases. It has to be about a hundred.
 :::
 
 ::: answer exr:qst-three-and-four
@@ -67,7 +67,7 @@ With $p = 0.02$: $N = 0.98/(0.02 \cdot 0.01) = 4{,}900$, and you expect 98. The 
 ::: solution exr:qst-three-and-four
 1. $\sqrt{4^2+3^2} = 5.0$ mg/kg.
 2. The larger one. $\sqrt{2^2+3^2} = 3.6$ mg/kg.
-3. The other choice gives $\sqrt{4^2+1.5^2} = 4.3$ mg/kg. The two sides are not very different, and still the choice matters.
+3. The other choice gives $\sqrt{4^2+1.5^2} = 4.3$ mg/kg. The two sides are not far apart, and still the choice matters.
 :::
 
 ::: answer exr:qst-salt-views
@@ -111,7 +111,7 @@ The first plan is the most common one in real life, because it is done without l
 :::
 
 ::: solution exr:qst-tablet-line
-1. The ten have about 480 mg and scatter by some milligrams. The report says "480 mg, a little low, very even".
+1. The ten have about 480 mg and scatter by some milligrams. The report says "480 mg, a little low, even".
 2. The line falls from about 508 to 480 twice, so the mean is near 494 mg. The difference of 14 mg is a shift, because it comes from the time of the sampling. Ten more tablets from the same minutes would show the same.
 3. Cut the shift into ten parts of 48 minutes, and take one tablet from each at a time drawn by chance. The scatter of these ten would be about 9 mg, larger than before, and it would be the truth about the machine.
 4. Somebody filled the powder again. While the funnel gets empty, the powder in it sorts itself, and the last part is poorer. The cure is at the funnel and not in the laboratory. All tablets are inside the 5 percent, but not by much.
@@ -142,10 +142,10 @@ The first plan is the most common one in real life, because it is done without l
 :::
 
 ::: solution exr:qst-drug-in-feed
-1. Ash: $R = 0.0319/1.298 = 2.46$ percent, and $K_s = 1.0007 \cdot 2.46^2 = 6.0$ g. Drug: $R = 2.20/23.14 = 9.51$ percent, and $K_s = 0.9579 \cdot 9.51^2 = 87$ g.
+1. Ash: $R = 0.0319/1.298 = 2.458$ percent, and $K_s = 1.0007 \cdot 2.458^2 = 6.0$ g. Drug: $R = 2.20/23.14 = 9.51$ percent, and $K_s = 0.9579 \cdot 9.51^2 = 87$ g.
 2. $m = K_s/5^2$: 0.24 g and 3.5 g.
 3. Each grain of the cereal has some ash, so the grains differ only a little. The drug was mixed into the feed as a powder of its own. Only a few grains have it, and they have all of it.
-4. That the scatter comes from the portion alone. If the method for the drug scatters by some percent itself, then the true $K_s$ is smaller. Take its square out first (@ex:qst-split).
+4. That the scatter comes from the portion and from nothing else. If the method for the drug scatters by some percent itself, then the true $K_s$ is smaller. Take its square out first (@ex:qst-split).
 :::
 
 ## An evening each
@@ -181,11 +181,11 @@ Volume of a ball, $\pi d^3/6$. Then the number of rare grains, and its root.
 :::
 
 ::: hint exr:qst-best-split
-The number $n$ follows from the wanted scatter. Put it into the cost, and the cost depends on $r$ alone. It is a product of two brackets. Which terms contain $r$?
+The number $n$ follows from the wanted scatter. Put it into the cost, and the cost depends on nothing but $r$. It is a product of two brackets. Which terms contain $r$?
 :::
 
 ::: answer exr:qst-best-split
-3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1,300, for $r = 6$ it is $n = 6$ and 1,200. 4. For those with a method that is much better than the sampling, or with dear analyses.
+3. $r = 3$, $n = 7$, cost 980. For $r = 1$ it is $n = 13$ and 1,300, for $r = 6$ it is $n = 6$ and 1200. 4. For those with a method that is much better than the sampling, or with dear analyses.
 :::
 
 ::: solution exr:qst-best-split
@@ -193,7 +193,7 @@ The number $n$ follows from the wanted scatter. Put it into the cost, and the co
 2. From the first, $n = (s_\text{samp}^2 + s_\text{meth}^2/r)/s^2$. Put it into the cost:
 $$ C s^2 = \left(s_\text{samp}^2 + \frac{s_\text{meth}^2}{r}\right)(c_s + r c_a) = s_\text{samp}^2 c_s + s_\text{meth}^2 c_a + r\, s_\text{samp}^2 c_a + \frac{s_\text{meth}^2 c_s}{r} . $$
 The first two terms do not depend on $r$. The third grows with $r$ and the fourth falls. The product of these two is always the same, so their sum is smallest when they are equal: $r^2 = s_\text{meth}^2 c_s/(s_\text{samp}^2 c_a)$.
-3. $r = \frac{3}{2}\sqrt{80/20} = 3$. Then $n = (4 + 9/3)/1 = 7$, and the cost is $7 \cdot (80 + 60) = 980$. With $r = 1$: $n = 13$ and $13 \cdot 100 = 1{,}300$. With $r = 6$: $n = 5.5$, so 6, and $6 \cdot 200 = 1{,}200$.
+3. $r = \frac{3}{2}\sqrt{80/20} = 3$. Then $n = (4 + 9/3)/1 = 7$, and the cost is $7 \cdot (80 + 60) = 980$. With $r = 1$: $n = 13$ and $13 \cdot 100 = 1300$. With $r = 6$: $n = 5.5$, so 6, and $6 \cdot 200 = 1200$.
 4. If the formula gives a number below 1, one analysis for each sample is the best. This is so when $s_\text{meth}$ is small beside $s_\text{samp}$, as for the maize, or when the analysis costs more than the walk.
 :::
 
@@ -232,7 +232,7 @@ There are several good plans. A good one has layers by age and room, places draw
 
 *Places.* Several in each kind, for example five, drawn by chance from a list of all doors, all windows and so on. The sample goes through all layers down to the wood, because the old layer is below.
 
-*The pot.* Five places of one kind may go together if the pot is judged with care: one bad door among five gives a fifth of its lead. So the limit for a pot of five must be five times stricter, or each place is measured alone. Different kinds do not go together.
+*The pot.* Five places of one kind may go together if the pot is judged with care: one bad door among five gives a fifth of its lead. So the limit for a pot of five must be five times stricter, or each place is measured by itself. Different kinds do not go together.
 
 *Decision.* Written down before: above the limit, a firm with a licence does the work in the holidays, and the school stays closed. The result goes to the parents, too.
 :::

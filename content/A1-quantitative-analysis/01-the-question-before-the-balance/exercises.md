@@ -61,7 +61,7 @@ For @exr:qst-find-the-lie. A page from a notebook. The results are invented.
 :::
 
 ::: exercise exr:qst-tablet-line {level=2 kind=data}
-A machine presses tablets for eight hours. Each should have 500 mg of the active substance, and the law of the house allows 5 percent up or down. @fig:qst-tablets shows what is really in them.
+A machine presses tablets for eight hours. Each should have 500 mg of the active substance, and the law of the house allows 5 percent up or down. @fig:qst-tablets shows what is in them.
 
 1. Ten tablets are taken in the last minutes of the shift. What will the report say, and what will it say about the scatter?
 2. What is the mean of the whole shift, roughly? Which part of the sampling error is the difference?
@@ -77,7 +77,7 @@ For @exr:qst-tablet-line. The content of the tablets during one shift, and the t
 A method gives 48 ± 4 mg/L, with one standard uncertainty. The limit is 50 mg/L.
 
 1. The limit protects babies. What do you tell the person who asks?
-2. The number is for a gardener who wants to know if the water saves him some fertilizer. What do you tell him?
+2. The number is for a gardener who asks if the water saves him some fertilizer. What do you tell him?
 3. How small would the uncertainty have to be, at the same result, to say "below the limit" by the rule of @sec:qst-limit?
 :::
 

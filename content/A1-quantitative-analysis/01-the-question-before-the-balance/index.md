@@ -45,6 +45,6 @@ The answers are: 2 mg; 5 mg; a million, and 20 parts in a thousand million; 10 p
 
 ## Predict
 
-Suppose that one kernel in 10,000 is bad. The ship then has about eight million bad kernels. You take 1,000 kernels from the ship, in the best possible way. You look at each of them, and you never make a mistake.
+Suppose that one kernel in 10,000 is bad. The ship then has about eight million bad kernels. You take 1000 kernels from the ship, in the best possible way. You look at each of them, and you never make a mistake.
 
 How often will you find no bad kernel at all? Choose one: almost never, one time in ten, five times in ten, nine times in ten. Write down your choice, and why you made it. @sec:qst-rare has the answer.

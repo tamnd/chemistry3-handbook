@@ -7,7 +7,7 @@ Antonio Doménech Carbó and two colleagues in Valencia talked with their studen
 ::: misconception mis:qst-instrument-first (The analysis starts at the instrument)
 Somebody asks you to describe an analysis of maize. With which sentence do you begin?
 
-In Valencia, the measurement was often seen as a step that stands alone. The students usually left out how it belongs together with the sampling and the preparation. This is easy to understand, because in a laboratory course the sample stands ready on the bench, in a small bottle with a number. Somebody else has chosen it, and nobody says how.
+In Valencia, the measurement was often seen as a step that stands by itself. The students usually left out how it belongs together with the sampling and the preparation. This is easy to understand, because in a laboratory course the sample stands ready on the bench, in a small bottle with a number. Somebody else has chosen it, and nobody says how.
 
 But count the squares in @fig:qst-shares. Most of the doubt was made before the maize saw a laboratory. So a description of an analysis begins with a question, and its second sentence says where the sample came from (@sec:qst-report).
 :::
