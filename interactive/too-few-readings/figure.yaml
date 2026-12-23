@@ -9,26 +9,26 @@ inputs:
     start: 20
 readout:
   - key: limit
-    label: {en: "End of the window", vi: "Biên của cửa sổ"}
+    label: {en: "End of the window", vi: "Mép của cửa sổ"}
     unit: "Hz"
     digits: 1
   - key: slow
-    label: {en: "Slowest tone through the points", vi: "Âm chậm nhất đi qua các điểm"}
+    label: {en: "Slowest tone through the points", vi: "Nốt chậm nhất đi qua các điểm"}
     unit: "Hz"
     digits: 1
 say:
   enough:
     en: "The tone of 3 Hz lies inside the window, which ends at {limit} Hz. The points draw the right curve."
-    vi: "Âm 3 Hz nằm trong cửa sổ, vốn dừng ở {limit} Hz. Các điểm vẽ ra đúng đường cong."
+    vi: "Nốt 3 Hz nằm trong cửa sổ, và cửa sổ dừng ở {limit} Hz. Các điểm vẽ ra đúng đường cong."
   edge:
     en: "The tone stands at the edge of the window. Each swing has two points here, and with another phase they would all be zero."
-    vi: "Âm nằm đúng ở biên cửa sổ. Ở đây mỗi dao động có hai điểm, và với một pha khác thì mọi điểm có thể bằng không."
+    vi: "Nốt nằm đúng ở mép cửa sổ. Ở đây mỗi lần dao động có hai điểm, và với một pha khác thì mọi điểm đều bằng không."
   wrong:
     en: "The window ends at {limit} Hz. The points now lie on a tone of {slow} Hz that nobody played."
-    vi: "Cửa sổ dừng ở {limit} Hz. Các điểm giờ nằm trên một âm {slow} Hz mà không ai phát ra."
+    vi: "Cửa sổ dừng ở {limit} Hz. Các điểm giờ nằm trên một nốt {slow} Hz mà không ai chơi."
   still:
     en: "Between two readings the tone makes one full swing. All the points are equal, as if nothing moved."
-    vi: "Giữa hai lần đọc, âm thực hiện trọn một dao động. Mọi điểm bằng nhau, như thể không có gì chuyển động."
+    vi: "Giữa hai lần đọc, nốt dao động trọn một lần. Mọi điểm bằng nhau, như thể không có gì chuyển động."
 # By hand: 3 - 4 = -1, so 4 readings give 1 Hz. 3 - 5 = -2 gives 2 Hz. With 2 readings, 3 - 2 = 1 is the edge of a window that ends at 1 Hz.
 checks:
   - in: {r: 20}

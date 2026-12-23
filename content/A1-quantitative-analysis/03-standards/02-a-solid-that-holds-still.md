@@ -62,7 +62,7 @@ What is in washing soda: for each carbonate ion two sodium ions and ten waters. 
 ::: example ex:std-washing-soda (How light can it get?)
 The molar mass of $\ce{Na2CO3}$ is 105.99 g/mol, and ten waters add 180.15 g/mol. Together this is 286.14 g/mol. So the crystals are
 
-$$ \frac{105.99}{286.14} = 37.04 \text{ percent sodium carbonate and } 62.96 \text{ percent water.} $$
+$$ \frac{\qty{105.99}{}}{\qty{286.14}{}} = \qty{37.04}{} \text{ percent sodium carbonate and } \qty{62.96}{} \text{ percent water.} $$
 
 In dry air nine of the ten waters go and one stays. The loss is $9 \times 18.015/286.14 = 56.66$ percent, and 5.00 g become 2.17 g. In an oven the last water goes as well, and 1.85 g are left.
 

@@ -1,0 +1,38 @@
+# S15, chapter 4. The number for half a molecule of hydrogen is free; carbon, oxygen and water follow it, and the ratio stays. The numbers for
+# the unit 1 are those of Cannizzaro's table: 12, 16 and 18. The still picture is figs/S15/s15-04-hydrogen-is-one.py.
+inputs:
+  - key: unit
+    label: {en: "Number for half a molecule of hydrogen", vi: "Số cho nửa phân tử hydrogen"}
+    min: 0.5
+    max: 2
+    step: 0.25
+    start: 1
+readout:
+  - key: oxygen
+    label: {en: "One atom of oxygen", vi: "Một nguyên tử oxygen"}
+    digits: 0
+  - key: ratio
+    label: {en: "Oxygen divided by hydrogen", vi: "Oxygen chia cho hydrogen"}
+    digits: 0
+say:
+  his:
+    en: "Cannizzaro's choice. Take another number, and watch the last line."
+    vi: "Lựa chọn của Cannizzaro. Hãy lấy số khác và nhìn dòng cuối."
+  larger:
+    en: "All numbers are larger, and the ratio is still 16."
+    vi: "Mọi con số đều lớn hơn, mà tỉ số vẫn là 16."
+  smaller:
+    en: "All numbers are smaller, and the ratio is still 16."
+    vi: "Mọi con số đều nhỏ hơn, mà tỉ số vẫn là 16."
+# By hand: with the unit 2 oxygen is 32, and 32/2 is 16. With one half it is 8, and 8 divided by one half is 16.
+checks:
+  - in: {unit: 1}
+    out: {oxygen: 16, ratio: 16, say: his}
+  - in: {unit: 2}
+    out: {oxygen: 32, ratio: 16, say: larger}
+  - in: {unit: 1.25}
+    out: {oxygen: 20, ratio: 16, say: larger}
+  - in: {unit: 0.5}
+    out: {oxygen: 8, ratio: 16, say: smaller}
+  - in: {unit: 0.75}
+    out: {oxygen: 12, ratio: 16, say: smaller}

@@ -1,0 +1,11 @@
+key: wikipediastong2026
+type: web
+title: "STO-nG basis sets"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/STO-nG_basis_sets"
+accessed: 2026-12-23
+open: true
+note: "The smallest sets of functions, their exponents and weights, and the first proposal by John Pople."
+uses:
+  Q1/13: "The name of the set with three bells for each function."

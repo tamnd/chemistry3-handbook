@@ -9,7 +9,7 @@ inputs:
     step: 10
     start: 300
   - key: gap
-    label: {en: "One step of the ladder", vi: "Một bậc của thang"}
+    label: {en: "One step of the ladder", vi: "Khoảng cách giữa hai bậc"}
     unit: "kJ/mol"
     min: 1.5
     max: 30
@@ -17,25 +17,25 @@ inputs:
     start: 2.55
 readout:
   - key: ratio
-    label: {en: "Factor for one step", vi: "Hệ số cho một bậc"}
+    label: {en: "Factor for one step", vi: "Thừa số cho một bậc"}
     digits: 3
   - key: lowest
     label: {en: "On the lowest rung", vi: "Ở bậc thấp nhất"}
     unit: "%"
     digits: 1
   - key: mean
-    label: {en: "Packets for each molecule", vi: "Số gói năng lượng cho mỗi phân tử"}
+    label: {en: "Packets for each molecule", vi: "Số gói cho mỗi phân tử"}
     digits: 2
 say:
   closed:
     en: "The step is large beside RT. Nearly all molecules stand on the lowest rung, and the ladder might as well not exist."
-    vi: "Bậc thang lớn so với RT. Hầu như mọi phân tử đứng ở bậc thấp nhất, và thang coi như không có."
+    vi: "Khoảng cách giữa hai bậc lớn so với RT. Hầu như mọi phân tử đứng ở bậc thấp nhất, và cái thang coi như không có."
   some:
     en: "The step is of the size of RT. Each rung has a good part of the molecules of the rung below it."
-    vi: "Bậc thang cỡ bằng RT. Mỗi bậc có một phần đáng kể số phân tử của bậc ngay dưới nó."
+    vi: "Khoảng cách giữa hai bậc cỡ bằng RT. Số phân tử ở mỗi bậc là một phần đáng kể của số phân tử ở bậc ngay dưới."
   open:
     en: "The step is smaller than RT. The molecules spread over many rungs. The lowest one is still the fullest."
-    vi: "Bậc thang nhỏ hơn RT. Các phân tử trải ra trên nhiều bậc. Bậc thấp nhất vẫn đông nhất."
+    vi: "Khoảng cách giữa hai bậc nhỏ hơn RT. Các phân tử trải ra trên nhiều bậc. Bậc thấp nhất vẫn đông nhất."
 checks:
   - in: {warm: 300, gap: 2.55}
     out: {ratio: 0.35976112205130811, lowest: 64.02388779486918, mean: 0.56191701947868755, say: some}
