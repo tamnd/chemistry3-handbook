@@ -6,7 +6,7 @@ Blue vitriol is copper sulfate with water in its crystal, $\ce{CuSO4.5H2O}$. The
 
 ## The number in front {#sec:hlo-number-in-front}
 
-Let us see first what the formula counts. One unit of the crystal has one copper ion, one sulfate ion and five water molecules [[hydrate]]. The dot only keeps the two groups apart. It is no sign for times. You add the water to the salt.
+Let us see first what the formula counts. One unit of the crystal has one copper ion, one sulfate ion and five water molecules (@sec:sal-dot). The dot only keeps the two groups apart. It is no sign for times. You add the water to the salt.
 
 ::: figure fig:hlo-count-water {fig=f5-01-count-the-water width=1 interactive=count-the-water}
 Blue vitriol in three views. The five water molecules stand behind the dot. On the site you add them one by one and see how the sum grows.
@@ -40,7 +40,7 @@ func Parse(text string) (map[string]int, error) {
 The listing stops where the check for too many atoms begins. The lines with `fault` and `err` look for a mistake in the formula before the reading starts. They belong to the next section, so take them for now as a guard at the door.
 
 ::: example ex:hlo-blue-vitriol (With the 5 and without it)
-The salt alone has $63.546 + 32.06 + 4 \times 15.999 = \qty{159.602}{g/mol}$. Five waters have $5 \times 18.015 = \qty{90.075}{g/mol}$. The sum is 249.677 g/mol, and this is what the program prints:
+The salt without its water has $63.546 + 32.06 + 4 \times 15.999 = \qty{159.602}{g/mol}$. Five waters have $5 \times 18.015 = \qty{90.075}{g/mol}$. The sum is 249.677 g/mol, and this is what the program prints:
 
 ```text
 CuSO4·5H2O 249.677 g/mol map[Cu:1 H:10 O:9 S:1]
@@ -50,7 +50,7 @@ A program that skips the 5 gets $159.602 + 18.015 = \qty{177.617}{g/mol}$. That 
 :::
 
 ::: example ex:hlo-alum (Everything at once)
-Alum is $\ce{KAl(SO4)2.12H2O}$. It has a bracket, a dot, a number of two digits and four elements before the water. By hand, the first part gives K 1, Al 1, S 2, O 8, and the second H 24, O 12. Together: K 1, Al 1, S 2, O 20, H 24. The mass is
+Alum is $\ce{KAl(SO4)2.12H2O}$. It has a bracket, a dot, a number with two digits and four elements before the water. By hand, the first part gives K 1, Al 1, S 2, O 8, and the second H 24, O 12. Together: K 1, Al 1, S 2, O 20, H 24. The mass is
 $$ 39.098 + 26.982 + 2 \times 32.06 + 20 \times 15.999 + 24 \times 1.008 = \qty{474.372}{g/mol}. $$
 The program finds the same five numbers and the same mass. We could have made up a longer formula for the test. But this one stands on a real label, and it uses each rule at least once.
 :::
@@ -84,13 +84,8 @@ Why two? There are far more than 256 characters in the world, so most of them ne
 So Go has two ways to look at one text. `len(text)` counts bytes. `len([]rune(text))` counts characters [@pike2013]. For `H2O` both give 3, and you can go on for years without noticing that there is a difference. Then one day a dot, a µ or a ° comes along.
 
 ::: pitfall pit:hlo-bytes-for-characters (A strange letter before the dot)
-Take each byte of blue vitriol for a character, and print it:
-
-```text
-CuSO4Â·5H2O
-```
-
-An Â stands before the dot, and nobody typed it. It is the byte 194, read alone. You have probably seen such letters in an e-mail or in a table from a balance, as in "25 Â°C". Nothing is wrong with the file. It was written as UTF-8 and read as if each byte were a character. Do not delete the strange letters by hand. Tell the program how to read the file.
+<!-- chb:allow S014 the strange letter is the subject of this pitfall -->
+Take each byte of blue vitriol for a character, and print it. You get `CuSO4Â·5H2O`. An Â stands before the dot, and nobody typed it. It is the byte 194, read as if it were a character. You have probably seen such letters in an e-mail or in a table from a balance, as in "25 Â°C". Nothing is wrong with the file. It was written as UTF-8 and read byte by byte. Do not delete the strange letters by hand. Tell the program how to read the file.
 :::
 
 That is why `Parse` begins with `[]rune(text)`. After this line, place 5 is the dot and place 6 is the `5`, and no function has to think of bytes again.

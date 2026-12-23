@@ -8,17 +8,17 @@ You have read the six rules, and they look easy. Now be the machine for half an 
 
 **Not yet tested by a person.** We planned this lab on paper, and nobody has played it for us yet.
 
-**The question.** Six labels wait on strips of paper. The rules of @alg:hlo-parse should turn each into a list of atoms. Which strip is the first one where the rules leave you alone?
+**The question.** Six labels wait on strips of paper. The rules of @alg:hlo-parse should turn each into a list of atoms. Which strip is the first one where no rule fits any more?
 
 Write down your guess before you begin: strip number ______.
 
 :::: lab lab:hlo-be-the-parser (One reads, one obeys) {kind=activity kit=kitchen adult=true materials="paper 5 pieces"}
 
-The game is for two people from ten years on. If you are alone, you pull the strip yourself and take care not to look ahead. You need five sheets of paper, a pencil, scissors, and three saucers that nobody will miss, or three sheets of paper in their place. It takes about 40 minutes. No substance is needed. The formulas are only words on paper.
+The game is for two people from ten years on. If nobody is there to play with, you pull the strip yourself and take care not to look ahead. You need five sheets of paper, a pencil, scissors, and three saucers that nobody will miss, or three sheets of paper in their place. It takes about 40 minutes. No substance is needed. The formulas are only words on paper.
 
 ::: safety
 
-- **Small child:** no child under six plays with the strips and the slips, and none is alone in the room with them. Small paper goes into the mouth quickly. Count the slips at the end.
+- **Small child:** no child under six plays with the strips and the slips, and an adult stays in the room as long as they lie there. Small paper goes into the mouth quickly. Count the slips at the end.
 - **An adult** cuts the strips and the slit if you are under 14, and puts the scissors away before the game begins.
 - **Saucers can break.** Put them in the middle of the table. If one breaks, an adult picks up the pieces with a brush and a pan, and nobody walks there with bare feet until it is done.
 - **Throw away:** all the paper goes to the waste paper.
@@ -71,7 +71,7 @@ This is how strip 2 goes, if every step names its rule:
 A filled table for $\ce{Al(OH)3}$. The third column has the number of the rule.
 :::
 
-**What you should find.** The first four strips work. Strip 1 gives C 1 and O 2. Strip 2 gives Al 1, O 3, H 3. Strip 3 gives Mg 1, H 2, C 2, O 6. Strip 4 gives C 6, H 18, Si 2, O 1, and you need all three saucers for it. At strip 5 the rules leave you alone at place 7, because no rule has a word about the dot. Strip 6 is different. A rule fits each of its characters. But when the strip is over, two saucers stand on the table and not one, and the last sentence of the rules is not true.
+**What you should find.** The first four strips work. Strip 1 gives C 1 and O 2. Strip 2 gives Al 1, O 3, H 3. Strip 3 gives Mg 1, H 2, C 2, O 6. Strip 4 gives C 6, H 18, Si 2, O 1, and you need all three saucers for it. At strip 5 you are stuck at place 7, because no rule has a word about the dot. Strip 6 is different. A rule fits each of its characters. But when the strip is over, two saucers stand on the table and not one, and the last sentence of the rules is not true.
 
 So a set of rules can fail in two ways. It meets something that it does not know, or it comes to its end and something is left over. A good program watches for both.
 

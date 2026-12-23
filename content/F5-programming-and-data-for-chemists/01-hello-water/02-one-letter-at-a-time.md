@@ -155,12 +155,12 @@ for i < len(signs)-1 {
 He thinks: the places begin with 0, so the last one is `len(signs)-1`, and there I stop. The first half is true. But "less than" already leaves the end out, and now one place too many is gone. He tries it with sugar, and all six pieces come out. It works! Then somebody types $\ce{H2O}$, and the oxygen is gone.
 
 ::: figure fig:hlo-slip {fig=f5-01-slip-of-one width=1}
-The slip of one. Sugar ends with a number of two digits. The program begins to read it in time and takes both digits, so the fault does not show.
+The slip of one. The last number of sugar has two digits. The program begins to read it in time and takes both digits, so the fault does not show.
 :::
 
 Why does sugar hide the fault? When the program stands at place 7, it reads the number 11 with both digits, and there the formula ends by itself. With water the last piece has only one character, and the round ends just before it.
 
-One example that works proves very little. You need the small cases and the ones at the edge: a formula with one character, one that ends with a capital, one that ends with a digit. Chapter 2 makes a habit out of this.
+One example that works proves little. You need the small cases and the ones at the edge: a formula with one character, one that ends with a capital, one that ends with a digit. Chapter 2 makes a habit out of this.
 
 ::: figure fig:hlo-check-cut {fig=f5-01-check-cut width=0.8}
 For the check: a formula with seven characters.

@@ -67,7 +67,7 @@ A box with a name is called a *variable*, because you can put something new into
 Three boxes of three kinds. A number with a decimal point is a `float64`, a whole number is an `int`, a text is a `string`.
 :::
 
-You do not have to name the kind. Go looks at what you put in first: `n := 2` makes an `int`, `oxygen := 15.999` makes a `float64`, and `text := "H2O"` makes a `string`. To make a new box you write `:=`. To put something new into an old box you write `=` alone.
+You do not have to name the kind. Go looks at what you put in first: `n := 2` makes an `int`, `oxygen := 15.999` makes a `float64`, and `text := "H2O"` makes a `string`. To make a new box you write `:=`. To put something new into an old box you write only `=`.
 
 This line looks strange when you see it for the first time:
 

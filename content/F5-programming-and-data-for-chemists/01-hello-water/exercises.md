@@ -121,9 +121,9 @@ CH3COOH
 ::: exercise exr:hlo-smallest-counterexample {level=2 kind=context views=true}
 Three programs have one wrong rule each:
 
-A. A number counts for the atom before it, also behind a bracket.
-B. A symbol has one letter. A small letter is passed over.
-C. The round stops one place too early, as in @sec:hlo-slip.
+- *A.* A number counts for the atom before it, also behind a bracket.
+- *B.* A symbol has one letter. A small letter is passed over.
+- *C.* The round stops one place too early, as in @sec:hlo-slip.
 
 (a) Find for each rule the shortest text for which the program gives a wrong answer or none. It need not be a real substance.
 
@@ -155,9 +155,9 @@ part    → symbol ⟨number⟩   or   "(" group ")" ⟨number⟩
 ::: exercise exr:hlo-share-of-water {level=3 kind=computation}
 The program gives you molar masses. What does it need to give you the percentage of water in a hydrate?
 
-(a) Write a recipe with two calls of the program, one for the whole formula and one for the salt alone. Do it for blue vitriol.
+(a) Write a recipe with two calls of the program, one for the whole formula and one for the salt without its water. Do it for blue vitriol.
 
-(b) Do the same for $\ce{MgSO4.7H2O}$ and $\ce{Na2SO4.10H2O}$. The program prints 246.466, 322.186 and, for the salts alone, 120.361 and 142.036.
+(b) Do the same for $\ce{MgSO4.7H2O}$ and $\ce{Na2SO4.10H2O}$. The program prints 246.466, 322.186 and, for the salts without water, 120.361 and 142.036.
 
 (c) An instrument reports that a sample of blue vitriol lost 28.9 percent of its mass. How many of the five water molecules have left? Which formula is left?
 :::

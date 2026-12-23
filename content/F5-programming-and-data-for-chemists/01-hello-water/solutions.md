@@ -57,17 +57,17 @@ title: Solutions
 (a) 138.204 g/mol. (b) 132.134 g/mol. (c) 310.174 g/mol.
 :::
 
-::: solution exr:hlo-three-salts
+:::: solution exr:hlo-three-salts
 (a) There is no bracket, so the pile has one list all the time: K 2, C 1, O 3. The mass is $2 \times 39.098 + 12.011 + 3 \times 15.999 = 138.204$.
 
 (b) @fig:hlo-answer-pile has the six states. The end is N 2, H 8, S 1, O 4, and the mass is $2 \times 14.007 + 8 \times 1.008 + 32.06 + 4 \times 15.999 = 132.134$.
 
-(c) Ca 3 lies below. The bracket gives P 1 and O 4 on top, and the number 2 makes P 2 and O 8 of it. The mass is $3 \times 40.078 + 2 \times 30.974 + 8 \times 15.999 = 310.174$.
+::: figure fig:hlo-answer-pile {fig=f5-01-answer-pile width=1}
+The pile for $\ce{(NH4)2SO4}$, one state after each step.
 :::
 
-::: figure fig:hlo-answer-pile {fig=f5-01-answer-pile width=1}
-For @exr:hlo-three-salts (b). The pile for $\ce{(NH4)2SO4}$, one state after each step.
-:::
+(c) Ca 3 lies below. The bracket gives P 1 and O 4 on top, and the number 2 makes P 2 and O 8 of it. The mass is $3 \times 40.078 + 2 \times 30.974 + 8 \times 15.999 = 310.174$.
+::::
 
 ::: answer exr:hlo-count-bytes
 (a) 5 and 5. (b) 10 and 11. (c) 15 and 16. (d) 5 and 6.
@@ -146,7 +146,7 @@ It is good practice to look at a difference and not only at the two numbers. The
 :::
 
 ::: answer exr:hlo-ten-labels
-(a) `NaHC03`, place 6: a number that begins with 0. `Ca(OH2`, place 3: a bracket that is never closed. (b) It is a zero in the place of the letter O. (c) Na 1, H 1, C 3, with 60.031 g/mol.
+(a) `NaHC03`, place 5: a number that begins with 0. `Ca(OH2`, place 3: a bracket that is never closed. (b) It is a zero in the place of the letter O. (c) Na 1, H 1, C 3, with 60.031 g/mol.
 :::
 
 ::: solution exr:hlo-ten-labels
@@ -168,10 +168,14 @@ For B two characters are enough: `He` becomes H. For C one character is enough. 
 
 (b) A: slaked lime. B: table salt, which becomes N 1, C 1. C: water, which loses its oxygen. Carbon dioxide does not show C, because it ends with a number.
 
-(c) The program believes in one calcium, one oxygen and two hydrogen atoms, 58.093 g/mol. The right drawing has one $\ce{Ca^2+}$ and two $\ce{OH-}$. In the drawing you miss an oxygen at once. The mass alone looks like a good mass, if you do not know the right one. The powder looks the same, whatever your program says.
+(c) The program believes in one calcium, one oxygen and two hydrogen atoms, 58.093 g/mol. The right drawing has one $\ce{Ca^2+}$ and two $\ce{OH-}$. In the drawing you miss an oxygen at once. The mass by itself looks like a good mass, if you do not know the right one. The powder looks the same, whatever your program says.
 :::
 
 ## One step further
+
+::: hint exr:hlo-grammar
+In (a), replace the leftmost word that can still be replaced. In (c), ask what is waiting while you work inside a bracket.
+:::
 
 ::: answer exr:hlo-grammar
 (a) See the solution. (b) The second line, the first, the first and the third. (c) The saucers on top of each other. (d) Add a third choice to the last line.
@@ -205,6 +209,10 @@ part    → symbol ⟨number⟩   or   "(" group ")" ⟨number⟩   or   "[" gro
 Each choice has its own pair, and so `[Co(NH3]6)Cl3` cannot be built. The three lines say in little room what the six rules do not say: which texts are allowed.
 :::
 
+::: hint exr:hlo-share-of-water
+The water is what lies between the two masses. In (c), take 100 g of the crystal or one mole of it, and turn the loss into moles of water.
+:::
+
 ::: answer exr:hlo-share-of-water
 (a) 36.08 percent. (b) 51.17 and 55.91 percent. (c) Four of the five. $\ce{CuSO4.H2O}$ is left.
 :::
@@ -218,6 +226,10 @@ $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 (c) One mole lost $0.289 \times 249.677 = \qty{72.2}{g}$, and $72.2/18.015 = 4.0$. Four waters have left, and one has stayed: $\ce{CuSO4.H2O}$, with 177.617 g/mol.
 :::
 
+::: hint exr:hlo-not-whole
+Think of a text in which a digit stands on both sides of the full stop.
+:::
+
 ::: answer exr:hlo-not-whole
 (a) It refuses it at position 3: a number that begins with 0. This is what we decided, and no mistake. (b) `int` now, and `float64` then. (c) 68.493 g/mol. (d) For example `CuSO4.5H2O`.
 :::
@@ -229,7 +241,11 @@ $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 
 (c) "*Digits behind a symbol or a closing bracket:* read them all as one number. If a full stop follows and a digit behind it, read these digits as decimals. If there is no digit, the number is 1." The question about a zero at the beginning must change as well: `0.94` is allowed, and `03` is not. The mass is $0.94 \times 55.845 + 15.999 = 68.493$.
 
-(d) `CuSO4.5H2O` can be salt and five waters, or 4.5 oxygen atoms and one water, $\ce{CuSO_{4.5}H2O}$. Both readings keep the rules. So you must decide. Either the full stop is always a decimal point, and for the hydrate you ask for the dot, or numbers with decimals need a sign of their own. We take the first way.
+(d) `CuSO4.5H2O` can be salt and five waters, or 4.5 oxygen atoms and one water, $\mathrm{CuSO_{4.5}H_2O}$. Both readings keep the rules. So you must decide. Either the full stop is always a decimal point, and for the hydrate you ask for the dot, or numbers with decimals need a sign of their own. We would take the first way.
+:::
+
+::: hint exr:hlo-parser-backwards
+Take what comes first off the list, and then the rest is one simple step. In (d), draw two molecules with these atoms.
 :::
 
 ::: answer exr:hlo-parser-backwards
@@ -252,6 +268,10 @@ $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 (d) No. Acetic acid and methyl formate have the same list, and they smell and boil differently. A table in this order is good for finding a formula and bad for saying what the substance is.
 :::
 
+::: hint exr:hlo-four-characters
+Each place has its own number of choices, and the choices multiply. Patterns that exclude each other are added.
+:::
+
 ::: answer exr:hlo-four-characters
 (a) 14,776,336. (b) 110,384. (c) 2.1 percent. (d) About 1 in 48.
 :::
@@ -266,6 +286,10 @@ $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 (d) The cat has one chance in 48 to type a good formula, if it hits all 62 signs equally often. So the program catches a cat nearly always. A tired person does not type at random. He writes `CaOH2` for `Ca(OH)2` or `CO` for `Co`, and his slips lie close to other good formulas. The program finds the wild mistakes easily, and the likely ones less often.
 :::
 
+::: hint exr:hlo-kind-to-everybody
+Write down what the program has in its hands after the first step. Which question can nobody answer from that text?
+:::
+
 ::: answer exr:hlo-kind-to-everybody
 (a) `NaCl` and `KOH` come out right, the three others wrong. (b) 216.877 and 117.866. (c) It reads N, then Ac, and gets stuck at L. (d) The size of the letters is gone.
 :::
@@ -275,7 +299,7 @@ $$ \frac{249.677 - 159.602}{249.677} \times 100 = 36.08. $$
 
 (b) $40.078 + 3 \times 58.933 = 216.877$ for chalk, and $2 \times 58.933 = 117.866$ for carbon dioxide.
 
-(c) N is an element, so it takes nitrogen. A alone is none, so it takes `AC`, which is actinium. Then only `L` is left, and there is no such element. So table salt cannot be read at all.
+(c) N is an element, so it takes nitrogen. A is none, so it takes `AC`, which is actinium. Then only `L` is left, and there is no such element. So table salt cannot be read at all.
 
 (d) After the first step `CO` and `Co` are the same text. The difference was in the size of the letters, and he threw it away before he asked his first question. No order of questions brings it back. The one change: leave out the first step and keep the letters as they were typed. For `nacl` the program should stop and may ask: "did you mean NaCl?" A person says yes or no. Our own program is more careful still. It names the place and makes no guess here, since it tries only one letter at a time.
 :::
