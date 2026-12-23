@@ -24,7 +24,7 @@ The paper of Karplus from 1959 is a calculation [@karplus1959]. The numbers $A$,
 - **From the raw data.** Three numbers are not in any list, and we read them from the curves: the seven lines of carvacrol, the two outer lines of 3-methylbutanal, and the steps of glucose.
 - **The cis twin.** We have no measured curve of the cis form of 4-coumaric acid. The two shifts and the step come from the paper on its amide, which quotes them from an older paper that we did not open [@acostaortiz2024].
 - **The fair coin.** The excess of one state, 50,002 to 49,998, is $h\nu/(2kT)$ for 500 MHz and 298 K. It is $4.0 \times 10^{-5}$.
-- **Computed combs** follow the simple rule, or @eq:cpl-two-spins, or for three and four nuclei the full table of all states. Each of these figures says so.
+- *Computed combs* follow the simple rule, or @eq:cpl-two-spins, or for three and four nuclei the full table of all states. Each of these figures says so.
 
 ## One open question
 

@@ -30,7 +30,7 @@ Four questions to one comb: how many, how wide, who else has it, and at which an
 
 | Two hydrogens | Step in this chapter |
 | --- | ---: |
-| $\ce{CH3-CH2}$, a chain that turns | 6.6 to 7.75 Hz |
+| neighbours in a chain that turns | 6.6 to 7.75 Hz |
 | double bond, trans | 15.4 to 17.4 Hz |
 | double bond, cis | 10.8 to 12.9 Hz |
 | two on one carbon at the end of a double bond | 1.2 Hz |

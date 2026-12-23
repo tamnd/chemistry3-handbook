@@ -39,7 +39,7 @@ Read the conditions again, because the sentence "$n+1$ always holds" is the seco
 ## The step has a name {#sec:cpl-step}
 
 ::: definition def:cpl-coupling-constant (Coupling constant) {lean="none: a name for a measured number"}
-The **[[coupling-constant|coupling constant]]** $J$ between two nuclei is the step, in hertz, by which one of them splits the signal of the other. It is the same number seen from both sides, and it does not depend on the magnet.
+The **coupling constant** $J$ between two nuclei is the step, in hertz, by which one of them splits the signal of the other. It is the same number seen from both sides, and it does not depend on the magnet.
 :::
 
 Why the same number from both sides? The coupling is one energy that belongs to the *pair*. The pair has slightly more of it when both spins point the same way, and slightly less when they do not. Whichever of the two you turn over, you pay the same difference. So the $\ce{CH2}$ group shows the $\ce{CH3}$ group its step, and the $\ce{CH3}$ group answers with the same one.
@@ -72,7 +72,7 @@ Look closely at the heights in @fig:cpl-ethyl-measured. The inner lines of the q
 
 ## Find the partner {#sec:cpl-partners}
 
-Now you can use the dividers of the opening on a whole spectrum. Each comb has a step. Two combs with *different* steps are no partners, and you may strike this pair out. Two combs with the *same* step may be partners (@fig:cpl-same-step).
+Now you can use the dividers of the opening on a whole spectrum. Each comb has a step. Two combs with *no* step in common are no partners, and you may strike this pair out. Two combs with the *same* step may be partners (@fig:cpl-same-step).
 
 ::: figure fig:cpl-same-step {fig=a2-08-same-step-two-sides width=1}
 Partners have the same step. Two pairs talk, one with 7.1 Hz and one with 6.2 Hz. The single line talks to nobody. Invented for this page.
@@ -84,7 +84,7 @@ Why only "may"? Because the step of most $\ce{CH3-CH2}$ groups lies near 7 Hz. A
 Two signals can be partners only if both show the same step, within the error of the list. The number of lines of each one must fit the number of hydrogens of the other one.
 :::
 
-There is a third clue, and it is easy to miss. The combs of two partners lean a little towards each other: the inner lines are higher than the outer ones. @sec:cpl-roof gives the reason.
+There is a third clue, and it is easy to miss. The combs of two partners lean a little towards each other. Of two lines that should have the same height, the one on the side of the partner is a little higher. @sec:cpl-roof gives the reason.
 
 ::: check chk:cpl-partners
 @fig:cpl-check-partners has five signals, A to E, with their steps and areas.

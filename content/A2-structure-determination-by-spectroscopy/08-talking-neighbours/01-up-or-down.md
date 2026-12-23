@@ -13,7 +13,7 @@ So does a nucleus answer at two frequencies? No. In one molecule the neighbour i
 Are the two halves equal? Nearly. One of the two states costs a little less energy. At 500 MHz and room temperature 50,002 of 100,000 neighbours are in this state, and 49,998 are in the other one. You will never see that in the height of two lines. The coin is fair.
 
 ::: definition def:cpl-spin-spin-coupling (Spin-spin coupling) {lean="none: a name for an effect"}
-In **[[spin-spin-coupling|spin-spin coupling]]** the frequency of a nucleus depends a little on the states of the nuclei near it in the same molecule. Its signal is split into a *comb* of lines. We call the nuclei that do this its *neighbours* or *partners*.
+In **spin-spin coupling** the frequency of a nucleus depends a little on the states of the nuclei near it in the same molecule. Its signal is split into a *comb* of lines. We call the nuclei that do this its *neighbours* or *partners*.
 :::
 
 ## Who carries the message? {#sec:cpl-through-bonds}

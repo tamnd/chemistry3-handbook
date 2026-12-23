@@ -20,7 +20,9 @@ Each place that carries a group has no hydrogen, and so it is silent. That makes
 
 Benzenediols have two OH groups on the ring. There are three of them, with the groups on places 1 and 2, on 1 and 3, or on 1 and 4. They have the same formula, and nearly the same bands. What do the combs say? Leave the OH groups out, because in water they are not seen (Chapter 9).
 
-::: example ex:cpl-catechol-resorcinol (Catechol, resorcinol, hydroquinone)
+::: example ex:cpl-catechol-resorcinol (Three benzenediols)
+*The names.* They are benzene-1,2-diol (catechol), benzene-1,3-diol (resorcinol) and benzene-1,4-diol (hydroquinone). We use the short names here.
+
 *Draw the hydrogens.*
 
 - Groups on 1 and 3 (resorcinol): hydrogens on 2, 4, 5 and 6. The one on 5 has *two* equal neighbours next door, 4 and 6: a triplet with 8 Hz, one hydrogen. Those on 4 and 6 are equal. Each has 5 next door and 2 with one place between: dd, 8 and 2 Hz, two hydrogens. The one on 2 has nobody next door and two at the distance of 2 Hz: a narrow triplet, one hydrogen.
@@ -38,7 +40,7 @@ The rings of resorcinol and catechol at the same scale. The upper one can be rea
 
 ## Six patterns to know {#sec:cpl-ring-gallery}
 
-@fig:cpl-ring-gallery shows what you get with two and with three groups. The upper three rows have two groups that are *different*, X and Y. Look at the second one from the left in your mind, before you look at the figure: groups on 1 and 3. Which hydrogen has no neighbour next door? It gives the narrow line.
+@fig:cpl-ring-gallery shows what you get with two and with three groups. The upper three rows have two groups that are *different*, X and Y. Do the second row in your mind, before you look at the figure: groups on 1 and 3. Which hydrogen has no neighbour next door? It gives the narrow line.
 
 ::: figure fig:cpl-ring-gallery {fig=a2-08-ring-pattern-gallery width=1}
 Six rings, with two and three groups, and their combs. Computed at 500 MHz with steps of 8, 2 and 0 Hz; the shifts are invented, so look at the patterns and not at the places.
@@ -64,7 +66,7 @@ Ferulic acid sits in the walls of grasses. Its ring has three groups. *Three sig
 :::
 
 ::: figure fig:cpl-ferulic {fig=a2-08-ferulic-ring width=1}
-The ring of ferulic acid with the three combs. The two outer signals have one step each, and the one in the middle has both. Measured: record 587 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; we cut out one range.
+The ring of ferulic acid with the three combs. Here the side chain sits on 1. So the hydrogens 3, 5 and 6 of the example are 2, 6 and 5 in this figure. The two outer signals have one step each, and the one in the middle has both. Measured: record 587 of the BMRB, by Francisca Jofre, Mark Anderson and John Markley, 500 MHz, in DMSO [@bmrb2026]; we cut out one range.
 :::
 
 ::: remark

@@ -71,7 +71,7 @@ With more neighbours the tree gets more branches. $n$ neighbours of one kind and
 
 *The steps.* The $\ce{CH3}$ signal has a step of 6.7 Hz, and the $\ce{CH2}$ signal has one of 6.9 Hz. The tree has $7 \times 3 = 21$ branches, but the steps are so close that they fall into $8 + 1 = 9$ lines.
 
-*Where are the other two?* The outer lines of nine have the height $1/70$ of the middle one, and that is 1.4 %. In the measured curve we found them at 2.260 and 2.153 ppm, with 3 % and 2 %. The list had left them out.
+*Where are the other two?* The outer lines of nine have the height $1/70$ of the middle one, and that is 1.4 %. In the measured curve we found them at 2.260 and 2.153 ppm, with 3 % and 2 %, because the feet of the large lines add to them. The list had left them out.
 
 *What stays.* A count of lines in a list says "at least so many". It is a clue with one open end.
 :::

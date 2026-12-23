@@ -10,7 +10,7 @@ You get four lists of lines, without any comb marked in them. Can you find the c
 
 ::: lab lab:cpl-measure-j (Four lists and a pair of dividers) {kind=data data=bmrb-combs}
 
-All lists are from the BMRB [@bmrb2026], and all were measured at 500 MHz. The numbers are ppm. The letters are ours, from the left to the right.
+All lists are from the BMRB [@bmrb2026], and all were measured at 500 MHz. The numbers are ppm. The letters are ours, from the left to the right. Linalool is here with its vinyl end only, and carvacrol without its three single lines. One signal is shortened. For Q the record has *five* lines in two narrow groups: 1.2188 and 1.2165, then 1.2050, 1.2034 and 1.2027. The table has the last line of each group. With the first line of each group you get the same step. The measured curve shows the double tops, too, about 1 Hz wide. We do not know where they come from.
 
 | Substance (record) | Signal | Lines in ppm |
 | --- | --- | --- |

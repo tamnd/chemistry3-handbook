@@ -6,9 +6,9 @@ title: The Case of the Talking Neighbours
 Two signals of one molecule, much enlarged. The dividers were opened on the left comb and then carried to the right one. They fit. Measured: record 681 of the BMRB, by Francisca Jofre, Mark Anderson, John Markley and Ravi Rapolu, 500 MHz, in benzene with heavy hydrogen [@bmrb2026]; we cut out two ranges.
 :::
 
-It is late, and one spectrum is still on the screen. The substance is 4-ethylphenol, and nobody doubts it. The [[chemical-shift|shift]] says "a $\ce{CH3}$ group, far from any oxygen". The area says "three hydrogens". So far this is the work of Chapter 7, and you could close the file.
+It is late, and one spectrum is still on the screen. The substance is 4-ethylphenol, and nobody doubts it. The [[chemical-shift>|shift]] says "a $\ce{CH3}$ group, far from any oxygen". The area says "three hydrogens". So far this is the work of Chapter 7, and you could close the file.
 
-But look at the signal itself. The three hydrogens of a $\ce{CH3}$ group change places all the time, and nothing in the molecule can tell them apart. They are [[equivalent-nuclei|equivalent]]. So they have one shift, and you expect one line. The screen shows three lines (@fig:cpl-opening). The middle one is twice as high as the other two.
+But look at the signal itself. The three hydrogens of a $\ce{CH3}$ group change places all the time, and nothing in the molecule can tell them apart. They are [[equivalent-nuclei>|equivalent]]. So they have one shift, and you expect one line. The screen shows three lines (@fig:cpl-opening). The middle one is twice as high as the other two.
 
 Is the tube dirty? Are there three kinds of $\ce{CH3}$ group? Then it is strange that they stand there as 1 to 2 to 1. The ethyl group of any other clean substance shows the same three lines, with the same heights. So this is no accident of one tube.
 
@@ -36,7 +36,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need three things. The first is the count of heads and tails from F1 (@sec:cha-triangle). The second is the shift with its two units, hertz and ppm, and the idea of equivalent nuclei (Chapters 6 and 7). The third is the angle between two bonds when you look along the bond that joins them, the [[dihedral-angle|dihedral angle]] of O1 (@sec:trn-ethane).
+You need three things. The first is the count of heads and tails from F1 (@sec:cha-triangle). The second is the shift with its two units, hertz and ppm, and the idea of equivalent nuclei (Chapters 6 and 7). The third is the angle between two bonds when you look along the bond that joins them, the dihedral angle of O1 (@sec:trn-ethane).
 
 1. You throw two coins. How likely is one head and one tail?
 2. Two lines stand at 1.083 and 1.067 ppm, at 500 MHz. How far apart are they in hertz?

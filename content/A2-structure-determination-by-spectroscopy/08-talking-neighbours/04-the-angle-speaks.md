@@ -13,7 +13,7 @@ The news goes from the electron pair of the first C-H bond to that of the second
 In 1959 Martin Karplus computed the steps of such pairs, with a small number of electrons at a time [@karplus1959]. We read only the summary of his paper. The curve of step and angle carries his name [@wikipediakarplus2026]. Chemists use a curve with three numbers, which are fitted to measured steps:
 
 ::: definition def:cpl-karplus-curve (Karplus curve) {lean="none: a fitted curve"}
-The **[[karplus-curve|Karplus curve]]** gives the step $J$ between two hydrogens on neighbouring carbon atoms as a function of the dihedral angle $\varphi$ between their bonds:
+The **Karplus curve** gives the step $J$ between two hydrogens on neighbouring carbon atoms as a function of the dihedral angle $\varphi$ between their bonds:
 $$ J(\varphi) = A\cos^2\varphi + B\cos\varphi + C . $$ {#eq:cpl-karplus}
 The numbers $A$, $B$ and $C$ depend on the other atoms at the two carbon atoms.
 :::
@@ -45,9 +45,9 @@ Two C-H bonds, seen along the C-C bond, and the step that belongs to the angle. 
 
 ## A step is a clue about an angle {#sec:cpl-backwards}
 
-Now read the curve backwards. Somebody measures 10 Hz. On the lower curve only angles above 170° give so much. So the two C-H bonds point in opposite directions, and all other forms are struck out. A step of 2 Hz fits angles near 70° and near 100°, and it strikes out everything near 0° and 180°.
+Now read the curve backwards. Somebody measures 10 Hz. On the lower curve only angles above 170° give so much. On the upper curve angles near 31° and 141° do it, too. So which of them is it? Two C-H bonds in a chain mostly stand staggered, at 60° or at 180°. For 60° the curves give 2.8 and 4.5 Hz, and that is far too small. So 10 Hz excludes the 60° form on both curves, and the form with opposite bonds is still on the list. A step of 2 Hz strikes out everything near 0° and near 180°, also on both curves.
 
-And what if somebody measures 5.3 Hz? The curve has two angles for it, near 38° and near 130°. And there is a third answer: a bond that turns freely has this step as its mean. The curve does not decide among the three. A step in the middle of the range tells you little. The large ones and the small ones tell you more.
+And what if somebody measures 5.3 Hz? The lower curve has two angles for it, near 38° and near 130°. And there is a third answer: a bond that turns freely has this step as its mean. The curve does not decide among the three. A step in the middle of the range tells you little. The large ones and the small ones tell you more.
 
 ## In a chair {#sec:cpl-chair}
 
@@ -61,7 +61,7 @@ Rings like that of cyclohexane sit in a chair (O1, Chapter 5). Each carbon atom 
 Neighbours on a chair. Left, two axial hydrogens on opposite sides, about 180°. Right, one equatorial and one axial, about 60°. The numbers are those of glucose.
 :::
 
-Glucose in water is a fine test. Its ring exists in two forms that differ at one carbon atom only, the first one. In the beta form the hydrogen there is axial, and so is that of the next carbon. In the alpha form the first hydrogen is equatorial. The record 15 of the BMRB has both in one tube. In the measured curve one doublet stands at 4.64 ppm with a step of 7.9 Hz, and the other one at 5.22 ppm with 3.75 Hz [@bmrb2026]. The large step belongs to the axial pair, and the small one to the other pair. You can read the hand of a sugar from a pair of dividers.
+Glucose in water is a fine test. Its ring exists in two forms that differ at one carbon atom only, the first one. In the beta form the hydrogen there is axial, and so is that of the next carbon. In the alpha form the first hydrogen is equatorial. The record 15 of the BMRB has both in one tube. In the measured curve one doublet stands at 4.64 ppm with a step of 7.9 Hz, and the other one at 5.22 ppm with 3.75 Hz [@bmrb2026]. The large step belongs to the axial pair, and the small one to the other pair. A pair of dividers tells you which form of the sugar you have.
 
 But look at the numbers, too. Our curve says 10.3 and 2.8 Hz, and nature says 7.9 and 3.75. The oxygen atoms at the first carbon change the step. "Large or small" is safe. "This angle is 148 degrees" would not be.
 
