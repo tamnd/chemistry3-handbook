@@ -12,7 +12,7 @@ You turn the pages of your memory. Was there a reaction with an alcohol *and* a 
 
 But look at what you do have. You know which pairs are rich. You know which places are poor. You know what a base does with a proton, and what a pair does with a carbon atom that has a bromine atom on it. You can turn a chain in your mind. Nobody told you the name, and you do not need it. A name is a label that somebody puts on the box when the work is done.
 
-This chapter has no new reaction. It takes the thirteen chapters before it and lays them on one sheet. At the end there are twenty molecules, each with a partner, that this book has not solved for you. You will not know them all. You will know how to begin with each one, and you will know how sure you are. That is the difference between a list and a science.
+This chapter has no new reaction. It takes the thirteen chapters before it and lays them on one sheet. At the end there are twenty molecules, each with a partner and five empty lines. You will not know them all. You will know how to begin with each one, and you will know how sure you are. That is the difference between a list and a science.
 
 ## Goals
 
