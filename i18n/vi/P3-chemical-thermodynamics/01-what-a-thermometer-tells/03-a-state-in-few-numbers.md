@@ -36,7 +36,7 @@ Một chiếc cốc, một chiếc chai và một chiếc phích, và những g�
 
 ## Hai con số định hết phần còn lại {#sec:zer-two-numbers}
 
-Bây giờ hãy lấy một hệ kín đơn giản hết mức: 1 mol helium trong một xi lanh có pít tông. Bạn có thể nói gì về nó? Nó có thể tích, áp suất, nhiệt độ, khối lượng riêng, năng lượng. Có màu nữa, hoặc không màu. Danh sách thì dài. Bạn có phải đo tất cả không?
+Bây giờ hãy lấy một hệ kín đơn giản hết mức: 1 mol helium trong một xi lanh có pit-tông. Bạn có thể nói gì về nó? Nó có thể tích, áp suất, nhiệt độ, khối lượng riêng, năng lượng. Có màu nữa, hoặc không màu. Danh sách thì dài. Bạn có phải đo tất cả không?
 
 Hãy thử xem. Có người cho bạn biết thể tích là 20 L và nhiệt độ là 300 K. Khi ấy áp suất không còn tự do nữa. Định luật chất khí cho 1,25 bar, và nếu đo, bạn sẽ thấy đúng như thế. Khối lượng riêng cũng đã được định, vì có 4,00 g trong 20 L. Năng lượng của các nguyên tử cũng vậy. Hai con số, và mọi thứ còn lại đi theo.
 

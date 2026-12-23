@@ -30,10 +30,10 @@ Tập F1 đã cho thấy điều này bằng con số ở @sec:state-or-path. �
 ::: example ex:zer-two-ways-one-state (Hai đường đến một trạng thái)
 *Hệ.* 1 mol khí lí tưởng gồm các nguyên tử riêng lẻ, như helium, trong một xi lanh. Nó bắt đầu ở 10 L và \qty{300}{K}, và kết thúc ở 20 L và \qty{360}{K}. Nguyên tử của một chất khí như thế chỉ có năng lượng của chuyển động, $U = \frac{3}{2}nRT$ (@sec:var-two-capacities).
 
-*Đường 1, nóng lên trước.* Pít tông được khoá, và khí được làm nóng từ 300 K đến 360 K. Không có công nào. Nhiệt là $q = \frac{3}{2} \times \qty{8.314}{J/(mol.K)} \times \qty{1}{mol} \times \qty{60}{K} = \qty{748}{J}$. Rồi khí nở ra từ từ trong một bể ở 360 K. Năng lượng của nó giữ nguyên, nên nó sinh công bao nhiêu thì nhận vào bấy nhiêu nhiệt:
+*Đường 1, nóng lên trước.* Pit-tông được khoá, và khí được làm nóng từ 300 K đến 360 K. Không có công nào. Nhiệt là $q = \frac{3}{2} \times \qty{8.314}{J/(mol.K)} \times \qty{1}{mol} \times \qty{60}{K} = \qty{748}{J}$. Rồi khí nở ra từ từ trong một bể ở 360 K. Năng lượng của nó giữ nguyên, nên nó sinh công bao nhiêu thì nhận vào bấy nhiêu nhiệt:
 $$ w = -nRT \ln\frac{V_2}{V_1} = -\qty{8.314}{} \times \qty{360}{} \times \ln 2 \;\mathrm{J} = \qty{-2075}{J}, \qquad q = \qty{+2075}{J}. $$
 
-*Đường 2, nở ra trước.* Khí nở ra từ từ trong một bể ở 300 K. Cùng công thức ấy với 300 K cho $w = \qty{-1729}{J}$ và $q = \qty{+1729}{J}$. Rồi pít tông được khoá, và khí được làm nóng bằng 748 J.
+*Đường 2, nở ra trước.* Khí nở ra từ từ trong một bể ở 300 K. Cùng công thức ấy với 300 K cho $w = \qty{-1729}{J}$ và $q = \qty{+1729}{J}$. Rồi pit-tông được khoá, và khí được làm nóng bằng 748 J.
 
 *Các tổng.* Trên đường 1, nhiệt là $748 + 2075 = \qty{2823}{J}$, còn trên đường 2 là $1729 + 748 = \qty{2477}{J}$. Hai số lệch nhau 346 J, và hai công cũng lệch nhau chừng ấy. Nhưng
 $$ \qty{2823}{} - \qty{2075}{} = \qty{748}{J} \qquad \text{và} \qquad \qty{2477}{} - \qty{1729}{} = \qty{748}{J}. $$

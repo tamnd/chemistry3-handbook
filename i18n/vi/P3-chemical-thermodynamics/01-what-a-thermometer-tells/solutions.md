@@ -97,7 +97,7 @@ Que đo nhận $30 \times 0{,}45 = \qty{13.5}{J}$ cho mỗi kelvin.
 1. $T = pV/(nR)$. A có 10 L và 2,49 bar, nên ở 300 K. B có 20 L và 2,49 bar, nên ở 600 K. C có 20 L và 1,25 bar, nên lại ở 300 K.
 2. Cả ba đều là đoạn thẳng. Từ A đến B, áp suất không đổi, nên $T$ tỉ lệ với $V$, và đường thẳng hướng về gốc toạ độ. Từ B đến C, thể tích không đổi, và đường đi thẳng xuống. Từ C đến A, nhiệt độ không đổi, và đường nằm ngang.
 3. Vẫn sáu phân tử ấy trong mỗi hình. A có thể tích nhỏ. B và C có thể tích gấp đôi. Các mũi tên ở B dài hơn, khoảng $\sqrt{2}$ lần. Ở A và C chúng bằng nhau.
-4. Không có công từ B đến C, vì pít tông đứng yên. $\Delta U = 0$ từ C đến A, vì $U$ của khí lí tưởng chỉ phụ thuộc vào $T$.
+4. Không có công từ B đến C, vì pit-tông đứng yên. $\Delta U = 0$ từ C đến A, vì $U$ của khí lí tưởng chỉ phụ thuộc vào $T$.
 :::
 
 ::: solution exr:zer-sauna-and-pot

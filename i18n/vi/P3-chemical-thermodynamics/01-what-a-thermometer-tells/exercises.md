@@ -99,7 +99,7 @@ Hãy dùng hàng của nitơ trong bảng ở @sec:zer-bulb.
 
 1. Tìm $T$ ở A, B và C.
 2. Vẽ lại chuyến đi ấy với $T$ theo $V$. Ở đó, những bước nào là đoạn thẳng?
-3. Phác chiếc xi lanh có pít tông ở A, B và C, mỗi hình có sáu phân tử. Vẽ cho mỗi phân tử một mũi tên chỉ tốc độ của nó.
+3. Phác chiếc xi lanh có pit-tông ở A, B và C, mỗi hình có sáu phân tử. Vẽ cho mỗi phân tử một mũi tên chỉ tốc độ của nó.
 4. Ở bước nào không có công? Ở bước nào $\Delta U = 0$?
 :::
 
