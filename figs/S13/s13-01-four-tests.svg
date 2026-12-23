@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure s13-01-four-tests from figs/S13/s13-01-four-tests.py, function tests; fig:ray-four-tests -->
-<metadata id="m3-figure">{"name": "s13-01-four-tests", "source": "figs/S13/s13-01-four-tests.py", "function": "tests", "labels": ["fig:ray-four-tests"], "sha256": "7403a8d6f1f36f9768609395389fd5dcbce9487068cd8714a246491834e75e31", "kind": "drawing", "alt": "A table with four rows. Shadow: the cross gives a sharp shadow; light can do this, a minus charge can do this. Plates: the ray goes to the plus plate; light cannot, a minus charge can. Magnet: the ray bends; light cannot, a minus charge can. Cup: a metal cup gets a minus charge; light cannot, a minus charge can."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-four-tests", "source": "figs/S13/s13-01-four-tests.py", "function": "tests", "labels": ["fig:ray-four-tests"], "sha256": "40924354f55d42784144a348b555b06076a531849ffaf8190ecf299a60885efd", "kind": "drawing", "alt": "A table with four rows. Shadow: the cross gives a sharp shadow; light can do this, a minus charge can do this. Plates: the ray goes to the plus plate; light cannot, a minus charge can. Magnet: the ray bends; light cannot, a minus charge can. Cup: a metal cup gets a minus charge; light cannot, a minus charge can."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

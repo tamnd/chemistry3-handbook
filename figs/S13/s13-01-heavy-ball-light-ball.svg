@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.79pt" height="133.27pt" viewBox="0 0 291.79 133.27">
 <!-- figure s13-01-heavy-ball-light-ball from figs/S13/s13-01-heavy-ball-light-ball.py, function balls; fig:ray-heavy-light -->
-<metadata id="m3-figure">{"name": "s13-01-heavy-ball-light-ball", "source": "figs/S13/s13-01-heavy-ball-light-ball.py", "function": "balls", "labels": ["fig:ray-heavy-light"], "sha256": "0fd789959a3d5edf69181e66440098f2bec4f4002421f746a7624528e4dfc819", "kind": "drawing", "alt": "Two balls of the same size fly from left to right through a wind that blows upward in the picture. The table tennis ball is carried far to the side. The steel ball leaves its straight line only a little."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-heavy-ball-light-ball", "source": "figs/S13/s13-01-heavy-ball-light-ball.py", "function": "balls", "labels": ["fig:ray-heavy-light"], "sha256": "bbd9ab04d434c6203b5dee1937e0f422102bd30f31078aee091f1d6fd5954b13", "kind": "drawing", "alt": "Two balls of the same size fly from left to right through a wind that blows upward in the picture. The table tennis ball is carried far to the side. The steel ball leaves its straight line only a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

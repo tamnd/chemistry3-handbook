@@ -56,11 +56,11 @@ The five points of the vitamin C clock have the sums $\sum x_i = 459$ and $\sum 
 | 56 | 72 | $-35.8$ | 1281.64 | $-2577.6$ |
 | 83 | 120 | $-8.8$ | 77.44 | $-1056.0$ |
 | 111 | 161 | 19.2 | 368.64 | 3091.2 |
-| 167 | 227 | 75.2 | 5655.04 | 17070.4 |
-| **sum** | | 0 | 9862.8 | 14237.2 |
+| 167 | 227 | 75.2 | 5655.04 | 17,070.4 |
+| **sum** | | 0 | 9862.8 | 14,237.2 |
 
 The third column adds to zero. If yours does not, look for the slip there before you go on. Then
-$$ B = \frac{14237.2}{9862.8} = 1.4435, \qquad A = 125.2 - 1.4435 \times 91.8 = -7.3. $$
+$$ B = \frac{14{,}237.2}{9862.8} = 1.4435, \qquad A = 125.2 - 1.4435 \times 91.8 = -7.3. $$
 The best line is $y = -7.3 + 1.444\,x$. This is line (c) of the last section. For each milligram of vitamin C the blue comes 1.44 s later.
 
 Does it make sense? The line through the first and the last point has the slope 1.448, so we are close to it. At $x = 91.8$ the line has the height $-7.3 + 132.5 = 125.2$, as it must.
@@ -71,7 +71,7 @@ Keep the digits of $B$ until the end. With $B = 1.4$ the constant would come out
 You can see the formula, too. Draw a rectangle from the mean point to each point. Its width is $X_i$, and its height is $y_i - \bar{y}$. The five areas add up to $S_{xy}$, for the $\bar{y}$ adds nothing: it is multiplied by $\sum X_i = 0$. Then draw a square on each width. The slope is all the rectangles over all the squares, as in @fig:fit-rectangles-and-squares.
 
 ::: figure fig:fit-rectangles-and-squares {fig=f3-09-rectangles-and-squares width=0.9}
-The slope as one area over another. Left: for each point a rectangle from the mean point to it. Right: a square on the same width. The rectangles have 14237 units of area together and the squares 9863, so the slope is 1.44. The last point brings more than half of both.
+The slope as one area over another. Left: for each point a rectangle from the mean point to it. Right: a square on the same width. The rectangles have 14,237 units of area together and the squares 9863, so the slope is 1.44. The last point brings more than half of both.
 :::
 
 The picture shows who has a say. The last point is 75 units out and brings more than half of the area. The point at 83 is only 9 units from the middle and brings next to nothing. For the slope, the ends count.

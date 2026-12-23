@@ -1,0 +1,1 @@
+- Fixed: large numbers in F3 follow one rule in the text and the figures: four digits have no sign (2349), and from 10,000 on a comma stands between the thousands.

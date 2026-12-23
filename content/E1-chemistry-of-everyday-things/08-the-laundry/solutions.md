@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:fifteen-heaps
-1. Hardly. The pack names the classes that have more than 0.2 percent, so there is some soap. It can be tiny.
+1. No. The pack names a class when there is more than 0.2 percent of it, so there is some soap. But it can be as little as that.
 2. Less than 15 percent and less than 5 percent make less than 20 percent. Of 60 g this is less than 12 g.
 3. There is at least as much perfume as protease by mass. The list does not say how much there is of either.
 :::
@@ -41,7 +41,7 @@ title: Solutions
 ## First steps
 
 ::: answer exr:lau-list-without-jobs
-Loosen fat: the two surfactants and soap. Clear the water: zeolites, polycarboxylates. Cut: protease, amylase. Take the colour: the bleach. Change the look: perfume. It is a powder, because it has a bleach.
+Loosen fat: the two surfactants and soap. Clear the water: zeolites, polycarboxylates. Cut: protease, amylase. Take the colour: the bleach. Change the look: perfume. It is a powder: a zeolite does not dissolve and would sink to the bottom of a bottle.
 :::
 
 ::: solution exr:lau-list-without-jobs
@@ -87,7 +87,7 @@ The product for wool is not weak, it leaves out what harms wool. A powder for wh
 :::
 
 ::: solution exr:lau-two-towns
-The first town uses $20\,000 \times 55 = 1\,100\,000$ g, 1.1 t in a week, and the second one $20\,000 \times 100$ g, 2.0 t. The dirt needs 40 g in both. So 15 g of each dose are for the water in the first town, 0.3 t in a week, and 60 g in the second, 1.2 t in a week. When the second town gets water as soft as that of the first, it saves 45 g for each wash. That is 0.9 t in a week and 47 t in a year. The plant needs a softener of its own, so not all of this is won.
+The first town uses $20{,}000 \times 55 = 1{,}100{,}000$ g, 1.1 t in a week, and the second one $20{,}000 \times 100$ g, 2.0 t. The dirt needs 40 g in both. So 15 g of each dose are for the water in the first town, 0.3 t in a week, and 60 g in the second, 1.2 t in a week. When the second town gets water as soft as that of the first, it saves 45 g for each wash. That is 0.9 t in a week and 47 t in a year. The plant needs a softener of its own, so not all of this is won.
 :::
 
 ::: answer exr:lau-bleach-in-a-dose
@@ -131,7 +131,7 @@ Some 500 m³ in a day, about 10 L for each person. Your assumptions decide the n
 :::
 
 ::: solution exr:lau-water-of-a-town
-One way: with 2.5 people in a household there are 20 000 households. Each washes four times a week. That makes 80 000 washes in a week, and about 11 000 in a day. A whole wash with rinses takes perhaps 50 L. So the town uses $11\,000 \times 50 = 550\,000$ L, or about 550 m³ in a day, and each person 11 L. If your answer lies between 200 and 1500 m³, your assumptions were sensible.
+One way: with 2.5 people in a household there are 20,000 households. Each washes four times a week. That makes 80,000 washes in a week, and about 11,000 in a day. A whole wash with rinses takes perhaps 50 L. So the town uses $11{,}000 \times 50 = 550{,}000$ L, or about 550 m³ in a day, and each person 11 L. If your answer lies between 200 and 1500 m³, your assumptions were sensible.
 :::
 
 ## An evening each
@@ -141,7 +141,7 @@ Count in moles. One gram of the enzyme is $1/M$ mol. If each molecule makes $n$ 
 :::
 
 ::: answer exr:lau-own-mass
-One gram of enzyme is $1/M$ mol. With $n$ cuts for each molecule there are $n/M$ mol of pieces, and they weigh $nm/M$ grams. This is more than one gram when $n > M/m$. The mass of the enzyme has dropped out, so it holds for a gram and for a milligram. With the numbers, $n > 27\,000/1100 = 24.5$. So 25 cuts are enough, and at one cut per second this takes less than half a minute. In half an hour it is 1800 cuts, and the pieces weigh 73 times as much as the enzyme.
+One gram of enzyme is $1/M$ mol. With $n$ cuts for each molecule there are $n/M$ mol of pieces, and they weigh $nm/M$ grams. This is more than one gram when $n > M/m$. The mass of the enzyme has dropped out, so it holds for a gram and for a milligram. With the numbers, $n > 27{,}000/1100 = 24.5$. So 25 cuts are enough, and at one cut per second this takes less than half a minute. In half an hour it is 1800 cuts, and the pieces weigh 73 times as much as the enzyme.
 :::
 
 ::: hint exr:lau-one-cut
@@ -149,7 +149,7 @@ Now the number of cuts is the number of enzyme molecules. How many moles of cuts
 :::
 
 ::: answer exr:lau-one-cut
-One gram of stain in pieces of 1100 g/mol needs $1/1100 = 9.1 \times 10^{-4}$ mol of cuts. That would be as many moles of enzyme, and $27\,000/1100 = \qty{24.5}{g}$. This is more than 300 times the 0.075 g of the dose, and a third of the whole dose of 75 g, for one gram of dirt. A catalyst does not need to be there in the amount of the thing that it changes. An enzyme that works once would be a bad surfactant with a high price.
+One gram of stain in pieces of 1100 g/mol needs $1/1100 = 9.1 \times 10^{-4}$ mol of cuts. That would be as many moles of enzyme, and $27{,}000/1100 = \qty{24.5}{g}$. This is more than 300 times the 0.075 g of the dose, and a third of the whole dose of 75 g, for one gram of dirt. A catalyst does not need to be there in the amount of the thing that it changes. An enzyme that works once would be a bad surfactant with a high price.
 :::
 
 ::: hint exr:lau-above-hundred
@@ -165,7 +165,7 @@ First find the grams of phosphorus in one old dose. Then count the washes of a y
 :::
 
 ::: answer exr:lau-town-phosphorus
-An old dose has $75 \times 0.25 = \qty{18.75}{g}$ of triphosphate, and a quarter of it, 4.7 g, is phosphorus. There are $100\,000 \times 52 = 5.2$ million washes in a year. Before: $5.2 \times 10^6 \times 4.7 = 24 \times 10^6$ g, 24 t. After: less than $5.2 \times 10^6 \times 0.5$ g, 2.6 t. The lake can still be green. Phosphorus comes from farms and from the toilets of the town, too, and the mud of a lake gives back some that came in years ago.
+An old dose has $75 \times 0.25 = \qty{18.75}{g}$ of triphosphate, and a quarter of it, 4.7 g, is phosphorus. There are $100{,}000 \times 52 = 5.2$ million washes in a year. Before: $5.2 \times 10^6 \times 4.7 = 24 \times 10^6$ g, 24 t. After: less than $5.2 \times 10^6 \times 0.5$ g, 2.6 t. The lake can still be green. Phosphorus comes from farms and from the toilets of the town, too, and the mud of a lake gives back some that came in years ago.
 :::
 
 ::: hint exr:lau-fair-test

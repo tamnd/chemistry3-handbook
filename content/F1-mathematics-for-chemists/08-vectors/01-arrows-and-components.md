@@ -26,7 +26,7 @@ Move the whole molecule 1.0 Å to the right and 0.5 Å up. All places change. Bu
 The same molecule at two places. The places of the atoms are different. The arrow from O to the first H has the same two numbers.
 :::
 
-::: definition def:vec-arrow (Arrow)
+::: definition def:vec-arrow (Arrow) {lean="none: a definition, with nothing to prove"}
 An [arrow]{.idx}, or [vector]{.idx}, says how far and in which direction. The arrow from the point $P$ to the point $Q$ has three numbers, its [components]{.idx}. They are the coordinates of the tip minus the coordinates of the tail:
 $$ \mathbf{r} = (x_Q - x_P,\; y_Q - y_P,\; z_Q - z_P). $$ {#eq:vec-difference}
 Two arrows are equal when their three components are equal. It does not matter where they are drawn.
@@ -46,7 +46,7 @@ Walk from O to the first H, and from there to the second H. Where are you? At th
 Left: from O to one H, and from there to the other H, is as good as the direct way. Right: the steps to the right add for themselves, and so do the steps up.
 :::
 
-::: derivation der:vec-add (Components add one by one)
+::: derivation der:vec-add (Components add one by one) {lean="none: one subtraction for each component, and a proof would only repeat it"}
 The first arrow goes from $P$ to $Q$, and the second from $Q$ to $R$. Look only at the first component.
 
 1. The first arrow has $x_Q - x_P$.

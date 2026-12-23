@@ -1,1 +1,0 @@
-- Fixed: in the moving ladder of potentials (P2, Chapter 11) the number of fluorine, 2.89 V, was cut off at the lower edge. The picture is now a little higher.

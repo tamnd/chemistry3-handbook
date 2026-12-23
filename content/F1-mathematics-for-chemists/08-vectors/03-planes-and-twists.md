@@ -34,7 +34,7 @@ With $\mathbf{a}\cdot\mathbf{b} = ab\cos\theta$ this gives $|\mathbf{n}|^2 = a^2
 $$ |\mathbf{n}| = ab\sin\theta. $$ {#eq:vec-cross-length}
 :::
 
-::: definition def:vec-cross (Vector product)
+::: definition def:vec-cross (Vector product) {lean="none: a definition, with nothing to prove"}
 The **vector product** $\mathbf{a}\times\mathbf{b}$ is the arrow of @eq:vec-cross. It stands upright on $\mathbf{a}$ and on $\mathbf{b}$, and its length is $ab\sin\theta$.
 :::
 
@@ -88,7 +88,7 @@ Back to the three models. Hydrogen peroxide is a chain, H-O-O-H. The first three
 Hydrogen peroxide with its two planes. Each plane has three of the four atoms. They meet in the O-O bond.
 :::
 
-::: definition def:vec-dihedral (Dihedral angle)
+::: definition def:vec-dihedral (Dihedral angle) {lean="none: a definition, with nothing to prove"}
 Four atoms A, B, C and D make a chain. The **dihedral angle** of the chain is the angle between the plane of A, B, C and the plane of B, C, D. It is 0° when A and D are on the same side of the middle bond, and 180° when the chain is stretched.
 
 Look along the middle bond, with B in front. The angle is positive when you turn with the clock from A to D, and negative when you turn against it.
@@ -107,6 +107,10 @@ With @eq:vec-dot we get
 $$ \cos\varphi = \frac{\mathbf{m}\cdot\mathbf{n}}{m\,n}, \qquad \mathbf{m} = \mathbf{a}\times\mathbf{b}, \quad \mathbf{n} = \mathbf{b}\times\mathbf{c}. $$ {#eq:vec-dihedral}
 
 *The sign.* The cosine cannot tell $+\varphi$ from $-\varphi$. But the number $\mathbf{a}\cdot\mathbf{n}$ can. It is zero when A lies in the plane of the other three. It changes its sign when A passes from one side of this plane to the other. With our order of the arrows, plus means with the clock.
+:::
+
+::: lean der:vec-dihedral
+**A computer checked this.** Lean checked that the angle between $\mathbf{m}$ and $\mathbf{n}$ is the angle that you see along the middle bond. This is the angle between the arrow from B to A and the arrow from C to D. For the sign it put the middle bond on an axis and turned D by an angle $\varphi$ with the clock. Then $\mathbf{a}\cdot\mathbf{n}$ is a positive number times $\sin\varphi$. For the vector product it checked the length in @eq:vec-cross-length. It also checked that each arrow that is upright on both $\mathbf{a}$ and $\mathbf{b}$ is a multiple of the arrow in @eq:vec-cross. One condition went in as it is: no three atoms that follow each other lie on one line, because then there is no plane.
 :::
 
 ::: example ex:vec-peroxide (The missing number of hydrogen peroxide)

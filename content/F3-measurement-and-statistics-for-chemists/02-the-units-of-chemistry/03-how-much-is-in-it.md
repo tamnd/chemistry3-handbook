@@ -57,7 +57,7 @@ What happens if you put the bottle in the sun? The liquid gets warmer and swells
 A trace in water would have many zeros as a fraction. So people multiply by a million instead of by a hundred and write [ppm]{.idx}, parts per million. For a billion they write [ppb]{.idx}. The idea is the same as for the percent, and so is the weak point: parts of *what* in a million of *what*?
 
 In water with only traces in it there is a comfortable answer. One litre weighs about a kilogram, and a kilogram has a million milligrams:
-$$ \qty{1}{mg/L} \approx \frac{\qty{1}{mg}}{\qty{1}{kg}} = \frac{\qty{1}{mg}}{1\,000\,000\ \unit{mg}} = 1\ \text{ppm by mass}. $$
+$$ \qty{1}{mg/L} \approx \frac{\qty{1}{mg}}{\qty{1}{kg}} = \frac{\qty{1}{mg}}{1{,}000{,}000\ \unit{mg}} = 1\ \text{ppm by mass}. $$
 So a report on drinking water may say "mg/L" or "ppm", and both have the same number. Remember where the sign ≈ comes from. In the syrup a litre weighs 1235 g, and there 1 mg/L is only 0.81 ppm.
 
 How little is it? @fig:usi-ppm-ladder puts one cube of sugar into larger and larger amounts of water.

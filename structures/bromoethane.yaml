@@ -1,0 +1,22 @@
+id: bromoethane
+name: bromoethane
+formula: C2H5Br
+charge: 0
+smiles: "CCBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.167]
+    - [0, 0.333]
+    - [0.866, -0.167]
+space:
+  source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
+  xyz:
+    - [-1.314, 0.39, 0]
+    - [-0.208, -0.639, 0]
+    - [1.522, 0.249, 0]
+    - [-1.261, 1.033, 0.885]
+    - [-2.291, -0.104, 0]
+    - [-1.261, 1.033, -0.885]
+    - [-0.242, -1.268, -0.893]
+    - [-0.242, -1.268, 0.893]
