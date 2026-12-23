@@ -34,6 +34,7 @@ The map has 248 volumes and about 100,000 pages of budget on 12 shelves: 25 scho
 | [volumes/S15.md](volumes/S15.md) | The detailed plan of S15, on the mole, equations and concentration: 12 chapters, eight of which can start at once, with a short way for a reader of grade 8 and the pages that go one step further |
 | [volumes/E1.md](volumes/E1.md) | The detailed plan of E1, one house on one ordinary day: 14 chapters, thirteen of which can start at once, with the ideas that each chapter tells from zero, the products that must never meet and a list of what is not checked |
 | [volumes/A1.md](volumes/A1.md) | The detailed plan of A1, quantitative analysis: 14 chapters, eleven of which can start at once, with the shared tables of constants and certificates, the milestone of one tablet, and nine home labs that use only a kitchen scale, food, water and paper |
+| [volumes/A2.md](volumes/A2.md) | The detailed plan of A2, structure determination by spectroscopy: 14 cases, twelve of which can start at once, with their sections, figures, labs, problems, data and sources, shared tables of shifts and masses, and thirty sealed files |
 | [40-the-chapter.md](40-the-chapter.md) | The chapter standard: the parts of a chapter, the voice, the three views, the forms of the text |
 | [41-experiments.md](41-experiments.md) | Kitchen labs, phone labs, supervised labs, real data labs, the kits |
 | [42-figures-and-code.md](42-figures-and-code.md) | Figures as programs, molecules in 3D, photographs, simulations in Go, the checks on all of them |

@@ -39,7 +39,7 @@ The pressures and the limits are from the database [@pubchem2026, compounds 3283
 A bottle of acetone stands in a room at 20 °C. By how many times is the air over the liquid above the lower limit?
 
 The vapour pressure is 24 kPa, so the share is
-$$ \frac{\qty{24}{kPa}}{\qty{101.3}{kPa}} = 0.24 = 24\,\%. $$
+$$ \frac{\qty{24}{kPa}}{\qty{101.3}{kPa}} = \qty{0.24}{} = 24\,\%. $$
 The lower limit is 2.5 %. With the share before rounding, 23.7 %, this is $23.7 / 2.5 = 9.5$ times. For ethanol the share is 5.7 % and the limit 3.3 %, which is 1.7 times.
 
 Now look at the upper limit. For acetone it is 12.8 %, and 24 % is more. So the air *inside* the closed bottle is too rich to burn. Is an open bottle safe, then? No. At the mouth the vapour meets fresh air. On its way from 24 % to nothing it has to pass through every percentage between 12.8 and 2.5, and there it can burn.
@@ -84,7 +84,7 @@ The pressure that we need is 3.3 % of 101.3 kPa, which is 3.34 kPa. The logarith
 | 302.35 K | 0.003307 K⁻¹ | 2.303 |
 
 The logarithm of 3.34 is 1.207. That is $1.207/2.303 = 0.524$ of the way from the first point to the second. The two values of $1/T$ are 0.000450 K⁻¹ apart, and we go the same part of that way:
-$$ \frac{1}{T} = \qty{0.003757}{K^{-1}} - 0.524 \cdot \qty{0.000450}{K^{-1}} = \qty{0.003521}{K^{-1}}, $$
+$$ \frac{1}{T} = \qty{0.003757}{K^{-1}} - \qty{0.524}{} \cdot \qty{0.000450}{K^{-1}} = \qty{0.003521}{K^{-1}}, $$
 so $T = \qty{284}{K}$, or about 11 °C.
 
 The measured values lie between 12 °C and 14 °C. The sum comes out one to three degrees low. For a decision that is the safe side.

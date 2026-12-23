@@ -1,0 +1,53 @@
+# S15, chapter 2. One cube of the silicon crystal to turn, with a switch for the kind of atom that counts. 8 corner atoms count one eighth each,
+# 6 face atoms one half each, 4 inside atoms count whole: 1 + 3 + 4 = 8. Edge 543.1 pm. The balls are signs and not sizes. The still picture is
+# figs/S15/s15-02-turn-the-silicon-cell.py.
+uses: space
+inputs:
+  - key: step
+    label: {en: "Count: 1 corners, 2 and faces, 3 and inside", vi: "Đếm: 1 góc, 2 thêm mặt, 3 thêm bên trong"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 14
+readout:
+  - key: drawn
+    label: {en: "Atoms that you have counted in the drawing", vi: "Số nguyên tử đã đếm trong hình"}
+    digits: 0
+  - key: own
+    label: {en: "Atoms that belong to this cube", vi: "Số nguyên tử thuộc về khối này"}
+    digits: 0
+say:
+  guess:
+    en: "Turn the cube. How many atoms do you see, and how many of them belong to this cube?"
+    vi: "Hãy xoay khối. Bạn thấy bao nhiêu nguyên tử, và bao nhiêu trong số đó thuộc về khối này?"
+  corners:
+    en: "Eight cubes meet at each corner, so each corner atom counts one eighth. Eight eighths are 1."
+    vi: "Ở mỗi góc có tám khối gặp nhau, nên mỗi nguyên tử ở góc tính một phần tám. Tám phần tám là 1."
+  faces:
+    en: "Two cubes share each face, so each face atom counts one half. Six halves are 3."
+    vi: "Mỗi mặt là chung của hai khối, nên mỗi nguyên tử ở mặt tính một nửa. Sáu nửa là 3."
+  inside:
+    en: "The four atoms inside count whole. 1 + 3 + 4 = 8, and not 18."
+    vi: "Bốn nguyên tử bên trong tính trọn. 1 + 3 + 4 = 8, chứ không phải 18."
+# By hand: 8 / 8 = 1; 1 + 6 / 2 = 4; 4 + 4 = 8. In the drawing 8, 14 and 18.
+checks:
+  - in: {step: 0, turn: 20, tilt: 14}
+    out: {drawn: 0, own: 0, say: guess}
+  - in: {step: 1, turn: 20, tilt: 14}
+    out: {drawn: 8, own: 1, say: corners}
+  - in: {step: 2, turn: 0, tilt: 0}
+    out: {drawn: 14, own: 4, say: faces}
+  - in: {step: 3, turn: 45, tilt: 30}
+    out: {drawn: 18, own: 8, say: inside}

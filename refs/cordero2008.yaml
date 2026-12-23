@@ -11,3 +11,4 @@ open: false
 note: Only the abstract was read. The radii come from the element pages of PubChem, which name this paper as the source.
 uses:
   I1/01: The covalent radii of the elements.
+  I1/10: "The radii of sulfur and tellurium, for the room round the atom."

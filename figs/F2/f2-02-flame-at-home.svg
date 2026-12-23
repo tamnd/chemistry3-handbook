@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="166.25pt" viewBox="0 0 373.25 166.25">
 <!-- figure f2-02-flame-at-home from figs/F2/f2-02-flame-at-home.py, function flame_at_home; fig:lbl-flame-at-home -->
-<metadata id="m3-figure">{"name": "f2-02-flame-at-home", "source": "figs/F2/f2-02-flame-at-home.py", "function": "flame_at_home", "labels": ["fig:lbl-flame-at-home"], "sha256": "430ecdb98026ce9b43c07f7693b860a7fa571b2fef76a42850e17c13243a0e34", "kind": "drawing", "alt": "Three things with the flame diamond. A: a spray can, Extremely flammable aerosol. B: a bottle of propan-2-ol, Highly flammable liquid and vapour. C: a small gas bottle with propane, Extremely flammable gas."}</metadata>
+<metadata id="m3-figure">{"name": "f2-02-flame-at-home", "source": "figs/F2/f2-02-flame-at-home.py", "function": "flame_at_home", "labels": ["fig:lbl-flame-at-home"], "sha256": "e6a902117496ed3bd2d1ca3abc725c12303fd31a14415525ba3176c674816a49", "kind": "drawing", "alt": "Three things with the flame diamond. A: a spray can, Extremely flammable aerosol. B: a bottle of propan-2-ol, Highly flammable liquid and vapour. C: a small gas bottle with propane, Extremely flammable gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -265,32 +265,32 @@
 <path fill="#000000" d="M 317.69 69.96 L 317.35 70.75 L 317.18 71.6 L 317.12 72.33 L 317.1 74.05 L 316.98 75.21 L 316.67 76.25 L 316.28 77.3 L 316.02 77.07 L 315.86 76.68 L 315.4 75.12 L 315.18 74.5 L 314.81 74.08 L 314.5 73.91 L 314.27 73.86 L 314.11 73.86 L 314.19 74.39 L 314.22 74.82 L 313.88 76.39 L 313.82 77.19 L 313.94 78.14 L 314.3 79.02 L 313.91 78.82 L 313.54 78.48 L 312.58 77.21 L 312.24 76.85 L 311.99 76.68 L 312.1 78.99 L 312.24 80.21 L 312.58 81.42 L 313.06 82.52 L 312.38 82.38 L 311.73 82.07 L 311.14 81.62 L 310.12 80.66 L 310.63 83.05 L 311.09 84.69 L 311.68 85.99 L 311.96 86.5 L 312.3 86.92 L 313.03 87.54 L 313.54 87.8 L 314.13 88 L 315.49 88.28 L 317.55 88.5 L 316.84 88.3 L 316.22 88.05 L 315.63 87.68 L 315.12 87.32 L 314.61 86.75 L 314.22 86.19 L 313.88 85.45 L 313.74 85.06 L 313.74 84.92 L 313.77 84.83 L 314.16 85.23 L 314.75 85.54 L 315.49 85.71 L 316.16 85.74 L 315.35 84.36 L 315.04 83.73 L 315.04 83.28 L 315.18 82.32 L 315.38 82.61 L 315.71 83.25 L 315.91 83.45 L 316.39 83.79 L 317.1 84.1 L 316.98 83.28 L 317.07 82.66 L 317.69 80.26 L 317.75 79.61 L 317.72 78.85 L 317.89 79.13 L 318.62 79.89 L 318.96 80.43 L 319.24 81.11 L 319.38 81.79 L 319.46 82.72 L 319.52 84.1 L 320.14 83.51 L 320.96 83.03 L 321.13 82.77 L 321.41 82.24 L 321.47 83.34 L 321.33 84.02 L 320.88 84.89 L 320.17 85.77 L 320.65 85.88 L 321.21 85.79 L 321.72 85.6 L 322.38 85.23 L 322.01 85.74 L 321.58 86.64 L 321.27 87.04 L 320.74 87.57 L 319.52 88.5 L 320.82 88.45 L 321.98 88.14 L 322.94 87.6 L 323.39 87.23 L 323.79 86.81 L 324.46 85.85 L 324.91 84.66 L 325.2 83.31 L 325.28 81.73 L 325.28 81.56 L 325.03 82.18 L 324.57 82.61 L 324.01 82.89 L 323.22 83.03 L 323.61 82.52 L 323.95 81.93 L 324.23 81.28 L 324.43 80.52 L 324.52 79.67 L 324.49 79.05 L 324.38 78.37 L 324.15 77.81 L 324.07 77.61 L 323.33 78.62 L 322.94 79.08 L 322.46 79.47 L 321.98 79.67 L 322.23 79.08 L 322.38 78.43 L 322.4 76.62 L 322.32 75.95 L 322.15 75.27 L 321.89 74.68 L 321.55 74.14 L 321.27 76 L 321.02 76.85 L 320.85 77.19 L 320.57 77.47 L 320.2 77.67 L 319.89 77.72 L 320.03 76.54 L 320 76.09 L 319.89 75.55 L 319.58 74.68 L 318.62 72.73 L 318.11 71.6 L 317.86 70.72 Z M 317.69 69.96 "/>
 <path fill="#000000" d="M 311.88 89.75 L 311.88 91.04 L 324.18 91.04 L 324.21 89.75 Z M 311.88 89.75 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="278.93" y="131.218"/>
-<use xlink:href="#glyph-0-1" x="283.902" y="131.218"/>
-<use xlink:href="#glyph-0-2" x="288.275" y="131.218"/>
-<use xlink:href="#glyph-0-3" x="291.096" y="131.218"/>
+<use xlink:href="#glyph-0-0" x="298.96" y="131.218"/>
+<use xlink:href="#glyph-0-1" x="303.932" y="131.218"/>
+<use xlink:href="#glyph-0-2" x="308.306" y="131.218"/>
+<use xlink:href="#glyph-0-3" x="311.127" y="131.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="294.354" y="131.218"/>
-<use xlink:href="#glyph-0-5" x="298.344" y="131.218"/>
-<use xlink:href="#glyph-0-4" x="305.396" y="131.218"/>
-<use xlink:href="#glyph-0-6" x="309.386" y="131.218"/>
-<use xlink:href="#glyph-0-7" x="311.742" y="131.218"/>
+<use xlink:href="#glyph-0-4" x="314.385" y="131.218"/>
+<use xlink:href="#glyph-0-5" x="318.375" y="131.218"/>
+<use xlink:href="#glyph-0-4" x="325.426" y="131.218"/>
+<use xlink:href="#glyph-0-6" x="329.416" y="131.218"/>
+<use xlink:href="#glyph-0-7" x="331.773" y="131.218"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="318.562" y="131.218"/>
-<use xlink:href="#glyph-0-9" x="323.382" y="131.218"/>
-<use xlink:href="#glyph-0-5" x="327.461" y="131.218"/>
-<use xlink:href="#glyph-0-5" x="334.513" y="131.218"/>
-<use xlink:href="#glyph-0-9" x="341.564" y="131.218"/>
-<use xlink:href="#glyph-0-10" x="345.644" y="131.218"/>
-<use xlink:href="#glyph-0-6" x="350.044" y="131.218"/>
-<use xlink:href="#glyph-0-4" x="352.401" y="131.218"/>
+<use xlink:href="#glyph-0-8" x="291.618" y="141.069"/>
+<use xlink:href="#glyph-0-9" x="296.439" y="141.069"/>
+<use xlink:href="#glyph-0-5" x="300.518" y="141.069"/>
+<use xlink:href="#glyph-0-5" x="307.569" y="141.069"/>
+<use xlink:href="#glyph-0-9" x="314.621" y="141.069"/>
+<use xlink:href="#glyph-0-10" x="318.7" y="141.069"/>
+<use xlink:href="#glyph-0-6" x="323.101" y="141.069"/>
+<use xlink:href="#glyph-0-4" x="325.457" y="141.069"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="311.649" y="140.015"/>
-<use xlink:href="#glyph-0-9" x="316.112" y="140.015"/>
-<use xlink:href="#glyph-0-12" x="320.191" y="140.015"/>
+<use xlink:href="#glyph-0-20" x="331.679" y="141.069"/>
+<use xlink:href="#glyph-0-9" x="336.142" y="141.069"/>
+<use xlink:href="#glyph-0-12" x="340.221" y="141.069"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="273.004" y="158.092"/>

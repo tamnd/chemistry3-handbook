@@ -1,0 +1,14 @@
+key: carsky1988
+type: article
+authors: [Petr Čársky, Rodney J. Bartlett, George Fitzgerald, Jozef Noga, Vladimír Špirko]
+title: "Ab initio calculations on the energy of activation and tunneling in the automerization of cyclobutadiene"
+journal: The Journal of Chemical Physics
+volume: 89
+number: 5
+year: 1988
+pages: 3008-3015
+doi: 10.1063/1.454956
+open: false
+note: "We read only the abstract. It gives 9.0, 19.9, 14.4 and 9.5 kcal/mol for the height of the hill, from four methods."
+uses:
+  Q1/12: "The height of the hill between the two rectangles of cyclobutadiene, 38 to 83 kJ/mol from four methods."
