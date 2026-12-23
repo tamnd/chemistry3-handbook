@@ -4,7 +4,7 @@ title: Notes
 
 ## The numbers per mole
 
-Larger books count for one mole of atoms. To turn one mole of copper into single atoms takes 338 kJ. One electronvolt for each atom is 96.5 kJ for a mole, so this is 3.5 eV for each atom. For table salt, Chapter 2 had 8.2 eV for a pair that comes apart into two ions. The step back from ions to atoms gives 1.5 eV, so 6.7 eV are left for two atoms, or 3.3 eV for each. The $8.5 \times 10^{22}$ electrons in one cubic centimetre are 0.14 mol.
+Larger books count for one mole of atoms. To turn one mole of copper into single atoms takes 338 kJ. One electronvolt for each atom is 96.5 kJ for a mole, so this is 3.5 eV for each atom. For table salt, Chapter 2 had 8.2 eV for a pair that comes apart into two ions. The step back from ions to atoms gives 1.5 eV, so about 6.6 eV are left for two atoms when nothing is rounded before the end, or 3.3 eV for each. The $8.5 \times 10^{22}$ electrons in one cubic centimetre are 0.14 mol.
 
 ## Where the numbers come from
 
@@ -27,7 +27,7 @@ Larger books count for one mole of atoms. To turn one mole of copper into single
 ::: note {for=teachers}
 The word "sea" is a gift with a trap. In a study with pupils of the last school years and students of a university, most preferred the sea of electrons to other pictures. They could explain with it why a metal conducts. Why it can be hammered was much harder for them, and so was the hold in alloys [@coll2003a]. That is why this chapter spends more pages on the slide and on alloys than on the current. We have read only the abstracts of the studies named in this chapter [@beil2023; @benzvi1986; @coll2003a; @taber2003a].
 
-A useful order for one lesson: let each pair of pupils push a row of coins, first in square rows and then in packed rows. Then show the slide for the metal and for the salt on one screen. Ask only one question: who is the new neighbour?
+A useful order for one lesson: let each pair of pupils push a row of coins, first in square rows and then in packed rows. The safety box of the lab holds in a classroom too: count the coins of each pair before and after, and no coin goes into a mouth. Then show the slide for the metal and for the salt on one screen. Ask only one question: who is the new neighbour?
 
 Let pupils write down the time for one metre of wire before you say a word about drift. The surprise is worth more than the sum. The full hose explains it well, but it leaves something out. In a wire the push is electric, and it travels much faster than a push in water.
 
@@ -36,7 +36,7 @@ The sections on packing and on alloys can be read without the "One step further"
 
 ## Where it goes
 
-Chapter 11 has solids in which each atom holds only its next neighbours, with pairs. Chapter 12 puts salts, metals, giants and molecules side by side. Volume P1 measures the loose electrons with a coil that stops. In volume M2 waves take the place of balls, and there copper gets its colour. How ores become metals is a story of volume S21.
+Chapter 11 has solids in which each atom holds only its next neighbours, with pairs. Chapter 12 puts salts, metals, giants and molecules side by side. Volume P1 measures the loose electrons with a coil that stops. In volume M2 waves take the place of balls, and there copper gets its colour. How ores become metals is a story of volume S11.
 
 ## Talk about it
 

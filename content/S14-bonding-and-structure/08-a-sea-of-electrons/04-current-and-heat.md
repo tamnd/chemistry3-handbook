@@ -27,7 +27,7 @@ Take a wire with a cross-section of 1 mm² and a current of 1 ampere. This is wh
 
 *How many are there?* In @ex:met-electrons-in-a-gram one cubic centimetre had $8.47 \times 10^{22}$ electrons in its pool. One cubic millimetre has a thousandth of it, $8.47 \times 10^{19}$.
 
-*How much wire do they fill?* The first number divided by the second is 0.0737, so they fill 0.0737 mm³. The wire has 1 mm² for each millimetre of its length. So this is a piece of 0.0737 mm. In one second the pool moves on by 0.0737 mm.
+*How much wire do they fill?* The first number divided by the second is 0.0737, so they fill 0.0737 mm³. The wire has 1 mm³ for each millimetre of its length. So this is a piece of 0.0737 mm. In one second the pool moves on by 0.0737 mm.
 
 *One metre.* A metre is 1000 mm.
 $$ \frac{1000\ \mathrm{mm}}{0.0737\ \mathrm{mm/s}} = 13{,}600\ \mathrm{s} $$
@@ -96,7 +96,7 @@ The pool explained the hold, the bend, the current and the heat. A picture that 
 
 - Why is copper red, gold yellow and silver white? All three put one electron into the pool, and their lattices are the same. The pool gives no reason for a colour.
 - Silicon is no metal, but it lets a small current through. When it gets warmer, it conducts *better*, and copper conducts worse. The pool has no answer. For the pool, an electron is either in it or not.
-- Mercury is a liquid at room temperature, and tungsten melts at 3407 °C [@robie1995]. The pool can compare sodium with aluminium. With these two it cannot even guess the direction.
+- Mercury is a liquid at room temperature, and tungsten melts at 3407 °C [@robie1995]. Yet both atoms have two electrons in the outermost shell. So the count that works for sodium and aluminium gives no help with these two.
 
 @fig:met-what-the-pool-cannot-say tells you where the answers are. In all of them the electron is not a small ball but a wave, and waves in a lattice have rules of their own.
 

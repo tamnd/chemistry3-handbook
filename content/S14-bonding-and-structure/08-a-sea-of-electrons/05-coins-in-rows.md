@@ -31,7 +31,7 @@ You lay layers of metal with coins, count neighbours and push a row. It takes ab
 
 | Thing | How many | What to look for |
 | ------- | ----- | ------------------ |
-| Equal coins | 19 | all of one kind |
+| Equal coins | 19 | round, and all of one kind |
 | Larger coin | 1 | a few millimetres wider than the others |
 | Tray with an edge | 1 | flat inside, with a straight edge |
 | Rulers | 2 | one of them with millimetres |
@@ -61,7 +61,7 @@ The three patterns of the first part: rings around one coin, square rows, and pa
 9. Lay four coins in the hollows, at the left end.
 10. Lay one ruler along the far side of the four coins. Hold it lightly, so that it can give way.
 11. Push the four coins slowly to the right with the second ruler. Look how far the first ruler moves out.
-12. Take away the sixth coin of the long line, and lay the larger coin at its place. Put the four coins back.
+12. Take away the sixth coin of the long line, and lay the larger coin at its place. It needs more room, so move the coins to its left a little. Put the four coins back.
 13. Push again. What does the first ruler do now?
 14. Count the coins. Are all 20 there? Wash your hands.
 
@@ -90,4 +90,4 @@ A coin on a tray is not a core in a pool. Nothing pulls the coins together, and 
 
 ## Change one thing
 
-Put a *smaller* coin into the lower line, if you have one. Leave the larger one out, so that the number of coins stays 20 or less. What does the row do at the dent? The section on alloys has a forecast (@sec:met-row-that-sticks).
+Put a *smaller* coin into the lower line, if you have one. Leave the larger one out, so that the number of coins stays 20 or less. The safety box holds for the smaller coin too: count it with the others, before and after, and keep it out of every mouth. What does the row do at the dent? The section on alloys has a forecast (@sec:met-row-that-sticks).

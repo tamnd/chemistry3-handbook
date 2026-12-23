@@ -6,7 +6,7 @@ title: A Sea of Electrons
 A copper wire that somebody bent, and rock salt that split when somebody hit it. Both are solids, and both are held together by plus and minus.
 :::
 
-Look at the two photographs of @fig:met-wire-and-crystal. The wire is copper, 1 mm thick. Somebody bent it several times, and it is still one piece. It would conduct a current as well as before.
+Look at the two photographs of @fig:met-wire-and-crystal. The wire is copper, 1 mm thick. Somebody bent it several times, and it is still one piece. It would conduct a current almost as well as before.
 
 The crystal is salt from a mine. One tap was enough to split it, and Chapter 2 told you why. The tap moved a layer by one place, plus stood above plus, and the layers pushed each other apart.
 

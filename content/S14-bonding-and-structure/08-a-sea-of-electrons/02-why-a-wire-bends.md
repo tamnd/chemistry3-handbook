@@ -105,7 +105,7 @@ Now the balance. In pieces of copper that people weighed, one cubic centimetre h
 ::: check chk:why-a-wire-bends
 1. @fig:met-check-neighbours shows two patterns. How many neighbours touch the marked ball in each of them?
 2. In a layer of a metal the cores push each other, because they are all positive. Why does the layer not fly apart when it slides?
-3. Somebody hits a lump of sulfur, and it breaks into bits. Somebody hits a lump of lead, and it becomes flat. Which of the two has a pool?
+3. Somebody hits a lump of sulfur, and it breaks into bits. Somebody hits a lump of lead, and it becomes flat. Which of the two has a pool? (Lead is poisonous. Nobody needs to do this again: the answer is in the question.)
 :::
 
 ::: figure fig:met-check-neighbours {fig=s14-08-check-neighbours width=1}

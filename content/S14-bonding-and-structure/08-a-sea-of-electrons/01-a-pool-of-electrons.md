@@ -82,7 +82,7 @@ One cubic centimetre of copper has a mass of 8.93 g [@robie1995]. One atom has t
 $$ 63.5 \times 1.66 \times 10^{-24}\ \mathrm{g} = 1.054 \times 10^{-22}\ \mathrm{g} $$
 Divide the mass of the cube by the mass of one atom.
 $$ \frac{8.93\ \mathrm{g}}{1.054 \times 10^{-22}\ \mathrm{g}} = 8.47 \times 10^{22} $$
-So a cube of copper as large as a game die has about $8.5 \times 10^{22}$ atoms. It has as many electrons in its pool.
+So a cube of copper as large as a small game die has about $8.5 \times 10^{22}$ atoms. It has as many electrons in its pool.
 :::
 
 In the same way you find $2.5 \times 10^{22}$ electrons for sodium and $18 \times 10^{22}$ for aluminium. The pool of aluminium is seven times as crowded.
