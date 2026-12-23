@@ -1553,12 +1553,12 @@
 - id: priority
   term:
     en: priority
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/01-who-was-first
   prerequisites: [primary-source]
 - id: caloric
   term:
     en: caloric
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/04-the-ice-and-the-guinea-pig
   prerequisites: []
 - id: equivalent-weight
   term:

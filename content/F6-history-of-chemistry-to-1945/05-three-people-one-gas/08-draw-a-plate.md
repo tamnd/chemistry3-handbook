@@ -8,21 +8,21 @@ In @sec:tpo-read-plate you read a plate of 1789. Now you make one. You need a th
 
 *Your guess.* The other person gets the drawing and nothing else. How many of your five questions will she or he answer rightly? ______
 
-::: lab lab:tpo-draw-a-plate (Draw a plate) {kind=home kit=kitchen adult=true materials="paper 3 pieces, pencil 1 piece"}
+::: lab lab:tpo-draw-a-plate (Draw a plate) {kind=home kit=kitchen adult=true materials="paper 3 pieces"}
 
-You need about 40 minutes.
+You need about 40 minutes, the paper and a pencil.
 
 ::: safety
-- **Empty and cold:** the thing that you draw is empty, clean and cold, because hot water and steam burn the skin. Nothing is heated in this lab, and nothing is filled in.
+- **Empty and cold:** the thing that you draw is empty, clean and cold, because hot drinks and steam burn the skin. Nothing is heated in this lab, and nothing is filled in.
 - **Who:** a reader under 14 asks an adult first which thing may leave the shelf. A glass vessel stays on the shelf, and you draw it there, because broken glass cuts. With whole and unbroken things you need no safety glasses.
-- **Take nothing apart** that you do not take apart when you wash it. A pump or a whistle can have a spring or a small part, and a small part can block the throat of a child.
+- **Whole things:** do not take anything apart that stays in one piece when you wash it. A pump or a whistle can have a spring or a small part, and a small part can block the throat of a child.
 - **Small children:** no child under six is in the room.
-- **Afterwards:** wash the thing and put it back. The paper goes to the waste paper.
+- **Afterwards:** wash the thing and put it back. You throw away nothing but the paper, and it goes into the bin for paper.
 - **If something goes wrong:** call the emergency number of your country if somebody cannot breathe. If somebody has swallowed something, call the poison centre and ask what to do. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 :::
 
-1. Look at the thing for five minutes. Follow with your eyes the way of the water, and then the way of the air. Where does the air come in when the water goes out?
-2. Write down five questions about it on a sheet of their own, and your answers. For example: "Where does the water leave?" "What stops the powder?" "Where does the air come in?"
+1. Look at the thing for five minutes. Follow with your eyes the way of the drink, and then the way of the air. Where does the air come in when the drink goes out?
+2. Write down five questions about it on a sheet of their own, and your answers. For example: "Where does the drink leave?" "What stops the powder?" "Where does the air come in?"
 3. Draw the thing on a new sheet. Decide what you cut open. Give letters to the parts. Do *not* write words on the drawing.
 4. Give the drawing and the questions to the other person, but not your answers. Say nothing while she or he reads it. This is the hard part.
 5. Compare the answers. Mark each question: *right*, *wrong* or *cannot be seen*.
