@@ -45,8 +45,8 @@ Engines and power stations make both gases from the nitrogen and oxygen of the a
 
 Phosphorus takes the other way. Begin with the molecule $\ce{P4}$ and put one oxygen atom into the middle of each of its six edges. You get $\ce{P4O6}$. Each phosphorus atom has its three bonds as before, now to oxygen, and it still has its lone pair. Then let each lone pair take one more oxygen, one at each corner outside. You get $\ce{P4O10}$.
 
-::: figure fig:pho-cages {fig=i1-09-cages-of-oxide width=1}
-Three cages with one plan. $\ce{P4}$ has six edges. $\ce{P4O6}$ has an oxygen in each edge. $\ce{P4O10}$ has one more at each corner.
+::: figure fig:pho-cages {fig=i1-09-cages-of-oxide width=1 interactive=cages-of-oxide}
+Three cages with one plan. $\ce{P4}$ has six edges. $\ce{P4O6}$ has an oxygen in each edge. $\ce{P4O10}$ has one more at each corner. In the web edition you can turn each cage.
 :::
 
 So the old names *phosphorus trioxide* and *phosphorus pentoxide*, with $\ce{P2O3}$ and $\ce{P2O5}$, tell you the ratio and not the molecule. The name *pentoxide* lives on, and you will meet the formula $\ce{P2O5}$ on every sack of fertilizer, although there is none of it in the sack. @sec:pho-label does that sum.

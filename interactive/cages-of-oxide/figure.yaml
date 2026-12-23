@@ -1,0 +1,57 @@
+# I1, chapter 9. The molecules P4, P4O6 and P4O10 one after the other, at one scale and from one side. The places come from the lengths in figs/I1/_i1_09.py, `cage`:
+# P to P 219.9, 295.0 and 279.0 pm, P to O in the bridges 164.0 and 160.4 pm, and 143.0 pm to an oxygen on the outside.
+# The still picture is figs/I1/i1-09-two-families-of-oxides.py, cages-of-oxide.
+uses: space
+inputs:
+  - key: step
+    label: {en: "Molecule: 0 P₄, 1 P₄O₆, 2 P₄O₁₀", vi: "Phân tử: 0 P₄, 1 P₄O₆, 2 P₄O₁₀"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: pp
+    label: {en: "Bonds P to P", vi: "Liên kết P với P"}
+    digits: 0
+  - key: po
+    label: {en: "Bonds P to O", vi: "Liên kết P với O"}
+    digits: 0
+  - key: far
+    label: {en: "Distance from P to P", vi: "Khoảng cách P đến P"}
+    unit: "pm"
+    digits: 0
+  - key: number
+    label: {en: "Oxidation number of P", vi: "Số oxi hoá của P"}
+    digits: 0
+say:
+  p4:
+    en: "Four corners and six edges. Each edge is a bond between two phosphorus atoms."
+    vi: "Bốn đỉnh và sáu cạnh. Mỗi cạnh là một liên kết giữa hai nguyên tử phosphorus."
+  p4o6:
+    en: "An oxygen has gone into each of the six edges, and the corners stand farther apart. No phosphorus touches another."
+    vi: "Mỗi cạnh trong sáu cạnh đã nhận một oxygen, và các đỉnh cách xa nhau hơn. Không còn hai phosphorus nào nối nhau."
+  p4o10:
+    en: "One more oxygen sits on each of the four corners. The cage inside is the same as before."
+    vi: "Thêm một oxygen ở mỗi đỉnh trong bốn đỉnh. Cái lồng bên trong vẫn như trước."
+# From a second program (Python), written another way.
+checks:
+  - in: {step: 0, turn: 35, tilt: 25}
+    out: {pp: 6, po: 0, far: 219.9, number: 0, say: p4}
+  - in: {step: 1, turn: 35, tilt: 25}
+    out: {pp: 0, po: 12, far: 295, number: 3, say: p4o6}
+  - in: {step: 2, turn: 35, tilt: 25}
+    out: {pp: 0, po: 16, far: 279, number: 5, say: p4o10}
+  - in: {step: 2, turn: -90, tilt: 60}
+    out: {pp: 0, po: 16, far: 279, number: 5, say: p4o10}

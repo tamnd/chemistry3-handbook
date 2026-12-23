@@ -1,0 +1,67 @@
+# I1, chapter 9. Water cuts a chain of two phosphates, one bond at a time. This is a bill and not the way that the reaction goes. The price of P-O is 366 kJ/mol, half of the
+# 732 from the heat of P4O6, the price of O-H and the two measured heats come from data/I1/group-15 (NBS Technical Note 270-3, 1968).
+# The still picture is figs/I1/i1-09-acids-and-chains.py, cut-a-chain.
+inputs:
+  - key: step
+    label: {en: "Step of the bill", vi: "Bước của phép tính"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+  - key: ion
+    label: {en: "Chain: 0 the acid, 1 the ion with two charges", vi: "Mạch: 0 axit, 1 ion có hai điện tích"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: paid
+    label: {en: "Paid to break bonds", vi: "Đã trả để phá liên kết"}
+    unit: kJ/mol
+    digits: 0
+  - key: back
+    label: {en: "Given back", vi: "Đã nhận lại"}
+    unit: kJ/mol
+    digits: 0
+  - key: sum
+    label: {en: "Where we stand", vi: "Đang ở mức"}
+    unit: kJ/mol
+    digits: 1
+say:
+  start:
+    en: "Two units with an oxygen between them, and one molecule of water."
+    vi: "Hai đơn vị có một oxygen ở giữa, và một phân tử nước."
+  first:
+    en: "The bridge is open. Nothing has come out: a broken bond costs energy."
+    vi: "Cầu nối đã mở. Chưa có năng lượng nào thoát ra: phá một liên kết phải tốn năng lượng."
+  second:
+    en: "The water is open too. This is the highest point of the bill."
+    vi: "Phân tử nước cũng đã mở. Đây là điểm cao nhất của phép tính."
+  third:
+    en: "The oxygen of the water is bound to phosphorus. The first price comes back."
+    vi: "Oxygen của nước đã nối với phosphorus. Ta nhận lại khoản thứ nhất."
+  zero:
+    en: "The last hydrogen is bound. Same kinds of bonds, same numbers: with one price for each kind the bill is exactly zero."
+    vi: "Hydrogen cuối cùng đã nối. Cùng loại liên kết, cùng số lượng: nếu mỗi loại chỉ có một giá thì tổng đúng bằng không."
+  acid:
+    en: "The measured heat: 22.3 kJ more come back. The new bonds, and the water around the pieces, hold a little better."
+    vi: "Nhiệt đo được: nhận lại thêm 22,3 kJ. Các liên kết mới, và nước quanh hai mảnh, giữ chặt hơn một chút."
+  ion:
+    en: "The measured heat for the ion: 28.1 kJ. The two charges add only about 6 to the heat of the acid."
+    vi: "Nhiệt đo được của ion: 28,1 kJ. Hai điện tích chỉ thêm khoảng 6 so với axit."
+# From a second program (Python), written another way.
+checks:
+  - in: {step: 0, ion: 0}
+    out: {paid: 0, back: 0, sum: 0, say: start}
+  - in: {step: 1, ion: 0}
+    out: {paid: 366.0, back: 0, sum: 366.0, say: first}
+  - in: {step: 2, ion: 1}
+    out: {paid: 829.46, back: 0, sum: 829.46, say: second}
+  - in: {step: 3, ion: 0}
+    out: {paid: 829.46, back: 366.0, sum: 463.46, say: third}
+  - in: {step: 4, ion: 1}
+    out: {paid: 829.46, back: 829.46, sum: 0.0, say: zero}
+  - in: {step: 5, ion: 0}
+    out: {paid: 829.46, back: 851.74, sum: -22.28, say: acid}
+  - in: {step: 5, ion: 1}
+    out: {paid: 829.46, back: 857.6, sum: -28.14, say: ion}
