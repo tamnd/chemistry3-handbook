@@ -65,7 +65,7 @@ Read this first. Three white powders that look the same stand in a home for a we
 **Then the lines.** Draw the change of each powder against the days, as in @fig:std-saucers-mass. What should come out?
 
 ::: figure fig:std-saucers-mass {fig=a1-03-saucers-mass width=1}
-Mass against days in a room with 45 percent humidity. The heavy line is washing soda in our model, which does not stand in your home. The three powders of the lab are expected inside the grey band, which is as wide as the scale jumps. The rest of the paper is for your points.
+The change of 5.00 g against the days, in a room with 45 percent humidity. The heavy line is washing soda in our model, which does not stand in your home. It leaves the paper on the second day. The three powders of the lab are expected inside the grey band, which is as wide as the scale jumps. The rest of the paper is for your points.
 :::
 
 - *Sugar and salt* should stay inside the band as long as the air of the room is below 75 percent. A bathroom or a rainy week in a warm country can be above it, and then the salt gets wet first.

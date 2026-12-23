@@ -3,7 +3,7 @@ title: Standards
 ---
 
 ::: figure fig:std-opening {fig=a1-03-opening-who-told width=1}
-A result and the things that stand behind it. Each arrow points at the one that gave the number. The masses and the volumes are in the text of the chapter.
+A result and the things that stand behind it. Each arrow points at the one that gave the number.
 :::
 
 A bottle stands on the shelf. Its label says "sodium hydroxide, 0.1000 mol/L", with four digits and no doubt at all. Every tablet, every vinegar and every river sample that this laboratory measures with it gets its number from this label. So who told the bottle?

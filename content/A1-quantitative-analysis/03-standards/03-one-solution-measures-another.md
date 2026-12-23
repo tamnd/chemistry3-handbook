@@ -38,7 +38,7 @@ $$ 1 + 0.0012 \times \left( \frac{1}{1.636} - \frac{1}{8.0} \right) = 1.00058 . 
 So the salt has 0.5108 g and not 0.5105 g. Is 0.058 percent worth a line? It is nearly eight times the uncertainty that the paper of the salt gives, which is 0.0076 percent. Whoever pays for such a salt and forgets the air has thrown the money away. But for a vinegar that is good to 1 percent, forget the air and sleep well.
 :::
 
-The second correction is the purity, 0.999934. With both, the amount is $0.51080 \times 0.999934/204.22$, which is 2.5010 mmol, and the concentration is $2.5010/24.87 = 0.10057$ mol/L.
+The second correction is the purity, 0.999934. With both, the amount is $0.51080 \times 0.999934/204.22$, which is 2.5010 mmol, and the concentration is $2.5010/24.87 = 0.10056$ mol/L.
 
 ## Three runs and four doubts {#sec:std-budget}
 
@@ -46,7 +46,7 @@ Nobody trusts one run. @fig:std-three-runs has three of them, with other portion
 
 | Run | Mass shown, g | Volume, mL | $c$ with both corrections, mol/L |
 | --- | --- | --- | --- |
-| 1 | 0.5105 | 24.87 | 0.10057 |
+| 1 | 0.5105 | 24.87 | 0.10056 |
 | 2 | 0.5212 | 25.41 | 0.10049 |
 | 3 | 0.4987 | 24.28 | 0.10063 |
 
