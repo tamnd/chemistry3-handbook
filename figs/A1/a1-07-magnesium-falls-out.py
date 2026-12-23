@@ -1,12 +1,13 @@
 """A1, Chapter 7, fig:edt-magnesium-out. The water of the lower village with enough EDTA, at pH 10 and at pH 12. One ion for 0.1 mmol/L."""
 
-from _a1_05 import grid_places
-from _a1_07 import EDGE, STRUT, box, metal, page, ring
+from _a1_07 import EDGE, STRUT, metal, page, ring, rows
 
 from chb.figlib import FULL, figure
 
 CA_N, MG_N = 16, 9
 assert CA_N * 0.1 == 1.6 and abs(MG_N * 0.1 - 0.9) < 1e-9
+ORDER = [{"C": "Ca", "M": "Mg"}[k] for k in "CMCCMCCMCCMCCMCMCCMCMCCMC"]
+assert (ORDER.count("Ca"), ORDER.count("Mg")) == (CA_N, MG_N)
 LEFT_OVER = 6.9e-12 / 0.010 ** 2
 assert LEFT_OVER / 9.0e-4 < 1e-4                             # of nine ions in the drawing not one stays in the water
 
@@ -22,8 +23,8 @@ def out(c):
         c.path([(x0, 6.0), (x0, 1.3), (x0 + 6.0, 1.3), (x0 + 6.0, 6.0)], color="#5B6472", width=1.6)
         c.text((x0 + 3.0, 6.4), STRUT + f"pH {ph}")
         low = 1.4 if ph == 10 else 2.35
-        items = ["Ca"] * CA_N + (["Mg"] * MG_N if ph == 10 else [])
-        for m, (x, y) in zip(items, grid_places(len(items), (x0 + 0.15, low, x0 + 5.85, 5.5), seed=3), strict=True):
+        items, net = (ORDER, 5) if ph == 10 else (["Ca"] * CA_N, 4)
+        for m, (x, y) in zip(items, rows(net, net, (x0 + 0.15, low, x0 + 5.85, 5.5)), strict=True):
             ring(c, x, y, 0.24, holds=m)
         if ph == 12:
             c.polygon([(x0 + 0.35, 1.36), (x0 + 5.65, 1.36), (x0 + 5.35, 1.85), (x0 + 4.4, 2.12), (x0 + 3.0, 2.2), (x0 + 1.6, 2.1), (x0 + 0.65, 1.85)], fill="white", color=EDGE, width=1.0)

@@ -186,5 +186,5 @@ def rivers():
 
 __all__ = ["AL", "ANALYTE", "BLUE", "CA", "CLAW", "DYE", "EDGE", "FE", "GREY", "INDICATOR", "INK", "K10", "LOGK", "MG", "NI", "PRODUCT", "RED", "RIGHT", "SALT", "STRUT",
            "TITRANT", "VIOLET", "W", "WRONG", "ZN", "alpha", "box", "burette", "claw", "cross", "curve", "dot", "draw", "drop", "dye", "flask", "free", "graph",
-           "hook", "logk", "metal", "page", "pm", "ring", "rivers", "sodium", "softener",
+           "hook", "logk", "metal", "page", "pm", "ring", "rivers", "rows", "sodium", "softener",
            "tint"]

@@ -28,6 +28,13 @@ for ring in RINGS:
     assert all((a, b) in BONDS or (b, a) in BONDS for a, b in zip(way, way[1:], strict=False))
 
 
+def between(a, b, short, long):
+    """The part of the stick from a to b that is outside the two balls, in angstroms."""
+    u, v = ATOMS[a], ATOMS[b]
+    far = math.dist(u, v)
+    return tuple(tuple(p + (q - p) * k / far for p, q in zip(u, v, strict=True)) for k in (short / SCALE, far - long / SCALE))
+
+
 def spot(p):
     q = models.view(p, TURN, TILT)
     f = EYE / (EYE - q[2])
@@ -47,7 +54,8 @@ def space(c):
     parts = []
     for a, b in BONDS:
         held = a == "Co1"
-        parts.append(((at[a][2] + at[b][2]) / 2 - 0.4, lambda a=a, b=b, held=held: c.segment(at[a][:2], at[b][:2], color="muted" if held else "ink", width=3.0 if held else 1.5)))
+        p, q = (spot(e) for e in between(a, b, size[a] * 0.9, size[b] * 0.9))
+        parts.append(((p[2] + q[2]) / 2, lambda p=p, q=q, held=held: c.segment(p[:2], q[:2], color="muted" if held else "ink", width=3.0 if held else 1.5)))
     for n in NAMES:
         parts.append((at[n][2], lambda n=n: elements.atom(c, at[n][:2], kind[n], size[n], "symbol" if size[n] > 0.22 else "none")))
     for _, paint in sorted(parts, key=lambda q: q[0]):

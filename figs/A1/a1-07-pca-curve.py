@@ -19,7 +19,7 @@ def pca(c):
         q = f(v, pm(v, K10))
         dot(c, q, TITRANT)
         up, left = v in (6.25, 25.0), v < 12.45
-        c.text((q[0] + (0 if up else -0.25 if left else 0.25), q[1] + (0.38 if up else 0)), STRUT + w, pos="center" if up else "left" if left else "right",
+        c.text((q[0] + (0 if up else -0.25 if left else 0.25), q[1] + (0.38 if v < 7 else -0.42 if up else 0)), STRUT + w, pos="center" if up else "left" if left else "right",
                gap=0, color=TITRANT)
     c.text((f(6.0, 0)[0], f(0, 6.6)[1]), STRUT + "calcium is left over,", color="mutedtext")
     c.text((f(6.0, 0)[0], f(0, 5.7)[1]), STRUT + "and it decides", color="mutedtext")
