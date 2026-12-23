@@ -15,7 +15,7 @@ Think of a room with dusty air and a machine that cleans it. Each hour half of t
 The kidney is such a machine. In each minute it filters about the same volume of blood, and it can only catch what is in this volume. The liver works in this way too, as long as its enzymes are not all busy.
 
 ::: law law:pil-share-not-amount (A share, not an amount) {lean="none: an observation on many medicines, with exceptions"}
-For most medicines the body takes away the same share of what is there in the same time. So each of them has a half-life (@fig:pil-half-of-what). For a few substances, such as alcohol, it takes away about the same amount in each hour, and those have no half-life [@hallare2025].
+For most medicines the body takes away the same share of what is there in the same time. So each of them has a half-life (@fig:pil-half-of-what). For a few substances, such as alcohol, it takes away about the same amount in each hour, and those have no fixed half-life [@hallare2025].
 :::
 
 ::: figure fig:pil-half-of-what {fig=e1-12-half-of-what-is-there width=1}
@@ -36,7 +36,7 @@ Now put the parts together. While the tablet falls apart and dissolves, the subs
 The amount in the blood after one tablet. The curve is computed for a substance with no name and a half-life of four hours. Before the top, more comes in than goes out, and after it the other way round.
 :::
 
-You can read three things from such a curve: how high the top is, when it comes, and how fast the curve falls afterwards. For the last one, look at a point on the falling side, then at the place that is half as high. The time between the two is the half-life. In @fig:pil-curve it is about four hours.
+You can read three things from such a curve: how high the top is, when it comes, and how fast the curve falls afterwards. For the last one, look at a point on the falling side, then at the place that is half as high. The time between the two is the half-life. In @fig:pil-curve it is about four hours. This works only when nothing more comes in. A tablet that lets go slowly still feeds the falling side, so its curve falls more slowly, and the half-life in the body is the same as before.
 
 The substance does not switch off at an hour. It fades. After five half-lives about 3 percent is left, and after seven less than 1 percent.
 
@@ -96,7 +96,7 @@ The largest difference is the one that you can see. A child has not only a small
 A child has a product of its own and the measuring thing of the pack. The kitchen spoon stays in the drawer.
 :::
 
-Medicines for children are often liquids, and then somebody has to measure. In one study 287 parents poured out a medicine, and about four in ten measured another amount than the one that they meant. Those who thought in teaspoons did it wrongly about twice as often as those who read millilitres, when the odds are compared [@yin2014]. The authority of the United States asks for the measuring thing that comes with the product, and for no kitchen spoon [@fdaacetaminophen2025].
+Medicines for children are often liquids, and then somebody has to measure. In one study 287 parents poured out a medicine, and about four in ten were more than a fifth away from the amount that they meant. Among those who thought in spoons it was 42.5 percent, and among those who read millilitres 27.6 percent [@yin2014]. The authority of the United States asks for the measuring thing that comes with the product, and for no kitchen spoon [@fdaacetaminophen2025].
 
 ::: check chk:half-and-half-again
 1. A substance has a half-life of six hours. How much is left after a day?

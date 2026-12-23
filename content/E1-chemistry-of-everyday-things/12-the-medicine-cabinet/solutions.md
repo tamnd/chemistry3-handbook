@@ -29,7 +29,7 @@ title: Solutions
 
 ::: answer chk:the-coat-decides
 1. No. It would be charged in the stomach, and water would pull it apart there. It would open at the wrong end.
-2. The right one, which lay in the liquid for two hours and did not open.
+2. The lower one, which lay in the liquid for two hours and did not open.
 3. In both cases it is the tablet that lets go slowly.
 4. It holds the amount for many hours, and if it is broken all of it can come out at once. The pharmacist knows whether there is another form.
 :::
@@ -37,7 +37,7 @@ title: Solutions
 ::: answer chk:two-names-on-one-box
 1. The small name. It is the name of the substance. The large one belongs to a company.
 2. Because the syrup can have the same active ingredient as a tablet, and then the amounts add up. A substance can also change how fast another one leaves.
-3. The 80 and the 125 percent are limits for the whole range of a test in people. They are no limits for the content. In 2,070 studies the mean was 1.00 with a spread of 0.04.
+3. The 80 and the 125 percent are limits for the whole range of a test in people. They are no limits for the content. In 2070 studies the mean was 1.00 with a spread of 0.04.
 4. It is warm and damp there, and a tablet is built to fall apart in water. And small children go in and out, often with nobody watching.
 5. You call the poison centre or the emergency number of your country at once, with the pack in your hand. You do not wait for a sign, and you do not make the child throw up.
 :::
@@ -112,7 +112,7 @@ The syrup, as a rule. It does not leave the body sooner in the sense of a shorte
 :::
 
 ::: solution exr:pil-syrup
-In a syrup the substance is dissolved already. It leaves out the falling apart and the dissolving. The way through the stomach, the wall of the gut and the liver is the same for both.
+In a clear syrup the substance is dissolved already. It leaves out the falling apart and the dissolving. The way through the stomach, the wall of the gut and the liver is the same for both.
 
 The top comes earlier and is often a little higher, since more comes in before much has left. After that the liver and the kidney do their work, and they do not ask in which form the substance came. So the half-life is the same. If the dissolving of the tablet is much faster than all the other steps, you may see no difference at all.
 :::
@@ -145,7 +145,7 @@ Some hundreds of kilograms. Our guess is 400 kg.
 A guess, with each number open to you: 100,000 people live in about 40,000 homes. Each home has 20 old tablets, and a tablet weighs half a gram.
 $$ 40{,}000 \times 20 \times \qty{0.5}{g} = \qty{400000}{g} = \qty{400}{kg} $$
 
-The worst guess is the 20. We have no source for it. Some homes have none and others have two hundred. If it is wrong by a factor of three, the answer lies between 130 kg and 1,200 kg. To do better, ask ten families for a number, or ask a pharmacy what it takes back in a month.
+The worst guess is the 20. We have no source for it. Some homes have none and others have two hundred. If it is wrong by a factor of three, the answer lies between 130 kg and 1200 kg. To do better, ask ten families for a number, or ask a pharmacy what it takes back in a month.
 :::
 
 ::: answer exr:pil-charged-at-five
@@ -218,7 +218,7 @@ Seven halvings are 1 in 128. Ten halvings are nearly 1 in 1000, so how many thou
 :::
 
 ::: hint exr:pil-twice-as-fast
-Where does the axis begin? What would the bars look like if it began at 29?
+Where does the axis begin? What would the bars look like if it began at 27?
 :::
 
 ::: solution exr:pil-twice-as-fast

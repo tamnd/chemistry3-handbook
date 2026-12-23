@@ -9,7 +9,7 @@ inputs:
     step: 0.5
     start: 4
   - key: enter
-    label: {en: "Share that enters in an hour, at the start (percent)", vi: "Tỉ lệ đi vào trong một giờ, lúc đầu (phần trăm)"}
+    label: {en: "How fast it comes in, at the start (percent in an hour)", vi: "Tốc độ đi vào lúc đầu (phần trăm mỗi giờ)"}
     min: 5
     max: 200
     step: 5
@@ -35,8 +35,8 @@ say:
     en: "Now the coming in takes nearly as long as the going out. The top is lower and later."
     vi: "Bây giờ việc đi vào lâu gần bằng việc đi ra. Đỉnh thấp hơn và đến muộn hơn."
   slow:
-    en: "The substance comes in more slowly than it could leave. The curve is low and wide: this is what a slow coat does."
-    vi: "Chất đi vào chậm hơn mức nó có thể đi ra. Đường cong thấp và rộng: đó là việc của lớp vỏ chậm."
+    en: "The substance comes in more slowly than it could leave. The curve is low and wide: this is what a slow coat does. The falling side now shows how slowly it comes in, and not the half-life."
+    vi: "Chất đi vào chậm hơn mức nó có thể đi ra. Đường cong thấp và rộng: đó là việc của lớp vỏ chậm. Phần đi xuống bây giờ cho biết chất đi vào chậm thế nào, chứ không phải thời gian bán hủy."
 # By hand: for a half-life of 4 h, q = 0.17329 and k = 1.2. The top is at ln(1.2/0.17329)/(1.2 - 0.17329) = 1.885 h.
 checks:
   - in: {half: 4, enter: 120}

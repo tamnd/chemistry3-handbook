@@ -21,7 +21,7 @@ From the mouth to the kidney. The blood carries the substance round and round, a
 :::
 
 1. *Stomach.* It is a warm bag with acid in it, at a pH of about 1.7 before a meal [@dressman1990]. Most tablets fall apart here. How long they stay depends on the meal and on the form [@davis1986].
-2. *Small intestine.* The acid is soon gone: the pH rises to about 6, and to about 7.4 at the end [@fallingborg1999]. The way through takes some three hours [@davis1986]. The dissolved molecules pass through the wall into the blood [@linwong2017]. This wall has folds upon folds, about 32 m² of inner surface, half a badminton court [@helander2014].
+2. *Small intestine.* The acid is soon gone: the pH rises to about 6, and to about 7.4 at the end [@fallingborg1999]. The way through takes some three hours [@davis1986]. The dissolved molecules pass through the wall into the blood [@linwong2017]. This wall has folds upon folds, about 30 m² of inner surface, more than a third of a badminton court [@helander2014].
 3. *Liver.* All blood from the gut goes to the liver first, before it reaches the rest of the body [@linwong2017]. The liver changes many foreign substances into others. Of some medicines only a small part gets past this door, and the maker has to know that [@herman2023].
 4. *Heart and everywhere.* What has passed the liver comes to the heart, and the heart sends the blood to all parts of the body. It goes to the head, and to the knee as well.
 5. *Kidney and liver, again and again.* The kidney takes small molecules out of the blood and into the urine. The liver goes on changing them. So the substance begins to disappear while the tablet is still falling apart.
@@ -70,7 +70,7 @@ If the molecules are everywhere, why does only the headache go away?
 
 Because most of the body has nothing for them to do. A molecule floats past a million others, bumps into them and floats on. Now and then it meets one with a hollow of its own shape, with charges at matching places. There it stays for a while, and something changes. This partner is nearly always a protein, a long chain of amino acids that is folded in one shape.
 
-For aspirin the partner is known. It is an enzyme, a protein that makes a reaction faster and is still there at the end. This one makes messengers called prostaglandins. When a tissue is hurt or ill, it makes more of them [@nobelmedicine1982], and one of the things that they do is to make pain stronger. John Vane showed that aspirin blocks the making of them. He got a share of the Nobel Prize of 1982 for this and other work [@nobelmedicine1982].
+For aspirin the partner is known. It is an enzyme, a protein that makes a reaction faster and is still there at the end. This one makes prostaglandins. They are messengers, small molecules that tell other cells that something is wrong. When a tissue is hurt or ill, it makes more of them [@nobelmedicine1982], and one of the things that they do is to make pain stronger. John Vane showed that aspirin blocks the making of them. He got a share of the Nobel Prize of 1982 for this and other work [@nobelmedicine1982].
 
 How does it block? The molecule leaves a small piece of itself behind, two carbon atoms with their oxygen and hydrogen, and this piece stays fixed on the enzyme [@roth1975]. The machine has a plug in it (@fig:pil-lock-and-molecule).
 
@@ -94,7 +94,7 @@ One tablet in three views. You see a white disc. The molecule meets the enzyme a
 
 ## Why there are side effects {#sec:pil-side-effects}
 
-The same lock sits in other rooms of the house. In the stomach, prostaglandins are made all the time, and there they protect the wall against its own acid [@nobelmedicine1982]. Aspirin cannot tell this enzyme from the one in the sore head. So the health service of England has stomach aches in its list of side effects, and it warns of ulcers and of bleeding [@nhsaspirin2026]. In the blood, a relative of the messengers helps the small plates of a clot to stick together. So the same molecule makes clots harder to form. Doctors use this on purpose for some patients, and for others it is a danger (@fig:pil-side).
+The same lock sits in other rooms of the house. In the stomach, prostaglandins are made all the time, and there they protect the wall against its own acid [@nobelmedicine1982]. Aspirin cannot tell this enzyme from the one in the sore head. So the health service of England has stomach aches in its list of side effects, and it warns of ulcers and of bleeding [@nhsaspirin2026]. In the blood, a relative of the messengers helps the platelets, small bits of cells that close a wound, to stick together. So the same molecule makes clots harder to form. Doctors use this on purpose for some patients, and for others it is a danger (@fig:pil-side).
 
 ::: figure fig:pil-side {fig=e1-12-why-side-effects width=1}
 One molecule, one kind of lock, three rooms. What is wanted in one room can be a side effect in the next one.

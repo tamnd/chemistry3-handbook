@@ -8,12 +8,12 @@ from chb.figlib import FULL, figure
 
 ROOMS = [("sore head", ["fewer messengers", "for pain"], "the headache fades", "wanted"),
          ("stomach", ["less protection", "against the acid"], "the stomach hurts", "not wanted"),
-         ("blood", ["small plates", "stick less"], "clots form slowly", "wanted or not")]
+         ("blood", ["platelets", "stick less"], "clots form slowly", "wanted or not")]
 
 
 @figure("e1-12-why-side-effects", size=(FULL, 2.45), kind="drawing",
         alt="A chart. One molecule in the blood goes to three rooms with the same lock. In the sore head fewer messengers for pain are made, and the headache fades: wanted. In the "
-            "stomach there is less protection against the acid, and the stomach hurts: not wanted. In the blood the small plates stick less: wanted or not.")
+            "stomach there is less protection against the acid, and the stomach hurts: not wanted. In the blood the platelets stick less: wanted or not.")
 def side(c):
     page(c, FULL, 2.45)
     c.view(0, 13.46, 0.65, 0.65 + 2.45 * 2.54)

@@ -10,7 +10,7 @@ ROWS = rows("data/E1/paracetamol-tablets/extract/tablets.csv")
 MIN = (0, 15, 30, 45, 60, 75, 90, 120)
 CURVES = {r["tablet"]: [0.0] + [float(r[f"dissolved_{m}_min_percent"]) for m in MIN[1:]] for r in ROWS}
 assert len(CURVES) == 6 and 96 <= min(v[2] for v in CURVES.values()) and min(v[1] for v in CURVES.values()) == 61.4
-RATIOS = (("area", 1.00, 0.04), ("top", 1.00, 0.06))            # generic divided by first product, 2,070 studies
+RATIOS = (("area", 1.00, 0.04), ("top", 1.00, 0.06))            # generic divided by first product, 2070 studies
 assert all(0.8 < m - s and m + s < 1.25 for _, m, s in RATIOS)
 
 

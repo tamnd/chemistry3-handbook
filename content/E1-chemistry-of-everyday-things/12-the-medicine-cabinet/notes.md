@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-People took willow bark against pain long before anybody knew what was in it. In the summer of 1897 Felix Hoffmann, a chemist at the company Bayer, joined an acetyl group to salicylic acid, a relative of the substance in the bark. The product was named Aspirin: *A* for acetyl, and *spirin* from *Spirea*, a plant that has such a substance too. Who had the idea is under debate. Arthur Eichengrün, who led work at the same company, said later that it was his. The accounts from the 1930s on did not name him, and one possible reason is that he was Jewish [@sciencehistoryhoffmann2026].
+People took willow bark against pain long before anybody knew what was in it. In the summer of 1897 Felix Hoffmann, a chemist at the company Bayer, joined an acetyl group to salicylic acid, a relative of the substance in the bark. Two chemists had done it before him, and he was the first who got it pure and stable. The product was named Aspirin: *A* for acetyl, and *spirin* from *Spirea*, a plant that has such a substance too. Who had the idea is under debate. Arthur Eichengrün, who led work at the same company, said later that it was his. The accounts from the 1930s on did not name him, and one possible reason is that he was Jewish [@sciencehistoryhoffmann2026].
 :::
 
 For more than seventy years people swallowed it and nobody could say what it does. The answer came in the 1970s from John Vane and others: it stops the making of prostaglandins, and it does so by leaving its acetyl group on an enzyme [@roth1975]. So the piece that Hoffmann joined on is the piece that does the work. A medicine can be old and well known, and the reason why it works can be young.

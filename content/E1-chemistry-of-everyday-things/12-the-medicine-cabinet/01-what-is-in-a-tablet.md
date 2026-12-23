@@ -89,7 +89,7 @@ If powder is faster, why not crush each tablet? Because the maker has already ch
 The **dosage form** is the shape in which a medicine is made for use: a tablet, a capsule, a syrup, a cream, a patch, a spray, drops, or a liquid for a needle.
 :::
 
-The form decides how the substance comes in, and how fast (@fig:pil-forms). A syrup has done the falling apart and the dissolving before it reaches your mouth. A cream stays mostly where you put it. A patch sends a little through the skin, hour after hour. A needle leaves out the gut and puts everything into the body at once, and that is one reason why nobody uses one without having learned it.
+The form decides how the substance comes in, and how fast (@fig:pil-forms). A clear syrup has done the falling apart and the dissolving before it reaches your mouth. A liquid that has to be shaken has done only the first of the two, because it has fine powder in it. A cream stays mostly where you put it. A patch sends a little through the skin, hour after hour. A needle leaves out the gut and puts everything into the body at once, and that is one reason why nobody uses one without having learned it.
 
 ::: figure fig:pil-forms {fig=e1-12-forms-on-a-shelf width=1}
 Six forms and their ways in. The same active ingredient can stand on the shelf in several of them, and they are not exchanged for one another without asking.

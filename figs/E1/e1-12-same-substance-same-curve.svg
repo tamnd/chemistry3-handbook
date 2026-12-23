@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure e1-12-same-substance-same-curve from figs/E1/e1-12-same-substance-same-curve.py, function same; fig:pil-same-curve -->
-<metadata id="m3-figure">{"name": "e1-12-same-substance-same-curve", "source": "figs/E1/e1-12-same-substance-same-curve.py", "function": "same", "labels": ["fig:pil-same-curve"], "sha256": "c72b463e0fe707152e5a1f86d4f83db53fd3f66fd6c251bc391adbcbf0cae9d7", "kind": "graph", "alt": "Left: six lines of the dissolved share against time. After 15 minutes they lie between 61 and 98 percent, after 30 minutes all lie over 96 percent. Right: a scale of the ratio from 0.7 to 1.3 with a tinted band from 0.80 to 1.25. Two short bars, for the area and for the top, stand at 1.00 in its middle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-same-substance-same-curve", "source": "figs/E1/e1-12-same-substance-same-curve.py", "function": "same", "labels": ["fig:pil-same-curve"], "sha256": "c8f79717c1e8836f773c86cab9c5937b8aee8fd6f85ef6b8c03a4ca158fcc74c", "kind": "graph", "alt": "Left: six lines of the dissolved share against time. After 15 minutes they lie between 61 and 98 percent, after 30 minutes all lie over 96 percent. Right: a scale of the ratio from 0.7 to 1.3 with a tinted band from 0.80 to 1.25. Two short bars, for the area and for the top, stand at 1.00 in its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

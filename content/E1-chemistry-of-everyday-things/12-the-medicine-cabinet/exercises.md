@@ -48,7 +48,7 @@ For @exr:pil-read-the-curve. The amount in the blood, in percent of what was in 
 :::
 
 ::: exercise exr:pil-syrup {level=2 kind=context}
-The same active ingredient is in a syrup and in a plain tablet. Which one has its top earlier, and why? Which steps of @fig:pil-way does the syrup leave out, and which does it not? Does the syrup also leave the body sooner?
+The same active ingredient is in a clear syrup and in a plain tablet. Which one has its top earlier, and why? Which steps of @fig:pil-way does the syrup leave out, and which does it not? Does the syrup also leave the body sooner?
 :::
 
 ::: exercise exr:pil-surface {level=2 kind=computation}
@@ -56,7 +56,7 @@ A flat round tablet is 10 mm wide and 4 mm high.
 
 1. How large is its surface?
 2. It breaks into cubes with an edge of 0.1 mm, and nothing is lost. How large is the surface of all of them together?
-3. How many times larger is it? Would a tablet of half the size gain more or less?
+3. How many times larger is it? Would a tablet that is half as wide and half as high gain more or less?
 :::
 
 ::: exercise exr:pil-three-liquids {level=2 kind=data}
@@ -76,7 +76,7 @@ How many kilograms of tablets does a town of 100,000 people have to get rid of w
 :::
 
 ::: exercise exr:pil-charged-at-five {level=2 kind=computation}
-Behind the stomach the pH is about 5.5. Aspirin is half charged at pH 3.5.
+Take a pH of 5.5 for the first piece of the gut behind the stomach, where some of the acid is still about. Aspirin is half charged at pH 3.5.
 
 1. Which share of its molecules is charged there?
 2. A substance with a base group is the other way round: it *has* a charge when it holds the hydrogen ion. It is half charged at pH 8.5. Which share of it is charged at pH 5.5?

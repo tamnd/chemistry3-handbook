@@ -13,7 +13,7 @@ Both do, and so do the nose and the other nine toes (@fig:pil-everywhere). The b
 ::: misconception mis:pil-natural-is-safer (What comes from nature is safer)
 Two medicines work equally well and are equally safe. One comes from a plant, and the other from a factory. Which one do you take?
 
-In five studies with 1,223 people, about 79 percent chose the natural one. That is a question of taste, and nobody is wrong. But about 20 percent still chose it when it was described as less safe, or as less effective [@meier2016].
+In five studies with 1223 people, about 79 percent chose the natural one. That is a question of taste, and nobody is wrong. But about 20 percent still chose it when it was described as less safe, or as less effective [@meier2016].
 
 A lock does not ask where a molecule was born. Some of the strongest poisons grow in a garden, and some of the best medicines do too. What counts is which molecule it is, how much of it there is and what is known about it. A product from a plant also has active ingredients, often many. So it belongs on the sheet with your other medicines, and the pharmacist needs to hear of it (@sec:pil-whom).
 :::

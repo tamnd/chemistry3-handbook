@@ -94,5 +94,5 @@ These are the causes that we expect, because no reader has sent a result yet.
 ## Change one thing
 
 - After the last round stop adding, and go on halving. Which cups of the row do you meet, and after how many rounds?
-- On another day, add 5 drops in each round in place of 10. Where does the level stop? Say it first.
+- On another day, begin the second run with 5 drops and add 5 in each round. Where does the level stop? Say it first.
 - On paper: only a quarter goes out each time, 100 mL, and 10 drops come in. Which level can the jug not pass now?

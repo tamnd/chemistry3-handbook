@@ -15,7 +15,7 @@ The answer in this chapter is that the tablet knows nothing at all. It is a pack
 Some tablets fall apart in a glass of water while you watch. Others lie there for two hours and look as if nothing had happened (@fig:pil-two-in-water). It looks like a good one and a bad one, and it is no such thing. Both were made to do what they do.
 
 ::: figure fig:pil-two-in-water {fig=e1-12-two-tablets-in-water width=1}
-Two tablets in water, at the start, after one minute and after two hours. The right one is not broken. It waits. A drawing with two invented tablets, and no test to do at home.
+Two tablets in water, at the start, after one minute and after two hours. The lower one is not broken. It waits. A drawing with two invented tablets, and no test to do at home.
 :::
 
 ::: remark rem:pil-read-first (What this chapter does not do)

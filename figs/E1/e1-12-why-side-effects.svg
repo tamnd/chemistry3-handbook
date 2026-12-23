@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.95pt" height="172.87pt" viewBox="0 0 367.95 172.87">
 <!-- figure e1-12-why-side-effects from figs/E1/e1-12-why-side-effects.py, function side; fig:pil-side -->
-<metadata id="m3-figure">{"name": "e1-12-why-side-effects", "source": "figs/E1/e1-12-why-side-effects.py", "function": "side", "labels": ["fig:pil-side"], "sha256": "2151b7823e639b943f02206f6a1e4e1d3c044ac2ffee209b171d0b5937c21d67", "kind": "drawing", "alt": "A chart. One molecule in the blood goes to three rooms with the same lock. In the sore head fewer messengers for pain are made, and the headache fades: wanted. In the stomach there is less protection against the acid, and the stomach hurts: not wanted. In the blood the small plates stick less: wanted or not."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-why-side-effects", "source": "figs/E1/e1-12-why-side-effects.py", "function": "side", "labels": ["fig:pil-side"], "sha256": "942071a488ba2a0be51ccbef37ed96bcdc8166512c6ed9773e7b8e4331d86c23", "kind": "drawing", "alt": "A chart. One molecule in the blood goes to three rooms with the same lock. In the sore head fewer messengers for pain are made, and the headache fades: wanted. In the stomach there is less protection against the acid, and the stomach hurts: not wanted. In the blood the platelets stick less: wanted or not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -358,19 +358,15 @@
 <use xlink:href="#glyph-0-14" x="308.992" y="63.803"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="279.404" y="83.489"/>
-<use xlink:href="#glyph-0-5" x="282.898" y="83.489"/>
-<use xlink:href="#glyph-0-4" x="289.976" y="83.489"/>
-<use xlink:href="#glyph-0-7" x="294.071" y="83.489"/>
-<use xlink:href="#glyph-0-7" x="296.436" y="83.489"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="301.041" y="83.489"/>
-<use xlink:href="#glyph-0-7" x="305.691" y="83.489"/>
-<use xlink:href="#glyph-0-4" x="308.057" y="83.489"/>
-<use xlink:href="#glyph-0-0" x="312.151" y="83.489"/>
-<use xlink:href="#glyph-0-2" x="314.983" y="83.489"/>
-<use xlink:href="#glyph-0-3" x="318.988" y="83.489"/>
+<use xlink:href="#glyph-0-18" x="279.404" y="83.489"/>
+<use xlink:href="#glyph-0-7" x="284.054" y="83.489"/>
+<use xlink:href="#glyph-0-4" x="286.419" y="83.489"/>
+<use xlink:href="#glyph-0-0" x="290.514" y="83.489"/>
+<use xlink:href="#glyph-0-2" x="293.345" y="83.489"/>
+<use xlink:href="#glyph-0-7" x="297.35" y="83.489"/>
+<use xlink:href="#glyph-0-2" x="299.715" y="83.489"/>
+<use xlink:href="#glyph-0-0" x="303.72" y="83.489"/>
+<use xlink:href="#glyph-0-3" x="306.552" y="83.489"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="279.404" y="94.791"/>
