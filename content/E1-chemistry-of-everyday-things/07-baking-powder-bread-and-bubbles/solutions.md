@@ -74,7 +74,7 @@ $4.0 / 24.47 = 0.163$ mol of gas have a mass of $0.163 \times 44.01 = 7.2$ g. Th
 :::
 
 ::: answer exr:bak-salt-and-yeast
-The cell loses water and stops working, or it dies. In a very salty dough all cells have less water and work slowly.
+The cell loses water and stops working, or it dies. In a dough with too much salt all cells have less water and work slowly.
 :::
 
 ::: solution exr:bak-salt-and-yeast
@@ -89,7 +89,7 @@ In a grain of wet salt there is far more dissolved around the cell than in it. S
 
 ::: solution exr:bak-make-your-own
 1. 30 percent of 10 g are 3.0 g of baking soda. That is $3.0 / 84.01 = 0.0357$ mol, and it needs as many moles of cream of tartar: $0.0357 \times 188.18 = 6.7$ g.
-2. $3.0 + 6.7 = 9.7$ g. The last 0.3 g would be starch. So a powder with cream of tartar and 30 percent baking soda has hardly room for starch. A maker who wants more starch takes an acid that does more per gram, or less of both.
+2. $3.0 + 6.7 = 9.7$ g. The last 0.3 g would be starch. So a powder with cream of tartar and 30 percent baking soda has hardly room for starch. For more starch a maker takes an acid that does more per gram, or less of both.
 3. Cream of tartar acts as soon as it is wet. All of the gas comes in the bowl, and it starts to get lost. A double-acting powder keeps a part of its gas for the oven.
 :::
 
@@ -131,7 +131,7 @@ The side that was up when the batter came into the pan has the holes.
 :::
 
 ::: solution exr:bak-pancake
-After one minute the foot is firm and brown, and all above it is wet. Bubbles climb through the wet batter, come to the top, burst, and the batter closes again. Just before the turn the wet layer is thin and stiff. The last bubbles still burst at the top, but now the holes stay open. One minute after the turn the side with the holes lies in the pan. It gets firm at once, and it touches the pan only between the holes, so its brown colour has spots. The first side was firm before the bubbles came through, so it is smooth.
+After one minute the foot is firm and brown, and all above it is wet. Bubbles climb through the wet batter, come to the top, burst, and the batter closes again. Shortly before the turn the wet layer is thin and stiff. The last bubbles still burst at the top, but now the holes stay open. One minute after the turn the side with the holes lies in the pan. It gets firm at once, and it touches the pan only between the holes, so its brown colour has spots. The first side was firm before the bubbles came through, so it is smooth.
 :::
 
 ::: answer exr:bak-loaf-bubbles
@@ -139,15 +139,15 @@ About 2.3 L of gas, in about half a million bubbles. After the pressing there ar
 :::
 
 ::: solution exr:bak-loaf-bubbles
-1. The bread itself takes up $800 \times 0.9 = 720$ mL. The rest of the 3.0 L is gas: 2.3 L, three quarters of the loaf.
-2. A ball 2 mm wide has $\frac{\pi}{6} \times 2^3 = 4.2$ mm³. In 2.3 L, or 2.3 million mm³, there is room for $2.3 \times 10^6 / 4.2 = 5.4 \times 10^5$ of them. Because the size was only a guess, "half a million" is all that one can say. With 1 mm it would be eight times as many.
+1. The bread itself takes up $800 \times 0.9 = 720$ mL. The rest of the 3.0 L is gas: 2.28 L, about three quarters of the loaf.
+2. A ball 2 mm wide has $\frac{\pi}{6} \times 2^3 = 4.19$ mm³. In 2.28 L, or 2.28 million mm³, there is room for $2.28 \times 10^6 / 4.19 = 5.4 \times 10^5$ of them. Because the size was only a guess, "half a million" is all that one can say. With 1 mm it would be eight times as many.
 3. Eight for each one are 4.4 million. The gas is the same, so each small one has an eighth of the volume and half of the width. The walls between them are thinner, and the crumb is fine and even.
 :::
 
 ## Longer ones
 
 ::: answer exr:bak-cola-bubbles
-Some hundred thousand. With 0.6 g of gas in bubbles 1 mm wide it is about 640 000.
+Some hundred thousand. With 0.6 g of gas in bubbles 1 mm wide it is about 640,000.
 :::
 
 ::: hint exr:bak-cola-bubbles
@@ -155,9 +155,9 @@ A small bottle with 3 g holds 500 mL. Look at a glass: how wide is a bubble at t
 :::
 
 ::: solution exr:bak-cola-bubbles
-In 200 mL there are $3 \times 200 / 500 = 1.2$ g of gas. In one test an open bottle lost 60 percent in a day. A glass is wide, and pouring drives gas out, so half of it in the time of one drink is a guess at the upper end: 0.6 g. This is $0.6 / 44.01 \times 24.47 = 0.33$ L, or 330 000 mm³.
+In 200 mL there are $3 \times 200 / 500 = 1.2$ g of gas. In one test an open bottle lost 60 percent in a day. A glass is wide, and pouring drives gas out, so half of it in the time of one drink is a guess at the upper end: 0.6 g. This is $0.6 / 44.01 \times 24.47 = 0.33$ L, or 333,000 mm³.
 
-A bubble 1 mm wide has $\frac{\pi}{6} = 0.52$ mm³. The number is $330\,000 / 0.52 = 640\,000$. The width decides most: with 0.5 mm the answer is eight times as large. For a glass of champagne people who measure it give about a million bubbles in 100 mL [@ligerbelair2021], so our number has the right size. Some of the gas leaves through the open top without any bubble. That makes the true number smaller.
+A bubble 1 mm wide has $\frac{\pi}{6} = 0.524$ mm³. Divide 333,000 by 0.524, and you get about 640,000 bubbles. The width decides most: with 0.5 mm the answer is eight times as large. For a glass of champagne people who measure it give about a million bubbles in 100 mL [@ligerbelair2021], so our number has the right size. Some of the gas leaves through the open top without any bubble. That makes the true number smaller.
 :::
 
 ::: answer exr:bak-one-third-left
@@ -172,10 +172,11 @@ Write $n$ for the units of baking soda and $a$ for the hydrogen ions of the acid
 1. Each step uses one unit of baking soda and one hydrogen ion. So after the mixing both have become smaller by the same amount. The reaction goes on as long as both are there, and it stops when one of them is used up. If $a \ge n$, the baking soda is used up first, and nothing of it is left. If a third of it is left and no reaction goes on, the acid is used up, and then $a < n$. Both sentences together ask for $a \ge n$ and $a < n$, and no amounts can do that. @fig:bak-solution-counting-units counts it with six units.
 2. Two thirds of the baking soda have found a hydrogen ion, so $a = \frac{2}{3} n$.
 3. The acid gives $\frac{2}{3} n$ molecules of gas. The last third gives half of its number by heat, $\frac{1}{6} n$. Together this is $\frac{5}{6} n$. For a spoon of 5 g it is 1.21 L in place of 1.46 L. The cake is a little lower, and it tastes of washing soda.
-:::
 
 ::: figure fig:bak-solution-counting-units {fig=e1-07-solution-counting-units width=1}
 Six units of baking soda and four hydrogen ions. Each row is a step. When the last hydrogen ion is gone, two units are left, and only heat can change them.
+:::
+
 :::
 
 ::: answer exr:bak-shaken-bottle
@@ -212,7 +213,7 @@ The parts are 1, 7 and 19. For each square millimetre of skin they are the same.
 :::
 
 ::: hint exr:bak-twice-as-wide
-A cube that is twice as wide holds eight small cubes. For the third question you need the mean of a square that grows with the time: between the seconds 1 and 2 the mean of $t^2$ is $\frac{7}{3}$, and in the first second it is $\frac{1}{3}$.
+A cube that is twice as wide holds eight small cubes. For the third question you need the mean of $t^2$ in each second. In the first second it is $\frac{1}{3}$, and in the next one it is $\frac{7}{3}$.
 :::
 
 ::: solution exr:bak-twice-as-wide

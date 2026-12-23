@@ -72,7 +72,7 @@ For @exr:bak-flat-race. The curves are computed with the model of this chapter, 
 :::
 
 ::: exercise exr:bak-pancake {level=2 kind=context views=true}
-A pancake is brown and smooth on one side and has holes on the other. Draw it cut through at three moments: one minute after the batter came into the pan, just before the turn, and one minute after it. Show where the batter is still wet, and where the bubbles can get out. Which side has the holes?
+A pancake is brown and smooth on one side and has holes on the other. Draw it cut through at three moments: one minute after the batter came into the pan, shortly before the turn, and one minute after it. Show where the batter is still wet, and where the bubbles can get out. Which side has the holes?
 :::
 
 ::: exercise exr:bak-loaf-bubbles {level=2 kind=estimation}

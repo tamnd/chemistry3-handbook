@@ -12,7 +12,7 @@ Say your guess before you start. After one hour the warm dough has risen ______ 
 
 ::: lab lab:bak-dough-clock (What do ten degrees do to a dough?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="flour 100 g, yeast 2 g, sugar 2 g, warm-water 470 mL, pocket-scale 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
 
-You need wheat flour, dry yeast, a pinch of sugar, warm water, a pocket scale that can carry 200 g, a kitchen thermometer, a ruler, safety glasses for two, a clock, sticky tape and a pen. For the two halves take two old jam jars with straight walls, both of the same width and at least 10 cm high. The two lids go into the bin before you start. For the bath take a bowl in which one jar can stand. The dough is mixed in an old plastic box without its lid. The lab takes about two hours, and most of it is waiting.
+You need wheat flour, dry yeast, a pinch of sugar, warm water, a pocket scale that can carry 200 g, and a kitchen thermometer. Lay out a ruler, a clock, sticky tape, a pen and safety glasses for two. For the two halves take two old jam jars with straight walls, both of the same width and at least 10 cm high. The two lids go into the bin before you start. For the bath take a bowl in which one jar can stand. The dough is mixed in an old plastic box without its lid. The lab takes about two hours, and most of it is waiting.
 
 ::: safety
 
