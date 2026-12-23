@@ -46,7 +46,7 @@ $$ c = \frac{w\,\rho}{M}. $$ {#eq:usi-fraction-to-concentration}
 
 ::: example ex:usi-syrup (The syrup, from the scale to the pipette)
 The syrup weighs 200 g and fills 162 mL, so its density is $\qty{200}{g}/\qty{0.162}{L} = \qty{1235}{g/L}$. Sugar has 342.3 g/mol. Then
-$$ c = \frac{0.500\times\qty{1235}{g/L}}{\qty{342.3}{g/mol}} = \qty{1.80}{mol/L}. $$
+$$ c = \frac{\qty{0.500}{}\times\qty{1235}{g/L}}{\qty{342.3}{g/mol}} = \qty{1.80}{mol/L}. $$
 @fig:usi-one-litre-of-syrup goes the same way in steps.
 
 **Test, the direct way.** 100 g of sugar are $100/342.3 = 0.292$ mol. In 0.162 L this gives $0.292/0.162 = 1.80$ mol/L.
@@ -67,7 +67,7 @@ The same solution, cool and warm. Nothing has left the vessel, but the mark for 
 A trace in water would have many zeros as a fraction. So people multiply by a million instead of by a hundred and write [ppm]{.idx}, parts per million. For a billion they write [ppb]{.idx}. The idea is the same as for the percent, and so is the weak point: parts of *what* in a million of *what*?
 
 In water with only traces in it there is a comfortable answer. One litre weighs about a kilogram, and a kilogram has a million milligrams:
-$$ \qty{1}{mg/L} \approx \frac{\qty{1}{mg}}{\qty{1}{kg}} = \frac{\qty{1}{mg}}{1{,}000{,}000\ \unit{mg}} = 1\ \text{ppm by mass}. $$
+$$ \qty{1}{mg/L} \approx \frac{\qty{1}{mg}}{\qty{1}{kg}} = \frac{\qty{1}{mg}}{\qty{1000000}{mg}} = 1\ \text{ppm by mass}. $$
 So a report on drinking water may say "mg/L" or "ppm", and both have the same number. Remember where the sign ≈ comes from. In the syrup a litre weighs 1235 g, and there 1 mg/L is only 0.81 ppm.
 
 How little is it? @fig:usi-ppm-ladder puts one cube of sugar into larger and larger amounts of water.
@@ -79,7 +79,7 @@ A cube of 4 g of sugar in five amounts of water, and the mass fraction that come
 One part in a million is a sugar cube in a tank of four tonnes. That sounds like nothing. But a tablespoon of this water, 15 g, still has 15 µg of sugar, and these are $2.6\times10^{16}$ molecules. Whether a ppm is little or much depends on the substance and on the question, and never on the zeros.
 
 In air the comfortable answer breaks down. The carbon dioxide of the air is given as 420 ppm [@williams2024], and here the parts are *molecules*: 420 in a million molecules of dry air, as in P2, @sec:eqp-per-meg. A molecule of $\ce{CO2}$ has 44.01 g/mol, and the mean of the air is 28.97 g/mol. So by mass the part is larger:
-$$ 420\times\frac{44.01}{28.97} = 638\ \text{millionths of the mass}. $$
+$$ 420\times\frac{\qty{44.01}{}}{\qty{28.97}{}} = 638\ \text{millionths of the mass}. $$
 For helium it goes in the other direction, because helium is light. @fig:usi-ppm-in-two-directions has both. Somebody who mixes up the two kinds of ppm is wrong by half for the one gas, and by a factor of seven for the other.
 
 ::: figure fig:usi-ppm-in-two-directions {fig=f3-02-ppm-in-two-directions width=1}

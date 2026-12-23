@@ -5,7 +5,7 @@ title: A factor with units
 What is 1.77? The fuelling company gave this number to every crew that asked for the factor of the day. It is the mass of one litre of the fuel, in pounds [@lockwood1985, page 80]. All the other aircraft of the company counted their fuel in pounds, and for them it was the right number. The new Boeing was the first one that counted in kilograms. But the factor came as a bare number, and in Montreal everybody took the product for kilograms. Nobody asked: 1.77 of what?
 
 Now write the first step again and leave nothing out. A quantity is a number times a unit, as @eq:val-number-times-unit says, so the units take part in the multiplication as if they were letters:
-$$ \qty{7682}{L}\times\frac{1.77\ \mathrm{lb}}{\qty{1}{L}} = 13{,}597\ \mathrm{lb}. $$
+$$ \qty{7682}{L}\times\frac{\qty{1.77}{}\ \mathrm{lb}}{\qty{1}{L}} = \qty{13597}{}\ \mathrm{lb}. $$
 One litre stands on top and one below, and they leave together. What stays is the pound, and you cannot overlook it. The next step takes this number away from 22,300 kg, and kilograms minus pounds is no sum at all. The units would have stopped the work right there. @fig:usi-pounds-and-kilograms shows why nobody felt the mistake.
 
 ::: figure fig:usi-pounds-and-kilograms {fig=f3-02-pounds-and-kilograms width=1}
@@ -31,7 +31,7 @@ A fraction with equal things on top and below. Its value is one, though 0.4536 i
 :::
 
 So you may multiply by either fraction of @eq:usi-factor-one at any time. Both are allowed, and only one is useful. Take the one that lets the old unit leave:
-$$ 13{,}597\ \mathrm{lb}\times\frac{\qty{0.4536}{kg}}{1\ \mathrm{lb}} = \qty{6168}{kg}. $$
+$$ \qty{13597}{}\ \mathrm{lb}\times\frac{\qty{0.4536}{kg}}{1\ \mathrm{lb}} = \qty{6168}{kg}. $$
 What happens if you take the other one? You get almost 30,000, and the unit is a pound times a pound for each kilogram. This is not even false. It is a correct value of the same mass, written in a unit that no person uses. The strange unit tells you that the fraction stands on its head. Turn it over, and go on.
 
 @fig:usi-units-cancel has the whole way as a row of tiles.
@@ -44,7 +44,7 @@ From litres to kilograms in one line. A unit that stands once on top and once be
 
 ::: example ex:usi-glider (The sum with its units)
 **The factor in kilograms.** One litre of the fuel has
-$$ \frac{1.77\ \mathrm{lb}}{\qty{1}{L}}\times\frac{\qty{0.45359}{kg}}{1\ \mathrm{lb}} = \qty{0.8029}{kg/L}. $$
+$$ \frac{\qty{1.77}{}\ \mathrm{lb}}{\qty{1}{L}}\times\frac{\qty{0.45359}{kg}}{1\ \mathrm{lb}} = \qty{0.8029}{kg/L}. $$
 
 **On board before Montreal.** $\qty{7682}{L}\times\qty{0.8029}{kg/L} = \qty{6168}{kg}$.
 
@@ -92,7 +92,7 @@ One litre as a cube. The edge has 10 cm, a face has 100 cm², and the whole cube
 
 ::: example ex:usi-density-cubed (The density of water in kg/m³)
 A table has 998 kg/m³ for water at 20 °C, and your bottle says g/mL. A millilitre is a cubic centimetre. Two units have to leave, the kilogram once and the metre three times:
-$$ \frac{\qty{998}{kg}}{\qty{1}{m^3}}\times\frac{\qty{1000}{g}}{\qty{1}{kg}}\times\left(\frac{\qty{1}{m}}{\qty{100}{cm}}\right)^{3} = \frac{998\times1000}{1{,}000{,}000}\,\unit{g/cm^3} = \qty{0.998}{g/cm^3}. $$
+$$ \frac{\qty{998}{kg}}{\qty{1}{m^3}}\times\frac{\qty{1000}{g}}{\qty{1}{kg}}\times\left(\frac{\qty{1}{m}}{\qty{100}{cm}}\right)^{3} = \frac{998\times1000}{\qty{1000000}{}}\,\unit{g/cm^3} = \qty{0.998}{g/cm^3}. $$
 **Test.** A cubic metre of water has about a tonne, and a millilitre has about a gram. The one mass is a million times the other, and so is the volume.
 :::
 
