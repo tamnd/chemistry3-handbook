@@ -19,7 +19,7 @@ The fog can be played too. One learner closes the eyes and may ask only for the 
 
 @lab:cur-cup-for-an-hour is not yet tested by a person. It fits into two lessons if the cups are filled at the start of the first one. Each group fits its own cup, and then all the constants go onto the board. Their scatter is @sec:cur-names-in-a-bag with your own data.
 
-For a short course take @sec:cur-one-number to @sec:cur-two-steps, @sec:cur-more-than-one-valley and @sec:cur-names-in-a-bag, and leave out all listings.
+For a short course take the start of @sec:cur-one-number up to the two steps by hand, then @sec:cur-more-than-one-valley and @sec:cur-names-in-a-bag, and leave out all listings.
 :::
 
 ## Where the numbers come from
