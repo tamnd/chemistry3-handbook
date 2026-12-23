@@ -52,7 +52,7 @@ Vi khuẩn cũng là tế bào, và chúng sống trong nước của thức ăn
 | phô mai phết | 0,95 |
 | salami | 0,82 |
 | nước tương | 0,80 |
-| nước chứa hết mức muối, 25 °C | 0,758 |
+| nước muối bão hoà, 25 °C | 0,758 |
 | bơ lạc | 0,70 |
 
 Những con số này là của cơ quan thực phẩm Hoa Kỳ [@fdawater1984]. Vi khuẩn nguy hiểm của đồ hộp làm không kĩ, *Clostridium botulinum*, cần ít nhất khoảng 0,93. Muối và đường làm $a_\mathrm{w}$ giảm, và sấy khô cũng thế (@fig:osm-food). Các con số ở đây là để cho thấy một ý, không phải để giúp bạn bảo quản thức ăn ở nhà. Một món ăn có an toàn hay không còn phụ thuộc vào nhiều điều khác, ngoài con số này.
@@ -61,7 +61,7 @@ Những con số này là của cơ quan thực phẩm Hoa Kỳ [@fdawater1984].
 Một thang hoạt độ của nước, một bên là thức ăn và bên kia là nước muối. Dữ liệu: [@fdawater1984].
 :::
 
-Bây giờ hãy so với nước đá. Nước chứa hết mức muối có 0,76, và nước muối ở −21,1 °C có 0,81. Cái lạnh cũng làm khô: ở −20 °C, nước trong mọi thức ăn đông lạnh có $\mu$ của nước đá, và số này thấp ngang với trong nước muối đặc.
+Bây giờ hãy so với nước đá. Nước muối bão hoà có 0,76, và nước muối ở −21,1 °C có 0,81. Cái lạnh cũng làm khô: ở −20 °C, nước trong mọi thức ăn đông lạnh có $\mu$ của nước đá, và số này thấp ngang với trong nước muối đặc.
 
 ## Nước uống từ biển {#sec:osm-sea}
 
