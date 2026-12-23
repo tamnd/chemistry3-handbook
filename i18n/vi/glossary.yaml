@@ -1589,6 +1589,146 @@ entries:
     vi: trạng thái chuyển tiếp
     home: P4
     source: university textbooks
+  - en: integrated rate law
+    vi: định luật tốc độ dạng tích phân
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steady-state approximation
+    vi: phép gần đúng trạng thái dừng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: initial rate
+    vi: tốc độ đầu
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isolation method
+    vi: phương pháp cô lập
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molecularity
+    vi: phân tử số
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: detailed balance
+    vi: cân bằng chi tiết
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: pre-equilibrium
+    vi: cân bằng nhanh ở bước đầu
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rate control
+    vi: mức kiểm soát tốc độ
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: collision frequency
+    vi: tần số va chạm
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steric factor
+    vi: thừa số không gian
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Eyring equation
+    vi: phương trình Eyring
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of activation
+    vi: năng lượng Gibbs hoạt hoá
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: entropy of activation
+    vi: entropy hoạt hoá
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: unimolecular reaction
+    vi: phản ứng đơn phân tử
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fall-off
+    vi: vùng suy giảm của hằng số tốc độ
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: third body
+    vi: hạt thứ ba
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chain length
+    vi: độ dài dây chuyền
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chain branching
+    vi: phân nhánh dây chuyền
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: inhibitor
+    vi: chất ức chế
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cage effect
+    vi: hiệu ứng lồng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diffusion-controlled reaction
+    vi: phản ứng do khuếch tán quyết định
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: kinetic salt effect
+    vi: hiệu ứng muối động học
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: relaxation time
+    vi: thời gian hồi phục
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stopped flow
+    vi: phương pháp dòng dừng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: flash photolysis
+    vi: quang phân bằng chớp sáng
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: autocatalysis
+    vi: tự xúc tác
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: oscillating reaction
+    vi: phản ứng dao động
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: limit cycle
+    vi: chu trình giới hạn
+    home: P4
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst
