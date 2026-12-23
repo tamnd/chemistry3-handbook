@@ -1,2 +1,3 @@
 - Fixed: P2, Chapter 6, and F1, Chapter 13, now say that the pressures of the run of 1921 come from a drawn curve, and that its start was computed from the pressure at the end. The Vietnamese pages of P2 say the same.
 - Changed: O1, Chapter 10, links to the two hills of Chapter 7. The plan of P4 has the 44 counted pages of Chapter 1.
+- Fixed: P4, Chapter 1, the line under the moving figure `choose-the-distance` no longer calls two errors equal that differ.
