@@ -1238,6 +1238,121 @@ entries:
     vi: thế hoá học
     home: P3
     source: university textbooks
+  - en: thermal equilibrium
+    vi: cân bằng nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: reversible process
+    vi: quá trình thuận nghịch
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat engine
+    vi: động cơ nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Helmholtz energy
+    vi: năng lượng Helmholtz
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fundamental equation
+    vi: phương trình cơ bản
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Maxwell relation
+    vi: hệ thức Maxwell
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: partial molar quantity
+    vi: đại lượng mol riêng phần
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: critical point
+    vi: điểm tới hạn
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: virial coefficient
+    vi: hệ số virial
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase
+    vi: pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase diagram
+    vi: giản đồ pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: triple point
+    vi: điểm ba
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: phase rule
+    vi: quy tắc pha
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Clapeyron equation
+    vi: phương trình Clapeyron
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: vapour pressure
+    vi: áp suất hơi
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity
+    vi: hoạt độ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: activity coefficient
+    vi: hệ số hoạt độ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ideal solution
+    vi: dung dịch lí tưởng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "Raoult's law"
+    vi: định luật Raoult
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: "Henry's law"
+    vi: định luật Henry
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molality
+    vi: nồng độ molan
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: osmotic pressure
+    vi: áp suất thẩm thấu
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Ellingham diagram
+    vi: giản đồ Ellingham
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
