@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure q1-14-two-kinds-table from figs/Q1/q1-14-two-kinds-table.py, function kinds; fig:mis-two-kinds-table -->
-<metadata id="m3-figure">{"name": "q1-14-two-kinds-table", "source": "figs/Q1/q1-14-two-kinds-table.py", "function": "kinds", "labels": ["fig:mis-two-kinds-table"], "sha256": "d52e72a2dc90b133f5c572095a4ffd0b46d20a0644dd9efed15d8e72c3d69d42", "kind": "drawing", "alt": "A table of two columns, electrons dodge and electrons must decide, with five rows: the other name, where it is found, what the curve does, the largest weight, and what repairs it."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-two-kinds-table", "source": "figs/Q1/q1-14-two-kinds-table.py", "function": "kinds", "labels": ["fig:mis-two-kinds-table"], "sha256": "180be52200cdd943984f7f530e475d15dbb365fb7efe5e0de4f9140db1f85ff3", "kind": "drawing", "alt": "A table of two columns, electrons dodge and electrons must decide, with five rows: the other name, where it is found, what the curve does, the largest weight, and what repairs it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -469,34 +469,22 @@
 <use xlink:href="#glyph-0-8" x="162.37" y="110.16"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="83.541" y="121.536"/>
+<use xlink:href="#glyph-0-10" x="83.541" y="121.536"/>
+<use xlink:href="#glyph-0-14" x="90.613" y="121.536"/>
+<use xlink:href="#glyph-0-6" x="94.704" y="121.536"/>
+<use xlink:href="#glyph-0-15" x="99.555" y="121.536"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="87.927" y="121.536"/>
+<use xlink:href="#glyph-0-3" x="106.404" y="121.536"/>
+<use xlink:href="#glyph-0-12" x="109.232" y="121.536"/>
+<use xlink:href="#glyph-0-6" x="111.658" y="121.536"/>
+<use xlink:href="#glyph-0-15" x="116.51" y="121.536"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="91.92" y="121.536"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="95.375" y="121.536"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="102.232" y="121.536"/>
-<use xlink:href="#glyph-0-14" x="109.304" y="121.536"/>
-<use xlink:href="#glyph-0-6" x="113.395" y="121.536"/>
-<use xlink:href="#glyph-0-15" x="118.247" y="121.536"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="125.095" y="121.536"/>
-<use xlink:href="#glyph-0-12" x="127.924" y="121.536"/>
-<use xlink:href="#glyph-0-6" x="130.349" y="121.536"/>
-<use xlink:href="#glyph-0-15" x="135.201" y="121.536"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="142.049" y="121.536"/>
-<use xlink:href="#glyph-0-6" x="146.561" y="121.536"/>
-<use xlink:href="#glyph-0-0" x="151.413" y="121.536"/>
-<use xlink:href="#glyph-0-7" x="155.414" y="121.536"/>
+<use xlink:href="#glyph-0-5" x="123.358" y="121.536"/>
+<use xlink:href="#glyph-0-6" x="127.87" y="121.536"/>
+<use xlink:href="#glyph-0-0" x="132.722" y="121.536"/>
+<use xlink:href="#glyph-0-7" x="136.723" y="121.536"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="224.534" y="115.848"/>

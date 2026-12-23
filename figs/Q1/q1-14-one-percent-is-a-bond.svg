@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure q1-14-one-percent-is-a-bond from figs/Q1/q1-14-one-percent-is-a-bond.py, function one_percent; fig:mis-one-percent-is-a-bond -->
-<metadata id="m3-figure">{"name": "q1-14-one-percent-is-a-bond", "source": "figs/Q1/q1-14-one-percent-is-a-bond.py", "function": "one_percent", "labels": ["fig:mis-one-percent-is-a-bond"], "sha256": "1dc569fef0d335462be821b27dc517d25a99f0e37cbab044cbdfa733de785e3c", "kind": "graph", "alt": "Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, two thirds as high."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-one-percent-is-a-bond", "source": "figs/Q1/q1-14-one-percent-is-a-bond.py", "function": "one_percent", "labels": ["fig:mis-one-percent-is-a-bond"], "sha256": "215d5833abccfbc31d914f41a8888cb4d8cd872d43d608e969e15b91be2481c4", "kind": "graph", "alt": "Left a tall grey bar, the whole energy of nitrogen, 2981 electronvolts, with a hair-thin red strip at its top. Two thin lines lead to the right, where the strip is 200 times as high: the rest, 15 electronvolts. Beside it stands the bond with 9.9 electronvolts, two thirds as high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,16 +119,16 @@
 <use xlink:href="#glyph-0-14" x="90.039" y="202.587"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-0" x="103.923" y="73.795"/>
-<use xlink:href="#glyph-0-15" x="108.074" y="73.795"/>
-<use xlink:href="#glyph-0-15" x="112.226" y="73.795"/>
+<use xlink:href="#glyph-0-0" x="128.309" y="73.795"/>
+<use xlink:href="#glyph-0-15" x="132.461" y="73.795"/>
+<use xlink:href="#glyph-0-15" x="136.612" y="73.795"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-6" x="118.609" y="73.795"/>
-<use xlink:href="#glyph-0-16" x="121.43" y="73.795"/>
-<use xlink:href="#glyph-0-17" x="123.85" y="73.795"/>
-<use xlink:href="#glyph-0-4" x="130.903" y="73.795"/>
-<use xlink:href="#glyph-0-18" x="134.894" y="73.795"/>
+<use xlink:href="#glyph-0-6" x="142.996" y="73.795"/>
+<use xlink:href="#glyph-0-16" x="145.817" y="73.795"/>
+<use xlink:href="#glyph-0-17" x="148.237" y="73.795"/>
+<use xlink:href="#glyph-0-4" x="155.29" y="73.795"/>
+<use xlink:href="#glyph-0-18" x="159.28" y="73.795"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="191.208" y="111.25"/>
@@ -141,15 +141,15 @@
 <use xlink:href="#glyph-0-5" x="205.26" y="111.25"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="279.7" y="137.697"/>
-<use xlink:href="#glyph-0-20" x="283.851" y="137.697"/>
-<use xlink:href="#glyph-0-1" x="285.815" y="137.697"/>
+<use xlink:href="#glyph-0-1" x="279.7" y="75.261"/>
+<use xlink:href="#glyph-0-20" x="283.851" y="75.261"/>
+<use xlink:href="#glyph-0-1" x="285.815" y="75.261"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="292.199" y="137.697"/>
+<use xlink:href="#glyph-0-4" x="292.199" y="75.261"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="295.716" y="137.697"/>
+<use xlink:href="#glyph-0-5" x="295.716" y="75.261"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-6" x="187.444" y="202.587"/>

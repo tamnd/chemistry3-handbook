@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-summary-missing from figs/Q1/q1-14-summary-missing.py, function summary; fig:mis-summary-missing -->
-<metadata id="m3-figure">{"name": "q1-14-summary-missing", "source": "figs/Q1/q1-14-summary-missing.py", "function": "summary", "labels": ["fig:mis-summary-missing"], "sha256": "7a75c06240dc5434cc5c6f0719867640d82a8c942e385d920a40dd5495417545", "kind": "drawing", "alt": "Left two levels, one determinant above and the exact energy below, with the rest between them, 1 to 2 electronvolts for each pair. In the middle two cards: electrons dodge, and electrons must decide. Right the volumes: Q3 and Q4 for the first, Q3 for the second, and Q2 where the rest falls out."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-summary-missing", "source": "figs/Q1/q1-14-summary-missing.py", "function": "summary", "labels": ["fig:mis-summary-missing"], "sha256": "7c47ea318a5f3cba49ec6d6693767ba3feb5aa72e83cc091d636ffc08d926fdb", "kind": "drawing", "alt": "Left two levels, one determinant above and the exact energy below, with the rest between them, 1 to 2 electronvolts for each pair. In the middle two cards: electrons dodge, and electrons must decide. Right the volumes: Q3 and Q4 for the first, Q3 for the second, and Q2 where the rest falls out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,12 +148,12 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 211.72 -162.96 L 216.63 -162.96 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="none" stroke-width="1.494" stroke="#64748b" stroke-miterlimit="10" d="M 245.74 -62.48 L 260.53 -62.48 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="#64748b" stroke-width="1.017" stroke="#64748b" stroke-miterlimit="10" d="M 4.53 0 L 1.69 1.04 L 2.65 0 L 1.69 -1.04 Z M 4.53 0 " transform="matrix(0.997, 0, 0, -0.997, 253.682, 65.032)"/>
-<path fill="none" stroke-width="1.196" stroke="#64748b" stroke-miterlimit="10" d="M 94.48 -119.03 L 112.55 -87.94 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
-<path fill="#64748b" stroke-width="0.921" stroke="#64748b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.4 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.501, -0.862, -0.862, -0.501, 107.394, 92.301)"/>
+<path fill="none" stroke-width="1.196" stroke="#64748b" stroke-miterlimit="10" d="M 99.75 -119.03 L 112.92 -88.13 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
+<path fill="#64748b" stroke-width="0.921" stroke="#64748b" stroke-miterlimit="10" d="M 4.1 0 L 1.52 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.391, -0.918, -0.918, -0.391, 107.997, 92.603)"/>
 <path fill="none" stroke-width="1.494" stroke="#64748b" stroke-miterlimit="10" d="M 245.74 -175.58 L 260.53 -175.58 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
 <path fill="#64748b" stroke-width="1.017" stroke="#64748b" stroke-miterlimit="10" d="M 4.53 0 L 1.69 1.04 L 2.65 0 L 1.69 -1.04 Z M 4.53 0 " transform="matrix(0.997, 0, 0, -0.997, 253.682, 177.84)"/>
-<path fill="none" stroke-width="1.196" stroke="#64748b" stroke-miterlimit="10" d="M 94.48 -119.03 L 112.55 -150.11 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
-<path fill="#64748b" stroke-width="0.921" stroke="#64748b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.501, 0.862, 0.862, -0.501, 107.394, 150.572)"/>
+<path fill="none" stroke-width="1.196" stroke="#64748b" stroke-miterlimit="10" d="M 99.75 -119.03 L 112.92 -149.93 " transform="matrix(0.997, 0, 0, -0.997, -3.78, 2.719)"/>
+<path fill="#64748b" stroke-width="0.921" stroke="#64748b" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0.391, 0.918, 0.918, -0.391, 107.997, 150.269)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="23.548" y="40.33"/>
 <use xlink:href="#glyph-0-1" x="28.055" y="40.33"/>

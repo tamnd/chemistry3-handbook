@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q1-14-ladder-to-the-next-volumes from figs/Q1/q1-14-ladder-to-the-next-volumes.py, function ladder; fig:mis-ladder-to-the-next-volumes -->
-<metadata id="m3-figure">{"name": "q1-14-ladder-to-the-next-volumes", "source": "figs/Q1/q1-14-ladder-to-the-next-volumes.py", "function": "ladder", "labels": ["fig:mis-ladder-to-the-next-volumes"], "sha256": "f85818911fc5aeb8c13a45a2c253438ffe160fea2b906cf54921015b7fd32767", "kind": "drawing", "alt": "A box at the foot, the best determinant. Three arrows lead up from it to three boxes: Q2, use it well; Q3, add configurations; Q4, take the density."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-ladder-to-the-next-volumes", "source": "figs/Q1/q1-14-ladder-to-the-next-volumes.py", "function": "ladder", "labels": ["fig:mis-ladder-to-the-next-volumes"], "sha256": "1bd70ed7ebf70a6ca4146ffb8f3e8502137b293394cc8d0167d0fdec2b344706", "kind": "drawing", "alt": "A box at the foot, the best determinant. Three arrows lead up from it to three boxes: Q2, use it well; Q3, add configurations; Q4, take the density."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -242,16 +242,16 @@
 <use xlink:href="#glyph-0-7" x="103.483" y="67.99"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="74.98" y="120.386"/>
-<use xlink:href="#glyph-0-5" x="79.559" y="120.386"/>
+<use xlink:href="#glyph-0-25" x="67.034" y="120.386"/>
+<use xlink:href="#glyph-0-5" x="71.613" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="83.62" y="120.386"/>
-<use xlink:href="#glyph-0-24" x="87.618" y="120.386"/>
+<use xlink:href="#glyph-0-5" x="75.674" y="120.386"/>
+<use xlink:href="#glyph-0-24" x="79.672" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="94.496" y="120.386"/>
-<use xlink:href="#glyph-0-3" x="96.919" y="120.386"/>
+<use xlink:href="#glyph-0-11" x="86.55" y="120.386"/>
+<use xlink:href="#glyph-0-3" x="88.974" y="120.386"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="180.225" y="42.994"/>
@@ -306,17 +306,17 @@
 <use xlink:href="#glyph-0-9" x="211.878" y="67.99"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="195.079" y="120.386"/>
-<use xlink:href="#glyph-0-8" x="199.167" y="120.386"/>
-<use xlink:href="#glyph-0-8" x="203.692" y="120.386"/>
+<use xlink:href="#glyph-0-13" x="203.025" y="120.386"/>
+<use xlink:href="#glyph-0-8" x="207.113" y="120.386"/>
+<use xlink:href="#glyph-0-8" x="211.638" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="210.454" y="120.386"/>
-<use xlink:href="#glyph-0-14" x="213.281" y="120.386"/>
+<use xlink:href="#glyph-0-3" x="218.4" y="120.386"/>
+<use xlink:href="#glyph-0-14" x="221.226" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="220.024" y="120.386"/>
-<use xlink:href="#glyph-0-3" x="222.448" y="120.386"/>
+<use xlink:href="#glyph-0-11" x="227.97" y="120.386"/>
+<use xlink:href="#glyph-0-3" x="230.394" y="120.386"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="300.484" y="42.994"/>
@@ -367,16 +367,16 @@
 <use xlink:href="#glyph-0-7" x="329.092" y="67.99"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="271.143" y="120.386"/>
-<use xlink:href="#glyph-0-5" x="273.504" y="120.386"/>
-<use xlink:href="#glyph-0-13" x="277.502" y="120.386"/>
-<use xlink:href="#glyph-0-15" x="281.589" y="120.386"/>
+<use xlink:href="#glyph-0-18" x="279.088" y="120.386"/>
+<use xlink:href="#glyph-0-5" x="281.449" y="120.386"/>
+<use xlink:href="#glyph-0-13" x="285.447" y="120.386"/>
+<use xlink:href="#glyph-0-15" x="289.535" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="285.972" y="120.386"/>
+<use xlink:href="#glyph-0-5" x="293.917" y="120.386"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="292.197" y="120.386"/>
-<use xlink:href="#glyph-0-3" x="294.621" y="120.386"/>
+<use xlink:href="#glyph-0-11" x="300.142" y="120.386"/>
+<use xlink:href="#glyph-0-3" x="302.566" y="120.386"/>
 </g>
 </svg>

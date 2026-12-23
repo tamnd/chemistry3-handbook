@@ -53,6 +53,6 @@ def turn(c):
                     m = np.unravel_index(g.argmax(), g.shape) if not (i == 0 and j == 0) else (N // 2, N // 2)
                     text(c, box[0] + w * m[0] / N, box[1] + w * m[1] / N, words, INK)
         d = a**2 + b**2
-        contours(c, rim(d / d.max()), (3.35 + 8.4 - w / 2, y - w / 2, w, w), SQUARE, levels=(0.06, 0.3, 0.6))
+        contours(c, rim(d / d.max()), (3.35 + 8.4 - w / 2, y - w / 2, w, w), SQUARE, levels=(0.05, 0.24, 0.6))
         text(c, 5.45, y, "and", INK)
         text(c, 9.65, y, r"$\rightarrow$", INK, size="small")

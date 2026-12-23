@@ -35,7 +35,8 @@ def ethene(c):
         y = 6.75 - 4.55 * i
         for j, (g, words) in enumerate(zip(pair, names)):
             box = (0.4 + 4.0 * j, y - w / 2, w, w)
-            g = g if g.ravel()[np.abs(g).argmax()] > 0 or j == 1 and i == 0 else -g
+            if (i, j) != (0, 1) and g.sum() < 0:
+                g = -g                                           # the large lobe has the plus sign
             if i == 0 and j == 1 and g[N // 2, 3 * N // 4] < 0:
                 g = -g
             contours(c, rim(g / top), box, PLUS)
@@ -43,7 +44,7 @@ def ethene(c):
             text(c, box[0] + w / 2, y + 0.5 * w + 0.15, words, INK, size="small")
             for sign, s in ((1, "+"), (-1, r"$-$")):
                 q = sign * g
-                if q.max() > 0.25 * top:
+                if q.max() > 0.25 * top and (sign == 1 or (i, j) == (0, 1)):
                     m = np.unravel_index(q.argmax(), q.shape)
                     text(c, box[0] + w * (0.5 if i == 0 else m[0] / (N - 1)), box[1] + w * m[1] / (N - 1), s, INK)
         contours(c, rim(d / d.max()), (9.6, y - w / 2, w, w), SQUARE)
