@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure s14-06-two-and-three from figs/S14/s14-06-two-and-three.py, function two_three; fig:shp-two-and-three -->
-<metadata id="m3-figure">{"name": "s14-06-two-and-three", "source": "figs/S14/s14-06-two-and-three.py", "function": "two_three", "labels": ["fig:shp-two-and-three"], "sha256": "26c6fdb1f4ee59b519bad245890050f4bc007e5cd1fa0046b728088c2c5c0a1f", "kind": "molecule-3d", "sidecar": "7e39205685a4125bd63ee7c0628ded9d41af3630c9849303274c70e9723e1f22", "alt": "Left, beryllium chloride: a Lewis structure with two single bonds at Be, and a model with the three balls on one line and 180 degrees. Right, boron trifluoride: a Lewis structure with three single bonds at B, and a model with three F at the corners of a flat triangle and 120 degrees between them."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-two-and-three", "source": "figs/S14/s14-06-two-and-three.py", "function": "two_three", "labels": ["fig:shp-two-and-three"], "sha256": "26c6fdb1f4ee59b519bad245890050f4bc007e5cd1fa0046b728088c2c5c0a1f", "kind": "molecule-3d", "sidecar": "f67873a8af6fc622068b5c997d0de154823f6f586859fafd23b14be77e6c18c1", "alt": "Left, beryllium chloride: a Lewis structure with two single bonds at Be, and a model with the three balls on one line and 180 degrees. Right, boron trifluoride: a Lewis structure with three single bonds at B, and a model with three F at the corners of a flat triangle and 120 degrees between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

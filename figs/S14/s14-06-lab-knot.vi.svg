@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure s14-06-lab-knot from figs/S14/s14-06-lab-knot.py, function knot; fig:shp-lab-knot -->
-<metadata id="m3-figure">{"name": "s14-06-lab-knot", "source": "figs/S14/s14-06-lab-knot.py", "function": "knot", "labels": ["fig:shp-lab-knot"], "sha256": "b743e590c3663c0f7367429d9fce36116bf1275ff9363593cf1b15ec3cf1ef9a", "kind": "drawing", "sidecar": "9dab8ee84b73325ba965496a0c5d74367c6d91087b2ce0d68946242ee22e5ed2", "alt": "Three steps. (a) Two balloons tied neck to neck on one line. (b) A second pair lies across the first one, and the four make a flat cross. An arrow shows the twist. (c) The four balloons after the twist stand in the directions of a tetrahedron."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-lab-knot", "source": "figs/S14/s14-06-lab-knot.py", "function": "knot", "labels": ["fig:shp-lab-knot"], "sha256": "aa028428e0c38cedfae76558111d03de8b5e00a8714faf0bbb13e666f23e72c1", "kind": "drawing", "sidecar": "9dab8ee84b73325ba965496a0c5d74367c6d91087b2ce0d68946242ee22e5ed2", "alt": "Three steps. (a) Two balloons tied neck to neck on one line. (b) A second pair lies across the first one, and the four make a flat cross. An arrow shows the twist. (c) The four balloons after the twist stand in the directions of a tetrahedron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

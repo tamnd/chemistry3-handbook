@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure s14-06-methane-in-three-drawings from figs/S14/s14-06-methane-in-three-drawings.py, function three; fig:shp-methane-in-three-drawings -->
-<metadata id="m3-figure">{"name": "s14-06-methane-in-three-drawings", "source": "figs/S14/s14-06-methane-in-three-drawings.py", "function": "three", "labels": ["fig:shp-methane-in-three-drawings"], "sha256": "3b7991301fa7c5666a718f76e81f06bd1d1d287e48c576f29a3a742e89e2a324", "kind": "molecule-3d", "sidecar": "ab03bfe89673e72ea04c9f2e1a544441e048f8feedbcf94bb5e7d4324c9b6ffe", "alt": "Methane in three drawings from one side: letters with two plain lines, a wedge and dashes; balls and sticks; and large balls that cut into each other, with no sticks. Under each stands what it shows and what it hides."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-methane-in-three-drawings", "source": "figs/S14/s14-06-methane-in-three-drawings.py", "function": "three", "labels": ["fig:shp-methane-in-three-drawings"], "sha256": "d5e93cd01b0b3b311ab376bcaa6c650fad13834ae66ea205ca109fbdf26e73c7", "kind": "molecule-3d", "sidecar": "c507eebdcc4fada9a9ec4b32c4b64f7d89fd0dc96f001a529a82f5d59f4bf7f9", "alt": "Methane in three drawings from one side: letters with two plain lines, a wedge and dashes; balls and sticks; and large balls that cut into each other, with no sticks. Under each stands what it shows and what it hides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

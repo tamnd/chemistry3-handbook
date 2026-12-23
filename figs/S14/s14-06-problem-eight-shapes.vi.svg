@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure s14-06-problem-eight-shapes from figs/S14/s14-06-problem-eight-shapes.py, function eight; fig:shp-problem-eight-shapes -->
-<metadata id="m3-figure">{"name": "s14-06-problem-eight-shapes", "source": "figs/S14/s14-06-problem-eight-shapes.py", "function": "eight", "labels": ["fig:shp-problem-eight-shapes"], "sha256": "9608f939c99f4cec260b95a7751b34dc760ed3b43d766b0c51fd43700371d1de", "kind": "molecule-3d", "sidecar": "6d3bfdf4a54fb973011fb9ab9e016b39ff4903e184dffc778e16f929d05eb173", "alt": "Eight grey models, A to H. A: four balls in the directions of a tetrahedron. B: two balls on one line. C: three balls below the middle. D: six balls, up, down and four around. E: two balls with a wide angle. F: three balls in one plane. G: five balls, up, down and three around. H: two balls with a smaller angle."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-problem-eight-shapes", "source": "figs/S14/s14-06-problem-eight-shapes.py", "function": "eight", "labels": ["fig:shp-problem-eight-shapes"], "sha256": "1b51a1085c1a21a463d95e5468ab5fc0f19beb9996a0e7c3013eb4d8a1a4a880", "kind": "molecule-3d", "sidecar": "9af25ca57353fd2cc7ac6db0345f2f819b2ca5b1c1738ef5fa11569f1a2da602", "alt": "Eight grey models, A to H. A: four balls in the directions of a tetrahedron. B: two balls on one line. C: three balls below the middle. D: six balls, up, down and four around. E: two balls with a wide angle. F: three balls in one plane. G: five balls, up, down and three around. H: two balls with a smaller angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
