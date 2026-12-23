@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="152.72pt" viewBox="0 0 386.72 152.72">
 <!-- figure o1-11-ethyne-turn from figs/O1/o1-11-ethyne-turn.py, function turn; fig:cjg-ethyne-turn -->
-<metadata id="m3-figure">{"name": "o1-11-ethyne-turn", "source": "figs/O1/o1-11-ethyne-turn.py", "function": "turn", "labels": ["fig:cjg-ethyne-turn"], "sha256": "e8c6bf6a2b954622542bea205e28c80cae9a2f1e200f282357193e75eaa8f0a6", "kind": "molecule-3d", "alt": "Three molecules in space. Ethane has no cloud, ethene has one cloud above and below its plane, and ethyne has two clouds round a straight rod."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-ethyne-turn", "source": "figs/O1/o1-11-ethyne-turn.py", "function": "turn", "labels": ["fig:cjg-ethyne-turn"], "sha256": "fa8dbacdd3796e7ca49373e92fda67affa57f3467876a6f9dee4d0fd9f17c45b", "kind": "molecule-3d", "alt": "Three molecules in space. Ethane has no cloud, ethene has one cloud above and below its plane, and ethyne has two clouds round a straight rod."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

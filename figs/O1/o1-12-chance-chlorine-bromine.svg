@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o1-12-chance-chlorine-bromine from figs/O1/o1-12-chance-chlorine-bromine.py, function chance; fig:rad-chance -->
-<metadata id="m3-figure">{"name": "o1-12-chance-chlorine-bromine", "source": "figs/O1/o1-12-chance-chlorine-bromine.py", "function": "chance", "labels": ["fig:rad-chance"], "sha256": "557f4eeb8ae4b9207f8754444fc11bd1d6fb49290533522776ffa23b7d74e444", "kind": "graph", "alt": "Three bars of 100 percent for propane. By chance: 75 percent outside, 25 percent inside. With chlorine: 45 outside, 55 inside. With bromine: 3 outside, 97 inside."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-chance-chlorine-bromine", "source": "figs/O1/o1-12-chance-chlorine-bromine.py", "function": "chance", "labels": ["fig:rad-chance"], "sha256": "77e023e0e087a8005bf4f35cab139c6560c466ace4012c4123acec190d968860", "kind": "graph", "alt": "Three bars of 100 percent for propane. By chance: 75 percent outside, 25 percent inside. With chlorine: 45 outside, 55 inside. With bromine: 3 outside, 97 inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

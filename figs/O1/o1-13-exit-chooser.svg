@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o1-13-exit-chooser from figs/O1/o1-13-exit-chooser.py, function exit_chooser; fig:oxy-chooser -->
-<metadata id="m3-figure">{"name": "o1-13-exit-chooser", "source": "figs/O1/o1-13-exit-chooser.py", "function": "exit_chooser", "labels": ["fig:oxy-chooser"], "sha256": "eea71c5b159a9f18f6e51ab0047b5b411bed8b575a109f4b021ef30273b19fde", "kind": "drawing", "alt": "A table with three alcohols and five helpers. With bromide only, nothing happens to any of them. An acid with bromide gives the bromide, with a mixed hand for butan-2-ol and fast for 2-methylpropan-2-ol. Tosyl chloride keeps the hand of butan-2-ol. Phosphorus tribromide and thionyl chloride turn the hand. The last three are not for the tertiary alcohol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-exit-chooser", "source": "figs/O1/o1-13-exit-chooser.py", "function": "exit_chooser", "labels": ["fig:oxy-chooser"], "sha256": "228f5903c3d159b2dc60158c1e655e5e4cb289e75b1aa694b4e077529054db46", "kind": "drawing", "alt": "A table with three alcohols and five helpers. With bromide only, nothing happens to any of them. An acid with bromide gives the bromide, with a mixed hand for butan-2-ol and fast for 2-methylpropan-2-ol. Tosyl chloride keeps the hand of butan-2-ol. Phosphorus tribromide and thionyl chloride turn the hand. The last three are not for the tertiary alcohol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-12-lab-two-possible-results from figs/O1/o1-12-lab-two-possible-results.py, function two_results; fig:rad-lab-results -->
-<metadata id="m3-figure">{"name": "o1-12-lab-two-possible-results", "source": "figs/O1/o1-12-lab-two-possible-results.py", "function": "two_results", "labels": ["fig:rad-lab-results"], "sha256": "a83d7d4df6320893285f08bd7a4066955b69889e6e2f2dc90b7e314b1014e410", "kind": "graph", "alt": "Two invented graphs of the length of a loaded band in millimetres at the start, after four weeks and after eight weeks. In A the bars of the sun go up from 121 to 143. In B they go down from 121 to 105. The bars of the paper, the drawer and the jar stay near 121 in both, and they lie on top of each other."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-lab-two-possible-results", "source": "figs/O1/o1-12-lab-two-possible-results.py", "function": "two_results", "labels": ["fig:rad-lab-results"], "sha256": "4da6533de1f334e798f1f7f0344b6a436a6678c625eb7bbc4f19a9ca36c00d79", "kind": "graph", "alt": "Two invented graphs of the length of a loaded band in millimetres at the start, after four weeks and after eight weeks. In A the bars of the sun go up from 121 to 143. In B they go down from 121 to 105. The bars of the paper, the drawer and the jar stay near 121 in both, and they lie on top of each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

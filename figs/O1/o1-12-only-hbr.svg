@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.11pt" height="190.87pt" viewBox="0 0 363.11 190.87">
 <!-- figure o1-12-only-hbr from figs/O1/o1-12-only-hbr.py, function only_hbr; fig:rad-only-hbr -->
-<metadata id="m3-figure">{"name": "o1-12-only-hbr", "source": "figs/O1/o1-12-only-hbr.py", "function": "only_hbr", "labels": ["fig:rad-only-hbr"], "sha256": "782ce0869c14cddddd2601564febb75ab7bc59d5ba263c1409fa5c036c40a090", "kind": "graph", "alt": "Bars for the two turning steps with ethene, in kilojoules per mole. Hydrogen chloride: minus 78 and plus 9. Hydrogen bromide: minus 21 and minus 57. Hydrogen iodide: plus 39 and minus 125. Only for hydrogen bromide both bars go down."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-only-hbr", "source": "figs/O1/o1-12-only-hbr.py", "function": "only_hbr", "labels": ["fig:rad-only-hbr"], "sha256": "618bcba25e9e389adbda383bcae3f55e64e337954e06ad65f08a541aaf10ecd2", "kind": "graph", "alt": "Bars for the two turning steps with ethene, in kilojoules per mole. Hydrogen chloride: minus 78 and plus 9. Hydrogen bromide: minus 21 and minus 57. Hydrogen iodide: plus 39 and minus 125. Only for hydrogen bromide both bars go down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o1-14-milestone-cards-six-to-ten from figs/O1/o1-14-milestone-cards-six-to-ten.py, function cards_six_to_ten; fig:map-cards-two -->
-<metadata id="m3-figure">{"name": "o1-14-milestone-cards-six-to-ten", "source": "figs/O1/o1-14-milestone-cards-six-to-ten.py", "function": "cards_six_to_ten", "labels": ["fig:map-cards-two"], "sha256": "1238408c2855121a64bce8bf71d21b2ffadf3cdb782f24cdb46d5d97552d632d", "kind": "drawing", "alt": "Five cards, each with a molecule, a partner, an arrow and a question mark. 6: but-1-yne with a strong base and then bromoethane. 7: 1-methylcyclohexene and hydrogen bromide. 8: cyclohexene and bromine. 9: the two but-2-enes, each with bromine. 10: 1-methylcyclohexene with borane and then a peroxide."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-milestone-cards-six-to-ten", "source": "figs/O1/o1-14-milestone-cards-six-to-ten.py", "function": "cards_six_to_ten", "labels": ["fig:map-cards-two"], "sha256": "79e91c175f60400aeed7454e09314a84c7c10a07e7b36126033a7686c8f1ae95", "kind": "drawing", "alt": "Five cards, each with a molecule, a partner, an arrow and a question mark. 6: but-1-yne with a strong base and then bromoethane. 7: 1-methylcyclohexene and hydrogen bromide. 8: cyclohexene and bromine. 9: the two but-2-enes, each with bromine. 10: 1-methylcyclohexene with borane and then a peroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

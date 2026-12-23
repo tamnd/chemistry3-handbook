@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-11-problem-locked-dienes from figs/O1/o1-11-problem-locked-dienes.py, function locked; fig:cjg-problem-locked -->
-<metadata id="m3-figure">{"name": "o1-11-problem-locked-dienes", "source": "figs/O1/o1-11-problem-locked-dienes.py", "function": "locked", "labels": ["fig:cjg-problem-locked"], "sha256": "7222b611d6a68d8ae863e62bca841a4cc3c973edee0827dc3503f7a4e87c0f9e", "kind": "structure", "alt": "Three skeletons. A: cyclopenta-1,3-diene, a ring of five with both double bonds in it. B: cyclohexa-1,3-diene, a ring of six with both in it. C: 3-methylidenecyclohex-1-ene, a ring of six with one double bond in the ring and one that points out of it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-problem-locked-dienes", "source": "figs/O1/o1-11-problem-locked-dienes.py", "function": "locked", "labels": ["fig:cjg-problem-locked"], "sha256": "bfe17538e2dc333c27fc9148ad961d6c2fd1b0760093f87d8c325185aac20ef0", "kind": "structure", "alt": "Three skeletons. A: cyclopenta-1,3-diene, a ring of five with both double bonds in it. B: cyclohexa-1,3-diene, a ring of six with both in it. C: 3-methylidenecyclohex-1-ene, a ring of six with one double bond in the ring and one that points out of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

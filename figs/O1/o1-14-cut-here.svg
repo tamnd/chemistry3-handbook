@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o1-14-cut-here from figs/O1/o1-14-cut-here.py, function cut_here; fig:map-cut-here -->
-<metadata id="m3-figure">{"name": "o1-14-cut-here", "source": "figs/O1/o1-14-cut-here.py", "function": "cut_here", "labels": ["fig:map-cut-here"], "sha256": "f5a414aca6a3cce9c8394a6bb7832e9fce66253129b01be694a11cece859b435", "kind": "drawing", "alt": "Four skeletal formulas with short broken lines across some bonds. 1-Methoxybutane is cut at both C-O bonds. Pentanenitrile is cut between the chain and the carbon atom of the CN group. Hex-2-yne is cut on both sides of the triple bond. Oxolane, the ring of five with oxygen, is cut at both C-O bonds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-cut-here", "source": "figs/O1/o1-14-cut-here.py", "function": "cut_here", "labels": ["fig:map-cut-here"], "sha256": "6ef731360dc662520e468c12e498d05c32d8c9e2563dd022bd5d3a30a534fa93", "kind": "drawing", "alt": "Four skeletal formulas with short broken lines across some bonds. 1-Methoxybutane is cut at both C-O bonds. Pentanenitrile is cut between the chain and the carbon atom of the CN group. Hex-2-yne is cut on both sides of the triple bond. Oxolane, the ring of five with oxygen, is cut at both C-O bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

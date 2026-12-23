@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-12-share-from-hydrogens from figs/O1/o1-12-share-from-hydrogens.py, function share_from_hydrogens; fig:rad-share-area -->
-<metadata id="m3-figure">{"name": "o1-12-share-from-hydrogens", "source": "figs/O1/o1-12-share-from-hydrogens.py", "function": "share_from_hydrogens", "labels": ["fig:rad-share-area"], "sha256": "3c5aae3fe8d2434ea03f2169bc24e8b9943a9d53eb04318abf22446b7128431f", "kind": "graph", "alt": "Three alkanes with chlorine, each as two rectangles side by side. The width is the number of hydrogens and the height is the rate for each of them. Propane: 6 by 1 and 2 by 3.8, areas 44 and 56 percent. Butane: 6 by 1 and 4 by 3.8, 28 and 72 percent. 2-Methylpropane: 9 by 1 and 1 by 5, 64 and 36 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-share-from-hydrogens", "source": "figs/O1/o1-12-share-from-hydrogens.py", "function": "share_from_hydrogens", "labels": ["fig:rad-share-area"], "sha256": "2158ce6a62bd1a4bf68db328503259755b33a513c4723fb46c1747530e520c46", "kind": "graph", "alt": "Three alkanes with chlorine, each as two rectangles side by side. The width is the number of hydrogens and the height is the rate for each of them. Propane: 6 by 1 and 2 by 3.8, areas 44 and 56 percent. Butane: 6 by 1 and 4 by 3.8, 28 and 72 percent. 2-Methylpropane: 9 by 1 and 1 by 5, 64 and 36 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

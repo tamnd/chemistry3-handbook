@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure o1-11-check-which-control from figs/O1/o1-11-check-which-control.py, function control; fig:cjg-check-control -->
-<metadata id="m3-figure">{"name": "o1-11-check-which-control", "source": "figs/O1/o1-11-check-which-control.py", "function": "control", "labels": ["fig:cjg-check-control"], "sha256": "36774649206e0837a6b6b174dd5a585039b7e2b8a703f2ab4b809958355a003f", "kind": "graph", "alt": "Three small graphs of the share of the near product against time. A: the curve stays at 80 percent. B: it begins at 80 and falls to 20, and stays there. C: it begins at 80, falls, and still falls at the edge of the graph."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-check-which-control", "source": "figs/O1/o1-11-check-which-control.py", "function": "control", "labels": ["fig:cjg-check-control"], "sha256": "b93c8aef1ab7936e5f5221e8b77ed2074ee818ce12353e8980a4e1042bbd23c7", "kind": "graph", "alt": "Three small graphs of the share of the near product against time. A: the curve stays at 80 percent. B: it begins at 80 and falls to 20, and stays there. C: it begins at 80, falls, and still falls at the edge of the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

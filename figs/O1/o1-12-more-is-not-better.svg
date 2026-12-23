@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-12-more-is-not-better from figs/O1/o1-12-more-is-not-better.py, function pills; fig:rad-pills -->
-<metadata id="m3-figure">{"name": "o1-12-more-is-not-better", "source": "figs/O1/o1-12-more-is-not-better.py", "function": "pills", "labels": ["fig:rad-pills"], "sha256": "ee106f4d8672ea5c6f4086d94d65be6984097acac3766cc62a483edb95c30232", "kind": "drawing", "alt": "Three rows. Pills with beta-carotene, more than 90,000 people: more lung cancer in smokers. Pills with vitamin E, 5 studies with 76,777 people: no fewer cancers. Much fruit and vegetables, 95 studies with more than 2 million people: less heart disease and cancer, but people were only watched, so the cause is open."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-more-is-not-better", "source": "figs/O1/o1-12-more-is-not-better.py", "function": "pills", "labels": ["fig:rad-pills"], "sha256": "0c57b10891c26cf668f658065391c9110fb7f40eb2ac5f16d2334ca6999a0c32", "kind": "drawing", "alt": "Three rows. Pills with beta-carotene, more than 90,000 people: more lung cancer in smokers. Pills with vitamin E, 5 studies with 76,777 people: no fewer cancers. Much fruit and vegetables, 95 studies with more than 2 million people: less heart disease and cancer, but people were only watched, so the cause is open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

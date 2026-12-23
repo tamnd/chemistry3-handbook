@@ -1,1 +1,1 @@
-- Changed: the records of 525 pictures of E1, F4, O1, P2, S13 and S14 have the hash of their program again. A check drew each of these pictures anew to compare it, which cost O1 more than two minutes of computing time at each check. The drawings did not change.
+- Changed: the records of 535 pictures of E1, F4, O1, P2, S13 and S14 have the hash of their program again. A check drew each of these pictures anew to compare it, which cost O1 more than two minutes of computing time at each check. The drawings did not change.

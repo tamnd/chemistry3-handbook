@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-11-opening-carrots from figs/O1/o1-11-opening-carrots.py, function carrots; fig:cjg-opening -->
-<metadata id="m3-figure">{"name": "o1-11-opening-carrots", "source": "figs/O1/o1-11-opening-carrots.py", "function": "carrots", "labels": ["fig:cjg-opening"], "sha256": "60eb08aa650adbd557cf250ef2066c34f724581c13264c462d6262bbf2b9f275", "kind": "drawing", "alt": "Two drawn glasses with grated carrot at the bottom. In the left one is water, which is nearly clear. In the right one is oil, which is orange."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-opening-carrots", "source": "figs/O1/o1-11-opening-carrots.py", "function": "carrots", "labels": ["fig:cjg-opening"], "sha256": "2f3e13312c1cd5698b53711b829715ef1a4787f73224f8dc2b77193c47a9dc57", "kind": "drawing", "alt": "Two drawn glasses with grated carrot at the bottom. In the left one is water, which is nearly clear. In the right one is oil, which is orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

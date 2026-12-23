@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure o1-14-way-to-an-epoxide from figs/O1/o1-14-way-to-an-epoxide.py, function way_to_an_epoxide; fig:map-way -->
-<metadata id="m3-figure">{"name": "o1-14-way-to-an-epoxide", "source": "figs/O1/o1-14-way-to-an-epoxide.py", "function": "way_to_an_epoxide", "labels": ["fig:map-way"], "sha256": "0838872641ce267c337e5305ecfbdb1ec2e42c6a9646b4181bef3d8b71bf72d3", "kind": "drawing", "alt": "The map with all ways pale but three. Number 1 leads from alkane to haloalkane, number 11 from haloalkane to alkene, and number 8 from alkene to epoxide. The boxes of alkane and epoxide are strong."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-way-to-an-epoxide", "source": "figs/O1/o1-14-way-to-an-epoxide.py", "function": "way_to_an_epoxide", "labels": ["fig:map-way"], "sha256": "85d6d2d9140aaf1d0fb25d88a7f04c22103bc6047caa96a3841a365cd1ed02d5", "kind": "drawing", "alt": "The map with all ways pale but three. Number 1 leads from alkane to haloalkane, number 11 from haloalkane to alkene, and number 8 from alkene to epoxide. The boxes of alkane and epoxide are strong."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

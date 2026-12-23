@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o1-14-problem-wrong-plan from figs/O1/o1-14-problem-wrong-plan.py, function wrong_plan; fig:map-problem-plan -->
-<metadata id="m3-figure">{"name": "o1-14-problem-wrong-plan", "source": "figs/O1/o1-14-problem-wrong-plan.py", "function": "wrong_plan", "labels": ["fig:map-problem-plan"], "sha256": "7f8d30f4b840006bdb52cbe2933d44c83de8b667755bae9f0f03646a9dc05b3e", "kind": "drawing", "alt": "Three plans. A: 2-bromo-2-methylpropane with cyanide to 2,2-dimethylpropanenitrile. B: propene with hydrogen bromide to 1-bromopropane, and then with cyanide to butanenitrile. C: butan-1-ol with the chloride ion to 1-chlorobutane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-problem-wrong-plan", "source": "figs/O1/o1-14-problem-wrong-plan.py", "function": "wrong_plan", "labels": ["fig:map-problem-plan"], "sha256": "20453262ae78da3b7541dd4de798861b5882410161f4eb2c4b97aa43642b7a89", "kind": "drawing", "alt": "Three plans. A: 2-bromo-2-methylpropane with cyanide to 2,2-dimethylpropanenitrile. B: propene with hydrogen bromide to 1-bromopropane, and then with cyanide to butanenitrile. C: butan-1-ol with the chloride ion to 1-chlorobutane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-12-bond-energy-map from figs/O1/o1-12-bond-energy-map.py, function bond_energy_map; fig:rad-bond-map -->
-<metadata id="m3-figure">{"name": "o1-12-bond-energy-map", "source": "figs/O1/o1-12-bond-energy-map.py", "function": "bond_energy_map", "labels": ["fig:rad-bond-map"], "sha256": "cd3a3c92477bf1432d825122c422ac283929ff089aeb4d22ef25dd6ca3d95e22", "kind": "structure", "alt": "Two molecules with the energy of their bonds in kilojoules per mole. Propene: 372 for a hydrogen on the end carbon beside the double bond, marked as the weakest, 424 for the single bond between carbons, 463 for a hydrogen on the double bond. Toluene: 376 for a hydrogen of the methyl group, marked as the weakest, 433 between ring and methyl, 472 for a hydrogen of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-bond-energy-map", "source": "figs/O1/o1-12-bond-energy-map.py", "function": "bond_energy_map", "labels": ["fig:rad-bond-map"], "sha256": "9967004571136f80bbae7de997f78197bd4b90104bdff267b6572d4b3f7e5606", "kind": "structure", "alt": "Two molecules with the energy of their bonds in kilojoules per mole. Propene: 372 for a hydrogen on the end carbon beside the double bond, marked as the weakest, 424 for the single bond between carbons, 463 for a hydrogen on the double bond. Toluene: 376 for a hydrogen of the methyl group, marked as the weakest, 433 between ring and methyl, 472 for a hydrogen of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

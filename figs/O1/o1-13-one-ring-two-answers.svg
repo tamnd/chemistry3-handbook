@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-13-one-ring-two-answers from figs/O1/o1-13-one-ring-two-answers.py, function two_answers; fig:oxy-two-answers -->
-<metadata id="m3-figure">{"name": "o1-13-one-ring-two-answers", "source": "figs/O1/o1-13-one-ring-two-answers.py", "function": "two_answers", "labels": ["fig:oxy-two-answers"], "sha256": "3d0bfc3dd4ea8498654227ac228f5f0d035095161398ef694fdc3d9ebaab9d00", "kind": "structure", "alt": "In the middle left is 2,2-dimethyloxirane with methanol. The upper arrow, with a base, leads to 1-methoxy-2-methylpropan-2-ol: the partner is on the free carbon atom. The lower arrow, with an acid, leads to 2-methoxy-2-methylpropan-1-ol: the partner is on the branched carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-one-ring-two-answers", "source": "figs/O1/o1-13-one-ring-two-answers.py", "function": "two_answers", "labels": ["fig:oxy-two-answers"], "sha256": "4537d59098a47c5dfcd8079305c5b5edeffe15de65698bd3955d56ea7880b9bb", "kind": "structure", "alt": "In the middle left is 2,2-dimethyloxirane with methanol. The upper arrow, with a base, leads to 1-methoxy-2-methylpropan-2-ol: the partner is on the free carbon atom. The lower arrow, with an acid, leads to 2-methoxy-2-methylpropan-1-ol: the partner is on the branched carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

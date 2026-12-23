@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.49pt" viewBox="0 0 386.72 228.49">
 <!-- figure o1-10-e-gives-meso from figs/O1/o1-10-e-gives-meso.py, function meso; fig:alk-e-gives-meso -->
-<metadata id="m3-figure">{"name": "o1-10-e-gives-meso", "source": "figs/O1/o1-10-e-gives-meso.py", "function": "meso", "labels": ["fig:alk-e-gives-meso"], "sha256": "1e222e7b042322824b8df2be8de48ca66d99dc6550a754652a12ac4066146f0a", "kind": "structure", "alt": "Above: (E)-but-2-ene gives one product. In the drawing both bromine atoms stand up, both groups CH3 come to the reader, and a dashed line in the middle is a mirror plane: the meso form. Below: (Z)-but-2-ene gives two products. In each of them one group CH3 comes to the reader and the other one goes away; the two drawings are mirror images."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-e-gives-meso", "source": "figs/O1/o1-10-e-gives-meso.py", "function": "meso", "labels": ["fig:alk-e-gives-meso"], "sha256": "448ce8a9386e235851efaf730f45bdde20631e1523643b2a9cc84a5ea73d1403", "kind": "structure", "alt": "Above: (E)-but-2-ene gives one product. In the drawing both bromine atoms stand up, both groups CH3 come to the reader, and a dashed line in the middle is a mirror plane: the meso form. Below: (Z)-but-2-ene gives two products. In each of them one group CH3 comes to the reader and the other one goes away; the two drawings are mirror images."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

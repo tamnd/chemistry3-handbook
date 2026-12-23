@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure o1-13-check-order-boiling from figs/O1/o1-13-check-order-boiling.py, function five; fig:oxy-check-boiling -->
-<metadata id="m3-figure">{"name": "o1-13-check-order-boiling", "source": "figs/O1/o1-13-check-order-boiling.py", "function": "five", "labels": ["fig:oxy-check-boiling"], "sha256": "0c1abb126c65dfa2ed756656364ca049c97403def1039d61edd86950fa3bfa3f", "kind": "structure", "alt": "Five skeletal formulas with their names: butan-1-ol, butan-2-ol, 2-methylpropan-2-ol, ethoxyethane and pentane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-check-order-boiling", "source": "figs/O1/o1-13-check-order-boiling.py", "function": "five", "labels": ["fig:oxy-check-boiling"], "sha256": "89763011e0829c92411445f28b69b3879364becdde609db9cd9f8d7331e9a512", "kind": "structure", "alt": "Five skeletal formulas with their names: butan-1-ol, butan-2-ol, 2-methylpropan-2-ol, ethoxyethane and pentane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

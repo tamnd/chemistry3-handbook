@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o1-14-error-by-name from figs/O1/o1-14-error-by-name.py, function by_name; fig:map-error-name -->
-<metadata id="m3-figure">{"name": "o1-14-error-by-name", "source": "figs/O1/o1-14-error-by-name.py", "function": "by_name", "labels": ["fig:map-error-name"], "sha256": "36d8f26141835682167dfa5d224d922e68742c242c9acb9044860f627b0b7150", "kind": "drawing", "alt": "Two rows for the target ethoxybenzene. Above, ethoxide and bromobenzene: nothing happens, and a cross stands at the end. Below, the ion of phenol and bromoethane: ethoxybenzene forms, and the row has a hook."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-error-by-name", "source": "figs/O1/o1-14-error-by-name.py", "function": "by_name", "labels": ["fig:map-error-name"], "sha256": "e7a40b7da9aed19c626b6766e92072763785f9c2ce4b0bb5ad901a3798e93ba6", "kind": "drawing", "alt": "Two rows for the target ethoxybenzene. Above, ethoxide and bromobenzene: nothing happens, and a cross stands at the end. Below, the ion of phenol and bromoethane: ethoxybenzene forms, and the row has a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

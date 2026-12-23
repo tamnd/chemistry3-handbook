@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="155.07pt" viewBox="0 0 361.83 155.07">
 <!-- figure o1-08-ladder-of-nucleophiles from figs/O1/o1-08-ladder-of-nucleophiles.py, function ladder; fig:sub-ladder -->
-<metadata id="m3-figure">{"name": "o1-08-ladder-of-nucleophiles", "source": "figs/O1/o1-08-ladder-of-nucleophiles.py", "function": "ladder", "labels": ["fig:sub-ladder"], "sha256": "1f739335ebfa1cb130a6c044f5ac2a582c58e0db38e36f230e65cce5b33c9c11", "kind": "drawing", "alt": "Ten steps that rise from left to right, from slow to fast with bromomethane: water, ethanoate, ammonia, chloride, bromide, hydroxide, methoxide, iodide, cyanide and methanethiolate. Below each one stands the atom that gives the pair: O, O, N, Cl, Br, O, O, I, C, S."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-ladder-of-nucleophiles", "source": "figs/O1/o1-08-ladder-of-nucleophiles.py", "function": "ladder", "labels": ["fig:sub-ladder"], "sha256": "85265408da9de5d607a576593161a2f402e1879ab60a238a2869f61d262d4bed", "kind": "drawing", "alt": "Ten steps that rise from left to right, from slow to fast with bromomethane: water, ethanoate, ammonia, chloride, bromide, hydroxide, methoxide, iodide, cyanide and methanethiolate. Below each one stands the atom that gives the pair: O, O, N, Cl, Br, O, O, I, C, S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

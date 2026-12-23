@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure o1-10-bromine-water-demonstration from figs/O1/o1-10-bromine-water-demonstration.py, function tubes; fig:alk-orange-tubes -->
-<metadata id="m3-figure">{"name": "o1-10-bromine-water-demonstration", "source": "figs/O1/o1-10-bromine-water-demonstration.py", "function": "tubes", "labels": ["fig:alk-orange-tubes"], "sha256": "abe0f66994bd0bf9934e4e64cdbbe5cdafbe259f82110b309ff11bcf9cb929de", "kind": "drawing", "alt": "Two pairs of tubes. Each tube has water below and a lighter clear liquid above. With cyclohexane the water is orange before, and after it the water is pale and the upper layer is orange. With cyclohexene the water is orange before, and after it both layers have no colour."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-bromine-water-demonstration", "source": "figs/O1/o1-10-bromine-water-demonstration.py", "function": "tubes", "labels": ["fig:alk-orange-tubes"], "sha256": "7830f5fef7137383f01b13208132a6e49c4f8870c627aab4e6ad28ceb02dd633", "kind": "drawing", "alt": "Two pairs of tubes. Each tube has water below and a lighter clear liquid above. With cyclohexane the water is orange before, and after it the water is pale and the upper layer is orange. With cyclohexene the water is orange before, and after it both layers have no colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

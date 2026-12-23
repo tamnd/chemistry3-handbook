@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-12-weakest-bond-finder from figs/O1/o1-12-weakest-bond-finder.py, function weakest_bond_finder; fig:rad-finder -->
-<metadata id="m3-figure">{"name": "o1-12-weakest-bond-finder", "source": "figs/O1/o1-12-weakest-bond-finder.py", "function": "weakest_bond_finder", "labels": ["fig:rad-finder"], "sha256": "d134296c029b3aa6a1dbdbbfe25cb5ceca84b70393b4baa407302d016dff0aa7", "kind": "drawing", "alt": "Five molecules in a row with two numbers under each, in kilojoules per mole. Ethane: C-H 423, C-C 377. Propane: C-H 413, C-C 372. 2-Methylpropane: C-H 404, C-C 371. Propene: C-H 372, C-C 424. Toluene: C-H 376, C-C 433. The hydrogens of the weakest C-H bond are marked in each molecule."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-weakest-bond-finder", "source": "figs/O1/o1-12-weakest-bond-finder.py", "function": "weakest_bond_finder", "labels": ["fig:rad-finder"], "sha256": "c5a58834497ca8a5055514393ef1957c72ece7450932c4054da6e6e247b2fdfd", "kind": "drawing", "alt": "Five molecules in a row with two numbers under each, in kilojoules per mole. Ethane: C-H 423, C-C 377. Propane: C-H 413, C-C 372. 2-Methylpropane: C-H 404, C-C 371. Propene: C-H 372, C-C 424. Toluene: C-H 376, C-C 433. The hydrogens of the weakest C-H bond are marked in each molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

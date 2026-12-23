@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.52pt" height="226.87pt" viewBox="0 0 361.52 226.87">
 <!-- figure o1-13-what-the-shelf-rules-say from figs/O1/o1-13-what-the-shelf-rules-say.py, function shelf_rules; fig:oxy-shelf-rules -->
-<metadata id="m3-figure">{"name": "o1-13-what-the-shelf-rules-say", "source": "figs/O1/o1-13-what-the-shelf-rules-say.py", "function": "shelf_rules", "labels": ["fig:oxy-shelf-rules"], "sha256": "8873de83fa4594211e3978aa85f499509c9b3ac1aa41ed809cc72eab23578e7f", "kind": "drawing", "alt": "A table with five rules and what each stops. Close the bottle: new oxygen. Dark glass, away from heat: light and heat that start a chain. Dates on the label: a bottle of unknown age. Test it or throw it away in time: peroxide that gathers for years. Never boil it down to dryness: a last spoonful of peroxide."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-what-the-shelf-rules-say", "source": "figs/O1/o1-13-what-the-shelf-rules-say.py", "function": "shelf_rules", "labels": ["fig:oxy-shelf-rules"], "sha256": "33fc97b4203c88a6e3d098b0c5a74de56920cc21d9704970da16758cfadf80b1", "kind": "drawing", "alt": "A table with five rules and what each stops. Close the bottle: new oxygen. Dark glass, away from heat: light and heat that start a chain. Dates on the label: a bottle of unknown age. Test it or throw it away in time: peroxide that gathers for years. Never boil it down to dryness: a last spoonful of peroxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

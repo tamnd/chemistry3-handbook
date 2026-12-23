@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o1-10-e-and-z-close from figs/O1/o1-10-e-and-z-close.py, function close; fig:alk-e-and-z -->
-<metadata id="m3-figure">{"name": "o1-10-e-and-z-close", "source": "figs/O1/o1-10-e-and-z-close.py", "function": "close", "labels": ["fig:alk-e-and-z"], "sha256": "5e5b4f57db4af04b89eaccac5b5f9ff2f35edf5571c4da6529699f951d9b3038", "kind": "molecule-3d", "alt": "Two ball models seen from above. In (Z)-but-2-ene both groups CH3 are on the same side, and a short dashed line joins two of their hydrogen atoms. In (E)-but-2-ene the groups are on opposite sides, and the dashed line is about twice as long."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-e-and-z-close", "source": "figs/O1/o1-10-e-and-z-close.py", "function": "close", "labels": ["fig:alk-e-and-z"], "sha256": "1712d4c0823da13d4d49b5dd640b2651f6de6b11b5481c266e571b61487d195d", "kind": "molecule-3d", "alt": "Two ball models seen from above. In (Z)-but-2-ene both groups CH3 are on the same side, and a short dashed line joins two of their hydrogen atoms. In (E)-but-2-ene the groups are on opposite sides, and the dashed line is about twice as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

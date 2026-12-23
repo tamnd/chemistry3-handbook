@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o1-14-check-which-plan from figs/O1/o1-14-check-which-plan.py, function which_plan; fig:map-check-plan -->
-<metadata id="m3-figure">{"name": "o1-14-check-which-plan", "source": "figs/O1/o1-14-check-which-plan.py", "function": "which_plan", "labels": ["fig:map-check-plan"], "sha256": "aad5422bce17f1793f44be39ddff270aff29a1fccc178dd8f0953c5e205ae86c", "kind": "drawing", "alt": "The target 2-methoxypropane with two open arrows. Plan A leads to a methoxide ion and 2-bromopropane. Plan B leads to the propan-2-olate ion and bromomethane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-check-which-plan", "source": "figs/O1/o1-14-check-which-plan.py", "function": "which_plan", "labels": ["fig:map-check-plan"], "sha256": "6f9c24ed99d59e467be675949abe34a0b2fd886dbbac5e70beb069056e04e3de", "kind": "drawing", "alt": "The target 2-methoxypropane with two open arrows. Plan A leads to a methoxide ion and 2-bromopropane. Plan B leads to the propan-2-olate ion and bromomethane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

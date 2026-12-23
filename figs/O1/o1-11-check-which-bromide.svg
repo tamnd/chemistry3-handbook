@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="84.32pt" viewBox="0 0 386.72 84.32">
 <!-- figure o1-11-check-which-bromide from figs/O1/o1-11-check-which-bromide.py, function bromides; fig:cjg-check-bromide -->
-<metadata id="m3-figure">{"name": "o1-11-check-which-bromide", "source": "figs/O1/o1-11-check-which-bromide.py", "function": "bromides", "labels": ["fig:cjg-check-bromide"], "sha256": "f08a2eec5f155ea81361698039a9834650caafb91b6a69b1664fedd6e00929d1", "kind": "structure", "alt": "Three skeletons. A: 1-bromobutane, a chain of four with bromine at the end. B: 2-bromo-2-methylpropane, a carbon atom with three branches and bromine. C: bromoethane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-check-which-bromide", "source": "figs/O1/o1-11-check-which-bromide.py", "function": "bromides", "labels": ["fig:cjg-check-bromide"], "sha256": "81d8b7d0bfcd6adbf08ef5fdf3e4cadc1c1c96779f714a836cc4b110c531f876", "kind": "structure", "alt": "Three skeletons. A: 1-bromobutane, a chain of four with bromine at the end. B: 2-bromo-2-methylpropane, a carbon atom with three branches and bromine. C: bromoethane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

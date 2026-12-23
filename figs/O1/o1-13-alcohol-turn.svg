@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-13-alcohol-turn from figs/O1/o1-13-alcohol-turn.py, function alcohol_turn; fig:oxy-turn -->
-<metadata id="m3-figure">{"name": "o1-13-alcohol-turn", "source": "figs/O1/o1-13-alcohol-turn.py", "function": "alcohol_turn", "labels": ["fig:oxy-turn"], "sha256": "08eec8c4bb34041e24ea6913519a5ae5cc4d57abbbfcb3675b48aa014ff13b03", "kind": "molecule-3d", "alt": "Three molecules with coloured skins side by side. Water: red at the top beside the oxygen atom, and two blue places at the bottom on the two hydrogen atoms. Methanol: red at the top and one blue place on the hydrogen atom of OH. Methoxymethane: red at the top and no strong blue place."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-alcohol-turn", "source": "figs/O1/o1-13-alcohol-turn.py", "function": "alcohol_turn", "labels": ["fig:oxy-turn"], "sha256": "6a55699e057b57481a055ebf01d895ee3b0560a513c22c583e601415bf5f3fdb", "kind": "molecule-3d", "alt": "Three molecules with coloured skins side by side. Water: red at the top beside the oxygen atom, and two blue places at the bottom on the two hydrogen atoms. Methanol: red at the top and one blue place on the hydrogen atom of OH. Methoxymethane: red at the top and no strong blue place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

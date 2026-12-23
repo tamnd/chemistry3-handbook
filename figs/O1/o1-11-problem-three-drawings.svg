@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o1-11-problem-three-drawings from figs/O1/o1-11-problem-three-drawings.py, function three; fig:cjg-problem-three -->
-<metadata id="m3-figure">{"name": "o1-11-problem-three-drawings", "source": "figs/O1/o1-11-problem-three-drawings.py", "function": "three", "labels": ["fig:cjg-problem-three"], "sha256": "b125582a6a6c1794d740bdd4902ca3bef5d93855e270694f88ae9d73b5664b1e", "kind": "structure", "alt": "Three rows. A: two drawings of the allyl cation with two half arrows between them. B: the same two drawings with one double-headed arrow. C: one drawing with two double bonds at the middle carbon atom and a plus sign at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-problem-three-drawings", "source": "figs/O1/o1-11-problem-three-drawings.py", "function": "three", "labels": ["fig:cjg-problem-three"], "sha256": "bb147923572ababc2a77ada79bd658f941f836fc2fda6996d7dc3d6b2b5355f1", "kind": "structure", "alt": "Three rows. A: two drawings of the allyl cation with two half arrows between them. B: the same two drawings with one double-headed arrow. C: one drawing with two double bonds at the middle carbon atom and a plus sign at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

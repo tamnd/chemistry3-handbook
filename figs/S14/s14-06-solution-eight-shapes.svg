@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure s14-06-solution-eight-shapes from figs/S14/s14-06-solution-eight-shapes.py, function eight; fig:shp-solution-eight-shapes -->
-<metadata id="m3-figure">{"name": "s14-06-solution-eight-shapes", "source": "figs/S14/s14-06-solution-eight-shapes.py", "function": "eight", "labels": ["fig:shp-solution-eight-shapes"], "sha256": "39e9cc45d1445317c9ae4dc9e2ca792a53555fe9496241d8d6c8189ae416eeb6", "kind": "molecule-3d", "alt": "The eight models in colour with their formulas. A silicon tetrachloride, B carbon disulfide, C phosphane with one orange drop, D sulfur hexafluoride, E sulfur dioxide with one drop, F boron trifluoride, G phosphorus pentafluoride, H oxygen difluoride with two drops."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-solution-eight-shapes", "source": "figs/S14/s14-06-solution-eight-shapes.py", "function": "eight", "labels": ["fig:shp-solution-eight-shapes"], "sha256": "0b05ec0719b69abc3aa9dd5b4d5bea789b125751bee337ec963436e977debe05", "kind": "molecule-3d", "alt": "The eight models in colour with their formulas. A silicon tetrachloride, B carbon disulfide, C phosphane with one orange drop, D sulfur hexafluoride, E sulfur dioxide with one drop, F boron trifluoride, G phosphorus pentafluoride, H oxygen difluoride with two drops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
