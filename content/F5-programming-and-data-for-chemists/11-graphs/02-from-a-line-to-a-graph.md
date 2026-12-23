@@ -68,7 +68,7 @@ type end struct {
 
 `last` is the finger. `waiting` is a map: on the left the digit, on the right the atom that lies there. If the bond sign stands before the digit, its order must be kept too, so `end` has two numbers.
 
-Before we can write a bond, one new thing is needed. When a function gets a molecule, it gets a *copy* of the two lists. If it adds a bond, the bond is on the copy, and the first molecule never hears of it. A **pointer** says where the first molecule is, so that the function works on the same molecule and not on a copy. The star in `*Molecule` makes the difference:
+Before we can write a bond, one new thing is needed. When a function gets a molecule, it gets a *copy* of the two lists. If it adds a bond, the bond is on the copy, and the first molecule never hears of it. A *pointer* says where the first molecule is, so that the function works on the same molecule and not on a copy. The star in `*Molecule` makes the difference:
 
 ```go file=examples/F5/graph/graph.go region=join
 // join writes a new bond into the molecule.

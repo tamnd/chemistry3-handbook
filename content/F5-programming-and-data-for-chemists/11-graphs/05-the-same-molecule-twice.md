@@ -178,7 +178,7 @@ To prove that two graphs are the same, you still need the list of partners. But 
 ::: misconception mis:gph-one-line (Another line, another molecule?)
 *The idea:* `CCO` and `OCC` are different texts, so a database has two substances.
 
-*What is true:* a line is one way to walk through a graph, and there are many ways. @mis:smi-one-line has the same trap for a person who marks homework. For a program it is worse, since a program compares texts so easily. Before you compare two lines, turn both into graphs, or give both to one program that writes the canonical line. We found no study that counts how often this idea is met.
+*What is true:* a line is one way to walk through a graph, and there are many ways (@sec:gph-two-orders). @mis:smi-one-line has the same trap for a person who marks homework. For a program it is worse, since a program compares texts so easily. Before you compare two lines, turn both into graphs, or give both to one program that writes the canonical line. We found no study that counts how often this idea is met.
 :::
 
 ::: figure fig:gph-one-line {fig=f5-11-error-one-line-one-molecule width=0.95}

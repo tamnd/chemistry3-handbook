@@ -12,7 +12,7 @@ You have the card of @alg:gph-read, and you have seen the program obey it. Now b
 
 Write down your guess before you begin: the largest number of rings among the five lines is ______.
 
-:::: lab lab:gph-paper-and-string (One reads, one builds) {kind=activity kit=kitchen adult=true materials="paper 4 pieces"}
+:::: lab lab:gph-paper-and-string (One reads, one builds) {kind=activity kit=kitchen adult=true materials="paper 4 pieces, coin 1 piece"}
 
 The game is for two people from ten years on. You need four sheets of paper, a pencil, scissors, some string or wool, and a table. It takes about 40 minutes. No substance is needed.
 

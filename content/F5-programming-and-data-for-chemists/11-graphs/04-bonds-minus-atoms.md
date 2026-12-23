@@ -27,7 +27,7 @@ So each bond that is left over closes one ring. Bonds minus blue bonds is $11 - 
 
 ## A function that calls itself {#sec:gph-recursion}
 
-Rule 3 is strange. It says: go to the neighbour and begin with rule 1. The rules use themselves. A function can do the same, and this is called **recursion**: inside `walk` stands a call of `walk`. The call that is not finished waits until the new one is over, like a sheet on a pile, and Go keeps this pile for you.
+Rule 3 is strange. It says: go to the neighbour and begin with rule 1. The rules use themselves. A function can do the same, and this is called *recursion*: inside `walk` stands a call of `walk`. The call that is not finished waits until the new one is over, like a sheet on a pile, and Go keeps this pile for you.
 
 ```go file=examples/F5/graph/rings.go region=walk
 // walk marks this atom, and then goes to each neighbour that has no mark yet.
@@ -197,7 +197,7 @@ The rings of cholesterol from the side of the ring plane. The bonds in rings are
 ::: misconception mis:gph-program-sees (Does the program see the ring?)
 *The idea:* the program looks at the drawing on the screen and sees a ring in it, as I do.
 
-*What is true:* the drawing is made last. First there are two lists, and the ring count comes from them (@thm:gph-ring-count). You can test the idea. Pull an atom of a ring to the other end of the screen, so that nobody would call it a ring any more. The program still says 1. Or draw a chain whose two ends lie on top of each other, with no bond between them. It looks closed, and the program says 0. We looked for a study that counts how many learners think so, and found none.
+*What is true:* the drawing is made last. First there are two lists, and the ring count comes from them (@thm:gph-ring-count). You can test the idea with the subtraction of @sec:gph-take-away. Pull an atom of a ring to the other end of the screen, so that nobody would call it a ring any more. The program still says 1. Or draw a chain whose two ends lie on top of each other, with no bond between them. It looks closed, and the program says 0. We looked for a study that counts how many learners think so, and found none.
 :::
 
 ::: figure fig:gph-program-sees {fig=f5-11-error-program-sees-shape width=1}

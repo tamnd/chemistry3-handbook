@@ -187,6 +187,10 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 
 ## One step further
 
+::: hint exr:gph-ring-bonds
+For (a), a ring is two different ways between the same two atoms. For (b), take the bonds away one after the other and ask at each of them: is a second way left?
+:::
+
 ::: answer exr:gph-ring-bonds
 (b) $B + 1$. (c) 6 and 12. (d) About 6,000 and about 150 million.
 :::
@@ -199,6 +203,10 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 (c) Menthol has $11 - 6 = 5$ bonds outside of its ring, so there are 6 pieces: the ring and five single atoms. Cholesterol has $31 - 20 = 11$, so there are 12: the four rings together and 11 single atoms.
 
 (d) One count takes $V + 2E$ steps, and there are $2E$ counts. For cholesterol $28 + 62 = 90$, times 62, is about 6,000. For the protein $5,000 + 10,200 = 15,200$, times 10,200, is about $1.6 \times 10^8$. That is still less than a second or so for a computer. But the number of steps grows as the square of the size, and for a hundred times as many atoms it takes ten thousand times as long.
+:::
+
+::: hint exr:gph-twelve-cage
+Count the bonds in three groups: the lower ring, the upper ring and the posts. Then ask how many neighbours each atom has. For (d), count the faces of adamantane and compare them with its ring count.
 :::
 
 ::: answer exr:gph-twelve-cage
@@ -217,6 +225,10 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 (e) At the start the atoms at the posts have a 3 and the others a 2. After one round it is 7 and 6, after two 19 and 14. Each atom at a post has two neighbours of the other kind and one of its own kind, so it stays like this for ever.
 :::
 
+::: hint exr:gph-charges
+Pretend that you are the program and stand at `[`. What do you hold when you come to `]`? Write down each thing, and look which of them has no box yet.
+:::
+
 ::: answer exr:gph-charges
 (b) Two new boxes: the charge, and a mark that the hydrogens are written already. (c) Steps 3 to 5.
 :::
@@ -233,6 +245,10 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 (e) It should stop, or read on and say in plain words that the hand was lost. In a list of medicines the two hands of a molecule can be two substances that work in different ways. A reader that passes over the sign makes one line out of two.
 :::
 
+::: hint exr:gph-two-faults
+Compute how many hydrogens a molecule loses when you close one ring in it. Does it matter which two atoms you join?
+:::
+
 ::: answer exr:gph-two-faults
 (a) $\ce{C10H14O}$ both times. (d) `CC(C)Cc1ccc(C(C)C(=O)O)cc1`.
 :::
@@ -247,6 +263,10 @@ The oxygen goes away on both sides, and $R + X = (2C + 2 + N - H)/2$ is left.
 (d) The carbon beside the acid group carries the methyl group: `CC(C)Cc1ccc(C(C)C(=O)O)cc1`. The formula is $\ce{C13H18O2}$.
 
 (e) First, read each line and collect the messages. Second, compare the computed formula with the one in the file. Third, take a second file from another source, look for the same names, and compare the graphs with the rounds of @alg:gph-refine. What remains are faults that both sources copied from the same place, and pairs that the rounds cannot part. Hands of molecules remain as well, because our graph has none.
+:::
+
+::: hint exr:gph-twenty-orders
+For (c), think of two coats with the same label at two hooks with this label. In how many ways can you hang them? Then do it for ten pairs, one pair after the other.
 :::
 
 ::: answer exr:gph-twenty-orders
