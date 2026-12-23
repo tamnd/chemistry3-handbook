@@ -56,7 +56,7 @@ A ring of benzene is in *(a)*, *(c)* and *(d)*. Only in *(d)* is it changed. In 
 - *(c)* No, at question 4. Four carbon atoms give 4 electrons, and the one with the plus charge gives 0. Four is not on the list.
 - *(d)* No. Cyclohexane is a closed ring, but it is not flat, so you stop at question 2. (It has no p orbital to give either.)
 - *(e)* Yes. Ten electrons, $n = 2$.
-- *(f)* No, at question 2 or 3. The ring has a $\ce{CH2}$ group with four single bonds. The ring does not have to be flat, and no p orbital stands there.
+- *(f)* No, at question 3. The ring has a $\ce{CH2}$ group with four single bonds, and no p orbital stands there.
 :::
 
 ::: solution exr:bnz-count-pairs

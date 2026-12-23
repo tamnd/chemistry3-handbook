@@ -18,7 +18,7 @@ If you wrote something near 350, you think as a chemist does. On the paper stood
 
 Where did the heat go? It did not go anywhere. It was never there. The third liquid is benzene, and its molecules lie lower than their drawing says. This chapter measures how much lower, and then it asks why. On the way you will learn to test any ring on paper with four questions. The answer will tell you which nitrogen atom of a ring takes a proton, and why a thing that does not smell at all can be called *aromatic*.
 
-(Benzene is not a liquid for a school or a home. It harms the blood and can cause cancer [@ncibenzene2024]. In this chapter you meet it on paper only.)
+(Benzene is not a liquid for a school or a home. It harms the blood and can cause cancer [@ncibenzene2024]. It also catches fire easily [@wikipediabenzene2026]. In this chapter you meet it on paper only.)
 
 ## Goals
 
