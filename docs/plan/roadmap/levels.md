@@ -54,6 +54,10 @@ Pictures carry half of the explanation. The bar is a minimum, and `chb check` co
 
 At least one problem in three has a figure, at every level.
 
+**An exception: S1, S2 and S3 have no particles.** The table asks each elementary chapter for a "zoom in" from the thing to its particles, and the table below for dots and balls. This holds from the volume on where the shelf brings particles, and that is S7. In S1, S2 and S3 the zoom stops at what an eye or a hand lens shows: threads, holes, grains, crystals, bubbles. No page of them has dots or balls for matter, and a reader or a checker does not call this a fault. The reason is in the plan of the shelf ([S-school.md](S-school.md)) and in the plan of [S1](../volumes/S1.md): a child of six to eight can test what a lens shows, and cannot test a particle.
+
+**The line for the adult in S1 to S3.** An adult reads these volumes aloud. Each spread has one line for the adult, at most two short sentences: what to ask and what not to say. The text for the child has no such note.
+
 The bar of one figure for each page is a mean over the pages of the opening, the sections and the labs. Pages of problems, answers, summary and notes do not count, and a figure there is welcome. A single page of the text may have no figure only if it is a page of the high school level or above whose worked example or derivation goes on from the page before. A school volume below the high school level has no such page in its text.
 
 ## Design for each level
