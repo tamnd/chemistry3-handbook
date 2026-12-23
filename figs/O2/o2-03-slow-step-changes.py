@@ -1,11 +1,10 @@
 """O2, Chapter 3, fig:imi-slow-step. Two passes in a row at pH 1 and at pH 7."""
 # the model: the second pass minus the first is RT ln 10 (pH - 3) = 5.708 kJ/mol for each unit. The two valleys and the first pass at pH 7 are free
 
-from _o2_03 import FULL, IN, MOVES, OUT, RT, card, figure, lines, math, move, np, page, words
+from _o2_03 import FULL, IN, OUT, RT, card, figure, lines, math, move, np, page, words
 
 H = 2.7
 PER = 0.052                                             # cm for 1 kJ/mol
-assert MOVES
 
 
 @figure("o2-03-slow-step-changes", size=(FULL, H), aspect="auto", kind="energy-profile",

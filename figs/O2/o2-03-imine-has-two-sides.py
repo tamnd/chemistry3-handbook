@@ -1,6 +1,6 @@
 """O2, Chapter 3, fig:imi-two-sides. The E form and the Z form of the imine from ethanal and propan-1-amine."""
 
-from _o2_03 import FULL, IN, card, figure, general, page, words
+from _o2_03 import FULL, card, figure, general, page, words
 
 H = 1.9
 S = "[CH3:1][C:2]([H:4])=[N:5][CH2:22][CH2:21][CH3:20]"
@@ -19,4 +19,3 @@ def two_sides(c):
         general(c, S, x + 3.6, 2.6, xy, pairs=(5,), bond=0.95, letters=(1,), middle=True)
         words(c, x + 0.45, 4.3, f"$\\mathit{{{name}}}$", size="large")
         words(c, x + 3.23, 0.45, t)
-    assert IN

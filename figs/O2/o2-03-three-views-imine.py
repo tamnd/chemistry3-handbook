@@ -1,7 +1,7 @@
 """O2, Chapter 3, fig:imi-three-views. Benzaldehyde and propan-1-amine: what you see, what the particles do, what the symbols say."""
 # the view of the glass is an expectation from the equation. The amounts, the time and the way to take the water away are left out on purpose
 
-from _o2_03 import FULL, OUT, balls, card, figure, mark, page, ring, sk, tint, words
+from _o2_03 import FULL, OUT, balls, card, figure, mark, page, sk, tint, words
 
 COLOURS = "real"
 H = 2.75
@@ -52,4 +52,3 @@ def three_views(c):
     words(c, 10.85, 1.2, "$+$")
     words(c, 11.6, 1.2, r"$\mathrm{H_2O}$")
     mark(c, (11.77, 1.2), OUT)
-    assert ring

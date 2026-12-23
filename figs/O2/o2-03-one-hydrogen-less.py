@@ -1,9 +1,8 @@
 """O2, Chapter 3, fig:imi-one-less. The iminium ion of acetone with propan-1-amine and the one with morpholine."""
 # acetone is the ketone of both sides, and no other ketone is named here on purpose
 
-from _o2_03 import FULL, IN, card, figure, general, page, ring, step, words
+from _o2_03 import FULL, IN, card, figure, general, page, ring, words
 
-way = step("iminium-of-acetone-and-morpholine-loses-a-proton")
 H = 2.2
 LEFT = "[CH3:3][C:2]([CH3:1])=[N+:5]([H:7])[CH3:22]"
 RIGHT = "[CH3:3][C:2]([CH3:1])=[N+:5]1[CH2:6][CH2:7][O:8][CH2:9][CH2:10]1"
@@ -16,7 +15,6 @@ CORE = {3: (-.5, .866), 2: (0, 0), 1: (-.5, -.866)}
             "has a dashed ring. Right: nitrogen has a plus sign and a double bond to carbon, and its two other bonds go into the ring of morpholine. "
             "It has no hydrogen atom.")
 def one_less(c):
-    assert way.states
     page(c, FULL, H)
     card(c, 0.1, 0.1, 6.55, 5.45)
     card(c, 6.9, 0.1, 13.36, 5.45)
