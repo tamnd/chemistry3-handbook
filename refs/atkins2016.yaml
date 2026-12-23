@@ -10,3 +10,4 @@ open: false
 note: A first university course that builds each idea from the atom up. A second voice for every chapter of P1 and P2.
 uses:
   P4/10: "A second voice on chain reactions. The chapter takes no number from it."
+  P4/11: "A second voice on catalysis. The chapter takes no number from it."
