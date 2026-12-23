@@ -9,7 +9,7 @@ The list is complete, and nine suspects hang on the wall. Now the first witness 
 The witnesses say many things. Which of them help? Take the mass. It says 58. Is this a clue against one of the nine? No. All nine have the same formula, so all nine have the same mass, and all of them nod. The mass was a great help one step earlier, when it parted $\ce{C3H6O}$ from $\ce{C6H12O2}$. On this list it changes nothing.
 
 ::: definition def:clu-clue (Clue) {lean="none: a word for a statement about a list of suspects"}
-For a list of suspects, a **clue** is a statement from a measurement that at least one of them does not meet. The clue *strikes out* each suspect that does not meet it.
+For a list of suspects, a *clue* is a statement from a measurement that at least one of them does not meet. The clue *strikes out* each suspect that does not meet it.
 :::
 
 So the same sentence can be a clue for one list and no clue for another. And a clue does not speak *for* anybody. When bottle A has two lines for carbon, this does not say "I am propanone". It says that methoxyethene, with its three different carbon atoms, is not in the bottle.

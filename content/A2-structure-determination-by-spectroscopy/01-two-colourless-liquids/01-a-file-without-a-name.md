@@ -14,7 +14,7 @@ What books say about the two liquids. Line by line you find the same answer, or 
 
 No colour, and no colour. Both catch fire easily. Both are lighter than water. They boil at 56 and 48 °C, and this is a difference, but look at what you need for it. You must know the names first, and then the two numbers tell you which bottle is which. With no name at all you only know that a liquid boils at 56 °C, and many liquids do so within a few degrees.
 
-One line is missing in the table, and we say so openly. There is a property for which you need no more than a glass of water, and it would part these two bottles. You find it in the data lab of this chapter (@sec:clu-table-numbers). It changes nothing in the rule. Nobody tries a kitchen test on a bottle without a label, because the test is made for two known liquids, and this bottle could hold a third one.
+One line is missing in the table, and we say so openly. There is a property for which you need no more than a glass of water, and it would part these two bottles. You find it in the last lab of this chapter (@sec:clu-table-numbers). It changes nothing in the rule. Nobody tries a kitchen test on a bottle without a label, because the test is made for two known liquids, and this bottle could hold a third one.
 
 ## Four witnesses {#sec:clu-witnesses}
 
@@ -44,7 +44,7 @@ The energy that one mole of touches would have. Each step on the scale is a fact
 ::: example ex:clu-energies (How hard does a witness touch?)
 A [[photon]] of frequency $\nu$ has the energy $h\nu$. We multiply by the number of molecules in a mole, so that we can compare with the energy of a bond.
 
-*The carbon in the magnet.* In a magnet of 9.40 tesla the carbon nuclei answer at 100.6 MHz. This gives $6.626\times10^{-34} \times 1.006\times10^{8} \times 6.022\times10^{23} = 0.040$ J/mol.
+*The carbon in the magnet.* In a magnet of 9.40 tesla the carbon nuclei answer at 100.6 MHz. This gives $\const{h} \times \qty{1.006e8}{Hz} \times \const{N_A} = \qty{0.040}{J/mol}$.
 
 *The infrared.* The C=O bond of propanone swings at 1715 cm⁻¹ [@wikipediaacetonedata2026]. The energy is $hc\tilde{\nu}$, and for a mole it is 20.5 kJ/mol.
 
@@ -53,7 +53,7 @@ A [[photon]] of frequency $\nu$ has the energy $h\nu$. We multiply by the number
 *Compare.* The last number is about $1.7\times10^{8}$ times the first.
 :::
 
-The C-C bond of ethane costs 377 kJ/mol. The radio wave has a ten-millionth of this. The molecule does not notice it, and you get your sample back unchanged. The infrared light makes a bond swing and breaks nothing. The electron brings many times more than any bond needs. Only a part of it stays in the molecule, but this is enough to break it. So one witness breaks things and the others only look, and that is why you ask them for different things.
+The C-C bond of ethane costs 377 kJ/mol (@exr:rad-four-breaks). The radio wave has a ten-millionth of this. The molecule does not notice it, and you get your sample back unchanged. The infrared light makes a bond swing and breaks nothing. The electron brings many times more than any bond needs. Only a part of it stays in the molecule, but this is enough to break it. So one witness breaks things and the others only look, and that is why you ask them for different things.
 
 ::: check chk:clu-who-knows
 @fig:clu-who-knows has five questions from people who hold a file in their hands.
