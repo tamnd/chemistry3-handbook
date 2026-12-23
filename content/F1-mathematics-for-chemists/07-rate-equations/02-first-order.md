@@ -94,7 +94,7 @@ $$ t = \frac{1}{k}\,\ln\frac{c_0}{c}. $$ {#eq:req-time}
 A scan needs at least a tenth of the technetium that was in the bottle at eight o'clock. This is a number for the sum and no rule of a hospital. *Until when is there enough?*
 
 The quotient $c_0/c$ is 10, and $\ln 10 = 2.303$. So
-$$ t = \frac{2.303}{\qty{0.1154}{1/h}} = \qty{20.0}{h}. $$
+$$ t = \frac{\qty{2.303}{}}{\qty{0.1154}{1/h}} = \qty{20.0}{h}. $$
 That is four o'clock in the next morning. *Check:* three half-lives are 18 h and leave an eighth, which is 12.5 percent. Two hours later it is a little less. Good.
 
 *And at eight the next morning?* After 24 h the share is $\mathrm{e}^{-0.1154 \times 24} = 0.063$, so 6.3 percent are left. The bottle of yesterday is of no use, and the column has to be washed again.

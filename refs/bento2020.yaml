@@ -1,0 +1,13 @@
+key: bento2020
+type: article
+authors: [A. Patrícia Bento, Anne Hersey, Eloy Félix, Greg Landrum, Anna Gaulton]
+title: "An open source chemical structure curation pipeline using RDKit"
+journal: Journal of Cheminformatics
+volume: 12
+number: 1
+pages: "51"
+year: 2020
+doi: 10.1186/s13321-020-00456-1
+accessed: 2026-12-23
+open: true
+note: "CC BY 4.0. We read only the abstract. The paper has more authors than the first five that stand here."

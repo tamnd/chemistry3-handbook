@@ -823,3 +823,113 @@ symbols:
     concept: degree-of-unsaturation
     volume: F4/05-skeletons
     local: true
+
+  # F5 Programming and Data for Chemists
+  - latex: x
+    macro: ""
+    meaning: quantity that is set
+    concept: ""
+    volume: F5/03-files-from-instruments
+    local: true
+  - latex: y
+    macro: ""
+    meaning: reading of an instrument
+    concept: ""
+    volume: F5/03-files-from-instruments
+    local: true
+  - latex: N
+    macro: ""
+    meaning: number of readings
+    concept: ""
+    volume: F5/03-files-from-instruments
+    local: false
+  - latex: \Delta x
+    macro: ""
+    meaning: step between two readings
+    concept: ""
+    volume: F5/03-files-from-instruments
+    local: false
+  - latex: S
+    macro: ""
+    meaning: sum of the squares of the residuals
+    concept: "least-squares"
+    volume: F5/05-fitting
+    local: false
+  - latex: h
+    macro: ""
+    meaning: height of a peak
+    concept: ""
+    volume: F5/06-peaks
+    local: true
+  - latex: \sigma
+    macro: ""
+    meaning: width of a peak of Gauss, from its middle to the bend
+    concept: ""
+    volume: F5/06-peaks
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: time of the tail of a peak
+    concept: ""
+    volume: F5/06-peaks
+    local: true
+  - latex: R_\mathrm{s}
+    macro: ""
+    meaning: resolution of two peaks
+    concept: ""
+    volume: F5/06-peaks
+    local: true
+  - latex: Y_j
+    macro: ""
+    meaning: number for frequency j in a discrete Fourier transform
+    concept: "discrete-fourier-transform"
+    volume: F5/07-spectra
+    local: true
+  - latex: L
+    macro: ""
+    meaning: longest path difference of an interferometer
+    concept: "interferogram"
+    volume: F5/07-spectra
+    local: true
+  - latex: \nu_{ij}
+    macro: ""
+    meaning: change of substance i in step j
+    concept: ""
+    volume: F5/08-many-reactions
+    local: true
+  - latex: r_j
+    macro: ""
+    meaning: rate of step j
+    concept: ""
+    volume: F5/08-many-reactions
+    local: true
+  - latex: T_i
+    macro: ""
+    meaning: total of the component i
+    concept: "component"
+    volume: F5/09-equilibrium-by-computer
+    local: true
+  - latex: x_i
+    macro: ""
+    meaning: decimal logarithm of the concentration of i over 1 mol/L
+    concept: ""
+    volume: F5/09-equilibrium-by-computer
+    local: true
+  - latex: V
+    macro: ""
+    meaning: number of atoms in a molecular graph
+    concept: ""
+    volume: F5/11-graphs
+    local: true
+  - latex: E
+    macro: ""
+    meaning: number of bonds in a molecular graph
+    concept: ""
+    volume: F5/11-graphs
+    local: true
+  - latex: R
+    macro: ""
+    meaning: number of rings in a molecular graph
+    concept: "ring-count"
+    volume: F5/11-graphs
+    local: true

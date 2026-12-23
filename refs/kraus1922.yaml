@@ -1,0 +1,12 @@
+key: kraus1922
+type: book
+authors: [Charles A. Kraus]
+title: "The Properties of Electrically Conducting Systems, Including Electrolytes and Metals"
+publisher: The Chemical Catalog Company, New York
+year: 1922
+url: https://archive.org/details/cu31924004548362
+accessed: 2026-12-23
+open: true
+note: "Free of copyright. Chapter 14 on solutions of metals in ammonia: Table CL (conductivity of sodium in ammonia at -33.5 degrees Celsius), Table CLI (up to the saturated solution) and the text on what carries the current. The numbers were compared with the pictures of the pages."
+uses:
+  I1/05: "The conductivity of sodium in ammonia, the speed of the negative carrier, and the blue colour that moves to the positive pole."
