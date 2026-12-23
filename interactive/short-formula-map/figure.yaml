@@ -3,20 +3,20 @@
 # figs/F1/f1-12-where-it-holds.py. The start is ethanoic acid with 0.001 mol/L.
 inputs:
   - key: pk
-    label: {en: "pKa of the acid", vi: "pKa của axit"}
+    label: {en: "pKa of the acid", vi: "pKa của acid"}
     min: 2
     max: 12
     step: 0.01
     start: 4.76
   - key: x
-    label: {en: "Power of ten of the concentration", vi: "Số mũ của mười trong nồng độ"}
+    label: {en: "Power of ten of the concentration", vi: "Luỹ thừa của mười trong nồng độ"}
     min: -7
     max: 0
     step: 0.1
     start: -3
 readout:
   - key: error
-    label: {en: "Error of the short formula", vi: "Sai số của công thức ngắn"}
+    label: {en: "Error of the short formula", vi: "Sai số của công thức gần đúng"}
     unit: "%"
     digits: 1
 say:
@@ -31,10 +31,10 @@ say:
     vi: "Sai chưa đến 5 phần trăm, nhưng không phải vì các số hạng đã bỏ là nhỏ. Một số hạng đẩy kết quả lên, số hạng kia kéo xuống, và ở đây chúng gần triệt tiêu nhau."
   split:
     en: "Too high by {off} percent: too much of the acid has split. Go up, or to the right."
-    vi: "Cao hơn {off} phần trăm: axit đã phân li quá nhiều. Hãy đi lên trên hoặc sang phải."
+    vi: "Quá cao {off} phần trăm: acid đã phân li quá nhiều. Hãy đi lên trên hoặc sang phải."
   water:
     en: "Too low by {off} percent: the water brings a good part of the oxonium. Go up, or to the left."
-    vi: "Thấp hơn {off} phần trăm: nước đóng góp một phần đáng kể ion oxonium. Hãy đi lên trên hoặc sang trái."
+    vi: "Quá thấp {off} phần trăm: một phần đáng kể ion oxonium là của nước. Hãy đi lên trên hoặc sang trái."
 # Ethanoic acid with 0.001 mol/L has 12.3 percent split, and the error is 6.8 percent (the table of Section 12.3). For pKa 9.25 and
 # 0.0001 mol/L, h squared is Ka c + Kw = 5.62e-14 + 1e-14, so the root of 0.849 gives 7.8 percent too low.
 checks:

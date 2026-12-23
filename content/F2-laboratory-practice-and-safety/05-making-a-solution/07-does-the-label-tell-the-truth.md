@@ -10,7 +10,7 @@ title: Does the label tell the truth?
 
 **The idea.** A standard solution is worth as much as the answer to the question how well it is known (@def:mak-standard-solution). Salt water is heavier than water. A pipette that gives the same volume each time gives 24.92 g of water and 25.94 g of the solution. The gram between them comes from the salt. So a second person needs no chemistry for the check, only the same pipette and the same balance, first with water and then with the solution. From measured densities [@rogers1982] the concentration near 1 mol/L is
 
-$$ c = \qty{1.000}{mol/L} + \frac{m_\text{s}/m_\text{w} - 1.0405}{0.0395}\ \unit{mol/L}, $$ {#eq:mak-check-by-mass}
+$$ c = \qty{1.000}{mol/L} + \frac{m_\text{s}/m_\text{w} - \qty{1.0405}{}}{\qty{0.0395}{}}\ \unit{mol/L}, $$ {#eq:mak-check-by-mass}
 
 where $m_\text{s}$ is the mass of a portion of the solution and $m_\text{w}$ the mass of a portion of water. The formula holds from 0.9 to 1.05 mol/L at 20 °C.
 

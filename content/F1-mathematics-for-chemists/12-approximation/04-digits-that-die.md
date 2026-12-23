@@ -81,7 +81,7 @@ The figure also shows when you need not care: at $10^{-2}$ mol/L both forms are 
 ## A series can save the digits {#sec:apx-save}
 
 How many atoms of the milligram of polonium decay in one second? By @sec:slo-exp the share that is left after one second is $\mathrm{e}^{-u}$ with $u = kt = 5.798\times10^{-8}$. So the share that has gone is $1 - \mathrm{e}^{-u}$. With eight digits
-$$ 1 - 0.99999994 = 0.00000006 = 6\times10^{-8}. $$
+$$ 1 - \qty{0.99999994}{} = \qty{0.00000006}{} = 6\times10^{-8}. $$
 One digit is left, and the answer is 3.5 percent too high.
 
 Here the tangent is better than the exact formula! @sec:one-more-term gives $1 - \mathrm{e}^{-u} \approx u - u^2/2$. The second term is $1.7\times10^{-15}$, so the share is $5.798\times10^{-8}$ with every digit you can want. The one is gone, and nothing can cancel. Of $2.87\times10^{18}$ atoms about $1.66\times10^{11}$ decay in this second.

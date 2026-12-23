@@ -26,7 +26,7 @@ Mỗi đơn vị trả lời một câu hỏi mà các đơn vị khác không t
 
 ## Gam hay mol? {#sec:usi-grams-or-moles}
 
-Ở đầu chương, hai máy đo lượng đường trong máu của cùng một ngón tay. Một máy hiện 100, máy kia hiện 5,6. Đến giờ thì bạn biết phải hỏi gì: 100 cái gì, trong bao nhiêu cái gì? Đường ở đây là glucose. Một trang cho người đọc ở Hoa Kì ghi theo mg/dL [@niddk2026], một trang cho người đọc ở Vương quốc Anh ghi theo mmol/L [@diabetesuk2026]. Máy thứ nhất cân glucose, máy thứ hai đếm glucose.
+Ở đầu chương, hai máy đo lượng đường trong máu của cùng một ngón tay. Một máy hiện 100, máy kia hiện 5,6. Đến giờ thì bạn biết phải hỏi gì: 100 cái gì, trong bao nhiêu cái gì? Đường ở đây là glucose. Một trang cho người đọc ở Hoa Kỳ ghi theo mg/dL [@niddk2026], một trang cho người đọc ở Vương quốc Anh ghi theo mmol/L [@diabetesuk2026]. Máy thứ nhất cân glucose, máy thứ hai đếm glucose.
 
 Từ một khối lượng đến một số đếm chỉ có một con đường, và nó đi qua khối lượng mol.
 
@@ -54,9 +54,9 @@ Hệ số 18,0 là của glucose, không của chất nào khác. Với choleste
 
 ## Ion, hay nitơ trong ion? {#sec:usi-as-nitrogen}
 
-Giới hạn nitrate trong nước máy là 10 mg/L ở Hoa Kì [@epadrinking2026] và 50 mg/L ở Anh [@dwi2026]. Có phải nước Anh rộng rãi gấp năm lần không?
+Giới hạn nitrate trong nước máy là 10 mg/L ở Hoa Kỳ [@epadrinking2026] và 50 mg/L ở Anh [@dwi2026]. Có phải nước Anh rộng rãi gấp năm lần không?
 
-Hãy đọc dòng ấy trong bảng của Hoa Kì cho đến hết. Ở đó ghi "nitrate (đo theo nitơ)". Phòng thí nghiệm tìm nitrate, nhưng chỉ ghi khối lượng của các nguyên tử nitơ. Oxygen bị bỏ ra ngoài. Khác nhau bao nhiêu? Mỗi ion nitrate có một nguyên tử nitơ, chiếm 14,007 trong 62,004 g/mol của ion (@fig:usi-nitrate-and-its-nitrogen):
+Hãy đọc dòng ấy trong bảng của Hoa Kỳ cho đến hết. Ở đó ghi "nitrate (đo theo nitơ)". Phòng thí nghiệm tìm nitrate, nhưng chỉ ghi khối lượng của các nguyên tử nitơ. Oxygen bị bỏ ra ngoài. Khác nhau bao nhiêu? Mỗi ion nitrate có một nguyên tử nitơ, chiếm 14,007 trong 62,004 g/mol của ion (@fig:usi-nitrate-and-its-nitrogen):
 $$ \frac{\qty{62.004}{g}\ \text{nitrate}}{\qty{14.007}{g}\ \text{nitơ}} = \qty{4.427}{}. $$
 
 ::: figure fig:usi-nitrate-and-its-nitrogen {fig=f3-02-nitrate-and-its-nitrogen width=0.8}
@@ -64,7 +64,7 @@ Trong khối lượng của ion nitrate, nitơ chiếm 22,6 phần trăm. Một 
 :::
 
 ::: example ex:usi-nitrate (Hai luật đặt cạnh nhau)
-**Giới hạn của Hoa Kì, tính theo nitrate.** $\qty{10}{mg/L}\times4{,}427 = \qty{44.3}{mg/L}$ nitrate.
+**Giới hạn của Hoa Kỳ, tính theo nitrate.** $\qty{10}{mg/L}\times4{,}427 = \qty{44.3}{mg/L}$ nitrate.
 
 **Giới hạn của Anh, tính theo nitơ.** $\qty{50}{mg/L}/4{,}427 = \qty{11.3}{mg/L}$ nitơ.
 
