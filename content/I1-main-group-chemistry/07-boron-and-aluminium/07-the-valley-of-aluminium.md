@@ -49,7 +49,7 @@ The page as you may have drawn it. Five straight lines from one source, their su
 
 **The sums.** In mol/L they are $1.4 \times 10^{-4}$ at pH 4, $3.6 \times 10^{-7}$ at pH 5, $1.6 \times 10^{-8}$ at pH 6, $2.8 \times 10^{-8}$ at pH 7 and $2.6 \times 10^{-6}$ at pH 9. At pH 5 the sum is nearly three times the highest line, because three species are about equal. At pH 9 it lies on the line.
 
-**The two sources.** On the right they agree within 12 percent. On the left the first one is 16 times higher. The energy behind the second is −478.4 kJ/mol. So a difference of 7 kJ/mol, less than 2 percent of the value, makes a factor of 16. This is what a logarithm does to you when you read a constant from energies.
+**The two sources.** On the right they agree within 12 percent. On the left the first one is 16 times higher. The energy behind the second is −478.5 kJ/mol. So a difference of 7 kJ/mol, less than 2 percent of the value, makes a factor of 16. This is what a logarithm does to you when you read a constant from energies.
 
 **The four sentences.**
 

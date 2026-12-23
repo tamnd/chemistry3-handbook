@@ -58,7 +58,7 @@ What does one kilogram of aluminium hold, and what does it cost?
 
 *What it holds.* The oxide lies 1675.7 kJ/mol below the elements [@wagman1968], and that is for two moles of the metal, 53.96 g. So each gram gives $1675.7/53.96 = \qty{31.05}{kJ}$ when it becomes oxide. A kilogram gives 31.05 MJ, or 8.6 kWh. Good coal holds about the same, 32.8 kJ for each gram of carbon.
 
-*What the cell must bring.* The carbon of the anode helps. For $\ce{2Al2O3 + 3C -> 4Al + 3CO2}$ the table gives $\Delta G^\circ = \qty{1981.5}{kJ}$ at 25 °C. Four moles of aluminium are 107.9 g. So one kilogram needs at least $1981.5/107.9 = \qty{18.4}{MJ}$, or 5.1 kWh. Without the help of carbon it would be 8.1.
+*What the cell must bring.* The carbon of the anode helps. For $\ce{2Al2O3 + 3C -> 4Al + 3CO2}$ the table gives $\Delta G^\circ = \qty{1981.7}{kJ}$ at 25 °C. Four moles of aluminium are 107.9 g. So one kilogram needs at least $1981.7/107.9 = \qty{18.4}{MJ}$, or 5.1 kWh. Without the help of carbon it would be 8.1.
 
 *What the cell takes.* About 14.4 kWh in a common plant [@doe2007], nearly three times the least. The rest is heat.
 :::
@@ -84,7 +84,7 @@ Zinc has −0.76 V. So aluminium should give its electrons away far more readily
 It does not, since it never gets to touch the water. Within a moment the bare metal has a skin of oxide a few nanometres thick, and there the reaction stops (@law:pan-skin-stops). Scratch it, and the skin is there again before you can look (@fig:bor-skin). The oxide that made the metal so dear now guards it for nothing.
 
 ::: figure fig:bor-skin {fig=i1-07-strong-oxide-weak-metal width=1}
-A scratch in a window frame: before, just after, and a moment later. The skin is drawn many times too thick.
+A scratch in a window frame: before, right after, and a moment later. The skin is drawn many times too thick.
 :::
 
 But you know this oxide. It has two faces. In a strong acid or a strong base the skin dissolves, and then the potential has its way. In base it is even lower, −2.3 V. So the powder of a dishwasher, which is basic, can make a pan dull. And a cleaner for drains, which is a strong base, must stay away from aluminium: the two give hydrogen, a gas that burns, and much heat. Aluminium is safe at the floor of the valley, between about pH 5 and 8.5, and most things in a house are there.

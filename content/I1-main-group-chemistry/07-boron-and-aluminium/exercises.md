@@ -51,7 +51,7 @@ In a strong base aluminium becomes $\ce{Al(OH)4-}$. The tables give $\Delta_\mat
 :::
 
 ::: exercise exr:bor-foil-and-tomato {level=2 kind=context}
-A tray of steel with tomato sauce stands overnight under a foil of aluminium. In the morning there are small holes in the foil, just where it touched the sauce (@fig:bor-problem-foil). (a) The sauce is sour and salty, and the foil touches the rim of the tray. Which metal gives electrons, and which way do they go? (b) A hole of 1 cm² in a foil of 0.015 mm has 4.05 mg of aluminium. How many coulombs went through, and what was the mean current in 12 hours? (c) Would it happen in a tray of glass with a lid of foil? (d) What do you do next time?
+A tray of steel with tomato sauce stands overnight under a foil of aluminium. In the morning there are small holes in the foil, at the places where it touched the sauce (@fig:bor-problem-foil). (a) The sauce is sour and salty, and the foil touches the rim of the tray. Which metal gives electrons, and which way do they go? (b) A hole of 1 cm² in a foil of 0.015 mm has 4.05 mg of aluminium. How many coulombs went through, and what was the mean current in 12 hours? (c) Would it happen in a tray of glass with a lid of foil? (d) What do you do next time?
 :::
 
 ::: figure fig:bor-problem-foil {fig=i1-07-problem-foil-and-tomato width=0.9}
@@ -95,7 +95,7 @@ For @exr:bor-al2cl6. The molecule of aluminium chloride in the warm gas, from th
 ::: exercise exr:bor-does-alf-exist {level=3 kind=computation}
 *Does it exist?* Sodium makes $\ce{NaF}$. Aluminium could give up only its first electron and make $\ce{AlF}$.
 
-(a) *As a solid.* To make $\ce{Al+(g)}$ from the metal costs 910 kJ/mol. To make $\ce{F-(g)}$ from the gas $\ce{F2}$ gives 249 for each ion. Suppose that the lattice enthalpy were that of $\ce{NaF}$, 928 kJ/mol. Compute the heat of formation of solid $\ce{AlF}$. (b) The heat of formation of $\ce{AlF3}$ is −1504 kJ/mol. Would solid $\ce{AlF}$ stay as it is, or become $\ce{AlF3}$ and metal? How large would its lattice enthalpy have to be to stand against that? (c) *As a gas.* For $\ce{AlF(g) -> 1/3AlF3(s) + 2/3Al(s)}$ the tables give $\Delta H^\circ = -243.2$ kJ/mol and $\Delta S^\circ = -174.0$ J/(mol K). Above which temperature does the gas win? (d) So does $\ce{AlF}$ exist? Write an answer with its conditions.
+(a) *As a solid.* To make $\ce{Al+(g)}$ from the metal costs 910 kJ/mol. To make $\ce{F-(g)}$ from the gas $\ce{F2}$ gives 249 for each ion. Suppose that the lattice enthalpy were that of $\ce{NaF}$, 928 kJ/mol. Compute the heat of formation of solid $\ce{AlF}$. (b) The heat of formation of $\ce{AlF3}$ is −1504 kJ/mol. Would solid $\ce{AlF}$ stay as it is, or become $\ce{AlF3}$ and metal? How large would its lattice enthalpy have to be to stand against that? (c) *As a gas.* For $\ce{AlF(g) -> 1/3AlF3(s) + 2/3Al(s)}$ the tables give $\Delta H^\circ = -243.2$ kJ/mol and $\Delta S^\circ = -173.9$ J/(mol K). Above which temperature does the gas win? (d) So does $\ce{AlF}$ exist? Write an answer with its conditions.
 :::
 
 ::: exercise exr:bor-floor-of-the-valley {level=3 kind=derivation}

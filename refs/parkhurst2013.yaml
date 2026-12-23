@@ -8,7 +8,7 @@ year: 2013
 url: https://pubs.usgs.gov/tm/06/a43/pdf/tm6-A43.pdf
 accessed: 2026-12-22
 open: true
-note: Example 3 and its Table 16 have ground water that is full of calcite at a carbon dioxide pressure of 0.01 atm, sea water, and a mixture of the two.
+note: Example 3 and its Table 16 have ground water that is full of calcite at a carbon dioxide pressure of 0.01 atm, sea water, and a mixture of the two. The file phreeqc.dat of the program, version of December 2026, was read too: it has the constants of gibbsite, of fresh aluminium hydroxide and of the dissolved ions of aluminium.
 uses:
   A1/06: "What the program does for an ion without numbers of its own, and for brines."
   I1/07: "The constants of gibbsite and of five dissolved species of aluminium."

@@ -63,7 +63,7 @@ He found a whole family, from $\ce{B2H6}$ upwards. A colleague wrote later that 
 The price was the mercury. It stood in open valves and pumps in his rooms, year after year, and its vapour has no smell. Stock had headaches, and he lost his memory for names and numbers. He took it for age or overwork. In 1923 he recognised that the metal had poisoned him, and he gave a good part of his later life to warnings: more than fifty papers on mercury and how to keep safe from it [@wikipediastock2026]. The danger in the bulbs he had seen from the first day. The danger that he breathed had stood beside it all the time, shining.
 
 ::: figure fig:bor-check-count {fig=i1-07-check-count-other-hydrides width=0.95}
-For the check: four species with their links. Two of the last fields are empty.
+For the check: four species with their links. The three fields under each are for you.
 :::
 
 ::: check chk:two-electrons-short

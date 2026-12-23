@@ -23,7 +23,7 @@ Hedberg and Schomaker found 118.7 pm for the hydrogens at the ends, 133.4 pm for
 :::
 
 ::: figure fig:bor-two-lengths {fig=i1-07-two-lengths width=0.95}
-The middle of the molecule at one scale, with the lengths of 1965 in picometres. The four hydrogens at the ends lie in one plane with the two boron atoms. The two in the middle lie in front of this plane and behind it.
+The middle of the molecule at one scale, with the lengths of 1965 in picometres. The four hydrogens at the ends lie in one plane with the two boron atoms. The two in the middle lie above this plane and below it.
 :::
 
 So the shape is this. Take two boron atoms and four end hydrogens and lay them flat on the table. Now put one hydrogen above the middle and one below it. @fig:bor-diborane-3d lets you turn the model until you believe it. Each boron has four neighbours, nearly as in a tetrahedron, and nobody has a stick to nowhere.

@@ -258,7 +258,7 @@ In (b) compare the same amount of fluorine on both sides: one $\ce{AlF}$ against
 
 (b) One third of $\ce{AlF3}$ has $-1504/3 = \qty{-501}{kJ/mol}$ and the same fluorine. So $\ce{AlF -> 1/3AlF3 + 2/3Al}$ gives 234 kJ/mol. Solid $\ce{AlF}$ would have to have a lattice enthalpy of $910 - 249 + 501 = \qty{1162}{kJ/mol}$, a quarter more than $\ce{NaF}$. An ion with charge +1 would have to be much smaller than $\ce{Na+}$ for that. The ion $\ce{Al+}$ still has two electrons in a shell that $\ce{Na+}$ has lost, so we expect it to be larger. A salt can win against its elements and still lose against a better salt (@def:cyc-lattice-enthalpy).
 
-(c) $\Delta G^\circ = 0$ at $T = 243\,200/174.0 = \qty{1398}{K}$, about 1120 °C. Above it one mole of gas from solids is worth more than the heat. We took the values of 25 °C, so the true number is somewhat different.
+(c) $\Delta G^\circ = 0$ at $T = 243\,200/173.9 = \qty{1398}{K}$, about 1120 °C. Above it one mole of gas from solids is worth more than the heat. We took the values of 25 °C, so the true number is somewhat different.
 
 (d) "The molecule $\ce{AlF}$ exists as a gas above about 1400 K. When the gas cools, it becomes $\ce{AlF3}$ and aluminium. A solid $\ce{AlF}$ has no chance." A question about existence is half a question until you say *as what, and how hot*.
 :::
