@@ -22,7 +22,7 @@ def over(c):
     dot(c, f(*peak), ENTROPY)
     words(c, *(f(*peak) + (0.2, 0.25)), "highest at 44 K", ENTROPY, pos="right")
     assert round(30 * mid, 1) == 15.5, 30 * mid
-    note(c, tuple(f(195, 0.2)), tuple(f(222, 0.2)), "30 K wide, 0.517 high: 15.5 J/(mol K)")
+    note(c, tuple(f(195, 0.3)), tuple(f(222, 0.3)), "30 K wide, 0.517 high: 15.5 J/(mol K)")
     assert round(mid, 3) == 0.517, mid
     top(c, 7.3, YRATIO)
     words(c, 7.1, 0.35, "temperature in K")

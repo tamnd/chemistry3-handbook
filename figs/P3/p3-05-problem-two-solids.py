@@ -22,6 +22,6 @@ def two(c):
     draw(c, f, curve(a, 0, 200), HEAT)
     draw(c, f, curve(b, 0, 200), WORK, dash="dashed")
     words(c, *f(66, 0.42), "solid A", HEAT)
-    words(c, *f(150, 0.285), "solid B", WORK)
+    words(c, *f(150, 0.33), "solid B", WORK)
     top(c, 7.2, YRATIO)
     words(c, 5.8, 0.35, "temperature in K")

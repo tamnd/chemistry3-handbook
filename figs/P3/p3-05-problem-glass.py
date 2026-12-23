@@ -24,6 +24,6 @@ def glass(c):
     words(c, *f(170, 54), "crystal", HEAT)
     words(c, *f(232, 137), "liquid", HEAT)
     words(c, *f(134, 110), "liquid, cooled too fast", WORK, pos="left")
-    words(c, *f(88, 22), "glass", WORK, pos="right")
+    words(c, *f(84, 29), "glass", WORK, pos="right")
     top(c, 7.2, YAXIS)
     words(c, 5.8, 0.35, "temperature in K")

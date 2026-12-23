@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-05-cp-of-benzoic-acid from figs/P3/p3-05-cp-of-benzoic-acid.py, function cp; fig:low-cp -->
-<metadata id="m3-figure">{"name": "p3-05-cp-of-benzoic-acid", "source": "figs/P3/p3-05-cp-of-benzoic-acid.py", "function": "cp", "labels": ["fig:low-cp"], "sha256": "c862c358802c0c8d8b363627637607b0ec839190b97fcbb068134c4536594702", "kind": "graph", "alt": "Heat capacity against temperature from 0 to 410 K. The curve starts at zero, flat, climbs fast up to about 50 K, then more slowly to 147 at 298 K and 192 at 395.5 K, where the crystal melts and the curve jumps to 250. Below 13 K it is dashed."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-cp-of-benzoic-acid", "source": "figs/P3/p3-05-cp-of-benzoic-acid.py", "function": "cp", "labels": ["fig:low-cp"], "sha256": "a3948fa40831a4e5e74b2522b155b6a3f65c8b526077cbceacbb0abd361611aa", "kind": "graph", "alt": "Heat capacity against temperature from 0 to 410 K. The curve starts at zero, flat, climbs fast up to about 50 K, then more slowly to 147 at 298 K and 192 at 395.5 K, where the crystal melts and the curve jumps to 250. Below 13 K it is dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -342,23 +342,23 @@
 <use xlink:href="#glyph-1-22" x="173.061" y="118.746"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-26" x="250.924" y="160.369"/>
-<use xlink:href="#glyph-1-25" x="254.752" y="160.369"/>
+<use xlink:href="#glyph-1-26" x="231.979" y="168.371"/>
+<use xlink:href="#glyph-1-25" x="235.807" y="168.371"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-23" x="258.213" y="160.369"/>
-<use xlink:href="#glyph-1-12" x="262.82" y="160.369"/>
-<use xlink:href="#glyph-1-4" x="266.308" y="160.369"/>
-<use xlink:href="#glyph-1-3" x="269.134" y="160.369"/>
-<use xlink:href="#glyph-1-11" x="273.222" y="160.369"/>
+<use xlink:href="#glyph-1-23" x="239.268" y="168.371"/>
+<use xlink:href="#glyph-1-12" x="243.875" y="168.371"/>
+<use xlink:href="#glyph-1-4" x="247.363" y="168.371"/>
+<use xlink:href="#glyph-1-3" x="250.189" y="168.371"/>
+<use xlink:href="#glyph-1-11" x="254.277" y="168.371"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-11" x="337.704" y="160.369"/>
-<use xlink:href="#glyph-1-27" x="340.065" y="160.369"/>
-<use xlink:href="#glyph-1-28" x="342.489" y="160.369"/>
-<use xlink:href="#glyph-1-24" x="346.988" y="160.369"/>
-<use xlink:href="#glyph-1-27" x="351.737" y="160.369"/>
-<use xlink:href="#glyph-1-22" x="354.161" y="160.369"/>
+<use xlink:href="#glyph-1-11" x="337.704" y="168.371"/>
+<use xlink:href="#glyph-1-27" x="340.065" y="168.371"/>
+<use xlink:href="#glyph-1-28" x="342.489" y="168.371"/>
+<use xlink:href="#glyph-1-24" x="346.988" y="168.371"/>
+<use xlink:href="#glyph-1-27" x="351.737" y="168.371"/>
+<use xlink:href="#glyph-1-22" x="354.161" y="168.371"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-0" x="7.035" y="13.408"/>

@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need three things. Entropy as heat over temperature comes from P2 (@eq:why-heat-over-t), and so does the count $S = k_\mathrm{B}\ln W$ (@eq:why-entropy). The area under a curve, cut into strips, comes from F1.
+You need three things. Entropy as heat over temperature comes from P2 (@eq:why-heat-over-t), and so does the count $S = k_\mathrm{B}\ln W$ (@eq:why-boltzmann). The area under a curve, cut into strips, comes from F1.
 
 1. A block of metal has 300 K. It takes in 600 J and hardly gets warmer. By how much does its entropy grow?
 2. A curve is about 0.5 high over a width of 30. How large is the area of this strip?

@@ -6,9 +6,9 @@ from chb.figlib import FULL, figure
 
 # J/(mol K): cox1989; diamond from robie1995, benzoic acid from furukawa1951
 LANES = (("hard crystals", GREY, (("diamond", 2.38, 5), ("graphite", 5.74, 14), ("copper", 33.15, -1), ("quartz", 41.46, 3), ("corundum", 50.92, 6))),
-         ("soft crystals", MATTER, (("lead", 64.80, 0), ("silver chloride", 96.25, 0), ("iodine", 116.14, 0), ("benzoic acid", 167.59, 0))),
-         ("liquids", WORK, (("water", 69.95, -4), ("mercury", 75.90, 4), ("bromine", 152.21, 0))),
-         ("gases", HEAT, (("helium", 126.153, 0), ("nitrogen", 191.609, 0), ("carbon dioxide", 213.785, 0), ("sulfur dioxide", 248.223, 0))))
+         ("soft crystals", MATTER, (("lead", 64.80, 0), ("silver chloride", 96.25, -4), ("iodine", 116.14, 0), ("benzoic acid", 167.59, 0))),
+         ("liquids", WORK, (("water", 69.95, -4), ("mercury", 75.90, 4), ("bromine", 152.21, 7))),
+         ("gases", HEAT, (("helium", 126.153, 0), ("nitrogen", 191.609, 0), ("carbon dioxide", 213.785, 0), ("sulfur dioxide", 248.223, -6))))
 
 
 @figure("p3-05-entropy-table", size=(FULL, 3.6), aspect="auto", kind="graph",

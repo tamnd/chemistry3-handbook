@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p3-05-strips-and-table from figs/P3/p3-05-strips-and-table.py, function strips; fig:low-strips -->
-<metadata id="m3-figure">{"name": "p3-05-strips-and-table", "source": "figs/P3/p3-05-strips-and-table.py", "function": "strips", "labels": ["fig:low-strips"], "sha256": "b17629f31c924c188f2337fb4a1a93be92a9fd33e7b5fd237a8753b8a9859f28", "kind": "graph", "alt": "The curve of heat capacity over temperature with ten strips of 30 K. Their areas are 11.76, 23.84, 21.41, 18.81, 17.15, 16.13, 15.51, 15.14, 14.94 and 14.81. The sum ends at 169.50, and the table has 168.49."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-strips-and-table", "source": "figs/P3/p3-05-strips-and-table.py", "function": "strips", "labels": ["fig:low-strips"], "sha256": "98fd72fdddb5676c836220d27ea77d1058eaae2ba95a246b855317d1ec41622f", "kind": "graph", "alt": "The curve of heat capacity over temperature with ten strips of 30 K. Their areas are 11.76, 23.84, 21.41, 18.81, 17.15, 16.13, 15.51, 15.14, 14.94 and 14.81. The sum ends at 169.50, and the table has 168.49."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -555,27 +555,27 @@
 <use xlink:href="#glyph-0-28" x="77.064" y="12.677"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-1" x="293.231" y="45.462"/>
-<use xlink:href="#glyph-0-10" x="296.058" y="45.462"/>
-<use xlink:href="#glyph-0-6" x="300.056" y="45.462"/>
-<use xlink:href="#glyph-0-4" x="307.123" y="45.462"/>
+<use xlink:href="#glyph-0-1" x="293.231" y="61.835"/>
+<use xlink:href="#glyph-0-10" x="296.058" y="61.835"/>
+<use xlink:href="#glyph-0-6" x="300.056" y="61.835"/>
+<use xlink:href="#glyph-0-4" x="307.123" y="61.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="311.828" y="45.462"/>
-<use xlink:href="#glyph-0-2" x="315.826" y="45.462"/>
-<use xlink:href="#glyph-0-7" x="319.154" y="45.462"/>
-<use xlink:href="#glyph-0-1" x="323.242" y="45.462"/>
-<use xlink:href="#glyph-0-5" x="326.069" y="45.462"/>
-<use xlink:href="#glyph-0-2" x="330.818" y="45.462"/>
+<use xlink:href="#glyph-0-10" x="311.828" y="61.835"/>
+<use xlink:href="#glyph-0-2" x="315.826" y="61.835"/>
+<use xlink:href="#glyph-0-7" x="319.154" y="61.835"/>
+<use xlink:href="#glyph-0-1" x="323.242" y="61.835"/>
+<use xlink:href="#glyph-0-5" x="326.069" y="61.835"/>
+<use xlink:href="#glyph-0-2" x="330.818" y="61.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="334.083" y="45.462"/>
+<use xlink:href="#glyph-0-10" x="334.083" y="61.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="340.309" y="45.462"/>
-<use xlink:href="#glyph-0-22" x="342.733" y="45.462"/>
+<use xlink:href="#glyph-0-3" x="340.309" y="61.835"/>
+<use xlink:href="#glyph-0-22" x="342.733" y="61.835"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="349.818" y="45.462"/>
+<use xlink:href="#glyph-0-27" x="349.818" y="61.835"/>
 </g>
 </svg>

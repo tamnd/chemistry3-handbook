@@ -23,7 +23,7 @@ def jump(c):
     words(c, *(f(m, a) + (0.2, -0.2)), f"{a:.2f}", ENTROPY, pos="right")
     words(c, *(f(m, b) + (-0.2, 0.15)), f"{b:.2f}", ENTROPY, pos="left")
     words(c, *(f(m, (a + b) / 2) + (-0.2, 0)), f"melting at 395.52 K: + {b - a:.1f}", HEAT, pos="left")
-    grey(c, *f(340, 182), "crystal")
+    grey(c, *f(350, 183), "crystal")
     grey(c, *(f(405, 278) + (0, 0.15)), "liquid")
     top(c, 6.8, r"$S_\mathrm{m}$ \strut in J/(mol K)")
     words(c, 7.1, 0.35, "temperature in K")

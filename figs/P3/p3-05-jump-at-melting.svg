@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p3-05-jump-at-melting from figs/P3/p3-05-jump-at-melting.py, function jump; fig:low-melt-jump -->
-<metadata id="m3-figure">{"name": "p3-05-jump-at-melting", "source": "figs/P3/p3-05-jump-at-melting.py", "function": "jump", "labels": ["fig:low-melt-jump"], "sha256": "084f00e9f8714eda0748ae2240b44091937cf0c1d39c68cbff5165a01cffc788", "kind": "graph", "alt": "Entropy against temperature from 300 to 410 K. It climbs from 169 to 215.19 at 395.52 K, jumps upright by 45.5 to 260.70, and climbs on a little steeper as a liquid."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-jump-at-melting", "source": "figs/P3/p3-05-jump-at-melting.py", "function": "jump", "labels": ["fig:low-melt-jump"], "sha256": "4efd38188a8ba7d007d448f2c5a004c69863286d0affe88d6ad719ee6a84b915", "kind": "graph", "alt": "Entropy against temperature from 300 to 410 K. It climbs from 169 to 215.19 at 395.52 K, jumps upright by 45.5 to 260.70, and climbs on a little steeper as a liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -285,15 +285,15 @@
 <use xlink:href="#glyph-1-2" x="292.691" y="81.187"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-21" x="135.984" y="142.835"/>
-<use xlink:href="#glyph-1-22" x="139.804" y="142.835"/>
+<use xlink:href="#glyph-1-21" x="164.03" y="141.734"/>
+<use xlink:href="#glyph-1-22" x="167.849" y="141.734"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-23" x="143.258" y="142.835"/>
-<use xlink:href="#glyph-1-24" x="147.854" y="142.835"/>
-<use xlink:href="#glyph-1-11" x="151.334" y="142.835"/>
-<use xlink:href="#glyph-1-15" x="154.155" y="142.835"/>
-<use xlink:href="#glyph-1-10" x="158.233" y="142.835"/>
+<use xlink:href="#glyph-1-23" x="171.303" y="141.734"/>
+<use xlink:href="#glyph-1-24" x="175.899" y="141.734"/>
+<use xlink:href="#glyph-1-11" x="179.38" y="141.734"/>
+<use xlink:href="#glyph-1-15" x="182.2" y="141.734"/>
+<use xlink:href="#glyph-1-10" x="186.278" y="141.734"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-10" x="320.14" y="33.025"/>

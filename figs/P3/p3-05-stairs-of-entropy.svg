@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p3-05-stairs-of-entropy from figs/P3/p3-05-stairs-of-entropy.py, function stairs; fig:low-stairs -->
-<metadata id="m3-figure">{"name": "p3-05-stairs-of-entropy", "source": "figs/P3/p3-05-stairs-of-entropy.py", "function": "stairs", "labels": ["fig:low-stairs"], "sha256": "a64980a4539090beee69f08d4898d8f9bc2aa7e9b527c8d5c6de2e058d3539ad", "kind": "graph", "alt": "Entropy against temperature for two substances. Butadiene starts at zero, climbs to 85, jumps by 48.6 at 164 K, climbs to 187, jumps by 83.6 at 269 K and ends near 279 at 298 K. Water starts at 3.4, climbs to 41.5, jumps by 22 at 273 K, climbs to 87 and jumps by 109 at 373 K."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-stairs-of-entropy", "source": "figs/P3/p3-05-stairs-of-entropy.py", "function": "stairs", "labels": ["fig:low-stairs"], "sha256": "4831e261fc6b05b179cda5bd79c7cf0bd73327c2e6ad77c83c5e89c2c581e543", "kind": "graph", "alt": "Entropy against temperature for two substances. Butadiene starts at zero, climbs to 85, jumps by 48.6 at 164 K, climbs to 187, jumps by 83.6 at 269 K and ends near 279 at 298 K. Water starts at 3.4, climbs to 41.5, jumps by 22 at 273 K, climbs to 87 and jumps by 109 at 373 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -305,21 +305,21 @@
 <use xlink:href="#glyph-1-18" x="243.951" y="76.371"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-10" x="264.782" y="185.304"/>
-<use xlink:href="#glyph-1-6" x="271.849" y="185.304"/>
-<use xlink:href="#glyph-1-11" x="275.847" y="185.304"/>
-<use xlink:href="#glyph-1-2" x="278.209" y="185.304"/>
-<use xlink:href="#glyph-1-12" x="281.035" y="185.304"/>
-<use xlink:href="#glyph-1-13" x="284.524" y="185.304"/>
+<use xlink:href="#glyph-1-10" x="264.782" y="196.446"/>
+<use xlink:href="#glyph-1-6" x="271.849" y="196.446"/>
+<use xlink:href="#glyph-1-11" x="275.847" y="196.446"/>
+<use xlink:href="#glyph-1-2" x="278.209" y="196.446"/>
+<use xlink:href="#glyph-1-12" x="281.035" y="196.446"/>
+<use xlink:href="#glyph-1-13" x="284.524" y="196.446"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-14" x="288.728" y="185.304"/>
+<use xlink:href="#glyph-1-14" x="288.728" y="196.446"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-21" x="295.884" y="185.304"/>
-<use xlink:href="#glyph-1-21" x="300.044" y="185.304"/>
-<use xlink:href="#glyph-1-17" x="304.203" y="185.304"/>
-<use xlink:href="#glyph-1-22" x="306.171" y="185.304"/>
+<use xlink:href="#glyph-1-21" x="295.884" y="196.446"/>
+<use xlink:href="#glyph-1-21" x="300.044" y="196.446"/>
+<use xlink:href="#glyph-1-17" x="304.203" y="196.446"/>
+<use xlink:href="#glyph-1-22" x="306.171" y="196.446"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-0" x="292.818" y="130.837"/>

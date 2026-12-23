@@ -46,7 +46,7 @@ def stairs(c):
     words(c, *f(200, 18), "water", WORK)
     words(c, *(f(m, 110) + (-0.15, 0)), "melts, + 48.6", MATTER, pos="left")
     words(c, *(f(BOIL, 228) + (-0.15, 0)), "boils, + 83.6", MATTER, pos="left")
-    words(c, *(f(273.15, 52) + (0.2, 0)), "melts, + 22.0", WORK, pos="right")
+    words(c, *(f(273.15, 34) + (0.2, 0)), "melts, + 22.0", WORK, pos="right")
     words(c, *(f(KETTLE, 140) + (-0.15, 0)), "boils, + 109", WORK, pos="left")
     c.arrow(tuple(f(14, 27)), tuple(f(1.5, 6)), color=HEAT, width=1.2)
     words(c, *(f(14, 31) + (-0.05, 0.1)), "3.4", HEAT)

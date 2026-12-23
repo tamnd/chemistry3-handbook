@@ -27,4 +27,4 @@ def strips(c):
     f.axes("", "", "", "", xticks=range(0, 301, 30), yticks=(0, 0.2, 0.4, 0.6, 0.8))
     draw(c, f, curve(ratio, 0, 300), ENTROPY, 2.0)
     top(c, 8.6, YRATIO)
-    words(c, *f(262, 0.8), "temperature in K", "mutedtext")
+    words(c, *f(262, 0.7), "temperature in K", "mutedtext")

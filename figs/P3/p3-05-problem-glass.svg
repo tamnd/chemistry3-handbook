@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="212.47pt" viewBox="0 0 302.5 212.47">
 <!-- figure p3-05-problem-glass from figs/P3/p3-05-problem-glass.py, function glass; fig:low-problem-glass -->
-<metadata id="m3-figure">{"name": "p3-05-problem-glass", "source": "figs/P3/p3-05-problem-glass.py", "function": "glass", "labels": ["fig:low-problem-glass"], "sha256": "70d3b3b66027f87d8133b08b2538f74f6ac1a3c2f5124bba1a5b52f77750d464", "kind": "graph", "alt": "Heat capacity against temperature from 0 to 260 K. The full line of the crystal climbs to 66 at 200 K, jumps to 126 and goes on as the liquid. A dashed line goes on from the liquid down to 140 K, 60 above the crystal, and falls there to the line of the crystal."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-problem-glass", "source": "figs/P3/p3-05-problem-glass.py", "function": "glass", "labels": ["fig:low-problem-glass"], "sha256": "a381e74fd9c7ec9f8517df7b5e30e13dada9d99e8ad7940dada9c8e0ff5892bc", "kind": "graph", "alt": "Heat capacity against temperature from 0 to 260 K. The full line of the crystal climbs to 66 at 200 K, jumps to 126 and goes on as the liquid. A dashed line goes on from the liquid down to 140 K, 60 above the crystal, and falls there to the line of the crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -272,11 +272,11 @@
 <use xlink:href="#glyph-1-4" x="157.557" y="65.36"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-15" x="119.425" y="158.446"/>
-<use xlink:href="#glyph-1-6" x="123.897" y="158.446"/>
-<use xlink:href="#glyph-1-5" x="126.259" y="158.446"/>
-<use xlink:href="#glyph-1-3" x="130.346" y="158.446"/>
-<use xlink:href="#glyph-1-3" x="133.834" y="158.446"/>
+<use xlink:href="#glyph-1-15" x="115.552" y="151.037"/>
+<use xlink:href="#glyph-1-6" x="120.024" y="151.037"/>
+<use xlink:href="#glyph-1-5" x="122.385" y="151.037"/>
+<use xlink:href="#glyph-1-3" x="126.472" y="151.037"/>
+<use xlink:href="#glyph-1-3" x="129.961" y="151.037"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-0" x="7.141" y="16.122"/>
