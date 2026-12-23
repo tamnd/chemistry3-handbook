@@ -108,7 +108,7 @@ Vậy một đơn vị riêng chỉ tốt bằng mối nối của nó với m�
 - **Hai thể tích của cái nồi không khớp.** Cả hai có dừng ở cùng một mực nước không? Hãy dán một miếng băng dính ở mặt trong để làm dấu.
 - **Cân tự trở về số không, hoặc hiện dấu trừ.** Hãy xem đĩa cân có ướt không, lau khô, rồi bắt đầu lại với cốc rỗng.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Ấn định ngón cái bằng 5 hay 14 bề rộng, nhiều đến mức cây thước cho phép. Từ con số nào trở đi thì thêm một ngón cái nữa không còn đáng công?
 - Để người A đo bàn bằng ngón cái của *B*, bằng cách nhờ B đặt ngón cái. Có lại ra số đếm của B không?

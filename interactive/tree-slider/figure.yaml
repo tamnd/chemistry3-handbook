@@ -1,0 +1,47 @@
+# A2, chapter 8. Two neighbours with two steps: the lines stand at (+-a +-b)/2 from the middle, all with the same height (sec:cpl-tree). The tree takes the larger step first.
+# Each line is 1 Hz wide, so two lines nearer than about 1.5 Hz look like one broad line. The still picture is figs/A2/a2-08-tree-slider.py.
+inputs:
+  - key: one
+    label: {en: "Step to the first neighbour, Hz", vi: "Bước tới hàng xóm thứ nhất, Hz"}
+    min: 2
+    max: 18
+    step: 0.5
+    start: 12
+  - key: two
+    label: {en: "Step to the second neighbour, Hz", vi: "Bước tới hàng xóm thứ hai, Hz"}
+    min: 2
+    max: 18
+    step: 0.5
+    start: 4
+readout:
+  - key: gap
+    label: {en: "Between the two middle lines", vi: "Giữa hai vạch trong"}
+    unit: "Hz"
+    digits: 1
+  - key: width
+    label: {en: "From the first line to the last", vi: "Từ vạch đầu tới vạch cuối"}
+    unit: "Hz"
+    digits: 1
+say:
+  four:
+    en: "Four lines of the same height: a doublet of doublets. Now bring the two steps closer to each other."
+    vi: "Bốn vạch cao bằng nhau: một vạch đôi của vạch đôi. Bây giờ hãy đưa hai bước lại gần nhau."
+  broad:
+    en: "The two middle lines melt into one broad line. It looks like a triplet, and it is not one."
+    vi: "Hai vạch trong nhòe thành một vạch rộng. Trông như vạch ba, nhưng không phải."
+  equal:
+    en: "The steps are equal. The two middle lines stand at one place, and you see 1 to 2 to 1."
+    vi: "Hai bước bằng nhau. Hai vạch trong nằm cùng một chỗ, và bạn thấy 1, 2, 1."
+checks:
+  - in: {one: 12, two: 4}
+    out: {gap: 8, width: 16, say: four}
+  - in: {one: 4, two: 12}
+    out: {gap: 8, width: 16, say: four}
+  - in: {one: 8.5, two: 8}
+    out: {gap: 0.5, width: 16.5, say: broad}
+  - in: {one: 8, two: 8}
+    out: {gap: 0, width: 16, say: equal}
+  - in: {one: 18, two: 18}
+    out: {gap: 0, width: 36, say: equal}
+  - in: {one: 17.5, two: 11}
+    out: {gap: 6.5, width: 28.5, say: four}

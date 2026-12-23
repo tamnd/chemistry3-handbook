@@ -43,7 +43,7 @@ Two layers of solid carbon monoxide. On the left all rods lie the same way, and 
 If every molecule chooses freely, the rest is $R\ln 2 = 5.76$ J/(mol K). The measured rest is 4.6 [@kozliak2008]. So the idea is right, but the number is not. What does the difference say?
 
 It says that the choice is not completely free. Suppose that each molecule has one direction that is a little better, and that one in four lies the wrong way. Then the entropy of the mixture is
-$$ -R\left(0.75\ln 0.75 + 0.25\ln 0.25\right) = \qty{4.7}{J/(mol K)}. $$
+$$ -R\left(\qty{0.75}{}\ln \qty{0.75}{} + \qty{0.25}{}\ln \qty{0.25}{}\right) = \qty{4.7}{J/(mol K)}. $$
 This is near the measured value. It is a model and not a proof, for the real molecules look at their neighbours before they choose. But it shows how much such a number can tell. *A heater, a thermometer and a lamp count how many molecules lie the wrong way.*
 
 Other rods do the same. $\ce{NNO}$, laughing gas, has two ends that are nearly alike, and its rest is 6. A ring with a chlorine atom at one end and a bromine atom at the other has 5.7 [@kozliak2008]. Both are near to $R\ln 2$, so these molecules hardly care how they lie.

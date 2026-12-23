@@ -1,37 +1,37 @@
 # P3, chapter 4. The largest share of heat that an engine between two baths can turn into work, 1 - Tc/Th with kelvin. The still picture is figs/P3/p3-04-share-of-work.py.
 inputs:
   - key: hot
-    label: {en: "Hot bath, °C", vi: "Bể nóng, °C"}
+    label: {en: "Hot bath, °C", vi: "Nguồn nóng, °C"}
     min: 50
     max: 1000
     step: 10
     start: 100
   - key: cold
-    label: {en: "Cold bath, °C", vi: "Bể lạnh, °C"}
+    label: {en: "Cold bath, °C", vi: "Nguồn lạnh, °C"}
     min: 0
     max: 40
     step: 1
     start: 20
 readout:
   - key: share
-    label: {en: "Largest share, %", vi: "Tỉ lệ lớn nhất, %"}
+    label: {en: "Largest share, %", vi: "Hiệu suất lớn nhất, %"}
     digits: 1
   - key: work
     label: {en: "Work from 1000 J, at most, J", vi: "Công từ 1000 J, nhiều nhất, J"}
     digits: 0
   - key: waste
-    label: {en: "Heat to the cold bath, at least, J", vi: "Nhiệt vào bể lạnh, ít nhất, J"}
+    label: {en: "Heat to the cold bath, at least, J", vi: "Nhiệt sang nguồn lạnh, ít nhất, J"}
     digits: 0
 say:
   low:
     en: "An early steam engine. Most of the heat has to go to the cold bath, however good the engine is."
-    vi: "Một máy hơi nước thời đầu. Phần lớn nhiệt phải vào bể lạnh, dù máy tốt đến đâu."
+    vi: "Một máy hơi nước thời đầu. Phần lớn nhiệt phải sang nguồn lạnh, dù máy tốt đến đâu."
   middle:
     en: "Which helps more: the hot bath 20 degrees up, or the cold bath 20 degrees down? Try both."
-    vi: "Cách nào lợi hơn: bể nóng tăng 20 độ, hay bể lạnh giảm 20 độ? Hãy thử cả hai."
+    vi: "Cách nào lợi hơn: nguồn nóng tăng 20 độ, hay nguồn lạnh giảm 20 độ? Hãy thử cả hai."
   high:
     en: "The curve gets flat. Even at 1000 °C the engine has to send heat to the cold bath."
-    vi: "Đường cong nằm ngang dần. Ngay ở 1000 °C máy vẫn phải đưa nhiệt vào bể lạnh."
+    vi: "Đường cong nằm ngang dần. Ngay ở 1000 °C máy vẫn phải đưa nhiệt vào nguồn lạnh."
 # By hand: at 100 and 20 °C the share is 80/373.15 = 21.439 %. At 550 and 30 °C it is 520/823.15 = 63.172 %.
 checks:
   - in: {hot: 100, cold: 20}
