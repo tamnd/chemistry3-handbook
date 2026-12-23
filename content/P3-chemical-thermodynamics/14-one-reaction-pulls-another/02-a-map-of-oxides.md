@@ -2,7 +2,7 @@
 title: A map of oxides
 ---
 
-For tin we added two numbers. For nine oxides and six temperatures that would be a long evening. In 1944 Harold Ellingham in London had a better idea: draw all of them on one sheet [@ellingham1944]. The trick is to give every line the same shared substance in the same amount.
+For tin we added two numbers. For ten oxides and six temperatures that would be a long evening. In 1944 Harold Ellingham in London had a better idea: draw all of them on one sheet [@ellingham1944]. The trick is to give every line the same shared substance in the same amount.
 
 ## The same mole of oxygen {#sec:cou-same-mole}
 

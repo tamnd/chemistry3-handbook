@@ -2,7 +2,7 @@
 
 from _p3_14 import FULL, PAY, SUM, UP, crossing, figure, gibbs, page, pl, words
 
-H = 3.4
+H = 3.6
 
 
 def total(t):
@@ -18,7 +18,7 @@ assert abs(ZERO - 916) < 1
             "falls from minus 274 to minus 469. The green line of the sum falls from plus 242 to minus 184 and crosses zero at 916 K.")
 def two_lines(c):
     page(c, FULL, H)
-    f = pl.Frame(c, (200, 1400), (-600, 600), box=(1.6, 0.9, 9.6, 7.6))
+    f = pl.Frame(c, (200, 1400), (-600, 600), box=(1.6, 0.9, 9.6, 8.1))
     f.axes("T", r"\Delta G^\circ", "K", "kJ/mol", xticks=range(200, 1401, 200), yticks=range(-600, 601, 200), over=0.25)
     c.segment(f(200, 0), f(1400, 0), width=0.9)
     f.curve(lambda t: -gibbs("SnO2", t), 298.15, 1400, color=UP)
