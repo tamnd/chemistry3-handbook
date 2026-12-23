@@ -1,0 +1,14 @@
+key: yannopoulos2020
+type: article
+authors: [Spyros N. Yannopoulos]
+title: "Structure and photoinduced effects in elemental chalcogens: A review on Raman scattering"
+journal: "Journal of Materials Science: Materials in Electronics"
+volume: 31
+year: 2020
+pages: "7565-7595"
+doi: 10.1007/s10854-020-03310-0
+url: https://arxiv.org/abs/2006.02973
+open: true
+note: Rings open and then join, the viscosity goes from 0.007 to 92 Pa s, selenium has rings and chains and tellurium has chains only. We read the preprint. The theory of rings and chains goes back to Tobolsky and Eisenberg 1959, which we did not open.
+uses:
+  I1/10: Rings and chains of sulfur, selenium and tellurium, and the energies of their single bonds.

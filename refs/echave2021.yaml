@@ -1,0 +1,15 @@
+key: echave2021
+type: article
+authors: [Javier Echave, Marta Barral, Maria Fraga-Corral, Miguel A. Prieto, Jesus Simal-Gandara]
+title: "Bottle Aging and Storage of Wines: A Review"
+journal: Molecules
+volume: 26
+number: 3
+year: 2021
+pages: "713"
+doi: 10.3390/molecules26030713
+url: https://www.mdpi.com/1420-3049/26/3/713
+open: true
+note: Sulfur dioxide in wine does not take oxygen itself. It takes the hydrogen peroxide and the quinones that oxygen makes, and it turns to sulfate. It is also added against microbes.
+uses:
+  I1/10: What sulfite does in a bottle of wine.

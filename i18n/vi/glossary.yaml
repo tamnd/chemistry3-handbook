@@ -357,6 +357,11 @@ entries:
     home: S14
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: thermal motion
+    vi: chuyển động nhiệt
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
