@@ -50,7 +50,7 @@ Kim loại làm gì với khí? @fig:cat-surface-steps cho thấy điều đó k
 Một mảnh kim loại nhìn từ bên cạnh, hình nào cũng có cùng những nguyên tử ấy ở phía trên. Carbon màu đậm, oxygen màu đỏ. (a) Hai phân tử CO và một phân tử $\ce{O2}$ hạ xuống. (b) Oxygen đã tách ra. (c) Mỗi CO gặp một nguyên tử oxygen. (d) Hai phân tử $\ce{CO2}$ rời đi, và các chỗ lại trống.
 :::
 
-Bí quyết là ở đó. Trong khí, cái giá để cắt liên kết của $\ce{O2}$ là 498 kJ/mol. Trên kim loại, hai liên kết mới, mỗi liên kết nối một nguyên tử oxygen với bề mặt, hình thành ngay trong lúc liên kết cũ đứt. Vậy ngọn đồi cao đã biến mất. Còn lại một ngọn đồi khoảng 100 kJ/mol, khi một CO và một nguyên tử oxygen gặp nhau trên kim loại, và chỉ bằng chừng một nửa số ấy khi bề mặt đã kín chỗ [@ertl2007].
+Bí quyết là ở đó. Trong khí, cắt liên kết của $\ce{O2}$ cần 498 kJ/mol. Trên kim loại, hai liên kết mới, mỗi liên kết nối một nguyên tử oxygen với bề mặt, hình thành ngay trong lúc liên kết cũ đứt. Vậy ngọn đồi cao đã biến mất. Còn lại một ngọn đồi khoảng 100 kJ/mol, khi một CO và một nguyên tử oxygen gặp nhau trên kim loại, và chỉ bằng chừng một nửa số ấy khi bề mặt đã kín chỗ [@ertl2007].
 
 Hãy so sánh với vòng tròn ở @sec:a-cycle. Chỗ trống là chất xúc tác: nó có mặt lúc đầu và lúc cuối. Các phân tử bị hấp phụ là chất trung gian. Làm sao ta biết được tất cả những điều này? Trong nhiều chục năm, Gerhard Ertl và những người khác đã quan sát từng lớp đơn của các phân tử như thế trên kim loại sạch, trong chân không. Ông kể lại chuyện ấy khi nhận giải Nobel năm 2007 [@ertl2007].
 

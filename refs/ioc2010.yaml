@@ -10,4 +10,5 @@ open: true
 note: Table D.3 on page 144 has the Reference Composition of sea water, 13 ions and 2 molecules, from the paper of Millero and others of 2008, which is not open. The data set sea-water-reference of P2 comes from it.
 uses:
   A1/06: "The ionic strength of sea water, from its list of ions."
+  A1/09: "The ratio of chloride to bromide in sea water."
   P3/11: The freezing point of sea water, and the small step that the air in the water makes.

@@ -1,0 +1,7 @@
+"\\textbf{by element}": "\\textbf{theo nguyên tố}"
+"\\textbf{by the number of electrons}": "\\textbf{theo số electron}"
+"6 electrons": "6 electron"
+"7 electrons": "7 electron"
+"10 electrons": "10 electron"
+"a row holds one element, and a heap can hold several": "một hàng có một nguyên tố, còn một chồng có thể có nhiều"
+"Above: cards in rows, one row for each element, with the labels Z = 6, Z = 7 and Z = 8. Below: cards in heaps, one heap for each number of electrons, with the labels 6, 7 and 10 electrons. The cards are blank.": "Ở trên: các thẻ xếp thành hàng, mỗi nguyên tố một hàng, có nhãn Z = 6, Z = 7 và Z = 8. Ở dưới: các thẻ xếp thành chồng, mỗi số electron một chồng, có nhãn 6, 7 và 10 electron. Các thẻ để trắng."

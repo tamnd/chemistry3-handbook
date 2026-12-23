@@ -1,0 +1,14 @@
+key: savage1948
+type: article
+authors: [Robert H. Savage]
+title: "Graphite Lubrication"
+journal: Journal of Applied Physics
+volume: 19
+number: 1
+year: 1948
+pages: "1-10"
+doi: 10.1063/1.1697867
+open: false
+note: Experiments with sliding graphite in air, in vacuum and in vapours at low pressure. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: Graphite is not slippery by its layers only. Without a film from the air, above all of water, it wears to dust.

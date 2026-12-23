@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.96pt" height="249.98pt" viewBox="0 0 328.96 249.98">
 <!-- figure p2-06-three-views-clock from figs/P2/p2-06-three-views-clock.py, function three_views_clock; fig:fas-three-views-clock -->
-<metadata id="m3-figure">{"name": "p2-06-three-views-clock", "source": "figs/P2/p2-06-three-views-clock.py", "function": "three_views_clock", "labels": ["fig:fas-three-views-clock"], "sha256": "bd6202d0d7f2d3c762506b9ac63fb356c6774a460db636cd62b6b70b1ceef53b", "kind": "three-views", "sidecar": "24b40534637b12d31d24b45eca233d768064707ff7715470688333d1cafac925", "alt": "Two rows of three pictures. Before the switch: a clear glass; a box with iodide ions and two molecules of vitamin C that are left; the equation that makes iodine and the equation that takes it away. After the switch: a dark blue glass; the vitamin C is used and one iodine molecule stays; the second equation is struck out."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-three-views-clock", "source": "figs/P2/p2-06-three-views-clock.py", "function": "three_views_clock", "labels": ["fig:fas-three-views-clock"], "sha256": "bd6202d0d7f2d3c762506b9ac63fb356c6774a460db636cd62b6b70b1ceef53b", "kind": "three-views", "sidecar": "baf8736a6242b9f47faf55e5eb98d510041a99b30ca42315179a8e0ece2ddc43", "alt": "Two rows of three pictures. Before the switch: a clear glass; a box with iodide ions and two molecules of vitamin C that are left; the equation that makes iodine and the equation that takes it away. After the switch: a dark blue glass; the vitamin C is used and one iodine molecule stays; the second equation is struck out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -431,16 +431,21 @@
 <use xlink:href="#glyph-3-1" x="313.395" y="95.712"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="16.756" y="216.039"/>
-<use xlink:href="#glyph-0-5" x="20.252" y="216.039"/>
-<use xlink:href="#glyph-0-3" x="24.349" y="216.039"/>
-<use xlink:href="#glyph-0-20" x="29.11" y="216.039"/>
+<use xlink:href="#glyph-0-24" x="8.862" y="216.039"/>
+<use xlink:href="#glyph-0-5" x="12.358" y="216.039"/>
+<use xlink:href="#glyph-0-3" x="16.455" y="216.039"/>
+<use xlink:href="#glyph-0-20" x="21.216" y="216.039"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-30" x="34.211" y="216.039"/>
-<use xlink:href="#glyph-0-5" x="38.604" y="216.039"/>
-<use xlink:href="#glyph-0-22" x="42.701" y="216.039"/>
-<use xlink:href="#glyph-0-6" x="47.56" y="216.039"/>
+<use xlink:href="#glyph-0-30" x="26.317" y="216.039"/>
+<use xlink:href="#glyph-0-5" x="30.71" y="216.039"/>
+<use xlink:href="#glyph-0-22" x="34.807" y="216.039"/>
+<use xlink:href="#glyph-0-6" x="39.666" y="216.039"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-12" x="46.731" y="216.039"/>
+<use xlink:href="#glyph-0-5" x="49.098" y="216.039"/>
+<use xlink:href="#glyph-0-14" x="53.195" y="216.039"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="213.354" y="146.489"/>
