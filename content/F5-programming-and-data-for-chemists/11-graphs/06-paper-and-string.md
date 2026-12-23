@@ -21,7 +21,7 @@ The game is for two people from ten years on. You need four sheets of paper, a p
 - **Small child:** no child under six plays with the circles and the strings, and an adult stays in the room as long as they lie there. Small paper goes into the mouth quickly.
 - **String:** no piece is longer than your hand. A long string can go round a neck. Nobody puts a string around a neck, an arm or a finger.
 - **An adult** cuts the circles and the strings if you are under 14, and puts the scissors away before the game begins.
-- **Count:** 8 circles and 10 strings go onto the table, and 8 circles and 10 strings go back into an envelope at the end. Look on the floor, too.
+- **Count:** 8 circles, 10 strings and the coin or button of step 3 go onto the table. The same number goes back into an envelope at the end. A small child can choke on a coin or a button, so look on the floor, too.
 - **Throw away:** the paper goes to the waste paper and the string to the household waste, or you keep both in the envelope, out of the reach of small children.
 - **If something goes wrong:** press a clean cloth on a cut. If a cut is deep or does not stop bleeding, call the emergency number of your country. Write the number here before you start: ______
 

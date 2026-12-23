@@ -1,5 +1,5 @@
 title: Graphs
-budget: 42
+budget: 50   # the pages of the built draft of 24 December 2026; the plan counted 42
 concepts: [adjacency-list, ring-count]
 figures:
   - f5-11-opening-line-and-rings
