@@ -6,7 +6,7 @@ P2 used a different rule for each part of the curve. There was one for the weak 
 
 ## Ask the question the other way round {#sec:abt-turn-round}
 
-Everybody asks: "I have added 20 mL. What is the pH?" This question is hard. For an acid with one proton you have to solve an equation of the third degree in $h$, and for citric acid it is the fifth. You can halve an interval until you have it, as in Chapter 4, but you have to do it again for each point.
+Everybody asks: "I have added 20 mL. What is the pH?" This question is hard. For an acid with one proton you have to solve an equation of the third degree in $h$, and for citric acid it is the fifth. You can halve an interval until you have it (@sec:spc-halving), but you have to do it again for each point.
 
 Now ask: "The pH is 5. How much was added?" Suddenly everything in the flask is known. At pH 5 the concentration $h$ of $\ce{H3O+}$ is $10^{-5}$ mol/L. The concentration of $\ce{OH-}$ is $10^{-9}$ mol/L. And the mean charge $\bar{z}$ of the acid is known, because it depends on the pH and on nothing else. Only the volume is left, and it comes out with one division (@fig:abt-turn-question).
 

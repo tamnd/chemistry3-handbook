@@ -35,7 +35,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-From P2 you need the sum behind each titration: amount is concentration times volume, $n = cV$, and one hydroxide takes one proton (@eq:sol-titration). You also need the acid constant. Where the pH equals $\mathrm{p}K_\mathrm{a}$, half of the acid has lost its proton (@sec:buf-half-way). From Chapter 4 of this volume you need two things. In every solution the plus and the minus charges are equal, and the *mean charge* $\bar{z}$ says how many protons a molecule of the acid has lost on average at a given pH.
+From P2 you need the sum behind each titration: amount is concentration times volume, $n = cV$, and one hydroxide takes one proton (@eq:sol-titration). You also need the acid constant. Where the pH equals $\mathrm{p}K_\mathrm{a}$, half of the acid has lost its proton (@sec:buf-half-way). From Chapter 4 of this volume you need two things. In every solution the plus and the minus charges are equal (@law:spc-charge-balance), and the *mean charge* $\bar{z}$ says how many protons a molecule of the acid has lost on average at a given pH (@def:spc-mean-charge).
 
 1. How many micromoles of hydroxide are in a drop of 0.050 mL with 0.10 mol/L?
 2. 25.0 mL of an acid with one proton need 18.0 mL of base with 0.100 mol/L. What was its concentration?
