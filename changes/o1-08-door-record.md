@@ -1,0 +1,1 @@
+- Fixed: O1 Chapter 8: the record of one picture (the models at the crowded door) belongs again to its program. The picture is the same.
