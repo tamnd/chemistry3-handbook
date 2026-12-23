@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-03-problem-order-five from figs/O1/o1-03-problem-order-five.py, function order; fig:whe-problem-order -->
-<metadata id="m3-figure">{"name": "o1-03-problem-order-five", "source": "figs/O1/o1-03-problem-order-five.py", "function": "order", "labels": ["fig:whe-problem-order"], "sha256": "c6819fe4189efdd1a775914cd0c86ff94986ae05aea92faef9d95ca86d6d26be", "kind": "structure", "alt": "Five skeletal formulas. A: a benzene ring with OH. B: ethanol. C: a CH2 group with chlorine beside a COOH group. D: a benzene ring with SH. E: a CF3 group on a CH2 group with OH."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-problem-order-five", "source": "figs/O1/o1-03-problem-order-five.py", "function": "order", "labels": ["fig:whe-problem-order"], "sha256": "20942e2c43b61a9d7eba57e7c6c9925cef4b807439ae6bfc03126cf48c042033", "kind": "structure", "alt": "Five skeletal formulas. A: a benzene ring with OH. B: ethanol. C: a CH2 group with chlorine beside a COOH group. D: a benzene ring with SH. E: a CF3 group on a CH2 group with OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

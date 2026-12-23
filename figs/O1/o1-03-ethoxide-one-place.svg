@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.56pt" height="131.12pt" viewBox="0 0 348.56 131.12">
 <!-- figure o1-03-ethoxide-one-place from figs/O1/o1-03-ethoxide-one-place.py, function ethoxide; fig:whe-ethoxide -->
-<metadata id="m3-figure">{"name": "o1-03-ethoxide-one-place", "source": "figs/O1/o1-03-ethoxide-one-place.py", "function": "ethoxide", "labels": ["fig:whe-ethoxide"], "sha256": "52efd5380cd7bfea67485d579c094255c0345dbfba97495d598417a28455d4c4", "kind": "structure", "alt": "On the left the Lewis structure of the ethoxide ion with three lone pairs and a minus on oxygen, on a red spot. An arrow leads to a drawing with a cross: there carbon has two bonds to oxygen, two to hydrogen and one to the group CH3, five bonds in all."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-ethoxide-one-place", "source": "figs/O1/o1-03-ethoxide-one-place.py", "function": "ethoxide", "labels": ["fig:whe-ethoxide"], "sha256": "fcc59848ef7e35fb78af0cbb421137c41882e1c1b9f3edaccbf62ea020faf7ad", "kind": "structure", "alt": "On the left the Lewis structure of the ethoxide ion with three lone pairs and a minus on oxygen, on a red spot. An arrow leads to a drawing with a cross: there carbon has two bonds to oxygen, two to hydrogen and one to the group CH3, five bonds in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

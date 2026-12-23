@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-04-ratio-not-time from figs/E1/e1-04-ratio-not-time.py, function ratio; fig:sun-ratio -->
-<metadata id="m3-figure">{"name": "e1-04-ratio-not-time", "source": "figs/E1/e1-04-ratio-not-time.py", "function": "ratio", "labels": ["fig:sun-ratio"], "sha256": "be42155ca4563e824c2cabeaf9697d8775ab686b5e33708fffbacc0ba2425fa0", "kind": "graph", "alt": "Bars for the dose of one hour on a clear day in June, in units of the UV index times one hour. From 8 to 9 it is 4.9 on bare skin, and from 12 to 13 it is 10.3. A film that is truly 30 lets 0.16 and 0.34 of these through."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-ratio-not-time", "source": "figs/E1/e1-04-ratio-not-time.py", "function": "ratio", "labels": ["fig:sun-ratio"], "sha256": "d915127bf3da100180bded00c5b903fd5f6aba564928dcec72979f742cf96af1", "kind": "graph", "alt": "Bars for the dose of one hour on a clear day in June, in units of the UV index times one hour. From 8 to 9 it is 4.9 on bare skin, and from 12 to 13 it is 10.3. A film that is truly 30 lets 0.16 and 0.34 of these through."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

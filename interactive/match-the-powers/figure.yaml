@@ -23,13 +23,13 @@ readout:
 say:
   time:
     en: "The metres have left and one second is on top. This product is a time."
-    vi: "Mét đã mất và còn một giây ở trên. Tích này là một thời gian."
+    vi: "Mét đã biến mất và còn một giây ở tử số. Tích này là thời gian."
   metre:
     en: "One second is on top, but the metres have not left."
-    vi: "Có một giây ở trên, nhưng mét chưa mất."
+    vi: "Có một giây ở tử số, nhưng mét chưa biến mất."
   second:
     en: "The metres have left, but the power of the second is not 1."
-    vi: "Mét đã mất, nhưng số mũ của giây không bằng 1."
+    vi: "Mét đã biến mất, nhưng số mũ của giây không bằng 1."
   both:
     en: "Neither the metre nor the second is right."
     vi: "Cả mét lẫn giây đều chưa đúng."

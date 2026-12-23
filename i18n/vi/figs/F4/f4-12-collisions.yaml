@@ -1,0 +1,6 @@
+"molecules in the collection": "số phân tử trong bộ sưu tập"
+"pairs with the same first part": "số cặp trùng phần đầu"
+"PubChem: 119 million,": "PubChem: 119 triệu,"
+"0.00019 pairs": "0,00019 cặp"
+"one pair expected at 8.6 thousand million": "một cặp khi có 8,6 tỉ phân tử"
+"A graph with steps of ten on both axes. The number of expected pairs grows as the square of the number of molecules: a straight line that goes up two steps for each step to the right. PubChem with 119 million compounds is at 0.00019 pairs. One pair is expected at 8.6 thousand million compounds.": "Một đồ thị mà mỗi bước trên hai trục là gấp mười. Số cặp dự tính tăng theo bình phương của số phân tử: một đường thẳng, cứ sang phải một bước thì lên hai bước. PubChem với 119 triệu hợp chất nằm ở 0,00019 cặp. Đến 8,6 tỉ hợp chất thì dự tính có một cặp."
