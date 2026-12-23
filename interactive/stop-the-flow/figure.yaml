@@ -1,0 +1,45 @@
+# P4, chapter 13. The reader chooses a constant of the first order and the dead time. The record has twelve points over three times 1/k from the first
+# look, each with an invented noise of about 1 percent of the start. The fit is a line through the logarithms, each with the weight of its square.
+# The still picture is figs/P4/p4-13-stop-the-flow.py.
+inputs:
+  - key: power
+    label: {en: "Rate constant, power of ten (1/s)", vi: "Hằng số tốc độ, số mũ của 10 (1/s)"}
+    min: 1
+    max: 4
+    step: 0.25
+    start: 2
+  - key: dead
+    label: {en: "Dead time in ms", vi: "Thời gian chết theo ms"}
+    min: 0.2
+    max: 5
+    step: 0.2
+    start: 1
+readout:
+  - key: k
+    label: {en: "The true constant, 1/s", vi: "Hằng số thật, 1/s"}
+    digits: 0
+  - key: first
+    label: {en: "Left at the first look, percent", vi: "Còn lại ở lần nhìn đầu tiên, phần trăm"}
+    digits: 0
+  - key: fit
+    label: {en: "The constant from the fit, 1/s", vi: "Hằng số từ phép khớp, 1/s"}
+    digits: 0
+say:
+  good:
+    en: "You see half of the reaction or more, and the fit is close to the true constant."
+    vi: "Bạn thấy được một nửa phản ứng hoặc hơn, và phép khớp cho giá trị gần hằng số thật."
+  tail:
+    en: "Most of it is over before the first look. The tail still gives the constant, but with more doubt."
+    vi: "Phần lớn đã xong trước lần nhìn đầu tiên. Đoạn đuôi vẫn cho hằng số, nhưng kém chắc chắn hơn."
+  late:
+    en: "You came too late. What is left is hardly larger than the noise, and the constant from it is worth nothing."
+    vi: "Bạn đến quá muộn. Phần còn lại hầu như không lớn hơn nhiễu, và hằng số rút ra từ đó không có giá trị gì."
+checks:
+  - in: {power: 2, dead: 1}
+    out: {k: 100.0, first: 90.48374180359595, fit: 99.73286005416891, say: good}
+  - in: {power: 3, dead: 1}
+    out: {k: 1000.0, first: 36.787944117144235, fit: 983.0798751047043, say: tail}
+  - in: {power: 3.75, dead: 1}
+    out: {k: 5623.413251903491, first: 0.3612290385856476, fit: 377.4060795818604, say: late}
+  - in: {power: 2.5, dead: 5}
+    out: {k: 316.22776601683796, first: 20.57406610838144, fit: 299.9778660719298, say: tail}

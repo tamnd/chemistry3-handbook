@@ -80,14 +80,14 @@
     vi: electron solvate hoá
   forms:
     en: [solvated electrons]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/03-the-blue-electron
   prerequisites: [electron]
 - id: crown-ether
   term:
     en: crown ether
   forms:
     en: [crown ethers]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/05-a-ring-that-chooses
   prerequisites: [ion]
 - id: superoxide
   term:
@@ -95,7 +95,7 @@
     vi: superoxide
   forms:
     en: [superoxides]
-  home: I1/05-the-alkali-metals
+  home: I1/05-the-alkali-metals/04-three-oxides
   prerequisites: [oxidation-number, bond-order]
 - id: three-centre-bond
   term:
@@ -103,7 +103,7 @@
     vi: liên kết ba tâm
   forms:
     en: [three-centre bonds]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/02-a-bond-over-three-atoms
   prerequisites: [covalent-bond, molecular-orbital]
 - id: electron-deficient
   term:
@@ -111,13 +111,13 @@
     vi: thiếu electron
   forms:
     en: [electron deficiency]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/01-two-electrons-short
   prerequisites: [octet-rule]
 - id: amphoteric
   term:
     en: amphoteric
     vi: lưỡng tính
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/04-an-oxide-with-two-faces
   prerequisites: [acid, base]
 - id: silicate
   term:

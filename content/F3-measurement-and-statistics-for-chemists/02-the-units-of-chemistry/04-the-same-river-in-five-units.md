@@ -53,7 +53,7 @@ The factor 18.0 belongs to glucose and to nothing else. For cholesterol, which h
 The limit for nitrate in tap water is 10 mg/L in the United States [@epadrinking2026] and 50 mg/L in England [@dwi2026]. Is England five times as generous?
 
 Read the line in the American table to its end. It says "nitrate (measured as nitrogen)". The laboratory finds the nitrate, but it writes down only the mass of the nitrogen atoms. The oxygen is left out. How large is the difference? One nitrate ion has one nitrogen atom, 14.007 of its 62.004 g/mol (@fig:usi-nitrate-and-its-nitrogen):
-$$ \frac{\qty{62.004}{g}\ \text{of nitrate}}{\qty{14.007}{g}\ \text{of nitrogen}} = 4.427. $$
+$$ \frac{\qty{62.004}{g}\ \text{of nitrate}}{\qty{14.007}{g}\ \text{of nitrogen}} = \qty{4.427}{}. $$
 
 ::: figure fig:usi-nitrate-and-its-nitrogen {fig=f3-02-nitrate-and-its-nitrogen width=0.8}
 Of the mass of a nitrate ion 22.6 percent is nitrogen. A result "as nitrogen" counts only this part.
@@ -76,7 +76,7 @@ Why would anybody leave out the oxygen? Because nitrogen changes its partners. I
 ## Ions or charges? {#sec:usi-ions-or-charges}
 
 The last unit of the table is meq/L, and hospitals and water laboratories use it. A [milliequivalent]{.idx} of an ion is a millimole of its *charge*. One nitrate ion has one charge, so the number was the same as in mmol/L. For a calcium ion with its two charges it is twice as large:
-$$ \frac{\qty{38}{mg}}{\qty{1}{L}}\times\frac{\qty{1}{mmol}}{\qty{40.08}{mg}}\times\frac{\text{2 meq}}{\text{1 mmol of }\ce{Ca^2+}} = 1.90\ \text{meq/L}. $$
+$$ \frac{\qty{38}{mg}}{\qty{1}{L}}\times\frac{\qty{1}{mmol}}{\qty{40.08}{mg}}\times\frac{\text{2 meq}}{\text{1 mmol of }\ce{Ca^2+}} = \qty{1.90}{}\ \text{meq/L}. $$
 
 Look at @fig:usi-mass-to-charge. Three equal masses are three different numbers of ions, and the charge changes their order: sodium leads by count, and calcium by charge.
 

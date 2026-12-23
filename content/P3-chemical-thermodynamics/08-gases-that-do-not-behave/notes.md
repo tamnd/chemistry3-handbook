@@ -29,7 +29,7 @@ The number $k_{ij}$ for two unlike molecules is fitted to measurements. For many
 
 ## Where it goes
 
-Chapter 9 takes the pressure away from the gas and asks the same question for a solution: which number belongs under the logarithm when the molecules in a liquid pull each other? The answer has the same form, with the name *activity*. Chapter 12 puts $f$ into the equilibrium constant, and Chapter 13 takes both to the furnace. In P6 you compute $B$ from the energy of two molecules.
+Chapter 10 takes the pressure away from the gas and asks the same question for a solution: which number belongs under the logarithm when the molecules in a liquid pull each other? The answer has the same form, with the name *activity*. Chapter 12 puts $f$ into the equilibrium constant, and Chapter 13 takes both to the furnace. In P6 you compute $B$ from the energy of two molecules.
 
 ## Other books
 

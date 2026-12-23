@@ -1,0 +1,12 @@
+key: pedersen1987
+type: web
+authors: [Charles J. Pedersen]
+title: "The Discovery of Crown Ethers (Nobel Lecture, 8 December 1987)"
+publisher: The Nobel Foundation
+year: 1987
+url: https://www.nobelprize.org/uploads/2018/06/pedersen-lecture.pdf
+accessed: 2026-12-23
+open: true
+note: "The story of the by-product of 0.4 percent, the table of the holes of the rings, the table of the diameters of the ions, and the purple solution of a permanganate in toluene."
+uses:
+  I1/05: "The discovery of the crowns, and the sizes of holes and ions."

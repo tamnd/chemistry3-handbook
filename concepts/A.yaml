@@ -418,14 +418,6 @@
     en: [force constants]
   home: A2/05-singing-bond
   prerequisites: [covalent-bond]
-- id: reduced-mass
-  term:
-    en: reduced mass
-    vi: khối lượng rút gọn
-  forms:
-    en: [reduced masses]
-  home: A2/05-singing-bond
-  prerequisites: [force-constant]
 - id: fingerprint-region
   term:
     en: fingerprint region
