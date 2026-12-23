@@ -629,6 +629,16 @@ toothpicks:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "They are sharp."
+pipe-cleaner:
+  name: {en: "pipe cleaner", vi: "dây kẽm nhung"}
+  words: {en: ["pipe cleaner", "pipe cleaners"], vi: ["dây kẽm nhung"]}
+  kit: models
+  limits:
+    middle: {amount: 5 pieces}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "the waste bin, with the ends taped", vi: "thùng rác, hai đầu dán băng dính"}
+  note: "A steel wire with soft hair on it. The cut ends are sharp: they are bent back and taped before the work begins. Safety glasses on, because a bent wire springs. Not in a room with a child under six years, and never near a socket or a battery, because the wire carries electricity."
 balloon:
   name: {en: "balloon", vi: "bóng bay"}
   words: {en: ["balloon", "balloons"], vi: ["bóng bay"]}
