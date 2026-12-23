@@ -1,0 +1,11 @@
+title: Cái nhìn đầu tiên vào bên trong tinh thể
+budget: 34
+concepts: [crystal, x-ray-diffraction]
+figures: [s14-03-river-walk, s14-03-ruler-of-small-things, s14-03-wave-and-post, s14-03-hand-of-1895, s14-03-shadow-or-pattern, s14-03-halite, s14-03-set-up-of-1912, s14-03-laue-spots, s14-03-two-waves-in-step, s14-03-lamp-through-cloth, s14-03-finer-steps-wider-spots, s14-03-one-wave-late, s14-03-two-films, s14-03-check-which-grid, s14-03-father-and-son, s14-03-layers-as-mirrors, s14-03-the-longer-way, s14-03-layers-in-step, s14-03-misconception-photo-of-atoms, s14-03-spectrometer, s14-03-first-crystal-meter, s14-03-salt-against-angle, s14-03-angle-table, s14-03-three-views-crystal-and-spots, s14-03-check-find-the-distance, s14-03-count-the-box, s14-03-one-of-eight, s14-03-box-of-corners, s14-03-density-closes-the-case, s14-03-kcl-looks-simpler, s14-03-eighteen-and-eighteen, s14-03-lab-light-through-a-film, s14-03-lab-angle-from-two-lengths, s14-03-lab-disc-and-lamp, s14-03-data-lab-three-crystals, s14-03-summary-angle-to-box, s14-03-problem-two-boxes, s14-03-problem-three-films, s14-03-problem-turned-crystal, s14-03-problem-powder, s14-03-problem-late-layers, s14-03-after-1913]
+sims: []
+data: []
+sources: [bragg1922, bragg1913, bragg1913a, laue1920, swanson1953, swanson1953a, nistxray2026, pubchemsalt2026, pubchemkcl2026, pubchemmgo2026, wikipediabragg2026, wikipediaxraycrystallography2026, wikipediacompactdisc2026]
+source: content/S14-bonding-and-structure/03-the-first-look-inside-a-crystal/chapter.yaml
+source_hash: 5871b953
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,12 @@
+key: pike2013
+type: web
+authors: [Rob Pike]
+title: "Strings, bytes, runes and characters in Go"
+publisher: The Go Blog
+year: 2013
+url: https://go.dev/blog/strings
+accessed: 2026-12-23
+open: true
+note: "Why a text in Go is a row of bytes, what a rune is, and why the word character is hard to define."
+uses:
+  F5/01: "A text is a row of bytes, a source file is UTF-8, and a character can have more than one byte."

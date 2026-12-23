@@ -1,0 +1,12 @@
+id: e-1-2-dichloroethene
+name: (E)-1,2-dichloroethene
+formula: C2H2Cl2
+charge: 0
+smiles: "Cl/C=C/Cl"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.299, -0.25]
+    - [-0.433, 0.25]
+    - [0.433, -0.25]
+    - [1.299, 0.25]

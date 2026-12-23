@@ -62,7 +62,7 @@ $$ \sin(\text{angle}) = \frac{\text{wavelength}}{\text{step}}. $$
 A film has 500 lines in each millimetre. At which angle does red light of 630 nm have its first spot?
 
 The step is 1 mm divided by 500, so it is 2000 nm. The sine of the angle is
-$$ \frac{630}{2000} = 0.315. $$
+$$ \frac{630}{2000} = \qty{0.315}{}. $$
 That is an angle of 18.4°. With steps of 1000 nm the sine would be 0.63, and the angle 39.1°.
 :::
 

@@ -1,0 +1,38 @@
+# Q1, chapter 1. The reader changes the size r of a room with an electron in it. The longest wave goes once round, and the price is
+# 38 100 / r^2 in eV. The still picture is figs/Q1/q1-01-squeeze-the-room.py.
+inputs:
+  - key: r
+    label: {en: "Size of the room, <var>r</var>, in pm", vi: "Kích thước của phòng, <var>r</var>, tính bằng pm"}
+    min: 15
+    max: 200
+    step: 1
+    start: 53
+readout:
+  - key: wave
+    label: {en: "Wavelength, once round", vi: "Bước sóng, một vòng"}
+    unit: "pm"
+    digits: 0
+  - key: price
+    label: {en: "Price of the room", vi: "Giá của căn phòng"}
+    unit: "eV"
+    digits: 1
+say:
+  small:
+    en: "Here a few picometres less cost tens of electronvolts. Half the size costs four times as much."
+    vi: "Ở đây bớt vài picômét đã tốn hàng chục electronvolt. Nửa kích thước thì giá gấp bốn lần."
+  atom:
+    en: "This is the size of an atom. The price is that of chemistry: some electronvolts up to some tens of them."
+    vi: "Đây là kích thước của nguyên tử. Giá ở đây là cỡ của hoá học: vài đến vài chục electronvolt."
+  large:
+    en: "In a large room the wave is long and the price is low. Now it hardly matters if the room grows."
+    vi: "Trong phòng lớn, sóng dài và giá thấp. Bây giờ phòng rộng thêm gần như không đổi gì."
+# By hand. 53 pm: 2 pi * 53 = 333 pm and 38 100 / 2809 = 13.6 eV. 20 pm: 38 100 / 400 = 95.2 eV. 200 pm: 38 100 / 40 000 = 1.0 eV.
+checks:
+  - in: {r: 53}
+    out: {wave: 333, price: 13.6, say: atom}
+  - in: {r: 20}
+    out: {wave: 126, price: 95.2, say: small}
+  - in: {r: 40}
+    out: {wave: 251, price: 23.8, say: atom}
+  - in: {r: 200}
+    out: {wave: 1257, price: 1.0, say: large}
