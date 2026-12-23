@@ -24,7 +24,9 @@ publisher: W. H. Freeman
 year: 2016
 isbn: 978-1-4641-8395-9
 open: false                     # true when the reader can get it for free
-note: One line on what the reader gets from the work.
+note: One sentence on what the reader gets from the work. Each chapter that cites it prints this.
+uses:
+  P1/08: The covalent radii.    # what one chapter takes from it; only that chapter prints it
 ```
 
 | Type | Required fields |
@@ -36,6 +38,8 @@ note: One line on what the reader gets from the work.
 | report, standard | title, publisher, year, and number or url |
 | software | title, version, url; Physlib and Mathlib also give the commit |
 | web | title, url, accessed |
+
+`note` is for every reader of the work, and it does not name a chapter. When several chapters take different things from a work, as from a data base, each one gets a line in `uses`: the volume and the chapter with two digits, and one sentence. `chb check` warns about a note such as "For P1, Chapter 8, the radii" (R006). A new line in `uses` is all that a chapter needs to change.
 
 A data set is a `web` or `software` record with its version. Its licence goes in `note`, and its fetch script and checksums go in `data/<code>/`. The other allowed fields are `last_names`, `number`, `series`, `address`, `commit` and `open`; a field outside the list is a warning.
 
