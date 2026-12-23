@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror and the paper straw are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror, the paper straw, potting soil, rain water, cress seeds and the dry leaf are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -464,6 +464,47 @@ paper-bag:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste paper", vi: "thùng giấy vụn"}
   note: "Small bags of paper, for sandwiches or fruit. Never a plastic bag in its place, because it can stop the breath of a child."
+
+potting-soil:
+  name: {en: "potting soil", vi: "đất trồng cây đóng bao"}
+  words: {en: ["potting soil", "potting soils"], vi: ["đất trồng cây đóng bao", "đất trồng cây"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 1 L}
+  adult: true
+  buy: {en: "a garden shop, in a closed bag with a label", vi: "cửa hàng cây cảnh, loại đóng bao kín có nhãn"}
+  disposal: {en: "the waste bin, in a closed bag; never the sink", vi: "thùng rác, trong túi buộc kín; không đổ vào bồn rửa"}
+  note: "Bought in its bag, never dug up: soil from a garden or a street can hold lead and germs from animals. Potting soil can hold the bacterium Legionella longbeachae, which causes a disease of the lungs when its dust or its drops are breathed in. So the warning on the bag is read first. An adult opens the bag outdoors or at an open window, with the face away from it, and makes the soil damp at once, so that no dust rises. Gloves are worn, and a mask of the kind P2, N95 or FFP2 while dry soil is handled. Water is poured gently and not sprayed. Nobody eats, drinks or smokes at the work, and hands are washed with soap afterwards. The bag is kept closed, cool and out of the sun. Not for a person who is pregnant, who smokes, who has a weak immune system or a disease of the lungs. Sources: healthdirect Australia, Legionnaires' disease, reviewed May 2026; Better Health Channel, Victoria, Legionnaires' disease, reviewed 26 November 2026, both read on 24 December 2026. The amount and the list of persons are decisions of this project."
+rain-water:
+  name: {en: "rain water", vi: "nước mưa"}
+  words: {en: ["rain water", "rainwater"], vi: ["nước mưa"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 20 mL}
+  adult: true
+  buy: {en: "caught in a clean bowl", vi: "hứng bằng bát sạch"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Nobody drinks or tastes it: it can hold germs and dust. It is caught in a clean bowl that stands on the ground or on the floor of a balcony, never from a gutter, a roof, a barrel, a puddle or a flood. Nobody leans over a rail, climbs or goes out in a thunderstorm. No rain after a fire, an accident or a warning of an office. It is used on the same day, in a glass with the label LAB, do not drink. Hands are washed with soap afterwards. The amount is for each sample."
+cress-seeds:
+  name: {en: "cress seeds", vi: "hạt cải xoong"}
+  words: {en: ["cress seeds", "cress seed", "seeds of cress"], vi: ["hạt cải xoong"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 80 pieces}
+  adult: true
+  buy: {en: "a food shop or a garden shop; the packet says for eating or for sprouting", vi: "cửa hàng thực phẩm hoặc cây cảnh; trên bao bì ghi là để ăn hoặc để làm rau mầm"}
+  disposal: {en: "the waste bin, in a closed bag, with the seedlings", vi: "thùng rác, trong túi buộc kín, cùng với cây mầm"}
+  note: "Only seeds that are sold for eating or sprouting: seeds for a field or a garden bed can carry a poison against fungi. Neither the seeds nor the seedlings of a lab are eaten. Not for a person with an allergy to mustard or cress. Out of the reach of small children and animals. Hands are washed with soap afterwards."
+dry-leaf:
+  name: {en: "dry leaf", vi: "lá khô"}
+  words: {en: ["dry leaf"], vi: ["lá khô"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 1 piece}
+  adult: true
+  buy: {en: "a tree in a garden or a park that an adult knows", vi: "một cây trong vườn hoặc công viên mà người lớn biết rõ"}
+  disposal: {en: "the waste bin", vi: "thùng rác"}
+  note: "One leaf, from a tree that an adult knows by name and that is not poisonous. No oleander, no yew, nothing from an unknown plant and nothing from the edge of a road. It is picked up from the ground, and nobody climbs. Nobody eats or burns it, and hands are washed with soap afterwards."
 
 # The pharmacy kit: middle and up
 
