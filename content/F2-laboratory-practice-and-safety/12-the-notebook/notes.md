@@ -18,7 +18,7 @@ Nor do we know how much it helps when somebody reads the page each week. In the 
 
 ## Where it goes
 
-Each chapter of this volume has a lab that needs a page, and @lab:cry-three-parts is a good first one. Chapter 13 adds a line that is easily forgotten: where the leftovers went. How large the error of a number is, and how to write it, is the subject of F3. Files instead of paper come in F5 and F12, reports in F7. In A12 a whole laboratory works by written procedures, and somebody from outside comes to check whether it does what they say.
+Each chapter of this volume has a lab that needs a page, and @lab:cry-three-parts is a good first one. Chapter 13 adds a line that is easily forgotten: where the leftovers went. How large the error of a number is, and how to write it, is the subject of F3. Files instead of paper come in F5 and F13, reports in F13. There are laboratories that work wholly by written procedures, and somebody from outside comes to check whether they do what these say.
 
 ## Other books
 
