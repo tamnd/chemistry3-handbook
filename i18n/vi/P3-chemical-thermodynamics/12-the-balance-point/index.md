@@ -39,13 +39,13 @@ Sau chương này, bạn có thể:
 1. Trong một hỗn hợp khí lí tưởng, carbon monoxide có áp suất 0,2 bar. Ở 25 °C, thế hoá học của nó cao hơn hay thấp hơn thế hoá học của khí tinh khiết ở 1 bar, và cách bao nhiêu? Chương 7 có logarit cho câu này.
 2. Trong phản ứng $\ce{N2 + 3H2 <=> 2NH3}$, số tỉ lượng $\nu_\mathrm{B}$ của ba chất là bao nhiêu? Tập P2, Chương 1, đếm bằng những số này.
 3. Hãy viết thương số $Q_\mathrm{r}$ của phản ứng này theo các áp suất riêng phần.
-4. $x\ln x$ bằng bao nhiêu khi $x = 0{,}5$, và nó tiến đến đâu khi $x$ dần về không?
+4. $x\ln x$ bằng bao nhiêu khi $x = 0{,}5$, và nó tiến đến đâu khi $x$ dần về 0?
 
-Các câu trả lời là: thấp hơn, cách $2{,}479 \times \ln 0{,}2 = \qty{-3.99}{kJ/mol}$; −1, −3 và +2; $p(\ce{NH3})^2/\bigl(p(\ce{N2})\,p(\ce{H2})^3\bigr)$, mỗi áp suất tính bằng bar; −0,347, và về không.
+Các câu trả lời là: thấp hơn, cách $2{,}479 \times \ln 0{,}2 = \qty{-3.99}{kJ/mol}$; −1, −3 và +2; $p(\ce{NH3})^2/\bigl(p(\ce{N2})\,p(\ce{H2})^3\bigr)$, mỗi áp suất tính bằng bar; −0,347, và về 0.
 
 ## Dự đoán
 
-Một chất A có thể biến thành B rồi biến trở lại. Cả hai là chất khí, và bảng nói rằng $\Delta G^\circ$ đúng bằng không. Bạn bắt đầu với A tinh khiết trong một xi lanh ở 1 bar và đợi đến khi không còn gì thay đổi nữa. Còn lại bao nhiêu A? Hãy chọn trước khi đọc tiếp, và viết ra vì sao.
+Một chất A có thể biến thành B rồi biến trở lại. Cả hai là chất khí, và bảng nói rằng $\Delta G^\circ$ đúng bằng 0. Bạn bắt đầu với A tinh khiết trong một xi lanh ở 1 bar và đợi đến khi không còn gì thay đổi nữa. Còn lại bao nhiêu A? Hãy chọn trước khi đọc tiếp, và viết ra vì sao.
 
 - **A.** Còn tất cả. Số không nghĩa là không có gì đẩy.
 - **B.** Còn một nửa.
