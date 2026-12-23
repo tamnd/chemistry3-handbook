@@ -12,7 +12,7 @@ Move A with a carbon partner. The pair of the bond C-Mg becomes a new bond betwe
 
 The product of the first step is not yet the alcohol. It has a negative oxygen atom with the metal beside it. A proton is missing, and water brings it. Why must water come *after* the first step, and not together with the aldehyde? Because the reagent reacts with water at once, and it can burn. Section 4.3 has the numbers. In this chapter the words "then water" mean this second, separate step.
 
-Can the reaction run back? In Chapter 2 water left C=O as easily as it came. Here a carbon atom would have to leave with the pair, and it is a poor home for a pair. @fig:gri-water-wins in the next section has a calculated number: with acetone the first step goes down by @@DE-ACETONE@@ kJ/mol. That is a one-way street.
+Can the reaction run back? In Chapter 2 water left C=O as easily as it came. Here a carbon atom would have to leave with the pair, and it is a poor home for a pair. @fig:gri-water-wins in the next section has a calculated number: with acetone the first step goes down by about @@DE-ACETONE@@ kJ/mol. That is a one-way street.
 
 ## Three kinds of alcohol {#sec:gri-three-kinds}
 

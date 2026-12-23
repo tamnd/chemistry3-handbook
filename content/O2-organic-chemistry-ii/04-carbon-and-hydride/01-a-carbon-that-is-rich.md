@@ -19,7 +19,7 @@ Who gets the larger part of the pair in a bond? The atom with the larger electro
 You do not have to believe the numbers of a table for this. @fig:gri-changes-sides shows a calculation of both molecules with one method. Each colour stands for the charge that belongs to an atom in this model.
 
 ::: figure fig:gri-changes-sides {fig=o2-04-carbon-changes-sides width=1}
-Bromomethane and methylmagnesium bromide, calculated with one method. Red with a minus is rich, and blue with a plus is poor. Look at the carbon atom: it goes from nearly nothing to a strong red. The model has no solvent.
+Bromomethane and methylmagnesium bromide, calculated with one method. Red with a minus is rich, and blue with a plus is poor. Look at the left end, the carbon atom with its three hydrogen atoms: it goes from blue to red. The carbon atom by itself is red in both, because it also pulls at the pairs of its hydrogen atoms. The model has no solvent.
 :::
 
 @@CHARGES@@

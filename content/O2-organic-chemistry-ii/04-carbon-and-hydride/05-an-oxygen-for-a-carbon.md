@@ -40,13 +40,13 @@ How did anybody find this? By a surprise. Wittig had an ylide with nitrogen in t
 
 ## Who pays? {#sec:gri-who-pays}
 
-A C=O bond is strong. Something must pay for breaking it. We calculated the energies of the four molecules of one such reaction and of the ring between them. @fig:gri-pays shows them.
+A C=O bond is strong. Something must pay for breaking it. We calculated the energies of the four molecules of one such reaction and of the ring between them. To make the calculation short, the phosphorus atom holds three methyl groups in the place of the three rings. @fig:gri-pays shows the result.
 
 ::: figure fig:gri-pays {fig=o2-04-phosphorus-takes-oxygen width=1}
-Methanal and the ylide, the ring of four, and ethene with triphenylphosphine oxide. Energies calculated in the gas, without a solvent. The passes between the valleys are not calculated.
+Methanal and an ylide, the ring of four, and ethene with the oxide. Energies calculated in the gas, without a solvent, with three methyl groups on phosphorus in the place of the three rings. The passes between the valleys are not calculated.
 :::
 
-The way goes down by @@DE-WITTIG@@ kJ/mol in all. Most of this comes from one bond. Phosphorus holds oxygen so well that the C=O group can lose it. In the oxide the bond has only 1.48 Å [@wikipediatppo2026]. In the ylide phosphorus holds a carbon atom, and it changes this for an oxygen atom. The alkene is nearly a side effect, although it is the thing that you want.
+The way goes down by about @@DE-WITTIG@@ kJ/mol in all. Most of this comes from one bond. Phosphorus holds oxygen so well that the C=O group can lose it. In triphenylphosphine oxide the bond has only 1.48 Å [@wikipediatppo2026]. In the ylide phosphorus holds a carbon atom, and it changes this for an oxygen atom. The alkene is nearly a side effect, although it is the thing that you want.
 
 There is a price that the energy does not show. For each molecule of alkene there is one molecule of the oxide, and it is about ten times as heavy as ethene. A factory must do something with it.
 

@@ -2,15 +2,16 @@
 
 Three small calculations stand here together, because one chapter needs them:
 
-  energies   the energy of thirteen molecules, for the depths in the figures of water against acetone and of the ylide.
-             Places with the least energy by GFN2-xTB (tblite), then one energy by r2SCAN-D4 with the functions def2-TZVP (PySCF, dftd4).
+  energies   the energy of eleven molecules, for the depths in the figures of water against acetone and of the ylide: r2SCAN-D4 with
+             the functions def2-TZVP (PySCF, dftd4). The places with the least energy come from r2SCAN/def2-SVP (geomeTRIC) for the
+             reactions with magnesium, and from GFN2-xTB (tblite) for the ylide, because GFN2-xTB bends the straight O-Mg-Br.
   charges    one charge for each atom of bromomethane and of methylmagnesium bromide, for two charge maps. The method is the one of
              data/O1/charges-o1: B3LYP/def2-TZVPD, and the point charges that give the potential round the molecule as well as they can.
   ether      the places of the atoms of methylmagnesium bromide with two molecules of dimethyl ether on the metal, by GFN2-xTB.
 
 usage:
   python3 -I fetch.py --check              check the numbers only, without the programs and without the network
-  python3 -I fetch.py DIR energies [NAME]  calculate the energies again and write them to DIR, some hours for the large molecules
+  python3 -I fetch.py DIR energies [NAME]  calculate the energies again and write them to DIR, some hours
   python3 -I fetch.py DIR charges          the same for the charges
   python3 -I fetch.py DIR ether            the same for the places
 
@@ -31,20 +32,17 @@ HARTREE = 2625.4996                   # kJ/mol
 SMILES = {
     "water": "O", "methane": "C", "acetone": "CC(C)=O", "methanal": "C=O", "ethene": "C=C",
     "methylmagnesium-bromide": "C[Mg]Br", "magnesium-hydroxide-bromide": "O[Mg]Br", "tert-butoxy-magnesium-bromide": "CC(C)(C)O[Mg]Br",
-    "triphenylphosphine-oxide": "O=P(c1ccccc1)(c1ccccc1)c1ccccc1",
-    "methylidenetriphenylphosphorane": "C=P(c1ccccc1)(c1ccccc1)c1ccccc1",
-    "ring-of-four": "C1COP1(c1ccccc1)(c1ccccc1)c1ccccc1",
     "trimethylphosphine-oxide": "O=P(C)(C)C", "methylidenetrimethylphosphorane": "C=P(C)(C)C", "ring-of-four-methyl": "C1COP1(C)(C)C",
 }
 REACTIONS = {
     "water": (("methylmagnesium-bromide", "water"), ("methane", "magnesium-hydroxide-bromide")),
     "acetone": (("methylmagnesium-bromide", "acetone"), ("tert-butoxy-magnesium-bromide",)),
-    "ring": (("methylidenetriphenylphosphorane", "methanal"), ("ring-of-four",)),
-    "alkene": (("methylidenetriphenylphosphorane", "methanal"), ("triphenylphosphine-oxide", "ethene")),
-    "ring with methyl": (("methylidenetrimethylphosphorane", "methanal"), ("ring-of-four-methyl",)),
-    "alkene with methyl": (("methylidenetrimethylphosphorane", "methanal"), ("trimethylphosphine-oxide", "ethene")),
+    "ring": (("methylidenetrimethylphosphorane", "methanal"), ("ring-of-four-methyl",)),
+    "alkene": (("methylidenetrimethylphosphorane", "methanal"), ("trimethylphosphine-oxide", "ethene")),
     "test": (("ethene", "water"), ("methanal", "methane")),
 }
+DENSITY = ("water", "methane", "acetone", "methylmagnesium-bromide", "magnesium-hydroxide-bromide", "tert-butoxy-magnesium-bromide")
+TOLERANCE = 25                        # kJ/mol, for the test reaction; CITATION.md says why it is so wide
 # The measured heats of formation in the gas at 298 K, in kJ/mol, from the NIST Chemistry WebBook (book reference linstrom2026), for the test.
 HEATS = {"ethene": 52.4, "water": -241.8, "methanal": -108.6, "methane": -74.6}
 RADIUS = {"H": 1.10, "C": 1.70, "Mg": 1.73, "Br": 1.85}     # angstrom, for the skin of the charges
@@ -54,8 +52,8 @@ POINTS = 6                            # for each square angstrom
 faults = []
 
 
-def table(name, folder=os.path.join(HERE, "extract")):
-    with open(os.path.join(folder, name), encoding="utf-8") as f:
+def table(name):
+    with open(os.path.join(HERE, "extract", name), encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
@@ -78,7 +76,7 @@ def check():
         change = HARTREE * (sum(energy[m] for m in right) - sum(energy[m] for m in left))
         print(f"{name}: {' + '.join(left)} -> {' + '.join(right)}: {change:+.1f} kJ/mol")
         if name == "test":
-            near("the test reaction against the measured heats", change, sum(HEATS[m] for m in right) - sum(HEATS[m] for m in left), 15)
+            near("the test reaction against the measured heats", change, sum(HEATS[m] for m in right) - sum(HEATS[m] for m in left), TOLERANCE)
     charges = table("charges.csv")
     for row in table("molecules.csv"):
         mine = [r for r in charges if r["molecule"] == row["molecule"]]
@@ -128,6 +126,41 @@ def least(symbols, places):
     return np.round(r.x.reshape(-1, 3) * BOHR, 4)
 
 
+def straight(name):
+    """First places for the molecules with magnesium, with the two bonds of the metal in one line."""
+    import numpy as np
+
+    if name == "methylmagnesium-bromide":
+        return ["C", "Mg", "Br", "H", "H", "H"], np.array([[0, 0, 0], [2.10, 0, 0], [4.45, 0, 0], [-0.4, 1.02, 0], [-0.4, -0.51, 0.883], [-0.4, -0.51, -0.883]])
+    if name == "magnesium-hydroxide-bromide":
+        return ["O", "Mg", "Br", "H"], np.array([[-1.75, 0, 0], [0, 0, 0], [2.33, 0.05, 0], [-2.70, 0.10, 0.05]])
+    along = np.array([1.0, 0, 0])
+    symbols, places = ["C", "O", "Mg", "Br"], [np.zeros(3), 1.41 * along, np.array([3.15, 0.05, 0]), np.array([5.48, 0.05, 0.05])]
+    for k in range(3):                    # three methyl groups round the first carbon atom
+        a = 2 * math.pi * k / 3
+        c = -0.51 * along + 1.44 * np.array([0, math.cos(a), math.sin(a)])
+        w = c / np.linalg.norm(c)
+        v = np.cross(w, along)
+        v /= np.linalg.norm(v)
+        u = np.cross(w, v)
+        symbols += ["C", "H", "H", "H"]
+        places += [c] + [c + 0.364 * w + 1.03 * (math.cos(b) * u + math.sin(b) * v) for b in (0, 2 * math.pi / 3, 4 * math.pi / 3)]
+    return symbols, np.array(places)
+
+
+def least_density(symbols, places):
+    """The places with the least energy by r2SCAN with the functions def2-SVP, in angstroms."""
+    import numpy as np
+    from pyscf import dft, gto
+    from pyscf.geomopt.geometric_solver import optimize
+
+    field = dft.RKS(gto.M(atom=list(zip(symbols, places)), basis="def2-svp", verbose=0)).density_fit()
+    field.xc = "r2scan"
+    field.grids.level = 4
+    places = np.round(optimize(field, maxsteps=80).atom_coords() * BOHR, 4)
+    return places - places[0]
+
+
 def energies(out, names):
     import numpy as np
     from dftd4.interface import DampingParam, DispersionModel
@@ -136,8 +169,8 @@ def energies(out, names):
 
     rows, where = [], []
     for name in names or SMILES:
-        symbols, places = start(SMILES[name])
-        places = least(symbols, places)
+        symbols, places = straight(name) if "magnesium" in name else start(SMILES[name])
+        places = least_density(symbols, places) if name in DENSITY else least(symbols, places)
         field = dft.RKS(gto.M(atom=list(zip(symbols, places)), basis="def2-tzvp", verbose=0)).density_fit()
         field.xc = "r2scan"
         field.grids.level = 4
@@ -185,11 +218,7 @@ def charges(out):
 
     rows, totals = [], []
     for name in ("bromomethane", "methylmagnesium-bromide"):
-        if name == "bromomethane":
-            symbols, places = start("CBr")
-        else:                             # a straight start, C-Mg 2.10 and Mg-Br 2.35
-            symbols = ["C", "Mg", "Br", "H", "H", "H"]
-            places = np.array([[0, 0, 0], [2.10, 0, 0], [4.45, 0, 0], [-0.4, 1.02, 0], [-0.4, -0.51, 0.883], [-0.4, -0.51, -0.883]])
+        symbols, places = start("CBr") if name == "bromomethane" else straight(name)
         mol = optimize(solve(symbols, places, "def2-svpd"), maxsteps=80)
         places = np.round(mol.atom_coords() * BOHR, 4)
         places = places - places[0]

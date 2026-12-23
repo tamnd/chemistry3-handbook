@@ -46,7 +46,7 @@ Be careful here. The constant tells you how far a reaction goes, and it does not
 Two partners for one methyl reagent, water and acetone. The depths of the two valleys are calculated. The two passes are drawn without a number, and the only thing that we know about them is their order.
 :::
 
-@fig:gri-water-wins has a surprise. The way to the alcohol goes down as well, by @@DE-ACETONE@@ kJ/mol, and the way to methane by @@DE-WATER@@. Both are deep, so the depth cannot be the reason. The reason is the height of the pass. A proton on an oxygen atom sits outside and is easy to reach. It moves from one atom to another with hardly any hill. The carbon atom of C=O has two groups at its sides, and three atoms must change their places there. So the proton is faster [@wikipediagrignardreagent2026].
+@fig:gri-water-wins has a surprise. The way to the alcohol goes down as well, by about @@DE-ACETONE@@ kJ/mol, and the way to methane by about @@DE-WATER@@. Both are deep, so the depth cannot be the reason. The reason is the height of the pass. A proton on an oxygen atom sits outside and is easy to reach. It moves from one atom to another with hardly any hill. The carbon atom of C=O has two groups at its sides, and three atoms must change their places there. So the proton is faster [@wikipediagrignardreagent2026].
 
 This is the thought of @sec:hil-far-and-fast: far and fast are two questions. In this case the proton wins the second one.
 
