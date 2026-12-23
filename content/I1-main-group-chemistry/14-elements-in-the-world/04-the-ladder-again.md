@@ -47,7 +47,7 @@ When the elements of the main groups were found, from 1669 to 1962. The last mar
 
 The first name on @fig:cri-time-line is that of Hennig Brand in Hamburg, who found phosphorus in 1669. Then come crowded years. Four gases were found around 1770. In 1807 Humphry Davy set free both sodium and potassium, with a new tool, a current. In 1860 and 1861 Bunsen and Kirchhoff found two metals by the colour of their light. A new way of looking brings a handful of elements at once.
 
-Look at the names, too. Nearly all are men from a few countries in Europe. Polonium was found in 1898 by Marie and Pierre Curie. Francium, the last one found in nature, was found in 1939 by Marguerite Perey. She was a laboratory assistant then, and another person read her result to the Academy. In 1962 the same Academy took her in, the first woman in its history [@wikipediaperey2026].
+Look at the names, too. Nearly all are men from a few countries in Europe. Polonium was found in 1898 by Marie and Pierre Curie. Francium, the last one found in nature, was found in 1939 by Marguerite Perey. She was a laboratory assistant then, and another person read her result to the Academy. In 1962 the same Academy elected her, the first woman in its history [@wikipediaperey2026]. She became a corresponding member, not a full one.
 
 And there are people who are in no list. We do not know who carried the urine for Brand, or which miners brought the stones. Sulfur, tin and lead are not on the line at all, because people had worked with them for thousands of years, and nobody wrote down a name. A line of time shows who told the others. It does not show who knew.
 

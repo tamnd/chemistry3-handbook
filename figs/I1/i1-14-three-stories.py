@@ -65,7 +65,7 @@ def salt_food(c):
 
 
 @figure("i1-14-salt-two-sides", size=(FULL, 2.7), kind="story",
-        alt="In the middle a packet of salt with iodine. On the left a head with a swollen neck: too little iodine. On the right a blood vessel with a thick arrow of blood that pushes on the wall: too much salt.")
+        alt="In the middle a packet of salt with iodine. An arrow with the words helps against goes to the left, to a head with a swollen neck: too little iodine. An arrow with the words adds to goes to the right, to a blood vessel with a thick arrow of blood that pushes on the wall: too much salt.")
 def salt_sides(c):
     page(c, FULL, 2.7)
     box(c, 5.75, 1.2, 7.75, 4.7, "ink", "#EAF2FB", 1.2)
@@ -81,6 +81,7 @@ def salt_sides(c):
         c.circle((2.45 + 0.33 * s, 4.15), 0.06, color="ink", fill="ink")
     c.segment((2.2, 3.5), (2.7, 3.5), color="ink", width=1.0)
     c.arrow((5.5, 3.0), (3.7, 3.0), color=VIOLET, width=1.6)
+    label(c, 4.6, 3.35, "helps against", VIOLET, "center")
     text(c, 2.6, 6.2, "too little iodine")
     label(c, 2.6, 0.7, "the gland in the neck swells", RED, "center")
     # the vessel
@@ -92,6 +93,7 @@ def salt_sides(c):
         c.arrow((x, 3.4), (x, 4.05), color=RED, width=1.3)
         c.arrow((x, 2.9), (x, 2.25), color=RED, width=1.3)
     c.arrow((8.0, 3.0), (9.45, 3.0), color=VIOLET, width=1.6)
+    label(c, 8.72, 3.35, "adds to", VIOLET, "center")
     text(c, 11.3, 6.2, "too much salt")
     label(c, 11.3, 0.7, "the blood pushes harder on the wall", RED, "center")
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-14-three-views-fertilizer from figs/I1/i1-14-where-atoms-go.py, function views; fig:cri-three-views-fertilizer -->
-<metadata id="m3-figure">{"name": "i1-14-three-views-fertilizer", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "views", "labels": ["fig:cri-three-views-fertilizer"], "sha256": "b23743815abaa10fd0d911beaa8a2770bd266328e23ddfe0ffba344ab82d00e1", "kind": "three-views", "alt": "Three pictures side by side. What you see: white grains, one of them large. What the particles do: ammonium ions and dihydrogenphosphate ions stand in turn in a solid. What the symbols say: a nitrogen with four hydrogens and one positive charge, and a phosphorus with four oxygens, two of them with a hydrogen, and one negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-three-views-fertilizer", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "views", "labels": ["fig:cri-three-views-fertilizer"], "sha256": "4f82e2ee5f7277a9513e27a0ba43a9952101d42f0cd4ec95c03d2304d3296b67", "kind": "three-views", "alt": "Three pictures side by side. What you see: white grains, one of them large. What the particles do: ammonium ions and dihydrogenphosphate ions stand in turn in a solid. What the symbols say: a nitrogen with four hydrogens and one positive charge, and a phosphorus with four oxygens, two of them with a hydrogen, and one negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

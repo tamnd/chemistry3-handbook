@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure i1-14-viet-nam-on-the-map from figs/I1/i1-14-critical.py, function viet_nam; fig:cri-viet-nam -->
-<metadata id="m3-figure">{"name": "i1-14-viet-nam-on-the-map", "source": "figs/I1/i1-14-critical.py", "function": "viet_nam", "labels": ["fig:cri-viet-nam"], "sha256": "e0250dad1702f549b89ed1b9a5f11228e204f859481061d14f007b1ebe62a533", "kind": "graph", "alt": "Two bars for each of five materials, as a share of the world. Bauxite: 0.9 percent dug in 2024 and 10.7 percent of the reserves. Tin: 2.2 and 0.5. Phosphate rock: 1.1 and 0.04. Fluorspar: 1.2 and 5.0. Antimony: 0.3 and 2.7."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-viet-nam-on-the-map", "source": "figs/I1/i1-14-critical.py", "function": "viet_nam", "labels": ["fig:cri-viet-nam"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "graph", "alt": "Two bars for each of five materials, as a share of the world. Bauxite: 0.9 percent dug in 2024 and 10.7 percent of the reserves. Tin: 2.2 and 0.5. Phosphate rock: 1.1 and 0.04. Fluorspar: 1.2 and 5.0. Antimony: 0.3 and 2.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

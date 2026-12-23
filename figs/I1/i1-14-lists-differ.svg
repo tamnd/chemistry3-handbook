@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure i1-14-lists-differ from figs/I1/i1-14-critical.py, function lists; fig:cri-lists -->
-<metadata id="m3-figure">{"name": "i1-14-lists-differ", "source": "figs/I1/i1-14-critical.py", "function": "lists", "labels": ["fig:cri-lists"], "sha256": "e0250dad1702f549b89ed1b9a5f11228e204f859481061d14f007b1ebe62a533", "kind": "periodic-table", "alt": "Fifteen elements in a row and four lists below them. All four lists have Li, Mg, Al, Ga, Ge, Sb and Bi. Boron and helium are on the lists of the European Union and the United Kingdom only. Tin, indium and tellurium are not on that of the European Union. Beryllium and arsenic are not on that of the United Kingdom."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-lists-differ", "source": "figs/I1/i1-14-critical.py", "function": "lists", "labels": ["fig:cri-lists"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "periodic-table", "alt": "Fifteen elements in a row and four lists below them. All four lists have Li, Mg, Al, Ga, Ge, Sb and Bi. Boron and helium are on the lists of the European Union and the United Kingdom only. Tin, indium and tellurium are not on that of the European Union. Beryllium and arsenic are not on that of the United Kingdom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

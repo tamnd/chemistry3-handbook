@@ -41,7 +41,7 @@ Viet Nam made 1.5 million tonnes of alumina in 2024 from 4.2 million tonnes of b
 :::
 
 ::: figure fig:cri-problem-crust {fig=i1-14-problem-crust-graph width=0.95}
-For @exr:cri-zigzag. Fourteen neighbours by atomic number, and their grams in a tonne of rock. The axis goes in steps of ten. Data: [@parker1967].
+For @exr:cri-zigzag. Fourteen neighbours by atomic number, and their grams in a tonne of rock. The axis goes in steps of ten. There is no point at 61, for promethium has no atoms that last. Data: [@parker1967].
 :::
 
 ::: exercise exr:cri-million-cars {level=2 kind=estimation}

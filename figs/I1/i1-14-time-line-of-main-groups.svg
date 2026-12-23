@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-14-time-line-of-main-groups from figs/I1/i1-14-the-ladder-again.py, function time_line; fig:cri-time-line -->
-<metadata id="m3-figure">{"name": "i1-14-time-line-of-main-groups", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "time_line", "labels": ["fig:cri-time-line"], "sha256": "9e6811eeea9690e5a981df0582f9f8e7c073df316753a72754d74b136922dbe7", "kind": "graph", "alt": "A line of time from 1660 to 1970 in steps of ten years, with a pile of element symbols on each step. Phosphorus stands by itself at 1669. Piles stand at 1770 with O, N and Cl, at 1800 with Na, K, Mg, Ca, Sr, Ba and B, at 1860 with Cs, Rb, Tl, In and He, and at 1890 with seven gases and radioactive elements. Francium and astatine come around 1940. In 1962 comes the first compound of xenon."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-time-line-of-main-groups", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "time_line", "labels": ["fig:cri-time-line"], "sha256": "0eef9ff5f1b7ec18b4bdc867443aa5ddcd8e7f32aef60474fd4823ba6a03b154", "kind": "graph", "alt": "A line of time from 1660 to 1970 in steps of ten years, with a pile of element symbols on each step. Phosphorus stands by itself at 1669. Piles stand at 1770 with O, N and Cl, at 1800 with Na, K, Mg, Ca, Sr, Ba and B, at 1860 with Cs, Rb, Tl, In and He, and at 1890 with seven gases and radioactive elements. Francium and astatine come around 1940. In 1962 comes the first compound of xenon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

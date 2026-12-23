@@ -50,7 +50,7 @@ $$ H = \sum s^2. $$ {#eq:cri-concentration}
 If one country has everything, $H = 1$. If ten countries have the same, $H = 10 \times 0.1^2 = 0.1$. So $1/H$ says how many equal countries would give the same picture.
 
 ::: figure fig:cri-who-digs {fig=i1-14-who-digs-what width=1}
-The largest country and its share of the world for twelve elements in 2024, with the concentration $H$ beside it. For lithium, iodine and fluorine the United States keep their own number secret, so they are left out. Data: US Geological Survey, see the notes.
+The largest country and its share of the world for twelve elements in 2024, with the concentration $H$ beside it. For lithium and iodine the United States keep their own number back, to protect single companies. For fluorspar they have no number to give, and little was dug there. So the three shares are shares of the rest of the world. Data: US Geological Survey, see the notes.
 :::
 
 @fig:cri-who-digs has the shares. China makes 98 percent of the new gallium and 71 percent of the indium. For sulfur the largest country has 22 percent. If one country closes its border, the buyers of sulfur go elsewhere. For gallium there is no elsewhere. This is not only an idea: in December 2024 China ended its exports of gallium to the United States [@usgsgallium2025].
@@ -94,12 +94,12 @@ So the road for gallium has two parts. For a time new plants can take out what i
 ## Four governments, four lists {#sec:cri-four-lists}
 
 ::: figure fig:cri-lists {fig=i1-14-lists-differ width=1}
-Which of fifteen elements stand on four lists. A half circle: Australia has phosphorus and tin on a second list, for materials that are important and not in danger. Lists: [@wikipediacriticalraw2026; @ukvision2035].
+Which of fifteen elements stand on four lists, those of the years beside the names. A half circle: Australia has phosphorus and tin on a second list, for materials that are important and not in danger. Lists: [@wikipediacriticalraw2026; @ukvision2035].
 :::
 
-@fig:cri-lists puts four lists side by side. All four have lithium, aluminium, gallium, antimony and magnesium. The rest differs. Boron is on the list of the European Union and not on that of the United States, which dig much of it themselves and sell it [@usgsboron2025]. Tin was on the American list and not on the European one. Iodine, potassium and sulfur were on none of the four, although nothing can take their place.
+@fig:cri-lists puts four lists side by side. All four have lithium, aluminium, gallium, antimony and magnesium. The rest differs. Boron is on the European list of 2023. It was not on the American list of 2022, for the United States dig much of it themselves and sell it [@usgsboron2025]. With tin it was the other way round. Iodine, potassium and sulfur were on none of the four, although nothing can take their place.
 
-Do these governments disagree about chemistry? No. They answer for different factories, with different mines at home. Lists also change: in 2025 the United States added ten more names.
+Do these governments disagree about chemistry? No. They answer for different factories, with different mines at home. And the lists change. In November 2025 the United States printed a new one with ten more names [@doicritical2025]. Boron is on it now, and so are phosphate and potash, the salts that feed the fields. The atoms in the rock are the same as in 2022. What changed is how people judged the risk. So a sentence such as "boron is critical" needs a place and a year.
 
 ## What Viet Nam digs {#sec:cri-viet-nam}
 

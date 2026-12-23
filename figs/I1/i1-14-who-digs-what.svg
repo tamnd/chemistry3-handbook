@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure i1-14-who-digs-what from figs/I1/i1-14-critical.py, function who_digs; fig:cri-who-digs -->
-<metadata id="m3-figure">{"name": "i1-14-who-digs-what", "source": "figs/I1/i1-14-critical.py", "function": "who_digs", "labels": ["fig:cri-who-digs"], "sha256": "e0250dad1702f549b89ed1b9a5f11228e204f859481061d14f007b1ebe62a533", "kind": "graph", "alt": "Twelve bars, the share of the largest country in 2024: gallium China 98 percent, indium China 71, iodine Chile 67, fluorine China 62, aluminium China 60, antimony China 58, phosphorus China 46, helium United States 44, lithium Australia 37, potassium Canada 31, tin China 23, sulfur China 22. Beside each bar stands H, from 0.97 for gallium to 0.09 for sulfur."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-who-digs-what", "source": "figs/I1/i1-14-critical.py", "function": "who_digs", "labels": ["fig:cri-who-digs"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "graph", "alt": "Twelve bars, the share of the largest country in 2024: gallium China 98 percent, indium China 71, iodine Chile 67, fluorine China 62, aluminium China 60, antimony China 58, phosphorus China 46, helium United States 44, lithium Australia 37, potassium Canada 31, tin China 23, sulfur China 22. Beside each bar stands H, from 0.97 for gallium to 0.09 for sulfur."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

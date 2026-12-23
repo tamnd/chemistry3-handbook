@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure i1-14-map-of-the-volume from figs/I1/i1-14-the-ladder-again.py, function volume_map; fig:cri-map-of-volume -->
-<metadata id="m3-figure">{"name": "i1-14-map-of-the-volume", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "volume_map", "labels": ["fig:cri-map-of-volume"], "sha256": "9e6811eeea9690e5a981df0582f9f8e7c073df316753a72754d74b136922dbe7", "kind": "periodic-table", "alt": "Three cards with the squares of lithium, silicon and chlorine. Each card has a sentence about the atom, one about a substance and one about the world, each with its reason."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-map-of-the-volume", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "volume_map", "labels": ["fig:cri-map-of-volume"], "sha256": "0eef9ff5f1b7ec18b4bdc867443aa5ddcd8e7f32aef60474fd4823ba6a03b154", "kind": "periodic-table", "alt": "Three cards with the squares of lithium, silicon and chlorine. Each card has a sentence about the atom, one about a substance and one about the world, each with its reason."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

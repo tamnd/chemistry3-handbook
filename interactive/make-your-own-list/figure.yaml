@@ -48,7 +48,7 @@ say:
 # From a second program (Python). By hand for 1, 1, 1: gallium (9.688 + 10 + 6.667)/3 = 8.785.
 checks:
   - in: {few: 1, along: 1, hard: 1}
-    out: {top: 8.7849, sulfur: 2, aluminium: 11, say: gallium}
+    out: {top: 8.7848888889, sulfur: 2, aluminium: 11, say: gallium}
   - in: {few: 1, along: 0, hard: 0}
     out: {top: 9.688, sulfur: 12, aluminium: 6, say: gallium}
   - in: {few: 1, along: 1, hard: 3}
@@ -58,7 +58,7 @@ checks:
   - in: {few: 0, along: 0, hard: 0}
     out: {top: 0, sulfur: 1, aluminium: 1, say: none}
   - in: {few: 1, along: 0, hard: 3}
-    out: {top: 8.8112, sulfur: 4, aluminium: 11, say: iodine}
+    out: {top: 8.81125, sulfur: 4, aluminium: 11, say: iodine}
   - in: {few: 0, along: 1, hard: 1}
     out: {top: 10.0, sulfur: 1, aluminium: 11, say: sulfur}
   - in: {few: 0, along: 1, hard: 0}

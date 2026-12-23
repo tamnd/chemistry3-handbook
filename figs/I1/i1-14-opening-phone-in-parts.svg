@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure i1-14-opening-phone-in-parts from figs/I1/i1-14-the-ladder-again.py, function phone; fig:cri-opening -->
-<metadata id="m3-figure">{"name": "i1-14-opening-phone-in-parts", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "phone", "labels": ["fig:cri-opening"], "sha256": "9e6811eeea9690e5a981df0582f9f8e7c073df316753a72754d74b136922dbe7", "kind": "drawing", "alt": "Five parts of a phone side by side: the glass with Si, O and K, the layer of the display with In and Sn, the lamp behind it with Ga, the board with chips and radio with Si, As and Sn, and the battery with Li and C."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-opening-phone-in-parts", "source": "figs/I1/i1-14-the-ladder-again.py", "function": "phone", "labels": ["fig:cri-opening"], "sha256": "0eef9ff5f1b7ec18b4bdc867443aa5ddcd8e7f32aef60474fd4823ba6a03b154", "kind": "drawing", "alt": "Five parts of a phone side by side: the glass with Si, O and K, the layer of the display with In and Sn, the lamp behind it with Ga, the board with chips and radio with Si, As and Sn, and the battery with Li and C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

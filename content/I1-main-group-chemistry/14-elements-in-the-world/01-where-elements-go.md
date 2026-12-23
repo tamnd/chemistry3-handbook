@@ -19,7 +19,7 @@ This is why the question "where does it go?" always has an answer for an element
 Rock, water, air, living things: these are the places where an atom can be. @fig:cri-four-cycles has the ways of four elements between them.
 
 ::: figure fig:cri-four-cycles {fig=i1-14-four-cycles width=1}
-Four elements in one plan. A thick arrow is a way that much of the element takes. Follow one colour at a time, and look for the element that never goes up into the air.
+Four elements in one plan. A thick arrow is a way that much of the element takes. Follow one colour at a time, and look for the element that has no gas. Wind carries a little phosphorus as dust, and that small way is left out.
 :::
 
 *Nitrogen* has its largest store in the air, as $\ce{N2}$. Few living things can use it there, because the triple bond has to be opened first. Some bacteria do it, lightning does it, and since a hundred years factories do it. Other bacteria make $\ce{N2}$ again and close the circle.
@@ -83,7 +83,7 @@ What people move in one year, and beside it what nature moves. In millions of to
 | S | 58 | 12 | sulfur in the $\ce{SO2}$ of people in 2005, and of quiet volcanoes |
 | Cl | 170 | 254 | chloride in the salt that is dug, and in all rivers |
 
-For nitrogen, people now do as much as lightning and all bacteria of land and sea together [@fowler2013]. For phosphorus there is no honest natural partner for the mines. We put the rivers beside it, and a model says that they carry twice as much today as in 1900 [@beusen2016]. The pair of sulfur is an old one: the world sent out 131 million tonnes of $\ce{SO2}$ in 1980 and 116 in 2005 [@smithso22011]. In this case the flow went down, because filters were built. Volcanoes that erupt are left out.
+For nitrogen, people now do as much as lightning and all bacteria of land and sea together [@fowler2013]. The bacteria that live with sown beans and other crops count here on the side of the people. For phosphorus there is no honest natural partner for the mines. We put the rivers beside it, and a model says that they carry twice as much today as in 1900 [@beusen2016]. The pair of sulfur is an old one: the world sent out 131 million tonnes of $\ce{SO2}$ in 1980 and 116 in 2005 [@smithso22011]. In this case the flow went down, because filters were built. Volcanoes that erupt are left out.
 
 The table does not say that a large flow is bad. It says where to look. The nitrogen feeds people, as you will see in @sec:cri-fertilizer, and a part of it ends in lakes. The salt of an icy road ends in a small river, and fish live there that need fresh water.
 

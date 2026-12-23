@@ -15,7 +15,7 @@ The book references are in `refs/`: `usgs2025` for aluminium, and `usgsantimony2
 ## What to know before you use it
 
 - All numbers for 2024 are estimates. The sheets were printed in January 2025, before the year was counted.
-- The sheets for lithium, iodine and fluorspar leave the United States out, to protect the numbers of single companies. The shares are then shares of the rest.
+- The sheets for lithium, iodine and fluorspar leave the United States out. For lithium and iodine the number is withheld (W), to protect single companies. For fluorspar it is not available (NA), and little was produced. The shares are then shares of the rest.
 - The sheet for helium has two rows for the United States, 68 from natural gas and 13 from a store. They are added here.
 - The totals are rounded. The rows of antimony add up to 4 percent more than the printed total, and the rows of the others agree with it within 3 percent.
 - "Other countries" is one row in the sheet. For the sum of squares it counts as nothing, so the true sum is a little higher.

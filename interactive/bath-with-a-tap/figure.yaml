@@ -48,4 +48,4 @@ checks:
   - in: {tap: 3, drain: 0.5}
     out: {litres: 60.0, stay: 20.0, say: narrow}
   - in: {tap: 3, drain: 1.5}
-    out: {litres: 20.0, stay: 6.6667, say: wide}
+    out: {litres: 20.0, stay: 6.6666666667, say: wide}

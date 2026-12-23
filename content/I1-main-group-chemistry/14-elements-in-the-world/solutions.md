@@ -12,14 +12,14 @@ title: Solutions
 :::
 
 ::: answer chk:what-makes-an-element-critical
-1. Place C, far to the right and at a middle height. For some uses there is a replacement, and for others the sheet names none. You need the share of Turkey, and the sheets give no total for the world. You would also ask if boron comes along with something else. It does not, for it has mines of its own.
+1. Place C, at a middle height and left of the middle. For some uses there is a replacement, and for others the sheet names none. Boron has mines of its own, so it gets nothing for coming along. That is half of the axis to the right, and even one single country could bring boron only to 5. How far it stands from zero depends on the share of Turkey, and the sheets give no total for the world.
 2. $H = 0.25 + 0.09 + 0.04 = 0.38$, and $1/H = 2.6$ equal countries.
 3. Indium comes along with zinc. Nobody digs more zinc ore for a few grams of indium. More indium can come only from plants that catch what is now lost.
 4. For whom, when, and by which measures.
 :::
 
 ::: answer chk:salt-fertilizer-battery
-1. A seller may print the one with the steep line, to show a market that grows, and so may somebody who is afraid for the lakes. For both the gentle line is the one that sells less. A fair graph has an axis from zero, even steps of years, the unit and the source, and it says that there are only three points.
+1. The steep line makes the change look large. A seller of fertilizer may print it to show a market that grows, and somebody who is afraid for the lakes may print it as a warning. The gentle line makes the same change look small. Somebody who wants no new rule may print that one. A fair graph has an axis from zero, even steps of years, the unit and the source, and it says that there are only three points.
 2. Number: none. Source: none. Both are nearly all $\ce{NaCl}$. If the speaker means the traces of other salts or the missing iodine, let him say how much.
 3. $1/1.03^{30} = 0.41$.
 4. No. People found more, or more of what they knew began to pay, and the use changed. The Earth was the same.

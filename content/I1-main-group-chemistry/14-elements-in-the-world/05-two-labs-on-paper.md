@@ -76,6 +76,6 @@ Two orders of the same twelve elements. Left, list A with three measures. Right,
 
 **List B.** Ga 8.2, I 7.6, P 6.2, K 5.9, S 5.5, He 5.0, In 4.3, F 3.8, Li 2.8, Sb 1.9, Al 1.9, Sn 0.7.
 
-Gallium is first in both, and tin is last in both. Sulfur falls from the second place to the fifth, because it lives from coming along. Phosphorus climbs from the sixth place to the third. Between these ends you can move an element by two or three places without telling a lie.
+Gallium is first in both, and tin is last in both. Sulfur falls from the second place to the fifth, because it lives from coming along. Phosphorus and potassium climb most, each by three places: from the sixth to the third, and from the seventh to the fourth. Between these ends you can move an element by two or three places without telling a lie.
 
 The table leaves out a long list: the price, the stocks, how long a new mine takes, who quarrels with whom, and what the digging does to the people who live there. A mark from 0 to 10 looks more exact than it is. Read the first four and the last four, and leave the middle open.

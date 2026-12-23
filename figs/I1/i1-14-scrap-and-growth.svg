@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure i1-14-scrap-and-growth from figs/I1/i1-14-three-stories.py, function scrap; fig:cri-scrap -->
-<metadata id="m3-figure">{"name": "i1-14-scrap-and-growth", "source": "figs/I1/i1-14-three-stories.py", "function": "scrap", "labels": ["fig:cri-scrap"], "sha256": "e8376fd1e8da773c3aec8fb83239fa5fe3dafef485db103927e30929b669f594", "kind": "graph", "alt": "Four curves that fall from 100 percent. For a can of ten weeks the curve stays near 100. For a car of 15 years it is 64 percent at 3 percent of growth. For a thing of 30 years it falls faster, and for a house of 50 years it is 23 percent there."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-scrap-and-growth", "source": "figs/I1/i1-14-three-stories.py", "function": "scrap", "labels": ["fig:cri-scrap"], "sha256": "729aa864a7c77f44b73708a59bde2e4fd5122db653da82ebf0f9aa7c2cb05a38", "kind": "graph", "alt": "Four curves that fall from 100 percent. For a can of ten weeks the curve stays near 100. For a car of 15 years it is 64 percent at 3 percent of growth. For a thing of 30 years it falls faster, and for a house of 50 years it is 23 percent there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

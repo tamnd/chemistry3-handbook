@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.74pt" height="198.07pt" viewBox="0 0 351.74 198.07">
 <!-- figure i1-14-can-again from figs/I1/i1-14-three-stories.py, function can; fig:cri-can -->
-<metadata id="m3-figure">{"name": "i1-14-can-again", "source": "figs/I1/i1-14-three-stories.py", "function": "can", "labels": ["fig:cri-can"], "sha256": "e8376fd1e8da773c3aec8fb83239fa5fe3dafef485db103927e30929b669f594", "kind": "drawing", "alt": "Left: a circle of four steps, can, collect, melt and sheet, with an arrow that leaves it: one of ten is lost in each round. Right: eleven bars that fall from 100 at the start to 35 after ten rounds."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-can-again", "source": "figs/I1/i1-14-three-stories.py", "function": "can", "labels": ["fig:cri-can"], "sha256": "729aa864a7c77f44b73708a59bde2e4fd5122db653da82ebf0f9aa7c2cb05a38", "kind": "drawing", "alt": "Left: a circle of four steps, can, collect, melt and sheet, with an arrow that leaves it: one of ten is lost in each round. Right: eleven bars that fall from 100 at the start to 35 after ten rounds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

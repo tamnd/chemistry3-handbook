@@ -125,12 +125,12 @@ def time_line(c):
 
 CARDS = (("Na", BLUE, (("It has one outer", "electron."), ("Its salt is made of", "molecules NaCl."), ("Rivers carry its ion", "to the sea."))),
          ("P", VIOLET, (("It has room for more", "than four neighbours."), (r"In $\mathrm{H_3PO_4}$ all three H", "stand on oxygens."), ("It comes back from the", "sea through the air."))),
-         ("Ga", BROWN, (("Its atom has three", "outer electrons."), ("Its nitride GaN gives", "blue light."), ("It has mines", "of its own."))))
+         ("Ga", BROWN, (("Its atom has three", "outer electrons."), ("Blue lamps are built", "on its nitride, GaN."), ("It has mines", "of its own."))))
 
 
 @figure("i1-14-check-three-true-things", size=(5.03, 2.6), kind="drawing",
         alt="Three cards. Sodium: one outer electron; its salt is made of molecules NaCl; rivers carry its ion to the sea. Phosphorus: room for more than four neighbours; three hydrogens stand on oxygens in H3PO4; "
-            "it comes back from the sea through the air. Gallium: three outer electrons; its nitride GaN gives blue light; it has mines of its own.")
+            "it comes back from the sea through the air. Gallium: three outer electrons; blue lamps are built on its nitride, GaN; it has mines of its own.")
 def three_cards(c):
     page(c, 5.03, 2.6)
     for i, (s, col, said) in enumerate(CARDS):

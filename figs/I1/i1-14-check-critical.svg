@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.93pt" height="197.28pt" viewBox="0 0 313.93 197.28">
 <!-- figure i1-14-check-critical from figs/I1/i1-14-critical.py, function check; fig:cri-check-boron -->
-<metadata id="m3-figure">{"name": "i1-14-check-critical", "source": "figs/I1/i1-14-critical.py", "function": "check", "labels": ["fig:cri-check-boron"], "sha256": "e0250dad1702f549b89ed1b9a5f11228e204f859481061d14f007b1ebe62a533", "kind": "graph", "alt": "An empty map with two axes. To the right the supply fails more easily, upward it is harder to replace. Place A is at the bottom left, B at the bottom right, C to the right at middle height and D at the top left."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-check-critical", "source": "figs/I1/i1-14-critical.py", "function": "check", "labels": ["fig:cri-check-boron"], "sha256": "dd66849f247f536a883dfade426026004c16a0c00ef4ec355d3224b2b0b99747", "kind": "graph", "alt": "An empty map with two axes. To the right the supply fails more easily, upward it is harder to replace. Place A is at the bottom left, B at the bottom right, C to the right at middle height and D at the top left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,7 +84,7 @@
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.93 L 1.68 0 L 0.83 -0.94 Z M 3.4 0 " transform="matrix(0, -0.996, -0.996, 0, 35.369, 24.492)"/>
 <path fill="#dde4f9" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 83.28 -145.47 C 83.28 -139.81 78.69 -135.21 73.02 -135.21 C 67.35 -135.21 62.76 -139.81 62.76 -145.47 C 62.76 -151.14 67.35 -155.74 73.02 -155.74 C 78.69 -155.74 83.28 -151.14 83.28 -145.47 Z M 83.28 -145.47 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
 <path fill="#dde4f9" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 258.55 -148.28 C 258.55 -142.62 253.96 -138.02 248.29 -138.02 C 242.62 -138.02 238.03 -142.62 238.03 -148.28 C 238.03 -153.95 242.62 -158.55 248.29 -158.55 C 253.96 -158.55 258.55 -153.95 258.55 -148.28 Z M 258.55 -148.28 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
-<path fill="#dde4f9" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 222.98 -92.07 C 222.98 -86.4 218.38 -81.81 212.71 -81.81 C 207.05 -81.81 202.45 -86.4 202.45 -92.07 C 202.45 -97.74 207.05 -102.33 212.71 -102.33 C 218.38 -102.33 222.98 -97.74 222.98 -92.07 Z M 222.98 -92.07 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
+<path fill="#dde4f9" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 134.08 -92.07 C 134.08 -86.4 129.49 -81.81 123.82 -81.81 C 118.15 -81.81 113.56 -86.4 113.56 -92.07 C 113.56 -97.74 118.15 -102.33 123.82 -102.33 C 129.49 -102.33 134.08 -97.74 134.08 -92.07 Z M 134.08 -92.07 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
 <path fill="#dde4f9" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 90.91 -41.5 C 90.91 -35.83 86.31 -31.24 80.65 -31.24 C 74.98 -31.24 70.38 -35.83 70.38 -41.5 C 70.38 -47.17 74.98 -51.76 80.65 -51.76 C 86.31 -51.76 90.91 -47.17 90.91 -41.5 Z M 90.91 -41.5 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40 -166.62 L 40 -163.65 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 166.99 -166.62 L 166.99 -163.65 " transform="matrix(0.996, 0, 0, -0.996, -4.483, 2.55)"/>
@@ -119,7 +119,7 @@
 <use xlink:href="#glyph-1-1" x="240.277" y="153.175"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-2" x="204.572" y="97.181"/>
+<use xlink:href="#glyph-1-2" x="116" y="97.181"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-3" x="72.739" y="46.78"/>

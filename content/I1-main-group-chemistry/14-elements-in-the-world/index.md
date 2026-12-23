@@ -12,7 +12,7 @@ Nearly all of these come from the main groups. You have met them in thirteen cha
 
 So here is the question of the chapter. *Which of these elements could stop the phone if one country closed one mine?* Many people would point at the element with the least of it in the ground. That is a sensible guess, and it is mostly wrong.
 
-If your own battery gets hot or swells, stop using it and tell an adult. The adult puts it where nothing near it can burn and asks the shop or the waste office where to take it. It does not go into the household bin [@epabattery2026; @epabatteryfaq2026]. If it smokes or burns, get away from it and call the fire service, in Vietnam 114.
+If your own battery gets hot or swells, stop using it, do not charge it, and tell an adult. The adult puts it where nothing near it can burn and asks the shop or the waste office where to take it. It does not go into the household bin [@epabattery2026; @epabatteryfaq2026]. If it smokes or burns, get away from it and call the fire service. In Vietnam this is 114. The country is joining its emergency numbers into one, 113 [@vietnam1132026].
 
 ## Goals
 

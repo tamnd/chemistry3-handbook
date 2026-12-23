@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-14-balance-of-a-claim from figs/I1/i1-14-three-stories.py, function balance; fig:cri-balance -->
-<metadata id="m3-figure">{"name": "i1-14-balance-of-a-claim", "source": "figs/I1/i1-14-three-stories.py", "function": "balance", "labels": ["fig:cri-balance"], "sha256": "e8376fd1e8da773c3aec8fb83239fa5fe3dafef485db103927e30929b669f594", "kind": "drawing", "alt": "A sheet with five lines. Claim: without fertilizer we would starve. Number: almost half of all people. Source: an estimate in a paper of 2013. Doubt: nobody can try it, and people could eat other things. Who gains, who pays: people who eat gain, and people who fish where the river ends pay."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-balance-of-a-claim", "source": "figs/I1/i1-14-three-stories.py", "function": "balance", "labels": ["fig:cri-balance"], "sha256": "729aa864a7c77f44b73708a59bde2e4fd5122db653da82ebf0f9aa7c2cb05a38", "kind": "drawing", "alt": "A sheet with five lines. Claim: without fertilizer we would starve. Number: almost half of all people. Source: an estimate in a paper of 2013. Doubt: nobody can try it, and people could eat other things. Who gains, who pays: people who eat gain, and people who fish where the river ends pay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

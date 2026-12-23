@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.54pt" height="162.07pt" viewBox="0 0 367.54 162.07">
 <!-- figure i1-14-stores-and-flows from figs/I1/i1-14-where-atoms-go.py, function stores; fig:cri-stores -->
-<metadata id="m3-figure">{"name": "i1-14-stores-and-flows", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "stores", "labels": ["fig:cri-stores"], "sha256": "b23743815abaa10fd0d911beaa8a2770bd266328e23ddfe0ffba344ab82d00e1", "kind": "graph", "alt": "One line of time from ten thousand to one billion years, in steps of ten. Water in the sea 42,000 years, nitrogen in the air 9 million, sulfate in the sea 10 million, chloride in the sea 100 million years."}</metadata>
+<metadata id="m3-figure">{"name": "i1-14-stores-and-flows", "source": "figs/I1/i1-14-where-atoms-go.py", "function": "stores", "labels": ["fig:cri-stores"], "sha256": "4f82e2ee5f7277a9513e27a0ba43a9952101d42f0cd4ec95c03d2304d3296b67", "kind": "graph", "alt": "One line of time from ten thousand to one billion years, in steps of ten. Water in the sea 42,000 years, nitrogen in the air 9 million, sulfate in the sea 10 million, chloride in the sea 100 million years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

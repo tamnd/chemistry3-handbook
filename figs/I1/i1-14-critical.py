@@ -181,7 +181,7 @@ def check(c):
     page(c, 4.5, 2.8)
     f = frame(c, (0, 10), (0, 10), (1.2, 1.0, 10.6, 6.2))
     f.axes("", "", xticks=[0, 5, 10], yticks=[0, 5, 10])
-    for s, x, y in (("A", 1.3, 1.4), ("B", 8.2, 1.2), ("C", 6.8, 5.2), ("D", 1.6, 8.8)):
+    for s, x, y in (("A", 1.3, 1.4), ("B", 8.2, 1.2), ("C", 3.3, 5.2), ("D", 1.6, 8.8)):
         p = f(x, y)
         c.circle(tuple(p), 0.38, color=BLUE, fill=tint(BLUE, 0.85), width=1.1)
         text(c, p[0], p[1], s, BLUE)

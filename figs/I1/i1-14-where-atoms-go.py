@@ -36,8 +36,8 @@ def views(c):
 
 # ------------------------------------------------------------------------------------------------ four ways round
 @figure("i1-14-four-cycles", size=(FULL, 3.4), kind="drawing",
-        alt="A plan with four places: air, living things, water and rock. Nitrogen goes between air and living things in both ways, and to the water. Sulfur goes from rock to the air and down with the rain into the water. "
-            "Chlorine goes from rock to water and back. Phosphorus goes from rock to living things and to the water, and back to the rock, and never into the air.")
+        alt="A plan with four places: air, living things, water and rock. Nitrogen goes between air and living things in both ways, and to the water. Sulfur goes from rock to the air and down with the rain into the water, and also from the rock straight into the water. "
+            "Chlorine goes from rock to water and back. Phosphorus goes from rock to living things and to the water, and back to the rock. It has no gas, and only a little of it flies as dust.")
 def cycles(c):
     page(c, FULL, 3.4)
     place = {"air": (3.0, 7.05, 10.4, 8.3, "#EEF5FD", "air"), "life": (0.3, 3.7, 4.1, 5.1, "#EDF7EE", "living things and soil"),
@@ -55,12 +55,13 @@ def cycles(c):
     way((5.4, 1.8), (6.2, 7.0), "S", 2.2)
     way((7.6, 7.0), (9.75, 5.15), "S", 2.2)
     way((11.1, 3.65), (9.5, 1.8), "S", 1.6)
+    way((6.6, 1.8), (9.15, 3.85), "S", 1.4)
     way((7.6, 1.8), (9.5, 3.65), "Cl", 2.8)
     way((12.3, 3.65), (10.4, 1.4), "Cl", 1.2)
-    for x, y, s in ((1.9, 6.3, "N"), (4.8, 5.0, "N"), (7.5, 3.8, "P"), (2.1, 2.5, "P"), (5.2, 3.2, "S"), (9.15, 6.25, "S"), (7.75, 2.75, "Cl"), (12.0, 2.5, "Cl")):
+    for x, y, s in ((1.9, 6.3, "N"), (4.8, 5.0, "N"), (7.5, 3.8, "P"), (2.1, 2.5, "P"), (5.2, 3.2, "S"), (9.15, 6.25, "S"), (7.05, 2.75, "S"), (8.5, 2.12, "Cl"), (12.0, 2.5, "Cl")):
         text(c, x, y, rf"\textbf{{{s}}}", HUE[s])
-    label(c, 0.2, 1.25, "no P goes", VIOLET)
-    label(c, 0.2, 0.85, "into the air", VIOLET)
+    label(c, 0.2, 1.25, "P has no gas,", VIOLET)
+    label(c, 0.2, 0.85, "only a little dust", VIOLET)
 
 
 @figure("i1-14-phosphorus-one-way", size=(5.03, 2.75), kind="drawing",
