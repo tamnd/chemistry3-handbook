@@ -1,0 +1,13 @@
+key: lindemann1922
+type: article
+authors: [Frederick Alexander Lindemann, Svante Arrhenius, Irving Langmuir, N. R. Dhar, Jean Perrin, W. C. McCullagh Lewis]
+title: "Discussion on the radiation theory of chemical action"
+journal: "Transactions of the Faraday Society"
+volume: 17
+year: 1922
+pages: 598-606
+doi: 10.1039/tf9221700598
+open: false
+note: "The record of a discussion, with the thought that a molecule waits between the hit and the reaction. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/09: "Named as the place where the wait between hit and reaction was put forward."
