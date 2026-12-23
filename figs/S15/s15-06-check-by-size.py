@@ -9,11 +9,12 @@ assert f"{M['NaHCO3']:.0f}" == "84" and f"{M['CO2']:.0f}" == "44"
 
 
 @figure("s15-06-check-by-size", size=(FULL, 1.7), kind="drawing",
-        alt="Left one unit of NaHCO3, a sodium ion beside a hydrogencarbonate ion, with a bar of 84 u. Right one molecule of CO2 with a bar of 44 u, a little more than half as long.")
+        alt="Left one unit of NaHCO3, a sodium ion with the sign plus beside a hydrogencarbonate ion with the sign minus, with a bar of 84 u. Right one molecule of CO2 with a bar of 44 u, a little more than half as long.")
 def f(c):
     page(c, FULL, 1.7)
     mol(c, 1.6, 2.5, "Na+", 0.42, show="symbol")
     mol(c, 3.4, 2.5, "HCO3-", 0.42)
+    c.label((4.45, 3.15), "-", pos="center", size="large")
     mol(c, 10.2, 2.5, "CO2", 0.42)
     write(c, 2.9, 3.85, fm("NaHCO3"), "large")
     write(c, 10.2, 3.85, fm("CO2"), "large")

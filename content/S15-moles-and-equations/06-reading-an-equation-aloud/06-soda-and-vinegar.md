@@ -104,5 +104,5 @@ These are the causes that we expect, because nobody has sent us a result yet.
 ## Change one thing
 
 - Work out first: how much gas comes from 2.5 g of soda in 100 mL of vinegar? Do it on another day.
-- What happens if you double the soda and leave the vinegar? Write down a guess. Chapter 7 has the answer.
+- This one is for paper only, because 5 g is the most for this lab. What would happen with twice the soda in the same vinegar? Write down a guess. Chapter 7 has the answer.
 - Baking powder is not baking soda. The packet names more substances. Would 5.0 g of it give more gas or less? Read the packet and give a reason. This one is for paper.
