@@ -20,7 +20,7 @@ How high does B get? At the top $k_1[\mathrm{A}] = k_2[\mathrm{B}]$ holds, by @e
 
 ::: example ex:req-table (The top for four ratios)
 *Find the top of B for $r = 10$.* Multiply @eq:req-tmax by $k_1$, and write $r\,k_1$ for $k_2$. Then only the ratio is left:
-$$ k_1\,t_\mathrm{max} = \frac{\ln r}{r - 1} = \frac{\ln 10}{9} = 0.256. $$ {#eq:req-tmax-ratio}
+$$ k_1\,t_\mathrm{max} = \frac{\ln r}{r - 1} = \frac{\ln 10}{9} = \qty{0.256}{}. $$ {#eq:req-tmax-ratio}
 A has fallen to $\mathrm{e}^{-0.256} = 0.774$ of the start. B is a tenth of this, 0.0774. The same work for the other ratios:
 
 | $k_2/k_1$ | $k_1\,t_\mathrm{max}$ | A at the top | Highest B |

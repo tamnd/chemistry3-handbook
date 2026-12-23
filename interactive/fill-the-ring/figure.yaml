@@ -1,0 +1,69 @@
+# Q1, chapter 12. The reader puts electrons into the levels of a ring with 3 to 8 atoms, and sees the sum of x beside it. The still picture is
+# figs/Q1/q1-12-fill-the-ring.py with all six rings.
+inputs:
+  - key: n
+    label: {en: "Atoms of the ring", vi: "Số nguyên tử của vòng"}
+    min: 3
+    max: 8
+    step: 1
+    start: 6
+  - key: e
+    label: {en: "Electrons", vi: "Số electron"}
+    min: 0
+    max: 16
+    step: 1
+    start: 6
+readout:
+  - key: sum
+    label: {en: "Sum of <var>x</var>", vi: "Tổng của <var>x</var>"}
+    digits: 3
+  - key: alone
+    label: {en: "Electrons without a partner", vi: "Số electron độc thân"}
+    digits: 0
+say:
+  none:
+    en: "The ring is empty. Put in the first electron."
+    vi: "Vòng còn trống. Hãy cho electron đầu tiên vào."
+  one:
+    en: "One electron has no partner yet."
+    vi: "Còn một electron chưa có bạn cặp."
+  pair:
+    en: "Two electrons sit in a pair of equal levels, one in each. This is the unlucky number 4<var>n</var>."
+    vi: "Hai electron nằm trong một cặp mức bằng nhau, mỗi mức một electron. Đây là con số không may 4<var>n</var>."
+  closed:
+    en: "Each level that has electrons is full. This is a number of the form 4<var>n</var> + 2."
+    vi: "Mọi mức có electron đều đã đầy. Đây là một số có dạng 4<var>n</var> + 2."
+  brim:
+    en: "All levels are full. What the lower ones gain, the upper ones lose, and the sum is zero."
+    vi: "Tất cả các mức đều đầy. Các mức dưới được bao nhiêu thì các mức trên mất bấy nhiêu, và tổng bằng không."
+  over:
+    en: "So many electrons do not fit into this ring. The picture shows it full."
+    vi: "Vòng này không chứa được ngần ấy electron. Hình vẽ cho thấy vòng đã đầy."
+# From the functions of the figure programs in Python (figs/Q1/_q1_12.py).
+checks:
+  - in: {n: 6, e: 6}
+    out: {sum: 8, alone: 0, say: closed}
+  - in: {n: 6, e: 0}
+    out: {sum: 0, alone: 0, say: none}
+  - in: {n: 4, e: 4}
+    out: {sum: 4, alone: 2, say: pair}
+  - in: {n: 5, e: 6}
+    out: {sum: 6.472135955, alone: 0, say: closed}
+  - in: {n: 7, e: 6}
+    out: {sum: 8.98791841487, alone: 0, say: closed}
+  - in: {n: 8, e: 8}
+    out: {sum: 9.656854249492, alone: 2, say: pair}
+  - in: {n: 8, e: 10}
+    out: {sum: 9.656854249492, alone: 0, say: closed}
+  - in: {n: 8, e: 9}
+    out: {sum: 9.656854249492, alone: 1, say: one}
+  - in: {n: 3, e: 2}
+    out: {sum: 4, alone: 0, say: closed}
+  - in: {n: 3, e: 6}
+    out: {sum: 0, alone: 0, say: brim}
+  - in: {n: 3, e: 4}
+    out: {sum: 2, alone: 2, say: pair}
+  - in: {n: 4, e: 16}
+    out: {sum: 0, alone: 0, say: over}
+  - in: {n: 7, e: 11}
+    out: {sum: 5.405813207415, alone: 1, say: one}

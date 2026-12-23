@@ -1,0 +1,44 @@
+# Q1, chapter 12. A polygon with 3 to 12 corners stands on one corner in a circle of radius 2. The heights of its corners are the levels of the
+# ring. The still picture is figs/Q1/q1-12-turn-the-polygon.py with 4, 5 and 7 corners.
+inputs:
+  - key: n
+    label: {en: "Corners of the ring", vi: "Số đỉnh của vòng"}
+    min: 3
+    max: 12
+    step: 1
+    start: 6
+readout:
+  - key: top
+    label: {en: "<var>x</var> of the highest level", vi: "<var>x</var> của mức cao nhất"}
+    digits: 3
+  - key: zeros
+    label: {en: "Levels exactly at α", vi: "Số mức nằm đúng ở α"}
+    digits: 0
+say:
+  odd:
+    en: "An odd ring has no corner at the top. Its highest level is a pair."
+    vi: "Vòng có số đỉnh lẻ không có đỉnh ở trên cùng. Mức cao nhất của nó là một cặp."
+  even:
+    en: "A corner at the bottom and one at the top. All other levels are pairs, and none lies at α."
+    vi: "Có một đỉnh ở dưới cùng và một đỉnh ở trên cùng. Các mức khác đều đi thành cặp, và không mức nào nằm ở α."
+  zeros:
+    en: "Two corners lie at the height of the centre. So one pair of levels sits exactly at α."
+    vi: "Có hai đỉnh nằm ngang với tâm. Vì vậy có một cặp mức nằm đúng ở α."
+# From the functions of the figure programs in Python (figs/Q1/_q1_12.py).
+checks:
+  - in: {n: 3}
+    out: {top: -1, zeros: 0, say: odd}
+  - in: {n: 4}
+    out: {top: -2, zeros: 2, say: zeros}
+  - in: {n: 5}
+    out: {top: -1.61803398875, zeros: 0, say: odd}
+  - in: {n: 6}
+    out: {top: -2, zeros: 0, say: even}
+  - in: {n: 7}
+    out: {top: -1.801937735805, zeros: 0, say: odd}
+  - in: {n: 8}
+    out: {top: -2, zeros: 2, say: zeros}
+  - in: {n: 11}
+    out: {top: -1.918985947229, zeros: 0, say: odd}
+  - in: {n: 12}
+    out: {top: -2, zeros: 2, say: zeros}

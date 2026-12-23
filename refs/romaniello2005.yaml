@@ -1,0 +1,16 @@
+key: romaniello2005
+type: article
+authors: [Pina Romaniello, Paul L. de Boeij]
+title: "The role of relativity in the optical response of gold within the time-dependent current-density-functional theory"
+journal: The Journal of Chemical Physics
+number: 16
+volume: 122
+year: 2005
+pages: "164303"
+doi: 10.1063/1.1884985
+url: https://pure.rug.nl/ws/files/6686032/2005JChemPhysRomaniello.pdf
+accessed: 2026-12-23
+open: true
+note: "The text was read in the copy of the University of Groningen."
+uses:
+  I1/13: "Where gold begins to take light, calculated with and without relativity."
