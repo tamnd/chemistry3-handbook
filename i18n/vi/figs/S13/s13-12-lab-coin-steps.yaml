@@ -1,0 +1,6 @@
+"$\\text{Coins left}$": "$\\text{Số đồng xu còn lại}$"
+"Throws": "Số lần tung"
+"expected": "mong đợi"
+"one run": "một lượt"
+"mean of four runs": "trung bình bốn lượt"
+"A graph of the coins left against the number of throws, from 0 to 5. A line of dashes goes down in steps: 20, 10, 5, 2.5, 1.25, 0.625. A full line is one run of a program and lies above it for the first four throws. Dots show the mean of four runs, close to the line of dashes.": "Một đồ thị của số đồng xu còn lại theo số lần tung, từ 0 đến 5. Một nét đứt đi xuống theo bậc: 20; 10; 5; 2,5; 1,25; 0,625. Một nét liền là một lượt của một chương trình và nằm phía trên trong bốn lần tung đầu. Các chấm là trung bình của bốn lượt, nằm gần nét đứt."

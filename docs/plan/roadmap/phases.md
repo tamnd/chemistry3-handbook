@@ -66,12 +66,12 @@ Total: 8 volumes, 5,644 pages.
 | 5 | B1 Biochemistry | 500 | 51 | O1, P2 |
 | 6 | A2 Structure Determination by Spectroscopy | 440 | 50 | O1 |
 | 7 | F5 Programming and Data for Chemists | 380 | 35 | F1, F3 |
-| 8 | A1 Quantitative Analysis | 440 | 34 | P2, F2, F3 |
+| 8 | A1 Quantitative Analysis | 734 | 34 | P2, F2, F3 |
 | 9 | T1 Chemical Engineering Principles | 420 | 22 | P2, F1 |
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 400 | 2 | S20, S21 |
 
-Total: 11 volumes, 5,144 pages.
+Total: 11 volumes, 5,438 pages.
 
 ### Phase 5: year 3
 

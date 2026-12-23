@@ -1,0 +1,45 @@
+title: "Hello, Water"
+budget: 44
+concepts: [token, parser]
+figures:
+  - f5-01-opening-strip
+  - f5-01-three-views-lime
+  - f5-01-what-you-see
+  - f5-01-five-lines
+  - f5-01-from-text-to-run
+  - f5-01-change-one-number
+  - f5-01-box-with-a-name
+  - f5-01-check-what-prints
+  - f5-01-kinds-of-characters
+  - f5-01-cut-the-formula
+  - f5-01-co-and-co
+  - f5-01-loop-as-a-round
+  - f5-01-number-from-digits
+  - f5-01-slip-of-one
+  - f5-01-check-cut
+  - f5-01-railway
+  - f5-01-pile-grows
+  - f5-01-run-the-pile
+  - f5-01-last-atom-only
+  - f5-01-brackets-in-brackets
+  - f5-01-map-of-counts
+  - f5-01-check-pile
+  - f5-01-dot-in-bytes
+  - f5-01-count-the-water
+  - f5-01-two-readings-of-the-five
+  - f5-01-many-dots
+  - f5-01-check-bytes
+  - f5-01-three-messages
+  - f5-01-finger-at-the-fault
+  - f5-01-ask-back
+  - f5-01-check-message
+  - f5-01-lab-cards
+  - f5-01-lab-parser-table
+  - f5-01-error-program-sees
+  - f5-01-problem-read-loop
+  - f5-01-problem-square-brackets
+  - f5-01-answer-pile
+  - f5-01-summary-hello
+sims: []
+data: []
+sources: [ciaaw2026, gospec2026, gostart2026, pea1986, pike2013, wikipediagolanguage2026, wikipediahelloworld2026, wikipediastackdatatype2026, wikipediautf82026]
