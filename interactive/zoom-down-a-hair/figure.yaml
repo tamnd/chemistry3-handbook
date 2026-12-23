@@ -14,19 +14,19 @@ readout:
 say:
   hair:
     en: "One hair from the side, 70 micrometres wide. The lines across it are the edges of the scales."
-    vi: "Một sợi tóc nhìn từ bên cạnh, rộng 70 micromét. Các vạch ngang là mép của lớp vảy."
+    vi: "Một sợi tóc nhìn từ bên cạnh, rộng 70 micrômét. Các vạch ngang là mép của lớp vảy."
   steps:
     en: "The surface, cut along the hair. From one edge to the next it is 6.5 micrometres."
-    vi: "Bề mặt, cắt dọc theo sợi tóc. Từ mép này đến mép kế tiếp là 6,5 micromét."
+    vi: "Bề mặt, cắt dọc theo sợi tóc. Từ mép này đến mép kế tiếp là 6,5 micrômét."
   scale:
     en: "The scales lie on each other like tiles. One of them is half a micrometre thick."
-    vi: "Các vảy xếp lên nhau như ngói. Mỗi vảy dày nửa micromét."
+    vi: "Các vảy xếp lên nhau như ngói. Mỗi vảy dày nửa micrômét."
   threads:
     en: "Inside, looking along the hair: thin threads of protein, 9 nanometres from the middle of one to the middle of the next."
-    vi: "Bên trong, nhìn dọc sợi tóc: các sợi protein rất mảnh, tâm sợi này cách tâm sợi kia 9 nanomét."
+    vi: "Bên trong, nhìn dọc sợi tóc: các sợi protein rất mảnh, tâm sợi này cách tâm sợi kia 9 nanômét."
   bond:
     en: "Two chains, tied by a bridge of two sulfur atoms. The bond between the two is 0.21 nanometres long."
-    vi: "Hai chuỗi được buộc bằng một cầu gồm hai nguyên tử sulfur. Liên kết giữa hai nguyên tử này dài 0,21 nanomét."
+    vi: "Hai chuỗi được buộc bằng một cầu gồm hai nguyên tử sulfur. Liên kết giữa hai nguyên tử này dài 0,21 nanômét."
 # By hand: 70 000/6500 = 10.8, 70 000/500 = 140, 70 000/9 = 7778, 70 000/0.21 = 333 333.
 checks:
   - in: {look: 1}
