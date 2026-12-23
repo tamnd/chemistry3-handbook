@@ -1,1 +1,2 @@
 - Changed: the first aid line for an eye in eight home labs (F1 Chapter 13, P1 Chapter 14, P2 Chapters 8, 9, 10 and 13, P3 Chapter 7, S14 Chapter 9) now begins with the water. Contact lenses come after it. The Vietnamese pages of P2 say the same.
+- Fixed: on five pages (F3 kit, F4 kit, O1 Chapter 11, S13 Chapter 5, S14 Chapter 9) the citation of the poison centre stands on the rinse now, which its page supports, and no longer on the call during the rinse.
