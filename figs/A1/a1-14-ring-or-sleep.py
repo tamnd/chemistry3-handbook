@@ -25,7 +25,7 @@ assert (round(days(3)), round(days(2)), round(days(3, 1)), round(days(2, 1), 1))
 def ring(c):
     page(c, FULL, 2.45)
     f = ph.Frame(c, (1.5, 4), (0, 4.3), box=(1.4, 1.15, 10.2, 5.7))
-    f.axes("", "", "", "", xticks=(1.5, 2, 2.5, 3, 3.5, 4), yticks=(0, 1, 2, 3, 4), yticklabels=("1", "10", "100", "1000", "10\\,000"), grid=True, over=0.15)
+    f.axes("", "", "", "", xticks=(1.5, 2, 2.5, 3, 3.5, 4), yticks=(0, 1, 2, 3, 4), yticklabels=("1", "10", "100", "1000", "10{,}000"), grid=True, over=0.15)
     xs = [1.5 + 2.5 * k / 100 for k in range(101)]
     c.segment(f(3, 0), f(3, 4.3), color="ink", width=1.0, dash="dashed")
     c.curve(f.pts(xs, [math.log10(days(x)) for x in xs]), color=GREY, width=2.6)
@@ -36,5 +36,5 @@ def ring(c):
     words(c, (10.4, f(0, math.log10(days(4)))[1]), "a false alarm", pos="right", colour="mutedtext")
     words(c, (10.4, f(0, math.log10(days(4, 1)))[1]), "a true alarm after", pos="right", colour=LIMIT)
     words(c, (10.4, f(0, math.log10(days(4, 1)))[1] - 0.45), "a shift by $1s$", pos="right", colour=LIMIT)
-    words(c, (1.5, 6.0), "days until it rings, as a mean", pos="right", colour="mutedtext")
+    words(c, (1.5, 6.0), "days until it rings, on average", pos="right", colour="mutedtext")
     words(c, (10.2, 0.3), "limits at so many $s$ from the middle", pos="left", colour="mutedtext")

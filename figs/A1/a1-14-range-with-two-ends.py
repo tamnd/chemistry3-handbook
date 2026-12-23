@@ -26,7 +26,8 @@ def ends(c):
     xs = [3 * k / 300 for k in range(301)]
     c.curve(f.pts(xs, [min(1 + DROP / 10 ** x, FULL_ONE / 10 ** x) for x in xs]), color=ANALYTE, width=2.4)
     words(c, tuple(f(0.33, 1.36)), "one drop too many", pos="right", colour=ANALYTE)
-    words(c, tuple(f(2.62, 0.5)), "burette empty", pos="left", colour=WRONG)
+    words(c, tuple(f(2.83, 0.32)), "burette", colour=WRONG)
+    words(c, tuple(f(2.83, 0.15)), "empty", colour=WRONG)
     words(c, tuple(f((a + b) / 2, 0.2)), "good to 1 \\%", colour=RIGHT)
     words(c, (1.45, 5.72), "found, divided by true", pos="right", colour="mutedtext")
     words(c, (12.6, 0.3), "vitamin C in the flask, mg", pos="left", colour="mutedtext")

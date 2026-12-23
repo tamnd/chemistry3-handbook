@@ -74,7 +74,7 @@ Put the nine numbers in order first.
 :::
 
 ::: answer exr:qua-third-sample
-1. Median 31.1, mean 32.4, standard deviation 3.7 µmol/L, or 11.4 percent. 2. The median falls by 0.9, the mean by 1.5. 3. No. 4. 31.9 µmol/L, which is 0.8 above the median.
+1. Median 31.1, mean 32.4, standard deviation 3.7 µmol/L, or 11.3 percent. 2. The median falls by 0.9, the mean by 1.5. 3. No. 4. 31.9 µmol/L, which is 0.8 above the median.
 :::
 
 ::: solution exr:qua-third-sample
@@ -204,7 +204,7 @@ About 5000 in a year, within a factor of 3. This is about a tenth of all measure
 :::
 
 ::: solution exr:qua-bottles-a-year
-Our guesses: 250 working days, sure to 10 percent. Ten methods that run on a usual day, within a factor of 2. Two controls for each method and day, one at the beginning and one at the end. This gives $250 \times 10 \times 2 = 5000$. If each method has 20 samples a day, there are 50 000 measurements, and a tenth of them are controls.
+Our guesses: 250 working days, sure to 10 percent. Ten methods that run on a usual day, within a factor of 2. Two controls for each method and day, one at the beginning and one at the end. This gives $250 \times 10 \times 2 = 5000$. If each method has 20 samples a day, there are 50,000 measurements, and a tenth of them are controls.
 
 One control has perhaps 50 mL. For one method this is 500 portions a year, or 25 litres. So it is one large can for each method, and not two hundred small bottles. A tenth of the work goes into knowing that the other nine tenths can be believed.
 :::
@@ -218,10 +218,10 @@ One control has perhaps 50 mL. For one method this is 500 portions a year, or 25
 :::
 
 ::: solution exr:qua-plan-for-a-well
-1. *Ask:* is it below 50 mg/L in the weeks after rain? Known to work if the family agrees that this is their question. *Sample:* a bottle on each of four days, at the same tap, after the water has run for some minutes. A second bottle on one day shows how far two bottles lie apart. *Store:* cold and dark, and measured on the next day. A control that was stored in the same way shows if anything is lost. *Prepare:* filter it if it is cloudy. A blank goes through the same filter. *Compare:* with standards of 20 and 60 mg/L, so that the samples lie between them. *Measure:* with a control sample of 40 mg/L at the beginning and at the end, and its point on the chart. *Tell:* three sentences and the one about what you do not know. Your page may have the verbs in other words.
+1. *Ask:* is it below 50 mg/L in the weeks after rain? Known to work if the family agrees that this is their question. *Sample:* a bottle on each of four days, at the same tap, after the water has run for some minutes. A second bottle on one day shows how far two bottles lie apart. *Prepare:* keep it cold and dark until the next day, and filter it if it is cloudy. A control that was stored in the same way shows if anything is lost, and a blank goes through the same filter. *Separate:* not needed if the colour comes from nitrate and from nothing else in this water. A known amount of nitrate that is added to one sample must come back. *Measure:* the colour, with a control sample of 40 mg/L at the beginning and at the end, and its point on the chart. *Compare:* with standards of 20 and 60 mg/L, so that the samples lie between them. A standard from another bottle shows if ours is right. *Tell:* three sentences and the one about what you do not know. Your page may have the verbs in other words.
 2. $50 - 1.64 \times 2 = 46.7$ mg/L.
 3. Four measurements of one bottle tell you more about this bottle: the scatter of the mean falls from 2 to 1 mg/L. Four bottles from four days tell you how the well changes. The family asked about the well after rain, so the second plan is the right one.
-4. For example: "The water of 20 May has 48 mg of nitrate in a litre. If we measured it again, we would find a value between 44 and 52. So we cannot say that it is below the limit of 50, and for the baby we would act as if it were above, until we know more." This last part is a judgement, and you should say that it is one.
+4. For example: "The water of 20 May has 48 mg of nitrate in a litre. The true content lies between 44 and 52, and we expect to be right about this in 19 cases of 20. So we cannot say that it is below the limit of 50, and for the baby we would act as if it were above: the baby gets other water until more is known. We tested for nitrate only. For germs and all the rest, please ask the health office or the doctor." The part about the baby is a judgement, and you should say that it is one.
 :::
 
 ::: hint exr:qua-last-digit

@@ -37,7 +37,7 @@ The table has the vitamin C in µmol/L for the two control samples and for the s
 
 **Guess.** MJ is shifted: both controls are too high, by 8.4 and by 7.2. MI is tilted: the low control is right and the high one is too high by 12.6.
 
-**Calculate and mend.** Your numbers can differ from ours in the last digit.
+**Calculate and mend.** These numbers come from the printed table. The report had more digits, so its values differ a little (@sec:qua-two-controls).
 
 | Laboratory | $b$ | $a$ | Corrected |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ The table has the vitamin C in µmol/L for the two control samples and for the s
 
 The mean is 56.7 now, and the standard deviation 2.4 µmol/L, or 4.2 percent. (The report has 56.5, because it calculated with more digits than it prints.)
 
-**Judge.** The correction helps five laboratories: MG, MI, MJ, NF and NM. It harms MC, MH, MB and MN. For MB the harm is a tenth of a unit. The two that gain most are the two that you saw at once.
+**Judge.** The correction helps five laboratories: MG, MI, MJ, NF and NM. It harms MC, MH, MB and MN. For MB the harm is a tenth of a unit. MI gains by far the most: it was 16.1 units away from the median, and now it is 0.9.
 
 **Stop.** MI, MJ and NM. Without them, the six others have the mean 56.2 with a standard deviation of 1.9, or 3.4 percent. So the rule in the letter does as well as the correction, and it needs no formula.
 

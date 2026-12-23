@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="173.07pt" viewBox="0 0 373.99 173.07">
 <!-- figure a1-14-ring-or-sleep from figs/A1/a1-14-ring-or-sleep.py, function ring; fig:qua-ring -->
-<metadata id="m3-figure">{"name": "a1-14-ring-or-sleep", "source": "figs/A1/a1-14-ring-or-sleep.py", "function": "ring", "labels": ["fig:qua-ring"], "sha256": "cbc0acfaafe88792bd9b8b547c7ad7920f670bb608feae3db571300b89ece653", "kind": "graph", "alt": "The number of days, on a scale in steps of ten from 1 to 10000, against the place of the limits from 1.5 to 4 standard deviations. The grey line for false alarms goes from 7 over 22 at two and 370 at three to 16 thousand at four. The red line for a shift of one standard deviation goes from 3 over 6 and 44 to 740."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-ring-or-sleep", "source": "figs/A1/a1-14-ring-or-sleep.py", "function": "ring", "labels": ["fig:qua-ring"], "sha256": "9afefa6a4d115c5a405083bf710c0d4950f339d5542de0ca20bdbf1f1b096ec8", "kind": "graph", "alt": "The number of days, on a scale in steps of ten from 1 to 10000, against the place of the limits from 1.5 to 4 standard deviations. The grey line for false alarms goes from 7 over 22 at two and 370 at three to 16 thousand at four. The red line for a shift of one standard deviation goes from 3 over 6 and 44 to 740."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -24,6 +24,9 @@
 </g>
 <g id="glyph-0-6">
 <path d="M 1.81 0.08 C 2.42 0.08 3.34 -0.53 3.34 -2.41 C 3.34 -3.19 3.16 -3.86 2.8 -4.31 C 2.59 -4.59 2.27 -4.83 1.84 -4.83 C 1.05 -4.83 0.31 -3.89 0.31 -2.33 C 0.31 -1.48 0.58 -0.69 1 -0.25 C 1.23 -0.03 1.5 0.08 1.81 0.08 Z M 1.84 -4.56 C 1.97 -4.56 2.09 -4.5 2.19 -4.42 C 2.44 -4.22 2.66 -3.61 2.66 -2.55 C 2.66 -1.83 2.62 -1.33 2.52 -0.92 C 2.34 -0.27 1.95 -0.2 1.81 -0.2 C 1.08 -0.2 1 -1.55 1 -2.23 C 1 -4.19 1.48 -4.56 1.84 -4.56 Z M 1.84 -4.56 "/>
+</g>
+<g id="glyph-0-7">
+<path d="M 0.83 -0.75 C 0.58 -0.75 0.41 -0.59 0.41 -0.36 C 0.41 -0.12 0.61 -0.05 0.75 -0.02 C 0.91 0 1.03 0.05 1.03 0.23 C 1.03 0.39 0.75 0.77 0.34 0.86 C 0.34 0.94 0.36 1 0.41 1.05 C 0.89 0.97 1.34 0.59 1.34 0.03 C 1.34 -0.44 1.14 -0.75 0.83 -0.75 Z M 0.83 -0.75 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 1.92 -5.12 C 2.3 -5.12 2.66 -4.89 2.66 -4.33 C 2.66 -3.88 2.14 -3.19 1.27 -3.06 L 1.3 -2.78 C 1.45 -2.8 1.61 -2.8 1.73 -2.8 C 2.23 -2.8 2.91 -2.66 2.91 -1.66 C 2.91 -0.47 2.11 -0.22 1.8 -0.22 C 1.34 -0.22 1.27 -0.42 1.16 -0.59 C 1.06 -0.72 0.95 -0.83 0.77 -0.83 C 0.58 -0.83 0.39 -0.66 0.39 -0.52 C 0.39 -0.16 1.14 0.09 1.67 0.09 C 2.73 0.09 3.69 -0.59 3.69 -1.78 C 3.69 -2.75 2.95 -3.09 2.42 -3.19 L 2.42 -3.2 C 3.16 -3.55 3.36 -3.92 3.36 -4.39 C 3.36 -4.66 3.3 -4.88 3.08 -5.09 C 2.88 -5.3 2.56 -5.44 2.11 -5.44 C 0.8 -5.44 0.42 -4.58 0.42 -4.3 C 0.42 -4.17 0.52 -3.98 0.72 -3.98 C 1.03 -3.98 1.08 -4.28 1.08 -4.45 C 1.08 -5.02 1.69 -5.12 1.92 -5.12 Z M 1.92 -5.12 "/>
@@ -93,6 +96,9 @@
 </g>
 <g id="glyph-1-22">
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.12 -3.61 "/>
+</g>
+<g id="glyph-1-23">
+<path d="M 2.91 -3.55 C 3.38 -3.52 3.44 -3.41 3.25 -2.95 L 2.53 -1.2 C 2.38 -0.86 2.34 -0.86 2.19 -1.23 L 1.55 -2.95 C 1.39 -3.38 1.36 -3.48 1.83 -3.55 C 1.88 -3.61 1.88 -3.8 1.83 -3.84 C 1.53 -3.84 1.22 -3.83 0.92 -3.83 C 0.64 -3.83 0.36 -3.84 0.09 -3.84 C 0.05 -3.8 0.05 -3.61 0.09 -3.55 C 0.58 -3.5 0.64 -3.36 0.81 -2.91 L 1.95 -0.08 C 2 0.05 2.06 0.11 2.17 0.11 C 2.27 0.11 2.33 0.05 2.39 -0.09 L 3.58 -2.89 C 3.75 -3.28 3.84 -3.5 4.34 -3.55 C 4.41 -3.61 4.41 -3.8 4.34 -3.84 C 4.17 -3.84 3.95 -3.83 3.72 -3.83 C 3.42 -3.83 3.12 -3.84 2.91 -3.84 C 2.84 -3.8 2.84 -3.61 2.91 -3.55 Z M 2.91 -3.55 "/>
 </g>
 <g id="glyph-2-0">
 <path d="M 2.56 -1.09 L 2.56 -4.19 C 2.56 -4.72 2.58 -5.27 2.59 -5.38 C 2.59 -5.42 2.58 -5.42 2.55 -5.42 C 2.05 -5.12 1.58 -4.89 0.8 -4.53 C 0.81 -4.44 0.84 -4.34 0.92 -4.3 C 1.34 -4.45 1.53 -4.52 1.7 -4.52 C 1.86 -4.52 1.88 -4.3 1.88 -4 L 1.88 -1.09 C 1.88 -0.34 1.64 -0.3 1.02 -0.28 C 0.97 -0.22 0.97 -0.03 1.02 0.02 C 1.45 0.02 1.78 0 2.25 0 C 2.69 0 2.91 0.02 3.34 0.02 C 3.41 -0.03 3.41 -0.22 3.34 -0.28 C 2.72 -0.3 2.56 -0.34 2.56 -1.09 Z M 2.56 -1.09 "/>
@@ -181,13 +187,12 @@
 <use xlink:href="#glyph-0-6" x="33.752" y="56.153"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="17.685" y="27.817"/>
-<use xlink:href="#glyph-0-6" x="21.371" y="27.817"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="26.374" y="27.817"/>
-<use xlink:href="#glyph-0-6" x="30.06" y="27.817"/>
-<use xlink:href="#glyph-0-6" x="33.746" y="27.817"/>
+<use xlink:href="#glyph-0-0" x="17.262" y="27.329"/>
+<use xlink:href="#glyph-0-6" x="20.949" y="27.329"/>
+<use xlink:href="#glyph-0-7" x="24.635" y="27.329"/>
+<use xlink:href="#glyph-0-6" x="26.379" y="27.329"/>
+<use xlink:href="#glyph-0-6" x="30.065" y="27.329"/>
+<use xlink:href="#glyph-0-6" x="33.752" y="27.329"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-1-0" x="194.923" y="74.874"/>
@@ -280,17 +285,19 @@
 <use xlink:href="#glyph-1-21" x="112.556" y="11.096"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-4" x="116.748" y="11.096"/>
-<use xlink:href="#glyph-1-7" x="120.823" y="11.096"/>
+<use xlink:href="#glyph-1-22" x="116.748" y="11.096"/>
+<use xlink:href="#glyph-1-19" x="121.243" y="11.096"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-4" x="126.531" y="11.096"/>
+<use xlink:href="#glyph-1-4" x="128.306" y="11.096"/>
+<use xlink:href="#glyph-1-23" x="132.382" y="11.096"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-10" x="132.837" y="11.096"/>
-<use xlink:href="#glyph-1-8" x="139.882" y="11.096"/>
-<use xlink:href="#glyph-1-4" x="143.869" y="11.096"/>
-<use xlink:href="#glyph-1-19" x="147.944" y="11.096"/>
+<use xlink:href="#glyph-1-8" x="136.752" y="11.096"/>
+<use xlink:href="#glyph-1-9" x="140.738" y="11.096"/>
+<use xlink:href="#glyph-1-4" x="144.056" y="11.096"/>
+<use xlink:href="#glyph-1-20" x="148.132" y="11.096"/>
+<use xlink:href="#glyph-1-8" x="152.591" y="11.096"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-6" x="148.932" y="163.746"/>

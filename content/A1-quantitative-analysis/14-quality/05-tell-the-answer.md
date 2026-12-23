@@ -19,22 +19,24 @@ The page also has a use before the work. If you cannot fill one of its lines, yo
 And who chooses the method? Four questions do most of it: How much is there? In what? What may it cost? When is the answer needed? @fig:qua-choose goes along these four questions and ends at the chapters of this volume.
 
 ::: figure fig:qua-choose {fig=a1-14-choose-the-method width=1}
-Four questions lead to a method. The numbers beside the methods are rough guides for orientation, and no limits.
+Four questions lead to a method. The numbers beside the methods are rough guides and no limits. For the titration, the colour and the electrode they are the content of the clear solution.
 :::
 
 Notice that the best method is not at one end of the figure. A burette with a scatter of 0.1 percent is the best answer to one question. For the well, a strip of paper with a colour scale can be the best one, if it says "far below the limit" today and costs little.
 
 ## Three sentences {#sec:qua-three-sentences}
 
-The well has been measured. The notebook says $38 \pm 2$ mg of nitrate in a litre. What do you tell the family? They did not ask for a number. They asked if the baby can have the water.
+The well has been measured. The notebook says $38 \pm 2$ mg of nitrate in a litre, where the 2 is one standard uncertainty. What do you tell the family? They did not ask for a number. They asked if the baby can have the water.
 
 A good answer has three sentences, and each of them has its own work.
 
 1. **What was found,** with its unit, and in what: "The water that you took on 4 May has 38 mg of nitrate in a litre."
-2. **How sure this is:** "If we measured it again, we would find a value between 34 and 42."
+2. **How sure this is:** "The true content lies between 34 and 42. We expect to be right about this in 19 cases of 20."
 3. **What it means for the question:** "This is below the limit of 50, and also the highest value in our range is below it."
 
 And often a fourth one, about what you do not know: "We measured one bottle from one day, and a well can change after rain."
+
+Here the fourth sentence is the one that matters most. The number speaks only about nitrate. It says nothing about germs, or about anything else in the well. So "below the limit" is not yet a yes for the baby. The family asks the health office or the doctor before the baby gets this water, and until then the baby gets other water. A chemist who knows what a number does not say has to say so aloud.
 
 @fig:qua-three-sentences has the same result for three people. The number does not change, and neither does the honesty. What changes is what comes first.
 

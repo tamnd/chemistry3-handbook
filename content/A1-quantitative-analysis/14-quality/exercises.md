@@ -20,7 +20,7 @@ A laboratory begins with ten results of its control sample, in mg/L: 10.02, 9.98
 A method works without a fault for 100 days.
 
 1. What is the chance of at least one false alarm at three standard deviations?
-2. How many false alarms do you expect in these 100 days, as a mean?
+2. How many false alarms do you expect in these 100 days, on average?
 3. Do both again for limits at two standard deviations. Would you like to work in this laboratory?
 :::
 

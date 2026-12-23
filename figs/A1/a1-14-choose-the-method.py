@@ -5,12 +5,12 @@ from _a1_14 import ANALYTE, GREY, INDICATOR, METAL, PRODUCT, TITRANT, card, line
 from chb.figlib import FULL, figure
 
 ASK = (("How much?", ("a gram", "or a trace")), ("In what?", ("clear water", "or mud")), ("What price?", ("cents", "or a machine")), ("How soon?", ("now", "or next week")))
-WAYS = (("weigh a solid", "Ch. 9", "more than 1 percent", "days", METAL), ("titrate", "Ch. 5, 7, 8", "more than 0.1 percent", "an hour", TITRANT), ("read a colour", "Ch. 10", "1 mg/L or less", "an hour", INDICATOR),
+WAYS = (("weigh a solid", "Ch. 9", "more than 1 percent", "days", METAL), ("titrate", "Ch. 5, 7, 8", "0.1 mmol/L and more", "an hour", TITRANT), ("read a colour", "Ch. 10", "1 mg/L or less", "an hour", INDICATOR),
         ("use an electrode", "Ch. 12", "0.1 mg/L and more", "minutes", ANALYTE), ("use a test strip", "Ch. 10", "yes, no, or about", "a minute", PRODUCT))
 
 
 @figure("a1-14-choose-the-method", size=(FULL, 3.1), aspect="auto", kind="drawing",
-        alt="Four fields with questions: how much, in what, what price, how soon. An arrow leads from them to a table with five methods: weigh a solid, more than one percent, days; titrate, more than 0.1 percent, an hour; read a "
+        alt="Four fields with questions: how much, in what, what price, how soon. An arrow leads from them to a table with five methods: weigh a solid, more than one percent, days; titrate, 0.1 millimole in a litre and more, an hour; read a "
             "colour, one milligram in a litre or less, an hour; use an electrode, minutes; use a test strip, a minute.")
 def choose(c):
     page(c, FULL, 3.1)

@@ -13,7 +13,7 @@ Test, chart, compare, tell, and back to the start. Each of the four finds an err
 - *A control chart* has a middle and limits at $3s$, from about twenty results of different days, when the method was good. After that the lines stay.
 - *One in 370.* So often a method without a fault rings. In 20 days this happens with a chance of 5 percent. Limits at $2s$ ring once in 22.
 - *An alarm:* stop, look, repeat, write. The point stays on the chart with its story.
-- *Slow is hard to see.* A shift of one $s$ hides from single points for 44 days on the mean. Nine in a row on one side or a mean with a memory hears it sooner.
+- *Slow is hard to see.* A shift of one $s$ hides from single points for 44 days on average. Nine in a row on one side or a mean with a memory hears it sooner.
 - *Shift, tilt and scatter.* Two known samples can mend the first two: $x_0 = (x-a)/b$. They cannot mend the third, and they make a good result a little worse.
 - *Nothing found* is written as "less than", with the number that you could have seen.
 - *Three sentences:* what was found, how sure it is, and what it means for the question.

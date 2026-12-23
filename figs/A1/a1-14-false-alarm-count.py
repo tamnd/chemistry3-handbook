@@ -9,10 +9,10 @@ DAY, SEED = 283, 0
 
 
 def lot():
-    """The first lot of 370 normal values in which exactly one lies outside three standard deviations, and this on the day DAY."""
+    """The first lot of 370 normal values in which exactly one lies outside three standard deviations, on the day DAY, and no other comes near the lines."""
     for seed in range(200000):
         v = np.random.default_rng(seed).normal(size=370)
-        if [int(k) + 1 for k in np.flatnonzero(abs(v) > 3)] == [DAY]:
+        if [int(k) + 1 for k in np.flatnonzero(abs(v) > 2.8)] == [DAY] and abs(v[DAY - 1]) > 3.2:
             return v
     raise ValueError("no such lot")
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure a1-14-range-with-two-ends from figs/A1/a1-14-range-with-two-ends.py, function ends; fig:qua-range -->
-<metadata id="m3-figure">{"name": "a1-14-range-with-two-ends", "source": "figs/A1/a1-14-range-with-two-ends.py", "function": "ends", "labels": ["fig:qua-range"], "sha256": "ab1459d5dc76114905fdbe5d0eabf4729dd5d86b3997830e802213a2b8d3cf37", "kind": "graph", "alt": "Found divided by true against the true amount from 1 mg to 1000 mg, in steps of ten. With one drop too many the curve begins at 1.44 for 1 mg, falls to 1.04 at 10 mg and lies on 1 at 100 mg. From 440 mg on it falls, because the burette is empty, to 0.44 at 1000 mg. The part from 44 to 440 mg is marked as good to 1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-range-with-two-ends", "source": "figs/A1/a1-14-range-with-two-ends.py", "function": "ends", "labels": ["fig:qua-range"], "sha256": "3836dc23ebd0190f324f750f5d184cc6405acd811405623a81ca7e3b4db012ce", "kind": "graph", "alt": "Found divided by true against the true amount from 1 mg to 1000 mg, in steps of ten. With one drop too many the curve begins at 1.44 for 1 mg, falls to 1.04 at 10 mg and lies on 1 at 100 mg. From 440 mg on it falls, because the burette is empty, to 0.44 at 1000 mg. The part from 44 to 440 mg is marked as good to 1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -179,22 +179,22 @@
 <use xlink:href="#glyph-1-9" x="141.72" y="42.747"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-10" x="255.813" y="102.556"/>
-<use xlink:href="#glyph-1-11" x="260.214" y="102.556"/>
-<use xlink:href="#glyph-1-4" x="264.955" y="102.556"/>
+<use xlink:href="#glyph-1-10" x="319.827" y="115.088"/>
+<use xlink:href="#glyph-1-11" x="324.229" y="115.088"/>
+<use xlink:href="#glyph-1-4" x="328.969" y="115.088"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-2" x="268.213" y="102.556"/>
-<use xlink:href="#glyph-1-6" x="272.204" y="102.556"/>
-<use xlink:href="#glyph-1-6" x="275.025" y="102.556"/>
-<use xlink:href="#glyph-1-2" x="277.846" y="102.556"/>
+<use xlink:href="#glyph-1-2" x="332.228" y="115.088"/>
+<use xlink:href="#glyph-1-6" x="336.219" y="115.088"/>
+<use xlink:href="#glyph-1-6" x="339.04" y="115.088"/>
+<use xlink:href="#glyph-1-2" x="341.861" y="115.088"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-2" x="284.06" y="102.556"/>
-<use xlink:href="#glyph-1-7" x="288.051" y="102.556"/>
-<use xlink:href="#glyph-1-5" x="295.104" y="102.556"/>
-<use xlink:href="#glyph-1-6" x="299.738" y="102.556"/>
-<use xlink:href="#glyph-1-9" x="302.559" y="102.556"/>
+<use xlink:href="#glyph-1-2" x="321.287" y="126.914"/>
+<use xlink:href="#glyph-1-7" x="325.278" y="126.914"/>
+<use xlink:href="#glyph-1-5" x="332.331" y="126.914"/>
+<use xlink:href="#glyph-1-6" x="336.964" y="126.914"/>
+<use xlink:href="#glyph-1-9" x="339.785" y="126.914"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-12" x="240.558" y="123.442"/>

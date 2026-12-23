@@ -68,7 +68,7 @@ What is the chance of at least one false alarm in 20 working days?
 So "about once in 20 such months" was right. @fig:qua-370 has a year and a half of it. The law has two conditions, and you should not forget them. Real results have more far points than a bell, and results of neighbouring days are often alike. We come back to the second one with the kilogram.
 
 ::: figure fig:qua-370 {fig=a1-14-false-alarm-count width=1}
-370 working days of a method without a fault. One day in this time rings, as a mean. In this row, which was drawn by lot, it is day 283.
+370 working days of a method without a fault. On average, one day in this time rings. In this row, which we picked from many that were drawn by lot, it is day 283.
 :::
 
 Why not set the limits still wider, at four or five standard deviations? Then the false alarms are gone. But the true ones are gone as well. Each limit is a trade, and you can feel it with your hand in @fig:qua-ring. A smoke detector over a stove has the same trouble.

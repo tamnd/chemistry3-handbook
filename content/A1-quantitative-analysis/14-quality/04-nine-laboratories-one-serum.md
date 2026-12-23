@@ -27,11 +27,11 @@ But two of them stand out. MI has 73.3 and MJ has 62.2. Are they careless? Or do
 Suppose that a laboratory measures several samples of known content, and you draw what it finds against what is there. A perfect one lies on the diagonal. @fig:qua-errors has three that are not perfect.
 
 ::: figure fig:qua-errors {fig=a1-14-shifted-tilted-scattered width=1}
-Three laboratories against the truth. The first adds the same amount to everything. The second multiplies everything by the same factor. The third is right as a mean and wrong each time. The numbers are invented.
+Three laboratories against the truth. The first adds the same amount to everything. The second multiplies everything by the same factor. The third is right on average and wrong each time. The numbers are invented.
 :::
 
-- *Shifted.* All results are too high by the same amount. A blank that nobody subtracted does this.
-- *Tilted.* All results are too high by the same *factor*. A standard that is weaker than its label does this, and so does a recovery that is not 100 percent.
+- *Shifted.* All results are too high, or all too low, by the same amount. A blank that nobody subtracted makes them too high.
+- *Tilted.* All results are too high, or all too low, by the same *factor*. A standard that is weaker than its label makes them too high, and a recovery of less than 100 percent makes them too low.
 - *Scattered.* The results are too high here and too low there. No single cause stands behind it.
 
 The first two have a formula. What is found, $x$, and what is there, $x_0$, are joined by a line:
@@ -54,13 +54,13 @@ For the two controls MI found 14.6 and 58.8.
 The largest number of all belongs in the middle. MI was not careless at all. It has a method with a tilt of 1.44, and its scatter is small.
 :::
 
-The report did this for all nine (@fig:qua-mend). Before the correction the nine scatter by 10.8 percent, and after it by 4.2 percent. The mean goes from 58.4 to 56.5. (The report worked with more digits than it prints. With the printed numbers you get 56.7 and the same 4.2 percent.)
+The report did this for all nine (@fig:qua-mend). Before the correction the nine scatter by 10.8 percent, and after it by 4.2 percent. The mean goes from 58.4 to 56.5. (The report worked with more digits than it prints. In the figures and in the text below, the corrected values are those of the report. In the example above and in the table of the data lab we worked with the printed numbers, and so the last digits differ: 61.6 and 61.8 for MN, or 56.5 and 56.7 for the mean of all nine.)
 
 ::: figure fig:qua-mend {fig=a1-14-two-controls-mend width=1}
 The nine results before and after the correction with two known samples. MI and MJ come home. MN goes away. Data: [@duewer2014].
 :::
 
-You can do it with your own hands in @fig:qua-knobs. There you have two knobs, one for the shift and one for the tilt. Laboratory MJ needs only one of them: $a = 8.7$ and $b = 0.97$. Everything that MJ measures is too high by the same nine units. What does this look like to you?
+You can do it with your own hands in @fig:qua-knobs. There you have two knobs, one for the shift and one for the tilt. Laboratory MJ needs only one of them: the report has $a = 8.7$ and $b = 0.97$, and the printed numbers give 9.0 and 0.96. Everything that MJ measures is too high by about the same amount, seven to nine units. What does this look like to you?
 
 ::: figure fig:qua-knobs {fig=a1-14-turn-the-knobs interactive=turn-the-knobs width=1}
 One laboratory, two controls and the sample. In print you see MJ before and after the shift is taken away. In the web edition you turn the two knobs until both controls lie on the diagonal, and then the sample tells you what it is. Data: [@duewer2014].

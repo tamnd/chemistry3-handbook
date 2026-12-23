@@ -11,7 +11,7 @@ Is my scale the same today as yesterday? You weigh a closed bottle of water and 
 Write down your prediction first. The scale shows steps of 0.01 g. The same bottle will scatter from morning to morning by ______ g. A strip of paper of 0.04 g on the bottle: I will see it on ______ (the same day, after three days, never).
 
 ::: figure fig:qua-lab-setup {fig=a1-14-lab-morning-weight width=1}
-The closed bottle, the coin, the scale and the sheet with twenty lines. The folded paper has the secret day. A drawing.
+The closed bottle with its label, the coin, the scale and the sheet with twenty lines. The folded paper has the secret day. After the weighing only the paper stays on the table. A drawing.
 :::
 
 ::: lab lab:qua-twenty-mornings (Twenty mornings) {kind=home kit=kitchen,measuring adult=true materials="water 50 mL, coin 1 piece, paper 2 pieces, pocket-scale 1 piece"}
@@ -20,13 +20,13 @@ You need a small clean plastic bottle with a tight cap and about 50 g of tap wat
 
 ::: safety
 
-Read this first. The danger is a small coin and a small battery on a table for three weeks.
+Read this first. The danger is a coin, a small battery and a small cap in the reach of a child, on each of twenty days.
 
 - **Who is there:** no child under six years and no animal is in the room while the scale and the coin are on the table.
 - **The coin:** a small child can choke on it. After each weighing it goes with the scale to a place that no small child can reach. If somebody has swallowed a coin or chokes on one, call the emergency number at once, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed for the whole lab. If a child has swallowed a battery, call the emergency number of your country at once, and do not make the child vomit.
 - **Your number:** write the emergency number and the number of the poison centre here before you start: ______ and ______.
-- **The bottle:** write "Lab, not a drink" and the date on its label before the water goes in. Dry the bottle and your hands before the bottle comes near the scale. Use a scale with a battery and none with a plug.
+- **The bottle:** its cap is small enough to choke on. After each weighing the bottle goes to the same high place as the scale and the coin. Write "Lab, not a drink" and the date on its label before the water goes in. Dry the bottle and your hands before the bottle comes near the scale. Use a scale with a battery and none with a plug.
 - **Water only.** Nothing else goes into the bottle.
 - **Nobody drinks it.** Water that has stood for three weeks in a warm room is no drink. At the end it goes into the sink, the bottle into the waste for plastic, and the paper into the waste paper. The coin is washed and goes back.
 
@@ -36,7 +36,7 @@ Read this first. The danger is a small coin and a small battery on a table for t
 
 1. The adult cuts a strip of usual writing paper, 1 cm by 5 cm. The second person keeps it. Look at @sec:qua-mornings-why for its mass.
 2. Fill the bottle with about 50 g of water, close it tightly, and dry it with a cloth. Stick the label to it, so that one edge stays loose.
-3. Put the scale on a firm and level table, away from the window and the heater. It stands there for all twenty mornings, or goes back to a mark on the table.
+3. Put the scale on a firm and level table, away from the window and the heater. Mark its place on the table. After each weighing the scale, the coin and the bottle go to a place that no small child can reach, and the next morning the scale goes back to its mark.
 
 **Each morning, at about the same hour.**
 

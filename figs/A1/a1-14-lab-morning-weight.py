@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("a1-14-lab-morning-weight", size=(FULL, 2.3), aspect="auto", kind="drawing",
-        alt="A table. On a small scale stands a closed bottle of water, and the scale shows 62.41 gram. Beside it lies a coin. Then a sheet with twenty numbered lines, of which three are filled, and a folded paper with the words: "
+        alt="A table. On a small scale stands a closed bottle of water with the label: Lab, not a drink. The scale shows 62.41 gram. Beside it lies a coin. Then a sheet with twenty numbered lines, of which three are filled, and a folded paper with the words: "
             "secret day, do not open.")
 def table(c):
     page(c, FULL, 2.3)
@@ -15,7 +15,7 @@ def table(c):
     c.polygon([(0.75, 1.75), (3.65, 1.75), (3.65, 1.87), (0.75, 1.87)], fill="#9CA3AF", color="ink", width=0.7)
     c.polygon([(1.35, 1.12), (3.05, 1.12), (3.05, 1.6), (1.35, 1.6)], fill="#E8F3E8", color="muted", width=0.6)
     words(c, (2.2, 1.36), "62.41 g")
-    bottle(c, 2.2, 1.87, w=1.35, h=2.5, words=("water",), full=0.7)
+    bottle(c, 2.2, 1.87, w=2.0, h=2.5, words=("Lab,", "not a drink"), full=0.7)
     words(c, (2.2, 4.75), "the closed bottle", colour="mutedtext")
     c.polygon([(4.7, 0.98), (5.6, 0.98), (5.6, 1.1), (4.7, 1.1)], fill=METAL, color="ink", width=0.7)
     words(c, (5.15, 1.45), "the coin", colour="mutedtext")

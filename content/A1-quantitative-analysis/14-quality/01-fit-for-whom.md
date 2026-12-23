@@ -15,7 +15,7 @@ The iodine in the burette has 0.050 mol/L, and one drop is 0.05 mL. Vitamin C ha
 
 *The juice.* 50 mg are 0.284 mmol and need 5.7 mL. One drop is 0.9 percent of it. This is good as well, if nothing else in the juice reacts with iodine. The burette cannot tell you.
 
-*The serum.* In 1 mL there are 0.010 mg, or $5.7\times10^{-5}$ mmol. They need 0.0011 mL of iodine. This is a fiftieth of a drop.
+*The serum.* In 1 mL there are 0.010 mg, or $5.7\times10^{-5}$ mmol. They need 0.0011 mL of iodine. One drop is 44 times as much.
 :::
 
 It is the same recipe and the same burette, with the same careful hands. For the first person the method is right, for the second one it is right under a condition, and for the third one it is useless. So "a good method" is half a sentence. The other half is the question.
