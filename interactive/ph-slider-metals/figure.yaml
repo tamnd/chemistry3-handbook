@@ -1,0 +1,59 @@
+# A1, chapter 7. The logarithm of the conditional constant with EDTA at 25 degrees, from the constants of table B of the volume
+# (log K 25.1, 16.50, 10.69, 8.79) and the six pKa of EDTA. The still picture is figs/A1/a1-07-conditional-lines.py.
+inputs:
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 7
+readout:
+  - key: fe
+    label: {en: "log K′ of iron(III)", vi: "log K′ của sắt(III)"}
+    unit: ""
+    digits: 1
+  - key: zn
+    label: {en: "log K′ of zinc", vi: "log K′ của kẽm"}
+    unit: ""
+    digits: 1
+  - key: ca
+    label: {en: "log K′ of calcium", vi: "log K′ của calcium"}
+    unit: ""
+    digits: 1
+  - key: mg
+    label: {en: "log K′ of magnesium", vi: "log K′ của magnesium"}
+    unit: ""
+    digits: 1
+say:
+  none:
+    en: "No metal is above the line. The protons hold nearly all the claws."
+    vi: "Không kim loại nào ở trên vạch. Proton giữ gần hết các càng."
+  one:
+    en: "Iron(III) is above the line, and no other metal. At this pH it can be titrated beside the others."
+    vi: "Chỉ sắt(III) ở trên vạch. Ở pH này có thể chuẩn độ nó bên cạnh các kim loại khác."
+  two:
+    en: "Iron(III) and zinc are above the line. Calcium and magnesium are too weakly held."
+    vi: "Sắt(III) và kẽm ở trên vạch. Calcium và magnesium bị giữ quá yếu."
+  three:
+    en: "Only magnesium is still below the line. But do not forget that iron and zinc fall out in basic water without a partner."
+    vi: "Chỉ còn magnesium ở dưới vạch. Nhưng nhớ rằng sắt và kẽm sẽ kết tủa trong nước có tính bazơ nếu không có chất giữ."
+  four:
+    en: "All four are above the line. For calcium and magnesium this is the pH of the hardness of water."
+    vi: "Cả bốn đều ở trên vạch. Với calcium và magnesium, đây là vùng pH để đo độ cứng của nước."
+  solid:
+    en: "The lines are flat now, for the claws have lost their protons. But magnesium falls out as its hydroxide here, and no line shows that."
+    vi: "Các đường giờ đã phẳng, vì các càng đã mất hết proton. Nhưng ở đây magnesium kết tủa thành hydroxide, và không đường nào cho thấy điều đó."
+# By another way: the share of each of the seven forms from the constants multiplied out, with 50 digits.
+checks:
+  - in: {ph: 0.5}
+    out: {fe: 4.887891552, zn: -3.712108448, ca: -9.522108448, mg: -11.42210845, say: none}
+  - in: {ph: 2}
+    out: {fe: 11.63547735, zn: 3.035477353, ca: -2.774522647, mg: -4.674522647, say: one}
+  - in: {ph: 5}
+    out: {fe: 18.6690932, zn: 10.0690932, ca: 4.259093203, mg: 2.359093203, say: two}
+  - in: {ph: 8}
+    out: {fe: 22.85131091, zn: 14.25131091, ca: 8.441310908, mg: 6.541310908, say: three}
+  - in: {ph: 10}
+    out: {fe: 24.66255831, zn: 16.06255831, ca: 10.25255831, mg: 8.352558305, say: four}
+  - in: {ph: 12.5}
+    out: {fe: 25.09761991, zn: 16.49761991, ca: 10.68761991, mg: 8.787619907, say: solid}

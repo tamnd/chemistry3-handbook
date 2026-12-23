@@ -8,3 +8,5 @@ pages: 1525-1529
 doi: 10.1039/jr9350001525
 open: false
 note: "The two clocks: radioactive iodine that goes into 2-iodooctane, and the angle of the light that falls. We read the scan of the paper, and the numbers are in data/O1/hughes-1935."
+uses:
+  P4/08: "The constant and the activation energy, turned into an entropy of two partners."

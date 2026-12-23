@@ -1,0 +1,14 @@
+key: mielke2003
+type: article
+authors: [Steven L. Mielke, Kirk A. Peterson, David W. Schwenke, Bruce C. Garrett, Donald G. Truhlar, Joe V. Michael, Meng-Chih Su, James W. Sutherland]
+title: "H + H2 Thermal Reaction: A Convergence of Theory and Experiment"
+journal: "Physical Review Letters"
+volume: 91
+number: 6
+year: 2003
+pages: 063201
+doi: 10.1103/PhysRevLett.91.063201
+open: false
+note: "The smallest reaction with a bond, computed and measured. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/08: "The subtitle, for the history."
