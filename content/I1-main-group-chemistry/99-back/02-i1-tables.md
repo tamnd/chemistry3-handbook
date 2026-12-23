@@ -108,7 +108,7 @@ The temperatures use the heat and the entropy of 25 °C. For limestone this give
 | $\ce{BF3}$ | 6 | a flat triangle | @sec:bor-takers |
 | $\ce{B2H6}$ | 8, four of them in two bridges | four neighbours for each boron | @sec:bor-rings |
 | $\ce{SiO4^4-}$ | 8 | a tetrahedron | @sec:sil-one-tetrahedron |
-| $\ce{P4}$ | 8 | a tetrahedron without a middle | @sec:pho-three-faces |
+| $\ce{P4}$ | 8 | a tetrahedron without a middle | @sec:pho-three-hands |
 | $\ce{BrO4-}$ | 8 or more, as you draw it | a tetrahedron | @sec:hal-missing-row |
 | $\ce{SF4}$ | 10 | a line of three, and two atoms on one side | @sec:sul-hyper |
 | $\ce{SF6}$ | 12 | an octahedron | @sec:sul-sleeps |
@@ -133,17 +133,22 @@ Many who did the work are not in our sources, and so they are not in this list. 
 | Paulin Louyet, 1846 | warns the next ones who look for fluorine | @sec:hal-long-road |
 | William Crookes, 1861 | sees a green line that belongs to no known element | @sec:ine-two-more |
 | Thomas Graham, 1866 | hides hydrogen in palladium | @sec:hyd-three-kinds |
+| Henri Moissan, 1886 | sets fluorine free | @sec:hal-long-road |
+| Charles Hall and Paul Héroult, 1886 | make aluminium cheap on two sides of an ocean, and Julia Hall is a witness for the date | @sec:bor-two-of-22 |
 | the women and girls of Bryant and May, 1888 | stop working | @sec:pho-matchbox |
 | Alfred Stock, from 1909 | learns to handle the hydrides of boron | @sec:bor-stock |
 | Evgeny Biron, 1915 | sees a zigzag in the table | @sec:trd-hidden-charge |
 | Max Born and Alfred Landé, 1918 | guess what keeps ions apart | @sec:cyc-two-clouds |
 | Erwin Madelung, 1918 | adds up a crystal | @sec:cyc-one-number |
 | Harold Urey and George Murphy, 1931 | find hydrogen that weighs twice as much | @sec:hyd-urey |
+| Christopher Longuet-Higgins and R. P. Bell, 1943 | explain a bond over three atoms | @sec:bor-price-of-a-bridge |
 | R. F. Bacon and R. Fanelli, 1943 | measure how stiff liquid sulfur is | @sec:sul-stiff |
 | Kenneth Hedberg and Verner Schomaker, 1951 | measure the bridge of diborane | @sec:bor-rings |
 | Clair Patterson, from 1952 | looks for the age of the Earth and finds lead everywhere | @sec:sil-lead-use |
 | the people of Minamata, from 1956 | fall ill from the fish of their bay, and wait twelve years for the reason | @sec:ine-minamata |
 | Neil Bartlett, 1962 | compares two numbers, and makes a salt | @sec:nob-the-day |
 | Charles Pedersen, 1967 | makes a ring that holds potassium | @sec:alm-pedersen |
+| Evan Appelman, 1968 | fills an empty place in a table | @sec:hal-missing-row |
+| David Schindler and his group, from 1973 | ask a lake why it turns green | @sec:pho-lake |
 | Robert Curl, Harold Kroto and Richard Smalley, 1985 | find a ball of sixty atoms | @sec:sil-faces |
 | Rajeev Ahuja and four others, 2011 | show that cars start by relativity | @sec:ine-battery |

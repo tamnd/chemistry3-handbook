@@ -57,6 +57,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | peroxide bond | a single bond between two oxygen atoms | @sec:sul-four-bonds | |
 | hypervalent | with more neighbours than a count of eight electrons allows | @sec:sul-hyper | |
 | condensed phosphate | phosphates that share corners, each with one water less | @sec:pho-chains | |
+| gap | the energy of the light that a molecule takes away most often | @sec:hal-light-that-is-missing | |
 | oxoacid | an acid with its hydrogen on an oxygen | @sec:hal-four-acids | |
 | interhalogen | a molecule of two different halogens | @sec:hal-interhalogens | |
 | noble gas | an element of group 18 | @sec:nob-five-gases | khí hiếm |

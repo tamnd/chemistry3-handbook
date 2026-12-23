@@ -27,7 +27,7 @@ There are more ideas in this volume than letters. Some letters have two or three
 | F | fluorine | everywhere |
 | $F$ | the Faraday constant, 96.485 kJ for each volt and mole | Chapter 3 |
 | $h$ | the height on the map of an element, in V | Chapter 3 |
-| | the constant of Planck | Chapters 4, 5 and 11 |
+| | the constant of Planck | Chapters 4 and 5 |
 | $k$ | the stiffness of a spring | Chapter 4 |
 | $K$ | an equilibrium constant, and K is potassium | everywhere |
 | $n$ | how sudden the push of two clouds is | Chapter 2 |
@@ -41,6 +41,8 @@ There are more ideas in this volume than letters. Some letters have two or three
 | | the radius of an orbit | Chapter 13 |
 | $r_0$ | the shortest distance between two ions in a crystal | Chapter 2 |
 | | the radius of an orbit without relativity | Chapter 13 |
+| $R$ | the gas constant, 8.314 J/(mol K) | everywhere |
+| | the size of the larger negative ion | Chapter 5 |
 | $s$ | the shared corners of a tetrahedron | Chapter 8 |
 | $S$ | entropy, in J/(mol K) | from Chapter 5 on |
 | | the overlap of two clouds, no unit | Chapter 9 |
@@ -49,9 +51,10 @@ There are more ideas in this volume than letters. Some letters have two or three
 | | the charge of an ion, $z_+$ and $z_-$ | Chapters 2 and 7 |
 | $Z$ | the protons in a nucleus | Chapter 13 |
 | $\alpha$ | the fine-structure constant, 1/137.036, no unit | Chapter 13 |
-| $\beta$ | the coupling of two clouds side by side | Chapter 7 |
+| $\beta$ | the coupling of two neighbouring clouds | Chapter 7 |
 | $\gamma$ | the factor of relativity, 1 for slow bodies | Chapter 13 |
 | $\eta$ | viscosity, in Pa s | Chapters 8 and 10 |
+| $\lambda$ | wavelength, in nm | Chapters 5 and 11 |
 | $\nu$ | the number of ions in a formula | Chapter 2 |
 | | the frequency of a vibration | Chapter 4 |
 

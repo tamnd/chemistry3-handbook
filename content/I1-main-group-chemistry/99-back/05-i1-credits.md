@@ -29,6 +29,8 @@ These pictures are not ours, and each keeps its own licence. We cut some of them
 | white tin and grey tin, and beryllium | Alchemist-hp | CC BY-SA 3.0 |
 | ice in the soil of Mars | NASA/JPL | public domain |
 | an alchemist and his light, the lower part of a painting of 1771 | Joseph Wright of Derby | public domain |
+| the strip on a box of matches | Startaq | CC BY-SA 3.0 |
+| smog over Los Angeles, 1973 | Gene Daniels, U.S. Environmental Protection Agency | public domain |
 | the airship Hindenburg, 1937 | Sam Shere, Nationaal Archief | public domain |
 | lithium in ammonia, twice | Joshua Judkins | CC BY-SA 4.0 |
 | ponds of brine in the Atacama | NASA Earth Observatory, Lauren Dauphin | public domain |
