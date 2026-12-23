@@ -1,7 +1,7 @@
 ---
 title: Đường hơi
 source: content/P3-chemical-thermodynamics/09-ice-water-steam/03-the-vapour-line.md
-source_hash: 96ca25e0
+source_hash: 65154a53
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Vì sao khoai tây vẫn cứng? Khoai chín nhờ một biến đổi hoá họ
 Nồi áp suất xả hơi ra khi áp suất bên trong là 2,0 bar. Nước nóng đến đâu?
 
 Điểm bắt đầu vẫn là 1,013 bar ở 373,12 K. $\ln(2{,}0/1{,}013) = 0{,}680$, nên
-$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{}} - \frac{\qty{8.314}{} \times \qty{0.680}{}}{40650} = \qty{2.541e-3}{1/K}, $$
+$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{}} - \frac{\qty{8.314}{} \times \qty{0.680}{}}{\qty{40650}{}} = \qty{2.541e-3}{1/K}, $$
 và $T_2 = 393{,}5$ K, hay 120,4 °C. Bảng cho 120,2 °C. @fig:ice-pot vẽ cái nồi này.
 :::
 
