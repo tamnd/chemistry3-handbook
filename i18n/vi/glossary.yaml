@@ -1587,6 +1587,36 @@ entries:
     home: P2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: cathodic protection
+    vi: bảo vệ cathode
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overvoltage
+    vi: quá thế
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electrolyser
+    vi: máy điện phân
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fuel cell
+    vi: pin nhiên liệu
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: alumina
+    vi: alumina
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Faraday's law
+    vi: định luật Faraday
+    home: P2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P3 Chemical Thermodynamics
   - en: chemical potential
     vi: thế hoá học

@@ -36,7 +36,7 @@ Carbon that becomes $\ce{CO2}$ goes far downhill. Its way down pays for a part o
 How large is the least voltage in the hot cell?
 
 Two solids go in and a gas comes out, so the entropy grows, by 635 J/K for four moles of aluminium. The enthalpy is \qty{2171}{kJ}. We take both from the table at 25 °C and pretend that they do not change on the way up. At \qty{1233}{K}
-$$ \Delta G = 2171 - 1233 \times 0.635 = \qty{1388}{kJ}, \qquad E = \frac{\qty{1388000}{J/mol}}{12 \times \const[5]{F}} = \qty{1.20}{V}. $$
+$$ \Delta G = 2171 - 1233 \times \qty{0.635}{} = \qty{1388}{kJ}, \qquad E = \frac{\qty{1388000}{J/mol}}{12 \times \const[5]{F}} = \qty{1.20}{V}. $$
 The engineers use 1.2 V too [@doe2007]. We left out that the aluminium melts, and it hardly matters.
 :::
 
@@ -50,7 +50,7 @@ How much charge does it take, and how much energy?
 One kilogram is $1000/26.98 = \qty{37.1}{mol}$. Each atom takes three electrons, so
 $$ Q = 3 \times \qty{37.1}{mol} \times \const[5]{F} = \qty{1.07e7}{C}. $$
 Divide by the 3600 seconds of an hour, and it is 2980 A h. This is fixed, whatever the voltage is. The energy is charge times voltage, and one kilowatt hour (kWh) is 3.6 MJ. At the least voltage it would be
-$$ \qty{2980}{A.h} \times \qty{1.20}{V} = 3.6\ \mathrm{kWh}. $$
+$$ \qty{2980}{A.h} \times \qty{1.20}{V} = \qty{3.6}{}\ \mathrm{kWh}. $$
 A real cell runs at about 4.6 V, and then it is 13.7 kWh, if no electron is lost.
 :::
 
