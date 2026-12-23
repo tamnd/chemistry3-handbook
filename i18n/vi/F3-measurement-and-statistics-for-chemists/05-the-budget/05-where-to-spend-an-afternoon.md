@@ -12,7 +12,7 @@ Nhiều người bơm đầy cốc hết lần này đến lần khác, vì tron
 
 ## Thử trên giấy trước {#sec:bud-ask-first}
 
-Lấy một thay đổi, đặt con số mới của nó vào bảng, rồi cộng lại các bình phương. Câu hỏi dự đoán ở đầu chương chính là một thay đổi như thế. Một cái cân tốt gấp mười lần làm dòng thứ hai giảm từ 1,15 xuống 0,12 phần trăm. Tổng đi từ 2,62 đến 2,35 phần trăm. Hầu như không nhỏ đi: đó là câu trả lời đúng, và nó dành cho một dụng cụ đắt hơn cả chiếc xe đạp của bạn.
+Lấy một thay đổi, đặt con số mới của nó vào bảng, rồi cộng lại các bình phương. Câu hỏi dự đoán ở đầu chương chính là một thay đổi như thế. Một cái cân tốt gấp mười lần làm dòng thứ hai giảm từ 1,15 xuống 0,12 phần trăm. Tổng giảm từ 2,62 xuống 2,35 phần trăm. Hầu như không nhỏ đi: đó là câu trả lời đúng, dù dụng cụ ấy đắt hơn cả chiếc xe đạp của bạn.
 
 Đây là năm cách dùng buổi chiều. Số phút là do chúng tôi phỏng đoán.
 
@@ -48,7 +48,7 @@ Mười đồng xu trên cái cân ở đầu chương. Cân hiện nhiều hơn
 Vậy cái cân đúng là hiện quá nhiều, và câu trả lời thứ hai trong cuộc bỏ phiếu cũng không sai. Chia cho hệ số ấy, khối lượng riêng của nước trở thành
 $$ \rho = \frac{\qty{1.015}{g/mL}}{\qty{1.0145}{}} = \qty{1.001}{g/mL} \pm \qty{0.024}{g/mL}. $$
 
-Hãy xem mười phút ấy đã làm được gì. Con số chuyển từ 1,015 đến 1,001, tức là đi được phần lớn quãng đường đến giá trị trong bảng. Phần ± đi từ 0,027 đến 0,024 và hầu như không khá hơn. Cả hai điều đều đúng. Bạn đã bỏ được một phần lớn của sai số mà bạn có, nhưng bạn vẫn không thể biết điều đó, vì các vạch vẫn có thể lệch 4 phần trăm như trước. Nếu không có bảng tra, nước không nói cho bạn biết được.
+Hãy xem mười phút ấy đã làm được gì. Con số chuyển từ 1,015 xuống 1,001, tức là đi được phần lớn quãng đường đến giá trị trong bảng. Phần ± giảm từ 0,027 xuống 0,024 và hầu như không khá hơn. Cả hai điều đều đúng. Bạn đã bỏ được một phần lớn của sai số mà bạn có, nhưng bạn vẫn không thể biết điều đó, vì các vạch vẫn có thể lệch 4 phần trăm như trước. Nếu không có bảng tra, nước không nói cho bạn biết được.
 
 Còn một điều đã lẳng lặng đi vào phép tính này. Mười đồng xu nặng 75 g, còn nước nặng 51 g. Ta đã giả thiết rằng ở cả hai chỗ cân sai cùng một hệ số. @sec:tru-offset-or-factor có phép thử cho việc đó.
 
