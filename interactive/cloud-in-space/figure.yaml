@@ -16,7 +16,7 @@ inputs:
     step: 5
     start: 15
   - key: ball
-    label: {en: "Radius of the inner ball, nm", vi: "Bán kính hình cầu trong, nm"}
+    label: {en: "Radius of the inner ball, nm", vi: "Bán kính hình cầu bên trong, nm"}
     min: 0.5
     max: 5
     step: 0.1
@@ -37,16 +37,16 @@ readout:
 say:
   empty:
     en: "Only the ion in the middle is in this ball. In 0.1 mol/L there is much room."
-    vi: "Trong hình cầu này chỉ có ion ở giữa. Ở 0,1 mol/L còn rất nhiều chỗ trống."
+    vi: "Trong hình cầu này chỉ có ion ở giữa. Ở 0,1 mol/L có rất nhiều chỗ."
   less:
     en: "In this moment the ions inside do not yet balance the one in the middle."
     vi: "Ở khoảnh khắc này, các ion bên trong chưa cân bằng được ion ở giữa."
   even:
     en: "In this moment the ball has no charge in all. Make it a little larger, and that can change."
-    vi: "Ở khoảnh khắc này, hình cầu không mang điện. Làm nó to hơn một chút, điều đó có thể thay đổi."
+    vi: "Ở khoảnh khắc này, hình cầu không mang điện. Hãy làm nó to hơn một chút, và điều ấy có thể đổi."
   over:
     en: "In this moment there are more minus ions than the middle needs. Only the mean of many moments is smooth."
-    vi: "Ở khoảnh khắc này, ion âm nhiều hơn mức ion ở giữa cần. Chỉ trung bình của nhiều khoảnh khắc mới trơn tru."
+    vi: "Ở khoảnh khắc này, có nhiều ion âm hơn mức ion ở giữa cần. Chỉ trung bình của nhiều khoảnh khắc mới nhẵn đều."
 checks:
   - in: {turn: 20, tilt: 15, ball: 1}
     out: {minus: 0, plus: 0, charge: 1, say: empty}

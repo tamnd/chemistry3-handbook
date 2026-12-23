@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-05-problem-unknown-acid from figs/A1/a1-05-problem-unknown-acid.py, function unknown; fig:abt-unknown -->
-<metadata id="m3-figure">{"name": "a1-05-problem-unknown-acid", "source": "figs/A1/a1-05-problem-unknown-acid.py", "function": "unknown", "labels": ["fig:abt-unknown"], "sha256": "25b6b49cbb8c51d4d55d0e0fe6a3345afd28b02d7de94a35abb1f48ee799b317", "kind": "graph", "alt": "A titration curve from pH 2.8 at 0 mL through pH 4.2 at 10 mL to a cliff at 20 mL and pH 11.8 at 25 mL, with a fine grid for reading."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-problem-unknown-acid", "source": "figs/A1/a1-05-problem-unknown-acid.py", "function": "unknown", "labels": ["fig:abt-unknown"], "sha256": "80624772f3cbaceab02d51583b5fa3044c1d4300e9a638c84b02078682fbff8c", "kind": "graph", "alt": "A titration curve from pH 2.8 at 0 mL through pH 4.2 at 10 mL to a cliff at 20 mL and pH 11.8 at 25 mL, with a fine grid for reading."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

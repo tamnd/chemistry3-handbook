@@ -21,7 +21,7 @@ Bower and Bates did not want to titrate anything. They wanted recipes for soluti
 1. *Draw.* Plot the pH against $x$. How many millilitres should the end need? Is the end in the table?
 2. *Read.* The salt has one proton left to give. At which $x$ is half of it gone, and what is the pH there?
 3. *Compute.* The flask always has 100 mL, so the balance of charge is simpler than before. Potassium and phthalate have 0.050 mol/L, and $x$ mL of the base bring $x \cdot 0.001$ mol/L of sodium:
-$$ x = 1000\,\bigl[(\bar{z} - 1)\cdot 0.050 - \Delta\bigr] . $$
+$$ x = 1000\,\bigl[(\bar{z} - 1)\cdot \qty{0.050}{} - \Delta\bigr] . $$
 The constants of phthalic acid are 2.950 and 5.408 [@harveyacpka2026]. Compute $x$ for pH 4.5, 5.0 and 5.5. Compare with the table. Do the points lie above or below your curve?
 4. *Find the end without seeing it.* Multiply each of the last eight $x$ by $10^{-\mathrm{pH}}$. Plot the products against $x$. Draw a straight line through them. Where does it meet the axis?
 5. *What is wrong with the curve?* Try one change: another number for the second constant. Which number brings your three points onto the table?

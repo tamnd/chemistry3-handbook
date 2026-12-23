@@ -1,0 +1,52 @@
+# A2, chapter 11. Carvacrol as a model. The reader turns the OH group round its bond to the ring, and two distances run along.
+# The places are those of structures/carvacrol.yaml (MMFF94, RDKit 2026.09.3); only the hydrogen atom of the OH is moved, and the energy of the turned
+# molecule was not computed. The still picture is figs/A2/a2-11-turn-and-measure.py.
+uses: space
+inputs:
+  - key: oh
+    label: {en: "Turn the OH group, degrees (0: towards c)", vi: "Xoay nhóm OH, độ (0: về phía c)"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Turn the molecule, degrees", vi: "Xoay ngang phân tử, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 8
+  - key: tilt
+    label: {en: "Tilt the molecule, degrees", vi: "Nghiêng phân tử, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: toc
+    label: {en: "From the H of the OH to c", vi: "Từ H của nhóm OH đến c"}
+    unit: "Å"
+    digits: 2
+  - key: tome
+    label: {en: "From the H of the OH to the nearest H of the CH₃ group", vi: "Từ H của nhóm OH đến H gần nhất của nhóm CH₃"}
+    unit: "Å"
+    digits: 2
+say:
+  c:
+    en: "The OH is turned to c. An effect between the two would be clear here."
+    vi: "Nhóm OH quay về phía c. Ở đây hiệu ứng giữa hai bên sẽ rõ."
+  between:
+    en: "The H of the OH is out of the plane of the ring, and neither neighbour is near."
+    vi: "H của nhóm OH nằm ngoài mặt phẳng của vòng, và không bên nào ở gần."
+  me:
+    en: "The OH is turned to the CH₃ group. Now c is far, and the sixth power leaves little of its effect."
+    vi: "Nhóm OH quay về phía nhóm CH₃. Bây giờ c ở xa, và lũy thừa bậc sáu để lại rất ít hiệu ứng với c."
+# The two distances were computed with numpy from the record, with a turn of the hydrogen atom round the line from carbon 1 to the oxygen atom.
+checks:
+  - in: {oh: 0, turn: 8, tilt: 12}
+    out: {toc: 2.2126906697502937, tome: 3.7457482563567988, say: c}
+  - in: {oh: 90, turn: 0, tilt: 0}
+    out: {toc: 2.974713960468073, tome: 2.7611438903287566, say: between}
+  - in: {oh: 180, turn: 40, tilt: -20}
+    out: {toc: 3.577966782015632, tome: 2.1218020462155844, say: me}
+  - in: {oh: 150, turn: 8, tilt: 12}
+    out: {toc: 3.5031778445819626, tome: 2.078251060412888, say: me}

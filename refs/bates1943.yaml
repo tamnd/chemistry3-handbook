@@ -11,3 +11,5 @@ doi: 10.6028/jres.030.012
 url: https://doi.org/10.6028/jres.030.012
 open: true
 note: Table 5 has the second pKa of phosphoric acid at 13 temperatures, 7.198 ± 0.0010 at 25 °C; Tables 8 to 12 have the pH of phosphate mixtures. A work of the US government.
+uses:
+  F5/09: "The second constant of phosphoric acid, and sixteen buffers whose pH the program computes again."

@@ -1,0 +1,84 @@
+# I2 Coordination Chemistry (quantities/README.md)
+#
+# I2 takes the letters of P2 and I1 for energies, constants and rates. The entries here are the signs that are new in I2 or that have another meaning than in those volumes (docs/plan/volumes/I2.md, Section 1). A gap, the cost of a pair and the two shifts are wave numbers, as the instrument gives them; the energy of one mole is N_A h c times the wave number. K_1 and the other steps take the entry of K. The writer of a chapter adds its own.
+
+- symbol: \Lambda_\mathrm{m}
+  name: molar conductivity
+  dim: M^-1 T^3 I^2 N^-1
+  unit: S m^2/mol
+  home: I2/01-werner-against-jorgensen
+- symbol: \Delta_\mathrm{o}
+  name: gap in an octahedron
+  dim: L^-1
+  unit: 1/m
+  home: I2
+- symbol: \Delta_\mathrm{t}
+  name: gap in a tetrahedron
+  dim: L^-1
+  unit: 1/m
+  home: I2
+- symbol: P
+  name: pairing energy
+  dim: L^-1
+  unit: 1/m
+  home: I2
+- symbol: \chi_\mathrm{m}
+  name: molar magnetic susceptibility
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: I2
+- symbol: \mu_\mathrm{eff}
+  name: effective magnetic moment
+  dim: I L^2
+  unit: A m^2
+  home: I2
+- symbol: n
+  name: number of unpaired electrons
+  dim: 1
+  unit: 1
+  home: I2/06-high-spin-and-low-spin
+- symbol: e_\sigma
+  name: shift of a d orbital by one ligand along the bond
+  dim: L^-1
+  unit: 1/m
+  home: I2/08-from-charges-to-orbitals
+- symbol: e_\pi
+  name: shift of a d orbital by one ligand beside the bond
+  dim: L^-1
+  unit: 1/m
+  home: I2/08-from-charges-to-orbitals
+- symbol: K_n
+  name: stepwise constant
+  dim: 1
+  unit: 1
+  home: I2
+- symbol: \beta_n
+  name: constant for several ligands together
+  dim: 1
+  unit: 1
+  home: I2
+- symbol: \bar{n}
+  name: mean number of ligands on a metal
+  dim: 1
+  unit: 1
+  home: I2
+- symbol: \alpha_n
+  name: share of the metal that carries a number of ligands
+  dim: 1
+  unit: 1
+  home: I2
+- symbol: I
+  name: ionic strength
+  dim: N L^-3
+  unit: mol/m^3
+  home: I2
+- symbol: k_\mathrm{ex}
+  name: rate constant of an exchange
+  dim: T^-1
+  unit: 1/s
+  home: I2/12-ligands-that-come-and-go
+- symbol: \tau
+  name: mean time that one ligand stays
+  dim: T
+  unit: s
+  home: I2/12-ligands-that-come-and-go

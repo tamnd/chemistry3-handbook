@@ -27,7 +27,7 @@ chbFigure("bath-or-bare", (function () {
       }
       out.push(text("lab", 4, 15, "°C", "start"));
       out.push(text("lab", (X0 + G0) / 2, Y0 + 20, v.bath ? (vi ? "bể" : "bath") : (vi ? "bếp" : "plate")));
-      out.push(text("lab", (G0 + G1) / 2, Y0 + 20, vi ? "thủy tinh" : "glass"));
+      out.push(text("lab", (G0 + G1) / 2, Y0 + 20, vi ? "thuỷ tinh" : "glass"));
       out.push(text("lab", (G1 + X1) / 2, Y0 + 20, vi ? "chất lỏng" : "liquid"));
       d = "M" + G0 + " " + py(m.outer).toFixed(1) + "L" + G1 + " " + py(m.inner).toFixed(1);
       for (k = 1; k <= 20; k++) {

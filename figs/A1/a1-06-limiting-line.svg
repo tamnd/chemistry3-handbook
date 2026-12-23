@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="201.67pt" viewBox="0 0 365.91 201.67">
 <!-- figure a1-06-limiting-line from figs/A1/a1-06-limiting-line.py, function line; fig:act-limiting-line -->
-<metadata id="m3-figure">{"name": "a1-06-limiting-line", "source": "figs/A1/a1-06-limiting-line.py", "function": "line", "labels": ["fig:act-limiting-line"], "sha256": "8a2a98f97adf5da19dc388e8532d7d0c4cd83fea32f0a17b31a1e2d9c8ba011a", "kind": "graph", "alt": "The logarithm of the activity coefficient against the root of the ionic strength. Three straight lines go down from zero, for one, two and three charges, with slopes as 1 to 4 to 9. Dots for table salt follow the first line and then lie above it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-limiting-line", "source": "figs/A1/a1-06-limiting-line.py", "function": "line", "labels": ["fig:act-limiting-line"], "sha256": "fc05f2f89d7d50ddb532d4d68c600b87d94d3c01d7618f67375231478250b7d8", "kind": "graph", "alt": "The logarithm of the activity coefficient against the root of the ionic strength. Three straight lines go down from zero, for one, two and three charges, with slopes as 1 to 4 to 9. Dots for table salt follow the first line and then lie above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
