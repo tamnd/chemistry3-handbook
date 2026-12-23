@@ -1,0 +1,55 @@
+# P3, chapter 11. Units of sugar (1 piece), table salt (2) and calcium chloride (3) in a beaker, and the lowering of the freezing point: counted
+# and measured. The still picture is figs/P3/p3-11-count-the-pieces.py. One unit in the drawing stands for 0.1 mol in 1 kg of water. The measured
+# lowerings are those of data/P3/freezing-lowerings-1928, straight between two rows.
+inputs:
+  - key: s
+    label: {en: "1 sugar, 2 table salt, 3 calcium chloride", vi: "1 đường, 2 muối ăn, 3 canxi clorua"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Units in 1 kg of water (mol)", vi: "Lượng chất trong 1 kg nước (mol)"}
+    min: 0.1
+    max: 1
+    step: 0.1
+    start: 0.6
+readout:
+  - key: n
+    label: {en: "Particles in the drawing", vi: "Số hạt trong hình"}
+    unit: ""
+    digits: 0
+  - key: ideal
+    label: {en: "Lowering if all count fully", vi: "Độ hạ nếu mọi hạt đều tính đủ"}
+    unit: "K"
+    digits: 2
+  - key: real
+    label: {en: "Lowering, measured", vi: "Độ hạ đo được"}
+    unit: "K"
+    digits: 2
+  - key: i
+    label: {en: "One unit counts as", vi: "Một đơn vị được tính như"}
+    unit: ""
+    digits: 2
+say:
+  sugar:
+    en: "Sugar stays whole. One unit is one particle, and in a thin solution it counts as 1.0."
+    vi: "Đường vẫn nguyên phân tử. Một đơn vị là một hạt, và trong dung dịch loãng nó được tính là 1,0."
+  salt:
+    en: "Table salt falls into two ions. It counts as a little less than 2, because the ions hold each other."
+    vi: "Muối ăn tách thành hai ion. Nó được tính hơi ít hơn 2, vì các ion giữ lấy nhau."
+  three:
+    en: "Calcium chloride falls into three ions. Near 1 mol/kg it counts as more than 3, because its ions hold much water."
+    vi: "Canxi clorua tách thành ba ion. Gần 1 mol/kg nó được tính hơn 3, vì các ion của nó giữ nhiều nước."
+# computed again in Python from the same table
+checks:
+  - in: {s: 1, b: 0.1}
+    out: {n: 1, ideal: 0.186, real: 0.188, i: 1.0107526881720428, say: sugar}
+  - in: {s: 1, b: 1}
+    out: {n: 10, ideal: 1.86, real: 2.06, i: 1.10752688172043, say: sugar}
+  - in: {s: 2, b: 0.6}
+    out: {n: 12, ideal: 2.232, real: 2.02, i: 1.8100358422939067, say: salt}
+  - in: {s: 3, b: 0.3}
+    out: {n: 9, ideal: 1.674, real: 1.434, i: 2.569892473118279, say: three}
+  - in: {s: 3, b: 1}
+    out: {n: 30, ideal: 5.58, real: 5.85, i: 3.14516129032258, say: three}

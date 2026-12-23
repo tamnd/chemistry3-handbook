@@ -1,0 +1,15 @@
+key: silvanava2022
+type: article
+authors: [Valter Silva-Nava, Ernesto M. Hernández-Cooper, Jesús Enrique Chong-Quero, José A. Otero]
+title: "Thermophysical Characterization of Paraffin Wax Based on Mass-Accommodation Methods Applied to a Cylindrical Thermal Energy-Storage Unit"
+journal: Molecules
+volume: 27
+issue: 4
+year: 2022
+pages: "1189"
+doi: 10.3390/molecules27041189
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8876929/
+open: true
+note: A paraffin wax that melts at 55 °C. Its density is 849 kg/m³ as a solid at 20 °C and 735 kg/m³ as a liquid at 70 °C.
+uses:
+  S14/10: The densities of solid and melted wax.

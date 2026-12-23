@@ -1,0 +1,14 @@
+id: butane-2-3-diol-2r3r
+name: (2R,3R)-butane-2,3-diol
+formula: C4H10O2
+charge: 0
+smiles: "C[C@@H](O)[C@@H](C)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [-0.433, 0.25]
+    - [-1.299, -0.25]
+    - [-0.433, 1.25]

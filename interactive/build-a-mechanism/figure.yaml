@@ -1,0 +1,67 @@
+# P4, chapter 4. The reader switches four steps on and off: A to I, I to A, I and B to P, P to I and B. The table gets a column for each step,
+# and the curves are computed from its rows with the method of Runge and Kutta in 1200 steps. The constants are invented: 0.30, 0.10 and
+# 0.05 per minute and 0.50 L/(mmol min), start 1.0 mmol/L of A and of B. The still picture is figs/P4/p4-04-build-a-mechanism.py: all four on.
+inputs:
+  - key: s1
+    label: {en: "Step A to I (0 off, 1 on)", vi: "Bước A thành I (0 tắt, 1 bật)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: b1
+    label: {en: "Back, I to A (0 off, 1 on)", vi: "Đường về, I thành A (0 tắt, 1 bật)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: s2
+    label: {en: "Step I + B to P (0 off, 1 on)", vi: "Bước I + B thành P (0 tắt, 1 bật)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: b2
+    label: {en: "Back, P to I + B (0 off, 1 on)", vi: "Đường về, P thành I + B (0 tắt, 1 bật)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: n
+    label: {en: "Steps in the list", vi: "Số bước trong danh sách"}
+    digits: 0
+  - key: sums
+    label: {en: "Independent sums that never change", vi: "Số tổng độc lập không bao giờ đổi"}
+    digits: 0
+  - key: p
+    label: {en: "P after 30 minutes", vi: "P sau 30 phút"}
+    unit: "mmol/L"
+    digits: 2
+  - key: i
+    label: {en: "I after 30 minutes", vi: "I sau 30 phút"}
+    unit: "mmol/L"
+    digits: 2
+say:
+  idle:
+    en: "The vessel holds only A and B, and no step in your list can start with them. Nothing happens."
+    vi: "Trong bình chỉ có A và B, và không bước nào trong danh sách của bạn bắt đầu được với chúng. Không có gì xảy ra."
+  hidden:
+    en: "A turns into I, and no step turns I into P. After 30 minutes there is {i} of I."
+    vi: "A thành I, và không bước nào biến I thành P. Sau 30 phút có {i} I."
+  oneway:
+    en: "P is made, and a way back is missing. In nature each step has one, even when it is slow."
+    vi: "P được tạo ra, và còn thiếu một đường về. Trong tự nhiên bước nào cũng có đường về, dù chậm."
+  all:
+    en: "All four steps run. The mixture comes to rest with {p} of P and {i} of I, and the steps go on in both directions."
+    vi: "Cả bốn bước đều chạy. Hỗn hợp tiến đến trạng thái yên với {p} P và {i} I, còn các bước vẫn tiếp diễn theo cả hai chiều."
+checks:
+  - in: {s1: 0, b1: 1, s2: 1, b2: 1}
+    out: {n: 3, sums: 2, p: 0, i: 0, say: idle}
+  # At rest by hand: I = 3 A and P = 10 I B, with A + I + P = 1 and B + P = 1. So 120 A^2 + 4 A - 1 = 0, A = 0.0761, I = 0.228, P = 0.696.
+  - in: {s1: 1, b1: 1, s2: 1, b2: 1}
+    out: {n: 4, sums: 2, p: 0.6945555316086877, i: 0.2287744486998019, say: all}
+  # By hand: I = 0.75 (1 - exp(-0.40 x 30)) = 0.749995.
+  - in: {s1: 1, b1: 1, s2: 0, b2: 0}
+    out: {n: 2, sums: 3, p: 0, i: 0.7499953918407306, say: hidden}
+  - in: {s1: 1, b1: 0, s2: 1, b2: 0}
+    out: {n: 2, sums: 2, p: 0.9245168234973036, i: 0.07535976669858158, say: oneway}
