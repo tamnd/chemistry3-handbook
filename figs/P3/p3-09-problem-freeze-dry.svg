@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="190.87pt" viewBox="0 0 302.5 190.87">
 <!-- figure p3-09-problem-freeze-dry from figs/P3/p3-09-problem-freeze-dry.py, function chamber; fig:ice-problem-dry -->
-<metadata id="m3-figure">{"name": "p3-09-problem-freeze-dry", "source": "figs/P3/p3-09-problem-freeze-dry.py", "function": "chamber", "labels": ["fig:ice-problem-dry"], "sha256": "c49af7c7cba226e5f5e0e208100e5cadc3c4639bb98b1a986015aec6cf8fc7ea", "kind": "apparatus", "alt": "A closed steel chamber. At the left a frozen brown block at minus 20 degrees lies on a shelf with a small heater under it. Arrows go through the thin vapour to a colder plate at minus 50 degrees at the right, which has a coat of ice. A pipe goes to a pump."}</metadata>
+<metadata id="m3-figure">{"name": "p3-09-problem-freeze-dry", "source": "figs/P3/p3-09-problem-freeze-dry.py", "function": "chamber", "labels": ["fig:ice-problem-dry"], "sha256": "2f54a6a6583c79475f3c499635de143a8ab1dd6ba5b841e719c9b5dc85d4cfc0", "kind": "apparatus", "alt": "A closed steel chamber. At the left a frozen brown block at minus 20 degrees lies on a shelf with a small heater under it. Arrows go through the thin vapour to a colder plate at minus 50 degrees at the right, which has a coat of ice. A pipe goes to a pump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -91,10 +91,10 @@
 <path fill="none" stroke-width="1.793" stroke="#be123c" stroke-miterlimit="10" d="M 37.39 -135.64 L 42.89 -132.12 L 48.39 -135.64 L 53.91 -132.12 L 59.41 -135.64 L 64.91 -132.12 L 70.44 -135.64 L 75.94 -132.12 L 81.44 -135.64 L 86.97 -132.12 L 92.47 -135.64 L 97.97 -132.12 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
 <path fill="#6b7280" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 188.87 -131.58 L 197.15 -131.58 L 197.15 -42.21 L 188.87 -42.21 Z M 188.87 -131.58 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
 <path fill="#dfe6fa" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 188.87 -131.58 L 181.17 -120.76 L 179.24 -93.66 L 181.99 -61.14 L 188.87 -42.21 Z M 188.87 -131.58 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
-<path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 56.66 -84.19 C 56.66 -84.19 99.64 -57.36 115.88 -53.04 C 132.12 -48.71 173.74 -53.04 170.01 -52.65 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
-<path fill="#b45309" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.993, 0.103, 0.103, -0.993, 165.531, 54.953)"/>
-<path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 81.44 -88.24 C 81.44 -88.24 115.46 -76.58 128.27 -74.69 C 141.08 -72.82 173.74 -74.69 169.99 -74.48 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
-<path fill="#b45309" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.997, 0.057, 0.057, -0.997, 165.509, 76.859)"/>
+<path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 73.19 -84.19 C 73.19 -84.19 110.21 -57.36 124.16 -53.04 C 138.11 -48.71 173.74 -53.04 170.01 -52.59 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
+<path fill="#b45309" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.991, 0.12, 0.12, -0.991, 165.543, 54.846)"/>
+<path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 89.72 -88.24 C 89.72 -88.24 120.75 -76.58 132.41 -74.69 C 144.07 -72.82 173.74 -74.69 169.99 -74.45 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
+<path fill="#b45309" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.996, 0.063, 0.063, -0.996, 165.511, 76.823)"/>
 <path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 106.24 -104.48 C 106.24 -104.48 131.32 -102.17 140.69 -101.79 C 150.05 -101.42 173.74 -101.79 169.99 -101.73 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
 <path fill="#b45309" stroke-width="1.049" stroke="#b45309" stroke-miterlimit="10" d="M 4.67 0 L 1.74 1.07 L 2.73 0 L 1.74 -1.07 Z M 4.67 0 " transform="matrix(0.998, 0.016, 0.016, -0.998, 165.499, 104.172)"/>
 <path fill="#b4bbc4" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 221.93 -135.64 L 252.23 -135.64 L 252.23 -124.81 L 221.93 -124.81 Z M 221.93 -135.64 " transform="matrix(0.998, 0, 0, -0.998, -1.746, 2.645)"/>
@@ -134,13 +134,13 @@
 <use xlink:href="#glyph-0-1" x="141.421" y="121.316"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-0" x="53.537" y="82.832"/>
-<use xlink:href="#glyph-1-1" x="59.338" y="82.832"/>
-<use xlink:href="#glyph-1-2" x="63.5" y="82.832"/>
+<use xlink:href="#glyph-1-0" x="34.293" y="92.284"/>
+<use xlink:href="#glyph-1-1" x="40.094" y="92.284"/>
+<use xlink:href="#glyph-1-2" x="44.257" y="92.284"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-12" x="69.901" y="82.832"/>
-<use xlink:href="#glyph-0-13" x="72.291" y="82.832"/>
+<use xlink:href="#glyph-0-12" x="50.657" y="92.284"/>
+<use xlink:href="#glyph-0-13" x="53.047" y="92.284"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-0" x="137.419" y="46.321"/>
