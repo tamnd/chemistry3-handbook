@@ -1,0 +1,10 @@
+title: Hình dạng của đường cong tắt dần
+budget: 44
+concepts: [integrated-rate-law, isolation-method]
+figures: [p4-02-opening-four-curves, p4-02-full-surface, p4-02-line-that-must-break, p4-02-order-is-room, p4-02-busy-enzyme, p4-02-check-order-zero, p4-02-each-its-own-line, p4-02-order-dial, p4-02-some-curves-end, p4-02-half-lives-as-steps, p4-02-ratio-against-order, p4-02-unit-of-k, p4-02-three-views-tank-and-gas, p4-02-check-two-half-lives, p4-02-lonely-among-many, p4-02-excess-is-enough, p4-02-excess-slider, p4-02-k-prime-against-b, p4-02-check-undo-the-excess, p4-02-two-that-both-matter, p4-02-scarce-partner, p4-02-log-of-a-ratio, p4-02-check-mixture, p4-02-four-ways-map, p4-02-initial-rates-on-logs, p4-02-how-far-to-follow, p4-02-follow-longer, p4-02-dye-that-fades, p4-02-dye-with-hydroxide, p4-02-two-orders-for-one-dye, p4-02-lab-bottle-setting, p4-02-lab-example-heights, p4-02-data-lab-three-points, p4-02-the-point-that-decides, p4-02-error-coefficient-is-order, p4-02-error-bends-so-first, p4-02-problem-high-start, p4-02-problem-order-that-moves, p4-02-answer-next-runs, p4-02-summary-orders]
+data: [crystal-violet-2020]
+sources: [atkins2016, bain2018a, becker2017, brandriet2018, flowers2019, leicester1952, salahudeen2020, wilhelmy1850]
+source: content/P4-chemical-kinetics/02-the-shape-of-a-fading-line/chapter.yaml
+source_hash: 845daf65
+translator: agent:vi-2026-12
+reviewed_by: ""

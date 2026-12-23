@@ -2637,6 +2637,16 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: pseudo-first-order
+    vi: giả bậc một
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crystal violet
+    vi: tím tinh thể
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P7 Electrochemistry
   - en: Nernst equation
     vi: phương trình Nernst
