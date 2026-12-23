@@ -14,7 +14,7 @@ Ethanoic acid gives its proton away. The proton is the same for every acid. The 
 
 P2, Chapter 8, asked you to look there. Here is the rule in full, with its limits.
 
-::: law law:whe-stable-anion (The better the charge is held, the stronger the acid) {lean="none: a rule from measured values, with exceptions"}
+::: law law:whe-stable-anion (The better the charge is held, the stronger the acid) {evidence=lab:whe-halogens lean="none: a rule from measured values, with exceptions"}
 Compare two acids in the same solvent. The acid whose base is lower in energy, measured from the acid itself, gives its proton away more easily. In short: a stronger acid has a weaker base.
 :::
 
@@ -66,19 +66,19 @@ On the left the chance to find an electron at each distance from a carbon nucleu
 
 It is the small hill on the left that counts. There the electron is inside the inner shell and feels nearly the whole pull of the nucleus. In this model an s electron is within 0.15 Å of the nucleus in 3 percent of all looks, and a p electron in 0.3 percent. So an s electron is held better than a p electron, and a pair is held better when its orbital has more s in it.
 
-::: warning (The holders can fight each other)
+::: pitfall pit:whe-holders-fight (The holders can point in different directions)
 Ethyne has its charge on carbon and ammonia on nitrogen. The first question says that ammonia is the stronger acid. But ethyne has 25 and ammonia has 35. The orbital has beaten the atom, by ten powers of ten. So the four questions are a way to look, and not a list in which the first answer always wins. When two holders point in different directions, look up the number.
 :::
 
 ## When the base has no charge {#sec:whe-bases}
 
-The rule works for bases that are neutral, too. Take two relatives of ammonia, methylamine, $\ce{CH3NH2}$, and aniline, a ring of benzene with a group $\ce{NH2}$. Each takes a proton at its nitrogen atom. The acids that are made have the values 10.66 and 4.60. So aniline holds the proton a million times less well than methylamine. Why?
+The rule works for bases that are neutral, too. Take two relatives of ammonia, methylamine, $\ce{CH3NH2}$, and aniline, a ring of benzene with a group $\ce{NH2}$. Each takes a proton at its nitrogen atom. The acids that are made have the values 10.66 and 4.60. So aniline holds the proton a million times less well than methylamine. Why? @fig:whe-amines has the answer.
 
 ::: figure fig:whe-amines {fig=o1-03-amine-and-anilinium width=1}
 Above, two of the four drawings of aniline. The pair of nitrogen has a share in the ring. Below, the ion that is made with a proton. Its pair is a bond now, and it can no longer be shared.
 :::
 
-@fig:whe-amines has the answer. Here it is the *base* that has a shared pair, and the acid has none. In aniline the lone pair of nitrogen is spread a little into the ring, and that makes the molecule lower in energy. When a proton comes, the pair must make a bond with it, and the sharing is over. Methylamine has nothing to lose. So aniline is the weaker base, and its acid is the stronger one. It is the same rule as before.
+Here it is the *base* that has a shared pair, and the acid has none. In aniline the lone pair of nitrogen is spread a little into the ring, and that makes the molecule lower in energy. When a proton comes, the pair must make a bond with it, and the sharing is over. Methylamine has nothing to lose. So aniline is the weaker base, and its acid is the stronger one. It is the same rule as before.
 
 ## Four questions for any acid {#sec:whe-four-questions}
 

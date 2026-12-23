@@ -15,7 +15,7 @@ assert FOUR[2][2].with_hydrogens().atoms[8].symbol == "H"
 
 @figure("o1-03-problem-four-maps", size=(FULL, H), kind="structure",
         alt="Four charge maps without atoms. A: a large pale red round end, and a smaller pale blue end. B: a long shape with a red place in the middle of one side "
-            "and pale blue ends. C: a dark red and a dark blue place side by side at one end, and white elsewhere. D: a flat shape that is nearly white, with a "
+            "and pale blue ends. C: a red and a blue place side by side at one end, and nearly white elsewhere. D: a flat shape that is nearly white, with a "
             "pale red field.")
 def four(c):
     page(c, FULL, H)

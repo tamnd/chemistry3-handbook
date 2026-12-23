@@ -12,7 +12,7 @@ Think of a ladder with the strongest acids at the top. Each rung is a place for 
 Places for a proton, with the height to scale. On the left the acid that has it, on the right the base without it. The solid arrow goes down, from ethanoic acid to the hydrogencarbonate ion. The dashed arrow would have to go up, from phenol to the same ion.
 :::
 
-So the short rule is: **a proton goes from the acid with the lower number to the base of the acid with the higher number.** The weaker acid and the weaker base are what you find most of in the end. How much of them? This comes out of two constants that you know.
+So the short rule is: **a proton goes from the acid with the lower number to the base of the acid with the higher number**. The weaker acid and the weaker base are what you find most of in the end. How much of them? This comes out of two constants that you know.
 
 ::: derivation der:whe-k-from-two-pka (The constant of a proton transfer) {lean="none: a quotient of two constants and one logarithm"}
 Let the acid $\ce{HA}$ give its proton to the base $\ce{B-}$:
@@ -49,7 +49,7 @@ The curve is steep. With a difference of 0 half of the protons go over. With 2 u
 *Check.* One acid stands above the rung of soda and the other below it. The two answers must lie on different sides of 1, and they do.
 :::
 
-You know the first half of this from the kitchen, where vinegar and baking soda foam. Chemists use the pair as a test, and @fig:whe-soda has the numbers. An unknown substance that makes soda foam has a group COOH, or an acid that is at least as strong. A phenol does not foam. Phenol is no substance for the kitchen, for it burns the skin and is toxic when it touches it [@pubchem2026]. So this test belongs in a laboratory.
+You know the first half of this from the kitchen, where vinegar and baking soda foam. Chemists use the pair as a test, and @fig:whe-soda has the numbers. An unknown substance that makes soda foam has a group COOH, or an acid that is at least as strong. A phenol does not foam. Phenol is no substance for the kitchen, for it burns the skin, and it goes through the skin into the body and harms it there [@pubchem2026]. So this test belongs in a laboratory.
 
 ::: figure fig:whe-soda {fig=o1-03-soda-test-by-numbers width=1}
 Two acids and the same base. Above, ethanoic acid gives its proton to the hydrogencarbonate ion, and carbon dioxide leaves as a gas. Below, phenol keeps nearly all its protons.
@@ -79,15 +79,15 @@ The amide ion makes a good test of the last section, too. Nitrogen holds a charg
 
 ## The liquid sets the limits {#sec:whe-solvent}
 
-Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$.
+Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$. @fig:whe-solvent shows both ends.
 
 ::: figure fig:whe-solvent {fig=o1-03-solvent-sets-the-limit width=1}
 Water sets the limits. No acid that is much stronger than $\ce{H3O+}$ stays whole in water, and no base that is much stronger than $\ce{OH-}$ stays as it is.
 :::
 
-So in water the strongest acid that lasts is $\ce{H3O+}$, and the strongest base is $\ce{OH-}$, as @fig:whe-solvent shows. A base that is stronger needs a liquid with no proton to give at that price. Ethyne and amide, for example, can meet in liquid ammonia. There the limit is the amide ion itself. This is one of the reasons why organic chemists have so many bottles of solvents: the solvent decides which bases are possible.
+So in water the strongest acid that lasts is $\ce{H3O+}$, and the strongest base is $\ce{OH-}$. A base that is stronger needs a liquid with no proton to give at that price. Ethyne and amide, for example, can meet in liquid ammonia. There the limit is the amide ion itself. This is one of the reasons why organic chemists have so many bottles of solvents: the solvent decides which bases are possible.
 
-::: warning (Two numbers for water)
+::: pitfall pit:whe-two-waters (Two numbers for water)
 Some books print 14.00 for water, and others print 15.7. The second number is in one of the tables from which this chapter took a value [@libretextsalkynes2026]. Both describe the same water. They count it in two ways.
 
 - In a solution water is not one of the dissolved substances, and its amount hardly changes. So it is left out of the constant: $K_\mathrm{a} = [\ce{H3O+}][\ce{OH-}] = 10^{-14.00}$. Then $\ce{H3O+}$ has the number 0.

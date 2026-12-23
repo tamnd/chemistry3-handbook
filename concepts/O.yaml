@@ -36,6 +36,18 @@
     vi: dãy đồng đẳng
   home: O1/02-drawing-without-fear/03-families-that-climb
   prerequisites: [functional-group, carbon-skeleton]
+- id: electron-rich
+  term:
+    en: electron-rich
+    vi: giàu electron
+  home: O1/03-where-the-electrons-are/01-rich-and-poor
+  prerequisites: [electronegativity, polar-bond]
+- id: electron-poor
+  term:
+    en: electron-poor
+    vi: nghèo electron
+  home: O1/03-where-the-electrons-are/01-rich-and-poor
+  prerequisites: [electronegativity, polar-bond]
 - id: inductive-effect
   term:
     en: inductive effect

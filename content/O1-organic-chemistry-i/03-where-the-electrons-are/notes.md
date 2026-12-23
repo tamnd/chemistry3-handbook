@@ -4,15 +4,11 @@ title: Notes
 
 ## Where the numbers come from
 
-::: note {for=data}
 Nearly all $\mathrm{p}K_\mathrm{a}$ values of this chapter are from the digital table that IUPAC made from three printed collections [@iupac2026]. Each value has a record there, with the method, the temperature and mostly a word on how good it is. We took the value with the best word, and the set `acids-o1` names each record. For some acids the table has several values, and they differ by a few hundredths, or by a few tenths for the weakest ones.
 
 Values above 20 are of another kind. No one can measure them in water, for water itself would react first. They come from chains of comparisons in other liquids, and different books carry different numbers. In this chapter nothing depends on the exact value.
-:::
 
-::: note {for=data}
 The charge maps come from a calculation that we made for this volume with the free program PySCF [@sun2026]. It gives the field around a molecule. Then small charges are put on the atoms so that they make the same field, as nearly as they can. Such charges are one possible way to write a cloud as a list of numbers, and other ways give other numbers. The set `charges-o1` has them all, with the dipole moments as a test. The same colours, with the same scale, come back in Chapters 8, 10, 13 and 14.
-:::
 
 ## A story that is being rewritten
 

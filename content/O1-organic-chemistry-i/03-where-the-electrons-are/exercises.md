@@ -11,7 +11,7 @@ Draw these eight molecules with all lone pairs, and mark their rich and poor pla
 
 1. Which of the eight have no strong mark at all?
 2. In which of them is the poorest place a hydrogen atom, and in which is it a carbon atom?
-3. Take methanol and draw it in the two other views: a box with six molecules, turned as you would expect them in the liquid, and one sentence on what a person sees when methanol and water come together in one glass.
+3. Take methanol and draw it in the two other views. The first is a box with six molecules, turned as you would expect them in the liquid. The second is one sentence on what a person sees when methanol and water come together in one glass.
 :::
 
 ::: exercise exr:whe-missing-drawings {level=1 kind=context views=true}

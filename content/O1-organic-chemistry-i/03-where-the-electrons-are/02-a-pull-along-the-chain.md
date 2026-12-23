@@ -69,7 +69,7 @@ Next to the acid group the chlorine lowers the value by 1.99, a factor of about 
 So far we said that chlorine pulls electrons away and "makes the proton loose". That is a way of speaking, and it looks at the wrong end of the reaction. The balance is decided by both sides, the acid before and the ion after. Which of the two feels the chlorine more? The acid molecule has no charge. The ion has a full minus charge at its two oxygen atoms. A poor place near a neutral group changes little, and a poor place near a minus charge lowers its energy much. So look at the ion. @fig:whe-two-anions compares it with chlorine and without.
 
 ::: figure fig:whe-two-anions {fig=o1-03-trichloroethanoate-map width=1}
-The ethanoate ion and the trichloroethanoate ion in one scale of colours. Both have the charge −1. In the second ion the red is paler at the oxygen atoms, and a part of the charge has moved to the chlorine atoms. Calculated charges, as before.
+The ethanoate ion and the trichloroethanoate ion, both with the charge −1. On the scale of the molecules the whole skin of an ion would be dark red, so the ions have a scale of their own. In the second ion the red is paler at the oxygen atoms, and a part of the charge has moved to the chlorine atoms. Calculated charges, as before.
 :::
 
 Both ions carry one electron too many. In ethanoate nearly all of this charge is at the oxygen end. In trichloroethanoate the chlorine atoms take a share of it. A charge that is spread over more room costs less energy, for the parts of a charge push each other away. An acid whose anion is lower in energy is a stronger acid. The next sections make a rule of this.

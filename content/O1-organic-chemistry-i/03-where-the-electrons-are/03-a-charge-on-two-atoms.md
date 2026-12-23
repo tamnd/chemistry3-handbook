@@ -26,7 +26,7 @@ A charge at two places costs less than the same charge at one. The parts of a cl
 
 ## What is the second oxygen worth? {#sec:whe-worth}
 
-The $\mathrm{p}K_\mathrm{a}$ tells us, for it is an energy in disguise. P2, Chapter 5, has the relation between the constant of a balance and the Gibbs energy, $\Delta G^\circ = -RT\ln K$. With $\mathrm{p}K_\mathrm{a}$ in the place of $K$ and at 25 °C this becomes $\Delta G^\circ = 5.71 \text{ kJ/mol} \times \mathrm{p}K_\mathrm{a}$. So each unit on the scale is a step of 5.7 kJ/mol.
+The $\mathrm{p}K_\mathrm{a}$ tells us, for it is an energy in disguise. P2, Chapter 5, has the relation between the constant of a balance and the Gibbs energy, $\Delta G^\circ = -RT\ln K$. With $\mathrm{p}K_\mathrm{a}$ in the place of $K$ and at 25 °C this becomes $\Delta G^\circ = 5.71 \text{ kJ/mol} \times \mathrm{p}K_\mathrm{a}$. So each unit on the scale is a step of 5.7 kJ/mol. The next example works with this, and @fig:whe-two-valleys draws its result.
 
 ::: example ex:whe-vinegar-and-alcohol (Vinegar against alcohol)
 *Given.* Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.76$ and ethanol has 15.93. The table of IUPAC marks the second value as uncertain, for ethanol is a weaker acid than water itself [@iupac2026].
@@ -64,11 +64,11 @@ Compare two drawings of the same molecule or ion in this order:
 Drawings that are equal in all three have equal shares.
 :::
 
+The first line of @fig:whe-which-counts surprises many learners. A plus on oxygen looks bad, for oxygen has the larger pull. But in the other drawing carbon has only six electrons, and the first question comes before the third. We need this ion again in Chapter 4.
+
 ::: figure fig:whe-which-counts {fig=o1-03-which-drawing-counts width=1}
 One pair of drawings for each of the three questions. The left one of each pair counts more.
 :::
-
-The first line of @fig:whe-which-counts surprises many learners. A plus on oxygen looks bad, for oxygen has the larger pull. But in the other drawing carbon has only six electrons, and the first question comes before the third. We need this ion again in Chapter 4.
 
 ::: example ex:whe-phenol (Phenol, and a group that helps)
 *Phenol against ethanol.* The difference is $15.93 - 9.99 = 5.94$, so phenol is stronger by about $9 \times 10^5$.
@@ -85,7 +85,7 @@ This pair of numbers is one of the best reasons to believe in the drawings at al
 ## What the two heads do not say {#sec:whe-seesaw}
 
 ::: misconception mis:whe-seesaw (The charge swings from side to side)
-*"The minus is on the left oxygen, then on the right one, and so on, faster than we can see."* In a study with 180 students, most did not understand how the drawings and the real molecule belong together [@xue2020]. The word "resonance" and the sign with two heads both invite this mistake.
+*"The minus is on the left oxygen, then on the right one, and so on, faster than we can see."* In a study with 180 students, most did not understand how the drawings and the real molecule belong together [@xue2020]. The word "resonance" and the sign with two heads both invite this mistake. @sec:whe-homes says what the drawings stand for.
 
 The idea has consequences that can be tested, and they fail. An ion that swings would have one long bond and one short bond at each moment. The measured picture shows two equal ones. And a swing costs time and energy, while the real ion lies *lower* than either drawing would.
 

@@ -24,9 +24,9 @@ Notice what the definition does not say. It does not say that an atom *has* so a
 Eight molecules in one scale of colours. Red with a minus sign is rich, blue with a plus sign is poor. The charges on the atoms are calculated with quantum chemistry (B3LYP/def2-TZVPD with the program PySCF) and fitted to the field of the molecule. Nobody measured these colours.
 :::
 
-Take your time with this picture. Methane and ethene are pale nearly everywhere. Water, methanol and ammonia have a strong red side, and it is always the side of oxygen or nitrogen. In chloromethane the red is weaker, and it is spread over a large atom. The darkest blue sits on the hydrogens that are bound to oxygen. The hydrogens on carbon are much paler.
+Take your time with this picture. Methane and ethene are pale nearly everywhere. Water, methanol, ammonia and propan-2-one have a strong red side, and it is always the side of oxygen or nitrogen. In chloromethane the red is weaker, and it is spread over a large atom. The darkest blue sits on the hydrogens that are bound to oxygen. Most hydrogens on carbon are much paler, but the two of ethyne are not, and @sec:whe-orbital comes back to them.
 
-Can a map be wrong? It rests on a calculation, and a different method would give somewhat different numbers. There is a check. A molecule with a rich end and a poor end turns in an electric field, and its dipole moment can be measured. For these molecules the calculated moment lies within a tenth of a debye or so of the measured one. So trust the large differences on the map, and do not build on the small ones.
+Can a map be wrong? It rests on a calculation, and a different method would give somewhat different numbers. There is a check. A molecule with a rich end and a poor end turns in an electric field, and its dipole moment can be measured. For water, ammonia, methanol and chloromethane the calculated moment lies within a tenth of a debye of the measured one [@nelson1967]. So trust the large differences on the map, and do not build on the small ones.
 
 ## How to colour a skeleton by hand {#sec:whe-by-hand}
 
@@ -65,7 +65,7 @@ Chloromethane, methanol and ethene, each from two sides. A rich place on one sid
 
 Now a question on which many students fall. Chloromethane has one C-Cl bond, and tetrachloromethane, $\ce{CCl4}$, has four. Which molecule turns more strongly in an electric field? @fig:whe-dipoles has the measured values. One chlorine gives 1.87 debye, two give 1.60, three give 1.01, and four give nothing.
 
-::: figure fig:whe-dipoles {fig=o1-03-dipoles-of-chloromethanes width=0.9}
+::: figure fig:whe-dipoles {fig=o1-03-dipoles-of-chloromethanes width=1}
 The dipole moments of methane and of the four chloromethanes, measured in the gas [@nelson1967]. The curve goes up at once and then comes down.
 :::
 

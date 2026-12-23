@@ -1,9 +1,7 @@
 """O1, Chapter 3, fig:whe-three-views. Vinegar on the paper, its molecules and ions in water, and the acid beside its anion."""
 
-import numpy as np
 from _o1_03 import both, molecules, put, tint, words
 
-from chb import molecule as mo
 from chb.figlib import FULL, figure, models, style
 from chb.figlib import chem as ch
 
@@ -12,7 +10,6 @@ W, H = 4.1, 5.0
 ACID, ION = molecules.structure("structures/acetic-acid.yaml"), molecules.structure("structures/ethanoate.yaml")
 PLAIN = molecules.structure("structures/ethanoic-acid.yaml")
 WATER, OXONIUM = molecules.structure("structures/water.yaml"), molecules.structure("structures/oxonium.yaml")
-PLACES = np.array(mo.solid(ACID)[1])
 ch.conserved({"CH3COOH": 1, "H2O": 1}, {"CH3COO-": 1, "H3O+": 1})
 
 
@@ -31,15 +28,15 @@ def three_views(see, do, symbols):
     s = 0.3
     models.molecule(do, ACID, 10, 10, s, (1.05, 4.15))
     models.molecule(do, ACID, 190, 20, s, (2.95, 1.45))
-    models.molecule(do, ION, 100, 15, s, (3.0, 3.55), xyz=PLACES[:7])
-    words(do, 3.72, 4.15, "$-$")
+    models.molecule(do, ION, 25, 15, s, (3.0, 3.5))
+    words(do, 3.2, 4.12, "$-$")
     models.molecule(do, OXONIUM, 20, 30, s, (1.05, 1.5))
     words(do, 1.55, 1.85, "$+$")
     for x, y, turn, tilt in ((2.05, 4.5, 80, 40), (0.6, 2.85, 0, 10), (1.75, 2.75, 200, 20), (2.1, 0.95, 120, 30), (3.65, 2.45, 260, 20)):
         models.molecule(do, WATER, turn, tilt, s, (x, y))
     words(do, W / 2, 0.42, "molecules and ions", "mutedtext")
-    a = put(symbols, lambda cc, p: molecules.lewis(cc, PLAIN, p, bond=0.82, h=[4]), 0.65, 3.8)
-    symbols.path([(1.3, 2.75), (1.3, 2.05)], width=0.8, arrow="->")
-    words(symbols, 1.5, 2.4, r"without $\mathrm{H^+}$", "ink", "right")
-    put(symbols, lambda cc, p: molecules.lewis(cc, ION, p, bond=0.82, h=[]), a.box[0], 1.4)
+    a = put(symbols, lambda cc, p: molecules.lewis(cc, PLAIN, p, bond=0.82, h=[4]), 0.65, 3.95)
+    symbols.path([(0.85, 3.05), (0.85, 2.5)], width=0.8, arrow="->")
+    words(symbols, 1.1, 2.78, r"without $\mathrm{H^+}$", "ink", "right")
+    put(symbols, lambda cc, p: molecules.lewis(cc, ION, p, bond=0.82, h=[]), a.box[0], 1.5)
     words(symbols, W / 2, 0.42, "acid and anion", "mutedtext")

@@ -37,7 +37,7 @@ title: Solutions
 :::
 
 ::: answer chk:whe-direction
-1. The old acid is phenol and the new one is the ammonium ion. So $K = 10^{9.25 - 9.99} = 10^{-0.74} = 0.18$. The balance leans to the side of phenol and ammonia. From equal amounts about 30 percent of the protons go over, for $\sqrt{0.18} = 0.43$ and $0.43/1.43 = 0.30$.
+1. The old acid is phenol and the new one is the ammonium ion. So $K = 10^{9.25 - 9.99} = 10^{-0.74} = 0.182$. The balance leans to the side of phenol and ammonia. From equal amounts about 30 percent of the protons go over, for $\sqrt{0.182} = 0.43$ and $0.43/1.43 = 0.30$.
 2. The amide ion and the methanide ion. Their acids have 35 and about 60, and both numbers are higher than 19.3. Ethoxide is 3.4 units short, so it makes a little of the ion and no more.
 3. Neither. Both acids stand above $\ce{H3O+}$ on the ladder, and in a solution as thin as this one both give practically all their protons to water. Each litre has 0.1 mol of $\ce{H3O+}$, and the pH is about 1 in both.
 4. Both. The friend counts water as a dissolved acid with 55.3 mol/L, so the constant has the concentration of water in it. Yours leaves water out. $10^{-9.3}$ divided by 55 is $10^{-11}$. Only a mixture of the two ways is wrong.
@@ -98,12 +98,12 @@ The two values of the last pair were not measured in water. If one of them is wr
 
 ::: answer exr:whe-whose-map
 1. A is bromomethane, B is dimethyl ether, C is ethanol and D is propene.
-2. Ethanol has a strong blue place at the hydrogen on oxygen, and dimethyl ether has none.
+2. Ethanol has a blue place at the hydrogen on oxygen, close beside the red one. Dimethyl ether has only pale blue ends.
 3. The positive ion finds the best place at an oxygen atom, in B and in C. The place for a negative ion is at the back of the carbon atom in A.
 :::
 
 ::: solution exr:whe-whose-map
-1. D has no strong place at all, only a pale red field in the middle of the double bond. That is propene. In C a dark red and a dark blue place stand side by side at one end. Only a group O-H makes such a pair, so C is ethanol. B has a red place in the middle of the molecule and pale blue ends, and this fits an oxygen atom between two groups $\ce{CH3}$. A has one large atom with a weak red, and three pale hydrogens on the other side. That is bromomethane.
+1. D has no strong place at all, only a pale red field in the middle of the double bond. That is propene. In C a red and a blue place stand side by side at one end, and the rest is nearly white. Only a group O-H makes such a pair, so C is ethanol. B has a red place in the middle of the molecule and pale blue ends, and this fits an oxygen atom between two groups $\ce{CH3}$. A has one large atom with a weak red, and three pale hydrogens on the other side. That is bromomethane.
 2. B and C both have the formula $\ce{C2H6O}$. The hydrogen on oxygen makes the difference, and with it ethanol molecules hold each other much better than those of the ether.
 3. A small positive ion goes to the richest place, a lone pair of oxygen. In A the carbon atom is poor and lies open on the side away from bromine. Chapter 8 begins there.
 :::
@@ -127,8 +127,8 @@ C, D, A, E, B. The pair that the questions do not settle is C and D.
 
 ::: solution exr:whe-ammonia-and-vinegar
 1. $\ce{CH3COOH + NH3 <=> CH3COO- + NH4+}$. The old acid is ethanoic acid, and the new one is the ammonium ion.
-2. From $K = x^2/(1-x)^2$ it follows that $x = \sqrt{K}/(1 + \sqrt{K})$. With $\sqrt{K} = 176$ this is $176/177 = 0.994$.
-3. $0.10 \times (1 - 0.9944) = 5.7 \times 10^{-4}$ mol/L.
+2. From $K = x^2/(1-x)^2$ it follows that $x = \sqrt{K}/(1 + \sqrt{K})$. With $\sqrt{K} = 176$ this is $176/177 = 0.994$, or with more figures 0.99434.
+3. $0.10 \times (1 - 0.99434) = 5.7 \times 10^{-4}$ mol/L.
 4. $K = 10^{4.60 - 4.76} = 10^{-0.16} = 0.69$ and $\sqrt{K} = 0.83$, so $x = 0.83/1.83 = 0.45$. The two acids are nearly equally strong, and nearly half of the protons go over.
 :::
 
@@ -211,16 +211,16 @@ C, D, A, E, B. The pair that the questions do not settle is C and D.
 4. In the stomach the whole acid, in the blood the ion with one minus
 :::
 
-::: solution exr:whe-medicine
+:::: solution exr:whe-medicine
 1. Without $\mathrm{H_a}$ the charge has two oxygen homes. Without $\mathrm{H_b}$ it has one oxygen home and a share in the ring. Without $\mathrm{H_c}$ the pair sits on carbon in an orbital with a third of s, as in ethene, and such an acid has a value near 44. @fig:whe-answer-medicine has the ions.
 2. $4.21 - 2.97 = 1.24$, and $10^{1.24} = 17$.
 3. After the first step the group $\ce{COO-}$ stands beside the group O-H. First, the poor hydrogen of O-H lies near a rich oxygen atom, and this hydrogen bond makes the ion lower in energy. That also explains a part of question 2. Second, when the second proton leaves, two minus charges stand close to each other. Both reasons hold the second proton back, by 3.6 units against phenol.
 4. At pH 2 the pH is one unit below 2.97, so about nine of ten molecules are whole. At pH 7.4 it is more than four units above, and nearly all are ions. The second proton stays, for 13.6 is far away.
-:::
 
 ::: figure fig:whe-answer-medicine {fig=o1-03-answer-medicine-acid width=1}
 For @exr:whe-medicine. The medicine, the ion after the first step with its hydrogen bond, and the ion after the second step.
 :::
+::::
 
 ::: answer exr:whe-strange-molecule
 1. $\mathrm{H_b}$, $\mathrm{H_c}$, $\mathrm{H_a}$, $\mathrm{H_d}$: propanoic acid 4.88, phenol 9.99, ethyne 25, methane about 60
@@ -303,9 +303,9 @@ For question 5, look at chlorine and bromine. By which factor is their effect sm
 :::
 
 ::: solution exr:whe-two-corners
-1. The pairs (place 3, place 4) are $\ce{CH3}$ 10.10 and 10.27, $\ce{OCH3}$ 9.65 and 10.21, Cl 9.12 and 9.42, Br 9.03 and 9.36, CN 8.61 and 7.97, $\ce{NO2}$ 8.36 and 7.16. A reading that is off by 0.05 is a good one. A point below the line has the smaller value, so the stronger acid, with the group at place 4.
+1. The pairs (place 3, place 4) are $\ce{CH3}$ 10.10 and 10.27, $\ce{OCH3}$ 9.65 and 10.21, and Cl 9.12 and 9.42. For Br they are 9.03 and 9.36, for CN 8.61 and 7.97, and for $\ce{NO2}$ 8.36 and 7.16. A reading that is off by 0.05 is a good one. A point below the line has the smaller value, so the stronger acid, with the group at place 4.
 2. Place 4 is farther from the group O-H than place 3, and a pull gets weaker with distance. So the value at place 4 should be nearer to 9.99, and that is above the line. Chlorine and bromine are there.
 3. CN and $\ce{NO2}$ are below the line. In one drawing of phenoxide the minus stands on the carbon atom at place 4. From there the pair can go into the bond to the group, and the minus ends on the nitrogen atom of CN or on an oxygen atom of $\ce{NO2}$. The minus never stands at place 3 (@fig:whe-phenoxide), so there this drawing does not exist.
 4. The oxygen atom of $\ce{OCH3}$ is greedy and pulls. Its lone pair can also go into the ring, and then a minus stands at a corner beside the group or at the one opposite. From place 4 the opposite corner is place 1, which holds the oxygen atom of the ion. One more minus there costs much. From place 3 the push never reaches place 1. So at place 3 the pull is larger, and the acid is 0.34 units stronger than phenol. At place 4 the push is larger, and it is 0.22 units weaker.
-5. At place 3 the group CN can only pull, and it lowers the value by $9.99 - 8.61 = 1.39$ units. At place 4 it is $9.99 - 7.97 = 2.03$. For chlorine the effect at place 4 is $0.57/0.87 = 0.66$ of that at place 3, and for bromine it is the same. So the pull of CN at place 4 should be $1.39 \times 0.66 = 0.9$, and $2.03 - 0.9 = 1.1$ units are left for the sharing. We had to assume that chlorine only pulls. It has lone pairs, too, and a little of the push of question 4 may be in its numbers.
+5. At place 3 the group CN can only pull, and it lowers the value by $9.99 - 8.61 = 1.38$ units. At place 4 it is $9.99 - 7.97 = 2.02$. For chlorine the effect at place 4 is $0.57/0.87 = 0.66$ of that at place 3, and for bromine it is the same. So the pull of CN at place 4 should be $1.38 \times 0.66 = 0.9$, and $2.02 - 0.9 = 1.1$ units are left for the sharing. We had to assume that chlorine only pulls. It has lone pairs, too, and a little of the push of question 4 may be in its numbers.
 :::
