@@ -36,7 +36,7 @@ Each part of the curve knows one of the constants best.
 One half-life is 660 min. *Which other half-life puts the top at 220 min?*
 
 Try 50 min. Then the fast constant is $\ln 2/50 = 0.01386$ per minute, and
-$$ t_\mathrm{max} = \frac{\ln(0.01386/0.00105)}{(0.01386 - 0.00105)/\mathrm{min}} = \frac{2.580}{0.01281/\mathrm{min}} = \qty{201}{min}. $$
+$$ t_\mathrm{max} = \frac{\ln(\qty{0.01386}{}/\qty{0.00105}{})}{(\qty{0.01386}{} - \qty{0.00105}{})/\mathrm{min}} = \frac{\qty{2.580}{}}{\qty{0.01281}{}/\mathrm{min}} = \qty{201}{min}. $$
 That is too early. Go on:
 
 | Half-life, min | 50 | 55 | 57 | 60 |
