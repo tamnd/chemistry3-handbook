@@ -20,22 +20,29 @@ Take two hours. An adult is there the whole time. You need a scale that shows 0.
 
 ::: safety {ghs=GHS07}
 
-Read this first. The pictogram is the exclamation mark. It stands for two powders, washing soda and citric acid. Both irritate the eyes, as powder and in water.
+Read this box and the next one first. The pictogram is the exclamation mark. It stands for two powders, washing soda and citric acid. Both irritate the eyes, as powder and in water.
 
+- **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
+- **In an eye:** lemon juice too. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **On the skin:** rinse with running water.
+- **Swallowed:** rinse the mouth, and call the poison centre. Do not make the person throw up [@poisoncontrolfirstaid2026].
 - **The right packets:** the label of the washing soda says "sodium carbonate" and nothing else. Caustic soda is another substance, sodium hydroxide. It burns the skin and the eyes, so it has no place here. Washing powder has no place here either. The label of the other packet says "citric acid" and nothing else. No other descaler takes its place.
 - **Wear:** everybody at the table, the adult too, wears safety glasses the whole time, and gloves from the first powder to the last rinse. The cabbage stains cloth.
 - **An adult** cuts the cabbage and the lemons, and pours the warm water. It is never hotter than 50 °C. No child under six years and no animal is in the room.
 - **Dust:** the powders irritate the nose and the airways, too. Pour them slowly and low over the cup, so that no dust rises. A person with asthma does not weigh them.
+
+:::
+
+::: safety {ghs=GHS07}
+
+This is the second half: the work itself and the end of it.
+
 - **Open cups:** the acid makes gas with the washing soda. Every cup with acid in it is wide, holds at least 250 mL and stays open, because a closed vessel with gas can burst. Add the soda solution by the spoon and never all at once, because the foam can run over. Keep your face away from the top of the cup, because the bubbles throw small drops. Look at the colour from the side. The cups stand on a tray, which catches what runs over.
 - **Never mix with a cleaning product.** No bleach, no drain cleaner, no soap in any cup. You need the materials of the list and nothing else.
 - **Not for food.** Nobody eats, drinks or tastes anything at this table, not the lemon juice either. Every cup has a label, and none is a drinking glass or a bottle, because somebody could drink from it. The cups and the spoons do not go back to the kitchen. Keep them with your lab things, or put them in the waste.
 - **The scale** runs on its battery and never on a cable, because it stands beside liquids. Some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth, with the gloves on. Wet floors are slippery, so do it at once.
 - **Throw away:** one cup after another goes into the sink while the water runs. The rest of the citric acid and the rest of the soda foam when they meet, so rinse one away before the other. Do this on the same day, and leave no cup standing. Rinse the cups and the spoons apart from the dishes. Close both packets, and put them where no child can reach them. The cabbage and the lemons go to the food waste.
-- **In an eye:** lemon juice too. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
-- **On the skin:** rinse with running water.
-- **Swallowed:** rinse the mouth, and call the poison centre. Do not make the person throw up [@poisoncontrolfirstaid2026].
-- **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
@@ -115,4 +122,4 @@ In fresh lemon juice a group in Wisconsin found 1.44 g of citric acid in a fluid
 
 ## Change one thing {#sec:abt-lab-change}
 
-Take a half of the lemon juice, about 5.00 g, in a seventh cup, and take it to the colour of cup 1. The whole safety box holds for this cup, too. How many grams of W do you expect? Compute it before you begin. The result for one gram of juice should be the same as before. If it is lower or higher by more than your scatter, something in the cup does not belong to the juice. What could it be? A look at the list above helps: the hydrogencarbonate of the water is the same in the seventh cup, and the acid is only half.
+Take a half of the lemon juice, about 5.00 g, in a seventh cup, and take it to the colour of cup 1. Both safety boxes hold for this cup, too. How many grams of W do you expect? Compute it before you begin. The result for one gram of juice should be the same as before. If it is lower or higher by more than your scatter, something in the cup does not belong to the juice. What could it be? A look at the list above helps: the hydrogencarbonate of the water is the same in the seventh cup, and the acid is only half.
