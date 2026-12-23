@@ -64,33 +64,33 @@ A buffer has 0.010 mol/L of $\ce{NaH2PO4}$ and 0.010 mol/L of $\ce{Na2HPO4}$. Th
 :::
 
 ::: exercise exr:act-ten-moments {level=2 kind=data views=true}
-Look at the ten moments in @fig:act-film. The circle is 2 nm wide on each side of the plus ion in the middle.
+Look at the ten moments in @fig:act-film. The circle has a radius of 2 nm.
 
 1. Count the plus ions and the minus ions inside the circle for each moment, and make a table.
 2. In how many of the ten moments is there a surplus of minus? In how many a surplus of plus?
-3. Compute the two means and their difference.
+3. Compute the two means and their difference. Compare them with the 200 moments at the right of the figure.
 4. A friend saw only one of the moments. What could the friend say about the cloud?
 5. Say the same thing in three ways: what you see in a glass of salt water, what the particles do, and which sign in an equation stands for it.
 :::
 
 ::: exercise exr:act-blood {level=2 kind=data}
-In the blood, carbon dioxide and hydrogencarbonate are a buffer (@sec:buf-blood-ph). When there is 20 times more hydrogencarbonate than carbon dioxide, the blood has pH 7.40. @fig:act-blood has the pH for other ratios, for four constants: in pure water at 25 °C it is 6.35, in pure water at 37 °C 6.30 (computed from the formula in [@ball1991]), and the machines in hospitals use 6.10 [@rocktaeschel2003].
+In the blood, carbon dioxide and hydrogencarbonate are a buffer (@sec:buf-blood-ph). When there is 20 times more hydrogencarbonate than carbon dioxide, the blood has pH 7.40. @fig:act-blood has the pH for other ratios, for three constants. In pure water at 25 °C the constant is 6.35. In pure water at 37 °C it is 6.30, computed from the formula in [@ball1991]. The machines in hospitals use 6.10 [@rocktaeschel2003].
 
 1. How far does the step from 25 °C to 37 °C move the constant?
-2. The ionic strength of blood is about 0.154 mol/L, and $s = 0.120$ there. How many steps does this constant move? What do you get?
+2. The ionic strength of blood is about 0.154 mol/L, and $s = 0.120$ there. How many steps does this constant move? What do you get? Draw the line for it into the figure.
 3. How much of the way from 6.30 to 6.10 does the rule explain?
 4. A doctor forgets all of this and uses 6.35. Which pH does the computer print for the ratio of 20?
 :::
 
 ::: figure fig:act-blood {fig=a1-06-problem-blood width=0.98}
-For @exr:act-blood. The pH against the ratio of hydrogencarbonate to dissolved carbon dioxide, for four constants. Computed. The dot is healthy blood.
+For @exr:act-blood. The pH against the ratio of hydrogencarbonate to dissolved carbon dioxide, for three constants. Computed. The dot is healthy blood.
 :::
 
 ::: exercise exr:act-good-enough {level=2 kind=context}
-A buffer of phosphate has an ionic strength of 0.0010 mol/L, and somebody wants its pH. The constant for no ions is 7.20.
+A buffer of phosphate has an ionic strength of 0.0010 mol/L, and somebody asks for its pH. The constant for no ions is 7.20.
 
 1. What does the crowd do to the pH?
-2. Three people ask: a gardener with test paper in steps of 0.5; a student with a meter that is good to 0.05; a laboratory that sells buffers and prints two decimals on the label. For whom is 7.20 good enough?
+2. Three people ask. A gardener has test paper in steps of 0.5. A student has a meter that is good to 0.05. A laboratory sells buffers and prints two decimals on the label. For whom is 7.20 good enough?
 3. How would your three answers change at 0.10 mol/L?
 :::
 

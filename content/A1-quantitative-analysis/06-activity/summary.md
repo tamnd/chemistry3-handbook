@@ -13,7 +13,7 @@ From the crowd to the corrected constant in four steps, with the numbers of the 
 - *Its thickness* goes with $1/\sqrt I$: 9.6 nm at 0.001 mol/L, 1 nm at 0.1 mol/L.
 - *The ionic strength* is $I = \tfrac12\sum c_i z_i^2$. The charges count squared, because an ion with two charges is pulled twice as strongly and brings two charges.
 - *An ion in a crowd is less eager.* It counts as $\gamma c$, and its activity is this number without the unit.
-- *The limiting law* says $\log_{10}\gamma = -0.509\,z^2\sqrt I$. It is good for very thin solutions and sees nothing but charges.
+- *The limiting law* says $\log_{10}\gamma = -0.509\,z^2\sqrt I$. It is good for thin solutions and sees nothing but charges.
 - *The rule of Davies* adds two corrections. For ions with one charge it serves up to a few tenths of mol/L.
 - *A half-way point* moves by $s$ times the difference of the squared charges. At 0.1 mol/L, $s$ is 0.107.
 - *The meter* reads an activity. A balance of charge needs a concentration.

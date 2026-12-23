@@ -17,7 +17,7 @@ What happened? Before you read on, vote for one of the four:
 
 You can rule out the second answer with a second beaker. Put the same salt into pure water, and the pH does not go down like this. The third one sounds learned. But which equilibrium? Sodium ions and chloride ions stand on neither side of the equation $\ce{H2PO4- + H2O <=> HPO4^2- + H3O+}$, so the rule of Le Chatelier has nothing to say about them. The first answer can be tested with a second meter of another make. A broken one would not agree with it.
 
-So it is the fourth. The salt takes no part in the reaction, and still it changes where the reaction stops. It does so by being a crowd. Until now, this book has treated ions as if each one swam alone in the water. In this chapter each ion gets its neighbours back.
+So it is the fourth. The salt takes no part in the reaction, and still it changes where the reaction stops. It does so by being a crowd. Until now, this book has treated ions as if each one swam in the water by itself. In this chapter each ion gets its neighbours back.
 
 You have met the trace of this already. In Chapter 5, the curves from the computer lay above the points that two chemists measured in 1955. When half of the acid phthalate was used up, the measured pH was 5.08, and the table of constants says 5.41. A third of a unit is more than a factor of two in the acidity. The meter of 1955 was fifteen times better than that.
 

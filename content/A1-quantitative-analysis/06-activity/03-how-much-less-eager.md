@@ -6,15 +6,15 @@ You have a picture and a number for the crowd. Now the ion in the middle of the 
 
 ## An ion in a hollow {#sec:act-hollow}
 
-A minus charge near a plus charge lowers the energy of both. The ion in the middle has a small surplus of minus around it, in the mean, so it lies lower than an ion that is alone in the water. It sits in a hollow that its neighbours have made (@fig:act-less-eager). To come out and react, it must pay for the way up.
+A minus charge near a plus charge lowers the energy of both. The ion in the middle has a small surplus of minus around it, in the mean, so it lies lower than an ion that has no neighbours. It sits in a hollow that its neighbours have made (@fig:act-less-eager). To come out and react, it must pay for the way up.
 
 ::: figure fig:act-less-eager {fig=a1-06-less-eager width=1}
-The energy of an ion in salt water of 0.1 mol/L, against the same ion alone in water. Computed with the rule of Davies, for one, two and three charges. At the right, for comparison, the energy of the heat, $RT$.
+The energy of an ion in salt water of 0.1 mol/L, against the same ion in water with no other ions. Computed with the rule of Davies, for one, two and three charges. At the right, for comparison, the energy of the heat, $RT$.
 :::
 
 How low is the hollow? For an ion with one charge in 0.1 mol/L it is 0.6 kJ for each mole, a quarter of the energy $RT$ of the heat. That is a small hollow. For two charges it is 2.4 kJ and for three 5.5 kJ. Here the charge counts squared again, and for the same two reasons: the ion makes a cloud with twice the surplus, and each part of this surplus pulls at twice the charge.
 
-A small energy has a large effect when it stands in an exponent, and in a constant it does. The hollow of 5.5 kJ/mol gives a factor of $e^{5.5/2.48} = 9$.
+A small energy has a large effect when it stands in an exponent, and in a constant it does. The hollow of 5.5 kJ/mol gives a factor of $e^{5.5/2.48} = 9$. @fig:act-three-views puts the hollow into a sign.
 
 ::: figure fig:act-three-views {fig=a1-06-three-views-crowd width=1}
 One litre of salt water, three views. You see a clear liquid. The particles have a crowd. The equation has a new sign, γ.
@@ -25,7 +25,7 @@ The factor by which an ion counts for less is written $\gamma$, the Greek letter
 Can we measure $\gamma$ for the sodium ion? No. Nobody can fill a bottle with sodium ions only. Each experiment has a plus ion and a minus ion in it, and gives one number for the pair.
 
 ::: definition def:act-mean-activity-coefficient (Mean activity coefficient) {lean="none: a definition, with nothing to prove"}
-The *mean activity coefficient* $\gamma_\pm$ of a salt is the factor for its ions together, as an experiment gives it. For a salt with one plus ion and one minus ion in its formula, $\gamma_\pm = \sqrt{\gamma_+\gamma_-}$.
+The **mean activity coefficient** $\gamma_\pm$ of a salt is the factor for its ions together, as an experiment gives it. For a salt with one plus ion and one minus ion in its formula, $\gamma_\pm = \sqrt{\gamma_+\gamma_-}$.
 :::
 
 The single $\gamma_+$ and $\gamma_-$ come from a theory. For table salt the simplest theory gives both the same value, because it sees only the charges, and both have one.
@@ -38,7 +38,7 @@ In 1923 Peter Debye and Erich Hückel computed the cloud [@wikipediadebyehuckel2
 - the depth goes with the square of the charge.
 
 ::: law law:act-limiting-law (Limiting law of Debye and Hückel) {evidence=lab:act-salt-that-turns lean="none: a law of nature with a measured range"}
-In very thin solutions, the activity coefficient of an ion with the charge $z$ is
+In thin solutions, the activity coefficient of an ion with the charge $z$ is
 $$ \log_{10}\gamma = -A z^2 \sqrt{I/(\qty{1}{mol/L})}, \qquad A = 0.509 \text{ in water at 25 °C.} $$ {#eq:act-limiting}
 :::
 
@@ -133,19 +133,19 @@ A solid in pure water and in salt water. The salt has no ion in common with the 
 ::: example ex:act-silver-chloride (Silver chloride in potassium nitrate)
 For silver chloride $K_\mathrm{sp} = 1.8 \times 10^{-10}$. How much dissolves in water, and how much in 0.1 mol/L of potassium nitrate?
 
-In water: $s = \sqrt{1.8 \times 10^{-10}} = 1.34 \times 10^{-5}$ mol/L (@ex:sto-agcl).
+In water: $s = \sqrt{1.8 \times 10^{-10}} = 1.342 \times 10^{-5}$ mol/L (@ex:sto-agcl).
 
-In the salt: $\gamma s \cdot \gamma s = K_\mathrm{sp}$, so $s = 1.34 \times 10^{-5}/0.782 = 1.72 \times 10^{-5}$ mol/L. That is 1.3 times as much.
+In the salt: $\gamma s \cdot \gamma s = K_\mathrm{sp}$, so $s = 1.342 \times 10^{-5}/0.782 = 1.72 \times 10^{-5}$ mol/L. That is 1.3 times as much.
 :::
 
 ::: example ex:act-barium-sulfate (Barium sulfate, with two charges)
-Here $K_\mathrm{sp} = 1.1 \times 10^{-10}$, and the simple sum gives $1.05 \times 10^{-5}$ mol/L in water. In 0.1 mol/L of potassium nitrate the two ions have $\gamma = 0.373$ each:
-$$ s = \frac{1.05 \times 10^{-5}}{0.373} = 2.81 \times 10^{-5} \text{ mol/L.} $$
+Here $K_\mathrm{sp} = 1.1 \times 10^{-10}$, and the simple sum gives $1.049 \times 10^{-5}$ mol/L in water. In 0.1 mol/L of potassium nitrate the two ions have $\gamma = 0.373$ each:
+$$ s = \frac{1.049 \times 10^{-5}}{0.373} = 2.81 \times 10^{-5} \text{ mol/L.} $$
 
 So 2.7 times as much dissolves. What did you write down?
 :::
 
-@fig:act-more-dissolves has the whole curves. There is a warning in them for everybody who weighs a precipitate, as you will in Chapter 9: a solution full of other salts keeps more of your solid. And where the salt has an ion in common with the solid, two effects pull in opposite directions. The common ion pushes most of the dissolved solid out, and the crowd lets a little of it in again.
+@fig:act-more-dissolves has the whole curves. For barium sulfate it shows 2.6 and not 2.7 at 0.1 mol/L. In pure water the few ions from the solid are a small crowd themselves, and the figure counts this, while the example leaves it out. There is a warning in them for everybody who weighs a precipitate, as you will in Chapter 9: a solution full of other salts keeps more of your solid. And where the salt has an ion in common with the solid, two effects pull in opposite directions. The common ion pushes most of the dissolved solid out, and the crowd lets a little of it in again.
 
 ::: figure fig:act-more-dissolves {fig=a1-06-more-dissolves width=0.98}
 How much more of two solids dissolves when potassium nitrate is in the water. The solubility in pure water is 1. Computed with the rule of Davies.

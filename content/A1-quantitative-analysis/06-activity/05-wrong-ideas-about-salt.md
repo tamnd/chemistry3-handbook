@@ -9,7 +9,7 @@ You write the equation for silver chloride in potassium nitrate: $\ce{AgCl(s) <=
 
 Sabrina Sobel and Skyler Cohen wrote a paper for teachers against the "rigid thinking" that such ions can always be ignored [@sobel2010]. In their reaction, copper ions with aluminium, the idle chloride changes the speed, and the reason is another one than the crowd. Joan Willey showed how to teach the effect of the ionic strength on solubility early, in the first course [@willey2004]. We read the abstracts of both, and they report no numbers about learners. So we cannot tell you how many people think so. We can only say that teachers found it worth a paper.
 
-@fig:act-idle shows what the equation leaves out. The equation says who changes partners. It does not say who stands near. When you use a constant, ask both.
+@fig:act-idle shows what the equation leaves out. The equation says who changes partners. It does not say who stands near. When you use a constant, ask both (@sec:act-cloud).
 :::
 
 ::: figure fig:act-idle {fig=a1-06-error-salt-is-idle width=1}
@@ -27,5 +27,5 @@ So before you compare two constants, look for three things in the table: the tem
 ::: misconception mis:act-fixed-shell (Each ion wears a shell of the other kind)
 Draw the cloud round a sodium ion in 0.1 mol/L of table salt. How many chloride ions did you draw?
 
-If there are six, in a ring, you drew a piece of a crystal. We found no study that asks learners for this drawing. But drawings in books make it easy to think so, and @fig:act-look-here in this book is one of them, because a surplus is hard to draw at one moment. In truth a ball as thick as the cloud holds half an ion on the average (@fig:act-film). The cloud is a mean over time. It is as real as the mean temperature of a town in July: you can compute with it, and you never meet it on one day.
+If there are six, in a ring, you drew a piece of a crystal. We found no study that asks learners for this drawing. But drawings in books make it easy to think so, and @fig:act-look-here in this book is one of them, because a surplus is hard to draw at one moment. In truth a ball as thick as the cloud holds half an ion on the average (@fig:act-film). The cloud is a mean over time (@sec:act-cloud). It is as real as the mean temperature of a town in July: you can compute with it, and you never meet it on one day.
 :::

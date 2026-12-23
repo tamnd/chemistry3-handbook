@@ -35,7 +35,7 @@ The table to fill in, with two rows done.
 
 ## Compare {#sec:act-turns-compare}
 
-If you worked with care, you have these places, in mol/kg: the limiting law passes 1, 5 and 20 percent near 0.006, 0.04 and 0.21, and Davies near 0.15, 0.38 and 0.98. Your 1 percent may be another one. The table has three digits, and one unit in the last digit is already 0.15 percent. So the place where a slow curve passes 1 percent is known to about a tenth of itself. The 20 percent are easy.
+If you worked with care, you have these places, in mol/kg. The limiting law passes 1, 5 and 20 percent near 0.006, 0.04 and 0.21. Davies passes them near 0.15, 0.38 and 0.98. Your 1 percent may be another one. The table has three digits, and one unit in the last digit is already 0.15 percent. So the place where a slow curve passes 1 percent is known to about a tenth of itself. The 20 percent are easy.
 
 The sign of the error is worth a look, too. The limiting law is always too low. Davies is too high from 0.1 on. If you had taken the mean of the two rules at 0.3 mol/kg, you would get 0.63 against 0.709. So a mean of two wrong rules is no better rule.
 

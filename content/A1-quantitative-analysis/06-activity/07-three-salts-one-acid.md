@@ -12,7 +12,7 @@ Say first where you expect it to fail: at 0.1 mol/L or at 1.0 mol/L? For the fir
 
 The rows at 0.1 and 1.0 mol/L count the hydronium ion as a concentration [@iupac2026]. So all three ions of each step need a $\gamma$.
 
-1. Write the three steps: $\ce{H3Cit} \to \ce{H2Cit-} \to \ce{HCit^2-} \to \ce{Cit^3-}$. Under each form write its charge squared: 0, 1, 4, 9.
+1. Write the three steps: $\mathrm{H_3Cit} \to \mathrm{H_2Cit^-} \to \mathrm{HCit^{2-}} \to \mathrm{Cit^{3-}}$. Under each form write its charge squared: 0, 1, 4, 9.
 2. For each step compute: the square of the new form, plus 1 for the hydronium ion, minus the square of the old form. You get three small whole numbers.
 3. Compute one step $s$ of @eq:act-half-way for 0.1 and for 1.0 mol/L: $s = 0.509\,(\sqrt I/(1+\sqrt I) - 0.30\,I)$.
 4. Subtract the number of steps times $s$ from 3.13, 4.76 and 6.40. Fill in the table.
@@ -44,7 +44,7 @@ What can you *not* learn from this lab? You cannot say which part of the 0.04 at
 
 ## Change one thing {#sec:act-citric-change}
 
-Phthalic acid has 2.95 and 5.41 at zero, 2.76 and 4.92 at 0.1 mol/L and 2.63 and 4.73 at 1.0 mol/L, all at 25 °C [@iupac2026]. Do the same with it. How many steps has each proton? For control: at 0.1 mol/L you should get 2.74 and 4.98, and at 1.0 mol/L 2.75 and 5.00.
+Phthalic acid has 2.95 and 5.41 without salt, at 25 °C [@iupac2026]. At 0.1 mol/L it has 2.76 and 4.92, and at 1.0 mol/L 2.63 and 4.73, again at 25 °C. Do the same with it. How many steps has each proton? For control: at 0.1 mol/L you should get 2.74 and 4.98, and at 1.0 mol/L 2.75 and 5.00.
 
 Compare the 4.92 with the 5.08 of 1955. One is a constant with a concentration of hydronium, the other one a pH at half way. How much of the difference does one step explain?
 

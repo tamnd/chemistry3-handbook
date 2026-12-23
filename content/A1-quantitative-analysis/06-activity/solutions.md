@@ -52,7 +52,7 @@ In real water the iron ion takes hydroxide from the water, and magnesium and sul
 
 ::: solution exr:act-calcium
 1. Here $z^2 = 4$ and $\sqrt I = 0.100$. The limiting law gives $10^{-0.509 \times 4 \times 0.100} = 10^{-0.2036} = 0.626$. Davies gives $0.100/1.100 - 0.003 = 0.0879$ in the bracket, and $10^{-0.509 \times 4 \times 0.0879} = 0.662$.
-2. $0.626/0.662 = 0.945$, so the limiting law is lower by 5.5 percent.
+2. $0.6257/0.6622 = 0.945$, so the limiting law is lower by 5.5 percent.
 3. $0.662 \times 2.0 \times 10^{-3} = 1.3 \times 10^{-3}$. It has no unit.
 :::
 
@@ -102,11 +102,21 @@ At 0.050 mol/L, $\gamma = 0.822$ for one charge.
 :::
 
 ::: answer exr:act-ten-moments
-@@TENSHORT@@
+2. In six moments minus has the surplus, in three plus, and in one the numbers are equal. 3. 2.6 and 1.8, so 0.8.
 :::
 
 ::: solution exr:act-ten-moments
-@@TENLONG@@
+1. The ions inside the circle:
+
+   | Moment | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+   | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+   | minus | 1 | 1 | 2 | 6 | 3 | 1 | 4 | 1 | 4 | 3 |
+   | plus | 2 | 1 | 1 | 0 | 2 | 2 | 1 | 7 | 2 | 0 |
+
+2. Minus has the surplus in the moments 3, 4, 5, 7, 9 and 10. Plus has it in 1, 6 and 8. In moment 2 the numbers are equal.
+3. The sums are 26 and 18, so the means are 2.6 and 1.8 with a difference of 0.8. The 200 moments give $447/200 = 2.24$ and $346/200 = 1.73$ with a difference of 0.51. Ten moments are too few for a second digit.
+4. Nothing. With moment 8 the friend would say that a plus ion stands in a cloud of plus ions.
+5. You see a clear liquid, and nothing of this. The particles move all the time, and in the mean a few more minus ions than plus ions are near a plus ion. In the equation this is $\gamma$, and it is smaller than 1.
 :::
 
 ::: answer exr:act-blood
@@ -183,19 +193,19 @@ For $\ce{MX2}$ the ionic strength is $\tfrac12(4c + 2c)$.
 :::
 
 ::: answer exr:act-ladder-of-salts
-1. From the top: $\ce{MX}$, $\ce{MX2}$, $\ce{MX3}$. 2. $c$, $3c$, $6c$. 3. About $-0.045$, $-0.070$, $-0.091$. 4. All points lie on one curve.
+1. a is $\ce{MX}$, b is $\ce{MX2}$, c is $\ce{MX3}$. 2. $c$, $3c$, $6c$. 3. About $-0.045$, $-0.070$, $-0.091$. 4. All points lie on one curve.
 :::
 
-::: solution exr:act-ladder-of-salts
-1. More charge means a smaller coefficient at the same concentration. So the highest curve is $\ce{MX}$ and the lowest $\ce{MX3}$.
+:::: solution exr:act-ladder-of-salts
+1. More charge means a smaller coefficient at the same concentration. So the highest curve, a, is $\ce{MX}$, b is $\ce{MX2}$, and the lowest, c, is $\ce{MX3}$.
 2. $\ce{MX}$: $c$. $\ce{MX2}$: $\tfrac12(4c + 2c) = 3c$. $\ce{MX3}$: $\tfrac12(9c + 3c) = 6c$.
 3. At 0.010 mol/L the values are 0.90, 0.72 and 0.53. The products of the charges are 1, 2 and 3. So $\log_{10}0.902/1 = -0.045$, $\log_{10}0.723/2 = -0.070$ and $\log_{10}0.533/3 = -0.091$.
 4. At 0.001 mol/L you read 0.97, 0.89 and 0.78, which gives $-0.015$, $-0.026$ and $-0.036$. Against $\sqrt I$ all six points lie on one curve (@fig:act-answer-ladder). This is what Lewis and Randall saw: with the right axis, three stories are one. For measured salts it holds in the thin part only.
-:::
 
 ::: figure fig:act-answer-ladder {fig=a1-06-answer-ladder-of-salts width=0.98}
 Answer to @exr:act-ladder-of-salts. The same three curves, divided by the product of the charges, against the root of the ionic strength.
 :::
+::::
 
 ::: hint exr:act-brine
 Begin with the water and not with the salt. Count it.

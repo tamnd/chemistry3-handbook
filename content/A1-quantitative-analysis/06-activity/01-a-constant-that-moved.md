@@ -1,5 +1,5 @@
 ---
-title: A constant that moved
+title: A Constant That Moved
 ---
 
 A constant that moves is a strange thing. In this section we look at how far it moves, in numbers from other people's laboratories. We do not explain it yet.
@@ -24,7 +24,7 @@ These numbers come from different people, with different salts, and one of the r
 
 ## The points of 1955 {#sec:act-half-way}
 
-The second trace is the curve from Chapter 5. Vincent Bower and Roger Bates at the National Bureau of Standards mixed 50 mL of potassium hydrogen phthalate, 0.1 mol/L, with sodium hydroxide of the same strength, filled up to 100 mL, and measured the pH with a hydrogen electrode [@bower1955]. At 25.0 mL half of the acid form is used up. You expect the $\mathrm{p}K_\mathrm{a}$ of the table, 5.41, and they found 5.08 (@fig:act-half-way).
+The second trace is the curve from Chapter 5. Vincent Bower and Roger Bates at the National Bureau of Standards mixed 50 mL of potassium hydrogen phthalate, 0.1 mol/L, with sodium hydroxide of the same strength. They filled up to 100 mL and measured the pH with a hydrogen electrode [@bower1955]. At 25.0 mL half of the acid form is used up. You expect the $\mathrm{p}K_\mathrm{a}$ of the table, 5.41, and they found 5.08 (@fig:act-half-way).
 
 ::: figure fig:act-half-way {fig=a1-06-half-way-points width=0.98}
 Dots: the measured pH of phthalate with sodium hydroxide, from the table of 1955. Line: the curve that you get with the constants of the table. The whole curve lies too low, and not only one point. Data: [@bower1955].
@@ -49,7 +49,7 @@ The last proton of citric acid at three salt contents. The constant of the conce
 So there are two ways to work with an equilibrium in a salty solution. You can look for a table that was made for your salt. Or you take the table for no ions, and correct it yourself. For the second way you need a number for "how crowded" and a rule for "how much less". These are the next two sections.
 
 ::: check chk:act-which-way
-1. The constant $\mathrm{p}K_3$ of citric acid falls when salt is added. At pH 5.7, does the share of the last form, $\ce{Cit^3-}$, grow or fall? @fig:act-check-which-way has two possible pictures. Which one is right?
+1. The constant $\mathrm{p}K_3$ of citric acid falls when salt is added. At pH 5.7, does the share of the last form, $\mathrm{Cit^{3-}}$, grow or fall? @fig:act-check-which-way has two possible pictures. Which one is right?
 2. In @fig:act-half-way the gap is 0.19 at the first dot and 0.35 at the last one. What comes into the flask from the first dot to the last? List the ions.
 3. A pH meter reads the activity of the hydronium ion. A friend computes $[\ce{H3O+}] = 10^{-5.08}$ mol/L from it. Is the true concentration larger or smaller?
 :::

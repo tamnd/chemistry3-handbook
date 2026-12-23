@@ -87,6 +87,11 @@
   dim: 1
   unit: 1
   home: A1
+- symbol: s
+  name: step, minus the logarithm of the activity coefficient of an ion with one charge
+  dim: 1
+  unit: 1
+  home: A1/06-activity
 - symbol: 'K'''
   name: conditional constant
   dim: 1

@@ -12,7 +12,7 @@ In 1972 Walter Hamer and Yung-Chi Wu, again at the National Bureau of Standards,
 The mean activity coefficient of table salt at 25 °C, with 30 values from the table, and two other substances as thin lines. Data: [@hamer1972].
 :::
 
-The curve goes down as it should, gets flat, and has its lowest point at 1.2 mol/kg with a value of 0.655. Then it goes up again. In the full solution $\gamma_\pm$ is 1.004. The crowd is as dense as it can be, and each ion counts as if it were alone!
+The curve goes down as it should, gets flat, and has its lowest point at 1.2 mol/kg with a value of 0.655. Then it goes up again. In the full solution $\gamma_\pm$ is 1.004. The crowd is as dense as it can be, and each ion counts as if it had no neighbours!
 
 Look at the two other lines as well. All three substances have ions with single charges. Up to 0.01 mol/kg you can hardly tell them apart. At 1 mol/kg hydrochloric acid has 0.811, table salt 0.657 and potassium nitrate 0.444. The simple picture sees only charges, so it must give one curve for all three. Beyond about 0.1 it does not matter how well you compute with this picture: it leaves out what makes the three different.
 
@@ -28,7 +28,7 @@ There is also a simpler effect: ions have a size. Two of them cannot be in the s
 
 ## Three rules against the data {#sec:act-three-rules}
 
-In @fig:act-rules three rules try to follow the salt. The limiting law leaves it first. The rule in the middle has only the first correction, the $1 + \sqrt I$. It follows longer, and then it runs away downwards, because nothing in it can turn. The rule of Davies turns. But it turns too early, at 0.4 mol/L, and then it shoots up: at 2 mol/L it says 1.02 where the salt has 0.67, and at 6 it says 3.6.
+In @fig:act-rules three rules try to follow the salt. The limiting law leaves it first. The rule in the middle has only the first correction, the $1 + \sqrt I$. It follows longer, and then it runs away downwards, because nothing in it can turn. The rule of Davies turns. But it turns too early, at 0.4 mol/L, and then it shoots up. At 2 mol/L it says 1.02 where the salt has 0.67, and at 6 it says 3.6.
 
 ::: figure fig:act-rules {fig=a1-06-rules-and-data width=0.98}
 Three rules and the measured values of table salt. Each rule leaves the data at another place. Data: [@hamer1972]; the lines are computed.
@@ -42,14 +42,14 @@ Three rules and the measured values of table salt. Each rule leaves the data at 
 
 The table is for table salt, in mol/kg, and the numbers are read between the measured values. For potassium nitrate, Davies is wrong by 5 percent at 0.08 already, and for hydrochloric acid only at 3.4. So 0.98 is not "the limit of Davies". It is his limit for one salt.
 
-You could think that a better rule must exist. There are better ones, but they are not short. The program PHREEQC, with which people compute river water and mine water, takes the rule of Davies when it knows nothing better about an ion with a charge. For brines it has another model, called Pitzer's, for waters that lie beyond the range of the simple theory [@parkhurst2013]. It needs its own numbers for sodium with chloride, for sodium with sulfate, and so on, and each of these numbers comes from measurements. No theory with three numbers in it does the work.
+You could think that a better rule must exist. There are better ones, but they are not short. The program PHREEQC, with which people compute river water and mine water, takes the rule of Davies when it knows nothing better about an ion with a charge. For brines it has another model, called Pitzer's [@parkhurst2013]. It needs its own numbers for sodium with chloride, for sodium with sulfate, and so on, and each of these numbers comes from measurements. No theory with three numbers in it does the work.
 
 ## A map for your next solution {#sec:act-map}
 
 @fig:act-map puts all this on one page. Go along the bottom to your ionic strength, and read what you may use.
 
 ::: figure fig:act-map {fig=a1-06-map-of-rules width=1}
-Which rule for which solution? The shades say how far a rule is off for table salt. The names above stand at the ionic strengths of @fig:act-bars. For ions with two or three charges each rule ends earlier, because its error in the logarithm counts four or nine times.
+Which rule for which solution? The shades say how far a rule is off for table salt. The names above stand at the ionic strengths of @fig:act-bars. For ions with two or three charges each rule ends earlier, because its error in the logarithm counts four or nine times. Near the brine the first row gets pale again by chance: there the measured value passes 1.
 :::
 
 - *Below 0.001 mol/L*, like the Amazon: for ions with one charge, forget the crowd. You lose less than 4 percent.
