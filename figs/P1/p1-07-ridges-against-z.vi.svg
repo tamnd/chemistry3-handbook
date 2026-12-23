@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="221.49pt" viewBox="0 0 378.1 221.49">
 <!-- figure p1-07-ridges-against-z from figs/P1/p1-07-ridges-against-z.py, function ridges; fig:per-ridges-against-z -->
-<metadata id="m3-figure">{"name": "p1-07-ridges-against-z", "source": "figs/P1/p1-07-ridges-against-z.py", "function": "ridges", "labels": ["fig:per-ridges-against-z"], "sha256": "e41fd8ed0b24d3a43640bf796c222f4fa07cd32f706c1a56148e158faa8e55ed", "kind": "graph", "sidecar": "322712da1ae14d64dd3105be1652bc66eb1aa7f454d511f4f9847b7e8c7e543a", "alt": "The depth in eV against the atomic number from 1 to 18, on a log axis, with one line for each of 1s, 2s, 2p, 3s and 3p. All lines climb. Between 1s and 2s there is a wide empty space. The line of 2p has a small dip at oxygen, and the line of 3p a small dip at sulfur. Full dots are free atoms and gases, open dots are solids."}</metadata>
+<metadata id="m3-figure">{"name": "p1-07-ridges-against-z", "source": "figs/P1/p1-07-ridges-against-z.py", "function": "ridges", "labels": ["fig:per-ridges-against-z"], "sha256": "e41fd8ed0b24d3a43640bf796c222f4fa07cd32f706c1a56148e158faa8e55ed", "kind": "graph", "sidecar": "ef4554c47f9a55364342ebfbd3aa739defec452c9e892a022e33249e4c780ce8", "alt": "The depth in eV against the atomic number from 1 to 18, on a log axis, with one line for each of 1s, 2s, 2p, 3s and 3p. All lines climb. Between 1s and 2s there is a wide empty space. The line of 2p has a small dip at oxygen, and the line of 3p a small dip at sulfur. Full dots are free atoms and gases, open dots are solids."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

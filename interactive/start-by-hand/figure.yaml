@@ -1,0 +1,41 @@
+# P4, chapter 1. The reader moves the end of a chord along an invented decay of order one, 80 mmol/L and 0.1 per minute. The chord is
+# compared with the true slope at the start and with the true slope at the mean concentration of its two ends. The still picture is
+# figs/P4/p4-01-start-by-hand.py: the chord to minute 5.
+inputs:
+  - key: t
+    label: {en: "End of the chord, <var>t</var> (min)", vi: "Điểm cuối của dây cung, <var>t</var> (min)"}
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+readout:
+  - key: chord
+    label: {en: "Slope of the chord", vi: "Độ dốc của dây cung"}
+    unit: "mmol/(L min)"
+    digits: 1
+  - key: begin
+    label: {en: "True slope at the start", vi: "Độ dốc đúng lúc đầu"}
+    unit: "mmol/(L min)"
+    digits: 1
+  - key: middle
+    label: {en: "True slope at the mean concentration", vi: "Độ dốc đúng tại nồng độ trung bình"}
+    unit: "mmol/(L min)"
+    digits: 1
+say:
+  short:
+    en: "Only {part} percent have reacted, and the chord is {low} percent too low for the start. With real readings the jumps would now be large."
+    vi: "Mới có {part} phần trăm đã phản ứng, và dây cung thấp hơn độ dốc lúc đầu {low} phần trăm. Với số đo thật, lúc này số nhảy sẽ lớn."
+  some:
+    en: "For the start the chord is {low} percent too low. For its own middle it is wrong by only {miss} percent."
+    vi: "So với lúc đầu, dây cung thấp hơn {low} phần trăm. So với điểm giữa của chính nó, nó chỉ sai {miss} phần trăm."
+  long:
+    en: "Now {part} percent have reacted. The chord is {low} percent too low for the start, and even for its middle it is {miss} percent too low."
+    vi: "Bây giờ {part} phần trăm đã phản ứng. Dây cung thấp hơn lúc đầu {low} phần trăm, và ngay cả so với điểm giữa nó cũng thấp hơn {miss} phần trăm."
+# By hand at t = 5: exp(-0.5) = 0.606531, so the end is at 48.5225, the chord is 31.4775/5 = 6.29551, the mean is 64.2612.
+checks:
+  - in: {t: 5}
+    out: {chord: 6.295509444597866, begin: 8, middle: 6.426122638850534, low: 21.306131942526672, miss: 2.0325350385163365, part: 39.346934028736655, say: some}
+  - in: {t: 1}
+    out: {chord: 7.613006557123242, begin: 8, middle: 7.619349672143838, low: 4.837418035959473, miss: 0.08325008423994973, part: 9.51625819640405, say: short}
+  - in: {t: 20}
+    out: {chord: 3.458658867053549, begin: 8, middle: 4.541341132946451, low: 56.76676416183064, miss: 23.840584404423517, part: 86.46647167633873, say: long}
