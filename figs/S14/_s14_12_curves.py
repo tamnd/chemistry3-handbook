@@ -23,7 +23,7 @@ def draw(c, names):
         x0 = 1.0 + 4.55 * k
         f = Frame(c, (0, 10), y, box=(x0, 0.7, x0 + 3.05, 3.85))
         colour = COLOUR[tag] if names else "#1F2937"
-        f.axes("", "", xticks=[], yticks=ticks, yticklabels=[f"{t:,}".replace(",", "{,}") for t in ticks], over=(0.25, 0.25))
+        f.axes("", "", xticks=[], yticks=ticks, yticklabels=[str(t) for t in ticks], over=(0.25, 0.25))
         for t in ticks[1:]:
             c.segment(f(0, t), f(10, t), color="muted", width=0.4)
         c.path([f(*p) for p in points], color=colour, width=1.8)

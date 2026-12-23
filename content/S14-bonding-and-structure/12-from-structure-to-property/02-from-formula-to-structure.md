@@ -53,9 +53,9 @@ Aluminium chloride has the formula $\ce{AlCl3}$. The first guess says ions. The 
 
 **Plan.** We ask which one of them could be wrong, and we look for a second measurement.
 
-**Solve.** Magnesium stands one place to the left of aluminium, and its chloride melts only at 714 °C [@pubchem2026]. If aluminium chloride were like it, it could not be gone at 180 °C. So the picture of $\ce{Al^3+}$ with three $\ce{Cl-}$ is in trouble. The second measurement is the current: the melt conducts badly [@wikipediaaluminiumchloride2026]. A melt made of ions would conduct well. So the liquid is made of molecules.
+**Solve.** Magnesium stands one place to the left of aluminium, and its chloride melts only at 714 °C [@pubchem2026]. If aluminium chloride were like it, it could not be gone at 180 °C. So the picture of $\ce{Al^3+}$ with three $\ce{Cl-}$ is in trouble. The second measurement is the current. At normal pressure there is no melt, but at 2.5 times this pressure the solid melts near 190 °C [@pubchem2026]. This melt conducts badly [@wikipediaaluminiumchloride2026]. A melt made of ions would conduct well. So the liquid is made of molecules.
 
-**Check.** The structure was measured too. In the gas and in the melt two groups join, and the molecule is $\ce{Al2Cl6}$. But in the solid each aluminium atom has six chlorine neighbours in a layer, and no single molecule is in sight. So the solid is neither clearly ions nor clearly molecules. The honest name is "between", and the card lies on the pile "not sure".
+**Check.** The structure was measured too. In the gas and in the melt two groups join, and the molecule is $\ce{Al2Cl6}$. But in the solid each aluminium atom has six chlorine neighbours in a layer, and no single molecule is in sight. So the solid is neither a plain case of ions nor one of molecules. The honest name is "between", and the card lies on the pile "not sure".
 :::
 
 What do you learn from this for the next card? When a rule and a careful measurement disagree, the measurement wins. The rule was made from other solids, and it knows nothing about this one.
@@ -84,9 +84,9 @@ Here is the whole way, in the order in which it saves the most time.
 4. A metal with a high charge, 3 or 4, together with chlorine, bromine or iodine: write "not sure".
 5. Then look for a number. One melting point is worth more than all four steps.
 
-With these steps two cards of the thirty stay in doubt, the chlorides of tin and of aluminium. Both of them should. But be careful. We made the steps by looking at the thirty, so of course they fit the thirty. The real test comes with new substances, in @sec:from-test-to-structure and in the lab on ten unknowns.
+With these steps two cards of the thirty stay in doubt, the chlorides of tin and of aluminium. Both of them should. But be careful. We made the steps by looking at the thirty, so it is no wonder that they fit the thirty. The real test comes with new substances, in @sec:from-test-to-structure and in the lab on ten unknowns.
 
-::: check chk:from-formula-to-structure
+::: check chk:des-from-formula-to-structure
 1. @fig:des-check-formula has six cards. Guess the structure of each one, and write "not sure" where you would not bet.
 2. A friend says: "$\ce{CO2}$ and $\ce{SiO2}$ have the same formula, so they have the same structure." What do you answer?
 3. The rule was right for 23 of 30 substances. Why is this number too good or too bad to be used for all substances of the world?

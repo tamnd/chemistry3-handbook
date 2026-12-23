@@ -32,7 +32,7 @@ def helmet(c):
     ring(c, x, y, 3.0, 3.2, tint(SHELL, 0.5), SHELL)
     c.text((x, 1.5), "head", pos="center", color="mutedtext")
     # the two windows
-    for u, v, p, colour in ((8.0, 3.75, (x + 3.1 * math.cos(0.9), y + 3.1 * math.sin(0.9)), SHELL), (8.0, 1.3, (x + 2.68 * math.cos(0.32), y + 2.68 * math.sin(0.32)), FOAM)):
+    for u, v, p in ((8.0, 3.75, (x + 3.1 * math.cos(0.9), y + 3.1 * math.sin(0.9))), (8.0, 1.3, (x + 2.68 * math.cos(0.32), y + 2.68 * math.sin(0.32)))):
         c.segment(p, (u - 1.05, v), color=MARK, width=0.8)
         c.circle((u, v), 1.05, color=MARK, fill="white", width=1.0)
     for k in range(6):

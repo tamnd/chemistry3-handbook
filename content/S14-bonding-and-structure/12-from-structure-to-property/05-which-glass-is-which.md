@@ -25,7 +25,7 @@ You look, stir a pinch into water and a pinch into oil, and then you use a lamp.
 - **Water with table salt never meets the battery.** The current can make chlorine from it, a poisonous gas that hurts the lungs. So the adult names this cup and carries it out of the room before the tester comes out of its box.
 - **An open cup, an open window, and 5 seconds.** At one clip a trace of hydrogen forms, and it must be able to leave.
 - **The cells.** Never join the two ends of a cell or of the holder with a wire or a clip, because then they get hot and can leak. The resistor and the LED are always in between. Use common 1.5 V cells and no cells that can be charged again, because those give a much larger current. Take the cells out of the holder after the last test.
-- **Small parts:** count the cells, the clips, the LED and the resistor before you start and again at the end. If somebody has swallowed one of them, or perhaps has done so, or if a part is missing after the count, call the emergency number at once and go to a hospital, also when the person feels well.
+- **Small parts:** count the cells, the clips, the LED and the resistor before you start and again at the end. If somebody has swallowed one of them, or perhaps has done so, call the emergency number at once and go to a hospital, also when the person feels well. Do the same if a part is missing after the count.
 - **Oil on the floor is slippery.** Wipe it up at once with kitchen paper.
 - **Lab, not food.** Write this on the sheet, the cups and the spoons. None of them goes back to the kitchen, and the rest of the solids does not go back into the packets.
 - **Throw away:** dry solids go into the bin, and so do the sand and the oil, which you take up with kitchen paper. The water with starch, sugar or salts goes down the sink with much water. Wash your hands.
@@ -86,11 +86,11 @@ The table for your answers. The last line stays empty until the end.
 1. Leave the cells out of the holder. Join the plus end of the holder to the resistor, and the resistor to the *long* leg of the LED.
 2. Join the short leg to a paper clip. Join the minus end of the holder to a second paper clip.
 3. Put the cells in. Touch the two paper clips together for a moment. The LED must light. Look at it from the side.
-4. Push the two paper clips into a few dry grains of solid 1. They stand 3 mm apart and do not touch. Is the lamp bright or dark?
+4. Push the two paper clips into a few dry grains of solid 1. They stand 3 mm apart and do not touch. Does the lamp shine, or is it dark?
 5. Do the same with solids 2 to 5. Then take one cell out.
 6. Put two new paper clips on the wires, so that no grain of table salt comes into the water.
 7. Hang the new clips on opposite walls of the first cup that the adult allowed. The clips of the wires stay dry.
-8. Put the cell back, count to five, and take it out again. Was the lamp bright or dark?
+8. Put the cell back, count to five, and take it out again. Did the lamp shine, if only a little, or was it dark?
 9. Rinse the paper clips. Test the second allowed cup in the same way.
 10. Take both cells out of the holder. Count the small parts.
 
@@ -104,13 +104,13 @@ Now write your last guess, and ask for the list.
 
 ## What we expect {#sec:des-lab-expect}
 
-**In water** the sand sinks and stays sand. The starch makes the water cloudy, and after some time it settles. The other three disappear. So the look and the water give you two names, and three are left.
+**In water.** The sand sinks and stays sand. The starch makes the water cloudy, and after some time it settles. The other three disappear. So the look and the water give you two names, and three are left.
 
-**In oil** nothing disappears. For the salts this fits what you know. The molecules of oil have no ends with a charge that could hold an ion. Sugar does not go into oil either, although it has molecules. Its molecules hold each other with many hydrogen bonds, and the oil has nothing to offer for them. Water has.
+**In oil.** Nothing disappears. For the salts this fits what you know. The molecules of oil have no ends with a charge that could hold an ion. Sugar does not go into oil either, although it has molecules. Its molecules hold each other with many hydrogen bonds, and the oil has nothing to offer for them. Water has.
 
-**With the dry solids** the lamp stays dark all five times. Two of the five are full of ions, and in the dry crystal the ions cannot walk (@sec:giv-conduct).
+**With the dry solids.** The lamp stays dark all five times. Two of the five are full of ions, and in the dry crystal the ions cannot walk (@sec:giv-conduct).
 
-**In the water** the lamp shines a little with Epsom salt, and it stays dark with sugar. Epsom salt gives the ions $\ce{Mg^2+}$ and $\ce{SO4^2-}$. Sugar gives whole molecules without a charge. This is the only one of your tests that tells these two apart by what they are made of.
+**With the solids in water.** The lamp shines a little with Epsom salt, and it stays dark with sugar. Epsom salt gives the ions $\ce{Mg^2+}$ and $\ce{SO4^2-}$. Sugar gives whole molecules without a charge. This is the only one of your tests that tells these two apart by what they are made of.
 
 | Solid | In water | In oil | Dry, with the lamp | In water, with the lamp |
 | --- | --- | --- | --- | --- |
@@ -118,9 +118,9 @@ Now write your last guess, and ask for the list.
 | table salt | clear | still there | dark | not tested, because of the chlorine |
 | starch | cloudy | still there | dark | not tested |
 | sand | grains on the ground | still there | dark | not tested |
-| Epsom salt | clear | still there | dark | bright, but weak |
+| Epsom salt | clear | still there | dark | shines a little |
 
-**What does a dark lamp prove?** Less than a bright one. The red LED needs about 2 V, and the two cells give 3 V. So only about 1 V is left to drive the ions through the water. If the lamp is dark, there may be no ions, or there may be too few of them. This is why you touched the paper clips together first. That test shows that the lamp works, and no more.
+**What does a dark lamp prove?** Less than a lamp that shines. The red LED needs about 2 V, and the two cells give 3 V. So only about 1 V is left to drive the ions through the water. If the lamp is dark, there may be no ions, or there may be too few of them. This is why you touched the paper clips together first. That test shows that the lamp works, and no more.
 
 **And the gas?** The current is at most about 0.010 A. In five seconds it can make about 0.006 mL of hydrogen, a bubble a little more than 2 mm across.
 

@@ -7,7 +7,7 @@ You may use the figures of the chapter and a periodic table at any time. All tes
 ## First steps
 
 ::: exercise exr:des-four-rows {level=1 kind=data views=true}
-Make a table with the four questions of @fig:des-four-questions as columns. Fill in the rows for $\ce{KBr}$, $\ce{I2}$, $\ce{Fe}$ and $\ce{SiC}$ as the structure foretells them. Then draw a small piece of each solid, with six particles or more, and mark what must let go when it melts.
+Make a table with the four questions of @fig:des-four-questions as columns. Write the rows for $\ce{KBr}$, $\ce{I2}$, $\ce{Fe}$ and $\ce{SiC}$ as the structure foretells them. Then draw a small piece of each solid, with six particles or more, and mark what must let go when it melts.
 :::
 
 ::: exercise exr:des-one-question {level=1 kind=data}

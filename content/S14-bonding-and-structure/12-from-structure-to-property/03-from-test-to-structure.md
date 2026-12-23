@@ -28,13 +28,13 @@ Suppose that the card has a single number: it melts at 801 °C. What do you know
 From the lowest to the highest value in each group. The two dashed lines are melting points of an unknown solid. Count how many bars each line cuts.
 :::
 
-The line at 801 °C cuts two bars, ions and metals. The line at 2,000 °C cuts three. So a high melting point never gives you one structure. It takes the small molecules away, and that is all.
+The line at 801 °C cuts two bars, ions and metals. The line at 2000 °C cuts three. So a high melting point never gives you one structure. It takes the small molecules away, and that is all.
 
 And do not trust the ends of the bars too much. They come from thirty substances. Mercury(II) chloride is a salt by its formula, and it melts at 277 °C and boils at 302 °C [@pubchem2026]. In the solid it has molecules. A thirty-first substance can always move the end of a bar.
 
 ## Two that still fit {#sec:des-two-that-fit}
 
-Sometimes three answers are not enough. The solid in @fig:des-two-that-fit melts at 2,054 °C, does not conduct when it is dry, and does not dissolve in water.
+Sometimes three answers are not enough. The solid in @fig:des-two-that-fit melts at 2054 °C, does not conduct when it is dry, and does not dissolve in water.
 
 ::: figure fig:des-two-that-fit {fig=s14-12-two-that-fit width=1}
 One card, and two structures that fit it. The dashed arrows show which answer would keep which of them.
@@ -42,10 +42,10 @@ One card, and two structures that fit it. The dashed arrows show which answer wo
 
 Can it be a metal? No, a dry metal conducts. Can it be small molecules? No, not with this melting point. Ions fit, as in magnesium oxide. One giant net fits too, as in quartz. If you must write one word now, the honest word is "ions or giant".
 
-Which question decides? Ask the melt. In a melted salt the ions walk, and the melt conducts. Melted quartz has none to send. But a furnace for more than 2,000 °C is a large machine, and few laboratories have one. So the card may keep its question mark for a long time. You are allowed to write "not sure" and to add which measurement you would buy.
+Which question decides? Ask the melt. In a melted salt the ions walk, and the melt conducts. Melted quartz has none to send. But a furnace for more than 2000 °C is a large machine, and few laboratories have one. So the card may keep its question mark for a long time. You are allowed to write "not sure" and to add which measurement you would buy.
 
 ::: example ex:des-how-sure (What is the next question worth?)
-A dark grey solid is still solid at 3,000 °C. It conducts when it is dry. It does not dissolve in water. You may ask one more question. Do you test the water a second time, or do you ask something new?
+A dark grey solid is still solid at 3000 °C. It conducts when it is dry. It does not dissolve in water. You may ask one more question. Do you test the water a second time, or do you ask something new?
 
 **Understand.** We need the structures that fit, and then the question on which they disagree.
 
@@ -74,7 +74,7 @@ Why is this worth the trouble? A doctor, an engineer or a judge has to act on wh
 
 In @lab:des-ten-unknowns you get ten cards without names. There you count only the names that you marked as sure.
 
-::: check chk:from-test-to-structure
+::: check chk:des-from-test-to-structure
 1. A white solid breaks up at 186 °C when it is heated. The dry solid does not conduct. It dissolves in water, and the water still does not conduct. Which structure is left, and which line of the card takes ions away?
 2. A card has a question mark in the line for the melt. A friend reads it as "no". What can go wrong?
 3. You tested five times if a solid dissolves in water, and it never did. You still have two structures left. What do you do now?

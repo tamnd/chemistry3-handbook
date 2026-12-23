@@ -4,31 +4,31 @@ title: Solutions
 
 ## Check yourself
 
-::: answer chk:four-questions
+::: answer chk:des-four-questions
 1. Lithium fluoride, as a salt: melted below 300 °C, no; dry current, no; in water, "many do"; melted, it conducts. Measured: it dissolves only a little. Paraffin wax has molecules: it has melted below 300 °C, and the other three answers are no.
 2. A metal, or a net with a pool such as graphite. The fourth question does not help, because a melted metal conducts too, and graphite has no liquid at normal pressure. Ask if the solid bends.
 3. In nearly every group some say yes and some say no. Sugar and salt both dissolve, iron and sand both do not. So the answer takes little away.
 :::
 
-::: answer chk:from-formula-to-structure
+::: answer chk:des-from-formula-to-structure
 1. $\ce{BaO}$ ions, $\ce{PCl3}$ small molecules, $\ce{Ag}$ metal, $\ce{C}$ giant, $\ce{TiCl4}$ "not sure" because of the charge 4, $\ce{NH4NO3}$ ions with shared pairs inside them.
 2. The two formulas are counts. Carbon has two double bonds to two oxygen atoms, and the molecule ends. Silicon has four single bonds to four oxygen atoms, and the net goes on.
 3. We chose the thirty, and nobody drew them by chance. We put in famous exceptions on purpose, so 23 may be too few. We also took many simple ones from schoolbooks, so it may be too many.
 :::
 
-::: answer chk:from-test-to-structure
+::: answer chk:des-from-test-to-structure
 1. Small molecules, as in sugar. The line "the water does not conduct" takes ions away.
 2. "No" would take away the ions, and perhaps the solid is a salt whose melt nobody has measured. A question mark takes nothing away.
 3. Ask something new, on which the two structures disagree. The five equal answers show that the first one was no mistake.
 :::
 
-::: answer chk:design-a-material
+::: answer chk:des-design-a-material
 1. The pan must carry heat fast, and the handle must carry as little as possible. The first one asks for a pool of electrons, and the second one for a solid without it.
 2. Rain dissolves it. A ball or a gust of wind can bring plus above plus, and it snaps.
 3. For example: "A cup of polystyrene keeps its form with water of 95 °C." The test: a laboratory fills it with water of 95 °C, waits ten minutes and measures the width of the rim before and after. "I am wrong if the width changes by more than 1 mm."
 :::
 
-::: answer chk:three-shortcuts
+::: answer chk:des-three-shortcuts
 1. Ice and iodine.
 2. Graphite.
 3. For example, magnesium oxide and quartz. Neither dissolves in water, and one has ions and the other one is a net.
@@ -65,7 +65,7 @@ The order is: gone or melted below 300 °C, dry current, water, current when mel
 :::
 
 ::: solution exr:des-order-three
-(a) 114 °C, 770 °C and 2,852 °C. The structure puts iodine first. The charges 2+ and 2− put the oxide after the chloride. (b) −183 °C, 0 °C and 186 °C. All three have small molecules, so the kind of structure is not enough. Methane has no hydrogen bonds. Water has them. Sugar has a large molecule with many of them. (c) −39 °C, 1,083 °C and 3,410 °C. All three are metals. Here you need what you know about the solids: one is liquid in your room, and one glows in lamps.
+(a) 114 °C, 770 °C and 2852 °C. The structure puts iodine first. The charges 2+ and 2− put the oxide after the chloride. (b) −183 °C, 0 °C and 186 °C. All three have small molecules, so the kind of structure is not enough. Methane has no hydrogen bonds. Water has them. Sugar has a large molecule with many of them. (c) −39 °C, 1083 °C and 3410 °C. All three are metals. Here you need what you know about the solids: one is liquid in your room, and one glows in lamps.
 :::
 
 ## Two ideas at once
@@ -79,7 +79,7 @@ Dry salts and dry molecules both do not conduct, so (1) does not decide. A solid
 :::
 
 ::: answer exr:des-all-the-holds
-Two kinds: shared pairs inside each $\ce{NH4+}$, and the pull between plus and minus. In water only the pull between the ions lets go. On heating, one bond N–H in each group breaks too, and a bond H–Cl is made.
+Two kinds: shared pairs inside each $\ce{NH4+}$, and the pull between plus and minus. In water only the pull between the ions lets go. On heating, one bond N-H in each group breaks too, and a bond H-Cl is made.
 :::
 
 ::: solution exr:des-all-the-holds
@@ -90,13 +90,13 @@ Your drawing has 16 shared pairs, four in each of the four groups. Between $\ce{
 Graph 1: small molecules. Graph 2: ions or a metal. Graph 3: no single melting point, so long tangled chains, or a net without order such as glass.
 :::
 
-::: solution exr:des-three-curves
+:::: solution exr:des-three-curves
 On a flat piece all the heat goes into the loosening of the particles, and the temperature waits. Graph 1 melts at 80 °C and boils at 218 °C, so it is weakly held. Some metals melt that early, but the thirty have none that boils at 218 °C. Graph 2 melts at 801 °C. @fig:des-overlap-of-kinds shows that ions and metals both reach this value. One question about the dry current would decide. Graph 3 bends a little near 100 °C and never waits. @fig:des-solution-unknown-graph has the names.
-:::
 
 ::: figure fig:des-solution-unknown-graph {fig=s14-12-solution-unknown-graph width=1}
 The three curves with their names.
 :::
+::::
 
 ::: answer exr:des-soft-plastic
 In ice all molecules are held in the same way, so all of them come loose at the same temperature. In the tangle each piece of chain has other neighbours, so the pieces come loose one after the other.
@@ -111,7 +111,7 @@ Ions or a giant net. For example magnesium oxide or quartz. Copper would fail at
 :::
 
 ::: solution exr:des-job-card
-"Stays solid at 1,000 °C" takes small molecules away, and some salts and metals too. "No current" takes the metals and graphite away. "Water vapour does not harm it" takes away salts that dissolve. "A little brittle" is allowed, so ions and nets may stay. Magnesium oxide melts at 2,852 °C and quartz at 1,710 °C. Copper carries the current past the wire. Table salt melts at 801 °C. Real heaters use mica or ceramic pieces [@wikipediaheatingelement2026]. A test: a laboratory keeps the piece at 1,000 °C for a day and measures its form and the current through it. "I am wrong if it bends, or if a current goes through."
+"Stays solid at 1000 °C" takes small molecules away, and some salts and metals too. "No current" takes the metals and graphite away. "Water vapour does not harm it" takes away salts that dissolve. "A little brittle" is allowed, so ions and nets may stay. Magnesium oxide melts at 2852 °C and quartz at 1710 °C. Copper carries the current past the wire. Table salt melts at 801 °C. Real heaters use mica or ceramic pieces [@wikipediaheatingelement2026]. A test: a laboratory keeps the piece at 1000 °C for a day and measures its form and the current through it. "I am wrong if it bends, or if a current goes through."
 :::
 
 ::: answer exr:des-wet-powder
@@ -134,13 +134,13 @@ For the first explanation, melt the powder without water, if it melts, and measu
 $\ce{CH4}$, $\ce{Hg}$, $\ce{SnCl4}$, $\ce{Na}$, $\ce{Al}$, $\ce{KBr}$, $\ce{NaF}$, $\ce{MgO}$, $\ce{W}$, $\ce{C}$.
 :::
 
-::: solution exr:des-order-ten
+:::: solution exr:des-order-ten
 @fig:des-solution-order-ten has the numbers. Methane has small molecules and only the weak pull of the clouds. Tin(IV) chloride has small molecules too, and they are larger. Mercury stands between them, and you know that it is liquid in a room. Sodium is a soft metal with one electron per atom in the pool, and aluminium has three. The salts follow with their charges and distances: KBr, then NaF with the shorter distance, then MgO with the charges two and two. Tungsten and graphite come last. Three steps are guesses: mercury before tin(IV) chloride, aluminium before potassium bromide, and tungsten before graphite. If you have two neighbours in the wrong order, your method is still good. If a salt stands before methane, go back to @sec:des-turn-the-four.
-:::
 
 ::: figure fig:des-solution-order-ten {fig=s14-12-solution-order-ten width=1}
 The ten on one line. The colours stand for the four structures.
 :::
+::::
 
 ::: answer exr:des-white-crust
 It is probably a salt that water carried out of the wall. Good questions are: Does the grain dissolve in clean water? Does that water conduct? What is left when the grain is heated strongly in a laboratory?
@@ -181,7 +181,7 @@ The surface of half a ball is $2\pi r^2$. For a thin layer, the volume is the su
 :::
 
 ::: answer exr:des-lighter-helmet
-(a) The surface is 1,232 cm². The shell has 443 g, and the foam has 92 g. (b) No. Even without any foam only 92 g would be gone, and the foam is what slows the head. (c) About 2.3 mm. (d) No. The sum knows the mass and nothing about a blow. A thinner shell bends more easily. Only a test of a helmet in a laboratory, with a dummy head, can decide.
+(a) The surface is 1232 cm². The shell has 443 g, and the foam has 92 g. (b) No. Even without any foam only 92 g would be gone, and the foam is what slows the head. (c) About 2.3 mm. (d) No. The sum knows the mass and nothing about a blow. A thinner shell bends more easily. Only a test of a helmet in a laboratory, with a dummy head, can decide.
 :::
 
 ::: hint exr:des-own-rule

@@ -6,7 +6,7 @@ from _s14_12 import MARK, PAPER, page
 
 from chb.figlib import FULL, figure
 
-MUST = ("It stays solid at 1,000 °C.", "No current goes through it.", "Water vapour does not harm it.", "It can be a little brittle.")
+MUST = ("It stays solid at 1000 °C.", "No current goes through it.", "Water vapour does not harm it.", "It can be a little brittle.")
 
 
 @figure("s14-12-problem-design", size=(FULL, 1.75), kind="drawing",

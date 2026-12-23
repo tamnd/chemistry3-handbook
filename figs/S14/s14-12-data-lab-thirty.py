@@ -12,7 +12,7 @@ from chb.figlib.physics import Frame
 def empty(c):
     page(c, FULL, 2.35)
     f = Frame(c, (-300, 4000), (-0.6, 4.5), box=(3.75, 0.75, 12.2, 5.4))
-    f.axes(r"t", "", "°C", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1{,}000", "2{,}000", "3{,}000", "4{,}000"], yticks=[], over=(0.3, 0))
+    f.axes(r"t", "", "°C", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1000", "2000", "3000", "4000"], yticks=[], over=(0.3, 0))
     for k, kind in enumerate((*KINDS, "between")):
         y = f(0, 4 - k)[1]
         colour = COLOUR[kind]

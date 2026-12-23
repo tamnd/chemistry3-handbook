@@ -34,7 +34,7 @@ def melting(c):
     page(c, FULL, 3.5)
     top = Frame(c, (-300, 4000), (-0.5, 3.6), box=(1.15, 4.35, 12.2, 8.35))
     top.rows = [0, 1, 2, 3]
-    top.axes("", "", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1{,}000", "2{,}000", "3{,}000", "4{,}000"], yticks=[], over=(0.3, 0))
+    top.axes("", "", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1000", "2000", "3000", "4000"], yticks=[], over=(0.3, 0))
     a, b = top(-250, -0.5), top(350, 3.6)
     c.path([a, (b[0], a[1]), b, (a[0], b[1])], closed=True, color=None, fill=tint("#6B7280", 0.88), layer=FILL)
     dots(c, top, NAMED, (-300, 4000))

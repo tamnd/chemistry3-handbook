@@ -33,12 +33,12 @@ Three answers, and behind each of them two solids with different structures.
 
 Look for a solid that is soft and melts late, and for one that is hard and does not.
 
-You know a soft one from your pencil case. Graphite leaves its layers on the paper, and yet it stays solid up to 3,642 °C. Between the layers the pull is weak, and so they slide. Inside a layer the bonds are strong, and they must break before the solid is gone. And a hard one? Press a spoon on an ice cube. It leaves no dent, and yet the cube is gone at 0 °C. "Hard" asks what happens when something pushes from one side. "Melts" asks what happens when all particles shake. These are two questions, and they get two answers (@sec:des-turn-the-four).
+You know a soft one from your pencil case. Graphite leaves its layers on the paper, and yet it stays solid up to 3642 °C. Between the layers the pull is weak, and so they slide. Inside a layer the bonds are strong, and they must break before the solid is gone. And a hard one? A spoon that is pressed on an ice cube leaves no dent, and yet the cube is gone at 0 °C. "Hard" asks what happens when something pushes from one side. "Melts" asks what happens when all particles shake. These are two questions, and they get two answers (@sec:des-turn-the-four).
 :::
 
 All three shortcuts have the same shape. They take one thing that you can see, and jump to the structure. The long way in this chapter has more steps, but at each step you can say what you took away.
 
-::: check chk:three-shortcuts
+::: check chk:des-three-shortcuts
 1. Which of these contain molecules: ice, table salt, iodine, quartz, copper?
 2. A friend says: "The solid conducts, so it is a metal." Name one solid that speaks against this.
 3. Write your own example of two solids that give the same answer to one question and have different structures.

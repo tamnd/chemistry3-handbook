@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
 def two(c):
     page(c, FULL, 1.75)
     c.rounded_rect(0.1, 0.95, 3.7, 3.5, 0.12, color="ink", width=1.0, fill=PAPER)
-    for k, t in enumerate(("melts at 2,054 °C", "dry: no current", "not in water")):
+    for k, t in enumerate(("melts at 2054 °C", "dry: no current", "not in water")):
         c.text((1.9, 2.85 - 0.62 * k), r"\strut " + t, pos="center")
     card = (1.9, 2.225, 3.6, 2.55)
     ends = []

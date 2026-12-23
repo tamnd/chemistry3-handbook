@@ -19,25 +19,25 @@ These are the numbers behind @fig:des-melting-of-thirty. Temperatures are in °C
 | sugar, $\ce{C12H22O11}$ | small molecules | 186 | breaks up | 1.58 | yes | no |
 | tin(IV) chloride, $\ce{SnCl4}$ | small molecules | −33 | 114 | 2.26 | reacts | no |
 | aluminium chloride, $\ce{AlCl3}$ | between |  | 180, no liquid | 2.48 | reacts | no |
-| sodium chloride, $\ce{NaCl}$ | ions | 801 | 1,465 | 2.17 | yes | no |
-| potassium chloride, $\ce{KCl}$ | ions | 770 | 1,407 | 1.99 | yes | no |
-| potassium bromide, $\ce{KBr}$ | ions | 734 | 1,435 | 2.74 | yes | no |
-| sodium fluoride, $\ce{NaF}$ | ions | 996 | 1,704 | 2.78 | yes | no |
-| calcium fluoride, $\ce{CaF2}$ | ions | 1,418 | 2,500 | 3.18 | no | no |
-| magnesium oxide, $\ce{MgO}$ | ions | 2,852 | 3,600 | 3.6 | no | no |
-| silver chloride, $\ce{AgCl}$ | ions | 455 | 1,547 | 5.56 | no | no |
+| sodium chloride, $\ce{NaCl}$ | ions | 801 | 1465 | 2.17 | yes | no |
+| potassium chloride, $\ce{KCl}$ | ions | 770 | 1407 | 1.99 | yes | no |
+| potassium bromide, $\ce{KBr}$ | ions | 734 | 1435 | 2.74 | yes | no |
+| sodium fluoride, $\ce{NaF}$ | ions | 996 | 1704 | 2.78 | yes | no |
+| calcium fluoride, $\ce{CaF2}$ | ions | 1418 | 2500 | 3.18 | no | no |
+| magnesium oxide, $\ce{MgO}$ | ions | 2852 | 3600 | 3.6 | no | no |
+| silver chloride, $\ce{AgCl}$ | ions | 455 | 1547 | 5.56 | no | no |
 | ammonium chloride, $\ce{NH4Cl}$ | ions |  | 338, no liquid | 1.52 | yes | no |
 | mercury, $\ce{Hg}$ | metal | −39 | 357 | 13.53 | no | yes |
-| gallium, $\ce{Ga}$ | metal | 30 | 2,400 | 5.9 | no | yes |
+| gallium, $\ce{Ga}$ | metal | 30 | 2400 | 5.9 | no | yes |
 | sodium, $\ce{Na}$ | metal | 98 | 881 | 0.97 | reacts | yes |
-| aluminium, $\ce{Al}$ | metal | 660 | 2,327 | 2.7 | no | yes |
-| copper, $\ce{Cu}$ | metal | 1,083 | 2,595 | 8.94 | no | yes |
-| iron, $\ce{Fe}$ | metal | 1,538 | 2,861 | 7.87 | no | yes |
-| tungsten, $\ce{W}$ | metal | 3,410 | 5,900 | 19.3 | no | yes |
-| graphite, $\ce{C}$ | giant |  | 3,642, no liquid | 2.27 | no | yes |
-| silicon, $\ce{Si}$ | giant | 1,410 | 3,265 | 2.33 | no | a little |
-| quartz, $\ce{SiO2}$ | giant | 1,710 | 2,230 | 2.65 | no | no |
-| silicon carbide, $\ce{SiC}$ | giant |  | 2,600, breaks up | 3.23 | no | a little |
+| aluminium, $\ce{Al}$ | metal | 660 | 2327 | 2.7 | no | yes |
+| copper, $\ce{Cu}$ | metal | 1083 | 2595 | 8.94 | no | yes |
+| iron, $\ce{Fe}$ | metal | 1538 | 2861 | 7.87 | no | yes |
+| tungsten, $\ce{W}$ | metal | 3410 | 5900 | 19.3 | no | yes |
+| graphite, $\ce{C}$ | giant |  | 3642, no liquid | 2.27 | no | yes |
+| silicon, $\ce{Si}$ | giant | 1410 | 3265 | 2.33 | no | a little |
+| quartz, $\ce{SiO2}$ | giant | 1710 | 2230 | 2.65 | no | no |
+| silicon carbide, $\ce{SiC}$ | giant |  | 2600, breaks up | 3.23 | no | a little |
 
 An empty place under "Melts at" means that there is no liquid at normal pressure. The density of nitrogen, ammonia, methanol, water, mercury and tin(IV) chloride is that of the liquid.
 
@@ -46,7 +46,7 @@ An empty place under "Melts at" means that there is no liquid at normal pressure
 - Most temperatures and densities are from the records of PubChem [@pubchem2026]. We compared 36 temperatures with Circular 500 of the National Bureau of Standards [@rossini1952], and some with later tables [@janaf1998; @robie1995; @schneider1963].
 - Whether an element conducts is from a table of resistivities [@wikipediaresistivity2026]. The currents in molten salts are from a report of 1968 [@janz1968]. Liquid silicon and liquid germanium have their own papers [@okada2012; @rhim2001].
 - For many substances we read no measurement of the current. There the word is what schoolbooks say about the whole group. Such a row fits the rule because it was made from it, so it is no test of the rule.
-- Below 1,000 °C two sources agree within about 10 degrees. Above 2,000 °C they can differ by hundreds. For magnesium oxide we found 2,800, 2,825 and 2,852 °C.
+- Below 1000 °C two sources agree within about 10 degrees. At higher temperatures they differ more: by 30 °C for the melting point of tungsten, and by 61 °C for the boiling point of iron. For magnesium oxide we found 2800, 2825 and 2852 °C.
 - The melting point of sugar is not a sharp one. Sugar gets brown and breaks up between 160 and 186 °C.
 
 ## Four boxes, and the walls between them

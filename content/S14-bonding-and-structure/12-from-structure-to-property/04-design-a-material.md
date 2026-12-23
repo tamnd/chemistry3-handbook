@@ -30,7 +30,7 @@ Four jobs. Read each line from left to right: what must it do, which structure c
 
 **The window.** Light must go through, so there can be no pool of electrons that throws it back. Rain must not dissolve it. Window glass is about three quarters $\ce{SiO2}$, and the rest are mostly oxides of sodium and calcium [@wikipediasodalimeglass2026]. It is a net without order, so it has no melting point. It gets soft slowly when it is hot, and this is why people can blow and roll it.
 
-**The glowing wire.** In an old light bulb the wire is at about 2,500 °C. It must conduct, so take a metal. It must stay solid, so copper is out, because it melts at 1,083 °C. Tungsten melts at 3,410 °C, and it has done this job since 1904 [@wikipediaincandescent2026].
+**The glowing wire.** In an old light bulb the wire is at about 2500 °C. It must conduct, so take a metal. It must stay solid, so copper is out, because it melts at 1083 °C. Tungsten melts at 3410 °C, and it has done this job since 1904 [@wikipediaincandescent2026].
 
 **The pan and its handle.** The pool of electrons carries heat fast, so the pan is a metal. The handle has the opposite job. It is wood or a plastic, or steel that is hollow and long [@wikipediacookware2026]. Some black handles are Bakelite. Its chains are tied to each other into a net when it is made, so it does not get soft when it is warm [@wikipediabakelite2026]. How a coating holds on to such a pan is a story of volume E1 (@sec:pan-how-it-holds).
 
@@ -56,9 +56,9 @@ Here is the way for every job.
 4. Write a test, and the sentence "I am wrong if".
 5. Ask what the structure cannot tell you: Does it burn or rust? Is it a poison? What does it cost, and where does it go when it is broken?
 
-The fifth point is the one that is forgotten most often. Asbestos is a mineral of fine fibres that does not burn and keeps heat out. For these two points it was a good answer, and it went into many houses. But its dust harms the lungs. In Britain doctors named the illness of a worker in 1924, and a report went to Parliament in 1930. People went on building with asbestos until about 1980 [@wikipediaasbestos2026]. The fifth question had been asked early, and too few people acted on the answer.
+The fifth point is the one that is forgotten most often. Asbestos is a mineral of fine fibres that does not burn and keeps heat out. For these two points it was a good answer, and it went into many houses. But its dust harms the lungs. In Britain doctors named the illness of a worker in 1924, and a report went to Parliament in 1930. Yet the last use in Britain was banned only in 1999, and older houses can still contain it [@wikipediaasbestos2026]. The fifth question had been asked early, and too few people acted on the answer.
 
-::: check chk:design-a-material
+::: check chk:des-design-a-material
 1. Why does the handle of a pan need another structure than the pan?
 2. Somebody plans a window of table salt. The light would go through. Which two points of the job does it fail?
 3. A cup of polystyrene should hold tea of 95 °C. Polystyrene begins to get soft near 100 °C. Write the claim, a test and the sentence "I am wrong if". This is a plan on paper.

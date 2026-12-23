@@ -29,8 +29,8 @@ say:
     en: "It is so cold that every metal here is solid, and mercury too. Which row has the first liquids and gases?"
     vi: "Lạnh đến mức mọi kim loại ở đây đều rắn, kể cả thuỷ ngân. Hàng nào có chất lỏng và chất khí đầu tiên?"
   early:
-    en: "Some solids made of molecules are left, and all ionic solids. One metal of the list is liquid already. Which one?"
-    vi: "Vẫn còn vài chất rắn gồm phân tử, và mọi chất rắn ion đều còn rắn. Một kim loại trong danh sách đã là chất lỏng. Đó là chất nào?"
+    en: "Some solids made of molecules are left, and all ionic solids. At least one metal of the list is liquid already. Which one melts first?"
+    vi: "Vẫn còn vài chất rắn gồm phân tử, và mọi chất rắn ion đều còn rắn. Ít nhất một kim loại trong danh sách đã là chất lỏng. Kim loại nào nóng chảy trước tiên?"
   gap:
     en: "No solid made of molecules is left, and all ionic solids still stand. That is why one look at 300 °C tells so much."
     vi: "Không còn chất rắn phân tử nào, còn mọi chất rắn ion vẫn rắn. Vì vậy chỉ một lần thử ở 300 °C đã cho biết nhiều điều."
@@ -43,7 +43,7 @@ say:
   none:
     en: "No solid of the thirty is left. Slide back slowly. Which one comes back first?"
     vi: "Trong ba mươi chất, không còn chất rắn nào. Hãy kéo lùi từ từ. Chất nào trở lại trước tiên?"
-# Counted by a script from extract/thirty.csv, which is separate from this figure.
+# Counted by a script from data/S14/thirty-substances/extract/thirty.csv, which is separate from this figure.
 checks:
   - in: {t: -200}
     out: {solid: 29, liquid: 1, gas: 0, broken: 0, say: cold}

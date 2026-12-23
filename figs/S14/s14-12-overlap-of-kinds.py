@@ -12,7 +12,7 @@ from chb.figlib.physics import Frame
 def overlap(c):
     page(c, FULL, 2.2)
     f = Frame(c, (-300, 4000), (-0.6, 3.5), box=(3.75, 0.75, 12.2, 4.85))
-    f.axes(r"t", "", "°C", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1{,}000", "2{,}000", "3{,}000", "4{,}000"], yticks=[], over=(0.3, 0))
+    f.axes(r"t", "", "°C", xticks=[0, 1000, 2000, 3000, 4000], xticklabels=["0", "1000", "2000", "3000", "4000"], yticks=[], over=(0.3, 0))
     rows = thirty()
     for k, kind in enumerate(KINDS):
         ts = [r["first_C"] for r in rows if r["kind"] == kind]
@@ -25,4 +25,4 @@ def overlap(c):
     for t in (801, 2000):
         c.path([f(t, -0.6), f(t, 3.5)], color=MARK, width=1.1, dash="dashed")
     c.label(f(801, 3.5), "801", pos="above", color=MARK, gap=2)
-    c.label(f(2000, 3.5), "2{,}000", pos="above", color=MARK, gap=2)
+    c.label(f(2000, 3.5), "2000", pos="above", color=MARK, gap=2)

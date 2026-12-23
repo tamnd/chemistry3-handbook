@@ -1,7 +1,7 @@
 /* S14, chapter 12: a hidden solid and four questions. Each answer keeps the structures that fit it. The rules are in figure.yaml, and
    the answers are from data/S14/thirty-substances. The still twin is figs/S14/s14-12-path-of-questions.py. */
 chbFigure("ask-the-unknown", (function () {
-  var W = 440, H = 262, KINDS = ["mol", "ion", "met", "net"], INK = { mol: "#0D9488", ion: "#BE123C", met: "#B45309", net: "#4B5563" };
+  var W = 440, H = 262, KINDS = ["mol", "ion", "met", "net"], INK = { mol: "#1D4ED8", ion: "#B45309", met: "#0D9488", net: "#4B5563" };
   var KEEP = [
     { yes: "met net", no: "mol ion net" },
     { yes: "mol met", no: "ion met net" },

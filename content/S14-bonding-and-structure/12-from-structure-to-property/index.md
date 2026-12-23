@@ -40,4 +40,4 @@ The answers are: sodium ions and chloride ions, held by the pull between plus an
 
 Sugar and table salt are both white. Both have small crystals, and both go into water. You may ask *one* question that can be tested, and it is not about taste. Which question tells them apart?
 
-Write down your question, and what each of the two will answer. There is more than one good question. @sec:four-questions has four of them.
+Write down your question, and what each of the two will answer. There is more than one good question. @sec:four-questions-for-a-solid has four of them.

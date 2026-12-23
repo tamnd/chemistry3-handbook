@@ -11,7 +11,7 @@ Four solids in three views. Iodine has molecules, table salt has ions, copper ha
 The formulas in the last row look alike. Yet $\ce{I2}$ is a molecule, and $\ce{NaCl}$ and $\ce{SiO2}$ are only counts. A formula does not say what holds the solid together. The tests do.
 
 ::: informal (In this book we say)
-A **link between structure and property** is a sentence of this form: "The particles are held in this way, so the solid must do that." An example is: "In dry salt the ions cannot walk, so dry salt does not conduct."
+A **link between structure and property** has this form: "The particles are held in this way, so the solid must do that." For example: "In dry salt the ions cannot walk, so dry salt does not conduct."
 :::
 
 ## Turn the four {#sec:des-turn-the-four}
@@ -82,7 +82,7 @@ The temperature at which each of the thirty solids melts. An open ring means tha
 
 All ten substances with small molecules stand on the left, and the last of them is sugar at 186 °C. No solid made of ions melts below 300 °C here. This part of the table holds.
 
-Now look at the metals. Mercury melts at −39 °C, gallium at 30 °C and sodium at 98 °C. Tungsten melts at 3,410 °C. So "metals melt late" is wrong for three of our seven. The pool of electrons holds some ions loosely and others firmly, and Chapter 8 shows on what this depends.
+Now look at the metals. Mercury melts at −39 °C, gallium at 30 °C and sodium at 98 °C. Tungsten melts at 3410 °C. So "metals melt late" is wrong for three of our seven. The pool of electrons holds some ions loosely and others firmly, and Chapter 8 shows on what this depends.
 
 ::: example ex:des-five-in-order (Five in order)
 Put these in the order of their boiling points: magnesium oxide, ethanol, tungsten, ethane, potassium bromide.
@@ -93,7 +93,7 @@ Put these in the order of their boiling points: magnesium oxide, ethanol, tungst
 
 **Solve.** Ethane and ethanol have small molecules. Ethane has only the weak pull of the clouds, and ethanol also has hydrogen bonds. So ethane comes first. Potassium bromide and magnesium oxide have ions. The charges in the oxide are two and two, and the ions are nearer to each other, so it comes later. Tungsten is the metal that melts last of all, so we put it at the end.
 
-**Check.** The measured values are −89 °C, 78 °C, 1,435 °C, 3,600 °C and 5,900 °C [@rossini1952; @pubchem2026]. The order is right. But the last step was a guess. A rule that puts all metals after all salts would fail: mercury boils at 357 °C.
+**Check.** The measured values are −89 °C, 78 °C, 1435 °C, 3600 °C and 5900 °C [@rossini1952; @pubchem2026]. The order is right. But the last step was a guess. A rule that puts all metals after all salts would fail: mercury boils at 357 °C.
 :::
 
 ## Where the table fails {#sec:des-where-it-fails}
@@ -118,8 +118,8 @@ A rule that never fails has not been tested enough. These are the places where o
 
 Every line has a reason, and most of them have a chapter. Graphite is a net with a pool between its layers (Chapter 11). Polystyrene is made of long molecules that lie in a tangle, so some of them begin to slide before the others [@wikipediapolystyrene2026]. What about aluminium chloride? It is the best story of the seven, and @sec:from-formula-to-structure tells it.
 
-::: check chk:four-questions
-1. @fig:des-check-one-row has three rows. Fill in the answers for lithium fluoride and for paraffin wax. You may use the table in @fig:des-four-questions.
+::: check chk:des-four-questions
+1. @fig:des-check-one-row has three rows. Write the answers for lithium fluoride and for paraffin wax. You may use the table in @fig:des-four-questions.
 2. In the third row the solid X has three answers. What can X be? Do you need the fourth question?
 3. Why is "Does it dissolve in water?" a bad first question?
 :::

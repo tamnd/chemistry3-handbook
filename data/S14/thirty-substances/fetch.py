@@ -98,7 +98,7 @@ def fetch(out):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) != 2 or (sys.argv[1].startswith("-") and sys.argv[1] != "--check"):
         sys.exit(__doc__)
     if sys.argv[1] != "--check":
         fetch(sys.argv[1])

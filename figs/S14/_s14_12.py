@@ -48,7 +48,7 @@ def tex(formula):
 
 
 def degrees(value):
-    return "$" + (f"{value:,.0f}".replace(",", "{,}")) + "$" if value is not None else "none"
+    return f"${value:.0f}$" if value is not None else "none"
 
 
 def balls(c, view, atoms, sticks=(), label=None):

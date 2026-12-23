@@ -6,14 +6,14 @@ from chb.figlib import FULL, figure
 
 
 @figure("s14-12-test-that-could-fail", size=(FULL, 2.1), kind="map",
-        alt="Three boxes in a row. I say: a tungsten wire can glow at 2500 degrees. The test: let it glow, and weigh it before and after. I am wrong if it gets lighter or breaks. Two arrows go "
+        alt="Three boxes in a row. I say: a tungsten wire can glow at 2500 degrees. The test: a laboratory weighs it, lets it glow, and weighs it again. I am wrong if it gets lighter or breaks. Two arrows go "
             "down: in air it burns, so the plan was wrong and the air must go. In argon it glows for months, so the plan may stay.")
 def test(c):
     page(c, FULL, 2.1)
     a = box(c, 2.15, 4.15, 4.1, 1.75, "", MARK)
     b = box(c, 6.73, 4.15, 4.1, 1.75, "", MARK)
     d = box(c, 11.31, 4.15, 4.1, 1.75, "", COLOUR["between"], strong=True)
-    for (x, *_), head, words in ((a, "I say", ("A tungsten wire can", "glow at 2,500 °C.")), (b, "The test", ("Let it glow. Weigh it", "before and after.")),
+    for (x, *_), head, words in ((a, "I say", ("A tungsten wire can", "glow at 2500 °C.")), (b, "The test", ("A laboratory weighs it", "before and after the glow.")),
                                  (d, "I am wrong if", ("it gets lighter,", "or it breaks."))):
         c.text((x, 4.7), r"\strut \textbf{" + head + "}", pos="center")
         for k, t in enumerate(words):

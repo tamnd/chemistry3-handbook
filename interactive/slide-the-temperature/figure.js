@@ -2,7 +2,7 @@
    label, structure, melts at, boils at, and 1 when the substance breaks up. Without a melting point the solid goes to gas. The still
    twin is figs/S14/s14-12-melting-of-thirty.py. */
 chbFigure("slide-the-temperature", (function () {
-  var W = 470, H = 250, INK = ["#0D9488", "#BE123C", "#B45309", "#4B5563", "#86198F"];
+  var W = 470, H = 250, INK = ["#1D4ED8", "#B45309", "#0D9488", "#4B5563", "#86198F"];
   var ALL = [
     ["N₂", 0, -210, -196, 0],
     ["CH₄", 0, -183, -162, 0],
@@ -47,7 +47,7 @@ chbFigure("slide-the-temperature", (function () {
   function chip(x, y, w, h, word, hex, st) {
     var fill = ' fill="' + hex + '" fill-opacity="' + [0.85, 0.22, 0, 0][st] + '"', dash = st === 2 ? ' stroke-dasharray="3 3"' : st === 3 ? ' stroke-dasharray="1 3"' : "";
     return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="4" stroke="' + hex + '" stroke-width="1.2"' + fill + dash + "/>" +
-      '<text class="lab" x="' + (x + w / 2) + '" y="' + (y + h / 2 + 4) + '" text-anchor="middle" style="font-size:11px' + (st === 0 ? ";fill:#fff" : "") + '">' + word + "</text>";
+      '<text class="lab" x="' + (x + w / 2) + '" y="' + (y + h / 2 + 4) + '" text-anchor="middle" style="font-size:' + (w < 40 && word.length > 4 ? 9 : 11) + 'px' + (st === 0 ? ";fill:#fff" : "") + '">' + word + "</text>";
   }
 
   return {

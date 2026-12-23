@@ -5,7 +5,7 @@ from _s14_12 import badge, page, table
 from chb.figlib import FULL, figure
 
 ROWS = (("window pane", ("lets light through,", "stands rain"), "giant", "a net without order", ("metal: stops", "the light")),
-        ("glowing wire", ("conducts and", "stays solid at 2,500 °C"), "metallic", "a metal: tungsten", ("copper: melts", "at 1,083 °C")),
+        ("glowing wire", ("conducts and", "stays solid at 2500 °C"), "metallic", "a metal: tungsten", ("copper: melts", "at 1083 °C")),
         ("pan", ("carries heat fast,", "bends and does not snap"), "metallic", "a metal", ("salt: brittle,", "and it dissolves")),
         ("handle", ("carries little heat,", "keeps its form"), "molecular", "long molecules", ("metal: burns", "the hand")))
 

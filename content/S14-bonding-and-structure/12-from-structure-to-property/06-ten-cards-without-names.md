@@ -48,14 +48,16 @@ The axes for part two. The dashed line stands at 300 °C, as in the first questi
 | D | aluminium oxide, $\ce{Al2O3}$ | ions | the card cannot decide |
 | E | mercury(II) chloride, $\ce{HgCl2}$ | small molecules | melts at 277 °C, and the melt hardly conducts |
 | F | tin, $\ce{Sn}$ | metal | the dry solid conducts |
-| G | boron, $\ce{B}$ | giant | conducts a little, melts at 2,075 °C |
+| G | boron, $\ce{B}$ | giant | conducts a little, melts at 2075 °C |
 | H | zinc chloride, $\ce{ZnCl2}$ | between | the melt hardly conducts |
 | I | naphthalene, $\ce{C10H8}$ | small molecules | melts at 80 °C |
 | J | lithium fluoride, $\ce{LiF}$ | ions | dark when dry, and the melt conducts |
 
-**Six cards are fair.** A, B, F, G, I and J give the right answer when you follow @fig:des-path-of-questions. If one of these is wrong on your sheet, go back to the line that led you away.
+**Five cards are fair.** A, B, F, I and J give the right answer when you follow @fig:des-path-of-questions. If one of these is wrong on your sheet, go back to the line that led you away.
 
 **Card C is a trap.** Its melt conducts, so the path says ions. But the dry solid conducts "a little", and no dry salt does this. Germanium stands under silicon in the periodic table, and it has the same net. When it melts, the net falls apart, and the liquid conducts like a metal [@rhim2001].
+
+**Card G needs one sign more.** The path stops at the melt, because the card has a question mark there. Ions or giant? The dry solid conducts "a little", as silicon does, and no dry salt does this. So write "giant".
 
 **Card D cannot be decided.** You met this card in @sec:des-two-that-fit. The right answer to it is "not sure". It is mostly ions, but you cannot know this from the card.
 

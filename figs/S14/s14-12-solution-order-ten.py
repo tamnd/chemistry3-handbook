@@ -26,7 +26,7 @@ def line(c):
         colour = COLOUR[r["kind"]]
         c.path([(x, y), (x, y + 0.18 * s), (u, y + 0.5 * s)], color=colour, width=0.9)
         c.circle((x, y), 0.08, color="white", fill=colour, width=0.5)
-        value = f"{r['first_C']:,.0f}".replace(",", "{,}")
+        value = f"{r['first_C']:.0f}"
         near, far = (0.75, 1.2) if s > 0 else (0.78, 1.2)
         c.text((u, y + near * s), "$" + tex(r["formula"]) + "$", pos="center", color=colour)
         c.text((u, y + far * s), "$" + value + "$", pos="center", size="footnotesize")
