@@ -18,7 +18,7 @@ Now join the atoms. Suppose that the six carbon atoms form a ring. Six lines hol
 
 Why a ring, and not a row? Chemists had a good reason. One H of benzene can be replaced by another atom, for example by Cl. This gives chlorobenzene, $\ce{C6H5Cl}$. Only one such substance is known. So all six places must be alike. In a row they are not: an atom at the end has one neighbour, and an atom in the middle has two. In a ring nobody stands at the end. August Kekulé drew the ring in 1865 [@britannicachemistry1911].
 
-**Benzene causes cancer.** It raises the risk of leukemia, a cancer of the blood, and of other diseases of the blood. It is in crude oil, in the fumes of petrol and in cigarette smoke [@ncibenzene2024]. So nobody should smell at petrol. This is why nobody works with it at school, and why chemists use other liquids when they can. All you need in this chapter is paper and a pencil.
+**Benzene causes cancer.** It raises the risk of leukemia, a cancer of the blood, and of other diseases of the blood. It is in crude oil, in the fumes of petrol and in cigarette smoke [@ncibenzene2024]. So nobody should sniff petrol. This is why nobody works with it at school, and why chemists use other liquids when they can. All you need in this chapter is paper and a pencil.
 
 ## Count the forms {#sec:rng-count-the-forms}
 

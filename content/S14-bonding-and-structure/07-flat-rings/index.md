@@ -12,7 +12,7 @@ Four people try to draw the molecule. The first one draws a ring with three doub
 
 There is one liquid in the bottle, and all its molecules are alike. So the question of this chapter is: **which drawing is right, and how can anybody know?**
 
-Nobody could look at the molecule. But people found three ways to ask it. The first one needs only a pencil and paper. The second one needed a crystal, X-rays, and one very patient woman in Leeds. The third one is a ruler.
+Nobody could look at the molecule. But people found three ways to ask it. The first one needs only a pencil and paper. The second one needed a crystal, X-rays, and one patient woman in Leeds. The third one is a ruler.
 
 ## Goals
 
@@ -38,6 +38,6 @@ The first drawing in @fig:rng-four-drawings has three single bonds and three dou
 
 - A: two, three times 154 pm and three times 134 pm.
 - B: one, the same length six times.
-- C: six, because no two bonds are ever quite the same.
+- C: six, because no two bonds are ever the same.
 
 Write down your letter and one reason. @sec:rng-one-length-six-times has the answer.

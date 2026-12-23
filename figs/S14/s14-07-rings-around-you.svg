@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.39pt" height="138.19pt" viewBox="0 0 356.39 138.19">
 <!-- figure s14-07-rings-around-you from figs/S14/s14-07-rings-around-you.py, function around; fig:rng-around-you -->
-<metadata id="m3-figure">{"name": "s14-07-rings-around-you", "source": "figs/S14/s14-07-rings-around-you.py", "function": "around", "labels": ["fig:rng-around-you"], "sha256": "b2d71b5f1443afc0461b574e4a62a1b689ab9ca79bc1f0a8bee42df1aeaa7cec", "kind": "structure", "alt": "Three molecules with the same tinted ring of six. Paracetamol: OH at one corner, and across from it N with H, then a C with a double line to O and a CH3. Vanillin: the group CHO, and across from it OH, with OCH3 beside it. Polystyrene: the ring hangs on a chain of carbon atoms that goes on at both ends, in brackets with a small n."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-rings-around-you", "source": "figs/S14/s14-07-rings-around-you.py", "function": "around", "labels": ["fig:rng-around-you"], "sha256": "efd143104ad4ab86d1f9ad96d14f2ef9d0e960033c25905347168b8d310cfb1f", "kind": "structure", "alt": "Three molecules with the same tinted ring of six. Paracetamol: OH at one corner, and across from it N with H, then a C with a double line to O and a CH3. Vanillin: the group CHO, and across from it OH, with OCH3 beside it. Polystyrene: the ring hangs on a chain of carbon atoms that goes on at both ends, in brackets with a small n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,9 +90,9 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 313.94 -65.68 L 313.94 -51.34 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 313.94 -51.34 L 294.35 -40.11 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 294.35 -40.11 L 278.71 -49.12 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 313.94 -51.34 L 333.5 -40.11 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 291.24 -33.59 L 287.83 -33.59 L 287.83 -107.18 L 291.24 -107.18 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 336.11 -33.59 L 339.51 -33.59 L 339.51 -107.18 L 336.11 -107.18 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 313.94 -51.34 L 344.72 -33.68 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 291.24 -28.89 L 287.83 -28.89 L 287.83 -107.18 L 291.24 -107.18 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 331.43 -28.89 L 334.8 -28.89 L 334.8 -107.18 L 331.43 -107.18 " transform="matrix(0.994, 0, 0, -0.994, -11.797, 0.275)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="57.867" y="39.637"/>
 <use xlink:href="#glyph-0-1" x="64.098" y="39.637"/>
@@ -129,7 +129,7 @@
 <use xlink:href="#glyph-1-0" x="229.855" y="93.027"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="330.011" y="107.445"/>
+<use xlink:href="#glyph-2-0" x="325.332" y="107.445"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-4" x="41.902" y="129.243"/>

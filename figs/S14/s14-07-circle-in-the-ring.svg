@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.11pt" height="120.1pt" viewBox="0 0 348.11 120.1">
 <!-- figure s14-07-circle-in-the-ring from figs/S14/s14-07-circle-in-the-ring.py, function ways; fig:rng-circle -->
-<metadata id="m3-figure">{"name": "s14-07-circle-in-the-ring", "source": "figs/S14/s14-07-circle-in-the-ring.py", "function": "ways", "labels": ["fig:rng-circle"], "sha256": "69df964a2757b16a6cf8c961febd4f683ab29f4139c932cbb17a9930a8274868", "kind": "structure", "alt": "Three ways to write benzene. Left, with all letters: six C in a ring with three double lines, and one H at each C. Middle, a ring of six with three double lines and no letters. Right, a ring of six with a circle in it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-circle-in-the-ring", "source": "figs/S14/s14-07-circle-in-the-ring.py", "function": "ways", "labels": ["fig:rng-circle"], "sha256": "3b2fd03869e83ccbba65c779c4d58271dfc005af390794292219b2abf41a61ec", "kind": "structure", "alt": "Three ways to write benzene. Left, with all letters: six C in a ring with three double lines, and one H at each C. Middle, a ring of six with three double lines and no letters. Right, a ring of six with a circle in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

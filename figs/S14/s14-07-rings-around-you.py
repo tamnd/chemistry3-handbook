@@ -52,10 +52,10 @@ def around(c):
     second_ = top + (-0.75, 0.43)
     c.segment(top, second_, width=1.2)
     c.segment(second_, second_ + (-0.6, -0.345), width=1.2)
-    c.segment(top, top + (0.75, 0.43), width=1.2)
-    y0, y1 = p[3][1] - 0.15, top[1] + 0.68
-    for x, s in ((at[0] - 1.0, 1), (at[0] + 0.98, -1)):
+    c.segment(top, top + (1.18, 0.677), width=1.2)
+    y0, y1 = p[3][1] - 0.15, top[1] + 0.86
+    for x, s in ((at[0] - 1.0, 1), (at[0] + 0.8, -1)):
         c.path([(x + 0.13 * s, y1), (x, y1), (x, y0), (x + 0.13 * s, y0)], width=1.0)
-    c.label((at[0] + 1.08, y0 + 0.05), r"n", pos="right", size="small", gap=0)
+    c.label((at[0] + 0.9, y0 + 0.05), r"n", pos="right", size="small", gap=0)
     for x, words in ((2.35, "paracetamol"), (7.0, "vanillin"), (11.45, "polystyrene")):
         c.text((x, 0.3), r"\strut " + words)

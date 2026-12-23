@@ -39,7 +39,7 @@ The lengths are from [@nistgeometry2022], except these: $\ce{H2O2}$ [@herberth20
 
 **Your work.**
 
-1. **Draw.** For each molecule draw all good Lewis structures in which only the pairs change their places. Then take the mean of the pairs in the bond, as in @ex:rng-ozone. For graphite each carbon atom has four pairs for three neighbours. For $\ce{N2O}$ the atoms stand in the order N-N-O, and there are two good drawings.
+1. **Draw.** For each molecule draw all good Lewis structures in which only the pairs change their places. Then take the mean of the pairs in the bond, as in @ex:rng-ozone. For graphite each carbon atom has four pairs for three neighbours. For $\ce{N2O}$ the atoms stand in the order N-N-O, and there are two good drawings. The molecule $\ce{NO2}$ has 17 outer electrons, an odd number. So the four steps stop there, and one electron stays single at N (@sec:shr-odd-number). It also has two good drawings.
 2. **Foretell.** One pair is 0 % and two pairs are 100 %. So one and a half pairs are 50 %. Fill the fourth column.
 3. **Measure.** Compute how far along each bond is, and fill the last column.
 4. **Plot.** Put the way from the count on the axis that goes to the right, and the way from the ruler on the axis that goes up. Draw the line on which both are equal. Where do your points lie?
@@ -75,3 +75,5 @@ So what is the count good for? It tells you *which* bonds are alike and that the
 ## Change one thing
 
 Let the road for carbon begin at 147.0 pm and not at 153.6 pm. How far along is benzene now? Which of your sentences still stand?
+
+The new road is $147.0 - 133.9 = 13.1$ pm long, and benzene has gone $147.0 - 139.7 = 7.3$ pm of it. That is 56 %. Graphite has gone 36 %, where the count says 33 %. So for carbon "never the middle" becomes "nearly the middle". What still stands is that both bonds are between a single and a double bond.

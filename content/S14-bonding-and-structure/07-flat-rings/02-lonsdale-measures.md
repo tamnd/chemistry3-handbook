@@ -43,7 +43,7 @@ This was the lucky crystal. Its box holds only one molecule [@bhagavantam1929]. 
 
 ## Flat or bent? {#sec:rng-flat-or-bent}
 
-How can you tell a flat ring from a bent one? Look at it from the side. A flat ring is then a line. A bent ring never is, from no side.
+How can you tell a flat ring from a bent one? Look at it from the side. A flat ring is then a line. A bent ring never is, from any side.
 
 ::: figure fig:rng-flat-or-chair {fig=s14-07-flat-or-chair width=1 interactive=flat-or-chair}
 Two rings of six carbon atoms, seen a little from above. In the digital book you turn and tilt them and choose between the two. Below each ring stands the height from its lowest to its highest atom.

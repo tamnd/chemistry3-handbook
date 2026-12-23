@@ -87,5 +87,5 @@ Each carbon atom in a sheet of graphite has three neighbours and four pairs to s
 :::
 
 ::: exercise exr:rng-koerner {level=3 kind=derivation}
-A chemist has three bottles, and all have $\ce{C6H4Br2}$. He puts one more Br on the ring, at any free place, and counts the substances that come out. From bottle X there are three, from bottle Y one, and from bottle Z two. (a) Which bottle is ortho, which is meta, and which is para? (b) All six numbers of substances together make $3 + 1 + 2 = 6$. How many different substances $\ce{C6H3Br3}$ are there in truth? (c) Do the same count on the prism of @exr:rng-prism. What do you see?
+A chemist has three bottles, and all have $\ce{C6H4Br2}$. He puts one more Br on the ring, at any free place, and counts the substances that come out. From bottle X there are three, from bottle Y one, and from bottle Z two. (a) Which bottle is ortho, which is meta, and which is para? (b) Add the three numbers: $3 + 1 + 2 = 6$. Are there six different substances $\ce{C6H3Br3}$? How many are there in truth? (c) Do the same count on the prism of @exr:rng-prism. What do you see?
 :::

@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:rng-three-marks
-There are three forms. A and C are the same: three marks in a row. D and E are the same: two neighbours, and the third mark one place farther on. B stands alone: every second place has a mark.
+There are three forms. A and C are the same: three marks in a row. D and E are the same: two neighbours, and the third mark one place farther on. B has no partner: every second place has a mark.
 :::
 
 ::: answer chk:rng-what-it-settles
@@ -16,17 +16,17 @@ There are three forms. A and C are the same: three marks in a row. D and E are t
 $\ce{SO2}$ and $\ce{C6H5Cl}$. In $\ce{SO2}$ the double bond can stand on the left or on the right, as in ozone. In $\ce{C6H5Cl}$ there is a benzene ring, and it has its two drawings. In $\ce{CO2}$ both bonds are double already, so there is nothing to exchange. In $\ce{CH2O}$ the double bond cannot go to an H, because H has room for one pair only.
 :::
 
-::: answer chk:rng-lab-forms
+:::: answer chk:rng-lab-forms
 Two equal marks: 3 forms. Three equal marks: 3 forms. Two equal and one other: 6 forms.
 
 The three forms with three equal marks are 1, 2, 3 (in a row), 1, 2, 4 and 1, 3, 5 (every second place). With two equal marks and one other there are 10 ways to place the two. Two of these ways, 2 with 6 and 3 with 5, stay the same when you flip the ring around the line through places 1 and 4. The other eight form four couples. That makes $2 + 4 = 6$ forms.
 
 @fig:rng-solution-forms shows them all. With three different marks there are 10 forms. On the ring with fixed double lines two equal marks give 4 forms.
-:::
 
 ::: figure fig:rng-solution-forms {fig=s14-07-solution-forms width=1}
 The answers of the lab. Above, the three forms with three equal marks. Below, the six forms with two equal marks and one other.
 :::
+::::
 
 ## Problems
 
@@ -59,7 +59,7 @@ Benzene and triazine are flat. Cyclohexane, cyclohexene and the ring of sulfur a
 :::
 
 ::: answer exr:rng-same-or-not
-Four forms. A and B are the same, and so are C and D. E and F are each alone.
+Four forms. A and B are the same, and so are C and D. E and F have no partner.
 :::
 
 ::: solution exr:rng-same-or-not
@@ -96,7 +96,7 @@ The ruler agrees: 120, 134, 139.7, 142 and 154 pm.
 - meta: $2 \times 1.69 \times \cos 60° = 1.69$ D;
 - para: $2 \times 1.69 \times \cos 90° = 0$.
 
-*Compare.* Meta and para fit very well. Ortho gives 2.93, and the bottle says 2.50. The order is right, so the labels are sure. But two Cl that stand side by side disturb each other, and each arrow gets a little shorter. The sum does not know this.
+*Compare.* Meta and para fit well. Ortho gives 2.93, and the bottle says 2.50. The order is right, so the labels are sure. But two Cl that stand side by side disturb each other, and each arrow gets a little shorter. The sum does not know this.
 :::
 
 ::: answer exr:rng-nitrate
@@ -166,7 +166,7 @@ With one molecule in the box, the box and the molecule show the same directions.
 :::
 
 ::: solution exr:rng-two-crystals
-Draw two short lines that lean to the left and to the right, and put them on each other. You get a cross, and a cross is not flat. A flat molecule can look bent when a second one with another direction lies over it. With enough numbers one can take the two apart, but in 1928 this was very hard.
+Draw two short lines that lean to the left and to the right, and put them on each other. You get a cross, and a cross is not flat. A flat molecule can look bent when a second one with another direction lies over it. With enough numbers one can take the two apart, but in 1928 this was hard.
 
 For benzene itself one step is missing. The six $\ce{CH3}$ groups could change the ring. The length of 139.7 pm in this chapter was measured on benzene, and it shows six equal sides again.
 :::
@@ -196,7 +196,7 @@ Make the prism from two paper triangles and three sticks in your head. How can y
 ::: solution exr:rng-prism
 (a) You can turn the prism around its long axis, so that the corners of one triangle change places. You can also turn it upside down, and the two triangles change places. So each corner can come to each place.
 
-(b) From corner 1 there are five others. Two are in the same triangle, 2 and 3, and they are alike. One is at the other end of the upright edge, 4. Two are across a side face, 5 and 6, and they are alike too. So there are three forms.
+(b) From corner 1 there are five others. Two are in the same triangle, 2 and 3, and they are alike. One is at the other end of the upright edge, 4. Two are across a side face, 5 and 6. The form 1, 5 and the form 1, 6 are mirror images of each other. Two mirror images melt and boil at the same temperature, so a chemist of that time saw one substance, and we count them as one form. So there are three forms.
 
 (c) Three forms on paper and three bottles: the prism passes the test. A test that both ideas pass does not decide between them.
 
@@ -236,5 +236,5 @@ Draw each of the three forms once. Then put the third mark on each of the four f
 
 (b) There are three forms: in a row, 1, 2, 4, and every second place. The same substance comes out of more than one bottle, so you count it more than once when you add. The form 1, 2, 4 comes out of all three.
 
-(c) On the prism, two marks in one triangle give three forms. Two marks on an upright edge give one, and two marks across a side face give two. The numbers 3, 1 and 2 appear again, only with other drawings. So Körner could tell the bottles apart, if he took the ring for granted. That it is a ring he could not learn from the count.
+(c) On the prism, two marks in one triangle give three forms. Two marks on an upright edge give one, and two marks across a side face give two (mirror images count as one form, as before). The numbers 3, 1 and 2 appear again, only with other drawings. So Körner could tell the bottles apart, if he took the ring for granted. That it is a ring he could not learn from the count.
 :::
