@@ -1,0 +1,7 @@
+"one slope, at the start": "một tốc độ, ở đầu"
+"true loss": "phần mất đúng"
+"two slopes, start and end": "hai tốc độ, đầu và cuối"
+"too much": "quá nhiều"
+"Two graphs of a rate that falls from 1 to 0.37 during one step. Left, a rectangle with the height of the start covers the area under the curve and a large piece above it. Right, a shape with a slanted top from the first rate to the last one; between the slanted top and the curve is only a thin sliver.": "Hai đồ thị của một tốc độ giảm từ 1 xuống 0,37 trong một bước. Bên trái, một hình chữ nhật có độ cao lúc đầu phủ cả diện tích dưới đường cong và một phần lớn ở trên nó. Bên phải, một hình có cạnh trên nghiêng từ tốc độ đầu đến tốc độ cuối; giữa cạnh nghiêng ấy và đường cong chỉ có một mảnh rất mỏng."
+"$\\mathrm{time}$": "$\\text{thời gian}$"
+"$\\mathrm{rate}$": "$\\text{tốc độ}$"

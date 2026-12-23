@@ -1,0 +1,4 @@
+"$\\mathrm{R,\\ in\\ thousandths}$": "$\\text{R, phần nghìn}$"
+"forward, 0.025 s": "tiến, 0,025 s"
+"backward, 1 s": "lùi, 1 s"
+"Two plots of the radical, in thousandths of the start of A. Left, the first 0.2 seconds: the true curve rises to 1 and stays there, and the points of forward steps of 0.025 seconds swing around it, further out each time. Right, 20 seconds: the true curve falls slowly from 1 to 0.14, and the points of backward steps of 1 second lie on it.": "Hai đồ thị của gốc tự do, tính bằng phần nghìn lượng A lúc đầu. Bên trái, 0,2 giây đầu: đường cong đúng tăng đến 1 rồi ở lại đó, và các chấm của bước tiến 0,025 giây lắc quanh nó, lần sau xa hơn lần trước. Bên phải, 20 giây: đường cong đúng giảm chậm từ 1 xuống 0,14, và các chấm của bước lùi 1 giây nằm trên nó."
