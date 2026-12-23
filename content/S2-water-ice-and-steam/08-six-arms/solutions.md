@@ -70,20 +70,40 @@ Most stars are broken or a little uneven. And a big flake is nearly always many 
 Twelve.
 :::
 
+::: solution exr:six-two-together
+Six and six are twelve. When two stars hold on to each other, no arm gets lost.
+:::
+
 ::: answer exr:six-white-board
 He cannot see the star, because white on white is hard to see.
+:::
+
+::: solution exr:six-white-board
+A dark board helps him, as it helped Bentley. On black you see each arm.
 :::
 
 ::: answer exr:six-on-your-hand
 The hand is warm, so the star melted. The drop is still water.
 :::
 
+::: solution exr:six-on-your-hand
+Ice turns to water when it gets warm. So look at a star on a cold dark cloth and not on the hand.
+:::
+
 ::: answer exr:six-catch-the-star
 There is no right answer. Many paper stars swing from side to side, because the air holds them back.
 :::
 
+::: solution exr:six-catch-the-star
+Your star may fall in another way than the star of a friend. Both of you have seen it right.
+:::
+
 ::: answer exr:six-eight-arms
 For example: "You are pretty, but you have two arms too many. Somebody made you of paper."
+:::
+
+::: solution exr:six-eight-arms
+Count the arms. A star of snow has six, and this one has eight.
 :::
 
 ::: answer exr:six-large-flake
