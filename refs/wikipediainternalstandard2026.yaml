@@ -1,0 +1,11 @@
+key: wikipediainternalstandard2026
+type: web
+title: "Internal standard"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Internal_standard"
+accessed: 2026-12-23
+open: true
+note: "The sentence on Gouy's work with flames in 1877."
+uses:
+  A1/11: "The first internal standard."

@@ -1,0 +1,45 @@
+# S14, chapter 11. A plain cube with n atoms on each side has n^3 atoms, and (n - 2)^3 of them are inside. The width takes 0.25 nm
+# from atom to atom, about the distance in a metal. A real particle has another shape. The still picture is
+# figs/S14/s14-11-cut-the-cube.py.
+inputs:
+  - key: n
+    label: {en: "Atoms on each side of the cube", vi: "Số nguyên tử trên mỗi cạnh"}
+    min: 2
+    max: 40
+    step: 1
+    start: 40
+readout:
+  - key: all
+    label: {en: "All atoms", vi: "Tất cả nguyên tử"}
+    unit: ""
+    digits: 0
+  - key: top
+    label: {en: "On the surface", vi: "Ở bề mặt"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Share on the surface", vi: "Phần ở bề mặt"}
+    unit: "%"
+    digits: 0
+  - key: wide
+    label: {en: "Width of the cube", vi: "Bề rộng của khối"}
+    unit: nm
+    digits: 1
+say:
+  few:
+    en: "Most atoms are inside and have all their neighbours. Cut the cube smaller."
+    vi: "Phần lớn nguyên tử nằm bên trong và có đủ hàng xóm. Hãy cắt khối nhỏ hơn nữa."
+  many:
+    en: "{top} of {all} atoms are on the surface now, and each of them has lost neighbours."
+    vi: "Bây giờ {top} trong {all} nguyên tử nằm ở bề mặt, và nguyên tử nào trong số đó cũng mất bớt hàng xóm."
+  none:
+    en: "Two atoms on each side: nobody is inside any more."
+    vi: "Mỗi cạnh hai nguyên tử: không còn nguyên tử nào ở bên trong."
+# By hand: 40^3 - 38^3 = 64000 - 54872 = 9128, and 9128 / 64000 = 14.26 %. 1000 - 512 = 488, 48.8 %.
+checks:
+  - in: {n: 40}
+    out: {all: 64000, top: 9128, share: 14.2625, wide: 10, say: few}
+  - in: {n: 10}
+    out: {all: 1000, top: 488, share: 48.8, wide: 2.5, say: many}
+  - in: {n: 2}
+    out: {all: 8, top: 8, share: 100, wide: 0.5, say: none}

@@ -1,0 +1,42 @@
+# P3, chapter 9. The boiling point of water at a height between 0 and 9 km. The still picture is figs/P3/p3-09-boil-at-height.py. The pressure of
+# the air is the formula of West 1999, ln(p/Torr) = 6.63268 - 0.1112 h - 0.00149 h², h in km. The boiling point comes from the table of water
+# in data/P3/vapour-lines, with ln p straight in 1/T between two rows.
+inputs:
+  - key: h
+    label: {en: "Height over the sea (km)", vi: "Độ cao so với mặt biển (km)"}
+    min: 0
+    max: 9
+    step: 0.1
+    start: 2.2
+readout:
+  - key: p
+    label: {en: "Pressure of the air", vi: "Áp suất không khí"}
+    unit: "bar"
+    digits: 3
+  - key: t
+    label: {en: "Water boils at", vi: "Nước sôi ở"}
+    unit: "°C"
+    digits: 1
+say:
+  sea:
+    en: "At the sea the vapour in a bubble must push with about 1 bar. It does that at 100 °C."
+    vi: "Ở gần mặt biển, hơi trong bọt phải đẩy với khoảng 1 bar. Nó làm được ở 100 °C."
+  city:
+    en: "Large cities lie at such heights. The air pushes less, and a cooler pot boils already."
+    vi: "Có những thành phố lớn nằm ở độ cao này. Không khí đẩy yếu hơn, và nồi nước chưa nóng bằng đã sôi."
+  high:
+    en: "The water boils hard, and yet it is far below 100 °C. A hotter stove makes more steam and no hotter water."
+    vi: "Nước sôi mạnh, nhưng còn xa mới đến 100 °C. Bếp nóng hơn chỉ làm nhiều hơi hơn, không làm nước nóng hơn."
+  top:
+    en: "Here the air has about a third of its pressure at the sea. The formula was made for such mountains."
+    vi: "Ở đây không khí chỉ còn khoảng một phần ba áp suất ở mặt biển. Công thức này được làm ra cho những ngọn núi như thế."
+# computed again in Python from the same formula and table
+checks:
+  - in: {h: 0}
+    out: {p: 1.0126033107356192, t: 99.956033, say: sea}
+  - in: {h: 2.2}
+    out: {p: 0.7871574, t: 93.058753, say: city}
+  - in: {h: 5.3}
+    out: {p: 0.53864985, t: 83.19173275741025, say: high}
+  - in: {h: 8.8}
+    out: {p: 0.33911328617734954, t: 71.945171, say: top}

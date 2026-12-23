@@ -45,7 +45,7 @@ Với hỗn hợp đầu và hỗn hợp cuối, hãy tính hằng số cân b�
 Một thứ nước cola có pH 2,37 [@reddy2016]. Một cốc 250 mL có bao nhiêu ion oxonium? Cứ mỗi ion như thế thì có bao nhiêu phân tử nước? Xếp tất cả các ion ấy thành một hàng, mỗi ion chiếm \qty{0.28}{nm}. Hàng ấy dài bao nhiêu? Hãy đoán trước khi tính: bằng căn phòng, bằng một vòng Trái Đất, hay xa hơn nữa?
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:pro-unknown-box {level=2 kind=data views=true}
 @fig:pro-problem-unknown-box cho thấy một mẩu nhỏ của một dung dịch. Mỗi hạt thay cho \qty{0.0010}{mol/L}. Tính $\mathrm{p}K_\mathrm{a}$. Đó có thể là acid nào trong @fig:pro-pka-ruler? Một mẫu thứ hai lấy từ cùng cái chai có thể có hai phân tử đã phân li, hoặc bốn. Khi đó bạn được gì, và bây giờ bạn loại được những acid nào?

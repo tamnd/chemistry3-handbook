@@ -1,0 +1,65 @@
+# A1, chapter 8. Four titrations as rows of electrons, one step after the other. The numbers of electrons are those of the table in
+# Section 8.1. The still picture is figs/A1/a1-08-count-four-titrations.py.
+inputs:
+  - key: which
+    label: {en: "Titration: 1 oxygen, 2 dichromate, 3 permanganate, 4 vitamin C", vi: "Phép chuẩn độ: 1 oxygen, 2 dichromate, 3 permanganate, 4 vitamin C"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: stage
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: electrons
+    label: {en: "Electrons counted", vi: "Số electron đã đếm"}
+    unit: ""
+    digits: 0
+  - key: last
+    label: {en: "Particles from the burette", vi: "Số hạt từ buret"}
+    unit: ""
+    digits: 0
+say:
+  ask:
+    en: "One particle stands at the left. How many particles from the burette will stand for it? Say a number before you go on."
+    vi: "Bên trái có một hạt. Bao nhiêu hạt từ buret sẽ ứng với hạt này? Hãy nói một con số trước khi đi tiếp."
+  first:
+    en: "Now you see its electrons. An empty ring is a place for one, and a full dot is one that it can give."
+    vi: "Bây giờ ta thấy các electron của nó. Vòng rỗng là chỗ cho một electron, chấm đầy là electron mà nó có thể cho."
+  middle:
+    en: "The middlemen take as many as they give. So they change nothing in the count."
+    vi: "Các chất trung gian nhận bao nhiêu thì cho bấy nhiêu. Vì vậy chúng không làm thay đổi số đếm."
+  nobody:
+    en: "Nobody stands in the middle here. The vitamin meets the iodine directly."
+    vi: "Ở đây không có chất trung gian. Vitamin gặp iodine trực tiếp."
+  oxygen:
+    en: "Four places need four thiosulfates. The factor is 4."
+    vi: "Bốn chỗ trống cần bốn thiosulfate. Hệ số là 4."
+  dichromate:
+    en: "Six places need six thiosulfates. The factor is 6, and not the 2 of the last equation."
+    vi: "Sáu chỗ trống cần sáu thiosulfate. Hệ số là 6, không phải số 2 của phương trình cuối."
+  permanganate:
+    en: "Five places need five thiosulfates. The factor is 5."
+    vi: "Năm chỗ trống cần năm thiosulfate. Hệ số là 5."
+  vitamin:
+    en: "One iodine takes both electrons. The factor is 1."
+    vi: "Một iodine nhận cả hai electron. Hệ số là 1."
+# By hand: 4/1 = 4, 6/1 = 6, 5/1 = 5, and 2/2 = 1.
+checks:
+  - in: {which: 1, stage: 0}
+    out: {electrons: 0, last: 0, say: ask}
+  - in: {which: 1, stage: 3}
+    out: {electrons: 4, last: 4, say: oxygen}
+  - in: {which: 2, stage: 1}
+    out: {electrons: 6, last: 0, say: first}
+  - in: {which: 2, stage: 3}
+    out: {electrons: 6, last: 6, say: dichromate}
+  - in: {which: 3, stage: 3}
+    out: {electrons: 5, last: 5, say: permanganate}
+  - in: {which: 4, stage: 2}
+    out: {electrons: 2, last: 0, say: nobody}
+  - in: {which: 4, stage: 3}
+    out: {electrons: 2, last: 1, say: vitamin}

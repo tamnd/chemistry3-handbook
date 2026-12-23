@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.32pt" height="131.12pt" viewBox="0 0 336.32 131.12">
 <!-- figure o1-03-problem-strange-molecule from figs/O1/o1-03-problem-strange-molecule.py, function strange; fig:whe-problem-strange -->
-<metadata id="m3-figure">{"name": "o1-03-problem-strange-molecule", "source": "figs/O1/o1-03-problem-strange-molecule.py", "function": "strange", "labels": ["fig:whe-problem-strange"], "sha256": "64df37fd8fb654e1f0e962171599c833a614670fce4bea996918ec18b15528ad", "kind": "structure", "alt": "A benzene ring with three groups. An O-H group, with its hydrogen marked c. A chain of two carbon atoms with a group COOH, its hydrogen marked b. A chain of three carbon atoms with a triple bond at its end, the last hydrogen marked a, and one hydrogen on the middle carbon atom of the chain marked d."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-problem-strange-molecule", "source": "figs/O1/o1-03-problem-strange-molecule.py", "function": "strange", "labels": ["fig:whe-problem-strange"], "sha256": "00372ee61b0a1afedea9d7c5d93cc042ef70532862b6e3d4677841238a83f10c", "kind": "structure", "alt": "A benzene ring with three groups. An O-H group, with its hydrogen marked c. A chain of two carbon atoms with a group COOH, its hydrogen marked b. A chain of three carbon atoms with a triple bond at its end, the last hydrogen marked a, and one hydrogen on the middle carbon atom of the chain marked d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -86,6 +86,6 @@
 <use xlink:href="#glyph-0-4" x="255.64" y="118.38"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-5" x="88.85" y="17.773"/>
+<use xlink:href="#glyph-0-5" x="89.413" y="21.433"/>
 </g>
 </svg>

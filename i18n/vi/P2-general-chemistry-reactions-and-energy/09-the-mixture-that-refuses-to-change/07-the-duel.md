@@ -1,12 +1,12 @@
 ---
 title: Cuộc đấu của những chiếc cốc
 source: content/P2-general-chemistry-reactions-and-energy/09-the-mixture-that-refuses-to-change/07-the-duel.md
-source_hash: 93dd9c10
+source_hash: 9cc6e679
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương và bằng một chương trình. Chưa ai pha các cốc này. Mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi soạn bài thực hành này bằng các con số của chương và bằng một chương trình. Chưa ai pha các cốc này. Mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -30,7 +30,7 @@ Hình đồ cảnh báo là dấu chấm than. Nó dành cho citric acid, chất
 - **Cái cân:** một số cân bỏ túi có pin cúc áo bên trong, và một em nhỏ nuốt phải pin cúc áo có thể bị thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng, và làm xong thì cất cân ở nơi trẻ nhỏ không với tới. Nếu một em nhỏ đã nuốt pin, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113), và không gây nôn.
 - **Khi đổ ra ngoài:** lau bằng khăn ướt, tay vẫn đeo găng.
 - **Đổ bỏ:** đổ lần lượt từng cốc vào bồn rửa trong khi vòi nước đang chảy. Phần baking soda còn thừa sủi bọt khi gặp acid. Bắp cải bỏ vào rác thực phẩm, các mẩu giấy bỏ vào thùng rác.
-- **Vào mắt:** kể cả giấm. Tháo kính áp tròng, và rửa dưới vòi nước chảy, ít nhất 15 đến 20 phút. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
+- **Vào mắt:** kể cả giấm. Rửa ngay dưới vòi nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026].
 - **Nuốt phải:** súc miệng, và gọi trung tâm chống độc [@pubchem2026].
 - **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 

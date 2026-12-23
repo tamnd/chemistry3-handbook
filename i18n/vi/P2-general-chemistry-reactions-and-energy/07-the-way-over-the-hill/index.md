@@ -19,7 +19,7 @@ Chương 4 đã cho thấy phản ứng này đi xuống dốc, nên không có 
 
 Vậy men đã làm gì? Nó không có mặt trong phương trình. Nó không bị tiêu thụ. Nó cũng không thể đem năng lượng của mình cho cốc nước, vì chuyện ấy cứ lặp đi lặp lại mãi. Thế mà có một thứ gì đó trong nhúm hạt màu nâu ấy biến nhiều tháng thành một phút.
 
-Năm 1836, Jöns Jacob Berzelius tập hợp những trường hợp như vậy. Men trong nước đường là một, hydrogen peroxide gặp bạc, platinum hay vàng là một trường hợp khác. Ông không biết nó hoạt động thế nào. Ông nói thẳng như thế, và ông đặt cho cái khả năng chưa ai hiểu ấy một cái tên, để người ta có thể hỏi về nó: khả năng xúc tác của các chất [@berzelius1836, pages 225 to 228]. Chương này đưa ra câu trả lời mà ông chưa có.
+Năm 1836, Jöns Jacob Berzelius tập hợp những trường hợp như vậy. Men trong nước đường là một trường hợp, hydrogen peroxide gặp bạc, platinum hay vàng là một trường hợp khác. Ông không biết nó hoạt động thế nào. Ông nói thẳng như thế, và ông đặt cho cái khả năng chưa ai hiểu ấy một cái tên, để người ta có thể hỏi về nó: khả năng xúc tác của các chất [@berzelius1836, pages 225 to 228]. Chương này đưa ra câu trả lời mà ông chưa có.
 
 ## Mục tiêu
 
