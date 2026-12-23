@@ -21,7 +21,7 @@ Một hàng, một lớp và cả hộp. Mỗi bước nhiều gấp một trăm
 ::: misconception mis:uni-slash (Một gạch chéo không bao trùm mọi thứ đứng sau nó)
 Có người viết hằng số khí là "8,314 J/mol K". Kelvin nằm ở tử số hay mẫu số?
 
-Người ấy muốn nói mẫu số. Nhưng máy tính bỏ túi, và nhiều chương trình, đi từ trái sang phải: chia cho mol, rồi *nhân* với kelvin. Với con số cũng thế. Bạn muốn biết lượng khí trong một mét khối ở 1 bar và 25 °C, $n/V = p/(RT)$, và bạn bấm 100000 / 8,314 × 298,15. Màn hình hiện 3,6 triệu. Kết quả đúng là 40,3 mol, và @fig:uni-two-slashes cho thấy máy đã làm gì thay vào đó. Nếu khí ấy là không khí, mỗi mét khối sẽ nặng khoảng một trăm tấn. Hãy viết J/(mol K) hoặc J mol⁻¹ K⁻¹. Quy tắc của SI rất ngắn: trong một biểu thức, không được có gạch chéo thứ hai nếu thiếu dấu ngoặc [@sibrochure2019]. Kelvin xuống mẫu số bằng cách nào thì bạn đã thấy ở @sec:factors-equal-to-one.
+Người ấy muốn nói mẫu số. Nhưng máy tính bỏ túi, và nhiều chương trình, đi từ trái sang phải: chia cho mol, rồi *nhân* với kelvin. Với con số cũng thế. Bạn muốn biết lượng khí trong một mét khối ở 1 bar và 25 °C, $n/V = p/(RT)$, và bạn bấm 100000 / 8,314 × 298,15. Màn hình hiện 3,6 triệu. Kết quả đúng là 40,3 mol, và @fig:uni-two-slashes cho thấy máy đã tính cái gì. Nếu khí ấy là không khí, mỗi mét khối sẽ nặng khoảng một trăm tấn. Hãy viết J/(mol K) hoặc J mol⁻¹ K⁻¹. Quy tắc của SI rất ngắn: trong một biểu thức, không được có gạch chéo thứ hai nếu thiếu dấu ngoặc [@sibrochure2019]. Kelvin xuống mẫu số bằng cách nào thì bạn đã thấy ở @sec:factors-equal-to-one.
 :::
 
 ::: figure fig:uni-two-slashes {fig=f1-01-two-slashes width=1}

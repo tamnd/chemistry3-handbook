@@ -30,7 +30,7 @@ The pictogram is the exclamation mark. Here it stands for the acid of the lemon,
 - **The battery of the scale:** some kitchen scales have a button battery in them. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the weighing the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once.
 - **A spill:** wipe it with a wet cloth.
 - **Throw away:** first look that no cleaning product is in the sink, because an acid and a bleach cleaner give a poisonous gas. Then pour one glass after another into the sink while the water runs, then the rest of the lemon juice, and the rest of the soda solution at the end. It can foam once more. The paper and the lemon peel go into the bin.
-- **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Under 14 years:** an adult stays at the table.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

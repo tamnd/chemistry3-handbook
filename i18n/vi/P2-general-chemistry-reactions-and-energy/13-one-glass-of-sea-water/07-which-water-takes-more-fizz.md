@@ -1,7 +1,7 @@
 ---
 title: Nước nào nhận nhiều nước có ga hơn?
 source: content/P2-general-chemistry-reactions-and-energy/13-one-glass-of-sea-water/07-which-water-takes-more-fizz.md
-source_hash: 0102d7f2
+source_hash: 9f4ed9a9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

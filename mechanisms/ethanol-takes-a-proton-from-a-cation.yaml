@@ -1,0 +1,11 @@
+# Two curved arrows: a lone pair of ethanol goes to a hydrogen atom beside the empty place, and the pair of that C-H bond makes the double bond.
+id: ethanol-takes-a-proton-from-a-cation
+name: ethanol and the tert-butyl cation, at a hydrogen atom
+states:
+  - smiles: "[CH3:9][CH2:8][O:7][H:6].[H:5][CH2:1][C+:2]([CH3:3])[CH3:4]"
+    xy: {9: [-2.7, 1.9], 8: [-1.85, 2.4], 7: [-1, 1.9], 6: [-1, 0.95], 5: [0.7, 1.0], 1: [0.7, 0], 2: [1.7, 0], 3: [2.2, 0.866], 4: [2.2, -0.866]}
+    arrows:
+      - {from: 7, to: 5-7}
+      - {from: 5-1, to: 1-2}
+  - smiles: "[CH3:9][CH2:8][O+:7]([H:6])[H:5].[CH2:1]=[C:2]([CH3:3])[CH3:4]"
+    xy: {9: [-2.7, 1.9], 8: [-1.85, 2.4], 7: [-1, 1.9], 6: [-1, 0.95], 5: [-0.15, 2.4], 1: [0.7, 0], 2: [1.7, 0], 3: [2.2, 0.866], 4: [2.2, -0.866]}
