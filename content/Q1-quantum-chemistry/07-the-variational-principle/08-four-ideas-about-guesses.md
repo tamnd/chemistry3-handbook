@@ -11,7 +11,7 @@ No. An average of numbers never lies below the smallest of them, and a clever ch
 :::
 
 ::: figure fig:gue-error-lower {fig=q1-07-error-lower-than-true width=1}
-The wrong idea and the right one. Left, crossed out: guesses that scatter to both sides of the right energy, as shots around a target. Right: the same guesses all stand on one side of the line.
+The wrong idea and the right one. Left, crossed out: guesses that scatter to both sides of the right energy, as shots around a target. Right: guesses that all stand on one side of the line.
 :::
 
 ::: misconception mis:gue-right-everywhere (The lowest energy means the right function everywhere)
@@ -21,7 +21,7 @@ It is better for the question "how large is the energy?". Other questions look a
 :::
 
 ::: figure fig:gue-error-everywhere {fig=q1-07-error-low-energy-right-function width=1}
-One function and three questions. The sum of four bells for hydrogen has nearly the right energy. Its density at the nucleus is too low, and at 8 bohr it has only 3 percent of the right density.
+One function and three questions. The sum of four bells for hydrogen has nearly the right energy. Its density at the nucleus is too low, and at 8 bohr it has only 2.5 percent of the right density.
 :::
 
 ::: misconception mis:gue-try-longer (If you try long enough, you find the truth)

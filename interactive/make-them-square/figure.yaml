@@ -1,0 +1,41 @@
+# Q1, chapter 7. Two arrows that lean on each other become a square pair in four steps; two bells with the exponents 0.2 and
+# 1.3 go the same way. The still picture is figs/Q1/q1-07-make-them-square.py.
+inputs:
+  - key: k
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: overlap
+    label: {en: "Overlap of the pair", vi: "Độ xen phủ của cặp hàm"}
+    unit: ""
+    digits: 3
+  - key: long
+    label: {en: "Length of the second arrow", vi: "Độ dài của mũi tên thứ hai"}
+    unit: ""
+    digits: 3
+say:
+  lean:
+    en: "Both arrows have the length 1. They lean on each other: the overlap is 0.561."
+    vi: "Hai mũi tên đều dài 1. Chúng nghiêng vào nhau: độ xen phủ là 0,561."
+  shadow:
+    en: "The shadow of the second arrow on the first has the length 0.561. This is the overlap."
+    vi: "Bóng của mũi tên thứ hai trên mũi tên thứ nhất dài 0,561. Đó chính là độ xen phủ."
+  away:
+    en: "Take the shadow away. The rest stands upright, but it is too short: 0.828."
+    vi: "Bỏ cái bóng đi. Phần còn lại đứng thẳng, nhưng quá ngắn: 0,828."
+  stretch:
+    en: "Divide by 0.828. Now both arrows have the length 1 and nothing in common."
+    vi: "Chia cho 0,828. Bây giờ cả hai mũi tên dài 1 và không còn phần chung."
+# By hand: S = (2 sqrt(0.2 * 1.3)/1.5)^1.5 = 0.679869^1.5 = 0.560581, and sqrt(1 - S^2) = sqrt(0.685749) = 0.828100.
+checks:
+  - in: {k: 1}
+    out: {overlap: 0.560581, long: 1, say: lean}
+  - in: {k: 2}
+    out: {overlap: 0.560581, long: 1, say: shadow}
+  - in: {k: 3}
+    out: {overlap: 0, long: 0.8281, say: away}
+  - in: {k: 4}
+    out: {overlap: 0, long: 1, say: stretch}
