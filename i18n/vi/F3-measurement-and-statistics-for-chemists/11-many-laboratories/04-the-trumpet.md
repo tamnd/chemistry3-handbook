@@ -91,7 +91,7 @@ Chúng ta so các số phần trăm với nhau, và so mỗi số với quy tắ
 
 *Iodine*, 130 mg/kg, nên $C = 1{,}3\times10^{-4}$. Quy tắc cho 7,7 phần trăm. Thí nghiệm khi không có L137 có $s_\mathrm{R} = 14{,}6$ mg/kg quanh trung bình 130, tức là 11 phần trăm. Có L137 thì là 21 phần trăm.
 
-Vậy những phòng đi tìm một lượng ít hơn gần hai nghìn lần lại hợp nhau hơn. Phỏng đoán của phần lớn người đọc không đúng, và quy tắc cũng không đúng theo. Với cadmium, nó hứa một độ phân tán lớn gấp hơn ba lần.
+Vậy những phòng đi tìm một lượng ít hơn gần hai nghìn lần lại hợp nhau hơn. Phỏng đoán của phần lớn người đọc không đúng, và quy tắc cũng không đúng theo. Với cadmium, nó hứa một độ phân tán lớn gấp ba lần.
 :::
 
 Ở đây đã có chuyện gì? Quy tắc là trung bình của đủ loại công việc. Một chất có thể dễ hơn, hoặc khó hơn, so với lượng của nó. Trong thí nghiệm sô cô la, phần lớn các phòng đi cùng một đường: acid nóng trong lò vi sóng kín, rồi một máy đếm các nguyên tử cadmium theo khối lượng của chúng [@barber2020, page 32]. Iodine thì có thể bay đi dưới dạng khí hoặc bám lại trên thuỷ tinh, như bạn đã thấy trong @sec:man-what-a-house-brings. Và trong thí nghiệm với các viên thuốc, mỗi phòng dùng phương pháp của riêng mình. Quy tắc được lập cho những thí nghiệm mà ai cũng theo cùng một phương pháp.
