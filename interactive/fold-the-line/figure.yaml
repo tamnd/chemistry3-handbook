@@ -1,0 +1,33 @@
+# S13, chapter 8. Sixteen slips in the order of the mass, and the reader chooses how many stand in one row. The number on a slip
+# is the oxygen in the highest oxide for two atoms of the element. Oxygen and fluorine have none. The still picture is
+# figs/S13/s13-08-fold-the-line.py.
+inputs:
+  - key: n
+    label: {en: "Slips in a row", vi: "Số thẻ trong một hàng"}
+    min: 4
+    max: 10
+    step: 1
+    start: 5
+readout:
+  - key: pairs
+    label: {en: "Neighbours up and down", vi: "Số cặp thẻ trên dưới"}
+    unit: ""
+    digits: 0
+  - key: fit
+    label: {en: "With equal numbers", vi: "Số cặp có số bằng nhau"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "No slip stands under a slip with the same number. Take another length."
+    vi: "Không thẻ nào đứng dưới một thẻ có cùng số. Hãy chọn độ dài khác."
+  all:
+    en: "Every slip stands under a slip with the same number. Each column is a family."
+    vi: "Mọi thẻ đều đứng dưới một thẻ có cùng số. Mỗi cột là một họ."
+# By hand: with 7 in a row the pairs are Li-Na, Be-Mg, B-Al, C-Si, N-P, Na-K and Mg-Ca. With 8 they are Li-Mg, Be-Al, B-Si, C-P,
+# N-S and Na-Ca. O and F have no number, so a pair with one of them does not count.
+checks:
+  - in: {n: 7}
+    out: {pairs: 7, fit: 7, say: all}
+  - in: {n: 8}
+    out: {pairs: 6, fit: 0, say: none}

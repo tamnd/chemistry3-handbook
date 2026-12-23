@@ -210,7 +210,7 @@
     vi: bảng tuần hoàn
   forms:
     en: [periodic tables]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [proton-number]
 - id: electron
   term:
@@ -258,7 +258,7 @@
     vi: nguyên tử khối
   forms:
     en: [relative atomic masses]
-  home: S13/04-atoms-on-a-scale
+  home: S13/04-atoms-on-a-scale/03-the-mean-with-weights
   prerequisites: [atom, isotope]
 - id: isotope-share
   term:
@@ -266,7 +266,7 @@
     vi: phần trăm số nguyên tử của đồng vị
   forms:
     en: [shares of the isotopes, shares of isotopes]
-  home: S13/04-atoms-on-a-scale
+  home: S13/04-atoms-on-a-scale/02-sort-them-in-flight
   prerequisites: [isotope]
 - id: group-of-the-table
   term:
@@ -274,7 +274,7 @@
     vi: nhóm
   forms:
     en: [groups]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: period-of-the-table
   term:
@@ -282,7 +282,7 @@
     vi: chu kì
   forms:
     en: [periods]
-  home: S13/08-mendeleevs-cards
+  home: S13/08-mendeleevs-cards/04-the-table-of-today
   prerequisites: [periodic-table]
 - id: periodic-law
   term:
