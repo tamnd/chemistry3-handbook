@@ -10,4 +10,6 @@ year: 2020
 doi: 10.1038/s41467-020-19160-7
 accessed: 2026-12-23
 open: true
-note: "CC BY 4.0. We read only the abstract."
+note: "CC BY 4.0. We read the paper."
+uses:
+  F5/04: "How many people see some colours as one, and what a rainbow does to a smooth change."

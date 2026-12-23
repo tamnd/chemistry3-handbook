@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-04-one-name-four-forms from figs/A1/a1-04-one-name-four-forms.py, function crowds; fig:spc-four-crowds -->
-<metadata id="m3-figure">{"name": "a1-04-one-name-four-forms", "source": "figs/A1/a1-04-one-name-four-forms.py", "function": "crowds", "labels": ["fig:spc-four-crowds"], "sha256": "9c29318a2d754e7a60e46ecfb2c741811d0b23d44ee44864e634bc7a08c9587e", "kind": "particles", "alt": "Four squares with a hundred dots each. At pH 2 nearly all dots are pale with the digit 0. At pH 4 three quarters carry the digit 1. At pH 5.5 three quarters carry the digit 2. At pH 8 nearly all are dark with the digit 3. A bar below each square is cut in the same shares."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-one-name-four-forms", "source": "figs/A1/a1-04-one-name-four-forms.py", "function": "crowds", "labels": ["fig:spc-four-crowds"], "sha256": "39ac85fc13b6bd38531ddbd916908efd3255afaaf213fad696091f0952c4dbe3", "kind": "particles", "alt": "Four squares with a hundred dots each. At pH 2 nearly all dots are pale with the digit 0. At pH 4 three quarters carry the digit 1. At pH 5.5 three quarters carry the digit 2. At pH 8 nearly all are dark with the digit 3. A bar below each square is cut in the same shares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

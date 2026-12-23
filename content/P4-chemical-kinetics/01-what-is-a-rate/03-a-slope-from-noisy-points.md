@@ -88,7 +88,7 @@ The cube root is good news. If you guess the scatter wrong by a factor of two, t
 Two points use two readings. The film has one for each second. Can the others help?
 
 Yes, by a line of least squares through all of them (F3, Chapter 9). For five points with equal steps $h$ and the same uncertainty $u$, the slope has
-$$ u_\mathrm{slope} = \frac{u}{\sqrt{10}\,h} = 0.316\,\frac{u}{h}. $$ {#eq:rat-line-through-five}
+$$ u_\mathrm{slope} = \frac{u}{\sqrt{10}\,h} = \qty{0.316}{}\,\frac{u}{h}. $$ {#eq:rat-line-through-five}
 
 And if you take only the first and the last of the five? Their distance is $4h$, so the slope has $\sqrt{2}\,u/4h = 0.354\,u/h$. The three points in the middle made it better by a tenth. That is not much. What makes a slope good is the *span*, and the points near the ends do nearly all of the work.
 

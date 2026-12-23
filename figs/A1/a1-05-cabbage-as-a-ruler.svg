@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-05-cabbage-as-a-ruler from figs/A1/a1-05-cabbage-as-a-ruler.py, function ruler; fig:abt-cabbage -->
-<metadata id="m3-figure">{"name": "a1-05-cabbage-as-a-ruler", "source": "figs/A1/a1-05-cabbage-as-a-ruler.py", "function": "ruler", "labels": ["fig:abt-cabbage"], "sha256": "be0df5c8a797961bcf434bc25c46793e4ebc3d9c72721368f851280afbe8fe32", "kind": "graph", "alt": "A band of colours over the pH from 1 to 13: red, pink, violet, blue, green and yellow for cabbage juice. Under it three shorter bands: methyl red changes from red to yellow between 4.2 and 6.2, bromothymol blue from yellow to blue between 6.0 and 7.6, phenolphthalein from colourless to pink between 8.2 and 9.8."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-cabbage-as-a-ruler", "source": "figs/A1/a1-05-cabbage-as-a-ruler.py", "function": "ruler", "labels": ["fig:abt-cabbage"], "sha256": "18a592cb828fd897706d4ff76976feaf7d5fff420e4f3679a335a2b83306bc39", "kind": "graph", "alt": "A band of colours over the pH from 1 to 13: red, pink, violet, blue, green and yellow for cabbage juice. Under it three shorter bands: methyl red changes from red to yellow between 4.2 and 6.2, bromothymol blue from yellow to blue between 6.0 and 7.6, phenolphthalein from colourless to pink between 8.2 and 9.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

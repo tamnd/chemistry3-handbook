@@ -17,7 +17,7 @@ The second half of the volume is about rings. Benzene has three double bonds in 
 - Say why the carbon atom of C=O is poor in electrons, and show from which side a pair comes.
 - Foretell which compounds hold water at C=O, and write each step of an acetal with its protons.
 - Put acyl compounds in the order of their patience, from seconds to thousands of years.
-- Find the acidic hydrogen atom beside C=O, and say with a number whether a base takes it.
+- Find the acidic hydrogen atom beside C=O, and say with a number whether a base takes its proton.
 - Foretell the products of the reactions that join carbon atoms, and take such a product apart again.
 - Say what is aromatic and what is not, with a count and with a measurement.
 - Foretell the place of the next group on a ring from the drawings of one cation.

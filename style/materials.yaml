@@ -14,7 +14,7 @@
 #
 # Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
-# Fruit, flour, the tea candle, the coin, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
+# Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag and the balloon are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
 # The kitchen kit: elementary and up
 
@@ -222,6 +222,24 @@ coin:
   buy: {en: "the purse", vi: "ví tiền"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
   note: "A small part that can choke: a coin never goes into the mouth and stays away from small children. The coins are counted at the end. Nobody cuts, heats or etches a coin."
+dice:
+  name: {en: "dice", vi: "xúc xắc"}
+  words: {en: ["dice", "a die"], vi: ["xúc xắc"]}
+  kit: kitchen
+  limits:
+    middle: {amount: 5 pieces}
+  buy: {en: "a toy shop, or out of a board game", vi: "cửa hàng đồ chơi, hoặc lấy từ một bộ cờ"}
+  disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
+  note: "Ordinary dice with six sides and an edge of 12 mm or more, whole and with no loose parts. A small part that can choke: no child under six years and no animal is in the room, no die goes into the mouth, and the dice are counted before and after. No dice with a magnet or a battery in them. Each lab with dice has a printed list of random digits for a reader who cannot use them."
+beads:
+  name: {en: "glass or plastic beads of one size, 5 to 8 mm", vi: "hạt cườm thủy tinh hoặc nhựa cùng cỡ, 5 đến 8 mm"}
+  words: {en: ["beads", "glass beads", "plastic beads"], vi: ["hạt cườm", "hạt cườm thủy tinh", "hạt cườm nhựa"]}
+  kit: kitchen
+  limits:
+    high: {amount: 250 pieces}
+  buy: {en: "a craft shop", vi: "cửa hàng đồ thủ công"}
+  disposal: {en: "keep them for the next lab in a closed box; never down the sink", vi: "cất trong hộp kín cho lần sau; không đổ vào bồn rửa"}
+  note: "Small parts that can choke or get stuck in a nose or an ear: no child under six years and no animal is in the room, and no bead goes into the mouth. A child who swallowed one or has one in the nose or the ear goes to a doctor. The beads lie in one layer in a flat tray with an edge of 2 cm or more, on a cloth. They are counted or weighed before and after, and the floor is looked at, because a bead under a shoe makes a person fall. Never magnetic balls, never beads that swell in water, never beads that glow by themselves, never lead shot or metal shot, and never a broken glass bead. They are not heated and not thrown. Each lab with beads has a form with paper only."
 sand:
   name: {en: "clean sand", vi: "cát sạch"}
   words: {en: ["sand"], vi: ["cát"]}

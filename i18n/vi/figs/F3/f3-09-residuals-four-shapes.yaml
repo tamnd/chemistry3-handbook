@@ -1,0 +1,5 @@
+"(a)~no order": "(a)~không trật tự"
+"(b)~a bow": "(b)~hình cung"
+"(c)~a fan": "(c)~hình quạt"
+"(d)~a rogue": "(d)~điểm lạc"
+"Four simulated graphs of residuals. The first has points on both sides of zero in no order. In the second they form a bow, low at the ends and high in the middle. In the third they spread out to the right like a fan. In the fourth one point stands far above all others.": "Bốn đồ thị phần dư mô phỏng. Đồ thị thứ nhất có các điểm ở hai bên số 0, không theo trật tự nào. Ở đồ thị thứ hai, chúng tạo thành một hình cung, thấp ở hai đầu và cao ở giữa. Ở đồ thị thứ ba, chúng xoè ra về bên phải như một cái quạt. Ở đồ thị thứ tư, một điểm đứng cao hơn hẳn mọi điểm khác."

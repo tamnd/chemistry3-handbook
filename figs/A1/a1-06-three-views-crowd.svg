@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure a1-06-three-views-crowd from figs/A1/a1-06-three-views-crowd.py, function views; fig:act-three-views -->
-<metadata id="m3-figure">{"name": "a1-06-three-views-crowd", "source": "figs/A1/a1-06-three-views-crowd.py", "function": "views", "labels": ["fig:act-three-views"], "sha256": "ea1078a8e36a2fe6aaa97489191823a24e281feefd17e0a31ad6c33abb624932", "kind": "three-views", "alt": "Three views. What you see: a beaker with a clear liquid. What the particles do: a plus ion in the middle of water, two minus ions near it and a plus ion farther off. What the symbols say: the activity is gamma times the concentration divided by 1 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-three-views-crowd", "source": "figs/A1/a1-06-three-views-crowd.py", "function": "views", "labels": ["fig:act-three-views"], "sha256": "bc5550a3e5df4e15490da2995c06cdf400ebb273ee3019fa3889cf76a68859d6", "kind": "three-views", "alt": "Three views. What you see: a beaker with a clear liquid. What the particles do: a plus ion in the middle of water, two minus ions near it and a plus ion farther off. What the symbols say: the activity is gamma times the concentration divided by 1 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-04-read-the-crossing from figs/A1/a1-04-read-the-crossing.py, function cross; fig:spc-read-the-crossing -->
-<metadata id="m3-figure">{"name": "a1-04-read-the-crossing", "source": "figs/A1/a1-04-read-the-crossing.py", "function": "cross", "labels": ["fig:spc-read-the-crossing"], "sha256": "2dac201ef0f84974651f11e82d87d4ee0c6de2bd44a849f0127e11068e78da75", "kind": "graph", "alt": "Two diagrams of the logarithm of the concentration against the pH. Left, ethanoic acid: the falling line of H3O+ meets the rising line of the ion at pH 2.88, and the falling line of the whole molecule meets the rising line of OH- at pH 8.88. Right, hydrogencarbonate: the lines of CO2 and of the carbonate ion cross at pH 8.34, two units below the top."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-read-the-crossing", "source": "figs/A1/a1-04-read-the-crossing.py", "function": "cross", "labels": ["fig:spc-read-the-crossing"], "sha256": "2791cdf877cb9125a2fc065e9b55110cd200bceae8bced32a8bda0f4b3c44864", "kind": "graph", "alt": "Two diagrams of the logarithm of the concentration against the pH. Left, ethanoic acid: the falling line of H3O+ meets the rising line of the ion at pH 2.88, and the falling line of the whole molecule meets the rising line of OH- at pH 8.88. Right, hydrogencarbonate: the lines of CO2 and of the carbonate ion cross at pH 8.34, two units below the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
