@@ -1,0 +1,43 @@
+# O1, chapter 2. One CH2 more at a time, in three families, with the measured boiling points of data/O1/families-nist. The still
+# picture is figs/O1/o1-02-family-ladder.py.
+inputs:
+  - key: pick
+    label: {en: "Family: 1 alkanes, 2 alcohols, 3 acids", vi: "Dãy: 1 alkane, 2 alcohol, 3 acid"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: n
+    label: {en: "Carbon atoms, <var>n</var>", vi: "Số nguyên tử carbon, <var>n</var>"}
+    min: 1
+    max: 12
+    step: 1
+    start: 4
+readout:
+  - key: shown
+    label: {en: "Carbon atoms", vi: "Số nguyên tử carbon"}
+    digits: 0
+  - key: t
+    label: {en: "Boiling point", vi: "Nhiệt độ sôi"}
+    unit: "°C"
+    digits: 1
+say:
+  first:
+    en: "The first member. It has no neighbour on the left, and it is often the odd one of its family."
+    vi: "Chất đầu dãy. Nó không có chất nào đứng trước, và thường khác biệt nhất trong dãy."
+  step:
+    en: "The last CH2 lifted the boiling point by {step} degrees."
+    vi: "Nhóm CH2 cuối cùng làm nhiệt độ sôi tăng thêm {step} độ."
+  end:
+    en: "Our table ends at {shown} carbon atoms for this family. Foretell the next value from the steps before."
+    vi: "Bảng của ta dừng ở {shown} nguyên tử carbon với dãy này. Hãy đoán giá trị tiếp theo từ các bước trước."
+# From the table by hand: butan-1-ol 117.5 and propan-1-ol 97.2, step 20.3, about 20; dodecane 215.9; hexanoic acid 203.9.
+checks:
+  - in: {pick: 2, n: 4}
+    out: {shown: 4, t: 117.5, step: 20, say: step}
+  - in: {pick: 1, n: 1}
+    out: {shown: 1, t: -162.1, say: first}
+  - in: {pick: 1, n: 12}
+    out: {shown: 12, t: 215.9, step: 21, say: step}
+  - in: {pick: 3, n: 9}
+    out: {shown: 6, t: 203.9, say: end}

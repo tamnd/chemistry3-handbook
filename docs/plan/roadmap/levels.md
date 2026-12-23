@@ -30,7 +30,7 @@ Three readers stand for the others. The second reading (../48-quality.md) reads 
 | graduate | Master's and the first years of a PhD | The undergraduate volumes of the area | 320 to 550 | 8 to 14 | Real spectra, structures, kinetics and trajectories from open data; simulations that reproduce published results | Lean boxes where Mathlib or Physlib has the tools |
 | research | A PhD student who enters a field, or a researcher from another field | The graduate volumes of the area | 300 to 500 | 8 to 12 | Reproductions of published results from open data and open code | What Lean can state; the rest with a written reason |
 
-The ranges of pages are a guess until the drafts of a volume are built; after that the budget comes from the drafts (D17), so F1 has 604 pages, F2 has 576 and F3 has 571. S13 has 414, counted from its sections in its plan, and two chapters are built first to test the number.
+The ranges of pages are a guess until the drafts of a volume are built; after that the budget comes from the drafts (D17), so F1 has 604 pages, F2 has 576 and F3 has 571. S13 has 414 and S14 has 441, counted from their sections in their plans, and two chapters of each are built first to test the number.
 
 The year field of an undergraduate volume says when a student usually reads it. Inside the undergraduate level, a prerequisite never has a larger year than the volume.
 
@@ -53,6 +53,10 @@ Pictures carry half of the explanation. The bar is a minimum, and `chb check` co
 | research | At least one for each 600 words, and one for each main result and each data set | A map of the field; the key data, drawn again; a table of what is known and what is open | The simulations and the reproduced results |
 
 At least one problem in three has a figure, at every level.
+
+**An exception: S1, S2 and S3 have no particles.** The table asks each elementary chapter for a "zoom in" from the thing to its particles, and the table below for dots and balls. This holds from the volume on where the shelf brings particles, and that is S7. In S1, S2 and S3 the zoom stops at what an eye or a hand lens shows: threads, holes, grains, crystals, bubbles. No page of them has dots or balls for matter, and a reader or a checker does not call this a fault. The reason is in the plan of the shelf ([S-school.md](S-school.md)) and in the plan of [S1](../volumes/S1.md): a child of six to eight can test what a lens shows, and cannot test a particle.
+
+**The line for the adult in S1 to S3.** An adult reads these volumes aloud. Each spread has one line for the adult, at most two short sentences: what to ask and what not to say. The text for the child has no such note.
 
 The bar of one figure for each page is a mean over the pages of the opening, the sections and the labs. Pages of problems, answers, summary and notes do not count, and a figure there is welcome. A single page of the text may have no figure only if it is a page of the high school level or above whose worked example or derivation goes on from the page before. A school volume below the high school level has no such page in its text.
 

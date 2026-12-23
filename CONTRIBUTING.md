@@ -79,7 +79,7 @@ chb check
 chb build --all --draft
 ```
 
-`chb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `chb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, reads the change notes, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the Go modules `sims/` (the simulations) and `examples/` (the code of the worked examples), with Go from `sims/go.mod`, and runs `chb check`; add `--build` for the draft build. To test against a local checkout of chemistry3-agent, run `CHB_SRC=../chemistry3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
+`chb check` must report 0 faults. `scripts/ci.sh` does all of it in one go: it installs `chb` at the tag in `EDITION` with `uv`, checks the roadmap and `roadmap.yaml`, reads the change notes, checks that no em or en dash slipped in, runs gofmt, go vet and go test on the Go modules `sims/` (the simulations) and `examples/` (the code of the worked examples), with Go from `sims/go.mod`, and runs `chb check`. In a pull request a fault that main has too, in a volume that you do not change, is printed and does not stop you. Add `--build` for the draft build. To test against a local checkout of chemistry3-agent, run `CHB_SRC=../chemistry3-agent scripts/ci.sh`. CI runs the same script, and a pull request without the result of the checks is not merged.
 
 You do not need Lean to check the handbook: `chb check` reads the copy of the Lean export in `lean/book.json`.
 

@@ -1,0 +1,47 @@
+# O1, chapter 10. Two of four pieces with C=O are put together, and the alkene appears. The still picture is
+# figs/O1/o1-10-puzzle-of-the-pieces.py.
+inputs:
+  - key: left
+    label: {en: "First piece: 1 methanal, 2 ethanal, 3 propanal, 4 propan-2-one", vi: "Mảnh thứ nhất: 1 methanal, 2 ethanal, 3 propanal, 4 propan-2-one"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: right
+    label: {en: "Second piece, the same numbers", vi: "Mảnh thứ hai, cùng cách đánh số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: carbon
+    label: {en: "Carbon atoms in the alkene", vi: "Số nguyên tử carbon trong alkene"}
+    digits: 0
+  - key: hydrogen
+    label: {en: "Hydrogen atoms in the alkene", vi: "Số nguyên tử hydrogen trong alkene"}
+    digits: 0
+  - key: forms
+    label: {en: "Alkenes that fit, E and Z counted", vi: "Số alkene phù hợp, tính cả E và Z"}
+    digits: 0
+say:
+  one:
+    en: "One end has two equal groups, so there is no E and no Z. One alkene fits."
+    vi: "Một đầu có hai nhóm giống nhau, nên không có dạng E hay Z. Chỉ một alkene phù hợp."
+  two:
+    en: "Both ends have two different groups. The E and the Z form give the same pieces, so two alkenes fit."
+    vi: "Cả hai đầu đều có hai nhóm khác nhau. Dạng E và dạng Z cho cùng các mảnh, nên có hai alkene phù hợp."
+  equal:
+    en: "Two equal pieces. The alkene is equal on both sides of the cut, and one alkene fits."
+    vi: "Hai mảnh giống nhau. Alkene giống nhau ở hai bên vết cắt, và một alkene phù hợp."
+# By hand: propan-2-one C3H6O and ethanal C2H4O give C5H10. Two ethanal give C4H8, E or Z. Two methanal give C2H4.
+checks:
+  - in: {left: 4, right: 2}
+    out: {carbon: 5, hydrogen: 10, forms: 1, say: one}
+  - in: {left: 2, right: 2}
+    out: {carbon: 4, hydrogen: 8, forms: 2, say: two}
+  - in: {left: 1, right: 1}
+    out: {carbon: 2, hydrogen: 4, forms: 1, say: equal}
+  - in: {left: 4, right: 4}
+    out: {carbon: 6, hydrogen: 12, forms: 1, say: equal}
+  - in: {left: 3, right: 2}
+    out: {carbon: 5, hydrogen: 10, forms: 2, say: two}

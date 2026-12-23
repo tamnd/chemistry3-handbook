@@ -27,14 +27,14 @@
     vi: nhóm chức
   forms:
     en: [functional groups]
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/02-the-places-that-react
   prerequisites: [covalent-bond]
   first_met: S21
 - id: homologous-series
   term:
     en: homologous series
     vi: dãy đồng đẳng
-  home: O1/02-drawing-without-fear
+  home: O1/02-drawing-without-fear/03-families-that-climb
   prerequisites: [functional-group, carbon-skeleton]
 - id: inductive-effect
   term:
@@ -141,7 +141,7 @@
     vi: giản đồ năng lượng của phản ứng
   forms:
     en: [energy profiles]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/01-a-map-of-one-reaction
   prerequisites: [activation-energy]
 - id: carbocation
   term:
@@ -149,7 +149,7 @@
     vi: carbocation
   forms:
     en: [carbocations]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [formal-charge]
 - id: carbanion
   term:
@@ -157,19 +157,19 @@
     vi: carbanion
   forms:
     en: [carbanions]
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [formal-charge]
 - id: hyperconjugation
   term:
     en: hyperconjugation
     vi: siêu liên hợp
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/04-which-charge-is-most-stable
   prerequisites: [carbocation, sigma-bond]
 - id: hammond-postulate
   term:
     en: Hammond postulate
     vi: định đề Hammond
-  home: O1/07-the-energy-hill
+  home: O1/07-the-energy-hill/05-the-pass-looks-like-its-neighbour
   prerequisites: [energy-profile]
 - id: nucleophile
   term:
@@ -259,7 +259,7 @@
     vi: phản ứng cộng
   forms:
     en: [addition reactions]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/01-a-cloud-to-share
   prerequisites: [pi-bond]
 - id: markovnikov-rule
   term:
@@ -267,20 +267,20 @@
     vi: quy tắc Markovnikov
   forms:
     en: [rule of Markovnikov]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [addition-reaction, carbocation]
 - id: stereospecific
   term:
     en: stereospecific
     vi: đặc thù lập thể
-  home: O1/10-alkenes
+  home: O1/10-alkenes/04-bromine-from-two-sides
   prerequisites: [diastereomers]
 - id: hydroboration
   term:
     en: hydroboration
   forms:
     en: [hydroborations]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/05-water-in-two-ways
   prerequisites: [addition-reaction]
 - id: rearrangement
   term:
@@ -288,7 +288,7 @@
     vi: sự chuyển vị
   forms:
     en: [rearrangements]
-  home: O1/10-alkenes
+  home: O1/10-alkenes/03-two-cations-two-hills
   prerequisites: [carbocation]
 - id: conjugation
   term:

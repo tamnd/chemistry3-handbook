@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""Heats of formation of gases at 298 K for volume O1: read the pages of the NIST Chemistry WebBook, and check the numbers.
+"""Heats of formation of small alkanes, alkenes and bromides from the NIST Chemistry WebBook, each with its first author.
 
 usage:
-  python fetch.py --check   check the numbers, without the network
-  python fetch.py FOLDER    get the pages into FOLDER (or read them, if they are there), write the files of extract/ from
-                            them, and check the numbers. Five seconds between two pages.
+  python3 -I fetch.py --check      check the numbers, without the network
+  python3 -I fetch.py FOLDER       get the pages into FOLDER, and compare them with extract/heats.csv as well
 """
 
 import csv
 import html
+import math
 import os
 import re
 import sys
@@ -16,16 +16,22 @@ import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAGE = "https://webbook.nist.gov/cgi/cbook.cgi?ID=C{}&Units=SI&Mask={}"
-GASES = {
-    "ethane": 74840, "propane": 74986, "butane": 106978, "2-methylpropane": 75285, "pentane": 109660, "hexane": 110543,
-    "ethene": 74851, "propene": 115071, "but-1-ene": 106989, "cis-but-2-ene": 590181, "trans-but-2-ene": 624646,
-    "2-methylpropene": 115117, "buta-1-3-diene": 106990, "penta-1-4-diene": 591935, "ethyne": 74862,
-    "cyclopropane": 75194, "cyclopentane": 287923, "cyclohexane": 110827, "cyclooctane": 292648, "oxirane": 75218,
-    "oxolane": 109999, "methoxymethane": 115106, "ethoxyethane": 60297, "ethanol": 64175, "1-bromopropane": 106945,
-    "2-bromopropane": 75263, "hydrogen-bromide": 10035106}
-LIQUIDS = {"cyclobutane": 287230, "cycloheptane": 291645}      # no measured value for the gas: liquid + vaporization
-HEAD = ("molecule", "quantity", "value_kJ_mol", "error_kJ_mol", "method", "reference")
+URL = "https://webbook.nist.gov/cgi/cbook.cgi?ID={}&Units=SI&Mask=1"
+PAGES = {
+    "ethane": "C74840", "propane": "C74986", "butane": "C106978", "2-methylpropane": "C75285", "2-methylbutane": "C78784",
+    "2,3-dimethylbutane": "C79298", "cyclohexane": "C110827", "ethene": "C74851", "propene": "C115071", "but-1-ene": "C106989",
+    "(Z)-but-2-ene": "C590181", "(E)-but-2-ene": "C624646", "2-methylpropene": "C115117", "3-methylbut-1-ene": "C563451",
+    "2-methylbut-1-ene": "C563462", "2-methylbut-2-ene": "C513359", "2,3-dimethylbut-2-ene": "C563791", "cyclohexene": "C110838",
+    "1-bromopropane": "C106945", "2-bromopropane": "C75263", "hydrogen bromide": "C10035106",
+}
+# The alkene, its alkane, the number of alkyl groups on the double bond, and the heat of hydrogenation as the chapter prints it.
+HEATS = [
+    ("ethene", "ethane", 0, -136.4), ("propene", "propane", 1, -125.1), ("but-1-ene", "butane", 1, -125.0),
+    ("3-methylbut-1-ene", "2-methylbutane", 1, -128.2), ("(Z)-but-2-ene", "butane", 2, -117.9), ("(E)-but-2-ene", "butane", 2, -114.8),
+    ("2-methylpropene", "2-methylpropane", 2, -116.3), ("2-methylbut-1-ene", "2-methylbutane", 2, -118.6),
+    ("2-methylbut-2-ene", "2-methylbutane", 3, -112.2), ("2,3-dimethylbut-2-ene", "2,3-dimethylbutane", 4, -107.5),
+    ("cyclohexene", "cyclohexane", 2, -118.8),
+]
 faults = []
 
 
@@ -34,80 +40,71 @@ def fault(text):
     print("fault: " + text)
 
 
-def rows(name):
-    with open(os.path.join(HERE, "extract", name), newline="", encoding="utf-8") as f:
+def rows():
+    with open(os.path.join(HERE, "extract", "heats.csv"), newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 
 def check():
-    gases, liquids = rows("gases.csv"), rows("liquids.csv")
-    if {r["molecule"] for r in gases} != set(GASES) or {r["molecule"] for r in liquids} != set(LIQUIDS):
-        fault("a molecule is missing, or there is one too many")
-    for name in GASES:
-        values = [float(r["value_kJ_mol"]) for r in gases if r["molecule"] == name]
-        print(f"{name}: {len(values)} values, from {min(values):.1f} to {max(values):.1f} kJ/mol")
-    line = [next(float(r["value_kJ_mol"]) for r in gases if r["molecule"] == m) for m in ("ethane", "propane", "butane", "pentane")]
-    for a, b in zip(line, line[1:]):
-        if not 20.5 < a - b < 21.5:
-            fault(f"one more CH2 in an open chain changes the heat by {b - a:.1f} kJ/mol")
-    for name in LIQUIDS:
-        got = {q: [float(r["value_kJ_mol"]) for r in liquids if r["molecule"] == name and r["quantity"] == q]
-               for q in ("formation of the liquid", "vaporization")}
-        if not all(got.values()):
-            fault(f"{name}: the liquid or the vaporization is missing")
-            continue
-        low, high = (f(got["formation of the liquid"]) + f(got["vaporization"]) for f in (min, max))
-        print(f"{name}: the gas from the liquid, from {low:.1f} to {high:.1f} kJ/mol")
+    table = rows()
+    used = {r["substance"]: r for r in table if r["used"] == "yes"}
+    if set(used) != set(PAGES) or len([r for r in table if r["used"] == "yes"]) != len(PAGES):
+        fault("each substance needs one value that is used")
+    h = {n: float(r["heat_of_formation"]) for n, r in used.items()}
+    groups = {}
+    for alkene, alkane, branches, printed in HEATS:
+        got = h[alkane] - h[alkene]
+        if abs(got - printed) > 0.051:
+            fault(f"{alkene}: {got:.2f} and not {printed}")
+        if alkene != "cyclohexene":
+            groups.setdefault(branches, []).append(-got)
+    means = [sum(v) / len(v) for _, v in sorted(groups.items())]
+    if means != sorted(means, reverse=True):
+        fault("the means do not fall with the number of alkyl groups")
+    print("means for 0 to 4 alkyl groups: " + ", ".join(f"{m:.1f}" for m in means) + " kJ/mol")
+    start = h["propene"] + h["hydrogen bromide"]
+    print(f"propene and hydrogen bromide: {h['2-bromopropane'] - start:.1f} and {h['1-bromopropane'] - start:.1f} kJ/mol")
+    for a in {r["heat_of_formation"] for r in table if r["substance"] == "1-bromopropane"}:
+        for b in {r["heat_of_formation"] for r in table if r["substance"] == "2-bromopropane"}:
+            if float(b) >= float(a):
+                fault("2-bromopropane is not the lower one for all pairs of authors")
+    e = lambda n: float(used[n]["uncertainty"])
+    print(f"error of the difference of (E)-but-2-ene and 2-methylpropene: "
+          f"{math.hypot(e('butane'), e('(E)-but-2-ene'), e('2-methylpropane'), e('2-methylpropene')):.1f} kJ/mol")
 
 
-def page(folder, name, cas, mask):
-    path = os.path.join(folder, f"{name}-{mask}.html" if mask != 1 else f"{name}.html")
-    if not os.path.exists(path):
-        request = urllib.request.Request(PAGE.format(cas, mask), headers={"User-Agent": "chemistry3-handbook-fetch"})
-        with urllib.request.urlopen(request, timeout=120) as r, open(path, "wb") as f:
-            f.write(r.read())
-        time.sleep(5)
-    with open(path, encoding="utf-8") as f:
-        return f.read()
+def read(path):
+    """The heats of formation of the gas on one page: value, uncertainty, method and authors."""
+    with open(path, encoding="utf-8", errors="replace") as f:
+        text = f.read()
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.S):
+        cells = [" ".join(html.unescape(re.sub("<[^>]+>", "", c)).split()) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", row, re.S)]
+        if len(cells) > 4 and cells[0].replace(" ", "") == "ΔfH°gas" and cells[2] == "kJ/mol":
+            value, _, error = cells[1].partition(" ± ")
+            out.append((value.rstrip("."), error.rstrip("."), cells[3], cells[4]))
+    return out
 
 
-def name_of(source):
-    """The first author and the year. The page writes one name without its last letter."""
-    return source.replace("Heikkil,", "Heikkilä,")
-
-
-def table(text, quantity):
-    """The rows of one quantity: value, error, method and reference."""
-    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', text, re.S):
-        cells = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", "", c))).strip()
-                 for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
-        if len(cells) > 4 and cells[0] == quantity and cells[2] == "kJ/mol":
-            value, _, error = cells[1].partition("±")
-            who = cells[5].split(";")[0] if cells[4] == "N/A" else cells[4]
-            yield value.strip().rstrip("."), error.strip().rstrip("."), cells[3], name_of(who)
-
-
-def burnt(text):
-    """The heat of formation that the WebBook computes from a heat of combustion of the liquid."""
-    for row in re.findall(r'<tr class="exp">(.*?)</tr>', text, re.S):
-        plain = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]*>", " ", row)))
-        if "Δ c H° liquid" in plain and (found := re.search(r"Δ f Hº liquid = (-?[\d.]+) kJ/mol", plain)):
-            source = re.search(r"</td><td[^>]*><a href=\"#ref[^>]*>(.*?)</a>", row)[1]
-            yield found[1].rstrip("."), "", "from the combustion", name_of(html.unescape(source))
-
-
-def fetch(folder):
-    os.makedirs(folder, exist_ok=True)
-    gases = [(name, "formation of the gas", *row) for name, cas in GASES.items()
-             for row in table(page(folder, name, cas, 1), "ΔfH°gas")]
-    liquids = []
-    for name, cas in LIQUIDS.items():
-        liquids += [(name, "formation of the liquid", *row) for row in table(page(folder, name, cas, 2), "ΔfH°liquid")]
-        liquids += [(name, "formation of the liquid", *row) for row in burnt(page(folder, name, cas, 2))]
-        liquids += [(name, "vaporization", *row) for row in table(page(folder, name, cas, 4), "ΔvapH°")]
-    for name, body in (("gases.csv", gases), ("liquids.csv", liquids)):
-        with open(os.path.join(HERE, "extract", name), "w", newline="", encoding="utf-8") as f:
-            csv.writer(f, lineterminator="\n").writerows([HEAD, *body])
+def fetch(out):
+    os.makedirs(out, exist_ok=True)
+    found = []
+    for name, number in PAGES.items():
+        path = os.path.join(out, number + ".html")
+        if not os.path.exists(path):
+            request = urllib.request.Request(URL.format(number), headers={"User-Agent": "chemistry3-handbook-fetch"})
+            with urllib.request.urlopen(request, timeout=120) as r, open(path, "wb") as f:
+                f.write(r.read())
+            time.sleep(6)        # the robots file of the site asks for five seconds
+        found += [(name, *r) for r in read(path)]
+    kept = [(r["substance"], r["heat_of_formation"], r["uncertainty"], r["method"], r["authors"]) for r in rows()]
+    for r in found:
+        if r not in kept:
+            fault(f"the page has {r}, and extract/heats.csv does not")
+    for r in kept:
+        if r not in found:
+            fault(f"extract/heats.csv has {r}, and the page does not")
+    print(f"{len(found)} values on {len(PAGES)} pages")
 
 
 def main(args):

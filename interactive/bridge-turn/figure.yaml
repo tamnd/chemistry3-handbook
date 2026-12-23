@@ -1,0 +1,49 @@
+# O1, chapter 10. The bridged ion of ethene and bromine with a bromide ion, to turn. The still picture is
+# figs/O1/o1-10-bridge-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the bond C−C, degrees", vi: "Góc giữa hướng nhìn và liên kết C−C, độ"}
+    digits: 0
+say:
+  side:
+    en: "From the side you see the ring of three atoms. Bromine is on one side, and the bromide ion comes from the other side."
+    vi: "Nhìn từ bên cạnh, bạn thấy vòng ba nguyên tử. Bromine ở một phía, còn ion bromide đến từ phía kia."
+  front:
+    en: "One carbon atom stands in front of the other. The bridge is above them, and nothing covers them from below."
+    vi: "Một nguyên tử carbon đứng trước nguyên tử kia. Cầu nối nằm phía trên, còn phía dưới không có gì che."
+  above:
+    en: "From above, the bromine atom of the bridge covers the bond between the carbon atoms. No partner gets in here."
+    vi: "Nhìn từ trên xuống, nguyên tử bromine của cầu che liên kết giữa hai nguyên tử carbon. Không chất nào vào được từ phía này."
+  below:
+    en: "From below, both carbon atoms lie open. This is the side from which the bromide ion comes."
+    vi: "Nhìn từ dưới lên, cả hai nguyên tử carbon đều để hở. Đây là phía mà ion bromide đi tới."
+  other:
+    en: "Look from above and from below. On which side can a partner reach a carbon atom?"
+    vi: "Hãy nhìn từ trên và từ dưới. Từ phía nào một chất có thể chạm tới nguyên tử carbon?"
+# By hand: the bond lies on x. The eye is on z. A turn of 90 degrees brings the bond onto the line of the eye, angle 0. A turn of
+# 30 degrees leaves 60. With a tilt of 60 degrees and a turn of 90, the angle is 60.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: front}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: other}
+  - in: {turn: 90, tilt: 60}
+    out: {angle: 60, say: above}
+  - in: {turn: 0, tilt: -90}
+    out: {angle: 90, say: below}

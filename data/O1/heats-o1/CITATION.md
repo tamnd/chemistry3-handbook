@@ -1,23 +1,28 @@
 # Citation
 
-P. J. Linstrom and W. G. Mallard (editors), *NIST Chemistry WebBook*, NIST Standard Reference Database Number 69, <https://webbook.nist.gov/chemistry/>, read on 2026-12-23. The book reference is `linstrom2026` in `refs/linstrom2026.yaml`. The WebBook names the author and the year of each value. We did not open these papers.
+Heats of formation of 21 gases at 25 °C: alkanes, the alkenes that hydrogen turns into them, two bromides and hydrogen bromide. Read on 2026-12-23 in the NIST Chemistry WebBook, NIST Standard Reference Database Number 69, https://webbook.nist.gov/chemistry/, reference `linstrom2026`. The WebBook collects the values, and each has its own authors.
 
-## What it holds
+## File
 
-| File | What it holds |
+`extract/heats.csv` has one row for each value on the 21 pages.
+
+| Column | What it holds |
 | --- | --- |
-| `extract/gases.csv` | Every heat of formation of the gas at 298 K that the WebBook lists for 27 molecules of volume O1, in kJ/mol, with its error, its method and its first author |
-| `extract/liquids.csv` | For cyclobutane and cycloheptane, which have no value for the gas: the heats of formation of the liquid and the heats of vaporization |
+| `substance` | the systematic name |
+| `heat_of_formation` | the value for the gas in kJ/mol |
+| `uncertainty` | the number after ± on the page, in kJ/mol, empty when the page has none |
+| `method` | the short word of the WebBook: `Ccb` and `Ccr` for a calorimeter with a burning sample, `Cm` for another calorimeter, `Chyd` for a reaction with hydrogen, `Eqk` for an equilibrium, `Review` for a review, `N/A` when NIST made the value from the liquid |
+| `authors` | the authors and the year as the WebBook prints them |
+| `used` | `yes` for the one value of each substance that Chapter 10 of O1 uses |
 
-`fetch.py` reads both files from the pages. Nothing was typed by hand.
+A program (`fetch.py`) took the values from the pages, and nobody typed them. The chapter prints them with one digit after the point.
 
-## Which value the books use
+## Which value is used
 
-The volume uses one value for each molecule, and `figs/O1/_o1_numbers.py` has it. For ethane, propane, butane, 2-methylpropane and pentane it is the first row of the file. For cyclopropane it is 53.3 kJ/mol (Knowlton and Rossini 1949), for cyclohexane −123.1 kJ/mol (Prosen and co-authors 1946), and for cyclobutane the sum of 3.0 and 23.9 kJ/mol. For cycloheptane it is the sum of −156.4 and 38.5 kJ/mol.
+We take the pairs that belong together where the page lets us choose. For the alkanes with two to four carbon atoms it is Pittam and Pilcher 1972 or the review of Manion 2002, for the bromides Bjellerup 1961, and for cyclohexane the value with an uncertainty.
 
 ## Uncertainty
 
-- The WebBook prints errors of 0.3 to 2 kJ/mol. Two groups differ by about 1 kJ/mol for the open chains, and by 9 kJ/mol for 1-bromopropane.
-- Two old values are far from all others: 39.3 kJ/mol for cyclopropane (1950, from its reaction with hydrogen bromide) and −70.2 kJ/mol for oxirane (1937). The volume does not use them.
-- The liquid of cycloheptane has a value of 1901 that is 13 kJ/mol away from the others.
-- The gas values of cyclobutane and cycloheptane are sums of two measurements. The gas of cyclobutane comes to 26 to 27 kJ/mol. For cycloheptane the newer values give −117 to −121 kJ/mol.
+- The numbers after ± are those of the authors. The WebBook does not say for all of them which share of the cases they cover.
+- The authors do not always agree. For butane there are −125.6 and −127.1 kJ/mol, and for 1-bromopropane −92.0 and −82.9. The difference between two authors is larger than the uncertainty of each. All values are in the file.
+- 2-Bromopropane is the lower bromide for each pair of authors, by 3.6 to 15.6 kJ/mol. So the direction is safe and the number is not.

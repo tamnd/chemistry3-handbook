@@ -860,6 +860,100 @@
   first_met: S19
 
 # P3 Chemical Thermodynamics
+- id: thermal-equilibrium
+  term:
+    en: thermal equilibrium
+    vi: cân bằng nhiệt
+  home: P3/01-what-a-thermometer-tells
+  prerequisites: [thermodynamic-temperature]
+- id: state-function
+  term:
+    en: state function
+    vi: hàm trạng thái
+  forms:
+    en: [state functions]
+  home: P3/01-what-a-thermometer-tells
+  prerequisites: [thermal-equilibrium, exact-differential]
+- id: internal-energy
+  term:
+    en: internal energy
+    vi: nội năng
+  forms:
+    en: [internal energies]
+  home: P3/02-where-did-the-energy-go
+  prerequisites: [state-function]
+- id: heat-capacity
+  term:
+    en: heat capacity
+    vi: nhiệt dung
+  forms:
+    en: [heat capacities]
+  home: P3/02-where-did-the-energy-go
+  prerequisites: [internal-energy, enthalpy]
+- id: reversible-process
+  term:
+    en: reversible process
+    vi: quá trình thuận nghịch
+  forms:
+    en: [reversible processes, reversible path, reversible paths]
+  home: P3/04-the-one-way-street
+  prerequisites: [thermal-equilibrium, internal-energy]
+- id: heat-engine
+  term:
+    en: heat engine
+    vi: động cơ nhiệt
+  forms:
+    en: [heat engines]
+  home: P3/04-the-one-way-street
+  prerequisites: [reversible-process]
+- id: third-law-of-thermodynamics
+  term:
+    en: third law of thermodynamics
+    vi: định luật thứ ba của nhiệt động lực học
+  forms:
+    en: [third law]
+  home: P3/05-down-to-zero
+  prerequisites: [entropy, reversible-process]
+- id: standard-entropy
+  term:
+    en: standard entropy
+    vi: entropy chuẩn
+  forms:
+    en: [standard entropies]
+  home: P3/05-down-to-zero
+  prerequisites: [third-law-of-thermodynamics, heat-capacity]
+- id: residual-entropy
+  term:
+    en: residual entropy
+    vi: entropy dư
+  forms:
+    en: [residual entropies]
+  home: P3/05-down-to-zero
+  prerequisites: [standard-entropy]
+- id: helmholtz-energy
+  term:
+    en: Helmholtz energy
+    vi: năng lượng Helmholtz
+  forms:
+    en: [Helmholtz energies]
+  home: P3/06-two-energies
+  prerequisites: [internal-energy, entropy]
+- id: fundamental-equation
+  term:
+    en: fundamental equation
+    vi: phương trình cơ bản
+  forms:
+    en: [fundamental equations]
+  home: P3/06-two-energies
+  prerequisites: [helmholtz-energy, gibbs-energy, partial-derivative]
+- id: maxwell-relation
+  term:
+    en: Maxwell relation
+    vi: hệ thức Maxwell
+  forms:
+    en: [Maxwell relations, relation of Maxwell, relations of Maxwell]
+  home: P3/06-two-energies
+  prerequisites: [fundamental-equation, exact-differential]
 - id: chemical-potential
   term:
     en: chemical potential
@@ -868,6 +962,170 @@
     en: [chemical potentials]
   home: P3/07-what-pushes-matter
   prerequisites: [gibbs-energy]
+- id: partial-molar-quantity
+  term:
+    en: partial molar quantity
+    vi: đại lượng mol riêng phần
+  forms:
+    en: [partial molar quantities, partial molar volume, partial molar volumes]
+  home: P3/07-what-pushes-matter
+  prerequisites: [chemical-potential]
+- id: critical-point
+  term:
+    en: critical point
+    vi: điểm tới hạn
+  forms:
+    en: [critical points]
+  home: P3/08-gases-that-do-not-behave
+  prerequisites: [real-gas]
+- id: virial-coefficient
+  term:
+    en: virial coefficient
+    vi: hệ số virial
+  forms:
+    en: [virial coefficients]
+  home: P3/08-gases-that-do-not-behave
+  prerequisites: [real-gas]
+- id: fugacity
+  term:
+    en: fugacity
+  forms:
+    en: [fugacities]
+  home: P3/08-gases-that-do-not-behave
+  prerequisites: [chemical-potential, real-gas]
+- id: phase
+  term:
+    en: phase
+    vi: pha
+  forms:
+    en: [phases]
+  home: P3/09-ice-water-steam
+  prerequisites: [state-function]
+- id: phase-diagram
+  term:
+    en: phase diagram
+    vi: giản đồ pha
+  forms:
+    en: [phase diagrams]
+  home: P3/09-ice-water-steam
+  prerequisites: [phase, chemical-potential]
+- id: triple-point
+  term:
+    en: triple point
+    vi: điểm ba
+  forms:
+    en: [triple points]
+  home: P3/09-ice-water-steam
+  prerequisites: [phase-diagram]
+- id: phase-rule
+  term:
+    en: phase rule
+    vi: quy tắc pha
+  forms:
+    en: [rule of phases]
+  home: P3/09-ice-water-steam
+  prerequisites: [phase-diagram]
+- id: clapeyron-equation
+  term:
+    en: Clapeyron equation
+    vi: phương trình Clapeyron
+  forms:
+    en: [equation of Clapeyron]
+  home: P3/09-ice-water-steam
+  prerequisites: [phase-diagram]
+- id: vapour-pressure
+  term:
+    en: vapour pressure
+    vi: áp suất hơi
+  forms:
+    en: [vapour pressures]
+  home: P3/09-ice-water-steam
+  prerequisites: [phase-diagram]
+- id: activity
+  term:
+    en: activity
+    vi: hoạt độ
+  forms:
+    en: [activities]
+  home: P3/10-the-mixing-problem
+  prerequisites: [fugacity]
+- id: activity-coefficient
+  term:
+    en: activity coefficient
+    vi: hệ số hoạt độ
+  forms:
+    en: [activity coefficients]
+  home: P3/10-the-mixing-problem
+  prerequisites: [activity]
+- id: ideal-solution
+  term:
+    en: ideal solution
+    vi: dung dịch lí tưởng
+  forms:
+    en: [ideal solutions]
+  home: P3/10-the-mixing-problem
+  prerequisites: [solution, chemical-potential]
+- id: raoult-law
+  term:
+    en: "Raoult's law"
+    vi: định luật Raoult
+  forms:
+    en: [law of Raoult]
+  home: P3/10-the-mixing-problem
+  prerequisites: [ideal-solution, vapour-pressure]
+- id: henry-law
+  term:
+    en: "Henry's law"
+    vi: định luật Henry
+  forms:
+    en: [law of Henry]
+  home: P3/10-the-mixing-problem
+  prerequisites: [raoult-law]
+- id: molality
+  term:
+    en: molality
+    vi: nồng độ molan
+  forms:
+    en: [molalities]
+  home: P3/11-salt-on-the-road
+  prerequisites: [solution]
+- id: colligative-property
+  term:
+    en: colligative property
+  forms:
+    en: [colligative properties]
+  home: P3/11-salt-on-the-road
+  prerequisites: [activity, molality]
+- id: osmotic-pressure
+  term:
+    en: osmotic pressure
+    vi: áp suất thẩm thấu
+  forms:
+    en: [osmotic pressures]
+  home: P3/11-salt-on-the-road
+  prerequisites: [colligative-property]
+- id: eutectic
+  term:
+    en: eutectic
+  forms:
+    en: [eutectics, eutectic point, eutectic mixture]
+  home: P3/11-salt-on-the-road
+  prerequisites: [phase-diagram, colligative-property]
+- id: ellingham-diagram
+  term:
+    en: Ellingham diagram
+    vi: giản đồ Ellingham
+  forms:
+    en: [Ellingham diagrams, diagram of Ellingham]
+  home: P3/14-one-reaction-pulls-another
+  prerequisites: [gibbs-energy, chemical-equilibrium]
+- id: coupled-reactions
+  term:
+    en: coupled reactions
+  forms:
+    en: [coupled reaction]
+  home: P3/14-one-reaction-pulls-another
+  prerequisites: [equilibrium-constant]
 
 # P4 Chemical Kinetics
 - id: integrated-rate-law

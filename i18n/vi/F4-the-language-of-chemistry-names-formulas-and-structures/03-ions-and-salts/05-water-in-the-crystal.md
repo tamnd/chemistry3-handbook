@@ -9,7 +9,7 @@ reviewed_by: ""
 Tinh thể copper(II) sulfate màu xanh lam và khô. Chúng chảy như cát, và không làm ướt tờ giấy nào. Thế mà khi nhà hoá học đun một ít tinh thể trong ống thuỷ tinh, phần trên còn mát của ống lại ướt. Những giọt nước chảy xuống theo thành ống. Dưới đáy còn lại một thứ bột trắng, và @fig:sal-blue-white có ảnh của cả hai muối. Nước ấy trước đó ở đâu?
 
 ::: figure fig:sal-blue-white {fig=f4-03-blue-and-white width=1}
-Copper(II) sulfate (đồng(II) sunfat) có nước và không có nước. Một giọt nước làm muối trắng xanh trở lại. Muối này có hại nếu nuốt phải và có thể làm hỏng mắt, nên việc đun nóng nó là việc của phòng thí nghiệm.
+Copper(II) sulfate (đồng(II) sunfat) có nước và không có nước. Một giọt nước làm muối màu trắng trở lại màu xanh. Muối này có hại nếu nuốt phải và có thể làm hỏng mắt, nên việc đun nóng nó là việc của phòng thí nghiệm.
 :::
 
 ## Nước có chỗ đứng {#sec:sal-lost-water}
@@ -73,7 +73,7 @@ Một mẫu muối Epsom nặng 2,00 g. Sau khi nung mạnh còn lại 0,98 g, v
 *Tỉ lệ.* $0{,}0566 / 0{,}00814 = 6{,}95$. Số phân tử phải là số nguyên, vậy có 7 phân tử nước.
 :::
 
-Số liệu thật thì không đẹp như thế. Trong một nghiên cứu, các mẫu khoảng 40 mg mất 51,4 phần trăm, thêm bớt 1,9 [@ruizagudo2007]. Như vậy đã đủ để nói là 7, không phải 6 hay 8 chưa? @fig:sal-balance đặt các khả năng bên cạnh kết quả đo.
+Số liệu thật thì không đẹp như thế. Trong một nghiên cứu, các mẫu khoảng 40 mg mất 51,4 phần trăm, sai số cộng trừ 1,9 [@ruizagudo2007]. Như vậy đã đủ để nói là 7, không phải 6 hay 8 chưa? @fig:sal-balance đặt các khả năng bên cạnh kết quả đo.
 
 ::: figure fig:sal-balance {fig=f4-03-hydrate-balance width=1 interactive=hydrate-balance}
 Phần nước ứng với bốn số phân tử, và khối lượng mất đi đo được của muối Epsom, vẽ thành một dải. Chỉ một khả năng nằm trong dải. Trong hình động, bạn chọn số phân tử rồi đuổi từng phân tử nước ra.

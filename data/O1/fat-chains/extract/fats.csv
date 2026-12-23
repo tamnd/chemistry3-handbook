@@ -1,0 +1,8 @@
+fdc_id,fat_name,description,fat,saturated,one_double_bond,more_double_bonds,trans,c18_1,c18_2,c18_3
+173430,butter,"Butter, without salt",81.11,50.489,23.43,3.01,,20.4,1.83,1.18
+171400,beef tallow,"Fat, beef tallow",100,49.8,41.8,4,,36,3.1,0.6
+171401,lard,Lard,100,39.2,45.1,11.2,,41.2,10.2,1
+171412,coconut oil,"Oil, coconut",99.06,82.475,6.332,1.702,0.028,6.274,1.683,0.019
+171413,olive oil,"Oil, olive, salad or cooking",100,13.808,72.961,10.523,,71.269,9.762,0.761
+172336,canola oil,"Oil, canola",100,7.365,63.276,28.142,0.395,61.744,19.005,9.137
+171025,sunflower oil,"Oil, sunflower, linoleic, (approx. 65%)",100,10.3,19.5,65.7,,19.5,65.7,0

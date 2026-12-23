@@ -1,0 +1,55 @@
+title: Alkenes
+budget: 48
+concepts: [addition-reaction, markovnikov-rule, stereospecific, hydroboration, rearrangement]
+figures:
+  - o1-10-opening-avocado
+  - o1-10-three-views-orange-gone
+  - o1-10-cloud-above-below
+  - o1-10-flat-six-atoms-turn
+  - o1-10-why-it-does-not-turn
+  - o1-10-first-arrow
+  - o1-10-who-comes-to-a-cloud
+  - o1-10-check-first-arrow
+  - o1-10-one-butane-three-butenes
+  - o1-10-heat-ladder
+  - o1-10-number-of-branches
+  - o1-10-e-and-z-close
+  - o1-10-margarine-story
+  - o1-10-check-order-alkenes
+  - o1-10-product-heats-do-not-decide
+  - o1-10-two-hills-from-propene
+  - o1-10-hbr-step-by-step
+  - o1-10-cation-chooser
+  - o1-10-sentence-of-1870
+  - o1-10-error-sentence-without-reason
+  - o1-10-hydrogen-moves-over
+  - o1-10-check-where-does-h-go
+  - o1-10-three-panels-bromine
+  - o1-10-bridge-turn
+  - o1-10-story-of-the-bridge
+  - o1-10-e-gives-meso
+  - o1-10-ring-gives-trans
+  - o1-10-water-joins-in
+  - o1-10-check-which-hand
+  - o1-10-acid-water-cycle
+  - o1-10-there-and-back-water
+  - o1-10-boron-comes-first
+  - o1-10-why-the-other-way-round
+  - o1-10-two-alcohols-one-alkene
+  - o1-10-check-which-way-water
+  - o1-10-hydrogen-on-a-metal
+  - o1-10-two-oh-one-side
+  - o1-10-cut-the-double-bond
+  - o1-10-puzzle-of-the-pieces
+  - o1-10-eight-additions
+  - o1-10-long-chain-of-many
+  - o1-10-check-read-the-pieces
+  - o1-10-bromine-water-demonstration
+  - o1-10-problem-heats
+  - o1-10-problem-ring-products
+  - o1-10-problem-three-additions
+  - o1-10-answer-ring-products
+  - o1-10-summary-additions
+sims: []
+data: [O1/heats-o1]
+sources: [chen2017, gross2016, rodriguez1999, douglas1955, douglas1955, kistiakowsky1935, linstrom2026, linstrom2026, linstrom2026, fda2024, fda2024, rafsky1922, rafsky1922, markownikoff1870, lewis2020, rafsky1922, finkenstaedtquinn2020, popova2018, kharasch1933, libretexts2026i, roberts1937, slebockatilk1985, brown1956, brown1979, brown1979, brown1979, brown1979, hughes2006, epaozone2026, pubchempermanganate2026, cameodiborane2026]

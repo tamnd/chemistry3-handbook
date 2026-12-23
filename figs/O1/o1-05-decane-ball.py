@@ -8,13 +8,13 @@ from chb.figlib import FULL, figure, models, molecules
 COLOURS = "real"
 H = 3.0
 SHAPES = ((180,) * 7, (180, 60, 180, 180, -60, 180, 180), (60, 180, 180, 60, 180, 60, 180), (60, 60, 180, 60, 60, 180, 180))
-FAR = [round(ends(chain(s), 10), 1) for s in SHAPES]
-assert FAR == [11.3, 7.6, 8.0, 4.6]
+FAR = [round(ends(chain(s), 10) + 1e-9, 1) for s in SHAPES]
+assert FAR == [11.3, 7.7, 8.0, 4.6]
 
 
 @figure("o1-05-decane-ball", size=(FULL, H), aspect="auto", kind="molecule-3d",
         alt="Four models of one molecule of decane with ten carbon atoms. The first is a stretched zigzag with 11.3 ångströms between "
-            "the ends. The others have two, three and four gauche bonds, and their ends are 7.6, 8.0 and 4.6 ångströms apart. The last "
+            "the ends. The others have two, three and four gauche bonds, and their ends are 7.7, 8.0 and 4.6 ångströms apart. The last "
             "one is a small ball.")
 def decane_ball(c):
     page(c, FULL, H)

@@ -109,7 +109,7 @@ You must press harder, and the volume must shrink by $10.02/61.0 = 0.164$ L. Tha
 
 The real gas takes 0.36 L, more than a quarter less than the simple law says, because its molecules pull at one another. Three jumps were enough, and the start came from a law that you knew to be wrong. A wrong law is often a good first guess.
 
-One caution goes with it. For the acid you had a proof that there is one root. For this gas you have none. At 300 K and 70 bar the same equation has *three* volumes: 0.100, 0.146 and 0.153 L. The tangent will find one of them and will not mention the others. Which of the three belongs to a gas and which to a liquid is a question for volume P3. That there are three is a question for you, before you begin.
+One caution goes with it. For the acid you had a proof that there is one root. For this gas you have none. At 300 K and 70 bar the same equation has *three* volumes, at about 0.100, 0.146 and 0.153 L. The tangent will find one of them and will not mention the others. Which of the three belongs to a gas and which to a liquid is a question for volume P3. That there are three is a question for you, before you begin.
 
 ::: check chk:follow-the-tangent
 1. Use @eq:num-newton on $F(x) = x^2 - 2$ with the start $x = 1.5$. Do two jumps and compare with $\sqrt{2} = 1.414\,213\,6$.

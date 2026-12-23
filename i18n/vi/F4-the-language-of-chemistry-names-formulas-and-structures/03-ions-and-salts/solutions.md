@@ -173,7 +173,7 @@ Tuýp kem có 0,320 g. Với 2 g kem mỗi ngày là 2,9 mg fluoride, hay $9 \ti
 ::: solution exr:sal-tooth-brush
 1. Tuýp kem có $100 \times 1450/10^6 = 0{,}145$ g fluoride. Một mol sodium fluoride, 41,988 g, có 18,998 g fluoride. Vậy có $0{,}145 \times 41{,}988/18{,}998 = 0{,}320$ g muối ấy.
 2. Một cách tính: một người dùng tuýp 100 g trong khoảng 50 ngày, vậy mỗi ngày khoảng 2 g. Số của bạn có thể là 1 hoặc 3. Với 2 g, lượng fluoride là $2 \times 1{,}45 = 2{,}9$ mg. Đó là $0{,}0029/18{,}998 = 1{,}5 \times 10^{-4}$ mol, hay khoảng $9 \times 10^{19}$ ion. Phần lớn trôi xuống bồn rửa cùng với bọt.
-3. Bằng nhau. Trong 100 g kem có 0,32 g sodium fluoride, như ở phần đầu. Một nhãn ghi khối lượng của ion, nhãn kia ghi khối lượng của muối. Đó lại là câu đố của viên thuốc sắt.
+3. Bằng nhau. Trong 100 g kem có 0,32 g sodium fluoride, như ở câu 1. Một nhãn ghi khối lượng của ion, nhãn kia ghi khối lượng của muối. Đó lại là câu đố của viên thuốc sắt.
 :::
 
 ::: answer exr:sal-count-a-cell
@@ -263,7 +263,7 @@ Hãy lấy một ion oxide, có hai điện tích âm. Gọi số ion $\ce{Fe^3+
 ::: solution exr:sal-missing-iron
 Với một ion oxide có $t$ ion $\ce{Fe^3+}$ và $y - t$ ion $\ce{Fe^2+}$. Các điện tích triệt tiêu, nên
 $$ 3t + 2(y - t) = 2, \qquad\text{và}\qquad t = 2 - 2y. $$
-Phần sắt là $\ce{Fe^3+}$ bằng $t/y = 2(1 - y)/y$.
+Tỉ lệ ion sắt là $\ce{Fe^3+}$ bằng $t/y = 2(1 - y)/y$.
 
 1. Với $y = 0{,}944$ ta được $t = 0{,}112$ và phần ấy là $0{,}112/0{,}944 = 0{,}119$, khoảng 12 phần trăm. Với $y = 0{,}911$ thì là $0{,}178/0{,}911 = 0{,}195$, khoảng 20 phần trăm.
 2. Phần ấy bằng 0 khi $y = 1$. Đó là $\ce{FeO}$ lí tưởng. Phần ấy bằng 1 khi $2 - 2y = y$, tức là $y = \frac23$. Hai sắt cho ba oxygen là $\ce{Fe2O3}$, trong đó mọi sắt đều có ba điện tích.
