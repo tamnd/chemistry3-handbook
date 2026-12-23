@@ -1,0 +1,14 @@
+key: joule1850
+type: article
+authors: [James Prescott Joule]
+title: "On the Mechanical Equivalent of Heat"
+journal: Philosophical Transactions of the Royal Society of London
+volume: 140
+year: 1850
+pages: 61-82
+url: https://archive.org/details/scientificpapers01joul
+accessed: 2026-12-23
+open: true
+note: "Read in The Scientific Papers of James Prescott Joule, volume I (London, 1884), pages 298 to 328. Forty experiments with water, fifty with mercury and twenty with cast iron: the work of falling weights that warms one pound of water by one degree Fahrenheit. The paper also tells the work of Rumford, Davy and Mayer before him."
+uses:
+  P3/02: "The apparatus, the table of the experiments with water in data/P3/joule-1850, the five results and the history."
