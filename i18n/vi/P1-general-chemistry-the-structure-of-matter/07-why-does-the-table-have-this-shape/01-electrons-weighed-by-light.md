@@ -38,7 +38,7 @@ Một ngọn đèn chứa helium phát ra ánh sáng có bước sóng $\lambda 
 $$ E_\mathrm{photon} = \frac{\const[6]{h} \times \const[6]{c}}{\lambda} = \qty{21.22}{eV}. $$
 Ánh sáng chiếu vào một chất khí chưa biết, gồm các nguyên tử riêng lẻ. Các electron bật ra với $E_\mathrm{k} = \qty{5.46}{eV}$. Vậy chúng đã nằm ở độ sâu
 $$ E_\mathrm{level} = E_\mathrm{photon} - E_\mathrm{k} = \qty{15.76}{eV}. $$
-Hãy tìm con số này trong một bảng về các nguyên tố. Lấy electron đầu tiên của argon tốn 15,76 eV, và không nguyên tố nào khác có giá cách số ấy chưa đến 1 eV [@kramida2024]. Chất khí là argon. @fig:per-energy-sum vẽ các con số này thành hình.
+Hãy tìm con số này trong một bảng về các nguyên tố. Lấy electron đầu tiên của argon tốn 15,76 eV, và giá của mọi nguyên tố khác đều cách số ấy hơn 1 eV [@kramida2024]. Chất khí là argon. @fig:per-energy-sum vẽ các con số này thành hình.
 :::
 
 ::: figure fig:per-energy-sum {fig=p1-07-energy-sum width=0.85}
@@ -67,7 +67,7 @@ Bây giờ đến lithium, có ba electron. Theo bạn thì sẽ thấy gì? M�
 Các nguyên tử lithium riêng lẻ trong một chất khí. Hai electron nằm sâu, còn electron thứ ba nằm sát miệng giếng.
 :::
 
-Có hai đỉnh. Hai electron nằm ở 64,4 eV, sâu hơn ở helium. Electron thứ ba chỉ tốn 5,4 eV, ít hơn mười hai lần. Nó không tìm được chỗ bên cạnh hai electron kia. Nếu dưới đó còn chỗ thì nó đã không ở trên này, vì một electron rơi xuống chỗ thấp hơn sẽ phát phần năng lượng thừa ra thành ánh sáng, và chẳng có gì giữ nó lại.
+Có hai đỉnh. Hai electron nằm ở 64,4 eV, sâu hơn ở helium. Electron thứ ba chỉ tốn 5,4 eV, bằng khoảng một phần mười hai. Nó không tìm được chỗ bên cạnh hai electron kia. Nếu dưới đó còn chỗ thì nó đã không ở trên này, vì một electron rơi xuống chỗ thấp hơn sẽ phát phần năng lượng thừa ra thành ánh sáng, và chẳng có gì giữ nó lại.
 
 <!-- chb:allow W006 the depth of a level is an energy in eV -->
 Đây là manh mối đầu tiên của chương, và là một manh mối lớn. *Hai electron là đầy một chỗ, và electron thứ ba phải đi nơi khác.* Tên ghi trên các đỉnh chính là tên các orbital của Chương 6, gồm một con số và một chữ cái: cặp electron nằm sâu ở trong 1s, còn electron cuối ở trong 2s.

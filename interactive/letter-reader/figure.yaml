@@ -31,16 +31,16 @@ say:
     vi: "Nhóm 4 đang ở bên cạnh. Hãy xoay mô hình cho đến khi nhóm 4 hướng ra xa bạn, và đoán R hay S trước khi nhìn chữ cái."
   back-r:
     en: "Group 4 is behind. The way from 1 over 2 to 3 goes with the clock, so the letter is R."
-    vi: "Nhóm 4 ở phía sau. Đường đi từ 1 qua 2 đến 3 thuận chiều kim đồng hồ, nên chữ cái là R."
+    vi: "Nhóm 4 ở phía sau. Đường đi từ 1 qua 2 đến 3 theo chiều kim đồng hồ, nên chữ cái là R."
   back-s:
     en: "Group 4 is behind. The way from 1 over 2 to 3 goes against the clock, so the letter is S."
     vi: "Nhóm 4 ở phía sau. Đường đi từ 1 qua 2 đến 3 ngược chiều kim đồng hồ, nên chữ cái là S."
   front-r:
     en: "Group 4 points at you. The way goes against the clock, but you stand on the wrong side. The letter is the other one, R."
-    vi: "Nhóm 4 chỉ về phía bạn. Đường đi ngược chiều kim đồng hồ, nhưng bạn đang nhìn từ phía sai. Chữ cái đúng là chữ còn lại, R."
+    vi: "Nhóm 4 chỉ về phía bạn. Đường đi ngược chiều kim đồng hồ, nhưng bạn đang đứng sai phía. Chữ cái đúng là chữ kia, R."
   front-s:
     en: "Group 4 points at you. The way goes with the clock, but you stand on the wrong side. The letter is the other one, S."
-    vi: "Nhóm 4 chỉ về phía bạn. Đường đi thuận chiều kim đồng hồ, nhưng bạn đang nhìn từ phía sai. Chữ cái đúng là chữ còn lại, S."
+    vi: "Nhóm 4 chỉ về phía bạn. Đường đi theo chiều kim đồng hồ, nhưng bạn đang đứng sai phía. Chữ cái đúng là chữ kia, S."
 # By hand: the bond to 4 is (0, -0.5774, -0.8165). At turn 0 and tilt 0 its angle with the way back is acos(0.8165) = 35.26
 # degrees, and at turn 180 it is 180 - 35.26 = 144.74 degrees. L-alanine is S, L-cysteine is R, D-alanine is R.
 checks:
