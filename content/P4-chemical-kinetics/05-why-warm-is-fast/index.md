@@ -34,7 +34,7 @@ After this chapter you can:
 2. A straight line goes through five points with scatter. Where is the line most certain: at the left end, in the middle, or at the right end?
 3. In a gas at 25 °C, about which share of the meetings has at least 50 kJ/mol: one in a hundred, one in a million, or one in a billion?
 
-The answers are these. In question 1 it is closer to 60. With @eq:fas-arrhenius-two-point of P2 you get 53 kJ/mol. In question 2 it is the middle (F3, Chapter 9, @der:fit-constant-error). In question 3 it is one in a billion or two, because $\mathrm{e}^{-50{,}000/(8.314 \times 298)}$ is $1.7 \times 10^{-9}$ (@der:fas-fraction-above). If question 1 was hard, read @sec:the-line-of-arrhenius in P2 first. This chapter begins where that section stopped.
+The answers are these. In question 1 it is closer to 60. With @eq:fas-arrhenius-two-point of P2 you get 53 kJ/mol. In question 2 it is the middle (F3, Chapter 9, @der:fit-constant-error). In question 3 it is one in a billion, or more exactly nearly two in a billion, because $\mathrm{e}^{-50{,}000/(8.314 \times 298)}$ is $1.7 \times 10^{-9}$ (@der:fas-fraction-above). If question 1 was hard, read @sec:the-line-of-arrhenius in P2 first. This chapter begins where that section stopped.
 
 ## Predict
 

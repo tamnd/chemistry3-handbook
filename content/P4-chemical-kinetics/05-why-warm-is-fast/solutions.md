@@ -22,7 +22,7 @@ title: Solutions
 1. In the middle, near 30 °C. In truth a little below, because the middle is taken in $1/T$.
 2. By $\frac{900}{8.314 \times 300} = 0.36$ in the logarithm, so by a factor of 1.4.
 3. By $RT\ln 10 = 6.1$ kJ/mol. A factor of ten in $A$ looks like a scandal, and it is six kilojoules in the slope.
-4. The fourth way. It has enough digits, both uncertainties and the tie. The third one is honest about each number and hides that they go together. The second one rounds both, and its constant in the middle is 11 percent too small. The first one has digits that nobody measured.
+4. The fourth way. It has enough digits, both uncertainties and the tie. The third one is honest about each number and hides that they go together. The second one rounds both, and its constant in the middle is 12 percent too small. The first one has digits that nobody measured.
 :::
 
 ::: answer chk:what-the-slope-means
@@ -86,7 +86,7 @@ $E_\mathrm{a} = 45.3 \pm 0.6$ kJ/mol. In the middle, at 25.7 °C, $k = 6.71$, su
 :::
 
 ::: solution exr:war-warder
-The fit of $\ln k$ against $1/T$ gives the slope $-5447$ K, so 45.3 kJ/mol, with a scatter of 1.7 percent. The middle is $T_\mathrm{m} = 298.9$ K. By @eq:war-band the line is uncertain by 1.3 percent at 12.7 °C and by 1.0 percent at 35.0 °C. The value of Warder at 12.7 °C lies 2 percent below the line, and the one at 35.0 °C lies 0.6 percent above it. A single new point has its own scatter of 1.7 percent too, so a distance of about 2 percent is what you should expect. The band is fine. Arrhenius's own number for this set is 5579 K, or 46.4 kJ/mol.
+The fit of $\ln k$ against $1/T$ gives the slope $-5447$ K, so 45.3 kJ/mol, with a scatter of 1.7 percent. The middle is $T_\mathrm{m} = 298.9$ K. By @eq:war-band the line is uncertain by 1.3 percent at 12.7 °C and by 1.0 percent at 35.0 °C. The value of Warder at 12.7 °C lies 2 percent below the line, and the one at 35.0 °C lies 0.6 percent above it. A single new point has its own scatter of 1.7 percent too, so a distance of about 2 percent is what you should expect. The band is fine. Arrhenius's own number for this set is 5579 K, or 46.4 kJ/mol. @fig:war-sugar-of-1889 has 47, because it uses all fifteen values of the set and not only these six.
 :::
 
 ::: answer exr:war-slopes-add
@@ -169,7 +169,7 @@ Use @eq:war-centred and @eq:war-band with $T_\mathrm{m} = 317.52$ K. The half-li
 :::
 
 ::: answer exr:war-far-outside
-At $-20$ °C $k = \qty{2.0e-8}{s^{-1}}$, sure to 11 percent, and the half-life is about 390 days. At 100 °C $k = \qty{0.153}{s^{-1}}$, sure to 6 percent, and the half-life is 4.5 s. *Cold:* the substance is then a solid, and a solid reacts on its surface, with its walls and with traces of water. *Hot:* the gas itself needs seconds to get warm, so a half-life of 4.5 s is hard to measure, and another way may open. *Next* you would measure close to the end that you need: at 75 or 85 °C for the instrument. One point there tests the line where it matters. A sixth point at 45 °C would make the band look good and test nothing.
+At $-20$ °C $k = \qty{2.0e-8}{s^{-1}}$, sure to 10 percent, and the half-life is about 390 days. At 100 °C $k = \qty{0.153}{s^{-1}}$, sure to 6 percent, and the half-life is 4.5 s. *Cold:* the substance is then a solid, and a solid reacts on its surface, with its walls and with traces of water. *Hot:* the gas itself needs seconds to get warm, so a half-life of 4.5 s is hard to measure, and another way may open. *Next* you would measure close to the end that you need: at 75 or 85 °C for the instrument. One point there tests the line where it matters. A sixth point at 45 °C would make the band look good and test nothing.
 :::
 
 ::: hint exr:war-six-temperatures

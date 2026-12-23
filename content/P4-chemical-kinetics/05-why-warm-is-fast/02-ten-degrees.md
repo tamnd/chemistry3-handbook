@@ -29,7 +29,7 @@ Why has the rule lived so long? It is a rule of people. Think of the reactions t
 Time for half of a substance at 25 °C against the barrier, for reactions of order one with $A = 10^{13}\ \mathrm{s}^{-1}$. A model with one factor for all. The band is what people watch, from a second to a month.
 :::
 
-But look at what that figure needs. With $A = 10^{13}$ per second, the barriers of the things that take a second to a month lie between 75 and 112 kJ/mol, and for these the factor is 2.7 to 4.3, not 2. The ester with lye in the paper of 1889 has 45 kJ/mol, and people could follow it with a clock all the same. So its $A$ must be far smaller than $10^{13}$. A patient person selects a *rate*, and a rate has two numbers in it.
+But look at what that figure needs. With $A = 10^{13}$ per second, the barriers of the things that take a second to a month lie between 75 and 112 kJ/mol, and for these the factor is 2.7 to 4.3, not 2. The ester with lye in the paper of 1889 has 47 kJ/mol, and people could follow it with a clock all the same. So its $A$ must be far smaller than $10^{13}$. A patient person selects a *rate*, and a rate has two numbers in it.
 
 ::: example ex:war-ten-degrees (Ten degrees at five barriers)
 How large is the factor for ten degrees more, near the ice point, in a room and in an oven?
@@ -55,7 +55,7 @@ Slide the barrier and the temperature. The curve is the law, and the step of ten
 
 Now use it. Each of these is a guess with a barrier that somebody must supply, so we give each one a range.
 
-*Milk.* The refrigerator is at 5 °C and the kitchen at 25. With 50 kJ/mol the factor is 4.3, with 80 it is 10, and with 100 it is 18. So "ten degrees doubles" would give 4, and a common barrier of 80 gives ten. This is the first answer to the question on the first page of the chapter: all three numbers are possible, and what you need is the slope. (Milk that smells good can still make a person ill. A nose does not count bacteria, so the date and the refrigerator decide, and not a formula.)
+*Milk.* The refrigerator is at 5 °C and the kitchen at 25. With 50 kJ/mol the factor is 4.3, with 80 it is 10, and with 100 it is 18. So "ten degrees doubles" would give 4, and a common barrier of 80 gives ten. This is the first answer to the question on the first page of the chapter: four belongs to a barrier of 50 kJ/mol and ten to one of 80. A factor of two would need 24 kJ/mol, and few reactions have so little. What you need is the slope. (Milk that smells good can still make a person ill. A nose does not count bacteria, so the date and the refrigerator decide, and not a formula.)
 
 *Fever.* A body goes from 37 to 40 °C. With 50 kJ/mol its reactions would go 1.2 times as fast, and with 80 kJ/mol 1.35 times. This is far from a doubling. It is also not small, for a body in which thousands of reactions are tuned to each other.
 

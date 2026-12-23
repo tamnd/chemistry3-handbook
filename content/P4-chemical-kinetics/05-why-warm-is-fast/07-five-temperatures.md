@@ -48,6 +48,6 @@ Do your own work first. These are our numbers.
 - **Neighbours.** 105.5, 106.6, 95.7 and 108.6 kJ/mol. With a scatter of 0.039 each of these is uncertain by 4 to 5 kJ/mol. The lowest is about two uncertainties from the mean of the others. The numbers go down and up again and show no trend. So this is scatter, and not a bend. A bend would make them run in one direction.
 - **The thermometer.** One degree at 65 °C gives 101.8 in place of 103.6. One degree at all five gives 104.2. An error that all points share hardly turns the line. An error at one end does.
 
-**What the data rule out.** A strong bend. If you fit a curve in place of a line, the slope changes by $-4 \pm 7$ kJ/mol from 25 to 65 °C. So a change of 20 is out, and one of 5 could hide in these points.
+**What the data rule out.** A strong bend. If you fit a curve in place of a line, the slope changes by $-4 \pm 8$ kJ/mol from 25 to 65 °C. So a change of 20 is out, and one of 5 could hide in these points.
 
 **What they cannot tell.** If this is one step. A straight line does not say "one step". P2 shows for this reaction that it has several steps, with a fast balance in front (@mech:fas-n2o5). Its constants multiply, and by @law:war-composite the line stays straight.

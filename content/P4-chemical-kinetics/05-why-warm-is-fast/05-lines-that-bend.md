@@ -114,7 +114,7 @@ Now let the balance give out heat. Then $\Delta H^\circ$ is negative. If it is l
 ::: example ex:war-below-zero (Slower when warmer)
 For $\ce{2NO + O2 -> 2NO2}$ a group of experts recommends $k = 3.3 \times 10^{-39}\,\mathrm{e}^{530\ \mathrm{K}/T}\ \mathrm{cm^6\,s^{-1}}$ between 270 and 600 K [@atkinson2004, page 1573]. What is the slope, and what do ten degrees do?
 
-Compare with $\mathrm{e}^{-E_\mathrm{a}/(RT)}$. Here $-E_\mathrm{a}/R = 530$ K, so $E_\mathrm{a} = -4.4$ kJ/mol, with an uncertainty of 3.3. From 25 to 35 °C the constant falls to 0.94 of its value. From 270 to 600 K it falls to a third.
+Compare with $\mathrm{e}^{-E_\mathrm{a}/(RT)}$. Here $-E_\mathrm{a}/R = 530$ K, so $E_\mathrm{a} = -4.4$ kJ/mol, with an uncertainty of 3.3. From 25 to 35 °C the constant falls to 0.94 of its value. From 270 to 600 K it falls to a third. One of the studies on that page saw it rise again above 600 K, so this line bends too.
 :::
 
 ::: figure fig:war-below-zero {fig=p4-05-below-zero width=0.85}

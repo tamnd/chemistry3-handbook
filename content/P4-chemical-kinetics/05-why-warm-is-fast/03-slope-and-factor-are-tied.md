@@ -89,7 +89,7 @@ Does this show that the solid reacts like the gas? No. It says that five points 
 Measured constants divided by the line, with its band. At 0 °C stands the value for the solid, the open ring. The right edge shows what the same band would say for 100 °C.
 :::
 
-Outside the points the band gets wider, and @eq:war-band says by how much. It cannot tell you about the second danger: the line itself may stop being a line. The band is computed as if the law held everywhere. At 0 °C we are 25 degrees outside, and one value agrees. At 150 °C the same formula says 11 percent. Would you bet on it? There, other ways of reacting may take over, and no point between 25 and 65 °C can warn you. An uncertainty from a fit is a promise with a condition: *if the law goes on*.
+Outside the points the band gets wider, and @eq:war-band says by how much. It cannot tell you about the second danger: the line itself may stop being a line. The band is computed as if the law held everywhere. At 0 °C we are 25 degrees outside, and one value agrees. At 150 °C the same formula says 10 percent. Would you bet on it? There, other ways of reacting may take over, and no point between 25 and 65 °C can warn you. An uncertainty from a fit is a promise with a condition: *if the law goes on*.
 
 ::: check chk:slope-and-factor-are-tied
 1. Your points lie between 20 and 40 °C. At which temperature is your line most certain, about?

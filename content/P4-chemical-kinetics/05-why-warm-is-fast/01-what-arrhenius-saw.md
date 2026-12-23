@@ -18,7 +18,7 @@ You know this picture. What the paper asks next is not in P2, and it is the bett
 
 ## Too steep for the speed {#sec:war-too-steep}
 
-At 25 °C one degree more makes the sugar reaction 15 percent faster. For his eight sets Arrhenius speaks of about 10 to 15 percent per degree [@arrhenius1889]. What else changes so much when the water gets one degree warmer?
+At 25 °C one degree more makes the sugar reaction 15 percent faster. Arrhenius speaks of about 10 to 15 percent per degree for reactions near room temperature [@arrhenius1889]. The ester with lye in his own table has less, 6 to 7 percent. What else changes so much when the water gets one degree warmer?
 
 He goes through the list. The *speed* of molecules grows with $\sqrt{T}$, and so does the number of their meetings. That makes about $\tfrac16$ of a percent per degree. How thick the liquid is does change more, by about 2 percent per degree. Nothing comes near to 10 or 15.
 
