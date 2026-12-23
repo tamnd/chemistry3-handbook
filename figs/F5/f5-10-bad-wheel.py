@@ -23,6 +23,13 @@ def bad(c):
             path, back = rule(7, a, plus, 16)
             assert path == [7, 5, 15, 13] and back == 7
             for x, y in zip(path, [*path[1:], back], strict=True):
-                c.arrow(at(x, 0.38, y), at(y, 0.38, x), color=BAD, width=1.7)
+                if (x - y) % 16 == 2:                              # a bow, past the number between the two
+                    m = at((x + y) // 2, 0.95)
+                    p, q = at(x, 0.4, (x + y) // 2 + 8), at(y, 0.4, (x + y) // 2 + 8)
+                    bow = [tuple((1 - t) ** 2 * u + 2 * t * (1 - t) * v + t * t * w for u, v, w in zip(p, m, q, strict=True)) for t in (k / 20 for k in range(21))]
+                    c.polyline(bow[:17], color=BAD, width=1.7)
+                    c.arrow(bow[16], bow[20], color=BAD, width=1.7)
+                else:
+                    c.arrow(at(x, 0.38, y), at(y, 0.38, x), color=BAD, width=1.7)
         c.text((cx, 0.78), STRUT + words)
         c.text((cx, 0.3), STRUT + end, color=BAD, size=FINE)

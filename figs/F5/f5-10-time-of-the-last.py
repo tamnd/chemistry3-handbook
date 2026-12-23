@@ -29,4 +29,4 @@ def last(c):
     x, y = f(10 * math.log2(30), 0)
     c.arrow((x, y1 + 0.35), (x, f(0, bins[9])[1] + 0.05), color=LOST, width=1.6)
     c.segment((x, y0), (x, f(0, bins[9])[1]), color=LOST, width=1.0, dash="dashed")
-    says(c, x - 4.35, y1 + 0.3, "49 min: curve below one", color=LOST)
+    says(c, x - 3.6, y1 - 0.05, "49 min: curve below one", color=LOST)

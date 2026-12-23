@@ -1,4 +1,5 @@
-// The time of each copy that goes, in one cell, and of the last one in a thousand cells. The half-life is 10 minutes.
+// The time of each copy that goes, in one cell, and of the last one in a thousand
+// cells. The half-life is 10 minutes.
 //
 //	go run ./F5/cmd/10-last
 package main

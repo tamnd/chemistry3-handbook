@@ -15,11 +15,28 @@ We take a question whose answer we know, so that we can see how the method does.
 By hand it goes like this. The first two numbers of the seed 10 are 0.7850 and 0.0593. The point lies at 0.785 to the right and 0.059 upwards. Its distance from the corner is less than 1, because $0.785^2 + 0.059^2 = 0.62$. It counts. The next point has 0.1476 and 0.8311, and $0.148^2 + 0.831^2 = 0.71$. It counts too.
 
 ```go file=examples/F5/dice/dice.go region=inside
+// Inside throws points into a square with the side 1 and gives the share that lies
+// in the quarter circle.
+func Inside(points int, r *rand.Rand) float64 {
+    inside := 0
+    for i := 0; i < points; i++ {
+        x, y := r.Float64(), r.Float64()
+        if x*x+y*y < 1 {
+            inside++
+        }
+    }
+    return float64(inside) / float64(points)
+}
 ```
 
 The next program throws 100 points, then 400, then 1600, and so on. Each time it takes four times as many, and begins again with the seed 10. It prints the answer and the scatter `u`, whose formula comes in a moment.
 
 ```go file=examples/F5/cmd/10-pi/main.go region=pi
+    for points := 100; points <= 102400; points = points * 4 {
+        share := dice.Inside(points, dice.New(seed))
+        u := math.Sqrt(share * (1 - share) / float64(points))
+        fmt.Printf("%6d points: %.3f, scatter %.3f\n", points, 4*share, 4*u)
+    }
 ```
 
 ```text

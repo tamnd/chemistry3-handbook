@@ -1,4 +1,5 @@
-// The share of the upper of two levels, with a gap of one kT, and the shares of ten levels.
+// The share of the upper of two levels, with a gap of one kT, and the shares of ten
+// levels.
 //
 //	go run ./F5/cmd/10-levels
 package main

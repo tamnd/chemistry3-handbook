@@ -181,6 +181,10 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 
 ## All together
 
+::: hint exr:rnd-time-of-the-last
+(a) Cut the time into waits. How many copies are left during each of them? (d) The logarithm of a product is the sum of the logarithms, and $\ln 10 = 2.303$.
+:::
+
 ::: answer exr:rnd-time-of-the-last
 (a) See the solution. (b) $2.083/k$, or 3.0 half-lives. (c) $\ln(2n) - \ln n = \ln 2$. (d) After about 80 half-lives.
 :::
@@ -195,6 +199,10 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 (d) $\ln(6.0 \times 10^{23}) + 0.577 = 55.3$, and $55.3/\ln 2 = 80$ half-lives. A substance with a half-life of 10 minutes would be gone to the last molecule in about 13 hours.
 :::
 
+::: hint exr:rnd-a-rule-that-sticks
+(a) Put 15 into the rule and divide by 16. (b) What is left of $16x$ when you divide by 16? (c) Begin at 0 and write the row down until a number comes back.
+:::
+
 ::: answer exr:rnd-a-rule-that-sticks
 (a) $4 \times 15 + 3 = 63 = 3 \times 16 + 15$. (b) Two steps give $16x + 15$, and the rest is 15 for each $x$. (c) 1, 5, 9 and 13. All are one more than a multiple of 4.
 :::
@@ -203,6 +211,10 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 (b) $4(4x + 3) + 3 = 16x + 12 + 3 = 16x + 15$. The part $16x$ is whole rounds of the wheel and vanishes. What the start was is forgotten. A factor that has a common divisor with the size of the wheel always throws away something about the start.
 
 (c) With the factor 1 the wheel goes 0, 3, 6, 9, 12, 15, 2 and so on through all places. It is complete, and nobody would call it chance. So a full round is needed, and it is not enough. The four factors are 1, 5, 9 and 13. For a wheel with 16 places and an odd number to add, the factor must be one more than a multiple of 4.
+:::
+
+::: hint exr:rnd-forty-marked
+(b) The spread is $\sqrt{N \times 0.5 \times 0.5}$. (c) Ask how many of the molecules counted at hour 4 were already counted at hour 3. (d) Divide the spread by the count.
 :::
 
 ::: answer exr:rnd-forty-marked
@@ -219,6 +231,10 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 (d) After one half-life the spread is $0.5\sqrt N$ and the count is $0.5\,N$. The one divided by the other is $1/\sqrt N$, and it is 0.01 for $N = 10{,}000$.
 :::
 
+::: hint exr:rnd-three-levels
+(a) A refused move leaves the molecule where it is, and that place is counted once more. A down needs no second number. (c) Give level 0 the weight 1, level 1 the weight 0.368, and find the weight of level 2.
+:::
+
 ::: answer exr:rnd-three-levels
 (a) 1, 1, 0, 1, 2, 1, 1, 0. (b) 0.25, 0.625, 0.125. (c) 0.665, 0.245, 0.090.
 :::
@@ -229,6 +245,10 @@ The chance of each number of empty boxes, for 30 molecules in 30 boxes. In 86 of
 (b) Level 0 has two counts of eight, level 1 has five, and level 2 has one.
 
 (c) The three levels stand to one another as $1 : \mathrm{e}^{-1} : \mathrm{e}^{-2}$, or $1 : 0.368 : 0.135$. The sum is 1.503, and this gives 0.665, 0.245 and 0.090. Eight moves are few, and neighbours in a walk are alike. The coin also said "up" five times of eight. On level 0 a "down" is refused and counts for level 0 once more. In these eight moves that did not happen even once, and in a long walk it happens often.
+:::
+
+::: hint exr:rnd-refused-move
+(b) Write the start in front of the row. Then compare each number with the one before it, and strike it out if the two are the same. (c) Which places can follow each other when no refused move is left?
 :::
 
 ::: answer exr:rnd-refused-move

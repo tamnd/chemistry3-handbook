@@ -27,8 +27,8 @@ def always(c):
     two_levels(1.0, 2000, Dice(10), keep_all=True, record=bad)
     q = 1 / (1 + math.e)
     f.line([(0, q), (2000, q)], color="ink", width=0.9, dash="dashed")
-    for record, color, first in ((bad, BAD, 1), (good, CHOSEN, 2)):
-        f.line([p for p in share(record) if p[0] <= 60 or p[0] % 5 == 0][first:], color=color, width=1.6)
+    for record, color, first, all_to, step in ((bad, BAD, 3, 20, 2), (good, CHOSEN, 2, 60, 5)):
+        f.line([p for p in share(record) if p[0] <= all_to or p[0] % step == 0][first:], color=color, width=1.6)
     assert abs(share(good)[-1][1] - q) < 0.03 and share(bad)[-1][1] == 0.5
     says(c, 5.6, f(0, 0.55)[1], "every move is kept: 0.500, and wrong", color=BAD)
     says(c, 5.6, f(0, 0.35)[1], "with the rule", color=CHOSEN)

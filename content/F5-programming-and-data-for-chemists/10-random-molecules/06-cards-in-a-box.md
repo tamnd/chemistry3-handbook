@@ -76,7 +76,7 @@ Why 6.3 and not 5.76, the number of @ex:rnd-last-one? Because a card can go only
 
 For this lab you need a computer with Go. If you have none, read it with a pencil. All that you need stands in the text.
 
-::: lab lab:rnd-a-thousand-cells (A thousand cells) {kind=data}
+::: lab lab:rnd-a-thousand-cells (A thousand cells) {kind=activity materials=none}
 
 The programs are in `examples/F5/cmd/10-cells` and `examples/F5/cmd/10-last`. The seed stands in the first lines of each.
 

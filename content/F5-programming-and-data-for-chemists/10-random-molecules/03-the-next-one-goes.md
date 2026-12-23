@@ -59,6 +59,19 @@ Do the first three events by hand, with the first three numbers of the seed 10. 
 Three copies have gone in the first minute. Two of them went nearly together. That looks like a cause, and it is chance.
 
 ```go file=examples/F5/dice/dice.go region=decay
+// Decay gives the time at which each of n copies goes, in the order in which they
+// go. The rate constant k is for one copy, and the times are in the unit of 1/k.
+func Decay(n int, k float64, r *rand.Rand) []float64 {
+    times := []float64{}
+    t := 0.0
+    for n > 0 {
+        wait := -math.Log(1-r.Float64()) / (float64(n) * k)
+        t = t + wait
+        times = append(times, t)
+        n = n - 1
+    }
+    return times
+}
 ```
 
 The line with `wait` is step 3. The function gives back the times in their order, and there is one for each copy. It has no length of a step, so nobody can choose a bad one. Of what we said about $k\,\Delta t$ in @sec:rnd-chance-in-a-step, nothing is left to worry about.

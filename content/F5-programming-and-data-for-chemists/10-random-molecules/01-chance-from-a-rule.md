@@ -42,11 +42,26 @@ A **pseudorandom number** comes from a fixed rule and is made to behave like a n
 The rule fits into one line of Go. The sign `%` gives the rest of a division of whole numbers.
 
 ```go file=examples/F5/dice/dice.go region=next
+// Next gives the number that comes after last: multiply by a, add c, and keep the
+// rest of the division by m.
+func Next(last, a, c, m int) int {
+    return (a*last + c) % m
+}
 ```
 
 A short program goes round the wheel until it meets a number for the second time. The map `seen` remembers where it has been.
 
 ```go file=examples/F5/cmd/10-rule/main.go region=round
+func round(start, a, c, m int) {
+    seen := map[int]bool{}
+    number := start
+    for !seen[number] {
+        fmt.Print(number, " ")
+        seen[number] = true
+        number = dice.Next(number, a, c, m)
+    }
+    fmt.Println("and then", number, "again")
+}
 ```
 
 The whole program is in the folder `examples/F5/cmd/10-rule` of the repository of this book, and the functions of this chapter are in `examples/F5/dice`. Run it from the folder `examples`. The first line has our rule. In the second line the factor is 4 in place of 5.
@@ -88,6 +103,10 @@ The **seed** is the number that sets the place where a pseudorandom row begins. 
 :::
 
 ```go file=examples/F5/dice/dice.go region=seeded
+// New gives dice that begin at the seed.
+func New(seed uint64) *rand.Rand {
+    return rand.New(rand.NewPCG(seed, 0))
+}
 ```
 
 Here is one new word of the language. The type `*rand.Rand` stands for a set of dice, and the star says that all functions that get it throw the *same* dice, so that no number is used twice. We call it `r` and hand it on to each function that needs chance:
@@ -100,6 +119,14 @@ fmt.Println(r.Float64())
 Each call of `r.Float64()` gives the next number, from 0 up to but not including 1. In all programs of this chapter the seed is 10. That is because this is Chapter 10, and we did not look for a nicer one. The next program prints six numbers for three seeds, and the first two seeds are equal.
 
 ```go file=examples/F5/cmd/10-seed/main.go region=seeds
+    for _, seed := range []uint64{10, 10, 11} {
+        r := dice.New(seed)
+        fmt.Print("seed ", seed, ":")
+        for i := 0; i < 6; i++ {
+            fmt.Printf(" %.4f", r.Float64())
+        }
+        fmt.Println()
+    }
 ```
 
 ```text
@@ -115,7 +142,7 @@ Thirty copies of a molecule, followed for an hour with three sets of dice. Two s
 
 This is a gift, and not a fault. If your program shows something odd at the 300th molecule, you can go back and look at the 300th molecule again. And if you write the seed beside your result, any person can get your result to the last digit. So a program of this book prints its seed first. The makers of Go give the same advice for tests that use chance: print the seed, so that a test that failed can be run again [@goblogrand2024].
 
-There is one use for which these dice are wrong. Who sees some of the numbers can work out the next ones. For passwords and keys a computer needs other dice, and the library says so [@gorand2026].
+There is one use for which these dice are wrong. Whoever sees some of the numbers can work out the next ones. For passwords and keys a computer needs other dice, and the library says so [@gorand2026].
 
 ## Which row is made up? {#sec:rnd-three-rows}
 

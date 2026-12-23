@@ -29,6 +29,22 @@ The smooth law says $8 \times 0.75 = 6$ after the first step and 4.5 after the s
 :::
 
 ```go file=examples/F5/dice/dice.go region=steps
+// Steps follows n copies. In each step every copy that is left goes with the given
+// chance. It gives the copies that are left at the start and after each step.
+func Steps(n, steps int, chance float64, r *rand.Rand) []int {
+    left := []int{n}
+    for i := 0; i < steps; i++ {
+        gone := 0
+        for j := 0; j < n; j++ {
+            if r.Float64() < chance {
+                gone++
+            }
+        }
+        n = n - gone
+        left = append(left, n)
+    }
+    return left
+}
 ```
 
 The outer round is the steps, and the inner round is the copies. The box `gone` counts those that go, and only when all have drawn a number is the count taken away from `n`. So a copy that goes in this step still draws in this step, and never after it.
@@ -68,6 +84,13 @@ The rule of thumb: the half-life comes out too short by a share of about half of
 For one minute the true chance is $1 - \mathrm{e}^{-0.0693} = 0.0670$. The next program follows one cell for an hour and prints a line every ten minutes, with the smooth law beside it.
 
 ```go file=examples/F5/cmd/10-minutes/main.go region=minutes
+    k := math.Ln2 / 10           // per minute
+    chance := 1 - math.Exp(-k*1) // for a step of 1 minute
+    left := dice.Steps(30, 60, chance, dice.New(seed))
+    for t := 0; t <= 60; t = t + 10 {
+        curve := 30 * math.Exp(-k*float64(t))
+        fmt.Printf("%2d min: %2d left, curve %4.1f\n", t, left[t], curve)
+    }
 ```
 
 ```text
@@ -99,6 +122,15 @@ Go back to the wheel with 16 places. In one round each number comes exactly once
 One cell proves nothing. But a computer can fill a thousand cells before you have turned the page. A method that draws many random cases and takes an answer from their mean and their spread is called a **Monte Carlo method**, after a town with a famous casino.
 
 ```go file=examples/F5/cmd/10-cells/main.go region=thousand
+    r := dice.New(seed)
+    cellsWith := make([]int, copies+1)
+    counts := []float64{}
+    for i := 0; i < cells; i++ {
+        left := dice.Steps(copies, 1, 0.5, r)[1]
+        cellsWith[left]++
+        counts = append(counts, float64(left))
+    }
+    mean, spread := dice.MeanSpread(counts)
 ```
 
 The step is now one whole half-life, so the chance is 0.5. The function `Steps` gives the copies at the start and after the step, and `[1]` takes the second of them. The output has a line for each count that came. We print it with the ends left out.

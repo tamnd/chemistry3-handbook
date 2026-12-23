@@ -1,4 +1,5 @@
-// One cell with 30 copies, in steps of one minute, beside the smooth curve. The half-life is 10 minutes.
+// One cell with 30 copies, in steps of one minute, beside the smooth curve. The
+// half-life is 10 minutes.
 //
 //	go run ./F5/cmd/10-minutes
 package main

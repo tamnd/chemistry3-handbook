@@ -1,5 +1,5 @@
-// Package dice lets single molecules act by chance. Every function that throws dice takes them as r, so that the same seed gives
-// the same story again.
+// Package dice lets single molecules act by chance. Every function that throws dice
+// takes them as r, so that the same seed gives the same story again.
 package dice
 
 import (
@@ -10,7 +10,8 @@ import (
 
 // region next
 
-// Next gives the number that comes after last: multiply by a, add c, and keep the rest of the division by m.
+// Next gives the number that comes after last: multiply by a, add c, and keep the
+// rest of the division by m.
 func Next(last, a, c, m int) int {
 	return (a*last + c) % m
 }
@@ -28,8 +29,8 @@ func New(seed uint64) *rand.Rand {
 
 // region steps
 
-// Steps follows n copies. In each step every copy that is left goes with the given chance.
-// It gives the copies that are left at the start and after each step.
+// Steps follows n copies. In each step every copy that is left goes with the given
+// chance. It gives the copies that are left at the start and after each step.
 func Steps(n, steps int, chance float64, r *rand.Rand) []int {
 	left := []int{n}
 	for i := 0; i < steps; i++ {
@@ -49,8 +50,8 @@ func Steps(n, steps int, chance float64, r *rand.Rand) []int {
 
 // region decay
 
-// Decay gives the time at which each of n copies goes, in the order in which they go.
-// The rate constant k is for one copy, and the times are in the unit of 1/k.
+// Decay gives the time at which each of n copies goes, in the order in which they
+// go. The rate constant k is for one copy, and the times are in the unit of 1/k.
 func Decay(n int, k float64, r *rand.Rand) []float64 {
 	times := []float64{}
 	t := 0.0
@@ -78,7 +79,8 @@ func Check(n int, k float64) error {
 
 // region inside
 
-// Inside throws points into a square with the side 1 and gives the share that lies in the quarter circle.
+// Inside throws points into a square with the side 1 and gives the share that lies
+// in the quarter circle.
 func Inside(points int, r *rand.Rand) float64 {
 	inside := 0
 	for i := 0; i < points; i++ {
@@ -95,7 +97,8 @@ func Inside(points int, r *rand.Rand) float64 {
 // region levels
 
 // Levels lets one molecule move between two levels, with the rule of Metropolis.
-// The gap is the energy between them, divided by kT. It gives the share of the moves after which the molecule is on the upper level.
+// The gap is the energy between them, divided by kT. It gives the share of the
+// moves after which the molecule is on the upper level.
 func Levels(gap float64, moves int, r *rand.Rand) float64 {
 	level, up := 0, 0
 	for i := 0; i < moves; i++ {
@@ -111,8 +114,9 @@ func Levels(gap float64, moves int, r *rand.Rand) float64 {
 
 // endregion
 
-// Ladder does the same on a ladder of n levels, each one gap above the last. A die says whether the molecule tries to go up or
-// down. A step off the ladder is refused. It gives the share of each level.
+// Ladder does the same on a ladder of n levels, each one gap above the last. A die
+// says whether the molecule tries to go up or down. A step off the ladder is
+// refused. It gives the share of each level.
 func Ladder(n int, gap float64, moves int, r *rand.Rand) []float64 {
 	level, seen := 0, make([]float64, n)
 	for i := 0; i < moves; i++ {
@@ -134,7 +138,8 @@ func Ladder(n int, gap float64, moves int, r *rand.Rand) []float64 {
 	return seen
 }
 
-// MeanSpread gives the mean of the numbers and their standard deviation. It needs at least two numbers.
+// MeanSpread gives the mean of the numbers and their standard deviation. It needs
+// at least two numbers.
 func MeanSpread(numbers []float64) (mean, spread float64) {
 	for _, x := range numbers {
 		mean = mean + x

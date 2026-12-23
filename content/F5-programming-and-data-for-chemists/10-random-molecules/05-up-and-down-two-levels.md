@@ -50,11 +50,29 @@ The first twenty moves as a line in time. A refused move makes the line go strai
 :::
 
 ```go file=examples/F5/dice/dice.go region=levels
+// Levels lets one molecule move between two levels, with the rule of Metropolis.
+// The gap is the energy between them, divided by kT. It gives the share of the
+// moves after which the molecule is on the upper level.
+func Levels(gap float64, moves int, r *rand.Rand) float64 {
+    level, up := 0, 0
+    for i := 0; i < moves; i++ {
+        next := 1 - level
+        climb := float64(next-level) * gap
+        if climb <= 0 || r.Float64() < math.Exp(-climb) {
+            level = next
+        }
+        up = up + level
+    }
+    return float64(up) / float64(moves)
+}
 ```
 
 The levels are called 0 and 1, so `1 - level` is always the other one. The sign `||` means "or": the program looks at the dice only when the move goes up. The line `up = up + level` comes after the choice and stands outside of it. This is the place where a refused move is counted.
 
 ```go file=examples/F5/cmd/10-levels/main.go region=share
+    for moves := 100; moves <= 1000000; moves = moves * 10 {
+        fmt.Printf("%7d moves: %.4f\n", moves, dice.Levels(1, moves, dice.New(seed)))
+    }
 ```
 
 ```text
