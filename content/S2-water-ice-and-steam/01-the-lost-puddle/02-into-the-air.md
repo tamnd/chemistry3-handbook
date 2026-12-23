@@ -31,7 +31,7 @@ Hair, a floor, a leaf, a towel.
 Point to a wet thing. Say: the water evaporates.
 
 ::: note {for=parents}
-Ask: Where is the water now? Do not say: It is gone. The arrows are only a sign, so say that nobody can see this water. In Chapter 6 it comes back out of the air as drops.
+Ask: Where is the water now? Do not say: It is gone. The arrows are only a sign, so say that nobody can see this water. This wet floor is a story. At home wipe it up at once, because a wet floor is slippery. In Chapter 6 the water comes back out of the air as drops.
 :::
 
 ::: check chk:into-the-air

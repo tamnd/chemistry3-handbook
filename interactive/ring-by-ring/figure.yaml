@@ -1,4 +1,4 @@
-# S2, chapter 1. The child looks at the puddle five times, two hours apart. Mai draws a line of chalk at each look. The still picture is
+# S2, chapter 1. The child looks at the puddle five times, two hours apart. Sam draws a line of chalk at each look. The still picture is
 # figs/S2/s2-01-ring-by-ring.py, at the fourth look.
 inputs:
   - key: look
@@ -13,17 +13,17 @@ readout:
     digits: 0
 say:
   one:
-    en: "It is nine o'clock. Mai draws a line round the puddle. How large will it be at eleven? Guess, then move on."
-    vi: "Bây giờ là chín giờ. Mai vẽ một vòng quanh vũng nước. Lúc mười một giờ nó sẽ to bằng nào? Hãy đoán, rồi đi tiếp."
+    en: "It is nine o'clock. Sam draws a line round the puddle. How large will it be at eleven? Guess, then move on."
+    vi: "Bây giờ là chín giờ. Sam vẽ một vòng quanh vũng nước. Lúc mười một giờ nó sẽ to bằng nào? Hãy đoán, rồi đi tiếp."
   two:
-    en: "It is eleven o'clock. The puddle is smaller than line 1. Mai draws line 2."
-    vi: "Mười một giờ. Vũng nước nhỏ hơn vòng số 1. Mai vẽ vòng số 2."
+    en: "It is eleven o'clock. The puddle is smaller than line 1. Sam draws line 2."
+    vi: "Mười một giờ. Vũng nước nhỏ hơn vòng số 1. Sam vẽ vòng số 2."
   three:
-    en: "It is one o'clock. The puddle is smaller than line 2. Mai draws line 3."
-    vi: "Một giờ chiều. Vũng nước nhỏ hơn vòng số 2. Mai vẽ vòng số 3."
+    en: "It is one o'clock. The puddle is smaller than line 2. Sam draws line 3."
+    vi: "Một giờ chiều. Vũng nước nhỏ hơn vòng số 2. Sam vẽ vòng số 3."
   four:
-    en: "It is three o'clock. Only a little water is left. Mai draws line 4."
-    vi: "Ba giờ chiều. Chỉ còn một ít nước. Mai vẽ vòng số 4."
+    en: "It is three o'clock. Only a little water is left. Sam draws line 4."
+    vi: "Ba giờ chiều. Chỉ còn một ít nước. Sam vẽ vòng số 4."
   five:
     en: "It is five o'clock. The puddle is dry. Its water is in the air now. The four lines are still there."
     vi: "Năm giờ chiều. Vũng nước đã khô. Bây giờ nước ở trong không khí. Bốn vòng phấn vẫn còn."

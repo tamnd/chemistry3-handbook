@@ -8,8 +8,8 @@ COLOURS = "real"
 
 
 @figure("s2-01-heap-and-sheet", size=(FULL, 2.8), kind="drawing",
-        alt="Two pictures. On the left Sam stands behind a table with a small clear cup. The water stands deep in it. On the right Mai has a wide white "
-            "plate. The same water lies on it as a thin wide pool. An empty spoon lies beside the cup and beside the plate.")
+        alt="Two pictures. On the left Sam stands behind a table with a small cup of clear plastic. The water stands deep in it. On the right Mai has a "
+            "wide white plate. The same water lies on it as a thin wide pool. An empty spoon lies beside the cup and beside the plate.")
 def heap_and_sheet(c):
     page(c, FULL, 2.8)
     def behind(k, b):
@@ -25,11 +25,11 @@ def heap_and_sheet(c):
     a = Art(c, (b1[0] + 3.25, b1[1] + 0.75))
     cup = [(-0.42, 0.05), (0.42, 0.05), (0.56, 1.45), (-0.56, 1.45)]
     a.shape(oval((0, 0.1), 0.6, 0.12), "#C9B08A", None, opacity=0.6)
-    a.shape(cup, "#EDF6FA", None)
+    a.shape(cup, "#FCF3CE", None)
     a.shape([(-0.42, 0.05), (0.42, 0.05), (0.505, 0.9), (-0.505, 0.9)], WATER, None)
     a.shape(oval((0, 0.9), 0.505, 0.1), "#A9DBF2", WATER_EDGE, 1.0)
-    a.shape(cup, "none", "#46505C", 1.4)
-    a.shape(oval((0, 1.45), 0.56, 0.11), "none", "#46505C", 1.4)
+    a.shape(cup, "none", "#8A6A1E", 1.6)
+    a.shape(oval((0, 1.45), 0.56, 0.11), "none", "#8A6A1E", 1.6)
     a = Art(c, (b2[0] + 2.55, b2[1] + 1.45), 0.92)
     a.shape(oval((0, -0.1), 2.35, 0.95), "#C9B08A", None, opacity=0.6)
     a.shape(oval((0, 0), 2.3, 0.92), "#FFFFFF", "#5B6472", 1.5)

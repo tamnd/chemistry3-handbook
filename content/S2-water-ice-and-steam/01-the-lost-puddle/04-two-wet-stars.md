@@ -14,7 +14,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
 - **Stay:** you are in arm's reach from the first step to the last. No child under six is in the room.
-- **The water:** take cold water from the tap, and only two tablespoons. Nobody drinks from the cup or the tray, because the things on the table are not clean.
+- **The water:** take cold water from the tap, only two tablespoons for the cup and one fresh teaspoon for the last step. Nobody drinks from the cup or the tray, because the things on the table are not clean.
 - **The floor:** wipe up each drop on the floor at once, because a wet floor is slippery.
 - **The bowl:** take a hard bowl of clear plastic, a little larger than the star, and no glass, because glass can break. You set it down and lift it. It goes over the star and never over a face, because it can stop the breath.
 - **Between two looks:** pour the water of the cup away when both stars are painted. Push the tray with the bowl to the back of the table, where the child cannot reach it, or stay beside it.
@@ -44,7 +44,7 @@ The cup, the first star, the second star.
 Cover one, wait, look again.
 :::
 
-7. The grown-up pours one teaspoon of water on the tray. You draw this puddle on your sheet. Look at it the next day.
+7. The grown-up takes one teaspoon of fresh water from the tap. It goes into a free corner, far from the star under the bowl. You draw this puddle on your sheet. Look at it the next day.
 
 ::: figure fig:pud-lab-star-chart {fig=s2-01-lab-star-chart width=1}
 Copy this on your sheet. Draw each star as you see it.

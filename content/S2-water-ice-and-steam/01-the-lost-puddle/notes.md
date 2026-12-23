@@ -3,7 +3,7 @@ title: For the adult
 ---
 
 ::: note {for=parents}
-**What the chapter is for.** The child meets a thing that nobody can see. Water leaves without a sound and does not come back at once. So it is a fair thought that it is not there any more. The chapter does not ask your child to believe the word. It asks for one look after the other: the paws, the crack, the tray, the lines of chalk.
+**What the chapter is for.** The child meets a thing that nobody can see. Water leaves without a sound and does not come back at once. So it is a fair thought that it does not exist any more. The chapter does not ask your child to believe the word. It asks for one look after the other: the paws, the crack, the tray, the lines of chalk.
 
 **The word.** Water evaporates from its surface at any warmth, also in a cool room and at night. It does not have to boil. When the water becomes a gas, nobody can see it. The white cloud over a cup of tea is something else: tiny drops of water [@wikipediaevaporation2026]. That is the subject of Chapter 5, so here one sentence is enough: you cannot see it in the air.
 

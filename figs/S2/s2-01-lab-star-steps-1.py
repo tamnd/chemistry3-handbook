@@ -1,5 +1,7 @@
 """S2, Chapter 1, fig:pud-lab-star-steps-1. Steps 1 to 3 of the lab: the tray and the cup, the first star, the second star."""
 
+import math
+
 from _s2 import _s1, INK, PEOPLE, WATER, Art, oval, page, person, star, strip, tray, tube
 
 from chb.figlib import FULL, figure
@@ -14,7 +16,7 @@ def lab_star_steps_1(c):
     page(c, FULL, 3.1)
     def behind(k, b):
         who = ("grandfather", "mai", "mai")[k]
-        hold.append(person(c, who, (b[0] + 2.1, b[1] + (1.05 if k == 0 else 1.6)), 0.64, left=None, right=None, look=(0, -1.0), legs=False))
+        hold.append(person(c, who, (b[0] + 2.1, b[1] + (1.05 if k == 0 else 1.45)), 0.64, left=None, right=None, look=(0, -1.0), legs=False))
 
 
     def cup(p):
@@ -26,6 +28,9 @@ def lab_star_steps_1(c):
     def arm(k, who, side, p, finger=None):
         a = hold[k]
         q = ((p[0] - a.at[0]) / a.s, (p[1] - a.at[1]) / a.s)
+        d = math.hypot(q[0] - 0.72 * side, q[1] - 3.62)
+        if d > 2.3:                                             # as far as the arm can reach
+            q = (0.72 * side + (q[0] - 0.72 * side) * 2.3 / d, 3.62 + (q[1] - 3.62) * 2.3 / d)
         if finger:
             f = ((finger[0] - a.at[0]) / a.s, (finger[1] - a.at[1]) / a.s)
             a.shape(tube([q, f], 0.27, 0.22), PEOPLE[who]["skin"], INK, 1.1)

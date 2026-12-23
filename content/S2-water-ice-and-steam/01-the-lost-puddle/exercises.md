@@ -52,7 +52,7 @@ Two equal puddles lie on the road of a toy town. One is in the Sun. One is in th
 :::
 
 ::: exercise exr:pud-lid {level=1 kind=context}
-Two equal bowls of water stand in a room for a week. One has a lid. Which bowl has more water after the week?
+Two equal bowls with the same water stand in a room for a week. One has a lid. Which bowl has more water after the week?
 :::
 
 ::: exercise exr:pud-spy-game {level=1 kind=context}

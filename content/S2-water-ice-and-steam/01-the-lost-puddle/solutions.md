@@ -95,7 +95,7 @@ For example: a wet glove, spread out in a warm room. A wet tent, outside in the 
 :::
 
 ::: solution exr:pud-place-game
-Good places are warm, or windy, or give much room to spread it out.
+Good places are warm, or windy, or give much room to spread it out. A lamp, a heater or a stove is no good place, because cloth can burn.
 :::
 
 ::: answer exr:pud-teddy-floor
@@ -111,7 +111,7 @@ The corner is dry last.
 :::
 
 ::: solution exr:pud-film-and-corner
-The deep water has much water and only a small top. It evaporates from the top, so it takes longer.
+There is much water in the corner, and it has only a small top. Water evaporates from the top, so this takes longer.
 :::
 
 ::: answer exr:pud-at-night

@@ -29,7 +29,6 @@ def sock_in_three_places(c):
     x, y = two[0], two[1]
     floor(c, two, 1.0)
     thing(Art(c, (x + 3.05, y + 3.5), 0.72), "window", "glass")
-    thing(Art(c, (x + 3.1, y + 0.6), 0.85), "chair", "wood")
     a.shape(box(x + 0.75, y + 5.3, x + 1.75, y + 5.6, 0.05), "#DDAE74", "#7A4B22", 1.2)
     a.dot((x + 1.25, y + 5.28), 0.09, INK)
     sock(Art(c, (x + 1.25, y + 5.1), 1.25), drops=2)

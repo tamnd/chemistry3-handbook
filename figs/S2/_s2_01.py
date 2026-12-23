@@ -82,7 +82,7 @@ def leaf(a, wet):
             a.shape(oval(p, 0.15, 0.13), "#A9DBF2", WATER_EDGE, 1.2)
 
 
-def cloths(a, kind, wet=True):
+def cloths(a, kind, wet=True, rail=True):
     """A yellow towel: "fold" on a table, "heap" on a table, or "open" on a rail. About 2 units wide."""
     fill, line, mark = "#F6D465", "#8A6A1E", "#E8A317"
     if kind == "fold":
@@ -97,7 +97,8 @@ def cloths(a, kind, wet=True):
         a.shape(box(-0.85, 0.35, 0.85, 2.2, 0.04), fill, line, 1.4)
         for y in (0.6, 0.72):
             a.stroke([(-0.85, y), (0.85, y)], mark, 2.0, soft=False)
-        a.stroke([(-1.15, 2.2), (1.15, 2.2)], INK, 3.0, soft=False)
+        if rail:
+            a.stroke([(-1.15, 2.2), (1.15, 2.2)], INK, 3.0, soft=False)
         for x in np.arange(-0.75, 0.8, 0.25):
             a.stroke([(x, 0.35), (x, 0.18)], line, 1.1, soft=False)
     if wet:

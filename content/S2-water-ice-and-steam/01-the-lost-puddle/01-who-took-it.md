@@ -25,7 +25,7 @@ And the tray? The next day the tray is dry too. The table under it was dry all t
 No dog came. No water went through the tray. So something else took this water.
 
 ::: note {for=parents}
-Ask: How could we find out? Do not say: The Sun drank it. A part of a puddle on earth does go into the ground. Your child is right to say so. The tray shows that this is not the whole story.
+Ask: How could we find out? Do not say: The Sun drank it. A part of a puddle on earth does go into the ground. Your child is right to say so. The tray shows that this is not the whole story. People do not drink from a puddle, so say it when your child asks about the dog.
 :::
 
 ::: check chk:who-took-it
