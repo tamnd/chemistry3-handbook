@@ -1,7 +1,7 @@
 ---
 title: Một công thức nấu ăn tính bằng mol
 source: content/P1-general-chemistry-the-structure-of-matter/03-who-runs-out-first/01-a-recipe-in-moles.md
-source_hash: e9a18def
+source_hash: 80ea869d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
