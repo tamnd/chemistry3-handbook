@@ -1,0 +1,7 @@
+id: anilinium
+name: anilinium ion
+formula: C6H8N
+charge: 1
+smiles: "[NH3+]c1ccccc1"
+pairs: [0, 0, 0, 0, 0, 0, 0]
+layout: {by: hand, xy: [[0, 2], [0.0, 1.0], [0.866, 0.5], [0.866, -0.5], [0.0, -1.0], [-0.866, -0.5], [-0.866, 0.5]]}

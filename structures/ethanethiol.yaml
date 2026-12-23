@@ -1,0 +1,7 @@
+id: ethanethiol
+name: ethanethiol
+formula: C2H6S
+charge: 0
+smiles: "CCS"
+pairs: [0, 0, 2]
+layout: {by: hand, xy: [[-0.866, -0.5], [0, 0], [0.866, -0.5]]}

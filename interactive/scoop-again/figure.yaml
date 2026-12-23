@@ -1,0 +1,36 @@
+# A1, chapter 1. Two hundred scoops from a bag in which 20 of 100 beans are dark. Simulated with a fixed small random rule.
+# The still picture is figs/A1/a1-01-scoop-again.py.
+inputs:
+  - key: n
+    label: {en: "Beans in a scoop", vi: "Số hạt đậu trong một gáo"}
+    min: 10
+    max: 500
+    step: 10
+    start: 20
+readout:
+  - key: rule
+    label: {en: "Scatter by the rule", vi: "Độ tản theo công thức"}
+    unit: "%"
+    digits: 1
+  - key: seen
+    label: {en: "Scatter of these 200 scoops (simulated)", vi: "Độ tản của 200 gáo này (mô phỏng)"}
+    unit: "%"
+    digits: 1
+say:
+  wide:
+    en: "A small scoop: one dark bean more moves the result by several percent. The cloud is wide."
+    vi: "Gáo nhỏ: thêm một hạt đậu sẫm là kết quả đổi vài phần trăm. Đám điểm rất rộng."
+  middle:
+    en: "The cloud is narrower. For a cloud half as wide, you need four times as many beans."
+    vi: "Đám điểm hẹp hơn. Muốn đám điểm hẹp đi một nửa, cần số hạt đậu gấp bốn lần."
+  narrow:
+    en: "A large scoop: most of the results lie close to the 20 percent of the bag."
+    vi: "Gáo lớn: phần lớn kết quả nằm gần 20 phần trăm của túi."
+# By hand: the rule is 100 sqrt(0.2 x 0.8/n). For 100 beans sqrt(0.0016) = 0.04, so 4 percent; for 400 beans 2 percent; for 25 it would be 8.
+checks:
+  - in: {n: 10}
+    out: {rule: 12.649110640673518, say: wide}
+  - in: {n: 100}
+    out: {rule: 4, say: middle}
+  - in: {n: 400}
+    out: {rule: 2, say: narrow}

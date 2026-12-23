@@ -8,9 +8,9 @@ from chb.figlib import FULL, figure
 STATES = [("empty and dry", "white", r"m_0"), ("full of tap water", TAP, r"m_1"), ("full of salt water", WATER, r"m_2")]
 
 
-@figure("f3-11-lab-way-three", size=(FULL, 2.75), kind="apparatus",
+@figure("f3-11-lab-way-three", size=(FULL, 3.05), kind="apparatus",
         alt="The same small bottle on a kitchen scale three times: empty, full to the brim with tap water, and full to the brim with salt water. It has the label salt "
-            "water, do not drink. Below stands the density: the mass of the salt water, m2 minus m0, divided by the mass of the tap water, m1 minus m0, times 0.998 grams per millilitre.")
+            "water, do not drink. Above stands: everybody wears safety glasses. Below stands the density: the mass of the salt water, m2 minus m0, divided by the mass of the tap water, m1 minus m0, times 0.998 grams per millilitre.")
 def way_three(c):
     for k, (words, fill, mass) in enumerate(STATES):
         x = 2.1 + 4.4 * k
@@ -21,5 +21,6 @@ def way_three(c):
         c.text((x, 4.0), words, pos="center", color=(("ink", KNOWN, IN)[k]))
         if k:
             c.arrow((x - 2.75, 1.8), (x - 1.6, 1.8), color="muted", width=1.0)
+    c.text((6.5, 4.65), "everybody wears safety glasses", pos="center", color="muted")
     c.label((6.5, -1.15), r"\text{density} = \frac{m_2 - m_0}{m_1 - m_0} \times 0.998\ \mathrm{g/mL}", pos="center")
-    c.view(0, 13.2, -1.75, 4.25)
+    c.view(0, 13.2, -1.75, 4.95)

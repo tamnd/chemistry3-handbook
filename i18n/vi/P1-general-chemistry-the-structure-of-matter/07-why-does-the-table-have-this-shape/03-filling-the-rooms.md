@@ -86,7 +86,7 @@ Carbon có hai electron trong 2p, mà 2p có ba phòng. Hai electron ở chung m
 Bên trái: chỗ nằm của các electron trong carbon, nitơ và oxygen. Bên phải: ba trạng thái của nguyên tử carbon có hai electron trong 2p [@kramida2024]. Các ô của hai trạng thái phía trên chỉ là hình vẽ thô, vì các ô không thể cho thấy hết những gì lí thuyết nói về chúng.
 :::
 
-Ở trạng thái thấp nhất, hai electron nằm trong hai phòng khác nhau, và spin của chúng chỉ cùng một chiều. Nếu spin ngược chiều, nguyên tử có năng lượng cao hơn 1,26 eV, và còn một trạng thái nữa ở phía trên 2,68 eV. Để dễ hình dung, con số sau xấp xỉ năng lượng của một photon ánh sáng xanh lam. Vậy sự khác nhau không hề nhỏ.
+Ở trạng thái thấp nhất, hai electron nằm trong hai phòng khác nhau, và spin của chúng hướng cùng một chiều. Nếu spin ngược chiều, nguyên tử có năng lượng cao hơn 1,26 eV, và còn một trạng thái nữa ở phía trên 2,68 eV. Để dễ hình dung, con số sau xấp xỉ năng lượng của một photon ánh sáng xanh lam. Vậy sự khác nhau không hề nhỏ.
 
 ::: model mod:per-one-each (Quy tắc Hund) {lean="none: một quy tắc tìm ra trong các phổ, không phải một định lí"}
 Khi một phân lớp có nhiều hơn một orbital, trạng thái cơ bản có nhiều electron với spin song song nhất có thể. Mỗi orbital nhận một electron trước khi có orbital nào nhận electron thứ hai.
