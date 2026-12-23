@@ -1,0 +1,12 @@
+key: reusch2023e2
+type: web
+authors: [William Reusch]
+title: "E2 Elimination Reactions"
+publisher: "LibreTexts, Supplemental Modules (Organic Chemistry)"
+year: 2023
+url: "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Alkyl_Halides/Reactivity_of_Alkyl_Halides/Alkyl_Halide_Reactions/Substitution_and_Elimination_Reactions_of_Alkyl_Halides/E2_Elimination_Reactions"
+accessed: 2026-12-23
+open: true
+note: "Last changed on 23 January 2023, licence CC BY-NC-SA 4.0. 2-Bromobutane gives the E and the Z alkene as 6 to 1. 2-Bromo-2,3-dimethylbutane and tert-butoxide give the outer and the inner alkene as 4 to 1. Methoxide against methanethiolate as base and as nucleophile."
+uses:
+  O1/09: The two ratios, and the pair of methoxide and methanethiolate.

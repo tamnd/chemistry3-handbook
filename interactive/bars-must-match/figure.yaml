@@ -1,0 +1,59 @@
+# A1, chapter 4. The two sums of the balance of charge for 0.050 mol/L of an acid. The reader sets the sodium and moves the
+# pH until they are equal. An arrow on a bar means that it goes past the scale. The still picture is
+# figs/A1/a1-04-bars-must-match.py.
+inputs:
+  - key: acid
+    label: {en: "Acid: 1 citric, 2 phosphoric, 3 tartaric, 4 ethanoic", vi: "Axit: 1 citric, 2 phosphoric, 3 tartaric, 4 ethanoic"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: na
+    label: {en: "Sodium, mmol/L", vi: "Natri, mmol/L"}
+    min: 0
+    max: 150
+    step: 5
+    start: 20
+  - key: ph
+    label: {en: "Your guess of the pH", vi: "pH bạn đoán"}
+    min: 1
+    max: 13
+    step: 0.01
+    start: 4
+readout:
+  - key: plus
+    label: {en: "Plus charge", vi: "Điện tích dương"}
+    unit: "mmol/L"
+    digits: 2
+  - key: minus
+    label: {en: "Minus charge", vi: "Điện tích âm"}
+    unit: "mmol/L"
+    digits: 2
+  - key: z
+    label: {en: "Mean charge given up", vi: "Điện tích trung bình đã cho đi"}
+    unit: ""
+    digits: 3
+say:
+  raise:
+    en: "Too little minus. The pH of this glass is higher than your guess."
+    vi: "Quá ít điện tích âm. pH của cốc này cao hơn mức bạn đoán."
+  lower:
+    en: "Too much minus. The pH of this glass is lower than your guess."
+    vi: "Quá nhiều điện tích âm. pH của cốc này thấp hơn mức bạn đoán."
+  near:
+    en: "Close, but not equal yet. Compare the two numbers and move in small steps."
+    vi: "Gần rồi, nhưng chưa bằng nhau. Hãy so sánh hai con số và dịch từng bước nhỏ."
+  closed:
+    en: "The account closes. This is the pH of the glass, to two decimals."
+    vi: "Sổ đã khớp. Đây là pH của cốc, đến hai chữ số thập phân."
+# By hand, 20 mmol/L of sodium with citric acid at pH 2.97: h is 1.0715 mmol/L, the terms are 1, 0.69502, 0.011246 and
+# 0.0000042, the mean charge is 0.71753 / 1.70627 = 0.42053, and 50 times this is 21.026.
+checks:
+  - in: {acid: 1, na: 20, ph: 2.97}
+    out: {plus: 21.071519305237608, minus: 21.026189890146423, z: 0.4205237976162776, say: closed}
+  - in: {acid: 1, na: 0, ph: 2.24}
+    out: {say: closed}
+  - in: {acid: 1, na: 100, ph: 5}
+    out: {say: raise}
+  - in: {acid: 4, na: 0, ph: 7}
+    out: {say: lower}
