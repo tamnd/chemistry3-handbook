@@ -25,7 +25,7 @@ All three molecules have the same first step. The first has two states, the seco
 
 1. Before you begin, write down a guess. When $kT$ is three steps, how many states are open on each of the three ladders?
 2. Lay the first sheet upright. Draw a line across it near the lower edge. Mark five places on it for the five temperatures: $kT$ = 0.5, 1, 1.5, 2 and 3 steps.
-3. Build a pile over each place. The first bar is always 5.0 cm. Put the next bars of @tbl:prt-lab-bars on top of it, and make a short mark at the end of each bar. @fig:prt-lab-sheet shows how it looks.
+3. Build a pile over each place. The first bar is always 5.0 cm. Put the next bars on top of it, with the lengths from the table after the last step. Make a short mark at the end of each bar. @fig:prt-lab-sheet shows how it looks.
 4. Measure each pile three times: up to the second mark, up to the third, and up to the last one. To the last one add the rest of the table, for the steps that are too short to draw. Write the fifteen lengths into a table on the second sheet.
 5. Divide each length by 5.0 cm. These are the fifteen sums $q$.
 6. Read the shares. Which part of the whole pile is the first bar? For $kT$ = 1 and for $kT$ = 1.5 step find the energy of the two states and of the three states from the bars.
@@ -41,7 +41,7 @@ All three molecules have the same first step. The first has two states, the seco
 | 2 | 5.0, 3.0, 1.8, 1.1, 0.7, 0.4, 0.2, 0.2, 0.1 | 0.1 |
 | 3 | 5.0, 3.6, 2.6, 1.8, 1.3, 0.9, 0.7, 0.5, 0.3, 0.2, 0.2, 0.1, 0.1 | 0.2 |
 
-Table: The bars in centimetres. Each number is 5.0 cm multiplied by the Boltzmann factor of its step. The last column is the rest of the endless ladder. {#tbl:prt-lab-bars}
+Table: The bars in centimetres. Each number is 5.0 cm multiplied by the Boltzmann factor of its step. The last column is the rest of the endless ladder.
 
 ::: figure fig:prt-lab-sheet {fig=p6-03-lab-three-ladders width=1}
 The first sheet, drawn smaller. Five piles, and on each of them the marks of two states, of three states and of the endless ladder.
