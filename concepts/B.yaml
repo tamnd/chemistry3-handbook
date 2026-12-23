@@ -59,13 +59,13 @@
     vi: phân tử sinh học
   forms:
     en: [biomolecules]
-  home: B1/01-the-cell-as-a-chemist-sees-it
+  home: B1/01-the-cell-as-a-chemist-sees-it/01-the-parts-list
   prerequisites: [molecule]
 - id: macromolecular-crowding
   term:
     en: crowding
     vi: sự chật chội phân tử
-  home: B1/01-the-cell-as-a-chemist-sees-it
+  home: B1/01-the-cell-as-a-chemist-sees-it/04-crowded-and-fast
   prerequisites: [biomolecule]
 - id: hydrophobic-effect
   term:
