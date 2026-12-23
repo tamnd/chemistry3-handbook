@@ -1,0 +1,13 @@
+key: parker1967
+type: report
+authors: [Raymond L. Parker]
+title: "Data of Geochemistry, sixth edition, Chapter D: Composition of the Earth's Crust"
+publisher: "U.S. Geological Survey"
+number: "Professional Paper 440-D"
+year: 1967
+url: "https://pubs.usgs.gov/pp/0440d/report.pdf"
+accessed: 2026-12-23
+open: true
+note: "A table with several estimates for each element. We used the column of Taylor. Page D15 was read on the image of the scan."
+uses:
+  I1/14: "How much of 34 elements is in the crust."

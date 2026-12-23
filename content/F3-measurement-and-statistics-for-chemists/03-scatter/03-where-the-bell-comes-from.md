@@ -22,7 +22,7 @@ How wide is this heap, and how much of it lies within one standard deviation?
 The true mean is 5 heads. The ways with 4 or 6 heads are 1 away from it, those with 3 or 7 are 2 away, and so on. The sum of all the squared distances is
 $$ 2 \times 210 \times 1^2 + 2 \times 120 \times 2^2 + 2 \times 45 \times 3^2 + 2 \times 10 \times 4^2 + 2 \times 1 \times 5^2 = 2560. $$
 Here we know the true mean and every way that there is. No reading was spent on finding the mean, so we divide by all 1024:
-$$ s = \sqrt{\frac{2560}{1024}} = 1.58. $$
+$$ s = \sqrt{\frac{2560}{1024}} = \qty{1.58}{}. $$
 Within one $s$ of the mean lie 4, 5 and 6 heads. That is $210 + 252 + 210 = 672$ of 1024 ways, or 65.6 percent. Within two lie 2 to 8 heads: 1002 ways, or 97.9 percent.
 :::
 
