@@ -19,7 +19,7 @@ Hai câu trả lời cho một chiếc cốc, vẽ thành hai khối muối rắ
 :::
 
 ::: misconception mis:usi-ppm-is-enough ("Ghi ppm là đủ biết đã đo cái gì")
-Công ty nước gửi thư: "Nitrate: 12 ppm." Ở Hoa Kì, giới hạn là 10. Nước này có vượt giới hạn không?
+Công ty nước gửi thư: "Nitrate: 12 ppm." Ở Hoa Kỳ, giới hạn là 10. Nước này có vượt giới hạn không?
 
 Không ai nói được. Nếu số 12 nói về ion thì đó là 2,7 mg/L nitơ, thấp hơn giới hạn rất nhiều. Nếu nó nói về nitơ thì nước đã vượt giới hạn. Mấy chữ "ppm" chỉ cho biết có cái gì đó đã chia cho cái gì đó, rồi kết quả nhân với một triệu. Phần trăm, phần nghìn và ppb cũng không nói gì hơn. Cái gì ở trên và cái gì ở dưới thì phải viết bằng chữ ở bên cạnh (@sec:usi-parts-in-a-million và @sec:usi-as-nitrogen).
 :::

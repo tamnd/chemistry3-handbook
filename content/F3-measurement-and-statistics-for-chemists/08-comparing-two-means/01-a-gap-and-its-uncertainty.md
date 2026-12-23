@@ -101,9 +101,9 @@ One gap in three views. (a) The globe and its two masses. (b) A crowd of particl
 Equal volumes of gas at the same pressure and temperature hold nearly the same number of particles. So the masses in the globe stand in the ratio of the mean masses of the particles. Let the part $x$ of all particles in the "nitrogen from air" be argon.
 
 A nitrogen molecule has the relative mass 28.01 and an argon atom 39.95. For the mean particle of the mixture it is
-$$ 28.01 + x\,(39.95 - 28.01). $$
+$$ \qty{28.01}{} + x\,(\qty{39.95}{} - \qty{28.01}{}). $$
 Compared with pure nitrogen, it is heavier by the part $x \cdot 11.94/28.01 = 0.426\,x$. The globe says that this part is $0.01064/2.29947 = 0.00463$. So
-$$ x = \frac{0.00463}{0.426} = 0.0109. $$
+$$ x = \frac{\qty{0.00463}{}}{\qty{0.426}{}} = \qty{0.0109}{}. $$
 The uncertainty of the gap is 4.6 percent of the gap, and it goes over to $x$: the share of argon is $1.09 \pm 0.05$ percent.
 
 Dry air has 78.08 percent of nitrogen and 0.93 percent of argon [@noaa1976, Table 3]. Without the oxygen the share of argon is $0.93/(78.08 + 0.93)$, or 1.18 percent.

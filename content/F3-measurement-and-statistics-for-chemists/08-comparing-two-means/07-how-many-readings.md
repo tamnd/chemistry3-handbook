@@ -15,10 +15,10 @@ You need three numbers for a plan.
 ::: derivation der:two-plan (The number of readings for a gap) {lean="none: two numbers from the table of the bell and one step of algebra"}
 1. You will call a gap real if it is larger than $1.96\,u$. This is the limit of the bell for 5 false alarms in 100.
 2. The gap that you find scatters around the true gap, with the width $u$. If the true gap is $1.96\,u$, half of the experiments miss it. To be above the limit in 80 of 100 cases, the true gap must lie another $0.84\,u$ further out. So
-$$ \text{gap} = (1.96 + 0.84)\,u = 2.80\,u. $$
+$$ \text{gap} = (\qty{1.96}{} + \qty{0.84}{})\,u = \qty{2.80}{}\,u. $$
 3. Two groups of $N$ readings with the same $s$ have $u = s\sqrt{2/N}$.
 4. Put this in, and solve for $N$:
-$$ N = 2 \cdot 2.80^2 \left(\frac{s}{\text{gap}}\right)^2 \approx 16 \left(\frac{s}{\text{gap}}\right)^2 \text{ for each group.} $$ {#eq:two-plan}
+$$ N = 2 \cdot \qty{2.80}{}^2 \left(\frac{s}{\text{gap}}\right)^2 \approx 16 \left(\frac{s}{\text{gap}}\right)^2 \text{ for each group.} $$ {#eq:two-plan}
 5. In pairs there is one list with $u = s_\mathrm{diff}/\sqrt{N}$, and the 2 in front goes away:
 $$ N \approx 8 \left(\frac{s_\mathrm{diff}}{\text{gap}}\right)^2 \text{ pairs.} $$ {#eq:two-plan-pairs}
 :::

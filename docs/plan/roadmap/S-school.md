@@ -67,7 +67,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 | S11 | Metals and Materials | middle | 8 | S9 | 230 | Rank metals by reactivity, and explain how each is won |
 | S12 | Chemistry of Life and the Environment | middle | 8 | S10 | 240 | Follow one carbon atom through air, leaf, bread and breath |
 | S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 514 | Predict a missing element as Mendeleev did |
-| S14 | Bonding and Structure | high | 10 | S13 | 441 | From formula to shape to boiling point |
+| S14 | Bonding and Structure | high | 10 | S13 | 534 | From formula to shape to boiling point |
 | S15 | Moles and Equations | high | 10 | S13 | 300 | Predict the mass of gas from a fizz within 10 percent |
 | S16 | Gases, Solutions and States of Matter | high | 10, 11 | S14, S15 | 300 | Weigh a gas at home and find its molar mass |
 | S17 | Energy and Rates of Reaction | high | 10, 11 | S16 | 320 | An activation energy from fizzing tablets |
@@ -580,7 +580,7 @@ prereqs: [S13]
 math3: [math3:S16]
 phys3: []
 cas: []
-pages: 441
+pages: 534
 status: planned
 ```
 
@@ -625,7 +625,7 @@ status: planned
 
 **Milestone.** You calculate that 5.0 g of sodium hydrogencarbonate with enough vinegar gives 2.6 g of carbon dioxide, then do it on a pocket scale with steps of 0.01 g and come within 10 percent. You can find the limiting reagent, the yield and the concentration in a new problem, with the right number of significant figures.
 
-**Chapters.** 1 Counting by Weighing: how many grains are in a bag of rice? You weigh a hundred and scale up; 2 The Chemist's Dozen: why 6.02214076 × 10²³? A number fixed in 2019, and what it was before; 3 From Table to Balance: why is one mole of water 18 g? Molar mass; 4 The Quarrel at Karlsruhe: how did Cannizzaro end fifty years of confusion in 1860? Avogadro's idea and one set of atomic masses; 5 Percent and Formula: what is in this white powder? Composition, empirical and molecular formula; 6 Reading an Equation Aloud: what do the big numbers count? Molecules, moles, and never grams; 7 Who Runs Out First?: how many sandwiches can you make? The limiting reagent; 8 Never All of It: why is a yield below 100 percent, and where did the rest go? Yield and atom economy; 9 Moles in Water: how salty is the sea? Concentration, dilution, parts per million; 10 Moles of Gas: why does one mole of any gas fill about 24.8 litres at 25 °C and 1 bar? A first look, with the law in S16; 11 Counting with a Burette: how much acid is there? The sums of a titration; 12 Honest Numbers: how many digits may you keep? Uncertainty, and a check by estimate.
+**Chapters.** 1 Counting by Weighing: how many grains are in a bag of rice? You weigh a hundred and scale up; 2 The Chemist's Dozen: why 6.02214076 × 10²³? A number fixed in 2019, and what it was before; 3 From Table to Balance: why is one mole of water 18 g? Molar mass; 4 The Quarrel at Karlsruhe: how did Cannizzaro end fifty years of confusion in 1860? Avogadro's idea and one set of atomic masses; 5 Percent and Formula: what is in this white powder? Composition, empirical and molecular formula; 6 Reading an Equation Aloud: what do the big numbers count? Molecules, moles, and never grams; 7 The First to Run Out: how many sandwiches can you make? The limiting reagent; 8 Never All of It: why is a yield below 100 percent, and where did the rest go? Yield and atom economy; 9 Moles in Water: how salty is the sea? Concentration, dilution, parts per million; 10 Moles of Gas: why does one mole of any gas fill about 24.8 litres at 25 °C and 1 bar? A first look, with the law in S16; 11 Counting with a Burette: how much acid is there? The sums of a titration; 12 Honest Numbers: how many digits may you keep? Uncertainty, and a check by estimate.
 
 **Figures.** (1) One mole of ten substances on one table, photographed, each with its mass; (2) an interactive number line from one atom to a mole, a factor of ten each step; (3) a map of the four roads grams, moles, particles, litres; (4) sandwiches beside 2H₂ + O₂, with what is left over; (5) mass of CO₂ against mass of baking soda for a fixed amount of vinegar, measured points with a corner; (6) a bar of atoms that end in the product and in the waste, for two routes; (7) a dilution as the same dots in a larger glass; (8) the known values of the Avogadro constant from 1865 to 2019 with error bars; (9) a silicon sphere with an open licence, and how counting its atoms worked; (10) a burette at eye level with the last digit estimated; (11) magnesium oxide mass against magnesium mass, class data with a line; (12) a label of mineral water turned into moles.
 

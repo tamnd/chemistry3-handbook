@@ -183,7 +183,7 @@ volumes:
     shelf: S
     level: high
     grades: [10]
-    budget: 441
+    budget: 534
     prerequisites: [S13]
     math3: [S16]
     phys3: []

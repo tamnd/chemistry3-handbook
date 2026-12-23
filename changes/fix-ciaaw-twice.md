@@ -1,0 +1,1 @@
+- Fixed: Two notes on the use of the atomic weights stood twice in the source list.
