@@ -134,7 +134,7 @@ Say what you assumed. Part of this hydrogen comes from coal, which gives more ca
 :::
 
 ::: answer exr:hyd-draw-both-waters
-The glass differs in one point: the heavy ice lies on the ground. The molecules differ in their nuclei and not in their shape. The formula differs in one letter. Size, angle and number of bonds must be equal.
+Two of the three. The glass looks the same, because heavy ice swims in heavy water too. The molecules differ in their nuclei and not in their shape. The formula differs in one letter. Size, angle and number of bonds must be equal.
 :::
 
 ::: solution exr:hyd-draw-both-waters
@@ -144,7 +144,7 @@ The glass differs in one point: the heavy ice lies on the ground. The molecules 
 For @exr:hyd-draw-both-waters. Heavy water in the lower row. The angle, the lengths and the number of molecules are the same as in the upper row.
 :::
 
-*The glass.* You would not see any difference between the two liquids. If you put common ice into common water, it swims. In your frame for heavy water you decide what the cube is made of. A cube of $\ce{D2O}$ in *heavy* water swims too. It sinks only in common water.
+*The glass.* You would not see any difference. Common ice swims in common water, and a cube of $\ce{D2O}$ swims in *heavy* water. It sinks only in common water. If you drew that, your glass has two kinds of water in it, and you should write this beside it.
 
 *The molecules.* Draw them with the same angle and the same lengths, for the electrons are the same. Mark the neutron in each hydrogen nucleus, by a colour or a dot. If you drew larger balls for D, the picture would say something wrong.
 

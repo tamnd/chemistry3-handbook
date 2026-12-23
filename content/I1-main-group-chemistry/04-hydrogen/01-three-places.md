@@ -18,7 +18,7 @@ Hydrogen between lithium and fluorine, with eight properties. The marks show wit
 
 *Like fluorine.* Hydrogen lacks one electron to the count of a noble gas. The element is a gas of pairs, $\ce{H2}$ beside $\ce{F2}$. With sodium it forms a salt with one to one, in which it is the minus. These are three rows for fluorine.
 
-*Like nobody.* The three other rows are numbers, and they fit neither side. To pull the electron from hydrogen costs 1312.0 kJ/mol, and from lithium 520.2. An extra electron pays 72.8 kJ/mol, and with fluorine it pays 328.2. In the numbers for the pull on shared electrons, hydrogen has 2.20, between 0.98 and 3.98.
+*Like nobody.* The three other rows are numbers, and together they make neither a metal nor a halogen. To pull the electron from hydrogen costs 1312.0 kJ/mol, and from lithium 520.2. An extra electron pays 72.8 kJ/mol. That is near the 59.6 of lithium, but with fluorine it pays 328.2. In the numbers for the pull on shared electrons, hydrogen has 2.20, between 0.98 and 3.98.
 
 ::: example ex:hyd-three-places (A price and a gain)
 How far is hydrogen from its two neighbours?
@@ -30,7 +30,7 @@ As a halogen, it would have to earn well with an extra electron. It earns $72.8/
 So $\ce{H+}$ is dear and $\ce{H-}$ pays little. Neither ion comes by itself. Each one needs a partner that covers the bill.
 :::
 
-@fig:hyd-cost-and-gain draws the same six numbers as steps up and down. The step up of hydrogen dwarfs the one of lithium. Its step down is a small one beside that of fluorine.
+@fig:hyd-cost-and-gain draws the same six numbers as steps up and down. The step up of hydrogen is far higher than the one of lithium. Its step down is a small one beside that of fluorine.
 
 ::: figure fig:hyd-cost-and-gain {fig=i1-04-cost-and-gain width=1}
 From the free atom to its ions, for 0 K. Steps up cost energy, steps down pay. All heights are to one scale. Data: [@kramida2024; @linstrom2026].
@@ -43,10 +43,10 @@ Why is the first step so high? In lithium two inner electrons stand between the 
 And what is left when the electron is gone? A lithium ion still has two electrons around it. It is small, but it has a cloud and a size. A hydrogen ion has nothing. It is the bare proton, and @fig:hyd-bare-proton shows what this means. The radius of the atom is 52.9 pm. The radius of the proton is 0.00084 pm [@codata2022]. The first is 63,000 times the second.
 
 ::: figure fig:hyd-bare-proton {fig=i1-04-bare-proton width=1}
-If the proton were a grain of sand 1 mm wide, the atom would be as wide as a hall of 63 m. The ion $\ce{Li+}$ would still be a large ball in this hall. The ion $\ce{H+}$ is the grain. The hall is to scale, and the grain is drawn too large.
+If the proton were a grain of sand 1 mm wide, the atom would be as wide as a hall of 63 m. The ion $\ce{Li+}$, with the 68 pm of Chapter 2, would be a ball of 81 m. The ion $\ce{H+}$ is the grain. The two circles are to scale, and the grain is drawn too large.
 :::
 
-A charge on something so small pulls enormously at close range. So a bare proton does not stay bare for a moment in any liquid. It sits down on the nearest pair of electrons. In water that is a pair of a water molecule, and you know the result as $\ce{H3O+}$ from P2 (@sec:one-proton-moves). When a chemist writes $\ce{H+}$ in water, it is shorthand for this.
+A charge on something so small pulls hard at close range. So a bare proton does not stay bare for a moment in any liquid. It sits down on the nearest pair of electrons. In water that is a pair of a water molecule, and you know the result as $\ce{H3O+}$ from P2 (@sec:one-proton-moves). When a chemist writes $\ce{H+}$ in water, it is shorthand for this.
 
 The charge +1 of hydrogen is therefore a different thing from the charge +1 of lithium. Salts of $\ce{Li+}$ stand on the shelf by the dozen. In all of them you find a small ball with a plus. No bottle contains $\ce{H+}$ as such a ball.
 

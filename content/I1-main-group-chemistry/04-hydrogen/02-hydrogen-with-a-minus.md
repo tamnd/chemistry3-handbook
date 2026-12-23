@@ -27,7 +27,7 @@ $$ 824.77 + 90.54 = \qty{915.31}{kJ/mol}. $$
 Is this a reasonable size? Lithium fluoride has 1046.4 from the same table, and sodium chloride has 787.4. The hydride stands between them.
 :::
 
-Steps 3 and 4 differ a little from the numbers of Section 4.1. There we counted for 0 K. The table for 25 °C counts the electron as a gas, and this adds 6.2 kJ/mol to each of the two numbers (@rem:cyc-electron-heat).
+Steps 3 and 4 differ a little from the numbers of @sec:three-places. There we counted for 0 K. The table for 25 °C counts the electron as a gas, and this adds 6.2 kJ/mol to each of the two numbers (@rem:cyc-electron-heat).
 
 Look at the bill again. Hydrogen brings two handicaps against fluorine. Its pair bond is strong, so one mole of atoms costs 218 kJ, where fluorine asks for 79. And the electron pays 79 kJ, where fluorine pays 334. Together that is 394 kJ/mol less for the hydride. The crystal is strong enough to cover the rest, but the profit is small: 91 kJ/mol for $\ce{LiH}$ against 616 for $\ce{LiF}$.
 

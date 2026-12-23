@@ -60,7 +60,7 @@ The spring is the same for both molecules, because it is the shape of the valley
 ::: example ex:hyd-heavy (How much tighter is the heavy one held?)
 From its vibration, $\ce{H2}$ has a smallest shake of 25.96 kJ/mol [@huberherzberg2026]. What do we expect for $\ce{D2}$?
 
-By @eq:hyd-shake it is $25.96/\sqrt2 = \qty{18.4}{kJ/mol}$. Measured is 18.45. The spring is not quite perfect, and the forecast is still good.
+By @eq:hyd-shake it is $25.96/\sqrt2 = \qty{18.4}{kJ/mol}$. Measured is 18.45. The spring is not perfect, and the forecast is still good.
 
 The valley is 458.0 kJ/mol deep for both. The way out from the shake is
 $$ 458.0 - 26.0 = \qty{432.0}{kJ/mol} \quad\text{for } \ce{H2}, \qquad 458.0 - 18.5 = \qty{439.5}{kJ/mol} \quad\text{for } \ce{D2}. $$

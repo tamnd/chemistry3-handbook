@@ -50,7 +50,7 @@ Four colour names. What each one claims, and what you have to ask. The molecules
 
 *Grey* is hydrogen from methane, with the carbon dioxide let out into the air. *Blue* comes from the same plant, but most of the carbon dioxide is caught and stored under the ground. *Green* comes from water, with electricity from wind, sun or rivers. *White* is hydrogen that the Earth made by itself.
 
-Each name is a claim, and for each one there is a question. For blue you ask how much is really caught, and how much methane was lost on the way from the well. Methane itself warms the air. Studies disagree about blue hydrogen, because they put in different losses [@wikipediahydrogenproduction2026]. For green you ask whether the electricity was *extra*, or whether somebody else now burns coal for it.
+Each name is a claim, and for each one there is a question. For blue you ask how much is caught in fact, and how much methane was lost on the way from the well. Methane itself warms the air. Studies disagree about blue hydrogen, because they put in different losses [@wikipediahydrogenproduction2026]. For green you ask whether the electricity was *extra*, or whether somebody else now burns coal for it.
 
 White hydrogen sounds like a fairy tale, but there is a village that lives from it. In 1987 a well for water in Bourakébougou in Mali gave a gas that caught fire. Since then one well there drives a generator for about 1500 people. In 2026 it was still the only one in the world that pays for itself [@wikipedianaturalhydrogen2026]. The gas forms where water meets rock that is rich in iron. The iron takes the oxygen, and the hydrogen is left.
 
@@ -72,7 +72,7 @@ The light gas had a dream of its own, and it ended in 1937. The German airship *
 The *Hindenburg* on 6 May 1937. The photograph is in the public domain.
 :::
 
-Hydrogen burns in air over a very wide range of mixtures, and its flame is nearly invisible in daylight. Its small, fast molecules get out through gaps that hold other gases back. That is why people who work with it have detectors, open air and training, and why this book has no experiment with hydrogen.
+Hydrogen burns in air over a wide range of mixtures, and its flame is nearly invisible in daylight. Its small, fast molecules get out through gaps that hold other gases back. That is why people who work with it have detectors, open air and training, and why this book has no experiment with hydrogen.
 
 ::: check chk:where-hydrogen-comes-from
 1. In @eq:hyd-steam, which atoms of the four $\ce{H2}$ come from the water? How many is that?

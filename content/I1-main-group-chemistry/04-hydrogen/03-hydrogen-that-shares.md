@@ -12,7 +12,7 @@ You have the numbers for the pull from P1 (@def:pul-electronegativity). Hydrogen
 Four bonds to hydrogen. The coloured cloud marks the rich end, and the number is the difference of the two electronegativities. The clouds are drawn by hand and only show the side. Data: [@pubchem2026].
 :::
 
-Boron has 2.04, so in B−H the hydrogen is the rich end, by a very small margin. Carbon has 2.55, and in C−H the carbon is. In N−H the difference is 0.84, and in H−Cl 0.96. There the hydrogen is the poor one, and by far.
+Boron has 2.04, so in B−H the hydrogen is the rich end, by a small margin. Carbon has 2.55, and in C−H the carbon is. In N−H the difference is 0.84, and in H−Cl 0.96. There the hydrogen is the poor one, and by far.
 
 For H−Cl you know how much this means. A measurement gave 18 percent of a whole charge at each end (@ex:bon-share). So "poor" is no plus one. The hydrogen in hydrogen chloride is a shared hydrogen with a small shortage.
 
@@ -26,7 +26,7 @@ How much heat goes in when one mole of a hydride forms from its elements at 25 �
 
 ## A pull to the neighbour {#sec:hyd-between-two}
 
-In water, ammonia and hydrogen fluoride the hydrogen is poor, and it has no inner electrons to cover its proton. A lone pair of a neighbour can come very close to it. You know this pull as the hydrogen bond (@sec:the-hydrogen-bond). @fig:hyd-boiling-again reminds you of what it does: it lifts the boiling point of water by 193 degrees above the line of its heavier sisters.
+In water, ammonia and hydrogen fluoride the hydrogen is poor, and it has no inner electrons to cover its proton. A lone pair of a neighbour can come close to it. You know this pull as the hydrogen bond (@sec:the-hydrogen-bond). @fig:hyd-boiling-again reminds you of what it does: it lifts the boiling point of water by 193 degrees above the line of its heavier sisters.
 
 ::: figure fig:hyd-boiling-again {fig=i1-04-boiling-again width=0.85}
 Boiling points of the hydrides of groups 14, 16 and 17. The dashed line runs through the three heavier hydrides of group 16 and foretells −93 °C for water. Data: [@rossini1952].
@@ -55,7 +55,7 @@ Now bring the two neighbours closer. The short distance grows and the long one s
 They can. In the ion $\ce{FHF-}$ the hydrogen sits exactly in the middle, 114 pm from both fluorines [@wikipediabifluoride2026]. There is no longer an inside and an outside. To take the ion apart into $\ce{HF}$ and $\ce{F-}$ costs more than 155 kJ/mol, about as much as a weak ordinary bond. @fig:hyd-proton-between-two sets it beside a second case that you know.
 
 ::: figure fig:hyd-proton-between-two {fig=i1-04-proton-between-two width=1}
-Left: in the ion FHF⁻ the proton has two equal partners. Right: in water a proton has just moved to a water molecule, and the ion H₃O⁺ holds three equal hydrogens. Distances in the left ion: [@wikipediabifluoride2026].
+Left: in the ion FHF⁻ the proton has two equal partners. Right: in water a proton has moved to a water molecule, and the ion H₃O⁺ holds three equal hydrogens. Distances in the left ion: [@wikipediabifluoride2026].
 :::
 
 In $\ce{H3O+}$ the extra proton has joined the pair of one oxygen. Then nobody can say which of the three hydrogens came last. It can also pass one on to the next water, and in this way the charge runs through the liquid while the atoms stay (@sec:pro-relay).
