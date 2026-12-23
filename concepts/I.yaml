@@ -146,6 +146,14 @@
     en: [interhalogens]
   home: I1/11-the-halogens/06-neighbours-and-a-missing-row
   prerequisites: [halogen]
+- id: noble-gas-compound
+  term:
+    en: noble-gas compound
+    vi: hợp chất của khí hiếm
+  forms:
+    en: [noble-gas compounds]
+  home: I1/12-the-noble-gases/03-lines-and-squares
+  prerequisites: [noble-gas, ionization-energy]
 - id: inert-pair-effect
   term:
     en: inert pair effect

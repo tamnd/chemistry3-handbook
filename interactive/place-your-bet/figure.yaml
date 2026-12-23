@@ -1,0 +1,62 @@
+# I1, chapter 12. Bartlett's bet for six noble gases: the price of the first electron against that of the oxygen molecule, and
+# what the crystal loses when the ion of the gas is larger. Prices: refs/kramida2024.yaml and refs/linstrom2026.yaml, in eV.
+# The lattice of a 1 : 1 salt after Kapustinskii: L(r) = 242760/r * (1 - 34.5/r) kJ/mol, r in pm. So the end is an estimate.
+# The still picture is figs/I1/i1-12-the-bet.py, two-numbers-that-match.
+inputs:
+  - key: who
+    label: {en: "Gas: 0 He, 1 Ne, 2 Ar, 3 Kr, 4 Xe, 5 Rn", vi: "Khí: 0 He, 1 Ne, 2 Ar, 3 Kr, 4 Xe, 5 Rn"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+  - key: far
+    label: {en: "Distance of the ions in the red solid", vi: "Khoảng cách các ion trong chất rắn đỏ"}
+    unit: "pm"
+    min: 380
+    max: 460
+    step: 10
+    start: 420
+  - key: wider
+    label: {en: "How much wider the new crystal is", vi: "Tinh thể mới rộng hơn bao nhiêu"}
+    unit: "%"
+    min: 0
+    max: 20
+    step: 1
+    start: 5
+readout:
+  - key: electron
+    label: {en: "Electron, compared with oxygen", vi: "Electron, so với oxi"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: loss
+    label: {en: "What the crystal loses", vi: "Phần tinh thể mất đi"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: end
+    label: {en: "Height above the way of oxygen", vi: "Độ cao so với con đường của oxi"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  far:
+    en: "Well above the way of oxygen. A careful person would not bet on this gas."
+    vi: "Cao hơn hẳn con đường của oxi. Người cẩn thận sẽ không cược vào khí này."
+  near:
+    en: "Close to oxygen. The estimate itself is no better than some tens of kJ/mol. So the bet is open, and only an experiment decides."
+    vi: "Gần với oxi. Bản thân ước tính cũng chỉ chắc tới vài chục kJ/mol. Vậy ván cược còn ngỏ, và chỉ thí nghiệm mới quyết định."
+  lower:
+    en: "Lower than oxygen. On this account the gas should give its electron even more easily."
+    vi: "Thấp hơn oxi. Tính như vậy, khí này còn nhường electron dễ hơn."
+# From a second program (Python). By hand for xenon: 12.1298 - 12.0697 = 0.0601 eV, times 96.485 is 5.8; 530.5 - 507.4 = 23.1.
+checks:
+  - in: {who: 4, far: 420, wider: 5}
+    out: {electron: 5.798768460610745, loss: 23.109701976028532, end: 28.908470436639277, say: near}
+  - in: {who: 2, far: 420, wider: 5}
+    out: {electron: 356.02122700180166, loss: 23.109701976028532, end: 379.1309289778302, say: far}
+  - in: {who: 5, far: 420, wider: 5}
+    out: {electron: -127.47642080131732, loss: 23.109701976028532, end: -104.36671882528879, say: lower}
+  - in: {who: 3, far: 460, wider: 0}
+    out: {electron: 186.2070424647759, loss: 0.0, end: 186.2070424647759, say: far}
+  - in: {who: 4, far: 380, wider: 20}
+    out: {electron: 5.798768460610745, loss: 88.75141966758997, end: 94.55018812820072, say: far}
+  - in: {who: 0, far: 400, wider: 10}
+    out: {electron: 1207.7733805813048, loss: 46.08803615702482, end: 1253.8614167383296, say: far}
