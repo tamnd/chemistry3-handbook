@@ -52,6 +52,6 @@ Hãy gấp sách lại và trả lời vào ngày mai. Câu nào không nhớ ra
 1. Bạn kéo rời một phân tử $\ce{H2}$. Bạn bắt đầu ở đâu trên đường cong, kết thúc ở đâu, và ai trả? (@sec:bon-two-numbers)
 2. Ngọn lửa cho nhiệt. Nhiệt toả ra ở bước nào của sổ thu chi, và điều gì quyết định nó nhiều hay ít? (@sec:bon-account-of-a-flame)
 3. Chuyển một electron từ natri sang chlorine tốn năng lượng. Vì sao muối vẫn hình thành? (@sec:bon-what-pays)
-4. Hãy chỉ vào một ion chloride trong tinh thể. Ion natri nào là bạn cặp của nó? (@sec:bon-row)
+4. Hãy chỉ vào một ion chloride trong tinh thể. Ion sodium nào là bạn cặp của nó? (@sec:bon-row)
 5. Một cuộn dây dừng lại đã cho biết cái gì chạy tự do trong đồng bằng cách nào? (@sec:bon-shake)
 6. Một chất gồm một nguyên tố có độ âm điện thấp và một nguyên tố có độ âm điện cao. Bạn đoán chất rắn sẽ ra sao, chất nóng chảy sẽ ra sao, và nó sẽ ra sao khi bị gõ? (@sec:bon-triangle)

@@ -9,3 +9,4 @@ open: true
 note: The gases of dry air (Table 3), the pressure at each height (Table I), the hits of a molecule (Table II) and the speed of sound (Table III), as a model of a mean day.
 uses:
   P3/02: "The mean molar mass of air, for the air that climbs a mountain."
+  I1/12: "The shares of nitrogen, oxygen and argon in dry air."
