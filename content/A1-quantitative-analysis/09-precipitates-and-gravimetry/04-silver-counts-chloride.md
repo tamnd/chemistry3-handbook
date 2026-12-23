@@ -27,7 +27,7 @@ A flask holds 50.0 mL of a solution with 0.0500 mol/L of chloride. Silver nitrat
 
 *At 25.0 mL* there is neither too much of the one nor of the other. Both concentrations are $\sqrt{K_\mathrm{sp}} = 1.34 \times 10^{-5}$ mol/L, and pCl is 4.87.
 
-*At 25.1 mL* there are 0.010 mmol of silver too much. Now pAg is 3.87, and with @eq:grv-sum pCl is 5.87.
+*At 25.1 mL* there are 0.010 mmol of silver too much, in 75.1 mL. So $[\ce{Ag+}] = 0.010/75.1 = 1.33 \times 10^{-4}$ mol/L, and pAg is 3.88. With one digit more in @eq:grv-sum, pCl is $9.745 - 3.876 = 5.87$.
 
 *Look back.* From 24.9 to 25.1 mL pCl climbs by 2.00. In the whole first half of the titration, from 0 to 12.5 mL, it climbs by 0.40.
 :::

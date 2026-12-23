@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-slow-or-fast from figs/A1/a1-09-slow-or-fast.py, function speeds; fig:grv-slow-or-fast -->
-<metadata id="m3-figure">{"name": "a1-09-slow-or-fast", "source": "figs/A1/a1-09-slow-or-fast.py", "function": "speeds", "labels": ["fig:grv-slow-or-fast"], "sha256": "45fcf22ee062e6166b2878c3e6f161749e366c7e4c536decc256d363ec2c419d", "kind": "particles", "alt": "Three glasses seen from the side. After one pour 64 tiny crystals. After some portions 16 middle ones. After slow drops 4 large ones. The total area of the crystals is the same in all three."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-slow-or-fast", "source": "figs/A1/a1-09-slow-or-fast.py", "function": "speeds", "labels": ["fig:grv-slow-or-fast"], "sha256": "b4cafb59816e3ef3b3fee900ede41d28d576f2834c964fae4f37067aafce3908", "kind": "particles", "alt": "Three glasses seen from the side. After one pour 64 tiny crystals. After some portions 16 middle ones. After slow drops 4 large ones. Together they cover the same area of the drawing in all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,7 +45,7 @@ Barium is weighed as barium sulfate. The solid has a mass of 50.0 mg, and the we
 :::
 
 ::: exercise exr:grv-crucible-lost-mass {level=2 kind=data}
-@fig:grv-lie is a page from a notebook. One sentence on it cannot be true.
+@fig:grv-lie is a page from a notebook. The empty crucible was only dried in an oven. The barium sulfate was later heated in it much more strongly. One sentence on the page cannot be true.
 
 1. Which one, and how do you see it?
 2. The solid can have two masses now. Compute both, and the sulfate for both.

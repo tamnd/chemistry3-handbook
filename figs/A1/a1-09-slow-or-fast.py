@@ -1,4 +1,4 @@
-"""A1, Chapter 9, fig:grv-slow-or-fast. One pour, some portions, slow drops: many small crystals or few large ones, with the same total area."""
+"""A1, Chapter 9, fig:grv-slow-or-fast. One pour, some portions, slow drops: many small crystals or few large ones, for the same mass."""
 
 import numpy as np
 from _a1_09 import ANALYTE, STRUT, W, box, head, page
@@ -12,7 +12,7 @@ assert max(AREA) - min(AREA) < 1e-9
 
 
 @figure("a1-09-slow-or-fast", size=(FULL, H), aspect="auto", kind="particles",
-        alt="Three glasses seen from the side. After one pour 64 tiny crystals. After some portions 16 middle ones. After slow drops 4 large ones. The total area of the crystals is the same in "
+        alt="Three glasses seen from the side. After one pour 64 tiny crystals. After some portions 16 middle ones. After slow drops 4 large ones. Together they cover the same area of the drawing in "
             "all three.")
 def speeds(c):
     page(c, FULL, H)

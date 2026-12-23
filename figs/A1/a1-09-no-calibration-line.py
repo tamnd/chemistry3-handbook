@@ -36,7 +36,7 @@ def chains(c):
     heap(c, 1.95, top, 1.2, 0.5)
     c.text((1.95, 0.5), STRUT + "a solid", color="mutedtext")
     box(c, 5.0, 1.3, 9.2, 2.45, fill=tint(PRODUCT, 0.9), color=PRODUCT, width=1.2)
-    c.text((7.1, 1.87), "$F = \\dfrac{M(\\text{ion})}{M(\\text{solid})}$")
+    c.text((7.1, 1.87), "$F = \\dfrac{n\\,M(\\text{ion})}{M(\\text{solid})}$")
     c.text((7.1, 0.5), STRUT + "its formula", color="mutedtext")
     go(c, (3.6, 1.87), (4.8, 1.87))
     go(c, (9.4, 1.87), (10.75, 1.87))

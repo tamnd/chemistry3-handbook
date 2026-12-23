@@ -10,7 +10,7 @@ In a laboratory two glasses stand side by side, and both look like water. A chem
 
 Then nothing more happens, or so it seems. But a day later the white has gone to the bottom, and the liquid above it is clear again. The powder can be caught on a filter, washed, dried and weighed (@fig:grv-opening).
 
-Look at what this means. The first glass held chloride ions in water. Nobody can see such an ion, nobody can pick it up, and no balance has a pan for it. Now each of these ions sits in a white powder, held by one silver ion, and the powder lies on the pan. It weighs 9.62508 g. That is six digits, and no colour and no voltage gives them.
+Look at what this means. The first glass held chloride ions in water. Nobody can see such an ion, nobody can pick it up, and no balance has a pan for it. Now they sit in a white powder, with one silver ion for each of them, and the powder lies on the pan. It weighs 9.62508 g. That is six digits, and no colour and no voltage gives them.
 
 This number is real. It is of the year 1905. At Harvard, Theodore Richards and Roger Wells turned weighed pieces of silver into silver chloride and weighed that too. They did not want to know how much chloride there was. They wanted the mass of the *chlorine atom*, and they got it with a balance, a filter and an oven.
 

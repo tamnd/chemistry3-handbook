@@ -58,7 +58,7 @@ So the task has a shape now. Stay on the left side of the figure, where seeds ar
 But wait. If the solid dissolves better, do you not lose some of it? At the beginning a large $S$ helps, and at the end it hurts. So the chemist gets rid of it at the end: the glass cools down before the filter, and there is a small excess of the partner. The common ion then brings the loss down (@sec:sto-common).
 
 ::: figure fig:grv-slow-or-fast {fig=a1-09-slow-or-fast width=1}
-The same amount of a second solution, added in one pour, in some portions, and in slow drops. The crystals are drawn at one scale, and in each picture they have the same total area.
+The same amount of a second solution, added in one pour, in some portions, and in slow drops. The crystals are drawn flat and at one scale. In each picture they cover the same area of the paper, and this stands for the same mass.
 :::
 
 Now go back to your prediction. The mass of the solid is the same for both chemists. After the fast mixing it is cut into a huge number of small grains, and the smallest of them are smaller than the holes of the paper (@fig:grv-slow-or-fast). So more solid runs through after the *fast* mixing.
@@ -76,7 +76,7 @@ It costs time, and sometimes the solid grows as a film on the wall of the glass.
 You have a glass full of small crystals after all. Is everything lost? Not yet. Leave the crystals in their warm solution for some hours, and they do something odd. The small ones vanish, and the large ones grow (@fig:grv-ageing).
 
 ::: figure fig:grv-ageing {fig=a1-09-ageing width=1}
-The same place in a glass in the evening and the next morning. The small crystals have given their ions to the large ones. The total area of the solid in the two pictures is the same.
+The same place in a glass in the evening and the next morning. The small crystals have given their ions to the large ones. The solid covers the same area of the drawing in both pictures, because its mass is the same.
 :::
 
 An ion at a corner or an edge has fewer neighbours that hold it, and a small crystal is nearly all corners and edges. So it loses ions more easily than a large one. What it loses, the solution carries to a place where it is held better. Chemists call this [digestion]{.idx} or ageing. It has a second gift: a crystal that is taken apart and built again lets go of most things that do not belong to it.
@@ -91,7 +91,7 @@ The holes of three papers and the grains of three solids, all at one scale. The 
 
 @fig:grv-filter-size says why all this trouble is worth it. If the grains are large, the fast paper is enough. If they are small, the slow paper may help. If they are smaller still, no paper helps, and the only cure is to go back and mix the solutions in a better way.
 
-One more thing about the paper. For analysis it is made so that it burns away and leaves almost nothing, less than 0.01 percent of its mass. So the chemist does not have to scratch the solid off. Paper and solid go into a crucible together, and only the solid comes out.
+One more thing about the paper. For analysis it is made so that it burns away and leaves almost nothing, less than 0.01 percent of its mass. So the chemist does not have to scratch the solid off. Paper and solid go into a crucible together, and only the solid comes out. This is not good for silver chloride. The hot carbon of the paper turns some of it into silver metal, so it gets a crucible with a filter in its floor (@sec:grv-counter).
 
 ::: check chk:grv-which-mixing
 @fig:grv-check-mixing describes four ways in which a laboratory has made the same solid.

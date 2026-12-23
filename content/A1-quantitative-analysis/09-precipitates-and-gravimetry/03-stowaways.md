@@ -48,11 +48,11 @@ Which cure reaches which guest.
 
 *Washing* reaches the surface. Chapter 2 has the sum for it. Several small portions are better than one large one, and here the solid itself is the analyte, so the washing must not dissolve it.
 
-*Waiting* helps with the holes. In the warm solution the crystal is taken apart and built again, and the drops get out. But not always. Richards and Wells had a precipitate that was washed at once and became clean in six washes. Others had stood for two or three days, and even a dozen washes did not clean them. Their holes had closed [@richards1905, pages 32 and 33].
+*Waiting* helps with the holes. In the warm solution the crystal is taken apart and built again, and the drops get out. But not always. Richards and Wells had one precipitate that was washed at once and became clean in six washes. They call it the exception. Mostly some salt was shut in, also with quick washing, and then a dozen washes did not get it out. Two or three days of waiting did not help either, for the holes had closed [@richards1905, pages 32 and 33].
 
 *Doing it again* is the strongest cure. The solid is dissolved and brought out a second time. Say that a tenth of a guest goes into the solid each time. The first solid holds a tenth of it. The solution from which the second one falls has only this tenth, and the second solid holds a tenth of a tenth, 1 percent. A third time makes it 0.1 percent [@harveyac21grav, Section 8.2].
 
-And *prevention* is better than all of them. Thin solutions hold fewer guests. At Harvard they looked for the limit. With solutions of a third of a mole in a litre the silver chloride was still a little dirty. With a fifth of a mole, and six quick, gentle washes, it was.
+And *prevention* is better than all of them. Thin solutions hold fewer guests. So at Harvard they went to thinner solutions and looked for the limit. With solutions of a third of a mole in a litre the silver chloride was still a little dirty. With a fifth of a mole, and six quick, gentle washes, it was clean.
 
 ## Wash, but with what? {#sec:grv-wash}
 

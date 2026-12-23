@@ -48,3 +48,5 @@ Do your own work first.
 ## Change one thing {#sec:grv-silver-change}
 
 Suppose that their silver had held 0.010 percent of something that does not take up chlorine. By how much would the ratio change? Is this more or less than their scatter? What would you get for chlorine?
+
+Compute first, then compare. The ratio would be 0.013 lower. That is more than five times their scatter of 0.0024, so ten runs can agree well and still be wrong by this much. For chlorine you would get 35.438 g/mol.

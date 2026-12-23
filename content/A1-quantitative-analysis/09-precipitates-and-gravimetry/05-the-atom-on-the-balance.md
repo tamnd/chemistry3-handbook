@@ -39,7 +39,7 @@ The standard uncertainty of the mean of ten is $0.0024/\sqrt{10} = 0.0008$ g in 
 Before Richards there was Stas, and in 1905 people called his work classical. He had got 132.848 g of chloride from 100 g of silver. His runs lay close together, all within 0.006 percent [@richards1905, page 6]. All of them were too low.
 
 ::: figure fig:grv-atomic-mass {fig=a1-09-atomic-mass-in-time width=1}
-The molar mass of silver in the tables. The bars are the uncertainties that the tables give. For 1905 there is no bar, because the book only says which value was in use.
+The molar mass of silver in the tables. The bars are the uncertainties that the tables give, and after 1961 they are smaller than the points. For 1905 there is no bar, because the book only says which value was in use.
 :::
 
 The difference is small, 0.019 in 132.85. But it is more than twice as wide as all of his scatter. Richards and Wells had an idea where it came from. If there was 0.015 percent of something else in his silver, the numbers fit. They could not prove it.

@@ -21,7 +21,7 @@ def square(c, x, y, a, t=0.0, **kw):
 
 @figure("a1-09-ageing", size=(FULL, H), aspect="auto", kind="particles",
         alt="Two pictures of the same place. In the evening three crystals of middle size and 36 tiny ones. In the morning the tiny ones are gone, only pale outlines show where they were, "
-            "and the three crystals are larger. The total area is the same.")
+            "and the three crystals are larger. Together they cover the same area as before.")
 def ageing(c):
     page(c, FULL, H)
     s, rng, small = W / 2, np.random.default_rng(14), []
@@ -43,4 +43,4 @@ def ageing(c):
         for k, (x, y) in enumerate(PLACES):
             square(c, i * s + x, y + 1.05, GROWN if i else BIG, 0.3 * k, fill="white", color="#475569", width=1.1)
     c.text((0.5 * s, 0.45), STRUT + "3 larger and 36 tiny crystals", color="mutedtext")
-    c.text((1.5 * s, 0.45), STRUT + "3 crystals, the same total area", color="mutedtext")
+    c.text((1.5 * s, 0.45), STRUT + "3 crystals, the same mass", color="mutedtext")

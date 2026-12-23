@@ -82,13 +82,13 @@ title: Answers
 :::
 
 ::: answer exr:grv-crucible-lost-mass
-1. That the crucible has not changed. 2. 0.2458 g or 0.2487 g of solid; 101.2 mg or 102.4 mg of sulfate. 3. The empty crucible, heated and weighed again before the solid came in.
+1. That the crucible has not changed. 2. 0.2458 g or 0.2487 g of solid; 101.2 mg or 102.4 mg of sulfate. 3. The empty crucible after the same strong heat that it later gets with the solid.
 :::
 
 ::: solution exr:grv-crucible-lost-mass
 1. The empty crucible weighed 21.4060 g before and 21.4031 g after the work. It is 2.9 mg lighter, and that is more than ten times the error of the balance.
 2. With the mass from before, the solid has $21.6518 - 21.4060 = 0.2458$ g, and $0.4116 \times 245.8 = 101.2$ mg are sulfate. With the mass from after, it has $21.6518 - 21.4031 = 0.2487$ g, and the sulfate is 102.4 mg. The two differ by 1.2 percent.
-3. Nobody knows when the crucible lost its mass. If it lost it with the solid inside, in the strong heat, the second number is right. If it lost it later, while it was cleaned, the first one is right. A crucible that had been through the same heat without a solid would tell: a loss there means that the heat takes it. That is why a careful chemist brings the *empty* crucible to constant mass at the same temperature first.
+3. Nobody knows when the crucible lost its mass. If it lost it with the solid inside, in the strong heat, the second number is right. If it lost it later, while it was cleaned, the first one is right. The page has the empty crucible only from the drying oven. A crucible that had been through the same strong heat without a solid would tell: a loss there means that the heat takes it. That is why a careful chemist brings the *empty* crucible to constant mass at the same temperature first.
 :::
 
 ::: answer exr:grv-three-steps

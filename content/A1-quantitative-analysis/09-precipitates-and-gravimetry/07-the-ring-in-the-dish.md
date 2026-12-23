@@ -83,7 +83,7 @@ $$ 497 - 360 + 177 = \qty{314}{mg} . $$
 *Look back.* More than a third of the mass has gone, and nobody has spilled anything. It went as carbon dioxide and water.
 :::
 
-It can also go the other way. Another invented label has 480 mg of calcium and 1,160 mg of sulfate, with a sum of 2,018 mg. When this water dries, calcium and sulfate make gypsum, $\ce{CaSO4.2H2O}$, and gypsum takes water into its crystals. If this happens to all of the calcium that is not needed for the carbonate, the ring weighs about 2,210 mg. That is more than the label (@fig:grv-residue-account).
+It can also go the other way. Another invented label gives calcium 480, magnesium 60, sodium 10, chloride 8, sulfate 1,160 and hydrogencarbonate 300, with a sum of 2,018 mg. The hydrogencarbonate leaves 148 mg of carbonate, as in the example. When this water dries, calcium and sulfate make gypsum, $\ce{CaSO4.2H2O}$, and gypsum takes water into its crystals. If this happens to all of the calcium that is not needed for the carbonate, 343 mg of water come in. The ring weighs $2018 - 300 + 148 + 343$ mg, about 2,210 mg. That is more than the label (@fig:grv-residue-account).
 
 ::: figure fig:grv-residue-account {fig=a1-09-lab-residue-account width=1}
 Two invented waters, each with the sum of its label and with what stays. The left one gets lighter by a gas, and the right one gets heavier by water in its crystals.

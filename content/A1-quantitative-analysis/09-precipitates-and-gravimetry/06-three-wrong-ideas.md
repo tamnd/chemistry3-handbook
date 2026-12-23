@@ -17,7 +17,7 @@ Two watch glasses that look alike. The lens shows ions, as if one could see them
 ::: misconception mis:grv-old-is-worse (An old method is a worse method)
 A machine for the price of a house stands beside a balance. Which of them gives the better number for the sulfate in a glass of mineral water?
 
-Antonio Doménech Carbó and two colleagues asked students in Valencia about such things. One idea that they met again and again was "the more sophisticated the better" [@domenech2010]. But a machine finds a *little* well, in many samples, in a short time. For a lot of analyte in one sample the balance is hard to beat. And the machine needs known solutions, and these come from a balance (@sec:grv-no-line).
+Antonio Doménech Carbó and two colleagues asked students in Valencia about such things. One idea that they met again and again was "the more sophisticated the better" [@domenech2010]. But a machine finds a *little* well, in many samples, in a short time. If one sample holds much analyte, the balance is hard to beat. And the machine needs known solutions, and these come from a balance (@sec:grv-no-line).
 
 So the question is not how old a method is. It is what you need the number for.
 :::
