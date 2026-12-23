@@ -44,7 +44,7 @@ The two springs of @sec:ifr-seven-change have 1181 N/m for 1710 and 1079 N/m for
 
 ## Where it goes
 
-Chapter 6 calls the third witness, the carbon atoms. It takes the count of kinds that no infrared spectrum can give. In Chapter 14 the sealed files each have an infrared line, and you will read it in the order that you know now. *Why* a bond takes up only whole packets is a question for Volume P5.
+Chapter 6 calls the third witness, the carbon atoms. It takes the count of kinds that no infrared spectrum can give. In Chapter 14 the two worked cases and the sealed case have an infrared line, and you will read it in the order that you know now. *Why* a bond takes up only whole packets is a question for Volume P5.
 
 ## Other books
 
