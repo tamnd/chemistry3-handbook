@@ -1,11 +1,11 @@
 title: Mưa trong hộp
-budget: 16
+budget: 22
 concepts: []
 figures: [s2-07-rain-in-a-box, s2-07-up-in-the-box, s2-07-lid-near, s2-07-drops-join, s2-07-box-hour, s2-07-box-and-sky, s2-07-small-drops-stay, s2-07-rain-and-snow, s2-07-lab-box-steps-1, s2-07-lab-box-steps-2, s2-07-lab-box-chart, s2-07-rain-is-not-tears, s2-07-problem-order, s2-07-problem-which-box, s2-07-problem-word-and-arrow, s2-07-problem-puddle-to-rain]
 sims: []
 data: []
 sources: [poisoncontrolfirstaid2026, nhsbathing2026, nhsburns2026, redcrossburns2026, wikipediarain2026, wikipediacloud2026, metofficesnow2026]
 source: content/S2-water-ice-and-steam/07-rain-in-a-box/chapter.yaml
-source_hash: 6cf11873
+source_hash: 6171562e
 translator: agent:vi-2026-12
 reviewed_by: ""
