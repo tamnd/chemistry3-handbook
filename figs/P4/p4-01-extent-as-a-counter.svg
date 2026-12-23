@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p4-01-extent-as-a-counter from figs/P4/p4-01-extent-as-a-counter.py, function counter; fig:rat-extent-as-a-counter -->
-<metadata id="m3-figure">{"name": "p4-01-extent-as-a-counter", "source": "figs/P4/p4-01-extent-as-a-counter.py", "function": "counter", "labels": ["fig:rat-extent-as-a-counter"], "sha256": "c2b33cd6defac378c8e83a9daf87f801036754a62ee25e040b3ae8abc59032bc", "kind": "drawing", "alt": "Five columns for 0, 1, 2, 3 and 4 turns of the equation. A counter on top shows the number of turns. Below it are four rows, each with one square for the acid and three dots for the soda. Each turn changes one row into three brown dots of carbon dioxide. The numbers below go 4, 3, 2, 1, 0 for the acid, 12, 9, 6, 3, 0 for the soda and 0, 3, 6, 9, 12 for the gas."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-extent-as-a-counter", "source": "figs/P4/p4-01-extent-as-a-counter.py", "function": "counter", "labels": ["fig:rat-extent-as-a-counter"], "sha256": "008a07fd36750dc4737d2936364d6478cdb97ca43236a485f719b714a15201a7", "kind": "drawing", "alt": "Five columns for 0, 1, 2, 3 and 4 turns of the equation. A counter on top shows the number of turns. Below it are four rows, each with one square for the acid and three dots for the soda. Each turn changes one row into three brown dots of carbon dioxide. The numbers below go 4, 3, 2, 1, 0 for the acid, 12, 9, 6, 3, 0 for the soda and 0, 3, 6, 9, 12 for the gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p4-01-voltage-is-a-logarithm from figs/P4/p4-01-voltage-is-a-logarithm.py, function two_looks; fig:rat-voltage-is-a-logarithm -->
-<metadata id="m3-figure">{"name": "p4-01-voltage-is-a-logarithm", "source": "figs/P4/p4-01-voltage-is-a-logarithm.py", "function": "two_looks", "labels": ["fig:rat-voltage-is-a-logarithm"], "sha256": "a988126f4e70ca05a03f75e6ab4e961fd40ba869c50f94ed941cd5fa1546aea0", "kind": "graph", "alt": "Left, a concentration that halves again and again: 1, one half, a quarter, an eighth, on a curve that gets flatter. Right, the voltage at the same moments: it goes down by 17.8 millivolts for each half, on a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-voltage-is-a-logarithm", "source": "figs/P4/p4-01-voltage-is-a-logarithm.py", "function": "two_looks", "labels": ["fig:rat-voltage-is-a-logarithm"], "sha256": "72e1ea41bb048a9adc132facb493a416860a0fc6a3ba3e567a02e61f62fe9f5f", "kind": "graph", "alt": "Left, a concentration that halves again and again: 1, one half, a quarter, an eighth, on a curve that gets flatter. Right, the voltage at the same moments: it goes down by 17.8 millivolts for each half, on a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

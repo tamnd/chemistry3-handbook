@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p4-01-pressure-with-a-pair from figs/P4/p4-01-pressure-with-a-pair.py, function gap; fig:rat-pressure-with-a-pair -->
-<metadata id="m3-figure">{"name": "p4-01-pressure-with-a-pair", "source": "figs/P4/p4-01-pressure-with-a-pair.py", "function": "gap", "labels": ["fig:rat-pressure-with-a-pair"], "sha256": "937a63a0c7bb67c4fb7818a2693a28a84e730bf6034070e3f340966f5460846b", "kind": "graph", "alt": "Total pressure against time for run 26. The dashed upper curve goes from 331 to 812 mmHg in 38 minutes. The dots of the gauge lie on a lower curve that reaches 664. The gap between the two is shaded and grows. At 7.7 minutes, when half of the N2O5 is gone, the upper curve is at 580 and the lower one at 522."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-pressure-with-a-pair", "source": "figs/P4/p4-01-pressure-with-a-pair.py", "function": "gap", "labels": ["fig:rat-pressure-with-a-pair"], "sha256": "b5a62e93aa5c29417992c8ac48cfd35c1c0e97b2bcd3ebff2e7b1f0421f2ce9b", "kind": "graph", "alt": "Total pressure against time for run 26. The dashed upper curve goes from 331 to 812 mmHg in 38 minutes. The dots of the paper lie on a lower curve that reaches 664. The gap between the two is shaded and grows. At 7.7 minutes, when half of the N2O5 is gone, the upper curve is at 580 and the lower one at 522."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

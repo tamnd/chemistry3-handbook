@@ -73,7 +73,7 @@ So a rate constant without its equation is half a sentence. When you copy one fr
 
 ## When the volume grows {#sec:rat-volume-grows}
 
-Now the first warning of P2. Take 100 mL of a salt solution with 0.100 mol/L, and let water run in, 10 mL in each minute. No reaction happens. The concentration falls all the same. After one minute the 10.0 mmol are in 110 mL, and that is 0.091 mol/L. Somebody who sees only the concentration will report a reaction.
+Now the first warning of P2. A vessel holds 100 mL of a salt solution with 0.100 mol/L, and water runs in, 10 mL in each minute. No reaction happens. The concentration falls all the same. After one minute the 10.0 mmol are in 110 mL, and that is 0.091 mol/L. Somebody who sees only the concentration will report a reaction.
 
 ::: figure fig:rat-volume-that-grows {fig=p4-01-volume-that-grows width=1}
 Water runs into a salt solution. The amount of salt stays the same, and its concentration falls. No reaction takes place.

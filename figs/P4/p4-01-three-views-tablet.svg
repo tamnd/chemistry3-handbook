@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p4-01-three-views-tablet from figs/P4/p4-01-three-views-tablet.py, function three_views; fig:rat-three-views-tablet -->
-<metadata id="m3-figure">{"name": "p4-01-three-views-tablet", "source": "figs/P4/p4-01-three-views-tablet.py", "function": "three_views", "labels": ["fig:rat-three-views-tablet"], "sha256": "abbe23f90ac46a71216d427fe7f711e92f6510b5216ee4e8a1063bf1c9fca4a7", "kind": "three-views", "alt": "Three pictures side by side. What you see: a cup on a scale with a tablet and bubbles. What the particles do: three hydrogen ions and three hydrogencarbonate ions above an arrow, three molecules of carbon dioxide and three of water below it. What the symbols say: the curve of the mass, which falls from 148.90 to 148.61 grams in 90 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-three-views-tablet", "source": "figs/P4/p4-01-three-views-tablet.py", "function": "three_views", "labels": ["fig:rat-three-views-tablet"], "sha256": "44850ab3e81c4fa42ba11aa8badd57732a17307988c3db0ec13cc1010abd2810", "kind": "three-views", "alt": "Three pictures side by side. What you see: a cup on a scale with a tablet and bubbles. What the particles do: three hydrogen ions and three hydrogencarbonate ions above an arrow, three molecules of carbon dioxide and three of water below it. What the symbols say: the curve of the mass, which falls from 148.90 to 148.61 grams in 90 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

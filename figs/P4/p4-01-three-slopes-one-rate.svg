@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p4-01-three-slopes-one-rate from figs/P4/p4-01-three-slopes-one-rate.py, function three_slopes; fig:rat-three-slopes-one-rate -->
-<metadata id="m3-figure">{"name": "p4-01-three-slopes-one-rate", "source": "figs/P4/p4-01-three-slopes-one-rate.py", "function": "three_slopes", "labels": ["fig:rat-three-slopes-one-rate"], "sha256": "eb8c0b2c696f5dbfee58bf4bc37b87011ed1a9e70c94ff3edf920d72119f94ee", "kind": "graph", "alt": "Left, pressure against time for run 26: N2O5 falls from 44 kilopascals, with measured dots on its curve, NO2 rises steeply and O2 slowly. A short straight line at the start of each curve shows its slope. Right, bars of the four slopes, minus 3.98, 7.95, 1.99, and 5.96 for the sum. Below, the slopes divided by minus 1, 2, one half and three halves are four equal bars of 3.98."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-three-slopes-one-rate", "source": "figs/P4/p4-01-three-slopes-one-rate.py", "function": "three_slopes", "labels": ["fig:rat-three-slopes-one-rate"], "sha256": "4747f68541003ff97d272275989f35d21c410846f7b2f6ccaeb0fdd684dbccfc", "kind": "graph", "alt": "Left, pressure against time for run 26: N2O5 falls from 44 kilopascals, with measured dots on its curve, NO2 rises steeply and O2 slowly. A short straight line at the start of each curve shows its slope. Right, bars of the four slopes, minus 3.98, 7.95, 1.99, and 5.96 for the sum. Below, the slopes divided by minus 1, 2, one half and three halves are four equal bars of 3.98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

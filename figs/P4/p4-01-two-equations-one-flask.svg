@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p4-01-two-equations-one-flask from figs/P4/p4-01-two-equations-one-flask.py, function two_writers; fig:rat-two-equations-one-flask -->
-<metadata id="m3-figure">{"name": "p4-01-two-equations-one-flask", "source": "figs/P4/p4-01-two-equations-one-flask.py", "function": "two_writers", "labels": ["fig:rat-two-equations-one-flask"], "sha256": "5aeca1d264b35ec0d7667dd3671289d3c93258fd3715a817f864f64516c34d75", "kind": "drawing", "alt": "In the middle a round glass bulb with 8 blue discs for N2O5, 8 brown discs for NO2 and 2 rings for O2. On the left a card: with one N2O5 in the equation the rate is 3.98 kilopascals per minute and k is 0.0900 per minute. On the right a card: with two N2O5 in the equation the rate is 1.99 and k is 0.0450."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-two-equations-one-flask", "source": "figs/P4/p4-01-two-equations-one-flask.py", "function": "two_writers", "labels": ["fig:rat-two-equations-one-flask"], "sha256": "52653d23401f6b8aa50e1809a980a3266cfa45fcbb0758fe8353aba66e109031", "kind": "drawing", "alt": "In the middle a round glass bulb with 8 blue discs for N2O5, 8 brown discs for NO2 and 2 rings for O2. On the left a card: with one N2O5 in the equation the rate is 3.98 kilopascals per minute and k is 0.0900 per minute. On the right a card: with two N2O5 in the equation the rate is 1.99 and k is 0.0450."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

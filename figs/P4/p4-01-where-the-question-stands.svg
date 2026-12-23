@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure p4-01-where-the-question-stands from figs/P4/p4-01-where-the-question-stands.py, function way; fig:rat-where-the-question-stands -->
-<metadata id="m3-figure">{"name": "p4-01-where-the-question-stands", "source": "figs/P4/p4-01-where-the-question-stands.py", "function": "way", "labels": ["fig:rat-where-the-question-stands"], "sha256": "235a2aa2d8e2a0ca7a01cd22c7268d342fe9e8ae698aab31a361f442b02adf16", "kind": "map", "alt": "Four boxes in a row: signal, amount, slope, rate. On the arrow from signal to amount: what does the instrument count? From amount to slope: which points, and which moment? From slope to rate: which equation, and which volume? Below all of them: is the instrument quick enough?"}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-where-the-question-stands", "source": "figs/P4/p4-01-where-the-question-stands.py", "function": "way", "labels": ["fig:rat-where-the-question-stands"], "sha256": "7df3d1b5dc75d2a613c2255f2a5c7ef9258c99a0836b9e913dcf60e4ae649a36", "kind": "map", "alt": "Four boxes in a row: signal, amount, slope, rate. On the arrow from signal to amount: what does the instrument count? From amount to slope: which points, and which moment? From slope to rate: which equation, and which volume? Below all of them: is the instrument quick enough?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

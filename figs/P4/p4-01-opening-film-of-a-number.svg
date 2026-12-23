@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.27pt" height="95.12pt" viewBox="0 0 353.27 95.12">
 <!-- figure p4-01-opening-film-of-a-number from figs/P4/p4-01-opening-film-of-a-number.py, function film_strip; fig:rat-opening -->
-<metadata id="m3-figure">{"name": "p4-01-opening-film-of-a-number", "source": "figs/P4/p4-01-opening-film-of-a-number.py", "function": "film_strip", "labels": ["fig:rat-opening"], "sha256": "746e2c7db23b49fe384f369d59c19666ac3027f95d090b00b9237e97da41bc86", "kind": "story", "alt": "Six pictures of a cup of water on a small scale, ten seconds apart. In each picture the tablet at the bottom is smaller and bubbles rise. The scale shows 148.90, 148.84, 148.80, 148.75, 148.70 and 148.66 grams."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-opening-film-of-a-number", "source": "figs/P4/p4-01-opening-film-of-a-number.py", "function": "film_strip", "labels": ["fig:rat-opening"], "sha256": "66d2d713956d4cbbfe28217ff52f84dceaf88a072c72092dec06ede1b8733f03", "kind": "story", "alt": "Six pictures of a cup of water on a small scale, ten seconds apart. In each picture the tablet at the bottom is smaller and bubbles rise. The scale shows 148.90, 148.84, 148.80, 148.75, 148.70 and 148.66 grams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

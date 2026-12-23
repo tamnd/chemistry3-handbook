@@ -27,5 +27,5 @@ def ends(c):
         k = -fits[off].slope
         name = {0: "the right end", 5: "5 mmHg too high", -5: "5 mmHg too low"}[off]
         yy = {0: 2.82, 5: 3.72, -5: 1.92}[off]
-        c.text(f(39.3, yy), name, pos="right", gap=0, color=colour)
-        c.label(f(39.3, yy - 0.42), f"k = {k:.4f}\\ \\mathrm{{min^{{-1}}}}", pos="right", gap=0, color=colour)
+        c.text(f(40.9, yy), name, pos="right", gap=0, color=colour)
+        c.label(f(40.9, yy - 0.42), f"k = {k:.4f}\\ \\mathrm{{min^{{-1}}}}", pos="right", gap=0, color=colour)

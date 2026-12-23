@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p4-01-coefficient-divider from figs/P4/p4-01-coefficient-divider.py, function divider; fig:rat-coefficient-divider -->
-<metadata id="m3-figure">{"name": "p4-01-coefficient-divider", "source": "figs/P4/p4-01-coefficient-divider.py", "function": "divider", "labels": ["fig:rat-coefficient-divider"], "sha256": "8ae20c902f48068cfe5b01aa9689c91f8b6afc9494173144af0ba578772453f6", "kind": "graph", "alt": "Left, the pressure of NO2 against time with its slope at the start, 7.95 kilopascals per minute. Right, two cards. For the equation with 2 in front of NO2 the slope is divided by 2 and gives 3.98. For the equation with 4 in front of NO2 the same slope is divided by 4 and gives 1.99."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-coefficient-divider", "source": "figs/P4/p4-01-coefficient-divider.py", "function": "divider", "labels": ["fig:rat-coefficient-divider"], "sha256": "82f824f5fe9a5451c7852f681e00b65e8d93b83b9a31b17b372594c8d70d2245", "kind": "graph", "alt": "Left, the pressure of NO2 against time with its slope at the start, 7.95 kilopascals per minute. Right, two cards. For the equation with 2 in front of NO2 the slope is divided by 2 and gives 3.98. For the equation with 4 in front of NO2 the same slope is divided by 4 and gives 1.99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

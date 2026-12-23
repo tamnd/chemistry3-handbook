@@ -12,7 +12,7 @@ Three layers of one run. The signal is what you read, the amounts are what the e
 
 ## The good case: a sum {#sec:rat-good-case}
 
-Take a coloured solution in which the colour fades. The light that is taken away is a sum: so much for each mole of the coloured substance, so much for each mole of the product if it has a colour too. A pressure is a sum as well, with the same weight for each molecule. The mass of an open cup is a sum. The conductance of a thin salt solution is nearly one.
+Think of a coloured solution in which the colour fades. The light that is taken away is a sum: so much for each mole of the coloured substance, so much for each mole of the product if it has a colour too. A pressure is a sum as well, with the same weight for each molecule. The mass of an open cup is a sum. The conductance of a thin salt solution is nearly one.
 
 We write $S$ for the [signal]{.idx} and $s_\mathrm{J}$ for what one mole of the substance J adds to it.
 
@@ -44,7 +44,7 @@ Two boxes with the same 24 nitrogen atoms. Left, each $\ce{NO2}$ is single, and 
 :::
 
 ::: figure fig:rat-pressure-with-a-pair {fig=p4-01-pressure-with-a-pair width=1}
-The pressure in run 26. The upper curve is what the equation promises if all $\ce{NO2}$ is single. The dots are the pressures of the paper [@daniels1921]. The gap is what the pairs take away, and it grows from the start to the end. The start, 331 mmHg, is not a reading: the authors computed it from the end, with the pairs in the sum.
+The pressure in run 26. The upper curve is what the equation promises if all $\ce{NO2}$ is single. The dots are the pressures of the paper [@daniels1921]. The gap is what the pairs take away, and it grows from the start to the end. The start, 331 mmHg, is not a reading: the authors computed it from the end, with the pairs in the sum. The curves are computed with $k$ = 0.0900 per minute, from all 16 readings of what is left in the paper.
 :::
 
 Is this a small matter? Pretend that you do not know about the pairs. The gauge ends at 673.7 mmHg. You take @eq:rat-linear-signal, you plot the logarithm of what is still to come, and you read the constant from the slope. The twelve pressures from 3 to 18 minutes give 0.0973 per minute. The same twelve give 0.0917 when the pairs are taken out. You are 6 percent too high, and your line looks good. In @lab:rat-pressure-with-a-pair you take the pairs out yourself, and you find out how anybody can know the start.
@@ -82,7 +82,7 @@ The third condition looks harmless: know the end. Many runs stop early, because 
 How much does this cost? Take the true curve of run 26 and spoil only the end. Say that the last pressure of the $\ce{N2O5}$ is not zero but 5 mmHg off, in 331. That is an error of 1.5 percent in one number. The constant from the straight line through all 16 points moves from 0.0900 to 0.1025 or to 0.0816, depending on the side, by 14 and 9 percent.
 
 ::: figure fig:rat-the-end-that-nobody-waited-for {fig=p4-01-the-end-that-nobody-waited-for width=1}
-The logarithm of what is still to come, for run 26, with the right end and with an end that is 5 mmHg too low or too high. Near the start the three lines lie together. At the end they fly apart.
+The logarithm of what is still to come, for run 26, with the right end and with an end that is 5 mmHg too low or too high. Near the start the three lines lie together. At the end they fly apart. Each constant comes from the line through all 16 points.
 :::
 
 The figure shows why. Near the start much is left, and 5 mmHg do not matter. Near the end only 11 mmHg are left, and 5 of them are half. The logarithm makes this large. So the late points carry the least information and shout the loudest. Chapter 3 gives each point the weight that it has earned, and there you can also let the end free and find it from the curve.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p4-01-pairs-count-as-one from figs/P4/p4-01-pairs-count-as-one.py, function pairs; fig:rat-pairs-count-as-one -->
-<metadata id="m3-figure">{"name": "p4-01-pairs-count-as-one", "source": "figs/P4/p4-01-pairs-count-as-one.py", "function": "pairs", "labels": ["fig:rat-pairs-count-as-one"], "sha256": "3f4e425774aacb4db80d9a2bc9fbb7e298a450e4160f42cb43d502964a5b9fdf", "kind": "particles", "alt": "Two boxes of the same size. The left box has 24 single molecules of NO2. The right box has 12 single molecules of NO2 and 6 pairs, N2O4. Both have 24 nitrogen atoms, and the walls of the right box feel 18 molecules."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-pairs-count-as-one", "source": "figs/P4/p4-01-pairs-count-as-one.py", "function": "pairs", "labels": ["fig:rat-pairs-count-as-one"], "sha256": "38091c91c5d28fe14a7c6fcd6606ddce201aafefe0455091ee67888cc1590733", "kind": "particles", "alt": "Two boxes of the same size. The left box has 24 single molecules of NO2. The right box has 12 single molecules of NO2 and 6 pairs, N2O4. Both have 24 nitrogen atoms, and the walls of the right box feel 18 molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

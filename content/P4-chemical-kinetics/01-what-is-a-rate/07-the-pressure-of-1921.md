@@ -64,7 +64,7 @@ Do your own work first. These are our numbers.
 Did you expect this? The start and the readings go through the same $K$, and its error nearly drops out. But try to mend only half. Take 917 for the readings and keep the old start of 331.1, and the twelve points give 0.0863. That is 6 percent too low, and you did it with the better $K$. The 331.1 looks like a measured number, and it has the old $K$ in it.
 
 ::: pitfall pit:rat-computed-start (A start that nobody measured)
-Compute $K$ from $p_0 = 331.3$ and $P_\infty = 673.7$ mmHg. You get 809, very near to 813, and it looks like a fine test of the pairs. It is a circle. The authors put their $K$ in to get the start, and you only take it out again. Before you test a number with a table, ask which numbers of the table were read and which were computed.
+Compute $K$ from $p_0 = 331.3$ and $P_\infty = 673.7$ mmHg. You get 809, close to 813, and it looks like a fine test of the pairs. It is a circle. The authors put their $K$ in to get the start, and you only take it out again. Before you test a number with a table, ask which numbers of the table were read and which were computed.
 :::
 
 **What the data rule out.** That the raw pressure is a simple sum: no. If all $\ce{NO2}$ were single, all choices of points would give one constant, and they give 0.102, 0.0973 and 0.0935.

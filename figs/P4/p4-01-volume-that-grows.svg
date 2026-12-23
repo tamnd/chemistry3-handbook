@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.21pt" height="140.47pt" viewBox="0 0 369.21 140.47">
 <!-- figure p4-01-volume-that-grows from figs/P4/p4-01-volume-that-grows.py, function more_water; fig:rat-volume-that-grows -->
-<metadata id="m3-figure">{"name": "p4-01-volume-that-grows", "source": "figs/P4/p4-01-volume-that-grows.py", "function": "more_water", "labels": ["fig:rat-volume-that-grows"], "sha256": "d09cba009c216ec4a53fc9a8b03bd268e2e346800d85a8688c3aaff9448f1edf", "kind": "drawing", "alt": "Four glasses with the same 20 dots of salt, at 0, 1, 5 and 10 minutes. The water stands higher each time, at 100, 110, 150 and 200 millilitres. Right, a curve of the concentration, which falls from 0.100 to 0.050 moles per litre in ten minutes and gets flatter."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-volume-that-grows", "source": "figs/P4/p4-01-volume-that-grows.py", "function": "more_water", "labels": ["fig:rat-volume-that-grows"], "sha256": "8fe0a2f5bd11f28324cadebfa6e02f3f850bdfbd113f60a3431fa4de0a1e2e2e", "kind": "drawing", "alt": "Four glasses with the same 20 dots of salt, at 0, 1, 5 and 10 minutes. The water stands higher each time, at 100, 110, 150 and 200 millilitres. Right, a curve of the concentration, which falls from 0.100 to 0.050 moles per litre in ten minutes and gets flatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
