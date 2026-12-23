@@ -27,7 +27,7 @@ env:
 jobs:
   site:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 180 # the build of v0.1.14 was stopped after 45 minutes: 15,000 figures are drawn, and the book grows each day
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
