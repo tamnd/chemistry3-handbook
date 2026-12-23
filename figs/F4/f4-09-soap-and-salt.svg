@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-09-soap-and-salt from figs/F4/f4-09-soap-and-salt.py, function soap_and_salt; fig:grp-soap -->
-<metadata id="m3-figure">{"name": "f4-09-soap-and-salt", "source": "figs/F4/f4-09-soap-and-salt.py", "function": "soap_and_salt", "labels": ["fig:grp-soap"], "sha256": "3ff8aa8aa482906f38220a70990c3e3fa78a1d4c1525eace6253376b731a717c", "kind": "structure", "alt": "Two long zigzags of eighteen carbons. The upper one ends in the acid group and is octadecanoic acid, or stearic acid, a waxy solid. The lower one ends in C=O and O with a minus sign, and a sodium ion with a plus sign stands beside it: sodium octadecanoate, or sodium stearate, in a bar of soap."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-soap-and-salt", "source": "figs/F4/f4-09-soap-and-salt.py", "function": "soap_and_salt", "labels": ["fig:grp-soap"], "sha256": "251e39a43806e9a654c61479d853db44a2fd388cd2be8b7414bc767a2a5bd06b", "kind": "structure", "alt": "Two long zigzags of eighteen carbons. The upper one ends in the acid group and is octadecanoic acid, or stearic acid, a waxy solid. The lower one ends in C=O and O with a minus sign, and a sodium ion with a plus sign stands beside it: sodium octadecanoate, or sodium stearate, in a bar of soap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,1 +1,0 @@
-- Added: The frame of volume E1, Chemistry of Everyday Things: the notation and the quantities of the volume, 20 new concepts with their Vietnamese terms, and the first helpers for its figures: heads and tails, packs with labels, and maps of ideas.

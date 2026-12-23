@@ -1,1 +1,0 @@
-- Added: Sections 1.5 and 1.6, the coin lab and the lab on paper of P1 Chapter 1 in Vietnamese, with the Vietnamese labels of 15 figures.

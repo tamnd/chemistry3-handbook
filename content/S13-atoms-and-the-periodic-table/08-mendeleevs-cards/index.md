@@ -14,7 +14,7 @@ He even gave numbers for the oxide, the substance that the element makes with ox
 
 How can anybody know the boiling point of something that nobody has ever seen?
 
-He did not guess, and he was no magician. He had 63 cards. In this chapter you lay the same cards on the table. You will find the empty place yourself, and you will make the forecast yourself. In @sec:leave-a-gap the frame gets its picture, and you can see how far off you are.
+He did not guess, and he was no magician. He had facts about 63 elements. We write such facts on cards, and in this chapter you lay the cards on the table. You will find the empty place yourself, and you will make the forecast yourself. In @sec:leave-a-gap the frame gets its picture, and you can see how far off you are.
 
 ::: figure fig:men-three-views-periodic {fig=s13-08-three-views-periodic width=1}
 Four elements in three views. What you see are four different things. The atoms differ by one proton from each to the next. The symbols stand in a row, and each place has a number. The nuclei are drawn far too large.

@@ -189,7 +189,7 @@ You may well have named other layers. What all of you will find is that the repa
 :::
 
 ::: answer exr:rsk-a-near-miss-of-yours
-There is no single answer. For four slices that are open on 3, 2, 5 and 1 days out of ten, the number in (c) is 30 days in 10 000.
+There is no single answer. For four slices that are open on 3, 2, 5 and 1 days out of ten, the number in (c) is 30 days in 10,000.
 :::
 
 ::: solution exr:rsk-a-near-miss-of-yours
@@ -197,7 +197,7 @@ One example. (a) A bicycle came out of a gate, and a car braked in time. There w
 
 (b) Four slices: "one can see the road from the gate" (hole: the hedge), "the cyclist stops at the gate" (hole: the hurry), "the brakes work" (hole: they had not been looked at), "the driver looks" (no hole on that day). The arrow stops at the fourth.
 
-(c) With 10, 3, 5 and 1 days out of ten the parts are $1.0 \times 0.3 \times 0.5 \times 0.1 = 0.015$, or 150 days in 10 000. The hedge is there each day, so this slice counts for nothing. The number is too hopeful as well, because the holes are not independent: on a day when everybody is in a hurry, the cyclist and the driver look less, both of them.
+(c) With 10, 3, 5 and 1 days out of ten the parts are $1.0 \times 0.3 \times 0.5 \times 0.1 = 0.015$, or 150 days in 10,000. The hedge is there each day, so this slice counts for nothing. The number is too hopeful as well, because the holes are not independent: on a day when everybody is in a hurry, the cyclist and the driver look less, both of them.
 
 (d) The words tell you that the thing matters. The drawing shows where to work, here at the hedge. The number tells you whether it is worth it. Most people find the drawing best for the choice and the words best for telling others.
 :::

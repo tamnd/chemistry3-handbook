@@ -177,7 +177,7 @@
     vi: tác nhân nucleophile
   forms:
     en: [nucleophiles]
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/01-one-comes-one-goes
   prerequisites: [curved-arrow]
 - id: electrophile
   term:
@@ -185,7 +185,7 @@
     vi: tác nhân electrophile
   forms:
     en: [electrophiles]
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/01-one-comes-one-goes
   prerequisites: [curved-arrow]
 - id: leaving-group
   term:
@@ -193,7 +193,7 @@
     vi: nhóm rời
   forms:
     en: [leaving groups]
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/01-one-comes-one-goes
   prerequisites: [curved-arrow]
 - id: nucleophilic-substitution
   term:
@@ -201,7 +201,7 @@
     vi: phản ứng thế nucleophile
   forms:
     en: [nucleophilic substitutions]
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/01-one-comes-one-goes
   prerequisites: [nucleophile, leaving-group]
 - id: walden-inversion
   term:
@@ -209,12 +209,12 @@
     vi: nghịch đảo Walden
   forms:
     en: [Walden inversions]
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/02-inside-out
   prerequisites: [nucleophilic-substitution, stereocentre]
 - id: solvolysis
   term:
     en: solvolysis
-  home: O1/08-sn2-and-sn1
+  home: O1/08-sn2-and-sn1/03-the-crowded-door
   prerequisites: [nucleophilic-substitution]
 - id: elimination-reaction
   term:

@@ -1,0 +1,53 @@
+# S13, chapter 11. Melting points of group 1 from data/S13/element-cards. The reader foretells one member from the members above it.
+# Nobody has melted a piece of francium, so member 6 has no measured point. The still picture is figs/S13/s13-11-foretell-the-next-one.py.
+inputs:
+  - key: k
+    label: {en: "Member that you foretell, 3 to 6", vi: "Thành viên cần đoán, từ 3 đến 6"}
+    min: 3
+    max: 6
+    step: 1
+    start: 3
+  - key: guess
+    label: {en: "Your melting point, °C", vi: "Nhiệt độ nóng chảy bạn đoán, °C"}
+    min: 0
+    max: 100
+    step: 1
+    start: 98
+readout:
+  - key: last
+    label: {en: "The step before it", vi: "Bước ngay trước đó"}
+    unit: "°C"
+    digits: 1
+  - key: mine
+    label: {en: "Your step", vi: "Bước của bạn"}
+    unit: "°C"
+    digits: 1
+say:
+  high:
+    en: "Too high. The melting points go down the whole column, so the next one is lower."
+    vi: "Cao quá. Nhiệt độ nóng chảy giảm dần xuống cả cột, nên thành viên tiếp theo phải thấp hơn."
+  low:
+    en: "Too low. The steps shrink faster than this."
+    vi: "Thấp quá. Các bước còn thu nhỏ nhanh hơn thế."
+  near:
+    en: "Within 6 °C of the measured value, the open ring. The family told you this number."
+    vi: "Chỉ lệch chưa tới 6 °C so với giá trị đo được, là vòng tròn rỗng. Con số này do cả họ nguyên tố mách cho bạn."
+  nobody:
+    en: "A good forecast for francium, from 18 to 29 °C. Nobody can test it: there is never enough francium to melt."
+    vi: "Một dự đoán hợp lý cho franci, từ 18 đến 29 °C. Chưa ai kiểm tra được: không bao giờ có đủ franci để làm nóng chảy."
+  odd:
+    en: "This would break the row of the steps. For francium expect a step from 0 to 11 °C."
+    vi: "Giá trị này phá vỡ dãy các bước. Với franci, hãy chờ đợi một bước từ 0 đến 11 °C."
+checks:
+  - in: {k: 3, guess: 98}
+    out: {last: 82.7, mine: -0.2, say: high}
+  - in: {k: 3, guess: 60}
+    out: {last: 82.7, mine: 37.8, say: near}
+  - in: {k: 4, guess: 10}
+    out: {last: 34.1, mine: 53.7, say: low}
+  - in: {k: 5, guess: 25}
+    out: {last: 24.4, mine: 14.3, say: near}
+  - in: {k: 6, guess: 22}
+    out: {last: 10.8, mine: 6.5, say: nobody}
+  - in: {k: 6, guess: 60}
+    out: {last: 10.8, mine: -31.5, say: odd}

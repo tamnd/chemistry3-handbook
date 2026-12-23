@@ -1,0 +1,50 @@
+# E1, chapter 12. A bucket of coloured water that loses the same share in each hour and gets one spoon after each pause. The tops
+# come near to 1/(1 - 2^(-pause/half-life)) spoons. The still picture is figs/E1/e1-12-spoon-each-hour.py.
+inputs:
+  - key: pause
+    label: {en: "Pause between two spoons (h)", vi: "Khoảng cách giữa hai thìa (h)"}
+    min: 0.5
+    max: 6
+    step: 0.5
+    start: 1
+  - key: half
+    label: {en: "Half-life of the colour (h)", vi: "Thời gian bán hủy của màu (h)"}
+    min: 0.5
+    max: 3
+    step: 0.5
+    start: 1
+readout:
+  - key: top
+    label: {en: "The tops come near to", vi: "Các đỉnh tiến tới"}
+    unit: "spoons"
+    digits: 2
+  - key: low
+    label: {en: "The valleys come near to", vi: "Các đáy tiến tới"}
+    unit: "spoons"
+    digits: 2
+  - key: gone
+    label: {en: "Leaves between two spoons", vi: "Mất đi giữa hai thìa"}
+    unit: "%"
+    digits: 0
+say:
+  empty:
+    en: "Between two spoons nearly all of the colour leaves. The level swings from the bottom to the top."
+    vi: "Giữa hai thìa gần như toàn bộ màu mất đi. Mức màu dao động từ đáy lên đỉnh."
+  middle:
+    en: "The level climbs for some spoons, and then it swings between the same two heights."
+    vi: "Mức màu tăng trong vài thìa đầu, rồi dao động giữa hai độ cao không đổi."
+  full:
+    en: "The spoons come faster than the colour leaves. The level climbs high, and still it stops: there one spoon leaves in each pause."
+    vi: "Thìa đến nhanh hơn màu mất đi. Mức màu tăng cao, nhưng vẫn dừng: ở đó mỗi khoảng nghỉ mất đúng một thìa."
+# By hand: with a pause and a half-life of 1 h the tops come near to 1/(1 - 1/2) = 2 spoons, and the valleys to 1.
+checks:
+  - in: {pause: 1, half: 1}
+    out: {top: 2, low: 1, gone: 50, say: middle}
+  - in: {pause: 0.5, half: 1}
+    out: {top: 3.41421356237, low: 2.41421356237, gone: 29.2893218813, say: full}
+  - in: {pause: 2, half: 1}
+    out: {top: 1.33333333333, low: 0.333333333333, gone: 75, say: middle}
+  - in: {pause: 6, half: 1}
+    out: {top: 1.01587301587, low: 0.015873015873, gone: 98.4375, say: empty}
+  - in: {pause: 4, half: 3}
+    out: {top: 1.65796308718, low: 0.657963087178, gone: 60.3149737008, say: middle}

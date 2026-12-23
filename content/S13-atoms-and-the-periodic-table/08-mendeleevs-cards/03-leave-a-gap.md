@@ -2,7 +2,7 @@
 title: Leave a gap
 ---
 
-Now we play with the cards. @fig:men-sort-by-mass-only shows the first sixteen in one long line, with the light ones on the left. Each card has the mass on top and the highest oxide below.
+Now we play with the cards. @fig:men-sort-by-mass-only shows sixteen of them in one long line, from lithium on, with the light ones on the left. Hydrogen stays aside. Each card has the mass on top and the highest oxide below.
 
 ::: figure fig:men-sort-by-mass-only {fig=s13-08-sort-by-mass-only width=1}
 Sixteen cards in the order of the mass, as Mendeleev knew it in 1869. The line is broken only because the page is too narrow. Oxygen and fluorine have no oxide on the card.
@@ -18,11 +18,11 @@ Think of the line as a strip of paper. After some cards you cut it and begin a n
 The same sixteen cards in rows of 6, of 7 and of 8. Equal colours are equal oxides.
 :::
 
-With six in a row equal colours run off to the right, like a stair. With eight they run off to the left. With *seven* it all falls into place at once. Lithium, sodium and potassium stand under each other. So do beryllium, magnesium and calcium. Each column has one colour.
+With six in a row equal colours run off to the right, like a stair. With eight they run off to the left. With *seven* it all falls into place at once. Lithium, sodium and potassium stand under each other. So do beryllium, magnesium and calcium. Each column has one colour, but for the white cards of oxygen and fluorine, which have no oxide.
 
 One number, chosen well, has made a list into a table.
 
-@fig:men-two-orders-at-once shows why this is more than a pretty arrangement. The table now obeys *two* rules at once. The balance gives the order along the row. The formulas decide who stands below whom. The two have nothing to do with each other in the laboratory. Different people measured them in different rooms. Still they agree on every card, from lithium to calcium.
+@fig:men-two-orders-at-once shows why this is more than a pretty arrangement. The table now obeys *two* rules at once. The balance gives the order along the row, and the formulas decide who stands below whom. The two are no strangers to each other, because one needs a formula to get from a weighing to the mass of one atom. But nothing in a weighing says that the formulas must come back after seven cards. They do, on every card from lithium to calcium.
 
 ::: figure fig:men-two-orders-at-once {fig=s13-08-two-orders-at-once width=1}
 Two rules hold at the same time. Along the row the mass grows. Down the column the formulas stay the same.
@@ -70,7 +70,7 @@ A part of the sheet of 1869, turned so that it looks like our tables. Two places
 
 There are four places with a question mark and no name, at the masses 45, 68, 70 and 180. Two of them are our two holes: 68 in the line of aluminium, and 70 in the line of silicon. He even had a mass for each.
 
-Not all of the sheet is right. Some elements stand in a wrong line, and beside some symbols there is a question mark because he did not trust the mass. Two years later he had a better table, and he left the holes in it.
+Not all of the sheet is right. Some elements stand in a wrong line, and beside some symbols there is a question mark because he did not trust the mass. Uranium has the mass 116, about half of the true one. Two years later he had a better table, and he left the holes in it.
 
 ## Your forecast {#sec:men-your-forecast}
 
@@ -91,7 +91,7 @@ Mendeleev wrote: nearly 72. (One u is the measure of Chapter 4, close to the mas
 :::
 
 ::: example ex:men-germanium-density (The density of the missing element)
-Now the same with the density $\rho$ (say "roh"), the grams in one cubic centimetre:
+Now the same with the density $\rho$ (say it like the "row" of a table), the grams in one cubic centimetre:
 $$ \rho_1 = \qty{2.33}{g/cm^3}, \qquad \rho_2 = \qty{7.29}{g/cm^3}, \qquad \rho_3 = \qty{7.14}{g/cm^3}, \qquad \rho_4 = \qty{5.78}{g/cm^3} $$
 $$ \rho = \frac{\rho_1 + \rho_2 + \rho_3 + \rho_4}{4} = \qty{5.6}{g/cm^3} $$
 Mendeleev wrote: about 5.5.
@@ -141,7 +141,9 @@ Stories like this are often told as if Mendeleev was always right. He was not. @
 Three elements that Mendeleev foretold and nobody found [@mendeleev1897; @mendeleev1904].
 :::
 
-What is the difference between a good forecast and a bad one? Germanium had neighbours on all four sides. The two light gases stood outside the table, before hydrogen, with no neighbour above and none on the left. There the method has nothing to hold on to. A forecast is only as good as its neighbours.
+What is the difference between a good forecast and a bad one? Germanium had neighbours on all four sides. For the two light gases he had to add new places at the edge of the table [@mendeleev1904, pp. 26-28]. No known element stood above them, and none on the left. There the method has little to hold on to.
+
+Ekacadmium did have a neighbour above, and it failed all the same. With a mass of about 155 it falls among the elements from cerium to lutetium. That stretch of the row does not follow the staircase, and he expected normal columns there. Today mercury stands under cadmium, and there is no place between them. So a forecast is only as good as its neighbours, and as the rule along its row.
 
 ::: misconception mis:men-list-by-mass (The table is a list by mass)
 *"The periodic table is the list of the elements, ordered by mass."* That is only half of it. A list by mass is @fig:men-sort-by-mass-only. It has no holes, and it foretells nothing. The table begins where the formulas join in (@sec:men-fold-the-line).
@@ -153,7 +155,7 @@ We looked for a study that asks how many learners hold these two ideas, the list
 
 ::: check chk:leave-a-gap
 1. Why did Mendeleev leave *two* places free after zinc, and not one?
-2. A row has the masses 23, 24, 27, 28, 31 and a column has the oxides $\ce{R2O5}$. Which of the two rules is about the mass and which about the formula?
+2. A helper leaves only one place free after zinc and lays arsenic under silicon. Which of the two rules is broken now, and which one still holds?
 3. Chlorine has the mass 35.45, iodine 126.90, selenium 78.97 and krypton 83.80. Foretell the mass of bromine from all four.
 4. Which kind of result would have shown that the hole under silicon was nonsense?
 :::
