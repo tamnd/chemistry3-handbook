@@ -1,0 +1,56 @@
+# S13, chapter 6. Five atoms without names, and a fence that the reader moves along their prices. The prices are measured
+# ionization energies in eV (NIST Atomic Spectra Database), PRICES in figs/S13/_s13_06.py: carbon, lithium, silicon,
+# fluorine and neon. The still picture is figs/S13/s13-06-find-the-fence.py.
+inputs:
+  - key: a
+    label: {en: "Atom without a name", vi: "Nguyên tử không tên"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: k
+    label: {en: "The fence stands after electron", vi: "Hàng rào đứng sau electron thứ"}
+    min: 1
+    max: 9
+    step: 1
+    start: 2
+readout:
+  - key: times
+    label: {en: "The price grows here", vi: "Ở đây giá tăng gấp"}
+    unit: ""
+    digits: 1
+say:
+  small:
+    en: "This is an ordinary step. Look for a larger one."
+    vi: "Đây là một bước tăng bình thường. Hãy tìm một bước lớn hơn."
+  other:
+    en: "This is a step, but the list has a larger one. Go on."
+    vi: "Đây là một bước tăng, nhưng trong dãy còn bước lớn hơn. Hãy tìm tiếp."
+  leap:
+    en: "This is the largest step of the list. The atom has {outer} outer electrons. Which atom can it be?"
+    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có {outer} electron lớp ngoài. Đó có thể là nguyên tử nào?"
+  one:
+    en: "This is the largest step of the list. The atom has 1 outer electron. Which atom can it be?"
+    vi: "Đây là bước lớn nhất của dãy. Nguyên tử có 1 electron lớp ngoài. Đó có thể là nguyên tử nào?"
+  end:
+    en: "There is no price on the other side of the fence. Move it back."
+    vi: "Bên kia hàng rào không còn giá nào. Hãy lùi hàng rào lại."
+# By hand: 47.8878 / 24.3831 = 1.96; 392.0906 / 64.4935 = 6.08; 75.6401 / 5.3917 = 14.03; 166.767 / 45.1418 = 3.69;
+# 953.8983 / 185.1868 = 5.15; 1195.8082 / 239.097 = 5.00.
+checks:
+  - in: {a: 1, k: 2}
+    out: {times: 1.9639750482916447, say: small}
+  - in: {a: 1, k: 4}
+    out: {times: 6.079536697496647, outer: 4, say: leap}
+  - in: {a: 1, k: 1}
+    out: {times: 2.1654041188955886, say: other}
+  - in: {a: 1, k: 6}
+    out: {times: 0, say: end}
+  - in: {a: 2, k: 1}
+    out: {times: 14.028989001613592, say: one}
+  - in: {a: 3, k: 4}
+    out: {times: 3.6942922081086706, outer: 4, say: leap}
+  - in: {a: 4, k: 7}
+    out: {times: 5.151005903228524, outer: 7, say: leap}
+  - in: {a: 5, k: 8}
+    out: {times: 5.001351752635959, outer: 8, say: leap}
