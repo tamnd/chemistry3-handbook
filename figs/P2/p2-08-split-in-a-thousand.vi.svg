@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="112.75pt" viewBox="0 0 376.97 112.75">
 <!-- figure p2-08-split-in-a-thousand from figs/P2/p2-08-split-in-a-thousand.py, function split_in_a_thousand; fig:pro-split-in-a-thousand -->
-<metadata id="m3-figure">{"name": "p2-08-split-in-a-thousand", "source": "figs/P2/p2-08-split-in-a-thousand.py", "function": "split_in_a_thousand", "labels": ["fig:pro-split-in-a-thousand"], "sha256": "9a703abd32f432391819b6ccd34e7aa6500426e324268b5fc25f675a9ccfef81", "kind": "particles", "sidecar": "abbd19194bab34f68f7ce1aeb292767c7de376992404a97028fa64e9b6822a12", "alt": "Three fields with 1,000 dots each, one dot for each molecule of ethanoic acid. The split ones are coloured. With 0.83 moles in a litre there are 5, with 0.10 there are 13, and with 0.0010 there are 123."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-split-in-a-thousand", "source": "figs/P2/p2-08-split-in-a-thousand.py", "function": "split_in_a_thousand", "labels": ["fig:pro-split-in-a-thousand"], "sha256": "4b1015d278a6680d0d2b45c56e5265d769efc6e03d90fc0bcd3280184286b602", "kind": "particles", "sidecar": "b82d939cd3308f09999c3f73bc576d23f409386b73b7cca53127d3b3a625e3c7", "alt": "Three fields with 1000 dots each, one dot for each molecule of ethanoic acid. The split ones are coloured. With 0.83 moles in a litre there are 5, with 0.10 there are 13, and with 0.0010 there are 123."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

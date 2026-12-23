@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.46pt" height="180.66pt" viewBox="0 0 384.46 180.66">
 <!-- figure p2-08-rain from figs/P2/p2-08-rain.py, function rain; fig:pro-rain -->
-<metadata id="m3-figure">{"name": "p2-08-rain", "source": "figs/P2/p2-08-rain.py", "function": "rain", "labels": ["fig:pro-rain"], "sha256": "5684fc050141d38059e7fe99d94789a9ad07ce7079186c88608a5df02a108200", "kind": "drawing", "sidecar": "a53f70502bf0c3ced42b7e9cf14900059539602a651e22ee69b20d0084201dc3", "alt": "Left: about 2,350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: a drop that holds carbon dioxide, hydrogencarbonate and H3O+. Right: a pH scale from 3 to 8. Pure water is at 7, normal rain at 5.6 and acid rain between 4.2 and 4.4."}</metadata>
+<metadata id="m3-figure">{"name": "p2-08-rain", "source": "figs/P2/p2-08-rain.py", "function": "rain", "labels": ["fig:pro-rain"], "sha256": "84e26c27045cba655cd3209d343c7ba73f6915cc9965e66d18f29a2a2b11f459", "kind": "drawing", "sidecar": "3259ef91758bdde535624dfa05ca89a2df78edc6949e4d3b2b857dae35e3ee7c", "alt": "Left: about 2350 dots, the molecules of a bit of dry air. One of them is marked, and it is carbon dioxide. Middle: a drop that holds carbon dioxide, hydrogencarbonate and H3O+. Right: a pH scale from 3 to 8. Pure water is at 7, normal rain at 5.6 and acid rain between 4.2 and 4.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
