@@ -40,7 +40,7 @@ So the order is S, Al, P, Li. The first two are near each other, and the last on
 What would you ask if you had to answer for a factory of phones? First: how easily can the supply fail? Second: if it fails, how bad is it? These are two questions, so an element needs a place on a map and not a number on a line.
 
 ::: definition def:cri-critical-element (Critical element) {lean="none: a definition, with nothing to prove"}
-An element is *critical* for somebody when two things come together: its supply can fail easily, and much is lost if it fails. How the two are measured, and how much each measure counts, is a choice. So a statement that an element is critical is complete only with three more words: for whom, when, and by which measures.
+An element is a **critical element** for somebody when two things come together: its supply can fail easily, and much is lost if it fails. How the two are measured, and how much each measure counts, is a choice. So a statement that an element is critical is complete only with three more words: for whom, when, and by which measures.
 :::
 
 A large study did this for 62 metals with three axes. The third one was the harm to the environment. Each axis had several measures, all on a scale from 0 to 100, and all with the same weight [@graedel2015]. The highest risk of supply was found for elements of the groups 13 to 16 in rows 4 and 5. This is the home of this volume. The authors say openly that the equal weights are a choice.

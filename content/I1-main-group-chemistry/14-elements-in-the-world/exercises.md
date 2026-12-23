@@ -67,7 +67,7 @@ Then join the three sentences of one element with "and so" or "because".
 ## Two ideas together
 
 ::: exercise exr:cri-lake-that-fills {level=3 kind=derivation}
-A lake gets the flow $F$ of phosphorus, and the outflow is $M/\tau$. At first $M_0 = F\tau$. Then a town grows, and the inflow doubles for good. Show that $M(t) = F\tau\,(2 - \mathrm{e}^{-t/\tau})$. After which time is nine tenths of the rise done? Now the town builds a plant that stops all phosphorus at once. The lake has $\tau = \qty{8}{years}$. How long does it take until a quarter of the phosphorus is left? What do you tell a mayor who wants to see a clean lake after one year?
+A lake gets the flow $F$ of phosphorus, and the outflow is $M/\tau$. At first $M_0 = F\tau$. Then a town grows, and the inflow doubles for good. Show that $M(t) = F\tau\,(2 - \mathrm{e}^{-t/\tau})$. After which time is nine tenths of the rise done? Now the town builds a plant that stops all phosphorus at once. The lake has $\tau = 8$ years. How long does it take until a quarter of the phosphorus is left? What do you tell a mayor who wants to see a clean lake after one year?
 :::
 
 ::: exercise exr:cri-eighty-percent {level=3 kind=derivation}

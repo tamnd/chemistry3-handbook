@@ -29,7 +29,7 @@ title: Solutions
 1. Sodium: "Its salt is made of molecules $\ce{NaCl}$" is false, since the crystal has ions and no molecules. Phosphorus: "It comes back from the sea through the air" is false, for it has no gas that counts and returns with new land. Gallium: "It has mines of its own" is false, for it comes along with aluminium.
 2. Yours. Test each sentence: does it have a reason, and could it be false? If it cannot be false, it says nothing.
 3. For example question 1: $\ce{MgCl2}$ and not $\ce{MgCl}$, since the crystal pays back the second electron. And question 7 or 2: $\ce{Mg^2+}$ is small, so water and crystals both hold it strongly.
-4. In 1807 an electric current gave sodium and potassium. In 1860 and 1861 the light of a flame, spread into colours, gave cesium and rubidium.
+4. In 1807 an electric current gave sodium and potassium, and in 1808 the four metals from magnesium to barium. In 1860 and 1861 the light of a flame, spread into colours, gave caesium and rubidium.
 :::
 
 ## First steps

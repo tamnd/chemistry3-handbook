@@ -13,11 +13,11 @@ You need a pencil, a sheet of paper and ten labels of food. It takes about forty
 **Before you start.** This lab is reading only. All packs of food stay closed, and nothing is tasted. If there is fertilizer for the garden, its pack stays closed and where it stands. An adult reads the label aloud or takes a photograph of it, and a small child does not go along. Cleaners and medicines are not part of this lab. Leave them in their cupboard.
 
 1. *Guess first.* Which elements of the main groups, besides carbon, hydrogen and oxygen, will you find? Write five symbols.
-2. *Read.* For each pack write down every word that names a salt or an element. Examples are "calcium carbonate", "sodium phosphate", "iodized salt", "potassium".
+2. *Read.* For each pack write down every word that names an ionic substance or an element. Examples are "calcium carbonate", "sodium phosphate", "potassium iodate", "calcium".
 3. *Sort.* Draw the eight columns of the main groups and mark each element that you found. How many times did you meet each one?
-4. *From sodium to salt.* Some labels give sodium and others give salt. Multiply the sodium by 2.54 to compare them. Where does this number come from?
-5. *How much for a day?* Take the pack from which you eat most often. How much salt is in one portion? Compare it with 6 g for an adult. Children between 7 and 10 years have 5 g as their limit, and those between 4 and 6 have 3 g.
-6. *Iodine.* Does your salt have iodine in it? In which form, iodide or iodate? How many millionths of a gram are in 5 g?
+4. *Two ways to say it.* Some labels give the sodium, and others give the $\ce{NaCl}$ by its kitchen name. Multiply the sodium by 2.54 to compare them. Where does this number come from?
+5. *How much for a day?* Take the pack from which you eat most often. How much $\ce{NaCl}$ is in one portion? Compare it with 6 g for an adult. Children between 7 and 10 years have 5 g as their limit, and those between 4 and 6 have 3 g.
+6. *Iodine.* Does the $\ce{NaCl}$ in your kitchen have iodine in it? In which form, iodide or iodate? How many millionths of a gram are in 5 g?
 7. *What is missing?* Which elements does the plant need that made your rice? Look at the three numbers on the photograph of the fertilizer, or ask somebody who has a garden.
 
 :::
@@ -62,7 +62,7 @@ The numbers for helium, in million cubic metres: United States 81, Qatar 64, Rus
 3. *List B.* Leave out $C$. The mark is $(10H + 10R/3)/2$. Fill the column and number the elements again.
 4. *Compare.* Which element falls most from A to B? Which one climbs most? Which stays where it was?
 5. *Look for the choice.* The marks for $R$ came from one paragraph for each element, and somebody turned words into numbers. Change one of them by 1. How far does the element move?
-6. *What is not in the table?* Name two things that you would want to know before you call an element critical for your country. <!-- chb:allow W006 the reader does want something here -->
+6. *What is not in the table?* Name two things that you have to know before you call an element critical for your country.
 
 :::
 
@@ -78,4 +78,4 @@ Two orders of the same twelve elements. Left, list A with three measures. Right,
 
 Gallium is first in both, and tin is last in both. Sulfur falls from the second place to the fifth, because it lives from coming along. Phosphorus climbs from the sixth place to the third. Between these ends you can move an element by two or three places without telling a lie.
 
-**What is missing** is a long list: the price, the stocks, how long a new mine takes, who quarrels with whom, and what the digging does to the people who live there. A mark from 0 to 10 looks more exact than it is. Read the first four and the last four, and leave the middle open.
+The table leaves out a long list: the price, the stocks, how long a new mine takes, who quarrels with whom, and what the digging does to the people who live there. A mark from 0 to 10 looks more exact than it is. Read the first four and the last four, and leave the middle open.
