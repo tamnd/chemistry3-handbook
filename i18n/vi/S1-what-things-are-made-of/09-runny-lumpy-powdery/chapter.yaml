@@ -1,11 +1,11 @@
 title: Lỏng, cục, bột
-budget: 16
+budget: 22
 concepts: []
 figures: [s1-09-two-trays, s1-09-pour-three, s1-09-tilt-the-jar, s1-09-honey-is-runny, s1-09-beach-hand-grain, s1-09-one-pebble-many-pebbles, s1-09-what-a-lens-does, s1-09-sand-salt-sugar, s1-09-lump-grains-powder, s1-09-stone-to-sand, s1-09-lab-jar-steps, s1-09-lab-draw-a-grain, s1-09-problem-flat-or-heap, s1-09-problem-which-jar, s1-09-problem-in-a-row, s1-09-problem-which-grains]
 sims: []
 data: []
 sources: [stachel1986, poisoncontrolsalt2026, poisoncontrol2026, poisoncontrolfirstaid2026, sugartypes2026, toolboxrepose2026, kingsand2026, wikipediasalt2026]
 source: content/S1-what-things-are-made-of/09-runny-lumpy-powdery/chapter.yaml
-source_hash: 17c72c0e
+source_hash: 10ef2743
 translator: agent:vi-2026-12
 reviewed_by: ""
