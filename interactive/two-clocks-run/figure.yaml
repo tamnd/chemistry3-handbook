@@ -1,0 +1,56 @@
+# O1, chapter 8. Sixty molecules of 2-iodooctane that exchange their iodine, one act after the other, simulated. Each act picks a molecule by
+# chance and gives it a new iodine. With the first rule each act turns the molecule, with the second rule one half of the acts do. The random
+# numbers come from a fixed rule (Park and Miller), so that the same choice gives the same picture. The still picture is
+# figs/O1/o1-08-two-clocks-run.py, with 30 acts.
+inputs:
+  - key: rule
+    label: {en: "Rule: 1 each act turns, 2 half of the acts turn", vi: "Quy tắc: 1 mỗi lần đều lật, 2 một nửa số lần lật"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: acts
+    label: {en: "Acts of exchange", vi: "Số lần trao đổi"}
+    min: 0
+    max: 120
+    step: 1
+    start: 30
+  - key: run
+    label: {en: "Run number", vi: "Lần chạy số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: fresh
+    label: {en: "Molecules with a new iodine", vi: "Phân tử có iodine mới"}
+    digits: 0
+  - key: turned
+    label: {en: "Turned molecules", vi: "Phân tử đã lật"}
+    digits: 0
+  - key: left
+    label: {en: "Rotation that is left", vi: "Phần góc quay còn lại"}
+    unit: "%"
+    digits: 0
+  - key: want
+    label: {en: "By the rule for many molecules", vi: "Theo quy tắc cho rất nhiều phân tử"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "No act yet. All sixty molecules have the first hand, and the rotation is full."
+    vi: "Chưa có lần nào. Cả sáu mươi phân tử còn dạng tay ban đầu, và góc quay còn đủ."
+  each:
+    en: "Each act turns its molecule. A molecule that is hit two times is back in the first hand, but its iodine is new."
+    vi: "Mỗi lần trao đổi đều lật phân tử. Phân tử bị chọn hai lần trở lại dạng tay ban đầu, nhưng iodine của nó là mới."
+  half:
+    en: "Half of the acts turn the molecule, by chance. The iodine moves in as fast as before, but the rotation falls more slowly."
+    vi: "Một nửa số lần trao đổi lật phân tử, một cách ngẫu nhiên. Iodine mới vào nhanh như trước, nhưng góc quay giảm chậm hơn."
+# Computed a second time in Python by figs/O1/o1-08-two-clocks-run.py. The rule is exp(-2 acts/60) and exp(-acts/60).
+checks:
+  - in: {rule: 1, acts: 0, run: 1}
+    out: {fresh: 0, turned: 0, left: 100, want: 100, say: start}
+  - in: {rule: 1, acts: 30, run: 1}
+    out: {fresh: 24, turned: 18, left: 40, want: 36.787944117144235, say: each}
+  - in: {rule: 2, acts: 60, run: 1}
+    out: {fresh: 36, turned: 22, left: 26.666666666666668, want: 36.787944117144235, say: half}

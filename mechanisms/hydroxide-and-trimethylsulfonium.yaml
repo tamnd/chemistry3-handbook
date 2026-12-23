@@ -1,0 +1,11 @@
+# The pair of the hydroxide ion makes a bond to carbon, and in the same step the pair of the C-S bond leaves with sulfur. The group that leaves has no charge.
+id: hydroxide-and-trimethylsulfonium
+name: the hydroxide ion and the trimethylsulfonium ion
+states:
+  - smiles: "[H:1][O-:2].[CH3:3][S+:4]([CH3:5])[CH3:6]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [2.1, 0], 4: [3.2, 0], 5: [3.75, 0.95], 6: [3.75, -0.95]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4}
+  - smiles: "[H:1][O:2][CH3:3].[S:4]([CH3:5])[CH3:6]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [1, 0], 4: [2.6, 0], 5: [3.15, 0.95], 6: [3.15, -0.95]}

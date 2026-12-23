@@ -1,0 +1,52 @@
+# O1, chapter 8. The exchange at a CH3 group, moved by hand. The slider gives the part n of the new bond, and 1 - n is the part of the old one. The rule of
+# the drawing is that of umbrella() in figs/O1/_o1_08.py: a bond of the part n is longer by 0.6 ln(1/n) angstroms, and the lean of the hydrogen atoms goes
+# evenly from one side to the other. It is a rule for a picture and not a measurement. The still picture is figs/O1/o1-08-umbrella-turns.py.
+uses: space
+inputs:
+  - key: part
+    label: {en: "Part of the new bond, percent", vi: "Phần của liên kết mới, phần trăm"}
+    min: 2
+    max: 98
+    step: 2
+    start: 26
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: new
+    label: {en: "From O to C, by the rule", vi: "Từ O đến C, theo quy tắc"}
+    unit: "Å"
+    digits: 2
+  - key: old
+    label: {en: "From C to Br, by the rule", vi: "Từ C đến Br, theo quy tắc"}
+    unit: "Å"
+    digits: 2
+  - key: lean
+    label: {en: "Lean of the hydrogen atoms to the right", vi: "Độ ngả sang phải của các nguyên tử hydrogen"}
+    unit: "°"
+    digits: 0
+say:
+  before:
+    en: "The three hydrogen atoms lean to the left, away from bromine."
+    vi: "Ba nguyên tử hydrogen ngả sang trái, ra xa bromine."
+  top:
+    en: "The three hydrogen atoms stand upright, in one plane with carbon. This is the top of the hill."
+    vi: "Ba nguyên tử hydrogen đứng thẳng, cùng một mặt phẳng với carbon. Đây là đỉnh đồi."
+  after:
+    en: "The three hydrogen atoms lean to the right, away from oxygen. The umbrella is inside out."
+    vi: "Ba nguyên tử hydrogen ngả sang phải, ra xa oxygen. Chiếc ô đã lộn ngược."
+# By hand: 1.43 + 0.6 ln 2 = 1.8459, 1.94 + 0.6 ln 2 = 2.3559, and at 98 percent asin(0.96/3) = 18.66 degrees.
+checks:
+  - in: {part: 50, turn: 0, tilt: 0}
+    out: {new: 1.8458883083359672, old: 2.355888308335967, lean: 0, say: top}
+  - in: {part: 98, turn: 0, tilt: 0}
+    out: {new: 1.4421216243905117, old: 4.287213803256886, lean: 18.66292488494248, say: after}

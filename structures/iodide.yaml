@@ -1,0 +1,8 @@
+id: iodide
+name: iodide ion
+vi: ion iodide
+formula: I
+charge: -1
+smiles: "[I-]"
+pairs: [4]
+layout: {by: hand, xy: [[0, 0]]}
