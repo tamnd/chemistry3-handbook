@@ -1,0 +1,14 @@
+key: laidler1983
+type: article
+authors: [Keith J. Laidler, M. Christine King]
+title: "Development of transition-state theory"
+journal: "The Journal of Physical Chemistry"
+volume: 87
+number: 15
+year: 1983
+pages: 2657-2664
+doi: 10.1021/j100238a002
+open: false
+note: "A history of the theory of the pass. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/08: "Named as the place where the history is told."
