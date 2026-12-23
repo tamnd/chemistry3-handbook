@@ -17,7 +17,7 @@ The operator of the energy as a machine. A function goes in, two parts work on i
 A rule that makes a function out of a function is an **operator**. We write it as a letter with a hat. The two parts are $\hat T$, for the energy of motion, and $\hat V$. The whole machine is $\hat H$:
 $$ \hat H = \hat T + \hat V, \qquad \hat T = -\frac{\hbar^2}{2m_\mathrm{e}}\frac{\mathrm{d}^2}{\mathrm{d}x^2}, \qquad \hat V = V(x)\,\cdot $$ {#eq:ope-hamiltonian}
 
-$\hat H$ has the name **Hamilton operator**, or *Hamiltonian*, after William Rowan Hamilton. With it the wave equation (@law:box-wave-equation) shrinks to
+$\hat H$ has the name *Hamilton operator*, or *Hamiltonian*, after William Rowan Hamilton. With it the wave equation (@law:box-wave-equation) shrinks to
 $$ \hat H\psi = E\psi. $$ {#eq:ope-short}
 
 Do not cancel the $\psi$ on both sides. On the left stands a machine and what goes into it. On the right stands a number times a function. The equation says something special, and we shall see now how special it is.
@@ -43,7 +43,7 @@ The operator $\hat T$ on four functions in a box. The upper row goes in, the low
 The first two functions pass the machine and keep their shape. They only get higher or lower. The machine cannot do more to them than multiply them by a number. This is rare, and it has a name.
 
 ::: definition def:ope-eigenfunction (Eigenfunction and eigenvalue) {lean="none: a word for a function that is only multiplied"}
-A function $\psi$ that is not zero everywhere is an **eigenfunction** of the operator $\hat A$ when
+A function $\psi$ that is not zero everywhere is an *eigenfunction* of the operator $\hat A$ when
 $$ \hat A\psi = a\psi $$ {#eq:ope-eigen}
 with a number $a$, the same at each place. The number is the *eigenvalue*.
 :::
@@ -56,7 +56,7 @@ You have used this test before. In Chapter 2 it had the name "the bend divided b
 
 In F1 a matrix did the same with arrows. Most arrows were turned, and a few were only stretched (@def:eig-value). Is an operator a matrix in disguise? Let us make one and see.
 
-Put four beads into the box of 1 nm, at 0.2, 0.4, 0.6 and 0.8 nm, and forget everything between them. A function is then a list of four heights. The bend at a bead comes from its neighbours: left neighbour plus right neighbour minus twice the bead itself, divided by the square of the distance (@sec:eig-string in F1). The factor in front is $0.0381/0.2^2 = 0.952$ eV. So $\hat T$ becomes a table of numbers,
+Put four beads into the box of 1 nm, at 0.2, 0.4, 0.6 and 0.8 nm, and forget everything between them. A function is then a list of four heights. The bend is the change of the slope, so it comes from the two neighbours of a bead. Take the slope to the right neighbour, subtract the slope from the left one, and divide by the distance. What stands there is left neighbour plus right neighbour minus twice the bead itself, divided by the square of the distance. The factor in front is $0.0381/0.2^2 = 0.952$ eV. So $\hat T$ becomes a table of numbers,
 $$ \mathsf T = \qty{0.952}{eV} \times \begin{pmatrix} 2 & -1 & 0 & 0\\ -1 & 2 & -1 & 0\\ 0 & -1 & 2 & -1\\ 0 & 0 & -1 & 2\end{pmatrix}. $$ {#eq:ope-bead-matrix}
 
 This is the matrix of the string of beads in F1. Its lowest eigenvalue is 0.364 eV. The true level is 0.376. Four beads already come within 4 %.
@@ -111,7 +111,7 @@ Multiply level 1 by level 2, place by place, and look at the area. In the left h
 The product of levels 1 and 2, and the product of levels 1 and 3. As much area lies over the axis as under it.
 :::
 
-For two arrows the sum of the products of their entries is zero when they stand at right angles. A function is an arrow with endlessly many entries, and the sum has become an area. So we say that these two functions are at right angles, too. The word is **orthogonal**, and the property is **orthogonality**.
+For two arrows the sum of the products of their entries is zero when they stand at right angles. A function is an arrow with endlessly many entries, and the sum has become an area. So we say that these two functions are at right angles, too. The word is *orthogonal*, and the property is **orthogonality**.
 
 In F1 the eigenvectors of a symmetric matrix were at right angles (@der:eig-orthogonal). The reason carries over. A symmetric matrix may change from one arrow to the other in a product. The operator $\hat H$ may do so, too:
 $$ \int \phi\,\hat H\psi\,\mathrm{d}x = \int \psi\,\hat H\phi\,\mathrm{d}x $$ {#eq:ope-change-sides}

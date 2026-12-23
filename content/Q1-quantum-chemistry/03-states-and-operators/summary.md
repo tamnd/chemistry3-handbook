@@ -15,7 +15,7 @@ A state in the middle, and what you can do with it: send it through an operator,
 - *Waves that travel.* A flat square needs two numbers at each place, so one complex number. The turn along the line is the momentum (@law:ope-momentum), and the turn in time is the energy (@law:ope-time).
 - *Standing still.* In a state of one energy all hands turn together, and no cloud moves (@sec:ope-stands-still).
 - *Sums.* With two energies the cloud swings, once in $h/(E_2 - E_1)$ (@der:ope-swing). One measurement gives one of the levels, with the chance $\lvert c_j\rvert^2$ (@law:ope-shares).
-- *Not sharp together.* The order of $\hat x$ and $\hat p$ matters, so no state has both sharp (@def:ope-commutator). The product of the spreads is never below $\hbar/2$ (@law:ope-uncertainty).
+- *Not sharp together.* The order of $\hat x$ and $\hat p$ matters, so no state has both sharp (@def:ope-commutator). The product of the spreads is never below $\hbar/2$ (@thm:ope-uncertainty).
 - *The page.* Six rules, and the sixth comes in Chapter 6 (@sec:ope-page).
 
 ## The formulas and their limits

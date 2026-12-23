@@ -71,7 +71,7 @@ Let $\psi$ be a real function that is zero at both walls of a box.
 There is a second way to the energy of motion. For functions that are zero at the walls
 $$ \langle T\rangle = \frac{\hbar^2}{2m_\mathrm{e}}\int \psi'^2\,\mathrm{d}x. $$
 
-- *(a)* Derive it from @eq:ope-average. Step 2 of @der:ope-uncertainty helps.
+- *(a)* Derive it from @eq:ope-average. Step 2 in the proof of @thm:ope-uncertainty helps.
 - *(b)* Draw three things one under the other for the tent of @exr:ope-tent: the function, its slope, and the square of its slope. Mark the area that is the energy.
 - *(c)* Compute $\langle T\rangle$ for the tent and compare it with level 1 and with the parabola.
 - *(d)* The tent has no bend, except at one point. What goes wrong with the first way?

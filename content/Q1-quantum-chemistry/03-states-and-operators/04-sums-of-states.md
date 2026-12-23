@@ -47,7 +47,11 @@ A swinging cloud of charge is a small antenna. Its frequency is one over 3.67 fs
 Yes, in krypton. When a strong and short flash of light tears an electron out of a krypton atom, the ion that stays behind can be in a sum of two states. Their energies differ by 0.666 eV [@kramida2024]. @eq:ope-swing-time gives for this
 $$ t_\mathrm{s} = \frac{\const[6]{h}}{\qty{0.666}{eV}} = \qty{6.21}{fs}. $$
 
-In 2010 a group from Garching, Berkeley and other places followed such ions with a second flash, shorter than a femtosecond. From the light that the ions took out of this flash they read the state of the ions. By changing the time between the flashes they saw the electrons move, in steps below one femtosecond and over several of them [@goulielmakis2010]. The clock of the electrons is real.
+::: experiment xp:ope-krypton (Electrons on time)
+In 2010 a group from Garching, Berkeley and other places followed such ions with a second flash, shorter than a femtosecond. From the light that the ions took out of this flash they read the state of the ions. By changing the time between the flashes they saw the electrons move, in steps below one femtosecond and over several of them [@goulielmakis2010].
+:::
+
+The clock of the electrons is real.
 
 ## What does one ask for an energy? {#sec:ope-one-energy}
 
@@ -59,7 +63,11 @@ You will find 0.376 eV or 1.504 eV. You will never find 0.940 (@fig:ope-one-ener
 One hundred energies, measured one after the other on boxes in the same sum of levels 1 and 2. Drawn by a program. The dashed line is the mean of the hundred, and no mark lies on it.
 :::
 
-This, too, has been done with single particles. In 1993 a group held one ion of mercury in a trap and brought it into a sum of two of its states, with shares that they could choose. For one ion the result of a measurement was uncertain, except when one of the two shares was zero. It was most uncertain when both were equal [@itano1993].
+This, too, has been done with single particles.
+
+::: experiment xp:ope-one-ion (One ion of mercury)
+In 1993 a group held one ion of mercury in a trap and brought it into a sum of two of its states, with shares that they could choose. For one ion the result of a measurement was uncertain, except when one of the two shares was zero. It was most uncertain when both were equal [@itano1993].
+:::
 
 ## A share is an area {#sec:ope-share-area}
 
@@ -86,7 +94,7 @@ So the parabola is level 1 to 99.86 %. The sum of all squares is one. This looks
 
 | Level | Chance | Energy, eV | Product, eV |
 | ---: | ---: | ---: | ---: |
-| 1 | 0.99855 | 0.376 | 0.37549 |
+| 1 | 0.99856 | 0.376 | 0.37549 |
 | 3 | 0.00137 | 3.384 | 0.00464 |
 | 5 | 0.00006 | 9.401 | 0.00060 |
 | 7 and more | 0.00001 | | 0.00027 |
@@ -94,7 +102,7 @@ So the parabola is level 1 to 99.86 %. The sum of all squares is one. This looks
 
 The area with the operator gave 0.381 eV, in @ex:ope-parabola-energy. Two roads, one number. The rule for the average and the rule for the shares belong together.
 
-::: law law:ope-shares (The chance of a result) {evidence=itano1993 lean="none: a law of nature, checked by counting"}
+::: law law:ope-shares (The chance of a result) {evidence=xp:ope-one-ion lean="none: a law of nature, checked by counting"}
 Write a normalized state as a sum of the eigenfunctions of an operator, $\psi = \sum_j c_j\psi_j$. A measurement of the quantity gives one of the eigenvalues. The chance of the eigenvalue $a_j$ is
 $$ P_j = \lvert c_j\rvert^2. $$ {#eq:ope-chance-of-result}
 If several eigenfunctions have the same eigenvalue, their chances add.

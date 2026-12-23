@@ -72,14 +72,14 @@ Level 1 has the smallest product, and higher levels have more (@fig:ope-products
 The product of the two spreads for the first ten levels of a box, in units of $\hbar$. The line at 0.5 is the limit.
 :::
 
-::: law law:ope-uncertainty (The uncertainty relation) {evidence=hilgevoord2016 lean="none: proved in the text for real functions"}
+::: theorem thm:ope-uncertainty (The uncertainty relation) {lean="none: the proof is one square that is never negative, given here for real functions"}
 For the place and the momentum of a particle along one direction, in each state,
 $$ \Delta x\,\Delta p \ge \frac{\hbar}{2}. $$ {#eq:ope-uncertainty}
 :::
 
 This is the **uncertainty principle**, and it carries the name of Werner Heisenberg. He gave the idea in 1927. Earle Hesse Kennard gave the exact form with the two spreads and proved it in the same year [@hilgevoord2016]. For a real function you can prove it with one square.
 
-::: derivation der:ope-uncertainty (Why one half?) {lean="none: a square is never negative, and the lowest point of a parabola"}
+::: proof
 *Step 1.* Put the zero of $x$ at the average place. Then $\langle x\rangle = 0$, and $(\Delta x)^2$ is the area under $x^2\psi^2$. We call it $A$.
 
 *Step 2.* The average momentum of a real function is zero. So $(\Delta p)^2 = \langle\hat p^2\rangle = -\hbar^2\int\psi\psi''\,\mathrm{d}x$. The product $\psi\psi'$ has the derivative $\psi'^2 + \psi\psi''$, and it is zero at both ends. So the area under $-\psi\psi''$ is the area under $\psi'^2$. We call it $B$, and $(\Delta p)^2 = \hbar^2B$.

@@ -45,7 +45,7 @@ So the momentum sits in the turning of the hands. What reads it out? The derivat
 $$ \frac{\mathrm{d}}{\mathrm{d}x}\,\mathrm{e}^{\mathrm{i}kx} = \mathrm{i}k\,\mathrm{e}^{\mathrm{i}kx}. $$
 Look: what comes out is the function that went in, times a number. The wave that travels is an eigenfunction of the derivative. The number is $\mathrm{i}k$, and we would like to have $\hbar k$. So multiply by $-\mathrm{i}\hbar$, since $-\mathrm{i}\times\mathrm{i} = 1$.
 
-::: law law:ope-momentum (The operator of the momentum) {evidence=davisson1927 lean="none: an assignment that experiments support"}
+::: law law:ope-momentum (The operator of the momentum) {evidence=xp:orb-nickel lean="none: an assignment that experiments support"}
 The momentum along $x$ belongs to the operator
 $$ \hat p = -\mathrm{i}\hbar\,\frac{\mathrm{d}}{\mathrm{d}x}. $$ {#eq:ope-momentum}
 Its eigenfunctions are the waves $\mathrm{e}^{\mathrm{i}kx}$, and their eigenvalues are $\hbar k$.
@@ -95,7 +95,7 @@ The capital $\Psi$ says that time is in the function. Wait a moment, and the han
 
 Again we ask what reads the energy out. The derivative with respect to time gives $-\mathrm{i}\omega$ times the function. So $\mathrm{i}\hbar$ times this derivative gives $\hbar\omega = E$. But $\hat H$ gives $E$, too. Put the two side by side, and there is the law that says how each state goes on.
 
-::: law law:ope-time (How a state changes) {evidence=goulielmakis2010 lean="none: a law of nature, not a theorem"}
+::: law law:ope-time (How a state changes) {evidence=xp:ope-krypton lean="none: a law of nature, not a theorem"}
 As long as nobody measures, the state of an electron changes with time by
 $$ \mathrm{i}\hbar\,\frac{\partial\Psi}{\partial t} = \hat H\Psi. $$ {#eq:ope-time}
 :::

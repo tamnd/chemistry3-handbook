@@ -76,7 +76,7 @@ Two clouds with one average and different spreads. The bar goes one spread to ea
 Back to the ten strips. The strips lie 0.45, 0.35, 0.25, 0.15 and 0.05 from the middle. The squares, each times its chance, add up to 0.0715, and the root is 0.267. So the spread is 27 % of the box.
 
 ::: definition def:ope-spread (Spread of a place) {lean="none: a mean of squares, and its root"}
-The **spread** of the place in a state is $\Delta x$, with
+The *spread* of the place in a state is $\Delta x$, with
 $$ (\Delta x)^2 = \int (x - \langle x\rangle)^2\,\psi^2\,\mathrm{d}x = \langle x^2\rangle - \langle x\rangle^2. $$ {#eq:ope-spread}
 :::
 
