@@ -1,1 +1,0 @@
-- Safety: The list of materials for home labs has wheat flour now, at most 100 g, from high school up. Raw flour and raw dough are never eaten or tasted, the vessel of a dough with yeast stays open, and the rest goes into the bin and not into the sink.

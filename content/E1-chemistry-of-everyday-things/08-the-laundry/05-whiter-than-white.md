@@ -60,7 +60,7 @@ Chemistry, warmth, time and movement clean together. When one of them is made sm
 Three washes with the same result. Left: a boil wash in an old kettle. Middle: a wash at 40 °C with a modern powder. Right: by hand in a basin. The sizes of the pieces show the idea and were not measured.
 :::
 
-Look at the left circle. It has much warmth and little chemistry. On the right, hands do the moving. In the middle, much of the warmth of the old wash was replaced by enzymes and by the helper of the bleach. That is what sixty years of laundry chemistry were about.
+Look at the left circle. It has plenty of warmth and little chemistry. On the right, hands do the moving. In the middle, much of the warmth of the old wash was replaced by enzymes and by the helper of the bleach. That is what sixty years of laundry chemistry were about.
 
 Movement is easy to forget. Why does a drum turn and stop, and turn the other way? Its ribs lift the cloth out of the water, and it falls back (@fig:lau-drum). Each fall squeezes the water out of the fibres, and fresh water runs in. If the drum is stuffed, nothing can fall. If it turns too fast, everything sticks to the wall. The sand on our shirt needs this and nothing else. No molecule in the box does anything to sand. Water shakes it loose and carries it away.
 
@@ -94,7 +94,7 @@ The number on the electricity meter does not depend on how clean the shirt gets.
 
 - **Fat.** Butter is soft at 30 °C, and beef fat is still hard. Hard fat is a hard case for a surfactant.
 - **Bleach.** Without the helper, peroxide does little at 30 °C.
-- **Living things.** This is the limit to know. In 2025 a group washed worn clothes in a usual household wash without a bleach. The smell got better. The number of bacteria on the cloth did not fall [@diezlopez2025]. The authors write that it takes 60 °C and more, or an oxidizing substance, to bring it down.
+- **Living things.** This is the limit to know. In 2025 a group washed worn T-shirts of synthetic cloth in a wool cycle at about 30 °C, without a bleach. The smell got better. But there were more living bacteria on the cloth than before, and many of them came from the machine [@diezlopez2025]. The authors write that it takes 60 °C and more, or an oxidizing substance, to bring it down.
 
 For a shirt that was worn for a day this does not matter much. When somebody in the house is ill, it can matter, and then the advice of your health authority counts and not a chapter on chemistry.
 

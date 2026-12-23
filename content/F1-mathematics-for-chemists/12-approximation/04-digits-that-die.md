@@ -23,7 +23,7 @@ Two weighings and their difference. Each reading is uncertain by 0.0001 g, and t
 
 Nothing false has been *added*. The last digit is uncertain by one or two units, as it was before. But first this stood beside 18 g, and now it stands beside 0.0167 g. It is the question of @sec:apx-compare again: small beside what?
 
-::: derivation der:apx-lost (How much a difference loses)
+::: derivation der:apx-lost (How much a difference loses) {lean="none: an estimate of a size, where two uncertainties add in the worst case"}
 Let $a$ and $b$ be two numbers that are nearly equal, and let each be uncertain by the small share $\delta$ of itself. Then each may be off by about $a\delta$. In the worst case one is too high and the other too low, and $a - b$ is off by $2a\delta$. As a share of the difference this is
 $$ \frac{2a\,\delta}{a - b} = 2\delta \times \frac{a}{a - b}. $$ {#eq:apx-lost}
 :::
@@ -48,6 +48,11 @@ $$ (R - K_\mathrm{a})(R + K_\mathrm{a}) = R^2 - K_\mathrm{a}^2 = 4K_\mathrm{a}c.
 On paper the two squares $K_\mathrm{a}^2$ cancel exactly, before any digit is rounded. Divide by $2(R + K_\mathrm{a})$:
 <!-- chb:allow U003 pure numbers of mol/L, and R is a root and not the gas constant -->
 $$ h = \frac{R - K_\mathrm{a}}{2} = \frac{2K_\mathrm{a}c}{K_\mathrm{a} + \sqrt{K_\mathrm{a}^2 + 4K_\mathrm{a}c}}. $$ {#eq:apx-good-form}
+:::
+
+::: lean der:apx-conjugate
+<!-- chb:allow U003 pure numbers, and not the quantities with these letters elsewhere -->
+**A computer checked this.** Lean checked that the two forms are equal when $K_\mathrm{a}$ is above zero and $c$ is not below zero. It also checked that this $h$ solves @eq:apx-quadratic, and that no other number does so without being negative. Lean works here with exact numbers. So the proof says nothing about the digits that a calculator loses.
 :::
 
 @eq:apx-bad-form and @eq:apx-good-form are equal for every $K_\mathrm{a}$ and $c$. In algebra they are one formula. In a calculator they are two. The new one has only a sum in it, and a sum of two positive numbers loses nothing.

@@ -1,0 +1,1 @@
+- Safety: the pipe cleaner, a soft steel wire, is a new material for home labs from the middle school on (`style/materials.yaml`): at most five pieces, an adult, taped ends and safety glasses.

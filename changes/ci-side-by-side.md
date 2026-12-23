@@ -1,1 +1,0 @@
-- Changed: The checks of a pull request take less time. The Go tests and the two runs of `chb check` run side by side, and the Go tests run on a pull request only when it changes a file that they read.
