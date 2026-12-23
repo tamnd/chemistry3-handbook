@@ -1,0 +1,14 @@
+key: lique2014
+type: article
+authors: [François Lique, Pascal Honvault, Alexandre Faure]
+title: "Ortho-para-H2 conversion processes in astrophysical media"
+journal: "International Reviews in Physical Chemistry"
+volume: 33
+number: 1
+year: 2014
+pages: 125-149
+doi: 10.1080/0144235X.2014.897443
+open: true
+note: "A review of how the two kinds of hydrogen turn into each other, with computed rate constants from 10 to 1500 K. We read a part of the open copy at arXiv, 1402.5292."
+uses:
+  P4/08: "Table I of the open copy (state to state constants), added up by us for warm hydrogen, and the dots of Schulz and Le Roy, read by us from Figure 4."

@@ -1,0 +1,28 @@
+solid,t_C,molality
+ice + NaCl.2H2O,-21.1,5.20
+NaCl.2H2O,-20,5.28
+NaCl.2H2O,-15,5.48
+NaCl.2H2O,-10,5.69
+NaCl.2H2O,-5,5.90
+NaCl.2H2O + NaCl,0.15,6.10
+NaCl,0,6.10
+NaCl,5,6.10
+NaCl,10,6.11
+NaCl,15,6.12
+NaCl,20,6.13
+NaCl,25,6.145
+NaCl,30,6.165
+NaCl,35,6.18
+NaCl,40,6.215
+NaCl,45,6.24
+NaCl,50,6.26
+NaCl,55,6.29
+NaCl,60,6.33
+NaCl,65,6.37
+NaCl,70,6.41
+NaCl,75,6.45
+NaCl,80,6.50
+NaCl,85,6.55
+NaCl,90,6.60
+NaCl,95,6.65
+NaCl,100,6.70

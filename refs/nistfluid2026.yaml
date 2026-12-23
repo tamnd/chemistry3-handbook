@@ -13,3 +13,4 @@ uses:
   P3/04: "Steam at 1 and 2 bar between 140 and 200 °C: volumes, energies, enthalpies and entropies, in data/P3/steam-paths."
   P3/06: "Water between 1 and 61 °C at 1, 100, 200, 500 and 1000 bar: volumes, entropies and heat capacities, in data/P3/water-squeezed."
   P3/13: "The critical points and acentric factors of nitrogen, hydrogen and ammonia behind the fugacity coefficients."
+  S14/10: "The density of water between 1 and 40 °C at 1 atm, in data/F3/nist-water-density, and its heat capacity at 25 °C, 75.33 J/(mol K)."

@@ -86,7 +86,7 @@ $$ x_0 - h\,\frac{y_+ - y_-}{2\,(y_+ - 2y_0 + y_-)}. $$ {#eq:slo-parabola}
 
 ::: example ex:slo-water (The top of water)
 With 3, 4 and 5 °C the step $h$ is 1 degree. The upper part of the fraction is $999.9666 - 999.9672 = -0.0006$. In the lower part, $999.9666 - 2 \times 999.9749 + 999.9672 = -0.0160$, and twice this is $-0.0320$. The top lies at
-$$ 4 - 1 \times \frac{-0.0006}{-0.0320} = 4 - 0.019 = 3.98 $$
+$$ 4 - 1 \times \frac{-\qty{0.0006}{}}{-\qty{0.0320}{}} = 4 - \qty{0.019}{} = \qty{3.98}{} $$
 degrees Celsius, as before. @fig:slo-three-point-top shows the parabola and its slope. With 2, 4 and 6 °C the same formula gives 4.00. The curve of water is not a parabola, and with a longer step you notice it.
 :::
 

@@ -1,0 +1,49 @@
+# P4, chapter 8. The reader moves a point along the best way over the pass of three hydrogen atoms and sees both distances and the energy. The data are in
+# data/P4/three-hydrogens. The still picture is figs/P4/p4-08-stretch-while-you-push.py.
+inputs:
+  - key: s
+    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên đường đi (pm tính từ đèo)"}
+    min: -130
+    max: 130
+    step: 5
+    start: -100
+readout:
+  - key: a
+    label: {en: "Distance a, the bond that forms", vi: "Khoảng cách a, liên kết đang hình thành"}
+    unit: "pm"
+    digits: 0
+  - key: b
+    label: {en: "Distance b, the bond that breaks", vi: "Khoảng cách b, liên kết đang đứt"}
+    unit: "pm"
+    digits: 0
+  - key: e
+    label: {en: "Energy", vi: "Năng lượng"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  far:
+    en: "The new atom is {a} pm away, and the old bond hardly notices it. Come nearer."
+    vi: "Nguyên tử mới còn cách {a} pm, và liên kết cũ gần như chưa thay đổi. Hãy lại gần hơn."
+  push:
+    en: "Now the old bond gets longer, to {b} pm, while the new atom comes near. The energy is {e} kJ/mol."
+    vi: "Bây giờ liên kết cũ dài ra, đến {b} pm, trong khi nguyên tử mới tới gần. Năng lượng là {e} kJ/mol."
+  pass:
+    en: "The pass: both distances are {a} pm. Nobody can say who is the old partner."
+    vi: "Đèo: cả hai khoảng cách đều là {a} pm. Không ai nói được đâu là bạn cũ."
+  over:
+    en: "Over the top. The new bond closes, to {a} pm, and the old one opens."
+    vi: "Đã qua đỉnh. Liên kết mới khép lại, còn {a} pm, và liên kết cũ mở ra."
+  end:
+    en: "The second valley. The new pair is ready, and the old partner is {b} pm away."
+    vi: "Thung lũng thứ hai. Cặp mới đã xong, và bạn cũ cách {b} pm."
+checks:
+  - in: {s: -100}
+    out: {a: 189, b: 74.5, e: 6, say: far}
+  - in: {s: -40}
+    out: {a: 129.1, b: 77.5, e: 27.14, say: push}
+  - in: {s: 0}
+    out: {a: 93, b: 93, e: 41.58, say: pass}
+  - in: {s: 20}
+    out: {a: 82.3, b: 109.7, e: 36.84, say: over}
+  - in: {s: 100}
+    out: {a: 74.5, b: 189, e: 6, say: end}
