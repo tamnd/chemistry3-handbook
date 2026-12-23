@@ -46,7 +46,7 @@ How far nine kinds of ion walk in one hour at 25 °C in a field of 1 V/cm. Compu
 
 @fig:mob-race-of-an-hour has the whole field of runners. Seven of them stay close together between 1.4 and 2.8 cm. Two run away. We keep these two for the next section.
 
-And the lamp? It does not wait for any ion to arrive. When you close the switch, the *field* builds up through the whole loop almost at once, and all ions start together, those beside the plate too. The first one that enters the metal was there before. It is like a full hose: you open the tap, and water comes out at the far end, but not the water from the tap.
+And the lamp? It does not wait for any ion to arrive. When you close the switch, the *field* builds up through the whole loop almost at once, and all ions start together, those beside the plate too. The first one that meets the metal stood beside it from the start. It is like a full hose: you open the tap, and water comes out at the far end, but not the water from the tap.
 
 ## A small drift in a wild dance {#sec:mob-dance}
 
@@ -65,7 +65,7 @@ The system is one $\ce{K+}$ in the same field of 100 V/m. How much energy does t
 So with each step that heat makes, the field turns the odds by a few millionths. In @fig:mob-drift-in-the-dance the field had to be stronger by a factor of about a hundred thousand, if a step is 1 nm. Otherwise you would see no drift within so few steps.
 
 ::: figure fig:mob-drift-in-the-dance {fig=p7-01-drift-in-the-dance width=1}
-Simulated random walks of twelve ions with equally long steps, all from one point. Left without a field, right with a field so strong that the odds are 60 to 40 in each step. A real field in a cell is far weaker. The cross is the mean place at the end.
+Simulated random walks of twelve ions with equally long steps, all from one point. Left without a field, right with a field so strong that the odds are 60 to 40 in each step. Both halves use the same random numbers. A real field in a cell is far weaker. The cross is the mean place at the end.
 :::
 
 How can so weak a push win at all? By patience. A random walk forgets where it goes, so its spread grows only with the root of the time. The drift adds up with the time itself. For $\ce{K+}$ at 1 V/cm the spread in one second is 63 micrometres and the drift only 7.7. After 67 seconds both are half a millimetre. After an hour the spread is 4 mm, and the drift is 28 mm.

@@ -98,6 +98,10 @@ By the drag: $\ce{Li+}$ 239, $\ce{Na+}$ 181, $\ce{Cl-}$ 122 pm. In a crystal: $\
 *Twice the field.* All slopes double, and so does the current. The parts stay.
 :::
 
+::: hint exr:mob-kink
+Give each side of the kink its own line and find where the two lines meet. For (c) ask which ion leaves the liquid and which one takes its place, before the kink and after it. Do not forget that 1 mL goes into 100 mL.
+:::
+
 ::: solution exr:mob-kink
 (a) The left points fall by 0.299 S/m for each mL, and the right ones rise by 0.243 S/m for each mL. The left line is $0.553 - 0.299V$, and the right one is $-0.152 + 0.243V$. They meet at $V = 0.705/0.542 = \qty{1.30}{mL}$.
 
@@ -108,12 +112,20 @@ By the drag: $\ce{Li+}$ 239, $\ce{Na+}$ 181, $\ce{Cl-}$ 122 pm. In a crystal: $\
 (d) No. A weak acid has few $\ce{H+}$ at the start, so the curve begins low. The base makes ethanoate and sodium ions out of molecules, and the conductivity *rises* slowly. After the end it rises faster, because $\ce{OH-}$ stays. There is still a kink, but between two rising lines, and it is blunt.
 :::
 
+::: hint exr:mob-ions-of-water
+In pure water the two ions have the same concentration, so the bricks of both can be added first. Take the concentration in mol/m³ and change it to mol/L only at the end.
+:::
+
 ::: solution exr:mob-ions-of-water
 $c = \kappa/(\lambda_{\ce{H+}} + \lambda_{\ce{OH-}}) = 5.5\times10^{-6}/(542\times10^{-4}) = \qty{1.01e-4}{mol/m^3}$, or $1.01\times10^{-7}$ mol/L.
 
 The square is $1.03\times10^{-14}$, and $K_\mathrm{w}$ is $1.0\times10^{-14}$. So the purest water is as pure as water can be: all of its conductivity is its own.
 
 With 198.6 the sum is 548.6 and $c$ is $1.00\times10^{-7}$ mol/L. To two digits both give $1.0\times10^{-7}$.
+:::
+
+::: hint exr:mob-last-digit
+Each value of $\Lambda$ enters the height of the line at zero with a fixed weight. Write the slope as a sum over the three values first. For the uncertainty, square each weight. One of the three weights is larger than 1.
 :::
 
 ::: solution exr:mob-last-digit
@@ -124,6 +136,10 @@ With 198.6 the sum is 548.6 and $c$ is $1.00\times10^{-7}$ mol/L. To two digits 
 *The result.* The thinnest solution counts most. The uncertainty is $0.1 \times \sqrt{1.36^2 + 0.24^2 + 0.60^2} = 0.15$. So 426.0 is good to about two units of its last digit. The thinnest solution is also the hardest to measure, because the water itself carries something there.
 :::
 
+::: hint exr:mob-two-acids
+The two acids share one ion. Write the equilibrium of the weak acid with the hydrogen ions of both, and only then use the bricks. Which way does the strong acid push the weak one?
+:::
+
 ::: solution exr:mob-two-acids
 *The sum of two.* Ethanoic acid by itself has $c(\ce{H+}) = 1.31\times10^{-3}$ mol/L and $\kappa = 1.31 \times 390.8\times10^{-4} = \qty{0.0512}{S/m}$. The other acid has $1.0 \times 425.5\times10^{-4} = \qty{0.0426}{S/m}$. Together 0.0938 S/m.
 
@@ -132,6 +148,10 @@ With 198.6 the sum is 548.6 and $c$ is $1.00\times10^{-7}$ mol/L. To two digits 
 *Its conductivity.* $(1.91 \times 350 + 1.00 \times 75.5 + 0.91 \times 40.8)\times10^{-4} = \qty{0.0781}{S/m}$.
 
 *Why less?* The $\ce{H+}$ of the strong acid pushes the weak one back into its molecules. Bricks add. Whole acids do not, when they share an ion in an equilibrium.
+:::
+
+::: hint exr:mob-moving-border
+First the charge, then the amount of $\ce{H+}$ between the two marks. For (c) and (d) ask in which of the two liquids the field is stronger, when the same current goes through both.
 :::
 
 ::: solution exr:mob-moving-border

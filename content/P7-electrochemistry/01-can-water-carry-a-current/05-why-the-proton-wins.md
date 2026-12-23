@@ -6,7 +6,7 @@ In the race of one hour the ion $\ce{H+}$ came almost five times as far as $\ce{
 
 ## A relay with nobody running {#sec:mob-relay}
 
-Volume P4 met the same riddle from the side of rates, and it has the picture (@sec:cro-two-protons). A proton moves over to the next water molecule along a hydrogen bond. Then *another* proton leaves that molecule on the far side. Look at @fig:mob-relay-of-protons. After three short steps one plus charge is three molecules further, and no molecule has changed its place. Theodor Grotthuss had the idea in 1806: each oxygen atom passes a hydrogen on and takes another one at the same time [@wikipediagrotthuss2026]. How the steps follow each other in detail is still debated.
+Volume P4 met the same riddle from the side of rates, and it has the picture (@sec:cro-two-protons). A proton moves over to the next water molecule along a hydrogen bond. Then *another* proton leaves that molecule on the far side. Look at @fig:mob-relay-of-protons. After two short steps the plus charge is two molecules further, and no molecule has changed its place. Theodor Grotthuss had the idea in 1806: each oxygen atom passes a hydrogen on and takes another one at the same time [@wikipediagrotthuss2026]. How the steps follow each other in detail is still debated.
 
 ::: figure fig:mob-relay-of-protons {fig=p7-01-relay-of-protons width=1}
 Three moments of a relay. The coloured hydrogen is the one that moves next. The mark at the top follows the charge. The molecules stay where they are. A flat drawing, not to scale.
@@ -48,7 +48,7 @@ The systems are thin solutions of $\ce{HCl}$ and of $\ce{KCl}$ at 25 °C. Which 
 Two rows of ions before and after. The positive row moved by four places and the negative row by one, as in hydrochloric acid. Four plus charges and one minus charge crossed the middle, so the share of the positive ions is 0.8.
 :::
 
-The rows of @fig:mob-share-of-the-current show the count. In the middle of the box nothing is lost: what leaves a piece of liquid at one side comes in at the other. Only the two ends change. There the liquid gets thinner at one plate and stronger at the other. A battery that you load too fast has this trouble, and Chapter 9 computes how soon the plate runs dry.
+The rows of @fig:mob-share-of-the-current show the count. In the middle of the box nothing is lost: what leaves a piece of liquid at one side comes in at the other. Only the two ends change. There the liquid gets thinner at one plate and stronger at the other. A battery that you charge too fast has this trouble, and Chapter 9 computes how soon the plate runs dry.
 
 ::: figure fig:mob-check-share {fig=p7-01-check-share width=1}
 The share of the positive ion in eight thin solutions at 25 °C, computed from the limiting conductivities. Question 1 at the end of this section uses it.
@@ -79,7 +79,7 @@ Put a pinch of table salt into the vinegar, 1.5 g in 200 mL. That makes 0.128 mo
 Can you now read @fig:mob-conductance-scale? From the purest water to the best acid it goes over more than seven powers of ten. The mobilities of all ions fit into one single power. The rest is the number of ions.
 
 ::: figure fig:mob-conductance-scale {fig=p7-01-conductance-scale width=1}
-The conductivity of six liquids at 25 °C on a scale of powers of ten. The values for pure water, drinking water and sea water are from [@wikipediaelectrolytic2026], the acid from [@hamer1970], and vinegar is computed in this chapter.
+The conductivity of six liquids at 25 °C on a scale of powers of ten. The values for pure water, drinking water and sea water are from [@wikipediaelectrolytic2026], the acid from [@hamer1970], and the two kinds of vinegar are computed in this chapter.
 :::
 
 Back to the questions of the first page. Ions carry the current, and the electrons end at the metal. The ions walk a few centimetres in an hour, and the lamp does not wait for them. A small ion is often the slow one, since it drags more water. The two kinds of ion share the work by their speed and their number. And the sour part of vinegar is fast because the charge changes its carrier at each step.

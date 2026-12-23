@@ -12,7 +12,7 @@ These are four rows from the table of Hamer and DeWane at 25 °C [@hamer1970, pa
 
 ## A straight line {#sec:mob-root-line}
 
-@fig:mob-root-line-hcl has $\Lambda$ against $\sqrt{c}$. The points at the thin end lie on a straight line. Follow the line to the left edge, where no acid is left at all, and it has a height: $426.0\times10^{-4}$ S m²/mol. No experiment stands there, for in pure water there is nothing to measure. But the line leads to it from all sides, and so it is as good as a measurement.
+@fig:mob-root-line-hcl has $\Lambda$ against $\sqrt{c}$. The points at the thin end lie on a straight line. Follow the line to the left edge, where no acid is left at all, and it has a height: $426.0\times10^{-4}$ S m²/mol. No experiment stands there, for in pure water there is nothing to measure. But the line leads there, and the four rows of the table come closer to 426.0 with each step.
 
 ::: figure fig:mob-root-line-hcl {fig=p7-01-root-line-hcl width=1}
 The molar conductivity of hydrochloric acid at 25 °C against the square root of the concentration. The line goes through the first three points. Data from Table 11 of [@hamer1970], a work of the United States government, drawn by us.
