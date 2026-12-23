@@ -48,15 +48,15 @@ title: Solutions
 
 ## First steps
 
-::: answer exr:pas-one-hour
+::: solution exr:pas-one-hour
 $k = 0.693/3600 = \qty{1.93e-4}{1/s}$. The height is $2.479 \times \ln(6.21\times10^{12}/1.93\times10^{-4}) = 2.479 \times 38.0 = \qty{94.2}{kJ/mol}$. Ten times as long is one stair more: 99.9 kJ/mol.
 :::
 
-::: answer exr:pas-two-years
+::: solution exr:pas-two-years
 Two years are $6.31 \times 10^{7}$ s. From $0.90 = \mathrm{e}^{-kt}$ follows $k = 0.105/(6.31\times10^{7}) = \qty{1.7e-9}{1/s}$. The height is $2.479 \times \ln(6.21\times10^{12}/1.7\times10^{-9}) = \qty{123}{kJ/mol}$. "Lasts two years" is only 29 kJ/mol more than "half gone in an hour".
 :::
 
-::: answer exr:pas-read-a-map
+::: solution exr:pas-read-a-map
 *(a)* @@MAPA@@ The bond $b$ was not allowed to give way. At the pass both bonds are 93 pm long, and this is cheaper.
 
 *(b)* On the diagonal $a = b$, from the wall at the lower left, over the pass, to the plain.
@@ -64,7 +64,7 @@ Two years are $6.31 \times 10^{7}$ s. From $0.90 = \mathrm{e}^{-kt}$ follows $k 
 *(c)* Up and down, across the valley at the lower right: $b$ gets longer and shorter, and $a$ stays large.
 :::
 
-::: answer exr:pas-four-signs
+::: solution exr:pas-four-signs
 *(a)* Below zero: two free partners become one body.
 
 *(b)* Above zero: the two halves begin to turn against each other.
@@ -74,7 +74,7 @@ Two years are $6.31 \times 10^{7}$ s. From $0.90 = \mathrm{e}^{-kt}$ follows $k 
 *(d)* Near zero. At the top of the turn nothing is lost and nothing is gained except one slow swing. Such steps have an $A$ near $10^{13}$ per second.
 :::
 
-::: answer exr:pas-one-stair
+::: solution exr:pas-one-stair
 Write @eq:pas-height for $k$ and for $10k$ and subtract: $RT\ln\frac{k_\mathrm{B}T}{hk} - RT\ln\frac{k_\mathrm{B}T}{10hk} = RT\ln 10$. The number in front is the same in both and drops out. It is 5.2 kJ/mol at 0 °C, 7.1 at 100 °C and 19.1 at 1000 K. When it is hot, a stair is high, and a difference of a few kJ/mol is only a small part of one. So in a flame nearly all ways are open at once, and it is hard to choose among them.
 :::
 
@@ -85,11 +85,11 @@ $\ln(k/T)$ is −8.962, −8.024, −7.098 and −6.273. The best line has the s
 
 $\Delta H^\ddagger = 7807 \times 8.3145 = \qty{64.9}{kJ/mol}$, with a standard error of 0.5. $\Delta S^\ddagger = 8.3145 \times (18.91 - 23.76) = \qty{-40}{J/(K.mol)}$, with an error of 1.7. $\Delta G^\ddagger = 64.9 + 300 \times 0.0403 = \qty{77.0}{kJ/mol}$. The pass is tight, and this time the sign is beyond doubt (@fig:pas-answer-eyring-band).
 
-(We made the table from 65 kJ/mol and −40 J/(K mol) and moved each constant by 1 percent or so.)
-:::
-
 ::: figure fig:pas-answer-eyring-band {fig=p4-08-answer-eyring-band width=0.9}
 The line of @exr:pas-draw-the-line and its band of one standard error, drawn five times too wide. Rings: the invented table.
+:::
+
+(We made the table from 65 kJ/mol and −40 J/(K mol) and moved each constant by 1 percent or so.)
 :::
 
 ::: solution exr:pas-both-slopes
@@ -137,9 +137,11 @@ The height changed by only 0.6 kJ/mol. What made the factor of 120 is the $RT$ b
 
 ## A long evening
 
-::: solution exr:pas-no-strip
-*Hint: do not multiply by a length. How many pass a mark in one second, if they all have the same speed?*
+::: hint exr:pas-no-strip
+Do not multiply by a length. How many pass a mark in one second, if they all have the same speed?
+:::
 
+::: answer exr:pas-no-strip
 *(a)* Molecules with the momentum $p$ that pass in the time $\mathrm{d}t$ stand on the length $(p/m)\,\mathrm{d}t$ before the mark. So the flow, for one state's worth of share at the top, is
 $$ \int_0^\infty \frac{p}{m}\,\mathrm{e}^{-p^2/2mk_\mathrm{B}T}\,\frac{\mathrm{d}p}{h} = \frac{1}{h}\Big[-k_\mathrm{B}T\,\mathrm{e}^{-p^2/2mk_\mathrm{B}T}\Big]_0^\infty = \frac{k_\mathrm{B}T}{h}. $$
 There was never a length. It is an energy, $p\,\mathrm{d}p/m$, that you integrate, and it does not ask for the mass.
@@ -149,9 +151,11 @@ There was never a length. It is an energy, $p\,\mathrm{d}p/m$, that you integrat
 *(c)* At a place that is lower by $\Delta$ (in kJ/mol) the count is larger by $\mathrm{e}^{\Delta/RT}$. The true rate is the same, because the same molecules arrive on the other side. The extra ones cross your mark, fail at the top and come back. So for this mark $\kappa$ is $\mathrm{e}^{-\Delta/RT}$. The pass is the mark that the fewest cross in vain. This is the best that you can do for walkers of Newton.
 :::
 
-::: solution exr:pas-tie
-*Hint: put $x = \bar{x}$ into the line of the best fit.*
+::: hint exr:pas-tie
+Put $x = \bar{x}$ into the line of the best fit.
+:::
 
+::: answer exr:pas-tie
 *(a)* The height is $a = \bar{y} - b\bar{x}$. So at $x = \bar{x}$ the line has the value $\bar{y}$. If the slope changes by $\delta b$, the height at zero changes by $\delta a = -\bar{x}\,\delta b$. Now $\delta H = -R\,\delta b$ and $\delta S = R\,\delta a$, so $\delta S = \bar{x}\,\delta H$. The slope of $\Delta H^\ddagger$ against $\Delta S^\ddagger$ is $1/\bar{x}$: the mean temperature, taken with the mean of $1/T$. For 1921 it is 317.5 K.
 
 *(b)* 98.31, 98.34, 98.37, 98.30 and 98.35 kJ/mol. They scatter by 0.07 in all, and the enthalpies by 1.4.
@@ -159,9 +163,11 @@ There was never a length. It is an energy, $p\,\mathrm{d}p/m$, that you integrat
 *(c)* The slope is close to the mean temperature of the measurements, about 309 K. This is what noise would do. Ask for $\Delta H^\ddagger$ against $\Delta G^\ddagger$ at 309 K [@krug1976]. If nothing but a cloud is left, there was no law.
 :::
 
-::: solution exr:pas-heavy-hydrogen
-*Hint: write the ratio light over heavy for each of the six factors. Most of them are powers of 2.*
+::: hint exr:pas-heavy-hydrogen
+Write the ratio light over heavy for each of the six factors. Most of them are powers of 2.
+:::
 
+::: answer exr:pas-heavy-hydrogen
 *(a)* The number in front and the two ways do not change. Flying: $\mu$ is twice as large, so the box is smaller by $2^{3/2} = 2.8$. Turning: the row has twice as many states, 43.1, and the pair 7.2, so the factor is 6.0 in place of 5.7. Swinging: the lower frequencies give 1.11 in place of 1.03.
 
 *(b)* All swings cost less by the root of 2: $E_0 = 40.2 + (23.0 - 26.3)/1.414 = \qty{37.8}{kJ/mol}$. This is 1.0 more than for the light one, because the bond that is lost had more to give.
@@ -171,9 +177,11 @@ There was never a length. It is an energy, $p\,\mathrm{d}p/m$, that you integrat
 *(d)* It suggests a tunnel. The light atom goes through more easily than the heavy one, and the colder it is, the larger the ratio gets.
 :::
 
-::: solution exr:pas-a-pass-that-moves
-*Hint: at the highest place of $G$ its slope is zero. Keep $D$ and $T\sigma$ in the same unit.*
+::: hint exr:pas-a-pass-that-moves
+At the highest place of $G$ its slope is zero. Keep $D$ and $T\sigma$ in the same unit.
+:::
 
+::: answer exr:pas-a-pass-that-moves
 *(a)* $G(x) = D(1 - \mathrm{e}^{-x}) - T\sigma x$. The slope is $D\mathrm{e}^{-x} - T\sigma$. It is zero at $x^\ddagger = \ln\frac{D}{T\sigma}$, and there $G$ is a top, because the second derivative is $-D\mathrm{e}^{-x} < 0$. $V$ itself has no top. It only rises towards $D$.
 
 *(b)* A larger $T$ makes $x^\ddagger$ smaller. The pass moves inwards, to a shorter bond.

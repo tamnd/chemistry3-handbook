@@ -78,7 +78,7 @@ An invented substance has $\Delta H^\ddagger = \qty{105}{kJ/mol}$ and $\Delta S^
 :::
 
 ::: exercise exr:pas-rings {level=2 kind=context views=true}
-Two chains close to rings, one of five atoms and one of eight (@fig:pas-problem-ring-closing). In the chain for the ring of five, four bonds between the ring atoms turn before and stand still at the pass. In the chain for the ring of eight there are seven. The collection of 1970 says that a turn that stops at a pass can cost at most about 33 J/(K mol), and that the measured entropies of one kind of ring closing are about half of that [@benson1970]. Take 17 J/(K mol) for each turn.
+Two chains close to rings, one of five atoms and one of eight (@fig:pas-problem-ring-closing). In the chain for the ring of five, four bonds between the ring atoms turn before and stand still at the pass. In the chain for the ring of eight there are seven. The collection of 1970 says that a turn that stops at a pass can cost at most about 33 J/(K mol). The entropies that it lists for ring closings of one type are about half of that [@benson1970]. Take 17 J/(K mol) for each turn.
 
 - *(a)* By which factor does the ring of five close faster, if both have the same $\Delta H^\ddagger$?
 - *(b)* How many kJ/mol is this at 25 °C?

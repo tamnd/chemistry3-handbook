@@ -21,7 +21,7 @@ Let the three atoms stand in a straight line. Then two distances say everything:
 The answer is one number for each pair. Write it on a sheet of paper at the point $(a, b)$, do the same for all other points, and join the points of equal energy with lines. You have a map (@fig:pas-surface-as-a-map).
 
 ::: definition def:pas-surface (Potential energy surface) {lean="none: a definition"}
-A **potential energy surface** gives the energy of a group of atoms for each arrangement of their nuclei, with the nuclei at rest and the electrons in their lowest state. Its lowest regions, the valleys, are the substances. (This is a first look. P14 is the home of these surfaces.)
+A [potential energy surface]{.idx} gives the energy of a group of atoms for each arrangement of their nuclei, with the nuclei at rest and the electrons in their lowest state. Its lowest regions, the valleys, are the substances. (This is a first look. P14 is the home of these surfaces.)
 :::
 
 ::: figure fig:pas-surface-as-a-map {fig=p4-08-surface-as-a-map width=0.95}

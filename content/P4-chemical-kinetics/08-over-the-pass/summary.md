@@ -14,7 +14,7 @@ The chapter on one page. The map gives the pass. The count at the pass gives the
 - *Height.* $\Delta G^\ddagger$ is the rate constant in other clothes. At 25 °C a factor of ten is 5.7 kJ/mol. For two partners it needs a standard (@sec:pas-standard-state).
 - *Width.* $\Delta S^\ddagger$ is above zero for a loose pass and below zero for a tight one. A bond that breaks is loose, and a ring that closes is tight (@sec:pas-sign).
 - *How sure.* The entropy sits at the end of a long lever, and its error is tied to the error of the enthalpy. $\Delta G^\ddagger$ at the mean temperature is the good number (@lab:pas-eyring-1921).
-- *A full count.* For $\ce{H + H2}$ the surface alone gives the constant at 1000 K to about a tenth, and at 300 K it is too small by a factor of five (@ex:pas-hydrogen).
+- *A full count.* For $\ce{H + H2}$ the surface by itself gives the constant at 1000 K to about a tenth, and at 300 K it is too small by a factor of five (@ex:pas-hydrogen).
 - *Limits.* Some come back, some go through the hill, some are not replaced. And the map itself may be wrong (@sec:where-it-breaks).
 
 ## The formulas and their limits

@@ -69,7 +69,7 @@ If two steps have different heights *and* different widths, the temperature deci
 
 ## A long lever {#sec:pas-long-lever}
 
-The entropy comes from the place where the line of Eyring meets $1/T = 0$. This is the same far place at which Chapter 5 read the factor $A$ (@sec:war-long-lever), and the lever is the same: the axis is eight times as far away as the points of 1921 are wide.
+The entropy comes from the place where the line of Eyring meets $1/T = 0$. This is the same far place at which Chapter 5 read the factor $A$ (@sec:war-long-lever). The lever is the same, too: the axis is eight times as far away as the points of 1921 are wide.
 
 So $\Delta S^\ddagger$ inherits the weakness of $\ln A$. By @eq:pas-link the two are one number, except for the factor $R$ and a constant. A factor $A$ that is uncertain by one and a half looks harmless. The same uncertainty in the entropy is ± 3 J/(K mol), and now it can decide about a *sign* (@fig:pas-entropy-from-far-away).
 
@@ -91,7 +91,7 @@ Three hundred invented copies of one table. Each ring is the enthalpy and the en
 
 The slope of this line is a temperature. You can guess which one: the temperature in the middle of the points, taken with the mean of $1/T$. There all lines cross, so there $\Delta G^\ddagger = \Delta H^\ddagger - T\Delta S^\ddagger$ hardly changes from copy to copy.
 
-This matters when you read papers. Often somebody studies a family of similar reactions and plots their $\Delta H^\ddagger$ against their $\Delta S^\ddagger$. The points lie on a line, and the paper speaks of a law of nature. It may be one. But in 1976 three authors showed that errors do the same. They say in their abstract that such lines can be explained "in most cases" as an artefact of statistics or of handling the data, and that a correlation coefficient above 0.95 does "not imply chemical causation" [@krug1976]. They also give a test. Plot $\Delta H^\ddagger$ against $\Delta G^\ddagger$ at the mean temperature of the measurements. These two are not tied by the noise. If a pattern is left there, it is chemistry.
+This matters when you read papers. Often somebody studies a family of similar reactions and plots their $\Delta H^\ddagger$ against their $\Delta S^\ddagger$. The points lie on a line, and the paper speaks of a law of nature. It may be one. But in 1976 three authors showed that errors do the same. They say in their abstract that such lines can be explained "in most cases" as an artefact of statistics or of handling the data. A correlation coefficient above 0.95 does "not imply chemical causation", they add [@krug1976]. They also give a test. Plot $\Delta H^\ddagger$ against $\Delta G^\ddagger$ at the mean temperature of the measurements. These two are not tied by the noise. If a pattern is left there, it is chemistry.
 
 ::: check chk:tight-and-loose
 1. @fig:pas-check-sign shows four steps. Give the sign of $\Delta S^\ddagger$ for each of them, before you look at any number.

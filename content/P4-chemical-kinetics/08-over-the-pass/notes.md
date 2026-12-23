@@ -18,7 +18,7 @@ In 1940 Hendrik Kramers wrote on "Brownian motion in a field of force and the di
 
 ## Our own map
 
-We computed the energies of @fig:pas-surface-as-a-map and @fig:pas-pass-in-two-directions for this book. The energy of the three electrons is exact inside the set of functions that we gave them. The set is not complete, so the heights are too high by a small amount: 41.6 kJ/mol for the pass on the map, 40.6 with the larger set, and 40.2 on the published surface [@boothroyd1996]. Nobody has checked our map point by point against another one. The program lies with the data.
+We computed the energies of @fig:pas-surface-as-a-map and @fig:pas-pass-in-two-directions for this book. The energy of the three electrons is exact inside the set of functions that we gave them. The set is not complete, so the heights are too high by a small amount. The pass lies at 41.6 kJ/mol on the map and at 40.6 with the larger set. On the published surface it is 40.2 [@boothroyd1996]. Nobody has checked our map point by point against another one. The program lies with the data.
 
 ## One open question
 
@@ -38,4 +38,4 @@ A second voice is the chapter on kinetics in *Chemical Principles* by Atkins, Jo
 2. A program gives you a barrier of 87.34 kJ/mol. How many of these digits would you print?
 3. Two groups measure the same entropy of activation and get +12 and −9 J/(K mol). Must they quarrel?
 
-And one thing to show: draw a map with two valleys, let a friend find the pass, and then ask how many of a thousand wandering people will be on the other side after an hour. Which question does your friend ask first, the height or the width?
+And one thing to show. Draw a map with two valleys, and let a friend find the pass. Then ask how many of a thousand wandering people will be on the other side after an hour. Which question does your friend ask first, the height or the width?
