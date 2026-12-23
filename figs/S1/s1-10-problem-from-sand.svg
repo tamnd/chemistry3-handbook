@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s1-10-problem-from-sand from figs/S1/s1-10-problem-from-sand.py, function problem_from_sand; fig:frm-problem-from-sand -->
-<metadata id="m3-figure">{"name": "s1-10-problem-from-sand", "source": "figs/S1/s1-10-problem-from-sand.py", "function": "problem_from_sand", "labels": ["fig:frm-problem-from-sand"], "sha256": "4ebc7d93f76ae89730707f3f2573f865580526377e1411eb38d01a30237b9da4", "kind": "drawing", "alt": "Four cards with letters. A: a paper book. B: a drinking glass. C: a wooden spoon. D: a cup of clay."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-problem-from-sand", "source": "figs/S1/s1-10-problem-from-sand.py", "function": "problem_from_sand", "labels": ["fig:frm-problem-from-sand"], "sha256": "68e2cbba499778ad151e3b226e9cce06d129f592db7821064cb62816ffcd8c94", "kind": "drawing", "alt": "Four cards with letters. A: a paper book. B: a drinking glass. C: a wooden spoon. D: a cup of clay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

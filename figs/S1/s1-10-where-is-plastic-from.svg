@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure s1-10-where-is-plastic-from from figs/S1/s1-10-where-is-plastic-from.py, function where_is_plastic_from; fig:frm-where-is-plastic-from -->
-<metadata id="m3-figure">{"name": "s1-10-where-is-plastic-from", "source": "figs/S1/s1-10-where-is-plastic-from.py", "function": "where_is_plastic_from", "labels": ["fig:frm-where-is-plastic-from"], "sha256": "72ad6f62d08e47be428e7bca49dcc70ee6ed467f30cb71c1b664baf21ca8ebdc", "kind": "drawing", "alt": "A cut through the ground. On top a pump nods on a green field. A pipe goes down from it through brown earth and grey rock into a deep rock with many small black holes full of oil. An arrow goes from the pump to a red plastic bottle."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-where-is-plastic-from", "source": "figs/S1/s1-10-where-is-plastic-from.py", "function": "where_is_plastic_from", "labels": ["fig:frm-where-is-plastic-from"], "sha256": "dc3d6d2df2bd02a3de319024b3e8ca55e50dd8c19c2d14a4bc00be0080462338", "kind": "drawing", "alt": "A cut through the ground. On top a pump nods on a green field. A pipe goes down from it through brown earth and grey rock into a deep rock with many small black holes full of oil. An arrow goes from the pump to a red plastic bottle."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.64 96 L 370.03 96 L 370.03 152 L 2.64 152 Z M 2.64 96 "/>

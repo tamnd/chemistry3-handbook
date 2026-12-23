@@ -8,7 +8,7 @@ import math
 import random
 
 import numpy as np
-from _s1 import CM, FLOOR, INK, MATERIALS, PEOPLE, WATER, WATER_EDGE, Art, box, dense, ground, inside, oval, spline, strip, thing, tube
+from _s1 import CM, FLOOR, INK, MATERIALS, PEOPLE, TABLE, WATER, WATER_EDGE, Art, box, dense, ground, inside, oval, spline, strip, thing, tube
 
 from chb.figlib import FULL, MAIN
 
@@ -40,6 +40,14 @@ def floor(c, b, y, under=FLOOR):
     """The floor of one picture of a strip, y centimetres above its foot, and its edge again."""
     ground(c, *b, floor=b[1] + y, wall=None, under=under)
     c.path(box(*b, 0.3), closed=True, color="#C9B99C", width=1.0, layer=MAIN)
+
+
+def tabletop(c, b):
+    """One picture of a strip as a table seen from above. The number of the picture keeps its dark dot."""
+    a = Art(c)
+    a.shape(box(*b, 0.3), TABLE, None)
+    c.path(box(*b, 0.3), closed=True, color="#C9B99C", width=1.0, layer=MAIN)
+    a.dot((b[0] + 0.5, b[3] - 0.5), 0.36, INK)
 
 
 def cards(c, height, names, per=4):
@@ -430,6 +438,6 @@ def outlines():
 
 
 __all__ = ["BASKETS", "EARTH", "FIRE", "GRASS", "LEAF", "MATERIALS", "NINE", "PLACE", "WATER", "WATER_EDGE", "WOOL", "WOOL_LINE", "YARN", "YARN_LINE", "arrow", "basket", "baskets", "boll",
-           "cards", "floor", "four", "sandheap", "table_card",
+           "cards", "floor", "four", "sandheap", "table_card", "tabletop",
            "cardpic", "chips", "clay", "cotton", "fire", "fleece", "furnace", "hat", "jumper", "leaf", "log", "nine", "outlines", "pump", "rawcup", "redrock", "sheep", "shoe", "spool", "tree",
            "vat", "yarn"]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure s1-10-jumper-backwards from figs/S1/s1-10-jumper-backwards.py, function jumper_backwards; fig:frm-jumper-backwards -->
-<metadata id="m3-figure">{"name": "s1-10-jumper-backwards", "source": "figs/S1/s1-10-jumper-backwards.py", "function": "jumper_backwards", "labels": ["fig:frm-jumper-backwards"], "sha256": "3a7a9a0e93a56e5a89dd1a2a217e261f574f47322e32188205c59a41aa3810b1", "kind": "drawing", "alt": "Mai and her grandfather stand on a green field in front. Mai holds up a red jumper. A path goes from the jumper back to a red ball of yarn, and from there farther back to a white sheep on a hill."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-jumper-backwards", "source": "figs/S1/s1-10-jumper-backwards.py", "function": "jumper_backwards", "labels": ["fig:frm-jumper-backwards"], "sha256": "2c0790e2adcfeece97b982fa6912f3d240c5da1c8584f3a507634a477d8baf80", "kind": "drawing", "alt": "Mai and her grandfather stand on a green field in front. Mai holds up a red jumper. A path goes from the jumper back to a red ball of yarn, and from there farther back to a white sheep on a hill."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.64 1.98 L 370.03 1.98 L 370.03 231.16 L 2.64 231.16 Z M 2.64 1.98 "/>

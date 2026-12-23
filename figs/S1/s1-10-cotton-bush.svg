@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-10-cotton-bush from figs/S1/s1-10-cotton-bush.py, function cotton_bush; fig:frm-cotton-bush -->
-<metadata id="m3-figure">{"name": "s1-10-cotton-bush", "source": "figs/S1/s1-10-cotton-bush.py", "function": "cotton_bush", "labels": ["fig:frm-cotton-bush"], "sha256": "e591bd2907c0ec1346ab4638d9988df2bfef2fe1f6fefd7643956192c0297a13", "kind": "drawing", "alt": "On the left a low bush with green leaves and white balls of cotton. An arrow goes to a spool with white thread, and a second arrow goes to a shirt."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-cotton-bush", "source": "figs/S1/s1-10-cotton-bush.py", "function": "cotton_bush", "labels": ["fig:frm-cotton-bush"], "sha256": "fd6bf605729444f5bc0437b9737190be3942dfcabf88c3cc96ded46af38877bb", "kind": "drawing", "alt": "On the left a low bush with green leaves and white balls of cotton. An arrow goes to a spool with white thread, and a second arrow goes to a shirt."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 25 14 L 112 14 L 112 188.75 L 25 188.75 Z M 25 14 "/>

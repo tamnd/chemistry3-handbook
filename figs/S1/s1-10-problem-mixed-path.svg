@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure s1-10-problem-mixed-path from figs/S1/s1-10-problem-mixed-path.py, function problem_mixed_path; fig:frm-problem-mixed-path -->
-<metadata id="m3-figure">{"name": "s1-10-problem-mixed-path", "source": "figs/S1/s1-10-problem-mixed-path.py", "function": "problem_mixed_path", "labels": ["fig:frm-problem-mixed-path"], "sha256": "ad5491398d5f0ee25c7cd73d7566b5abce1466139139aaf296447171bdfad61b", "kind": "drawing", "alt": "Four cards with letters. A: a red ball of yarn. B: a sheep. C: a red jumper. D: a heap of loose white wool."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-problem-mixed-path", "source": "figs/S1/s1-10-problem-mixed-path.py", "function": "problem_mixed_path", "labels": ["fig:frm-problem-mixed-path"], "sha256": "48d61e462e74f08aa0c6b1f4e438a86979313233f90a6390301960f8106627e0", "kind": "drawing", "alt": "Four cards with letters. A: a red ball of yarn. B: a sheep. C: a red jumper. D: a heap of loose white wool."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

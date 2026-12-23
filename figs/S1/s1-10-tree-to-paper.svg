@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-10-tree-to-paper from figs/S1/s1-10-tree-to-paper.py, function tree_to_paper; fig:frm-tree-to-paper -->
-<metadata id="m3-figure">{"name": "s1-10-tree-to-paper", "source": "figs/S1/s1-10-tree-to-paper.py", "function": "tree_to_paper", "labels": ["fig:frm-tree-to-paper"], "sha256": "d89ec944bf9b8bf3be10af2348ac75eb90b0fc35241e5f4c54d6a34dbb63ad79", "kind": "story", "alt": "Four pictures. One: a worker with a yellow helmet stands beside a tall tree and two logs. Two: a heap of small flat pieces of wood. Three: a worker lifts a frame with a net out of a large vat of white mash, and water drops fall. Four: a white sheet of paper with lines, and a book."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-tree-to-paper", "source": "figs/S1/s1-10-tree-to-paper.py", "function": "tree_to_paper", "labels": ["fig:frm-tree-to-paper"], "sha256": "b5026999e2ef2b63396e9e83d975b4363ac4b01c8a50a6f233f290699cd4ea60", "kind": "story", "alt": "Four pictures. One: a worker with a yellow helmet stands beside a tall tree and a log. Two: a heap of small flat pieces of wood. Three: a worker lifts a frame with a net out of a large vat of white mash, and water drops fall. Four: a white sheet of paper with lines, and a book."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s1-10-rubber-tree from figs/S1/s1-10-rubber-tree.py, function rubber_tree; fig:frm-rubber-tree -->
-<metadata id="m3-figure">{"name": "s1-10-rubber-tree", "source": "figs/S1/s1-10-rubber-tree.py", "function": "rubber_tree", "labels": ["fig:frm-rubber-tree"], "sha256": "a2ea1b3e56ccb611079e5fac86bcda3aae24ef45cb1f4ffa04bd75b9709cd4e3", "kind": "drawing", "alt": "On the left the thick stem of a tree. A slanting cut in the bark has white milk in it, and drops fall into a cup that is tied to the stem. A worker stands beside the tree. An arrow goes to a pair of green rubber boots."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-rubber-tree", "source": "figs/S1/s1-10-rubber-tree.py", "function": "rubber_tree", "labels": ["fig:frm-rubber-tree"], "sha256": "c4e0318f8e54e7bee845dbc66b753b87d861a1ca21de09c357ca7c204ca7eee5", "kind": "drawing", "alt": "On the left the thick stem of a tree. A slanting cut in the bark has white milk in it, and drops fall into a cup that is tied to the stem. A worker stands beside the tree. An arrow goes to a pair of green rubber boots."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 37 1.98 L 156 1.98 L 156 201 L 37 201 Z M 37 1.98 "/>

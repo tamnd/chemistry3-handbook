@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-10-three-baskets from figs/S1/s1-10-three-baskets.py, function three_baskets; fig:frm-three-baskets -->
-<metadata id="m3-figure">{"name": "s1-10-three-baskets", "source": "figs/S1/s1-10-three-baskets.py", "function": "three_baskets", "labels": ["fig:frm-three-baskets"], "sha256": "999650add89cafda7e34c8b35654ba8fc9d3d703bc2c31131f6e3ca22ab68150", "kind": "drawing", "alt": "Three baskets with a sign. The basket with a tree has a wooden spoon, a cotton shirt and a paper book. The basket with a sheep has a wool jumper and a leather shoe. The basket with a hill has a glass, a metal pan, a cup of clay and a plastic bottle."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-three-baskets", "source": "figs/S1/s1-10-three-baskets.py", "function": "three_baskets", "labels": ["fig:frm-three-baskets"], "sha256": "35e5ea9a090707787288ea9aa677eaff4da2a89efa1f1e26ae098e8e34d9a10d", "kind": "drawing", "alt": "Three baskets with a sign. The basket with a tree has a wooden spoon, a cotton shirt and a paper book. The basket with a sheep has a wool jumper and a leather shoe. The basket with a hill has a glass, a metal pan, a cup of clay and a plastic bottle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

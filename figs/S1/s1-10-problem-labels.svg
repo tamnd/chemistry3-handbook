@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-10-problem-labels from figs/S1/s1-10-problem-labels.py, function problem_labels; fig:frm-problem-labels -->
-<metadata id="m3-figure">{"name": "s1-10-problem-labels", "source": "figs/S1/s1-10-problem-labels.py", "function": "problem_labels", "labels": ["fig:frm-problem-labels"], "sha256": "bb9ec5d04452c8030e3b005b2bf87268517ce990941a0abae06fe22bb071f958", "kind": "drawing", "alt": "Three pieces of clothing with a large label on each. A red jumper: wool. A shirt: cotton. A blue pair of trousers: polyester."}</metadata>
+<metadata id="m3-figure">{"name": "s1-10-problem-labels", "source": "figs/S1/s1-10-problem-labels.py", "function": "problem_labels", "labels": ["fig:frm-problem-labels"], "sha256": "0f8abd3c5f479846ef357a5dadbec90883e16d50c2061955773e0adfe2da72a6", "kind": "drawing", "alt": "Three pieces of clothing with a large label on each. A red jumper: wool. A shirt: cotton. A blue pair of trousers: polyester."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
