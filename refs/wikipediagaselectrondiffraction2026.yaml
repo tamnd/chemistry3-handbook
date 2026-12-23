@@ -1,0 +1,11 @@
+key: wikipediagaselectrondiffraction2026
+type: web
+title: "Gas electron diffraction"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Gas_electron_diffraction
+accessed: 2026-12-23
+open: true
+note: "Read for the parts of the instrument (electron gun, chamber without air, nozzle of about 0.2 mm, cold trap at -196 degrees Celsius, plate), for the rings, and for the two methods that find the structure of free molecules."
+uses:
+  S14/06: "How the angle of a molecule in a gas is measured, and why the rings give only distances."
