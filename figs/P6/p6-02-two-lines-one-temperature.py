@@ -21,5 +21,5 @@ def f(c):
     c.circle(f(2.79, ratio(2.79)), 0.08, color=MEASURED, width=0.5, fill=MEASURED, layer=MARK)
     words(c, *(f(1.05, ratio(2.79)) + (0, 0.27)), "0.425", color=MEASURED)
     words(c, *(f(2.79, 0.16) + (0.15, 0)), "2.79 K", pos="right", color=MEASURED)
-    words(c, 6.0, 0.4, "T / K")
+    words(c, 6.0, 0.4, "$T$ / K")
     words(c, 0.4, 6.35, "molecules on the next level for one on the lowest", pos="right")

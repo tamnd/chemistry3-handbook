@@ -19,5 +19,5 @@ def f(c):
         f.curve(lambda t, g=gap: exp(-1000 * g / (R * t)) if t > 0 else 0, 0, 3000, color=color, width=1.6, dash=dash, n=300)
         assert abs(exp(-1000 * gap / (R * 3000)) - end) < 0.0006
         words(c, 10.95, f(0, end)[1], f"{gap} kJ/mol", pos="right", color=color)
-    words(c, 5.9, 0.4, "T / K")
+    words(c, 5.9, 0.4, "$T$ / K")
     words(c, 0.4, 6.35, "Boltzmann factor", pos="right")
