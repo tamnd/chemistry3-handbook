@@ -24,7 +24,7 @@ def if_every_meeting_counted(c):
     f.curve(lambda q: math.log10(life(10 ** q, NO_O3.k)), -9, 0, color=READY, width=1.8)
     p, q = f(-5, math.log10(life(1e-5, LIMIT))), f(-5, math.log10(life(1e-5, NO_O3.k)))
     both(c, tuple(p), tuple(q), color=INK)
-    label(c, p[0], p[1] + 0.55 * (q[1] - p[1]), "11,000 times", INK, "left", 5)
+    label(c, p[0], p[1] + 0.28 * (q[1] - p[1]), "11,000 times", INK, "right", 5)
     label(c, 5.9, 0.15, "share of the partner in the air", INK, "center", size="")
     label(c, *f(-4.3, 1.4), "NO in air with ozone, measured", READY)
     label(c, *f(-3.0, -8.4), "if each meeting counts", MODEL, "left")

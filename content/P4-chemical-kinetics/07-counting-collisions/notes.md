@@ -26,4 +26,4 @@ For a second voice take the chapters on kinetics in *Chemical Principles* by Atk
 2. A company says that its new device "makes the molecules collide harder" by a magnet. Which questions do you ask?
 3. A model gives a constant that is right to a factor of two, and the step does not exist. What is the model worth?
 
-And one thing to show. Give somebody two coins on a table. Let them slide one coin into the other at the same speed, first full in the middle and then at the edge. Ask which part of the motion the second coin gets each time. That is the line of the centres, and the whole third section stands on it.
+And one thing to show. Give a friend two coins on a table. Let them slide one coin into the other at the same speed, first full in the middle and then at the edge. Ask which part of the motion the second coin gets each time. That is the line of the centres, and the whole third section stands on it.

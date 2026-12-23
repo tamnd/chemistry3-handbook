@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p4-07-data-lab-air from figs/P4/p4-07-data-lab-air.py, function data_lab_air; fig:hit-lab -->
-<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "26f841f0a2406617aec69edb5e4dcfb0ee49c32d4d445f7d879641f0e248500d", "kind": "graph", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-data-lab-air", "source": "figs/P4/p4-07-data-lab-air.py", "function": "data_lab_air", "labels": ["fig:hit-lab"], "sha256": "ed8725db6458909cf6c27965a83a89fdd6a1355ba4923f1acd423cad7cb7a3ec", "kind": "graph", "alt": "Seven points with error bars for the measured factors A on a scale of powers of ten, between ten to the minus 13 and ten to the minus 11. A green line for two balls lies above all of them, between three and eleven times ten to the minus 10. The bar for O with hydrogen peroxide is far longer than the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -345,41 +345,41 @@
 <use xlink:href="#glyph-3-0" x="346.306" y="200.918"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-8" x="207.456" y="44.605"/>
-<use xlink:href="#glyph-2-9" x="210.285" y="44.605"/>
+<use xlink:href="#glyph-2-8" x="270.575" y="43.105"/>
+<use xlink:href="#glyph-2-9" x="273.404" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-10" x="216.91" y="44.605"/>
+<use xlink:href="#glyph-2-10" x="280.029" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-11" x="223.652" y="44.605"/>
-<use xlink:href="#glyph-2-12" x="228.066" y="44.605"/>
-<use xlink:href="#glyph-2-13" x="232.157" y="44.605"/>
-<use xlink:href="#glyph-2-13" x="234.521" y="44.605"/>
-<use xlink:href="#glyph-2-4" x="236.884" y="44.605"/>
-<use xlink:href="#glyph-2-0" x="240.376" y="44.605"/>
+<use xlink:href="#glyph-2-11" x="286.77" y="43.105"/>
+<use xlink:href="#glyph-2-12" x="291.184" y="43.105"/>
+<use xlink:href="#glyph-2-13" x="295.276" y="43.105"/>
+<use xlink:href="#glyph-2-13" x="297.639" y="43.105"/>
+<use xlink:href="#glyph-2-4" x="300.003" y="43.105"/>
+<use xlink:href="#glyph-2-0" x="303.495" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-4" x="244.584" y="46.109"/>
+<use xlink:href="#glyph-0-4" x="307.702" y="44.609"/>
 </g>
-<path fill="none" stroke-width="0.359" stroke="#0f6868" stroke-miterlimit="10" d="M -34.21 75.94 L -30.21 75.94 " transform="matrix(0.999, 0, 0, -0.999, 284.18, 113.941)"/>
+<path fill="none" stroke-width="0.359" stroke="#0f6868" stroke-miterlimit="10" d="M -34.21 75.94 L -30.2 75.94 " transform="matrix(0.999, 0, 0, -0.999, 347.298, 112.441)"/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-14" x="250.018" y="44.605"/>
-</g>
-<g fill="#0f6868">
-<use xlink:href="#glyph-0-5" x="255.513" y="44.605"/>
+<use xlink:href="#glyph-2-14" x="313.137" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-6" x="264.985" y="44.605"/>
+<use xlink:href="#glyph-0-5" x="318.631" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-7" x="260.598" y="44.605"/>
+<use xlink:href="#glyph-0-6" x="328.103" y="43.105"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-3-2" x="264" y="46.485"/>
+<use xlink:href="#glyph-0-7" x="323.716" y="43.105"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-3-2" x="327.118" y="44.985"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-8" x="190.889" y="90.271"/>
+<use xlink:href="#glyph-0-8" x="176.963" y="90.271"/>
 </g>
 <g fill="#86198f">
 <use xlink:href="#glyph-2-2" x="164.773" y="146.291"/>

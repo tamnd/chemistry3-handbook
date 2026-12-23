@@ -32,7 +32,7 @@ The part of the disc that is good for a reaction, against the energy of the meet
 How many meetings have enough along the line? Here is the curve.
 
 ::: figure fig:hit-few {fig=p4-07-the-few-that-count width=0.85}
-How the energy along the line is spread over all meetings of two gases at 25 °C. The mean is $RT$, 2.5 kJ/mol. Even a threshold of only 12 kJ/mol leaves less than one meeting in a hundred. At 50 the curve is still there, but no ink is thin enough to draw it.
+How the energy along the line is spread over all meetings of two gases at 25 °C, with the energies given per mole of meetings. The mean is $RT$, 2.5 kJ/mol. Even a threshold of only 12 kJ/mol leaves less than one meeting in a hundred. At 50 the curve is still there, but no ink is thin enough to draw it.
 :::
 
 It is the simplest curve that there is, an exponential. The most common meeting is a weak one, and each further $RT$ along the line is rarer by the same factor $\mathrm{e}$. So the share above $E_0$ is $\mathrm{e}^{-E_0/RT}$. This is the exponential of Arrhenius, and now it has a picture. The next part shows where it comes from.
@@ -75,15 +75,15 @@ How large is the share $\mathrm{e}^{-E_0/RT}$ for thresholds of 20, 50, 80 and 1
 | 80 | $9.7 \times 10^{-15}$ | $2.7 \times 10^{-14}$ | 2.8 | 4 hours |
 | 100 | $3.0 \times 10^{-18}$ | $1.1 \times 10^{-17}$ | 3.7 | 1.5 years |
 
-The threshold grows by a factor of five, and the life goes from half a microsecond to more than a year. No other number in this chapter has such power. And in the third column you see the rule of the ten degrees again (P2, Chapter 6), now with a reason.
+The threshold grows by a factor of five, and the life goes from half a microsecond to more than a year. No other number in this chapter has such power. And in the column "Factor" you see the rule of the ten degrees again (P2, Chapter 6), now with a reason.
 :::
 
 ::: figure fig:hit-ladder {fig=p4-07-share-ladder width=0.85}
-The share of good meetings against the threshold at 25 °C, on powers of ten. Each 5.7 kJ/mol cost a factor of ten.
+The share of good meetings against the threshold at 25 °C, on powers of ten. Each 5.7 kJ/mol costs a factor of ten.
 :::
 
 ::: figure fig:hit-tail {fig=p4-07-tail-at-two-temperatures width=0.85}
-The energy along the line at 25 and at 35 °C. In the large picture the two curves are nearly one. The small window shows the tail near 50 kJ/mol, made 200 million times taller, and there the warm curve is twice as high.
+The energy along the line, per mole of meetings, at 25 and at 35 °C. In the large picture the two curves are nearly one. The small window shows the tail near 50 kJ/mol, made 200 million times taller, and there the warm curve is twice as high.
 :::
 
 ## Half an RT {#sec:hit-half}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.05pt" height="189.77pt" viewBox="0 0 294.05 189.77">
 <!-- figure p4-07-if-every-meeting-counted from figs/P4/p4-07-if-every-meeting-counted.py, function if_every_meeting_counted; fig:hit-life -->
-<metadata id="m3-figure">{"name": "p4-07-if-every-meeting-counted", "source": "figs/P4/p4-07-if-every-meeting-counted.py", "function": "if_every_meeting_counted", "labels": ["fig:hit-life"], "sha256": "78387bcc71e9ac44c693fbf9c272a924d144521591814fde86bb85b920edd762", "kind": "graph", "alt": "Two parallel falling lines on two scales of powers of ten. The lower one is the life if each meeting is a reaction. The upper one is measured for nitrogen monoxide in air with ozone, 11,000 times longer. At one part of the partner in ten million, the limit is 2 milliseconds and the measured life is 23 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-if-every-meeting-counted", "source": "figs/P4/p4-07-if-every-meeting-counted.py", "function": "if_every_meeting_counted", "labels": ["fig:hit-life"], "sha256": "150ca0664ec157e4b33861f66f35940b5d466d9ee89096871752fc84819d23ad", "kind": "graph", "alt": "Two parallel falling lines on two scales of powers of ten. The lower one is the life if each meeting is a reaction. The upper one is measured for nitrogen monoxide in air with ozone, 11,000 times longer. At one part of the partner in ten million, the limit is 2 milliseconds and the measured life is 23 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -217,19 +217,19 @@
 <use xlink:href="#glyph-3-1" x="75.599" y="22.718"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-2-5" x="154.898" y="90.313"/>
-<use xlink:href="#glyph-2-5" x="159.054" y="90.313"/>
-<use xlink:href="#glyph-2-6" x="163.21" y="90.313"/>
-<use xlink:href="#glyph-2-7" x="165.176" y="90.313"/>
-<use xlink:href="#glyph-2-7" x="169.332" y="90.313"/>
-<use xlink:href="#glyph-2-7" x="173.488" y="90.313"/>
+<use xlink:href="#glyph-2-5" x="154.898" y="100.654"/>
+<use xlink:href="#glyph-2-5" x="159.054" y="100.654"/>
+<use xlink:href="#glyph-2-6" x="163.21" y="100.654"/>
+<use xlink:href="#glyph-2-7" x="165.176" y="100.654"/>
+<use xlink:href="#glyph-2-7" x="169.332" y="100.654"/>
+<use xlink:href="#glyph-2-7" x="173.488" y="100.654"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-2-8" x="179.878" y="90.313"/>
-<use xlink:href="#glyph-2-1" x="182.702" y="90.313"/>
-<use xlink:href="#glyph-2-9" x="185.124" y="90.313"/>
-<use xlink:href="#glyph-2-3" x="192.185" y="90.313"/>
-<use xlink:href="#glyph-2-4" x="196.18" y="90.313"/>
+<use xlink:href="#glyph-2-8" x="179.878" y="100.654"/>
+<use xlink:href="#glyph-2-1" x="182.702" y="100.654"/>
+<use xlink:href="#glyph-2-9" x="185.124" y="100.654"/>
+<use xlink:href="#glyph-2-3" x="192.185" y="100.654"/>
+<use xlink:href="#glyph-2-4" x="196.18" y="100.654"/>
 </g>
 <g fill="#334155">
 <use xlink:href="#glyph-2-4" x="106.113" y="183.785"/>

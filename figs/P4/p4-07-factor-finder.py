@@ -26,7 +26,7 @@ def factor_finder(c):
         xs.append(x)
         c.segment((x, 1.35), (x, 1.35 + y), color=col, width=1.6)
         m, e = f"{k:.1e}".split("e")
-        label(c, x, 1.25 + y, word if col == INK else rf"{word} ${m}\times10^{{{int(e)}}}$", col, "left" if col == INK else "right" if "energy" in word else "above", 5 if "all" not in word else 9)
+        label(c, x, 1.25 + y, word if col == INK else rf"{word} ${m}\times10^{{{int(e)}}}$", col, "above" if "all" in word else "left", 5 if "all" not in word else 9)
     both(c, (xs[2], 1.75), (xs[1], 1.75), r"$P=0.0041$", SHAPE, 3, size=SMALL)
     label(c, 0.7, 5.75, "NO and ozone", INK, size="")
     c.circle((4.6, 5.75), 0.3, n=40, color=ONE, width=0.9, fill=tint(ONE, 0.7))

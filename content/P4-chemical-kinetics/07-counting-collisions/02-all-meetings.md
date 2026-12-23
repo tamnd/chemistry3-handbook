@@ -61,7 +61,7 @@ Keep this number: $10^{11}$ L/(mol s), or $10^{-10}\ \mathrm{cm^3}$ per molecule
 The life of a molecule against the amount of its partner in the air. The lower line is the limit, if each meeting counts. The upper one is measured, for nitrogen monoxide in air with ozone. The gap is a factor of eleven thousand.
 :::
 
-And how large are measured constants? Ozone and nitrogen monoxide have $1.8 \times 10^{-14}\ \mathrm{cm^3}$ per molecule and second at 25 °C [@atkinson2004, page 1574]. With their masses and a cross section of 0.35 nm², the limit is $2.0 \times 10^{-10}$. So one meeting in 11,000 counts. For nitrogen *dioxide* and ozone it is one in five million. These two are among the reactions that people call fast.
+And how large are measured constants? Ozone and nitrogen monoxide have $1.8 \times 10^{-14}\ \mathrm{cm^3}$ per molecule and second at 25 °C [@atkinson2004, page 1574]. With their masses and a cross section of 0.35 nm², the limit is $2.0 \times 10^{-10}$. So one meeting in 11,000 counts. For nitrogen *dioxide* and ozone it is one in five million.
 
 ::: check chk:all-meetings
 1. In a box you double the amount of gas 1 and halve the amount of gas 2. What happens to the number of meetings of the two?

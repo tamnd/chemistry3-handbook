@@ -118,7 +118,7 @@ $\sigma = k/\bar v_\mathrm{r} = 3.5 \times 10^{-15}\ \mathrm{m^3/s}/(722\ \mathr
 :::
 
 ::: solution exr:hit-high-air
-$z = 407/(4.4 \times 10^{-6}) = 9.2 \times 10^{7}$ per second. By @eq:hit-free-path $N/V$ is $1/(\sqrt2 \times 0.43 \times 10^{-18} \times 4.4 \times 10^{-6}) = 3.7 \times 10^{23}\ \mathrm{m}^{-3}$. The table has 3.8. Then $Z = \tfrac12 \times 9.2 \times 10^{7} \times 3.8 \times 10^{17} = 1.7 \times 10^{25}$ per millilitre and second, against $8.7 \times 10^{28}$ on the ground: 5000 times fewer. About 70 times 70 of this comes from the thin air. The share is $\mathrm{e}^{-9700/(8.314 \times 226)} = 0.006$, against 0.020. So the thin air matters more here. For a threshold of 50 kJ/mol it would be the other way round.
+$z = 407/(4.4 \times 10^{-6}) = 9.2 \times 10^{7}$ per second. By @eq:hit-free-path $N/V$ is $1/(\sqrt2 \times 0.43 \times 10^{-18} \times 4.4 \times 10^{-6}) = 3.7 \times 10^{23}\ \mathrm{m}^{-3}$. The table has 3.8. Then $Z = \tfrac12 \times 9.2 \times 10^{7} \times 3.8 \times 10^{17} = 1.7 \times 10^{25}$ per millilitre and second, against $8.7 \times 10^{28}$ on the ground: 5000 times fewer. About 65 times 65 of this, or 4200, comes from the thin air, and the rest from the slower speed. The share is $\mathrm{e}^{-9700/(8.314 \times 226)} = 0.006$, against 0.020. So the thin air matters more here. For a threshold of 80 kJ/mol it would be the other way round: there the cold costs a factor of more than 20,000.
 :::
 
 ::: answer exr:hit-two-masses

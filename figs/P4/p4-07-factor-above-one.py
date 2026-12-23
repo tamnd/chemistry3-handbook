@@ -5,7 +5,7 @@ from _p4_07 import FULL, INK, ONE, OTHER, SHAPE, WARM, ball, label, math, np, pa
 from chb.figlib import figure
 
 H = 2.75
-SMALLEST, CAUGHT = 0.60, 4.9
+SMALLEST, CAUGHT = 0.60, 4.8
 assert round(CAUGHT / SMALLEST) == 8
 def way(x0, y0, b, n=400, pull=5.8):
     """A model way in the plane: a pull with 1/r^3 toward (x0, y0), from the left, at the height b, until the touch."""
@@ -22,7 +22,7 @@ def way(x0, y0, b, n=400, pull=5.8):
 
 @figure("p4-07-factor-above-one", size=(FULL, H), kind="drawing",
         alt="On the left a molecule flies past a ball on a straight way and misses it. On the right a molecule with a minus and a plus side flies past an "
-            "ion at the same distance. It turns its minus side to the ion, its way bends, and it is caught. Two discs show the areas: 0.60 and 4.9 square "
+            "ion at the same distance. It turns its minus side to the ion, its way bends, and it is caught. Two discs show the areas: 0.60 and 4.8 square "
             "nanometres.")
 def factor_above_one(c):
     page(c, FULL, H)
@@ -52,5 +52,5 @@ def factor_above_one(c):
         label(c, px - 0.17 * d[0], py - 0.17 * d[1], r"$+$", WARM, "center")
     label(c, 3.4, 1.55, r"0.60 nm$^2$", OTHER, "center")
     label(c, 3.4, 0.3, "missed", INK, "center")
-    label(c, 10.2, 1.4, r"4.9 nm$^2$", SHAPE, "center")
+    label(c, 10.2, 1.4, r"4.8 nm$^2$", SHAPE, "center")
     label(c, 10.2, 0.3, "caught", INK, "center")

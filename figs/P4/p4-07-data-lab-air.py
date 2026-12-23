@@ -30,5 +30,5 @@ def data_lab_air(c):
         c.point(f(x, a), color=READY, r=2.6)
         label(c, *f(x, -14), f"${p.tex}$", INK, "below", 6)
     label(c, *f(5.05, -9.2), r"two balls, $\sqrt{\mathrm{e}}\,\sigma\bar v_\mathrm{r}$", MODEL)
-    label(c, *f(3.32, -10.75), r"$P$", SHAPE, "center", size="")
+    label(c, *f(3.0, -10.75), r"$P$", SHAPE, "center", size="")
     label(c, *f(2.62, -12.6), "measured", READY)

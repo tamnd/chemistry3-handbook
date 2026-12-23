@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.07pt" height="162.27pt" viewBox="0 0 300.07 162.27">
 <!-- figure p4-07-answer-share from figs/P4/p4-07-answer-share.py, function answer_share; fig:hit-answer-share -->
-<metadata id="m3-figure">{"name": "p4-07-answer-share", "source": "figs/P4/p4-07-answer-share.py", "function": "answer_share", "labels": ["fig:hit-answer-share"], "sha256": "31b1d084e31e439e5f8d5642c5f8b19576379f616bc385c2717afc29bc35e183", "kind": "graph", "alt": "Two falling curves on powers of ten against the threshold. The upper one is the share with enough energy in all, the lower one with enough along the line. At 50 kJ/mol the upper one is 21 times higher."}</metadata>
+<metadata id="m3-figure">{"name": "p4-07-answer-share", "source": "figs/P4/p4-07-answer-share.py", "function": "answer_share", "labels": ["fig:hit-answer-share"], "sha256": "0f4c15533d6d5d2c7cb4c2ebcb2ed374bb59d6b2332bf69ef5b701035625ec07", "kind": "graph", "alt": "Two falling curves on powers of ten against the threshold. The upper one is the share with enough energy in all, the lower one with enough along the line. At 50 kJ/mol the upper one is 21 times higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -283,29 +283,29 @@
 <use xlink:href="#glyph-3-4" x="177.908" y="50.033"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-9" x="78.295" y="88.412"/>
-<use xlink:href="#glyph-3-14" x="82.285" y="88.412"/>
-<use xlink:href="#glyph-3-3" x="87.123" y="88.412"/>
-<use xlink:href="#glyph-3-15" x="91.622" y="88.412"/>
-<use xlink:href="#glyph-3-16" x="96.362" y="88.412"/>
-<use xlink:href="#glyph-3-6" x="100.825" y="88.412"/>
+<use xlink:href="#glyph-3-9" x="54.478" y="96.483"/>
+<use xlink:href="#glyph-3-14" x="58.468" y="96.483"/>
+<use xlink:href="#glyph-3-3" x="63.306" y="96.483"/>
+<use xlink:href="#glyph-3-15" x="67.804" y="96.483"/>
+<use xlink:href="#glyph-3-16" x="72.544" y="96.483"/>
+<use xlink:href="#glyph-3-6" x="77.007" y="96.483"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-7" x="107.859" y="88.412"/>
-<use xlink:href="#glyph-3-4" x="111.938" y="88.412"/>
-<use xlink:href="#glyph-3-3" x="114.294" y="88.412"/>
-<use xlink:href="#glyph-3-14" x="118.793" y="88.412"/>
-<use xlink:href="#glyph-3-16" x="123.631" y="88.412"/>
+<use xlink:href="#glyph-3-7" x="84.041" y="96.483"/>
+<use xlink:href="#glyph-3-4" x="88.121" y="96.483"/>
+<use xlink:href="#glyph-3-3" x="90.477" y="96.483"/>
+<use xlink:href="#glyph-3-14" x="94.976" y="96.483"/>
+<use xlink:href="#glyph-3-16" x="99.814" y="96.483"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-12" x="130.326" y="88.412"/>
-<use xlink:href="#glyph-3-6" x="133.147" y="88.412"/>
-<use xlink:href="#glyph-3-9" x="137.949" y="88.412"/>
+<use xlink:href="#glyph-3-12" x="106.509" y="96.483"/>
+<use xlink:href="#glyph-3-6" x="109.329" y="96.483"/>
+<use xlink:href="#glyph-3-9" x="114.132" y="96.483"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-3-4" x="144.171" y="88.412"/>
-<use xlink:href="#glyph-3-13" x="146.527" y="88.412"/>
-<use xlink:href="#glyph-3-14" x="148.946" y="88.412"/>
-<use xlink:href="#glyph-3-9" x="153.784" y="88.412"/>
+<use xlink:href="#glyph-3-4" x="120.353" y="96.483"/>
+<use xlink:href="#glyph-3-13" x="122.71" y="96.483"/>
+<use xlink:href="#glyph-3-14" x="125.129" y="96.483"/>
+<use xlink:href="#glyph-3-9" x="129.967" y="96.483"/>
 </g>
 </svg>

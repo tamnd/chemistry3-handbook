@@ -6,7 +6,7 @@ A good way to learn a model is to push it until it breaks. The model of this cha
 
 ## Caught from far away {#sec:hit-pull}
 
-Laboratories measure traces of solvents in the air of rooms with an instrument that uses ions. A charged molecule of water, $\ce{H3O+}$, meets a molecule of acetone and gives it a proton. The instrument needs the rate constant, and Tunga Salthammer and his group computed it for many substances [@salthammer2023]. For acetone they have $3.2$ to $3.6 \times 10^{-9}\ \mathrm{cm^3}$ per molecule and second, for the 80 °C of the instrument. The theory behind these numbers is good to 10 to 25 percent.
+Laboratories measure traces of solvents in the air of rooms with an instrument that uses ions. A molecule of water with one proton more, $\ce{H3O+}$, meets a molecule of acetone and gives it a proton. The instrument needs the rate constant, and Tunga Salthammer and his group computed it for many substances [@salthammer2023]. For acetone they have $3.2$ to $3.6 \times 10^{-9}\ \mathrm{cm^3}$ per molecule and second, for the 80 °C of the instrument. The theory behind these numbers is good to 10 to 25 percent.
 
 Now compute with balls. The partners are heavier than nitrogen and a bit larger, so take 0.60 nm². At 353 K the relative speed is 722 m/s. All meetings together give $4.3 \times 10^{-10}$. That is with no threshold and no steric factor, and it is still *too slow by a factor of eight*. The speed limit of @sec:hit-constant is broken.
 
@@ -14,7 +14,7 @@ Now compute with balls. The partners are heavier than nitrogen and a bit larger,
 A ball has to be hit. An ion pulls. The molecule of acetone has a minus side and a plus side. It turns toward the charge, and its way bends. The disc from which it is caught has eight times the area of the two bodies.
 :::
 
-What went wrong? Balls do nothing until they touch. But a charge pulls on a polar molecule from far away. The partner that would have missed is caught, and the target is much larger than the bodies: 4.9 nm² in place of 0.60. So $P = 8$, and this is no share of anything. It tells you that $\sigma$ was the wrong area.
+What went wrong? Balls do nothing until they touch. But a charge pulls on a polar molecule from far away. The partner that would have missed is caught, and the target is much larger than the bodies: 4.8 nm² in place of 0.60. So $P = 8$, and this is no share of anything. It tells you that $\sigma$ was the wrong area.
 
 ## Partners that stay, and three that meet {#sec:hit-stay}
 

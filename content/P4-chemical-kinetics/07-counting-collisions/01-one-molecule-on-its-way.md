@@ -73,7 +73,7 @@ Nitrogen is at 25 °C and $\const[4]{p_std}$, and $\sigma = 0.43\ \mathrm{nm}^2$
 
 The mean speed is $\bar v = \sqrt{8RT/(\pi M)} = 475$ m/s, with $M = 0.02801$ kg/mol. The number of molecules per volume comes from @eq:gas-ideal-count: $N/V = p/(k_\mathrm{B}T) = 2.46 \times 10^{25}\ \mathrm{m}^{-3}$. Then
 $$ z = 1.414 \times 0.43 \times 10^{-18}\ \mathrm{m}^2 \times 475\ \mathrm{m/s} \times 2.46 \times 10^{25}\ \mathrm{m}^{-3} = 7.1 \times 10^{9}\ \mathrm{s}^{-1}. $$
-The free path is $475/(7.1 \times 10^9) = 6.7 \times 10^{-8}$ m, or 67 nm. Between two meetings it flies for 0.14 nanoseconds.
+The free path is $475/(7.1 \times 10^9) = 6.7 \times 10^{-8}$ m, or 67 nm. That is close to the 66 nm for air in P1, Chapter 13. Between two meetings it flies for 0.14 nanoseconds.
 :::
 
 Was your guess 200 times? Then it was the best of the three: $67/0.37$ is 181. To see what this means, look at three lengths at one scale.

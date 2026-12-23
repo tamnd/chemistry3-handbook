@@ -14,7 +14,7 @@ assert round(sum(hump(y) * good(y) for y in np.arange(0.005, 40, 0.01)) * 0.01, 
 
 
 @figure("p4-07-from-section-to-exponential", size=(FULL, H), kind="graph",
-        alt="Three graphs with the energy in units of RT. The first is the spread of the energies over the meetings, a hump. The second is the good part of "
+        alt="Three graphs with the energy in units of kT. The first is the spread of the energies over the meetings, a hump. The second is the good part of "
             "the disc, zero up to 2 and then rising. The third is their product, a small hump that begins at 2, with an area of 0.14.")
 def from_section_to_exponential(c):
     page(c, FULL, H)
@@ -36,6 +36,6 @@ def from_section_to_exponential(c):
             label(c, *f(v, 0), str(v), "ink", "below", 5)
         label(c, x0 + 1.65, 5.35, head, col, "center")
         label(c, x0 + 3.4, 3.7, foot, col, "left", size="")
-        label(c, x0 + 1.65, 0.3, r"$y=\varepsilon/RT$", "muted", "center")
+        label(c, x0 + 1.65, 0.3, r"$y=\varepsilon/k_\mathrm{B}T$", "muted", "center")
     label(c, 4.55, 3.0, r"$\times$", INK, "center", size="Large")
     label(c, 9.05, 3.0, "=", INK, "center", size="Large")
