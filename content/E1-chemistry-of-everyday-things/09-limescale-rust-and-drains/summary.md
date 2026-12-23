@@ -14,7 +14,7 @@ Five kinds of dirt, five kinds of cleaner, and the two bars that hold for all of
 - *A chelator holds iron, and bleach makes more rust.* Rust has already lost the electron that bleach takes (@def:scl-chelator, @sec:scl-bleach-rust).
 - *Rust needs 2.9 times the room of its iron.* So it lifts the paint (@ex:scl-rust-grows).
 - *In a drain the hand comes first.* A sieve, a hook, a plunger and an open bend need no warning on a pack, as long as no cleaner is in the pipe (@sec:scl-hand).
-- *A drain cleaner is the most dangerous bottle of the house.* It gets hot, it springs back, and it is still there in the bend (@sec:scl-lid).
+- *A drain cleaner is one of the most dangerous bottles of the house.* It gets hot, it springs back, and it is still there in the bend (@sec:scl-lid).
 - *Choose by the kind of the dirt and not by the strength* (@law:scl-like-the-dirt).
 - *One product at a time,* from its own bottle, rinsed away before the next. What the label does not allow does not meet (@law:scl-one-at-a-time).
 - *Bleach meets water and nothing else,* in no bucket, no toilet and no pipe (@sec:scl-bleach, @sec:scl-pair).

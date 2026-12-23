@@ -120,7 +120,7 @@ The manual of a kettle says: "Descale with the lid open, the plug out, and cold 
 :::
 
 ::: exercise exr:scl-gas-of-a-crust {level=2 kind=computation views=true}
-A crust of 40 g of calcium carbonate is taken away with an acid, the crust of the year in @ex:scl-a-year.
+A crust of 40 g of calcium carbonate is taken away with an acid, about the crust of the year in @ex:scl-a-year.
 
 (a) How many litres of carbon dioxide come out of it at 20 °C, when one mole of gas takes 24 L?
 

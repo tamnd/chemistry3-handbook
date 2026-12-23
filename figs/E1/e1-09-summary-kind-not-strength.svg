@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure e1-09-summary-kind-not-strength from figs/E1/e1-09-summary-kind-not-strength.py, function lanes; fig:scl-summary-map -->
-<metadata id="m3-figure">{"name": "e1-09-summary-kind-not-strength", "source": "figs/E1/e1-09-summary-kind-not-strength.py", "function": "lanes", "labels": ["fig:scl-summary-map"], "sha256": "1129144139755134176251a9f67a3b21a9d82085de6a520ec33a09c0959c791c", "kind": "graph", "alt": "Five lanes. Stone goes to an acid, which takes the carbonate. Rust goes to a chelator, which holds the iron. Fat goes to a surfactant, which carries the fat away. Colour goes to a bleach, which changes the dye. Germs go to a disinfectant, after cleaning and rinsing. Below all lanes stands one bar: one product at a time, rinsed away before the next. Bleach meets water and nothing else."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-summary-kind-not-strength", "source": "figs/E1/e1-09-summary-kind-not-strength.py", "function": "lanes", "labels": ["fig:scl-summary-map"], "sha256": "5736df001dc50e709323cb33208467615f73eb1bac4f76213f437f35a28fbf8b", "kind": "graph", "alt": "Five lanes. Stone goes to an acid, which takes the carbonate. Rust goes to a chelator, which holds the iron. Fat goes to a surfactant, which carries the fat away. Colour goes to a bleach, which changes the dye. Germs go to a disinfectant, after cleaning and rinsing. Below all lanes stands one bar: one product at a time, rinsed away before the next. Bleach meets water and nothing else."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -340,20 +340,23 @@
 <use xlink:href="#glyph-0-0" x="339.329" y="20.041"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="310.193" y="71.505"/>
-<use xlink:href="#glyph-0-7" x="314.714" y="71.505"/>
-<use xlink:href="#glyph-0-0" x="317.135" y="71.505"/>
-<use xlink:href="#glyph-0-7" x="320.62" y="71.505"/>
-<use xlink:href="#glyph-0-3" x="323.041" y="71.505"/>
-<use xlink:href="#glyph-0-15" x="327.884" y="71.505"/>
-<use xlink:href="#glyph-0-4" x="330.653" y="71.505"/>
+<use xlink:href="#glyph-0-5" x="307.035" y="71.505"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="334.71" y="71.505"/>
-<use xlink:href="#glyph-0-1" x="338.534" y="71.505"/>
-<use xlink:href="#glyph-0-5" x="341.357" y="71.505"/>
-<use xlink:href="#glyph-0-3" x="345.44" y="71.505"/>
-<use xlink:href="#glyph-0-1" x="350.283" y="71.505"/>
+<use xlink:href="#glyph-0-8" x="313.351" y="71.505"/>
+<use xlink:href="#glyph-0-7" x="317.872" y="71.505"/>
+<use xlink:href="#glyph-0-0" x="320.294" y="71.505"/>
+<use xlink:href="#glyph-0-7" x="323.778" y="71.505"/>
+<use xlink:href="#glyph-0-3" x="326.199" y="71.505"/>
+<use xlink:href="#glyph-0-15" x="331.042" y="71.505"/>
+<use xlink:href="#glyph-0-4" x="333.812" y="71.505"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-6" x="337.868" y="71.505"/>
+<use xlink:href="#glyph-0-1" x="341.692" y="71.505"/>
+<use xlink:href="#glyph-0-5" x="344.515" y="71.505"/>
+<use xlink:href="#glyph-0-3" x="348.598" y="71.505"/>
+<use xlink:href="#glyph-0-1" x="353.441" y="71.505"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-5" x="312.619" y="95.416"/>

@@ -86,7 +86,7 @@ Read @fig:scl-label from the back to the front. The picture in the diamond shows
 The label of a drain cleaner, drawn after European rules. The product is invented. The words "Danger" and "Causes severe skin burns and eye damage" are those of the law [@clp2008].
 :::
 
-## The most dangerous bottle of the house {#sec:scl-lid}
+## One of the most dangerous bottles of the house {#sec:scl-lid}
 
 Many bottles in a house can hurt somebody. This one does it in three ways at once (@fig:scl-lid).
 

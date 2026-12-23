@@ -2,11 +2,9 @@
 title: Notes
 ---
 
-## History
+## Two names from the mineral collection
 
-::: note {for=history}
-The mineral of limescale has its own name, calcite. The rust of @ex:scl-rust-grows has one too, goethite. The crust in your kettle and the brown spot in your tub are minerals that have grown in your home, and a mineral collection has both of them behind glass.
-:::
+A crystal of calcium carbonate can have the name calcite, and the solid of @ex:scl-rust-grows is called goethite. A mineral collection has both of them behind glass, with a label. In a kettle and on a gate the same two substances grow without one.
 
 ## Where the numbers come from
 

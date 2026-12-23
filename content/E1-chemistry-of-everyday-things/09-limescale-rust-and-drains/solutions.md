@@ -82,7 +82,11 @@ Two carbonate ions are gone. In their place there are two molecules of carbon di
 :::
 
 ::: solution exr:scl-the-next-moment
-(a) Two hydrogen ions go to one carbonate ion, so four of them take two carbonate ions, from the edge and not from the middle. The two calcium ions that lose their partners go into the water.
+(a) Two hydrogen ions go to one carbonate ion, so four of them take two carbonate ions, from the edge and not from the middle. The two calcium ions that lose their partners go into the water. @fig:scl-solution-crystal shows it.
+
+::: figure fig:scl-solution-crystal {fig=e1-09-solution-the-next-moment width=0.85}
+One right drawing. Two other ions of the edge could have gone as well, if you have taken as many of each kind.
+:::
 
 (b) Before, there were five calcium ions and five carbonate ions in the crust and four hydrogen ions in the water. Afterwards there are three calcium ions and three carbonate ions in the crust. In the water there are two calcium ions, two molecules of carbon dioxide and two new molecules of water. No hydrogen ion is left.
 
@@ -111,7 +115,7 @@ $$ \ce{2CaCO3(s) + 4H+(aq) -> 2Ca^2+(aq) + 2CO2(g) + 2H2O(l)} $$
 :::
 
 ::: solution exr:scl-two-kettles
-(a) In week 6 the kettle of town B is 6 g heavier than at the start. A week before it was 2 g, and a week later it is 2 g again. Stone does not go away by itself. Most likely the kettle was not dry on that Sunday, because 4 g are only 4 mL of water.
+(a) In week 6 the kettle of town B is 5 g heavier than at the start. A week before it was 2 g, and a week later it is 2 g again. Stone does not go away by itself. Most likely the kettle was not dry on that Sunday, because 3 g are only 3 mL of water.
 
 (b) Ten weeks are 70 days, so $70 \times \qty{1.5}{L} = \qty{105}{L}$ went through each kettle. In town A 9 g have stayed. If this is 30 percent, then $\qty{9}{g}/0.30 = \qty{30}{g}$ were in the water. The hardness is $\qty{30000}{mg}/\qty{105}{L} = \qty{286}{mg/L}$. In town B 3 g give 10 g in the water, and \qty{95}{mg/L}.
 
@@ -181,7 +185,7 @@ The missing sentence: "Use no other cleaning product at the same time, and rinse
 
 (b) $9.6/1.7 = 5.6$.
 
-(c) It was in the solid, as a part of the carbonate ions. $\ce{CO3^2-}$ has one carbon atom and three oxygen atoms. Draw them, and let two hydrogen ions come. One oxygen atom leaves with the two hydrogen ions as $\ce{H2O}$. The carbon atom and the other two are $\ce{CO2}$. There was no gas in the stone, only the parts of one.
+(c) It was in the solid, as a part of the carbonate ions. $\ce{CO3^2-}$ has one carbon atom and three oxygen atoms. Draw them, and let two hydrogen ions come. The two halves of @fig:scl-solution-crystal have the same change. One oxygen atom leaves with the two hydrogen ions as $\ce{H2O}$. The carbon atom and the other two are $\ce{CO2}$. There was no gas in the stone, only the parts of one.
 
 (d) The gas would have to find room in a space that is already full. The pressure would rise until the cap or the bottle gives way. This is why no vessel with an acid and a carbonate is ever closed.
 :::
@@ -208,13 +212,13 @@ With the numbers of the solution, about 40 tonnes. Your own result may well be t
 | hot water of one person in a day | 40 L | half or double |
 | share that falls out of it | 10 percent, because it is less hot than in a kettle | a factor of three |
 
-(b) The kettles: $40000 \times \qty{41}{g} = \qty{1.6e6}{g}$, or 1.6 tonnes.
+(b) The kettles: $40{,}000 \times \qty{41}{g} = \qty{1.6e6}{g}$, or 1.6 tonnes.
 
-The other hot water: $100000 \times \qty{40}{L} \times 365 = \qty{1.46e9}{L}$ in a year. It carries $1.46 \times 10^{9} \times \qty{250}{mg} = \qty{365}{t}$ of stone, and 10 percent of this are 37 tonnes.
+The other hot water: $100{,}000 \times \qty{40}{L} \times 365 = \qty{1.46e9}{L}$ in a year. It carries $1.46 \times 10^{9} \times \qty{250}{mg} = \qty{365}{t}$ of stone, and 10 percent of this are 37 tonnes.
 
 So the part that everybody sees, the kettle, is the small one. More than nine tenths sit in boilers, pipes and washing machines.
 
-(c) Together it is about 38 tonnes. A large lorry carries about 25 tonnes, so it is one and a half lorries of stone each year, brought into the homes one glass at a time.
+(c) Together it is about 38 tonnes. A large lorry carries about 25 tonnes, so it is one and a half lorries of stone each year, brought into the homes one litre at a time.
 :::
 
 ::: hint exr:scl-nineteen-times

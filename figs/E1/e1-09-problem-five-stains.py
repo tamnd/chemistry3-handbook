@@ -10,7 +10,7 @@ TITLES = ("steel kettle", "steel pan", "old tub", "white shirt", "door handle")
 
 
 @figure("e1-09-problem-five-stains", size=(FULL, 1.75), kind="drawing",
-        alt="Five frames. One: a kettle with a pale rough layer on its floor. Two: a pan in which water stands in round drops on a yellow film. Three: "
+        alt="Five frames. One: a kettle with a pale rough layer on its floor. Two: a pan in which water stands in round drops on a brown film of fat. Three: "
             "a tub with a brown streak below the tap. Four: a white shirt with a flat red spot. Five: a door handle on which nothing is seen.")
 def flat(c):
     page(c, FULL, 1.75)

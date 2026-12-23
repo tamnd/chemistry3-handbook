@@ -7,7 +7,7 @@ from _e1_ideas import box, link
 from chb.figlib import FULL, figure
 
 LANES = (("stone", "an acid", "takes the", "carbonate"), ("rust", "a chelator", "holds the", "iron"), ("fat", "a surfactant", "carries the", "fat away"),
-         ("colour", "a bleach", "changes the", "dye"), ("germs", "disinfectant", "after clean", "and rinse"))
+         ("colour", "a bleach", "changes the", "dye"), ("germs", "a disinfectant", "after clean", "and rinse"))
 
 
 @figure("e1-09-summary-kind-not-strength", size=(FULL, 2.9), kind="graph",
