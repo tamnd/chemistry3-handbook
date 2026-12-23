@@ -44,7 +44,11 @@ $$ 1.01 \times \qty{400}{g} + \qty{3}{g} = \qty{407}{g}, \qquad 1.01 \times \qty
 The difference is 252.5 g. The 3 g are gone. The flour is still 1 percent too heavy, because $1.01 \times \qty{250}{g} = \qty{252.5}{g}$.
 :::
 
-There is a way around the factor also, and it is not a subtraction. Often you do not need the mass itself but a share: how much of this salt is water? A laboratory weighs the salt before and after heating, and divides one mass by the other. Both have the factor $c$, and in the quotient it cancels. A scale that shows 1 percent too much gives the right share. So before you worry about a fault of your instrument, write down what you will do with the reading. Sums and differences, products and quotients let different faults through.
+There is a way around the factor also, and it is not a subtraction. Often you do not need the mass itself but a share: how much of this salt is water? A laboratory weighs the salt before and after heating, and divides one mass by the other. Both have the factor $c$, and in the quotient it cancels. A scale that shows 1 percent too much gives the right share. So before you worry about a fault of your instrument, write down what you will do with the reading. Sums and differences, products and quotients let different faults through. @fig:val-what-stays follows the two faults of the scale in @ex:val-factor through all three steps.
+
+::: figure fig:val-what-stays {fig=f3-01-what-stays width=1}
+What is inside the numbers of @ex:val-factor. The difference loses the zero. For the last step, 100 g of the 250 g of flour are taken out again, and the display falls by 101 g. In the quotient the 1 percent is gone too. The two faults are drawn much larger than they are.
+:::
 
 | What you compute | A wrong zero $z$ | A wrong factor $c$ |
 | ---------------------- | ------------------------ | ------------------------ |

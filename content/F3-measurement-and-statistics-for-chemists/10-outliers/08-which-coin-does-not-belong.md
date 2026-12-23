@@ -45,6 +45,12 @@ Read this first. Nothing here is hot or poisonous, but three things on your tabl
 1. Count the coins. Mix them, and put one on each field of the sheet. Do not look at the years yet. A person who knows which coin is odd reads the scale with other eyes.
 2. Write your rule above the table: "I call a coin far when it lies more than 3.5 widths from the median. The width is 1.4826 MAD." And write: "No coin is left out for its mass."
 
+@fig:odd-lab-sheet-of-fields shows how the table looks at step 3.
+
+::: figure fig:odd-lab-sheet-of-fields {fig=f3-10-lab-sheet-of-fields width=1}
+The third coin is on the scale, and its field on the sheet is empty until it goes back. The rule stands above the table, and the columns for the second mass, the year and the magnet stay empty for now. The displays are those of our simulated coins.
+:::
+
 **Weigh.**
 
 3. Switch the scale on and wait five minutes. For each coin, set the scale to zero, lay the coin on the middle of the plate, wait until the display rests, and write down all its digits. Then put the coin back on its field.
