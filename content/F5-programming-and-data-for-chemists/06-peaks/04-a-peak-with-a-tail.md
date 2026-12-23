@@ -15,7 +15,7 @@ Molecules in a column, shown much too large and far too few. Some places on the 
 A bell is the same on both sides of its top. To say how far a peak is from this, chemists compare the two halves near the ground.
 
 ::: definition def:pks-asymmetry (Asymmetry of a peak) {lean="none: a definition, with nothing to prove"}
-Draw a level line at one tenth of the height of the peak. The **asymmetry** is the part of this line behind the top, divided by the part in front of the top:
+Draw a level line at one tenth of the height of the peak. The **peak asymmetry** is the part of this line behind the top, divided by the part in front of the top:
 $$ A_\mathrm{s} = \frac{b}{a}. $$
 :::
 
