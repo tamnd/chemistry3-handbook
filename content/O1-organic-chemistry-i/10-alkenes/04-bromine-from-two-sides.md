@@ -2,7 +2,7 @@
 title: Bromine from Two Sides
 ---
 
-A drop of olive oil weighs about 46 mg. Let us treat it as if it were one substance, triolein: three long chains with one *Z* double bond in each. Bromine water is poured on such oils in many textbooks, and its colour goes. How much bromine can one drop take up?
+A drop of olive oil weighs about 46 mg. Let us treat it as if it were one substance, triolein: three long chains with one *Z* double bond in each. Bromine water is poured on such oils in many textbooks, and its colour goes. How much bromine can one drop take up? This is a sum on paper.
 
 ::: example ex:alk-oil-and-bromine (One drop of oil)
 *Triolein has the molar mass 885.4 g/mol and three double bonds in each molecule. Each double bond takes up one molecule of $\ce{Br2}$, 159.8 g/mol. How much bromine belongs to 46 mg of triolein?*

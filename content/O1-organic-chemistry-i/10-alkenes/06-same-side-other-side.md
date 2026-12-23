@@ -2,7 +2,7 @@
 title: Same Side, Other Side
 ---
 
-A container with green bananas crosses the ocean for some weeks. A few of the fruits begin to ripen too early. They give out ethene, their neighbours notice it, and soon the whole container ripens. The handbook of the United States on the storage of fruit names several ways to stop this. One is to take ethene out of the air with little bags of potassium permanganate [@gross2016]. The purple salt takes the double bond apart and turns brown on the way.
+A container with green bananas crosses the ocean for some weeks. A few of the fruits begin to ripen too early. They give out ethene, their neighbours notice it, and soon the whole container ripens. The handbook of the United States on the storage of fruit names several ways to stop this. One is to take ethene out of the air with little bags of potassium permanganate [@gross2016]. The purple salt takes the double bond apart and turns brown on the way. Such a bag belongs to the store and stays closed, for the salt can burn skin and eyes [@pubchem2026].
 
 What does it do to the cloud? This last section has three more partners. After that, you have eight, and one table holds them all.
 
@@ -30,7 +30,7 @@ The vapour of the oxide of osmium attacks the eyes, and permanganate feeds a fir
 
 ## The cut {#sec:alk-cut}
 
-Ozone, $\ce{O3}$, goes further than all the others. It takes the $\pi$ bond, and then the $\sigma$ bond too. After a second step, in which one oxygen atom is taken away, each of the two carbon atoms has a new double bond to oxygen. The molecule has been cut in two, right at the place of its double bond. @fig:alk-cut shows how to draw it in one move.
+Ozone, $\ce{O3}$, goes further than all the others. It takes the $\pi$ bond, and then the $\sigma$ bond too. After a second step, in which one oxygen atom is taken away, each of the two carbon atoms has a new double bond to oxygen. The molecule has been cut in two, right at the place of its double bond. Ozone attacks the lungs in the same hard way [@epaozone2026], and you meet it here on paper only, too. @fig:alk-cut shows how to draw it in one move.
 
 ::: figure fig:alk-cut {fig=o1-10-cut-the-double-bond width=1}
 Cut through the double bond and write O on both ends. Lay the pieces together again, and you know where the double bond was.

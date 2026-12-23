@@ -30,7 +30,7 @@ And because a cation is on the way, everything from @sec:alk-moves can happen he
 
 ## Boron comes first {#sec:alk-boron}
 
-Now the other way. Borane, $\ce{BH3}$, has no proton to give. Its boron atom is the poor partner, with six electrons and an empty place. When it meets the cloud, two things happen at the same time. The pair of the cloud goes to boron. And a hydrogen atom goes from boron to the other carbon atom, *with* the pair of its old bond. You see both arrows in @fig:alk-boron-first.
+Now the other way. Borane, $\ce{BH3}$, stays in the laboratory, because its gas is poisonous and catches fire in air [@cameodiborane2026]. It has no proton to give. Its boron atom is the poor partner, with six electrons and an empty place. When it meets the cloud, two things happen at the same time. The pair of the cloud goes to boron. And a hydrogen atom goes from boron to the other carbon atom, *with* the pair of its old bond. You see both arrows in @fig:alk-boron-first.
 
 ::: figure fig:alk-boron-first {fig=o1-10-boron-comes-first width=1}
 Boron and hydrogen arrive together, on one side of the double bond. In the second part of the way, OH takes the place of boron.
