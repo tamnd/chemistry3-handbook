@@ -2926,6 +2926,31 @@ entries:
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: diagonal relationship
+    vi: quan hệ đường chéo
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: secondary periodicity
+    vi: tính tuần hoàn thứ cấp
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: half-metal
+    vi: á kim
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: standard potential
+    vi: thế điện cực chuẩn
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: resistivity
+    vi: điện trở suất
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # I2 Coordination Chemistry
   - en: coordination complex
     vi: phức chất
