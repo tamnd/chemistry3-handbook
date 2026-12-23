@@ -74,7 +74,7 @@ An atom of gold has 79 electrons, and its mass is 197 u. One electron has 0.000 
 *Solve.* All the electrons together:
 $$ 79 \times \qty{0.00055}{u} = \qty{0.043}{u}. $$
 As a part of the whole atom:
-$$ 0.043 \div 197 = 0.000\,22 = 0.022\,\%. $$
+$$ \qty{0.043}{} \div 197 = \qty{0.00022}{} = \qty{0.022}{}\,\%. $$
 
 *Look back.* A person of 50 kg is made of atoms too. If 0.022 percent of the person were electrons, that would be 11 g, as much as two sheets of paper. All the rest must be somewhere else.
 :::
