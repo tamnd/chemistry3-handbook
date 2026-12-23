@@ -10,7 +10,7 @@ In @sec:tpo-name-by-weight the red powder gave a gas, and the density of the gas
 
 ::: lab lab:tpo-forty-five-grains (Which gas was it?) {kind=data data=traite-1789}
 
-In each experiment a solid was weighed before and after, and the volume of the gas is given [@lavoisier1789, pages 37, 38, 46 and 47; @lavoisier1775].
+In each experiment a solid was weighed before and after, and the volume of the gas is given [@lavoisier1789, pages 37, 38, 46 and 47] [@lavoisier1775].
 
 | | What happened | Heavier solid | Lighter solid | Gas |
 | --- | --- | --- | --- | --- |
