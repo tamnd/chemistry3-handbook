@@ -89,7 +89,7 @@ What one mole of a salt adds to the volume of a large amount of water at 25 °C,
 
 Look once more at @fig:pot-two-partial-volumes. Where the alcohol goes down, the water goes up. Where the alcohol hardly moves, the water falls fast. Is this chance? The next lines say no, and they hold for each quantity that is a plain sum.
 
-::: derivation der:pot-gibbs-duhem (The law of Gibbs and Duhem) {lean="none: two forms of one small change, compared term by term"}
+::: derivation der:pot-gibbs-duhem (The law of Gibbs and Duhem)
 The plain sum is $G = \sum_\mathrm{B} n_\mathrm{B}\mu_\mathrm{B}$. Change the state a little, in any way. Both factors can change, so by the product rule
 $$ \mathrm{d}G = \sum_\mathrm{B}\mu_\mathrm{B}\,\mathrm{d}n_\mathrm{B} + \sum_\mathrm{B}n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B}. $$
 The same small change is @eq:pot-dg:
@@ -99,6 +99,10 @@ $$ S\,\mathrm{d}T - V\,\mathrm{d}p + \sum_\mathrm{B}n_\mathrm{B}\,\mathrm{d}\mu_
 At constant temperature and pressure two substances are left with
 $$ n_\mathrm{A}\,\mathrm{d}\mu_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0. $$
 For the volume the steps are the same with $V_\mathrm{B}$ in the place of $\mu_\mathrm{B}$. At constant $T$ and $p$, $\mathrm{d}V = \sum V_\mathrm{B}\,\mathrm{d}n_\mathrm{B}$, and so $n_\mathrm{A}\,\mathrm{d}V_\mathrm{A} + n_\mathrm{B}\,\mathrm{d}V_\mathrm{B} = 0$.
+:::
+
+::: lean der:pot-gibbs-duhem
+**A computer checked this.** Lean checked @eq:pot-gibbs-duhem for any number of substances. Temperature, pressure and all amounts may change at the same time. It used the plain sum and @eq:pot-dg, and nothing else about the substances.
 :::
 
 In words: at constant temperature and pressure the prices in a mixture cannot all move as they please. If one goes up, another must go down, and the substance that there is less of has to move further. Each $\mathrm{d}\mu$ is weighted with the amount.

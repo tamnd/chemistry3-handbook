@@ -75,7 +75,7 @@ Three mixtures from one paper [@zawidzki1900], each with Raoult's lines. Left: u
 
 Nobody will repeat these measurements for you. Can you find out whether they are good? The law of Gibbs and Duhem gives a test for free, because the two coefficients are not independent.
 
-::: derivation der:mix-area-test (The test with two areas) {lean="none: a calculation with the law of Gibbs and Duhem"}
+::: derivation der:mix-area-test (The test with two areas)
 We look for a sum over the whole table that must come out as zero.
 
 *Step 1. The law for the activities.* At constant temperature $\mathrm{d}\mu = RT\,\mathrm{d}\ln a$, so $x_\mathrm{A}\,\mathrm{d}\ln a_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln a_\mathrm{B} = 0$. Put in $a = \gamma x$. The parts with $x$ cancel, because $x_\mathrm{A}\,\mathrm{d}\ln x_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\ln x_\mathrm{B} = \mathrm{d}x_\mathrm{A} + \mathrm{d}x_\mathrm{B} = 0$. So
@@ -93,6 +93,10 @@ The last two terms are zero by step 1.
 $$ \int_0^1 \ln\frac{\gamma_\mathrm{A}}{\gamma_\mathrm{B}}\,\mathrm{d}x_\mathrm{A} = 0. $$ {#eq:mix-area}
 
 So if you draw $\ln(\gamma_\mathrm{A}/\gamma_\mathrm{B})$ against $x_\mathrm{A}$, the area above the axis must be as large as the area below it. If it is not, the measurement has an error.
+:::
+
+::: lean der:mix-area-test
+**A computer checked this.** Lean checked @eq:mix-area. It used @eq:mix-duhem-gamma between the ends, and that both logarithms go to a finite value at the ends without a jump. The proof goes in one direction only. When the areas differ, something is wrong. When they agree, two errors may still hide each other.
 :::
 
 @fig:mix-consistent-or-not has the drawing. For chloroform and acetone the areas are 0.20 below and 0.21 above. They differ by 2 % of their sum. For carbon disulfide and acetone they are 0.390 and 0.391. These areas belong to a smooth curve through the dots, carried on to both edges. Nobody measured the edges, and they add a doubt of about 0.01 to each area. For numbers read from a column of mercury in 1900, that is good work.

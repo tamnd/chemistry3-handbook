@@ -28,7 +28,7 @@ The question "which way does the reaction go?" is now a question about a road. I
 
 The ground is the Gibbs energy of all that is in the cylinder. We write $G_\mathrm{sys}$ for it, in kilojoule, so that nobody takes it for a value per mole. Chapter 7 has the equation for its change when amounts change.
 
-::: derivation der:ext-slope (The slope of the Gibbs energy along a reaction) {lean="none: the change of G with the amounts, put on one road"}
+::: derivation der:ext-slope (The slope of the Gibbs energy along a reaction)
 The system is closed, and its temperature and pressure are constant. One reaction can happen in it. The only work is that of the pressure.
 
 *Step 1.* Begin with @eq:pot-dg. Because $\mathrm{d}T = 0$ and $\mathrm{d}p = 0$, only the terms with the amounts stay:

@@ -49,7 +49,7 @@ $$ K_\mathrm{H} = K_1 - s\,x_1 = \qty{148}{mmHg}. $$
 
 In the same glass acetone was the crowd, and @sec:mix-first-test found Raoult's law for the crowd. Chloroform was rare and obeyed Henry. Is it chance that both laws hold in the same place? It is not. The law of Gibbs and Duhem couples the two.
 
-::: derivation der:mix-raoult-gives-henry (From Raoult for A to Henry for B) {lean="none: a calculation with the law of Gibbs and Duhem; the limits of the range are stated in the text"}
+::: derivation der:mix-raoult-gives-henry (From Raoult for A to Henry for B)
 We know that A obeys Raoult's law from $x_\mathrm{A} = 1$ down to some smaller value. We want $p_\mathrm{B}$ in the same range.
 
 *Step 1. Write the law of Gibbs and Duhem for a small change of the composition,* at constant temperature and pressure:
@@ -67,6 +67,10 @@ $$ x_\mathrm{B}\,\mathrm{d}\ln p_\mathrm{B} = \mathrm{d}x_\mathrm{B}, \qquad \ma
 $$ p_\mathrm{B} = K_\mathrm{H}\,x_\mathrm{B}. $$
 
 Why is the constant not always $p_\mathrm{B}^*$? We could find it only at $x_\mathrm{B} = 1$, where B is pure. Our range does not reach so far. If A obeys Raoult's law everywhere, the range reaches pure B. Then the constant is $p_\mathrm{B}^*$, and B obeys Raoult too. One ideal partner makes the other one ideal.
+:::
+
+::: lean der:mix-raoult-gives-henry
+**A computer checked this.** Lean checked the steps for each range that starts at pure A, however short it is. It found one constant for the whole range. It also checked the last remark: if the range reaches pure B and the pressure does not jump there, the constant is $p_\mathrm{B}^*$. The law of Gibbs and Duhem went in as it is, together with a vapour that is an ideal gas.
 :::
 
 Step 1 needs a constant pressure, and the total pressure over the liquid changes a little with the composition. The error is as small as the one in @der:mix-raoult-to-mu, and for the same reason.

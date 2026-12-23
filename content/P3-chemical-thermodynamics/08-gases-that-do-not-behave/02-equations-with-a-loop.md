@@ -40,7 +40,7 @@ One pressure and its volumes. The level at 0.60 of the critical pressure cuts th
 
 The dome ends where the loop shrinks to nothing. Can we compute the point?
 
-::: derivation der:fug-critical-constants (The critical point of van der Waals) {lean="none: two conditions on the slope of a model equation, solved by hand"}
+::: derivation der:fug-critical-constants (The critical point of van der Waals)
 A loop has a lowest point and a highest point, and at both of them the line runs level. When the temperature rises, the two move together. At $T_\mathrm{c}$ they meet. There the line is level, and it does not bend either, because a moment earlier it bent one way at the low point and the other way at the high point. So we ask for two things at once:
 $$ \left(\frac{\partial p}{\partial V_\mathrm{m}}\right)_T = -\frac{RT}{(V_\mathrm{m}-b)^2} + \frac{2a}{V_\mathrm{m}^3} = 0, \qquad \left(\frac{\partial^2 p}{\partial V_\mathrm{m}^2}\right)_T = \frac{2RT}{(V_\mathrm{m}-b)^3} - \frac{6a}{V_\mathrm{m}^4} = 0. $$
 Move the terms with $a$ to the other side and divide the second line by 2:
@@ -77,7 +77,7 @@ On the middle piece a squeeze would *lower* the pressure. Think of a tube filled
 
 Here the chemical potential helps. Liquid and gas stay side by side only if $\mu$ is the same in both. Otherwise matter goes over to the lower one.
 
-::: derivation der:fug-equal-areas (Two equal areas) {lean="none: an integral of dmu along the curve of a model equation; the model is physics"}
+::: derivation der:fug-equal-areas (Two equal areas)
 At constant temperature $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$. Go along the curve from the liquid end $\mathrm{l}$ to the gas end $\mathrm{g}$ and add up:
 $$ \mu_\mathrm{g} - \mu_\mathrm{l} = \int_\mathrm{l}^\mathrm{g} V_\mathrm{m}\,\mathrm{d}p. $$
 Both ends have the same pressure $p_\mathrm{s}$, the pressure of boiling. We know $p$ as a function of $V_\mathrm{m}$ and not the other way round. So turn the integral with the product rule, $\mathrm{d}(pV_\mathrm{m}) = p\,\mathrm{d}V_\mathrm{m} + V_\mathrm{m}\,\mathrm{d}p$:
@@ -89,6 +89,10 @@ On the left is a rectangle under the flat line. On the right is the area under t
 *But wait.* We walked through the middle, where no real state is. May we? $\mu$ is a function of state, and its difference does not ask for the way. There is a way through real states only: warm the liquid, go around the top of the dome, and cool down again. The equation of state is one smooth function, and it gives the same difference on both ways. So we may take the one that is easier to compute.
 
 *A check.* Near the critical point both pieces shrink to nothing, and the line sits on the bend, as it should.
+:::
+
+::: lean der:fug-equal-areas
+**A computer checked this.** Lean checked both derivations of this section. The two conditions have one solution and no other, the values of @eq:fug-critical, and there $p_\mathrm{c}V_\mathrm{c}/(RT_\mathrm{c})$ is $\frac{3}{8}$ for each $a$ and $b$. At every higher temperature the curve falls all the way, so it has no loop. And the balance of the two ends is the same as @eq:fug-equal-areas, for each smooth curve $p(V_\mathrm{m})$. For this, Lean took as given that $\mathrm{d}\mu = V_\mathrm{m}\,\mathrm{d}p$ holds along the whole curve, also in the loop. How well the equation fits a real gas is a question for the laboratory.
 :::
 
 The rule is called Maxwell's construction. In @fig:fug-equal-areas you can find the pressure by eye.

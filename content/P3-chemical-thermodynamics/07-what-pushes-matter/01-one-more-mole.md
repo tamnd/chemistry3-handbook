@@ -60,7 +60,7 @@ In front stands a quantity that does not depend on the size of the system: $T$, 
 
 How large is the whole Gibbs energy of a mixture, if you know the two prices? You might fear a difficult integral, because the prices move while you mix. There is a way around it, and it needs no calculus beyond a constant slope. @fig:pot-add-in-one-ratio has the idea.
 
-::: derivation der:pot-plain-sum (The Gibbs energy is a plain sum) {lean="none: a small change with a constant slope, added up"}
+::: derivation der:pot-plain-sum (The Gibbs energy is a plain sum)
 The mixture is built in thought, and in one ratio. An empty glass has the temperature $T$ and the pressure $p$. It gets drop after drop, and each drop has the composition of the finished mixture, with the mole fractions $x_\mathrm{A}$ and $x_\mathrm{B}$. If the total amount grows by $\mathrm{d}n$, then $\mathrm{d}n_\mathrm{A} = x_\mathrm{A}\,\mathrm{d}n$ and $\mathrm{d}n_\mathrm{B} = x_\mathrm{B}\,\mathrm{d}n$.
 
 What are the prices along this way? $\mu_\mathrm{B}$ does not depend on how much mixture there is. To see this, think of two equal glasses that become one. $G$ is twice as large, and so are all amounts. A slope is a change of $G$ divided by a change of $n$, and the factor 2 cancels. So $\mu_\mathrm{B}$ depends on the temperature, the pressure and the ratio of the substances, and on nothing else. All three are constant while we build. By @eq:pot-dg, with $\mathrm{d}T = 0$ and $\mathrm{d}p = 0$,
@@ -68,6 +68,10 @@ $$ \mathrm{d}G = \mu_\mathrm{A}x_\mathrm{A}\,\mathrm{d}n + \mu_\mathrm{B}x_\math
 The bracket is constant. An empty glass has $G = 0$. So the sum of all steps, from 0 to $n$, is the bracket times $n$. And $n x_\mathrm{A}$ is $n_\mathrm{A}$, so
 $$ G = n_\mathrm{A}\mu_\mathrm{A} + n_\mathrm{B}\mu_\mathrm{B}. $$ {#eq:pot-sum}
 $G$ is a state function. It does not remember how the glass was filled. So the result holds for each way of making the mixture, also when all the water went in first.
+:::
+
+::: lean der:pot-plain-sum
+**A computer checked this.** Lean checked @eq:pot-sum for any number of substances, not only for two. It also checked that the prices are the same in a large and in a small glass of the same mixture. Two things went in. $G$ has a slope with each amount, and two times the mixture has two times the Gibbs energy, and so on for each factor. For a drop of a fog this fails, because its surface counts too.
 :::
 
 ::: figure fig:pot-add-in-one-ratio {fig=p3-07-add-in-one-ratio width=1}

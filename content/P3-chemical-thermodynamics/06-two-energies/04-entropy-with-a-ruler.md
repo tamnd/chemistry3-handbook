@@ -14,7 +14,7 @@ Four corners of a small tile on a hill. "The slope along one edge, minus the slo
 
 Now the hill is $G$, with $T$ to the east and $p$ to the north. By @eq:gib-slopes its slopes have names: $-S$ along $T$ and $V$ along $p$. So the rule says something about entropy and volume that nobody would guess.
 
-::: derivation der:gib-maxwell (A relation of Maxwell) {lean="none: the theorem on mixed derivatives, applied to a function of state"}
+::: derivation der:gib-maxwell (A relation of Maxwell)
 The slope of $G$ with $T$ is $-S$. Its change with $p$ is $-(\partial S/\partial p)_T$.
 
 The slope of $G$ with $p$ is $V$. Its change with $T$ is $(\partial V/\partial T)_p$.
@@ -23,6 +23,10 @@ $G$ is a function of state, so the order does not matter, and the two are equal:
 $$ \left(\frac{\partial S}{\partial p}\right)_T = -\left(\frac{\partial V}{\partial T}\right)_p. $$ {#eq:gib-maxwell-g}
 The same steps with $A$ give
 $$ \left(\frac{\partial S}{\partial V}\right)_T = \left(\frac{\partial p}{\partial T}\right)_V. $$ {#eq:gib-maxwell-a}
+:::
+
+::: lean der:gib-maxwell
+**A computer checked this.** Lean checked @eq:gib-maxwell-g and @eq:gib-maxwell-a. It assumed that $G$ and $A$ are functions of state with the slopes in @eq:gib-slopes, and that these slopes change smoothly at the state. At a line where the substance boils the volume jumps, and there the relation says nothing.
 :::
 
 An equation of this kind is a **Maxwell relation**. There are four, one for each energy, and @fig:gib-four-relations lists them. Look at the first two rows. On the left stands an entropy, and nobody can measure it directly. On the right stands something that a ruler, a pressure gauge and a thermometer can do. In words: *what swells when it gets warm loses entropy when it is squeezed.*

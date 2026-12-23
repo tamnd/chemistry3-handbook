@@ -76,7 +76,7 @@ Why is the first molecule so cheap? Remember what the logarithm counts. A molecu
 
 Between two valleys there can be a hill. A ball in the higher valley stays there, although a lower place exists. Could a gas mixture get caught like this?
 
-::: derivation der:ext-one-minimum (There is one lowest point) {lean="none: the sign of a second derivative"}
+::: derivation der:ext-one-minimum (There is one lowest point)
 *Step 1.* Take the slope, @eq:ext-slope-ab, and find how it changes with $x$. $\Delta G^\circ$ is a constant at this temperature. The derivative of $\ln x$ is $1/x$, and that of $-\ln(1-x)$ is $+1/(1-x)$:
 $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = RT\left(\frac{1}{x} + \frac{1}{1-x}\right). $$
 
@@ -86,6 +86,10 @@ $$ \frac{\mathrm{d}\,\Delta G}{\mathrm{d}x} = \frac{RT}{x\,(1-x)}. $$ {#eq:ext-c
 *Step 3.* For each $x$ between 0 and 1 all three factors are positive. So the slope climbs all the way from left to right.
 
 *Step 4.* At the left end the slope is minus infinity and at the right end plus infinity, and it has no jumps between. So it passes through zero at some place. Because it only climbs, it cannot come back and pass through zero again. There is one point with $\Delta G = 0$. To its left $G_\mathrm{sys}$ falls, and to its right it rises. It is the lowest point of the whole road.
+:::
+
+::: lean der:ext-one-minimum
+**A computer checked this.** Lean checked it for every $\Delta G^\circ$ and each temperature above zero. The lowest point lies at $x = K/(1 + K)$ with $K = \mathrm{e}^{-\Delta G^\circ/(RT)}$, never at an end, and every other share lies higher. The formula for the chemical potential of an ideal gas went in as it is.
 :::
 
 @fig:ext-one-bottom-only sets this curve beside one with a hill.

@@ -56,7 +56,7 @@ Now the words "by itself" get a clear meaning for the whole volume. A change run
 
 One sentence is about heat that goes to the warm side, the other about engines. Are these two laws or one? Suppose that somebody has a machine that breaks the sentence of Clausius, and let us see what we can build with it.
 
-::: derivation der:one-kelvin-from-clausius (If one falls, the other falls) {lean="none: two machines side by side and one sum"}
+::: derivation der:one-kelvin-from-clausius (If one falls, the other falls)
 Take a hot and a cold bath, and put a usual engine between them. In each round it takes 100 J from the hot bath, does 30 J of work and gives 70 J to the cold bath. Its account closes: $100 - 30 - 70 = 0$.
 
 Beside it stands the forbidden machine. In each round it carries 70 J from the cold bath to the hot one, and nothing else happens.
@@ -64,6 +64,10 @@ Beside it stands the forbidden machine. In each round it carries 70 J from the c
 Draw one border around both machines. The cold bath gets 70 J and gives 70 J, so after each round it is as before. The hot bath gives 100 J and gets 70 J back, so it has lost 30 J. The work is 30 J. Seen from outside, the pair takes 30 J from one bath and turns all of it into work, round after round. This is the ship. It breaks the sentence of Kelvin.
 
 So whoever breaks the first sentence can break the second. The numbers do not matter: any engine will do, as long as it gives some heat to the cold bath.
+:::
+
+::: lean der:one-kelvin-from-clausius
+**A computer checked this.** The derivation uses 100 J, 30 J and 70 J. Lean checked it for every engine and every forbidden machine. If one machine carries too little in a round, it runs for more rounds. Lean took three things as given. Two machines may stand side by side, somebody has an engine that gives work, and the sentence of Kelvin holds. The last one is a law of nature, and Lean did not prove it.
 :::
 
 @fig:one-one-forbids-the-other shows the pair. @exr:one-clausius-gives-kelvin asks for the other half: from a machine that breaks the sentence of Kelvin you build one that breaks the sentence of Clausius. Then the two are one law in two dresses.
