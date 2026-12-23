@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-measurement-and-statistics-for-chemists/13-the-constants/solutions.md
-source_hash: d370a704
+source_hash: fc09aac5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

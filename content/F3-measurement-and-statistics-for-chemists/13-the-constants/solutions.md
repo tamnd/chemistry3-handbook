@@ -132,7 +132,7 @@ About $5\times10^{18}$ atoms. The count takes 165,000 years.
 
 *Time.* $5.2\times10^{18}/10^6 = 5.2\times10^{12}$ s. A year has $3.16\times10^7$ s, so this is 165,000 years.
 
-*Look back.* The width rules, because it comes in three times. A grain of 1 mm has eight times as many atoms. No grain is round, and so two digits are already too many. $N_\mathrm{A}$ has ten, and here you need one.
+*Look back.* The width rules, because it comes in three times. A grain of 1 mm has eight times as many atoms. No grain is round, and so two digits are already too many. $N_\mathrm{A}$ has nine, and here you need one.
 :::
 
 ::: answer exr:con-natural-silicon

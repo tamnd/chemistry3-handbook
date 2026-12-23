@@ -66,5 +66,5 @@ Dự đoán lúc đầu là để cho điều này. Tỉ số Birge làm tròn v
 ## Thay đổi một điều
 
 - Bỏ kết quả của Millstone Hill. Trung bình đi về đâu, và tỉ số Birge bây giờ là bao nhiêu? Bạn có được phép làm thế khi chưa biết sự thật không?
-- Cho mỗi kết quả trong mười lăm kết quả một phiếu. Trung bình thường có gần sự thật hơn trung bình có trọng số 0?
+- Cho mỗi kết quả trong mười lăm kết quả một phiếu. Trung bình thường có gần sự thật hơn trung bình có trọng số không?
 - Chỉ gộp các kết quả năm 1961. Có ba kết quả, và hai trong số đó hợp nhau. Tỉ số Birge cho bạn biết điều gì, và không cho bạn biết điều gì?
