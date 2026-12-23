@@ -67,6 +67,6 @@ Số cấp cứu: ______. Trung tâm chống độc: ______.
 
 - **Gọi ngay số cấp cứu** khi có người ngã gục, bị co giật, khó thở, hoặc lay gọi mà không tỉnh [@poisoncontrolfirstaid2026].
 - **Chúng tôi còn khuyên: cũng gọi ngay** khi trẻ bị úp mặt xuống nước rồi ho. Đừng chờ đến lúc trẻ thấy khó chịu. Dòng này là quy tắc của riêng chúng tôi, để cẩn thận hơn.
-- **Trẻ bị hóc, bị bỏng nước, bị lạnh ngón tay.** Cách làm có trong các khung an toàn, vì ở đó bạn có sẵn ngay khi cần: khi bị hóc thì ở @lab:thw-three-cups, khi bị bỏng nước thì ở @lab:rai-box, khi ngón tay quá lạnh thì ở @lab:thw-three-cups. Hãy đọc ba chỗ ấy trước lần làm nước đá đầu tiên. Chúng tôi khuyên bạn học cách ép bụng khi trẻ bị hóc ở một lớp sơ cứu. Một quyển sách không chỉ được đủ rõ.
+- **Trẻ bị hóc, bị bỏng nước, bị lạnh ngón tay.** Cách làm có trong các khung an toàn, vì ở đó bạn có sẵn ngay khi cần: khi bị hóc thì ở @lab:thw-three-cups, khi bị bỏng nước thì ở @lab:rai-box, khi ngón tay quá lạnh thì ở @lab:thw-three-cups. Hãy đọc ba chỗ ấy trước lần làm nước đá đầu tiên. Chúng tôi khuyên bạn học cách vỗ lưng và ép bụng khi trẻ bị hóc ở một lớp sơ cứu. Một quyển sách không chỉ được đủ rõ.
 
 Chúng tôi cố ý để danh sách này ngắn. Chưa có người nào được đào tạo về sơ cứu đọc danh sách này.
