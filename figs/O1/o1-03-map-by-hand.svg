@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o1-03-map-by-hand from figs/O1/o1-03-map-by-hand.py, function by_hand; fig:whe-by-hand -->
-<metadata id="m3-figure">{"name": "o1-03-map-by-hand", "source": "figs/O1/o1-03-map-by-hand.py", "function": "by_hand", "labels": ["fig:whe-by-hand"], "sha256": "044b425140862e5baf7ac9c5343169fee0ed30cee1f36373e497a9382b0201d0", "kind": "structure", "alt": "Methanol three times with an arrow between the drawings. First the Lewis structure with two lone pairs on oxygen. Then the same with a red spot and a minus at oxygen. Then the carbon atom has a pale blue spot with a plus and the hydrogen on oxygen a stronger one. The three hydrogens on carbon stay white."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-map-by-hand", "source": "figs/O1/o1-03-map-by-hand.py", "function": "by_hand", "labels": ["fig:whe-by-hand"], "sha256": "ca6814bc0991c3d0239e6edbe99c97482cdd6ba456fb4ce37f2a7b2a9e461bf7", "kind": "structure", "alt": "Methanol three times with an arrow between the drawings. First the Lewis structure with two lone pairs on oxygen. Then the same with a red spot and a minus at oxygen. Then the carbon atom has a pale blue spot with a plus and the hydrogen on oxygen a stronger one. The three hydrogens on carbon stay white."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,7 +77,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 169.34 -47.17 L 152.82 -47.17 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 173.91 -51.82 L 173.91 -68.6 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 202.68 -42.52 L 210.36 -29.22 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
-<path fill="none" stroke-width="1.395" stroke="#be123c" stroke-miterlimit="10" d="M 206.39 -37.96 L 212.06 -37.96 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
+<path fill="none" stroke-width="1.395" stroke="#be123c" stroke-miterlimit="10" d="M 189.7 -36.48 L 195.37 -36.48 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 109.14 -47.17 L 128.97 -47.17 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="#1f2328" stroke-width="0.794" stroke="#1f2328" stroke-miterlimit="10" d="M 3.53 0 L 1.31 0.81 L 2.06 0 L 1.31 -0.81 Z M 3.53 0 " transform="matrix(0.994, 0, 0, -0.994, 129.888, 49.45)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 308.9 -47.17 L 325.56 -47.17 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
@@ -85,7 +85,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 299.74 -47.17 L 283.21 -47.17 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 304.3 -51.82 L 304.3 -68.6 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 333.07 -42.52 L 340.76 -29.22 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
-<path fill="none" stroke-width="1.395" stroke="#be123c" stroke-miterlimit="10" d="M 336.79 -37.96 L 342.46 -37.96 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
+<path fill="none" stroke-width="1.395" stroke="#be123c" stroke-miterlimit="10" d="M 320.09 -36.48 L 325.76 -36.48 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 292.26 -37.96 L 297.92 -37.96 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 295.09 -40.79 L 295.09 -35.12 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>
 <path fill="none" stroke-width="1.395" stroke="#1d4ed8" stroke-miterlimit="10" d="M 353.63 -24.58 L 359.3 -24.58 " transform="matrix(0.994, 0, 0, -0.994, 3.493, 2.546)"/>

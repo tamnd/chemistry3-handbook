@@ -1,0 +1,10 @@
+id: iodomethane
+name: iodomethane
+formula: CH3I
+charge: 0
+smiles: "CI"
+layout:
+  by: hand
+  xy:
+    - [0, 0]
+    - [1, 0]

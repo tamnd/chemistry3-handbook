@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o1-03-dipoles-of-chloromethanes from figs/O1/o1-03-dipoles-of-chloromethanes.py, function dipoles; fig:whe-dipoles -->
-<metadata id="m3-figure">{"name": "o1-03-dipoles-of-chloromethanes", "source": "figs/O1/o1-03-dipoles-of-chloromethanes.py", "function": "dipoles", "labels": ["fig:whe-dipoles"], "sha256": "03dd2cf607c22747bf6143a322a76aa8f390c0c0792b6a57c7e97ef83e52e3da", "kind": "graph", "alt": "A graph of the dipole moment in debye against the number of chlorine atoms on one carbon, with a small model above each point. Methane has 0, chloromethane 1.87, dichloromethane 1.60, trichloromethane 1.01 and tetrachloromethane 0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-dipoles-of-chloromethanes", "source": "figs/O1/o1-03-dipoles-of-chloromethanes.py", "function": "dipoles", "labels": ["fig:whe-dipoles"], "sha256": "c73968d010993db52880b3b504790c54bddb89c296a0130c003bb60f221f6123", "kind": "graph", "alt": "A graph of the dipole moment in debye against the number of chlorine atoms on one carbon, with a small model above each point. Methane has 0, chloromethane 1.87, dichloromethane 1.60, trichloromethane 1.01 and tetrachloromethane 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -270,7 +270,7 @@
 <use xlink:href="#glyph-1-6" x="260.514" y="188.779"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="81.401" y="155.693"/>
+<use xlink:href="#glyph-1-16" x="63.868" y="155.693"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-17" x="146.187" y="65.795"/>

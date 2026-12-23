@@ -1,0 +1,9 @@
+id: hydrogen-bromide
+name: hydrogen bromide
+formula: BrH
+charge: 0
+smiles: "Br"
+layout:
+  by: hand
+  xy:
+    - [0, 0]

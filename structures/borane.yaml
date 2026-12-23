@@ -1,0 +1,9 @@
+id: borane
+name: borane
+formula: BH3
+charge: 0
+smiles: "B"
+layout:
+  by: hand
+  xy:
+    - [0, 0]

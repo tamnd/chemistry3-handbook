@@ -132,3 +132,15 @@ def table(c, x, y, widths, rows, leading=0.52, colours=None, head=True):
 
 __all__ = ["ACIDS", "POOR", "PT", "RICH", "RIGHT", "STRUT", "WRONG", "bar", "both", "cloud", "cross", "heads", "hook", "mixed", "molecules", "page", "paint",
            "pka", "put", "sign", "state", "table", "table_of", "tint", "under", "way", "words"]
+
+
+def tag(c, d, h, letter, off=(0.17, -0.16)):
+    """The small letter of a hydrogen atom that a question asks for: h is the number of the hydrogen in the drawing."""
+    p = d.at[h - 1]
+    c.text((p[0] + off[0], p[1] + off[1]), letter, color=RIGHT, pos="center", gap=0, size="footnotesize")
+
+
+def hydrogens(mol, order):
+    """The numbers that the hydrogens of the atoms `order` get in a drawing with h=order: [(atom, hydrogen), ...]."""
+    full = mol.with_hydrogens(order)
+    return [(b.a + 1, b.b + 1) if b.a < b.b else (b.b + 1, b.a + 1) for b in full.bonds if max(b.a, b.b) >= len(mol.atoms)]

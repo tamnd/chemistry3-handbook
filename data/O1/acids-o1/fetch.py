@@ -36,7 +36,13 @@ def table(name):
 
 
 def check():
-    acids, warm = table("acids.csv"), table("warm.csv")
+    acids, warm, more = table("acids.csv"), table("warm.csv"), table("problems.csv")
+    if len(more) != 18 or {r["acid"] for r in more} & {r["acid"] for r in acids}:
+        fault("the acids of the problems")
+    ring = {r["acid"]: float(r["pKa"]) for r in acids + more if r["acid"][0] in "34"}
+    for g, sharing in (("methyl", False), ("methoxy", False), ("chloro", False), ("bromo", False), ("cyano", True), ("nitro", True)):
+        if (ring[f"4-{g}phenol"] < ring[f"3-{g}phenol"]) != sharing:
+            fault(f"{g}: the far corner against the one before it")
     pka = {r["acid"]: float(r["pKa"]) for r in acids}
     if len(pka) != len(acids) or len(acids) != 35 or len(warm) != 10:
         fault(f"{len(acids)} acids, {len(pka)} names, {len(warm)} warm values")
@@ -57,7 +63,7 @@ def check():
     x, y = [1 / (t + 273.15) for t in (15, 25, 35)], [first[t] for t in ("15", "25", "35")]
     mx, my = sum(x) / 3, sum(y) / 3
     heat = 8.314462618e-3 * math.log(10) * sum((a - mx) * (b - my) for a, b in zip(x, y)) / sum((a - mx) ** 2 for a in x)
-    print(f"{len(acids)} values, heat of the proton transfer of chloroethanoic acid {heat:.1f} kJ/mol near 25 degrees")
+    print(f"{len(acids) + len(more)} values, heat of the proton transfer of chloroethanoic acid {heat:.1f} kJ/mol near 25 degrees")
 
 
 def compare(out):
@@ -74,7 +80,7 @@ def compare(out):
             print("note: the file on the net is not the file of 2026-12-23")
     with open(path, encoding="utf-8") as f:
         source = list(csv.DictReader(f))
-    for r in table("acids.csv") + [dict(r, constant="pKa1") for r in table("warm.csv")]:
+    for r in table("acids.csv") + table("problems.csv") + [dict(r, constant="pKa1") for r in table("warm.csv")]:
         same = [s for s in source if s["unique_ID"] == r["record"] and s["pka_type"] == r["constant"] and s["ref"] == r["paper"]
                 and s["T"] and float(s["T"]) == float(r.get("t_C") or 25) and (s["assessment"].lower() or "none") == r["assessment"]]
         if not any(float(s["pka_value"]) == float(r["pKa"]) for s in same):

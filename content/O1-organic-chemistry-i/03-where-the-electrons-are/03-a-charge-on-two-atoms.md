@@ -73,7 +73,7 @@ The first line of @fig:whe-which-counts surprises many learners. A plus on oxyge
 ::: example ex:whe-phenol (Phenol, and a group that helps)
 *Phenol against ethanol.* The difference is $15.93 - 9.99 = 5.94$, so phenol is stronger by about $9 \times 10^5$.
 
-*One more group.* 4-Nitrophenol is a yellow indicator that turns between pH 6 and 8. It has a nitro group, $\ce{NO2}$, at the far corner of the ring, and its $\mathrm{p}K_\mathrm{a}$ is 7.16. The difference to phenol is 2.84, a factor of 690.
+*One more group.* 4-Nitrophenol is a yellow indicator that turns between pH 6 and 8. It has a nitro group, $\ce{NO2}$, at the far corner of the ring, and its $\mathrm{p}K_\mathrm{a}$ is 7.16. The difference to phenol is 2.83, a factor of about 680.
 
 *Is it only the pull?* Then the group should help more when it stands nearer. 3-Nitrophenol has it one corner nearer, and its value is 8.36, a factor of only 43. So distance does not explain it.
 
