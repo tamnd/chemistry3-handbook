@@ -10,6 +10,7 @@ from chb.figlib import FULL, figure, models
 
 H = 2.2
 COLOURS = "real"
+MIDDLE = "#6D5BA8"
 
 
 def turned(places, angle):
@@ -38,8 +39,8 @@ def lobes(c, p, pair, up, colour, turn, tilt, scale, at):
 
 
 @figure("o1-11-diene-turns", size=(FULL, H), aspect="auto", kind="molecule-3d",
-        alt="Buta-1,3-diene three times. At 180 degrees the molecule is a flat zigzag and the two clouds stand side by side. At 90 degrees one half stands "
-            "across the other and the clouds cross. At 0 degrees it is flat again, with both ends on one side.")
+        alt="Buta-1,3-diene three times. At 180 degrees the molecule is a flat zigzag and the two clouds stand side by side, and a third cloud over the middle bond joins them. At 90 degrees one half stands "
+            "across the other and the clouds cross, with nothing over the middle bond. At 0 degrees it is flat again and joined, with both ends on one side.")
 def turns(c):
     page(c, FULL, H)
     m = mol("buta-1-3-diene")
@@ -48,6 +49,9 @@ def turns(c):
         p, up, over = turned(places, angle)
         view = (18, -58, 0.8, (x, 3.3))
         more = lobes(c, p, (0, 1), up, FIRST, *view) + lobes(c, p, (2, 3), over, SECOND, *view)
+        if angle != 90:                          # the overlap across the middle bond, as in the moving figure
+            mid = up + over * (-1 if np.dot(up, over) < 0 else 1)
+            more += lobes(c, p, (1, 2), mid / np.linalg.norm(mid), MIDDLE, *view)
         models.molecule(c, m, *view, xyz=p, more=more)
         words(c, x, 1.0, f"{angle}°")
         words(c, x, 0.5, text, "mutedtext")

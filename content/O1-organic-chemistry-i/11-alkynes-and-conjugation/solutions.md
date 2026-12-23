@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:cjg-control
 1. A is under kinetic control: the share stays at 80. B has come to thermodynamic control: it went from 80 to 20 and rests there. C is on its way.
 2. It does. At 0 °C 29 of 100 molecules go over the higher hill at once. Control is about shares and not about a door that is shut.
-3. "No, it forms more slowly at 40 °C as well. It is more *common* there, because the near product goes back and takes another way."
+3. "No. At 40 °C too it forms more slowly than the near one. It is more *common* there, because the near product goes back and takes another way."
 4. From $\mathrm{e}^{2.0/2.271} = \qty{2.41}{}$ to $\mathrm{e}^{2.0/2.604} = \qty{2.16}{}$, so by a factor of about 1.1. That is far too little to turn a ratio round.
 :::
 

@@ -50,7 +50,7 @@ Finish your own table before you read on.
 @fig:cjg-lab-differences draws both theories.
 
 ::: figure fig:cjg-lab-differences {fig=o1-11-lab-two-differences width=1}
-The two theories as curves, and the six measured shares.
+The two theories as curves, and the six measured shares. At 40 °C both books have the same share, so the ring of the second one lies round the dot of the first one.
 :::
 
 - **Two groups.** The first three values of $D$ are positive and between 0.9 and 2.0. The last three are negative. No single number, and no single theory, can do both. The change comes between 0 and 40 °C, and the table cannot tell you where. It also depends on how long the flask stood, and neither book says it.

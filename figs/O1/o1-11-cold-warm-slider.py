@@ -25,7 +25,7 @@ def slider(c):
         words(c, 1.28, f(0, v)[1], str(v), pos="left")
         if v:
             c.segment(f(0, v), f(8, v), color="muted", width=0.35)
-    for s, text in ((1, "1 s"), (MINUTE, "1 min"), (HOUR, "1 h"), (DAY, "1 day"), (30 * DAY, "30 days"), (365 * DAY, "")):
+    for s, text in ((1, "1 s"), (MINUTE, "1 min"), (HOUR, "1 h"), (DAY, "1 day"), (30 * DAY, "30 days"), (365 * DAY, "1 year")):
         x = math.log10(s)
         c.segment(f(x, 0), f(x, 0) - np.array([0, 0.1]), color="ink", width=0.9)
         if text:

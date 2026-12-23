@@ -11,7 +11,7 @@ H = 3.1
 
 @figure("o1-11-gap-against-length", size=(FULL, H), aspect="auto", kind="graph",
         alt="Wavelength in nanometres from 200 to 500 against the number of double bonds from 1 to 12. Three points at 217, 258 and 290 for two to four, four "
-            "points from 310 to 397 for four to seven, and beta-carotene at 451 for eleven. A line through the four points comes to 457 at eleven.")
+            "points from 310 to 397 for four to seven, and beta-carotene at 451 for eleven. A line through the four points comes to 456 at eleven.")
 def gap(c):
     page(c, FULL, H)
     f = ph.Frame(c, (1, 12), (200, 500), box=(1.5, 1.35, 12.9, 7.35))

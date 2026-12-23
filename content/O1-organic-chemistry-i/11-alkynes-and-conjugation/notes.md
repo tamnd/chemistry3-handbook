@@ -35,4 +35,4 @@ Several groups have asked how students read such mechanisms. Kraft, Strickland a
 1. A company sells a substance that is the product of the low hill, and not that of the low valley. What has to be written on the packet, and why?
 2. "Nature always chooses the most stable form." Find two things in your room that speak against it.
 3. We say that the bromide ion "looks for" a place that is poor in electrons. It has no eyes and no wishes. When does such a sentence help you, and when does it lead you to a wrong answer?
-4. Two open textbooks differ by eleven percent and name no source. What would you do if you had to write the third book?
+4. Two open textbooks differ by 11 in 100 and name no source. What would you do if you had to write the third book?

@@ -2,7 +2,7 @@
 chbFigure("cold-warm-slider", (function () {
   var W = 440, H = 250, R = 8.314462618e-3, BACK = 95;
   var HILLS = R * 273.15 * Math.log(71 / 29), VALLEYS = R * 313.15 * Math.log(85 / 15);
-  var MARKS = [[1, "1 s", "1 s"], [60, "1 min", "1 phút"], [3600, "1 h", "1 h"], [86400, "1 day", "1 ngày"], [2592000, "30 days", "30 ngày"]];
+  var MARKS = [[1, "1 s", "1 s"], [60, "1 min", "1 phút"], [3600, "1 h", "1 h"], [86400, "1 day", "1 ngày"], [2592000, "30 days", "30 ngày"], [31536000, "1 year", "1 năm"]];
 
   function flask(celsius) {
     var T = celsius + 273.15, k = 2.083662e10 * T * Math.exp(-BACK / (R * T));

@@ -22,7 +22,7 @@ assert [round(share(HILLS, t)) for t in (-80, -15, 40)] == [78, 72, 69] and [rou
 @figure("o1-11-lab-two-differences", size=(FULL, H), aspect="auto", kind="graph",
         alt="The share of the near product in percent against the temperature from minus 80 to 80 degrees. The upper line, only the hills count, falls from 78 to "
             "67. The lower line, only the valleys count, rises from 6 to 18. Measured points lie on or near the upper line up to 0 degrees and near the lower "
-            "one from 40 degrees on.")
+            "one from 40 degrees on. At 40 degrees both books have the same share.")
 def differences(c):
     page(c, FULL, H)
     f = ph.Frame(c, (-80, 80), (0, 100), box=(1.5, 1.35, 12.9, 7.1))
@@ -42,7 +42,8 @@ def differences(c):
     words(c, f(-78, 0)[0], f(0, 15)[1], "only the valleys count", FAR, "right")
     for source, filled in ((SHARES_B, False), (SHARES_A, True)):
         for t, (near, _) in source.items():
-            c.circle(f(t, near), 0.13, fill="ink" if filled else "white", color="ink", width=1.0)
+            wide = 0.2 if not filled and SHARES_A.get(t, (None,))[0] == near else 0.13      # a ring round the dot of the other book
+            c.circle(f(t, near), wide, fill="ink" if filled else "white", color="ink", width=1.0)
     c.circle((10.0, 4.4), 0.13, fill="ink", color="ink")
     words(c, 10.25, 4.4, "first book", pos="right")
     c.circle((10.0, 3.9), 0.13, fill="white", color="ink", width=1.0)

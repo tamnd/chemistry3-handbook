@@ -26,13 +26,13 @@ Hydrogen by itself does not add to an alkyne at a useful speed. It needs a metal
 
 The two hydrogen atoms come from the same surface. So they arrive on the same side of the rod, and the rest of the chain is bent away to the other side. The product is the *Z* alkene.
 
-There is a second way, and it has no surface. Sodium in liquid ammonia gives electrons to the alkyne, one at a time, and the ammonia gives hydrogen ions. Between these steps there is an ion that can still turn its two ends. It takes the form in which the ends of the chain are far from each other, and so the product is the *E* alkene [@mcmurry2023d]. @fig:cjg-same-side has both ways.
+There is a second way, and it has no surface. Sodium in liquid ammonia gives electrons to the alkyne, one at a time, and the ammonia gives hydrogen ions. Between these steps the particle can still turn its two ends. It takes the form in which the ends of the chain are far from each other, and so the product is the *E* alkene [@mcmurry2023d]. @fig:cjg-same-side has both ways.
 
 ::: figure fig:cjg-same-side {fig=o1-11-same-side-or-other width=1}
 Hex-3-yne with two hydrogen atoms more. On a tired metal both come to the same side, and with sodium in liquid ammonia they come to opposite sides.
 :::
 
-So a chemist with a triple bond in the hand can choose between two alkenes that differ only in their form. Vitamin A was made in this way in a factory: a tired metal turned a triple bond into the double bond that was needed [@mcmurry2023d].
+So a chemist with a triple bond in the hand can choose between two alkenes that differ only in their form. A factory way to vitamin A uses this step: a tired metal turns a triple bond into a *Z* double bond, and heat then turns that into the *E* form that is needed [@mcmurry2023d].
 
 Together with the last section you now have a kit for building. A bromide on the left, a bromide on the right, and then the choice of *Z*, *E* or no alkene at all. Try it in @fig:cjg-builder.
 
@@ -54,7 +54,7 @@ $$ \ce{C2H4 + H2 -> C2H6}: \quad \Delta H = \qty{-84.0}{} - \qty{52.4}{} = \qty{
 *Check.* The sum is −311.4 kJ/mol. From ethyne to ethane in one jump it is $-84.0 - 227.4 = -311.4$ kJ/mol, the same.
 :::
 
-The first step gives 38.6 kJ/mol more than the second one. In both steps one molecule of hydrogen is broken and two C-H bonds are made, so the difference must come from the bonds between the carbon atoms. The bond that is given up first is the weaker one, and that costs less. @fig:cjg-two-heats shows the staircase.
+The first step gives 38.6 kJ/mol more than the second one. In both steps one molecule of hydrogen is broken and two C-H bonds are made. The bond that is given up first is the weaker one, and that costs less. If this were all, the first step would give $351 - 237 = 114$ kJ/mol more. It gives only a third of that, because the C-H bonds are not all alike: those of ethyne are the strongest, and they get weaker when the triple bond opens [@mcmurry2023a]. @fig:cjg-two-heats shows the staircase.
 
 ::: figure fig:cjg-two-heats {fig=o1-11-two-heats-of-ethyne width=1}
 The two steps from ethyne to ethane, and beside them the one step of but-1-ene.

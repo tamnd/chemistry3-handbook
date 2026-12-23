@@ -31,10 +31,10 @@ From about eight double bonds on, the photon belongs to the light that we see, a
 The number eight is a rule of thumb. The page that we took it from names a drug with seven double bonds that is yellow [@wikipediaconjugated2026]. A substance also has no sharp line but a wide band, and its edge can reach into the violet before its middle does.
 
 ::: example ex:cjg-eleven
-**Foretell the carrot.** *The four chains with methyl groups give $a = 190.4$ kJ/mol and $b = 788.5$ kJ/mol. What wavelength do you expect for eleven double bonds?*
+**Foretell the carrot.** *The four chains with methyl groups give $a = 190.4$ kJ/mol and $b = 788.7$ kJ/mol. What wavelength do you expect for eleven double bonds?*
 
 *Solution.* From @eq:cjg-row,
-$$ E = \qty{190.4}{kJ/mol} + \frac{\qty{788.5}{kJ/mol}}{11} = \qty{262.1}{kJ/mol}. $$
+$$ E = \qty{190.4}{kJ/mol} + \frac{\qty{788.7}{kJ/mol}}{11} = \qty{262.1}{kJ/mol}. $$
 One mole of photons with the wavelength $\lambda$ has the energy $(\qty{119627}{kJ.nm/mol})/\lambda$ (@law:lin-photon). So
 $$ \lambda = \frac{\qty{119627}{}}{\qty{262.1}{}}\ \text{nm} = \qty{456}{nm}. $$
 
@@ -76,7 +76,7 @@ Tomatoes have lycopene. It has the same formula as β-carotene, $\ce{C40H56}$, a
 Flamingos get their colour from their food, and one of their pigments is canthaxanthin [@wikipediaflamingo2026; @wikipediacanthaxanthin2026]. It has two C=O groups, one in each ring, at the ends of the row. The row grows from eleven double bonds to thirteen. @fig:cjg-three-colours has the three side by side.
 
 ::: figure fig:cjg-three-colours {fig=o1-11-three-natural-colours width=1}
-Three relatives with long rows: from tomatoes, from carrots, and from the food of flamingos.
+Three relatives with long rows: from tomatoes, from carrots, and from flamingos.
 :::
 
 Petrol and wax have no such row. All their bonds are single bonds, and the step of a single bond is far up in the ultraviolet. That is all that β-carotene has more than they have: not other atoms, only another order of the bonds.

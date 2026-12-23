@@ -24,7 +24,7 @@ Shares of the near and the far product, in percent, at four temperatures. M is t
 
 At 0 °C most of the molecules are the near product. At 40 °C most of them are the far product. The ratio turns round. And the first book tells of the experiment that you were asked about: the mixture that was made at 0 °C is warmed to 40 °C with hydrogen bromide in it. It changes into the mixture of 40 °C, with 15 to 85.
 
-The two books do not agree at 0 °C. One says 71 to 29, and the other 60 to 40. Neither of them names the paper from which its numbers come. The addition was measured in 1936 by Kharasch and his co-workers [@kharasch1936], but this paper is closed and we could not read it. So take the numbers as good to about ten percent at 0 °C. That the ratio turns round is not in doubt.
+The two books do not agree at 0 °C. One says 71 to 29, and the other 60 to 40. Neither of them names the paper from which its numbers come. The addition was measured in 1936 by Kharasch and his co-workers [@kharasch1936], but this paper is closed and we could not read it. So take the numbers as good to about 10 in 100 at 0 °C. That the ratio turns round is not in doubt.
 
 It is the change in the standing flask that gives the secret away. If the temperature only made the bromide ion choose in another way, the molecules that were finished in the cold would stay as they were. They do not. So there must be a way back. A molecule of the near product can lose its bromide ion again, and then the same cation is there, with the same two poor places. It gets a second chance, and a third one.
 
@@ -78,7 +78,7 @@ Two or four kilojoules are little. A single hydrogen bond in water is worth seve
 
 ## Why is the near one faster? {#sec:cjg-why-near}
 
-You could think that the charge prefers the second carbon atom, which has two carbon neighbours, to the fourth one, which has only one. That is a part of the answer. But there is a neat experiment, published in 1979 by Nordlander and two co-workers [@nordlander1979]. They took penta-1,3-diene. After a hydrogen ion has gone to its end, the two poor places of the cation are exactly alike: each has one methyl group. To tell the two products apart, they used heavy hydrogen, D, in place of H.
+You could think that the charge prefers the second carbon atom, which has two carbon neighbours, to the fourth one, which has only one. That is a part of the answer. But there is a neat experiment, published in 1979 by Nordlander and two co-workers [@nordlander1979]. They took penta-1,3-diene. After a hydrogen ion has gone to its end, the two poor places of the cation are alike, except for the heavy hydrogen atom itself: each has one methyl group. To tell the two products apart, they used heavy hydrogen, D, in place of H.
 
 If only the charge counted, the result would have to be 50 to 50. But at −78 °C about 75 of 100 molecules were still the near product [@libretextsdienes2026]. The reason is simple. When DCl gives its D⁺ away, its chloride ion is right beside the place where this happened. It does not have to look for the far end. It is already standing at the near one.
 
