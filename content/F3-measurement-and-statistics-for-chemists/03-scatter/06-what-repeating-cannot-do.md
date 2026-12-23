@@ -16,7 +16,7 @@ How far apart may the means of eight packages lie?
 By @eq:sca-mean-of-many the mean of 250 coins scatters by
 $$ \frac{s}{\sqrt{N}} = \frac{\qty{0.0344}{g}}{\sqrt{250}} = \qty{0.0022}{g}. $$
 The means of the packages are 7.5197, 7.5232, 7.5095, 7.5311, 7.5314, 7.5152, 7.5230 and 7.5167 g. Their standard deviation is \qty{0.0076}{g}. That is
-$$ \frac{\qty{0.0076}{g}}{\qty{0.0022}{g}} = 3.5 $$
+$$ \frac{\qty{0.0076}{g}}{\qty{0.0022}{g}} = \qty{3.5}{} $$
 times what the law foretells. Is this bad luck? A standard deviation from eight values is uncertain by $1/\sqrt{14}$, or 27 percent. A factor of 3.5 is far outside of that.
 :::
 
