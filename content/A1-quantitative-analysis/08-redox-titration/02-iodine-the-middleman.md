@@ -96,9 +96,9 @@ The cure is cheap: a stopper on the flask, much iodide (it holds the iodine back
 ::: example ex:rdx-bleed (One percent into the air)
 In @ex:rdx-dichromate, 1 percent of the iodine leaves before it is counted. Which way does the *concentration of the thiosulfate* go wrong?
 
-The burette stops 1 percent early, at 46.83 mL. The amount of 5.203 mmol comes from the balance and does not change. So the concentration comes out as $5.203/46.83 = \qty{0.1111}{mol/L}$, which is 1 percent too **high**.
+The burette stops 1 percent early, at 46.83 mL. The amount of 5.203 mmol comes from the balance and does not change. So the concentration comes out as $5.203/46.83 = \qty{0.1111}{mol/L}$, which is 1 percent too *high*.
 
-Next week the same burette is used for a sample. If that flask was closed, its volume is right, it is multiplied by a concentration that is too high, and the result is 1 percent too **high**. If the sample leaks as well, its volume is 1 percent too small, and the two errors cancel.
+Next week the same burette is used for a sample. If that flask was closed, its volume is right, it is multiplied by a concentration that is too high, and the result is 1 percent too *high*. If the sample leaks as well, its volume is 1 percent too small, and the two errors cancel.
 :::
 
 That is a strange lesson. The same hole makes the standard too high and the sample too low. When both leak alike, the result is right for a reason that nobody knows. Then a careful colleague puts a stopper on the sample flask, and the results get worse! So do the standard and the sample in the same way, or close the hole in both.

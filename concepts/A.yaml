@@ -188,7 +188,7 @@
   term:
     en: iodometry
     vi: phép chuẩn độ iodine
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/02-iodine-the-middleman
   prerequisites: [titration, oxidation-number]
 - id: formal-potential
   term:
@@ -196,7 +196,7 @@
     vi: thế điều kiện
   forms:
     en: [formal potentials]
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/03-the-curve-in-volts
   prerequisites: [electrode-potential]
 - id: gravimetry
   term:

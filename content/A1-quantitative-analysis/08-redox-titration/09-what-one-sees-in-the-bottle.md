@@ -16,7 +16,7 @@ title: What One Sees in the Bottle
 - **Hazard:** the second liquid is a strong base with iodide. A strong base causes severe burns of the skin and serious damage to the eyes [@pubchem2026].
 - **Hazard:** the acid that dissolves the brown flakes is sulfuric acid or another strong acid. It burns skin and eyes as well [@pubchem2026]. Acid and base get hot when they meet. The laboratory hands them out ready for use, and the instructor stands beside the person who adds them.
 - **Hazard:** a full bottle runs over when a liquid goes in, and what runs over is basic. So it stands in a tray.
-- **Some recipes** add sodium azide against nitrite. Azide is a strong poison, and with a strong acid it makes another one, which goes into the air easily [@wikipediaazide2026]. A course does without it.
+- **Not here:** some recipes add sodium azide against nitrite. Azide is a strong poison, and with a strong acid it makes another one, which goes into the air easily [@wikipediaazide2026]. A course does without it.
 - **Wear:** goggles that close at the sides the whole time, a coat, and the gloves that the laboratory names.
 - **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Throw away:** the laboratory collects all bottles and rests. Nothing goes back into the river or down the sink.

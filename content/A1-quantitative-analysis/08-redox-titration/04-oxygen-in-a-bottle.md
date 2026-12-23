@@ -32,7 +32,7 @@ A chemist will stop you at the brown solid. Is it really $\ce{MnO2}$, with manga
 ::: example ex:rdx-winkler (From a volume to a river)
 The iodine from 200 mL of river water takes 8.00 mL of thiosulfate with 0.0250 mol/L.
 
-The thiosulfate gave $8.00 \times 0.0250 = \qty{0.200}{mmol}$ of electrons. Each oxygen molecule took four, so there were $0.200/4 = \qty{0.0500}{mmol}$ of oxygen. With 32.00 g/mol this is 1.60 mg, in 0.200 L of water. The river has **8.0 mg/L**.
+The thiosulfate gave $8.00 \times 0.0250 = \qty{0.200}{mmol}$ of electrons. Each oxygen molecule took four, so there were $0.200/4 = \qty{0.0500}{mmol}$ of oxygen. With 32.00 g/mol this is 1.60 mg, in 0.200 L of water. The river has 8.0 mg/L.
 :::
 
 Look at the two numbers: 8.00 mL and 8.0 mg/L. This is no accident. With 200 mL of water and 0.0250 mol/L, each millilitre of the burette stands for one milligram in a litre. Somebody chose the concentration so that nobody has to compute at the river. (The liquids that go into the bottle push out a little water, and a laboratory corrects for it. We leave it out.)
