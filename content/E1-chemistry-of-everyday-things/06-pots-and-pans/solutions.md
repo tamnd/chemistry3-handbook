@@ -121,7 +121,7 @@ The heat pulls water molecules away from each other: $\ce{H2O(l) -> H2O(g)}$.
 
 (c) Now the heat has only the metal to go into. The pan gets hotter by a degree or more in each second. The coating on the metal gets as hot as the metal, and after a few minutes it is over 260 °C, where it begins to break down.
 
-(d) Oil does not boil at 100 °C. Its long molecules hold on to each other at many places. So it goes on getting hotter with the pan, smokes, and in the end burns. A pan with oil is not a pan with food.
+(d) Oil does not boil at 100 °C. Its long molecules hold on to each other at many places. So it goes on getting hotter with the pan, smokes, and in the end burns. A pan with oil is not a pan with food. The rule for burning oil is in @sec:pan-hot-first: never water, a metal lid on the pan, and the heat off if that is safe.
 :::
 
 ::: answer exr:pan-kitchen-foil

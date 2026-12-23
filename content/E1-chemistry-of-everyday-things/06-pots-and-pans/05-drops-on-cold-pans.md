@@ -28,7 +28,7 @@ Two people need about half an hour. The first ten minutes go into counting drops
 - Only tap water from a clean cup touches the pans, and no soap, dye or oil. This is the one reason why pans from the kitchen may take part. In other labs, things of the kitchen do not go back to the kitchen.
 - **The pans** stand flat on a table, away from the edge, because an iron pan is heavy enough to hurt a foot. An adult carries it. A pan whose coating peels stays out of the lab.
 - **Wear:** safety glasses, both of you, whenever the syringe is in use, because a syringe that is pushed hard squirts.
-- **The syringe** is new and never had a needle. It and its small cap stay away from small children, because they can choke on them. Nothing goes into the mouth. After the lab write "lab" on it, and never use it for a medicine or for food.
+- **The syringe** is new and never had a needle. No child under six is at the table, and the syringe and its small cap stay away from small children, because they can choke on them. Nothing goes into the mouth. After the lab write "lab" on it, and never use it for a medicine or for food.
 - **The floor:** wipe up spilled water at once, because a wet floor is slippery. Both feet stay on the floor when you take a photograph. Nobody climbs on a chair.
 - **Throw away:** the water goes into the sink. Wash the pans and the plate with dish soap, rinse and dry them, and then they go back to the kitchen. The cup and the syringe stay with the things for your labs.
 - **If something goes wrong:** when somebody chokes, call the emergency number of your country at once. Write it here before you start: ______

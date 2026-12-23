@@ -27,7 +27,7 @@ The page of Virginia Tech on cast iron is short, and a food scientist answers th
 ## Talk about it
 
 1. A pan with a coating lasts for some years, and an iron pan can go to a grandchild. Which one would you buy, and what is the price of each choice?
-2. The people who cook with a coated pan are safe, and the river beside a factory may not be. Who should decide whether such pans are sold?
+2. A coated pan that never gets too hot does its cook no harm that we know of. The river beside a factory may still be harmed. Who should decide whether such pans are sold?
 3. Your family has a rule for the kitchen that nobody can explain. Is that a reason to give it up?
 
 And one thing to show, with a cold plate from the cupboard and a cold steel spoon. Ask a friend: "What are you touching?" Nearly everybody says "steel". Now you know a better answer, and you can tell how thin it is.

@@ -26,9 +26,17 @@ def ruler(c, x, y, w, high=0.42, step=0.12, upright=False):
         c.segment((x + k * step, y), (x + k * step, y - high * (0.6 if k % 5 == 0 else 0.35)), color=INK, width=0.5, layer=MARK)
 
 
+def glasses(c, x, y):
+    """Safety glasses, seen from the front, with their middle at (x, y)."""
+    for d in (-0.27, 0.27):
+        c.path([(x + d - 0.23, y + 0.15), (x + d + 0.23, y + 0.15), (x + d + 0.17, y - 0.16), (x + d - 0.17, y - 0.16)], closed=True, color=INK, width=1.6, fill=tint(WATER, 0.9), layer=FILL)
+        c.segment((x + 1.85 * d, y + 0.13), (x + 2.2 * d, y + 0.2), color=INK, width=1.6)
+    c.segment((x - 0.05, y + 0.08), (x + 0.05, y + 0.08), color=INK, width=1.6)
+
+
 @figure("e1-06-lab-drop-frames", size=(FULL, 2.25), kind="drawing",
         alt="Four frames. One: a syringe without a needle lets drops fall into a cup, and somebody counts them. Two: a pan stands on a table, cold and dry. "
-            "Three: one drop falls from a small height onto the pan. Four: a phone looks straight down at the drop and at a paper ruler beside it.")
+            "Three: one drop falls from a small height onto the pan. A pair of safety glasses is drawn in the two frames with the syringe. Four: a phone looks straight down at the drop and at a paper ruler beside it.")
 def frames(c):
     page(c, FULL, 2.25)
     w, g = 3.2, 0.2
@@ -39,6 +47,7 @@ def frames(c):
     c.circle((x + 1.6, 2.02), 0.09, fill=tint(WATER, 0.5), color=WATER, width=0.8)
     c.path([(x + 0.95, 1.75), (x + 1.1, 0.75), (x + 2.1, 0.75), (x + 2.25, 1.75)], color=INK, width=1.6)
     quad(c, x + 1.1, 0.8, x + 2.1, 1.05, color=None, fill=tint(WATER, 0.6), layer=FILL)
+    glasses(c, x + 0.75, 3.0)
     c.text((x + 1.6, 0.42), "1 mL: how many?", pos="center")
     for x in (3.44, 6.84):
         c.segment((x + 0.15, 1.2), (x + 3.05, 1.2), color="#7A5226", width=3.0)
@@ -50,6 +59,7 @@ def frames(c):
     c.text((5.04, 0.42), "flat on a table", pos="center")
     drop(c, 8.09, 1.49, 105, 0.02)
     syringe(c, 8.09, 2.0, 0.85)
+    glasses(c, 9.3, 3.0)
     c.text((8.44, 0.42), "tip 1 cm above it", pos="center")
     x = 10.24
     quad(c, x + 0.85, 3.5, x + 2.35, 3.72, color=INK, width=1.0, fill=COAT, layer=FILL)
