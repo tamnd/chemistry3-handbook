@@ -9,7 +9,7 @@ reviewed_by: ""
 Một cốc nước cam và một cốc nước máy có hydrogen nặng nhẹ khác nhau, và cả hai phép đo đều đúng. Chúng ta đã bắt đầu từ đó, và nó lấy hằng số ra khỏi bảng tuần hoàn rồi đặt một trung bình vào chỗ ấy. Một trung bình thì tuỳ vào ai bỏ phiếu.
 
 - *Trung bình.* Nguyên tử khối là điểm thăng bằng của các đồng vị. Khối lượng của chúng cố định, còn phần của chúng thì không (@def:awt-isotopic-abundance).
-- *Delta.* Không ai đếm trực tiếp 158 nguyên tử trong một triệu. Ta so sánh với một mẫu chuẩn trong cùng một máy, và hệ số chưa biết bị triệt tiêu (@def:awt-delta).
+- *Delta.* Không ai đếm trực tiếp 158 nguyên tử trong một triệu. Ta so sánh với một mẫu chuẩn trong cùng một máy, và thừa số chưa biết bị triệt tiêu (@def:awt-delta).
 - *Khoảng.* Với 14 nguyên tố, bảng in hai đầu mút. Điều đó nói rằng các vật liệu bình thường khác nhau, chứ không phải có ai đo kém (@def:awt-standard).
 - *Các chữ số.* Có một đồng vị thì không phải đếm, nên vàng có chín chữ số. Chì nhận thêm nguyên tử mới từ uranium và thorium, nên khối lượng của nó tuỳ vào mỏ.
 - *Khối lượng mol.* Phần chưa chắc của nó thường ẩn sau buret và cái cân. Nó lộ ra với chì, argon, lithium và kẽm.
@@ -33,7 +33,7 @@ Hai con đường đến một nguyên tử khối của hydrogen. Một phép �
 | $m = u_m\,\frac{M}{u(M)}$ | @eq:awt-crossover | độ không đảm bảo của cân như nhau cho mọi khối lượng |
 | $\frac{R'}{R} = \frac{1}{f + (1-f)/0{,}9}$ | @eq:awt-rain | đám mây giữ một nhiệt độ và không nhận thêm nước |
 
-Dòng thứ ba có ích vượt xa hydrogen. Ở đâu máy có một hệ số chưa biết, ở đó tỉ số với một mẫu chuẩn an toàn hơn một giá trị.
+Dòng thứ ba có ích vượt xa hydrogen. Ở đâu máy có một thừa số chưa biết, ở đó tỉ số với một mẫu chuẩn an toàn hơn một giá trị.
 
 ## Kí hiệu
 

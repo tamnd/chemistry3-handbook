@@ -35,7 +35,7 @@ Hai đồng vị của lithium có khối lượng 6,0151 và 7,0160 u, và bả
 :::
 
 ::: exercise exr:awt-last-digit {level=1 kind=computation}
-Một phòng thí nghiệm báo cáo một loại nước có hydrogen với nguyên tử khối 1,007970. Hãy tìm số nguyên tử nặng trong một triệu và delta. Nửa đơn vị của chữ số cuối được in ra ứng với bao nhiêu phần nghìn? Bạn có muốn xin phòng thí nghiệm này thêm một chữ số 0?
+Một phòng thí nghiệm báo cáo một loại nước có hydrogen với nguyên tử khối 1,007970. Hãy tìm số nguyên tử nặng trong một triệu và delta. Nửa đơn vị của chữ số cuối được in ra ứng với bao nhiêu phần nghìn? Bạn có muốn xin phòng thí nghiệm này thêm một chữ số nữa không?
 :::
 
 ## Hai ý cùng một lúc
