@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.45pt" height="129.67pt" viewBox="0 0 308.45 129.67">
-<!-- figure f5-01-problem-read-loop from figs/F5/f5-01-problems.py, function read_loop; no label -->
-<metadata id="m3-figure">{"name": "f5-01-problem-read-loop", "source": "figs/F5/f5-01-problems.py", "function": "read_loop", "labels": [], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "Eight lines of a program. The text is C6H12O6, and n is 0. For each character r of the text: if r lies between capital A and capital Z, n becomes n plus 1. At the end n is printed."}</metadata>
+<!-- figure f5-01-problem-read-loop from figs/F5/f5-01-problems.py, function read_loop; fig:hlo-problem-loop -->
+<metadata id="m3-figure">{"name": "f5-01-problem-read-loop", "source": "figs/F5/f5-01-problems.py", "function": "read_loop", "labels": ["fig:hlo-problem-loop"], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "Eight lines of a program. The text is C6H12O6, and n is 0. For each character r of the text: if r lies between capital A and capital Z, n becomes n plus 1. At the end n is printed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

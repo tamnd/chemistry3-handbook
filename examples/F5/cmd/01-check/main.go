@@ -35,7 +35,7 @@ func main() {
 	capitals()
 
 	fmt.Println("characters and bytes")
-	for _, text := range []string{"H2O", "CuSO4·5H2O", "CuSO4*5H2O", "Na2SO4·10H2O", "MgSO4·7H2O", "5 °C", "µg", "CuSO₄·5H₂O", "KAl(SO4)2·12H2O"} {
+	for _, text := range []string{"H2O", "CuSO4·5H2O", "CuSO4*5H2O", "Na2SO4·10H2O", "MgSO4·7H2O", "5 °C", "µg", "CuSO₄·5H₂O", "KAl(SO4)2·12H2O", "Fe2O3", "25 °C", "H₂O", "Na2CO3·10H2O", "CO2"} {
 		fmt.Println(text, len([]rune(text)), len(text))
 	}
 
@@ -52,6 +52,8 @@ func main() {
 		"K2CO3", "(NH4)2SO4", "Ca3(PO4)2", "CaCO3", "NaHCO3", "NaHC03", "KAl(SO4)2·12H2O",
 		"CuSO4", "CuSO4·H2O", "Na2SO4·10H2O", "MgSO4·7H2O", "((CH3)3Si)2O", "C12H22O11",
 		"[Co(NH3)6]Cl3", "Co(NH3)6Cl3", "Ca(OH2", "CaOH)2", "Oh", "Fe(OH)3", "FeCl2.4H2O", "CH3COOH", "Water",
+		"CaOH2", "H2O2", "NO", "(H9999)999", "H999999999", "Fe0.94O", "Mg(HCO3)2", "Na2CO3·10H2O", "(NH4)2CO3", "CH4",
+		"Ca()2", "·H2O", "2H2O", "Ca(OH·H2O)", "MgSO4", "Na2SO4", "nacl",
 	} {
 		atoms, err := formula.Parse(text)
 		if err != nil {

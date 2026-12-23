@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure f5-01-summary-hello from figs/F5/f5-01-problems.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "f5-01-summary-hello", "source": "figs/F5/f5-01-problems.py", "function": "summary", "labels": [], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The chapter in one picture. Seven characters of Ca(OH)2, cut into six pieces, become with the pile one list: calcium 1, oxygen 2, hydrogen 2. The masses make 74.092 gram per mole out of it. A second way leads down from the characters: when one of them does not fit, a message says the place, what was found and what was expected."}</metadata>
+<!-- figure f5-01-summary-hello from figs/F5/f5-01-problems.py, function summary; fig:hlo-summary -->
+<metadata id="m3-figure">{"name": "f5-01-summary-hello", "source": "figs/F5/f5-01-problems.py", "function": "summary", "labels": ["fig:hlo-summary"], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The chapter in one picture. Seven characters of Ca(OH)2, cut into six pieces, become with the pile one list: calcium 1, oxygen 2, hydrogen 2. The masses make 74.092 gram per mole out of it. A second way leads down from the characters: when one of them does not fit, a message says the place, what was found and what was expected."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.1pt" height="75.67pt" viewBox="0 0 277.1 75.67">
-<!-- figure f5-01-check-cut from figs/F5/f5-01-cut.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-01-check-cut", "source": "figs/F5/f5-01-cut.py", "function": "check", "labels": [], "sha256": "dd25de856d6d9333b93d3b84d042c46c3c1fbb0dfd0e4d85d4821cb9b3218ed3", "kind": "drawing", "alt": "Check question. The seven characters of C8H9NO2 in a strip, with their places 1 to 7. Below is a line for the pieces."}</metadata>
+<!-- figure f5-01-check-cut from figs/F5/f5-01-cut.py, function check; fig:hlo-check-cut -->
+<metadata id="m3-figure">{"name": "f5-01-check-cut", "source": "figs/F5/f5-01-cut.py", "function": "check", "labels": ["fig:hlo-check-cut"], "sha256": "ed5eebae6701e9e8070e09b16cb65a9a758f5bdcc7f55159cd8b776023024187", "kind": "drawing", "alt": "Check question. The seven characters of C8H9NO2 in a strip, with their places 1 to 7. Below is a line for the pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

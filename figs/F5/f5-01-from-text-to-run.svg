@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure f5-01-from-text-to-run from figs/F5/f5-01-first-program.py, function text_to_run; no label -->
-<metadata id="m3-figure">{"name": "f5-01-from-text-to-run", "source": "figs/F5/f5-01-first-program.py", "function": "text_to_run", "labels": [], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Four stations in a row. A text that a person wrote, in the file main.go. The compiler, which reads the text and stops with a message when a rule of the language is broken. A program in numbers of the machine. A line that comes out: H2O 18.015 g/mol."}</metadata>
+<!-- figure f5-01-from-text-to-run from figs/F5/f5-01-first-program.py, function text_to_run; fig:hlo-from-text -->
+<metadata id="m3-figure">{"name": "f5-01-from-text-to-run", "source": "figs/F5/f5-01-first-program.py", "function": "text_to_run", "labels": ["fig:hlo-from-text"], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Four stations in a row. A text that a person wrote, in the file main.go. The compiler, which reads the text and stops with a message when a rule of the language is broken. A program in numbers of the machine. A line that comes out: H2O 18.015 g/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

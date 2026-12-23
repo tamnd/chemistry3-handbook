@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure f5-01-lab-cards from figs/F5/f5-01-lab.py, function cards; no label -->
-<metadata id="m3-figure">{"name": "f5-01-lab-cards", "source": "figs/F5/f5-01-lab.py", "function": "cards", "labels": [], "sha256": "ea512dc072d4f35ad21d5670c337c995c2c0add5edc52663d883854fe37cd41b", "kind": "drawing", "alt": "Things for the lab on a table. Left a paper strip with the characters of a formula, pulled through a slit in a sheet, so that one character is seen. In the middle two saucers with slips of paper: Al 1 in the lower one, O 1 in the upper one. Right a card with the word rules and six lines, and a pencil."}</metadata>
+<!-- figure f5-01-lab-cards from figs/F5/f5-01-lab.py, function cards; fig:hlo-lab-cards -->
+<metadata id="m3-figure">{"name": "f5-01-lab-cards", "source": "figs/F5/f5-01-lab.py", "function": "cards", "labels": ["fig:hlo-lab-cards"], "sha256": "ea512dc072d4f35ad21d5670c337c995c2c0add5edc52663d883854fe37cd41b", "kind": "drawing", "alt": "Things for the lab on a table. Left a paper strip with the characters of a formula, pulled through a slit in a sheet, so that one character is seen. In the middle two saucers with slips of paper: Al 1 in the lower one, O 1 in the upper one. Right a card with the word rules and six lines, and a pencil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

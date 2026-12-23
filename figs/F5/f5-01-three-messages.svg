@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-01-three-messages from figs/F5/f5-01-messages.py, function three; no label -->
-<metadata id="m3-figure">{"name": "f5-01-three-messages", "source": "figs/F5/f5-01-messages.py", "function": "three", "labels": [], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "Three messages for the same input NaCL, and what each one tells. Error: nothing about what was read, where, or what was expected. Invalid input: the same, only that the input was at fault. The third, position 4, found L, which is no element, did you mean NaCl: it tells all three."}</metadata>
+<!-- figure f5-01-three-messages from figs/F5/f5-01-messages.py, function three; fig:hlo-three-messages -->
+<metadata id="m3-figure">{"name": "f5-01-three-messages", "source": "figs/F5/f5-01-messages.py", "function": "three", "labels": ["fig:hlo-three-messages"], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "Three messages for the same input NaCL, and what each one tells. Error: nothing about what was read, where, or what was expected. Invalid input: the same, only that the input was at fault. The third, position 4, found L, which is no element, did you mean NaCl: it tells all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

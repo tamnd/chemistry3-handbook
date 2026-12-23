@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure f5-01-check-what-prints from figs/F5/f5-01-first-program.py, function what_prints; no label -->
-<metadata id="m3-figure">{"name": "f5-01-check-what-prints", "source": "figs/F5/f5-01-first-program.py", "function": "what_prints", "labels": [], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Four short programs, A to D. A: n is 2, n becomes n plus 1, print n. B: print the text 2+2. C: a is the text 2, b is the text 2, print a plus b. D: oxygen is 15.999, oxygen becomes 16, print two times oxygen."}</metadata>
+<!-- figure f5-01-check-what-prints from figs/F5/f5-01-first-program.py, function what_prints; fig:hlo-check-prints -->
+<metadata id="m3-figure">{"name": "f5-01-check-what-prints", "source": "figs/F5/f5-01-first-program.py", "function": "what_prints", "labels": ["fig:hlo-check-prints"], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Four short programs, A to D. A: n is 2, n becomes n plus 1, print n. B: print the text 2+2. C: a is the text 2, b is the text 2, print a plus b. D: oxygen is 15.999, oxygen becomes 16, print two times oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

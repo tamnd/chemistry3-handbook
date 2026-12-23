@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.65pt" height="162.07pt" viewBox="0 0 330.65 162.07">
-<!-- figure f5-01-loop-as-a-round from figs/F5/f5-01-cut.py, function round_; no label -->
-<metadata id="m3-figure">{"name": "f5-01-loop-as-a-round", "source": "figs/F5/f5-01-cut.py", "function": "round_", "labels": [], "sha256": "dd25de856d6d9333b93d3b84d042c46c3c1fbb0dfd0e4d85d4821cb9b3218ed3", "kind": "drawing", "alt": "A round of four stations with arrows. Is there one more character? If yes: look at it. Then act by its kind. Then go on to the next place, and back to the question. If no: leave the round, the work is done."}</metadata>
+<!-- figure f5-01-loop-as-a-round from figs/F5/f5-01-cut.py, function round_; fig:hlo-loop -->
+<metadata id="m3-figure">{"name": "f5-01-loop-as-a-round", "source": "figs/F5/f5-01-cut.py", "function": "round_", "labels": ["fig:hlo-loop"], "sha256": "ed5eebae6701e9e8070e09b16cb65a9a758f5bdcc7f55159cd8b776023024187", "kind": "drawing", "alt": "A round of four stations with arrows. Is there one more character? If yes: look at it. Then act by its kind. Then go on to the next place, and back to the question. If no: leave the round, the work is done."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

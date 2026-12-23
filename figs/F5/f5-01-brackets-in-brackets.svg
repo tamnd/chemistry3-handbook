@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure f5-01-brackets-in-brackets from figs/F5/f5-01-pile.py, function nested; no label -->
-<metadata id="m3-figure">{"name": "f5-01-brackets-in-brackets", "source": "figs/F5/f5-01-pile.py", "function": "nested", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The formula ((CH3)3Si)2O as boxes in boxes. The inner box CH3 stands three times beside one Si in the outer box, and the outer box stands two times beside one O. That gives 6 carbon, 18 hydrogen, 2 silicon and 1 oxygen."}</metadata>
+<!-- figure f5-01-brackets-in-brackets from figs/F5/f5-01-pile.py, function nested; fig:hlo-nested -->
+<metadata id="m3-figure">{"name": "f5-01-brackets-in-brackets", "source": "figs/F5/f5-01-pile.py", "function": "nested", "labels": ["fig:hlo-nested"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The formula ((CH3)3Si)2O as boxes in boxes. The inner box CH3 stands three times beside one Si in the outer box, and the outer box stands two times beside one O. That gives 6 carbon, 18 hydrogen, 2 silicon and 1 oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

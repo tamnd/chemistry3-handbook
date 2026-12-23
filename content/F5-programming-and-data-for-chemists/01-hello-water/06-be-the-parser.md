@@ -75,7 +75,7 @@ A filled table for $\ce{Al(OH)3}$. The third column has the number of the rule.
 
 So a set of rules can fail in two ways. It meets something that it does not know, or it comes to its end and something is left over. A good program watches for both.
 
-**Look at yourself, too.** Did you double or triple a list without a rule, because you know what a hydroxide is? Did you want to say "ah, a bracket is missing" at place 3 of strip 6? At place 3 nobody can know that. Most people help the rules without noticing it. A computer never does.
+**Look at yourself, too.** Did you double or triple a list without a rule, because you know what a hydroxide is? Did you want to say "ah, a bracket is missing" at place 3 of strip 6? At place 3 nobody can know that. It is easy to help the rules without noticing it. A computer never does.
 
 **It did not work?** If a count comes out too small, look at the closing bracket: rule 6 takes *all* slips of the top saucer, not only the last one. If you lost your way in strip 4, say the number of saucers aloud after each bracket: two, three, two, one.
 

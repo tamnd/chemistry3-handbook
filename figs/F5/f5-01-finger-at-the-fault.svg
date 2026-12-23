@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
-<!-- figure f5-01-finger-at-the-fault from figs/F5/f5-01-messages.py, function finger; no label -->
-<metadata id="m3-figure">{"name": "f5-01-finger-at-the-fault", "source": "figs/F5/f5-01-messages.py", "function": "finger", "labels": [], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "The input NaCL in four boxes, with the places 1 to 4 under them. The fourth box, a capital L, is marked with an arrow. Beside it: the places 1 to 3 were read as Na and C, and at place 4 the symbol C had just ended and L, which is no element, began."}</metadata>
+<!-- figure f5-01-finger-at-the-fault from figs/F5/f5-01-messages.py, function finger; fig:hlo-finger -->
+<metadata id="m3-figure">{"name": "f5-01-finger-at-the-fault", "source": "figs/F5/f5-01-messages.py", "function": "finger", "labels": ["fig:hlo-finger"], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "The input NaCL in four boxes, with the places 1 to 4 under them. The fourth box, a capital L, is marked with an arrow. Beside it: the places 1 to 3 were read as Na and C, and at place 4 the symbol C had just ended and L, which is no element, began."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

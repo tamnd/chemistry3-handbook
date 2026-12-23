@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="131.12pt" viewBox="0 0 310.41 131.12">
-<!-- figure f5-01-map-of-counts from figs/F5/f5-01-pile.py, function map_; no label -->
-<metadata id="m3-figure">{"name": "f5-01-map-of-counts", "source": "figs/F5/f5-01-pile.py", "function": "map_", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "A map for Al2(SO4)3 as a table with two columns. Under Al stands 2, under S stands 3, under O stands 12. Three questions beside it: ask for O and get 12, ask for S and get 3, ask for Cu and get 0, because it is not in the map."}</metadata>
+<!-- figure f5-01-map-of-counts from figs/F5/f5-01-pile.py, function map_; fig:hlo-map -->
+<metadata id="m3-figure">{"name": "f5-01-map-of-counts", "source": "figs/F5/f5-01-pile.py", "function": "map_", "labels": ["fig:hlo-map"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "A map for Al2(SO4)3 as a table with two columns. Under Al stands 2, under S stands 3, under O stands 12. Three questions beside it: ask for O and get 12, ask for S and get 3, ask for Cu and get 0, because it is not in the map."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

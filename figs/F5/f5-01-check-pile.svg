@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure f5-01-check-pile from figs/F5/f5-01-pile.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-01-check-pile", "source": "figs/F5/f5-01-pile.py", "function": "check", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "Check question. Four states of the pile for Mg(OH)2. A, after Mg: one list with magnesium 1. B, after the bracket: an empty list on top of it. C, after O: magnesium 1 and oxygen 1 on the lower list, and the upper one is empty. D, after H: magnesium 1 below, oxygen 1 and hydrogen 1 on top."}</metadata>
+<!-- figure f5-01-check-pile from figs/F5/f5-01-pile.py, function check; fig:hlo-check-pile -->
+<metadata id="m3-figure">{"name": "f5-01-check-pile", "source": "figs/F5/f5-01-pile.py", "function": "check", "labels": ["fig:hlo-check-pile"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "Check question. Four states of the pile for Mg(OH)2. A, after Mg: one list with magnesium 1. B, after the bracket: an empty list on top of it. C, after O: magnesium 1 and oxygen 1 on the lower list, and the upper one is empty. D, after H: magnesium 1 below, oxygen 1 and hydrogen 1 on top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,6 +6,10 @@ Pull the strip of $\ce{Ca(OH)2}$ through the slit again, and this time keep a sh
 
 You need two sheets. That is the whole idea of this section.
 
+::: figure fig:hlo-two-looks {fig=f5-01-what-you-see width=1}
+Your look at the label, and the look of the program after four characters. The O already lies in a list of its own.
+:::
+
 ## A list for each bracket {#sec:hlo-pile}
 
 When a bracket opens, take a fresh sheet and put it on top of the old one. Write only on the top sheet. When the bracket closes, take the top sheet off, and add what is on it to the sheet below, as many times as the number says. @fig:hlo-pile-grows does it with $\ce{Al2(SO4)3}$. We draw the sheets as saucers, because in the lab you will do it with real ones.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure f5-01-two-readings-of-the-five from figs/F5/f5-01-bytes.py, function two_fives; no label -->
-<metadata id="m3-figure">{"name": "f5-01-two-readings-of-the-five", "source": "figs/F5/f5-01-bytes.py", "function": "two_fives", "labels": [], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "particles", "alt": "Two readings of 5H2O. Right: the 5 counts the whole group, five water molecules with ten hydrogen and five oxygen atoms. Wrong: the 5 counts the hydrogen only, ten hydrogen atoms and one oxygen atom, and four oxygen atoms are missing."}</metadata>
+<!-- figure f5-01-two-readings-of-the-five from figs/F5/f5-01-bytes.py, function two_fives; fig:hlo-two-fives -->
+<metadata id="m3-figure">{"name": "f5-01-two-readings-of-the-five", "source": "figs/F5/f5-01-bytes.py", "function": "two_fives", "labels": ["fig:hlo-two-fives"], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "particles", "alt": "Two readings of 5H2O. Right: the 5 counts the whole group, five water molecules with ten hydrogen and five oxygen atoms. Wrong: the 5 counts the hydrogen only, ten hydrogen atoms and one oxygen atom, and four oxygen atoms are missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

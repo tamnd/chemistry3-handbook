@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure f5-01-railway from figs/F5/f5-01-pile.py, function railway; no label -->
-<metadata id="m3-figure">{"name": "f5-01-railway", "source": "figs/F5/f5-01-pile.py", "function": "railway", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The rules as a railway. The character comes from the left to a switch with three tracks. Capital letter: read the symbol and its number, put them on the top list. Opening bracket: put a new empty list on the pile. Closing bracket: read the number, take the top list off, and add it that many times to the list below. All three tracks lead back to the next character. At a dot or at the end the train leaves."}</metadata>
+<!-- figure f5-01-railway from figs/F5/f5-01-pile.py, function railway; fig:hlo-railway -->
+<metadata id="m3-figure">{"name": "f5-01-railway", "source": "figs/F5/f5-01-pile.py", "function": "railway", "labels": ["fig:hlo-railway"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The rules as a railway. The character comes from the left to a switch with three tracks. Capital letter: read the symbol and its number, put them on the top list. Opening bracket: put a new empty list on the pile. Closing bracket: read the number, take the top list off, and add it that many times to the list below. All three tracks lead back to the next character. At a dot or at the end the train leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

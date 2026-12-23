@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure f5-01-check-message from figs/F5/f5-01-messages.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-01-check-message", "source": "figs/F5/f5-01-messages.py", "function": "check", "labels": [], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "Check question. Four answers of a program to the input MgCL2. A: error 22. B: position 4 is wrong. C: position 4, found L, which is no element, did you mean MgCl2. D: MgCl2 95.205 g/mol."}</metadata>
+<!-- figure f5-01-check-message from figs/F5/f5-01-messages.py, function check; fig:hlo-check-message -->
+<metadata id="m3-figure">{"name": "f5-01-check-message", "source": "figs/F5/f5-01-messages.py", "function": "check", "labels": ["fig:hlo-check-message"], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "Check question. Four answers of a program to the input MgCL2. A: error 22. B: position 4 is wrong. C: position 4, found L, which is no element, did you mean MgCl2. D: MgCl2 95.205 g/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure f5-01-kinds-of-characters from figs/F5/f5-01-cut.py, function kinds; no label -->
-<metadata id="m3-figure">{"name": "f5-01-kinds-of-characters", "source": "figs/F5/f5-01-cut.py", "function": "kinds", "labels": [], "sha256": "dd25de856d6d9333b93d3b84d042c46c3c1fbb0dfd0e4d85d4821cb9b3218ed3", "kind": "drawing", "alt": "Five baskets for the characters of a formula. Capitals, A to Z, begin a symbol. Small letters, a to z, end one. Digits, 0 to 9, make a count. The two brackets open and close a group. The dot, or a star for it, begins a new group."}</metadata>
+<!-- figure f5-01-kinds-of-characters from figs/F5/f5-01-cut.py, function kinds; fig:hlo-kinds -->
+<metadata id="m3-figure">{"name": "f5-01-kinds-of-characters", "source": "figs/F5/f5-01-cut.py", "function": "kinds", "labels": ["fig:hlo-kinds"], "sha256": "ed5eebae6701e9e8070e09b16cb65a9a758f5bdcc7f55159cd8b776023024187", "kind": "drawing", "alt": "Five baskets for the characters of a formula. Capitals, A to Z, begin a symbol. Small letters, a to z, end one. Digits, 0 to 9, make a count. The two brackets open and close a group. The dot, or a star for it, begins a new group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

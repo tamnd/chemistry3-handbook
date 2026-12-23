@@ -96,7 +96,7 @@ func faultAtClose(place int, opened []int, empty bool) error {
 
 The slice `opened` is a pile again. Each opening bracket puts its place on it, and each closing bracket takes one off. What lies there at the end was never closed, and the pile knows its place.
 
-The full program has seventeen messages of this kind, in the file `examples/F5/formula/fault.go`, and one more in `Parse`. That is more text than the parser itself. It is often so. The good path is short, and the many ways to be wrong take the room.
+The full program has seventeen messages of this kind, sixteen in the file `examples/F5/formula/fault.go` and one in `Parse`. That is more text than the parser itself. It is often so. The good path is short, and the many ways to be wrong take the room.
 
 ## From atoms to a mass {#sec:hlo-mass}
 

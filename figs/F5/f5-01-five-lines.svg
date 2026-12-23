@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure f5-01-five-lines from figs/F5/f5-01-first-program.py, function five; no label -->
-<metadata id="m3-figure">{"name": "f5-01-five-lines", "source": "figs/F5/f5-01-first-program.py", "function": "five", "labels": [], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "The five lines of the first program with a sentence on each. Line 1: keep the text H2O under the name name. Lines 2 and 3: keep the two masses in gram per mole. Line 4: compute two times hydrogen plus oxygen and keep it. Line 5: print the three things."}</metadata>
+<!-- figure f5-01-five-lines from figs/F5/f5-01-first-program.py, function five; fig:hlo-five-lines -->
+<metadata id="m3-figure">{"name": "f5-01-five-lines", "source": "figs/F5/f5-01-first-program.py", "function": "five", "labels": ["fig:hlo-five-lines"], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "The five lines of the first program with a sentence on each. Line 1: keep the text H2O under the name name. Lines 2 and 3: keep the two masses in gram per mole. Line 4: compute two times hydrogen plus oxygen and keep it. Line 5: print the three things."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

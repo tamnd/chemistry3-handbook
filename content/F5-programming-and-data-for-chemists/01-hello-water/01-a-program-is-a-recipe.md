@@ -92,15 +92,15 @@ You learn more from a broken program than from a good one, as long as you broke 
 *First, a line is missing.* We take away the line with the mass of oxygen. The compiler stops:
 
 ```text
-BROKEN_A
+a/main.go:8:23: undefined: oxygen
 ```
 
-It names the file, the line and the place in the line, and then what it did not find. Nothing is printed, no mass, no half of a mass.
+We keep the broken copies in the folders `a` and `b`. The compiler names the file, the line and the place in the line, and then what it did not find. Nothing is printed, no mass, no half of a mass.
 
 *Second, a box that nobody uses.* We write one line more, `carbon := 12.011`, and use it nowhere:
 
 ```text
-BROKEN_B
+b/main.go:9:2: declared and not used: carbon
 ```
 
 Is that a fault? The program could run. But a box that is filled and never opened is often a sign that you wrote one name and meant another. So Go does not let it pass.
@@ -108,7 +108,7 @@ Is that a fault? The program could run. But a box that is filled and never opene
 *Third, we forget the 2.* The fourth line is now `mass := hydrogen + oxygen`:
 
 ```text
-BROKEN_D
+H2O 17.007 g/mol
 ```
 
 This is the dangerous one. No message, no red line, only a number with three neat decimals beside the formula of water. The compiler knows the rules of Go. It has no idea what water is. Whether the sum is the right sum is your part of the work.

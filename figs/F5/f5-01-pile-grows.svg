@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure f5-01-pile-grows from figs/F5/f5-01-pile.py, function grows; no label -->
-<metadata id="m3-figure">{"name": "f5-01-pile-grows", "source": "figs/F5/f5-01-pile.py", "function": "grows", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The pile for Al2(SO4)3 in six pictures. Start: one empty list. Al2: aluminium 2. Opening bracket: an empty list on top. S: sulfur 1 on the top list. O4: oxygen 4 on it. Closing bracket with 3: one list again, with aluminium 2, sulfur 3, oxygen 12."}</metadata>
+<!-- figure f5-01-pile-grows from figs/F5/f5-01-pile.py, function grows; fig:hlo-pile-grows -->
+<metadata id="m3-figure">{"name": "f5-01-pile-grows", "source": "figs/F5/f5-01-pile.py", "function": "grows", "labels": ["fig:hlo-pile-grows"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The pile for Al2(SO4)3 in six pictures. Start: one empty list. Al2: aluminium 2. Opening bracket: an empty list on top. S: sulfur 1 on the top list. O4: oxygen 4 on it. Closing bracket with 3: one list again, with aluminium 2, sulfur 3, oxygen 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

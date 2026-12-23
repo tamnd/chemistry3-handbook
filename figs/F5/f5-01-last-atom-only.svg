@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
-<!-- figure f5-01-last-atom-only from figs/F5/f5-01-pile.py, function last_only; no label -->
-<metadata id="m3-figure">{"name": "f5-01-last-atom-only", "source": "figs/F5/f5-01-pile.py", "function": "last_only", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "Two rules for the 2 behind the bracket of Ca(OH)2, with the masses as bars at one scale. Wrong: only the last atom, the hydrogen, is doubled, and the sum is 58.093 gram per mole. Right: the whole list is doubled, and the sum is 74.092. The bar of the wrong rule lacks one oxygen atom."}</metadata>
+<!-- figure f5-01-last-atom-only from figs/F5/f5-01-pile.py, function last_only; fig:hlo-last-atom -->
+<metadata id="m3-figure">{"name": "f5-01-last-atom-only", "source": "figs/F5/f5-01-pile.py", "function": "last_only", "labels": ["fig:hlo-last-atom"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "Two rules for the 2 behind the bracket of Ca(OH)2, with the masses as bars at one scale. Wrong: only the last atom, the hydrogen, is doubled, and the sum is 58.093 gram per mole. Right: the whole list is doubled, and the sum is 74.092. The bar of the wrong rule lacks one oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure f5-01-answer-pile from figs/F5/f5-01-problems.py, function answer; no label -->
-<metadata id="m3-figure">{"name": "f5-01-answer-pile", "source": "figs/F5/f5-01-problems.py", "function": "answer", "labels": [], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The pile for (NH4)2SO4 in six pictures. Opening bracket: two empty lists. N: nitrogen 1 on top. H4: hydrogen 4 on top. Closing bracket with 2: one list with nitrogen 2 and hydrogen 8. S: sulfur 1 more. O4: oxygen 4 more."}</metadata>
+<!-- figure f5-01-answer-pile from figs/F5/f5-01-problems.py, function answer; fig:hlo-answer-pile -->
+<metadata id="m3-figure">{"name": "f5-01-answer-pile", "source": "figs/F5/f5-01-problems.py", "function": "answer", "labels": ["fig:hlo-answer-pile"], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The pile for (NH4)2SO4 in six pictures. Opening bracket: two empty lists. N: nitrogen 1 on top. H4: hydrogen 4 on top. Closing bracket with 2: one list with nitrogen 2 and hydrogen 8. S: sulfur 1 more. O4: oxygen 4 more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

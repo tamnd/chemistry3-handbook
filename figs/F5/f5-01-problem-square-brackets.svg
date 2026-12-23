@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.85pt" height="133.27pt" viewBox="0 0 326.85 133.27">
-<!-- figure f5-01-problem-square-brackets from figs/F5/f5-01-problems.py, function square; no label -->
-<metadata id="m3-figure">{"name": "f5-01-problem-square-brackets", "source": "figs/F5/f5-01-problems.py", "function": "square", "labels": [], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The formula [Co(NH3)6]Cl3 in a strip. The square brackets are marked in one colour, the round ones in another. Below, a box for the complex holds Co and a box NH3 with the words six times, and beside it stands Cl with three times."}</metadata>
+<!-- figure f5-01-problem-square-brackets from figs/F5/f5-01-problems.py, function square; fig:hlo-problem-square -->
+<metadata id="m3-figure">{"name": "f5-01-problem-square-brackets", "source": "figs/F5/f5-01-problems.py", "function": "square", "labels": ["fig:hlo-problem-square"], "sha256": "be7f7522c1b4b03e9f48fb0b53ae3cd952efa4a6a578d73eb54b1d82df6fcba5", "kind": "drawing", "alt": "The formula [Co(NH3)6]Cl3 in a strip. The square brackets are marked in one colour, the round ones in another. Below, a box for the complex holds Co and a box NH3 with the words six times, and beside it stands Cl with three times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

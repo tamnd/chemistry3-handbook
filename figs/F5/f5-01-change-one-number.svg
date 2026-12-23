@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.29pt" height="126.07pt" viewBox="0 0 361.29 126.07">
-<!-- figure f5-01-change-one-number from figs/F5/f5-01-first-program.py, function change; no label -->
-<metadata id="m3-figure">{"name": "f5-01-change-one-number", "source": "figs/F5/f5-01-first-program.py", "function": "change", "labels": [], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Two programs side by side. Left the one for water, which prints H2O 18.015 g/mol. Right the one for carbon dioxide. What was changed is marked: the text CO2, the name carbon, the number 12.011, and the line that adds carbon and two times oxygen. It prints CO2 44.009 g/mol."}</metadata>
+<!-- figure f5-01-change-one-number from figs/F5/f5-01-first-program.py, function change; fig:hlo-change -->
+<metadata id="m3-figure">{"name": "f5-01-change-one-number", "source": "figs/F5/f5-01-first-program.py", "function": "change", "labels": ["fig:hlo-change"], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Two programs side by side. Left the one for water, which prints H2O 18.015 g/mol. Right the one for carbon dioxide. What was changed is marked: the text CO2, the name carbon, the number 12.011, and the line that adds carbon and two times oxygen. It prints CO2 44.009 g/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

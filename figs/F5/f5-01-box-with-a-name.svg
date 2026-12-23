@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
-<!-- figure f5-01-box-with-a-name from figs/F5/f5-01-first-program.py, function drawers; no label -->
-<metadata id="m3-figure">{"name": "f5-01-box-with-a-name", "source": "figs/F5/f5-01-first-program.py", "function": "drawers", "labels": [], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Three drawers with labels. The drawer oxygen holds a number with a decimal point, 15.999, of the kind float64. The drawer atoms holds a whole number, 3, of the kind int. The drawer name holds a text, H2O, of the kind string."}</metadata>
+<!-- figure f5-01-box-with-a-name from figs/F5/f5-01-first-program.py, function drawers; fig:hlo-box -->
+<metadata id="m3-figure">{"name": "f5-01-box-with-a-name", "source": "figs/F5/f5-01-first-program.py", "function": "drawers", "labels": ["fig:hlo-box"], "sha256": "209e71405fbb85b0ab71841baaf85499c32ce76bdd8ad42223729731af977f49", "kind": "drawing", "alt": "Three drawers with labels. The drawer oxygen holds a number with a decimal point, 15.999, of the kind float64. The drawer atoms holds a whole number, 3, of the kind int. The drawer name holds a text, H2O, of the kind string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

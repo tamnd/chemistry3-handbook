@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
-<!-- figure f5-01-number-from-digits from figs/F5/f5-01-cut.py, function digits; no label -->
-<metadata id="m3-figure">{"name": "f5-01-number-from-digits", "source": "figs/F5/f5-01-cut.py", "function": "digits", "labels": [], "sha256": "dd25de856d6d9333b93d3b84d042c46c3c1fbb0dfd0e4d85d4821cb9b3218ed3", "kind": "drawing", "alt": "How two characters become the number 22. The number so far is 0. The digit 2 comes: ten times 0 plus 2 is 2. The next digit 2 comes: ten times 2 plus 2 is 22. The next character is the letter O, which is no digit, and the number is ready."}</metadata>
+<!-- figure f5-01-number-from-digits from figs/F5/f5-01-cut.py, function digits; fig:hlo-number -->
+<metadata id="m3-figure">{"name": "f5-01-number-from-digits", "source": "figs/F5/f5-01-cut.py", "function": "digits", "labels": ["fig:hlo-number"], "sha256": "ed5eebae6701e9e8070e09b16cb65a9a758f5bdcc7f55159cd8b776023024187", "kind": "drawing", "alt": "How two characters become the number 22. The number so far is 0. The digit 2 comes: ten times 0 plus 2 is 2. The next digit 2 comes: ten times 2 plus 2 is 22. The next character is the letter O, which is no digit, and the number is ready."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

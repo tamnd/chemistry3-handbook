@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
-<!-- figure f5-01-run-the-pile from figs/F5/f5-01-pile.py, function run; no label -->
-<metadata id="m3-figure">{"name": "f5-01-run-the-pile", "source": "figs/F5/f5-01-pile.py", "function": "run", "labels": [], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The formula Ca(OH)2 as a strip. The first five characters are read, and the finger stands before the closing bracket. Beside it the pile has two lists: below calcium 1, on top oxygen 1 and hydrogen 1."}</metadata>
+<!-- figure f5-01-run-the-pile from figs/F5/f5-01-pile.py, function run; fig:hlo-run-the-pile -->
+<metadata id="m3-figure">{"name": "f5-01-run-the-pile", "source": "figs/F5/f5-01-pile.py", "function": "run", "labels": ["fig:hlo-run-the-pile"], "sha256": "fad45cce7669fbccf703e4cdcdae9dda53d9497aa00e2e06b5184c43cb04f33c", "kind": "drawing", "alt": "The formula Ca(OH)2 as a strip. The first five characters are read, and the finger stands before the closing bracket. Beside it the pile has two lists: below calcium 1, on top oxygen 1 and hydrogen 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

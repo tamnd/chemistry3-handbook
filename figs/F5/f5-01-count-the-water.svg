@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121.2pt" viewBox="0 0 378.07 121.2">
-<!-- figure f5-01-count-the-water from figs/F5/f5-01-bytes.py, function count_water; no label -->
-<metadata id="m3-figure">{"name": "f5-01-count-the-water", "source": "figs/F5/f5-01-bytes.py", "function": "count_water", "labels": [], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "three-views", "alt": "Three views of blue vitriol. What you see: a blue crystal with slanting faces. What the particles do: one copper ion, one sulfate ion and five water molecules, counted 1 to 5. What the symbols say: CuSO4 with 159.602, a dot, and 5 H2O with 90.075, together 249.677 gram per mole."}</metadata>
+<!-- figure f5-01-count-the-water from figs/F5/f5-01-bytes.py, function count_water; fig:hlo-count-water -->
+<metadata id="m3-figure">{"name": "f5-01-count-the-water", "source": "figs/F5/f5-01-bytes.py", "function": "count_water", "labels": ["fig:hlo-count-water"], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "three-views", "alt": "Three views of blue vitriol. What you see: a blue crystal with slanting faces. What the particles do: one copper ion, one sulfate ion and five water molecules, counted 1 to 5. What the symbols say: CuSO4 with 159.602, a dot, and 5 H2O with 90.075, together 249.677 gram per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
