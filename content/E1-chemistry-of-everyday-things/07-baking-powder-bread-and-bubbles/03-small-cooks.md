@@ -81,7 +81,7 @@ Two things happen at once in the heat. All reactions get faster when it is warme
 How quick is the end? In a dough at 52 °C it takes 19 minutes until nine of ten yeast cells are dead. At 55 °C it takes 6 minutes, and at 58 °C one minute [@channaiah2016]. Six degrees more, and the yeast dies eighteen times faster. This is why cooks stir yeast into water that feels warm and not hot. It is also why no yeast lives in a baked loaf.
 
 ::: figure fig:bak-warm-the-dough {fig=e1-07-warm-the-dough width=0.85}
-The height of the model dough after one, two and three hours, at each temperature from 5 to 50 °C.
+How far the model dough has risen after one, two and three hours, at each temperature from 5 to 50 °C. The model does not count the cells that die on the way, so at the right edge a true dough stands lower.
 :::
 
 In @fig:bak-warm-the-dough you can read what a baker knows by hand. On the left side of the hill nothing is lost, the dough is only slower. On the right side there is no way back.

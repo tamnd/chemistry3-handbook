@@ -14,6 +14,7 @@ from chb.figlib import BACK, FILL, tint
 from chb.figlib import chem as ch
 from chb.figlib import physics as ph
 from chb.figlib.particles import Vessel
+from chb.figlib.tikz import MARK
 
 BASE, ACID, STARCH = MINUS, PLUS, SOLID
 DOUGH, CRUST = "#C98A3C", "#8A4B12"
@@ -92,6 +93,11 @@ def swim(c, box, contents, r=0.3, seed=1, gap=0.16):
     ch.fill(c, Vessel(box), contents, r=r, seed=seed, shapes=SHAPES, gap=gap)
 
 
+def oval(x, y, a, b, n=48):
+    """The points of an oval with the half axes a and b."""
+    return [(x + a * math.cos(2 * math.pi * i / n), y + b * math.sin(2 * math.pi * i / n)) for i in range(n)]
+
+
 def unit(c, x, y, r=0.3, colour=STARCH, k=0.7):
     """One glucose unit as a six-sided tile."""
     c.path([(x + r * math.cos(math.radians(60 * i)), y + r * math.sin(math.radians(60 * i))) for i in range(6)], closed=True, color=colour, width=0.9,
@@ -108,6 +114,14 @@ def chain(c, x, y, n, r=0.3, colour=STARCH):
 
 
 # --------------------------------------------------------------------------------------------------- the kitchen
+def pointer(c, at, end, words, pos="right"):
+    """A line from a place in a photograph to its words. A white line under it keeps it to be seen on a dark ground."""
+    c.segment(at, end, color="white", width=2.0, layer=MARK)
+    c.segment(at, end, width=0.7, layer=MARK)
+    c.point(at, r=1.5)
+    c.text(end, words, pos=pos, gap=2)
+
+
 def dough(c, x, y, w, h, level, n=20, seed=1, r=(0.04, 0.12)):
     """A straight open glass with a dough in it, the middle of its foot at (x, y)."""
     a, b = x - w / 2, x + w / 2
@@ -170,5 +184,5 @@ def slice_of_cake(c, x, y, w, h, crumb=DOUGH, k=0.6, crust=CRUST, thick=2.4, n=6
 
 
 __all__ = ["ACID", "ATM", "BASE", "BEST", "CITRIC", "COLD", "CRUST", "DOUGH", "END", "MOLAR", "N_SPOON", "SHAPES", "SPOON", "STARCH", "TARTAR", "WATER",
-           "M", "Vessel", "bubbles", "chain", "dough", "gas", "glass", "heap", "page", "ph", "rise", "slice_of_cake", "speed", "swim", "swollen", "unit",
-           "vapour"]
+           "M", "Vessel", "bubbles", "chain", "dough", "gas", "glass", "heap", "oval", "page", "ph", "pointer", "rise", "slice_of_cake", "speed", "swim",
+           "swollen", "unit", "vapour"]

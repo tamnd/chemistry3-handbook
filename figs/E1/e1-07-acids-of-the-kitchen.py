@@ -7,8 +7,10 @@ from chb.figlib.table import Table
 
 H = 2.95
 citric, tartar = 100 * 3 * M["NaHCO3"] / M["citric acid"], 100 * M["NaHCO3"] / M["KC4H5O6"]
+lactic = 100 * M["NaHCO3"] / (3 * 12.011 + 6 * 1.008 + 3 * 15.999)    # C3H6O3, one hydrogen ion for each molecule
+assert round(lactic) == 93
 assert round(citric) == 131 and round(tartar) == 45                 # the table of wikipediabakingpowder2026 has 45 too
-ROWS = [["lactic acid", "sour milk, yogurt", "not known", "at once"],
+ROWS = [["lactic acid", "sour milk, yogurt", f"{lactic:.0f} g", "at once"],
         ["citric acid", "lemon juice, or as a powder", f"{citric:.0f} g", "at once"],
         ["cream of tartar", "wine; some powders", f"{tartar:.0f} g", "at once"],
         ["monocalcium phosphate", "many powders", "80 g", "two thirds at once"],
@@ -17,7 +19,7 @@ ROWS = [["lactic acid", "sour milk, yogurt", "not known", "at once"],
 
 
 @figure("e1-07-acids-of-the-kitchen", size=(FULL, H), kind="graph",
-        alt="A table of six acids. For each one: where it is found, how many grams of baking soda 100 g of it use up, and when it makes gas. Lactic acid: not known. Citric "
+        alt="A table of six acids. For each one: where it is found, how many grams of baking soda 100 g of it use up, and when it makes gas. Lactic acid 93 g, citric "
             "acid 131 g, cream of tartar 45 g, monocalcium phosphate 80 g, sodium pyrophosphate 72 g, sodium aluminium sulfate 104 g.")
 def acids(c):
     page(c, FULL, H)
