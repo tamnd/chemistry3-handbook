@@ -111,6 +111,7 @@ If the curves ended in two different points, one last step would lead straight t
 2. A crystal has $C_p = 0.60$ J/(mol K) at 6 K. How large are $C_p$ at 3 K and $S$ at 6 K?
 3. Somebody says: "They did not measure below 13 K, so the whole table is a guess." What do you answer? Use a number.
 4. Why does the third law say "perfect crystal" and not "substance"?
+5. The table says 167.59 J/(mol K), and the authors give 0.1 J/(mol K) as the error. Which of the five digits do they know, and which are only printed?
 :::
 
 ::: figure fig:low-check-curve {fig=p3-05-check-continue-the-curve width=1}

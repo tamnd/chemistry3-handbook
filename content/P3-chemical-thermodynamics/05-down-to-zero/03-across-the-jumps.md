@@ -28,13 +28,13 @@ Now you have all the tools, and you can go from zero up to a gas. @fig:low-stair
 Two stairs, for one mole at the pressure of the air. The slopes are areas, and the steps are heats divided by one temperature. In the moving figure you warm both substances. Computed from [@scott1945; @iapws2009; @cox1989; @webbook2026].
 :::
 
-Read the stairs of butadiene from the left. The crystal collects 85.2 J/(mol K) on its way to 164.24 K. It melts and gets 48.6. The liquid warms up to −4.4 °C and gets 52.8. It boils and gets 83.6. The gas over the boiling liquid has 270 J/(mol K). Three quarters of it came in while the substance was liquid or while it changed.
+Read the stairs of butadiene from the left. The crystal collects 85.2 J/(mol K) on its way to 164.24 K. It melts and gets 48.6. The liquid warms up to −4.4 °C and gets 52.8. It boils and gets 83.6. The gas over the boiling liquid has 270 J/(mol K). More than two thirds of it came in while the substance was liquid or while it changed.
 
 Look at the left end of the water. Its curve does not start at zero. It starts at 3.4. The heater did not find these 3.4, and we say in the next section who did.
 
 ## Boiling costs nearly the same for all {#sec:low-trouton}
 
-There is a second surprise in the stairs. The step of boiling is 84 for butadiene. For argon it is 74, and for benzene 87. These substances have nothing in common. Argon boils at 87 K, and benzene at 353 K. @fig:low-trouton has twelve liquids.
+There is a second surprise in the stairs. The step of boiling is 84 for butadiene. For argon it is 74, and for benzene 87. These substances look very different. Argon boils at 87 K, and benzene at 353 K. @fig:low-trouton has twelve liquids.
 
 ::: figure fig:low-trouton {fig=p3-05-boiling-jumps-alike width=1}
 The jump of the entropy at the normal boiling point. Many liquids lie in a band from 72 to 87 J/(mol K). Computed from the heats and temperatures of [@webbook2026; @scott1945].

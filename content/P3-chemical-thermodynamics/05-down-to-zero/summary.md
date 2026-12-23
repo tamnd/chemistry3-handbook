@@ -13,8 +13,8 @@ From the first joule to a table, and from the table to a reaction.
 - *Near zero.* The heat capacity of a crystal goes to zero as $T^3$. Then the entropy is one third of $C_p$. A metal has a part more, for its free electrons.
 - *The start.* A perfect crystal has the entropy zero at 0 K. So a table can give $S$ and not only $\Delta S$, and the elements do not have zero at 25 °C.
 - *The jumps.* Melting and boiling take heat at one temperature, so you divide once. Boiling costs about 85 J/(mol K) for many liquids, and more if there are hydrogen bonds.
-- *The rest.* A crystal that is stuck in one of many patterns keeps $R\ln w$. Ice keeps 3.4 and carbon monoxide 4.6 J/(mol K). You see it as a gap between heat and light.
-- *The check.* $\Delta S$ from the table must agree with the slope of $\Delta G$ from yields. For ammonia the two are 0.7 percent apart.
+- *The rest.* A crystal that is stuck in one of many patterns keeps $R\ln w$. Ice keeps 3.4 and carbon monoxide 4.6 J/(mol K). Hydrogen keeps 6.3, because its two kinds of molecules do not change into each other in the cold. You see a rest as a gap between heat and light.
+- *The check.* $\Delta S$ from the table must agree with the slope of $\Delta G$ from yields. For ammonia the furnace and the light are 0.7 percent apart. The heats of cold hydrogen miss 6.3 J/(mol K), and the furnace saw it.
 
 ## Three areas that are easy to mix up
 
@@ -32,4 +32,4 @@ Close the book and answer them a day from now. The section in brackets has the a
 2. The heat capacity of a crystal at 3 K is known. How do you get its entropy there without an integral? (@sec:low-third-power)
 3. What are the three things that the third law says? (@sec:low-third-law)
 4. Why does solid nitrogen keep no rest, and carbon monoxide does? (@sec:low-co)
-5. How can a furnace check a number that comes from liquid hydrogen? (@sec:low-slope)
+5. Heat and light give two numbers for the entropy of hydrogen. How can a furnace judge between them? (@sec:low-slope)

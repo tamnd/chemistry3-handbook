@@ -10,7 +10,7 @@ A table says that one mole of benzoic acid has an entropy of 167.59 J/(mol K) at
 
 That is a strange number to have. A balance reads a mass, and a thermometer reads a temperature. No instrument in the world reads an entropy. And the table does not say that the entropy *changes* by 167.59. It says that the crystal *has* it, down to the last digit.
 
-So how did somebody find it? @fig:low-opening shows the answer, and it is a cold one. Three scientists in Washington cooled 79 g of the white powder to 13 K, which is 13 degrees above the lowest temperature there is. Then they warmed it, a few degrees at a time, and counted each joule [@furukawa1951].
+So how did somebody find it? @fig:low-opening shows the answer, and it is a cold one. (Liquids as cold as this are for trained people in a laboratory only.) Three scientists in Washington cooled 79 g of the white powder to 13 K, which is 13 degrees above the lowest temperature there is. Then they warmed it, a few degrees at a time, and counted each joule [@furukawa1951].
 
 ::: figure fig:low-three-views {fig=p3-05-three-views-cold-crystal width=1}
 Three views of the cold crystal. To the eye it is the same white powder as before. Its molecules hardly move. And its entropy is nearly gone.
@@ -27,13 +27,13 @@ After this chapter you can:
 - say what the third law claims, and how one tests it;
 - add the jumps where a substance melts and boils;
 - explain an entropy that a crystal keeps at zero, and compute it from a count;
-- find the entropy change of a reaction, and check it with the yield of a furnace.
+- find the entropy change of a reaction, and let the yield of a furnace judge between two values.
 
 ## Are you ready?
 
 You need three things. Entropy as heat over temperature comes from P2 (@eq:why-heat-over-t), and so does the count $S = k_\mathrm{B}\ln W$ (@eq:why-boltzmann). The area under a curve, cut into strips, comes from F1.
 
-1. A block of metal has 300 K. It takes in 600 J and hardly gets warmer. By how much does its entropy grow?
+1. A block of metal is at 300 K. It takes in 600 J and hardly gets warmer. By how much does its entropy grow?
 2. A curve is about 0.5 high over a width of 30. How large is the area of this strip?
 3. How large is $k_\mathrm{B}\ln W$ when there is only one arrangement?
 4. Each molecule of a mole can lie in two ways, and the choice is free. How large is the entropy of these choices?

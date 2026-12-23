@@ -15,7 +15,7 @@ Before you add up an entropy, look for a zero in your sum. If there is one, some
 ::: misconception mis:low-disorder (Entropy is not the disorder that you see)
 Two bowls hold the same crystals of sugar. In one they lie in neat rows, and in the other they lie in a heap. Which one has more entropy?
 
-They have the same, as far as any calorimeter can tell. A bowl holds perhaps ten thousand crystals. If you count all the ways to put them in order, you get $k_\mathrm{B}\ln(10{,}000!)$, which is about $\qty{1e-18}{J/K}$. The sugar in the bowl has some hundred J/K. What entropy counts are the ways of the *molecules*: how they shake, how they lie, how the energy is spread. You cannot see any of it.
+They have the same, as far as any calorimeter can tell. A bowl with 300 g holds perhaps three million crystals. If you count all the ways to put them in order, you get $k_\mathrm{B}\ln(3{,}000{,}000!)$, which is about $\qty{6e-16}{J/K}$. The sugar in the bowl has more than 300 J/K. What entropy counts are the ways of the *molecules*: how they shake, how they lie, how the energy is spread. You cannot see any of it.
 
 Judith Bennett and Mustafa Sözbilir asked 91 students of chemistry about entropy. One of the groups of wrong ideas that they found takes entropy for disorder and leaves it at that [@bennett2007]. (We read the abstract only.) The word can mislead you with a crystal of ice too. It looks as orderly as anything in the world, and it keeps 3.4 J/(mol K) at zero (@sec:low-ice-rest).
 :::

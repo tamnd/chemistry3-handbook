@@ -66,7 +66,7 @@ At first it does not need to. It freezes at 68 K [@linstrom2026], and there the 
 Three moments of a crystal of rods. Near its melting point the rods can turn, and the direction hardly matters. In the middle order would pay, but the turning is slow. Near zero everything stands still in the pattern of the last moment.
 :::
 
-Hydrogen chloride goes the other way. Its molecule has a strong plus end and a strong minus end, so the wrong direction costs much. It is in order already when it freezes, and it keeps no rest [@kozliak2008]. @fig:low-who has six crystals, three with a rest and three without.
+Hydrogen chloride goes the other way. Its molecule has a strong plus end and a strong minus end, so the wrong direction costs much. It freezes into a crystal in which the molecules still turn. But here order pays while the turning is still easy. At 98 K the whole crystal falls into order at once [@rao1972], and it keeps no rest [@kozliak2008]. @fig:low-who has six crystals, three with a rest and three without.
 
 ::: figure fig:low-who {fig=p3-05-who-keeps-a-rest width=1}
 Six crystals. Ask two questions about each: does another way of lying look different, and does it cost much energy? A rest stays where the answers are yes and no. Rests from [@kozliak2008; @feistel2006], in J/(mol K).

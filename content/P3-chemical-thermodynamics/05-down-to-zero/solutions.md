@@ -16,6 +16,7 @@ title: Solutions
 2. $C_p$ at 3 K is $0.60/8 = 0.075$ J/(mol K). $S$ at 6 K is $0.60/3 = 0.20$ J/(mol K).
 3. Less than one percent of the number comes from below 13 K. Even a rule that is wrong by a tenth there would move the number by only 0.14 in 167.59.
 4. A substance with a choice left in it, such as ice or a glass, still has entropy near zero.
+5. The 1, the 6 and the 7 are known. The 5 after the point can be wrong by one. The 9 is only printed. The authors keep it so that differences between two lines of the table do not get a rounding error.
 :::
 
 ::: answer chk:low-stairs
@@ -68,8 +69,8 @@ An older sum for sugar has 360. It began at 90 K, and the part below was guessed
 :::
 
 ::: solution exr:low-two-solids
-1. The solid with the full line. Its peak in the cold has more area than the broad hill of the other one.
-2. One square is $20 \times 0.1 = 2$ J/(mol K). Under the full line there are about 23.7 squares, which is 47 J/(mol K). Under the dashed line there are about 15.2, which is 30.
+1. Solid A, the one with the full line. Its peak in the cold has more area than the broad hill of the other one.
+2. One square is $20 \times 0.1 = 2$ J/(mol K). Under the full line (solid A) there are about 23.7 squares, which is 47 J/(mol K). Under the dashed line (solid B) there are about 15.2, which is 30.
 3. The slope of $S$ is $C_p/T$. So the full line climbs fast at the start and then gets flatter. The dashed line starts flat and gets steeper up to 190 K. The two slopes are equal where the curves of the figure cross, near 118 K. The full line is ahead there and stays ahead up to 200 K.
 :::
 

@@ -39,7 +39,7 @@ Chapter 4 of P2 has the count of the ice and four salts as facts. *Thermodynamic
 ## Talk about it
 
 1. The values below 13 K in the table are computed and not measured. The paper says so. Should a table mark such lines in another colour?
-2. One person says that the third law was proved by the ammonia furnace. Another one says that a law cannot be proved by any number of tests. What did the furnace show?
+2. The heats of cold hydrogen and its light gave two entropies. One person says: "So the third law failed for hydrogen." Another one says: "No, the law found out that the solid is not in order." What would have to happen so that both agree that the law is wrong?
 3. "Entropy is disorder." Find an example from this chapter where the word helps, and one where it leads you wrong.
 
 And something to do for two people: each of you invents a crystal with a melting and a boiling, and draws its stairs from 0 K. Exchange the papers, and find all the heats.
