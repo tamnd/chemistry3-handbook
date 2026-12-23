@@ -59,7 +59,7 @@ At pH 5, how much base is in the flask with 25.00 mL of ethanoic acid (0.100 mol
 
 1. $h = 10^{-5}$ mol/L, and $K_\mathrm{w}/h = 10^{-9}$ mol/L. So $\Delta = 1.0 \times 10^{-5}$ mol/L.
 2. $K_\mathrm{a} = 10^{-4.757} = 1.750 \times 10^{-5}$ mol/L. So $\bar{z} = 1.750/(1.000 + 1.750) = 0.6364$.
-3. $$ V = 25.00 \text{ mL} \cdot \frac{0.06364 - 0.00001}{0.10000 + 0.00001} = 15.91 \text{ mL}. $$
+3. $$ V = \qty{25.00}{mL} \cdot \frac{\qty{0.06364}{} - \qty{0.00001}{}}{\qty{0.10000}{} + \qty{0.00001}{}} = \qty{15.91}{mL}. $$
 
 The machine, with more digits, says 15.904 mL. And @fig:abt-ten-lines shows the same three steps as a path from the left to the right.
 :::

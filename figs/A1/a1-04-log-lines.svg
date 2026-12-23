@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure a1-04-log-lines from figs/A1/a1-04-log-lines.py, function lines; fig:spc-log-lines -->
-<metadata id="m3-figure">{"name": "a1-04-log-lines", "source": "figs/A1/a1-04-log-lines.py", "function": "lines", "labels": ["fig:spc-log-lines"], "sha256": "ef4fc000fe7ab4bdec7a8c814a8a5eb1800cd863e71f45365cae672538d75c16", "kind": "graph", "alt": "The logarithm of the concentration, from -12 to 0, against the pH from 0 to 14. The whole citric acid is level at -1.3 on the left and falls more and more steeply to the right. The form with three charges rises with slope 3 on the left and is level on the right. The two middle forms rise, bend and fall. Two straight grey lines of the water cross at pH 7."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-log-lines", "source": "figs/A1/a1-04-log-lines.py", "function": "lines", "labels": ["fig:spc-log-lines"], "sha256": "c1c07aaabad6065afe8b37460f3042ad58792995e5f250384eed469f93f302de", "kind": "graph", "alt": "The logarithm of the concentration, from -12 to 0, against the pH from 0 to 14. The whole citric acid is level at -1.3 on the left and falls more and more steeply to the right. The form with three charges rises with slope 3 on the left and is level on the right. The two middle forms rise, bend and fall. Two straight grey lines of the water cross at pH 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,10 +30,10 @@ Now we can weigh.
 *How many?* The formula $\ce{C20H42}$ allows 366,319 ways to join the atoms.
 
 *What do they weigh?* One milligram of each is
-$$ 366{,}319 \times 1\ \text{mg} = 366{,}319\ \text{mg} = 366\ \text{g}. $$
+$$ \qty{366319}{} \times 1\ \text{mg} = \qty{366319}{}\ \text{mg} = 366\ \text{g}. $$
 
 *How much room?* Such substances are a little lighter than water. With 0.8 g for each cubic centimetre, 366 g take
-$$ \frac{366\ \text{g}}{0.8\ \text{g/cm}^3} \approx 460\ \text{cm}^3. $$
+$$ \frac{366\ \text{g}}{\qty{0.8}{}\ \text{g/cm}^3} \approx 460\ \text{cm}^3. $$
 That is the jam jar. A matchbox is too small, and a bucket would stay nearly empty.
 
 *Now thirty carbons.* The formula $\ce{C30H62}$ allows 4,111,846,763 ways. One milligram of each is $4.11 \times 10^9$ mg. A kilogram has a million milligrams, so this is 4112 kg, more than four tonnes. Now you need the wagon, though it is far from full.

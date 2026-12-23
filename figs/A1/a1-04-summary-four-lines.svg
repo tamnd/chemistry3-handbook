@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="240.54pt" viewBox="0 0 378.1 240.54">
 <!-- figure a1-04-summary-four-lines from figs/A1/a1-04-summary-four-lines.py, function four; fig:spc-summary -->
-<metadata id="m3-figure">{"name": "a1-04-summary-four-lines", "source": "figs/A1/a1-04-summary-four-lines.py", "function": "four", "labels": ["fig:spc-summary"], "sha256": "d755d9b07496233b269fefe2fb02932605e620c0fdbeea1041faea22b29e5189", "kind": "drawing", "alt": "Four fields. 1, forms: four dots with the digits 0 to 3 for the four forms of citric acid. 2, shares: a bar for pH 5 that is cut in 0.5, 35.5, 61.6 and 2.5 percent. 3, two accounts: a bar of sodium and H3O+ as long as the bar of the charge on the acid. 4, one crossing: a falling line that meets zero once, at pH 2.97."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-summary-four-lines", "source": "figs/A1/a1-04-summary-four-lines.py", "function": "four", "labels": ["fig:spc-summary"], "sha256": "ab12788f91baceda28b6d600b66c19d2bc0214d97c271ee28b8bd5f60a56ebd8", "kind": "drawing", "alt": "Four fields. 1, forms: four dots with the digits 0 to 3 for the four forms of citric acid. 2, shares: a bar for pH 5 that is cut in 0.5, 35.5, 61.6 and 2.5 percent. 3, two accounts: a bar of sodium and H3O+ as long as the bar of the charge on the acid. 4, one crossing: a falling line that meets zero once, at pH 2.97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
