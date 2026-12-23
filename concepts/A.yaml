@@ -324,3 +324,233 @@
     vi: thẩm định phương pháp
   home: A1/14-quality/01-fit-for-whom
   prerequisites: [recovery, detection-limit, repeatability]
+
+# A2 Structure Determination by Spectroscopy
+- id: molecular-ion
+  term:
+    en: molecular ion
+    vi: ion phân tử
+  forms:
+    en: [molecular ions]
+  home: A2/02-missing-mass
+  prerequisites: [mass-spectrum, radical]
+- id: base-peak
+  term:
+    en: base peak
+    vi: pic cơ sở
+  forms:
+    en: [base peaks]
+  home: A2/02-missing-mass
+  prerequisites: [mass-spectrum]
+- id: exact-mass
+  term:
+    en: exact mass
+    vi: khối lượng chính xác
+  forms:
+    en: [exact masses]
+  home: A2/02-missing-mass
+  prerequisites: [isotope, molecular-ion]
+- id: mass-resolving-power
+  term:
+    en: resolving power of a mass spectrometer
+    vi: năng suất phân giải khối
+  home: A2/02-missing-mass
+  prerequisites: [exact-mass]
+- id: nitrogen-rule
+  term:
+    en: nitrogen rule
+    vi: quy tắc nitơ
+  home: A2/02-missing-mass
+  prerequisites: [molecular-ion]
+- id: isotope-pattern
+  term:
+    en: isotope pattern
+    vi: cụm pic đồng vị
+  forms:
+    en: [isotope patterns]
+  home: A2/03-twin-peaks
+  prerequisites: [isotope-share, molecular-ion]
+- id: fragment-ion
+  term:
+    en: fragment ion
+    vi: ion mảnh
+  forms:
+    en: [fragment ions]
+  home: A2/04-broken-vase
+  prerequisites: [molecular-ion]
+- id: neutral-loss
+  term:
+    en: neutral loss
+    vi: phần trung hoà bị mất
+  forms:
+    en: [neutral losses]
+  home: A2/04-broken-vase
+  prerequisites: [fragment-ion]
+- id: mclafferty-rearrangement
+  term:
+    en: McLafferty rearrangement
+    vi: chuyển vị McLafferty
+  forms:
+    en: [McLafferty rearrangements]
+  home: A2/04-broken-vase
+  prerequisites: [fragment-ion]
+- id: infrared-spectrum
+  term:
+    en: infrared spectrum
+    vi: phổ hồng ngoại
+  forms:
+    en: [infrared spectra]
+  home: A2/05-singing-bond
+  prerequisites: [photon, dipole-moment]
+- id: wavenumber
+  term:
+    en: wavenumber
+    vi: số sóng
+  forms:
+    en: [wavenumbers]
+  home: A2/05-singing-bond
+  prerequisites: [photon]
+- id: force-constant
+  term:
+    en: force constant
+    vi: hằng số lực
+  forms:
+    en: [force constants]
+  home: A2/05-singing-bond
+  prerequisites: [covalent-bond]
+- id: fingerprint-region
+  term:
+    en: fingerprint region
+    vi: vùng dấu vân tay
+  home: A2/05-singing-bond
+  prerequisites: [infrared-spectrum]
+- id: chromophore
+  term:
+    en: chromophore
+    vi: nhóm mang màu
+  forms:
+    en: [chromophores]
+  home: A2/05-singing-bond
+  prerequisites: [conjugation, absorbance]
+- id: nmr-spectrum
+  term:
+    en: NMR spectrum
+    vi: phổ cộng hưởng từ hạt nhân
+  forms:
+    en: [NMR spectra]
+  home: A2/06-quiet-carbons
+  prerequisites: [photon, isotope]
+- id: chemical-shift
+  term:
+    en: chemical shift
+    vi: độ chuyển dịch hoá học
+  forms:
+    en: [chemical shifts]
+  home: A2/06-quiet-carbons
+  prerequisites: [nmr-spectrum]
+- id: equivalent-nuclei
+  term:
+    en: equivalent nuclei
+    vi: hạt nhân tương đương
+  home: A2/06-quiet-carbons
+  prerequisites: [chemical-shift]
+- id: dept
+  term:
+    en: DEPT
+    vi: DEPT
+  home: A2/06-quiet-carbons
+  prerequisites: [nmr-spectrum]
+- id: nuclear-shielding
+  term:
+    en: shielding of a nucleus
+    vi: sự chắn hạt nhân
+  home: A2/07-shielded-proton
+  prerequisites: [chemical-shift, electronegativity]
+- id: ring-current
+  term:
+    en: ring current
+    vi: dòng vòng
+  forms:
+    en: [ring currents]
+  home: A2/07-shielded-proton
+  prerequisites: [aromaticity, nuclear-shielding]
+- id: spin-spin-coupling
+  term:
+    en: spin-spin coupling
+    vi: tương tác spin-spin
+  home: A2/08-talking-neighbours
+  prerequisites: [chemical-shift]
+- id: coupling-constant
+  term:
+    en: coupling constant
+    vi: hằng số tương tác
+  forms:
+    en: [coupling constants]
+  home: A2/08-talking-neighbours
+  prerequisites: [spin-spin-coupling]
+- id: karplus-curve
+  term:
+    en: Karplus curve
+    vi: đường cong Karplus
+  forms:
+    en: [Karplus curves]
+  home: A2/08-talking-neighbours
+  prerequisites: [coupling-constant, dihedral-angle]
+- id: chemical-exchange
+  term:
+    en: chemical exchange
+    vi: trao đổi hoá học
+  home: A2/09-vanishing-signal
+  prerequisites: [chemical-shift, rate-constant]
+- id: coalescence
+  term:
+    en: coalescence
+    vi: sự nhập vạch
+  home: A2/09-vanishing-signal
+  prerequisites: [chemical-exchange]
+- id: cosy
+  term:
+    en: COSY
+    vi: COSY
+  home: A2/10-map-of-the-crime
+  prerequisites: [spin-spin-coupling]
+- id: hsqc
+  term:
+    en: HSQC
+    vi: HSQC
+  home: A2/10-map-of-the-crime
+  prerequisites: [spin-spin-coupling]
+- id: hmbc
+  term:
+    en: HMBC
+    vi: HMBC
+  home: A2/10-map-of-the-crime
+  prerequisites: [spin-spin-coupling]
+- id: nuclear-overhauser-effect
+  term:
+    en: nuclear Overhauser effect
+    vi: hiệu ứng Overhauser hạt nhân
+  forms:
+    en: [nuclear Overhauser effects]
+  home: A2/11-spice-jar
+  prerequisites: [nmr-spectrum]
+- id: diastereotopic
+  term:
+    en: diastereotopic
+  home: A2/12-two-hands
+  prerequisites: [diastereomers, equivalent-nuclei]
+- id: chiral-derivatising-agent
+  term:
+    en: chiral helper
+  forms:
+    en: [chiral helpers]
+  home: A2/12-two-hands
+  prerequisites: [enantiomers, diastereomers]
+- id: structure-revision
+  term:
+    en: revision of a structure
+    vi: hiệu đính cấu trúc
+  forms:
+    en: [revisions of structures]
+  home: A2/13-wrong-verdicts
+  prerequisites: [nmr-spectrum]
