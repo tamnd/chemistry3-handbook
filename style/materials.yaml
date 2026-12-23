@@ -388,11 +388,21 @@ carrot:
   words: {en: ["carrot", "grated carrot"], vi: ["cà rốt", "cà rốt bào"]}
   kit: kitchen
   limits:
-    undergraduate: {amount: 50 g}
+    undergraduate: {amount: 10 g}
   adult: true
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin; the oil is taken up with paper first, and it does not go into the sink", vi: "thùng rác; thấm hết dầu bằng giấy trước, không đổ vào bồn rửa"}
-  note: "Raw, and never heated. In water, also with sugar or salt, at most 50 g; in oil at most 10 g, never more. An adult grates or cuts it, because a grater and a knife cut the skin. In oil or water it is thrown away on the same day: a raw vegetable under oil can make a poison (botulism) that nobody can see, smell or taste. Nobody tastes it or keeps the oil for the kitchen, and no child under six years is in the room."
+  note: "Raw, and never heated. An adult grates it, because a grater cuts the skin. In oil or water it is thrown away on the same day: a raw vegetable under oil can make a poison (botulism) that nobody can see, smell or taste. Nobody tastes it or keeps the oil for the kitchen, and no child under six years is in the room."
+carrot-in-water:
+  name: {en: "carrot in water", vi: "cà rốt ngâm nước"}
+  words: {en: ["carrot in water", "slices of carrot"], vi: ["cà rốt ngâm nước", "lát cà rốt"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 50 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin on the same day; the water goes into the sink", vi: "bỏ vào thùng rác ngay trong ngày; nước đổ vào bồn rửa"}
+  note: "Raw, in plain water or in water with sugar or salt, and never in oil: for oil the row carrot holds, with its smaller amount. An adult cuts it, because a knife cuts the skin. It is thrown away on the same day. Nobody eats it or drinks the water, and no child under six years is in the room."
 soap:
   name: {en: "bar soap for the hands", vi: "bánh xà phòng rửa tay"}
   words: {en: ["bar soap", "soap flakes", "flakes of soap"], vi: ["bánh xà phòng", "vụn xà phòng"]}
@@ -575,7 +585,7 @@ syringe:
     middle: {amount: 4 pieces}
   buy: {en: "a pharmacy", vi: "nhà thuốc"}
   disposal: {en: "keep it for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. One other case is allowed from the undergraduate level up: a new syringe of at most 20 mL, closed with a new plastic cap that fits it, with at most 5 mL of tap water of up to 50 °C and no air. A finger never closes it, because the pull is then on the skin and warm water can spurt. An adult is there and draws up the water, the piston is pulled slowly and led back by hand and not let go, glasses are on for everybody, and the syringe is never used for a medicine afterwards. Fizzy water never goes into a closed syringe. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
+  note: "Never with a needle. A closed syringe has air in it, and nothing that makes gas. One other case is allowed from the undergraduate level up: a new syringe of at most 20 mL, closed with a new plastic cap that fits it, with at most 5 mL of tap water of up to 50 °C and no air. A finger never closes it, because the pull is then on the skin and warm water can spurt. An adult is there and draws up the water, the piston is pulled slowly and led back by hand and not let go, glasses are on for everybody, and the syringe is never used for a medicine afterwards. The cap is a small part, and a child can choke on it: no child under six years is in the room, and the cap is put away or thrown away after the lab. Fizzy water never goes into a closed syringe. An open barrel with no plunger may collect at most 5 mL of hydrogen over water, as in lab:mol-battery of P1."
 pocket-scale:
   name: {en: "pocket scale", vi: "cân bỏ túi"}
   words: {en: ["pocket scale", "pocket scales"], vi: ["cân bỏ túi"]}
