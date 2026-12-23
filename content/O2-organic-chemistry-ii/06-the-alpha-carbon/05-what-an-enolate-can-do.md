@@ -47,7 +47,7 @@ This is of use when you plan. A centre beside C=O is not safe. If a molecule has
 
 ## Heavy hydrogen moves in {#sec:alp-deuterium}
 
-How do we know that the proton really leaves and comes back? Give the molecule another water. In heavy water, $\ce{D2O}$, each hydrogen atom that comes from outside is a D. In A2 you saw that the H of an OH changes places in a moment, and that the H beside a C=O does so slowly, with an acid or a base (@tbl:exh-who).
+How do we know that the proton leaves and comes back? Give the molecule another water. In heavy water, $\ce{D2O}$, each hydrogen atom that comes from outside is a D. In A2 you saw that the H of an OH changes places in a moment, and that the H beside a C=O does so slowly, with an acid or a base (@tbl:exh-who).
 
 ::: figure fig:alp-deuterium {fig=o2-06-deuterium-in width=1}
 Pentan-3-one in heavy water with a little base. At the start all ten places have H, grey. At the end the four alpha places have D, purple. The six H atoms of the two $\ce{CH3}$ groups have not moved.

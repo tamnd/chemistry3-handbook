@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o2-06-enolate-turn from figs/O2/o2-06-enolate-turn.py, function ion; fig:alp-enolate-turn -->
-<metadata id="m3-figure">{"name": "o2-06-enolate-turn", "source": "figs/O2/o2-06-enolate-turn.py", "function": "ion", "labels": ["fig:alp-enolate-turn"], "sha256": "b102a890b8575eb28070f8969f6965cd17491523ba6d2a91856430b3ce7420bd", "kind": "molecule-3d", "alt": "The flat enolate of ethanal two times, seen from a little above. Left, a pale skin round each heavy atom for the extra charge: large and red at oxygen, small and blue at carbon, middle and red at the alpha carbon. Right, the highest filled cloud: a ball above and one below each atom. The balls at the alpha carbon are the largest, those at oxygen are smaller, and those in the middle are small."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-enolate-turn", "source": "figs/O2/o2-06-enolate-turn.py", "function": "ion", "labels": ["fig:alp-enolate-turn"], "sha256": "b75ae3670ade77f9bb73cc862f6dd6a134e261c759be273c45953b975576b721", "kind": "molecule-3d", "alt": "The flat enolate of ethanal two times, seen from a little above. Left, a pale skin round each heavy atom for the extra charge: large and red at oxygen, small and blue at carbon, middle and red at the alpha carbon. Right, the highest filled cloud: a ball above and one below each atom. The balls at the alpha carbon are the largest, those at oxygen are smaller, and those in the middle are small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,9 +81,9 @@
 </g>
 </g>
 </defs>
-<path fill="#bbcaf3" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 114.92 -83.62 C 114.92 -78.08 110.43 -73.59 104.88 -73.59 C 99.34 -73.59 94.85 -78.08 94.85 -83.62 C 94.85 -89.17 99.34 -93.66 104.88 -93.66 C 110.43 -93.66 114.92 -89.17 114.92 -83.62 Z M 114.92 -83.62 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="#ecb8c4" stroke-width="0.797" stroke="#be123c" stroke-miterlimit="10" d="M 167.96 -91.31 C 167.96 -74.55 154.38 -60.97 137.63 -60.97 C 120.87 -60.97 107.29 -74.55 107.29 -91.31 C 107.29 -108.06 120.87 -121.64 137.63 -121.64 C 154.38 -121.64 167.96 -108.06 167.96 -91.31 Z M 167.96 -91.31 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
-<path fill="#ecb8c4" stroke-width="0.797" stroke="#be123c" stroke-miterlimit="10" d="M 88.07 -91.98 C 88.07 -81.62 79.67 -73.22 69.31 -73.22 C 58.94 -73.22 50.54 -81.62 50.54 -91.98 C 50.54 -102.35 58.94 -110.75 69.31 -110.75 C 79.67 -110.75 88.07 -102.35 88.07 -91.98 Z M 88.07 -91.98 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="#bbcaf3" stroke-width="0.797" stroke="#1d4ed8" stroke-miterlimit="10" d="M 122.15 -83.62 C 122.15 -74.09 114.42 -66.36 104.88 -66.36 C 95.35 -66.36 87.62 -74.09 87.62 -83.62 C 87.62 -93.16 95.35 -100.89 104.88 -100.89 C 114.42 -100.89 122.15 -93.16 122.15 -83.62 Z M 122.15 -83.62 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="#ecb8c4" stroke-width="0.797" stroke="#be123c" stroke-miterlimit="10" d="M 168.12 -91.31 C 168.12 -74.46 154.47 -60.81 137.63 -60.81 C 120.78 -60.81 107.12 -74.46 107.12 -91.31 C 107.12 -108.15 120.78 -121.81 137.63 -121.81 C 154.47 -121.81 168.12 -108.15 168.12 -91.31 Z M 168.12 -91.31 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
+<path fill="#ecb8c4" stroke-width="0.797" stroke="#be123c" stroke-miterlimit="10" d="M 92.27 -91.98 C 92.27 -79.3 81.99 -69.02 69.31 -69.02 C 56.63 -69.02 46.35 -79.3 46.35 -91.98 C 46.35 -104.67 56.63 -114.94 69.31 -114.94 C 81.99 -114.94 92.27 -104.67 92.27 -91.98 Z M 92.27 -91.98 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="#ffffff" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 111.83 -71.29 C 111.83 -67.46 108.72 -64.35 104.88 -64.35 C 101.05 -64.35 97.94 -67.46 97.94 -71.29 C 97.94 -75.13 101.05 -78.24 104.88 -78.24 C 108.72 -78.24 111.83 -75.13 111.83 -71.29 Z M 111.83 -71.29 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="none" stroke-width="1.096" stroke="#1f2328" stroke-miterlimit="10" d="M 104.88 -79.37 L 104.88 -73.99 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
 <path fill="#43474d" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 115.6 -83.62 C 115.6 -77.71 110.8 -72.91 104.88 -72.91 C 98.97 -72.91 94.17 -77.71 94.17 -83.62 C 94.17 -89.54 98.97 -94.34 104.88 -94.34 C 110.8 -94.34 115.6 -89.54 115.6 -83.62 Z M 115.6 -83.62 " transform="matrix(0.995, 0, 0, -0.995, 3.323, 2.548)"/>
@@ -137,11 +137,11 @@
 <use xlink:href="#glyph-1-4" x="189.597" y="85.728"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-0" x="31.548" y="108.976"/>
-<use xlink:href="#glyph-1-1" x="36.456" y="108.976"/>
-<use xlink:href="#glyph-1-2" x="40.606" y="108.976"/>
-<use xlink:href="#glyph-1-5" x="42.569" y="108.976"/>
-<use xlink:href="#glyph-1-1" x="46.718" y="108.976"/>
+<use xlink:href="#glyph-1-0" x="27.316" y="108.976"/>
+<use xlink:href="#glyph-1-1" x="32.224" y="108.976"/>
+<use xlink:href="#glyph-1-2" x="36.374" y="108.976"/>
+<use xlink:href="#glyph-1-5" x="38.337" y="108.976"/>
+<use xlink:href="#glyph-1-1" x="42.487" y="108.976"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-6" x="98.05" y="61.155"/>

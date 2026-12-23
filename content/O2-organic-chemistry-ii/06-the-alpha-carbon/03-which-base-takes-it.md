@@ -62,7 +62,7 @@ The share of enolate at equal amounts, against the difference of the two numbers
 :::
 
 ::: figure fig:alp-chooser {fig=o2-06-enolate-base-chooser width=1 interactive=enolate-base-chooser}
-Choose one of three bases and one of four C−H acids. You see the two numbers, the constant and the share. Before you look, say if the line goes up or down.
+Choose one of three bases and one of four C−H acids. You see the two numbers, their difference and the share. Ethoxide and the amide base are there in the same amount as the acid. For hydroxide the figure uses @eq:alp-in-water with \qty{0.1}{mol/L}. Before you look, say if the proton goes up or down.
 :::
 
 ## Hydroxide in water {#sec:alp-hydroxide}

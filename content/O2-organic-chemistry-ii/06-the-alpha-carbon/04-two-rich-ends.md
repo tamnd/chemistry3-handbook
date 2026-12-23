@@ -58,7 +58,7 @@ Three things speak for carbon.
 
 The first two are reasons for the *rate*, and the third is one for the *end*. If the step does not go back, as with a haloalkane, only the rate decides. The article on enolates names the charge at oxygen and the solvent around it as the two forces that pull in different directions [@wikipediaenolate2026].
 
-So is it a law that carbon wins? No. If nobody holds the oxygen atom, and if the partner has a large plus, a part of the product has its new bond at oxygen. And a partner whose atom binds oxygen very firmly goes there for the most part. Silicon is such an atom [@wikipediaenolate2026]. The rule for this book is: *a partner with a poor carbon atom goes to the alpha carbon, if nothing else is said.*
+So is it a law that carbon wins? No. If nobody holds the oxygen atom, and if the partner has a large plus, a part of the product has its new bond at oxygen. And a partner whose atom binds oxygen strongly goes there for the most part. Silicon is such an atom [@wikipediaenolate2026]. The rule for this book is: *a partner with a poor carbon atom goes to the alpha carbon, if nothing else is said.*
 
 ::: model mod:alp-at-carbon (An enolate reacts at carbon) {lean="none: a rule with exceptions, from general articles"}
 An enolate makes its new bond to a carbon atom, as a rule, with its *alpha carbon*. The minus on oxygen in the better drawing tells where the charge is. It does not tell where the bond will be.

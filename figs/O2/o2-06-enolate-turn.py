@@ -33,14 +33,14 @@ def ion(c):
                     colour = CENTRE if side * SIGN[n] > 0 else OUT
                     more.append((q[2], lambda q=q, r=r, colour=colour: c.circle(at + scale * q[:2], scale * r, n=48, fill=tint(colour, 0.55), color=colour, width=0.8, opacity=0.6)))
             else:
-                q, r = models.view(p, turn, tilt), 1.15 * abs(EXTRA[n]) ** 0.5
+                q, r = models.view(p, turn, tilt), 0.36 + 0.75 * abs(EXTRA[n]) ** 0.5
                 colour = RICH if EXTRA[n] < 0 else POOR
                 more.append((q[2] - 2, lambda q=q, r=r, colour=colour: c.circle(at + scale * q[:2], scale * r, n=48, fill=tint(colour, 0.7), color=colour, width=0.8)))
         models.molecule(c, ION, turn, tilt, scale, at, xyz=FLAT, more=more)
         o, a = (at + scale * models.view(np.array(FLAT[k], float), turn, tilt)[:2] for k in (2, 0))
         if not cloud:
             say(c, o[0] + 1.15, o[1] + 0.35, "−0.79", RICH, "right")
-            say(c, a[0] - 0.7, a[1] - 0.45, "−0.30", RICH, "left")
+            say(c, a[0] - 0.85, a[1] - 0.45, "−0.30", RICH, "left")
             m = at + scale * models.view(np.array(FLAT[1], float), turn, tilt)[:2]
             say(c, m[0], m[1] + 0.95, "+0.09", POOR)
         say(c, x, 0.35, "highest filled cloud" if cloud else "extra charge")
