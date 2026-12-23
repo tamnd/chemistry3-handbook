@@ -25,7 +25,7 @@ Read this box to its end before the first step. No chemical is used here, so the
 - **Never join one end of a battery to its other end** with a wire. The wire and the battery get hot. If something gets warm or smells, take the batteries out of the holder.
 - **The meter stays on volts.** Its plugs are in the sockets for volts, and you never turn it to amperes in this lab. On amperes it is like a bare wire.
 - **Small parts.** Nobody under six is in the room. Count the parts before and after: three LEDs, five resistors, two batteries. When somebody has swallowed one of them, call the emergency number at once.
-- **Afterwards:** take the batteries out of the holder. Keep the parts for the next lab where small children cannot reach them. Old batteries and old LEDs go to the collection for them, and not into the bin.
+- **Afterwards:** take the batteries out of the holder. Keep the parts for the next lab where small children cannot reach them. Throw nothing of this lab into the waste bin: old batteries and old LEDs go to the collection for them.
 - **If something goes wrong:** if an eye still sees spots after some minutes, a doctor must look at it. Write the emergency number of your country here before you start: ______
 
 :::
@@ -45,7 +45,7 @@ Read this box to its end before the first step. No chemical is used here, so the
 3. Tape the LED on the table, so that it points at the white paper.
 4. Put the batteries into the holder. A red spot is on the paper. If it stays dark, take the batteries out and turn the LED round.
 
-::: figure fig:box-lab-led-circuit {fig=q1-02-lab-led-circuit width=0.95}
+::: figure fig:box-lab-led-circuit {fig=q1-02-lab-led-circuit width=0.97}
 Two batteries, one to five resistors in a row, and one LED. The meter touches the two legs of the LED and measures the voltage between them.
 :::
 

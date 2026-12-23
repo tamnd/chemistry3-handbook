@@ -66,7 +66,7 @@ Go on into the wall. There each step adds $0.0656 \times 4.73 = 0.310$ times the
 
 So try 0.28 eV. The curve bends a little more inside, comes to the wall lower and steeper, and cuts through the axis at 0.65 nm. Then it runs away downward: −0.21 at 0.80 nm, and −2.0 at 1.00 nm (@fig:box-shoot-too-low-too-high). It is no state, either.
 
-::: figure fig:box-shoot-too-low-too-high {fig=q1-02-shoot-too-low-too-high width=0.95}
+::: figure fig:box-shoot-too-low-too-high {fig=q1-02-shoot-too-low-too-high width=0.97}
 Three trial energies in the well with walls of 5 eV, computed with the rule of the pencil. Too low, and the curve runs away upward. Too high, and it runs away downward. Between them is one energy whose curve lies down on the axis.
 :::
 

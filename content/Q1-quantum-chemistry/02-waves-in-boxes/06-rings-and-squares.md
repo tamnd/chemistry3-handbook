@@ -27,7 +27,7 @@ Three things are different from the box.
 
 *All other levels come in pairs.* The numbers $+2$ and $-2$ give the same energy, and they are two different states. You can see the pair as a sine and a cosine on the ring. One has its hills where the other has its nodes (@fig:box-ring-levels-in-pairs). Or you can see it as one wave that runs to the left and one that runs to the right, and Chapter 3 says how a wave runs.
 
-::: figure fig:box-ring-levels-in-pairs {fig=q1-02-ring-levels-in-pairs width=0.95}
+::: figure fig:box-ring-levels-in-pairs {fig=q1-02-ring-levels-in-pairs width=0.97}
 Levels of a chain and of a ring of the same length, 0.834 nm. On the ring there is one level at zero, and then they come two and two. Six electrons fill the ring up to $j = \pm1$.
 :::
 
@@ -37,9 +37,9 @@ A wave on a ring. On the web page you change its length until the end meets the 
 
 ::: example ex:box-ring-of-six (Six electrons on a ring)
 Benzene has six carbon atoms in a ring, with bonds of 139 pm, and each atom gives one electron to the ring. The way around is $6 \times 0.139 = 0.834$ nm. The unit of energy is
-$$ \frac{4 \times \qty{0.376}{eV.nm^2}}{(\qty{0.834}{nm})^2} = \qty{2.16}{eV}. $$
+$$ \frac{4 \times \qty{0.376}{eV.nm^2}}{(\qty{0.834}{nm})^2} = \qty{2.162}{eV}. $$
 Two electrons go to $j = 0$, and four to $j = \pm 1$. The smallest jump goes from 1 to 2:
-$$ (2^2 - 1^2) \times \qty{2.16}{eV} = \qty{6.48}{eV}. $$
+$$ (2^2 - 1^2) \times \qty{2.162}{eV} = \qty{6.49}{eV}. $$
 This is light of 191 nm, far in the ultraviolet. So the model says that benzene has no colour, and that is right. Six electrons on a *chain* of the same length took violet light at 328 nm. Closing the ring nearly doubles the jump.
 :::
 

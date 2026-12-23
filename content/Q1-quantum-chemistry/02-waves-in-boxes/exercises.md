@@ -155,6 +155,6 @@ Take an invented substance. In a large crystal the step is 1.70 eV. The electron
 - *(d)* A maker wants green light of 530 nm, and it may be wrong by 10 nm. How exactly must the size be right?
 :::
 
-::: figure fig:box-problem-quantum-dots {fig=q1-02-problem-quantum-dots width=0.95}
+::: figure fig:box-problem-quantum-dots {fig=q1-02-problem-quantum-dots width=0.97}
 For @exr:box-dot-of-a-crystal. Crystals of one invented substance with four sizes, and the light that comes out of them. Computed.
 :::

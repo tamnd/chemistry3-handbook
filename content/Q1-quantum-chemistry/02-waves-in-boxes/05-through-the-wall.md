@@ -32,7 +32,7 @@ There is a square root in $\kappa$. A wall that is four times as high above the 
 
 Now let the wall end. At its far side the floor is low again, and $E$ is above $V$. The function arrives there with a small height that is not zero. The equation takes it from there: the curve bends toward the axis again, and it is a wave (@fig:box-thicker-wall). So there is a chance to find the electron behind the wall, where a ball with the same energy never comes. This is **tunnelling**.
 
-::: figure fig:box-thicker-wall {fig=q1-02-thicker-wall width=0.95 interactive=thicker-wall}
+::: figure fig:box-thicker-wall {fig=q1-02-thicker-wall width=0.97 interactive=thicker-wall}
 An electron with 1 eV comes from the left to a wall of 5 eV. Behind the wall the wave is lower and has the same length as before. On the web page you make the wall thicker. Computed.
 :::
 
@@ -59,7 +59,7 @@ Take two wells of 0.5 nm with walls of 5 eV. One such well has its lowest level 
 | 0.2 | 0.766 | 0.859 |
 | 0.1 | 0.666 | 0.931 |
 
-::: figure fig:box-two-wells-share {fig=q1-02-two-wells-share width=0.95}
+::: figure fig:box-two-wells-share {fig=q1-02-two-wells-share width=0.97}
 Two wells of 0.5 nm with a wall of 0.2 nm between them. In the lower state the function goes across without a node, and in the higher state it has a node in the middle. The thin line is the level of one well. Computed.
 :::
 
@@ -73,13 +73,13 @@ Do you see what this is? Two wells that share an electron, one level down and on
 
 In P1 you saw atoms of graphite as bright spots (@fig:ato-graphite). The finger was a needle that did not touch. Between the needle and the surface is a gap, and for an electron this gap is a wall (@fig:box-needle-over-metal).
 
-::: figure fig:box-needle-over-metal {fig=q1-02-needle-over-metal width=0.95}
+::: figure fig:box-needle-over-metal {fig=q1-02-needle-over-metal width=0.97}
 The needle of a scanning tunnelling microscope over a row of atoms. The tails of the clouds overlap in the gap, and a small voltage makes the electrons go one way.
 :::
 
 ::: example ex:box-needle (How sharp is the finger?)
 To leave a metal an electron needs some 4 to 5 eV. Take 4.5 eV for the height of the wall above its energy. Then, with @eq:box-decay,
-$$ \kappa = \sqrt{\qty{26.25}{eV^{-1}.nm^{-2}} \times \qty{4.5}{eV}} = \qty{10.87}{nm^{-1}}, \qquad \frac1\kappa = 92\ \mathrm{pm}. $$
+$$ \kappa = \sqrt{\qty{26.25}{1/(eV.nm^2)} \times \qty{4.5}{eV}} = \qty{10.87}{nm^{-1}}, \qquad \frac1\kappa = 92\ \mathrm{pm}. $$
 The needle goes up by 0.1 nm. The current goes with the square of the function, so it falls to
 $$ \mathrm{e}^{-2 \times 10.87 \times 0.1} = \qty{0.114}{} $$
 of what it was. The step of one atomic layer of a metal is about 0.2 nm high. On it the current changes by a factor of 77.
