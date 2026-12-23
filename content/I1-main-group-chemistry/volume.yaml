@@ -5,7 +5,7 @@ description: >-
 slug: main-group-chemistry
 level: undergraduate
 year: 2
-budget: 440
+budget: 751                      # chapters 640, solutions 62, front matter 24, back matter with the index 25, all counted in the draft of the whole volume (plan, Section 2.3)
 prerequisites: [P2]
 math3: []
 phys3: []

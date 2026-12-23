@@ -10,6 +10,7 @@ open: true
 note: For S13, Chapters 8 to 11, the volume of a mole of 43 elements, which gives the density, and their melting and boiling points. The values are in data/S13/element-cards. For S14, Chapter 2, the melting points of six salts, in data/S14/eight-salts.
 uses:
   I1/01: Melting points and densities of the metals of group 13.
+  I1/13: "Melting points of the metals from barium to bismuth."
   P3/02: "The heat capacity of quartz, 44.59 J/(mol K) at 298.15 K, which is 0.742 J/(g K)."
   P3/05: "The entropy of diamond, of white tin and of the two crystals of sulfur at 25 °C."
   P3/09: The volume of a mole of graphite, of diamond and of the two crystals of sulfur, and their Gibbs energies and entropies, in data/P3/sulfur-1995.
@@ -20,3 +21,4 @@ uses:
   S14/10: The heat capacities of quartz and iron at 298.15 K.
   S14/11: "The heat of formation of quartz, 910.7 kJ/mol, and the melting points of quartz, silicon, sulfur, iodine and rock salt."
   S14/12: The melting points of four salts and of nitrogen.
+  S15/03: "The volume of a mole of water, salt, baking soda (nahcolite), calcite, sulfur, iron, copper, aluminium and gold, from Table 1."

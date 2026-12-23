@@ -1,0 +1,15 @@
+key: karplus1959
+type: article
+authors:
+  - "Martin Karplus"
+title: "Contact Electron-Spin Coupling of Nuclear Magnetic Moments"
+journal: "The Journal of Chemical Physics"
+volume: "30"
+number: "1"
+year: 1959
+pages: "11-15"
+doi: "10.1063/1.1729860"
+open: false
+note: "Only the abstract was read."
+uses:
+  A2/08: "Steps between hydrogens computed with a small number of electrons, and trans larger than cis at a double bond. The abstract only."

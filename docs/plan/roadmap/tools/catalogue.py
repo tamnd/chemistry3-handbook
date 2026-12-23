@@ -56,8 +56,8 @@ F15|Chemical Safety, Hazards and Security|graduate||380|F2,O2,P4|||4,47,50,59
 F16|Research in Chemistry Education|research||340|F13,F14|P2|F17|20
 P1|General Chemistry: The Structure of Matter|undergraduate|1|808|S18|||65,78
 P2|General Chemistry: Reactions and Energy|undergraduate|1|853|P1|N1||65,68,69
-P3|Chemical Thermodynamics|undergraduate|2|460|P2,F1|N2|T1|68,69
-P4|Chemical Kinetics|undergraduate|2|724|P2,F1|N4||67
+P3|Chemical Thermodynamics|undergraduate|2|772|P2,F1|N2|T1|68,69
+P4|Chemical Kinetics|undergraduate|2|751|P2,F1|N4||67
 P5|Molecular Spectroscopy|undergraduate|3|440|Q1,F7||E3|73
 P6|Statistical Thermodynamics|undergraduate|3|420|P3,Q1|P1|T2|69
 P7|Electrochemistry|undergraduate|3|420|P3,P4||E1|72
@@ -96,7 +96,7 @@ Q13|Relativistic Quantum Chemistry|research||380|Q4||R1|65,70
 Q14|Accurate Thermochemistry and New Functionals|research||380|Q4|||69,65
 Q15|Multiscale Modelling and Enzyme Simulation|research||400|Q4,Q5,B1|||65,7
 Q16|Nuclear Quantum Effects|research||360|Q6|||67,65
-A1|Quantitative Analysis|undergraduate|2|440|P2,F2,F3|||79
+A1|Quantitative Analysis|undergraduate|2|734|P2,F2,F3|||79
 A2|Structure Determination by Spectroscopy|undergraduate|2|440|O1|||73,80
 A3|Instrumental Analysis|undergraduate|3|460|A1,A2||E1|79,80,73
 A4|Separation Science|graduate||440|A3,P3|N9||80,66,64
@@ -114,7 +114,7 @@ A15|Lab on a Chip, Wearables and Diagnostics|research||380|A7,B1|||9,80
 A16|Chemical Imaging|research||380|A5,A9|||73,9
 A17|Nontarget Analysis and the Exposome|research||380|A10|||4,80,59
 A18|Chemistry at Synchrotrons and X-ray Lasers|research||400|A6,A8||E5|73,75,79
-I1|Main Group Chemistry|undergraduate|2|440|P2|||78
+I1|Main Group Chemistry|undergraduate|2|751|P2|||78
 I2|Coordination Chemistry|undergraduate|3|440|I1,F7|||78
 I3|Organometallic Chemistry|undergraduate|4|440|I2,O2|||29
 I4|Bioinorganic Chemistry|graduate||450|I2,B1|||78,6
@@ -354,12 +354,15 @@ PAGES_FROM_DRAFTS = {
  "F2": "counted in the draft of the whole volume: 14 chapters 638, front matter 20, back matter with the index 28, solutions 72 (docs/plan/volumes/F2.md, section 2.3).",
  "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
+ "I1": "counted in the draft of the whole volume: 14 chapters 640, front matter 24, back matter with the index 25, solutions 62 (docs/plan/volumes/I1.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
- "P4": "from the drafts of four chapters with 44 pages each: 15 chapters 628, solutions 64 from their words; front and back matter 30 and index 2 from the plan (docs/plan/volumes/P4.md, section 2.3).",
+ "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
+ "P4": "counted in the draft of the whole volume: 15 chapters 652, front matter 18, back matter with the index 23, solutions 58 (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
+ "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "S14": "12 chapters counted from their sections, at 4 pages for each section and 18 for the rest of a chapter, as the written chapters of S13 have it. No draft of S14 exists yet: Chapters 1 and 4 are built first and set the number again (docs/plan/volumes/S14.md, section 2.4).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections

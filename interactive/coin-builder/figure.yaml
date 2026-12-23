@@ -1,0 +1,49 @@
+# A2, chapter 8. A group with n equal neighbours has n + 1 lines with the heights of row n of Pascal (thm:cpl-n-plus-one). The step is 7 Hz, and each line is 1 Hz wide.
+# The area stays the same, so the lines get lower. "outer" is the height of an outer line as a share of the tallest one.
+# The still picture is figs/A2/a2-08-coin-builder.py.
+inputs:
+  - key: neighbours
+    label: {en: "Equal neighbours", vi: "Số hàng xóm giống nhau"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: lines
+    label: {en: "Lines", vi: "Số vạch"}
+    unit: ""
+    digits: 0
+  - key: width
+    label: {en: "From the first line to the last", vi: "Từ vạch đầu tới vạch cuối"}
+    unit: "Hz"
+    digits: 0
+  - key: outer
+    label: {en: "Outer line, of the tallest", vi: "Vạch ngoài so với vạch cao nhất"}
+    unit: "%"
+    digits: 0
+say:
+  silent:
+    en: "Nobody lives next door. One line. Add a neighbour."
+    vi: "Không có ai ở bên cạnh. Chỉ có một vạch. Hãy thêm một hàng xóm."
+  clear:
+    en: "Each neighbour splits all lines into two, and lines that meet add up. You can count them all."
+    vi: "Mỗi hàng xóm tách mọi vạch thành hai, và các vạch trùng nhau thì cộng lại. Bạn đếm được hết."
+  low:
+    en: "The outer lines are low now. In a weak spectrum you would miss them."
+    vi: "Các vạch ngoài bây giờ đã thấp. Trong một phổ yếu, bạn sẽ bỏ sót chúng."
+  lost:
+    en: "Seven lines, and the outer two have one twentieth of the middle one. Who counts fast finds five."
+    vi: "Bảy vạch, và hai vạch ngoài cùng chỉ bằng một phần hai mươi vạch giữa. Ai đếm vội thì chỉ thấy năm."
+checks:
+  - in: {neighbours: 0}
+    out: {lines: 1, width: 0, outer: 100, say: silent}
+  - in: {neighbours: 2}
+    out: {lines: 3, width: 14, outer: 50, say: clear}
+  - in: {neighbours: 3}
+    out: {lines: 4, width: 21, outer: 33.3333333333, say: clear}
+  - in: {neighbours: 4}
+    out: {lines: 5, width: 28, outer: 16.6666666667, say: low}
+  - in: {neighbours: 5}
+    out: {lines: 6, width: 35, outer: 10, say: low}
+  - in: {neighbours: 6}
+    out: {lines: 7, width: 42, outer: 5, say: lost}
