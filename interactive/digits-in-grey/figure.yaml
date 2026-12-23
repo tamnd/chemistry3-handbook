@@ -10,7 +10,7 @@ inputs:
     start: 4
 readout:
   - key: u
-    label: {en: "Standard uncertainty of the mean", vi: "Độ không đảm bảo chuẩn của trung bình"}
+    label: {en: "Standard uncertainty of the mean", vi: "Độ không đảm bảo đo chuẩn của trung bình"}
     unit: "g"
     digits: 5
   - key: third
