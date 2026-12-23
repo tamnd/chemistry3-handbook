@@ -15,4 +15,4 @@ def list_slider(c):
         g.line(lambda t, p=p: t * p / 100, ink, 2.0, n=2, dash=dash)
         c.text((10.35, g.y(p) - (0.12 if p == 90 else -0.12 if p == 99 else 0)), STRUT + rf"program says {p}\,\%", pos="right", gap=0, color=ink)
         c.circle(g.p(80, 0.8 * p), 0.1, color=ink, fill="white", width=1.8)
-        c.text((g.x(80) + (0.2 if p == 60 else -0.2), g.y(0.8 * p) + (-0.28 if p == 60 else 0.22)), num(0.8 * p, 0), pos="right" if p == 60 else "left", gap=0, color=ink)
+        c.text((g.x(80) + (0.2 if p < 99 else -0.2), g.y(0.8 * p) + (-0.28 if p < 99 else 0.22)), num(0.8 * p, 0), pos="right" if p < 99 else "left", gap=0, color=ink)

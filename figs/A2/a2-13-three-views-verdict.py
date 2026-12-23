@@ -21,7 +21,11 @@ def three_views_verdict(c):
         mol = molecules.structure(f"structures/{name}.yaml")
         xy = np.asarray(mol.xy, float)
         mid = (xy.min(axis=0) + xy.max(axis=0)) / 2
-        molecules.skeletal(c, mol, at=tuple(np.array([7.1, y]) + 0.95 * (xy[0] - mid)), bond=0.95)
+        molecules.skeletal(c, mol, at=tuple(np.array([7.1, y]) + 0.8 * (xy[0] - mid)), bond=0.8)
+        put = np.array([7.1, y]) + 0.8 * (xy - mid)
+        for k in (1, 2):                            # two methyl groups make eight carbon atoms
+            out = put[k] - np.array([7.1, y])
+            c.segment(put[k], put[k] + 0.55 * out / np.linalg.norm(out), color="ink", width=1.1)
         c.text((5.15, y), STRUT + r"\textbf{" + word + "}", color=ink)
     for x, v, ink, word in ((10.3, 1.2375, A, "A"), (12.15, 2.725, B, "B")):
         c.polygon([(x - 0.45, 2.0), (x + 0.45, 2.0), (x + 0.45, 2.0 + 1.2 * v), (x - 0.45, 2.0 + 1.2 * v)], color=ink, width=0.8, fill=tint(ink, 0.6))

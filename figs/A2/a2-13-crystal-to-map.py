@@ -23,7 +23,7 @@ def crystal_to_map(c):
     x, rng = at[1], np.random.default_rng(5)
     for i in range(-3, 4):
         for j in range(-3, 4):
-            if (i, j) != (0, 0) and abs(i) + abs(j) < 6:
+            if (i, j) != (0, 0) and abs(0.36 * i + 0.09 * j) < 1.2:
                 c.circle((x + 0.36 * i + 0.09 * j, 2.55 + 0.36 * j), 0.02 + 0.085 * rng.random(), color=None, fill=INK)
     c.circle((x, 2.55), 0.14, color=GREY, width=0.8, fill="white")
     flat = [(-0.75, -0.45), (0.0, -0.05), (0.72, -0.5), (0.05, 0.62), (-0.62, 0.5), (0.8, 0.45)]

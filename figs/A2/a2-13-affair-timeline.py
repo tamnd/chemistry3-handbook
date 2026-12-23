@@ -15,7 +15,7 @@ def affair_timeline(c):
     for y in range(2002, 2014):
         c.segment((x(y), 4.0), (x(y), 4.2), color="ink", width=0.9)
     for y in (2002, 2004, 2006, 2008, 2010, 2012):
-        c.text((x(y), 3.72), STRUT + str(y), size="footnotesize")
+        c.text((x(y), 4.5 if y == 2010 else 3.72), STRUT + str(y), size="footnotesize")
     c.text((0.05, 8.05), STRUT + "for the old structure", pos="right", gap=0, color=B)
     c.text((0.05, 0.3), STRUT + "for the new structure", pos="right", gap=0, color=A)
     up = ((2002.7, 1.65, 6.4, 2.9, ["2002", "the old structure", "is printed"]), (2006.12, 5.4, 6.4, 3.5, ["February 2006", "a synthesis of it", "is reported"]),

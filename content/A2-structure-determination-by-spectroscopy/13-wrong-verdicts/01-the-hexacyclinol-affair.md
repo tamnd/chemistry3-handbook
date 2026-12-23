@@ -19,7 +19,7 @@ Can a molecule be made in a flask and still not exist? Let us put the papers on 
 **14 November 2012.** The paper of February 2006 is withdrawn [@laclairretraction2012]. The notice gives this reason: "lack of sufficient Supporting Information". Procedures, data and copies of spectra were missing, and this "prevents validation of the synthetic claims". The author acknowledges this shortcoming in the notice.
 
 ::: figure fig:wrg-timeline {fig=a2-13-affair-timeline width=1}
-The affair on one line. Above the line are the papers that speak for the old structure, below it those that speak for the new one. How many months lie between the first doubt and the synthesis of the new structure? Drawn from the papers cited in the text.
+The affair on one line. Above the line are the two papers for the old structure and the notice about one of them, below it the papers for the new one. How many months lie between the first doubt and the synthesis of the new structure? Drawn from the papers cited in the text.
 :::
 
 Look at the dates in @fig:wrg-timeline. The doubt came in June 2006, and the synthesis of the new structure in August. The notice of 2012 came six years after both. A withdrawn paper stays in the libraries, and people cite it. So before you trust a printed structure, look for a notice beside it.

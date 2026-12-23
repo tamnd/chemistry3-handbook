@@ -17,5 +17,5 @@ def same_pieces_other_joints(c):
         a = card(c, 3.4, y, 4.6, 0.68, words, line=0.4)
         b = card(c, 10.05, y, 4.6, 0.68, words, line=0.4)
         thread(c, a, b, colour=GREY, ends=((5.7, y), (7.75, y)), sag=0.06)
-    card(c, 3.4, 1.0, 4.6, 1.3, ["a bridge of two", "oxygen atoms, C-O-O-C"], colour=B, strong=True)
-    card(c, 10.05, 1.0, 4.6, 1.3, ["1 more epoxide", "and 1 ether, C-O-C"], colour=A, strong=True)
+    card(c, 3.4, 0.95, 4.6, 1.15, ["a bridge of two", "oxygen atoms, C-O-O-C"], line=0.45, colour=B, strong=True)
+    card(c, 10.05, 0.95, 4.6, 1.15, ["1 more epoxide", "and 1 ether, C-O-C"], line=0.45, colour=A, strong=True)

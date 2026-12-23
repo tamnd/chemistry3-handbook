@@ -11,7 +11,7 @@ from _a2_13 import A, FULL, cells, figure, page
 def five_tests(c):
     page(c, FULL, 2.7)
     cells(c, 0.05, 6.8, (0.75, 3.9, 4.35, 4.35), (0.65,) + (1.2,) * 5, [
-        ["", "test", "what you ask", "the case it would have caught"],
+        ["", "test", "what you ask", "what it would catch"],
         ["1", ["a suspect", "outside the list"], ["Which two structures", "are missing here?"], ["hexacyclinol: the structure", "of today was on no list"]],
         ["2", ["a line that", "nothing explains"], ["Which atom", "makes you?"], ["aquatolide: two neighbours", "without a coupling"]],
         ["3", ["a forecast", "of a new experiment"], ["What must I see,", "and what would a rival give?"], ["hexacyclinol: 23 lines,", "computed in 2006"]],

@@ -11,10 +11,10 @@ def oxygen_atoms(c):
     page(c, FULL, 2.6)
     here = {k: p for k, (p, _) in atoms().items()}
     mean = np.mean(list(here.values()), axis=0)
-    turn, s = rotation(160, 60, -50), 0.94
+    turn, s = rotation(160, 60, -50), 0.88
     flat = {k: turn @ (p - mean) for k, p in here.items()}
     lo, hi = np.min([p[:2] for p in flat.values()], axis=0), np.max([p[:2] for p in flat.values()], axis=0)
-    put = {k: np.array([4.95, 3.2]) + s * (p[:2] - (lo + hi) / 2) for k, p in flat.items()}
+    put = {k: np.array([4.7, 3.2]) + s * (p[:2] - (lo + hi) / 2) for k, p in flat.items()}
     wire(c, put, sorted(bonds(atoms()), key=lambda e: flat[e[0]][2] + flat[e[1]][2]))
     a, b = put["O28"], put["O29"]
     c.segment(a, b, color=WRONG, width=1.5, dash="dashed")
@@ -26,8 +26,8 @@ def oxygen_atoms(c):
     m, d = (a + b) / 2, (b - a) / np.linalg.norm(b - a)
     n = np.array([-d[1], d[0]]) if m @ np.array([-d[1], d[0]]) > np.array([4.95, 3.2]) @ np.array([-d[1], d[0]]) else np.array([d[1], -d[0]])
     c.text(m + 0.15 * n, STRUT + r"3.26\,\AA", pos=math.degrees(math.atan2(n[1], n[0])), gap=2, color=WRONG)
-    c.segment((10.15, 0.3), (10.15, 6.2), color=GREY, width=0.6, dash="dotted")
-    p, q = np.array([11.75 - 0.726 * s, 3.4]), np.array([11.75 + 0.726 * s, 3.4])
+    c.segment((10.55, 0.3), (10.55, 6.2), color=GREY, width=0.6, dash="dotted")
+    p, q = np.array([12.0 - 0.726 * s, 3.4]), np.array([12.0 + 0.726 * s, 3.4])
     up = 1.44 * s
     ends = (p + up * np.array([-0.31, 0.95]), q + up * np.array([0.31, -0.95]))
     for u, v in ((ends[0], p), (p, q), (q, ends[1])):
@@ -36,5 +36,5 @@ def oxygen_atoms(c):
         plate(c, v, STRUT + "O", colour=ink, r=0.2)
     for v in ends:
         plate(c, v, STRUT + "C", r=0.2)
-    c.text((11.75, 3.75), STRUT + r"1.45\,\AA", size="footnotesize")
-    c.text((11.75, 0.55), STRUT + "a peroxide bridge")
+    c.text((12.0, 3.75), STRUT + r"1.45\,\AA", size="footnotesize")
+    c.text((12.0, 0.55), STRUT + "a peroxide bridge")

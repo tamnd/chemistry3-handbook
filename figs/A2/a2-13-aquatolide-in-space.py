@@ -9,7 +9,7 @@ from _a2_13 import FULL, SPACE, SPACE_BONDS, STRUT, elements, figure, page, spac
             "away from each other, one to the left and one to the right. Below hangs a ring of seven.")
 def aquatolide_in_space(c):
     page(c, FULL, 2.9)
-    space(c, SPACE, SPACE_BONDS, 10, 30, 0.88, (6.0, 4.0))
+    space(c, SPACE, SPACE_BONDS, 10, 30, 0.84, (6.0, 4.12))
     c.circle((10.6, 4.2), 0.16, color="ink", width=0.7, fill=elements.colour("C"))
     c.text((10.95, 4.2), STRUT + "carbon", pos="right", gap=0)
     elements.atom(c, (10.6, 3.55), "O", 0.16, "none")
