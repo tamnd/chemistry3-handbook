@@ -56,12 +56,12 @@ checks:
   - in: {step: 1, ion: 0}
     out: {paid: 366.0, back: 0, sum: 366.0, say: first}
   - in: {step: 2, ion: 1}
-    out: {paid: 829.46, back: 0, sum: 829.46, say: second}
+    out: {paid: 829.460, back: 0, sum: 829.460, say: second}
   - in: {step: 3, ion: 0}
-    out: {paid: 829.46, back: 366.0, sum: 463.46, say: third}
+    out: {paid: 829.460, back: 366.0, sum: 463.460, say: third}
   - in: {step: 4, ion: 1}
-    out: {paid: 829.46, back: 829.46, sum: 0.0, say: zero}
+    out: {paid: 829.460, back: 829.460, sum: 0.000, say: zero}
   - in: {step: 5, ion: 0}
-    out: {paid: 829.46, back: 851.74, sum: -22.28, say: acid}
+    out: {paid: 829.460, back: 851.740, sum: -22.280, say: acid}
   - in: {step: 5, ion: 1}
-    out: {paid: 829.46, back: 857.6, sum: -28.14, say: ion}
+    out: {paid: 829.460, back: 857.597, sum: -28.137, say: ion}

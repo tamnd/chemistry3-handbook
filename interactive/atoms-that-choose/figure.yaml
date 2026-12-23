@@ -49,20 +49,20 @@ say:
 # From a second program (Python), written another way.
 checks:
   - in: {element: 1, change: 0}
-    out: {pairs: 1890.82, cage: 949.58, gap: 941.23, say: nitrogen}
+    out: {pairs: 1890.816, cage: 949.584, gap: 941.232, say: nitrogen}
   - in: {element: 2, change: 0}
-    out: {pairs: 969.85, cage: 1199.64, gap: 229.79, say: phosphorus}
+    out: {pairs: 969.852, cage: 1199.634, gap: 229.782, say: phosphorus}
   - in: {element: 3, change: 0}
-    out: {pairs: 765.67, cage: 1066.08, gap: 300.41, say: arsenic}
+    out: {pairs: 765.672, cage: 1066.086, gap: 300.414, say: arsenic}
   - in: {element: 1, change: 150}
-    out: {pairs: 1890.82, cage: 1849.58, gap: 41.23, say: same}
+    out: {pairs: 1890.816, cage: 1849.584, gap: 41.232, say: same}
   - in: {element: 1, change: 160}
-    out: {pairs: 1890.82, cage: 1909.58, gap: 18.77, say: cage}
+    out: {pairs: 1890.816, cage: 1909.584, gap: 18.768, say: cage}
   - in: {element: 2, change: -30}
-    out: {pairs: 969.85, cage: 1019.64, gap: 49.79, say: same}
+    out: {pairs: 969.852, cage: 1019.634, gap: 49.782, say: same}
   - in: {element: 2, change: -40}
-    out: {pairs: 969.85, cage: 959.64, gap: 10.21, say: pairs}
+    out: {pairs: 969.852, cage: 959.634, gap: 10.218, say: pairs}
   - in: {element: 3, change: -50}
-    out: {pairs: 765.67, cage: 766.08, gap: 0.41, say: same}
+    out: {pairs: 765.672, cage: 766.086, gap: 0.414, say: same}
   - in: {element: 3, change: -60}
-    out: {pairs: 765.67, cage: 706.08, gap: 59.59, say: pairs}
+    out: {pairs: 765.672, cage: 706.086, gap: 59.586, say: pairs}

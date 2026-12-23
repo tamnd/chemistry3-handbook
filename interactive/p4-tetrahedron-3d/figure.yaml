@@ -50,14 +50,14 @@ say:
 # From a second program (Python), written another way.
 checks:
   - in: {show: 0, turn: 20, tilt: 15}
-    out: {edge: 219.9, angle: 60, page: 65.55, say: bonds}
+    out: {edge: 219.9, angle: 60, page: 65.55004848039, say: bonds}
   - in: {show: 1, turn: 20, tilt: 15}
-    out: {edge: 219.9, angle: 60, page: 65.55, say: face}
+    out: {edge: 219.9, angle: 60, page: 65.55004848039, say: face}
   - in: {show: 1, turn: 60, tilt: 20}
-    out: {edge: 219.9, angle: 60, page: 60.0, say: flat}
+    out: {edge: 219.9, angle: 60, page: 59.99894340684, say: flat}
   - in: {show: 1, turn: -120, tilt: -20}
-    out: {edge: 219.9, angle: 60, page: 60.0, say: flat}
+    out: {edge: 219.9, angle: 60, page: 59.99894340684, say: flat}
   - in: {show: 1, turn: -75, tilt: 40}
-    out: {edge: 219.9, angle: 60, page: 93.5, say: face}
+    out: {edge: 219.9, angle: 60, page: 93.4988165155, say: face}
   - in: {show: 2, turn: 0, tilt: 90}
     out: {edge: 219.9, angle: 60, page: 30.0, say: pairs}
