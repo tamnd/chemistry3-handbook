@@ -1,0 +1,11 @@
+key: wikipediaviscosities2026
+type: web
+title: "List of viscosities"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/List_of_viscosities
+accessed: 2026-12-23
+open: true
+note: "Viscosities of common liquids near 25 °C. The tables that the page cites were not opened."
+uses:
+  P4/12: "The viscosities of five liquids at 25 °C."
