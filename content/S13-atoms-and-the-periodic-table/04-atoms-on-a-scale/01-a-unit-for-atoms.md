@@ -25,7 +25,7 @@ One helium atom is far too light. Three helium atoms and one carbon atom stand n
 Now cut the mass of the carbon atom into twelve equal parts. One part is the unit.
 
 ::: definition def:iso-atomic-mass-unit (The atomic mass unit) {lean="none: an agreement on a unit"}
-One *atomic mass unit*, written 1 u, is one twelfth of the mass of one atom of carbon-12.
+One *[atomic mass unit]{.idx}*, written 1 u, is one twelfth of the mass of one atom of carbon-12.
 :::
 
 In this unit an atom of carbon-12 has the mass 12 u, exactly. This is no measurement. It is an agreement, like the length of a metre. All other masses are measured against it.
@@ -57,7 +57,7 @@ First write the mass of one atom in grams:
 $$ 63.546 \times 1.6605 \times 10^{-24}\ \text{g} = 1.055 \times 10^{-22}\ \text{g}. $$
 Then see how often it fits into 5 g:
 $$ \frac{\qty{5}{g}}{1.055 \times 10^{-22}\ \text{g}} = 4.7 \times 10^{22}. $$
-That is 47 thousand million million million atoms. Suppose that you count one atom each second and never sleep. You need 1.5 thousand million million years. The whole universe is a hundred thousand times younger.
+That is 47 thousand billion billion atoms. A billion is a thousand millions. Suppose that you count one atom each second and never sleep. You need 1.5 million billion years. The whole universe is a hundred thousand times younger.
 :::
 
 @fig:iso-coin-count shows the same way as a picture. Go along it from left to right when you do such a problem.

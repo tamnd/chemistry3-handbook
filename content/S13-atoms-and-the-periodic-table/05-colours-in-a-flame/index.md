@@ -44,4 +44,4 @@ Many streets had lamps with a strong yellow light, and some still have them. The
 - B: a broad yellow band.
 - C: one thin yellow line.
 
-Write down your letter and one reason. Section 5.2 has a photograph of the answer.
+Write down your letter and one reason. @sec:light-on-a-ruler has a photograph of the answer.

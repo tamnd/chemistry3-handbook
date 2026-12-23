@@ -1,4 +1,4 @@
-"""S13, Chapter 3, fig:zed-names-for-a-number. Three atomic numbers and their names in four languages."""
+"""S13, Chapter 3, fig:zed-names-for-a-number. Three proton numbers and their names in four languages."""
 
 from _s13 import PROTON, page
 

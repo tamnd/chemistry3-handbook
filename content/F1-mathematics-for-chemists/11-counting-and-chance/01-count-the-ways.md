@@ -50,7 +50,7 @@ Think of how the molecules are made. The four bromine atoms come one after the o
 
 The two isotopes are not exactly half and half. Then a molecule meets unequal streams at each fork, and we need a word for the share of a stream.
 
-::: definition def:cha-chance (Chance, independent)
+::: definition def:cha-chance (Chance, independent) {lean="none: a definition, with nothing to prove"}
 The [chance]{.idx} $P$ of a result is its share of all cases, when the number of cases is large. It is a number from 0 to 1.
 
 Two results are [independent]{.idx} when the first one does not change the chance of the second one. Then the chance that both happen is the product of the two chances.
@@ -98,11 +98,15 @@ Now add the chances. Let each place be heavy with the chance $p$, and light with
 $$ P(k) = \binom{N}{k}\,p^k\,(1-p)^{N-k}. $$ {#eq:cha-binomial}
 :::
 
+::: lean der:cha-binomial
+**A computer checked this.** Lean checked for every $k$ and $N$ that the ways to put $k$ marks on $N$ places, one after the other, are the choices times $k!$. Then it took each pattern of heavy and light places with its chance, one factor for each place. The chances of all patterns with $k$ heavy places add up to @eq:cha-binomial. That the places of a molecule do not know of each other went in as it is. It is a statement about nature.
+:::
+
 ::: figure fig:cha-same-choice {fig=f1-11-same-choice width=1}
 Two marks on four places. There are $4\times3 = 12$ ways to put them one after the other. Each choice is met twice, as "1, 2" and as "2, 1", so there are 6 choices.
 :::
 
-::: definition def:cha-binomial (Binomial distribution)
+::: definition def:cha-binomial (Binomial distribution) {lean="none: a definition, with nothing to prove"}
 $N$ places are filled independently of each other, and each has the property that we count with the same chance $p$. The **binomial distribution** is the list of the chances $P(k)$ of @eq:cha-binomial for $k = 0, 1, \dots, N$.
 :::
 

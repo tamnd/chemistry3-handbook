@@ -39,7 +39,7 @@ The share that is left, for 20 atoms and for 2000 atoms. A computer program chos
 Twenty atoms make rough steps. They are a bad clock. Two thousand atoms already follow the smooth line. With a million atoms, about 500,000 are left after one half-life. Chance seldom changes this number by more than 1000. The grain of radium in a watch has far more atoms than that. Chance has not gone away. It has only become too small to see.
 
 ::: informal (In this book we say)
-The *half-life* is the time after which half of the atoms are left, in the mean of many cases. (Mean is another word for average.) Its sign is $T_{1/2}$. Each isotope has its own.
+The *[half-life]{.idx}* is the time after which half of the atoms are left, in the mean of many cases. (Mean is another word for average.) Its sign is $T_{1/2}$. Each isotope has its own.
 :::
 
 @fig:dec-half-and-half-again shows what this does to a sample, step by step.

@@ -39,7 +39,7 @@ Hạt của Perrin có bán kính 0,212 µm, và cứ lên cao 29,3 µm thì s�
 :::
 
 ::: exercise exr:ato-lead-and-potassium {level=1 kind=computation}
-Chì có khối lượng riêng 11,34 g/cm³, còn kali chỉ có 0,86 g/cm³ [@pubchem2026]. Chì đặc gấp 13 lần. Trong con số 13 ấy, phần nào là do nguyên tử nặng hơn, phần nào là do chỗ mà nguyên tử chiếm? Hãy tìm cạnh của chỗ cho cả hai.
+Chì có khối lượng riêng 11,34 g/cm³, còn kali chỉ có 0,86 g/cm³ [@pubchem2026]. Khối lượng riêng của chì gấp 13 lần. Trong con số 13 ấy, phần nào là do nguyên tử nặng hơn, phần nào là do chỗ mà nguyên tử chiếm? Hãy tìm cạnh của chỗ cho cả hai.
 :::
 
 ::: exercise exr:ato-nail {level=1 kind=estimation}
@@ -88,7 +88,7 @@ Perrin còn đếm những hạt cùng thứ nhựa ấy có bán kính chỉ 0,
 
 1. Từ mỗi mức lên mức kế tiếp, còn lại bao nhiêu phần? Các phần ấy có bằng nhau không?
 2. Tìm độ cao giảm nửa, bằng đường thẳng qua các logarit hoặc bằng cách nhìn bảng.
-3. Nếu chỉ thể tích là quan trọng, bạn chờ đợi độ cao giảm nửa bằng bao nhiêu khi suy từ các hạt 0,212 µm trong @fig:ato-perrin-log-line? Hãy so sánh.
+3. Nếu chỉ thể tích là quan trọng, thì từ các hạt 0,212 µm trong @fig:ato-perrin-log-line, bạn dự đoán độ cao giảm nửa là bao nhiêu? Hãy so sánh.
 4. Tìm $N_\mathrm{A}$ bằng @eq:ato-perrin-column. Vẫn lấy 0,2067 g/cm³ và 20 °C như trước.
 :::
 
