@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.37pt" height="116.74pt" viewBox="0 0 246.37 116.74">
 <!-- figure i1-09-check-odd-count from figs/I1/i1-09-two-families-of-oxides.py, function odd_count; fig:pho-check-odd -->
-<metadata id="m3-figure">{"name": "i1-09-check-odd-count", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "odd_count", "labels": ["fig:pho-check-odd"], "sha256": "03ded2a9bace9c8320b761df6bee7038c09f0d92c09334050c4bb570b686dcdb", "kind": "drawing", "alt": "A table with five molecules, N2O, NO, NO2, N2O4 and CO2, and an empty cell beside each for the number of its outer electrons."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-check-odd-count", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "odd_count", "labels": ["fig:pho-check-odd"], "sha256": "bff7fecc57ac6af730598f8324c1198bb88e74b0c279b73089ed12a64f80c86d", "kind": "drawing", "alt": "A table with five molecules, N2O, NO, NO2, N2O4 and CO2, and an empty cell beside each for the number of its outer electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.74pt" height="154.87pt" viewBox="0 0 293.74 154.87">
 <!-- figure i1-09-problem-tube-in-ice from figs/I1/i1-09-labs-and-problems.py, function tubes; fig:pho-problem-tubes -->
-<metadata id="m3-figure">{"name": "i1-09-problem-tube-in-ice", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "tubes", "labels": ["fig:pho-problem-tubes"], "sha256": "845b893fb930040754f4569ff9bb566d9c14b502b17aef7f9910b49a19e2a128", "kind": "drawing", "alt": "Three equal closed glass tubes with a brown gas. a is the darkest, b is nearly without colour, and c is between the two."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-problem-tube-in-ice", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "tubes", "labels": ["fig:pho-problem-tubes"], "sha256": "6db62afdb1610bd8272a278eab92a2819595d85cc42fe854481131aa02a1204f", "kind": "drawing", "alt": "Three equal closed glass tubes with a brown gas. a is the darkest, b is nearly without colour, and c is between the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

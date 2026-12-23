@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-09-problem-three-graphs from figs/I1/i1-09-labs-and-problems.py, function graphs; fig:pho-problem-graphs -->
-<metadata id="m3-figure">{"name": "i1-09-problem-three-graphs", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "graphs", "labels": ["fig:pho-problem-graphs"], "sha256": "845b893fb930040754f4569ff9bb566d9c14b502b17aef7f9910b49a19e2a128", "kind": "graph", "alt": "Three graphs of years of rock. a: two points, 2009 at 101 and 2010 at 369, and a line through them that goes on steeply upward. b: nine points from 1999 to 2024 on an axis from 0 to 400, no line. c: points from 2010 to 2024 joined by a line, on an axis from 280 to 380, so that the line falls from the top nearly to the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-problem-three-graphs", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "graphs", "labels": ["fig:pho-problem-graphs"], "sha256": "6db62afdb1610bd8272a278eab92a2819595d85cc42fe854481131aa02a1204f", "kind": "graph", "alt": "Three graphs of years of rock. a: two points, 2009 at 101 and 2010 at 369, and a line through them that goes on steeply upward. b: nine points from 1999 to 2024 on an axis from 0 to 400, no line. c: points from 2010 to 2024 joined by a line, on an axis from 280 to 380, so that the line falls from the top nearly to the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

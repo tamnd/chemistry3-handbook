@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure i1-09-cages-of-oxide from figs/I1/i1-09-two-families-of-oxides.py, function cages; fig:pho-cages -->
-<metadata id="m3-figure">{"name": "i1-09-cages-of-oxide", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "cages", "labels": ["fig:pho-cages"], "sha256": "03ded2a9bace9c8320b761df6bee7038c09f0d92c09334050c4bb570b686dcdb", "kind": "molecule-3d", "alt": "Three cages seen from the same side. P4: four orange balls with six sticks. P4O6: the four orange balls stand farther apart, and in each of the six edges sits a red ball. P4O10: the same with one more red ball on the outside of each orange one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-cages-of-oxide", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "cages", "labels": ["fig:pho-cages"], "sha256": "bff7fecc57ac6af730598f8324c1198bb88e74b0c279b73089ed12a64f80c86d", "kind": "molecule-3d", "alt": "Three cages seen from the same side. P4: four orange balls with six sticks. P4O6: the four orange balls stand farther apart, and in each of the six edges sits a red ball. P4O10: the same with one more red ball on the outside of each orange one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

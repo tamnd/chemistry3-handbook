@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.12pt" height="183.67pt" viewBox="0 0 278.12 183.67">
 <!-- figure i1-09-data-phosphate-label from figs/I1/i1-09-labs-and-problems.py, function label; fig:pho-data-label -->
-<metadata id="m3-figure">{"name": "i1-09-data-phosphate-label", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "label", "labels": ["fig:pho-data-label"], "sha256": "845b893fb930040754f4569ff9bb566d9c14b502b17aef7f9910b49a19e2a128", "kind": "drawing", "alt": "A white sack with a printed label. Large: 16-16-8. Below, a list: total nitrogen, N, 16 percent; available phosphate, P2O5, 16 percent; soluble potash, K2O, 8 percent. Net weight 50 kg."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-data-phosphate-label", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "label", "labels": ["fig:pho-data-label"], "sha256": "6db62afdb1610bd8272a278eab92a2819595d85cc42fe854481131aa02a1204f", "kind": "drawing", "alt": "A white sack with a printed label. Large: 16-16-8. Below, a list: total nitrogen, N, 16 percent; available phosphate, P2O5, 16 percent; soluble potash, K2O, 8 percent. Net weight 50 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

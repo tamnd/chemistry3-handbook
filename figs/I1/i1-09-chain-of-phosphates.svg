@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.05pt" height="179.25pt" viewBox="0 0 367.05 179.25">
 <!-- figure i1-09-chain-of-phosphates from figs/I1/i1-09-acids-and-chains.py, function chains; fig:pho-chain -->
-<metadata id="m3-figure">{"name": "i1-09-chain-of-phosphates", "source": "figs/I1/i1-09-acids-and-chains.py", "function": "chains", "labels": ["fig:pho-chain"], "sha256": "e888b708d99c4c8134b859400a7f7247705273bf789bbe895960cb8711368f63", "kind": "structure", "alt": "Four drawings of units, each a triangle of three red oxygen balls with an orange phosphorus ball in the middle, and one more oxygen that points to the reader. One unit PO4 with charge 3 minus; two that share a corner, P2O7 with 4 minus; three in a chain, P3O10 with 5 minus; three in a ring, P3O9 with 3 minus."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-chain-of-phosphates", "source": "figs/I1/i1-09-acids-and-chains.py", "function": "chains", "labels": ["fig:pho-chain"], "sha256": "e90f21f182137ee2ae9ab4e7e7795df45b43e5b0474963e366eac4e1aafff54d", "kind": "structure", "alt": "Four drawings of units, each a triangle of three red oxygen balls with an orange phosphorus ball in the middle, and one more oxygen that points to the reader. One unit PO4 with charge 3 minus; two that share a corner, P2O7 with 4 minus; three in a chain, P3O10 with 5 minus; three in a ring, P3O9 with 3 minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure i1-09-cold-pale-warm-brown from figs/I1/i1-09-two-families-of-oxides.py, function cold_warm; fig:pho-warm-and-cold -->
-<metadata id="m3-figure">{"name": "i1-09-cold-pale-warm-brown", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "cold_warm", "labels": ["fig:pho-warm-and-cold"], "sha256": "03ded2a9bace9c8320b761df6bee7038c09f0d92c09334050c4bb570b686dcdb", "kind": "particles", "alt": "Two closed tubes. Left, in ice water: the gas is pale, and most molecules are pairs of two joined units. Right, in warm water: the gas is brown, and most molecules are single, a blue ball with two red ones."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-cold-pale-warm-brown", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "cold_warm", "labels": ["fig:pho-warm-and-cold"], "sha256": "bff7fecc57ac6af730598f8324c1198bb88e74b0c279b73089ed12a64f80c86d", "kind": "particles", "alt": "Two closed tubes. Left, in ice water: the gas is pale, and most molecules are pairs of two joined units. Right, in warm water: the gas is brown, and most molecules are single, a blue ball with two red ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

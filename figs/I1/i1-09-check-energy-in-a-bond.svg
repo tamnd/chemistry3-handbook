@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure i1-09-check-energy-in-a-bond from figs/I1/i1-09-acids-and-chains.py, function sentences; fig:pho-check-atp -->
-<metadata id="m3-figure">{"name": "i1-09-check-energy-in-a-bond", "source": "figs/I1/i1-09-acids-and-chains.py", "function": "sentences", "labels": ["fig:pho-check-atp"], "sha256": "e888b708d99c4c8134b859400a7f7247705273bf789bbe895960cb8711368f63", "kind": "drawing", "alt": "Four numbered sentences. 1: Breaking the last bond of ATP gives the energy. 2: The new bonds and the water give back more than the old bonds cost. 3: ATP is ready to burst at any time. 4: Without an enzyme ATP reacts slowly with water."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-check-energy-in-a-bond", "source": "figs/I1/i1-09-acids-and-chains.py", "function": "sentences", "labels": ["fig:pho-check-atp"], "sha256": "e90f21f182137ee2ae9ab4e7e7795df45b43e5b0474963e366eac4e1aafff54d", "kind": "drawing", "alt": "Four numbered sentences. 1: Breaking the last bond of ATP gives the energy. 2: The new bonds and the water give back more than the old bonds cost. 3: ATP is ready to burst at any time. 4: Without an enzyme ATP reacts slowly with water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

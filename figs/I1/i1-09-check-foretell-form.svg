@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="231.71pt" height="75.12pt" viewBox="0 0 231.71 75.12">
 <!-- figure i1-09-check-foretell-form from figs/I1/i1-09-three-bonds.py, function foretell; fig:pho-check-foretell -->
-<metadata id="m3-figure">{"name": "i1-09-check-foretell-form", "source": "figs/I1/i1-09-three-bonds.py", "function": "foretell", "labels": ["fig:pho-check-foretell"], "sha256": "5f29e7966f4357530c1076fec18285f3e9464f4601ac84b98ee58b5b7a51c386", "kind": "drawing", "alt": "A table of four invented elements with the energy of the triple and of the single bond in kJ/mol. A: 900 and 170. B: 480 and 210. C: 560 and 190. D: 750 and 180. Under it: each price may be wrong by 15."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-check-foretell-form", "source": "figs/I1/i1-09-three-bonds.py", "function": "foretell", "labels": ["fig:pho-check-foretell"], "sha256": "87a044bf88680076a6b4e131584f4490888d33d3657a53a9b524ace4543a9015", "kind": "drawing", "alt": "A table of four invented elements with the energy of the triple and of the single bond in kJ/mol. A: 900 and 170. B: 480 and 210. C: 560 and 190. D: 750 and 180. Under it: each price may be wrong by 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

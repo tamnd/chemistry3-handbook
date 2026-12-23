@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-09-oxides-on-a-line from figs/I1/i1-09-two-families-of-oxides.py, function on_a_line; fig:pho-oxides-line -->
-<metadata id="m3-figure">{"name": "i1-09-oxides-on-a-line", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "on_a_line", "labels": ["fig:pho-oxides-line"], "sha256": "03ded2a9bace9c8320b761df6bee7038c09f0d92c09334050c4bb570b686dcdb", "kind": "drawing", "alt": "A line of oxidation numbers from minus 3 to plus 5. Above it nitrogen with a species at every number: NH3, N2H4, NH2OH, N2, N2O, NO, HNO2, NO2, HNO3. Below it phosphorus with full cards only at four numbers: PH3, P4, P4O6 with H3PO3, and P4O10 with H3PO4."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-oxides-on-a-line", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "on_a_line", "labels": ["fig:pho-oxides-line"], "sha256": "bff7fecc57ac6af730598f8324c1198bb88e74b0c279b73089ed12a64f80c86d", "kind": "drawing", "alt": "A line of oxidation numbers from minus 3 to plus 5. Above it nitrogen with a species at every number: NH3, N2H4, NH2OH, N2, N2O, NO, HNO2, NO2, HNO3. Below it phosphorus with full cards only at four numbers: PH3, P4, P4O6 with H3PO3, and P4O10 with H3PO4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

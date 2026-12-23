@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure i1-09-lab-clay-tetrahedron from figs/I1/i1-09-labs-and-problems.py, function clay; fig:pho-lab-clay -->
-<metadata id="m3-figure">{"name": "i1-09-lab-clay-tetrahedron", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "clay", "labels": ["fig:pho-lab-clay"], "sha256": "845b893fb930040754f4569ff9bb566d9c14b502b17aef7f9910b49a19e2a128", "kind": "drawing", "alt": "Three models of clay balls and sticks. Left, a finished tetrahedron of four balls with six sticks. Middle, a triangle that lies flat on the table, and above it a fourth ball with three sticks that point down, with an arrow. Right, the cage of the oxide: four large balls and, on the six edges, six small ones."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-lab-clay-tetrahedron", "source": "figs/I1/i1-09-labs-and-problems.py", "function": "clay", "labels": ["fig:pho-lab-clay"], "sha256": "6db62afdb1610bd8272a278eab92a2819595d85cc42fe854481131aa02a1204f", "kind": "drawing", "alt": "Three models of clay balls and sticks. Left, a finished tetrahedron of four balls with six sticks. Middle, a triangle that lies flat on the table, and above it a fourth ball with three sticks that point down, with an arrow. Right, the cage of the oxide: four large balls and, on the six edges, six small ones."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 1.99 2.05 L 119 2.05 L 119 181.29 L 1.99 181.29 Z M 1.99 2.05 "/>

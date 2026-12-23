@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.39pt" height="169.27pt" viewBox="0 0 331.39 169.27">
 <!-- figure i1-09-p4-tetrahedron-3d from figs/I1/i1-09-three-bonds.py, function tetrahedron; fig:pho-tetrahedron -->
-<metadata id="m3-figure">{"name": "i1-09-p4-tetrahedron-3d", "source": "figs/I1/i1-09-three-bonds.py", "function": "tetrahedron", "labels": ["fig:pho-tetrahedron"], "sha256": "5f29e7966f4357530c1076fec18285f3e9464f4601ac84b98ee58b5b7a51c386", "kind": "molecule-3d", "alt": "The molecule P4 as balls and sticks from two sides. Left, seen from the side: a pyramid of four orange balls, one edge marked 219.9 pm. Right, seen from above: three balls in an equal triangle and the fourth in front of its middle, one corner marked 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-p4-tetrahedron-3d", "source": "figs/I1/i1-09-three-bonds.py", "function": "tetrahedron", "labels": ["fig:pho-tetrahedron"], "sha256": "87a044bf88680076a6b4e131584f4490888d33d3657a53a9b524ace4543a9015", "kind": "molecule-3d", "alt": "The molecule P4 as balls and sticks from two sides. Left, seen from the side: a pyramid of four orange balls, one edge marked 219.9 pm. Right, seen from above: three balls in an equal triangle and the fourth in front of its middle, one corner marked 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure i1-09-atoms-that-choose from figs/I1/i1-09-three-bonds.py, function choose; fig:pho-atoms-that-choose -->
-<metadata id="m3-figure">{"name": "i1-09-atoms-that-choose", "source": "figs/I1/i1-09-three-bonds.py", "function": "choose", "labels": ["fig:pho-atoms-that-choose"], "sha256": "5f29e7966f4357530c1076fec18285f3e9464f4601ac84b98ee58b5b7a51c386", "kind": "graph", "alt": "Three bars from one line in the middle. Nitrogen: a long bar to the left, 941, toward pairs. Phosphorus: a short bar to the right, 230, toward tetrahedra. Arsenic: a bar to the right, 300, toward tetrahedra. All in kJ for four moles of atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-atoms-that-choose", "source": "figs/I1/i1-09-three-bonds.py", "function": "choose", "labels": ["fig:pho-atoms-that-choose"], "sha256": "87a044bf88680076a6b4e131584f4490888d33d3657a53a9b524ace4543a9015", "kind": "graph", "alt": "Three bars from one line in the middle. Nitrogen: a long bar to the left, 941, toward pairs. Phosphorus: a short bar to the right, 230, toward tetrahedra. Arsenic: a bar to the right, 300, toward tetrahedra. All in kJ for four moles of atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

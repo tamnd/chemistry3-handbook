@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure i1-09-three-views-white-phosphorus from figs/I1/i1-09-three-bonds.py, function three_views; fig:pho-three-views -->
-<metadata id="m3-figure">{"name": "i1-09-three-views-white-phosphorus", "source": "figs/I1/i1-09-three-bonds.py", "function": "three_views", "labels": ["fig:pho-three-views"], "sha256": "5f29e7966f4357530c1076fec18285f3e9464f4601ac84b98ee58b5b7a51c386", "kind": "three-views", "alt": "Three views of white phosphorus. What you see: a pale, waxy piece under water in a closed jar. What the particles do: a molecule of four orange balls at the corners of a tetrahedron, with a stick along each of the six edges. What the symbols say: the formula P4 as four letters P, each with three lines and one pair of dots."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-three-views-white-phosphorus", "source": "figs/I1/i1-09-three-bonds.py", "function": "three_views", "labels": ["fig:pho-three-views"], "sha256": "87a044bf88680076a6b4e131584f4490888d33d3657a53a9b524ace4543a9015", "kind": "three-views", "alt": "Three views of white phosphorus. What you see: a pale, waxy piece under water in a closed jar. What the particles do: a molecule of four orange balls at the corners of a tetrahedron, with a stick along each of the six edges. What the symbols say: the formula P4 as four letters P, each with three lines and one pair of dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

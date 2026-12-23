@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure i1-09-three-or-one from figs/I1/i1-09-three-bonds.py, function three_or_one; fig:pho-three-or-one -->
-<metadata id="m3-figure">{"name": "i1-09-three-or-one", "source": "figs/I1/i1-09-three-bonds.py", "function": "three_or_one", "labels": ["fig:pho-three-or-one"], "sha256": "5f29e7966f4357530c1076fec18285f3e9464f4601ac84b98ee58b5b7a51c386", "kind": "energy-profile", "alt": "Two ladders on one scale. Left, four free nitrogen atoms at the top; two pairs lie 1891 kJ lower, and a tetrahedron, drawn dashed since it is an estimate, only 950 lower, so there is a gap of 941. Right, four free phosphorus atoms; two pairs lie 970 lower and a tetrahedron 1200, so there the tetrahedron is lower, by 230."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-three-or-one", "source": "figs/I1/i1-09-three-bonds.py", "function": "three_or_one", "labels": ["fig:pho-three-or-one"], "sha256": "87a044bf88680076a6b4e131584f4490888d33d3657a53a9b524ace4543a9015", "kind": "energy-profile", "alt": "Two ladders on one scale. Left, four free nitrogen atoms at the top; two pairs lie 1891 kJ lower, and a tetrahedron, drawn dashed since it is an estimate, only 950 lower, so there is a gap of 941. Right, four free phosphorus atoms; two pairs lie 970 lower and a tetrahedron 1200, so there the tetrahedron is lower, by 230."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

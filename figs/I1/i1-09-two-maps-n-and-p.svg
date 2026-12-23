@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.73pt" height="232.77pt" viewBox="0 0 370.73 232.77">
 <!-- figure i1-09-two-maps-n-and-p from figs/I1/i1-09-two-families-of-oxides.py, function two_maps; fig:pho-two-maps -->
-<metadata id="m3-figure">{"name": "i1-09-two-maps-n-and-p", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "two_maps", "labels": ["fig:pho-two-maps"], "sha256": "03ded2a9bace9c8320b761df6bee7038c09f0d92c09334050c4bb570b686dcdb", "kind": "graph", "alt": "A graph of the height in volts over the oxidation number from minus 3 to plus 5, in acid. Nitrogen starts at minus 0.82, goes through 0 at the element and climbs to 6.25 at nitrate. Phosphorus starts at plus 0.14, goes through 0 and falls to minus 2.01 at phosphoric acid."}</metadata>
+<metadata id="m3-figure">{"name": "i1-09-two-maps-n-and-p", "source": "figs/I1/i1-09-two-families-of-oxides.py", "function": "two_maps", "labels": ["fig:pho-two-maps"], "sha256": "bff7fecc57ac6af730598f8324c1198bb88e74b0c279b73089ed12a64f80c86d", "kind": "graph", "alt": "A graph of the height in volts over the oxidation number from minus 3 to plus 5, in acid. Nitrogen starts at minus 0.82, goes through 0 at the element and climbs to 6.25 at nitrate. Phosphorus starts at plus 0.14, goes through 0 and falls to minus 2.01 at phosphoric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
