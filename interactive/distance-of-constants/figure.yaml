@@ -1,0 +1,48 @@
+# A1, chapter 5. 25.00 mL of an acid with two protons and 0.100 mol/L, and strong base with 0.100 mol/L. The first constant is
+# 10^-3. The heights are within 0.1 percent of 25 mL and of 50 mL. The still picture is figs/A1/a1-05-distance-of-constants.py.
+inputs:
+  - key: second
+    label: {en: "Second p<var>K</var><sub>a</sub> (the first is 3)", vi: "p<var>K</var><sub>a</sub> thứ hai (thứ nhất là 3)"}
+    min: 3.6
+    max: 12
+    step: 0.1
+    start: 4
+readout:
+  - key: distance
+    label: {en: "Distance", vi: "Khoảng cách"}
+    unit: ""
+    digits: 1
+  - key: share
+    label: {en: "Largest share of the middle form", vi: "Tỉ lệ lớn nhất của dạng giữa"}
+    unit: "%"
+    digits: 1
+  - key: first
+    label: {en: "Height at 25 mL within ± 0.1 %", vi: "Chiều cao ở 25 mL trong ± 0,1 %"}
+    unit: ""
+    digits: 2
+  - key: last
+    label: {en: "Height at 50 mL within ± 0.1 %", vi: "Chiều cao ở 50 mL trong ± 0,1 %"}
+    unit: ""
+    digits: 2
+say:
+  one:
+    en: "The two protons leave together, and you see one cliff at 50 mL."
+    vi: "Hai proton rời đi cùng nhau, và bạn thấy một đoạn dốc đứng ở 50 mL."
+  small:
+    en: "A step shows at 25 mL. For a result to 0.1 percent it is still too low."
+    vi: "Một bậc hiện ra ở 25 mL. Với kết quả đến 0,1 phần trăm, nó vẫn quá thấp."
+  two:
+    en: "The step at 25 mL is now high enough for a pH meter and 0.1 percent. The second proton leaves so late that the water hides its step."
+    vi: "Bậc ở 25 mL giờ đủ cao cho máy đo pH và 0,1 phần trăm. Proton thứ hai rời đi muộn đến mức nước che mất bậc của nó."
+# By another way: the balance of the charges with the constants, halved 170 times on [H3O+] with 50 digits.
+checks:
+  - in: {second: 4}
+    out: {distance: 1, share: 61.25741133, first: 0.002213414911, last: 3.124693063, say: one}
+  - in: {second: 6}
+    out: {distance: 3, share: 94.05165128, first: 0.01445347488, last: 1.184344294, say: small}
+  - in: {second: 8}
+    out: {distance: 5, share: 99.37151933, first: 0.1362880881, last: 0.1582940908, say: small}
+  - in: {second: 3.6}
+    out: {distance: 0.6, share: 49.94070871, first: 0.001710234018, last: 3.522078223, say: one}
+  - in: {second: 11}
+    out: {distance: 8, share: 99.980004, first: 1.992533839, last: 0.005625100753, say: two}

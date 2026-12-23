@@ -1,0 +1,35 @@
+# P4, chapter 10. The reader moves the constant of the brake in the law of 1907. The points are series 1 of Bodenstein and Lind (1907),
+# Table 4, at 301.3 °C, as in data/P4/bodenstein-lind-1907. The constant in front of the law stays at 0.0856/5. The still picture is
+# figs/P4/p4-10-fit-the-brake.py.
+inputs:
+  - key: ten
+    label: {en: "Constant of the brake", vi: "Hằng số của phanh"}
+    min: 1
+    max: 30
+    step: 1
+    start: 2
+readout:
+  - key: typical
+    label: {en: "Typical distance from the points, in thousandths", vi: "Khoảng cách điển hình tới các điểm, theo phần nghìn"}
+    digits: 1
+  - key: worst
+    label: {en: "Largest distance, in thousandths", vi: "Khoảng cách lớn nhất, theo phần nghìn"}
+    digits: 1
+say:
+  low:
+    en: "The brake is too strong. The line stays under the points."
+    vi: "Phanh quá mạnh. Đường cong nằm dưới các điểm."
+  good:
+    en: "The line meets the points. Try the numbers beside this one: can you tell them apart?"
+    vi: "Đường cong gặp các điểm. Hãy thử những số bên cạnh số này: bạn có phân biệt được chúng không?"
+  high:
+    en: "The brake is too weak. The line runs above the points, most of all at the end."
+    vi: "Phanh quá yếu. Đường cong nằm trên các điểm, nhất là ở cuối."
+# The checks come from another program (Python), with the same steps of 0.25 min.
+checks:
+  - in: {ten: 2}
+    out: {typical: 30.604169675146633, worst: 43.47104649035702, last: 0.21886273602887663, say: low}
+  - in: {ten: 10}
+    out: {typical: 1.9358528493145655, worst: 3.035014666938923, last: 0.2596529321419674, say: good}
+  - in: {ten: 30}
+    out: {typical: 9.82989721877388, worst: 13.476445552968897, last: 0.2748304364208041, say: high}

@@ -1,0 +1,5 @@
+"carbon burns to $\\mathrm{CO_2}$": "carbon cháy thành $\\mathrm{CO_2}$"
+"$\\mathrm{CO}$ burns to $\\mathrm{CO_2}$": "$\\mathrm{CO}$ cháy thành $\\mathrm{CO_2}$"
+"carbon burns to $\\mathrm{CO}$": "carbon cháy thành $\\mathrm{CO}$"
+"kJ/mol": "kJ/mol"
+"Three columns of numbers for carbon, oxygen, carbon monoxide and carbon dioxide. The burning of carbon, -1 -1 0 1, minus the burning of carbon monoxide, 0 -1/2 -1 1, is -1 -1/2 1 0. Under them the heats: -393.5 minus -283.0 is -110.5 kJ/mol.": "Ba cột số cho carbon, oxygen, carbon monoxide và carbon dioxide. Carbon cháy, -1 -1 0 1, trừ đi carbon monoxide cháy, 0 -1/2 -1 1, bằng -1 -1/2 1 0. Bên dưới là nhiệt: -393,5 trừ -283,0 bằng -110,5 kJ/mol."

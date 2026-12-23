@@ -66,7 +66,7 @@ Nothing from a lab is eaten or drunk, even when it came from the kitchen. Write 
 ## If something goes wrong
 
 - **Call the emergency number at once** if somebody does not wake up, has trouble breathing or has a fit. Do the same if somebody has swallowed a button battery, or a child has swallowed a coin.
-- **Vinegar or a powder in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Let somebody call the poison centre while you rinse [@poisoncontrol2026].
+- **Vinegar or a powder in an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses [@poisoncontrol2026]. Let somebody call the poison centre while you rinse.
 - **A point in an eye:** if it has gone in, do not rub, do not pull anything out, and call the emergency number at once [@nhseye2026]. If it only touched the eye, do not rub it, and see a doctor on the same day.
 - **Something from a lab was swallowed:** call the poison centre at once, and do not make the person throw up [@poisoncontrolfirstaid2026].
 - **A prick or a cut:** wash it with clean water and cover it. If a piece of wood stays in the skin and does not come out easily, see a doctor.
