@@ -35,14 +35,14 @@ Thomson làm tia lệch bằng hai bản dài 5 cm, rồi bằng một nam châm
 :::
 
 ::: figure fig:ray-seven {fig=s13-01-seven-measurements width=0.9}
-Bảy giá trị từ hai bản và nam châm, tính theo khối lượng mang một culông. Một microgam, µg, là một phần triệu gam. Vạch cho hydrogen sẽ nằm rất xa ngoài hình: khoảng cách từ đó đến số không lớn gấp khoảng 800 lần.
+Bảy giá trị từ hai bản và nam châm, tính theo khối lượng mang một culông. Một micrôgam, µg, là một phần triệu gam. Vạch cho hydrogen sẽ nằm rất xa ngoài hình: khoảng cách từ đó đến số không lớn gấp khoảng 800 lần.
 :::
 
-Hãy nhìn @fig:ray-seven. Các giá trị đi từ 0,011 đến 0,015 microgam cho một culông. Chúng không bằng nhau, vì phép đo nào cũng có sai số. Không có bước nhảy nào giữa hai kim loại. Hai giá trị với khí khác cao hơn một chút so với năm giá trị với không khí. Nhưng hai giá trị thì ít quá. Trong 26 giá trị của phương pháp thứ hai, các chất khí cho kết quả khớp nhau (@sec:ray-lab-compare).
+Hãy nhìn @fig:ray-seven. Các giá trị đi từ 0,011 đến 0,015 micrôgam cho một culông. Chúng không bằng nhau, vì phép đo nào cũng có sai số. Không có bước nhảy nào giữa hai kim loại. Hai giá trị với khí khác cao hơn một chút so với năm giá trị với không khí. Nhưng hai giá trị thì ít quá. Trong 26 giá trị của phương pháp thứ hai, các chất khí cho kết quả khớp nhau (@sec:ray-lab-compare).
 
 ## Nhẹ hơn cả thứ nhẹ nhất {#sec:ray-lighter}
 
-0,013 microgam là nhiều hay ít? Một con số cần có một con số khác để so. Trong nước, nguyên tử hydrogen có thể mang điện tích dương. Con số của chúng khi ấy đã biết, và không nguyên tử nào có con số nhỏ hơn.
+0,013 micrôgam là nhiều hay ít? Một con số cần có một con số khác để so. Trong nước, nguyên tử hydrogen có thể mang điện tích dương. Con số của chúng khi ấy đã biết, và không nguyên tử nào có con số nhỏ hơn.
 
 ::: example ex:ray-thomson (Đặt tia bên cạnh hydrogen)
 Để có một culông, bạn cần $\qty{10.4}{\micro g}$ nguyên tử hydrogen, mỗi nguyên tử mang một điện tích. Bảy giá trị của Thomson có trung bình là $\qty{0.0129}{\micro g}$ cho tia. Ta chia:

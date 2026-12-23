@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.32pt" height="164.52pt" viewBox="0 0 298.32 164.52">
 <!-- figure s13-01-seven-measurements from figs/S13/s13-01-seven-measurements.py, function seven; fig:ray-seven -->
-<metadata id="m3-figure">{"name": "s13-01-seven-measurements", "source": "figs/S13/s13-01-seven-measurements.py", "function": "seven", "labels": ["fig:ray-seven"], "sha256": "af644fb43e44c96f4e1b2fe59cb45f170035739cdb89e71e3044c91953acaac2", "kind": "graph", "sidecar": "ecaef56bfbe0ca3777438493bacb0164c74c0462229f545853c298b1ed96fa95", "alt": "A graph with seven points, one for each measurement, five with an aluminium cathode and two with a platinum cathode. The values in micrograms for one coulomb are 0.013, 0.011, 0.012, 0.015, 0.015, 0.013 and 0.011. A dashed line marks the mean, 0.0129."}</metadata>
+<metadata id="m3-figure">{"name": "s13-01-seven-measurements", "source": "figs/S13/s13-01-seven-measurements.py", "function": "seven", "labels": ["fig:ray-seven"], "sha256": "af644fb43e44c96f4e1b2fe59cb45f170035739cdb89e71e3044c91953acaac2", "kind": "graph", "sidecar": "bdc0ae05be313b69188b5681212b06c7982d0bd6d955da9cdac87420dde2b308", "alt": "A graph with seven points, one for each measurement, five with an aluminium cathode and two with a platinum cathode. The values in micrograms for one coulomb are 0.013, 0.011, 0.012, 0.015, 0.015, 0.013 and 0.011. A dashed line marks the mean, 0.0129."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

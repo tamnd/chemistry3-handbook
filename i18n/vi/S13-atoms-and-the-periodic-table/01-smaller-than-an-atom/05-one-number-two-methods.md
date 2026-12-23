@@ -10,7 +10,7 @@ Thomson in ra 33 giá trị cho cùng một thứ. Chúng không bằng nhau. Nh
 
 ## Các con số năm 1897 {#sec:ray-the-numbers}
 
-Mỗi giá trị cho biết bao nhiêu khối lượng thì mang một culông. Ở @sec:the-same-from-any-metal đơn vị là microgam. Các giá trị nhỏ đến nỗi bây giờ ta đếm bằng nanôgam, ng. Một microgam là 1000 ng, nên 0,013 µg là 13 ng.
+Mỗi giá trị cho biết bao nhiêu khối lượng thì mang một culông. Ở @sec:the-same-from-any-metal đơn vị là micrôgam. Các giá trị nhỏ đến nỗi bây giờ ta đếm bằng nanôgam, ng. Một micrôgam là 1000 ng, nên 0,013 µg là 13 ng.
 
 Phương pháp một dùng nhiệt. Tia rơi vào một cái cốc kim loại. Cốc gom điện tích, và một nhiệt kế nhỏ trong cốc nhận nhiệt. Một nam châm cũng làm tia lệch đi. Thomson đã làm ba cái ống cho phương pháp này.
 
