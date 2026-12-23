@@ -2,14 +2,14 @@
 title: The Other End
 ---
 
-You know what propene and hydrogen bromide give: 2-bromopropane, because the proton comes first and leaves the better cation (@mod:alk-markovnikov). But the glass bulbs in Helen Rafsky's dissertation gave mostly 1-bromopropane [@rafsky1922]. The same alkene, the same partner, and the bromine sits at the other end. Did the rule break?
+You know what propene and hydrogen bromide give: 2-bromopropane, because the proton comes first and leaves the better cation (@mod:alk-markovnikov). But Helen Rafsky also let the two meet as gases, in glass bulbs, and there most of the product was 1-bromopropane [@rafsky1922]. The same alkene, the same partner, and the bromine sits at the other end. Did the rule break?
 
 ## One bottle, two answers {#sec:rad-two-bottles}
 
 In Chicago, Morris Kharasch and Frank Mayo had the same trouble with another alkene, 3-bromoprop-1-ene, which is called allyl bromide. It is poisonous, and so is hydrogen bromide, and only trained people work with the two, in a hood. With hydrogen bromide it gave now 1,2-dibromopropane and now 1,3-dibromopropane. Other chemists had seen such changes too, and they blamed the solvent. In 1933 the two men printed what they had found when they changed one thing at a time [@kharaschmayo1933]. @fig:rad-story-1933 shows the heart of it, with numbers from a later page about Kharasch [@wikipediakharasch2026].
 
 ::: figure fig:rad-story-1933 {fig=o1-12-story-1933 width=1}
-Allyl bromide and hydrogen bromide in closed tubes, drawn after [@wikipediakharasch2026]. For the last tube the page gives no share, so its bar has none.
+Allyl bromide and hydrogen bromide in closed tubes, drawn after [@wikipediakharasch2026]. The pale part of the first bar is the range from 65 % to 85 %. For the last tube the page gives no share, so its bar has none.
 :::
 
 Look at the times first. Without air the reaction is slow. With air it is much faster, and its product is another one. A substance that is only *there* in a small amount makes a big difference in speed, and a second small amount of something else takes the difference away again. Where have you met this? A few radicals do much, and if something catches them, it stops much. This is how a chain behaves.
@@ -80,7 +80,7 @@ What does the radical do while it waits? There are many alkene molecules round i
 ::: check chk:rad-which-hbr
 1. @fig:rad-check-hbr has four cases. Which halide is the main product in each?
 2. In one of the four cases the peroxide makes no difference, though a chain runs. Which one, and why?
-3. Without radicals and without air, the reaction of the figure of 1933 took days. With air it took an hour, and the slow reaction was still going on beside the fast one. Why did hardly any 1,2-dibromopropane come out?
+3. Without radicals and without air, the reaction of the figure of 1933 took days. With air it took an hour in one case, and the slow reaction was still going on beside the fast one. Why did so little 1,2-dibromopropane come out?
 4. A classmate says that the peroxide is a catalyst that pushes the bromine to the other end. Which two things are wrong in this sentence?
 :::
 

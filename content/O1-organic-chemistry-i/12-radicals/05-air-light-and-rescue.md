@@ -2,7 +2,7 @@
 title: Air, Light and Rescue
 ---
 
-A bottle of sunflower oil stands on the window sill of a kitchen. After some months it smells like old paint. Nobody eats such an oil any more. It goes into the bin in its closed bottle, and not into the sink. Nobody put anything in, and the cap was closed most of the time. A second bottle from the same shop stood in the cupboard, and it still smells fresh. This is the story of the two rubber bands again. Now you have all the parts to explain both.
+A bottle of sunflower oil stands on the window sill of a kitchen. After some months it smells like old paint. Nobody put anything in, and the cap was closed most of the time. A second bottle from the same shop stood in the cupboard, and it still smells fresh. This is the story of the two rubber bands again. Now you have all the parts to explain both. Nobody eats the oil that smells. It goes into the bin in its closed bottle, and not into the sink.
 
 ## The partner that is everywhere {#sec:rad-oxygen}
 
@@ -17,7 +17,7 @@ $$ \begin{aligned} &\ce{R^. + O2 -> ROO^.} \\ &\ce{ROO^. + R-H -> ROO-H + R^.} \
 
 Add the two lines, and the radicals cancel. The sum is $\ce{R-H + O2 -> ROOH}$. This is a wheel with two steps, like the wheel of @fig:rad-wheel, and air is the fuel. The product is a peroxide, one of the substances that made the trouble in the bottles of @sec:rad-two-bottles.
 
-Why does not everything around you burn up in this way? The second step is hard. The new O−H bond pays about 356 kJ/mol [@blanksby2003], and an ordinary C−H bond costs more than 400. So a peroxyl radical is a choosy one, like the bromine atom. It waits until it finds a cheap hydrogen.
+Why does everything around you not burn up in this way? The second step is hard. The new O−H bond pays about 356 kJ/mol [@blanksby2003], and an ordinary C−H bond costs more than 400. So a peroxyl radical is a choosy one, like the bromine atom. It waits until it finds a cheap hydrogen.
 
 ## The weakest place of an oil {#sec:rad-oil}
 
@@ -27,25 +27,25 @@ In the usual sunflower oil, more than half of the chains are linoleic acid [@wik
 Linoleic acid, and what its kinds of C−H bonds cost, in kJ/mol. The number for the place between the two double bonds is from [@lamberson2014], the other two are those of propane and propene [@blanksby2003].
 :::
 
-There are three such places, and the one in the middle has a double bond on *both* sides. If its hydrogen goes, the single electron can spread over five carbon atoms. This bond costs only 320 kJ/mol. That is 93 less than in an ordinary $\ce{CH2}$ group, and it is less than the peroxyl radical gains. Here the second step goes down by 36 kJ/mol, and the wheel turns. @fig:rad-rancid follows one chain.
+There are three such places, and the one in the middle has a double bond on *both* sides. If its hydrogen goes, the single electron can spread over a row of five carbon atoms: you find it at the middle one and at both ends. This bond costs only 320 kJ/mol. That is 93 less than in an ordinary $\ce{CH2}$ group, and it is less than the peroxyl radical gains. Here the second step goes down by 36 kJ/mol, and the wheel turns. @fig:rad-rancid follows one chain.
 
 ::: figure fig:rad-rancid {fig=o1-12-rancid-in-four-steps width=1}
 A piece of an oil chain goes bad, with four particles in a row. The red mark is the place where something happens next. In the fourth particle this is the weak bond between two oxygen atoms.
 :::
 
-The fourth particle brings something new. A peroxide has a weak O−O bond of about 190 kJ/mol. Now and then one of them breaks, by warmth or by light, and then there are *two* radicals more. Each of them can start a chain of its own. In the wheel of chlorine one radical stayed one radical. Here the product itself makes new starts. So the trouble begins slowly and then gets faster by itself [@wikipediaautoxidation2026]. The people who test oils call the quiet time at the start the *induction time* [@wikipediarancidification2026].
+The fourth particle brings something new. A peroxide has a weak O−O bond, about 197 kJ/mol in @sec:rad-two-bottles. Now and then one of them breaks, by warmth or by light, and then there are *two* radicals more. Each of them can start a chain of its own. In the wheel of chlorine one radical stayed one radical. Here the product itself makes new starts. So the trouble begins slowly and then gets faster by itself [@wikipediaautoxidation2026]. The people who test oils call the quiet time at the start the *induction time* [@wikipediarancidification2026].
 
 What you smell in the end is not the peroxide. Broken chains leave small molecules with a C=O group, aldehydes and ketones, and your nose finds them in tiny amounts.
 
 And light? @fig:rad-oil-light shows a test with sunflower oil that stood for half a year in a room.
 
 ::: figure fig:rad-oil-light {fig=o1-12-oil-in-light-and-dark width=1}
-Peroxides in sunflower oil after six months at 26 °C to 32 °C, in milliequivalents for each kilogram: the two highest and the two lowest of twenty samples [@sahinbodur2025]. The samples had also different small amounts of vitamin A, which changed little. The dashed line is the limit for oils that are sold as food.
+Peroxides in sunflower oil after six months at 26 °C to 32 °C, in milliequivalents for each kilogram: the two highest and the two lowest of twenty samples [@sahinbodur2025]. The two samples in the light had little or no added vitamin A, and the two in the dark had more. The study found an effect of this too, but a much smaller one than the effect of light. The dashed line is the limit for oils that are sold as food.
 :::
 
-The oil in the light has about twice as many peroxides. Brown glass looks brown because it holds back the blue part of the light, the part with the larger portions of energy. That is why many oils and medicines stand in it. But look at the bars on the right as well. In a dark cupboard the oil also ends above the limit, only later. Light is a good starter. The partner in every turn is oxygen.
+The oil in the light has about twice as many peroxides. Brown glass looks brown because it holds back the blue part of the light, the part with the larger portions of energy. That is why many oils and medicines stand in it. But look at the bars on the right as well. They are the best two of all twenty samples, and they too ended above the limit. Light is a good starter, but the partner in every turn is oxygen.
 
-How much of the oil is that? The number 44 stands for 22 thousandths of a mole of peroxide in a kilogram. A kilogram of oil has about 3.4 mol of chains. So one chain in about 150 has reacted, and the oil is already spoiled.
+How much of the oil is that? In this unit each molecule of peroxide counts as two. So the number 44 stands for 22 thousandths of a mole of peroxide in a kilogram. A kilogram of oil has about 3.4 mol of chains. So one chain in about 150 has reacted, and the oil is already spoiled.
 
 The same wheel is sometimes welcome. Linseed oil has even more places between double bonds. It takes up so much oxygen that it gains about 17 % in weight, its chains join each other, and the wet oil becomes a hard film [@wikipediadryingoil2026]. Painters have used this for centuries. But each turn gives off heat. In a heap of oily rags the heat cannot get out, and the heap can catch fire with no spark at all. @sec:air-heap has the safe way: the rags are spread flat, one by one, outdoors on concrete or on a metal rack and out of the sun, until they are dry and hard. While they are wet with oil, they never lie in a heap, and never in a bin with other waste.
 
@@ -95,12 +95,12 @@ And a body is not a bottle of oil. It uses radicals and peroxides for its own wo
 What large studies found, after a page of the National Institutes of Health of the United States from July 2023 [@nccih2023]. In the first two rows, some people got the pill and others did not. In the third row, people were only asked what they eat.
 :::
 
-Pills with beta-carotene, the colour of carrots, led to *more* lung cancer, most of all in smokers. Pills with vitamin E did not prevent cancer. Since 2022 a panel of experts in the United States advises against both for this purpose. People who eat much fruit and many vegetables are ill less often, but they also differ in other things, and so nobody knows how much of this is due to the antioxidants. There is one known exception: for a certain disease of the eye in old age, a mixture can slow it down. Whether a person needs a vitamin is a question for a doctor.
+Pills with beta-carotene, the colour of carrots, led to *more* lung cancer, most of all in smokers. Pills with vitamin E did not prevent cancer. A panel of experts in the United States advises against both for this purpose, most recently in 2022. People who eat much fruit and many vegetables are ill less often, but they also differ in other things, and so nobody knows how much of this is due to the antioxidants. There is one known exception: for a certain disease of the eye in old age, a mixture can slow it down. Whether a person needs a vitamin is a question for a doctor.
 
 So "antioxidant" on a package tells you what a molecule can do to a chain of radicals. It does not tell you that the package makes you healthy.
 
 ::: check chk:rad-stop-chain
-1. @fig:rad-check-stop has four molecules. Two of them can stop a chain in an oil. Which two, and what does the molecule have that the others lack?
+1. @fig:rad-check-stop has four molecules. Two of them can stop a chain of peroxyl radicals. Which two, and what does the molecule have that the others lack?
 2. Why does one molecule of vitamin E end two chains and not one?
 3. A new bottle of oil stays good for weeks, and then it goes bad in a few days. Which two reasons does this section give?
 4. A friend stores oil in a dark cupboard, in an open bowl. Another one stores it in a closed clear bottle, filled to the top, on the window sill. What is good and what is bad in each case?
