@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure a1-10-eye-says-equal from figs/A1/a1-10-eye-says-equal.py, function eye; fig:bee-eye -->
-<metadata id="m3-figure">{"name": "a1-10-eye-says-equal", "source": "figs/A1/a1-10-eye-says-equal.py", "function": "eye", "labels": ["fig:bee-eye"], "sha256": "4bc3371574d4bd0b47a7b5fe47af07e01709077c5c5dc867eb91e7c5bf3d3659", "kind": "graph", "sidecar": "b947557344f5e59dd1ba419f39ae6c1c578e5c969de63966c251d8b6b93c0b8d", "alt": "A curve of the error in percent against the absorbance. It falls from more than 30 percent at 0.07 through 22 at 0.1 and 4 at 0.6 to 2 at 1.4. Above it three round fields at 0.1, 0.6 and 1.4 whose halves differ by 10 percent in depth. The border shows in the darker ones and not in the pale one."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-eye-says-equal", "source": "figs/A1/a1-10-eye-says-equal.py", "function": "eye", "labels": ["fig:bee-eye"], "sha256": "4bc3371574d4bd0b47a7b5fe47af07e01709077c5c5dc867eb91e7c5bf3d3659", "kind": "graph", "sidecar": "916f684a8c8e60157b73e4a154a544757c0eb2dc4afaced3fd732730ec9c4292", "alt": "A curve of the error in percent against the absorbance. It falls from more than 30 percent at 0.07 through 22 at 0.1 and 4 at 0.6 to 2 at 1.4. Above it three round fields at 0.1, 0.6 and 1.4 whose halves differ by 10 percent in depth. The border shows in the darker ones and not in the pale one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
