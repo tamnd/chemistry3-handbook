@@ -75,10 +75,10 @@ About 500 mol, or 3 × 10²⁶ molecules. The calculator gives 555 mol and 3.3 �
 
 ::: solution exr:sig-which-label
 (a) The label goes from 4.95 to 5.05. A has 5.0 to 5.2, D has 4.1 to 5.1 and E has 5.01 to 5.05. These three meet it. B ends at 4.9, and C begins at 5.1. @fig:sig-solution-bands shows it. (b) B ends at 4.9 and E begins at 5.01, and it is the same vinegar. So at least one of them has a bar that was not found. (c) E has the narrow band. D is right too, but it would also agree with a vinegar of 4.2 g. (d) 5.0 g divided by 60.05 g/mol is 0.083 mol, and it is in 0.100 L. That is 0.83 mol/L.
-:::
 
 ::: figure fig:sig-solution-bands {fig=s15-12-solution-bands width=1}
 For @exr:sig-which-label. Bands that meet the band of the label have a tick, and the others have a cross.
+:::
 :::
 
 ::: answer exr:sig-metal-in-water

@@ -75,7 +75,7 @@ A prediction on top and three results of 2.50 g with three widths. With ±0.01 g
 So a doubt is a help. Without the two widths you could not even say if 2.5 and 2.6 agree.
 
 ::: misconception mis:sig-doubt-is-a-mistake (A doubt is a mistake)
-*"Give or take 0.1 g? Then you have made a mistake. A good scientist gets the exact number."* The half width says how far the tool can see. The best tool has one too, and it is only smaller. Nineteen students of physics at two universities in the United States were asked where the doubt of a measurement comes from [@stump2020]. The authors say that the answers fit what earlier studies had found: students tend to mix the doubt with mistakes. In everyday speech an "error" is a mistake, and in a laboratory it is not. @fig:sig-misconception-doubt-is-a-mistake shows who is more honest.
+*"Give or take 0.1 g? Then you have made a mistake. A good scientist gets the exact number."* The half width says how far the tool can see (@sec:sig-half-a-step). The best tool has one too, and it is only smaller. Nineteen students of physics at two universities in the United States were asked where the doubt of a measurement comes from [@stump2020]. The authors say that the answers fit what earlier studies had found: students tend to mix the doubt with mistakes. In everyday speech an "error" is a mistake, and in a laboratory it is not. @fig:sig-misconception-doubt-is-a-mistake shows who is more honest.
 :::
 
 ::: figure fig:sig-misconception-doubt-is-a-mistake {fig=s15-12-misconception-doubt-is-a-mistake width=1}
