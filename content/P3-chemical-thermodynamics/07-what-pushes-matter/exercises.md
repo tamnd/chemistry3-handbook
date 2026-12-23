@@ -46,7 +46,7 @@ While we planned this chapter, a program read the page of 1913 for us. @fig:pot-
 Which row is wrong, and what should stand there, to about 0.0001? How can one wrong row spoil two points of the figure, one upwards and one downwards? What would you do before you correct the file?
 :::
 
-::: figure fig:pot-problem-table-with-error {fig=p3-07-problem-table-with-error width=0.9}
+::: figure fig:pot-problem-table-with-error {fig=p3-07-problem-table-with-error width=1}
 For @exr:pot-wrong-row. The partial molar volume of alcohol from pairs of rows, as the program read them.
 :::
 
@@ -54,7 +54,7 @@ For @exr:pot-wrong-row. The partial molar volume of alcohol from pairs of rows, 
 A gardener's book counts the state of water as a pressure: the *water potential* is $\psi = (\mu - \mu_\mathrm{pure\ water})/V_\mathrm{m}$, with $V_\mathrm{m} = \qty{18.07}{cm^3/mol}$. Moist soil has −0.05 MPa, and at −1.5 MPa many plants wilt and do not recover [@brito2019]. Turn both into J/mol. Then compute $\psi$ for air of 25 °C with a humidity of 50 percent. Put soil, leaf and air on one scale, as in @fig:pot-problem-tree. How low must $\psi$ in a leaf be so that water rises 20 m from the moist soil, without any loss on the way? Where on the whole way is the largest step?
 :::
 
-::: figure fig:pot-problem-tree {fig=p3-07-problem-tree width=0.9}
+::: figure fig:pot-problem-tree {fig=p3-07-problem-tree width=1}
 For @exr:pot-soil-to-leaf. From the soil to the air through a tree of 20 m, with the numbers left out. The heights of the steps are not to scale.
 :::
 
@@ -94,7 +94,7 @@ Air holds 420 molecules of carbon dioxide in each million. What is the least wor
 Two liquids A and B get warm when they mix. @fig:pot-problem-heat-of-mixing shows the enthalpy of mixing for one mole of mixture against $x_\mathrm{B}$, for a model pair. The ruler rule holds for the enthalpy as it does for the volume. Read the partial molar enthalpies of mixing $H_\mathrm{A}$ and $H_\mathrm{B}$ at $x_\mathrm{B} = 0.25$. Then tell the same thing in words, for somebody who pours: how much heat comes from the first drops of B in much A, for each mole of B? Finish with a sketch of $H_\mathrm{B}$ against $x_\mathrm{B}$.
 :::
 
-::: figure fig:pot-problem-heat-of-mixing {fig=p3-07-problem-heat-of-mixing width=0.9}
+::: figure fig:pot-problem-heat-of-mixing {fig=p3-07-problem-heat-of-mixing width=1}
 For @exr:pot-heat-of-mixing. The enthalpy of mixing of a model pair of liquids for one mole of mixture, with a ruler at 0.25.
 :::
 

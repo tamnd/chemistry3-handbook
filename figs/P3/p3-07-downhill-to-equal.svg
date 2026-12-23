@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p3-07-downhill-to-equal from figs/P3/p3-07-downhill-to-equal.py, function downhill; fig:pot-downhill-to-equal -->
-<metadata id="m3-figure">{"name": "p3-07-downhill-to-equal", "source": "figs/P3/p3-07-downhill-to-equal.py", "function": "downhill", "labels": ["fig:pot-downhill-to-equal"], "sha256": "134ff65af146fda46372212cae42e5be0b1bf3d1d2f4eefa2ed91cd8dce3ea7d", "kind": "energy-profile", "alt": "Four panels. Above, the start: the air has 8.4 mmol/L of oxygen, the water 0.05. The chemical potential is minus 4.0 kJ/mol in the air and minus 8.1 in the water, so oxygen goes into the water. Below, the end: 8.2 and 0.27 mmol/L, still very unequal, and both chemical potentials are minus 4.0 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p3-07-downhill-to-equal", "source": "figs/P3/p3-07-downhill-to-equal.py", "function": "downhill", "labels": ["fig:pot-downhill-to-equal"], "sha256": "26aceab4f96e374093726b245b7c8b6b37e6ccda0a0d1344d2e8138ce4b85554", "kind": "energy-profile", "alt": "Four panels. Above, the start: the air has 8.4 mmol/L of oxygen, the water 0.05. The chemical potential is minus 3.9 kJ/mol in the air and minus 8.2 in the water, so oxygen goes into the water. Below, the end: 8.2 and 0.27 mmol/L, still very unequal, and both chemical potentials are minus 3.9 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
