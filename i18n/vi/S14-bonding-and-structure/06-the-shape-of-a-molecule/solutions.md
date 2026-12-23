@@ -146,7 +146,7 @@ Mỗi O có hai liên kết và hai cặp riêng. Vậy là bốn nhóm, nên �
 
 *Hình vẽ phẳng.* Một H ở phía trên đoạn O-O, bên trái, còn H kia ở phía dưới, bên phải. Mũi tên của mỗi liên kết O-H đi từ O đến H. Một mũi tên chỉ lên trên và sang trái, mũi tên kia chỉ xuống dưới và sang phải. Chúng dài bằng nhau và ngược chiều, nên triệt tiêu nhau. Liên kết O-O không có mũi tên, vì hai nguyên tử của nó giống nhau. Tổng là 0 D.
 
-*Phép đo* nói 1,77 D, và đó không phải là không. Vậy hình vẽ sai. Hai nửa phân tử xoay lệch so với nhau, như hai trang của một cuốn sách đang mở.
+*Phép đo* nói 1,77 D, và đó không phải là 0. Vậy hình vẽ sai. Hai nửa phân tử xoay lệch so với nhau, như hai trang của một cuốn sách đang mở.
 
 Hãy xem điều gì đã không sai: hình dạng ở mỗi O. Việc đếm nhóm cho bạn biết góc ở một nguyên tử. Nó không nói gì về cách xoay quanh liên kết giữa hai nguyên tử.
 :::
