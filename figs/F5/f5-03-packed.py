@@ -136,7 +136,7 @@ def four_forms(c):
         u = 0.2 + len(text) * 0.079
         c.polygon([(0.2, y - 0.4), (u, y - 0.4), (u, y + 0.08), (0.2, y + 0.08)], fill=tint(CHOSEN, 0.7) if k == 3 else "#D6DAE0", color=CHOSEN if k == 3 else "muted", width=1.0, layer=FILL)
         c.text((u + 0.15, y - 0.16), STRUT + str(len(text)) + ("" if k else " characters"), pos="right", gap=0, color=CHOSEN if k == 3 else "ink")
-        n = min(len(text), 22)
+        n = min(len(text), 20)
         row(c, 0.3, y - 0.16, text[:n] if k else text[:n].rstrip())
 
 

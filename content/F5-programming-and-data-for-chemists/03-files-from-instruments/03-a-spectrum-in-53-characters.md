@@ -191,7 +191,7 @@ One character is lost. Left in the packed line, right in the plain numbers, wher
 
 Every reading behind this place is now too low by 19. In the plain form a lost digit spoils one reading and no other. So this is the price of the packing. The packed line is shorter, and it is easier to hurt.
 
-At the front of this chapter you were asked for two things, which loss is easier to mend and which one you notice. The first answer is the plain table. And the second? In the plain table a 5 between 35 and 38 stands there in peace, and only a person who looks can find it. The count of the readings is still 53 in both files. The packed file has something that the plain one lacks: the number at its end.
+At the front of this chapter you were asked for two things, which loss is easier to mend and which one you notice. The first answer is the plain table. And the second? In the plain table a 5 stands between two 38s in peace, and only a person who looks can find it. The count of the readings is still 53 in both files. The packed file has something that the plain one lacks: the number at its end.
 
 ::: figure fig:fil-last-value-checks {fig=f5-03-last-value-checks width=1}
 The last line repeats the last reading as a full value. If the steps do not end there, a sign was lost, and the program says so.

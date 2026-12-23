@@ -58,7 +58,7 @@ And here is what happens with each line of the file:
         }
 ```
 
-You know `switch` from @sec:fil-packing. This one has a condition in each case, and the first that is true is taken. Until the line with `min` comes, everything is head, and the head is not thrown away. Each line of it goes into the new file with `# raw:` in front. The last line, `final;0,217`, is no reading, so it goes there as well. A line without any number is left out and counted. All others are readings.
+You know `switch` from @sec:fil-packing. This one has a condition in each case, and the first that is true is taken. Where a case has two conditions, the comma between them means "or". Until the line with `min` comes, everything is head, and the head is not thrown away. Each line of it goes into the new file with `# raw:` in front. The last line, `final;0,217`, is no reading, so it goes there as well. A line without any number is left out and counted. All others are readings.
 
 ## Prove it {#sec:fil-mended}
 
@@ -117,9 +117,9 @@ In all three files there are 76 damaged times among 436. In each file they begin
 Now `table.Read` takes the clean file, and the first calculation of our own with it is the mean of the absorbance, 0.1134 in 133 rows. More will come in Chapter 5.
 
 ::: misconception mis:fil-small-repair (Such a small repair needs no program)
-*The idea:* it is one comma. A program for one comma is silly.
+*The idea:* it is one point too many. A program for one point is silly.
 
-*What is true:* for one comma in one file it may take longer, and you may do it by hand, if you do it in a *copy* and write into its head what you did. But repairs come in families. This one came in three files, with 13, 40 and 23 times. By the third file the hand is tired and the program is not (@sec:fil-mended).
+*What is true:* for one point in one file it may take longer, and you may do it by hand, if you do it in a *copy* and write into its head what you did. But repairs come in families. This one came in three files, with 13, 40 and 23 times. By the third file the hand is tired and the program is not (@sec:fil-mended).
 :::
 
 And sometimes no repair is allowed. When a value looks wrong and nothing in the file says what it should be, it stays as it is, and you write a remark beside it. The structure told us where the point belongs. It would not have told us that a reading of 0.0972 should be 0.0927. "It would lie better on the curve" is no reason. How to deal with such a point is the story of @sec:fil-odd-one and of a whole chapter of statistics later.
