@@ -44,7 +44,7 @@ Mọi thứ cho bài này. Hàng trên: những thứ bạn mua, và ba thứ n�
 
 **Pha hai cốc.**
 
-1. Lấy một viên vitamin C, không phải viên sủi. Nghiền nó giữa hai cái thìa rồi khuấy vào 100 mL nước. Để lọ này sang một bên. Nó dành cho những chỗ đổ ra ngoài và cho lúc cuối.
+1. Lấy một viên vitamin C, không phải loại sủi bọt. Nghiền nó giữa hai cái thìa rồi khuấy vào 100 mL nước. Để lọ này sang một bên. Nó dành cho những chỗ đổ ra ngoài và cho lúc cuối.
 2. Khuấy một ít tinh bột, chừng một đầu thìa cà phê, vào 100 mL nước nguội. Rót một nửa vào cốc N và một nửa vào cốc B.
 3. Viết "iodine, không được uống" lên một lọ có nắp. Cho vào đó 50 mL nước và thêm một giọt cồn iodine 2 phần trăm, không dùng loại đặc hơn. Đây là nước iodine. Luôn đậy nắp.
 4. Dùng ống tiêm cho 2 mL nước iodine vào cốc B, khuấy, rồi chờ một phút. Tráng ống tiêm và cho 2 mL nước thường vào cốc N.

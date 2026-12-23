@@ -23,7 +23,7 @@ Vậy mười tám nguyên tử vắng mặt không hề mất. Chúng phải n�
 Sau chương này bạn có thể:
 
 - đọc một công thức khung phân tử có đến 25 nguyên tử mà không phải đếm từng hydrogen, và viết công thức phân tử của nó;
-- vẽ khung phân tử từ một công thức viết đủ các nhóm bằng chữ;
+- vẽ khung phân tử từ một công thức cấu tạo thu gọn;
 - nói được nguyên tử nào phải viết ra, và viết kèm những gì;
 - thoáng nhìn đã nhận ra một carbon có năm liên kết;
 - từ công thức phân tử nói được số vòng và số liên kết đôi cộng lại là bao nhiêu.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="133.85pt" viewBox="0 0 378.07 133.85">
 <!-- figure f3-99-shapes from figs/F3/f3-99-shapes.py, function shapes; fig:f3-shapes -->
-<metadata id="m3-figure">{"name": "f3-99-shapes", "source": "figs/F3/f3-99-shapes.py", "function": "shapes", "labels": ["fig:f3-shapes"], "sha256": "0c5f1685f6991eaccce3b91c4dd73d31d5c490bff1745909a935696ad8cbffd7", "kind": "graph", "alt": "Three shapes of the same area with the middle part shaded, from minus u to plus u. Flat between minus a and a: u is a over the root of 3, and 57.7 percent lie inside. Triangle: u is a over the root of 6, and 65.0 percent lie inside. Bell: u is the standard deviation, and 68.3 percent lie inside."}</metadata>
+<metadata id="m3-figure">{"name": "f3-99-shapes", "source": "figs/F3/f3-99-shapes.py", "function": "shapes", "labels": ["fig:f3-shapes"], "sha256": "c0f6974f050bb2713fe37ac62798928d7513de13b0f0c45991d5ba06cc17c3c3", "kind": "graph", "alt": "Three shapes of the same area with the middle part shaded, from minus u to plus u. Flat between minus a and a: u is a over the root of 3, and 57.7 percent lie inside. Triangle: u is a over the root of 6, and 65.0 percent lie inside. Bell: u is the standard deviation, and 68.3 percent lie inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

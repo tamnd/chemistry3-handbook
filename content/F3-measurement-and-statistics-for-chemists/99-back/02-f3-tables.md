@@ -109,7 +109,7 @@ Up to $z = 3$ these shares agree with Table A-1 of the same handbook [@natrella1
 | $\chi^2$ | sum of the squares of the distances, in units of $u$ | Chapter 11 |
 | $R_\mathrm{B}$ | Birge ratio | Chapter 11 |
 | $\delta$ | isotope delta | Chapter 12 |
-| $A_\mathrm{r}$, $A_\mathrm{r}^\circ$ | atomic weight in one sample; standard atomic weight | Chapter 12 |
+| $A_\mathrm{r}$ | atomic weight, of one sample or from the table | Chapter 12 |
 | $a_\mathrm{Si}$ | edge of the cell of silicon | Chapter 13 |
 
 ## From the question to the tool

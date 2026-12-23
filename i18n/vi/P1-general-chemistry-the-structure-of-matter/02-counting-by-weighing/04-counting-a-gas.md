@@ -26,7 +26,7 @@ $$ n(\ce{H2}) = \frac{\qty{0.0813}{g}}{\qty{2.016}{g/mol}} = \qty{0.0403}{mol}, 
 Hai khối lượng hơn kém nhau 22 lần, còn hai lượng chất chỉ lệch nhau nửa phần trăm.
 :::
 
-Hãy thử với bốn khí còn lại. Phía bên phải của hình cho thấy bạn sẽ được gì: lần nào cũng 0,040 mol. Cái bình không quan tâm bên trong có khí gì. Nó chứa cùng một số phân tử.
+Hãy thử với bốn khí còn lại. Phía bên phải của hình cho thấy bạn sẽ được gì: lần nào cũng 0,040 mol. Với cái bình thì khí gì cũng thế. Nó chứa cùng một số phân tử.
 
 ::: law law:mol-avogadro (Định luật Avogadro) {evidence=xp:mol-gay-lussac lean="none: một điều rút ra từ thực nghiệm, đúng đến khoảng một phần trăm với các khí trong không khí"}
 Ở cùng nhiệt độ và cùng áp suất, những thể tích bằng nhau của hai chất khí có số phân tử bằng nhau.
@@ -55,7 +55,7 @@ Vì sao chúng phải bằng nhau gần đến thế? Muốn trả lời thì ph
 Người ta tìm ra nó khi chưa có bảng khối lượng mol nào. Bước đầu tiên là cho các khí phản ứng với nhau và chỉ đo thể tích.
 
 ::: experiment xp:mol-gay-lussac (Các chất khí gặp nhau theo số nguyên)
-Joseph Louis Gay-Lussac in những tỉ lệ này năm 1809. 100 phần oxygen dùng hết 200 phần hydrogen. 100 phần hydrogen chloride (hiđro clorua) dùng hết 100 phần ammonia. 100 phần carbon monoxide, thứ khí chết người không màu không mùi, dùng hết 50 phần oxygen, và thay vào chỗ chúng là 100 phần carbon dioxide. Tính theo khối lượng thì các con số không đơn giản: muối trắng tạo từ hydrogen chloride và ammonia có 38,35 phần trăm ammonia [@gaylussac1809].
+Joseph Louis Gay-Lussac in những tỉ lệ này năm 1809. 100 phần oxygen dùng hết 200 phần hydrogen. 100 phần hydrogen chloride (hiđro clorua) dùng hết 100 phần ammonia. 100 phần carbon monoxide, thứ khí chết người không màu không mùi, dùng hết 50 phần oxygen, và sinh ra 100 phần carbon dioxide. Tính theo khối lượng thì các con số không đơn giản: muối trắng tạo từ hydrogen chloride và ammonia có 38,35 phần trăm ammonia [@gaylussac1809].
 :::
 
 Số nguyên là dấu hiệu của những thứ đếm được. Hai năm sau, Amedeo Avogadro nêu lí do: thể tích chính là số đếm, và một phân tử gặp một, hai hoặc ba phân tử khác. Rồi ông gặp một điều khó, mà là một điều khó rất hay. Nước, khi còn là hơi, có thể tích gấp *hai lần* thể tích oxygen [@avogadro1811].
@@ -107,7 +107,7 @@ Không khí là hỗn hợp, phần lớn là $\ce{N2}$ và $\ce{O2}$, và một
 $$ m = n\,M = \frac{\qty{50000}{L}}{\qty{24.79}{L/mol}} \times \qty{28.97}{g/mol} = \qty{5.8e4}{g}. $$
 :::
 
-Đó là 58 kg, bằng một người lớn. Bạn đoán có gần không? Phần đông nghĩ không khí chẳng là gì, vì nó không đè lên cái cân đứng ngay trong nó.
+Đó là 58 kg, bằng một người lớn. Bạn đoán có gần không? Phần đông nghĩ không khí chẳng nặng gì, vì nó không đè lên cái cân đứng ngay trong nó.
 
 Còn trong người bạn có bao nhiêu? Một hơi thở nhẹ của người lớn chừng nửa lít. Trong một nghiên cứu trên bốn người, trung bình là 0,52 L [@west1975].
 

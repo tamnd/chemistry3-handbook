@@ -167,19 +167,19 @@ The shares are as 1 to 1.20, so the plant in Alaska has to pump 20 percent more.
 :::
 
 ::: answer exr:awt-close-masses
-$u(x_2) = r\,\overline{m}/(m_2 - m_1)$. This is 0.007 for lithium and 0.10 for thallium. Thallium needs $r = 0.0001$.
+$u(x_2) = r\,\bar{m}/(m_2 - m_1)$. This is 0.007 for lithium and 0.10 for thallium. Thallium needs $r = 0.0001$.
 :::
 
 ::: hint exr:awt-close-masses
-How large is $u(\overline{m})$ if the balance is good to a fixed part of the value?
+How large is $u(\bar{m})$ if the balance is good to a fixed part of the value?
 :::
 
 ::: solution exr:awt-close-masses
-If the relative uncertainty is $r$, then $u(\overline{m}) = r\,\overline{m}$. Put this into @eq:awt-share-uncertainty:
-$$ u(x_2) = r\,\frac{\overline{m}}{m_2 - m_1}. $$
+If the relative uncertainty is $r$, then $u(\bar{m}) = r\,\bar{m}$. Put this into @eq:awt-share-uncertainty:
+$$ u(x_2) = r\,\frac{\bar{m}}{m_2 - m_1}. $$
 For lithium the fraction is $6.94/1.001 = 6.9$, and for thallium it is $204.38/2.002 = 102$. With $r = 0.001$ the shares are known to 0.007 and to 0.10. The second is nearly worthless: the share of the heavy thallium could be 0.6 or 0.8. In the figure the slopes tell the same story. A thousandth of a large number is wide on an axis that shows only two units.
 
-For $u(x_2) = 0.01$ you need $r = 0.01/102 = 0.0001$. Most values of the lead story have two or three decimals, so these chemists trusted their weighings even further than that. So the fraction $\overline{m}/(m_2 - m_1)$ says how much worse the share is than the weighing. For isotopes one unit apart it is the mass number itself.
+For $u(x_2) = 0.01$ you need $r = 0.01/102 = 0.0001$. Most values of the lead story have two or three decimals, so these chemists trusted their weighings even further than that. So the fraction $\bar{m}/(m_2 - m_1)$ says how much worse the share is than the weighing. For isotopes one unit apart it is the mass number itself.
 :::
 
 ::: answer exr:awt-seller-of-lithium

@@ -27,7 +27,7 @@ The data labs and many figures use measurements of other people. Each set stands
 | `tn1900-milk` | the fat of 45 samples of milk by two methods [@possolo2015] |
 | `tn1900-so2` | sulfur dioxide in gas cylinders [@possolo2015] |
 | `usgs-rivers-2000` | heavy hydrogen and oxygen in 391 rivers [@usgsrivers2000] |
-| `youden-sp672` | a rod, a paper and a balance, from Youden's book [@youden1984] |
+| `youden-sp672` | the thickness of a paper, the magnesium in a rod and 15 values of the distance to the Sun, from Youden's book [@youden1984] |
 
 Volume P2 lends the table of river waters of Chapter 2 [@hem1985].
 

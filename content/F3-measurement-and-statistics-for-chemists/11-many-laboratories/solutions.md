@@ -149,7 +149,7 @@ All weights are $1/u^2$, and they cancel. Then $\chi^2 = (N-1)\,s^2/u^2$, so $R_
 :::
 
 ::: solution exr:man-equal-votes
-Each weight is $w = 1/u^2$. In the weighted mean it stands in front of both sums and cancels: $w\sum x_i/(Nw) = \sum x_i/N$. The uncertainty is $1/\sqrt{Nw} = u/\sqrt{N}$. For the ratio, $\chi^2 = \sum (x_i-\overline{x})^2/u^2$, and the sum is $(N-1)s^2$ by the definition of $s$. So $R_\mathrm{B} = \sqrt{\chi^2/(N-1)} = s/u$. In words: the ratio compares the scatter that you see with the scatter that was promised. With unequal bars it does the same, and each value is measured with its own bar.
+Each weight is $w = 1/u^2$. In the weighted mean it stands in front of both sums and cancels: $w\sum x_i/(Nw) = \sum x_i/N$. The uncertainty is $1/\sqrt{Nw} = u/\sqrt{N}$. For the ratio, $\chi^2 = \sum (x_i-\bar{x})^2/u^2$, and the sum is $(N-1)s^2$ by the definition of $s$. So $R_\mathrm{B} = \sqrt{\chi^2/(N-1)} = s/u$. In words: the ratio compares the scatter that you see with the scatter that was promised. With unequal bars it does the same, and each value is measured with its own bar.
 :::
 
 ::: answer exr:man-too-good

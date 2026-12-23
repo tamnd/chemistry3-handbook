@@ -1,0 +1,15 @@
+id: 1-ethoxyethyl-hydroperoxide
+name: 1-ethoxyethyl hydroperoxide
+formula: C4H10O3
+charge: 0
+smiles: "CCOC(C)OO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.103, -0.643]
+    - [-1.237, -0.143]
+    - [-0.371, -0.643]
+    - [0.495, -0.143]
+    - [1.361, -0.643]
+    - [0.495, 0.857]
+    - [1.361, 1.357]

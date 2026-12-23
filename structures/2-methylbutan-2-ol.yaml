@@ -1,0 +1,14 @@
+id: 2-methylbutan-2-ol
+name: 2-methylbutan-2-ol
+formula: C5H12O
+charge: 0
+smiles: "CCC(C)(C)O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.443, 0]
+    - [-0.577, 0.5]
+    - [0.289, 0]
+    - [-0.211, -0.866]
+    - [0.789, 0.866]
+    - [1.155, -0.5]
