@@ -48,9 +48,9 @@ Now you also see the surface from the opening. Nobody paints anything. The squar
 ## Anna, Ben and the light {#sec:uni-anna-ben-light}
 
 Take $x = 1$ cm $= 0.01$ m, and take $C = 1$ for the moment. Ben's number gives
-$$ t = \frac{(0.01\,\mathrm{m})^2}{2.296 \times 10^{-9}\,\mathrm{m^2/s}} = 4.4 \times 10^{4}\,\mathrm{s}, $$
+$$ t = \frac{(\qty{0.01}{}\,\mathrm{m})^2}{\qty{2.296}{} \times 10^{-9}\,\mathrm{m^2/s}} = \qty{4.4}{} \times 10^{4}\,\mathrm{s}, $$
 and this is 12 hours. Anna's number gives
-$$ t = \frac{(0.01\,\mathrm{m})^2}{2.296 \times 10^{9}\,\mathrm{m^2/s}} = 4.4 \times 10^{-14}\,\mathrm{s}. $$
+$$ t = \frac{(\qty{0.01}{}\,\mathrm{m})^2}{\qty{2.296}{} \times 10^{9}\,\mathrm{m^2/s}} = \qty{4.4}{} \times 10^{-14}\,\mathrm{s}. $$
 
 Can a molecule cross a centimetre in that time? Its speed would be 0.01 m divided by $4.4 \times 10^{-14}$ s, which is $2.3 \times 10^{11}$ m/s. Light has $3.0 \times 10^{8}$ m/s. The molecule would be about 770 times as fast as light. @fig:uni-two-answers has both results on one scale. Ben is right.
 
@@ -68,7 +68,7 @@ Now look at your two predictions. One centimetre takes about half a day. And two
 | --- | ---: |
 | 1 nm, three or four molecules | $4.4 \times 10^{-10}$ s |
 | 1 µm, a small bacterium | 0.44 ms |
-| 0.1 mm, a thin hair | 4.4 s |
+| 0.1 mm, a thick hair | 4.4 s |
 | 1 mm | 7 min |
 | 1 cm | 12 h |
 | 10 cm, a glass | 50 days |
@@ -101,7 +101,7 @@ Solve for $\varepsilon$, as in @fig:uni-cell-as-area (a):
 $$ \varepsilon = \frac{A}{c\,l}, \qquad\text{with the unit}\qquad \frac{1}{\mathrm{(mol/L)\,cm}} = \frac{\mathrm{L}}{\mathrm{mol\,cm}}. $$
 
 This looks like nothing at all. But a litre is 1000 cm³, and one of the three centimetres cancels:
-$$ 1.30 \times 10^{5}\,\frac{\mathrm{L}}{\mathrm{mol\,cm}} \times \frac{1000\,\mathrm{cm^3}}{1\,\mathrm{L}} = 1.30 \times 10^{8}\,\frac{\mathrm{cm^2}}{\mathrm{mol}}. $$
+$$ \qty{1.30}{} \times 10^{5}\,\frac{\mathrm{L}}{\mathrm{mol\,cm}} \times \frac{1000\,\mathrm{cm^3}}{1\,\mathrm{L}} = \qty{1.30}{} \times 10^{8}\,\frac{\mathrm{cm^2}}{\mathrm{mol}}. $$
 It is an *area* for each mole. Divide by Avogadro's constant, and you have the area for one molecule: $2.2 \times 10^{-16}\,\mathrm{cm^2}$, or 0.022 nm². So $\varepsilon$ tells how large a molecule looks to the light, up to a pure number.
 
 *Test:* A molecule of a dye has a size of about one nanometre, so its area is near 1 nm². The light sees a few hundredths of it. That is less than the whole, and not less by a factor of a million. It is possible.
@@ -141,7 +141,7 @@ The equation for real gases as a set of boxes. In each bracket the two terms mus
 :::
 
 The units say even more. What is $a$ divided by $b$? It is L bar/mol, and a litre-bar is an energy. So $a/b$ is an energy for each mole. For carbon dioxide, with $a = 3.66$ L² bar/mol² and $b = 0.0428$ L/mol,
-$$ \frac{a}{b} = 85.5\,\frac{\mathrm{L\,bar}}{\mathrm{mol}} \times \frac{100\,\mathrm{J}}{1\,\mathrm{L\,bar}} = 8.55\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
+$$ \frac{a}{b} = \qty{85.5}{}\,\frac{\mathrm{L\,bar}}{\mathrm{mol}} \times \frac{100\,\mathrm{J}}{1\,\mathrm{L\,bar}} = \qty{8.55}{}\,\frac{\mathrm{kJ}}{\mathrm{mol}}. $$
 The constant $a$ was put into the law because molecules pull at each other. An energy per mole is what you would expect from a pull. The unit has reminded us of what the constant is for.
 
 ::: check chk:the-units-check-the-equation
