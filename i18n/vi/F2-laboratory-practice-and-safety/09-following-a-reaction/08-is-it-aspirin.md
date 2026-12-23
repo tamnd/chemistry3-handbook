@@ -22,7 +22,7 @@ Hãy đọc phần này trước.
 - **Nguy hiểm, ethyl acetate:** hơi và chất lỏng rất dễ cháy. Gây kích ứng mắt nghiêm trọng, và có thể gây buồn ngủ hoặc chóng mặt.
 - **Nguy hiểm, salicylic acid:** có hại nếu nuốt phải. Gây tổn thương mắt nghiêm trọng, và nghi ngờ là có hại đến trẻ chưa sinh.
 - **Cảnh báo, aspirin:** chất này không có mục nào trong danh mục của châu Âu. Nhiều công ty báo rằng nó có hại nếu nuốt phải và gây kích ứng da, mắt và đường hô hấp [@pubchem2026]. Một chất lấy từ phòng thí nghiệm không bao giờ là thuốc, và không ai nuốt nó.
-- **Tủ hút:** các chai, bình chạy và bản còn ướt luôn ở trong đó. Trong cùng tủ hút không có ngọn lửa nào và không có bếp điện nào, vì cả hai điểm chớp cháy đều dưới 0 °C (@sec:tlc-in-a-hood).
+- **Tủ hút:** các chai, bình chạy và bản còn ướt luôn ở trong đó. Trong cùng tủ hút không có ngọn lửa nào và không có bếp điện nào, vì cả hai điểm chớp cháy đều dưới 0 °C (@sec:tlc-in-a-hood). Ở Việt Nam, khi có cháy hãy gọi 114, và nếu không gọi được thì gọi 113.
 - **Đèn:** tia của nó làm bỏng mắt và da, mà lúc ấy không ai cảm thấy gì. Đèn luôn nằm trong hộp kín, và không ai nhìn vào đèn hay đưa tay xuống dưới đèn.
 - **Đeo:** kính bảo hộ kín, trong suốt thời gian làm và cả khi rửa dụng cụ, vì salicylic acid có thể làm hỏng mắt vĩnh viễn. Tất cả mọi người trong phòng đều đeo kính ấy và mặc áo choàng. Tay thì đeo găng nitrile, và thay găng ngay khi chất lỏng rơi vào.
 - **Dính vào mắt hoặc vào da:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng. Có những chất cần cách xử lí khác, vì thế bạn phải gọi và đọc tên trên nhãn cho họ nghe. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
