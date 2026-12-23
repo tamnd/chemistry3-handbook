@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="205.27pt" viewBox="0 0 374.02 205.27">
 <!-- figure a2-07-two-neighbours-add from figs/A2/a2-07-two-neighbours-add.py, function add; fig:shi-two-neighbours-add -->
-<metadata id="m3-figure">{"name": "a2-07-two-neighbours-add", "source": "figs/A2/a2-07-two-neighbours-add.py", "function": "add", "labels": ["fig:shi-two-neighbours-add"], "sha256": "a97f291ef17aab3ed24433fc2b721af8a7689cc62dec0c54316dcb8d1d4152d7", "kind": "graph", "alt": "A graph of the shift against the number of chlorine atoms on one carbon atom. The points are methane 0.22, chloromethane 3.0, dichloromethane 5.30 and trichloromethane 7.26. A dashed line with equal steps goes above them and reaches 8.6."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-two-neighbours-add", "source": "figs/A2/a2-07-two-neighbours-add.py", "function": "add", "labels": ["fig:shi-two-neighbours-add"], "sha256": "c58b5ba20c2f1af4f25b92bdfcacf994ac4d47c12c78ad270a94bab4c46abe35", "kind": "graph", "alt": "A graph of the shift against the number of chlorine atoms on one carbon atom. The points are methane 0.22, chloromethane 3.0, dichloromethane 5.30 and trichloromethane 7.26. A dashed line with equal steps goes above them and reaches 8.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -220,17 +220,17 @@
 <use xlink:href="#glyph-0-18" x="199.768" y="64.811"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="71.752" y="173.418"/>
-<use xlink:href="#glyph-0-25" x="77.524" y="173.418"/>
+<use xlink:href="#glyph-0-24" x="85.395" y="164.775"/>
+<use xlink:href="#glyph-0-25" x="91.167" y="164.775"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="84.046" y="175.295"/>
+<use xlink:href="#glyph-1-0" x="97.689" y="166.651"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="89.546" y="173.418"/>
-<use xlink:href="#glyph-0-26" x="93.7" y="173.418"/>
-<use xlink:href="#glyph-0-2" x="95.666" y="173.418"/>
-<use xlink:href="#glyph-0-2" x="99.821" y="173.418"/>
+<use xlink:href="#glyph-0-0" x="103.189" y="164.775"/>
+<use xlink:href="#glyph-0-26" x="107.343" y="164.775"/>
+<use xlink:href="#glyph-0-2" x="109.309" y="164.775"/>
+<use xlink:href="#glyph-0-2" x="113.464" y="164.775"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-24" x="155.107" y="127.01"/>

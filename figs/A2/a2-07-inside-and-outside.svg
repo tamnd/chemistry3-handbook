@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.87pt" viewBox="0 0 378.1 201.87">
 <!-- figure a2-07-inside-and-outside from figs/A2/a2-07-inside-and-outside.py, function inside; fig:shi-inside-and-outside -->
-<metadata id="m3-figure">{"name": "a2-07-inside-and-outside", "source": "figs/A2/a2-07-inside-and-outside.py", "function": "inside", "labels": ["fig:shi-inside-and-outside"], "sha256": "5e0b29adda02fcffd86167a243789157b3090b258e12b1bf9c724123710d17fa", "kind": "structure", "alt": "On the left the large ring of eighteen carbon atoms, with twelve hydrogens outside in blue and six inside in red. On the right a sheet from 10 to minus 4 ppm: a tall signal of the twelve outer hydrogens at 9.25 and one of the six inner ones at minus 2.9."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-inside-and-outside", "source": "figs/A2/a2-07-inside-and-outside.py", "function": "inside", "labels": ["fig:shi-inside-and-outside"], "sha256": "b044ff1dc65d221f95f18f5c151f3673d135fa9e6dadf3ec8a01c62b3dd8e680", "kind": "structure", "alt": "On the left the large ring of eighteen carbon atoms, with twelve hydrogens outside in blue and six inside in red. On the right a sheet from 10 to minus 4 ppm: a tall signal of the twelve outer hydrogens at 9.25 and one of the six inner ones at minus 2.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -141,7 +141,7 @@
 <path fill="none" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 203.78 -164.67 L 370.04 -164.67 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
 <path fill="none" stroke-width="2.391" stroke="#1d4ed8" stroke-miterlimit="10" d="M 212.72 -164.67 L 212.72 -68.4 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
 <path fill="none" stroke-width="2.391" stroke="#be123c" stroke-miterlimit="10" d="M 356.97 -164.67 L 356.97 -116.54 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
-<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 322.53 -164.67 L 322.53 -74.41 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
+<path fill="none" stroke-width="0.797" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 322.53 -164.67 L 322.53 -114.12 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 203.78 -167.16 L 203.78 -162.17 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 227.54 -167.16 L 227.54 -162.17 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 251.3 -167.16 L 251.3 -162.17 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.726)"/>
@@ -269,18 +269,18 @@
 <use xlink:href="#glyph-0-17" x="213.528" y="67.212"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-18" x="320.728" y="103.636"/>
+<use xlink:href="#glyph-0-18" x="329.014" y="103.636"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-0" x="327.124" y="103.636"/>
+<use xlink:href="#glyph-0-0" x="335.41" y="103.636"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-3" x="335.89" y="103.636"/>
-<use xlink:href="#glyph-0-5" x="338.314" y="103.636"/>
-<use xlink:href="#glyph-0-1" x="343.162" y="103.636"/>
-<use xlink:href="#glyph-0-3" x="346.651" y="103.636"/>
-<use xlink:href="#glyph-0-13" x="349.075" y="103.636"/>
-<use xlink:href="#glyph-0-14" x="353.601" y="103.636"/>
+<use xlink:href="#glyph-0-3" x="344.176" y="103.636"/>
+<use xlink:href="#glyph-0-5" x="346.6" y="103.636"/>
+<use xlink:href="#glyph-0-1" x="351.448" y="103.636"/>
+<use xlink:href="#glyph-0-3" x="354.937" y="103.636"/>
+<use xlink:href="#glyph-0-13" x="357.361" y="103.636"/>
+<use xlink:href="#glyph-0-14" x="361.887" y="103.636"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-2-0" x="346.337" y="115.231"/>
@@ -291,11 +291,11 @@
 <use xlink:href="#glyph-0-15" x="358.261" y="115.231"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-19" x="312.241" y="70.747"/>
-<use xlink:href="#glyph-0-14" x="316.034" y="70.747"/>
-<use xlink:href="#glyph-0-20" x="320.032" y="70.747"/>
+<use xlink:href="#glyph-0-19" x="312.241" y="110.367"/>
+<use xlink:href="#glyph-0-14" x="316.034" y="110.367"/>
+<use xlink:href="#glyph-0-20" x="320.032" y="110.367"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="323.297" y="70.747"/>
+<use xlink:href="#glyph-0-10" x="323.297" y="110.367"/>
 </g>
 </svg>

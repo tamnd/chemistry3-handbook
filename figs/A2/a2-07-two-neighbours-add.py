@@ -22,4 +22,4 @@ def add(c):
         if n > 1:
             c.segment((x, y), at(n, SHIFTS[0] + n * step), color=PROTON, width=0.7, dash="dotted")
         c.circle((x, y), 0.12, color=PROTON, fill=PROTON)
-        c.text((x + 0.25, y - 0.2 if n else y + 0.12), STRUT + f"{name}  {v:.2f}" if v != 3.0 else STRUT + f"{name}  3.0", pos="right", gap=0)
+        c.text((x + (0.25 if n else 0.75), y - 0.2 if n else y + 0.12), STRUT + f"{name}  {v:.2f}" if v != 3.0 else STRUT + f"{name}  3.0", pos="right", gap=0)

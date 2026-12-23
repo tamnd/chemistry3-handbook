@@ -21,9 +21,9 @@ Table: The ruler of the protons: shift in ppm of a hydrogen on the carbon atom b
 
 Do not learn it by heart. Look for the order in it.
 
-- **Down the table** the neighbour pulls more. A chain does little, and oxygen does much.
-- **Across the table**, from $\ce{CH3}$ to $\ce{CH}$, each hydrogen that is replaced by carbon adds 0.3 to 0.8 ppm. Carbon pulls a little harder than hydrogen does.
-- **The oxygen of an ester** pulls harder than the one of an alcohol. The C=O next to it pulls at the same oxygen atom, so this oxygen takes more from the other side.
+- *Down the table* the neighbour pulls more. A chain does little, and oxygen does much.
+- *Across the table*, from $\ce{CH3}$ to $\ce{CH}$, each hydrogen that is replaced by carbon adds 0.3 to 0.8 ppm. Carbon pulls a little harder than hydrogen does.
+- *The oxygen of an ester* pulls harder than the one of an alcohol. The C=O next to it pulls at the same oxygen atom, so this oxygen takes more from the other side.
 
 Some hydrogens do not sit beside a group. They are a part of it. Hydrogens on a C=C stand between about 4.8 and 7.7 ppm. Those on a ring of benzene stand between about 6.4 and 8.1. The hydrogen of an aldehyde is near 9.5 on a chain and near 10 on a ring. And the hydrogens on oxygen and nitrogen have no fixed place at all. They can stand almost anywhere, and Chapter 9 makes a case of them.
 

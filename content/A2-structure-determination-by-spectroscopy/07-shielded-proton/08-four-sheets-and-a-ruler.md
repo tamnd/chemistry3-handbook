@@ -20,7 +20,7 @@ Sheet C is a mixture with equally many molecules of both. Sheet D is a mixture w
 
 1. *Test the ruler.* Measure the distance from 0 to 8 on the axis of sheet A in millimetres. How many ppm is one millimetre? Your copy of the page can be larger or smaller than ours, and that does not matter.
 2. *Read the places.* Measure from 0 to the middle of each signal, on sheets A and B. Turn the millimetres into ppm. Estimate how well you can read: half a millimetre is how many ppm?
-3. *Change the magnet.* How many hertz from the reference is each signal, at 60 MHz and at 500 MHz?
+3. *Change the instrument.* How many hertz from the reference is each signal, at 60 MHz and at 500 MHz?
 4. *Weigh with squares.* Count the squares under each signal on all four sheets. Count a square that is more than half covered as one, and leave the others out. Then check with the formula of a triangle.
 5. *Make the scale.* On sheet A divide each area by its number of protons. Do the two signals agree? On sheet C, do the same for both substances. They should agree again. Do they?
 6. *Read the unknown.* How many molecules of 1,4-dimethylbenzene are there on sheet D for each molecule of cyclohexane?

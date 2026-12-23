@@ -14,7 +14,7 @@ def pushes(c):
     letters_at(c, d, NAME, ((4, "a", ALIEN), (9, "a", ALIEN), (5, "b", CLOUD), (8, "b", CLOUD)))
     v = {round(r[0], 2) for r in shifts(582)}
     assert {7.76, 6.93} <= v
-    s = Sheet(c, (6.6, 13.2, 1.15, 5.35), 8.2, 6.6, "proton", (8, 7.5, 7), "shift in ppm", mark=False)
+    s = Sheet(c, (6.6, 13.2, 1.24, 5.4), 8.2, 6.6, "proton", (8, 7.5, 7), "shift in ppm", mark=False)
     s.bar(7.37, 0.86, colour=GREY, width=1.2, dash="dashed")
     s.name(7.37, 0.86, "benzene 7.37", colour=GREY)
     for v, word, ink in ((7.76, "a", ALIEN), (6.93, "b", CLOUD)):

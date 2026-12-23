@@ -29,7 +29,7 @@ So the nucleus never feels the whole field. It feels what the cloud leaves.
 ::: definition def:shi-nuclear-shielding (Shielding of a nucleus) {lean="none: a name for a measured ratio"}
 The electrons round a nucleus make a small field against the field $B_0$ of the magnet. The nucleus feels only
 $$ B = B_0\,(1 - \sigma) . $$ {#eq:shi-shielded-field}
-The number $\sigma$ is the **shielding of the nucleus**. It has no unit, and it belongs to one place in one molecule. More electrons round the nucleus mean a larger $\sigma$.
+The number $\sigma$ is the **shielding of a nucleus**. It has no unit, and it belongs to one place in one molecule. More electrons round the nucleus mean a larger $\sigma$.
 :::
 
 How large is it? For the protons in water the shielding is known well: $25.67 \times 10^{-6}$ [@codata2022]. In a magnet of 9.40 T the cloud takes away 0.00024 T, about five times the field of the Earth. A compass needle would notice it, and it is only 26 millionths of the magnet. Now you see why Chapter 6 needed an instrument that can tell parts of a million, and why it gave the shift in ppm.
@@ -58,7 +58,7 @@ because $1 - \sigma_\mathrm{ref}$ is 1 to better than one part in ten thousand. 
 
 Test it with water. In heavy water its signal stands at 4.79 ppm [@fulmer2010]. So the protons of the reference have a shielding of about $25.7 + 4.8 = 30.5$ ppm. A proton with no electron at all would then stand near 30 ppm, far outside the sheet. No proton in a molecule gets there. Even a strong neighbour takes only a part of the crowd away.
 
-You will meet two old words in papers. In the first instruments people changed the field and kept the frequency. A well shielded proton needed a stronger field, so the right side was called **upfield** and the left side **downfield**. The instruments have changed, and the words have stayed. This book says "to the right" and "to the left".
+You will meet two old words in papers. In the first instruments people changed the field and kept the frequency. A well shielded proton needed a stronger field, so the right side was called *upfield* and the left side *downfield*. The instruments have changed, and the words have stayed. This book says "to the right" and "to the left".
 
 ## The neighbour pulls {#sec:shi-neighbour-pulls}
 

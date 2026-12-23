@@ -11,7 +11,7 @@ THREE = (("butane", "0.9", 0.88, "CH$_{3}$ on a chain"), ("toluene", "2.4", 2.36
 def field(c):
     page(c, FULL, 3.6)
     strip(c, 0, WIDE, 9.02, 7)
-    s = Sheet(c, (0.6, WIDE - 0.6, 1.15, 2.45), 4, 0, "proton", range(5), "shift of the CH$_{3}$ in ppm", mark=False)
+    s = Sheet(c, (0.6, WIDE - 0.6, 1.24, 2.5), 4, 0, "proton", range(5), "shift of the CH$_{3}$ in ppm", mark=False)
     for k, (name, word, v, about) in enumerate(reversed(THREE)):
         x = 2.4 + 4.35 * k
         draw(c, name, x, 5.0, 0.72, letters=(1,), highlight=(1,))

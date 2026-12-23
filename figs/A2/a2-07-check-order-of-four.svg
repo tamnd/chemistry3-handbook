@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="116.72pt" viewBox="0 0 386.72 116.72">
 <!-- figure a2-07-check-order-of-four from figs/A2/a2-07-check-order-of-four.py, function four; fig:shi-check-four -->
-<metadata id="m3-figure">{"name": "a2-07-check-order-of-four", "source": "figs/A2/a2-07-check-order-of-four.py", "function": "four", "labels": ["fig:shi-check-four"], "sha256": "9d5cfd484ad3541a844e4822e56d16c33d4d3f6cb8e9c5c7575e41c69e8e6b42", "kind": "structure", "alt": "Four formulas with the letters A to D. A is butane with one CH3 at its end in colour. B is toluene with its CH3 in colour. C is chloromethane with its CH3 in colour. D is methyl propanoate with the CH3 on the oxygen atom in colour."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-check-order-of-four", "source": "figs/A2/a2-07-check-order-of-four.py", "function": "four", "labels": ["fig:shi-check-four"], "sha256": "f4d3205e66a8699034442cf039381628c429d410ddd18fe1b750f42ff114b744", "kind": "structure", "alt": "Four formulas with the letters A to D. A is butane with one CH3 at its end in colour. B is toluene with its CH3 in colour. C is chloromethane with its CH3 in colour. D is methyl propanoate with the CH3 on the oxygen atom in colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,7 +174,7 @@
 <g fill="#0f6868">
 <use xlink:href="#glyph-1-0" x="220.643" y="67.75"/>
 </g>
-<g fill="#1d4ed8">
+<g fill="#418058">
 <use xlink:href="#glyph-0-1" x="244.127" y="65.871"/>
 <use xlink:href="#glyph-0-11" x="249.905" y="65.871"/>
 </g>
@@ -198,10 +198,10 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="327.778" y="14.271"/>
 </g>
-<g fill="#1d4ed8">
+<g fill="#c30503">
 <use xlink:href="#glyph-0-17" x="327.773" y="81.764"/>
 </g>
-<g fill="#1d4ed8">
+<g fill="#c30503">
 <use xlink:href="#glyph-0-17" x="346.126" y="49.979"/>
 </g>
 <g fill="#0f6868">

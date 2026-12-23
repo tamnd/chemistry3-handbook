@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure a2-07-mixture from figs/A2/a2-07-mixture.py, function mixture; fig:shi-mixture -->
-<metadata id="m3-figure">{"name": "a2-07-mixture", "source": "figs/A2/a2-07-mixture.py", "function": "mixture", "labels": ["fig:shi-mixture"], "sha256": "0b66f86beb4c034921f320d6e041e53ea06e5108a26e24ddccec37bd6549dd14", "kind": "spectrum", "alt": "Above, a sheet with two signals: at 2.1 ppm the first substance with an area of 30, made by 3 protons, and at 1.2 ppm the second with an area of 45, made by 9 protons. Below, two bars of blocks: 30 divided by 3 is 10, and 45 divided by 9 is 5."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-mixture", "source": "figs/A2/a2-07-mixture.py", "function": "mixture", "labels": ["fig:shi-mixture"], "sha256": "8256197e2ee7fa48554402770ef14e195c603b10e3be3edb08f5cd42d85aece8", "kind": "spectrum", "alt": "Above, a sheet with two signals: at 2.1 ppm the first substance with an area of 30, made by 3 protons, and at 1.2 ppm the second with an area of 45, made by 9 protons. Below, two bars of blocks: 30 divided by 3 is 10, and 45 divided by 9 is 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -211,16 +211,16 @@
 <use xlink:href="#glyph-1-11" x="228.689" y="131.499"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-12" x="105.601" y="56.68"/>
-<use xlink:href="#glyph-1-9" x="109.688" y="56.68"/>
+<use xlink:href="#glyph-1-12" x="105.601" y="53.824"/>
+<use xlink:href="#glyph-1-9" x="109.688" y="53.824"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-7" x="112.953" y="56.68"/>
-<use xlink:href="#glyph-1-12" x="116.951" y="56.68"/>
+<use xlink:href="#glyph-1-7" x="112.953" y="53.824"/>
+<use xlink:href="#glyph-1-12" x="116.951" y="53.824"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-1-13" x="123.265" y="56.68"/>
-<use xlink:href="#glyph-1-14" x="127.424" y="56.68"/>
+<use xlink:href="#glyph-1-13" x="123.265" y="53.824"/>
+<use xlink:href="#glyph-1-14" x="127.424" y="53.824"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-1-15" x="91.655" y="86.709"/>
@@ -230,16 +230,16 @@
 <use xlink:href="#glyph-2-0" x="103.962" y="88.588"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-12" x="210.562" y="35.133"/>
-<use xlink:href="#glyph-1-9" x="214.65" y="35.133"/>
+<use xlink:href="#glyph-1-12" x="210.562" y="32.277"/>
+<use xlink:href="#glyph-1-9" x="214.65" y="32.277"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-7" x="217.914" y="35.133"/>
-<use xlink:href="#glyph-1-12" x="221.912" y="35.133"/>
+<use xlink:href="#glyph-1-7" x="217.914" y="32.277"/>
+<use xlink:href="#glyph-1-12" x="221.912" y="32.277"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-17" x="228.227" y="35.133"/>
-<use xlink:href="#glyph-1-18" x="232.386" y="35.133"/>
+<use xlink:href="#glyph-1-17" x="228.227" y="32.277"/>
+<use xlink:href="#glyph-1-18" x="232.386" y="32.277"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-1-13" x="190.222" y="86.709"/>

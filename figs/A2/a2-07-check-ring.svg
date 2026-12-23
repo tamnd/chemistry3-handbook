@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure a2-07-check-ring from figs/A2/a2-07-check-ring.py, function check_ring; fig:shi-check-ring -->
-<metadata id="m3-figure">{"name": "a2-07-check-ring", "source": "figs/A2/a2-07-check-ring.py", "function": "check_ring", "labels": ["fig:shi-check-ring"], "sha256": "c083fea6d232a97a1eaf790df984134ed54ddf4ee29e75ecaca9a2087040ec7f", "kind": "structure", "alt": "The formula of vanillin: a ring with CHO at one end, OH at the other end and an OCH3 beside the OH. Letters a to f stand at the CHO, at the three hydrogens of the ring, at the OCH3 and at the OH."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-check-ring", "source": "figs/A2/a2-07-check-ring.py", "function": "check_ring", "labels": ["fig:shi-check-ring"], "sha256": "889ae3ccb855497039d00b03b10689ad664feabe64f376a1fea7ba95d6f52c09", "kind": "structure", "alt": "The formula of vanillin: a ring with CHO at one end, OH at the other end and an OCH3 beside the OH. Letters a to f stand at the CHO, at the three hydrogens of the ring, at the OCH3 and at the OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -62,7 +62,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 148.48 -124.81 C 148.48 -121.05 145.43 -118.01 141.68 -118.01 C 137.92 -118.01 134.87 -121.05 134.87 -124.81 C 134.87 -128.57 137.92 -131.62 141.68 -131.62 C 145.43 -131.62 148.48 -128.57 148.48 -124.81 Z M 148.48 -124.81 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 </g>
-<path fill="#ffffff" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 137.42 -20.64 C 137.42 -16.88 134.38 -13.83 130.62 -13.83 C 126.87 -13.83 123.82 -16.88 123.82 -20.64 C 123.82 -24.4 126.87 -27.44 130.62 -27.44 C 134.38 -27.44 137.42 -24.4 137.42 -20.64 Z M 137.42 -20.64 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
+<path fill="#ffffff" stroke-width="0.996" stroke="#1d4ed8" stroke-miterlimit="10" d="M 124.39 -27.01 C 124.39 -23.26 121.34 -20.21 117.58 -20.21 C 113.83 -20.21 110.78 -23.26 110.78 -27.01 C 110.78 -30.77 113.83 -33.82 117.58 -33.82 C 121.34 -33.82 124.39 -30.77 124.39 -27.01 Z M 124.39 -27.01 " transform="matrix(0.997, 0, 0, -0.997, 3.047, 2.552)"/>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-0" x="141.122" y="88.867"/>
 </g>
@@ -91,6 +91,6 @@
 <use xlink:href="#glyph-0-6" x="142.261" y="129.137"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-7" x="131.855" y="25.305"/>
+<use xlink:href="#glyph-0-7" x="118.858" y="31.662"/>
 </g>
 </svg>
