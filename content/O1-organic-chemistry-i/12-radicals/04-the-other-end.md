@@ -51,7 +51,7 @@ You can meet the lower row under the name *anti-Markovnikov addition*. It sounds
 *Check.* Both products have the formula $\ce{C4H9Br}$, the alkene plus HBr. And both carbon skeletons are the one of the alkene: nothing has moved, in contrast to some cations (@def:alk-rearrangement).
 :::
 
-One thing in this story should trouble you. In @sec:rad-beside a bromine atom took the hydrogen atom beside a double bond. Propene has three of these. Why does the bromine atom not take one here? It does. That step costs only $372 - 366 = \qty{6}{kJ/mol}$. But the radical that it leaves meets hydrogen bromide on every side, and it takes the hydrogen atom back and gains the same 6. Nothing has happened, and the bromine atom is free for the double bond. Where there is much HBr, the adding wins. Where there is bromine and hardly any HBr, the place beside the double bond wins.
+One thing in this story should trouble you. In @sec:rad-beside a bromine atom took the hydrogen atom beside a double bond. Propene has three of these. Why does the bromine atom not take one here? It does. That step costs only $\qty{372}{kJ/mol} - \qty{366}{kJ/mol} = \qty{6}{kJ/mol}$. But the radical that it leaves meets hydrogen bromide on every side, and it takes the hydrogen atom back and gains the same 6. Nothing has happened, and the bromine atom is free for the double bond. Where there is much HBr, the adding wins. Where there is bromine and hardly any HBr, the place beside the double bond wins.
 
 ## Why only this one? {#sec:rad-only-hbr}
 

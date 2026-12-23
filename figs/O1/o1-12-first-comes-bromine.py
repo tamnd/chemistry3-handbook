@@ -19,9 +19,9 @@ def first_comes_bromine(c):
     for name, y, t, rank, kj, colour in rows:
         m = step(name)
         state(c, m, 1, 0.5, y, bond=1.0, letters="all")
-        x = way(c, 5.2, y, 0.7)
+        x = way(c, 5.35, y, 0.55)
         state(c, m, 2, x + 0.4, y, bond=1.0, letters="all")
-        words(c, 0.3, y + 0.98, t, "mutedtext", pos="right")
+        words(c, 0.3, y + 1.13, t, "mutedtext", pos="right")
         words(c, 10.65, y + 0.22, rank, colour, pos="right")
         words(c, 10.65, y - 0.24, f"C-H costs {kj}", "mutedtext", pos="right")
     c.segment((0.2, 3.35), (13.2, 3.35), color="light", width=0.8)
