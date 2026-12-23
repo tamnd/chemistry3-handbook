@@ -13,6 +13,7 @@ uses:
   I1/02: The electron affinities of six elements.
   I1/04: The electron affinities of hydrogen, lithium, carbon and fluorine.
   I1/05: "The electron affinity of sodium, 0.5480 eV."
+  I1/11: "The electron affinities and the ionization energies of F, Cl, Br and I."
   I1/12: "The ionization energy of the oxygen molecule, 12.0697 eV, give or take 0.0002 (Tonkyn and co-authors 1989). Read on 2026-12-23."
   O1/02: The boiling points of the alkanes C1 to C12, the alcohols C1 to C10 and the acids C1 to C6, the melting points of the alkanes C5 to C12, of stearic acid and of oleic acid, the boiling points of the molecules of its problems, and the heats of formation of ethanol and methoxymethane as gases. The table is in data/O1/families-nist. Read on 2026-12-23.
   O1/05: The heats of formation of 27 gases from ethane to ethanol and of liquid cyclobutane and cycloheptane, which are in data/O1/gas-heats-o1. Read on 2026-12-23.
