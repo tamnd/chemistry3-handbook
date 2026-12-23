@@ -1,0 +1,50 @@
+# A1, chapter 14. Laboratory MJ of the comparison of 2013 (data/A1/rr38): it found 23.8 and 53.4 µmol/L in two controls with 15.4 and 46.2, and 62.2
+# in the sample S38:4. The knobs take away a shift a and a tilt b: x0 = (x - a)/b. The still picture is figs/A1/a1-14-turn-the-knobs.py.
+inputs:
+  - key: a
+    label: {en: "Shift a", vi: "Độ dời a"}
+    unit: "µmol/L"
+    min: -5
+    max: 15
+    step: 0.1
+    start: 0
+  - key: b
+    label: {en: "Tilt b", vi: "Độ nghiêng b"}
+    unit: ""
+    min: 0.8
+    max: 1.5
+    step: 0.01
+    start: 1
+readout:
+  - key: one
+    label: {en: "First control (has 15.4)", vi: "Mẫu kiểm tra thứ nhất (có 15,4)"}
+    unit: "µmol/L"
+    digits: 1
+  - key: two
+    label: {en: "Second control (has 46.2)", vi: "Mẫu kiểm tra thứ hai (có 46,2)"}
+    unit: "µmol/L"
+    digits: 1
+  - key: sample
+    label: {en: "The sample", vi: "Mẫu cần đo"}
+    unit: "µmol/L"
+    digits: 1
+say:
+  home:
+    en: "Both controls lie on the diagonal. Now you can read the sample."
+    vi: "Cả hai mẫu kiểm tra nằm trên đường chéo. Bây giờ bạn đọc được mẫu cần đo."
+  shift:
+    en: "Both controls miss the diagonal by nearly the same amount. Turn the shift."
+    vi: "Cả hai mẫu kiểm tra lệch khỏi đường chéo gần như cùng một lượng. Hãy vặn độ dời."
+  tilt:
+    en: "The two controls miss the diagonal by different amounts. Turn the tilt."
+    vi: "Hai mẫu kiểm tra lệch khỏi đường chéo những lượng khác nhau. Hãy vặn độ nghiêng."
+# By hand: (23.8 - 8.7)/0.97 = 15.567, (53.4 - 8.7)/0.97 = 46.082 and (62.2 - 8.7)/0.97 = 55.155.
+checks:
+  - in: {a: 0, b: 1}
+    out: {one: 23.8, two: 53.4, sample: 62.2, say: shift}
+  - in: {a: 8.7, b: 0.97}
+    out: {one: 15.567010309278352, two: 46.08247422680413, sample: 55.154639175257735, say: home}
+  - in: {a: 0, b: 1.2}
+    out: {one: 19.833333333333336, two: 44.5, sample: 51.833333333333336, say: tilt}
+  - in: {a: 10, b: 1}
+    out: {one: 13.8, two: 43.4, sample: 52.2, say: shift}

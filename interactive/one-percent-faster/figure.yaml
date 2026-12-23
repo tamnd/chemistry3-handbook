@@ -1,0 +1,50 @@
+# P4, chapter 6. The reader chooses a mechanism and makes one of its two steps faster by 1 percent, the first one in both directions. The first
+# step has 1 per second in all of them. The numbers are invented. The still picture is figs/P4/p4-06-one-percent-faster.py, for 1, 30 and 10.
+inputs:
+  - key: m
+    label: {en: "Way back and way on, 1/s: 1 (1000, 10), 2 (0.01, 10), 3 (10, 10), 4 (30, 10)", vi: "Đường về và đường đi tiếp, 1/s: 1 (1000; 10), 2 (0,01; 10), 3 (10; 10), 4 (30; 10)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: s
+    label: {en: "The step that gets faster by 1 percent", vi: "Bước được làm nhanh hơn 1 phần trăm"}
+    min: 1
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: old
+    label: {en: "Constant of the whole, before", vi: "Hằng số chung, trước"}
+    unit: "1/s"
+    digits: 5
+  - key: new
+    label: {en: "Constant of the whole, after", vi: "Hằng số chung, sau"}
+    unit: "1/s"
+    digits: 5
+  - key: gain
+    label: {en: "The whole gains", vi: "Cả phản ứng nhanh thêm"}
+    unit: "%"
+    digits: 3
+say:
+  has:
+    en: "The whole gains nearly the full percent. This step has the control."
+    vi: "Cả phản ứng nhanh thêm gần trọn một phần trăm. Bước này nắm quyền điều khiển."
+  part:
+    en: "The whole gains a part of the percent. The two steps share the control."
+    vi: "Cả phản ứng chỉ nhanh thêm một phần của một phần trăm. Hai bước chia nhau quyền điều khiển."
+  lost:
+    en: "The whole hardly gains anything. The control lies in the other step."
+    vi: "Cả phản ứng hầu như không nhanh hơn. Quyền điều khiển nằm ở bước kia."
+# By hand for the start: 10/40 = 0.25 and 10.1/40.1 = 0.25187, which is 0.748 % more.
+checks:
+  - in: {m: 4, s: 2}
+    out: {old: 0.25, new: 0.25187032418952615, gain: 0.7481296758104605, say: part}
+  - in: {m: 1, s: 1}
+    out: {old: 0.009900990099009901, new: 0.009901960784313725, gain: 0.009803921568618534, say: lost}
+  - in: {m: 1, s: 2}
+    out: {old: 0.009900990099009901, new: 0.009999009999009998, gain: 0.9900009900009721, say: has}
+  - in: {m: 2, s: 1}
+    out: {old: 0.999000999000999, new: 1.008980929261446, gain: 0.9989910190707496, say: has}
+  - in: {m: 3, s: 2}
+    out: {old: 0.5, new: 0.5024875621890547, gain: 0.4975124378109319, say: part}
