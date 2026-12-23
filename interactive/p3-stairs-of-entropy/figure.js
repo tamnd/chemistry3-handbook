@@ -71,7 +71,7 @@ chbFigure("p3-stairs-of-entropy", (function () {
         '<line x1="' + x + '" y1="246" x2="' + x + '" y2="26" stroke-width="1.2" stroke-dasharray="4 4" style="' + ink("stroke", "#475569") + '"/>' +
         line(G, stairs(butadiene, [0, MELT, BOIL, 298.15]), MATTER) + line(G, stairs(water, [0, ICE, STEAM, 400]), WORK) +
         dot(G, [Math.min(v.T, 298.15), m.b], MATTER) + dot(G, [v.T, m.w], WORK) +
-        '<text class="lab" x="60" y="150" style="' + ink("fill", MATTER) + '">butadien' + (vi ? "" : "e") + '</text><text class="lab" x="250" y="236" style="' + ink("fill", WORK) + '">' + (vi ? "nước" : "water") + "</text>" +
+        '<text class="lab" x="60" y="150" style="' + ink("fill", MATTER) + '">butadiene</text><text class="lab" x="250" y="236" style="' + ink("fill", WORK) + '">' + (vi ? "nước" : "water") + "</text>" +
         '<text class="num" x="8" y="13">S, J/(mol K)</text><text class="num" x="233" y="278" text-anchor="middle">' + (vi ? "nhiệt độ, K" : "temperature in K") + "</text>";
     }
   };

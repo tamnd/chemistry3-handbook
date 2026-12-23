@@ -1,0 +1,11 @@
+key: wikipediakarplus2026
+type: web
+title: "Karplus equation"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Karplus_equation
+accessed: 2026-12-23
+open: true
+note: "The set of numbers 12, -1 and 2 Hz for ethane and its relatives. The older paper behind it was not opened."
+uses:
+  A2/08: "The second set of numbers for the Karplus curve."

@@ -9,7 +9,7 @@ reviewed_by: ""
 Bạn đã gặp ý thứ nhất ở đầu chương này. Cả ba nghe đều có lí, và ý nào cũng đổ vỡ khi bạn nhìn vào điều đã được đo.
 
 ::: misconception mis:tre-more-electrons (Nhiều electron hơn thì nguyên tử lớn hơn)
-Đây là lí do sai của cuộc cá. Trong @fig:tre-misconception-more-is-larger bạn thấy nó báo trước điều gì cho hàng 2, và người ta đã đo được gì.
+Đây là lí do sai của cuộc đánh cược. Trong @fig:tre-misconception-more-is-larger bạn thấy nó báo trước điều gì cho hàng 2, và người ta đã đo được gì.
 
 Ý nghĩ này không ngớ ngẩn, vì khi đi xuống một cột, nó cho câu trả lời đúng. Ở đó mỗi bước mở ra một lớp mới. Dọc theo một hàng thì lần nào nó cũng sai, như @sec:tre-along-or-down giải thích. Các electron đến cùng với bấy nhiêu điện tích cộng, và các điện tích cộng này kéo chính lớp ấy vào gần hơn.
 
