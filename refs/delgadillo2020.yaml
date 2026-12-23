@@ -1,0 +1,14 @@
+key: delgadillo2020
+type: article
+authors: [Roberto F. Delgadillo, Katie A. Carnes, Nestor Valles-Villarreal, Omar Olmos, Kathia Zaleta-Rivera, Lawrence J. Parkhurst]
+title: "Dual-Channel Stopped-Flow Apparatus for Simultaneous Fluorescence, Anisotropy, and FRET Kinetic Data Acquisition for Binary and Ternary Biological Complexes"
+journal: Biosensors
+volume: 10
+number: 11
+year: 2020
+pages: "180"
+doi: 10.3390/bios10110180
+open: true
+note: A stopped-flow instrument of today. The introduction tells the history from Hartridge and Roughton to Gibson and Berger.
+uses:
+  P4/13: "Who made the flow small and who stopped it, in Section 1."
