@@ -7,3 +7,5 @@ url: "https://tsapps.nist.gov/srmext/certificates/84L.pdf"
 accessed: 2026-12-23
 open: true
 note: "Issue of 5 February 2024. The certified value holds for the ground and dried salt."
+uses:
+  A1/03: "The certified value, the 30 titrations of 16 bottles, the band of the dried and not ground salt, the drying, the smallest portion and the date."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-04-drop-on-top-drop-in from figs/S1/s1-04-drop-on-top-drop-in.py, function drop_on_top_drop_in; fig:wet-drop-on-top -->
-<metadata id="m3-figure">{"name": "s1-04-drop-on-top-drop-in", "source": "figs/S1/s1-04-drop-on-top-drop-in.py", "function": "drop_on_top_drop_in", "labels": ["fig:wet-drop-on-top"], "sha256": "04d07bf7f8ccc1fc730da3560802d9b66a906e89b80a0df845915ddf2cf631f3", "kind": "drawing", "alt": "Two pictures. On a red plastic sheet with dots a drop of water stands like a small round hill. On white kitchen paper there is no hill. There is a flat wet spot in the paper. Over each sheet one more drop falls."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-drop-on-top-drop-in", "source": "figs/S1/s1-04-drop-on-top-drop-in.py", "function": "drop_on_top_drop_in", "labels": ["fig:wet-drop-on-top"], "sha256": "8ba9780025e42ee20673276902030b28041567d9fe8160e1518e3f4eac05ca40", "kind": "drawing", "alt": "Two pictures. On a red plastic sheet with dots a drop of water stands like a small round hill. On white kitchen paper there is no hill. There is a flat wet spot in the paper. Over each sheet one more drop falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

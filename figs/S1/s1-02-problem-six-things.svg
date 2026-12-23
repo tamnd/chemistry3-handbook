@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-02-problem-six-things from figs/S1/s1-02-problem-six-things.py, function six_things; fig:mat-problem-six-things -->
-<metadata id="m3-figure">{"name": "s1-02-problem-six-things", "source": "figs/S1/s1-02-problem-six-things.py", "function": "six_things", "labels": ["fig:mat-problem-six-things"], "sha256": "5f98256bbf2ab9a1d58e7102c6029c2182ca0283a936e52cb5dec73fa04fc92f", "kind": "drawing", "alt": "Six cards. A green ball with a zigzag. A clear drinking glass. A grey watering can that shines. A cream cup with a blue line. A grey stone with speckles. A red duck with dots."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-problem-six-things", "source": "figs/S1/s1-02-problem-six-things.py", "function": "six_things", "labels": ["fig:mat-problem-six-things"], "sha256": "6a2088b8d54b0cd3439b11485e502a7e063436ace824c27289109ed554b14fad", "kind": "drawing", "alt": "Six cards. A green ball with a zigzag. A clear drinking glass. A grey watering can that shines. A cream cup with a blue line. A grey stone with speckles. A red duck with dots."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.24 1.98 L 139 1.98 L 139 103 L 2.24 103 Z M 2.24 1.98 "/>
