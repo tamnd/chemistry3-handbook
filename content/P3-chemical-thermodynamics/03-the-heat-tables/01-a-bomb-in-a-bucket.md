@@ -6,7 +6,7 @@ On 27 January 1913 H. C. Dickinson sat at the National Bureau of Standards in th
 
 ## Steel, water and one instrument {#sec:tab-bucket}
 
-A small dish with a few grams of a solid cannot burn cleanly in air. A part of it turns to soot, and hot gas carries heat away. So chemists put the sample into a closed vessel of steel and fill it with oxygen, at about 30 times the pressure of the air. Then it burns in a flash, and completely. The vessel must stand the pressure, so its wall is thick. It has been called a *bomb* for more than a hundred years, although its whole purpose is not to go off.
+A small dish with a few grams of a solid cannot burn cleanly in air. A part of it turns to soot, and hot gas carries heat away. So chemists put the sample into a closed vessel of steel and fill it with oxygen, at about 30 times the pressure of the air. Then it burns in a flash, and completely. The vessel must stand the pressure, so its wall is thick, and only trained people work with it. It has been called a *bomb* for more than a hundred years, although its whole purpose is not to go off.
 
 ::: figure fig:tab-bomb {fig=p3-03-bomb-3d width=1 interactive=p3-bomb}
 The steel vessel in its bucket, cut open. A thin wire lights the sample. The oxygen goes in through the valve in the lid. In the moving figure you put the parts together and turn them. A drawing for the idea and not a plan: such a vessel is for trained people only.

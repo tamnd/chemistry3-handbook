@@ -83,7 +83,7 @@ How the label is made. Grams in 100 g of biscuit times the factor of the law. Th
 The factors 4, 9 and 4 are the ones of @fig:tab-body, without the digits after the point. And those began in a steel vessel in a bucket of water. So the number on the packet is a measurement, but not of your biscuit. It was made long ago on other fat, other sugar and other flour. The label gives you a mean value, and it does not say so.
 
 ::: check chk:tab-flame
-@fig:tab-check-flame has three burners with the same gas.
+@fig:tab-check-flame has three burners with the same gas. The drawing is for thinking only. Nobody leads oxygen into a burner at home, because things burn much faster in it.
 
 1. In which one is the flame hottest, and in which one coldest? Give a reason for each.
 2. The air of a burner comes in at 400 °C and not at 25 °C. Is the flame hotter? By 375 K, or by less?

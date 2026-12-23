@@ -10,9 +10,9 @@ How much heat melts one gram of ice? The table says 333.5 J [@osborne1939]. Your
 
 Write it down before you start. I think that my value will be within ______ percent of the table, because ______.
 
-::: lab lab:tab-ice (The heat that melts ice) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="ice 200 g, warm-water 200 mL, water, cloth 2 pieces, thermometer 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:tab-ice (The heat that melts ice) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="ice 200 g, warm-water 200 mL, water, cloth 2 pieces, thermometer 1 piece, pocket-scale 1 piece, safety-glasses 3 pieces"}
 
-You put 50 g of ice into 200 g of warm water and read the thermometer for 13 minutes. One person reads and one writes. Plan 45 minutes for it all.
+You put 50 g of ice into 200 g of warm water and read the thermometer for 13 minutes. One person reads, one writes, and an adult is with them. Plan 45 minutes for it all.
 
 ::: safety
 
@@ -21,10 +21,11 @@ You put 50 g of ice into 200 g of warm water and read the thermometer for 13 min
 - **Safety glasses:** one pair for each person at the table, from the start to the end. Water can splash when the ice goes in.
 - **Warm water, not hot water.** An adult takes it from the tap and measures it before anybody touches it. It has about 40 °C and never more than 45 °C, because hotter water can burn the skin. No kettle and no stove.
 - **Ice from a freezer can stick to the skin and harm it.** The ice lies on a plate until its surface is wet, and only then a hand takes it, with a dry cloth. Nobody puts ice in the mouth, and small children can choke on it.
-- **No glass:** the cups are of paper or plastic. No thermometer with mercury, for its vapour is poisonous.
+- **Glass:** the cups are of paper or plastic. No thermometer with mercury, for its vapour is poisonous. A thermometer with a coloured liquid is of glass too, and its thin end breaks easily. So nobody stirs with it. If it breaks, the lab stops, nobody touches the pieces, and an adult picks them up.
 - **The floor:** a wet floor is slippery, so wipe up spilled water and fallen ice at once.
+- **The scale runs on its battery and never on a cable,** because water is near. The cup is dry on the outside before it goes on the scale.
 - **The battery of the scale:** a pocket scale or a thermometer with a display can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab both go where no small child can reach them. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
-- **Nobody drinks it.** Write "lab, do not drink" on the cups. They do not go back to the kitchen.
+- **Nobody drinks it.** Write "lab, do not drink" on the cups. The cups do not go back to the kitchen. Only tap water and ice have touched the bowl, the plate and the spoon, so they may go back after a wash.
 - **Throw away:** the water and the ice go down the sink, the paper cups into the bin.
 - **In an eye:** rinse with clean running water. If it still hurts after that, ask a doctor.
 - **If something goes wrong,** stop, and call the number that you wrote down.
@@ -38,12 +39,12 @@ The set-up. The air between the two cups keeps the heat in. The ice comes from a
 :::
 
 1. Put about 100 g of small ice cubes on a plate and wait until they are wet. Then put them into a bowl with cold water and more ice. Leave them there for ten minutes. Now they have 0 °C inside too, and not −18 °C.
-2. Put one cup into the other. Weigh them. Add 200 g of water with about 40 °C from the tap. Write down the exact mass.
+2. Take two cups that hold at least 300 mL, so that nothing runs over when the ice goes in. Put one into the other. Weigh them. Add 200 g of water with about 40 °C from the tap. Write down the exact mass.
 3. Make a table with two columns, time and temperature.
 
 **Measure.**
 
-1. Stir gently, and read the temperature every 30 seconds for 3 minutes. This is the line *before*.
+1. Stir gently with a spoon of plastic or wood, never with the thermometer, and read the temperature every 30 seconds for 3 minutes. This is the line *before*.
 2. In these minutes a second person takes 50 g of cubes out of the bowl and dries them in the cloth. A gram of water on the ice is a gram that is melted already.
 3. At 3 minutes the ice goes in, without a splash. Go on stirring. Read every 15 seconds for 2 minutes, and then every 30 seconds until 13 minutes.
 4. Take the thermometer out and weigh the cup again. What has been added is the mass of the ice.

@@ -88,13 +88,15 @@ The answer to @exr:tab-cp-lines. The slope of the lower curve is the gap of the 
 ## Two ideas
 
 ::: answer exr:tab-sugar-rise
-1.15 K. For 3 K take 2.6 g. With 20 g the correction would be huge, and the oxygen would not be enough.
+1.15 K. For 3 K take 2.6 g. Nobody takes 20 g, for the vessel is built for one or two grams and could burst. The oxygen would not be enough either, and the correction would be huge.
 :::
 
 ::: solution exr:tab-sugar-rise
 In the head: 16,000 J into 14,000 J/K is a bit more than 1 K. With all digits: $16{,}510/14{,}305 = 1.15$ K. For 3 K you take $3 \times 14{,}305/16{,}510 = 2.6$ g.
 
-With 20 g the rise would be 23 K. The water would be far from the temperature of the jacket, so the correction would be huge. And 20 g of sugar need 0.70 mol of oxygen, which is 17 L at the pressure of the air. The vessel does not hold so much, so a part of the sugar would turn to soot.
+With 20 g the first reason is the danger. The steel vessel is built for one or two grams of sample. A larger sample gives more heat and more pressure than the wall is made for, and the vessel can burst. The largest sample stands in the instructions of the vessel, and a trained person keeps to it.
+
+There are two more reasons. The rise would be 23 K. The water would be far from the temperature of the jacket, so the correction would be huge. And 20 g of sugar need 0.70 mol of oxygen, which is 17 L at the pressure of the air. The vessel does not hold so much, so a part of the sugar would turn to soot.
 :::
 
 ::: answer exr:tab-unknown
