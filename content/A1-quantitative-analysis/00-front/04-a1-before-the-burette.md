@@ -32,6 +32,6 @@ A sheet of a course has to fit on one page, so it says what to do and not why. H
 1. **Compute before you go.** Know the volume that the burette should show at the end. If 12 mL is right, you will not run past it at full speed.
 2. **Write the reading and not the difference.** "24.86 mL" is a thought. "0.12 and 24.98" is what you saw, and it can be checked.
 3. **Do not look at the last result while you read the next one.** The eye tends to agree with itself, and @exr:abt-find-the-lie shows how that looks.
-4. **When something is odd, write it down and go on.** A note of three words has saved more results than a third decimal.
+4. **When a number is odd, write it down and go on.** A note of three words has saved more results than a third decimal. This is only for numbers. When something smells, gets hot, foams, breaks or is spilled, stop, step back and tell the person in charge.
 
 The safety of the course is the business of the course. Its rules, its glasses and the person in charge stand above everything that you read here. If the sheet and this book disagree about what to do with your hands, follow the sheet, and ask.

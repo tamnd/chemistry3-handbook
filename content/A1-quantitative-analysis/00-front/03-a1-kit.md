@@ -30,7 +30,7 @@ Eight rules in pictures.
 :::
 
 1. **Two people, and one of them is an adult.** Nobody does a lab with nobody else in the room. The adult cuts what needs a knife and pours the warm water, which is never hotter than 50 °C.
-2. **Ask before the lab.** Chapter 1: has anybody an allergy to soy or to other beans? Chapter 5: has anybody asthma? Then this person does not weigh the powders. Chapters 10 and 11: does anybody not tolerate food colours? This person does not take part.
+2. **Ask before the lab.** Chapter 1: has anybody an allergy to soy or to other beans? This person does not do the lab and does not touch the beans. Chapter 5: has anybody asthma? This person does not weigh the powders. Chapters 10 and 11: does anybody not tolerate food colours? This person does not take part.
 3. **Glasses on** for everybody at the table when the box says so. A lab without glasses says in its box why it needs none.
 4. **The lid of the battery stays closed.** Many pocket scales have a button battery. If a small child swallows one, it can do severe damage within two hours [@poisoncontrolbattery2026]. After each weighing the scale goes where no small child can reach it. A scale with a plug stands near no water.
 5. **Open cups, with a label.** No liquid of this book is closed in, shaken or heated on a stove.
