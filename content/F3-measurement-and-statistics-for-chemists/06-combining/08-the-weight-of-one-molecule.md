@@ -37,7 +37,7 @@ Each interval holds the samples that one meets in nature and in shops. We take e
 
 **Part three, a crowd.**
 
-7. **Ten thousand bottles.** In one column let the sheet draw a carbon: `=12.0096+0.0020*RAND()`. In the next column draw *one* oxygen, `=15.99903+0.00074*RAND()`. In the third column add the carbon and two times this oxygen. Copy the line 10 000 times. Find the mean and the standard deviation of the third column.
+7. **Ten thousand bottles.** In one column let the sheet draw a carbon: `=12.0096+0.0020*RAND()`. In the next column draw *one* oxygen, `=15.99903+0.00074*RAND()`. In the third column add the carbon and two times this oxygen. Copy the line 10,000 times. Find the mean and the standard deviation of the third column.
 8. **The other way.** Now draw two oxygens, each with its own `RAND()`. What happens to the standard deviation?
 9. **The form.** Draw a histogram of both columns with 30 boxes. Is one of them a bell?
 

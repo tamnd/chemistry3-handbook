@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure o1-04-charges-follow from figs/O1/o1-04-charges-follow.py, function charges; fig:psh-charges -->
-<metadata id="m3-figure">{"name": "o1-04-charges-follow", "source": "figs/O1/o1-04-charges-follow.py", "function": "charges", "labels": ["fig:psh-charges"], "sha256": "e9179d4a2a36c0af90335599f726cfc63cad0d3e2702ede827049e7c9b34ddf6", "kind": "mechanism", "alt": "Three steps with one arrow each, and a table. Chloride and a carbon atom with a plus sign: chlorine goes from minus 1 to 0, carbon from plus 1 to 0. A bond from carbon to chlorine breaks: carbon goes from 0 to plus 1, chlorine from 0 to minus 1. A lone pair of oxygen becomes a second line: oxygen goes from 0 to plus 1, carbon from plus 1 to 0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-charges-follow", "source": "figs/O1/o1-04-charges-follow.py", "function": "charges", "labels": ["fig:psh-charges"], "sha256": "19d277b997df8070441473525c0c1d2a6bbd2ed683d675593467b4b298d69e55", "kind": "mechanism", "alt": "Three steps with one arrow each, and a table. Chloride and a carbon atom with a plus sign: chlorine goes from minus 1 to 0, carbon from plus 1 to 0. A bond from carbon to chlorine breaks: carbon goes from 0 to plus 1, chlorine from 0 to minus 1. A lone pair of oxygen becomes a second line: oxygen goes from 0 to plus 1, carbon from plus 1 to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

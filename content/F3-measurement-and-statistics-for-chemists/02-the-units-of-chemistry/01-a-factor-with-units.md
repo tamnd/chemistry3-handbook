@@ -92,7 +92,7 @@ One litre as a cube. The edge has 10 cm, a face has 100 cm², and the whole cube
 
 ::: example ex:usi-density-cubed (The density of water in kg/m³)
 A table has 998 kg/m³ for water at 20 °C, and your bottle says g/mL. A millilitre is a cubic centimetre. Two units have to leave, the kilogram once and the metre three times:
-$$ \frac{\qty{998}{kg}}{\qty{1}{m^3}}\times\frac{\qty{1000}{g}}{\qty{1}{kg}}\times\left(\frac{\qty{1}{m}}{\qty{100}{cm}}\right)^{3} = \frac{998\times1000}{1\,000\,000}\,\unit{g/cm^3} = \qty{0.998}{g/cm^3}. $$
+$$ \frac{\qty{998}{kg}}{\qty{1}{m^3}}\times\frac{\qty{1000}{g}}{\qty{1}{kg}}\times\left(\frac{\qty{1}{m}}{\qty{100}{cm}}\right)^{3} = \frac{998\times1000}{1{,}000{,}000}\,\unit{g/cm^3} = \qty{0.998}{g/cm^3}. $$
 **Test.** A cubic metre of water has about a tonne, and a millilitre has about a gram. The one mass is a million times the other, and so is the volume.
 :::
 
