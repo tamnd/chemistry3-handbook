@@ -72,7 +72,7 @@ The proof is one line. Put $\psi_+$ into the average energy. The product $(\phi_
 
 Volume P1 had the same two levels, with a coupling and no overlap in it (@der:mag-two-levels). Where does the overlap go? Take $\alpha$ away from both sides:
 $$ E_+ - \alpha = \frac{\beta - \alpha S}{1 + S}, \qquad E_- - \alpha = -\frac{\beta - \alpha S}{1 - S}. $$ {#eq:ion-shift}
-So the coupling that counts is $\beta - \alpha S$, and not $\beta$. This is no small matter. At 2 bohr $\beta$ is −0.406, but $\alpha S$ is −0.277 of it. Only −0.129 is left to make a bond. A product of two functions always has some energy, even when nothing is shared: an overlap of 0.586 brings 0.586 of $\alpha$ with it (@fig:ion-why-lower).
+So the coupling that counts is $\beta - \alpha S$, and not $\beta$. This is no small matter. At 2 bohr $\beta$ is −0.406, and $\alpha S$ makes −0.277 of this. Only −0.129 is left to make a bond. A product of two functions always has some energy, even when nothing is shared: an overlap of 0.586 brings 0.586 of $\alpha$ with it (@fig:ion-why-lower).
 
 ::: figure fig:ion-why-lower {fig=q1-10-why-the-sum-is-lower width=1}
 From three numbers to two levels, at 2 bohr. Left, the energy of one atom that keeps its cloud while the proton is near. Right, the two levels. The sum goes down by 0.081 and the difference goes up by 0.312 hartree.

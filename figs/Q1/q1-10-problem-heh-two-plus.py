@@ -4,7 +4,7 @@ from _q1_10 import GREY, INK, ION, NARROW, TOTAL, exact, figure, frame, level_ax
 
 H = 3.1
 ROWS = [(float(r["R_bohr"]), float(r["E_lowest"]), float(r["E_second"])) for r in ION.table("heh")]
-XS = np.concatenate([np.arange(1.0, 4, 0.125), np.arange(4, 10.1, 0.5)])
+XS = np.concatenate([np.arange(1.0, 2, 0.04), np.arange(2, 4, 0.125), np.arange(4, 10.1, 0.5)])
 CURVES = [[(float(r), exact(float(r), s, 2.0, 1.0)[0]) for r in XS] for s in (0, 1)]
 for r, a, b in ROWS:
     assert abs(exact(r, 0, 2.0, 1.0)[0] - a) < 1e-6 and abs(exact(r, 1, 2.0, 1.0)[0] - b) < 1e-6

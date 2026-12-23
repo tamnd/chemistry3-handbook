@@ -48,7 +48,7 @@ def views(c):
     cloud_map(c, (a, 3.0), 0.52, ION.cloud("exact", 2.0), levels=[0.12, 0.06, 0.03, 0.015, 0.0075, 0.00375], n=110)
     for s, name in ((-1, "A"), (1, "B")):
         proton(c, a + s * 0.52, 3.0, 0.13)
-        text(c, a + s * 0.62, 3.13, name, pos="above", gap=2)
+        text(c, a + s * 0.52, 2.87, name, pos="below", gap=2, halo=True)
     c.path([(a + 0.75, 1.45), (a + 0.55, 2.15)], color=GREY, width=0.6)
     text(c, a, 1.15, "one electron,", gap=0)
     text(c, a, 0.72, "spread out", gap=0)

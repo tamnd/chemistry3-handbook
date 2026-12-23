@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q1-10-three-views-ion from figs/Q1/q1-10-three-views-ion.py, function views; fig:ion-three-views -->
-<metadata id="m3-figure">{"name": "q1-10-three-views-ion", "source": "figs/Q1/q1-10-three-views-ion.py", "function": "views", "labels": ["fig:ion-three-views"], "sha256": "57ac8d1f2a9b262147787d5bf7a7dcf96fb98d7c201061ad346e8fbc4d2952be", "kind": "drawing", "alt": "Three panels. What you see: a short wave of violet light meets the ion and leaves a hydrogen atom and a proton that fly apart, and a long red wave passes a second ion that stays whole. What is there: two dark protons inside one cloud, drawn with lines of equal density. How we write it: the energy as a curve of the distance R with one valley."}</metadata>
+<metadata id="m3-figure">{"name": "q1-10-three-views-ion", "source": "figs/Q1/q1-10-three-views-ion.py", "function": "views", "labels": ["fig:ion-three-views"], "sha256": "3fa966eb044f0d562d482ba291c47a4dccac254dee524f849409871fffcd0a47", "kind": "drawing", "alt": "Three panels. What you see: a short wave of violet light meets the ion and leaves a hydrogen atom and a proton that fly apart, and a long red wave passes a second ion that stays whole. What is there: two dark protons inside one cloud, drawn with lines of equal density. How we write it: the energy as a curve of the distance R with one valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -327,11 +327,13 @@
 <use xlink:href="#glyph-0-9" x="72.432" y="160.639"/>
 <use xlink:href="#glyph-0-9" x="75.918" y="160.639"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 173.5 98.36 L 166.29 98.36 C 165.74 98.36 165.3 98.8 165.3 99.35 L 165.3 106.24 C 165.3 106.79 165.74 107.24 166.29 107.24 L 173.5 107.24 C 174.05 107.24 174.49 106.79 174.49 106.24 L 174.49 99.35 C 174.49 98.8 174.05 98.36 173.5 98.36 Z M 173.5 98.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="164.103" y="85.486"/>
+<use xlink:href="#glyph-0-20" x="166.788" y="105.729"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 201 98.36 L 194.75 98.36 C 194.2 98.36 193.75 98.8 193.75 99.35 L 193.75 106.14 C 193.75 106.7 194.2 107.14 194.75 107.14 L 201 107.14 C 201.55 107.14 201.99 106.7 201.99 106.14 L 201.99 99.35 C 201.99 98.8 201.55 98.36 201 98.36 Z M 201 98.36 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="197.93" y="85.486"/>
+<use xlink:href="#glyph-0-21" x="195.245" y="105.631"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="160.274" y="144.97"/>

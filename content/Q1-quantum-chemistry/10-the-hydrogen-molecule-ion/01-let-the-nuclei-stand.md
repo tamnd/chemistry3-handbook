@@ -14,7 +14,7 @@ A fly between two slow oxen. While an ox makes one step, the fly has been everyw
 
 Take a fly that buzzes between two oxen on a road (@fig:ion-fast-and-slow). The oxen do not feel where the fly is at this moment. They feel, if anything, how it is spread around them. The fly notices the oxen at every turn, but for the fly they stand still.
 
-Now with numbers. An electron needs about $1.5 \times 10^{-16}$ s for one turn round a proton (Chapter 1). The two protons of $\ce{H2+}$ shake against each other, and the first step of this shaking is 2192 cm⁻¹. That is a frequency of $6.57 \times 10^{13}$ per second, so one shake takes $1.52 \times 10^{-14}$ s. In this time the electron has made 100 turns.
+Now with numbers. An electron needs about $1.5 \times 10^{-16}$ s for one turn round a proton (Chapter 1). The two protons of $\ce{H2+}$ shake against each other, and the first step of this shaking is 2192 cm⁻¹ by our own calculation. That is a frequency of $6.57 \times 10^{13}$ per second, so one shake takes $1.52 \times 10^{-14}$ s. In this time the electron has made 100 turns.
 
 So we split the work in two.
 

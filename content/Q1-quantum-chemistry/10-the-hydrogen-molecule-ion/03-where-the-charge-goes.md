@@ -9,7 +9,7 @@ A wave function has two signs, and a cloud has none. In this section we leave th
 A cloud fills space, and paper is flat. So we cut the molecule with a plane through both protons and write the density at each place of the plane. Then we join the places of equal density with a line, as a map of mountains does with places of equal height.
 
 ::: figure fig:ion-contours {fig=q1-10-contour-map-explained width=1}
-From hills to lines. Top: the density of the sum along the line through the protons. Bottom: the same cloud on the plane, with a line for each height that is marked on top. Neighbouring lines differ by a factor of two.
+From hills to lines. Top: the density of the sum along the line through the protons. Bottom: the same cloud on the plane, with a line for each height that is marked on top. Neighbouring lines differ by a factor of two. Outside, the lines go on with the same step.
 :::
 
 @fig:ion-contours shows both views. Two habits help you to read such a map.

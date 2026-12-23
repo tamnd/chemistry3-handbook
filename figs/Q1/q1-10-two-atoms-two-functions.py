@@ -2,7 +2,7 @@
 
 from _q1_10 import FULL, INK, MINUS, PLUS, atom, figure, frame, math, np, page, pair, proton, text, wave
 
-H = 3.1
+H = 3.35
 R = 2.5
 assert math.isclose(sum(pair(z, R) for z in (-1e-9,)), 2 * atom(0, R / 2) / math.sqrt(2 * 1.4583), rel_tol=1e-4)
 
@@ -15,7 +15,7 @@ def four(c):
             (r"$\psi_+$, the sum", lambda z: pair(z, R)), (r"$\psi_-$, the difference", lambda z: pair(z, R, -1)))
     xs = np.unique(np.concatenate([np.linspace(-5, 5, 241), [-R / 2, R / 2, 0]]))
     for i, (name, g) in enumerate(rows):
-        x0, y0 = 0.3 + 6.6 * (i % 2), (4.75, 1.55)[i // 2]
+        x0, y0 = 0.3 + 6.6 * (i % 2), (5.4, 2.1)[i // 2]
         f = frame(c, (-5, 5), (0, 0.72), (x0, y0, x0 + 6.2, y0 + 2.6))
         c.segment(f(-5, 0), f(5, 0), color=INK, width=0.6)
         wave(c, [f(x, g(x)) for x in xs], y0)
@@ -27,8 +27,8 @@ def four(c):
             else:
                 text(c, p[0] + 0.1, p[1], n, pos="above right", gap=2)
         text(c, x0 + 0.1, y0 + 2.35, name, pos="right", gap=0, size="small")
-    p = (0.3 + 6.6 + 3.1, 1.55)
-    c.segment((p[0], p[1] - 0.95), (p[0], p[1] + 1.9), color=INK, width=0.7, dash="dashed")
+    p = (0.3 + 6.6 + 3.1, 2.1)
+    c.segment((p[0], p[1] - 1.8), (p[0], p[1] + 1.9), color=INK, width=0.7, dash="dashed")
     text(c, p[0] - 0.05, p[1] - 0.75, "zero", pos="left", gap=2)
-    text(c, 7.2, 2.0, "plus", PLUS, "right", gap=0)
-    text(c, 12.95, 1.0, "minus", MINUS, "left", gap=0)
+    text(c, 7.2, 2.55, "plus", PLUS, "right", gap=0)
+    text(c, 12.95, 1.55, "minus", MINUS, "left", gap=0)

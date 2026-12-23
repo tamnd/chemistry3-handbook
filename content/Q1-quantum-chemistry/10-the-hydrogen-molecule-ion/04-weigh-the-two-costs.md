@@ -14,9 +14,9 @@ The two costs along the distance, exact, and each one counted from the free atom
 
 Come in from the right and read slowly.
 
-*From far away to about 3.7 bohr* the kinetic energy falls, and the potential energy *rises*. The sum falls, so the atoms are being drawn together, and all of the gain is kinetic.
+*From far away to about 3.7 bohr* the kinetic energy is lower than in the atom, and the potential energy is *higher* than in the atom. The sum falls, so the atoms are being drawn together, and all of the gain is kinetic. Both curves turn on this part of the road: the potential energy is highest near 5.1 bohr, and the kinetic energy is lowest near 4.3 bohr.
 
-*Then both curves turn.* Below 3.7 bohr the potential energy is lower than in the atom. Below 2.7 bohr the kinetic energy is *higher* than in the atom, and it goes on climbing.
+*Between 3.7 and 2.7 bohr* both are lower than in the atom. *Below 2.7 bohr* the kinetic energy is *higher* than in the atom, and it goes on climbing.
 
 *At the best place,* 2.00 bohr, everything is the other way round from the beginning. The kinetic energy is 0.603 $E_\mathrm{h}$, against 0.5 in the atom. The potential energy is −1.205, against −1.
 

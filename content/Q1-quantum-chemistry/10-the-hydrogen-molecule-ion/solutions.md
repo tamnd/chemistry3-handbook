@@ -29,7 +29,7 @@ title: Solutions
 1. At C and D, that is at 3.5 and 6 bohr. Yes: at both the total energy is below that of the separate parts. It is also below at B, where the kinetic energy is higher than in the atom.
 2. The kinetic energy rose by 4.75 eV, and the potential energy fell by 9.50 eV.
 3. $E_\mathrm{k} = 0.57756 - 3 \times 0.0342 = 0.475$ and $E_\mathrm{p} = -1.15512 + 3 \times 0.0342 = -1.053$ hartree.
-4. For example: "The theorem compares the start with the end, and it gives the same answer for every bond, whatever its cause. On the way, from far away to about 3.7 bohr, the potential energy *rises* while the bond begins to form."
+4. For example: "The theorem compares the start with the end, and it gives the same answer for every bond, whatever its cause. On the way, from far away to about 3.7 bohr, the potential energy is *higher* than in the atom while the bond begins to form."
 :::
 
 ::: answer chk:the-other-curve-and-the-true-one

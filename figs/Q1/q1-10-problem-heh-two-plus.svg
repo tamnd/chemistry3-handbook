@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.58pt" height="219.67pt" viewBox="0 0 353.58 219.67">
 <!-- figure q1-10-problem-heh-two-plus from figs/Q1/q1-10-problem-heh-two-plus.py, function heh; fig:ion-problem-heh -->
-<metadata id="m3-figure">{"name": "q1-10-problem-heh-two-plus", "source": "figs/Q1/q1-10-problem-heh-two-plus.py", "function": "heh", "labels": ["fig:ion-problem-heh"], "sha256": "5c7159c9aa3b3e10b1cf9902fb6e4308523b9af47eed4807673efbd4e57283b5", "kind": "graph", "alt": "Two energy curves against the distance of the helium nucleus and the proton. The lower one falls from minus 1.0 at 1 bohr towards a dashed line at minus 2 and has no valley. The upper one falls steeply to a shallow valley near 4 bohr at minus 0.53 and rises to a dashed line at minus 0.5."}</metadata>
+<metadata id="m3-figure">{"name": "q1-10-problem-heh-two-plus", "source": "figs/Q1/q1-10-problem-heh-two-plus.py", "function": "heh", "labels": ["fig:ion-problem-heh"], "sha256": "ea89ebd189bcf8d85545a89b2ab986d61fb1461190982f92c7c41e8fc98d2a9c", "kind": "graph", "alt": "Two energy curves against the distance of the helium nucleus and the proton. The lower one falls from minus 1.0 at 1 bohr towards a dashed line at minus 2 and has no valley. The upper one falls steeply to a shallow valley near 4 bohr at minus 0.53 and rises to a dashed line at minus 0.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -96,7 +96,7 @@
 <path clip-rule="nonzero" d="M 16 85 L 351.12 85 L 351.12 198 L 16 198 Z M 16 85 "/>
 </clipPath>
 <clipPath id="clip-1">
-<path clip-rule="nonzero" d="M 28 11 L 351.12 11 L 351.12 106 L 28 106 Z M 28 11 "/>
+<path clip-rule="nonzero" d="M 25 3 L 351.12 3 L 351.12 106 L 25 106 Z M 25 3 "/>
 </clipPath>
 </defs>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 47.88 -188.68 L 47.88 -20.95 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
@@ -111,10 +111,10 @@
 <path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 47.88 -175.16 L 339.45 -175.16 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
 <path fill="none" stroke-width="0.897" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 47.88 -73.82 L 339.45 -73.82 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="1.893" stroke="#111827" stroke-miterlimit="10" d="M 47.88 -109.84 L 51.93 -117.75 L 55.98 -123.68 L 60.04 -128.33 L 64.09 -132.07 L 68.15 -135.19 L 72.2 -137.85 L 76.23 -140.17 L 80.28 -142.22 L 84.33 -144.03 L 88.38 -145.65 L 92.44 -147.12 L 96.49 -148.48 L 100.55 -149.7 L 104.57 -150.81 L 108.63 -151.82 L 112.68 -152.79 L 116.73 -153.67 L 120.78 -154.46 L 124.84 -155.23 L 128.89 -155.94 L 132.92 -156.59 L 136.97 -157.21 L 141.03 -157.78 L 145.08 -158.32 L 161.26 -160.16 L 177.48 -161.66 L 193.66 -162.88 L 209.88 -163.9 L 226.07 -164.78 L 242.28 -165.52 L 258.47 -166.14 L 274.68 -166.71 L 290.87 -167.22 L 307.05 -167.64 L 323.27 -168.04 L 339.45 -168.41 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
+<path fill="none" stroke-width="1.893" stroke="#111827" stroke-miterlimit="10" d="M 47.88 -109.84 L 49.18 -112.65 L 50.48 -115.18 L 51.79 -117.47 L 53.07 -119.57 L 54.37 -121.49 L 55.67 -123.25 L 56.95 -124.9 L 58.25 -126.4 L 59.56 -127.82 L 60.86 -129.12 L 62.14 -130.37 L 63.44 -131.5 L 64.74 -132.61 L 66.02 -133.63 L 67.33 -134.62 L 68.63 -135.53 L 69.93 -136.41 L 71.21 -137.26 L 72.51 -138.05 L 73.82 -138.82 L 75.09 -139.55 L 76.39 -140.26 L 77.7 -140.94 L 79 -141.59 L 80.28 -142.22 L 84.33 -144.03 L 88.38 -145.65 L 92.44 -147.12 L 96.49 -148.48 L 100.55 -149.7 L 104.57 -150.81 L 108.63 -151.82 L 112.68 -152.79 L 116.73 -153.67 L 120.78 -154.46 L 124.84 -155.23 L 128.89 -155.94 L 132.92 -156.59 L 136.97 -157.21 L 141.03 -157.78 L 145.08 -158.32 L 161.26 -160.16 L 177.48 -161.66 L 193.66 -162.88 L 209.88 -163.9 L 226.07 -164.78 L 242.28 -165.52 L 258.47 -166.14 L 274.68 -166.71 L 290.87 -167.22 L 307.05 -167.64 L 323.27 -168.04 L 339.45 -168.41 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
 </g>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="1.893" stroke="#111827" stroke-miterlimit="10" d="M 60.04 -35.46 L 64.09 -43.77 L 68.15 -50.4 L 72.2 -55.7 L 76.23 -59.96 L 80.28 -63.36 L 84.33 -66.11 L 88.38 -68.29 L 92.44 -70.04 L 96.49 -71.43 L 100.55 -72.54 L 104.57 -73.42 L 108.63 -74.1 L 112.68 -74.64 L 116.73 -75.06 L 120.78 -75.37 L 124.84 -75.6 L 128.89 -75.74 L 132.92 -75.85 L 136.97 -75.91 L 141.03 -75.94 L 145.08 -75.91 L 161.26 -75.71 L 177.48 -75.35 L 193.66 -74.98 L 209.88 -74.67 L 226.07 -74.44 L 242.28 -74.24 L 258.47 -74.13 L 274.68 -74.04 L 290.87 -73.98 L 307.05 -73.93 L 323.27 -73.9 L 339.45 -73.9 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
+<path fill="none" stroke-width="1.893" stroke="#111827" stroke-miterlimit="10" d="M 56.95 -27.78 L 58.25 -31.18 L 59.56 -34.35 L 60.86 -37.28 L 62.14 -40.03 L 63.44 -42.58 L 64.74 -44.93 L 66.02 -47.14 L 67.33 -49.18 L 68.63 -51.11 L 69.93 -52.87 L 71.21 -54.54 L 72.51 -56.07 L 73.82 -57.51 L 75.09 -58.85 L 76.39 -60.12 L 77.7 -61.29 L 79 -62.36 L 80.28 -63.36 L 84.33 -66.11 L 88.38 -68.29 L 92.44 -70.04 L 96.49 -71.43 L 100.55 -72.54 L 104.57 -73.42 L 108.63 -74.1 L 112.68 -74.64 L 116.73 -75.06 L 120.78 -75.37 L 124.84 -75.6 L 128.89 -75.74 L 132.92 -75.85 L 136.97 -75.91 L 141.03 -75.94 L 145.08 -75.91 L 161.26 -75.71 L 177.48 -75.35 L 193.66 -74.98 L 209.88 -74.67 L 226.07 -74.44 L 242.28 -74.24 L 258.47 -74.13 L 274.68 -74.04 L 290.87 -73.98 L 307.05 -73.93 L 323.27 -73.9 L 339.45 -73.9 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 46.4 -175.16 L 49.38 -175.16 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 46.4 -141.39 L 49.38 -141.39 " transform="matrix(0.999, 0, 0, -0.999, -4.408, 2.552)"/>

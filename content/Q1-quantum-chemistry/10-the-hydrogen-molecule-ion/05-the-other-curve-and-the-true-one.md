@@ -20,7 +20,7 @@ Shifts against the separate atom and proton, at 2 bohr. Left: two unchanged func
 
 Now to @rem:ion-antibonding. It came out of a guess, so let the exact numbers judge it. At 2 bohr the lower level is 0.103 hartree *below* the free atom and the upper one 0.332 *above* it (@fig:ion-up-and-down). Up is three times as much as down. The remark holds, and it was more than an accident of our two functions.
 
-For those who like to look closely: the upper exact curve is not free of every valley. Near 12.5 bohr it lies 0.0017 eV below its end on the right. The proton far away makes the atom lean over a little (Chapter 9), and this pulls. The pull is there in the lower state as well. It is a thousand times smaller than the bond, and you do not see it at the scale of the drawing.
+For those who like to look closely: the upper exact curve is not free of every valley. Near 12.5 bohr it lies 0.0017 eV below its end on the right. The proton far away makes the atom lean over a little (Chapter 9), and this pulls. The pull is there in the lower state as well. It is more than a thousand times smaller than the bond, and you do not see it at the scale of the drawing.
 
 ## What the guess misses {#sec:ion-what-is-missing}
 
