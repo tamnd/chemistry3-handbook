@@ -40,7 +40,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Từ Tập P1 bạn cần phổ khối lượng của một nguyên tố, trong đó mỗi đồng vị có một pic (@sec:nuc-a-scale-for-single-ions). Từ S13 bạn cần nguyên tử khối, tức là một số trung bình có trọng số (@def:iso-relative-atomic-mass). Chương 1 của tập này đã cho bạn số $D$, tức số vòng và liên kết đôi (@der:ske-unsaturation cũng có).
+Từ Tập P1 bạn cần phổ khối lượng của một nguyên tố, trong đó mỗi đồng vị có một *pic* (S13 gọi nó là *đỉnh*) (@sec:nuc-a-scale-for-single-ions). Từ S13 bạn cần nguyên tử khối, tức là một số trung bình có trọng số (@def:iso-relative-atomic-mass). Chương 1 của tập này đã cho bạn số $D$, tức số vòng và liên kết đôi (@der:ske-unsaturation cũng có).
 
 1. Chlorine có pic ở 35 và ở 37. Vì sao lại có hai?
 2. Nguyên tử khối của chlorine là 35,45. Có bao nhiêu nguyên tử chlorine nặng 35,45 u?

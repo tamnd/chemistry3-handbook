@@ -46,7 +46,7 @@ Bốn phân tử từ nhà bếp, tủ thuốc và nhà máy phân bón: caffein
 3. Một người bạn nói: "Khối lượng là số chẵn, vậy trong đó không có nitơ." Chất nào trong bốn chất là câu trả lời hay nhất?
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: exercise exr:mas-error-of-a-series {level=2 kind=data}
 Bốn alkane đều cho ion $\ce{C3H7^+}$. Trong các bản ghi của Empa, nó đứng ở những chỗ sau [@empaei2025]:
@@ -177,7 +177,7 @@ Cho @exr:mas-half-number. Một đoạn nhỏ của phổ benzene, phóng to nhi
 :::
 
 ::: exercise exr:mas-lying-bottle {level=3 kind=data}
-Một hãng gửi đến một bình khí có nhãn "carbon dioxide". Trước khi có ai dùng nó, những người được đào tạo cho một vết khí vào thiết bị của họ. @fig:mas-lying-bottle cho biết họ thấy gì ở gần 44. Các pic đứng ở 44,0007 (100) và ở 43,9895 (8). Mọi con số đều tự đặt.
+Một hãng gửi đến một bình khí có nhãn "carbon dioxide". Trước khi có ai dùng nó, những người được đào tạo cho một chút khí vào thiết bị của họ. @fig:mas-lying-bottle cho biết họ thấy gì ở gần 44. Các pic đứng ở 44,0007 (100) và ở 43,9895 (8). Mọi con số đều tự đặt.
 
 1. Bốn khí của chương này là các nghi phạm. Pic thứ nhất loại khí nào, và pic thứ hai loại khí nào?
 2. Với hai khí còn lại, các sai số theo ppm gần bằng nhau. Vì sao đó là dấu hiệu tốt cho thiết bị?

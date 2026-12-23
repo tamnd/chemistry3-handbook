@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: lab lab:mas-instrument (Đến thăm thiết bị) {kind=supervised data=empa-ei}
 
-**Bài này cho thấy gì.** Một vết nhỏ của chất đi vào ở một đầu, và một bức hình có các pic đi ra ở đầu kia. Ở giữa là năm trạm của @fig:mas-parts, và trong phòng thật thì gần như trạm nào cũng khuất sau vỏ kim loại.
+**Bài này cho thấy gì.** Một lượng rất nhỏ của chất đi vào ở một đầu, và một bức hình có các pic đi ra ở đầu kia. Ở giữa là năm trạm của @fig:mas-parts, và trong phòng thật thì gần như trạm nào cũng khuất sau vỏ kim loại.
 
 **Ai làm.** Những người đã học cách dùng thiết bị này làm việc với nó. Khách đứng bên cạnh và không chạm vào gì. Chỉ người của hãng bảo trì mới mở vỏ máy, sau khi thiết bị đã tắt, đã an toàn và đã nguội.
 

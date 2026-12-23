@@ -82,7 +82,7 @@ Trong không khí của căn phòng bạn, một phân tử nhỏ bay được c
 Cùng một ion, khi có không khí và khi không có. Trên đường càng ít phân tử thì quãng đường đến lần va tiếp theo càng dài.
 :::
 
-Quãng đường đến lần va tiếp theo dài ra khi có ít phân tử hơn. Ở một phần trăm triệu áp suất thường, tức 1 mPa, nó dài khoảng 7 m. Khi đó hầu hết ion chạy hết một mét mà không va phải gì. Vì thế máy đo phổ khối lượng nào cũng phải có bơm, và cũng vì thế nó chỉ cần một vết của chất. Một hạt nhỏ đến mức bạn khó nhìn thấy đã là quá nhiều.
+Quãng đường đến lần va tiếp theo dài ra khi có ít phân tử hơn. Ở một phần trăm triệu áp suất thường, tức 1 mPa, nó dài khoảng 7 m. Khi đó hầu hết ion chạy hết một mét mà không va phải gì. Vì thế máy đo phổ khối lượng nào cũng phải có bơm, và cũng vì thế nó chỉ cần một lượng rất nhỏ của chất. Một hạt nhỏ đến mức bạn khó nhìn thấy đã là quá nhiều.
 
 ## Các bộ phận, mỗi bộ phận một câu {#sec:mas-parts}
 
@@ -90,7 +90,7 @@ Quãng đường đến lần va tiếp theo dài ra khi có ít phân tử hơn
 Năm trạm. Hãy đi theo chất từ trái sang phải, và ở mỗi trạm hãy hỏi trong dòng còn lại những gì.
 :::
 
-1. *Cửa vào* cho một vết của chất đi vào ở dạng khí. Trước cửa này thường có một máy sắc kí khí. Đó là một ống dài và mảnh, trong đó các chất của một hỗn hợp đi với tốc độ khác nhau, nên chúng ra lần lượt chất này đến chất khác.
+1. *Cửa vào* cho một lượng rất nhỏ của chất đi vào ở dạng khí. Trước cửa này thường có một máy sắc kí khí. Đó là một ống dài và mảnh, trong đó các chất của một hỗn hợp đi với tốc độ khác nhau, nên chúng ra lần lượt chất này đến chất khác.
 2. *Nguồn ion* đánh bật electron và tạo ra ion.
 3. *Hiệu điện thế và đường bay* cho mỗi ion cùng một năng lượng rồi để nó chạy.
 4. *Đầu dò* ghi lại từng ion bay đến. Một ion làm bật ra cả một trận mưa nhỏ các electron, và trận mưa ấy thì đếm được.

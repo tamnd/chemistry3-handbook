@@ -55,7 +55,7 @@ Với bản ghi: $(49{,}99106 - 49{,}99178)/49{,}99178 = -14 \times 10^{-6}$, v�
 3. Caffeine. Khối lượng của nó chẵn mà nó có bốn nguyên tử nitơ. Khối lượng chẵn chỉ loại trường hợp có một, ba hoặc năm nguyên tử nitơ.
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: solution exr:mas-error-of-a-series
 1. $3 \times 12 + 7 \times 1{,}007825 - 0{,}00055 = 43{,}05423$ u. Các sai số là −14, +16, +18 và +19 ppm.

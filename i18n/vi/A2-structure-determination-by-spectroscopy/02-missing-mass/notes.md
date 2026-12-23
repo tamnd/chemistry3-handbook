@@ -26,11 +26,11 @@ Bộ sưu tập dùng được là vì cú đập 70 eV gần như giống nhau 
 
 Chương 3 nhìn vào những pic nhỏ ở cạnh các pic lớn, và nhờ chúng mà đếm chlorine, bromine và carbon. Chương 4 nhìn vào các khoảng trống: giữa hai pic thì thiếu cái gì? Trong Chương 14, ion ở 166,0623 trở lại cùng mọi nhân chứng khác của nó. Làm sao tạo ion một cách nhẹ nhàng, và làm sao cân được một protein, là chuyện của Tập A5. Máy bơm và đầu dò nằm trong A3.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Bảng đồng vị mà chương này dùng thì miễn phí, và rất đáng xem: có nguyên tố có mười đồng vị bền, có nguyên tố chỉ có một [@nistisotopes2015]. Các bản ghi của Empa trong MassBank là tệp văn bản. Bạn có thể mở một tệp, vẽ các cột, và thử mắt mình với một khí mà chương này không nhắc đến.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Một chương trình đưa ra một công thức với 0,3 ppm. Một đồng nghiệp đưa ra hai công thức và nói "Tôi không quyết định được". Báo cáo của ai có ích hơn, và có ích cho ai?
 2. Phổ của ethanal có một pic của nitơ, và có những cột nhỏ mà chưa ai giải thích. Những người làm bộ sưu tập có nên bỏ các cột ấy trước khi công bố không?

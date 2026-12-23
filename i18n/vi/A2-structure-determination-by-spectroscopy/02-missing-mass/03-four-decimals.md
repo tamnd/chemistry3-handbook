@@ -26,7 +26,7 @@ Carbon là đúng 12, vì người ta đã chọn như thế (@def:iso-atomic-ma
 Mỗi đồng vị cách số nguyên của nó bao xa. Hydrogen ở trên, oxygen và chlorine ở dưới, còn carbon nằm đúng trên vạch theo quy ước. Số liệu: [@nistisotopes2015].
 :::
 
-Đó là một món quà. Nếu mọi phần lẻ đều bằng không thì không thể nhờ cân mà phân biệt propane với carbon dioxide. Nhưng propane có tám nguyên tử hydrogen, và mỗi nguyên tử thêm vào 7,8 phần nghìn. Carbon dioxide có hai nguyên tử oxygen, và mỗi nguyên tử bớt đi 5,1. Vậy phần thập phân của một khối lượng là dấu vết của các nguyên tử có trong đó.
+Đó là một món quà. Nếu mọi phần lẻ đều bằng 0 thì không thể nhờ cân mà phân biệt propane với carbon dioxide. Nhưng propane có tám nguyên tử hydrogen, và mỗi nguyên tử thêm vào 7,8 phần nghìn. Carbon dioxide có hai nguyên tử oxygen, và mỗi nguyên tử bớt đi 5,1. Vậy phần thập phân của một khối lượng là dấu vết của các nguyên tử có trong đó.
 
 ## Khối lượng của một ion {#sec:mas-exact-mass}
 
@@ -65,8 +65,8 @@ Vậy hãy dùng khối lượng mol khi cân một thìa chất, và dùng kh�
 
 Có phải thiết bị nào cũng phân biệt được bốn khí không? Trong số liệu thô, một pic không phải là một vạch mảnh. Nó là một ngọn đồi, vì các ion cùng khối lượng không đến vào đúng cùng một thời điểm. Hai ngọn đồi đứng quá gần nhau thì nhập thành một.
 
-::: definition def:mas-resolving-power (Năng suất phân giải khối) {lean="none: định nghĩa của một tỉ số"}
-**Năng suất phân giải khối** của một máy đo phổ khối lượng là $R = m/\Delta m$. Ở đây $m$ là khối lượng của một pic, và $\Delta m$ là bề rộng của pic ở nửa chiều cao.
+::: definition def:mas-resolving-power (Năng suất phân giải) {lean="none: định nghĩa của một tỉ số"}
+**Năng suất phân giải** của một máy đo phổ khối lượng là $R = m/\Delta m$. Ở đây $m$ là khối lượng của một pic, và $\Delta m$ là bề rộng của pic ở nửa chiều cao.
 :::
 
 Người ta còn dùng một định nghĩa thứ hai, với hai pic cạnh nhau có một thung lũng ở giữa [@wikipediaresolutionms2026]. Một giá trị của $R$ chẳng nói được mấy nếu không ai cho biết nó theo định nghĩa nào. Trong sách này ta luôn lấy bề rộng ở nửa chiều cao.
