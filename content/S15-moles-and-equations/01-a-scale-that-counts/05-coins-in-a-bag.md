@@ -23,7 +23,7 @@ You need a helper, a pocket scale with a step of 0.01 g, and about half an hour.
 - **Which beans.** Take soybeans or mung beans. Take no kidney beans, because they are poisonous when they are raw. Nobody eats the beans, and nobody cooks them later. A person with an allergy to soy or to other beans does not touch them.
 - **The scale.** Small scales often have a button battery. One that sticks in the throat of a child can do severe damage in two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. After the lab the scale goes where no small child can reach it.
 - **The bag.** Take a paper bag and no plastic bag, because a small child can pull a plastic bag over the head.
-- **Wear:** nothing special. Nothing splashes or flies. Wash your hands at the end, because coins pass through many hands.
+- **Wear:** nothing special. You need no safety glasses, because nothing splashes or flies. Wash your hands at the end, because coins pass through many hands.
 - **Throw away:** the beans go into the waste bin, and the bag goes to the waste paper. The coins go back to the purse.
 - **If something goes wrong:** when somebody cannot breathe, has something stuck in the throat, or may have swallowed a battery, call the emergency number of your country at once. Do not make the person vomit. Write the number here before you start: ______
 

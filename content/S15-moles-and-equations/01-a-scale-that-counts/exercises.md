@@ -63,7 +63,7 @@ How many leaves has a large tree? Make a plan that uses a scale, a ladder that s
 :::
 
 ::: exercise exr:gra-one-coin-or-ten {level=3 kind=data}
-Use the table of the data lab in @sec:two-thousand-coins. A bag has 2000 coins with 15,042 g. (a) How many coins do you find with the lightest group and with the heaviest group? (b) How many with the mean of row C, 7.5095 g, and with the mean of row D, 7.5311 g? (c) Ten times as many coins are in a mean of a row as in one group. Are the answers in (b) ten times as good as those in (a)? Say what hinders it.
+Use the table of the data lab in @sec:can-it-miss-one-coin. A bag has 2000 coins with 15,042 g. (a) How many coins do you find with the lightest group and with the heaviest group? (b) How many with the mean of row C, 7.5095 g, and with the mean of row D, 7.5311 g? (c) Ten times as many coins are in a mean of a row as in one group. Are the answers in (b) ten times as good as those in (a)? Say what hinders it.
 :::
 
 ::: exercise exr:gra-honest-factory {level=3 kind=context}
