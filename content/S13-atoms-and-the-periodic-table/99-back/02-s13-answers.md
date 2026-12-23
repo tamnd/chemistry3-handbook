@@ -29,10 +29,10 @@ The element is germanium, Ge. The table has three ways to choose the neighbours.
 Table: Three ways to foretell germanium. The percent say how far each forecast is from the measured value.
 
 1. **The mass.** For all four neighbours
-   $$ \frac{28.085 + 69.723 + 74.922 + 118.710}{4} = 72.86. $$
+   $$ \frac{\qty{28.085}{} + \qty{69.723}{} + \qty{74.922}{} + \qty{118.710}{}}{4} = \qty{72.86}{}. $$
    *Why:* nearly all the mass is in the nucleus. From one element to the next in a row comes one proton, and mostly some neutrons too. So the mass goes up in small steps, and the middle place has nearly the middle mass. The electrons have nothing to say here. "Nearly" is the right word, because the number of neutrons does not grow in equal steps (@sec:mos-what-a-mass-is-made-of).
 2. **The density.** For all four neighbours
-   $$ \frac{2.330 + 5.907 + 5.780 + 7.287}{4} = \qty{5.33}{g/cm^3}. $$
+   $$ \frac{\qty{2.330}{} + \qty{5.907}{} + \qty{5.780}{} + \qty{7.287}{}}{4} = \qty{5.33}{g/cm^3}. $$
    *Why:* a germanium atom has the mass of 2.6 silicon atoms. It has one shell more, so it is larger too, but its radius is only 120 pm against 111 pm. So more mass sits in each cubic centimetre than in silicon, and in tin more again. But the white form of tin also packs its atoms more closely than germanium does. So a part of that step has another reason.
 
    Do not be proud of the 0.0 percent. The two pairs are wrong by nearly 10 percent each, one too low and one too high, and the errors cancel here. That is partly luck. In other places of the table this mean is off by much more, and the second coin shows it.
