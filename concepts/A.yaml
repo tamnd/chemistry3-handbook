@@ -292,7 +292,7 @@
     vi: điện cực so sánh
   forms:
     en: [reference electrodes]
-  home: A1/12-electrodes-in-use
+  home: A1/12-electrodes-in-use/01-one-that-moves-one-that-stays
   prerequisites: [electrode-potential]
 - id: gran-plot
   term:
@@ -300,7 +300,7 @@
     vi: đồ thị Gran
   forms:
     en: [Gran plots]
-  home: A1/12-electrodes-in-use
+  home: A1/12-electrodes-in-use/04-the-end-you-did-not-see
   prerequisites: [titration-curve]
 - id: control-chart
   term:
