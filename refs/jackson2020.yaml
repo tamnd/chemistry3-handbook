@@ -1,0 +1,14 @@
+key: jackson2020
+type: article
+authors: [Benjamin A. Jackson, Jordan Harshman, Evangelos Miliordos]
+title: "Addressing the Hypervalent Model: A Straightforward Explanation of Traditionally Hypervalent Molecules"
+journal: Journal of Chemical Education
+volume: 97
+number: 10
+year: 2020
+pages: "3638-3646"
+doi: 10.1021/acs.jchemed.0c00368
+open: false
+note: Calculations for H2SO3, H2SO4, PF5 and SF6 against the model with d orbitals. Only the abstract was read.
+uses:
+  I1/10: For teachers, a drawing of the octet instead of twelve electrons.

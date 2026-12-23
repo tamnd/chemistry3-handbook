@@ -8,3 +8,5 @@ url: https://cccbdb.nist.gov/
 accessed: 2026-12-22
 open: true
 note: One page for each small molecule, with its measured bond lengths, angles and dipole moment, and the paper that each number comes from.
+uses:
+  I1/10: "The shapes of ozone, S8, SO2, SO3, SF4, SF6 and H2S."
