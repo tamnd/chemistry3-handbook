@@ -49,9 +49,13 @@ Printed meq/L minus the meq/L that follow from the printed mg/L, in units of the
 
 **The witness.** With the printed numbers the river of 1963 has 1.419 meq/L of plus and 1.427 meq/L of minus. With ours the minus side is 1.416. Both balances are good to one percent. Hem allows 1 or 2 percent for careful work, and more for a water as thin as this one [@hem1985, page 164]. The witness saw nothing.
 
-**The story.** Suppose that the author had 11.48 mg/L of sulfate and 1.05 mg/L of nitrate, or numbers near them. Suppose that he changed them into meq/L first and shortened them to 11 and 1 only afterwards, for the table. Then both marks are explained at once, and no number is wrong. The other rows of this river fit too. Is this what happened? We do not know. The report names its source for these numbers, a work by Livingstone of 1963, and we have not read it. If you find it in a library, look up the sulfate.
+**The story.** Suppose that the author had 11.48 mg/L of sulfate and 1.05 mg/L of nitrate, or numbers near them. Suppose that he changed them into meq/L first and shortened them to 11 and 1 only afterwards, for the table. Then both marks are explained at once, and no number is wrong (@fig:usi-two-roads-to-a-table). The other rows of this river fit too. Is this what happened? We do not know. The report names its source for these numbers, a work by Livingstone of 1963, and we have not read it. If you find it in a library, look up the sulfate.
 
 So the test has found something, and it is not a mistake in the river. It is a trace of the way in which a table was made. Somebody who uses the 11 mg/L gets a sulfate that is 4 percent smaller than somebody who uses the 0.239 meq/L, and both cite the same page.
+
+::: figure fig:usi-two-roads-to-a-table {fig=f3-02-two-roads-to-a-table width=1}
+Our story for the sulfate of 1963. Both printed numbers can come from one value by an honest road, and still they do not fit each other. The 11.48 mg/L are supposed. No source that we have read gives them.
+:::
 
 **What the unit leaves out.** The Amazon has 7.0 mg/L of silica, which is 0.117 mmol/L. By count this is the second place, after hydrogencarbonate with 0.311 and before calcium with 0.107. In meq/L it has no place at all, because it carries no charge. A balance of charges can be perfect, and nearly a fifth of the dissolved mass can be missing from your list.
 
