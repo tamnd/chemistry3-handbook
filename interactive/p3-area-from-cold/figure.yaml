@@ -25,7 +25,7 @@ readout:
 say:
   cold:
     en: "Below 13 K nobody measured. This part comes from the formula of Debye, and it has less than 1 percent of the entropy at 300 K."
-    vi: "Dưới 13 K không ai đo. Phần này lấy từ công thức của Debye, và chỉ có chưa đến 1 phần trăm entropy ở 300 K."
+    vi: "Dưới 13 K không ai đo. Phần này lấy từ công thức Debye, và nó chiếm chưa đến 1 phần trăm entropy ở 300 K."
   steep:
     en: "Here each kelvin counts for much. The heat capacity is small, but you divide it by a small temperature."
     vi: "Ở đây mỗi kelvin đáng giá nhiều. Nhiệt dung nhỏ, nhưng ta chia nó cho một nhiệt độ nhỏ."

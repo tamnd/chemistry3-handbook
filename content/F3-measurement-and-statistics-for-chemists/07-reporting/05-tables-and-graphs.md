@@ -73,9 +73,9 @@ Two means lie a distance $D$ apart. Each has the same standard uncertainty $u$, 
 1. Draw thin bars of $\pm u$. They touch when $D = 2u$. Beyond that there is a gap between them.
 2. Draw wide bars of $\pm 2u$. They touch when $D = 4u$.
 3. The difference has its own doubt. The squares add (@eq:sca-squares-add), so
-$$ u(D) = \sqrt{u^2 + u^2} = 1.41\,u. $$
+$$ u(D) = \sqrt{u^2 + u^2} = \qty{1.41}{}\,u. $$
 4. Call the difference clear when the range $D \pm 2\,u(D)$ does not hold zero. That is so when
-$$ D > 2\,\sqrt{2}\,u = 2.83\,u. $$ {#eq:rep-clear}
+$$ D > 2\,\sqrt{2}\,u = \qty{2.83}{}\,u. $$ {#eq:rep-clear}
 :::
 
 Neither bar parts at the right place. Between $2u$ and $2.83u$ the thin bars are apart, and still the difference is not clear. Between $2.83u$ and $4u$ the wide bars overlap, and the difference is clear all the same. Only outside these two zones do both rules give the right answer. @fig:rep-bars-overlap has a pair of means in each of the three.

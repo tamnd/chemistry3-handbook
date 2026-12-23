@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Proton_nuclear_magnetic_resonance
 accessed: 2026-12-23
 open: true
 note: Read for the exchange of the hydrogen at an oxygen atom with deuterium of heavy water, for the areas of the lines, which are proportional to the number of nuclei, and for the pattern of a triplet.
+uses:
+  A2/09: "Protons that can be exchanged have no characteristic shift, and heavy water takes them from the spectrum. Read on 2026-12-23."

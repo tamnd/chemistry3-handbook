@@ -49,7 +49,7 @@ How rich is it? Let us take one drop.
 *The mass.* A drop has about 0.05 mL, and 1 mL of olive oil weighs about 0.92 g. The drop weighs $0.05 \times 0.92\ \text{g} = 0.046\ \text{g}$, that is 46 mg.
 
 *The number of molecules.* Let us say that it is all triolein, $\ce{C57H104O6}$, with 885.5 g/mol:
-$$ \frac{0.046\ \text{g}}{885.5\ \text{g/mol}} \times \const{N_A} = 3.1 \times 10^{19}. $$
+$$ \frac{\qty{0.046}{}\ \text{g}}{\qty{885.5}{}\ \text{g/mol}} \times \const{N_A} = \qty{3.1e19}{}. $$
 
 *What is on their side of the hill?* Each of these 31 million million million molecules could fall into the valley at any moment, and none of the laws of energy forbids it. You can leave the drop there overnight, and in the morning it is still a drop.
 :::

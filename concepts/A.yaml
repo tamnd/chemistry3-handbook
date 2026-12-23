@@ -501,31 +501,31 @@
   term:
     en: chemical exchange
     vi: trao đổi hoá học
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/02-shake-with-heavy-water
   prerequisites: [chemical-shift, rate-constant]
 - id: coalescence
   term:
     en: coalescence
     vi: sự nhập vạch
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/04-two-lines-melt-into-one
   prerequisites: [chemical-exchange]
 - id: cosy
   term:
     en: COSY
     vi: COSY
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/01-who-talks-to-whom
   prerequisites: [spin-spin-coupling]
 - id: hsqc
   term:
     en: HSQC
     vi: HSQC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/02-who-stands-on-whom
   prerequisites: [spin-spin-coupling]
 - id: hmbc
   term:
     en: HMBC
     vi: HMBC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/03-over-two-and-three-bonds
   prerequisites: [spin-spin-coupling]
 - id: nuclear-overhauser-effect
   term:
@@ -533,19 +533,19 @@
     vi: hiệu ứng Overhauser hạt nhân
   forms:
     en: [nuclear Overhauser effects]
-  home: A2/11-spice-jar
+  home: A2/11-spice-jar/04-near-in-space
   prerequisites: [nmr-spectrum]
 - id: diastereotopic
   term:
     en: diastereotopic
-  home: A2/12-two-hands
+  home: A2/12-two-hands/04-two-hydrogens-that-are-not-twins
   prerequisites: [diastereomers, equivalent-nuclei]
 - id: chiral-derivatising-agent
   term:
     en: chiral helper
   forms:
     en: [chiral helpers]
-  home: A2/12-two-hands
+  home: A2/12-two-hands/03-a-helper-with-a-hand
   prerequisites: [enantiomers, diastereomers]
 - id: structure-revision
   term:

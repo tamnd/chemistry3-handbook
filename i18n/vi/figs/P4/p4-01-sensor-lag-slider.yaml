@@ -1,0 +1,4 @@
+"sensor": "cảm biến"
+"truth": "sự thật"
+"$\\text{constant from the tail}\\;(\\mathrm{1/\\text{s}})$": "$\\text{hằng số từ phần đuôi}\\;(\\mathrm{1/\\text{s}})$"
+"Left, the truth falls to nothing in 8 seconds and the sensor follows slowly. Right, the constant from the tail against the true constant, both axes logarithmic: the line rises with the truth up to 0.2 per second and is flat from there. The point for 0.5 per second lies on the flat part at 0.2.": "Bên trái, sự thật giảm hết trong 8 giây và cảm biến chậm chạp theo sau. Bên phải, hằng số từ phần đuôi theo hằng số thật, cả hai trục đều theo logarit: đường biểu diễn tăng cùng sự thật đến 0,2 mỗi giây rồi nằm ngang từ đó. Điểm ứng với 0,5 mỗi giây nằm trên phần ngang, ở 0,2."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-06-cloud-round-one-ion from figs/A1/a1-06-cloud-round-one-ion.py, function cloud; fig:act-cloud -->
-<metadata id="m3-figure">{"name": "a1-06-cloud-round-one-ion", "source": "figs/A1/a1-06-cloud-round-one-ion.py", "function": "cloud", "labels": ["fig:act-cloud"], "sha256": "1685a507494ba8a982a616b2bb12c407875a03734d1c5aa3f9e079df60817613", "kind": "graph", "alt": "Left: a plus ion in shades of blue that get paler with the distance, with a dashed ring at 0.96 nm. Right: the number of ions against chance, from 0.3 to 4 nm. The curve for minus ions falls from above 3 to 1, the curve for plus ions rises to 1."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-cloud-round-one-ion", "source": "figs/A1/a1-06-cloud-round-one-ion.py", "function": "cloud", "labels": ["fig:act-cloud"], "sha256": "5101a6d048b789c55c137e66fa2a8e346dd93d72437e95c5100e09811ee54520", "kind": "graph", "alt": "Left: a plus ion in shades of blue that get paler with the distance, with a dashed ring at 0.96 nm. Right: the number of ions against chance, from 0.3 to 4 nm. The curve for minus ions falls from above 3 to 1, the curve for plus ions rises to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

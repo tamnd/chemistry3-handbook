@@ -19,7 +19,7 @@ assert round(volume(25) - volume(15), 2) == 0.21 and round(volume(30) - 100, 2) 
             "faster and faster to 100.42 at 35 degrees. A dot at 30 degrees stands at 100.26 millilitres, which is 2.3 millimetres above the ring on the scale at the right.")
 def warm(c):
     f = ph.Frame(c, (5, 36), (99.75, 100.5), box=(0, 0, 8.0, 5.0))
-    f.axes("temperature", "volume", "°C", "mL", xticks=(5, 10, 15, 20, 25, 30, 35), yticks=(99.8, 100.0, 100.2, 100.4),
+    f.axes(r"\text{temperature (°C)}", r"\text{volume (mL)}", "", "", xticks=(5, 10, 15, 20, 25, 30, 35), yticks=(99.8, 100.0, 100.2, 100.4),
            yticklabels=("99.8", "100.0", "100.2", "100.4"))
     c.helper(f(5, 100), f(36, 100))
     c.path([f(5 + 0.5 * i, volume(5 + 0.5 * i)) for i in range(61)], color=WATER, width=1.4)
