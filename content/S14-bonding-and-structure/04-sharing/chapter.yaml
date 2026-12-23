@@ -1,7 +1,7 @@
 title: Sharing
 budget: 38
-concepts: []
-figures: [s14-04-count-first-then-draw, s14-04-lewis-in-four-steps, s14-04-lone-pairs-coloured, s14-04-one-formula-two-molecules, s14-04-not-a-shape, s14-04-check-find-the-mistake]
+concepts: [lone-pair, valence, double-bond, triple-bond, dative-bond]
+figures: [s14-04-six-plus-six, s14-04-three-views-water-molecule, s14-04-pair-between-two-nuclei, s14-04-circles-that-overlap, s14-04-pairs-on-the-line, s14-04-six-small-molecules, s14-04-how-many-bonds, s14-04-check-missing-dots, s14-04-count-first-then-draw, s14-04-lewis-in-four-steps, s14-04-lone-pairs-coloured, s14-04-one-formula-two-molecules, s14-04-not-a-shape, s14-04-check-find-the-mistake, s14-04-oxygen-needs-two, s14-04-carbon-dioxide-move-in, s14-04-one-two-three-pairs, s14-04-shorter-and-dearer, s14-04-nitrogen-does-nothing, s14-04-density-of-three, s14-04-first-pair-second-pair, s14-04-both-from-nitrogen, s14-04-four-equal-bonds, s14-04-both-from-oxygen, s14-04-carbon-monoxide, s14-04-odd-one-out, s14-04-six-is-enough, s14-04-twelve-around-sulfur, s14-04-ozone-one-drawing-fails, s14-04-oxygen-and-the-magnet, s14-04-misconception-eight-is-a-law, s14-04-lab-clay-and-sticks, s14-04-lab-both-builds, s14-04-data-lab-length-price, s14-04-summary-share, s14-04-problem-six-drawings, s14-04-problem-which-cloud, s14-04-solution-six-drawings]
 sims: []
 data: [P1/bond-lengths-18]
-sources: [lewis1916, cooper2010, taber1998, nistgeometry2022]
+sources: [lewis1916, cooper2010, cooper2012, cooper2013, taber1998, nistgeometry2022, herberth2021, wagman1968, cox1989, linstrom2026, cccbdbammonium2022, ghosh2004, kinoshita2020]

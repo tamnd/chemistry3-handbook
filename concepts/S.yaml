@@ -375,7 +375,7 @@
     vi: cặp electron riêng
   forms:
     en: [lone pairs]
-  home: S14/04-sharing
+  home: S14/04-sharing/01-a-pair-for-two
   prerequisites: [electron]
 - id: double-bond
   term:
@@ -383,7 +383,7 @@
     vi: liên kết đôi
   forms:
     en: [double bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/03-two-pairs-three-pairs
   prerequisites: [covalent-bond]
 - id: triple-bond
   term:
@@ -391,7 +391,7 @@
     vi: liên kết ba
   forms:
     en: [triple bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/03-two-pairs-three-pairs
   prerequisites: [covalent-bond]
 - id: dative-bond
   term:
@@ -399,7 +399,7 @@
     vi: liên kết cho nhận
   forms:
     en: [dative bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/04-both-from-one
   prerequisites: [covalent-bond, lone-pair]
 - id: valence
   term:
@@ -407,7 +407,7 @@
     vi: hoá trị
   forms:
     en: [valences]
-  home: S14/04-sharing
+  home: S14/04-sharing/01-a-pair-for-two
   prerequisites: [covalent-bond]
 - id: tetrahedral-shape
   term:
