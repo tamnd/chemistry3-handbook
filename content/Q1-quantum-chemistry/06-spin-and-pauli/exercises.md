@@ -110,7 +110,7 @@ Cold helium flows through the finest holes without friction. Ordinary helium, �
 - *(d)* What could two atoms of ³He do, so that they get the sign of ⁴He? Why does this need so much more cold?
 :::
 
-::: figure fig:spi-problem-helium-three {fig=q1-06-problem-helium-three width=0.85}
+::: figure fig:spi-problem-helium-three {fig=q1-06-problem-helium-three width=0.9}
 For @exr:spi-helium-three. Two kinds of helium, and the temperature below which each one flows without friction [@wikipediaheliumthree2026]. Red with a plus: a proton. White: a neutron. The scale goes in factors of ten.
 :::
 
