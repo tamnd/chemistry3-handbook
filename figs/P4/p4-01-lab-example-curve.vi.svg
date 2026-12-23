@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p4-01-lab-example-curve from figs/P4/p4-01-lab-example-curve.py, function loss; fig:rat-lab-example-curve -->
-<metadata id="m3-figure">{"name": "p4-01-lab-example-curve", "source": "figs/P4/p4-01-lab-example-curve.py", "function": "loss", "labels": ["fig:rat-lab-example-curve"], "sha256": "aa8be4a3f26dccbb032b802bfa08eb4ec9bb57dc9c404f18e60435baadeb7a4d", "kind": "graph", "sidecar": "3ee7511ab32fa17415ad00f4f29ba8bc4fabb3c2283e76400ba736e36518d852", "alt": "Loss in grams against the time up to 300 seconds. Three rows of open signs climb steeply for about a minute, to a quarter of a gram, and then creep on to 0.35 or 0.36 g. At 30 seconds they are at 0.10, 0.14 and 0.15 g. The crosses for water alone stay at zero and end at 0.01 g."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-lab-example-curve", "source": "figs/P4/p4-01-lab-example-curve.py", "function": "loss", "labels": ["fig:rat-lab-example-curve"], "sha256": "aa8be4a3f26dccbb032b802bfa08eb4ec9bb57dc9c404f18e60435baadeb7a4d", "kind": "graph", "sidecar": "1385f523010df0b9770f0f36c3cac86c76deec6f3383b51409887cfdeabab84f", "alt": "Loss in grams against the time up to 300 seconds. Three rows of open signs climb steeply for about a minute, to a quarter of a gram, and then creep on to 0.35 or 0.36 g. At 30 seconds they are at 0.10, 0.14 and 0.15 g. The crosses for water alone stay at zero and end at 0.01 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

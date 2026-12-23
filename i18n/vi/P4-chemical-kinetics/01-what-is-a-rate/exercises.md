@@ -72,7 +72,7 @@ Một viên sủi cho 0,50 g carbon dioxide. Có thể có đến 0,034 mol/L c�
 A biến thành B, một thành một. Cả hai lấy đi ánh sáng cùng màu: một mol A tính là 1,0 và một mol B tính là 0,4. Hãy vẽ tín hiệu theo thời gian cho một sự giảm có chu kì bán huỷ 10 phút, và đánh dấu $S_0$, $S_\infty$ và thời điểm mà một nửa đã phản ứng. Bên dưới, vẽ một hộp có tám phân tử cho mỗi thời điểm 0, 10 và 20 phút. Bây giờ B chậm chạp biến thành một chất C không màu. Bước nào trong phép suy ra @eq:rat-linear-signal không còn đúng, và đường cong của bạn thay đổi thế nào?
 :::
 
-## Một buổi tối dài
+## Cho một buổi tối dài
 
 ::: exercise exr:rat-best-distance {level=3 kind=derivation}
 Tín hiệu là $S = S_0e^{-kt}$, và mỗi số đọc có độ không đảm bảo đo tương đối $a$. Hãy viết sai số tương đối của độ dốc do các bước nhảy và do chỗ uốn thành các hàm của $x = kh$. Cộng bình phương của chúng và tìm giá trị nhỏ nhất. Chứng minh @eq:rat-best-distance. Ở chỗ tốt nhất, sai số toàn phần lớn bao nhiêu, viết thành công thức theo $a$? Bạn phải làm gì với các số đọc để độ dốc tốt gấp đôi?

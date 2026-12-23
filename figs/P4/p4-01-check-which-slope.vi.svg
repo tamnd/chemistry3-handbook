@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.54pt" height="140.47pt" viewBox="0 0 300.54 140.47">
 <!-- figure p4-01-check-which-slope from figs/P4/p4-01-check-which-slope.py, function which; fig:rat-check-which-slope -->
-<metadata id="m3-figure">{"name": "p4-01-check-which-slope", "source": "figs/P4/p4-01-check-which-slope.py", "function": "which", "labels": ["fig:rat-check-which-slope"], "sha256": "7cbfe2486fd3d280892c598aa6f75df3d3e8ea8774d19c58efbbc99d360bb20b", "kind": "graph", "sidecar": "0dcbaa16ad5abce97db319c3d3d474c8007daf6e4fe0f402f81ddf950c977455", "alt": "Concentration against time with three curves without names. Curve 1 rises most steeply and ends highest. Curve 2 rises less and ends at two thirds of that height. Curve 3 falls to zero from half the height at which curve 2 ends."}</metadata>
+<metadata id="m3-figure">{"name": "p4-01-check-which-slope", "source": "figs/P4/p4-01-check-which-slope.py", "function": "which", "labels": ["fig:rat-check-which-slope"], "sha256": "7cbfe2486fd3d280892c598aa6f75df3d3e8ea8774d19c58efbbc99d360bb20b", "kind": "graph", "sidecar": "d728cdeb98a4c868008633c481c27602d7eac7e45edd1a30b85d7e89609f36af", "alt": "Concentration against time with three curves without names. Curve 1 rises most steeply and ends highest. Curve 2 rises less and ends at two thirds of that height. Curve 3 falls to zero from half the height at which curve 2 ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

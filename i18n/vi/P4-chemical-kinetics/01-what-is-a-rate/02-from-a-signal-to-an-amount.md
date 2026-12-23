@@ -83,7 +83,7 @@ Còn màu thì sao? Độ hấp thụ mà quang kế cho thấy là một tổng
 
 Điều kiện thứ ba trông vô hại: biết lúc cuối. Nhiều lần chạy dừng sớm vì người làm về nhà. Rồi có người viết số đọc cuối cùng vào chỗ của $S_\infty$, hoặc đoán nó.
 
-Việc này đắt đến đâu? Hãy lấy đường cong thật của lần chạy 26 và chỉ làm sai lúc cuối. Giả sử áp suất cuối cùng của $\ce{N2O5}$ không phải là không mà lệch 5 mmHg, trên 331. Đó là sai số 1,5 phần trăm trong một con số. Hằng số từ đường thẳng qua cả 16 điểm chuyển từ 0,0900 sang 0,1025 hoặc 0,0816, tuỳ phía, tức là lệch 14 và 9 phần trăm.
+Việc này đắt đến đâu? Hãy lấy đường cong thật của lần chạy 26 và chỉ làm sai lúc cuối. Giả sử áp suất cuối cùng của $\ce{N2O5}$ không phải bằng 0 mà lệch 5 mmHg, trên 331. Đó là sai số 1,5 phần trăm trong một con số. Hằng số từ đường thẳng qua cả 16 điểm chuyển từ 0,0900 sang 0,1025 hoặc 0,0816, tuỳ phía, tức là lệch 14 và 9 phần trăm.
 
 ::: figure fig:rat-the-end-that-nobody-waited-for {fig=p4-01-the-end-that-nobody-waited-for width=1}
 Logarit của phần còn chưa xảy ra trong lần chạy 26, với lúc cuối đúng và với lúc cuối thấp hơn hoặc cao hơn 5 mmHg. Gần lúc đầu, ba đường nằm sát nhau. Về cuối chúng toả ra xa. Mỗi hằng số lấy từ đường thẳng qua cả 16 điểm.

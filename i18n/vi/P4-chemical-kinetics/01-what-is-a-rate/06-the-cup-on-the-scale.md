@@ -101,7 +101,7 @@ Vậy con số 0,15 g của nửa phút đầu có đúng đến chữ số th�
 - **Con số nhảy vọt lên ở giây không.** Viên đã đẩy vào cân khi rơi. Đừng dùng hai giây đầu.
 - **Viên nổi.** Khi đó mặt trên của nó khô, và nó phản ứng chậm hơn. Hãy ghi lại. Một viên cư xử khác đi cũng là một kết quả.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 Bạn đã dùng hết ba viên. Với chính những đoạn phim ấy, bạn vẫn đặt được những câu hỏi mới.
 
