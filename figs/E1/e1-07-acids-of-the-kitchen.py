@@ -21,5 +21,5 @@ ROWS = [["lactic acid", "sour milk, yogurt", "not known", "at once"],
             "acid 131 g, cream of tartar 45 g, monocalcium phosphate 80 g, sodium pyrophosphate 72 g, sodium aluminium sulfate 104 g.")
 def acids(c):
     page(c, FULL, H)
-    Table(c, ROWS, head=["acid", "where", "100 g use up", "gas comes"], widths=(4.1, 4.2, 2.35, 2.75), height=0.8, at=(0.03, 6.75), align=("left", "left", "right", "left"), pad=0.12)
+    Table(c, ROWS, head=["acid", "where", "100 g use up", "gas comes"], widths=(4.0, 4.15, 2.3, 2.75), height=0.8, at=(0.03, 6.75), align=("left", "left", "right", "left"), pad=0.12)
     c.text((0.15, 0.55), "In sour milk nobody knows how much acid there is. In a powder somebody has weighed it.", pos="right", gap=0, color="mutedtext")

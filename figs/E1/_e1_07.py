@@ -57,6 +57,29 @@ def swollen(celsius):
 
 assert round(swollen(70)[0], 1) == 1.6 and round(swollen(95)[0], 1) == 7.3 and round(368.15 / WARM, 2) == 1.23
 
+N_SUGAR = 5.0 / M["C6H12O6"]                                         # mol of glucose in 5 g
+assert round(2 * N_SUGAR, 4) == 0.0555 and round(2 * N_SUGAR * MOLAR, 2) == 1.36 and round(2 * N_SUGAR * M["CO2"], 2) == 2.44
+
+COLD, BEST, END = 2.8, 40.0, 52.0                                    # °C: yeast stops, makes the most gas, dies (salvado2011, chiotellis2003, channaiah2016)
+
+
+def speed(t):
+    """How fast yeast makes gas at t °C, with 1 at the best temperature: the curve with three cardinal temperatures."""
+    if not COLD < t < END:
+        return 0.0
+    a, b = BEST - COLD, BEST - END
+    return (t - END) * (t - COLD) ** 2 / (a * (a * (t - BEST) - b * (BEST + COLD - 2 * t)))
+
+
+def rise(hours, t):
+    """The rise of the model dough in cm: at most 9 cm, and 4 cm after one hour at 30 °C."""
+    return 9 * (1 - math.exp(math.log(1 - 4 / 9) * (hours * speed(t) / speed(30)) ** 1.15))
+
+
+assert speed(BEST) == 1 and round(speed(20) / speed(30), 2) == 0.47
+assert round(rise(1, 30), 1) == 4.0 and round(rise(1, 20), 1) == 2.0 and round(rise(1, 40), 1) == 5.0
+assert 2.0 < speed(30) / speed(20) < 2.2                             # the cool dough needs a bit more than two hours
+
 # -------------------------------------------------------------------------------------------------- the particles
 O = 0.78
 BICARBONATE = [("C", 0, 0), ("O", 0, O), ("O", -0.866 * O, -0.5 * O), ("O", 0.866 * O, -0.5 * O), ("H", 0.866 * O + 0.62, -0.5 * O + 0.24)]
@@ -69,7 +92,31 @@ def swim(c, box, contents, r=0.3, seed=1, gap=0.16):
     ch.fill(c, Vessel(box), contents, r=r, seed=seed, shapes=SHAPES, gap=gap)
 
 
+def unit(c, x, y, r=0.3, colour=STARCH, k=0.7):
+    """One glucose unit as a six-sided tile."""
+    c.path([(x + r * math.cos(math.radians(60 * i)), y + r * math.sin(math.radians(60 * i))) for i in range(6)], closed=True, color=colour, width=0.9,
+           fill=tint(colour, k), layer=FILL)
+
+
+def chain(c, x, y, n, r=0.3, colour=STARCH):
+    """A chain of n glucose units with its first unit at (x, y). Gives the middles of the units."""
+    step = 2.35 * r
+    c.segment((x, y), (x + step * (n - 1), y), color=colour, width=1.4, layer=BACK)
+    for i in range(n):
+        unit(c, x + step * i, y, r, colour)
+    return [(x + step * i, y) for i in range(n)]
+
+
 # --------------------------------------------------------------------------------------------------- the kitchen
+def dough(c, x, y, w, h, level, n=20, seed=1, r=(0.04, 0.12)):
+    """A straight open glass with a dough in it, the middle of its foot at (x, y)."""
+    a, b = x - w / 2, x + w / 2
+    top = [(a + w * t / 12, y + level + 0.07 * w * math.sin(math.pi * t / 12)) for t in range(13)]
+    c.path([(a, y), (b, y), *top[::-1]], closed=True, color=CRUST, width=0.7, fill=tint(DOUGH, 0.62), layer=BACK)
+    bubbles(c, lambda p, q, s: a + s + 0.05 < p < b - s - 0.05 and y + s + 0.05 < q < y + level - s, (a, y, b, y + level), n, r, seed, colour=CRUST)
+    c.path([(a - 0.05, y + h), (a, y + h - 0.06), (a, y), (b, y), (b, y + h - 0.06), (b + 0.05, y + h)], width=1.2)
+
+
 def bubbles(c, inside, box, n, r=(0.05, 0.14), seed=1, colour="muted", tries=4000, layer=FILL):
     """White bubbles that do not touch each other, in the part of the box where inside(x, y, radius) holds."""
     rnd, put = random.Random(seed), []
@@ -122,5 +169,6 @@ def slice_of_cake(c, x, y, w, h, crumb=DOUGH, k=0.6, crust=CRUST, thick=2.4, n=6
     bubbles(c, inside, (x, y, x + w, y + h), n, r, seed, colour=crust)
 
 
-__all__ = ["ACID", "ATM", "BASE", "CITRIC", "CRUST", "DOUGH", "MOLAR", "N_SPOON", "SHAPES", "SPOON", "STARCH", "TARTAR", "WATER", "M", "Vessel", "bubbles",
-           "gas", "glass", "heap", "page", "ph", "slice_of_cake", "swim", "swollen", "vapour"]
+__all__ = ["ACID", "ATM", "BASE", "BEST", "CITRIC", "COLD", "CRUST", "DOUGH", "END", "MOLAR", "N_SPOON", "SHAPES", "SPOON", "STARCH", "TARTAR", "WATER",
+           "M", "Vessel", "bubbles", "chain", "dough", "gas", "glass", "heap", "page", "ph", "rise", "slice_of_cake", "speed", "swim", "swollen", "unit",
+           "vapour"]

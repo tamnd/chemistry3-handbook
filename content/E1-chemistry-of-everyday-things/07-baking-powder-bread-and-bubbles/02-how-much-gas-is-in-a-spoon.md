@@ -4,7 +4,7 @@ title: How Much Gas Is in a Spoon
 
 ## From five grams to a litre and a half {#sec:bak-gas-in-a-spoon}
 
-A level teaspoon of baking soda is about 5 g. How large is the gas that sleeps in it, if there is acid enough?
+A level teaspoon of baking soda is about 5 g. How much gas can it give, if there is acid enough?
 
 A scale cannot count molecules, but it can do nearly the same. Chemists count in moles, and a mole is a number of particles, as a dozen is. A dozen is 12, a mole is $6.022 \times 10^{23}$. One mole of baking soda has a mass of 84.0 g. One mole of any gas, whatever it is, fills about 24.5 L in a warm room. That is all you need.
 
@@ -106,7 +106,7 @@ The bubbles sit in wet dough, so water evaporates into them. In the cold this is
 How one litre of gas in wet dough would grow on the way through the oven, if no gas got out and the walls gave way without a limit. The lower part is the dry gas, the upper part is steam. Computed from the vapour pressure of water [@iapws1992].
 :::
 
-At 70 °C the litre has grown to 1.6 L, and at 95 °C it would be 7.2 L. No cake grows sevenfold. By then its walls are stiff, and many have torn, so the steam finds a way out. But the curve shows why a batter still climbs when all the powder is used up, and why it climbs most in the last minutes before it sets. Yorkshire puddings and cream puffs go up with steam and nearly nothing else [@wikipedialeavening2026].
+At 70 °C the litre has grown to 1.6 L, and at 95 °C it would be 7.3 L. No cake grows sevenfold. By then its walls are stiff, and many have torn, so the steam finds a way out. But the curve shows why a batter still climbs when all the powder is used up, and why it climbs most in the last minutes before it sets. Yorkshire puddings and cream puffs go up with steam and nearly nothing else [@wikipedialeavening2026].
 
 How does the spoon in a real recipe compare with this? A group in France baked pound cakes with 100 g of flour in about 340 g of batter and changed only the baking powder [@asamoah2023]. The best cake had 2.75 g. This gives 0.34 L of gas at 25 °C, about as much as the batter itself takes up. With 4.52 g there was more gas, and the cake was *smaller*. The bubbles grew too large for their walls and broke. So more powder is not more cake, and @sec:bak-walls is about the walls.
 

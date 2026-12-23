@@ -1,6 +1,5 @@
 """E1, Chapter 7, fig:bak-two-cups-cold-water. Baking soda and baking powder a few seconds after they fell into cold water."""
 
-import random
 
 from _e1_07 import WATER, glass, page
 
@@ -10,12 +9,9 @@ H = 2.6
 
 
 def settled(c, x, y, w):
-    """White powder at the bottom of a glass, with some grains on their way down."""
+    """White powder at the bottom of a glass."""
     c.path([(x - w / 2, y), (x - 0.42 * w, y + 0.14), (x - 0.1 * w, y + 0.34), (x + 0.2 * w, y + 0.26), (x + 0.44 * w, y + 0.12), (x + w / 2, y)], closed=True,
            color="muted", width=0.7, fill="white", layer=FILL)
-    rnd = random.Random(3)
-    for _ in range(34):
-        c.circle((x + 0.42 * w * rnd.uniform(-1, 1), y + 0.3 + 1.6 * rnd.random() ** 2), 0.022, n=10, color="muted", fill="white", width=0.4)
 
 
 @figure("e1-07-two-cups-cold-water", size=(FULL, H), kind="drawing",

@@ -8,7 +8,7 @@ H = 2.9
 GAS = N_SPOON * MOLAR
 SIDE_GAS, SIDE_SPOON = (1000 * GAS) ** (1 / 3), 5 ** (1 / 3)          # cm
 assert round(SIDE_GAS, 1) == 11.3 and round(SIDE_SPOON, 1) == 1.7 and round(1000 * GAS / 5, -1) == 290
-K = 0.36                                                              # cm of the page for one cm of the kitchen
+K = 0.30                                                              # cm of the page for one cm of the kitchen
 
 
 def cube(c, x, y, a, colour, k):
@@ -32,8 +32,8 @@ def spoon_to_litres(c):
     c.text((4.7 + a / 2, 1.2 + a / 2 + 0.3), "carbon dioxide", size="normalsize")
     c.text((4.7 + a / 2, 1.2 + a / 2 - 0.3), "1.46 L", size="normalsize")
     w, h = K * 7.0, K * 19.5                                          # a carton of 7 cm by 7.3 cm by 19.5 cm: one litre
-    c.path([(10.6, 1.2), (10.6 + w, 1.2), (10.6 + w, 1.2 + 0.85 * h), (10.6 + w / 2, 1.2 + h), (10.6, 1.2 + 0.85 * h)], closed=True, color="muted", width=1.1, fill="white")
-    c.segment((10.6, 1.2 + 0.85 * h), (10.6 + w, 1.2 + 0.85 * h), color="muted", width=0.8)
+    c.path([(10.6, 1.2), (10.6 + w, 1.2), (10.6 + w, 1.2 + h), (10.6, 1.2 + h)], closed=True, color="muted", width=1.1, fill="white")
+    c.rounded_rect(10.6 + w / 2 - 0.35, 1.2 + h, 10.6 + w / 2 + 0.35, 1.45 + h, 0.05, color="muted", width=1.1, fill="white")
     c.text((10.6 + w / 2, 3.9), "milk")
     c.text((10.6 + w / 2, 3.35), "1 L")
     c.text((1.45, 0.7), "5 g of powder")

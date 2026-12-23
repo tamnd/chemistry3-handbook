@@ -4,7 +4,7 @@ title: Two Powders and Water
 
 ## What is in the tin {#sec:bak-two-powders}
 
-Take a tin of baking powder from the shelf and read the small print. The list is short, and it names more than one thing. Baking powder is a mixture. @fig:bak-tin-taken-apart sorts it into three heaps.
+The small print on a tin of baking powder is short, but it names more than one thing. Baking powder is a mixture. @fig:bak-tin-taken-apart sorts it into three heaps.
 
 ::: figure fig:bak-tin-taken-apart {fig=e1-07-tin-taken-apart width=1}
 What a tin of baking powder holds, sorted by job. The shares are those of one common kind. The rest of the tin is starch.
@@ -64,7 +64,7 @@ Three views of one cake. In the middle picture the blue ground is the wet batter
 
 ## Which acid, and how fast
 
-Now the old recipe makes sense. Fresh milk has almost no acid. When milk turns, bacteria make lactic acid in it, and that is the sour taste. So sour milk brings the acid that baking soda is waiting for. With sweet milk the cook has to bring the acid from somewhere else, and the tin has it inside.
+Now the old recipe makes sense. Fresh milk has almost no acid. When milk turns, bacteria make lactic acid in it, and that is the sour taste. So sour milk brings the acid that baking soda needs. With sweet milk the cook has to bring the acid from somewhere else, and the tin has it inside.
 
 There is a second reason to prefer the tin. Nobody knows how sour the milk is today. The makers of the powder weigh their acid, and @fig:bak-acids-of-the-kitchen shows with which number.
 
@@ -80,14 +80,14 @@ How much of the gas comes in the bowl and how much in the oven. SAPP is sodium p
 
 Look at the lowest bar and at the highest one. A powder with only the acid of the lowest bar loses two thirds of its gas within about two minutes after mixing [@wikipediabakingpowder2026]. With the acid of the highest bar, nine tenths wait for the oven [@asamoah2023]. A maker who mixes a quick acid with a slow one gets both: small bubbles now, which make the batter light, and a second push in the oven. On the tin this is called *double-acting*.
 
-Why not only slow acids, if early gas is lost? Because a bubble does not like to start from nothing. That sentence is wrong as chemistry, a bubble likes nothing, but the fact behind it is right: a gas goes into bubbles that are there already, and new ones hardly form. @sec:bak-gas-that-waits explains it with a glass of cola. The first bubbles in a batter come from the beating and from the quick acid. The slow gas blows them up.
+Why not only slow acids, if early gas is lost? Because a gas goes into bubbles that are there already, and new ones hardly form. @sec:bak-gas-that-waits explains it with a glass of cola. The first bubbles in a batter come from the beating and from the quick acid. The slow gas blows them up.
 
 ## The old tin
 
 At the back of the shelf stands a tin that somebody opened two winters ago. Is it still good? The air in a kitchen is damp, above all near the stove. Each time the lid comes off, some water gets in, and a few grains react. The gas is lost, and nobody sees it.
 
 ::: figure fig:bak-old-tin-test {fig=e1-07-old-tin-test width=0.85}
-Carbon dioxide from 100 g of a baking powder, in paper sachets, before and after storage [@lubasch2018]. The two upper bars after 90 days show the same powder from two places.
+Carbon dioxide from 100 g of a baking powder, in paper sachets, before and after storage [@lubasch2018]. Two bars stand for 90 days: one sachet lay in the store, the other in warm and damp air.
 :::
 
 In the test of @fig:bak-old-tin-test, sachets with 10 g of powder stood in a store for 90 days and had lost nearly nothing. Others stood at 40 °C in very damp air. They had lost a third. Another mixture in the same test, with an acid that is quicker and not protected, kept only 4 percent of its gas. So damp and warmth decide, and the date on the tin is a guess about your shelf.

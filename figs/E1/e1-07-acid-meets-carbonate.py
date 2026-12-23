@@ -17,12 +17,12 @@ def acid_meets(c):
     y = 2.7
     ch.molecule(c, (1.1, y), "H+", r=0.62, show="symbol")
     ch.molecule(c, (4.3, y), "HCO3-", r=0.52, shapes=SHAPES)
-    ch.molecule(c, (9.0, y), "H2O", r=0.58)
-    ch.molecule(c, (11.9, y), "CO2", r=0.56)
-    for x in (2.35, 10.25):
+    ch.molecule(c, (8.95, y), "H2O", r=0.58)
+    ch.molecule(c, (12.05, y), "CO2", r=0.5)
+    for x in (2.4, 10.42):
         c.label((x, y), "+", pos="center", size="Large")
     c.arrow((6.3, y), (7.7, y), width=1.8)
-    for x, s, words, colour in ((1.1, "H+", "from the acid", ACID), (4.3, "HCO3-", "from the baking soda", BASE), (9.0, "H2O", "stays in the dough", "mutedtext"),
-                                (11.9, "CO2", "the gas", "mutedtext")):
+    for x, s, words, colour in ((1.1, "H+", "from the acid", ACID), (4.3, "HCO3-", "from the baking soda", BASE), (8.95, "H2O", "stays in the dough", "mutedtext"),
+                                (12.05, "CO2", "the gas", "mutedtext")):
         c.label((x, 1.05), ch.tex(s), pos="center")
         c.text((x, 0.45), words, color=colour)
