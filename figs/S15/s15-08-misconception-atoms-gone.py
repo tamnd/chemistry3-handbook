@@ -2,9 +2,9 @@
 
 from _s15 import GREY, open_cup, page, spoon
 from _s15_06 import cross, person, says, tick
-from _s15_08 import COCOA, hand
+from _s15_08 import COCOA, hand, smears
 
-from chb.figlib import FULL, figure, tint
+from chb.figlib import FULL, figure
 
 assert 6 + 4 + 3 == 13
 
@@ -19,9 +19,8 @@ def f(c):
     cross(c, 0.5, 4.55)
     tick(c, 5.2, 4.55)
     c.text((9.2, 4.55), "Where are they?", size="large")
-    open_cup(c, 6.5, 1.35, 2.5, 1.35)
-    for x, y, r in ((5.65, 2.2, 0.17), (6.0, 1.7, 0.14), (7.2, 2.25, 0.18), (6.95, 1.65, 0.13), (6.5, 1.52, 0.11)):
-        c.circle((x, y), r, n=20, width=0.4, color=COCOA, fill=tint(COCOA, 0.3))
+    open_cup(c, 6.5, 1.35, 2.5, 1.35, 0.1, COCOA)
+    smears(c, 6.5, 1.35, 2.5, 1.35)
     spoon(c, 8.75, 1.9, 1.9, colour=COCOA)
     hand(c, 12.0, 2.5)
     for x, g, w in ((6.5, "6 g", "bowl"), (9.25, "4 g", "spoon"), (12.0, "3 g", "fingers")):

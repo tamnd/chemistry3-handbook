@@ -16,7 +16,7 @@ def f(c):
     page(c, FULL, 1.75)
     lying(c, 0.7, 3.2, 0.8, [(20.0, None, "promised: 20.0 g")], K)
     at = lying(c, 0.7, 1.95, 0.8, [(16.0, MADE, "on the scale: 16.0 g"), (2.1, OTHER, "2.1 g"), (0.4, GREY, ""), (REST, None, "?")], K)
-    for a, x, words in ((1, 8.2, ("on spoon and glass", "2.1 g")), (2, 10.75, ("in the paper", "0.4 g")), (3, 12.55, ("in the water", "? g"))):
+    for a, x, words in ((1, 7.7, ("on spoon and glass", "2.1 g")), (2, 10.15, ("in the paper", "0.4 g")), (3, 12.3, ("in the water", "? g"))):
         c.segment(((at[a] + at[a + 1]) / 2, 1.9), (x, 1.15), color=GREY, width=0.7)
         for k, t in enumerate(words):
             c.text((x, 0.85 - 0.42 * k), STRUT + t)

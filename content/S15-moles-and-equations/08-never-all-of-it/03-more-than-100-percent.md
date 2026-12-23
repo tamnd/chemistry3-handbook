@@ -25,7 +25,7 @@ The group writes: "1.12 g divided by 1.00 g is 1.12. Our yield is 112 percent."
 ::: misconception mis:yld-more-is-a-success (More than 100 percent is a success)
 *"We have more than the book says, so we were good."* A race with a time can have a record. A yield cannot have one over 100 percent.
 
-A number like this is a sign, as a red lamp is. It says: look again at what you have weighed.
+A number like this is a sign, as a red lamp is. It says: look again at what you have weighed. @sec:yld-wet and @sec:yld-dirty have the two usual strangers.
 
 This is an easy slip. We have found no study that counted it.
 :::

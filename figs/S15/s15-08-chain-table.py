@@ -11,16 +11,16 @@ assert [short(v) for v in LEFT[95][1:]] == ["95", "90.2", "85.7", "81.5", "77.4"
 
 
 def cell(v):
-    """A number with a bar behind it, as long as the number is large."""
+    """A bar and its number beside it, as long as the number is large."""
     def draw(c, x, y):
-        c.path([(x - 1.2, y - 0.2), (x - 1.2 + 2.4 * v / 100, y - 0.2), (x - 1.2 + 2.4 * v / 100, y + 0.2), (x - 1.2, y + 0.2)], closed=True, color=None, fill=tint(MADE, 0.72))
-        c.text((x, y), STRUT + ("6.25" if abs(v - 6.25) < 1e-9 else short(v)))
+        c.path([(x - 1.1, y - 0.2), (x - 1.1 + 1.45 * v / 100, y - 0.2), (x - 1.1 + 1.45 * v / 100, y + 0.2), (x - 1.1, y + 0.2)], closed=True, color=None, fill=tint(MADE, 0.72))
+        c.text((x + 0.8, y), STRUT + ("6.25" if abs(v - 6.25) < 1e-9 else short(v)))
     return draw
 
 
 @figure("s15-08-chain-table", size=(FULL, 1.75), kind="graph",
-        alt="A table with a bar behind each number. The columns are steps of 50, 80, 90 and 95 percent, the rows are one to five steps. 50 percent: 50, 25, 12.5, 6.25, 3.1. 80 percent: 80, 64, 51.2, 41.0, 32.8. 90 percent: 90, 81, 72.9, 65.6, 59.0. 95 percent: 95, 90.2, 85.7, 81.5, 77.4.")
+        alt="A table with a bar beside each number. The columns are steps of 50, 80, 90 and 95 percent, the rows are one to five steps. 50 percent: 50, 25, 12.5, 6.25, 3.1. 80 percent: 80, 64, 51.2, 41.0, 32.8. 90 percent: 90, 81, 72.9, 65.6, 59.0. 95 percent: 95, 90.2, 85.7, 81.5, 77.4.")
 def f(c):
     page(c, FULL, 1.75)
-    table(c, 0.25, 4.3, (2.2, 2.7, 2.7, 2.7, 2.7), [[f"{k} step" + "s" * (k > 1), *[cell(LEFT[q][k]) for q in COLS]] for k in range(1, 6)],
+    table(c, 0.25, 4.3, (2.9, 2.525, 2.525, 2.525, 2.525), [[f"{k} step" + "s" * (k > 1), *[cell(LEFT[q][k]) for q in COLS]] for k in range(1, 6)],
           heads=("each step keeps", *[rf"{q} \%" for q in COLS]), high=0.68, head=0.7)

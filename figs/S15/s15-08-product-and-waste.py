@@ -10,11 +10,10 @@ assert f"{CO2:.1f} {H2O:.1f} {100 + CO2:.1f} {100 + H2O:.1f}" == "118.2 48.4 218
 K = 0.0485                                        # cm on the page for 1 g
 
 
-@figure("s15-08-product-and-waste", size=(FULL, 1.75), kind="graph",
+@figure("s15-08-product-and-waste", size=(FULL, 1.6), kind="graph",
         alt="Two bars in the same measure. With CO: 100 g of iron and 118.2 g of CO2, together 218.2 g go in. With H2: 100 g of iron and 48.4 g of water, together 148.4 g go in. The parts of iron are equally long.")
 def f(c):
-    page(c, FULL, 1.75)
-    c.text((2.3 + 50 * K, 4.15), STRUT + "iron", color=MADE, size="large")
+    page(c, FULL, 1.6)
     for y, gas, words, rest, colour in ((2.75, "CO", r"118.2 g of CO$_2$", CO2, OTHER), (0.85, r"H$_2$", "48.4 g of water", H2O, WATER)):
         c.text((1.15, y + 0.5), STRUT + "with " + gas, size="large")
         end = lying(c, 2.3, y, 1.0, [(100, MADE, "100 g of iron"), (rest, colour, words)], K)[-1]

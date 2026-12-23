@@ -55,7 +55,7 @@ You see that a yield is a number that tells you to search. The search tells you 
 ::: misconception mis:yld-atoms-are-gone (A low yield means that atoms are gone)
 *"The yield is 87 percent, so 13 percent of the atoms have been used up."* It is easy to think so, because the scale shows less. But the scale shows only what lies on it.
 
-@fig:yld-misconception-atoms-gone puts the two pictures side by side. Ask "where is it?" and never "is it gone?". We have found no study that counted this slip, so we do not know how common it is.
+@fig:yld-misconception-atoms-gone puts the two pictures side by side. Ask "where is it?", as in @sec:yld-four-places, and never "is it gone?". We have found no study that counted this slip, so we do not know how common it is.
 :::
 
 ::: figure fig:yld-misconception-atoms-gone {fig=s15-08-misconception-atoms-gone width=1}
@@ -67,7 +67,7 @@ You see that a yield is a number that tells you to search. The search tells you 
 Medicines and colours are often made in many steps. The product of one step is the reagent of the next one. Each step loses a little. What does this do to the end?
 
 ::: figure fig:yld-five-steps-down {fig=s15-08-five-steps-down width=1 interactive=five-steps-down}
-Five steps, and each keeps 90 percent of what it gets. The filled bar shrinks. The part that is lost stays in the picture beside it.
+Five steps, and each keeps 90 percent of what it gets. The filled bar shrinks. The dashed part on top is what the step has lost.
 :::
 
 ::: example ex:yld-five-steps (Five good steps)
@@ -77,7 +77,7 @@ Five steps, and each keeps 90 percent of what it gets. The filled bar shrinks. T
 
 **The short way.** Multiply five times by 0.9: $0.9^5 = 0.590$. So 59 percent is left. This is the answer to the question at the start of the chapter.
 
-**With 80 percent in each step** it is $0.8^5 = 0.328$. About a third is left.
+**A worse step.** With 80 percent in each step it is $0.8^5 = 0.328$. About a third is left.
 :::
 
 Some people take off 10 percent five times and say 50. But the second step does not lose 10 g. It loses 10 percent of 90 g, and this is 9 g. The losses get smaller, because less is there to lose from.

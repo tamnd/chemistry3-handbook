@@ -39,7 +39,7 @@ $$ \text{atom economy} = \frac{\text{mass of the wanted product in the equation}
 You need only the equation for it. No lab has to run, and no scale is needed. Put the moles in as the equation has them, coefficients and all.
 
 ::: figure fig:yld-product-and-waste {fig=s15-08-product-and-waste width=1}
-All that goes in for 100 g of iron. The part under the word "iron" is equal, and the part beside it is not.
+All that goes in for 100 g of iron. The green part, the iron, is equal in both bars. The part beside it is not.
 :::
 
 Rules for clean chemistry ask for this number. The environment agency of the United States has a list of twelve. The second one asks chemists to plan so that the product keeps as much of the start as it can, and to "waste few or no atoms" [@epagreen2026].

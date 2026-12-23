@@ -29,7 +29,7 @@ def f(c):
     c.segment((X(0), Y(1.0)), (X(8), Y(1.0)), color=MARK, width=1.3, dash="dashed")
     c.text((X(5.6), Y(1.0) + 0.2), "the promise, 1.00 g", color=MARK)
     c.segment((X(0), Y(0.87)), (X(8), Y(0.87)), color="muted", width=1.0, dash="dashed")
-    c.text((X(1.35), Y(0.87) - 0.22), "the dry chalk, 0.87 g", color="mutedtext")
+    c.text((X(1.35), Y(0.825)), "the dry chalk, 0.87 g", color="mutedtext")
     c.path([(X(k / 20), Y(MASS(k / 20))) for k in range(161)], color=WATER, width=1.8)
     for t in (0, 2, 4, 6, 8):
         c.circle((X(t), Y(MASS(t))), 0.075, n=16, width=0.8, color=WATER, fill="white")

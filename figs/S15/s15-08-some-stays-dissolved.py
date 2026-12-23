@@ -14,10 +14,10 @@ assert pt.total(IONS)[1] == 0
 def f(c):
     page(c, FULL, 1.75)
     v = pt.box(c, 0.3, 0.3, 8.6, 4.15, fill=tint(WATER, 0.92))
-    pt.fill(c, v, IONS, r=0.3, seed=4, show="symbol")
+    pt.fill(c, v, IONS, r=0.34, seed=4, show="symbol")
     for k, (s, words) in enumerate((("Ca^2+", "of the product"), ("CO3^2-", "of the product"), ("Na+", "of the salt"), ("Cl-", "of the salt"))):
-        y = 3.85 - 0.72 * k
-        pt.molecule(c, (9.3, y), s, r=0.3, show="symbol")
-        c.text((9.85, y), f"${pt.tex(s)}$ {words}", pos="right")
-    c.text((9.0, 0.85), "not to scale", pos="right", color="mutedtext")
-    c.text((9.0, 0.45), "water not drawn", pos="right", color="mutedtext")
+        y = (3.95, 2.95, 1.95, 1.2)[k]
+        pt.molecule(c, (9.55, y), s, r=0.34, show="symbol")
+        c.text((10.35, y), f"${pt.tex(s)}$ {words}", pos="right")
+    c.text((9.2, 0.62), "not to scale", pos="right", color="mutedtext")
+    c.text((9.2, 0.22), "water not drawn", pos="right", color="mutedtext")

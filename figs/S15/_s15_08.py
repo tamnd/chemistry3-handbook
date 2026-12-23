@@ -69,7 +69,7 @@ def heap(c, x, y, w, h, colour=GREY, k=0.86, wet=False, seed=1, dots=16):
 
 def drop(c, x, y, r=0.12, colour=WATER):
     """A drop of water with its round part at (x, y)."""
-    c.path([(x, y + 2.1 * r), *[(x + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(20, -201, -20)]], closed=True, width=0.6, color=colour, fill=tint(colour, 0.5))
+    c.path([(x, y + 2.1 * r), *[(x + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a))) for a in range(20, -201, -8)]], closed=True, width=0.6, color=colour, fill=tint(colour, 0.5))
 
 
 def dust(c, x0, y0, x1, y1, n, colour=GREY, seed=1, r=0.035):
@@ -133,6 +133,15 @@ def hand(c, x, y, colour=COCOA, dirty=True):
     c.rounded_rect(x + 0.72, y - 0.35, x + 1.1, y + 0.6, 0.18, width=0.8, fill=skin)
 
 
+def smears(c, x, y, w, h, colour=COCOA):
+    """What still sticks to the wall of an open cup of `_s15.open_cup` with the same place and size."""
+    fill = tint(colour, 0.3)
+    for side, low, high, thick in ((-1, 0.42, 0.92, 0.2), (-1, 0.2, 0.5, 0.14), (1, 0.5, 0.85, 0.22), (1, 0.16, 0.6, 0.13)):
+        wall = lambda v: x + side * w * (0.42 + 0.08 * v)
+        c.path([(wall(low), y + low * h), (wall(low) - side * 0.8 * thick, y + (low + 0.04) * h), (wall(low) - side * thick, y + (low + 0.14) * h), (wall(high) - side * 0.5 * thick, y + (high - 0.08) * h), (wall(high), y + high * h)],
+               closed=True, width=0.4, color=colour, fill=fill)
+
+
 def paper(c, x, y, w, h, lines=(), head="", size=""):
     """A sheet of paper with its middle at (x, y). A line that begins with $ is math."""
     c.path([(x - w / 2, y - h / 2), (x + w / 2, y - h / 2), (x + w / 2, y + h / 2 - 0.35), (x + w / 2 - 0.35, y + h / 2), (x - w / 2, y + h / 2)], closed=True, width=0.9, fill="white")
@@ -157,4 +166,4 @@ def short(v):
     return f"{v:.0f}" if abs(v - round(v)) < 1e-9 else f"{v:.1f}"
 
 
-__all__ = ["COCOA", "M", "MADE", "OTHER", "STONE", "UNITS", "cloud", "drop", "dust", "funnel", "glass", "hand", "heap", "lump", "lying", "paper", "rect", "short", "standing", "steps"]
+__all__ = ["COCOA", "M", "MADE", "OTHER", "STONE", "UNITS", "cloud", "drop", "dust", "funnel", "glass", "hand", "heap", "lump", "lying", "paper", "rect", "short", "smears", "standing", "steps"]

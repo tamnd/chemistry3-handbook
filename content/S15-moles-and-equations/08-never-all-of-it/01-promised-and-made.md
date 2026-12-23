@@ -29,7 +29,7 @@ How much lime can come from 100 kg of limestone? Take the stone as pure CaCO₃.
 :::
 
 ::: figure fig:yld-lime-kiln-in-numbers {fig=s15-08-lime-kiln-in-numbers width=1}
-The same kiln in bars. The gas takes 44.0 kg of the promise away, and nobody can stop this. The missing lime is another matter. The 50.4 kg are invented.
+The same kiln in bars. The gas takes 44.0 kg of the stone away, and nobody can stop this. The missing lime is another matter. The 50.4 kg are invented.
 :::
 
 Look at the bars in @fig:yld-lime-kiln-in-numbers. The kiln gets 100 kg and can never give 100 kg of lime. So do not compare the lime with the stone. Compare it with the promise.
@@ -85,7 +85,7 @@ A yield in three views: what you see, what the particles do, and what the symbol
 ::: misconception mis:yld-promise-is-measured (The theoretical yield comes from a careful measurement)
 *"The theoretical yield is what a careful person gets."* Nobody gets it from a scale.
 
-It comes from the equation and from the mass of the reagents. You know it before the lab begins. The mass on the scale is the other number.
+It comes from the equation and from the mass of the reagents. You know it before the lab begins, as in @sec:yld-pencil. The mass on the scale is the other number.
 
 This mix-up has been seen in class.
 

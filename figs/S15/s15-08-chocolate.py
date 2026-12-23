@@ -4,7 +4,7 @@ import math
 
 from _s15 import MARK, open_cup, page, pocket_scale, spoon
 from _s15_06 import way
-from _s15_08 import COCOA, hand
+from _s15_08 import COCOA, hand, smears
 
 from chb.figlib import FULL, figure, tint
 
@@ -14,8 +14,7 @@ from chb.figlib import FULL, figure, tint
 def f(c):
     page(c, FULL, 2.0)
     open_cup(c, 2.1, 0.75, 3.4, 1.7, 0.16, COCOA)
-    for x, y, r in ((0.95, 1.75, 0.17), (1.35, 1.35, 0.13), (3.1, 1.85, 0.19), (2.7, 1.3, 0.12), (2.1, 1.35, 0.1)):
-        c.circle((x, y), r, n=20, width=0.4, color=COCOA, fill=tint(COCOA, 0.3))
+    smears(c, 2.1, 0.75, 3.4, 1.7)
     c.text((2.1, 0.35), "bowl: 100 g melted")
     spoon(c, 4.9, 1.5, 2.2, colour=COCOA)
     c.text((5.4, 0.35), "spoon")

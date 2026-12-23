@@ -22,4 +22,4 @@ def f(c):
         if k:
             c.text((x, 0.95 + before * K + 0.24), STRUT + "lost: " + short(before - v), color="mutedtext")
     c.segment((0.5, 0.95), (13.0, 0.95), width=1.0)
-    c.text((6.75, 0.17), "What is left, in percent of the promise.", color="mutedtext")
+    c.text((12.9, 5.0), "What is left, in percent of the promise.", pos="left", color="mutedtext")

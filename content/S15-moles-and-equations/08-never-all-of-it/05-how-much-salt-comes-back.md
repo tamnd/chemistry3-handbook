@@ -14,7 +14,7 @@ Write down two guesses before you start. My heap will have ______ g. Most of the
 The way of the salt. A drawing, because nobody has done the lab yet. The water leaves by itself, in the air of the room.
 :::
 
-::: lab lab:yld-salt-back (How much salt comes back?) {kind=home kit=kitchen,measuring materials="salt 10 g, water 50 mL, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:yld-salt-back (How much salt comes back?) {kind=home kit=kitchen,measuring,pharmacy materials="salt 10 g, water 50 mL, coffee-filter 1 piece, measuring-jug 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You need two cups, a spoon, a coffee filter, a tray and a dry piece of paper. You also need a wide flat plate of light plastic with a rim, and a pocket scale with a step of 0.01 g. Plan half an hour on the first day. After that the plate stands for days, and at the end you need half an hour again.
 

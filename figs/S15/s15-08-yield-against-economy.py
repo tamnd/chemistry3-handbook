@@ -26,7 +26,7 @@ def f(c):
         c.circle((X(x), Y(y)), 0.1, n=20, width=0.8, color=MARK, fill=MARK)
         c.text((X(x) + 0.14, Y(y) + 0.02), name, pos="right", size="large", color=MARK)
     c.text((X(88), Y(74)), "good at both")
-    c.text((X(80), Y(12)), "much arrives, and much waste")
+    c.text((X(73), Y(12)), "much arrives, much waste")
     c.text((X(26), Y(76)), "good plan, large loss")
     c.text((X(50), 0.3), r"yield in \%")
     c.text((1.05, Y(56)), "atom")
