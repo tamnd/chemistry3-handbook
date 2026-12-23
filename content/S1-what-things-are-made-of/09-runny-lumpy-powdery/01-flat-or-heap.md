@@ -10,7 +10,7 @@ Three things pour.
 
 The water lies flat by itself. Nobody pats it. The sand makes a heap, and so does the sugar.
 
-"Water is runny," says grandfather. "Milk is runny too."
+"Water is runny," says Grandfather. "Milk is runny too."
 
 Now look at two closed jars. Somebody tilts them.
 
