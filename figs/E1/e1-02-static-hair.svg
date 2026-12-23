@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-02-static-hair from figs/E1/e1-02-static-hair.py, function static; fig:hai-static -->
-<metadata id="m3-figure">{"name": "e1-02-static-hair", "source": "figs/E1/e1-02-static-hair.py", "function": "static", "labels": ["fig:hai-static"], "sha256": "a05434243c6f7145668934c322afd0945bc4ef29e10c31d1d17b1a26a0b12cf2", "kind": "drawing", "alt": "Two heads. On the left the hairs stand out in all directions, and each has a plus at its end. On the right the hairs lie on the head, and three small arrows show how the charge runs off along them."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-static-hair", "source": "figs/E1/e1-02-static-hair.py", "function": "static", "labels": ["fig:hai-static"], "sha256": "6e324470cc6dcdbe4a2281634c54edaabc462abb59943060540a4f8c794735ac", "kind": "drawing", "alt": "Two heads. On the left the hairs stand out in all directions, and each has a plus at its end. On the right the hairs lie on the head, and three small arrows show how the charge runs off along them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

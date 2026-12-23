@@ -15,13 +15,13 @@ So did the conditioner do nothing? It did a good thing: it put a coat on. A coat
 ::: misconception mis:hai-squeaks-clean (It squeaks, so it is clean)
 One wet hair squeaks between the fingers, and another one glides. Which of them has more dirt on it?
 
-You cannot know. The squeak says that skin and scales touch with no film between them (@sec:hai-views). Dirt is one thing that can lie between, and a clean coat of conditioner is another. A washed plate squeaks too, so we have learned to hear "clean" in the sound. If you want to know whether the fat is gone, press a dry strand on a piece of thin paper and look for a clear spot. The ear is no test for it.
+You cannot know. The squeak says that skin and scales touch with no film between them (@sec:hai-views). Dirt is one thing that can lie between, and a clean coat of conditioner is another. A washed plate squeaks too, so we have learned to hear "clean" in the sound. To see whether the fat is gone, you can press a dry strand on a piece of thin paper and look for a clear spot. The ear is no test for it.
 :::
 
 ::: misconception mis:hai-natural-is-mild (What is natural is milder)
 Two bottles have the same line on the back, *Sodium Lauryl Sulfate*. On the front of one stands "from coconuts". On the other stands nothing. Which one is milder?
 
-Many people feel that the first must be. In a study with students and adults in the United States, a thing lost much of its "natural" when somebody had done something to it, and what it consisted of counted for less [@rozin2005]. (We read only the abstract.) But a hair meets a molecule and not its story. @fig:hai-claims-on-dead-hair asks of six words what they could mean for it.
+Many people feel that the first must be. In a study in the United States, a thing lost much of its "natural" when somebody had done something to it. What it consisted of counted for less [@rozin2005]. (We read only the abstract.) But a hair meets a molecule and not its story. @fig:hai-claims-on-dead-hair asks of six words what they could mean for it.
 
 Coconut fat has many tails with 12 carbon atoms. If somebody built the same tail from petroleum and put the same head on it, the two molecules would be alike to the last atom. No hair and no skin could tell them apart. And look at the other side. Soap is made from fat, and that sounds natural. Yet of the two in @fig:hai-ph-shampoos it is the soap that has far fewer hydrogen ions than skin and hair are used to.
 

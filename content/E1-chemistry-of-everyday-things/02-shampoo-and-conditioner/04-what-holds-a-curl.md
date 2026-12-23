@@ -65,9 +65,9 @@ An invented pack for waves at home, with the kind of warnings that the law of th
 :::
 
 ::: example ex:hai-perm-label (Reading a limit)
-*The law of the European Union sets a limit of 8 percent for thioglycolic acid in a product for waves that anybody can buy, with a pH from 7 to 9.5 [@eucosmetics2009, Annex III]. For a salon the limit is 11 percent. What does such a number say?*
+*The law of the European Union sets a limit for thioglycolic acid in a product for waves that anybody can buy. It is 8 percent, with a pH from 7 to 9.5 [@eucosmetics2009, Annex III]. For a salon the limit is 11 percent. What does such a number say?*
 
-It is a ceiling and no advice. It says: above this, nobody may sell it to you. The two numbers differ because the law expects that a hairdresser has learned the work and wears gloves. And the pH has two ends. It says that the product is a base, up to 300 times fewer hydrogen ions than pure water, and that already is a reason to keep it away from the eyes.
+It is a ceiling and no advice. It says: above this, nobody may sell it to you. The two numbers differ because the law expects that a hairdresser has learned the work and wears gloves. And the pH has two ends. A pH of 9.5 is that of a base, with about 300 times fewer hydrogen ions than pure water. That already is a reason to keep it away from the eyes.
 
 We read the first text of the law, from 2009. It has been changed since, so the pack in your hand is right and this page may be old.
 :::

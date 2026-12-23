@@ -41,7 +41,7 @@ How far is it from the first look to the last? The hair is about 330,000 times a
 ## What a rope of protein is made of {#sec:hai-rope}
 
 ::: remark rem:hai-from-zero (From zero: polymer, protein and pH)
-A polymer is a very long molecule made of many equal small parts. A protein is a long chain of amino acids that is folded in one shape. Twenty kinds of amino acids build the proteins of your body, and each kind has its own small group at the side of the chain.
+A polymer is a long molecule made of many equal small parts. A protein is a long chain of amino acids that is folded in one shape. Twenty kinds of amino acids build the proteins of your body, and each kind has its own small group at the side of the chain.
 
 An acid gives hydrogen ions to water, a base takes them away; one step of pH is a factor of ten. Pure water has pH 7. Below 7 there are more hydrogen ions, and above 7 there are fewer.
 :::

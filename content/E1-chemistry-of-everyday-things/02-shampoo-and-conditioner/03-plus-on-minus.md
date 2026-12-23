@@ -60,12 +60,12 @@ about 6 milligrams.
 Six milligrams, on a table for twelve. A grain of rice weighs three to four times as much. @fig:hai-one-layer sets the two side by side.
 
 ::: figure fig:hai-one-layer {fig=e1-02-one-layer-on-a-head width=1}
-The surface of all the hairs of one head as a table top of 4.4 m², and the conditioner for one layer beside it as a cube of 6 mg, with 1.8 mm for each side if it is as dense as water. The two parts have different scales.
+The surface of all the hairs of one head as a table top of 4.4 m². Beside it stands the conditioner for one layer, 6 mg, as a cube with sides of 1.8 mm, if it is as dense as water. The two parts have different scales.
 :::
 
 How sure is this? The 100,000 is a round number, and a review gives 90,000 to 120,000 for two groups of people [@gavazzonidias2015]. The width can be half as much or twice as much. And a real hair has steps, so its surface is larger than that of a cylinder. Test it from another side. One gram of hair in the laboratory had 342 cm² [@tham2026]. All our hairs have a volume of 77 cm³ (@exr:hai-own-hair asks for yours). If they weigh 100 g, that is 3.4 m². Two ways, 4.4 and 3.4, and the size is safe.
 
-Does the film really have one layer? A study that rinsed hair for 15 minutes saw that a loose part of the behentrimonium chloride goes off with the water, and the rest stays. It found a film of some hundredths of a micrometre, with an error as large as the number [@mcmullen2021]. So there may be ten layers and not one. Then it is 60 mg. A spoon of conditioner has far more than this, and the rest goes down the drain. More from the bottle does not give more on the hair.
+Has the film one layer? A study that rinsed hair for 15 minutes saw that a loose part of the behentrimonium chloride goes off with the water, and the rest stays. It found a film of some hundredths of a micrometre, with an error as large as the number [@mcmullen2021]. So there may be ten layers and not one. Then it is 60 mg. A spoon of conditioner has far more than this, and the rest goes down the drain. More from the bottle does not give more on the hair.
 
 ::: figure fig:hai-rinse {fig=e1-02-rinse-and-see width=1}
 What is left on a hair after a wash and after a conditioner, with each rinse. The minus heads go. Of the plus heads only the loose part goes. The number of molecules drawn has no scale.
@@ -109,7 +109,7 @@ Why two bottles, if one could do it all? Think of what sits in them. The one has
 What goes off and what stays on. A shampoo and a conditioner have opposite signs and opposite jobs.
 :::
 
-In one bottle the two heads find each other before they find any hair. They make pairs that do not dissolve in water, and neither job gets done well [@fernandes2023]. So a "2 in 1" is a small feat. Its makers leave out the small plus heads. They use droplets of silicone, or very long chains with a few plus charges, which drop onto the hair only when the shampoo is thinned by the rinse [@mcmullen2021]. It works, and it works less well than two bottles one after the other.
+In one bottle the two heads find each other before they find any hair. They make pairs that do not dissolve in water, and neither job gets done well [@fernandes2023]. So a "2 in 1" is a small feat. Its makers leave out the small plus heads. They use droplets of silicone, or long polymer chains with a few plus charges, which drop onto the hair only when the shampoo is thinned by the rinse [@mcmullen2021]. It works, and it works less well than two bottles one after the other.
 
 ::: check chk:plus-on-minus
 1. Why does a rinse take the shampoo off the hair and leave some of the conditioner?

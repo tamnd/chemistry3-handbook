@@ -1,0 +1,41 @@
+# E1, chapter 2. Five looks at a hair, each with its true scale. The lengths are those of figs/E1/e1-02-zoom-down-a-hair.py.
+inputs:
+  - key: look
+    label: {en: "Go nearer: look 1 to 5", vi: "Lại gần hơn: lần nhìn 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: times
+    label: {en: "The hair is wider by the factor", vi: "Sợi tóc rộng gấp"}
+    unit: ""
+    digits: 0
+say:
+  hair:
+    en: "One hair from the side, 70 micrometres wide. The lines across it are the edges of the scales."
+    vi: "Một sợi tóc nhìn từ bên cạnh, rộng 70 micromét. Các vạch ngang là mép của lớp vảy."
+  steps:
+    en: "The surface, cut along the hair. From one edge to the next it is 6.5 micrometres."
+    vi: "Bề mặt, cắt dọc theo sợi tóc. Từ mép này đến mép kế tiếp là 6,5 micromét."
+  scale:
+    en: "The scales lie on each other like tiles. One of them is half a micrometre thick."
+    vi: "Các vảy xếp lên nhau như ngói. Mỗi vảy dày nửa micromét."
+  threads:
+    en: "Inside, looking along the hair: thin threads of protein, 9 nanometres from the middle of one to the middle of the next."
+    vi: "Bên trong, nhìn dọc sợi tóc: các sợi protein rất mảnh, tâm sợi này cách tâm sợi kia 9 nanomét."
+  bond:
+    en: "Two chains, tied by a bridge of two sulfur atoms. The bond between the two is 0.21 nanometres long."
+    vi: "Hai chuỗi được buộc bằng một cầu gồm hai nguyên tử sulfur. Liên kết giữa hai nguyên tử này dài 0,21 nanomét."
+# By hand: 70 000/6500 = 10.8, 70 000/500 = 140, 70 000/9 = 7778, 70 000/0.21 = 333 333.
+checks:
+  - in: {look: 1}
+    out: {times: 1, say: hair}
+  - in: {look: 2}
+    out: {times: 10.76923076923077, say: steps}
+  - in: {look: 3}
+    out: {times: 140, say: scale}
+  - in: {look: 4}
+    out: {times: 7777.777777777778, say: threads}
+  - in: {look: 5}
+    out: {times: 333333.3333333333, say: bond}

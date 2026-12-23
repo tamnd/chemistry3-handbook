@@ -99,5 +99,5 @@ On the front of an invented bottle stands "80 % less breakage*". On the back, in
 :::
 
 ::: exercise exr:hai-fair-test {level=3 kind=context}
-A friend is sure that an expensive conditioner makes her hair easier to comb than a cheap one. You want to find out together. She buys both in the shop and uses them as their labels say, and you do nothing but hide which is which. Plan the test on one page: who knows what, who decides the order, what is counted, how many days, and what result you would both accept before you start. What can the test not answer?
+A friend is sure that an expensive conditioner makes her hair easier to comb than a cheap one. You plan to find out together. She buys both in the shop and uses them as their labels say, and you do nothing but hide which is which. Plan the test on one page: who knows what, who decides the order, what is counted, how many days, and what result you would both accept before you start. What can the test not answer?
 :::

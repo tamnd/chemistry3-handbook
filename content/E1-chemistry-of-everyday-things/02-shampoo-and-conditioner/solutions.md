@@ -101,7 +101,11 @@ A plus head and a minus head pair up, and the pair falls out of the water. Then 
 :::
 
 ::: solution exr:hai-two-in-one
-The pair has two tails and no charge left, so water does not hold it well. It is a relative of scum. The minus heads in it no longer wash, and the plus heads in it no longer look for a hair. A "2 in 1" has no small plus heads. It has droplets of silicone, or long chains with a few plus charges. In the bottle the many balls of surfactant keep these in the water. The rinse thins everything, the balls fall apart, and now the coat has nothing that carries it. So it drops onto the hair, at the moment when the fat has left.
+The pair has two tails and no charge left, so water does not hold it well (@fig:hai-solution-which-head). It is a relative of scum. The minus heads in it no longer wash, and the plus heads in it no longer look for a hair. A "2 in 1" has no small plus heads. It has droplets of silicone, or long chains with a few plus charges. In the bottle the many balls of surfactant keep these in the water. The rinse thins everything, the balls fall apart, and now the coat has nothing that carries it. So it drops onto the hair, at the moment when the fat has left.
+:::
+
+::: figure fig:hai-solution-which-head {fig=e1-02-solution-which-head width=1}
+For @exr:hai-two-in-one. A minus head and a plus head find each other, and their pairs fall out of the water. The hair gets nothing.
 :::
 
 ::: answer exr:hai-how-old
@@ -196,7 +200,7 @@ The plain solution is a weak opponent, because nobody washes hair with it at hom
 :::
 
 ::: answer exr:hai-fair-test
-The friend does not know which bottle is which, a coin decides the order, one thing is counted in the same way each time, and both agree on the result that counts before the first wash.
+The friend does not know which bottle is which, and a coin decides the order. One thing is counted, in the same way each time. Before the first wash both agree on the result that counts.
 :::
 
 ::: hint exr:hai-fair-test

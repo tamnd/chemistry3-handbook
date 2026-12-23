@@ -84,7 +84,7 @@ We expect that B holds its curl better than C. We do not know by how much. The p
 
 **The particles** are chains of keratin side by side, with water between them or without. In the box, molecules of water leave the towel, cross the air and creep in between the chains.
 
-**The symbols** need no new substance. On the left and on the right stands the same keratin, with the same sulfur bridges. This is the difference between a set with water and a perm, and it is the reason why you may do the one at home and only read about the other.
+**The symbols** need no new substance. On the left and on the right stands the same keratin, with the same sulfur bridges. This is the difference between a set with water and a perm. It is also the reason why you may do the one at home and only read about the other.
 
 ## It did not work?
 

@@ -34,7 +34,7 @@ One step of pH is a factor of ten, and here are four steps. So the soap solution
 
 What does a hair do with so few hydrogen ions around it? It swells, and the scales stand up a little [@gavazzonidias2015]. It also gets more minus charge, and the next section shows what that means for a comb.
 
-Is a shampoo with a low pH a good one, then? Not every seller tells you the number. A study with 123 shampoos found pH values from 3.5 to 9.0, and only 38 of 100 were at 5.5 or below, although many labels praise how mild they are [@gavazzonidias2014]. The authors used paper strips, which can be wrong by half a step.
+Is a shampoo with a low pH a good one, then? Not every seller tells you the number. A study with 123 shampoos found pH values from 3.5 to 9.0, and only 38 of 100 were at 5.5 or below [@gavazzonidias2014]. Many of the labels praise how mild the product is. The authors used paper strips, which can be wrong by half a step.
 
 ## Other heads {#sec:hai-heads}
 

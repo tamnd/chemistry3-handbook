@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-02-why-one-bottle-or-two from figs/E1/e1-02-why-one-bottle-or-two.py, function two_bottles; fig:hai-bottles -->
-<metadata id="m3-figure">{"name": "e1-02-why-one-bottle-or-two", "source": "figs/E1/e1-02-why-one-bottle-or-two.py", "function": "two_bottles", "labels": ["fig:hai-bottles"], "sha256": "63ebc74e74f6f34c912e093169d1d315998b9de12c116a6c79b23be423b9c679", "kind": "particles", "alt": "Two bottles with a picture of a hair beside each. Shampoo: heads with a minus carry a drop of fat away from the hair, and nothing of them stays. Conditioner: heads with a plus sit on the hair with their tails outside, and they stay."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-why-one-bottle-or-two", "source": "figs/E1/e1-02-why-one-bottle-or-two.py", "function": "two_bottles", "labels": ["fig:hai-bottles"], "sha256": "62a9046cfb2293890547f4937a1fe8eb366f6013c3c0d2ab1e97932c8f8494ec", "kind": "particles", "alt": "Two bottles with a picture of a hair beside each. Shampoo: heads with a minus carry a drop of fat away from the hair, and nothing of them stays. Conditioner: heads with a plus sit on the hair with their tails outside, and they stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
