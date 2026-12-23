@@ -443,11 +443,13 @@
 - id: reflux
   term:
     en: reflux
+    vi: hồi lưu
   home: F2/06-heat-cold-and-stirring/03-boil-and-lose-nothing
   prerequisites: [heating-bath]
 - id: heating-bath
   term:
     en: heating bath
+    vi: bể gia nhiệt
   forms:
     en: [heating baths]
   home: F2/06-heat-cold-and-stirring/01-heat-comes-from-one-side
@@ -455,11 +457,13 @@
 - id: accumulation-of-reagent
   term:
     en: accumulation
+    vi: sự tích tụ chất phản ứng
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: []
 - id: scale-up
   term:
     en: scale-up
+    vi: tăng quy mô
   home: F2/06-heat-cold-and-stirring/05-heat-that-comes-late
   prerequisites: [accumulation-of-reagent]
 - id: recrystallization

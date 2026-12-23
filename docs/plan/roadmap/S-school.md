@@ -67,7 +67,7 @@ Take the first row that you cannot do with confidence. An adult who starts again
 | S11 | Metals and Materials | middle | 8 | S9 | 230 | Rank metals by reactivity, and explain how each is won |
 | S12 | Chemistry of Life and the Environment | middle | 8 | S10 | 240 | Follow one carbon atom through air, leaf, bread and breath |
 | S13 | Atoms and the Periodic Table | high | 9, 10 | S10, S11 | 514 | Predict a missing element as Mendeleev did |
-| S14 | Bonding and Structure | high | 10 | S13 | 441 | From formula to shape to boiling point |
+| S14 | Bonding and Structure | high | 10 | S13 | 534 | From formula to shape to boiling point |
 | S15 | Moles and Equations | high | 10 | S13 | 300 | Predict the mass of gas from a fizz within 10 percent |
 | S16 | Gases, Solutions and States of Matter | high | 10, 11 | S14, S15 | 300 | Weigh a gas at home and find its molar mass |
 | S17 | Energy and Rates of Reaction | high | 10, 11 | S16 | 320 | An activation energy from fizzing tablets |
@@ -580,7 +580,7 @@ prereqs: [S13]
 math3: [math3:S16]
 phys3: []
 cas: []
-pages: 441
+pages: 534
 status: planned
 ```
 
