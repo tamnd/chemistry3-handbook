@@ -149,7 +149,7 @@ Cuốn sổ của cái chai, khi đóng và khi mở. Nước đã được nạ
 
 Vì sao có bọt, sao chất khí không lặng lẽ đi ra qua mặt nước? Trong một cái bọt ở bên trong nước, áp suất ít nhất bằng áp suất của không khí, 1 bar. Nước đã được nạp ở 3 bar. Vậy với chất khí, một cái bọt carbon dioxide tinh khiết ở hơn 1 bar một chút là chỗ tốt hơn ở trong nước, và cái bọt lớn lên. Khi nắp còn đóng, áp suất trong bọt phải là 3 bar hoặc hơn, và cái bọt chẳng được lợi gì. Một cái bọt mới cần một chỗ khởi đầu, một túi khí tí hon trong một vết xước hay trong một sợi xơ. Trong bia, nó phải có bán kính khoảng 0,7 µm thì mới lớn lên được [@ligerbelair2021]. Vì thế các bọt nối nhau thành chuỗi từ cùng những điểm ấy trên thành chai.
 
-Bạn cũng có thể gọi bọt ra mà không cần thêm một chút khí mới nào. Hãy kéo nước: khi áp suất ở trên nó giảm, ngay cả nước đã để hở một giờ cũng lại cho bọt. Chúng tôi chỉ kể lại điều này chứ không bảo bạn làm, vì cách làm thông thường dùng một ống tiêm bịt kín, mà bình kín không phải là chỗ cho thứ nước đang sinh ra khí.
+Bạn cũng có thể gọi bọt ra mà không cần thêm một chút khí mới nào. Chỉ cần giảm áp suất: khi áp suất ở trên mặt nước hạ xuống, ngay cả nước đã để hở một giờ cũng lại cho bọt. Chúng tôi chỉ kể lại điều này chứ không bảo bạn làm, vì cách làm thông thường dùng một ống tiêm bịt kín, mà bình kín không phải là chỗ cho thứ nước đang sinh ra khí.
 
 ::: check chk:a-few-among-many
 1. Trong @fig:mix-check-henry, chất khí nào có $k$ lớn hơn, và chất nào có $K_\mathrm{H}$ lớn hơn?
