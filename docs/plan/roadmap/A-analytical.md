@@ -1,6 +1,6 @@
 # Shelf A: Analytical chemistry and measurement
 
-What is in it, how much, where, and how sure are you? Every claim in chemistry rests on an answer to these four questions, and shelf A teaches how to give one. It has 18 volumes: 3 undergraduate, 8 graduate and 7 research volumes, with 7,560 pages of budget.
+What is in it, how much, where, and how sure are you? Every claim in chemistry rests on an answer to these four questions, and shelf A teaches how to give one. It has 18 volumes: 3 undergraduate, 8 graduate and 7 research volumes, with 7,854 pages of budget.
 
 The shelf starts with things that you can do at a kitchen table. A1 Quantitative Analysis takes a scale, two glasses and an eye and asks how much acid is in the lemon, how much dye is in a glass of water and how far the answer may be from the truth. A2 Structure Determination by Spectroscopy is a book of detective puzzles: a white powder, four spectra, a list of suspects, and one structure that fits all the clues. A3 Instrumental Analysis opens the boxes. It shows what happens inside a spectrometer or a chromatograph, and it lets you build small versions from cardboard, a piece of a DVD and filter paper.
 
@@ -16,7 +16,7 @@ From Math 3.0 the shelf uses partial differential equations (math3:N9), Fourier 
 
 | Code | Title | Level | Year | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
-| A1 | Quantitative Analysis | undergraduate | 2 | P2, F2, F3 | 440 | The vitamin C in a tablet from the readings of a complete analysis, with an uncertainty budget |
+| A1 | Quantitative Analysis | undergraduate | 2 | P2, F2, F3 | 734 | The vitamin C in a tablet from the readings of a complete analysis, with an uncertainty budget |
 | A2 | Structure Determination by Spectroscopy | undergraduate | 2 | O1 | 440 | An unknown structure solved from four spectra, with every rival ruled out |
 | A3 | Instrumental Analysis | undergraduate | 3 | A1, A2 | 460 | A home spectrometer with a wavelength scale, a detection limit and an honest error |
 | A4 | Separation Science | graduate | | A3, P3 | 440 | The van Deemter curve predicted from diffusion and found in data |
@@ -50,7 +50,7 @@ prereqs: [P2, F2, F3]
 math3: []
 phys3: []
 cas: [79]
-pages: 440
+pages: 734
 status: planned
 ```
 
