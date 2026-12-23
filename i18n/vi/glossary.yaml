@@ -535,6 +535,56 @@ entries:
     home: F1
     source: GDPT 2018
     note: the programme of informatics also has phân phối nhị thức; phân bố is the word of the mathematics programme and of TCVN
+  - en: probability
+    vi: xác suất
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: independent results
+    vi: các kết quả độc lập
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: factorial
+    vi: giai thừa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Pascal's triangle"
+    vi: tam giác Pascal
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Stirling's formula"
+    vi: công thức Stirling
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Boltzmann's law"
+    vi: định luật Boltzmann
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bell curve
+    vi: đường cong hình chuông
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: drunken walk
+    vi: chuyến đi của người say rượu
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: plate number
+    vi: số đĩa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: atom matrix
     vi: ma trận nguyên tử
     home: F1
