@@ -20,7 +20,7 @@ Keep that in mind for the rest of the chapter. The two men did not argue about w
 
 How can a finished molecule stand between two others? Look at a salt that everybody knows, ammonium chloride, $\ce{NH4Cl}$. Nitrogen has four hydrogen atoms there, and a chlorine atom as well. In the drawings of the time this meant that nitrogen can have *five* hands. In ammonia it shows three of them, and two stay in its pockets.
 
-If that is so, then ammonia is a link of a chain. One of the two spare hands goes to the left, the other to the right. $\ce{-NH3-}$ can stand between a cobalt atom and a chlorine atom, and also between two other $\ce{NH3}$.
+If that is so, then ammonia is a link of a chain. One of the two spare hands goes to the left, the other to the right. An $\ce{NH3}$ can stand between a cobalt atom and a chlorine atom, and also between two other $\ce{NH3}$.
 
 ::: figure fig:wer-hydrocarbon {fig=i2-01-chain-like-a-hydrocarbon width=1}
 Above, a chain of carbon atoms, as in the fat of a candle. Each $\ce{CH2}$ gives one hand to the left and one to the right. Below, the same idea with $\ce{NH3}$. For a chemist of 1890 the lower drawing was as natural as the upper one.
@@ -42,8 +42,8 @@ Now the chain has to work for its living. The first test is silver nitrate, and 
 
 The chain has a short answer.
 
-- A chlorine atom **at the end of a chain** is held only by ammonia. It is *loose*. In water it leaves at once as a chloride ion, as in ammonium chloride.
-- A chlorine atom **on the metal itself** is *tight*. It stays.
+- A chlorine atom *at the end of a chain* is held only by ammonia. It is *loose*. In water it leaves at once as a chloride ion, as in ammonium chloride.
+- A chlorine atom *on the metal itself* is *tight*. It stays.
 
 ::: figure fig:wer-loose-tight {fig=i2-01-loose-and-tight width=1}
 Two places for a chlorine atom in the theory of the chain. At the end of the chain silver finds it at once. On the metal silver does not find it.
@@ -55,7 +55,7 @@ And why has the purple salt two and not three? It has one ammonia less. Take the
 Take ammonia away from the short arms, one after the other. The loose chlorine atoms are drawn in brown, the tight ones in blue. The last chain, with three ammonia, is the one that nobody had weighed with silver in mind. Remember it.
 :::
 
-This is beautiful. *One* picture explains why ammonia is held, why it reacts so little, and why the number of loose chlorides goes 3, 2, 1. Let us write it as a recipe, and then use it on a salt that is not in the figure.
+Look what this gives. *One* picture explains why ammonia is held, why it reacts so little, and why the number of loose chlorides goes 3, 2, 1. Let us write it as a recipe, and then use it on a salt that is not in the figure.
 
 ::: example ex:wer-chain-foretells (What the chain foretells)
 *The question.* How many chlorine atoms are loose, if a cobalt salt with three chlorine atoms has 6, 5, 4 or 3 ammonia?

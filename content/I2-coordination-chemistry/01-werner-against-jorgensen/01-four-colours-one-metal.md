@@ -18,7 +18,7 @@ The names stayed in use for a long time, and soon they meant more than a colour.
 
 ## What is in them? {#sec:wer-parts}
 
-Take a salt to pieces, weigh the pieces and divide by the atomic masses. That is ordinary work, and in 1890 it was done very well. For one atom of cobalt you find:
+Take a salt to pieces, weigh the pieces and divide by the atomic masses. That is ordinary work, and in 1890 it was done with great care. For one atom of cobalt you find:
 
 | Salt | $\ce{NH3}$ | $\ce{H2O}$ | $\ce{Cl}$ | Molar mass, g/mol | Ammonia, percent of the mass |
 | --- | --- | --- | --- | --- | --- |

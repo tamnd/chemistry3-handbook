@@ -6,7 +6,7 @@ Silver sees only chloride, bromide and iodide. A nitrite group it does not count
 
 ## A needle that counts {#sec:wer-needle}
 
-Dip two plates of metal into water, join them to a source and to an instrument with a needle, and see how much current goes through. In very pure water hardly anything moves. Add sugar, and hardly anything changes, because a sugar molecule has no charge. The field does not pull on it. Add a salt, and the needle jumps.
+Dip two plates of metal into water, join them to a source and to an instrument with a needle, and see how much current goes through. In pure water hardly anything moves. Add sugar, and hardly anything changes, because a sugar molecule has no charge. The field does not pull on it. Add a salt, and the needle jumps.
 
 ::: figure fig:wer-cell {fig=i2-01-cell-and-needle width=1}
 The same cell three times: with sugar, with an ordinary salt and with the yellow salt, always with the same number of formula units. Only charged pieces carry the current. A drawing, not to scale.
@@ -22,7 +22,7 @@ It is a crude counter, and we should say so at once. Two ions do not carry twice
 
 ## One mole in a thousand litres {#sec:wer-dilution}
 
-To compare you need the same amount of each salt. Alfred Werner and his friend Arturo Miolati dissolved one mole of the salt in 125 litres, in 250, in 500, in 1000 and in 2000 litres (of course they took small samples with the same ratio). They measured at 25 °C, and they multiplied the conductivity by the number of litres. The result is written µ. It says how well *one mole* conducts, whatever the dilution [@wernermiolati1893].
+To compare you need the same amount of each salt. Alfred Werner and his friend Arturo Miolati dissolved one mole of the salt in 125 litres, in 250, in 500, in 1000 and in 2000 litres (a small sample with the same ratio does as well). They measured at 25 °C, and they multiplied the conductivity by the number of litres. The result is written µ. It says how well *one mole* conducts, whatever the dilution [@wernermiolati1893].
 
 The unit of µ is the unit of 1893. We do not turn it into a modern one, because we only want to compare the numbers with each other. All that you need is this: twice as much means twice as well.
 
@@ -61,7 +61,7 @@ Measure the salt. Then find a salt with a known number of ions and measure it at
 
 *Ask both men.* The chain says two (arms 4, 1, 0). The bracket $\ce{[CoBr(NH3)5]Br2}$ says two. Both are right, and nobody has won.
 
-*Is it a sure thing?* The two samples that were measured gave values that lie close together, a few units at most in nearly all of these tables. An error of 150 would be needed to bring us into another group.
+*Is it a sure thing?* For most salts two samples were measured. Half of these pairs differ by about one unit or less, and the worst pair differs by 13. An error of 150 would be needed to bring us into another group.
 :::
 
 ## Eleven salts on one line {#sec:wer-eleven}
