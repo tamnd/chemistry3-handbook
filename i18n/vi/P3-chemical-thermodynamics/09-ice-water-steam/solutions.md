@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P3-chemical-thermodynamics/09-ice-water-steam/solutions.md
-source_hash: e531b11c
+source_hash: d8cb3916
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ reviewed_by: ""
 
 ::: solution exr:ice-mexico
 $\ln(0{,}783/1{,}013) = -0{,}258$. Vậy
-$$ \frac{1}{T} = \frac{1}{\qty{373.12}{}} + \frac{\qty{8.314}{} \times \qty{0.258}{}}{40650} = \qty{2.7329e-3}{1/K}, $$
+$$ \frac{1}{T} = \frac{1}{\qty{373.12}{}} + \frac{\qty{8.314}{} \times \qty{0.258}{}}{\qty{40650}{}} = \qty{2.7329e-3}{1/K}, $$
 và $T = 365{,}9$ K, hay 92,8 °C. Như thế là kém ở mặt biển 7 K. Bảng của nước cho 93,0 °C.
 :::
 

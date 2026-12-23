@@ -10,9 +10,9 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Trong một bảng áp suất có giấu một nhiệt hoá hơi. Bạn tìm nó bằng một cái thước trên tờ giấy của @fig:ice-lab-paper. Sau đó bạn hỏi đường thẳng của mình một điều mà nó không thể biết.
+Trong một bảng áp suất có giấu một nhiệt hoá hơi. Bạn tìm nó bằng một cái thước trên tờ giấy của @fig:ice-lab-paper. Sau đó bạn hỏi vạch thẳng của mình một điều mà nó không thể biết.
 
-Trước khi bắt đầu, hãy viết ra một dự đoán. Ở 372 °C, đường thẳng sẽ sai khoảng ______ phần trăm.
+Trước khi bắt đầu, hãy viết ra một dự đoán. Ở 372 °C, vạch thẳng sẽ sai khoảng ______ phần trăm.
 
 ::: lab lab:ice-vapour-line (Một nhiệt từ tám áp suất) {kind=data data=P3/vapour-lines materials=none}
 
@@ -28,9 +28,9 @@ Giấy để vẽ. Hướng lên trên: $\ln(p^*/\mathrm{bar})$. Sang phải: $1
 **Việc của bạn.**
 
 1. Tính $1000\,\mathrm{K}/T$ và $\ln(p^*/\mathrm{bar})$ cho mỗi cột. Vẽ các điểm vào @fig:ice-lab-paper.
-2. Đặt thước qua các điểm từ 1 đến 5 và kẻ đường thẳng. Lấy độ dốc của nó từ hai chỗ trên đường nằm xa nhau.
+2. Đặt thước qua các điểm từ 1 đến 5 và kẻ một vạch thẳng. Lấy độ dốc của nó từ hai chỗ xa nhau trên vạch.
 3. Biến độ dốc thành $\Delta_\mathrm{vap}H$.
-4. Kéo dài đường thẳng đến 645 K. Ở đó nó cho áp suất nào? Nó sai bao nhiêu phần trăm?
+4. Kéo dài vạch thẳng đến 645 K. Ở đó nó cho áp suất nào? Nó sai bao nhiêu phần trăm?
 5. Lấy độ dốc giữa hai điểm cạnh nhau: điểm 1 và 2, điểm 4 và 5, điểm 7 và 8. Mỗi cặp cho nhiệt nào?
 6. Bảng enthalpy cho 43,8 kJ/mol ở 30 °C, 41,1 ở 90 °C, và các giá trị từ 34 xuống 6 giữa điểm 7 và điểm 8. Trong ba giá trị của bạn, những giá trị nào khớp?
 

@@ -58,7 +58,7 @@ title: Solutions
 
 ::: solution exr:ice-mexico
 $\ln(0.783/1.013) = -0.258$. So
-$$ \frac{1}{T} = \frac{1}{\qty{373.12}{}} + \frac{\qty{8.314}{} \times \qty{0.258}{}}{40650} = \qty{2.7329e-3}{1/K}, $$
+$$ \frac{1}{T} = \frac{1}{\qty{373.12}{}} + \frac{\qty{8.314}{} \times \qty{0.258}{}}{\qty{40650}{}} = \qty{2.7329e-3}{1/K}, $$
 and $T = 365.9$ K, or 92.8 °C. This is 7 K less than at the sea. The table of water gives 93.0 °C.
 :::
 

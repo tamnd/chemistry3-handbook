@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi {#sec:ice-lab-question}
 
-Nước 50 °C chỉ ấm tay, và ở gần không có bếp nào. Nó có sôi khi bạn kéo pit-tông của một ống tiêm không? @ex:ice-syringe nói là có, ở 0,124 bar.
+Nước 50 °C sờ vào thấy ấm, và ở gần không có bếp nào. Nó có sôi khi bạn kéo pit-tông của một ống tiêm không? @ex:ice-syringe nói là có, ở 0,124 bar.
 
 Trước khi bắt đầu, hãy viết ra. Khi kéo, tôi nghĩ mình sẽ thấy ______. Nếu tôi kéo xa gấp đôi thì lực sẽ (lớn hơn, như cũ, nhỏ hơn), vì ______.
 

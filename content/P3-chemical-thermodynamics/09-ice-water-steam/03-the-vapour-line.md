@@ -83,7 +83,7 @@ The pressure of the air and the boiling point of water against the height. The p
 A pressure cooker lets steam out when the pressure inside is 2.0 bar. How hot is the water?
 
 The start is again 1.013 bar at 373.12 K. $\ln(2.0/1.013) = 0.680$, so
-$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{}} - \frac{\qty{8.314}{} \times \qty{0.680}{}}{40650} = \qty{2.541e-3}{1/K}, $$
+$$ \frac{1}{T_2} = \frac{1}{\qty{373.12}{}} - \frac{\qty{8.314}{} \times \qty{0.680}{}}{\qty{40650}{}} = \qty{2.541e-3}{1/K}, $$
 and $T_2 = 393.5$ K, or 120.4 °C. The table has 120.2 °C. @fig:ice-pot has this pot.
 :::
 
