@@ -164,7 +164,7 @@ Lỗi lệch một. Con số cuối cùng của đường ăn có hai chữ số
 
 Vì sao đường ăn che được lỗi? Khi đứng ở vị trí 7, chương trình đọc số 11 với cả hai chữ số, và công thức tự kết thúc ở đó. Với nước, mảnh cuối cùng chỉ có một kí tự, và vòng lặp dừng ngay trước nó.
 
-Một ví dụ chạy được chứng minh rất ít. Bạn cần những trường hợp nhỏ và những trường hợp ở rìa: công thức chỉ có một kí tự, công thức kết thúc bằng chữ hoa, công thức kết thúc bằng chữ số. Chương 2 biến điều này thành thói quen.
+Một ví dụ chạy được chẳng chứng minh được bao nhiêu. Bạn cần những trường hợp nhỏ và những trường hợp ở rìa: công thức chỉ có một kí tự, công thức kết thúc bằng chữ hoa, công thức kết thúc bằng chữ số. Chương 2 biến điều này thành thói quen.
 
 ::: figure fig:hlo-check-cut {fig=f5-01-check-cut width=0.8}
 Dùng cho phần tự kiểm tra: một công thức có bảy kí tự.
