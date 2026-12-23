@@ -115,7 +115,7 @@ The frames of @exr:mov-name-the-moves with their arrows and letters.
 
 *B.* The lone pair goes to carbon and the π pair to oxygen. Nitrogen now shares a pair that was its own, so it has the charge +1. Oxygen has got a pair to itself, so it has −1. Ammonia and acetone had no charge, and the sum is still zero.
 
-*C.* The first arrow is good. The second one breaks the bond to $\ce{CH3}$ and makes $\ce{CH3-}$. This ion holds its pair badly, as the number 60 for methane says. Oxygen holds a pair far better, and a pair is ready there, in the π bond.
+*C.* The first arrow is good. The second one breaks the bond to $\ce{CH3}$ and makes $\ce{CH3-}$. This ion holds its pair badly, as the number 56 for methane says. Oxygen holds a pair far better, and a pair is ready there, in the π bond.
 :::
 
 ::: answer exr:mov-dipoles-and-charges
@@ -161,7 +161,7 @@ The plus of carbon is 2.4 Å from the ion and the minus of oxygen is 3.6 Å from
 :::
 
 ::: answer exr:mov-field-at-three
-1. About $5.6 \times 10^9$ V/m. 2. About 77 kJ/mol. 3. 31 times $\const{R}T$, and about four hydrogen bonds. 4. Water shields the charges, and the ion holds water molecules that it would have to give up.
+1. About $5.6 \times 10^9$ V/m. 2. About 77 kJ/mol. 3. 31 times $RT$, and about four hydrogen bonds. 4. Water shields the charges, and the ion holds water molecules that it would have to give up.
 :::
 
 ::: solution exr:mov-field-at-three
@@ -169,7 +169,7 @@ The plus of carbon is 2.4 Å from the ion and the minus of oxygen is 3.6 Å from
 $$ 1.44 \times 10^{11} \times 0.40 \times \left(\frac{1}{2.4^2} - \frac{1}{3.6^2}\right) = 5.6 \times 10^{9}, $$
 in V/m.
 2. The potential is $14.4 \times 0.40 \times (1/2.4 - 1/3.6) = 0.80$ V. For a mole of single charges this is $0.80 \times 96.5 = 77$ kJ/mol. The ion has a minus and the near end has a plus, so this energy is set free.
-3. $\const{R}T$ at 25 °C is 2.48 kJ/mol, and $77/2.48 = 31$. A hydrogen bond has about a quarter of it.
+3. $RT$ at 25 °C is 2.48 kJ/mol, and $77/2.48 = 31$. A hydrogen bond has about a quarter of it.
 4. The water molecules between and around the two turn their ends and make the field smaller. And the ion is surrounded by water molecules that it holds with several hydrogen bonds. Some of these have to go before the pair can reach carbon. In the gas, without water, the full 77 kJ/mol would pull.
 
 A second look: with the dipole formula $2\mu/(4\pi\varepsilon_0 r^3)$ the field is $5.2 \times 10^9$ V/m. It is 7 % lower, because at 3 Å the molecule is not yet small against the distance.

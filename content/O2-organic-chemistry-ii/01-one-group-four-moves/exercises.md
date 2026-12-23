@@ -127,7 +127,7 @@ A hydroxide ion is 3 Å away from the middle of the C=O bond of methanal, on the
 
 1. Take two points with the charges $\pm 0.40\,e$, each 0.60 Å from the middle. Compute the electric field at the place of the ion. The field of a charge $q$ at the distance $r$ is $q/(4\pi\varepsilon_0 r^2)$, and for one elementary charge at 1 Å it is $1.44 \times 10^{11}$ V/m.
 2. How much energy does the ion gain when it comes to this place from far away? The potential of one elementary charge at 1 Å is 14.4 V. Give the answer in kJ/mol. One volt times one elementary charge is 96.5 kJ/mol.
-3. Compare it with the thermal energy $\const{R}T$ at 25 °C, and with the energy of one hydrogen bond in water, about 20 kJ/mol.
+3. Compare it with the thermal energy $RT$ at 25 °C, and with the energy of one hydrogen bond in water, about 20 kJ/mol.
 4. In water the ion feels much less than this. Name two reasons.
 :::
 
