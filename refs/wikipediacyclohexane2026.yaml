@@ -1,0 +1,11 @@
+key: wikipediacyclohexane2026
+type: web
+title: "Cyclohexane"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cyclohexane
+accessed: 2026-12-24
+open: true
+note: "A factory makes it from benzene and hydrogen, and most of it becomes nylon. The papers that the page cites were not opened."
+uses:
+  O2/09: "What a factory makes from benzene, for a problem."

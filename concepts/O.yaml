@@ -423,8 +423,16 @@
   term:
     en: aromaticity
     vi: tính thơm
-  home: O2/09-benzene
+  home: O2/09-benzene/03-the-circle-and-the-count
   prerequisites: [resonance, molecular-orbital]
+- id: resonance-energy
+  term:
+    en: resonance energy
+    vi: năng lượng cộng hưởng
+  forms:
+    en: [resonance energies]
+  home: O2/09-benzene/01-a-step-that-is-missing
+  prerequisites: [resonance, hess-law]
 - id: carbonyl-group
   term:
     en: carbonyl group
