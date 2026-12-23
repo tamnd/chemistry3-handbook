@@ -25,7 +25,7 @@ A carboxylate ion is a case for itself. It has a whole minus sign to share betwe
 Now the way out. In @sec:acy-two-hills the group left that could hold the pair best, and the table of acids said which one that is. Do this for the neighbours of the C=O. Cover the last column of the table and put the groups in order yourself.
 
 | Neighbour of the C=O | It leaves as | Its acid | p$K_\mathrm{a}$ of this acid |
-| ---------------- | ---------------- | ---------------- | ---: |
+| ------------------ | ------------ | -------------- | --------------: |
 | chlorine | chloride ion | hydrogen chloride | −7 |
 | the other half of an anhydride | carboxylate ion | a carboxylic acid | about 5 |
 | sulfur of a thiol | thiolate ion | a thiol | about 10.6 |
