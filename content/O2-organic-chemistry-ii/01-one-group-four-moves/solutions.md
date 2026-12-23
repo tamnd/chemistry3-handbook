@@ -20,15 +20,15 @@ title: Solutions
 :::
 
 ::: answer chk:mov-pair
-1. In each case the second arrow goes from the double bond to oxygen. A gives $\ce{CH3CH(O-)OH}$. B gives $\ce{(CH3)2CHO-}$. C gives $\ce{H3N^+-CH2-O-}$, with a plus at nitrogen and a minus at oxygen.
+1. In each case the second arrow goes from the double bond to oxygen. A gives $\ce{CH3CH(O-)OH}$. B gives $\ce{(CH3CH2)2CHO-}$. C gives $\ce{H3N^+-CH2-O-}$, with a plus at nitrogen and a minus at oxygen.
 2. The π clouds are built from orbitals that have their node in this plane. In the plane they are zero, the full one and the empty one.
-3. No. The carbon atom has two equal ethyl groups, so the product has no hand. Both faces give the same pentan-3-ol.
+3. No. The carbon atom has two equal propyl groups, so the product has no hand. Both faces give the same heptan-4-ol.
 4. At 75° the partner would lean over the oxygen atom, where the full cloud is large and the empty one is small.
 5. In the one with 1.9 Å. The nearer the pair is to carbon, the more of it goes into the empty cloud, and the weaker the π bond gets.
 :::
 
 ::: answer chk:mov-name
-1. The ester and ammonia: "A, L". Acetone and the hydride: "A", and the proton at the end is traffic. Ethanal and methanal with a base: "H, E".
+1. The ester and ammonia: "A, L". The ketone and the hydride: "A", and the proton at the end is traffic. Ethanal and methanal with a base: "H, E".
 2. In the third one. E is the move that makes C−C bonds.
 3. A group that can leave with a pair, $\ce{OR}$. An aldehyde has H and a carbon group there, and these would have to leave as $\ce{H-}$ or as a carbon with a minus.
 4. None. The proton goes from one oxygen atom to another one. It is traffic.
@@ -36,7 +36,7 @@ title: Solutions
 :::
 
 ::: answer chk:mov-order
-1. E, A, C, D, B. Methanal has only H atoms beside C=O. Propanal has one alkyl group, butan-2-one has two. Methyl acetate has a push from a lone pair on O. The amide has the stronger push from N.
+1. E, A, C, D, B. Methanal has only H atoms beside C=O. Propanal has one alkyl group, pentan-2-one has two. Methyl acetate has a push from a lone pair on O. The amide has the stronger push from N.
 2. To the left, on the readier side. The pairs of sulfur are in a larger shell and give less to the empty place of carbon.
 3. Less ready. The ring can share its π electrons with C=O, and this fills the empty place in part, as a lone pair does.
 4. The empty place at carbon is filled in part by the pair of nitrogen, so the hill of move A is high. In move A the C−N bond does not break at all. Its strength can matter only later, in move L.
@@ -45,13 +45,13 @@ title: Solutions
 ## First steps
 
 ::: answer exr:mov-find-and-name
-1. A: a carboxylic acid and an ester. B: an aldehyde. C: a ketone and a carboxylic acid. D: an acid anhydride. E: a thioester. F: a ketone. 2. A and C have two C=O of different families. D has two that make one family together. 3. A, C, D, E and F. 4. See below.
+1. A: a carboxylic acid and an ester. B: an aldehyde. C: a ketone and a carboxylic acid. D: an acid anhydride. E: a thioester. F: a ketone. 2. A and C have two C=O of different families. D has two that make one family together. 3. A, C, E and F. 4. See below.
 :::
 
 ::: solution exr:mov-find-and-name
-The acetyl group is $\ce{CH3-C(=O)-}$ with any partner on the free side. In aspirin the partner is the oxygen atom at the ring. In pyruvic acid it is the carbon atom of the acid group. In butan-2-one it is the ethyl group, so this ketone can be read as "acetyl and ethyl".
+The acetyl group is $\ce{CH3-C(=O)-}$ with any partner on the free side. In aspirin the partner is the oxygen atom at the ring. In pyruvic acid it is the carbon atom of the acid group. In pentan-2-one it is the propyl group, so this ketone can be read as "acetyl and propyl". In D the group at each C=O is a benzene ring, and there is no $\ce{CH3}$ at all.
 
-The alpha carbon atoms with H are: in A, C, D and E the $\ce{CH3}$ of each acetyl group, and in F the $\ce{CH3}$ on one side and the $\ce{CH2}$ on the other. In vanillin the neighbour of C=O is a carbon atom of the ring that has no H. In aspirin the acid group is on the ring too, and there it is the same.
+The alpha carbon atoms with H are: in A, C and E the $\ce{CH3}$ of each acetyl group, and in F the $\ce{CH3}$ on one side and the $\ce{CH2}$ on the other. In vanillin the neighbour of C=O is a carbon atom of the ring that has no H. In aspirin the acid group is on the ring too, and there it is the same, and so it is for both C=O groups of D.
 :::
 
 ::: answer exr:mov-charge-from-dipole
@@ -77,13 +77,13 @@ In each step the sum of the charges is −1 before and −1 after.
 :::
 
 ::: answer exr:mov-which-face
-1. The H stands up toward you, and the three old groups fold down. 2. Only for butan-2-one. 3. From above you get the *R* form, from below the *S* form. 4. Three of each hand.
+1. The H stands up toward you, and the three old groups fold down. 2. Only for pentan-2-one. 3. From above you get the *R* form, from below the *S* form. 4. Three of each hand.
 :::
 
 ::: solution exr:mov-which-face
-Ethanal gives ethanol, and acetone gives propan-2-ol. Both have two equal groups at the carbon atom, H and H or $\ce{CH3}$ and $\ce{CH3}$. So from below you get the same molecule.
+Ethanal gives ethanol, and pentan-3-one gives pentan-3-ol. Both have two equal groups at the carbon atom, H and H or two ethyl groups. So from below you get the same molecule.
 
-In the picture of butan-2-one, O stands at the back, the ethyl group on the left in front and the methyl group on the right in front. Look from above after the hydride has come from above. The way from OH to $\ce{CH2CH3}$ to $\ce{CH3}$ goes against the clock. But the H atom, the last in the order, points at you, so you look from the wrong side. From the right side the way goes with the clock, and this is *R*. From below it is the mirror image, *S*.
+In the picture of pentan-2-one, O stands at the back, the propyl group on the left in front and the methyl group on the right in front. Look from above after the hydride has come from above. The way from OH to $\ce{CH2CH2CH3}$ to $\ce{CH3}$ goes against the clock. But the H atom, the last in the order, points at you, so you look from the wrong side. From the right side the way goes with the clock, and this is *R*. From below it is the mirror image, *S*.
 
 Both faces are equally near for a hydride without a hand, so the box has three and three. In a small box the count can differ by chance. In a flask with $10^{20}$ molecules you do not see such a difference.
 :::
@@ -119,14 +119,14 @@ The frames of @exr:mov-name-the-moves with their arrows and letters.
 :::
 
 ::: answer exr:mov-dipoles-and-charges
-1. 0.40, 0.46, 0.50, 0.47 and 0.65. 2. In none. 3. The two pulls point in different directions. 4. No.
+1. 0.40, 0.46, 0.50, 0.30 and 0.65. 2. In none. 3. The two pulls point in nearly opposite directions. 4. No.
 :::
 
 ::: solution exr:mov-dipoles-and-charges
 1. Divide each dipole moment by $4.80 \times 1.21 = 5.81$ D.
-2. By $q/e$ the order is acetamide, acetone, acetyl chloride, ethanal, methanal. By readiness it is acetyl chloride and methanal in front (their order is open), then ethanal, acetone, acetamide. No compound has the same place in both. So a dipole moment is no measure of readiness.
-3. The C=O bond and the C−Cl bond make an angle of about 120° at carbon. The pull toward chlorine has a part that points away from oxygen, and it takes something off the pull toward oxygen. The carbon atom is poorer for both pulls, but the dipole moment is their sum as arrows.
-4. For acetyl chloride 5 % of 2.72 is 0.14, so the value lies between 2.58 and 2.86. For ethanal it lies between 2.64 and 2.74. The two ranges overlap, so the order of the two is open.
+2. By $q/e$ the order is acetamide, acetone, ethanal, methanal, methyl acetate. By readiness it is methanal, ethanal, acetone, methyl acetate, acetamide. No compound has the same place in both. So a dipole moment is no measure of readiness.
+3. Put C=O upright, with O at the top. The second oxygen atom then stands below on the right, and its two bonds go up from it, one to the carbon atom of C=O and one to the $\ce{CH3}$ group. Both carbon atoms lose something to it, so this part of the molecule has its minus end at the bottom. The C=O group has its minus end at the top. The two arrows point in nearly opposite directions, and what you measure is their sum. The carbon atom of C=O is poor for both reasons, but the small sum does not show it.
+4. It is not right. For methyl acetate 5 % of 1.72 is 0.09, so the value is 1.81 at most. The next one in the order is methanal with 2.33. An error of 5 % does not reach so far. An uncertainty can turn an order round only when the ranges of two values overlap.
 :::
 
 ::: answer exr:mov-patient-amide
@@ -138,7 +138,7 @@ In the third drawing the pair of nitrogen is a π bond to carbon, and the old π
 
 Move A is slow for two reasons that belong together. The partner finds the empty place partly filled. And in the tetrahedral product the pair of nitrogen has nothing to share with, so the calm of the amide is lost.
 
-In move L the group would go as $\ce{NH2-}$. Its acid is ammonia, a much weaker acid than water. So it is a far worse leaving group than $\ce{OH-}$, and the partner goes back out instead. In acetyl chloride the group is chloride, the base of a strong acid.
+In move L the group would go as $\ce{NH2-}$. Its acid is ammonia, a much weaker acid than water. So it is a far worse leaving group than $\ce{OH-}$, and the partner goes back out instead. In an acyl chloride the group is chloride, the base of a strong acid.
 
 The pair of nitrogen is busy in the sharing, and a proton on it would end the sharing. Oxygen has extra charge from it, and a proton there keeps the sharing. The proton on oxygen pulls at the electrons of C=O, so carbon gets poorer and a weak partner such as water can come. Chapter 5 uses this.
 :::
@@ -235,11 +235,11 @@ Put the two compounds with a lone pair beside C=O at the end first. Then count t
 :::
 
 ::: answer exr:mov-order-six
-1. Methanal, propanal, butan-2-one, 2,2,4,4-tetramethylpentan-3-one, methyl acetate, *N*-methylacetamide. 2. The place of the ketone with the two large groups, against the ester. 3. To the left of butan-2-one. 4. The addition product of methanal, with the word "A".
+1. Methanal, propanal, pentan-2-one, 2,2,4,4-tetramethylpentan-3-one, methyl acetate, *N*-methylacetamide. 2. The place of the ketone with the two large groups, against the ester. 3. To the left of pentan-2-one. 4. The addition product of methanal, with the word "A".
 :::
 
 ::: solution exr:mov-order-six
-1. From methanal to propanal one alkyl group comes, with its crowd and its push. From propanal to butan-2-one a second one comes. In the next ketone both groups have three branches at the carbon atom beside C=O. From there to the ester a lone pair on O begins to push. From the ester to the amide the giver is N in place of O.
+1. From methanal to propanal one alkyl group comes, with its crowd and its push. From propanal to pentan-2-one a second one comes. In the next ketone both groups have three branches at the carbon atom beside C=O. From there to the ester a lone pair on O begins to push. From the ester to the amide the giver is N in place of O.
 2. The large ketone. Its crowd is so great that it may well be more patient than methyl acetate, whose carbon atom has small neighbours. Crowd and push are different things, and our rules do not say how much of the one is worth how much of the other. A measurement would have to decide.
 3. To the left. The second C=O group pulls. In Chapter 2 its ketone group holds much more water than that of acetone.
 4. Methanal takes up the hydroxide ion, and a proton from water ends the step: $\ce{H2C(OH)2}$. The word is "A". The amide is still there.
@@ -258,5 +258,5 @@ The product has C=O at the place where the second molecule of ester was attacked
 2. The missing frame has a carbon atom with four single bonds: to $\ce{CH3}$, to $\ce{O-}$, to $\ce{OCH3}$ and to the new $\ce{CH2}$ that carries the other ester group. In short, $\ce{CH3C(O-)(OCH3)CH2COOCH3}$.
 3. A pair of $\ce{O-}$ comes back and makes C=O, and methoxide goes with its pair. The product is methyl 3-oxobutanoate, $\ce{CH3COCH2COOCH3}$.
 4. "H, E, L". Chapter 8 adds one more letter, because the product has an H atom that is much more acidic than the one of the start.
-5. With acetone the frame has two $\ce{CH3}$ groups, $\ce{O-}$ and the new $\ce{CH2}$. None of the carbon groups leaves, so the oxygen atom takes a proton. The word is "H, E".
+5. With pentan-3-one the frame has two ethyl groups, $\ce{O-}$ and the new $\ce{CH2}$. None of the carbon groups leaves, so the oxygen atom takes a proton. The word is "H, E".
 :::

@@ -18,7 +18,7 @@ All problems are for paper. None of them is a plan for the bench.
 :::
 
 ::: figure fig:mov-problem-find {fig=o2-01-problem-find-and-name width=1}
-For @exr:mov-find-and-name: A aspirin, B vanillin, C pyruvic acid, D acetic anhydride, E *S*-methyl ethanethioate, F butan-2-one.
+For @exr:mov-find-and-name: A aspirin, B vanillin, C pyruvic acid, D benzoic anhydride, E *S*-methyl ethanethioate, F pentan-2-one.
 :::
 
 ::: exercise exr:mov-charge-from-dipole {level=1 kind=computation}
@@ -42,11 +42,11 @@ For @exr:mov-complete-arrows. Each step has all its atoms and charges, and one a
 :::
 
 ::: exercise exr:mov-which-face {level=1 kind=context views=true}
-A hydride comes to the C=O group of ethanal, of acetone and of butan-2-one, each time from above. @fig:mov-problem-face shows the three molecules lying flat.
+A hydride comes to the C=O group of ethanal, of pentan-3-one and of pentan-2-one, each time from above. @fig:mov-problem-face shows the three molecules lying flat.
 
 1. Draw each product with wedges.
 2. Now let the hydride come from below. In which case do you get a different molecule?
-3. For this case give each product its *R* or *S*. The order of the groups is OH, then $\ce{CH2CH3}$, then $\ce{CH3}$, then H.
+3. For this case give each product its *R* or *S*. The order of the groups is OH, then $\ce{CH2CH2CH3}$, then $\ce{CH3}$, then H.
 4. Draw a box with six molecules of the product as it comes from a flask without an enzyme.
 :::
 
@@ -89,13 +89,13 @@ The table has dipole moments in the gas [@nelson1967]. The C=O bonds of these mo
 | methanal | 2.33 |
 | ethanal | 2.69 |
 | acetone | 2.88 |
-| acetyl chloride | 2.72 |
+| methyl acetate | 1.72 |
 | acetamide | 3.76 |
 
 1. Compute $q/e$ for each one, and mark your values in @fig:mov-problem-dipoles.
 2. Order the five compounds by $q/e$, and beside it by their readiness. In how many places do the two orders agree?
-3. Acetyl chloride has two bonds with a pull. Why is its dipole moment not larger than that of acetone?
-4. The data book gives an uncertainty of up to 5 % for acetyl chloride and up to 2 % for ethanal. Can you say which of the two has the larger dipole moment?
+3. Methyl acetate has a second oxygen atom that pulls. In the usual shape of an ester, the group at this oxygen atom stands on the same side as the O of C=O [@wikipediaester2026]. Draw this shape. Why is the dipole moment so much smaller than that of acetone?
+4. The data book gives an uncertainty of up to 5 % for methyl acetate and up to 2 % for ethanal. A friend says: "Then the last place of methyl acetate is not sure." Is that right?
 :::
 
 ::: figure fig:mov-problem-dipoles {fig=o2-01-problem-dipoles width=1}
@@ -103,9 +103,9 @@ For @exr:mov-dipoles-and-charges. The slanted line belongs to the model with two
 :::
 
 ::: exercise exr:mov-patient-amide {level=2 kind=context}
-**Why not?** A solution of acetamide in water stands on a shelf. After a year nearly all of it is still there. Acetyl chloride and water react as soon as they meet, so a solution of it in water does not exist for long.
+**Why not?** A solution of acetamide in water stands on a shelf. After a year nearly all of it is still there. An acyl chloride and water react as soon as they meet, so a solution of it in water does not exist for long.
 
-1. Both start with an acetyl group. Draw the third drawing of the amide, with a double bond from carbon to nitrogen.
+1. Both have an acyl group with C=O, and only the partner is different. Draw the third drawing of the amide, with a double bond from carbon to nitrogen.
 2. Say in two sentences why move A is slow for the amide.
 3. Suppose that move A has happened. Which group would have to go in move L, and why is this a second hurdle?
 4. A strong acid puts a proton on the amide, and it goes on *oxygen* and not on nitrogen. Use your drawing to say why. Does it make the carbon atom poorer or richer?
@@ -165,11 +165,11 @@ Three equal bonds go out from a carbon atom. In methanal and its relatives they 
 :::
 
 ::: exercise exr:mov-order-six {level=3 kind=context}
-Put these six compounds in the order of their readiness for a hydroxide ion, the readiest first: *N*-methylacetamide, propanal, 2,2,4,4-tetramethylpentan-3-one, $\ce{(CH3)3C-CO-C(CH3)3}$, methanal, methyl acetate, butan-2-one.
+Put these six compounds in the order of their readiness for a hydroxide ion, the readiest first: *N*-methylacetamide, propanal, 2,2,4,4-tetramethylpentan-3-one, $\ce{(CH3)3C-CO-C(CH3)3}$, methanal, methyl acetate, pentan-2-one.
 
 1. Give the order, and one reason for each step from one compound to the next.
 2. One place in your order is less safe than the others. Which one, and why?
-3. Pyruvic acid, $\ce{CH3-CO-COOH}$, has a ketone group. Where does this ketone group belong, compared with butan-2-one?
+3. Pyruvic acid, $\ce{CH3-CO-COOH}$, has a ketone group. Where does this ketone group belong, compared with pentan-2-one?
 4. A flask has the first compound and the last one of your order, and a little hydroxide. Which product do you find after a short time? Which word does it have?
 :::
 
@@ -180,7 +180,7 @@ Two molecules of methyl acetate and a base give a longer molecule. @fig:mov-prob
 2. Draw the frame that is missing. Count the bonds at each carbon atom.
 3. Name the last move. Which group goes?
 4. Write the word of the whole reaction.
-5. Now take acetone in place of the *second* molecule of methyl acetate, the one that is attacked. Which letter of the word is gone, and why?
+5. Now take pentan-3-one in place of the *second* molecule of methyl acetate, the one that is attacked. Which letter of the word is gone, and why?
 :::
 
 ::: figure fig:mov-problem-missing {fig=o2-01-problem-one-move-missing width=1}

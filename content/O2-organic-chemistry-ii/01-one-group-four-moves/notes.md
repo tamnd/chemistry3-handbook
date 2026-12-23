@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Cinnamaldehyde was isolated from the oil of cinnamon in 1834 by Jean-Baptiste Dumas and Eugène Péligot [@wikipediacinnamaldehyde2026]. That was long before anybody could draw a double bond between C and O. The chemists of that time knew that the oils of bitter almonds and cinnamon behave in a similar way toward the same few reagents. The reason came later, with the drawings.
+Cinnamaldehyde was isolated from the oil of cinnamon in 1834 by Jean-Baptiste Dumas and Eugène Péligot [@wikipediacinnamaldehyde2026]. That was long before anybody could draw a double bond between C and O.
 
 The question from which side a partner comes to C=O had to wait for the crystals of the 1970s. Hans-Beat Bürgi, Jack Dunitz and Eli Shefter put distances from crystals in a row and read them as a path [@burgi1973]. A year later a larger group added a computation for a hydride and methanal [@burgi1974]. The angle between C=O and the line of approach has the name of Bürgi and Dunitz today. Of the two papers we know the titles only, and the numbers in this chapter come from a general article [@wikipediaburgi2026].
 :::

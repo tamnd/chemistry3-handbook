@@ -62,10 +62,10 @@ The bond from C=O to a methyl group is 1.520 Å long. Two bonds of this length w
 
 ## Two faces {#sec:mov-two-faces}
 
-Methanal is the same from above and from below. So is acetone. Now take butan-2-one, with a methyl group on one side of C=O and an ethyl group on the other. A hydride can come from above or from below. In both cases you get butan-2-ol, and its middle carbon atom has four different groups. @fig:mov-faces shows that the two faces do not give the same thing.
+Methanal is the same from above and from below. So is acetone. Now take pentan-2-one, with a methyl group on one side of C=O and a propyl group on the other. A hydride can come from above or from below. In both cases you get pentan-2-ol, and its middle carbon atom has four different groups. @fig:mov-faces shows that the two faces do not give the same thing.
 
 ::: figure fig:mov-faces {fig=o2-01-both-faces width=1}
-A hydride comes to butan-2-one from above and from below. The two products are mirror images. Water gives the proton to oxygen afterwards.
+A hydride comes to pentan-2-one from above and from below. The two products are mirror images. Water gives the proton to oxygen afterwards.
 :::
 
 The two faces are mirror images of each other, and the hydride has no hand. So both ways have the same hill, and both hands form in equal amounts. The product does not turn the light. You know this from O1, where a flat cation lost its hand for the same reason (@sec:mir-flat). An enzyme is different. It has a hand of its own, and it can hold the flat molecule so that only one face is open.
@@ -87,7 +87,7 @@ One question of the opening is still open. Hydroxide, hydride and ammonia: do th
 ::: check chk:mov-pair
 1. In @fig:mov-check-pair the first arrow is drawn in each of the three cases. Draw the second one, and then the product with its charges.
 2. Why is there no empty cloud for the partner in the plane of the molecule?
-3. A hydride adds to pentan-3-one, $\ce{CH3CH2-CO-CH2CH3}$. Do the two faces give two different products?
+3. A hydride adds to heptan-4-one, $\ce{CH3CH2CH2-CO-CH2CH2CH3}$. Do the two faces give two different products?
 4. The partner comes in at 105° and not at 75°. Say in one sentence what is wrong with 75°.
 5. Suppose that the nitrogen atom is 2.9 Å away from carbon in one crystal and 1.9 Å in another one. In which one do you expect the longer C=O bond?
 :::

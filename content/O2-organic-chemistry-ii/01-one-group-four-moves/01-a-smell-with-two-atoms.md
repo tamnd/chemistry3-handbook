@@ -21,7 +21,7 @@ Why do we smell such molecules at all? A molecule must leave the food and fly to
 The carbon atom of C=O has two bonds left. What stands at the other end of them decides the name of the family. @fig:mov-family has the eight that you need.
 
 ::: figure fig:mov-family {fig=o2-01-family-by-neighbour width=1}
-Eight families. The left side of each molecule is the same, a methyl group and C=O. Only the partner on the right changes, and it gives the name.
+Eight families. The left side of each molecule is the same, a carbon group R and C=O. Only the partner on the right changes, and it gives the name.
 :::
 
 Cover the names and look at the partner only. An H gives an **aldehyde**. A carbon atom gives a **ketone**. An OH group gives a **carboxylic acid**, and an oxygen atom that goes on to a carbon atom gives an **ester**. A nitrogen atom gives an **amide**, a sulfur atom a **thioester**, and a chlorine atom an **acyl chloride**. When two C=O groups share one oxygen atom, the compound is an **acid anhydride**. You know the aldehyde, the ketone, the acid, the ester and the amide from F4. The other three are new, and you will meet them again in Chapter 5.

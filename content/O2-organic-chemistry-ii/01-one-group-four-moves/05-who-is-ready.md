@@ -49,7 +49,7 @@ A second C=O group is another strong puller. When two C=O groups stand side by s
 Put the three reasons together, and you get @fig:mov-line.
 
 ::: figure fig:mov-line {fig=o2-01-readiness-line width=1}
-Seven compounds in the order of their readiness for move A, the readiest on the left. The line has no numbers, and the distances mean nothing. Below each compound stands the main reason. The place of acetyl chloride against methanal is open: we only say that both are ready.
+Seven compounds in the order of their readiness for move A, the readiest on the left. The line has no numbers, and the distances mean nothing. Below each compound stands the main reason. R is a carbon group. The place of the acyl chloride against methanal is open: we only say that both are ready.
 :::
 
 Read it from right to left and tell yourself the reason at each step. The acetate ion has a minus charge. The amide has a strong push from N. The ester has a weaker push from O. Acetone has two alkyl groups with a small push and some crowding. Ethanal has one. Methanal has none. This is the order that general articles and textbooks give [@wikipediacarbonyl2026; @soderberg2024reactivity].
@@ -81,5 +81,5 @@ One warning before you go on. The order is for the *same* partner and the same l
 :::
 
 ::: figure fig:mov-check-order {fig=o2-01-check-order-five width=1}
-Five compounds for the check question: A propanal, B *N*-methylacetamide, C butan-2-one, D methyl acetate, E methanal.
+Five compounds for the check question: A propanal, B *N*-methylacetamide, C pentan-2-one, D methyl acetate, E methanal.
 :::

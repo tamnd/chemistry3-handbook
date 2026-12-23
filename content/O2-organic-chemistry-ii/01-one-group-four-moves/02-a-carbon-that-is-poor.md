@@ -72,7 +72,7 @@ C=O beside C=C. The lengths are those of methanal and ethene, and the heats belo
 
 The C=O bond is the shorter one, 1.205 Å against 1.339 Å [@cccbdbmethanal2022; @cccbdbethene2022]. Now look at the heat that comes out when hydrogen adds to the double bond. Propene becomes propane and gives 125.1 kJ for each mole. Acetone becomes propan-2-ol and gives only 55.5 kJ. (Both numbers are differences of heats of formation from one table [@linstrom2026].) So the double bond of acetone is *harder* to open up with hydrogen, if you look at the energy at the end.
 
-And still a hydroxide ion adds to the C=O of acetone, and it leaves the C=C of propene as it is. So the strength of the bond is not the reason. The reason is that the bond is one-sided. A negative partner finds a poor place on C=O, and it finds none on C=C, where the π cloud lies on both faces with its electrons outward. From O1 you know that an alkene waits for the opposite kind of partner, one that is poor.
+And still a hydroxide ion adds to the C=O of an aldehyde or a ketone, and it leaves the C=C of propene as it is. So the strength of the bond is not the reason. The reason is that the bond is one-sided. A negative partner finds a poor place on C=O, and it finds none on C=C, where the π cloud lies on both faces with its electrons outward. From O1 you know that an alkene waits for the opposite kind of partner, one that is poor.
 
 This is a point where a good student goes wrong. "Reactive" is not a property of a bond on its own. It is a property of a bond *and* a partner. C=C is ready for a proton or for bromine. C=O is ready for a pair.
 

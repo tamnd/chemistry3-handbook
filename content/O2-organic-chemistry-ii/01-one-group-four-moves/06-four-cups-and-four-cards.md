@@ -73,20 +73,20 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, and p
 | No. | What happens in the frame |
 | --- | ------------------------------------------------------ |
 | 1 | hydroxide comes to the C=O of ethanal |
-| 2 | a hydride comes to the C=O of acetone |
+| 2 | a hydride comes to the C=O of pentan-3-one |
 | 3 | hydroxide takes an H from the $\ce{CH3}$ of acetone |
 | 4 | the enolate of acetone comes to methanal |
 | 5 | $\ce{CH3C(O-)(OH)OCH3}$ loses $\ce{CH3O-}$ |
 | 6 | ammonia comes to the C=O of methyl acetate |
 | 7 | $\ce{CH3O-}$ takes an H from the $\ce{CH3}$ of methyl acetate |
 | 8 | $\ce{CH3C(O-)(OH)SCH3}$ loses $\ce{CH3S-}$ |
-| 9 | the enolate of methyl acetate comes to acetone |
+| 9 | the enolate of methyl acetate comes to pentan-3-one |
 | 10 | water takes an H from the oxygen atom of $\ce{H3O+}$ |
-| 11 | $\ce{(CH3)2C(O-)OH}$ loses $\ce{OH-}$ |
+| 11 | $\ce{CH3CH(O-)OH}$ loses $\ce{OH-}$ |
 | 12 | the enolate of ethanal comes to bromomethane |
 | 13 | methanol comes to the C=O of ethanal with a proton on it |
 | 14 | an amine takes an H from the alpha carbon of a ketone |
-| 15 | $\ce{CH3O-}$ comes to the C=O of acetic anhydride |
+| 15 | $\ce{CH3O-}$ comes to the C=O of benzoic anhydride |
 | 16 | $\ce{CH3C(OH)2(OCH3)}$ gets a proton on the oxygen atom of $\ce{OCH3}$ |
 
 **Your work.**
@@ -98,6 +98,6 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, and p
 
 :::
 
-**Compare.** A: 1, 2, 6, 13, 15. L: 5, 8, 11. H: 3, 7, 14. E: 4, 9, 12. The slips 10 and 16 are proton traffic, because the proton goes between oxygen atoms. The way back of slip 11 is a hydroxide ion that comes to acetone, and it lies on A. A pair for question 3 is 3 and then 4, "H, E", or 7 and then 9.
+**Compare.** A: 1, 2, 6, 13, 15. L: 5, 8, 11. H: 3, 7, 14. E: 4, 9, 12. The slips 10 and 16 are proton traffic, because the proton goes between oxygen atoms. The way back of slip 11 is slip 1, and it lies on A. A pair for question 3 is 3 and then 4, "H, E", or 7 and then 9.
 
 Slip 12 is worth a second look. The partner of the enolate is not a C=O this time. It is the carbon atom of bromomethane, and bromide leaves as in an SN2 reaction. The enolate does the same thing as in slip 4: it gives its pair to a poor carbon atom. So it is E again.
