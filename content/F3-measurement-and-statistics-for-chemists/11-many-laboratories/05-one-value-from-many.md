@@ -32,6 +32,10 @@ $$ q : (1-q) = u_2^2 : u_1^2 = \frac{1}{u_1^2} : \frac{1}{u_2^2}. $$
 $$ \frac{1}{u^2} = \frac{1}{u_1^2}+\frac{1}{u_2^2}. $$ {#eq:man-join}
 :::
 
+::: lean der:man-weights
+**A computer checked this.** Lean checked it for any number of values. Votes in proportion to $1/u_i^2$ give the smallest uncertainty, and any other votes give a larger one. Two things went in as they are: the uncertainties are honest, and no two errors depend on each other.
+:::
+
 For more than two values you join the first two, then the third, and so on. Each value has the weight $w_i = 1/u_i^2$, the same weight that a point of a line has in @eq:fit-weights, and
 $$ \bar{x} = \frac{\sum w_i x_i}{\sum w_i}, \qquad u = \frac{1}{\sqrt{\sum w_i}}. $$ {#eq:man-weighted-mean}
 

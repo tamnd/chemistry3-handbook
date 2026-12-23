@@ -1,0 +1,48 @@
+# A1, chapter 12. The ring 18-crown-6 turns, with a potassium ion or without. The places of the atoms are those of structures/18-crown-6.yaml, from a
+# crystal at 170 K (Crystallography Open Database, entry 2013646); the potassium ion lies at the origin. The size of its ball is not to scale.
+# By hand: the oxygen atom at (0.105, 2.768, -0.195) is sqrt(0.0110 + 7.6618 + 0.0380) = 2.777 away.
+uses: space
+inputs:
+  - key: guest
+    label: {en: "Potassium ion (0 no, 1 yes)", vi: "Ion kali (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: near
+    label: {en: "From the middle to the nearest oxygen", vi: "Từ tâm đến oxygen gần nhất"}
+    unit: "Å"
+    digits: 2
+  - key: far
+    label: {en: "From the middle to the farthest oxygen", vi: "Từ tâm đến oxygen xa nhất"}
+    unit: "Å"
+    digits: 2
+  - key: z
+    label: {en: "Charge of the whole", vi: "Điện tích của cả khối"}
+    unit: ""
+    digits: 0
+say:
+  full:
+    en: "Six oxygen atoms, all nearly equally far away, hold the ion in the middle. Outside there is only carbon and hydrogen, so the whole thing goes into a plastic film."
+    vi: "Sáu nguyên tử oxygen, gần như cách đều, giữ ion ở giữa. Bên ngoài chỉ có carbon và hydrogen, nên cả khối tan được vào một màng nhựa."
+  empty:
+    en: "The ring without its guest, drawn in the shape that it has round the ion. The picture does not say which shape a free ring has."
+    vi: "Vòng khi không có khách, vẽ theo hình dạng của nó khi ôm ion. Hình này không cho biết vòng tự do có hình dạng nào."
+checks:
+  - in: {guest: 1, turn: 0, tilt: 0}
+    out: {near: 2.7768460526287733, far: 2.8115280542793806, z: 1, say: full}
+  - in: {guest: 0, turn: 90, tilt: 30}
+    out: {near: 2.7768460526287733, far: 2.8115280542793806, z: 0, say: empty}

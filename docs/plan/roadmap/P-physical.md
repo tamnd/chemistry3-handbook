@@ -18,10 +18,10 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 |---|---|---|---|---|---|---|
-| P1 | General Chemistry: The Structure of Matter | undergraduate | 1 | S18 | 460 | Count atoms with a battery and a clock, and predict 40 molecular shapes |
-| P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 460 | Measure a rate law in the kitchen and predict a clock reaction |
+| P1 | General Chemistry: The Structure of Matter | undergraduate | 1 | S18 | 808 | Count atoms with a battery and a clock, and predict 40 molecular shapes |
+| P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 853 | Measure a rate law in the kitchen and predict a clock reaction |
 | P3 | Chemical Thermodynamics | undergraduate | 2 | P2, F1 | 460 | Compute an equilibrium constant from calorimeter data |
-| P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 400 | Take a mechanism from a rate law, and an activation energy from 1921 data |
+| P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 724 | Take a mechanism from a rate law, and an activation energy from 1921 data |
 | P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 440 | Read the bond length of HCl from its infrared lines |
 | P6 | Statistical Thermodynamics | undergraduate | 3 | P3, Q1 | 420 | Compute an equilibrium constant from spectra alone |
 | P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 420 | Predict the voltage of a cell to a millivolt |
@@ -60,7 +60,7 @@ prereqs: [S18]
 math3: []
 phys3: []
 cas: [65, 78]
-pages: 460
+pages: 808
 status: planned
 ```
 
@@ -97,7 +97,7 @@ prereqs: [P1]
 math3: [math3:N1]
 phys3: []
 cas: [65, 68, 69]
-pages: 460
+pages: 853
 status: planned
 ```
 
@@ -140,7 +140,7 @@ status: planned
 
 **Why read it.** You will be able to say, without mixing anything, whether a reaction can go, and how much product it can give at any temperature and pressure. Four laws, a calorimeter and a table are enough for that. This volume brings in each letter only when a question needs it, and it says which experiment measures it.
 
-**Milestone.** You start with heat capacities and heats of combustion, and you end with the equilibrium of ammonia at 450 °C and 100 atm. From the tables of NIST-JANAF, with one part of nitrogen to three parts of hydrogen, you calculate 16.2 percent ammonia for ideal gases and 16.9 percent for real gases with the equation of Peng and Robinson. Alfred Larson and Robert Dodge measured 16.35 percent (*Journal of the American Chemical Society* 45, 2918, 1923) with a gas of 76.2 percent hydrogen, 23.5 percent nitrogen and 0.3 percent argon; for that gas the two calculations give 16.1 and 16.7. So the ideal answer is near the measured one because two errors partly cancel: the gases are not ideal, and the table value for the enthalpy of formation of ammonia is uncertain by 0.35 kJ/mol. You show how large each error is, and then you use the 28 measured points to find a better value for the enthalpy.
+**Milestone.** You start with heat capacities and heats of combustion, and you end with the equilibrium of ammonia at 450 °C and 100 atm. From the tables of NIST-JANAF, with one part of nitrogen to three parts of hydrogen, you calculate 16.2 percent ammonia for ideal gases and 16.9 percent for real gases with the equation of Peng and Robinson. Alfred Larson and R. L. Dodge measured 16.35 percent (*Journal of the American Chemical Society* 45, 2918, 1923) with a gas of 76.2 percent hydrogen, 23.5 percent nitrogen and 0.3 percent argon; for that gas the two calculations give 16.1 and 16.7. So the ideal answer is near the measured one because two errors partly cancel: the gases are not ideal, and the table value for the enthalpy of formation of ammonia is uncertain by 0.35 kJ/mol. You show how large each error is, and then you use the 28 measured points to find a better value for the enthalpy.
 
 **Chapters.** 1 What Does a Thermometer Tell You?: what must be equal when two bodies stop changing, and which quantities forget the path; 2 Where Did the Energy Go?: how heat and work share one account book; 3 The Heat Tables: how a bomb calorimeter and Hess's law give the heat of a reaction that nobody can run cleanly, and how the answer moves with temperature; 4 The One-Way Street: why hot coffee never warms itself, from Carnot's engine to a definition of entropy that you can measure; 5 Down to Zero: how to add up entropy from 0 K, and why ice keeps 3.4 J/(K mol) too much, a puzzle that P6 solves; 6 Two Energies for Chemists: why a beaker on a bench follows the Gibbs energy and a sealed vessel the Helmholtz energy; 7 What Pushes Matter?: why sugar spreads, water evaporates and ions cross a wall, all with the chemical potential; 8 Gases That Do Not Behave: how fugacity repairs the ideal law, tested on carbon dioxide near its critical point; 9 Ice, Water, Steam: which slope each line of a phase diagram has, and how the phase rule counts your freedom; 10 The Mixing Problem: when does a mixture obey Raoult, when Henry, and what activity repairs; 11 Salt on the Road: why solutes lower the freezing point and raise the osmotic pressure, and what this does to a carrot; 12 The Balance Point: where a reaction stops, from the slope of the Gibbs energy against extent; 13 Heat It or Squeeze It?: how K moves with temperature and why pressure moves the mixture and not K, with ammonia worked to the end; 14 One Reaction Pulls Another: how smelters and living cells drive uphill reactions, which opens P7, T2 and B2.
 
@@ -171,7 +171,7 @@ prereqs: [P2, F1]
 math3: [math3:N4]
 phys3: []
 cas: [67]
-pages: 400
+pages: 724
 status: planned
 ```
 

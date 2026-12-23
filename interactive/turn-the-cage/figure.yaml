@@ -1,0 +1,53 @@
+# I1, chapter 8. The molecule C60 to turn. The bonds of the rings of five are 146 pm long, those between two rings of six 140 pm
+# (refs/hedberg1991.yaml). The places come from an icosahedron whose twelve corners are cut off.
+# The still picture is figs/I1/i1-08-one-element-many-faces.py, cage-of-sixty.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 all atoms, 1 the rings of five, 2 the front half", vi: "Hiện: 0 mọi nguyên tử, 1 các vòng năm cạnh, 2 nửa phía trước"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: atoms
+    label: {en: "Atoms in the drawing", vi: "Số nguyên tử trong hình"}
+    digits: 0
+  - key: five
+    label: {en: "Rings of five that face you", vi: "Số vòng năm cạnh hướng về phía bạn"}
+    digits: 0
+say:
+  all:
+    en: "Follow the bonds from any atom. You find three of them everywhere, and nowhere an edge."
+    vi: "Hãy đi theo các liên kết từ một nguyên tử bất kì. Ở đâu cũng có ba liên kết, và không đâu có mép."
+  fives:
+    en: "No two rings of five touch. Each of them has rings of six on all five sides."
+    vi: "Không có hai vòng năm cạnh nào chạm nhau. Mỗi vòng có vòng sáu cạnh ở cả năm phía."
+  front:
+    en: "The half that faces you, with the back half taken away. The ball is hollow."
+    vi: "Nửa hướng về phía bạn, đã bỏ nửa phía sau. Quả cầu rỗng."
+# From a second program (Python). By hand: six rings of five face you from a general side, and the six others are behind them.
+# At turn 0 and tilt 0 four of the rings stand on edge, so only four face you.
+checks:
+  - in: {show: 0, turn: 20, tilt: 12}
+    out: {atoms: 60, five: 6, say: all}
+  - in: {show: 1, turn: 20, tilt: 12}
+    out: {atoms: 60, five: 6, say: fives}
+  - in: {show: 2, turn: 20, tilt: 12}
+    out: {atoms: 30, five: 6, say: front}
+  - in: {show: 1, turn: 0, tilt: 0}
+    out: {atoms: 60, five: 4, say: fives}
+  - in: {show: 2, turn: -64, tilt: 40}
+    out: {atoms: 30, five: 6, say: front}

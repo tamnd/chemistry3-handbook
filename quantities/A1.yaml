@@ -68,7 +68,7 @@
   unit: 1
   home: A1
 - symbol: h
-  name: concentration of the oxonium ion divided by 1 mol/L
+  name: concentration of the hydronium ion divided by 1 mol/L
   dim: 1
   unit: 1
   home: A1
@@ -112,7 +112,7 @@
   dim: 1
   unit: 1
   home: A1/07-complexes-and-hard-water
-- symbol: G
+- symbol: F
   name: gravimetric factor
   dim: 1
   unit: 1
@@ -142,6 +142,16 @@
   dim: L^-1
   unit: 1/cm
   home: A1/10-colour-and-concentration
+- symbol: S
+  name: slope of an electrode
+  dim: M L^2 T^-3 I^-1
+  unit: mV
+  home: A1/12-electrodes-in-use
+- symbol: \mathrm{pH}_0
+  name: pH at which an electrode gives no voltage
+  dim: 1
+  unit: 1
+  home: A1/12-electrodes-in-use
 - symbol: c_0
   name: concentration of the analyte before the titration
   dim: N L^-3
@@ -158,7 +168,7 @@
   unit: mol/m^3
   home: A1/05-acid-base-titration
 - symbol: \Delta
-  name: surplus of oxonium over hydroxide
+  name: surplus of hydronium over hydroxide
   dim: N L^-3
   unit: mol/m^3
   home: A1/05-acid-base-titration

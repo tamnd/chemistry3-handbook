@@ -10,12 +10,12 @@
     en: diagonal relationship
   forms:
     en: [diagonal relationships]
-  home: I1/01-the-table-as-a-map
+  home: I1/01-the-table-as-a-map/03-one-step-right-one-step-down
   prerequisites: [electronegativity, atomic-radius]
 - id: secondary-periodicity
   term:
-    en: alternation down a group
-  home: I1/01-the-table-as-a-map
+    en: secondary periodicity
+  home: I1/01-the-table-as-a-map/04-two-steps-forward-one-back
   prerequisites: [periodic-law, shielding]
 - id: born-haber-cycle
   term:
@@ -48,7 +48,7 @@
     vi: giản đồ Latimer
   forms:
     en: [Latimer diagrams]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/02-a-line-of-numbers
   prerequisites: [electrode-potential, oxidation-number]
 - id: frost-diagram
   term:
@@ -56,7 +56,7 @@
     vi: giản đồ Frost
   forms:
     en: [Frost diagrams]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/03-a-map-with-valleys
   prerequisites: [latimer-diagram, gibbs-energy]
 - id: disproportionation
   term:
@@ -64,7 +64,7 @@
     vi: sự tự oxi hoá khử
   forms:
     en: [disproportionate, disproportionates]
-  home: I1/03-redox-maps-of-an-element
+  home: I1/03-redox-maps-of-an-element/01-two-things-at-once
   prerequisites: [oxidation-number]
 - id: hydride
   term:
@@ -72,7 +72,7 @@
     vi: hydride
   forms:
     en: [hydrides]
-  home: I1/04-hydrogen
+  home: I1/04-hydrogen/02-hydrogen-with-a-minus
   prerequisites: [oxidation-number]
 - id: solvated-electron
   term:
@@ -125,12 +125,12 @@
     vi: silicate
   forms:
     en: [silicates]
-  home: I1/08-carbon-to-lead
+  home: I1/08-carbon-to-lead/03-corners-that-meet
   prerequisites: [covalent-bond, ion]
 - id: catenation
   term:
     en: catenation
-  home: I1/08-carbon-to-lead
+  home: I1/08-carbon-to-lead/02-one-element-many-faces
   prerequisites: [bond-energy]
 - id: oxoacid
   term:
@@ -146,6 +146,14 @@
     en: [interhalogens]
   home: I1/11-the-halogens
   prerequisites: [halogen]
+- id: noble-gas-compound
+  term:
+    en: noble-gas compound
+    vi: hợp chất của khí hiếm
+  forms:
+    en: [noble-gas compounds]
+  home: I1/12-the-noble-gases/03-lines-and-squares
+  prerequisites: [noble-gas, ionization-energy]
 - id: inert-pair-effect
   term:
     en: inert pair effect
