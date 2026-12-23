@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.43pt" height="205.27pt" viewBox="0 0 336.43 205.27">
 <!-- figure q1-14-problem-quantum-computer from figs/Q1/q1-14-problem-quantum-computer.py, function quantum; fig:mis-problem-quantum-computer -->
-<metadata id="m3-figure">{"name": "q1-14-problem-quantum-computer", "source": "figs/Q1/q1-14-problem-quantum-computer.py", "function": "quantum", "labels": ["fig:mis-problem-quantum-computer"], "sha256": "1146f5c6c6409134af16c20c0fba33e3fd042790d5623d46d46f7587e353661c", "kind": "graph", "alt": "A graph for one to six water molecules with two scales. Dots for the numbers of an ordinary computer climb from ten to the 9 to ten to the 62 on the left scale in powers of ten. Squares for the quantum bits climb in a straight line from 48 to 288 on the right scale."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-problem-quantum-computer", "source": "figs/Q1/q1-14-problem-quantum-computer.py", "function": "quantum", "labels": ["fig:mis-problem-quantum-computer"], "sha256": "46c1fcdcac04a820afb4e92f4fdf1f0e8a3f759395b4359fec49ced4459aa530", "kind": "graph", "alt": "A graph for one to six water molecules with two scales. Dots for the numbers of an ordinary computer climb from ten to the 9 to ten to the 62 on the left scale in powers of ten. Squares for the quantum bits climb in a straight line from 48 to 288 on the right scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

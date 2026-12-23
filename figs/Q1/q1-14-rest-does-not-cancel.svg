@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure q1-14-rest-does-not-cancel from figs/Q1/q1-14-rest-does-not-cancel.py, function levels; fig:mis-rest-does-not-cancel -->
-<metadata id="m3-figure">{"name": "q1-14-rest-does-not-cancel", "source": "figs/Q1/q1-14-rest-does-not-cancel.py", "function": "levels", "labels": ["fig:mis-rest-does-not-cancel"], "sha256": "255770b4ea400e1b211534cbb3591db21319dcbc229fb6a8cb63fe0973c6c951", "kind": "graph", "alt": "An energy scale with two columns. Left the atoms: from the level of one determinant the true level is 10.2 electronvolts lower. Right the molecule: its level by one determinant lies 5.2 below the atoms, and the true one 14.9 lower still. So the true bond is 9.9."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-rest-does-not-cancel", "source": "figs/Q1/q1-14-rest-does-not-cancel.py", "function": "levels", "labels": ["fig:mis-rest-does-not-cancel"], "sha256": "c6aae35954f768b91b2350c2eb31129828e5593be01af424731ab50354934059", "kind": "graph", "alt": "An energy scale with two columns. Left the atoms: from the level of one determinant the true level is 10.2 electronvolts lower. Right the molecule: its level by one determinant lies 5.2 below the atoms, and the true one 14.9 lower still. So the true bond is 9.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-turn-the-orbitals from figs/Q1/q1-14-turn-the-orbitals.py, function turn; fig:mis-turn-the-orbitals -->
-<metadata id="m3-figure">{"name": "q1-14-turn-the-orbitals", "source": "figs/Q1/q1-14-turn-the-orbitals.py", "function": "turn", "labels": ["fig:mis-turn-the-orbitals"], "sha256": "9a582fb2585c3359cc25dbf57ebd7d8d35daad6811a02da36e5d2e66a0dd6b4e", "kind": "orbital", "alt": "Two rows of three pictures. At 0 degrees a round s orbital and a p orbital with two lobes, and their density together. At 45 degrees two equal lopsided orbitals that point in opposite directions, and the same density together."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-turn-the-orbitals", "source": "figs/Q1/q1-14-turn-the-orbitals.py", "function": "turn", "labels": ["fig:mis-turn-the-orbitals"], "sha256": "5f8cf7d32ede5ad2145d1430c2b7dc671a60ba633105a876424537f05432a885", "kind": "orbital", "alt": "Two rows of three pictures. At 0 degrees a round s orbital and a p orbital with two lobes, and their density together. At 45 degrees two equal lopsided orbitals that point in opposite directions, and the same density together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure q1-14-three-views-rest from figs/Q1/q1-14-three-views-rest.py, function views; fig:mis-three-views-rest -->
-<metadata id="m3-figure">{"name": "q1-14-three-views-rest", "source": "figs/Q1/q1-14-three-views-rest.py", "function": "views", "labels": ["fig:mis-three-views-rest"], "sha256": "918235a1a640df1938b019a37f8f8b4c989e2bb10039a830ba37c35f546b3da7", "kind": "three-views", "alt": "Three pictures side by side. A candle with a yellow flame. A round cloud with a nucleus and two electrons on opposite sides. A tall grey bar with a thin red line at its top, the rest."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-three-views-rest", "source": "figs/Q1/q1-14-three-views-rest.py", "function": "views", "labels": ["fig:mis-three-views-rest"], "sha256": "fd8c82f1f6dd53ee0e321a4780567408e1298ee1aed288d96653a11239642619", "kind": "three-views", "alt": "Three pictures side by side. A candle with a yellow flame. A round cloud with a nucleus and two electrons on opposite sides. A tall grey bar with a thin red line at its top, the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

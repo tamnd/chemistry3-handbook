@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure q1-14-two-by-two-for-h2 from figs/Q1/q1-14-two-by-two-for-h2.py, function table; fig:mis-two-by-two-for-h2 -->
-<metadata id="m3-figure">{"name": "q1-14-two-by-two-for-h2", "source": "figs/Q1/q1-14-two-by-two-for-h2.py", "function": "table", "labels": ["fig:mis-two-by-two-for-h2"], "sha256": "55e944659015440481c822d80a062c33cdcc4df8d4eae7b7d69023f0561a629d", "kind": "drawing", "alt": "Left a table of two by two with minus 1.1167 and plus 0.4607 on the diagonal and 0.1812 in the two other places. Right two levels, the pair in psi 1 and the pair in psi 2, joined by a tie, and beside them the two levels of the mixture, the lower one 0.0206 hartree deeper."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-two-by-two-for-h2", "source": "figs/Q1/q1-14-two-by-two-for-h2.py", "function": "table", "labels": ["fig:mis-two-by-two-for-h2"], "sha256": "d74763c6031407966cb697ffbf606788e60e7c0e884f9956374f97b09b03831e", "kind": "drawing", "alt": "Left a table of two by two with minus 1.1167 and plus 0.4607 on the diagonal and 0.1812 in the two other places. Right two levels, the pair in psi 1 and the pair in psi 2, joined by a tie, and beside them the two levels of the mixture, the lower one 0.0206 hartree deeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

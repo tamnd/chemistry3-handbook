@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.46pt" height="136.87pt" viewBox="0 0 329.46 136.87">
 <!-- figure q1-14-check-rest from figs/Q1/q1-14-check-rest.py, function asks; fig:mis-check-rest -->
-<metadata id="m3-figure">{"name": "q1-14-check-rest", "source": "figs/Q1/q1-14-check-rest.py", "function": "asks", "labels": ["fig:mis-check-rest"], "sha256": "a1f23b5a3de4394091070330da7e23a0488de2626552d71dc4e679a6a0fb9c15", "kind": "drawing", "alt": "A table with five questions, a to e: the length of a bond in methane; the minus end of hydrogen chloride; which of two forms of ethane is lower; the strength of the bond of F2; whether two beryllium atoms hold together."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-check-rest", "source": "figs/Q1/q1-14-check-rest.py", "function": "asks", "labels": ["fig:mis-check-rest"], "sha256": "2afcc70b9f87eb2ceef8d5ef7610b02693e974a378c9bdcdc54db3d2695cdc64", "kind": "drawing", "alt": "A table with five questions, a to e: the length of a bond in methane; the minus end of hydrogen chloride; which of two forms of ethane is lower; the strength of the bond of F2; whether two beryllium atoms hold together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

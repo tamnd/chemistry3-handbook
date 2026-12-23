@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q1-14-ways-to-place from figs/Q1/q1-14-ways-to-place.py, function place; fig:mis-ways-to-place -->
-<metadata id="m3-figure">{"name": "q1-14-ways-to-place", "source": "figs/Q1/q1-14-ways-to-place.py", "function": "place", "labels": ["fig:mis-ways-to-place"], "sha256": "24d8aada63292f188d9546dcc2638b06215971e1c1cc29eb97b5dd592f2c8c58", "kind": "drawing", "alt": "Left four small ladders of two levels with one arrow up and one arrow down, in all four ways. Right six ladders of four levels with two arrows up, and below them six ladders with two arrows down. The words are 2 times 2 is 4 and 6 times 6 is 36."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-ways-to-place", "source": "figs/Q1/q1-14-ways-to-place.py", "function": "place", "labels": ["fig:mis-ways-to-place"], "sha256": "efa56d91fb589b0a5db9360f1ff3a0e455ba0cee9aa604115508f0d818bb8c35", "kind": "drawing", "alt": "Left four small ladders of two levels with one arrow up and one arrow down, in all four ways. Right six ladders of four levels with two arrows up, and below them six ladders with two arrows down. The words are 2 times 2 is 4 and 6 times 6 is 36."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

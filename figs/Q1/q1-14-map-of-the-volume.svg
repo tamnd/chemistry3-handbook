@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-map-of-the-volume from figs/Q1/q1-14-map-of-the-volume.py, function way; fig:mis-map-of-the-volume -->
-<metadata id="m3-figure">{"name": "q1-14-map-of-the-volume", "source": "figs/Q1/q1-14-map-of-the-volume.py", "function": "way", "labels": ["fig:mis-map-of-the-volume"], "sha256": "5b790e51fbca8c4aa44d1fe51b8e5afdcbca3882c7e7e6c66d697dadf5ed0a56", "kind": "map", "alt": "Five boxes from top to bottom, joined by arrows: one electron on one line, Chapters 1 to 4; one electron and one nucleus, Chapter 5; two electrons and more, Chapters 6 to 9; two nuclei and more, Chapters 10 to 12; all of it by machine, Chapters 13 and 14."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-map-of-the-volume", "source": "figs/Q1/q1-14-map-of-the-volume.py", "function": "way", "labels": ["fig:mis-map-of-the-volume"], "sha256": "7a58d8e78a0dd032ec3d467fb9fd9f6b2f6018091cfee0fb1d082d8d8e31ce18", "kind": "map", "alt": "Five boxes from top to bottom, joined by arrows: one electron on one line, Chapters 1 to 4; one electron and one nucleus, Chapter 5; two electrons and more, Chapters 6 to 9; two nuclei and more, Chapters 10 to 12; all of it by machine, Chapters 13 and 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

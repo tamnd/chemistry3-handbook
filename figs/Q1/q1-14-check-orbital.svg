@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.09pt" height="165.67pt" viewBox="0 0 333.09 165.67">
 <!-- figure q1-14-check-orbital from figs/Q1/q1-14-check-orbital.py, function three; fig:mis-check-orbital -->
-<metadata id="m3-figure">{"name": "q1-14-check-orbital", "source": "figs/Q1/q1-14-check-orbital.py", "function": "three", "labels": ["fig:mis-check-orbital"], "sha256": "0eb2355d39feb21af2cd27b964a00666a7e3963e9e15c01535581657a08158d1", "kind": "drawing", "alt": "Three boxes with a letter and a sentence each. a: An orbital is a function of one electron. b: Ethene has a sigma and a pi orbital, and no other description is right. c: The levels of the filled orbitals say roughly what it costs to take one electron away."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-check-orbital", "source": "figs/Q1/q1-14-check-orbital.py", "function": "three", "labels": ["fig:mis-check-orbital"], "sha256": "396a7b0c36ab53c69d52e90be436efe9634216cc31f7330e324732ead2f517d0", "kind": "drawing", "alt": "Three boxes with a letter and a sentence each. a: An orbital is a function of one electron. b: Ethene has a sigma and a pi orbital, and no other description is right. c: The levels of the filled orbitals say roughly what it costs to take one electron away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

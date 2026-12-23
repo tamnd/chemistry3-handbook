@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q1-14-same-density-other-orbitals from figs/Q1/q1-14-same-density-other-orbitals.py, function ethene; fig:mis-same-density-other-orbitals -->
-<metadata id="m3-figure">{"name": "q1-14-same-density-other-orbitals", "source": "figs/Q1/q1-14-same-density-other-orbitals.py", "function": "ethene", "labels": ["fig:mis-same-density-other-orbitals"], "sha256": "32ec233135ee3c66e949524ade9a751d9d2979f3334905a35585bb39ef55e968", "kind": "orbital", "alt": "Two rows, cut upright through the two carbon atoms of ethene. Above a sigma orbital between the atoms and a pi orbital with lobes of opposite sign above and below. Under them two equal orbitals, one bent upward and one bent downward. From each row an arrow leads to the same picture of the density."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-same-density-other-orbitals", "source": "figs/Q1/q1-14-same-density-other-orbitals.py", "function": "ethene", "labels": ["fig:mis-same-density-other-orbitals"], "sha256": "d6640cc3bc9a5e550bb99ea0f312cefbcc03a20827a924a3a059c378d627fada", "kind": "orbital", "alt": "Two rows, cut upright through the two carbon atoms of ethene. Above a sigma orbital between the atoms and a pi orbital with lobes of opposite sign above and below. Under them two equal orbitals, one bent upward and one bent downward. From each row an arrow leads to the same picture of the density."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

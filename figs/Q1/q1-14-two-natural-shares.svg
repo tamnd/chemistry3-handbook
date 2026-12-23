@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.66pt" height="192.09pt" viewBox="0 0 343.66 192.09">
 <!-- figure q1-14-two-natural-shares from figs/Q1/q1-14-two-natural-shares.py, function shares; fig:mis-two-natural-shares -->
-<metadata id="m3-figure">{"name": "q1-14-two-natural-shares", "source": "figs/Q1/q1-14-two-natural-shares.py", "function": "shares", "labels": ["fig:mis-two-natural-shares"], "sha256": "ae52da3dbdccc59bff832dca30840a4598de9a72d44643178f4d9de8ba0c7e8a", "kind": "graph", "alt": "Two curves against the distance from 1 to 10 bohr. The share of the first configuration starts near 100 percent and falls to 50, the share of the second one starts near 0 and rises to 50. At 6 bohr they have nearly met."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-two-natural-shares", "source": "figs/Q1/q1-14-two-natural-shares.py", "function": "shares", "labels": ["fig:mis-two-natural-shares"], "sha256": "039c6034cfce888d33f8dd8b7e4d5fbb1f3e4ef5eb598e5f1683a7955dd198e2", "kind": "graph", "alt": "Two curves against the distance from 1 to 10 bohr. The share of the first configuration starts near 100 percent and falls to 50, the share of the second one starts near 0 and rises to 50. At 6 bohr they have nearly met."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

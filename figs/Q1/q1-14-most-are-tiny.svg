@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="228.07pt" viewBox="0 0 370.62 228.07">
 <!-- figure q1-14-most-are-tiny from figs/Q1/q1-14-most-are-tiny.py, function tiny; fig:mis-most-are-tiny -->
-<metadata id="m3-figure">{"name": "q1-14-most-are-tiny", "source": "figs/Q1/q1-14-most-are-tiny.py", "function": "tiny", "labels": ["fig:mis-most-are-tiny"], "sha256": "e699062ec4843a9c95f0257e76de0a19957a0a7eff63e34917c82c97324d450a", "kind": "graph", "alt": "Both scales are logarithmic. The first weight is near 1. The next ones are near one hundredth, the thousandth is near one millionth, and after some hundred thousand the line falls steeply to nothing. Two marks show how many determinants make 99 and 99.9 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q1-14-most-are-tiny", "source": "figs/Q1/q1-14-most-are-tiny.py", "function": "tiny", "labels": ["fig:mis-most-are-tiny"], "sha256": "ba16d3beb7b938f7aac90496a05e86ca51029e4959ca3ce3c06018a2943a65cf", "kind": "graph", "alt": "Both scales are logarithmic. The first weight is near 1. The next eight lie between three thousandths and seven ten-thousandths, the thousandth is near one half of a millionth, and after a hundred thousand the line falls to nothing. Two dashed lines mark 99 percent at place 106 and 99.9 percent at place 463."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
