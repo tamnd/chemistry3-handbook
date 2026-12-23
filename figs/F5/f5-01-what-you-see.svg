@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure f5-01-what-you-see from figs/F5/f5-01-opening.py, function two_looks; no label -->
-<metadata id="m3-figure">{"name": "f5-01-what-you-see", "source": "figs/F5/f5-01-opening.py", "function": "two_looks", "labels": [], "sha256": "16dcb9c1725e069bb39053006c008a587f85e87edefd8f463ee0fbdccd2a83e3", "kind": "drawing", "alt": "Two looks at Ca(OH)2. Left, a person sees the whole formula, takes the bracket as one group and doubles it in the head. Right, a program has one character before it, the H at place five. What it knows is only what it wrote down: one list with calcium 1 and one list with oxygen 1."}</metadata>
+<!-- figure f5-01-what-you-see from figs/F5/f5-01-opening.py, function two_looks; fig:hlo-two-looks -->
+<metadata id="m3-figure">{"name": "f5-01-what-you-see", "source": "figs/F5/f5-01-opening.py", "function": "two_looks", "labels": ["fig:hlo-two-looks"], "sha256": "16dcb9c1725e069bb39053006c008a587f85e87edefd8f463ee0fbdccd2a83e3", "kind": "drawing", "alt": "Two looks at Ca(OH)2. Left, a person sees the whole formula, takes the bracket as one group and doubles it in the head. Right, a program has one character before it, the H at place five. What it knows is only what it wrote down: one list with calcium 1 and one list with oxygen 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f5-01-lab-parser-table from figs/F5/f5-01-lab.py, function filled; fig:hlo-lab-table -->
-<metadata id="m3-figure">{"name": "f5-01-lab-parser-table", "source": "figs/F5/f5-01-lab.py", "function": "filled", "labels": ["fig:hlo-lab-table"], "sha256": "ea512dc072d4f35ad21d5670c337c995c2c0add5edc52663d883854fe37cd41b", "kind": "drawing", "alt": "A filled table for Al(OH)3. Step 1, Al: rule 4, the lower list has Al 1. Step 2, opening bracket: rule 5, a new empty list. Step 3, O: rule 4, top list O 1. Step 4, H: rule 4, top list O 1 H 1. Step 5, closing bracket with 3: rule 6, one list with Al 1, O 3, H 3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-lab-parser-table", "source": "figs/F5/f5-01-lab.py", "function": "filled", "labels": ["fig:hlo-lab-table"], "sha256": "d64b9e4cf2ce394a829c8155f8e0df2b18f1e55e20167912afd53d0d32c29ead", "kind": "drawing", "alt": "A filled table for Al(OH)3. Step 1, Al: rule 4, the lower list has Al 1. Step 2, opening bracket: rule 5, a new empty list. Step 3, O: rule 4, top list O 1. Step 4, H: rule 4, top list O 1 H 1. Step 5, closing bracket with 3: rule 6, one list with Al 1, O 3, H 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

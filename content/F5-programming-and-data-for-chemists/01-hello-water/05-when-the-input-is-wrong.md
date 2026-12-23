@@ -100,7 +100,7 @@ The full program has seventeen messages of this kind, sixteen in the file `examp
 
 ## From atoms to a mass {#sec:hlo-mass}
 
-The last step is the easiest. For each element take its mass as many times as the map says, and add. The masses are the standard atomic weights in their short form [@ciaaw2026; @def:awt-standard].
+The last step is the easiest. For each element take its mass as many times as the map says, and add. The masses are the standard atomic weights in their short form [@ciaaw2026], as in @def:awt-standard.
 
 ```go file=examples/F5/formula/formula.go region=mass
 // Mass adds the masses of all atoms, in g/mol. It goes through the elements in the order

@@ -37,7 +37,7 @@ def cards(c):
     c.polygon([(12.85, 2.6), (13.1, 2.6), (13.1, 4.8), (12.85, 4.8)], fill="#F5C518", color="ink", width=0.8)
     c.polygon([(12.85, 2.6), (13.1, 2.6), (12.975, 2.15)], fill=PAPER, color="ink", width=0.8)
     c.text((11.45, 1.5), STRUT + "six rules, a pencil")
-    lines(c, 6.73, 0.4, ["No screen, no substance: paper and two or three persons."], pos="center", color=RAW)
+    lines(c, 6.73, 0.4, ["No screen, no substance: paper, saucers and two people."], pos="center", color=RAW)
 
 
 @figure("f5-01-lab-parser-table", size=(FULL, 2.15), kind="drawing",

@@ -65,7 +65,7 @@ The game is for two people from ten years on. If nobody is there to play with, y
 The table in the middle of strip 2. The lower saucer has Al 1, the upper one O 1, and the slit shows the next character.
 :::
 
-This is how strip 2 goes, if every step names its rule:
+@fig:hlo-lab-cards shows the table in the middle of a game, and @fig:hlo-lab-table shows how strip 2 goes, if every step names its rule.
 
 ::: figure fig:hlo-lab-table {fig=f5-01-lab-parser-table width=1}
 A filled table for $\ce{Al(OH)3}$. The third column has the number of the rule.
@@ -79,4 +79,4 @@ So a set of rules can fail in two ways. It meets something that it does not know
 
 **It did not work?** If a count comes out too small, look at the closing bracket: rule 6 takes *all* slips of the top saucer, not only the last one. If you lost your way in strip 4, say the number of saucers aloud after each bracket: two, three, two, one.
 
-**Change one thing.** Write a seventh rule for the dot, so that strip 5 works. Then let the other person try it with `CuSO4·5H2O`, without any help from you. Your rule is good when it works for a person who has not talked to you. (Section @sec:hlo-number-in-front has our rule.)
+**Change one thing.** Write a seventh rule for the dot, so that strip 5 works. Then let the other person try it with `CuSO4·5H2O`, without any help from you. Your rule is good when it works for a person who has not talked to you. (@sec:hlo-number-in-front has our rule.)
