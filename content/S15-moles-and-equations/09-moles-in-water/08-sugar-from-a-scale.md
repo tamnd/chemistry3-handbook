@@ -47,4 +47,4 @@ The density of sugar water against its percent of sugar. The scale at the left d
 
 ## Change one thing {#sec:mlr-other-solute}
 
-Look at the line once more. From 0 % to 5 % the density grows by 0.0196 g/mL, and from 15 % to 20 % by 0.0218 g/mL. Does the line have the same slope everywhere? What would you do for a syrup with 60 %?
+Look at the line once more. From 0 % to 5 % the density grows by 0.0197 g/mL, and from 15 % to 20 % by 0.0218 g/mL. Does the line have the same slope everywhere? What would you do for a syrup with 60 %?

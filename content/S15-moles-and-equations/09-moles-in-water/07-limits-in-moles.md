@@ -29,7 +29,7 @@ You should have found these numbers, in µmol/L: mercury 0.0100, cadmium 0.0445,
 
 - **The fewest.** Mercury has the smallest mass on the list and the fewest atoms, too. In each litre 6 × 10¹⁵ atoms are allowed.
 - **Two pairs change places.** By mass, arsenic (0.010) comes before lead (0.015), and copper (1.3) comes before barium (2). By number it is the other way round. Lead atoms are heavy, so 0.015 mg of them are fewer atoms than 0.010 mg of arsenic.
-- **The most.** Nitrate has the largest number in both columns, about 10,000 times the number for lead.
+- **The most.** Nitrate has the largest number in both columns. By mass it has about 670 times the number for lead, and by particles about 10,000 times.
 
 **What you may not conclude.** A smaller limit does not always mean a stronger poison. Such numbers also depend on what a laboratory can measure and on what a waterworks can remove. For lead the agency has the goal zero, and 0.015 is only the point where somebody must act.
 

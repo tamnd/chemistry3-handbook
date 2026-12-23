@@ -19,13 +19,13 @@ You need a second person for the test at the end, and about half an hour. Read t
 - **Wear:** safety glasses, both of you, because a drop of food colour can jump. Wear old clothes. The colour stains skin, cloth and tables, so old newspaper lies under all cups.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
 - **The syringes** are new or from the kit. They never had a needle. If there is a small cap on the tip, take it off and throw it away at once, because a small child can choke on it. Write "lab" on both. After the lab they stay out of the reach of children, and they never go back to the medicines.
-- **The cups** are white, and they are of plastic or paper. Write "lab" on each. Nobody drinks from them, and they do not go back to the kitchen.
+- **The cups** are white, and they are of plastic or paper. Write "lab" on each, and on the two glasses of water and the dish of colour too. Nobody drinks from any of them. Red water that stands there looks like a drink, so empty all of them straight after the test. The cups go into the bin and not back to the kitchen.
 - **Only water and food colour.** At most 5 mL of colour is on the table. Nothing else from the house is tried in this row, and no cleaning product is near.
-- **Small children:** no child under six is at the table. The bottle of colour stands where no small child can reach it.
+- **Small children:** no child under six is in the room. The bottle of colour stands where no small child can reach it.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
 - **In an eye:** rinse at once with running water. Take contact lenses out after that, and rinse on. Somebody calls the poison centre while you rinse, until they say stop. If nobody can call, rinse for 15 to 20 minutes first [@poisoncontrol2026].
 - **Throw away:** the coloured water goes into the sink, with water after it. The paper goes into the bin. Wash your hands.
-- **If something goes wrong,** call the poison centre of your country. If somebody cannot breathe, call the emergency number at once. Write both numbers here before you start: ______ and ______
+- **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 
 :::
 

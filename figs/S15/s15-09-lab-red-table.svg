@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s15-09-lab-red-table from figs/S15/s15-09-lab-red-table.py, function f; fig:mlr-lab-red-table -->
-<metadata id="m3-figure">{"name": "s15-09-lab-red-table", "source": "figs/S15/s15-09-lab-red-table.py", "function": "f", "labels": ["fig:mlr-lab-red-table"], "sha256": "0633f7553fa8a9d3d51bb39a2a0462e15c56e86bb8d6612528bd85afa5c78ad1", "kind": "drawing", "alt": "A table with six rows for the cups 1 to 6. The share of the red colour is 1 of 10, 1 of 100 and so on to 1 of 1,000,000, and in ppm 100,000 down to 1. Two columns are empty: how often the helper was right in five rounds, and whether the cup counts as seen."}</metadata>
+<metadata id="m3-figure">{"name": "s15-09-lab-red-table", "source": "figs/S15/s15-09-lab-red-table.py", "function": "f", "labels": ["fig:mlr-lab-red-table"], "sha256": "ff41b753606be99e10faffffb0c3ed06c16c6dee530b3b751f55dfebed3ce5f7", "kind": "drawing", "alt": "A table with six rows for the cups 1 to 6. The share of the red colour is 1 of 10, 1 of 100 and so on to 1 of 1,000,000, and in ppm 100,000 down to 1. Two columns are empty: how often the helper was right in five rounds, and whether the cup counts as seen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,25 +216,23 @@
 <use xlink:href="#glyph-0-22" x="30.563" y="81.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="78.411" y="81.585"/>
+<use xlink:href="#glyph-0-19" x="79.393" y="81.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="84.794" y="81.585"/>
-<use xlink:href="#glyph-0-9" x="89.294" y="81.585"/>
+<use xlink:href="#glyph-0-8" x="85.776" y="81.585"/>
+<use xlink:href="#glyph-0-9" x="90.276" y="81.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="94.293" y="81.585"/>
-<use xlink:href="#glyph-0-16" x="98.445" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="100.409" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="104.56" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="108.712" y="81.585"/>
+<use xlink:href="#glyph-0-19" x="95.275" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="99.427" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="103.578" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="107.73" y="81.585"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="162.786" y="81.585"/>
-<use xlink:href="#glyph-0-16" x="166.937" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="168.901" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="173.053" y="81.585"/>
-<use xlink:href="#glyph-0-20" x="177.204" y="81.585"/>
+<use xlink:href="#glyph-0-19" x="163.768" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="167.919" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="172.071" y="81.585"/>
+<use xlink:href="#glyph-0-20" x="176.222" y="81.585"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-23" x="30.563" y="103.036"/>

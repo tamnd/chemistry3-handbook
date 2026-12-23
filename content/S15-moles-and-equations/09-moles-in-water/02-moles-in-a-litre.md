@@ -85,8 +85,8 @@ The map of Chapter 3 gets a fourth place, a volume of a solution. @fig:mlr-map-w
 The map with its new road. From the litres of a solution you come to moles, and from there to grams and to particles.
 :::
 
-Try the road with the sea. One litre of the sea has a mass of about 1.025 kg [@wikipediaseawater2026], so it has $1.025 \times 35 = 36$ g of salts. If all of it were table salt, there would be
-$$ \frac{36\ \text{g}}{58.44\ \text{g/mol}} = 0.61\ \text{mol} $$
+Try the road with the sea. One litre of the sea has a mass of about 1.025 kg [@wikipediaseawater2026], so it has $1.025 \times 35 = 35.9$ g of salts. If all of it were table salt, there would be
+$$ \frac{35.9\ \text{g}}{58.44\ \text{g/mol}} = 0.61\ \text{mol} $$
 in each litre. This is the second answer to the question from the beginning. In grams the sea has 3.5 %. In moles it has about 0.6 mol/L.
 
 The road goes backwards as well. How do you make 100 mL with 0.50 mol/L of salt? You need $0.100\ \text{L} \times 0.50\ \text{mol/L} = 0.050$ mol. That is $0.050 \times 58.44 = 2.9$ g. Weigh this much, dissolve it in some water, and fill up to 100 mL.

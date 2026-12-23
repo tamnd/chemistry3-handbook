@@ -58,11 +58,11 @@ How many atoms of lead are in one litre at the action level?
 *Guess.* A hundred? A million? More?
 
 *Grams to moles.* 0.015 mg is $1.5 \times 10^{-5}$ g, and lead has 207.2 g/mol:
-$$ n = \frac{1.5 \times 10^{-5}\ \text{g}}{207.2\ \text{g/mol}} = 7.2 \times 10^{-8}\ \text{mol}. $$
-So the concentration is $7.2 \times 10^{-8}$ mol/L. For such numbers people take a smaller unit. One millionth of a mole is 1 µmol, and this is 0.072 µmol/L.
+$$ n = \frac{1.5 \times 10^{-5}\ \text{g}}{207.2\ \text{g/mol}} = 7.24 \times 10^{-8}\ \text{mol}. $$
+So the concentration is $7.24 \times 10^{-8}$ mol/L. For such numbers people take a smaller unit. One millionth of a mole is 1 µmol, and this is 0.0724 µmol/L.
 
 *Moles to atoms.*
-$$ 7.2 \times 10^{-8} \times 6.02 \times 10^{23} = 4.3 \times 10^{16}. $$
+$$ 7.24 \times 10^{-8} \times 6.02 \times 10^{23} = 4.4 \times 10^{16}. $$
 Each litre has about 40 million billion atoms of lead.
 
 *Look back.* A small mass is still a huge number of particles, because one particle is so light. @fig:mlr-small-is-not-zero shows it for one glass.

@@ -33,7 +33,7 @@ A drip has 9.0 g of $\ce{NaCl}$ in each litre [@wikipediasaline2026]. How many m
 
 *Solve.* $9.0 / 58.44 = 0.154$ mol of $\ce{NaCl}$. This brings 0.154 mol of $\ce{Na+}$ and 0.154 mol of $\ce{Cl-}$. Together there is 0.308 mol of ions in each litre.
 
-*Look back.* The sea has about four times as much salt. Your blood and a drip have to fit together, so a hospital takes care of this number.
+*Look back.* The sea has about four times as much salt. Your blood and a drip have to fit together, so a hospital takes care of this number. A drip is made sterile in a factory or in a hospital. Nobody makes one from kitchen salt, and nobody rinses an eye or a wound with salt water made at home.
 :::
 
 Not everything falls apart into ions. A sugar molecule stays whole in water. One mole of sugar gives one mole of particles.

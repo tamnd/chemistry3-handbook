@@ -18,7 +18,7 @@ Three pictures of the jug after the water came. Only one of them has the dots of
 
 **What is right.** Water brings no salt, and it takes none away. The dots stay, and only the room grows. Go back to @sec:adding-water and count the dots in @fig:mlr-pour-and-keep.
 
-**What a study saw.** In Thailand, 414 first-year students had to order some mixtures of cola and water, and ten of them were asked in long talks [@jansoon2009]. All ten found the weakest mixture. But some of them could not draw it with particles. The study does not count how many people have the wrong idea above, and we found no other study that does.
+**What a study saw.** In Thailand, 414 first-year students diluted solutions in a practical and wrote reports in groups. Ten of them were then asked in long talks [@jansoon2009]. They saw pictures of cola with more and more water, and all ten found the weakest one. But some of them could not draw it with particles. The study does not count how many people have the wrong idea above, and we found no other study that does.
 :::
 
 ::: misconception mis:mlr-put-in-the-formula (Put the numbers into the formula)

@@ -53,6 +53,8 @@ Two sentences sound nearly the same. "Fill up *to* 80 mL" and "add 80 mL" are tw
 Two orders and two results, from the same 20 mL. Always ask for the volume at the end.
 :::
 
+Here "strong" only means that much is in each litre. For acids chemists use the word in another sense, so in a report they write "concentrated" and "dilute".
+
 We said "about 100 mL". When you mix a weak solution with water, the volumes nearly add up. For strong solutions they do not always add up. That is one more reason to fill up to a mark.
 
 ## Ten times, and ten times again {#sec:mlr-ten-times}

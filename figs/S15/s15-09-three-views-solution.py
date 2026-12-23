@@ -19,7 +19,7 @@ def views(see, do, symbols):
     tumbler(see, 5.0, 2.4, 3.8, 5.0, 0.7)
     see.text((5.0, 1.2), "a clear liquid", pos="center")
     v = ch.box(do, 0.5, 2.0, 9.5, 8.4)
-    ch.fill(do, v, {"H2O": 14, "Na+": 2, "Cl-": 2}, r=0.43, state="liquid", seed=7)
+    ch.fill(do, v, {"H2O": 14, "Na+": 2, "Cl-": 2}, r=0.43, state="liquid", seed=19)
     do.text((5.0, 1.1), "ions in water", pos="center")
     symbols.label((5.0, 7.2), r"\mathrm{Na^+(aq)}", pos="center")
     symbols.label((5.0, 5.9), r"\mathrm{Cl^-(aq)}", pos="center")

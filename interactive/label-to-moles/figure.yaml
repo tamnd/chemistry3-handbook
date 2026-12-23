@@ -28,8 +28,8 @@ say:
     en: "Divide the milligrams by the molar mass, and the answer is in millimoles. Turn the next line."
     vi: "Chia số miligam cho khối lượng mol, kết quả tính bằng milimol. Hãy đổi dòng tiếp theo."
   passed:
-    en: "This ion has less mass than the one above it on the label, but more ions. It passes at least one line."
-    vi: "Ion này có khối lượng nhỏ hơn dòng phía trên trên nhãn, nhưng số ion lại nhiều hơn. Nó vượt lên ít nhất một dòng."
+    en: "This line has less mass than a line above it on the label, but more ions. It passes at least one line."
+    vi: "Dòng này có khối lượng nhỏ hơn một dòng ở phía trên nó trên nhãn, nhưng số ion lại nhiều hơn. Nó vượt lên ít nhất một dòng."
   all:
     en: "All lines are turned. Sulfate was the third by mass, and it is the sixth by number."
     vi: "Đã đổi xong mọi dòng. Ion sunfat đứng thứ ba theo khối lượng, nhưng đứng thứ sáu theo số mol."

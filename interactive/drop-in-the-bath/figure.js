@@ -19,7 +19,7 @@ chbFigure("drop-in-the-bath", (function () {
   }
   function X(ppm) { return 40 + 40 * (Math.log(ppm) / Math.LN10 + 3); }   // from 0.001 to 100,000 ppm
   function drop(x, y) { return '<path ' + ink("fill", DOT) + ' d="M' + x + " " + y + "q-7 10 0 13q7 -3 0 -13z" + '"/>'; }
-  function mark(p, vi) { return p === 1000 ? (vi ? "1.000" : "1,000") : p === 10000 ? (vi ? "10.000" : "10,000") : String(p).replace(".", vi ? "," : "."); }
+  function mark(p, vi) { return p === 10000 ? (vi ? "10.000" : "10,000") : String(p).replace(".", vi ? "," : "."); }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {

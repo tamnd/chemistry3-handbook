@@ -4,7 +4,14 @@ from _s15 import page, table
 
 from chb.figlib import FULL, figure
 
-ROWS = [(str(k), "1 of " + f"{10 ** k:,}", f"{10 ** (6 - k):,}", None, None) for k in range(1, 7)]
+
+
+def number(n):
+    """A comma only from five digits on, as in the text."""
+    return f"{n:,}" if n >= 10000 else str(n)
+
+
+ROWS = [(str(k), "1 of " + number(10 ** k), number(10 ** (6 - k)), None, None) for k in range(1, 7)]
 assert ROWS[1][2] == "10,000"
 
 
