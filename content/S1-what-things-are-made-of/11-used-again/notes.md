@@ -13,5 +13,5 @@ title: For the adult
 
 **Your town.** The rules differ from place to place. In general, plastic, metal and glass go into the box when they are empty and rinsed, and paper when it is clean and dry [@eparecyclefaq2026]. The agency for the environment of the United States puts needing less and using again before the new material [@epahierarchy2026].
 
-**What comes next.** After this chapter come the museum and ten things of a room, and with them the volume ends. How a mixture is taken apart is in the volume S3.
+**What comes next.** After this chapter comes @sec:s1-milestone, and with it the volume ends. How a mixture is taken apart is in the volume S3.
 :::

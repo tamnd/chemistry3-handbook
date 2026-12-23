@@ -3,20 +3,20 @@
 # figs/S13/s13-04-mix-to-match.py.
 inputs:
   - key: b
-    label: {en: "Share of magnesium-25, percent", vi: "Phần trăm magie-25"}
+    label: {en: "Share of magnesium-25, percent", vi: "Phần trăm magnesium-25"}
     min: 0
     max: 40
     step: 1
     start: 20
   - key: c
-    label: {en: "Share of magnesium-26, percent", vi: "Phần trăm magie-26"}
+    label: {en: "Share of magnesium-26, percent", vi: "Phần trăm magnesium-26"}
     min: 0
     max: 40
     step: 1
     start: 20
 readout:
   - key: a
-    label: {en: "Share of magnesium-24, percent", vi: "Phần trăm magie-24"}
+    label: {en: "Share of magnesium-24, percent", vi: "Phần trăm magnesium-24"}
     digits: 0
   - key: mean
     label: {en: "Mean mass", vi: "Khối lượng trung bình"}
@@ -34,7 +34,7 @@ say:
     vi: "Hỗn hợp này khớp với bảng: 24,305. Có phải chỉ có một không? Hãy thử hỗn hợp khác."
   nature:
     en: "This is the magnesium of nature, rounded: 79, 10 and 11 percent. But other mixtures fit as well."
-    vi: "Đây là magie trong tự nhiên, đã làm tròn: 79, 10 và 11 phần trăm. Nhưng các hỗn hợp khác cũng khớp."
+    vi: "Đây là magnesium trong thiên nhiên, đã làm tròn: 79, 10 và 11 phần trăm. Nhưng các hỗn hợp khác cũng khớp."
 # By hand: 0.79 * 23.98504 + 0.10 * 24.98584 + 0.11 * 25.98259 = 24.3048505; 0.84 * 23.98504 + 0.16 * 25.98259 = 24.304648.
 checks:
   - in: {b: 10, c: 11}

@@ -1,0 +1,31 @@
+code: Q1
+title: Quantum Chemistry
+description: >-
+  A chair holds you up, but its atoms are nearly empty, and the first theory of the electron says that each of them falls together in less than a billionth of a second. This volume starts with that puzzle and gives the atom its size with a pencil. Then the four dyes of P1 come back, and a hydrogen lamp, and a piece of lithium, and each of them needs one more rule. No rule comes before the thing that needs it, and no integral falls from the sky: it is an area, and you see the area. You learn what an orbital is and what it is not, why a wrong function can give a good energy, and why one electron between two protons makes a bond. In the last chapters you compute the energy of two molecules by hand, round after round, until nothing changes. And then you say what is still missing.
+slug: quantum-chemistry
+level: undergraduate
+year: 3
+budget: 500                      # the number of the roadmap; the plan counts more, and the budget is set when Chapters 1 and 7 are built and counted (plan, Section 2.3)
+prerequisites: [P2, F1]
+math3: [A2, N4]
+phys3: [Q1]
+cas: [65]
+units: SI
+lean_lib: Q1
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-atoms-do-not-collapse
+  - 02-waves-in-boxes
+  - 03-states-and-operators
+  - 04-molecules-that-vibrate-and-turn
+  - 05-the-hydrogen-atom
+  - 06-spin-and-pauli
+  - 07-the-variational-principle
+  - 08-helium
+  - 09-small-disturbances
+  - 10-the-hydrogen-molecule-ion
+  - 11-two-pictures-of-h2
+  - 12-huckel-theory
+  - 13-the-hartree-fock-method
+  - 14-what-is-missing
