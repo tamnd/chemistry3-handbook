@@ -4,18 +4,18 @@ formula: C10H16
 charge: 0
 smiles: "C1C2CC3CC1CC(C2)C3"
 layout:
-  by: rdkit 2026.09.3
+  by: "drawn by hand: a six-ring of alternating carbons, and one more carbon in the middle"
   xy:
-    - [-0.31, -0.237]
-    - [0.556, -0.737]
-    - [1.422, -0.237]
-    - [1.422, 0.763]
-    - [0.556, 1.263]
-    - [-0.31, 0.763]
-    - [-1.176, 0.263]
-    - [-1.176, -0.737]
-    - [-0.31, -1.237]
-    - [-0.676, 0.129]
+    - [-1.152, 0.665]
+    - [0.000, 1.330]
+    - [1.152, 0.665]
+    - [1.152, -0.665]
+    - [0.000, -1.330]
+    - [-1.152, -0.665]
+    - [-0.391, -0.653]
+    - [0.000, 0.000]
+    - [-0.370, 0.665]
+    - [0.761, -0.012]
 space:
   source: "calculated: the conformer of least energy of 20 by ETKDGv3 (seed 1) and MMFF94, rdkit 2026.09.3"
   xyz:

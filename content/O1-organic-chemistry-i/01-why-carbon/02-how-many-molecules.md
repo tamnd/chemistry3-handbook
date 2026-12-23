@@ -20,7 +20,7 @@ You know this kind of growth from the story of the grains on a chess board. Two,
 The number of alkanes with $n$ carbon atoms [@henze1931], counted again by our own program. Each line of the scale is a hundred times the one below. The right side has the mass of one milligram of each.
 :::
 
-The scale has equal steps for equal *factors*. On such a scale, a thing that multiplies by the same number at each step gives a straight line. Between 20 and 40 carbons the line is nearly straight. From two points you can read the factor, and @exr:car-read-growth lets you do it.
+The scale has equal steps for equal *factors*. On such a scale, a thing that multiplies by the same number at each step gives a straight line. Between 20 and 40 carbons the points lie nearly on a straight line. From two points you can read the factor, and @exr:car-read-growth lets you do it.
 
 ## The collection {#sec:car-collection}
 
@@ -36,15 +36,15 @@ $$ 366{,}319 \times 1\ \text{mg} = 366{,}319\ \text{mg} = 366\ \text{g}. $$
 $$ \frac{366\ \text{g}}{0.8\ \text{g/cm}^3} \approx 460\ \text{cm}^3. $$
 That is a jar of jam. A matchbox is too small, and a bucket is far too large.
 
-*Now thirty carbons.* The formula $\ce{C30H62}$ allows 4,111,846,763 ways. One milligram of each is $4.11 \times 10^9$ mg. That is 4112 tonnes. If a railway wagon carries 60 tonnes, you need 69 wagons.
+*Now thirty carbons.* The formula $\ce{C30H62}$ allows 4,111,846,763 ways. One milligram of each is $4.11 \times 10^9$ mg. A kilogram has a million milligrams, so this is 4112 kg, more than four tonnes. Now you need the wagon, though it is far from full.
 
-*And forty?* 62,481,801,147,341 ways, and 62 million tonnes. No train is long enough.
+*And forty?* 62,481,801,147,341 ways, and 62,000 tonnes. With 60 tonnes in each wagon, the train has 1042 wagons and is longer than 15 kilometres.
 :::
 
-So the bucket is wrong for both, and there is nothing wrong with you if you chose it. Ten more carbons on the paper take you from a jar to a long train. Our feeling for numbers is made for apples, and it does not work here.
+So the bucket is wrong for both, and there is nothing wrong with you if you chose it. Ten more carbons on the paper take you from a jar to a wagon, and ten more to a train that you would watch for a quarter of an hour. Our feeling for numbers is made for apples, and it does not work here.
 
 ::: figure fig:car-jar-train {fig=o1-01-matchbox-bucket-wagon width=1}
-One milligram of each form. With 10 carbon atoms it is a pinch, with 20 a jar, and with 30 a train of 69 wagons. The drawings are not to one scale.
+One milligram of each form. With 10 carbon atoms it is a pinch, with 20 a jar, with 30 a wagon that is not a tenth full, and with 40 a train of 1042 wagons. The drawings are not to one scale.
 :::
 
 ## One other atom {#sec:car-one-oxygen}
