@@ -43,3 +43,294 @@
     vi: phương pháp Hartree-Fock
   home: Q1/13-the-hartree-fock-method
   prerequisites: [pauli-principle, variational-principle]
+
+# New with the plan of Q1 (docs/plan/volumes/Q1.md, section 4.3)
+- id: schrodinger-equation
+  term:
+    en: Schrödinger equation
+    vi: phương trình Schrödinger
+  home: Q1/02-waves-in-boxes/01-from-a-string-to-an-equation
+  prerequisites: [wave-function]
+- id: normalization
+  term:
+    en: normalization
+    vi: sự chuẩn hoá
+  home: Q1/02-waves-in-boxes/02-the-flat-box
+  prerequisites: [wave-function]
+- id: particle-in-a-box
+  term:
+    en: particle in a box
+    vi: hạt trong hộp
+  home: Q1/02-waves-in-boxes/02-the-flat-box
+  prerequisites: [schrodinger-equation]
+- id: tunnelling
+  term:
+    en: tunnelling
+    vi: sự xuyên hầm
+  home: Q1/02-waves-in-boxes/05-through-the-wall
+  prerequisites: [schrodinger-equation]
+- id: degeneracy
+  term:
+    en: degeneracy
+    vi: sự suy biến
+  home: Q1/02-waves-in-boxes/06-rings-and-squares
+  prerequisites: [energy-level]
+- id: operator
+  term:
+    en: operator
+    vi: toán tử
+  forms:
+    en: [operators]
+  home: Q1/03-states-and-operators
+  prerequisites: [wave-function]
+- id: expectation-value
+  term:
+    en: expectation value
+    vi: giá trị kì vọng
+  forms:
+    en: [expectation values]
+  home: Q1/03-states-and-operators
+  prerequisites: [operator, normalization]
+- id: orthogonality
+  term:
+    en: orthogonality
+    vi: tính trực giao
+  home: Q1/03-states-and-operators
+  prerequisites: [normalization]
+- id: stationary-state
+  term:
+    en: stationary state
+    vi: trạng thái dừng
+  forms:
+    en: [stationary states]
+  home: Q1/03-states-and-operators
+  prerequisites: [schrodinger-equation]
+- id: commutator
+  term:
+    en: commutator
+    vi: giao hoán tử
+  forms:
+    en: [commutators]
+  home: Q1/03-states-and-operators
+  prerequisites: [operator]
+- id: uncertainty-principle
+  term:
+    en: uncertainty principle
+    vi: nguyên lí bất định
+  home: Q1/03-states-and-operators
+  prerequisites: [expectation-value]
+- id: harmonic-oscillator
+  term:
+    en: harmonic oscillator
+    vi: dao động tử điều hoà
+  forms:
+    en: [harmonic oscillators]
+  home: Q1/04-molecules-that-vibrate-and-turn
+  prerequisites: [schrodinger-equation]
+- id: anharmonicity
+  term:
+    en: anharmonicity
+    vi: tính phi điều hoà
+  home: Q1/04-molecules-that-vibrate-and-turn
+  prerequisites: [harmonic-oscillator]
+- id: rigid-rotor
+  term:
+    en: rigid rotor
+    vi: quay tử cứng
+  forms:
+    en: [rigid rotors]
+  home: Q1/04-molecules-that-vibrate-and-turn
+  prerequisites: [schrodinger-equation]
+- id: angular-momentum
+  term:
+    en: angular momentum
+    vi: moment động lượng
+  home: Q1/04-molecules-that-vibrate-and-turn
+  prerequisites: [rigid-rotor]
+- id: bohr-radius
+  term:
+    en: Bohr radius
+    vi: bán kính Bohr
+  home: Q1/05-the-hydrogen-atom
+  prerequisites: [orbital]
+- id: spherical-harmonic
+  term:
+    en: spherical harmonic
+    vi: hàm cầu điều hoà
+  forms:
+    en: [spherical harmonics]
+  home: Q1/05-the-hydrogen-atom
+  prerequisites: [angular-momentum]
+- id: radial-distribution
+  term:
+    en: radial distribution
+    vi: phân bố theo bán kính
+  forms:
+    en: [radial distributions]
+  home: Q1/05-the-hydrogen-atom
+  prerequisites: [electron-density]
+- id: atomic-units
+  term:
+    en: atomic units
+    vi: đơn vị nguyên tử
+  forms:
+    en: [atomic unit]
+  home: Q1/05-the-hydrogen-atom
+  prerequisites: [bohr-radius]
+- id: reduced-mass
+  term:
+    en: reduced mass
+    vi: khối lượng rút gọn
+  forms:
+    en: [reduced masses]
+  home: Q1/05-the-hydrogen-atom
+- id: antisymmetry
+  term:
+    en: antisymmetry
+    vi: tính phản đối xứng
+  home: Q1/06-spin-and-pauli
+  prerequisites: [wave-function, electron-spin]
+- id: slater-determinant
+  term:
+    en: Slater determinant
+    vi: định thức Slater
+  forms:
+    en: [Slater determinants]
+  home: Q1/06-spin-and-pauli
+  prerequisites: [antisymmetry]
+- id: exchange-energy
+  term:
+    en: exchange energy
+    vi: năng lượng trao đổi
+  forms:
+    en: [exchange energies]
+  home: Q1/06-spin-and-pauli
+  prerequisites: [antisymmetry]
+- id: singlet-and-triplet
+  term:
+    en: singlet and triplet
+    vi: singlet và triplet
+  forms:
+    en: [singlet, triplet]
+  home: Q1/06-spin-and-pauli
+  prerequisites: [electron-spin]
+- id: trial-function
+  term:
+    en: trial function
+    vi: hàm thử
+  forms:
+    en: [trial functions]
+  home: Q1/07-the-variational-principle
+  prerequisites: [wave-function]
+- id: overlap-integral
+  term:
+    en: overlap integral
+    vi: tích phân xen phủ
+  forms:
+    en: [overlap integrals]
+  home: Q1/07-the-variational-principle
+  prerequisites: [orthogonality]
+- id: linear-variation
+  term:
+    en: linear variation
+    vi: phép biến phân tuyến tính
+  home: Q1/07-the-variational-principle
+  prerequisites: [variational-principle, eigenvalue]
+- id: polarizability
+  term:
+    en: polarizability
+    vi: độ phân cực hoá
+  forms:
+    en: [polarizabilities]
+  home: Q1/09-small-disturbances
+  prerequisites: [perturbation-theory]
+- id: born-oppenheimer-approximation
+  term:
+    en: Born-Oppenheimer approximation
+    vi: gần đúng Born-Oppenheimer
+  home: Q1/10-the-hydrogen-molecule-ion
+  prerequisites: [schrodinger-equation]
+- id: potential-energy-curve
+  term:
+    en: potential energy curve
+    vi: đường cong thế năng
+  forms:
+    en: [potential energy curves]
+  home: Q1/10-the-hydrogen-molecule-ion
+  prerequisites: [born-oppenheimer-approximation]
+- id: virial-theorem
+  term:
+    en: virial theorem
+    vi: định lí virial
+  home: Q1/10-the-hydrogen-molecule-ion
+  prerequisites: [expectation-value]
+- id: valence-bond-theory
+  term:
+    en: valence bond theory
+    vi: thuyết liên kết hoá trị
+  home: Q1/11-two-pictures-of-h2
+  prerequisites: [antisymmetry]
+- id: configuration-interaction
+  term:
+    en: configuration interaction
+    vi: tương tác cấu hình
+  home: Q1/11-two-pictures-of-h2
+  prerequisites: [molecular-orbital, linear-variation]
+- id: resonance-integral
+  term:
+    en: resonance integral
+    vi: tích phân cộng hưởng
+  forms:
+    en: [resonance integrals]
+  home: Q1/12-huckel-theory
+  prerequisites: [huckel-method]
+- id: alternant-hydrocarbon
+  term:
+    en: alternant hydrocarbon
+    vi: hydrocarbon luân phiên
+  forms:
+    en: [alternant hydrocarbons]
+  home: Q1/12-huckel-theory
+  prerequisites: [huckel-method]
+- id: self-consistent-field
+  term:
+    en: self-consistent field
+    vi: trường tự hợp
+  home: Q1/13-the-hartree-fock-method
+  prerequisites: [hartree-fock-method]
+- id: basis-set
+  term:
+    en: basis set
+    vi: bộ hàm cơ sở
+  forms:
+    en: [basis sets]
+  home: Q1/13-the-hartree-fock-method
+  prerequisites: [linear-variation]
+- id: density-matrix
+  term:
+    en: density matrix
+    vi: ma trận mật độ
+  forms:
+    en: [density matrices]
+  home: Q1/13-the-hartree-fock-method
+  prerequisites: [self-consistent-field]
+- id: koopmans-theorem
+  term:
+    en: Koopmans' theorem
+    vi: định lí Koopmans
+  home: Q1/13-the-hartree-fock-method
+  prerequisites: [hartree-fock-method, ionization-energy]
+- id: correlation-energy
+  term:
+    en: correlation energy
+    vi: năng lượng tương quan
+  forms:
+    en: [correlation energies]
+  home: Q1/14-what-is-missing
+  prerequisites: [hartree-fock-method]
+- id: static-correlation
+  term:
+    en: static correlation
+    vi: tương quan tĩnh
+  home: Q1/14-what-is-missing
+  prerequisites: [correlation-energy, configuration-interaction]

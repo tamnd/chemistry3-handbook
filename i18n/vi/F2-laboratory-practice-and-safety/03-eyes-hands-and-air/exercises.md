@@ -71,7 +71,7 @@ Cho @exr:eha-room-plan. Đường đứt nét là lối mà mọi người đi s
 :::
 
 ::: exercise exr:eha-both-eyes {level=2 kind=data}
-Hãy nhìn lại @fig:eha-forty-nine. Sau thanh 8 ngày là 49 con mắt, và chúng thuộc về 36 người. Sau thanh 29 ngày là 29 con mắt của 17 người. Trong mỗi nhóm, có bao nhiêu người bị kiềm vào cả hai mắt? Hãy so sánh hai phần ấy. Điều đó cho bạn biết gì về những lần bị bắn vào mắt ở hai nhóm? Câu "nước làm cho mắt lành nhanh gấp ba" đã được chứng minh chưa?
+Hãy nhìn lại @fig:eha-forty-nine. Thanh 8 ngày là của 49 con mắt, và chúng thuộc về 36 người. Thanh 29 ngày là của 29 con mắt của 17 người. Trong mỗi nhóm, có bao nhiêu người bị kiềm vào cả hai mắt? Hãy so sánh hai phần ấy. Điều đó cho bạn biết gì về những lần bị bắn vào mắt ở hai nhóm? Câu "nước làm cho mắt lành nhanh gấp ba" đã được chứng minh chưa?
 :::
 
 ::: exercise exr:eha-the-pen {level=2 kind=context}

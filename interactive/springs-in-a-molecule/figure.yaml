@@ -1,0 +1,39 @@
+# P4, chapter 9. A molecule of N2O5 with its bonds as springs, to turn. The places come from round lengths: 1.5 angstroms for the bridge, 1.2 for the other bonds, 112 degrees at
+# the bridge, and each end turned by 30 degrees. The still picture is figs/P4/p4-09-springs-in-a-molecule.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the red bond, degrees", vi: "Góc giữa hướng nhìn và liên kết màu đỏ, độ"}
+    digits: 0
+say:
+  side:
+    en: "You see the red bond from the side. The energy can be in any of the springs. The molecule opens only when enough of it is in the red one."
+    vi: "Bạn nhìn liên kết màu đỏ từ bên cạnh. Năng lượng có thể ở bất kỳ lò xo nào. Phân tử chỉ mở ra khi đủ năng lượng nằm ở lò xo màu đỏ."
+  along:
+    en: "You look along the red bond. The two parts of the molecule stand one behind the other. When it opens, they fly along your line of view."
+    vi: "Bạn nhìn dọc theo liên kết màu đỏ. Hai phần của phân tử đứng trước sau nhau. Khi nó mở ra, chúng bay dọc theo hướng nhìn của bạn."
+  other:
+    en: "Count the springs: six bonds are drawn. The angles bend too, so the molecule has more ways to swing than bonds."
+    vi: "Hãy đếm lò xo: hình vẽ có sáu liên kết. Các góc cũng gập được, nên phân tử có nhiều kiểu dao động hơn số liên kết."
+checks:
+  - in: {turn: 25, tilt: 10}
+    out: {angle: 63.7588125822, say: other}
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 90, tilt: 35}
+    out: {angle: 1.00280461979, say: along}
+  - in: {turn: 45, tilt: 20}
+    out: {angle: 42.0873059956, say: other}

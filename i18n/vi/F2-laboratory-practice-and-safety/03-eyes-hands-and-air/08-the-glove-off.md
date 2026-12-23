@@ -70,7 +70,7 @@ Cái bàn ở lần thử thứ nhất, nhìn từ trên xuống. Người giúp
 4. **Chỉ ở lần thử thứ nhất:** ấn lòng bàn tay lên năm tờ giấy, hết tờ này đến tờ khác. Gọi tên chúng là cửa, điện thoại, bút, vòi nước và sách.
 5. Cởi găng bên trên bát, theo năm bước của @fig:eha-glove-off. Cứ từ từ. Người giúp có thể đọc to các bước, nhưng không được giúp tay.
 6. Giơ hai tay bên trên một tờ giấy sạch, và đừng chạm vào mặt. Người giúp đếm các vết trên da bạn, ở cả hai mặt và ở cổ tay. Một vệt quệt tính là một vết. Vết nằm trong vòng khoanh thì không tính.
-7. Vẽ đường viền hai bàn tay lên tờ giấy, và đánh dấu những chỗ có vết.
+7. Vẽ viền hai bàn tay lên tờ giấy, và đánh dấu những chỗ có vết.
 8. Bỏ găng vào thùng rác, rửa tay bằng xà phòng và lau thật khô.
 
 Làm như thế năm lần, lần nào cũng dùng găng mới. Cuối cùng, người giúp cởi đôi găng cuối cùng cũng theo năm bước ấy. Đó là lần thử thứ sáu, và bạn là người đếm. Nếu người giúp có vết đứt hay chỗ phát ban trên tay thì bỏ lần thứ sáu.

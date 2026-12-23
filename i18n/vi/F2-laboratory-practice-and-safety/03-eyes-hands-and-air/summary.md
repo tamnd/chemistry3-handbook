@@ -12,7 +12,7 @@ Giọt chất lỏng ở trang đầu không để lại lỗ nào và không g�
 Mắt, tay và không khí. Thanh màu xám nằm trên tất cả, vì thứ gì không có mặt thì không cần phải chặn.
 :::
 
-- *Hãy hỏi nó đến từ đâu.* Kính bảo hộ gọng chặn những thứ bay thẳng, còn kính bảo hộ kín chặn chất lỏng từ mọi phía. Tấm che mặt đeo bên ngoài kính bảo hộ kín, và không bao giờ thay cho kính. Kính đeo vào từ ở cửa (@sec:eha-three-glasses).
+- *Hãy hỏi nó đến từ đâu.* Kính bảo hộ gọng chặn những thứ bay thẳng, còn kính bảo hộ kín chặn chất lỏng từ mọi phía. Tấm che mặt đeo bên ngoài kính bảo hộ kín, và không bao giờ thay cho kính. Đeo kính ngay từ cửa (@sec:eha-three-glasses).
 - *Găng là một sự trì hoãn.* Phân tử đi xuyên qua một lớp màng không có lỗ. Đi mất bao lâu là chuyện của một cặp, một loại găng và một chất, và thời gian ấy nằm trong bảng của hãng làm găng (@def:eha-breakthrough-time).
 - *Độ dày có tác dụng theo bình phương, còn cử động lấy lại một phần.* Màng dày gấp đôi giữ được lâu gấp bốn, nếu chất lỏng không làm hỏng màng. Bàn tay làm việc mất đi một phần tư hay một phần ba thời gian (@ex:eha-twice-as-thick, @ex:eha-moving-hand).
 - *Dính một giọt thì cởi ra ngay.* Găng chạm găng, da chạm da, rồi rửa tay. Cánh cửa, điện thoại và cây bút thì chạm bằng tay không đeo găng (@sec:eha-off).
