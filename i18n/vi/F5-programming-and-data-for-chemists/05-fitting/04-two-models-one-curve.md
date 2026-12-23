@@ -10,7 +10,7 @@ Sau một chớp sáng, mẫu chất phát sáng, rồi ánh sáng ấy tắt d�
 
 ## Hai phân rã trông như một {#sec:cur-two-that-look-like-one}
 
-Chúng ta thử được, vì chúng ta tự tạo ra được ánh sáng ấy. Lấy một nửa ánh sáng từ các phân tử có $k = 1$ và một nửa từ các phân tử có $k = 2$, đều tính theo mỗi nanô giây. Tín hiệu là $\tfrac12\mathrm{e}^{-t} + \tfrac12\mathrm{e}^{-2t}$, với 41 số đo từ 0 đến 4 nano giây và không có sai số. Không thể có trường hợp nào tốt hơn. Chẳng thiết bị thật nào tốt đến vậy.
+Chúng ta thử được, vì chúng ta tự tạo ra được ánh sáng ấy. Lấy một nửa ánh sáng từ các phân tử có $k = 1$ và một nửa từ các phân tử có $k = 2$, đều tính theo mỗi nanô giây. Tín hiệu là $\tfrac12\mathrm{e}^{-t} + \tfrac12\mathrm{e}^{-2t}$, với 41 số đo từ 0 đến 4 nanô giây và không có sai số. Không thể có trường hợp nào tốt hơn. Chẳng thiết bị thật nào tốt đến vậy.
 
 ::: example ex:cur-two-decays (Một phân rã thay cho hai)
 Chúng ta khớp một phân rã duy nhất với độ cao tự do. Chương trình `05-models` in ra độ cao (`height`), $k$, $r^2$ và độ lệch lớn nhất (`largest miss`):
