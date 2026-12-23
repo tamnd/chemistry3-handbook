@@ -18,31 +18,31 @@ A reading path is an ordered list of volumes for one kind of reader. The reader 
 | --- | --- | --- | --- | --- | --- |
 | 0 | School chemistry, from the kitchen to the last school year | S20, S22, S23 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23 | 23 | 6,105 |
 | 1 | Olympiad student | S25 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, S24, S25 | 25 | 6,905 |
-| 2 | Curious adult with school chemistry | E1, F4, F6, P2 | F4, P1, P2, E1, F6 | 5 | 2,331 |
-| 3 | Chemistry degree: the undergraduate core | P5, P6, P7, Q2, A3, I3, O4, B2, F2 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, B1, F7, P7, Q1, P5, P6, A3, I2, O3, B2, Q2, I3, O4 | 27 | 13,042 |
-| 4 | Physical chemist | P11, P13, P14, P16, P17, P18, P22, P23, P24 | F1, F3, P1, P2, F5, P3, P4, F7, P7, Q1, P5, P6, P8, Q2, P11, P13, P14, P16, P17, P18, Q3, Q5, P22, P23, P24 | 25 | 11,526 |
-| 5 | Theoretical and computational chemist | Q9, Q10, Q12, Q13, Q14, Q15, Q16, Q11, Q7 | F1, F3, F4, P1, P2, O1, F5, P3, P4, B1, F7, Q1, P6, Q2, F10, Q3, Q4, Q5, Q6, Q7, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16 | 28 | 12,936 |
-| 6 | Analytical chemist | A12, A13, A15, A16, A17, A11, F8 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, B1, F7, P7, Q1, P5, A3, B2, B3, F8, A4, A5, A7, A9, A10, A11, A12, A13, A15, A16, A17 | 32 | 14,742 |
-| 7 | Crystallographer and structural chemist | A14, A18, M15 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, A2, I1, O2, B1, F7, P7, A3, I2, M1, P8, M2, M3, A6, A8, M10, A14, A18, M15 | 28 | 13,402 |
-| 8 | NMR and EPR spectroscopist | P26, I14 | F1, F4, P1, P2, O1, A2, I1, F7, Q1, P5, I2, P15, I6, I8, I9, P26, I14 | 17 | 7,704 |
-| 9 | Inorganic and organometallic chemist | I10, I11, I13, I14 | F1, F4, P1, P2, O1, P4, A2, I1, O2, B1, F7, Q1, P5, I2, P9, I3, P15, I4, I5, I6, I7, I8, I9, I10, I11, I13, I14 | 27 | 12,378 |
-| 10 | Nuclear and f-element chemist | I12, T16, T31, B24, P19 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, I1, O2, B1, T1, F7, Q1, P5, I2, O3, B2, T4, P9, P10, B5, P19, I8, B11, T16, I12, B24, T31 | 31 | 14,482 |
-| 11 | Synthetic organic chemist | O15, O16, O17, O18, O19, O7, O13 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, B1, F7, P7, Q1, P5, I2, O3, B2, P9, I3, O4, O5, O6, O7, O8, O9, O10, O13, O14, O15, O16, O17, O18, O19 | 34 | 15,588 |
-| 12 | Supramolecular and systems chemist | O20, X4, M21 | F1, F4, P1, P2, O1, P3, P4, O2, F7, P7, Q1, P5, P6, O3, M1, P8, P9, P17, O12, M6, O20, M21, X4 | 23 | 10,568 |
-| 13 | Medicinal chemist | B16, B22, B25, B26, B12, X3 | F1, F3, F4, P1, P2, O1, F5, P3, P4, A2, O2, B1, P7, Q1, O3, B2, B3, P8, O4, B4, B5, F9, F10, B9, B11, B12, B13, B14, B16, B22, B25, B26, X3 | 33 | 15,456 |
-| 14 | Chemical biologist | B19, B20, B17, B23, B6 | F1, F3, F4, P1, P2, O1, F5, P3, P4, O2, B1, P7, Q1, O3, B2, B3, P8, B4, B5, F10, B6, B7, B8, B9, B12, B17, B19, B20, B23 | 29 | 13,676 |
-| 15 | Biotechnologist | B18, B21, T13 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, B1, T1, F7, I2, O3, B2, B3, T2, I3, O4, T6, O6, O8, O9, B6, B14, T13, B18, B21 | 29 | 13,448 |
-| 16 | Polymer chemist | M18, M19, T11, T24 | F1, F4, P1, P2, O1, P3, P4, I1, O2, B1, E2, T1, F7, P7, Q1, P6, I2, O3, B3, M1, T2, T4, P8, B4, M2, M3, T5, B9, M4, M6, M12, T7, T11, T17, M18, M19, T24 | 37 | 16,828 |
-| 17 | Materials chemist | M14, M15, M16, M17, M20, M22, M23 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, F7, P7, Q1, P5, P6, A3, I2, O3, M1, P8, P9, P10, Q2, M2, M3, P13, P18, P19, Q3, Q4, A6, O7, M5, M8, M9, M10, M11, M14, M15, M16, M17, M20, M22, M23 | 48 | 21,902 |
-| 18 | Battery and electrochemistry specialist | M13, P25, P20, T19, T26 | F1, F3, F4, P1, P2, O1, F5, P3, P4, I1, O2, T1, F7, P7, Q1, P5, P6, I2, O3, M1, T4, P8, Q2, M2, M3, T5, P12, P13, Q3, Q5, Q6, I8, T7, T10, T15, P20, P25, M13, T19, T26 | 40 | 18,376 |
-| 19 | Catalysis scientist | T19, T25, T20, T21, T22 | F1, F3, F4, P1, P2, O1, F5, P3, P4, I1, O2, T1, F7, P7, Q1, P5, P6, I2, O3, M1, T2, T4, P8, P9, Q2, M2, M3, T5, T6, P12, Q3, Q4, T7, T8, T15, T19, T20, T21, T22, T25 | 40 | 18,436 |
-| 20 | Chemical engineer | T8, T9, T10, T17, T23, X7 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, E2, T1, F7, P7, I2, O3, M1, T2, T4, P8, O4, M2, M3, T5, T6, T7, T8, T9, T10, T15, T17, T18, T20, T21, T23, T30, X7 | 37 | 16,748 |
-| 21 | Environmental and climate chemist | E13, E14, E15, E16 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, A2, I1, O2, E2, O3, M1, P10, O4, E4, O13, E5, E6, E8, E10, E13, E14, E15, E16 | 28 | 13,202 |
-| 22 | Geochemist and space chemist | E17, E18, E8, X1 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, I1, O2, B1, E2, F7, Q1, P5, P6, B3, P10, B4, E4, P17, B8, E6, E8, E9, E10, E17, E18, X1 | 31 | 14,582 |
-| 23 | Food, scent and formulation chemist | E19, E20, T29, T28 | F1, F3, F4, P1, P2, O1, F5, P3, P4, A2, I1, O2, B1, E2, T1, P7, Q1, O3, B2, B3, M1, E3, T2, T4, P8, O4, E4, T6, F10, B7, B15, E7, E11, T12, T13, T14, E19, E20, T28, T29 | 40 | 18,216 |
-| 24 | Data and automation chemist | F9, X2, X3, X8 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, O2, T1, Q1, A3, O3, T2, O4, T6, F8, F9, F10, F13, T18, X2, X3, X8 | 28 | 13,192 |
-| 25 | Conservation and forensic scientist | E12, A10 | F1, F2, F3, F4, P1, P2, O1, P3, A1, A2, I1, A3, A4, A5, A10, E12 | 16 | 7,778 |
-| 26 | Chemistry teacher and education researcher | S20, S22, S23, F16 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, F1, F2, F3, F4, P1, P2, O1, F5, A1, A2, A3, F13, F14, F16 | 37 | 12,693 |
+| 2 | Curious adult with school chemistry | E1, F4, F6, P2 | F4, P1, P2, E1, F6 | 5 | 3,072 |
+| 3 | Chemistry degree: the undergraduate core | P5, P6, P7, Q2, A3, I3, O4, B2, F2 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, B1, F7, P7, Q1, P5, P6, A3, I2, O3, B2, Q2, I3, O4 | 27 | 13,783 |
+| 4 | Physical chemist | P11, P13, P14, P16, P17, P18, P22, P23, P24 | F1, F3, P1, P2, F5, P3, P4, F7, P7, Q1, P5, P6, P8, Q2, P11, P13, P14, P16, P17, P18, Q3, Q5, P22, P23, P24 | 25 | 12,267 |
+| 5 | Theoretical and computational chemist | Q9, Q10, Q12, Q13, Q14, Q15, Q16, Q11, Q7 | F1, F3, F4, P1, P2, O1, F5, P3, P4, B1, F7, Q1, P6, Q2, F10, Q3, Q4, Q5, Q6, Q7, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16 | 28 | 13,677 |
+| 6 | Analytical chemist | A12, A13, A15, A16, A17, A11, F8 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, B1, F7, P7, Q1, P5, A3, B2, B3, F8, A4, A5, A7, A9, A10, A11, A12, A13, A15, A16, A17 | 32 | 15,483 |
+| 7 | Crystallographer and structural chemist | A14, A18, M15 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, A2, I1, O2, B1, F7, P7, A3, I2, M1, P8, M2, M3, A6, A8, M10, A14, A18, M15 | 28 | 14,143 |
+| 8 | NMR and EPR spectroscopist | P26, I14 | F1, F4, P1, P2, O1, A2, I1, F7, Q1, P5, I2, P15, I6, I8, I9, P26, I14 | 17 | 8,445 |
+| 9 | Inorganic and organometallic chemist | I10, I11, I13, I14 | F1, F4, P1, P2, O1, P4, A2, I1, O2, B1, F7, Q1, P5, I2, P9, I3, P15, I4, I5, I6, I7, I8, I9, I10, I11, I13, I14 | 27 | 13,119 |
+| 10 | Nuclear and f-element chemist | I12, T16, T31, B24, P19 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, I1, O2, B1, T1, F7, Q1, P5, I2, O3, B2, T4, P9, P10, B5, P19, I8, B11, T16, I12, B24, T31 | 31 | 15,223 |
+| 11 | Synthetic organic chemist | O15, O16, O17, O18, O19, O7, O13 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, B1, F7, P7, Q1, P5, I2, O3, B2, P9, I3, O4, O5, O6, O7, O8, O9, O10, O13, O14, O15, O16, O17, O18, O19 | 34 | 16,329 |
+| 12 | Supramolecular and systems chemist | O20, X4, M21 | F1, F4, P1, P2, O1, P3, P4, O2, F7, P7, Q1, P5, P6, O3, M1, P8, P9, P17, O12, M6, O20, M21, X4 | 23 | 11,309 |
+| 13 | Medicinal chemist | B16, B22, B25, B26, B12, X3 | F1, F3, F4, P1, P2, O1, F5, P3, P4, A2, O2, B1, P7, Q1, O3, B2, B3, P8, O4, B4, B5, F9, F10, B9, B11, B12, B13, B14, B16, B22, B25, B26, X3 | 33 | 16,197 |
+| 14 | Chemical biologist | B19, B20, B17, B23, B6 | F1, F3, F4, P1, P2, O1, F5, P3, P4, O2, B1, P7, Q1, O3, B2, B3, P8, B4, B5, F10, B6, B7, B8, B9, B12, B17, B19, B20, B23 | 29 | 14,417 |
+| 15 | Biotechnologist | B18, B21, T13 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, B1, T1, F7, I2, O3, B2, B3, T2, I3, O4, T6, O6, O8, O9, B6, B14, T13, B18, B21 | 29 | 14,189 |
+| 16 | Polymer chemist | M18, M19, T11, T24 | F1, F4, P1, P2, O1, P3, P4, I1, O2, B1, E2, T1, F7, P7, Q1, P6, I2, O3, B3, M1, T2, T4, P8, B4, M2, M3, T5, B9, M4, M6, M12, T7, T11, T17, M18, M19, T24 | 37 | 17,569 |
+| 17 | Materials chemist | M14, M15, M16, M17, M20, M22, M23 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, I1, O2, F7, P7, Q1, P5, P6, A3, I2, O3, M1, P8, P9, P10, Q2, M2, M3, P13, P18, P19, Q3, Q4, A6, O7, M5, M8, M9, M10, M11, M14, M15, M16, M17, M20, M22, M23 | 48 | 22,643 |
+| 18 | Battery and electrochemistry specialist | M13, P25, P20, T19, T26 | F1, F3, F4, P1, P2, O1, F5, P3, P4, I1, O2, T1, F7, P7, Q1, P5, P6, I2, O3, M1, T4, P8, Q2, M2, M3, T5, P12, P13, Q3, Q5, Q6, I8, T7, T10, T15, P20, P25, M13, T19, T26 | 40 | 19,117 |
+| 19 | Catalysis scientist | T19, T25, T20, T21, T22 | F1, F3, F4, P1, P2, O1, F5, P3, P4, I1, O2, T1, F7, P7, Q1, P5, P6, I2, O3, M1, T2, T4, P8, P9, Q2, M2, M3, T5, T6, P12, Q3, Q4, T7, T8, T15, T19, T20, T21, T22, T25 | 40 | 19,177 |
+| 20 | Chemical engineer | T8, T9, T10, T17, T23, X7 | F1, F4, P1, P2, O1, P3, P4, A2, I1, O2, E2, T1, F7, P7, I2, O3, M1, T2, T4, P8, O4, M2, M3, T5, T6, T7, T8, T9, T10, T15, T17, T18, T20, T21, T23, T30, X7 | 37 | 17,489 |
+| 21 | Environmental and climate chemist | E13, E14, E15, E16 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, A2, I1, O2, E2, O3, M1, P10, O4, E4, O13, E5, E6, E8, E10, E13, E14, E15, E16 | 28 | 13,943 |
+| 22 | Geochemist and space chemist | E17, E18, E8, X1 | F1, F2, F3, F4, P1, P2, O1, P3, P4, A1, I1, O2, B1, E2, F7, Q1, P5, P6, B3, P10, B4, E4, P17, B8, E6, E8, E9, E10, E17, E18, X1 | 31 | 15,323 |
+| 23 | Food, scent and formulation chemist | E19, E20, T29, T28 | F1, F3, F4, P1, P2, O1, F5, P3, P4, A2, I1, O2, B1, E2, T1, P7, Q1, O3, B2, B3, M1, E3, T2, T4, P8, O4, E4, T6, F10, B7, B15, E7, E11, T12, T13, T14, E19, E20, T28, T29 | 40 | 18,957 |
+| 24 | Data and automation chemist | F9, X2, X3, X8 | F1, F2, F3, F4, P1, P2, O1, F5, P3, P4, A1, A2, O2, T1, Q1, A3, O3, T2, O4, T6, F8, F9, F10, F13, T18, X2, X3, X8 | 28 | 13,933 |
+| 25 | Conservation and forensic scientist | E12, A10 | F1, F2, F3, F4, P1, P2, O1, P3, A1, A2, I1, A3, A4, A5, A10, E12 | 16 | 8,519 |
+| 26 | Chemistry teacher and education researcher | S20, S22, S23, F16 | S1, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18, S19, S20, S21, S22, S23, F1, F2, F3, F4, P1, P2, O1, F5, A1, A2, A3, F13, F14, F16 | 37 | 13,434 |
 <!-- /gen -->
 
 ## Notes on the paths
