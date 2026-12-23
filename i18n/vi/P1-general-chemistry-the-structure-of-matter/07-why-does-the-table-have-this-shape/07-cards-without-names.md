@@ -22,7 +22,7 @@ Hãy dành ra một tiếng rưỡi. Bạn cần năm tờ giấy, một cây b�
 
 - **Kéo:** ngồi xuống khi cắt, và giữ mũi kéo tránh xa bạn và người khác. Cất kéo đi trước khi ra làm trên sàn.
 - **Mắt:** cắt giấy thì không cần kính bảo hộ. Kính dành cho mọi bài thực hành có thứ có thể bắn ra hoặc vỡ.
-- **Bỏ đi:** giấy vụn cho vào giấy bỏ. Các tấm thẻ cũng vậy, khi bạn không dùng nữa.
+- **Vứt bỏ:** cho giấy vụn vào thùng giấy cũ. Các tấm thẻ cũng vậy, khi bạn không dùng nữa.
 - **Nếu có chuyện không ổn:** ấn một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hãy gọi người lớn, hoặc gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
 
 :::
