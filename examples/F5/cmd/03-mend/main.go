@@ -49,7 +49,7 @@ func stop(err error) {
 }
 
 // region point
-// mendTime takes the second point out of a time such as 1.091.667, and says if it did so.
+// mendTime takes the second point out of a time such as 1.091.667. It says if it did so.
 func mendTime(field string) (string, bool) {
 	if strings.Count(field, ".") != 2 {
 		return field, false
@@ -115,7 +115,8 @@ func checkSteps(names string, rows []string) (string, error) {
 	for i := 1; i < len(minutes); i++ {
 		step := 60 * (minutes[i] - minutes[i-1])
 		if step < 0.4999 || step > 0.5001 {
-			return "", fmt.Errorf("row %d: the step is %.4f s, and 0.5 s was expected", i+1, step)
+			return "", fmt.Errorf("row %d: the step is %.4f s, and 0.5 s was expected",
+				i+1, step)
 		}
 	}
 	return fmt.Sprintf("# checked: %d rows, and each step is 0.5 s", len(minutes)), nil

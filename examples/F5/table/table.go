@@ -13,9 +13,9 @@ import (
 // region table
 // Table is a table in memory: what stood above it, the names, and the numbers.
 type Table struct {
-	Head    []string             // the lines before the names, as they stand in the file
-	Names   []string             // the names of the columns, from left to right
-	Columns map[string][]float64 // the numbers of each column, from the first row to the last
+	Head    []string             // the lines before the names, as they are
+	Names   []string             // the names of the columns, from the left
+	Columns map[string][]float64 // the numbers of each column, from the top
 }
 
 // Column gives the numbers of the column with this name.
@@ -51,7 +51,8 @@ func Read(r io.Reader) (Table, error) {
 			t.Names = cut(line, between)
 			err = t.checkNames(n)
 		case strings.TrimSpace(line) == "":
-			err = fmt.Errorf("line %d: this line is empty, and %d fields were expected", n, len(t.Names))
+			err = fmt.Errorf("line %d: this line is empty, and %d fields were expected",
+				n, len(t.Names))
 		default:
 			err = t.addRow(n, cut(line, between), between)
 		}

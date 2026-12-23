@@ -16,7 +16,7 @@ type Piece struct {
 const longest = 9
 
 // region first
-// first says what the first sign of a piece means: its kind, its sign, and its first digit.
+// first says what the first sign of a piece means: its kind, its sign and its first digit.
 func first(r byte) (string, int, int) {
 	switch {
 	case r == '@':
@@ -91,8 +91,7 @@ func Unpack(line string) ([]int, error) {
 	if err != nil {
 		return nil, err
 	}
-	values := []int{}
-	y, step := 0, 0
+	values, y, step := []int{}, 0, 0
 	for _, p := range pieces {
 		times := 1
 		switch p.Kind {

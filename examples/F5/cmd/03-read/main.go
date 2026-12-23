@@ -29,7 +29,8 @@ func main() {
 	fmt.Println("lines above the names:", len(t.Head))
 	for _, name := range t.Names {
 		mean, gaps := table.Mean(t.Columns[name])
-		fmt.Printf("%s: %d rows, %d gaps, mean %.4f\n", name, len(t.Columns[name]), gaps, mean)
+		fmt.Printf("%s: %d rows, %d gaps, mean %.4f\n",
+			name, len(t.Columns[name]), gaps, mean)
 	}
 	// endregion
 }
