@@ -57,7 +57,7 @@ A tertiary cation in a mixture of water and trifluoroethanol lives for about 1 t
 
 One to seven picoseconds are nothing for a hand, and something for a molecule. In 1 ps a C−H bond swings about ninety times. The bromide ion may drift away in this time, or it may still stand near the side that it left. That will matter in Chapter 8.
 
-Depth is not a property of the cation by itself. It depends on who stands around it. In water there are free pairs of electrons on all sides, and one of them takes the cation at once. Beside partners that hold their electrons back, the valley of the same cation becomes a deep one. @fig:hil-a-cation-in-a-crystal shows it there.
+Depth is not a property of the cation by itself. It depends on who stands around it. In water there are lone pairs on all sides, and one of them takes the cation at once. Beside partners that hold their electrons back, the valley of the same cation becomes a deep one. @fig:hil-a-cation-in-a-crystal shows it there.
 
 ::: figure fig:hil-a-cation-in-a-crystal {fig=o1-07-a-cation-in-a-crystal width=1}
 The ion that lives for picoseconds in water stands in a crystal. The three distances in 10⁻¹⁰ m and the three angles are measured [@kato2004]. The large ion beside it is drawn as a ball.
