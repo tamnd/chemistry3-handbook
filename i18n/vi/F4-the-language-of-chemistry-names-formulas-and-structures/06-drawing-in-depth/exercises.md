@@ -54,7 +54,7 @@ Chiếc thang của một loại đường như glucose có bốn bậc, mỗi b
 :::
 
 ::: exercise exr:dep-moves {level=1 kind=data}
-Chữ thập trong khung của @fig:dep-problem-moves là một dạng của 2-hydroxypropanoic acid, tức lactic acid. Trong mỗi hình từ A đến F, người ta đã làm gì với nó? Trong sáu hình, hình nào vẫn là chất ấy?
+Chữ thập trong khung của @fig:dep-problem-moves là một dạng của 2-hydroxypropanoic acid, tức lactic acid. Trong mỗi hình từ A đến F, người ta đã làm gì với nó? Trong sáu hình, những hình nào vẫn là chất ấy?
 :::
 
 ::: figure fig:dep-problem-moves {fig=f4-06-problem-fischer-moves width=1}
@@ -94,7 +94,7 @@ Dùng cho @exr:dep-three-on-chair. Một vòng có $\ce{OH}$, $\ce{CH3}$ và Cl,
 ::: exercise exr:dep-mannose {level=2 kind=data views=true}
 Chiếc thang của D-mannose là trái, trái, phải, phải.
 
-1. Hãy cho các chữ lên hay xuống ở vòng của β-D-mannose, từ carbon 1 đến carbon 5, và đặt các nhóm lên chiếc ghế của @ex:dep-glucose-ring. Có bao nhiêu nhóm đứng thẳng? Trong α-D-mannose thì bao nhiêu nhóm đứng thẳng?
+1. Hãy viết các chữ lên hay xuống cho vòng của β-D-mannose, từ carbon 1 đến carbon 5, và đặt các nhóm lên chiếc ghế của @ex:dep-glucose-ring. Có bao nhiêu nhóm đứng thẳng? Trong α-D-mannose thì bao nhiêu nhóm đứng thẳng?
 2. Bây giờ đi chiều ngược lại. Một vòng Haworth của một đường D có các nhóm đều lên ở carbon 1, 2, 3 và 4. Hãy viết chiếc thang của nó. Nó khác D-glucose ở những bậc nào?
 :::
 

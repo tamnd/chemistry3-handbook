@@ -1,0 +1,3 @@
+- Added: Chapter 11 of volume P2 in Vietnamese, "Ai lấy được electron?", with its 46 figures, its home lab, its problems and its solutions.
+- Added: terms for cells, half-reactions and electrodes in the Vietnamese glossary.
+- Changed: decimals in two displayed equations of Chapter 11 of volume P2 are written so that each language prints its own decimal sign.

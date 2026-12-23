@@ -12,7 +12,7 @@ Three numbers are enough. The vapour is nearly ideal, so $p_\mathrm{A} = y_\math
 
 ## Eleven rows {#sec:mix-eleven-rows}
 
-Here is the table for chloroform and acetone at 35.17 °C. In the last two sections chloroform was B. From here on it is A. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows, and @fig:mix-table-of-1900 has the rest as bars. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. Each column is a mean of its own, so in two rows the parts miss the total by 0.1. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
+Here is the table for chloroform and acetone at 35.17 °C. In the last two sections chloroform was B. From here on it is A. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows, and @fig:mix-table-of-1900 has the rest as bars. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic. Each column is a mean of its own, so in two rows the parts miss the total by 0.1.
 
 | $x_\mathrm{A}$ | $p_\mathrm{A}$, mmHg | $p_\mathrm{B}$, mmHg | $p$, mmHg |
 | --- | --- | --- | --- |

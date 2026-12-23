@@ -243,3 +243,8 @@
   dim: M^-2 L T^2 N
   unit: mol/(kg Pa)
   home: P3/10-the-mixing-problem
+- symbol: \eta
+  name: share of the heat that an engine turns into work
+  dim: 1
+  unit: 1
+  home: P3/04-the-one-way-street

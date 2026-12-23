@@ -78,7 +78,7 @@ All numbers are simulated, for a cold cup at 5 °C and a warm cup that comes to 
 
 **What they cannot show.** You do not know how much gas went away while you poured. So you can test the difference between the cups and not the amount in one cup. After the bubbles have stopped, gas still leaves through the surface, slowly and without a sign, until the water is in balance with the room. So both losses go on growing, and the difference shrinks in the end.
 
-**The largest error is the water in the air.** In our set S loses more than all the gas together. If W is a little warmer than S, or stands nearer to the window, the correction is wrong. Swap their places at each weighing. As a test, do the whole lab once with still water in both cups, in a fresh bath that again has 40 °C at most. W less S must then be zero, and what you find is your error.
+**The largest error is the water in the air.** In our set S loses more than the gas of W. If W is a little warmer than S, or stands nearer to the window, the correction is wrong. Swap their places at each weighing. As a test, do the whole lab once with still water in both cups, in a fresh bath that again has 40 °C at most. W less S must then be zero, and what you find is your error.
 
 ## Change one thing
 

@@ -1,0 +1,12 @@
+# A bromine atom joins propene at the end carbon atom. The single electron is left on the middle one.
+id: bromine-atom-and-propene-end
+name: a bromine atom and propene, at the end
+states:
+  - smiles: "[Br:1].[CH2:2]=[CH:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.7, 0], 3: [2.8, 0], 4: [3.95, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[Br:1][CH2:2][CH:3][CH3:4]"
+    xy: {1: [0, 0], 2: [1.15, 0], 3: [2.3, 0], 4: [3.45, 0]}
