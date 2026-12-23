@@ -22,6 +22,14 @@ conventions:
   - "A supervised page has no amounts, no times, no temperatures and no steps."
   - "The letter I is the ionic strength, and no page of A1 with an ionic strength uses an electric current."
   - "The absorbance is A, so the calibration line is y = b_0 + b_1 x. F3 writes the same line as A + Bx."
+  - "A2: four witnesses, four colours and four signs on every page: mass is brown with a bar, infrared is purple with a wave, carbon is green with a filled circle, proton is blue with a ring (figs/A2/_a2.py). A suspect that a clue has struck out is grey and has a line through it."
+  - "A2: a clue excludes suspects and never proves the one who is left. The words are excludes, fits, still on the list."
+  - "A2: wavenumbers and chemical shifts grow from right to left, and the axis says so. The text says at higher shift and to the left."
+  - "A2: a proton signal is written 7.84 (d, 8.6 Hz, 1H), a carbon line for two atoms 129.7 (2C), a mass peak with its height 152 (100)."
+  - "A2: an ion lacks an electron, so its mass is the mass of the formula less 0.00055 u."
+  - "A2: under each spectrum stands measured, computed or invented for this page. A measured one has its record, its author, its licence and what we changed."
+  - "A2: ppm is a millionth of a frequency or of a mass and never a concentration. A1 and E1 use ppm for a share of mass."
+  - "A2: an upright D in a formula is heavy hydrogen, and the slanted D counts rings and double bonds."
 
 symbols:
   # A1 Quantitative Analysis
@@ -252,4 +260,101 @@ symbols:
     meaning: "part of the titrant that is missing at a point near the equivalence point, or too much"
     concept: titration-curve
     volume: A1/05-acid-base-titration
+    local: true
+  # A2 Structure Determination by Spectroscopy
+  - latex: 'D'
+    macro: ""
+    meaning: "degree of unsaturation: the number of rings and double bonds together"
+    concept: degree-of-unsaturation
+    volume: A2
+    local: false
+  - latex: 'm/z'
+    macro: ""
+    meaning: "mass of an ion in u, divided by its number of charges; one sign with a slash, without a unit"
+    concept: mass-spectrum
+    volume: A2
+    local: false
+  - latex: '\Delta'
+    macro: ""
+    meaning: "difference between a measured and a computed mass, in parts per million of the mass"
+    concept: exact-mass
+    volume: A2/02-missing-mass
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: "share of an isotope in the atoms of its element, between 0 and 1"
+    concept: isotope-share
+    volume: A2/03-twin-peaks
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "number of atoms of one element in a molecule"
+    concept: isotope-pattern
+    volume: A2/03-twin-peaks
+    local: true
+  - latex: '\tilde{\nu}'
+    macro: ""
+    meaning: "wavenumber, one divided by the wavelength, in 1/cm"
+    concept: wavenumber
+    volume: A2/05-singing-bond
+    local: false
+  - latex: 'k_\mathrm{f}'
+    macro: ""
+    meaning: "force constant of a bond, in N/m"
+    concept: force-constant
+    volume: A2/05-singing-bond
+    local: false
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass of two atoms, in u"
+    concept: reduced-mass
+    volume: A2/05-singing-bond
+    local: true
+  - latex: 'B_0'
+    macro: ""
+    meaning: "field of the magnet, in tesla"
+    concept: nmr-spectrum
+    volume: A2/06-quiet-carbons
+    local: false
+  - latex: '\delta'
+    macro: ""
+    meaning: "chemical shift, in ppm of the frequency; the nucleus stands in the index, H or C"
+    concept: chemical-shift
+    volume: A2/06-quiet-carbons
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: "coupling constant, in Hz; the number of bonds stands in front at the top where it matters"
+    concept: coupling-constant
+    volume: A2/08-talking-neighbours
+    local: false
+  - latex: 'n'
+    macro: ""
+    meaning: "number of equal neighbours of a nucleus"
+    concept: spin-spin-coupling
+    volume: A2/08-talking-neighbours
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "rate constant of an exchange, in 1/s"
+    concept: chemical-exchange
+    volume: A2/09-vanishing-signal
+    local: true
+  - latex: '\Delta\nu'
+    macro: ""
+    meaning: "distance of two lines, in Hz"
+    concept: chemical-exchange
+    volume: A2/09-vanishing-signal
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "distance of two nuclei in space, in angstrom"
+    concept: nuclear-overhauser-effect
+    volume: A2/11-spice-jar
+    local: true
+  - latex: 'e'
+    macro: ""
+    meaning: "excess of one hand, in percent"
+    concept: enantiomeric-excess
+    volume: A2/12-two-hands
     local: true
