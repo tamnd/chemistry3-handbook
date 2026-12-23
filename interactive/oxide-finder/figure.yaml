@@ -1,0 +1,44 @@
+# I1, chapter 5. Does the solid keep its oxygen? The heats are those of the table in the text (refs/wagman1982.yaml, refs/wagman1968.yaml),
+# in kJ for the equation as written: M2O2 -> M2O + 1/2 O2 and 2 MO2 -> M2O2 + O2. The entropies are those of sodium, 82.6 and 68.2 J/(mol K).
+# As in the text they stand for the other metals too. Heat and entropy keep their values of 25 °C, so a hot value is an estimate.
+# The still picture is figs/I1/i1-05-three-oxides.py, three-oxides-map.
+inputs:
+  - key: solid
+    label: {en: "Solid: 0 Li2O2, 1 Na2O2, 2 K2O2, 3 Rb2O2, 4 NaO2, 5 KO2, 6 RbO2", vi: "Chất rắn: 0 Li2O2, 1 Na2O2, 2 K2O2, 3 Rb2O2, 4 NaO2, 5 KO2, 6 RbO2"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: warm
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 25
+    max: 425
+    step: 10
+    start: 25
+readout:
+  - key: need
+    label: {en: "Heat needed to drive the oxygen out", vi: "Nhiệt cần để đẩy oxygen ra"}
+    unit: "kJ"
+    digits: 1
+  - key: pays
+    label: {en: "What the entropy pays", vi: "Phần entropy trả"}
+    unit: "kJ"
+    digits: 1
+say:
+  keeps:
+    en: "The entropy pays less than the heat that is needed. The solid keeps its oxygen."
+    vi: "Entropy trả ít hơn lượng nhiệt cần. Chất rắn giữ được oxygen."
+  loses:
+    en: "The entropy pays more than the heat that is needed. The solid can lose oxygen."
+    vi: "Entropy trả nhiều hơn lượng nhiệt cần. Chất rắn có thể mất oxygen."
+# By hand: 0.0826 * 298.15 = 24.62719, 0.0682 * 298.15 = 20.33383, 0.0826 * 448.15 = 37.01719.
+checks:
+  - in: {solid: 0, warm: 25}
+    out: {need: 36.4, pays: 24.62719, say: keeps}
+  - in: {solid: 0, warm: 175}
+    out: {need: 36.4, pays: 37.01719, say: loses}
+  - in: {solid: 4, warm: 25}
+    out: {need: 9.6, pays: 20.33383, say: loses}
+  - in: {solid: 5, warm: 25}
+    out: {need: 75.7, pays: 20.33383, say: keeps}
