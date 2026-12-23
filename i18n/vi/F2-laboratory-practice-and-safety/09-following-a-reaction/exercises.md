@@ -31,7 +31,7 @@ Ba chất có khối lượng gần như nhau: 1-butanol, $\ce{C4H9OH}$, diethyl
 :::
 
 ::: exercise exr:tlc-micrograms {level=1 kind=computation}
-Một nhà hoá học đưa 2 µL dung dịch lên bản. Mỗi lít dung dịch chứa 5 g chất. Trong vết có bao nhiêu microgam? Đó là bao nhiêu phân tử, nếu một mol nặng 180 g?
+Một nhà hoá học đưa 2 µL dung dịch lên bản. Mỗi lít dung dịch chứa 5 g chất. Trong vết có bao nhiêu micrôgam? Đó là bao nhiêu phân tử, nếu một mol nặng 180 g?
 :::
 
 ## Hai ý cùng một lúc

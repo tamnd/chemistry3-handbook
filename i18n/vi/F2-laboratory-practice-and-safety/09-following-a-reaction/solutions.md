@@ -195,7 +195,7 @@ Một bình chạy rộng bằng một cái cốc nhỏ, 6 cm. Vạch xuất ph�
 $$ 24 \times 10 \times \qty{14}{mL} = \qty{3.4}{L}. $$
 Nếu hai sinh viên dùng chung một bình thì đó là 1,7 L.
 
-Vậy trong một học kì, lớp học này đổ vài lít vào bình chứa chất thải dành cho chất lỏng dễ cháy. Phải có người lên kế hoạch cho việc ấy. Các bản mỏng cũng là chất thải: mỗi bản mang silica và vài microgam một chất, và không ai nên hít thứ bột ấy. Con số cũng cho thấy lớp học đỡ tốn bao nhiêu nhờ dùng chung.
+Vậy trong một học kì, lớp học này đổ vài lít vào bình chứa chất thải dành cho chất lỏng dễ cháy. Phải có người lên kế hoạch cho việc ấy. Các bản mỏng cũng là chất thải: mỗi bản mang silica và vài micrôgam một chất, và không ai nên hít thứ bột ấy. Con số cũng cho thấy lớp học đỡ tốn bao nhiêu nhờ dùng chung.
 :::
 
 ::: answer exr:tlc-how-long
