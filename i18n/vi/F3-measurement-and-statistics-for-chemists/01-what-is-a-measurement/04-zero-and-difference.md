@@ -16,15 +16,15 @@ Số hiện của cân theo khối lượng trên đĩa cân. Đường đứt n
 
 ::: derivation der:val-offset (Một phép lấy hiệu bỏ đi những gì) {lean="none: chỉ là một phép trừ"}
 Gọi $c$ là hệ số và $z$ là số không, tức số hiện khi đĩa cân trống. Khối lượng $m$ cho số hiện $R$
-<!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
+<!-- chb:allow U003 R là số hiện và z là số không, cả hai tính bằng g; phép kiểm tra đọc hai chữ này theo nghĩa khác -->
 $$ R = c\,m + z. $$ {#eq:val-display}
 
 1. Trước hết đặt cái đựng có khối lượng $m_\mathrm{c}$ lên đĩa, và cân hiện $R_1$. Cho bột có khối lượng $m$ vào đó, và cân hiện $R_2$.
 2. Viết @eq:val-display cho mỗi lần:
-<!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
+<!-- chb:allow U003 R là số hiện và z là số không, cả hai tính bằng g; phép kiểm tra đọc hai chữ này theo nghĩa khác -->
 $$ R_1 = c\,m_\mathrm{c} + z, \qquad R_2 = c\,(m_\mathrm{c} + m) + z. $$
 3. Lấy số hiện thứ hai trừ số hiện thứ nhất. Cái đựng có mặt trong cả hai, và số không cũng vậy:
-<!-- chb:allow U003 R is the display in grams and z the zero in grams, and the check reads other meanings of the letters -->
+<!-- chb:allow U003 R là số hiện và z là số không, cả hai tính bằng g; phép kiểm tra đọc hai chữ này theo nghĩa khác -->
 $$ R_2 - R_1 = c\,m. $$ {#eq:val-difference}
 :::
 

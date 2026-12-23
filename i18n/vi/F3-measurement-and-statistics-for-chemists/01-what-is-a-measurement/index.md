@@ -52,7 +52,7 @@ Sau chương này bạn có thể:
 ## Bạn đã sẵn sàng chưa?
 
 1. Một chất lỏng có khối lượng 40,0 g và thể tích 50,0 mL. Khối lượng riêng của nó là bao nhiêu? Tập physics3:S9 nói về khối lượng riêng.
-2. Viết 0,0775 mm theo micromét. Một milimét có 1000 micromét.
+2. Viết 0,0775 mm theo đơn vị µm. Một mm có 1000 µm.
 3. Nước trong một ống đong thuỷ tinh đứng cao hơn ở sát thành và thấp hơn ở giữa. Bạn đọc thể tích ở độ cao nào? Tập S23 nói về burette và pipette.
 4. $\sqrt{0{,}08}$ nằm giữa hai số nào, tính đến một chữ số thập phân?
 
