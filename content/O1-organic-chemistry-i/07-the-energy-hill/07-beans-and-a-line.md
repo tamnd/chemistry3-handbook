@@ -27,9 +27,9 @@ Read this first. The danger here is small things in small hands.
 - **The beans:** a bean can stick in the throat of a small child. So do the lab where no child under six years is in the room. No bean goes into the mouth, the nose or the ear. Count the beans before and after the lab. All 30 must be there again, because a small child finds the one on the floor. Nobody eats the beans, and nobody cooks them later.
 - **Allergy:** a person with an allergy to soy or to other beans does not touch them.
 - **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts with an adult beside it.
-- **Eyes and hands:** safety glasses are not needed, because the box stays on the table and its walls are high. If a bean jumps out, shake less. Keep the beans dry. Wash your hands at the end.
+- **Eyes and hands:** safety glasses are not needed, because the box stays on the table and its walls are high. If a bean jumps out, pick it up at once, and shake less. Keep the beans dry. Wash your hands at the end.
 - **Throw away:** all beans go into the waste bin, and the cardboard goes to the waste paper.
-- **If something goes wrong:** when somebody cannot breathe or has a bean stuck in the throat, call the emergency number of your country at once. Write the number here before you start: ______
+- **If something goes wrong:** when somebody cannot breathe or has a bean stuck in the throat, call the emergency number of your country at once. A bean in the nose or the ear is not pulled out at home. A doctor does it on the same day. Write the number here before you start: ______
 
 :::
 

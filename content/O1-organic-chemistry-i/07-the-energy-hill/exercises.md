@@ -115,10 +115,10 @@ Then doubt the result. For ovalbumin, the main protein of the white, people meas
 :::
 
 ::: exercise exr:hil-light-of-two-sticks {level=3 kind=data}
-We said that the warm and the cold stick give the same light in all, *if* the same part of the reactions gives a flash. We found no measurement of this that we could cite. Plan one. You have two sticks of the same kind, two glasses of water with different temperatures, a dark box, and a phone that can measure how bright a light is. The warm water is from the tap and never hot. After the start nobody opens a stick or bends it again.
+We said that the warm and the cold stick give the same light in all, *if* the same part of the reactions gives a flash. We found no measurement of this that we could cite. Plan one, on paper only. This is no home lab, and you need no sticks for it. Suppose that you had two sticks of the same kind, two glasses of water with different temperatures, a dark box, and a phone that can measure how bright a light is. In the plan the warm water is from the tap and never hot. After the start nobody opens a stick or bends it again. There is a small glass tube inside, which breaks when the stick is bent, and the liquid stings in the eyes and on the skin [@poisoncontrolglow2026].
 
-1. What do you write down, how often, and for how long?
-2. How do you get "all the light" from your table?
+1. What would you write down, how often, and for how long?
+2. How would you get "all the light" from the table?
 3. The two totals differ by 20 percent. Name two reasons that have nothing to do with the reaction.
 :::
 

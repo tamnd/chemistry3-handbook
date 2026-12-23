@@ -211,17 +211,19 @@ What went wrong? First, an egg in boiling water is not at 100 °C at once. Most 
 :::
 
 ::: answer exr:hil-light-of-two-sticks
-Write down the brightness at fixed times until both sticks are dark. The area under the curve of brightness against time is all the light. Compare the two areas.
+The plan notes the brightness at fixed times until both sticks are dark. The area under the curve of brightness against time is all the light. The two areas are compared.
 :::
 
 ::: hint exr:hil-light-of-two-sticks
-Look again at @fig:hil-two-sticks. What does the phone give you at one moment, a height or an area?
+Look again at @fig:hil-two-sticks. What would the phone give at one moment, a height or an area?
 :::
 
 ::: solution exr:hil-light-of-two-sticks
-1. The time, the brightness of each stick, the brightness of the dark box without a stick, and the temperature of both glasses. In the first hour take a reading every few minutes, later every half hour. Go on until the reading is that of the empty box. The phone and the stick always have the same places.
-2. Subtract the reading of the empty box. Between two readings the light is about the mean of both times the minutes between them. Add all these strips. The unit is strange, but it is the same for both sticks, and only the ratio of the two sums counts.
-3. There are many reasons. The two sticks may not have the same filling. The distance to the phone may differ. The ice water may be cloudy and keep light back. The dim stick may be near the limit of what the phone can see, so its long tail is lost. So do it again with the sticks exchanged, and with two sticks in the *same* glass, to see how much two equal sticks differ.
+This is a plan on paper.
+
+1. The table has the time, the brightness of each stick, the brightness of the dark box without a stick, and the temperature of both glasses. In the first hour there is a reading every few minutes, later every half hour, until the reading is that of the empty box. The phone and the stick always have the same places.
+2. First the reading of the empty box is subtracted. Between two readings the light is about the mean of both times the minutes between them. The sum of all these strips is the area. The unit is strange, but it is the same for both sticks, and only the ratio of the two sums counts.
+3. There are many reasons. The two sticks may not have the same filling. The distance to the phone may differ. The ice water may be cloudy and keep light back. The dim stick may be near the limit of what the phone can see, so its long tail is lost. So a good plan has a second run with the sticks exchanged. It also has a run with two sticks in the *same* glass, which shows how much two equal sticks differ.
 
 If a difference is left after all this, it may be real: then the part of the reactions that gives a flash is not the same at both temperatures.
 :::
