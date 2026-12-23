@@ -18,7 +18,7 @@ How much fluoride is right for a child of two? The trials show that more helps s
 
 ## Where it goes
 
-The surfactant of the paste works as in @sec:soa-off-the-plate. Eggs and the scale of a kettle, the carbonates, come back in Chapter 9, and packs and what is on them in Chapter 14. How a solid dissolves until its product is full is in @sec:sto-one-number. Ppm in air, in water and in rocks is in @sec:usi-parts-in-a-million.
+The surfactant of the paste works as in @sec:soa-off-the-plate. Eggs and the scale of a kettle, the carbonates, come back in Chapter 9, and packs and what is on them in Chapter 13. How a solid dissolves until its product is full is in @sec:sto-one-number. Ppm in air, in water and in rocks is in @sec:usi-parts-in-a-million.
 
 ## Other books
 
