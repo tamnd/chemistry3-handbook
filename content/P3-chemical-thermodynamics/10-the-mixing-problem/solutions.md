@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:friends-and-strangers
 1. Only at temperature 3, because only this curve has a hump. Temperature 1 is the highest: its curve is the deepest, because the entropy counts more when it is hot.
-2. No. At 25 °C $2RT = 4.96$ kJ/mol, and 6.0 is more. The answer changes at $T_\mathrm{c} = 6000/(2 \times 8.314) = 361$ K, which is 88 °C, if $\Omega$ stays the same.
+2. No. At 25 °C $2RT = 4.96$ kJ/mol, and 6.0 is more. The answer changes at $T_\mathrm{c} = \Omega/2R = 361$ K, which is 88 °C, if $\Omega$ stays the same.
 3. It is one of the two pure liquids, or it is an azeotrope. Boil it under another pressure: the composition of an azeotrope moves, and a pure liquid stays pure. How it bends light, compared with the two pure liquids, also tells.
 :::
 
@@ -75,7 +75,7 @@ About 0.05 mol or 2.3 g, which is 1.3 L. It fills between two and three such bot
 :::
 
 ::: solution exr:mix-gas-leaves
-Half a litre of water is 0.5 kg. It holds $0.035 \times 3 \times 0.5 = 0.0525$ mol, and nearly all of it goes in the end. As a gas at 1 bar and 298 K this is $0.0525 \times 8.314 \times 298/10^5 = 1.3 \times 10^{-3}$ m³, 1.3 L, between two and three bottles. The bottle does not burst, because dissolved molecules do not press like a gas. Only the gas under the cap presses on the wall, with 3 bar, and the plastic is made for more. The water is the store, and the small space on top sets the pressure.
+Half a litre of water is 0.5 kg. It holds $0.035 \times 3 \times 0.5 = 0.0525$ mol, and nearly all of it goes in the end. As a gas at 1 bar and 298 K this is $V = nRT/p = 1.3$ L, between two and three bottles. The bottle does not burst, because dissolved molecules do not press like a gas. Only the gas under the cap presses on the wall, with 3 bar, and the plastic is made for more. The water is the store, and the small space on top sets the pressure.
 :::
 
 ::: answer exr:mix-p-to-a
@@ -109,7 +109,7 @@ Integrate from pure B, where $x = 0$ and $\ln\gamma_\mathrm{B} = 0$: $\ln\gamma_
 
 For a rare B, $x_\mathrm{B} \to 0$ and $\gamma_\mathrm{B} \to e^c$. So $p_\mathrm{B} = \gamma_\mathrm{B}x_\mathrm{B}p_\mathrm{B}^* \to p_\mathrm{B}^*\,e^c\,x_\mathrm{B}$, and this is Henry's law with $K_\mathrm{H} = p_\mathrm{B}^*\,e^c$.
 
-With $\Omega = 4.09$ kJ/mol at 308.32 K, $c = 1.595$ and $e^c = 4.93$. That gives $512.3 \times 4.93 = 2530$ and $343.8 \times 4.93 = 1700$ mmHg. The lab finds about 1970 and 2300. The model wants the same factor for both, and the measured factors are 3.8 and 6.7. One number cannot make two different ends. The molecules differ, in size for example, and the model does not know it.
+With $\Omega = 4.09$ kJ/mol at 308.32 K, $c = 1.595$ and $e^c = 4.93$. That gives $512.3 \times 4.93 = 2530$ and $343.8 \times 4.93 = 1700$ mmHg. The lab finds about 1970 and 2300. The model has the same factor for both, and the measured factors are 3.8 and 6.7. One number cannot make two different ends. The molecules differ, in size for example, and the model does not know it.
 :::
 
 ::: answer exr:mix-two-valleys

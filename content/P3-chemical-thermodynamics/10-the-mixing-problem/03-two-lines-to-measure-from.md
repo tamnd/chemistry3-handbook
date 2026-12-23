@@ -12,7 +12,7 @@ One measured curve and two lines [@zawidzki1900]. At $x = 0.4934$ the pressure i
 
 ## Keep the equation, give up the fraction {#sec:mix-keep-the-form}
 
-Look again at @eq:mix-ideal-mu, $\mu_\mathrm{B} = \mu_\mathrm{B}^* + RT\ln x_\mathrm{B}$. It is wrong for real mixtures, and it is so convenient that nobody wants to lose it. Gilbert Lewis found the way out in 1907. Most laws of mixtures, he wrote, rest on the idea that a vapour is perfect or a solution is perfect, and probably none of them is ever strictly true. He asked for equations of the same form as those in use, but rigorously exact [@lewis1907]. The idea is to keep the logarithm and to put into it the number that makes the equation true.
+Look again at @eq:mix-ideal-mu, $\mu_\mathrm{B} = \mu_\mathrm{B}^* + RT\ln x_\mathrm{B}$. It is wrong for real mixtures, and it is so convenient that nobody will give it up. Gilbert Lewis found the way out in 1907. Most laws of mixtures, he wrote, rest on the idea that a vapour is perfect or a solution is perfect, and probably none of them is ever strictly true. He asked for equations of the same form as those in use, but rigorously exact [@lewis1907]. The idea is to keep the logarithm and to put into it the number that makes the equation true.
 
 ::: definition def:mix-activity (Activity and standard state) {lean="none: a definition, with nothing to prove"}
 Choose a state of B at the temperature of the mixture and call it the standard state. Its chemical potential is $\mu_\mathrm{B}^\circ$. The **activity** $a_\mathrm{B}$ of B in any other state is the number that makes
@@ -48,10 +48,12 @@ The coefficient says how far the measured curve is from the line that you chose:
 At $x_\mathrm{B} = 0.4934$ and $T = \qty{308.32}{K}$ chloroform in acetone has the pressure $p_\mathrm{B} = \qty{111.6}{mmHg}$. Pure chloroform has $p_\mathrm{B}^* = \qty{293.1}{mmHg}$, and Henry's constant is $K_\mathrm{H} = \qty{148}{mmHg}$.
 
 *From Raoult's line:*
-$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.381, \qquad \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = 0.77. $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.381, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = 0.77. $$
 
 *From Henry's line:*
-$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = 0.754, \qquad \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = 1.53. $$
+$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = 0.754, $$
+$$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = 1.53. $$
 
 *Which one is right?* Both. The two standard states are apart by
 $$ RT\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \const{R}\,T\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \qty{1.75}{kJ/mol}, $$
@@ -74,12 +76,12 @@ Now collect what chemists have agreed on. Each row of the table answers one ques
 
 | B is | Standard state, where $a_\mathrm{B} = 1$ | $a_\mathrm{B}$ in general | $a_\mathrm{B}$ in simple cases |
 | --- | --- | --- | --- |
-| a gas | ideal gas at 100000 Pa | $f_\mathrm{B}/p^\circ$ | $p_\mathrm{B}/p^\circ$ |
+| a gas | ideal gas at $p^\circ$ | $f_\mathrm{B}/p^\circ$ | $p_\mathrm{B}/p^\circ$ |
 | a solvent, or a liquid in a mixture | the pure liquid | $\gamma_\mathrm{B}x_\mathrm{B}$ | $x_\mathrm{B}$, about 1 for a thin solution |
 | a solute, by mole fraction | Henry's line at $x_\mathrm{B} = 1$ | $\gamma_\mathrm{B}x_\mathrm{B}$ | $x_\mathrm{B}$ |
 | a solute, by molality | Henry's line at 1 mol in 1 kg of solvent | $\gamma_\mathrm{B}b_\mathrm{B}/b^\circ$ | $b_\mathrm{B}/b^\circ$ |
 | a solute, by concentration | Henry's line at 1 mol/L | $\gamma_\mathrm{B}c_\mathrm{B}/c^\circ$ | $c_\mathrm{B}/c^\circ$ |
-| a pure solid or liquid | the pure substance at 100000 Pa | near 1 | 1 |
+| a pure solid or liquid | the pure substance at $p^\circ$ | near 1 | 1 |
 
 ::: figure fig:mix-reference-states {fig=p3-10-reference-states width=1}
 Four glasses, four zeros. For each substance the picture shows the state from which its activity is counted.

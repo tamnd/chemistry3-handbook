@@ -5,7 +5,7 @@ title: Notes
 ## Two straight lines, 84 years apart
 
 ::: note {for=history}
-William Henry read his paper on gases in water in 1803 [@henry1803]. He saw his law as a law of volumes: water takes up the same volume of a gas at every pressure, because a gas that is pressed to half its volume brings twice the matter into the same space. Raoult's rule came in 1887, from liquids and barometer tubes [@raoult1887]. Raoult did not need a theory. He compared the loss for one molecule in a hundred, in one solvent after another, and saw that it was always nearly the same number. We read his paper in the English translation of 1899.
+William Henry read his paper on gases in water in 1803 [@henry1803]. He saw his law as a law of volumes: water takes up the same volume of a gas at every pressure. A gas that is pressed to half its volume brings twice the matter into the same space. Raoult's rule came in 1887, from liquids and barometer tubes [@raoult1887]. Raoult did not need a theory. He compared the loss for one molecule in a hundred, in one solvent after another, and saw that it was always nearly the same number. We read his paper in the English translation of 1899.
 :::
 
 What went wrong first? Raoult's exceptions. Some dissolved substances gave half of the expected effect, and he concluded that their molecules go in pairs. In water many salts gave more than they should, and this looked worse. Chapter 11 has the end of that story: a salt is not one particle in water but two or more.
@@ -22,7 +22,7 @@ The activity of Lewis in 1907 was not yet ours. It had the unit of a concentrati
 
 ## How good is the table of 1900?
 
-Zawidzki was his own hardest critic. He gives 0.2 mmHg for the error of a pressure, and then he says what worries him more: the liquid changes while a part of it goes over as vapour, and droplets can go with the vapour [@zawidzki1900, pages 141 to 144]. Both errors are largest where one substance is rare, and this is exactly where Henry's constant is read. He also took the vapour as ideal. For these vapours, well below one atmosphere, we expect an error of a percent or so from that, and we did not correct for it. So our coefficients are good to about one percent in the middle of a table and to several percent at its ends.
+Zawidzki was his own hardest critic. He gives 0.2 mmHg for the error of a pressure. Then he says what worries him more. The liquid changes while a part of it goes over as vapour, and droplets can go with the vapour [@zawidzki1900, pages 141 to 144]. Both errors are largest where one substance is rare, and this is exactly where Henry's constant is read. He also took the vapour as ideal. For these vapours, well below one atmosphere, we expect an error of a percent or so from that, and we did not correct for it. So our coefficients are good to about one percent in the middle of a table and to several percent at its ends.
 
 For acetone we found another value in the same paper: an older measurement by Regnault gives 345.1 mmHg at 35 °C, where Zawidzki has 344.5 at 35.17 °C. For chloroform the older value was 10 mmHg higher, and Zawidzki thought that the older sample was not pure.
 

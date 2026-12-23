@@ -22,7 +22,7 @@ The pressure is only a little more than half of what Raoult's law gives. But loo
 Chloroform in much acetone at 35.17 °C. The dots are measured [@zawidzki1900]. Raoult's line, drawn to 293 mmHg for pure chloroform, passes far above them. The dots leave zero along another line, the one that would reach 148 mmHg at $x = 1$.
 :::
 
-What do the molecules do? @fig:mix-solute-among-strangers shows a chloroform molecule that is rare. All its neighbours are acetone. Add a second one, far away, and it too sees only acetone. Each of them leaves the liquid with the same chance as the other. So twice as many molecules give twice the pressure. This is the straight line. The factor is not the pressure of pure chloroform, because nowhere in this liquid does a chloroform molecule have the neighbours that it has in pure chloroform.
+What do the molecules do? @fig:mix-solute-among-strangers shows a chloroform molecule that is rare. All its neighbours are acetone. A second one far away sees only acetone too. Each of them leaves the liquid with the same chance as the other. So twice as many molecules give twice the pressure. This is the straight line. The factor is not the pressure of pure chloroform, because nowhere in this liquid does a chloroform molecule have the neighbours that it has in pure chloroform.
 
 ::: figure fig:mix-solute-among-strangers {fig=p3-10-solute-among-strangers width=1}
 A rare molecule has only strangers around it. Twice as many of them make twice the pressure, as long as they do not meet each other. In the crowded picture on the right they do meet, and the line ends there.
@@ -85,7 +85,7 @@ One of the two is large when the other is small. Look which one a table has befo
 | --- | --- | --- | --- |
 | nitrogen | 0.00065 | 85,000 | 0.00089 |
 | oxygen | 0.0013 | 43,000 | 0.0020 |
-| carbon dioxide | 0.035 | 1,600 | 0.062 |
+| carbon dioxide | 0.035 | 1600 | 0.062 |
 
 The table of NIST lists several measured values for each gas, and they differ by up to about 10 %. We took one of them for each. The values at 5 °C are computed from the change with temperature that the same table gives.
 
@@ -116,7 +116,7 @@ The most oxygen that fresh water holds under air at 1 atm, from the formula of [
 ::: misconception mis:mix-warm-holds-more (Warm water holds more gas)
 *"Sugar dissolves better in hot water, so gas does too. And you see it: when water gets warm, bubbles come."*
 
-The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils, because the air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it with the constants of @sec:mix-gas-in-water. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
+The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils, because the air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it for one pot. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
 :::
 
 ::: figure fig:mix-misconception-gas-hides-in-warm {fig=p3-10-misconception-gas-hides-in-warm width=1}

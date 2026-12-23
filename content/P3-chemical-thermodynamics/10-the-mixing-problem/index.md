@@ -38,7 +38,7 @@ The answers are: 0.25; $RT\ln 2 = 1.72$ kJ/mol; it rises; still 3.17 kPa, becaus
 If the second or the third one gave you trouble, here is what you need from Chapter 7.
 
 - The chemical potential $\mu_\mathrm{B}$ is the price of one more mole of B: the slope of the Gibbs energy when a little B is added and all else is kept. Matter goes to where its $\mu$ is lower. When $\mu_\mathrm{B}$ is equal in two places, there is no net change.
-- For an ideal gas $\mu_\mathrm{B} = \mu_\mathrm{B}^\circ + RT\ln(p_\mathrm{B}/p^\circ)$, where $p_\mathrm{B}$ is the pressure of B in the gas and $p^\circ$ is 100000 Pa.
+- For an ideal gas $\mu_\mathrm{B} = \mu_\mathrm{B}^\circ + RT\ln(p_\mathrm{B}/p^\circ)$, where $p_\mathrm{B}$ is the pressure of B in the gas and $p^\circ$ is \const{p_std}.
 - At constant temperature and pressure the prices of two substances are coupled by the law of Gibbs and Duhem: $x_\mathrm{A}\,\mathrm{d}\mu_\mathrm{A} + x_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0$. When one price falls, the other rises.
 
 The fourth one is the vapour pressure of a liquid (Chapter 9). It depends on the temperature and not on the size of the glass.

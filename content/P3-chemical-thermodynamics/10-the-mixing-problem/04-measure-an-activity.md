@@ -37,8 +37,10 @@ The eleven mixtures as bars. The lower part of each bar is chloroform and the up
 ::: example ex:mix-activity-of-both (Two activities from one row)
 Take the row with $x_\mathrm{A} = 0.4934$. The parts are $p_\mathrm{A} = \qty{111.6}{mmHg}$ and $p_\mathrm{B} = \qty{143.9}{mmHg}$, and the pure liquids have $p_\mathrm{A}^* = \qty{293.1}{mmHg}$ and $p_\mathrm{B}^* = \qty{344.5}{mmHg}$. We count both from the pure liquid. Then
 
-$$ a_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{A}^*} = 0.381, \qquad a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.418, $$
-$$ \gamma_\mathrm{A} = \frac{a_\mathrm{A}}{x_\mathrm{A}} = 0.77, \qquad \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = 0.82. $$
+$$ a_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{A}^*} = 0.381, $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.418, $$
+$$ \gamma_\mathrm{A} = \frac{a_\mathrm{A}}{x_\mathrm{A}} = 0.77, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = 0.82. $$
 
 *In words.* Half of the molecules are chloroform, and it pushes to get out like the 38 % of an ideal mixture. The unit of the pressure drops out, so a table in mmHg does not have to be changed.
 
