@@ -12,4 +12,4 @@ url: https://doi.org/10.3390/plants8070232
 open: true
 note: A review on the olive tree. It gives -1.5 MPa as the conventional wilting point, which holds for some plants.
 uses:
-  - "P3/07: The wilting point, and no other number."
+  P3/07: The wilting point, and no other number.

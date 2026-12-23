@@ -88,7 +88,7 @@ The answer to @exr:tab-cp-lines. The slope of the lower curve is the gap of the 
 ## Two ideas
 
 ::: answer exr:tab-sugar-rise
-1.15 K. For 3 K take 2.6 g. Nobody takes 20 g, for the vessel is built for one or two grams and could burst. The oxygen would not be enough either, and the correction would be huge.
+1.15 K. For 3 K you would need 2.6 g, on paper only. Nobody takes 20 g, for the vessel is built for one or two grams and could burst. The oxygen would not be enough either, and the correction would be huge.
 :::
 
 ::: solution exr:tab-sugar-rise
