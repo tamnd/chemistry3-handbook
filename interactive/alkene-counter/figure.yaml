@@ -1,0 +1,63 @@
+# O1, chapter 9. The part of the alkene that comes from the inner hydrogen atoms, from their numbers and from the preference q for one of them
+# (eq:eli-preference). The difference of the hills is RT ln q at 25 °C. The start is 2-bromo-2-methylbutane with ethoxide, measured in 1948: 71.1 %.
+# The still picture is figs/O1/o1-09-chance-against-measured.py.
+inputs:
+  - key: a
+    label: {en: "Inner hydrogen atoms", vi: "Số nguyên tử H bên trong"}
+    unit: ""
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: b
+    label: {en: "Outer hydrogen atoms", vi: "Số nguyên tử H bên ngoài"}
+    unit: ""
+    min: 1
+    max: 6
+    step: 1
+    start: 6
+  - key: q
+    label: {en: "Preference q for one inner hydrogen", vi: "Mức ưu tiên q cho một H bên trong"}
+    unit: ""
+    min: 0.5
+    max: 20
+    step: 0.1
+    start: 7.4
+readout:
+  - key: chance
+    label: {en: "Inner part, if only chance decides", vi: "Phần bên trong, nếu chỉ do ngẫu nhiên"}
+    unit: "%"
+    digits: 1
+  - key: x
+    label: {en: "Inner part, with this preference", vi: "Phần bên trong, với mức ưu tiên này"}
+    unit: "%"
+    digits: 1
+  - key: hill
+    label: {en: "Difference of the two hills at 25 °C, for one hydrogen", vi: "Hiệu hai đỉnh dốc ở 25 °C, tính cho một H"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  chance:
+    en: "No preference. The parts go with the numbers of hydrogen atoms."
+    vi: "Không có ưu tiên. Các phần tỉ lệ với số nguyên tử hydrogen."
+  inner:
+    en: "The inner hydrogen atoms give more than half of the alkene."
+    vi: "Các nguyên tử H bên trong cho hơn một nửa lượng alkene."
+  even:
+    en: "Both alkenes form in nearly the same amount. Here the count and the preference balance."
+    vi: "Hai alkene tạo thành gần như bằng nhau. Ở đây số lượng và mức ưu tiên cân bằng nhau."
+  outer:
+    en: "The outer hydrogen atoms give more than half. Their number is stronger than the preference."
+    vi: "Các nguyên tử H bên ngoài cho hơn một nửa. Số lượng của chúng thắng mức ưu tiên."
+# From a second program with decimal numbers of thirty digits; the inner part is computed as 100 minus the outer part.
+checks:
+  - in: {a: 2, b: 6, q: 7.4}
+    out: {chance: 25.0, x: 71.1538461538, hill: 4.9615829160, say: inner}
+  - in: {a: 2, b: 6, q: 1}
+    out: {chance: 25.0, x: 25.0, hill: 0.0, say: chance}
+  - in: {a: 2, b: 3, q: 6.5}
+    out: {chance: 40.0, x: 81.25, hill: 4.6401171644, say: inner}
+  - in: {a: 1, b: 6, q: 1.5}
+    out: {chance: 14.2857142857, x: 20.0, hill: 1.0051305800, say: outer}
+  - in: {a: 1, b: 6, q: 6}
+    out: {chance: 14.2857142857, x: 50.0, hill: 4.4416947315, say: even}

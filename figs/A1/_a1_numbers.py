@@ -7,7 +7,7 @@ import math
 
 # Table A: acids in water at 25 °C and zero ionic strength, one value for each proton
 PKA = {
-    "citric acid": (3.128, 4.761, 6.396), "phosphoric acid": (2.148, 7.198, 12.35), "tartaric acid": (3.036, 4.366),
+    "citric acid": (3.128, 4.761, 6.396), "phosphoric acid": (2.148, 7.199, 12.35), "tartaric acid": (3.036, 4.366),
     "carbon dioxide in water": (6.35, 10.33), "ethanoic acid": (4.757,), "ammonium": (9.25,), "boric acid": (9.236,),
     "phthalic acid": (2.950, 5.408)}
 PKW = 14.00
