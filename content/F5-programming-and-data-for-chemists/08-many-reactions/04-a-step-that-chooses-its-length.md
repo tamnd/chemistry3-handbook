@@ -130,7 +130,7 @@ How do you find the error when you do not know the right answer? You do what the
 Each dot is a step, for the tolerance $10^{-3}$. On the website you turn the tolerance. How much more work does each new digit cost?
 :::
 
-**Break it.** Set the floor to 1. Then an error as large as all the A at the start is allowed. What do you expect? The program rushes: it accepts all that comes. Since each step looks at its end, the curve is still smooth. It is only wrong, and no message appears. A tolerance that is too kind breaks nothing, and this is what makes it dangerous.
+**Break it.** Change one number in the file of `08-long`: set the floor to 1. Then an error as large as all the A at the start is allowed. What do you expect? The program rushes. It takes 26 steps in place of 285 and refuses none. Since each step looks at its end, the amounts still fall and rise calmly. But at 400,000 seconds A is 0.005567, and that is 13 percent too much. No message appears. A tolerance that is too kind breaks nothing, and this is what makes it dangerous.
 
 ::: figure fig:mny-check-tolerance {fig=f5-08-check-tolerance width=1}
 For the check: the work and the error of three runs.
