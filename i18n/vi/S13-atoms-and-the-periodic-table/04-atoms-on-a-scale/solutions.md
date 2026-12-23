@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-mean-with-weights
-1. (75 × 35 + 25 × 37)/100 = 35,5 mg. Vậy "nhỏ hơn 36 mg" là đúng: trong túi có nhiều hạt nhẹ hơn.
+1. (75 × 35 + 25 × 37)/100 = 35,5 mg. Vậy "ít hơn 36 mg" là đúng: trong túi có nhiều hạt nhẹ hơn.
 2. Ở chính giữa hai khối lượng.
 3. Đồng vị nặng. Trung bình đứng gần 11 hơn gần 10.
 :::

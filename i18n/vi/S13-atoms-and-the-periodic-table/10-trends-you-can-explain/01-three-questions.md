@@ -44,7 +44,7 @@ Với chlorine thì đó là $17 - 10 = 7$. Ở đây còn một điều nữa. 
 Phép tính này thô. Nhưng +1 đấu với gần +7 thì không phải một cuộc đua sát nút.
 :::
 
-Bây giờ có thể phân xử cuộc cá bằng lí do.
+Bây giờ có thể phân xử cuộc đánh cược bằng lí do.
 
 ::: example ex:tre-the-bet (Natri đấu với chlorine)
 Nguyên tử nào lớn hơn, natri hay chlorine? Hãy đặt ba câu hỏi.

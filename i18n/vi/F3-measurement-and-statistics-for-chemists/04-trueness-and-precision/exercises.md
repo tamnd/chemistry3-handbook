@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bài một sao dùng một ý của chương, và bài hai sao nối hai ý. Bài ba sao có thể mất cả buổi tối, và mỗi bài như thế có một gợi ý trong phần lời giải. Ở mỗi bài, trước hết hãy hỏi: đây là chuyện độ phân tán, chuyện độ chệch, hay cả hai?
 
-## Những bước đầu
+## Những bước đầu tiên
 
 ::: exercise exr:tru-name-the-target {level=1 kind=data views=true}
 @fig:tru-problem-name-the-target có bốn dãy, mỗi dãy là sáu lần làm đầy một bình 50 mL. Đường đứt nét là thể tích thật. Với mỗi dãy, hãy vẽ tấm bia của @fig:tru-four-targets thuộc về nó. Nếu có người xoá đường đứt nét và các con số trên trục, bạn còn phân biệt được những dãy nào?
@@ -76,7 +76,7 @@ Cho @exr:tru-draw-the-crowd. Ba cách nhìn một cách đo 100 g. Chỉ có cá
 Trong phép thử đầu, 12 trong 16 cặp đi về cùng một hướng. Làm thêm thì được 24 trong 32. Cả hai lần tỉ phần đều là ba phần tư. Hãy dùng bảng ở @sec:tru-count-signs để nói bạn kết luận gì sau phép thử đầu và gì sau phép thử thứ hai. Vì sao vẫn tỉ phần ấy mà lại thuyết phục hơn?
 :::
 
-## Công việc của một buổi tối
+## Cho một buổi tối dài
 
 ::: exercise exr:tru-speeding-drift {level=3 kind=derivation}
 Một độ trôi cộng $g\,k + h\,k^2$ vào lần cân số $k$, với $k = 0, 1, 2, \dots$ Phần thứ nhất đều, và phần thứ hai nhanh dần (@fig:tru-problem-speeding-drift). Hai vật A và B được so bằng hiệu của hai trung bình. Hãy chỉ ra rằng thứ tự ABA và thứ tự ABBA đều khử được $g$ và đều để sót lại một phần của $h$. Sau đó hãy thử thứ tự ABBABAAB. Ở đó còn sót lại gì?
