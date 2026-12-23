@@ -36,7 +36,7 @@ The map also strikes things out. No signal between 9 and 10.5 ppm? Then an aldeh
 ## Two neighbours {#sec:shi-two-neighbours}
 
 What if a $\ce{CH2}$ has a pulling group on *both* sides? The simplest thing is to let both pull and to add. Take the step that each group makes from the value on a chain, 1.3 ppm, and add both steps:
-$$ \delta(\ce{X-CH2-Y}) \approx 1.3 + (\delta_\mathrm{X} - 1.3) + (\delta_\mathrm{Y} - 1.3) . $$ {#eq:shi-two-steps}
+$$ \delta(\ce{X-CH2-Y}) \approx \qty{1.3}{} + (\delta_\mathrm{X} - \qty{1.3}{}) + (\delta_\mathrm{Y} - \qty{1.3}{}) . $$ {#eq:shi-two-steps}
 Here $\delta_\mathrm{X}$ and $\delta_\mathrm{Y}$ are the numbers of the column $\ce{CH2}$ in the ruler of @sec:shi-map. This rule is no law of nature. It is a guess that has to pass a test.
 
 ::: example ex:shi-place-it (Four guesses and four measurements)
