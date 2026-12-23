@@ -596,6 +596,11 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: fishhook arrow
+    vi: mũi tên nửa đầu
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất

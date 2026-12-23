@@ -3,31 +3,36 @@
 # straight line, are choices for the drawing. The still picture is figs/F4/f4-07-proton-step-frames.py, with the same places.
 inputs:
   - key: step
-    label: {en: "The step"}
+    label: {en: "The step", vi: "Bước này"}
     min: 0
     max: 3
     step: 0.05
     start: 0
 readout:
   - key: old
-    label: {en: "From the proton to the oxygen atom of the acid"}
+    label: {en: "From the proton to the oxygen atom of the acid", vi: "Từ proton đến nguyên tử oxygen của acid"}
     unit: "pm"
     digits: 0
   - key: new
-    label: {en: "From the proton to the other oxygen atom"}
+    label: {en: "From the proton to the other oxygen atom", vi: "Từ proton đến nguyên tử oxygen kia"}
     unit: "pm"
     digits: 0
 say:
   near:
     en: "The hydroxide ion comes near. The proton still belongs to the acid. Find the two coloured pairs, one in the old bond and one at the hydroxide ion."
+    vi: "Ion hydroxide đến gần. Proton vẫn thuộc về acid. Hãy tìm hai cặp electron có màu, một cặp ở liên kết cũ và một cặp ở ion hydroxide."
   meet:
     en: "They meet. From here on the proton changes its side. Move the slider slowly, and look at the pairs and not at the proton."
+    vi: "Hai bên gặp nhau. Từ đây proton đổi bên. Hãy kéo thanh trượt thật chậm, và nhìn các cặp electron, đừng nhìn proton."
   between:
     en: "The proton is between the two oxygen atoms. Each coloured pair is still near its own oxygen atom."
+    vi: "Proton nằm giữa hai nguyên tử oxygen. Mỗi cặp electron có màu vẫn ở gần nguyên tử oxygen của mình."
   part:
     en: "The proton has a new owner. The pair of the hydroxide ion is a bond now, and the pair of the old bond is a lone pair of the acetate ion. The minus sign went with it."
+    vi: "Proton đã đổi chủ. Cặp của ion hydroxide bây giờ là một liên kết, và cặp của liên kết cũ là một cặp tự do của ion acetate. Dấu trừ đã đi theo cặp ấy."
   end:
     en: "A water molecule and an acetate ion. Go back to the start and compare. The proton crossed the gap, and each pair stayed at its own oxygen atom."
+    vi: "Một phân tử nước và một ion acetate. Hãy trở lại lúc đầu và so sánh. Proton đã đi qua khoảng trống, còn mỗi cặp electron vẫn ở lại với nguyên tử oxygen của mình."
 checks:
   - in: {step: 0}
     out: {old: 97, new: 243, say: near}

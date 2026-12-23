@@ -43,7 +43,7 @@ reviewed_by: ""
 1. $(16 + 2 - 8)/2 = 5$: một vòng, ba vạch đôi trong vòng, và vạch đôi với O.
 2. Con số là $(10 + 2 - 8)/2 = 2$. Không có vòng thì đó là hai liên kết đôi hoặc một liên kết ba.
 3. $(28 + 2 + 1 - 11 - 2)/2 = 9$. Hình vẽ có hai vòng, sáu vạch đôi trong hai vòng, và một vạch đôi với O.
-4. Con số là $(14 + 2 + 1 - 8)/2 = 4{,}5$. Phân tử trung hoà có các lớp vỏ đủ không thể có công thức này, nên người đọc nên đếm lại. Thêm một hydrogen thì $\ce{C7H9N}$ cho 4.
+4. Con số là $(14 + 2 + 1 - 8)/2 = 4{,}5$. Phân tử trung hoà có lớp ngoài cùng đủ electron không thể có công thức này, nên người đọc nên đếm lại. Thêm một hydrogen thì $\ce{C7H9N}$ cho 4.
 5. Nhóm ấy mang theo hydrogen của mình thay cho cái đã ra đi. Trong công thức chỉ có một oxygen là mới, mà oxygen không thêm chỗ nào.
 :::
 
@@ -304,7 +304,7 @@ Mỗi carbon có bốn liên kết, mỗi oxygen có hai và mỗi hydrogen có 
 
 Có nitơ thì tổng là $4C + 3N + 2O + H$. Tổng vẫn chẵn, nên $3N + H$ chẵn, nghĩa là $N$ và $H$ cùng chẵn hoặc cùng lẻ. Caffeine có 4 và 10, còn paracetamol có 1 và 9. Đây chính là phép thử ở @sec:ske-half nói bằng lời khác: số lẻ một nửa xuất hiện khi $N + H$ lẻ.
 
-Trong phép chứng minh, ta không dùng gì đến các vòng hay thứ tự của các nguyên tử. Nó đúng khi các liên kết là những liên kết thông thường và electron nào cũng có bạn cặp. Nitrogen monoxide có $N + H = 1$, và đúng là nó có một electron độc thân.
+Trong phép chứng minh, ta không dùng gì đến các vòng hay thứ tự của các nguyên tử. Nó đúng khi các liên kết là những liên kết thông thường và electron nào cũng ghép đôi. Nitrogen monoxide có $N + H = 1$, và đúng là nó có một electron độc thân.
 :::
 
 ::: answer exr:ske-any-atoms

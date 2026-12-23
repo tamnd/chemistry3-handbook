@@ -36,7 +36,7 @@ Chương 11 cho mỗi tay một chữ cái, *R* hoặc *S*, theo một quy tắc
 
 Bạn đồng hành tốt nhất của chương này là một hộp mô hình, và đất nặn làm được cùng việc ấy mà rẻ hơn. Các quy tắc về nét nêm được tập hợp trong một bản báo cáo của Jonathan Brecher [@brecher2006], ai cũng đọc được miễn phí. Bản ấy viết cho nhà hoá học, và chúng tôi chỉ đọc phần tóm tắt của nó. Tuyển tập các bài báo của Fischer về các loại đường nằm trên Internet Archive [@fischer1909]. Bạn vẫn xem được các chữ thập ở đó, dù không đọc được tiếng Đức.
 
-## Hãy trò chuyện
+## Cùng trao đổi
 
 1. Chữ thập của Fischer cần ít mực hơn nét nêm, và đòi người đọc biết nhiều hơn. Bạn có nghĩ ra một kí hiệu hay một bản đồ nào khác cũng như thế không?
 2. Có hai công ti bán menthol, một bên lấy từ cây bạc hà, một bên làm trong nhà máy. Cả hai in cùng một hình vẽ với cùng những nét nêm. Có sự khác nhau nào mà hình vẽ không cho thấy được không?

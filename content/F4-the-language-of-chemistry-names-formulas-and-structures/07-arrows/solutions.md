@@ -235,7 +235,7 @@ The number of oxonium ions is nearly equal to the number of acetate ions, becaus
 
 ::: solution exr:arr-busy-glass
 1. One molecule of 220 is split, so $[\ce{H3O+}] = [\ce{CH3COO-}] = 0.83 \div 220 = \qty{3.8e-3}{mol/L}$. The speed is
-$$ 4.6 \times 10^{10} \times (3.8 \times 10^{-3})^2 = \qty{6.6e5}{mol/(L s)}. $$
+$$ \qty{4.6e10}{} \times (\qty{3.8e-3}{})^2 = \qty{6.6e5}{mol/(L s)}. $$
 In the glass of 0.20 L this is $\qty{1.3e5}{mol}$ in each second. Times $N_\mathrm{A} = \const{N_A}$ this makes $8 \times 10^{28}$ protons per second.
 
 2. The same number. The vinegar is in balance, so as many molecules of the acid split as are made again.
