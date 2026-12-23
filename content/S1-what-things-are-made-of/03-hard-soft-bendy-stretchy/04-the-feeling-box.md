@@ -8,7 +8,7 @@ Mai plays the game with the box too. You can play it with a grown-up. Here are y
 Your word cards. The last one is for a word of your own.
 :::
 
-Point to a card. Can you find a thing in your room for that word?
+Point to a card. Can you see a thing in your room for that word? Show it to the grown-up.
 
 **Your guess.** Which thing will you know first: the sock or the spoon?
 
@@ -48,7 +48,7 @@ This box is for the adult. No person has tested this lab yet, so feel each thing
 Steps 1 to 5. A grown-up is with you all the time.
 :::
 
-Do this for all six things. Then the grown-up feels.
+Do this for all six things. Then the grown-up feels. You take one of the six things.
 :::
 
 Which thing did you know first? Was your guess right?

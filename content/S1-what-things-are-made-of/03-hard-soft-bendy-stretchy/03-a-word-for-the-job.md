@@ -16,7 +16,7 @@ Here are two more words. Think of the bark of a tree. Now think of a tile.
 Bark is rough. A tile is smooth.
 :::
 
-A slide must be smooth, and then you go fast. The sole of your boot must be rough, and then you do not slip.
+A slide must be smooth, and then you go fast. The sole of your boot must be rough, and then you slip less.
 
 Each job needs a word. What does a pillow need? What does a sock need?
 

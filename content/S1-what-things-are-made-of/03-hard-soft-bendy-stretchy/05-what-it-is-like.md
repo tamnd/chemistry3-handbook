@@ -13,3 +13,7 @@ Many people say that. Soup is the job of the spoon. Now ask: what do you feel? T
 
 Many people guess that. But a plate that falls on the floor breaks. A towel that falls does not break, and it is soft. Think of the biscuit in @sec:bendy-and-stretchy. It was hard, and it broke.
 :::
+
+::: note {for=parents}
+Ask: Which soft thing can you drop? Do not say: Let us see if the plate breaks. The plate is a story. Do not test it with a real one, because a broken plate cuts.
+:::

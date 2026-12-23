@@ -3,7 +3,7 @@ title: Problems
 ---
 
 ::: note {for=parents}
-A problem with one star needs one idea. A problem with two stars needs two.
+A problem with one star needs one idea. A problem with two stars needs two. Teddy's nail and Teddy's plate are stories and not things to try. A hammer hits fingers, and a broken plate cuts.
 :::
 
 ::: exercise exr:fee-soft-or-hard {level=1 kind=context}

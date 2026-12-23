@@ -29,7 +29,7 @@ A candle and a stone, seen with a hand lens.
 Her nail makes a mark in the candle. It makes no mark in the stone. So the stone is harder.
 
 ::: note {for=parents}
-Ask: Which is softer, this or this? Do not say: Hard means strong. A plate is hard, and it breaks. The candle was never lit, and it is cold. Use the finger and not the nail on things that you want to keep. Keep the lens out of the sun, and nobody looks at the sun or at a lamp through it.
+Ask: Which is softer, this or this? Do not say: Hard means strong. A plate is hard, and it breaks. The candle was never lit, and it is cold. Use the finger and not the nail on things that you want to keep. Keep the hand lens out of the sun, because it can burn the skin and start a fire. Nobody looks at the sun or at a lamp through it, because that burns the eye.
 :::
 
 ::: check chk:hard-and-soft

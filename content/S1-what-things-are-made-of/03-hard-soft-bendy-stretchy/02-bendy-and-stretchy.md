@@ -33,7 +33,7 @@ The sock is made of loops of thread. Pull, and each loop gets wider. Let go, and
 Do you now know what Sam has in his box? It is soft, it bends, and it is long. It is a sock!
 
 ::: note {for=parents}
-Ask: Does it come back? Do not say: It is bendy, so it is stretchy. Show both moves with your hands, and let the child copy them. Mai does not eat the biscuit, because she has played with it.
+Ask: Does it come back? Do not say: It is bendy, so it is stretchy. Show both moves with your hands, and let the child copy them. Mai does not eat the biscuit, because she has played with it. Keep the hand lens out of the sun, because it can burn the skin and start a fire. Nobody looks at the sun or at a lamp through it, because that burns the eye.
 :::
 
 ::: check chk:bendy-and-stretchy
