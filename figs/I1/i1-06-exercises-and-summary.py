@@ -64,8 +64,9 @@ def unit(c):
     parts = [(at(p)[1], 1, at(p)[0], 0.38) for p in corners + faces] + [(at(p)[1], 2, at(p)[0], 0.25) for p in inner]
     for p, q in itertools.combinations(corners, 2):
         if sum(a != b for a, b in zip(p, q, strict=True)) == 1:
+            cut = 0.38 / math.dist(at(p)[0], at(q)[0])                               # the edge ends at the rim of the balls
             for i in range(6):
-                s, t = (np.array(p) + np.subtract(q, p) * v / 6 for v in (i, i + 1))
+                s, t = (np.array(p) + np.subtract(q, p) * (cut + (1 - 2 * cut) * v / 6) for v in (i, i + 1))
                 parts.append(((at(s)[1] + at(t)[1]) / 2 - 1e-3, 0, at(s)[0], at(t)[0]))
     for z, what, p, r in sorted(parts, key=lambda t: t[:2]):
         if what == 0:
@@ -79,7 +80,7 @@ def unit(c):
     n = np.array([b[1] - a[1], a[0] - b[0]]) / math.dist(a, b)
     a2, b2 = np.array(a) + 0.75 * n, np.array(b) + 0.75 * n
     c.arrow(a2, b2, both=True, width=0.9)
-    c.label((a2 + b2) / 2, r"\text{546 pm}", pos="below", gap=5)
+    c.label((a2 + b2) / 2, r"\text{546 pm}", pos="below", gap=5, size="footnotesize")
 
 
 @figure("i1-06-problem-kiln", size=(FULL, 3.0), kind="graph",

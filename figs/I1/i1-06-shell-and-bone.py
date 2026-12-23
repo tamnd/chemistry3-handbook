@@ -91,8 +91,8 @@ def scales(c):
             "turned against the other. More calcium ions and six phosphate groups lie between. Beside it the count: ten calcium, six phosphate, two hydroxide.")
 def box(c):
     page(c, FULL, 2.75)
-    s = 0.62
-    at = lambda q: (3.55 + s * place(q)[0], 0.95 + s * place(q)[1])
+    s = 0.5
+    at = lambda q: (3.8 + s * place(q)[0], 1.45 + s * place(q)[1])
     inside = lambda q: all(-0.02 <= u <= 1.02 for u in q)
     c.path([at((*q, 0)) for q in CORNERS], closed=True, color="ink", width=1.0)
     oxygen = around(OXYGEN)
@@ -103,11 +103,11 @@ def box(c):
             for r in near:
                 c.segment(at(q), at(r), color=PO4, width=1.8)
             for r in near:
-                c.circle(at(r), 0.14, n=30, fill="#F3E3CF", color=PO4, width=0.8)
-            c.circle(at(q), 0.17, n=30, fill=PO4, color="ink", width=0.6)
+                c.circle(at(r), 0.12, n=30, fill="#F3E3CF", color=PO4, width=0.8)
+            c.circle(at(q), 0.15, n=30, fill=PO4, color="ink", width=0.6)
     for q in COLUMN:
-        if q[2] < 0.4:
-            c.circle(at(q), 0.25, n=40, fill=tint(CA, 0.25), width=0.8)
+        if q[2] < 0.4 or q[2] > 0.6:                                                    # two columns, the ions of each one behind the other
+            c.circle(at(q), 0.21, n=40, fill=tint(CA, 0.25), width=0.8)
     rings = around(TRIANGLE)
     for x, y in CORNERS:
         for z in (0.25, 0.75):
@@ -115,16 +115,16 @@ def box(c):
             assert len(three) == 3
             c.path([at(q) for q in three], closed=True, color=CA, width=1.0, dash="solid" if z > 0.5 else "dashed")
             for q in three:
-                c.circle(at(q), 0.25, n=40, fill=tint(CA, 0.25), width=0.8)
-        c.circle(at((x, y, 0)), 0.27, n=40, fill=OH, width=0.8)
-    c.label(at((0.5, 0, 0)), r"\text{941.7 pm}", pos="below", gap=9, size="footnotesize")
+                c.circle(at(q), 0.21, n=40, fill=tint(CA, 0.25), width=0.8)
+        c.circle(at((x, y, 0)), 0.22, n=40, fill=OH, width=0.8)
     c.text((10.1, 6.4), STRUT + "inside one box", pos="right", gap=0, size="footnotesize", color="muted")
     for i, (n, f, colour) in enumerate(((10, r"Ca^{2+}", tint(CA, 0.25)), (6, r"PO_4^{3-}", PO4), (2, "OH^-", OH))):
         y = 5.55 - 0.85 * i
         c.circle((10.4, y), 0.22, n=40, fill=colour, width=0.8)
         c.label((11.4, y), str(n), pos="left", gap=0, size="large")
         c.label((11.65, y), rf"\mathrm{{{f}}}", pos="right", gap=0)
-    words(c, 10.1, 2.55, ("The channel goes", "straight to the back,", "with the hydroxide", "ions one behind", "the other."), color="muted")
+    c.text((10.1, 3.0), STRUT + "each side 941.7 pm", pos="right", gap=0, size="footnotesize")
+    words(c, 10.1, 2.25, ("The channel goes", "straight to the back,", "with the hydroxide", "ions one behind", "the other."), color="muted")
 
 
 @figure("i1-06-tooth-and-ph", size=(FULL, 3.1), kind="graph",
@@ -202,14 +202,14 @@ def cell(c):
     dot = lambda x, y, r=0.13: c.circle((x, y), r, n=24, fill=CA, color="ink", width=0.6)
     for i in range(23):
         for j in range(4):
-            x, y = 0.6 + 0.55 * i + 0.17 * ((i * 7 + j * 5) % 3), 4.35 + 0.5 * j + 0.12 * ((i * 3 + j) % 3)
+            x, y = 0.6 + 0.55 * i + 0.08 * ((i * 7 + j * 5) % 3), 4.35 + 0.5 * j + 0.12 * ((i * 3 + j) % 3)
             if not (j == 3 and x < 6.4) and not (j == 0 and any(abs(x - u) < 0.75 for u in (2.6, 10.6))):
                 dot(x, y)
-    for p in ((5.0, 1.55), (0.8, 1.9)):
+    for p in ((8.6, 1.25), (0.8, 1.9)):
         dot(*p)
     c.rounded_rect(1.95, a - 0.3, 3.25, b + 0.3, 0.25, fill="#9CC5A1", width=1.0)
     c.arrow((2.6, a - 1.0), (2.6, b + 0.9), width=3, color=DOWN)
-    c.text((3.45, 1.95), STRUT + "pump, takes energy", pos="right", gap=0, size="footnotesize")
+    words(c, 3.45, 2.15, ("pump,", "takes energy"))
     for x, open_ in ((7.0, 0), (10.6, 1)):
         w = 0.42 if open_ else 0.06
         c.rounded_rect(x - 0.55 - w, a - 0.2, x - w, b + 0.2, 0.15, fill="#C9B6E4", width=1.0)
@@ -236,19 +236,19 @@ def gaps(c):
     hole = lambda x, y, w=1.3: card(c, x, y - 0.29, x + w, y + 0.29, fill=WATER)
     for i, (f, n, q) in enumerate(((r"Ca^{2+}", "10", None), (r"PO_4^{3-}", None, "18-"), ("OH^-", "2", None))):
         y = 3.85 - 0.85 * i
-        c.segment((0.2, y + 0.42), (12.0, y + 0.42), color="light", width=0.9)
+        c.segment((0.2, y + 0.42), (8.6, y + 0.42), color="light", width=0.9)
         c.label((cols[0], y), rf"\mathrm{{{f}}}", pos="right", gap=0)
         for x, v in ((cols[1], n), (cols[2], q)):
             if v:
-                c.label((x + 0.65, y), v if v[-1] != "-" else r"18\,-", pos="center")
+                c.label((x + 0.65, y), v if v[-1] != "-" else "18{-}", pos="center")
             else:
                 hole(x, y)
-    c.segment((0.2, 1.72), (12.0, 1.72), width=1.0)
+    c.segment((0.2, 1.72), (8.6, 1.72), width=1.0)
     c.text((cols[0], 1.2), STRUT + "one box", pos="right", gap=0)
     hole(cols[2], 1.2)
     c.text((cols[0], 0.42), STRUT + "mass of one mole of the box", pos="right", gap=0, size="footnotesize")
     hole(cols[2], 0.42)
     c.label((cols[2] + 1.45, 0.42), r"\text{g/mol}", pos="right", gap=0, size="footnotesize")
-    c.label((9.1, 3.0), r"\mathrm{Ca} = 40.08", pos="right", gap=0, size="footnotesize")
-    c.label((9.1, 2.5), r"\mathrm{PO_4} = 94.97", pos="right", gap=0, size="footnotesize")
-    c.label((9.1, 2.0), r"\mathrm{OH} = 17.01", pos="right", gap=0, size="footnotesize")
+    c.label((9.1, 3.85), r"\mathrm{Ca} = 40.08", pos="right", gap=0, size="footnotesize")
+    c.label((9.1, 3.0), r"\mathrm{PO_4} = 94.97", pos="right", gap=0, size="footnotesize")
+    c.label((9.1, 2.15), r"\mathrm{OH} = 17.01", pos="right", gap=0, size="footnotesize")

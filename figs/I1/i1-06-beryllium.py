@@ -68,13 +68,13 @@ def four(c):
     page(c, FULL, 2.75)
     k = 0.0088
     for x, m, r, places, d, name in ((3.2, "Be", 28, FOUR, 165, "four, at the corners of a tetrahedron"), (10.2, "Mg", 74, SIX, 211, "six, on six sides")):
-        crowd(c, x, 3.85, k, m, r, places, d)
-        c.text((x, 0.35), STRUT + name, size="footnotesize")
-    y = 0.95
+        crowd(c, x, 4.0, k, m, r, places, d)
+        c.text((x, 0.28), STRUT + name, size="footnotesize")
+    y = 0.78
     for x, d in ((3.2, 165), (10.2, 211)):
         c.arrow((x - 2.5, y), (x - 2.5 + k * d, y), both=True, width=0.9)
         c.text((x - 2.35 + k * d, y), STRUT + f"{d} pm to the oxygen", pos="right", gap=0, size="footnotesize")
-    for m, p, q in (("Be", (3.2, 6.3), (3.2, 4.0)), ("Mg", (8.6, 6.0), (9.85, 4.1))):
+    for m, p, q in (("Be", (3.2, 6.3), (3.2, 4.15)), ("Mg", (8.6, 6.0), (9.85, 4.25))):
         c.segment((p[0] + (0.2 if m == "Mg" else 0), p[1] - 0.25), q, width=0.8)
         c.label(p, rf"\mathrm{{{m}^{{2+}}}}", pos="center")
     c.text((6.0, 6.3), STRUT + "one scale", size="footnotesize", color="muted")

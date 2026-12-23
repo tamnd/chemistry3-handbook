@@ -74,23 +74,23 @@ def roads(c):
             "percent more. Sulfate with 230 pm beside the same two ions: 304 and 365 pm, 20 percent more.")
 def match(c):
     page(c, FULL, 2.7)
-    k = 0.0074
+    k = 0.005
     for x0, an, r, name, more in ((0.4, "F^-", FLUORIDE, "small anion", "29"), (6.5, r"SO_4^{2-}", SULFATE, "large anion", "20")):
         d = [r + RADIUS[m] for m in ("Mg", "Ba")]
         assert round(100 * (d[1] / d[0] - 1)) == int(more)
         for i, m in enumerate(("Mg", "Ba")):
-            y = (4.95, 1.75)[i]
-            u = x0 + k * SULFATE if r > 200 else x0 + 1.2
+            y = (5.02, 2.02)[i]
+            u = x0 + k * SULFATE
             v = u + k * d[i]
             ball(c, u, y, k * r, an, ANION)
             ball(c, v, y, k * RADIUS[m], m + "^{2+}", CATION[m], size="footnotesize" if m == "Ba" else "scriptsize")
-            low = y - (1.2 if r < 200 else 1.0)
+            low = y - 1.33
             for q in (u, v):
-                c.segment((q, y - 0.38), (q, low - 0.1), color="muted", width=0.6, dash="dashed")
+                c.segment((q, y - 0.3), (q, low - 0.1), color="muted", width=0.6, dash="dashed")
             c.arrow((u, low), (v, low), width=0.9, both=True)
             c.text(((u + v) / 2, low - 0.26), STRUT + f"{d[i]} pm", size="footnotesize")
-        c.text((x0 + (2.0 if r < 200 else 2.4), 6.6), STRUT + name)
-        x = x0 + (4.05 if r < 200 else 5.05)
+        c.text((x0 + 1.9, 6.6), STRUT + name)
+        x = x0 + (3.7 if r < 200 else 4.2)
         words(c, x, 3.55, ("distance", f"{more}\\,\\% longer"), color=MARK)
 
 
