@@ -85,7 +85,7 @@ Lúc đầu cả hai mũi tên của C chỉ sang phải. Trong 1/8 s, mũi tên
 :::
 
 ::: solution exr:wav-ppm-hz
-Một ppm là 400,13 Hz ở máy thứ nhất và 800 Hz ở máy thứ hai. Vậy 7,1 Hz là $7{,}1/400{,}13 = 0{,}0177$ ppm và $7{,}1/800 = 0{,}0089$ ppm. Bốn vạch có ba bước, và $3 \times 7{,}1 = \qty{21.3}{Hz}$. Chỗ của một nhóm tính bằng hertz tăng theo độ mạnh của nam châm, nên ppm là đơn vị giữ nguyên. Bước thì đến từ các nam châm nhỏ ở bên cạnh. Độ mạnh của chúng không phụ thuộc vào nam châm lớn, nên ở đây hertz giữ nguyên. Trong nam châm mạnh hơn, các nhóm hẹp hơn so với khoảng cách giữa chúng, và ít nhóm chồng lên nhau hơn.
+Một ppm là 400,13 Hz ở máy thứ nhất và 800 Hz ở máy thứ hai. Vậy 7,1 Hz là $7{,}1/400{,}13 = 0{,}0177$ ppm và $7{,}1/800 = 0{,}0089$ ppm. Bốn vạch có ba bước, và $3 \times 7{,}1 = \qty{21.3}{Hz}$. Chỗ của một nhóm tính bằng héc tăng theo độ mạnh của nam châm, nên ppm là đơn vị giữ nguyên. Bước thì đến từ các nam châm nhỏ ở bên cạnh. Độ mạnh của chúng không phụ thuộc vào nam châm lớn, nên ở đây héc giữ nguyên. Trong nam châm mạnh hơn, các nhóm hẹp hơn so với khoảng cách giữa chúng, và ít nhóm chồng lên nhau hơn.
 :::
 
 ::: answer exr:wav-co2-bend
@@ -217,7 +217,7 @@ Tần số của ánh sáng là $\const[4]{c}$ chia cho bước sóng. Một tha
 ::: solution exr:wav-pulse
 1. Tần số là $\const[4]{c}/\qty{620}{nm} = \qty{484}{THz}$. Trong 100 fs, đó là 48 lần dao động.
 2. $1/\qty{100}{fs} = \qty{1.0e13}{Hz}$, hay 10 THz. Chia cho $\const[4]{c}$ thì được \qty{3.3e4}{1/m}, hay 330 cm⁻¹. So với 484 THz đó là 2,1 phần trăm, và 2,1 phần trăm của 620 nm là 13 nm. Đây là một ước lượng. Con số chính xác phụ thuộc vào hình dạng của chớp sáng. Một chớp ngắn như thế không thể có một màu thuần, và không laser nào tốt hơn thay đổi được điều đó.
-3. $1/\qty{14.2}{fs} = \qty{70.4}{THz}$, và đó là 2349 cm⁻¹. Phải như vậy thôi. Một chớp dài bằng một lần dao động có bề rộng là một chia cho thời gian của lần dao động ấy, mà một chia cho thời gian ấy chính là tần số của dao động. Muốn thấy các nguyên tử chuyển động *khi nào*, bạn phải dùng ánh sáng trải rộng trên khoảng bằng ấy hertz như tần số của dao động. Cũng quy tắc này đã không cho ta thấy bảy vạch trong một phần mười giây.
+3. $1/\qty{14.2}{fs} = \qty{70.4}{THz}$, và đó là 2349 cm⁻¹. Phải như vậy thôi. Một chớp dài bằng một lần dao động có bề rộng là một chia cho thời gian của lần dao động ấy, mà một chia cho thời gian ấy chính là tần số của dao động. Muốn thấy các nguyên tử chuyển động *khi nào*, bạn phải dùng ánh sáng trải rộng trên khoảng bằng ấy héc như tần số của dao động. Cũng quy tắc này đã không cho ta thấy bảy vạch trong một phần mười giây.
 :::
 
 ::: answer exr:wav-same-size

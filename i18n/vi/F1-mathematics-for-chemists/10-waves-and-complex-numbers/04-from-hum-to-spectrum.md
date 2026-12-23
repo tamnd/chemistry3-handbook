@@ -31,7 +31,7 @@ Một tín hiệu $s(t)$ bắt đầu ở $t = 0$ và tắt dần. **Biến đ�
 $$ S(\nu) = \int_0^\infty s(t)\,\mathrm{e}^{-\mathrm{i}2\pi\nu t}\,\mathrm{d}t. $$ {#eq:wav-fourier}
 :::
 
-Hãy đọc nó từ trong ra. Tín hiệu thì đã cho. Thừa số thứ hai chạy theo với tần số $\nu$. Tích phân cộng những gì còn lại. Với mỗi $\nu$, kết quả là một số phức, một mũi tên. Điện áp nhân thời gian là $\mathrm{V\,s}$, hay vôn trên hertz: $S$ cho biết có bao nhiêu tín hiệu ứng với mỗi hertz của trục. (Ở các chương khác, chữ $S$ là entropy. Hai thứ ấy không liên quan gì với nhau.)
+Hãy đọc nó từ trong ra. Tín hiệu thì đã cho. Thừa số thứ hai chạy theo với tần số $\nu$. Tích phân cộng những gì còn lại. Với mỗi $\nu$, kết quả là một số phức, một mũi tên. Điện áp nhân thời gian là $\mathrm{V\,s}$, hay vôn trên héc: $S$ cho biết có bao nhiêu tín hiệu ứng với mỗi héc của trục. (Ở các chương khác, chữ $S$ là entropy. Hai thứ ấy không liên quan gì với nhau.)
 
 ## Vạch của một nốt tắt dần {#sec:wav-line}
 
@@ -54,7 +54,7 @@ Phần thực của vạch với $\tau = \qty{0.5}{s}$. Độ cao của nó là 
 
 Đường cong của @fig:wav-line-shape có tên là [vạch Lorentz]{.idx}. Bạn gặp nó ở mọi nơi có một dao động tắt dần theo hàm mũ, từ một hạt nhân trong nam châm đến một phân tử phát ra ánh sáng.
 
-::: example ex:wav-width (Từ giây sang hertz)
+::: example ex:wav-width (Từ giây sang héc)
 Một tiếng ngân tắt dần với $\tau = \qty{0.5}{s}$. Các vạch của nó rộng bao nhiêu? Có gì thay đổi nếu nó tắt nhanh gấp năm lần?
 $$ \frac{1}{\pi \times \qty{0.5}{s}} = \qty{0.64}{Hz}, \qquad \frac{1}{\pi \times \qty{0.1}{s}} = \qty{3.2}{Hz}. $$
 Trong một máy đo phổ 400 MHz, bề rộng thứ hai là 0,008 ppm. Các vạch của ethanol cách nhau 7,1 Hz, nên trong cả hai trường hợp bạn vẫn thấy bốn vạch và ba vạch. Với $\tau = \qty{0.02}{s}$ thì bề rộng là 16 Hz, và mỗi nhóm nhoè thành một cái bướu.
@@ -72,7 +72,7 @@ Phổ là một số phức cho mỗi tần số. Hai phần của nó dùng đ�
 
 Ta đã giả thiết rằng nốt bắt đầu ở góc không. Nếu nó bắt đầu với pha $\varphi$, mỗi giá trị đọc được nhân với $\mathrm{e}^{\mathrm{i}\varphi}$, và cả phổ cũng vậy. Hai phần trộn vào nhau. Khi ấy phần thực không còn là một đỉnh gọn gàng nữa, như trong @fig:wav-real-and-imaginary (b), và với 180° thì nó còn lộn ngược xuống.
 
-Điều này xảy ra trong mọi phép đo thật, vì một lí do đơn giản. Máy không thể nghe trong lúc nó đang phát xung. Giả sử nó bắt đầu nghe muộn 10 µs. Trong thời gian này một mũi tên 1410 Hz đã quay $360^\circ \times 1410 \times 0{,}000010 = 5{,}1^\circ$, và một mũi tên 422 Hz đã quay 1,5°. Mỗi vạch bắt đầu với một pha riêng. Dù vậy không có gì mất đi. Cả số phức vẫn còn đó, nên nhà hoá học, hoặc chương trình, nhân phổ với $\mathrm{e}^{-\mathrm{i}\varphi}$ và dựng các vạch đứng thẳng trở lại. Khi bắt đầu muộn, pha tăng đều dọc theo trục, 0,0036° cho mỗi hertz, nên mỗi tần số có $\varphi$ riêng của mình. Nếu mọi nốt bắt đầu với cùng một pha, một thừa số là đủ cho cả phổ. Nếu trong tệp chỉ có phần thực thì bạn không làm được phép nhân này. Phần ảo không phải là đồ thừa. Nhờ nó mà ta sửa được đỉnh.
+Điều này xảy ra trong mọi phép đo thật, vì một lí do đơn giản. Máy không thể nghe trong lúc nó đang phát xung. Giả sử nó bắt đầu nghe muộn 10 µs. Trong thời gian này một mũi tên 1410 Hz đã quay $360^\circ \times 1410 \times 0{,}000010 = 5{,}1^\circ$, và một mũi tên 422 Hz đã quay 1,5°. Mỗi vạch bắt đầu với một pha riêng. Dù vậy không có gì mất đi. Cả số phức vẫn còn đó, nên nhà hoá học, hoặc chương trình, nhân phổ với $\mathrm{e}^{-\mathrm{i}\varphi}$ và dựng các vạch đứng thẳng trở lại. Khi bắt đầu muộn, pha tăng đều dọc theo trục, 0,0036° cho mỗi héc, nên mỗi tần số có $\varphi$ riêng của mình. Nếu mọi nốt bắt đầu với cùng một pha, một thừa số là đủ cho cả phổ. Nếu trong tệp chỉ có phần thực thì bạn không làm được phép nhân này. Phần ảo không phải là đồ thừa. Nhờ nó mà ta sửa được đỉnh.
 
 ## Đếm các nguyên tử {#sec:wav-area}
 
@@ -93,7 +93,7 @@ Trái: ba nốt bắt đầu ở cùng độ cao và tắt dần với 0,2, 0,4 
 
 ## Đọc phổ của ethanol {#sec:wav-read}
 
-@fig:wav-ethanol-spectrum là toàn bộ phổ của tiếng ngân của ta. Dưới nó có hai trục. Trục dưới ghi tần số bằng hertz, đúng như phép tính cho ra. Trục kia ghi độ chuyển dịch bằng ppm, và đó là trục mà các nhà hoá học in ra. Nó chạy ngược: theo quy ước, 0 ở bên phải, và các con số tăng về bên trái. Đơn vị của nó có một lí do hay. Tính bằng ppm, một vạch ở cùng một chỗ trong nam châm mạnh hay yếu bất kì.
+@fig:wav-ethanol-spectrum là toàn bộ phổ của tiếng ngân của ta. Dưới nó có hai trục. Trục dưới ghi tần số bằng héc, đúng như phép tính cho ra. Trục kia ghi độ chuyển dịch bằng ppm, và đó là trục mà các nhà hoá học in ra. Nó chạy ngược: theo quy ước, 0 ở bên phải, và các con số tăng về bên trái. Đơn vị của nó có một lí do hay. Tính bằng ppm, một vạch ở cùng một chỗ trong nam châm mạnh hay yếu bất kì.
 
 ::: figure fig:wav-ethanol-spectrum {fig=f1-10-ethanol-spectrum width=1}
 Phổ tính ra của ethanol. Thang trên: độ chuyển dịch bằng ppm, tăng về bên trái. Thang dưới: tần số sau khi đã trừ tần số cố định.

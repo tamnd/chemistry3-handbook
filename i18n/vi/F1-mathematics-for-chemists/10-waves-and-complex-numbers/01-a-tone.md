@@ -18,7 +18,7 @@ Bạn phải nói bao nhiêu điều về một nốt để một người bạn
 Một nốt và ba con số của nó. Biên độ là một độ cao, một lần dao động mất thời gian $1/\nu$, và pha cho biết nốt đang ở chỗ nào của dao động khi đồng hồ bắt đầu chạy.
 :::
 
-Con số thứ nhất là độ cao của đỉnh sóng so với đường giữa. Nó được gọi là [biên độ]{.idx}, và ta viết $s_0$. Con số thứ hai là [tần số]{.idx} $\nu$ (đọc là "nu"), tức là số dao động trọn vẹn trong một giây. Đơn vị của nó là $1/\mathrm{s}$, và với dao động thì đơn vị này có tên là hertz, Hz. Một nốt 440 Hz cần $1/440$ giây cho một lần dao động, tức là 2,27 ms. Thời gian này là [chu kì]{.idx}.
+Con số thứ nhất là độ cao của đỉnh sóng so với đường giữa. Nó được gọi là [biên độ]{.idx}, và ta viết $s_0$. Con số thứ hai là [tần số]{.idx} $\nu$ (đọc là "nu"), tức là số dao động trọn vẹn trong một giây. Đơn vị của nó là $1/\mathrm{s}$, và với dao động thì đơn vị này có tên là héc, Hz. Một nốt 440 Hz cần $1/440$ giây cho một lần dao động, tức là 2,27 ms. Thời gian này là [chu kì]{.idx}.
 
 Con số thứ ba trả lời một câu hỏi dễ bị quên. Nốt đang ở đâu khi đồng hồ bắt đầu chạy? Trên đỉnh, trên đường đi xuống, hay ở đáy? Ta nói điều đó bằng một góc $\varphi$ ("phi"), gọi là [pha]{.idx}. Một dao động trọn vẹn là một vòng đầy, $2\pi$.
 
@@ -26,7 +26,7 @@ Cả ba cùng làm nên tín hiệu $s$ tại mỗi thời điểm $t$:
 
 $$ s(t) = s_0\,\cos(2\pi\nu t + \varphi). $$ {#eq:wav-tone}
 
-Hãy đọc dấu ngoặc từ trong ra. Tích $\nu t$ là hertz nhân với giây, một số không có đơn vị: nó đếm số dao động từ lúc đầu. Mỗi dao động là một góc $2\pi$, nên $2\pi\nu t$ là góc mà nốt đã đi qua. Pha là góc nó đã có sẵn lúc đầu. Nhiều sách viết $\omega$ ("omega") cho $2\pi\nu$ và gọi nó là tần số góc. Khi ấy trong ngoặc là $\omega t + \varphi$.
+Hãy đọc dấu ngoặc từ trong ra. Tích $\nu t$ là héc nhân với giây, một số không có đơn vị: nó đếm số dao động từ lúc đầu. Mỗi dao động là một góc $2\pi$, nên $2\pi\nu t$ là góc mà nốt đã đi qua. Pha là góc nó đã có sẵn lúc đầu. Nhiều sách viết $\omega$ ("omega") cho $2\pi\nu$ và gọi nó là tần số góc. Khi ấy trong ngoặc là $\omega t + \varphi$.
 
 ::: example ex:wav-one-reading (Một lần đọc của một nốt)
 Một nốt có biên độ 2,0 mV, tần số 422 Hz và pha bằng không. Máy chỉ bao nhiêu tại 1,0 ms sau lúc đầu?
@@ -121,7 +121,7 @@ Bạn có thấy được phách của hai vạch kề nhau không? @fig:wav-bea
 Phần đầu của tiếng ngân tính ra. Sau 0,070 s, các nốt trong mỗi nhóm triệt tiêu nhau, và sau 0,141 s chúng lại cùng nhịp. Từng lần dao động ở đây sát nhau quá nên không nhìn thấy được.
 :::
 
-Đây không chỉ là một hình đẹp. Hai vạch kề nhau khác nhau 7,1 Hz, mà cả hai đều quay ở 400 triệu hertz. Muốn tìm hiệu bằng cách đo từng vạch, bạn cần độ chính xác một phần trong 56 triệu. Phách cho biết hiệu ấy bằng một cái đồng hồ chậm. Máy cũng đưa 400 triệu xuống 422 bằng cách này. Nó cho tín hiệu tạo phách với một nốt đều đặn của chính nó, rồi ghi lại phần chậm.
+Đây không chỉ là một hình đẹp. Hai vạch kề nhau khác nhau 7,1 Hz, mà cả hai đều quay ở 400 triệu héc. Muốn tìm hiệu bằng cách đo từng vạch, bạn cần độ chính xác một phần trong 56 triệu. Phách cho biết hiệu ấy bằng một cái đồng hồ chậm. Máy cũng đưa 400 triệu xuống 422 bằng cách này. Nó cho tín hiệu tạo phách với một nốt đều đặn của chính nó, rồi ghi lại phần chậm.
 
 ::: check chk:a-tone
 1. Một nốt có các đỉnh sóng ở 1,5 ms, 4,0 ms và 6,5 ms. Chu kì và tần số của nó là bao nhiêu? Pha của nó là bao nhiêu, nếu bạn lấy nó trong khoảng từ $-\pi$ đến $\pi$?

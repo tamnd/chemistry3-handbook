@@ -55,7 +55,7 @@ Một bản ghi 3,4 s chứa một tiếng ngân tắt dần với $\tau$ = 0,50
 ## Hai ý cùng lúc
 
 ::: exercise exr:wav-forks {level=2 kind=data}
-Một âm thoa cho 440 Hz [@wikipediatuningfork2026]. Một cái thứ hai đã mất nhãn. @fig:wav-prob-beats vẽ âm thanh của cả hai cùng ngân. Hai biên độ là bao nhiêu? Hai âm thoa khác nhau bao nhiêu hertz?
+Một âm thoa cho 440 Hz [@wikipediatuningfork2026]. Một cái thứ hai đã mất nhãn. @fig:wav-prob-beats vẽ âm thanh của cả hai cùng ngân. Hai biên độ là bao nhiêu? Hai âm thoa khác nhau bao nhiêu héc?
 
 Rồi có người gắn một chút đất sét lên âm thoa thứ hai, làm nó rung chậm hơn. Bây giờ âm thanh chỉ to lên một lần trong 0,50 s. Trước đó tần số của âm thoa thứ hai là bao nhiêu, và bây giờ là bao nhiêu?
 :::
