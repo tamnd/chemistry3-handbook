@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.32pt" height="227.07pt" viewBox="0 0 375.32 227.07">
 <!-- figure a1-14-lab-morning-chart from figs/A1/a1-14-lab-morning-chart.py, function mornings; fig:qua-lab-chart -->
-<metadata id="m3-figure">{"name": "a1-14-lab-morning-chart", "source": "figs/A1/a1-14-lab-morning-chart.py", "function": "mornings", "labels": ["fig:qua-lab-chart"], "sha256": "cc50f5b046aa32ab9471a7e6111633472445480bcceeb86d50a78b021fde8189", "kind": "graph", "alt": "Above, a chart of twenty mornings. The first ten points lie between minus 0.017 and plus 0.018 gram, with limits at 0.036 gram on both sides. Of the next ten only day 15 is outside, at plus 0.047. Below, an empty chart with twenty days and a middle line, for the points of the reader."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-lab-morning-chart", "source": "figs/A1/a1-14-lab-morning-chart.py", "function": "mornings", "labels": ["fig:qua-lab-chart"], "sha256": "bc066aa74fc0ec3f1b823d273524af68cc2e52c1e31a12da94d8f24553de9421", "kind": "graph", "alt": "Above, a chart of twenty mornings. The first ten points lie between minus 0.017 and plus 0.018 gram, with limits at 0.036 gram on both sides. Of the next ten only day 15 is outside, at plus 0.047. Below, an empty chart with twenty days and a middle line, for the points of the reader."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,10 +264,10 @@
 <use xlink:href="#glyph-1-2" x="32.106" y="162.005"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-8" x="9.603" y="33.92"/>
-<use xlink:href="#glyph-1-6" x="14.068" y="33.92"/>
-<use xlink:href="#glyph-1-14" x="17.39" y="33.92"/>
-<use xlink:href="#glyph-1-4" x="21.471" y="33.92"/>
+<use xlink:href="#glyph-1-8" x="9.603" y="14.949"/>
+<use xlink:href="#glyph-1-6" x="14.068" y="14.949"/>
+<use xlink:href="#glyph-1-14" x="17.39" y="14.949"/>
+<use xlink:href="#glyph-1-4" x="21.471" y="14.949"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-21" x="15.524" y="132.758"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-14-what-two-controls-cannot from figs/A1/a1-14-what-two-controls-cannot.py, function cannot; fig:qua-cannot -->
-<metadata id="m3-figure">{"name": "a1-14-what-two-controls-cannot", "source": "figs/A1/a1-14-what-two-controls-cannot.py", "function": "cannot", "labels": ["fig:qua-cannot"], "sha256": "f6aa789d43a89bff429f6e983436b1e007f7e1d4a53c194e02f24098c91b77b1", "kind": "graph", "alt": "Two charts with a diagonal. Left two controls at small contents, each with a bar. All lines through the bars form a fan that is narrow between the controls and very wide at the sample far to the right. Right a cloud of points around the diagonal, and a line through two of them that misses most of the others."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-what-two-controls-cannot", "source": "figs/A1/a1-14-what-two-controls-cannot.py", "function": "cannot", "labels": ["fig:qua-cannot"], "sha256": "ada2c8d9153b43ba009db24904f78caa46b939a70b13765aa2900631be96d7fa", "kind": "graph", "alt": "Two charts with a diagonal. Left two controls at small contents, each with a bar. All lines through the bars form a fan that is narrow between the controls and very wide at the sample far to the right. Right a cloud of points around the diagonal, and a line through two of them that misses most of the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,7 +123,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 213.48 -152.87 L 213.48 -27.02 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#1f2328" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 3.4 0 L 0.83 0.94 L 1.68 0 L 0.83 -0.93 Z M 3.4 0 " transform="matrix(0, -0.998, -0.998, 0, 211.228, 31.105)"/>
 <path fill="none" stroke-width="0.996" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 25.09 -152.87 L 180 -28.21 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
-<path fill="#f6dee4" d="M 26.31 155.11 L 60.81 124.91 L 138.83 87.24 L 138.83 37.02 L 60.81 124.91 L 26.31 141.6 Z M 26.31 155.11 "/>
+<path fill="#f6dee4" d="M 26.31 141.6 L 45.79 132.18 L 75.8 108.03 L 138.83 37.02 L 138.83 87.24 L 75.8 117.67 L 45.79 141.82 L 33.95 155.11 L 26.31 155.11 Z M 26.31 141.6 "/>
 <path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 47.65 -139.55 L 47.65 -129.88 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#b45309" stroke-width="0.697" stroke="#ffffff" stroke-miterlimit="10" d="M 44.33 -137.96 L 51 -137.96 L 51 -131.47 L 44.33 -131.47 Z M 44.33 -137.96 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="none" stroke-width="1.594" stroke="#b45309" stroke-miterlimit="10" d="M 77.73 -115.34 L 77.73 -105.68 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>

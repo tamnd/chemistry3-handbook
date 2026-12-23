@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-14-kilogram-twelve-years from figs/A1/a1-14-kilogram-twelve-years.py, function years; fig:qua-kilogram -->
-<metadata id="m3-figure">{"name": "a1-14-kilogram-twelve-years", "source": "figs/A1/a1-14-kilogram-twelve-years.py", "function": "years", "labels": ["fig:qua-kilogram"], "sha256": "cba88df6e6910733323c283a5d6e9caee9a1bdd20debb0920cce9238d3a97dc6", "kind": "graph", "alt": "217 points from November 1975 to June 1988, between minus 0.12 and plus 0.15 mg. The limits lie at 0.092 mg on both sides. Before 1985 the points lie around zero. After it most lie above zero, but only two are above the upper limit, one in 1986 and one in 1987."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-kilogram-twelve-years", "source": "figs/A1/a1-14-kilogram-twelve-years.py", "function": "years", "labels": ["fig:qua-kilogram"], "sha256": "f6183e3dcb811d4d7fb0dbc234f243f06bd09318c884c128c3f4691d15f97289", "kind": "graph", "alt": "217 points from November 1975 to June 1988, between minus 0.12 and plus 0.15 mg. The limits lie at 0.092 mg on both sides. Before 1985 the points lie around zero. After it most lie above zero, but only two are above the upper limit, one in 1986 and one in 1987."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -271,8 +271,7 @@
 <path fill="#1d4ed8" d="M 307.04 117.3 C 307.04 116.49 306.36 115.84 305.51 115.84 C 304.67 115.84 303.98 116.49 303.98 117.3 C 303.98 118.12 304.67 118.78 305.51 118.78 C 306.36 118.78 307.04 118.12 307.04 117.3 Z M 307.04 117.3 "/>
 <path fill="#1d4ed8" d="M 307.41 59.95 C 307.41 59.14 306.72 58.48 305.88 58.48 C 305.04 58.48 304.35 59.14 304.35 59.95 C 304.35 60.77 305.04 61.43 305.88 61.43 C 306.72 61.43 307.41 60.77 307.41 59.95 Z M 307.41 59.95 "/>
 <path fill="#1d4ed8" d="M 307.49 92.48 C 307.49 91.66 306.81 91 305.96 91 C 305.12 91 304.44 91.66 304.44 92.48 C 304.44 93.29 305.12 93.95 305.96 93.95 C 306.81 93.95 307.49 93.29 307.49 92.48 Z M 307.49 92.48 "/>
-<path fill="#be123c" d="M 307.55 75.71 C 307.55 74.89 306.86 74.23 306.02 74.23 C 305.18 74.23 304.49 74.89 304.49 75.71 C 304.49 76.52 305.18 77.18 306.02 77.18 C 306.86 77.18 307.55 76.52 307.55 75.71 Z M 307.55 75.71 "/>
-<path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 312.1 -73.28 C 312.1 -71.34 310.49 -69.76 308.5 -69.76 C 306.51 -69.76 304.9 -71.34 304.9 -73.28 C 304.9 -75.22 306.51 -76.79 308.5 -76.79 C 310.49 -76.79 312.1 -75.22 312.1 -73.28 Z M 312.1 -73.28 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
+<path fill="#1d4ed8" d="M 307.55 75.71 C 307.55 74.89 306.86 74.23 306.02 74.23 C 305.18 74.23 304.49 74.89 304.49 75.71 C 304.49 76.52 305.18 77.18 306.02 77.18 C 306.86 77.18 307.55 76.52 307.55 75.71 Z M 307.55 75.71 "/>
 <path fill="#be123c" d="M 307.55 49.95 C 307.55 49.13 306.86 48.47 306.02 48.47 C 305.18 48.47 304.49 49.13 304.49 49.95 C 304.49 50.75 305.18 51.41 306.02 51.41 C 306.86 51.41 307.55 50.75 307.55 49.95 Z M 307.55 49.95 "/>
 <path fill="none" stroke-width="0.996" stroke="#be123c" stroke-miterlimit="10" d="M 312.1 -47.45 C 312.1 -45.51 310.49 -43.94 308.5 -43.94 C 306.51 -43.94 304.9 -45.51 304.9 -47.45 C 304.9 -49.39 306.51 -50.97 308.5 -50.97 C 310.49 -50.97 312.1 -49.39 312.1 -47.45 Z M 312.1 -47.45 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <path fill="#1d4ed8" d="M 307.61 71.97 C 307.61 71.16 306.92 70.5 306.08 70.5 C 305.23 70.5 304.55 71.16 304.55 71.97 C 304.55 72.79 305.23 73.45 306.08 73.45 C 306.92 73.45 307.61 72.79 307.61 71.97 Z M 307.61 71.97 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.93pt" height="155.07pt" viewBox="0 0 373.93 155.07">
 <!-- figure a1-14-false-alarm-count from figs/A1/a1-14-false-alarm-count.py, function count; fig:qua-370 -->
-<metadata id="m3-figure">{"name": "a1-14-false-alarm-count", "source": "figs/A1/a1-14-false-alarm-count.py", "function": "count", "labels": ["fig:qua-370"], "sha256": "7eeaddecc4c1ccfab143ccf54258e8f63a1b325527d8c5d5aa3019a8973659f4", "kind": "graph", "alt": "A chart with 370 small points for 370 working days. All of them lie between the two limits except one, on day 283, which has a ring."}</metadata>
+<metadata id="m3-figure">{"name": "a1-14-false-alarm-count", "source": "figs/A1/a1-14-false-alarm-count.py", "function": "count", "labels": ["fig:qua-370"], "sha256": "53c64cca29c7ed02c718e6ef415066c0ab943cf918ed17791f2275e6c8a99895", "kind": "graph", "alt": "A chart with 370 small points for 370 working days. All of them lie between the two limits except one, on day 283, which has a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -486,42 +486,42 @@
 <use xlink:href="#glyph-1-2" x="19.742" y="110.995"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-5" x="159.85" y="115.262"/>
-<use xlink:href="#glyph-0-6" x="164.681" y="115.262"/>
-<use xlink:href="#glyph-0-7" x="169.173" y="115.262"/>
-<use xlink:href="#glyph-0-8" x="171.989" y="115.262"/>
-<use xlink:href="#glyph-0-9" x="176.785" y="115.262"/>
-<use xlink:href="#glyph-0-5" x="179.2" y="115.262"/>
-<use xlink:href="#glyph-0-10" x="184.031" y="115.262"/>
+<use xlink:href="#glyph-0-5" x="159.85" y="118.418"/>
+<use xlink:href="#glyph-0-6" x="164.681" y="118.418"/>
+<use xlink:href="#glyph-0-7" x="169.173" y="118.418"/>
+<use xlink:href="#glyph-0-8" x="171.989" y="118.418"/>
+<use xlink:href="#glyph-0-9" x="176.785" y="118.418"/>
+<use xlink:href="#glyph-0-5" x="179.2" y="118.418"/>
+<use xlink:href="#glyph-0-10" x="184.031" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-11" x="190.716" y="115.262"/>
-<use xlink:href="#glyph-0-12" x="197.373" y="115.262"/>
-<use xlink:href="#glyph-0-13" x="201.447" y="115.262"/>
+<use xlink:href="#glyph-0-11" x="190.716" y="118.418"/>
+<use xlink:href="#glyph-0-12" x="197.373" y="118.418"/>
+<use xlink:href="#glyph-0-13" x="201.447" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-11" x="207.151" y="115.262"/>
-<use xlink:href="#glyph-0-14" x="213.809" y="115.262"/>
+<use xlink:href="#glyph-0-11" x="207.151" y="118.418"/>
+<use xlink:href="#glyph-0-14" x="213.809" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-6" x="217.062" y="115.262"/>
-<use xlink:href="#glyph-0-5" x="221.554" y="115.262"/>
-<use xlink:href="#glyph-0-10" x="226.385" y="115.262"/>
+<use xlink:href="#glyph-0-6" x="217.062" y="118.418"/>
+<use xlink:href="#glyph-0-5" x="221.554" y="118.418"/>
+<use xlink:href="#glyph-0-10" x="226.385" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-6" x="233.061" y="115.262"/>
-<use xlink:href="#glyph-0-5" x="237.553" y="115.262"/>
+<use xlink:href="#glyph-0-6" x="233.061" y="118.418"/>
+<use xlink:href="#glyph-0-5" x="237.553" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-7" x="244.612" y="115.262"/>
-<use xlink:href="#glyph-0-8" x="247.428" y="115.262"/>
-<use xlink:href="#glyph-0-9" x="252.224" y="115.262"/>
-<use xlink:href="#glyph-0-13" x="254.639" y="115.262"/>
+<use xlink:href="#glyph-0-7" x="244.612" y="118.418"/>
+<use xlink:href="#glyph-0-8" x="247.428" y="118.418"/>
+<use xlink:href="#glyph-0-9" x="252.224" y="118.418"/>
+<use xlink:href="#glyph-0-13" x="254.639" y="118.418"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-15" x="260.343" y="115.262"/>
-<use xlink:href="#glyph-0-12" x="264.853" y="115.262"/>
-<use xlink:href="#glyph-0-16" x="268.926" y="115.262"/>
+<use xlink:href="#glyph-0-15" x="260.343" y="118.418"/>
+<use xlink:href="#glyph-0-12" x="264.853" y="118.418"/>
+<use xlink:href="#glyph-0-16" x="268.926" y="118.418"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-11" x="313.201" y="147.413"/>

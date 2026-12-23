@@ -19,7 +19,7 @@ title: Answers
 ::: answer chk:qua-which-signal
 1. Story 1 is chart D, story 2 is chart A, story 3 is chart B, and story 4 is chart C.
 2. Up. The same amount of the analyte is in less water, so the concentration grows.
-3. A jump at the beginning of each month. No two fillings are quite the same, and the method did not change at all. So each filling gets a middle of its own, and for a few days the old bottle and the new one are measured side by side.
+3. A jump at the beginning of each month. No two fillings are exactly the same, and the method did not change at all. So each filling gets a middle of its own, and for a few days the old bottle and the new one are measured side by side.
 :::
 
 ::: answer chk:qua-who-is-who
@@ -235,7 +235,7 @@ The display shows 50.2 for everything between 50.15 and 50.25.
 ::: solution exr:qua-last-digit
 1. All ten are equal, so $s = 0$, and the three lines of the chart lie on each other. Each other value rings. The chart says "out of control" and it means nothing.
 2. *What the scale feels:* points that scatter by 0.02 g around a value, for example 50.21 g. *What it shows:* a flat line at 50.2, and one step up on the day when the point passes 50.25. For ten quiet days and then a jump without any change of the stone, the true value lies about one to two standard deviations below 50.25.
-3. From 50.15 to 50.25 the display does not change, so nearly 0.1 g can hide. If the value is just below 50.25, a hair is enough to change it.
+3. From 50.15 to 50.25 the display does not change, so nearly 0.1 g can hide. If the value is a little below 50.25, a hair is enough to change it.
 4. The drops fill the way to the next jump. If the display jumps at drop 7 today and at drop 5 tomorrow, the stone with its cup has become heavier by two drops. Now you count drops and not steps of the scale, and the limit is the scatter of 0.02 g and not the 0.1 g of the display.
 :::
 
