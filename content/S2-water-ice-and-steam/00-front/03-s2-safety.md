@@ -29,7 +29,7 @@ These rules stand behind the eight pictures. They hold for each lab and for the 
 
 - **Beside the child.** You are in arm's reach from the first step to the last. No child under six is in the room.
 - **Hot water and steam** are in no lab. The kettle stands only in a picture story. The steam at its spout is hot, and nobody sees it, so keep the child far from every kettle and pot.
-- **Hand-warm water** is in one lab, @lab:rai-box. You mix it at the tap, cold water first, and test it with the inside of your wrist. It never comes from a kettle.
+- **Hand-warm water** is the main thing in one lab, @lab:rai-box. In @lab:bck-three-shapes a little of it looses a block that sticks. You mix it at the tap, cold water first, and test it with the inside of your wrist. It never comes from a kettle.
 - **The freezer is yours.** Only you open it, put things in and take things out. No child plays near it or climbs into it.
 - **Nothing closed and no glass goes into a freezer.** Water needs more room when it freezes. A closed can, a closed bottle or a glass can burst. Take plastic, open at the top and at most three quarters full.
 - **Ice waits before a hand touches it.** Ice straight from the freezer can stick to skin. It lies on a plate until it is wet. Then the child touches it with dry fingers for a count of three, when the lab says so.

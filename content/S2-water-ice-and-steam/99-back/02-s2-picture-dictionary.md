@@ -19,7 +19,7 @@ Ask: When did you see this? Do not say: Learn the words. The last column has the
 | melt | ice turns into water | @sec:hard-then-wet | tan |
 | freeze | water turns into ice | @sec:ice-keeps-its-shape | đóng băng |
 | iceberg | a mountain of ice that floats in the sea | @sec:the-part-that-hides | núi băng |
-| steam | the clear part at the spout of a kettle | @sec:the-gap-at-the-spout | hơi nước |
+| steam | the clear, hot part at the spout of a kettle | @sec:the-gap-at-the-spout | hơi nước |
 | cloud | many tiny drops in the air, or tiny bits of ice | @sec:tiny-drops | mây |
 | condense | water from the air turns into drops | @sec:out-of-the-air | ngưng tụ |
 | dew | drops on the grass in the morning | @sec:cold-things-catch-drops | giọt sương |
@@ -38,5 +38,5 @@ Where is it now?
 In one place nobody can see it. Which one is that?
 
 ::: note {for=parents}
-Ask: How did the drop come to this place? Do not say: You forgot one. The eight places are the puddle, the ice, the kettle, the cloud, the can, the snowflake, the apple and the air. In the air the drop has a dashed line, because water in the air cannot be seen.
+Ask: How did the drop come to this place? Do not say: You forgot one. The eight places are the puddle, the ice, the kettle, the cloud, the can, the snowflake, the apple and the air. In the air the drop has a dashed line, because water in the air cannot be seen. The drop at the kettle is only in the picture. At home rule 5 holds, because the clear steam at the spout is hot.
 :::

@@ -36,7 +36,7 @@ For each word there is a thing to see at home. You did it before with a grown-up
 Each time you say two things. What did it look like before? Where is the water now?
 
 ::: note {for=parents}
-Ask: How do you know? Do not say: Quick, before it is dry. Do each one on a day of its own, and read the safety box of its lab again first. All its lines hold here too: only you open the freezer, nothing closed goes into it, one large block and no ice cube, and the can stays closed. No person has tried this page with a child yet, so do it first without the child.
+Ask: How do you know? Do not say: Quick, before it is dry. Do each one on a day of its own, and read the safety box of its lab again first. All its lines hold here too: only you open the freezer, nothing closed goes into it, one large block and no ice cube, and the can stays closed. Nobody under six is in the room, also not as a guest. A guest touches the ice only as the box says, wet and for a count of three. No person has tried this page with a child yet, so do it first without the child.
 :::
 
 ## Help the can {#sec:s2-help-the-can}
@@ -58,7 +58,7 @@ Is the air so dry that the can stays dry? Then take the picture in @sec:does-it-
 
 ## You have done it {#sec:s2-done}
 
-Go to a window. Where is water now? Name three places.
+Look out of a window. It stays closed. Where is water now? Name three places.
 
 ::: note {for=parents}
 It counts as done when the child has:
