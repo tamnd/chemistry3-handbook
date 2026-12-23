@@ -18,7 +18,7 @@ Each time a laboratory tells you a number about your blood, your water or your b
 
 ## Where it goes
 
-The base of this chapter, with its 0.12 percent, goes to work in Chapter 5, which also has the window of pH in which an indicator should stop it. How to choose the dye for this window is in Chapter 4. The dichromate comes back in Chapter 8 and the sodium chloride in Chapter 9. Chapter 12 has a kind of standard that is a mixture, for the pH. In Chapter 13 the four doubts of @sec:std-budget become one line in a longer budget.
+The base of this chapter, with its 0.12 percent, goes to work in Chapter 5, which also has the window of pH in which an indicator should stop it and the way to choose the dye for this window. The dichromate comes back in Chapter 8 and the sodium chloride in Chapter 9. Chapter 12 has a kind of standard that is a mixture, for the pH. In Chapter 13 the four doubts of @sec:std-budget become one line in a longer budget.
 
 ## Other books
 

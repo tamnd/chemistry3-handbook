@@ -10,7 +10,7 @@ You can. It is a titration, as in the chapters before this one. The solution in 
 
 This page tells how a laboratory works. Silver nitrate burns skin and eyes, and it is a danger for life in water [@pubchem2026]. So the people who do this wear glasses and gloves, and nothing of it goes down the sink.
 
-A curve in Chapter 6 went along an axis of pH, because the question was how much $\ce{H+}$ is left. Here the question is how much silver and how much chloride are left, so we take the same kind of number for them:
+A curve in Chapter 5 went along an axis of pH, because the question was how much $\ce{H+}$ is left. Here the question is how much silver and how much chloride are left, so we take the same kind of number for them:
 $$ \mathrm{pAg} = -\lg \frac{[\ce{Ag+}]}{\unit{mol/L}}, \qquad \mathrm{pCl} = -\lg \frac{[\ce{Cl-}]}{\unit{mol/L}} . $$
 As long as solid silver chloride is there, the two numbers have a fixed sum. From $K_\mathrm{sp} = 1.8 \times 10^{-10}$ (@law:sto-ksp) it follows that
 $$ \mathrm{pAg} + \mathrm{pCl} = 9.74 . $$ {#eq:grv-sum}
