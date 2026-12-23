@@ -31,7 +31,7 @@ Các hồ sơ P, R và U là những bản ghi 540, 520 và 515 của BMRB, do F
 1. *Vẽ* sáu nghi phạm và đếm số loại carbon của từng phân tử.
 2. *So sánh* với số vạch. Hãy nhớ chữ "nhiều nhất". Nghi phạm nào hợp với hồ sơ nào?
 3. *Các vùng.* Carbon của vòng mang một nguyên tử oxygen thì đứng gần 155. Một $\ce{CH2OH}$ đứng gần 65, và một $\ce{OCH3}$ đứng gần 55. Hãy viết những cái tên còn lại bên cạnh từng hồ sơ.
-4. *Quyết định.* Hai hồ sơ nào còn giữ hai cái tên mỗi bên?
+4. *Quyết định.* Hai hồ sơ nào mỗi bên còn giữ hai cái tên?
 5. *Nghĩ trước một bước.* Nhân chứng nào tách được hai cái tên này, và bạn sẽ hỏi gì?
 
 :::

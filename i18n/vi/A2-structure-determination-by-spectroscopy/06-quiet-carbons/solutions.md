@@ -139,7 +139,7 @@ Cả năm vạch lệch 2,68 ppm. Danh sách sai, vì dung môi trong đường 
 ::: solution exr:cnm-three-equal
 1. *1,2,3:* một gương, đi qua đỉnh 2 và đỉnh 5. Hai đỉnh đứng trên gương, và bốn đỉnh tạo thành hai cặp: 4. *1,2,4:* không có phép quay và không có phép gương: 6. *1,3,5:* quay một phần ba vòng đưa mỗi nhóm đến nhóm kế tiếp, nên có các đỉnh mang R và các đỉnh không mang: 2.
 2. Cộng thêm số loại của các nhóm: hai cho 1,2,3, ba cho 1,2,4, một cho 1,3,5. Vậy là 6, 9 và 3.
-3. Ba vạch không gạch bỏ chắc chắn được ai có *nhiều* loại hơn. Nhưng chất 1,2,3 sẽ phải giấu ba vạch, và chất 1,2,4 sáu vạch. Chất 1,3,5 hợp mà không cần cớ gì. Người ta gọi như vậy là "còn lại như ứng viên tốt nhất", và sau đó nên có một manh mối thứ hai.
+3. Ba vạch không đủ để gạch bỏ chắc chắn một chất có *nhiều* loại hơn. Nhưng chất 1,2,3 sẽ phải giấu ba vạch, và chất 1,2,4 sáu vạch. Chất 1,3,5 hợp mà không cần cớ gì. Người ta gọi như vậy là "còn lại như ứng viên tốt nhất", và sau đó nên có một manh mối thứ hai.
 4. Hai vạch cho mười hai nguyên tử: vòng và $\ce{CH3}$. Danh sách dài ra theo số chỗ *khác nhau*, mà ở đây mọi chỗ đều như nhau.
 :::
 

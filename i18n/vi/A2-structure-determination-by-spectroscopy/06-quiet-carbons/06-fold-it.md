@@ -17,7 +17,7 @@ Hãy viết dự đoán ra trước. Trong mười phân tử của bảng, số
 <!-- chb:allow H003 toluene is here only a formula to draw on paper; the lab uses no solvent and no liquid -->
 ::: lab lab:cnm-fold (Một phân tử cần bao nhiêu màu?) {kind=home kit=models,pharmacy,kitchen adult=true materials="paper 6 pieces, clay 120 g, toothpicks 11 pieces, safety-glasses 2 pieces"}
 
-Hai người cùng làm, và một trong hai là người lớn. Bài này mất khoảng một giờ. Bạn cần năm tờ giấy can hoặc loại giấy mỏng khác cho ánh sáng đi qua, một cây bút chì, bút chì màu, đất nặn, 11 cây tăm, một tờ giấy lớn để lót, một cái cốc, và kính bảo hộ cho mỗi người ở bàn.
+Hai người cùng làm, và một trong hai là người lớn. Bài này mất khoảng một giờ. Bạn cần năm tờ giấy nướng bánh hoặc loại giấy mỏng khác cho ánh sáng đi qua, một cây bút chì, bút chì màu, đất nặn, 11 cây tăm, một tờ giấy lớn để lót, một cái cốc, và kính bảo hộ cho mỗi người ở bàn.
 
 ::: safety
 
@@ -49,7 +49,7 @@ Hãy đọc phần này trước. Phần 1 chỉ có giấy và bút chì. Ở P
 | 9 | 1,3,5-trimethylbenzene | 9 | ______ |
 | 10 | 1,2,4-trimethylbenzene | 9 | ______ |
 
-1. Tìm một nếp gấp làm cho hai nửa nằm lên nhau. Gấp giấy ở đó rồi áp lên cửa sổ mà xem. Chọn cửa sổ không có nắng chiếu vào.
+1. Tìm một nếp gấp làm cho hai nửa nằm lên nhau. Gấp giấy ở đó rồi áp lên cửa sổ mà xem. Chọn cửa sổ không có nắng chiếu vào. Không nhìn vào Mặt Trời.
 2. Những nguyên tử nằm lên nhau thì tô cùng một màu. Mở giấy ra và tìm một nếp gấp khác.
 3. Bạn có *xoay* được tờ giấy để hình vẽ trùng lên chính nó không? Những nguyên tử đổi chỗ cho nhau cũng tô cùng một màu.
 4. Viết số màu vào bảng.

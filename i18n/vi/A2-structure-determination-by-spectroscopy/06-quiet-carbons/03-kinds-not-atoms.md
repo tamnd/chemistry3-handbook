@@ -19,7 +19,7 @@ Hãy vẽ 1,4-dimethylbenzene lên giấy mỏng. Gấp tờ giấy theo đườ
 Nếp gấp nói gì về các nguyên tử? Mỗi nguyên tử có một chỗ, và chỗ ấy có láng giềng: gần, xa, tất cả. Khi nếp gấp đặt nguyên tử này lên nguyên tử kia, cả hai nhìn thấy quanh mình cùng một phân tử. Vậy các electron quanh chúng như nhau, từ trường ở hai hạt nhân như nhau, và cả hai trả lời ở cùng một tần số. Không thiết bị nào tách được chúng, vì chúng chẳng khác nhau ở điểm nào.
 
 ::: definition def:cnm-equivalent-nuclei (Hạt nhân tương đương) {lean="none: một định nghĩa; hệ quả của nó cho các vòng được đếm trong Mục 6.3"}
-Hai hạt nhân của một phân tử là **hạt nhân tương đương** nếu một phép quay hoặc một phép gương của phân tử đưa hạt nhân này đến chỗ của hạt nhân kia. Phép quay của một phần quanh một liên kết đơn cũng được tính, khi nó nhanh. Mọi hạt nhân tương đương với nhau tạo thành một *loại*.
+Hai hạt nhân của một phân tử là **hạt nhân tương đương** nếu một phép quay hoặc một phép đối xứng gương (gọi tắt là phép gương) của phân tử đưa hạt nhân này đến chỗ của hạt nhân kia. Phép quay của một phần quanh một liên kết đơn cũng được tính, khi nó nhanh. Mọi hạt nhân tương đương với nhau tạo thành một *loại*.
 :::
 
 ::: theorem thm:cnm-lines (Mỗi loại nhiều nhất một vạch) {lean="none: một phát biểu về phép đo, suy ra từ tính đối xứng của phân tử"}

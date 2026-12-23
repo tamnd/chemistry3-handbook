@@ -13,7 +13,7 @@ Ba cách đọc một hồ sơ carbon: có bao nhiêu vạch, chúng đứng ở
 :::
 
 - *Ai trả lời.* Chỉ $\ce{^{13}C}$, một nguyên tử carbon trong một trăm. Những nguyên tử khác không có spin. Vì nó hiếm như vậy, hai $\ce{^{13}C}$ hầu như không bao giờ là láng giềng, và mỗi loại cho một vạch gọn gàng.
-- *Cỗ máy trong năm câu.* Một nam châm mạnh tạo ra một khoảng cách nhỏ. Một cú đẩy bằng sóng vô tuyến làm xáo động mọi hạt nhân cùng thứ. Một cuộn dây nghe chúng ngân. Một máy tính tách âm thanh ra. Mỗi loại có một vạch ở chỗ riêng của mình.
+- *Cỗ máy trong năm câu.* Một nam châm mạnh tạo ra một khoảng cách nhỏ. Một cú đẩy bằng sóng vô tuyến làm xáo động mọi hạt nhân $\ce{^{13}C}$. Một cuộn dây nghe chúng ngân. Một máy tính tách âm thanh ra. Mỗi loại có một vạch ở chỗ riêng của mình.
 - *Cây thước.* $\delta = 10^6(\nu - \nu_\mathrm{ref})/\nu_\mathrm{ref}$, tính bằng ppm. Nó như nhau trên mọi nam châm. TMS đứng ở 0, dung môi $\ce{CDCl3}$ ở 77.
 - *Các vùng.* Dưới 50 là mạch, 50 đến 90 là một oxygen, 90 đến 110 là hai oxygen, 100 đến 160 là C=C, vòng và C≡N, 160 đến 185 là ester, acid và amide, 185 đến 220 là aldehyde và ketone.
 - *Loại.* Những nguyên tử mà một phép quay hay một phép gương đưa đến chỗ của nhau là một loại. Số vạch *nhiều nhất* bằng số loại.

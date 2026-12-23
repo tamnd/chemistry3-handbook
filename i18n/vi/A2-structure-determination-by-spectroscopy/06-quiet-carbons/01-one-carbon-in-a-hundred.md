@@ -52,7 +52,7 @@ Thứ mà cuộn dây nghe được giống tiếng một cái chuông vừa b�
 **Phổ NMR** cho biết các hạt nhân của một mẫu trong từ trường trả lời mạnh đến đâu ở từng tần số. NMR là viết tắt của *nuclear magnetic resonance*, cộng hưởng từ hạt nhân.
 :::
 
-Đây là cỗ máy trong năm câu. Một nam châm mạnh tạo ra một khoảng cách nhỏ giữa hai cách đứng của hạt nhân. Một cú đẩy bằng sóng vô tuyến làm xáo động mọi hạt nhân cùng thứ trong một lúc. Một cuộn dây nghe chúng ngân. Một máy tính tách âm thanh ra thành các tần số. Mỗi loại hạt nhân cho một vạch ở chỗ riêng của mình.
+Đây là cỗ máy trong năm câu. Một nam châm mạnh tạo ra một khoảng cách nhỏ giữa hai cách đứng của hạt nhân. Một cú đẩy bằng sóng vô tuyến làm xáo động mọi hạt nhân $\ce{^{13}C}$ trong một lúc. Một cuộn dây nghe chúng ngân. Một máy tính tách âm thanh ra thành các tần số. Mỗi loại hạt nhân cho một vạch ở chỗ riêng của mình.
 
 Với carbon, một cú đẩy là chưa đủ. Với cùng số phân tử, carbon tự nhiên trả lời yếu hơn proton vài nghìn lần [@wikipediacarbonnmr2026]. Vì vậy thiết bị đẩy rồi nghe, lặp đi lặp lại, và cộng dồn những gì nghe được. Tín hiệu tăng theo số lần đẩy $n$. Nhiễu thì lần này lên, lần sau xuống, và chỉ tăng theo $\sqrt n$. Vậy tỉ số giữa tín hiệu và nhiễu tăng nhiều nhất là theo $\sqrt n$ [@wikipediasignalaveraging2026]. Một trăm cú đẩy làm cho tỉ số ấy tốt lên mười lần. Vì thế đo một phổ carbon có khi mất cả đêm.
 

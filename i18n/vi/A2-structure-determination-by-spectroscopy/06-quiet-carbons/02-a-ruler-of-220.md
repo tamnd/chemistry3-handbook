@@ -50,7 +50,7 @@ Hai chỗ không thuộc về nghi phạm nào: vạch của chất chuẩn ở 
 
 ## Năm vùng và một vùng hẹp {#sec:cnm-zones}
 
-Carbon nào ngồi ở đâu trên cây thước? @fig:cnm-ruler có tấm bản đồ. Nó thô, và nó cố ý thô. Bạn học được nó trong mười phút, và nó giúp bạn suốt tập này.
+Carbon nào ngồi ở đâu trên cây thước? @fig:cnm-ruler có tấm bản đồ. Nó thô, và người ta cố ý để nó thô. Bạn học được nó trong mười phút, và nó giúp bạn suốt tập này.
 
 ::: figure fig:cnm-ruler {fig=a2-06-ruler-of-carbons width=1}
 Cây thước của các nguyên tử carbon, mỗi vùng có một hay hai vạch đã đo. Các vùng là quy tắc gần đúng. Carbon có hai láng giềng mạnh có thể ra khỏi vùng của mình.
