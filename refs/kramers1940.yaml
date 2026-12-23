@@ -1,0 +1,14 @@
+key: kramers1940
+type: article
+authors: [H. A. Kramers]
+title: "Brownian motion in a field of force and the diffusion model of chemical reactions"
+journal: "Physica"
+volume: 7
+number: 4
+year: 1940
+pages: 284-304
+doi: 10.1016/S0031-8914(40)90098-2
+open: false
+note: "How often a particle in a liquid gets over a hill, when the liquid pushes and brakes it. We saw only the title and the record of the publisher, not the paper."
+uses:
+  P4/08: "The title, for the history."

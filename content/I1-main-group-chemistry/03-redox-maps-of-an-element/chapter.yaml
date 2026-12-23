@@ -1,0 +1,47 @@
+title: Redox Maps of an Element
+budget: 44
+concepts: [latimer-diagram, frost-diagram, disproportionation]
+figures:
+  - i1-03-opening-two-warnings
+  - i1-03-three-views-chlorine-water
+  - i1-03-up-and-down-at-once
+  - i1-03-bookkeeping-of-one-element
+  - i1-03-share-that-turned
+  - i1-03-element-staircase
+  - i1-03-latimer-line-read
+  - i1-03-fifteen-equations-in-one-line
+  - i1-03-weights-not-sums
+  - i1-03-misconception-volts-add
+  - i1-03-three-elements-three-lines
+  - i1-03-check-false-mean
+  - i1-03-height-is-energy
+  - i1-03-frost-chlorine-acid
+  - i1-03-slope-is-potential
+  - i1-03-oxygen-map
+  - i1-03-hill-or-valley
+  - i1-03-nitrogen-map
+  - i1-03-one-point-two-lines
+  - i1-03-misconception-lowest-is-best
+  - i1-03-check-who-falls-apart
+  - i1-03-acid-and-base-maps
+  - i1-03-hypochlorite-share
+  - i1-03-swimming-pool-window
+  - i1-03-why-the-label-warns
+  - i1-03-accident-in-a-kitchen
+  - i1-03-check-label-and-map
+  - i1-03-perchlorate-on-mars
+  - i1-03-high-and-quiet
+  - i1-03-peroxide-with-and-without
+  - i1-03-three-questions
+  - i1-03-fish-bones-of-elements
+  - i1-03-lab-paper-frost
+  - i1-03-lab-thread-test
+  - i1-03-data-bromine
+  - i1-03-summary-maps
+  - i1-03-problem-two-routes
+  - i1-03-problem-iron-in-a-well
+  - i1-03-problem-unknown-map
+  - i1-03-problem-three-wrong-maps
+sims: []
+data: [I1/heats-i1]
+sources: [clp2026, dutton2021, dwichlorine2026, greenwald2022, hecht2009, njbleach2026, poisoncontrolcleaning2026, turanyi2013, wagman1968, wagman1982, wilken2017]

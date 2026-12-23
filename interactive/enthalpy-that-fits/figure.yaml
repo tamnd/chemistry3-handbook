@@ -1,0 +1,54 @@
+# P3, chapter 13. The 28 yields of Larson and Dodge (1923), data/P2/larson-dodge-1923, against the shares that we compute with the gas
+# of 1923 (76.2 % hydrogen, 23.5 % nitrogen, 0.3 % argon). A miss is the computed share over the measured one, less one. The
+# program figs/P3/_p3_13.py computed the misses for three shifts of the heat of formation. The still picture is
+# figs/P3/p3-13-enthalpy-that-fits.py.
+inputs:
+  - key: d
+    label: {en: "Shift of the heat of formation (kJ/mol)", vi: "Dịch nhiệt tạo thành (kJ/mol)"}
+    min: 0
+    max: 0.7
+    step: 0.05
+    start: 0
+  - key: gas
+    label: {en: "Gas: 0 ideal, 1 real", vi: "Khí: 0 lí tưởng, 1 thực"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: h
+    label: {en: "Heat of formation of ammonia", vi: "Nhiệt tạo thành của ammonia"}
+    unit: "kJ/mol"
+    digits: 2
+  - key: mean
+    label: {en: "Mean of the 28 misses", vi: "Trung bình của 28 độ lệch"}
+    unit: "%"
+    digits: 1
+  - key: walk
+    label: {en: "Mean miss at 10 atm less that at 100 atm", vi: "Độ lệch trung bình ở 10 atm trừ ở 100 atm"}
+    unit: {en: "points", vi: "điểm"}
+    digits: 1
+say:
+  high:
+    en: "We compute too much ammonia at all pressures. Move the heat up."
+    vi: "Ở mọi áp suất, ta đều tính ra quá nhiều ammonia. Hãy tăng nhiệt tạo thành."
+  fit:
+    en: "One number moved, and 28 points came into line."
+    vi: "Chỉ một con số dịch đi, và 28 điểm về đúng hàng."
+  low:
+    en: "Too far. Now we compute too little ammonia."
+    vi: "Quá tay rồi. Bây giờ ta tính ra quá ít ammonia."
+  walk:
+    en: "Ideal gases. The shift lifts and lowers the dots, but the colours stay apart: the miss still changes with the pressure."
+    vi: "Khí lí tưởng. Dịch nhiệt chỉ nâng hoặc hạ các chấm, còn các màu vẫn tách nhau: độ lệch vẫn thay đổi theo áp suất."
+checks:
+  - in: {d: 0, gas: 1}
+    out: {h: -45.9, mean: 4.988714285714286, walk: 2.936458333333332, say: high}
+  - in: {d: 0.35, gas: 1}
+    out: {h: -45.55, mean: -0.017892857142857103, walk: 1.2017083333333334, say: fit}
+  - in: {d: 0.7, gas: 1}
+    out: {h: -45.199999999999996, mean: -4.826714285714287, walk: -0.3447916666666666, say: low}
+  - in: {d: 0, gas: 0}
+    out: {h: -45.9, mean: 2.9058214285714286, walk: 6.693125, say: walk}
+  - in: {d: 0.2, gas: 1}
+    out: {h: -45.699999999999996, mean: 2.1035772594752187, walk: 1.9221215986394555, say: high}

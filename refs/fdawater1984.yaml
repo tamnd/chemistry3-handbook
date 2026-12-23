@@ -1,0 +1,11 @@
+key: fdawater1984
+type: web
+title: "Water Activity (aw) in Foods, Inspection Technical Guide 39"
+publisher: U.S. Food and Drug Administration
+year: 1984
+url: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/water-activity-aw-foods
+accessed: 2026-12-23
+open: true
+note: "Water activity is the vapour pressure of the water in a food over that of pure water. Most foods are above 0.95; water saturated with sodium chloride has 0.758 at 25 °C."
+uses:
+  P3/11: "How sugar and salt keep food."
