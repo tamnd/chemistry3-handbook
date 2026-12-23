@@ -1,0 +1,12 @@
+# The methyl radical takes one atom of a chlorine molecule. The other atom is a radical again.
+id: methyl-radical-and-chlorine
+name: a methyl radical and chlorine
+states:
+  - smiles: "[CH3:1].[Cl:2][Cl:3]"
+    xy: {1: [0, 0], 2: [1.7, 0], 3: [2.8, 0]}
+    arrows:
+      - {from: 1, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 1-2, electrons: 1}
+      - {from: 2-3, to: 3, electrons: 1}
+  - smiles: "[CH3:1][Cl:2].[Cl:3]"
+    xy: {1: [0, 0], 2: [1.1, 0], 3: [2.7, 0]}

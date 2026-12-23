@@ -2,19 +2,19 @@
 # chain, counted from the left, and the figure builds the name. The still picture is figs/F4/f4-08-name-machine.py.
 inputs:
   - key: e
-    label: {en: "Ethyl at carbon, from the left", vi: "Nhóm etyl ở carbon số, đếm từ trái"}
+    label: {en: "Ethyl at carbon, from the left", vi: "Nhóm ethyl ở carbon số, đếm từ trái"}
     min: 3
     max: 5
     step: 1
     start: 4
   - key: m
-    label: {en: "Methyl at carbon, from the left", vi: "Nhóm metyl ở carbon số, đếm từ trái"}
+    label: {en: "Methyl at carbon, from the left", vi: "Nhóm methyl ở carbon số, đếm từ trái"}
     min: 2
     max: 6
     step: 1
     start: 3
   - key: k
-    label: {en: "Second methyl at carbon (1 = none)", vi: "Nhóm metyl thứ hai ở carbon số (1 = không có)"}
+    label: {en: "Second methyl at carbon (1 = none)", vi: "Nhóm methyl thứ hai ở carbon số (1 = không có)"}
     min: 1
     max: 6
     step: 1
@@ -24,24 +24,24 @@ readout:
     label: {en: "Carbons in the molecule", vi: "Số carbon trong phân tử"}
     digits: 0
   - key: ethyl
-    label: {en: "Number of the ethyl group in the name", vi: "Số chỉ của nhóm etyl trong tên"}
+    label: {en: "Number of the ethyl group in the name", vi: "Số chỉ vị trí của nhóm ethyl trong tên"}
     digits: 0
   - key: low
-    label: {en: "Lower number of a methyl group in the name", vi: "Số chỉ nhỏ hơn của nhóm metyl trong tên"}
+    label: {en: "Lower number of a methyl group in the name", vi: "Số nhỏ hơn của nhóm methyl trong tên"}
     digits: 0
   - key: high
-    label: {en: "Higher number of a methyl group in the name", vi: "Số chỉ lớn hơn của nhóm metyl trong tên"}
+    label: {en: "Higher number of a methyl group in the name", vi: "Số lớn hơn của nhóm methyl trong tên"}
     digits: 0
 say:
   one:
     en: "{ethyl}-Ethyl-{low}-methylheptane. Slide the methyl group to the mirror place, and see whether the name changes."
-    vi: "{ethyl}-Etyl-{low}-metylheptan. Hãy dời nhóm metyl tới chỗ đối xứng và xem tên có đổi không."
+    vi: "{ethyl}-Ethyl-{low}-methylheptane. Hãy dời nhóm methyl tới chỗ đối xứng và xem tên có đổi không."
   tie:
     en: "{ethyl}-Ethyl-{low}-methylheptane. Both directions give the same set of numbers, so the ethyl group gets the lower one: e comes before m."
-    vi: "{ethyl}-Etyl-{low}-metylheptan. Hai chiều cho cùng một bộ số, nên nhóm etyl nhận số nhỏ hơn: e đứng trước m."
+    vi: "{ethyl}-Ethyl-{low}-methylheptane. Hai chiều cho cùng một bộ số, nên nhóm ethyl nhận số nhỏ hơn: e đứng trước m."
   two:
     en: "{ethyl}-Ethyl-{low},{high}-dimethylheptane. Two methyl groups need two numbers and the word di, and di does not change the order."
-    vi: "{ethyl}-Etyl-{low},{high}-đimetylheptan. Hai nhóm metyl cần hai số và từ đi, và từ đi không làm đổi thứ tự."
+    vi: "{ethyl}-Ethyl-{low},{high}-dimethylheptane. Hai nhóm methyl cần hai số và chữ di, mà chữ di thì không làm đổi thứ tự."
   full:
     en: "Three groups and two neighbours on one carbon make five bonds. Carbon has four. Move one of the groups."
     vi: "Ba nhóm và hai carbon bên cạnh là năm liên kết trên một carbon. Carbon chỉ có bốn. Hãy dời một nhóm."
