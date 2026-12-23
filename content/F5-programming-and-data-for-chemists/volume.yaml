@@ -1,0 +1,29 @@
+code: F5
+title: Programming and Data for Chemists
+description: >-
+  A label says Ca(OH)₂, and you see at once that there are two H. A program sees seven characters in a row, one after the other. How does it find out? From this question the volume goes to the work that fills the days of a chemist: files that do not say what they are, plots that lie, a curve that a computer fitted well and wrongly, a peak whose size depends on the line that you draw under it, twenty reactions at once, a bottle with fifteen species, a cell with thirty copies of a molecule, and a record in a database that somebody typed wrong. You write small programs in Go, first with a pencil and then with the machine, and you learn one habit in each chapter that catches a number that looks right and is not. At the end you take the open data of a paper, rebuild its figure and its two constants with one command, and give the folder to a friend, whose computer prints the same digits.
+slug: programming-and-data-for-chemists
+level: undergraduate
+year: 2
+budget: 380
+prerequisites: [F1, F3]
+math3: [C1]
+phys3: []
+cas: [65]
+units: SI
+lean_lib: F5
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-hello-water
+  - 02-tests
+  - 03-files-from-instruments
+  - 04-plots
+  - 05-fitting
+  - 06-peaks
+  - 07-spectra
+  - 08-many-reactions
+  - 09-equilibrium-by-computer
+  - 10-random-molecules
+  - 11-graphs
+  - 12-databases
+  - 13-one-command

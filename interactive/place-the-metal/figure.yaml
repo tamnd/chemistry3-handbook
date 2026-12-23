@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 7
   - key: place
-    label: {en: "Its place", vi: "Vị trí của nó"}
+    label: {en: "Its place", vi: "Chỗ của nó"}
     min: 20
     max: 30
     step: 1
@@ -19,21 +19,21 @@ readout:
     label: {en: "Root of the frequency", vi: "Căn của tần số"}
     digits: 3
   - key: line
-    label: {en: "The line at this place", vi: "Đường thẳng tại vị trí này"}
+    label: {en: "The line at this place", vi: "Đường thẳng ở chỗ này"}
     digits: 3
   - key: steps
-    label: {en: "Steps to the line", vi: "Số bậc tới đường thẳng"}
+    label: {en: "Steps to the line", vi: "Số bước đến đường thẳng"}
     digits: 1
 say:
   fits:
     en: "The point is on the line. This is the place of the metal."
-    vi: "Điểm nằm trên đường thẳng. Đây là vị trí của kim loại này."
+    vi: "Điểm nằm trên đường thẳng. Đây là chỗ của kim loại này."
   over:
     en: "The point is over the line. The place is too small."
-    vi: "Điểm nằm trên cao so với đường thẳng. Vị trí này quá nhỏ."
+    vi: "Điểm nằm phía trên đường thẳng. Chỗ này nhỏ quá."
   under:
     en: "The point is under the line. The place is too large."
-    vi: "Điểm nằm dưới đường thẳng. Vị trí này quá lớn."
+    vi: "Điểm nằm phía dưới đường thẳng. Chỗ này lớn quá."
 # By hand. Nickel has the line at 0.1662 nm: 0.2998/0.1662 = 1.804, root 1.343. The line at 27 is 0.0498 x 25.92 = 1.291, and
 # 0.052/0.0498 = 1.05 steps. At 28 it is 0.0498 x 26.92 = 1.341, 0.05 of a step. Cobalt: 0.2998/0.1798 = 1.667, root 1.291.
 checks:
