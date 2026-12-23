@@ -1,0 +1,48 @@
+# E1, chapter 6. A chain of 16 carbon atoms in a coat of hydrogen or of fluorine, all atoms in full size. Hydrogen: C-C 1.53, angle 112.7, no turn.
+# Fluorine: 15 groups in 7 turns, so 168 degrees from one carbon to the next, angle 116. The still picture is figs/E1/e1-06-chain-in-fluorine.py.
+uses: space
+inputs:
+  - key: coat
+    label: {en: "The coat: 0 hydrogen, 1 fluorine", vi: "Lớp áo: 0 là hydrogen, 1 là fluorine"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -15
+readout:
+  - key: share
+    label: {en: "Mass of the coat, percent of the chain", vi: "Khối lượng lớp áo, phần trăm của chuỗi"}
+    digits: 0
+  - key: wide
+    label: {en: "Width of the chain, nm", vi: "Bề rộng của chuỗi, nm"}
+    digits: 2
+say:
+  hydrogen:
+    en: "Hydrogen, as in oil and wax. The balls stand in straight rows, and between them the dark carbon shows."
+    vi: "Hydrogen, như trong dầu và sáp. Các quả cầu xếp thành hàng thẳng, và giữa chúng thấy carbon sẫm màu."
+  fluorine:
+    en: "Fluorine, as in PTFE. The balls are larger, and their rows run around the chain as a slow screw."
+    vi: "Fluorine, như trong PTFE. Các quả cầu lớn hơn, và các hàng của chúng xoắn chậm quanh chuỗi."
+  end:
+    en: "Nearly along the chain. This is the coat that a neighbour meets: compare the two widths."
+    vi: "Gần như nhìn dọc theo chuỗi. Đây là lớp áo mà phân tử bên cạnh gặp: hãy so sánh hai bề rộng."
+# By hand: 2 x 1.008/(12.011 + 2.016) = 0.1437 and 2 x 18.998/(12.011 + 37.996) = 0.7598. The widths come from the places in figs/E1/_e1_06_chain.py,
+# twice the distance of a ball of the coat from the axis plus its radius.
+checks:
+  - in: {coat: 1, turn: 10, tilt: -15}
+    out: {share: 75.98136260923471, wide: 0.6186113076083853, say: fluorine}
+  - in: {coat: 0, turn: 10, tilt: -15}
+    out: {share: 14.372282027518358, wide: 0.5169454128832094, say: hydrogen}
+  - in: {coat: 0, turn: 90, tilt: 0}
+    out: {share: 14.372282027518358, wide: 0.5169454128832094, say: end}

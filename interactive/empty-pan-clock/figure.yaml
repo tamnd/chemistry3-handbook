@@ -1,0 +1,50 @@
+# E1, chapter 6. How long a pan of aluminium needs from 20 to 260 degrees, C dT/dt = P - h A (T - 20), with 0.958 kJ/(kg K) for the metal,
+# h = 20 W/(m^2 K) and a floor 24 cm wide. Water holds the pan at 100 degrees until 2.257 kJ for each gram has gone into steam.
+# The power is what reaches the metal. The still picture is figs/E1/e1-06-empty-pan-clock.py, which steps through the same curve.
+inputs:
+  - key: mass
+    label: {en: "Mass of the pan, kg", vi: "Khối lượng của chảo, kg"}
+    min: 0.4
+    max: 2
+    step: 0.1
+    start: 0.8
+  - key: power
+    label: {en: "Heat that reaches the metal, kW", vi: "Nhiệt truyền vào kim loại, kW"}
+    min: 0.5
+    max: 2.5
+    step: 0.25
+    start: 1
+  - key: water
+    label: {en: "Water in the pan, mL", vi: "Nước trong chảo, mL"}
+    min: 0
+    max: 200
+    step: 10
+    start: 0
+readout:
+  - key: time
+    label: {en: "Time until 260 °C, seconds", vi: "Thời gian đến 260 °C, giây"}
+    digits: 0
+  - key: wait
+    label: {en: "Time at 100 °C, seconds", vi: "Thời gian ở 100 °C, giây"}
+    digits: 0
+say:
+  empty:
+    en: "An empty pan. All the heat goes into the metal, and nothing stops the climb."
+    vi: "Chảo không. Toàn bộ nhiệt đi vào kim loại, và không có gì ngăn nhiệt độ tăng."
+  short:
+    en: "An empty pan, and less than two minutes. Nobody walks away from a pan like this."
+    vi: "Chảo không, và chưa đến hai phút. Đừng rời khỏi một cái chảo như thế."
+  water:
+    en: "The water holds the pan at 100 °C. When the last drop is gone, the climb goes on."
+    vi: "Nước giữ chảo ở 100 °C. Khi giọt cuối cùng bay hơi hết, nhiệt độ lại tăng tiếp."
+# By hand: without a loss, 0.8 x 0.958 x 240 = 184 kJ, 184 s at 1 kW and 92 s at 2 kW; the loss makes it longer. 50 g x 2.257 kJ = 113 kJ of steam
+# at 1 kW less 0.072 kW of loss takes 122 s. The program of the still picture finds the same times in steps of 0.01 s: 207.4, 97.4 and 346.4 s.
+checks:
+  - in: {mass: 0.8, power: 1, water: 0}
+    out: {time: 207.36842562318546, wait: 0.0, say: empty}
+  - in: {mass: 0.8, power: 2, water: 0}
+    out: {time: 97.35425814180459, wait: 0.0, say: short}
+  - in: {mass: 0.8, power: 1, water: 50}
+    out: {time: 346.4216659741538, wait: 121.65572019586716, say: water}
+  - in: {mass: 1.2, power: 1, water: 0}
+    out: {time: 311.05263843477826, wait: 0.0, say: empty}

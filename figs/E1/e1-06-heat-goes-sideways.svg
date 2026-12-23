@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-06-heat-goes-sideways from figs/E1/e1-06-heat-goes-sideways.py, function sideways; fig:pan-sideways -->
-<metadata id="m3-figure">{"name": "e1-06-heat-goes-sideways", "source": "figs/E1/e1-06-heat-goes-sideways.py", "function": "sideways", "labels": ["fig:pan-sideways"], "sha256": "774079fb28aa07ff385c0a385263273ee7f66c26804b3249369c3c6623e57b69", "kind": "graph", "alt": "A graph of the temperature across four plates, from 12 cm left of the middle to 12 cm right. All have two humps of 200 degrees at 6 cm. The copper line hardly sinks between them, to 192 degrees in the middle. Aluminium has 187, iron 158 and stainless steel only 87 degrees in the middle. At the edge the order is the same."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-heat-goes-sideways", "source": "figs/E1/e1-06-heat-goes-sideways.py", "function": "sideways", "labels": ["fig:pan-sideways"], "sha256": "4c21017d4616c883236945e272a8feed773f6fd8a827823c9ce9bd343623205f", "kind": "graph", "alt": "A graph of the temperature across four plates, from 12 cm left of the middle to 12 cm right. All have two humps of 200 degrees at 6 cm. The copper line hardly sinks between them, to 192 degrees in the middle. Aluminium has 187, iron 158 and stainless steel only 87 degrees in the middle. At the edge the order is the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
