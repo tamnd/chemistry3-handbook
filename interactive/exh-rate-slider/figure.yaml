@@ -1,0 +1,64 @@
+# A2, chapter 9. The signal of a proton that jumps between two places with equal shares, from the equations of Gutowsky and Holm for two places. A line is
+# 1 Hz wide without any jump, and each curve is drawn to the same height. The still picture is figs/A2/a2-09-rate-slider.py.
+inputs:
+  - key: tempo
+    label: {en: "Tempo of the jump: 0 is slow, 4.5 is very fast", vi: "Nhịp nhảy: 0 là chậm, 4,5 là rất nhanh"}
+    min: 0
+    max: 4.5
+    step: 0.02
+    start: 0
+  - key: distance
+    label: {en: "Distance of the two lines in hertz", vi: "Khoảng cách hai vạch, tính bằng héc"}
+    min: 20
+    max: 300
+    step: 10
+    start: 120
+readout:
+  - key: jumps
+    label: {en: "Jumps in a second", vi: "Số lần nhảy trong một giây"}
+    digits: 1
+  - key: stay
+    label: {en: "Mean stay at one place", vi: "Thời gian ở trung bình tại một chỗ"}
+    unit: "ms"
+    digits: 2
+  - key: ratio
+    label: {en: "Jumps in a second, divided by the distance", vi: "Số lần nhảy trong một giây, chia cho khoảng cách"}
+    digits: 2
+say:
+  sharp:
+    en: "Two sharp lines. The proton stays so long that each place answers for itself."
+    vi: "Hai vạch sắc nét. Proton ở lại đủ lâu để mỗi chỗ tự trả lời."
+  lean:
+    en: "The lines grow broad and lean to each other. There is still a valley between them."
+    vi: "Hai vạch rộng ra và ngả vào nhau. Giữa chúng vẫn còn một thung lũng."
+  melt:
+    en: "The valley is just gone: here the two lines melt. Look at the last number, and try another distance."
+    vi: "Thung lũng vừa biến mất: tại đây hai vạch nhập làm một. Hãy nhìn con số cuối và thử một khoảng cách khác."
+  broad:
+    en: "One line in the middle, still broad."
+    vi: "Một vạch ở giữa, còn rộng."
+  one:
+    en: "One sharp line in the middle, at a place where no proton ever stands."
+    vi: "Một vạch sắc nét ở giữa, tại một chỗ mà không proton nào từng đứng."
+# From the same formulas in Python.
+checks:
+  - in: {tempo: 0, distance: 120}
+    out: {jumps: 1, stay: 1000, ratio: 0.00833333333333, say: sharp}
+  - in: {tempo: 0.5, distance: 60}
+    out: {jumps: 3.16227766017, stay: 316.227766017, ratio: 0.0527046276695, say: sharp}
+  - in: {tempo: 2, distance: 120}
+    out: {jumps: 100, stay: 10, ratio: 0.833333333333, say: lean}
+  - in: {tempo: 2.42, distance: 120}
+    out: {jumps: 263.02679919, stay: 3.80189396321, ratio: 2.19188999325, say: melt}
+  - in: {tempo: 2.12, distance: 60}
+    out: {jumps: 131.825673856, stay: 7.58577575029, ratio: 2.19709456426, say: melt}
+  - in: {tempo: 3, distance: 60}
+    out: {jumps: 1000, stay: 1, ratio: 16.6666666667, say: broad}
+  - in: {tempo: 4.5, distance: 60}
+    out: {jumps: 31622.7766017, stay: 0.0316227766017, ratio: 527.046276695, say: one}
+  - in: {tempo: 4.3, distance: 300}
+    out: {jumps: 19952.6231497, stay: 0.0501187233627, ratio: 66.5087438323, say: broad}
+  - in: {tempo: 1.64, distance: 20}
+    out: {jumps: 43.651583224, stay: 22.9086765277, ratio: 2.1825791612, say: melt}
+  - in: {tempo: 1.8, distance: 300}
+    out: {jumps: 63.095734448, stay: 15.8489319246, ratio: 0.210319114827, say: lean}
