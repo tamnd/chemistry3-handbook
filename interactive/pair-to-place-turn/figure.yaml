@@ -1,0 +1,43 @@
+# O1, chapter 4. Ammonia and chloromethane in space, with the full place at nitrogen and the empty place behind carbon. The atoms are those of
+# structures/ammonia.yaml and structures/chloromethane.yaml (NIST CCCBDB), turned so that both axes lie on the x axis. The distance from N to C,
+# 2.9 angstroms, is chosen for the drawing, and the two drops are drawn by hand. The still picture is figs/O1/o1-04-pair-to-place-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 12
+readout:
+  - key: angle
+    label: {en: "Between your line of sight and the line N, C, Cl", vi: "Góc giữa hướng nhìn và đường thẳng N, C, Cl"}
+    unit: "°"
+    digits: 0
+say:
+  along:
+    en: "You look along the line. The atoms N, C and Cl cover each other, so the pair comes to carbon from the side away from chlorine."
+    vi: "Bạn nhìn dọc theo đường thẳng. Các nguyên tử N, C và Cl che nhau, nên cặp electron đến với carbon từ phía đối diện với chlorine."
+  between:
+    en: "Turn on, until the full drop and the empty drop cover each other."
+    vi: "Hãy xoay tiếp, cho đến khi giọt đầy và giọt trống che nhau."
+  side:
+    en: "You look from the side. The full drop and the empty drop point at each other, and the three hydrogen atoms of carbon stand round the empty one."
+    vi: "Bạn nhìn từ bên cạnh. Giọt đầy và giọt trống hướng vào nhau, và ba nguyên tử hydrogen của carbon đứng quanh giọt trống."
+# By hand: the line has the direction of the x axis, so the angle is acos(|sin turn cos tilt|). At 0 and 0 degrees it is 90, at 30 and 0 it is 60,
+# at 90 and 0 it is 0, and at 90 and 60 it is acos(0.5) = 60.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 90, say: side}
+  - in: {turn: 30, tilt: 0}
+    out: {angle: 60, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, say: along}
+  - in: {turn: 60, tilt: 0}
+    out: {angle: 30, say: between}

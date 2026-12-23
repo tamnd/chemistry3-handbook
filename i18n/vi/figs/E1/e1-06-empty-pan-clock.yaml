@@ -1,0 +1,5 @@
+"A graph of the temperature of a pan of 0.8 kilograms against time, with a dashed red line at 260 degrees. The empty pan at 2 kilowatts crosses the line after 97 seconds, the empty pan at 1 kilowatt after 207 seconds. A pan with 50 millilitres of water at 1 kilowatt stays at 100 degrees from about 80 to 200 seconds, then climbs and crosses the line after 346 seconds.": "Đồ thị nhiệt độ của một cái chảo 0,8 kilôgam theo thời gian, với một đường đứt màu đỏ ở 260 độ. Chảo rỗng ở 2 kilôoát vượt đường ấy sau 97 giây, chảo rỗng ở 1 kilôoát sau 207 giây. Một cái chảo có 50 mililít nước ở 1 kilôoát đứng ở 100 độ từ khoảng 80 đến 200 giây, rồi nóng lên tiếp và vượt đường ấy sau 346 giây."
+"empty, 2 kW": "rỗng, 2 kW"
+"empty, 1 kW": "rỗng, 1 kW"
+"50 mL of water, 1 kW": "50 mL nước, 1 kW"
+"time on the heat, seconds": "thời gian trên bếp, giây"

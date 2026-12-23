@@ -114,6 +114,7 @@
     en: [equivalence points]
   home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration]
+  first_met: S15
 - id: end-point
   term:
     en: end point
