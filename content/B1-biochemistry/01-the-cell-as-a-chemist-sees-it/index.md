@@ -2,7 +2,7 @@
 title: The Cell as a Chemist Sees It
 ---
 
-Shake one grain of salt onto your palm. It is half a millimetre wide, and you can see it well. Now go nearer in steps, and let each step show a tenth of the width of the one before. After one step a hair fills the view. After two steps you see a corner of one flat cell of your skin, and two bacteria would fit beside each other on it. After three steps there is one bacterium. You are not at the end. After six steps a single molecule of water stands in front of you.
+Shake one grain of salt onto your palm. It is half a millimetre wide, and you can see it well. Now go nearer in steps, and let each step show a tenth of the width of the one before. At first a hair beside the grain is only a line. After one step it is a thick beam. After two steps you see a corner of one flat cell of your skin, and two bacteria would fit beside each other on it. After three steps there is one bacterium. You are not at the end. After six steps you see single molecules of water.
 
 ::: figure fig:cel-opening {fig=b1-01-opening-zoom-seven-steps width=1}
 Seven views, each ten times nearer than the one before. The bar in each frame gives its size. The first four show things that a microscope with light can show. For the last three one needs other instruments, and the shapes are drawn from what these have measured.

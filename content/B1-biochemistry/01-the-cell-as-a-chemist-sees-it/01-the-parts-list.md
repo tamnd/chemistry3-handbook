@@ -15,7 +15,7 @@ The periodic table as a parts list. Six tiles in full colour: these elements bui
 Are these just the elements that lie around? No. The crust of the Earth is made of oxygen, silicon and aluminium, and carbon is only the seventeenth on its list [@bionumberselements2026]. @fig:cel-crust puts a human body beside it. Only oxygen is plentiful in both.
 
 ::: figure fig:cel-crust {fig=b1-01-cell-against-crust width=1}
-Out of 100 atoms, how many are of each element? Above, a human body [@wikipediacompositionbody2026]. Below, the crust of the Earth [@bionumberselements2026]. A dash marks a value that is below one.
+Out of 100 atoms, how many are of each element? Above, a human body [@wikipediacompositionbody2026]. Below, the crust of the Earth [@bionumberselements2026]. Each square is one atom.
 :::
 
 So life takes what is rare in rock. Why carbon? You know the reason from Volume O1. A carbon atom has four bonds, it holds on to other carbon atoms in long chains, and water does not take such a chain apart. The other three small elements hang on the carbon and give it *handles*: places where charge sits, where water holds on, and where a new bond can start. The rest of this volume is about such handles.
