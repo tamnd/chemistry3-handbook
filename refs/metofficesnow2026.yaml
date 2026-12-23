@@ -1,0 +1,11 @@
+key: metofficesnow2026
+type: web
+title: "Snow"
+publisher: Met Office
+year: 2026
+url: https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow
+accessed: 2026-12-23
+open: true
+note: "Read in part. Snow forms when tiny ice crystals in clouds stick together to become snowflakes. The page has no date, so the year is the year of reading."
+uses:
+  S2/08: A flake is many crystals that hold together.
