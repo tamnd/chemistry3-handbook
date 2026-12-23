@@ -1,0 +1,14 @@
+key: aarset1999
+type: article
+authors: [Kirsten Aarset, Quang Shen, Hanne Thomassen, Alan D. Richardson, Kenneth Hedberg]
+title: "Molecular Structure of the Aluminum Halides, Al2Cl6, AlCl3, Al2Br6, AlBr3, and AlI3, Obtained by Gas-Phase Electron-Diffraction and ab Initio Molecular Orbital Calculations"
+journal: The Journal of Physical Chemistry A
+volume: 103
+number: 11
+year: 1999
+pages: "1644-1652"
+doi: 10.1021/jp9842042
+open: false
+note: Only the abstract was read.
+uses:
+  I1/07: "Only pairs at 150 degrees Celsius, 29 percent of pairs at 400, and links of 206.1 and 225.0 pm."

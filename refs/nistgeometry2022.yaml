@@ -8,3 +8,5 @@ url: https://cccbdb.nist.gov/
 accessed: 2026-12-22
 open: true
 note: One page for each small molecule, with its measured bond lengths, angles and dipole moment, and the paper that each number comes from.
+uses:
+  I1/07: "The length of the link in boron trifluoride, 130.7 pm."
