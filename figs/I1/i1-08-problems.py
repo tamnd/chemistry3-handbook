@@ -268,6 +268,16 @@ def group(c):
         x = 6.55
         if s == "C":
             triatomic(c, x, y, "C", turn=12, r=0.14, arm=0.4, show="none")
+        elif s == "Sn":                                     # rutile seen along its short edge: two O for each Sn
+            for i2, j2 in ((i2, j2) for j2 in range(3) for i2 in range(4) if (i2 + j2) % 2 == 0):
+                px, py, side = x - 0.6 + 0.4 * i2, y - 0.4 + 0.4 * j2, 1 if j2 % 2 == 0 else -1
+                for d in (-1, 1):
+                    el.atom(c, (px + 0.245 * d, py + 0.245 * d * side), "O", r=0.09, show="none")
+                el.atom(c, (px, py), "Sn", r=0.13, show="none")
+        elif s == "Pb":                                     # one O for each Pb
+            for i2, j2 in ((i2, j2) for j2 in range(3) for i2 in range(4)):
+                atom, r = ("Pb", 0.16) if (i2 + j2) % 2 == 0 else ("O", 0.1)
+                el.atom(c, (x - 0.5 + 0.34 * i2, y - 0.34 + 0.34 * j2), atom, r=r, show="none")
         else:
             net(c, x - 0.42, y - 0.2, 3, 2, 0.42, middle=s, r=0.1, shake=0.0, seed=2)
         c.label((7.75, y + 0.2), ce({"Pb": "PbO"}.get(s, s + "O2")), pos="right", gap=0, size="footnotesize")

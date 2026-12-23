@@ -15,7 +15,7 @@ Pure tin, 99.999 percent. Left, white tin. Right, grey tin, grown from beads lik
 You know this kind of story from carbon. Tin too has two faces. **White tin** is a metal. Each atom has four neighbours at 302 pm and two more at 318, and the electrons belong to all of them. **Grey tin** is built like diamond. Each atom has four neighbours at 281 pm, at the corners of a tetrahedron, with a pair of electrons for each [@swanson1953; @swanson1953a]. It is no real metal any more but a semiconductor [@calcetinpest2026].
 
 ::: figure fig:sil-two-tins {fig=i1-08-two-tins width=1 interactive=turn-two-tins}
-All the atoms within 500 pm of one atom, the dark one, at one scale. White tin (left) has 23 of them, grey tin (right) 17. In grey tin the bonds are shorter and there are fewer of them. In between is empty space.
+All the atoms within 500 pm of one atom, the dark one, at one scale. White tin (left) has 23 of them, grey tin (right) 17, and both numbers count the dark atom too. In grey tin the bonds are shorter and there are fewer of them. In between is empty space.
 :::
 
 Shorter bonds, and yet more room. That is the point of the diamond pattern: four neighbours are few, and the space between them stays open. White tin has 7.29 g in a cubic centimetre and grey tin 5.77. So a piece of tin that changes grows by 26 percent. Look at what this does to a bead. The change begins at some spot on the skin. The new solid there needs a quarter more room than it has, pushes, and cracks. A crack makes new edges, and at an edge it goes on. That is why grey tin is a powder and not a bead.

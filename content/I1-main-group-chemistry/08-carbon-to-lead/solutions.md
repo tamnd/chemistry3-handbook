@@ -187,7 +187,9 @@ Soft water: up to 125 µg in a glass, 57 days of the allowance. Hard water: up t
 ::: solution exr:sil-two-pipes
 $0.25 \times 500 = \qty{125}{\micro g}$ and $0.25 \times 30 = \qty{7.5}{\micro g}$. Divided by 2.2 these are 57 and 3.4 days.
 
-Hard water has hydrogen carbonate and calcium in it. Carbonates of lead and calcium dissolve badly, so they lie down as a crust on the wall (@law:sto-ksp), and the crust stands between the metal and the water. But a crust can crack, and when the water of a town changes, it can dissolve. The aim for lead in drinking water is zero [@epaleadwater2026]. The good answer to a lead pipe is another pipe. Until then a water laboratory can measure what comes out of the tap, and the water company can say what to do.
+Hard water has hydrogen carbonate and calcium in it. Carbonates of lead and calcium dissolve badly, so they lie down as a crust on the wall (@law:sto-ksp), and the crust stands between the metal and the water. But a crust can crack, and when the water of a town changes, it can dissolve. The aim for lead in drinking water is zero [@epaleadwater2026]. The good answer to a lead pipe is another pipe.
+
+Until then, take only cold water for drinking, for cooking and above all for a baby's bottle. Let the tap run first when the water has stood in the pipe; the water company can say how long. Boiling does not take lead out. A filter helps only if it is certified for lead. A certified laboratory can measure what comes out of the tap [@epaleadwater2026].
 :::
 
 ## Two ideas together

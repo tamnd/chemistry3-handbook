@@ -70,7 +70,7 @@ Petrol did not do it alone, and the curve does not prove that it did. In the sam
 
 The lead of the past is still in houses. In the United States a home from before 1978 may have paint with lead [@epalead2026]. Other countries stopped earlier or later. Paint in good shape is usually no danger. Dust and chips are, above all for small children, who put their hands into their mouths [@epalead2026].
 
-You cannot see lead in a paint, and there is nothing to try at home. Never sand or scrape an old wall or an old window frame. That turns a sleeping thing into dust that you breathe. A certified inspector can measure what is in the paint, and a trained firm can work on it without spreading dust [@epaleaddiy2026]. If a child lives with crumbling old paint, or with lead pipes, a doctor can measure the lead in a drop of blood. The office of health in your town knows whom to call.
+You cannot see lead in a paint, and there is nothing to try at home. Never sand or scrape an old wall or an old window frame. That turns a sleeping thing into dust that you breathe. A certified inspector can measure what is in the paint, and a trained firm can work on it without spreading dust [@epaleaddiy2026]. Until then, keep children away from the flakes. For water from an old pipe, the solution of @exr:sil-two-pipes says what to do on the same day. If a child lives with crumbling old paint, or with lead pipes, a doctor can measure the lead in a drop of blood. The office of health in your town knows whom to call.
 
 ::: figure fig:sil-check-paint {fig=i1-08-check-old-paint width=0.95}
 For the check: a window frame from 1950 and five things that somebody proposes.
