@@ -59,7 +59,7 @@ The effect against the distance, with 100 at 2 Å. Computed with $1/r^6$. The fo
 :::
 
 ::: figure fig:noe-slider {fig=a2-11-distance-slider width=1 interactive=distance-slider}
-Pull two protons apart. The bars show what is left of the effect. On the screen you move the second proton yourself.
+Pull two protons apart. The bars show what is left of the effect. On the screen you move the second proton yourself, and a second bar shows the light of a lamp over the same way.
 :::
 
 The cliff has a good side. When you *see* an effect, you know a lot: the two protons are near each other, within 4 Å or so. In work with proteins people sort the effects into strong, medium and weak, and they read them as "not more than" 2.5, 3.5 and 5.0 Å [@wikipedianoe2026]. Nobody reads the second decimal.

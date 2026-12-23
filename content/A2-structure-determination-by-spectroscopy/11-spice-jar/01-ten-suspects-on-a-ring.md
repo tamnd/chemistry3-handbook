@@ -35,7 +35,7 @@ Take a ring with six places and write numbers on the corners. Put the OH group o
 A hundred and twenty suspects? Look at two of the drawings in @fig:noe-place-three. In the second one everything has moved one corner on. But if you turn the paper, it is the first drawing again. A molecule does not know which corner we called number one.
 
 ::: figure fig:noe-place-three {fig=a2-11-place-three-groups width=1 interactive=place-three-groups}
-One substance, twelve drawings. The ring can be turned to six positions, and it can be turned over like a pancake and then turned again. On the screen you place the three groups yourself, and the list shows whether you had this substance before.
+One substance, twelve drawings. The ring can be turned to six positions, and it can be turned over like a pancake and then turned again. On the screen you place the three groups yourself, and the list shows which of the ten you have made.
 :::
 
 How many drawings are there of *one* substance? You can turn the ring in six positions. You can also turn it over, and turn it in six positions again. That gives twelve, and with three different groups no two of the twelve are alike. So each substance was counted twelve times, and

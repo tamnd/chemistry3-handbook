@@ -50,7 +50,7 @@ The record has no list for this map, so we read the heights from the raw file, i
 :::
 
 ::: figure fig:noe-decision {fig=a2-11-decision-tree width=1}
-The way through the case. Each question has two answers, and each answer takes names off the list. The numbers are those of @fig:noe-ten-ways.
+The way through the case. Three questions, and each answer takes names off the list. The numbers are those of @fig:noe-ten-ways.
 :::
 
 The jar has an answer. The substance in it is carvacrol, as far as our ten suspects go. Let us see how good this answer is.
