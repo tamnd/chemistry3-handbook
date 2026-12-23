@@ -1,0 +1,3 @@
+- Added: The detailed plan of F7, "Symmetry and Group Theory in Chemistry": 14 chapters with their sections, 486 figures of which 123 move, tables of characters that the reader builds from moves and a program checks, one sentence for the rule of the zero integral that Q1 and I2 share, labs with paper, clay and plastic mirrors, problems, data and a small Lean part.
+- Changed: The entry of F7 in the roadmap has clay for gumdrops, mirrors of plastic, platinum complexes for metal carbonyls, places of bands for whole spectra, and a table of C₃ᵥ that is built from moves and then checked on the great orthogonality theorem.
+- Changed: The plan of I2 names the axes that it shares with F7.
