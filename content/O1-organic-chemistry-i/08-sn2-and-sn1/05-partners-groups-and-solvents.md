@@ -20,7 +20,7 @@ Now take the dark steps. Chloride, bromide and iodide are all weak bases, and io
 Eight of the partners in two orders. Left: by the rate with bromomethane in methanol. Right: by the p$K_\mathrm{a}$ of the acid that each one makes with a proton. A high p$K_\mathrm{a}$ means a strong base.
 :::
 
-Most lines run nearly level, and one falls from the second place to the last. What is so special about iodide? There are two reasons, and both come from its size.
+Seven of the lines move by two places, and one falls by six, from the second place to the last. What is so special about iodide? There are two reasons, and both come from its size.
 
 - The outer electrons of iodine are far from the nucleus. The cloud can be pulled out of shape easily, and so it can reach the carbon atom early, when the partners are still far apart. A proton is so small that this does not help much, but at a carbon atom it does.
 - A small ion like chloride holds the molecules of methanol tightly round itself. It must push some of them away before it can come to the carbon atom. Round the large iodide ion they are held less tightly.
@@ -41,7 +41,7 @@ Iodide, chloride and water leave in many reactions, and bromide, between iodide 
 
 How much does the group count? In ethanol with 20 % water at 25 °C, the constant of 2-bromo-2-methylpropane is $37.0 \times 10^{-5}$ 1/s and that of 2-chloro-2-methylpropane is $0.914 \times 10^{-5}$ 1/s [@cooper1948]. Bromide leaves 40 times faster than chloride.
 
-Then what about an alcohol? In octan-2-ol the group is OH, and it would have to leave as hydroxide, which is a strong base. So alcohols do not react with bromide ions in water. But look at the scale again. Water, at zero, leaves well. Can we make water out of OH while it is still at the carbon atom? @fig:sub-make-it-leave shows how.
+Then what about an alcohol? In octan-2-ol the group is OH, and it would have to leave as hydroxide, which is a strong base. So alcohols do not react with bromide ions in water. But look at the scale again. Water, at zero, leaves well. Can we make water out of OH while it is still at the carbon atom? @fig:sub-make-it-leave shows how, for the tertiary alcohol 2-methylpropan-2-ol.
 
 ::: figure fig:sub-make-it-leave {fig=o1-08-make-it-leave width=1}
 Above: OH does not leave as hydroxide. Below: in strong acid the oxygen atom first takes a proton, and then water leaves. The water molecule that brought the proton is not drawn after the first step.

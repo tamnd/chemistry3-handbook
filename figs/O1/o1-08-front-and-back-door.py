@@ -24,7 +24,7 @@ def doors(c):
     for x, title in ((3.3, "right after the bond has opened"), (10.1, "a moment later")):
         words(c, x, 5.55, title)
         flat(c, x, 3.2)
-    ball(c, (4.35, 3.2), 0.36, OUT, "$\\mathrm{Cl}$")
+    ball(c, (4.35, 3.2), 0.36, OUT, "$\\mathrm{Cl^-}$")
     ball(c, (1.3, 3.2), 0.34, IN, "$\\mathrm{O}$")
     arrow(c, (1.7, 3.2), (2.9, 3.2), IN, 1.4)
     words(c, 1.3, 1.35, "from behind", TURNED)
@@ -34,7 +34,7 @@ def doors(c):
     for s in (-1, 1):
         ball(c, (10.1 + s * 1.75, 3.2), 0.34, IN, "$\\mathrm{O}$")
         arrow(c, (10.1 + s * 1.35, 3.2), (10.1 + s * 0.42, 3.2), IN, 1.4)
-    ball(c, (12.75, 4.55), 0.36, OUT, "$\\mathrm{Cl}$")
+    ball(c, (12.75, 4.55), 0.36, OUT, "$\\mathrm{Cl^-}$")
     words(c, 8.3, 1.35, "from behind", TURNED)
     words(c, 8.3, 0.9, "open", TURNED)
     words(c, 11.9, 1.35, "from the front", HAND)

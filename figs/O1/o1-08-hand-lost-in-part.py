@@ -9,16 +9,20 @@ PHENYL = {r["run"]: r["purity"] for r in table("angles-1937", "phenylethyl")}
 left = lambda run: abs(float(PHENYL[run].split()[0]))
 OCTYL = next(abs(float(r["kept_percent_corrected"])) for r in table("angles-1937", "octyl")
              if r["run"] == "2" and r["product"] == "octan-2-ol")
-SHARES = [(100 + e) / 2 for e in (100, OCTYL, left("1a"), left("3"), left("5a"), 0)]
-assert [round(s, 1) for s in SHARES] == [100, 83, 58.8, 52.7, 51.0, 50], SHARES
+# The authors divided by 53.8 degrees for a pure chloride. The report of 1953 gives 109 to 133 degrees, so each excess is larger. The bars take the middle.
+OLD, LOW, HIGH = 53.8, 109, 133
+share = lambda run, pure: (100 + left(run) * pure / OLD) / 2
+SHARES = [100, (100 + OCTYL) / 2, *(share(r, (LOW + HIGH) / 2) for r in ("1a", "3", "5a")), 50]
+assert [round(s) for s in SHARES] == [100, 83, 70, 56, 52, 50], SHARES
+assert [(round(share(r, LOW)), round(share(r, HIGH))) for r in ("1a", "3", "5a")] == [(68, 72), (55, 57), (52, 52)]
 ROWS = (("each act turns (SN2)", "", "100"), ("2-bromooctane", "ethanol with 40 \\% water", "83"),
-        ("1-chloro-1-phenylethane", "water", "58.8"), ("", "propanone with 40 \\% water", "52.7"), ("", "propanone with 20 \\% water", "51.0"),
+        ("1-chloro-1-phenylethane", "water", "about 70"), ("", "propanone with 40 \\% water", "about 56"), ("", "propanone with 20 \\% water", "about 52"),
         ("half and half", "", "50"))
 
 
 @figure("o1-08-hand-lost-in-part", size=(FULL, 2.5), kind="graph",
         alt="Six bars from 0 to 100 percent, each split into molecules covered from behind and from the front. From behind: 100 percent for SN2, 83 for 2-bromooctane, "
-            "58.8, 52.7 and 51.0 for 1-chloro-1-phenylethane in water and in propanone with less and less water, and 50 for half and half.")
+            "about 70, 56 and 52 for 1-chloro-1-phenylethane in water and in propanone with less and less water, and 50 for half and half.")
 def hand_lost(c):
     page(c, FULL, 2.5)
     x0, x1 = 7.2, 12.4

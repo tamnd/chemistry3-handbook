@@ -14,7 +14,7 @@ assert len(CL) == 6 and len(BR) == 2 and round(CL[-1][1] / CL[0][1]) == 757 and 
 
 @figure("o1-08-rate-against-water", size=(FULL, 2.9), kind="graph",
         alt="The constant of the first order against the share of water, on an axis with powers of ten. Six points of 2-chloro-2-methylpropane rise from 0.00000171 per second "
-            "at 10 percent water to 0.00129 at 60 percent. Two points of 2-bromo-2-methylpropane, at 0 and 20 percent, lie about 40 times higher. "
+            "at 10 percent water to 0.00129 at 60 percent. Two points of 2-bromo-2-methylpropane stand at 0 and 20 percent, and the second one lies 40 times higher than the chloride with the same water. "
             "Half-lives on the right side go from 113 hours to 9 minutes.")
 def against_water(c):
     page(c, FULL, 2.9)

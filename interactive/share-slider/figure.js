@@ -30,7 +30,7 @@ chbFigure("share-slider", (function () {
         for (i = -5; i <= 0.001; i += 0.05) { pts.push(t.f2(X(i)) + "," + t.f2(Y(share(n, Math.pow(10, i))))); }
         out.push('<polyline class="' + (n === v.r - 1 ? "path" : "ref") + '" fill="none" points="' + pts.join(" ") + '"/>');
       }
-      out.push(text("lab", X1, Y0 + 32, vi ? "bazơ, mol/L" : "base, mol/L", "end"), text("lab", 8, 18, vi ? "phần của dòng có bazơ, %" : "share of the stream with the base, %", "start"));
+      out.push(text("lab", X1, Y0 + 32, vi ? "base, mol/L" : "base, mol/L", "end"), text("lab", 8, 18, vi ? "phần của dòng có base, %" : "share of the stream with the base, %", "start"));
       out.push('<circle class="fill-a" cx="' + t.f2(X(v.l)) + '" cy="' + t.f2(Y(m.s)) + '" r="6.5"/>');
       return out.join("");
     },

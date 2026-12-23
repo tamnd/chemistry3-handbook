@@ -46,7 +46,7 @@ The share of the stream with the base, for the four bromides in ethanol with 20 
 
 The curves have the same form, but they stand at different places. For bromomethane, a trace of base is enough to take over. For 2-bromo-2-methylpropane the four authors could not measure any stream with hydroxide, and so its line stays at zero.
 
-One warning about the names. The stream *without the base* is not the same as SN1. Without base there is still water and ethanol in the flask, and they can come from behind too. For bromomethane the authors took it that nearly all of this stream is SN2 with the solvent. For 2-bromopropane it is so in part, and for 2-bromo-2-methylpropane nearly the whole stream is SN1 [@bateman1940]. A line like @fig:sub-line cannot see the difference, for the solvent is there in the same huge amount in every flask.
+One warning about the names. The stream *without the base* is not the same as SN1. Without base there is still water and ethanol in the flask, and they can come from behind too. For bromomethane the authors took it that nearly all of this stream is SN2 with the solvent. For 2-bromopropane it is so in part, and this is the second reading of the 83 % of 2-bromooctane in @sec:sub-sn1-hand. For 2-bromo-2-methylpropane nearly the whole stream is SN1 [@bateman1940]. A line like @fig:sub-line cannot see the difference, for the solvent is there in the same huge amount in every flask.
 
 ## Down and up again {#sec:sub-down-up}
 
@@ -78,10 +78,10 @@ You have a new bromide and a flask. You cannot watch a single molecule in it. Bu
 Five questions to a flask, and what the two ways answer.
 :::
 
-No line of the table is enough. A flat line against the amount of base says that the base is not in the slow step, but the solvent could still be there. A turned hand says that the partner came from behind, but in water 58.8 % did so on the SN1 way too. So use at least two questions that do not depend on each other. If they agree, you can trust the answer. The London group put rates, hands and solvents side by side in this way.
+No single line of the table is enough. A flat line against the amount of base says that the base is not in the slow step, but the solvent could still be there. A turned hand says that the partner came from behind, but in water about 70 % did so on the SN1 way too. So use at least two questions that do not depend on each other. If they agree, you can trust the answer. The London group put rates, hands and solvents side by side in this way.
 
 ::: misconception mis:sub-either-or
-"Each substance has its own mechanism." A table with one box for each substance makes you think so. @fig:sub-either-or shows what is wrong with the box. 2-Bromopropane goes both ways in the same flask, and the amount of base moves the shares from 17 to 95 %. So ask "how much of each, in this flask?" and answer it with @eq:sub-rate-sum, as in @sec:sub-streams.
+"Each substance has its own mechanism." A table with one box for each substance makes you think so. @fig:sub-either-or shows what is wrong with the box. 2-Bromopropane goes both ways in the same flask, and the amount of base moves the share of the stream with the base from 17 to 95 %. The other stream is not one drawer either, for with the solvent it is SN2 in part. So ask "how much of each, in this flask?" and answer it with @eq:sub-rate-sum, as in @sec:sub-streams.
 :::
 
 ::: figure fig:sub-either-or {fig=o1-08-error-either-or width=1}
