@@ -23,7 +23,7 @@ Ask two things. *Are pairs broken?* If not, a length, a shape or a vibration can
 There is one reason why the configurations come in such numbers, and you have seen it in helium. Put one electron at a place and let the other one pass by. The exact function has a sharp point downward where they meet, a kink (@sec:hli-distance). Orbitals are smooth there. To build a kink from smooth curves you need very many of them (@fig:mis-cusp-of-two-electrons).
 
 ::: figure fig:mis-cusp-of-two-electrons {fig=q1-14-cusp-of-two-electrons width=1}
-The function of helium when both electrons are 0.5 bohr from the nucleus, against the angle between them. Four sets with more and more kinds of functions, from s alone to s, p, d, f and g. They come nearer to a kink at 0° and never reach it. Computed.
+The function of helium when both electrons are 0.5 bohr from the nucleus, against the angle between them. Four sets with more and more kinds of functions, from only s to s, p, d, f and g. They come nearer to a kink at 0° and never reach it. Computed.
 :::
 
 It is like a corner that you want to build from round stones. Smaller and smaller stones make it better, and no number of them makes it sharp. The cure is old: put the distance $r_{12}$ into the function itself, as Hylleraas did for helium (Chapter 8). Volume Q3 does it for molecules.

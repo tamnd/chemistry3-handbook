@@ -100,7 +100,7 @@ And there is a look at the function: ask the program for the largest weight. If 
 
 ::: check chk:mis-kind
 1. @fig:mis-check-kind has four pairs of curves. For which of them do the electrons have to decide?
-2. The ion $\ce{He2+}$ far apart is He and He⁺. And $\ce{HeH+}$ far apart is He and H⁺. Why does one determinant do well for $\ce{HeH+}$ at every distance?
+2. The ion $\ce{HeH+}$ far apart is He and H⁺. Why does one determinant do well for $\ce{HeH+}$ at every distance?
 3. Two electrons of *equal* spin are in two hydrogen atoms far apart. Does one determinant do well here?
 4. A program says: largest weight 0.52, next one 0.47. The user goes on with a method that adds many small weights to one determinant. What do you tell him?
 :::
