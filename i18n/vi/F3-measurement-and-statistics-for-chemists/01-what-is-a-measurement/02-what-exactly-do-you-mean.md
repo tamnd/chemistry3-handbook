@@ -81,7 +81,11 @@ Ta muốn biết khối lượng riêng của nước tinh khiết ở gần 20 
 
 Từ 19 đến 21 °C, khối lượng riêng giảm từ 998,41 xuống \qty{998.00}{kg/m^3}. Như thế là \qty{0.41}{kg/m^3} cho hai độ, hay \qty{0.21}{kg/m^3} cho một độ. Vậy độ không đảm bảo \qty{0.05}{kg/m^3} cho phép nhiệt độ lệch
 $$ \frac{\qty{0.05}{kg/m^3}}{\qty{0.21}{kg/m^3}} = \qty{0.24}{} $$
-độ. Vậy ghi "ở 20 °C" chỉ đủ khi nhiệt kế và nước khớp nhau đến khoảng một phần tư độ.
+độ. Vậy ghi "ở 20 °C" chỉ đủ khi nhiệt kế và nước khớp nhau đến khoảng một phần tư độ. Trong @fig:val-how-sharp, bạn đọc được đúng điều ấy từ đường biểu diễn.
+:::
+
+::: figure fig:val-how-sharp {fig=f3-01-how-sharp width=0.8}
+Đọc khối lượng riêng theo chiều ngược lại. Độ không đảm bảo \qty{0.05}{kg/m^3} trên trục đứng đi ngang đến đường biểu diễn, rồi xuống trục ngang thành một dải rộng 0,24 độ. Dữ liệu: [@nistfluid2026].
 :::
 
 Đây là cách dùng ngược lại của ý tưởng ấy. Trước hết hãy quyết định kết quả phải chắc đến đâu. Rồi bạn tính được mỗi điều kiện trong mô tả phải rõ đến mức nào, và những điều kiện nào có thể bỏ qua. Vẫn trong ví dụ này, áp suất không khí thay đổi theo thời tiết thì có quan trọng không? Hầu như không: áp suất đổi một phần hai mươi atmosphere thì khối lượng riêng của nước chỉ đổi khoảng \qty{0.002}{kg/m^3}.

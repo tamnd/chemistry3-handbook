@@ -86,11 +86,11 @@ $\qty{1000}{g}/\qty{0.99970}{g/mL} = \qty{1000.3}{mL}$ và $\qty{1000}{g}/\qty{0
 :::
 
 ::: answer exr:val-stopped-clock
-Đồng hồ chậm lúc nào cũng có sai số −1 phút. Sai số của đồng hồ đứng im có thể là bất cứ số nào đến sáu giờ. Hãy lấy đồng hồ chậm.
+Đồng hồ chậm lúc nào cũng có sai số −1 phút. Sai số của đồng hồ đứng im có thể là bất cứ số nào, lớn nhất là sáu tiếng. Hãy lấy đồng hồ chậm.
 :::
 
 ::: solution exr:val-stopped-clock
-Một đồng hồ kim đứng im đúng hai lần mỗi ngày, và vào hai lúc ấy sai số của nó bằng không. Nhưng bạn không biết đó là lúc nào, trừ khi bạn có một đồng hồ khác. Với người nhìn vào nó, giờ thật có thể cách đến sáu tiếng về mỗi phía, và với $d = 12$ giờ, độ không đảm bảo đo chuẩn là $12/\sqrt{12} = 3{,}5$ giờ. Đồng hồ chậm không bao giờ đúng. Nhưng sai số của nó luôn như nhau, và khi đã có người nói cho bạn biết điều ấy, bạn cộng thêm một phút là biết giờ khá chính xác. Một sai số không thay đổi thì hiệu chỉnh được. Một kết quả đúng nhờ may mắn thì không dùng được vào việc gì.
+Một đồng hồ kim đã đứng im thì mỗi ngày đúng hai lần, và vào hai lúc ấy sai số của nó bằng không. Nhưng bạn không biết đó là lúc nào, trừ khi bạn có một đồng hồ khác. Với người nhìn vào nó, giờ thật có thể cách đến sáu tiếng về mỗi phía, và với $d = 12$ giờ, độ không đảm bảo đo chuẩn là $12/\sqrt{12} = 3{,}5$ giờ. Đồng hồ chậm không bao giờ đúng. Nhưng sai số của nó luôn như nhau, và khi đã có người nói cho bạn biết điều ấy, bạn cộng thêm một phút là biết giờ khá chính xác. Một sai số không thay đổi thì hiệu chỉnh được. Một kết quả đúng nhờ may mắn thì không dùng được vào việc gì.
 :::
 
 ::: answer exr:val-zero-and-factor
@@ -186,7 +186,7 @@ Kết quả chắc đến đâu? Ở mỗi lần nhảy, bạn chỉ biết kh�
 :::
 
 ::: hint exr:val-at-most-fifty
-Hãy viết ra khoảng mà mỗi số hiện ứng với.
+Hãy viết ra khoảng ứng với mỗi số hiện.
 :::
 
 ::: solution exr:val-at-most-fifty

@@ -48,7 +48,11 @@ $$ \qty{1.01}{} \times \qty{400}{g} + \qty{3}{g} = \qty{407}{g}, \qquad \qty{1.0
 Hiệu là 252,5 g. Phần 3 g đã biến mất. Bột mì vẫn nặng dư 1 phần trăm, vì $1{,}01 \times \qty{250}{g} = \qty{252.5}{g}$.
 :::
 
-Cũng có cách tránh được hệ số, và đó không phải là phép trừ. Nhiều khi bạn không cần chính khối lượng mà cần một phần: trong muối này nước chiếm bao nhiêu? Phòng thí nghiệm cân muối trước và sau khi nung, rồi chia khối lượng này cho khối lượng kia. Cả hai đều có hệ số $c$, và trong thương nó bị triệt tiêu. Một cái cân hiện dư 1 phần trăm vẫn cho đúng phần nước. Vậy trước khi lo về một lỗi của dụng cụ, hãy viết ra bạn sẽ làm gì với số đọc. Tổng và hiệu, tích và thương để lọt qua những lỗi khác nhau.
+Cũng có cách tránh được hệ số, và đó không phải là phép trừ. Nhiều khi bạn không cần chính khối lượng mà cần một phần: trong muối này nước chiếm bao nhiêu? Phòng thí nghiệm cân muối trước và sau khi nung, rồi chia khối lượng này cho khối lượng kia. Cả hai đều có hệ số $c$, và trong thương nó bị triệt tiêu. Một cái cân hiện dư 1 phần trăm vẫn cho đúng phần nước. Vậy trước khi lo về một lỗi của dụng cụ, hãy viết ra bạn sẽ làm gì với số đọc. Tổng và hiệu, tích và thương để lọt qua những lỗi khác nhau. @fig:val-what-stays theo dõi hai lỗi của cái cân trong @ex:val-factor qua cả ba bước.
+
+::: figure fig:val-what-stays {fig=f3-01-what-stays width=1}
+Bên trong các con số của @ex:val-factor có gì. Hiệu làm mất số không. Ở bước cuối, ta lấy bớt 100 g trong 250 g bột ra, và số hiện giảm 101 g. Trong thương, 1 phần trăm kia cũng mất. Hai lỗi được vẽ to hơn thật nhiều lần.
+:::
 
 | Bạn tính gì | Số không $z$ bị sai | Hệ số $c$ bị sai |
 | ---------------------- | ------------------------ | ------------------------ |

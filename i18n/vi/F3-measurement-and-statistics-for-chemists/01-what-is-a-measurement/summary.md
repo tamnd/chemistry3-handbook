@@ -15,10 +15,10 @@ Từ một câu hỏi đến một kết quả, với tờ giấy của B. G. l�
 - *Một số nhân với một đơn vị.* Phép đo hỏi: đại lượng này gấp bao nhiêu lần đơn vị? Đổi đơn vị thì con số đổi, còn đại lượng vẫn thế (@def:val-quantity-value). Nhiệt độ tính bằng °C và điểm số ở trường không có số không thật, nên số gấp đôi không có nghĩa là gấp đôi.
 - *Đại lượng đo.* Trước lần đọc đầu tiên, hãy nói rõ vật nào, tính chất nào và điều kiện nào (@def:val-measurand). Nước ở 18 °C và nước ở 25 °C có hai khối lượng riêng, và một dụng cụ tốt hơn không giúp được một câu hỏi bỏ quên nhiệt độ.
 - *Bước số.* Một số hiện đã làm tròn giấu đi nhiều nhất nửa bước về mỗi phía. Độ không đảm bảo đo chuẩn của nó là $d/\sqrt{12}$, tức 0,29 bước (@der:val-step). Khi các số đọc trải ra nhiều bước, bước số không phải là điều bạn cần lo.
-- *Số không và hệ số.* Hiệu của hai số hiện làm mất một số không bị sai, và thương của hai hiệu còn làm mất cả một hệ số bị sai (@der:val-offset). Điều này chỉ đúng khi số không không xê dịch giữa hai lần cân.
-- *Khoảng.* Sai số là khoảng cách đến giá trị thật, và bạn không biết nó. Độ không đảm bảo nói rằng nó thường lớn bao nhiêu. Lỗi làm nhầm là một chỗ sơ sẩy, và không độ không đảm bảo nào che được nó (@def:val-error).
+- *Số không và hệ số.* Hiệu của hai số hiện làm mất một số không bị sai, và thương của hai hiệu còn làm mất cả một hệ số bị sai (@der:val-offset). Điều này chỉ đúng khi số không đứng yên giữa hai lần cân.
+- *Khoảng.* Sai số là khoảng cách đến giá trị thật, và bạn không biết nó. Độ không đảm bảo nói rằng nó thường lớn bao nhiêu. Lỗi làm nhầm là một chỗ sơ sẩy, và độ không đảm bảo không bao gồm nó (@def:val-error).
 
-Vậy đây là câu trả lời. Một tờ giấy của cuốn sách này, được ép bằng tay, dày 0,0770 mm, với độ không đảm bảo đo chuẩn 0,0006 mm. Bạn tin được chữ số 7 thứ nhất. Chữ số thứ hai đúng đến khoảng một đơn vị. Chữ số sau nó chỉ là một gợi ý. Với cả lớp, Youden cũng đi đến kết luận như thế. Trung bình của 95 kết quả là 0,07709 mm, và ông để một nhà toán học nói rằng "ta không thể chắc rằng chữ số bảy thứ hai trong 0,07709 là đúng" [@youden1984, page 31].
+Vậy đây là câu trả lời. Một tờ giấy trong cuốn sách ấy, được ép bằng tay, dày 0,0770 mm, với độ không đảm bảo đo chuẩn 0,0006 mm. Bạn tin được chữ số 7 thứ nhất. Chữ số 7 thứ hai đúng đến khoảng một đơn vị. Chữ số sau nó chỉ là một gợi ý. Với cả lớp, Youden cũng đi đến kết luận như thế. Trung bình của 95 kết quả là 0,07709 mm, và ông để một nhà toán học nói rằng "ta không thể chắc rằng chữ số bảy thứ hai trong 0,07709 là đúng" [@youden1984, page 31].
 
 ## Các công thức và giới hạn của chúng
 

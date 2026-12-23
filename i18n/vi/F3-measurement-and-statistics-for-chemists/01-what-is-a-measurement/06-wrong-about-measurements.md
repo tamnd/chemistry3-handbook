@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Cả bốn câu dưới đây nghe đều hợp lí, và câu nào sớm muộn cũng dẫn đến một kết quả sai. Ở mỗi khung, hãy trả lời câu hỏi rồi mới đọc tiếp.
+Cả bốn câu dưới đây nghe đều hợp lí, và sớm muộn gì câu nào cũng dẫn đến một kết quả sai. Ở mỗi khung, hãy trả lời câu hỏi rồi mới đọc tiếp.
 
 ::: misconception mis:val-no-error ("Mình làm cẩn thận, nên kết quả không có sai số")
 Một học sinh viết câu này dưới kết quả của mình. Bạn nói gì với bạn ấy?
