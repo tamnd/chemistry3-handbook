@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o1-13-liver-does-it-too from figs/O1/o1-13-liver-does-it-too.py, function liver; fig:oxy-liver -->
-<metadata id="m3-figure">{"name": "o1-13-liver-does-it-too", "source": "figs/O1/o1-13-liver-does-it-too.py", "function": "liver", "labels": ["fig:oxy-liver"], "sha256": "a6dbde41d35fe37580d0bed2fc317d1ecddf3ffe4088477cf71c9154fb09dd0a", "kind": "structure", "alt": "Three molecules in a row: ethanol, ethanal with the word poison, and ethanoic acid. Over the first arrow stands: first enzyme, and over the second one: second enzyme. Under each arrow a carrier NAD plus comes in and leaves as NADH with a hydrogen atom and its pair."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-liver-does-it-too", "source": "figs/O1/o1-13-liver-does-it-too.py", "function": "liver", "labels": ["fig:oxy-liver"], "sha256": "9b23a2e32f8f082f1cac7f4449f85ab390f9e6813cb287e363c1bd4e16990040", "kind": "structure", "alt": "Three molecules in a row: ethanol, ethanal with the word poison, and ethanoic acid. Over the first arrow stands: first enzyme, and over the second one: second enzyme. Under each arrow a carrier NAD plus comes in and leaves as NADH with a hydrogen atom and its pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="102.32pt" viewBox="0 0 386.72 102.32">
 <!-- figure o1-02-problem-odd-one-out from figs/O1/o1-02-problem-odd-one-out.py, function problem_odd; fig:drw-problem-odd-one-out -->
-<metadata id="m3-figure">{"name": "o1-02-problem-odd-one-out", "source": "figs/O1/o1-02-problem-odd-one-out.py", "function": "problem_odd", "labels": ["fig:drw-problem-odd-one-out"], "sha256": "69bf002116847a9792965435ea8968143d8d1babdb5780fe84d515456fc9f856", "kind": "structure", "alt": "Four skeletons. A is a zigzag of five places with O in the middle. B is one carbon atom with three lines and OH. C is a ring of five places, one of them O. D is a zigzag of four carbon atoms with OH on the second."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-problem-odd-one-out", "source": "figs/O1/o1-02-problem-odd-one-out.py", "function": "problem_odd", "labels": ["fig:drw-problem-odd-one-out"], "sha256": "8f4a1056b8f596b8311ba8c5400d2aaa3b2d9e0babcf1e8ed53665fba7eee819", "kind": "structure", "alt": "Four skeletons. A is a zigzag of five places with O in the middle. B is one carbon atom with three lines and OH. C is a ring of five places, one of them O. D is a zigzag of four carbon atoms with OH on the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

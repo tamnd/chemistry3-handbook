@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.69pt" height="194.47pt" viewBox="0 0 364.69 194.47">
 <!-- figure o1-13-breath-colour from figs/O1/o1-13-breath-colour.py, function breath; fig:oxy-breath -->
-<metadata id="m3-figure">{"name": "o1-13-breath-colour", "source": "figs/O1/o1-13-breath-colour.py", "function": "breath", "labels": ["fig:oxy-breath"], "sha256": "b1a2680e495c97ae1085add43f34f5baceaf5e8fd7f946ce93c197cddb00b77e", "kind": "apparatus", "alt": "Left, then: breath goes through a tube into a small glass with an orange solution between a lamp and a light meter. With ethanol the orange solution turns green. Right, now: a fuel cell. Breath with ethanol comes to the left electrode, electrons go through a wire and a meter to the right electrode, and there the oxygen of the air takes them."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-breath-colour", "source": "figs/O1/o1-13-breath-colour.py", "function": "breath", "labels": ["fig:oxy-breath"], "sha256": "db163cc8f86d4f11889ad1d09dbf97d17e08185dddb026d956992658839220d4", "kind": "apparatus", "alt": "Left, then: breath goes through a tube into a small glass with an orange solution between a lamp and a light meter. With ethanol the orange solution turns green. Right, now: a fuel cell. Breath with ethanol comes to the left electrode, electrons go through a wire and a meter to the right electrode, and there the oxygen of the air takes them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

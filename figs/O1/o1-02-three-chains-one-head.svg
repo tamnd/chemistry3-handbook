@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure o1-02-three-chains-one-head from figs/O1/o1-02-three-chains-one-head.py, function three_chains; fig:drw-triolein -->
-<metadata id="m3-figure">{"name": "o1-02-three-chains-one-head", "source": "figs/O1/o1-02-three-chains-one-head.py", "function": "three_chains", "labels": ["fig:drw-triolein"], "sha256": "eaa238d94cdf783c2deb682753d6dfdc2c3a4ad5e295e934b43aedc8caf2cd82", "kind": "structure", "alt": "Triolein: three carbon atoms in the middle, and on each of them an ester group with a chain of 18 carbon atoms. Each chain has one double bond. The three ester groups and the three double bonds stand on bands of colour."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-three-chains-one-head", "source": "figs/O1/o1-02-three-chains-one-head.py", "function": "three_chains", "labels": ["fig:drw-triolein"], "sha256": "2a4d9ae830eb2bae42a753783e16182ee2e16979d17c1781daf0c090978d9807", "kind": "structure", "alt": "Triolein: three carbon atoms in the middle, and on each of them an ester group with a chain of 18 carbon atoms. Each chain has one double bond. The three ester groups and the three double bonds stand on bands of colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

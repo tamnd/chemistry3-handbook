@@ -10,17 +10,17 @@ title: The saw goes on
 
 ::: lab lab:tea-saw (Foretell a price) {kind=data data=P1/moore-1958}
 
-**The table.** These are first prices in eV, as they were printed in 1958 [@moore1958]. The last row is empty on purpose.
+**The table.** These are first prices from a table of 1958 [@moore1958]. We turned them to eV with the factor of today, which is 0.03 percent larger than that of 1958. The last row is empty on purpose.
 
 | Proton number | Prices, one element after the other |
 | --- | ---------------------- |
 | 1 to 2 | H 13.6, He 24.6 |
 | 3 to 10 | Li 5.39, Be 9.32, B 8.30, C 11.3, N 14.5, O 13.6, F 17.4, Ne 21.6 |
-| 11 to 18 | Na 5.14, Mg 7.64, Al 5.98, Si 8.15, P 10.5, S 10.4, Cl 13.0, Ar 15.8 |
+| 11 to 18 | Na 5.14, Mg 7.65, Al 5.99, Si 8.15, P 10.5, S 10.4, Cl 13.0, Ar 15.8 |
 | 19 to 20 | K 4.34, Ca 6.11 |
 | 21 to 36 | read them from @fig:tea-saw-of-36 |
-| 37 to 45 | Rb 4.18, Sr 5.69, Y 6.38, Zr 6.84, Nb 6.88, Mo 7.10, Tc 7.28, Ru 7.36, Rh 7.46 |
-| 46 to 54 | Pd 8.33, Ag 7.57, Cd 8.99, In 5.79, Sn 7.34, Sb 8.64, Te 9.01, I 10.5, Xe 12.1 |
+| 37 to 45 | Rb 4.18, Sr 5.69, Y 6.38, Zr 6.84, Nb 6.88, Mo 7.10, Tc 7.28, Ru 7.37, Rh 7.46 |
+| 46 to 54 | Pd 8.33, Ag 7.58, Cd 8.99, In 5.79, Sn 7.34, Sb 8.64, Te 9.01, I 10.5, Xe 12.1 |
 | 55 | Cs ? |
 
 **Your work.**

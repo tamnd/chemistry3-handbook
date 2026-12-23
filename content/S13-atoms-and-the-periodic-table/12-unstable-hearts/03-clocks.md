@@ -41,15 +41,11 @@ How old a bone looks when one part in a hundred of its carbon is new. Young bone
 
 ## The clock in a rock {#sec:dec-rocks}
 
-A rock has no meals and no day of death. But many rocks were liquid once. The table below has three clocks that begin when a rock becomes solid.
+A rock has no meals and no day of death. But many rocks were liquid once. Here are three clocks that begin when a rock becomes solid [@iaealivechart2026; @usgsclocks2001].
 
-| Isotope | Half-life | What it becomes |
-| --- | --- | --- |
-| potassium-40 | 1.25 billion years | calcium-40, and argon-40 in 11 of 100 cases |
-| uranium-235 | 704 million years | lead-207, after several steps |
-| uranium-238 | 4.47 billion years | lead-206, after many steps |
-
-Table: Three clocks for rocks. Values: [@iaealivechart2026; @usgsclocks2001].
+- Potassium-40 has a half-life of 1.25 billion years. It becomes calcium-40, and in 11 of 100 cases argon-40.
+- Uranium-235 has a half-life of 704 million years. After several steps it becomes lead-207.
+- Uranium-238 has a half-life of 4.47 billion years. After many steps it becomes lead-206.
 
 Take the first one. Argon is a gas that binds to nothing. Out of a liquid rock it escapes. When the rock becomes solid, the clock starts at zero. From now on each new atom of argon is locked in the crystal where it was made. So count the argon and the potassium-40, and you know the age. Half Dome is a famous mountain in California. Its rock is about 80 million years old in a measurement of this sort [@usgsclocks2001].
 

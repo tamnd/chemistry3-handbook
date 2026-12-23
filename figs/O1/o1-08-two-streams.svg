@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure o1-08-two-streams from figs/O1/o1-08-two-streams.py, function two_streams; fig:sub-two-streams -->
-<metadata id="m3-figure">{"name": "o1-08-two-streams", "source": "figs/O1/o1-08-two-streams.py", "function": "two_streams", "labels": ["fig:sub-two-streams"], "sha256": "37603fc0ba3e2bfef751a902dc34291968a41fa64350bf62fc55a50b9c95d52a", "kind": "drawing", "alt": "Three tanks with the same amount of 2-bromopropane, each with two pipes at the bottom. The left pipe has the same width in all three. The right pipe grows with the amount of base: at 0.01 mol/L it is narrow and carries 17 percent, at 0.05 it is as wide as the left one, at 0.2 it is four times as wide and carries 80 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-two-streams", "source": "figs/O1/o1-08-two-streams.py", "function": "two_streams", "labels": ["fig:sub-two-streams"], "sha256": "c8860dddaa3e9dbabcf5a379c3247389010286d849e490fbdfc7ea0f22e10199", "kind": "drawing", "alt": "Three tanks with the same amount of 2-bromopropane, each with two pipes at the bottom. The left pipe has the same width in all three. The right pipe grows with the amount of base: at 0.01 mol/L it is narrow and carries 17 percent, at 0.05 it is as wide as the left one, at 0.2 it is four times as wide and carries 80 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
