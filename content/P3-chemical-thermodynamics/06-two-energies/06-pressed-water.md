@@ -23,7 +23,7 @@ One mole of water is squeezed with 100 bar at a constant temperature. Does it lo
 
 **Your work.**
 
-1. **Draw** both columns on @fig:gib-lab-water-paper and lay a smooth curve through each. Look at the slopes before you compute one: where are they largest, and are the two curves parallel?
+1. **Curves.** Draw both columns on @fig:gib-lab-water-paper and lay a smooth curve through each. Look at the slopes before you compute one: where are they largest, and are the two curves parallel?
 2. **Slopes.** The slope at 10 °C is the difference between 15 °C and 5 °C, divided by 10 K. Compute it at 10, 20, 30, 40 and 50 °C, for both pressures. Then take the mean of the two pressures.
 3. **Entropy.** Multiply by $-99$ bar (@eq:gib-maxwell-g). 1 bar times 1 cm³ is 0.1 J. Fill the page of @fig:gib-lab-water-table.
 4. **Heat.** How much heat goes to the bath at 50 °C?

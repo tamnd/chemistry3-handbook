@@ -1,5 +1,5 @@
 ---
-title: It Sounds Right
+title: Does It Sound Right?
 ---
 
 Three sentences sound right after a first course. Read each one and decide before you read on.
@@ -9,7 +9,7 @@ Three sentences sound right after a first course. Read each one and decide befor
 ::: misconception mis:gib-needs-heat (A change that takes in heat cannot run by itself)
 *"Things run downhill in energy. A change that takes heat goes uphill, so it needs help."*
 
-The cold bag takes heat and needs no help. In a study at a university in the United States, students in a usual course kept more wrong ideas about what runs by itself than students who had to explain it in their own words [@teichert2002]. Downhill is the right picture, but the hill is $G$ and not $H$. @fig:gib-misconception-g-is-heat has both bags: the heats point in opposite directions, and $\Delta G$ points down twice (@sec:gib-two-accounts).
+The cold bag takes heat and needs no help. In a study at a university in the United States, one group of students had to explain in their own words what runs by itself. The others, in a usual course, kept more wrong ideas about it [@teichert2002]. Downhill is the right picture, but the hill is $G$ and not $H$. @fig:gib-misconception-g-is-heat has both bags: the heats point in opposite directions, and $\Delta G$ points down twice (@sec:gib-two-accounts).
 :::
 
 ::: figure fig:gib-misconception-g-is-heat {fig=p3-06-misconception-g-is-heat width=1}
@@ -31,7 +31,7 @@ A test: water at 25 °C has $(\partial S/\partial T)_p = 0.253$ J/K² and $(\par
 ::: misconception mis:gib-fast (A large fall of the Gibbs energy means a fast change)
 *"$\Delta G$ is −371 kJ, so iron must rust at once."*
 
-In texts that students wrote about heat and speed, the two often ran together: what goes by itself was also said to go fast [@finkenstaedtquinn2020b]. $\Delta G$ knows the start and the end. It knows nothing of the way. A diamond on a ring has a $\Delta G$ of −2.90 kJ/mol on the way to graphite, and nobody has seen one turn grey in a drawer. @fig:gib-misconception-spontaneous-is-fast shows why. Between the two valleys stands a wall, and volume P4 measures such walls. "By itself" means without work from outside. It is no promise about the time.
+In texts that students wrote about heat and speed, the two often ran together: what goes by itself was also said to go fast [@finkenstaedtquinn2020b]. $\Delta G$ knows the start and the end. It knows nothing of the way. A diamond on a ring has a $\Delta G$ of −2.90 kJ/mol on the way to graphite, and nobody has seen one turn grey in a drawer. @fig:gib-misconception-spontaneous-is-fast shows why. Between the two valleys stands a wall, and volume P4 measures such walls. "By itself" means without work from outside (@sec:gib-g-falls). It is no promise about the time.
 :::
 
 ::: figure fig:gib-misconception-spontaneous-is-fast {fig=p3-06-misconception-spontaneous-is-fast width=0.85}

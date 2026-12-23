@@ -66,11 +66,11 @@ Each energy has two variables of its own, the ones behind the $\mathrm{d}$. @fig
 The four energies, their own two variables, and the case for each.
 :::
 
+@fig:gib-which-energy puts the question to four vessels. You never choose an energy because you like its letter. The vessel has chosen it already.
+
 ::: figure fig:gib-which-energy {fig=p3-06-which-energy width=1 interactive=which-energy}
 The walls choose the energy. Two questions are enough: does heat pass, and does the wall give way?
 :::
-
-@fig:gib-which-energy puts the question to four vessels. You never choose an energy because you like its letter. The vessel has chosen it already.
 
 ## Slopes are instruments {#sec:gib-slopes}
 

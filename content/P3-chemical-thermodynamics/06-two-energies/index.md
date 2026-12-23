@@ -12,7 +12,7 @@ In the warm bag iron rusts. In the cold bag a solid dissolves in water. One chan
 
 Chapter 4 gives the honest way to judge them. Write down the entropy of the bag, write down the entropy of the room, and add. This works, and it is a nuisance: whoever asks about a bag has to keep a second account for a drawer, a table and the air of a town. Is there one number that belongs to the bag, sits in a table, and has already paid for the room?
 
-There are two such numbers, one for things in open air and one for things in a closed steel vessel. They do more than decide about a direction. They say how much work you can get, they find an entropy from a length, and they show why ice lies under water on one side of 0 °C and water under ice on the other.
+There are two such numbers, one for things in open air and one for things in a closed steel vessel. They do more than decide about a direction. They say how much work you can get, and they find an entropy from a length. And they show why water is ice below 0 °C and a liquid above it.
 
 ## Goals
 
@@ -30,7 +30,7 @@ From Chapter 4 you need the inequality of Clausius: a system that takes in the h
 
 Volume P2 has used the rule $\Delta G = \Delta H - T\,\Delta S$ (@eq:why-gibbs). There it came out of two bars. Here we ask what it is good for, and where it stops.
 
-Volume F1, Chapter 6, has the calculus: a partial derivative is the slope of a surface along one of two handles (@sec:var-alpha-kappa has two of them for water), and the order of two slopes does not matter (@thm:var-schwarz). If this sounds strange, read the pictures there first. We use nothing deeper.
+Volume F1, Chapter 6, has the calculus. A partial derivative is the slope of a surface along one of two handles, and @sec:var-alpha-kappa has two of them for water. The order of two slopes does not matter (@thm:var-schwarz). If this sounds strange, read the pictures there first. We use nothing deeper.
 
 ## Predict
 

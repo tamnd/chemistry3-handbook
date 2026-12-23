@@ -76,11 +76,11 @@ $$ \left(\frac{\partial S}{\partial f}\right)_T = \left(\frac{\partial L}{\parti
 
 On the right stands the question of the opening page: a fixed weight, a rubber that gets warmer, and a length. On the left stands a question about entropy: what happens to it when you pull harder?
 
+@fig:gib-rubber-chains answers the left side. Rubber is made of long chains. A coiled chain has many shapes, and a stretched one has few. So the entropy falls when the pull grows, and then the length must fall when the temperature grows. Warm rubber gets *shorter*. The weight goes up, as @fig:gib-rubber-warm-and-cold shows. If you wrote this down on the first page, you were right. If you said "it goes down, because warm things grow", you know wires and rails. In @fig:gib-metal-wire-is-other a wire and the rubber stand side by side.
+
 ::: figure fig:gib-rubber-chains {fig=p3-06-rubber-chains width=1}
 The chains of rubber, tied to each other here and there. Without a pull they are coiled in countless ways. Stretched, they have fewer ways left.
 :::
-
-@fig:gib-rubber-chains answers the left side. Rubber is made of long chains. A coiled chain has many shapes, and a stretched one has few. So the entropy falls when the pull grows, and then the length must fall when the temperature grows. Warm rubber gets *shorter*. The weight goes up, as @fig:gib-rubber-warm-and-cold shows. If you wrote this down on the first page, you were right. If you said "it goes down, because warm things grow", you know wires and rails. In @fig:gib-metal-wire-is-other a wire and the rubber stand side by side.
 
 ::: figure fig:gib-rubber-warm-and-cold {fig=p3-06-rubber-warm-and-cold width=0.85}
 A drawing, and no lab: rubber with a fixed weight, cold and warm. The lengths have the ratio that Joule found between 1 °C and 50 °C with his largest weight.
@@ -98,8 +98,8 @@ There is more in his paper. He also stretched the same piece quickly, with a the
 **The border** runs around the rubber between the two pins. Its mass was 31.4 g, and Joule found that it takes 1.74 J to warm 1 g by 1 °C. That makes 54.5 J/K.
 
 **From the ruler.** The slopes of the six lines, in thousandths of an inch for each degree, are $-1.3$, $-1.7$, $-2.6$, $-6.5$, $-11.0$ and $-13.9$ for 7, 14, 21, 28, 35 and 42 pounds. By @eq:gib-maxwell-rubber the entropy falls by the area under these slopes. From 14 to 42 pounds, in steps of 7,
-$$ \Delta S = -7\times(0.85+2.6+6.5+11.0+6.95)\times10^{-3} = \qty{-0.195}{lb\,in/K}. $$
-A pound times an inch is 0.113 J, so $\Delta S = \qty{-0.0220}{J/K}$. At 7.8 °C, slowly and in a bath, the rubber would give away $280.95\times0.0220 = 6.2$ J.
+$$ -7\times(0.85+2.6+6.5+11.0+6.95)\times10^{-3} = -0.195, $$
+in pounds times inches for each kelvin. A pound times an inch is 0.113 J, so $\Delta S = \qty{-0.0220}{J/K}$. At 7.8 °C, slowly and in a bath, the rubber would give away $280.95\times0.0220 = 6.2$ J.
 
 **From the thermometer.** Joule was quick, so the 6.2 J stayed in the rubber and warmed it: $6.2/54.5 = 0.11$ °C. He read 0.138 °C between 14 and 42 pounds.
 :::
@@ -111,7 +111,7 @@ A model takes only the shapes of the chains into account and no energy between t
 $$ f = C\,T\left(\lambda - \frac{1}{\lambda^2}\right), $$ {#eq:gib-ideal-rubber}
 where $\lambda$ is the length over the length without a pull, and $C$ belongs to the piece. We take it as given; volume P9 derives it. The pull is proportional to $T$, as the pressure of a gas is.
 
-**The test.** For Joule's 42 pounds at 1.1 °C, $\lambda = 8.698/4 = 2.175$ and the bracket is $2.175 - 0.211 = 1.964$. At 50 °C the bracket must be $1.964\times274.25/323.15 = 1.667$, and this belongs to $\lambda = 1.93$. So the pins should come down to 7.7 inches. Joule read 8.02.
+**The test.** For Joule's 42 pounds at 1.1 °C, $\lambda = 8.698/4 = 2.175$ and the bracket is $2.175 - 0.211 = 1.964$. At 50 °C the bracket must be $1.964\times274.25/323.15 = 1.667$, and this belongs to a $\lambda$ of 1.93. So the pins should come down to 7.7 inches. Joule read 8.02.
 :::
 
 The model says "shorter by 1.0 inch" and nature says "by 0.7 inch". It has the reason right, and it leaves out that real chains also attract each other, and that a warm solid swells a little.

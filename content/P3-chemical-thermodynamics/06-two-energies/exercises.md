@@ -62,7 +62,7 @@ At 25 °C and 1 bar one mole of graphite has a Gibbs energy that is lower by 2.9
 :::
 
 ::: exercise exr:gib-air-in-the-bottle {level=2 kind=context}
-Bottles of water and juice always have some air under the cap. Take a rigid bottle with 1.000 L of water at 10 °C. In the sun it gets 40 °C, and one litre of water would then like the volume 1.0075 L. Compute the pressure for two bottles: one with 20 mL of air of 1 bar above the water, and one that is full to the cap. For the full one take 5.7 bar for each kelvin, the value at 25 °C (@ex:gib-heated-shut-bottle). Why does the producer pay for the empty space?
+Bottles of water and juice always have some air under the cap. Take a rigid bottle with 1.000 L of water at 10 °C. In the sun it gets 40 °C, and one litre of water would then have the volume 1.0075 L if nothing held it back. Compute the pressure for two bottles: one with 20 mL of air of 1 bar above the water, and one that is full to the cap. For the full one take 5.7 bar for each kelvin, the value at 25 °C (@ex:gib-heated-shut-bottle). Why does the producer pay for the empty space?
 :::
 
 ::: exercise exr:gib-pressed-ice {level=2 kind=computation}
@@ -95,7 +95,7 @@ For the ideal rubber the pull is $f = CT(\lambda - 1/\lambda^2)$, with $\lambda 
 1. Derive a Maxwell relation from $A = U - TS$, and show that $(\partial S/\partial L)_T = -f/T$.
 2. Show that the energy of the ideal rubber does not depend on its length at constant temperature. Which gas behaves like this?
 3. A weight stretches it to $\lambda = 3$ at 20 °C. Compute $\lambda$ at 5 °C with the same weight.
-4. Compare the lines of Joule for 7 and for 42 pounds in @fig:gib-metal-wire-is-other. At very small pulls a real rubber gets *longer* when it is warmed. What does the model leave out?
+4. Compare the lines of Joule for 7 and for 42 pounds in @fig:gib-metal-wire-is-other. At tiny pulls a real rubber gets *longer* when it is warmed. What does the model leave out?
 :::
 
 ::: exercise exr:gib-heat-from-pressures {level=3 kind=data}

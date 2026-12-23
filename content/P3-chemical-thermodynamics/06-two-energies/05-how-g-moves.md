@@ -72,18 +72,19 @@ This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Wa
 ::: example ex:gib-vapour (A pressure gauge finds a heat)
 **The border** runs around one mole of water that becomes vapour. The vapour pressure is 31.70 mbar at 25 °C and 385.97 mbar at 75 °C [@iapws1992].
 
-**Two values.** At 25 °C, $\Delta G^\circ/T = 8.314\times\ln(1/0.03170) = 28.70$ J/K. At 75 °C, $8.314\times\ln(1/0.38597) = 7.91$ J/K.
+**Two values.** Compute $\Delta G^\circ/T$. At 25 °C it is $8.314\times\ln(1/0.03170) = 28.70$ J/K, and at 75 °C it is $8.314\times\ln(1/0.38597) = 7.91$ J/K.
 
-**The slope.** $1/T$ is 3.3540 and 2.8723 in units of $10^{-3}$ K⁻¹. So
-$$ \Delta H^\circ = \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}. $$
+**The slope.** $1/T$ is 3.3540 and 2.8723 in units of $10^{-3}$ K⁻¹. So the slope is
+$$ \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
+and this is $\Delta H^\circ$.
 A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
 :::
+
+@fig:gib-g-over-t has five such points. In Chapter 9 the same slope tells a chemist whether warmth helps a reaction, and in Chapter 14 a voltmeter takes the place of the gauge.
 
 ::: figure fig:gib-g-over-t {fig=p3-06-g-over-t width=1}
 Water and its vapour from 0 to 100 °C. The points come from vapour pressures. Their slope is the heat of evaporation. The line is nearly straight, because this heat changes by only a tenth on the way.
 :::
-
-@fig:gib-g-over-t has five such points. In Chapter 9 the same slope tells a chemist whether warmth helps a reaction, and in Chapter 14 a voltmeter takes the place of the gauge.
 
 ::: check chk:gib-moves
 1. In @fig:gib-check-lines three lines of $G$ against $T$ belong to one substance. Which line is the gas? Between which temperatures is the liquid stable?

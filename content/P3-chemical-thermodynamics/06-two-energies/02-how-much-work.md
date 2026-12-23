@@ -18,12 +18,12 @@ Chapter 4 has an answer for engines: the share is $1 - T_\mathrm{c}/T_\mathrm{h}
 **The second law.** The heat that comes in cannot be more than $T\,\mathrm{d}S$ (@eq:gib-clausius-turned). So
 $$ \mathrm{d}U \le T\,\mathrm{d}S - p\,\mathrm{d}V + \mathrm{d}w'. $$
 
-**At constant $T$ and $p$** bring the first two terms to the left. There stands $\mathrm{d}(U + pV - TS)$, and this is $\mathrm{d}G$:
+**Constant $T$ and $p$.** Bring the first two terms to the left. There stands $\mathrm{d}(U + pV - TS)$, and this is $\mathrm{d}G$:
 $$ \mathrm{d}G \le \mathrm{d}w'. $$
 The work that *you* get is $-w'$. Turn the signs:
 $$ -w' \le -\Delta G. $$ {#eq:gib-most-work}
 
-**At constant $T$ only,** bring $T\,\mathrm{d}S$ to the left. Then the whole work counts, that of the air too:
+**Constant $T$ only.** Bring $T\,\mathrm{d}S$ to the left. Then the whole work counts, that of the air too:
 $$ -w \le -\Delta A. $$ {#eq:gib-most-work-a}
 The equals signs hold for a slow path that can turn round at each moment.
 :::
@@ -38,15 +38,15 @@ $$ \Delta S^\circ = 69.95 - 130.68 - \tfrac12\times205.15 = \qty{-163.3}{J/K}. $
 So $T\,\Delta S^\circ = 298.15\times(-0.1633) = -48.69$ kJ, and
 $$ \Delta G^\circ = -285.83 + 48.69 = \qty{-237.14}{kJ}. $$
 
-**In a flame** the work is zero, and 285.8 kJ go to the room as heat.
+**In a flame.** The work is zero, and 285.8 kJ go to the room as heat.
 
-**In the best cell** up to 237.1 kJ come out as electric work. The other 48.7 kJ go to the room as heat, and they have to go. The system loses 163.3 J/K. The room must gain at least as much, and for this it needs $298.15\times0.1633 = 48.69$ kJ.
+**In the best cell.** Up to 237.1 kJ come out as electric work. The other 48.7 kJ go to the room as heat, and they have to go. The system loses 163.3 J/K. The room must gain at least as much, and for this it needs $298.15\times0.1633 = 48.69$ kJ.
 
-**The share** is $237.14/285.83 = 0.830$. An engine that wants 83.0 % between a flame and a room of 25 °C would need a flame of at least 1750 K with no gap anywhere.
+**The share** is $237.14/285.83 = 0.830$. An engine with a share of 83.0 % between a flame and a room of 25 °C would need a flame of at least 1750 K with no gap anywhere.
 :::
 
 ::: example ex:gib-methane (Natural gas)
-**The border** runs around the cell again: $\ce{CH4 + 2 O2 -> CO2 + 2 H2O(l)}$ at 25 °C. The tables give $\Delta H^\circ = -890.4$ kJ and $\Delta G^\circ = -817.9$ kJ [@cox1989; @wagman1968].
+**The border** runs around the cell again: $\ce{CH4 + 2 O2 -> CO2 + 2 H2O(l)}$ at 25 °C. The tables give −890.4 kJ for $\Delta H^\circ$ and −817.9 kJ for $\Delta G^\circ$ [@cox1989; @wagman1968].
 
 The share is $817.9/890.4 = 0.919$. So for each 100 J of heat of a gas stove, 91.9 J of work were possible. The station of Bouchain at the end of Chapter 4 got 62 J of them [@wikipediacombinedcycle2026].
 :::
@@ -85,7 +85,7 @@ A muscle works at 37 °C all over. There is no hot side and no cold side worth t
 
 $$ \Delta G^\circ = -2805.0 - 298.15\times0.2623 = \qty{-2883.2}{kJ}. $$
 
-For one gram it is $2883.2/180.16 = 16.0$ kJ. How much of it turns into work is a question for the muscle and not for the law. @fig:gib-muscle-account counts with a quarter, a round number of ours for a hard ride on a bicycle. Then 4.0 kJ lift you, and 12.0 kJ warm you and the room. This is why you sweat.
+For one gram it is $2883.2/180.16 = 16.0$ kJ. How much of it turns into work is a question for the muscle and not for the law. @fig:gib-muscle-account counts with a quarter, a round number of ours for a hard ride on a bicycle. Then 4.0 kJ lift you. The enthalpy of the gram falls by $2805.0/180.16 = 15.6$ kJ, so the other $15.6 - 4.0 = 11.6$ kJ warm you and the room. This is why you sweat.
 
 ::: figure fig:gib-muscle-account {fig=p3-06-muscle-account width=1}
 One gram of glucose in a leg. The Gibbs energy sets the most work. The share of one quarter is an assumption for this drawing.

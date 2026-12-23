@@ -4,7 +4,7 @@ title: Notes
 
 ## A long paper in a small journal {#sec:gib-note-gibbs}
 
-Willard Gibbs was born in New Haven in Connecticut on 11 February 1839, and he died there on 28 April 1903. His great paper on equilibrium came out in two parts, in 1876 and in 1878, in the *Transactions of the Connecticut Academy*. Together they fill more than three hundred pages. It took years until chemists knew what was in them. The preface of his collected papers gives the reason: the mathematics is hard to read, most of all for the students of chemistry whom it concerns most [@gibbs1906, p. xvii].
+Willard Gibbs was born in New Haven in Connecticut on 11 February 1839, and he died there on 28 April 1903. His great paper on equilibrium came out in two parts, in 1876 and in 1878, in the *Transactions of the Connecticut Academy*. Together they fill more than three hundred pages. It took years until chemists knew what was in them. The preface of his collected papers gives the reason: the mathematics is hard to read, most of all for the students of chemistry whom it concerns most [@gibbs1906, p. xvii]. @fig:gib-gibbs-1876 has the dates.
 
 ::: figure fig:gib-gibbs-1876 {fig=p3-06-gibbs-1876 width=1}
 The way of a paper into the world. Each date is from the preface or the title pages of his collected papers.
