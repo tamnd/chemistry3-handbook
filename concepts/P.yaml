@@ -1096,14 +1096,14 @@
     vi: nồng độ molan
   forms:
     en: [molalities]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/01-the-line-goes-down
   prerequisites: [solution]
 - id: colligative-property
   term:
     en: colligative property
   forms:
     en: [colligative properties]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/01-the-line-goes-down
   prerequisites: [activity, molality]
 - id: osmotic-pressure
   term:
@@ -1111,14 +1111,14 @@
     vi: áp suất thẩm thấu
   forms:
     en: [osmotic pressures]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/04-push-through-a-wall
   prerequisites: [colligative-property]
 - id: eutectic
   term:
     en: eutectic
   forms:
     en: [eutectics, eutectic point, eutectic mixture]
-  home: P3/11-salt-on-the-road
+  home: P3/11-salt-on-the-road/03-the-lowest-melting
   prerequisites: [phase-diagram, colligative-property]
 - id: ellingham-diagram
   term:
