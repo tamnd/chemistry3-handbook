@@ -188,7 +188,7 @@ Look for the place where the curve falls like a wall, and read the gas above and
 
 ::: solution exr:bak-shaken-bottle
 1. The jump is at 18 hours, from 1.5 g to 0.9 g. So 0.6 g left within moments.
-2. The first part of the curve goes from 3.0 to 1.5 g in 18 hours. From 1.5 to 0.9 g it needs a little less than one more time like this, because 0.9 is a little more than the half, 0.75. With the law of the curve the answer is 13.5 hours.
+2. The first part of the curve goes from 3.0 to 1.5 g in 18 hours. From 1.5 to 0.9 g it needs a little less than one more time like this, because 0.9 is a little more than the half, 0.75. With the law of the curve the answer is a little more than 13 hours.
 3. A drink loses gas in step with what it still holds above its last rest. After the jump there is less in it, so less leaves in each hour.
 4. The curve would have no jump. It would have a bend, and from that moment on it would fall more steeply than before, and not less.
 :::

@@ -4,16 +4,18 @@ title: Four Recipes From Your Shelf
 
 No powder and no oven is needed here. You need four recipes for cakes, pancakes, muffins or biscuits from your own books, a pencil and this page.
 
-::: lab lab:bak-recipe (Does this recipe have enough gas?) {kind=activity materials=none}
+## The sum
 
-**The sum.** You need the baking soda in the recipe, and everything else follows from it.
+You need the baking soda in the recipe, and everything else follows from it.
 
 - One level teaspoon of baking soda is 5 g.
 - One level teaspoon of baking powder is 5 g too, but only about 1.5 g of it is baking soda. Its acid is in the tin.
 - 1 g of baking soda gives 0.29 L of gas at 25 °C, if there is acid enough.
 - 1 g of baking soda needs 2.2 g of cream of tartar or 0.76 g of citric acid. For sour milk, yogurt, buttermilk, honey or cocoa nobody has weighed the acid for you. Write "yes, how much?" and not a number.
 
-**Three rows to begin with.** The recipes are invented.
+## Three rows to begin with
+
+These recipes are invented.
 
 | Recipe | Flour, g | Baking soda, g | Acid | Gas, L | Gas for 100 g of flour, L |
 | ------------------ | --------- | --------- | ---------------------- | --------- | --------- |
@@ -23,11 +25,15 @@ No powder and no oven is needed here. You need four recipes for cakes, pancakes,
 
 In the last row the oven has no helper, so the gas is half. One sentence about what is left belongs to each row. For the muffins: a salt of the acid, and nobody tastes it. For the yogurt cake: if the yogurt is mild, some baking soda is left, and the crumb gets yellow. For the biscuits: about 1.6 g of washing soda, and a brown colour that the baker may like.
 
-**Your turn.**
+## Your turn
+
+::: lab lab:bak-recipe (Does this recipe have enough gas?) {kind=activity materials=none}
+
+On the table there is paper and nothing else, so you need no safety glasses.
 
 1. Write your four recipes into the same table.
 2. For each one, write one sentence about what is left in the cake.
-3. Put the four in order, from the most gas for 100 g of flour to the least.
+3. Put the four in order by the last column, from the most gas to the least.
 4. Look at the pictures in your books. Is the one with the most gas also the highest?
 
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.99pt" height="107.47pt" viewBox="0 0 380.99 107.47">
-<!-- figure e1-07-bread-cut-in-half from figs/E1/e1-07-bread-cut-in-half.py, function bread_cut_in_half; no label -->
-<metadata id="m3-figure">{"name": "e1-07-bread-cut-in-half", "source": "figs/E1/e1-07-bread-cut-in-half.py", "function": "bread_cut_in_half", "labels": [], "sha256": "ceed026a3cc972a1b75860a6bcab0ea615380c62a91cb4290a5a5d168425d7b4", "kind": "photograph", "alt": "Three photographs. The cut face of a baguette has large and small round holes. The crumb of a yellow sponge cake is fine and even, with holes that one hardly sees. The surface of a crispbread is brown and white, with flat holes that all lie in one direction."}</metadata>
+<!-- figure e1-07-bread-cut-in-half from figs/E1/e1-07-bread-cut-in-half.py, function bread_cut_in_half; fig:bak-bread-cut-in-half -->
+<metadata id="m3-figure">{"name": "e1-07-bread-cut-in-half", "source": "figs/E1/e1-07-bread-cut-in-half.py", "function": "bread_cut_in_half", "labels": ["fig:bak-bread-cut-in-half"], "sha256": "ceed026a3cc972a1b75860a6bcab0ea615380c62a91cb4290a5a5d168425d7b4", "kind": "photograph", "alt": "Three photographs. The cut face of a baguette has large and small round holes. The crumb of a yellow sponge cake is fine and even, with holes that one hardly sees. The surface of a crispbread is brown and white, with flat holes that all lie in one direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
