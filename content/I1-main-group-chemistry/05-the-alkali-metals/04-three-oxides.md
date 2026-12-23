@@ -2,7 +2,7 @@
 title: Three oxides
 ---
 
-Five metals burn in the same air, and you would expect five oxides with one formula, $\ce{M2O}$. Lithium does what you expect. Sodium makes its oxide together with much $\ce{Na2O2}$, a peroxide. With potassium $\ce{KO2}$ joins in, and rubidium and caesium make nothing but $\ce{RbO2}$ and $\ce{CsO2}$ [@wikipediaalkalimetal2026]. Look at the last one. Has caesium the oxidation number +4? After two sections about the second electron you know that this cannot be. Something is different with the oxygen.
+Five metals burn in the same air, and you would expect five oxides with one formula, $\ce{M2O}$. Lithium does what you expect. Sodium makes its oxide together with much $\ce{Na2O2}$, a peroxide. With potassium $\ce{KO2}$ joins in, and rubidium and caesium make nothing but $\ce{RbO2}$ and $\ce{CsO2}$ [@wikipediaalkalimetal2026]. Look at the last one. Has caesium the oxidation number +4? After the second electron of the first section you know that this cannot be. Something is different with the oxygen.
 
 ## Oxygen in three sizes of debt {#sec:alm-three-anions}
 
@@ -46,7 +46,7 @@ From the enthalpies of formation [@wagman1982; @wagman1968] you get the price of
 
 For potassium the first is $-361.5 - (-494.1) = \qty{132.6}{kJ/mol}$.
 
-All the numbers are positive, so heat is needed to drive the oxygen out. The larger the metal ion, the more is needed. But the oxygen gas that leaves brings entropy with it. From the entropies in the same tables, sodium peroxide gains 83 J/(mol K) in @eq:alm-peroxide and sodium superoxide 68 in @eq:alm-superoxide. At 25 °C this pays about 25 and 20 kJ/mol. For the other metals the tables have not all the entropies, and we take the same two numbers. Compare: 36 for lithium is a near thing, and 9.6 for sodium is too little.
+All the numbers are positive, so heat is needed to drive the oxygen out. The larger the metal ion, the more is needed. But the oxygen gas that leaves brings entropy with it. From the entropies in the same tables, sodium peroxide gains 83 J/(mol K) in @eq:alm-peroxide and sodium superoxide 68 in @eq:alm-superoxide. At 25 °C this pays about 25 and 20 kJ/mol. For the other metals the tables have not all the entropies, and we take the same two numbers. One test is possible: potassium superoxide gains 74, and that is close to 68. Compare: 36 for lithium is a near thing, and 9.6 for sodium is too little.
 :::
 
 ::: figure fig:alm-oxides-map {fig=i1-05-three-oxides-map width=0.95 interactive=oxide-finder}
@@ -73,11 +73,13 @@ The numerator is the same for all metals. The denominator grows with $r_+$. So t
 A large anion that could turn into a smaller one lasts best in a crystal with a large cation. A small cation wins much from the smaller anion, and a large cation wins little.
 :::
 
+The derivation keeps the charge of the anion, as in the loss of a peroxide. When two superoxide ions become one peroxide ion, the charges change as well. The numbers in @ex:alm-three-oxides show the same trend there, and we take it from them and not from the derivation.
+
 ::: figure fig:alm-large {fig=i1-05-large-with-large width=1}
 The same exchange of anions beside a small and beside a large cation. On the left the ions move much closer, for their size. On the right hardly anything changes.
 :::
 
-Let us try it with numbers. The peroxide ion is no ball, so give it a rough radius, 40 pm larger than that of the oxide ion. Then the short formula says that the lattice wins 401 kJ/mol for lithium, 326 for sodium, 263 for potassium and 242 for rubidium. Between lithium and potassium that is a difference of 138 kJ/mol. The measured difference in @ex:alm-three-oxides is $132.6 - 36.4 = \qty{96}{kJ/mol}$. The direction is right and the size is about right. For a formula with two radii in it, one of them guessed, this is as much as you can ask.
+Let us try it with numbers. The peroxide ion is no ball, so give it a rough radius, 40 pm larger than that of the oxide ion (177 and 137 pm). Then the short formula says that the lattice wins 401 kJ/mol for lithium, 326 for sodium, 263 for potassium and 242 for rubidium. Between lithium and potassium that is a difference of 138 kJ/mol. The measured difference in @ex:alm-three-oxides is $132.6 - 36.4 = \qty{96}{kJ/mol}$. The direction is right and the size is about right. For a formula with two radii in it, one of them guessed, this is as much as you can ask.
 
 The rule works beyond oxygen. A carbonate that loses carbon dioxide becomes an oxide, and again a large anion turns into a small one. Chapter 6 heats four carbonates on paper, from magnesium to barium. (@exr:alm-short-formula asks you to show the rule for any two pairs of sizes.)
 
@@ -97,7 +99,7 @@ $$ \ce{4 KO2(s) + 2 CO2(g) -> 2 K2CO3(s) + 3 O2(g)} $$ {#eq:alm-breath}
 A person breathes out carbon dioxide and needs oxygen, so one solid does both jobs. Sets of this kind have served miners after a fire, and the Soyuz spacecraft and Russian spacesuits have used the substance too [@wikipediapotassiumsuperoxide2026]. @fig:alm-mask shows the loop of the air. One kilogram of the pure solid takes up 0.31 kg of carbon dioxide and gives 0.34 kg of oxygen.
 
 ::: figure fig:alm-mask {fig=i1-05-mask-with-superoxide width=0.95}
-A breathing set in a mine, as a scheme. The air goes round and never leaves the mask. The canister is closed at the factory, and only trained people use it. The solid reacts violently with water.
+A breathing set in a mine, as a scheme. The air goes round and never leaves the mask. The canister is closed at the factory, and only trained people use it. The solid reacts violently with water, and it can set fire to things that touch it.
 :::
 
 Why potassium, and not the lighter sodium, which would give more oxygen for each gram? The table has one good reason. By its numbers sodium superoxide does not hold its oxygen well enough to lie and wait for an emergency.

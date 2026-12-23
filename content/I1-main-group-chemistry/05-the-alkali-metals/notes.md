@@ -25,11 +25,11 @@ There is no experiment with a metal in this chapter, on purpose, and the book gi
 - *Heats, Gibbs energies and entropies.* From the free tables of the National Bureau of Standards, Technical Note 270, parts 3 and 8 [@wagman1968], checked against the edition of 1982 [@wagman1982]. The potential of caesium comes out as −3.026 V from the first and −3.027 from the second. The steps of @ex:alm-potential-of-lithium use the 1982 values for the atoms and the ions in water.
 - *Ionization energies and lines.* From the databases of the National Institute of Standards and Technology [@kramida2024; @sansonetti2005].
 - *Entropies of the oxides.* The tables have them for sodium and only partly for the others. The two lines in @fig:alm-oxides-map are those of sodium and serve for all five metals.
-- *The ions in moving water.* From a study with magnetic resonance at 30 °C [@hayamizu2021]. It has no value for potassium, and so the table has none.
+- *The ions in moving water.* From a study with magnetic resonance at 30 °C [@hayamizu2021]. It has no value for potassium, and so the table has none. The sizes come from the speeds with the constant 4.8 in the place of 6, as in the paper.
 - *Rock and sea.* From a table that lists several sources, and they differ by tens of percent for the rare elements [@wikipediaabundances2026].
 - *The hole.* The 100 cm³ for a mole and the 3.4 Å are from one review [@shkrob2005]. Another paper has 3.2 Å [@chuev2007]. The empty hole is a picture. The same review argues that much of the electron's cloud lies on the nitrogen atoms around the hole. The three observations stay as they are in both pictures.
 - *Kraus.* We compared the table with the pages of the scanned book. His unit of resistance and his atomic masses are those of his time, and this does not matter for the shape of the curve.
-- *The ring.* The constants in water are for dibenzo-18-crown-6, a relative with two rings of benzene at the edge. The energies in the gas are computed and not measured [@choi2012].
+- *The ring.* The constants in water are for dibenzo-18-crown-6, a relative with two rings of benzene at the edge. The values in the gas are Gibbs energies, computed and not measured [@choi2012].
 - *Water and metal in 2015.* From a news report about the paper and not from the paper itself [@ballnature2015].
 - *Sketches.* The forms of the bands in @fig:alm-same-blue, @fig:alm-band and @fig:alm-water-electron are drawn. Only the places of their tops are measured.
 - *Invented.* The two pupils' cards, the bottle of mineral water, the chemist with 0.628 g/cm³, and the world in which water loves lithium less.

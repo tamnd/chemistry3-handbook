@@ -136,7 +136,7 @@ For the masses, take lithium: $16.00/(2 \times 6.94 + 16.00) = 0.535$. Rubidium 
 :::
 
 ::: solution exr:alm-one-car
-(a) $60{,}000/3.7 = \qty{16200}{Ah}$, and each mole of ions carries 26.8 Ah, so 605 mol.
+(a) $60{,}000/3.7$ gives 16,200 Ah, and each mole of ions carries 26.8 Ah, so 605 mol.
 
 (b) $605 \times 6.94 = \qty{4200}{g}$. Not all the lithium of a battery can leave its place, some of it stays in the liquid, and some is lost in side reactions. So the real mass is larger.
 
@@ -144,7 +144,7 @@ For the masses, take lithium: $16.00/(2 \times 6.94 + 16.00) = 0.535$. Rubidium 
 :::
 
 ::: answer exr:alm-ring-against-water
-(a) For Na, K and Rb. For lithium the water wins. (b) Lithium comes last and the others stand above caesium. The errors are 1 to 21 kJ/mol. (c) 15-crown-5.
+(a) For Na, K and Rb. For lithium the water wins. (b) Lithium comes last and the others stand above caesium. The errors are 0.4 to 21 kJ/mol. (c) 15-crown-5, as a first try. The lead of sodium over potassium must grow by more than 2.9 kJ/mol. It can fail.
 :::
 
 ::: solution exr:alm-ring-against-water
@@ -152,7 +152,7 @@ For the masses, take lithium: $16.00/(2 \times 6.94 + 16.00) = 0.535$. Rubidium 
 
 (b) The sign is right each time, and potassium is first. But the sum gives sodium and potassium nearly the same lead, and all the leads are too large. The error for sodium is $22.7 - 1.9 = \qty{20.8}{kJ/mol}$. That is a large part of the lead and only 13 percent of the 155.9 in the table. When two large numbers nearly cancel, a small error in one of them is the whole answer. The rows also come from two different sources, one computed for the gas and one measured, and the entropy is missing. So do not trust the third digit.
 
-(c) The hole of 15-crown-5, 1.7 to 2.2 Å, fits the sodium ion with 1.94 Å. For potassium the ring must give less than now, by more than it gives less for sodium. In Pedersen's table the best rings for sodium had 15 to 18 atoms [@pedersen1987], so the choice is not as sharp as the picture of a lock.
+(c) The hole of 15-crown-5, 1.7 to 2.2 Å, fits the sodium ion with 1.94 Å. In water potassium leads sodium by $4.8 - 1.9 = \qty{2.9}{kJ/mol}$. So the gap between sodium and potassium in the first row must grow by more than 2.9 kJ/mol. The try can fail. Rings from 12-crown-4 to 24-crown-8 were tested, and all of them held potassium strongly, whatever the hole (@sec:alm-hole-fails). The hole gives you a first guess, and the measurement decides. In Pedersen's table the best rings for sodium had 15 to 18 atoms [@pedersen1987], so the choice is not as sharp as the picture of a lock.
 :::
 
 ::: answer exr:alm-water-label

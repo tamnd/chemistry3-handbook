@@ -45,7 +45,7 @@ It looks like a lock and five keys (@fig:alm-rings). Lithium belongs to the ring
 @fig:alm-ring-numbers shows how strongly a close relative of 18-crown-6 holds the five ions, once in empty space and once in water.
 
 ::: figure fig:alm-ring-numbers {fig=i1-05-ring-in-gas-and-water width=0.95}
-One ring and five ions. Left, the energy of the hold in empty space, from a computation. Right, in water, from measurements, with lithium as the zero. Data: [@choi2012].
+One ring and five ions. Left, the energy of the hold in empty space, from a computation. Right, in water, from measurements, with lithium as 1. Data: [@choi2012].
 :::
 
 In water potassium wins. Its constant is 47 times that of lithium, three times that of sodium and seven times that of caesium. In the gas the order is another one: lithium is held most strongly, 375 kJ/mol, and caesium most weakly, 132. The hole of six oxygen atoms is much too wide for lithium, and still no other ion is held better.
@@ -66,7 +66,7 @@ A crown has oxygen inside and carbon with hydrogen outside. Outside it looks lik
 A salt with a violet negative ion under a liquid like petrol. Left, nothing dissolves. Right, the crown carries the potassium ion into the liquid, the violet ion follows, and the liquid is purple. A drawing after Pedersen's report.
 :::
 
-Pedersen saw it with potassium permanganate: the crown coloured the liquid toluene purple [@pedersen1987]. Chemists use this to bring a negative ion to a molecule that lives in oil. We tell it as a result. Nobody should repeat it at home, because the salt and the liquid do not belong together there.
+Pedersen saw it with potassium permanganate: the crown coloured the liquid toluene purple [@pedersen1987]. Chemists use this to bring a negative ion to a molecule that lives in oil. We tell it as a result. Nobody should repeat it at home. The salt makes other things burn more strongly and can set fire to them. Toluene burns easily, and its vapour is harmful. Crown ethers are poisonous too.
 
 And now put two guests of this chapter together. If a crown wraps the positive ion well enough, can a solvated electron be the negative partner in a crystal? It can. In 1983 chemists had the structure of a salt in which each caesium ion sits between two crowns, and in place of the anion there is a hole with an electron in it [@wikipedia18crown62026]. Such a salt is called an *electride*. Many of the early ones fall apart if they get warmer than −33 °C [@wikipediaelectride2026].
 
@@ -76,17 +76,17 @@ A crystal with electrons in the places of the negative ions. The crowns keep the
 
 ## The lightest charge carrier {#sec:alm-battery}
 
-Your telephone uses the other end of the family. In a battery the electrons go through the wire, and an ion of the same charge must travel inside (@sec:ele-coins). Which ion would you hire? One with little mass for each charge.
+Your telephone uses the other end of the family. In a battery the electrons go through the wire, and for each electron one ion must travel inside (@sec:ele-coins). Which ion would you hire? One with little mass for each charge.
 
 ::: example ex:alm-charge-per-gram (What a gram of ions carries)
-One mole of $\ce{M+}$ carries 96,485 coulombs, and that is 26.80 ampere-hours, for every metal. For a gram, divide by the molar mass. Lithium: $\qty{26801}{mAh/mol}/\qty{6.94}{g/mol} = \qty{3862}{mAh/g}$. Sodium: 1166. Potassium: 685. Caesium gets 202.
+One mole of $\ce{M+}$ carries 96,485 coulombs, and that is 26.80 ampere-hours, for every metal. For a gram, divide by the molar mass. Lithium: 26,801 mAh divided by 6.94 g gives 3862 mAh for each gram. Sodium: 1166. Potassium: 685. Caesium gets 202.
 :::
 
 ::: figure fig:alm-battery {fig=i1-05-why-lithium-in-a-battery width=0.95}
 The charge that one gram of each metal can carry as ions, in mAh. The largest molar mass has the shortest bar.
 :::
 
-Lithium has a second strength, the potential of −3.040 V from the beginning of this chapter. The lower the potential at one end, the more volts lie between the two ends. A charge times a voltage is energy, and lithium is first in both. Volume E1 looks into a battery on paper (@sec:led-why-lithium). Never open a real one. Inside is a liquid that burns.
+Lithium has a second strength, the potential of −3.040 V from the beginning of this chapter. The lower the potential at one end, the more volts lie between the two ends. A charge times a voltage is energy, and lithium is the first of the five in both. Volume E1 looks into a battery on paper (@sec:led-why-lithium). Never open a real one. Inside is a liquid that burns.
 
 The price is that lithium is rare in the places where we can get it. In 2024 the world produced about 240,000 tonnes, and 87 percent of the lithium goes into batteries [@usgslithium2025]. It comes from two sources (@fig:alm-brine). In Australia it is dug from hard rock. In Chile and Argentina salt water from under a desert stands in ponds until the sun has taken most of the water. The price jumped from 14,200 dollars for a tonne of the carbonate in 2021 to 71,100 in 2022, and in 2024 it was back at 14,000.
 

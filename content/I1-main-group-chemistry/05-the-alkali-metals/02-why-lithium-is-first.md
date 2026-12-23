@@ -41,13 +41,13 @@ Lithium pays 228 more in the first two steps, and it wins back 248 in the third.
 
 @fig:alm-three-steps has all five. The lithium ion is the smallest, with a radius of 68 pm against 177 pm for caesium. A small ball with one charge pulls the negative ends of the water molecules close. It is the same reason that made the lattice of lithium fluoride so strong (@sec:cyc-sizes), and here it works in water (@sec:cyc-into-water).
 
-So the first question of the family has its answer. From lithium to sodium the loss in the water is larger than the saving on the atom, and the metal gets less willing. From sodium on, the saving wins, step by step.
+So the first question of the family has its answer. From lithium to sodium the loss in the water is larger than the saving on the atom, and the metal gets less willing. From sodium to caesium the saving wins on the whole. Between potassium and rubidium the two sides are nearly equal.
 
 ## What the entropy takes back {#sec:alm-entropy}
 
 Lithium has a lead of 20 kJ/mol in enthalpy. The potentials say something else: 3.040 against 3.027 V is only 13 mV, and 13 mV times the Faraday constant is 1.3 kJ/mol. Where did the rest go?
 
-A potential measures Gibbs energy, and the entropy counts as well (@eq:ele-gibbs). A lithium ion holds its water in strict order. The molar entropy of the ion in water tells of it: 13 J/(mol K) for lithium and 133 for caesium. The water around a caesium ion is hardly more orderly than elsewhere. When everything is counted, the metals too, this order costs lithium 19 kJ/mol more than caesium at 25 °C. Nearly the whole lead is gone.
+A potential measures Gibbs energy, and the entropy counts as well (@eq:ele-gibbs). A lithium ion holds its water in strict order. The molar entropy of the ion in water tells of it: 13 J/(mol K) for lithium and 133 for caesium. The water around a caesium ion is hardly more orderly than elsewhere. (A part of the difference is only the mass of the ion, and the metal has the same part.) When everything is counted, the metals too, this order costs lithium 19 kJ/mol more than caesium at 25 °C. Nearly the whole lead is gone.
 
 The honest sentence is therefore this one. *Water around a small ion lifts lithium from the last place to the first, and the first place is a photo finish.*
 
@@ -72,12 +72,13 @@ How fast the ions spread in water at 30 °C, and how large a ball in water would
 | $\ce{Rb+}$ | 149 | 1.7 | 190 |
 | $\ce{Cs+}$ | 177 | 1.9 | 170 |
 
-The caesium ion moves about like a bare ball of its own size. The lithium ion moves like a ball five times as wide as itself. It has company. It drags its water along (@fig:alm-drags). The same tight hold that makes lithium the best giver makes its ion the slowest walker.
+(The radii here are those of Chapter 2. @sec:alm-fit has another table, and its caesium is a little smaller.) The caesium ion moves about like a bare ball of its own size. The lithium ion moves like a ball five times as wide as itself. It has company. It drags its water along (@fig:alm-drags). The same tight hold that makes lithium the best giver makes its ion the slowest walker.
 
 ## How deep and how fast {#sec:alm-deep-and-fast}
 
 ::: example ex:alm-with-water (Heat with water)
 For $\ce{M(s) + H2O(l) -> M+(aq) + OH-(aq) + 1/2 H2(g)}$ the enthalpies of formation give the heat for one mole of metal. Take lithium, in kJ/mol [@wagman1982]:
+<!-- chb:allow N007 the enthalpies are printed in this block, from the table that it cites; the volume names no table of its own -->
 $$ \Delta H^\circ = \underbrace{-278.49}_{\ce{Li+}} + \underbrace{(-229.99)}_{\ce{OH-}} - \underbrace{(-285.83)}_{\ce{H2O}} = \qty{-222.7}{kJ/mol}. $$
 Sodium has −184.3, potassium −196.5, rubidium −195.3 and caesium −202.4. Lithium gives the most.
 :::
@@ -91,7 +92,7 @@ Two questions for five metals. The bars give the heat of one mole. The words tel
 ::: misconception mis:alm-more-active (The more active metal gives more heat)
 *"Caesium reacts most violently, so its reaction gives the most energy."*
 
-Violence is a matter of time. Caesium gives 202 kJ for a mole and lithium 223 (@ex:alm-with-water). For a gram the gap is wide: 32 kJ for lithium and 1.5 for caesium, because a mole of caesium weighs 19 times as much. @fig:alm-more-active has the wrong graph beside the right one. We know of no study that counted how many students think so. The numbers settle it in any case.
+Violence is a matter of time (@sec:alm-deep-and-fast). Caesium gives 202 kJ for a mole and lithium 223 (@ex:alm-with-water). For a gram the gap is wide: 32 kJ for lithium and 1.5 for caesium, because a mole of caesium weighs 19 times as much. @fig:alm-more-active has the wrong graph beside the right one. We know of no study that counted how many students think so. The numbers settle it in any case.
 :::
 
 ::: figure fig:alm-more-active {fig=i1-05-misconception-more-active-more-heat width=0.95}

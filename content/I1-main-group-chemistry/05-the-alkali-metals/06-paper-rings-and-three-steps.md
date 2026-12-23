@@ -12,9 +12,9 @@ No metal of this chapter comes into your hands. What you can hold is clay and pa
 
 Write down your guess first. The ring with six oxygen atoms holds ______ best in water.
 
-:::: lab lab:alm-ring-and-ball (Five balls and three holes) {kind=home kit=models adult=true materials="clay 100 g, paper 4 pieces"}
+:::: lab lab:alm-ring-and-ball (Five balls and three holes) {kind=home kit=models,kitchen adult=true materials="clay 100 g, paper 4 pieces"}
 
-You need modelling clay from a shop, best in five colours, one piece of thick paper, three sheets of thin paper, a ruler, a compass or some coins, a pencil and scissors. One ångström in the molecule becomes one centimetre on the table. The lab takes about 50 minutes.
+You need modelling clay from a shop, best in five colours, one piece of thick paper, three sheets of thin paper, a ruler, a compass or some round things, a pencil and scissors. One ångström in the molecule becomes one centimetre on the table. The lab takes about 50 minutes.
 
 ::: safety
 
@@ -23,14 +23,14 @@ You need modelling clay from a shop, best in five colours, one piece of thick pa
 - **Sharp point:** a compass can hurt a hand or an eye. It stays flat on the table when nobody draws. If you have round things of the right size, draw around them instead.
 - **Not for food:** nobody eats the clay. Some modelling clay has wheat in it. Read the pack if one of you has an allergy.
 - **Wear:** nothing special. You do not need safety glasses, because nothing flies or splashes.
-- **At the end:** wash your hands. The clay goes back into its pack, and the paper goes to the waste paper.
-- **If something goes wrong:** if a person has a ball in the throat and cannot breathe or speak, call the emergency number of your country at once. Write the number here before you start: ______
+- **Throw away:** the paper goes to the waste paper. The clay goes back into its pack and to a place that a small child cannot reach. Then wash your hands.
+- **If something goes wrong:** if a person has a ball in the throat and cannot breathe or speak, call the emergency number of your country at once. A ball in the nose or the ear is not pulled out at home. A doctor does it on the same day. Write the number here before you start: ______
 
 :::
 
 **The rings.**
 
-1. Draw three circles on the thick paper with the diameters 1.35 cm, 1.95 cm and 2.9 cm. They are the holes of 14-crown-4, 15-crown-5 and 18-crown-6, each in the middle of its range in @sec:alm-fit.
+1. Draw three circles on the thick paper with the diameters 1.45 cm, 2.0 cm and 3.0 cm. They are the holes of 14-crown-4, 15-crown-5 and 18-crown-6, each inside its range in @sec:alm-fit.
 2. The adult cuts the three holes. Write the name beside each hole, and draw four, five and six small circles around it for the oxygen atoms.
 
 **The ions.**
@@ -57,7 +57,7 @@ You need modelling clay from a shop, best in five colours, one piece of thick pa
 The paper with its three holes, and the five balls. Everything is drawn at half the size of the lab.
 :::
 
-**What you should find.** Lithium sits on or in the first hole, sodium in the second, potassium in the third. Rubidium just fits the third as well, and a ball that is a millimetre too large does not. Caesium stands above all three. In the third hole lithium and sodium rattle. So your order should be potassium and rubidium first, then the others.
+**What you should find.** Lithium sits in the first hole, sodium in the second, potassium in the third. Rubidium sits in the third as well, with one millimetre to spare. Caesium stands above all three. In the third hole lithium and sodium rattle. So your order should be potassium and rubidium first, then the others.
 
 **What the measurement says.** These are the constants of a near relative of 18-crown-6 in water, with lithium as 1 [@choi2012]:
 
@@ -71,7 +71,7 @@ Potassium is first, as the paper said. But look at sodium. It rattles in the hol
 
 **It did not work?** If two balls look the same, measure them again: potassium and rubidium differ by 2 mm. If nothing goes into the first hole, your ball is larger than 1.4 cm, and that happens easily with small balls.
 
-**Change one thing.** Think of a hole of 3.85 cm, for 21-crown-7, without cutting it. Who sits there? Then ask your own question: does a ring with a hole between two sizes exist?
+**Change one thing.** Think of a hole of 3.5 cm, for 21-crown-7, without cutting it. Which of the five sits there, and which rattle? Then ask your own question: does a ring with a hole between two sizes exist?
 
 ## Which step decides? {#sec:alm-steps-lab}
 

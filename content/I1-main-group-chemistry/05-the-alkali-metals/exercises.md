@@ -112,7 +112,7 @@ The battery of a car stores about 60 kWh at about 3.7 V.
 
 (b) Measured in water, the ring holds the ions more strongly than caesium by −4.7, 1.9, 4.8 and 1.4 kJ/mol. Which part of the picture does the sum get right? How large are its errors, compared with the numbers in the table?
 
-(c) You want a ring that prefers sodium to potassium. Look at the table of holes in @sec:alm-fit. Which ring would you try first, and what must change in the first row of the table?
+(c) You want a ring that prefers sodium to potassium. Look at the table of holes in @sec:alm-fit. Which ring would you try first, and by how much must the first row of the table change? Can this first try fail?
 :::
 
 ::: figure fig:alm-problem-ring-selectivity {fig=i1-05-problem-ring-selectivity width=0.9}
@@ -164,7 +164,7 @@ Two solids lie side by side: $\ce{CsF}$ and $\ce{LiI}$. On paper they swap their
 :::
 
 ::: exercise exr:alm-lighter-than-both {level=3 kind=data}
-One litre of liquid ammonia near its boiling point has 682 g [@wikipediaammonia2026]. In a thought experiment one mole of potassium goes into it: 39.1 g, with the density 0.86 g/cm³. The numbers of the measurement are invented.
+One litre of liquid ammonia near its boiling point has 682 g [@wikipediaammonia2026]. On paper, a solution holds one mole of potassium for each litre of this ammonia: 39.1 g, with the density 0.86 g/cm³. The numbers of the measurement are invented.
 
 (a) What would the volume be if nothing swelled? What would the density be?
 

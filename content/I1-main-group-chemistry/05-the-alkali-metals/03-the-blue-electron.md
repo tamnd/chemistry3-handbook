@@ -2,7 +2,7 @@
 title: The blue electron
 ---
 
-Ammonia, $\ce{NH3}$, is a gas in a room. Cooled below −33 °C it is a clear liquid, a cousin of water. Its molecules have a positive side at the hydrogen atoms and a negative one at the nitrogen. An alkali metal dissolves in it, and the ion finds its crowd as in water. But ammonia is slow to take the electron. So the electron stays in the liquid, with no atom to belong to.
+Ammonia, $\ce{NH3}$, is a gas in a room. It burns the eyes and the lungs, and the cold liquid burns the skin as well. So nobody handles it outside a laboratory with a fume hood. Cooled below −33 °C it is a clear liquid, a cousin of water. Its molecules have a positive side at the hydrogen atoms and a negative one at the nitrogen. An alkali metal dissolves in it, and the ion finds its crowd as in water. But ammonia is slow to take the electron. So the electron stays in the liquid, with no atom to belong to.
 
 ::: figure fig:alm-three-views-blue {fig=i1-05-three-views-blue width=1}
 Three views of the blue liquid: what you would see, what the particles do, and how we write it.
@@ -20,13 +20,13 @@ Three metals, three different ions, and one band of light that is swallowed. A d
 
 *Second, the liquid carries a current far too well.* Charles Kraus found out who does the carrying in a thin solution of sodium. The negative partner moves 6.8 times as fast as the sodium ion, and the blue colour moves with it, to the positive pole [@kraus1922]. No ion made of atoms is so quick in this liquid. So the blue thing is negative and small, and it can slip.
 
-*Third, the liquid swells.* When a metal dissolves, the solution takes up more room than the metal and the ammonia did before. For each mole of electrons it is about 100 cm³ more, three times the room of a mole of ammonia molecules [@shkrob2005]. Something pushes the molecules apart, and inside there is nearly nothing.
+*Third, the liquid swells.* When a metal dissolves, the solution takes up more room than the metal and the ammonia did before. For each mole of electrons it is about 100 cm³ more [@shkrob2005]. This is four times the room that a mole of ammonia takes in the liquid. Something pushes the molecules apart, and inside there is nearly nothing.
 
 ::: definition def:alm-solvated-electron (Solvated electron) {lean="none: a definition, with nothing to prove"}
 A **solvated electron** is a single electron that belongs to no atom. It sits in a hole of a liquid, and the molecules around it turn their positive sides inwards. We write $\ce{e-}$ with the name of the liquid: $\mathrm{e^-(am)}$ in ammonia, $\mathrm{e^-(aq)}$ in water.
 :::
 
-The equation for sodium is then short: $\ce{Na -> Na+ + e-}$, with both ions in the ammonia. The electron plays the part of an anion. It is the simplest anion that there is.
+The equation for sodium is then short: $\ce{Na -> Na+ + e-}$, with the ion and the electron in the ammonia. The electron plays the part of an anion. It is the simplest anion that there is.
 
 ## A hole for an electron {#sec:alm-hole}
 
@@ -53,7 +53,7 @@ How strongly the ammoniated electron swallows light. The top lies in the infrare
 ::: misconception mis:alm-blue-ions (The blue comes from the ions)
 *"Copper ions are blue, so in this liquid the sodium ions must be blue."*
 
-A solution of table salt is full of sodium ions, and it has no colour. In the blue liquid the ion has its full shell as before, and no small step is open for its electrons. @fig:alm-blue-ions puts both pictures side by side. The test is the change of the metal: if the ion were the owner, five metals would give five colours.
+A solution of table salt is full of sodium ions, and it has no colour. In the blue liquid the ion has its full shell as before, and no small step is open for its electrons. @fig:alm-blue-ions puts both pictures side by side. The test is the change of the metal: if the ion were the owner, five metals would give five colours (@sec:alm-three-facts).
 :::
 
 ::: figure fig:alm-blue-ions {fig=i1-05-misconception-blue-ions width=0.95}
@@ -78,7 +78,7 @@ How well a mole of sodium conducts in ammonia, over the concentration. Both axes
 | --- | --: | --: | --: | --: | --: | --: |
 | Conductivity of a mole (cm²/(ohm mol)) | 1034 | 773 | 478 | 749 | 3228 | 82,490 |
 
-Read the curve from the left. It starts high, since every electron is free to carry. It falls to less than half, because electrons and ions meet and stay together for a while, and a neutral pair carries nothing. Salts in ammonia do the same. But then the curve turns, and it climbs by a factor of 172. No salt does that. This is the way into the metal, and at its end the liquid conducts about half as well as mercury.
+Read the curve from the left. It starts high, since every electron is free to carry. It falls to less than half, because electrons and ions meet and stay together for a while, and a neutral pair carries nothing. Salts in ammonia do the same. But then the curve turns, and it climbs by a factor of 172. No salt does that. This is the way into the metal. At its end, when the liquid takes no more sodium, it conducts about half as well as mercury.
 
 ## The same guest in water {#sec:alm-in-water}
 

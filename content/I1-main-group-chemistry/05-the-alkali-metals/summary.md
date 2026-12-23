@@ -22,7 +22,7 @@ Behind each of the four is the same way of thinking. Do not ask what an atom wou
 | $\Delta H = \Delta H_1 + \Delta H_2 + \Delta H_3$ (metal to atoms, atom to ion, into the water) | which step makes a metal a strong giver | it is no potential yet, for the entropy is missing |
 | $E = hc/\lambda$ with $hc = \qty{1239.84}{eV.nm}$ | the step behind a line or a band | it says nothing about how strong the light is |
 | $W = \dfrac{A\,(R - r)}{(r_+ + r)(r_+ + R)}$ | what a crystal wins when its anion shrinks from $R$ to $r$ | when ions are no balls, and beside lithium |
-| $\qty{26801}{mAh/mol}/M$ | the charge for a gram of ions with one charge | a real battery holds more than its lithium |
+| 26,801 mAh divided by $M$ | the charge for a gram of ions with one charge | a real battery holds more than its lithium |
 
 ## Symbols
 
