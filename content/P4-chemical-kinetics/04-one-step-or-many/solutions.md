@@ -65,10 +65,10 @@ $\mathrm{d}[\mathrm{B}]/\mathrm{d}t = -k_1[\mathrm{A}][\mathrm{B}] + k_{-1}[\mat
 
 ::: solution exr:ste-one-row
 @fig:ste-answer-table has the table. The row of B is −1, +1, −1. B stands in two terms with a minus sign because two different steps use it: one to make I, the other to use I up. In the sum $\ce{A + 2B -> C}$ you see only that two are gone. Test the columns: A + I + C is zero in each of them, and so is B + I + 2C.
-:::
 
 ::: figure fig:ste-answer-table {fig=p4-04-answer-table width=0.8}
 The table for @exr:ste-one-row, with the row of B marked.
+:::
 :::
 
 ::: answer exr:ste-three-at-low-pressure

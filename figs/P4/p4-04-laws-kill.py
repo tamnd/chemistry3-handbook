@@ -31,7 +31,7 @@ def sieves(c):
         for n in alive:
             x = 0.75 + 0.95 * START.index(n)
             c.arrow((x, y + 1.25), (x, y + 0.62), color="muted", width=0.7)
-        for n in stop:
+        for n in sorted(stop):
             tile(n, y + 0.33, True)
         alive = [n for n in alive if n not in stop]
         for i in range(24):

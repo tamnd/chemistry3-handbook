@@ -8,7 +8,7 @@ title: Forty turns with counters
 
 In the game there are two rules. In the first an A and a B make a pair, and in the second a pair turns into a product. The product comes only from the second rule, and this rule knows nothing of A and B. Which law will the product follow? Write down a guess: does the number of new products in ten turns stay the same, or does it fall like the A, or faster than the A?
 
-::: lab lab:ste-counters (Two rules and forty turns) {kind=activity materials="coin 1 piece"}
+::: lab lab:ste-counters (Two rules and forty turns) {kind=activity kit=kitchen materials="coin 1 piece"}
 
 This takes about 40 minutes. You need paper, a pencil and a coin. You also need a way to draw a number from 1 to 20: twenty small slips of paper in a bowl, or a phone that gives random numbers.
 

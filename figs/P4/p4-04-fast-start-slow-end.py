@@ -27,12 +27,12 @@ def both_ends(c):
     c.segment(f(0, 0), f(5.5, 0.66), width=0.7, dash="dashed")
     c.segment(f(0, 1), f(9, 0.73), width=0.7, dash="dashed")
     c.text(f(7.2, up(7.2)), "from pure A", pos="below right", gap=3, color=FORWARD)
-    c.text(f(8, 0.99), "from pure B", pos="right", gap=0, color=BACK)
+    c.text(f(12, 0.92), "from pure B", pos="right", gap=0, color=BACK)
     c.label(f(3.2, 0.36), "0.12", pos="right", gap=6)
     g = pl.Frame(c, (0, 30), (-2.6, 0.05), box=(8.1, 0.9, 12.4, 5.4))
     g.axes("t", r"\mathrm{distance}", "min", "", xticks=(0, 10, 20, 30), yticks=(-2, -1, 0), yticklabels=("0.01", "0.1", "1"), over=0.25)
     for start, stop, color in ((END, 30, FORWARD), (1 - END, 30, BACK)):
         y = lambda t, s=start: math.log10(s) - 0.15 * t / math.log(10)  # noqa: E731
         g.curve(y, 0, stop, color=color)
-    c.text(g(17, math.log10(0.8) - 0.15 * 17 / math.log(10)), "slope 0.15", pos="above right", gap=3, color=FORWARD)
-    c.text(g(13, math.log10(0.2) - 0.15 * 13 / math.log(10)), "slope 0.15", pos="below left", gap=3, color=BACK)
+    c.text(g(8, math.log10(0.8) - 0.15 * 8 / math.log(10)), "slope 0.15", pos="above right", gap=3, color=FORWARD)
+    c.text(g(11, math.log10(0.2) - 0.15 * 11 / math.log(10)), "slope 0.15", pos="below left", gap=3, color=BACK)

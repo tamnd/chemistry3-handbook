@@ -21,8 +21,8 @@ The way of this chapter. Steps in frames give a sum, a table and a set of equati
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
 | $r = k\,[\mathrm{A}][\mathrm{B}]$ | @eq:ste-rate-of-a-step | one elementary step, and partners spread at random |
-| $\frac{\mathrm{d}c_i}{\mathrm{d}t} = \sum_j \nu_{ij} r_j$ | @eq:ste-equations-from-steps | constant volume, and the list is complete |
-| $\frac{k_1}{k_{-1}} = K$ | @eq:ste-k-from-two-rates | one step, one temperature, $K$ with concentrations |
+| $\mathrm{d}c_i/\mathrm{d}t = \sum_j \nu_{ij} r_j$ | @eq:ste-equations-from-steps | constant volume, and the list is complete |
+| $k_1/k_{-1} = K$ | @eq:ste-k-from-two-rates | one step, one temperature, $K$ with concentrations |
 | $k_\mathrm{AB}k_\mathrm{BC}k_\mathrm{CA} = k_\mathrm{BA}k_\mathrm{CB}k_\mathrm{AC}$ | @eq:ste-ring | a closed ring, and nothing outside that pays |
 | $r = k_3K_\mathrm{d}\,[\ce{H2}][\ce{I2}]$ | @eq:ste-atoms-same-law | the first step is fast in both directions |
 
