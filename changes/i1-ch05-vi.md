@@ -1,0 +1,3 @@
+- Added: Chapter 5 of I1, "The alkali metals", in Vietnamese, with the Vietnamese labels of 41 figures.
+- Changed: I1 Chapter 5, one displayed equation writes its numbers with `\qty`. The values are the same.
+- Fixed: I1 Chapter 5, the description of the satellite picture of the brine lake gave five kilometres for the bar. The bar shows ten.
