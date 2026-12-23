@@ -25,7 +25,7 @@ say:
     vi: "Không có điện tích thì không có lực. Đường bay thẳng, dù khối lượng là bao nhiêu."
   same:
     en: "Mass {mass} with charge {q} takes the dashed path, that of mass 1 with charge −1. The path shows only the mass for each unit of charge, and that is 1 for both."
-    vi: "Khối lượng {mass} với điện tích {q} bay theo đường gạch, là đường của khối lượng 1 với điện tích −1. Đường bay chỉ cho biết khối lượng ứng với mỗi đơn vị điện tích, và ở đây cả hai đều bằng 1."
+    vi: "Khối lượng {mass} với điện tích {q} bay theo đường đứt nét, là đường của khối lượng 1 với điện tích −1. Đường bay chỉ cho biết khối lượng ứng với mỗi đơn vị điện tích, và ở đây cả hai đều bằng 1."
   up:
     en: "The path goes to the plus plate, so the charge is minus. The mass for each unit of charge is {ratio}."
     vi: "Đường bay hướng về bản dương, vậy điện tích là âm. Khối lượng ứng với mỗi đơn vị điện tích là {ratio}."

@@ -1156,6 +1156,7 @@
 - id: nonproprietary-name
   term:
     en: nonproprietary name
+    vi: tên chung
   forms:
     en: [nonproprietary names]
   home: F4/13-names-in-the-world/02-names-of-medicines
@@ -1163,6 +1164,7 @@
 - id: systematic-element-name
   term:
     en: systematic element name
+    vi: tên hệ thống của nguyên tố
   forms:
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element
