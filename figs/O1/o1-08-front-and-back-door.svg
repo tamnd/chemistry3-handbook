@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure o1-08-front-and-back-door from figs/O1/o1-08-front-and-back-door.py, function doors; fig:sub-two-doors -->
-<metadata id="m3-figure">{"name": "o1-08-front-and-back-door", "source": "figs/O1/o1-08-front-and-back-door.py", "function": "doors", "labels": ["fig:sub-two-doors"], "sha256": "185724a4c38196c4311afc7cd9b61c2840e3279bf6bd319eb886f9e7f3aab52b", "kind": "drawing", "alt": "Two pictures of a flat cation seen from its edge. Left: the leaving group still stands close on the right side, so a water molecule comes only from the left, which gives the turned product. Right: the leaving group is far away behind water, and water comes from both sides, which gives the turned and the unturned product in equal parts."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-front-and-back-door", "source": "figs/O1/o1-08-front-and-back-door.py", "function": "doors", "labels": ["fig:sub-two-doors"], "sha256": "7df73ff94e8be9bf3e8fc2d19412cfd201c358d690a7800a3963f95e514ddf50", "kind": "drawing", "alt": "Two pictures of a flat cation seen from its edge. Left: the leaving group still stands close on the right side, so a water molecule comes only from the left, which gives the turned product. Right: the leaving group is far away behind water, and water comes from both sides, which gives the turned and the unturned product in equal parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,6 +72,9 @@
 </g>
 <g id="glyph-1-0">
 <path d="M 2.67 0.05 C 2.78 0.16 3.02 0.16 3.12 0.05 L 3.12 -2.11 L 5.27 -2.11 C 5.38 -2.22 5.38 -2.44 5.27 -2.55 L 3.12 -2.55 L 3.12 -4.7 C 3.02 -4.81 2.78 -4.81 2.67 -4.7 L 2.67 -2.55 L 0.53 -2.55 C 0.42 -2.44 0.42 -2.22 0.53 -2.11 L 2.67 -2.11 Z M 2.67 0.05 "/>
+</g>
+<g id="glyph-2-0">
+<path d="M 0.36 -1.7 C 0.28 -1.62 0.28 -1.47 0.36 -1.41 L 3.52 -1.41 C 3.59 -1.47 3.59 -1.62 3.52 -1.7 Z M 0.36 -1.7 "/>
 </g>
 </g>
 </defs>
@@ -169,8 +172,11 @@
 <use xlink:href="#glyph-1-0" x="270.755" y="79.197"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-16" x="115.251" y="79.949"/>
-<use xlink:href="#glyph-0-15" x="121.031" y="79.949"/>
+<use xlink:href="#glyph-0-16" x="113.069" y="79.949"/>
+<use xlink:href="#glyph-0-15" x="118.849" y="79.949"/>
+</g>
+<g fill="#ffffff">
+<use xlink:href="#glyph-2-0" x="121.211" y="76.593"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-0-17" x="34.291" y="79.77"/>
@@ -254,8 +260,11 @@
 <use xlink:href="#glyph-0-17" x="317.498" y="79.77"/>
 </g>
 <g fill="#ffffff">
-<use xlink:href="#glyph-0-16" x="340.724" y="43.714"/>
-<use xlink:href="#glyph-0-15" x="346.504" y="43.714"/>
+<use xlink:href="#glyph-0-16" x="338.543" y="43.714"/>
+<use xlink:href="#glyph-0-15" x="344.323" y="43.714"/>
+</g>
+<g fill="#ffffff">
+<use xlink:href="#glyph-2-0" x="346.685" y="40.358"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-18" x="202.86" y="128.729"/>

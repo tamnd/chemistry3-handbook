@@ -56,9 +56,9 @@ The cation of @fig:sub-three-sn1 with a water molecule on each side. Its carbon 
 
 The four carbon atoms lie in one plane. Water can come from the left or from the right, and nothing in the ion tells it which side is better. So if the start had a hand, you expect both hands in the product, half and half. Then each hand cancels the turn of the other one, and the light leaves the product as it came in.
 
-Is it so? In 1937 the group in London asked this with 1-chloro-1-phenylethane, whose charge is shared by the benzene ring next to it, so that it goes the SN1 way. They measured the turn of the alcohol that was made [@hughes1937phenyl].
+Is it so? In 1937 the group in London asked this with 1-chloro-1-phenylethane, the chloride of @exr:mir-chlorides-1937. The benzene ring shares the charge of its cation, and so it goes the SN1 way. They measured the turn of the alcohol that was made [@hughes1937phenyl].
 
-To read such a number, you must know how far a chloride of one hand only turns the light. In 1937 nobody knew it. The authors took the highest value that had been seen, 53.8 degrees, and by this measure the alcohol had kept 17.5 % of the hand. In 1953 two chemists near Chicago found that the true value lies between 109 and 133 degrees [@burwell1953]. So the chloride of 1937 had been less pure than its makers thought, and it had kept more: about 40 % of its hand, and not 17.5 %.
+To read such a number, you must know how far a chloride of one hand only turns the light. In 1937 nobody knew it, as that problem says. The authors took the highest value that had been seen, 53.8 degrees, and by this measure the alcohol had kept 17.5 % of the hand. In 1953 two chemists near Chicago found that the true value lies between 109 and 133 degrees [@burwell1953]. So the chloride of 1937 had been less pure than its makers thought, and it had kept more: about 40 % of its hand, and not 17.5 %.
 
 ::: example ex:sub-not-quite-half
 **A little more than half.** *In water, the alcohol kept about 40 % of the full turn of the light, with the turned hand. Which share of the molecules was covered from behind?*
@@ -79,12 +79,12 @@ At the moment when the bond has opened, the chloride ion is still beside the car
 This picture can be tested. In a solvent with little water, the cation waits longer for its partner. So there should be less turning left over. @fig:sub-hand-lost shows the numbers.
 
 ::: figure fig:sub-hand-lost {fig=o1-08-hand-lost-in-part width=1}
-How many molecules were covered from behind, computed from the turns of the light of 1937 [@hughes1937phenyl; @hughes1937octyl]. The three shares of the chloride rest on the value of 1953 for a pure hand [@burwell1953]. The 83 % holds the correction of the authors, because bromide ions turn a part of the start before it reacts. The top bar and the bottom bar are the two limits.
+How many molecules were covered from behind, computed from the turns of the light of 1937 [@hughes1937phenyl; @hughes1937octyl]. The three shares of the chloride rest on the value of 1953 for a pure hand [@burwell1953]. The 83 % holds the correction of the authors; without it the number is 67 %. The top bar and the bottom bar are the two limits.
 :::
 
 From about 70 % in water, the share falls to 56 % and 52 % when propanone takes the place of most of the water. The authors saw it in the same way: the more the water is diluted, the nearer the result comes to half and half. The test is not perfect, for the runs in water were done at 20 °C and those with propanone at 70 °C.
 
-2-Bromooctane has no ring that shares its charge, and 83 % of its molecules were covered from behind. This number can be read in two ways. The authors counted the reaction as SN1, with a cation of so short a life that the front door hardly opens. But water could also come from behind *before* the bromide has left. That is an SN2 act with the solvent, and it turns the hand too. The share by itself cannot tell you which reading is right, and @sec:sub-streams comes back to this question.
+2-Bromooctane has no ring that shares its charge. The authors took sample B of @lab:mir-angles-of-1937. Bromide ions that have left turn some of the molecules that still wait, as iodide does in @sec:sub-turn, and the authors corrected for this. Then 83 % of the molecules were covered from behind. This number can be read in two ways. The authors counted the reaction as SN1, with a cation of so short a life that the front door hardly opens. But water could also come from behind *before* the bromide has left. That is an SN2 act with the solvent, and it turns the hand too. The share by itself cannot tell you which reading is right, and @sec:sub-streams comes back to this question.
 
 ::: misconception mis:sub-half-and-half
 "SN1 always gives half and half." It is a good first guess, because the cation is flat. But the measured shares of the chloride in @sec:sub-sn1-hand lie between 52 and 70 %. Half and half is the limit for a cation that lives long. So a part of the hand often stays, and it is the turned one. When each molecule reacts only once, a hand that is lost *in part* is a sign that not all of the acts were SN2. The iodide of @sec:sub-turn is another case: there the same molecules react again and again, and the hand is lost by SN2 acts.
