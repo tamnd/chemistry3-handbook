@@ -164,7 +164,7 @@ Write three terms: the number of ions, times the part of each ion that counts, d
 
 ::: solution exr:giv-pair-or-cube
 The sum is
-$$ 6 \times \frac12 - \frac{12 \times \frac14}{\sqrt2} + \frac{8 \times \frac18}{\sqrt3} = 3 - 2.121 + 0.577 = 1.456. $$
+$$ 6 \times \frac12 - \frac{12 \times \frac14}{\sqrt2} + \frac{8 \times \frac18}{\sqrt3} = 3 - \qty{2.121}{} + \qty{0.577}{} = \qty{1.456}{}. $$
 One neighbour at 0.282 nm is worth $1.44/0.282 = \qty{5.11}{eV}$, so the cube is worth $1.456 \times 5.106 = \qty{7.43}{eV}$. The pair in the gas has $1.44/0.236 = \qty{6.10}{eV}$. The single neighbour in the crystal is farther away, but there are many of them. With larger and larger cubes the number settles at 1.748.
 :::
 

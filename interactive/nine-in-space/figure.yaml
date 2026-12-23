@@ -1,0 +1,73 @@
+# A2, chapter 1. The nine molecules with the formula C3H6O in space. The still picture is figs/A2/a2-01-nine-in-space.py.
+uses: space
+inputs:
+  - key: number
+    label: {en: "Number of the suspect", vi: "Số của nghi phạm"}
+    min: 1
+    max: 9
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 140
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: kinds
+    label: {en: "Kinds of carbon atoms", vi: "Số loại nguyên tử carbon"}
+    digits: 0
+say:
+  m1:
+    en: "The C=O sits at the end of the chain."
+    vi: "C=O nằm ở cuối mạch."
+  m2:
+    en: "The C=O sits in the middle, and the two ends are alike."
+    vi: "C=O nằm ở giữa, và hai đầu giống nhau."
+  m3:
+    en: "The OH sits at the end of a C=C. This molecule turns into number 1."
+    vi: "OH nằm ở đầu của C=C. Phân tử này chuyển thành số 1."
+  m4:
+    en: "The OH sits on the middle carbon atom of a C=C. This molecule turns into number 2."
+    vi: "OH nằm trên nguyên tử carbon ở giữa, thuộc C=C. Phân tử này chuyển thành số 2."
+  m5:
+    en: "The OH and the C=C are at different ends, so this one stays as it is."
+    vi: "OH và C=C nằm ở hai đầu khác nhau, nên phân tử này giữ nguyên."
+  m6:
+    en: "The oxygen atom sits between two carbon atoms, and no hydrogen atom is on it."
+    vi: "Nguyên tử oxygen nằm giữa hai nguyên tử carbon và không mang nguyên tử hydrogen nào."
+  m7:
+    en: "A ring of three carbon atoms, with the OH outside."
+    vi: "Một vòng ba nguyên tử carbon, với OH ở ngoài vòng."
+  m8:
+    en: "A ring of four, with the oxygen atom in it. Turn it: the ring is nearly flat."
+    vi: "Một vòng bốn nguyên tử, có oxygen trong vòng. Hãy xoay: vòng gần như phẳng."
+  m9:
+    en: "A ring of three with the oxygen atom in it, and one carbon atom outside. This drawing is one hand of two."
+    vi: "Một vòng ba có nguyên tử oxygen, và một nguyên tử carbon ở ngoài. Hình này là một trong hai dạng đối quang."
+# The kinds of carbon atoms come from a second program, which compares the neighbours in the records (figs/A2/_a2_01.py).
+checks:
+  - in: {number: 1, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m1}
+  - in: {number: 2, turn: 0, tilt: 0}
+    out: {kinds: 2, say: m2}
+  - in: {number: 3, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m3}
+  - in: {number: 4, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m4}
+  - in: {number: 5, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m5}
+  - in: {number: 6, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m6}
+  - in: {number: 7, turn: 0, tilt: 0}
+    out: {kinds: 2, say: m7}
+  - in: {number: 8, turn: 0, tilt: 0}
+    out: {kinds: 2, say: m8}
+  - in: {number: 9, turn: 0, tilt: 0}
+    out: {kinds: 3, say: m9}

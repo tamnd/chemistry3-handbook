@@ -1,0 +1,14 @@
+key: siegel1969
+type: article
+authors: [Stanley Siegel, B. Tani, Evan H. Appelman]
+title: "Crystal structure of potassium perbromate"
+journal: Inorganic Chemistry
+volume: 8
+number: 5
+year: 1969
+pages: "1190-1191"
+doi: 10.1021/ic50075a036
+open: false
+note: "Only the title was read."
+uses:
+  I1/11: "The year in which the crystal was measured."

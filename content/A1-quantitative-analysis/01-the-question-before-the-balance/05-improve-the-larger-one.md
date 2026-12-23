@@ -40,7 +40,7 @@ In the first kind, *one* sample is analysed again and again: one bag is ground t
 ::: example ex:qst-split (What the field adds)
 Ten portions of one well mixed soil sample scatter by 1.0 mg/kg. Ten samples from ten places in the field, each measured once, scatter by 2.6 mg/kg. (The numbers are invented.) How large is the scatter of the sampling?
 
-$$ s_\text{samp} = \sqrt{2.6^2 - 1.0^2} = \sqrt{5.76} = 2.4 \text{ mg/kg.} $$
+$$ s_\text{samp} = \sqrt{\qty{2.6}{}^2 - \qty{1.0}{}^2} = \sqrt{\qty{5.76}{}} = \qty{2.4}{} \text{ mg/kg.} $$
 
 It is not 1.6. If you take 1.0 from 2.6, you forget the square corner, and you think that the field is more even than it is.
 :::

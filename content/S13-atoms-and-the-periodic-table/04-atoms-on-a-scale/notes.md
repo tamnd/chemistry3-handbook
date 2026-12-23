@@ -32,7 +32,7 @@ The lab with beans works well when ten groups put their draws into one graph. Th
 
 Chapter 8 puts the elements into an order by these masses, and Chapter 9 finds three places where the order fails. Now you can guess the reason: a mean depends on the shares, and the shares follow no rule that the table knows. Chapter 12 tells where the extra lead-206 comes from.
 
-The volumes S15 and S16 go from the mass of one atom to the mass that you can weigh, with a fixed large number of atoms. The volume F3 asks how sure the numbers on the wall are. It has a chapter about the last figure only.
+The volume S15 goes from the mass of one atom to the mass that you can weigh, with a fixed large number of atoms. The volume F3 asks how sure the numbers on the wall are. It has a chapter about the last figure only.
 
 ## Talk about it
 
