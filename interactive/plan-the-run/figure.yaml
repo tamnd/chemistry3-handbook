@@ -36,7 +36,7 @@ say:
   perhaps:
     en: "Perhaps. A result in the middle would leave both stories alive."
     vi: "Có thể. Một kết quả ở giữa sẽ để cả hai câu chuyện cùng sống."
-  no:
+  open:
     en: "This plan decides nothing. Look for a wider gap before you mix more pairs."
     vi: "Kế hoạch này không phân định được gì. Hãy tìm khoảng cách rộng hơn trước khi pha thêm cặp."
 # The numbers come from the formula of the chapter, computed in Python.
@@ -44,7 +44,7 @@ checks:
   - in: {keep: 20, s: 10, n: 4}
     out: {ratio: 5.0, half: 1.151909910168909, g: 22.76088923561746, say: decides}
   - in: {keep: 90, s: 10, n: 2}
-    out: {ratio: 1.1111111111111112, half: 1.2214027581601699, g: 1.0536051565782634, say: no}
+    out: {ratio: 1.1111111111111112, half: 1.2214027581601699, g: 1.0536051565782634, say: open}
   - in: {keep: 50, s: 20, n: 1}
     out: {ratio: 2.0, half: 1.7606541655241792, g: 2.4506453586713675, say: perhaps}
   - in: {keep: 20, s: 20, n: 1}

@@ -31,7 +31,7 @@ chbFigure("plan-the-run", (function () {
   function err(v) { return v.s / 100 * Math.sqrt(2 / v.n); }
   function model(v) {
     var f = 100 / v.keep, g = Math.log(f) / err(v);
-    return { ratio: f, half: Math.exp(2 * err(v)), g: g, say: g >= 4 ? "decides" : g >= 2 ? "perhaps" : "no" };
+    return { ratio: f, half: Math.exp(2 * err(v)), g: g, say: g >= 4 ? "decides" : g >= 2 ? "perhaps" : "open" };
   }
 
   return {
