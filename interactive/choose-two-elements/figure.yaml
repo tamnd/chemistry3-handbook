@@ -1,0 +1,54 @@
+# S14, chapter 1. Two elements from seven, and the first guess for the way in which their atoms hold. The guess comes from metal and
+# non-metal only, and argon makes no bond. The still picture is figs/S14/s14-01-choose-two-elements.py.
+inputs:
+  - key: a
+    label: {en: "First: 1 Na, 2 Mg, 3 Cu, 4 H, 5 O, 6 Cl, 7 Ar", vi: "Thứ nhất: 1 Na, 2 Mg, 3 Cu, 4 H, 5 O, 6 Cl, 7 Ar"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+  - key: b
+    label: {en: "Second: 1 Na, 2 Mg, 3 Cu, 4 H, 5 O, 6 Cl, 7 Ar", vi: "Thứ hai: 1 Na, 2 Mg, 3 Cu, 4 H, 5 O, 6 Cl, 7 Ar"}
+    min: 1
+    max: 7
+    step: 1
+    start: 6
+  - key: show
+    label: {en: "0 your guess, 1 the picture", vi: "0 bạn đoán, 1 xem hình"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: metals
+    label: {en: "Metals among the two", vi: "Số kim loại trong hai nguyên tố"}
+    unit: ""
+    digits: 0
+say:
+  guess:
+    en: "Say it before you look: give, share, pool, or no bond?"
+    vi: "Hãy nói trước khi xem: cho nhận, dùng chung, góp chung, hay không có liên kết?"
+  give:
+    en: "A metal with a non-metal: give. Electrons move over, and ions with plus and minus hold each other."
+    vi: "Kim loại với phi kim: cho nhận. Electron chuyển sang, và các ion dương và âm giữ nhau."
+  share:
+    en: "Two non-metals: share. Two nuclei hold a pair of electrons between them, or more than one."
+    vi: "Hai phi kim: dùng chung. Hai hạt nhân cùng giữ một cặp electron ở giữa, hoặc nhiều cặp hơn."
+  pool:
+    en: "Only metal: pool. The outer electrons belong to all atoms of the piece."
+    vi: "Chỉ có kim loại: góp chung. Các electron ngoài cùng thuộc về mọi nguyên tử của miếng kim loại."
+  none:
+    en: "Argon is one of the loners. At room temperature it makes no bond, whoever the partner is."
+    vi: "Argon là một trong những khí sống đơn lẻ. Ở nhiệt độ phòng nó không tạo liên kết với nguyên tố nào."
+# By hand: Na and Cl have one metal; H and Cl none; Cu and Cu two; Cl and Ar none, and argon decides.
+checks:
+  - in: {a: 1, b: 6, show: 0}
+    out: {metals: 1, way: 1, say: guess}
+  - in: {a: 1, b: 6, show: 1}
+    out: {metals: 1, way: 1, say: give}
+  - in: {a: 4, b: 6, show: 1}
+    out: {metals: 0, way: 2, say: share}
+  - in: {a: 3, b: 3, show: 1}
+    out: {metals: 2, way: 3, say: pool}
+  - in: {a: 6, b: 7, show: 1}
+    out: {metals: 0, way: 0, say: none}

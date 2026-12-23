@@ -1,0 +1,42 @@
+# P4, chapter 1. One invented reaction, A to 2 B of order one with 0.1 per minute, seen by three instruments: a colour that falls from
+# 0.80, a pressure that rises from 40 to 80 kPa, and an electrode with 59.16 mV for each factor of ten (25 °C). The still picture is
+# figs/P4/p4-01-signal-reader.py: all three at 7 minutes.
+inputs:
+  - key: tool
+    label: {en: "Instrument (1 colour, 2 pressure, 3 voltage)", vi: "Dụng cụ (1 màu, 2 áp suất, 3 điện áp)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: t
+    label: {en: "Time, <var>t</var> (min)", vi: "Thời gian, <var>t</var> (min)"}
+    min: 0
+    max: 20
+    step: 1
+    start: 7
+readout:
+  - key: signal
+    label: {en: "Signal (pressure in kPa, voltage in mV)", vi: "Tín hiệu (áp suất tính bằng kPa, điện áp bằng mV)"}
+    digits: 2
+  - key: left
+    label: {en: "Part of A that is left (%)", vi: "Phần A còn lại (%)"}
+    digits: 0
+say:
+  colour:
+    en: "The colour falls in step with A: {signal} of 0.80 is {left} percent."
+    vi: "Màu giảm cùng nhịp với A: {signal} trên 0,80 là {left} phần trăm."
+  pressure:
+    en: "The pressure rises from 40 to 80 kPa. It shows {signal} kPa now, and {left} percent of the way are still to come."
+    vi: "Áp suất tăng từ 40 lên 80 kPa. Bây giờ nó chỉ {signal} kPa, và còn {left} phần trăm quãng đường phía trước."
+  voltage:
+    en: "The voltage is a logarithm, so it falls on a straight line and has no end. {signal} mV means that {left} percent are left."
+    vi: "Điện áp là một logarit, nên nó giảm theo đường thẳng và không có điểm cuối. {signal} mV nghĩa là còn {left} phần trăm."
+# By hand at 7 minutes: exp(-0.7) = 0.496585, so 0.8 x 0.496585 = 0.397268, 40 x (2 - 0.496585) = 60.1366 and
+# 59.16 x log10(0.496585) = -17.985.
+checks:
+  - in: {tool: 1, t: 7}
+    out: {signal: 0.3972682430331276, left: 49.65853037914095, say: colour}
+  - in: {tool: 2, t: 7}
+    out: {signal: 60.13658784834362, left: 49.65853037914095, say: pressure}
+  - in: {tool: 3, t: 20}
+    out: {signal: -51.385723098792745, left: 13.53352832366127, say: voltage}

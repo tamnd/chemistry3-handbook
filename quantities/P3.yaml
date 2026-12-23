@@ -223,3 +223,8 @@
   unit: J/mol
   home: P3/12-the-balance-point
   chapters: [P3/13-heat-it-or-squeeze-it, P3/14-one-reaction-pulls-another]
+- symbol: \eta
+  name: share of the heat that an engine turns into work
+  dim: 1
+  unit: 1
+  home: P3/04-the-one-way-street
