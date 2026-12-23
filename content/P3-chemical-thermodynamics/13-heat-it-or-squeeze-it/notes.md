@@ -18,7 +18,7 @@ Carl Bosch made a factory out of it. His Nobel lecture reads like a list of thin
 
 ## Loose ends
 
-- *The entropies.* At 25 °C they are good enough: CODATA has 0.05 J/(K mol) for ammonia and less for the two elements [@cox1989]. The weaker part is the heat capacity of hot ammonia, whose molecule turns itself inside out like an umbrella in the wind while it vibrates. Volume P6 comes back to it.
+- *The entropies.* At 25 °C they are good enough: CODATA has 0.05 J/(K mol) for ammonia and less for the two elements [@cox1989]. The heat capacity of hot ammonia had to be computed with care, for the molecule turns itself inside out like an umbrella in the wind while it vibrates. The JANAF page takes the result as good to 0.025 J/(K mol) at 1000 K [@janaf1998]. Volume P6 comes back to it.
 - *Tubes against calorimeters.* The difference of 0.4 kJ/mol in @fig:sqz-three-values-of-one-heat is old. The JANAF tables call it unresolved [@janaf1998], and the page is from 1977. Newer work may have settled it. We did not find a page on it that we could open.
 - *The equation for the gas.* We used the equation of Peng and Robinson without extra numbers for the pairs of gases. At 10 to 100 atmospheres and above 325 °C this costs little. At 1000 atmospheres nobody should trust it without a test.
 - *The gauge.* We found no number for the uncertainty of the pressure in 1923, and the one percent in @fig:sqz-budget-of-errors is a guess.
