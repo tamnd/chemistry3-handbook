@@ -18,7 +18,7 @@ chbFigure("line-of-ln-k", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var a = LNK[Math.round(v.t / 25) - 1], b = line(v.t), f = Math.exp(b - a);
-      return { a: a, b: b, f: f, say: v.t < 26 ? "start" : f < 1.1 ? "near" : f < 2 ? "off" : "far" };
+      return { a: a, b: b, f: f, say: v.t < 26 ? "start" : f < 1.1 ? "near" : f < 2 ? "apart" : "far" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], p = [], q = [], i, s;

@@ -96,6 +96,6 @@ So a real plant makes peace. The tube is as cold as the catalyst allows, and the
 4. A new catalyst works at 100 degrees less than the old one. Which line of @fig:sqz-cold-would-be-better moves, and what does it do to the ammonia at balance at 450 °C?
 :::
 
-::: figure fig:sqz-check-read-the-map {fig=p3-13-check-read-the-map width=0.95}
+::: figure fig:sqz-check-read-the-map {fig=p3-13-check-read-the-map width=1}
 For questions 1 and 2. Three pressures without their names.
 :::

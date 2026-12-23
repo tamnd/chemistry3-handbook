@@ -53,6 +53,7 @@ $$ \ln\frac{K_2}{K_1} = -\frac{\Delta H^\circ}{R}\left(\frac{1}{T_2} - \frac{1}{
 ## From the table to the furnace {#sec:sqz-furnace}
 
 ::: example ex:sqz-k-at-450 (K at 450 °C, on two ways)
+<!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 The reaction is $\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$, with the gases as the system. The tables have for 298.15 K $\Delta H^\circ = \qty{-91.80}{kJ/mol}$ and $\Delta S^\circ = \qty{-198.1}{J/(K mol)}$, and the heat capacities of the three gases from 298 to 800 K [@janaf1998]. What is $K$ at 450 °C, which is 723.15 K?
 
 *The full sum.* $\Delta C_p$ is −44.3 J/(K mol) at 298 K and shrinks to −21.3 at 723 K. The area under its curve is −13.94 kJ/mol. Chapter 3 shows how to get it (@eq:tab-kirchhoff-area, @ex:tab-kirchhoff-ammonia). For the entropy we need the area under $\Delta C_p/T$, and it is −30.6 J/(K mol). So at 723.15 K
@@ -64,10 +65,12 @@ $$ \Delta G^\circ = -105.74 + 723.15 \times 0.2287 = \qty{+59.7}{kJ/mol}, $$
 $$ \ln K = -\frac{59.7}{6.013} = -9.92, \qquad K = 4.9 \times 10^{-5}. $$
 With all digits of the tables it is $4.90 \times 10^{-5}$.
 
+<!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 *The short way.* Take the heat of 25 °C for the whole road, with $\ln K = 13.20$ at the start (@eq:sqz-integral):
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 $$ \ln K = 13.20 - \frac{91\,800}{8.314}\left(\frac{1}{298.15} - \frac{1}{723.15}\right) = 13.20 - 21.76 = -8.56, \qquad K = 1.9 \times 10^{-4}. $$
 
+<!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 *Second way.* The tables also have the constant of formation of ammonia. Its $\log_{10}K_\mathrm{f}$ is −2.029 at 700 K and −2.524 at 800 K. A straight line in $1/T$ gives −2.156 at 723 K. Our equation makes two molecules, so $\log_{10}K = -4.312$ and $K = 4.9 \times 10^{-5}$. The full sum is right.
 :::
 
@@ -85,10 +88,11 @@ $\ln K$ of the ammonia reaction against $1/T$. The curve uses the heat of each t
 
 ::: example ex:sqz-ten-degrees (What ten degrees do)
 A thermometer in the hot gas reads 450 °C, and the gas is at 460 °C. The system is the same mixture of three gases. How wrong is the $K$ that you use? The step is short, so @eq:sqz-integral with the heat of 450 °C is good enough:
-<!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
+<!-- chb:allow N006, N007 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 $$ \ln\frac{K(460)}{K(450)} = 12\,718 \times \left(\frac{1}{733.15} - \frac{1}{723.15}\right) = -0.240, \qquad \frac{K(460)}{K(450)} = 0.79. $$
 Ten degrees take away 21 percent of the constant.
 
+<!-- chb:allow N006, N007 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
 *Second way.* The slope against $T$ is $\Delta H^\circ/(RT^2) = \qty{-0.0243}{K^{-1}}$ (@eq:sqz-van-t-hoff-t), so 2.4 percent for each kelvin. Ten of them make about 24 percent, a little too much, because each step starts from a smaller $K$.
 :::
 

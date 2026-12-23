@@ -27,7 +27,7 @@ say:
   near:
     en: "A short step. The straight line is good enough for most questions."
     vi: "Bước đi còn ngắn. Đường thẳng đủ tốt cho phần lớn câu hỏi."
-  off:
+  apart:
     en: "The two begin to part. The heat has changed on the way."
     vi: "Hai đường bắt đầu tách nhau. Trên đường đi, nhiệt phản ứng đã thay đổi."
   far:
@@ -37,7 +37,7 @@ checks:
   - in: {t: 25}
     out: {a: 13.203, b: 13.203, f: 1, say: start}
   - in: {t: 100}
-    out: {a: 5.6404, b: 5.759739583229635, f: 1.1267524795749917, say: off}
+    out: {a: 5.6404, b: 5.759739583229635, f: 1.1267524795749917, say: apart}
   - in: {t: 300}
     out: {a: -5.403, b: -4.5654601876742404, f: 2.3106752834834032, say: far}
   - in: {t: 450}

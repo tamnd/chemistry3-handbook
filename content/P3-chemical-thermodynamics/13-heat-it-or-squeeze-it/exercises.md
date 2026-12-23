@@ -78,7 +78,7 @@ $$ \alpha = \sqrt{\frac{K}{K + 4p/p^\circ}}. $$
 Turn the line into a table with $\alpha$ at three temperatures, for 1 bar and for 10 bar, and the table into a sketch of $\alpha$ against $T$. What does the straight line hide that the sketch shows, and what does it show that the sketch hides?
 :::
 
-::: figure fig:sqz-problem-line-to-map {fig=p3-13-problem-line-to-map width=0.95}
+::: figure fig:sqz-problem-line-to-map {fig=p3-13-problem-line-to-map width=1}
 For @exr:sqz-line-to-map. The constant of an invented reaction.
 :::
 
