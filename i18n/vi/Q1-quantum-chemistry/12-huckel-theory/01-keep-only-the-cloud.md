@@ -48,7 +48,7 @@ và các mức của nó là $\alpha + \beta$ và $\alpha - \beta$. Vì $\beta$ 
 Một nguyên tử kề bên làm được gì. Hai nguyên tử riêng rẽ có electron ở mức $\alpha$. Khi nằm cạnh nhau, chúng có hai mức: một mức thấp hơn đúng bằng độ lớn của $\beta$ và một mức cao hơn cũng chừng ấy.
 :::
 
-$\beta$ lớn bao nhiêu kJ/mol? Hãy cất câu hỏi này trong túi. Đáp án của nó ở @sec:three-tests, và đó không phải là đáp án mà bạn chờ đợi.
+$\beta$ lớn bao nhiêu kJ/mol? Hãy cất câu hỏi này trong túi. Đáp án của nó ở @sec:three-tests, và đó không phải là đáp án mà bạn nghĩ đến.
 
 ## Từ hình vẽ đến cái bảng {#sec:huc-drawing-to-table}
 

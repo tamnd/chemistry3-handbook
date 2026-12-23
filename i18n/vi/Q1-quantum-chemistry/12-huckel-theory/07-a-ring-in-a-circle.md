@@ -33,7 +33,7 @@ Tờ giấy với vòng năm. Bán kính là 10 cm, nên 5 cm trên thước là
 **Xếp electron.**
 
 6. Xếp vào mỗi vòng một electron cho mỗi nguyên tử, rồi cộng $x$ trên mọi electron.
-7. Bây giờ hãy tìm số electron tốt nhất, từ 2 đến 10, cho mỗi vòng. Những vòng nào phải cho đi hay nhận vào?
+7. Bây giờ hãy tìm số electron tốt nhất, từ 2 đến 10, cho mỗi vòng. Những vòng nào phải cho đi hay nhận thêm electron?
 8. Chia mỗi tổng tốt nhất cho số electron của nó. So với phỏng đoán của bạn.
 
 :::

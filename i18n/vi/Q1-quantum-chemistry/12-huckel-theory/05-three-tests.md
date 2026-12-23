@@ -15,7 +15,7 @@ Cho hydrogen vào một liên kết đôi thì nhiệt toả ra. Cho nó vào ba
 ::: example ex:huc-beta-from-heat (β từ hai nhiệt)
 *Benzene và butadiene cho β bằng bao nhiêu?*
 
-*Benzene.* Benzene với ba $\ce{H2}$ cho 206,0 kJ/mol, tính từ các nhiệt tạo thành [@linstrom2026]. Cyclohexene, có một liên kết đôi trong cũng cái vòng ấy, cho 118,8 kJ/mol, và ba lần giá trị chính xác là 356,3. Phần thiếu là 150,3 kJ/mol. Trong mô hình nó là $2\beta$. Vậy độ lớn của $\beta$ là 75 kJ/mol.
+*Benzene.* Benzene với ba $\ce{H2}$ cho 206,0 kJ/mol, tính từ các nhiệt tạo thành [@linstrom2026]. Cyclohexene, có một liên kết đôi cũng trong cái vòng ấy, cho 118,8 kJ/mol, và ba lần giá trị chính xác là 356,3. Phần thiếu là 150,3 kJ/mol. Trong mô hình nó là $2\beta$. Vậy độ lớn của $\beta$ là 75 kJ/mol.
 
 *Butadiene.* Butadiene với hai $\ce{H2}$ cho 235,9 kJ/mol. But-1-ene cho 126,5, và hai lần giá trị chính xác là 252,9. Phần thiếu là 17,0 kJ/mol. Trong mô hình nó là $0{,}472\beta$. Vậy độ lớn của $\beta$ là 36 kJ/mol.
 :::
@@ -70,7 +70,7 @@ $\beta$ không phải là một hằng số của thiên nhiên như điện tí
 
 ::: check chk:huc-beta
 1. Với mỗi câu hỏi trong @fig:huc-check-beta, hãy nói bạn sẽ lấy giá trị nào của $\beta$.
-2. Phần lợi của naphthalene là $3{,}683\beta$ so với năm liên kết đôi riêng rẽ. Bạn chờ đợi bao nhiêu kJ/mol?
+2. Phần lợi của naphthalene là $3{,}683\beta$ so với năm liên kết đôi riêng rẽ. Bạn dự đoán bao nhiêu kJ/mol?
 3. Hãy dùng @eq:huc-length cho liên kết giữa hai vòng của azulene. Bậc của nó là 0,401. Độ dài đo được là 148,4 pm.
 4. Có người viết "$\beta$ bằng −75 kJ/mol" trong một bảng hằng số. Bạn sẽ ghi gì bên cạnh?
 :::

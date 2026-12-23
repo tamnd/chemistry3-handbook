@@ -30,7 +30,7 @@ Ba phân tử có đám mây thấp hơn các liên kết đôi riêng rẽ. N�
 
 1. **Đoán trước đã.** Trong ba phân tử benzene, cyclohexadiene và butadiene, phân tử nào được lợi nhiều nhất? Hãy xếp chúng theo thứ tự.
 2. **Các chặng.** Bản thân hydrogen có nhiệt tạo thành bằng không. Vậy nhiệt toả ra khi thêm hydrogen bằng nhiệt tạo thành của chất đầu trừ đi nhiệt tạo thành của chất cuối. Hãy tính nhiệt ấy cho đường đi của benzene, của cyclohexadiene và của cyclohexene đến cyclohexane, và cho đường đi của butadiene và của but-1-ene đến butane.
-3. **Các phần lợi.** Bạn sẽ chờ đợi bao nhiêu với ba hoặc hai liên kết đôi không để ý gì đến nhau? Hãy lấy số ấy trừ đi nhiệt mà bạn tìm được.
+3. **Các phần lợi.** Bạn dự đoán bao nhiêu với ba hoặc hai liên kết đôi không để ý gì đến nhau? Hãy lấy số ấy trừ đi nhiệt mà bạn tìm được.
 4. **Chữ cái.** Mô hình cho $2\beta$ với benzene và $0{,}472\beta$ với mỗi phân tử có hai liên kết đôi. Hãy tính ba giá trị của $\beta$.
 5. **Các sai số.** Hãy cộng các sai số trên đường đến phần lợi của butadiene, như thể lần nào điều xấu nhất cũng xảy ra. Các sai số có giải thích được chỗ khác nhau giữa các giá trị của bạn không?
 6. **Lời phán xét của bạn.** Hãy viết ba câu. Chữ cái ấy đang giấu điều gì? Tiếp theo bạn sẽ hỏi phân tử nào?

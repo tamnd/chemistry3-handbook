@@ -39,7 +39,7 @@ Bây giờ hãy đổi góc nhìn. Với (c) và (d), hãy vẽ đa giác trong 
 Hãy đặt các vòng sáu cạnh nhau thành một hàng. Mô hình cho các khoảng chênh sau ở đường biên: 2 với một vòng; 1,236 với hai; 0,828 với ba; 0,590 với bốn và 0,439 với năm vòng, tất cả tính theo đơn vị $\beta$. Ba vòng là anthracene. Nó nhận ánh sáng có bước sóng đến khoảng 375 nm [@wikipediaanthracene2026], và bạn thấy một thứ bột trắng.
 
 - *(a)* Độ lớn nào của $\beta$, tính bằng eV, khớp với điều này?
-- *(b)* Với nó, bạn chờ đợi những bước sóng nào cho bốn vòng và cho năm vòng? Mỗi chất ấy lấy màu nào ra khỏi ánh sáng trắng (@fig:huc-problem-red-to-blue)?
+- *(b)* Với nó, bạn dự đoán những bước sóng nào cho bốn vòng và cho năm vòng? Mỗi chất ấy lấy màu nào ra khỏi ánh sáng trắng (@fig:huc-problem-red-to-blue)?
 - *(c)* Bốn vòng có màu từ vàng đến cam [@wikipediatetracene2026], và năm vòng có màu xanh lam sẫm [@wikipediapentacene2026]. Mô hình đúng ở chỗ nào?
 :::
 
@@ -68,7 +68,7 @@ Lấy benzene và gắn thêm một nguyên tử carbon vào một góc. Đó l�
 :::
 
 ::: exercise exr:huc-two-rings-one-bond {level=2 kind=computation}
-Trước khi tính: hai vòng benzene được nối với nhau bằng một liên kết. Trong một phân tử phẳng, mọi hàm của đám mây đều chạm được vào nhau, nên phẳng hẳn phải là tốt nhất. Bạn có chờ đợi rằng phân tử ấy phẳng không?
+Trước khi tính: hai vòng benzene được nối với nhau bằng một liên kết. Trong một phân tử phẳng, mọi hàm của đám mây đều chạm được vào nhau, nên phẳng hẳn phải là tốt nhất. Bạn có nghĩ rằng phân tử ấy phẳng không?
 
 Mô hình cho $16{,}383\beta$ với phân tử phẳng có mười hai electron. Liên kết giữa hai vòng có bậc 0,370. Nếu hai vòng bị xoay so với nhau một góc $\theta$, sự ghép của riêng liên kết này là $\beta\cos\theta$.
 
@@ -157,7 +157,7 @@ Hãy cắt những hình tam giác ra khỏi một tấm gồm các hình lục 
 
 - *(a)* Đánh dấu sao cho chúng. Mỗi hình có bao nhiêu nguyên tử có sao và bao nhiêu nguyên tử không có sao?
 - *(b)* Ít nhất bao nhiêu mức nằm ở $\alpha$? Bao nhiêu electron ở đó?
-- *(c)* Bạn chờ đợi điều gì về các spin trong hình tam giác thứ ba?
+- *(c)* Bạn dự đoán điều gì về các spin trong hình tam giác thứ ba?
 - *(d)* Những electron này ở trên những nguyên tử nào, có sao hay không có sao? Hãy nhìn vào mép: mỗi cạnh của hình tam giác phô ra loại nguyên tử nào?
 - *(e)* Phân tử có 22 nguyên tử được tạo ra và nhìn thấy lần đầu trên một bề mặt vào năm 2017 [@wikipediatriangulene2026]. Vì sao cho nó vào một cái lọ lại khó?
 :::

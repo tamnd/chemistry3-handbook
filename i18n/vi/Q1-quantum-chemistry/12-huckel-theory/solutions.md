@@ -125,7 +125,7 @@ reviewed_by: ""
 ::: solution exr:huc-twins
 *(a)* Cả hai mức dịch đi $0{,}2 \cdot 0{,}181 = 0{,}036$. Khoảng chênh giữ nguyên.
 
-*(b)* Ở C1, mức đầy đi xuống 0,059 và mức trống đi xuống 0,001. Khoảng chênh tăng đến $0{,}936\beta$. Ở C6 chỉ có mức trống đi xuống, 0,052, và khoảng chênh giảm xuống $0{,}825\beta$. (Cả ma trận cho 0,934 và 0,826.)
+*(b)* Ở C1, mức đầy đi xuống một đoạn 0,059 và mức trống đi xuống một đoạn 0,001. Khoảng chênh tăng đến $0{,}936\beta$. Ở C6 chỉ có mức trống đi xuống, một đoạn 0,052, và khoảng chênh giảm xuống $0{,}825\beta$. (Cả ma trận cho 0,934 và 0,826.)
 
 *(c)* Khoảng chênh lớn hơn là bước sóng ngắn hơn. Nhóm ở C1 đưa phần ánh sáng được nhận vào từ đầu đỏ về phía cam và vàng. Ở C6, nó đưa phần ấy ra khỏi ánh sáng nhìn thấy, về phía bên kia màu đỏ. Trong hình, bạn tìm một chỗ có cái đĩa lớn ở một bản đồ và không có đĩa nào ở bản đồ kia. Naphthalene không có chỗ nào như thế, và vì vậy cũng nhóm ấy chỉ làm màu của nó thay đổi rất ít.
 :::
@@ -205,7 +205,7 @@ Hãy bắt đầu bằng một dấu sao ở góc ngoài cùng của mép.
 
 *(b)* 0, 1 và 2. Trong mỗi trường hợp, có bao nhiêu mức thì có bấy nhiêu electron.
 
-*(c)* Hai hàm cùng dùng chung các nguyên tử có sao. Như trong phân tử có ba nhánh, spin song song cho phép hai electron tránh nhau. Vì vậy người ta chờ đợi hai spin song song ở trạng thái thấp nhất, và phân tử được mô tả đúng như thế [@wikipediatriangulene2026].
+*(c)* Hai hàm cùng dùng chung các nguyên tử có sao. Như trong phân tử có ba nhánh, spin song song cho phép hai electron tránh nhau. Vì vậy người ta nghĩ sẽ thấy hai spin song song ở trạng thái thấp nhất, và phân tử được mô tả đúng như thế [@wikipediatriangulene2026].
 
 *(d)* Trên những nguyên tử có sao. Ở cả ba cạnh, các nguyên tử ngoài cùng đều thuộc loại này. Một mép hình chữ chi chỉ phô ra một trong hai loại, và vì vậy nó gom những electron không có bạn cặp.
 
