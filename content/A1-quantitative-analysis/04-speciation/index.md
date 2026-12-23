@@ -3,10 +3,10 @@ title: Speciation
 ---
 
 ::: figure fig:spc-opening {fig=a1-04-opening-three-glasses width=1}
-The same white powder in a cola, in a lemonade and in a bag for blood. Three times the label says citric acid.
+The same white powder in a lemonade, in a packet against the lime of a kettle and in a bag for blood. Three times the label says citric acid.
 :::
 
-A bottle of lemonade has "citric acid" on its label. So has a plastic bag with a clear liquid that hangs beside a patient whose blood runs through a machine. In the lemonade the acid is there because it tastes sour. In the bag it is there, with its sodium salt, because it catches the calcium of the blood, and without free calcium blood does not clot [@acda2025].
+A bottle of lemonade has "citric acid" on its label. So has a packet that takes the lime out of a kettle. And so has a plastic bag with a clear liquid that hangs beside a patient whose blood runs through a machine. In the lemonade the acid is there because it tastes sour. In the bag it is there, with its sodium salt, because it catches the calcium of the blood, and without free calcium blood does not clot [@acda2025].
 
 One name, two jobs. Does the molecule know where it is?
 

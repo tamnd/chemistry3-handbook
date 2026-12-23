@@ -101,7 +101,7 @@ The list on the bottle says "phosphoric acid". Two of three particles are an ion
 Four shares are four numbers. In the next section one number is enough, and you know it from Volume F1.
 
 ::: definition def:spc-mean-charge (Mean charge) {lean="none: a definition, with nothing to prove"}
-The *mean charge* $\bar{z}$ of an acid is the mean number of protons that one of its molecules has given away:
+The **mean charge** $\bar{z}$ of an acid is the mean number of protons that one of its molecules has given away:
 $$ \bar{z} = 0\cdot\alpha_0 + 1\cdot\alpha_1 + 2\cdot\alpha_2 + 3\cdot\alpha_3 + \dots $$ {#eq:spc-mean-charge}
 If the form with all its protons has no charge, then $-\bar{z}$ is the mean charge of a particle, in units of the charge of a proton.
 :::

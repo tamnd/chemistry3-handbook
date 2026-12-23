@@ -114,7 +114,7 @@ The pinch of soda took the pH from 2.24 to 2.97. Nobody looked at a reaction, an
 There is a shorter account for people who like shortcuts. It counts only protons. Choose a starting line: the particles that you put into the water, and the water. Then each proton that someone has taken up must have been given by someone else.
 
 ::: definition def:spc-proton-balance (Proton balance) {lean="none: a definition, with nothing to prove"}
-A *proton balance* sets two numbers equal, both counted from the particles that were put in and from water: the protons that have been taken up, and the protons that have been given away. A particle that gave two protons counts twice.
+A **proton balance** sets two numbers equal, both counted from the particles that were put in and from water: the protons that have been taken up, and the protons that have been given away. A particle that gave two protons counts twice.
 :::
 
 Put citric acid into water. The starting line is $\mathrm{H_3Cit}$ and $\ce{H2O}$. Only the water can take a proton up, and it becomes $\ce{H3O+}$. Protons were given by the acid, once, twice or three times, and by the water that became $\ce{OH-}$:

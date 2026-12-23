@@ -17,7 +17,7 @@ A lemonade with 0.050 mol/L of citric acid. In the middle are 100 of its molecul
 The word on the label is the name of what was weighed. Weighing, buying, paying and labelling are about the substance. But tasting, clotting, dyeing and dissolving a crust of lime are done by particles, and each of them does only what this particle can do. So we need a word for the particles that come from one substance.
 
 ::: definition def:spc-speciation (Form and speciation) {lean="none: a definition, with nothing to prove"}
-The *forms* of a substance in a solution are the different particles that it becomes there and that change into one another quickly. The *speciation* of the solution is the list of its forms with the share of each. The *total concentration* $c_\mathrm{T}$ counts all forms together, as if nothing had happened to the molecules that were put in.
+The *forms* of a substance in a solution are the different particles that it becomes there and that change into one another quickly. The **speciation** of the solution is the list of its forms with the share of each. The *total concentration* $c_\mathrm{T}$ counts all forms together, as if nothing had happened to the molecules that were put in.
 :::
 
 For citric acid, the list has four entries: $\mathrm{H_3Cit}$, $\mathrm{H_2Cit^-}$, $\mathrm{HCit^{2-}}$ and $\mathrm{Cit^{3-}}$. "Cit" is no element. It is a short sign for the skeleton with everything that stays on it. All four have the same six carbon atoms and the same fourth OH, and they differ only in three protons.
@@ -57,7 +57,7 @@ Four forms, four sets of abilities. A form can give as many protons as it has le
 :::
 
 - *Give and take protons.* The first form can only give, the last can only take. The two in the middle can do both. This is why a solution of a middle form holds its pH in both directions.
-- *Pass through fat.* A skin of oily molecules lets a particle without a charge pass far more easily than an ion. Volume E1 follows a tablet of aspirin through the body with this rule (@sec:pil-wall). Of the four forms, only the whole molecule has no charge.
+- *Pass through fat.* A skin of oily molecules lets a particle without a charge pass far more easily than an ion. Volume E1 follows a tablet of aspirin through the body with this rule (@sec:pil-wall). Of the four forms, only the whole molecule has no charge. It is the best of the four at this, although its many OH groups like water better than fat.
 - *Hold a metal ion.* A calcium ion has two plus charges, and $\mathrm{Cit^{3-}}$ has three minus charges on groups that can turn towards it. This is the job in the bag for blood. A proton on one of these groups is in the way. In Chapter 7 you will compute how much it is in the way.
 
 An analyst can use this in the other direction. If you want the citrate to hold calcium, raise the pH. If you want it to let go, lower the pH. The substance stays in the glass, and its behaviour changes.
