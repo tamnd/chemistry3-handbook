@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure o1-04-ethene-takes-a-proton from figs/O1/o1-04-ethene-takes-a-proton.py, function ethene; fig:psh-ethene -->
-<metadata id="m3-figure">{"name": "o1-04-ethene-takes-a-proton", "source": "figs/O1/o1-04-ethene-takes-a-proton.py", "function": "ethene", "labels": ["fig:psh-ethene"], "sha256": "df912a4f4d459a1674aa9d10b3c455cb1604f69bacfb8880ced5895c138337d0", "kind": "mechanism", "alt": "Ethene under an oxonium ion, with an arrow from the double bond to a hydrogen atom and an arrow from the bond of this hydrogen atom to oxygen. Then an ion with three hydrogen atoms on the left carbon atom and a plus sign on the right one, marked: 6 electrons here. A water molecule stands beside it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-ethene-takes-a-proton", "source": "figs/O1/o1-04-ethene-takes-a-proton.py", "function": "ethene", "labels": ["fig:psh-ethene"], "sha256": "803acf43f512c1b5d66b67832b837a492eb6788d78220dc1792f492da486fdd0", "kind": "mechanism", "alt": "Ethene under an oxonium ion, with an arrow from the double bond to a hydrogen atom and an arrow from the bond of this hydrogen atom to oxygen. Then an ion with three hydrogen atoms on the left carbon atom and a plus sign on the right one, marked: 6 electrons here. A water molecule stands beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

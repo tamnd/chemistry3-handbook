@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o1-04-five-bonds-refused from figs/O1/o1-04-five-bonds-refused.py, function five_bonds_refused; fig:psh-five-bonds -->
-<metadata id="m3-figure">{"name": "o1-04-five-bonds-refused", "source": "figs/O1/o1-04-five-bonds-refused.py", "function": "five_bonds_refused", "labels": ["fig:psh-five-bonds"], "sha256": "f1dfed6e8963c24c60f708921e66d58ccc26c16f9bfe39e437d76a74ad1d93bc", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with only one arrow, from oxygen to carbon. On the right the particle that this arrow writes: a carbon atom with five lines, to OH, to chlorine and to three hydrogen atoms, with a cross and the words: five lines, 10 electrons."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-five-bonds-refused", "source": "figs/O1/o1-04-five-bonds-refused.py", "function": "five_bonds_refused", "labels": ["fig:psh-five-bonds"], "sha256": "f2c2a220c63cb004954507b8b619da4e5e73599d0035e23938591889aabc6cb9", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with only one arrow, from oxygen to carbon. On the right the particle that this arrow writes: a carbon atom with five lines, to OH, to chlorine and to three hydrogen atoms, with a cross and the words: five lines, 10 electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

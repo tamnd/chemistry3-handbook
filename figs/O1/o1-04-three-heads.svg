@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-04-three-heads from figs/O1/o1-04-three-heads.py, function three_heads; fig:psh-three-heads -->
-<metadata id="m3-figure">{"name": "o1-04-three-heads", "source": "figs/O1/o1-04-three-heads.py", "function": "three_heads", "labels": ["fig:psh-three-heads"], "sha256": "54c3b28fb6883c38df443e61a3914458e2737ae061794faf4d97bac7f159223b", "kind": "mechanism", "alt": "Three heads of arrows. First: from a chloride ion to a carbon atom with a plus sign. Second: from a hydroxide ion to the carbon atom of chloromethane, while a second arrow takes the pair of the bond to chlorine away. Third: from a lone pair of oxygen to the place between oxygen and the carbon atom with a plus sign."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-three-heads", "source": "figs/O1/o1-04-three-heads.py", "function": "three_heads", "labels": ["fig:psh-three-heads"], "sha256": "54287c02ed7083174a2764b588e19e300576f2d052fa1d7a512ecf16aae130c7", "kind": "mechanism", "alt": "Three heads of arrows. First: from a chloride ion to a carbon atom with a plus sign. Second: from a hydroxide ion to the carbon atom of chloromethane, while a second arrow takes the pair of the bond to chlorine away. Third: from a lone pair of oxygen to the place between oxygen and the carbon atom with a plus sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

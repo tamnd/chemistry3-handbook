@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="195.92pt" viewBox="0 0 386.72 195.92">
 <!-- figure o1-04-carbon-or-proton from figs/O1/o1-04-carbon-or-proton.py, function carbon_or_proton; fig:psh-carbon-or-proton -->
-<metadata id="m3-figure">{"name": "o1-04-carbon-or-proton", "source": "figs/O1/o1-04-carbon-or-proton.py", "function": "carbon_or_proton", "labels": ["fig:psh-carbon-or-proton"], "sha256": "7fd1b1b2803a5e2edd04172088a02476294da003d7b7308291682d89d2612945", "kind": "mechanism", "alt": "Two rows. In the first the hydroxide ion gives a pair to the hydrogen atom of ethanoic acid, and water and the ethanoate ion are formed. In the second it gives a pair to the carbon atom of chloromethane, and methanol and a chloride ion are formed. Each row has two arrows."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-carbon-or-proton", "source": "figs/O1/o1-04-carbon-or-proton.py", "function": "carbon_or_proton", "labels": ["fig:psh-carbon-or-proton"], "sha256": "38f91e2bd6d4933f46baa917003c41a972aa46a16b302286ba05172d4624199c", "kind": "mechanism", "alt": "Two rows. In the first the hydroxide ion gives a pair to the hydrogen atom of ethanoic acid, and water and the ethanoate ion are formed. In the second it gives a pair to the carbon atom of chloromethane, and methanol and a chloride ion are formed. Each row has two arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

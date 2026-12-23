@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="195.92pt" viewBox="0 0 386.72 195.92">
 <!-- figure o1-04-water-gives-and-takes from figs/O1/o1-04-water-gives-and-takes.py, function water_gives_and_takes; fig:psh-water-both -->
-<metadata id="m3-figure">{"name": "o1-04-water-gives-and-takes", "source": "figs/O1/o1-04-water-gives-and-takes.py", "function": "water_gives_and_takes", "labels": ["fig:psh-water-both"], "sha256": "10e46a685839eee11f92a145c7405423914d95fa375f40a090d8025ca52bbf9f", "kind": "mechanism", "alt": "Two rows. First: water gives a lone pair to the hydrogen atom of hydrogen chloride, and the oxonium ion and chloride are formed. Second: the lone pair of ammonia takes a hydrogen atom of water, and the ammonium ion and hydroxide are formed, with the sign of a balance."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-water-gives-and-takes", "source": "figs/O1/o1-04-water-gives-and-takes.py", "function": "water_gives_and_takes", "labels": ["fig:psh-water-both"], "sha256": "905640e79521945dd4210f69d8d8d007da5af88f955995bd8aa38421f12f37a1", "kind": "mechanism", "alt": "Two rows. First: water gives a lone pair to the hydrogen atom of hydrogen chloride, and the oxonium ion and chloride are formed. Second: the lone pair of ammonia takes a hydrogen atom of water, and the ammonium ion and hydroxide are formed, with the sign of a balance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

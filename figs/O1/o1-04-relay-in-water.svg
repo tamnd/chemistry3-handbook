@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-04-relay-in-water from figs/O1/o1-04-relay-in-water.py, function relay_in_water; fig:psh-relay -->
-<metadata id="m3-figure">{"name": "o1-04-relay-in-water", "source": "figs/O1/o1-04-relay-in-water.py", "function": "relay_in_water", "labels": ["fig:psh-relay"], "sha256": "2dca0c0a41fb1f03a86df782fa556e3e47d6e7a72eec7b018bcd8c2f3a2c634c", "kind": "mechanism", "alt": "Ethanoic acid, a water molecule and a hydroxide ion in a row, with four arrows: from the oxygen atom of water to the hydrogen atom of the acid, from the old line of this atom to its oxygen, from hydroxide to a hydrogen atom of water, and from its line to the oxygen atom of water. Below: the ethanoate ion and two water molecules."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-relay-in-water", "source": "figs/O1/o1-04-relay-in-water.py", "function": "relay_in_water", "labels": ["fig:psh-relay"], "sha256": "f56a1596310413494000229eba60216102caee5e33b00ee7becf0942491d252f", "kind": "mechanism", "alt": "Ethanoic acid, a water molecule and a hydroxide ion in a row, with four arrows: from the oxygen atom of water to the hydrogen atom of the acid, from the old line of this atom to its oxygen, from hydroxide to a hydrogen atom of water, and from its line to the oxygen atom of water. Below: the ethanoate ion and two water molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

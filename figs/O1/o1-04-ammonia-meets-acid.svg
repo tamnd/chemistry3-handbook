@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-04-ammonia-meets-acid from figs/O1/o1-04-ammonia-meets-acid.py, function ammonia; fig:psh-ammonium -->
-<metadata id="m3-figure">{"name": "o1-04-ammonia-meets-acid", "source": "figs/O1/o1-04-ammonia-meets-acid.py", "function": "ammonia", "labels": ["fig:psh-ammonium"], "sha256": "c7b1b02d41a4695a8961f3bcdeed1b5b990c674d83c382a75a791de4d20a5863", "kind": "mechanism", "alt": "Ammonia and the oxonium ion with two arrows, from the lone pair of nitrogen to a hydrogen atom and from the bond of this hydrogen atom to oxygen. Then the ammonium ion and water. Under each side: 8 and 8 electrons, charge plus 1."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-ammonia-meets-acid", "source": "figs/O1/o1-04-ammonia-meets-acid.py", "function": "ammonia", "labels": ["fig:psh-ammonium"], "sha256": "26be329a17a79d5695b9f0ba7813e89ec104d5cb064aeae54d0f15e4204f86dc", "kind": "mechanism", "alt": "Ammonia and the oxonium ion with two arrows, from the lone pair of nitrogen to a hydrogen atom and from the bond of this hydrogen atom to oxygen. Then the ammonium ion and water. Under each side: 8 and 8 electrons, charge plus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

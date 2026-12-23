@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="105.92pt" viewBox="0 0 386.72 105.92">
 <!-- figure o1-04-two-arrows-make-peace from figs/O1/o1-04-two-arrows-make-peace.py, function two_arrows_make_peace; fig:psh-two-arrows -->
-<metadata id="m3-figure">{"name": "o1-04-two-arrows-make-peace", "source": "figs/O1/o1-04-two-arrows-make-peace.py", "function": "two_arrows_make_peace", "labels": ["fig:psh-two-arrows"], "sha256": "268dd2d0738c417e9825c23bd69cfdc1995cf0a189bda36d5c33975bd578de2f", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with two arrows, one from oxygen to carbon and one from the line between carbon and chlorine to chlorine. Then methanol and a chloride ion. Carbon has four lines and 8 electrons on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-two-arrows-make-peace", "source": "figs/O1/o1-04-two-arrows-make-peace.py", "function": "two_arrows_make_peace", "labels": ["fig:psh-two-arrows"], "sha256": "51628310db6643ccb73be546bf4cd06a14452ea5c664c0087119a4fa9360b601", "kind": "mechanism", "alt": "A hydroxide ion and chloromethane with two arrows, one from oxygen to carbon and one from the line between carbon and chlorine to chlorine. Then methanol and a chloride ion. Carbon has four lines and 8 electrons on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

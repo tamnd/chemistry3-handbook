@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-04-long-arrow-refused from figs/O1/o1-04-long-arrow-refused.py, function long_arrow_refused; fig:psh-long-arrow -->
-<metadata id="m3-figure">{"name": "o1-04-long-arrow-refused", "source": "figs/O1/o1-04-long-arrow-refused.py", "function": "long_arrow_refused", "labels": ["fig:psh-long-arrow"], "sha256": "455541aaa2ebf2911b3e5cf99a27c5ca520f75527270fb83044b9514e1f4d4e4", "kind": "mechanism", "alt": "The ion with an oxygen atom, a CH group and a CH2 group in a row, twice. Left, with a tick: one arrow from a lone pair of oxygen to the place between oxygen and carbon, and one from the double bond to the last carbon atom. Right, with a cross: one long arrow from oxygen over the middle carbon atom to the last one, with the words: 10 electrons at the last C."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-long-arrow-refused", "source": "figs/O1/o1-04-long-arrow-refused.py", "function": "long_arrow_refused", "labels": ["fig:psh-long-arrow"], "sha256": "00510c2c142143b2d795d80a53352f99f4763a29e6fc01a05f9a88e1155b5b6e", "kind": "mechanism", "alt": "The ion with an oxygen atom, a CH group and a CH2 group in a row, twice. Left, with a tick: one arrow from a lone pair of oxygen to the place between oxygen and carbon, and one from the double bond to the last carbon atom. Right, with a cross: one long arrow from oxygen over the middle carbon atom to the last one, with the words: 10 electrons at the last C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
