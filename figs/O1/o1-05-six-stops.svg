@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure o1-05-six-stops from figs/O1/o1-05-six-stops.py, function six_stops; fig:trn-six-stops -->
-<metadata id="m3-figure">{"name": "o1-05-six-stops", "source": "figs/O1/o1-05-six-stops.py", "function": "six_stops", "labels": ["fig:trn-six-stops"], "sha256": "72141bd1a548eb28fa15953d7d72e1234ad1015dceb5b28783cb617ecbd16ed3", "kind": "structure", "alt": "Six Newman circles of butane at the turn angles 0, 60, 120, 180, 240 and 300 degrees. Their energies are 19, 3.8, 16, 0, 16 and 3.8 kilojoules per mole. The names are eclipsed, gauche, eclipsed, anti, eclipsed and gauche."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-six-stops", "source": "figs/O1/o1-05-six-stops.py", "function": "six_stops", "labels": ["fig:trn-six-stops"], "sha256": "b111fa57976421be75e0dd998f16c29ffde1db6c652c41340c3e33e5c2c38a60", "kind": "structure", "alt": "Six Newman circles of butane at the turn angles 0, 60, 120, 180, 240 and 300 degrees. Their energies are 19, 3.8, 16, 0, 16 and 3.8 kilojoules per mole. The names are eclipsed, gauche, eclipsed, anti, eclipsed and gauche."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

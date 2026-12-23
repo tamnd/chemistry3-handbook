@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o1-05-ethane-turns from figs/O1/o1-05-ethane-turns.py, function ethane_turns; fig:trn-ethane-turns -->
-<metadata id="m3-figure">{"name": "o1-05-ethane-turns", "source": "figs/O1/o1-05-ethane-turns.py", "function": "ethane_turns", "labels": ["fig:trn-ethane-turns"], "sha256": "f63587908c2153dc4b54efa9e999ae08d3a3a904983754e4c6a2bff4dd623d87", "kind": "molecule-3d", "alt": "Five models of ethane in a row, with the turn angle 0, 30, 60, 90 and 120 degrees. The left half stands still and the right half turns. Under each model is its Newman circle. At 0 and at 120 degrees the hydrogen atoms hide each other, and at 60 degrees each stands in a gap."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-ethane-turns", "source": "figs/O1/o1-05-ethane-turns.py", "function": "ethane_turns", "labels": ["fig:trn-ethane-turns"], "sha256": "86ec633f4577f1fe66275c2d73c4c0fadda21a42a767842a7d0fd0cf159afe29", "kind": "molecule-3d", "alt": "Five models of ethane in a row, with the turn angle 0, 30, 60, 90 and 120 degrees. The left half stands still and the right half turns. Under each model is its Newman circle. At 0 and at 120 degrees the hydrogen atoms hide each other, and at 60 degrees each stands in a gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

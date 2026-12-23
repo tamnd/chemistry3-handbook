@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-05-shares-not-shapes from figs/O1/o1-05-shares-not-shapes.py, function shares_not_shapes; fig:trn-shares -->
-<metadata id="m3-figure">{"name": "o1-05-shares-not-shapes", "source": "figs/O1/o1-05-shares-not-shapes.py", "function": "shares_not_shapes", "labels": ["fig:trn-shares"], "sha256": "d6681cdffe93ed08602bc158525facb7305214ce4829f0158d8094872b86463c", "kind": "particles", "alt": "Two pictures. On the left the curve of butane with a thousand dots, one for each molecule: most lie in the deep valley at 180 degrees, and about the same smaller number in each of the two valleys at 60 and 300 degrees. On the right the turn angle of one molecule at 240 moments: it stays near 180 degrees, then jumps to 60 or 300 and comes back."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-shares-not-shapes", "source": "figs/O1/o1-05-shares-not-shapes.py", "function": "shares_not_shapes", "labels": ["fig:trn-shares"], "sha256": "5b64671ab7663f5c0f9263b5f5fb9d3c12ff2ea0e60c822cc77c3f32e79489dd", "kind": "particles", "alt": "Two pictures. On the left the curve of butane with a thousand dots, one for each molecule: most lie in the deep valley at 180 degrees, and about the same smaller number in each of the two valleys at 60 and 300 degrees. On the right the turn angle of one molecule at 240 moments: it stays near 180 degrees, then jumps to 60 or 300 and comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

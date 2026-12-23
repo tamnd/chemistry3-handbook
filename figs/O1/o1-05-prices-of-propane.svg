@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="183.67pt" viewBox="0 0 302.5 183.67">
 <!-- figure o1-05-prices-of-propane from figs/O1/o1-05-prices-of-propane.py, function prices_of_propane; fig:trn-propane -->
-<metadata id="m3-figure">{"name": "o1-05-prices-of-propane", "source": "figs/O1/o1-05-prices-of-propane.py", "function": "prices_of_propane", "labels": ["fig:trn-propane"], "sha256": "a66306a42dd88aa099454fab73bf9d0de26b43105aff9d36bf8af4e14f39335d", "kind": "graph", "alt": "Two curves of energy against the turn angle from 0 to 360 degrees. The curve of ethane has three hills of 12.5 kilojoules per mole. The curve that the prices foretell for propane has three hills of 14.3 at the same angles. A circle of propane shows one pair of H behind CH3 and two pairs of H behind H."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-prices-of-propane", "source": "figs/O1/o1-05-prices-of-propane.py", "function": "prices_of_propane", "labels": ["fig:trn-propane"], "sha256": "33f391f591589168d2d1582646609ecbd210077c867f4cba0767d129cab41bc5", "kind": "graph", "alt": "Two curves of energy against the turn angle from 0 to 360 degrees. The curve of ethane has three hills of 12.5 kilojoules per mole. The curve that the prices foretell for propane has three hills of 14.3 at the same angles. A circle of propane shows one pair of H behind CH3 and two pairs of H behind H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-05-why-a-barrier from figs/O1/o1-05-why-a-barrier.py, function why_a_barrier; fig:trn-why -->
-<metadata id="m3-figure">{"name": "o1-05-why-a-barrier", "source": "figs/O1/o1-05-why-a-barrier.py", "function": "why_a_barrier", "labels": ["fig:trn-why"], "sha256": "1d12ca7c7071e1faf4a289626d67856eebac050704a6661f93eb7598a72d00b8", "kind": "drawing", "alt": "Three drawings of ethane from the side. In the first, two bonds that hide each other push each other away. In the second, a bond on one side of the staggered shape shares its electrons with the empty place behind the bond opposite to it. In the third, the spheres of two hydrogen atoms that hide each other overlap a little."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-why-a-barrier", "source": "figs/O1/o1-05-why-a-barrier.py", "function": "why_a_barrier", "labels": ["fig:trn-why"], "sha256": "8d7d9b82d83589ba3c66fa03acc0d0bf3804520ef3edef3fca411e0a340b8f96", "kind": "drawing", "alt": "Three drawings of ethane from the side. In the first, two bonds that hide each other push each other away. In the second, a bond on one side of the staggered shape shares its electrons with the empty place behind the bond opposite to it. In the third, the spheres of two hydrogen atoms that hide each other overlap a little."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

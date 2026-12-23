@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o1-05-steric-as-overlap from figs/O1/o1-05-steric-as-overlap.py, function steric; fig:trn-steric -->
-<metadata id="m3-figure">{"name": "o1-05-steric-as-overlap", "source": "figs/O1/o1-05-steric-as-overlap.py", "function": "steric", "labels": ["fig:trn-steric"], "sha256": "5b544222c55178692ac2f8b6e7dabce1055f8d07e97a2aa0ad5af2cd1de8bd5d", "kind": "molecule-3d", "alt": "Butane at the turn angles 180, 60 and 0 degrees, each with the two nearest hydrogen atoms of its ends drawn as spheres of radius 1.20 ångströms. At 180 degrees the spheres are far from each other. At 60 and at 0 degrees they overlap."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-steric-as-overlap", "source": "figs/O1/o1-05-steric-as-overlap.py", "function": "steric", "labels": ["fig:trn-steric"], "sha256": "ee75f429ae450adeefce99197683b212b1848426d280decb868465cbd6a0c7e7", "kind": "molecule-3d", "alt": "Butane at the turn angles 180, 60 and 0 degrees, each with the two nearest hydrogen atoms of its ends drawn as spheres of radius 1.20 ångströms. At 180 degrees the spheres are far from each other. At 60 and at 0 degrees they overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

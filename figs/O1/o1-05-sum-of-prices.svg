@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="176.47pt" viewBox="0 0 302.5 176.47">
 <!-- figure o1-05-sum-of-prices from figs/O1/o1-05-sum-of-prices.py, function sum_of_prices; fig:trn-sum -->
-<metadata id="m3-figure">{"name": "o1-05-sum-of-prices", "source": "figs/O1/o1-05-sum-of-prices.py", "function": "sum_of_prices", "labels": ["fig:trn-sum"], "sha256": "f7b16b03225c1401f9a5c93ef122fe7e2ca42cbcf16b892ab71574c7fe8e0096", "kind": "graph", "alt": "Four bars built of the prices of three hidden pairs. Ethane 4.2 three times, together 12.5. Propane 5.9 and twice 4.2, together 14.3. Butane at 120 degrees twice 5.9 and 4.2, together 16. Butane at 0 degrees 10.7 and twice 4.2, together 19."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-sum-of-prices", "source": "figs/O1/o1-05-sum-of-prices.py", "function": "sum_of_prices", "labels": ["fig:trn-sum"], "sha256": "af88b8f13e1ed73d8b47c1940b15f05078896dba89548e7cc154c50199bb7bda", "kind": "graph", "alt": "Four bars built of the prices of three hidden pairs. Ethane 4.2 three times, together 12.5. Propane 5.9 and twice 4.2, together 14.3. Butane at 120 degrees twice 5.9 and 4.2, together 16. Butane at 0 degrees 10.7 and twice 4.2, together 19."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

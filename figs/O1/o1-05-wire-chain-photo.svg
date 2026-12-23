@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.65pt" height="187.27pt" viewBox="0 0 377.65 187.27">
 <!-- figure o1-05-wire-chain-photo from figs/O1/o1-05-wire-chain-photo.py, function wire_chains; fig:trn-ten-chains -->
-<metadata id="m3-figure">{"name": "o1-05-wire-chain-photo", "source": "figs/O1/o1-05-wire-chain-photo.py", "function": "wire_chains", "labels": ["fig:trn-ten-chains"], "sha256": "fc2face7ff95466d5d06dd06f1c4809937783f50a058fbb3a001d8ce72f5879b", "kind": "drawing", "alt": "Ten bent wires with nine pieces each, hung side by side from the shortest to the longest. The distances of their ends are 6.8, 8.2, 10.0, 11.0, 11.9, 12.4, 12.4, 13.2, 13.2 and 14.7 centimetres. Only the last wire is fully stretched."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-wire-chain-photo", "source": "figs/O1/o1-05-wire-chain-photo.py", "function": "wire_chains", "labels": ["fig:trn-ten-chains"], "sha256": "4112ab686e43ba510e113ace0135a42fb31ea3cd9709e96bede122a505f999e7", "kind": "drawing", "alt": "Ten bent wires with nine pieces each, hung side by side from the shortest to the longest. The distances of their ends are 6.8, 8.2, 10.0, 11.0, 11.9, 12.4, 12.4, 13.2, 13.2 and 14.7 centimetres. Only the last wire is fully stretched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

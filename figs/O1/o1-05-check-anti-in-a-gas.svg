@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="86.47pt" viewBox="0 0 302.5 86.47">
 <!-- figure o1-05-check-anti-in-a-gas from figs/O1/o1-05-check-anti-in-a-gas.py, function check_gas; fig:trn-check-gas -->
-<metadata id="m3-figure">{"name": "o1-05-check-anti-in-a-gas", "source": "figs/O1/o1-05-check-anti-in-a-gas.py", "function": "check_gas", "labels": ["fig:trn-check-gas"], "sha256": "81221250e403a60e65fb9a3b0d7de8cec08bbbf05554cb3a7cb99846b7420dd9", "kind": "drawing", "alt": "Two bars of the same length, each with a part for the anti form and two equal parts for the gauche forms. In bar A the anti part is 61 percent. In bar B it is 70 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-check-anti-in-a-gas", "source": "figs/O1/o1-05-check-anti-in-a-gas.py", "function": "check_gas", "labels": ["fig:trn-check-gas"], "sha256": "1647f2ec48af0d667ffaac6751d21b709518b98fea75d0bb04cf515a86b2bb9d", "kind": "drawing", "alt": "Two bars of the same length, each with a part for the anti form and two equal parts for the gauche forms. In bar A the anti part is 61 percent. In bar B it is 70 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="118.87pt" viewBox="0 0 302.5 118.87">
 <!-- figure o1-05-check-price-of-a-circle from figs/O1/o1-05-check-price-of-a-circle.py, function check_price; fig:trn-check-price -->
-<metadata id="m3-figure">{"name": "o1-05-check-price-of-a-circle", "source": "figs/O1/o1-05-check-price-of-a-circle.py", "function": "check_price", "labels": ["fig:trn-check-price"], "sha256": "f0b5889349d467603ac6970636bf1cecc0edfcd9ba4d5b16df1e524a4a5c0ed2", "kind": "drawing", "alt": "Three Newman circles, A, B and C, in which the back groups hide behind the front groups. In A, CH3 hides CH3, CH3 hides H and H hides H. In B, CH3 hides H and two H hide two H. In C, two CH3 each hide an H and an H hides a CH3."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-check-price-of-a-circle", "source": "figs/O1/o1-05-check-price-of-a-circle.py", "function": "check_price", "labels": ["fig:trn-check-price"], "sha256": "91d205f6ac260360ca4e83e1560422f1008ac26dc1bcd95260607785b0f4b83f", "kind": "drawing", "alt": "Three Newman circles, A, B and C, in which the back groups hide behind the front groups. In A, CH3 hides CH3, CH3 hides H and H hides H. In B, CH3 hides H and two H hide two H. In C, two CH3 each hide an H and an H hides a CH3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

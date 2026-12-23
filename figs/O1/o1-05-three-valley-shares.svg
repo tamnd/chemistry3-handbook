@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="144.07pt" viewBox="0 0 302.5 144.07">
 <!-- figure o1-05-three-valley-shares from figs/O1/o1-05-three-valley-shares.py, function three_valleys; fig:trn-three-valleys -->
-<metadata id="m3-figure">{"name": "o1-05-three-valley-shares", "source": "figs/O1/o1-05-three-valley-shares.py", "function": "three_valleys", "labels": ["fig:trn-three-valleys"], "sha256": "52e5575aae669a8dab5b5bd4f5d7347583cd8dfac7eef4e74b035f081f1f1236", "kind": "drawing", "alt": "One bar in three parts: 70 percent anti, 15 percent gauche at plus 60 degrees and 15 percent gauche at minus 60 degrees. The circle of each shape stands above its part, with the weights 1.00, 0.22 and 0.22."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-three-valley-shares", "source": "figs/O1/o1-05-three-valley-shares.py", "function": "three_valleys", "labels": ["fig:trn-three-valleys"], "sha256": "8f86416880d612ce4d7f4c327c10642a3553ba032c3295ec4d9461f4f065d61c", "kind": "drawing", "alt": "One bar in three parts: 70 percent anti, 15 percent gauche at plus 60 degrees and 15 percent gauche at minus 60 degrees. The circle of each shape stands above its part, with the weights 1.00, 0.22 and 0.22."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

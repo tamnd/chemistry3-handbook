@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="165.67pt" viewBox="0 0 302.5 165.67">
 <!-- figure o1-05-check-pentane-stops from figs/O1/o1-05-check-pentane-stops.py, function check_pentane; fig:trn-check-pentane -->
-<metadata id="m3-figure">{"name": "o1-05-check-pentane-stops", "source": "figs/O1/o1-05-check-pentane-stops.py", "function": "check_pentane", "labels": ["fig:trn-check-pentane"], "sha256": "32e841d26763bdc24f19ea1cab2fec32a7748ba305c152e14668a28c185047e5", "kind": "energy-profile", "alt": "Half of the curve of butane, from 0 to 180 degrees. Four points are marked: A on the highest hill at 0 degrees, B in the shallow valley at 60 degrees, C on the lower hill at 120 degrees and D in the deep valley at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-check-pentane-stops", "source": "figs/O1/o1-05-check-pentane-stops.py", "function": "check_pentane", "labels": ["fig:trn-check-pentane"], "sha256": "7dd5a491b7ad177a41f626c3bc1b53b4a880ccc3d3d87bbdce9468a64d2f4e5d", "kind": "energy-profile", "alt": "Half of the curve of butane, from 0 to 180 degrees. Four points are marked: A on the highest hill at 0 degrees, B in the shallow valley at 60 degrees, C on the lower hill at 120 degrees and D in the deep valley at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
