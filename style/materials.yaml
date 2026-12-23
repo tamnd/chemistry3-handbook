@@ -145,7 +145,7 @@ butter:
     undergraduate: {amount: 20 g}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin, in a closed bag; not the sink", vi: "thùng rác, trong túi buộc kín; không đổ vào bồn rửa"}
-  note: "Never heated in a lab. A person with an allergy to milk does not take part. What was in the lab is not food any more. Butter on the floor is slippery, so it is wiped up at once with paper and then with soap and water."
+  note: "Never heated in a lab. A person with an allergy to milk does not take part. What was in the lab is not food any more. If it stands in a refrigerator, it is covered, has a label that says it is no food, and stands on a tray away from food and out of the reach of children. It goes into the bin at the latest after five days. Butter on the floor is slippery, so it is wiped up at once with paper and then with soap and water."
 egg:
   name: {en: "egg", vi: "trứng"}
   words: {en: ["egg", "eggs", "egg white"], vi: ["trứng", "lòng trắng trứng"]}
