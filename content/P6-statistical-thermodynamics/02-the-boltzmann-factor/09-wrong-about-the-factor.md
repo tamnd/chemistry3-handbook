@@ -31,5 +31,5 @@ Smith, Mountcastle and Thompson found that many students do not see when the fac
 ::: misconception mis:bol-one-level (High levels are empty)
 At 300 K a level with $\varepsilon = 10\,kT$ has the factor 0.000 045. So nobody is there?
 
-One in 22 000 is there (@sec:bol-turn has the table for other gaps). In a millimole these are more than $10^{16}$ molecules. The share is tiny and the number is huge, and much of chemistry is made by this number. A reaction does not wait until *most* molecules have enough energy (@eq:fas-arrhenius).
+One in 22,000 is there (@sec:bol-turn has the table for other gaps). In a millimole these are more than $10^{16}$ molecules. The share is tiny and the number is huge, and much of chemistry is made by this number. A reaction does not wait until *most* molecules have enough energy (@eq:fas-arrhenius).
 :::

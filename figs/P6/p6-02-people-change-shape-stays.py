@@ -9,7 +9,7 @@ PLAYER = 0
 
 @figure("p6-02-people-change-shape-stays", size=(FULL, 2.7), kind="graph",
         alt="On the left a jagged line for one player during 2000 draws, between 0 and 13 squares. On the right "
-            "falling bars for 0 to 10 squares from 200 000 draws of the same player, and points of the full count "
+            "falling bars for 0 to 10 squares from 200,000 draws of the same player, and points of the full count "
             "that lie on the bars.")
 def f(c):
     page(c, FULL, 2.7)

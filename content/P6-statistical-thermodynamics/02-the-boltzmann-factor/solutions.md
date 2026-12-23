@@ -167,7 +167,7 @@ For (a) count the pairs of numbers in which this player appears once. For (b) in
 
 *(c)* A given player is now drawn ten times more rarely. So it takes ten times as many draws, about 2000. For each player the number of moves is the same. A real gas has the same feature. A collision mixes two molecules, and all collisions go on at the same time, so a large sample does not need longer than a small one.
 
-*(d)* On average it comes back after 211 915 132 draws. That is 212 million minutes, or 403 years.
+*(d)* On average it comes back after 211,915,132 draws. That is 212 million minutes, or 403 years.
 :::
 
 ::: hint exr:bol-a-zero

@@ -41,7 +41,7 @@ There it is. The first player has nothing more often than anything else, and nob
 
 For larger tables use the trick with dots and bars from there. Write $M$ squares and $N-1$ bars in a row, and you get
 $$ W = \frac{(N+M-1)!}{M!\,(N-1)!} $$
-ways. For three players and three squares this is $5!/(3!\,2!) = 10$. For ten players and 30 squares it is 211 915 132. The even circle is one of them.
+ways. For three players and three squares this is $5!/(3!\,2!) = 10$. For ten players and 30 squares it is 211,915,132. The even circle is one of them.
 
 ## Why each way has the same chance {#sec:bol-doors}
 
@@ -63,8 +63,8 @@ The rule is fair to the *ways*. It never promised to be fair to the players at e
 ## Bars that fall {#sec:bol-bars}
 
 ::: example ex:bol-ten-players (Ten players)
-In how many of the 211 915 132 ways does one chosen player have nothing? Then nine others share all 30 squares, which gives $38!/(30!\,8!) = 48\,903\,492$ ways. The share is
-$$ \frac{48\,903\,492}{211\,915\,132} = \qty{0.231}{}, $$
+In how many of the 211,915,132 ways does one chosen player have nothing? Then nine others share all 30 squares, which gives $38!/(30!\,8!) = 48{,}903{,}492$ ways. The share is
+$$ \frac{48{,}903{,}492}{211{,}915{,}132} = \qty{0.231}{}, $$
 and with ten players this means 2.31 players without a square, on average. The same count for one, two and more squares gives
 
 | Squares in hand | 0 | 1 | 2 | 3 | 4 | 5 and more |
@@ -91,7 +91,7 @@ Where does the factor come from, seen by a player? To go *down* by one square, y
 You might think that the poor stay poor. @fig:bol-shape-stays follows one player for 2000 draws. Then it asks how often this player had each number of squares, over a much longer time.
 
 ::: figure fig:bol-shape-stays {fig=p6-02-people-change-shape-stays width=1}
-Left: the squares of one player during 2000 draws. Right, as bars: how often the same player had 0, 1, 2 and more squares in 200 000 draws. Right, as points: the count over all ways. A program drew the numbers.
+Left: the squares of one player during 2000 draws. Right, as bars: how often the same player had 0, 1, 2 and more squares in 200,000 draws. Right, as points: the count over all ways. A program drew the numbers.
 :::
 
 This player was rich, then empty, then richer still with 13 squares, and then empty again and again. There is no class of poor players. But the bars of this one player over a long time are the bars of the whole table at one moment. This is why a chemist can speak of "the molecules with much energy" as if they were a group. They are, but its members change all the time.

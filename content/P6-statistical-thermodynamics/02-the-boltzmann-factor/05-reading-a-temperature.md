@@ -27,13 +27,13 @@ so this vapour had 255 K.
 A thousand molecules of iodine on the ladder of their bond at 298 K, by the Boltzmann factor. Each dot is ten molecules.
 :::
 
-An energy divided by $k$ is a temperature, and this is a handy way to look at a ladder. It says when the ladder wakes up. Iodine has 307 K. Far below it everything is on the lowest level. Far above it many levels are full. For nitrogen the same number is 3352 K, and at 300 K one molecule in 71 000 is off the ground.
+An energy divided by $k$ is a temperature, and this is a handy way to look at a ladder. It says when the ladder wakes up. Iodine has 307 K. Far below it everything is on the lowest level. Far above it many levels are full. For nitrogen the same number is 3352 K, and at 300 K one molecule in 71,000 is off the ground.
 
 ::: figure fig:bol-population-gap {fig=p6-02-population-against-gap width=1}
 The Boltzmann factor against the gap divided by $kT$. The curve is the same for all molecules. The marks are the first steps of three bonds at 300 K.
 :::
 
-@fig:bol-population-gap is one curve for all of chemistry. Three places on it are worth keeping. At a gap of $0.7\,kT$ half is left. At $kT$ it is 37 %. At $4.6\,kT$ it is one in a hundred. For a gap of $10.3\,kT$, as for carbon monoxide at 300 K, you look for one molecule among 29 000.
+@fig:bol-population-gap is one curve for all of chemistry. Three places on it are worth keeping. At a gap of $0.7\,kT$ half is left. At $kT$ it is 37 %. At $4.6\,kT$ it is one in a hundred. For a gap of $10.3\,kT$, as for carbon monoxide at 300 K, you look for one molecule among 29,000.
 
 ## A thermometer between the stars {#sec:bol-cyanogen}
 

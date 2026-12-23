@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-02-people-change-shape-stays from figs/P6/p6-02-people-change-shape-stays.py, function f; fig:bol-shape-stays -->
-<metadata id="m3-figure">{"name": "p6-02-people-change-shape-stays", "source": "figs/P6/p6-02-people-change-shape-stays.py", "function": "f", "labels": ["fig:bol-shape-stays"], "sha256": "0f90f726f0d32d616d4f15cbc064011101407a66dfb645f80349278016e33e7a", "kind": "graph", "alt": "On the left a jagged line for one player during 2000 draws, between 0 and 13 squares. On the right falling bars for 0 to 10 squares from 200 000 draws of the same player, and points of the full count that lie on the bars."}</metadata>
+<metadata id="m3-figure">{"name": "p6-02-people-change-shape-stays", "source": "figs/P6/p6-02-people-change-shape-stays.py", "function": "f", "labels": ["fig:bol-shape-stays"], "sha256": "32775aff9ecb2db3e206e67ef6166203ddd3ad1e20d9a1f67c6b283f3b290bb8", "kind": "graph", "alt": "On the left a jagged line for one player during 2000 draws, between 0 and 13 squares. On the right falling bars for 0 to 10 squares from 200,000 draws of the same player, and points of the full count that lie on the bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

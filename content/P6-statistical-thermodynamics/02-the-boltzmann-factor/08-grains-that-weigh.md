@@ -38,7 +38,7 @@ The logarithm of the number of grains against the height, for two sizes. Points:
 :::
 
 ::: example ex:bol-grains (The larger grains)
-The three shares are 0.47, 0.48 and 0.53. The third stands on the fewest grains. He counted 13 000 grains in all, so its error by chance is about 0.02. It is a little high but not absurd. From 100 to 12 over 90 µm the fall is
+The three shares are 0.47, 0.48 and 0.53. The third stands on the fewest grains. He counted 13,000 grains in all, so its error by chance is about 0.02. It is a little high but not absurd. From 100 to 12 over 90 µm the fall is
 $$ \frac{\ln(100/12)}{90} = \qty{0.0236}{} $$
 for each micrometre. Now from the grain. Its volume is $3.99\times10^{-20}$ m³. With the difference of the densities, 206.7 kg/m³, the mass that counts is $m = \qty{8.25e-18}{kg}$. One step of 30 µm costs the store
 $$ m \times \qty{9.81}{m/s^2} \times \qty{3.0e-5}{m} = \qty{2.43e-21}{J}. $$

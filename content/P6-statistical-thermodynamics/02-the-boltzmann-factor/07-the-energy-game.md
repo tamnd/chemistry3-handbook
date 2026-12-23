@@ -12,7 +12,7 @@ You need two sheets of paper, a pencil, a ruler, scissors with round ends, and a
 
 ::: safety {}
 
-- **Scissors cut fingers too.** Cut at a table, sitting, and keep the other hand behind the blades. Put the scissors away before the first draw.
+- **Scissors cut fingers too.** Cut at a table, sitting, and keep the other hand behind the blades. A child cuts only beside an adult. Put the scissors away before the first draw.
 - **Small children:** do the lab where no child under six years and no animal is in the room. A small child puts a square of paper into the mouth. Count the 30 squares and the 10 slips before and after.
 - **The floor:** paper on a smooth floor is slippery. Pick up each piece that falls down at once.
 - **Eyes:** safety glasses are not needed here, because nothing can splash or fly.

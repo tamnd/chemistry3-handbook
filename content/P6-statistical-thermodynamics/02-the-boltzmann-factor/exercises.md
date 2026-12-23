@@ -166,7 +166,7 @@ How long must you play before the start is forgotten? Ten players have 30 square
 
 *(c)* How many draws do you need with 100 players and 300 squares?
 
-*(d)* The even circle is one of 211 915 132 ways. If you play one draw each minute, how long do you wait on average until it comes back?
+*(d)* The even circle is one of 211,915,132 ways. If you play one draw each minute, how long do you wait on average until it comes back?
 :::
 
 ::: exercise exr:bol-a-zero {level=3 kind=data}
