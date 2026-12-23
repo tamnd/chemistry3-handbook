@@ -103,7 +103,7 @@
     vi: liên kết ba tâm
   forms:
     en: [three-centre bonds]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/02-a-bond-over-three-atoms
   prerequisites: [covalent-bond, molecular-orbital]
 - id: electron-deficient
   term:
@@ -111,13 +111,13 @@
     vi: thiếu electron
   forms:
     en: [electron deficiency]
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/01-two-electrons-short
   prerequisites: [octet-rule]
 - id: amphoteric
   term:
     en: amphoteric
     vi: lưỡng tính
-  home: I1/07-boron-and-aluminium
+  home: I1/07-boron-and-aluminium/04-an-oxide-with-two-faces
   prerequisites: [acid, base]
 - id: silicate
   term:

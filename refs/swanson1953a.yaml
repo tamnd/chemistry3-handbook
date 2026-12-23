@@ -11,6 +11,7 @@ open: true
 note: Page 15 has copper. The edge of the cell is 3.6150 angstroms at 25 degrees Celsius, face-centred cubic, so two neighbours are 255.6 pm apart. Also the edges of the cells of sodium fluoride (4.6344 angstroms), potassium fluoride (5.347), potassium chloride (6.2931) and magnesium oxide (4.213), all with the crystal form of rock salt. Page 37 has magnesium oxide, so an ion of magnesium and one of oxygen are 210.7 pm apart. Also the edges of potassium bromide (6.6000 angstroms, page 67) and calcium oxide (4.8105, page 44).
 uses:
   I1/02: The cells of seven halides of lithium, sodium and potassium, of fluorite, and of the oxides of magnesium and calcium.
+  I1/06: The edges of the cells of fluorite, magnesium oxide and calcium oxide.
   I1/08: The cell of white tin.
   P1/08: The edges of the cells of NaF, KF, KCl and MgO.
   S14/02: The edges of the cells of KBr and CaO.

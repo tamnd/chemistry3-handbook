@@ -1,0 +1,11 @@
+key: wikipediawebb2026
+type: web
+title: "James Webb Space Telescope"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/James_Webb_Space_Telescope
+accessed: 2026-12-23
+open: true
+note: "Read for the 18 segments, their width of 1.32 m, the gold layer of 100 nm, and the temperature under 50 K."
+uses:
+  I1/06: The mirror of the Webb telescope.
