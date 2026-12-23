@@ -125,7 +125,7 @@ Ai trong hai người đúng? Hai mươi lần bơm không nói được, và ng
 - **$s$ lớn hơn 0,3 g.** Còn không khí trong thân ống, hoặc giọt cuối lúc rơi lúc không. Hãy nhìn đầu ống sau mỗi lần đẩy.
 - **Số hiện chạy trong lúc bạn đọc.** Cân đứng ở chỗ có gió lùa, hoặc cốc chạm vào vật gì đó.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Chạm đầu ống vào thành trong của cốc sau mỗi lần đẩy, để giọt cuối lúc nào cũng vào cốc. Cái gì thay đổi, trung bình, độ phân tán hay cả hai?
 - Lấy đến 2 mL chứ không phải 10 mL. $s$ có nhỏ đi năm lần không, hay vẫn thế? Điều này nói gì về nguyên nhân của nó?

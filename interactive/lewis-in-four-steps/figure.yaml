@@ -8,13 +8,13 @@ inputs:
     step: 1
     start: 1
   - key: lines
-    label: {en: "Step 2: lines between neighbours", vi: "Bước 2: số vạch nối giữa các nguyên tử cạnh nhau"}
+    label: {en: "Step 2: lines between neighbours", vi: "Bước 2: số vạch nối các hàng xóm với nhau"}
     min: 0
     max: 5
     step: 1
     start: 4
   - key: outside
-    label: {en: "Step 3: lone pairs at the edge", vi: "Bước 3: số cặp riêng ở các nguyên tử ngoài rìa"}
+    label: {en: "Step 3: lone pairs at the edge", vi: "Bước 3: số cặp riêng ở các nguyên tử ở rìa"}
     min: 0
     max: 10
     step: 1
@@ -27,7 +27,7 @@ inputs:
     start: 0
 readout:
   - key: brought
-    label: {en: "Step 1: outer electrons of all atoms", vi: "Bước 1: tổng số electron lớp ngoài"}
+    label: {en: "Step 1: outer electrons of all atoms", vi: "Bước 1: tổng số electron lớp ngoài cùng"}
     digits: 0
   - key: left
     label: {en: "Electrons left in your hand", vi: "Số electron còn trong tay"}
@@ -38,19 +38,19 @@ say:
     vi: "Bạn đã vẽ nhiều electron hơn số mà các nguyên tử mang đến. Hãy bớt đi."
   join:
     en: "An atom is still loose. Draw one line from the middle to each neighbour."
-    vi: "Vẫn còn nguyên tử chưa được nối. Hãy vẽ một vạch từ nguyên tử ở giữa đến mỗi nguyên tử bên cạnh."
+    vi: "Vẫn còn nguyên tử chưa được nối. Hãy vẽ một vạch từ nguyên tử ở giữa đến mỗi hàng xóm của nó."
   extra:
     en: "There is no neighbour left for one more line."
-    vi: "Không còn nguyên tử bên cạnh nào cho một vạch nữa."
+    vi: "Không còn hàng xóm nào cho một vạch nữa."
   outside:
     en: "Now the edge. Each atom there needs eight, and hydrogen is full with its line."
-    vi: "Bây giờ đến các nguyên tử ngoài rìa. Mỗi nguyên tử ở đó cần tám electron, còn hydrogen đã đủ với một vạch."
+    vi: "Bây giờ đến các nguyên tử ở rìa. Mỗi nguyên tử ở đó cần tám electron, còn hydrogen đã đủ với một vạch."
   crowded:
     en: "Too many electrons around an atom at the edge. Look at its count."
-    vi: "Có quá nhiều electron quanh một nguyên tử ngoài rìa. Hãy xem số đếm của nó."
+    vi: "Có quá nhiều electron quanh một nguyên tử ở rìa. Hãy xem số đếm của nó."
   middle:
     en: "The edge is full, and some electrons are left. They go to the middle."
-    vi: "Các nguyên tử ngoài rìa đã đủ, và vẫn còn electron. Chúng về nguyên tử ở giữa."
+    vi: "Các nguyên tử ở rìa đã đủ, và vẫn còn electron. Chúng về nguyên tử ở giữa."
   done:
     en: "Nothing is left, and each atom has its count: 8, or 2 for H. The drawing is finished."
     vi: "Không còn electron nào, và mỗi nguyên tử đã đủ: 8, hoặc 2 đối với H. Hình vẽ đã xong."

@@ -22,11 +22,11 @@ Vì sao tám gói đồng xu khác nhau? Ở @sec:sca-condition-that-failed chú
 
 Chương 4 mở lại thanh kim loại một lần nữa và hỏi trung bình của nó có đúng không. Chương 6 lấy @eq:sca-squares-add và đưa độ không đảm bảo đi suốt một phép tính. Chương 7 dành cho người chỉ có ba số đọc. Chương ấy cho trung bình một khoảng đủ rộng cho họ. Chương 10 quyết định phải làm gì với kết quả lẻ loi 0,082, và Chương 11 tách một độ phân tán thành phần giữa các nhóm và phần bên trong nhóm.
 
-## Sách khác
+## Những cuốn sách khác
 
 Hãy đọc chính quyển sách của Youden. Nó có 127 trang, chỉ cần toán phổ thông, và không mất tiền [@youden1984]. Thanh kim loại nằm ở trang 42 đến 44, và ông kể theo một cách khác. Bản hướng dẫn về độ không đảm bảo đo mà các phòng thí nghiệm dùng cũng không mất tiền [@jcgm2008]. Nó viết cho người đã biết môn này, nên hãy đọc trước Mục 4.2 của nó, vì đó là chương này gói trong một trang.
 
-## Cùng bàn luận
+## Cùng trao đổi
 
 1. Một tờ báo viết: "Trung bình một gia đình có 1,6 con." Con số này cho bạn biết điều gì, giấu điều gì, và bạn sẽ hỏi thêm con số thứ hai nào?
 2. Một người bạn đo ba lần và lúc nào cũng báo cáo hai kết quả gần nhau nhất. Làm thế thì sai ở đâu, và $s$ của người bạn ấy ra sao?

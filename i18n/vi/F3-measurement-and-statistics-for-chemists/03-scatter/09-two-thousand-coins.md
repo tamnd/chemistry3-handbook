@@ -76,7 +76,7 @@ Chúng tôi không biết nguyên nhân của cả hai chuyện. Những đồng
 
 Bạn vừa dùng một phép so sánh mà các nhà hoá học làm hằng tuần: độ phân tán bên trong các nhóm so với độ phân tán giữa các nhóm. Chương 11 biến nó thành một phương pháp.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Dời nhát cắt. Bỏ 5, 10 hoặc 20 đồng xu đầu của mỗi gói, rồi cắt phần còn lại thành chín phần 25 đồng. Con số 1,6 còn lại bao nhiêu?
 - Cắt các gói thành những phần 5, 10 và 50 đồng xu. Với cỡ nào thì độ phân tán vượt định luật xa nhất?
