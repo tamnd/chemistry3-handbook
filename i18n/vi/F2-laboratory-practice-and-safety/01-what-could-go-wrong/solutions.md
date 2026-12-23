@@ -99,7 +99,7 @@ Khoảng 11 000 lần, và 0,11 tai nạn. Trong thị trấn thì khoảng 5500
 :::
 
 ::: solution exr:rsk-one-in-100000
-Mỗi ngày ba lần là một phỏng đoán hợp lí cho một người nấu ăn. Trong mười năm thì được $3 \cdot 365 \cdot 10 = 10\,950$, khoảng 11 000 lần. Nếu cứ 100 000 lần có một tai nạn, thì trong mười năm bạn chờ đợi $11\,000/100\,000 = 0{,}11$ tai nạn. Vậy trong mười năm, chuyện này xảy ra với khoảng một người trong mười người, còn chín người không thấy gì. Trong một thị trấn có 50 000 người nấu ăn thì có khoảng 5500 vụ trong mười năm, tức là cứ hai ngày ba vụ.
+Mỗi ngày ba lần là một phỏng đoán hợp lí cho một người nấu ăn. Trong mười năm thì được $3 \cdot 365 \cdot 10 = 10\,950$, khoảng 11 000 lần. Nếu cứ 100 000 lần có một tai nạn, thì trong mười năm dự kiến có $11\,000/100\,000 = 0{,}11$ tai nạn. Vậy trong mười năm, chuyện này xảy ra với khoảng một người trong mười người, còn chín người không thấy gì. Trong một thị trấn có 50 000 người nấu ăn thì có khoảng 5500 vụ trong mười năm, tức là cứ hai ngày ba vụ.
 
 "Chuyện ấy chưa bao giờ xảy ra với tôi" là câu mà chín trong mười người nói được, người nào cũng nói thật, về một cái bếp cứ hai ngày lại gây cho thị trấn ba tai nạn. Câu ấy cho bạn biết rủi ro không khổng lồ. Nó không thể cho bạn biết rủi ro là nhỏ. Với một chuyện hiếm, quá khứ của riêng bạn quá ngắn để làm một phép đo, và vì thế người ta gom báo cáo từ nhiều gian bếp và nhiều phòng thí nghiệm.
 :::

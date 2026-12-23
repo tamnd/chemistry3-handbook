@@ -15,7 +15,7 @@ Phút đầu tiên bên bàn thí nghiệm, và bên bếp. Đường quay lại
 - *Nhìn để tìm một thứ gì đó.* Năng lượng chờ ở đâu, thứ gì có thể rời chỗ, nó sẽ gặp ai, và mọi người ra ngoài bằng lối nào? Bốn câu hỏi tìm được nhiều hơn một lần nhìn thật lâu (@sec:rsk-look-for-energy, @sec:rsk-look-for-the-way).
 - *Nước và dầu nóng.* Một gam nước cho 1,7 L hơi nước ở 100 °C, gấp 1700 lần thể tích ban đầu. Dưới lớp dầu, hơi nước hất dầu ra khỏi chảo, nên không bao giờ đổ nước vào dầu đang cháy (@ex:rsk-drop-of-water).
 - *Hai từ.* Mối nguy hiểm thuộc về vật. Rủi ro thuộc về một việc, một nơi và một người. Bạn có thể giảm rủi ro mà để nguyên mối nguy hiểm (@def:rsk-hazard, @def:rsk-risk-on-paper).
-- *Ba mắt xích.* Muốn có hại thì phải có một vật, một đường đi và một cơ thể. Nếu được, hãy cắt mắt xích thứ nhất, rồi đến mắt xích thứ hai, và che chở cả cơ thể nữa (@def:rsk-exposure, @sec:rsk-change-one-link).
+- *Ba mắt xích.* Tổn hại chỉ xảy ra khi có đủ một vật, một đường đi và một cơ thể. Nếu được, hãy cắt mắt xích thứ nhất, rồi đến mắt xích thứ hai, và che chở cả cơ thể nữa (@def:rsk-exposure, @sec:rsk-change-one-link).
 - *Điểm chỉ là một cái tên.* Bảng ô giúp xếp thứ tự một danh sách. Tích của hai điểm không đo cái gì cả, và chuyện có thể làm chết người thì phải thay đổi trước khi bắt tay vào việc (@pit:rsk-numbers-on-a-grid).
 - *Mỗi việc một tờ phiếu.* Nhận ra, đánh giá, giảm, chuẩn bị, rồi đến: mọi thứ đi đâu, và điều gì sẽ khiến tôi dừng lại? Một dòng tốt thì qua được phép thử của người đứng ở cửa (@sec:rsk-the-sheet, @sec:rsk-be-careful, @sec:rsk-stop).
 - *Lượng lớn hơn là một việc khác.* Với lượng chất gấp 100 lần, nhiệt nhiều gấp 100 lần, còn bề mặt cho mỗi gam chỉ còn 0,22 so với trước (@ex:rsk-hundred-times).

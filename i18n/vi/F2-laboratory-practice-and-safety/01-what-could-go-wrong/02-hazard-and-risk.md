@@ -38,7 +38,7 @@ Chậu nước rửa bát đã thay đổi điều gì? Nó mở ra một đư�
 **Sự phơi nhiễm** là sự tiếp xúc giữa một mối nguy hiểm và một cơ thể: theo đường nào, bao nhiêu, và trong bao lâu.
 :::
 
-Vậy muốn có hại thì phải có đủ ba thứ, nối tiếp nhau như trong @fig:rsk-three-links: một vật gây hại được, một đường đi, và một cơ thể không được che chắn ở cuối đường. Thiếu một trong ba thì không có chuyện gì xảy ra.
+Vậy tổn hại chỉ xảy ra khi có đủ ba thứ, nối tiếp nhau như trong @fig:rsk-three-links: một vật gây hại được, một đường đi, và một cơ thể không được che chắn ở cuối đường. Thiếu một trong ba thì không có chuyện gì xảy ra.
 
 ::: figure fig:rsk-three-links {fig=f2-01-hazard-times-contact width=0.95}
 Ba mắt xích dẫn đến tổn hại, với con dao trong nước rửa bát. Dưới mỗi mắt xích là kiểu thay đổi cắt đứt được nó.

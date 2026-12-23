@@ -22,7 +22,7 @@ Vụ việc trên một trục thời gian. Ngày xảy ra tai nạn chỉ là m
 
 Khoảng ba năm trước tai nạn, trong chính các nhóm nghiên cứu ấy đã có hai chuyện khác hỏng. Ở một chuyện, có người dùng nhầm đơn vị và làm ra 30 gam một chất rắn, nhiều hơn dự định rất xa. Người đứng đầu nhóm nhận ra điều đó trong một buổi họp, và 30 gam ấy được chia ngay thành những phần nhỏ. Không ai bị thương. Các nhóm đều biết chuyện, rồi lại làm việc tiếp. Không ai bên ngoài được báo, và có những sinh viên mãi sau tai nạn năm 2010 mới nghe kể lần đầu.
 
-Tháng 10 năm 2008, một dự án mới bắt đầu. Hai giáo sư dẫn dắt dự án đặt ra một giới hạn: mỗi lần không quá 100 miligam chất rắn loại ấy. Đó là một quy tắc tốt. Hai ông nói với vài sinh viên và mong họ truyền lại. Không chỗ nào ghi quy tắc ấy ra giấy.
+Tháng 10 năm 2008, một dự án mới bắt đầu. Hai giáo sư dẫn dắt dự án đặt ra một giới hạn: mỗi lần không quá 100 miligam chất rắn loại ấy. Đó là một quy tắc tốt. Hai người nói với vài sinh viên và mong họ truyền lại. Không chỗ nào ghi quy tắc ấy ra giấy.
 
 Một con số đi theo cách ấy thì đến nơi còn lại gì? @fig:rsk-limit-spoken cho thấy những gì người điều tra nghe được khi hỏi các sinh viên. *Không một ai biết có giới hạn chặt chẽ 100 miligam.* Họ nhớ rằng nên làm với lượng nhỏ, và hiểu như thế là 200 đến 300 miligam. Trong tháng trước tai nạn, họ làm những mẻ từ 50 đến 300 miligam, và không có chuyện gì. Mỗi ngày không có chuyện gì lại nói thêm: thế này là bình thường.
 
