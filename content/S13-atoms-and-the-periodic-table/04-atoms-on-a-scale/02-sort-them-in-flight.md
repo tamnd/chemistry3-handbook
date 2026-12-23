@@ -51,7 +51,7 @@ Three ions with 12 u, 20 u and 28 u. The magnet is set for 20 u. The lighter ion
 Now make the magnet a little stronger. All paths bend more, and another mass goes through the slit. If you turn the magnet up slowly and count all the time, you get a list: so many ions of this mass, so many of that mass. This list, drawn as a graph, is a mass spectrum.
 
 ::: informal (In this book we say)
-A *mass spectrum* is a graph with the mass along the bottom and the count of the ions upward. A bar in it is a *peak*.
+A *[mass spectrum]{.idx}* is a graph with the mass along the bottom and the count of the ions upward. A bar in it is a *peak*.
 :::
 
 ## Two lines for neon {#sec:iso-neon}

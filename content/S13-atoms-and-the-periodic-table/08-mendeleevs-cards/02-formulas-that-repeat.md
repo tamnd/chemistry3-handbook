@@ -59,7 +59,7 @@ A rule with so many "but"s, is it worth anything? Yes. Without the rule you must
 
 ## Ask with oxygen {#sec:men-ask-with-oxygen}
 
-Chlorine is a good partner for a question. Oxygen is a second one, and it is the one that Mendeleev trusted most. A substance made of an element and oxygen is an *oxide*. Iron makes an oxide when it rusts, and carbon makes one when it burns.
+Chlorine is a good partner for a question. Oxygen is a second one, and it is the one that Mendeleev trusted most. A substance made of an element and oxygen is an *[oxide]{.idx}*. Iron makes an oxide when it rusts, and carbon makes one when it burns.
 
 Many elements have several oxides too. So Mendeleev always took the one with the most oxygen. (Peroxides, such as $\ce{H2O2}$, are a sort of their own, and nobody counts them here.) @fig:men-oxides-of-the-groups shows what comes out. R stands for any element of the column.
 

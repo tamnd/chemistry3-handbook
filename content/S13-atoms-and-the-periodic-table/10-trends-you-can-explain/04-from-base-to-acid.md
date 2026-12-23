@@ -14,7 +14,7 @@ In a chemical reaction the atoms change their partners. No atom is lost, and non
 The same six balls before and after. White is hydrogen and red is oxygen.
 :::
 
-The line below the balls says the same in signs. In this book we say *chemical equation* for such a line. Read the plus as "and", and the arrow as "become". A small number behind a symbol belongs to the molecule: $\ce{H2O}$ has two atoms of hydrogen. A large number in front counts the molecules: $\ce{2H2O}$ means two molecules of water.
+The line below the balls says the same in signs. In this book we say *[chemical equation]{.idx}* for such a line. Read the plus as "and", and the arrow as "become". A small number behind a symbol belongs to the molecule: $\ce{H2O}$ has two atoms of hydrogen. A large number in front counts the molecules: $\ce{2H2O}$ means two molecules of water.
 
 There is one rule. Each element must have the same number of atoms on the left and on the right. An equation that keeps the rule is *balanced*.
 
@@ -48,9 +48,9 @@ Lemon juice is sour because it has an acid in it. What is an acid, seen as parti
 A few of the molecules in three cups. This picture is wrong about the numbers: in a real cup of acid or base there are far more water molecules for each ion. The partners of the ions are left out too.
 :::
 
-An *acid* gives a hydrogen ion, $\ce{H+}$, to water. The ion does not stay by itself. It sits on a water molecule, and that makes $\ce{H3O+}$. A *base* does the opposite: it leaves more $\ce{OH-}$ in the water. This ion is called hydroxide, and it is a water molecule that has lost an $\ce{H+}$. Volume S10 has much more about both.
+An *[acid]{.idx}* gives a hydrogen ion, $\ce{H+}$, to water. The ion does not stay by itself. It sits on a water molecule, and that makes $\ce{H3O+}$. A *[base]{.idx}* does the opposite: it leaves more $\ce{OH-}$ in the water. This ion is called hydroxide, and it is a water molecule that has lost an $\ce{H+}$. Volume S10 has much more about both.
 
-You cannot see an ion. But some dyes change their colour when there is more of one ion or of the other. In this book we say *indicator* for such a dye. Red cabbage has one, and @fig:tre-red-cabbage shows what it can do.
+You cannot see an ion. But some dyes change their colour when there is more of one ion or of the other. In this book we say *[indicator]{.idx}* for such a dye. Red cabbage has one, and @fig:tre-red-cabbage shows what it can do.
 
 ::: figure fig:tre-red-cabbage {fig=s13-10-red-cabbage-nine-tubes width=1}
 The juice of red cabbage in nine tubes, from a strong acid on the left to a strong base on the right. The numbers are the pH. A number under 7 is an acid, 7 is pure water, and a number over 7 is a base. Photograph: Supermartl, Wikimedia Commons, CC BY-SA 3.0, made smaller.
@@ -104,7 +104,7 @@ An acid and a base also react with each other. The $\ce{H3O+}$ of the one gives 
 
 $$ \ce{HCl + NaOH -> NaCl + H2O} $$
 
-In this book we say *neutralization* for this reaction. The oxide of a metal can take the place of the base:
+In this book we say *[neutralization]{.idx}* for this reaction. The oxide of a metal can take the place of the base:
 
 $$ \ce{Na2O + 2 HCl -> 2 NaCl + H2O} $$
 

@@ -15,7 +15,7 @@ Chlorine is a gas, bromine is a liquid, and iodine is a solid. They do not look 
 Take the first sixty places of the table, and mark the mass of each element. @fig:mos-mass-goes-up-but has the result. Follow the points with a finger from the left to the right.
 
 ::: figure fig:mos-mass-goes-up-but {fig=s13-09-mass-goes-up-but width=1}
-The mass of the elements from place 1 to place 60 [@ciaaw2026]. Three times the next point is *lower*. Place 43 has no point, and Section 9.3 says why.
+The mass of the elements from place 1 to place 60 [@ciaaw2026]. Three times the next point is *lower*. Place 43 has no point, and @sec:count-the-empty-places says why.
 :::
 
 The points go up almost like a road on a hill. At three places the road goes down for one step. The steps are small, and in a list you could read over them. @fig:mos-three-odd-pairs has them in large print.

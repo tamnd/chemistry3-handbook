@@ -23,7 +23,7 @@ The proton number is also called the *atomic number*. It is the same thing.
 ::: note {for=teachers}
 Three ideas stand in the way, and each has a box. A heavier atom has more protons (@mis:mos-heavier-more-protons). The proton number is only a place (@mis:mos-only-a-place). The table is in the order of the mass (@mis:mos-order-of-mass). We have read no study that says how common they are. They come from the work on this chapter.
 
-Let the class write down the answer to the prediction about cobalt and nickel before Section 9.2. Most pupils have never looked at the masses there, and the vote is honest.
+Let the class write down the answer to the prediction about cobalt and nickel before @sec:a-staircase-of-x-rays. Most pupils have never looked at the masses there, and the vote is honest.
 
 The step with the square root is the hard one. A pupil needs no proof of it. Show the last column of @fig:mos-from-line-to-number first, and ask for the differences. The equal steps are the message, and the root is only the way to them.
 

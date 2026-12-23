@@ -21,7 +21,7 @@ The strange radiation from beryllium was known before him. In Paris, Irène Curi
 ::: note {for=teachers}
 Two ideas stand in the way here, and the summaries of two studies support this. Students in senior high schools set a "standard atom" with equal numbers of protons and neutrons apart from "the isotopes" [@schmidt2003]. Students of 15 and 16 did not know that an element in nature is a mixture of isotopes [@tekin2006]. We read only the summaries of both papers. For the other two boxes we looked up no study.
 
-Let the class sort the three cards of the opening *before* the word "atomic number" is said. Ask each group for its reason, and write all reasons on the board. The groups that sort by the sum and those that sort by equal numbers are the ones to talk with later.
+Let the class sort the three cards of the opening *before* the word "proton number" is said. Ask each group for its reason, and write all reasons on the board. The groups that sort by the sum and those that sort by equal numbers are the ones to talk with later.
 
 The heaps of @lab:zed-who-am-i do the work of a proof by example. Seven cards with ten electrons lie in one heap, and six different names stand on them.
 

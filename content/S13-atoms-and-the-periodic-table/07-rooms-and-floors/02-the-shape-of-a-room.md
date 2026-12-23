@@ -56,7 +56,7 @@ What you need from this page is short: one room of the form s, three of the form
 
 ## Two electrons, and no third {#sec:roo-two-electrons}
 
-Now we go from hydrogen to atoms with more electrons. How many can have the same orbital? Helium answers the first part. Its two electrons are both in 1s, with the same cloud. In lithium the third electron costs much less than the first two (@sec:the-jumps-make-groups). It is not in 1s. There was no place left.
+Now we go from hydrogen to atoms with more electrons. How many can have the same orbital? Helium answers the first part. Its two electrons are both in 1s, with the same cloud. In lithium the third electron costs much less than the first two (@sec:tea-first-fall). It is not in 1s. There was no place left.
 
 ::: informal (In this book we say)
 An orbital has room for two electrons, and never for a third one. This is the [Pauli principle]{.idx}. Wolfgang Pauli found it in 1925, when he looked for order in the light of atoms [@pauli1946].
@@ -75,7 +75,7 @@ An arrow is a name for one of two states.
 :::
 
 ::: misconception mis:roo-turning (The arrow shows which way the electron turns)
-The property behind the arrows is called *spin*. The word comes from an early picture, in which the electron was a ball that turned like a top. A review of 74 studies names three that found this picture among learners [@krijtenburg2017].
+The property behind the arrows is called *[spin]{.idx}*. The word comes from an early picture, in which the electron was a ball that turned like a top. A review of 74 studies names three that found this picture among learners [@krijtenburg2017].
 
 It does not work. An arrow is a name for a state (@sec:roo-two-electrons). Nobody has found a size of the electron, so there is no ball that could turn. An arrow up does not mean "to the right", and an electron with the arrow up is not in the upper part of the room.
 :::
