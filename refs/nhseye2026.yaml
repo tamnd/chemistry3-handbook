@@ -7,3 +7,5 @@ url: https://www.nhs.uk/conditions/eye-injuries/
 accessed: 2026-12-23
 open: true
 note: Last reviewed on 12 March 2026. Go to the emergency department or call the emergency number when a sharp object has pierced the eye; do not try to remove an object that has pierced it, and do not touch or rub the eye.
+uses:
+  P3/02: "First aid for a grain in an eye, in the lab with sand."

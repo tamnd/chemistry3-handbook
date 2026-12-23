@@ -1,0 +1,11 @@
+key: nistsucrose2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Sucrose"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C57501&Mask=2
+accessed: 2026-12-23
+open: true
+note: "The enthalpy of combustion of solid sucrose, -5643.4 kJ/mol with an uncertainty of 1.8 kJ/mol. The year is the year of reading."
+uses:
+  P3/02: "The energy of 4 g of sugar."
