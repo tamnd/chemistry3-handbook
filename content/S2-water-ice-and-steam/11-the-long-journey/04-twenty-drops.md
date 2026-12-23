@@ -33,7 +33,7 @@ The board. A card tells which arrow the drops take.
 :::
 
 3. Mix the cards. They lie face down.
-4. Turn over the first card. Evaporate or condense: four drops take this arrow. Fall, freeze or melt: two drops take it.
+4. Turn over the first card. Evaporate or condense: four drops take this arrow. Fall, freeze or melt: two drops take it. Then put the card aside.
 5. Are there fewer drops in this place? Then take all that are there. Is there none? Put the card under the pile and turn over the next one.
 6. Is a drop in the river? Then one drop runs into the sea. That was one round.
 

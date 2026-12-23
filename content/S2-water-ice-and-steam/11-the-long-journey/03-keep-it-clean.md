@@ -15,7 +15,7 @@ What goes down the drain is dirty. People clean this water too. Then it runs bac
 Not every family has a tap with clean water. Some have to fetch it and carry it home.
 
 ::: figure fig:jrn-carrying-water {fig=s2-11-carrying-water width=1}
-The pump brings water up from the ground. The lid keeps dirt out.
+The pump brings water up from the ground. The stone lid on the ground keeps dirt out.
 :::
 
 Some things make the water hard to clean. They do not go down the drain.

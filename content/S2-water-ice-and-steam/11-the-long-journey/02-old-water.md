@@ -13,7 +13,7 @@ Nobody can follow one drop for so long. But no new water has to come.
 How much water is that? The sea looks as if it had no end.
 
 ::: figure fig:jrn-cherry-and-football {fig=s2-11-cherry-and-football width=1}
-The Earth is as large as a football. All its water is in the blue ball.
+Here the Earth is as large as a football. All its water is in the blue ball.
 :::
 
 The Earth is large, and the sea is only a thin skin on it. All the water in one ball is like a cherry.

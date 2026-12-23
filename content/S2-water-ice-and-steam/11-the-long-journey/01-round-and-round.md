@@ -33,7 +33,7 @@ Twenty drops on the way. Where is each one?
 A cycle has no first place and no last place. You can start at the river or in a cloud.
 
 ::: figure fig:jrn-nine-days {fig=s2-11-nine-days width=1}
-One drop comes down on the same day. One takes nine days. One takes longer still.
+One drop comes down on the same day. One comes down on day nine. One takes longer still.
 :::
 
 No drop stays up in the air for ever. After about nine days most of the water up there has come down.
