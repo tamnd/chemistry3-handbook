@@ -1,0 +1,11 @@
+key: jplco2026
+type: web
+title: "JPL Molecular Spectroscopy Catalog: species 28001, carbon monoxide, version 4"
+publisher: Jet Propulsion Laboratory
+year: 2026
+url: https://spec.jpl.nasa.gov/ftp/pub/catalog/c028001.cat
+accessed: 2026-12-23
+open: true
+note: The file of CO, dated August 1997, by H. S. P. Müller, with 91 lines and an uncertainty for each. Its information page names the measurements of Winnewisser, Belov, Klaus and Schieder of 1997. The year is the year of reading.
+uses:
+  Q1/04: The first eight lines of the turning CO molecule, for the length of its bond.

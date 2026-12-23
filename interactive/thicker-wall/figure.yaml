@@ -1,0 +1,39 @@
+# Q1, chapter 2. Electrons with 1 eV come from the left to a wall of 5 eV. The curve is the real part of the wave at one moment, and in front of the wall it holds the wave that comes
+# and the wave that goes back. The share that gets through is the exact one for a wall with straight sides. The still picture is figs/Q1/q1-02-thicker-wall.py.
+inputs:
+  - key: thick
+    label: {en: "Thickness of the wall, nm", vi: "Bề dày của tường, nm"}
+    min: 0
+    max: 0.6
+    step: 0.02
+    start: 0.2
+readout:
+  - key: share
+    label: {en: "Share of electrons behind the wall", vi: "Tỉ lệ electron ở sau tường"}
+    digits: 5
+  - key: many
+    label: {en: "Of 100,000 electrons, so many get through", vi: "Trong 100.000 electron, số electron đi qua"}
+    digits: 0
+say:
+  none:
+    en: "There is no wall. All electrons go on."
+    vi: "Không có tường. Mọi electron đều đi tiếp."
+  thin:
+    en: "The wave is lower behind the wall, and its length is the same as in front. These electrons lost no energy."
+    vi: "Sau tường sóng thấp hơn, và bước sóng vẫn như phía trước. Các electron này không mất năng lượng."
+  thick:
+    en: "Now each further 0.1 nm takes away a factor of about 7.8. The wave behind the wall is hard to see, but it is there."
+    vi: "Giờ đây, cứ thêm 0,1 nm thì tỉ lệ giảm khoảng 7,8 lần. Sóng sau tường khó thấy, nhưng nó vẫn ở đó."
+checks:
+  - in: {thick: 0}
+    out: {many: 100000, share: 1, say: none}
+  - in: {thick: 0.1}
+    out: {many: 30292.1221621, share: 0.302921221621, say: thin}
+  - in: {thick: 0.2}
+    out: {many: 4208.55040239, share: 0.0420855040239, say: thin}
+  - in: {thick: 0.3}
+    out: {many: 546.715809867, share: 0.00546715809867, say: thick}
+  - in: {thick: 0.4}
+    out: {many: 70.5067587664, share: 0.000705067587664, say: thick}
+  - in: {thick: 0.5}
+    out: {many: 9.08455359965, share: 0.0000908455359965, say: thick}

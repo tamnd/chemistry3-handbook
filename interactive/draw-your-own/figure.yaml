@@ -1,0 +1,63 @@
+# Q1, chapter 7. A curve of six straight pieces between the walls of a box, through five points that the sliders move, and its
+# energy in units of the lowest level. The still picture is figs/Q1/q1-07-draw-your-own.py.
+inputs:
+  - key: a
+    label: {en: "Height of point 1", vi: "Độ cao của điểm 1"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 4
+  - key: b
+    label: {en: "Height of point 2", vi: "Độ cao của điểm 2"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 8
+  - key: c
+    label: {en: "Height of point 3", vi: "Độ cao của điểm 3"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 6
+  - key: d
+    label: {en: "Height of point 4", vi: "Độ cao của điểm 4"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 9
+  - key: e
+    label: {en: "Height of point 5", vi: "Độ cao của điểm 5"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 5
+readout:
+  - key: energy
+    label: {en: "Energy, in units of the lowest level", vi: "Năng lượng, theo đơn vị của mức thấp nhất"}
+    unit: ""
+    digits: 3
+  - key: over
+    label: {en: "Too high by", vi: "Cao hơn mức đúng"}
+    unit: "%"
+    digits: 1
+say:
+  rough:
+    en: "Steep pieces cost much. Pull the points toward one smooth hill."
+    vi: "Các đoạn dốc tốn nhiều năng lượng. Hãy kéo các điểm về một ngọn đồi trơn."
+  near:
+    en: "You are near. The bar is still over the line. Move one point a little and look."
+    vi: "Bạn đã gần đúng. Cột vẫn vượt quá vạch. Hãy dời nhẹ một điểm và quan sát."
+  best:
+    en: "This is almost the best curve of six straight pieces. The rest of the error is in the corners."
+    vi: "Đây gần như là đường tốt nhất gồm sáu đoạn thẳng. Phần sai còn lại nằm ở các góc gãy."
+# By hand: the steps 4, 4, -2, 3, -4, -5 have the squares 16 + 16 + 4 + 9 + 16 + 25 = 86. The sum of a*a + a*b + b*b over the
+# pieces is 16 + 112 + 148 + 171 + 151 + 25 = 623. The energy is 86 * 36 * 3 / 623 / pi^2 = 1.5105.
+# The hill 3.5, 6, 7, 6, 3.5 gives 39 * 36 * 3 / 417 / pi^2 = 1.0234, the hill 5, 9, 10, 9, 5 gives 84 * 108 / 894 / pi^2.
+# The checks have more digits than the sums by hand; a program found them by integration, apart from the figure.
+checks:
+  - in: {a: 4, b: 8, c: 6, d: 9, e: 5}
+    out: {energy: 1.51054759819, over: 51.0547598186, say: rough}
+  - in: {a: 5, b: 9, c: 10, d: 9, e: 5}
+    out: {energy: 1.02817201119, over: 2.8172011189, say: near}
+  - in: {a: 3.5, b: 6, c: 7, d: 6, e: 3.5}
+    out: {energy: 1.02341684773, over: 2.3416847725, say: best}

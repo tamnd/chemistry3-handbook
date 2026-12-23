@@ -1,0 +1,5 @@
+"first too high": "thứ nhất cao quá"
+"first too low": "thứ nhất thấp quá"
+"second too high": "thứ hai cao quá"
+"second too low": "thứ hai thấp quá"
+"A table with two columns and two rows. The first reading is too high on the left and too low on the right, the second is too high in the upper row and too low in the lower row. The product of the errors is positive in the upper left and the lower right box and negative in the other two.": "Một bảng hai cột và hai hàng. Số đọc thứ nhất cao quá ở cột trái và thấp quá ở cột phải, số đọc thứ hai cao quá ở hàng trên và thấp quá ở hàng dưới. Tích của hai sai số dương ở ô trên bên trái và ô dưới bên phải, và âm ở hai ô kia."
