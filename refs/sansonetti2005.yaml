@@ -13,5 +13,6 @@ accessed: 2026-12-22
 open: true
 note: The strong lines, the levels and the ionization energies of 99 elements, chosen by NIST. Free to read on the web; the books take only single values from it. Wavelengths from 200 to 2000 nm are in air.
 uses:
+  I1/05: "The strongest lines of the five alkali metals."
   I1/06: The strongest lines of magnesium, calcium, strontium and barium.
   I1/12: "Strong lines of helium, neon and krypton in the visible light."

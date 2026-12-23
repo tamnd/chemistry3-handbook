@@ -36,7 +36,7 @@ He was nearly right. There was a fourth hole, at 72. He did not see it, because 
 Molybdenum, 42, has the root 2.039. Ruthenium, 44, has 2.168. What will the strong line of element 43 be?
 
 The steps are equal, so its root is in the middle:
-$$ \frac{2.039 + 2.168}{2} = 2.1035. $$
+$$ \frac{\qty{2.039}{} + \qty{2.168}{}}{2} = \qty{2.1035}{}. $$
 Go back through the two steps of @fig:mos-from-line-to-number. The square of 2.1035 is 4.425, and $0.2998/4.425 = 0.0678$. So look for a line at 0.0678 nm.
 
 Element 43 was made more than twenty years later. A table of today gives 0.0675 nm for it [@nistxray2026].
