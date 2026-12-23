@@ -1,0 +1,7 @@
+"part at rest: 100": "phần đứng yên: 100"
+"C, the sum": "C, tổng"
+"fast part": "phần nhanh"
+"slow part": "phần chậm"
+"time (min)": "thời gian (phút)"
+"amount of C": "lượng C"
+"Four curves for C against the time from 0 to 60 minutes. A level line at 100 is the part at rest. The slow part starts at minus 133 and comes up to minus 7. The fast part starts at 33 and is gone after 15 to 20 minutes. Their sum starts at zero, begins flat and climbs to 93.": "Bốn đường cong cho C theo thời gian từ 0 đến 60 phút. Đường nằm ngang ở 100 là phần đứng yên. Phần chậm bắt đầu ở âm 133 và lên đến âm 7. Phần nhanh bắt đầu ở 33 và hết sau 15 đến 20 phút. Tổng của chúng bắt đầu từ không, lúc đầu nằm ngang, rồi lên đến 93."

@@ -1,7 +1,7 @@
 ---
 title: Cọ rồi hút
 source: content/S13-atoms-and-the-periodic-table/01-smaller-than-an-atom/01-rub-and-pull.md
-source_hash: e5b9b2f7
+source_hash: 6e3d65f2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Chúng sẽ bù trừ nếu ở cách quả bóng những khoảng bằng nhau. 
 Một mẩu giấy trung hoà ở dưới một quả bóng mang điện âm. Các điện tích trong giấy dịch đi, và lực hút ở gần thắng lực đẩy ở xa. Độ dịch được vẽ lớn hơn thật rất nhiều. Trong giấy, mỗi điện tích vẫn ở lại trong nguyên tử hay phân tử của nó.
 :::
 
-Vì vậy một quả bóng tích điện hút được mọi vật trung hoà: giấy, bụi, bức tường, một dòng nước mảnh. Bài thực hành ở nhà, @sec:paper-that-jumps, đếm số mẩu giấy nhảy lên. Bài ấy có khung an toàn riêng.
+Vì vậy một quả bóng tích điện hút được mọi vật trung hoà: giấy, bụi, bức tường. Bài thực hành ở nhà, @sec:paper-that-jumps, đếm số mẩu giấy nhảy lên. Bài ấy có khung an toàn riêng.
 
 ## Bao nhiêu hạt đã chuyển sang? {#sec:ray-how-many}
 

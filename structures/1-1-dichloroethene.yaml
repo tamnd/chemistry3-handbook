@@ -1,0 +1,12 @@
+id: 1-1-dichloroethene
+name: 1,1-dichloroethene
+formula: C2H2Cl2
+charge: 0
+smiles: "C=C(Cl)Cl"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, -0.5]
+    - [0, 1]
