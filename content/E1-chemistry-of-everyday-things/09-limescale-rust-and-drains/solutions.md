@@ -233,9 +233,9 @@ Write each mass as moles times molar mass. For the vinegar, divide by 0.05 at th
 (a) One molecule of citric acid brings three hydrogen ions, so the crust needs $n/3$ moles of it:
 $$ m_{\text{citric}} = \frac{n}{3} \times \qty{192.1}{g/mol} . $$
 One molecule of acetic acid brings one hydrogen ion, and vinegar has 0.05 g of the acid in each gram:
-$$ m_{\text{vinegar}} = \frac{n \times \qty{60.05}{g/mol}}{0.05} . $$
+$$ m_{\text{vinegar}} = \frac{n \times \qty{60.05}{g/mol}}{\qty{0.05}{}} . $$
 In the ratio the $n$ falls out:
-$$ \frac{m_{\text{vinegar}}}{m_{\text{citric}}} = \frac{3 \times 60.05}{0.05 \times 192.1} = 18.8 . $$
+$$ \frac{m_{\text{vinegar}}}{m_{\text{citric}}} = \frac{3 \times \qty{60.05}{}}{\qty{0.05}{} \times \qty{192.1}{}} = \qty{18.8}{} . $$
 
 (b) Without the division by 0.05 the ratio is $3 \times 60.05/192.1 = 0.94$. Gram for gram the two pure acids bring nearly the same number of hydrogen ions. The factor of $1/0.05 = 20$ is the water that vinegar carries with it. You move 19 g of vinegar for each gram of citric acid, and 18 of them are water.
 

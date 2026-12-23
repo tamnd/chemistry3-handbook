@@ -6,7 +6,7 @@ slug: bonding-and-structure
 level: high
 status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 grades: [10]
-budget: 441
+budget: 534
 prerequisites: [S13]
 math3: [S16]
 phys3: []
