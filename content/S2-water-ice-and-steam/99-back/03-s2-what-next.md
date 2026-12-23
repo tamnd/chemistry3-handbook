@@ -23,7 +23,7 @@ Some numbers belong to the story of Mai and Sam. How many hours the ice lasts in
 
 ## What children often think {#sec:s2-ideas}
 
-Each chapter has ideas of Teddy. Did somebody ask children about them? For S1 we found some studies. For water we found one that we could open in part: a study of 1983 asked children about water that boils, evaporates and condenses, and found ideas that differ from those of science [@osborne1983]. We read only its summary, and the summary does not name the single ideas.
+Each chapter has a page with ideas that sound right. Many of them are Teddy's. Did somebody ask children about them? For S1 we found some studies. For water we found one that we could open in part: a study of 1983 asked children about water that boils, evaporates and condenses, and found ideas that differ from those of science [@osborne1983]. We read only its summary, and the summary does not name the single ideas.
 
 There are more studies, on evaporation, on clouds and on rain. We know them by their titles and could not read them, so we give no number from them. Take the ideas of Teddy as questions for your child and not as facts about children.
 
@@ -43,8 +43,8 @@ There are more studies, on evaporation, on clouds and on rain. We know them by t
 ## Where to go next {#sec:s2-where-next}
 
 - **Volume S3, Mixing and Separating,** takes salt out of water again. It answers why the salt stays when the water goes.
-- **Volume S5** has the rain, the stones and the ground.
-- **Volume S7** asks what the smallest pieces of water are. This book does not speak of them, and a drop is not the smallest. There you find why ice needs more room and why a snowflake has six arms.
+- **Volume S5, Air, Rocks and Soil,** has the air, the stones and the soil.
+- **Volume S7, Particles and States of Matter,** asks what the smallest pieces of water are. This book does not speak of them, and a drop is not the smallest. There you find why ice needs more room and why a snowflake has six arms.
 
 Not all of these books are written yet. The plan at github.com/tamnd/chemistry3-handbook says which ones are ready.
 
@@ -59,6 +59,6 @@ One author plans and leads this series. AI agents wrote the text, the figures an
 - No person with training in safety or in first aid has read the safety pages.
 - Many facts come from pages of Wikipedia. We did not open the papers that they name.
 
-If you do a lab with your child, you may be the first. What went another way than on the page? Please tell us at github.com/tamnd/chemistry3-handbook. Leave out the name of your child.
+If you do a lab with your child, you may be the first. What was different from the page? Please tell us at github.com/tamnd/chemistry3-handbook. Leave out the name of your child.
 
 **The pictures.** The programs of the drawn pictures are in the folder `figs/S2`. They have the MIT licence, and you may change them. The photographs in Chapter 8 name their author and their source. The text has the licence CC BY-NC-SA 4.0: share it and change it, name the source, do not sell it, and pass it on under the same terms.

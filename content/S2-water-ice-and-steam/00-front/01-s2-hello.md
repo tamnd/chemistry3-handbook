@@ -27,5 +27,5 @@ You guess first, and then you look. A wrong guess is fine. Now you know more tha
 - You know four new words: melt, freeze, evaporate, condense.
 
 ::: note {for=parents}
-Ask: Where was this drop yesterday? Do not say: You must know this. The child needs to count to 20 and does not need to read. Volume S1 has the same four friends, and you can read this book without it.
+Ask: Where was this drop yesterday? Do not say: You must know this. The child needs to count to 20 and does not need to read. In one lab you count to a hundred together. Our drop has a tip, as in many pictures. A real drop has none, and Chapters 7 and 9 show it. Volume S1 has the same four friends, and you can read this book without it.
 :::

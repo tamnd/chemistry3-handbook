@@ -1,8 +1,8 @@
 """S2, Back matter, fig:s2-journey. The map with four empty places for the four word cards."""
 
 import numpy as np
-from _s2 import box, drop, page
-from _s2_00 import WATER_EDGE, Art
+from _s2 import box, page
+from _s2_00 import BLUE, DEEP, WATER_EDGE, Art
 from _s2_11 import flake, land, way
 
 from chb.figlib import FULL, figure
@@ -13,12 +13,12 @@ COLOURS = "real"
 @figure("s2-99-journey", size=(FULL, 3.15), kind="drawing",
         alt="The map of the way with four empty dashed boxes. The first lies beside the dashed arrow that goes up from the sea. The second lies "
             "beside the arrow into the cloud. The third lies beside the arrow from the cloud to the hill with snow. The fourth lies beside the arrow "
-            "from the snow down to the river.")
+            "from the snow down to the river. The rain is round drops without a tip.")
 def journey(c):
     page(c, FULL, 3.15)
     land(c)
     for x, y in ((4.9, 5.05), (5.6, 4.7), (6.25, 5.15), (5.35, 4.0), (6.1, 4.1)):
-        drop(Art(c), (x, y), 0.13)
+        Art(c).dot((x, y), 0.15, BLUE, DEEP, 1.0)
     for x, y in ((3.25, 5.75), (2.85, 5.3), (3.55, 5.2)):
         flake(Art(c, (x, y), 0.2))
     way(c, [(10.2, 2.3), (10.5, 3.6), (10.0, 5.1)], WATER_EDGE, dashed=True)

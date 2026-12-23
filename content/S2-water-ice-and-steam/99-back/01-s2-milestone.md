@@ -30,7 +30,7 @@ For each word there is a thing to see at home. You did it before with a grown-up
 | :------------ | :------------------------------ | :------------------ |
 | evaporate | a wet star on a tray | @lab:pud-star |
 | melt | a block of ice in a cup | @lab:thw-three-cups |
-| freeze | a cup of water, open, over night | @lab:bck-three-shapes |
+| freeze | a small open box of water, over night | @lab:bck-three-shapes |
 | condense | a cold can on white paper | @lab:dew-two-cans |
 
 Each time you say two things. What did it look like before? Where is the water now?

@@ -57,7 +57,7 @@ Each lab has its own list with the sizes and the amounts. This table is only for
 | @lab:boa-line | a clear cup of soft plastic, two jugs, paper tape, a plastic plate, a plastic bowl | ten minutes, a night, half an hour |
 | @lab:stm-breath | two equal large metal spoons for each person | half an hour before, then ten minutes |
 | @lab:dew-two-cans | two equal new cans with a dark drink, white kitchen paper, a clock | a night before, then 25 minutes |
-| @lab:rai-box | two equal clear plastic boxes of about 2 L with lids, a clean plastic card, a clock | an hour before, then half an hour |
+| @lab:rai-box | two equal clear plastic boxes of about 2 L with lids, a clean plastic card, two towels, a clock | an hour before, then half an hour |
 | @lab:six-paper | two round pieces of thin paper, scissors for you | 20 minutes |
 | @lab:drp-circle | baking paper, writing paper, a plastic cup, a plastic pipette or a small plastic spoon | a quarter of an hour |
 | @lab:wtr-slices | an apple, a knife for you, baking paper, kitchen paper, a wire rack | a quarter of an hour, then a look on each of five days |

@@ -39,7 +39,7 @@ These rules stand behind the eight pictures. They hold for each lab and for the 
 - **Water.** A small child can drown in a few centimetres of water. Fill a bowl where it stands, on a table, and empty it at once after the lab. When the phone or the door rings, empty it first, or take the child along.
 - **A wet floor** is as slippery as ice. Dry it at once.
 - **No water near a plug.** The table stands away from sockets, lamps, phones and heaters.
-- **Ponds, rivers and wells** are for hand in hand. Nobody walks on the ice of a pond, and it may look as strong as it likes.
+- **Ponds, rivers and wells** are for hand in hand. Nobody walks on the ice of a pond, also when the ice looks strong.
 - **Food that dries in a lab is not food any more.** Nobody eats the slices of apple. A person with an allergy to apple does not touch them.
 - **Skin that gets worse in the cold,** or fingers that turn white: then the child looks, and you touch.
 - **Hands** are washed and dried after each lab.
