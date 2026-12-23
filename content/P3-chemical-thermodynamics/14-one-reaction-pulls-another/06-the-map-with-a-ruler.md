@@ -15,7 +15,7 @@ Do not reduce an ore yourself. The oxides of lead are poisons, and carbon monoxi
 **Your work.**
 
 1. **The map.** Put the ten rows of the table on the paper of @fig:cou-lab-ellingham-page. Join the dots of each row with straight pieces. Use the second colour for the two rows of carbon.
-2. **Slopes.** Compute the slope of each row from 298 K to 1000 K, in kJ/K. Which rows have about 0.21? Which ones have clearly less, and why?
+2. **Slopes.** Compute the slope of each row from 298 K to 1000 K, in kJ/K. Which rows have about 0.21? Which ones have less than 0.18, and why?
 3. **Crossings.** Take the lower one of the two carbon lines at each temperature. Read with the ruler where it crosses $\ce{SnO2}$, $\ce{Fe2O3}$, $\ce{Fe_{0.947}O}$ and $\ce{ZnO}$. Then compute the four crossings as in @ex:cou-who-first.
 4. **Beyond the table.** Draw the lines of $\ce{Al2O3}$, $\ce{MgO}$ and $\ce{CO}$ on with their last slope. Where do they meet?
 5. **The order.** Write the metals in the order of the lowest temperature at which carbon can do it. Compare with @fig:cou-metals-in-history.
@@ -36,7 +36,7 @@ Paper for step 1. The two lines of carbon are there, and the metals are your wor
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.217 | 0.212 | 0.210 | 0.207 | 0.199 | 0.173 | 0.149 | 0.131 | −0.002 | −0.179 |
 
-Five rows have 0.20 to 0.22. The oxides of iron and copper have less, because in them the solid that forms has clearly more entropy than the metal that is used up. For 1 mol of $\ce{O2}$, wüstite brings $2 \times 56.60 - 2 \times 0.947 \times 27.09 = \qty{+61.9}{J/K}$, and only $205.2 - 61.9 = \qty{143.3}{J/K}$ are lost.
+Five rows have 0.20 to 0.22. The oxides of iron and copper have less, because in them the solid that forms has much more entropy than the metal that is used up. For 1 mol of $\ce{O2}$, wüstite brings $2 \times 56.60 - 2 \times 0.947 \times 27.09 = \qty{+61.9}{J/K}$, and only $205.2 - 61.9 = \qty{143.3}{J/K}$ are lost.
 
 **Crossings.** Tin 865 K and $\ce{Fe2O3}$ 876 K, both on the line of $\ce{CO2}$; wüstite 994 K and zinc 1224 K, both on the line of $\ce{CO}$. With a ruler on paper 10 to 20 K of error are normal. The 876 K is the mean of all steps of the iron ore. The last step decides whether you get iron, and it needs 994 K.
 

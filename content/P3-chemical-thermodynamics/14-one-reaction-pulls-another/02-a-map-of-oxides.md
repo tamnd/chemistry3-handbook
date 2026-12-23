@@ -33,7 +33,7 @@ Here are the numbers, computed from a report of the Geological Survey of the Uni
 
 All values are in kJ for 1 mol of $\ce{O2}$. The two empty places are above the melting point of $\ce{PbO}$, where the report stops. The odd formula $\ce{Fe_{0.947}O}$ is no mistake. The oxide that holds iron with two charges always has a few empty places in its crystal, about one in twenty. Its name is wüstite, and the report measured the real solid.
 
-@fig:cou-ellingham-turn is the map. High on the map are the metals that hold oxygen weakly. Deep down are those that hold it hard. Copper is at the top and magnesium at the bottom.
+@fig:cou-ellingham-turn is the map. High on the map are the metals that hold oxygen weakly. Far down are those that hold it hard. Copper is at the top and magnesium at the bottom.
 
 ::: figure fig:cou-ellingham-turn {fig=p3-14-ellingham-turn width=1}
 The map of oxides. Each line is a reaction that takes 1 mol of $\ce{O2}$, with every gas at 1 bar. Computed from the tables of [@robie1995].
@@ -55,6 +55,7 @@ Left: the entropy before and after 2 mol of zinc take 1 mol of $\ce{O2}$ at 298 
 Inside the border are 2 mol of zinc and 1 mol of $\ce{O2}$, which become 2 mol of $\ce{ZnO}$ at constant pressure. How steep is the line at 298 K?
 
 *From the entropies.* The report has 43.20 for $\ce{ZnO}$, 41.63 for zinc and 205.15 for $\ce{O2}$, all in J/(mol K). So
+<!-- chb:allow N007 the values come from the report at 298 K, in data/P3/oxides, and not from the table of the volume -->
 $$ \Delta S^\circ = 2 \times 43.20 - 2 \times 41.63 - 205.15 = \qty{-202.0}{J/K}, $$
 and the line rises by 0.2020 kJ/mol for each kelvin.
 

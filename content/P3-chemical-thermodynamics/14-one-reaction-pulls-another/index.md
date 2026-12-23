@@ -6,6 +6,7 @@ title: One Reaction Pulls Another
 Three metals and the oldest dates that we found for making each of them from its ore. A drawing, and the things are examples.
 :::
 
+<!-- chb:allow W006 a key for a door -->
 A copper pot, an iron key and a sheet of aluminium foil lie on a table (@fig:cou-opening). All three metals were once stones, and in each stone the metal was bound to oxygen, or could be brought to that. To get the metal, somebody had to take the oxygen away.
 
 People did this with copper about 7000 years ago, at Belovode in Serbia [@radivojevic2021]. Iron came some thousand years later. The first smelted iron in Anatolia is a little younger than 2000 BC, and only around 600 BC iron was common in the Near East [@erbsatullo2019]. Aluminium had to wait until the 19th century, and it became cheap only after 1886 [@kvande2014]. Yet there is more aluminium than iron in the rocks under your feet, and far more than copper.

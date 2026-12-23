@@ -24,7 +24,7 @@ from _p3_14 import (
 H = 3.3
 
 
-@figure("p3-14-three-views-reduction", size=(FULL, H), kind="drawing",
+@figure("p3-14-three-views-reduction", size=(FULL, H), kind="three-views",
         alt="Left: a clay furnace with charcoal and pieces of ore, and drops of tin at its bottom. Middle: carbon monoxide takes an oxygen atom from the ore and leaves as carbon dioxide; at the coal carbon "
             "dioxide becomes two carbon monoxide. Right: an arrow up by 367, an arrow down by 400, and the sum of minus 33 kilojoules per mole.")
 def views(c):

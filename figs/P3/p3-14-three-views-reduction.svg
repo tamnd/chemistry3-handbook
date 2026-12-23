@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p3-14-three-views-reduction from figs/P3/p3-14-three-views-reduction.py, function views; fig:cou-three-views-reduction -->
-<metadata id="m3-figure">{"name": "p3-14-three-views-reduction", "source": "figs/P3/p3-14-three-views-reduction.py", "function": "views", "labels": ["fig:cou-three-views-reduction"], "sha256": "fac2faa224b4998303762fac1a45cfcc1819bec6c3a1604b3d4ec408c82e3f39", "kind": "drawing", "alt": "Left: a clay furnace with charcoal and pieces of ore, and drops of tin at its bottom. Middle: carbon monoxide takes an oxygen atom from the ore and leaves as carbon dioxide; at the coal carbon dioxide becomes two carbon monoxide. Right: an arrow up by 367, an arrow down by 400, and the sum of minus 33 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "p3-14-three-views-reduction", "source": "figs/P3/p3-14-three-views-reduction.py", "function": "views", "labels": ["fig:cou-three-views-reduction"], "sha256": "040262b1125edba1c1c2ae13c44fe273b7fb93e794a680c322821849e804c4f3", "kind": "three-views", "alt": "Left: a clay furnace with charcoal and pieces of ore, and drops of tin at its bottom. Middle: carbon monoxide takes an oxygen atom from the ore and leaves as carbon dioxide; at the coal carbon dioxide becomes two carbon monoxide. Right: an arrow up by 367, an arrow down by 400, and the sum of minus 33 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

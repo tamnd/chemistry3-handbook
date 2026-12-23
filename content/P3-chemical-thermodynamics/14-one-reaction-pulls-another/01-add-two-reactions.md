@@ -73,9 +73,11 @@ What makes two reactions one. In each row the box in the middle is what one reac
 :::
 
 ::: example ex:cou-tin-and-carbon (Which gas will come out?)
+<!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
 Inside the border are tin ore, carbon and the gas around them at 1000 K. Gas can leave. Carbon can also burn to $\ce{CO2}$, with $\Delta G^\circ = \qty{-395.9}{kJ/mol}$ for 1 mol of $\ce{O2}$. Which sum is lower, the one with $\ce{CO}$ or the one with $\ce{CO2}$?
 
 With $\ce{CO2}$ the sum is $\ce{SnO2 + C -> Sn + CO2}$ and
+<!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
 $$ \Delta G^\circ = 367.3 - 395.9 = \qty{-28.6}{kJ/mol}, \qquad K = 31. $$
 With $\ce{CO}$ it was −32.5 kJ/mol and 50. For 1 mol of oxygen the two are near to each other, and both are below zero. So both gases will be there.
 

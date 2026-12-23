@@ -2,7 +2,7 @@
 title: The line that falls
 ---
 
-One row in the table of oxides goes the wrong way. Carbon that burns to $\ce{CO}$ starts at −274 kJ at 298 K and ends at −469 kJ at 1400 K. Every other line climbs or stays flat, and this one falls. So however deep the line of a metal lies, the line of carbon comes down to it at some temperature. This one line is the reason why there are iron bridges.
+One row in the table of oxides goes the wrong way. Carbon that burns to $\ce{CO}$ starts at −274 kJ at 298 K and ends at −469 kJ at 1400 K. Every other line climbs or stays flat, and this one falls. So however low the line of a metal lies, the line of carbon comes down to it at some temperature. This one line is the reason why there are iron bridges.
 
 ## One gas goes in, two come out {#sec:cou-two-gases}
 
@@ -64,12 +64,14 @@ $$ \ce{Fe_{0.947}O(s) + CO(g) <=> 0.947Fe(s) + CO2(g)}. $$ {#eq:cou-wustite}
 Inside the border is a grain of wüstite at 1000 K, and a stream of $\ce{CO}$ and $\ce{CO2}$ flows over it. We ask for the share of $\ce{CO}$ at which nothing changes.
 
 *Two lines.* $\ce{CO}$ takes 1 mol of $\ce{O2}$ with −392.0 kJ and wüstite holds it with −398.0 kJ. @eq:cou-wustite moves half a mole, so
+<!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
 $$ \Delta G^\circ = \tfrac12(-392.0 + 398.0) = \qty{+3.0}{kJ/mol}, \qquad K = e^{-3.0/(0.008314 \times 1000)} = 0.70. $$
 
 *The gas.* Both solids are pure, so $K = p_{\ce{CO2}}/p_{\ce{CO}}$. At balance there are 0.70 parts of $\ce{CO2}$ for one part of $\ce{CO}$. The share of $\ce{CO}$ is
 $$ \frac{1}{1 + 0.70} = 0.59. $$
 A gas with more than 59 % of $\ce{CO}$ makes iron. A gas with less makes wüstite out of iron.
 
+<!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
 *What we left out.* This is for the real solid with its empty places. For an invented $\ce{FeO}$ with exactly one iron for each oxygen the same report has other values, and they give +9.9 kJ/mol, $K = 0.30$ and 77 %. So always say which oxide you mean.
 :::
 
@@ -83,13 +85,13 @@ How much $\ce{CO}$ do the steps before need? The same sum with $\ce{Fe3O4}$, −
 | $\ce{Fe3O4}$ to $\ce{Fe_{0.947}O}$ | 38 % |
 | $\ce{Fe_{0.947}O}$ to iron | 59 % |
 
-So the first oxygen goes easily, and the last one is hard. A blast furnace makes use of this. The ore sinks from the top and the gas rises from the bottom. The rich gas meets the wüstite first. When it leaves with 59 % of $\ce{CO}$ it is useless for the last step and still rich enough for the two steps before it, higher up in the furnace.
+So the first oxygen goes easily, and the last one is hard. A blast furnace makes use of this. The ore sinks from the top and the gas rises from the bottom. The rich gas meets the wüstite first. When it leaves with 59 % of $\ce{CO}$ it is useless for the last step and still rich enough for the two steps before it, higher up in the furnace. The rising curve of what wüstite needs is in @fig:cou-gas-in-a-furnace.
 
 ::: figure fig:cou-gas-in-a-furnace {fig=p3-14-gas-in-a-furnace width=1}
 The share of $\ce{CO}$ in a gas of $\ce{CO}$ and $\ce{CO2}$, 1 bar together. The nearly flat curve is what wüstite needs. The steep curve is what hot coal supplies. Both curves meet at 964 K.
 :::
 
-@fig:cou-gas-in-a-furnace also has the other side. Hot coal turns $\ce{CO2}$ back into $\ce{CO}$, and this makes the gas rich again:
+The figure also has the other side. Hot coal turns $\ce{CO2}$ back into $\ce{CO}$, and this makes the gas rich again:
 
 $$ \ce{C(s) + CO2(g) <=> 2CO(g)}. $$
 
@@ -107,7 +109,7 @@ In an open pot the two gases together have 1 bar, half for each. Then $K = 0.5 \
 Zinc and carbon near their crossing. After the kink the line of zinc is steep, and the lines cross at a wide angle. The dashed lines are for gases with 0.5 bar each.
 :::
 
-Now think of the way out. The vapour comes to a cooler place together with the $\ce{CO}$, and there the balance lies on the other side. Left of the crossing zinc has the lower line, and it takes the oxygen away from the carbon again. In place of metal you find white oxide and soot. Whoever wants the metal has to cool the vapour faster than it can react. So the map says which way a reaction can go, and in a cooler pipe the same map says the opposite.
+Now think of the way out. The vapour comes to a cooler place together with the $\ce{CO}$, and there the balance lies on the other side. Left of the crossing zinc has the lower line, and it takes the oxygen away from the carbon again. In place of metal you find white oxide and soot. A zinc works has to cool the vapour faster than it can react. So the map says which way a reaction can go, and in a cooler pipe the same map says the opposite.
 
 ## The map is not a clock {#sec:cou-not-a-clock}
 

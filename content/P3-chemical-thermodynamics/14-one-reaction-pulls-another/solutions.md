@@ -41,7 +41,7 @@ title: Solutions
 :::
 
 ::: solution exr:cou-tin-copper
-(a) The line of tin is the lower one. For 1 mol of $\ce{O2}$, two $\ce{Cu2O}$ give their oxygen to one tin. (b) $\Delta G^\circ = -367.3 + 191.0 = \qty{-176.3}{kJ/mol}$, and $K = e^{176.3/8.314} = 1.6 \times 10^9$. (c) All numbers in the equation are halved, $\ce{1/2Sn + Cu2O -> 1/2SnO2 + 2Cu}$. So $\Delta G^\circ$ is half as large and $K$ is the square root. The mixture knows nothing of this choice. It comes to rest at the same place.
+(a) The line of tin is the lower one. For 1 mol of $\ce{O2}$, two $\ce{Cu2O}$ give their oxygen to one tin. (b) $\Delta G^\circ = -367.3 + 191.0 = \qty{-176.3}{kJ/mol}$, and $K = e^{176.3/(RT)} = 1.6 \times 10^9$. (c) All numbers in the equation are halved, $\ce{1/2Sn + Cu2O -> 1/2SnO2 + 2Cu}$. So $\Delta G^\circ$ is half as large and $K$ is the square root. The mixture knows nothing of this choice. It comes to rest at the same place.
 :::
 
 ::: answer exr:cou-coupled-or-not
@@ -113,7 +113,7 @@ title: Solutions
 :::
 
 ::: solution exr:cou-hydrogen-share
-(a) $\ce{FeO + H2 -> Fe + H2O}$ has $\Delta G^\circ = -192.6 + 205.9 = \qty{+13.3}{kJ/mol}$. So $K = e^{-13.3/8.314} = 0.20$, and the share of hydrogen is $1/1.20 = 0.83$. (b) The real solid needs 68 %. The two solids differ by 6.9 kJ/mol at 1000 K, and this is a factor of 2.3 in $K$. A formula that looks simpler on paper is a different substance.
+(a) $\ce{FeO + H2 -> Fe + H2O}$ has $\Delta G^\circ = -192.6 + 205.9 = \qty{+13.3}{kJ/mol}$. So $K = e^{-13.3/(RT)} = 0.20$, and the share of hydrogen is $1/1.20 = 0.83$. (b) The real solid needs 68 %. The two solids differ by 6.9 kJ/mol at 1000 K, and this is a factor of 2.3 in $K$. A formula that looks simpler on paper is a different substance.
 :::
 
 ::: hint exr:cou-one-flask
@@ -125,7 +125,7 @@ Write (a) as $p_{\ce{O2}} = K_1$ and $p_{\ce{CO}}^2/p_{\ce{O2}} = K_2$, all pres
 :::
 
 ::: solution exr:cou-one-flask
-(a) $p_{\ce{O2}} = K_1$ and $p_{\ce{CO}}^2/p_{\ce{O2}} = K_2$. (b) The gas has one pressure of $\ce{O2}$, so we may put the first into the second: $p_{\ce{CO}}^2 = K_1K_2$. The reaction $\ce{SnO2 + 2C -> Sn + 2CO}$ has the constant $K_3 = p_{\ce{CO}}^2$, because all the rest are pure solids and a pure liquid. So $K_3 = K_1K_2$. (c) $\sqrt{6.5 \times 10^{-20} \times 7.6 \times 10^{20}} = \sqrt{50} = 7.0$ bar. (d) At 1 bar $Q_\mathrm{r} = 1$ is below 50, and the reaction never reaches its balance. The words "one pressure of $\ce{O2}$" are the condition. With two flasks there are two pressures, and nothing can be put into the other equation.
+(a) $p_{\ce{O2}} = K_1$ and $p_{\ce{CO}}^2/p_{\ce{O2}} = K_2$. (b) The gas has one pressure of $\ce{O2}$, so we may put the first into the second: $p_{\ce{CO}}^2 = K_1K_2$. The reaction $\ce{SnO2 + 2C -> Sn + 2CO}$ has the constant $K_3 = p_{\ce{CO}}^2$, because all the rest are pure solids and a pure liquid. So $K_3 = K_1K_2$. (c) $\sqrt{6.5 \times 10^{-20} \times 7.6 \times 10^{20}} = \sqrt{50} = 7.1$ bar. (d) At 1 bar $Q_\mathrm{r} = 1$ is below 50, and the reaction never reaches its balance. The words "one pressure of $\ce{O2}$" are the condition. With two flasks there are two pressures, and nothing can be put into the other equation.
 :::
 
 ::: hint exr:cou-two-paths
@@ -150,6 +150,10 @@ At the limit the sum of both steps has $\Delta G = 0$.
 
 ::: solution exr:cou-sodium-sugar
 (a) One mole of $\ce{Na+}$ pays 13.7 kJ (@eq:cou-sodium). $RT\ln r = 13.7$ gives $r = e^{13.74/2.579} = 206$. (b) Twice the payment squares the ratio, $4.2 \times 10^4$. That is why a cell that must collect the last sugar uses such a gate. (c) Only the strengths are left: $r = 150/10 = 15$. You need no logarithm for that. One sodium goes down a step of 15 and one sugar goes up a step of 15. (d) With each sugar a sodium stays inside. In the end the difference would be gone and the payment with it. A pump that uses ATP carries the sodium out.
+:::
+
+::: hint exr:cou-judge-machine
+What is the shared substance, and how could it get through the plate?
 :::
 
 ::: answer exr:cou-judge-machine

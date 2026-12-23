@@ -71,7 +71,7 @@ Prove $K_3 = K_1K_2$ without any $\Delta G$, with the gas in one flask. Take tin
 :::
 
 ::: exercise exr:cou-two-paths {level=3 kind=computation}
-**Two paths.** Find the temperature at which carbon and wüstite are in balance with $\ce{CO}$ at 1 bar, in two ways. (a) From the two lines of the map. (b) From one table at 298 K: write $\ce{2Fe_{0.947}O + 2C -> 1.894Fe + 2CO}$, compute $\Delta H^\circ$ and $\Delta S^\circ$, and set $K = 1$. The enthalpies of formation are −266.3 kJ/mol for wüstite and −110.5 for $\ce{CO}$, and the entropies are 56.60, 5.74, 27.09 and 197.27 J/(mol K) for wüstite, carbon, iron and $\ce{CO}$. (c) By how much do the two differ? Which one do you trust more, and what did the other one leave out?
+**Two paths.** Find the temperature at which carbon and wüstite are in balance with $\ce{CO}$ at 1 bar, in two ways. (a) From the two lines of the map. (b) From one table at 298 K: write $\ce{2Fe_{0.947}O + 2C -> 1.894Fe + 2CO}$, compute $\Delta H^\circ$ and $\Delta S^\circ$, and set $K = 1$. The enthalpies of formation are −266.3 kJ/mol for wüstite and −110.5 for $\ce{CO}$. The entropies in J/(mol K) are 56.60 for wüstite, 5.74 for carbon, 27.09 for iron and 197.27 for $\ce{CO}$. (c) By how much do the two differ? Which one do you trust more, and what did the other one leave out?
 :::
 
 ::: exercise exr:cou-sodium-sugar {level=3 kind=computation}

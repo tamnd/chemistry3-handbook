@@ -40,7 +40,7 @@ You can see all four at work in one line on the map of oxides (@fig:cou-four-law
 One line of the map, the line of zinc from 298 to 1000 K, and what each of the four laws gives to it.
 :::
 
-At constant temperature and pressure, with no work but the work of the volume, the second law takes the form that we used on every page here: the Gibbs energy of what is inside the border never rises. For one mixture this makes *one* sign, the sign of the sum of all that can happen together. That is why one reaction can pull another, and also why it cannot do it from outside.
+We held the temperature and the pressure constant, and the only work was the work of the volume. Then the second law says that the Gibbs energy of what is inside the border never rises. We used it in this form on every page here. For one mixture this makes *one* sign, the sign of the sum of all that can happen together. That is why one reaction can pull another, and also why it cannot do it from outside.
 
 ## What the laws do not say {#sec:cou-not-said}
 
@@ -68,6 +68,6 @@ The four laws know no molecules. They would be the same if matter had no atoms, 
 
 ::: check chk:four-laws
 1. A large battery charges the small battery of a phone through a cable. In each of them runs a reaction, and the one in the phone goes uphill. What do the two reactions share? What happens when you cut the cable?
-2. Which of the four laws do you break with each of these: a cup that heats itself and cools the room; a lamp that shines for ever with no supply; a crystal whose table says $S = \qty{-3}{J/(mol.K)}$ at 10 K?
+2. Which of the four laws does each of these break? A cup heats itself and cools the room. A lamp shines for ever with no supply. A crystal has $S = \qty{-3}{J/(mol.K)}$ at 10 K in its table.
 3. Two reactions in one solution have no substance in common. One has $\Delta G^\circ = \qty{-200}{kJ/mol}$ and the other one $+5$. Does the first one move the balance of the second?
 :::
