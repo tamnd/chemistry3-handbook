@@ -1,0 +1,1 @@
+- Added: F5 Chapter 5, "Fitting", in Vietnamese, with its 42 figures and the words of fitting in the glossary.
