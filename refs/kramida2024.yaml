@@ -18,5 +18,7 @@ uses:
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
   I1/13: "One to five ionization energies of 17 elements, from aluminium to bismuth."
   Q1/03: "The level 5370.10 1/cm of the ion Kr II, which is the distance between its two lowest levels. Read on 2026-12-23."
+  Q1/05: "The first four Balmer lines of hydrogen and of deuterium in vacuum, with their uncertainties, in data/Q1/hydrogen-lines, and the ionization energy of hydrogen, 13.5984 eV. Read on 2026-12-23."
   Q1/06: "The first ionization energies from hydrogen to argon, all of helium, lithium, beryllium and magnesium, and the levels 1s2s of helium, in data/Q1/ionization-energies. Read on 2026-12-23."
   Q1/11: "The ionization energies of hydrogen, lithium and fluorine."
+  Q1/13: "The total energies of the atoms from hydrogen to neon as sums of all their ionization energies, and nine first ionization energies, in data/Q1/atoms-hf. Read on 2026-12-23."

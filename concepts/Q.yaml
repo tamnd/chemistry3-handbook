@@ -41,7 +41,7 @@
   term:
     en: Hartree-Fock method
     vi: phương pháp Hartree-Fock
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [pauli-principle, variational-principle]
 
 # New with the plan of Q1 (docs/plan/volumes/Q1.md, section 4.3)
@@ -151,7 +151,7 @@
   term:
     en: Bohr radius
     vi: bán kính Bohr
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/03-a-problem-on-a-line
   prerequisites: [orbital]
 - id: spherical-harmonic
   term:
@@ -159,7 +159,7 @@
     vi: hàm cầu điều hoà
   forms:
     en: [spherical harmonics]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/02-shapes-of-the-angle
   prerequisites: [angular-momentum]
 - id: radial-distribution
   term:
@@ -167,7 +167,7 @@
     vi: phân bố theo bán kính
   forms:
     en: [radial distributions]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [electron-density]
 - id: atomic-units
   term:
@@ -175,7 +175,7 @@
     vi: đơn vị nguyên tử
   forms:
     en: [atomic unit]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/05-how-large-is-it
   prerequisites: [bohr-radius]
 - id: reduced-mass
   term:
@@ -183,7 +183,7 @@
     vi: khối lượng rút gọn
   forms:
     en: [reduced masses]
-  home: Q1/05-the-hydrogen-atom
+  home: Q1/05-the-hydrogen-atom/06-the-test-with-light
 - id: antisymmetry
   term:
     en: antisymmetry
@@ -296,7 +296,7 @@
   term:
     en: self-consistent field
     vi: trường tự hợp
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/01-orbitals-that-need-themselves
   prerequisites: [hartree-fock-method]
 - id: basis-set
   term:
@@ -304,7 +304,7 @@
     vi: bộ hàm cơ sở
   forms:
     en: [basis sets]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/04-a-card-of-numbers
   prerequisites: [linear-variation]
 - id: density-matrix
   term:
@@ -312,13 +312,13 @@
     vi: ma trận mật độ
   forms:
     en: [density matrices]
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [self-consistent-field]
 - id: koopmans-theorem
   term:
     en: Koopmans' theorem
     vi: định lí Koopmans
-  home: Q1/13-the-hartree-fock-method
+  home: Q1/13-the-hartree-fock-method/02-the-energy-of-a-determinant
   prerequisites: [hartree-fock-method, ionization-energy]
 - id: correlation-energy
   term:
