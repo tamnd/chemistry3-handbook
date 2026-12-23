@@ -1,0 +1,14 @@
+key: viana2003
+type: article
+authors: [Flavia Viana, Raimundo Pardo, Rodolfo Yánez, José L. Trallero, Daniel D. Joseph]
+title: Universal correlation for the rise velocity of long gas bubbles in round pipes
+journal: Journal of Fluid Mechanics
+volume: 494
+year: 2003
+pages: 379-398
+doi: 10.1017/S0022112003006165
+url: https://dept.aem.umn.edu/~joseph/PL-correlations/docs-ln/rise_velocity_gas_bubble.pdf
+open: true
+note: The rule of Wallis (1969) for the speed of a long gas bubble in an upright tube, equations 11 to 14, with the viscosity and the surface tension of the liquid. Read on the page of the last author at the University of Minnesota.
+uses:
+  I1/10: "How fast the gas climbs through stiff sulfur in a closed tube, for the drawn tubes."
