@@ -8,7 +8,7 @@ title: Notes
 In the spring of 1898 Max Bodenstein needed bulbs with hydrogen iodide that had fallen apart completely. He first thought of sunlight, which splits it. But the weather was so bad that this took too long, and he had to find another way [@bodenstein1899, page 306]. For the balance some of his bulbs stayed in the bath for 163 days.
 :::
 
-His baths were vapours: mercury, sulfur under several pressures, a sulfide of phosphorus. A boiling liquid keeps its temperature by itself, as long as the pressure stays. The price is that you cannot choose any temperature you like. You get those at which a liquid boils, and with another pressure you get some more.
+His baths were vapours: mercury, sulfur under several pressures, a sulfide of phosphorus. Such vapours are poisonous or catch fire, and they belong in no kitchen and no school. A boiling liquid keeps its temperature by itself, as long as the pressure stays. The price is that you cannot choose any temperature you like. You get those at which a liquid boils, and with another pressure you get some more.
 
 The two stories for this reaction are nearly as old as the numbers. The abstract of a paper of 1994 says that both ways, the one with $\ce{I2}$ and the one with two atoms, were proposed by Bodenstein himself about a hundred years before [@anderson1994]. We have not found the page where he does so, and we read only a part of his papers. It would be a good thing to look for.
 

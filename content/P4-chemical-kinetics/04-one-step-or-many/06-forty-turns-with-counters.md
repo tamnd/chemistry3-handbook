@@ -14,7 +14,7 @@ This takes about 40 minutes. You need paper, a pencil and a coin. You also need 
 
 ::: safety
 
-- **Small parts:** a child under three years can choke on a coin or a counter. Play where no small child can reach the table, and count the pieces when you put them away.
+- **Small parts:** a small child can choke on a coin or a counter. No child under six years is in the room while you play. Count the pieces and put them away afterwards. When somebody chokes or has swallowed a coin, call the emergency number.
 - **Afterwards:** the paper goes into the waste paper.
 
 :::
