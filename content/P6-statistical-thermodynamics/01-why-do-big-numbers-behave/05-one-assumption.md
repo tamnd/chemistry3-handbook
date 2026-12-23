@@ -10,7 +10,7 @@ Nobody can prove it. It is the one assumption of this volume, and everything aft
 A sample is closed: no energy and no molecule goes in or out, and its volume is fixed. Nobody has touched it for long enough. Then each of its ways has the same chance.
 :::
 
-P2 used this sentence as a model (@mod:why-equal-arrangements). Here we read it slowly, because each half of it can be misunderstood.
+P2 used this sentence as a model (@mod:why-equal-arrangements). Here we read it slowly, because each half of it can be misunderstood. @fig:thr-one-assumption puts what it says beside what it does not say.
 
 ::: figure fig:thr-one-assumption {fig=p6-01-one-assumption width=1}
 The assumption on a card. Left: what it says. Right: what it does not say.

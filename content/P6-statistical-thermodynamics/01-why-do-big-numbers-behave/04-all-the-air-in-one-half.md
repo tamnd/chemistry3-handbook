@@ -22,7 +22,7 @@ Follow the line in @fig:thr-waiting-time. With 30 atoms you wait a tenth of a se
 
 Now turn the question round. A gas stands in one part of a vessel, and you take the wall away. How many more ways does it have?
 
-Cut the room into small cells of one size, so small that there are far more cells than atoms. An atom can be in any cell. If the volume grows from $V_1$ to $V_2$, the number of cells grows by $V_2/V_1$. This is the factor for *one* atom. For $N$ atoms that do not know of each other the factors multiply.
+Cut the room into small cells of one size, so small that there are far more cells than atoms. An atom can be in any cell. If the volume grows from $V_1$ to $V_2$, the number of cells grows by $V_2/V_1$. This is the factor for *one* atom. For $N$ atoms that do not know of each other the factors multiply. @fig:thr-expansion-by-count writes out all ways for one, two and three atoms.
 
 ::: figure fig:thr-expansion-by-count {fig=p6-01-expansion-by-count width=1}
 One, two and three atoms get twice the room. Each atom has two places for each one that it had before, so the ways grow by 2, 4 and 8.
