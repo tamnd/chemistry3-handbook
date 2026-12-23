@@ -4,6 +4,7 @@ description: >-
   Carbon dioxide is a gas that you breathe out. Quartz is a stone that you can build with. Their formulas, CO₂ and SiO₂, look like twins. This volume shows what the formula hides: what holds atoms together, why salt breaks and copper bends, why water is bent, and why ice floats. You draw molecules, turn them in space, count neighbours in a crystal, and learn to say from a drawing how a thing melts, dissolves or conducts. At the end you put ten formulas in the order of their boiling points, with a reason for each step. For readers of 14 to 16, at school or at home, with home labs and many pictures.
 slug: bonding-and-structure
 level: high
+status: draft                    # every chapter has its folder now, but not every chapter is complete; remove this line for the release
 grades: [10]
 budget: 441
 prerequisites: [S13]
@@ -22,6 +23,6 @@ chapters:
   - 07-flat-rings
   - 08-a-sea-of-electrons
   - 09-weak-forces-big-results
-  - 10-the-hydrogen-bond
+  - 10-hydrogen-bonds
   - 11-giants
   - 12-from-structure-to-property

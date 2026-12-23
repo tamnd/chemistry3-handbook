@@ -1,0 +1,58 @@
+# I1, chapter 8. Seven ways to join tetrahedra of SiO4 at their corners, seen from above. A ring, a chain, a double chain and a sheet are
+# drawn as a piece, and the numbers are those of the pattern without an end. In the frame every tetrahedron is drawn on one of its
+# edges, so it shows four corners. The rule is eq:sil-corners. The still picture is figs/I1/i1-08-corners-that-meet.py, silicate-counter.
+inputs:
+  - key: pattern
+    label: {en: "Pattern, from few shared corners to many", vi: "Kiểu ghép, từ ít tới nhiều đỉnh chung"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+readout:
+  - key: s
+    label: {en: "Shared corners for each tetrahedron", vi: "Số đỉnh chung của mỗi tứ diện"}
+    digits: 1
+  - key: ratio
+    label: {en: "Oxygen for each silicon", vi: "Số oxi cho mỗi silic"}
+    digits: 2
+  - key: charge
+    label: {en: "Charge for each silicon", vi: "Điện tích cho mỗi silic"}
+    digits: 1
+say:
+  island:
+    en: "An island. All four corners are free. Forsterite is built from it."
+    vi: "Một đảo. Cả bốn đỉnh đều tự do. Forsterit được xây từ kiểu này."
+  pair:
+    en: "A pair. One oxygen belongs to both, so there are seven for two silicons. Thortveitite has it."
+    vi: "Một cặp. Một oxi thuộc về cả hai, nên có bảy oxi cho hai silic. Thortveitit có kiểu này."
+  ring:
+    en: "A ring of six. Each tetrahedron shares two corners. Emerald has it."
+    vi: "Một vòng sáu. Mỗi tứ diện có hai đỉnh chung. Ngọc lục bảo có kiểu này."
+  chain:
+    en: "A chain. Two shared corners again, so the ratio is the one of the ring. The formula cannot tell the two apart."
+    vi: "Một mạch. Lại hai đỉnh chung, nên tỉ lệ giống như ở vòng. Công thức không phân biệt được hai kiểu này."
+  double:
+    en: "A double chain. Half of the tetrahedra share two corners and half share three. Tremolite has it."
+    vi: "Một mạch đôi. Một nửa số tứ diện có hai đỉnh chung, một nửa có ba. Tremolit có kiểu này."
+  sheet:
+    en: "A sheet. Three corners are shared, and only the one that points at you is free. Talc and mica have it."
+    vi: "Một lớp. Ba đỉnh là chung, chỉ còn đỉnh hướng về phía bạn tự do. Talc và mica có kiểu này."
+  frame:
+    en: "A frame. No free corner and no charge are left. This is quartz."
+    vi: "Một khung. Không còn đỉnh tự do và không còn điện tích. Đây là thạch anh."
+# By hand: 4 - 2.5/2 = 2.75, which is eleven oxygens for four silicons.
+checks:
+  - in: {pattern: 0}
+    out: {s: 0, ratio: 4.0, charge: -4, say: island}
+  - in: {pattern: 1}
+    out: {s: 1, ratio: 3.5, charge: -3, say: pair}
+  - in: {pattern: 2}
+    out: {s: 2, ratio: 3.0, charge: -2, say: ring}
+  - in: {pattern: 3}
+    out: {s: 2, ratio: 3.0, charge: -2, say: chain}
+  - in: {pattern: 4}
+    out: {s: 2.5, ratio: 2.75, charge: -1.5, say: double}
+  - in: {pattern: 5}
+    out: {s: 3, ratio: 2.5, charge: -1, say: sheet}
+  - in: {pattern: 6}
+    out: {s: 4, ratio: 2.0, charge: 0, say: frame}

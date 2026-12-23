@@ -1,0 +1,57 @@
+# P4, chapter 8. The computed surface of three hydrogen atoms in a row as a model that the reader turns. The data are in data/P4/three-hydrogens. The energy is
+# cut off at 110 kJ/mol. The still picture is figs/P4/p4-08-roll-over-the-pass.py.
+uses: space
+inputs:
+  - key: s
+    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên đường đi (pm tính từ đèo)"}
+    min: -100
+    max: 100
+    step: 5
+    start: -60
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 10
+    max: 90
+    step: 2
+    start: 26
+readout:
+  - key: a
+    label: {en: "Distance a", vi: "Khoảng cách a"}
+    unit: "pm"
+    digits: 0
+  - key: b
+    label: {en: "Distance b", vi: "Khoảng cách b"}
+    unit: "pm"
+    digits: 0
+  - key: e
+    label: {en: "Energy", vi: "Năng lượng"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  start:
+    en: "In the first valley: a pair, and a single atom far away. Move the point toward the pass."
+    vi: "Trong thung lũng thứ nhất: một cặp, và một nguyên tử ở xa. Hãy đưa điểm về phía đèo."
+  slope:
+    en: "On the slope, at {e} kJ/mol. Turn the model and look across the way: the ground rises on both sides."
+    vi: "Trên sườn dốc, ở {e} kJ/mol. Hãy xoay mô hình và nhìn ngang đường đi: mặt đất dốc lên ở cả hai bên."
+  pass:
+    en: "On the pass: {e} kJ/mol. Along the way this is a top. Across the way it is a bottom."
+    vi: "Trên đèo: {e} kJ/mol. Dọc theo đường đi, đây là đỉnh. Ngang đường đi, đây là đáy."
+  end:
+    en: "In the second valley: a new pair, and the old partner flies away."
+    vi: "Trong thung lũng thứ hai: một cặp mới, và bạn cũ bay đi."
+checks:
+  - in: {s: -100, turn: 0, tilt: 26}
+    out: {a: 189, b: 74.5, e: 6, say: start}
+  - in: {s: -60, turn: 40, tilt: 30}
+    out: {a: 149, b: 75.7, e: 17.77, say: slope}
+  - in: {s: 0, turn: -90, tilt: 20}
+    out: {a: 93, b: 93, e: 41.58, say: pass}
+  - in: {s: 70, turn: 0, tilt: 90}
+    out: {a: 75.2, b: 159, e: 13.9, say: end}

@@ -166,7 +166,7 @@ $\ce{NO2+}$: 180°, a number. $\ce{NO2-}$: below 120°, only a side.
 ::: solution exr:sha-two-waters
 1. $1.85/4.803 = 0.385$.
 2. Each middle is 50 pm from its two charges. So the nearest charges, one minus and one plus, are 210 pm apart. The farthest, also unlike, are 410 pm apart, and the two like pairs are 310 pm apart. Each product of charges is $0.3852^2 = 0.1484$. In all
-$$ E = 0.1484 \times 1389 \times 100 \times \left(\frac{2}{310} - \frac{1}{210} - \frac{1}{410}\right) = -15.4\ \mathrm{kJ/mol}. $$
+$$ E = \qty{0.1484}{} \times 1389 \times 100 \times \left(\frac{2}{310} - \frac{1}{210} - \frac{1}{410}\right) = -\qty{15.4}{}\ \mathrm{kJ/mol}. $$
 That is $6.2\,RT$. The knocks of a warm room do not easily pull such a pair apart.
 3. The distances are 1000, 900 and 1100 pm, and the energy is −0.416 kJ/mol, or $0.17\,RT$. For 3.2 times the distance it falls to 1/37. Two whole charges would lose only a factor of 3.2. A far molecule sees the plus and the minus at almost the same place, and they cancel almost.
 4. Water has a bend and three places with charge, and its charge is a cloud. At 310 pm the clouds of the two molecules touch, and two points know nothing of that. Take the sign and the size of the number, and not its second digit.
@@ -219,7 +219,7 @@ For (a) sort the 21 pairs: one pair along the axis, ten between the axis and the
 
 ::: solution exr:sha-seven
 1. The two points on the axis are 2 apart. Each of them is $\sqrt2$ from each of the five on the ring. On the ring the distances are $2\sin36° = 1.1756$ and $2\sin72° = 1.9021$. The score is
-$$ \frac12 + \frac{10}{\sqrt2} + \frac{5}{1.1756} + \frac{5}{1.9021} = 14.453. $$
+$$ \frac12 + \frac{10}{\sqrt2} + \frac{5}{\qty{1.1756}{}} + \frac{5}{\qty{1.9021}{}} = \qty{14.453}{}. $$
 2. The cube has 12 edges of 1.1547, 12 diagonals of a face with 1.6330, and 4 pairs across with 2. One corner takes 3, 3 and 1 of them away. There are 21 left: $9/1.1547 + 9/1.6330 + 3/2 = 14.806$. So (a) is better.
 3. The place of the atoms in the collection is that of (a). Predict 72° between neighbours on the ring, 90° between the ring and the axis, and 180° along the axis. An atom on the ring has two neighbours at 72°, and an atom on the axis has none nearer than 90°. So the ring is crowded, and its bonds should be longer. The collection lists no lengths for this molecule, so we could not check this last forecast. In the five groups of $\ce{PF5}$ the axis was the crowded place. Do not learn "the axis has the long bonds" as a rule. Count the neighbours.
 :::

@@ -47,7 +47,7 @@ Trái: không có điện áp, và tia đi thẳng. Giữa và phải: tia lệc
 Hãy nhìn @fig:ray-plate-pulls và tự dùng quy tắc. Vết sáng đi về phía dương. Điện tích khác dấu hút nhau. Vậy tia mang điện âm. Đó là sự thật đầu tiên về thứ nằm trong tia. Vết sáng dịch đi bao xa thì có trong @fig:ray-steer.
 
 ::: figure fig:ray-steer {fig=s13-01-steer-the-spot width=0.85 interactive=steer-the-spot}
-Vị trí của vết sáng với ba điện áp. Chúng tôi tính nó từ dòng đầu tiên trong bảng của Thomson. Với 225 vôn, cứ đi 110 mm thì tia lệch khỏi đường cũ 8 mm. Trên web bạn đặt điện áp rồi xem vết sáng.
+Vị trí của vết sáng với ba điện áp. Chúng tôi tính nó từ hàng đầu tiên trong bảng của Thomson. Với 225 vôn, cứ đi 110 mm thì tia lệch khỏi đường cũ 8 mm. Trên web bạn đặt điện áp rồi xem vết sáng.
 :::
 
 Nhiều năm trước đó, Heinrich Hertz đã làm phép thử này, và vết sáng không dịch đi. Thomson làm thử, và lúc đầu nó cũng không dịch. Rồi ông tìm ra lí do. Trong ống vẫn còn một ít không khí. Tia làm cho không khí ấy mang điện, điện tích bám lên hai bản và che chúng khỏi tia. Ông hút thêm không khí ra. Thế là vết sáng dịch đi. Một thí nghiệm không cho thấy gì có thể vì hai lí do: không có gì ở đó, hoặc có thứ gì che nó đi.

@@ -29,8 +29,8 @@ If the new acid has the higher number, $K$ is larger than one. A quick test for 
 
 What does $K$ mean in a glass? Suppose that you start with equal amounts of the acid and of the base, that a part $x$ of the protons goes over, and that the liquid takes no part. Then $K = x^2/(1 - x)^2$, and @fig:whe-which-way shows $x$ for each difference.
 
-::: figure fig:whe-which-way {fig=o1-03-proton-goes-which-way width=1}
-How many of the protons go over, when an acid and a base start in equal amounts. Below the axis is the difference of the two numbers, new acid minus old acid. The points are the reactions of this section and ammonia with ethanoic acid.
+::: figure fig:whe-which-way {fig=o1-03-proton-goes-which-way width=1 interactive=proton-goes-which-way}
+How many of the protons go over, when an acid and a base start in equal amounts. Below the axis is the difference of the two numbers, new acid minus old acid. The points are the reactions of this section and ammonia with ethanoic acid. In the web edition you can choose the acid and the base.
 :::
 
 The curve is steep. With a difference of 0 half of the protons go over. With 2 units it is 91 percent, with 4 units 99 percent. So a chemist who picks a base looks for one whose acid stands a few units higher, and then calls the reaction complete.
@@ -77,7 +77,7 @@ Which base takes the proton of ethyne? Each base stands with the value of its ac
 
 ## The liquid sets the limits {#sec:whe-solvent}
 
-Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. Sodium amide burns the skin, and with water it gives off a gas that catches fire [@pubchem2026]. Only trained people work with it, in a laboratory. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$. @fig:whe-solvent shows both ends.
+Why did nobody ask for the amide ion *in water*? Because it would not live there. Water is an acid with the number 14.00. For amide and water the constant is $10^{35 - 14} = 10^{21}$, so each amide ion takes a proton from the nearest water molecule and leaves a hydroxide ion. Sodium amide burns the skin, and with water it gives off a gas that can catch fire [@pubchem2026]. Only trained people work with it, in a laboratory. It is the same at the other end. An acid far stronger than $\ce{H3O+}$, such as hydrogen chloride, gives its proton to water and is gone. What is left is $\ce{H3O+}$. @fig:whe-solvent shows both ends.
 
 ::: figure fig:whe-solvent {fig=o1-03-solvent-sets-the-limit width=1}
 Water sets the limits. No acid that is much stronger than $\ce{H3O+}$ stays whole in water, and no base that is much stronger than $\ce{OH-}$ stays as it is.

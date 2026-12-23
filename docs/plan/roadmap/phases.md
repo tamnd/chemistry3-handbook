@@ -51,16 +51,16 @@ In each table the order is a topological order inside the phase, with more depen
 | 5 | O1 Organic Chemistry I | 760 | 146 | F4, P1 |
 | 6 | F3 Measurement and Statistics for Chemists | 698 | 66 | S23 |
 | 7 | F2 Laboratory Practice and Safety | 576 | 36 | S23 |
-| 8 | E1 Chemistry of Everyday Things | 320 | 0 | S20, S22 |
+| 8 | E1 Chemistry of Everyday Things | 711 | 0 | S20, S22 |
 
-Total: 8 volumes, 4,178 pages.
+Total: 8 volumes, 4,569 pages.
 
 ### Phase 4: year 2
 
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
 | 1 | P3 Chemical Thermodynamics | 460 | 133 | P2, F1 |
-| 2 | P4 Chemical Kinetics | 400 | 118 | P2, F1 |
+| 2 | P4 Chemical Kinetics | 724 | 118 | P2, F1 |
 | 3 | O2 Organic Chemistry II | 500 | 104 | O1, P2 |
 | 4 | I1 Main Group Chemistry | 440 | 82 | P2 |
 | 5 | B1 Biochemistry | 500 | 51 | O1, P2 |
@@ -71,7 +71,7 @@ Total: 8 volumes, 4,178 pages.
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 400 | 2 | S20, S21 |
 
-Total: 11 volumes, 4,820 pages.
+Total: 11 volumes, 5,144 pages.
 
 ### Phase 5: year 3
 
