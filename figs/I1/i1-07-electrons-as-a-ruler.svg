@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="218.91pt" viewBox="0 0 370.62 218.91">
 <!-- figure i1-07-electrons-as-a-ruler from figs/I1/i1-07-a-bond-over-three-atoms.py, function ruler; fig:bor-rings -->
-<metadata id="m3-figure">{"name": "i1-07-electrons-as-a-ruler", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "ruler", "labels": ["fig:bor-rings"], "sha256": "9e851d1effe253dd8bf5db2410f85972ddd62c894ef2e41968833510c5ce3ce8", "kind": "graph", "alt": "Two curves over the distance between two atoms, from 80 to 320 picometres. Upper curve, with bridges: the first hill is wide and flat on top, from 120 to 134 pm. Lower curve, built like ethane: the first hill is narrow and tall at 120 pm. Both have a hill near 178 pm for B to B and lower hills between 240 and 270 pm for B to a far H."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-electrons-as-a-ruler", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "ruler", "labels": ["fig:bor-rings"], "sha256": "d5ec293094475e62f1dd83fbb71602a3689824fdfcc67d5b37ad28cc184ba27b", "kind": "graph", "alt": "Two curves over the distance between two atoms, from 80 to 320 picometres. Upper curve, with bridges: the first hill is wide and flat on top, from 120 to 134 pm. Lower curve, built like ethane: the first hill is narrow and tall at 120 pm. Both have a hill near 178 pm for B to B and lower hills between 240 and 270 pm for B to a far H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -301,21 +301,21 @@
 <use xlink:href="#glyph-0-10" x="149.903" y="118.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="267.784" y="62.819"/>
+<use xlink:href="#glyph-0-21" x="262.29" y="65.906"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="274.544" y="62.819"/>
+<use xlink:href="#glyph-1-6" x="269.05" y="65.906"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="282.817" y="62.819"/>
+<use xlink:href="#glyph-0-24" x="277.324" y="65.906"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-21" x="267.784" y="170.342"/>
+<use xlink:href="#glyph-0-21" x="247.253" y="145.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="274.544" y="170.342"/>
+<use xlink:href="#glyph-1-6" x="254.013" y="145.394"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-24" x="282.817" y="170.342"/>
+<use xlink:href="#glyph-0-24" x="262.287" y="145.394"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure i1-07-two-lengths from figs/I1/i1-07-a-bond-over-three-atoms.py, function lengths; fig:bor-two-lengths -->
-<metadata id="m3-figure">{"name": "i1-07-two-lengths", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "lengths", "labels": ["fig:bor-two-lengths"], "sha256": "9e851d1effe253dd8bf5db2410f85972ddd62c894ef2e41968833510c5ce3ce8", "kind": "structure", "alt": "Diborane with the bridges in the plane of the page: two boron atoms side by side, one hydrogen above the middle and one below. A dimension line gives 177.5 pm from boron to boron. The links to the bridges are 133.9 pm long and those to the four ends 119.6 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-two-lengths", "source": "figs/I1/i1-07-a-bond-over-three-atoms.py", "function": "lengths", "labels": ["fig:bor-two-lengths"], "sha256": "d5ec293094475e62f1dd83fbb71602a3689824fdfcc67d5b37ad28cc184ba27b", "kind": "structure", "alt": "Diborane with the bridges in the plane of the page: two boron atoms side by side, one hydrogen above the middle and one below. A dimension line gives 177.5 pm from boron to boron. The links to the bridges are 133.9 pm long and those to the four ends 119.6 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -105,7 +105,6 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 138.82 -99.61 L 223.71 -99.61 " transform="matrix(0.996, 0, 0, -0.996, -4.499, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(-0.996, 0, 0, 0.996, 135.836, 101.805)"/>
 <path fill="#1f2328" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.82 0 L 1.42 0.87 L 2.23 0 L 1.42 -0.87 Z M 3.82 0 " transform="matrix(0.996, 0, 0, -0.996, 216.409, 101.805)"/>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 275.5 -77.67 L 307.93 -45.38 " transform="matrix(0.996, 0, 0, -0.996, -4.499, 2.547)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="173.209" y="37.846"/>
 </g>
@@ -145,11 +144,11 @@
 <use xlink:href="#glyph-1-5" x="226.318" y="62.64"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="295.761" y="50.579"/>
-<use xlink:href="#glyph-1-0" x="299.915" y="50.579"/>
-<use xlink:href="#glyph-1-5" x="304.07" y="50.579"/>
-<use xlink:href="#glyph-1-2" x="308.224" y="50.579"/>
-<use xlink:href="#glyph-1-6" x="310.19" y="50.579"/>
+<use xlink:href="#glyph-1-0" x="247.693" y="131.52"/>
+<use xlink:href="#glyph-1-0" x="251.848" y="131.52"/>
+<use xlink:href="#glyph-1-5" x="256.002" y="131.52"/>
+<use xlink:href="#glyph-1-2" x="260.157" y="131.52"/>
+<use xlink:href="#glyph-1-6" x="262.123" y="131.52"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="145.489" y="194.113"/>

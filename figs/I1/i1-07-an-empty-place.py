@@ -141,7 +141,7 @@ def faces(c):
     model(c, (7.35, 4.1), k, pair, [(i, j, STICK if j > 3 else MARK, 2.6) for i, j in LINKS], turn=22, tilt=16, show="symbol")
     third = [206 * np.array((math.cos(a), 0, math.sin(a))) for a in (0, 2 * math.pi / 3, 4 * math.pi / 3)]
     one = [((0, 0, 0), "Al", size["Al"])] + [(p, "Cl", size["Cl"]) for p in third]
-    for at, turn, tilt in (((11.55, 5.2), 10, 60), ((12.0, 2.65), 40, 35)):
+    for at, turn, tilt in (((11.55, 5.2), 10, 60), ((11.8, 2.65), 40, 35)):
         model(c, at, k, one, [(0, 1), (0, 2), (0, 3)], turn=turn, tilt=tilt, show="symbol", stick=2.6)
     for x, first, second in ((2.45, "solid", "six neighbours"), (7.35, "gas, 150 °C", "pairs, two bridges"), (11.8, "hot, thin gas", "single molecules")):
         c.text((x, 0.95), first, pos="center", gap=0)

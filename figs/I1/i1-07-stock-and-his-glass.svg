@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure i1-07-stock-and-his-glass from figs/I1/i1-07-two-electrons-short.py, function stock; fig:bor-stock -->
-<metadata id="m3-figure">{"name": "i1-07-stock-and-his-glass", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "stock", "labels": ["fig:bor-stock"], "sha256": "9b088ed2af6ef1d1f43ca18329da6f2690caf1bfd9a5e136417ded593303aaa9", "kind": "apparatus", "alt": "One long glass tube with four round bulbs that hang from it. Between the bulbs the tube dips into three bends filled with a silver liquid, marked mercury. An arrow at the right end says to the pump. A pale gas is in two of the bulbs and a little liquid in one."}</metadata>
+<metadata id="m3-figure">{"name": "i1-07-stock-and-his-glass", "source": "figs/I1/i1-07-two-electrons-short.py", "function": "stock", "labels": ["fig:bor-stock"], "sha256": "1297a5b225d250dd0dc6d8fbd240197a557d819ec02b6ef45df75a84393c6caf", "kind": "apparatus", "alt": "One long glass tube with four round bulbs that hang from it. Between the bulbs the tube dips into three bends filled with a silver liquid, marked mercury. An arrow at the right end says to the pump. A pale gas is in two of the bulbs and a little liquid in one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
