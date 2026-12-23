@@ -105,7 +105,7 @@ A cup of coffee in three views: what you see, a few of its molecules among the w
 How many caffeine molecules is that? A cup of filter coffee has about 90 mg, and one mole of caffeine weighs \qty{194.19}{g}. A mole is a number, as a dozen is, and the number is about $6 \times 10^{23}$.
 
 ::: estimate est:tea-molecules (Caffeine molecules in a cup)
-$$ N = \frac{\qty{0.090}{g}}{\qty{194.19}{g/mol}} \times \const[4]{N_A} = 2.8 \times 10^{20}. $$
+$$ N = \frac{\qty{0.090}{g}}{\qty{194.19}{g/mol}} \times \const[4]{N_A} = \qty{2.8}{} \times 10^{20}. $$
 If all people on Earth shared this cup, about eight thousand million of them, each would get 35 thousand million caffeine molecules.
 :::
 
