@@ -31,7 +31,7 @@ You need two powders, six clear plastic cups, two plastic spoons and a plastic s
 1. Write "hard" on one cup and "soda" on another. Write 5, 10, 15 and 20 on the other four.
 2. **The hard water.** Weigh 2.00 g of Epsom salt into the cup "hard". Add 100 mL of water, ten syringes, and stir until the water is clear.
 3. **Share it.** Give 25 mL of it to each of the four cups. Then add plain water with the syringe: 15 mL into cup 5, 10 mL into cup 10, 5 mL into cup 15, and none into cup 20. So all four will be equally full at the end.
-4. **The builder.** Weigh 2.00 g of washing soda into the cup "soda" with the second spoon. Add 100 mL of water and stir until the water is clear.
+4. **The builder.** Rinse the syringe twice with plain water, so that no hard water gets into the soda. Weigh 2.00 g of washing soda into the cup "soda" with the second spoon. Add 100 mL of water and stir until the water is clear.
 5. **The doses.** Put the cups on the dark paper. Give each cup as many millilitres of the soda solution as its number says. Stir each one five times with the first spoon, and write down what you see.
 6. **Wait one hour,** and do not move the cups. The white solid goes to the bottom, and clear water stands above it.
 7. **The test.** Let five drops of the soda solution fall into the clear water of each cup. Look against the dark paper. A new cloud says that there were still magnesium ions in the water. Write yes or no into the table.

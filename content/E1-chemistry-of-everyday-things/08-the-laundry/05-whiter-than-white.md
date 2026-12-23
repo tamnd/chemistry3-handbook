@@ -40,7 +40,7 @@ Why is the light that comes out not the same as the light that goes in? The elec
 The ladder of energy in a brightener. Up in one large step, a little down as warmth, and then back in one smaller step with blue light. The lengths of the two long arrows are drawn to scale.
 :::
 
-::: figure fig:lau-sum {fig=e1-08-yellow-plus-blue width=1}
+::: figure fig:lau-sum {fig=e1-08-yellow-plus-blue width=1 interactive=blue-from-ultraviolet}
 Light from a yellowed cloth, with and without a brightener. Model curves. At 440 nm the cloth with the brightener sends out more light than a perfect white surface would, because ultraviolet light has become blue.
 :::
 

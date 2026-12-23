@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.08pt" height="183.87pt" viewBox="0 0 369.08 183.87">
 <!-- figure e1-08-label-with-ranges from figs/E1/e1-08-label-with-ranges.py, function label; fig:lau-label -->
-<metadata id="m3-figure">{"name": "e1-08-label-with-ranges", "source": "figs/E1/e1-08-label-with-ranges.py", "function": "label", "labels": ["fig:lau-label"], "sha256": "e522891c57e6ddab66aaabdf65783c1074f62adf9713968c95e2ebcb8243b60d", "kind": "drawing", "alt": "The back of an invented box with its list of ingredients, and beside it six bars on a scale from 0 to 30 percent: zeolites from 15 to 30, anionic surfactants and bleaching agents from 5 to 15, and three others below 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-label-with-ranges", "source": "figs/E1/e1-08-label-with-ranges.py", "function": "label", "labels": ["fig:lau-label"], "sha256": "54970bafe1e5ce8cd814179fab03d249644490045f3e07d1ae5b85f5a1819dd2", "kind": "drawing", "alt": "The back of an invented box with its list of ingredients, and beside it six bars on a scale from 0 to 30 percent: zeolites from 15 to 30, anionic surfactants and bleaching agents from 5 to 15, and three others below 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

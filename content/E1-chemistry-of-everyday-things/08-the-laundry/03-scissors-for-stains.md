@@ -58,7 +58,7 @@ Warm water makes nearly every reaction faster, and an enzyme works faster in it,
 
 So two things run against each other, and the best temperature is not a number that belongs to the enzyme. It depends on how long you wait. @fig:lau-by-warmth shows this with a model that we made up. In the first minute water near 60 °C is ahead. After half an hour it has lost to water near 48 °C, because hardly any enzyme in the hotter water still has its shape.
 
-::: figure fig:lau-by-warmth {fig=e1-08-enzyme-by-warmth width=1}
+::: figure fig:lau-by-warmth {fig=e1-08-enzyme-by-warmth width=1 interactive=warm-and-wait}
 A model of an enzyme, not a measurement. Its speed doubles every 10 °C, and it falls apart faster and faster above 40 °C. Dashed: cuts in the first minute. Full line: cuts in half an hour. Each curve has its own highest point set to 100.
 :::
 

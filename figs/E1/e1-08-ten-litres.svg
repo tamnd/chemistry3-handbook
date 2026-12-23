@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-08-ten-litres from figs/E1/e1-08-ten-litres.py, function ten_litres; fig:lau-hard-water -->
-<metadata id="m3-figure">{"name": "e1-08-ten-litres", "source": "figs/E1/e1-08-ten-litres.py", "function": "ten_litres", "labels": ["fig:lau-hard-water"], "sha256": "ed74c2338c5cc250f509fe82c2163005b88431e574dc6bebf5d086c293c1e767", "kind": "particles", "alt": "Left: soft water with twelve soap ions, all free. Right: hard water with the same twelve. Each of four calcium ions holds two of them, and four soap ions are left."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-ten-litres", "source": "figs/E1/e1-08-ten-litres.py", "function": "ten_litres", "labels": ["fig:lau-hard-water"], "sha256": "7dbffd23727e87d403e79e00b3c2b9ddf14fad19b463cf2c6d1991ff439fdcbf", "kind": "particles", "alt": "Left: soft water with twelve soap ions, all free. Right: hard water with the same twelve. Each of four calcium ions holds two of them, and four soap ions are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-08-dose-by-water from figs/E1/e1-08-dose-by-water.py, function dose; fig:lau-dose -->
-<metadata id="m3-figure">{"name": "e1-08-dose-by-water", "source": "figs/E1/e1-08-dose-by-water.py", "function": "dose", "labels": ["fig:lau-dose"], "sha256": "5727fe8c4a66bdf9fe1b8f532a5042c505092a28ebcea73afcad08c83452d54f", "kind": "graph", "alt": "Three bars of an invented dose table: 55 grams for soft, 75 for medium and 100 for hard water. In each, 40 grams are for the dirt. The rest, 15, 35 and 60 grams, is for the calcium of the water."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-dose-by-water", "source": "figs/E1/e1-08-dose-by-water.py", "function": "dose", "labels": ["fig:lau-dose"], "sha256": "c98f5922fcf6efc60094667bb8e1bf69b30f04e751904037245ee1c4d324a2b7", "kind": "graph", "alt": "Three bars of an invented dose table: 55 grams for soft, 75 for medium and 100 for hard water. In each, 40 grams are for the dirt. The rest, 15, 35 and 60 grams, is for the calcium of the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

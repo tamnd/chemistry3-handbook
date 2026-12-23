@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-08-minus-meets-plus from figs/E1/e1-08-minus-meets-plus.py, function softener; fig:lau-softener -->
-<metadata id="m3-figure">{"name": "e1-08-minus-meets-plus", "source": "figs/E1/e1-08-minus-meets-plus.py", "function": "softener", "labels": ["fig:lau-softener"], "sha256": "d0558ed2880020c7010d7eecd7e8dfd4a63b3d7f7ba00e0451875c0400687f1a", "kind": "particles", "alt": "Left, the main wash: six softener molecules with plus heads and six surfactant molecules with minus heads stand in pairs, head beside head. Right, the last rinse: six softener molecules sit on a cotton fibre, heads down and tails up."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-minus-meets-plus", "source": "figs/E1/e1-08-minus-meets-plus.py", "function": "softener", "labels": ["fig:lau-softener"], "sha256": "fb010ebb4aa26f866aedd8a689296207f4b3fb768fc175bac2121c9c236889d9", "kind": "particles", "alt": "Left, the main wash: six softener molecules with plus heads and six surfactant molecules with minus heads stand in pairs, head beside head. Right, the last rinse: six softener molecules sit on a cotton fibre, heads down and tails up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

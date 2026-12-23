@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure e1-08-dirt-stays-away from figs/E1/e1-08-dirt-stays-away.py, function away; fig:lau-dirt-away -->
-<metadata id="m3-figure">{"name": "e1-08-dirt-stays-away", "source": "figs/E1/e1-08-dirt-stays-away.py", "function": "away", "labels": ["fig:lau-dirt-away"], "sha256": "996f82c938c3b878e73034f815d60814a53a07bcda555624066796628e5138fb", "kind": "particles", "alt": "Three grains of dirt in water, each with a chain wound round it that carries minus charges. The cotton fibre below has a few minus charges of its own. Arrows show that the grains and the cotton push each other away."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-dirt-stays-away", "source": "figs/E1/e1-08-dirt-stays-away.py", "function": "away", "labels": ["fig:lau-dirt-away"], "sha256": "e5e04a3db6d607cc6909c99bf725e063872c7154721204469c3afdb878f845ec", "kind": "particles", "alt": "Three grains of dirt in water, each with a chain wound round it that carries minus charges. The cotton fibre below has a few minus charges of its own. Arrows show that the grains and the cotton push each other away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

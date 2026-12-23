@@ -2,7 +2,7 @@
 title: Fifteen heaps
 ---
 
-Take the box from the shelf and turn it round, but leave the lid on. Somewhere on the back is a small field with words such as "zeolites" and "polycarboxylates". Most people have never read it. It looks like a list for chemists only, and it is shorter than you would think.
+The box can stay closed for all of this, because its story is printed on the outside. Somewhere on the back is a small field with words such as "zeolites" and "polycarboxylates". Most people have never read it. It looks like a list for chemists only, and it is shorter than you would think.
 
 ## Five jobs {#sec:lau-five-jobs}
 

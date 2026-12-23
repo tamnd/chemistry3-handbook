@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.84pt" height="162.07pt" viewBox="0 0 369.84 162.07">
 <!-- figure e1-08-two-ends from figs/E1/e1-08-two-ends.py, function two_ends; fig:lau-two-ends -->
-<metadata id="m3-figure">{"name": "e1-08-two-ends", "source": "figs/E1/e1-08-two-ends.py", "function": "two_ends", "labels": ["fig:lau-two-ends"], "sha256": "c0202bfe705ef59c14f7585627fc8d0ccda3798d8c83bcb91b7b80de26a75fc9", "kind": "particles", "alt": "Left: one soap molecule, a round head with a minus charge and a zigzag tail. Right: a drop of fat in water with 22 soap molecules round it, all tails in the fat and all heads in the water."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-two-ends", "source": "figs/E1/e1-08-two-ends.py", "function": "two_ends", "labels": ["fig:lau-two-ends"], "sha256": "d0948a80fa17685050ee3132bf712e8af78e56b81578a47bcb967142e604d239", "kind": "particles", "alt": "Left: one soap molecule, a round head with a minus charge and a zigzag tail. Right: a drop of fat in water with 22 soap molecules round it, all tails in the fat and all heads in the water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.8pt" height="209.07pt" viewBox="0 0 368.8 209.07">
 <!-- figure e1-08-fifteen-heaps from figs/E1/e1-08-fifteen-heaps.py, function heaps; fig:lau-heaps -->
-<metadata id="m3-figure">{"name": "e1-08-fifteen-heaps", "source": "figs/E1/e1-08-fifteen-heaps.py", "function": "heaps", "labels": ["fig:lau-heaps"], "sha256": "644287c802fddc156e81fe05ebc5295cbe3dce6450a3d1b644b0bdea8d2f8a8c", "kind": "drawing", "alt": "An invented box of washing powder at the left, and fifteen small heaps in three rows beside it, each with its name: soap, two surfactants, washing soda, zeolite, citrate, polycarboxylate, four enzymes, percarbonate, a helper, brightener and perfume."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-fifteen-heaps", "source": "figs/E1/e1-08-fifteen-heaps.py", "function": "heaps", "labels": ["fig:lau-heaps"], "sha256": "4a3989e75e4dc0dfa8874c11672c24947eff55268ad9ccdb0029c0305afc9dfd", "kind": "drawing", "alt": "An invented box of washing powder at the left, and fifteen small heaps in three rows beside it, each with its name: soap, two surfactants, washing soda, zeolite, citrate, polycarboxylate, four enzymes, percarbonate, a helper, brightener and perfume."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

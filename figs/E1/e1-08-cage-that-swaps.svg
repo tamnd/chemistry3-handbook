@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e1-08-cage-that-swaps from figs/E1/e1-08-cage-that-swaps.py, function swap; fig:lau-cage -->
-<metadata id="m3-figure">{"name": "e1-08-cage-that-swaps", "source": "figs/E1/e1-08-cage-that-swaps.py", "function": "swap", "labels": ["fig:lau-cage"], "sha256": "fc2130936025f1bcd9e5c498f0c38c00e907a7e89842c1024cbeba100e21e298", "kind": "crystal", "alt": "Two pictures of one cage of zeolite A, a hollow body of 48 corners. Left: 12 sodium ions in the cage. Right: 6 calcium ions in it. An arrow between them says: 6 calcium ions in, 12 sodium ions out."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-cage-that-swaps", "source": "figs/E1/e1-08-cage-that-swaps.py", "function": "swap", "labels": ["fig:lau-cage"], "sha256": "583bc2a460351c3eef336a312a358474ff96fde8f8f9554c2873b98b877c13e2", "kind": "crystal", "alt": "Two pictures of one cage of zeolite A, a hollow body of 48 corners. Left: 12 sodium ions in the cage. Right: 6 calcium ions in it. An arrow between them says: 6 calcium ions in, 12 sodium ions out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

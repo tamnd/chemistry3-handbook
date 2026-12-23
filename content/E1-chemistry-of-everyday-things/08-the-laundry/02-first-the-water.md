@@ -74,7 +74,7 @@ The 10 L of @ex:lau-soap-lost have 0.0250 mol of calcium ions. How much washing 
 These are the least amounts. A real wash needs more, because no exchange and no grip is complete.
 :::
 
-::: figure fig:lau-three-bars {fig=e1-08-three-ways-to-soften width=1}
+::: figure fig:lau-three-bars {fig=e1-08-three-ways-to-soften width=1 interactive=builder-for-your-water}
 The three answers of @ex:lau-ten-litres as bars, with the 15 g of soap that are lost when no builder is there. All are for 10 L of water with 250 mg/L.
 :::
 

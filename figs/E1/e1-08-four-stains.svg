@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.72pt" height="182.37pt" viewBox="0 0 346.72 182.37">
 <!-- figure e1-08-four-stains from figs/E1/e1-08-four-stains.py, function stains; fig:lau-shirt -->
-<metadata id="m3-figure">{"name": "e1-08-four-stains", "source": "figs/E1/e1-08-four-stains.py", "function": "stains", "labels": ["fig:lau-shirt"], "sha256": "9e1f22d7acb88fa3a4161613113a52cbe355f0160d4ff1791a2a4339dd958791", "kind": "drawing", "alt": "A white shirt with four stains and a line from each to its name: butter is fat, blood is protein, tea is a little of a coloured substance, and sand is stone."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-four-stains", "source": "figs/E1/e1-08-four-stains.py", "function": "stains", "labels": ["fig:lau-shirt"], "sha256": "46338e9cfabd0b04882bf7c5e9395d3670ac14a6e8e53b9be18e06af145262ed", "kind": "drawing", "alt": "A white shirt with four stains and a line from each to its name: butter is fat, blood is protein, tea is a little of a coloured substance, and sand is stone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

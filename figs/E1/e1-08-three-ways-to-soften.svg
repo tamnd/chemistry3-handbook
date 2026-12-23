@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure e1-08-three-ways-to-soften from figs/E1/e1-08-three-ways-to-soften.py, function ways; fig:lau-three-bars -->
-<metadata id="m3-figure">{"name": "e1-08-three-ways-to-soften", "source": "figs/E1/e1-08-three-ways-to-soften.py", "function": "ways", "labels": ["fig:lau-three-bars"], "sha256": "1c27a75da857abab90d673430aa5c64ba0015910184bb193cc882eea935fab89", "kind": "graph", "alt": "Four bars for ten litres of water: 2.65 grams of washing soda, 9.1 grams of zeolite A, 7.35 grams of sodium citrate, and 15 grams of soap that are lost when no builder is there."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-three-ways-to-soften", "source": "figs/E1/e1-08-three-ways-to-soften.py", "function": "ways", "labels": ["fig:lau-three-bars"], "sha256": "094220db012c634cddf8a192cc54fc3b7e585eebf7c546df9be9541faa8c0c9a", "kind": "graph", "alt": "Four bars for ten litres of water: 2.65 grams of washing soda, 9.1 grams of zeolite A, 7.35 grams of sodium citrate, and 15 grams of soap that are lost when no builder is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

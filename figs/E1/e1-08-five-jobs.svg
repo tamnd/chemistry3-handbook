@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure e1-08-five-jobs from figs/E1/e1-08-five-jobs.py, function jobs; fig:lau-jobs -->
-<metadata id="m3-figure">{"name": "e1-08-five-jobs", "source": "figs/E1/e1-08-five-jobs.py", "function": "jobs", "labels": ["fig:lau-jobs"], "sha256": "896fed666fde6f8aa9f275b8fd342fa6e5ccd9ae60a28e0abec8167e6b6f76dd", "kind": "drawing", "alt": "Five columns. 1 loosen fat: soap, anionic and non-ionic surfactant. 2 clear the water: washing soda, zeolite, citrate, polycarboxylate. 3 cut: protease, amylase, lipase, cellulase. 4 take the colour: percarbonate, helper. 5 change the look: brightener, perfume."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-five-jobs", "source": "figs/E1/e1-08-five-jobs.py", "function": "jobs", "labels": ["fig:lau-jobs"], "sha256": "b438a683211fef23a9a84cdc8063d0b1a4a28a4241c0f0242904b1573acfe0c3", "kind": "drawing", "alt": "Five columns. 1 loosen fat: soap, anionic and non-ionic surfactant. 2 clear the water: washing soda, zeolite, citrate, polycarboxylate. 3 cut: protease, amylase, lipase, cellulase. 4 take the colour: percarbonate, helper. 5 change the look: brightener, perfume."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
