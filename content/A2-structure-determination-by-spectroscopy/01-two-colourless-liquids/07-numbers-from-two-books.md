@@ -8,9 +8,6 @@ This lab needs no liquid. Two bottles stand in it only on paper, and all numbers
 
 You know the two names now: propanone and propanal. Here are eight properties of each. With which of them could somebody tell one *labelled* liquid from the other? And which of them would still help if there were no names at all?
 
-<!-- chb:allow H004 the lab is on paper; water is here only a line of a table and nobody uses it -->
-::: lab lab:clu-kitchen-table (Eight numbers for two liquids) {kind=activity materials=none}
-
 | Property | Propanone | Propanal |
 | --- | --- | --- |
 | 1. boiling point | 56.08 °C | 48 °C; 49 °C |
@@ -23,6 +20,10 @@ You know the two names now: propanone and propanal. Here are eight properties of
 | 8. carbon lines in CDCl₃ | 206.55; 30.81 | 203.21; 37.28; 6.04 |
 
 All single values are from PubChem, which collects them from other books [@pubchemacetone2026; @pubchempropanal2026]. Where its entries disagree, you see more than one. The *WebBook* of NIST has the boiling points 329.3 ± 0.3 K, from 117 values, and 322 ± 2 K, from 38 values [@nistpropanone2026; @nistpropanal2026].
+
+::: lab lab:clu-kitchen-table (Eight numbers for two liquids) {kind=activity materials=none}
+
+The table above has all that you need.
 
 1. *Look.* Go through the lines. Which two are nearly the same for both liquids?
 2. *Guess.* Which line would you take, if both liquids had labels and you could use any instrument?
