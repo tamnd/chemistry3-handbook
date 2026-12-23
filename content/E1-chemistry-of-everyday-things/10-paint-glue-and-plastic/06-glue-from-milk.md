@@ -22,7 +22,7 @@ What happens to the balls of casein. Left: in milk they push each other away. Mi
 
 People have used such a glue for a long time. In Europe it held furniture and the backs of books, and in the First World War it held together parts of aeroplanes [@truax1929].
 
-::: lab lab:glu-milk (Thin or thick, now or tomorrow?) {kind=home kit=kitchen,pharmacy adult=true materials="milk 100 mL, vinegar 30 mL 5 %, baking-soda 1 g, coffee-filter 1 piece, warm-water 500 mL, water, coin 20 pieces, paper-bag 1 piece, paper-clips 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:glu-milk (Thin or thick, now or tomorrow?) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="milk 100 mL, vinegar 30 mL 5 %, baking-soda 1 g, coffee-filter 1 piece, warm-water 500 mL, water, thermometer 1 piece, coin 20 pieces, paper-bag 1 piece, paper-clips 2 pieces, safety-glasses 2 pieces"}
 
 The glue takes about half an hour, and the first test comes an hour later. The second test is on the next day. An adult works with you.
 
@@ -35,14 +35,15 @@ All substances here come from the food shop, so there is no pictogram. The dange
 - **Warm water:** an adult lets it run from the tap. It has at most 50 °C, and nothing is heated on a stove or in a microwave oven.
 - **Wear:** safety glasses, one pair for each person at the table, the adult too. They stay on from the vinegar until the foam is gone.
 - **Vinegar:** take vinegar for food with 5 percent acid or less, and nothing sold for cleaning. No cleaning product is on the table.
-- **An open cup.** Baking soda foams with the rest of the vinegar, because carbon dioxide comes out. The cup stays open, and the glue is never kept in a closed vessel.
+- **An open cup.** Baking soda foams with the rest of the vinegar and gives carbon dioxide. The cup stays open, and the glue is never kept in a closed vessel.
+- **The battery:** if the thermometer has a button battery, the lid of the battery stays closed, and after the lab the thermometer goes where no small child can reach it [@poisoncontrolbattery2026].
 - **Falling coins:** the bag hangs a hand's breadth above a folded towel on the floor. Keep your feet and your fingers away from below it. The heavy book lies well inside the table, so that it does not fall with the strip.
 - **For the night:** the strips, the rest of the paste, the coins and the clips stay together in a steady place that no small child and no animal can reach. Lay the note "lab, not for eating" on them.
 - **Scissors:** sit down while you cut, and keep the points away from you.
 - **Throw away:** the thin liquid goes into the sink with plenty of water. The flakes, the glue, the filter and the strips go into the bin and not into the sink. Do it on the day of the second test, because the glue goes bad like old milk. If it smells before that, throw it away unused.
 - **At the end:** wash the cups, the bowl, the spoons, the sieve and the card with dish soap, then the coins and the clips, then your hands. The cups, the spoons, the sieve and the card had curd on them, and they do not go back to the kitchen. Count the 20 coins and the two clips, and put all of them away.
 - **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
-- **If a child has swallowed a coin or a paper clip,** call the emergency number of your country at once. Do not make the child vomit.
+- **If a child has swallowed the battery, a coin or a paper clip,** call the emergency number of your country at once. Do not make the child vomit.
 - **If something else goes wrong,** call the poison centre or the emergency number of your country at once. Write the number here before you start: ______
 
 :::

@@ -68,4 +68,4 @@ Hãy đặt ba biến đổi của chương này cạnh nhau:
 
 Các con số và các khoảng thời gian không liên quan gì đến nhau. Trong một cuộc khảo sát sinh viên các trường đại học ở Hungary, việc lẫn "bao xa" với "bao nhanh" là một trong những lí do thường gặp của các câu trả lời sai [@turanyi2013].
 
-Trong bảng còn giấu một cái bẫy nữa. Mọi giá trị của nó đều có vòng tròn nhỏ. $\Delta G^\circ$ lớn hơn không cũng chưa có nghĩa là không có gì xảy ra. $\ce{N2O4}$ có +4,78 kJ/mol cho việc tách đôi, vậy mà ống vẫn có màu nâu (@sec:why-half-way). Vòng tròn ấy chỉ các chất tinh khiết ở 1 bar, còn trong bình của bạn là một hỗn hợp.
+Trong bảng còn giấu một cái bẫy nữa. Mọi giá trị của nó đều có vòng tròn nhỏ. $\Delta G^\circ$ lớn hơn không cũng chưa có nghĩa là không có gì xảy ra. $\ce{N2O4}$ có +4,78 kJ/mol cho việc tách đôi, vậy mà ống vẫn có màu nâu (@sec:why-half-way). Vòng tròn ấy là của các chất tinh khiết ở 1 bar, còn trong bình của bạn là một hỗn hợp.

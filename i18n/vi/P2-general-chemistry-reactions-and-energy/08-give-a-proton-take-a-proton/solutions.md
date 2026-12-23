@@ -113,7 +113,7 @@ $6{,}4\times10^{20}$ ion, một ion cho khoảng 13 000 phân tử nước. Hàn
 Oxonium là $10^{-2{,}37} = 4{,}3\times10^{-3}$ mol/L. Trong 0,250 L có $1{,}07\times10^{-3}$ mol, tức là $6{,}4\times10^{20}$ ion. Một lít nước có khoảng 55 mol phân tử, nên mỗi ion có $55/0{,}0043$, khoảng 13 000 phân tử nước. Hàng ấy dài $6{,}4\times10^{20} \times 0{,}28\times10^{-9}\ \mathrm{m} = 1{,}8\times10^{11}$ m. Đó là 180 triệu kilômét, xa hơn từ đây đến Mặt Trời. Các ion thì hiếm giữa các phân tử nước, vậy mà số của chúng vẫn nhiều hơn mức bạn hình dung nổi.
 :::
 
-## Hai ý cùng lúc
+## Hai ý cùng một lúc
 
 ::: answer exr:pro-unknown-box
 $\mathrm{p}K_\mathrm{a} = 3{,}28$, và với hai hoặc bốn phân tử đã phân li thì là 3,65 hoặc 3,00. Đó có thể là hydrogen fluoride. Acetic acid thì coi như đã bị loại.

@@ -72,13 +72,13 @@
     vi: chất chuẩn gốc
   forms:
     en: [primary standards]
-  home: A1/03-standards
+  home: A1/03-standards/02-a-solid-that-holds-still
   prerequisites: [standard-solution]
 - id: standardisation
   term:
     en: standardisation
     vi: sự chuẩn hoá
-  home: A1/03-standards
+  home: A1/03-standards/03-one-solution-measures-another
   prerequisites: [primary-standard]
 - id: speciation
   term:
@@ -103,7 +103,7 @@
     vi: chuẩn độ
   forms:
     en: [titrations]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [neutralization, standard-solution]
   first_met: S15
 - id: equivalence-point
@@ -112,7 +112,7 @@
     vi: điểm tương đương
   forms:
     en: [equivalence points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration]
 - id: end-point
   term:
@@ -120,7 +120,7 @@
     vi: điểm cuối
   forms:
     en: [end points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, equivalence-point]
 - id: titration-curve
   term:
@@ -128,7 +128,7 @@
     vi: đường chuẩn độ
   forms:
     en: [titration curves]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, ph]
 - id: ionic-strength
   term:
@@ -188,7 +188,7 @@
   term:
     en: iodometry
     vi: phép chuẩn độ iodine
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/02-iodine-the-middleman
   prerequisites: [titration, oxidation-number]
 - id: formal-potential
   term:
@@ -196,13 +196,13 @@
     vi: thế điều kiện
   forms:
     en: [formal potentials]
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/03-the-curve-in-volts
   prerequisites: [electrode-potential]
 - id: gravimetry
   term:
     en: gravimetry
     vi: phân tích khối lượng
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/01-weigh-what-you-cannot-see
   prerequisites: [precipitate, constant-mass]
 - id: gravimetric-factor
   term:
@@ -210,7 +210,7 @@
     vi: hệ số chuyển
   forms:
     en: [gravimetric factors]
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/01-weigh-what-you-cannot-see
   prerequisites: [gravimetry]
 - id: supersaturation-ratio
   term:
@@ -218,19 +218,19 @@
     vi: tỉ số quá bão hoà
   forms:
     en: [supersaturation ratios]
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/02-few-large-or-many-small
   prerequisites: [supersaturation]
 - id: coprecipitation
   term:
     en: coprecipitation
     vi: sự cộng kết
-  home: A1/09-precipitates-and-gravimetry
+  home: A1/09-precipitates-and-gravimetry/03-stowaways
   prerequisites: [gravimetry]
 - id: beer-lambert-law
   term:
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/01-what-is-it-twice-of
   prerequisites: [amount-concentration]
 - id: transmittance
   term:
@@ -238,13 +238,13 @@
     vi: độ truyền qua
   forms:
     en: [transmittances]
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/01-what-is-it-twice-of
   prerequisites: [absorbance]
 - id: stray-light
   term:
     en: stray light
     vi: ánh sáng lạc
-  home: A1/10-colour-and-concentration
+  home: A1/10-colour-and-concentration/05-when-the-line-bends
   prerequisites: [absorbance]
 - id: calibration-line
   term:
@@ -252,7 +252,7 @@
     vi: đường chuẩn
   forms:
     en: [calibration lines]
-  home: A1/11-calibration
+  home: A1/11-calibration/01-a-ruler-you-make-yourself
   prerequisites: [standard-solution]
 - id: matrix-effect
   term:
@@ -260,7 +260,7 @@
     vi: ảnh hưởng của nền mẫu
   forms:
     en: [matrix effects]
-  home: A1/11-calibration
+  home: A1/11-calibration/04-when-the-soup-dims-the-light
   prerequisites: [calibration-line, matrix-of-a-sample]
 - id: standard-addition
   term:
@@ -268,7 +268,7 @@
     vi: phương pháp thêm chuẩn
   forms:
     en: [standard additions]
-  home: A1/11-calibration
+  home: A1/11-calibration/05-add-and-read-backwards
   prerequisites: [calibration-line, matrix-effect]
 - id: internal-standard
   term:
@@ -276,7 +276,7 @@
     vi: chất nội chuẩn
   forms:
     en: [internal standards]
-  home: A1/11-calibration
+  home: A1/11-calibration/05-add-and-read-backwards
   prerequisites: [calibration-line]
 - id: detection-limit
   term:
@@ -284,7 +284,7 @@
     vi: giới hạn phát hiện
   forms:
     en: [detection limits]
-  home: A1/11-calibration
+  home: A1/11-calibration/06-how-little-is-something
   prerequisites: [calibration-line, blank]
 - id: reference-electrode
   term:
@@ -292,7 +292,7 @@
     vi: điện cực so sánh
   forms:
     en: [reference electrodes]
-  home: A1/12-electrodes-in-use
+  home: A1/12-electrodes-in-use/01-one-that-moves-one-that-stays
   prerequisites: [electrode-potential]
 - id: gran-plot
   term:
@@ -300,7 +300,7 @@
     vi: đồ thị Gran
   forms:
     en: [Gran plots]
-  home: A1/12-electrodes-in-use
+  home: A1/12-electrodes-in-use/04-the-end-you-did-not-see
   prerequisites: [titration-curve]
 - id: control-chart
   term:
@@ -308,7 +308,7 @@
     vi: biểu đồ kiểm soát
   forms:
     en: [control charts]
-  home: A1/14-quality
+  home: A1/14-quality/02-the-sample-that-never-changes
   prerequisites: [standard-deviation, bias]
 - id: quality-control-sample
   term:
@@ -316,11 +316,11 @@
     vi: mẫu kiểm soát chất lượng
   forms:
     en: [quality control samples]
-  home: A1/14-quality
+  home: A1/14-quality/02-the-sample-that-never-changes
   prerequisites: [reference-material]
 - id: method-validation
   term:
     en: method validation
     vi: thẩm định phương pháp
-  home: A1/14-quality
+  home: A1/14-quality/01-fit-for-whom
   prerequisites: [recovery, detection-limit, repeatability]

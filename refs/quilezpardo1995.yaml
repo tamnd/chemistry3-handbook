@@ -1,0 +1,15 @@
+key: quilezpardo1995
+type: article
+authors: [Juan Quílez-Pardo, Joan Josep Solaz-Portolés]
+title: "Students' and teachers' misapplication of Le Chatelier's principle: Implications for the teaching of chemical equilibrium"
+journal: Journal of Research in Science Teaching
+volume: 32
+number: 9
+year: 1995
+pages: 939-957
+doi: 10.1002/tea.3660320906
+url: https://doi.org/10.1002/tea.3660320906
+open: false
+note: "A written test for 170 first-year university students and a problem for 40 chemistry teachers. The rule was used where it does not hold. For this book only the abstract was read."
+uses:
+  P3/13: "Research on the rule of Le Chatelier where it does not hold."

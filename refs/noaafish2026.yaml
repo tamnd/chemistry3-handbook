@@ -1,0 +1,11 @@
+key: noaafish2026
+type: web
+title: "Where do fish go when it freezes outside?"
+publisher: NOAA National Ocean Service
+year: 2026
+url: https://oceanservice.noaa.gov/facts/fish-freeze.html
+accessed: 2026-12-23
+open: true
+note: "The ice on a lake keeps heat in. In cold fresh water the warmer water sinks, and the fish gather near the ground."
+uses: 
+  S14/10: Fish near the ground of a lake that has ice on top.

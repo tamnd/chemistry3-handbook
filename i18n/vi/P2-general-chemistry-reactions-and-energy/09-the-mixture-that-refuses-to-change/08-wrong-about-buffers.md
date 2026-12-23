@@ -40,7 +40,7 @@ Có người thêm nước vào 100 mL dung dịch đệm cho đủ một lít. 
 Vẫn là 4,76. Với một acid, bạn đã quen với điều khác: cũng ngần ấy nước đưa hydrochloric acid từ 1,00 lên 2,00. Trong dung dịch đệm, nước pha loãng cả hai chất như nhau, và tỉ số vẫn như cũ. Nhưng một lít dung dịch mới chỉ có một phần mười lượng của hai chất ấy, nên $\beta$ của nó chỉ bằng một phần mười, và mỗi lít chỉ nhận được một phần mười lượng acid thì đã gãy. pH không cho bạn biết một dung dịch đệm mạnh đến đâu. Bạn phải hỏi các lượng chất (@sec:ratio-sets-ph và @sec:how-much).
 :::
 
-::: misconception mis:buf-weak-needs-less (Acid yếu cần nhiều base như acid mạnh)
+::: misconception mis:buf-weak-needs-less (Acid yếu cần lượng base đúng bằng acid mạnh)
 25 mL hydrochloric acid và 25 mL acetic acid có cùng nồng độ. Bên nào cần nhiều sodium hydroxide hơn cho đến khi hết acid? Hãy quyết định, rồi nhìn @fig:buf-same-protons.
 
 ::: figure fig:buf-same-protons {fig=p2-09-same-protons width=1}

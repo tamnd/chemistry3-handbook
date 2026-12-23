@@ -57,7 +57,7 @@ Mép một tinh thể trong ba thứ nước. Trong nước loãng, số ion r�
 Paneth còn được thêm một thứ không mất công. Sự trao đổi chỉ dừng ở lớp trên cùng của tinh thể, cho nên số dấu biến mất cho biết có bao nhiêu ion nằm ở bề mặt. Từ đó ông có một phương pháp để đo diện tích bề mặt của một chất bột [@hevesy1944]. Con số ấy bạn không thể lấy được bằng thước.
 
 ::: simulation sim:sto-painted-ions (Đo bề mặt bằng nước sơn) {sim=painted-ions}
-Chương trình chơi trò của @fig:sto-tagged-crystal có thêm sự ngẫu nhiên. Mỗi ion rời đi được bốc hú hoạ, có dấu hay không đều được. Cứ năm phút nó ghi số dấu trong nước, bên cạnh giá trị trung bình mà bạn chờ đợi. Dòng cuối đổi các dấu thành số ion ở bề mặt, như Paneth đã làm.
+Chương trình chơi trò của @fig:sto-tagged-crystal có thêm sự ngẫu nhiên. Mỗi ion rời đi được bốc hú hoạ, trúng ion có dấu hay không là do may rủi. Cứ năm phút nó ghi số dấu trong nước, bên cạnh giá trị trung bình tính theo lí thuyết. Dòng cuối đổi các dấu thành số ion ở bề mặt, như Paneth đã làm.
 
 - Khi không thay đổi gì, lớp ngoài có 300 ion, nhưng dòng cuối lại nói 245. Hãy chạy lại với `-seed 2` và vài số khác nữa. Các câu trả lời cách nhau bao xa, và phương pháp này sai hay chỉ chưa chắc chắn?
 - Lấy mọi thứ nhiều gấp mười, với `-water 1000 -layer 3000 -swap 100`. Bây giờ các câu trả lời gần nhau hơn bao nhiêu? Vì sao một chất bột thật, có nhiều ion hơn thế rất nhiều, lại cho một con số chắc chắn?
