@@ -24,7 +24,7 @@ A cup with 90 mg and a half-life of 5 h. Each step of 5 h leaves half of what wa
 
 ::: example ex:tea-night (One cup, three cups)
 **What is left of one cup after seven hours?** Seven hours are $7/5 = 1.4$ half-lives:
-$$ \qty{90}{mg} \times \left(\tfrac{1}{2}\right)^{1.4} = \qty{90}{mg} \times 0.379 = \qty{34}{mg}. $$
+$$ \qty{90}{mg} \times \left(\tfrac{1}{2}\right)^{\qty{1.4}{}} = \qty{90}{mg} \times \qty{0.379}{} = \qty{34}{mg}. $$
 
 **And if there were three cups,** at eight, at twelve and at four? Each one goes its own way, and at eleven you add what is left:
 $$ \qty{11.3}{mg} + \qty{19.6}{mg} + \qty{34.1}{mg} = \qty{65}{mg}. $$

@@ -13,6 +13,9 @@ uses:
   I1/01: All ionization energies, up to the fifth, in the data set ionization-i1.
   I1/02: Up to three ionization energies of 15 elements, from lithium to thallium.
   I1/04: The first ionization energies of hydrogen and of the elements from lithium to fluorine.
+  I1/05: "The first two ionization energies of the five metals."
   I1/06: The first three ionization energies of magnesium and calcium, and the strong line of radium.
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
+  I1/13: "One to five ionization energies of 17 elements, from aluminium to bismuth."
+  Q1/03: "The level 5370.10 1/cm of the ion Kr II, which is the distance between its two lowest levels. Read on 2026-12-23."
   Q1/05: "The first four Balmer lines of hydrogen and of deuterium in vacuum, with their uncertainties, in data/Q1/hydrogen-lines, and the ionization energy of hydrogen, 13.5984 eV. Read on 2026-12-23."
