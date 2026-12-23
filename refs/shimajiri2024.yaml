@@ -1,0 +1,13 @@
+key: shimajiri2024
+type: article
+authors: [Takuya Shimajiri, Soki Kawaguchi, Takanori Suzuki, Yusuke Ishigaki]
+title: "Direct evidence for a carbon-carbon one-electron σ-bond"
+journal: Nature
+volume: 634
+year: 2024
+pages: 347-351
+doi: 10.1038/s41586-024-07965-1
+open: false
+note: "A crystal in which two carbon atoms are held by one electron, 2.921(3) angstroms apart at 100 K. We read the abstract."
+uses:
+  Q1/10: "The distance of the two carbon atoms and the three ways in which the bond was shown (X-rays, scattered light, calculation)."
