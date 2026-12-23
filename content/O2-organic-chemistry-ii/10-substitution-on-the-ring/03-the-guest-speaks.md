@@ -37,7 +37,7 @@ The ring is the same before the newcomer comes. After he has come, there is an i
 Do it with a pencil before you look at @fig:dir-nine. Start each time with the new bond, then let the plus walk: beside, opposite, beside.
 
 ::: figure fig:dir-nine {fig=o2-10-three-drawings-three-places width=1}
-Nine drawings for toluene. A column belongs to one ion, and its three drawings are one thing. Go through all nine and look at the carbon atom under $\ce{CH3}$. In two of the nine it carries the plus. These two are framed.
+Nine drawings for toluene. A row belongs to one ion, and its three drawings are one thing. Go through all nine and look at the carbon atom under $\ce{CH3}$. In two of the nine it carries the plus. These two are framed.
 :::
 
 Did you see it? If the newcomer sits at *ortho*, one of the three drawings has the plus exactly on the carbon atom that holds the methyl group. If he sits at *para*, it is the same. If he sits at *meta*, the plus walks past the guest and never stands under him. It cannot, because from a *meta* place the guest is one of the two places in between.

@@ -131,17 +131,17 @@ Three bottles that give one, two and three products are three different compound
 :::
 
 ::: solution exr:dir-third-guest
-@fig:dir-answer-three has the places with their reasons. All these factors are computed from Taylor's factors of single guests and not measured.
+@fig:dir-answer-three has the factor of each place. All these factors are computed from Taylor's factors of single guests and not measured.
 
 2. A: place 2 is *ortho* to both, $219 \times 219$. Places 4 and 6 are *ortho* to one and *para* to the other, $219 \times 450$. Place 5 is *meta* to both, $6.1 \times 6.1$. The guests agree. C: each place is *ortho* to one and *meta* to the other, $219 \times 6.1$. The two guests want different places, but as they are equal, it makes no difference.
 3. B: beside $\ce{CH3}$ $219 \times 0.001 = 0.22$, and beside Cl $0.035 \times 6.1 = 0.21$. The two numbers are equal within their errors, and the 0.001 has one digit only. Here the rule of the stronger giver is of no use, and you have to measure.
 4. A: $(47\,961 + 2 \times 98\,550 + 37)/6 = 40\,850$. C: $4 \times 1336/6 = 891$. The ratio is 46. Two guests who agree are worth much more than two who do not.
 5. With the newcomer on 4, the plus stands on 3, on 5 and on 1. Places 3 and 1 hold the methyl groups. Any of the two is a good answer.
 6. The H atoms at 4 and 6 are changed for D first, then the one between the methyl groups. The one at place 5 is thousands of times slower.
-:::
 
 ::: figure fig:dir-answer-three {fig=o2-10-answer-three-guests width=1}
 For @exr:dir-third-guest: the free places with their factors. The colour shows how good a place is.
+:::
 :::
 
 ::: answer exr:dir-why-not

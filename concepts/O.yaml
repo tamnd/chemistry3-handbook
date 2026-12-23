@@ -625,7 +625,7 @@
     vi: hệ số tốc độ của một vị trí
   forms:
     en: [partial rate factors]
-  home: O2/10-substitution-on-the-ring/04-fast-or-slow
+  home: O2/10-substitution-on-the-ring/04-how-fast-is-one-place
   prerequisites: [directing-group, rate-constant]
 - id: nucleophilic-aromatic-substitution
   term:

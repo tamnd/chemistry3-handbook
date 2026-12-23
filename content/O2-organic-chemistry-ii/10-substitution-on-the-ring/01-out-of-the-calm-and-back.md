@@ -29,7 +29,7 @@ Let us take the newcomer as $\ce{E+}$ and ask where he can get a pair. All the p
 The carbon atom with E now has four partners: two neighbours in the ring, E, and the old H. It is tetrahedral, and it is no longer a member of the round cloud. The calm is lost. How can the ring get it back? It needs a pair for the empty place. The nearest pair is the one in the C−H bond, at the same carbon atom where E sits. If a base takes the H without its pair, the pair falls back into the ring. This is step two.
 
 ::: figure fig:dir-two-steps {fig=o2-10-two-steps-of-the-ring width=1}
-Bromine and benzene with the helper $\ce{FeBr3}$. In step 1 a π pair of the ring goes to a bromine atom, and the helper takes the other bromine atom with its pair. In step 2 this partner takes H, and the pair of C−H goes back into the ring. Follow the pairs. The ring gives one away in the first step and gets one back in the second.
+Bromine and benzene with the helper $\ce{FeBr3}$. In step 1 a π pair of the ring goes to a bromine atom, and the helper takes the other bromine atom with its pair. In step 2 this partner takes H, and the pair of C−H goes back into the ring. The dotted line is the hold of the helper. Follow the pairs. The ring gives one away in the first step and gets one back in the second.
 :::
 
 Read the arrows aloud, as you did in F4. "This π pair becomes the bond between C and Br. This pair, between the two Br, goes with the second Br to the helper." And then: "This pair of the helper becomes the bond between Br and H. The pair of C−H becomes a π bond in the ring." At the end the helper is what it was, $\ce{FeBr3}$, so it is a catalyst (@sec:psh-catalyst).

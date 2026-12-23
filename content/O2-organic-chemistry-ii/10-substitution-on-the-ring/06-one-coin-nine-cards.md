@@ -4,18 +4,27 @@ title: One Coin, Nine Cards
 
 Two labs without a drop of anything. The first one needs paper, scissors and a coin. The second one needs a pencil and a table that a chemist printed in 1968. **Not yet tested by a person.** No reader has done them for the book, and we would like to hear how it went.
 
-::: lab lab:dir-nine-cards (Nine cards and a coin) {kind=home kit=kitchen materials=none}
+::: lab lab:dir-nine-cards (Nine cards and a coin) {kind=home kit=kitchen materials="coin 1 piece"}
+
+Take half an hour, nine cards of stiff paper, a pencil, a pair of scissors and one coin.
 
 **The question.** Can you foretell where a newcomer goes, for a guest that you have never met?
 
 ::: safety
-Only paper, a pencil, scissors and a coin. Cut away from your fingers. A small child does not play with the coin or the scissors, because a coin can be swallowed.
+
+- **Small children:** a coin that is swallowed can stick in the throat. No child under six is in the room. The coin does not go into a mouth.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others.
+- **Eyes:** nothing flies or splashes here, so you need no safety glasses.
+- **Afterwards:** wash your hands with soap, because many people have touched the coin.
+- **Throw away:** the snippets go into the waste paper. The coin goes back into the purse.
+- **If something goes wrong:** press a clean cloth on a cut. If somebody has swallowed the coin, or perhaps has, call the emergency number of your country at once. Do not wait for a sign that something is wrong, and do not make the person vomit. Write the number here before you start: ______
+
 :::
 
 **The cards.** Copy the nine drawings of @fig:dir-cards onto nine cards, three for *ortho*, three for *meta* and three for *para*. Leave the place of the guest empty. In each drawing one carbon atom has the plus.
 
 ::: figure fig:dir-cards {fig=o2-10-cards-of-ions width=1}
-The nine cards. The empty box is the place of the guest, and N is the newcomer. The coin goes onto the carbon atom with the plus.
+The nine cards. The empty box is the place of the guest, and E is the newcomer. The coin goes onto the carbon atom with the plus.
 :::
 
 **What to do.**
