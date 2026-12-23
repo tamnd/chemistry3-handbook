@@ -20,19 +20,21 @@ You need about an hour, and it is for everybody from ten years on. @fig:fil-lab-
 
 - **Small child:** no child under six years is in the room, except with an adult who watches only the child. The bottle of food colour and its cap go to a high place after the lab.
 - **An adult** is there the whole time and builds the pile of books for the phone.
-- **Clothes:** wear old clothes and safety glasses. Food colour stains cloth and skin, and a drop can jump when it falls.
+- **Clothes and eyes:** everybody at the table wears safety glasses and old clothes, until the last glass is empty. Food colour stains cloth and skin, and a drop can jump when it falls.
 - **Allergy:** a person who does not tolerate food colours does not do this lab.
 - **Not for food.** Write "not for drinking" on each glass. Nobody drinks from them or tastes the water. Do not leave the row standing when you go away.
 - **Only water and food colour,** and not more than 55 drops in the whole lab, which is about 3 mL. No cleaning product comes near the glasses.
 - **Glass breaks.** Clear plastic cups are better than glasses. Put them all on a tray, and not at the edge of the table. If a glass breaks, an adult picks up the pieces, with thick gloves or with a brush and a pan, and nobody walks there with bare feet until it is done.
 - **Water and electricity:** no lamp with a cable, no computer and no charger on this table. The phone is not on its charger. Use the light of the day.
 - **The floor:** wipe up each spill at once, because a wet floor is slippery.
-- **Throw away:** the blue water goes into the sink straight after the pictures, with water after it. Wash the glasses with soap twice before anybody drinks from them again. Plastic cups go to the waste.
-- **If something goes wrong:** rinse an eye at once with much running water, and somebody calls the poison centre while you rinse [@poisoncontrol2026]. Press a clean cloth on a cut. If a cut is large or does not stop bleeding, call the emergency number of your country. Write the number here before you start: ______
+- **Throw away:** the blue water goes into the sink straight after the pictures, with water after it. Wash the glasses and the spoon with soap twice before anybody uses them again. Plastic cups go to the waste.
+- **In an eye:** if a drop gets into an eye, rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **A cut:** press a clean cloth on it. If it is large or does not stop bleeding, call the emergency number of your country.
+- **Write both numbers here before you start.** Poison centre: ______ Emergency: ______
 
 :::
 
-**On the table.** Ten equal clear cups or glasses with straight walls, a tray, a jug, blue food colour in a bottle that drips, a spoon, two sheets of white paper, a phone, a few books and a pen.
+**On the table.** Ten equal clear cups or glasses with straight walls, a tray, a jug, blue food colour in a bottle that drips, a spoon, two sheets of white paper, a phone, a few books and a pen. One pair of safety glasses for each person at the table.
 
 **The row.**
 
@@ -44,7 +46,7 @@ You need about an hour, and it is for everybody from ten years on. @fig:fil-lab-
 
 4. Stand the white paper upright behind the row. The light comes from a window, without direct sun. The adult puts the phone on the books, at the height of the water.
 5. Take *one* picture of all ten glasses. The flash is off.
-6. Go nearer. Now take a picture of each glass by itself, so that it fills three quarters of the picture. Leave the camera free to choose. Change nothing.
+6. Go nearer. Now take a picture of each glass by itself, so that it fills three quarters of the picture. Leave the camera free to choose. Change nothing. If you want to do the last part of this section too, take its ten pictures now, while the row still stands.
 7. Pour everything away as the box above says. The rest is work with files, and it can be done at another table.
 
 **The numbers.**
@@ -99,4 +101,4 @@ At "completely" in @fig:fil-lab-camera the camera holds the mean of each picture
 
 **It did not work?** If both columns fall equally far, your phone may have kept the same setting from picture to picture. Some do, when little time passes between two pictures. Look into the head of the files. If the numbers jump up and down, look for a reflection of the window in the glass and choose another height. If the darkest glasses all have nearly the same number, there is too much colour for this camera, and the first six are enough.
 
-**Change one thing.** Many phones have a setting that holds the exposure. Take the ten single pictures again with it. Do they agree with the big one now? Write the setting on the card.
+**Change one thing.** Many phones have a setting that holds the exposure. Take ten more single pictures with it, right after step 6 and from the same row. Do they agree with the big one now? Write the setting on the card.
