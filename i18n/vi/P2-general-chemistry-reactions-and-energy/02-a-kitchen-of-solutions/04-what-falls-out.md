@@ -43,7 +43,7 @@ Các giọt trên một chiếc đĩa sẫm màu, mỗi hàng và mỗi cột l�
 Hãy viết ra mọi thứ trong cốc, ở cả hai phía mũi tên:
 $$ \ce{Mg^2+ + SO4^2- + 2Na+ + CO3^2- -> MgCO3 + SO4^2- + 2Na+} $$
 
-Viết thế là đúng, nhưng phần lớn chỉ là tiếng ồn. Sulfate đứng ở cả hai phía, sodium cũng vậy. Chúng là các [ion không tham gia phản ứng]{.idx key="ion không tham gia phản ứng"}, như ở Chương 1. Hãy gạch chúng đi, như trong @fig:sol-spectators.
+Viết thế là đúng, nhưng phần lớn là thừa. Sulfate đứng ở cả hai phía, sodium cũng vậy. Chúng là các [ion không tham gia phản ứng]{.idx key="ion không tham gia phản ứng"}, như ở Chương 1. Hãy gạch chúng đi, như trong @fig:sol-spectators.
 
 ::: figure fig:sol-spectators {fig=p2-02-spectators width=1}
 Vẫn hỗn hợp ấy, với các ion không tham gia phản ứng vẽ nhạt đi. Những gì bạn gạch bỏ trong phương trình chính là những gì ở lại trong nước.

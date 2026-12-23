@@ -1,0 +1,56 @@
+# S1, chapter 11. The child guesses the box of each clean old thing and then moves on; the thing falls into its box. The still picture is
+# figs/S1/s1-11-sort-the-box.py, with all ten things.
+inputs:
+  - key: things
+    label: {en: "Put the next thing in", vi: "Bỏ đồ vật tiếp theo vào thùng"}
+    min: 0
+    max: 10
+    step: 1
+    start: 0
+readout:
+  - key: count
+    label: {en: "Things that you sorted", vi: "Số đồ vật đã phân loại"}
+    digits: 0
+say:
+  start:
+    en: "Four boxes: paper, glass, metal and plastic. The grey bin is for the rest. A newspaper stands on top. Where does it go? Guess, then move on."
+    vi: "Bốn cái thùng: giấy, thuỷ tinh, kim loại và nhựa. Thùng xám dành cho những thứ còn lại. Phía trên là một tờ báo. Nó vào thùng nào? Hãy đoán, rồi đi tiếp."
+  newspaper:
+    en: "The newspaper is made of paper. Now the glass jar!"
+    vi: "Tờ báo làm bằng giấy. Bây giờ đến cái lọ thuỷ tinh!"
+  jar:
+    en: "The jar goes to the glass. Now the can of steel!"
+    vi: "Cái lọ vào thùng thuỷ tinh. Bây giờ đến cái lon thép!"
+  can:
+    en: "The can is made of metal. Now the plastic bottle!"
+    vi: "Cái lon làm bằng kim loại. Bây giờ đến cái chai nhựa!"
+  bottle:
+    en: "The bottle goes to the plastic. Now the box of card!"
+    vi: "Cái chai vào thùng nhựa. Bây giờ đến cái hộp bìa!"
+  carton:
+    en: "Card is thick paper. So the box goes to the paper. Now the rubber boot!"
+    vi: "Bìa là giấy dày. Vì vậy cái hộp vào thùng giấy. Bây giờ đến chiếc ủng cao su!"
+  boot:
+    en: "There is no box for rubber here. So the boot goes into the bin for the rest. Now the drink can!"
+    vi: "Ở đây không có thùng cho cao su. Vì vậy chiếc ủng vào thùng còn lại. Bây giờ đến lon nước!"
+  drinkcan:
+    en: "This can is made of metal too. Now the glass bottle!"
+    vi: "Cái lon này cũng làm bằng kim loại. Bây giờ đến cái chai thuỷ tinh!"
+  glassbottle:
+    en: "The bottle goes to the glass. Now the plastic pot!"
+    vi: "Cái chai vào thùng thuỷ tinh. Bây giờ đến cái hũ nhựa!"
+  pot:
+    en: "The pot goes to the plastic. Now the tube of card!"
+    vi: "Cái hũ vào thùng nhựa. Bây giờ đến cái ống bìa!"
+  tube:
+    en: "The tube goes to the paper. All ten things are in the right place."
+    vi: "Cái ống vào thùng giấy. Cả mười đồ vật đã ở đúng chỗ."
+checks:
+  - in: {things: 0}
+    out: {count: 0, paper: 0, glass: 0, metal: 0, plastic: 0, rest: 0, say: start}
+  - in: {things: 1}
+    out: {count: 1, paper: 1, glass: 0, metal: 0, plastic: 0, rest: 0, say: newspaper}
+  - in: {things: 6}
+    out: {count: 6, paper: 2, glass: 1, metal: 1, plastic: 1, rest: 1, say: boot}
+  - in: {things: 10}
+    out: {count: 10, paper: 3, glass: 2, metal: 2, plastic: 2, rest: 1, say: tube}

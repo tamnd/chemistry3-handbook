@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/solutions.md
-source_hash: 5b84a857
+source_hash: 7d17251c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -82,7 +82,7 @@ Mười hai hạt: 8 $\ce{K+}$ và 4 $\ce{SO4^2-}$. $[\ce{K+}] = 0{,}50$ mol/L.
 Hình dưới đây là một cách vẽ như thế. Điện tích là $8 \times 1 - 4 \times 2 = 0$. Ion sulfate vẫn là một hạt: nguyên tử lưu huỳnh và bốn nguyên tử oxygen của nó liên kết với nhau. Trong hình của bạn, không có hai ion nào được dính vào nhau. Mỗi đơn vị muối cho hai ion potassium, nên $[\ce{K+}]$ gấp đôi con số trên chai.
 
 ::: figure fig:sol-ans-potassium-sulfate {fig=p2-02-answer-potassium-sulfate width=1}
-Cho @exr:sol-draw-potassium-sulfate. Bốn đơn vị potassium sulfate trong nước. Vị trí các hạt được chọn ngẫu nhiên.
+Dùng cho @exr:sol-draw-potassium-sulfate. Bốn đơn vị potassium sulfate trong nước. Vị trí các hạt được chọn ngẫu nhiên.
 :::
 :::
 
@@ -121,7 +121,7 @@ Với bốn thìa cà phê, khoảng 0,14 mol/L. Biển có 0,56 mol/L chloride,
 :::
 
 ::: solution exr:sol-soup
-Bốn thìa cà phê là 24 g trong 3 L, vậy 8 g trong một lít và $8/58{,}44 = 0{,}14$ mol/L. Bạn có thể đoán hai thìa hay năm thìa, và kết quả thay đổi theo. Ở biển, $19{,}353/35{,}45 = 0{,}546$ mol chloride nằm trong một kilôgam, và $0{,}546 \times 1{,}025 = 0{,}56$ mol trong một lít. Vậy một phần nước biển với ba phần nước máy có độ mặn của nồi canh này. Nó còn có vị đắng, vì biển đem theo magnesium của mình. Bạn đừng nếm thử nước biển.
+Bốn thìa cà phê là 24 g trong 3 L, vậy 8 g trong một lít và $8/58{,}44 = 0{,}14$ mol/L. Bạn có thể đoán hai thìa hay năm thìa, và kết quả thay đổi theo. Ở biển, $19{,}353/35{,}45 = 0{,}546$ mol chloride nằm trong một kilôgam, và $0{,}546 \times 1{,}025 = 0{,}56$ mol trong một lít. Vậy một phần nước biển với ba phần nước máy có độ mặn của nồi canh này. Nó còn có vị đắng, vì biển đem theo magnesium của mình. Đừng nếm thử nước biển.
 :::
 
 ::: answer exr:sol-box-to-equation
@@ -183,7 +183,7 @@ $$ \ce{Ba^2+(aq) + 2OH-(aq) + Mg^2+(aq) + SO4^2-(aq) -> BaSO4(s) + Mg(OH)2(s)} $
 Hình dưới đây vẽ ba điểm ấy. Tại Q, cả bốn loại ion đều nằm trong các chất rắn. Bóng đèn tắt, như trong câu hỏi cuối cùng sau @sec:sol-rules-leave-out. Một máy đo nhạy vẫn thấy được chút gì đó, vì chất rắn nào cũng tan một ít. Sau Q, các ion mới đến không tìm được bạn ghép. Tại P, chất lỏng là phần barium hydroxide còn lại, một base mạnh. Tại R, nó là muối Epsom. Điện tích như nhau mà chất thì khác, nên bạn không được nói rằng hai lần đèn sáng bằng nhau: các ion khác nhau dẫn điện tốt kém khác nhau.
 
 ::: figure fig:sol-ans-lamp {fig=p2-02-answer-lamp width=1}
-Cho @exr:sol-lamp. Mỗi hình tròn là 0,25 mmol. Các chất rắn nằm dưới đáy, và nước không được vẽ.
+Dùng cho @exr:sol-lamp. Mỗi hình tròn là 0,25 mmol. Các chất rắn nằm dưới đáy, và nước không được vẽ.
 :::
 :::
 
@@ -220,23 +220,23 @@ Giải ra tỉ lệ: $V_1/V_2 = (c - c_2)/(c_1 - c)$. Với 0,20 thì nó là $0
 :::
 
 ::: hint exr:sol-serial-error
-Viết thừa số sai của một bước là $1 + e$. Sau $s$ bước, bạn có một tích các thừa số như thế. Khi mọi $e$ như nhau, nó là một luỹ thừa. Khi dấu của chúng ngẫu nhiên, hãy lấy logarit, để tích trở thành một tổng các số ngẫu nhiên nhỏ. Độ tản mát của một tổng $s$ số ngẫu nhiên tăng theo $s$ như thế nào? Bạn đã biết điều đó từ trung bình của năm thể tích chuẩn độ.
+Viết thừa số sai của một bước là $1 + e$. Sau $s$ bước, bạn có một tích các thừa số như thế. Khi mọi $e$ như nhau, nó là một luỹ thừa. Khi dấu của chúng ngẫu nhiên, hãy lấy logarit, để tích trở thành một tổng các số ngẫu nhiên nhỏ. Độ phân tán của một tổng $s$ số ngẫu nhiên tăng theo $s$ như thế nào? Bạn đã biết điều đó từ trung bình của năm thể tích chuẩn độ.
 :::
 
 ::: answer exr:sol-serial-error
-Nếu lần nào cũng sai như nhau thì thừa số là $1{,}02^s$: dư 15 phần trăm ở cốc tám, và hơn 10 phần trăm sau 5 bước. Nếu dấu ngẫu nhiên thì sai số khoảng $2\sqrt{s}$ phần trăm: 5,3 phần trăm ở cốc tám, và 10 phần trăm sau 25 bước (xem hình). Cốc tám cách cốc đầu tiên bảy bước. Bạn ở trong cả hai trường hợp cùng một lúc. Hãy cân mười phần nước từ ống tiêm của bạn. Độ tản mát của chúng là phần ngẫu nhiên, còn khoảng cách từ trung bình của chúng đến khối lượng đúng là phần lặp lại.
+Nếu lần nào cũng sai như nhau thì thừa số là $1{,}02^s$: dư 15 phần trăm ở cốc tám, và hơn 10 phần trăm sau 5 bước. Nếu dấu ngẫu nhiên thì sai số khoảng $2\sqrt{s}$ phần trăm: 5,3 phần trăm ở cốc tám, và 10 phần trăm sau 25 bước (xem hình). Cốc tám cách cốc đầu tiên bảy bước. Bạn ở trong cả hai trường hợp cùng một lúc. Hãy cân mười phần nước từ ống tiêm của bạn. Độ phân tán của chúng là phần ngẫu nhiên, còn khoảng cách từ trung bình của chúng đến khối lượng đúng là phần lặp lại.
 
 ::: figure fig:sol-ans-serial-error {fig=p2-02-answer-serial-error width=1}
-Cho @exr:sol-serial-error. Hai đường là $1{,}02^s - 1$ và $0{,}02\sqrt{s}$. Mỗi điểm là độ tản mát của 4000 dãy mô phỏng, ở mỗi bước có sai số 2 phần trăm với dấu ngẫu nhiên.
+Dùng cho @exr:sol-serial-error. Hai đường là $1{,}02^s - 1$ và $0{,}02\sqrt{s}$. Mỗi điểm là độ phân tán của 4000 dãy mô phỏng, ở mỗi bước có sai số 2 phần trăm với dấu ngẫu nhiên.
 :::
 :::
 
 ::: hint exr:sol-meter-range
-Ba lần độ tản mát là một khoảng cách mà ngẫu nhiên hiếm khi tạo ra. Để tìm ánh sáng lạc, hãy so sánh hai phần ánh sáng tại 40 phần trăm dung dịch gốc: phần mà đường thẳng dự đoán, $10^{-A}$ với $A$ lấy từ đường thẳng, và phần mà điện thoại đã thấy. Cốc nước thường cũng nhận ánh sáng lạc.
+Ba lần độ phân tán là một khoảng cách mà ngẫu nhiên hiếm khi tạo ra. Để tìm ánh sáng lạc, hãy so sánh hai phần ánh sáng tại 40 phần trăm dung dịch gốc: phần mà đường thẳng dự đoán, $10^{-A}$ với $A$ lấy từ đường thẳng, và phần mà điện thoại đã thấy. Cốc nước thường cũng nhận ánh sáng lạc.
 :::
 
 ::: answer exr:sol-meter-range
-Đến 20 phần trăm dung dịch gốc, khi $A$ là 0,98. Ở 25 phần trăm, điểm nằm thấp hơn đường thẳng 0,05, gấp sáu lần độ tản mát. Độ lệch lúc nào cũng cùng một dấu, và nó tăng dần, nên không phải do ngẫu nhiên. Với 40 phần trăm, đường thẳng dự đoán $0{,}004 + 0{,}0490 \times 40 = 1{,}964$, và ánh sáng sẽ là $10^{-1{,}964} = 0{,}0109$. Điện thoại đã thấy $10^{-1{,}71} = 0{,}0195$. Với một phần ánh sáng lạc $x$ cộng thêm vào cả hai cốc, $(0{,}0109 + x)/(1 + x) = 0{,}0195$, vậy $x = 0{,}0088$, khoảng 0,9 phần trăm. (Chương trình đã cho vào 1 phần trăm.) Vậy quy tắc "từ 0,1 đến 1" của @sec:sol-too-dark hợp với máy đo này.
+Đến 20 phần trăm dung dịch gốc, khi $A$ là 0,98. Ở 25 phần trăm, điểm nằm thấp hơn đường thẳng 0,05, gấp sáu lần độ phân tán. Độ lệch lúc nào cũng cùng một dấu, và nó tăng dần, nên không phải do ngẫu nhiên. Với 40 phần trăm, đường thẳng dự đoán $0{,}004 + 0{,}0490 \times 40 = 1{,}964$, và ánh sáng sẽ là $10^{-1{,}964} = 0{,}0109$. Điện thoại đã thấy $10^{-1{,}71} = 0{,}0195$. Với một phần ánh sáng lạc $x$ cộng thêm vào cả hai cốc, $(0{,}0109 + x)/(1 + x) = 0{,}0195$, vậy $x = 0{,}0088$, khoảng 0,9 phần trăm. (Chương trình đã cho vào 1 phần trăm.) Vậy quy tắc "từ 0,1 đến 1" của @sec:sol-too-dark hợp với máy đo này.
 :::
 
 ::: hint exr:sol-missing-ion

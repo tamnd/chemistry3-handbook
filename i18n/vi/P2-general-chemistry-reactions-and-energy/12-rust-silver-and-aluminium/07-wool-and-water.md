@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Một giọt nước trên sắt thì quá nhỏ, trong bếp không đo được. Vậy hãy lấy nhiều sắt với ít không khí: bùi nhùi thép thấm nước muối, trong một chiếc cốc úp ngược trên nước. Sắt lấy oxygen ra khỏi không khí trong cốc, và nước dâng lên chiếm chỗ trống. Chiều cao của nước là đồng hồ đo cho chiếc pin làm gỉ sắt. Nó chẳng cần sợi dây nào.
 
-Bây giờ cho bùi nhùi ba kiểu che chở của @sec:cor-zinc: một kim loại trả nợ thay, một kim loại không trả nợ thay, và một bức tường. Kiểu nào làm nước dâng chậm lại?
+Bây giờ cho bùi nhùi ba cách bảo vệ của @sec:cor-zinc: một kim loại trả nợ thay, một kim loại không trả nợ thay, và một bức tường. Cách nào làm nước dâng chậm lại?
 
 Hãy viết dự đoán trước khi bắt đầu. Khi có dải kẽm trong bùi nhùi, nước dâng ______ (nhanh hơn, nhanh như cũ, chậm hơn), vì ______.
 
@@ -107,7 +107,7 @@ Hai giáo viên đã theo dõi oxygen trên bùi nhùi thép bằng một cảm 
 1. **Lúc cuối.** Chia $h_\mathrm{e}$ cho $H$ với B và C. Bạn có được 0,21 không? Trong một bài đã công bố của thí nghiệm này, phần lớn các lần làm tốt dừng ở giữa 16 và 18 phần trăm [@ashcroft2018].
 2. **Đường cong.** Vẽ $h$ theo thời gian cho mọi cốc. Rồi vẽ $\ln(1 - h/h_\mathrm{e})$, và bỏ các số đo cao hơn bốn phần năm của $h_\mathrm{e}$, vì ở đó chỉ 1 mm cũng làm logarit thay đổi quá nhiều. Độ dốc của đường thẳng qua gốc toạ độ là $-k$. @fig:cor-lab-water-climbs có cả hai đồ thị cho các cốc mô phỏng.
 3. **Độ phân tán.** So sánh B với C. Chúng có cùng loại bùi nhùi và cùng thứ nước, vậy chỗ khác nhau là ngẫu nhiên. Chúng tôi đã mô phỏng 2000 cặp cốc để trần, và cứ 100 cặp thì có 5 cặp mà hai giá trị $k$ khác nhau quá chừng 1,6 lần.
-4. **Các kiểu che chở.** Bây giờ so D, E và F với trung bình của B và C. Chỉ một chỗ khác nhau vượt hẳn độ phân tán của bạn mới có ý nghĩa.
+4. **Các cách bảo vệ.** Bây giờ so D, E và F với trung bình của B và C. Chỉ một chỗ khác nhau vượt hẳn độ phân tán của bạn mới có ý nghĩa.
 5. **Dòng điện.** Nước dâng thêm một milimét là 2,5 mL khí đã biến mất. Ở 22 °C, đó là 0,10 mmol $\ce{O2}$, và mỗi $\ce{O2}$ đã nhận bốn electron. Theo @law:cor-faraday, mỗi milimét là 39 C. Trong 20 phút đầu, bao nhiêu culông đã đi qua bùi nhùi của bạn? Cường độ dòng điện trung bình là bao nhiêu?
 
 ::: figure fig:cor-lab-water-climbs {fig=p2-12-lab-water-climbs width=1}

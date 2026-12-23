@@ -1,14 +1,14 @@
 ---
 title: Giai đoạn chậm nhất quyết định nhịp độ
 source: content/P2-general-chemistry-reactions-and-energy/06-how-fast/08-the-slowest-step.md
-source_hash: 461fb5de
+source_hash: 614b45ed
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
 Một phản ứng có nhiều giai đoạn, còn bạn đo được một tốc độ. Nó thuộc về giai đoạn nào? Hãy trở lại với cái cốc. Đồng hồ iodine có một giai đoạn chậm tạo ra iodine và một giai đoạn nhanh lấy nó đi. Công thức của thời gian chờ, @eq:fas-clock-law, có hằng số $k_\mathrm{s}$ của giai đoạn chậm. Hằng số $k_1$ của giai đoạn nhanh không có trong đó.
 
-Giả sử bạn tìm được thứ gì đó làm giai đoạn nhanh nhanh thêm mười lần. Cốc chuyển xanh sớm hơn, muộn hơn, hay vẫn vào lúc ấy? Hãy quyết định trước khi đọc tiếp.
+Giả sử bạn tìm được thứ gì đó làm giai đoạn nhanh nhanh thêm mười lần. Cốc chuyển xanh lam sớm hơn, muộn hơn, hay vẫn vào lúc ấy? Hãy quyết định trước khi đọc tiếp.
 
 ## Một cái cổng trên con đường rộng {#sec:fas-gate}
 
@@ -46,7 +46,7 @@ Số hạng thứ nhất là đường cong mà bạn sẽ có nếu giai đoạ
 
 Nếu giai đoạn hai nhanh hơn một trăm lần thì sản phẩm không bao giờ thấp hơn quá một phần trăm của $c_0$. Bạn khó mà tìm ra điều đó trong một phép đo, và bạn sẽ chỉ thấy $k_1$.
 
-Đồng hồ iodine có các phương trình tốc độ phản ứng khác, nhưng ở đó cũng xảy ra điều tương tự. Trong chương trình đằng sau @fig:fas-curves-of-the-clock, giai đoạn nhanh có hằng số lớn gấp 10 000 lần giai đoạn chậm. Cốc chuyển màu lúc 121,65 s, còn công thức không có $k_1$ cho 121,23 s. Chênh lệch là 0,4 phần trăm. Vậy đây là câu trả lời cho câu hỏi: với giai đoạn nhanh nhanh thêm mười lần, cốc chuyển xanh sớm hơn chưa đến nửa giây. Bạn sẽ không nhận ra.
+Đồng hồ iodine có các phương trình tốc độ phản ứng khác, nhưng ở đó cũng xảy ra điều tương tự. Trong chương trình đằng sau @fig:fas-curves-of-the-clock, giai đoạn nhanh có hằng số lớn gấp 10 000 lần giai đoạn chậm. Cốc chuyển màu lúc 121,65 s, còn công thức không có $k_1$ cho 121,23 s. Chênh lệch là 0,4 phần trăm. Vậy đây là câu trả lời cho câu hỏi: với giai đoạn nhanh nhanh thêm mười lần, cốc chuyển xanh lam sớm hơn chưa đến nửa giây. Bạn sẽ không nhận ra.
 
 ## Giai đoạn chậm không phải lúc nào cũng là giai đoạn đầu {#sec:fas-not-the-first}
 

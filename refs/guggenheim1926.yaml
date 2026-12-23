@@ -1,0 +1,15 @@
+key: guggenheim1926
+type: article
+authors: [E. A. Guggenheim]
+title: "On the determination of the velocity constant of a unimolecular reaction"
+journal: "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science"
+volume: 2
+number: 9
+year: 1926
+pages: 538-543
+doi: 10.1080/14786442608564083
+open: false
+accessed: 2026-12-23
+note: Only the record of Crossref was read, not the paper.
+uses:
+  P4/03: "Named by its title in the notes on plots that need no end."
