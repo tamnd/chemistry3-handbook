@@ -19,10 +19,10 @@ Small magnets are not for children. They can hurt you badly inside. When you see
 This box is for the adult. No person has tested this lab yet, so try it first without the child.
 
 - **Ask first:** does anybody in the home have a pacemaker, a hearing implant, an insulin pump or another device in or on the body? Ask guests too. If the answer is yes, leave the magnet out and read the picture story after the lab.
-- **Which magnet:** one dark grey ceramic magnet or school magnet, in one piece and larger than the fist of the child. Never a small or shiny one, never a set, never one from a toy or a refrigerator door. A magnet that is chipped or broken goes away.
+- **Which magnet:** one dark grey ceramic magnet or school magnet, in one piece and larger than the fist of the child. Never a small or shiny one, never a set, never one from a toy or a refrigerator door, and none in a plastic case. A magnet that is chipped or broken goes away.
 - **Who holds it:** you hold the magnet the whole time and never lay it down. The child points and guesses, and keeps the fingers away from the magnet.
 - **Room:** a living room or a bedroom, never the kitchen or the bathroom. First take away phones, watches, bank cards, coins, remote controls and all other small things.
-- **Cans:** take two full ones that are closed and not dented. Only you lift them. They lie in the middle of the table, and your free hand is beside them, so that no can rolls onto a foot.
+- **Cans:** take two full ones that are closed and not dented. Only you lift them. They stand in the middle of the table until step 6. Then lay down one can at a time, with your free hand beside it, so that it does not roll onto a foot. Never lift a can with the magnet. A full can is heavy, and it can come off and fall on a foot.
 - **Lid:** the metal lid of a large biscuit box, larger than your hand, with a smooth edge. No lid of a can that somebody has opened, because its edge cuts.
 - **Stay:** you are in arm's reach all the time. No child under six is in the room.
 - **Safety glasses:** nobody needs them, because nothing splashes or flies.
@@ -37,10 +37,11 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 2. Walk to a wooden door with the grown-up. Point to the wood. Pull or no pull? Say your guess.
 3. The grown-up holds the magnet to it. Make a mark in the right box.
 4. Do the same with a cushion and with a chair.
-5. Now go to the table. Guess for the lid and for each can. The grown-up lays each can on its side and brings the magnet near. Make your marks.
+5. Now go to the table. Guess for the lid. The grown-up holds the magnet to it. Make your mark.
+6. Guess for each can. The grown-up lays the can on its side and brings the magnet near. Make your marks.
 
 ::: figure fig:stk-magnet-steps {fig=s1-07-lab-magnet-steps width=1}
-Steps 1 to 5. The grown-up holds the magnet in each one.
+Steps 1 to 6. The grown-up holds the magnet in each one.
 :::
 
 :::

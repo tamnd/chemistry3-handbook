@@ -28,5 +28,5 @@ def some_coins_some_spoons(c):
             shadow(Art(c, (x + 2.7, 0.98)), 1.4)
             spoon(Art(c, (x + 1.1, 1.0), 0.72, turn=-88), "metal")
             coin(Art(c, (x + 5.0, 1.1)))
-        held(a, arm=(2.5, 1.5))
+        held(a, arm=(2.0, 0.6))
         Art(c).word((x + 1.7 - 0.25 * k, 3.4 + 0.35), ("pull", "no pull")[k], color=INK)

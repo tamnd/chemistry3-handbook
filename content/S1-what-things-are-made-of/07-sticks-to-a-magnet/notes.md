@@ -11,7 +11,7 @@ title: For the adult
 
 **The crane.** Its magnet works with electricity, and the pull ends when the current is switched off [@wikipediaelectromagnet2026]. The magnet of the lab has no switch.
 
-**Why only one large magnet.** When a child swallows two magnets, or a magnet and a piece of metal, they can stick together through the walls of the gut [@poisoncontrolmagnets2026]. Then a doctor must help at once. A magnet can also change how a pacemaker works, so it stays at least 15 cm away from such a device [@medtronicmagnets2026]. If somebody in your home has one, read the picture story and leave the magnet out.
+**Why only one large magnet.** When a child swallows two magnets, or a magnet and a piece of metal, they can stick together through the walls of the gut [@poisoncontrolmagnets2026]. Then a doctor must help at once. A magnet can also change how a pacemaker works [@medtronicmagnets2026]. This magnet is large, and its pull reaches far. So it stays out of the home lab altogether when somebody in the home has such a device. Do not even fetch it: read the picture story. How far that person must stay from other magnets, the maker of the device says.
 
 **What comes next.** Chapter 8 asks what your hands can do to a material. Why a magnet pulls, and what its two ends are, comes in the volume on magnets of Physics 3.0.
 :::

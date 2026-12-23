@@ -35,7 +35,7 @@ Look at the eight things in @fig:stk-problem-crane-heap again. Which things stay
 :::
 
 ::: exercise exr:stk-paper-on-wood {level=1 kind=context}
-In both pictures a sheet of paper is in between. Where is there a pull?
+A sheet of paper lies under the magnet in both pictures. Where is there a pull?
 
 ::: figure fig:stk-problem-paper-between {fig=s1-07-problem-paper-between width=1}
 A lid under the paper, and a board under the paper.

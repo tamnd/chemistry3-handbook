@@ -14,10 +14,10 @@ readout:
 say:
   magnet-off:
     en: "The magnet is off. All seven things are on the ground. Which ones will go up?"
-    vi: "Nam châm đang tắt. Cả bảy đồ vật nằm trên mặt đất. Những đồ vật nào sẽ bay lên?"
+    vi: "Nam châm đang tắt. Cả bảy đồ vật nằm trên mặt đất. Những đồ vật nào sẽ được nhấc lên?"
   magnet-on:
     en: "The magnet is on. The steel can, the bucket and the pan go up. The other four things stay."
-    vi: "Nam châm đang bật. Hộp thép, cái xô và cái chảo đi lên. Bốn đồ vật kia ở lại."
+    vi: "Nam châm đang bật. Lon thép, cái xô và cái chảo được nhấc lên. Bốn đồ vật kia ở lại."
 checks:
   - in: {magnet: 0}
     out: {up: 0, say: magnet-off}
