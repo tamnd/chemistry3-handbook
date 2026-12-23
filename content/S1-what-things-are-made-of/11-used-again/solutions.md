@@ -6,7 +6,7 @@ title: Answers
 
 ::: answer chk:a-new-job
 1. It is hard, so it can stand. It is open at the top, so it can hold things.
-2. Cotton, as before.
+2. Cloth, as before. It is cotton.
 :::
 
 ::: answer chk:old-paper-new-paper

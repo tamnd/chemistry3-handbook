@@ -6,12 +6,12 @@ from _s1_11 import front, old
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
-IN = {"paper": (("news", -0.9, 0.86, 5), ("steel", 0.0, 0.82, 0), ("tube", 1.05, 1.0, -8)), "glass": (("glass jar", -1.1, 0.95, 0), ("glass bottle", 0.0, 1.0, 0), ("glass", 1.1, 1.15, 0)),
+IN = {"paper": (("news", -0.9, 0.86, 5), ("steel", 0.0, 0.82, 0), ("tube", 1.05, 1.0, -8)), "glass": (("glass jar", -1.1, 0.95, 0), ("glass bottle", 0.0, 1.0, 0), ("glass jar", 1.1, 0.95, 0)),
       "metal": (("aluminium", -1.1, 0.82, -5), ("steel", 0.0, 0.82, 0), ("aluminium", 1.1, 0.82, 6))}
 
 
 @figure("s1-11-problem-wrong-box", size=(FULL, 2.4), kind="drawing",
-        alt="Three boxes with three things each. The box with the sign for paper has a newspaper, a metal can and a tube of card. The box for glass has a jar, a bottle and a drinking glass. "
+        alt="Three boxes with three things each. The box with the sign for paper has a newspaper, a metal can and a tube of card. The box for glass has two jars and a bottle. "
             "The box for metal has three cans.")
 def wrong_box(c):
     page(c, FULL, 2.4)

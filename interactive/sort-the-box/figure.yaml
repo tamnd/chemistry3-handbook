@@ -14,13 +14,13 @@ readout:
 say:
   start:
     en: "Four boxes: paper, glass, metal and plastic. The grey bin is for the rest. A newspaper stands on top. Where does it go? Guess, then move on."
-    vi: "Bốn cái thùng: giấy, thủy tinh, kim loại và nhựa. Thùng xám dành cho những thứ còn lại. Phía trên là một tờ báo. Nó vào thùng nào? Hãy đoán, rồi đi tiếp."
+    vi: "Bốn cái thùng: giấy, thuỷ tinh, kim loại và nhựa. Thùng xám dành cho những thứ còn lại. Phía trên là một tờ báo. Nó vào thùng nào? Hãy đoán, rồi đi tiếp."
   newspaper:
     en: "The newspaper is made of paper. Now the glass jar!"
-    vi: "Tờ báo làm bằng giấy. Bây giờ đến cái lọ thủy tinh!"
+    vi: "Tờ báo làm bằng giấy. Bây giờ đến cái lọ thuỷ tinh!"
   jar:
     en: "The jar goes to the glass. Now the can of steel!"
-    vi: "Cái lọ vào thùng thủy tinh. Bây giờ đến cái lon thép!"
+    vi: "Cái lọ vào thùng thuỷ tinh. Bây giờ đến cái lon thép!"
   can:
     en: "The can is made of metal. Now the plastic bottle!"
     vi: "Cái lon làm bằng kim loại. Bây giờ đến cái chai nhựa!"
@@ -35,10 +35,10 @@ say:
     vi: "Ở đây không có thùng cho cao su. Vì vậy chiếc ủng vào thùng còn lại. Bây giờ đến lon nước!"
   drinkcan:
     en: "This can is made of metal too. Now the glass bottle!"
-    vi: "Cái lon này cũng làm bằng kim loại. Bây giờ đến cái chai thủy tinh!"
+    vi: "Cái lon này cũng làm bằng kim loại. Bây giờ đến cái chai thuỷ tinh!"
   glassbottle:
     en: "The bottle goes to the glass. Now the plastic pot!"
-    vi: "Cái chai vào thùng thủy tinh. Bây giờ đến cái hũ nhựa!"
+    vi: "Cái chai vào thùng thuỷ tinh. Bây giờ đến cái hũ nhựa!"
   pot:
     en: "The pot goes to the plastic. Now the tube of card!"
     vi: "Cái hũ vào thùng nhựa. Bây giờ đến cái ống bìa!"

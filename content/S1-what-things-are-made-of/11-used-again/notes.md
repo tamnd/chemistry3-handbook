@@ -5,7 +5,7 @@ title: For the adult
 ::: note {for=parents}
 **What the chapter is for.** The child has asked what a thing is made of and where it came from. The last question is where it goes. The answer is most often a material again, and so the sorting of Chapter 2 comes back with a reason.
 
-**Gone.** Many people speak of rubbish as if it were gone when the bin is empty. We know of no study with children of this age that we have opened, so the chapter gives no number.
+**Gone.** Many people speak of rubbish as if it were gone when the bin is empty. We have opened no study with children of this age, so the chapter gives no number.
 
 **The mill.** A real mill does more than the picture shows. It uses water and chemicals, it holds back plastic with screens, and it can take the ink out. The threads get shorter with each round, so new ones from wood are often added [@wikipediapaperrecycling2026]. That is why the book does not say that paper can be used again for ever.
 

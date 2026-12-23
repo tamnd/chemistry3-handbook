@@ -19,7 +19,7 @@ Mai writes for the towel: "Towel. Cloth. From a plant." What does she write for 
 And at the end? All the things go back to their jobs.
 
 ::: note {for=parents}
-Ask: How do you know? Do not say: That is the wrong label. All things are larger than the fist of the child, and only you lift the stone. Use no glass, no pottery, no magnet and nothing with a battery.
+Ask: How do you know? Do not say: That is the wrong label. For the wooden spoon Mai writes: "Spoon. Wood. From a tree." All things are larger than the fist of the child, and only you lift the stone. Use no glass, no pottery, no magnet and nothing with a battery.
 :::
 
 ::: check chk:your-museum
