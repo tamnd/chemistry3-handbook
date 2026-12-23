@@ -2,13 +2,13 @@
 # each one splits every line in two. The still picture is figs/P1/p1-04-pattern-builder.py.
 inputs:
   - key: cl
-    label: {en: "Atoms of chlorine", vi: "Số nguyên tử clo"}
+    label: {en: "Atoms of chlorine", vi: "Số nguyên tử chlorine"}
     min: 0
     max: 4
     step: 1
     start: 1
   - key: br
-    label: {en: "Atoms of bromine", vi: "Số nguyên tử brom"}
+    label: {en: "Atoms of bromine", vi: "Số nguyên tử bromine"}
     min: 0
     max: 3
     step: 1
@@ -32,7 +32,7 @@ say:
     vi: "Một nguyên tử cho hai vạch. Chiều cao của chúng là tỉ lệ của hai đồng vị."
   light:
     en: "{lines} lines. The highest one is the lightest: most of the molecules have only chlorine-35 in them."
-    vi: "{lines} vạch. Vạch cao nhất là vạch nhẹ nhất: phần lớn phân tử chỉ có clo-35."
+    vi: "{lines} vạch. Vạch cao nhất là vạch nhẹ nhất: phần lớn phân tử chỉ có chlorine-35."
   middle:
     en: "{lines} lines. The highest one, at {top}, is not the lightest. A mixture of light and heavy atoms is now the most common case."
     vi: "{lines} vạch. Vạch cao nhất, ở {top}, không phải là vạch nhẹ nhất. Giờ đây trường hợp hay gặp nhất là có cả nguyên tử nhẹ và nặng."

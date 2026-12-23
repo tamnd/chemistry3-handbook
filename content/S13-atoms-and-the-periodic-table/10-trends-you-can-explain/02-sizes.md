@@ -12,7 +12,7 @@ You measure from middle to middle, as in @fig:tre-how-to-measure-a-size. The nuc
 Two chlorine atoms that are joined. The clouds have no edge, but the distance between the two nuclei can be measured. This picture is wrong about the nuclei, which are drawn far too large.
 :::
 
-Two atoms of chlorine are joined to one molecule. The light of chlorine gas tells us the distance between the two nuclei: \qty{199}{pm} [@huberherzberg2026]. The two atoms are the same, so each of them gets half. In this book we say *atomic radius* for this half: half the distance between the nuclei of two equal atoms that are joined.
+Two atoms of chlorine are joined to one molecule. The light of chlorine gas tells us the distance between the two nuclei: \qty{199}{pm} [@huberherzberg2026]. The two atoms are the same, so each of them gets half. In this book we say *[atomic radius]{.idx}* for this half: half the distance between the nuclei of two equal atoms that are joined.
 
 For one chlorine atom that makes about \qty{99}{pm}. The table of this book says \qty{102}{pm}. It is a mean over many crystals in which chlorine is joined to other atoms, and there the distance is a little different each time [@cordero2008]. So do not worry about two or three picometres. There is no fault. The atom has no edge, and so its size has no last digit.
 

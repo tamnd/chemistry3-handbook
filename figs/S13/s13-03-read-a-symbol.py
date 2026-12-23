@@ -18,6 +18,6 @@ def read(c):
     c.label((x - 1.0, y - 0.55), r"\scalebox{1.7}{$17$}", pos="center", math=False)
     c.label((x + 1.0, y + 0.65), r"\scalebox{1.9}{$-$}", pos="center", math=False)
     part(c, (x - 1.0, y + 0.62), "A, the mass number: p and n", (4.6, 3.9), colour=INKS[4], gap=0.45)
-    part(c, (x - 1.0, y - 0.55), "Z, the atomic number: p", (4.6, 0.8), colour=INKS[3], gap=0.45)
+    part(c, (x - 1.0, y - 0.55), "Z, the proton number: p", (4.6, 0.8), colour=INKS[3], gap=0.45)
     part(c, (x + 1.0, y + 0.65), "the charge: 17 − 18 = −1", (8.7, 3.9), colour=INKS[2], gap=0.35)
     part(c, (x + 0.45, y - 0.25), "the element", (8.7, 0.8), colour=INKS[0], gap=0.3)

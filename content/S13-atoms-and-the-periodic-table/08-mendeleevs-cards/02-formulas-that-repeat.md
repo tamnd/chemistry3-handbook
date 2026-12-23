@@ -22,7 +22,9 @@ How does anybody know that it is two for one, when nobody can see the atoms? By 
 
 Now we use the formula as a question. We ask each element the same thing: *how many chlorine atoms go with one atom of you?* The answer is a small number, and it stands in the formula of the chloride. A *chloride* is a substance made of an element and chlorine. Table salt is one, $\ce{NaCl}$.
 
-The first card in the line of the masses that gives a clear answer is lithium, with the mass 7. Its chloride is $\ce{LiCl}$. So its number is 1. The next card is beryllium, with $\ce{BeCl2}$ and the number 2. @fig:men-beat-of-the-chlorides goes on from there.
+The lightest card is hydrogen. It makes $\ce{HCl}$, so its number is 1. But it stands by itself, for the next card after it is lithium, and that has the number 1 again. So we lay hydrogen aside, and Chapter 11 comes back to it.
+
+We begin with lithium, with the mass 7. Its chloride is $\ce{LiCl}$. So its number is 1. The next card is beryllium, with $\ce{BeCl2}$ and the number 2. @fig:men-beat-of-the-chlorides goes on from there.
 
 ::: figure fig:men-beat-of-the-chlorides {fig=s13-08-beat-of-the-chlorides width=1}
 Seven elements in the order of their mass, and the number of chlorine atoms that go with one atom of each.
@@ -57,7 +59,7 @@ A rule with so many "but"s, is it worth anything? Yes. Without the rule you must
 
 ## Ask with oxygen {#sec:men-ask-with-oxygen}
 
-Chlorine is a good partner for a question. Oxygen is a second one, and it is the one that Mendeleev trusted most. A substance made of an element and oxygen is an *oxide*. Iron makes an oxide when it rusts, and carbon makes one when it burns.
+Chlorine is a good partner for a question. Oxygen is a second one, and it is the one that Mendeleev trusted most. A substance made of an element and oxygen is an *[oxide]{.idx}*. Iron makes an oxide when it rusts, and carbon makes one when it burns.
 
 Many elements have several oxides too. So Mendeleev always took the one with the most oxygen. (Peroxides, such as $\ce{H2O2}$, are a sort of their own, and nobody counts them here.) @fig:men-oxides-of-the-groups shows what comes out. R stands for any element of the column.
 
