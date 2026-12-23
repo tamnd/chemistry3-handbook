@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="189.43pt" viewBox="0 0 378.1 189.43">
 <!-- figure i1-00-kit-matrix from figs/I1/i1-00-kit-matrix.py, function matrix; fig:i1-kit-matrix -->
-<metadata id="m3-figure">{"name": "i1-00-kit-matrix", "source": "figs/I1/i1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:i1-kit-matrix"], "sha256": "e872566466b8c4802dc24f753f5a1c4986a391ef0ff27b7ba79386d9adb8825d", "kind": "map", "alt": "A table of dots with thirteen rows of things against the fourteen chapters. Paper serves in Chapters 1, 2, 3, 5, 7, 8 and 10, dry beans in 2 and 7, modelling clay in 5 and 9, toothpicks in 9, woollen yarn in 3, salt in 2, vinegar and an egg in 6, red cabbage, sparkling water and a coffee filter in 10, the pocket scale in 2 and 6, safety glasses in 2, 6 and 10. Chapters 4, 11, 12, 13 and 14 need nothing but a pencil."}</metadata>
+<metadata id="m3-figure">{"name": "i1-00-kit-matrix", "source": "figs/I1/i1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:i1-kit-matrix"], "sha256": "0fcc9321caa8795c7eef0c3ee5975d205257558827d3f0f41977bea1b657e08b", "kind": "map", "alt": "A table of dots with thirteen rows of things against the fourteen chapters. Paper serves in Chapters 1, 2, 3, 5, 7, 8 and 10, dry beans in 2 and 7, modelling clay in 5 and 9, toothpicks in 9, woollen yarn in 3, salt in 2, vinegar and an egg in 6, red cabbage, sparkling water and a coffee filter in 10, the pocket scale in 2 and 6, safety glasses in 2, 6 and 10. Chapters 4, 11, 12, 13 and 14 need nothing but a pencil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -468,6 +468,18 @@
 <use xlink:href="#glyph-0-26" x="313.043" y="59.369"/>
 </g>
 <g fill="#1f2328">
+<use xlink:href="#glyph-0-17" x="319.748" y="59.369"/>
+<use xlink:href="#glyph-0-16" x="324.253" y="59.369"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-1" x="329.814" y="59.369"/>
+<use xlink:href="#glyph-0-9" x="333.971" y="59.369"/>
+<use xlink:href="#glyph-0-9" x="338.127" y="59.369"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-26" x="344.519" y="59.369"/>
+</g>
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="78.087" y="71.55"/>
 <use xlink:href="#glyph-0-17" x="80.912" y="71.55"/>
 </g>
@@ -482,7 +494,8 @@
 <use xlink:href="#glyph-0-21" x="113.086" y="71.55"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="298.338" y="71.55"/>
+<use xlink:href="#glyph-0-1" x="298.338" y="71.55"/>
+<use xlink:href="#glyph-0-9" x="302.495" y="71.55"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="68.236" y="83.731"/>

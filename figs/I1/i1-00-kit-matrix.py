@@ -5,7 +5,7 @@ from chb.figlib import FULL, figure
 
 STUFF = materials()
 PLAIN = {"water", "warm-water"}
-ROWS = [("paper", ("paper",), "1 to 4 sheets"), ("dry beans", ("dry-beans",), "10 g or 20 g"), ("modelling clay", ("clay",), "100 g"), ("toothpicks", ("toothpicks",), "6"),
+ROWS = [("paper", ("paper",), "1 to 4 sheets"), ("dry beans", ("dry-beans",), "10 g or 20 g"), ("modelling clay", ("clay",), "100 g or 200 g"), ("toothpicks", ("toothpicks",), "20"),
         ("woollen yarn", ("wool-yarn",), "20 cm"), ("table salt", ("salt",), "40 g"), ("vinegar, 5 percent", ("vinegar",), "200 mL"), ("egg", ("egg",), "1"),
         ("red cabbage", ("red-cabbage",), "50 g"), ("sparkling water", ("sparkling-water",), "100 mL"), ("coffee filter", ("coffee-filter",), "1"), ("pocket scale, 0.01 g", ("pocket-scale",), "1"),
         ("safety glasses", ("safety-glasses",), "a pair each")]
