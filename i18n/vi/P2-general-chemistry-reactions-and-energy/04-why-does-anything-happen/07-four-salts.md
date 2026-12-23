@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ một bảng số liệu và một chương trình máy tính nhỏ. Chưa ai khuấy những chiếc cốc này cho cuốn sách, nên mọi số đọc in ở đây đều là số mô phỏng.
+**Chưa có người nào làm thử.** Chúng tôi lập bài thực hành này từ một bảng số liệu và một chương trình máy tính nhỏ. Chưa ai khuấy những chiếc cốc này cho cuốn sách, nên mọi số liệu in ở đây đều là số mô phỏng.
 
 ## Câu hỏi
 
@@ -42,7 +42,7 @@ Mỗi lần bạn hoà tan một thứ bột trong 50 g nước và đọc nhi�
 2. Gấp một tờ giấy và cân bột lên đó: 5,00 g với muối ăn, muối Epsom hay soda giặt, và 3,00 g với baking soda. Baking soda lấy ít hơn vì nó tan chậm.
 3. Khuấy nước trong một phút. Khuấy bằng thìa, đừng khuấy bằng nhiệt kế, vì đầu nhỏ của nó dễ vỡ. Ghi nhiệt độ *lúc đầu*.
 4. Trút bột vào và khuấy tiếp. Soda giặt thì cho từng ít một, vì nó có thể đóng thành cục cứng.
-5. Đọc nhiệt kế 15 giây một lần trong 3 phút. Ghi số đọc *xa* nhiệt độ lúc đầu *nhất*.
+5. Đọc nhiệt kế 15 giây một lần trong 3 phút. Ghi số chỉ *xa* nhiệt độ lúc đầu *nhất*.
 6. Nhìn xuống đáy cốc. Nếu còn bột, hãy ghi lại cả điều đó.
 7. Rửa cốc và thìa rồi lau khô.
 
@@ -58,7 +58,7 @@ Mọi thứ cho bài thực hành, vẽ cùng một tỉ lệ. Các thứ bột 
 | Soda giặt khan, $\ce{Na2CO3}$ | 5,00 | 22,1 đến 27,5; 22,2 đến 27,4; 22,4 đến 27,7 | +5,3 | |
 | hoặc tinh thể của nó, $\ce{Na2CO3.10H2O}$ | 5,00 | 22,3 đến 17,8; 22,3 đến 17,8; 22,1 đến 17,5 | −4,5 | |
 
-Chương trình lấy từng enthalpy từ một bảng, cho 3 phần trăm nhiệt rò ra ngoài, và thêm vào mỗi số đọc một độ tản mát ngẫu nhiên 0,1 K. Ngoài cửa hàng có hai loại soda giặt, và nhiệt kế cho biết bạn có loại nào. Nếu cốc ấm lên thì bạn có loại bột khan. Nếu cốc lạnh đi thì bạn có loại tinh thể. Khi ấy, từ đây trở đi hãy dùng hàng và khối lượng mol của tinh thể.
+Chương trình lấy từng enthalpy từ một bảng, cho 3 phần trăm nhiệt rò ra ngoài, và thêm vào mỗi số đo một độ phân tán ngẫu nhiên 0,1 K. Ngoài cửa hàng có hai loại soda giặt, và nhiệt kế cho biết bạn có loại nào. Nếu cốc ấm lên thì bạn có loại bột khan. Nếu cốc lạnh đi thì bạn có loại tinh thể. Khi ấy, từ đây trở đi hãy dùng hàng và khối lượng mol của tinh thể.
 
 :::
 
@@ -82,7 +82,7 @@ Bạn đọc một nhiệt kế, và bạn biết entropy đã phải tăng ít 
 Độ thay đổi nhiệt độ trong ba lần làm với mỗi thứ bột. **Mô phỏng.** Hãy đặt các điểm của bạn bên cạnh.
 :::
 
-1. **Trả lời câu hỏi.** Với mỗi thứ bột, hãy tính trung bình của ba độ thay đổi. Một số đọc tốt đến khoảng 0,1 K, nên một độ thay đổi tốt đến 0,14 K và trung bình của ba lần tốt đến 0,08 K. Có cốc nào lạnh đi nhiều hơn độ không đảm bảo của nó không? Chỉ một cốc như thế là đủ để trả lời "không".
+1. **Trả lời câu hỏi.** Với mỗi thứ bột, hãy tính trung bình của ba độ thay đổi. Một số đo tốt đến khoảng 0,1 K, nên một độ thay đổi tốt đến 0,14 K và trung bình của ba lần tốt đến 0,08 K. Có cốc nào lạnh đi nhiều hơn độ không đảm bảo của nó không? Chỉ một cốc như thế là đủ để trả lời "không".
 2. **Nhiệt cho một mol.** Theo ước lượng ở Chương 3, riêng chiếc cốc nhận 15 J/K. Vậy với 5 g trong 50 g nước, $C_p = 55\ \text{g} \times 4{,}18\ \text{J/(g K)} + 15\ \text{J/K} = 245\ \text{J/K}$. Với 3 g baking soda, nó là 237 J/K. Các khối lượng mol tính bằng g/mol: muối ăn 58,44; muối Epsom 246,47; baking soda 84,01; soda giặt khan 105,99; tinh thể của nó 286,14. Hãy dùng $\Delta H = -C_p\,\Delta T/n$.
 3. **Entropy ít nhất.** Chia mỗi $\Delta H$ cho 298 K. Theo @eq:why-lab-bound, $\Delta S$ lớn hơn kết quả ấy.
 
@@ -97,7 +97,7 @@ Bạn đọc một nhiệt kế, và bạn biết entropy đã phải tăng ít 
 Cột thứ ba ứng với nồng độ của dung dịch *của bạn* [@wagman1968, parts 6 and 8]. Với nhiều nước hơn hẳn, muối Epsom có 11,8 kJ/mol, còn trong cốc của bạn nó có 17,0. Trong một dung dịch đặc, các ion vẫn còn tác dụng lên nhau, mạnh nhất là những ion có hai điện tích. Một chiếc cốc tốt có thể thấy được chỗ khác nhau này, như @fig:why-lab-enthalpy-compare cho thấy.
 
 ::: figure fig:why-lab-enthalpy-compare {fig=p2-04-lab-enthalpy-compare width=0.8}
-Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳng, hai giá trị bằng nhau. Các điểm tô đặc lấy giá trị của bảng ở đúng nồng độ của dung dịch trong cốc. Vòng tròn rỗng là muối Epsom với giá trị khi có nhiều nước, và nó lệch khỏi đường thẳng. **Mô phỏng**; các thanh chỉ một sai số chuẩn hầu như không lớn hơn các điểm.
+Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳng, hai giá trị bằng nhau. Các điểm tô đặc lấy giá trị của bảng ở đúng nồng độ của dung dịch trong cốc. Vòng tròn rỗng là muối Epsom với giá trị khi có nhiều nước, và nó lệch khỏi đường thẳng. **Mô phỏng**; các thanh dài bằng một sai số chuẩn và hầu như không lớn hơn các điểm.
 :::
 
 **Số liệu của bạn loại bỏ được điều gì.** Những chiếc cốc lạnh loại bỏ ý nghĩ rằng các chất tan vì chúng toả nhiệt. Chúng không nói lí do là gì. Chúng chỉ nói rằng còn một thứ khác góp phần, và phần ấy ít nhất phải là bao nhiêu.
@@ -108,7 +108,7 @@ Enthalpy từ chiếc cốc so với enthalpy từ bảng. Trên đường thẳ
 
 **Soda khan.** Bảng cho $\Delta S^\circ = 2 \times 59{,}0 - 56{,}9 - 134{,}98 = -73{,}9$ J/(mol K). Một tinh thể tan rã, các ion của nó bơi đi mọi hướng, vậy mà entropy *giảm*. Những ion nhỏ mang nhiều điện tích giữ yên phần nước quanh chúng, và việc này làm mất nhiều cách hơn số cách mà các ion có thêm. Soda tan được là vì nhiệt của nó đem lại cho căn phòng nhiều entropy hơn phần dung dịch mất đi. Ai nghĩ entropy là sự bừa bộn thì ở đây sẽ đoán sai dấu.
 
-**Muối Epsom.** Với các giá trị của bảng, $\Delta G^\circ$ vào khoảng $+12$ kJ/mol. Nó lớn hơn không, vậy mà muối vẫn tan ngay trước mắt bạn. Hãy nhớ đến vòng tròn nhỏ. Nó chỉ một dung dịch có 1 mol/L mỗi loại ion, tính như thể các ion không tác dụng lên nhau. Trong cốc của bạn có ít muối hơn thế, và các ion thì có tác dụng lên nhau. Cả hai điều làm $\Delta G$ nhỏ hơn $\Delta G^\circ$. Chương 5 cho thấy cách tính điều thứ nhất.
+**Muối Epsom.** Với các giá trị của bảng, $\Delta G^\circ$ vào khoảng $+12$ kJ/mol. Nó lớn hơn không, vậy mà muối vẫn tan ngay trước mắt bạn. Hãy nhớ đến vòng tròn nhỏ. Nó là của một dung dịch có 1 mol/L mỗi loại ion, tính như thể các ion không tác dụng lên nhau. Trong cốc của bạn có ít muối hơn thế, và các ion thì có tác dụng lên nhau. Cả hai điều làm $\Delta G$ nhỏ hơn $\Delta G^\circ$. Chương 5 cho thấy cách tính điều thứ nhất.
 
 ## Không thành công?
 

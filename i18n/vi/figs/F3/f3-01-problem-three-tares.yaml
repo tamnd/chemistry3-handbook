@@ -1,0 +1,4 @@
+"Time (min)": "Thời gian (phút)"
+"Display (g)": "Số hiện (g)"
+"tare": "trừ bì"
+"The display against the time from 0 to 10 minutes. It jumps to 310 grams after one minute and falls to 0 at the first tare. Then it climbs to 250 grams and falls to 0 at the second tare. Then it climbs to 160 grams. After 8.6 minutes it drops to minus 560 grams and stays there.": "Số hiện theo thời gian, từ 0 đến 10 phút. Sau một phút nó nhảy lên 310 gam, rồi về 0 ở lần trừ bì thứ nhất. Sau đó nó tăng đến 250 gam và về 0 ở lần trừ bì thứ hai. Rồi nó tăng đến 160 gam. Sau 8,6 phút nó rơi xuống âm 560 gam và ở lại đó."

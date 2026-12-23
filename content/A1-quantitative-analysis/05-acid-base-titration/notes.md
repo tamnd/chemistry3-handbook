@@ -28,5 +28,5 @@ David Harvey's *Analytical Chemistry 2.1* is free to read. Section 9.2 has more 
 
 ## Talk about it
 
-1. Two laboratories titrate the same vinegar. One has three runs that agree to 0.01 mL and an old bottle of base. The other has three runs that differ by 0.10 mL and a base that was standardized this morning. Whose result would you buy?
+1. Two laboratories titrate the same vinegar. One has three runs that agree to 0.01 mL and an old bottle of base. The other has three runs that differ by 0.10 mL and a base that was standardised this morning. Whose result would you buy?
 2. A machine can stop at the right pH to 0.01. A person with a dye has the first lasting pink. For which questions is the person good enough?

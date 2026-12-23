@@ -59,8 +59,8 @@ This pale field is important for the rest of the volume. A whole family of react
 
 A drawing on paper has one side, and a molecule has many. @fig:whe-turn shows three molecules from two sides each. Look at chloromethane from the end of carbon, on the side that is turned away from chlorine. The whole end is blue, and a little darker at the three hydrogens. Remember the middle of it. In Chapter 8 a negative ion comes in there, and nowhere else.
 
-::: figure fig:whe-turn {fig=o1-03-rich-and-poor-turn width=1}
-Chloromethane, methanol and ethene, each from two sides. A rich place on one side says nothing about the other side. The charges come from the same calculation as before.
+::: figure fig:whe-turn {fig=o1-03-rich-and-poor-turn width=1 interactive=rich-and-poor-turn}
+Chloromethane, methanol and ethene, each from two sides. A rich place on one side says nothing about the other side. The charges come from the same calculation as before. In the web edition you can turn them.
 :::
 
 Now a question on which many students fall. Chloromethane has one C-Cl bond, and tetrachloromethane, $\ce{CCl4}$, has four. Which molecule turns more strongly in an electric field? @fig:whe-dipoles has the measured values. One chlorine gives 1.87 debye, two give 1.60, three give 1.01, and four give nothing.

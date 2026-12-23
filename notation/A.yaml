@@ -157,6 +157,30 @@ symbols:
     concept: transmittance
     volume: A1/10-colour-and-concentration
     local: true
+  - latex: P_0
+    macro: ""
+    meaning: "light that comes out of the cell with the blank"
+    concept: transmittance
+    volume: A1/10-colour-and-concentration
+    local: true
+  - latex: P
+    macro: ""
+    meaning: "light that comes out of the cell with the sample"
+    concept: transmittance
+    volume: A1/10-colour-and-concentration
+    local: true
+  - latex: a
+    macro: ""
+    meaning: "slope of absorbance against concentration in one cell, with the length of the path in it"
+    concept: beer-lambert-law
+    volume: A1/10-colour-and-concentration
+    local: true
+  - latex: s
+    macro: ""
+    meaning: "share of stray light"
+    concept: stray-light
+    volume: A1/10-colour-and-concentration
+    local: true
   - latex: b_0
     macro: ""
     meaning: "signal of the calibration line at zero concentration"
@@ -207,7 +231,7 @@ symbols:
     local: true
   - latex: '\Delta'
     macro: ""
-    meaning: "surplus of oxonium over hydroxide in the flask, h minus the ion product of water divided by h"
+    meaning: "surplus of hydronium over hydroxide in the flask, h minus the ion product of water divided by h"
     concept: titration-curve
     volume: A1/05-acid-base-titration
     local: true

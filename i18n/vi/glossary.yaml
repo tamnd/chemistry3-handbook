@@ -181,6 +181,16 @@ entries:
     vi: số hiệu nguyên tử
     home: S13
     source: GDPT 2018
+  - en: proton number
+    vi: số proton
+    home: S13
+    source: choice of this project
+    note: "the plain word for the atomic number in the first chapters"
+  - en: heavy water
+    vi: nước nặng
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: electron shell
     vi: lớp electron
     home: S13
@@ -268,6 +278,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: voltage
     vi: điện áp
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: line spectrum
+    vi: quang phổ vạch
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spectroscope
+    vi: kính quang phổ
+    home: S13
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electronvolt
+    vi: electronvolt
     home: S13
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -437,6 +462,11 @@ entries:
     home: F2
     source: choice of this project
     note: "measures that stand one behind another. The text says lớp for one of them. No textbook was opened for this term yet"
+  - en: exposure
+    vi: sự phơi nhiễm
+    home: F2
+    source: choice of this project
+    note: "the way from the hazard to a body. In a sentence the text can say tiếp xúc. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
@@ -1156,6 +1186,26 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: delocalization
     vi: sự giải toả electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron domain
+    vi: miền electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron-pair repulsion
+    vi: sự đẩy nhau giữa các cặp electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: real gas
+    vi: khí thực
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: energy distribution
+    vi: sự phân bố năng lượng
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -2200,11 +2250,6 @@ entries:
     home: A1
     source: choice of this project
     note: "the point where the dye changes. No textbook was opened for this term yet"
-  - en: titration curve
-    vi: đường chuẩn độ
-    home: A1
-    source: choice of this project
-    note: "No textbook was opened for this term yet"
   - en: ionic atmosphere
     vi: khí quyển ion
     home: A1
@@ -2786,6 +2831,41 @@ entries:
     home: E1
     source: choice of this project
     note: 'on a pack also "thành phần". no textbook was opened for this term yet'
+  - en: cationic surfactant
+    vi: chất hoạt động bề mặt cation
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: detergent builder
+    vi: chất xây dựng
+    home: E1
+    source: choice of this project
+    note: 'takes the calcium out of the washing water. no textbook was opened for this term yet'
+  - en: limescale
+    vi: cặn vôi
+    home: E1
+    source: choice of this project
+    note: 'no textbook was opened for this term yet'
+  - en: chelator
+    vi: chất tạo chelate
+    home: E1
+    source: choice of this project
+    note: 'holds one metal ion with two or more atoms. no textbook was opened for this term yet'
+  - en: cohesion
+    vi: sự cố kết
+    home: E1
+    source: choice of this project
+    note: 'inside one material. no textbook was opened for this term yet'
+  - en: phosphor
+    vi: bột huỳnh quang
+    home: E1
+    source: choice of this project
+    note: 'of a white lamp. no textbook was opened for this term yet'
+  - en: product claim
+    vi: lời công bố về sản phẩm
+    home: E1
+    source: choice of this project
+    note: 'the words on the front of a pack. no textbook was opened for this term yet'
   # E2 Environmental Chemistry
   - en: partition coefficient
     vi: hệ số phân bố

@@ -7,3 +7,5 @@ url: https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-mate
 accessed: 2026-12-23
 open: true
 note: Last updated on 11 December 2026. The order from most to least preferred is source reduction and reuse; recycling and composting; energy recovery; treatment and disposal.
+uses:
+  S1/11: Needing less and using again come before the new material.
