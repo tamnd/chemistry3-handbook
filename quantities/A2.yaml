@@ -52,7 +52,7 @@
   dim: M T^-2
   unit: N/m
   home: A2/05-singing-bond
-- symbol: \mu
+- symbol: m_\mathrm{r}
   name: reduced mass
   dim: M
   unit: kg
