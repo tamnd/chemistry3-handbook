@@ -1,0 +1,5 @@
+"temperature, in °C": "nhiệt độ, °C"
+"density, in g/mL": "khối lượng riêng, g/mL"
+"what our budget leaves open": "phần bảng thành phần còn để ngỏ"
+"water, from the table": "nước, theo bảng tra"
+"Density of water against temperature from 10 to 30 degrees Celsius, on an axis from 0.96 to 1.04 grams in a millilitre. The curve falls only from 0.9997 to 0.9956. A band of 1.66 percent on each side is much wider than this fall. Data: nist-water-density.": "Khối lượng riêng của nước theo nhiệt độ từ 10 đến 30 độ C, trên trục từ 0,96 đến 1,04 gam trên mililít. Đường cong chỉ giảm từ 0,9997 xuống 0,9956. Một dải 1,66 phần trăm về mỗi phía rộng hơn nhiều so với chỗ giảm này. Dữ liệu: nist-water-density."
