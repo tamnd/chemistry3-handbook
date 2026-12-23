@@ -97,7 +97,7 @@ For the check: a page from a notebook, invented. The two numbers over the arrows
 :::
 
 ::: check chk:a-line-of-numbers
-1. Write the half equation behind the arrow $\ce{Cl2 -> Cl-}$. Why does it need no $\ce{H+}$?
+1. Write the half equation behind the arrow from $\ce{Cl2}$ to $\ce{Cl-}$. Why does it need no $\ce{H+}$?
 2. In @fig:fro-false-mean somebody computed the step from $\ce{MnO4-}$ to $\ce{Mn^2+}$ in acid. What went wrong? What is the right number?
 3. Compute $E^\circ$ from $\ce{ClO-}$ to $\ce{Cl-}$ in base, from 0.420 and 1.360 V.
 4. "The mean of 1.2 V and 1.6 V is 1.4 V, so the skipped step has 1.4 V." When is this right?

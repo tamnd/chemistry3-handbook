@@ -29,7 +29,7 @@ So a high point has two readings. It *can* give much energy. Whether it *does*, 
 You know a case where both are measured. Hydrogen peroxide stands 103 kJ/mol above water and oxygen (@ex:fro-peroxide). A bottle of it lasts for months on the shelf. With a drop of yeast it foams at once. Neither the map nor the pH has changed.
 
 ::: figure fig:fro-peroxide-hills {fig=i1-03-peroxide-with-and-without width=1}
-Hydrogen peroxide falls apart on two ways, for one mole. The ends come from the map. The heights of the hills are the activation energies of Chapter 7 in P2: 210 kJ/mol when the O–O bond breaks, and 13 in catalase, the enzyme of yeast and of many cells. The ends are Gibbs energies and the hills are activation energies, so only compare hill with hill.
+Hydrogen peroxide falls apart on two ways, for one mole. The ends come from the map. The heights of the hills are the activation energies of Chapter 7 in P2: 210 kJ/mol when the bond between the two oxygen atoms breaks, and 13 in catalase, the enzyme of yeast and of many cells. The ends are Gibbs energies and the hills are activation energies, so only compare hill with hill.
 :::
 
 In @fig:fro-peroxide-hills the valley belongs to the substances, and the hill belongs to the way. A catalyst opens another way (@sec:cat-same-ends). It can never move a point on the map.

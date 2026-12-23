@@ -58,7 +58,7 @@ The window for the pH of a public pool in California, on the curve of hypochloro
 
 ## What the label is about {#sec:fro-label}
 
-Bleach is sold basic. Now you know why. In base the hypochlorite on the hill of +1 has no way back to chlorine, for that way needs $\ce{H+}$. The base keeps the bottle quiet.
+Bleach is sold basic. Now you know why. In base the hypochlorite has no way back to chlorine, for that way needs $\ce{H+}$. The base keeps the bottle quiet.
 
 An acid takes away this protection. It brings the $\ce{H+}$ that @eq:fro-chlorine-water needs to run backwards:
 $$ \ce{HClO + H+ + Cl- -> Cl2 + H2O}. $$

@@ -141,7 +141,7 @@ Along the line: $(3 \times 1.700 + 2 \times 1.230)/5 = \qty{1.512}{V}$. On the m
 
 (b) Iodide gives electrons at 0.534 V, and oxygen takes them at 1.229 V. That goes, with 0.695 V to spare. Iodate could only go up to $\ce{IO4-}$, and this asks for 1.589 V, more than oxygen has.
 
-(c) Iodate is the more stable one in salt. A report on the rules of many countries says that iodide should be used only in salt of very good quality, since it may turn into iodine and be lost [@greenwald2022]. The map gives the direction for pH 0 and for ions in water. It does not know how fast the loss goes in a dry crystal, and it knows nothing about damp cardboard. Both salts are used, and both give the body its iodine.
+(c) Iodate is the more stable one in salt. A report on the rules of many countries says that iodide should be used only in salt of good quality, since it may turn into iodine and be lost [@greenwald2022]. The map gives the direction for pH 0 and for ions in water. It does not know how fast the loss goes in a dry crystal, and it knows nothing about damp cardboard. Both salts are used, and both give the body its iodine.
 :::
 
 ::: answer exr:fro-iron-in-a-well
