@@ -24,7 +24,7 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 - **The end of the ice:** take it out of the water after ten minutes at the latest, and earlier when it is half as large.
 - **The table:** the bowl stands on a towel, away from sockets, lamps, phones and heaters, because water and electricity together are a danger. The child stands with both feet on the floor. Wipe up each drop at once, because a wet floor is slippery.
 - **Safety glasses:** nobody needs them, because nothing flies. Nobody hits the ice.
-- **At the end:** the ice and the water go into the sink, and nobody eats or drinks them. Everybody washes and dries the hands.
+- **Throw away:** the ice and the water go into the sink, and nobody eats or drinks them. Everybody washes and dries the hands.
 
 :::
 
