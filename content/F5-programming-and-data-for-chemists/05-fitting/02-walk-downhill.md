@@ -26,7 +26,7 @@ P4 has the same sum and says why squares are a good choice (@def:hon-sum-of-squa
 
 | $k$ in 1/min | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.8 | 1.0 |
 | -- | --: | --: | --: | --: | --: | --: | --: |
-| $S$ | 0.243 | 0.085 | 0.018 | 0.002 | 0.014 | 0.074 | 0.147 |
+| $S$ | 0.243 | 0.085 | 0.018 | 0.002 | 0.014 | 0.074 | 0.146 |
 
 There is the hill, and there is the lake, near 0.5.
 
