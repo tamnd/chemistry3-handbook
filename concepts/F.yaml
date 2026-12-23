@@ -576,6 +576,7 @@
 - id: distillation
   term:
     en: distillation
+    vi: chưng cất
   forms:
     en: [distillations]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -583,6 +584,7 @@
 - id: distillate
   term:
     en: distillate
+    vi: phần cất
   forms:
     en: [distillates]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -590,6 +592,7 @@
 - id: separating-funnel
   term:
     en: separating funnel
+    vi: phễu chiết
   forms:
     en: [separating funnels]
   home: F2/08-liquids-from-liquids/03-two-layers
@@ -597,6 +600,7 @@
 - id: extraction
   term:
     en: extraction
+    vi: chiết
   forms:
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
@@ -604,6 +608,7 @@
 - id: emulsion
   term:
     en: emulsion
+    vi: nhũ tương
   forms:
     en: [emulsions]
   home: F2/08-liquids-from-liquids/05-when-the-layers-do-not-part
