@@ -380,6 +380,26 @@ entries:
     home: F1
     source: GDPT 2018
     note: the programme of informatics also has phân phối nhị thức; phân bố is the word of the mathematics programme and of TCVN
+  - en: atom matrix
+    vi: ma trận nguyên tử
+    home: F1
+    source: choice of this project
+    note: "the table of the atoms of each element in each substance; the text also says bảng nguyên tử. No textbook was opened for this term yet"
+  - en: kernel
+    vi: hạch
+    home: F1
+    source: choice of this project
+    note: "a term of mathematics: all columns that a matrix turns into zeros. The words nhân and hạt nhân are in use too, but a chemist reads them as the nucleus. No textbook was opened for this term yet"
+  - en: independent reactions
+    vi: phản ứng độc lập
+    home: F1
+    source: choice of this project
+    note: "no reaction of the set can be made from the others. No textbook was opened for this term yet"
+  - en: conserved quantity
+    vi: đại lượng bảo toàn
+    home: F1
+    source: choice of this project
+    note: "a term of physics; it follows bảo toàn khối lượng. No textbook was opened for this term yet"
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
@@ -1091,6 +1111,16 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: delocalization
     vi: sự giải toả electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron domain
+    vi: miền electron
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron-pair repulsion
+    vi: sự đẩy nhau giữa các cặp electron
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -2135,11 +2165,6 @@ entries:
     home: A1
     source: choice of this project
     note: "the point where the dye changes. No textbook was opened for this term yet"
-  - en: titration curve
-    vi: đường chuẩn độ
-    home: A1
-    source: choice of this project
-    note: "No textbook was opened for this term yet"
   - en: ionic atmosphere
     vi: khí quyển ion
     home: A1

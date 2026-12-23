@@ -66,7 +66,7 @@ $$ \Delta G' = -31 + 0.008314 \times 310.15 \times \ln(1.33 \times 10^{-3}) = -3
 
 So in a cell ATP pays half as much again as under standard conditions. Look at where it comes from. $K$ is $2.7 \times 10^5$ and $Q_\mathrm{r}$ is $1.3 \times 10^{-3}$. The cell keeps the reaction 200 million times away from its balance, and this distance is the payment: $\Delta G' = -RT\ln(K/Q_\mathrm{r})$. It is the same $2 \times 10^8$ that came out for the sugar, and that is no accident. The shift of the ratio *is* the distance of ATP from its balance. @fig:cou-cell-price has the payment for other ratios.
 
-::: figure fig:cou-cell-price {fig=p3-14-cell-price width=1}
+::: figure fig:cou-cell-price {fig=p3-14-cell-price width=1 interactive=cell-price}
 What 1 mol of ATP pays at 37 °C against the ratio of ATP to ADP, for three strengths of phosphate. The dot is the bacterium of the example.
 :::
 

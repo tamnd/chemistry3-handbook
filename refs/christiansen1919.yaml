@@ -8,4 +8,6 @@ number: 14
 year: 1919
 url: https://gymarkiv.sdu.dk/MFM/kdvs/mfm%201-9/mfm-1-14.pdf
 open: true
-note: The chain of atoms that explains the law of 1907. We read a part of it.
+note: The chain of atoms that explains the law of 1907. We read it.
+uses:
+  P4/10: "The five steps, and what the constant of the brake means."

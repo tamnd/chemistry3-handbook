@@ -14,7 +14,7 @@ Nhưng máy chỉ nhân đôi. Bạn có thể tính tay tiếp, 2, 4, 8, 16 và
 
 $$ \frac{9}{\qty{0.301}{}} = \qty{29.9}{} $$ {#eq:lgs-rounds}
 
-Vậy 30 vòng là đủ, như @fig:lgs-doublings cho thấy. Kết quả này khớp với một tờ thông tin của Viện Nghiên cứu Bộ gen Người Quốc gia Hoa Kì. Tờ ấy viết rằng quá trình được lặp lại "đến 30 hoặc 40 lần" và cho hơn một tỉ bản sao [@genomepcr2020].
+Vậy 30 vòng là đủ, như @fig:lgs-doublings cho thấy. Kết quả này khớp với một tờ thông tin của Viện Nghiên cứu Bộ gen Người Quốc gia Hoa Kỳ. Tờ ấy viết rằng quá trình được lặp lại "đến 30 hoặc 40 lần" và cho hơn một tỉ bản sao [@genomepcr2020].
 
 ::: figure fig:lgs-doublings {fig=f1-02-doublings width=1}
 Ba mươi lần nhân đôi trên cây thước luỹ thừa của mười. Mỗi bước nhảy là một vòng của máy. Mười bước nhảy thì quá một nghìn một chút, hai mươi thì quá một triệu một chút, và ba mươi thì quá một tỉ một chút.

@@ -1,0 +1,52 @@
+# O1, chapter 3. An acid and a base in equal amounts, and the part of the protons that go over: K = x^2/(1 - x)^2, with K from the difference of two numbers pKa.
+# The numbers are those of figs/O1/_o1_numbers.py, and the curve is that of the still picture figs/O1/o1-03-proton-goes-which-way.py.
+inputs:
+  - key: acid
+    label: {en: "The acid that gives, strongest at 1, weakest at 7", vi: "Acid cho proton, mạnh nhất là 1, yếu nhất là 7"}
+    min: 1
+    max: 7
+    step: 1
+    start: 3
+  - key: base
+    label: {en: "The base that takes, weakest at 1, strongest at 7", vi: "Base nhận proton, yếu nhất là 1, mạnh nhất là 7"}
+    min: 1
+    max: 7
+    step: 1
+    start: 4
+readout:
+  - key: d
+    label: {en: "New acid minus old acid", vi: "Acid mới trừ acid cũ"}
+    digits: 2
+  - key: x
+    label: {en: "Protons that go over", vi: "Phần proton đi qua"}
+    unit: "%"
+    digits: 1
+say:
+  same:
+    en: "The base is the partner of the same acid. Half of the protons go over, and nothing new is formed."
+    vi: "Base này là base liên hợp của chính acid đó. Một nửa số proton đi qua, và không có chất mới nào tạo thành."
+  all:
+    en: "The new acid stands four units higher, or more. The proton goes over almost completely."
+    vi: "Số của acid mới cao hơn từ bốn đơn vị trở lên. Proton đi qua gần như hoàn toàn."
+  most:
+    en: "The transfer ends at the higher number, so more than half of the protons go over. Some of the old acid is left."
+    vi: "Phản ứng đi về phía số cao hơn, nên hơn một nửa số proton đi qua. Vẫn còn lại một phần acid cũ."
+  few:
+    en: "The new acid has the lower number. Less than half of the protons go over."
+    vi: "Acid mới có số thấp hơn. Chưa đến một nửa số proton đi qua."
+  none:
+    en: "The new acid stands four units lower, or more. Almost every proton stays where it is."
+    vi: "Số của acid mới thấp hơn từ bốn đơn vị trở lên. Hầu như mọi proton đều ở lại chỗ cũ."
+checks:
+  - in: {acid: 3, base: 4}
+    out: {d: 1.5899999999999999, x: 86.18278475799177, say: most}
+  - in: {acid: 7, base: 4}
+    out: {d: -3.6400000000000006, x: 1.4909941389328643, say: few}
+  - in: {acid: 3, base: 6}
+    out: {d: 4.49, x: 99.434364702126, say: all}
+  - in: {acid: 5, base: 5}
+    out: {d: 0, x: 50, say: same}
+  - in: {acid: 4, base: 5}
+    out: {d: 0.8100000000000005, x: 71.75917231915315, say: most}
+  - in: {acid: 7, base: 1}
+    out: {d: -9.48, x: 0.001819667746100383, say: none}
