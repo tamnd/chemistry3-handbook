@@ -2,36 +2,36 @@
 # The misfit is the root of the mean square of the distances, in percent of the top. The still picture is figs/F1/f1-07-fit-valley.py.
 inputs:
   - key: one
-    label: {en: "Half-life of the first step, min", vi: "Chu kỳ bán rã của bước đầu, phút"}
+    label: {en: "Half-life of the first step, min", vi: "Chu kì bán rã của bước thứ nhất, min"}
     min: 20
     max: 1000
     step: 5
     start: 300
   - key: two
-    label: {en: "Half-life of the second step, min", vi: "Chu kỳ bán rã của bước sau, phút"}
+    label: {en: "Half-life of the second step, min", vi: "Chu kì bán rã của bước thứ hai, min"}
     min: 20
     max: 1000
     step: 5
     start: 200
 readout:
   - key: misfit
-    label: {en: "Misfit, in percent of the top", vi: "Độ lệch, phần trăm của đỉnh"}
+    label: {en: "Misfit, in percent of the top", vi: "Độ lệch khớp, phần trăm của đỉnh"}
     unit: "%"
     digits: 1
   - key: top
-    label: {en: "Highest activity after", vi: "Độ phóng xạ cao nhất sau"}
+    label: {en: "Highest activity after", vi: "Hoạt độ cao nhất sau"}
     unit: "min"
     digits: 0
 say:
   slow:
     en: "The curve meets the six readings, with the slow step first. The misfit is {misfit} percent. Now exchange the two half-lives."
-    vi: "Đường cong khớp sáu số đo, với bước chậm đi trước. Độ lệch là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kỳ bán rã."
+    vi: "Đường cong khớp sáu số đo, với bước chậm đi trước. Độ lệch khớp là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kì bán rã."
   fast:
     en: "The curve meets the six readings, with the fast step first. The misfit is {misfit} percent. Now exchange the two half-lives."
-    vi: "Đường cong khớp sáu số đo, với bước nhanh đi trước. Độ lệch là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kỳ bán rã."
+    vi: "Đường cong khớp sáu số đo, với bước nhanh đi trước. Độ lệch khớp là {misfit} phần trăm. Bây giờ hãy đổi chỗ hai chu kì bán rã."
   band:
     en: "You are in the light band. The curve comes close to the readings, and the misfit is {misfit} percent."
-    vi: "Bạn đang ở dải nhạt. Đường cong đi gần các số đo, và độ lệch là {misfit} phần trăm."
+    vi: "Bạn đang ở dải nhạt. Đường cong đi gần các số đo, và độ lệch khớp là {misfit} phần trăm."
   early:
     en: "The curve misses the readings. Its top comes after {top} minutes, too early."
     vi: "Đường cong lệch khỏi các số đo. Đỉnh của nó đến sau {top} phút, quá sớm."
