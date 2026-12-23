@@ -16,7 +16,7 @@
   term:
     en: Pauli principle
     vi: nguyên lí Pauli
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [quantum-number]
   first_met: S13
 - id: variational-principle
@@ -188,7 +188,7 @@
   term:
     en: antisymmetry
     vi: tính phản đối xứng
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/02-nobody-can-tell-them-apart
   prerequisites: [wave-function, electron-spin]
 - id: slater-determinant
   term:
@@ -196,7 +196,7 @@
     vi: định thức Slater
   forms:
     en: [Slater determinants]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/04-a-table-that-keeps-the-sign
   prerequisites: [antisymmetry]
 - id: exchange-energy
   term:
@@ -204,7 +204,7 @@
     vi: năng lượng trao đổi
   forms:
     en: [exchange energies]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [antisymmetry]
 - id: singlet-and-triplet
   term:
@@ -212,7 +212,7 @@
     vi: singlet và triplet
   forms:
     en: [singlet, triplet]
-  home: Q1/06-spin-and-pauli
+  home: Q1/06-spin-and-pauli/03-room-without-a-push
   prerequisites: [electron-spin]
 - id: trial-function
   term:
