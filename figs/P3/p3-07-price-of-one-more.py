@@ -26,7 +26,7 @@ for _n in (0.15, 1.05):                                       # the slope is the
 
 
 @figure("p3-07-price-of-one-more", size=(FULL, 2.9), aspect="auto", kind="graph",
-        alt="The Gibbs energy of a mixture against the amount of B. The curve is flat near the start and gets steeper. Two "
+        alt="The Gibbs energy of a mixture against the amount of B. The curve falls a little at first, is lowest near 0.05 mol, and then climbs, steeper and steeper. Two "
             "short straight lines touch it: at 0.15 mol the slope is 3.0 kJ/mol, at 1.05 mol it is 6.3 kJ/mol.")
 def curve(c):
     ph.plot_frame(c, 0, 1.6, -1, 9, x=r"n_\mathrm{B}", xunit="mol", y="G", yunit="kJ", xticks=[0, 0.4, 0.8, 1.2, 1.6],
@@ -40,4 +40,4 @@ def curve(c):
     c.text((0.05, 3.3), f"slope {minus(price(0.15))} kJ/mol", pos="right", color=MATTER)
     c.text((0.05, 2.6), "little B: cheap", pos="right", color="mutedtext")
     c.text((1.15, 3.4), f"slope {minus(price(1.05))} kJ/mol", pos="right", color=MATTER)
-    c.text((1.15, 2.7), "much B: dear", pos="right", color="mutedtext")
+    c.text((1.15, 2.7), "much B: costly", pos="right", color="mutedtext")

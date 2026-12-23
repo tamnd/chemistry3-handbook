@@ -2,7 +2,7 @@
 title: Wrong ideas about matter on the move
 ---
 
-Before you read on, decide. @fig:pot-misconception-much-to-little shows iodine in two liquids that do not mix, water below and oil above, some time after somebody shook the glass. The oil has far more iodine in each litre than the water. Which way does iodine go now, as a sum over all molecules: up, down, or neither?
+A glass holds two liquids that do not mix, water below and oil above, with some iodine in both. Somebody shook it, and then it stood for a day. The oil now has 80 times as much iodine in each litre as the water. Which way does iodine go, as a sum over all molecules: up, down, or neither? Decide before you look at @fig:pot-misconception-much-to-little, because the figure has the answer.
 
 ::: figure fig:pot-misconception-much-to-little {fig=p3-07-misconception-much-to-little width=1}
 Iodine in oil and in water, drawn twice. On the left the levels are the concentrations. On the right they are the chemical potentials. A sketch with numbers from a model.
@@ -27,7 +27,7 @@ What a mixture keeps and what it does not keep. The scale shows the same mass be
 :::
 
 ::: misconception mis:pot-volume-is-kept (Volumes add, because nothing is lost)
-*"No matter is lost, so no volume can be lost."* The first half is right, and the scale shows it: 893.8 g before and 893.8 g after. The second half does not follow. Volume is the room that particles take, and with new neighbours they take another room. No law of nature keeps it. Masses add, amounts add as long as nothing reacts, and energies add up over a closed border. Volumes add only when each partial volume is that of the pure substance, as in a mixture of ideal gases (@sec:pot-room-of-a-mole).
+*"No matter is lost, so no volume can be lost."* The first half is right, and the scale shows it: 893.8 g before and 893.8 g after. The second half does not follow. Volume is the room that particles take, and with new neighbours they take another room. No law of nature keeps it. Masses add, and amounts add as long as nothing reacts. Volumes add only when each partial volume is that of the pure substance, as in a mixture of ideal gases (@sec:pot-room-of-a-mole).
 :::
 
 We looked for a study about this idea with students of this level and found none. So we cannot tell you how common it is. The opening question of this chapter works on many adults, and that is all we can say.

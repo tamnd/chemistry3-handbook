@@ -4,7 +4,7 @@ title: Down the slope
 
 Everybody learns a rule about matter at school: it goes from much to little. A drop of ink spreads in a glass. The smell of coffee fills a flat. The rule works so often that it is taken for a law of nature.
 
-Now hang a wet towel above the sea. The sea is full of salt, 35 g in each litre, and the air has none. From much to little, the salt should climb into the air. It has had some time to do so, and rain is still not salty. Or look at the grass on a clear morning. A litre of the cold air holds about 0.01 g of water vapour, and a litre of dew holds nearly a kilogram. Yet the water went *into* the dew. The rich side got richer.
+Now look at the sea. It is full of salt, 35 g in each litre, and the air above it has next to none. From much to little, the salt should climb into the air. The wind can throw drops of sea water up, but by itself the salt stays in the water. It does not evaporate. Or look at the grass on a clear morning. A litre of the cold air holds about 0.01 g of water vapour, and a litre of dew holds nearly a kilogram. Yet the water went *into* the dew. The rich side got richer.
 
 So "much" and "little" are the wrong words. @sec:pot-same-price-in-u gave us a candidate for the right ones.
 
@@ -22,7 +22,13 @@ $$ (\mu_\mathrm{right} - \mu_\mathrm{left})\,\mathrm{d}n < 0. $$
 If B goes to the right, $\mathrm{d}n$ is positive, and then $\mu_\mathrm{right}$ must be smaller than $\mu_\mathrm{left}$. If B goes to the left, $\mathrm{d}n$ is negative, and $\mu_\mathrm{left}$ must be the smaller one. When the two are equal, no step in either direction lowers $G$. The two parts are in balance.
 :::
 
-::: law law:pot-downhill (Which way matter goes) {lean="none: a law of nature; the derivation starts from the second law" evidence=lab:pot-two-cups-one-box}
+::: experiment xp:pot-air-over-salt (The air over salt water)
+In a closed box with pure water the air fills up to a humidity of 100 percent. If the water holds as much table salt as it can, with some solid salt left over, the humidity stops at 75.3 percent at 25 °C. Lewis Greenspan compared 21 separate investigations with 1106 measurements on 28 such solutions, from about 3 to 98 percent [@greenspan1977]. If the box has a small leak that brings water in or takes it out, the solution takes up or gives off water, and the humidity stays. So water goes into the solution from air that is moister than this value and out of it into air that is drier. Laboratories test their instruments with such boxes.
+:::
+
+Damp air holds far less water in a litre than the solution does, and yet water goes from the air into the solution.
+
+::: law law:pot-downhill (Which way matter goes) {lean="none: a law of nature; the derivation starts from the second law" evidence=xp:pot-air-over-salt}
 At constant temperature and pressure and without work from outside, a substance goes from the place where its chemical potential is higher to the place where it is lower. It does so until the chemical potential is the same in all places that it can reach.
 :::
 
@@ -35,10 +41,10 @@ The words "by itself" mean "without work from outside". A pump can push a substa
 @fig:pot-downhill-to-equal shows a case that every fish lives on.
 
 ::: figure fig:pot-downhill-to-equal {fig=p3-07-downhill-to-equal width=1 interactive=downhill-to-equal}
-Oxygen in a litre of air above a litre of water without oxygen, at 25 °C, computed from the Gibbs energies of the tables [@wagman1968]. On the left the concentrations. On the right the chemical potentials, with an arrow that shows the direction. At the end the levels on the right are equal, and the air still has 30 times as much oxygen in each litre.
+Oxygen in a litre of air above a litre of water with hardly any oxygen, at 25 °C, computed from the Gibbs energies of the tables [@wagman1968]. On the left the concentrations. On the right the chemical potentials, with an arrow that shows the direction. At the end the levels on the right are equal, and the air still has 30 times as much oxygen in each litre.
 :::
 
-Air has 8.5 mmol of oxygen in a litre. Water that has stood in this air holds 0.28 mmol in a litre, and then it takes no more. By the rule of the school, the oxygen should go on until both have the same. It stops far earlier. A mole of oxygen has a higher price in water than in air, at the same concentration. So the water must have less of it before the two prices agree.
+Air has 8.5 mmol of oxygen in a litre. Water that has stood in the open air holds 0.28 mmol in a litre, and then it takes no more. (The figure has one closed litre of air. It loses a little oxygen to the water, so both numbers end lower there.) By the rule of the school, the oxygen should go on until both have the same. It stops far earlier. A mole of oxygen has a higher price in water than in air, at the same concentration. So the water must have less of it before the two prices agree.
 
 ## Four times the wrong way {#sec:pot-four-times}
 
@@ -48,7 +54,7 @@ Air has 8.5 mmol of oxygen in a litre. Water that has stood in this air holds 0.
 In each row the first rule points the wrong way. The chemical potential points the right way in all four.
 :::
 
-Take the old honey, in the third row. The syrup around a crystal has less sugar in each litre than the crystal has, and sugar still leaves the syrup and joins the crystal. The crystal grows until the sugar in the syrup has the same $\mu$ as the sugar in the crystal. The concentrations are then as different as before, and nothing more happens.
+Take the old honey, in the second row. The syrup around a crystal has less sugar in each litre than the crystal has, and sugar still leaves the syrup and joins the crystal. The crystal grows until the sugar in the syrup has the same $\mu$ as the sugar in the crystal. The concentrations are then as different as before, and nothing more happens.
 
 Why does the school rule work at all? Because for one substance in one kind of surroundings, $\mu$ rises with the concentration. That was the shape of @fig:pot-price-of-one-more. The ink in the glass has water on every side, so more ink means a higher price, and "from much to little" and "from high $\mu$ to low $\mu$" are the same thing. The rule is a child of the law, and it holds as long as the surroundings are the same everywhere. A wall, a surface or a second liquid ends it.
 
@@ -56,7 +62,7 @@ Why does the school rule work at all? Because for one substance in one kind of s
 
 Now use the law on things that you can see.
 
-*A drop in the air.* The system is a small drop with the air around it at 25 °C, and the border runs far out in the air. The substance is water, and the door is the surface of the drop. The $\mu$ of water in the drop is that of pure water, and it is a fixed number. The $\mu$ of water in the air depends on how much vapour is there. In dry air it is low, and the drop shrinks. In air that is full, with a humidity of 100 percent, it is equal to that of the drop, and the drop stays. Above 100 percent it is higher, and the drop grows (@fig:pot-drop-in-the-air). You met these three cases with the wet towel in volume P2 (@sec:far-towel). There it was one number for one reaction. Now it is a comparison of two places.
+*A drop in the air.* The system is a small drop with the air around it at 25 °C, and the border runs far out in the air. The substance is water, and the door is the surface of the drop. The $\mu$ of water in the drop is that of pure water, and it is a fixed number. The $\mu$ of water in the air depends on how much vapour is there. In dry air it is low, and the drop shrinks. In air that is full, with a humidity of 100 percent, it is equal to that of the drop, and the drop stays. (For a tiny drop this is no longer true, as @exr:pot-curved-drop shows.) Above 100 percent it is higher, and the drop grows (@fig:pot-drop-in-the-air). You met these three cases with the wet towel in volume P2 (@sec:far-towel). There it was one number for one reaction. Now it is a comparison of two places.
 
 ::: figure fig:pot-drop-in-the-air {fig=p3-07-drop-in-the-air width=1}
 A drop of water in dry air, in full air and in air with more vapour than it can hold. Only the water is shown. The arrow is the net direction; single molecules cross both ways all the time.

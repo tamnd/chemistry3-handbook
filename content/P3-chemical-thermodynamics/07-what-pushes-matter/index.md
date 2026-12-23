@@ -8,7 +8,7 @@ Half a litre of water, half a litre of alcohol, and what they give together at 2
 
 For more than a hundred years, governments had a problem with a drink. They wanted a tax on the alcohol in it, and not on the water. A barrel does not tell you how much of each it holds. But alcohol is lighter than water, so an inspector can weigh a known volume and look the rest up in a table. Everything then hangs on the table [@osborne1913, page 330].
 
-In Washington, Nathan Osborne, Elmer McKelvy and Henry Bearce made a new one. They dried alcohol until the last trace of water was gone, weighed it into water, and measured the density of 24 mixtures and pure liquids. In the end they could think of no reason for an error larger than 0.00004 g/mL [@osborne1913, page 428]. We will use their page in this chapter, with 101 rows, one for each percent.
+In Washington, Nathan Osborne, Elmer McKelvy and Henry Bearce made a new one. They dried alcohol until the last trace of water was gone, weighed it into water, and measured the density of 23 mixtures and of pure alcohol. In the end they could think of no reason for an error larger than 0.00004 g/mL [@osborne1913, page 428]. We will use their page in this chapter, with 101 rows, one for each percent.
 
 The table hides a small scandal. Think of half a litre of water and half a litre of alcohol, both at 20 °C. The table gives the mass of each, 499.1 g and 394.7 g. It also gives the density of the mixture that they make, 0.92652 g/mL. Divide, and the volume is 965 mL. Not a litre. On paper, 35 mL are gone, as in @fig:pot-opening-three-cylinders.
 

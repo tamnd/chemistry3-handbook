@@ -31,7 +31,7 @@ Read it as a price. If you want one more mole of B in this mixture, $\mu_\mathrm
 The Gibbs energy of a mixture against the amount of B in it, computed from a model with 1 mol of A. The slope at a point is the chemical potential of B there. The more B is in the mixture, the steeper the curve: the next mole costs more.
 :::
 
-The curve in the figure is nearly flat at the start, and then it climbs. A mixture with little B takes more of it at a low price. When B is common there, the price is high. You will see in @sec:pot-solute that this shape comes from a logarithm.
+The curve in the figure first falls a little, has its lowest point near 0.05 mol, and then climbs, steeper and steeper. The first bit of B even lowers $G$, and a mixture with little B takes more of it at a low price. When B is common there, the price is high. You will see in @sec:pot-solute that this shape comes from a logarithm.
 
 ::: example ex:pot-read-a-slope (Two slopes from one curve)
 The system is the mixture of @fig:pot-price-of-one-more, 1 mol of A with some B, and B crosses the border. The curve reads 4.56 kJ at 1.0 mol of B and 5.20 kJ at 1.1 mol. How large is $\mu_\mathrm{B}$ between them? Compare with the start, where the curve goes from −0.03 kJ at 0.10 mol to 0.26 kJ at 0.20 mol.

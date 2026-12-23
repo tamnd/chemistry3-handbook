@@ -51,7 +51,7 @@ For @exr:pot-wrong-row. The partial molar volume of alcohol from pairs of rows, 
 :::
 
 ::: exercise exr:pot-soil-to-leaf {level=2 kind=context}
-A gardener's book counts the state of water as a pressure: the *water potential* is $\psi = (\mu - \mu_\mathrm{pure\ water})/V_\mathrm{m}$, with $V_\mathrm{m} = \qty{18.07}{cm^3/mol}$. Moist soil has −0.05 MPa, and at −1.5 MPa many plants wilt and do not recover [@brito2019]. Turn both into J/mol. Then compute $\psi$ for air of 25 °C with a humidity of 50 percent. Put soil, leaf and air on one scale, as in @fig:pot-problem-tree. How low must $\psi$ in a leaf be so that water rises 20 m from the moist soil, without any loss on the way? Where on the whole way is the largest step?
+A gardener's book counts the state of water as a pressure: the *water potential* is $\psi = (\mu - \mu_\mathrm{pure\ water})/V_\mathrm{m}$, with $V_\mathrm{m} = \qty{18.07}{cm^3/mol}$. Moist soil has −0.05 MPa, and −1.5 MPa is the usual wilting point, where some plants wilt and do not recover [@brito2019]. Turn both into J/mol. Then compute $\psi$ for air of 25 °C with a humidity of 50 percent. Put soil, leaf and air on one scale, as in @fig:pot-problem-tree. How low must $\psi$ in a leaf be so that water rises 20 m from the moist soil, without any loss on the way? Where on the whole way is the largest step?
 :::
 
 ::: figure fig:pot-problem-tree {fig=p3-07-problem-tree width=1}

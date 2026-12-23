@@ -25,7 +25,7 @@ def hill(c):
     c.segment((0.1, 0.95), (6.1, 0.95), color="#6B7C4B", width=1.2)
     for h, y in ((0, 0.95), (500, 3.35), (1000, 5.75)):
         c.segment((0.35, y), (2.6 if h == 500 else 3.5 if h else 0.4, y), color="muted", width=0.6, dash="dotted")
-        words(c, (0.2, y + (0.3 if h else 0.75)), f"{h} m", pos="right", gap=0, size="footnotesize")
+        words(c, (0.2, y + (0.3 if h else -0.35)), f"{h} m", pos="right", gap=0, size="footnotesize")
         x = {0: 3.0, 500: 3.85, 1000: 3.7}[h]
         words(c, (x, y + (0.4 if h != 500 else 0.0)), f"$p/p_0 = {math.exp(-MG * h / 1000 / RTK):.3f}$", size="footnotesize")
     f = ph.Frame(c, (0, 1000), (-320, 320), box=(7.8, 0.95, 12.0, 6.5))

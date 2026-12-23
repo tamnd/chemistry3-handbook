@@ -176,7 +176,7 @@ For path 1, 42 percent means 42 g of alcohol for each 58 g of water. Keep all di
 ::: solution exr:pot-two-paths
 *Path 1.* At 42 percent 1000 g of water go with $1000 \times 42/58 = \qty{724.14}{g}$ of alcohol, 15.7186 mol, and the volume is $1724.14/0.93107 = \qty{1851.78}{mL}$. At 46 percent it is 851.85 g, 18.4908 mol and 2007.28 mL. So
 $$ V_\mathrm{B} = \frac{2007.28 - 1851.78}{18.4908 - 15.7186} = \frac{155.50}{2.7722} = \qty{56.09}{cm^3/mol}. $$
-*Path 2.* The rows have $x_\mathrm{B} = 0.22067$ and 0.24988, with $V_\mathrm{m} = 25.998$ and $\qty{27.125}{cm^3/mol}$. The slope is 38.62, the middle is at 0.2353 with 26.562, and $V_\mathrm{B} = 26.562 + 0.7647 \times 38.62 = \qty{56.09}{cm^3/mol}$ again.
+*Path 2.* The rows have $x_\mathrm{B} = 0.22067$ and 0.24988, with $V_\mathrm{m} = 25.998$ and $\qty{27.125}{cm^3/mol}$. The slope is 38.61, the middle is at 0.2353 with 26.562, and $V_\mathrm{B} = 26.562 + 0.7647 \times 38.61 = \qty{56.09}{cm^3/mol}$ again.
 
 With all digits the two paths agree exactly, and not only about. They are one calculation: the chord in the second picture is the chord of the first, divided through by the total amount. Path 1 is the better one for a friend who has not yet seen the ruler, because it does what the definition says. Path 2 gives $V_\mathrm{A}$ as well, with no extra work.
 :::

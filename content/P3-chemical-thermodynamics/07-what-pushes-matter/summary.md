@@ -27,7 +27,7 @@ One quantity and its four uses: read it as a slope, compare it in two places, co
 | $\mu_\mathrm{B} = \mu^\circ_\mathrm{B} + RT\ln(p_\mathrm{B}/p^\circ)$ | @eq:pot-gas-in-mixture | ideal gases, $p^\circ = \qty{1}{bar}$ |
 | $\mu_\mathrm{B} = \mu^\circ_\mathrm{B} + RT\ln(c_\mathrm{B}/c^\circ)$ | @eq:pot-solute | thin solutions, for ions far below 0.1 mol/L |
 | $\Delta_\mathrm{mix}G = RT\sum x_\mathrm{B}\ln x_\mathrm{B}$ | @eq:pot-mixing | ideal gases, 1 mol, constant total pressure |
-| $S\,\mathrm{d}T - V\,\mathrm{d}p + \sum n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0$ | @eq:pot-gibbs-duhem | always |
+| $S\,\mathrm{d}T - V\,\mathrm{d}p + \sum n_\mathrm{B}\,\mathrm{d}\mu_\mathrm{B} = 0$ | @eq:pot-gibbs-duhem | the only work is that of the pressure |
 | $\tilde\mu = \mu + zF\varphi$ | @eq:pot-electrochemical | ions in two solutions with the same solvent |
 
 ## Symbols

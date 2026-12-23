@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p3-07-gas-on-a-hill from figs/P3/p3-07-gas-on-a-hill.py, function hill; fig:pot-gas-on-a-hill -->
-<metadata id="m3-figure">{"name": "p3-07-gas-on-a-hill", "source": "figs/P3/p3-07-gas-on-a-hill.py", "function": "hill", "labels": ["fig:pot-gas-on-a-hill"], "sha256": "ce30f1f748d9599f68215e64d4d4c58bafce4202acfcdcc7777fbbfeb1a79f44", "kind": "graph", "alt": "On the left a hill of 1000 m with a pressure of 1.000 at its foot, 0.942 halfway up and 0.888 at the top. On the right two straight lines against the height: the chemical potential falls from 0 to minus 284 J/mol, the energy of the height rises from 0 to 284, and their sum stays at zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-07-gas-on-a-hill", "source": "figs/P3/p3-07-gas-on-a-hill.py", "function": "hill", "labels": ["fig:pot-gas-on-a-hill"], "sha256": "6bce422fd9fe89bad85bda073b075032c734ad1691a4aca650b6b37e540900b5", "kind": "graph", "alt": "On the left a hill of 1000 m with a pressure of 1.000 at its foot, 0.942 halfway up and 0.888 at the top. On the right two straight lines against the height: the chemical potential falls from 0 to minus 284 J/mol, the energy of the height rises from 0 to 284, and their sum stays at zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,10 +174,10 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.41 -58.79 L 221.39 -58.79 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.41 -35.21 L 221.39 -35.21 " transform="matrix(0.998, 0, 0, -0.998, -4.855, 2.55)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="9.87" y="165.43"/>
+<use xlink:href="#glyph-0-0" x="9.87" y="195.29"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="16.265" y="165.43"/>
+<use xlink:href="#glyph-0-1" x="16.265" y="195.29"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="60.618" y="174.931"/>

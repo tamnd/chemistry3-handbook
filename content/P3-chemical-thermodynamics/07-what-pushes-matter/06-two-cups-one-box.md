@@ -76,5 +76,5 @@ What the theory foresees, as a sketch with no numbers on the axis of time. The g
 The safety box holds for these too, and both cups with salt water get the label.
 
 - A wider pair of cups. Does the rate grow with the area?
-- Half the salt, 10 g in 50 g of water, so that none stays at the bottom. The slope of $\mu$ is smaller. Is the rate smaller too?
+- Half the salt, 10 g in 50 g of water, so that none stays at the bottom. The difference of $\mu$ is smaller. Is the rate smaller too?
 - Two cups with salt water, one with 20 g of salt and one with 5 g. Which one gains? Decide first.

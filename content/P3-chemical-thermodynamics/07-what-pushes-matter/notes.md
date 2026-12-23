@@ -8,9 +8,9 @@ title: Notes
 The quantity of this chapter comes from one long paper that Josiah Willard Gibbs printed in parts from 1875 to 1878. He introduces it for a mass to which somebody adds an infinitesimal amount, one as small as you please, of a substance, while the entropy and the volume stay the same. The increase of the energy, divided by the amount, is "the potential for that substance in the mass considered" [@gibbs1906, page 93]. He used a mass where we use moles, and on this page he calls it only "potential".
 :::
 
-He took the word from mechanics and electricity, where a body goes to the lower potential. Two lines further he adds that the same number comes out of three other energies, if other things are held fixed. The third one is what we now call the Gibbs energy. So @eq:pot-du was his first door, and ours, @eq:pot-dg, was the last one on his list.
+The word fits, because a stone on a hill also goes to the place where its potential is lower. Two lines further he adds that the same number comes out of three other energies, if other things are held fixed. The third one is what we now call the Gibbs energy. So @eq:pot-du was his first door, and ours, @eq:pot-dg, was the last one on his list.
 
-The paper is hard to read. It has nearly no numbers and few examples. But open it at page 93 once. You know all its symbols after this chapter, if you write $U$ for his $\varepsilon$ and $G$ for his $\zeta$.
+The paper is hard to read. But open it at page 93 once. You know all its symbols after this chapter, if you write $U$ for his $\varepsilon$ and $G$ for his $\zeta$.
 
 ## Why the letter is so popular
 
@@ -21,7 +21,7 @@ The rule "equal $\mu$ in all places" has no word in it about what the places are
 Three things in this chapter are not as clean as they look.
 
 - *The wall for one gas.* We used it in @der:pot-gas-in-mixture as a thought. For an ideal gas the result can also be had without it, by counting the ways in which the molecules can sit in a volume. The volume on statistical mechanics does that.
-- *One ion.* @eq:pot-electrochemical splits the price of an ion in a chemical and an electric part. Between two watery solutions this works well. Between two different liquids, or between a metal and water, no experiment can tell the two parts from each other, and only the sum has a meaning. Volume P7 has to live with this.
+- *One ion.* @eq:pot-electrochemical splits the price of an ion into a chemical and an electric part. Between two watery solutions this works well. Between two different liquids, or between a metal and water, no experiment can tell the two parts from each other, and only the sum has a meaning. Volume P7 has to live with this.
 - *The guess about gaps.* We said so in @sec:pot-minimum and say it again: the volumes are measured, the picture of the net is not.
 
 ## The labs
