@@ -31,7 +31,7 @@ A molecule of table sugar has 45 atoms. It is so large that you could expect it 
 A molecule of table sugar, $\ce{C12H22O11}$. Eight OH groups are marked. Each can give one H to a molecule of water, and each can take two.
 :::
 
-Eight times it can give an H, and it has places to take on eleven oxygen atoms. Water comes from all sides, holds the molecule and carries it away. In the solid the sugar molecules hold *each other* with the same groups. So sugar is a hard crystal. The molecules of candle wax are of about the same size and have no such groups, and wax is soft and melts beside a small flame.
+Eight times it can give an H, and it has places to take on eleven oxygen atoms. Water comes from all sides, holds the molecule and carries it away. In the solid the sugar molecules hold *each other* with the same groups. So sugar is a hard crystal. The molecules of candle wax are about as heavy and have no such groups, and wax is soft and melts beside a small flame.
 
 ## Ammonia {#sec:ice-ammonia}
 

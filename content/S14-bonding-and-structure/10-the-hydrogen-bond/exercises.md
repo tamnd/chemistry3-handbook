@@ -33,7 +33,7 @@ A quarter of a litre of water, 250 mL, freezes in an open box. (a) How much room
 :::
 
 ::: exercise exr:ice-iceberg-share {level=2 kind=computation}
-A block of ice floats in a lake. Ice has 0.917 g/cm³ and the water 1.000 g/cm³. (a) What share of the block is below the surface? (b) The block stands 5 cm out of the water, and its sides are straight. How thick is it? (c) The block melts. Does the water of a full glass run over when the ice in it melts?
+A block of ice floats in a lake. Ice has 0.917 g/cm³ and the water 1.000 g/cm³. (a) What share of the block is below the surface? (b) The block stands 5 cm out of the water, and its sides are straight. How thick is it? (c) A cube of ice floats in a glass that is full to the rim. It melts. Does the water run over?
 :::
 
 ::: exercise exr:ice-three-methyls {level=2 kind=data}

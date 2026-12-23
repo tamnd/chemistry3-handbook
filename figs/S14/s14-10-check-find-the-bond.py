@@ -38,7 +38,7 @@ def find(c):
     link(e[7], step(up[0], -110, 0.3), "b", b=0.16, side=0.42)
     link(e[8], low[2], "c", side=-0.42)
     link(e[3], step(low[0], 130, 0.3), "e", b=0.16, side=0.42)
-    name(c, (low[0] + low[1]) / 2 + (0, -0.42), "d")
+    name(c, (low[0] + low[1]) / 2 + (0.06, 0.42), "d")
     c.text((1.2, 4.75), "ethanol", size="small")
     c.text((3.1, 6.45), "water", size="small")
     c.text((11.1, 1.2), "water", size="small")

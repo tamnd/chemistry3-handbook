@@ -34,7 +34,7 @@ You do this with an adult. The first part takes a few minutes in the evening and
 
 **On the table.**
 
-- A clear cup of soft plastic, with sides that are as straight as you can find.
+- An old cup of soft plastic, with sides that are as straight as you can find. It need not be clear, but you must see the level of the water from the outside.
 - Two small clear cups of plastic, narrow if possible. A tray.
 - A pen that writes on plastic, a ruler with millimetres, a spoon, paper towels.
 - Water from the tap, two cubes of ice, 50 mL of vegetable oil.
@@ -87,6 +87,6 @@ From @ex:ice-room the share is 9 percent. For 50 mm of water that is $50 \times 
 
 So anything between 6 and 12 percent agrees with our sum. If you got less than 6, look for a hill that you did not measure. When the ice melts, the water comes back to the first line. This shows that nothing was added in the night. The same water had more room.
 
-In the oil the cube floats low, or it hangs just under the top. Common cooking oils have about 0.92 g for each cubic centimetre, nearly the same as ice. The melted water is denser than both. It gathers in drops under the cube, the drops let go and sink, and at the end there is a layer of water on the ground. You see both halves of this chapter in one cup: ice above the oil, and water below it.
+In the oil the cube floats low, or it hangs just under the top. Common cooking oils have about 0.92 g for each cubic centimetre [@wikipediasunfloweroil2026], nearly the same as ice. The melted water is denser than both. It gathers in drops under the cube, the drops let go and sink, and at the end there is a layer of water on the ground. You see both halves of this chapter in one cup: ice above the oil, and water below it.
 
 Ask others who did this lab for their numbers, and make a mean of all of them. Is it nearer to 9 than your own?

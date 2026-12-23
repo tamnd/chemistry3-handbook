@@ -45,7 +45,7 @@ How far four small molecules lie from the line of their family. The bars are com
 What do nitrogen, oxygen and fluorine have that carbon has not?
 
 - *They pull hard at electrons.* In a bond with hydrogen the shared pair stands closer to them, so the hydrogen end is clearly plus. Carbon hardly pulls harder than hydrogen.
-- *They are small.* Their charge sits close under the surface.
+- *They are small.* Their charge sits close under the surface. Carbon is small too, so this point sets them apart from sulfur and chlorine, one row further down.
 - *They have lone pairs,* and these look out of the molecule.
 
 Sulfur has lone pairs too. But it pulls less, and it is larger. So $\ce{H2S}$ stays near the line.

@@ -17,7 +17,7 @@ def neighbour(c, x, y):
 
 @figure("s14-10-why-hydrogen", size=(FULL, 2.55), kind="drawing",
         alt="Two pictures. On the left a carbon atom with a thick cloud full of electrons; the lone pair of a neighbour stops at a distance, and two arrows push apart. On the "
-            "right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with almost no cloud; the lone pair of a neighbour comes close, and two arrows pull.")
+            "right an oxygen atom with a thick cloud and a hydrogen nucleus at its edge, with a small cloud and no other electrons; the lone pair of a neighbour comes close, and two arrows pull.")
 def why(c):
     page(c, FULL, 2.55)
     y = 3.55
@@ -47,7 +47,7 @@ def why(c):
     c.text((8.45, 1.75), "O", size="small")
     c.text((9.75, 1.75), "H", size="small")
     c.text((11.75, 1.75), "neighbour", size="small")
-    c.text((10.1, 1.0), "nearly bare: the lone pair", size="small")
+    c.text((10.1, 1.0), "little cloud: the lone pair", size="small")
     c.text((10.1, 0.55), "comes close", size="small")
     c.text((10.75, 5.3), "lone pair", size="small", color="#B45309")
     c.segment((10.75, 5.1), (10.68, y + 0.3), color="#B45309", width=0.7)

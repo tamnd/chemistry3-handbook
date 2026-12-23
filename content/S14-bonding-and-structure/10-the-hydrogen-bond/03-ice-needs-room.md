@@ -42,14 +42,14 @@ and in water 0.0299 nm³ in the same way.
 *In your freezer.* 100 mL of water become 109 mL of ice. The other way round, a piece of ice in water has $0.9167/0.9998 = 0.917$ of its volume below the surface. About one part in twelve looks out.
 :::
 
-Sea water is a little denser than fresh water, because of the salt. A litre has about 1.03 kg. So an iceberg lies less deep, with $0.917/1.03 = 0.89$ of its volume below the sea.
+Sea water is a little denser than fresh water, because of the salt. A litre has about 1.03 kg [@wikipediaseawater2026]. So an iceberg lies less deep, with $0.917/1.03 = 0.89$ of its volume below the sea.
 
 ::: figure fig:ice-iceberg {fig=s14-10-iceberg width=1}
 How much of the ice looks out. (a) A cube in fresh water: about 8 parts in 100. (b) A block in the sea: about 11 parts in 100. Both are drawn to scale for blocks with straight sides.
 :::
 
 ::: misconception mis:ice-air-in-ice (Ice floats because it has air in it)
-Many ice cubes are white in the middle. The white part is full of tiny bubbles of air, which was dissolved in the water. So it is a sensible guess that the air makes the ice float. Test the guess with a clear piece from the edge of a cube, or with an icicle. It floats too. The number 0.9167 g/cm³ is for pure ice with no bubbles. The holes that matter are the ones in the net (@sec:ice-four-neighbours), and each is smaller than a molecule of air.
+Many ice cubes are white in the middle. The white part is full of tiny bubbles of air, which was dissolved in the water. So it is a sensible guess that the air makes the ice float. But a clear piece from the edge of a cube has no bubbles, and it floats too. The number 0.9167 g/cm³ is for pure ice with no bubbles. The holes that matter are the ones in the net (@sec:ice-four-neighbours).
 :::
 
 ::: figure fig:ice-misconception-air {fig=s14-10-misconception-air width=1}
@@ -81,7 +81,7 @@ What happens to a pipe that is full and closed. The ice needs 9 percent more roo
 In an open cup the ice can rise. In a closed bottle it cannot, and then even glass or iron gives way. This is why a full bottle never goes into the freezer, why pipes in an empty house are drained before the frost, and why frost breaks stones that have water in their cracks.
 
 ::: check chk:ice-in-oil
-A cube of ice lies in a glass of cold cooking oil (@fig:ice-check-ice-in-oil). One cubic centimetre of this oil has 0.92 g.
+A cube of ice lies in a glass of cold cooking oil (@fig:ice-check-ice-in-oil). One cubic centimetre of this oil has 0.92 g, as sunflower oil has [@wikipediasunfloweroil2026].
 
 1. Ice has 0.917 g. Does the cube float high, float low, or sink?
 2. The cube melts slowly. Where does the melted water go, and why?

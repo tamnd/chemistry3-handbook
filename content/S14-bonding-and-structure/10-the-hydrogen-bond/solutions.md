@@ -183,7 +183,7 @@ In your drawing each dotted line begins at an H and ends at a lone pair, and the
 :::
 
 ::: solution exr:ice-strawberry
-(a) As long as the strawberry is frozen, the ice holds everything in its place. So it looks perfect. When the ice melts, the broken walls cannot hold the water, and the berry sinks together. Food companies freeze berries fast, because then the crystals stay small and do less harm.
+(a) As long as the strawberry is frozen, the ice holds everything in its place. So it looks perfect. When the ice melts, the broken walls cannot hold the water, and the berry collapses. Food companies freeze berries fast, because then the crystals stay small and do less harm.
 
 (b) Without water there is no ice that could grow. This is why seeds can live through a cold winter.
 :::
@@ -247,7 +247,7 @@ The two H of a molecule look at two neighbours. If the angle between the neighbo
 
 (b) In a flat ring with six equal corners each angle is 120 degrees. Then $(120 - 104.5)/2 = 7.75$ degrees. A bend of three times the size costs energy at each line.
 
-(c) The rings are bent up and down like the chair of @sec:rng-flat-or-bent. The reason is the same in both. Four groups at the corners of a tetrahedron want 109.5 degrees, and a ring of six gets this angle only if it is not flat.
+(c) The rings that you see along the channels are bent up and down like the chair of @sec:rng-flat-or-bent. The reason is the same in both. Four groups at the corners of a tetrahedron want 109.5 degrees, and a ring of six gets this angle only if it is not flat.
 :::
 
 ::: hint exr:ice-shrinking-cube
@@ -261,7 +261,7 @@ Think of the cloth in Chapter 9. Not all molecules have the typical push.
 ::: solution exr:ice-shrinking-cube
 (a) Molecules leave the ice and go into the air, and the ice never becomes liquid. This is called sublimation.
 
-(b) $0.53/0.022 = 24$. Hardly any molecule has so much energy at one moment. But at the top of the ice each molecule is pushed many billions of times in a second. So now and then one gets enough. In a year this makes a visible loss. In a warm room it is much faster.
+(b) $0.53/0.022 = 24$. Hardly any molecule has so much energy at one moment. But at the top of the ice each molecule is pushed many billions of times in a second. So now and then one gets enough. In a year this makes a visible loss.
 
 (c) Vapour from the cubes also comes back. Where the wall is coldest, more molecules land than leave, and frost grows. The ice moves slowly from the warmer places in the freezer to the coldest one. The same happens to food that is badly packed: it dries out in the freezer.
 :::

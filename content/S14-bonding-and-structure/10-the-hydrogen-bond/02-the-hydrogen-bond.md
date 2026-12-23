@@ -8,10 +8,10 @@ Three families have a member that breaks the rule. All three have hydrogen on ni
 
 Hydrogen has one electron, and in a bond it shares this one. If the partner pulls hard, the shared pair moves away from the hydrogen. What is left on the other side?
 
-Compare it with sodium. When sodium loses its outer electron, there are ten more electrons under it, and they keep each neighbour at a distance. Hydrogen has no electrons under the first one. On its outer side there is hardly anything between a neighbour and the bare nucleus, which has a plus charge.
+Compare it with sodium. When sodium loses its outer electron, there are ten more electrons under it, and they keep each neighbour at a distance. Hydrogen has no electrons under the first one. On its outer side only a thin rest of the cloud lies between a neighbour and the nucleus, which has a plus charge.
 
 ::: figure fig:ice-why-hydrogen {fig=s14-10-why-hydrogen width=1}
-Why hydrogen is special. (a) On the outer side of a carbon atom many electrons keep a neighbour away. (b) The hydrogen on an oxygen atom has given most of its cloud to the oxygen. The lone pair of a neighbour can come close to it.
+Why hydrogen is special. (a) On the outer side of a carbon atom many electrons keep a neighbour away. (b) The hydrogen on an oxygen atom has given a part of its cloud to the oxygen, and it has no other electrons. The lone pair of a neighbour can come close to it.
 :::
 
 So the lone pair of a neighbour can come close, and plus and minus pull harder the closer they are. This is the thing that was missing.

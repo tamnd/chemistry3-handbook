@@ -28,7 +28,7 @@ def group(c, x, y, side):
 def paper(c):
     page(c, FULL, 3.0)
     mid = (LEFT + RIGHT) / 2
-    top = lambda x: 5.2 + 1.1 * ((x - mid) / (mid - LEFT)) ** 2  # noqa: E731
+    top = lambda x: 5.6 + 1.1 * ((x - mid) / (mid - LEFT)) ** 2  # noqa: E731
     xs = [LEFT + (RIGHT - LEFT) * k / 40 for k in range(41)]
     c.path([(x, top(x)) for x in xs] + [(RIGHT, 0.3), (LEFT, 0.3)], closed=True, fill=tint(WET, 0.88), color=None, layer=BACK)
     c.path([(x, top(x)) for x in xs], color=WET, width=1.3)
@@ -54,7 +54,7 @@ def paper(c):
         if k:
             water(c, m, 90, **look)
     for s, x in ((1, LEFT + 1.15), (-1, RIGHT - 1.15)):
-        c.arrow((x, 6.1), (x - s * 0.1, 7.0), color=MARK, width=2.2)
+        c.arrow((x, 6.45), (x - s * 0.1, 7.35), color=MARK, width=2.2)
     c.text(((1.1 + LEFT) / 2, 7.25), "fibre", size="small")
     c.text((RIGHT + 0.6, 7.25), "fibre", size="small")
     c.text((mid, 6.7), "the edge climbs", size="small", color=MARK)

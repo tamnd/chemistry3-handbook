@@ -18,7 +18,7 @@ In 2011 a group of chemists wrote a new definition [@arunan2011]. It asks for si
 
 **What water looks like.** We said that melting breaks a part of the net. Chemists still discuss how the molecules in liquid water stand and how to count a line that is long and bent. What we printed is safe: the price of melting, the densities, and the average room of a molecule.
 
-**The other kinds of ice.** At high pressure ice builds other nets, and they are denser than water. The ice in this chapter is the usual one. In it the two H of each molecule can point to any two of the four neighbours. The figures show one choice.
+**The other kinds of ice.** At high pressure ice builds other nets, and most of them are denser than water. The ice in this chapter is the usual one. In it the two H of each molecule can point to any two of the four neighbours. The figures show one choice.
 
 **A gram or a mole.** @fig:ice-warms-slowly compares one gram with one gram. If you compare one mole with one mole, octane needs more than water, because its molecule is six times as heavy. For the sea and the beach the gram is the right measure.
 
@@ -33,7 +33,7 @@ Three ideas stand in the way.
 
 *The hydrogen bond is the O-H bond* (@mis:ice-oh-is-the-hydrogen-bond). Among the drawings of Cooper and co-authors, at least 55 of 100 put the forces between molecules inside one molecule [@cooper2015]. The cure is a habit: no hydrogen bond on a drawing with one molecule. Let the pupils draw the dotted line in another colour.
 
-*Every H can do it.* Students in their second year gave hydrogen bonds to molecules that cannot have them [@henderleiter2001], and pupils at school did the same [@schmidt2009]. Ask first: "On which atom does this H sit?" The pair B in @exr:ice-which-pairs and $\ce{CH3F}$ in @exr:ice-three-methyls are made for this.
+*Every H can do it.* At the end of a year of organic chemistry, some students still had wrong ideas about which molecules can make hydrogen bonds [@henderleiter2001]. Pupils of 16 to 19 years tied the hydrogen bond to the presence of O and H atoms, or to molecules with two ends [@schmidt2009]. Both signs are too simple: dimethyl ether has O and H atoms and two ends, and it makes no hydrogen bonds with itself. Ask first: "On which atom does this H sit?" The pair B in @exr:ice-which-pairs and $\ce{CH3F}$ in @exr:ice-three-methyls are made for this.
 
 *Ice floats because of air* (@mis:ice-air-in-ice). We know this one from talks and not from a study. A clear piece from the edge of a cube is the answer.
 
@@ -44,7 +44,7 @@ We read only the abstracts of the four articles that are named here.
 
 ## Where it goes
 
-Chapter 11 puts all kinds of solids side by side, and ice is one of them. What dissolves in what is the question of S17. In P1, Chapter 14, you measure drops of water on a coin. In E1, Chapter 2, water undoes a curl (@sec:hai-weak), and in E1, Chapter 1, soap breaks the skin of water.
+Chapter 12 puts all kinds of solids side by side, and ice is one of them. What dissolves in what is the question of S16. In P1, Chapter 14, you measure drops of water on a coin. In E1, Chapter 2, water undoes a curl (@sec:hai-weak), and in E1, Chapter 1, soap breaks the skin of water.
 
 ## Talk about it
 
