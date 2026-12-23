@@ -108,7 +108,7 @@ Take out $4\sin a\,\sin b$.
 
 *(d)* The arrow on the paper starts at $(1, 0)$. After the first magnet it stands at 22.5°, after the second one at 45°. The part of the old arrow that is at right angles to the new one belongs to the lower beam, and that beam is stopped.
 
-*(e)* With ninety magnets each step is one degree, and 993 arrive. With very many small questions you can lead a spin wherever you like, and nearly nothing is lost.
+*(e)* With ninety magnets each step is one degree, and 993 arrive. With many small questions you can lead a spin wherever you like, and nearly nothing is lost.
 :::
 
 ::: solution exr:spi-normalize
@@ -146,7 +146,7 @@ Take out $4\sin a\,\sin b$.
 
 *(c)* Those of ⁴He. They have the plus sign, so any number of them can be in one state. That happens below 2.17 K.
 
-*(d)* They can form pairs. A pair has 10 particles, so two pairs have the plus sign when they are exchanged. The pull that holds two such atoms together in a pair is very weak, and a little warmth breaks it.
+*(d)* They can form pairs. A pair has 10 particles, so two pairs have the plus sign when they are exchanged. The pull that holds two such atoms together in a pair is weak, and a little warmth breaks it.
 :::
 
 ## An evening with a problem
@@ -176,7 +176,7 @@ For touching particles you need the function only on the diagonal. Put $x_1 = x_
 
 *(c)* $J_{12} = g\,\frac{4}{L^2}\int_0^L \sin^2\frac{\pi x}{L}\,\sin^2\frac{2\pi x}{L}\,\mathrm{d}x = g\,\frac{4}{L^2}\cdot\frac L4 = \frac gL$. For two in state 1 it is $g\,\frac{4}{L^2}\int_0^L\sin^4\frac{\pi x}{L}\,\mathrm{d}x = g\,\frac{4}{L^2}\cdot\frac{3L}{8} = \frac{3g}{2L}$.
 
-*(d)* Hardly ever. Neutral atoms push each other only when they are very close, and equal spins are never close.
+*(d)* Hardly ever. Neutral atoms push each other only when they are close, and equal spins are never close.
 :::
 
 ::: hint exr:spi-triangle-on-a-ring

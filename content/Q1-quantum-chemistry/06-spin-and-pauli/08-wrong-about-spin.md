@@ -27,7 +27,7 @@ They have the same negative charge, and they push each other apart. With both el
 :::
 
 ::: figure fig:spi-error-opposite-spins-attract {fig=q1-06-error-opposite-spins-attract width=0.9}
-The wrong picture: two magnets that cling to each other. Beside it is what really happens in the orbital: a pull toward the nucleus for each, and a push between the two.
+The wrong picture: two magnets that cling to each other. Beside it is what happens in the orbital: a pull toward the nucleus for each, and a push between the two.
 :::
 
 ::: misconception mis:spi-pauli-force (The Pauli principle is no force)
@@ -37,7 +37,7 @@ None that has a formula with a distance in it. The function is zero where they w
 :::
 
 ::: figure fig:spi-error-hole-from-charge {fig=q1-06-error-hole-from-charge width=0.95}
-The curve of the second electron with the charge switched off. The wrong idea says that it is flat. Computed, for equal spins.
+The curve of the second electron with the charge switched off. The first one is held at $0.3L$. The wrong idea says that the curve is flat. Right: computed, for equal spins.
 :::
 
 ::: misconception mis:spi-same-place-only (The sign does not work only inside one orbital)

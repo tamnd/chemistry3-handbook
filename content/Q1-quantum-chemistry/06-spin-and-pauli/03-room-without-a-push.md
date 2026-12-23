@@ -9,7 +9,7 @@ Here is the answer to the guess that you wrote down at the start. Two electrons 
 Take the minus function of @eq:spi-two-kinds and hold electron 1 at one place, at a quarter of the box. What is left is a function of $x_2$ alone. It tells where the *other* electron is found when the first one was found here (@fig:spi-sign-makes-a-hole).
 
 ::: figure fig:spi-sign-makes-a-hole {fig=q1-06-sign-makes-a-hole width=1}
-Where is the second electron, when the first one was found at $0.25L$? Blue: the minus kind. Orange: the plus kind. Grey: a product with names. No charge is in this calculation. Computed.
+Where is the second electron, when the first one was found at $0.25L$? Full line: the minus kind. Broken line: the plus kind. Dotted: a product with names. No charge is in this calculation. Computed.
 :::
 
 With the minus sign there is a hole around the first electron. The chance is zero at its place and small nearby, and the second electron is mostly in the far half. With the plus sign it is the other way round, and the second electron is found close to the first one more often than chance alone would have it. The product with names has neither. In it the second electron does not care where the first one was found.
@@ -124,7 +124,7 @@ Triplet minus singlet for helium 1s2s, part by part. A bar to the left makes the
 Go through it in steps.
 
 1. The sign makes a hole around each electron, in the triplet only.
-2. Because of the hole the electrons come *very* near to each other less often. If the clouds were kept as they are, this would save push.
+2. Because of the hole the electrons come close to each other less often. If the clouds were kept as they are, this would save push.
 3. The hole lets the outer electron of the triplet come closer to the nucleus without meeting the inner one. It takes this chance and gets more pull.
 4. Closer to the nucleus the whole atom is smaller. The two electrons are now 235 pm apart on the average, and in the singlet 279 pm. So in the end the push is a little larger, and the pull has won.
 

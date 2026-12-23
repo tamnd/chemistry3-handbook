@@ -17,7 +17,7 @@ Measured are 5.39 eV for the first electron and 203.49 eV for all three together
 :::
 
 ::: figure fig:spi-two-lithiums {fig=q1-06-two-lithiums width=1}
-The lithium that could be and the real one. Left: the price of the first electron, computed for electrons with the plus sign and measured. Right: the shapes of the clouds, to one scale. The 1s cloud and the 2s cloud are schematic functions with one exponent each.
+The lithium that could be and the real one. Left: the price of the first electron, computed for electrons with the plus sign and measured. Right: the shapes of the clouds, to one scale. Each ball holds nine tenths of its cloud. The 1s cloud and the 2s cloud are schematic functions with one exponent each.
 :::
 
 There is more in the sum than a misfit. In Chapter 7 you will see that a guessed function never gives an energy below the true one. If the electrons of lithium could share 1s, the true energy would have to be at $-230.2$ eV or *below*. It is measured at $-203.5$ eV. So they cannot.
@@ -36,11 +36,11 @@ Now look at the measured prices (@fig:spi-ionization-in-a-row). They rise, and t
 The first ionization energies from hydrogen to argon. Dots: measured [@kramida2024]. Broken line: electrons with the plus sign, computed. The two agree for the first two elements and then never again.
 :::
 
-The third row has 8 elements and not 18. The sign does not explain that alone; you also need to know that 3d costs more than 4s in the atoms after argon. In P1 this is the ladder of the levels (@sec:pul-ladder), and in P5 it gets its reasons.
+The third row has 8 elements and not 18. The sign by itself does not explain that; you also need to know that 3d costs more than 4s in the atoms after argon. In P1 this is the ladder of the levels (@sec:pul-ladder), and in P5 it gets its reasons.
 
 ## Why the stone is hard {#sec:spi-stone}
 
-Press your hand on a table. It does not go in. The charges alone do not explain this. Take two helium atoms, for example. Real ones pass each other and make no molecule. We computed what they would do if all four electrons could share one orbital around both nuclei, as the two of hydrogen do. They would bind each other with about 25 eV, five times as strongly as two hydrogen atoms, and the nuclei would be only 44 pm apart. A bigger crowd would sink together even further.
+Press your hand on a table. It does not go in. The charges by themselves do not explain this. Take two helium atoms, for example. Real ones pass each other and make no molecule. We computed what they would do if all four electrons could share one orbital around both nuclei, as the two of hydrogen do. They would bind each other with about 25 eV, five times as strongly as two hydrogen atoms, and the nuclei would be only 44 pm apart. A bigger crowd would sink together even further.
 
 They do not, because the clouds cannot simply lie over each other. In helium, or in an ion of a salt, the states near the nucleus are full. When two full clouds are pushed into one room, the room has too many electrons for its lowest state, and some must climb to a higher one (@fig:spi-squeezed-stone). Your hand would have to pay for that.
 
@@ -74,5 +74,5 @@ One sign, then: it keeps two electrons of equal spin apart, it gives the table i
 :::
 
 ::: figure fig:spi-check-stone {fig=q1-06-check-stone width=0.85}
-For question 2. A hand, a table, and a very enlarged view of the place where they touch.
+For question 2. A hand, a table, and an enlarged view of the place where they touch.
 :::

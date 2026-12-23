@@ -65,6 +65,6 @@ Read this first. The danger here is the scissors.
 
 **What it has to do with electrons.** Rule C belongs to two electrons of equal spin, and rule B to two electrons in a singlet. The box of @ex:spi-average-distance gave the same order: 0.27 with names, 0.16 for the plus kind and 0.38 for the minus kind.
 
-**Where paper is not an electron.** In this lab each way has the same chance. That fits a very hot box, in which all states are taken equally often. In @sec:room-without-a-push only the two lowest states were taken, and there the difference is larger. And counters lie in fields. Electrons have functions with a sign, and the sign can only be computed.
+**Where paper is not an electron.** In this lab each way has the same chance. That fits a hot box, in which all states are taken equally often. In @sec:room-without-a-push only the two lowest states were taken, and there the difference is larger. And counters lie in fields. Electrons have functions with a sign, and the sign can only be computed.
 
 **How sure can you be with forty?** The mean of 40 draws is off by about 0.15 fields as a rule. So you will see the difference between B and C, 0.67 fields. The difference between A and B, 0.25 fields, can get lost. If yours came out the wrong way round, you made no mistake. Draw 40 more.

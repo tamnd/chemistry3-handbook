@@ -35,7 +35,7 @@ Protons have a spin of one half and the minus sign, as electrons do. A hydrogen 
 
 - *(a)* Draw the four spin functions, and beside them four molecules. Which share of the warm gas is of the triplet kind?
 - *(b)* An exchange of the two protons is half a turn of the molecule. In the states of a turning molecule with the number 0, 2, 4, ... the function comes back with its sign after half a turn, and with 1, 3, 5, ... it changes its sign (Chapter 4). Which kind has which numbers?
-- *(c)* The gas is made very cold. Which kind can stop turning altogether?
+- *(c)* The gas is made as cold as liquid hydrogen. Which kind can stop turning altogether?
 :::
 
 ## Two ideas at once
@@ -111,7 +111,7 @@ Cold helium flows through the finest holes without friction. Ordinary helium, ‚Å
 :::
 
 ::: figure fig:spi-problem-helium-three {fig=q1-06-problem-helium-three width=0.85}
-For @exr:spi-helium-three. Two kinds of helium, and the temperature below which each one flows without friction [@wikipediaheliumthree2026]. The scale goes in factors of ten.
+For @exr:spi-helium-three. Two kinds of helium, and the temperature below which each one flows without friction [@wikipediaheliumthree2026]. Red with a plus: a proton. White: a neutron. The scale goes in factors of ten.
 :::
 
 ## An evening with a problem
@@ -131,7 +131,7 @@ Think of two particles with spin one half that push each other *only when they t
 - *(a)* Show that for this push $K_{ab} = J_{ab}$ for any two orbitals.
 - *(b)* What are the energies of the singlet and of the triplet, in $J_{ab}$? How large is the gap?
 - *(c)* Compute $J_{12}$ for the states 1 and 2 of a box, and the energy of two particles that are both in state 1.
-- *(d)* A very cold gas of such atoms has all spins up. How often do its atoms collide?
+- *(d)* A gas close to absolute zero of such atoms has all spins up. How often do its atoms collide?
 :::
 
 ::: exercise exr:spi-triangle-on-a-ring {level=3 kind=computation}
