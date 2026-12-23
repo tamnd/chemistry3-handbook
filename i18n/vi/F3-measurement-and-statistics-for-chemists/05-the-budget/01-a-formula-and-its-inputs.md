@@ -51,7 +51,7 @@ Với nước trong cốc, gọi $D$ là số hiện trên cân và $V$ là th�
 <!-- chb:allow U003 the factors k have no unit -->
 $$ \rho = \frac{D}{V}\; k_\mathrm{air}\, k_\mathrm{scale}\, k_\mathrm{step}\, k_\mathrm{marks}\, k_\mathrm{hand}\, k_\mathrm{temp}. $$ {#eq:bud-density}
 
-Các chỉ số dưới lần lượt chỉ không khí (air), cân (scale), bước số (step), các vạch (marks), tay (hand) và nhiệt độ (temp). Hệ số của không khí là 1,00105, còn năm hệ số kia bằng 1:
+Các chỉ số dưới lần lượt chỉ không khí (air), cân (scale), bước số, tức độ chia nhỏ nhất của số hiện (step), các vạch (marks), tay (hand) và nhiệt độ (temp). Hệ số của không khí là 1,00105, còn năm hệ số kia bằng 1:
 $$ \rho = \frac{\qty{50.7}{g}}{\qty{50}{mL}} \times \qty{1.00105}{} = \qty{1.015}{g/mL}. $$
 
 Con số vẫn như trước. Nhưng bây giờ công thức có năm chỗ còn để mở, và mỗi chỗ hỏi: tôi có thể cách 1 bao xa? Phần còn lại của chương trả lời câu hỏi này năm lần, rồi gộp các câu trả lời lại.
