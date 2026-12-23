@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Proton signals of 20 records of the BMRB, and five measured traces: get them, and check the copies.
+"""Proton signals of 22 records of the BMRB, and five measured traces: get them, and check the copies.
 
 usage:
   python3 -I fetch.py DIR       download the records to DIR, compare their checksums, make extract/ again and compare it
@@ -22,7 +22,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 API = "https://api.bmrb.io/v2/entry/"
 FILES = "https://bmrb.io/ftp/pub/bmrb/metabolomics/entry_directories/"
-RECORDS = (259, 343, 526, 530, 545, 550, 554, 566, 576, 582, 584, 597, 604, 834, 944, 10006, 10031, 10032, 10190, 10204)
+RECORDS = (259, 343, 526, 530, 545, 550, 554, 566, 576, 582, 584, 597, 604, 834, 944, 10006, 10028, 10031, 10032, 10190, 10204, 10256)
 TRACES = (343, 550, 566, 597, 834)
 STEP = 0.002
 

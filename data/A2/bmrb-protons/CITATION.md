@@ -1,6 +1,6 @@
 # Citation
 
-Biological Magnetic Resonance Data Bank (BMRB), <https://bmrb.io>, 20 records of its metabolomics part, taken on 23 December 2026. The reference of the book is `bmrb2026`; the paper on the data bank is Hoch and colleagues, *Nucleic Acids Research* 51, D368 to D376 (2023), <https://doi.org/10.1093/nar/gkac1050>.
+Biological Magnetic Resonance Data Bank (BMRB), <https://bmrb.io>, 22 records of its metabolomics part, taken on 23 December 2026. The reference of the book is `bmrb2026`; the paper on the data bank is Hoch and colleagues, *Nucleic Acids Research* 51, D368 to D376 (2023), <https://doi.org/10.1093/nar/gkac1050>.
 
 ## Records
 
@@ -22,10 +22,12 @@ Biological Magnetic Resonance Data Bank (BMRB), <https://bmrb.io>, 20 records of
 | 000834 | 1,4-dimethylbenzene (p-xylene) | CDCl3 | Francisca Jofre, Mark Anderson, John Markley | 2011-10-20 | <https://doi.org/10.13018/BMSE000834> |
 | 000944 | ethyl 3-oxobutanoate | CDCl3 | Francisca Jofre, Mark Anderson, John Markley | 2012-04-13 | <https://doi.org/10.13018/BMSE000944> |
 | 010006 | vanillin | CDCl3; acetone | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010006> |
+| 010028 | 4-(hydroxymethyl)phenol (4-hydroxybenzyl alcohol) | CDCl3 | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010028> |
 | 010031 | acetovanillone | CDCl3 | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010031> |
 | 010032 | acetosyringone | CDCl3 | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010032> |
-| 010190 | a biphenyl of the lignin set, C21H28O4 | CDCl3; acetone; DMSO | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010190> |
+| 010190 | bis(2-hydroxy-3-methoxy-5-propylphenyl)methane, C21H28O4 (the record says "biphenyl methane") | CDCl3; acetone; DMSO | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010190> |
 | 010204 | 4-hydroxy-3,5-dimethoxybenzaldehyde (syringaldehyde) | CDCl3; acetone | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010204> |
+| 010256 | 3-phenylprop-2-en-1-ol (cinnamyl alcohol) | CDCl3 | John Ralph, Sally Ralph | 2009-05-26 | <https://doi.org/10.13018/BMSE010256> |
 
 ## Files
 
