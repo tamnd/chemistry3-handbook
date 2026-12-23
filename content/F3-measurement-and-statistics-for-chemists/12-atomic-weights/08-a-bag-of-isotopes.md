@@ -72,7 +72,7 @@ From the mean mass to the number of heavy coins, for the simulated coins. The sh
 :::
 
 | | Simulated A | Simulated B | Simulated C | Your A | Your B | Your C |
-| ------------ | --- | --- | --- | --- | --- | --- |
+| --------- | ---- | ---- | ---- | --- | --- | --- |
 | Display, g | 29 | 34 | 25 | | | |
 | Mean mass, g | 2.9 | 3.4 | 2.5 | | | |
 | Heavy coins, computed | 3.8 | 6.9 | 1.3 | | | |
