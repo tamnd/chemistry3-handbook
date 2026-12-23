@@ -1,0 +1,39 @@
+# P4, chapter 5. The reader slides the activation energy and the temperature, and reads the factor for ten degrees more. The window of
+# the graph goes along with the temperature. The still picture is figs/P4/p4-05-ten-degree-dial.py: 53 kJ/mol from 25 to 35 °C.
+inputs:
+  - key: e
+    label: {en: "Activation energy (kJ/mol)", vi: "Năng lượng hoạt hoá (kJ/mol)"}
+    min: 20
+    max: 140
+    step: 1
+    start: 53
+  - key: t
+    label: {en: "From this temperature (°C)", vi: "Từ nhiệt độ này (°C)"}
+    min: 0
+    max: 200
+    step: 5
+    start: 25
+readout:
+  - key: f
+    label: {en: "Factor for ten degrees more", vi: "Hệ số khi thêm mười độ"}
+    digits: 2
+say:
+  below:
+    en: "Ten degrees more make this reaction {f} times as fast. That is less than double: the barrier is too low for the rule at this place."
+    vi: "Thêm mười độ làm phản ứng này nhanh gấp {f} lần. Như vậy chưa đến gấp đôi: rào năng lượng quá thấp so với quy tắc ở nhiệt độ này."
+  two:
+    en: "Here the old rule is true. Now move the temperature and leave the barrier: the factor changes."
+    vi: "Ở đây quy tắc cũ đúng. Hãy đổi nhiệt độ và giữ nguyên rào năng lượng: hệ số sẽ thay đổi."
+  above:
+    en: "Ten degrees more make this reaction {f} times as fast. That is more than double."
+    vi: "Thêm mười độ làm phản ứng này nhanh gấp {f} lần. Như vậy là hơn gấp đôi."
+# By hand at 53 kJ/mol and 25 °C: 53000/8.314463 x 1.08839e-4 = 0.69379, and exp(0.69379) = 2.0013.
+checks:
+  - in: {e: 53, t: 25}
+    out: {f: 2.0013393267395396, say: two}
+  - in: {e: 132, t: 200}
+    out: {f: 2.002664772879698, say: two}
+  - in: {e: 30, t: 0}
+    out: {f: 1.594434232369759, say: below}
+  - in: {e: 103, t: 25}
+    out: {f: 3.851106851023467, say: above}

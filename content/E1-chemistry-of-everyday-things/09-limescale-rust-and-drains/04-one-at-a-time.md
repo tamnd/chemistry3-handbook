@@ -136,7 +136,7 @@ Three accidents and what comes first. The call goes to the poison centre or to t
 
 **Bad air.** Go out at once and take the others with you. Leave the bottles where they are. Call from outside. Nobody goes back in, not to close a cap and not to pour something away. If somebody is still inside, say so first when you call.
 
-**In the eye or on the skin.** Rinse at once with running water, for at least 20 minutes, and take off what is wet. This is what a poison centre says for the skin [@poisoncontroloven2026], and for the eye it says 15 to 20 minutes [@poisoncontrol2026]. It feels long. Somebody else can call while you rinse.
+**In an eye or on the skin.** Rinse at once with a lot of running water, and take off what is wet. Contact lenses come out if this is easy, and the water goes on. Somebody calls while you rinse, and you do not stop until they tell you to. If nobody can call, rinse first, and for a long time. For the skin a poison centre says at least 20 minutes [@poisoncontroloven2026], and for the eye at least 15 to 20 [@poisoncontrol2026].
 
 **Swallowed.** Call at once, and do not make the person throw up [@poisoncontrolfirstaid2026]. What burned on the way down burns again on the way up. Have the bottle in your hand when you call, because they will ask for the name on it.
 
@@ -144,7 +144,7 @@ If somebody has trouble breathing, collapses or cannot be woken, call the emerge
 
 ## Hazard and risk {#sec:scl-hazard}
 
-After so many warnings, should such bottles be in a house at all? Hazard is what a thing can do. Risk is how likely that is, with the way you use it. The hazard of a bleach is in the bottle, and you cannot change it. The risk is in the cupboard, in the bucket and in the habit, and all three are yours. A bottle that you did not buy has no risk at all. For most of the dirt in a home, water, dish soap, a cloth and some time are enough.
+After so many warnings, should such bottles be in a house at all? Hazard is what a thing can do. Risk is how likely that is, and how bad it would be, with the way you use it. The hazard of a bleach is in the bottle, and you cannot change it. The risk is in the cupboard, in the bucket and in the habit, and all three are yours. A bottle that you did not buy has no risk at all. For most of the dirt in a home, water, dish soap, a cloth and some time are enough.
 
 ::: check chk:one-at-a-time
 1. A stain does not go away with dish soap. A friend says: "Take more, or add something." What does @law:scl-like-the-dirt say, and what does @law:scl-one-at-a-time say?

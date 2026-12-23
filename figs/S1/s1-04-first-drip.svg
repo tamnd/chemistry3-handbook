@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-04-first-drip from figs/S1/s1-04-first-drip.py, function first_drip; fig:wet-first-drip -->
-<metadata id="m3-figure">{"name": "s1-04-first-drip", "source": "figs/S1/s1-04-first-drip.py", "function": "first_drip", "labels": ["fig:wet-first-drip"], "sha256": "376c4ef9c8d46775eb7e6b14daac619b4f8c00117193ead663ac8c6a7493adbd", "kind": "apparatus", "alt": "Five numbered pictures, each with a sieve on a yellow bowl. Violet cotton, pink wool, white kitchen paper and lined writing paper lie in the first four sieves, and drops fall from them into the bowl. In the fifth sieve lies a red plastic sheet with a puddle on top. No drop falls from it, and its bowl is empty."}</metadata>
+<metadata id="m3-figure">{"name": "s1-04-first-drip", "source": "figs/S1/s1-04-first-drip.py", "function": "first_drip", "labels": ["fig:wet-first-drip"], "sha256": "692be1d73c3c86d93ecb44f05be12c2e5764a7d924b40f9eb5c22e2617529b7f", "kind": "apparatus", "alt": "Five numbered pictures, each with a sieve on a yellow bowl. Violet cotton, pink wool, white kitchen paper and lined writing paper lie in the first four sieves, and drops fall from them into the bowl. In the fifth sieve lies a red plastic sheet with a puddle on top. No drop falls from it, and its bowl is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

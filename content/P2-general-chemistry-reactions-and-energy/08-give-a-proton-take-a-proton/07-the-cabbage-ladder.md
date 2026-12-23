@@ -26,7 +26,7 @@ The pictogram is the exclamation mark. It stands for two powders, washing soda a
 - **The scale:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it with a wet cloth, with the gloves on.
 - **Throw away:** pour one cup after another into the sink while the water runs. The acid cups foam when they meet the soda cups. The cabbage goes to the food waste, and the paper strips go into the bin.
-- **In an eye:** vinegar and lemon juice too. Take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** vinegar and lemon juice too. Rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, and call the poison centre [@pubchem2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

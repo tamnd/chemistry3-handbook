@@ -16,7 +16,7 @@ One more thing we have to know. Calcium carbonate has two common crystals with t
 
 ::: example ex:sea-omega-today (Is the shell safe today?)
 In the water near Hawaii in 2023 the calcium is $293.86 \times 35.00 = 10{,}285$ µmol/kg and the carbonate 215.4 µmol/kg. For aragonite at 25.75 °C and salinity 35, $K_\mathrm{sp} = 6.46\times10^{-7}$ [@jiang2015]. So
-$$ \Omega = \frac{(10.285\times10^{-3})(215.4\times10^{-6})}{6.46\times10^{-7}} = 3.43. $$
+$$ \Omega = \frac{(\qty{10.285e-3}{})(\qty{215.4e-6}{})}{\qty{6.46e-7}{}} = \qty{3.43}{}. $$
 The product is more than three times as large as it has to be. The shell does not dissolve.
 :::
 

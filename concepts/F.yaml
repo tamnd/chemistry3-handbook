@@ -52,6 +52,7 @@
 - id: atom-matrix
   term:
     en: atom matrix
+    vi: ma trận nguyên tử
   forms:
     en: [atom matrices]
   home: F1/03-balancing-as-algebra/01-the-atom-table
@@ -59,6 +60,7 @@
 - id: kernel-of-a-matrix
   term:
     en: kernel
+    vi: hạch
   forms:
     en: [kernels]
   home: F1/03-balancing-as-algebra/02-row-by-row
@@ -66,11 +68,13 @@
 - id: independent-reactions
   term:
     en: independent reactions
+    vi: phản ứng độc lập
   home: F1/03-balancing-as-algebra/03-how-many-answers
   prerequisites: [kernel-of-a-matrix]
 - id: conserved-quantity
   term:
     en: conserved quantity
+    vi: đại lượng bảo toàn
   forms:
     en: [conserved quantities]
   home: F1/03-balancing-as-algebra/05-what-never-changes
@@ -1156,6 +1160,7 @@
 - id: nonproprietary-name
   term:
     en: nonproprietary name
+    vi: tên chung
   forms:
     en: [nonproprietary names]
   home: F4/13-names-in-the-world/02-names-of-medicines
@@ -1163,6 +1168,7 @@
 - id: systematic-element-name
   term:
     en: systematic element name
+    vi: tên hệ thống của nguyên tố
   forms:
     en: [systematic element names]
   home: F4/13-names-in-the-world/01-naming-an-element

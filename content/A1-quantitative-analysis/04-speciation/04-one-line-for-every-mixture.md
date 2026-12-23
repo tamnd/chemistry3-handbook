@@ -28,12 +28,22 @@ The line for the lemonade, multiplied out, is an equation of the fifth degree in
 
 Bring everything to one side and call it the *surplus*, the plus charge minus the minus charge:
 $$ S(h) = [\ce{Na+}] + h - \bar{z}(h)\,c_\mathrm{T} - \frac{K_\mathrm{w}}{h} . $$ {#eq:spc-surplus}
-Now walk from pH 0 to pH 14 and watch the pieces. The sodium stays as it is. The oxonium $h$ falls. The hydroxide rises. And the mean charge? On the ladder of @fig:spc-ladder each rung is $K/h$. When $h$ falls, every rung grows, so at every rung the crowd moves on to the form that has lost one proton more. No molecule has a reason to go back. So $\bar{z}$ rises.
+Now walk from pH 0 to pH 14 and watch the pieces. The sodium stays as it is. The oxonium $h$ falls. The hydroxide rises. And the mean charge? On the ladder of @fig:spc-ladder each rung is $K/h$. When $h$ falls, every rung grows, so at every rung the crowd moves on to the form that has lost one proton more. No molecule has a reason to go back. So $\bar{z}$ rises (@der:spc-one-ph).
 
 All changes push the surplus the same way: down. A line that only falls can pass through zero once. And it does pass. At pH 0 the surplus is large and positive. At pH 14 it is negative, unless there is a great deal of sodium, and then it passes a little later (@fig:spc-one-crossing).
 
 ::: figure fig:spc-one-crossing {fig=a1-04-only-one-crossing width=1}
 The surplus of plus charge in 0.050 mol/L of citric acid, with no sodium, with 0.020 and with 0.100 mol/L. Each curve falls all the way and crosses zero once. The crossing is the pH.
+:::
+
+::: derivation der:spc-one-ph (The surplus only falls) {lean="none: a derivation on paper, from the weights of a mean"}
+*The mean charge.* Let $h$ fall to $h/r$, with $r > 1$. The form that has lost $i$ protons has $h^i$ below the line in @eq:spc-terms, so its term $t_i$ is multiplied by $r^i$.
+
+Before the change the mean is $\bar{z}$. The distances from a mean, each multiplied by its term, add up to zero:
+$$ \sum_i (i - \bar{z})\,t_i = 0 . $$
+After the change the terms are $r^i t_i$. Divide all of them by $r^{\bar{z}}$. This changes no share, and each term now has the factor $r^{\,i - \bar{z}}$. For a form above the old mean this factor is larger than 1, and for a form below it is smaller than 1. So the positive distances count for more than before and the negative ones for less. Their sum is now larger than zero, and this means that the new mean lies above $\bar{z}$.
+
+*The surplus.* When $h$ falls, $-\bar{z}\,c_\mathrm{T}$ falls, and so does $-K_\mathrm{w}/h$. The sodium stays. So $S$ falls at every step, and it is zero at one pH at most. For a large $h$ the surplus is positive. For a small $h$ the term $-K_\mathrm{w}/h$ makes it negative. Between them $S$ makes no jump, so there is exactly one such pH.
 :::
 
 This is more than a comfort for people who like proofs. It tells you how to search. If the surplus at your guess is positive, the pH is higher. If it is negative, the pH is lower. You never have to ask in which direction to go, and you cannot get lost.

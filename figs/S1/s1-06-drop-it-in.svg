@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure s1-06-drop-it-in from figs/S1/s1-06-drop-it-in.py, function drop_it_in; fig:flo-drop-it-in -->
-<metadata id="m3-figure">{"name": "s1-06-drop-it-in", "source": "figs/S1/s1-06-drop-it-in.py", "function": "drop_it_in", "labels": ["fig:flo-drop-it-in"], "sha256": "d3853382673c3f768305e880d8fe402bae71af9d41446f51b6c1bef6ca0b7d7b", "kind": "drawing", "alt": "A very wide clear tub with water. At the top of the water lie a huge pumpkin, a wooden board, a plastic bottle, an apple, a ball and a metal bowl. On the bottom lie a stone and a metal spoon."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-drop-it-in", "source": "figs/S1/s1-06-drop-it-in.py", "function": "drop_it_in", "labels": ["fig:flo-drop-it-in"], "sha256": "1c7e7e4b58a838ca1193dc2227f6f676b13cdb1a9453020558f69370b155991f", "kind": "drawing", "alt": "A very wide clear tub with water. At the top of the water lie a huge pumpkin, a wooden board, a plastic bottle, an apple, a ball and a metal bowl. On the bottom lie a stone and a metal spoon."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 68 138 L 170 138 L 170 202.56 L 68 202.56 Z M 68 138 "/>

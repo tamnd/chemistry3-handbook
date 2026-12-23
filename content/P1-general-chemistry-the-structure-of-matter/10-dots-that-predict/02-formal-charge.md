@@ -118,7 +118,7 @@ Carbon monoxide is a gas without colour or smell, and it is a poison that kills 
 *Charges.* C: $4 - 2 - 3 = -1$. O: $6 - 2 - 3 = +1$. The drawing puts the minus on carbon, although oxygen pulls harder.
 
 *Whole charges.* The two nuclei are 112.8 pm apart [@nistgeometry2022]. One electron charge at 100 pm gives 4.803 D. So whole charges would give
-$$ 4.803 \times \frac{112.8}{100} = 5.42 \text{ D}. $$
+$$ \qty{4.803}{} \times \frac{\qty{112.8}{}}{100} = \qty{5.42}{} \text{ D}. $$
 
 *Compare.* Measured is $0.112/5.42 = 0.021$ of it, about 2 percent. @fig:lew-formal-is-not-real shows the two.
 :::
