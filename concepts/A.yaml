@@ -72,13 +72,13 @@
     vi: chất chuẩn gốc
   forms:
     en: [primary standards]
-  home: A1/03-standards
+  home: A1/03-standards/02-a-solid-that-holds-still
   prerequisites: [standard-solution]
 - id: standardisation
   term:
     en: standardisation
     vi: sự chuẩn hoá
-  home: A1/03-standards
+  home: A1/03-standards/03-one-solution-measures-another
   prerequisites: [primary-standard]
 - id: speciation
   term:
@@ -136,7 +136,7 @@
     vi: lực ion
   forms:
     en: [ionic strengths]
-  home: A1/06-activity
+  home: A1/06-activity/02-a-cloud-round-an-ion
   prerequisites: [ion, amount-concentration]
 - id: ionic-atmosphere
   term:
@@ -144,15 +144,15 @@
     vi: khí quyển ion
   forms:
     en: [ionic atmospheres]
-  home: A1/06-activity
-  prerequisites: [ionic-strength]
+  home: A1/06-activity/02-a-cloud-round-an-ion
+  prerequisites: [ion]
 - id: mean-activity-coefficient
   term:
     en: mean activity coefficient
     vi: hệ số hoạt độ trung bình
   forms:
     en: [mean activity coefficients]
-  home: A1/06-activity
+  home: A1/06-activity/03-how-much-less-eager
   prerequisites: [ionic-strength]
 - id: edta
   term:

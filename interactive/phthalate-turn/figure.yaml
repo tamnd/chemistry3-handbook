@@ -1,0 +1,41 @@
+# A1, chapter 3. The hydrogen phthalate ion. A ring round one hydrogen atom marks the acid proton, the only one that a base takes in a titration
+# to pH 8 or 9. The places of the atoms are those of structures/hydrogen-phthalate.yaml, drawn from usual lengths and angles and not measured.
+# The still picture is figs/A1/a1-03-phthalate-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: face
+    label: {en: "You look at the ring from its edge (0) or its face (90)", vi: "Góc nhìn vòng: từ cạnh (0) hay từ mặt (90)"}
+    unit: "°"
+    digits: 0
+say:
+  front:
+    en: "You look at the face of the ring. The marked proton is the one that the base takes."
+    vi: "Bạn nhìn vào mặt của vòng. Proton được đánh dấu là proton mà base lấy đi."
+  edge:
+    en: "You look at the edge of the flat ring. Both groups with oxygen stand out of its plane."
+    vi: "Bạn nhìn vào cạnh của vòng phẳng. Hai nhóm có oxygen đều nhô ra khỏi mặt phẳng của vòng."
+  between:
+    en: "Turn on until the ring is a line, and see which atoms are left outside of it."
+    vi: "Xoay tiếp đến khi vòng thành một đường thẳng, rồi xem những nguyên tử nào nằm ngoài đường đó."
+# By hand: the flat side of the ring is the plane x, y of the record. A turn of 90 degrees shows its edge, and with a turn of a and a tilt of b
+# the angle is arcsin(cos a cos b): for 60 and 15 degrees arcsin(0.5 x 0.96593) = 28.88.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {face: 90, say: front}
+  - in: {turn: 90, tilt: 0}
+    out: {face: 0, say: edge}
+  - in: {turn: 60, tilt: 15}
+    out: {face: 28.87909401742761, say: between}
