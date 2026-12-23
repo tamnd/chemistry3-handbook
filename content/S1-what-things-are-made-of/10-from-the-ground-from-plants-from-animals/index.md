@@ -6,11 +6,11 @@ title: From the Ground, from Plants, from Animals
 The way back from a jumper.
 :::
 
-Mai has a new jumper. "Where does it come from?" asks grandfather.
+Mai has a new jumper. "Where does it come from?" asks Grandfather.
 
 "From the shop," says Mai.
 
-"And before that?" asks grandfather. Can you see it in the picture?
+"And before that?" asks Grandfather. Can you see it in the picture?
 
 ## Your guess
 

@@ -62,7 +62,7 @@ How much soap does a full surface need? A molecule in the crowd takes up about 0
 Say one drop of dish soap weighs 0.05 g, and a fifth of it is surfactant. That is a hundredth of a gram.
 
 One gram of soap has $2.0\times10^{21}$ molecules, and @sec:soa-count shows how to count them. A hundredth of a gram has $2.0\times10^{19}$, and we count the surfactant of the drop as if it were soap. Side by side the molecules cover
-$$ 2.0\times10^{19} \times \qty{0.20}{nm^2} = \qty{4.0}{m^2}. $$
+$$ \qty{2.0e19}{} \times \qty{0.20}{nm^2} = \qty{4.0}{m^2}. $$
 A dinner plate has about 0.10 m² on both sides together. So the surfactant in one drop of dish soap could cover about forty plates, one molecule thick. And it covers the 3.4 m² of edge that the fat of the whole dinner makes when it is broken into fine drops (@est:soa-fat-edge).
 
 Forty is a rough number. A dish liquid has wider heads than soap, and each of them covers more. But part of the molecules stay in the water and cover nothing.
