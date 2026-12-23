@@ -1,0 +1,11 @@
+# The ion of 4-bromobutan-1-ol bites its tail: the pair of the oxygen atom comes from behind to the carbon atom at the other end.
+id: bromobutanolate-closes
+name: the ion of 4-bromobutan-1-ol closes to oxolane
+states:
+  - smiles: "[O-:1][CH2:2][CH2:3][CH2:4][CH2:5][Br:6]"
+    xy: {1: [-0.15, 1.0], 2: [-1.0, 0.3], 3: [-0.55, -0.7], 4: [0.55, -0.7], 5: [1.0, 0.3], 6: [2.1, 0.7]}
+    arrows:
+      - {from: 1, to: 1-5}
+      - {from: 5-6, to: 6}
+  - smiles: "[O:1]1[CH2:2][CH2:3][CH2:4][CH2:5]1.[Br-:6]"
+    xy: {1: [0, 0.85], 2: [-0.809, 0.263], 3: [-0.5, -0.688], 4: [0.5, -0.688], 5: [0.809, 0.263], 6: [2.3, 0.2]}

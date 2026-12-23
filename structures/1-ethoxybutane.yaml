@@ -1,0 +1,15 @@
+id: 1-ethoxybutane
+name: 1-ethoxybutane
+formula: C6H14O
+charge: 0
+smiles: "CCCCOCC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, -0.214]
+    - [-1.732, 0.286]
+    - [-0.866, -0.214]
+    - [0, 0.286]
+    - [0.866, -0.214]
+    - [1.732, 0.286]
+    - [2.598, -0.214]

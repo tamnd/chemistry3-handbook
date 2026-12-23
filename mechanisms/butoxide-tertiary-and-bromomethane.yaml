@@ -1,0 +1,11 @@
+# The better plan for 2-methoxy-2-methylpropane: the crowded group is the alkoxide, and the carbon atom that is attacked is free.
+id: butoxide-tertiary-and-bromomethane
+name: the ion of 2-methylpropan-2-ol and bromomethane
+states:
+  - smiles: "[CH3:1][C:2]([CH3:6])([CH3:7])[O-:3].[CH3:4][Br:5]"
+    xy: {1: [-2, 0], 2: [-1, 0], 6: [-1, 1], 7: [-1, -1], 3: [0, 0], 4: [2.1, 0], 5: [3.25, 0]}
+    arrows:
+      - {from: 3, to: 3-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[CH3:1][C:2]([CH3:6])([CH3:7])[O:3][CH3:4].[Br-:5]"
+    xy: {1: [-2, 0], 2: [-1, 0], 6: [-1, 1], 7: [-1, -1], 3: [0, 0], 4: [0.8, 0.6], 5: [2.3, 0]}
