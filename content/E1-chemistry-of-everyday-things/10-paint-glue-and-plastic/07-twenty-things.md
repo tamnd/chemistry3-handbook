@@ -29,7 +29,7 @@ You look at twenty plastic things at home. For each one you write down what it d
 
 **The page.** Draw a table with six columns: the thing, clear or milky, stiff or soft, what it is for, my guess, the number.
 
-1. Choose the things with the adult. Take as many different ones as you can: a clear bottle for water, a white bottle of milk, a yoghurt cup, a lid, a bag, a box for the freezer, a disposable cup.
+1. Choose the things with the adult. Take as many different ones as you can: a clear bottle for a drink, a white bottle from the door of the refrigerator, a yoghurt cup. A lid, a bag, a box for the freezer and a disposable cup are good too.
 2. Look through the thing. Can you read a letter through it (clear), or only see light (milky)? If it is dyed, write "dyed".
 3. Press it gently. Does it spring back, does it stay bent, or does it not give way?
 4. Write down your guess with the help of the table under the lab, and only now look for the triangle. It is on the bottom, or near the edge.
