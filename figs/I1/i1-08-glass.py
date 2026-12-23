@@ -4,11 +4,11 @@ import math
 import random
 
 import numpy as np
-from _i1_08 import DOWN, MARK, OXYGEN, R3, UP, box, cross, page
-
 from chb.figlib import FULL, figure, tint
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
+
+from _i1_08 import DOWN, MARK, OXYGEN, R3, UP, box, ce, cross, page
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -175,7 +175,7 @@ def soda(c):
     c.circle((2.6, 1.15), 0.2, fill=OXYGEN, width=0.6)
     for x in (2.05, 3.15):
         el.atom(c, (x, 0.95), "Na", r=0.24, show="none")
-    c.label((3.55, 0.95), r"\ce{2 Na^+},\ \ce{O^{2-}}", pos="right", gap=0, size="footnotesize")
+    c.label((3.55, 0.95), r"2\,\mathrm{Na^{+}},\ \mathrm{O^{2-}}", pos="right", gap=0, size="footnotesize")
     c.arrow((2.6, 1.42), (2.6, 2.3), color="muted", width=1.2)
     c.arrow((5.5, y), (6.7, y), width=1.6)
     a, b = (9.05, y), (11.45, y)
@@ -188,7 +188,7 @@ def soda(c):
     big(*b)
     for p in ((10.25, y + 0.95), (10.25, y - 0.95)):
         el.atom(c, p, "Na", r=0.24, show="none")
-        c.label((p[0] + 0.25, p[1]), r"\ce{Na^+}", pos="right", gap=2, size="footnotesize")
+        c.label((p[0] + 0.25, p[1]), ce("Na^+"), pos="right", gap=2, size="footnotesize")
     c.text((2.6, 0.3), "one shared corner", pos="center", gap=0, size="footnotesize")
     c.text((10.25, 0.3), "two free corners", pos="center", gap=0, size="footnotesize")
 
@@ -212,7 +212,7 @@ def less_hot(c):
     for glass, colour, words, at in ((LEAD, DOWN, "lead glass", (410, 9.6)), (WINDOW, MARK, "window glass", (560, 13.4)),
                                      (BORO, UP, "borosilicate glass", (705, 8.6))):
         lo, hi = glass[3:]
-        for a, b, dash in ((max(400, where(glass, 14.9)), lo, "dashed"), (max(lo, where(glass, 14.9)), hi, "solid"), (hi, 1000, "dashed")):
+        for a, b, dash in ((max(400, where(glass, 14.9)), lo, "dashed"), (max(lo, where(glass, 14.9)), hi, "solid"), (hi, min(1000, where(glass, 3)), "dashed")):
             if b > a:
                 ts = np.linspace(a, b, 60)
                 c.path([f(t, stiff(glass, t)) for t in ts], color=colour, width=2.0, dash=dash)
@@ -244,7 +244,7 @@ def window_time(c):
     c.path([f(12, years(12)), f(26, years(26))], width=2.0, color=MARK)
     for v, words in ((math.log10(1 / 365.25), "one day"), (math.log10(800), "800 years, the age of a church"), (math.log10(4.54e9), "the age of the Earth")):
         c.segment(f(12, v), f(26, v), dash="dashed", color="muted", width=0.8)
-        c.text(f(12, v) if v > 1 else f(26, v), words, pos="above right" if v > 1 else "above left", gap=3, size="footnotesize", color="muted")
+        c.text(f(12, v) if v > 5 else f(26, v), words, pos="above right" if v > 5 else "above left", gap=3, size="footnotesize", color="muted")
     c.circle(f(church, math.log10(800)), 0.1, fill=DOWN, width=0.6)
     c.label(f(church, math.log10(800)), r"\text{about 480 °C}", pos="below right", gap=5, size="footnotesize", color=DOWN)
     c.circle(f(24, years(24)), 0.12, fill=UP, width=0.6)

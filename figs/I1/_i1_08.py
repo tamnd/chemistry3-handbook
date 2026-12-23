@@ -5,11 +5,13 @@ computed one.
 """
 
 import importlib.util
+import itertools
 import math
 import os
+import random
+import re
 
 import numpy as np
-
 from chb.figlib import elements as el
 from chb.figlib import tint
 
@@ -33,6 +35,15 @@ OXYGEN = el.colour("O")
 R3 = math.sqrt(3)
 
 
+def ce(formula):
+    """A formula as TeX math, for the figures have no mhchem: ce("SiO4^4-"), ce("E=O"), ce("NaAlSi2O6.H2O")."""
+    body, _, charge = formula.partition("^")
+    body = re.sub(r"(?<=[A-Za-z)])(\d+)", r"_{\1}", body)
+    for sign, tex in (("-", "{-}"), ("=", "{=}"), (".", r"\cdot ")):
+        body = body.replace(sign, tex)
+    return rf"\mathrm{{{body}}}" + (f"^{{{charge}}}" if charge else "")
+
+
 def surveys():
     """The surveys of the data set blood-lead: (first year, last year, median, 95th percentile)."""
     return _load("blood-lead").read()
@@ -52,6 +63,10 @@ def page(c, width, height):
 
 def box(c, x0, y0, x1, y1, fill="#F4F6F8", color="muted", width=0.6):
     c.rounded_rect(x0, y0, x1, y1, 0.12, fill=fill, color=color, width=width)
+
+
+def rect(c, x0, y0, x1, y1, fill=None, color="ink", width=0.9):
+    c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], fill=fill, color=color, width=width)
 
 
 def cross(c, x0, y0, x1, y1, width=2.6):
@@ -108,6 +123,60 @@ def near(points, limit):
     p = np.array(points, float)
     d = np.linalg.norm(p[:, None] - p[None], axis=2)
     return [(i, j) for i in range(len(p)) for j in range(i + 1, len(p)) if d[i, j] <= limit]
+
+
+def triatomic(c, x, y, s="C", turn=0.0, r=0.2, arm=0.55, show="mark"):
+    """A molecule O=E=O around (x, y)."""
+    u, v = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+    for q in (-1, 1):
+        for d in (-0.05, 0.05):
+            c.segment((x - d * v, y + d * u), (x + q * arm * u - d * v, y + q * arm * v + d * u), width=1.0, color="#6B7280")
+    for q in (-1, 1):
+        el.atom(c, (x + q * arm * u, y + q * arm * v), "O", r=r, show=show)
+    el.atom(c, (x, y), s, r=r * 1.15, show="none")
+
+
+def net(c, x, y, nx, ny, s, middle="Si", r=0.2, seed=3, shake=0.05, tails=True, ghost=False):
+    """A frame drawn flat: a middle atom at each point of a grid with its lower left corner at (x, y), oxygen on each bond."""
+    rng = random.Random(seed)
+    at = {(i, j): (x + s * i + rng.uniform(-shake, shake), y + s * j + rng.uniform(-shake, shake)) for i in range(nx) for j in range(ny)}
+    ends = []
+    for (i, j), p in at.items():
+        for di, dj in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+            q = at.get((i + di, j + dj))
+            if q is None and tails:
+                q = (p[0] + 0.62 * s * di, p[1] + 0.62 * s * dj)
+                c.segment(p, q, color="#6B7280", width=1.4)
+                ends.append((p[0] + 0.5 * s * di, p[1] + 0.5 * s * dj))
+            elif q is not None and (di, dj) in ((1, 0), (0, 1)):
+                c.segment(p, q, color="#6B7280", width=1.4)
+                ends.append(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
+    for p in ends:
+        el.atom(c, p, "O", r=0.62 * r, show="none")
+    for p in at.values():
+        if ghost:
+            c.circle(p, r, fill=tint(el.colour(middle), 0.5), color="ink", width=0.6, dash="dashed")
+        else:
+            el.atom(c, p, middle, r=r, show="none")
+    return at
+
+
+def cage():
+    """The 60 atoms of the cage in pm, with 146 on the rings of five and 140 between the rings of six, and those rings of five."""
+    g = (1 + math.sqrt(5)) / 2
+    v = [np.array(q, float) for a, b in itertools.product((-1, 1), repeat=2) for q in ((0, a, b * g), (a, b * g, 0), (b * g, 0, a))]
+    edge = 140 + 2 * 146
+    v = [p * edge / 2 for p in v]
+    atoms, fives = [], []
+    for p in v:
+        ring = []
+        for q in v:
+            if 0 < np.linalg.norm(p - q) < edge * 1.01:
+                ring.append(len(atoms))
+                atoms.append(p + (q - p) * 146 / edge)
+        fives.append(ring)
+    assert len(atoms) == 60 and all(len(r) == 5 for r in fives)
+    return atoms, fives
 
 
 # ------------------------------------------------------------------------------------ tetrahedra, seen from above

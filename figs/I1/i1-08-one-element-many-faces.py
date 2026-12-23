@@ -5,11 +5,11 @@ import math
 import random
 
 import numpy as np
-from _i1_08 import DOWN, MARK, NUMBER, UP, box, model, near, page, say
-
 from chb.figlib import FULL, figure, photo, tint
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
+
+from _i1_08 import DOWN, MARK, NUMBER, UP, box, cage, ce, model, near, page, say
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -50,24 +50,6 @@ def graphite(x, z, layers):
     return [p for n in range(layers) for p in sheet(x, z, (n - (layers - 1) / 2) * GAP, n % 2)]
 
 
-def cage():
-    """The 60 atoms of the cage in pm, with 146 on the rings of five and 140 between the rings of six, and those rings of five."""
-    g = (1 + math.sqrt(5)) / 2
-    v = [np.array(q, float) for a, b in itertools.product((-1, 1), repeat=2) for q in ((0, a, b * g), (a, b * g, 0), (b * g, 0, a))]
-    edge = 140 + 2 * 146
-    v = [p * edge / 2 for p in v]
-    atoms, fives = [], []
-    for p in v:
-        ring = []
-        for q in v:
-            if 0 < np.linalg.norm(p - q) < edge * 1.01:
-                ring.append(len(atoms))
-                atoms.append(p + (q - p) * 146 / edge)
-        fives.append(ring)
-    assert len(atoms) == 60 and all(len(r) == 5 for r in fives)
-    return atoms, fives
-
-
 def tidy(points, limit, least=2):
     """The points that have at least so many neighbours."""
     while True:
@@ -105,9 +87,9 @@ def own_bond(c):
             c.polygon([a, (b[0], a[1]), b, (a[0], b[1])], fill=fill, width=0.7)
             c.label(((a[0] + b[0]) / 2, b[1]), say(v, printed), pos="above", gap=2, size="footnotesize")
         two = o is not None
-        c.label(f(x + 0.33, 0), rf"\ce{{{s}-{s}}}", pos="below", gap=4, size="footnotesize")
+        c.label(f(x + 0.33, 0), ce(f"{s}-{s}"), pos="below", gap=4, size="footnotesize")
         if two:
-            c.label(f(x + 1.05, 0), rf"\ce{{{s}-O}}", pos="below", gap=4, size="footnotesize")
+            c.label(f(x + 1.05, 0), ce(f"{s}-O"), pos="below", gap=4, size="footnotesize")
     for x, fill, words in ((1.6, tint(MARK, 0.15), "to its own kind"), (5.6, tint("#B45309", 0.72), "to oxygen")):
         c.polygon([(x, 0.1), (x + 0.28, 0.1), (x + 0.28, 0.34), (x, 0.34)], fill=fill, width=0.5)
         c.text((x + 0.38, 0.22), words, pos="right", gap=0, size="footnotesize")
@@ -128,7 +110,7 @@ def faces(c):
         if words:
             c.text((x, 0.85), words, pos="center", gap=0, size="footnotesize")
         else:
-            c.label((x, 0.85), r"\ce{C60}", pos="center", gap=0, size="footnotesize")
+            c.label((x, 0.85), ce("C60"), pos="center", gap=0, size="footnotesize")
         c.text((x, 0.32), f"{n} neighbours", pos="center", gap=0, size="footnotesize", color="muted")
 
 
@@ -149,11 +131,11 @@ def two_blocks(c):
     c.label((5.55 + 250 * k, 0.25), r"250\ \mathrm{pm}", pos="right", gap=4, size="footnotesize")
 
 
-@figure("i1-08-photo-graphite-stm", size=(0.6 * FULL, 3.1), kind="photograph",
+@figure("i1-08-photo-graphite-stm", size=(0.48 * FULL, 2.9), kind="photograph",
         alt="A grey picture of the surface of graphite. Bright round spots stand in a regular pattern, each with six others "
             "around it at equal distances.")
 def graphite_stm(c):
-    photo.show(c, photo.read("graphite-stm"), 2.54 * 0.6 * FULL - 0.1)
+    photo.show(c, photo.read("photos/graphite-stm"), 6.35)
 
 
 @figure("i1-08-cage-of-sixty", size=(0.85 * FULL, 2.7), kind="molecule-3d",
@@ -323,7 +305,7 @@ def forever(c):
     lines = ((r"At 25 °C and the pressure of the air, diamond lies", r"higher than graphite."),
              (r"So a diamond turns into graphite within some thousand years.",),
              (r"Diamond stays forever because its bonds are the", r"strongest there are."),
-             (r"In a fire a diamond can burn to $\ce{CO2}$.",),
+             (r"In a fire a diamond can burn to $\mathrm{CO_{2}}$.",),
              (r"Diamond and graphite are two isotopes of carbon.",))
     y = 5.75
     for i, words in enumerate(lines, 1):

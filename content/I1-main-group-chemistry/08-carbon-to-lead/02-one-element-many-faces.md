@@ -40,7 +40,7 @@ Diamond (left) and graphite (right) at one scale. In diamond every direction has
 
 One sheet by itself also exists. @fig:sil-photo-sheet is a picture of the top sheet of a piece of graphite. And if you put rings of *five* between the rings of six, the sheet cannot stay flat. It bends, and with twelve rings of five it closes to a ball. In 1985 Robert Curl, Harold Kroto and Richard Smalley found such a ball of sixty atoms and named it after Buckminster Fuller, an architect who built domes of this kind [@nobelfullerene1996].
 
-::: figure fig:sil-photo-sheet {fig=i1-08-photo-graphite-stm width=0.6}
+::: figure fig:sil-photo-sheet {fig=i1-08-photo-graphite-stm width=0.48}
 The surface of graphite, felt with a fine tip that moves over it. Photograph: see the list of pictures.
 :::
 

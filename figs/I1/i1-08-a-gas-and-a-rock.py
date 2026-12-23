@@ -4,12 +4,28 @@ import math
 import random
 
 import numpy as np
-from _i1_08 import DOWN, MARK, NUMBER, UP, box, cross, model, near, page, quartz, say, step
-
 from chb.figlib import FULL, figure, table, tint
 from chb.figlib import chem as ch
 from chb.figlib import elements as el
 from chb.figlib import physics as ph
+
+from _i1_08 import (
+    DOWN,
+    MARK,
+    NUMBER,
+    UP,
+    box,
+    ce,
+    cross,
+    model,
+    near,
+    net,
+    page,
+    quartz,
+    say,
+    step,
+    triatomic,
+)
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -17,42 +33,6 @@ NINE = 0.9 * FULL
 CO = 327.4         # kJ/mol: the single bond of methanol, from Volume P1
 CO2, SIO2 = 2 * NUMBER["C=O in CO2"], 2 * NUMBER["Si=O in SiO2 gas"]
 CO_FRAME, SIO_FRAME = 4 * CO, 4 * NUMBER["Si-O in quartz"]
-
-
-def triatomic(c, x, y, s="C", turn=0.0, r=0.2, arm=0.55, show="mark"):
-    """A molecule O=E=O around (x, y)."""
-    u, v = math.cos(math.radians(turn)), math.sin(math.radians(turn))
-    for q in (-1, 1):
-        for d in (-0.05, 0.05):
-            c.segment((x - d * v, y + d * u), (x + q * arm * u - d * v, y + q * arm * v + d * u), width=1.0, color="#6B7280")
-    for q in (-1, 1):
-        el.atom(c, (x + q * arm * u, y + q * arm * v), "O", r=r, show=show)
-    el.atom(c, (x, y), s, r=r * 1.15, show="none")
-
-
-def net(c, x, y, nx, ny, s, middle="Si", r=0.2, seed=3, shake=0.05, tails=True, ghost=False):
-    """A frame drawn flat: a middle atom at each point of a grid with its lower left corner at (x, y), oxygen on each bond."""
-    rng = random.Random(seed)
-    at = {(i, j): (x + s * i + rng.uniform(-shake, shake), y + s * j + rng.uniform(-shake, shake)) for i in range(nx) for j in range(ny)}
-    ends = []
-    for (i, j), p in at.items():
-        for di, dj in ((1, 0), (0, 1), (-1, 0), (0, -1)):
-            q = at.get((i + di, j + dj))
-            if q is None and tails:
-                q = (p[0] + 0.62 * s * di, p[1] + 0.62 * s * dj)
-                c.segment(p, q, color="#6B7280", width=1.4)
-                ends.append((p[0] + 0.5 * s * di, p[1] + 0.5 * s * dj))
-            elif q is not None and (di, dj) in ((1, 0), (0, 1)):
-                c.segment(p, q, color="#6B7280", width=1.4)
-                ends.append(((p[0] + q[0]) / 2, (p[1] + q[1]) / 2))
-    for p in ends:
-        el.atom(c, p, "O", r=0.62 * r, show="none")
-    for p in at.values():
-        if ghost:
-            c.circle(p, r, fill=tint(el.colour(middle), 0.5), color="ink", width=0.6, dash="dashed")
-        else:
-            el.atom(c, p, middle, r=r, show="none")
-    return at
 
 
 @figure("i1-08-three-views-quartz", size=(FULL, 2.35), panels=3, kind="three-views",
@@ -136,13 +116,13 @@ def what_breaks(c):
             step(c, x + 2.5, low, low + k * e, say(e, p, 0, 0.6), pos="right", at=0.55, width=2.6, size="")
         else:
             c.label((x + 2.7, low + k * e), say(e, p, 0, 0.6), pos="above", gap=3, color=UP)
-        c.text((x + 1.3, 0.3), words, pos="center", gap=0, size="footnotesize")
+        c.text((x + 1.3, 0.16), words, pos="center", gap=0, size="footnotesize")
         for a, (dx, dy, t) in enumerate(((3.9, 0.45, 25), (5.0, 0.55, -40))):
             y0 = low + k * e
             triatomic(c, x + dx, y0 + dy + 0.12 * a, "C" if i == 0 else "Si", turn=t, r=0.15, arm=0.42, show="none")
     for a, b, t in ((0.55, 1.08, 15), (1.5, 1.08, -15), (2.45, 1.08, 15), (0.55, 0.7, -15), (1.5, 0.7, 15), (2.45, 0.7, -15)):
         triatomic(c, a, b, "C", turn=t, r=0.1, arm=0.29, show="none")
-    net(c, 6.3 + 0.55, 0.78, 4, 1, 0.5, r=0.12, shake=0.02)
+    net(c, 6.3 + 0.55, 0.86, 4, 1, 0.5, r=0.12, shake=0.02)
     c.text((w - 0.05, low + 0.15), "kJ/mol", pos="above left", gap=0, size="footnotesize")
 
 
@@ -275,5 +255,5 @@ def check_gas(c):
         assert abs(2 * m - 4 * s) > 60 and (2 * m > 4 * s) == (best == "molecule")
     assert abs(2 * 600 - 4 * 290) < 60
     table.Table(c, rows, at=(0, 0), head=[r"\mathrm{A}", r"\mathrm{B}", r"\mathrm{C}", r"\mathrm{D}"],
-                    left=[r"\ce{E=O}", r"\ce{E-O}"], widths=[1.8] * 4)
+                    left=[ce("E=O"), ce("E-O")], widths=[1.8] * 4)
     c.text((0, -1.35), "each price may be wrong by 10", pos="right", gap=0, size="footnotesize")

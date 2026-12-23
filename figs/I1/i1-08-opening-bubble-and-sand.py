@@ -3,10 +3,10 @@
 import math
 import random
 
-from _i1_08 import page
-
 from chb.figlib import FULL, figure
 from chb.figlib import elements as el
+
+from _i1_08 import page
 
 COLOURS = "real"   # dark mode of the site keeps them
 

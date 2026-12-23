@@ -4,10 +4,25 @@ import math
 import random
 
 import numpy as np
-from _i1_08 import FACE, MARK, OXYGEN, R3, box, chain, double, model, page, ring, shared, sheet, tri
-
 from chb.figlib import FULL, figure, tint
 from chb.figlib import elements as el
+
+from _i1_08 import (
+    FACE,
+    MARK,
+    OXYGEN,
+    R3,
+    box,
+    ce,
+    chain,
+    double,
+    model,
+    page,
+    ring,
+    shared,
+    sheet,
+    tri,
+)
 
 COLOURS = "real"   # dark mode of the site keeps them
 
@@ -44,15 +59,15 @@ def ion(c, p, s, r=0.17):
 
 # the nine minerals: name, formula, hardness, silicon (with aluminium in tetrahedra), their oxygen, shared corners, pattern
 NINE = (
-    ("forsterite", r"\ce{Mg2SiO4}", "7", 1, 4, 0, [((0, 0), 90)]),
-    ("thortveitite", r"\ce{Sc2Si2O7}", "6 to 7", 2, 7, 1, [((-0.5, 0), 180), ((0.5, 0), 0)]),
-    ("beryl", r"\ce{Be3Al2Si6O18}", "7.5 to 8", 6, 18, 2, ring(6)),
-    ("wollastonite", r"\ce{CaSiO3}", "4.5 to 5", 1, 3, 2, chain(5)),
-    ("tremolite", r"\ce{Ca2Mg5Si8O22(OH)2}", "5 to 6", 8, 22, 2.5, double(4)),
-    ("talc", r"\ce{Mg3Si4O10(OH)2}", "1", 4, 10, 3, sheet(4, 3)),
-    ("muscovite", r"\ce{KAl2(Si3Al)O10(OH)2}", "2.5", 4, 10, 3, sheet(4, 3)),
-    ("albite", r"\ce{NaAlSi3O8}", "6 to 6.5", 4, 8, 4, None),
-    ("quartz", r"\ce{SiO2}", "7", 1, 2, 4, None),
+    ("forsterite", ce("Mg2SiO4"), "7", 1, 4, 0, [((0, 0), 90)]),
+    ("thortveitite", ce("Sc2Si2O7"), "6 to 7", 2, 7, 1, [((-0.5, 0), 180), ((0.5, 0), 0)]),
+    ("beryl", ce("Be3Al2Si6O18"), "7.5 to 8", 6, 18, 2, ring(6)),
+    ("wollastonite", ce("CaSiO3"), "4.5 to 5", 1, 3, 2, chain(5)),
+    ("tremolite", ce("Ca2Mg5Si8O22(OH)2"), "5 to 6", 8, 22, 2.5, double(4)),
+    ("talc", ce("Mg3Si4O10(OH)2"), "1", 4, 10, 3, sheet(4, 3)),
+    ("muscovite", ce("KAl2(Si3Al)O10(OH)2"), "2.5", 4, 10, 3, sheet(4, 3)),
+    ("albite", ce("NaAlSi3O8"), "6 to 6.5", 4, 8, 4, None),
+    ("quartz", ce("SiO2"), "7", 1, 2, 4, None),
 )
 assert all(abs(o / si - (4 - s / 2)) < 1e-9 for _, _, _, si, o, s, _ in NINE)
 _r = 1 / R3
@@ -114,7 +129,7 @@ def one_tetrahedron(c):
     tri(c, (11.2, 2.5), 90, 2.5, corners=0.13, dots=0.13, width=1.2)
     for x, words in ((2.2, "balls"), (6.7, "a solid"), (11.2, "from above")):
         c.text((x, 0.3), words, pos="center", gap=0, size="footnotesize")
-    c.label((4.05, 4.6), r"\ce{SiO4^{4-}}", pos="center", gap=0)
+    c.label((4.05, 4.6), ce("SiO4^4-"), pos="center", gap=0)
 
 
 @figure("i1-08-silicate-counter", size=(FULL, 3.55), kind="crystal",
@@ -156,7 +171,7 @@ def threads(c):
     # the piece that repeats is two triangles long
     x = 3.85 - 0.0 * s
     c.path([(x - s, 1.02), (x + s, 1.02), (x + s, 3.78), (x - s, 3.78), (x - s, 1.02)], dash="dashed", color="#BE123C", width=1.4)
-    c.label((x + s, 0.95), r"\ce{Si4O11}", pos="below left", gap=3, size="footnotesize", color="#BE123C")
+    c.label((x + s, 0.95), ce("Si4O11"), pos="below left", gap=3, size="footnotesize", color="#BE123C")
     c.text((0.2, 5.5), "single chain", pos="right", gap=0, size="footnotesize")
     c.text((0.2, 0.55), "double chain", pos="right", gap=0, size="footnotesize")
     rng = random.Random(9)
@@ -253,8 +268,8 @@ def rooms(c):
         alt="Four minerals with their formulas: zircon ZrSiO4, enstatite MgSiO3, kaolinite Al2Si2O5(OH)4, analcime NaAlSi2O6 with one H2O.")
 def read_formula(c):
     page(c, 0.9 * FULL, 1.15)
-    for i, (name, tex) in enumerate((("zircon", r"\ce{ZrSiO4}"), ("enstatite", r"\ce{MgSiO3}"),
-                                     ("kaolinite", r"\ce{Al2Si2O5(OH)4}"), ("analcime", r"\ce{NaAlSi2O6.H2O}"))):
+    for i, (name, tex) in enumerate((("zircon", ce("ZrSiO4")), ("enstatite", ce("MgSiO3")),
+                                     ("kaolinite", ce("Al2Si2O5(OH)4")), ("analcime", ce("NaAlSi2O6.H2O")))):
         x = 0.1 + 6.05 * (i % 2)
         y = 1.55 - 1.4 * (i // 2)
         box(c, x, y, x + 5.85, y + 1.2)
