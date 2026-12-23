@@ -72,7 +72,7 @@ Now let the winter come to a lake. The air cools the top. The colder water is de
 A lake in autumn and in winter. (a) Water that has cooled at the top sinks, and the lake is mixed. (b) Under the ice the coldest water is on top, and the densest, near 4 °C, lies at the bottom.
 :::
 
-The ice is a lid. It keeps the wind away, and the heat of the lake leaves slowly. The water near the bottom stays a little warmer than the water under the ice [@usgslakes2018], and there the fish wait for spring. A shallow pond can still freeze to its ground, if the winter is long.
+The ice is a lid. It keeps the wind away, and the heat of the lake leaves slowly. The water near the bottom stays a little warmer than the water under the ice [@usgslakes2018], and there the fish wait for spring [@noaafish2026]. A shallow pond can still freeze to its ground, if the winter is long.
 
 ::: figure fig:ice-burst-pipe-story {fig=s14-10-burst-pipe-story width=1}
 What happens to a pipe that is full and closed. The ice needs 9 percent more room and finds none. It presses on the wall, and the wall gives way. The water runs out only when the ice melts.

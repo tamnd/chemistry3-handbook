@@ -8,7 +8,7 @@ Two glasses. In the left one a cube of ice floats in water. In the right one a p
 
 In January a lake is closed. A sheet of ice lies on it, and people skate. Under the ice the water is liquid, and fish swim there until spring.
 
-You have seen this so often that it does not look strange any more. But think of a tea light that has burned for a while. The clear, melted wax is on top, and the solid wax lies below it. So it is with nearly all substances: the solid is heavier than the same volume of its liquid, and it sinks. If water did the same, each cold night would send ice to the ground of the lake, and the ice would grow from there to the top.
+You have seen this so often that it does not look strange any more. But think of a tea light that has burned for a while. The clear, melted wax is on top, and the solid wax lies below it. So it is with nearly all substances: the solid is heavier than the same volume of its liquid, and it sinks. A common wax has 0.85 g for each cubic centimetre as a solid and 0.74 g when it is hot and liquid [@silvanava2022]. If water did the same, each cold night would send ice to the ground of the lake, and the ice would grow from there to the top.
 
 Water does more strange things. It has the smallest molecule of all the liquids in your kitchen, and yet it boils at a higher temperature than alcohol. It climbs up in a paper towel. Small insects can stand on it. One reason is behind all of this, and you have met its trace already: ethanol boils 103 degrees higher than an ether made of the same atoms (@ex:gec-same-size). **Why does the ice of a lake not sink?**
 
