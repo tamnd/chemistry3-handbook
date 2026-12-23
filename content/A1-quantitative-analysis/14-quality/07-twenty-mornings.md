@@ -23,7 +23,7 @@ You need a small clean plastic bottle with a tight cap and about 50 g of tap wat
 Read this first. The danger is a small coin and a small battery on a table for three weeks.
 
 - **Who is there:** no child under six years and no animal is in the room while the scale and the coin are on the table.
-- **The coin:** a small child can choke on it. After each weighing it goes with the scale to a place that no small child can reach. If somebody has swallowed a coin or chokes on one, call the emergency number at once, and do not make the person vomit.
+- **The coin:** a small child can choke on it. After each weighing it goes with the scale to a place that no small child can reach. If somebody has swallowed a coin or chokes on one, call the emergency number at once, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **The scale:** it can have a button battery in it, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed for the whole lab. If a child has swallowed a battery, call the emergency number of your country at once, and do not make the child vomit.
 - **Your number:** write the emergency number and the number of the poison centre here before you start: ______ and ______.
 - **The bottle:** write "Lab, not a drink" and the date on its label before the water goes in. Dry the bottle and your hands before the bottle comes near the scale. Use a scale with a battery and none with a plug.

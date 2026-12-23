@@ -9,3 +9,5 @@ url: "https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Analytical_Ch
 accessed: 2026-12-23
 open: true
 note: "The author is David Harvey. Licence CC BY-NC-SA 4.0: only numbers are taken, in our own words. Its sampling constant for the ash is printed as 6.06; it follows from rounded steps, and without them it is 6.04."
+uses:
+  A1/14: "Section 15.4, control charts with their rules and Shewhart; Section 14.2, the plan with eight runs for seven conditions."
