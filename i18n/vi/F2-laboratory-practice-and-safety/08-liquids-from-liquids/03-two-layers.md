@@ -21,7 +21,7 @@ Mục này nói về hai chỗ ấy. Mục sau nói về sự lựa chọn.
 Hai chất lỏng nằm thành hai lớp khi các hạt của ít nhất một chất giữ lấy nhau chặt hơn nhiều so với giữ các hạt của chất kia. Nước là trường hợp thường gặp. Ở @fig:dis-why-two-layers, một phân tử nước đi lạc vào hexane, và ở đó không có gì cho nó được những thứ mà các phân tử bên cạnh đã cho nó. Không phải hexane đẩy nước ra (@mis:sti-oil-pushes). Chính nước giữ nó lại.
 
 ::: figure fig:dis-why-two-layers {fig=f2-08-why-two-layers width=0.8}
-Ranh giới giữa nước và hexane, vẽ phác. Các đường đứt là lực kéo giữa những phân tử nước ở cạnh nhau. Phân tử trong vòng tròn thì không có lực nào như vậy.
+Ranh giới giữa nước và hexane, vẽ phác. Các đường nét đứt là lực kéo giữa những phân tử nước ở cạnh nhau. Phân tử trong vòng tròn thì không có lực nào như vậy.
 :::
 
 Điều đó cho bạn biết là *có* hai lớp. Nó không cho bạn biết lớp nào ở trên. Muốn biết điều này thì chỉ một con số là đáng kể, và nó chẳng liên quan gì đến lực kéo giữa các hạt: khối lượng của một mililít. Chất lỏng nào có khối lượng riêng lớn hơn thì đi xuống dưới.

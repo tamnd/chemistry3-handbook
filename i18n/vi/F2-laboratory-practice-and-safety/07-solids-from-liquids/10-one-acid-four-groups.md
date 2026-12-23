@@ -21,7 +21,7 @@ reviewed_by: ""
 - **Mối nguy hiểm: thuỷ tinh đang bị hút.** Người đã qua đào tạo xem bình có vết nứt không, rồi máy bơm mới chạy (@sec:cry-suction).
 - **Đeo:** tất cả những người trong phòng đeo kính bảo hộ kín, suốt thời gian làm và cả lúc rửa đồ, cùng với áo choàng và loại găng tay mà phòng thí nghiệm quy định.
 - **Dính vào mắt:** rửa ngay dưới vòi nước chảy với thật nhiều nước, gọi số cấp cứu hoặc trung tâm chống độc trong lúc đang rửa, và không ngừng rửa cho đến khi họ bảo ngừng. Dính vào da: rửa sạch bằng nước và xà phòng, và báo cho người đã qua đào tạo.
-- **Nếu có người đã nuốt phải:** gọi ngay số cấp cứu hoặc trung tâm chống độc, và báo cho người đã qua đào tạo. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.
+- **Nếu có người đã nuốt phải:** gọi ngay số cấp cứu hoặc trung tâm chống độc, và báo cho người đã qua đào tạo. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 - **Đổ bỏ:** nước cái, nước rửa, giấy lọc và tinh thể thì cho vào các thùng mà phòng thí nghiệm quy định. Không đổ gì vào bồn rửa, và không mang gì về nhà.
 
 :::

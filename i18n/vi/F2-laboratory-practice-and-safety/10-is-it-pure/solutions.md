@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:when-the-number-lies
-1. Trong 20 giây khối nóng lên 2 °C. Số đọc cao hơn 2 °C.
+1. Trong 20 giây khối nóng lên 2 °C. Số đọc cao hơn thật 2 °C.
 2. Có thể lần đun nhanh đã làm số đọc thứ hai cao quá, vì bột chậm hơn khối. Hoặc chất rắn phân huỷ khi nóng, và lần đun chậm cho nó đủ thời gian để tự tạo ra những phân tử lạ. Một chất rắn tinh khiết đã biết có cùng điểm nóng chảy, đặt trong cùng khối ấy với cùng tốc độ, sẽ phân biệt được hai trường hợp. Nếu nó cũng cho số quá cao thì lí do là tốc độ. Làm nóng chảy lại chính cái ống ấy cũng giúp được, vì một chất rắn phân huỷ thì lần sau nóng chảy thấp hơn.
 3. "Nó không phải là aspirin" là câu chắc chắn, vì mọi giá trị của aspirin trong mục này đều trên 130 °C. "Nó là benzoic acid" thì không suy ra được, vì nhiều chất rắn nóng chảy ở gần 122 °C. "Nó tinh khiết" thì có khả năng cao mà không chắc, vì hai chất rắn cùng nóng chảy ở điểm thấp nhất cũng có thể cho một khoảng gọn.
 4. Nó hỏi lại đúng câu hỏi cũ. Điều gì đã đánh lừa điểm nóng chảy thứ nhất, chẳng hạn một hỗn hợp eutectic hoặc một chất khác nóng chảy ở cùng nhiệt độ, thì cũng đánh lừa điểm nóng chảy thứ hai theo đúng cách ấy. Nhân chứng thứ hai phải nhìn vào một tính chất khác.
@@ -68,7 +68,7 @@ Ví dụ: "Benzoic acid, mẫu 1. Bắt đầu ướt 121,0 °C, trong 121,9 °C
 ::: solution exr:mel-mp-ok
 Một dòng mà người khác dùng được có năm phần: đó là mẫu nào, hai đầu của khoảng, tốc độ, cái ống đặt bên cạnh, và những gì khác đã thấy. Mấy chữ "đnc ổn" không có phần nào trong số ấy. Đó là một lời phán xét, và người đọc không kiểm tra được.
 
-Có các con số thì nói được nhiều hơn. Acid mua về trong ở 122,6 °C, vậy khối này chỉ cao khoảng 0,2 °C. Mẫu trong sớm hơn acid mua về 0,7 °C, và một phần trăm phân tử lạ làm ra đúng như thế. Nếu cần acid này để làm chất chuẩn thì nó không "ổn". Với phần lớn việc khác thì ổn. Hãy ghi thêm ngày, tên cái khối và cả tên bạn.
+Có các con số thì nói được nhiều hơn. Acid mua về trong ở 122,6 °C, vậy khối này cho số cao hơn thật khoảng 0,2 °C. Mẫu trong sớm hơn acid mua về 0,7 °C, và một phần trăm phân tử lạ làm ra đúng như thế. Nếu cần acid này để làm chất chuẩn thì nó không "ổn". Với phần lớn việc khác thì ổn. Hãy ghi thêm ngày, tên cái khối và cả tên bạn.
 :::
 
 ::: answer exr:mel-three-kelvin
