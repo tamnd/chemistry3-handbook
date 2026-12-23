@@ -103,7 +103,7 @@ Cứ 1000 phân tử thì khoảng 5, 45 và 360 phân tử. Ở cả ba trườ
 
 ::: solution exr:arr-thinner-vinegar
 1. $0{,}0046 \times 1000 = 4{,}6$, vậy là khoảng 5. Rồi $0{,}045 \times 1000 = 45$ và $0{,}36 \times 1000 = 360$.
-2. Trong cả ba hỗn hợp, chưa đến một nửa số phân tử bị tách. Bên trái có nhiều hơn, nên nửa dưới, nửa chỉ sang trái, dài hơn. Sau mỗi lần pha loãng, hai nửa bớt chênh nhau. Nó không đổi bên.
+2. Trong cả ba hỗn hợp, chưa đến một nửa số phân tử bị tách. Bên trái có nhiều hơn, nên nửa dưới, nửa chỉ sang trái, dài hơn. Sau mỗi lần pha loãng, hai nửa bớt chênh nhau. Nửa dài hơn vẫn là nửa chỉ sang trái.
 3. Trong tất cả, vì cả ba đều đang cân bằng. Độ dài của một nửa cho biết bên nào đông, không cho biết đám đông ấy chuyển động nhanh bao nhiêu.
 :::
 
