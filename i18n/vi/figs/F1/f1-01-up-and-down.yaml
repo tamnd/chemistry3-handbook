@@ -1,0 +1,5 @@
+"times the value at 0 °C": "gấp mấy lần giá trị ở 0 °C"
+"the diffusion coefficient $D$": "hệ số khuếch tán $D$"
+"the viscosity $\\eta$": "độ nhớt $\\eta$"
+"the length $k_\\mathrm{B}T/(\\eta D)$": "độ dài $k_\\mathrm{B}T/(\\eta D)$"
+"A graph over the temperature from 0 to 100 degrees Celsius. The vertical axis is logarithmic and goes from one eighth to eight. All three rows of points begin at one. The diffusion coefficient goes up to 7.6. The viscosity goes down to 0.16. The length stays near one and ends at 1.14.": "Đồ thị theo nhiệt độ từ 0 đến 100 độ C. Trục đứng là thang logarit, đi từ một phần tám đến tám. Cả ba dãy điểm bắt đầu ở số một. Hệ số khuếch tán đi lên đến 7,6. Độ nhớt đi xuống đến 0,16. Độ dài ở gần số một và kết thúc ở 1,14."
