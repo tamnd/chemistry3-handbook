@@ -10,7 +10,7 @@
     en: zero-point energy
   forms:
     en: [zero-point energies]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/02-never-at-rest
   prerequisites: [energy-level]
 - id: pauli-principle
   term:
@@ -35,7 +35,7 @@
   term:
     en: Hückel method
     vi: phương pháp Hückel
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [molecular-orbital]
 - id: hartree-fock-method
   term:
@@ -81,7 +81,7 @@
     vi: toán tử
   forms:
     en: [operators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [wave-function]
 - id: expectation-value
   term:
@@ -89,13 +89,13 @@
     vi: giá trị kì vọng
   forms:
     en: [expectation values]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/01-what-a-state-says
   prerequisites: [operator, normalization]
 - id: orthogonality
   term:
     en: orthogonality
     vi: tính trực giao
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/02-operators-and-their-own-functions
   prerequisites: [normalization]
 - id: stationary-state
   term:
@@ -103,7 +103,7 @@
     vi: trạng thái dừng
   forms:
     en: [stationary states]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/03-waves-that-travel
   prerequisites: [schrodinger-equation]
 - id: commutator
   term:
@@ -111,13 +111,13 @@
     vi: giao hoán tử
   forms:
     en: [commutators]
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [operator]
 - id: uncertainty-principle
   term:
     en: uncertainty principle
     vi: nguyên lí bất định
-  home: Q1/03-states-and-operators
+  home: Q1/03-states-and-operators/05-what-cannot-be-sharp-together
   prerequisites: [expectation-value]
 - id: harmonic-oscillator
   term:
@@ -125,13 +125,13 @@
     vi: dao động tử điều hoà
   forms:
     en: [harmonic oscillators]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/01-the-ladder-of-a-spring
   prerequisites: [schrodinger-equation]
 - id: anharmonicity
   term:
     en: anharmonicity
     vi: tính phi điều hoà
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/03-a-bond-is-not-a-perfect-spring
   prerequisites: [harmonic-oscillator]
 - id: rigid-rotor
   term:
@@ -139,13 +139,13 @@
     vi: quay tử cứng
   forms:
     en: [rigid rotors]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [schrodinger-equation]
 - id: angular-momentum
   term:
     en: angular momentum
     vi: moment động lượng
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [rigid-rotor]
 - id: bohr-radius
   term:
@@ -282,7 +282,7 @@
     vi: tích phân cộng hưởng
   forms:
     en: [resonance integrals]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/01-keep-only-the-cloud
   prerequisites: [huckel-method]
 - id: alternant-hydrocarbon
   term:
@@ -290,7 +290,7 @@
     vi: hydrocarbon luân phiên
   forms:
     en: [alternant hydrocarbons]
-  home: Q1/12-huckel-theory
+  home: Q1/12-huckel-theory/06-where-it-ends
   prerequisites: [huckel-method]
 - id: self-consistent-field
   term:

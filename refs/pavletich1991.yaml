@@ -1,0 +1,15 @@
+key: pavletich1991
+type: article
+authors: [Nikola P. Pavletich, Carl O. Pabo]
+title: "Zinc finger-DNA recognition: crystal structure of a Zif268-DNA complex at 2.1 angstrom"
+journal: Science
+volume: 252
+year: 1991
+pages: 809-817
+doi: 10.1126/science.2028256
+url: https://www.rcsb.org/structure/1ZAA
+accessed: 2026-12-23
+open: true
+note: "The places are in entry 1ZAA of the Protein Data Bank, which was read. The paper was not."
+uses:
+  I1/13: "The places of the atoms around one zinc ion."
