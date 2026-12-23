@@ -2,7 +2,7 @@
 title: Same Side, Other Side
 ---
 
-A container with green bananas crosses the ocean for some weeks. A few of the fruits begin to ripen too early. They give out ethene, their neighbours notice it, and soon the whole container ripens. The handbook of the United States on the storage of fruit names several ways to stop this. One is to take ethene out of the air with little bags of potassium permanganate [@gross2016]. The purple salt takes the double bond apart and turns brown on the way. Such a bag belongs to the store and stays closed, for the salt can burn skin and eyes [@pubchem2026].
+A container with green bananas crosses the ocean for some weeks. A few of the fruits begin to ripen too early. They give out ethene, their neighbours notice it, and soon the whole container ripens. The handbook of the United States on the storage of fruit names several ways to stop this. One is to take ethene out of the air with little bags of potassium permanganate [@gross2016]. The purple salt takes the double bond apart and turns brown on the way. Such a bag belongs to the store and stays closed, for the salt can burn skin and eyes [@pubchempermanganate2026].
 
 What does it do to the cloud? This last section has three more partners. After that, you have eight, and one table holds them all.
 
