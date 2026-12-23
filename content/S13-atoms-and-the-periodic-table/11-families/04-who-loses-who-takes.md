@@ -32,7 +32,7 @@ Read it like a list of prices. Sodium loses an electron for little. Chlorine ask
 
 ::: example ex:fam-one-pair (Does the bill of one pair come out even?)
 One sodium atom gives its electron to one chlorine atom. Sodium costs 5.14 eV, and chlorine gives back 3.61 eV:
-$$ 5.14 - 3.61 = 1.53. $$
+$$ \qty{5.14}{} - \qty{3.61}{} = \qty{1.53}{}. $$
 So 1.53 eV are missing. The other direction would be far worse: $13.01 - 0.55 = 12.46$ eV are missing.
 
 Even the cheapest metal does not cover it. For caesium it is $3.89 - 3.61 = 0.28$ eV. Who pays the rest? After the step there is a plus and a minus, and they pull each other together. In the salt each ion has many neighbours of the other charge, and this pull pays much more than 1.53 eV. Volume S14 begins there.
