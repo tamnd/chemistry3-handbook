@@ -1,0 +1,2 @@
+- Added: P2 Chapter 8 in Vietnamese, complete with its two labs, problems and solutions, and with its 54 figures.
+- Added: Vietnamese words for fifteen terms of acids and bases in the glossary.

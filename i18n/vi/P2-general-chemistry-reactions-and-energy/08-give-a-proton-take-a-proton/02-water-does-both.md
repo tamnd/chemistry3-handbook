@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bỏ mọi thứ ra khỏi cốc, chỉ để lại nước. Không acid, không base, không muối. Một máy đo nhạy vẫn thấy một dòng điện rất nhỏ. Có thứ gì trong nước mang điện tích, mà ở đó không có gì ngoài $\ce{H2O}$. Đó có thể là gì?
 
-Bạn đã có câu trả lời, chia làm hai nửa. Nước lấy một proton của acetic acid. Nước cho ammonia một proton. Vậy hãy đặt hai phân tử nước cạnh nhau, và để mỗi phân tử đóng một vai:
+Bạn đã có câu trả lời, gồm hai nửa. Nước lấy một proton của acetic acid. Nước cho ammonia một proton. Vậy hãy đặt hai phân tử nước cạnh nhau, và để mỗi phân tử đóng một vai:
 
 ::: reaction rxn:pro-water-water (Nước với nước)
 $$

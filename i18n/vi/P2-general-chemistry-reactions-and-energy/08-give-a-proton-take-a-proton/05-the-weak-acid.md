@@ -21,7 +21,7 @@ Acetic acid 0,10 mol/L, trên một thang chia theo luỹ thừa của mười. 
 Hãy để nước sang một bên, vì lúc nào nó cũng thừa. Khi đó có bốn nồng độ chưa biết, và bốn sự kiện buộc chúng lại với nhau. Hai sự kiện là hai cân bằng, hai sự kiện kia là hai phép đếm.
 
 ::: derivation der:pro-cubic (Phương trình của một acid yếu)
-Gọi $c$ là toàn bộ acid đã cho vào và $h$ là $[\ce{H3O+}]$, cả hai là những con số thuần tuý của mol/L. Dung dịch loãng, nên các hằng số dùng được với chính các nồng độ.
+Gọi $c$ là toàn bộ acid đã cho vào và $h$ là $[\ce{H3O+}]$, cả hai chỉ là con số, khi tính bằng mol/L. Dung dịch loãng, nên các hằng số dùng được với chính các nồng độ.
 
 1. *Không acid nào mất đi.* Một phân tử hoặc còn nguyên hoặc đã phân li: $[\ce{HA}] + [\ce{A-}] = c$.
 2. *Dung dịch không mang điện.* Cứ một dấu cộng thì có một dấu trừ: $h = [\ce{A-}] + [\ce{OH-}]$.
@@ -62,7 +62,7 @@ Hình này cũng là một cách tính. Hãy đoán một pH rồi so sánh hai 
 | 2,19 | 0,0065 | 0,0022 | cao hơn |
 | 2,41 | 0,0039 | 0,0037 | cao hơn |
 
-Năm lần đoán, và bạn biết pH đến một phần mười. Mỗi lần đoán nữa lại giảm chỗ chưa chắc đi một nửa. Cách giải này không ngại gì nếu trong cốc có ba acid, hay có một acid và một base. Cân bằng điện tích vẫn có hai vế và một chỗ cắt nhau.
+Năm lần đoán, và bạn biết pH đến một phần mười. Mỗi lần đoán nữa lại thu hẹp khoảng còn chưa chắc xuống một nửa. Cách giải này không ngại gì nếu trong cốc có ba acid, hay có một acid và một base. Cân bằng điện tích vẫn có hai vế và một chỗ cắt nhau.
 
 ## Tính tay {#sec:pro-by-hand}
 
@@ -127,7 +127,7 @@ Trở lại với mười cái cốc. Hãy nhìn cột cuối của bảng trong
 Phần acetic acid đã phân li, tính từ @eq:pro-cubic. Nồng độ giảm dần về bên phải.
 :::
 
-Vì sao? Muốn phân li, một phân tử chỉ cần nước ở quanh mình. Muốn trở lại nguyên vẹn, một ion acetate phải *gặp* một ion oxonium. Thêm chín cốc nước vào một cốc, thì mỗi ion gặp bạn mình thưa đi mười lần. Sự phân li vẫn tiếp diễn như trước. Vì vậy phần phân li lớn dần, cho đến khi số ion gặp nhau bằng số phân tử tách ra. Thương số phản ứng của Chương 5 nói điều đó trong một dòng: ngay sau khi pha loãng, $Q_\mathrm{r}$ bằng một phần mười $K_\mathrm{a}$, và phản ứng diễn ra theo chiều thuận.
+Vì sao? Muốn phân li, một phân tử chỉ cần nước ở quanh mình. Muốn trở lại nguyên vẹn, một ion acetate phải *gặp* một ion oxonium. Thêm chín cốc nước vào một cốc, thì mỗi ion gặp ion trái dấu thưa đi mười lần. Sự phân li vẫn tiếp diễn như trước. Vì vậy phần phân li lớn dần, cho đến khi số ion gặp nhau bằng số phân tử tách ra. Thương số phản ứng của Chương 5 nói điều đó trong một dòng: ngay sau khi pha loãng, $Q_\mathrm{r}$ bằng một phần mười $K_\mathrm{a}$, và phản ứng diễn ra theo chiều thuận.
 
 Nửa bậc kia từ đây mà ra. Acid loãng đi mười lần, nhưng phần phân li lớn lên, khoảng $\sqrt{10}$ lần. Oxonium chỉ giảm $\sqrt{10} = 3{,}2$ lần, và $\log_{10}\sqrt{10}$ bằng một nửa. @eq:pro-short cũng có số một nửa ấy đứng trước $\log_{10} c$.
 

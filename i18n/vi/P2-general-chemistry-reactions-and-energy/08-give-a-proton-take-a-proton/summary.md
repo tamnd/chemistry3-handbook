@@ -12,7 +12,7 @@ Một cốc nước màu tím hoá đỏ, và lí do là một proton đã đổ
 Giấm theo ba cách nhìn. Hộp không vẽ đúng tỉ lệ: trong giấm có 218 phân tử còn nguyên cho mỗi cặp ion, còn chúng tôi vẽ 24.
 :::
 
-- *Acid và base.* Acid cho một proton và base nhận nó. Phần còn lại của acid là base liên hợp của nó. Không proton nào ra đi mà không có bạn nhận (@mod:pro-bronsted).
+- *Acid và base.* Acid cho một proton và base nhận nó. Phần còn lại của acid là base liên hợp của nó. Không proton nào ra đi mà không có chất khác nhận nó (@mod:pro-bronsted).
 - *Nước.* Nó đóng cả hai vai. Trong mọi dung dịch, tích của oxonium và hydroxide có một giá trị, $1{,}0\times10^{-14}$ ở 25 °C. Không bao giờ có loại nào trong hai loại bằng không.
 - *pH.* Nó đếm các luỹ thừa của mười. Xuống một bậc là có oxonium gấp mười, và xuống 0,3 bậc là gấp đôi. Trung tính nghĩa là hai ion bằng nhau, và chỉ ở 25 °C điều này mới ứng với pH 7.
 - *Mạnh và đặc.* Mạnh cho biết bao nhiêu phần của acid đã phân li. Đặc cho biết có bao nhiêu acid. pH phụ thuộc vào cả hai, nên nó không cho bạn biết riêng điều nào. Và không điều nào trong đó nói rằng chạm vào một acid có an toàn hay không (@sec:pro-halogens).

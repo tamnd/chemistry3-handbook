@@ -75,7 +75,7 @@ Ta đã quên nước. Nước mang đến lượng oxonium nhiều hơn acid n�
 $$ h = c + \frac{K_\mathrm{w}}{h} \quad\Rightarrow\quad h^2 - c\,h - K_\mathrm{w} = 0. $$
 Nghiệm dương là
 $$ h = \frac{c + \sqrt{c^2 + 4K_\mathrm{w}}}{2} = \frac{\qty{1.0e-8}{} + \sqrt{(\qty{1.0e-8}{})^2 + 4 \times \qty{1.0e-14}{}}}{2} = \qty{1.05e-7}{}, $$
-và pH là 6,98. Con số này kém 7 một chút xíu, đúng như ta mong đợi ở một vết acid. Phần của nước trở nên quan trọng khi $c$ nhỏ hơn khoảng \qty{1e-6}{mol/L}. Trên mức đó, bạn có thể bỏ qua nó. @fig:pro-very-dilute cho thấy chỗ mà acid nhường vai cho nước.
+và pH là 6,98. Con số này kém 7 một chút xíu, đúng như ta dự đoán với một lượng acid rất nhỏ. Phần của nước trở nên quan trọng khi $c$ nhỏ hơn khoảng \qty{1e-6}{mol/L}. Trên mức đó, bạn có thể bỏ qua nó. @fig:pro-very-dilute cho thấy chỗ mà acid nhường vai cho nước.
 :::
 
 ::: figure fig:pro-very-dilute {fig=p2-08-very-dilute width=1}

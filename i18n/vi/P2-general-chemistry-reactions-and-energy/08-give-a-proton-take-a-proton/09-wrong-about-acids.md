@@ -33,17 +33,17 @@ Chất thông cống là một base, thường là sodium hydroxide, và lời c
 ::: misconception mis:pro-count-the-h (Nhiều H trong công thức không có nghĩa là acid hơn)
 $\ce{H3PO4}$ có ba proton có tính acid, $\ce{HCl}$ có một. Bạn có một dung dịch của mỗi chất, cả hai đều \qty{0.010}{mol/L}. Dung dịch nào có pH thấp hơn?
 
-Hydrochloric acid, với pH 2,00. Phosphoric acid giữ lại một phần các proton thứ nhất, còn proton thứ hai và thứ ba thì tụt lại sau một trăm nghìn lần trở lên. Với $\mathrm{p}K_\mathrm{a1} = 2{,}15$, pH của nó là 2,25 (@sec:the-weak-acid). Điều mà ba proton thật sự cho bạn biết là cuối cùng acid ấy nhận hết bao nhiêu base (@fig:pro-misconception-count-h). Có bao nhiêu proton, và proton đầu tiên ra đi dễ đến đâu, là hai chuyện khác nhau. (Với ý nghĩ sai này, chúng tôi không tra nghiên cứu nào.)
+Hydrochloric acid, với pH 2,00. Phosphoric acid giữ lại một phần các proton thứ nhất, còn proton thứ hai và thứ ba thì khó ra đi hơn từ một trăm nghìn lần trở lên. Với $\mathrm{p}K_\mathrm{a1} = 2{,}15$, pH của nó là 2,25 (@sec:the-weak-acid). Điều mà ba proton thật sự cho bạn biết là cuối cùng acid ấy tác dụng hết với bao nhiêu base (@fig:pro-misconception-count-h). Có bao nhiêu proton, và proton đầu tiên ra đi dễ đến đâu, là hai chuyện khác nhau. (Với ý nghĩ sai này, chúng tôi không tra nghiên cứu nào.)
 :::
 
 ::: figure fig:pro-misconception-count-h {fig=p2-08-misconception-count-h width=1}
-Hai sự thật về cùng hai dung dịch, mỗi dung dịch có 0,010 mol/L acid. Ngay lúc này hydrochloric acid có nhiều oxonium hơn. Phosphoric acid nhận nhiều hydroxide hơn, tính đến khi mọi proton của nó đã đi hết.
+Hai sự thật về cùng hai dung dịch, mỗi dung dịch có 0,010 mol/L acid. Ngay lúc này hydrochloric acid có nhiều oxonium hơn. Phosphoric acid tác dụng với nhiều hydroxide hơn, tính đến khi mọi proton của nó đã đi hết.
 :::
 
 ::: misconception mis:pro-neutral-means-seven (Acid cộng base không phải lúc nào cũng cho pH 7)
 Một nhà hoá học đổ acetic acid và sodium hydroxide vào nhau, lượng chất này vừa đúng bằng lượng chất kia. pH là bao nhiêu?
 
-Chữ trung hoà mách bạn nói 7. Nhưng bây giờ trong cốc là sodium acetate, và acetate là một base. Nó lấy lại vài proton từ nước. Với acetate \qty{0.10}{mol/L}, $\mathrm{p}K_\mathrm{b} = 14{,}00 - 4{,}76 = 9{,}24$. Lượng oxonium giảm, hydroxide là $\sqrt{10^{-9{,}24} \times 0{,}10} = 7{,}6\times10^{-6}$ mol/L, và pH là 8,88 (@sec:strong-is-not-concentrated). Bạn được 7 ở 25 °C khi cả hai đều mạnh. Trong Chương 9, điều này quyết định bạn cần chất chỉ thị nào cho một phép chuẩn độ.
+Chữ trung hoà khiến bạn muốn trả lời 7. Nhưng bây giờ trong cốc là sodium acetate, và acetate là một base. Nó lấy lại vài proton từ nước. Với acetate \qty{0.10}{mol/L}, $\mathrm{p}K_\mathrm{b} = 14{,}00 - 4{,}76 = 9{,}24$. Lượng oxonium giảm, hydroxide là $\sqrt{10^{-9{,}24} \times 0{,}10} = 7{,}6\times10^{-6}$ mol/L, và pH là 8,88 (@sec:strong-is-not-concentrated). Bạn được 7 ở 25 °C khi cả hai đều mạnh. Trong Chương 9, điều này quyết định bạn cần chất chỉ thị nào cho một phép chuẩn độ.
 :::
 
 ::: misconception mis:pro-half-as-acidic (pH 6 không phải là acid bằng một nửa pH 3)

@@ -31,7 +31,7 @@ reviewed_by: ""
 
 ::: answer chk:strong-is-not-concentrated
 1. Nitric acid là acid mạnh, và nó loãng. Acetic acid là acid yếu, và nó đặc.
-2. Có 12 phân tử, và 4 đã phân li, một phần ba. Trong hộp lớn hơn, mỗi hạt ít gặp bạn của mình hơn, mà $K_\mathrm{a}$ phải giữ nguyên, nên có thêm phân tử phân li. Số phân tử còn nguyên giảm đi.
+2. Có 12 phân tử, và 4 đã phân li, một phần ba. Trong hộp lớn hơn, mỗi ion ít gặp ion trái dấu hơn, mà $K_\mathrm{a}$ phải giữ nguyên, nên có thêm phân tử phân li. Số phân tử còn nguyên giảm đi.
 3. $\mathrm{p}K_\mathrm{b} = 14{,}00 - 9{,}25 = 4{,}75$, nên $K_\mathrm{b} = 10^{-4{,}75} = 1{,}8\times10^{-5}$.
 4. Có tính base. Ion acetate là base của một acid yếu. Nó lấy vài proton từ nước và để lại $\ce{OH-}$. Ion sodium không làm gì.
 :::
@@ -122,7 +122,7 @@ $\mathrm{p}K_\mathrm{a} = 3{,}28$, và với hai hoặc bốn phân tử đã ph
 ::: solution exr:pro-unknown-box
 Đếm: 17 phân tử còn nguyên và mỗi loại ion có 3. Vậy $K_\mathrm{a} = 0{,}0030^2/0{,}017 = 5{,}3\times10^{-4}$, và $\mathrm{p}K_\mathrm{a} = 3{,}28$. Với 2 phân tử đã phân li, nó là $0{,}0020^2/0{,}018 = 2{,}2\times10^{-4}$, tức là 3,65. Với 4, nó là $0{,}0040^2/0{,}016 = 1{,}0\times10^{-3}$, tức là 3,00.
 
-Vậy một hộp chỉ nói được "giữa 3,0 và 3,7", không hơn. Hydrogen fluoride thì hợp, với 3,16. Để thử các acid khác, hãy hỏi ngược lại: trung bình có bao nhiêu trong 20 phân tử đã phân li? Với hydrogen fluoride là 3,4; với chloroacetic acid là 4,6; với formic acid là 1,8; và với acetic acid là 0,6. Nếu đó là acetic acid thì chúng ta sẽ rất ngạc nhiên. Còn formic acid và chloroacetic acid thì bạn không thể loại bằng 20 phân tử. Một cốc thật có $10^{20}$ phân tử, và ở đó phép đếm rất sắc.
+Vậy một hộp chỉ nói được "giữa 3,0 và 3,7", không hơn. Hydrogen fluoride thì hợp, với 3,16. Để thử các acid khác, hãy hỏi ngược lại: trung bình có bao nhiêu trong 20 phân tử đã phân li? Với hydrogen fluoride là 3,4; với chloroacetic acid là 4,6; với formic acid là 1,8; và với acetic acid là 0,6. Nếu đó là acetic acid thì chúng ta sẽ rất ngạc nhiên. Còn formic acid và chloroacetic acid thì bạn không thể loại bằng 20 phân tử. Một cốc thật có $10^{20}$ phân tử, và ở đó phép đếm rất chính xác.
 :::
 
 ::: answer exr:pro-ammonium
@@ -272,7 +272,7 @@ Các ion sodium đếm giúp bạn số carbon: mỗi $\ce{NaHCO3}$ mang đến 
 :::
 
 ::: solution exr:pro-baking-soda
-1. Điện tích: $c + h = [\ce{HCO3-}] + 2[\ce{CO3^2-}] + [\ce{OH-}]$, vì các ion sodium có nồng độ $c$. Carbon: $c = [\ce{CO2}] + [\ce{HCO3-}] + [\ce{CO3^2-}]$. Lấy phương trình thứ nhất trừ phương trình thứ hai, bạn được phương trình cần tìm. Nói bằng lời: mỗi proton có người nhận thì cũng có người cho. Ở vế trái là những người nhận, tức là nước đã thành oxonium và $\ce{HCO3-}$ đã thành carbon dioxide. Ở vế phải là những gì mà người cho để lại.
+1. Điện tích: $c + h = [\ce{HCO3-}] + 2[\ce{CO3^2-}] + [\ce{OH-}]$, vì các ion sodium có nồng độ $c$. Carbon: $c = [\ce{CO2}] + [\ce{HCO3-}] + [\ce{CO3^2-}]$. Lấy phương trình thứ nhất trừ phương trình thứ hai, bạn được phương trình cần tìm. Nói bằng lời: cứ một proton được nhận thì có một proton đã cho đi. Ở vế trái là những chất đã nhận, tức là nước đã thành oxonium và $\ce{HCO3-}$ đã thành carbon dioxide. Ở vế phải là những gì mà chất cho để lại.
 2. Với $[\ce{HCO3-}] = c$, hai hằng số cho $[\ce{CO2}] = hc/K_\mathrm{a1}$ và $[\ce{CO3^2-}] = K_\mathrm{a2}c/h$. Vậy $h(1 + c/K_\mathrm{a1}) = (K_\mathrm{a2}c + K_\mathrm{w})/h$. Nhân với $h$ và với $K_\mathrm{a1}$, rồi chia cho $K_\mathrm{a1} + c$.
 3. Khi $c$ lớn hơn rất nhiều so với $K_\mathrm{a1} = 4{,}3\times10^{-7}$ và cả so với $K_\mathrm{w}/K_\mathrm{a2} = 2{,}1\times10^{-4}$, thì $c$ triệt tiêu. Khi đó $h^2 = K_\mathrm{a1}K_\mathrm{a2}$, và pH là $\frac{1}{2}(6{,}37 + 10{,}33) = 8{,}35$. Với \qty{0.10}{mol/L}, công thức đầy đủ cho 8,35. Với \qty{1.0e-4}{mol/L}, nó cho 8,10, vì bây giờ phần của nước trở nên quan trọng. Một hay hai thìa baking soda thì pH vẫn thế.
 4. Khí $\ce{CO2}$ rời khỏi cốc để hở. Để bù lại, hai $\ce{HCO3-}$ làm ra một $\ce{CO2}$ và một $\ce{CO3^2-}$. Cốc mất một acid và giữ lại một base, nên pH tăng dần.

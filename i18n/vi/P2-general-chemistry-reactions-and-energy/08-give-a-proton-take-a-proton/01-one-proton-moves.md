@@ -1,12 +1,12 @@
 ---
 title: Một proton đổi chỗ
 source: content/P2-general-chemistry-reactions-and-energy/08-give-a-proton-take-a-proton/01-one-proton-moves.md
-source_hash: 00544380
+source_hash: 3138fd07
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Giấm làm gì với nước bắp cải? Trước hết hãy xem riêng giấm. Nó là nước có vài phần trăm acetic acid (axit axetic, còn gọi là ethanoic acid), $\ce{CH3COOH}$. Phần đáng chú ý của phân tử này là một đầu của nó, nhóm $\ce{O-H}$. Nguyên tử oxygen kéo cặp electron dùng chung về phía mình, nên nguyên tử hydrogen hơi dương. Phân tử nước ở ngay bên cạnh quay một cặp electron riêng về phía nó. Bạn đã biết kiểu tiếp xúc này từ P1, Chương 14: đó là liên kết hydrogen.
+Giấm làm gì với nước bắp cải? Trước hết hãy xem riêng giấm. Nó là nước có vài phần trăm acetic acid (axit axetic, còn gọi là ethanoic acid), $\ce{CH3COOH}$. Phần đáng chú ý của phân tử này là một đầu của nó, nhóm $\ce{O-H}$. Nguyên tử oxygen kéo cặp electron dùng chung về phía mình, nên nguyên tử hydrogen hơi dương. Phân tử nước ở ngay bên cạnh quay một cặp electron riêng về phía nó. Bạn đã biết kiểu tiếp xúc này từ tập P1, Chương 14: đó là liên kết hydrogen.
 
 Thỉnh thoảng có thêm một việc xảy ra (@fig:pro-proton-handover). Hạt nhân của nguyên tử hydrogen trượt sang cặp electron riêng của nước. Hai electron của liên kết cũ không đi cùng nó. Chúng ở lại trên nguyên tử oxygen, đúng chỗ cũ.
 
@@ -82,7 +82,7 @@ $$
 $$
 :::
 
-Các nhà hoá học vẽ điều xảy ra bằng những mũi tên cong. Một [mũi tên cong]{.idx} chỉ một *cặp electron* đổi chỗ. Nó bắt đầu ở nơi cặp electron đang nằm, tại một cặp electron riêng hay một liên kết, và kết thúc ở nơi cặp electron sẽ đến. Nó không bao giờ chỉ đường đi của một nguyên tử. Trong @fig:pro-ethanoic-hydroxide-arrows có hai mũi tên.
+Các nhà hoá học vẽ điều xảy ra bằng những mũi tên cong của tập P1, Chương 10. Một [mũi tên cong]{.idx} chỉ một *cặp electron* đổi chỗ. Nó bắt đầu ở nơi cặp electron đang nằm, tại một cặp electron riêng hay một liên kết, và kết thúc ở nơi cặp electron sẽ đến. Nó không bao giờ chỉ đường đi của một nguyên tử. Trong @fig:pro-ethanoic-hydroxide-arrows có hai mũi tên.
 
 ::: figure fig:pro-ethanoic-hydroxide-arrows {fig=p2-08-ethanoic-hydroxide-arrows width=1}
 Hai cặp electron dịch chuyển, và một proton đổi chủ. Mũi tên thứ nhất tạo ra liên kết mới, mũi tên thứ hai cắt liên kết cũ. Hãy đếm các chấm: trước có bảy cặp electron riêng, sau cũng có bảy.

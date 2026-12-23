@@ -42,7 +42,7 @@ Với hỗn hợp đầu và hỗn hợp cuối, hãy tính hằng số cân b�
 :::
 
 ::: exercise exr:pro-ions-in-a-cola {level=1 kind=estimation}
-Một thứ nước cola có pH 2,37 [@reddy2016]. Một cốc 250 mL có bao nhiêu ion oxonium? Cứ mỗi ion như thế thì có bao nhiêu phân tử nước? Xếp tất cả các ion ấy thành một hàng, mỗi ion chiếm \qty{0.28}{nm}. Hàng ấy dài bao nhiêu? Hãy đoán trước khi tính: hết căn phòng, một vòng Trái Đất, hay xa hơn nữa?
+Một thứ nước cola có pH 2,37 [@reddy2016]. Một cốc 250 mL có bao nhiêu ion oxonium? Cứ mỗi ion như thế thì có bao nhiêu phân tử nước? Xếp tất cả các ion ấy thành một hàng, mỗi ion chiếm \qty{0.28}{nm}. Hàng ấy dài bao nhiêu? Hãy đoán trước khi tính: bằng căn phòng, bằng một vòng Trái Đất, hay xa hơn nữa?
 :::
 
 ## Hai ý cùng lúc
@@ -94,7 +94,7 @@ Aspirin là một acid yếu. Bộ dữ liệu của IUPAC cho $\mathrm{p}K_\mat
 :::
 
 ::: figure fig:pro-problem-aspirin {fig=p2-08-problem-aspirin width=1}
-Dùng cho @exr:pro-aspirin. Mô hình lớp vỏ của một tế bào, vẽ phỏng, không theo tỉ lệ. Phân tử còn nguyên đi qua được, ion thì không.
+Dùng cho @exr:pro-aspirin. Mô hình lớp vỏ của một tế bào, vẽ phác, không theo tỉ lệ. Phân tử còn nguyên đi qua được, ion thì không.
 :::
 
 ## Cho một buổi tối dài

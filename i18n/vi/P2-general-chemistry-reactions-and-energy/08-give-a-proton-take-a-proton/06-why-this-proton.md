@@ -28,7 +28,7 @@ Nó có nguyên tử oxygen thứ hai. @fig:pro-spread-charge cho thấy nguyên
 
 Bạn có thể vẽ hai công thức Lewis cho acetate, với dấu trừ ở nguyên tử oxygen này hay ở nguyên tử kia. Ion thật không phải là hình nào trong hai hình ấy. Đó là [[resonance>|sự cộng hưởng]]: ion chỉ là một, và hai hình cùng nhau mô tả nó. Hai nguyên tử oxygen của nó giống hệt nhau, và mỗi nguyên tử mang một phần điện tích như nhau. Trong ethoxide, một nguyên tử oxygen phải mang gần hết.
 
-Một điện tích trải rộng ra có năng lượng thấp hơn cũng điện tích ấy khi dồn vào một chỗ, vì các electron tạo nên nó đẩy nhau. Trong nước cũng thấy điều đó. $\mathrm{p}K_\mathrm{a}$ của ethanol là 15,9 [@pubchem2026]. So với 4,76, đó là $10^{11{,}1}$ lần, hơn một trăm tỉ lần. Trong một li rượu, proton của cồn không đáng kể.
+Một điện tích trải rộng ra có năng lượng thấp hơn cũng điện tích ấy khi dồn vào một chỗ, vì các electron tạo nên nó đẩy nhau. Trong nước cũng thấy điều đó. $\mathrm{p}K_\mathrm{a}$ của ethanol là 15,9 [@pubchem2026]. So với 4,76, đó là $10^{11{,}1}$ lần, hơn một trăm tỉ lần. Trong một li rượu, proton của cồn không đóng vai trò gì.
 
 Có phải mọi chuyện đều do điện tích trải ra không? Không. Nguyên tử oxygen thứ hai còn kéo electron về phía mình, và điều này cũng làm acid mạnh lên. Mỗi nguyên nhân góp bao nhiêu thì người ta đã tranh luận hàng chục năm. Một nghiên cứu bằng tính toán cho rằng việc trải điện tích đóng góp chưa đến một nửa ở thể khí, và khoảng hai phần ba ở trong nước [@exner2001].
 
@@ -73,7 +73,7 @@ Vậy fluorine lấy lại được nhiều hơn \qty{251}{kJ/mol}. Đúng là �
 Trong @fig:pro-down-the-halogens (b), hai acid cách nhau 47. Phần 26 còn lại là entropy, $T\Delta S$ của Chương 4. Ion fluoride nhỏ bé buộc quanh mình nhiều nước hơn iodide.
 :::
 
-Hình ấy bắt đầu từ thể khí, và ở đó $\ce{HF}$ vẫn còn lời 6. Vậy vì sao nó yếu khi ở trong nước? Vì cả phân tử của nó cũng có chỗ tốt trong nước. Nước giữ $\ce{HF}$ bằng các liên kết hydrogen, và phải buông nó ra thì phân tử mới phân li được. Tính từ chỗ bắt đầu này, việc phân li tốn \qty{18}{kJ/mol}, và đó chính là $\mathrm{p}K_\mathrm{a}$ 3,16.
+Hình ấy bắt đầu từ thể khí, và ở đó $\ce{HF}$ vẫn còn hơn được 6. Vậy vì sao nó yếu khi ở trong nước? Vì cả phân tử của nó cũng có chỗ tốt trong nước. Nước giữ $\ce{HF}$ bằng các liên kết hydrogen, và phải buông nó ra thì phân tử mới phân li được. Tính từ chỗ bắt đầu này, việc phân li tốn \qty{18}{kJ/mol}, và đó chính là $\mathrm{p}K_\mathrm{a}$ 3,16.
 
 Hai bên hơn kém nhau rất ít, nên cần biết bên nào thắng ở đâu. Trong một chu kì của bảng tuần hoàn, các liên kết không khác nhau nhiều, và điện tích quyết định. Nước ở 14,00 là acid yếu hơn $\ce{HF}$ ở 3,16, còn methane không cho nước proton nào cả. Đi xuống trong một nhóm thì liên kết yếu đi nhanh, và liên kết quyết định.
 
