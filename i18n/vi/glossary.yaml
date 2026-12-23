@@ -4305,7 +4305,7 @@ entries:
     source: choice of this project
     note: "one of the 3N ways in which a molecule can move. No textbook was opened for this term yet"
   - en: rule of the zero integral
-    vi: quy tắc tích phân bằng không
+    vi: quy tắc tích phân bằng 0
     home: F7
     source: choice of this project
     note: "the integral is zero unless the product under it contains the row that no move changes. No textbook was opened for this term yet"
@@ -4335,7 +4335,7 @@ entries:
     source: choice of this project
     note: "what the rows become when moves are lost. No textbook was opened for this term yet"
   - en: Jahn-Teller theorem
-    vi: định lý Jahn-Teller
+    vi: định lí Jahn-Teller
     home: F7
     source: choice of this project
     note: "a shape with an unequal filling of equal levels does not stay. No textbook was opened for this term yet"

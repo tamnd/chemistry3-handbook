@@ -129,16 +129,31 @@ def row(name, small=False):
     return r"\mathrm{" + letter + ("_{" + bare[1:] + "}" if bare[1:] else "") + "}" + name[len(bare):]
 
 
+SETS = [("x", "y", "z"), ("R_x", "R_y", "R_z"), ("xy", "xz", "yz"), ("x", "y"), ("R_x", "R_y"), ("z^2", "x^2 - y^2"), ("x^2 - y^2", "xy"), ("xz", "yz")]
+
+
+def together(names, size):
+    """The functions of one row as words. In a row of size 2 or 3 a pair of brackets holds the functions that belong together, because one
+    of them alone is no row."""
+    out, left = [], list(names)
+    for pack in SETS if size > 1 else ():
+        if len(pack) == size and set(pack) <= set(left):
+            out.append("(" + ", ".join(pack) + ")")
+            left = [n for n in left if n not in pack]
+    assert size == 1 or not left, (names, size)
+    return ", ".join(out + left)
+
+
 def functions(g, turns=True):
-    """The words of the last two columns for each row: x, y, z with the turns, and the d functions. A row that no move changes also has the
-    round function: x^2 + y^2, or in a cube the sum of all three squares."""
+    """The words of the last two columns for each row: x, y, z with the turns, and the d functions, with brackets around a pair or three that
+    belong together. A row that no move changes also has the round function: x^2 + y^2, or in a cube the sum of all three squares."""
     out = {}
     for k, (r, names) in enumerate(held(g).items()):
         first = [n for n in names if n in ("x", "y", "z") or (turns and n[0] == "R")]
         second = [n for n in names if n not in ("x", "y", "z") and n[0] != "R"]
         if k == 0:
             second = ["x^2 + y^2", *second] if "z^2" in second else ["x^2 + y^2 + z^2", *second]
-        out[r] = (", ".join(first), ", ".join(second))
+        out[r] = (together(first, ROWS[g][r][0]), together(second, ROWS[g][r][0]))
     return out
 
 
@@ -178,6 +193,7 @@ def check():
     assert row("T2g") == r"\mathrm{T_{2g}}" and row("A2''") == r"\mathrm{A_{2}}''" and row("E", True) == r"\mathrm{e}"
     assert group("C2v") == r"\mathrm{C_{2v}}" and group("Oh") == r"\mathrm{O_{h}}" and group("O") == r"\mathrm{O}"
     assert functions("C2v")["B1"] == ("x, R_y", "xz") and functions("Oh")["A1g"] == ("", "x^2 + y^2 + z^2")
+    assert functions("C3v")["E"] == ("(x, y), (R_x, R_y)", "(x^2 - y^2, xy), (xz, yz)") and functions("Td")["T2"] == ("(x, y, z)", "(xy, xz, yz)")
     for g in HEAD:
         assert set(functions(g)) == set(ROWS[g]) and len(CLASS[g]) == len(HEAD[g])
         assert all(colour(name) in DASH for _, name in HEAD[g])
@@ -185,7 +201,7 @@ def check():
 
 
 __all__ = ["DASH", "IMPROPER", "INVERSION", "MINUS", "MIRROR", "PLUS", "RIGHT", "SAME", "STRUT", "TURN", "WRONG", "around", "axis", "check",
-           "colour", "functions", "group", "mark", "move", "page", "plane", "row", "table", "tint"]
+           "colour", "functions", "group", "mark", "move", "page", "plane", "row", "table", "tint", "together"]
 
 if __name__ == "__main__":
     check()

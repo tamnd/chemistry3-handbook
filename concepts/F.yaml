@@ -1612,7 +1612,7 @@
 - id: zero-integral-rule
   term:
     en: rule of the zero integral
-    vi: quy tắc tích phân bằng không
+    vi: quy tắc tích phân bằng 0
   home: F7/09-which-ones-light-can-see
   prerequisites: [direct-product]
 - id: mutual-exclusion-rule
@@ -1654,7 +1654,7 @@
 - id: jahn-teller-theorem
   term:
     en: Jahn-Teller theorem
-    vi: định lý Jahn-Teller
+    vi: định lí Jahn-Teller
   home: F7/12-symmetry-that-breaks
   prerequisites: [descent-in-symmetry]
 - id: plane-lattice
