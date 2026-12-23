@@ -611,7 +611,7 @@
     vi: phản ứng thế nucleophile vào vòng thơm
   forms:
     en: [nucleophilic aromatic substitutions]
-  home: O2/11-other-ways-to-change-a-ring
+  home: O2/11-other-ways-to-change-a-ring/01-when-the-ring-takes
   prerequisites: [aromaticity, nucleophile]
 - id: diazonium-ion
   term:
@@ -619,7 +619,7 @@
     vi: ion diazonium
   forms:
     en: [diazonium ions]
-  home: O2/11-other-ways-to-change-a-ring
+  home: O2/11-other-ways-to-change-a-ring/02-nitrogen-as-a-guest-who-goes
   prerequisites: [aromaticity]
 - id: amine
   term:
