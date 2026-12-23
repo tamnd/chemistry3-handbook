@@ -70,7 +70,7 @@ Two closed jars at 25 °C, one with little water and one with much. In each unit
 :::
 
 So for $\ce{H2O(l) <=> H2O(g)}$ the constant is
-$$ K = \frac{p(\ce{H2O})}{\qty{1}{bar}} = 0.0317, $$ {#eq:far-vapour}
+$$ K = \frac{p(\ce{H2O})}{\qty{1}{bar}} = \qty{0.0317}{}, $$ {#eq:far-vapour}
 and the liquid does not appear. A pure liquid has only one concentration at 25 °C, about 55 mol/L for water, whether you have a drop or a lake. What never changes is already inside $K$. The same holds for a pure solid. For limestone in a closed oven, $\ce{CaCO3(s) <=> CaO(s) + CO2(g)}$, the constant is the pressure of the carbon dioxide in bar and nothing else. A bigger stone does not give more pressure.
 
 In a dilute solution the water is nearly pure, so it stays out as well. Chapter 8 does this for acids. But look back at the ester. There water is no background. It is made in the reaction, there is about as much of it as of the others, and its amount changes. So it stays in the quotient, and @eq:far-ester-quotient has it.
