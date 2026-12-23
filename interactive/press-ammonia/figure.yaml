@@ -17,7 +17,7 @@ inputs:
     start: 100
 readout:
   - key: y
-    label: {en: "Ammonia at balance", vi: "Amoniac khi cân bằng"}
+    label: {en: "Ammonia at balance", vi: "Ammonia khi cân bằng"}
     unit: "%"
     digits: 1
   - key: k
@@ -26,13 +26,13 @@ readout:
 say:
   little:
     en: "Little ammonia. Squeeze or cool. Watch K: only the temperature moves it."
-    vi: "Ít amoniac. Hãy nén hoặc làm nguội. Để ý K: chỉ nhiệt độ làm nó thay đổi."
+    vi: "Ít ammonia. Hãy nén hoặc làm nguội. Để ý K: chỉ nhiệt độ làm nó thay đổi."
   some:
     en: "A part of the gas. The other {left} percent can go round again."
     vi: "Một phần lượng khí. {left} phần trăm còn lại có thể đi thêm một vòng."
   much:
     en: "Much ammonia at balance. How long the gas needs to get there, this figure does not say."
-    vi: "Nhiều amoniac khi cân bằng. Khí cần bao lâu để tới đó thì hình này không nói."
+    vi: "Nhiều ammonia khi cân bằng. Khí cần bao lâu để tới đó thì hình này không nói."
 checks:
   - in: {t: 450, p: 100}
     out: {y: 16.181868629753826, k: 4.8994623027868975, left: 83.81813137024618, say: some}

@@ -19,4 +19,4 @@ def check_read_the_map(c):
     for name, p in NAMES.items():
         colour = {"R": PLUM, "P": LEAF, "Q": SKY}[name]
         f.curve((ts, [100 * share(t + 273.15, p * ATM) for t in ts]), color=colour, width=1.9)
-        words(c, f(550 if p > 10 else 540, 100 * share(823.15, p * ATM)), name, pos="right" if p > 10 else "above", color=colour, gap=5)
+        words(c, f(550 if p > 10 else 390, 100 * share(823.15 if p > 10 else 663.15, p * ATM)), name, pos="right" if p > 10 else "above right", color=colour, gap=4)

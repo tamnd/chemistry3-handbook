@@ -16,7 +16,7 @@ Two different hands on one mixture. Heat changes $K$. Pressure changes $Q_\mathr
 6. For one part of nitrogen to three of hydrogen, one square root gives the share of ammonia at any temperature and pressure (@der:sqz-one-equation).
 7. In a real gas each partial pressure gets its $\phi$. All of them go into one factor $K_\phi$, which is 0.89 at 100 atmospheres and 450 °C.
 8. A single hit proves little. A miss that changes with the pressure points to the gas. A steady miss points to $K$.
-9. An uncertainty of 0.35 kJ/mol in one heat is 12 percent in $K$ at 450 °C, and 0.7 percentage points of ammonia. The yields of 1923 ask for a heat of formation near −45.55 kJ/mol, if the entropies are right.
+9. An uncertainty of 0.35 kJ/mol in one heat is 12 percent in $K$ at 450 °C, and 0.7 percentage points of ammonia. The yields of 1923 ask for a heat of formation near −45.55 kJ/mol, and three other tubes agree. Calorimeters say −45.90 and more. The makers of the table knew it and could not resolve it.
 
 ## The formulas and their limits
 

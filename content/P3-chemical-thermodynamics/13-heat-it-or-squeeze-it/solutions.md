@@ -35,7 +35,7 @@ title: Solutions
 ::: answer chk:how-sure
 1. Repair the first one: its miss changes with the pressure, so look at the part that depends on pressure, the gas. The second has a steady miss, and one constant can be the cause.
 2. $\mathrm{e}^{0.70/2.479} = 1.33$, so 33 percent, against 12 at 450 °C. The same energy is divided by a smaller $RT$.
-3. Plan 1, very low pressure, where $\phi$ has no say. Plan 2 changes the pressure only, and it tests $\phi$. Plan 3, a wide range of temperatures, tells a heat from an entropy, because an entropy moves $\ln K$ equally at all temperatures. Plan 4 repeats a known point and tells neither.
+3. Plan 1, very low pressure, where $\phi$ has no say. Plan 2 changes the pressure only, and it tests $\phi$. Plan 3, a wide range of temperatures, tells a heat from an entropy, because an entropy moves $\ln K$ equally at all temperatures. Plan 1 has been done: two of the tubes in @fig:sqz-three-values-of-one-heat stood at 1 atmosphere, and their heats lie beside ours. Plan 4 repeats a known point and tells neither.
 4. A fit with one free number always finds a best value, and that alone proves nothing. But this fit could have failed: one shift had to serve 28 points at eight temperatures and four pressures, and with ideal gases it did fail.
 :::
 
@@ -182,7 +182,7 @@ Solve @eq:sqz-one-equation for $K$: $K = K_\phi\,\bigl(q/(0.3248\,p/p^\circ)\big
 
 *Path 2.* $q = 0.2491/0.7509^2 = 0.4418$, and $0.4418/(0.3248 \times 101.325) = 0.013425$. The square is $1.80 \times 10^{-4}$. With $K_\phi = 0.980^2/(1.038 \times 1.027^3) = 0.854$ it becomes $1.54 \times 10^{-4}$.
 
-Without $\phi$ the two paths agree to three digits, and it is worth nothing. At 10 atmospheres and the same temperature the measured 3.85 percent give $1.60 \times 10^{-4}$, where the gas is nearly ideal. A constant cannot be 1.60 at one pressure and 1.80 at another. With $\phi$ the two are 1.59 and 1.54, and now they belong together. So we believe the difference between the paths. In energy it is $\tfrac12 \times 5.597 \times \ln(1.80/1.54) = \qty{0.44}{kJ/mol}$ for one mole of ammonia, or 0.43 with more digits. The heat of formation would be about −45.5 kJ/mol. The other 27 points say −45.55 with it.
+Without $\phi$ the two paths agree to three digits, and it is worth nothing. At 10 atmospheres and the same temperature the measured 3.85 percent give $1.60 \times 10^{-4}$, where the gas is nearly ideal. A constant cannot be 1.60 at one pressure and 1.80 at another. With $\phi$ the two are 1.58 and 1.54, and now they belong together. So we believe the difference between the paths. In energy it is $\tfrac12 \times 5.597 \times \ln(1.80/1.54) = \qty{0.44}{kJ/mol}$ for one mole of ammonia, or 0.43 with more digits. The heat of formation would be about −45.5 kJ/mol. The other 27 points say −45.55 with it.
 :::
 
 ::: answer exr:sqz-line-to-map
@@ -210,7 +210,7 @@ The sketch has an S-shaped line for each pressure, and higher pressure moves it 
 :::
 
 ::: answer exr:sqz-a-thousandth
-0.38 kJ/mol, 14 percent in $K$, and 0.8 percentage points. For 0.1 points the heat of burning must be good to about 0.05 kJ/mol, one part in 8000.
+0.38 kJ/mol, 14 percent in $K$, and 0.8 percentage points. For 0.1 points the heat of burning must be good to about 0.05 kJ/mol, one part in 7700.
 :::
 
 ::: hint exr:sqz-a-thousandth

@@ -43,7 +43,7 @@ The calculation gives 16.2 percent of ammonia. Larson and Dodge found 16.35.
 *Second way.* Put the root back. The shares are 0.162, 0.2095 and 0.6286, so the partial pressures are 16.4 bar for ammonia, 21.2 for nitrogen and 63.7 for hydrogen. Then $16.40^2/(21.23 \times 63.70^3) = 4.90 \times 10^{-5}$.
 :::
 
-Stop here for a moment. Heats came from calorimeters, entropies from heat capacities and from the light of the molecules. Somebody warmed the pure gases and wrote down how much heat they took. None of these people saw this mixture. And the sum misses the gas of 1923 by a fifth of a percentage point. @fig:sqz-road-to-ideal has the road on one page.
+Stop here for a moment. Heats came from calorimeters, entropies from heat capacities and from the light of the molecules. Somebody warmed the pure gases and wrote down how much heat they took. The heat that we used does not come from this mixture. And the sum misses the gas of 1923 by a fifth of a percentage point. @fig:sqz-road-to-ideal has the road on one page.
 
 ::: figure fig:sqz-road-to-ideal {fig=p3-13-road-to-ideal width=1}
 Five steps from the tables to the mixture. The first four know nothing of nitrogen and hydrogen at 100 atmospheres.

@@ -33,7 +33,7 @@ The $\phi$ are from the equation of Peng and Robinson, computed for the mixture 
 2. **The constant.** Compute $\Delta G^\circ$ and $K$ at 723 K.
 3. **Ideal gases.** Solve @eq:sqz-root for the four pressures. One atmosphere is 1.01325 bar. By how many percent of its value does each miss?
 4. **Real gases.** Compute $K_\phi$ for each row and solve again.
-5. **Plot.** Take a copy of the empty sheet in @fig:sqz-milestone-page. Draw the misses of both theories against the pressure. Which row of points is steady, and which one walks?
+5. **Plot.** Take a copy of the empty sheet in @fig:sqz-milestone-page. Draw the misses of both theories against the pressure. Which row of points is steady, and which one walks? (Your misses are a little larger than those of @fig:sqz-enthalpy-that-fits. That figure uses the gas of 1923, with its argon.)
 6. **Turn it round.** From each measured share compute $q$ with @eq:sqz-one-equation, and from it $K$, with your $K_\phi$. Take the mean of the four constants. Which shift of $\Delta_\mathrm{f}H^\circ$ of ammonia brings the table to this $K$?
 7. **Compare** your heat with $-45.94 \pm \qty{0.35}{kJ/mol}$ of CODATA [@cox1989], and write one sentence that you could defend.
 :::

@@ -17,7 +17,7 @@ inputs:
     start: 1
 readout:
   - key: h
-    label: {en: "Heat of formation of ammonia", vi: "Nhiệt tạo thành của amoniac"}
+    label: {en: "Heat of formation of ammonia", vi: "Nhiệt tạo thành của ammonia"}
     unit: "kJ/mol"
     digits: 2
   - key: mean
@@ -31,13 +31,13 @@ readout:
 say:
   high:
     en: "We compute too much ammonia at all pressures. Move the heat up."
-    vi: "Ở mọi áp suất, ta đều tính ra quá nhiều amoniac. Hãy tăng nhiệt tạo thành."
+    vi: "Ở mọi áp suất, ta đều tính ra quá nhiều ammonia. Hãy tăng nhiệt tạo thành."
   fit:
     en: "One number moved, and 28 points came into line."
     vi: "Chỉ một con số dịch đi, và 28 điểm về đúng hàng."
   low:
     en: "Too far. Now we compute too little ammonia."
-    vi: "Quá tay rồi. Bây giờ ta tính ra quá ít amoniac."
+    vi: "Quá tay rồi. Bây giờ ta tính ra quá ít ammonia."
   walk:
     en: "Ideal gases. The shift lifts and lowers the dots, but the colours stay apart: the miss still changes with the pressure."
     vi: "Khí lí tưởng. Dịch nhiệt chỉ nâng hoặc hạ các chấm, còn các màu vẫn tách nhau: độ lệch vẫn thay đổi theo áp suất."

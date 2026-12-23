@@ -6,11 +6,11 @@ title: Heat It or Squeeze It?
 One line of a table from 1923: the ammonia in a gas that stood at 450 °C until nothing changed any more [@larson1923].
 :::
 
-In 1923 Alfred Larson and Richard Dodge let nitrogen and hydrogen flow slowly over a hot catalyst in a tube of iron. The tube was at 450 °C, and the gas inside pressed with 100 atmospheres. Behind the tube they measured how much of the gas had become ammonia. They found 16.35 percent. @fig:sqz-opening-one-line has the whole line for this temperature.
+In 1923 Alfred Larson and R. L. Dodge let nitrogen and hydrogen flow slowly over a hot catalyst in a tube of iron. The tube was at 450 °C, and the gas inside pressed with 100 atmospheres. Behind the tube they measured how much of the gas had become ammonia. They found 16.35 percent. @fig:sqz-opening-one-line has the whole line for this temperature.
 
 Now sit down at a desk. You have a table with the heats and entropies of three gases. You have the last twelve chapters. You have no tube, no catalyst and no compressor. Can you find 16.35 percent?
 
-A table does not know the tube. Its numbers come from burning gases in a calorimeter, from warming them, and from the light that they take up. Nobody made ammonia for it at 100 atmospheres. If the number comes out all the same, then heat, entropy and pressure are parts of one machine, and we have understood it. @fig:sqz-three-views shows what the machine works on.
+A table does not know the tube. Its numbers come from burning gases in a calorimeter, from warming them, and from the light that they take up. The makers of our table did look at tubes like this one, as you will see, but they kept the calorimeter. If the number comes out all the same, then heat, entropy and pressure are parts of one machine, and we have understood it. @fig:sqz-three-views shows what the machine works on.
 
 It will come out. We shall get 16.2, and we could stop there and be proud. But we go on and make the theory better, and the answer gets *worse*. This chapter is about the way to 16.2, and about the reason why the better answer is farther away. In the end the ammonia of 1923 will tell us something about a heat that a calorimeter measured.
 

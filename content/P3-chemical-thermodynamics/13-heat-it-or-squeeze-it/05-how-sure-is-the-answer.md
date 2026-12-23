@@ -63,27 +63,33 @@ The best shift is +0.35 kJ/mol. It turns −45.90 into −45.55 kJ/mol. The mean
 The mean miss at each pressure, before and after the shift of one heat. With ideal gases the same trick fails: whatever the shift, the misses go on walking with the pressure.
 :::
 
-Is that a triumph of fitting, in which one free number explains everything? Ask what the fit could *not* do. A shift of a heat changes $K$ by nearly the same factor everywhere. It can lift or lower all dots together. It cannot flatten a slope. With ideal gases the misses walk by more than 6 percent between 10 and 100 atmospheres, before the shift and hardly less after it. They came flat only when we put in $\phi$. So the 28 points gave us two answers: the real gas was right to be there, and the heat is a little too large.
+Is that a triumph of fitting, in which one free number explains everything? Ask what the fit could *not* do. A shift of a heat changes $K$ by nearly the same factor everywhere. It can lift or lower all dots together. It cannot flatten a slope. With ideal gases the misses walk by 6.7 points between 10 and 100 atmospheres before the shift, and still by 5.5 after the shift that suits them best. They came flat only when we put in $\phi$. So the 28 points gave us two answers: the real gas was right to be there, and the heat is a little too large.
 
-## Three values of one heat {#sec:sqz-three-heats}
+## Flames against tubes {#sec:sqz-three-heats}
 
-@fig:sqz-three-values-of-one-heat has what we know now.
+We asked for −45.55, and the table says −45.90. Have we found something? Somebody was there before us. Open the page of ammonia in the JANAF tables themselves [@janaf1998]. The makers took the yields of Larson and Dodge and of three other groups, and computed the heat from them as we did, with better tools for the gas. Beside these they put the calorimeters: heats of combustion, and heats that flowed out of a stream of gas while it reacted. @fig:sqz-three-values-of-one-heat has their list and our number.
 
 ::: figure fig:sqz-three-values-of-one-heat {fig=p3-13-three-values-of-one-heat width=1}
-The heat of formation of ammonia at 25 °C from three sources. CODATA and the JANAF tables come from calorimeters. The third comes from the ammonia in a tube at 325 to 500 °C, by way of this chapter.
+The heat of formation of ammonia at 25 °C. At the top the two values that tables print, with their bands. In the middle what calorimeters gave, and below them what the balance in four tubes gave, all from the page of ammonia in the JANAF tables. At the bottom, our own fit. Data: [@cox1989; @janaf1998].
 :::
 
-The value from the tube lies at the edge of the band of CODATA, 0.04 kJ/mol outside. That is no conflict. A band of this kind is no wall, and our own number has a doubt too. How large? We can name parts of it. A constant that is 3 percent off moves the heat by 0.09 kJ/mol. If we had taken ideal gases, the best value would be −45.67, so an error in $\phi$ of a tenth would cost about 0.01. Against the entropies we have no defence at all. A shift of 1 J/(K mol) in $\Delta S^\circ$ looks at 700 K like a shift of 0.35 kJ/mol in the heat of formation.
+For Larson and Dodge they have −45.52. The other three tubes gave −45.44, −45.40 and −45.48, and two of these stood at a pressure of 1 atmosphere. There $\phi$ has no say at all. So the second witness that we should ask for exists: other people, other tubes, no trouble with the real gas, and the same heat within 0.15. The calorimeters say −45.90 to −46.44. The two crowds do not overlap.
 
-Can the points tell a heat from an entropy? In principle they can. An entropy moves $\ln K$ by the same amount at all temperatures, and a heat moves it more in the cold. Before the shift the misses are 7.2 percent at 325 °C and near 4 percent at the hot end, so they point to the heat. But at 325 °C there is one point. We would not build a house on it.
+What did the makers of the table do? They kept −45.90, the number of the calorimeter with the smallest stated error, and gave it a band of ±0.4. And they wrote that the difference of 0.1 kilocalories between tubes and calorimeters "remains unresolved" [@janaf1998]. That is 0.4 kJ/mol. A printed number is a decision, and this one was made by people who knew both sides.
 
-So here is a sentence that we can defend: *The yields of 1923, the entropies of the tables and the equation of Peng and Robinson fit together if ammonia is formed with about 45.55 kJ/mol, and this is within a hair of what the calorimeters allow.* It is weaker than "the table is wrong". It is also much more than "theory and experiment agree".
+Our value lies inside their band and 0.04 kJ/mol outside the band of CODATA. That is no conflict. A band of this kind is no wall, and our own number has a doubt too. How large? We can name parts of it. A constant that is 3 percent off moves the heat by 0.09 kJ/mol. If we had taken ideal gases, the best value would be −45.67, so an error in $\phi$ of a tenth would cost about 0.01.
+
+And the entropies? A shift of 1 J/(K mol) in $\Delta S^\circ$ looks at 700 K like a shift of 0.35 kJ/mol in the heat of formation. But CODATA knows the three entropies at 25 °C to 0.05, 0.004 and 0.003 J/(K mol) [@cox1989]. Together this is 0.1 in $\Delta S^\circ$, or 0.04 kJ/mol. They cannot be the culprit. The heat capacities between 25 and 500 °C are less sure, and there the page has a small warning: with Larson and Dodge a drift with the temperature is left over, 1.0 ± 0.6 J/(K mol) of entropy for one mole of ammonia.
+
+Can our own points tell a heat from an entropy? In principle they can. An entropy moves $\ln K$ by the same amount at all temperatures, and a heat moves it more in the cold. Before the shift the misses are 7.2 percent at 325 °C and near 4 percent at the hot end, so they point to the heat. But at 325 °C there is one point. We would not build a house on it.
+
+So here is a sentence that we can defend: *The yields of 1923, the entropies of the tables and the equation of Peng and Robinson fit together if ammonia is formed with about 45.55 kJ/mol. Three other tubes say nearly the same. The calorimeters say 0.4 more, and nobody we read has told us why.* It is weaker than "the table is wrong". It is also much more than "theory and experiment agree".
 
 ## What would you measure next? {#sec:sqz-what-next}
 
-A better answer needs a *second witness* who does not use the same tools. A new calorimeter would be one. Light would be another: Volume P6 shows how one gets energies and entropies of molecules from their spectra. More ammonia from another tube would test the analysis of 1923 but not the entropies.
+More ammonia from another tube has been tried, and it agrees with the first. So the next witness must share no tool with the tubes and none with the flames. Light would be one: Volume P6 shows how one gets energies and entropies of molecules from their spectra. The heat capacities of the hot gases, measured once more, would test the bridge between 25 and 450 °C.
 
-Good chemistry often looks like this. The theory is right, the experiment is right, and between them there is half a percentage point that nobody ordered. You can wave it away with "good agreement". Or you can ask to whom it belongs. This time it led from a steel tube to a flame of ammonia in a calorimeter.
+Good chemistry often looks like this. The theory is right, each experiment is careful, and between them there are four tenths of a kilojoule that nobody ordered. You can wave them away with "good agreement". Or you can ask to whom they belong. This time the question led from a steel tube to a flame of ammonia in a calorimeter, and to a sentence in small print that most users of the table never read.
 
 ::: check chk:how-sure
 1. A theory misses by +8, +4, 0 and −4 percent at four pressures. Another one misses by +5, +6, +5 and +6. Which one do you repair first, and where do you look for the fault?

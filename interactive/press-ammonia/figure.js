@@ -27,7 +27,7 @@ chbFigure("press-ammonia", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       [0, 10, 20, 30, 40, 50, 60, 70].forEach(function (y) { out.push(seg(y ? "grid" : "axis", X0, Y(y), X1, Y(y)), text("num", X0 - 6, Y(y) + 4, String(y), "end")); });
       [0, 50, 100, 150, 200, 250, 300].forEach(function (p) { out.push(seg("tick", X(p), Y0, X(p), Y0 + 4), text("num", X(p), Y0 + 16, String(p))); });
-      out.push(seg("axis", X0, Y0, X0, Y1 - 4), text("lab", 8, 14, vi ? "amoniac, phần trăm" : "ammonia, percent", "start"), text("lab", X1, Y0 + 34, vi ? "áp suất, atm" : "pressure, atm", "end"));
+      out.push(seg("axis", X0, Y0, X0, Y1 - 4), text("lab", 8, 14, vi ? "ammonia, phần trăm" : "ammonia, percent", "start"), text("lab", X1, Y0 + 34, vi ? "áp suất, atm" : "pressure, atm", "end"));
       [300, 400, 500].forEach(function (s) { out.push('<polyline class="ref" fill="none" points="' + curve(s, t) + '"/>', text("num", X1 + 5, Y(share(s, 300)) + 4, s + " °C", "start")); });
       out.push('<polyline fill="none" stroke-width="2.4" ' + ink("stroke", LINE) + ' points="' + curve(v.t, t) + '"/>');
       out.push('<path class="ref" fill="none" d="M' + X0 + " " + t.f2(Y(m.y)) + "H" + t.f2(X(v.p)) + "V" + Y0 + '"/>');

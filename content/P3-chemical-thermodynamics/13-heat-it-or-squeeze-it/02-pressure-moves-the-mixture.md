@@ -22,7 +22,7 @@ So what moves the mixture? The other side of the comparison, $Q_\mathrm{r}$.
 *Line 1.* In a mixture of ideal gases $p_\mathrm{B} = x_\mathrm{B}\,p$. Put this into the quotient:
 $$ Q_\mathrm{r} = \prod_\mathrm{B}\left(\frac{x_\mathrm{B}\,p}{p^\circ}\right)^{\nu_\mathrm{B}} = Q_x\left(\frac{p}{p^\circ}\right)^{\Delta\nu}, \qquad Q_x = \prod_\mathrm{B} x_\mathrm{B}^{\nu_\mathrm{B}}, \quad \Delta\nu = \sum_\mathrm{B}\nu_\mathrm{B}. $$ {#eq:sqz-pressure}
 
-*Line 2.* Press the gas together so fast that no molecule reacts. The mole fractions stay, and so does $Q_x$. If the pressure grows by the factor $f$, the quotient grows by $f^{\Delta\nu}$.
+*Line 2.* Press the gas together so fast that no molecule reacts, and keep the temperature. The mole fractions stay, and so does $Q_x$. If the pressure grows by the factor $f$, the quotient grows by $f^{\Delta\nu}$.
 
 *Line 3.* Before, the slope $\Delta G = RT\ln(Q_\mathrm{r}/K)$ was zero. Now it is
 $$ \Delta G = \Delta\nu\,RT\ln f. $$ {#eq:sqz-slope-after}

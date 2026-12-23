@@ -28,7 +28,7 @@ assert round(oxide(600)) == -50 and round(oxide(1000)) == -23 and water(600) > w
             "the copper oxide that sets oxygen free falls.")
 def up_or_down_with_heat(c):
     page(c, FULL, 3.3)
-    f = ph.Frame(c, (0.95, 1.85), (-54, 12), box=(1.7, 1.05, 9.3, 7.4))
+    f = ph.Frame(c, (0.95, 1.85), (-58, 12), box=(1.7, 1.05, 9.3, 7.4))
     f.axes("1000/T", "\\ln K", "K^{-1}", "", xticks=(1.0, 1.2, 1.4, 1.6, 1.8), yticks=(-50, -40, -30, -20, -10, 0, 10), yticklabels=("−50", "−40", "−30", "−20", "−10", "0", "10"))
     c.segment(f(0.95, 0), f(1.85, 0), width=0.7)
     low = [T for T in GRID if T <= 800] + [800]

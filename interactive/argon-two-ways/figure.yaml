@@ -14,11 +14,11 @@ readout:
     unit: atm
     digits: 0
   - key: a
-    label: {en: "Fixed walls: ammonia", vi: "Thành cố định: amoniac"}
+    label: {en: "Fixed walls: ammonia", vi: "Thành cố định: ammonia"}
     unit: mol
     digits: 3
   - key: b
-    label: {en: "Piston: ammonia", vi: "Có pit-tông: amoniac"}
+    label: {en: "Piston: ammonia", vi: "Có pit-tông: ammonia"}
     unit: mol
     digits: 3
 say:
@@ -27,7 +27,7 @@ say:
     vi: "Chưa có argon. Hai bình có cùng một hỗn hợp."
   in:
     en: "On the left the gauge rises and nothing else happens. On the right the gas gets thinner, and {lost} percent of the ammonia breaks up."
-    vi: "Bên trái, áp kế tăng và không có gì khác xảy ra. Bên phải, khí loãng ra và {lost} phần trăm amoniac bị phân huỷ."
+    vi: "Bên trái, áp kế tăng và không có gì khác xảy ra. Bên phải, khí loãng ra và {lost} phần trăm ammonia bị phân huỷ."
 checks:
   - in: {n: 0}
     out: {gauge: 100, a: 0.5569997228529384, b: 0.5569997228529384, volume: 100, lost: 0, say: none}

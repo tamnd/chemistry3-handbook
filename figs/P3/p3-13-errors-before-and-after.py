@@ -33,5 +33,5 @@ def errors_before_and_after(c):
             for p, v in zip(PS, row):
                 dot(c, f(p, v), ink, r=0.1, open_=how == "before")
         words(c, f(58, before[2]), "before", pos="above right", color=GREY, gap=2)
-        words(c, f(58, after[2]), "after", pos="below" if colour == PLUM else "above right", color=colour, gap=4)
+        words(c, f(40, after[1] - 0.2) if colour == PLUM else f(58, after[2]), "after", pos="below" if colour == PLUM else "above right", color=colour, gap=6)
         words(c, f(109, 7.2), title, pos="left", color=colour, gap=0)
