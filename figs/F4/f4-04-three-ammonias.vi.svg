@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure f4-04-three-ammonias from figs/F4/f4-04-three-ammonias.py, function three_ammonias; fig:cpx-three-ammonias -->
-<metadata id="m3-figure">{"name": "f4-04-three-ammonias", "source": "figs/F4/f4-04-three-ammonias.py", "function": "three_ammonias", "labels": ["fig:cpx-three-ammonias"], "sha256": "466e18063b71c82188b177d0d45abda9f9011d0f1488e06c32de0764568ee63a", "kind": "drawing", "sidecar": "f2dc5abed0b8234d08d47c076df8b0e32757aab47021b1f8f11e5ee079e9b308", "alt": "Three boxes. Ammonia: the molecule NH3 on its own, with a free pair of electrons. Ammine, with two m: the same molecule beside a cobalt, held by this pair. Amine, with one m: methylamine, CH3NH2, where a carbon group has the place of one hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-04-three-ammonias", "source": "figs/F4/f4-04-three-ammonias.py", "function": "three_ammonias", "labels": ["fig:cpx-three-ammonias"], "sha256": "6db4f6652afe65ca536c8c60950f126579b2f7d39dce08a715c2eeb0254fce66", "kind": "drawing", "sidecar": "f2dc5abed0b8234d08d47c076df8b0e32757aab47021b1f8f11e5ee079e9b308", "alt": "Three boxes. Ammonia: the molecule NH3 on its own, with a free pair of electrons. Ammine, with two m: the same molecule beside a cobalt, held by this pair. Amine, with one m: methylamine, CH3NH2, where a carbon group has the place of one hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
