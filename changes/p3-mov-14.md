@@ -1,0 +1,1 @@
+- Added: Three figures of P3, Chapter 14, move on the website: the map of oxides with the line of carbon, two reactions and their sum, and what 1 mol of ATP pays in a cell.

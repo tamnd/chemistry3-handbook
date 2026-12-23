@@ -5,14 +5,14 @@ description: >-
 slug: organic-chemistry-i
 level: undergraduate
 year: 1
-budget: 500
+budget: 760                      # chapters 650, solutions 78 and index 2, counted in the built draft; front and back matter 30, still from the plan
 prerequisites: [F4, P1]
 math3: []
 phys3: []
 cas: [21, 23]
 units: SI
 lean_lib: O1
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 chapters:
   - 01-why-carbon
   - 02-drawing-without-fear
