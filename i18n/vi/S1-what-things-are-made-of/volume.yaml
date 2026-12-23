@@ -5,7 +5,7 @@ description: >-
 slug: what-things-are-made-of
 level: elementary
 grades: [1, 2]
-budget: 200
+budget: 297
 status: draft
 prerequisites: []
 math3: []
@@ -25,6 +25,6 @@ chapters:
   - 10-from-the-ground-from-plants-from-animals
   - 11-used-again
 source: content/S1-what-things-are-made-of/volume.yaml
-source_hash: 1b013047
+source_hash: 4e62dd5c
 translator: agent:vi-2026-12
 reviewed_by: ""
