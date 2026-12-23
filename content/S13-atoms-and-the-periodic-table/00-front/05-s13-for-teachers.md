@@ -47,7 +47,8 @@ No lab of this book uses a radioactive source, a halogen as a gas or a magnet.
 - **Groups make the data.** One group with 20 coins sees noise, and ten groups see a curve (@lab:dec-twenty-coins). The same holds for the beans of Chapter 4 and for the marks on the target of Chapter 7.
 - **Cards and strips** of Chapters 3, 6, 8 and 9 need a copier and scissors, and no preparation room.
 - **The home labs were not tested by a person yet.** Try each one yourself before your class does it, and write to us what went wrong.
+- **The safety boxes count in a classroom too.** Ask about allergies to latex and to iodine before the day of the lab.
 
 ## For parents
 
-You do not need to know chemistry to help. Read @sec:s13-kit-and-safety first. In Chapters 1, 10 and 11 you are part of the lab and not a guest. The best question that you can ask at the table is "how do you know?".
+You do not need to know chemistry to help. Read @sec:s13-kit-and-safety first. In Chapters 1, 5, 10 and 11 you are part of the lab and not a guest. The best question that you can ask at the table is "how do you know?".

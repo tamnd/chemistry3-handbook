@@ -5,17 +5,17 @@ from chb.figlib import FULL, figure, tint
 
 COLOURS = "real"
 WORDS = [("no small child,", "no pet"), ("an adult", "blows it up"), ("count the pieces,", "before and after"), ("glasses on, when", "the box says so"),
-         ("never at the Sun,", "never at a laser"), ("no flame,", "no gas burner"), ("no cleaning", "product, ever"), ("the number", "on the wall")]
+         ("never at the Sun,", "never at a laser"), ("no flame,", "no gas burner"), ("no other", "cleaning product"), ("two numbers", "on the wall")]
 
 
 @figure("s13-00-safety-page", size=(FULL, 2.9), kind="drawing",
         alt="Eight small pictures. A small child, crossed out. A large person with a balloon. Ten coins in two rows and a check mark. Safety glasses. A box "
             "with a slit that looks at the Sun, crossed out. A candle, crossed out. A bottle of a cleaning product, crossed out. A sheet with a telephone "
-            "number of the poison centre.")
+            "number of the poison centre and the emergency number.")
 def eight(c):
     at = [(2.1 + 3.55 * (i % 4), 5.4 - 3.7 * (i // 4)) for i in range(8)]
     for i, ((x, y), (a, b)) in enumerate(zip(at, WORDS, strict=True)):
-        c.text((x, y - 0.55), r"\strut " + f"{i + 1}  {a}", size="small", gap=0)
+        c.text((x, y - 0.55), r"\strut " + a, size="small", gap=0)
         c.text((x, y - 0.98), r"\strut " + b, size="small", gap=0)
     mid = [(x, y + 0.9) for x, y in at]
 
@@ -54,8 +54,8 @@ def eight(c):
     no(c, x, y)
 
     x, y = mid[7]
-    c.polygon([(x - 0.95, y - 0.8), (x + 0.95, y - 0.8), (x + 0.95, y + 0.9), (x - 0.95, y + 0.9)], fill="white", color=GLASS, width=1.2)
-    c.text((x, y + 0.45), r"\strut poison", size="small", gap=0)
-    c.text((x, y + 0.05), r"\strut centre", size="small", gap=0)
-    c.segment((x - 0.65, y - 0.45), (x + 0.65, y - 0.45), color="ink", width=0.9)
+    c.polygon([(x - 1.15, y - 0.8), (x + 1.15, y - 0.8), (x + 1.15, y + 0.95), (x - 1.15, y + 0.95)], fill="white", color=GLASS, width=1.2)
+    for dy, word in ((0.6, "poison centre"), (-0.22, "emergency")):
+        c.text((x, y + dy), r"\strut " + word, size="small", gap=0)
+        c.segment((x - 0.7, y + dy - 0.42), (x + 0.7, y + dy - 0.42), color="ink", width=0.9)
     c.view(0, 15, 0.45, 7.45)

@@ -29,7 +29,7 @@ A few hints, if you want them. Whoever does not want them turns the page now.
 
 ## Round two: ten by lot {#sec:s13-ten-by-lot}
 
-Leave the coin where it is. Cut 36 small pieces of paper, write the numbers 1 to 36 on them, and put them in a cup. A small child and a pet stay out of the room until the pieces are picked up.
+Leave the coin where it is. Cut 36 small pieces of paper, write the numbers 1 to 36 on them, and put them in a cup. No child under six years and no pet is in the room until all 36 pieces are in the bin.
 
 Draw ten. For each number write the electron configuration, with no table that shows it. A table with only numbers and symbols is allowed. The way is in @sec:fill-the-house.
 
