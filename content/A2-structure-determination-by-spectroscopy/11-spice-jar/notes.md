@@ -38,7 +38,7 @@ The spectra of this chapter are files. You need none of the substances, and noth
 | --- | --- |
 | thymol | harmful if swallowed; severe burns of the skin and damage to the eyes; poisonous to life in water, for a long time |
 | carvacrol | harmful if swallowed; irritates the skin; may cause an allergy of the skin; irritates the eyes seriously |
-| 2,4-, 2,5- and 3,4-dimethylphenol | poisonous if swallowed and on the skin; severe burns of the skin and damage to the eyes; poisonous to life in water, for a long time |
+| 2,4-, 2,5- and 3,4-dimethylphenol | poisonous if swallowed and on the skin; severe burns of the skin and damage to the eyes; in many reports an allergy of the skin; poisonous to life in water, for a long time |
 | *p*-cymene | catches fire; may be fatal if swallowed and enters the lungs; poisonous if breathed in; poisonous to life in water, for a long time |
 | 3-methylbut-2-enoic acid | irritates the skin, in some reports severe burns; serious damage to the eyes; may irritate the airways |
 | but-2-enoic acid | harmful if swallowed and on the skin; severe burns of the skin; serious damage to the eyes |

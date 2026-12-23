@@ -15,7 +15,7 @@ Ryan Stowe and Melanie Cooper asked students to find a structure from spectra an
 ::: misconception mis:noe-along-the-bonds (An NOE goes along the bonds)
 The couplings of the last chapters go along the bonds, and after five or six bonds there is nothing left. So somebody says: "Six bonds are too far for an NOE as well."
 
-Look at @fig:noe-through-bonds. In 1-ethyl-8-methylnaphthalene the two groups sit on two different rings. From a hydrogen atom of the $\ce{CH3}$ group to one of the $\ce{CH2}$ group it is six bonds. But the two groups stand side by side like two people in a narrow door, and their nearest hydrogen atoms are only 2.1 Å apart (computed from a model). Of all the pairs in this chapter, no other one is nearer. The NOE does not ask how you would walk along the bonds. It asks how far it is as the crow flies (@sec:noe-four-bonds).
+Look at @fig:noe-through-bonds. In 1-ethyl-8-methylnaphthalene the two groups sit on two different rings. From a hydrogen atom of the $\ce{CH3}$ group to one of the $\ce{CH2}$ group it is six bonds. But the two groups stand side by side like two people in a narrow door, and their nearest hydrogen atoms are only 2.1 Å apart (computed from a model). Of all the pairs in this chapter, hardly any other one is nearer. The NOE does not ask how you would walk along the bonds. It asks how far it is as the crow flies (@sec:noe-four-bonds).
 :::
 
 ::: figure fig:noe-through-bonds {fig=a2-11-error-noe-through-bonds width=1}

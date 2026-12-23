@@ -72,7 +72,7 @@ The cliff even forgives you a bad measurement. If you get the effect wrong by a 
 Carvacrol as a model. The hydrogen atom in the middle of the propan-2-yl group and the hydrogen atom b of the ring are 2.3 Å apart. Along the bonds there are four steps between them. The model was computed; it is not a measurement.
 :::
 
-In @fig:noe-near the two marked hydrogen atoms are four bonds apart, and they have no comb from each other. Yet in space they nearly touch. Two bonds side by side in the ring have more *steps on paper* than millimetres between their ends.
+In @fig:noe-near the two marked hydrogen atoms are four bonds apart, and they have no comb from each other. Yet in space they nearly touch.
 
 Here are some pairs from the same model. Count the bonds and compare the distances.
 

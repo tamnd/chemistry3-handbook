@@ -59,7 +59,7 @@ The jar has an answer. The substance in it is carvacrol, as far as our ten suspe
 
 A good detective does not stop at the first confession. The spot of f and A has a height of 7339, and it does not come from noise. But a letter could be wrong. What if A were not the carbon atom with the OH? Let us ask two more witnesses.
 
-*The OH itself.* Its proton d has three spots: at A, at D and at F. In carvacrol this is what you expect. From the hydrogen atom of the OH to A it is two bonds, and to the two neighbours in the ring three. These two are D, where the $\ce{CH3}$ group sits, and F, a CH. So the neighbours of the OH are *one carbon atom with the $\ce{CH3}$ group and one with a hydrogen atom*. This fits, and it needs neither f nor the shift of A.
+*The OH itself.* Its proton d has three spots: at A, at D and at F. In carvacrol this is what you expect. From the hydrogen atom of the OH to A it is two bonds, and to the two neighbours in the ring three. These two are D, where the $\ce{CH3}$ group sits, and F, a CH. So the neighbours of the OH are *one carbon atom with the $\ce{CH3}$ group and one with a hydrogen atom*. This fits, and it needs neither f nor the shift of A. (How do we know then that D has the $\ce{CH3}$ group? B carries the propan-2-yl group, as e and g show. So A and D are left for the OH and the $\ce{CH3}$ group, and d sees both.)
 
 (You do not often have such luck. In most tubes the proton of an OH jumps from molecule to molecule, and its spots are gone. Chapter 9 tells why.)
 

@@ -116,7 +116,7 @@ The $\ce{CH3}$ group is near this hydrogen atom in the (*E*) form, and its effec
 1. In (*E*). There the two carbon ends of the chain are on opposite sides, so the $\ce{CH3}$ group is on the side of the hydrogen atom on carbon 2.
 2. $(4.0/2.9)^6 = 1.379^6 = 6.9$. With the unrounded distances of the model, 4.02 and 2.86 Å, it is 7.7. The two numbers show how much the sixth power makes of the last digit. "Seven or eight times" is a good answer.
 3. The constant between two hydrogen atoms on opposite sides of $\ce{C=C}$ is larger. A has 15.5 Hz, so it is (*E*), and B is (*Z*). Here the comb is the better witness: it needs one spectrum and no comparison.
-4. The $\ce{CH3}$ group and the hydrogen atom on carbon 1, the one beside the acid. When the two *groups* are on two sides of the ring, this hydrogen atom is on the side of the $\ce{CH3}$ group, 2.9 Å away. When the groups are on one side, it is 4.0 Å. So the larger effect is expected for the (*trans*) form, about 6 times as large.
+4. The $\ce{CH3}$ group and the hydrogen atom on carbon 1, the one beside the acid. When the two *groups* are on two sides of the ring, this hydrogen atom is on the side of the $\ce{CH3}$ group, 2.9 Å away. When the groups are on one side, it is 4.0 Å. So the larger effect is expected for the (*trans*) form, six to seven times as large.
 :::
 
 ::: answer exr:noe-mixture-or-not
@@ -215,7 +215,7 @@ $r = \left(p\,r_1^{-6} + (1-p)\,r_2^{-6}\right)^{-1/6}$; 2.78 Å and 3.42 Å; $p
 1. The mean rate goes as $p/r_1^6 + (1-p)/r_2^6$. A single distance $r$ has the rate $1/r^6$. Set them equal, and $r = \left(p\,r_1^{-6} + (1-p)\,r_2^{-6}\right)^{-1/6}$.
 2. $2.5^{-6} = 4.096 \times 10^{-3}$ and $4.0^{-6} = 2.44 \times 10^{-4}$. The mean is $2.170 \times 10^{-3}$, and $r = 2.78$ Å. The plain mean is 3.25 Å.
 3. $0.1 \times 4.096 \times 10^{-3} + 0.9 \times 2.44 \times 10^{-4} = 6.29 \times 10^{-4}$, so $r = 3.42$ Å. The plain mean is 3.85 Å, 0.43 Å too large. The proton spends nine tenths of its time far away, and still the effect tells of the near place.
-4. With $r_2^{-6} = 0$ you get $r = (p\,r_1^{-6})^{-1/6} = r_1\,p^{-1/6}$. For $r = 2 r_1$ you need $p^{-1/6} = 2$, so $p = 2^{-6} = 1/64$, not two percent of the time.
+4. With $r_2^{-6} = 0$ you get $r = (p\,r_1^{-6})^{-1/6} = r_1\,p^{-1/6}$. For $r = 2 r_1$ you need $p^{-1/6} = 2$, so $p = 2^{-6} = 1/64$, less than two percent of the time.
 5. Maybe the proton is never at 3.4 Å. In part 3 it was at 2.5 or at 4.0 Å and at no other place. One stiff model for a molecule that turns can be a shape that no molecule has.
 :::
 

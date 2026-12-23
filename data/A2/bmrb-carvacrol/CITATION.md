@@ -25,4 +25,4 @@ The record gives no uncertainty for a shift or for a height. What we saw when we
 - A row of the map is 0.23 ppm of carbon wide and a column 0.006 ppm of proton.
 - The heights of spots cannot be compared like areas. They depend on the coupling, on the width of a signal and on the waiting times of the measurement.
 - The record has no list of spots for the HMBC map. We read them from the file ourselves, and nobody else has checked our reading.
-- Under the CH3 signal at 2.21 ppm the map has weak spots at 148.4 and 113.0 ppm (498 and 344 times the noise). In the structure these carbon atoms are four bonds away. The three spots of two and three bonds are 12 to 24 times taller.
+- Under the CH3 signal at 2.21 ppm the map has weak spots at 148.4 and 113.0 ppm (498 and 344 times the noise). In the structure the carbon atom at 113.0 is four bonds away from these hydrogen atoms, and the one at 148.4 five. The three spots of two and three bonds are 15 to 24 times taller.
