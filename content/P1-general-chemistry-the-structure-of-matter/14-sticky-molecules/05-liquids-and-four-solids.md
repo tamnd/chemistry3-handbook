@@ -70,7 +70,7 @@ And salt? Its ions carry whole charges, and there is nothing like that in water.
 A dipole with the charges $+q$ and $-q$ at the distance $d$ points with its minus side at a positive ion with the charge $e$. The middle of the dipole is at the distance $r$. Two pairs of charges count, one that pulls and one that pushes:
 $$ E = -\frac{k\,e\,q}{r - d/2} + \frac{k\,e\,q}{r + d/2} = -\frac{k\,e\,qd}{r^2 - d^2/4} \approx -\frac{k\,e\mu}{r^2}. $$
 In the last step $\mu = qd$, and $d$ is small beside $r$. Take $\mu = 1.85$ D and $r = \qty{300}{pm}$, as for the two molecules of water in @sec:poles-that-turn. Two whole charges at 100 pm have 1389 kJ/mol, and 4.80 D is one whole charge at 100 pm. So
-$$ E = -\qty{1389}{kJ/mol} \times \frac{1.85/4.80}{3.00^2} = \qty{-59}{kJ/mol}. $$
+$$ E = -\qty{1389}{kJ/mol} \times \frac{\qty{1.85}{}/\qty{4.80}{}}{\qty{3.00}{}^2} = \qty{-59}{kJ/mol}. $$
 Two dipoles of water at this distance have $-15.3$ kJ/mol. The ion pulls four times as hard. A small ion lets the water come nearer than 300 pm, and then it is even more.
 :::
 
