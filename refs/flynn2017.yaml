@@ -1,0 +1,14 @@
+key: flynn2017
+type: article
+authors: [Alison B. Flynn, Ryan B. Featherstone]
+title: "Language of mechanisms: exam analysis reveals students' strengths, strategies, and errors when using the electron-pushing formalism (curved arrows) in new reactions"
+journal: Chemistry Education Research and Practice
+volume: 18
+number: 1
+year: 2017
+pages: 64-77
+doi: 10.1039/C6RP00126B
+open: false
+note: We read the abstract.
+uses:
+  O2/05: "Errors with curved arrows in the exams of students."

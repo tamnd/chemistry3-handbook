@@ -1,0 +1,11 @@
+key: wikipediaester2026
+type: web
+title: "Ester"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ester
+accessed: 2026-12-24
+open: true
+note: "Fats are esters of glycerol, and a list says which ester smells of which fruit. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/05: "The esters in the smell of pears and pineapples."
