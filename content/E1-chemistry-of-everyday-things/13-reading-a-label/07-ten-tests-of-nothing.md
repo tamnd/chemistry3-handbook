@@ -13,6 +13,8 @@ How often does a cream that does nothing pass a test with twenty people? In @sec
 ::: safety
 
 - **Coins never go into the mouth,** and they stay away from small children, who can choke on them. Count them at the start and at the end.
+- **Somebody has swallowed a coin or chokes on one:** call the emergency number at once. Do not make the person throw up [@poisoncontrolfirstaid2026].
+- **No safety glasses are needed,** because the coins fall from a low hand onto a cloth and nothing splashes.
 - **Afterwards:** wash your hands with soap.
 
 :::
@@ -48,5 +50,5 @@ Both rules are true, whoever has heard of them. The sentence that covers them, a
 
 ## Change one thing
 
-- Use only ten coins for one test. How often are 65 percent or more heads now? Is a small test more often lucky, or less often?
+- Use only ten coins for one test. How often are 65 percent or more heads now? Count first. Seven or more of ten heads come in 17 percent of all throws, so a small test is lucky more often.
 - Two people throw, one for the cream and one for the same cream without the new substance. In how many of ten tests are the two at least three heads apart?

@@ -44,7 +44,7 @@ On a food there is a line at 2 percent, and the clue is in the table of nutrient
 ::: safety
 
 - **Which packs:** two things for washing or care that you use yourself, and one food. No cleaner, no spray can and no medicine. A product without a label is left where it is, and you tell an adult.
-- **Nothing is opened.** Nobody smells, tastes or mixes a product to find out what it is. All that you need stands on the outside.
+- **Nothing is opened.** Nobody smells, tastes or mixes a product to find out what it is. All that you need stands on the outside. The packs stay closed, so nobody needs safety glasses.
 - **Afterwards:** each pack goes back to its place, out of reach of small children.
 
 :::
@@ -78,7 +78,7 @@ Fill in your own form first. For the worked shampoo it could look like this.
 - **Jobs.** Water dissolves, two names wash, salt makes it thick. After that come care, scent, colour and the preservative.
 - **Grams.** Panthenol is on the front, in the words "with panthenol". It stands after the line. In 250 g there is at most \qty{2.5}{g}, and it can be far less.
 - **A claim.** "For strong hair" becomes: "Do single hairs of 40 people carry more weight after four weeks with this shampoo than those of 40 people who had the same shampoo without panthenol?"
-- **Hazard and risk.** "Keep out of the eyes" stands on it, so it can irritate an eye. It does not do more than that when it is used as a shampoo. The cross is low. It is a little to the right, because foam runs down a face each time. In a house with a small child it moves farther to the right, and the bottle moves to a higher shelf.
+- **Hazard and risk.** "Keep out of the eyes" stands on it, so it can irritate an eye. Foam in an eye burns and has to be rinsed out, and a person with an allergy to one of the names needs another bottle. The cross is low. It is a little to the right, because foam runs down a face each time. In a house with a small child it moves farther to the right, and the bottle moves to a higher shelf.
 
 Now compare your three packs. Has the pack with the longest list also the most names before the line? How many of the words on the fronts would pass the question "what would I have to measure"? If you do this with a class, collect the numbers on one sheet. We know no count of this kind, so yours may be the first one you see.
 

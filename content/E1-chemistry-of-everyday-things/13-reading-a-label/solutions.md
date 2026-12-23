@@ -97,7 +97,7 @@ a) "Danger" is the stronger word, and the sign stands for things that destroy sk
 
 b) A cosmetic has no hazard signs, whatever it can do (@sec:cla-no-sign). Its warnings are in words. A soap can irritate an eye, and it is not made for drinking.
 
-c) All three. The descaler because it can do the most. The soap because it stands open at the basin and is used many times a day, so a child meets it more often. What it can do is small, and the guest is right that far.
+c) All three. The descaler because it can do the most. The window cleaner because "Warning" with the exclamation mark is a hazard sign too. The soap because it stands open at the basin and is used many times a day, so a child meets it more often. What it can do is small, and the guest is right that far.
 :::
 
 ::: answer exr:cla-square
@@ -107,7 +107,7 @@ c) All three. The descaler because it can do the most. The soap because it stand
 ::: solution exr:cla-square
 88 fields are blue. 98 are natural, and the water is among them, so $98 - 88 = 10$ are green. Two stay white. Without the blue ones 12 fields are left, and $10/12 = 0.83$.
 
-The square of tap water has 100 blue fields (its salts would not fill one of them). All of it is natural, and no one has worked for it. So a natural share says little before you know how much of it is water.
+The square of tap water has 100 blue fields (its salts would not fill one of them). All of it is natural. So a natural share says little before you know how much of it is water.
 :::
 
 ::: answer exr:cla-forty-five-of-fifty
@@ -179,7 +179,7 @@ c) At most 29 g in a year.
 ::: solution exr:cla-perfume-year
 a) $8 \times 365 = 2920$ g of gel, and 0.1 percent of it is \qty{2.92}{g}.
 
-b) $2.92 \times 50\,000 = 146\,000$ g, or 146 kg. A trace for one person is a sack for a town.
+b) $2.92 \times 50{,}000 = 146{,}000$ g, or 146 kg. A trace for one person is a sack for a town.
 
 c) A name after phenoxyethanol is at most 1 percent. So the scent is at most ten times as much as in a): 29 g for one person in a year. The list gives a ceiling and no floor.
 :::
@@ -189,7 +189,7 @@ Something like 100 to 250 names. Our own guess is about 180.
 :::
 
 ::: solution exr:cla-count-names
-We guess 20 packs with 20 names each, so 400 names if none came twice. But water is on nearly each pack, and glycerin, citric acid, the scent and the usual preservatives are on many. Say that 5 of the 20 names on a pack are such common ones, and that there are about 30 common ones in all. The other 15 are half new and half seen before: $20 \times 7.5 = 150$. With the common ones this is about 180.
+We guess 20 packs with 20 names each, so 400 names if none came twice. But water is on nearly every pack, and glycerin, citric acid, the scent and the usual preservatives are on many. Say that 5 of the 20 names on a pack are such common ones, and that there are about 30 common ones in all. The other 15 are half new and half seen before: $20 \times 7.5 = 150$. With the common ones this is about 180.
 
 Another way: read three packs and count how many names of the third one were not on the first two. If it is about half, you have checked the weakest step of the guess.
 :::
@@ -244,7 +244,7 @@ For example: "Cloud. A face cream of water, glycerin and fats. At most 1 percent
 :::
 
 ::: solution exr:cla-honest-front
-There is no single answer. Check yours with three questions. Is there a word that nobody could show to be false? Is there a claim that is true for each cream? Would somebody who reads only the front expect more than is in the tube?
+There is no single answer. Check yours with three questions. Is there a word that nobody could show to be false? Is there a claim that is true for every cream? Would somebody who reads only the front expect more than is in the tube?
 
 What we left out of ours: that we have no test, and that we do not know what the honey does in it. You will notice that an honest front is quiet. On a shelf with loud neighbours this is a disadvantage, and it is one reason why laws set limits for all of them at once.
 :::

@@ -4,7 +4,7 @@ from _e1 import page
 from _e1_13 import BACK_SIDE, FRONT, GREY, WARN, note
 from _e1_13b import ASKED, TESTS
 
-from chb.figlib import FULL, figure, tint
+from chb.figlib import BACK, FILL, FULL, figure, tint
 
 
 @figure("e1-13-twenty-people-again", size=(FULL, 2.7), kind="graph",
@@ -15,7 +15,7 @@ def tests(c):
     x0, y0, up, step = 1.35, 1.2, 0.066, 0.575
     for p in range(20, 81, 10):
         y = y0 + up * (p - 20)
-        c.segment((x0, y), (x0 + step * 20.5, y), color=tint(GREY, 0.65) if p > 20 else "ink", width=0.6 if p > 20 else 1.0)
+        c.segment((x0, y), (x0 + step * 20.5, y), color=tint(GREY, 0.65) if p > 20 else "ink", width=0.6 if p > 20 else 1.0, layer=BACK)
         note(c, x0 - 0.12, y, rf"{p}\,\%", "left")
     y = y0 + up * 45
     c.segment((x0, y), (x0 + step * 20.5, y), color=WARN, width=1.0, dash="dashed")
@@ -31,5 +31,7 @@ def tests(c):
             note(c, x, y0 - 0.3, str(k), "center")
     c.path(line, color=FRONT, width=1.6)
     note(c, x0 + step * 10.2, y0 - 0.75, "test, with twenty new people each", "center", "mutedtext")
-    note(c, x0 + step * 8.0, y + 0.3, "13 of 20 or more", colour=WARN)
+    left = x0 + step * 8.0
+    c.polygon([(left - 0.05, y + 0.1), (left + 2.75, y + 0.1), (left + 2.75, y + 0.5), (left - 0.05, y + 0.5)], fill="white", color=None, layer=FILL)
+    note(c, left, y + 0.3, "13 of 20 or more", colour=WARN)
     note(c, x0 + step * 20.4, y0 + up * 5, "line: all answers so far", "left", FRONT)

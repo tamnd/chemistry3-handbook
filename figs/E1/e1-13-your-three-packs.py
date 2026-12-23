@@ -5,12 +5,12 @@ from _e1_13 import BACK_SIDE, FRONT, GREY, PLUM, note, quad
 
 from chb.figlib import FILL, FULL, figure, tint
 
-ROWS = (("what is it?", 0.75), ("names in the list", 0.75), ("the line is at name", 0.75), ("eight names, with jobs", 2.2), ("one claim", 0.9), ("as a question", 1.5))
+ROWS = (("what is it?", 0.75), ("names in the list", 0.75), ("the line is at name", 0.75), ("eight names, with jobs", 2.0), ("a name after the line", 0.6), ("one claim", 0.8), ("as a question", 1.2))
 
 
 @figure("e1-13-your-three-packs", size=(FULL, 3.6), kind="graph",
         alt="An empty form with three columns: pack 1, pack 2 and pack 3. The rows are: what is it, names in the list, the line is at name, eight names with jobs, "
-            "one claim, as a question. At the foot of each column is a small square: from left to right how likely, from bottom to top what it can do.")
+            "a name after the line with its grams at most, one claim, as a question. At the foot of each column is a small square: from left to right how likely, from bottom to top what it can do.")
 def form(c):
     page(c, FULL, 3.6)
     x0, w, y = 3.7, 3.15, 8.45
@@ -21,6 +21,8 @@ def form(c):
         note(c, x0 - 0.15, y - h / 2, name, "left")
         for k in range(3):
             quad(c, x0 + k * w, y - h, x0 + (k + 1) * w, y, color=GREY, width=0.7)
+            if name == "a name after the line":
+                note(c, x0 + (k + 1) * w - 0.12, y - h / 2, "at most ....... g", "left", "mutedtext")
         y -= h
     note(c, x0 - 0.15, 1.2, ["up: what it can do", "right: how likely"], "left")
     for k in range(3):

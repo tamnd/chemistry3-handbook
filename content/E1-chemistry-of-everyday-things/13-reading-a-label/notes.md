@@ -4,7 +4,7 @@ title: Notes
 
 ## History
 
-The back of the pack is younger than the front. The rule of the Union for cosmetics dates from 2009, and it is changed often: the text that we read is the one of 1 May 2026 [@eucosmetics2026]. The nine signs with the red frame came with a regulation of 2008 [@clp2008]. The six rules for claims followed in 2013 [@euclaims2013], and the rule about green words has been in force since 27 September 2026 [@eugreenclaims2024]. So a pack that you keep from your childhood can lack things that you now look for.
+The back of the pack is younger than the front. The rule of the Union for cosmetics dates from 2009, and it is changed often: the text that we read is the one of 1 May 2026 [@eucosmetics2026]. The nine signs with the red frame came with a regulation of 2008 [@clp2008]. The six rules for claims followed in 2013 [@euclaims2013], and the rule about green words applies since 27 September 2026 [@eugreenclaims2024]. So a pack that you keep from your childhood can lack things that you now look for.
 
 In 1992 three authors gave one list of statements about poisons and doses to toxicologists and to other people, and compared the answers [@kraus1992]. The question of @sec:cla-how-much, whether the amount matters, was at its centre. We read only the abstract. The article is worth a visit to a library.
 

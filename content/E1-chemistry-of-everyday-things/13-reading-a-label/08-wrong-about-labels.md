@@ -20,6 +20,8 @@ Only if it is empty, and then the air is in it. Water, salt and the orange are c
 A magazine writes that a trace of a harmful substance was found in shower gel. Do you throw the gel away?
 
 Not for this sentence. "Found" tells you about the instrument. You need two numbers: how much is in it, and how much does something (@sec:cla-how-much). When toxicologists and other people were asked about such basic ideas, their answers were far apart [@kraus1992]. (We read the abstract.) The mistake also goes the other way round. That a thing is in a shop does not mean that any amount of it is fine.
+
+There are two cases in which the gel does go. The first is an allergy of your own to the substance: then a trace can be too much. The second is a recall by an authority. Then somebody has looked at the numbers already.
 :::
 
 ::: misconception mis:cla-long-names (A long name is a bad sign)

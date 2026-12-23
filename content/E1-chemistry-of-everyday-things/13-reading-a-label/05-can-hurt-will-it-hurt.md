@@ -5,10 +5,10 @@ title: Can it hurt, will it hurt?
 A lion lives in the zoo of your town. Is it dangerous? A child says "yes, look at the teeth". The keeper says "no, look at the cage". They are both right, and they have answered two questions (@fig:cla-lion-and-cage).
 
 ::: figure fig:cla-lion-and-cage {fig=e1-13-lion-and-cage width=1}
-The same lion twice. What it can do is the same in both pictures. How likely it is that it does it is not.
+The same lion twice. What it can do is the same in both pictures. How likely a bite is has changed.
 :::
 
-*Hazard is what a thing can do; risk is how likely that is, with the way you use it.* Volume F2 has a whole chapter about these two words (@sec:rsk-two-questions). Here we need them for the back of a pack. A label speaks about the hazard, because it knows the bottle and does not know you. The risk is up to the cage, and at home the cage is you.
+*Hazard is what a thing can do; risk is how likely that is, and how bad it would be, with the way you use it.* Volume F2 has a whole chapter about these two words (@sec:rsk-two-questions). Here we need them for the back of a pack. A label speaks about the hazard, because it knows the bottle and does not know you. The risk is up to the cage, and at home the cage is you.
 
 ## Nine signs {#sec:cla-nine-signs}
 
@@ -44,21 +44,23 @@ Two invented bottles. On the left a strong cleaner in its first bottle, closed a
 
 In @fig:cla-strong-sign-small-risk the left bottle can do more. The right one is more likely to do something today. If you have time for one thing only, you take care of the right one first. The left one is not harmless for that. Its cage is good, and the cage has to stay good.
 
-This is the sentence that builds the cage, and it is the same in each chapter of this volume. *The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.* A cleaner in a lemonade bottle has lost its label and has got a wrong one.
+This is the sentence that builds the cage, and it is the same in every chapter of this volume. *The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.* A cleaner in a lemonade bottle has lost its label and has got a wrong one.
 
 A second sentence belongs to it. *Use one product at a time, from its own bottle, and rinse it away before the next one. If the label does not say that two products may meet, they do not meet.* The label knows what is in its own bottle. It does not know what stands beside it.
 
-If something has gone wrong, the call comes first: the poison centre or the emergency number of your country. Somebody else brings the pack to the telephone. Its name and its list help the people at the other end.
+If something has gone wrong, the order depends on the place [@poisoncontrolfirstaid2026]. Something is in an eye or on the skin: rinse at once with plenty of running water, and call while you rinse. There is a sharp smell, or somebody has trouble breathing: everybody goes out into fresh air first, and then you call. In all other cases the call comes first. You call the poison centre, or the emergency number of your country. Somebody else brings the pack to the telephone. Its name and its list help the people at the other end.
 
 ## How much, and by which way {#sec:cla-how-much}
 
 "Is caffeine dangerous?" You know by now that this is not yet a question. How much of it, and by which way?
 
 ::: law law:cla-dose (The amount and the way decide) {lean="none: a rule from experience, with no number in it"}
-What a substance does to a body depends on how much of it gets there, by which way, and in what time. No substance is harmful in each amount, and none is harmless in each amount.
+What a substance does to a body depends on how much of it gets there, by which way, and in what time. Every substance does harm when it is too much, and for most there is an amount that does none.
 :::
 
-One substance, on a ladder, in @fig:cla-dose-ladder. The European Food Safety Authority has looked at the studies on caffeine. For a healthy adult it sees no safety concern up to 200 mg at one time and up to 400 mg over a day. For a pregnant woman it is up to 200 mg over the day. For children and teenagers the number falls with the weight of the body: 3 mg for each kilogram [@efsacaffeine2015].
+The law says "for most", and not "for all". For lead no safe level is known, and so the goal of the United States for lead in drinking water is zero [@epaleadwater2026]. And for some people with an allergy to peanuts a few milligrams are enough for a reaction [@fdaallergenlandscape2021]. For them the list on the pack counts, and not a number for everybody.
+
+One substance, on a ladder, in @fig:cla-dose-ladder. The European Food Safety Authority has looked at the studies on caffeine. For a healthy adult it sees no safety concern up to 200 mg at one time and up to 400 mg over a day. For a pregnant woman it is up to 200 mg over the day. For children and teenagers the number falls with the weight of the body: 3 mg for each kilogram. For them this is the amount for one time and also the amount for the whole day [@efsacaffeine2015].
 
 ::: figure fig:cla-dose-ladder {fig=e1-13-dose-ladder width=1}
 Caffeine in things from the kitchen, in milligrams, and the two amounts for a healthy adult below which the European authority sees no safety concern [@efsacaffeine2015]. The amounts are typical ones. Your own cup can have more or less.
@@ -71,7 +73,7 @@ A cup of filter coffee of 200 mL has about 90 mg of caffeine. What part of the a
 
 *The adult.* $90/200 = 0.45$, so a little less than a half.
 
-*The pupil.* 3 mg for each kilogram gives $3 \times 45 = 135$ mg, and $90/135 = 0.67$, so two thirds.
+*The pupil.* 3 mg for each kilogram gives $3 \times 45 = 135$ mg, and $90/135 = 0.67$, so two thirds. For the pupil the 135 mg are also the amount for the whole day. After this one cup, only 45 mg are left until tomorrow.
 
 *Does that make sense?* The same cup in a smaller body is more. This is why the amounts are given for each kilogram.
 :::
@@ -82,7 +84,7 @@ This works in the other direction too. Can water be too much? @fig:cla-water-and
 Two things that nobody can live without, each in three amounts. There is no number on purpose.
 :::
 
-Yes. When somebody drinks large amounts of plain water in a short time, the blood gets too thin, and this can be dangerous. It is rare [@vicwater2026]. And the oxygen of the air is a medicine when it comes from a bottle. Without a doctor who orders it, it can damage the lungs [@nhsoxygen2023]. So "with chemicals" and "without chemicals" was never the question. "How much of which" is the question.
+Yes. When somebody drinks large amounts of plain water in a short time, there is too little salt in the blood for so much water, and this can be dangerous. It is rare [@vicwater2026]. And the oxygen of the air is a medicine when it comes from a bottle. But in the wrong amount it can damage the lungs, so nobody uses it without a doctor who orders it [@nhsoxygen2023]. So "with chemicals" and "without chemicals" was never the question. "How much of which" is the question.
 
 There is a mistake on each side. The first one is "natural, so I can take as much as I like". The second one is "there is a trace of X in it, so it harms me". A good instrument finds one spoon of sugar in a swimming pool. That it was *found* does not yet tell you that it is *enough* to do something. For this you need a second number: how much does something. If a headline has only the first number, look for the second one.
 

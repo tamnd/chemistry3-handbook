@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e1-13-twenty-people-again from figs/E1/e1-13-twenty-people-again.py, function tests; fig:cla-twenty-people-again -->
-<metadata id="m3-figure">{"name": "e1-13-twenty-people-again", "source": "figs/E1/e1-13-twenty-people-again.py", "function": "tests", "labels": ["fig:cla-twenty-people-again"], "sha256": "d9caf235df0122144da8033da1df2a87049a098c277b09fb13101aa52fe53658", "kind": "graph", "alt": "Twenty dots from left to right, one for each test with twenty people, between 25 and 75 percent. Three dots reach 65 percent: test 2, test 7 and test 14. A line shows the share of all answers so far. It swings at the start and ends near 51 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-twenty-people-again", "source": "figs/E1/e1-13-twenty-people-again.py", "function": "tests", "labels": ["fig:cla-twenty-people-again"], "sha256": "72a884634740e0fb6e9490256056f7cd265a5a70d7b38b95b97a39c101655b7c", "kind": "graph", "alt": "Twenty dots from left to right, one for each test with twenty people, between 25 and 75 percent. Three dots reach 65 percent: test 2, test 7 and test 14. A line shows the share of all answers so far. It swings at the start and ends near 51 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -100,6 +100,7 @@
 <path fill="none" stroke-width="0.598" stroke="#cbced3" stroke-miterlimit="10" d="M 45.04 -81.75 L 364.34 -81.75 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="0.598" stroke="#cbced3" stroke-miterlimit="10" d="M 45.04 -63.86 L 364.34 -63.86 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="0.598" stroke="#cbced3" stroke-miterlimit="10" d="M 45.04 -45.98 L 364.34 -45.98 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
+<path fill="#ffffff" d="M 162.28 72.61 L 238.05 72.61 L 238.05 61.79 L 162.28 61.79 Z M 162.28 72.61 "/>
 <path fill="none" stroke-width="0.996" stroke="#be123c" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 45.04 -72.8 L 364.34 -72.8 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#579595" stroke-width="0.897" stroke="#0f6868" stroke-miterlimit="10" d="M 63.89 -90.68 C 63.89 -88.88 62.44 -87.42 60.63 -87.42 C 58.83 -87.42 57.37 -88.88 57.37 -90.68 C 57.37 -92.48 58.83 -93.94 60.63 -93.94 C 62.44 -93.94 63.89 -92.48 63.89 -90.68 Z M 63.89 -90.68 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#d25976" stroke-width="0.897" stroke="#be123c" stroke-miterlimit="10" d="M 80.25 -54.94 C 80.25 -52.7 78.44 -50.88 76.2 -50.88 C 73.96 -50.88 72.14 -52.7 72.14 -54.94 C 72.14 -57.18 73.96 -58.99 76.2 -58.99 C 78.44 -58.99 80.25 -57.18 80.25 -54.94 Z M 80.25 -54.94 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>

@@ -32,7 +32,7 @@ So the pack could also say: "Somewhere between 7 and nearly 10 of 10 people woul
 Four tests with the same result, 90 percent. The dot is the result, and the bar is the interval with 95 percent confidence. Below each bar is what the rule of thumb gives.
 :::
 
-@fig:cla-interval-by-people has four sizes of test. There is a rule of thumb for the shelf in the shop. *Take one, and divide it by the root of the number of people. So far can the share be off, up or down.* For 20 people it is $1/\sqrt{20} = 0.22$, so 22 points. For 200 people it is 7 points. The rule fits best near 50 percent. Near 0 or 100 percent it gives a little too much, and there a stretch that runs past 100 is cut off.
+@fig:cla-interval-by-people has four sizes of test. There is a rule of thumb for the shelf in the shop. *Take one, and divide it by the root of the number of people. So far can the share be off, up or down.* For 20 people it is $1/\sqrt{20} = 0.22$, so 22 points. For 200 people it is 7 points. The rule fits best near 50 percent. Near 0 or 100 percent it gives too much, and there a stretch that runs past 100 is cut off.
 
 To halve the doubt, you need four times the people. That costs the maker money, and it is one reason why so many packs speak of twenty or thirty.
 
@@ -62,7 +62,7 @@ Two invented groups. Both used a cream for four weeks, and only one cream had th
 
 In @fig:cla-who-was-not-asked the second group had the same cream without the substance X from the front of the pack. 17 of them say "smoother". Their interval goes from 64 to 95 percent, and it lies nearly on top of the first one, from 70 to 97. The test found no difference that you could rely on. It still says something about X: if X does something, it is too little to be seen with twenty people.
 
-Chemists know this second group well. A *blank* is a sample that goes through all the steps and has nothing in it. Here the blank is a pot of cream. If nobody knows who has which pot, neither the people nor those who ask them, hope cannot push the answers.
+Chemists know this second group well. A *blank* is a sample that goes through all the steps and does not contain the substance that is tested. Here the blank is a pot of cream. If nobody knows who has which pot, neither the people nor those who ask them, hope cannot push the answers.
 
 ## Better than what? {#sec:cla-better-than-what}
 

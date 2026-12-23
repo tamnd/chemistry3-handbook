@@ -89,7 +89,7 @@ A shower gel has 0.1 percent of one scent in it. A person uses 8 g of the gel ea
 
 a) How many grams of the scent go down the drain in a year?
 
-b) How many kilograms is this for a town of 50 000 people who all do the same?
+b) How many kilograms is this for a town of 50,000 people who all do the same?
 
 c) The number 0.1 percent does not stand on the pack. The scent stands after phenoxyethanol. What could you say if you had only the list?
 :::
