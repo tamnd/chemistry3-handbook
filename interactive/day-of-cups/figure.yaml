@@ -3,31 +3,31 @@
 # figure gives no advice. The still picture is figs/E1/e1-05-day-of-cups.py.
 inputs:
   - key: a
-    label: {en: "Cups at 8", vi: "Số cốc lúc 8 giờ"}
+    label: {en: "Cups at 8", vi: "Số tách lúc 8 giờ"}
     min: 0
     max: 2
     step: 1
     start: 1
   - key: b
-    label: {en: "Cups at 12", vi: "Số cốc lúc 12 giờ"}
+    label: {en: "Cups at 12", vi: "Số tách lúc 12 giờ"}
     min: 0
     max: 2
     step: 1
     start: 1
   - key: c
-    label: {en: "Cups at 16", vi: "Số cốc lúc 16 giờ"}
+    label: {en: "Cups at 16", vi: "Số tách lúc 16 giờ"}
     min: 0
     max: 2
     step: 1
     start: 1
   - key: d
-    label: {en: "Cups at 20", vi: "Số cốc lúc 20 giờ"}
+    label: {en: "Cups at 20", vi: "Số tách lúc 20 giờ"}
     min: 0
     max: 2
     step: 1
     start: 1
   - key: half
-    label: {en: "Half-life", vi: "Thời gian giảm một nửa"}
+    label: {en: "Half-life", vi: "Chu kì bán huỷ"}
     unit: "h"
     min: 2
     max: 16
@@ -39,22 +39,22 @@ readout:
     unit: "mg"
     digits: 0
   - key: total
-    label: {en: "In all cups", vi: "Trong tất cả các cốc"}
+    label: {en: "In all cups", vi: "Trong tất cả các tách"}
     unit: "mg"
     digits: 0
 say:
   much:
     en: "The cups of this day hold {total} mg. This is more than the 400 mg a day up to which the food authority of the EU saw no safety concern for healthy adults who are not pregnant."
-    vi: "Các cốc của ngày này có {total} mg. Đó là nhiều hơn mức 400 mg một ngày mà cơ quan an toàn thực phẩm của EU không thấy lo ngại cho người lớn khỏe mạnh không mang thai."
+    vi: "Các tách của ngày này có {total} mg. Đó là nhiều hơn mức 400 mg một ngày mà cơ quan an toàn thực phẩm của EU không thấy lo ngại cho người lớn khoẻ mạnh không mang thai."
   none:
     en: "A day without coffee. Put a cup on it."
-    vi: "Một ngày không cà phê. Hãy đặt một cốc vào."
+    vi: "Một ngày không cà phê. Hãy đặt một tách vào."
   last:
     en: "The last coffee makes {share} percent of what is left at eleven at night."
     vi: "Lần uống cuối cùng chiếm {share} phần trăm lượng còn lại lúc mười một giờ đêm."
   early:
     en: "The last coffee makes only {share} percent of what is left at eleven at night. The earlier ones are still there."
-    vi: "Lần uống cuối cùng chỉ chiếm {share} phần trăm lượng còn lại lúc mười một giờ đêm. Những cốc trước vẫn còn đó."
+    vi: "Lần uống cuối cùng chỉ chiếm {share} phần trăm lượng còn lại lúc mười một giờ đêm. Những tách trước vẫn còn đó."
 # By hand, half-life 5 h: 90 x 0.5^3 = 11.25, 90 x 0.5^2.2 = 19.59, 90 x 0.5^1.4 = 34.10, 90 x 0.5^0.6 = 59.38, together 124.32;
 # 59.38 / 124.32 = 48 percent. Half-life 15 h, one cup at 8: 90 x 0.5 = 45.
 checks:

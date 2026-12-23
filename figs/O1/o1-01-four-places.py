@@ -8,15 +8,15 @@ ATOMS = (("O", "oxygen", 6, (0, 180), (90, 270)), ("N", "nitrogen", 5, (0, 180, 
 
 
 def pair(c, p, deg, colour=WRONG, r=0.27, apart=0.085):
-    """The two dots of a free pair beside a letter."""
+    """The two dots of a lone pair beside a letter."""
     m = ray(p, deg, r)
     for s in (-1, 1):
         c.circle(ray(m, deg + 90, s * apart), 0.048, n=20, fill=colour, color=None)
 
 
 @figure("o1-01-four-places", size=(FULL, 2.75), aspect="auto", kind="drawing",
-        alt="Three columns. Oxygen has six outer electrons, two bonds and two free pairs, and in a chain it has no place left. Nitrogen has five, "
-            "three bonds and one free pair, and one place is left on each atom of a chain. Carbon has four, four bonds and no free pair, and two "
+        alt="Three columns. Oxygen has six outer electrons, two bonds and two lone pairs, and in a chain it has no place left. Nitrogen has five, "
+            "three bonds and one lone pair, and one place is left on each atom of a chain. Carbon has four, four bonds and no lone pair, and two "
             "places are left on each atom of a chain.")
 def four_places(c):
     page(c, FULL, 2.75)
@@ -47,7 +47,7 @@ def four_places(c):
                 pair(c, q, d, r=0.24, apart=0.07)
             c.text(q, rf"\textbf{{{sym}}}")
         c.text((x, 0.72), STRUT + ("no place left", "1 place left on each", "2 places left on each")[len(up)], color=CENTRE)
-    for y, words, colour in ((5.35, "one atom", "mutedtext"), (3.98, "outer electrons", "ink"), (3.48, "free pairs", WRONG), (2.98, "bonds", CENTRE),
+    for y, words, colour in ((5.35, "one atom", "mutedtext"), (3.98, "outer electrons", "ink"), (3.48, "lone pairs", WRONG), (2.98, "bonds", CENTRE),
                              (1.75, "in a chain", "mutedtext")):
         c.text((0.1, y), STRUT + words, pos="right", gap=0, color=colour)
     c.segment((0.1, 4.3), (13.3, 4.3), color="light", width=0.8)

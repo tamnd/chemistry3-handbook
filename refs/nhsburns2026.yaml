@@ -7,3 +7,6 @@ url: https://www.nhs.uk/conditions/burns-and-scalds/
 accessed: 2026-12-22
 open: true
 note: First aid for a burn, with 20 minutes of cool running water, and the burns that need a hospital. The page was last reviewed on 31 March 2026.
+uses:
+  S2/05: Scalds come from hot liquids or steam, and the first aid for them in the note for the adult.
+  S2/07: First aid for a scald, in the lab with two boxes of water.
