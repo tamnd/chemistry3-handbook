@@ -1,0 +1,43 @@
+# F5, chapter 1. The reader sets a pair of scissors between two characters of a formula and sees if the program cuts there. The
+# still picture is figs/F5/f5-01-cut.py (f5-01-cut-the-formula). Nothing moves by itself.
+inputs:
+  - key: which
+    label: {en: "Formula: 1 C12H22O11, 2 Ca(OH)2, 3 CuSO4·5H2O, 4 NaHCO3", vi: "Công thức: 1 C12H22O11, 2 Ca(OH)2, 3 CuSO4·5H2O, 4 NaHCO3"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: place
+    label: {en: "Scissors behind character number", vi: "Đặt kéo sau kí tự thứ"}
+    min: 1
+    max: 9
+    step: 1
+    start: 2
+readout:
+  - key: begun
+    label: {en: "Pieces that have begun up to here", vi: "Số mảnh đã bắt đầu tính đến đây"}
+    digits: 0
+say:
+  small:
+    en: "No cut: a small letter belongs to the capital before it."
+    vi: "Không cắt: chữ thường thuộc về chữ hoa đứng trước nó."
+  digit:
+    en: "No cut: a digit after a digit belongs to the same number."
+    vi: "Không cắt: chữ số đứng sau chữ số thuộc về cùng một số."
+  cut:
+    en: "Cut: the next character begins a new piece."
+    vi: "Cắt: kí tự tiếp theo bắt đầu một mảnh mới."
+# By hand: C|12|H|22|O|11, Ca|(|O|H|)|2, Cu|S|O|4|·|5|H|2|O, Na|H|C|O|3. A place behind the last character counts as the last cut.
+checks:
+  - in: {which: 1, place: 2}
+    out: {begun: 2, say: digit}
+  - in: {which: 1, place: 1}
+    out: {begun: 1, say: cut}
+  - in: {which: 2, place: 1}
+    out: {begun: 1, say: small}
+  - in: {which: 2, place: 9}
+    out: {begun: 5, say: cut}
+  - in: {which: 3, place: 6}
+    out: {begun: 5, say: cut}
+  - in: {which: 4, place: 5}
+    out: {begun: 4, say: cut}
