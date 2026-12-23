@@ -25,16 +25,16 @@ readout:
     unit: ""
     digits: 0
   - key: n
-    label: {en: "Nitrogen atoms (blue)", vi: "Nguyên tử nitrogen (xanh lam)"}
+    label: {en: "Nitrogen atoms (blue)", vi: "Nguyên tử nitơ (xanh lam)"}
     unit: ""
     digits: 0
 say:
   side:
     en: "From the side: a tail of 22 carbon atoms with its hydrogens, and a small head with nitrogen and three short arms. Turn it until you look along the tail."
-    vi: "Nhìn từ bên cạnh: một đuôi 22 nguyên tử carbon có hydrogen bám quanh, và một đầu nhỏ gồm nitrogen với ba nhánh ngắn. Hãy xoay cho đến khi nhìn dọc theo đuôi."
+    vi: "Nhìn từ bên cạnh: một đuôi 22 nguyên tử carbon có hydrogen bám quanh, và một đầu nhỏ gồm nitơ với ba nhánh ngắn. Hãy xoay cho đến khi nhìn dọc theo đuôi."
   end:
     en: "Along the tail: the three arms round the nitrogen are wider than the tail behind them."
-    vi: "Nhìn dọc theo đuôi: ba nhánh quanh nitrogen rộng hơn cái đuôi ở phía sau."
+    vi: "Nhìn dọc theo đuôi: ba nhánh quanh nitơ rộng hơn cái đuôi ở phía sau."
 # By hand: C22H45-N(CH3)3 with a plus has 22 + 3 = 25 carbon, 45 + 9 = 54 hydrogen and 1 nitrogen atom.
 checks:
   - in: {turn: -25}

@@ -1177,13 +1177,13 @@
   term:
     en: molecularity
     vi: phân tử số
-  home: P4/04-one-step-or-many
+  home: P4/04-one-step-or-many/01-what-happens-in-one-step
   prerequisites: [elementary-step]
 - id: detailed-balance
   term:
     en: detailed balance
     vi: cân bằng chi tiết
-  home: P4/04-one-step-or-many
+  home: P4/04-one-step-or-many/04-forward-and-back
   prerequisites: [elementary-step, equilibrium-constant]
 - id: pre-equilibrium
   term:

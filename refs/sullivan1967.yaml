@@ -1,7 +1,7 @@
 key: sullivan1967
 type: article
 authors: [John H. Sullivan]
-title: Mechanism of the Bimolecular Hydrogen-Iodine Reaction
+title: 'Mechanism of the "Bimolecular" Hydrogen-Iodine Reaction'
 journal: The Journal of Chemical Physics
 volume: 46
 number: 1
@@ -10,3 +10,5 @@ pages: 73-78
 doi: 10.1063/1.1840433
 open: false
 note: The abstract says that the reaction of one molecule of hydrogen with one of iodine does not occur. We read the abstract.
+uses:
+  P4/04: "The constant of H2 + 2 I and the light on a warm mixture, for the two stories of hydrogen and iodine."

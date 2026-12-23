@@ -30,7 +30,7 @@ For the analysis this is no loss. One good cliff is enough, if you know that it 
 
 ## How far apart must two constants be? {#sec:abt-distance}
 
-Phosphoric acid has three protons as well. Its constants are 2.148, 7.198 and 12.35, about five units from each other. @fig:abt-phosphoric has two cliffs.
+Phosphoric acid has three protons as well. Its constants are 2.148, 7.199 and 12.35, about five units from each other. @fig:abt-phosphoric has two cliffs.
 
 ::: figure fig:abt-phosphoric {fig=a1-05-phosphoric-two-cliffs width=1}
 Phosphoric acid, computed as in @fig:abt-citric. The third proton leaves so late that the water hides its step.

@@ -22,7 +22,11 @@ A **link between structure and property** has this form: "The particles are held
 A small piece of each structure. The four signs under the pictures have the same meaning in the whole volume. The sizes of the balls are chosen so that you can look inside.
 :::
 
-For each net ask what has to let go when the solid melts.
+For each net ask what has to let go when the solid melts. @fig:des-what-lets-go shows the four before and after.
+
+::: figure fig:des-what-lets-go {fig=s14-12-what-lets-go width=1}
+Above the solid, below the melted substance. Look for what stays whole: the molecules on the left, and the green pool of the metal. In the net on the right the broken bonds are red.
+:::
 
 - **Small molecules.** Only the weak pull between the molecules lets go. The bonds inside stay whole. So little heat is enough.
 - **Ions.** Each ion has neighbours of the other sign on all sides. They must give way everywhere, so it takes much heat.

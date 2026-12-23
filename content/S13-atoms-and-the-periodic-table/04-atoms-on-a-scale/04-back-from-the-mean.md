@@ -18,11 +18,11 @@ Start with light atoms only. The flag stands at the left end. Each heavy atom th
 
 ::: example ex:iso-copper-back (The share of copper-65)
 The flag has gone
-$$ 63.546 - 62.930 = 0.616 $$
+$$ \qty{63.546}{} - \qty{62.930}{} = \qty{0.616}{} $$
 and the whole road is
-$$ 64.928 - 62.930 = 1.998. $$
+$$ \qty{64.928}{} - \qty{62.930}{} = \qty{1.998}{}. $$
 So the share of the heavy isotope is
-$$ x_2 = \frac{0.616}{1.998} = 0.308. $$
+$$ x_2 = \frac{\qty{0.616}{}}{\qty{1.998}{}} = \qty{0.308}{}. $$
 That is 30.8 percent. The rest, 69.2 percent, is copper-63.
 
 *Does it fit?* The measured shares are 69.15 and 30.85 percent [@iaealivechart2026]. Put them into @eq:iso-weighted-mean, and you get 63.546 again.
@@ -42,15 +42,19 @@ One number cannot tell you two unknown shares. Take one atom from each end and p
 
 The way forward always works: from the shares to the mean, there is one answer. The way back works with two isotopes only.
 
+::: lean law:iso-weighted-mean
+**A computer checked this.** Lean checked the way back. With two isotopes of different mass, no two mixtures have the same mean. With three such isotopes, all of them present, there is always another mixture with the same mean.
+:::
+
 ## Two atoms joined {#sec:iso-chlorine-molecule}
 
 Chlorine gas is made of molecules $\ce{Cl2}$. The small 2 says that two atoms are joined. Which masses do these pairs have, and how many are there of each?
 
 ::: example ex:iso-chlorine-molecule (Three peaks from two isotopes)
 Take two atoms, one after the other. The first one is light with a share of 0.758. The second one is light with the same share, whatever the first one was. So both are light in
-$$ 0.758 \times 0.758 = 0.575 $$
+$$ \qty{0.758}{} \times \qty{0.758}{} = \qty{0.575}{} $$
 of all pairs. In the same way both are heavy in $0.242 \times 0.242 = 0.059$ of the pairs. One of each sort can come about in two ways, light and heavy or heavy and light:
-$$ 2 \times 0.758 \times 0.242 = 0.367. $$
+$$ 2 \times \qty{0.758}{} \times \qty{0.242}{} = \qty{0.367}{}. $$
 So the spectrum of $\ce{Cl2}$ has three peaks, at 70, 72 and 74 u, with 57.5, 36.7 and 5.9 percent.
 :::
 
