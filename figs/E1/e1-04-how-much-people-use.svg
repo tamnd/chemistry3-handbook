@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.66pt" height="162.27pt" viewBox="0 0 361.66 162.27">
-<!-- figure e1-04-how-much-people-use from figs/E1/e1-04-how-much-people-use.py, function use; no label -->
-<metadata id="m3-figure">{"name": "e1-04-how-much-people-use", "source": "figs/E1/e1-04-how-much-people-use.py", "function": "use", "labels": [], "sha256": "39d15b5bbc1f3ac5fb13553c0d9f0aebd76b9eb83cd0db5b9dcad914fb1b079e", "kind": "graph", "alt": "Four lying bars. The laboratory uses 2.0 milligrams on a square centimetre. People use about 1 in one paper, 0.39 to 1.0 in a review, and about 0.5 on a beach in a third paper."}</metadata>
+<!-- figure e1-04-how-much-people-use from figs/E1/e1-04-how-much-people-use.py, function use; fig:sun-use -->
+<metadata id="m3-figure">{"name": "e1-04-how-much-people-use", "source": "figs/E1/e1-04-how-much-people-use.py", "function": "use", "labels": ["fig:sun-use"], "sha256": "39d15b5bbc1f3ac5fb13553c0d9f0aebd76b9eb83cd0db5b9dcad914fb1b079e", "kind": "graph", "alt": "Four lying bars. The laboratory uses 2.0 milligrams on a square centimetre. People use about 1 in one paper, 0.39 to 1.0 in a review, and about 0.5 on a beach in a third paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure e1-04-absorb-or-scatter from figs/E1/e1-04-absorb-or-scatter.py, function shares; no label -->
-<metadata id="m3-figure">{"name": "e1-04-absorb-or-scatter", "source": "figs/E1/e1-04-absorb-or-scatter.py", "function": "shares", "labels": [], "sha256": "c4b9c4869ae922ee0cc9863b23e926e1df4354b1b1da183981ad28b5398de536", "kind": "graph", "alt": "Two lying bars. In the ultraviolet a film of mineral filter throws back 4 to 5 percent and takes nearly all of the rest. In visible light it throws back up to 60 percent and lets the rest pass."}</metadata>
+<!-- figure e1-04-absorb-or-scatter from figs/E1/e1-04-absorb-or-scatter.py, function shares; fig:sun-mirror -->
+<metadata id="m3-figure">{"name": "e1-04-absorb-or-scatter", "source": "figs/E1/e1-04-absorb-or-scatter.py", "function": "shares", "labels": ["fig:sun-mirror"], "sha256": "c4b9c4869ae922ee0cc9863b23e926e1df4354b1b1da183981ad28b5398de536", "kind": "graph", "alt": "Two lying bars. In the ultraviolet a film of mineral filter throws back 4 to 5 percent and takes nearly all of the rest. In visible light it throws back up to 60 percent and lets the rest pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

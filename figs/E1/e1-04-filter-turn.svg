@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
-<!-- figure e1-04-filter-turn from figs/E1/e1-04-filter-turn.py, function turn; no label -->
-<metadata id="m3-figure">{"name": "e1-04-filter-turn", "source": "figs/E1/e1-04-filter-turn.py", "function": "turn", "labels": [], "sha256": "b013b9c37cfac82d66dfd74efa2c4656d29264db10b8dd33676020056111f1e4", "kind": "molecule-3d", "alt": "Avobenzone as balls and sticks. From the front it is long, with a ring at each end and two oxygen atoms in the bridge. From the edge the rings and the bridge lie nearly in one plane, and only the bushy end with its hydrogen atoms sticks out."}</metadata>
+<!-- figure e1-04-filter-turn from figs/E1/e1-04-filter-turn.py, function turn; fig:sun-filter-turn -->
+<metadata id="m3-figure">{"name": "e1-04-filter-turn", "source": "figs/E1/e1-04-filter-turn.py", "function": "turn", "labels": ["fig:sun-filter-turn"], "sha256": "b013b9c37cfac82d66dfd74efa2c4656d29264db10b8dd33676020056111f1e4", "kind": "molecule-3d", "alt": "Avobenzone as balls and sticks. From the front it is long, with a ring at each end and two oxygen atoms in the bridge. From the edge the rings and the bridge lie nearly in one plane, and only the bushy end with its hydrogen atoms sticks out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,7 +8,7 @@ To answer, you have to know how the number is made. It is made on the backs of p
 
 ## A red spot on a back {#sec:sun-test}
 
-In a laboratory a volunteer lies on a bench. On his back a small part of the skin gets the cream, 2 mg on each square centimetre, weighed and spread with care. After at least 15 minutes comes a lamp with light like that of the sun. It lights a row of small fields, each with a little more light than the last. Some fields lie on bare skin and some under the cream. Then everyone waits. On the next day, 16 to 24 hours later, somebody looks for the first field that is just red [@fdasunscreenrule2011].
+In a laboratory a volunteer lies on a bench. On his back a small part of the skin gets the cream, 2 mg on each square centimetre, weighed and spread with care. After at least 15 minutes comes a lamp with light like that of the sun. It lights a row of small fields, each with a little more light than the last. Some fields lie on bare skin and some under the cream. Then everyone waits. On the next day, 16 to 24 hours later, somebody looks for the first field that is barely red [@fdasunscreenrule2011]. @fig:sun-lab shows such a row.
 
 ::: figure fig:sun-lab {fig=e1-04-spf-in-a-lab width=1}
 The test with invented numbers. On the bare skin the first red field had 1 unit of light, and under the film it had 30.
@@ -50,7 +50,7 @@ Do the two ways of reading fight each other? They do not. The skin counts what g
 
 ## Not a time {#sec:sun-not-time}
 
-Now to the brother. He believes that a number is a time: with 50 he may stay 50 times as long as with nothing. The FDA names this belief on its page and says that it is wrong [@fdasunscreen2026]. The number compares doses, and equal times can have very different doses.
+Now to the brother. He believes that a number is a time: with 50 he may stay 50 times as long as with nothing. The FDA names this belief on its page and says that it is wrong [@fdasunscreen2026]. The number compares doses, and equal times can have different doses (@fig:sun-ratio).
 
 ::: figure fig:sun-ratio {fig=e1-04-ratio-not-time width=1}
 Two hours of the same day in June, one early and one at noon, in units of the UV index times one hour. Below each: what a true film for 30 lets through.

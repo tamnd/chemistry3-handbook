@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.04pt" height="181.18pt" viewBox="0 0 364.04 181.18">
-<!-- figure e1-04-cream-as-drops from figs/E1/e1-04-cream-as-drops.py, function drops; no label -->
-<metadata id="m3-figure">{"name": "e1-04-cream-as-drops", "source": "figs/E1/e1-04-cream-as-drops.py", "function": "drops", "labels": [], "sha256": "0f77c1fc13cb58771093ca4a2c189f0e0b94727c998736dba6a83a5d58b0a3b6", "kind": "drawing", "alt": "Left: drops of oil in water. Each drop has a coat of molecules with a round head outside and a tail inside, and green filter molecules in it. Grey grains lie in the water. Right: the water is gone, and a film of oil with the filters and the grains lies on the skin."}</metadata>
+<!-- figure e1-04-cream-as-drops from figs/E1/e1-04-cream-as-drops.py, function drops; fig:sun-cream -->
+<metadata id="m3-figure">{"name": "e1-04-cream-as-drops", "source": "figs/E1/e1-04-cream-as-drops.py", "function": "drops", "labels": ["fig:sun-cream"], "sha256": "0f77c1fc13cb58771093ca4a2c189f0e0b94727c998736dba6a83a5d58b0a3b6", "kind": "drawing", "alt": "Left: drops of oil in water. Each drop has a coat of molecules with a round head outside and a tail inside, and green filter molecules in it. Grey grains lie in the water. Right: the water is gone, and a film of oil with the filters and the grains lies on the skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -24,7 +24,7 @@ The two are not twins. Titanium dioxide does more in the UVB, and zinc oxide rea
 
 ## Not little mirrors {#sec:sun-mirrors}
 
-You will often read that mineral filters work as little mirrors, and that molecules swallow the light. The first half is wrong, at least for the most part. Three people measured it in 2016. Films of the two minerals threw back only 4 to 5 percent of the ultraviolet light, and by throwing back they would not even have reached the number 2. They worked because they absorbed. With light of longer waves it was another matter, and there up to 60 percent came back [@cole2016].
+You will often read that mineral filters work as little mirrors, and that molecules swallow the light. The first half is wrong, at least for the most part. Three people measured it in 2016. Films of the two minerals threw back only 4 to 5 percent of the ultraviolet light, and by throwing back they would not even have reached the number 2. They worked because they absorbed. With light of longer waves it was another matter, and there up to 60 percent came back [@cole2016]. @fig:sun-mirror has both.
 
 ::: figure fig:sun-mirror {fig=e1-04-absorb-or-scatter width=1}
 The share that a mineral film throws back. In white: what comes back. From the numbers in [@cole2016].
@@ -74,7 +74,7 @@ And one place is wrong for any fine powder: the lungs. The law of the European U
 
 One question from the first page is still open. A cream without any mineral is white as well when it comes out of the bottle, and it turns clear on the skin. How does it do that?
 
-A cream is oil in water, in very many small drops (@fig:sun-cream). The filter molecules sit in the oil. A coat of soap-like molecules keeps the drops apart. Now you know what drops of one clear liquid in another do to light: at each edge they scatter. So the cream is white like milk. You rub it out, the water dries off, and the drops run together to one film. Nothing is left that scatters, and the film is clear.
+A cream is oil in water, in countless small drops (@fig:sun-cream). The filter molecules sit in the oil. A coat of soap-like molecules keeps the drops apart. Now you know what drops of one clear liquid in another do to light: at each edge they scatter. So the cream is white like milk. You rub it out, the water dries off, and the drops run together to one film. Nothing is left that scatters, and the film is clear.
 
 ::: figure fig:sun-cream {fig=e1-04-cream-as-drops width=1}
 The cream in the bottle and the film on you. The filter molecules are in the oil, and mineral grains may be in the water or in the oil.

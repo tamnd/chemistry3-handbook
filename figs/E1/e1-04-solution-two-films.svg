@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure e1-04-solution-two-films from figs/E1/e1-04-solution-two-films.py, function films; no label -->
-<metadata id="m3-figure">{"name": "e1-04-solution-two-films", "source": "figs/E1/e1-04-solution-two-films.py", "function": "films", "labels": [], "sha256": "6f3c041f3d2195f8abd5af63de6dc31f3d28190234f4bbd17fd23586662a9c34", "kind": "graph", "alt": "Four lying bars of the light that goes through. Thin half: 18.3 percent. Thick half: 0.6 percent. Both halves together: 9.4 percent, which is a number of 10.6. Even film: 3.3 percent, which is 30."}</metadata>
+<!-- figure e1-04-solution-two-films from figs/E1/e1-04-solution-two-films.py, function films; fig:sun-two-films -->
+<metadata id="m3-figure">{"name": "e1-04-solution-two-films", "source": "figs/E1/e1-04-solution-two-films.py", "function": "films", "labels": ["fig:sun-two-films"], "sha256": "6f3c041f3d2195f8abd5af63de6dc31f3d28190234f4bbd17fd23586662a9c34", "kind": "graph", "alt": "Four lying bars of the light that goes through. Thin half: 18.3 percent. Thick half: 0.6 percent. Both halves together: 9.4 percent, which is a number of 10.6. Even film: 3.3 percent, which is 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure e1-04-how-deep-in-skin from figs/E1/e1-04-how-deep-in-skin.py, function deep; no label -->
-<metadata id="m3-figure">{"name": "e1-04-how-deep-in-skin", "source": "figs/E1/e1-04-how-deep-in-skin.py", "function": "deep", "labels": [], "sha256": "0c64f41307073653f86a2054d9d2d936482b6d2455c26dbe27247a1382b5b95f", "kind": "drawing", "alt": "Three arrows from above. UVC stops high in the air, in the ozone. UVB ends in the outer layer of the skin. UVA ends in the middle layer, below it."}</metadata>
+<!-- figure e1-04-how-deep-in-skin from figs/E1/e1-04-how-deep-in-skin.py, function deep; fig:sun-deep -->
+<metadata id="m3-figure">{"name": "e1-04-how-deep-in-skin", "source": "figs/E1/e1-04-how-deep-in-skin.py", "function": "deep", "labels": ["fig:sun-deep"], "sha256": "0c64f41307073653f86a2054d9d2d936482b6d2455c26dbe27247a1382b5b95f", "kind": "drawing", "alt": "Three arrows from above. UVC stops high in the air, in the ozone. UVB ends in the outer layer of the skin. UVA ends in the middle layer, below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

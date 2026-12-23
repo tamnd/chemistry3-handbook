@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="158.36pt" viewBox="0 0 369.46 158.36">
-<!-- figure e1-04-powder-and-grains from figs/E1/e1-04-powder-and-grains.py, function powder; no label -->
-<metadata id="m3-figure">{"name": "e1-04-powder-and-grains", "source": "figs/E1/e1-04-powder-and-grains.py", "function": "powder", "labels": [], "sha256": "d51c34d6161b7d89ecba8ff42a32f2d35c66d8a51ab1ef47a6bd02a2adee672d", "kind": "photograph", "alt": "Left: a heap of a white powder on a grey ground. Right: a picture in grey of many round grains that hang together in clumps."}</metadata>
+<!-- figure e1-04-powder-and-grains from figs/E1/e1-04-powder-and-grains.py, function powder; fig:sun-powder -->
+<metadata id="m3-figure">{"name": "e1-04-powder-and-grains", "source": "figs/E1/e1-04-powder-and-grains.py", "function": "powder", "labels": ["fig:sun-powder"], "sha256": "d51c34d6161b7d89ecba8ff42a32f2d35c66d8a51ab1ef47a6bd02a2adee672d", "kind": "photograph", "alt": "Left: a heap of a white powder on a grey ground. Right: a picture in grey of many round grains that hang together in clumps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

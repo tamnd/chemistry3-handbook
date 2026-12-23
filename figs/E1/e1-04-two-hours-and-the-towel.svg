@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure e1-04-two-hours-and-the-towel from figs/E1/e1-04-two-hours-and-the-towel.py, function story; no label -->
-<metadata id="m3-figure">{"name": "e1-04-two-hours-and-the-towel", "source": "figs/E1/e1-04-two-hours-and-the-towel.py", "function": "story", "labels": [], "sha256": "410d81a9af652db3aec19b797c949d9571447adbab11636daa277d5091ea2805", "kind": "story", "alt": "Four pictures of skin from the side. One: the first layer of cream has bare places. Two: a second layer closes them. Three: a towel moves over the skin and has taken most of the film with it. Four: there is a new film."}</metadata>
+<!-- figure e1-04-two-hours-and-the-towel from figs/E1/e1-04-two-hours-and-the-towel.py, function story; fig:sun-again -->
+<metadata id="m3-figure">{"name": "e1-04-two-hours-and-the-towel", "source": "figs/E1/e1-04-two-hours-and-the-towel.py", "function": "story", "labels": ["fig:sun-again"], "sha256": "410d81a9af652db3aec19b797c949d9571447adbab11636daa277d5091ea2805", "kind": "story", "alt": "Four pictures of skin from the side. One: the first layer of cream has bare places. Two: a second layer closes them. Three: a towel moves over the skin and has taken most of the film with it. Four: there is a new film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

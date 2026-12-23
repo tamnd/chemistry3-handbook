@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
-<!-- figure e1-04-teaspoons-on-a-body from figs/E1/e1-04-teaspoons-on-a-body.py, function spoons; no label -->
-<metadata id="m3-figure">{"name": "e1-04-teaspoons-on-a-body", "source": "figs/E1/e1-04-teaspoons-on-a-body.py", "function": "spoons", "labels": [], "sha256": "521e0568cc479eb3435671acb280bb3b199cd8fe98ed2c8bb5808dfb8fdff214", "kind": "drawing", "alt": "A person beside two rows of teaspoons with cream. The European text of 2006 gives six teaspoons, about 36 grams, for the whole body of an average adult. The NHS gives six to eight teaspoons."}</metadata>
+<!-- figure e1-04-teaspoons-on-a-body from figs/E1/e1-04-teaspoons-on-a-body.py, function spoons; fig:sun-spoons -->
+<metadata id="m3-figure">{"name": "e1-04-teaspoons-on-a-body", "source": "figs/E1/e1-04-teaspoons-on-a-body.py", "function": "spoons", "labels": ["fig:sun-spoons"], "sha256": "521e0568cc479eb3435671acb280bb3b199cd8fe98ed2c8bb5808dfb8fdff214", "kind": "drawing", "alt": "A person beside two rows of teaspoons with cream. The European text of 2006 gives six teaspoons, about 36 grams, for the whole body of an average adult. The NHS gives six to eight teaspoons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

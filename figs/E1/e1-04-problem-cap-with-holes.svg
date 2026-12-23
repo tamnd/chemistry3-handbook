@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure e1-04-problem-cap-with-holes from figs/E1/e1-04-problem-cap-with-holes.py, function cap; no label -->
-<metadata id="m3-figure">{"name": "e1-04-problem-cap-with-holes", "source": "figs/E1/e1-04-problem-cap-with-holes.py", "function": "cap", "labels": [], "sha256": "de2aaf5678e7ecee5be9b770bb141288bb9dc5978ce472ebcaee44a0328c2a2e", "kind": "drawing", "alt": "Left: a cap with a net in it. Right: the net from the side. Ten waves of light come from above. Nine of them end on cloth, and one passes a hole."}</metadata>
+<!-- figure e1-04-problem-cap-with-holes from figs/E1/e1-04-problem-cap-with-holes.py, function cap; fig:sun-exr-cap -->
+<metadata id="m3-figure">{"name": "e1-04-problem-cap-with-holes", "source": "figs/E1/e1-04-problem-cap-with-holes.py", "function": "cap", "labels": ["fig:sun-exr-cap"], "sha256": "de2aaf5678e7ecee5be9b770bb141288bb9dc5978ce472ebcaee44a0328c2a2e", "kind": "drawing", "alt": "Left: a cap with a net in it. Right: the net from the side. Ten waves of light come from above. Nine of them end on cloth, and one passes a hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

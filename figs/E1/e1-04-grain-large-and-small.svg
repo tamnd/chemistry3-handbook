@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e1-04-grain-large-and-small from figs/E1/e1-04-grain-large-and-small.py, function grains; no label -->
-<metadata id="m3-figure">{"name": "e1-04-grain-large-and-small", "source": "figs/E1/e1-04-grain-large-and-small.py", "function": "grains", "labels": [], "sha256": "4ef1033e570a92b991a2551b62a95db982a09738ec006a0fbd9074dac43d8793", "kind": "drawing", "alt": "Two fields. Left: a grain of 200 nanometres. Blue light that meets it goes off to all sides, and a wave of UVB ends in it. Right: small grains of 30 nanometres. Blue light runs on between them, and UVB ends in one of them."}</metadata>
+<!-- figure e1-04-grain-large-and-small from figs/E1/e1-04-grain-large-and-small.py, function grains; fig:sun-grains -->
+<metadata id="m3-figure">{"name": "e1-04-grain-large-and-small", "source": "figs/E1/e1-04-grain-large-and-small.py", "function": "grains", "labels": ["fig:sun-grains"], "sha256": "4ef1033e570a92b991a2551b62a95db982a09738ec006a0fbd9074dac43d8793", "kind": "drawing", "alt": "Two fields. Left: a grain of 200 nanometres. Blue light that meets it goes off to all sides, and a wave of UVB ends in it. Right: small grains of 30 nanometres. Blue light runs on between them, and UVB ends in one of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

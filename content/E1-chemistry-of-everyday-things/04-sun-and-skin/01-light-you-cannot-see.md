@@ -23,14 +23,14 @@ From UVB to red on one line. The numbers are wavelengths in nanometres. The grey
 
 The names are drawers that people made. Nature has no step at 320 nm, and other texts put the line between UVA and UVB at 315 nm [@wikipediaultraviolet2026]. So a wave of 318 nm is called UVA in one country and UVB in the next. It does the same to your skin in both.
 
-Why does the short end matter so much? Because of the photons. If you count photons by the mole, as chemists count molecules, the energy of one mole of light is easy to find: divide 119 627 by the wavelength in nanometres, and you have kilojoules.
+Why does the short end matter so much? Because of the photons. If you count photons by the mole, as chemists count molecules, the energy of one mole of light is easy to find: divide 119,627 by the wavelength in nanometres, and you have kilojoules.
 
 ::: example ex:sun-energy (The energy of three lights)
-**How much energy has a mole of photons at 300 nm?** $119\,627/300 = 399$, so 399 kJ.
+**How much energy has a mole of photons at 300 nm?** $119{,}627/300 = 399$, so 399 kJ.
 
-**And at 400 nm, where you begin to see?** $119\,627/400 = 299$, so 299 kJ.
+**And at 400 nm, where you begin to see?** $119{,}627/400 = 299$, so 299 kJ.
 
-**And for red light of 700 nm?** $119\,627/700 = 171$, so 171 kJ.
+**And for red light of 700 nm?** $119{,}627/700 = 171$, so 171 kJ.
 
 **What do these numbers mean for a molecule?** To pull two carbon atoms apart that hold together by a single bond, one needs about 347 kJ for each mole of bonds [@bondenergies2026]. A photon of red light does not have this. A photon of 300 nm has more than enough.
 :::

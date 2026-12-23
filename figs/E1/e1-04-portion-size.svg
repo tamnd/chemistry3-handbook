@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
-<!-- figure e1-04-portion-size from figs/E1/e1-04-portion-size.py, function portion; no label -->
-<metadata id="m3-figure">{"name": "e1-04-portion-size", "source": "figs/E1/e1-04-portion-size.py", "function": "portion", "labels": [], "sha256": "e64b0261f48d3af2682d90ecb60837fb0700533e223b6da5a275d69a900b2c9c", "kind": "graph", "alt": "The energy of one mole of photons falls when the wavelength grows: 399 kJ at 300 nm, 299 kJ at 400 nm and 171 kJ at 700 nm. A dashed line at 347 kJ is the energy of one mole of single bonds between carbon atoms. Only light below 345 nm is above it."}</metadata>
+<!-- figure e1-04-portion-size from figs/E1/e1-04-portion-size.py, function portion; fig:sun-portion -->
+<metadata id="m3-figure">{"name": "e1-04-portion-size", "source": "figs/E1/e1-04-portion-size.py", "function": "portion", "labels": ["fig:sun-portion"], "sha256": "e64b0261f48d3af2682d90ecb60837fb0700533e223b6da5a275d69a900b2c9c", "kind": "graph", "alt": "The energy of one mole of photons falls when the wavelength grows: 399 kJ at 300 nm, 299 kJ at 400 nm and 171 kJ at 700 nm. A dashed line at 347 kJ is the energy of one mole of single bonds between carbon atoms. Only light below 345 nm is above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

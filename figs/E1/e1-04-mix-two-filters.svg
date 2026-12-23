@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e1-04-mix-two-filters from figs/E1/e1-04-mix-two-filters.py, function mix; no label -->
-<metadata id="m3-figure">{"name": "e1-04-mix-two-filters", "source": "figs/E1/e1-04-mix-two-filters.py", "function": "mix", "labels": [], "sha256": "3b19a8c9d077903b5bdce6e44ad4915d9d952581b7c44fa78ea46ca8c955c655", "kind": "graph", "alt": "The absorbance of 20 milligrams of octocrylene and 6 milligrams of avobenzone in a litre, from 280 to 400 nm, and of both together. Octocrylene has nothing above 360 nm. The two together stay above 0.5 from 290 to 370 nm."}</metadata>
+<!-- figure e1-04-mix-two-filters from figs/E1/e1-04-mix-two-filters.py, function mix; fig:sun-mix -->
+<metadata id="m3-figure">{"name": "e1-04-mix-two-filters", "source": "figs/E1/e1-04-mix-two-filters.py", "function": "mix", "labels": ["fig:sun-mix"], "sha256": "3b19a8c9d077903b5bdce6e44ad4915d9d952581b7c44fa78ea46ca8c955c655", "kind": "graph", "alt": "The absorbance of 20 milligrams of octocrylene and 6 milligrams of avobenzone in a litre, from 280 to 400 nm, and of both together. Octocrylene has nothing above 360 nm. The two together stay above 0.5 from 290 to 370 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

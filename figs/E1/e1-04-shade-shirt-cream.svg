@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure e1-04-shade-shirt-cream from figs/E1/e1-04-shade-shirt-cream.py, function order; no label -->
-<metadata id="m3-figure">{"name": "e1-04-shade-shirt-cream", "source": "figs/E1/e1-04-shade-shirt-cream.py", "function": "order", "labels": [], "sha256": "18099f1dcdbfa0e3b685c1def5a4d9057f41e30ff0c81e7772293295eb3306b3", "kind": "drawing", "alt": "Three pictures with the numbers 1 to 3. A person in the shade of a tree. A person with a wide hat and a long shirt. A hand's worth of bare skin with a tube of cream beside it."}</metadata>
+<!-- figure e1-04-shade-shirt-cream from figs/E1/e1-04-shade-shirt-cream.py, function order; fig:sun-order -->
+<metadata id="m3-figure">{"name": "e1-04-shade-shirt-cream", "source": "figs/E1/e1-04-shade-shirt-cream.py", "function": "order", "labels": ["fig:sun-order"], "sha256": "18099f1dcdbfa0e3b685c1def5a4d9057f41e30ff0c81e7772293295eb3306b3", "kind": "drawing", "alt": "Three pictures with the numbers 1 to 3. A person in the shade of a tree. A person with a wide hat and a long shirt. A hand's worth of bare skin with a tube of cream beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

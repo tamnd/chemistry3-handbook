@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
-<!-- figure e1-04-summary-light-film-skin from figs/E1/e1-04-summary-light-film-skin.py, function story; no label -->
-<metadata id="m3-figure">{"name": "e1-04-summary-light-film-skin", "source": "figs/E1/e1-04-summary-light-film-skin.py", "function": "story", "labels": [], "sha256": "ee2078c6207faecc027cf90c75cf1b49fae440ccb62fa3050c9b51d40d02fa23", "kind": "drawing", "alt": "Five pictures in a row, joined by a line. The sun with a wave of UVB and one of UVA: 300 and 360 nm. A flat molecule that takes one photon. A bar of which one thirtieth passes: SPF 30. A thin film on the hills of skin: the thin places decide. A person with a hat and a long shirt: shade, cloth, cream."}</metadata>
+<!-- figure e1-04-summary-light-film-skin from figs/E1/e1-04-summary-light-film-skin.py, function story; fig:sun-summary -->
+<metadata id="m3-figure">{"name": "e1-04-summary-light-film-skin", "source": "figs/E1/e1-04-summary-light-film-skin.py", "function": "story", "labels": ["fig:sun-summary"], "sha256": "f153c60518f249274275609a3200ffc3e5f2d2c79e494bd13e1bd28a8778a712", "kind": "drawing", "alt": "Five pictures in a row, joined by a line. The sun with a wave of UVB and one of UVA: 300 and 360 nm. A flat molecule that takes one photon. A bar of which one thirtieth passes: SPF 30. A thin film on the hills of skin: the thin places decide. A person with a hat and a long shirt: shade, cloth, cream."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -527,28 +527,31 @@
 <use xlink:href="#glyph-0-33" x="280.305" y="129.313"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-3" x="226.92" y="140.039"/>
-<use xlink:href="#glyph-0-9" x="231.724" y="140.039"/>
-<use xlink:href="#glyph-0-0" x="235.804" y="140.039"/>
-<use xlink:href="#glyph-0-34" x="238.161" y="140.039"/>
+<use xlink:href="#glyph-0-34" x="223.546" y="140.039"/>
+<use xlink:href="#glyph-0-9" x="226.313" y="140.039"/>
+<use xlink:href="#glyph-0-13" x="230.393" y="140.039"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-6" x="243.16" y="140.039"/>
-<use xlink:href="#glyph-0-34" x="247.66" y="140.039"/>
+<use xlink:href="#glyph-0-34" x="235.946" y="140.039"/>
+<use xlink:href="#glyph-0-13" x="238.714" y="140.039"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-1" x="252.659" y="140.039"/>
-<use xlink:href="#glyph-0-4" x="255.079" y="140.039"/>
+<use xlink:href="#glyph-0-6" x="241.973" y="140.039"/>
+<use xlink:href="#glyph-0-15" x="246.472" y="140.039"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-6" x="260.132" y="140.039"/>
-<use xlink:href="#glyph-0-13" x="264.632" y="140.039"/>
+<use xlink:href="#glyph-0-4" x="255.748" y="140.039"/>
+<use xlink:href="#glyph-0-3" x="258.57" y="140.039"/>
+<use xlink:href="#glyph-0-12" x="263.373" y="140.039"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="270.185" y="140.039"/>
-<use xlink:href="#glyph-0-12" x="272.542" y="140.039"/>
-<use xlink:href="#glyph-0-11" x="276.533" y="140.039"/>
-<use xlink:href="#glyph-0-11" x="280.014" y="140.039"/>
+<use xlink:href="#glyph-0-0" x="269.596" y="140.039"/>
+<use xlink:href="#glyph-0-9" x="271.952" y="140.039"/>
+<use xlink:href="#glyph-0-18" x="276.033" y="140.039"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-12" x="280.523" y="140.039"/>
+<use xlink:href="#glyph-0-0" x="284.514" y="140.039"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-9" x="300.117" y="129.313"/>

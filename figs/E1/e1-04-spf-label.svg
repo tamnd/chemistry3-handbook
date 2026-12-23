@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure e1-04-spf-label from figs/E1/e1-04-spf-label.py, function bottle; no label -->
-<metadata id="m3-figure">{"name": "e1-04-spf-label", "source": "figs/E1/e1-04-spf-label.py", "function": "bottle", "labels": [], "sha256": "fbac7ef51d810a924eb50ca6cdbde57bdebd072816fe0a79da49df1792f8e380", "kind": "drawing", "alt": "An invented bottle with the words sun lotion, SPF 30, high protection, the letters UVA in a circle, an open jar with 12M, and a list with two filters. Lines lead to what each of them says."}</metadata>
+<!-- figure e1-04-spf-label from figs/E1/e1-04-spf-label.py, function bottle; fig:sun-label -->
+<metadata id="m3-figure">{"name": "e1-04-spf-label", "source": "figs/E1/e1-04-spf-label.py", "function": "bottle", "labels": ["fig:sun-label"], "sha256": "fbac7ef51d810a924eb50ca6cdbde57bdebd072816fe0a79da49df1792f8e380", "kind": "drawing", "alt": "An invented bottle with the words sun lotion, SPF 30, high protection, the letters UVA in a circle, an open jar with 12M, and a list with two filters. Lines lead to what each of them says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

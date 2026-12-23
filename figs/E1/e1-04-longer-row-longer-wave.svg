@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e1-04-longer-row-longer-wave from figs/E1/e1-04-longer-row-longer-wave.py, function row; no label -->
-<metadata id="m3-figure">{"name": "e1-04-longer-row-longer-wave", "source": "figs/E1/e1-04-longer-row-longer-wave.py", "function": "row", "labels": [], "sha256": "212d9311798f0f1a6c16d3b128b5626243a124bc1c486225719be3e4d9cd8c31", "kind": "structure", "alt": "Four molecules under each other. One double bond takes light of 171 nm, two take 217 nm, three take 258 nm. Beta-carotene from carrots has eleven in a row and takes blue light."}</metadata>
+<!-- figure e1-04-longer-row-longer-wave from figs/E1/e1-04-longer-row-longer-wave.py, function row; fig:sun-row -->
+<metadata id="m3-figure">{"name": "e1-04-longer-row-longer-wave", "source": "figs/E1/e1-04-longer-row-longer-wave.py", "function": "row", "labels": ["fig:sun-row"], "sha256": "212d9311798f0f1a6c16d3b128b5626243a124bc1c486225719be3e4d9cd8c31", "kind": "structure", "alt": "Four molecules under each other. One double bond takes light of 171 nm, two take 217 nm, three take 258 nm. Beta-carotene from carrots has eleven in a row and takes blue light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

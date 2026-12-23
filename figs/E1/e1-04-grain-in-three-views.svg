@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
-<!-- figure e1-04-grain-in-three-views from figs/E1/e1-04-grain-in-three-views.py, function views; no label -->
-<metadata id="m3-figure">{"name": "e1-04-grain-in-three-views", "source": "figs/E1/e1-04-grain-in-three-views.py", "function": "views", "labels": [], "sha256": "c7cae0320a13157183073e7f93c1b09f6d6df86f69469e2a9a4a92989e72f0bb", "kind": "three-views", "alt": "Three views of zinc oxide. What you see: a white powder in a dish. What the particles do: grey zinc ions and red oxide ions take turns in a net of six-sided rings. What the symbols say: ZnO, from Zn2+ and O2-."}</metadata>
+<!-- figure e1-04-grain-in-three-views from figs/E1/e1-04-grain-in-three-views.py, function views; fig:sun-three-views -->
+<metadata id="m3-figure">{"name": "e1-04-grain-in-three-views", "source": "figs/E1/e1-04-grain-in-three-views.py", "function": "views", "labels": ["fig:sun-three-views"], "sha256": "c7cae0320a13157183073e7f93c1b09f6d6df86f69469e2a9a4a92989e72f0bb", "kind": "three-views", "alt": "Three views of zinc oxide. What you see: a white powder in a dish. What the particles do: grey zinc ions and red oxide ions take turns in a net of six-sided rings. What the symbols say: ZnO, from Zn2+ and O2-."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

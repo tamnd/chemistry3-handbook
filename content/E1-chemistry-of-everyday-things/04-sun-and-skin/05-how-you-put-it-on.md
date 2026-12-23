@@ -50,7 +50,7 @@ A film for 30 is spread so that one half of the skin has half the right thicknes
 **What if one tenth of the skin gets nothing at all?** Then 10 percent of the light comes through there, before anything else is counted. The number is at most 10. With the same cream on the other nine tenths it is 8.3.
 :::
 
-Look at the thick half. It is excellent, with more than a number of 100, and it does not help. Of all the light that passes, 97 percent goes through the thin half. On the website you can move the cream from one half to the other and watch the number fall (@fig:sun-uneven).
+Look at the thick half. It is excellent, better than a film for 100, and it does not help. Of all the light that passes, 97 percent goes through the thin half. On the website you can move the cream from one half to the other and watch the number fall (@fig:sun-uneven).
 
 ::: figure fig:sun-uneven {fig=e1-04-uneven-film width=1 interactive=uneven-film}
 A film for 30 on two halves of the skin. The mass of the cream is always the same, and only its place changes.
@@ -73,24 +73,24 @@ The amount in the test, and the amounts that three papers name for people outsid
 So the number on the bottle is true for a film that hardly anybody wears. Nobody has cheated. The laboratory must use the same amount each time, or two creams could not be compared. But now you know what the promise is tied to.
 
 ::: example ex:sun-spoons (How many spoons?)
-**What area does an adult have?** About 1.8 square metres, which is 18 000 square centimetres.
+**What area does an adult have?** About 1.8 square metres, which is 18,000 square centimetres.
 
-**How much cream is that?** $18\,000 \times \qty{2}{mg} = \qty{36000}{mg} = \qty{36}{g}$.
+**How much cream is that?** $18{,}000 \times \qty{2}{mg} = \qty{36000}{mg} = \qty{36}{g}$.
 
 **In teaspoons?** The European Commission counts 6 teaspoons for these 36 g [@eusunscreen2006], so one holds 6 g.
 
 **How long does a bottle last?** With 200 g in the bottle, $200/36 = 5.6$: not even six times.
 :::
 
+The NHS says 6 to 8 teaspoons for the whole body (@fig:sun-spoons). In the United States the FDA says at least one ounce, which is about 28 g [@nhssun2026; @fdasunscreen2026]. This is much more than a dab. If that seems too much for your bottle, there is a cheaper way, and it hangs in the wardrobe.
+
 ::: figure fig:sun-spoons {fig=e1-04-teaspoons-on-a-body width=1}
 The amounts that two authorities name for the whole body of an adult.
 :::
 
-The NHS says 6 to 8 teaspoons for the whole body (@fig:sun-spoons). In the United States the FDA says at least one ounce, which is about 28 g [@nhssun2026; @fdasunscreen2026]. This is much more than a dab. If that seems too much for your bottle, there is a cheaper way, and it hangs in the wardrobe.
-
 ## Again, and again {#sec:sun-again}
 
-A film on skin does not live long. Sweat comes from below, and it carries the film away. A towel rubs it off, and so do sand and a shirt. Water takes a part of it, also from a cream that is water resistant. This is why the NHS says to put it on twice at the start, half an hour before going out and again just before. After that it says every two hours, and at once after water, sweat or a towel [@nhssun2026].
+A film on skin does not live long. Sweat comes from below, and it carries the film away. A towel rubs it off, and so do sand and a shirt. Water takes a part of it, also from a cream that is water resistant. This is why the NHS says to put it on twice at the start, half an hour before going out and again right before. After that it says every two hours, and at once after water, sweat or a towel [@nhssun2026]. @fig:sun-again shows what the second layer is good for.
 
 ::: figure fig:sun-again {fig=e1-04-two-hours-and-the-towel width=1}
 Why twice, and why again. The places that the first layer has missed are seldom the places that the second one misses.
@@ -132,7 +132,7 @@ One back in visible and in ultraviolet light. The dark lines are the cream.
 
 ::: check chk:how-you-put-it-on
 1. A film has the number 16. By the simple law of light, what is the number of a film with half as much cream? And with a quarter?
-2. One fifth of an arm has no cream at all, and the rest has a very good one. How large can the number of the whole arm be?
+2. One fifth of an arm has no cream at all, and the rest has an excellent one. How large can the number of the whole arm be?
 3. Give two reasons for a second layer.
 4. A cream is water resistant for 80 minutes. A child has been in the sea for 20 minutes and is dried with a towel. What does the NHS say now?
 :::

@@ -39,7 +39,7 @@
     vi: chất lọc tia tử ngoại
   forms:
     en: [ultraviolet filters, UV filter, UV filters]
-  home: E1/04-sun-and-skin
+  home: E1/04-sun-and-skin/02-molecules-that-catch-light
   prerequisites: [photon]
 - id: sun-protection-factor
   term:
@@ -47,7 +47,7 @@
     vi: chỉ số chống nắng
   forms:
     en: [sun protection factors, SPF]
-  home: E1/04-sun-and-skin
+  home: E1/04-sun-and-skin/04-what-the-number-says
   prerequisites: [ultraviolet-filter]
 - id: extraction-yield
   term:

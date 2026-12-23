@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure e1-04-sun-high-and-low from figs/E1/e1-04-sun-high-and-low.py, function ways; no label -->
-<metadata id="m3-figure">{"name": "e1-04-sun-high-and-low", "source": "figs/E1/e1-04-sun-high-and-low.py", "function": "ways", "labels": [], "sha256": "bec3783ae1d07284fca013065155c6c2557bc4d5a73017947e7344521ce6f429", "kind": "drawing", "alt": "A layer of air over the ground. A ray from a sun that stands high takes a short way through it, 1.1 times the height of the layer. A ray from a low sun takes 2.9 times the height."}</metadata>
+<!-- figure e1-04-sun-high-and-low from figs/E1/e1-04-sun-high-and-low.py, function ways; fig:sun-high-low -->
+<metadata id="m3-figure">{"name": "e1-04-sun-high-and-low", "source": "figs/E1/e1-04-sun-high-and-low.py", "function": "ways", "labels": ["fig:sun-high-low"], "sha256": "bec3783ae1d07284fca013065155c6c2557bc4d5a73017947e7344521ce6f429", "kind": "drawing", "alt": "A layer of air over the ground. A ray from a sun that stands high takes a short way through it, 1.1 times the height of the layer. A ray from a low sun takes 2.9 times the height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

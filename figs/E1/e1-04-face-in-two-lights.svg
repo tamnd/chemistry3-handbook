@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.12pt" height="213.63pt" viewBox="0 0 346.12 213.63">
-<!-- figure e1-04-face-in-two-lights from figs/E1/e1-04-face-in-two-lights.py, function face; no label -->
-<metadata id="m3-figure">{"name": "e1-04-face-in-two-lights", "source": "figs/E1/e1-04-face-in-two-lights.py", "function": "face", "labels": [], "sha256": "8d6545ec8e3707f7344ad9c74c6e02a079e2ba48363e23acd2acb87a074fb5b2", "kind": "photograph", "alt": "Two photographs of one face. In visible light both halves look alike. In ultraviolet light the half with sunscreen is nearly black, and the half without it is light grey with freckles."}</metadata>
+<!-- figure e1-04-face-in-two-lights from figs/E1/e1-04-face-in-two-lights.py, function face; fig:sun-opening -->
+<metadata id="m3-figure">{"name": "e1-04-face-in-two-lights", "source": "figs/E1/e1-04-face-in-two-lights.py", "function": "face", "labels": ["fig:sun-opening"], "sha256": "8d6545ec8e3707f7344ad9c74c6e02a079e2ba48363e23acd2acb87a074fb5b2", "kind": "photograph", "alt": "Two photographs of one face. In visible light both halves look alike. In ultraviolet light the half with sunscreen is nearly black, and the half without it is light grey with freckles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

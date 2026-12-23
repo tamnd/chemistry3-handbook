@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.7pt" height="166.86pt" viewBox="0 0 355.7 166.86">
-<!-- figure e1-04-sun-on-a-back from figs/E1/e1-04-sun-on-a-back.py, function back; no label -->
-<metadata id="m3-figure">{"name": "e1-04-sun-on-a-back", "source": "figs/E1/e1-04-sun-on-a-back.py", "function": "back", "labels": [], "sha256": "87dec9f9e0c00cebf83212a44dcf744df3b49f8b0891408fcb4a5350e48e672d", "kind": "photograph", "alt": "Two photographs of one back. In visible light there is only skin. In ultraviolet light a sun with rays is there, drawn in dark lines of sunscreen."}</metadata>
+<!-- figure e1-04-sun-on-a-back from figs/E1/e1-04-sun-on-a-back.py, function back; fig:sun-back -->
+<metadata id="m3-figure">{"name": "e1-04-sun-on-a-back", "source": "figs/E1/e1-04-sun-on-a-back.py", "function": "back", "labels": ["fig:sun-back"], "sha256": "87dec9f9e0c00cebf83212a44dcf744df3b49f8b0891408fcb4a5350e48e672d", "kind": "photograph", "alt": "Two photographs of one back. In visible light there is only skin. In ultraviolet light a sun with rays is there, drawn in dark lines of sunscreen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
