@@ -199,7 +199,7 @@ An orange has the numbers 230, 159, 0, and a blue has the numbers 0, 114, 178.
 
 (d) A friend finds grey in another way. He takes the mean of the three numbers. What does he get for full red, full green and full blue? Compare this with the lightness, 53, 88 and 32. What would his printer do to a plot with these three?
 
-(e) Find a grey, with three equal numbers, that has nearly the lightness of dark red, 40. It is enough to say between which two numbers it lies: 80, 94, 110 or 128.
+(e) Find a grey, with three equal numbers, that has nearly the lightness of dark red, 40. Try 80, 94, 110 and 128, and say which one comes nearest.
 :::
 
 ::: exercise exr:plt-polite-letter {level=3 kind=context}

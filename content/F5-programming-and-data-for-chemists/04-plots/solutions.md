@@ -29,7 +29,7 @@ title: Solutions
 1. The uncertainty of the mean. $2.0/\sqrt{16} = 0.50$ mg. The standard deviation would go from 8 to 12. The interval for 95 percent would be about 2.1 times as long as the line.
 2. $0.40/\sqrt{25} = 0.08$ mg.
 3. The standard deviation stays about the same, because the method scatters as before. It is only known better. The uncertainty of the mean falls to a fifth.
-4. Yes. If such intervals do not even touch, the means are further apart than is needed (@sec:rep-overlap). Only the other direction is wrong: when they overlap, you must compute.
+4. Yes. If such intervals do not even touch, the means are further apart than is needed (@der:rep-overlap). Only the other direction is wrong: when they overlap, you must compute.
 :::
 
 ::: answer chk:colours-for-all-eyes
