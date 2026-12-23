@@ -73,7 +73,7 @@ A, lactic acid: two, that of the OH and that of the COOH. B, acetamide: two, bot
 ::: solution exr:exh-broad-at-five
 1. An OH, of an alcohol in a thick solution or of a phenol. An NH, for example of an amide. A hydrogen on C=C also stands near 5, but it would not be broad without a special reason.
 2. The hydrogen shares its signal with something else that swaps with it, most often with water. The area counts them together.
-3. Take less substance in the same solvent, or warm the tube. If the hydrogen sits on O or N, its signal moves, most often to the right. On carbon it would stay.
+3. A second sheet of a thinner solution in the same solvent answers it, or a sheet of the same tube at another temperature. If the hydrogen sits on O or N, its signal moves, most often to the right. On carbon it would stay.
 4. "One signal at 5.2 is taken away by heavy water, so there is at least one hydrogen on O, N or S." You may not write "there is one OH". The area is no whole number, and N is still on the list until the formula strikes it out.
 :::
 

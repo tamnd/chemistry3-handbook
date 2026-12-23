@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a2-09-five-hiding-places from figs/A2/a2-09-five-hiding-places.py, function hiding; fig:exh-hiding -->
-<metadata id="m3-figure">{"name": "a2-09-five-hiding-places", "source": "figs/A2/a2-09-five-hiding-places.py", "function": "hiding", "labels": ["fig:exh-hiding"], "sha256": "91af8f41341bd83e88e4bff0b78268fba82b114b857962f4034abf247fb306be", "kind": "story", "alt": "Five small boxes with a piece of a spectrum. Under another line: a small red comb lies under a tall grey line. Outside the window: a red hill stands left of the edge of the sheet. Too broad: a low red hill. Too weak: only a wavy line. Too equal: one line with the area 6. Under each box stands its test."}</metadata>
+<metadata id="m3-figure">{"name": "a2-09-five-hiding-places", "source": "figs/A2/a2-09-five-hiding-places.py", "function": "hiding", "labels": ["fig:exh-hiding"], "sha256": "376ee93b61ab6ffaba68a45d5dabafc9778b262a12254afacfd0658c34264b93", "kind": "story", "alt": "Five small boxes with a piece of a spectrum. Under another line: a small red comb lies under a tall grey line. Outside the window: a red hill stands left of the edge of the sheet. Too broad: a low red hill. Too weak: only a wavy line. Too equal: one line with the area 6. Under each box stands its test."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -361,23 +361,23 @@
 <use xlink:href="#glyph-0-5" x="285.043" y="171.328"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-5" x="259.352" y="133.009"/>
-<use xlink:href="#glyph-0-4" x="263.44" y="133.009"/>
+<use xlink:href="#glyph-0-5" x="255.223" y="133.009"/>
+<use xlink:href="#glyph-0-4" x="259.311" y="133.009"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-3" x="266.705" y="133.009"/>
-<use xlink:href="#glyph-0-5" x="270.704" y="133.009"/>
+<use xlink:href="#glyph-0-3" x="262.576" y="133.009"/>
+<use xlink:href="#glyph-0-5" x="266.575" y="133.009"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-21" x="277.019" y="133.009"/>
-<use xlink:href="#glyph-0-22" x="281.178" y="133.009"/>
+<use xlink:href="#glyph-0-21" x="272.89" y="133.009"/>
+<use xlink:href="#glyph-0-22" x="277.049" y="133.009"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-1" x="285.383" y="133.009"/>
-<use xlink:href="#glyph-0-6" x="290.231" y="133.009"/>
-<use xlink:href="#glyph-0-7" x="294.739" y="133.009"/>
+<use xlink:href="#glyph-0-1" x="281.253" y="133.009"/>
+<use xlink:href="#glyph-0-6" x="286.102" y="133.009"/>
+<use xlink:href="#glyph-0-7" x="290.61" y="133.009"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-23" x="299.802" y="133.009"/>
+<use xlink:href="#glyph-0-23" x="295.673" y="133.009"/>
 </g>
 </svg>

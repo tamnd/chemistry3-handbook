@@ -2,7 +2,7 @@
 
 from _a2_09 import FULL, GREY, STRUT, figure, math, melted, page
 
-RATES = ((5, "slow"), (40, "faster"), (133, "the melting point"), (1000, "fast"), (20000, "very fast"))
+RATES = ((5, "slow"), (40, "faster"), (133, "the melting point"), (1000, "fast"), (20000, "faster still"))
 assert round(math.pi * 60 / math.sqrt(2)) == 133
 
 

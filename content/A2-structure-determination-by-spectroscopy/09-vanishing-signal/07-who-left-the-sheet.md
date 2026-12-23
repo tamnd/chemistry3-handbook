@@ -37,7 +37,7 @@ Three substances were measured twice, by several people: once in DMSO, and once 
 
 **The account.** Substance 1 has 6 hydrogens in DMSO and 5 in heavy water, and the formula has 6. Substance 2 has 8, 7 and 8. Substance 3 has 5, 4 and 6.
 
-**Names.** In each sheet the signal beyond 10 ppm leaves. Substance 1 is 4-hydroxybenzaldehyde, and the signal is its OH. Substance 2 is vanillin, also with one OH. Look at the CHO of both: it stands near 9.8, quite close to the OH, and it stays. A place on the far left is no sign that a hydrogen will leave. The atom on which it sits decides.
+**Names.** In each sheet the signal beyond 10 ppm leaves. Substance 1 is 4-hydroxybenzaldehyde, and the signal is its OH. Substance 2 is vanillin, also with one OH. Look at the CHO of both: it stands near 9.8, close to the OH, and it stays. A place on the far left is no sign that a hydrogen will leave. The atom on which it sits decides.
 
 **The one that you never see.** Substance 3 is 4-hydroxybenzoic acid from @sec:exh-behind-the-edge. It loses two hydrogens in heavy water, and only one of them had shown itself in DMSO.
 

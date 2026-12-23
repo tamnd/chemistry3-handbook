@@ -28,7 +28,7 @@ Two places, 60 Hz apart, and a proton that spends half of its time in each. The 
 - *Faster*, 40 per second: the lines grow broad, and they lean to each other.
 - *The melting point*, 133 per second: the valley between them is gone. There is one flat hill.
 - *Fast*, 1000 per second: one line in the middle, still broad.
-- *Very fast*, 20 000 per second: one sharp line in the middle, at a place where no proton ever stands.
+- *Faster still*, 20 000 per second: one sharp line in the middle, at a place where no proton ever stands.
 
 ::: definition def:exh-coalescence (Coalescence) {lean="none: a definition, with nothing to prove"}
 Two signals show **coalescence** when their places are exchanged just so fast that the valley between them disappears and one hill is left. The temperature at which this happens is the coalescence temperature.
@@ -78,7 +78,7 @@ The two drawings of the molecule. In the drawing on the right the bond between C
 
 This also answers a question that you may have felt. Why should the two groups have different places at all? They sit on the same atom! Yes, but one looks at the oxygen atom and the other one at a hydrogen atom. As long as the bond does not turn, these are two different houses.
 
-A part of a double bond turns after all, if you give it enough energy. Warm the tube, and the molecule crosses the hill more often. The lines grow broad, and at some temperature they melt.
+A part of a double bond turns after all, if you give it enough energy. In a warmer tube the molecule crosses the hill more often. The lines grow broad, and at some temperature they melt.
 
 ::: figure fig:exh-dmf-turns {fig=a2-09-dmf-turns interactive=exh-dmf-turns width=1}
 The bond between C and N turns, and the two $\ce{CH3}$ groups change places. On the web page you turn it yourself and watch the energy. At 90 degrees the lone pair has no neighbour to help, and this is the top of the hill. The curve is a simple model with the height of @ex:exh-hill.
@@ -119,7 +119,7 @@ $$ \Delta G^\ddagger = 3.260 \times 26.98 = \qty{88.0}{kJ/mol}. $$
 *Compare.* The paper has 21.0 kcal/mol at 128 °C, which is 87.9 kJ/mol. A normal single bond, as in ethane, has a hill of about 12 kJ/mol. A full C=C double bond has more than 250. The C-N bond of this molecule lies between them.
 :::
 
-Is this not remarkable? No clock was used, and no substance was used up. In every second as many molecules turn one way as the other way. All that you did was to warm a tube and look when two lines become one.
+Look at what this experiment did not need. No clock was used, and no substance was used up. In every second as many molecules turn one way as the other way. All that the chemists did was to warm a tube and look when two lines become one.
 
 How sure is the number? A part of the answer is good news. The rate stands under a logarithm. If your $k$ is wrong by a factor of two, the hill changes only by $RT\ln 2 = 2.3$ kJ/mol. The temperature matters more: 10 degrees too much gives a hill that is 2.3 kJ/mol too high. But hills from a whole *set* of temperatures are a harder matter. Gutowsky and Holm took the slope of the line of Arrhenius in 1956 and found $7 \pm 3$ kcal/mol for this molecule [@gutowsky1956]. With better instruments Rabinovitz and Pines found $20.5 \pm 0.2$. The first number was three times too small, although it came with an honest error bar. The slope depends on how well you read lines that are half melted, and the single point at the melting temperature does not. Put the melting point of 1956 into our two equations, and you get 86 kJ/mol; the paper itself gives about 22 kcal/mol, or 92 kJ/mol, for the Gibbs energy. Both are near the value of today. The simple question, "when do two lines become one?", had a good answer from the first day.
 
@@ -151,7 +151,7 @@ The ring flips, and each flip makes the upright hydrogens outward ones. The hill
 The rate of the flip of cyclohexane against the temperature, for a hill of 43 kJ/mol. The dashed line is the rate at which lines 29 Hz apart melt. Above it one line is seen, and under it two. Computed; the half ppm is a rounded value.
 :::
 
-Cool the tube, and the flips become rare. @fig:exh-chair says that at about $-66$ °C the line splits into two. The chairs were there all the time. You only had to wait until they stood still.
+In a colder tube the flips become rare. @fig:exh-chair says that at about $-66$ °C the line splits into two. The chairs were there all the time. The cold only made them stand still long enough.
 
 ::: check chk:exh-rate
 @fig:exh-check-rate shows four sheets of one substance at four temperatures. In the coldest tube the two lines stand 40 Hz apart.

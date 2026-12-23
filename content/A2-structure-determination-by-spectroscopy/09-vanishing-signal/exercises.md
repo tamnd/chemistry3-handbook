@@ -127,7 +127,7 @@ Here is the whole hill of *N*,*N*-dimethylformamide in one problem. Use the six 
 1. Compute $\Delta G^\ddagger$ for 80 and for 128 °C.
 2. Compute $1/T$ and $\ln k$ for all six, and draw them on paper. What does a straight line tell you?
 3. Find the activation energy from the first and the last point. The paper used all its points and has 20.5 kcal/mol, or 85.8 kJ/mol.
-4. Somebody reads the rate at 80 °C as 1.9 instead of 0.94, because the lines were not quite sharp for another reason. What happens to the hill from question 1? And to the one from question 3?
+4. Somebody reads the rate at 80 °C as 1.9 instead of 0.94, because the lines were not perfectly sharp for another reason. What happens to the hill from question 1? And to the one from question 3?
 5. So how could the first measurement, in 1956, miss the activation energy by so much and still have a good $\Delta G^\ddagger$?
 :::
 
