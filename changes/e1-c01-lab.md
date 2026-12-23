@@ -1,0 +1,1 @@
+- Added: E1, Chapter 1: the home lab `lab:soa-shakes`, three jars and a bar of soap, with two figures. No person has tested it yet.

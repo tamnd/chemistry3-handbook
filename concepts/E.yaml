@@ -11,13 +11,13 @@
     vi: chất hoạt động bề mặt
   forms:
     en: [surfactants]
-  home: E1/01-soap
+  home: E1/01-soap/02-a-molecule-with-two-ends
   prerequisites: [intermolecular-force]
 - id: hard-water
   term:
     en: hard water
     vi: nước cứng
-  home: E1/01-soap
+  home: E1/01-soap/04-the-soap-that-dies
   prerequisites: [ion, solution]
 - id: demineralization
   term:
