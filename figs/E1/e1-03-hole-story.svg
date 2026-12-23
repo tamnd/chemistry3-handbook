@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-03-hole-story from figs/E1/e1-03-hole-story.py, function story; fig:tee-hole -->
-<metadata id="m3-figure">{"name": "e1-03-hole-story", "source": "figs/E1/e1-03-hole-story.py", "function": "story", "labels": ["fig:tee-hole"], "sha256": "e3242d9b23b599e092c862adbc96fdb15010cfafb5a6166a057a79495a430cd4", "kind": "drawing", "alt": "Four cuts through enamel and dentine. The first is sound. The second has a white spot with pores under a closed surface. A dashed line follows, the border. In the third the surface has broken in. In the fourth the hole reaches wide into the dentine."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-hole-story", "source": "figs/E1/e1-03-hole-story.py", "function": "story", "labels": ["fig:tee-hole"], "sha256": "31da041cc2f376c78659bb28e7197530a3da0ac7a99300ccf52cfa489cd81417", "kind": "drawing", "alt": "Four cuts through enamel and dentine. The first is sound. The second has a white spot with pores under a closed surface. A dashed line follows, the border. In the third the surface has broken in. In the fourth the hole reaches wide into the dentine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,16 @@
+key: hamer1972
+type: article
+authors: [Walter J. Hamer, Yung-Chi Wu]
+title: "Osmotic Coefficients and Mean Activity Coefficients of Uni-univalent Electrolytes in Water at 25 °C"
+journal: Journal of Physical and Chemical Reference Data
+volume: "1"
+number: "4"
+year: 1972
+pages: "1047-1099"
+doi: 10.1063/1.3253108
+url: https://doi.org/10.1063/1.3253108
+accessed: 2026-12-23
+open: true
+note: "Tables of the mean activity coefficient for salts with single charges, from the data of many laboratories. The tables for sodium chloride, hydrochloric acid and potassium nitrate were read from the pages as images."
+uses:
+  A1/06: "The values for sodium chloride, hydrochloric acid and potassium nitrate at 25 °C; they are in data/A1/hamer-wu-nacl."

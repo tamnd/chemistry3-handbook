@@ -35,14 +35,14 @@ Two rows of the table end at nearly the same place. One needs a balance that you
 Ten new coins of one euro have a mass of 75.2 g (@sec:what-repeating-cannot-do). The 2000 coins of that section scatter by 0.034 g each, so ten of them are good to 0.11 g, or 0.14 percent. The steps of the display add 0.05 percent. Together that is 0.15 percent. This beats our guess of ±2 percent by far.
 
 Now they go on the scale. In our simulated run it shows 76.3 g (@fig:bud-ten-coins). That is more than it should show, by the factor
-$$ \frac{76.3}{75.21} = 1.0145. $$
+$$ \frac{\qty{76.3}{}}{\qty{75.21}{}} = \qty{1.0145}{}. $$
 
 ::: figure fig:bud-ten-coins {fig=f3-05-ten-coins width=0.95}
 Ten coins on the scale of the opening. The scale shows 1.45 percent more than is there. This is inside the limits of our guess (the flat block), and now we know the place. The display is simulated.
 :::
 
 So the scale does show too much, and the second answer of the vote was not wrong either. Divide by the factor, and the density of the water becomes
-$$ \rho = \frac{\qty{1.015}{g/mL}}{1.0145} = \qty{1.001}{g/mL} \pm \qty{0.024}{g/mL}. $$
+$$ \rho = \frac{\qty{1.015}{g/mL}}{\qty{1.0145}{}} = \qty{1.001}{g/mL} \pm \qty{0.024}{g/mL}. $$
 
 Look at what the ten minutes did. The number moved from 1.015 to 1.001, and that is most of the way to the table. The ± went from 0.027 to 0.024 and is hardly better. Both are right. You removed a large part of the error that you had, and you still cannot know this, because the marks may be off by 4 percent as before. If you did not have the table, the water could not tell you.
 
@@ -65,7 +65,7 @@ Two cups, filled with one syringe on one scale. Whatever the marks and the scale
 A salt solution has been made from 50 g of table salt and 950 g of water. Five fills of the syringe show 52.5 g, where the water showed 50.7 g (both simulated). What is its density?
 
 *The value.* The table gives 0.9982 g/mL for water at 20 °C, so
-$$ \rho_\mathrm{salt} = \frac{52.5}{50.7} \times \qty{0.9982}{g/mL} = \qty{1.034}{g/mL}. $$
+$$ \rho_\mathrm{salt} = \frac{\qty{52.5}{}}{\qty{50.7}{}} \times \qty{0.9982}{g/mL} = \qty{1.034}{g/mL}. $$
 
 *The budget.* One cup has the hand with 0.43 percent and the steps with 0.08, together 0.44. There are two cups, and the squares add: $\sqrt{2} \times 0.44 = 0.62$ percent, or 0.006 g/mL. The marks do not appear.
 

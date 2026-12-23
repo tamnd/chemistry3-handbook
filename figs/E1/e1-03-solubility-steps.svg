@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.71pt" height="183.67pt" viewBox="0 0 355.71 183.67">
 <!-- figure e1-03-solubility-steps from figs/E1/e1-03-solubility-steps.py, function steps; fig:tee-steps -->
-<metadata id="m3-figure">{"name": "e1-03-solubility-steps", "source": "figs/E1/e1-03-solubility-steps.py", "function": "steps", "labels": ["fig:tee-steps"], "sha256": "e59b550b46052f0f090701e049e943efdc40c216fd9832dc3f72a44b1db89e30", "kind": "graph", "alt": "Nine points of calcium against pH. At pH 6.4 the water holds 0.1 millimoles in a litre, at pH 5.4 it holds 0.7, at pH 4.4 it holds 7.7, and at pH 3.8 it holds 36. To the left, where the water is more acid, the points climb fast."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-solubility-steps", "source": "figs/E1/e1-03-solubility-steps.py", "function": "steps", "labels": ["fig:tee-steps"], "sha256": "c6dfafe4f73d9f2f404e06a457aa4853b5c70fa838995b5de447c7f6e3ecafc1", "kind": "graph", "alt": "Nine points of calcium against pH. At pH 6.4 the water holds 0.1 millimoles in a litre, at pH 5.4 it holds 0.7, at pH 4.4 it holds 7.7, and at pH 3.8 it holds 36. To the left, where the water is more acid, the points climb fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

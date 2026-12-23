@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-06-problem-what-is-wrong from figs/S1/s1-06-problem-what-is-wrong.py, function problem_what_is_wrong; fig:flo-problem-what-is-wrong -->
-<metadata id="m3-figure">{"name": "s1-06-problem-what-is-wrong", "source": "figs/S1/s1-06-problem-what-is-wrong.py", "function": "problem_what_is_wrong", "labels": ["fig:flo-problem-what-is-wrong"], "sha256": "3a7183b35b283f792cd1b880a782cbe9a3d946a6bf8f8fa459256e5a509ead75", "kind": "drawing", "alt": "A wide clear tub with water. A stone lies at the top of the water, and an apple lies beside it, also at the top. A wooden board and a metal spoon lie on the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-problem-what-is-wrong", "source": "figs/S1/s1-06-problem-what-is-wrong.py", "function": "problem_what_is_wrong", "labels": ["fig:flo-problem-what-is-wrong"], "sha256": "3dd071c44cf8b71fcb28565a8797044705bc4d3a421b12a60a309f0832b18339", "kind": "drawing", "alt": "A wide clear tub with water. A stone lies at the top of the water, and an apple lies beside it, also at the top. A wooden board and a metal spoon lie on the bottom."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 57 158 L 182 158 L 182 181.29 L 57 181.29 Z M 57 158 "/>

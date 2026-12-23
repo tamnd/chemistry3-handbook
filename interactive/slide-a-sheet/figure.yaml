@@ -1,0 +1,40 @@
+# S1, chapter 5. The child lays one of five sheets on the picture of a cat. The model gives the row of the sheet. The still picture is
+# figs/S1/s1-05-slide-a-sheet.py, with the same five sheets.
+inputs:
+  - key: sheet
+    label: {en: "The sheet: 1 to 5", vi: "Tấm: từ 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: row
+    label: {en: "Row: 1 is clear, 2 is cloudy, 3 is dark", vi: "Hàng: 1 là trong suốt, 2 là mờ, 3 là không nhìn qua được"}
+    digits: 0
+say:
+  plastic:
+    en: "Clear plastic. You see all of the cat."
+    vi: "Nhựa trong suốt. Bạn thấy rõ cả con mèo."
+  baking:
+    en: "Baking paper. You see the cat, but it is pale."
+    vi: "Giấy nướng bánh. Bạn thấy con mèo, nhưng nó nhạt màu."
+  kitchen:
+    en: "Kitchen paper. The cat is paler."
+    vi: "Giấy bếp. Con mèo nhạt màu hơn."
+  writing:
+    en: "Writing paper. You see only a little of the cat."
+    vi: "Giấy viết. Bạn chỉ thấy con mèo một chút."
+  card:
+    en: "Thick card. You see nothing of the cat."
+    vi: "Bìa dày. Bạn không thấy con mèo."
+checks:
+  - in: {sheet: 1}
+    out: {row: 1, say: plastic}
+  - in: {sheet: 2}
+    out: {row: 2, say: baking}
+  - in: {sheet: 3}
+    out: {row: 2, say: kitchen}
+  - in: {sheet: 4}
+    out: {row: 2, say: writing}
+  - in: {sheet: 5}
+    out: {row: 3, say: card}

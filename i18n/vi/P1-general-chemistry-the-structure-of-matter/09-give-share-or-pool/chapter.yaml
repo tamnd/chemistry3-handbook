@@ -1,0 +1,11 @@
+title: "Cho đi, dùng chung hay góp chung"
+budget: 56
+concepts: [covalent-bond, bond-length, bond-energy, ionic-bond, metallic-bond, polar-bond]
+figures: [p1-09-opening, p1-09-valley-of-two-atoms, p1-09-three-parts-of-the-curve, p1-09-where-the-cloud-goes, p1-09-three-depths, p1-09-length-and-depth, p1-09-stick-in-the-mud, p1-09-three-views-flame, p1-09-flame-ledger, p1-09-broken-bond-pays-not, p1-09-ethanol-prices, p1-09-three-views-salt-crystal, p1-09-electron-moves-over, p1-09-crossing-distance, p1-09-row-of-ions, p1-09-count-six-neighbours, p1-09-salt-is-not-pairs, p1-09-cut-the-outer-ions, p1-09-cubes-that-close, p1-09-pair-against-crystal, p1-09-pays-for-everything, p1-09-why-salt-breaks, p1-09-ions-that-can-walk, p1-09-twelve-neighbours, p1-09-metal-sea, p1-09-coil-that-stops, p1-09-weigh-the-runners, p1-09-price-of-free-atoms, p1-09-why-copper-bends, p1-09-one-row-at-a-time, p1-09-shared-pair, p1-09-dipole-ruler, p1-09-pull-against-pull, p1-09-ionic-share, p1-09-walk-in-the-triangle, p1-09-bond-triangle, p1-09-one-point-two-nets, p1-09-third-row-oxides, p1-09-network-solids, p1-09-nail-in-wax, p1-09-what-is-salt-votes, p1-09-problem-cube, p1-09-problem-curves, p1-09-problem-slide, p1-09-problem-isomers, p1-09-summary-three-views, p1-09-lab-one-line, p1-09-lab-gap, p1-09-lab-two-scales, p1-09-lab-lamp, p1-09-why-a-red-lamp, p1-09-solution-slide, p1-09-solution-force, p1-09-solution-zigzag]
+sources: [atkins2016, batsanov2022, coll2003, coll2003a, cooper2013, cox1989, flowers2019, handbookgraphite, jansen2005, kramida2024, linstrom2026, liu2009, nelson1967, pachucki2010, poisoncontrol2026, sproul2020, strehlow1973, swanson1953, swanson1953a, taber2012, tantardini2021, tolman1916, wagman1968]
+sims: [salt-sum]
+data: [pachucki-2010, h2-cloud, bond-clouds, triangle-30]
+source: content/P1-general-chemistry-the-structure-of-matter/09-give-share-or-pool/chapter.yaml
+source_hash: 43106bf7
+translator: agent:vi-2026-12
+reviewed_by: ""

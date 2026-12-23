@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o1-13-strain-with-oxygen from figs/O1/o1-13-strain-with-oxygen.py, function strain; fig:oxy-strain -->
-<metadata id="m3-figure">{"name": "o1-13-strain-with-oxygen", "source": "figs/O1/o1-13-strain-with-oxygen.py", "function": "strain", "labels": ["fig:oxy-strain"], "sha256": "5768e9eabb705aaeb3a73fbee0afafad67738c67ba4282eb4cb9c4e016a903a6", "kind": "energy-profile", "alt": "Left: two levels on a scale from minus 260 to minus 120 kilojoules per mole. Ethoxyethane is at minus 252, and oxirane with ethane is at minus 137. The difference is 116. Right: two drawn curves for the opening with a base. The ring starts higher, has a lower hill and ends far lower. The open ether starts lower and has a high hill."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-strain-with-oxygen", "source": "figs/O1/o1-13-strain-with-oxygen.py", "function": "strain", "labels": ["fig:oxy-strain"], "sha256": "89ba0edcc37acf83ecd858f53a0db19d09cee3fd9d2a7bbd8b11f5942e9c058b", "kind": "energy-profile", "alt": "Left: two levels on a scale from minus 260 to minus 120 kilojoules per mole. Ethoxyethane is at minus 252, and oxirane with ethane is at minus 137. The difference is 116. Right: two drawn curves for the opening with a base. The ring starts higher, has a lower hill and ends far lower. The open ether starts lower and has a high hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

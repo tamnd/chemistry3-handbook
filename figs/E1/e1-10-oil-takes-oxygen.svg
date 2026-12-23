@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-10-oil-takes-oxygen from figs/E1/e1-10-oil-takes-oxygen.py, function oxygen; fig:glu-oil-takes-oxygen -->
-<metadata id="m3-figure">{"name": "e1-10-oil-takes-oxygen", "source": "figs/E1/e1-10-oil-takes-oxygen.py", "function": "oxygen", "labels": ["fig:glu-oil-takes-oxygen"], "sha256": "20c0135778774798c2229997ad1d87fbf0dfe59c78450be8b504637c38ac7b01", "kind": "structure", "alt": "Left: two tails of oil, one over the other, each a zigzag of nine corners with two double bonds, and between them a molecule of oxygen, two letters O with a double bond. Right: the same two tails, now with a letter O between them that has a bond to each of the two. The double bonds have moved by one place."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-oil-takes-oxygen", "source": "figs/E1/e1-10-oil-takes-oxygen.py", "function": "oxygen", "labels": ["fig:glu-oil-takes-oxygen"], "sha256": "552384d302b521409dd5c4c2ae746b2fad6839355ba51adf76fc4b4c7952aaaa", "kind": "structure", "alt": "Left: two tails of oil, one over the other, each a zigzag of nine corners with two double bonds, and between them a molecule of oxygen, two letters O with a double bond. Right: the same two tails, now with a letter O between them that has a bond to each of the two. The double bonds have moved by one place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

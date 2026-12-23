@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-02-problem-kitchen from figs/S1/s1-02-problem-kitchen.py, function problem_kitchen; fig:mat-problem-kitchen -->
-<metadata id="m3-figure">{"name": "s1-02-problem-kitchen", "source": "figs/S1/s1-02-problem-kitchen.py", "function": "problem_kitchen", "labels": ["fig:mat-problem-kitchen"], "sha256": "838a62820d863b8d7bc8cf5bc6c99fd57b9dd055f3a1d59fe2d5fd3fb551de82", "kind": "drawing", "alt": "A small kitchen. On a wooden table stand a clear jar and a cream cup with a blue line. A pan that shines hangs on the wall. A wooden chair stands on the left, and a cream plate stands on a wooden shelf on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-problem-kitchen", "source": "figs/S1/s1-02-problem-kitchen.py", "function": "problem_kitchen", "labels": ["fig:mat-problem-kitchen"], "sha256": "11ada36b092632d8f65f7a99d4632aee98014426526bd2e91649e714b88ab079", "kind": "drawing", "alt": "A small kitchen. On a wooden table stand a clear jar and a cream cup with a blue line. A pan that shines hangs on the wall. A wooden chair stands on the left, and a cream plate stands on a wooden shelf on the right."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 12 54 L 56 54 L 56 173.96 L 12 173.96 Z M 12 54 "/>

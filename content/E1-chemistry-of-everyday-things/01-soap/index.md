@@ -30,10 +30,10 @@ After this chapter you can:
 This chapter starts at zero. You need no chemistry, and three things about numbers.
 
 1. A label says "2.5 g in one litre". How much is in a glass of 200 mL?
-2. A nanometre is a millionth of a millimetre. A hair is about 0.08 mm thick. How many nanometres is that?
+2. A nanometre is a millionth of a millimetre. A hair is about 0.07 mm thick. How many nanometres is that?
 3. Which is more, 0.0082 or 0.00086? How many times more, roughly?
 
-The answers are half a gram; 80,000 nanometres; the first one, nearly ten times. If the third one took you a moment, write both numbers under each other with the points in one column.
+The answers are half a gram; 70,000 nanometres; the first one, nearly ten times. If the third one took you a moment, write both numbers under each other with the points in one column.
 
 ## Predict
 

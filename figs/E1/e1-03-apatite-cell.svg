@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e1-03-apatite-cell from figs/E1/e1-03-apatite-cell.py, function cell; fig:tee-cell -->
-<metadata id="m3-figure">{"name": "e1-03-apatite-cell", "source": "figs/E1/e1-03-apatite-cell.py", "function": "cell", "labels": ["fig:tee-cell"], "sha256": "6c6f7afe636e5274506fd877fe7f26dcbef71fcda5b1a23f84aae6c57a04fe3e", "kind": "crystal", "alt": "One cell of the crystal twice. Seen along its long direction it is a rhombus: a hydroxide ion stands at each corner, with two triangles of calcium ions around it, and phosphate groups lie between. Seen from the side the hydroxide ions make a row, like balls in a pipe, and the triangles are flat lines."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-apatite-cell", "source": "figs/E1/e1-03-apatite-cell.py", "function": "cell", "labels": ["fig:tee-cell"], "sha256": "51ec8099301ce12fd8c929eb43707c462320c71e2299e49165215b15d1937376", "kind": "crystal", "alt": "One cell of the crystal twice. Seen along its long direction it is a rhombus: a hydroxide ion stands at each corner, with two triangles of calcium ions around it, and phosphate groups lie between. Seen from the side the hydroxide ions make a row, like balls in a pipe, and the triangles are flat lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
