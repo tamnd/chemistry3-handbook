@@ -2,7 +2,7 @@
 title: From Closed to Open
 ---
 
-Burn the same gram of naphthalene two times. The first time it is in a steel vessel that cannot grow. The second time it is under a free lid, with the weight of the air on it. Start and end have the same temperature. Do the two give the same heat?
+One gram of naphthalene burns, and then another one. The first time it is in a steel vessel that cannot grow. The second time it is under a free lid, with the weight of the air on it. Start and end have the same temperature. Do the two give the same heat?
 
 ## A lid that gives way {#sec:tab-two-vessels}
 

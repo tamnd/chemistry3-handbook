@@ -6,7 +6,7 @@ Benzoic acid has seven carbon atoms, six hydrogen atoms and two oxygen atoms. Th
 
 ## A way round {#sec:tab-round}
 
-You know the answer from P2. Hess's law allows any way round (@law:hea-hess). @fig:tab-hard has the way for benzoic acid. Burn the acid, and burn the elements that are in it. Both fires end at the same place, 7 mol of carbon dioxide and 3 mol of water. The difference of the two heights is the reaction that nobody can run.
+You know the answer from P2. Hess's law allows any way round (@law:hea-hess). @fig:tab-hard has the way for benzoic acid. The acid burns, and in a second fire the elements burn that are in it. Both fires end at the same place, 7 mol of carbon dioxide and 3 mol of water. The difference of the two heights is the reaction that nobody can run.
 
 ::: figure fig:tab-hard {fig=p3-03-hard-to-run width=0.9}
 Two fires with one end. The short arrow at the top is the formation of benzoic acid. No flask can do it, and two measured heats give it. In kJ/mol, to scale.

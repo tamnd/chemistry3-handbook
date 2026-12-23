@@ -38,7 +38,7 @@ The readings: the time of the clock and the resistance of the platinum wire. Thr
 
 How large was the correction for the room? Without the lines you have $27.6058 - 27.3345 = 0.2713$ ohm. This is only 0.0002 ohm more. The slow climb before and the slow fall after nearly undo each other here. In @ex:tab-electric-1913 they did not, for there the first line was twice as steep and three times as long.
 
-Now look at the size of the errors. A change of 0.0001 ohm in the rise is 0.04 percent of the heat, or 1.2 kJ for a mole. In this run he read to 0.0001 ohm. The mean of all his runs has an error of 2 calories in 6329, and it took him three years and hundreds of burnings to get there.
+Now look at the size of the errors. A change of 0.0001 ohm in the rise is 0.04 percent of the heat, or 1.2 kJ for a mole. In this run he read to 0.0001 ohm. The mean of all his runs has an error of 2 calories in 6329, and it took him more than three years to get there.
 
 ## Change one thing
 

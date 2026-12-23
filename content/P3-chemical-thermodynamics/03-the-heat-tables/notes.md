@@ -5,12 +5,12 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Why did a government office burn sugar for three years? Dickinson says it on his first pages. Many laboratories owned a calorimeter, and the pages of the time gave heats for the same substance that did not agree. Most of these laboratories could not measure electric energy well. But every one of them could weigh and burn a known sample. So the Bureau made the known samples, and his paper is the measurement behind them [@dickinson1915].
+Why did a government office burn sugar, benzoic acid and naphthalene, and go on for more than three years? Dickinson says it on his first pages. Coal was bought by its heat, and many commercial laboratories owned a calorimeter. Each of them got nearly the same number again and again, but two laboratories did not always agree. For naphthalene the values of different people were 0.7 percent apart. So the Bureau measured a few substances that can be had pure, and every laboratory could test its own calorimeter with them [@dickinson1915].
 
-He compared three candidates. Naphthalene was good, but a pressed piece of it loses more than a milligram in an hour, because it goes into the air as a vapour. Sugar was harder to light and to burn. Benzoic acid won, because the results of different people agreed best for it.
+Which one was best? Naphthalene was good, but a pressed piece of one gram loses more than a milligram in an hour, because it goes into the air as a vapour. Sugar often failed to light. Benzoic acid won, because the results of different people agreed best for it.
 :::
 
-Thirty years later Ralph Jessup measured benzoic acid again in the same office. His new value was 0.036 percent higher than his own value of 1934. He looked for the reasons and found five. One was small and funny: carbon dioxide had dissolved in the water of the vessel, and it was counted as nitric acid [@jessup1942]. So he took off too much. It takes courage to write down such a list about one's own work, and everybody who uses the table profits from it.
+Nearly thirty years later Ralph Jessup measured benzoic acid again in the same office. His new value was 0.036 percent higher than his own value of 1934. He looked for the reasons and found five. One of them: carbon dioxide had dissolved in the water of the vessel, and it was counted as nitric acid [@jessup1942]. So he had taken off too much. He put this list on the first page, and everybody who uses the table profits from it.
 
 The factors 4, 9 and 4 on food packets go back to Wilbur Atwater and his co-workers. A handbook of 1955 explains how they come from the calorimeter, from what the body takes up, and from what it loses [@merrill1955]. The same handbook warns that one set of numbers for all foods is only a mean.
 

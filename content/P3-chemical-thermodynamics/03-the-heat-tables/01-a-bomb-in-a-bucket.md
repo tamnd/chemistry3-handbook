@@ -20,7 +20,7 @@ Where is the border? We draw it round everything that gets warm together: the sa
 
 By how much? That depends on the *heat capacity* $C$ of all that stuff, the heat that warms it by one kelvin:
 $$ \text{heat} = C \times \text{rise}. $$ {#eq:tab-rise}
-You could add up $C$ from the parts. Water is easy to add. Who knows the heat capacity of a steel vessel with a platinum lining, a stirrer and wires? There are two better ways, and @fig:tab-calibrate has both. Put in a known amount of electric energy and look at the rise. Or burn a substance whose heat somebody else has measured well.
+You could add up $C$ from the parts. Water is easy to add. Who knows the heat capacity of a steel vessel with a platinum lining, a stirrer and wires? There are two better ways, and @fig:tab-calibrate has both. In the first a heater gives a known amount of electric energy, and you look at the rise. In the second a substance burns whose heat somebody else has measured well.
 
 ::: figure fig:tab-calibrate {fig=p3-03-electric-or-standard width=1}
 Two ways to learn the heat capacity. Left: a heater, with a voltage, a current and a time. Right: a weighed sample with a known heat. Either way you divide what went in by the rise.

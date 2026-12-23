@@ -25,7 +25,7 @@ A packet of potato crisps with an invented brand has in 100 g: fat 33 g, carbohy
 :::
 
 ::: exercise exr:tab-missing-side {level=1 kind=computation}
-In @fig:tab-problem-net one side has no number. It is the reaction of methane with steam, which makes hydrogen in large plants. Find it on two ways, over the right side and over the bottom. Do they agree?
+In @fig:tab-problem-net one side has no number. It is the reaction of methane with steam, which makes hydrogen in large plants. Find it on two ways, once over the burnt gases and once over carbon dioxide with hydrogen. Do they agree?
 :::
 
 ::: figure fig:tab-problem-net {fig=p3-03-problem-net-with-a-hole width=0.9}
@@ -112,7 +112,7 @@ How hot is a flame of hydrogen in air, if nothing breaks? Take 1.88 mol of nitro
 | 2500 K | 99.11 | 74.30 |
 | 3000 K | 126.55 | 92.72 |
 
-Compare your value with 2520 K and with 2379 K from @fig:tab-three-temps. Hydrogen has a much smaller heat for each mole than methane. Why is its flame hotter all the same?
+Compare your value with the 2520 K and the 2379 K of the paper behind @fig:tab-three-temps. Hydrogen has a much smaller heat for each mole than methane. Why is its flame hotter all the same?
 :::
 
 ::: exercise exr:tab-forgotten-wire {level=3 kind=data}
