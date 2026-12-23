@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="194.47pt" viewBox="0 0 370.08 194.47">
 <!-- figure e1-13-list-as-a-staircase from figs/E1/e1-13-list-as-a-staircase.py, function staircase; fig:cla-staircase -->
-<metadata id="m3-figure">{"name": "e1-13-list-as-a-staircase", "source": "figs/E1/e1-13-list-as-a-staircase.py", "function": "staircase", "labels": ["fig:cla-staircase"], "sha256": "9b1ab5f433aebeca27c7fd8ebf486571b4fe75441a067f271c6b7973e0fddf90", "kind": "graph", "alt": "Bars for the first eight names of a list, falling from top to bottom: Aqua 68 percent, Glycerin 8, Caprylic/Capric Triglyceride 7, Cetearyl Alcohol 5, Butyrospermum Parkii Butter 4, Glyceryl Stearate 3, Panthenol 1.5. Then a red dashed line at 1 percent, and Phenoxyethanol with 0.8 percent. A note: 18 names under the line share 3.5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-list-as-a-staircase", "source": "figs/E1/e1-13-list-as-a-staircase.py", "function": "staircase", "labels": ["fig:cla-staircase"], "sha256": "6b48fa8f3b2b8eb6b348239f2b4f136904fd62d3b26b80ebb46fc8a3d5b212d0", "kind": "graph", "alt": "Bars for the first eight names of a list, falling from top to bottom: Aqua 68 percent, Glycerin 8, Caprylic/Capric Triglyceride 7, Cetearyl Alcohol 5, Butyrospermum Parkii Butter 4, Glyceryl Stearate 3, Panthenol 1.5. Then a red dashed line at 1 percent, and Phenoxyethanol with 0.8 percent. A note: 18 names under the line share 3.5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

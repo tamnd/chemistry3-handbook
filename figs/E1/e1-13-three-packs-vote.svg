@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure e1-13-three-packs-vote from figs/E1/e1-13-three-packs-vote.py, function packs; fig:cla-three-packs -->
-<metadata id="m3-figure">{"name": "e1-13-three-packs-vote", "source": "figs/E1/e1-13-three-packs-vote.py", "function": "packs", "labels": ["fig:cla-three-packs"], "sha256": "0dd02d1a1bd348c63bf98cbafab79e85adc3c61d9979f412ffc60695cfc670b5", "kind": "drawing", "alt": "Three packs side by side, each with the word example. A tube says chemical-free, a bottle says 100 percent natural, a box says clinically tested. Under each pack are five empty stars."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-three-packs-vote", "source": "figs/E1/e1-13-three-packs-vote.py", "function": "packs", "labels": ["fig:cla-three-packs"], "sha256": "1d4c3848c3f220079279ba24167d6dae604d6dd001b13ff94e53faee83c37c7a", "kind": "drawing", "alt": "Three packs side by side, each with the word example. A tube says chemical-free, a bottle says 100 percent natural, a box says clinically tested. Under each pack are five empty stars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

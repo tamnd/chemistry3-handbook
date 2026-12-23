@@ -42,10 +42,10 @@ Vitamin C is in an orange, and vitamin C is made in factories. Are they two subs
 Two ways that lead to one molecule. No instrument can see from a single molecule which way it came.
 :::
 
-"Natural" also says nothing about harm. The strongest answer to this comes from the Food and Drug Administration of the United States. Its page on "organic" cosmetics has the question whether they are safer than others. The answer is: "No. An ingredient's source does not determine its safety" [@fdaorganic2022]. It goes on that many plants contain substances that may be toxic or cause an allergy. @fig:cla-natural-is-no-side has an example for each of the four corners.
+"Natural" also says nothing about harm. The strongest answer to this comes from the Food and Drug Administration of the United States. Its page on "organic" cosmetics has the question whether they are safer than others. The answer is: "No. An ingredient's source does not determine its safety" [@fdaorganic2022]. It goes on that many plants contain substances that can do harm or cause an allergy. @fig:cla-natural-is-no-side has an example for each of the four corners.
 
 ::: figure fig:cla-natural-is-no-side {fig=e1-13-natural-is-no-side width=1}
-Two questions, and so two axes. From left to right: where does it come from? From bottom to top: what can it do in the form in which it is sold or found? If "natural" meant "harmless", two of the corners would be empty.
+Two questions, and so two axes. From left to right: where does it come from? From bottom to top: what can it do in the form in which it is sold or found? Turpentine comes from trees, and it carries a hazard sign as a drain cleaner does [@clp2026]. If "natural" meant "harmless", the upper left corner would be empty.
 :::
 
 And a last trap is in the number. What is a hundred percent here?

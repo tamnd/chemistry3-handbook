@@ -12,7 +12,7 @@ Three packs that were invented for this book. The stars are empty, because they 
 
 Now turn a pack round. On the front were two or three large words. On the back is a grey field full of small print, and part of it is in a language that nobody speaks at home. Most people read the front and use the back as a place for the price sticker.
 
-This chapter reads the pack the other way round. Most of the back is there because a law asks for it, and most of the front is there because the maker chose it. Both can be true. But they answer different questions, and with a few simple rules the back tells you more than you may think: what is in the tube, how much of it at most, and what to be careful with.
+This chapter reads the pack the other way round. Most of the back is there because a law asks for it, and most of the front is there because the maker chose it. Both can be true. But they answer different questions. With a few simple rules the back tells you more than you may think: what is in the tube, how much of it at most, and what to be careful with.
 
 Three things get mixed up on a pack, and in many talks about it. The first is what a substance *can* do. The second is what this product *does*, in this amount and with this use. The third is what the pack would like you to *feel*. We keep them in three columns through the whole chapter.
 

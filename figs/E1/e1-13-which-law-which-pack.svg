@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e1-13-which-law-which-pack from figs/E1/e1-13-which-law-which-pack.py, function laws; fig:cla-which-law -->
-<metadata id="m3-figure">{"name": "e1-13-which-law-which-pack", "source": "figs/E1/e1-13-which-law-which-pack.py", "function": "laws", "labels": ["fig:cla-which-law"], "sha256": "4e83e4e6b4a81b21b93ec85b5494a576d1f364d861477c554994f6d5f0963663", "kind": "map", "alt": "A map with the question what kind of product is it on top, and four boxes under it: food, cosmetic, cleaner, medicine. Food: a full list, free under 2 percent, allergens stand out. Cosmetic: a full list, free under 1 percent, one name for all countries. Cleaner: ranges for some groups, hazard signs when hazardous. Medicine: active substance with its amount, and a leaflet."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-which-law-which-pack", "source": "figs/E1/e1-13-which-law-which-pack.py", "function": "laws", "labels": ["fig:cla-which-law"], "sha256": "739227752e3ed1a08f107111a0e6ff2e305f1da22688d6c010cfc3846bc85035", "kind": "map", "alt": "A map with the question what kind of product is it on top, and four boxes under it: food, cosmetic, cleaner, medicine. Food: a full list, free under 2 percent, allergens stand out. Cosmetic: a full list, free under 1 percent, one name for all countries. Cleaner: ranges for some groups, hazard signs when hazardous. Medicine: active substance with its amount, and a leaflet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,9 +44,9 @@ say:
 # the urea, and at most 100 - 3 * 20 = 40. Place 2 is at most (100 - 2 * 20) / 2 = 30.
 checks:
   - in: {place: 3, urea: 5}
-    out: {least: 5, most: 31.6667, grams: 15.8333, say: before}
+    out: {least: 5, most: 31.666666666666668, grams: 15.833333333333334, say: before}
   - in: {place: 1, urea: 5}
-    out: {least: 23.6667, most: 85, grams: 42.5, say: first}
+    out: {least: 23.666666666666668, most: 85, grams: 42.5, say: first}
   - in: {place: 1, urea: 20}
     out: {least: 20, most: 40, grams: 20, say: first}
   - in: {place: 2, urea: 20}

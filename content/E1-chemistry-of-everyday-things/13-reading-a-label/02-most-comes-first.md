@@ -50,7 +50,7 @@ From the left list you know that all the names after the seventh are at most 1 p
 
 ## Between two neighbours {#sec:cla-neighbours}
 
-Another clue is a number on the pack. A food must give the amount of an ingredient that stands in its name or in a picture on its front [@eufood2025]. That is why a soup says "carrots (12 %)". A cosmetic may give a number if the maker wants to.
+Another clue is a number on the pack. A food must give the amount of an ingredient that stands in its name or in a picture on its front [@eufood2025]. That is why a soup says "carrots (12 %)". A cosmetic may give a number if the maker chooses to.
 
 One number is worth many. If you know one step of a staircase, no step after it is higher, and each step before it, down to the line, is not lower. In @fig:cla-between-two-neighbours two of the twelve steps are known. Look what this does to the other ten.
 
@@ -72,13 +72,13 @@ Four things with their names at home and the one name on the pack. Somebody who 
 
 That a name stands in the common list says only what the thing is called. It does not say that somebody has approved it [@wikipediainci2026].
 
-One name hides more than it tells. *Parfum* is a single word for a mixture, and a scent can have dozens of parts. The maker may keep the mixture to himself. But some of the parts give an allergy to some people, and these must be named one by one. In the Union this holds above 0.001 percent in a product that stays on the skin, and above 0.01 percent in one that is rinsed off [@eucosmetics2026; @euscents2023].
+One name hides more than it tells. *Parfum* is a single word for a mixture, and a scent can have dozens of parts (@fig:cla-parfum-is-many). The maker may keep the mixture to himself. But some of the parts give an allergy to some people, and these must be named one by one. In the Union this holds above 0.001 percent in a product that stays on the skin, and above 0.01 percent in one that is rinsed off [@eucosmetics2026; @euscents2023].
 
 ::: figure fig:cla-parfum-is-many {fig=e1-13-parfum-is-many width=1}
 One word for many substances. The three with a ring have to be named, because some people have an allergy to them. The others stay behind the word.
 :::
 
-So the names linalool, limonene and citral at the end of a list are not extra chemicals (@fig:cla-parfum-is-many). They are a part of the scent that the law has pulled out of its hiding place. Most people do not need this line. For somebody with an allergy it is the most useful one on the pack.
+So the names linalool, limonene and citral at the end of a list are not extra chemicals. They are a part of the scent that the law has pulled out of its hiding place. Most people do not need this line. For somebody with an allergy it is the most useful one on the pack.
 
 ## Two lists, read aloud {#sec:cla-two-lists}
 
@@ -96,7 +96,7 @@ And a soup, in @fig:cla-list-of-a-soup. Here the names are easy, because the nam
 The list of an invented vegetable soup. The numbers belong to the vegetables on the front. The bold words are things that often cause an allergy.
 :::
 
-For fourteen kinds of food that often cause an allergy, the law wants a sign in the list, such as bold letters [@eufood2025]. Celery, milk and wheat are among them. So a person with an allergy does not have to know that flour is wheat.
+For fourteen kinds of food that often cause an allergy, the law asks for a sign in the list, such as bold letters [@eufood2025]. Celery, milk and wheat are among them. So a person with an allergy does not have to know that flour is wheat.
 
 ::: check chk:cla-most-first
 1. In a shampoo the preservative with the limit of 1 percent stands in the sixth place, and "silk protein" in the ninth. What do you know about the silk in a bottle of 250 g?

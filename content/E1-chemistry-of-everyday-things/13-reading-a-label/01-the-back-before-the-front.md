@@ -39,10 +39,10 @@ A tomato soup and a drain cleaner do not have the same form to fill in. @fig:cla
 Four kinds of pack and what is special on each, in the European Union [@eufood2025; @eucosmetics2026; @eudetergents2015; @clp2026]. Medicines have a chapter of their own, Chapter 12.
 :::
 
-- **Food** has a full list, and the things that often cause an allergy stand out in it.
-- **A cosmetic** has a full list too, with the same names in all countries of the Union.
-- **A cleaner** has no full list by mass. Its pack has ranges, such as "5 % or over but less than 15 %", for certain groups of substances [@eudetergents2015]. In exchange it has something that the other two do not have: hazard signs, when the mixture is hazardous.
-- **A medicine** has its active substance with the amount, and a leaflet. For all questions about your own medicine there are the leaflet, the pharmacist and the doctor, and not this book.
+- *Food* has a full list, and the things that often cause an allergy stand out in it.
+- *A cosmetic* has a full list too, with the same names in all countries of the Union.
+- *A cleaner* has no full list by mass. Its pack has ranges, such as "5 % or over but less than 15 %", for certain groups of substances [@eudetergents2015]. In exchange it has something that the other two do not have: hazard signs, when the mixture is hazardous.
+- *A medicine* has its active substance with the amount, and a leaflet. For all questions about your own medicine there are the leaflet, the pharmacist and the doctor, and not this book.
 
 Other countries have other forms. In the United States the list of a cosmetic also falls with the amount, and there too it is free at the end [@fdacosmeticlabels2025]. We have not read the law of Vietnam for this chapter, so we say nothing about it. If you live outside the Union, look for the same six questions on the pack, and see which of them your country answers.
 

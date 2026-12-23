@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure e1-13-natural-and-made from figs/E1/e1-13-natural-and-made.py, function ways; fig:cla-natural-and-made -->
-<metadata id="m3-figure">{"name": "e1-13-natural-and-made", "source": "figs/E1/e1-13-natural-and-made.py", "function": "ways", "labels": ["fig:cla-natural-and-made"], "sha256": "ef88d080a4cd4d342a9e9023404e481d3a34f954ee358f59d2a50703ccd2f54c", "kind": "structure", "alt": "Left an orange, right a factory. An arrow goes from each to the same skeletal formula of vitamin C in the middle, with the words vitamin C, C6H8O6."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-natural-and-made", "source": "figs/E1/e1-13-natural-and-made.py", "function": "ways", "labels": ["fig:cla-natural-and-made"], "sha256": "74be6391b19b5c149a8a1930f416249d353d8692eb54381ddc73849137776194", "kind": "structure", "alt": "Left an orange, right a factory. An arrow goes from each to the same skeletal formula of vitamin C in the middle, with the words vitamin C, C6H8O6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -165,34 +165,34 @@
 <use xlink:href="#glyph-0-13" x="356.107" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="159.508" y="135.2"/>
-<use xlink:href="#glyph-0-10" x="163.938" y="135.2"/>
-<use xlink:href="#glyph-0-6" x="166.354" y="135.2"/>
-<use xlink:href="#glyph-0-11" x="169.171" y="135.2"/>
-<use xlink:href="#glyph-0-5" x="173.244" y="135.2"/>
-<use xlink:href="#glyph-0-10" x="180.286" y="135.2"/>
-<use xlink:href="#glyph-0-15" x="182.702" y="135.2"/>
+<use xlink:href="#glyph-0-14" x="159.508" y="126.746"/>
+<use xlink:href="#glyph-0-10" x="163.938" y="126.746"/>
+<use xlink:href="#glyph-0-6" x="166.354" y="126.746"/>
+<use xlink:href="#glyph-0-11" x="169.171" y="126.746"/>
+<use xlink:href="#glyph-0-5" x="173.244" y="126.746"/>
+<use xlink:href="#glyph-0-10" x="180.286" y="126.746"/>
+<use xlink:href="#glyph-0-15" x="182.702" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="189.761" y="135.2"/>
-<use xlink:href="#glyph-0-17" x="195.52" y="135.2"/>
+<use xlink:href="#glyph-0-16" x="189.761" y="126.746"/>
+<use xlink:href="#glyph-0-17" x="195.52" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="199.709" y="135.2"/>
+<use xlink:href="#glyph-0-16" x="199.709" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="205.467" y="137.072"/>
+<use xlink:href="#glyph-1-0" x="205.467" y="128.618"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="208.726" y="135.2"/>
+<use xlink:href="#glyph-0-1" x="208.726" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="215.233" y="137.072"/>
+<use xlink:href="#glyph-1-1" x="215.233" y="128.618"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="218.491" y="135.2"/>
+<use xlink:href="#glyph-0-0" x="218.491" y="126.746"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="224.749" y="137.072"/>
+<use xlink:href="#glyph-1-0" x="224.749" y="128.618"/>
 </g>
 </svg>

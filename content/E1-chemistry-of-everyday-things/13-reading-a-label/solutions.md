@@ -19,5 +19,5 @@ title: Solutions
 ::: answer chk:cla-front-words
 1. "Washes 30 loads" and "contains 2 percent urea" can be tested: count the loads, measure the urea. For the loads you also need to know how much is in one load and how clean is clean. "With the power of the sea" and "loved by families" belong to the third column.
 2. In 100 parts, 90 are natural and 85 are water. So 5 natural parts are not water, and the rest without the water has 15 parts. The share is $5/15$, about 33 percent. Two thirds of what is not water are not natural.
-3. One good question is: "Do hands that were washed and then creamed lose less water in four hours than hands that were washed and got no cream, in 30 people?" You may have written another one. Look if it has the four parts: what, compared with what, in how many, after what time.
+3. One good question is: "In 30 people, do hands with this cream lose less water in four hours than hands without it?" You may have written another one. Look if it has the four parts: what, compared with what, in how many, after what time.
 :::
