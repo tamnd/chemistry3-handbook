@@ -3,7 +3,7 @@
 # figs/F3/f3-08-all-6435-ways.py.
 inputs:
   - key: size
-    label: {en: "A gap of this size or more, to either side", vi: "Khoảng cách từ mức này trở lên, về cả hai phía"}
+    label: {en: "A gap of this size or more, to either side", vi: "Chênh lệch từ mức này trở lên, về cả hai phía"}
     unit: "mg"
     min: 0
     max: 10.5
@@ -20,10 +20,10 @@ readout:
 say:
   often:
     en: "Labels without a meaning make such a gap often."
-    vi: "Những nhãn không có ý nghĩa gì cũng thường tạo ra khoảng cách như vậy."
+    vi: "Những nhãn không có ý nghĩa gì cũng thường tạo ra chênh lệch như vậy."
   seldom:
     en: "Labels without a meaning make such a gap in fewer than 5 of 100 deals."
-    vi: "Những nhãn không có ý nghĩa gì tạo ra khoảng cách như vậy trong chưa đến 5 trên 100 lần chia."
+    vi: "Những nhãn không có ý nghĩa gì tạo ra chênh lệch như vậy trong chưa đến 5 trên 100 lần chia."
   one:
     en: "Only one way is left: the list that Rayleigh wrote down."
     vi: "Chỉ còn một cách: chính bảng mà Rayleigh đã ghi lại."
