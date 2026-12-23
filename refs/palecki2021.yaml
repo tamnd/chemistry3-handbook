@@ -1,0 +1,13 @@
+key: palecki2021
+type: data
+authors: [Michael Palecki, Imke Durre, Scott Applequist, Anthony Arguez, Jay Lawrimore]
+title: "U.S. Hourly Climate Normals, 1991 to 2020"
+publisher: NOAA National Centers for Environmental Information
+year: 2021
+doi: 10.25921/e3zh-ag77
+url: https://doi.org/10.25921/e3zh-ag77
+accessed: 2026-12-23
+open: true
+note: For many stations in the United States the mean of the years 1991 to 2020 for each hour of the year. Public domain.
+uses: 
+  S14/10: The temperatures of 15 July in San Diego and Imperial, hour by hour, in data/S14/day-and-night.

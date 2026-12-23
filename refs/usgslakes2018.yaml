@@ -1,0 +1,13 @@
+key: usgslakes2018
+type: report
+authors: [U.S. Geological Survey]
+title: "Lakes and Reservoirs: Guidelines for Study Design and Sampling"
+publisher: U.S. Geological Survey
+number: "Techniques and Methods, book 9, chapter A10"
+year: 2018
+doi: 10.3133/tm9a10
+url: https://doi.org/10.3133/tm9a10
+open: true
+note: How a lake makes layers in summer and in winter. Water is densest at about 4 °C, and under the ice the slightly warmer water lies near the ground.
+uses: 
+  S14/10: The layers of a lake under its ice.
