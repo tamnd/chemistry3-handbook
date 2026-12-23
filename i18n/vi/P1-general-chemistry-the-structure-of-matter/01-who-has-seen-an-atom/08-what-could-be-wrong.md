@@ -83,7 +83,7 @@ Bên trái là 500 bước **mô phỏng**, vẽ tất cả từ một điểm, 
 
 **Cách thứ hai.** Trung bình của bình phương là $(7{,}84\ \text{µm})^2 = 61{,}5\ \text{µm}^2$. Với 291 K, công thức cho $N_\mathrm{A} = 6{,}5\times10^{23}$. Với 500 bước, trung bình của bình phương lệch chừng 4,5 phần trăm, vậy kết quả là $6{,}5 \pm 0{,}3$. Ở đây bán kính là núm yếu: thêm 3 phần trăm chỉ làm giảm 2,9 phần trăm. Núm mạnh là nhiệt độ, vì nước ấm thì loãng hơn. Ở 60 °C, nước chỉ còn sánh bằng một nửa so với ở 20 °C [@perrin1913, p. 150], nên một độ gây chênh lệch chừng 2 phần trăm. Kết quả của chính Perrin với các hạt này là $6{,}88\times10^{23}$ [@perrin1913, p. 175-176]. Ông có đo nhiệt độ của nước, nhưng sách không in. Nếu nước của ông ấm hơn con số ta lấy hai hay ba độ thì hai kết quả là một.
 
-## Độ bất định nào là trung thực? {#sec:ato-lab-perrin-honest}
+## Độ không đảm bảo nào là trung thực? {#sec:ato-lab-perrin-honest}
 
 Người chỉ tin vào độ phân tán sẽ viết $N_\mathrm{A} = (7{,}1 \pm 0{,}1)\times10^{23}$. Con số 1,6 phần trăm được tính đúng, vậy mà giá trị thật nằm ngoài hẳn. Nhìn thêm nhiều lần cũng không cứu được. Với một triệu hạt, bạn sẽ có $7{,}12 \pm 0{,}01$, và sai một cách tự tin hơn.
 

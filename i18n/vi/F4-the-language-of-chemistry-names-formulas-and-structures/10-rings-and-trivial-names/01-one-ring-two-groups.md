@@ -156,7 +156,7 @@ Vòng hay mạch? Nhóm được ở đuôi quyết định. Nếu không có nh
 
 Trước hết hãy tìm nhóm được ở đuôi. Nếu nó gắn vào vòng thì vòng là phần chính. Nếu nó gắn vào mạch thì mạch là phần chính và vòng là nhánh. Vòng benzene làm nhánh có tên là *phenyl*. Vậy $\ce{C6H5CH2CH2OH}$ là 2-phenylethan-1-ol, một trong những chất làm nên mùi hoa hồng [@wikipediaphenethyl2026]. Khi không có nhóm nào ở đuôi, vòng thắng mạch, dù mạch dài bao nhiêu [@wikipediaorganicnames2026]. Vì thế một vòng mang bảy carbon nối thành hàng là heptylbenzene.
 
-Bên cạnh *phenyl* còn có một từ thứ hai trông rất giống, mà lại nhiều hơn một carbon. @fig:rin-phenyl vẽ cả hai.
+Bên cạnh *phenyl* còn có một từ thứ hai trông rất giống, mà lại nhiều hơn phenyl một carbon. @fig:rin-phenyl vẽ cả hai.
 
 ::: figure fig:rin-phenyl {fig=f4-10-phenyl-or-benzyl width=1}
 Phenyl là vòng, ngoài ra không có gì. Benzyl có thêm một $\ce{CH2}$ giữa vòng và phần còn lại.
