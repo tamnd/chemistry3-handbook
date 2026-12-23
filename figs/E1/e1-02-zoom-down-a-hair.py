@@ -7,8 +7,8 @@ from _e1_02 import HAIR, STRUT
 
 from chb.figlib import FULL, figure
 
-THINGS = ((70e-6, "a hair", r"\qty{70}{\micro m}"), (6.5e-6, "one scale edge to the next", r"\qty{6.5}{\micro m}"), (0.5e-6, "thickness of a scale", r"\qty{0.5}{\micro m}"),
-          (9e-9, "one thread to the next", r"\qty{9}{nm}"), (0.21e-9, "sulfur bond", r"\qty{0.21}{nm}"))
+THINGS = ((70e-6, "a hair", "70 µm"), (6.5e-6, "one scale edge to the next", "6.5 µm"), (0.5e-6, "thickness of a scale", "0.5 µm"),
+          (9e-9, "one thread to the next", "9 nm"), (0.21e-9, "sulfur bond", "0.21 nm"))
 
 
 @figure("e1-02-zoom-down-a-hair", size=(FULL, 2.2), kind="drawing",
@@ -22,7 +22,7 @@ def zoom_down(c):
 
     y = 2.3
     c.arrow((at(1e-4) - 0.5, y), (at(1e-10) + 0.45, y), width=1.2)
-    for k, name in enumerate((r"\qty{0.1}{mm}", r"\qty{10}{\micro m}", r"\qty{1}{\micro m}", r"\qty{0.1}{\micro m}", r"\qty{10}{nm}", r"\qty{1}{nm}", r"\qty{0.1}{nm}")):
+    for k, name in enumerate(("0.1 mm", "10 µm", "1 µm", "0.1 µm", "10 nm", "1 nm", "0.1 nm")):
         x = at(10 ** (-4 - k))
         c.segment((x, y - 0.1), (x, y + 0.1), width=1.0)
         c.text((x, y - 0.42), name)

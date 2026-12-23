@@ -55,7 +55,7 @@ A piece of a protein chain with three of its amino acids. The grey band is the c
 Look at the three. One has nitrogen at its end, and in water it carries a plus. One ends in the same group as a soap, $\ce{COO-}$, with a minus. And one has a sulfur atom, with no charge. @fig:hai-side-groups collects them.
 
 ::: figure fig:hai-side-groups {fig=e1-02-which-side-groups width=1}
-Three kinds of side groups in keratin, with the share that a paper gives for them, in parts of a hundred amino acids [@gyenge2026]. The share of lysine is not in its table.
+Three kinds of side groups in keratin, with the share that a paper gives for them, in parts of a hundred amino acids [@gyenge2026]. The share of lysine is not in its table, and the number for glutamic acid counts glutamine too, which has no charge.
 :::
 
 The one with sulfur is called *cysteine*. About 16 of 100 amino acids in hair are of this kind [@gyenge2026], and two of them can join. Then two chains hang together by their sulfur, and that is the last look of @fig:hai-zoomed.

@@ -26,7 +26,7 @@ def under_electrons(c):
             c.segment((x - 0.1, y), (x + 0.1, y), color="ink", width=1.0)
         wide = (b - a) / BAR * 50
         c.text((x + 0.25, (y0 + y1) / 2 + 0.23), STRUT + name, pos="right", gap=0)
-        c.text((x + 0.25, (y0 + y1) / 2 - 0.23), rf"about \qty{{{wide:.0f}}}{{\micro m}}", pos="right", gap=0, color="mutedtext")
+        c.text((x + 0.25, (y0 + y1) / 2 - 0.23), f"about {wide:.0f} µm", pos="right", gap=0, color="mutedtext")
     y = top - high - 0.3
     c.segment((0.1, y), (0.1 + 50 * UM, y), color="ink", width=2.0)
-    c.text((0.3 + 50 * UM, y), r"\qty{50}{\micro m}", pos="right", gap=0)
+    c.text((0.3 + 50 * UM, y), "50 µm", pos="right", gap=0)

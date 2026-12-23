@@ -41,13 +41,13 @@ def five_looks(c):
     for s in (1, -1):
         c.path([(XS[4] + s * (0.56 + 0.07 * (-1) ** j), Y - 0.8 + 0.2 * j) for j in range(9)], color="ink", width=1.3)
     bridge(c, (XS[4] - 0.49, Y), (XS[4] + 0.49, Y), r=0.15, width=2.4)
-    for a, b in zip(XS, XS[1:], strict=False):
-        c.path([(a + 0.14, Y + 0.14), (a + 0.14, Y - 0.14), (a - 0.14, Y - 0.14), (a - 0.14, Y + 0.14)], closed=True, color="#BE123C", width=0.9)
-        c.segment((a + 0.14, Y + 0.14), (b - 0.42 * R, Y + 0.905 * R), color="#BE123C", width=0.6)
-        c.segment((a + 0.14, Y - 0.14), (b - 0.42 * R, Y - 0.905 * R), color="#BE123C", width=0.6)
+    for a, b, (u, v) in zip(XS, XS[1:], ((0.3, 0.46), (0.2, -0.4), (0, 0), (0.23, 0)), strict=False):
+        c.path([(a + u + i * 0.14, Y + v + j * 0.14) for i, j in ((1, 1), (1, -1), (-1, -1), (-1, 1))], closed=True, color="#BE123C", width=0.9)
+        for j in (1, -1):
+            c.segment((a + u + 0.14, Y + v + j * 0.14), (b - 0.42 * R, Y + j * 0.905 * R), color="#BE123C", width=0.6)
     for x in XS:
         c.circle((x, Y), R, color="ink", width=1.1)
-    words = (("a hair", r"\qty{70}{\micro m}"), ("its scales", r"\qty{4}{\micro m}"), ("dead cells", r"\qty{4}{\micro m}"), ("threads", r"\qty{9}{nm}"), ("sulfur bridge", r"\qty{0.21}{nm}"))
+    words = (("a hair", "70 µm"), ("its scales", "4 µm"), ("dead cells", "4 µm"), ("threads", "9 nm"), ("sulfur bridge", "0.21 nm"))
     for k, (x, (name, wide)) in enumerate(zip(XS, words, strict=True)):
         c.text((x, 4.75), STRUT + str(k + 1), color="mutedtext")
         c.text((x, 1.3), STRUT + name)
