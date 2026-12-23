@@ -65,9 +65,9 @@ Jessup burned benzoic acid in 1942. Steps 1 to 3 are done in his number: one gra
 - *For one mole.* $\qty{26.433}{kJ/g} \times \qty{122.12}{g/mol} = \qty{3228.0}{kJ/mol}$. The heat goes out, so $\Delta U = \qty{-3228.0}{kJ/mol}$ in the vessel.
 - *Step 4, the standard state.* The gases are pressed together, some carbon dioxide is dissolved, and there is a little water from the start. Jessup worked out what this does: it makes the heat larger by 2.4 kJ/mol. Take it off, and $\Delta U^\circ = \qty{-3225.6}{kJ/mol}$.
 - *Step 5, the open vessel.* $\ce{C7H6O2(s) + 7.5 O2(g) -> 7CO2(g) + 3H2O(l)}$ has $\Delta n_\mathrm{gas} = 7 - 7.5 = -0.5$. So the standard heat of burning in the open vessel is
-$$ -3225.6 - 0.5 \times 2.479 = \qty{-3226.8}{kJ/mol}. $$
+$$ -\qty{3225.6}{} - \qty{0.5}{} \times \qty{2.479}{} = \qty{-3226.8}{kJ/mol}. $$
 - *Into the table.* The carbon dioxide and the water are in the table already. With @eq:hea-formation the formation value of the acid is
-$$ 7 \times (-393.51) + 3 \times (-285.83) + 3226.8 = \qty{-385.3}{kJ/mol}. $$
+$$ 7 \times (\qty{-393.51}{}) + 3 \times (\qty{-285.83}{}) + \qty{3226.8}{} = \qty{-385.3}{kJ/mol}. $$
 
 Somebody who forgets step 4 finds −382.9, which is 2.4 kJ/mol off. That is why you can meet two values for this acid in books.
 :::

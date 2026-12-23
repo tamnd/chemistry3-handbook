@@ -1,0 +1,52 @@
+# S15, chapter 4. The share of carbon in one molecule of eight compounds, from page 9 of Cannizzaro's course (data/S15/cannizzaro-1858). The first
+# slider shows more rows, and the second one sets the distance of the lines: a number that somebody proposes for one atom. The still picture is
+# figs/S15/s15-04-read-the-column.py.
+inputs:
+  - key: rows
+    label: {en: "Compounds on the page", vi: "Số hợp chất trên trang"}
+    min: 1
+    max: 8
+    step: 1
+    start: 3
+  - key: piece
+    label: {en: "Number for one atom of carbon", vi: "Số cho một nguyên tử carbon"}
+    min: 6
+    max: 24
+    step: 1
+    start: 12
+readout:
+  - key: smallest
+    label: {en: "Smallest share", vi: "Phần nhỏ nhất"}
+    digits: 0
+  - key: broken
+    label: {en: "Bars that miss a line", vi: "Số thanh không chạm vạch"}
+    digits: 0
+say:
+  more:
+    en: "Each bar ends on a line. Show more compounds: does it stay so?"
+    vi: "Thanh nào cũng kết thúc ở một vạch. Hãy hiện thêm hợp chất: có còn đúng không?"
+  good:
+    en: "All eight bars end on a line, and each line has a bar."
+    vi: "Cả tám thanh đều kết thúc ở một vạch, và vạch nào cũng có thanh chạm tới."
+  pairs:
+    en: "All bars end on a line, but only on each second one. The pieces come in pairs."
+    vi: "Thanh nào cũng chạm vạch, nhưng cứ cách một vạch mới có. Các mẩu luôn đi thành đôi."
+  broken:
+    en: "At least one bar ends between two lines. This number does not fit."
+    vi: "Có ít nhất một thanh kết thúc giữa hai vạch. Con số này không hợp."
+# By hand: the shares are 12, 12, 24, 36, 24, 48, 24, 48. With 13 none of them is a whole multiple. With 24 the two 12 and the 36 miss.
+checks:
+  - in: {rows: 3, piece: 12}
+    out: {smallest: 12, broken: 0, say: more}
+  - in: {rows: 8, piece: 12}
+    out: {smallest: 12, broken: 0, say: good}
+  - in: {rows: 8, piece: 13}
+    out: {smallest: 12, broken: 8, say: broken}
+  - in: {rows: 8, piece: 24}
+    out: {smallest: 12, broken: 3, say: broken}
+  - in: {rows: 8, piece: 6}
+    out: {smallest: 12, broken: 0, say: pairs}
+  - in: {rows: 1, piece: 8}
+    out: {smallest: 12, broken: 1, say: broken}
+  - in: {rows: 3, piece: 24}
+    out: {smallest: 12, broken: 2, say: broken}

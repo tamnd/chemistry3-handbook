@@ -9,4 +9,13 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | File | Chapter | Made by | What is in it |
 | --- | --- | --- | --- |
 | `01-ten-labels.txt` | 1 | invented | ten formulas as typed on labels, one on each line; the 4th has a zero for the letter O and the 8th has a bracket that is never closed |
+| `03-ten-lines.csv` | 3 | invented | ten readings of a cup that cools; line 6 of the file has 49.4 for 44.9, line 8 has a decimal comma, and line 11 has the time 7 for the second time |
+| `03-gap.csv` | 3 | invented | five solutions, and the third has an empty field; the mean of the other four is 0.50 |
+| `03-comma.csv` | 3 | invented | three readings with a decimal comma and with ; between the fields |
+| `03-blanks.txt` | 3 | invented | three rows with blanks between the fields; in line 4 one field is empty, and nobody can see from the blanks which one |
+| `03-slipped.csv` | 3 | invented | nine temperatures that stand one line too low beside their times; the heater went on at 3.0 min |
+| `03-sample-first.csv` | 3 | computed | 0.62 exp(-((x-520)/45)^2) + 0.31 exp(-((x-610)/30)^2) + 0.04 at x = 420 to 700 nm in steps of 20 nm, with three decimals |
+| `03-sample-second.csv` | 3 | computed | each number of `03-sample-first.csv` times 0.5 and plus 0.020, with three decimals |
+| `05-cup.csv` | 5 | computed | a cup in a room of 21 °C: 21 + u/(1 - u/60) + 3 exp(-t/1.5) with u = 16.1 exp(-0.014 t), t in minutes, with one decimal; nobody measured it |
+| `05-run-26.csv` | 5 | computed | a copy of the 16 readings of run 26 in `data/P2/daniels-johnston-1921`; the last line of that file has the word `inf` and is left out, no number is changed |
 | `11-fifty-lines.txt` | 11 | invented | fifty molecules as SMILES, each with its name and the formula that it should have; one line has a digit without a partner, and one line has an atom too few |

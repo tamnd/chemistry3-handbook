@@ -24,7 +24,7 @@ chbFigure("p3-table-loop", (function () {
       function n(x) { var s = Math.abs(x).toFixed(1); return (x < 0 ? "\u2212" : "") + (vi ? s.replace(".", ",") : s); }
       function r(h) { return 34 + 190 * (-36 - h) / 20; }
       out += level(10, 250, y(0)) + level(130, 250, a) + level(10, 250, y(WATER));
-      out += word(10, y(0) - 9, vi ? "các nguyên tố: ½ N₂ + 3/2 H₂" : "the elements: ½ N₂ + 3/2 H₂") + word(250, a + 16, "NH₃(g)", null, "end");
+      out += word(10, y(0) - 9, vi ? "các đơn chất: ½ N₂ + 3/2 H₂" : "the elements: ½ N₂ + 3/2 H₂") + word(250, a + 16, "NH₃(g)", null, "end");
       out += word(130, y(WATER) + 18, "½ N₂ + 3/2 H₂O(l)", null, "middle");
       out += arrow(36, y(0), y(WATER), "#475569") + word(44, 150, n(WATER), "#475569");
       out += arrow(150, a, y(WATER), HEAT) + word(158, 166, n(-v.heat), HEAT) + word(158, 183, vi ? "đo được" : "measured", HEAT);

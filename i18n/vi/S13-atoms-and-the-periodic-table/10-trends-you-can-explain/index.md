@@ -10,7 +10,7 @@ reviewed_by: ""
 Hai nguyên tử, vẽ theo cùng một tỉ lệ nhưng không ghi tên. Một cái là natri và một cái là chlorine.
 :::
 
-Đây là một cuộc cá. Hai vòng tròn xám trong @fig:tre-the-bet là một nguyên tử natri (sodium) và một nguyên tử chlorine (clo). Nguyên tử natri có 11 electron. Nguyên tử chlorine có 17. Ở cả hai, các electron nằm trong ba lớp.
+Đây là một cuộc đánh cược. Hai vòng tròn xám trong @fig:tre-the-bet là một nguyên tử natri (sodium) và một nguyên tử chlorine (clo). Nguyên tử natri có 11 electron. Nguyên tử chlorine có 17. Ở cả hai, các electron nằm trong ba lớp.
 
 Vòng nào là natri, A hay B? Hãy chọn một, và viết ra vì sao.
 

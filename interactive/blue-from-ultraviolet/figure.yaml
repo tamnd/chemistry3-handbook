@@ -2,7 +2,7 @@
 # Model curves, the same as in figs/E1/e1-08-yellow-plus-blue.py, which shows the start and a cloth without a brightener.
 inputs:
   - key: dye
-    label: {en: "Brightener on the cloth, %", vi: "Chất làm trắng quang học trên vải, %"}
+    label: {en: "Brightener on the cloth, %", vi: "Chất tăng trắng trên vải, %"}
     min: 0
     max: 100
     step: 5
@@ -15,24 +15,24 @@ inputs:
     start: 100
 readout:
   - key: blue
-    label: {en: "Blue light that comes back (440 nm), %", vi: "Ánh sáng xanh lam phản hồi (440 nm), %"}
+    label: {en: "Blue light that comes back (440 nm), %", vi: "Ánh sáng xanh lam trở lại (440 nm), %"}
     digits: 0
   - key: yellow
-    label: {en: "Yellow light that comes back (580 nm), %", vi: "Ánh sáng vàng phản hồi (580 nm), %"}
+    label: {en: "Yellow light that comes back (580 nm), %", vi: "Ánh sáng vàng trở lại (580 nm), %"}
     digits: 0
 say:
   bare:
     en: "No brightener. The cloth gives back less blue than yellow, so it looks yellow in every light."
-    vi: "Không có chất làm trắng. Vải phản hồi ít xanh lam hơn vàng, nên dưới mọi ánh sáng nó trông hơi vàng."
+    vi: "Không có chất tăng trắng. Mảnh vải gửi trở lại ít ánh sáng xanh lam hơn ánh sáng vàng, nên dưới ánh sáng nào trông cũng vàng."
   lamp:
     en: "The brightener is there, but this lamp has no ultraviolet light. The dye has nothing to turn into blue."
-    vi: "Có chất làm trắng, nhưng đèn này không có tia tử ngoại. Chất này không có gì để biến thành ánh sáng xanh lam."
+    vi: "Chất tăng trắng có đó, nhưng đèn này không có tia tử ngoại. Chẳng có gì để biến thành ánh sáng xanh lam."
   some:
     en: "Some blue is added. The cloth looks less yellow, and the dirt in it is the same as before."
-    vi: "Có thêm một ít ánh sáng xanh lam. Vải trông bớt vàng, còn chất bẩn trong vải vẫn như cũ."
+    vi: "Có thêm một ít ánh sáng xanh lam. Mảnh vải trông bớt vàng, còn chất bẩn trong đó vẫn như cũ."
   over:
     en: "More blue comes back than arrived. The rest of it was ultraviolet light before."
-    vi: "Ánh sáng xanh lam phản hồi nhiều hơn lượng chiếu tới. Phần dư trước đó là tia tử ngoại."
+    vi: "Ánh sáng xanh lam trở lại nhiều hơn lượng chiếu tới. Phần dư ra trước đó là tia tử ngoại."
 # By hand at 440 nm: 91 - 24 * exp(-(40/62)^2) = 91 - 24 * 0.6595 = 75.17; with all of the brightener and daylight 34 more, 109.17. Half and half gives a quarter, 8.5, so 83.67.
 # At 580 nm: 91 - 24 * exp(-(180/62)^2) = 90.995, and the blue band adds nothing there.
 checks:

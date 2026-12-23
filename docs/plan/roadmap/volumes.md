@@ -9,19 +9,19 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,107 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
-| undergraduate | 48 | 23,934 |
+| undergraduate | 48 | 24,272 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 103,326 |
+| total | 248 | 103,664 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 7,072 |
 | [F Foundations and methods](F-foundations.md) | 16 | 7,092 |
-| [P Physical chemistry](P-physical.md) | 26 | 12,227 |
+| [P Physical chemistry](P-physical.md) | 26 | 12,254 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,854 |
-| [I Inorganic chemistry](I-inorganic.md) | 15 | 6,170 |
+| [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,360 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,100 |
@@ -101,17 +101,17 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 760 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 5,750 pages)
+### Year 2 (11 volumes, 6,088 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [F5](F-foundations.md#f5-programming-and-data-for-chemists) | Programming and Data for Chemists | F1, F3 | C1 |  | 380 |
 | [F6](F-foundations.md#f6-history-of-chemistry-to-1945) | History of Chemistry to 1945 | S20, S21 |  | F7 | 400 |
 | [P3](P-physical.md#p3-chemical-thermodynamics) | Chemical Thermodynamics | P2, F1 | N2 | T1 | 772 |
-| [P4](P-physical.md#p4-chemical-kinetics) | Chemical Kinetics | P2, F1 | N4 |  | 724 |
+| [P4](P-physical.md#p4-chemical-kinetics) | Chemical Kinetics | P2, F1 | N4 |  | 751 |
 | [A1](A-analytical.md#a1-quantitative-analysis) | Quantitative Analysis | P2, F2, F3 |  |  | 734 |
 | [A2](A-analytical.md#a2-structure-determination-by-spectroscopy) | Structure Determination by Spectroscopy | O1 |  |  | 440 |
-| [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 440 |
+| [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 751 |
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |
 | [B1](B-biochemistry.md#b1-biochemistry) | Biochemistry | O1, P2 |  |  | 500 |
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 440 |
