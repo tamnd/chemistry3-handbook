@@ -17,8 +17,9 @@ The lab takes about 45 minutes, by yourself or with a second person. If you are 
 ::: safety
 
 - **Scissors:** sit down while you cut, and keep the points away from you and from others. You can also tear the paper along the ruler, and then you need no scissors.
+- **A small child beside you:** the scissors are for you and not for the child. The cards and the snippets do not go into anybody's mouth.
 - **Throw away:** the snippets go into the waste paper.
-- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, get medical help.
+- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, or if somebody chokes, call the emergency number at once. Write it here before you start: ______
 - Everything here is paper. No chemical is needed, and nothing in this lab is a reason to get one.
 
 :::

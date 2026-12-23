@@ -15,7 +15,7 @@ SIX = [p for a in HALF for p in (a, tuple(-u for u in a))]
 
 @figure("i2-01-luteo-in-space", size=(FULL, 2.75), aspect="auto", kind="molecule-3d",
         alt="A cobalt with six nitrogen atoms round it in space: above, below, and four in a ring. Beside it a table of the distances: 195.5 pm "
-            "for the two above and below, 195.9 pm and 198.3 pm for the two pairs of the ring. The next atom is a chlorine at 431 pm.")
+            "for the two above and below, 195.9 pm and 198.3 pm for the two pairs of the ring. The next atom that is not hydrogen is a chlorine at 431 pm.")
 def luteo_in_space(c):
     page(c, FULL, 2.75)
     ways = [math.hypot(*p) for p in HALF]
@@ -31,7 +31,7 @@ def luteo_in_space(c):
         side = "right" if dx else "center"
         c.text((x + dx, y if dx else y - 0.72), words, pos=side, gap=0, color="#1D4ED8")
     t = tb.Table(c, [["above and below", "195.5"], ["one pair of the ring", "195.9"], ["other pair of the ring", "198.3"],
-                     ["next atom, a chlorine", "431"]], head=["neighbours of Co", "pm"], height=0.8, widths=[4.3, 1.4], at=(7.4, 5.55),
+                     ["next, a chlorine", "431"]], head=["neighbours of Co", "pm"], height=0.8, widths=[4.3, 1.4], at=(7.4, 5.55),
                  align=["left", "right"])
     t.tint(row=3, color="#15803D", k=0.84)
-    c.text((7.5, 0.95), "six, and then a long way nothing", pos="right", gap=0, color="muted")
+    c.text((7.5, 0.95), "hydrogen atoms are left out", pos="right", gap=0, color="muted")

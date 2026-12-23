@@ -42,4 +42,4 @@ def formula_misleads(c):
     for p in ((11.55, 4.6), (12.75, 4.6), (12.0, 1.75)):
         caesium(c, p)
     c.text((8.6, 0.65), "four, at 226.8 pm", gap=0)
-    c.text((12.0, 0.65), "the fifth, alone", gap=0)
+    c.text((12.0, 0.65), "the fifth, by itself", gap=0)

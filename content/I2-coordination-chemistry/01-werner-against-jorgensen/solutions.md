@@ -53,7 +53,7 @@ Count what stands outside and add one for the bracket. If nothing stands outside
 - $\ce{K[PtCl3(NH3)]}$: one $\ce{K+}$ and a bracket with 1−. Two ions, no free chloride.
 - $\ce{[Co(NO2)3(NH3)3]}$: nothing outside. No ions and no charge.
 
-The second one shows why you need both witnesses. Silver finds nothing, and the needle finds three ions.
+The second one shows why you need both witnesses. There is no free chloride for silver, and the needle finds three ions.
 :::
 
 ::: answer exr:wer-silver-per-gram
@@ -150,7 +150,7 @@ Only (c) decides.
 ::: solution exr:wer-which-experiment
 - (a) Both say six ammonia. It helps to show that the salt is pure.
 - (b) Both say two. It tests whether silver counts as we think.
-- (c) The chain says two loose, so three ions and about 260. The bracket says none and about 0. *This one.*
+- (c) The chain says one loose or two, so two or three ions and about 100 or 260. The bracket says none and about 0. *This one.*
 - (d) Both say two loose and three ions. But it makes a good partner for (c), because it has the same metal and only two ammonia more.
 - (e) Both foretell two ions at the start, and after one day the needle counts something else. It can tell how the salt changes, which is another question.
 
@@ -225,12 +225,12 @@ A chlorine atom is loose only behind an ammonia or a water. You have four such p
 :::
 
 ::: answer exr:wer-jorgensen-answers
-Bracket $\ce{[CrCl2(NH3)3(H2O)]Cl}$, one free chloride. Werner can say that water had pushed the other two out before silver came. The needle, read at once, would test it.
+Bracket $\ce{[CoCl2(NH3)3(H2O)]Cl}$, one free chloride. Werner can say that water had pushed the other two out before silver came. The needle, read at once, would test it.
 :::
 
 ::: solution exr:wer-jorgensen-answers
-1. Three arms from chromium. Put one of the four pieces into each arm, and the fourth behind one of them, for example 2, 1 and 1. A chlorine atom sits at each end. All three are loose.
-2. Six places: three ammonia, one water, two chlorine atoms. $\ce{[CrCl2(NH3)3(H2O)]Cl}$. Silver should find one of three, and it found 2.89. That is a heavy blow.
+1. Three arms from cobalt. Put one of the four pieces into each arm, and the fourth behind one of them. Jørgensen himself put the water into one arm, one ammonia into the second and two into the third [@jorgensen1894, p. 155]. A chlorine atom sits at each end. All three are loose.
+2. Six places: three ammonia, one water, two chlorine atoms. $\ce{[CoCl2(NH3)3(H2O)]Cl}$. Silver should find one of three, and it found 2.90. That is a heavy blow.
 3. Water may have gone in and pushed the two chlorides out while the salt dissolved, as with the green bromide. Then silver counts what is free *afterwards*. Silver ions may even help to pull chloride out.
 4. Dissolve and read the needle at once, then again and again. If it starts near the value of two ions and climbs, Werner can keep his bracket. If it stands at the value of four ions from the first moment, he is in trouble. Our sources do not have this measurement.
 5. He could say that a small current does not prove that nothing is loose. Perhaps the ions come only slowly. Or he could say that this salt is an exception. Then Werner would ask: "Why do the salts with one ammonia more and with one less behave as my bracket says? And if they come slowly, why does your needle not climb?" In the paper the value goes from 6.71 in 250 litres to 7.43 in 500, and other salts with a complete bracket start low too.

@@ -12,8 +12,8 @@ HUE = "#1D4ED8"
 
 @figure("i2-01-valley-of-platinum", size=(FULL, 3.1), aspect="auto", kind="graph",
         alt="Two graphs of the molar conductivity against the number of ammonia, which falls from left to right. Left, platinum with four hands: "
-            "six ammonia 522.9, four 228.9, two 3.52, one 108.5, none 256.8; for five and three open rings on the lower axis, no value. "
-            "Right, platinum with two hands: four ammonia 260.8, two 1.17, one 106.8, none 267.6; for three an open ring. Both "
+            "six ammonia 522.9, four 228.9, two 3.52, one 108.5, none 256.8; for five and three a grey column, no value. "
+            "Right, platinum with two hands: four ammonia 260.8, two 1.17, one 106.8, none 267.6; for three a grey column. Both "
             "have the form of a valley with the bottom at two ammonia.")
 def valley_of_platinum(c):
     page(c, FULL, 3.1)
@@ -25,6 +25,9 @@ def valley_of_platinum(c):
     for data, top, x0, x1, title, open_ones in ((left, 6, 1.0, 7.7, "platinum with four hands", (5, 3)),
                                                 (right, 4, 8.9, 13.1, "platinum with two hands", (3,))):
         g = ph.Frame(c, (0, top), (0, 600), box=(x0, 1.2, x1, 6.9))
+        for n in open_ones:
+            (a, b), (d, e) = g(top - n - 0.3, 3), g(top - n + 0.3, 597)
+            c.polygon([(a, b), (d, b), (d, e), (a, e)], fill="#E2E8F0", color="#E2E8F0", width=0.1)
         g.axes("", "", "", "", xticks=range(top + 1), xticklabels=[str(top - k) for k in range(top + 1)], yticks=range(0, 601, 100), over=0.12)
         shown = sorted(data, reverse=True)
         assert min(data, key=data.get) == 2
@@ -37,8 +40,9 @@ def valley_of_platinum(c):
             p = g(top - n, data[n])
             c.text((p[0] + dx, p[1] + dy), words, pos=side, gap=0, color=HUE)
         for n in open_ones:
-            c.circle(g(top - n, 0), 0.12, fill="white", color="#475569", width=1.2)
-            c.text((g(top - n, 0)[0], 1.62), "no value", gap=0, color="muted")
+            high = 205 if n == 5 else 405                       # beside the dashed line, not on it
+            c.text(g(top - n, high + 35), "no", gap=0, color="muted")
+            c.text(g(top - n, high - 35), "value", gap=0, color="muted")
         c.text(((x0 + x1) / 2, 7.5), title, gap=0)
         c.text(((x0 + x1) / 2, 0.35), "number of ammonia", gap=0)
     c.text((0.1, 7.5), r"$\mu$", pos="right", gap=0)

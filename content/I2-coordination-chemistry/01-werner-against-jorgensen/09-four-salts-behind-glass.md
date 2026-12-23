@@ -10,9 +10,9 @@ title: Four Salts behind Glass
 
 **The idea.** A colour is the first thing that one sees, and it is a poor witness. It says that the four are different. It does not say in what. The parts on the cards say more: the same metal, always three chlorine, and four to six molecules of ammonia or water. Yet nothing in the glass tells which chlorine is held. For that somebody had to ask with silver and with a needle, and this has been done, so nobody has to open a tube.
 
-::: safety {ghs=GHS07,GHS08}
+::: safety {ghs=GHS05,GHS07,GHS08,GHS09}
 
-- **Cobalt.** Soluble cobalt compounds can cause an allergy of the skin, with rashes, and dust in the air can cause trouble with breathing like asthma (from the record of cobalt(II) chloride [@pubchem2026]). The National Toxicology Program of the United States lists cobalt compounds that release cobalt ions in the body as "reasonably anticipated to be human carcinogens" [@ntpcobalt2021].
+- **Cobalt.** Soluble cobalt compounds are toxic. The record of cobalt(II) chloride says: harmful if swallowed (H302), serious damage to the eyes (H318), allergy of the skin (H317), allergy or asthma and trouble with breathing from dust (H334), may cause cancer (H350), may damage fertility or the unborn child (H360) [@pubchem2026]. The National Toxicology Program of the United States lists cobalt compounds that release cobalt ions in the body as "reasonably anticipated to be human carcinogens" [@ntpcobalt2021].
 - **The yellow salt** irritates skin, eyes and airways, as the encyclopedia gives it [@wikipediahexaammine2026]. For the rose, the purple and the green one we found no label that we could open. No label is no sign of a harmless salt. Treat all four like other cobalt compounds.
 - **The glass stays closed.** On this page the salts are only looked at, through glass. Only trained people with the written rules of their own laboratory open, weigh or dissolve such a salt.
 - **Broken glass or spilled salt:** everybody steps back and calls the trained person. Nobody touches it or sweeps it up dry.

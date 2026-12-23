@@ -33,11 +33,11 @@ readout:
     digits: 0
 say:
   none:
-    en: "The cobalt is alone in the sphere. Make the sphere larger."
+    en: "Only the cobalt is in the sphere. Make the sphere larger."
     vi: "Trong quả cầu chỉ có cobalt. Hãy tăng bán kính quả cầu."
   six:
-    en: "Six nitrogen atoms. They came in almost together, and now for a long way nothing comes in. Go on until the count changes."
-    vi: "Sáu nguyên tử nitrogen. Chúng vào gần như cùng lúc, rồi suốt một quãng dài không có gì vào thêm. Hãy tăng tiếp cho đến khi số đếm thay đổi."
+    en: "Six nitrogen atoms. They came in almost together. Their hydrogen atoms are not drawn. Now go on for a long way, until the count changes."
+    vi: "Sáu nguyên tử nitrogen. Chúng vào gần như cùng lúc. Các nguyên tử hydrogen của chúng không được vẽ. Hãy tăng tiếp một quãng dài cho đến khi số đếm thay đổi."
   outer:
     en: "Now chlorine comes in, more than twice as far away as the nitrogen. This is the chloride that stands outside the bracket."
     vi: "Bây giờ chlorine mới vào, xa hơn gấp đôi so với nitrogen. Đây là các ion chloride nằm ngoài dấu ngoặc vuông."

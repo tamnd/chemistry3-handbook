@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-01-three-that-decide from figs/I2/i2-01-three-that-decide.py, function three_that_decide; fig:wer-decide -->
-<metadata id="m3-figure">{"name": "i2-01-three-that-decide", "source": "figs/I2/i2-01-three-that-decide.py", "function": "three_that_decide", "labels": ["fig:wer-decide"], "sha256": "5000c6fbe4b90fc1d8e2c125b87690b61cc1220f90090727725bb403049b8fcb", "kind": "graph", "alt": "An axis of the molar conductivity with twelve letters: I 1.17, F 3.52 and C 7.43 at the far left, L 22.4, H 99.3, D 106.8, J 190.6, G 228.9, B 236.8, K 260.8, E 412.9 and A 522.9. Below the letters three marks of known salts with two, three and four ions."}</metadata>
+<metadata id="m3-figure">{"name": "i2-01-three-that-decide", "source": "figs/I2/i2-01-three-that-decide.py", "function": "three_that_decide", "labels": ["fig:wer-decide"], "sha256": "15a491606b468222a1dce309c7de626eebecaddd8323de15fc8bb794a705de67", "kind": "graph", "alt": "An axis of the molar conductivity with twelve letters: I 1.17, F 3.52 and C 7.43 at the far left, L 22.4, H 99.3, D 106.8, J 190.6, G 228.9, B 236.8, K 260.8, E 412.9 and A 522.9. Below the letters three marks of known salts with two, three and four ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -120,7 +120,7 @@
 <path fill="none" stroke-width="0.857" stroke="#1f2328" stroke-miterlimit="10" d="M 3.81 0 L 1.42 0.88 L 2.23 0 L 1.42 -0.87 Z M 3.81 0 " transform="matrix(0.998, 0, 0, -0.998, 359.575, 114.123)"/>
 </g>
 <path fill="#15803d" stroke-width="0.399" stroke="#15803d" stroke-miterlimit="10" d="M 85.44 -110.49 L 81.84 -102.48 L 89.04 -102.48 Z M 85.44 -110.49 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
-<path fill="#15803d" stroke-width="0.399" stroke="#15803d" stroke-miterlimit="10" d="M 183.77 -110.49 L 180.17 -102.48 L 187.37 -102.48 Z M 183.77 -110.49 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
+<path fill="#15803d" stroke-width="0.399" stroke="#15803d" stroke-miterlimit="10" d="M 177.71 -110.49 L 174.11 -102.48 L 181.3 -102.48 Z M 177.71 -110.49 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
 <path fill="#15803d" stroke-width="0.399" stroke="#15803d" stroke-miterlimit="10" d="M 280.72 -110.49 L 277.12 -102.48 L 284.32 -102.48 Z M 280.72 -110.49 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
 <path fill="none" stroke-width="0.797" stroke="#94a3b8" stroke-miterlimit="10" d="M 339.14 -111.83 L 339.14 -70.38 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
 <path fill="#1d4ed8" stroke-width="0.399" stroke="#1d4ed8" stroke-miterlimit="10" d="M 341.07 -70.38 C 341.07 -69.35 340.21 -68.52 339.14 -68.52 C 338.08 -68.52 337.21 -69.35 337.21 -70.38 C 337.21 -71.42 338.08 -72.26 339.14 -72.26 C 340.21 -72.26 341.07 -71.42 341.07 -70.38 Z M 341.07 -70.38 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.561)"/>
@@ -221,13 +221,13 @@
 <use xlink:href="#glyph-2-14" x="108.898" y="106.311"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-2-12" x="188.823" y="106.311"/>
+<use xlink:href="#glyph-2-12" x="182.743" y="106.311"/>
 </g>
 <g fill="#15803d">
-<use xlink:href="#glyph-2-1" x="195.219" y="106.311"/>
-<use xlink:href="#glyph-2-7" x="197.643" y="106.311"/>
-<use xlink:href="#glyph-2-2" x="202.151" y="106.311"/>
-<use xlink:href="#glyph-2-14" x="207" y="106.311"/>
+<use xlink:href="#glyph-2-1" x="189.139" y="106.311"/>
+<use xlink:href="#glyph-2-7" x="191.563" y="106.311"/>
+<use xlink:href="#glyph-2-2" x="196.071" y="106.311"/>
+<use xlink:href="#glyph-2-14" x="200.92" y="106.311"/>
 </g>
 <g fill="#15803d">
 <use xlink:href="#glyph-2-15" x="285.539" y="106.311"/>

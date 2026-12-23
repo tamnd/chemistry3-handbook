@@ -36,7 +36,7 @@ Werner had the number of ions, and he had weights. He had no picture. Today a be
 The cobalt atom of the yellow salt with its six nitrogen atoms, from the crystal (the hydrogen atoms are left out). On the screen you can turn it, and let a sphere grow round the cobalt until something new comes in. Distances in picometres. Crystallography Open Database, record 2106540, of 1978 [@cod2106540]. The record gives no temperature.
 :::
 
-Six, and all six at nearly the same distance: between 195.5 and 198.3 pm, for all the cobalt atoms in this crystal. In the drawing of the chain only three of the six touch the metal, and the other three stand further out. In the crystal nobody stands further out. The next atom is a chlorine, 431 pm away, more than twice as far.
+Six, and all six at nearly the same distance: between 195.5 and 198.3 pm, for all the cobalt atoms in this crystal. In the drawing of the chain only three of the six touch the metal, and the other three stand further out. In the crystal nobody stands further out. If you leave out the hydrogen of the ammonia itself, the next atom for the cobalt of the figure is a chlorine, 431 pm away, more than twice as far. (Another cobalt of the same crystal has its nearest chlorine at 409 pm.)
 
 This is a sentence that Jørgensen could not have argued with. It came 64 years after his death.
 

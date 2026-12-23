@@ -134,7 +134,7 @@ Two salts have the same parts: one cobalt with three hands, five ammonia, one br
 :::
 
 ::: exercise exr:wer-jorgensen-answers {level=3 kind=context views=true}
-Now you are Jørgensen. In 1894 he had a chromium salt with three ammonia, one water and three chlorine atoms. Silver nitrate took 2.89 of the three chlorine atoms at once.
+Now you are Jørgensen. In 1894 he had a cobalt salt with three ammonia, one water and three chlorine atoms. In a fresh, cold solution silver nitrate took 2.90 of the three chlorine atoms.
 
 1. *See.* Draw his chain for it. All three chlorine atoms must be loose.
 2. *Write.* What is the bracket, with six places? How many chlorides should silver find by it?

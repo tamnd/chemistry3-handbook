@@ -25,7 +25,7 @@ def three_that_decide(c):
     data = twelve()
     want = {"A": 522.9, "B": 236.8, "C": 7.43, "D": 106.8, "E": 412.9, "F": 3.52, "G": 228.9, "H": 99.3, "I": 1.17, "J": 190.6, "K": 260.8, "L": 22.4}
     assert all(abs(data[k] - v) < 0.06 for k, v in want.items()), data
-    for n, v in ((2, 106.0), (3, 267.6), (4, 426.9)):
+    for n, v in ((2, 106.0), (3, 257.6), (4, 426.9)):
         c.polygon([(at(v), 1.2), (at(v) - 0.13, 1.5), (at(v) + 0.13, 1.5)], fill="#15803D", color="#15803D", width=0.4)
         c.text((at(v) + 0.2, 1.55), f"{n} ions", pos="right", gap=0, color="#15803D")
     height = {"I": 4.6, "F": 3.8, "C": 3.0, "L": 2.35, "H": 3.9, "D": 3.0, "G": 3.9, "B": 3.0, "K": 3.0}

@@ -41,7 +41,7 @@ The way out is to take salts for which the chain, the bracket *and* silver say t
 | Salt | Loose pieces, by chain and by bracket | Ions | µ in 1000 L |
 | --- | --- | --- | --- |
 | yellow bromide, $\ce{[Co(NH3)6]Br3}$ | three $\ce{Br-}$ and the rest | 4 | 426.9 |
-| $\ce{K2[PtCl4]}$ | two $\ce{K+}$ and the rest | 3 | 267.6 |
+| purple bromide, $\ce{[CoBr(NH3)5]Br2}$ | two $\ce{Br-}$ and the rest | 3 | 257.6 |
 | carbonate bromide, $\ce{[Co(CO3)(NH3)4]Br}$ | one $\ce{Br-}$ and the rest | 2 | 106.0 |
 
 (Most of the cobalt salts in the paper of 1893 are bromides, not chlorides. Bromide and chloride conduct nearly alike, so the counting does not change.)
@@ -53,15 +53,15 @@ Measure the salt. Then find a salt with a known number of ions and measure it at
 :::
 
 ::: example ex:wer-two-ions-or-three (Two ions or three?)
-*The question.* The purple bromide $\ce{CoBr3.5NH3}$ has 257.6 in 1000 litres. How many of its three bromine atoms are loose?
+*The question.* The salt $\ce{PtCl2.2KCl}$ has 267.6 in 1000 litres. How many ions does it give, and how many of its four chlorine atoms are loose?
 
-*Compare.* From 257.6 it is $267.6 - 257.6 = 10.0$ to the salt with three ions, and $257.6 - 106.0 = 151.6$ to the salt with two. To the salt with four it is $426.9 - 257.6 = 169.3$. So it has three ions.
+*Compare.* From 267.6 it is $267.6 - 257.6 = 10.0$ to the salt with three ions, and $267.6 - 106.0 = 161.6$ to the salt with two. To the salt with four it is $426.9 - 267.6 = 159.3$. So it has three ions.
 
-*Say what they are.* One is the large piece with the cobalt. The other two must be bromide. So two bromine atoms are loose, and the third is tight.
+*Say what they are.* Potassium goes through water by itself, as it does from every simple salt. That makes two. The third piece must hold all the rest, the platinum and the four chlorine atoms. If only one of the four were loose, there would be four ions. So none is loose.
 
-*Ask both men.* The chain says two (arms 4, 1, 0). The bracket $\ce{[CoBr(NH3)5]Br2}$ says two. Both are right, and nobody has won.
+*Ask both men.* The bracket is $\ce{K2[PtCl4]}$ and says three ions. The chain of ammonia says nothing, because there is no ammonia here. So this salt cannot decide between them. But remember it: four chlorine atoms go along with one metal, and none of them is held by an ammonia.
 
-*Is it a sure thing?* For most salts two samples were measured. Half of these pairs differ by about one unit or less, and the worst pair differs by 13. An error of 150 would be needed to bring us into another group.
+*Is it a sure thing?* For most salts two samples were measured. Half of these pairs differ by about one unit or less, and the worst pair differs by 13. The next groups are about 160 away.
 :::
 
 ## Eleven salts on one line {#sec:wer-eleven}
@@ -82,13 +82,15 @@ Six known salts give you the groups. On the screen you choose a salt from the li
 A piece of page 43 of the paper of 1893, with the table from which our points of the purple bromide come. The first column has the litres, the next two have the two samples, and the last one has the mean. Public domain.
 :::
 
-There is one more check that we should make while the ruler is on the table. Silver counts loose chloride, the needle counts all loose pieces. For a salt with chloride and one large piece the needle should find exactly one more than silver.
+There is one more check that we should make while the ruler is on the table. Silver counts loose chloride, the needle counts all loose pieces. If only chloride is loose beside one large piece, the needle should find exactly one more than silver.
 
 ::: law law:wer-silver-and-current (Silver and current count the same ions) {evidence=lab:wer-three-that-decide lean="none: an empirical rule; the evidence is the table of 1893"}
-Let a salt dissolve in water without any change of the piece that holds the metal. Then the halide that silver takes at once is the halide that carries current. The number of ions is this number plus one for the piece with the metal.
+Let a salt dissolve in water without any change of the piece that holds the metal. Let this piece have a positive charge, and let only chloride, bromide or iodide stand beside it. Then the halide that silver takes at once is the halide that carries current. The number of ions is this number plus one for the piece with the metal.
 :::
 
-The first sentence of the law looks harmless. It says "without any change". In @sec:wer-green you will meet a salt that does not keep to it, and then the needle does something that no figure in this section has shown.
+The second sentence leaves three kinds of salts out. A piece without a charge has nothing beside it, and then there is no ion at all, not one. In $\ce{K2[PtCl4]}$ the loose pieces are potassium. And a loose sulfate or nitrite is counted by the needle, while a test for chloride passes it by.
+
+The first sentence looks harmless. It says "without any change". In @sec:wer-green you will meet a salt that does not keep to it, and then the needle does something that no figure in this section has shown.
 
 ::: figure fig:wer-check-ions {fig=i2-01-check-how-many-ions width=1}
 For @chk:wer-ions. Three salts without a name, on the axis of @fig:wer-eleven.

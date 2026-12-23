@@ -38,7 +38,7 @@ The salts of this chapter are numbers, drawings and crystals from a data bank. Y
 
 | Substance | Lines |
 | --- | --- |
-| cobalt(II) chloride, for soluble cobalt compounds | may cause an allergy of the skin; dust may cause trouble with breathing like asthma [@pubchem2026]; cobalt compounds that release cobalt ions in the body are listed as reasonably anticipated to be human carcinogens [@ntpcobalt2021] |
+| cobalt(II) chloride, for soluble cobalt compounds | harmful if swallowed (H302); serious damage to the eyes (H318); may cause an allergy of the skin (H317); dust may cause allergy, asthma or trouble with breathing (H334); may cause cancer (H350); may damage fertility or the unborn child (H360); toxic to life in water, with effects that last long (H410) [@pubchem2026]; cobalt compounds that release cobalt ions in the body are listed as reasonably anticipated to be human carcinogens [@ntpcobalt2021] |
 | the yellow salt, $\ce{[Co(NH3)6]Cl3}$ | irritates the skin (H315) and the eyes (H319); may irritate the airways (H335) [@wikipediahexaammine2026] |
 | the rose, the purple and the green salt | we found no label that we could open; treat them like other cobalt compounds |
 | the salts of platinum and of chromium | we did not look up their labels for this chapter; ask for the label before you ask for the salt |

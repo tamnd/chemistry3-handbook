@@ -17,7 +17,7 @@ What does the bracket foretell? With six ammonia the bracket has the charge 4+, 
 Down into a valley, and up on the other side. Now look at the needle.
 
 ::: figure fig:wer-valley {fig=i2-01-valley-of-platinum width=1}
-The measured salts of platinum, with the number of ammonia on the lower axis. Left the platinum with four hands, right the one with two. Open rings have no value in the paper of 1893. The points at the bottom are read at the start, at once after dissolving. Data of 1893, mostly in 1000 litres; one value is from Walden, and one was measured in 125 litres.
+The measured salts of platinum, with the number of ammonia on the lower axis. Left the platinum with four hands, right the one with two. In the grey columns the paper of 1893 has no value. The two points at the bottom and the 108.5 are first readings, at once after dissolving. Data of 1893, mostly in 1000 litres. The 256.8 is from Walden, and the 108.5 was measured in 125 litres and climbs to 211.8 in six hours.
 :::
 
 There is the valley. At the bottom stands $\ce{[PtCl4(NH3)2]}$ with 3.52 at the start. Its neighbours in the figure have 228.9 with four ammonia and 108.5 with one. Platinum with two hands does the same on a smaller scale: 260.8 with four ammonia, 1.17 with two, 106.8 with one, 267.6 with none.
@@ -32,19 +32,19 @@ Here is the salt of the prediction. One cobalt, three ammonia, three nitrite gro
 
 *The bracket.* Three ammonia take three places, three nitrite groups take the other three. $\ce{[Co(NO2)3(NH3)3]}$ has no charge, and nothing is left for outside. Foretold: no ions.
 
-*The chain.* Here we must be careful, because two different things have been called "the chain". Werner drew the conclusion for his rival: with three ammonia in one arm there is one loose group at its end and two tight ones. That is two ions. But Jørgensen's own formula for this salt has the arms 2, 1 and 0. Then *two* groups sit at the end of ammonia, and there are three ions. We give you both.
+*The chain.* Here we must be careful, because two different things have been called "the chain". Werner drew the conclusion for his rival: with three ammonia in one arm there is one loose group at its end and two tight ones. That is two ions. But Jørgensen's own formula for this salt has the arms 2, 1 and 0 [@jorgensen1894, p. 155]. Then *two* groups sit at the end of ammonia, and there are three ions. We give you both.
 
 ::: figure fig:wer-three {fig=i2-01-three-ammonia-two-theories width=1}
 One salt, three drawings. Left the chain as Werner deduced it, in the middle the chain as Jørgensen wrote it, right the bracket. Under each is the number of ions that it foretells, and the value of µ that belongs to it in 500 litres.
 :::
 
-So the first drawing asks for something near 100, the second for something near 235, and the third for zero. No two of the three agree. This is the salt that we have been looking for since the opening of the chapter.
+So the first drawing asks for something near 100, the second for something near 240, and the third for zero. No two of the three agree. This is the salt that we have been looking for since the opening of the chapter.
 
 ::: figure fig:wer-needle {fig=i2-01-needle-of-the-third-salt width=1}
 The answer. In 500 litres the salt has 7.43. The grey bands show where salts with two ions and with three ions lie at the same dilution. Data of 1893.
 :::
 
-It is 7.43. Not 100, and by no means 235.
+It is 7.43. Not 100, and by no means 240.
 
 Is it zero? No, and we must not hide that. So how near to zero is it?
 
@@ -60,7 +60,7 @@ Is it zero? No, and we must not hide that. So how near to zero is it?
 
 Werner and Miolati called this result a decisive proof [@wernermiolati1893]. They also measured salts in which nitrite stands outside the bracket, and there it conducts as an ion. So nobody can say that nitrite is simply a bad carrier.
 
-What did Jørgensen do? He did what a good chemist does and looked for a salt that speaks against his rival. He took a chromium salt with three ammonia, one water and three chlorine atoms. When it dissolves, silver nitrate takes 2.89 of the three chlorine atoms at once. "I do not see," he wrote, "how Werner's theory can be made to agree with this" [@jorgensen1894]. In the bracket there should be room for two of the chlorine atoms, and these should stay. It was a fair blow, and we give it back to you as @exr:wer-jorgensen-answers. On the conductivities his paper of 1894 says no word.
+What did Jørgensen do? He did what a good chemist does and looked for a salt that speaks against his rival. He took a cobalt salt that also has three ammonia, with one water and three chlorine atoms. When it is freshly dissolved in the cold, silver nitrate takes 2.90 of the three chlorine atoms [@jorgensen1894, p. 188]. "I do not see," he wrote, "how Werner's theory can be made to agree with this" [@jorgensen1894]. In the bracket there should be room for two of the chlorine atoms, and these should stay. It was a fair blow, and we give it back to you as @exr:wer-jorgensen-answers. On the conductivities his paper of 1894 says no word.
 
 ::: pitfall
 "The needle shows zero, so the salt did not dissolve." Look at the paper: the salt is in solution, one mole in 500 litres. A solution without ions is nothing strange. Sugar does it every day.
@@ -91,7 +91,7 @@ One bromide was free from the beginning, and two more are free at the end. Toget
 
 *But the first reading was 190.6.* From there the way to the end is 189.0, and after 5 minutes 97.4 of it are done, which is 0.52. So the answer depends on what you call the start.
 
-*Which is right?* Between dissolving the salt and the first look at the needle some time had passed, and nobody wrote down how much. If the salt began near 100, a third of the way was over before anybody could read. For a salt that changes, "at the start" is a word with a small lie in it.
+*Which is right?* The paper says it openly: this salt dissolves rather slowly, so even the first value is far from the true start [@wernermiolati1893, p. 46]. How much time had passed, it does not say. If the salt began near 100, a third of the way was over before anybody could read. For a salt that changes, "at the start" is a word with a small lie in it.
 :::
 
 This salt teaches the most important habit of the chapter. *Read the first number, and then read again.* If the value stands still, you have counted the ions of the salt. If it climbs, you have counted the ions of something that the salt is turning into. The points at the bottom of the valley climb as well. There are two salts with the formula $\ce{[PtCl2(NH3)2]}$ (Chapter 3 tells why). One of them begins at 1.17 and has 21.87 after three hours. Had they measured it only on the next day, the valley would be less deep, and the argument would have been weaker.

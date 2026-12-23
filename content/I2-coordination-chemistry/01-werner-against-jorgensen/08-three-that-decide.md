@@ -15,7 +15,7 @@ You need paper and a pencil. No salt is used, and nobody needs one. The numbers 
 | Ions | µ in 500 L | µ in 1000 L |
 | --- | --- | --- |
 | 2 | 103.5 | 106.0 |
-| 3 | 260.4 | 267.6 |
+| 3 | 244.7 | 257.6 |
 | 4 | 401.6 | 426.9 |
 
 *The twelve.* Two samples of most salts were measured. One value stands by itself where the paper has only one.
@@ -67,13 +67,13 @@ The twelve salts as you get them, on one axis. The points at the far left lie so
 
 *The groups.* D (106.8) and H (99.3) have two ions. B (236.8), G (228.9) and K (260.8) have three. E (412.9) has four. A (522.9) lies above the ruler by 96, so it has more than four. "Five" is a good guess, but with this ruler it stays a guess. C (7.43), F (3.52) and I (1.17) have almost none.
 
-*How sure?* Take G, the worst of the salts with three ions. It is 39 below the ruler for three and 123 above the ruler for two. Three times as far. For H the distances are 7 and 168.
+*How sure?* Take G, the worst of the salts with three ions. It is 29 below the ruler for three and 123 above the ruler for two. That is four times as far. For H the distances are 7 and 158.
 
 *No group.* J starts at 190.6, between two and three ions, and climbs fast. It is the green bromide of @sec:wer-green. L has 22.4. That is more than nothing and far less than two ions. It had to be warmed for a long time until it dissolved, and in that time something can happen to it. A number that comes after a long warming says little about the salt that was in the bottle.
 
 *The brackets.* A is $\ce{[Pt(NH3)6]Cl4}$ with five ions, B $\ce{[Co(NO2)(NH3)5]Br2}$ with three, C $\ce{[Co(NO2)3(NH3)3]}$ with none, E $\ce{[Co(NH3)5(H2O)]Br3}$ with four, F $\ce{[PtCl4(NH3)2]}$ with none, G $\ce{[PtCl2(NH3)4]Cl2}$ with three, I and L $\ce{[PtCl2(NH3)2]}$ with none, K $\ce{[Pt(NH3)4]Cl2}$ with three. D and H are $\ce{K[PtCl3(NH3)]}$ and $\ce{K[Co(NO2)4(NH3)2]}$, with two.
 
-*The chains.* A has four loose groups, B two, E three, G two and K two. These are the numbers of the bracket. C has one loose group or two, F two, and I and L one or two.
+*The chains.* A has four loose groups, B two, E three, G two and K two. These are the numbers of the bracket. C, F, I and L have one loose group or two, and it depends on how you share out the ammonia.
 
 *The verdict.* C, F and I decide. L points the same way, but it is a weak witness, because we do not know what the warming did to it. All the others could stay in the bottle.
 
