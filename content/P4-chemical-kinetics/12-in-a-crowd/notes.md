@@ -30,4 +30,4 @@ For a second voice take the chapter on reactions in solution in *Chemical Princi
 2. We took the 0.75 nm for $\ce{H3O+}$ and $\ce{OH-}$ so that the number fits. When is it honest to choose a number like that?
 3. Smoluchowski solved a problem about gold, and chemists use his answer for molecules. Do you know another answer that was found for a different question?
 
-And one thing to show: put twenty people into a small room, close together, and mark two of them with a scarf. Everybody takes slow, small steps at random. Count how long the two need to meet, and how often their shoulders touch before they part. Nobody pushes, and the door stays open.
+And one thing to show: put twenty people into the middle of a room, close together but without a squeeze, and mark two of them with a scarf. Everybody takes slow, small steps at random. Count how long the two need to meet, and how often their shoulders touch before they part. Keep free space along the walls, and let everybody step out when they want to. Nobody pushes, and the door stays open.
