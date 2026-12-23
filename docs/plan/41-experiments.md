@@ -38,6 +38,7 @@ Safety glasses are in every kit from middle school on. The first lab of each vol
 | S6 | Three ways to keep an apple slice from turning brown | A fair test with one change at a time |
 | S9 | Weigh two cups, Epsom salt in water and washing soda in water, before and after they are mixed; then do the same with baking soda and vinegar in an open cup | A white solid appears and the mass stays the same; in the second one the gas leaves and takes its mass with it |
 | S10 | A pH scale from red cabbage | Order twelve kitchen things from acid to base |
+| S15 | Baking soda and vinegar in an open cup on a pocket scale, with the loss of mass foretold first | 5.0 g of baking soda gives about 2.6 g of gas, as the equation says |
 | S16 | How much gas from one tablet? | The mole as a count that a kitchen scale can make |
 | S19 | A pencil-lead cell and a stack of coins | A voltage from two metals and a wet paper |
 | P2 | The vitamin C iodine clock | The rate law, the order and an activation energy from a stopwatch |

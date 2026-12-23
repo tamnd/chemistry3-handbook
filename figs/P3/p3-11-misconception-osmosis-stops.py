@@ -22,9 +22,9 @@ def traffic(c):
         for j, d in enumerate(order):
             y = y0 + step * (j + 1)
             arrowhead(c, (m - 0.75 * d, y), (m + 0.75 * d, y), WATER, 1.7)
-        for i, (u, v) in enumerate(places(13, (x0 + 0.3, y0 + 0.3, m - 1.05, y1 - 0.3), 0.55, seed=61 + k)):
+        for i, (u, v) in enumerate(places(11 if k else 13, (x0 + 0.3, y0 + 0.3, m - 1.05, y1 - 0.3), 0.55, seed=61 + k)):
             water(c, u, v, 0.12, 40 * i)
-        spots = places(13, (m + 1.05, y0 + 0.35, x1 - 0.35, y1 - 0.35), 0.55, seed=71 + k)
+        spots = places(15 if k else 13, (m + 1.05, y0 + 0.35, x1 - 0.35, y1 - 0.35), 0.55, seed=71 + k)
         for i, (u, v) in enumerate(spots):
             if i % 3 == 0:
                 sugar(c, u, v, 0.15, 35 * i)
