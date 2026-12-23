@@ -1,7 +1,7 @@
 ---
 title: Kí hiệu và dấu hiệu
 source: content/O1-organic-chemistry-i/99-back/03-o1-symbols.md
-source_hash: 9f5020fa
+source_hash: 3c491f32
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Bảng này liệt kê các đại lượng trong sách, với kí hiệu và đ
 Hoá hữu cơ có ít công thức, nhưng nó mượn chữ cái từ nhiều ngành. Trong tập này, các chữ dưới đây có hai hay ba việc. Chương bạn đang đọc nói chữ ấy đang làm việc nào.
 
 | Chữ | Các việc của nó | Ở đâu |
-| --- | ------------------------------------ | ------------ |
+| -------------- | -------------------------------- | -------------- |
 | $A$ | hệ số đứng trước trong định luật Arrhenius | Chương 7, 8 và 11 |
 | A value, chữ đứng | giá của chỗ đứng thẳng trong cyclohexane | Chương 5 |
 | $C$ | nồng độ mà ở đó vòng và mạch tạo thành nhanh như nhau | Chương 14 |
@@ -56,7 +56,7 @@ Chương 7 còn có hằng số Boltzmann trong phép suy ra đầu tiên của 
 ## Các dấu trong một hình vẽ
 
 | Dấu | Nó nói gì | Đọc ở |
-| ------------ | ------------------------------------ | --- |
+| ---------------- | ------------------------------ | -------------- |
 | mũi tên cong có đầu đầy đủ | một cặp electron đi từ đuôi đến đầu | @def:psh-curved-arrow |
 | mũi tên cong có nửa đầu | một electron đi | @sec:rad-two-ways |
 | mũi tên thẳng | hỗn hợp này thành hỗn hợp kia | @sec:psh-cover |

@@ -1,7 +1,7 @@
 ---
 title: Các bảng
 source: content/O1-organic-chemistry-i/99-back/02-o1-tables.md
-source_hash: 1671f8a3
+source_hash: c69335ee
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 Độ mạnh của một acid là p$K_\mathrm{a}$ của nó trong nước ở 25 °C. Số nhỏ hơn nghĩa là acid mạnh hơn, và mỗi đơn vị là mười lần (@sec:whe-meaning). Cột cuối cho biết giá trị chắc đến đâu. Giá trị không có ghi chú lấy từ bảng dữ liệu của IUPAC [@iupac2026] hoặc từ Tập P2, và các chuyên gia gọi nó là đáng tin hay gần đúng, hoặc họ chưa xét đến nó. *Không chắc* là chữ của chính họ. *Ước tính* nghĩa là nước không thể cho thấy giá trị ấy: nó đến từ những dung môi khác, và sách khác in những con số khác [@libretextsalkynes2026].
 
 | Acid | Công thức | p$K_\mathrm{a}$ | Chắc đến đâu |
-| ---------------- | --------- | --- | --- |
+| ---------------- | ---------- | ------- | ---------- |
 | hydrogen chloride | $\ce{HCl}$ | −7,0 | ước tính |
 | ion hydronium | $\ce{H3O+}$ | 0,0 |  |
 | trichloroethanoic acid | $\ce{CCl3COOH}$ | 0,51 |  |
@@ -60,7 +60,7 @@ Một liên kết trong bảng có thể mang hai nghĩa. Bảng thứ nhất c�
 | Si−H | 323 | N≡N | 945 |
 
 | Một liên kết xác định | kJ/mol | Một liên kết xác định | kJ/mol |
-| ------------------ | --- | ------------------ | --- |
+| ------------------ | -------- | ------------------ | ---------- |
 | CH₃−H trong methane | 439 | H−F | 570 |
 | C−H bậc một, trong ethane | 423 | H−Cl | 432 |
 | C−H bậc hai, trong propane | 413 | H−Br | 366 |
@@ -98,7 +98,7 @@ Các khí ở 25 °C, tính bằng kJ/mol, mỗi số là một phép đo riêng
 ## Năng lượng của hình dạng
 
 | Cái gì | kJ/mol | Đọc ở |
-| ------------------------------------ | --- | --- |
+| ------------------------------ | ---------------- | ------------ |
 | ngọn đồi của ethane, ba cặp H/H che nhau | 12,5 | @sec:trn-ethane |
 | một cặp che nhau: H/H; CH₃/H; CH₃/CH₃ | 4,2; 5,9; khoảng 10,7 | @sec:trn-other-prices |
 | butane gauche cao hơn butane anti | 3,8 | @sec:trn-butane |
@@ -149,7 +149,7 @@ Phần của alkene khi có nhiều ethoxide trong ethanol ở 55 °C là 1 ph�
 Một thứ tự là bản tóm tắt của nhiều phép đo. Nó đúng cho các trường hợp giống nhau, và mỗi dòng ghi mục nói nó dừng ở đâu.
 
 | Cái gì | Từ tốt nhất đến tồi nhất | Đọc ở |
-| ------------ | ------------------------------------ | --- |
+| ------------ | ---------------------------------- | ------------- |
 | carbocation | bậc ba, bậc hai, bậc một, methyl; một liên kết đôi, một vòng benzene hoặc một nguyên tử oxygen có cặp electron riêng ở cạnh dấu cộng giúp được nhiều hơn một nhóm alkyl | @sec:hil-two-measurements |
 | gốc tự do | cùng thứ tự ấy, các bậc nhỏ hơn | @sec:rad-weakest |
 | carbanion | methyl, bậc một, bậc hai, bậc ba: thứ tự lộn ngược lại | @sec:hil-radicals-and-anions |
@@ -161,7 +161,7 @@ Một thứ tự là bản tóm tắt của nhiều phép đo. Nó đúng cho c�
 ## Tám phản ứng cộng vào liên kết đôi
 
 | Bạn phản ứng | Hai nguyên tử carbon nhận gì | Nguyên tử nào nhận gì | Phía |
-| ------------ | ------------ | ------------------------ | --- |
+| -------------- | ------------ | ------------------ | ---------------- |
 | hydrogen halide HX | H và X | X ở chỗ có cation tốt hơn | cả hai phía, và cation có thể dời chỗ |
 | nước có một acid | H và OH | OH ở chỗ có cation tốt hơn | cả hai phía, và cation có thể dời chỗ |
 | bromine | Br và Br | như nhau | hai phía đối diện |
@@ -178,7 +178,7 @@ Một thứ tự là bản tóm tắt của nhiều phép đo. Nó đúng cho c�
 Chương 14 vẽ các lối này thành một bản đồ (@sec:map-ways). Một lối không phải là một công thức để làm theo. Cột cuối là mục mà ở đó bạn tìm thấy ngọn đồi, các mũi tên và các giới hạn.
 
 | Lối | Từ | Bạn phản ứng | Đến | Đọc ở |
-| --- | --- | ------------ | ------------ | --- |
+| ------ | ------------ | ------------------ | -------------- | ------------- |
 | 1 | alkane | bromine và ánh sáng | haloalkane | @sec:rad-hasty |
 | 2 | alkene | một hydrogen halide | haloalkane | @sec:alk-two-cations |
 | 3 | alkene | hydrogen bromide và một gốc | haloalkane | @sec:rad-bromine-first |
@@ -186,7 +186,7 @@ Chương 14 vẽ các lối này thành một bản đồ (@sec:map-ways). Một
 | 5 | alkene | nước và một acid | alcohol | @sec:alk-acid-water |
 | 6 | alkene | borane, rồi một peroxide | alcohol | @sec:alk-boron |
 | 7 | alkene | một chất oxi hoá đem đến hai nguyên tử O | hai nhóm O-H | @sec:alk-two-oh |
-| 8 | alkene | một peroxy acid | epoxide | @sec:oxy-back-door |
+| 8 | alkene | bromine và nước, rồi một base | epoxide | @sec:oxy-back-door |
 | 9 | alkene | hydrogen trên một kim loại | alkane | @sec:alk-hydrogen |
 | 10 | alkene | ozone | hai nhóm C=O | @sec:alk-cut |
 | 11 | haloalkane | một base, hoặc chờ cation | alkene | @sec:eli-three-arrows |
@@ -223,7 +223,7 @@ Hãy tìm năm lỗi này trong hình vẽ của chính bạn, theo đúng thứ
 Nhiều bạn đọc đến đây với một trong những câu này trong đầu. Mỗi câu được ghi lại đúng như người ta hay nói, nên không câu nào đúng cả. Khung ghi ở cột cuối có bằng chứng chống lại nó.
 
 | Chương | Câu người ta hay nói | Đọc ở |
-| --- | ------------------------------------ | --- |
+| -------- | ------------------------------- | ---------------------- |
 | 1 | Tự nhiên thì an toàn, còn do người làm ra thì nguy hiểm. | @mis:car-natural-safe |
 |  | Một công thức là một chất. | @mis:car-one-formula |
 |  | Thứ gì cháy tốt thì tự phân huỷ. | @mis:car-burns-falls |
@@ -280,7 +280,7 @@ Nhiều bạn đọc đến đây với một trong những câu này trong đ�
 Các tên xếp theo thứ tự năm. Danh sách có những người mà tập này nhắc đến, và nó không phải là lịch sử của ngành. Nhiều người đã làm công việc ấy không có trong các nguồn của chúng tôi.
 
 | Năm | Ai | Cái gì | Đọc ở |
-| --- | ------------ | ------------------------------------ | --- |
+| ------ | -------------- | ------------------------------ | ------------- |
 | 1815 | Jean-Baptiste Biot | tìm ra rằng các chất lỏng của sinh vật làm quay ánh sáng phẳng | @sec:mir-fence |
 | 1828 | Friedrich Wöhler | làm ra urea mà không cần thận | @sec:car-letter |
 | 1845 | Hermann Kolbe | làm ra acetic acid từ carbon disulfide | @sec:car-myth |

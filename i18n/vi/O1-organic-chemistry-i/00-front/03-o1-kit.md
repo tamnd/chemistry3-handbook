@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/O1-organic-chemistry-i/00-front/03-o1-kit.md
-source_hash: ae866874
+source_hash: ae2c8dfb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là
 :::
 
 | Bộ | Gồm những gì cho tập này | Chúng tôi ước tính |
-| --- | ------------------------------------ | --- |
+| ------------ | ------------------------------------ | ------------ |
 | Mô hình | đất nặn bốn màu, tăm gỗ, hai que kẽm nhung, đậu khô. Có một hộp mô hình nhựa mua ở cửa hàng thì tốt, nhưng không bài nào cần đến nó | từ 0 đô la Mỹ |
 | Bếp | đường, muối, bơ, dầu thực vật, nghệ, một củ cà rốt, một quả chanh, giấm ăn có 5% acid, xà phòng rửa tay thường, giấy lọc cà phê, một túi giấy, cốc thuỷ tinh trong, ba cốc nhựa trong có nắp, một cái cân nhà bếp | có sẵn trong nhà |
 | Đo | một ca đong, một nhiệt kế không có thuỷ ngân, một cây thước kẻ, dây chun cùng một loại, kính bảo hộ cho mọi người ngồi ở bàn | 25 đô la Mỹ |

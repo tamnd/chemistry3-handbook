@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh, dữ liệu và từ đây đi tiếp
 source: content/O1-organic-chemistry-i/99-back/05-o1-credits.md
-source_hash: 26830e89
+source_hash: 8a0ef079
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Phần chữ của sách có giấy phép CC BY-NC-SA 4.0: bạn được chia s
 Các bài thực hành với dữ liệu và nhiều hình dùng số đo của người khác. Mỗi bộ dữ liệu nằm trong `data/O1`, kèm một chương trình nhỏ để lấy hoặc kiểm tra nó, giấy phép mà chúng tôi đã đọc, và một ghi chú về các lỗi của nó. Các bảng của những bài báo cũ được gõ lại hai lần từ trang giấy. Một chương trình đã so hai lần gõ với nhau, và chưa có người nào đối chiếu chúng với trang giấy.
 
 | Thư mục | Đo cái gì | Nguồn |
-| ---------------- | ------------------------------------ | ------------ |
+| ---------------- | ------------------------ | ------------------------ |
 | `a-values` | giá của chỗ đứng thẳng, hai bảng | [@wikipediaavalue2026; @ubcavalues2012] |
 | `acids-o1` | 35 giá trị về độ mạnh của acid trong nước, hai giá trị trong đó là cho proton thứ hai | [@iupac2026] |
 | `angles-1937` | góc quay ánh sáng của hai halide và của những gì tạo thành từ chúng | [@hughes1937octyl; @hughes1937phenyl] |

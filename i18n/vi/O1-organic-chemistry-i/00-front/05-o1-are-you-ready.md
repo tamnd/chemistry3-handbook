@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/O1-organic-chemistry-i/00-front/05-o1-are-you-ready.md
-source_hash: 2fdf4993
+source_hash: 020f7c84
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,6 +32,4 @@ Mười hai câu hỏi, chừng hai mươi phút, một tờ giấy. Tám câu �
 11. Trong liên kết giữa carbon và chlorine, đầu nào nghèo electron, và vì sao? (@sec:bon-tug và @sec:one-number-for-pull)
 12. Các liên kết làm thành góc nào trong methane, $\ce{CH4}$, và trong carbon dioxide, $\ce{CO2}$? (@sec:groups-that-keep-away)
 
-**Điểm của bạn.** Đúng từ mười câu trở lên thì hãy mở Chương 1. Đúng sáu đến chín câu thì đọc lại những chỗ ghi ở các câu sai, rồi bắt đầu. Việc đó mất một hoặc hai buổi tối. Nếu ít hơn, hãy bắt đầu với Tập F4: tập ấy ngắn, có nhiều hình vẽ, và trang nào của tập này cũng dựa vào nó.
-
-Nếu bạn chỉ sai câu 4, cứ bắt đầu đi. Đếm mạch là một môn thể thao, và Chương 1 sẽ chơi lại môn ấy.
+**Điểm của bạn.** Đúng từ mười câu trở lên thì hãy mở Chương 1. Đúng sáu đến chín câu thì đọc lại những chỗ ghi ở các câu sai, rồi bắt đầu. Nếu ít hơn, hãy bắt đầu với Tập F4: tập ấy ngắn, có nhiều hình vẽ, và trang nào của tập này cũng dựa vào nó. Câu 4 sai thì không tính, vì Chương 1 đếm mạch lại một lần nữa.
