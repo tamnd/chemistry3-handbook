@@ -513,19 +513,19 @@
   term:
     en: COSY
     vi: COSY
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/01-who-talks-to-whom
   prerequisites: [spin-spin-coupling]
 - id: hsqc
   term:
     en: HSQC
     vi: HSQC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/02-who-stands-on-whom
   prerequisites: [spin-spin-coupling]
 - id: hmbc
   term:
     en: HMBC
     vi: HMBC
-  home: A2/10-map-of-the-crime
+  home: A2/10-map-of-the-crime/03-over-two-and-three-bonds
   prerequisites: [spin-spin-coupling]
 - id: nuclear-overhauser-effect
   term:
@@ -538,14 +538,14 @@
 - id: diastereotopic
   term:
     en: diastereotopic
-  home: A2/12-two-hands
+  home: A2/12-two-hands/04-two-hydrogens-that-are-not-twins
   prerequisites: [diastereomers, equivalent-nuclei]
 - id: chiral-derivatising-agent
   term:
     en: chiral helper
   forms:
     en: [chiral helpers]
-  home: A2/12-two-hands
+  home: A2/12-two-hands/03-a-helper-with-a-hand
   prerequisites: [enantiomers, diastereomers]
 - id: structure-revision
   term:
@@ -553,5 +553,5 @@
     vi: hiệu đính cấu trúc
   forms:
     en: [revisions of structures]
-  home: A2/13-wrong-verdicts
+  home: A2/13-wrong-verdicts/01-the-hexacyclinol-affair
   prerequisites: [nmr-spectrum]

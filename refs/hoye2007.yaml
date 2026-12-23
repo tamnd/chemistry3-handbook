@@ -1,0 +1,13 @@
+key: hoye2007
+type: article
+authors: [Thomas R. Hoye, Christopher S. Jeffrey, Feng Shao]
+title: "Mosher ester analysis for the determination of absolute configuration of stereogenic (chiral) carbinol carbons"
+journal: Nature Protocols
+volume: 2
+year: 2007
+pages: 2451-2458
+doi: 10.1038/nprot.2007.354
+open: false
+note: "Only the abstract and the list of references were read. Both esters, of the R acid and of the S acid, are made, and the signs of the differences of many protons are compared."
+uses:
+  A2/12: "The way from two esters to the letter of an alcohol."

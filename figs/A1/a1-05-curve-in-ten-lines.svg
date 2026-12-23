@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="216.07pt" viewBox="0 0 378.1 216.07">
 <!-- figure a1-05-curve-in-ten-lines from figs/A1/a1-05-curve-in-ten-lines.py, function ten; fig:abt-ten-lines -->
-<metadata id="m3-figure">{"name": "a1-05-curve-in-ten-lines", "source": "figs/A1/a1-05-curve-in-ten-lines.py", "function": "ten", "labels": ["fig:abt-ten-lines"], "sha256": "8a07e99dcf79015ce18ec2ba470387a3752a75b3efb6e9501e97e733d4f1a222", "kind": "graph", "alt": "Four boxes in a column on the left: pH 5, then the surplus 0.00001 mol/L, then the mean charge 0.636, then the volume 15.90 mL. On the right the point for this row lies on the curve with ten other points from pH 3 to pH 12."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-curve-in-ten-lines", "source": "figs/A1/a1-05-curve-in-ten-lines.py", "function": "ten", "labels": ["fig:abt-ten-lines"], "sha256": "3d37b7a18b0d2ffc1764a28b19213f6fd62254d4f5e3bc80c4e5d950a3739727", "kind": "graph", "alt": "Four boxes in a column on the left: pH 5, then the surplus 0.00001 mol/L, then the mean charge 0.636, then the volume 15.90 mL. On the right the point for this row lies on the curve with ten other points from pH 3 to pH 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

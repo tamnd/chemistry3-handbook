@@ -21,13 +21,13 @@ readout:
 say:
   wide:
     en: "The cloud is wider than the window. So little salt has hardly any ion to show here."
-    vi: "Đám mây rộng hơn khung. Muối ít như thế thì ở đây hầu như chưa thấy ion nào."
+    vi: "Đám mây rộng hơn khung. Với ít muối như thế, ở đây hầu như chưa có ion nào để cho bạn thấy."
   some:
     en: "Four times as much salt makes the cloud half as thick."
     vi: "Muối nhiều gấp bốn thì đám mây chỉ còn dày một nửa."
   thin:
     en: "The cloud is thinner than two water molecules. A smooth cloud is no good picture any more."
-    vi: "Đám mây mỏng hơn hai phân tử nước. Hình ảnh một đám mây trơn không còn dùng được nữa."
+    vi: "Đám mây mỏng hơn hai phân tử nước. Bức hình một đám mây nhẵn đều không còn tốt nữa."
 checks:
   - in: {salt: 1}
     out: {thick: 9.613324086911874, ions: 0, say: wide}

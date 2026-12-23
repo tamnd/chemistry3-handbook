@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-05-phosphoric-two-cliffs from figs/A1/a1-05-phosphoric-two-cliffs.py, function phosphoric; fig:abt-phosphoric -->
-<metadata id="m3-figure">{"name": "a1-05-phosphoric-two-cliffs", "source": "figs/A1/a1-05-phosphoric-two-cliffs.py", "function": "phosphoric", "labels": ["fig:abt-phosphoric"], "sha256": "5f6d39ddb69ea34761a694911240ee7798b67165d70155f6c506d532ba544416", "kind": "graph", "alt": "The curve of phosphoric acid with a cliff at 25 mL around pH 4.7 and a cliff at 50 mL around pH 9.7. At 75 mL, where the third proton should be gone, the curve is smooth at pH 12.2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-phosphoric-two-cliffs", "source": "figs/A1/a1-05-phosphoric-two-cliffs.py", "function": "phosphoric", "labels": ["fig:abt-phosphoric"], "sha256": "0aafa5d6fb30b7d97db1125d24b63069585cef4747e2fa7672efdb9a98936ca1", "kind": "graph", "alt": "The curve of phosphoric acid with a cliff at 25 mL around pH 4.7 and a cliff at 50 mL around pH 9.7. At 75 mL, where the third proton should be gone, the curve is smooth at pH 12.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
