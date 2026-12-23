@@ -22,8 +22,8 @@ A **chelator** is a molecule or an ion that holds one metal ion with two or more
 
 The word comes from the Greek for the claw of a crab. In @fig:scl-held the claws are oxalate ions. Each one turns two oxygen atoms with a minus charge to the iron. Three of them close the space around it. Now the iron has no free side where another piece of rust could join. It stays in the water, and the water takes it down the drain.
 
-::: figure fig:scl-held {fig=e1-09-iron-is-held width=0.85}
-One iron ion, held by three oxalate ions. The six dashed lines are the places where the iron is held. The drawing is flat, but the real thing is a ball with the iron in its middle.
+::: figure fig:scl-held {fig=e1-09-iron-is-held width=0.85 interactive=claws-on-iron}
+One iron ion, held by three oxalate ions. The six dashed lines are the places where the iron is held. The drawing is flat, but the real thing is a ball with the iron in its middle. On the website you put the claws on one by one, in the places of water, and turn the ball.
 :::
 
 Citrate does the same, the ion of citric acid. So a citric acid cleaner can take a thin brown stain along with the stone. You will meet such a claw in @sec:cpx-teeth, where the metal ions are held for other reasons.

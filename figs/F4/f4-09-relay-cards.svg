@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure f4-09-relay-cards from figs/F4/f4-09-relay-cards.py, function relay_cards; fig:grp-relay-cards -->
-<metadata id="m3-figure">{"name": "f4-09-relay-cards", "source": "figs/F4/f4-09-relay-cards.py", "function": "relay_cards", "labels": ["fig:grp-relay-cards"], "sha256": "0b701b4c9136a48de256bbbc60f2fe03f05f4b928a11d8825b3cfff929f98ad4", "kind": "structure", "alt": "Twenty cards in four rows of five, each with a number and a skeleton. 1 to 8 have one group: an OH, a C=O in a chain, a CHO, an acid, an ester, an NH2, an amide and an OH on a branched chain. 9 to 15 have two or more groups on a short chain. 16 is an acid with a double line and an OH, 17 a chain with Cl, a double line and an OH, 18 has three acids and an OH, 19 is a ring with OH and an amide, 20 is a ring with an acid and an ester."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-relay-cards", "source": "figs/F4/f4-09-relay-cards.py", "function": "relay_cards", "labels": ["fig:grp-relay-cards"], "sha256": "8105b21f284fea64afa06fd5d3804ca9f28834cf9da5e07d69976496d9b3cb79", "kind": "structure", "alt": "Twenty cards in four rows of five, each with a number and a skeleton. 1 to 8 have one group: an OH, a C=O in a chain, a CHO, an acid, an ester, an NH2, an amide and an OH on a branched chain. 9 to 15 have two or more groups on a short chain. 16 is an acid with a double line and an OH, 17 a chain with Cl, a double line and an OH, 18 has three acids and an OH, 19 is a ring with OH and an amide, 20 is a ring with an acid and an ester."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

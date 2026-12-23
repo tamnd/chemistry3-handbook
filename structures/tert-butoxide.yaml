@@ -1,0 +1,13 @@
+id: tert-butoxide
+name: 2-methylpropan-2-olate ion
+formula: C4H9O
+charge: -1
+smiles: "CC(C)(C)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, 0.5]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]

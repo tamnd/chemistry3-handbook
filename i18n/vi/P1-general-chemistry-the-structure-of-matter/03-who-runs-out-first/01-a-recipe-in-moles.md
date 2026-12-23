@@ -33,14 +33,14 @@ Khối lượng bằng nhau, số phân tử thì khác xa. Cứ một phân t�
 
 ## Từ phương trình ra gam
 
-Cái cân không đếm. Nó chỉ cân. Vì thế, công thức dùng cho cân phải có khối lượng mol, mà khối lượng mol thì tính từ công thức hoá học. Hãy lấy ammonia (amoniac), $\ce{NH3}$. Phần lớn phân bón trên thế giới bắt đầu từ chất này, và người ta làm ra nó từ nitrogen (nitơ) và hydrogen:
+Cái cân không đếm. Nó chỉ cân. Vì thế, công thức dùng cho cân phải có khối lượng mol, mà khối lượng mol thì tính từ công thức hoá học. Hãy lấy ammonia (amoniac), $\ce{NH3}$. Phần lớn phân bón trên thế giới bắt đầu từ chất này, và người ta làm ra nó từ nitơ (nitrogen) và hydrogen:
 
 $$ \ce{N2 + 3H2 -> 2NH3} $$
 
-Một mol nitrogen nặng 28,014 g. Ba mol hydrogen nặng $3 \times 2{,}016 = 6{,}048$ g. Hai mol ammonia nặng $2 \times 17{,}031 = 34{,}062$ g. Công thức dùng cho cân là đây: 28,014 g với 6,048 g cho ra 34,062 g. Bạn có thể lấy một nửa, hay lấy gấp nghìn lần. Tỉ lệ vẫn thế. @fig:lim-equation-to-grams xếp ba cách đọc phương trình thành ba hàng, hàng nọ dưới hàng kia.
+Một mol nitơ nặng 28,014 g. Ba mol hydrogen nặng $3 \times 2{,}016 = 6{,}048$ g. Hai mol ammonia nặng $2 \times 17{,}031 = 34{,}062$ g. Công thức dùng cho cân là đây: 28,014 g với 6,048 g cho ra 34,062 g. Bạn có thể lấy một nửa, hay lấy gấp nghìn lần. Tỉ lệ vẫn thế. @fig:lim-equation-to-grams xếp ba cách đọc phương trình thành ba hàng, hàng nọ dưới hàng kia.
 
 ::: figure fig:lim-equation-to-grams {fig=p1-03-equation-to-grams width=1}
-Một phương trình viết thành ba hàng. Bốn phân tử thành hai, và bốn mol thành hai. Số gam ở hai bên bằng nhau. Xanh có vạch trắng là nitrogen.
+Một phương trình viết thành ba hàng. Bốn phân tử thành hai, và bốn mol thành hai. Số gam ở hai bên bằng nhau. Xanh có vạch trắng là nitơ.
 :::
 
 Bây giờ hãy nhìn hàng giữa của @fig:lim-equation-to-grams. Bên trái có bốn mol, bên phải có hai. Có gì mất đi không? Không. Số mol ở đây đếm phân tử, mà phân tử thì bị tháo ra rồi lắp lại. Ở hàng trên, bên trái có tám nguyên tử, bên phải cũng tám. Nguyên tử còn đủ nên khối lượng còn đủ. Riêng số phân tử thì có thể thay đổi.
@@ -49,7 +49,7 @@ Bây giờ hãy nhìn hàng giữa của @fig:lim-equation-to-grams. Bên trái 
 Trong phản ứng, khối lượng giữ nguyên. Số nguyên tử của từng nguyên tố giữ nguyên. Số phân tử, và do đó số mol, thì không nhất thiết. Hai lát bánh mì và một lát phô mai là ba thứ, còn cái bánh kẹp chỉ là một.
 :::
 
-Người ta dùng công thức này ở một quy mô khó hình dung nổi. Theo ước tính của Cục Khảo sát Địa chất Hoa Kỳ, năm 2024 các nhà máy trên thế giới đã đưa khoảng 150 triệu tấn nitrogen vào ammonia [@usgsnitrogen2025]. Cứ 28,014 g nitrogen thì cần 6,048 g hydrogen. Vậy chỗ nitrogen ấy đã cần chừng 32 triệu tấn hydrogen, và lượng ammonia làm ra nặng chừng 182 triệu tấn. Bạn vừa tìm ra điều đó chỉ với một phương trình, hai khối lượng mol và một dòng trong một bản báo cáo.
+Người ta dùng công thức này ở một quy mô khó hình dung nổi. Theo ước tính của Cục Khảo sát Địa chất Hoa Kỳ, năm 2024 các nhà máy trên thế giới đã đưa khoảng 150 triệu tấn nitơ vào ammonia [@usgsnitrogen2025]. Cứ 28,014 g nitơ thì cần 6,048 g hydrogen. Vậy chỗ nitơ ấy đã cần chừng 32 triệu tấn hydrogen, và lượng ammonia làm ra nặng chừng 182 triệu tấn. Bạn vừa tìm ra điều đó chỉ với một phương trình, hai khối lượng mol và một dòng trong một bản báo cáo.
 
 ## Từ bột này sang bột kia
 
@@ -93,5 +93,5 @@ Lớp bọt nhìn theo ba cách. Ở giữa là các ion phản ứng: ba ion hy
 2. Theo phương trình ấy, \qty{0.20}{mol} sắt cần bao nhiêu mol oxygen?
 3. Methane cháy theo $\ce{CH4 + 2O2 -> CO2 + 2H2O}$. Đốt 16,0 g methane cần bao nhiêu gam oxygen?
 4. Một bạn nói: "Trong phương trình của ammonia, bốn mol thành hai. Vậy phải mất đi một nửa khối lượng." Bạn trả lời thế nào?
-5. Bạn có nitrogen và hydrogen, khối lượng bằng nhau. Bên nào nhiều phân tử hơn, và nhiều gấp mấy lần? Để làm ammonia, bên nào bị thiếu?
+5. Bạn có nitơ và hydrogen, khối lượng bằng nhau. Bên nào nhiều phân tử hơn, và nhiều gấp mấy lần? Để làm ammonia, bên nào bị thiếu?
 :::

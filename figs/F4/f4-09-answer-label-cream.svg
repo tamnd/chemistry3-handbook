@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure f4-09-answer-label-cream from figs/F4/f4-09-answer-label-cream.py, function answer_label_cream; fig:grp-answer-cream -->
-<metadata id="m3-figure">{"name": "f4-09-answer-label-cream", "source": "figs/F4/f4-09-answer-label-cream.py", "function": "answer_label_cream", "labels": ["fig:grp-answer-cream"], "sha256": "82eb4c4456a0bf642db3919c3d4deef9772085339dee41b5d317f3e306e3c1ca", "kind": "structure", "alt": "Four skeletons with bands under their groups. Propane-1,2-diol: three carbons with two OH. Octyl ethanoate: a chain of eight on the O of an ester. Hexadecan-1-ol: a chain of sixteen with OH at its end. Methyl 4-hydroxybenzoate: a ring with OH and, straight across, an ester with one carbon on the O."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-answer-label-cream", "source": "figs/F4/f4-09-answer-label-cream.py", "function": "answer_label_cream", "labels": ["fig:grp-answer-cream"], "sha256": "7197dd73f510d3cd316b9a77ef621101c864404402498c46fe93d4ae4523728a", "kind": "structure", "alt": "Four skeletons with bands under their groups. Propane-1,2-diol: three carbons with two OH. Octyl ethanoate: a chain of eight on the O of an ester. Hexadecan-1-ol: a chain of sixteen with OH at its end. Methyl 4-hydroxybenzoate: a ring with OH and, straight across, an ester with one carbon on the O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

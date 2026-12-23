@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure f4-09-alcohol-row from figs/F4/f4-09-alcohol-row.py, function alcohol_row; fig:grp-alcohols -->
-<metadata id="m3-figure">{"name": "f4-09-alcohol-row", "source": "figs/F4/f4-09-alcohol-row.py", "function": "alcohol_row", "labels": ["fig:grp-alcohols"], "sha256": "6ecdef14c9b9cb201749febb94d98804bf6d26b91447a2d49999fc492fffd790", "kind": "structure", "alt": "Five skeletons in a row, each OH with a blue band: methanol, a poison; ethanol, in wine; propan-1-ol; propan-2-ol, in hand gel; and propane-1,2,3-triol, which is glycerol, in creams."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-alcohol-row", "source": "figs/F4/f4-09-alcohol-row.py", "function": "alcohol_row", "labels": ["fig:grp-alcohols"], "sha256": "beddcf37374f0b471f24d28ae0ce757fb02d0d8a5e10e49d32302aa4ccaed0c9", "kind": "structure", "alt": "Five skeletons in a row, each OH with a blue band: methanol, a poison; ethanol, in wine; propan-1-ol; propan-2-ol, in hand gel; and propane-1,2,3-triol, which is glycerol, in creams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

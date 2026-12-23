@@ -18,7 +18,7 @@ You and an adult do this together. It takes two hours, and most of that is waiti
 
 The pictogram is the exclamation mark. It stands for the washing soda, which irritates the eyes, as a powder and in water.
 
-- **Wear:** you and the adult wear safety glasses the whole time, and gloves from the powder to the last rinse. The juice stains cloth.
+- **Wear:** you and the adult wear safety glasses the whole time, and gloves from the powder to the last rinse. The gloves are without latex, for example nitrile, if anybody at the table may have an allergy to latex. The juice stains cloth.
 - **Small children:** no child under six and no pet is in the room while you work. The powder is closed and put away at once after the weighing.
 - **An adult** cuts the cabbage and pours the warm water. It is never hotter than 50 °C.
 - **Work:** use open cups only, and no bottle with a lid, because a gas comes out of sparkling water. Never shake it, and never pull it into a syringe.
@@ -28,7 +28,7 @@ The pictogram is the exclamation mark. It stands for the washing soda, which irr
 - **The scale:** a small scale often has a button battery. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and the scale goes back where no small child can reach it. If a child has swallowed a battery, call the emergency number at once, and do not make the child vomit.
 - **A spill:** wipe it up with a wet cloth, with the gloves on.
 - **Throw away:** pour the cups into the sink while the water runs. The cabbage goes to the food waste.
-- **In an eye:** take out contact lenses, and rinse with running water for at least 15 to 20 minutes. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, and call the poison centre [@pubchem2026].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

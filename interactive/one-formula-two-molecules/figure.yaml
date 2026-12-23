@@ -1,0 +1,47 @@
+# S14, chapter 4. Ethanol and dimethyl ether, C2H6O both. You turn both at once and look for a turn that makes one into the other.
+# The still picture is figs/S14/s14-04-one-formula-two-molecules.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: mark
+    label: {en: "Mark: 0 nothing, 1 the O, 2 the H on the O", vi: "Đánh dấu: 0 không, 1 nguyên tử O, 2 nguyên tử H gắn với O"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Left: carbon atoms that O holds", vi: "Bên trái: số nguyên tử carbon mà O giữ"}
+    digits: 0
+  - key: right
+    label: {en: "Right: carbon atoms that O holds", vi: "Bên phải: số nguyên tử carbon mà O giữ"}
+    digits: 0
+say:
+  turn:
+    en: "Turn the two as you like. Oxygen holds one carbon on the left and two on the right, and no turn changes that."
+    vi: "Bạn xoay thế nào cũng được. Bên trái oxygen giữ một carbon, bên phải giữ hai, và không cách xoay nào đổi được điều đó."
+  oxygen:
+    en: "The ring marks the oxygen atom. On the left it is near one end of the row, on the right it is between the two carbon atoms."
+    vi: "Vòng tròn đánh dấu nguyên tử oxygen. Bên trái nó ở gần đầu dãy, bên phải nó nằm giữa hai nguyên tử carbon."
+  hydrogen:
+    en: "Only the left molecule has a hydrogen atom on its oxygen. This is ethanol."
+    vi: "Chỉ phân tử bên trái có một nguyên tử hydrogen gắn với oxygen. Đó là ethanol."
+# By hand from the names: CH3-CH2-OH and CH3-O-CH3.
+checks:
+  - in: {turn: 0, tilt: 0, mark: 0}
+    out: {left: 1, right: 2, say: turn}
+  - in: {turn: 90, tilt: -30, mark: 1}
+    out: {left: 1, right: 2, say: oxygen}
+  - in: {turn: -180, tilt: 90, mark: 2}
+    out: {left: 1, right: 2, say: hydrogen}

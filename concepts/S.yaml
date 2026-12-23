@@ -345,7 +345,7 @@
     vi: mạng tinh thể ion
   forms:
     en: [ionic lattices]
-  home: S14/02-give-and-take
+  home: S14/02-give-and-take/04-a-floor-of-plus-and-minus
   prerequisites: [ionic-bond]
 - id: state-symbol
   term:
@@ -353,7 +353,7 @@
     vi: kí hiệu trạng thái
   forms:
     en: [state symbols]
-  home: S14/02-give-and-take
+  home: S14/02-give-and-take/01-an-electron-moves-over
   prerequisites: [chemical-reaction]
 - id: crystal
   term:
@@ -375,7 +375,7 @@
     vi: cặp electron riêng
   forms:
     en: [lone pairs]
-  home: S14/04-sharing
+  home: S14/04-sharing/01-a-pair-for-two
   prerequisites: [electron]
 - id: double-bond
   term:
@@ -383,7 +383,7 @@
     vi: liên kết đôi
   forms:
     en: [double bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/03-two-pairs-three-pairs
   prerequisites: [covalent-bond]
 - id: triple-bond
   term:
@@ -391,7 +391,7 @@
     vi: liên kết ba
   forms:
     en: [triple bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/03-two-pairs-three-pairs
   prerequisites: [covalent-bond]
 - id: dative-bond
   term:
@@ -399,7 +399,7 @@
     vi: liên kết cho nhận
   forms:
     en: [dative bonds]
-  home: S14/04-sharing
+  home: S14/04-sharing/04-both-from-one
   prerequisites: [covalent-bond, lone-pair]
 - id: valence
   term:
@@ -407,7 +407,7 @@
     vi: hoá trị
   forms:
     en: [valences]
-  home: S14/04-sharing
+  home: S14/04-sharing/01-a-pair-for-two
   prerequisites: [covalent-bond]
 - id: tetrahedral-shape
   term:
@@ -415,7 +415,7 @@
     vi: dạng tứ diện
   forms:
     en: [tetrahedral shapes]
-  home: S14/06-the-shape-of-a-molecule
+  home: S14/06-the-shape-of-a-molecule/02-four-corners-of-a-cube
   prerequisites: [electron-pair-repulsion]
 - id: giant-covalent-structure
   term:

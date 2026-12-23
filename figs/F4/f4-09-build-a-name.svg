@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure f4-09-build-a-name from figs/F4/f4-09-build-a-name.py, function build_a_name; fig:grp-build -->
-<metadata id="m3-figure">{"name": "f4-09-build-a-name", "source": "figs/F4/f4-09-build-a-name.py", "function": "build_a_name", "labels": ["fig:grp-build"], "sha256": "954b5fde4fd9a4c02b5e3369e917f87baf11a0ea9f8076ffb3ae745f51950e98", "kind": "structure", "alt": "Five frames with the same skeleton of 4-hydroxypent-2-enoic acid. In frame 1 the acid group is marked: oic acid. In frame 2 the chain of five carbons is marked: pent, oic acid. In frame 3 the carbons have the numbers 1 to 5 from the acid. In frame 4 the double bond at 2 and the OH at 4 are marked, and the name is complete. In frame 5 the atoms are counted: C5H8O3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-build-a-name", "source": "figs/F4/f4-09-build-a-name.py", "function": "build_a_name", "labels": ["fig:grp-build"], "sha256": "01e6bc07d734e16f9ece2ece574172773c7ed084f9ac4097440a643e319d9f68", "kind": "structure", "alt": "Five frames with the same skeleton of 4-hydroxypent-2-enoic acid. In frame 1 the acid group is marked: oic acid. In frame 2 the chain of five carbons is marked: pent, oic acid. In frame 3 the carbons have the numbers 1 to 5 from the acid. In frame 4 the double bond at 2 and the OH at 4 are marked, and the name is complete. In frame 5 the atoms are counted: C5H8O3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

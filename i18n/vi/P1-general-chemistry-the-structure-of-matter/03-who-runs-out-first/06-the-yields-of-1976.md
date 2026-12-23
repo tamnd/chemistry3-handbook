@@ -23,9 +23,9 @@ Một chương trình đã đọc các bằng sáng chế mà Hoa Kỳ cấp nă
 
 **Việc của bạn.**
 
-1. **Hình dạng.** Vẽ cả hai hàng thành cột. Một nửa số sản phẩm nằm dưới hiệu suất chính giữa. Với mỗi hàng, hiệu suất chính giữa rơi vào bậc nào?
+1. **Hình dạng.** Vẽ cả hai hàng thành cột. Một nửa số sản phẩm nằm dưới trung vị, tức hiệu suất đứng chính giữa. Với mỗi hàng, trung vị rơi vào bậc nào?
 2. **Ai vắng mặt?** Bao nhiêu phần của các hiệu suất in là 20 phần trăm hoặc thấp hơn? Nhà hoá học ít thất bại đến thế sao?
-3. **Số tròn.** Trong các hiệu suất in, có 1888 số nguyên dưới 100, và 592 số trong đó tận cùng bằng 0 hoặc 5. Nếu mười chữ số cuối đều hay gặp như nhau thì bạn chờ đợi bao nhiêu số?
+3. **Số tròn.** Trong các hiệu suất in, có 1888 số nguyên dưới 100, và 592 số trong đó tận cùng bằng 0 hoặc 5. Nếu mười chữ số cuối đều hay gặp như nhau thì theo bạn có bao nhiêu số như thế?
 4. **Trên 100.** Các bằng sáng chế có 13 hiệu suất như vậy, chương trình có 202. Tinh thể ướt có giải thích được cả hai con số không?
 5. **Hai trường hợp.** Hãy tìm ra chương trình đã làm gì. Ở trường hợp 1, một phân tử A biến thành một phân tử sản phẩm, còn B chỉ giúp sức. B không bị dùng hết. Ở trường hợp 2, hai phân tử A và một phân tử B tạo thành hai phân tử sản phẩm. Hãy tự tính cả hai hiệu suất.
 
@@ -44,9 +44,9 @@ Hãy tự làm trước đã. Chúng tôi đếm bằng một chương trình ng
 Hai hàng của bảng. Mỗi cột là một bậc mười phần trăm, cột xanh gồm mọi hiệu suất trên 100.
 :::
 
-- **Hình dạng.** Cả hai hàng đều cao dần và cao nhất ở gần cuối. Hiệu suất in chính giữa là 70 phần trăm, hiệu suất tính chính giữa là 73.
+- **Hình dạng.** Cả hai hàng đều cao dần và cao nhất ở gần cuối. Trung vị của hiệu suất in là 70 phần trăm, của hiệu suất tính là 73.
 - **Ai vắng mặt.** Có 120 trên 2333, tức 5 phần trăm. Nhưng bằng sáng chế chỉ trưng ra những gì làm được. Phản ứng chỉ cho toàn nhựa đen thì không có trong đó. Vậy đây là bức tranh của các hiệu suất đã in, không phải của mọi phản ứng mà người ta từng làm.
-- **Số tròn.** Bạn chờ đợi hai chữ số trong mười, tức 378. Thực tế có 592. Có vẻ như một số tác giả đã làm tròn đến bội số gần nhất của 5, nên số in 75 có thể là 73 hay 77.
+- **Số tròn.** Nếu đều nhau thì đó là hai trong mười chữ số, tức 378 số. Thực tế có 592. Có vẻ như một số tác giả đã làm tròn đến bội số gần nhất của 5, nên số in 75 có thể là 73 hay 77.
 - **Trên 100.** Chương trình chẳng có tinh thể ướt nào của riêng nó. Nó đọc cùng những bằng sáng chế ấy, mà lại có số hiệu suất trên 100 nhiều gấp mười lăm lần. Phần lớn các hiệu suất này hẳn sinh ra từ cách nó tính.
 - **Hai trường hợp.** Chương trình đã lấy lượng sản phẩm chia cho lượng chất nhỏ nhất trong danh sách. Ở trường hợp 1, đó là lượng của chất giúp sức, và $42{,}5/0{,}581$ là chừng 73. Chất phản ứng hết là A, và hiệu suất là $42{,}5/49{,}9$, tức 85 phần trăm. Ở trường hợp 2, hai thương là $1{,}519/2 = 0{,}760$ và $0{,}749/1 = 0{,}749$. Vậy B là chất phản ứng hết, đúng như chương trình nghĩ. Nhưng mỗi lần phản ứng cho *hai* phân tử sản phẩm. Lượng được hứa là 1,498 mol, và hiệu suất là 99,8 phần trăm.
 
@@ -61,5 +61,5 @@ Vậy một cái máy đã đọc hàng nghìn bản hướng dẫn vẫn mắc 
 ## Thay đổi một điều
 
 - Bỏ hết các hiệu suất trên 100 ở hàng thứ hai. Bây giờ hình dạng của nó có giống hàng thứ nhất không? Những lỗi nào của chương trình vẫn còn trong đó mà không có gì báo cho bạn?
-- Giả sử một chuỗi có ba bước, bước nào cũng có hiệu suất in chính giữa. Hiệu suất của cả chuỗi là bao nhiêu?
+- Giả sử một chuỗi có ba bước, bước nào cũng có hiệu suất bằng trung vị của hiệu suất in. Hiệu suất của cả chuỗi là bao nhiêu?
 - Hãy hỏi một người hay nấu ăn hay làm đồ thủ công xem họ làm hỏng bao nhiêu lần. Rồi hỏi họ kể chuyện hỏng ấy cho người khác bao nhiêu lần.
