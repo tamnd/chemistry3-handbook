@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure e1-08-four-actors-circle from figs/E1/e1-08-four-actors-circle.py, function circles; fig:lau-circle -->
-<metadata id="m3-figure">{"name": "e1-08-four-actors-circle", "source": "figs/E1/e1-08-four-actors-circle.py", "function": "circles", "labels": ["fig:lau-circle"], "sha256": "188c12d45d850071451e80c1e5824cb3d961f2be14547bcdfec211c83fed162a", "kind": "drawing", "alt": "Three circles of the same size, each cut in four pieces: chemistry, warmth, time and movement. In the boil wash warmth is the largest piece, at 40 °C with a modern powder it is chemistry, and by hand it is movement."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-four-actors-circle", "source": "figs/E1/e1-08-four-actors-circle.py", "function": "circles", "labels": ["fig:lau-circle"], "sha256": "8825990247a10125f250aae8825de3baa5469f527634d1d886de8bf5e3fd4963", "kind": "drawing", "alt": "Three circles of the same size, each cut in four pieces: chemistry, warmth, time and movement. In the boil wash warmth is the largest piece, at 40 °C with a modern powder it is chemistry, and by hand it is movement."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
