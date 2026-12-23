@@ -103,7 +103,7 @@ Choose the molecule and its surroundings. The bar shows the share of enol, and t
 How does the instrument see two forms? In A2 you met protons that change their place so fast that only a mean is seen (@sec:exh-mean-place). Here the change is slow for the instrument. Each form lives long enough to give its own lines. @fig:alp-spectrum shows where they are.
 
 ::: figure fig:alp-spectrum {fig=o2-06-acac-spectrum width=1}
-The proton spectrum of pentane-2,4-dione, drawn from the places and heights of an open spectrum [@commonsacac2020]. Blue lines belong to the enol, brown lines to the ketone. The OH of the enol stands far to the left, at 15.3 ppm.
+The proton spectrum of pentane-2,4-dione, drawn from the places and heights of an open spectrum [@commonsacac2020]. Blue lines belong to the enol, brown lines to the ketone. The OH of the enol stands far to the left, at 15.3 ppm. It is low and wide, and we drew its height by eye.
 :::
 
 The enol has a $\ce{CH}$ at 5.3 ppm, two $\ce{CH3}$ groups that look alike at 1.8 ppm, and its OH at 15.3 ppm. An H atom in a strong hydrogen bond is poor in electrons, so it stands that far to the left. The ketone has its $\ce{CH2}$ at 3.4 ppm and its $\ce{CH3}$ groups at 2.0 ppm.

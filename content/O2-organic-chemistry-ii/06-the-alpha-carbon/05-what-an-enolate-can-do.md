@@ -23,7 +23,7 @@ Look once more at the product. It has one alpha hydrogen left between the two C=
 Let the alpha carbon have four different groups, as in (*R*)-2-methylcyclohexan-1-one. The ketone has a hand, and it turns the plane of light. Put it in water with a little base. Nothing seems to happen: the same substance, the same mass, no new spot on a plate. But the turning of the light gets smaller and smaller, and at last it is zero.
 
 ::: figure fig:alp-hand {fig=o2-06-hand-gets-lost width=1}
-The base takes the H atom at the centre, and the enolate is flat there. A proton can come back from above or from below. One way gives the old hand, the other gives the new one.
+The base takes the H atom at the centre, and the enolate is flat there. A proton can come back from the front or from behind. One way gives the old hand, the other gives the new one.
 :::
 
 The enolate is flat at the alpha carbon, for the carbon atom is part of a double bond. A flat place has no hand (@sec:mir-flat). When the proton comes back, it has the choice between two sides. For the enolate of this ring the two sides are mirror images, so both are equally good (@law:mir-hand-needs-a-hand). Half of the molecules get the old hand and half the new one.
