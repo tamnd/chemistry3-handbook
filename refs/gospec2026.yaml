@@ -9,3 +9,4 @@ open: true
 note: "The rules of the language Go: what each word does, what is refused, and what is left open."
 uses:
   F5/01: "The words of Table B for the first chapter: a declaration with :=, the kinds string, int, float64, rune and byte, for, if, switch, slices, maps and their missing entries, and the order of a map that is not fixed."
+  F5/13: "A processor may join a multiplication and an addition and round once."

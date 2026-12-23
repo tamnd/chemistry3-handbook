@@ -9,3 +9,4 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | File | Chapter | Made by | What is in it |
 | --- | --- | --- | --- |
 | `01-ten-labels.txt` | 1 | invented | ten formulas as typed on labels, one on each line; the 4th has a zero for the letter O and the 8th has a bracket that is never closed |
+| `13-made.txt` | 13 | computed | the SHA-256 checksums of the five files that `cmd/13-rebuild` makes from `data/P4/frere-enzyme` with the seed 1921 |

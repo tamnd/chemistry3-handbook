@@ -1,0 +1,11 @@
+key: backblaze2025
+type: web
+title: "Backblaze Drive Stats for 2024"
+publisher: Backblaze
+year: 2025
+url: "https://www.backblaze.com/blog/backblaze-drive-stats-for-2024/"
+accessed: 2026-12-24
+open: true
+note: "How many of about 300,000 hard drives of one company failed in 2024."
+uses:
+  F5/13: "1.57 percent of the drives failed in 2024, and the advice to have a copy and to test it."
