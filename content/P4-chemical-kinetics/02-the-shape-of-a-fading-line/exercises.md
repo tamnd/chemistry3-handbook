@@ -82,7 +82,7 @@ A straight tank with a hole is 20 cm high and runs empty in 20 minutes. Compute 
 ## A long evening
 
 ::: exercise exr:fad-quarters-and-tenths {level=3 kind=derivation views=true}
-You do not have to use halves. Let $t_1$ be the time from 1 to the part $f$, and $t_2$ the time from $f$ to $f^2$. Show that $t_2/t_1 = f^{1-n}$. Test it with $f = \tfrac{1}{2}$. Then draw the ratio against the order for $f = \tfrac{3}{4}$, $\tfrac{1}{2}$ and $\tfrac{1}{10}$ in one graph. Each time is good to 3 percent. Which $f$ gives the best order? Which $f$ would you really use, if your signal cannot be read below 10 percent?
+You do not have to use halves. Let $t_1$ be the time from 1 to the part $f$, and $t_2$ the time from $f$ to $f^2$. Show that $t_2/t_1 = f^{1-n}$. Test it with $f = \tfrac{1}{2}$. Then draw the ratio against the order for $f = \tfrac{3}{4}$, $\tfrac{1}{2}$ and $\tfrac{1}{10}$ in one graph. Each time is good to 3 percent. Which $f$ gives the best order? Which $f$ would you use, if your signal cannot be read below 10 percent?
 :::
 
 ::: exercise exr:fad-order-that-moves {level=3 kind=data}

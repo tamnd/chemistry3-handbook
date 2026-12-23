@@ -18,18 +18,19 @@ Water runs out of a small hole in a plastic bottle, and a phone films the level 
 
 - **An adult makes the hole, before the lab, with a drawing pin.** The bottle is empty and dry, its cap is on, and it lies on a board. The pin goes toward the board. The other hand holds the bottle at its neck and is never behind the place or beside it.
 - **Never a hot nail, a drill, a knife or scissors.** A bottle slips, and a hot nail burns the hand and makes smoke.
-- **Count the pins** before and after, and put them back into their box at once. If somebody has swallowed a pin, call the emergency number at once.
+- The adult counts the pins before and after, and puts them back into their box at once. If somebody has swallowed a pin, call the emergency number at once.
 - **Which bottle:** an empty bottle of a drink, made of thin clear plastic. Never glass, and never a bottle that held a cleaner. No bottle with a sports cap, because a small child can swallow its parts.
 - **The cap is off while the water runs.** Nobody squeezes the bottle.
 - **Water on the floor is slippery.** Work in the sink, or in a wide basin on the floor of a bathroom. Wipe up drops at once. No socket, no cable and no device that is plugged in is near. The phone runs on its battery and stands where no water reaches it.
 - **Not for drinking.** Nobody drinks from this bottle, not now and not later.
+- **Safety glasses:** the adult puts them on before the pin goes in. Water from the tap needs none.
 - **Under 14 years:** an adult stays with you. No child under six years and no animal is in the room.
-- **Afterwards** pour the water down the sink or give it to the plants. The bottle goes to the recycling.
+- When you are done, pour the water down the sink or give it to the plants. The bottle goes to the recycling.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 
 :::
 
-**On the table.** You need an empty bottle of 1.5 litres with a smooth, straight side, sticky tape, a ruler, a pen that writes on tape, a jug with water that stood in the room for an hour, and a phone. You also need a sink or a wide basin that holds two litres and is longer than 25 cm, because the jet flies up to 15 cm.
+**On the table.** You need an empty bottle of 1.5 litres with a smooth, straight side. You need sticky tape, a ruler, a pen that writes on tape and a phone, and a jug with water that stood in the room for an hour. You also need a sink or a wide basin that holds two litres and is longer than 25 cm, because the jet flies up to 15 cm.
 
 **Before the lab.** The adult makes one hole, about 3 cm above the foot, where the side is straight. Then the adult dries the place and puts a piece of tape over the hole. Put a long strip of tape beside the hole, from bottom to top. Mark the height of the hole with 0, and then every centimetre up to 16. If your bottle has no straight side up to 16 cm, take the height that you have, and use a start, its half and its quarter. @fig:fad-lab-bottle-setting shows the marks.
 
@@ -66,7 +67,7 @@ The bottle in the basin. The marks count from the hole and not from the foot. Th
 5. **The hole.** From the slope of $\sqrt{h}$ you get $k$, and @eq:fad-bottle gives $f\,a$. You need the area $A$ of the bottle: measure around it with a strip of paper. How wide is your hole?
 
 ::: figure fig:fad-lab-example-heights {fig=p4-02-lab-example-heights width=1}
-The invented first run in the three views, with a straight line through each. Below each view is what the line leaves over. Only the root comes close to a line, and even there the rest is not quite random.
+The invented first run in the three views, with a straight line through each. Below each view is what the line leaves over. Only the root comes close to a line, and even there the rest has a pattern.
 :::
 
 **What the invented set gives.** $T_1 = 474$ s and $T_2 = 375$ s, so the ratio is 0.79 and the order is 0.66. A mark can be read to about half a millimetre, and near 4 cm the level needs 6 s for that. So $T_1$ is good to about 1 percent and $T_2$ to 2, and the order to 0.03. The line for $h$ misses points by up to 7 percent of the range, the line for $\ln h$ by 4, and the line for $\sqrt{h}$ by 2. The two runs from 8 to 4 cm took 375 and 365 s. They differ by 3 percent, and a mark that one person reads two times can do this.

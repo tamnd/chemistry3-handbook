@@ -11,7 +11,7 @@ Four ways to an order, what each of them asks of you, and where each one is blin
 :::
 
 - **Initial rates.** Mix, take the first slope, change one partner, mix again (@sec:the-first-minutes). You know everything that is in the flask. But each point costs a run, and you never see what a product does later.
-- **Half-lives.** Read two times from one run. No fit, no unit, no knowledge of $k$. But you must follow the run to a quarter, and one partner must fade alone.
+- **Half-lives.** Read two times from one run. No fit, no unit, no knowledge of $k$. But you must follow the run to a quarter, and only one partner may fade.
 - **The whole run.** Lay each integrated law on all the points and look at what is left over. This uses everything that you measured. But two laws can look the same if the run is short.
 - **Isolation.** Put all partners but one in excess, and undo it later. It turns a hard case into an easy one. But one run says nothing about the partners in excess.
 
@@ -64,7 +64,7 @@ A person draws $\ln c$ and says "nearly straight". Nearly everything is nearly s
 
 Now a real story, and one in which careful people came to a conclusion that we cannot follow.
 
-Crystal violet is a dye. Its ion has a positive charge spread over three rings, and that makes it deep violet. Hydroxide can sit down on the carbon in the middle. Then the three rings no longer work together, and the colour is gone. So a photometer sees the reaction by its fading.
+Crystal violet is a dye. Its ion has a positive charge spread over three rings, and that makes it violet. Hydroxide can sit down on the carbon in the middle. Then the three rings no longer work together, and the colour is gone. So a photometer sees the reaction by its fading.
 
 ::: figure fig:fad-dye-that-fades {fig=p4-02-dye-that-fades width=1}
 The violet ion, $\ce{C25H30N3+}$, takes up a hydroxide on the carbon in the middle, and the violet is gone.
@@ -85,7 +85,7 @@ The three constants at 21 °C against the hydroxide [@salahudeen2020], with a st
 
 And now comes the step to look at. The paper takes the *constant half-life* as a sign that the *whole* reaction has order one. If the sum is one and the hydroxide has 0.76, then the dye gets what is left, $1 - 0.76 = 0.24$.
 
-Do you see it? A constant half-life in a large excess speaks of the dye alone. The hydroxide does not move in a run, so it cannot show itself in the half-life. The straight lines say that the dye has the order one. With this and the 0.76 the sum is about 1.8.
+Do you see it? A constant half-life in a large excess speaks of the dye only. The hydroxide does not move in a run, so it cannot show itself in the half-life. The straight lines say that the dye has the order one. With this and the 0.76 the sum is about 1.8.
 
 Can the dye have the order 0.24 all the same? The paper's own data answer. With that order the second half-life would be $2^{-0.76} = 0.59$ of the first. They found it equal. The curve itself, looked at with @eq:fad-order-from-halves, rules it out.
 

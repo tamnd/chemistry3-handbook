@@ -4,7 +4,7 @@ title: Two partners that both matter
 
 Twelve cups and ten saucers stand on a table, and somebody carries them away in pairs. After five pairs there are seven cups and five saucers. After nine there are three cups and one saucer. The two rows get shorter by the same number each time. So the *difference* stays two, from the first pair to the last.
 
-This is the key to the case in which neither partner is in excess. Two things change, but they are tied together. You need only one of them.
+This opens the case in which neither partner is in excess. Two things change, but they are tied together. You need only one of them.
 
 ## The logarithm of a quotient {#sec:fad-quotient}
 
@@ -15,11 +15,7 @@ In each second both partners lose the same, $r$. So
 $$ \frac{\mathrm{d}\ln[\ce{B}]}{\mathrm{d}t} = -\frac{r}{[\ce{B}]} = -k[\ce{A}], \qquad \frac{\mathrm{d}\ln[\ce{A}]}{\mathrm{d}t} = -\frac{r}{[\ce{A}]} = -k[\ce{B}]. $$
 The logarithm of A falls with the amount of B, and the other way round. Take the second line from the first:
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\ln\frac{[\ce{B}]}{[\ce{A}]} = k\left([\ce{B}] - [\ce{A}]\right) = kD. $$
-On the right stands the difference, and the difference does not change. So the logarithm of the quotient grows at a constant speed.
-:::
-
-::: law law:fad-two-partners (Two partners, neither in excess) {evidence=convention lean="none: the derivation is two derivatives"}
-For $\ce{A + B -> P}$ with $r = k[\ce{A}][\ce{B}]$ and different starts,
+On the right stands the difference, and the difference does not change. So the logarithm of the quotient grows at a constant speed:
 $$ \ln\frac{[\ce{B}]}{[\ce{A}]} = \ln\frac{[\ce{B}]_0}{[\ce{A}]_0} + k\left([\ce{B}]_0 - [\ce{A}]_0\right)t. $$ {#eq:fad-two-partners}
 :::
 

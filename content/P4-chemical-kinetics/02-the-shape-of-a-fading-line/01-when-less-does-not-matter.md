@@ -6,7 +6,7 @@ A small ferry takes twenty people over a river, and it goes four times in an hou
 
 Late in the evening seven people wait. The ferry goes with seven.
 
-This is all that there is to order zero. It is not a strange kind of reaction. It is a full ferry, and it ends when the ferry is no longer full.
+This is all that there is to order zero. It is not a strange reaction. It is a full ferry, and it ends when the ferry is no longer full.
 
 ## Full places {#sec:fad-full-places}
 
@@ -70,7 +70,7 @@ A substance in the blood with an enzyme that is full (left), and one with an enz
 
 There is another way to get order zero, and you have seen it. In the iodine clock the vitamin C falls on a line (@sec:what-the-clock-measures). No place is full there. The vitamin C waits for iodine, and the iodine comes from a slow step in which no vitamin C takes part. Such a line does not bend at its end. It breaks off, and the glass turns blue at once.
 
-So look at the last tenth of a straight line. If it bends, something was full and is getting empty. If it ends like a cut thread, the substance was never asked how fast it wants to go. Both have order zero in the middle of the run. The end tells them apart, and this is not the last time in this chapter that the end does.
+So look at the last tenth of a straight line. If it bends, something was full and is getting empty. If it ends like a cut thread, the substance had no part in the slow step. Both have order zero in the middle of the run. The end tells them apart, and this is not the last time in this chapter that the end does.
 
 ::: check chk:when-less-does-not-matter
 1. In a pure order zero, how much of the whole time does the last quarter of the substance need?

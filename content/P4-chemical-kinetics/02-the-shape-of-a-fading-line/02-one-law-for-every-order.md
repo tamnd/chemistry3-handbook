@@ -52,7 +52,7 @@ For order zero this is two half-lives, and for order one half it is 3.4 of them.
 How long until a tenth is left, and until a hundredth, counted in half-lives, for six orders. Order two needs 99 half-lives for a hundredth. For order three it would be 3333, far outside the picture.
 :::
 
-Does any substance really end? No. @sec:fad-two-zeros told you why: a law of order one half holds only as long as nothing else gets in its way, and near zero something always does. But a bottle of water can end. We come to it in a moment.
+Does any substance come to such an end? No. @sec:fad-two-zeros told you why: a law of order one half holds only as long as nothing else gets in its way, and near zero something always does. But a bottle of water can end. We come to it in a moment.
 
 ## Two halves tell the order {#sec:fad-half-lives}
 
@@ -108,7 +108,7 @@ A rate has the unit mol/(L s), whatever its law. So $k = r/c^n$ must carry the r
 The unit of $k$ for five orders. Each half step in the order takes a root of a concentration out of the unit.
 :::
 
-This also means that you may not compare two constants of different orders. "0.5 per second is larger than 0.2 L/(mol s)" says nothing, just as "5 metres are more than 3 hours" says nothing. Compare the half-lives at the same start, or the rates at the same concentration.
+This also means that you may not compare two constants of different orders. "0.5 per second is larger than 0.2 L/(mol s)" says nothing, as "5 metres are more than 3 hours" says nothing. Compare the half-lives at the same start, or the rates at the same concentration.
 
 ## A bottle of order one half {#sec:fad-bottle}
 
@@ -117,7 +117,7 @@ Now the water. Did you write down your guess?
 Why does the water run fast at first and then slower? The water above pushes the water at the hole. Think of a small bit of water that goes from the surface, at the height $h$ above the hole, to the hole itself. It ends with the same energy as a drop that fell through $h$: $\tfrac{1}{2}mv^2 = mgh$. So it leaves with $v = \sqrt{2gh}$. The speed goes with the *root* of the height.
 
 ::: derivation der:fad-bottle (The height in a bottle with a hole) {lean="none: a balance of volumes and one power of the height"}
-The hole has the area $a$. The jet gets narrower just outside it, so only a part $f$ of the area counts, for a sharp hole about 0.6. In a short time $\mathrm{d}t$ the volume $f\,a\sqrt{2gh}\,\mathrm{d}t$ leaves. In the bottle, with the area $A$, the surface falls by $\mathrm{d}h$, and the two volumes are the same:
+The hole has the area $a$. The jet gets narrower outside it, so only a part $f$ of the area counts, for a sharp hole about 0.6. In a short time $\mathrm{d}t$ the volume $f\,a\sqrt{2gh}\,\mathrm{d}t$ leaves. In the bottle, with the area $A$, the surface falls by $\mathrm{d}h$, and the two volumes are the same:
 $$ \frac{\mathrm{d}h}{\mathrm{d}t} = -\frac{f\,a}{A}\sqrt{2g}\;h^{1/2} = -k\,h^{1/2}. $$ {#eq:fad-bottle}
 This is @eq:fad-any-order with $n = \tfrac{1}{2}$, so $\sqrt{h} = \sqrt{h_0} - \tfrac{1}{2}kt$.
 :::
@@ -128,7 +128,7 @@ The root falls on a line and reaches zero at the time $T$. After half of this ti
 Above, the bottle at five equal steps of time: the drops of the level get smaller, and the last bit goes slowly. Below, the height and its root. After half of the time a quarter of the height is left. Computed for an ideal bottle.
 :::
 
-Is this chemistry? No molecule breaks up here, and nobody would look for half a molecule in the bottle. That is the point. An order says how a speed depends on an amount. It does not say *why*. The bottle gets its one half from falling water. A gas whose molecules split in two on a metal can get the same one half from something quite different, and in Chapter 10 a chain of steps will give us three halves. From the curve alone you could not tell the bottle from the gas.
+Is this chemistry? No molecule breaks up here, and nobody would look for half a molecule in the bottle. That is the point. An order says how a speed depends on an amount. It does not say *why*. The bottle gets its one half from falling water. A gas whose molecules split in two on a metal can get the same one half from something else, and in Chapter 10 a chain of steps will give us three halves. From the curve you could not tell the bottle from the gas.
 
 ::: check chk:one-law-for-every-order
 1. For order three, which power of $c$ runs on a line, and does it go up or down?
