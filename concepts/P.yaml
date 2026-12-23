@@ -1243,13 +1243,13 @@
     vi: phản ứng đơn phân tử
   forms:
     en: [unimolecular reactions]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/01-the-puzzle
   prerequisites: [molecularity]
 - id: fall-off
   term:
     en: fall-off
     vi: vùng suy giảm của hằng số tốc độ
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/03-falling-off
   prerequisites: [unimolecular-reaction]
 - id: third-body
   term:
@@ -1257,7 +1257,7 @@
     vi: hạt thứ ba
   forms:
     en: [third bodies]
-  home: P4/09-a-molecule-alone
+  home: P4/09-a-molecule-alone/05-a-third-partner
   prerequisites: [elementary-step]
 - id: chain-length
   term:

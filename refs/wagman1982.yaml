@@ -11,12 +11,13 @@ accessed: 2026-12-23
 open: true
 note: The last edition of the tables of the Bureau, in kilojoules at 25 degrees Celsius. It is free to read, but its tables have a copyright notice, so this book cites single values and prints no table from it.
 uses:
-  P4/15: "The Gibbs energies of iodide, HOI, hydrogen peroxide and hydroxide in water, for the way back of the first step of the clock."
   A1/03: "The Gibbs energies of sodium carbonate with ten waters and with one, of sodium hydrogencarbonate, and of iodide and iodine in water, for the balances with the air at 25 °C."
   I1/01: The heats and entropies behind the potentials of perchlorate, perbromate and periodate.
   I1/02: The heats of formation of the atoms, of the ions in the gas and in water, and of the salts.
   I1/03: The Gibbs energies behind the Latimer lines and the Frost maps.
   I1/04: Single values of heats, of hydrides, ions, atoms and both waters.
+  I1/05: "The heats of the three steps from metal to ion in water for five metals, and the entropies of the ions."
   I1/06: The heats, Gibbs energies and entropies of the salts of five metals.
   I1/10: "The Gibbs energies of the ions of sulfur behind its map in acid and in base."
   I1/12: "The heats of formation of the atoms F, Cl, C, Si and P and of eight gaseous fluorides and chlorides, and the solid XeF4, -261.5 kJ/mol. Read on the page images."
+  P4/15: "The Gibbs energies of iodide, HOI, hydrogen peroxide and hydroxide in water, for the way back of the first step of the clock."
