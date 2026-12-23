@@ -4219,3 +4219,13 @@ entries:
     home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: ionic term
+    vi: số hạng ion
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: valence bond
+    vi: 
+    home: Q1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
