@@ -42,4 +42,4 @@ Chapter 3 sets the same prices for ions in water and turns them into volts. Chap
 
 1. Nobody has seen $\ce{NaCl2}$, and we say that it cannot last. What would you have to be shown to change your mind?
 2. A model that is wrong by 4 percent, and always on the same side, can be more useful than one that is wrong by 2 percent on either side. Is this true?
-3. A child asks why salt is $\ce{NaCl}$, and somebody answers that sodium likes to give one electron away. What would you say instead, in one sentence?
+3. A child asks why salt is $\ce{NaCl}$, and somebody answers that sodium "gives one electron away to be happy". What would you say instead, in one sentence?
