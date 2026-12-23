@@ -28,12 +28,12 @@ Cotton grows on a bush. It looks like white fluff. People twist it into thread.
 White milk runs out of the bark.
 :::
 
-Rubber can come from a tree. A worker cuts the bark a little. White milk drops into a cup.
+Rubber can come from a tree. A worker cuts the bark a little. White milk drops into a cup. It is not milk to drink.
 
 Look round the room. Which three things come from a plant?
 
 ::: note {for=parents}
-Ask: Which plant was this? Do not say: All cloth grows on plants. The rubber tree is a story and not a thing to try, because the white milk of some plants hurts the skin and the eyes [@wikipediaeuphorbia2026]. Many boots today are made of rubber or plastic that begins with oil.
+Ask: Which plant was this? Do not say: All cloth grows on plants. The rubber tree is a story and not a thing to try, because the white milk of some plants hurts the skin and the eyes [@wikipediaeuphorbia2026]. Nobody cuts a plant or touches its white milk. Many boots today are made of rubber or plastic that begins with oil.
 :::
 
 ::: check chk:from-plants

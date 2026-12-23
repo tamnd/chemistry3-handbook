@@ -1,6 +1,6 @@
 """S1, Chapter 10, fig:frm-clay-to-cup. Wet clay, a wheel with a worker, and a cup from the oven."""
 
-from _s1 import Art, box, oval, page, person, strip, thing
+from _s1 import Art, box, oval, page, person, strip, tube
 from _s1_10 import clay, floor, hat, rawcup
 
 from chb.figlib import FULL, figure
@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s1-10-clay-to-cup", size=(FULL, 2.6), kind="story",
-        alt="Three pictures. One: a lump of wet brown clay. Two: a worker makes a cup of clay on a wheel that turns. Three: a white cup with a handle.")
+        alt="Three pictures. One: a lump of wet brown clay. Two: a worker makes a cup of clay on a wheel that turns. Three: a brown cup with a handle.")
 def clay_to_cup(c):
     page(c, FULL, 2.6)
     b1, b2, b3 = strip(c, 3, FULL, 2.6)
@@ -28,4 +28,6 @@ def clay_to_cup(c):
         p.dot((h, 3.05), 0.24, "#F4CFA6", width=1.1)
     q.stroke([(-1.25, 1.35), (-0.6, 1.08), (0.4, 1.05)], "#2B2B33", 1.6)
     q.shape([(0.75, 1.1), (0.35, 0.93), (0.35, 1.2)], "#2B2B33", None)
-    thing(Art(c, ((b3[0] + b3[2]) / 2 - 0.2, 0.95), 1.7), "cup", "pottery")
+    q = Art(c, ((b3[0] + b3[2]) / 2 - 0.2, 0.95), 1.7)
+    q.shape(tube([(0.62, 1.3), (1.12, 1.25), (1.1, 0.65), (0.55, 0.5)], 0.2), "#C9825F", "#6E3F2B", 1.2)
+    rawcup(q, fill="#C9825F")

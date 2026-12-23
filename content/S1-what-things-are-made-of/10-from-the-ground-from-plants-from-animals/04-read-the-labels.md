@@ -4,7 +4,7 @@ title: Read the labels
 
 Most clothes have a small label. It says what they are made of. So you can find the way back.
 
-**Your guess.** Take three cards: a cotton bush, a sheep and an oil pump. Which card do your clothes need most often?
+**Your guess.** The grown-up has three cards for you. They show a cotton bush, a sheep and an oil pump. Which card do your clothes need most often?
 
 ::: lab lab:frm-labels (What does the label say?) {kind=home kit=kitchen adult=true materials="cloth 5 pieces, paper 4 pieces"}
 
@@ -13,7 +13,7 @@ Most clothes have a small label. It says what they are made of. So you can find 
 This box is for the adult. No person has tested this lab yet, so try it first without the child.
 
 - **Whom to call:** the emergency number and the poison centre of your country. Write the numbers here before you start: ______. A child who chokes or cannot breathe needs the emergency number at once [@poisoncontrolfirstaid2026].
-- **Stay:** you are beside the child from the first step to the last. No child under three is at the table.
+- **Stay:** you are in arm's reach from the first step to the last. No child under six is in the room.
 - **The clothes:** choose five clean pieces, such as a shirt, a jumper, trousers, a towel and a sock. Take only pieces with a label that you can read. Take none with a cord, a belt or a hood string, and no scarf, because these can pull tight round a neck.
 - **Buttons:** pull at each button before the lab. Leave out a piece with a loose button or loose beads, because small parts block the throat of a child.
 - **Covers:** take off every thin plastic cover and put it away before the child comes, because it can stop the breath.
@@ -42,7 +42,7 @@ This list helps the grown-up.
 |---|---|
 | cotton | the cotton bush |
 | wool | the sheep |
-| polyester, nylon, acrylic | the oil pump |
+| polyester, polyamide (nylon), acrylic, elastane | the oil pump |
 
 :::
 
@@ -51,7 +51,7 @@ Which card has the most marks? Was your guess right?
 Each home has other clothes. So your sheet can look different from the sheet of a friend.
 
 ::: note {for=parents}
-Ask: Where did this one begin? Do not say: Wrong card. A name that is not on the list, such as linen or viscose, comes from a plant, and the cotton card can stand for it. Silk comes from an animal.
+Ask: Where did this one begin? Do not say: Wrong card. Linen and viscose come from a plant, and the cotton card can stand for them. Silk comes from an animal. Another name? Say: we do not know this one yet.
 :::
 
 ::: check chk:read-the-labels

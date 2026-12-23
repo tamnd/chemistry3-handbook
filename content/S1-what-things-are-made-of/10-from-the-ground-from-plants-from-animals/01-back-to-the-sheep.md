@@ -25,7 +25,7 @@ One worker washes the wool. One worker twists it into yarn. The yarn gets a red 
 The last worker knits the jumper. Then it goes to the shop.
 
 ::: note {for=parents}
-Ask: And before that? Do not say: From the shop. Today machines do most of this work, and people run the machines. Knitted things can also be made of cotton or of plastic, so the label tells you more than the look.
+Ask: And before that? Do not say: From the shop. Today machines do most of this work, and people run the machines. Knitted things can also be made of cotton or of plastic, so the label tells you more than the look. A hand lens stays indoors with you and never points at the Sun, because it can burn the eye and start a fire.
 :::
 
 ::: check chk:back-to-the-sheep
