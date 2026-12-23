@@ -1,0 +1,11 @@
+title: "Nhiệt kế cho bạn biết điều gì?"
+budget: 46
+concepts: [thermal-equilibrium, state-function]
+figures: [p3-01-opening-three-on-a-table, p3-01-blocks-share-heat, p3-01-what-is-equal, p3-01-three-views-warm-hand, p3-01-heat-leaves-the-hand, p3-01-hand-and-thermometer, p3-01-third-body, p3-01-check-ice-on-two-boards, p3-01-two-liquids-disagree, p3-01-constant-volume-thermometer, p3-01-gas-line-to-zero, p3-01-three-scales, p3-01-cold-end-of-the-line, p3-01-ladder-of-temperatures, p3-01-check-read-the-ratio, p3-01-border-of-a-cup, p3-01-open-closed-isolated, p3-01-two-numbers-enough, p3-01-cut-in-half, p3-01-sort-the-quantities, p3-01-not-in-balance, p3-01-check-which-border, p3-01-two-hikers, p3-01-two-ways-one-state, p3-01-two-ways-in-numbers, p3-01-round-trip, p3-01-small-steps-and-exact, p3-01-check-state-or-path, p3-01-misconception-cold-is-a-thing, p3-01-lab-ice-on-two-things, p3-01-lab-page-gas-thermometer, p3-01-lab-gauge-and-line, p3-01-summary-what-stays-equal, p3-01-problem-body-in-a-room, p3-01-problem-three-baths, p3-01-problem-map-of-a-gas, p3-01-time-line-of-thermometers]
+sims: []
+data: [gas-thermometer]
+sources: [bhattacharjee2020, hust1975, robie1995, nistfluid2026, nistkelvinhistory, sibrochure2019, bipm2018, jasien2002, vanroon1994, meltzer2004, feistel2006, poisoncontrolbattery2026, sharp2025, atkins2016, flowers2019]
+source: content/P3-chemical-thermodynamics/01-what-a-thermometer-tells/chapter.yaml
+source_hash: 18e0b86d
+translator: agent:vi-2026-12
+reviewed_by: ""
