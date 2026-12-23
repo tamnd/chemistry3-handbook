@@ -82,7 +82,7 @@ In the order AA, BB, AB, BA:
 ::: solution exr:pic-read-three-curves
 1. One orbital: 2.70 eV at 85 pm. One at each atom: 3.16 eV at 87 pm. Known: 4.75 eV at 74 pm.
 2. The curve of one orbital crosses near 150 pm, or 2.8 bohr.
-3. At 200 pm it lies above two free atoms. So the pair would sit on a hill there, and it could gain energy by going apart with a jump, or roll back into the valley. In truth the known curve is still below zero at 200 pm, and there is no hill anywhere on the way.
+3. At 200 pm it lies above two free atoms. So the pair would sit on a slope there, above the two free atoms. It could only roll back into the valley, and yet it would have less energy if it jumped apart. In truth the known curve is still below zero at 200 pm, and there is no hill anywhere on the way.
 :::
 
 ## Two ideas at once
@@ -105,7 +105,7 @@ In the order AA, BB, AB, BA:
 1. The mean is −0.7789 and half of the gap is 0.2039. $E = -0.7789 - \sqrt{0.2039^2 + 0.1737^2} = -0.7789 - 0.2679 = -1.0468$. (With more figures it is −1.0467.)
 2. $c = (-1.0467 + 0.9828)/0.1737 = -0.368$. $t = 0.368 \times 1.3485/0.6515 = 0.76$. $\lambda = 0.24/1.76 = 0.135$.
 3. The first picture has too much of the ionic terms at every distance. The farther apart the atoms are, the more must be taken away, and the second configuration is the tool for it. A large share of the second configuration is a sign that one orbital is a bad picture.
-4. $\lambda^2 = 0.018$. At 1.4 bohr the covalent function itself has both electrons near one atom often, because the clouds overlap. The numbers in front say nothing about it. At 4 bohr the overlap is 0.19, and its square is small, so weights and places nearly agree.
+4. $\lambda^2 = 0.018$. At 1.4 bohr the covalent function itself has both electrons near one atom often, because the clouds overlap. The number in front says nothing about it. At 4 bohr it is the same: $\lambda^2$ is 0.4 percent there, and both electrons are in the same half in 9 percent of all looks. The covalent function without any ionic term has 7 percent already. As long as the clouds overlap, the number in front does not tell the place. Far away both go to zero, but not together.
 :::
 
 ::: answer exr:pic-not-half-ionic

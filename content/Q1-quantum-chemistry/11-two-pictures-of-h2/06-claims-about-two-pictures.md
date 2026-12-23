@@ -35,7 +35,7 @@ Volume O1 has the same idea about a double bond that jumps (@mis:cjg-bonds-jump)
 The idea: a judge and two books, of which one must go. Beside it, two roads to one town, with the first stop of each on the way.
 :::
 
-Compare like with like (@fig:pic-error-one-right). If each picture has one function only, the old one is *better* for $\ce{H2}$, by 0.3 eV at the bottom and by 6 eV at the far end. If each gets its one mixing, they are the same function (@sec:pic-one-mixing). In both cases "wrong" is the bad word. A first step is a first step.
+Compare like with like (@fig:pic-error-one-right). If each picture has one function only, the old one is *better* for $\ce{H2}$, by 0.3 eV at the bottom and by more than 6 eV at 10 bohr. If each gets its one mixing, they are the same function (@sec:pic-one-mixing). In both cases "wrong" is the bad word. A first step is a first step.
 
 The two pictures are often taught as enemies. Three theorists who work with valence bonds write that the difference of the drawings has been "stamped in the minds of many chemists", so that the two are thought to exclude each other [@shaik2021]. The better question is: *which first step costs me less for the question that I have?* For the shape of a molecule and its colour take orbitals. For a bond that breaks think of one electron at each atom.
 :::

@@ -58,7 +58,7 @@ With unchanged atoms at 3 bohr the two configurations have −0.9828 and −0.57
 1. Find the lower energy of the mixture.
 2. The number in front of the second configuration is $c = (E - H_{11})/H_{12}$. Compute $c$, $t$ and $\lambda$.
 3. The second configuration has a much larger share here than near the bond length. Yet the ionic terms have become smaller. How do these two go together?
-4. *What does the number not say?* A friend reads off $\lambda^2$ and says: "Both electrons are at one atom in 2 percent of all looks." What is wrong with it at 1.4 bohr and nearly right at 4 bohr?
+4. *What does the number not say?* A friend reads off $\lambda^2$ and says: "Both electrons are at one atom in 2 percent of all looks." What is wrong with it? Use @fig:pic-weights at 4 bohr.
 :::
 
 ::: exercise exr:pic-not-half-ionic {level=2 kind=computation views=true}

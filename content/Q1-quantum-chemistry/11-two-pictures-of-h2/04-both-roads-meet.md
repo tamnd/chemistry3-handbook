@@ -23,7 +23,7 @@ Mixing whole arrangements of the electrons like this has a name, **configuration
 And the second picture? It lacks ionic terms, so we add some: $C + \lambda I$. The number $\lambda$ is open, and the energy will choose it.
 
 ::: figure fig:pic-both-roads {fig=q1-11-both-roads-meet width=1}
-Two roads. From above: one orbital for both, and take away a part of the second configuration. From below: one electron at each atom, and add a part of the ionic terms. The function at the end is the same.
+Two roads. From above: one orbital for both, and take away a part of the second configuration. From below: one electron at each atom, and add a part of the ionic terms. The function at the end is the same. The number 0.11 belongs to functions of length 1. In the second configuration the pieces of such a function are about five times as large, so 0.11 of it changes the circles by much more than a tenth.
 :::
 
 ::: derivation der:pic-one-mixing (Two roads, one function)
@@ -76,7 +76,7 @@ $$ t = 0.116 \times \frac{1.667}{0.333} = 0.58, \qquad \lambda = \frac{1 - 0.58}
 
 So is hydrogen "7 percent ionic", or is it "99 percent one orbital"? Both numbers come from *one* function. They use different axes. And there is one more warning. At this distance the normalized functions $C$ and $I$ have an overlap of 0.92. They are nearly the same function. To ask how much of the one and how much of the other is in the molecule is like asking a painter how much of the grey is light grey.
 
-The count of halves needs no axes, and you can see it in @fig:pic-weights. At 1.4 bohr both electrons are in the same half in 50 percent of all looks for the first picture, in 36 percent for the second one, and in 41 percent for the mixture, all with their best size. Our best function with many terms has 42 percent. *The truth lies between the two books*, and a little nearer to the second one far away, where it goes to zero.
+The count of halves needs no axes, and you can see it in @fig:pic-weights. At 1.4 bohr both electrons are in the same half in 50 percent of all looks for the first picture, in 36 percent for the second one, and in 41 percent for the mixture, all with their best size. Our best function with many terms has 42 percent. *The truth lies between the two books*, here about in the middle. Far away it goes to zero, and there it is with the second book.
 
 ::: figure fig:pic-weights {fig=q1-11-mixing-weights width=1}
 Left, the number in front of the ionic terms, with that of the covalent ones set to 1. Right, how often both electrons are in the same half. The best size at each distance.
