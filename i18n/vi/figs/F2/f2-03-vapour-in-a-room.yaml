@@ -1,4 +1,4 @@
 "Three falling curves of the share of vapour against the time from 0 to 50 minutes. All start at 100 percent. Rings on the dashed line at 37 percent stand at 5, 7.5 and 10 minutes, for 12, 8 and 6 air changes in an hour. After 30 minutes the curves are at 5, 2 and nearly 0 percent.": "Ba đường cong đi xuống, cho phần hơi còn lại theo thời gian từ 0 đến 50 phút. Tất cả bắt đầu ở 100 phần trăm. Trên đường nét đứt ở 37 phần trăm có các vòng tròn ở 5; 7,5 và 10 phút, ứng với 12, 8 và 6 lần thay khí trong một giờ. Sau 30 phút, các đường cong ở 5, 2 và gần 0 phần trăm."
-"$\\text{time in minutes}$": "$\\text{thời gian, tính bằng phút}$"
-"$\\text{left, in \\%}$": "$\\text{còn lại, tính bằng \\%}$"
+"$\\text{time in minutes}$": "$\\text{số phút}$"
+"$\\text{left, in \\%}$": "$\\text{còn lại, \\%}$"
 "6 air changes in an hour": "6 lần thay khí trong một giờ"
