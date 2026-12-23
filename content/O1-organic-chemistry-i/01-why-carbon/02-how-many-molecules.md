@@ -2,7 +2,7 @@
 title: How Many Molecules
 ---
 
-You have written down a matchbox, a bucket or a wagon. Before we weigh anything, let us see how the molecules become so many.
+You have written down a matchbox, a jam jar, a bucket or a wagon. Before we weigh anything, let us see how the molecules become so many.
 
 ## One more carbon {#sec:car-one-more}
 
@@ -12,7 +12,7 @@ There are five hexanes. In Volume F4 you found them with a plan (@sec:chn-five).
 From the five hexanes to the nine heptanes. Each line is one way to add a carbon, and a thicker line stands for more places. In the web edition you add the carbon yourself, and the figure says if the molecule is new.
 :::
 
-Follow the lines in @fig:car-five-nine. There are 29 places on the five hexanes, and only nine different molecules come out. Most heptanes can be reached by several ways. That is why the number does not multiply by six or seven with each carbon. It multiplies by a little more than two, and this is enough.
+Follow the lines in @fig:car-five-nine. There are 29 places on the five hexanes, and only nine different molecules come out. Most heptanes can be reached by several ways. That is why the number does not multiply by six or seven with each carbon. It multiplies by about two at first and by about two and a half later, and this is enough.
 
 You know this kind of growth from the story of the grains on a chess board. Two, four, eight, sixteen: at first nothing happens, and then there is no room in the house. @fig:car-forms-grow has the numbers up to 40 carbons.
 
@@ -32,16 +32,16 @@ Now we can weigh.
 *What do they weigh?* One milligram of each is
 $$ 366{,}319 \times 1\ \text{mg} = 366{,}319\ \text{mg} = 366\ \text{g}. $$
 
-*How much room?* Such solids are a little lighter than water. With 0.8 g for each cubic centimetre, 366 g take
+*How much room?* Such substances are a little lighter than water. With 0.8 g for each cubic centimetre, 366 g take
 $$ \frac{366\ \text{g}}{0.8\ \text{g/cm}^3} \approx 460\ \text{cm}^3. $$
-That is a jar of jam. A matchbox is too small, and a bucket is far too large.
+That is the jam jar. A matchbox is too small, and a bucket would stay nearly empty.
 
 *Now thirty carbons.* The formula $\ce{C30H62}$ allows 4,111,846,763 ways. One milligram of each is $4.11 \times 10^9$ mg. A kilogram has a million milligrams, so this is 4112 kg, more than four tonnes. Now you need the wagon, though it is far from full.
 
 *And forty?* 62,481,801,147,341 ways, and 62,000 tonnes. With 60 tonnes in each wagon, the train has 1042 wagons and is longer than 15 kilometres.
 :::
 
-So the bucket is wrong for both, and there is nothing wrong with you if you chose it. Ten more carbons on the paper take you from a jar to a wagon, and ten more to a train that you would watch for a quarter of an hour (@fig:car-jar-train). Our feeling for numbers is made for apples, and it does not work here.
+The bucket is right for neither of them. If you chose it for the second one, it is too small by a factor of about five hundred. Ten more carbons on the paper take you from a jar to a wagon, and ten more to a train that you would watch for a quarter of an hour (@fig:car-jar-train). Our feeling for numbers is made for apples, and it does not work here.
 
 ::: figure fig:car-jar-train {fig=o1-01-matchbox-bucket-wagon width=1}
 One milligram of each form. With 10 carbon atoms it is a pinch, with 20 a jar, with 30 a wagon that is not a tenth full, and with 40 a train of 1042 wagons. The drawings are not to one scale.

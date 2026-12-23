@@ -9,7 +9,7 @@ The number of the alkanes has kept people busy for a long time. Henry Henze and 
 :::
 
 ::: note {for=history}
-Wöhler's paper has only a few pages, and it reads like a report from a laboratory [@wohler1828]. There is no word about a life force in it. He was puzzled by something else: two substances with the same elements in the same amounts, and with different behaviour. At that time this was the greater news. The tale of the fallen life force came later, from other people. A historian found it in most of the textbooks of our time [@wikipediawohler2026].
+Wöhler's paper has only a few pages, and it reads like a report from a laboratory [@wohler1828]. There is no word about a life force in it. He calls it worth noting that a substance of an animal can be made from inorganic materials. And he is puzzled by something else: two substances with the same elements in the same amounts, and with different behaviour. The tale of the fallen life force came later, from other people. A historian found it in most of the textbooks of our time [@wikipediawohler2026].
 :::
 
 ## Where it is used today

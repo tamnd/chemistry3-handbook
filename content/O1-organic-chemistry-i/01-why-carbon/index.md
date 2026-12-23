@@ -39,6 +39,6 @@ The answers are: four carbon and ten hydrogen atoms; the order in which the atom
 
 ## Predict
 
-$\ce{C20H42}$ is the formula of a waxy solid in candles. It is also the formula of every other molecule that you can build from 20 carbon atoms and 42 hydrogen atoms. Suppose that somebody had made one milligram of each of them, a few grains that you can barely see. Does the collection fit into a matchbox, into a bucket, or does it need a railway wagon?
+$\ce{C20H42}$ is the formula of a waxy solid in candles. It is also the formula of every other molecule that you can build from 20 carbon atoms and 42 hydrogen atoms. Suppose that somebody had made one milligram of each of them, a few grains that you can barely see. Does the collection fit into a matchbox, a jam jar or a bucket, or does it need a railway wagon?
 
 Write down your choice, and why you made it. Then do the same for $\ce{C30H62}$. Section 1.2 has the scales.

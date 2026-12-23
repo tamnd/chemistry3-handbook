@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o1-01-three-meanings from figs/O1/o1-01-three-meanings.py, function meanings; fig:car-meanings -->
-<metadata id="m3-figure">{"name": "o1-01-three-meanings", "source": "figs/O1/o1-01-three-meanings.py", "function": "meanings", "labels": ["fig:car-meanings"], "sha256": "a4ed22a838046226b6fe5badb9d6d223c95fce000acd8e210d5edd8ce5b5175f", "kind": "drawing", "alt": "A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal passes, urea from a factory does not. The book of 1810 asks: does it come from a body? Urea from an animal passes, urea from a factory does not. This book asks: does it have carbon? Both pass."}</metadata>
+<metadata id="m3-figure">{"name": "o1-01-three-meanings", "source": "figs/O1/o1-01-three-meanings.py", "function": "meanings", "labels": ["fig:car-meanings"], "sha256": "b93c650f7efd6f11e8e7d3b2799c263f4ac1883eca80897060f454a7d4db458a", "kind": "drawing", "alt": "A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal can pass, urea from a factory does not. The book of 1810 asks: does it come from a body? Urea from an animal passes, urea from a factory does not. This book asks: does it have carbon? Both pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -333,13 +333,24 @@
 <use xlink:href="#glyph-0-28" x="42.494" y="133.095"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="117.534" y="126.383"/>
-<use xlink:href="#glyph-0-1" x="122.03" y="126.383"/>
-<use xlink:href="#glyph-0-2" x="125.348" y="126.383"/>
-<use xlink:href="#glyph-0-3" x="129.808" y="126.383"/>
-<use xlink:href="#glyph-0-4" x="133.885" y="126.383"/>
-<use xlink:href="#glyph-0-5" x="138.719" y="126.383"/>
-<use xlink:href="#glyph-0-6" x="141.137" y="126.383"/>
+<use xlink:href="#glyph-0-6" x="104.702" y="126.383"/>
+<use xlink:href="#glyph-0-3" x="108.52" y="126.383"/>
+<use xlink:href="#glyph-0-4" x="112.596" y="126.383"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-25" x="119.661" y="126.383"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-11" x="124.148" y="126.383"/>
+</g>
+<g fill="#0f6868">
+<use xlink:href="#glyph-0-0" x="130.365" y="126.383"/>
+<use xlink:href="#glyph-0-1" x="134.861" y="126.383"/>
+<use xlink:href="#glyph-0-2" x="138.18" y="126.383"/>
+<use xlink:href="#glyph-0-3" x="142.64" y="126.383"/>
+<use xlink:href="#glyph-0-4" x="146.716" y="126.383"/>
+<use xlink:href="#glyph-0-5" x="151.551" y="126.383"/>
+<use xlink:href="#glyph-0-6" x="153.969" y="126.383"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-0" x="212.628" y="126.383"/>

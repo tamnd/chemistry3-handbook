@@ -51,7 +51,7 @@ How many of its molecules would be in one litre of sea water?
 :::
 
 ::: exercise exr:car-one-mg-of-25 {level=2 kind=computation}
-The formula $\ce{C25H52}$ allows 36,797,588 molecules. What does one milligram of each weigh together? Can you carry it? Guess first from the jar of $\ce{C20H42}$, with the rule "a little more than two for each carbon".
+The formula $\ce{C25H52}$ allows 36,797,588 molecules. What does one milligram of each weigh together? Can you carry it? Guess first from the jar of $\ce{C20H42}$, with the rule "about two and a half for each carbon".
 :::
 
 ::: exercise exr:car-eight-amines {level=2 kind=data views=true}
@@ -98,7 +98,7 @@ You add one carbon to an alkane with $n$ carbon atoms, as in @fig:car-five-nine.
 
 1. Show that you get at most $n$ different new alkanes.
 2. Give two different reasons why you often get fewer.
-3. Find the smallest alkane from which you get exactly $n$.
+3. Find the smallest alkane with more than one carbon atom from which you get exactly $n$.
 :::
 
 ::: exercise exr:car-how-many-made {level=3 kind=estimation}

@@ -6,6 +6,7 @@ from chb.figlib import FULL, figure, tint
 
 COLOURS = "real"
 X = (4.65, 8.1, 11.55)
+NO = "not organic"
 
 
 def book(c, x, y, w, h, colour, words):
@@ -17,7 +18,7 @@ def book(c, x, y, w, h, colour, words):
 
 
 @figure("o1-01-three-meanings", size=(FULL, 2.55), aspect="auto", kind="drawing",
-        alt="A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal passes, urea from a factory "
+        alt="A food package, an old book of 1810 and this book, each with its question. The package asks: how was it farmed? Urea from an animal can pass, urea from a factory "
             "does not. The book of 1810 asks: does it come from a body? Urea from an animal passes, urea from a factory does not. This book asks: does it have carbon? Both pass.")
 def meanings(c):
     page(c, FULL, 2.55)
@@ -32,11 +33,12 @@ def meanings(c):
     for u, a, b in zip(X, ("How was it", "Does it come", "Does it have"), ("farmed?", "from a body?", "carbon?"), strict=True):
         c.text((u, 3.6), STRUT + a, color=OUT)
         c.text((u, 3.15), STRUT + b, color=OUT)
-    for y, where, answers in ((1.95, "an animal", (1, 1, 1)), (0.75, "a factory", (0, 0, 1))):
+    for y, where, answers in ((1.95, "an animal", ("can be organic", "organic", "organic")), (0.75, "a factory", (NO, NO, "organic"))):
         c.segment((0.1, y + 0.6), (13.36, y + 0.6), color="light", width=0.8)
         c.text((0.15, y + 0.2), STRUT + "urea from", pos="right", gap=0)
         c.text((0.15, y - 0.25), STRUT + where, pos="right", gap=0, color=IN)
         for u, good in zip(X, answers, strict=True):
-            c.rounded_rect(u - 1.2, y - 0.3, u + 1.2, y + 0.3, 0.14, fill=tint(RIGHT if good else WRONG, 0.9), color=RIGHT if good else WRONG, width=0.9)
-            c.text((u, y), STRUT + ("organic" if good else "not organic"), color=RIGHT if good else WRONG)
+            yes = good != NO
+            c.rounded_rect(u - 1.2, y - 0.3, u + 1.2, y + 0.3, 0.14, fill=tint(RIGHT if yes else WRONG, 0.9), color=RIGHT if yes else WRONG, width=0.9)
+            c.text((u, y), STRUT + good, color=RIGHT if yes else WRONG)
     assert GREY

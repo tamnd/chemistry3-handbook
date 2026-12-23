@@ -11,7 +11,7 @@ Carbon holds on to itself, it branches, it burns and lasts, and it does not reme
 - *Four places.* A carbon atom shares four pairs. Two of them make a chain, and two are free for branches and for other atoms.
 - *A strong chain.* A C-C single bond costs 331 kJ/mol. For silicon it is 199, for nitrogen 158 and for oxygen 144.
 - *Nowhere to begin.* A carbon atom in a chain has no free pair and no empty place. A visitor must loosen a strong bond first.
-- *Many forms.* Each new carbon multiplies the number of molecules by a little more than two. The formula $\ce{C20H42}$ allows 366,319 of them, and one milligram of each fills a jar.
+- *Many forms.* Each new carbon multiplies the number of molecules by about two at first, and by about two and a half later. The formula $\ce{C20H42}$ allows 366,319 of them, and one milligram of each fills a jar.
 - *One formula is not one substance.* The two butanes give different heats when they burn, 2877.5 and 2869.0 kJ/mol.
 - *Two questions.* How low is the valley? This gives the heat. How high is the hill? This decides if anything happens today.
 - *A match* lifts a few molecules over the hill, and the heat of these lifts the next ones.

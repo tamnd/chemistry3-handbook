@@ -14,7 +14,7 @@ Take urea and see what each of them says. Your body makes urea all day long, fro
 
 Only the third meaning looks at the molecule. The other two look at its history. A molecule has no history that you could read from it, and a letter of 1828 is a good place to see that (@fig:car-letter).
 
-## A letter and a white salt {#sec:car-letter}
+## A letter and some crystals {#sec:car-letter}
 
 Friedrich Wöhler wanted to make a salt, ammonium cyanate. He brought a cyanate and ammonia together, and he got clear colourless crystals. But they did not behave like a cyanate at all. He tested them for ammonia and found none. He tested them for cyanic acid and found none. With nitric acid they gave glistening scales, and he had seen these before, with a substance from urine.
 

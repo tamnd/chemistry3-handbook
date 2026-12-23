@@ -17,7 +17,7 @@ Somebody finds $\ce{C4H10O}$ in a bottle and writes the formula on the label. Do
 
 No. It can be any of seven substances (@sec:car-one-oxygen). One of them boils at 35 °C and catches fire at the smallest spark, and another one mixes with water in every ratio. The formula counts the atoms. It does not say who is joined to whom.
 
-Hans-Jürgen Schmidt gave tests about this to 7441 pupils of the last three school years in Germany, with ethers and alcohols as examples [@schmidt1992]. (We read the abstract only.) Many pupils know the word "isomer" and still use it only for molecules that look alike, for example two alcohols. That an alcohol and an ether can be isomers comes as a surprise. So when you see a formula, ask your first question at once: which skeleton?
+Hans-Jürgen Schmidt gave tests about this to 7441 pupils of the last three school years in Germany, with ethers and alcohols as examples [@schmidt1992]. (We read the abstract only.) Many pupils know the word "isomer" and still use it only for molecules of the same family, for example two alcohols. That an alcohol and an ether can be isomers comes as a surprise. So when you see a formula, ask your first question at once: which skeleton?
 :::
 
 ::: misconception mis:car-burns-falls (What burns well must fall apart by itself)

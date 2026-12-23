@@ -19,7 +19,7 @@ def town(c, x, y, houses, spire):
 
 
 @figure("o1-01-woehler-letter", size=(FULL, 2.5), aspect="auto", kind="story",
-        alt="A desk with a glass dish of white needle crystals, a feather in an ink pot, and a large letter. The letter says: I must tell you that I can make urea without the "
+        alt="A desk with a glass dish of clear needle crystals, a feather in an ink pot, and a large letter. The letter says: I must tell you that I can make urea without the "
             "use of kidneys. Behind it a sail ship goes from the town of Berlin to the town of Stockholm.")
 def letter(c):
     page(c, FULL, 2.5)
@@ -50,7 +50,7 @@ def letter(c):
         p = np.array((1.95 + u, 1.12 + v))
         d, n = s * np.array((np.cos(a), 0.8 * np.sin(a))), 0.025 * np.array((-np.sin(a), np.cos(a)))
         c.polygon([tuple(p - n), tuple(p + d - n), tuple(p + d * 1.1), tuple(p + d + n), tuple(p + n)], fill="white", color="#64748B", width=0.5)
-    c.text((1.95, 2.0), STRUT + "white crystals", color=CENTRE)
+    c.text((1.95, 2.0), STRUT + "clear crystals", color=CENTRE)
     c.polygon([(1.6, 2.6), (2.4, 2.6), (2.5, 3.0), (2.25, 3.25), (1.75, 3.25), (1.5, 3.0)], fill="#1E293B", color="ink", width=0.8)     # ink pot, on a small shelf
     c.segment((0.5, 2.6), (3.5, 2.6), color="#7C4A21", width=2.4)
     t = np.linspace(0, 1, 30)

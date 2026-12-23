@@ -13,7 +13,7 @@ title: Answers
 ::: answer chk:car-what-waits
 1. In $\ce{CH3OH}$, at the oxygen, and in $\ce{CH3NH2}$, at the nitrogen. The other two have only carbon and hydrogen, and no free pair.
 2. It is right that Si-O is strong, so the valley behind the reaction is low. But a low valley is not enough for a fast reaction. Two things are missing: the bond between two silicon atoms is weak, and a visitor finds room at the large atom to begin.
-3. Chain c, pentane. All its atoms have four bonds and no free pair. In a, oxygen finds room at the silicon atoms. In b and d, weak bonds and free pairs stand side by side.
+3. Chain c, pentane. All its atoms have four bonds and no free pair. In a, a visitor finds room at the silicon atoms. In b and d, weak bonds and free pairs stand side by side.
 :::
 
 ::: answer chk:car-how-many
@@ -168,7 +168,7 @@ The new carbon must hang on an old one. How many old ones are there?
 
 2. First, a carbon that already has four carbon neighbours has no hydrogen and takes no more. In 2,2-dimethylbutane one of the six places is lost in this way. Second, two places can be alike. In hexane the two ends give the same heptane.
 
-3. All carbons must be different, and none may have four carbon neighbours. The ends of an unbranched chain are alike, so you need a branch. A branch on the second carbon makes two $\ce{CH3}$ groups alike. So the branch must sit on the third carbon at least, and the two arms of the chain must have different lengths and be longer than the branch. That gives arms of one, two and three carbons on one carbon: 3-methylhexane, with $n = 7$. Count its seven places in the row of @exr:car-heptyl-bromides.
+3. Methane gives exactly one, with $n = 1$, and the question leaves it out. In a larger alkane all carbons must be different, and none may have four carbon neighbours. The ends of an unbranched chain are alike, so you need a branch. A branch on the second carbon makes two $\ce{CH3}$ groups alike. So the branch must sit on the third carbon at least, and the two arms of the chain must have different lengths and be longer than the branch. That gives arms of one, two and three carbons on one carbon: 3-methylhexane, with $n = 7$. Count its seven places in the row of @exr:car-heptyl-bromides.
 :::
 
 ::: hint exr:car-how-many-made
@@ -218,11 +218,11 @@ Take two oxygen atoms out of the middle of the chain and close the gap. How many
 :::
 
 ::: solution exr:car-strong-oxygen-world
-1. If two atoms leave the chain as $\ce{O2}$, the chain has two single bonds fewer. That costs $2 \times 331 = 662$ kJ, and one mole of $\ce{O2}$ gives back 498 kJ. So it costs 164 kJ, and the chain does not fall apart with a gain. In our world the same step costs $2 \times 144 = 288$ kJ and gives 498 kJ. The gain is 210 kJ.
+1. If two atoms leave the chain as $\ce{O2}$, the chain has two single bonds fewer. That costs $2 \times 331 = 662$ kJ, and one mole of $\ce{O2}$ gives back 498 kJ. So it costs 164 kJ, and each further $\ce{O2}$ costs the same. The last step, from $\ce{HO-OH}$ to water and half an $\ce{O2}$, costs 82 kJ, which is the same rate. So no step on the way to water gives a gain. The other way round there is one: in this world $\ce{O2}$ itself could join to rings and chains and give 164 kJ for each mole. The air could not be sure to stay $\ce{O2}$. In our world, to take one $\ce{O2}$ out of the chain costs $2 \times 144 = 288$ kJ and gives 498 kJ. The gain is 210 kJ.
 
 2. One. Oxygen has two bonds, and the chain uses both. There is no branch and nothing to exchange, except the two hydrogens at the ends. (You could close it to a ring without hydrogen, and that is one more.)
 
-3. No. The chains would last, and all of them would be alike. A rich chemistry needs both: bonds that last, and places to spare. In a chain, a carbon atom has two bonds to spare and an oxygen atom has none. In addition, each oxygen atom has two free pairs, and a partner with an empty place could begin there.
+3. No. The chains would not fall apart by themselves, and all of them would be alike. A rich chemistry needs both: bonds that last, and places to spare. In a chain, a carbon atom has two bonds to spare and an oxygen atom has none. In addition, each oxygen atom has two free pairs, and a partner with an empty place could begin there.
 :::
 
 ::: hint exr:car-three-wrong-sentences
