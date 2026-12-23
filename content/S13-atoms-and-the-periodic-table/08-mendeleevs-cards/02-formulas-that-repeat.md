@@ -22,7 +22,9 @@ How does anybody know that it is two for one, when nobody can see the atoms? By 
 
 Now we use the formula as a question. We ask each element the same thing: *how many chlorine atoms go with one atom of you?* The answer is a small number, and it stands in the formula of the chloride. A *chloride* is a substance made of an element and chlorine. Table salt is one, $\ce{NaCl}$.
 
-The first card in the line of the masses that gives a clear answer is lithium, with the mass 7. Its chloride is $\ce{LiCl}$. So its number is 1. The next card is beryllium, with $\ce{BeCl2}$ and the number 2. @fig:men-beat-of-the-chlorides goes on from there.
+The lightest card is hydrogen. It makes $\ce{HCl}$, so its number is 1. But it stands by itself, for the next card after it is lithium, and that has the number 1 again. So we lay hydrogen aside, and Chapter 11 comes back to it.
+
+We begin with lithium, with the mass 7. Its chloride is $\ce{LiCl}$. So its number is 1. The next card is beryllium, with $\ce{BeCl2}$ and the number 2. @fig:men-beat-of-the-chlorides goes on from there.
 
 ::: figure fig:men-beat-of-the-chlorides {fig=s13-08-beat-of-the-chlorides width=1}
 Seven elements in the order of their mass, and the number of chlorine atoms that go with one atom of each.
