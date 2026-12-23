@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure f4-07-chlorine-in-light from figs/F4/f4-07-chlorine-in-light.py, function chlorine_in_light; fig:arr-chlorine -->
-<metadata id="m3-figure">{"name": "f4-07-chlorine-in-light", "source": "figs/F4/f4-07-chlorine-in-light.py", "function": "chlorine_in_light", "labels": ["fig:arr-chlorine"], "sha256": "7e4b171234a9985a68c3d937c43c472090c13600129ade9e16d26d79b2562d5a", "kind": "mechanism", "sidecar": "35b0db21ce0399a6c5ccaca7854af2edd17391d0afdb027f62f05d72b51294ac", "alt": "Above: a chlorine molecule with two half arrows, light, and two chlorine atoms with 7 electrons each; a short bar, 243 kilojoules per mole. Below: the same molecule with one full arrow and two ions, with 6 and 8 electrons; a bar of 1145 kilojoules per mole, almost five times as long."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-chlorine-in-light", "source": "figs/F4/f4-07-chlorine-in-light.py", "function": "chlorine_in_light", "labels": ["fig:arr-chlorine"], "sha256": "7e4b171234a9985a68c3d937c43c472090c13600129ade9e16d26d79b2562d5a", "kind": "mechanism", "sidecar": "55316153978556edeb142954b16b4619fcab21d3d8cac1a1464873b0ea286431", "alt": "Above: a chlorine molecule with two half arrows, light, and two chlorine atoms with 7 electrons each; a short bar, 243 kilojoules per mole. Below: the same molecule with one full arrow and two ions, with 6 and 8 electrons; a bar of 1145 kilojoules per mole, almost five times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

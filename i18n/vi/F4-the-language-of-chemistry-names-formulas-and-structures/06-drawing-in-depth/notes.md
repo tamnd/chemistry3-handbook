@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: note {for=history}
 Năm 1891, Emil Fischer đặt các mô hình của mình lên giấy và vẽ bóng của chúng [@fischer1891]. Ba năm sau, trong một bài tổng quan, ông nói với người đọc rằng được phép xoay hình vẽ ấy trong mặt phẳng tờ giấy "in beliebiger Weise", nghĩa là theo cách nào tuỳ thích [@fischer1909]. Hãy so sánh với @sec:dep-moves. Ngày nay xoay một phần tư vòng là bị cấm, vì ta đọc câu "hai cánh tay đưa về phía bạn" ngay trong chữ thập. Với Fischer, hình vẽ là bức tranh của một mô hình đang nằm trước mặt ông, và xoay bức tranh thì mô hình chẳng thay đổi. Hình vẽ vẫn thế, còn quy tắc đọc nó thì không.
 
-Hồi ấy, không ai tìm ra được trong lọ là hình nào trong hai ảnh của gương. Vì vậy ông chọn một hình cho bên phải, và nói rõ rằng lựa chọn ấy là tuỳ ý.
+Hồi ấy, không ai biết được chất trong lọ là hình nào trong hai hình đối xứng qua gương. Vì vậy ông chọn một hình cho bên phải, và nói rõ rằng lựa chọn ấy là tuỳ ý.
 :::
 
 ::: note {for=history}
