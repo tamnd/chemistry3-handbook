@@ -19,7 +19,7 @@ Năm 1902, ông nhận giải Nobel Hoá học. Người đọc diễn văn kể
 :::
 
 ::: note {for=history}
-Ai vẽ nét nêm đầu tiên? Nhà hoá học Henry Rzepa đi tìm, và nhờ bạn đọc blog của ông giúp [@rzepa2012]. Ông tìm thấy các nét nêm trong một bài báo năm 1956 của Cookson và Barton, chính là người của dạng ghế. Một bạn đọc nêu tên những tác giả khác cùng năm ấy, và những hình vẽ cũ hơn, từ những năm 1930, có vạch đậm và vạch chấm. Vậy nét nêm không có một người phát minh duy nhất mà ta nêu tên được. Nó đi vào thói quen dần dần từng chút.
+Ai vẽ nét nêm đầu tiên? Nhà hoá học Henry Rzepa đi tìm, và nhờ bạn đọc blog của ông giúp [@rzepa2012]. Ông tìm thấy các nét nêm trong một bài báo năm 1956 của Cookson và Barton, chính là người của dạng ghế. Một bạn đọc nêu tên những tác giả khác cùng năm ấy, và những hình vẽ cũ hơn, từ những năm 1930, có vạch đậm và vạch chấm. Vậy nét nêm không có một người phát minh duy nhất mà ta nêu tên được. Nó dần dần thành thói quen của mọi người.
 :::
 
 ## Ngày nay dùng ở đâu
@@ -30,7 +30,7 @@ Hình vẽ có nét nêm cũng là thứ mà nhà hoá học gửi cho một t�
 
 ## Từ đây đi tiếp
 
-Chương 11 cho mỗi tay một chữ cái, *R* hoặc *S*, theo một quy tắc cho biết nhóm nào tính trước. Khi ấy, điều bạn vẽ ở đây, bạn đọc được qua điện thoại. Chương 12 đưa nét nêm vào một dòng chữ cho máy tính. Ở Tập O1, Chương 5 hỏi xoay quanh một liên kết thì tốn bao nhiêu và vì sao menthol ưa một chiếc ghế hơn, còn Chương 6 nói về ảnh trong gương, cách phân biệt chúng và những việc chúng làm. Các tập về hoá học của sự sống sẽ trở lại với các loại đường.
+Chương 11 cho mỗi tay một chữ cái, *R* hoặc *S*, theo một quy tắc cho biết nhóm nào tính trước. Khi ấy, điều bạn vẽ ở đây, bạn đọc được qua điện thoại. Chương 12 đưa nét nêm vào một dòng chữ cho máy tính. Ở Tập O1, Chương 5 hỏi xoay quanh một liên kết cần bao nhiêu năng lượng và vì sao menthol ưa một chiếc ghế hơn, còn Chương 6 nói về ảnh trong gương, cách phân biệt chúng và những việc chúng làm. Các tập về hoá học của sự sống sẽ trở lại với các loại đường.
 
 ## Những cuốn sách khác
 

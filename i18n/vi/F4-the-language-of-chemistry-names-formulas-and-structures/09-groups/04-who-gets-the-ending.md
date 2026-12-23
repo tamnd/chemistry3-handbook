@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Ở đầu chương bạn đã dự đoán. Trong 3-hydroxybutan-2-one có một OH và một C=O, và C=O đã làm ra cái đuôi. Đó là do may rủi, hay do bảng chữ cái? Không phải cái nào trong hai cái ấy.
+Ở đầu chương bạn đã dự đoán. Trong 3-hydroxybutan-2-one có một OH và một C=O, và C=O đã làm ra cái đuôi. Đó là do may rủi, hay do bảng chữ cái? Cả hai đều không phải.
 
 ## Mỗi phân tử một đuôi {#sec:grp-one-ending}
 
