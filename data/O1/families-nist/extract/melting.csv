@@ -1,0 +1,13 @@
+family,carbons,name,cas,kelvin,plus_minus,from
+alkane,5,pentane,109660,143.4,0.7,"mean of the WebBook, 30 out of 31 values"
+alkane,6,hexane,110543,178,1,"mean of the WebBook, 32 values"
+alkane,7,heptane,142825,182.6,0.4,"mean of the WebBook, 51 out of 52 values"
+alkane,8,octane,111659,216.3,0.3,"mean of the WebBook, 39 out of 41 values"
+alkane,9,nonane,111842,219.5,0.5,"mean of the WebBook, 24 values"
+alkane,10,decane,124185,243.3,0.6,"mean of the WebBook, 23 out of 25 values"
+alkane,11,undecane,1120214,247.4,0.8,"mean of the WebBook, 25 out of 28 values"
+alkane,12,dodecane,112403,263.5,0.3,"mean of the WebBook, 35 out of 45 values"
+chain of 18,18,octadecanoic acid,57114,341,3,"mean of the WebBook, 31 out of 32 values"
+chain of 18,18,(Z)-octadec-9-enoic acid,112801,289.45,0.5,"Mod, Magne, et al., 1960"
+chain of 18,18,(E)-octadec-9-enoic acid,112798,316.95,0.5,"Mod, Magne, et al., 1960"
+chain of 18,18,"(9Z,12Z)-octadeca-9,12-dienoic acid",60333,266.4,0.8,"Brown and Frankel, 1938"
