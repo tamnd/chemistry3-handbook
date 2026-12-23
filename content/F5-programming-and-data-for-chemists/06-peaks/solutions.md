@@ -173,6 +173,10 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 
 ## Take your time
 
+::: hint exr:pks-more-strips
+With $N$ strips between fixed limits, each strip has the width $W/N$. Put this into the noise of @der:pks-noise-of-an-area.
+:::
+
 ::: answer exr:pks-more-strips
 (b) Not at all. (c) $m = N/2$. (d) 15.
 :::
@@ -187,6 +191,10 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 (d) The square of the uncertainty is $W^2u^2\,[1/(60 - 2m) + 1/2m]$. The root of the bracket is 0.346 for 5, 0.274 for 10, 0.258 for 15 and 0.274 for 20. Half of the readings belong to the quiet places. A person who sees 30 readings of "nothing" may think that they are a waste, and they are as useful as the 30 on the peak.
 :::
 
+::: hint exr:pks-amount
+For (b), look first at the size of the area that an empty place gives. For (c), look for the strongest standard.
+:::
+
 ::: answer exr:pks-amount
 (a) 0.298 ± 0.007 mg/mL. (b) Something is there, about 0.01 mg/mL. (c) It lies above the standards, and there the line is not known.
 :::
@@ -197,6 +205,10 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 (b) The area is about six times as far from zero as that of the blank, and on the other side. So there is something at this time. $1200/117\,600 = 0.010$ mg/mL, and with the 211 of the blank taken into account 0.012. The difference between the two shows how well we know it. Write "about 0.01 mg/mL, below the lowest standard". One blank is not enough for more. Ten would show how much an empty place scatters.
 
 (c) The result would be 2.6 mg/mL, but the strongest standard has 1.00. This one already gives more for each milligram than the others. Nobody tested the line beyond it. Dilute the solution and measure again (@def:cal-calibration-line).
+:::
+
+::: hint exr:pks-shoulder
+At the second place two signals are added. Take away what the large bell still has there, and see what remains.
 :::
 
 ::: answer exr:pks-shoulder
@@ -213,6 +225,10 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 (d) $11.7 - 1.1 = 10.6$. A slip of 5 percent in the width becomes 6 percent in the small height. For the large one it does nearly nothing. The farther down on the flank of the large bell the small one sits, the more it depends on the shape of the flank.
 :::
 
+::: hint exr:pks-limits-that-move
+Take each side of the top by itself, and measure its distance to the limit in $\sigma$.
+:::
+
 ::: answer exr:pks-limits-that-move
 (a) 3 $\sigma$, 99.7 percent. (b) 93.3 percent. (c) A slow loss of 6 percent that is not real.
 :::
@@ -227,11 +243,15 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 (d) For example: find the highest reading between 5.7 and 6.3 min, and put the limits 0.12 min before and after it. It goes wrong when a larger neighbour comes into the window, and when there is no peak at all. Then the rule finds the highest reading of the noise and builds a peak around it, and this area is nearly always positive. For a blank keep the limits where the peak would be.
 :::
 
+::: hint exr:pks-three-peaks
+The piece under a straight floor has the area of its width times the mean of its two heights.
+:::
+
 ::: answer exr:pks-three-peaks
 (a) 14.93, 5.90 and 4.73 mV min. (b) 11.14, 0.31 and −1.25 mV min. (d) The third one, seen against its own size.
 :::
 
-::: solution exr:pks-three-peaks
+:::: solution exr:pks-three-peaks
 (a) Under peak 1: $2.4 \times (10.54 + 9.10)/2 = 23.57$, and $38.50 - 23.57 = 14.93$. Peak 2: $26.23 - 20.33 = 5.90$. Peak 3: $30.75 - 26.02 = 4.73$.
 
 (b) The line falls by 0.2 mV in each minute. In the middle of the three pairs of limits, at 3, 6 and 10 min, it is at 11.4, 10.8 and 10.0 mV. Times the widths 2.4, 2.4 and 3.2 min this gives 27.36, 25.92 and 32.00. Then 11.14, 0.31 and −1.25 remain.
@@ -241,10 +261,14 @@ In (b) the limits are as far from each other as in a pair of ±2 $\sigma$, and t
 (d) The errors are 3.9, 5.7 and 6.3 mV min. They do not differ so much, but the peaks do. The first one loses a quarter of its area, the second nearly all, and the third more than all. The line meets the true floor at the two ends only. Between them it lies far above the quiet places. One look at the quiet places would have shown it.
 
 @fig:pks-answer-three has the three results side by side.
-:::
 
 ::: figure fig:pks-answer-three {fig=f5-06-answer-three-peaks width=1}
 For @exr:pks-three-peaks. The three areas with the true floor, with straight pieces and with one line.
+:::
+::::
+
+::: hint exr:pks-two-people
+Write each area of Bo as the area of Ann and a fixed piece. Then divide by the standard, and see what happens to the fixed piece.
 :::
 
 ::: answer exr:pks-two-people
