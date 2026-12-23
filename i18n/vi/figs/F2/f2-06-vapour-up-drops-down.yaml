@@ -1,7 +1,7 @@
 "heat": "nhiệt"
 "vapour, going up": "hơi, đi lên"
 "liquid": "chất lỏng"
-"glass": "\\shortstack{thuỷ\\\\tinh}"
+"glass": "\\shortstack{thuỷ\\\\tinh\\\\\\strut}"
 "cooling water": "nước làm lạnh"
 "not to scale": "không theo tỉ lệ"
 "A strip of the wall of a condenser, enlarged. On the left are molecules of water far apart, in the vapour that goes up. At the wall they are close together in a film that runs down. Behind the glass flows the cooling water, also with its molecules close together. An arrow for the heat goes through the glass, and no molecule does.": "Một dải thành của ống sinh hàn, phóng to. Bên trái là các phân tử nước cách xa nhau, trong hơi đang bay lên. Ở thành ống, chúng nằm sát nhau trong một lớp nước chảy xuống. Phía sau thuỷ tinh là nước làm lạnh đang chảy, các phân tử cũng nằm sát nhau. Một mũi tên nhiệt đi qua thuỷ tinh, còn không phân tử nào đi qua."
