@@ -1,6 +1,6 @@
 # Citation
 
-L. C. Bateman, K. A. Cooper, E. D. Hughes, C. K. Ingold, "Mechanism of substitution at a saturated carbon atom. Part XIII", *Journal of the Chemical Society* 1940, from page 925, doi 10.1039/jr9400000925. The book reference is `bateman1940`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
+L. C. Bateman, K. A. Cooper, E. D. Hughes, C. K. Ingold, "Mechanism of substitution at a saturated carbon atom. Part XIII", *Journal of the Chemical Society* 1940, from page 925, https://doi.org/10.1039/jr9400000925. The book reference is `bateman1940`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
 
 ## Files
 

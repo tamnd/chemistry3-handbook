@@ -1,6 +1,6 @@
 # Citation
 
-K. A. Cooper, M. L. Dhar, E. D. Hughes, C. K. Ingold, B. J. MacNulty, L. I. Woolf, "Mechanism of elimination reactions. Part VII. Solvent effects on rates and product-proportions in uni- and bi-molecular substitution and elimination reactions of alkyl halides and sulphonium salts in hydroxylic solvents", *Journal of the Chemical Society* 1948, from page 2043, doi 10.1039/jr9480002043. The book reference is `cooper1948`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
+K. A. Cooper, M. L. Dhar, E. D. Hughes, C. K. Ingold, B. J. MacNulty, L. I. Woolf, "Mechanism of elimination reactions. Part VII. Solvent effects on rates and product-proportions in uni- and bi-molecular substitution and elimination reactions of alkyl halides and sulphonium salts in hydroxylic solvents", *Journal of the Chemical Society* 1948, from page 2043, https://doi.org/10.1039/jr9480002043. The book reference is `cooper1948`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
 
 ## Files
 

@@ -1,6 +1,6 @@
 # Citation
 
-I. Dostrovsky, E. D. Hughes, "Mechanism of substitution at a saturated carbon atom. Part XXVI. The rôle of steric hindrance", *Journal of the Chemical Society* 1946, 157 to 161, doi 10.1039/jr9460000157. The book reference is `dostrovsky1946`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
+I. Dostrovsky, E. D. Hughes, "Mechanism of substitution at a saturated carbon atom. Part XXVI. The rôle of steric hindrance", *Journal of the Chemical Society* 1946, 157 to 161, https://doi.org/10.1039/jr9460000157. The book reference is `dostrovsky1946`. The numbers come from the scan of the journal at the Internet Archive, read on 2026-12-23.
 
 ## Files
 
