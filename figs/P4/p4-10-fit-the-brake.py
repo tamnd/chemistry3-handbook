@@ -10,7 +10,7 @@ A, B, T, X = SERIES[1]
 @figure("p4-10-fit-the-brake", size=(FULL, 2.8), kind="graph",
         alt="The part x that has reacted against the time from 0 to 150 minutes. Eight measured points of series 1 lie on the full line of the "
             "law with the number 10. The dashed line without a brake runs above them, to 0.289. The dotted line with the number 2 runs "
-            "below them, to about 0.21.")
+            "below them, to about 0.22.")
 def fit(c):
     page(c, FULL, 2.8)
     f = frame(c, (0, 150), (0, 0.3), (1.0, 0.95, 10.3, 6.25))
