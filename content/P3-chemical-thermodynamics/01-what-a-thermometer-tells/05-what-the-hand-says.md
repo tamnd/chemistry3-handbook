@@ -2,7 +2,7 @@
 title: What the hand and the language say
 ---
 
-Our language is older than the thermometer. It speaks of heat and cold as if they were two substances, and it calls a pan hot and a soup full of heat. The hand agrees. This page has five sentences that sound right. Say what is wrong with each one before you read on. For two of them we know a study of learners. We have read only the titles of these studies, and we say so in the boxes.
+Our language is older than the thermometer. It speaks of heat and cold as if they were two substances, and it calls a pan hot and a soup full of heat. The hand agrees. This page has five sentences that sound right. Say what is wrong with each one before you read on. For three of them we know a study of learners. Of two we have read only the title, and of the third the abstract.
 
 ::: misconception mis:zer-metal-is-colder (Metal is colder than wood)
 In a room of 20 °C the door handle is cold and the door is not. So the handle has a lower temperature?
@@ -17,7 +17,7 @@ Cold air can come in through a window, and this is matter. But through a closed 
 :::
 
 ::: figure fig:zer-cold {fig=p3-01-misconception-cold-is-a-thing width=1}
-An ice pack on a warm hand. Left, the picture in our language. Right, what crosses the border.
+An ice pack on a warm arm, with a thin cloth between them. Left, the picture in our language. Right, what crosses the border.
 :::
 
 ::: misconception mis:zer-heat-inside (A hot body has much heat in it)

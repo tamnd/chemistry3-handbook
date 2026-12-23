@@ -27,7 +27,7 @@ But what do we mean by "true temperature" in the first row? If each liquid has i
 
 ## A bulb of gas {#sec:zer-bulb}
 
-Take a hollow bulb and fill it with a little gas. A narrow tube joins it to a pressure gauge. The volume of the gas stays the same. Now put the bulb into a bath and read the pressure (@fig:zer-constant-volume). This is a [gas thermometer]{.idx}.
+In a laboratory somebody fills a hollow bulb with a little gas. A narrow tube joins it to a pressure gauge. The volume of the gas stays the same. Now the bulb goes into a bath, and the gauge shows the pressure (@fig:zer-constant-volume). This is a [gas thermometer]{.idx}.
 
 One bath is always the same: water, ice and steam together in a closed cell. These three can stand side by side at one temperature only, the [triple point]{.idx} of water. It does not depend on the weather, as the boiling point does. So we compare each bath with this one, and we look at the *ratio* of the two pressures. Call the pressure at the triple point $p_3$.
 
@@ -43,7 +43,7 @@ A gas thermometer with a constant volume, in two baths. The gauge shows the pres
 | nitrogen | 1.36618 | 1.36641 | 1.36663 | 1.36686 |
 | carbon dioxide | 1.36702 | 1.36810 | 1.36917 | 1.37025 |
 
-Compare this with the two liquids. They missed each other by 18 degrees. Here the numbers agree in the first three digits, even at 0.04 mol/L. And the smaller the density gets, the better they agree. In each row the ratio changes by equal steps. So we can draw a line through each row and follow it down to the density zero, where no measurement is possible because no gas is left. @fig:zer-gas-line-to-zero does it.
+Compare this with the two liquids. They missed each other by 18 degrees. Here the largest and the smallest number are only 0.3 percent apart, even at 0.04 mol/L. And the smaller the density gets, the better they agree. In each row the ratio changes by equal steps. So we can draw a line through each row and follow it down to the density zero, where no measurement is possible because no gas is left. @fig:zer-gas-line-to-zero does it.
 
 ::: figure fig:zer-gas-line-to-zero {fig=p3-01-gas-line-to-zero width=0.97 interactive=gas-line-to-zero}
 The ratio of the two pressures against the density in the bulb. Three gases, three lines, one end. The right-hand scale says which temperature you would give the bath if you trusted one bulb [@nistfluid2026].
@@ -62,7 +62,7 @@ $$ T = 1.36595 \times \qty{273.16}{K} = \qty{373.12}{K}, \qquad \qty{373.12}{K} 
 
 You read it correctly: 99.97 °C and not 100. On the scale of today, water at the normal pressure does not boil at exactly 100 °C. The two fixed points of the old scale have gone. One point is enough now, and zero has another place.
 
-Why do all gases agree when they are thin? P1 has the picture (@sec:gas-when-it-breaks). In a thin gas the molecules are far apart most of the time, and they do not feel each other. Then it does not matter who they are. When they are closer, they pull on each other a little, and this lowers the pressure. The pull counts more in the cold bath than in the hot one, because slow molecules are easier to hold back. So $p_3$ is lowered by more than $p$, and the ratio comes out too large. Carbon dioxide pulls most, and its line is the steepest. For helium the pull is so weak that you cannot see it here.
+Why do all gases agree when they are thin? P1 has the picture (@sec:gas-when-it-breaks). In a thin gas the molecules are far apart most of the time, and they do not feel each other. Then it does not matter who they are. When they are closer, they pull on each other a little, and this lowers the pressure. The pull counts more in the cold bath than in the hot one, because slow molecules are easier to hold back. So $p_3$ is lowered by more than $p$, and the ratio comes out too large. Carbon dioxide pulls most, and its line is the steepest. For helium the pull is so weak that something else counts more: the atoms need room. This raises the pressure a little, and more in the cold bath than in the hot one. So the line of helium falls, by an amount that you can hardly see here.
 
 This is why we can make a scale from it:
 $$ T = \qty{273.16}{K} \times \lim_{\rho \to 0} \frac{p}{p_3}. $$ {#eq:zer-gas-thermometer}
@@ -74,7 +74,7 @@ The people who made these tables built them so that each gas becomes ideal at lo
 
 ## Kelvin, Celsius, Fahrenheit {#sec:zer-three-scales}
 
-Until 2019 the kelvin was defined by the triple point of water: it had exactly 273.16 K, and all else was measured against it [@nistkelvinhistory]. Since May 2019 it is defined by a number for the energy. The [constant of Boltzmann]{.idx} is exactly $k = \qty{1.380649e-23}{J/K}$ [@sibrochure2019]. In a gas of single atoms each atom has on the average the energy $\frac{3}{2}kT$, as @eq:gas-kinetic has it for a mole. So now a temperature is an energy for each particle, divided by $k$. Nothing has changed for the user. The triple point is still at 273.16 K, only that this is now a measured value with a tiny uncertainty.
+Until 2019 the kelvin was defined by the triple point of water: it had exactly 273.16 K, and all else was measured against it [@nistkelvinhistory]. Since May 2019 it is defined by a number for the energy. The [constant of Boltzmann]{.idx} is exactly $k_\mathrm{B} = \qty{1.380649e-23}{J/K}$ [@sibrochure2019]. In a gas of single atoms each atom has on the average the energy $\frac{3}{2}k_\mathrm{B}T$, as @eq:gas-kinetic says. So now a temperature is an energy for each particle, divided by $k_\mathrm{B}$. Nothing has changed for the user. The triple point is still at 273.16 K, only that this is now a measured value with a tiny uncertainty.
 
 The other two scales are only a new zero and a new step (@fig:zer-three-scales). A degree Celsius is as large as a kelvin, and 0 °C is 273.15 K, exactly:
 $$ t/\mathrm{°C} = T/\mathrm{K} - 273.15. $$ {#eq:zer-celsius}

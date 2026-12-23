@@ -80,7 +80,7 @@ Do your own work first. A program did the same steps, and it found the numbers b
 The four simulated readings with nitrogen and their doubt. The thin gas has the long bar, and the dense gas has the short bar in the wrong place. The rule of the thin gas asks you to go to the left edge, and there the line is least sure.
 :::
 
-Two errors pull in two directions. A thin gas is nearly ideal, but the gauge can hardly read it. A dense gas is easy to read, and it is wrong by a known kind of amount. The line through all four points gives 504.4 K with an uncertainty of 0.4 K. The true value is 1.7 times this uncertainty away. Such a thing happens in about one of eleven cases, and nobody has made a mistake.
+Two errors pull in two directions. A thin gas is nearly ideal, but the gauge can hardly read it. A dense gas is easy to read, and it is wrong by a known kind of amount. The line through all four points, in which a bulb with a small doubt counts more (weight $1/u^2$ for the doubt $u$), gives 504.4 K with an uncertainty of 0.4 K. If all four count the same, you get 504.3 K and 0.5 K. With the first line the true value is 1.7 times the uncertainty away. Such a thing happens in about one of eleven cases, and nobody has made a mistake.
 
 **What helps?** Three things. Read each bulb many times. Build a better gauge. Or take helium. Its line is so flat that you need not go to the left edge at all: one bulb at 0.04 mol/L is wrong by 0.02 K because of the gas and by 0.13 K because of our gauge. The scale of 1990 has a gas thermometer for the range from 3 K to 24.6 K, and it is filled with helium [@bipm2018].
 
@@ -88,6 +88,6 @@ Two errors pull in two directions. A thin gas is nearly ideal, but the gauge can
 
 ## Change one thing
 
-- Use only the two densest bulbs of nitrogen in the second table and draw the line through them. Where does it meet the edge? How much worse is this than four bulbs?
+- Use only the two densest bulbs of nitrogen in the second table and draw the line through them. Where does it meet the edge? We get 504.2 K with an uncertainty of 0.8 K, twice as uncertain as with four bulbs.
 - The gauge shows 0.0005 bar too much at each reading. Which bulb suffers most? Does the line to zero density help?
 - The folder `data/P3/gas-thermometer/extract/` has the same twelve bulbs in a third bath, the water that boils at 1.01325 bar. Its numbers belong to the table of @sec:zer-bulb. Do the first gas again, and compare your ratios with that table.

@@ -72,7 +72,7 @@ This is the whole riddle. Both spoons have 20 °C. But the steel pulls your skin
 
 And the paper? It is a net of fibres with much air between them, and air is a poor conductor. Its touch factor must be smaller than that of wood. We have no measured number for a paper towel, so none is in the table.
 
-Can the difference be tested? If the model is right, wood that is cold enough must feel like metal at room temperature. The authors of the study asked 32 people to touch an aluminium block at 22.5 °C and a pine block that they had cooled to 6 °C, the temperature that the model asks for. The people confused the two [@bhattacharjee2020]. The hand measures the flow of heat, and it does this well.
+Can the difference be tested? If the model is right, wood that is cold enough must feel like metal at room temperature. The authors of the study let 32 people touch an aluminium block at 22.5 °C and a pine block that came out of a freezer. They had measured the finger of each person, and the model told them how cold the wood must be. For a skin of 32 °C, @eq:zer-touch asks for about −16 °C. With such a pair the people confused wood and metal [@bhattacharjee2020]. The hand measures the flow of heat, and it does this well.
 
 ::: figure fig:zer-heat-leaves-the-hand {fig=p3-01-heat-leaves-the-hand width=0.77}
 How fast heat leaves one square centimetre of skin, from the model of @eq:zer-touch. The steel takes 4.5 times as much as the wood, at every moment. A thin spoon warms up and then takes less, so for a real spoon the upper curve holds only for the first seconds.

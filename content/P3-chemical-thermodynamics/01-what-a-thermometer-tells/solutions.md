@@ -13,15 +13,15 @@ title: Solutions
 :::
 
 ::: answer chk:a-number-for-hot
-1. The ratio is $0.712/0.600 = 1.187$, so $T = 1.187 \times 273.16 = \qty{324.1}{K}$, or 51.0 °C.
+1. The ratio is $0.712/0.600 = 1.1867$, so $T = 1.1867 \times 273.16 = \qty{324.1}{K}$, or 51.0 °C.
 2. Warmer. At 60 °C toluene shows 56.1, so the bath has nearly 60 °C.
-3. Its atoms pull on each other only weakly. So even at 0.04 mol/L the pressure is nearly that of an ideal gas.
+3. Its atoms pull on each other only weakly, and the room that they take is small as well. So even at 0.04 mol/L the pressure is nearly that of an ideal gas.
 4. At the density zero. You cannot fill such a bulb, for it would be empty, and an empty bulb has no pressure. You reach the point only with a line.
 5. $293.15/283.15 = 1.035$. The pressure of a thin gas in a closed bulb is 3.5 percent higher at 20 °C, and not twice as high.
 :::
 
 ::: answer chk:a-state-in-few-numbers
-1. The border around the pan and its lid. Vapour goes from the liquid into the space under the lid, so it crosses the border that has only the liquid in it.
+1. Border B, around the pan and its lid. Vapour goes from the liquid into the space under the lid, so it crosses the border that has only the liquid in it.
 2. Open while you blow, because air comes in. After the knot it is closed. (Over days a little gas gets through the rubber.)
 3. The boiling point, the density of gold and the molar mass of water are intensive. The mass of a coin and the heat capacity of a pot are extensive.
 4. No. You know the amount of substance and one number. The gas can still have any temperature. You need $T$ or $p$ as well.
@@ -98,7 +98,7 @@ The probe takes $30 \times 0.45 = \qty{13.5}{J}$ for each kelvin.
 
 ::: solution exr:zer-sauna-and-pot
 1. In the air: $(1450 \times 32 + 5.5 \times 90)/1455.5 = \qty{32.2}{°C}$. In the water: $(1450 \times 32 + 1650 \times 90)/3100 = \qty{62.9}{°C}$.
-2. The factor is $1450 \times 1650/3100 = 772$ for water and $1450 \times 5.5/1455.5 = 5.48$ for air. So about 140 times more. (In a real sauna the air moves, the walls send heat too, and the sweat takes much of it away. The model says only why the first moment is harmless.)
+2. The factor is $1450 \times 1650/3100 = 772$ for water and $1450 \times 5.5/1455.5 = 5.48$ for air. So about 140 times more. (In a real sauna the air moves, the walls send heat too, and the sweat takes much of it away. The model says only why the first moment does not burn.)
 3. On the pine to $(1450 \times 32 + 331 \times 80)/1781 = \qty{40.9}{°C}$, and on the steel to $(1450 \times 32 + 7200 \times 80)/8650 = \qty{72}{°C}$.
 4. The law speaks about bodies that have come to equilibrium. The air and the water would be in equilibrium with each other, for both have 90 °C. The skin is in equilibrium with neither of them.
 :::
@@ -111,7 +111,7 @@ The probe takes $30 \times 0.45 = \qty{13.5}{J}$ for each kelvin.
 :::
 
 ::: solution exr:zer-fridge-in-a-kitchen
-1. Around the food: heat comes in from the warm air. Water vapour can cross as well. Around the fridge: electrical energy comes in through the cable, heat goes out at the warm grid on the back, and heat and air come in through the open door. Around the kitchen: electrical energy comes in through the cable, and some heat through the walls.
+1. Around the food: heat comes in from the warm air, and heat goes out to the cold wall as long as the fridge runs. Water vapour can cross as well. Around the fridge: electrical energy comes in through the cable, heat goes out at the warm grid on the back, and heat and air come in through the open door. Around the kitchen: electrical energy comes in through the cable, and some heat through the walls.
 2. The border around the kitchen. Inside it the fridge only moves energy from the front to the back. The cable brings energy in, and nothing takes it out. So the kitchen gets *warmer*, by the energy that the fridge uses.
 3. The kitchen with closed windows is nearly closed, and so is a fridge with its door shut. An open fridge is open in our sense of the word too. If you shut the door and pull the plug, the fridge is nearly isolated for a short time.
 :::
@@ -131,8 +131,8 @@ The error of the temperature is $T$ times the error of the ratio divided by the 
 :::
 
 ::: solution exr:zer-how-thin
-1. $0.0227 \times 273.16 = \qty{6.2}{K}$ for each mol/L. So $\rho = 0.01/6.2 = \qty{0.0016}{mol/L}$.
-2. $p_3 = 0.0016 \times 0.08314 \times 273.16 = \qty{0.037}{bar}$.
+1. $0.0227 \times 273.16 = \qty{6.2}{K}$ for each mol/L. So $\rho = 0.01/6.2 = \qty{0.00161}{mol/L}$.
+2. $p_3 = 0.00161 \times 0.08314 \times 273.16 = \qty{0.037}{bar}$.
 3. 0.01 K of 373 K is a part of $2.7 \times 10^{-5}$. Of 0.037 bar this is $1.0 \times 10^{-6}$ bar, or 0.1 Pa. The other pressure and the triple point need the same care.
 4. Use several bulbs with more gas and draw the line. Or take helium, whose slope is about 40 times smaller.
 :::

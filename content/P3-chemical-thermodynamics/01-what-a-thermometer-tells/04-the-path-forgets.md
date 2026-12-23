@@ -59,7 +59,7 @@ You meet a new quantity. How do you find out if it is a state function? There ar
 One round, step by step: out on way 1, home on way 2. Left: what the gas has. Right: what has crossed the border since the start. The left curve closes and the right ones do not.
 :::
 
-**The small step.** The third test is for formulas. F1 has it in @eq:var-exact-test. Write a small change as $a\,\mathrm{d}x + b\,\mathrm{d}y$. If a function stands behind it, the slope of $a$ with $y$ equals the slope of $b$ with $x$. Let us use it with $T$ and $V$ as the two directions of the map. For the gas of single atoms the energy and the heat of a small slow step are
+**The small step.** The third test is for formulas. F1 has it in @eq:var-exact-test. Write a small change as $a\,\mathrm{d}x + b\,\mathrm{d}y$. If a function stands behind it, the slope of $a$ with $y$ equals the slope of $b$ with $x$. Let us use it with $T$ and $V$ as the two directions of the map. The heat pays for the energy and for the work that the gas gives, and in a slow step this work is $p\,\mathrm{d}V$ (@der:var-heat-capacities, step 3). With $p = nRT/V$ we have for the gas of single atoms
 $$ \mathrm{d}U = \tfrac{3}{2}nR\,\mathrm{d}T + 0\,\mathrm{d}V, \qquad \text{heat} = \tfrac{3}{2}nR\,\mathrm{d}T + \frac{nRT}{V}\,\mathrm{d}V. $$ {#eq:zer-two-steps}
 
 ::: derivation der:zer-heat-not-exact (No function has the heat as its change)
@@ -73,7 +73,9 @@ $$ \mathrm{d}U = \tfrac{3}{2}nR\,\mathrm{d}T + 0\,\mathrm{d}V, \qquad \text{heat
 The test for the energy and for the heat of one mole of a gas of single atoms. The second row fails.
 :::
 
-There is a surprise in the second row, and you can try it with a pencil. Divide the heat by $T$. Then $a = \frac{3}{2}nR/T$ and $b = nR/V$. The slope of $a$ with $V$ is 0, and the slope of $b$ with $T$ is 0 as well. The test passes! So there *is* a state function behind the heat, if each small portion is divided by the temperature at which it enters. On both ways of the example it changes by the same amount, 8.04 J/K. We leave it there for now. It gets its name in Chapter 4, and it answers the question why coffee cools.
+There is a surprise in the second row, and you can try it with a pencil. Divide the heat by $T$. Then $a = \frac{3}{2}nR/T$ and $b = nR/V$. The slope of $a$ with $V$ is 0, and the slope of $b$ with $T$ is 0 as well. The test passes! This is only a hint, but here we can write the function down:
+$$ \tfrac{3}{2}nR\ln T + nR\ln V. $$ {#eq:zer-heat-over-t}
+Its slope with $T$ is $a$, and its slope with $V$ is $b$. So there *is* a state function behind the heat, if each small portion is divided by the temperature at which it enters. On both ways of the example it changes by $\frac{3}{2} \times 8.314 \times \ln\frac{360}{300} + 8.314 \times \ln 2 = 2.274 + 5.763$, and this is 8.04 J/K. We leave it there for now. It gets its name in Chapter 4, and it answers the question why coffee cools.
 
 ::: pitfall pit:zer-delta-heat (No Δ before heat and work)
 Write $\Delta U$, $\Delta T$, $\Delta V$. But write $q$ and $w$, and not $\Delta q$ and $\Delta w$. The Δ says "value at the end minus value at the start". There is no heat at the start and none at the end, so there is nothing to subtract.
