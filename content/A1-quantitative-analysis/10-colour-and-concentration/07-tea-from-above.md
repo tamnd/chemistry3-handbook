@@ -23,13 +23,14 @@ You need two equal clear glasses with straight sides and a flat bottom, at least
 Read this first. The danger is a cup that looks like something to drink.
 
 - **Tea from this table is no drink,** whatever is in it. Write *lab, not for drinking* on each jug and each glass before the tea goes in. Nobody eats or drinks at this table.
+- **No child under six years is in the room,** because the coloured water looks like a drink, the glasses can break, and the scale can hold a small battery. After the lab the bottle of food colour goes with the scale to a place that no small child can reach.
 - **Warm water:** the adult takes it from the tap, up to 50 °C and not from a kettle, pours it, and stays beside it until it is cold. Hotter water burns the skin.
 - **Glass:** use no glass with a crack or a chip. If one breaks, the adult picks up the pieces with a brush and not with the fingers.
 - **Wear:** safety glasses for both of you while you pour and stir. You will bend over the glasses again and again, so take them off only for the look from above, when nobody pours.
 - **The floor and the cloth:** spilled water makes a floor slippery, so wipe it up at once. Tea and food colour stain cloth. Wear something old.
 - **The scale** runs on a battery and not on a cable, because water is near. **Its battery:** some pocket scales have a button battery in them, and a small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If a child has swallowed one, call the emergency number at once, and do not make the child vomit.
 - **Throw away:** all liquids go into the sink with water, and the bags go into the waste bin. The glasses, the jugs and the spoon do not go back to the kitchen. Wipe the table and wash your hands.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes [@poisoncontrol2026]. Take out contact lenses only after the water has begun to run. Then call the poison centre.
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **If something goes wrong,** call the poison centre or the emergency number of your country. Write the number here before you start: ______
 
 :::
