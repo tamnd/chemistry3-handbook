@@ -121,7 +121,7 @@
     en: phosphor
   forms:
     en: [phosphors]
-  home: E1/11-batteries-lamps-and-screens
+  home: E1/11-batteries-lamps-and-screens/04-blue-becomes-white
   prerequisites: [photon, energy-level]
 - id: lithium-ion-cell
   term:
@@ -129,7 +129,7 @@
     vi: pin lithium-ion
   forms:
     en: [lithium-ion cells, lithium-ion battery, lithium-ion batteries]
-  home: E1/11-batteries-lamps-and-screens
+  home: E1/11-batteries-lamps-and-screens/01-ions-that-commute
   prerequisites: [galvanic-cell]
 - id: active-ingredient
   term:
@@ -161,14 +161,14 @@
     vi: danh sách thành phần
   forms:
     en: [ingredient lists, list of ingredients]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/02-most-comes-first
   prerequisites: [trivial-name]
 - id: product-claim
   term:
     en: product claim
   forms:
     en: [product claims, claim, claims]
-  home: E1/13-reading-a-label
+  home: E1/13-reading-a-label/03-words-on-the-front
   prerequisites: [ingredient-list]
 
 # E2 Environmental Chemistry

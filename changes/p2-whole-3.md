@@ -1,3 +1,0 @@
-- Fixed: P2 Chapters 8 and 9 give the same range for bromothymol blue, and Chapter 8 says where volume P1 has the curved arrows.
-- Fixed: the notes of P2 Chapter 10 send the reader to volume E4, not E1, for the rock.
-- Changed: the summary of P2 Chapter 12 has its own opening and closing words.

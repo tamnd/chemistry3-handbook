@@ -1,1 +1,0 @@
-- Added: Sections 9 and 10 of Chapter 2 of "Reactions and Energy" in Vietnamese: the charge balance of the sea and two rivers, and six wrong ideas.

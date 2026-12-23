@@ -16,7 +16,7 @@ def lamp(c, x, y, on):
         c.segment((x - 0.18, y - 0.18 * s), (x + 0.18, y + 0.18 * s), color="ink", width=0.7)
 
 
-@figure("s13-08-three-tests", size=(FULL, 2.7), kind="drawing",
+@figure("s13-08-three-tests", size=(FULL, 2.7), kind="apparatus",
         alt="Three tests in three fields. First: a bright piece throws light back, a dull piece does not. Second: a strip of metal "
             "bends, a stick of sulfur breaks in two. Third: a lamp shines when a metal is in the circuit, and stays dark with a "
             "non-metal.")
