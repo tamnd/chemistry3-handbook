@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-01-problem-plans from figs/A1/a1-01-problem-plans.py, function plan; fig:qst-lake -->
-<metadata id="m3-figure">{"name": "a1-01-problem-plans", "source": "figs/A1/a1-01-problem-plans.py", "function": "plan", "labels": ["fig:qst-lake"], "sha256": "c7ee594a9addbd0d5565a03a23b2fe4b7e9325811d4e9f1f01f71e17525e6def", "kind": "map", "alt": "Left: a lake from above. A brook comes in at the left, a beach lies at the lower shore, a deep hole is in the middle, and reeds grow at the right shore. Right: the lake cut open from the brook to the reeds. Warm water lies above, and cold water fills the deep hole below it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-problem-plans", "source": "figs/A1/a1-01-problem-plans.py", "function": "plan", "labels": ["fig:qst-lake"], "sha256": "6a583e4901406766537eb82047bf5d4506166f6b28b6e5b790b9db990a83d5f9", "kind": "map", "alt": "Left: a lake from above. A brook comes in at the left, a beach lies at the lower shore, a deep hole is in the middle, and reeds grow at the right shore. Right: the lake cut open from the brook to the reeds. Warm water lies above, and cold water fills the deep hole below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,15 +123,15 @@
 <path fill="none" stroke-width="1.295" stroke="#3f6b2e" stroke-miterlimit="10" d="M 361.16 -51.9 L 361.99 -33.36 " transform="matrix(0.994, 0, 0, -0.994, -1.108, 2.542)"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="11.856" y="35.217"/>
-<use xlink:href="#glyph-0-1" x="16.251" y="35.217"/>
+<use xlink:href="#glyph-0-0" x="10.474" y="25.86"/>
+<use xlink:href="#glyph-0-1" x="14.87" y="25.86"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="19.505" y="35.217"/>
+<use xlink:href="#glyph-0-2" x="18.124" y="25.86"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="24.052" y="35.217"/>
-<use xlink:href="#glyph-0-3" x="28.545" y="35.217"/>
+<use xlink:href="#glyph-0-2" x="22.67" y="25.86"/>
+<use xlink:href="#glyph-0-3" x="27.164" y="25.86"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="75.237" y="133.273"/>
