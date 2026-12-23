@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.42pt" height="176.47pt" viewBox="0 0 372.42 176.47">
 <!-- figure a1-02-blank-walks-along from figs/A1/a1-02-blank-walks-along.py, function blank; fig:sep-blank-walks -->
-<metadata id="m3-figure">{"name": "a1-02-blank-walks-along", "source": "figs/A1/a1-02-blank-walks-along.py", "function": "blank", "labels": ["fig:sep-blank-walks"], "sha256": "82070a679b1ce98e28a5e7b0df672f03f20815ba3a18f0f135e756c94cb51a52", "kind": "drawing", "alt": "An empty vessel goes from left to right through oven, acid, filter and instrument. At each step an arrow from above brings iron in: 0.2, 0.9, 0.4 and 0.1 micrograms. The vessel collects small dots; the sums below are 0.2, 1.1, 1.5 and 1.6 micrograms."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-blank-walks-along", "source": "figs/A1/a1-02-blank-walks-along.py", "function": "blank", "labels": ["fig:sep-blank-walks"], "sha256": "cef477fbc202f9b2338f3f75bf78b5f7e511a3676be28609c77cb16d25094eab", "kind": "drawing", "alt": "An empty vessel goes from left to right through oven, acid, filter and instrument. At each step an arrow from above brings iron in: 0.2, 0.9, 0.4 and 0.1 micrograms. The vessel collects small dots; the sums below are 0.2, 1.1, 1.5 and 1.6 micrograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,6 @@
+"A graph with logarithmic axes. Three parallel lines fall from left to right, for steps of 1, 0.1 and 0.01 grams. A dashed level line marks 1 percent. The line for 1 gram crosses it at 41 grams, the line for 0.1 gram at 4.1 grams. A dot at 5 grams on the upper line has 8 percent.": "Một đồ thị có trục logarit. Ba đường song song đi xuống từ trái sang phải, cho bước số 1, 0,1 và 0,01 gam. Một đường đứt nét nằm ngang đánh dấu 1 phần trăm. Đường của 1 gam cắt nó ở 41 gam, đường của 0,1 gam ở 4,1 gam. Một chấm ở 5 gam trên đường cao nhất ứng với 8 phần trăm."
+"share of the error, in percent": "phần của sai số, phần trăm"
+"mass, g": "\\shortstack[l]{khối\\\\lượng, g}"
+"step 1 g": "bước số 1 g"
+"step 0.1 g": "bước số 0,1 g"
+"step 0.01 g": "bước số 0,01 g"

@@ -1,0 +1,42 @@
+# Q1, chapter 4. The shares of the levels J of carbon monoxide at a temperature that the reader chooses. The still picture is figs/Q1/q1-04-warm-the-molecules.py.
+inputs:
+  - key: k
+    label: {en: "Temperature, K", vi: "Nhiệt độ, K"}
+    min: 10
+    max: 1000
+    step: 5
+    start: 100
+readout:
+  - key: hill
+    label: {en: "Most frequent level, <var>J</var>", vi: "Mức thường gặp nhất, <var>J</var>"}
+    digits: 0
+  - key: share
+    label: {en: "Its share", vi: "Phần của mức này"}
+    unit: "%"
+    digits: 1
+  - key: many
+    label: {en: "Levels with 1 % or more", vi: "Số mức có từ 1 % trở lên"}
+    digits: 0
+say:
+  cold:
+    en: "In so cold a gas only a few levels are in use."
+    vi: "Trong khí lạnh như thế này chỉ có vài mức được dùng."
+  cool:
+    en: "Warm it, and the hill moves out to larger J. The dashed line is the gas at 25 °C."
+    vi: "Khi khí ấm lên, đỉnh dời ra phía J lớn hơn. Đường nét đứt là khí ở 25 °C."
+  room:
+    en: "Near room temperature the hill is at J = 7, and many levels share the molecules."
+    vi: "Gần nhiệt độ phòng, đỉnh nằm ở J = 7, và nhiều mức chia nhau các phân tử."
+  hot:
+    en: "The hill is far out, low and wide, because more levels share the same molecules."
+    vi: "Đỉnh nằm xa, thấp và rộng, vì có nhiều mức hơn chia nhau cùng số phân tử."
+# From a second program with a sum over 200 levels.
+checks:
+  - in: {k: 10}
+    out: {hill: 1, share: 43.479702029716094, many: 4, say: cold}
+  - in: {k: 100}
+    out: {hill: 4, share: 14.185388457657412, many: 12, say: cool}
+  - in: {k: 300}
+    out: {hill: 7, share: 8.227329400895414, many: 19, say: room}
+  - in: {k: 1000}
+    out: {hill: 13, share: 4.510175250208459, many: 30, say: hot}
