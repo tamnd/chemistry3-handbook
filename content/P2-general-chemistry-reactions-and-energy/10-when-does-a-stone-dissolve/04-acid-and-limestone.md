@@ -36,7 +36,7 @@ A leak need not be complete. Suppose that something keeps the water at a fixed p
 
 From $s$ moles of stone come $s$ moles of calcium. The other $s$ moles are shared by three forms: $\ce{CO3^2-}$, $\ce{HCO3-}$ and $\ce{CO2}$. Only the first one counts in the product. Let $\alpha$ be its share. Then $K_\mathrm{sp} = s \times \alpha s$, and
 $$ s = \sqrt{\frac{K_\mathrm{sp}}{\alpha}}. $$ {#eq:sto-share}
-At pH 12 nearly all of it is carbonate, $\alpha$ is close to 1, and you have the old formula back. At pH 7 only one in 2,600 is carbonate, the root of 2,600 is 51, and the stone dissolves 51 times better.
+At pH 12 nearly all of it is carbonate, $\alpha$ is close to 1, and you have the old formula back. At pH 7 only one in 2600 is carbonate, the root of 2600 is 51, and the stone dissolves 51 times better.
 
 You get $\alpha$ from the two steps of Chapter 8. By @eq:pro-share, each form is the one before, times $K_\mathrm{a}/h$. So the three stand to each other as $1$ to $K_\mathrm{a1}/h$ to $K_\mathrm{a1} K_\mathrm{a2}/h^2$. The table has the result. In this chapter we take $\mathrm{p}K_\mathrm{a1} = 6.35$ and $\mathrm{p}K_\mathrm{a2} = 10.33$, from the same list as the solubility products [@ball1991]. Chapter 8 had 6.37 for the first, from another list. The difference moves the stone by less than 3 percent.
 

@@ -35,7 +35,7 @@ title: Solutions
 ::: answer chk:push-the-balance
 1. Nothing. Each partial pressure doubles, and the factors of two cancel, because there are two molecules of gas on each side.
 2. Smaller. The reaction gives out heat, so its constant falls when it gets warmer.
-3. $\ln(K_2/0.148) = -\dfrac{57200}{8.314}\left(\dfrac{1}{273.15} - \dfrac{1}{298.15}\right) = -2.11$, so $K_2 = 0.018$.
+3. $\ln(K_2/0.148) = -\dfrac{57{,}200}{8.314}\left(\dfrac{1}{273.15} - \dfrac{1}{298.15}\right) = -2.11$, so $K_2 = 0.018$.
 4. A catalyst stands on both sides of the equation and is not in $Q_\mathrm{r}$. It changes neither $K$ nor the quotient, so the mixture at the end is the same. It only gets there sooner.
 :::
 
@@ -142,9 +142,9 @@ The reaction runs backward, because there is no iodine at the start. Let $y$ mol
 
 ::: solution exr:far-three-moles
 1. The last row is $3 - 2y$ for $\ce{HI}$, $0.50 + y$ for $\ce{H2}$ and $y$ for $\ce{I2}$, so
-$$ \frac{(3 - 2y)^2}{(0.50 + y)\,y} = 55. $$
+$$ \frac{(3 - 2y)^2}{(\qty{0.50}{} + y)\,y} = 55. $$
 2. Multiply and collect: $51y^2 + 39.5y - 9 = 0$. The formula gives
-$$ y = \frac{-39.5 \pm \sqrt{39.5^2 + 4 \times 51 \times 9}}{102} = \frac{-39.5 \pm 58.28}{102}, $$
+$$ y = \frac{\qty{-39.5}{} \pm \sqrt{\qty{39.5}{}^2 + 4 \times 51 \times 9}}{102} = \frac{\qty{-39.5}{} \pm \qty{58.28}{}}{102}, $$
 which is 0.184 or −0.96. There cannot be −0.96 mol of iodine, so $y = 0.184$.
 3. $2.632^2/(0.684 \times 0.184) = 55$.
 :::
@@ -157,7 +157,7 @@ which is 0.184 or −0.96. There cannot be −0.96 mol of iodine, so $y = 0.184$
 
 ::: solution exr:far-sulfur
 1. $\Delta G^\circ = 2 \times (-371.06) - 2 \times (-300.19) = -141.74$ kJ/mol, and $K = \mathrm{e}^{141.74/2.479} = 6.8\times10^{24}$. The constant does not say how fast. At 25 °C the two gases do not react in any time that a works can wait.
-2. $\ln\dfrac{K_2}{6.8\times10^{24}} = \dfrac{197780}{8.314}\left(\dfrac{1}{723.15} - \dfrac{1}{298.15}\right) = -46.9$, so $K_2 = 2.9\times10^{4}$. Over so many degrees this is an estimate.
+2. $\ln\dfrac{K_2}{6.8\times10^{24}} = \dfrac{197{,}780}{8.314}\left(\dfrac{1}{723.15} - \dfrac{1}{298.15}\right) = -46.9$, so $K_2 = 2.9\times10^{4}$. Over so many degrees this is an estimate.
 3. Ammonia has $4.2\times10^{-5}$ at this temperature, by the measurement of 1923. Divide: $2.9\times10^{4}/(4.2\times10^{-5}) = 7\times10^{8}$. Both reactions give out heat, and both lose by heating. But this one starts so high that at 450 °C there is still enough left. Pressure would help, because three molecules become two, but nearly all of the $\ce{SO2}$ reacts at 1 bar already.
 :::
 
@@ -188,7 +188,7 @@ Solve @eq:far-ammonia-part for $\sqrt{K}$. The constant that belongs to −92.2 
 ::: solution exr:far-two-temperatures
 1. At 400 °C $\sqrt{K} = \dfrac{0.0385}{0.9615^2 \times 0.325 \times 10} = 0.0128$. At 500 °C it is $\dfrac{0.0120}{0.9880^2 \times 0.325 \times 10} = 0.00378$, or 0.00379 with more digits of the 0.325.
 2. The ratio of the roots is 3.38, so the ratio of the constants is $3.38^2 = 11.4$. The difference of $1/T$ is $1.921\times10^{-4}$ per kelvin:
-$$ \Delta H^\circ = -\frac{8.314 \times \ln 11.4}{1.921\times10^{-4}}\ \unit{J/mol} = \qty{-105}{kJ/mol}. $$
+$$ \Delta H^\circ = -\frac{\qty{8.314}{} \times \ln \qty{11.4}{}}{\qty{1.921e-4}{}}\ \unit{J/mol} = \qty{-105}{kJ/mol}. $$
 It is no mistake. The value of the table is for 25 °C. Two molecules of ammonia have a smaller heat capacity than the four molecules that they are made from, so at 450 °C the reaction gives out more heat.
 3. On the line of $\ln\sqrt{K}$ against $1/T$ the value for 450 °C is 0.0067. The right side of @eq:far-ammonia-part is then 0.0217, and $y$ is 2.08 percent. The measurement gave 2.04.
 :::
@@ -211,7 +211,7 @@ The first two raise the percentage at rest. The third raises only what comes out
 :::
 
 ::: solution exr:far-hot-engine
-1. $\ln\dfrac{K_2}{4.6\times10^{-31}} = -\dfrac{180500}{8.314}\left(\dfrac{1}{2000} - \dfrac{1}{298.15}\right) = 61.96$. This gives $K_2 = 3.7\times10^{-4}$, or $3.8\times10^{-4}$ if you keep more digits of the first constant.
+1. $\ln\dfrac{K_2}{4.6\times10^{-31}} = -\dfrac{180{,}500}{8.314}\left(\dfrac{1}{2000} - \dfrac{1}{298.15}\right) = 61.96$. This gives $K_2 = 3.7\times10^{-4}$, or $3.8\times10^{-4}$ if you keep more digits of the first constant.
 2. $p(\ce{NO}) = \sqrt{3.8\times10^{-4} \times 0.78 \times 0.21} = 0.0079$ bar, a little less than one percent of the gas. To make it, 0.004 bar of each of the others are used, so they hardly change.
 3. The constant tells where the mixture would go. To get there, two molecules of $\ce{NO}$ must meet with much energy, and in the cooler gas that is rare. The gas cools faster than it can react, and the mixture of the hot flame is frozen in. A car has a catalyst in its exhaust pipe that helps it on the way.
 :::
@@ -223,7 +223,7 @@ The first two raise the percentage at rest. The third raises only what comes out
 :::
 
 ::: solution exr:far-dew
-1. $\ln\dfrac{0.016}{0.0317} = -0.684 = -\dfrac{44010}{8.314}\left(\dfrac{1}{T_2} - \dfrac{1}{298.15}\right)$. So $1/T_2 = 3.354\times10^{-3} + 1.292\times10^{-4} = 3.483\times10^{-3}$ per kelvin, and $T_2 = \qty{287}{K}$, which is 14 °C.
+1. $\ln\dfrac{0.016}{0.0317} = -0.684 = -\dfrac{44{,}010}{8.314}\left(\dfrac{1}{T_2} - \dfrac{1}{298.15}\right)$. So $1/T_2 = 3.354\times10^{-3} + 1.292\times10^{-4} = 3.483\times10^{-3}$ per kelvin, and $T_2 = \qty{287}{K}$, which is 14 °C.
 2. Below 14 °C the quotient 0.016 is larger than $K$. Vapour turns into water, and you see drops.
 3. The humidity in percent is $Q_\mathrm{r}/K$. It changes during the day, although the water in the air stays the same, because $K$ changes with the temperature. The dew point has only the pressure of the water in it.
 :::

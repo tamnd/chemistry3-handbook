@@ -53,7 +53,7 @@ The next volume is P2, *Reactions and Energy*. It starts where this one stops. Y
 
 You can also follow one question from here. Not all of these volumes are written yet: the plan of the series is at github.com/tamnd/chemistry3-handbook, and it says what is ready.
 
-- *What is that wave, in the end?* Volume Q1, Quantum Chemistry, computes what Chapters 6 and 12 only draw. Take Volume F1 with it for the mathematics.
+- *What is that wave, in the end?* Volume Q1, Quantum Chemistry, computes what Chapters 6 and 12 only draw. Take volume F1 with it for the mathematics.
 - *How do they know the shape of a molecule?* Volume A2, Structure Determination by Spectroscopy, reads molecules by light and by magnets, as Chapters 5 and 7 began to do.
 - *What do the other elements do?* Volume I1, Main Group Chemistry, walks through the table that Chapter 7 built.
 - *How do you draw and name a large molecule?* Volume F4 takes up the drawings of Chapter 10.

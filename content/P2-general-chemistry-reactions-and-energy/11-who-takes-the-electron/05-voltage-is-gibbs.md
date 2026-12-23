@@ -8,7 +8,7 @@ When a teacher stirs zinc powder into blue copper sulfate, the beaker gets hot. 
 One mole of zinc, two ways. In the beaker all 218.7 kJ become heat. A perfect cell would turn 212.6 kJ into work, and only the small dark part of the bar would warm the room.
 :::
 
-The electrons know. A volt is one joule for each coulomb. A mole of zinc sends two moles of electrons through the wire, which is the charge $2F$, or 192 971 C. The meter of @sec:the-cell showed close to 1.10 V, so the electrons can do work of about 212 kJ. This lifts a car of 1000 kg to the roof of a house with seven floors, 22 metres up.
+The electrons know. A volt is one joule for each coulomb. A mole of zinc sends two moles of electrons through the wire, which is the charge $2F$, or 192,971 C. The meter of @sec:the-cell showed close to 1.10 V, so the electrons can do work of about 212 kJ. This lifts a car of 1000 kg to the roof of a house with seven floors, 22 metres up.
 
 Now look in the tables of Chapter 4. The standard Gibbs energy of this reaction is $\Delta G^\circ = -147.06 - 65.49 = -212.55$ kJ/mol. That is the same number, and it came from a book without a single wire in it.
 

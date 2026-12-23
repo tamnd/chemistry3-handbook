@@ -16,7 +16,7 @@ def x(seconds):
 
 @figure("p2-13-problem-time-bar", size=(FULL, 2.1), kind="graph", aspect="auto",
         alt="Five marks with the letters A to E on a logarithmic scale of time. A: a dot at 19 seconds. B: a short bar from 1 to 2 years. C: "
-            "10 to 1,000 years. D: 1,000 to 10,000 years. E: 10,000 to 1 million years.")
+            "10 to 1000 years. D: 1000 to 10,000 years. E: 10,000 to 1 million years.")
 def problem_time_bar(c):
     for t, words in ((1, "1 s"), (60, "1 min"), (3600, "1 h"), (86400, "1 day"), (YEAR, "1 year"), (100 * YEAR, "100 years"), (1e4 * YEAR, "10,000"),
                      (1e6 * YEAR, "1 million years")):

@@ -10,9 +10,9 @@ In the opening you were asked to predict something. A cylinder holds the brown g
 
 ::: example ex:far-piston (Half the room for the brown gas)
 At 25 °C and 1 bar the settled gas has $p(\ce{NO2}) = \qty{0.318}{bar}$ and $p(\ce{N2O4}) = \qty{0.682}{bar}$. In half the room both pressures double at once, before any molecule has reacted:
-$$ Q_\mathrm{r} = \frac{0.636^2}{1.364} = 0.297. $$
+$$ Q_\mathrm{r} = \frac{\qty{0.636}{}^2}{\qty{1.364}{}} = \qty{0.297}{}. $$
 The temperature is the same, so $K$ is still 0.148. The quotient is twice as large as that, and the reaction must run to the left. Let $y$ bar of $\ce{N2O4}$ form. It takes $2y$ of $\ce{NO2}$:
-$$ \frac{(0.636 - 2y)^2}{1.364 + y} = 0.148. $$
+$$ \frac{(\qty{0.636}{} - 2y)^2}{\qty{1.364}{} + y} = \qty{0.148}{}. $$
 The halving method gives $y = 0.086$. So the gas settles with $p(\ce{NO2}) = \qty{0.463}{bar}$ and $p(\ce{N2O4}) = \qty{1.451}{bar}$.
 :::
 
@@ -33,7 +33,7 @@ The same hot limestone twice. In the closed oven the gas gets to the pressure $K
 :::
 
 With two ions the same rule looks almost like a trick. In water a few molecules are split:
-$$ \ce{H2O(l) <=> H+(aq) + OH-(aq)}, \qquad K = 1.0\times10^{-14}. $$ {#eq:far-water-ions}
+$$ \ce{H2O(l) <=> H+(aq) + OH-(aq)}, \qquad K = \qty{1.0e-14}{}. $$ {#eq:far-water-ions}
 Water itself is not in the quotient, so the product of the two concentrations is fixed at $10^{-14}$. In pure water both are $10^{-7}$ mol/L. Now something else brings in $\ce{H+}$ until there is $10^{-3}$ mol/L of it. Then $\ce{OH-}$ must go down to $10^{-11}$ mol/L. When one partner goes up ten thousand times, the other goes down ten thousand times. @fig:far-water-ions shows it, and Chapter 8 lives on this line.
 
 ::: figure fig:far-water-ions {fig=p2-05-water-ions width=0.8}
@@ -61,9 +61,9 @@ This is the equation of [van 't Hoff]{.idx}, who built the theory of moving equi
 The splitting
 $$ \ce{N2O4(g) <=> 2NO2(g)} $$
 takes in
-$$ \Delta H^\circ = (2 \times 33.18 - 9.16)\ \unit{kJ/mol} = \qty{57.20}{kJ/mol}. $$
+$$ \Delta H^\circ = (2 \times \qty{33.18}{} - \qty{9.16}{})\ \unit{kJ/mol} = \qty{57.20}{kJ/mol}. $$
 From 25 °C to 50 °C the difference of $1/T$ is $-2.595\times10^{-4}$ per kelvin, so
-$$ \ln\frac{K_2}{0.148} = \frac{57200}{8.314} \times 2.595\times10^{-4} = 1.785, \qquad K_2 = 0.88. $$
+$$ \ln\frac{K_2}{\qty{0.148}{}} = \frac{\qty{57200}{}}{\qty{8.314}{}} \times \qty{2.595e-4}{} = \qty{1.785}{}, \qquad K_2 = \qty{0.88}{}. $$
 :::
 
 That is six times as large, for 25 degrees. And it can be tested. The brothers Natanson measured the density of the gas at 49.7 °C, and their five points gave 0.88 in @fig:far-alpha-against-pressure. The table on which we stand was made from heats and entropies at 25 °C. The two agree, and @fig:far-van-t-hoff-line shows it for more points.

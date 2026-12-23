@@ -1,0 +1,5 @@
+"all is split": "tách hết"
+"shortcut": "lối tắt"
+"part split": "phần bị tách"
+"exact": "đúng"
+"The split part against the pressure from 0.01 to 10 bar on a log scale. From 1 bar to 10 bar the exact curve and the shortcut lie on each other. At 0.1 bar the shortcut gives 0.61 and the exact curve 0.52. At 0.037 bar the shortcut reaches 1, where all is split, and goes on above it. The exact curve stays below 1.": "Phần bị tách theo áp suất từ 0,01 đến 10 bar trên thang logarit. Từ 1 bar đến 10 bar, đường cong đầy đủ và lối tắt nằm chồng lên nhau. Ở 0,1 bar, lối tắt cho 0,61 và đường cong đầy đủ cho 0,52. Ở 0,037 bar, lối tắt đạt đến 1, nơi mọi cặp đều tách, rồi đi lên quá mức đó. Đường cong đầy đủ ở lại dưới 1."
