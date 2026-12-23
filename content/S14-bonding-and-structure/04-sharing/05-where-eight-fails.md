@@ -46,7 +46,7 @@ Now read the drawing. A double bond is shorter than a single bond. So one of the
 Ozone. The drawing foretells a short bond and a long bond. Measured are two bonds of the same length.
 :::
 
-The length lies between those of a single bond, 145 pm in $\ce{H2O2}$, and of a double bond, 121 pm in $\ce{O2}$ [@herberth2021]. It looks as if each side had one and a half pairs. One drawing with whole lines cannot show this. Chapter 7 shows what chemists do then.
+The length lies between those of a single bond, 145 pm in $\ce{H2O2}$ [@herberth2021], and of a double bond, 121 pm in $\ce{O2}$. It looks as if each side had one and a half pairs. One drawing with whole lines cannot show this. Chapter 7 shows what chemists do then.
 
 ## And one that gives no warning {#sec:shr-no-warning}
 
