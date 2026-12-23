@@ -65,7 +65,7 @@ No. The heat is $-\Delta H$ and the most work is $-\Delta G$, and between them s
 A change that gains entropy. The best cell gives 137.2 kJ of work for one mole of carbon. Of these, 110.5 kJ come from the carbon and 26.6 kJ come as heat from the room.
 :::
 
-Does this break the sentence of Kelvin? It would, if the heat of one bath became work *as the only result*. But here carbon has become carbon monoxide. The cell does not come back to its start, and nobody can do the trick a second time with the same carbon.
+Does this break the sentence of Kelvin? It would, if the heat of one bath became work *as the only result*. But here carbon has become carbon monoxide, a poisonous gas. The cell does not come back to its start, and nobody can do the trick a second time with the same carbon.
 
 ## Haste costs {#sec:gib-haste}
 
