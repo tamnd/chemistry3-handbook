@@ -84,7 +84,7 @@ Cái bát, vẽ cắt dọc. Nhát cắt nằm thấp hơn miệng bát, để b
 3. **Hãy so mỗi bậc với 0,6 mm này.** Theo bảng năng lượng, bốn bậc xuống là 2,0 mm từ Be sang B, 1,8 mm từ N sang O, 3,3 mm từ Mg sang Al, và 0,3 mm từ P sang S. @fig:pul-steps-against-error vẽ chúng cùng với sai số.
 
 ::: figure fig:pul-steps-against-error {fig=p1-08-steps-against-error width=0.85}
-Bốn bậc xuống. Chấm tròn: từ bảng năng lượng, với một thanh 0,6 mm về phía trên và phía dưới. Dấu chéo: số đo của miền đất **mô phỏng**. Thanh nào cắt qua số không nghĩa là miền đất của bạn không cho biết được có bậc hay không.
+Bốn bậc xuống. Chấm tròn: từ bảng năng lượng, với một thanh 0,6 mm về phía trên và phía dưới. Dấu chéo: số đo của miền đất **mô phỏng**. Nếu thanh cắt qua vạch số 0 thì miền đất của bạn không cho biết được có bậc hay không.
 :::
 
 Ba bậc đầu lớn hơn sai số ít nhất ba lần, và bạn tin được chúng. Trong bộ số mô phỏng của chúng tôi, chúng là 2; 2,5 và 3,5 mm. Bậc cuối nhỏ hơn sai số. Trong bộ số của chúng tôi, phosphorus và lưu huỳnh cao bằng nhau. Giả sử nhiều người cùng dựng miền đất này và cắt khéo như chương trình của chúng tôi. Trong khoảng một nửa số miền đất, lưu huỳnh sẽ có số đo cao bằng phosphorus, hoặc cao hơn.

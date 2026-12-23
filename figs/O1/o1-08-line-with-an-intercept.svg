@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-08-line-with-an-intercept from figs/O1/o1-08-line-with-an-intercept.py, function line_with_an_intercept; fig:sub-line -->
-<metadata id="m3-figure">{"name": "o1-08-line-with-an-intercept", "source": "figs/O1/o1-08-line-with-an-intercept.py", "function": "line_with_an_intercept", "labels": ["fig:sub-line"], "sha256": "7ab897ff8f3c0b11f511ab7504b48380bf46be73ea13289ad1eba708092bf9c3", "kind": "graph", "alt": "The constant against the amount of base from 0 to 0.2 mol/L. A straight line starts at 0.237 on the upright axis, not at zero, and rises to 1.19. A level band below 0.237 is the part without the base, and the wedge above it is the part with the base. At 0.05 mol/L both parts are equal."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-line-with-an-intercept", "source": "figs/O1/o1-08-line-with-an-intercept.py", "function": "line_with_an_intercept", "labels": ["fig:sub-line"], "sha256": "cac2e1dce0d151820c1a4ae62268e196adb8e02b15411edc7c374a93a6b5d2a7", "kind": "graph", "alt": "The constant against the amount of base from 0 to 0.2 mol/L. A straight line starts at 0.237 on the upright axis, not at zero, and rises to 1.19. A level band below 0.237 is the part without the base, and the wedge above it is the part with the base. At 0.05 mol/L both parts are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

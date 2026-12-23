@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure e1-04-what-glass-does from figs/E1/e1-04-what-glass-does.py, function pane; fig:sun-glass -->
-<metadata id="m3-figure">{"name": "e1-04-what-glass-does", "source": "figs/E1/e1-04-what-glass-does.py", "function": "pane", "labels": ["fig:sun-glass"], "sha256": "874c03d713bb791dde68c72ea073dc6f1a660f3dcbaf35e3fea757846ca0c5e0", "kind": "drawing", "alt": "A pane of glass, cut. Light from the left meets it. UVB stops in the glass. Most of the UVA and all of the colours go through into the room."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-what-glass-does", "source": "figs/E1/e1-04-what-glass-does.py", "function": "pane", "labels": ["fig:sun-glass"], "sha256": "974b1127bc0b83b82c5ebc0ba30fea9ec39dfd94e9bf6faa42950722a08bc82c", "kind": "drawing", "alt": "A pane of glass, cut. Light from the left meets it. UVB stops in the glass. Most of the UVA and all of the colours go through into the room."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

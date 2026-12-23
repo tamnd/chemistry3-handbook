@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure o1-06-three-separate-things from figs/O1/o1-06-three-separate-things.py, function things; fig:mir-three-things -->
-<metadata id="m3-figure">{"name": "o1-06-three-separate-things", "source": "figs/O1/o1-06-three-separate-things.py", "function": "things", "labels": ["fig:mir-three-things"], "sha256": "2e185d9e5b427874d6c6ab13e98f921dbebdca51fbaa83e689b516353f547f3e", "kind": "structure", "alt": "Four columns. (R)-limonene turns light with the clock, (S)-limonene against it. (S)-ibuprofen turns light with the clock, (R)-ibuprofen against it. The rows are: the hand as a drawing with a wedge, the letter from a rule, and the sign from a measurement."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-three-separate-things", "source": "figs/O1/o1-06-three-separate-things.py", "function": "things", "labels": ["fig:mir-three-things"], "sha256": "42ef78c4b11d77c25cf501f8138eb53b20ecf154ede334cd1806f85c7e83f41a", "kind": "structure", "alt": "Four columns. (R)-limonene turns light with the clock, (S)-limonene against it. (S)-ibuprofen turns light with the clock, (R)-ibuprofen against it. The rows are: the hand as a drawing with a wedge, the letter from a rule, and the sign from a measurement."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

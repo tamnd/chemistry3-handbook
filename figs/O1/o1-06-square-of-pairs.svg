@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.59pt" height="176.47pt" viewBox="0 0 327.59 176.47">
 <!-- figure o1-06-square-of-pairs from figs/O1/o1-06-square-of-pairs.py, function square; fig:mir-square-pairs -->
-<metadata id="m3-figure">{"name": "o1-06-square-of-pairs", "source": "figs/O1/o1-06-square-of-pairs.py", "function": "square", "labels": ["fig:mir-square-pairs"], "sha256": "d00ce004a77c051248f1dc149def4ec382c59a201c765467450379b11e53eaab", "kind": "drawing", "alt": "A square with (2R,3R) and (2R,3S) above, (2S,3R) and (2S,3S) below. Two thick arrows along the diagonals say enantiomers. Four thin arrows along the sides say diastereomers."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-square-of-pairs", "source": "figs/O1/o1-06-square-of-pairs.py", "function": "square", "labels": ["fig:mir-square-pairs"], "sha256": "60bb4f0507f1a1bb2dca412c48bb68d5b38f965a6eced04534a87d0a8b85432d", "kind": "drawing", "alt": "A square with (2R,3R) and (2R,3S) above, (2S,3R) and (2S,3S) below. Two thick arrows along the diagonals say enantiomers. Four thin arrows along the sides say diastereomers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
