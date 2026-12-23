@@ -59,7 +59,7 @@ A copper pan has stood on the stove for years. It has a black coat on the outsid
 ::: exercise exr:fcm-read-table (Read the page) {level=2 kind=context}
 Read once more the words of Agricola on the sorting table in @sec:fcm-who-else, and look at @fig:fcm-sorting.
 
-1. Which facts about the *work* are in the text, and which are only in the picture?
+1. Which facts about the *work* are in the text, and which are only in the picture? In one point the two do not agree. Which one?
 2. The text says "not only by men, but also by boys and women". What does the word "also" tell you about what the writer expected of his readers?
 3. The book is by a learned man who lived near the mines. Name two things that a boy at the table would have written and Agricola did not.
 4. A museum wants to put a sign beside the picture: "In the sixteenth century women worked in mining." Is this a fact that stands on the page? Can you make it more exact?
@@ -79,7 +79,7 @@ Two villages make copper. Village A has an ore with 5 percent of malachite and a
 
 1. Compute the grade and the recovery in village A after two, three and four washings.
 2. After how many washings is the ore of A richer than the ore of B?
-3. How much copper can each village make at most, if nothing is lost in the fire?
+3. How much copper can each village make, if nothing is lost in the fire: A without any washing, A after four washings, and B?
 4. How much stone has to go into the fire for each kilogram of copper: in B, and in A after four washings?
 5. A stream is led to village B. Does it give the village more copper? What does it give, and what is that worth where no trees grow?
 :::

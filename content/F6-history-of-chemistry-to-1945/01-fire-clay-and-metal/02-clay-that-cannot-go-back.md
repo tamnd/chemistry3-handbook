@@ -27,7 +27,7 @@ $$\ce{Al2Si2O5(OH)4 -> Al2Si2O7 + 2 H2O}$$
 The card is broken now, and it takes hold of its neighbours. Water that is poured over it later finds no place to which it could return.
 
 ::: figure fig:fcm-water-leaves {fig=f6-01-water-leaves-clay width=1}
-Above, the sun: water leaves the space between the layers and can come back. Below, the fire: OH groups of the layer itself leave as water, and the layers join. Not to scale.
+Above, the sun: water leaves the space between the flat crystals and can come back. Below, the fire: OH groups of the crystal itself leave as water, and the layers join. Not to scale.
 :::
 
 ::: example ex:fcm-clay-loses (A cup gets lighter)
@@ -46,10 +46,10 @@ Compare the two arrows of @fig:fcm-two-fires with this. "Can it go back?" is one
 
 ## How hot was the fire? {#sec:fcm-how-hot}
 
-Nobody stood beside the old fire with a thermometer. Yet a broken piece of the pot, a sherd, is a kind of thermometer itself. It shows the hottest moment of its life. Each change in the clay happens in its own range of heat, and none of the changes runs back when the fire goes out (@fig:fcm-heat-from-sherd).
+Nobody stood beside the old fire with a thermometer. Yet a broken piece of the pot, a sherd, is a kind of thermometer itself. It shows the hottest moment of its life. Each change in the clay happens in its own range of temperature, and none of the changes runs back when the fire goes out (@fig:fcm-heat-from-sherd).
 
 ::: figure fig:fcm-heat-from-sherd {fig=f6-01-heat-from-a-sherd width=1}
-Four signs in a sherd and the heat at which each of them comes. A bar, and not a line, because the change takes time and depends on the clay. The numbers are from two papers [@dercole2024; @yan2021moulds].
+Four signs in a sherd and the temperature at which each of them comes. A bar, and not a line, because the change takes time and depends on the clay. The numbers are from two papers [@dercole2024; @yan2021moulds].
 :::
 
 This works from two sides. A sign that is there says: *at least so hot*. A sign that is missing says: *not so hot as that*.
@@ -63,7 +63,7 @@ At Esh-Shaheinab, near the Nile in Sudan, people of the fifth millennium BCE lef
 
 *Together.* Between 350 and 850 °C. That is a wide range, and it is an honest one.
 
-*Check.* A fire of open wood on the ground reaches such a heat. No kiln is needed. And if somebody wants a single number, ask from which sign it comes.
+*Check.* A fire of open wood on the ground reaches such a temperature. No kiln is needed. And if somebody wants a single number, ask from which sign it comes.
 :::
 
 A range can also move. The moulds in which the bronze casters of early China formed their vessels are made of clay. The first measurements said that they had been fired at 900 to 1050 °C, and people admired the great furnaces that this needs. Then a method came that is better for clay that was little heated. Many moulds from the sixteenth to the fourteenth century BCE, from Zhengzhou, had seen only 200 to 300 °C [@yan2021moulds]. Were the casters less able than people had thought? It is the other way round. A mould that has many pores, much fine sand and little fire behind it does not crack so easily when hot metal comes in, and the authors think that this helped to make the finest bronzes of the time possible. The older number was wrong, and the admiration had been for the wrong thing.

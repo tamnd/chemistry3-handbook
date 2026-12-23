@@ -5,12 +5,12 @@ title: Summary
 Nobody washed the pot, and this is how we know. In this chapter you have read crusts, sherds, slag, a blue powder and broken vessels. The people who left them had no word for an atom. They had rules that worked, and they had an answer to the question "can it go back?".
 
 - *Residue analysis* finds in the wall of a pot what was in it. It says *what*. It does not say who, for whom, or whether it was a feast.
-- *Fired clay* cannot go back, because water has left the crystals themselves. A sherd gives the heat of its fire as a range, from the signs that are there and the signs that are missing.
+- *Fired clay* cannot go back, because water has left the crystals themselves. A sherd gives the temperature of its fire as a range, from the signs that are there and the signs that are missing.
 - *Smelting* takes the oxygen away from the metal. It needs heat, and it needs a lack of air.
 - *Grade and recovery.* Sorting makes the ore richer and loses some of it. Never tell one number without the other.
 - *Slag* is the better witness, because nobody wanted it. It says where, what and how much.
 - *Egyptian blue* was made by a plan. The text about it lacks the calcium, and the crystal has it.
-- *Zinc* is a gas at the heat at which it is set free. A vessel that catches it shows what its maker had understood.
+- *Zinc* is a gas at the temperature at which it is set free. A vessel that catches it shows what its maker had understood.
 - *"The first"* means "the oldest that we have found".
 
 ::: figure fig:fcm-summary {fig=f6-01-summary-fire width=1}

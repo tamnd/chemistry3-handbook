@@ -4,47 +4,51 @@ from _f6_01 import FULL, GREEN, GREY, SOURCE, figure, page, say, tint
 
 from chb.figlib import particles
 
-BIG, SMALL = 0.235, 0.12
+# the sizes for a vessel 3 cm wide: a soybean of 7 mm and a mung bean of 4.5 mm; about 11 cubic centimetres stand 16 mm high in it
+BIG, SMALL, WIDTH = 0.39, 0.25, 3.35
 SAND = "#A8895B"
 
 
 def cup(c, x, y, w, h):
-    c.path([(x - w / 2 - 0.12, y + h), (x - w / 2, y), (x + w / 2, y), (x + w / 2 + 0.12, y + h)], color=GREY, width=1.8)
+    c.path([(x - w / 2, y + h), (x - w / 2, y), (x + w / 2, y), (x + w / 2, y + h)], color=GREY, width=1.8)
+    c.polygon([(x - w / 2 - 0.3, y - 0.14), (x + w / 2 + 0.3, y - 0.14), (x + w / 2 + 0.3, y - 0.02), (x - w / 2 - 0.3, y - 0.02)], color=GREY, fill="light", width=0.8)
 
 
-def bean(c, x, y, r):
-    colour = GREEN if r > 0.2 else SAND
+def bean(c, x, y, r, colour):
     c.circle((x, y), r, n=28, color=colour, fill=tint(colour, 0.45), width=0.8)
 
 
-@figure("f6-01-lab-shake-the-cup", size=(FULL, 2.2), aspect="auto", kind="drawing",
-        alt="Left a cup with large and small beans mixed. Middle a close look: a small bean falls into a gap between two large ones. Right the same cup after the shaking, with the small beans below and the "
-            "large ones on top.")
+@figure("f6-01-lab-shake-the-cup", size=(FULL, 2.0), aspect="auto", kind="drawing",
+        alt="Left a narrow vessel with large green and small brown beans mixed, about three beans high. Middle a close look: a small brown bean falls into a gap between two large ones. Right the same "
+            "vessel after the shaking, with the small beans below and the large ones on top.")
 def shake(c):
-    page(c, FULL, 2.2)
-    n, m, wide = 12, 46, 3.0
-    mixed = [BIG if k % 5 == 2 else SMALL for k in range(n + m)]
-    for x, radii, words in ((2.0, mixed, "before"), (11.4, None, "after the shaking")):
-        cup(c, x, 1.0, wide, 3.6)
-        a, b = x - wide / 2 + 0.03, x + wide / 2 - 0.03
+    page(c, FULL, 2.0)
+    n, m = 5, 13
+    mixed = [BIG if k % 4 == 1 else SMALL for k in range(n + m)]
+    assert mixed.count(BIG) == n
+    for x, radii, words in ((2.05, mixed, "before"), (11.4, None, "after the shaking")):
+        cup(c, x, 0.95, WIDTH, 3.4)
+        a, b = x - WIDTH / 2 + 0.03, x + WIDTH / 2 - 0.03
         if radii:
-            for (u, v), r in zip(particles.pour(radii, a, b, 1.03, seed=5)[0], radii, strict=True):
-                bean(c, u, v, r)
+            for (u, v), r in zip(particles.pour(radii, a, b, 0.98, seed=5)[0], radii, strict=True):
+                bean(c, u, v, r, GREEN if r == BIG else SAND)
         else:
-            low = [SMALL] * m
-            places, _ = particles.pour(low, a, b, 1.03, seed=5)
-            top = max(v for _, v in places) + SMALL * 0.6
-            for (u, v), r in zip(places, low, strict=True):
-                bean(c, u, v, r)
-            for (u, v), r in zip(particles.pour([BIG] * n, a, b, top, seed=5)[0], [BIG] * n, strict=True):
-                bean(c, u, v, r)
-        say(c, x, 0.4, words)
+            low, top = particles.pour([SMALL] * m, a, b, 0.98, seed=5)      # pour() has no order, so each size has its own layer
+            step = (b - a - 2 * BIG) / 3
+            row = [(a + BIG + k * step, top + BIG) for k in range(4)]
+            high = [*row, (row[1][0] + step / 2, top + BIG + (4 * BIG ** 2 - step ** 2 / 4) ** 0.5)]
+            assert len(high) == n and step >= 2 * BIG
+            assert max(v for _, v in low) < min(v for _, v in high)
+            for places, r, colour in ((low, SMALL, SAND), (high, BIG, GREEN)):
+                for u, v in places:
+                    bean(c, u, v, r, colour)
+        say(c, x, 0.35, words)
     x, y = 6.7, 2.7
     c.circle((x, y), 1.65, color=SOURCE, fill="white", width=1.4)
     for u, v in ((-0.78, -0.1), (0.72, -0.05), (0.0, -0.95), (-0.35, 0.95)):
-        bean(c, x + u, y + v, 0.52)
-    bean(c, x + 0.42, y + 0.98, 0.24)
+        bean(c, x + u, y + v, 0.52, GREEN)
+    bean(c, x + 0.42, y + 0.98, 0.24, SAND)
     c.arrow((x + 0.32, y + 0.68), (x + 0.03, y - 0.02), color=SOURCE, width=1.8)
-    say(c, x, 0.4, "a small one falls into the gap", color=SOURCE)
-    c.arrow((4.0, 2.7), (4.8, 2.7), color=GREY, width=1.4)
-    c.arrow((8.6, 2.7), (9.4, 2.7), color=GREY, width=1.4)
+    say(c, x, 0.35, "a small one falls into the gap", color=SOURCE)
+    c.arrow((4.2, 2.7), (4.9, 2.7), color=GREY, width=1.4)
+    c.arrow((8.5, 2.7), (9.2, 2.7), color=GREY, width=1.4)

@@ -54,7 +54,7 @@ All three move back into the past. A new find can only add something older, for 
 
 ::: solution exr:fcm-wood-of-ding
 1. $0.833 \times 10 = 8$ tons, and $0.833 \times 80 = 67$ tons. So some ten to some seventy tons.
-2. $8300/325 = 26$ and $67\,000/325 = 205$ trees.
+2. $8300/325 = 26$ and $67\,000/325 = 206$ trees.
 3. Larger: the bronze was melted again for the casting; the moulds had to be made and dried; the tin has its own furnace; some metal was lost. Smaller: old bronze may have been melted again, and this needs far less wood than new metal; or the furnaces of the Shang were better.
 4. The wood is known only to a factor of eight. An answer with five digits would hide this. "Some tens of tons" is the honest answer.
 :::
@@ -67,7 +67,7 @@ All three move back into the past. A new find can only add something older, for 
 :::
 
 ::: solution exr:fcm-read-table
-1. In the text: a long table, sitting for almost the whole day, sorting, trays, tubs, the way to the furnace. Only in the picture: how many people there are, what they wear, how close they sit, what the room looks like.
+1. In the text: a long table, sitting for almost the whole day, sorting, trays, tubs, the way to the furnace. Only in the picture: how many people there are, what they wear, how close they are, what the room looks like. The text says that they sit, and in the picture the two in front stand. We also cannot say for certain that one of them is a boy. The person who cut the picture need not have been at the table.
 2. He expects that the reader thinks of men. The word "also" adds what the reader would not have thought of by himself.
 3. For example: what the back and the hands feel like in the evening; what one is paid, and whether the women get the same; who watches the table; what the children do when they are not at the table. Agricola tells of the work and not of the workers.
 4. It stands on the page for the places that Agricola knew, in the middle of Europe. More exact: "Agricola wrote in 1556 that women and boys sorted ore beside the mines that he knew." How many there were, and whether this was usual elsewhere, needs other sources.
@@ -83,9 +83,9 @@ All three move back into the past. A new find can only add something older, for 
 ::: solution exr:fcm-richer-or-wash
 1. From 50 kg of malachite and 950 kg of stone: after two washings 49.0 and 175.7, grade 0.22, recovery 0.98. After three 48.5 and 75.5, grade 0.39, recovery 0.97. After four 48.0 and 32.5, grade 0.60, recovery 0.96.
 2. After three.
-3. A, after four washings: $48.0 \times 0.575 = 27.6$ kg. B: $250 \times 0.575 = 144$ kg.
+3. A, without any washing: $50 \times 0.575 = 28.8$ kg. A, after four washings: $48.0 \times 0.575 = 27.6$ kg. B: $250 \times 0.575 = 144$ kg.
 4. B: $1000/144 = 7.0$ kg of ore for a kilogram of copper. A: $80.5/27.6 = 2.9$ kg.
-5. No, washing never gives more metal. After two washings B has 245 kg of malachite with 139 kg of stone, and 384 kg in place of 1000 go into the fire. So the village loses 2 percent of the copper and saves more than half of the stone that it has to heat. Where no trees grow, this may be worth more than the ore.
+5. No, washing never gives more metal. After two washings B has 245 kg of malachite with 139 kg of stone, and 384 kg in place of 1000 go into the fire. So the village loses 2 percent of the copper and saves more than four fifths of the grey stone that it has to heat. Where no trees grow, this may be worth more than the ore.
 :::
 
 ::: solution exr:fcm-beer-before-bread

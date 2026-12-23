@@ -6,10 +6,10 @@ title: Zinc That Flies Away
 
 Brass is copper with zinc in it. The Romans had brass, and they made much of it. But they did not have zinc. They knew that a certain earth, heated together with copper, turned the copper yellow. They did not know that there was a metal in this earth. How can one use a metal for hundreds of years and never see it?
 
-@fig:fcm-boils has the answer. To take the oxygen from zinc in such a furnace one needs about 1000 °C [@kharakwalzinc]. At this heat copper is still solid, and lead is a liquid. Zinc boils at 907 °C [@pubchemelements2026]. So at the moment when zinc is set free, it is a gas. It goes up the chimney, meets the air, and burns to a white smoke. The smith opens the furnace, and there is nothing in it.
+@fig:fcm-boils has the answer. To take the oxygen from zinc in such a furnace one needs about 1000 °C [@kharakwalzinc]. At this temperature copper is still solid, and lead is a liquid. Zinc boils at 907 °C [@pubchemelements2026]. So at the moment when zinc is set free, it is a gas. It goes up the chimney, meets the air, and burns to a white smoke. The smith opens the furnace, and there is nothing in it.
 
 ::: figure fig:fcm-boils {fig=f6-01-metal-that-boils width=1}
-Where three metals melt and boil. The line at 1000 °C is the heat at which zinc is set free. At this line copper is solid, lead is liquid, and zinc is a gas.
+Where three metals melt and boil. The line at 1000 °C is the temperature at which zinc is set free. At this line copper is solid, lead is liquid, and zinc is a gas.
 :::
 
 If copper is there, it catches some of the vapour, and brass forms. That is what the Romans did. If one wants the *metal*, one has to catch the vapour itself. One has to lead it, without air, to a place that is cooler, and there it becomes a liquid and then a solid. You know this step from another craft: it is *condensation*.
@@ -26,13 +26,13 @@ Read the vessel as you would read a sentence. What had its maker understood?
 
 *It is closed.* Only one way leads out, through the neck. So the maker knew that something wanted to leave, and that it must not leave everywhere.
 
-*The neck is long and narrow.* The vapour cannot rush out, and the air cannot come in. Zinc that meets air at this heat is lost.
+*The neck is long and narrow.* The vapour cannot rush out, and the air cannot come in. Zinc that meets air at this temperature is lost.
 
 *The neck points down.* The vapour has to go down against its habit, out of the fire and into a cooler room. There it turns into a liquid, and the liquid runs away from the heat.
 
 *There are two rooms.* One is hot and one is cool, with a wall between them, and the vessel goes through the wall.
 
-Nobody wrote at Zawar "zinc is a metal that boils below the heat at which it is set free". But nobody who had not understood just this could have built such a thing. It is an experiment in clay. It is *distillation*, with the way out at the bottom.
+Nobody wrote at Zawar "zinc is a metal that boils below the temperature at which it is set free". But nobody who had not understood it could have built such a thing. It is an experiment in clay. It is *distillation*, with the way out at the bottom.
 
 When was this? One has to be careful here, because Zawar has several dates, and they belong to different things. Wood from the old mines has been dated to about 430 and 380 BCE, with a doubt of 50 to 100 years [@kharakwalzinc]. So people *dug* there at that time, but a mine is not a furnace. The making of zinc in these vessels is dated to about the twelfth century CE [@kharakwalzinc], and the large works belong to the fourteenth century and later [@stein2012]. A note in the same paper gives the second century BCE for some groups of vessels. The two do not agree, and we leave both on the page. But one more thing can go wrong. One could write "zinc at Zawar for 2,400 years" and name a good source for the number. The number would belong to a mine.
 

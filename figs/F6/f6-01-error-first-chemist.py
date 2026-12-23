@@ -27,7 +27,7 @@ def error(c):
     say(c, 1.7, 5.95, r"\textbf{1556}")
     say(c, 1.78, 3.3, ["one place, one book:", "here chemistry begins"], color=SLIP)
     card(c, 3.75, 0.1, 13.4, 8.65, SOURCE, 0.985)
-    say(c, 8.6, 8.2, "the places of this chapter", color=SOURCE)
+    say(c, 8.6, 8.2, "nine places of this chapter", color=SOURCE)
     at, h = land(c, 3.95, 2.5, 9.25, window=(-15, 122, -14, 57), stretch=1.1)
     for k, name, date, place in PLACES:
         number(c, *at(*place), k)

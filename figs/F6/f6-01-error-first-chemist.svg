@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.86pt" height="244.87pt" viewBox="0 0 375.86 244.87">
 <!-- figure f6-01-error-first-chemist from figs/F6/f6-01-error-first-chemist.py, function error; fig:fcm-error -->
-<metadata id="m3-figure">{"name": "f6-01-error-first-chemist", "source": "figs/F6/f6-01-error-first-chemist.py", "function": "error", "labels": ["fig:fcm-error"], "sha256": "1b7dc906507412368b015d92d8b7f600970001e26eaee2af94d682c4c7ca60ab", "kind": "map", "alt": "Left the wrong idea: a book with the year 1556 and the words here chemistry begins. Right a map with nine numbered places. Belovode about 5000 BCE, Egypt about 3250 BCE, Mijiaya about 3000 BCE, Assur about 1230 BCE, Timna about 1000 BCE, Kodumanal about 300 BCE, Zawar from about 1100, Basel with the book 1556, the Niari Basin about 1450 to 1650."}</metadata>
+<metadata id="m3-figure">{"name": "f6-01-error-first-chemist", "source": "figs/F6/f6-01-error-first-chemist.py", "function": "error", "labels": ["fig:fcm-error"], "sha256": "cbec7013147be860304516bdd1af13d25d0ec9670d071d58e8d33de25c3e0170", "kind": "map", "alt": "Left the wrong idea: a book with the year 1556 and the words here chemistry begins. Right a map with nine numbered places. Belovode about 5000 BCE, Egypt about 3250 BCE, Mijiaya about 3000 BCE, Assur about 1230 BCE, Timna about 1000 BCE, Kodumanal about 300 BCE, Zawar from about 1100, Basel with the book 1556, the Niari Basin about 1450 to 1650."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -284,36 +284,37 @@
 <use xlink:href="#glyph-0-17" x="88.544" y="165.613"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="193.541" y="20.13"/>
-<use xlink:href="#glyph-0-1" x="196.373" y="20.13"/>
-<use xlink:href="#glyph-0-2" x="201.194" y="20.13"/>
+<use xlink:href="#glyph-0-7" x="191.296" y="20.13"/>
+<use xlink:href="#glyph-0-3" x="196.154" y="20.13"/>
+<use xlink:href="#glyph-0-7" x="198.582" y="20.13"/>
+<use xlink:href="#glyph-0-2" x="203.439" y="20.13"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-8" x="207.441" y="20.13"/>
-<use xlink:href="#glyph-0-9" x="212.092" y="20.13"/>
-<use xlink:href="#glyph-0-5" x="214.458" y="20.13"/>
-<use xlink:href="#glyph-0-10" x="218.553" y="20.13"/>
-<use xlink:href="#glyph-0-2" x="222.389" y="20.13"/>
-<use xlink:href="#glyph-0-17" x="226.395" y="20.13"/>
+<use xlink:href="#glyph-0-8" x="209.686" y="20.13"/>
+<use xlink:href="#glyph-0-9" x="214.337" y="20.13"/>
+<use xlink:href="#glyph-0-5" x="216.703" y="20.13"/>
+<use xlink:href="#glyph-0-10" x="220.798" y="20.13"/>
+<use xlink:href="#glyph-0-2" x="224.634" y="20.13"/>
+<use xlink:href="#glyph-0-17" x="228.639" y="20.13"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-6" x="232.13" y="20.13"/>
-<use xlink:href="#glyph-0-20" x="236.647" y="20.13"/>
+<use xlink:href="#glyph-0-6" x="234.375" y="20.13"/>
+<use xlink:href="#glyph-0-20" x="238.891" y="20.13"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-0" x="241.665" y="20.13"/>
-<use xlink:href="#glyph-0-1" x="244.497" y="20.13"/>
-<use xlink:href="#glyph-0-3" x="249.318" y="20.13"/>
-<use xlink:href="#glyph-0-17" x="251.747" y="20.13"/>
+<use xlink:href="#glyph-0-0" x="243.91" y="20.13"/>
+<use xlink:href="#glyph-0-1" x="246.742" y="20.13"/>
+<use xlink:href="#glyph-0-3" x="251.563" y="20.13"/>
+<use xlink:href="#glyph-0-17" x="253.992" y="20.13"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-10" x="257.482" y="20.13"/>
-<use xlink:href="#glyph-0-1" x="261.318" y="20.13"/>
-<use xlink:href="#glyph-0-5" x="266.139" y="20.13"/>
-<use xlink:href="#glyph-0-8" x="270.235" y="20.13"/>
-<use xlink:href="#glyph-0-0" x="274.886" y="20.13"/>
-<use xlink:href="#glyph-0-2" x="277.718" y="20.13"/>
-<use xlink:href="#glyph-0-15" x="281.724" y="20.13"/>
+<use xlink:href="#glyph-0-10" x="259.727" y="20.13"/>
+<use xlink:href="#glyph-0-1" x="263.563" y="20.13"/>
+<use xlink:href="#glyph-0-5" x="268.384" y="20.13"/>
+<use xlink:href="#glyph-0-8" x="272.48" y="20.13"/>
+<use xlink:href="#glyph-0-0" x="277.131" y="20.13"/>
+<use xlink:href="#glyph-0-2" x="279.963" y="20.13"/>
+<use xlink:href="#glyph-0-15" x="283.968" y="20.13"/>
 </g>
 <g fill="#ffffff">
 <use xlink:href="#glyph-1-0" x="176.65" y="57.613"/>

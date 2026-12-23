@@ -50,7 +50,7 @@ The book of Agricola in English is free on the web, with all its pictures [@agri
 
 ## Answers to the last question of the two labs
 
-*Shake the ore* (@sec:fcm-shake-change). We expect that the recovery stays about the same, because each large bean finds its way up in the same way. The grade falls a lot, because there are only 5 large ones for the same layer of beans. The miner is hurt by the grade: the same work and more fire for each gram of metal. Nobody has tried this yet.
+*Shake the ore* (@sec:fcm-shake-change). We expect that the recovery stays about the same, because each large bean finds its way up in the same way. The grade falls to about a quarter, because there are only 5 large ones for the same layer of beans. The miner is hurt by the grade: the same work and more fire for each gram of metal. Nobody has tried this yet.
 
 *Ten sentences* (@sec:fcm-ten-change). There is no right number. When we followed the ten of this chapter, three ended at a thing, two at an old text, three at another book, and the others at a company or at nothing.
 

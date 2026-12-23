@@ -27,7 +27,7 @@ This chapter is about people who changed matter on purpose, long before anybody 
 After this chapter you can:
 
 - say what a crust in a pot shows, and what it cannot show;
-- give the heat of an old fire as a range, from a piece of the pot that stood in it;
+- give the temperature of an old fire as a range, from a piece of the pot that stood in it;
 - compute the metal in an ore, and say what washing wins and what it loses;
 - say why slag is better evidence than a bronze knife;
 - name three places outside Europe where people had one of these crafts at an early date, each with a source;
@@ -52,4 +52,4 @@ You stand at the place of an old furnace. In front of you are two heaps. One has
 Look here first. Grains of starch, as a microscope can show them. The grains on the left are whole. Some of the grains on the right have a hole or a channel. Look at the one with the arrow. Who or what has eaten there?
 :::
 
-Keep the grain with the arrow in mind. Nobody made that hole for you to find it, and this is just what makes it worth so much.
+Keep the grain with the arrow in mind. Nobody made that hole for you to find it, and this makes it worth so much.

@@ -120,7 +120,7 @@ So take the black glass. A lump of it says that metal was *made* here and not on
 
 In the Timna Valley, in the south of what is now Israel, lie large heaps of slag from about 1000 BCE. One group of furnaces stood on a hill with a wall around it. The archaeologist Nelson Glueck called it a prison for forced labour, and the hill got the name "Slaves' Hill". Who would do such work in such a desert, if nobody forced them? Since 2013 people have dug there again. They looked at what was left of the food and the clothing, and it was good food and good clothing. The people at these furnaces had a high rank, because they knew how to turn stone into metal [@yagel2024]. The name of the hill had come from a guess. It had not come from the slag.
 
-The heaps also say what the metal cost. From the charcoal and the slag of Timna the authors of another paper reckon with about ten tons of wood for one ton of copper, and other people's estimates go up to eighty tons [@cavanagh2022].
+The heaps also say what the metal cost. For the wood the authors of another paper on Timna take about ten tons for one ton of copper. This number comes from trials that other people have made with furnaces of today, and not from the heap. Other estimates go up to eighty tons [@cavanagh2022].
 
 ::: example ex:fcm-charcoal (Where did the wood go?)
 How much carbon does a kilogram of copper need, if carbon only has to take the oxygen away? Compare it with the wood of Timna.
@@ -131,14 +131,14 @@ How much carbon does a kilogram of copper need, if carbon only has to take the o
 
 *Where is the rest?* It was burned to make the heat. The wall got hot, the stone got hot, the gases went out hot at the top. Some of the wood was lost before, when it was made into charcoal.
 
-*Check.* The equation gives the least amount and not the real one. When a number from an equation and a number from a heap differ by a factor of ten, no one has made a mistake. The heap tells you what the equation leaves out.
+*Check.* The equation gives the least amount and not the real one. When a number from an equation and a number from a furnace differ by a factor of ten, no one has made a mistake. The furnace tells you what the equation leaves out.
 :::
 
 Slag also answers a question that treasure cannot even ask. In the Niari Basin, in what is now the Republic of the Congo, people smelted copper from the fifteenth to the seventeenth century. They did it in decorated pots, the same kind that stood in the house. And they seem to have sorted with care, so that mostly malachite went in [@cordivari2022]. No king's grave would have told us of a furnace that was a kitchen pot.
 
 ## A little tin {#sec:fcm-little-tin}
 
-Copper is soft. With some tin in it, it is bronze: harder, and easier to cast, because it melts at a lower heat. How much tin is "some"? @fig:fcm-tin shows what the chemists found when they measured old things.
+Copper is soft. With some tin in it, it is bronze: harder, and easier to cast, because it melts at a lower temperature. How much tin is "some"? @fig:fcm-tin shows what the chemists found when they measured old things.
 
 ::: figure fig:fcm-tin {fig=f6-01-bronze-by-the-tin width=1}
 The share of tin in things of bronze. The disc from Nebra [@dieck2024], pins and daggers from places near Vesuvius [@defalco2025], three things from the Balkans [@gavranovic2022], and the bronze of bells [@wikipediabronze2026]. A bar is a range over several things, and a dot is one thing.

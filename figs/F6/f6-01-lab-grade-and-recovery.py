@@ -22,5 +22,5 @@ def curve(c):
         say(c, p[0] + (0.2 if k < 3 else 0.0), p[1] + (0.25 if k < 3 else -0.45), f"round {k}", pos="right" if k < 3 else "center", color=SOURCE)
     say(c, 5.9, 0.28, "recovery: large ones on the saucer, divided by 20")
     say(c, 0.75, 6.55, "grade: large ones, divided by all on the saucer", pos="right")
-    p = f(0.05, 0.2)
+    p = f(0.05, 0.1)
     say(c, p[0] + 0.1, p[1], "all numbers here are invented", pos="right", color=GREY)

@@ -15,11 +15,11 @@ def sheet(c, x, y, w=4.1, oh=True):
 
 
 @figure("f6-01-water-leaves-clay", size=(FULL, 3.4), aspect="auto", kind="particles",
-        alt="Upper row, the sun: three layers of clay with molecules of water between them; an arrow with two heads leads to the same layers close together. "
-            "Lower row, the fire: layers with OH groups; an arrow with one head leads to layers that are joined, without OH, and water leaves.")
+        alt="Upper row, the sun: three flat crystals of clay with molecules of water between them; an arrow with two heads leads to the same crystals close together. "
+            "Lower row, the fire: crystals with OH groups; an arrow with one head leads to crystals that are joined, without OH, and water leaves.")
 def leaves(c):
     page(c, FULL, 3.4)
-    say(c, 0.1, 8.3, "the sun: water between the layers", pos="right", color=GREY)
+    say(c, 0.1, 8.3, "the sun: water between the flat crystals", pos="right", color=GREY)
     for k in range(3):
         sheet(c, X0, 5.35 + 1.0 * k)
         sheet(c, X2, 5.75 + 0.55 * k)
@@ -29,7 +29,7 @@ def leaves(c):
     c.path([(4.75, 6.35), (8.05, 6.35)], color=SOURCE, width=1.6, arrow="<->")
     say(c, 6.4, 6.75, "water goes and comes", color=SOURCE)
     c.segment((0.1, 4.55), (13.3, 4.55), color="light", width=0.8)
-    say(c, 0.1, 4.15, "the fire: water from the layer itself", pos="right", color=GREY)
+    say(c, 0.1, 4.15, "the fire: water from the crystals themselves", pos="right", color=GREY)
     for k in range(3):
         sheet(c, X0, 1.15 + 0.75 * k)
         sheet(c, X2, 1.5 + 0.42 * k, oh=False)
