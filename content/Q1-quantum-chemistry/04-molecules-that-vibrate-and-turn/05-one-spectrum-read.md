@@ -5,7 +5,7 @@ title: One spectrum, read
 A beam of radio waves goes through a closed tube with carbon monoxide, and its frequency changes slowly. Most of the time nothing happens. At 115,271.2018 MHz the gas takes some of the wave in. The next line comes at 230,538.0000 MHz and the next at 345,795.9899 MHz (@fig:vib-equal-steps-of-co). The numbers are from a public catalog [@jplco2026]. Look at the steps before you go on. What do you notice?
 
 ::: figure fig:vib-equal-steps-of-co {fig=q1-04-equal-steps-of-co width=1}
-The first eight lines of $\ce{CO}$ in the radio and far infrared. Each line belongs to one step up the ladder of the turning molecule. The heights are the strengths of the lines at 300 K. Data: [@jplco2026].
+The first eight lines of $\ce{CO}$ in the radio and far infrared. Each line belongs to one step up the ladder of the turning molecule. The heights are the strengths of the lines at 300 K, computed. Data for the places: [@jplco2026].
 :::
 
 The steps are equal, nearly: 115,267 and 115,258 MHz. The lines stand like the posts of a fence.

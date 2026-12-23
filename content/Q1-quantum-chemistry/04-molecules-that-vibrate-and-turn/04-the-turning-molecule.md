@@ -103,7 +103,7 @@ Carbon monoxide at 25 °C. Left, the number of states of each level. Middle, the
 ::: example ex:vib-most-frequent-turn (The most frequent turn of CO)
 Treat $J$ as a number that can take any value and look for the top of the hill. In @exr:vib-hill you find that it lies at
 $$ J_\mathrm{max} = \sqrt{\frac{k_\mathrm{B}T}{2\,\hbar^2/(2I)}} - \frac12 = \sqrt{\frac{207.2}{2 \times 1.9225}} - \frac12 = \qty{6.84}{} . $$
-So $J = 7$ is the most frequent level. It has 8.2 % of the molecules, a little more than $J = 6$ with 8.1 % and $J = 8$ with 8.1 %. It is the first among many and not a majority.
+So $J = 7$ is the most frequent level. It has 8.3 % of the molecules, a little more than $J = 6$ with 8.1 % and $J = 8$ with 8.1 %. It is the first among many and not a majority.
 :::
 
 A cold gas has its hill at a small $J$, and a hot gas has a wide hill far out (@fig:vib-warm-the-molecules). So the pattern of the lines is a thermometer. Astronomers use it to read the temperature of gas clouds that nobody will ever visit.

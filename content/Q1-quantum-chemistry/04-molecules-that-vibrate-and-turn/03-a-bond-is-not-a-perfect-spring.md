@@ -40,7 +40,7 @@ A perfect spring takes in light one step at a time. A real bond can also take tw
 
 ::: example ex:vib-two-lines (The spring in $\ce{HCl}$, once more)
 $\ce{HCl}$ has its strong line at 2886 cm⁻¹ and a weak one at 5668 cm⁻¹, both from the measured constants [@huberherzberg2026]. Two equal steps would be 5772. The second step is shorter than the first by $2\,\tilde\omega_\mathrm{e}x_\mathrm{e}$:
-$$ \tilde\omega_\mathrm{e}x_\mathrm{e} = \frac{2 \times 2886 - 5668}{2} = \qty{52}{} \text{ cm⁻¹}. $$
+$$ \tilde\omega_\mathrm{e}x_\mathrm{e} = \frac{2 \times 2886 - 5668}{2} = 52\ \mathrm{cm}^{-1}. $$
 So $\tilde\omega_\mathrm{e} = 2886 + 2 \times 52 = \qty{2990}{}$ cm⁻¹. The spring at the bottom of the valley is stiffer than we thought, by the square of $2990/2886$:
 $$ k_\mathrm{f} = 481 \times \left(\frac{2990}{2886}\right)^2 = \qty{516}{} \text{ N/m}. $$
 :::
@@ -54,7 +54,7 @@ Do the same for $\ce{DCl}$, and you get 516 N/m again. This is the test that the
 Try it with $\ce{H2}$, with 4401 and 121.3 cm⁻¹. The steps reach zero at $v + 1 = 4401/242.7 = 18.1$, so there should be about 18 levels. The end of the ladder lies at $\tilde\omega_\mathrm{e}^2/(4\,\tilde\omega_\mathrm{e}x_\mathrm{e})$, about 39,900 cm⁻¹ or 477 kJ/mol above the bottom. The true numbers are 15 levels and 458 kJ/mol.
 
 ::: figure fig:vib-last-rung {fig=q1-04-last-rung width=0.95}
-The size of each step in $\ce{H2}$ against its number. The two constants give the straight line. For eleven steps it is within 3 percent. Then the real steps fall away from it, and the line hits zero too late.
+The size of each step in $\ce{H2}$ against its number. The two constants give the straight line. For eleven steps it is within 4 percent. Then the real steps fall away from it, and the line hits zero too late.
 :::
 
 Is that good or bad? The energy is 4 percent too high, from two numbers that were measured near the bottom. For a guess it is good. As a measurement it is no use, and @fig:vib-last-rung shows why. The formula knows the valley only from its lowest part. Near the top the pull between the two atoms fades in its own way. The last three steps are far shorter than the line says. For other molecules the error can be larger, up or down.

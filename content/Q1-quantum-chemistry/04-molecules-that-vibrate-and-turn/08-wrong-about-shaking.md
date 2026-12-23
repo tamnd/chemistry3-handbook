@@ -39,5 +39,5 @@ The toy and the molecule. Left, crossed out: a spring of steel joins two balls. 
 ::: misconception mis:vib-most-at-lowest (The lowest level always has the most molecules)
 At 25 °C, which level of the turning has the most $\ce{CO}$ molecules?
 
-Not $J = 0$. It has 0.9 % of them, and $J = 7$ has 8.2 %. The Boltzmann factor speaks about one *state*. No single state has more molecules than the lowest one. But a level can have many states, and $J = 7$ has 15 (@sec:vib-why-seven). For the shaking there is one state in each level, and there the lowest always wins.
+Not $J = 0$. It has 0.9 % of them, and $J = 7$ has 8.3 %. The Boltzmann factor speaks about one *state*. No single state has more molecules than the lowest one. But a level can have many states, and $J = 7$ has 15 (@sec:vib-why-seven). For the shaking there is one state in each level, and there the lowest always wins.
 :::

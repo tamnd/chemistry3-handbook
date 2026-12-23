@@ -10,7 +10,7 @@
     en: zero-point energy
   forms:
     en: [zero-point energies]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/02-never-at-rest
   prerequisites: [energy-level]
 - id: pauli-principle
   term:
@@ -125,13 +125,13 @@
     vi: dao động tử điều hoà
   forms:
     en: [harmonic oscillators]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/01-the-ladder-of-a-spring
   prerequisites: [schrodinger-equation]
 - id: anharmonicity
   term:
     en: anharmonicity
     vi: tính phi điều hoà
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/03-a-bond-is-not-a-perfect-spring
   prerequisites: [harmonic-oscillator]
 - id: rigid-rotor
   term:
@@ -139,13 +139,13 @@
     vi: quay tử cứng
   forms:
     en: [rigid rotors]
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [schrodinger-equation]
 - id: angular-momentum
   term:
     en: angular momentum
     vi: moment động lượng
-  home: Q1/04-molecules-that-vibrate-and-turn
+  home: Q1/04-molecules-that-vibrate-and-turn/04-the-turning-molecule
   prerequisites: [rigid-rotor]
 - id: bohr-radius
   term:

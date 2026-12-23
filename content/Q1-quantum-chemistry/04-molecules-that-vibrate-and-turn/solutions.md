@@ -100,7 +100,7 @@ title: Solutions
 
 *(b)* $\sqrt{207.2/20.88} - 0.5 = 2.65$. So look at $J = 2$ and $J = 3$. The factors are $5\,\mathrm{e}^{-62.6/207.2} = 3.70$ and $7\,\mathrm{e}^{-125.3/207.2} = 3.82$. The hill is at $J = 3$.
 
-*(c)* At the hill $2J + 1 = \sqrt{2/a}$, and $aJ(J+1)$ is close to $\tfrac12$, because $4J(J+1) = (2J+1)^2 - 1$. So the factor is $\sqrt{2/a}\,\mathrm{e}^{-1/2}$. Divide by the sum $1/a$, and you get $\sqrt{2a/\mathrm{e}}$. A gas that is four times as hot has a hill of half the height, at twice $2J + 1$. For $\ce{CO}$ at 25 °C the formula gives 8.3 %, and the exact sum gave 8.2.
+*(c)* At the hill $2J + 1 = \sqrt{2/a}$, and $aJ(J+1)$ is close to $\tfrac12$, because $4J(J+1) = (2J+1)^2 - 1$. So the factor is $\sqrt{2/a}\,\mathrm{e}^{-1/2}$. Divide by the sum $1/a$, and you get $\sqrt{2a/\mathrm{e}}$. A gas that is four times as hot has a hill of half the height, at twice $2J + 1$. For $\ce{CO}$ at 25 °C the formula gives 8.26 %, and the exact sum 8.25.
 :::
 
 ::: solution exr:vib-warm-iodine
