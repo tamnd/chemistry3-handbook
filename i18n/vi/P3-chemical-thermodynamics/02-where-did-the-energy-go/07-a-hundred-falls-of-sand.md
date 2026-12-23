@@ -76,7 +76,7 @@ $$ \Delta T = \frac{Ngh}{c}. $$ {#eq:acc-sand}
 
 **Tỉ lệ thu được.** Trừ phần thay đổi của lượt đứng yên khỏi cả hai kết quả. Chia cho giá trị lớn nhất có thể. Trong mô phỏng, 0,5 trên 0,63 là 79 phần trăm cho 100 lần đầu, và 0,8 trên 1,26 là 63 phần trăm cho 200 lần. Hãy vẽ các điểm của bạn vào một đồ thị như @fig:acc-sand-graph.
 
-::: figure fig:acc-sand-graph {fig=p3-02-sand-after-turns width=0.97}
+::: figure fig:acc-sand-graph {fig=p3-02-sand-after-turns width=1}
 Độ ấm thêm của cát sau 100 và 200 lần lật, là số mô phỏng chứ không phải số đo. Đường thẳng là khi không mất gì. Các vạch xám cho thấy kết quả xê dịch bao xa khi chúng tôi thay đổi các phần mất trong chương trình.
 :::
 
