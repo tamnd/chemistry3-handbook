@@ -24,7 +24,7 @@ You need butter, olive oil and common sunflower oil. You also need three clear p
 - **Nothing is mixed in.** Only the plain fat from the shop goes into a cup: no water, no garlic, no herbs and no vegetable. A raw vegetable or herb under fat can make a poison that nobody sees or smells.
 - **In the cold:** in the refrigerator the cups stand covered on a tray, away from food, where no child under six years and no animal can reach them. Tell everybody who uses the refrigerator what they are. A cup with mould, or one that smells bad, goes into the bin at once, and nobody opens it first.
 - **Throw away,** at the latest after five days: scrape the fats into paper, and put the paper, the cups and the spoon into a bag. Close it, and put it into the waste bin on the same day. Fat does not go into the sink, because it becomes solid in the pipe. Then wash your hands with soap.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Somebody calls the poison centre while you rinse [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water, and take out contact lenses. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to.
 - **Swallowed:** rinse the mouth, and ask the poison centre. Do not make the person throw up [@poisoncontrolfirstaid2026]. If somebody has trouble breathing, for example from an allergy, call the emergency number at once.
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

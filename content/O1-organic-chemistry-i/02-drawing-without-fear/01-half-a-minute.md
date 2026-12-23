@@ -79,7 +79,7 @@ Six skeletons for practice. Cover the table below before you begin.
 | E | ether, alcohol, amine | none drawn; the amine can take a proton | two joined flat rings, a chain | one | 19 |
 | F | acid, one double bond | none drawn; the acid can lose a proton | one long chain with a bend | none | 20 |
 
-The size counts the atoms without hydrogen. A is aspirin, B is paracetamol, C is caffeine, D is menthol, E is propranolol, a medicine for the heart, and F is oleic acid from olive oil. Did you find fewer hands in D? The three corners that carry a branch or the OH each have four different neighbours, although two of these neighbours are the two ways around the ring. The drawing has no wedges there, so it does not say which of the mirror forms it means. Chapter 6 takes time for this look. Until then it is enough to say "there is a corner with four different neighbours".
+The size counts the atoms without hydrogen. For caffeine the table names only the two largest groups. If you also named the ring with N, or its C=N and its C=C, you were right too. A is aspirin, B is paracetamol, C is caffeine, D is menthol, E is propranolol, a medicine for the heart, and F is oleic acid from olive oil. Did you find fewer hands in D? The three corners that carry a branch or the OH each have four different neighbours, although two of these neighbours are the two ways around the ring. The drawing has no wedges there, so it does not say which of the mirror forms it means. Chapter 6 takes time for this look. Until then it is enough to say "there is a corner with four different neighbours".
 
 ## The drawing may turn, the answers may not {#sec:drw-may-turn}
 

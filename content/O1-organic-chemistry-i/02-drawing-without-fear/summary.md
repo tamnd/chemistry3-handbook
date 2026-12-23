@@ -12,7 +12,7 @@ From a drawing to four properties. The groups and the frame both have something 
 
 **Groups.** A functional group reacts in nearly the same way on every frame. Ask it three things: does it hold water, does it give or take a proton, and which atom is poor in electrons? A carbon atom is primary, secondary or tertiary by its count of neighbours of carbon. An amine is counted at the N.
 
-**Families.** Each $\ce{CH2}$ more lifts the boiling point by a little less than the one before. A value lies near the middle of its two neighbours, within 3 degrees in our three families. The first member stands apart (@law:drw-first-member). What dissolves in water is divided by about three for each $\ce{CH2}$.
+**Families.** Each $\ce{CH2}$ more lifts the boiling point by a little less than the one before. A value lies near the middle of its two neighbours, within 3 degrees from the third member on. The first member stands apart (@law:drw-first-member). What dissolves in water is divided by about three for each $\ce{CH2}$.
 
 **Bends.** Boiling asks how long the chain is, and melting also asks how well it fits. A double bond with both ends on one side bends the chain, and a bent chain packs badly. A *trans* double bond is no bend.
 

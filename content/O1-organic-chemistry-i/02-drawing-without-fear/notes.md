@@ -18,7 +18,7 @@ Chemists speak of a family in two ways. In the periodic table it is a column of 
 ## What our numbers can carry
 
 - The boiling points are means of many values in the NIST WebBook [@linstrom2026]. For most of them the range is 1 K or less, and for heavier members it is a few kelvin. So our steps are good to about one or two degrees, and we wrote no law from the last digit.
-- The melting points of the fatty acids and of triolein differ from table to table. In the text we said so where it matters.
+- The melting points of the fatty acids and of triolein differ from table to table. For stearic acid the WebBook has a mean of 68 °C, and PubChem has 69.3 °C [@pubchem2026]. We drew the second one, so the 53 degrees of the first bend are good to about two degrees. In the text we said so where it matters.
 - The shares of the chains are one entry for each fat in the data of the U.S. Department of Agriculture [@usdafdc2025]. Butter changes with the season and the feed of the cow, and olive oil with the kind of tree. Take the shares as an example.
 - The shapes in space were computed for one molecule by itself. In a crystal or in a drop of oil the chains have other shapes too.
 

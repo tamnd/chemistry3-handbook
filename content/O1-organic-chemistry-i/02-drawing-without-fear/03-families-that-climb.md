@@ -30,7 +30,7 @@ Two chains side by side touch along a strip. One corner more makes the strip lon
 
 P1 found the reason for the rise (@law:sti-boiling-trend): clouds of electrons that lean together. In a drawing you can see it as a strip of contact, as in @fig:drw-step. Two chains lie side by side, and each $\ce{CH2}$ adds a piece to the strip. So each one adds about the same energy.
 
-But the boiling point does not climb by equal steps. In the alkanes the steps are 47, 42, 36, 33, 30, 27, 25, 23 and 21 degrees, from ethane up to undecane. Why not equal? Think of the boiling point as a fight between a pull and the heat. When a chain of 3 gets a new link, the strip becomes one third longer. When a chain of 10 gets one, it becomes one tenth longer. The energy added is the same, but as a *share* of what is there it is less and less. For the boiling point it is the share that counts, or nearly so.
+But the boiling point does not climb by equal steps. In the alkanes the steps are 47, 42, 36, 33, 30, 27, 25, 23 and 21 degrees, from ethane up to undecane. Why not equal? The boiling point compares two things: the energy that holds the molecule in the liquid, and the freedom that it wins when it leaves. Each new $\ce{CH2}$ adds a piece to both. When a chain of 3 gets a new link, the strip becomes one third longer, and the ratio of the two changes much. When a chain of 10 gets one, the strip becomes one tenth longer, and the ratio changes little.
 
 The shape of the strip counts too. P1 did this with three molecules of one formula (@ex:sti-pentanes), and @fig:drw-pentanes puts their drawings beside the numbers.
 
@@ -82,13 +82,13 @@ In the kitchen of a chemist this is a rule of thumb for the look at a leaflet: o
 
 A rule that you trust too much is worse than none. So let us try to break this one. We foretell methane from ethane and propane. The step between those two is 46.5 degrees, so methane should boil at $-88.5 - 46.5 = -135$ °C. It boils at −162 °C, 27 degrees lower.
 
-Worse, we can go below the first alcohol. An alcohol is a chain with OH and H at its end. Take all carbon atoms away, and H−OH is left, which is water. From methanol and ethanol we foretell $64.7 - 13.7 = 51$ °C. Water boils at 100 °C.
+Worse, we can go below the first alcohol. An alcohol of our family is a chain with OH at one end and H at the other. Take all carbon atoms away, and H−OH is left, which is water. From methanol and ethanol we foretell $64.7 - 13.7 = 51$ °C. Water boils at 100 °C.
 
 ::: figure fig:drw-breaks {fig=o1-02-when-the-rule-breaks width=1}
 Two ways to fail. On the left the first members stand far from the foretold places, the open circles. On the right the melting points of the alkanes climb in a zigzag.
 :::
 
-The reason is in the word *family*. The members are alike because the chain is most of the molecule and the ends are small. In methane there is no chain. In ethanol one corner of two carries the OH. When there is almost only group and no frame, one $\ce{CH2}$ is not "a little more of the same". And water has two O−H and gives two hydrogen bonds. No alcohol does that.
+The reason is in the word *family*. The members are alike because the chain is most of the molecule and the ends are small. In methane there is no chain. In ethanol one corner of two carries the OH. When there is almost only group and no frame, one $\ce{CH2}$ is not "a little more of the same". And water has two O−H and gives two hydrogen bonds. No alcohol with one OH does that.
 
 ::: law law:drw-first-member (The first member stands apart) {lean="none: an observation on many families"}
 In a family the first one or two members often lie far from the values that the others foretell. Never extend a family down to its first member.

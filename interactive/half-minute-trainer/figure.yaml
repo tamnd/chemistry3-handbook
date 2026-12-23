@@ -22,8 +22,8 @@ say:
     en: "Half a minute. Say your five answers aloud, and then open them one at a time."
     vi: "Nửa phút. Hãy nói to năm câu trả lời, rồi mở từng đáp án một."
   groups:
-    en: "1. Groups: {groups}, each with its own patch of colour."
-    vi: "1. Nhóm chức: {groups}, mỗi nhóm có một mảng màu riêng."
+    en: "1. Large groups: {groups}, each with its own patch of colour. Did you name a smaller one too? Good."
+    vi: "1. Nhóm chức lớn: {groups}, mỗi nhóm có một mảng màu riêng. Bạn kể thêm một nhóm nhỏ hơn cũng được."
   charge-none:
     en: "2. Charges: none."
     vi: "2. Điện tích: không có."

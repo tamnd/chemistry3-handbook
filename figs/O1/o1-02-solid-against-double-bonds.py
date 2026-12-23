@@ -21,6 +21,6 @@ def solid_against(c):
     g.line([p[:2] for p in CIS], "#B45309")
     g.dots([p[:2] for p in CIS], "#B45309", 0.11)
     for n, t, name in CIS:
-        c.text(g.at(n + 0.07, t + 3), STRUT + name, pos="right", gap=0)
+        c.text(g.at(n + 0.07, t + (11 if name == "oleic" else 3)), STRUT + name, pos="right", gap=0)
     g.dots([TRANS[:2]], "#0F6868", 0.11)
     c.text(g.at(1.07, TRANS[1] + 3), STRUT + r"elaidic, \textit{trans}", pos="right", gap=0, color="#0F6868")

@@ -33,7 +33,7 @@ Only B gives gas with hydrogencarbonate. It is the only one with an acid group.
 - **D:** groups: an ester, and an amine on the ring. Charges: none. Frame: one flat ring. Hands: none. Size: 12.
 - **E:** groups: an amine, an alcohol, an ether and an amide. Charges: none drawn, but the amine can take a proton. Frame: one flat ring with a chain at each side. Hands: one, the corner with the OH. Size: 19.
 
-In B the C=O and the OH are on one carbon atom. In A and E there is an OH without a C=O on its carbon atom, and in C, D and E a C=O without an OH. Only B gives its proton to hydrogencarbonate easily (@fig:drw-soda). The names are metronidazole, diclofenac, paracetamol, benzocaine and atenolol. You did not need them.
+In B the C=O and the OH are on one carbon atom. In A, C and E there is an OH without a C=O on its carbon atom, and in C, D and E a C=O without an OH. Only B gives its proton to hydrogencarbonate easily (@fig:drw-soda). The names are metronidazole, diclofenac, paracetamol, benzocaine and atenolol. You did not need them.
 :::
 
 ::: answer exr:drw-ten-carbons

@@ -108,7 +108,7 @@ chbFigure("half-minute-trainer", (function () {
           var q = P[b[0] === i ? b[1] : b[0]]; return Math.atan2(q[1] - p[1], q[0] - p[0]);
         }).sort(function (x, y) { return x - y; }), wide = 0, w = 0;
         g.forEach(function (x, k) { var d = k + 1 < g.length ? g[k + 1] - x : g[0] + 2 * Math.PI - x; if (d > wide) { wide = d; w = x + d / 2; } });
-        var far = a.label[i] ? 21 : 13;
+        var far = a.label[i] ? 21 : i > 8 ? 16 : 13;
         out.push('<text class="num" text-anchor="middle" x="' + t.f2(p[0] + far * Math.cos(w)) + '" y="' + t.f2(p[1] + far * Math.sin(w) + 3.5) + '">' + (i + 1) + "</text>");
       });
       out.push('<text class="lab" style="font-size:15px;font-weight:700" x="12" y="22">' + "ABCDEF".charAt(v.pick - 1) + "</text>");

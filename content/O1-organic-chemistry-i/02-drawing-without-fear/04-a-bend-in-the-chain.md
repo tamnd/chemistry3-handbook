@@ -36,7 +36,7 @@ A zigzag of single bonds runs straight. At each corner it turns up and then down
 Stearic acid and oleic acid as models of balls and sticks. The shapes are computed for one molecule with a stretched chain, without neighbours.
 :::
 
-From the first carbon atom to the last one the stearic acid measures 2.15 nm and the oleic acid 1.77 nm. So the bent one is shorter by a fifth. But look at the boxes. The box around the bent chain is more than twice as high, and it has an empty corner. When you pack chairs into a van, the legs are the trouble and not the seats.
+From the first carbon atom to the last one the stearic acid measures 2.15 nm and the oleic acid 1.77 nm. So the bent one is shorter by nearly a fifth. But look at the boxes. The box around the bent chain is more than twice as high, and it has an empty corner. When you pack chairs into a van, the legs are the trouble and not the seats.
 
 The other single bonds of the chain can turn, so in a liquid neither chain is stretched. Chains of both kinds curl there. But in a crystal the chain has to be one shape that fits its neighbours. The straight chain has such a shape at once. For the bent one the double bond cannot turn (@sec:han-stiff), and the bend stays.
 
@@ -54,9 +54,9 @@ Each bend makes it worse. @fig:drw-double-bonds has the melting points of four a
 Melting points of acids with 18 carbon atoms [@linstrom2026; @pubchem2026]. The two lines are a warm room and a refrigerator.
 :::
 
-The first bend costs the most, 53 degrees. The second one costs 23 and the third one some 5 to 10. (For the acid with three double bonds the tables have −16.5 °C and −11.3 °C.) Look where the points lie between the two lines. The straight acid is solid in a room. The acid with one bend is a liquid in a warm room and a solid in a refrigerator. With two bends it is still liquid there. All that you have in a kitchen is between these two lines, and one bend is enough to carry a fat from one side to the other.
+The first bend costs the most, 53 degrees. The second one costs 23 and the third one some 5 to 10. (For the acid with three double bonds the tables have −16.5 °C and −11.3 °C.) Look where the points lie between the two lines. The straight acid is solid in a room. The acid with one bend is a liquid in a warm room and a solid in a refrigerator. With two bends it is still liquid there. The warm room and the refrigerator are the two temperatures of a kitchen, and one bend is enough to carry a chain across both lines. The points are for single acids. A fat has three such chains on one head, so its own melting point is another one. The order stays the same.
 
-F4 gave 13 °C for oleic acid, and here it is 16 °C. Both numbers stand in the tables [@pubchem2026]. A long molecule can often pack into a solid in more than one way, and each solid melts at its own temperature. For triolein three such solids are known [@akita2006], and tables print −4 °C and −32 °C for it. So do not trust the last digit of the melting point of a fat. Trust the order.
+F4 gave 13 °C for oleic acid, and here it is 16 °C. Both numbers stand in the tables [@pubchem2026]. A long molecule can often pack into a solid in more than one way, and each solid melts at its own temperature. For triolein three such solids are known [@akita2006], and they melt near −32, −8 and 5 °C [@ravotti2020]. A quick look into one table can give you any of them. So do not trust the last digit of the melting point of a fat. Trust the order.
 
 And if the two ends of the chain sit on *different* sides of the double bond? Then the two turns cancel again, and the chain is nearly straight.
 
@@ -78,17 +78,17 @@ Four acids with 18 carbon atoms.
 
 ## Back to the refrigerator {#sec:drw-fridge}
 
-Now you can settle the question of the opening page. The three fats are mixtures of molecules like triolein, with straight and bent chains. @fig:drw-shares shows how many of each kind there are.
+Now you can settle the question of the opening page. The three fats are mixtures of molecules like triolein, with straight and bent chains. @fig:drw-shares shows how much of each kind there is. The shares are by mass. Butter has many short and light chains, so a count of its chains would give a somewhat different number.
 
 ::: figure fig:drw-shares {fig=o1-02-three-fats-table width=1}
-The chains of five fats, counted in 100 parts: without a double bond, with one, and with more. From data of the U.S. Department of Agriculture [@usdafdc2025].
+The chains of five fats in percent by mass: without a double bond, with one, and with more. From data of the U.S. Department of Agriculture [@usdafdc2025].
 :::
 
 - Butter has about two straight chains in three. It is firm in the refrigerator, and you cannot pour it.
 - Sunflower oil has only one straight chain in nine, and most of the others have two bends. It stays liquid.
 - Olive oil lies between them. Three chains in four have one bend, and the line of the refrigerator in @fig:drw-double-bonds lies close below that point.
 
-So what does olive oil do? The honest answer is: it depends. It often gets cloudy, and white grains or flakes grow in it. People have studied such crystals in cold olive oil [@jimenezlopez2020]. Yet another bottle can stay clear for days. An oil is a mixture, and a mixture does not melt at one temperature. The molecules with the straightest chains become solid first, and the rest stays liquid around them. And a crystal needs a place to begin. If you wrote "no" for butter and "yes" for sunflower oil, your prediction was right. If you wrote "perhaps" for olive oil, you were careful as well. The lab in @sec:drw-oil-in-the-cold lets you look for yourself, after one night and again after some days.
+So what does olive oil do? The honest answer is: it depends. It often gets cloudy, and white grains or flakes grow in it. People have studied such crystals in cold olive oil [@jimenezlopez2020]. Yet another bottle can stay clear for days. An oil is a mixture, and a mixture does not melt at one temperature. The molecules with the straightest chains become solid first, and the rest stays liquid around them. And a crystal needs a place to begin. The most stable solid of triolein melts near 5 °C, only a little above the temperature of a refrigerator, so a slow and uncertain start is no surprise. If you wrote "no" for butter and "yes" for sunflower oil, your prediction was right. If you wrote "perhaps" for olive oil, you were careful as well. The lab in @sec:drw-oil-in-the-cold lets you look for yourself, after one night and again after some days.
 
 Sunflower oil is one word for more than one oil. The plants of some farms give an oil with more chains of the oleic kind. Our numbers are for the common one.
 

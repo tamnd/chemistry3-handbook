@@ -25,8 +25,8 @@ readout:
     digits: 0
 say:
   shows:
-    en: "The bend is in view. It belongs to the double bond, and no turn of the page takes it out."
-    vi: "Chỗ gập đang lộ ra. Nó thuộc về liên kết đôi, và xoay tờ giấy không làm nó mất đi."
+    en: "The bend is in view. It belongs to the double bond, and it is there from every side, even when you cannot see it."
+    vi: "Chỗ gập đang lộ ra. Nó thuộc về liên kết đôi, và nhìn từ phía nào thì nó vẫn ở đó, ngay cả khi bạn không thấy."
   hides:
     en: "From this side the bend hides, and both chains look straight. One view of a molecule can deceive you."
     vi: "Nhìn từ phía này, chỗ gập bị giấu đi và cả hai mạch trông đều thẳng. Chỉ một góc nhìn có thể đánh lừa bạn."

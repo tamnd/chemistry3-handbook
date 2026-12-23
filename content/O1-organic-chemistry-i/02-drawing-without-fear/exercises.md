@@ -53,7 +53,7 @@ Boiling points of three families against the molar mass. One point is wrong.
 :::
 
 ::: exercise exr:drw-shares-to-bends {level=2 kind=computation}
-Take ten molecules of each fat, so 30 chains. Butter has 30.5 % chains with one double bond and 3.9 % with more. Olive oil has 75.0 % and 10.8 %, and common sunflower oil has 20.4 % and 68.8 %. Count each chain with "more" as two double bonds. How many double bonds are there in the ten molecules? Put the three fats in the order of their melting. Does the count of *double bonds* or the count of *straight chains* explain butter better?
+Take ten molecules of each fat, so 30 chains. Butter has 30.5 % chains with one double bond and 3.9 % with more. Olive oil has 75.0 % and 10.8 %, and common sunflower oil has 20.4 % and 68.8 %. The shares are by mass, so take them as a rough count. Count each chain with "more" as two double bonds. How many double bonds are there in the ten molecules? Put the three fats in the order of their melting. Does the count of *double bonds* or the count of *straight chains* explain butter better?
 :::
 
 ::: exercise exr:drw-new-medicine {level=2 kind=context views=true}
@@ -75,7 +75,7 @@ In a fat of three chains with 18 carbon atoms each, a share $s$ of the chains ha
 :::
 
 ::: exercise exr:drw-forty-atoms {level=3 kind=context views=true}
-A molecule has the formula $\ce{C16H21NO2}$, 40 atoms. A report names its three groups: an ether, an alcohol and an amine, on a short chain that hangs on two joined flat rings. (a) Do the rings and second lines use up the formula? (b) Atenolol has the same chain with the same amine, and its ion has a $\mathrm{p}K_\mathrm{a}$ of 9.6 [@pubchem2026]. Use this value. Which part of the molecules has no charge at pH 7.4, and which at pH 2? (c) A membrane is like a thin layer of oil. At which of the two pH values does more of the substance go through? Draw both forms, and mark where water sits.
+A molecule has the formula $\ce{C16H21NO2}$, 40 atoms. A report names its three groups: an ether, an alcohol and an amine, on a short chain that hangs on two joined flat rings. (a) Do the rings and second lines use up the formula? (b) Atenolol has the same chain with the same amine, and its ion has a $\mathrm{p}K_\mathrm{a}$ of 9.6 [@pubchem2026]. Use this value. What share of the molecules has no charge at pH 7.4, and what share at pH 2? (c) A membrane is like a thin layer of oil. At which of the two pH values does more of the substance go through? Draw both forms, and mark where water sits.
 :::
 
 ::: exercise exr:drw-two-curves {level=3 kind=data}

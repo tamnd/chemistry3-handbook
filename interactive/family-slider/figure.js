@@ -14,7 +14,7 @@ chbFigure("family-slider", (function () {
   function chain(f, n, t) {
     // n carbon atoms in a zigzag, upright on the free side of the picture; the group sits at the top
     var L = 17, x = 345, y = Y0 - 12, p = [], out = [], k, q, c = ink("fill", f.colour);
-    if (n === 1) return '<text class="lab" text-anchor="middle" ' + c + ' x="350" y="130" style="font-size:16px;fill:' + f.colour + '">' + small(f.first) + "</text>";
+    if (n === 1) return '<text class="lab" text-anchor="middle" ' + c.replace('style="', 'style="font-size:16px;') + ' x="350" y="130">' + small(f.first) + "</text>";
     for (k = 0; k < n; k++) p.push([x + (k % 2 ? 8.5 : 0), y - k * L * 0.866]);
     q = p[n - 1];
     var side = n % 2 ? 1 : -1, up = [q[0] + side * 8.5, q[1] - L * 0.866];

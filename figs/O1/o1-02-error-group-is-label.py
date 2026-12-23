@@ -8,7 +8,7 @@ MOL = has(record("propanoic-acid"), "acid")
 
 
 @figure("o1-02-error-group-is-label", size=(FULL, H), aspect="auto", kind="drawing",
-        alt="Left, with a cross: a card with the letters COOH and the words acid, learn it. Right, with a hook: the same group on a small "
+        alt="Left, with a cross: a card with the letters COOH and the words acid, learn it. Right, with a tick: the same group on a small "
             "molecule with three arrows: it holds water, it gives a proton, its carbon is poor in electrons.")
 def error_label(c):
     page(c, FULL, H)

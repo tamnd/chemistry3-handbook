@@ -38,7 +38,7 @@ Phenol has an OH on a flat ring, and its value is 2 in 10,000. For ethanol it is
 A **functional group** is an atom, or a few atoms that are joined, which reacts in nearly the same way on every frame.
 :::
 
-The word *nearly* in this sentence is honest work. When a strong puller sits beside the group, you notice it. A chlorine atom on the next carbon makes ethanoic acid 78 times as strong [@iupac2026], and P2 has told you why (@sec:pro-pull). Chapter 3 makes this into a tool. But 78 times is small on the scale of @fig:drw-soda, where the groups lie many powers of ten apart. First read the group, then its neighbours.
+The word *nearly* in this sentence is there for a reason. When a strong puller sits beside the group, you notice it. A chlorine atom on the next carbon makes ethanoic acid 78 times as strong [@iupac2026], and P2 has told you why (@sec:pro-pull). Chapter 3 makes this into a tool. But 78 times is small on the scale of @fig:drw-soda, where the groups lie many powers of ten apart. First read the group, then its neighbours.
 
 ## Twelve places {#sec:drw-twelve}
 
@@ -85,7 +85,7 @@ A is in peppermint, B is in creams that make the skin numb, and C makes chilli h
 One more thing about a place matters in this volume: how crowded it is. F4 sorted alcohols by it (@fig:grp-one-two-three). The words are good for every carbon atom.
 
 ::: definition def:drw-primary-secondary-tertiary (Primary, secondary, tertiary) {lean="none: words for a count of neighbours"}
-A carbon atom is *primary*, *secondary* or *tertiary* if it is joined to one, two or three other carbon atoms. An alcohol or a halide has the word of the carbon atom that carries the group.
+A carbon atom is *primary*, *secondary* or *tertiary* if it is joined to one, two or three other carbon atoms. The carbon atom of methanol has no carbon neighbour, and none of the three words fits it. An alcohol or a halide has the word of the carbon atom that carries the group.
 :::
 
 ::: figure fig:drw-neighbours {fig=o1-02-one-two-three-neighbours width=1}
