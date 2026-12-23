@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-07-a-cation-in-a-crystal from figs/O1/o1-07-a-cation-in-a-crystal.py, function cation; fig:hil-a-cation-in-a-crystal -->
-<metadata id="m3-figure">{"name": "o1-07-a-cation-in-a-crystal", "source": "figs/O1/o1-07-a-cation-in-a-crystal.py", "function": "cation", "labels": ["fig:hil-a-cation-in-a-crystal"], "sha256": "6dd0aca040c4570633fc8b3171a7dd31f82737b39e2b1774d99198277ec85ff2", "kind": "drawing", "sidecar": "e54554ae71caeb43085737881356ad8ead8570790f9d0629cf08e1a760e5df11", "alt": "Four carbon atoms in one plane, one in the middle and three around it. The bonds are 1.429, 1.438 and 1.459, the angles 120.3, 120.0 and 119.7 degrees. Beside them a large ball, the partner with the charge minus one."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-a-cation-in-a-crystal", "source": "figs/O1/o1-07-a-cation-in-a-crystal.py", "function": "cation", "labels": ["fig:hil-a-cation-in-a-crystal"], "sha256": "6dd0aca040c4570633fc8b3171a7dd31f82737b39e2b1774d99198277ec85ff2", "kind": "drawing", "sidecar": "e15051bdd5b0148c436ead4fdec5f1c460531d3e5faf449a7561fc8ec5041b8b", "alt": "Four carbon atoms in one plane, one in the middle and three around it. The bonds are 1.429, 1.438 and 1.459, the angles 120.3, 120.0 and 119.7 degrees. Beside them a large ball, the partner with the charge minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
