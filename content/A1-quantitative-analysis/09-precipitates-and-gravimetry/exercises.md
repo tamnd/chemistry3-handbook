@@ -175,7 +175,8 @@ Part II began with Chapter 4, and it ends here. The mass balance and the equilib
 Six chapters around one flask. Each arrow leads to a chapter and its question.
 :::
 
-Six questions stand below, one for each chapter from 4 to 9. For each of them say only *where you would look*, and which single number you would ask for first. The solutions have our choice.
+::: exercise exr:grv-map-of-part-two {level=2 kind=context}
+Here are six questions, one for each chapter from 4 to 9. For each of them say only *where you would look*, and which single number you would ask for first.
 
 1. A wine has a pH of 3.4. Is its tartaric acid charged?
 2. How much acid is in a bottle of vinegar?
@@ -183,3 +184,4 @@ Six questions stand below, one for each chapter from 4 to 9. For each of them sa
 4. How hard is the water of this tap?
 5. How much iron(II) is still in an iron tablet that has turned brown?
 6. Two laboratories disagree about the sulfate in a mineral water. Who is right?
+:::

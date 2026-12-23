@@ -27,5 +27,5 @@ Both give a number, and both numbers grow with the analyte. So is it not the sam
 
 Robert Milligan and Donald Wink let students find the formula of a hydrate in two ways, with a balance and with light. They write that the students saw the two kinds of measurement differently, and that many trusted the mass more [@milligan2024]. We could read only the summary of their paper.
 
-There is a true core in it, and it has nothing to do with trust. The balance feels *everything* on the pan and needs a formula. The light meets, in the best case, only one thing and needs a line of known solutions. So they fail in different ways. A foreign salt fools the balance, and a wrong standard fools the light. Two ways that fail differently are the best friends of a careful chemist.
+There is a true core in it, and it has nothing to do with trust. The balance feels *everything* on the pan and needs a formula. The light meets, in the best case, only one thing and needs a line of known solutions (@sec:grv-no-line). So they fail in different ways. A foreign salt fools the balance, and a wrong standard fools the light. Two ways that fail differently are the best friends of a careful chemist.
 :::

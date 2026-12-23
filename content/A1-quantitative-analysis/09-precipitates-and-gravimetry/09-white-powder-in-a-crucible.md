@@ -27,7 +27,7 @@ title: White Powder in a Crucible
 What one sees in the glass, from the first drop to the clear liquid over the solid. A drawing.
 :::
 
-**What the chemist sees** (@fig:grv-supervised-view).
+**What the chemist sees.** The drawing is @fig:grv-supervised-view.
 
 | Step | In the glass | What it means |
 | --- | --- | --- |

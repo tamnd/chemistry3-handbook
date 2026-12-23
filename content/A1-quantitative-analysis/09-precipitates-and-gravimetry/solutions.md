@@ -237,8 +237,11 @@ Go back to @ex:grv-dry-residue. Which part of the hydrogencarbonate can stay in 
 4. The sample has changed: there is 333 times less of the analyte. A balance sees a mass, and there is hardly any. Methods that let the sulfur atoms or their molecules give light do see it. But they need a line of samples with a known amount of sulfur, and at the start of that chain somebody has weighed something.
 :::
 
-## The map of Part II
+::: answer exr:grv-map-of-part-two
+1. Its acid constants. 2. The volume of base. 3. The activity coefficient. 4. The volume of EDTA. 5. The volume of oxidant. 6. The mass of barium sulfate.
+:::
 
+::: solution exr:grv-map-of-part-two
 Our choice for the six questions. Yours can be another one, if you can say why.
 
 1. *Chapter 4.* Ask for the acid constants of tartaric acid. The speciation curve at pH 3.4 says which forms are there.
@@ -247,3 +250,4 @@ Our choice for the six questions. Yours can be another one, if you can say why.
 4. *Chapter 7.* Ask for the volume of EDTA. It takes calcium and magnesium together.
 5. *Chapter 8.* Ask for the volume of the oxidant. It takes iron(II) and leaves iron(III).
 6. *Chapter 9.* Ask for the mass of the barium sulfate, and then for the number of washes. When two laboratories disagree, the method without a calibration line is a good judge.
+:::

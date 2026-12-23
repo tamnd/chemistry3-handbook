@@ -14,7 +14,7 @@ Write your prediction down first. The ions of my label add up to ______ mg in a 
 Two light dishes with labels under one roof of paper. One gets the water, and the other one stays empty and feels the same days. A drawing.
 :::
 
-::: lab lab:grv-ring-in-the-dish (The ring in the dish) {kind=home kit=kitchen,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:grv-ring-in-the-dish (The ring in the dish) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You let a still mineral water dry in the air, three times in the same dish, and weigh the ring that it leaves. The work takes a few minutes on each of some days. An adult is there while you work.
 
@@ -27,7 +27,7 @@ Read this first. The dangers are a small battery, a wet floor, salts in an eye, 
 - **Who is in the room:** an adult is there the whole time. No child under six years and no animal is in the room while you weigh, because of the battery and the dishes.
 - **Glasses:** each person at the table wears safety glasses, because dry salts can jump from the dish and hurt an eye.
 - **Only the named water goes into the dish.** No cleaner, no descaler, no vinegar and no other salt goes in, not even to clean the dish afterwards.
-- **Nobody tastes the ring** and nobody drinks from the dish. It has stood open for days.
+- **Nobody tastes the ring,** and nobody drinks from the dish. It has stood open for days.
 - **The dishes that dry** have a label, "Lab. Do not drink". For all the days they stand where no child and no animal can reach them, and where an adult can reach them with both feet on the floor. Nobody climbs on a chair with a full dish. A label is not enough, because a small child cannot read it.
 - **The floor:** wipe up water at once, because a wet floor is slippery. Take dishes of plastic, and no glass.
 - **The scale:** it can have a button battery in it. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after *each* weighing the scale goes at once where no small child can reach it. If somebody has perhaps swallowed one, call the emergency number of your country at once.
