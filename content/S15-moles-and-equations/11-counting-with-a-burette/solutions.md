@@ -22,7 +22,7 @@ title: Solutions
 3. No. In the first step the number becomes a thousand times too large, and in the last step the slip goes away again. In between the amount is in millimoles. It is wrong only when somebody forgets it in one of the two steps.
 :::
 
-::: answer chk:what-the-number-says
+::: answer chk:bur-back-to-the-bottle
 1. 0.72 mol/L × 60.05 g/mol = 43 g in a litre, or 4.3 g in 100 mL. A label with "5 percent" would be too good for it.
 2. 0.85 mol/L, ten times as much.
 3. The number of H⁺ is right. The grams of acetic acid come out too large, because some of the H⁺ belong to the citric acid.
@@ -158,9 +158,11 @@ Did you colour all dots pink in the second picture? Then your flask is at the en
 About 35 g of baking soda, and about 18 g of carbon dioxide.
 :::
 
-::: solution exr:bur-empty-the-bottle
-Hint: 50 mL need 3.51 g (Chapter 7). How many times 50 mL are in the bottle?
+::: hint exr:bur-empty-the-bottle
+50 mL need 3.51 g (Chapter 7). How many times 50 mL are in the bottle?
+:::
 
+::: solution exr:bur-empty-the-bottle
 Ten times. So it takes ten times 3.51 g, or 35.1 g. This is a few spoons, and much less than a packet. The gas has ten times 1.84 g, or 18.4 g.
 
 18.4 g of the gas are 0.42 mol. This fills about 10 litres, twenty bottles of this size. In a bottle the gas would push the foam out, and a closed bottle would burst. This is why our labs stay at 5 g of soda in an open cup.
@@ -170,9 +172,11 @@ Ten times. So it takes ten times 3.51 g, or 35.1 g. This is a few spoons, and mu
 (a) No. (b) Yes, it gets larger. (c) In the flask the number of the acid counts, and in the burette the concentration counts.
 :::
 
-::: solution exr:bur-wet-flask
-Hint: does the water change the moles in the glass, or the moles in each millilitre?
+::: hint exr:bur-wet-flask
+Does the water change the moles in the glass, or the moles in each millilitre?
+:::
 
+::: solution exr:bur-wet-flask
 (a) The 20.0 mL were measured before they went into the flask. Water from the wall makes the solution thinner, but the moles of acid stay the same. So they need the same moles of NaOH.
 
 (b) The water in the burette makes the NaOH thinner. Each millilitre has fewer OH⁻ than the label on the bottle says. So more millilitres are needed, and the acid seems to be stronger than it is.
@@ -184,9 +188,11 @@ Hint: does the water change the moles in the glass, or the moles in each millili
 (a) 6.2 g. (b) 5.0 g. (c) Yes. (d) No.
 :::
 
-::: solution exr:bur-class-of-twenty
-Hint: cover the dot that lies far out, and look at the heap.
+::: hint exr:bur-class-of-twenty
+Cover the dot that lies far out, and look at the heap.
+:::
 
+::: solution exr:bur-class-of-twenty
 (a) The dot at 6.2 lies far from all the others. Ask this pupil for the readings. Perhaps the flask was strongly pink, or a reading was wrong by 1 mL.
 
 (b) In order of size, the tenth and the eleventh result are both 5.0 g, so the middle is 5.0 g. The mean of all twenty is 5.06 g. Without the far one it is 4.99 g. The middle does not care about one far dot, and the mean does.
@@ -200,9 +206,11 @@ Hint: cover the dot that lies far out, and look at the heap.
 Good answers are, for example: an instrument for the acidity, which shows a jump; the electric current through the liquid; the temperature, which rises until the end; or a spot test on paper with a dye.
 :::
 
-::: solution exr:bur-dark-juice
-Hint: the dye is only a guest. What else changes when the last H⁺ is gone?
+::: hint exr:bur-dark-juice
+The dye is only a guest. What else changes when the last H⁺ is gone?
+:::
 
+::: solution exr:bur-dark-juice
 - An instrument for the acidity has a number on its display. At the end the number jumps with one drop.
 - The ions carry an electric current. H⁺ carries it better than other ions, so the current changes its course at the end.
 - The meeting of H⁺ and OH⁻ gives heat. The liquid gets a little warmer with each drop until the end, and not after it.
@@ -215,9 +223,11 @@ You see that a titration needs a sign, and that the sign need not be a colour. V
 (a) 5.0 × 10⁻⁶ mol. (b) 3.0 × 10¹⁸. (c) One part in 350. (d) The eye sees what is left over, and the sum uses the whole volume.
 :::
 
-::: solution exr:bur-one-drop-missing
-Hint: what is missing in the flask is what the last drop has in it.
+::: hint exr:bur-one-drop-missing
+What is missing in the flask is what the last drop has in it.
+:::
 
+::: solution exr:bur-one-drop-missing
 (a) 0.050 mL × 0.100 mol/L = 0.0050 mmol, or 5.0 × 10⁻⁶ mol.
 
 (b) 5.0 × 10⁻⁶ mol × 6.02 × 10²³ for each mole is 3.0 × 10¹⁸ ions.

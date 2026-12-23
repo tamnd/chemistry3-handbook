@@ -14,7 +14,7 @@ You know this kind of road from Chapter 6. There it went from grams down to mole
 The road of each sum in this chapter. The bridge in the middle goes from moles to moles, and the equation tells how to cross it.
 :::
 
-::: law rule:bur-road (The road from two volumes) {lean="none: a way of working; each step is the definition of the concentration or the ratio of the coefficients"}
+::: law law:bur-road (The road from two volumes) {lean="none: a way of working; each step is the definition of the concentration or the ratio of the coefficients"}
 1. *Volume to moles.* Multiply the volume from the burette, in litres, by the known concentration.
 2. *Across.* Use the coefficients to get the moles of the unknown substance.
 3. *Moles to concentration.* Divide by the volume that was in the flask, in litres.
@@ -89,7 +89,7 @@ A reader has two results. 20.0 mL of HCl need 17.5 mL of NaOH with 0.100 mol/L, 
 :::
 
 ::: misconception mis:bur-equal-volumes (At the end the volumes are equal)
-*"At the end there is as much base as acid. So the volumes are equal."* The first sentence is right when "as much" means the number of particles. The second sentence does not follow from it. A strong solution has many particles in a small volume.
+*"At the end there is as much base as acid. So the volumes are equal."* The first sentence is right when "as much" means the number of particles. The second sentence does not follow from it. A strong solution has many particles in a small volume. The road of @sec:bur-road goes through the moles for this reason.
 
 Compare it with money. Ten coins of one euro are as much as two notes of five. As much money, and not as many pieces.
 

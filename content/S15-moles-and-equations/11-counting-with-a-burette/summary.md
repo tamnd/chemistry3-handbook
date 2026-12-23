@@ -8,7 +8,7 @@ You counted bread in a closed box with cheese, and acid in a clear liquid with d
 - *The sign.* The pink cloud fades as long as there is acid. The first drop whose pink stays is the end (@sec:bur-pink-goes-away).
 - *The corner.* At the end nothing is left of either. It is the corner of Chapter 7, found in one glass (@sec:bur-corner-again).
 - *Read well.* The eye is at the height of the liquid, at the lowest point of the curve, to half of a small division, before and after (@sec:bur-eye-level).
-- *The road.* From volume to moles, across, and from moles to concentration (@rule:bur-road).
+- *The road.* From volume to moles, across, and from moles to concentration (@law:bur-road).
 - *One H⁺ or two.* The second glass of the first page needs twice as much, because each H₂SO₄ gives two H⁺ (@sec:bur-one-or-two).
 - *Equal at the end* are the numbers of H⁺ and OH⁻, and not the volumes (@ex:bur-equal-volumes).
 - *The name.* A titration says how much acid there is. It does not say which one (@sec:bur-what-was-counted).

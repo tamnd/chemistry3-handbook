@@ -66,7 +66,7 @@ It answers one question: how much. For "what is it" there are other ways, and yo
 
 Not only acids can be counted. The same idea counts the calcium in hard water, the vitamin C in a juice and the chlorine in a swimming pool. Each needs a partner that reacts with nothing else, a known rule, and a sign for the end.
 
-::: check chk:what-the-number-says
+::: check chk:bur-back-to-the-bottle
 1. A titration finds 0.72 mol/L of acetic acid in a vinegar. How many grams is this in 100 mL? Would you believe a label with "5 percent"?
 2. Somebody makes 10.0 mL of vinegar up to 100.0 mL with water. The thin solution has 0.085 mol/L. What is in the bottle?
 3. A vinegar has some citric acid added. A titration counts the acid, and the sum takes all of it as acetic acid. Which of these is true: the number of H⁺ is right, or the grams of acetic acid are right?

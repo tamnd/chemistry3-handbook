@@ -45,9 +45,7 @@ What did you expect at the start? 5 g in 100 mL are 0.833 mol/L, so the thin sol
 
 The program had put in 0.834 mol/L. With a program you can look behind the curtain and see how good the count was. With a real bottle nobody can do this, and this is why one runs a titration five times.
 
-::: note
 **The same bottle, once more.** Volume P2 uses these readings in @lab:sol-vinegar. There you also ask how large the error of each tool is. Its question 6 is the same as question 3 here, and its answer is the same too.
-:::
 
 ## Change one thing
 

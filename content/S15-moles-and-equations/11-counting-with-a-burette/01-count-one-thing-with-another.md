@@ -53,7 +53,7 @@ Where the drop falls in, there are many OH⁻ in one place. In this place they w
 So a pink cloud that fades says: there is still acid. The last drop is the first one that finds no acid any more. Then the pink goes through the whole glass, and it stays there.
 
 ::: misconception mis:bur-colour-is-the-reaction (The colour is the reaction)
-*"Nothing happens until it turns pink. Then the acid reacts."* It is the other way round. The acid reacts with each drop, from the first one on. When the pink stays, the reaction is over.
+*"Nothing happens until it turns pink. Then the acid reacts."* It is the other way round. The acid reacts with each drop, from the first one on. When the pink stays, the reaction is over (@sec:bur-pink-goes-away).
 
 The dye is a guest. It is there to show the end, and a few drops of it are enough. Without the dye the same H⁺ would meet the same OH⁻, and you would see nothing at all.
 
