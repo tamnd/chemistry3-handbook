@@ -12,9 +12,9 @@ SPOTS = ((8.5, 1.2), (0.4, 8.6), (8.5, 0.72), (0.4, 8.1), (8.5, 0.24), (0.4, 7.6
 
 
 @figure("o1-14-map-by-mechanism", size=(FULL, H), aspect="auto", kind="drawing",
-        alt="The same map, coloured by six kinds of steps, with a key. A pair comes and a group goes: 12, 13, 14, 15, 20, 22, 25, "
-            "26. A hydrogen and a group go: 11, 23, 24. A cloud takes a proton or bromine: 2, 4, 5, 19, 21. One electron at a time: "
-            "1, 3, 17. One partner makes both bonds: 6, 7, 8, 10. On a metal: 9, 16, 18.")
+        alt="The same map, coloured by six kinds of steps, with a key. A pair comes and a group goes: 8, 12, 13, 14, 15, 20, 22, "
+            "25, 26. A hydrogen and a group go: 11, 23, 24. A cloud takes a proton or bromine: 2, 4, 5, 19, 21. One electron at a time: "
+            "1, 3, 17. One partner makes both bonds: 6, 7, 10. On a metal: 9, 16, 18.")
 def map_by_mechanism(c):
     page(c, FULL, H)
     the_map(c, lambda n: INKS[KIND[n]], y0=0.05)
