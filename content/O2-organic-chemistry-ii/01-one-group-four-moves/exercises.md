@@ -103,7 +103,7 @@ For @exr:mov-dipoles-and-charges. The slanted line belongs to the model with two
 :::
 
 ::: exercise exr:mov-patient-amide {level=2 kind=context}
-**Why not?** A solution of acetamide in water stands on a shelf. After a year nearly all of it is still there. An acyl chloride and water react as soon as they meet, so a solution of it in water does not exist for long.
+**Why not?** A solution of acetamide in water stands on a shelf. After a year nearly all of it is still there. A small acyl chloride and water react violently as soon as they meet [@wikipediaacylchloride2026], and hydrogen chloride comes off, a gas that burns the eyes and the lungs. So a solution of an acyl chloride in water does not exist for long.
 
 1. Both have an acyl group with C=O, and only the partner is different. Draw the third drawing of the amide, with a double bond from carbon to nitrogen.
 2. Say in two sentences why move A is slow for the amide.

@@ -18,7 +18,8 @@ Take twenty minutes and one other person. You need four paper cups, a pen, a she
 
 - **Allergy:** a person with an allergy to one of the foods does not take part, and that food stays out of the room. If somebody gets a swollen face or has trouble breathing, call the emergency number of your country at once.
 - **Cinnamon only as a stick:** no powder, because a powder that is breathed in hurts the lungs.
-- **Nothing else for the nose:** no bitter almonds and no kernels of apricots, because they give off a poison. No bottle of aroma, no oil for perfume, no cleaner.
+- **Asthma:** a strong smell can start an attack. If you cough or your chest gets tight, stop and go to fresh air. If it does not get better soon, call the emergency number.
+- **Nothing else for the nose:** no bitter almonds and no kernels of apricots, because they give off a poison and can kill a person who eats them [@efsaapricot2016]. No bottle of aroma, no oil for perfume, no cleaner.
 - **Knife:** an adult cuts the cucumber.
 - **Not food any more:** write "LAB, do not eat" on each cup. Nobody eats from the cups, not even afterwards.
 - **Throw away:** all four foods go into the bin for food, the cups into the waste. Wash your hands.
