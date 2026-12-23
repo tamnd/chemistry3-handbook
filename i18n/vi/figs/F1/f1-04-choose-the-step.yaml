@@ -1,0 +1,6 @@
+"noise": "nhiễu"
+"bend": "độ cong"
+"both together": "cả hai gộp lại"
+"error of the slope (1/min)": "sai số của độ dốc (1/min)"
+"time between the two readings (min)": "thời gian giữa hai số đo (min)"
+"The error of the slope against the time between the two readings, from 1 to 20 minutes. The part from the noise falls steeply, the part from the bend rises, and the two cross at 10 minutes. The error of both together is smallest near 9 minutes.": "Sai số của độ dốc theo thời gian giữa hai số đo, từ 1 đến 20 phút. Phần do nhiễu giảm nhanh, phần do độ cong tăng lên, và hai phần cắt nhau ở 10 phút. Sai số gộp nhỏ nhất ở gần 9 phút."

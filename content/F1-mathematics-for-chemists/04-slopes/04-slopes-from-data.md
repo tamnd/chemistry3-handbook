@@ -72,9 +72,9 @@ where $\sum$ says "add up for all the readings" and $\bar{t}$ ("t bar") is the m
 
 ::: example ex:slo-fit (Five readings, one slope)
 The times are 30, 45, 60, 75 and 90 minutes, with the mean 60. The distances from the mean are $-30$, $-15$, $0$, $15$ and $30$. The angles are 41.00, 38.25, 35.75, 33.25 and 30.75 degrees. The upper sum is
-$$ 30 \times (30.75 - 41.00) + 15 \times (33.25 - 38.25) = -382.5, $$
+$$ 30 \times (\qty{30.75}{} - \qty{41.00}{}) + 15 \times (\qty{33.25}{} - \qty{38.25}{}) = -\qty{382.5}{}, $$
 and the lower one is $900 + 225 + 0 + 225 + 900 = 2250$. The slope is
-$$ \frac{-382.5}{2250} = -0.170 $$
+$$ \frac{-\qty{382.5}{}}{2250} = -\qty{0.170}{} $$
 degrees per minute. The two ends by themselves gave $-0.171$.
 :::
 
