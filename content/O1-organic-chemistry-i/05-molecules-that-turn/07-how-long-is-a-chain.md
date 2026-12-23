@@ -88,7 +88,7 @@ These are the causes that we expect. No reader has sent a result yet.
 ## Where the model ends
 
 - Wire can stay in any shape. A molecule goes on turning, and soon it is another one of your ten chains.
-- Your count allows chains with a "+" next to a "−". There two points of the chain come very near each other, and about one of your chains in four has such a place. In a real molecule these shapes cost much more, so they are rare. If you leave them out, the mean goes up from 11.4 to 12.3 cm. That is more than the usual error of your ten chains.
+- Your count allows chains with a "+" next to a "−". There two points of the chain come close to each other, and about one of your chains in four has such a place. In a real molecule these shapes cost much more, so they are rare. If you leave them out, the mean goes up from 11.4 to 12.3 cm. That is more than the usual error of your ten chains.
 - The scale is about 130 million to one: 2.0 cm for 1.53 Å. Your mean of 11.4 cm stands for 8.7 Å.
 
 ## Change one thing
