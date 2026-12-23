@@ -57,7 +57,7 @@ The plan of this chapter, a rise and a brake that comes late, is not bound to on
 ::: check chk:in-a-dish-and-in-history
 1. @fig:osc-check-history has three doubts and three tests. Join each doubt with the test that answers it best.
 2. Two rings meet in a dish. Why do they not run through each other?
-3. You shake the dish. The rings are gone. Is the reaction over?
+3. Somebody shakes the dish. The rings are gone. Is the reaction over?
 :::
 
 ::: figure fig:osc-check-history {fig=p4-14-check-history width=1}

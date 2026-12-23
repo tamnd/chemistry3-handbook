@@ -14,14 +14,15 @@ title: With a teacher
 
 - **Hazard:** these mixtures have an oxidizer in them. It feeds a fire, and it stays away from everything that burns.
 - **Hazard:** they have a strong acid in them. It causes severe burns of the skin and serious damage to the eyes [@pubchem2026].
-- **Hazard:** the kind of Briggs and Rauscher gives off iodine at the end [@wikipediabriggsrauscher2026]. The vapour irritates eyes and lungs, so the teacher works in a fume hood.
+- **Hazard:** iodine forms in the kind of Briggs and Rauscher [@wikipediabriggsrauscher2026], and bromine in the Belousov-Zhabotinsky kind [@wikipediabz2026]. The vapours harm eyes and lungs. The teacher works in a fume hood with both kinds, also with the flat dish.
 - **Wear:** goggles that close at the sides, a coat, and the gloves that the instruction names.
 - **In an eye:** rinse at once with running water, take out contact lenses, and let somebody call the emergency number while you go on rinsing. Do not stop until they tell you.
+- **On the skin or the clothes:** take off the wet clothes at once and rinse the skin with much running water, for at least 30 minutes [@pubchem2026]. Somebody calls the emergency number while the rinsing goes on.
 - **Throw away:** the laboratory collects everything. Nothing goes down the sink.
 
 :::
 
-**What one sees.** In a stirred beaker the colour changes as a whole. The kind of Briggs and Rauscher goes from colourless to amber, then all at once to dark blue. The blue fades, and it begins again, about ten times. At the end it stays dark blue [@wikipediabriggsrauscher2026]. In a flat dish that nobody stirs, the Belousov-Zhabotinsky kind makes spots, then rings and spirals. Shake the dish, and the pattern is gone. After a while new spots come [@wikipediabz2026].
+**What one sees.** In a stirred beaker the colour changes as a whole. The kind of Briggs and Rauscher goes from colourless to amber, then all at once to dark blue. The blue fades, and it begins again, about ten times. At the end it stays dark blue [@wikipediabriggsrauscher2026]. In a flat dish that nobody stirs, the Belousov-Zhabotinsky kind makes spots, then rings and spirals. When the teacher moves the dish, the pattern is gone. After a while new spots come [@wikipediabz2026].
 
 ::: figure fig:osc-teacher {fig=p4-14-teacher-page-swing width=1}
 Waves in a dish, seen from above. The corners are places where two waves met.
