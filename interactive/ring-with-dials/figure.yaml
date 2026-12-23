@@ -37,24 +37,24 @@ readout:
     unit: "1/s"
     digits: 3
   - key: a
-    label: {en: "Share of A at rest", vi: "Phần của A khi đã yên"}
+    label: {en: "Share of A at rest", vi: "Phần A khi đứng yên"}
     unit: "%"
     digits: 0
   - key: b
-    label: {en: "Share of B at rest", vi: "Phần của B khi đã yên"}
+    label: {en: "Share of B at rest", vi: "Phần B khi đứng yên"}
     unit: "%"
     digits: 0
   - key: c
-    label: {en: "Share of C at rest", vi: "Phần của C khi đã yên"}
+    label: {en: "Share of C at rest", vi: "Phần C khi đứng yên"}
     unit: "%"
     digits: 0
 say:
   ring:
     en: "The ring demands {ac} for the way from A to C. With any other value a stream would run round the ring for ever. At rest there are {a} A, {b} B and {c} C."
-    vi: "Vòng tròn đòi hỏi {ac} cho đường từ A sang C. Với giá trị khác, sẽ có một dòng chạy mãi quanh vòng. Khi đã yên có {a} A, {b} B và {c} C."
+    vi: "Cái vòng đòi hỏi {ac} cho chiều từ A sang C. Với mọi giá trị khác, sẽ có một dòng chạy mãi quanh vòng. Khi đứng yên có {a} A, {b} B và {c} C."
   fast:
     en: "The ring demands {ac} for the way from A to C, more than any dial can give. At rest there are {a} A, {b} B and {c} C."
-    vi: "Vòng tròn đòi hỏi {ac} cho đường từ A sang C, lớn hơn mọi giá trị mà thanh trượt có thể cho. Khi đã yên có {a} A, {b} B và {c} C."
+    vi: "Cái vòng đòi hỏi {ac} cho chiều từ A sang C, lớn hơn mọi giá trị mà thanh trượt có thể cho. Khi đứng yên có {a} A, {b} B và {c} C."
 # By hand: 0.80 x 0.30 x 0.10 / (0.20 x 0.60) = 0.20, and A : B : C = 1 : 4 : 2.
 checks:
   - in: {ab: 0.8, ba: 0.2, bc: 0.3, cb: 0.6, ca: 0.1}
