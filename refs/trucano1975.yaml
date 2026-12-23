@@ -11,3 +11,5 @@ url: https://www.crystallography.net/cod/9011577.html
 accessed: 2026-12-23
 open: false
 note: We read the file of the crystal in the Crystallography Open Database, entry 9011577, and not the paper. The file gives a = 2.464 and c = 6.711 angstroms, and carbon atoms at 0, 0, 1/4 and at 1/3, 2/3, 1/4.
+uses:
+  Q1/12: "The side of the cell of graphite, from which the bond of 142.1 pm follows."

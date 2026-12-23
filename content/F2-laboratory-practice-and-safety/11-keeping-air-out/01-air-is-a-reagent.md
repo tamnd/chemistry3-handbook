@@ -80,6 +80,8 @@ These two cubes are no invention. The law tests a powder in these two sizes, in 
 
 You can meet such a heap in a home. Linseed oil, which makes wood shine, dries because it takes up oxygen, and that gives off heat. On a table the heat is gone at once. In a heap of oily rags in a corner it stays, and such heaps start fires in homes and workshops. A safety office of a university gives the way out. The rags are spread flat, one by one, outdoors on concrete or on a metal rack. They lie out of the sun, with their corners held down against the wind, until they are dry and hard. After that they can be thrown away [@woolington2018]. While they are wet with oil, they never lie in a heap, and never in a bin with other waste. One layer has much surface and little inside.
 
+The paper from a lab with a little cooking oil goes another way. Make it wet with water, so that it stays cool, and close it in a bag, so that little air gets in. Then it goes into the bin, away from anything hot. This is a rule of this book for a few sheets of kitchen paper, and not for rags with linseed oil.
+
 ## Four sentences under one flame {#sec:air-labels}
 
 How does a chemist know that a bottle holds such a substance? Look at the four labels of @fig:air-labels and find what is the same on all of them.

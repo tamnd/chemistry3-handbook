@@ -1,0 +1,4 @@
+"number of pairs": "số cặp"
+"gap between the two results, in steps of 0.001 percent": "hai kết quả cách nhau, tính bằng bước 0,001 phần trăm"
+"both equal": "bằng nhau"
+"A histogram of the gap between the two results of a spot, in steps of 0.001 percent. Four pairs have no gap, and this bar is red. Then come 5, 11, 9, 6, 8 and 3 pairs with gaps of 1 to 6 steps, none with 7 or 8, and two each with 9 and 10.": "Biểu đồ tần số của khoảng cách giữa hai kết quả ở một điểm, tính bằng bước 0,001 phần trăm. Bốn cặp không cách nhau bước nào, và cột này màu đỏ. Tiếp theo là 5, 11, 9, 6, 8 và 3 cặp cách nhau từ 1 đến 6 bước, không cặp nào cách 7 hoặc 8 bước, và ở 9 và 10 bước có hai cặp mỗi cột."

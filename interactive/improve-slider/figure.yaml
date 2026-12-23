@@ -2,14 +2,14 @@
 # The still picture is figs/A1/a1-01-improve-slider.py.
 inputs:
   - key: sampling
-    label: {en: "Scatter of the sampling", vi: "Độ tản do lấy mẫu"}
+    label: {en: "Scatter of the sampling", vi: "Độ phân tán do lấy mẫu"}
     unit: "%"
     min: 0
     max: 6
     step: 0.1
     start: 5
   - key: method
-    label: {en: "Scatter of the method", vi: "Độ tản do phương pháp"}
+    label: {en: "Scatter of the method", vi: "Độ phân tán do phương pháp"}
     unit: "%"
     min: 0
     max: 6
@@ -27,10 +27,10 @@ readout:
 say:
   sampling:
     en: "The sampling is more than three times the method. A better instrument changes nothing that you can see."
-    vi: "Độ tản do lấy mẫu lớn hơn ba lần độ tản của phương pháp. Máy đo tốt hơn không thay đổi được gì thấy rõ."
+    vi: "Độ phân tán do lấy mẫu lớn hơn ba lần độ phân tán của phương pháp. Thiết bị tốt hơn không thay đổi được gì thấy rõ."
   method:
     en: "The method is more than three times the sampling. Now a better method pays, and a larger sample does not."
-    vi: "Độ tản của phương pháp lớn hơn ba lần độ tản do lấy mẫu. Lúc này cần phương pháp tốt hơn, mẫu lớn hơn không giúp gì."
+    vi: "Độ phân tán của phương pháp lớn hơn ba lần độ phân tán do lấy mẫu. Lúc này cần phương pháp tốt hơn, mẫu lớn hơn không giúp gì."
   both:
     en: "Both sides count. Begin with the longer one."
     vi: "Cả hai cạnh đều đáng kể. Hãy bắt đầu với cạnh dài hơn."

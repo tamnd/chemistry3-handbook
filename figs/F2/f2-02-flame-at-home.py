@@ -25,6 +25,6 @@ def flame_at_home(a, b, d):
     pictogram(d, 0, 1.6, 0.85, "GHS02")
     for c, code in ((a, "H222"), (b, "H225"), (d, "H220")):
         w = SAY[code].split(" ")
-        k = 2
+        k = 1 if code == "H220" else 2
         c.text((0, -0.35), " ".join(w[:k]), gap=0)
         c.text((0, -0.76), " ".join(w[k:]), gap=0)

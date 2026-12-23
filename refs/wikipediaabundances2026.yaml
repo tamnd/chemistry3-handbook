@@ -1,0 +1,11 @@
+key: wikipediaabundances2026
+type: web
+title: "Abundances of the elements (data page)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Abundances_of_the_elements_(data_page)"
+accessed: 2026-12-23
+open: true
+note: "The columns for the crust of the Earth and for sea water from the CRC Handbook."
+uses:
+  I1/05: "The five metals in the crust and in the sea."
