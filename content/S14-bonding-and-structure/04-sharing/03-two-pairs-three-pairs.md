@@ -80,7 +80,7 @@ The usual reason for the weak N-N bond is the lone pairs. Each nitrogen atom has
 
 ## The gas that does nothing {#sec:shr-gas-that-does-nothing}
 
-Of 100 molecules in dry air about 78 are $\ce{N2}$ and 21 are $\ce{O2}$. When a candle burns, it uses the oxygen. Nearly all of the nitrogen goes through the flame and comes out as it was. @fig:shr-nitrogen-does-nothing shows a reason. To begin with nitrogen you must first pay for its bond, and that is nearly twice the price of the bond in oxygen.
+Of 100 molecules in dry air about 78 are $\ce{N2}$ and 21 are $\ce{O2}$. When a candle burns, it uses some of the oxygen. Nearly all of the nitrogen goes through the flame and comes out as it was. @fig:shr-nitrogen-does-nothing shows a reason. To begin with nitrogen you must first pay for its bond, and that is nearly twice the price of the bond in oxygen.
 
 ::: figure fig:shr-nitrogen-does-nothing {fig=s14-04-nitrogen-does-nothing width=1}
 Left, 100 molecules of dry air. Right, the price of the bond in each kind of molecule. Argon has single atoms and no bond.
@@ -120,7 +120,7 @@ The two halves of a π bond belong to one pair. They are not two bonds.
 
 ::: check chk:two-pairs-three-pairs
 1. Draw formaldehyde, $\ce{H2CO}$, with the four steps. Carbon is in the middle. Which bond is a double bond?
-2. The bond between C and O has 142.7 pm in methanol and 120.5 pm in formaldehyde. What does your drawing say to these two numbers?
+2. The bond between C and O has 142.7 pm in methanol and 120.5 pm in formaldehyde. What does your drawing say about these two numbers?
 3. The third pair between two carbon atoms adds 2.29 eV. Is a triple bond three times as dear as a single one?
 4. How many σ bonds and how many π bonds are in $\ce{O=C=O}$?
 :::

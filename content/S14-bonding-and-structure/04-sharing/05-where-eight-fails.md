@@ -64,7 +64,7 @@ A liquid with all its electrons in pairs does not do this. So the drawing of $\c
 *"Atoms join because they want eight electrons, and without eight there is no molecule."* Many students use the eight as the reason for all bonds [@taber1998]. @sec:where-eight-fails has the test of it.
 
 - $\ce{H2}$ has two electrons around each atom, and it is a molecule with a strong bond.
-- NO has seven around nitrogen, $\ce{BF3}$ has six around boron, and both are sold in steel bottles.
+- NO has seven around nitrogen, $\ce{BF3}$ has six around boron, and both exist. They are poisonous gases, and only trained people work with them.
 - A bond holds because nuclei pull on electrons. This pull does not know how many electrons there are.
 
 If you take the eight for a law, you will repair molecules that are not broken, as in @fig:shr-misconception-eight-is-a-law.

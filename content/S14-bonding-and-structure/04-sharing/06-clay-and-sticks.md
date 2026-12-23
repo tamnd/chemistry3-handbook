@@ -6,7 +6,7 @@ title: Clay and sticks
 
 ## The question {#sec:shr-clay-question}
 
-You have two balls for carbon, six for hydrogen and one for oxygen. How many different molecules can you build from them, if no place for a bond stays free?
+You have two balls for carbon, six for hydrogen and one for oxygen. Each molecule must use all nine balls, and no place for a bond stays free. How many different molecules can you build?
 
 Write down your prediction before you touch the clay: ______ molecules.
 
@@ -17,6 +17,7 @@ The balls are atoms, and a toothpick is a shared pair. Each ball has as many mar
 ::: safety
 
 - **Sharp sticks:** a toothpick can hurt an eye. It never points at a face, and nobody walks around with one in the hand. Put the ball on the table and push the stick down into it. Do not hold the ball in your other hand.
+- **A second ball:** now a free point looks up. Hold the second ball at its sides, never with your palm over the place where the point can come out. Turn the model so that no point looks at your face, and do not bend over it.
 - **An adult** is beside you if you are under 14. The adult counts the toothpicks.
 - **Small child:** a small child can choke on a ball of clay and get hurt by a stick. So no child under six years is in the room, also not a brother or sister who only looks on.
 - **Count:** take 20 toothpicks, no more. They are enough. Do not break them. Count sticks and balls at the start and at the end. None stays on the floor.
@@ -24,7 +25,7 @@ The balls are atoms, and a toothpick is a shared pair. Each ball has as many mar
 - **Wear:** nothing special. You do not need safety glasses when nobody bends, breaks or throws a stick.
 - **At the end:** wash your hands.
 - **Throw away:** put the sticks into a closed box or a bag before they go into the bin, so that nobody gets hurt. The clay goes back into its pack.
-- **If something goes wrong:** if a stick goes into an eye, do not pull it out and do not rub. If a person has a piece in the throat and cannot breathe or speak, act at once. In both cases call the emergency number of your country. Write the number here before you start: ______
+- **If something goes wrong:** if a stick goes into an eye, do not pull it out and do not rub. If a person has a piece in the throat and cannot breathe or speak, act at once. If a person has swallowed a stick or a piece of it, do not make them vomit. In all three cases call the emergency number of your country at once. Write the number here before you start: ______
 
 :::
 
@@ -55,10 +56,10 @@ The four kinds of balls with their marks, and $\ce{H2O}$ as a first model. One s
 
 **The search.**
 
-1. Lay out two C, six H and one O. Build one molecule. Draw it.
+1. Lay out two C, six H and one O. Build one molecule that uses all nine balls. Draw it.
 2. Leave it on the table. Lay out the same nine balls again, and look for a second molecule that is different.
 3. Turn both models. If you can turn one so that it looks like the other, they are the same.
-4. Look for a third one. Write down what you tried. Then take the models apart.
+4. Take the second model apart. Look for a third molecule with its nine balls. Write down what you tried. Then take everything apart.
 5. Now make four balls of a new colour for chlorine. Each of these has one mark. Take two C, four H and two Cl for one model. How many different molecules are there? Work without help first, then compare with a friend.
 
 **Your result.**

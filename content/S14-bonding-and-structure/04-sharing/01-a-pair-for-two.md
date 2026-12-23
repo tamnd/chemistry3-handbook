@@ -70,7 +70,7 @@ You do not have to learn these numbers by heart. In @fig:shr-how-many-bonds they
 The number of bonds that an atom makes in most of its small molecules. Neon and helium make none.
 :::
 
-Why does it stop there? A fifth pair on carbon would have to go into the next shell. An electron there is far from the nucleus and is held weakly, as the prices in volume S13 show. So a fifth bond pays too little. The eight is the place where the good places are used up. It is no aim of the atom.
+Why does it stop there? A fifth pair on carbon would have to go into the next shell. An electron there is far from the nucleus and is held weakly, as the prices in volume S13 show. So a fifth bond pays too little. At eight the good places are used up. The eight is no aim of the atom.
 
 ## One step further: the formula from the valences {#sec:shr-formula-from-valences}
 

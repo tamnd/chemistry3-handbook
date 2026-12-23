@@ -183,7 +183,7 @@ The dots at the two ends look equal. They do not tell which of the two pairs is 
 :::
 
 ::: answer exr:shr-repair-a-sentence
-One good answer: "Carbon has four outer electrons and room for four more near its nucleus. Each shared pair is pulled by two nuclei, and this gives energy out. A fifth pair would have to sit far outside, where the pull is weak."
+One good answer: "Carbon has four outer electrons and room for four more near its nucleus. Each shared pair is pulled by two nuclei, and so energy comes out. A fifth pair would have to sit far outside, where the pull is weak."
 :::
 
 ::: solution exr:shr-repair-a-sentence

@@ -35,7 +35,7 @@ The clouds of $\ce{N2}$, $\ce{O2}$ and $\ce{CO2}$ in this chapter are computed, 
 ## For teachers
 
 ::: note {for=teachers}
-Students can draw a Lewis structure and still not read a property of the substance from it [@cooper2010]. A later survey of 3203 students asked which information they expect to find in such a drawing [@cooper2012]; of this paper we read the summary only. So each section here ends with a question *to* the drawing.
+Students at all levels still have trouble with drawing Lewis structures, and many do not connect the skill with the reasons for learning it [@cooper2010]; we read the abstract only. A later survey of 3203 students asked which information they expect to find in such a drawing [@cooper2012]; of this paper we read the summary only. So each section here ends with a question *to* the drawing.
 
 The idea that atoms join because they need eight electrons is one of the best studied wrong ideas in chemistry [@taber1998], and we read only the summary here too. @mis:shr-eight-is-a-law has three tests. The idea that energy comes out when a bond breaks is close to it, and its roots are described in an open paper [@cooper2013].
 

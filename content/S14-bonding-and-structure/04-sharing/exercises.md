@@ -69,7 +69,7 @@ Carbon monoxide holds on to the iron in blood with a lone pair. Draw CO and meth
 :::
 
 ::: exercise exr:shr-repair-a-sentence {level=2 kind=context}
-"Carbon makes four bonds because it needs eight electrons." Write this sentence new, so that it says what pulls on what. Then say what the eight is good for.
+"Carbon makes four bonds because it needs eight electrons." Write this sentence again, so that it says what pulls on what. Then say what the eight is good for.
 :::
 
 ## Longer ones
@@ -79,7 +79,7 @@ Find all molecules with the formula $\ce{C3H8O}$, and draw them. How do you know
 :::
 
 ::: exercise exr:shr-two-brown-molecules {level=3 kind=computation views=true}
-$\ce{NO2}$ has 17 electrons, and two of these molecules can join. Draw $\ce{N2O4}$, with the two nitrogen atoms next to each other. Where do the two single electrons go? The N-N bond is 178 pm long. Compare it with hydrazine. What does the drawing not foretell?
+$\ce{NO2}$ has 17 electrons, and two of these molecules can join. Draw $\ce{N2O4}$, with the two nitrogen atoms next to each other. Where do the two single electrons go? The N-N bond is 178 pm long [@nistgeometry2022]. Compare it with hydrazine. What does the drawing not foretell?
 :::
 
 ::: exercise exr:shr-one-and-a-half {level=3 kind=estimation}

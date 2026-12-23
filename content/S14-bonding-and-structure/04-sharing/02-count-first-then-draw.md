@@ -22,7 +22,7 @@ The rule is a count that often comes out. It is no reason for a bond, and @sec:w
 1. *Count.* Add up the outer electrons of all atoms.
 2. *Join.* Draw one line between each two neighbours. Each line uses 2 electrons.
 3. *Fill the outside.* Give lone pairs to the atoms at the edge, until each has eight. A hydrogen atom is full with its one line.
-4. *Fill the middle.* Give the electrons that are left to the atom in the middle. If none are left and it has fewer than eight, move a lone pair of a neighbour in, as one more line.
+4. *Fill the middle.* Give the electrons that are left to the atom in the middle. Then count around it. If it has fewer than eight, move a lone pair of a neighbour in, as one more line.
 
 Then count the drawing: 2 for each line and 1 for each dot. The sum must be the number of step 1.
 
@@ -53,7 +53,7 @@ In @fig:shr-lewis-in-four-steps four more molecules go through the same steps. I
 The same four steps for four molecules. The number in each cell is what is left in your hand after the step. On the web page you choose a molecule and set the pairs yourself.
 :::
 
-Step 4 has a second half: "If none are left". You do not need it for molecules in which each two neighbours share one pair. It has its great day in @sec:two-pairs-three-pairs.
+Step 4 has a second half: "If it has fewer than eight". You do not need it for molecules in which each two neighbours share one pair. It has its great day in @sec:two-pairs-three-pairs.
 
 ## Look for the lone pairs {#sec:shr-look-for-the-lone-pairs}
 
@@ -91,7 +91,7 @@ Is water straight or bent? A Lewis structure does not know. @fig:shr-not-a-shape
 One Lewis structure, drawn in three ways. The lines say who holds whom, and nothing about angles.
 :::
 
-What is such a drawing good for, then? For more than it seems. Many students learn to draw it and do not see what it tells about a substance [@cooper2010]. So ask it a question each time. How many bonds are there? Where are the lone pairs? The next chapters live on these two answers.
+What is such a drawing good for, then? For more than it seems. Students still have trouble with these drawings, and many do not connect them with the reasons for learning them [@cooper2010]. So ask the drawing a question each time. How many bonds are there? Where are the lone pairs? The next chapters live on these two answers.
 
 ## One step further: ions {#sec:shr-four-steps-for-ions}
 

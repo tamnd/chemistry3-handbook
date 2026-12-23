@@ -33,7 +33,7 @@ From a formula to a drawing in four steps, with the check at the end. On the rig
 Close the book, and answer them a day from now. The section to go back to is in brackets.
 
 1. In $\ce{Cl2}$ each atom counts 8. Why has the molecule 14 outer electrons and not 16? (@sec:shr-count-from-both-sides)
-2. What do you do in step 4 when no electrons are left and the middle atom has only six? (@sec:shr-the-four-steps)
+2. What do you do in step 4 when the middle atom has only six electrons and none are left in your hand? (@sec:shr-the-four-steps)
 3. How can you see from a drawing that ethanol and dimethyl ether are two substances? (@sec:shr-one-formula-two-molecules)
 4. Why does the second pair between two carbon atoms add less than the first one? (@sec:shr-which-costs-more)
 5. Which of the four bonds in $\ce{NH4+}$ is the dative one? (@sec:both-from-one)
