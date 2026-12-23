@@ -6,6 +6,6 @@ year: 2026
 url: https://bmrb.io
 accessed: 2026-12-23
 open: true
-note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md and in data/A2/bmrb-carvacrol/CITATION.md. The page on the data policy was read, too."
+note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md, data/A2/bmrb-combs/CITATION.md and data/A2/bmrb-carvacrol/CITATION.md. The page on the data policy was read, too."
 uses:
   A2/11: "Record bmse001154, carvacrol: the proton and carbon spectra and three maps, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, and the page on the data policy. Read on 2026-12-23."

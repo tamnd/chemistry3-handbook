@@ -9,23 +9,23 @@ inputs:
     start: 1
 readout:
   - key: fast
-    label: {en: "Frequency of the second tone", vi: "Tần số của âm thứ hai"}
+    label: {en: "Frequency of the second tone", vi: "Tần số của nốt thứ hai"}
     unit: "Hz"
     digits: 2
   - key: gap
-    label: {en: "Time from one loud moment to the next", vi: "Thời gian giữa hai lúc to liền nhau"}
+    label: {en: "Time from one loud moment to the next", vi: "Thời gian từ một lúc to đến lúc to kế tiếp"}
     unit: "s"
     digits: 2
 say:
   same:
     en: "Both tones have 10 Hz. They stay in step for ever, and there is no beat. The time is not defined here."
-    vi: "Hai âm cùng 10 Hz. Chúng luôn đồng pha nên không có phách. Ở đây khoảng thời gian không xác định."
+    vi: "Cả hai nốt có 10 Hz. Chúng luôn cùng nhịp nên không có phách. Ở đây khoảng thời gian không xác định."
   beat:
     en: "The sum is loud every {gap} s, and silent {half} s after each loud moment. In between the second tone gains one whole swing."
-    vi: "Tổng to lên sau mỗi {gap} s, và im {half} s sau mỗi lúc to. Trong thời gian đó âm thứ hai đi trước đúng một dao động."
+    vi: "Cứ {gap} s tổng lại to lên một lần, và nó im {half} s sau mỗi lúc to. Giữa hai lúc to, nốt thứ hai đi trước đúng một lần dao động."
   quick:
     en: "The beat comes every {gap} s. Only a few swings fit between two loud moments, and it gets hard to call this a tone that swells."
-    vi: "Phách lặp lại sau mỗi {gap} s. Giữa hai lúc to chỉ có vài dao động, nên khó còn gọi đây là một âm to dần rồi nhỏ dần."
+    vi: "Phách lặp lại sau mỗi {gap} s. Giữa hai lúc to chỉ có vài lần dao động, nên khó còn gọi đây là một nốt to dần rồi nhỏ dần."
 # By hand: the beat has the frequency d, so its period is 1/d. For d = 1 it is 1 s, for 2.5 Hz 0.4 s, and for 4 Hz 0.25 s.
 checks:
   - in: {d: 0}

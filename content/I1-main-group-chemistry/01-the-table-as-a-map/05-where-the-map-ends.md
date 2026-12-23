@@ -78,7 +78,7 @@ The four halogens above astatine, the line through the last two, the window from
 
 Here are the five places, as promised. Mark them on your own map.
 
-1. **Hydrogen.** It has no family. It stands above lithium for its one electron, and it is no metal (@sec:fam-hydrogen, and Chapter 3).
+1. **Hydrogen.** It has no family. It stands above lithium for its one electron, and it is no metal (@sec:fam-hydrogen, and Chapter 4).
 2. **The first members,** row 2 from boron to fluorine. They are small, with strong double bonds and room for four.
 3. **Row 4 behind the ten,** gallium to bromine. Ten d electrons hide the nucleus badly.
 4. **Row 6 behind the fourteen,** thallium to bismuth and on. The f electrons hide it worse still, and fast electrons near a heavy nucleus do the rest.
