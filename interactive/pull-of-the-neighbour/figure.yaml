@@ -1,0 +1,34 @@
+# A2, chapter 7. The shift of a CH3 group as the straight line through the four halogens gives it, with the electronegativity on the scale of Pauling.
+# The thickness of the cloud is a drawing and no computed density. The still picture is figs/A2/a2-07-halogens-in-a-row.py.
+inputs:
+  - key: pull
+    label: {en: "Electronegativity of the neighbour", vi: "Độ âm điện của nguyên tử hàng xóm"}
+    min: 2.5
+    max: 4
+    step: 0.02
+    start: 3.16
+readout:
+  - key: shift
+    label: {en: "Shift on the line of the halogens", vi: "Độ chuyển dịch theo đường thẳng của các halogen"}
+    unit: "ppm"
+    digits: 1
+say:
+  carbon:
+    en: "You are to the left of iodine on the scale of the pull. For carbon, 2.55, the line gives 2.0, and a CH₃ on a chain is measured at 0.8. The line fails here."
+    vi: "Lực kéo ở đây yếu hơn của iodine. Với carbon, 2,55, đường thẳng cho 2,0, còn CH₃ trên mạch đo được 0,8. Đường thẳng không đúng ở đây."
+  oxygen:
+    en: "This is the pull of oxygen, 3.44. The line gives 3.4, and a CH₃ on the O of an alcohol is measured at 3.3."
+    vi: "Đây là lực kéo của oxygen, 3,44. Đường thẳng cho 3,4, còn CH₃ trên O của alcohol đo được 3,3."
+  line:
+    en: "More pull, a thinner cloud, less shielding: the signal walks to the left."
+    vi: "Kéo mạnh hơn, đám mây mỏng hơn, chắn ít hơn: tín hiệu đi sang trái."
+# By hand from the least squares line through (2.66, 2.2), (2.96, 2.7), (3.16, 3.0) and (3.98, 4.3): 1.585314977055 x - 2.007154776804.
+checks:
+  - in: {pull: 2.54}
+    out: {shift: 2.019545264914, say: carbon}
+  - in: {pull: 3.16}
+    out: {shift: 3.002440550688, say: line}
+  - in: {pull: 3.44}
+    out: {shift: 3.446328744264, say: oxygen}
+  - in: {pull: 4}
+    out: {shift: 4.334105131414, say: line}

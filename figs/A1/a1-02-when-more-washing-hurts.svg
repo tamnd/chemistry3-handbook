@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.43pt" height="190.87pt" viewBox="0 0 365.43 190.87">
 <!-- figure a1-02-when-more-washing-hurts from figs/A1/a1-02-when-more-washing-hurts.py, function hurts; fig:sep-wash-hurts -->
-<metadata id="m3-figure">{"name": "a1-02-when-more-washing-hurts", "source": "figs/A1/a1-02-when-more-washing-hurts.py", "function": "hurts", "labels": ["fig:sep-wash-hurts"], "sha256": "6df794bbfccdd414c77d2aeb98e5b310a0a3ae6538c73be9629553e10d8e4649", "kind": "graph", "alt": "Errors in percent against the number of washes from 1 to 8. The dirt falls fast to nothing. The loss of the solid rises in a straight line, 0.15 percent for each wash. The sum is smallest at three washes, 0.52 percent, and rises after that."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-when-more-washing-hurts", "source": "figs/A1/a1-02-when-more-washing-hurts.py", "function": "hurts", "labels": ["fig:sep-wash-hurts"], "sha256": "d822bea4d5957e316c9d7c00040d57582ae4f93772d8ff9ea5f35ca92793c4d1", "kind": "graph", "alt": "Errors in percent against the number of washes from 1 to 8. The dirt falls fast to nothing. The loss of the solid rises in a straight line, 0.15 percent for each wash. The sum is smallest at three washes, 0.52 percent, and rises after that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

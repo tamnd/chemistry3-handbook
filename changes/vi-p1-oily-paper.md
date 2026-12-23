@@ -1,0 +1,1 @@
+- Safety: In the Vietnamese P1, the kit page and the lab of Section 14.8 now say, as the English text does, that paper with oil on it is made wet with water, closed in a bag, and put into the bin away from anything hot. Before, they said only "into the bin".

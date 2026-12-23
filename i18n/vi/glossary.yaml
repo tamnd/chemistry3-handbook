@@ -457,6 +457,36 @@ entries:
     vi: đạo hàm
     home: F1
     source: GDPT 2018
+  - en: linear approximation
+    vi: phép gần đúng tuyến tính
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: loss of digits
+    vi: mất chữ số
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: cancellation
+    vi: triệt tiêu
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Taylor series
+    vi: chuỗi Taylor
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stiffness
+    vi: độ cứng
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Morse curve
+    vi: đường cong Morse
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
   - en: integral
     vi: tích phân
     home: F1
@@ -535,6 +565,56 @@ entries:
     home: F1
     source: GDPT 2018
     note: the programme of informatics also has phân phối nhị thức; phân bố is the word of the mathematics programme and of TCVN
+  - en: probability
+    vi: xác suất
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: independent results
+    vi: các kết quả độc lập
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: factorial
+    vi: giai thừa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Pascal's triangle"
+    vi: tam giác Pascal
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Stirling's formula"
+    vi: công thức Stirling
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: "Boltzmann's law"
+    vi: định luật Boltzmann
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bell curve
+    vi: đường cong hình chuông
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: drunken walk
+    vi: chuyến đi của người say rượu
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: plate number
+    vi: số đĩa
+    home: F1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: atom matrix
     vi: ma trận nguyên tử
     home: F1
@@ -597,6 +677,11 @@ entries:
     home: F2
     source: choice of this project
     note: "a series of dilutions is dãy pha loãng. No textbook was opened for this term yet"
+  - en: quantitative transfer
+    vi: chuyển định lượng
+    home: F2
+    source: choice of this project
+    note: "all of a weighed solid or its solution goes into the flask. No textbook was opened for this term yet"
   - en: layers of protection
     vi: các lớp bảo vệ
     home: F2
@@ -753,6 +838,16 @@ entries:
     home: F3
     source: TCVN
     note: "the word of TCVN 6165:2009, as the guide AGL 05 of the accreditation office (2022, in Vietnamese and English) gives it"
+  - en: propagation of uncertainty
+    vi: sự lan truyền độ không đảm bảo
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: correlated uncertainties
+    vi: độ không đảm bảo tương quan
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: base unit
     vi: đơn vị cơ bản
     home: F3
@@ -2469,11 +2564,6 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: Gibbs-Duhem law
     vi: định luật Gibbs-Duhem
-    home: P3
-    source: choice of this project
-    note: "no textbook was opened for this term yet"
-  - en: surface tension
-    vi: sức căng bề mặt
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"

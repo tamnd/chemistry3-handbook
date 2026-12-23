@@ -65,7 +65,7 @@ The last one of the family is the sad one. Radon comes from uranium too, by way 
 How radon gets into a house: through cracks and gaps from the soil. A small box in the cellar collects its traces for some weeks and goes to a laboratory.
 :::
 
-The good news in @fig:nob-radon is the box. You cannot smell radon, but a cheap test finds it, and a fan or a sealed floor helps [@eparadonwhat2026]. Volume P5 has the numbers. If you live in a region with much granite, ask your town if it has a map.
+The good news in @fig:nob-radon is the box. You cannot smell radon, but a cheap test finds it, and a fan or a sealed floor helps [@eparadonwhat2026]. Volume P10 has the numbers. If you live in a region with much granite, ask your town if it has a map.
 
 ::: figure fig:nob-check-balloon {fig=i1-12-check-helium-balloon width=0.95}
 For the check. Three balloons burst, one with helium, one with argon and one with carbon dioxide.

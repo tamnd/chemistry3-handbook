@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="183.67pt" viewBox="0 0 376.97 183.67">
 <!-- figure a1-02-two-layers from figs/A1/a1-02-two-layers.py, function layers; fig:sep-two-layers -->
-<metadata id="m3-figure">{"name": "a1-02-two-layers", "source": "figs/A1/a1-02-two-layers.py", "function": "layers", "labels": ["fig:sep-two-layers"], "sha256": "b164bc2f2fd957cfa188ca8617baa937746f74ce180ec5024480c4470f46ea7d", "kind": "particles", "alt": "Four tubes. In the first one there is only water with 64 dots of a dye. In the others a layer of fresh oil floats on the water and holds most of the dots: 48, then 12, then 3. In the water 16, 4 and 1 dots are left."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-two-layers", "source": "figs/A1/a1-02-two-layers.py", "function": "layers", "labels": ["fig:sep-two-layers"], "sha256": "4f6ed6bdefddaf5ce14b05c13de0b8cabcc3d82450886d94a130180406128064", "kind": "particles", "alt": "Four tubes. In the first one there is only water with 64 dots of a dye. In the others a layer of fresh oil floats on the water and holds most of the dots: 48, then 12, then 3. In the water 16, 4 and 1 dots are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
