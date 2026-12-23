@@ -14,3 +14,4 @@ open: true
 note: The paper of 1877 in English, with comments of the translators. Pages 1977 and 1978 count seven molecules with seven portions of energy. We read these pages and the introduction.
 uses:
   P6/01: "Boltzmann counts the ways of seven molecules in 1877 and draws slips of paper from an urn."
+  P6/02: "Boltzmann shares seven portions of energy among seven molecules and counts the ways."

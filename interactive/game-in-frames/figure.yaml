@@ -1,0 +1,40 @@
+# P6, chapter 2. The game of the chapter with ten players and 30 squares, one draw after the other. The pairs of digits are those of
+# the table in Section 2.7, so nothing is drawn at random here. The still picture is figs/P6/p6-02-game-in-frames.py.
+inputs:
+  - key: draws
+    label: {en: "Draws", vi: "Số lượt rút"}
+    min: 0
+    max: 380
+    step: 1
+    start: 0
+readout:
+  - key: empty
+    label: {en: "Players with nothing", vi: "Số người không có mảnh nào"}
+    digits: 0
+  - key: most
+    label: {en: "Squares of the richest player", vi: "Số mảnh của người giàu nhất"}
+    digits: 0
+  - key: idle
+    label: {en: "Draws in which nothing moved", vi: "Số lượt không có gì chuyển"}
+    digits: 0
+say:
+  start:
+    en: "The even start. It is one way of 211 915 132."
+    vi: "Khởi đầu chia đều. Đó là một cách trong 211 915 132 cách."
+  early:
+    en: "The even start falls apart. No draw favours anybody, and still the columns grow apart."
+    vi: "Sự chia đều tan dần. Không lượt rút nào thiên vị ai, vậy mà các cột ngày càng chênh nhau."
+  late:
+    en: "The players change places, and the picture as a whole stays uneven."
+    vi: "Những người chơi đổi chỗ cho nhau, còn bức tranh chung vẫn không đều."
+checks:
+  - in: {draws: 0}
+    out: {empty: 0, most: 3, idle: 0, say: start}
+  - in: {draws: 10}
+    out: {empty: 1, most: 5, idle: 1, say: early}
+  - in: {draws: 50}
+    out: {empty: 2, most: 8, idle: 9, say: early}
+  - in: {draws: 200}
+    out: {empty: 4, most: 9, idle: 54, say: late}
+  - in: {draws: 380}
+    out: {empty: 2, most: 8, idle: 112, say: late}

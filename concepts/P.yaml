@@ -1386,13 +1386,13 @@
     vi: thừa số Boltzmann
   forms:
     en: [Boltzmann factors]
-  home: P6/02-the-boltzmann-factor
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
   prerequisites: [microstate, entropy, energy-level]
 - id: boltzmann-distribution
   term:
     en: Boltzmann distribution
     vi: phân bố Boltzmann
-  home: P6/02-the-boltzmann-factor
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
   prerequisites: [boltzmann-factor, most-probable-distribution]
 - id: canonical-ensemble
   term:
