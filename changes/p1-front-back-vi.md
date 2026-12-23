@@ -1,2 +1,2 @@
 - Added: the front pages and the back pages of P1, "General Chemistry: The Structure of Matter", in Vietnamese, with the Vietnamese title of the volume and the labels of six figures.
-- Changed: in P1 Chapter 1 in Vietnamese the uncertainty of a value is "độ không đảm bảo", as in F1, F3, F4 and P2. "ion natri" is "ion sodium" in all chapters, and the labels of Chapter 2 say "ion chloride".
+- Changed: in P1 Chapter 1 in Vietnamese the uncertainty of a value is "độ không đảm bảo", as in F1, F3, F4 and P2. "ion natri" is "ion sodium" in all chapters, and two picture descriptions of Chapter 2 say "ion chloride".
