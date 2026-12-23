@@ -1,0 +1,16 @@
+key: pauli2016
+type: article
+authors: [Guido F. Pauli, Matthias Niemitz, Jonathan Bisson, Michael W. Lodewyk, Cristian Soldi, Jared T. Shaw, Dean J. Tantillo, Jordy M. Saya, Klaas Vos, Roel A. Kleinnijenhuis, Henk Hiemstra, Shao-Nong Chen, James B. McAlpine, David C. Lankin, J. Brent Friesen]
+title: "Toward Structural Correctness: Aquatolide and the Importance of 1D Proton NMR FID Archiving"
+journal: The Journal of Organic Chemistry
+volume: 81
+number: 3
+pages: "878-889"
+year: 2016
+doi: 10.1021/acs.joc.5b02456
+url: https://doi.org/10.1021/acs.joc.5b02456
+open: true
+accessed: 2026-12-23
+note: "We read the paper in PubMed Central (PMC4746703). Its licence allows no commercial use, so we print single values and no picture."
+uses:
+  A2/13: "Shifts, couplings and maps of aquatolide, and what they can part."

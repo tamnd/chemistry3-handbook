@@ -10,10 +10,10 @@ inputs:
     start: 20
 readout:
   - key: pair
-    label: {en: "scatter of the closest two", vi: "độ tản của hai số gần nhau nhất"}
+    label: {en: "scatter of the closest two", vi: "độ phân tán của hai số gần nhau nhất"}
     digits: 2
   - key: all
-    label: {en: "scatter of all three", vi: "độ tản của cả ba số"}
+    label: {en: "scatter of all three", vi: "độ phân tán của cả ba số"}
     digits: 2
 say:
   all:

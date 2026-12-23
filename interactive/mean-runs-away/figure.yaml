@@ -26,7 +26,7 @@ say:
     vi: "Trung bình đi theo số đọc ở xa. Trung vị đứng yên."
   past:
     en: "The mean is now 2 or more above the heap of the other four. The median stays where it was."
-    vi: "Trung bình giờ cao hơn cụm bốn số kia từ 2 trở lên. Trung vị đứng yên."
+    vi: "Trung bình giờ cao hơn đám bốn số kia từ 2 trở lên. Trung vị đứng yên."
   low:
     en: "The moved reading has passed to the other side of the middle. The median has gone to a neighbour, and no farther."
     vi: "Số đọc bị dời đã sang phía bên kia. Trung vị chuyển sang số bên cạnh, và không đi xa hơn."
