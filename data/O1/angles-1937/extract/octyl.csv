@@ -1,9 +1,0 @@
-halide,partner,solvent,added_mol_per_l,sn2_percent,sn1_percent,halide_degrees,product_degrees,product_corrected_degrees,kept_percent,kept_corrected_percent
-bromide,water,60 aqueous ethanol,KOH 1.23 to 0.91,88,12,+29.78,-7.73,-8.78,-89,-93
-bromide,water,60 aqueous ethanol,HBr 0.00 to 0.31,0,100,-24.54,+2.54,+3.46,-35,-66
-bromide,water,60 aqueous ethanol,calculated,100,0,+33.80,-9.50,-9.50,-96,-96
-bromide,ethanol,60 aqueous ethanol,KOH 1.23 to 0.91,95,5,-30.28,+13.93,+15.53,-91,-95
-bromide,ethanol,60 aqueous ethanol,HBr 0.00 to 0.31,0,100,-24.54,+4.90,+6.74,-39,-74
-bromide,ethanol,60 aqueous ethanol,calculated,100,0,+33.80,-15.98,-15.98,-94,-96
-bromide,ethanol,ethanol,NaOEt 2.18 to 1.67,100,0,-24.54,+12.41,+17.10,-100,-100
-chloride,ethanol,ethanol,NaOEt 2.18 to 1.67,100,0,+29.79,-13.30,-17.10,-100,-100
