@@ -20,7 +20,7 @@ Safety glasses for two, Epsom salt and rubbing alcohol cost about 15 US dollars.
 - **Safety glasses** close at the sides. Glasses for reading are no replacement.
 - **The thermometer** has a button battery, so its lid stays closed. A small child who swallows such a battery can be badly hurt within two hours [@poisoncontrolbattery2026].
 - **Clay:** some modelling clay has wheat in it. Read the pack if somebody has an allergy.
-- **The cells:** the common kind of 1.5 V, in a holder. No cells that can be charged again, because they give a much larger current.
+- **The cells:** the common kind of 1.5 V, in a holder. No cells that can be charged again, because they give a much larger current. No metal ever joins the two ends of a cell, not even in a pocket or a drawer, because the cell and the metal can get hot enough to burn.
 
 ## Rules for every home lab
 
