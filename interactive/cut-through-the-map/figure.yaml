@@ -1,0 +1,42 @@
+# Q1, chapter 10. Two protons at 2.49283 bohr, the best distance of two unchanged 1s functions. Density of the sum:
+# (exp(-a) + exp(-b))^2 / (2 pi (1 + S)); of half an atom at each proton: (exp(-2a) + exp(-2b)) / (2 pi), with the distances a and b
+# from the protons in bohr. The line stands at the place z on the axis, with 0 in the middle. The readouts are the density added up
+# over the whole plane at z: the share of the electron in a thin slice, for one bohr of thickness.
+inputs:
+  - key: z
+    label: {en: "Place of the line, from the middle (bohr)", vi: "Vị trí của đường, tính từ giữa (bohr)"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 0.4
+readout:
+  - key: sum
+    label: {en: "Sum: electron per bohr of thickness", vi: "Tổng: phần electron trên mỗi bohr bề dày"}
+    unit: ""
+    digits: 3
+  - key: half
+    label: {en: "Half of each atom, the same", vi: "Nửa mỗi nguyên tử, cũng vậy"}
+    unit: ""
+    digits: 3
+say:
+  more:
+    en: "Near the middle the sum has more of the electron than two half atoms."
+    vi: "Gần chính giữa, tổng có nhiều electron hơn hai nửa nguyên tử."
+  equal:
+    en: "Here both have the same amount. Compare the two curves: one is higher at the axis, the other farther out."
+    vi: "Ở đây hai bên bằng nhau. Hãy so hai đường cong: một đường cao hơn ở trục, đường kia cao hơn ở phía ngoài."
+  less:
+    en: "From here outwards the sum has less. This charge is what the middle has gained."
+    vi: "Từ đây ra ngoài, tổng có ít hơn. Phần này chính là phần mà chính giữa đã nhận thêm."
+# The checks come from a sum of the density over 250000 thin rings in Python.
+checks:
+  - in: {z: 0}
+    out: {sum: 0.19778548, half: 0.14438602, say: more}
+  - in: {z: 0.4}
+    out: {sum: 0.20743657, half: 0.16373701, say: more}
+  - in: {z: 1}
+    out: {sum: 0.24305413, half: 0.24335537, say: equal}
+  - in: {z: 1.2}
+    out: {sum: 0.24457174, half: 0.26003652, say: less}
+  - in: {z: 2}
+    out: {sum: 0.12253402, half: 0.14169365, say: less}

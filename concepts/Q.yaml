@@ -248,7 +248,7 @@
   term:
     en: Born-Oppenheimer approximation
     vi: gần đúng Born-Oppenheimer
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/01-let-the-nuclei-stand
   prerequisites: [schrodinger-equation]
 - id: potential-energy-curve
   term:
@@ -256,13 +256,13 @@
     vi: đường cong thế năng
   forms:
     en: [potential energy curves]
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/01-let-the-nuclei-stand
   prerequisites: [born-oppenheimer-approximation]
 - id: virial-theorem
   term:
     en: virial theorem
     vi: định lí virial
-  home: Q1/10-the-hydrogen-molecule-ion
+  home: Q1/10-the-hydrogen-molecule-ion/04-weigh-the-two-costs
   prerequisites: [expectation-value]
 - id: valence-bond-theory
   term:
