@@ -12,3 +12,4 @@ open: true
 note: Gibbs energies of formation at 298.15 K of the silver ion, of silver with one and with two molecules of ammonia, and of ammonia in water. Page 34 has silver.
 uses:
   P3/12: "The Gibbs energies of copper sulfate with five, three, one and no water."
+  S14/08: Page 13 has 338.32 kilojoules to turn 63.5 grams of copper into single atoms, which is 3.51 electronvolts for each atom.

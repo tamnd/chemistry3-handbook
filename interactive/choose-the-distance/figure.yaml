@@ -23,8 +23,8 @@ say:
     en: "The points are near. The curve is nearly straight between them, but the jumps cost {jumps} percent."
     vi: "Hai điểm ở gần nhau. Đường cong giữa chúng gần như thẳng, nhưng số nhảy làm sai {jumps} phần trăm."
   good:
-    en: "This is close to the best distance. The two errors are about equal, and together they are {both} percent."
-    vi: "Đây là gần khoảng cách tốt nhất. Hai sai số xấp xỉ nhau, và cộng lại là {both} phần trăm."
+    en: "This is close to the best distance. The two errors together are {both} percent, and no other distance makes them much smaller."
+    vi: "Đây là gần khoảng cách tốt nhất. Hai sai số gộp lại là {both} phần trăm, và không khoảng cách nào khác làm chúng nhỏ hơn nhiều."
   far:
     en: "The points are far. The jumps hardly matter now, but the bend makes the slope {bend} percent too steep."
     vi: "Hai điểm ở xa nhau. Số nhảy hầu như không còn quan trọng, nhưng độ cong làm độ dốc lớn hơn {bend} phần trăm."

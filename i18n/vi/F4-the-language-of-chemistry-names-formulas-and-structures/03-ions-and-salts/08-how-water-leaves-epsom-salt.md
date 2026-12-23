@@ -51,7 +51,7 @@ Hãy làm xong phần của bạn trước đã. Các con số dưới đây do 
 - **Các bước.** Mất nhiều nhất là 1,4 phân tử, từ 140 đến 160 °C. Sau đó mất ít dần. Từ 220 đến 240 °C chỉ mất 0,14, và ở đó $n$ là 0,9. Rồi lượng mất lại tăng đến 0,26, từ 260 đến 280 °C. Vậy đường cong này có hai bước: khoảng sáu phân tử, rồi đến phân tử cuối cùng. @fig:sal-epsom-curve cho thấy cả hai.
 
 ::: figure fig:sal-epsom-curve {fig=f4-03-epsom-curve width=1}
-(a) Đường cong đổi sang số phân tử nước, đọc từ hình đã công bố [@ruizagudo2007]. Hai đường đứt nét là muối ngậm 6 và ngậm 1 phân tử nước. (b) Lượng nước ra đi trong mỗi khoảng 20 °C. Có hai ngọn đồi, tức là hai bước.
+(a) Đường cong đổi sang số phân tử nước, đọc từ hình đã công bố [@ruizagudo2007]. Hai đường nét đứt là muối ngậm 6 và ngậm 1 phân tử nước. (b) Lượng nước ra đi trong mỗi khoảng 20 °C. Có hai ngọn đồi, tức là hai bước.
 :::
 
 - **Tinh thể ẩn mình.** Với sáu phân tử nước, còn lại 92,7 phần trăm. Đường cong đi qua giá trị này ở gần 115 °C mà không dừng. Ở đó nó còn dốc thêm.

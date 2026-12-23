@@ -50,7 +50,7 @@ Vậy điều gì thì chắc chắn? Nếu một ảnh trong gương có dấu 
 
 Trước năm 1951, các nhà hoá học đo được dấu, nhưng không phép đo nào cho họ biết dấu ấy ứng với hình vẽ nét nêm nào. Họ cần một điểm xuất phát, và họ quy ước với nhau một điểm như thế. Họ lấy loại đường nhỏ nhất, glyceraldehyde (glixeranđehit), và vẽ dạng (+) của nó với $\ce{OH}$ ở bên phải của chữ thập. Họ gọi nó là D. Từ đó, mọi chất khác có thể được so sánh với nó, nhờ những phản ứng không đụng đến tâm [@wikipediaabsoluteconfiguration2026].
 
-Hình vẽ ấy có đúng không? Nó cũng có thể là hình kia, khả năng là một nửa. Năm 1951, tia X cho câu trả lời với một muối của tartaric acid. Quy ước cũ đúng, nhờ may mắn [@wikipediaabsoluteconfiguration2026]. Nếu nó sai thì tất cả những hình vẽ ấy đã phải lật ngược lại.
+Hình vẽ ấy có đúng không? Nó cũng có thể là hình kia, xác suất là một nửa. Năm 1951, tia X cho câu trả lời với một muối của tartaric acid. Quy ước cũ đúng, nhờ may mắn [@wikipediaabsoluteconfiguration2026]. Nếu nó sai thì tất cả những hình vẽ ấy đã phải lật ngược lại.
 
 Ngày nay bạn so sánh với một chữ thập trên giấy, như trong @fig:han-d-l.
 
@@ -94,7 +94,7 @@ Trên một hộp thuốc thật, đây không phải chuyện nhỏ. Chất ibu
 Bên trong hai loại thuốc, mỗi loại vẽ mười phân tử. Hai phân tử ở dưới khác nhau một nét nêm.
 :::
 
-Trong cả hai hộp, khung và công thức đều như nhau, vậy mà đó là hai loại thuốc chứ không phải một. Không ai được dùng loại này thay loại kia khi chưa hỏi bác sĩ hoặc dược sĩ. Khác biệt là một chữ cái, và bây giờ bạn đọc được nó.
+Trong cả hai hộp, khung và công thức đều như nhau, vậy mà đó là hai loại thuốc chứ không phải một. Không ai được dùng loại này thay loại kia khi chưa được bác sĩ hoặc dược sĩ đồng ý. Khác biệt là một chữ cái, và bây giờ bạn đọc được nó.
 
 ::: check chk:han-labels
 1. Một cái chai có nhãn "(+)-lactic acid". Hình vẽ nét nêm nào là của nó: chỉ với cây bút chì, bạn có tìm ra được không?

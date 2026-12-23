@@ -1,0 +1,6 @@
+page,substance,ethanol_percent,sn2_log10_A,sn2_kcal,e2_log10_A,e2_kcal
+2050,2-bromopropane,60,9.4,20.8,10.4,22.1
+2050,2-iodopropane,60,9.7,20.7,11.1,22.2
+2050,2-chloropropane,80,9.4,23.1,10.7,24.8
+2050,2-bromopropane,80,10.1,21.7,10.9,22.6
+2050,2-bromo-2-methylpropane,100,,,10.1,19.7
