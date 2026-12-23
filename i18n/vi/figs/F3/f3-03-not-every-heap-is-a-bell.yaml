@@ -1,0 +1,5 @@
+"mean": "trung bình"
+"(a)~last digit": "(a)~chữ số cuối"
+"(b)~time to the next click": "(b)~thời gian đến tiếng tách sau"
+"(c)~volume in mL": "(c)~thể tích, mL"
+"Three histograms. The digits 0 to 9 have ten bars of equal height. The waiting times are highest at zero and fall off to the right with a long tail; the mean lies to the right of the top. The bottles have two hills, at 500 and at 506 millilitres, and the mean, 503, lies in the valley between them. The means are marked.": "Ba biểu đồ tần số. Các chữ số từ 0 đến 9 có mười cột cao bằng nhau. Các khoảng thời gian chờ cao nhất ở số không và thấp dần về bên phải với một cái đuôi dài; trung bình nằm bên phải đỉnh. Các chai có hai ngọn đồi, ở 500 và 506 mililít, và trung bình, 503, nằm trong thung lũng giữa hai ngọn. Các trung bình được đánh dấu."
