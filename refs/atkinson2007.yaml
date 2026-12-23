@@ -1,0 +1,16 @@
+key: atkinson2007
+type: article
+authors: [R. Atkinson, D. L. Baulch, R. A. Cox, J. N. Crowley, R. F. Hampson, R. G. Hynes, M. E. Jenkin, M. J. Rossi, J. Troe]
+title: "Evaluated kinetic and photochemical data for atmospheric chemistry: Volume III, gas phase reactions of inorganic halogens"
+journal: Atmospheric Chemistry and Physics
+volume: 7
+number: 4
+year: 2007
+pages: "981-1191"
+doi: 10.5194/acp-7-981-2007
+url: https://acp.copernicus.org/articles/7/981/2007/
+accessed: 2026-12-23
+open: true
+note: "The tables of the light that the vapours of chlorine (page 1157), bromine (page 1174) and iodine (pages 1189 to 1190) take away at 298 K were read. Licence CC BY-NC-SA 2.5, so the data set of this book has single numbers only."
+uses:
+  I1/11: "The bands of three halogens and their tops at 330, 415 and 525 nm."

@@ -33,7 +33,7 @@ What you must add to a display of 100 g, in milligrams, for bodies of different 
 
 ::: example ex:tru-air (An oil on a good balance)
 A balance shows \qty{50.000}{g} for an oil with the density \qty{910}{kg/m^3}. How much oil is it?
-$$ m = \qty{50.000}{g} \cdot \frac{1 - 1.2/8000}{1 - 1.2/910} = \qty{50.059}{g}. $$
+$$ m = \qty{50.000}{g} \cdot \frac{1 - \qty{1.2}{}/8000}{1 - \qty{1.2}{}/910} = \qty{50.059}{g}. $$
 The balance shows 59 mg too little. Its last digit is 1 mg, so the bias is 59 times as large as the smallest step that it can show, and no repeating will ever show it.
 :::
 
