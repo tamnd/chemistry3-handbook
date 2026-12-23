@@ -28,6 +28,7 @@ Fourteen chapters share one alphabet. Some letters have two or three jobs, and t
 | $f$ | the share that a wash leaves behind | Chapter 2 |
 | | the part of the titrant that is missing or too much | Chapter 5 |
 | | the free share of a metal at the end | Chapter 7 |
+| $F$ | the gravimetric factor | Chapter 9 |
 | $h$ | the concentration of hydronium divided by 1 mol/L | from Chapter 4 on |
 | $I$ | electric current | Chapter 3 |
 | | ionic strength | Chapter 6 |
