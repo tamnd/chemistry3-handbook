@@ -51,7 +51,7 @@ The rule is quick, and you will need it for an exam. @fig:une-school-rule puts 1
 Fifteen substances on the ruler of the school rule. A circle is a substance with shared pairs, a square is a salt, and a triangle is a metal. In a perfect rule the shapes would not mix.
 :::
 
-Eleven of them stand on the right side. Four do not, and three of these show what the rule cannot know.
+Eleven of them stand on the right side. Four do not. @fig:une-where-the-rule-fails has three of these, and they show what the rule cannot know.
 
 ::: example ex:une-school-rule (Three times the rule is wrong)
 *Hydrogen fluoride, HF.* $3.98 - 2.20 = 1.78$. The rule says ionic. But HF boils at 20 °C [@rossini1952], and its gas is made of molecules. Salt melts only at 801 °C [@robie1995].
@@ -70,7 +70,7 @@ What went wrong? A difference tells how *unequal* the two pulls are. It does not
 Gordon Sproul tested such rules with 358 compounds and 14 lists of electronegativity [@sproul2020]. He used the difference and also the mean of the two numbers. Even then ions and shared pairs overlap: on each list 7 to 21 compounds are on the wrong side of the best line.
 
 ::: misconception mis:une-a-fence-at-1-7 (There is a fence at 1.7)
-*"Below 1.7 a bond is covalent, and above 1.7 it is ionic."* The number is an agreement, like a minute for the lamps. HF is above it and has molecules. Copper is below it and has no molecules.
+*"Below 1.7 a bond is covalent, and above 1.7 it is ionic."* The number is an agreement, like a minute for the lamps. HF is above it and has molecules. Copper is below it and has no molecules (@sec:une-school-rule).
 
 Say it like this: "The difference is large, so I expect ions. Now I look at the melting point, and I ask if the melt conducts." A number from a table is a first guess. The substance has the last word.
 :::

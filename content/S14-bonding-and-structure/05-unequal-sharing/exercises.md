@@ -49,7 +49,7 @@ $\ce{CO2}$ and OCS are both straight, with carbon in the middle. $\ce{CO2}$ has 
 :::
 
 ::: figure fig:une-problem-colour-map {fig=s14-05-problem-colour-map width=1}
-For @exr:une-map-without-names. Red is a little too much minus, and blue is a little too much plus. The scale of colour is the one of @fig:une-map-of-six.
+For @exr:une-map-without-names. Blue is a little too much minus, and red is a little too much plus. The scale of colour is the one of @fig:une-map-of-six.
 :::
 
 ::: exercise exr:une-two-forms {level=2 kind=derivation views=true}

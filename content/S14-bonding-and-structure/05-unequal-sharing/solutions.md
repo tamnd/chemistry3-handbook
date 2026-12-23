@@ -56,7 +56,7 @@ $\ce{CHF3}$ and $\ce{OF2}$ have two ends. $\ce{CF4}$ and $\ce{CS2}$ have none.
 @fig:une-solution-four-molecules has the arrows. In $\ce{CF4}$ four equal arrows point into four directions that balance. In $\ce{CS2}$ two equal arrows are opposite, and with a difference of 0.03 they are hardly there at all. In $\ce{CHF3}$ the arrow of C-H cannot cancel the three of C-F. $\ce{OF2}$ is bent, so its two arrows leave a sum. Measured are 1.65 D for $\ce{CHF3}$ and 0.30 D for $\ce{OF2}$ [@nelson1967].
 
 ::: figure fig:une-solution-four-molecules {fig=s14-05-solution-four-molecules width=1}
-The arrows of the four molecules, from the minus end to the plus end, and what is left over.
+The arrows of the four molecules, from the minus end to the plus end. The thick arrow shows the direction of the sum, and not its length.
 :::
 
 :::
@@ -102,9 +102,9 @@ A is $\ce{CH3Cl}$, B is $\ce{BF3}$ and C is $\ce{SO2}$. $\ce{BF3}$ has no plus e
 :::
 
 ::: solution exr:une-map-without-names
-Look for the shape first. $\ce{BF3}$ has three equal red corners and a blue middle, and it looks alike from three sides. $\ce{SO2}$ is bent, with two red corners at oxygen and a blue place at sulfur. $\ce{CH3Cl}$ has one large ball at one end, where the red is, and small balls with blue at the other end.
+Look for the shape first. $\ce{BF3}$ has three equal corners and a red middle, and it looks alike from three sides. $\ce{SO2}$ is bent, with two blue corners at oxygen and a red place at sulfur. $\ce{CH3Cl}$ has one large ball at one end, where the blue is, and small balls with red at the other end.
 
-Colour alone does not make a polar molecule. $\ce{BF3}$ has both colours, but no side is redder than the opposite one as a whole.
+Colour alone does not make a polar molecule. $\ce{BF3}$ has both colours, but as a whole no side has more of one colour than the opposite side.
 :::
 
 ::: answer exr:une-two-forms

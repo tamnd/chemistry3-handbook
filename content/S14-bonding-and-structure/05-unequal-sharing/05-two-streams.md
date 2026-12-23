@@ -38,8 +38,8 @@ You do this with an adult. The adult fills the balloon, makes the holes and pour
 
 - Two balloons of one kind, one to use and one to spare, and a pump if you have one.
 - Two equal paper cups, one for water and one for oil.
-- A tray with a rim. In it stands an empty plastic tub that you do not need any more.
-- Two boxes of the same height, at least 25 cm, and a strip of stiff cardboard, about 50 cm long.
+- A tray with a rim, at most 40 cm long. In it stands an empty plastic tub that you do not need any more.
+- Two boxes of the same height, at least 25 cm, and a strip of stiff cardboard, about 60 cm long.
 - A ruler, a sheet of white paper, tape, a pencil, paper towels.
 - Safety glasses for everybody.
 
@@ -50,7 +50,7 @@ The setup from the front. The cup hangs in a hole of the cardboard, and the stre
 **Get ready.**
 
 1. The adult makes one hole in the middle of the bottom of each cup, with the same needle. The hole is about 1 mm wide.
-2. The adult cuts a round opening in the middle of the cardboard. The cup must hang in it by its rim. Lay the cardboard across the two boxes.
+2. The adult cuts a round opening in the cardboard, 20 cm from one end. The cup must hang in it by its rim. Lay the cardboard across the two boxes, with the tray between them. On the long side there is room for the balloon.
 3. Tape the ruler on the white paper. Stand the paper upright behind the place of the stream, with the ruler 10 cm below the cup.
 4. Make three marks on the tray, 10 cm, 6 cm and 3 cm from the place where the stream will fall.
 5. The adult puts the needle away. Everybody puts on safety glasses. Then the adult fills one balloon to 15 cm and ties it.

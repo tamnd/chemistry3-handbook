@@ -15,7 +15,7 @@ That is strange. The rubbing gave the balloon an electric charge. But the water 
 @fig:une-three-views-two-ends shows the plan. The way goes from the stream to the molecule, and from the molecule to one pair of electrons.
 
 ::: figure fig:une-three-views-two-ends {fig=s14-05-three-views-two-ends width=1}
-Water three times: a stream, some of its molecules, and one molecule with the signs $\delta+$ and $\delta-$. In red is the side with a little too much minus, in blue are the sides with a little too much plus. The three pictures differ in scale.
+Water three times: a stream, some of its molecules, and one molecule with the signs $\delta+$ and $\delta-$. In blue is the side with a little too much minus, in red are the sides with a little too much plus. The three pictures differ in scale.
 :::
 
 ## Goals

@@ -58,7 +58,7 @@ Water has 1.85 D, and the angle between its two bonds is 104.5°. How long is th
 ::: misconception mis:une-polar-bonds-polar-molecule (Polar bonds make a polar molecule)
 *"All bonds of $\ce{CO2}$ are polar, so the molecule is polar."* Two questions are taken as one here. A test for grades 11 and 12 asks about the polarity of bonds and about the polarity of molecules as two separate topics [@peterson1989], and students have lasting difficulties with the second one [@furio1996].
 
-Always ask both questions, as in @fig:une-misconception-polar-bonds. Is a bond polar? Compare two numbers of the table. Is the molecule polar? For this you need the shape too.
+Always ask both questions, as in @fig:une-misconception-polar-bonds. Is a bond polar? Compare two numbers of the table. Is the molecule polar? For this you need the shape too, and the walk of @sec:une-arrows.
 :::
 
 ::: figure fig:une-misconception-polar-bonds {fig=s14-05-misconception-polar-bonds width=1}
@@ -67,13 +67,13 @@ Carbon dioxide with a plus end and a minus end, as some people draw it, and as i
 
 ## A map in colour {#sec:une-map}
 
-@fig:une-map-of-six shows six molecules in the way chemists often draw them. Red is a place where a small plus charge would be pulled in, because the minus wins there. Blue is a place where it would be pushed away.
+@fig:une-map-of-six shows six molecules in the way chemists often draw them. Bring a small plus charge near the molecule. At a blue place it is pulled in, because the minus wins there. At a red place it is pushed away. Most programs for chemists swap the two colours, so read the scale before you read a map.
 
 ::: figure fig:une-map-of-six {fig=s14-05-map-of-six width=1}
-Six molecules in colour. Red is a little too much minus, blue is a little too much plus, and white is neither. All six have the same scale of colour. The maps are computed.
+Six molecules in colour. Blue is a little too much minus, red is a little too much plus, and white is neither. All six have the same scale of colour. The maps are computed.
 :::
 
-Look for two ends. $\ce{HCl}$, $\ce{H2O}$ and $\ce{NH3}$ have a red side and a blue side. $\ce{CO2}$ has colour too, but it is red at both ends and blue around the middle. $\ce{H2}$ and $\ce{CCl4}$ look alike from all sides, or nearly.
+Look for two ends. $\ce{HCl}$, $\ce{H2O}$ and $\ce{NH3}$ have a red side and a blue side. $\ce{CO2}$ has colour too, but it is blue at both ends and red around the middle. $\ce{H2}$ and $\ce{CCl4}$ look alike from all sides, or nearly.
 
 The step from $\ce{CH4}$ to $\ce{CCl4}$ is a good test for the arrows. @fig:une-chlorines-one-by-one changes one H after the other to Cl.
 
@@ -104,14 +104,14 @@ Now you can answer the opening question. You have the short answer, "the balloon
 
 Chemists have done it [@ziaeimoayyed2000]. They let the stream fall between two plates, where the field is even on both sides. There a molecule with two ends is turned and not pulled over. The stream bent all the same. So something else must pull it: the stream has a *charge*.
 
-Where does the charge come from? The balloon has a charge, and it acts on the stream while it still hangs together with the water in the cup. Charge of the opposite sign gathers in the drops that break off. The drops are not neutral any more, and the balloon pulls them. The same people also let the stream form inside a shield of metal, where no charge can act on it. After that it did not bend.
+Where does the charge come from? The balloon has a charge, and it acts on the stream while it still hangs together with the water in the cup. Charge of the opposite sign gathers in the drops that break off. The drops are not neutral any more, and the balloon pulls them. The same people also let the stream form inside a shield of metal, where no charge can act on it. After that it did not bend. @fig:une-what-the-stream-shows compares three reasons with these tests.
 
 ::: figure fig:une-what-the-stream-shows {fig=s14-05-what-the-stream-shows width=1}
 Three reasons that people give for the bend, and what the tests say about them. The first one does the work.
 :::
 
 ::: misconception mis:une-stream-turns (The stream bends because its molecules turn)
-*"Water bends because its molecules have two ends."* Water molecules do have two ends, but this experiment does not show it. In an even field turned molecules feel no pull to one side, and the stream bends there too [@ziaeimoayyed2000]. A liquid without a dipole moment, tetrachloroethylene, bent a little as well.
+*"Water bends because its molecules have two ends."* Water molecules do have two ends, but this experiment does not show it. In an even field turned molecules feel no pull to one side (@sec:une-turn), and the stream bends there too [@ziaeimoayyed2000]. A liquid without a dipole moment, tetrachloroethylene, bent a little as well.
 
 Say it like this: "The balloon gives the stream a charge, and then it pulls on the charge."
 :::

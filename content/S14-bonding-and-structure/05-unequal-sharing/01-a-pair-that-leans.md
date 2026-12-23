@@ -38,7 +38,7 @@ Look at carbon in the second and the fourth bond. Next to hydrogen it is the min
 @fig:une-clouds-of-hcl-and-nacl shows the electron clouds of two molecules. In HCl one cloud goes around both nuclei, and most of it is around chlorine. In NaCl you see two round parts with a thin waist. Here the pair is so far over that chlorine has nearly a whole electron more.
 
 ::: figure fig:une-clouds-of-hcl-and-nacl {fig=s14-05-clouds-of-hcl-and-nacl width=1}
-The clouds of HCl and of one single NaCl molecule, as it exists in a very hot gas. Each line joins places where the cloud is equally dense. The clouds are computed, with the nuclei at their measured distances.
+The clouds of HCl and of one single NaCl molecule, as it exists in a hot gas. Each line joins places where the cloud is equally dense. The clouds are computed, with the nuclei at their measured distances.
 :::
 
 Do not be misled by the size of the cloud. Chlorine has 17 electrons and hydrogen has one, so the cloud is large at chlorine in any case. The lean is the small part that is left when you take away two undisturbed atoms.
