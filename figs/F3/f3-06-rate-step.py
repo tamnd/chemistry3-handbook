@@ -30,5 +30,5 @@ def rate_step(c):
         c.segment(f(t, rate(t)), f(22, rate(t)), color=MEAN, width=0.9, dash="dashed")
     c.segment(f(25, 0.78), f(26, 0.78), color=READ, width=3.6)
     c.segment(f(22, 1.0), f(22, rate(26)), color=MEAN, width=3.6)
-    c.text(f(26.12, 0.83), "1 °C", pos="right", gap=0, color=READ)
+    c.text(f(26.12, 0.83), "1 K", pos="right", gap=0, color=READ)
     c.text(f(22.1, 1.035), r"7\%", pos="right", gap=0, color=MEAN)
