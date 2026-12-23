@@ -28,7 +28,7 @@ Bạn làm bài này cùng một người lớn. Người lớn thổi bóng, bu
 - **Đeo:** kính bảo hộ, cho từng người ở bàn, từ quả bóng đầu tiên cho đến khi quả cuối cùng đã xẹp. Bóng có thể nổ gần mặt bạn, và mảnh cao su bay rất nhanh.
 - **Không có lửa, không có kim, không có gì dễ cháy.** Quả bóng đã cọ có thể tạo ra một tia lửa điện nhỏ. Nến, bếp đang bật, gel rửa tay có cồn và các loại bình xịt phải để ngoài phòng. Đừng cầm hay cọ bóng ở sát tai, vì tiếng nổ rất to.
 - **Tránh xa ổ cắm, dây điện và đồ điện.** Trong bài này bạn dùng khăn ẩm và một dòng nước. Hãy làm cách mỗi thứ ấy ít nhất một mét, và lau nước đổ ngay.
-- **Nếu có chuyện không ổn:** khi có người không thở được hoặc thấy khó thở, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Khi mảnh cao su bắn vào mắt, đừng dụi, và hãy đi khám ngay. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** khi có người không thở được hoặc thấy khó thở, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Khi mảnh cao su bắn vào mắt, đừng dụi, và hãy nhờ y tế giúp ngay. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
 - **Vứt bỏ:** người lớn bỏ tất cả bóng và tất cả các mảnh vào thùng rác có nắp. Các mẩu giấy thì bỏ vào chỗ giấy vụn.
 
 :::

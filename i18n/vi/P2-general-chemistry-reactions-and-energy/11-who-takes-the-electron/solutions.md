@@ -152,7 +152,7 @@ Kẽm nhường (0 đến +2), manganese nhận (+4 đến +3). 3,05 g kẽm và
 ::: solution exr:ele-inside-the-aa
 Trong $\ce{MnO2}$, Mn có +4. Trong $\ce{MnOOH}$, hai O là −4 và H là +1, nên Mn có +3. Hai nguyên tử manganese nhận hai electron của một nguyên tử kẽm.
 
-Điện tích 9000 C là 0,0933 mol electron. Kẽm bằng một nửa, 0,0466 mol, nặng 3,05 g. $\ce{MnO2}$ nhiều bằng electron, 0,0933 mol với 86,94 g/mol, nặng 8,11 g. Cùng với 0,84 g nước, tổng là 12 g trong 23 g. Phần còn lại là vỏ thép, cây đinh bằng đồng thau ở giữa, chất lỏng, miếng bịt kín, và chỗ kẽm với $\ce{MnO2}$ chưa đến lượt. Cục pin hết nặng bằng cục pin mới, vì không có gì rời khỏi nó.
+Điện tích 9000 C là 0,0933 mol electron. Kẽm bằng một nửa, 0,0466 mol, nặng 3,05 g. $\ce{MnO2}$ nhiều bằng electron, 0,0933 mol với 86,94 g/mol, nặng 8,11 g. Cùng với 0,84 g nước, tổng là 12 g trong 23 g. Phần còn lại là vỏ thép, cây đinh bằng đồng thau ở giữa, chất lỏng, miếng bịt kín, và chỗ kẽm với $\ce{MnO2}$ chưa đến lượt. Cục pin đã hết điện vẫn nặng đúng bằng cục pin mới, vì không có gì rời khỏi nó.
 :::
 
 ::: answer exr:ele-which-metal

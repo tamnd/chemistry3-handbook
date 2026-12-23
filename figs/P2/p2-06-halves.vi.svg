@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.58pt" height="200.53pt" viewBox="0 0 295.58 200.53">
 <!-- figure p2-06-halves from figs/P2/p2-06-halves.py, function halves; fig:fas-halves -->
-<metadata id="m3-figure">{"name": "p2-06-halves", "source": "figs/P2/p2-06-halves.py", "function": "halves", "labels": ["fig:fas-halves"], "sha256": "3f0a0ce83b1db2741e85cd64e159bf27dee378db4b682756bf7ca060771ee562", "kind": "graph", "sidecar": "03ba79735534f22c5df63e10d22b8d43016de9a01ac82c66356e3a60b24b1dd0", "alt": "A graph of the pressure of N2O5 that is left against time. From the first point, 258.4 mmHg at 3 minutes, three stairs go down to 129.2, 64.6 and 32.3 mmHg. Each stair is half as high as the one before, and each is about as wide: 7.5, 7.6 and 7.8 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "p2-06-halves", "source": "figs/P2/p2-06-halves.py", "function": "halves", "labels": ["fig:fas-halves"], "sha256": "3f0a0ce83b1db2741e85cd64e159bf27dee378db4b682756bf7ca060771ee562", "kind": "graph", "sidecar": "0b3c18537d3798685793223d1d48335aef981dc40817887bc3430972c17857f2", "alt": "A graph of the pressure of N2O5 that is left against time. From the first point, 258.4 mmHg at 3 minutes, three stairs go down to 129.2, 64.6 and 32.3 mmHg. Each stair is half as high as the one before, and each is about as wide: 7.5, 7.6 and 7.8 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

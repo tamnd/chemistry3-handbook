@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="222.01pt" viewBox="0 0 372.91 222.01">
 <!-- figure p2-03-problem-cold-cup from figs/P2/p2-03-problem-cold-cup.py, function cold_cup; fig:hea-problem-cold-cup -->
-<metadata id="m3-figure">{"name": "p2-03-problem-cold-cup", "source": "figs/P2/p2-03-problem-cold-cup.py", "function": "cold_cup", "labels": ["fig:hea-problem-cold-cup"], "sha256": "d3666168e93a9fbfabca27df8b5c4945cea6dc4588dee68b17f3e49dd17fd8fd", "kind": "graph", "sidecar": "85374af4c4b30f0a96a81c3b294203788cabd583ec36b9a9d868453e307d4f6e", "alt": "Fifteen simulated readings of a thermometer on graph paper, from 0 to 420 seconds. They fall from 22.0 to 14.5 degrees in two minutes and then rise slowly to 15.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p2-03-problem-cold-cup", "source": "figs/P2/p2-03-problem-cold-cup.py", "function": "cold_cup", "labels": ["fig:hea-problem-cold-cup"], "sha256": "d3666168e93a9fbfabca27df8b5c4945cea6dc4588dee68b17f3e49dd17fd8fd", "kind": "graph", "sidecar": "10a09c831551e8e6b2ff4767fbdfcfeb72fa8681e3eba7cb9362f3e7bae19546", "alt": "Fifteen simulated readings of a thermometer on graph paper, from 0 to 420 seconds. They fall from 22.0 to 14.5 degrees in two minutes and then rise slowly to 15.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

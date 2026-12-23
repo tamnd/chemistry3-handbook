@@ -155,7 +155,7 @@ Trước hết là hằng số. Hỗn hợp thứ ba có $c_0 = \qty{3.263e-3}{m
 $$ k_\mathrm{s} = \frac{c_0}{t_\mathrm{s}\,m_0^2} = \qty{0.578}{L/(mol s)}. $$
 Các tác giả dùng nhiều cốc hơn và được \qty{0.57}{L/(mol s)}.
 
-Bây giờ đến một cốc mới, có \qty{4.0e-3}{mol/L} vitamin C và \qty{6.0e-3}{mol/L} iodide. Định luật nói rằng nó chuyển xanh sau
+Bây giờ đến một cốc mới, có \qty{4.0e-3}{mol/L} vitamin C và \qty{6.0e-3}{mol/L} iodide. Định luật nói rằng nó chuyển sang màu xanh lam sau
 $$ \frac{\qty{4.0e-3}{mol/L}}{\qty{0.57}{L/(mol s)} \times (\qty{6.0e-3}{mol/L})^2} = \qty{195}{s}. $$
 Con số này có thể sai bao nhiêu? Các điểm phân tán 18 phần trăm quanh đường thẳng của chúng, nên hãy tính đến khoảng từ 160 đến 230 s. Đường thẳng có độ dốc 2,3 cho 191 s, gần như bằng nhau.
 :::

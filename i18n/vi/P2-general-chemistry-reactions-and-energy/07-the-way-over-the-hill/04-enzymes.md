@@ -134,7 +134,7 @@ Phần suy luận ở trên nói về một đám rất đông enzyme. Chương 
 
 ## Quá ấm {#sec:cat-too-warm}
 
-Men đã đun sôi một phút rồi để nguội thì chẳng làm gì trong peroxide nữa. Không có bọt. Ion iodide không gặp phiền phức ấy. Nhiệt đã làm gì?
+Men đã đun sôi một phút rồi để nguội thì chẳng làm gì trong peroxide nữa. Không có bọt. Với ion iodide thì không có chuyện ấy. Nhiệt đã làm gì?
 
 Chuỗi của một protein giữ được nếp gấp là nhờ nhiều lực hút yếu, phần lớn yếu hơn bất cứ liên kết nào dọc theo chuỗi. Hơi ấm lay chúng, và khi có đủ nhiều lực hút cùng buông ra một lúc thì nếp gấp mở. Các nguyên tử vẫn còn đủ, nhưng cái túi thì mất (@fig:cat-fold-lost). Bạn thấy chuyện như thế trong chảo, khi lòng trắng trứng đông lại.
 
