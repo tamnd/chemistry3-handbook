@@ -1,0 +1,54 @@
+# A1, chapter 7. One EDTA round a cobalt ion, turned by the reader. The places of the atoms are from a crystal, entry 1551607 of the
+# Crystallography Open Database, in angstroms from the cobalt; the hydrogens are left out. The still picture is figs/A1/a1-07-claw-in-space.py.
+uses: space
+inputs:
+  - key: ring
+    label: {en: "Ring of five atoms, number", vi: "Vòng năm nguyên tử, số"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 60
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 80
+readout:
+  - key: atoms
+    label: {en: "Atoms in the ring", vi: "Số nguyên tử trong vòng"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Angle at the metal", vi: "Góc tại kim loại"}
+    unit: "°"
+    digits: 1
+  - key: hands
+    label: {en: "Hands on the metal", vi: "Số tay giữ kim loại"}
+    unit: ""
+    digits: 0
+say:
+  back:
+    en: "This ring is the back of the claw: metal, nitrogen, two carbons, nitrogen."
+    vi: "Vòng này là lưng của chiếc càng: kim loại, nitrogen, hai carbon, nitrogen."
+  arm:
+    en: "This ring is one arm: metal, nitrogen, two carbons, oxygen. There are four arms like it."
+    vi: "Vòng này là một cánh tay: kim loại, nitrogen, hai carbon, oxygen. Có bốn cánh tay như vậy."
+# By another way: the angle from the scalar product of the two bonds at the metal, with 50 digits.
+checks:
+  - in: {ring: 1}
+    out: {angle: 90.34985162, atoms: 5, hands: 6, say: back}
+  - in: {ring: 2}
+    out: {angle: 83.22282785, atoms: 5, hands: 6, say: arm}
+  - in: {ring: 3}
+    out: {angle: 87.00635976, atoms: 5, hands: 6, say: arm}
+  - in: {ring: 4}
+    out: {angle: 87.39910526, atoms: 5, hands: 6, say: arm}
+  - in: {ring: 5}
+    out: {angle: 83.79833248, atoms: 5, hands: 6, say: arm}

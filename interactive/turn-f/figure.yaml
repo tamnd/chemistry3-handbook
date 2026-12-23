@@ -1,0 +1,37 @@
+# P4, chapter 14. The model of Field and Noyes with two equations, eps 0.04 and q 0.0008, from x 0.3 and z 0.1. The reader turns f, the
+# amount of new brake that the signal makes. The still picture is figs/P4/p4-14-turn-f.py: f 0.4, 1 and 2.5.
+inputs:
+  - key: f
+    label: {en: "New brake from the signal, <var>f</var>", vi: "Lượng phanh mới do tín hiệu tạo ra, <var>f</var>"}
+    min: 0.4
+    max: 2.6
+    step: 0.05
+    start: 1
+readout:
+  - key: hi
+    label: {en: "Highest signal in the last 20 units", vi: "Tín hiệu cao nhất trong 20 đơn vị cuối"}
+    digits: 4
+  - key: lo
+    label: {en: "Lowest signal in the last 20 units", vi: "Tín hiệu thấp nhất trong 20 đơn vị cuối"}
+    digits: 4
+  - key: period
+    label: {en: "Time for one round (0: no swing to see)", vi: "Thời gian một vòng (0: không thấy dao động)"}
+    digits: 2
+say:
+  little:
+    en: "Too little brake. The helper stays up, and nothing swings."
+    vi: "Quá ít phanh. Chất tự giúp cứ ở trên cao, và không có gì dao động."
+  swing:
+    en: "They take turns, with a full swing in each round."
+    vi: "Hai bên thay phiên nhau, mỗi vòng là một dao động đầy đủ."
+  much:
+    en: "Too much brake. The helper never gets off the ground."
+    vi: "Quá nhiều phanh. Chất tự giúp không bao giờ bốc lên được."
+# The numbers come from a second program in Python, with the same steps. Half the step changes the period by 0.0001.
+checks:
+  - in: {f: 0.4}
+    out: {hi: 0.6010633642749866, lo: 0.6010633642749866, period: 0, say: little}
+  - in: {f: 1}
+    out: {hi: 0.31726923477, lo: 0.00399677340784, period: 5.75926742768, say: swing}
+  - in: {f: 2.5}
+    out: {hi: 0.00186335813995, lo: 0.00186335813995, period: 0, say: much}
