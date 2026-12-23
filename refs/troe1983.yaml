@@ -1,0 +1,14 @@
+key: troe1983
+type: article
+authors: [Jürgen Troe]
+title: "Theory of Thermal Unimolecular Reactions in the Fall-off Range. I. Strong Collision Rate Constants"
+journal: "Berichte der Bunsengesellschaft für physikalische Chemie"
+volume: 87
+number: 2
+year: 1983
+pages: 161-169
+doi: 10.1002/bbpc.19830870217
+open: false
+note: "How the curve between the two limits can be written with few numbers. We read the abstract."
+uses:
+  P4/09: "Named as a root of the formula for the curve."
