@@ -129,7 +129,7 @@ I12|The Chemistry of Superheavy Elements|research||360|I8,P10||H18|70,78
 I13|Photoactive Complexes of Earth-Abundant Metals|research||380|I6,P9|||74,78
 I14|Single-Molecule Magnets and Molecular Qubits|research||400|I8,I9,P15|||77
 I15|High-Pressure Chemistry|research||380|I5,M2||C7|78,69,75
-O1|Organic Chemistry I|undergraduate|1|760|F4,P1|||21,23
+O1|Organic Chemistry I|undergraduate|1|778|F4,P1|||21,23
 O2|Organic Chemistry II|undergraduate|2|500|O1,P2|||21,25
 O3|Physical Organic Chemistry|undergraduate|3|440|O2,P4|||22
 O4|Organic Synthesis|undergraduate|4|480|O3,A2|||21,23,24
@@ -355,7 +355,7 @@ PAGES_FROM_DRAFTS = {
  "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
  "I1": "counted in the draft of the whole volume: 14 chapters 640, front matter 24, back matter with the index 25, solutions 62 (docs/plan/volumes/I1.md, section 2.3).",
- "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 30 from the plan (docs/plan/volumes/O1.md, section 2.3).",
+ "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 48, counted in their own draft (docs/plan/volumes/O1.md, section 2.3).",
  "P3": "from drafts of all chapters: 14 chapters 680, solutions 60 from their words, index 2; front and back matter 30 from the plan (docs/plan/volumes/P3.md, section 2.3).",
  "P4": "counted in the draft of the whole volume: 15 chapters 652, front matter 18, back matter with the index 23, solutions 58 (docs/plan/volumes/P4.md, section 2.3).",
  "S13": "counted in the draft of the whole volume: 12 chapters 438, front matter 16, back matter with the index 22, solutions 38 (docs/plan/volumes/S13.md, section 2.4).",
