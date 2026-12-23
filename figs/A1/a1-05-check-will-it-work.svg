@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure a1-05-check-will-it-work from figs/A1/a1-05-check-will-it-work.py, function points; fig:abt-check-will -->
-<metadata id="m3-figure">{"name": "a1-05-check-will-it-work", "source": "figs/A1/a1-05-check-will-it-work.py", "function": "points", "labels": ["fig:abt-check-will"], "sha256": "f91d6407fce3531e7deb041341dc97860935af4c04cfb3124f19c5f211e4080e", "kind": "map", "alt": "The map of constant and concentration with the lines 2 and 0.4 and three points. A lies far to the right in the grey part. C lies near the line for 2. B lies straight below C, near the line for 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-check-will-it-work", "source": "figs/A1/a1-05-check-will-it-work.py", "function": "points", "labels": ["fig:abt-check-will"], "sha256": "6307f2e48d243390d2831c5ad4f543efcc544f1535948e09204b539e885023cd", "kind": "map", "alt": "The map of constant and concentration with the lines 2 and 0.4 and three points. A lies far to the right in the grey part. C lies near the line for 2. B lies straight below C, near the line for 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

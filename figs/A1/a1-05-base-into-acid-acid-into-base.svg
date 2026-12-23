@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-05-base-into-acid-acid-into-base from figs/A1/a1-05-base-into-acid-acid-into-base.py, function mirror; fig:abt-mirror -->
-<metadata id="m3-figure">{"name": "a1-05-base-into-acid-acid-into-base", "source": "figs/A1/a1-05-base-into-acid-acid-into-base.py", "function": "mirror", "labels": ["fig:abt-mirror"], "sha256": "ca51449b1fe9207c88e062785a1ccaa0662ce2d7d10e38f2a982c8d7be123a50", "kind": "graph", "alt": "Two curves. The blue one for ethanoic acid rises from pH 2.9 with a cliff at 25 mL. The green one for ammonia falls from pH 11.1 with a cliff at 25 mL. They are mirror images of each other in the line at pH 7."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-base-into-acid-acid-into-base", "source": "figs/A1/a1-05-base-into-acid-acid-into-base.py", "function": "mirror", "labels": ["fig:abt-mirror"], "sha256": "4c08178620286b50387e891b0d074b0d793e50c77bf311b9abe4ecf017b5e7b4", "kind": "graph", "alt": "Two curves. The blue one for ethanoic acid rises from pH 2.9 with a cliff at 25 mL. The green one for ammonia falls from pH 11.1 with a cliff at 25 mL. They are mirror images of each other in the line at pH 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

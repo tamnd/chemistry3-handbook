@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a1-06-check-which-way from figs/A1/a1-06-check-which-way.py, function which; fig:act-check-which-way -->
-<metadata id="m3-figure">{"name": "a1-06-check-which-way", "source": "figs/A1/a1-06-check-which-way.py", "function": "which", "labels": ["fig:act-check-which-way"], "sha256": "45281625064a11151258d73a45251bd9f3277ec2a7cec9de3057f144b70c27d7", "kind": "graph", "alt": "Two graphs of the share of the last form of citric acid against the pH. In the left one the dashed curve with salt lies at lower pH than the solid curve, in the right one at higher pH."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-check-which-way", "source": "figs/A1/a1-06-check-which-way.py", "function": "which", "labels": ["fig:act-check-which-way"], "sha256": "a29649921c2a742b84fe8c3a83912e0d7ceda306a1b64a4bcac637afdfdbadc6", "kind": "graph", "alt": "Two graphs of the share of the last form of citric acid against the pH. In the left one the dashed curve with salt lies at lower pH than the solid curve, in the right one at higher pH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

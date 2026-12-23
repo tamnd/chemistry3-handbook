@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.55pt" height="180.07pt" viewBox="0 0 375.55 180.07">
 <!-- figure a1-04-which-form-does-what from figs/A1/a1-04-which-form-does-what.py, function table; fig:spc-what-each-does -->
-<metadata id="m3-figure">{"name": "a1-04-which-form-does-what", "source": "figs/A1/a1-04-which-form-does-what.py", "function": "table", "labels": ["fig:spc-what-each-does"], "sha256": "16c66d9299b8478948e37bcf457cc99d09e5dcc5f02a8486e0161f0f654bd05c", "kind": "drawing", "alt": "A table with one row for each form of citric acid. The columns say how many protons it can give, 3, 2, 1, 0, how many it can take, 0, 1, 2, 3, its charge, and whether it passes a skin of fat: only the form without a charge does. The form with three charges holds calcium."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-which-form-does-what", "source": "figs/A1/a1-04-which-form-does-what.py", "function": "table", "labels": ["fig:spc-what-each-does"], "sha256": "ca5df4c0478b91b78e24582184a7fe7d880b5d2bc6a01f23dfb78e5df468e148", "kind": "drawing", "alt": "A table with one row for each form of citric acid. The columns say how many protons it can give, 3, 2, 1, 0, how many it can take, 0, 1, 2, 3, its charge, and whether it passes a skin of fat: only the form without a charge does. The form with three charges holds calcium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

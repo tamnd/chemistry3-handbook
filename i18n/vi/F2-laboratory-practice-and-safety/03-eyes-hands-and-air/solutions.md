@@ -50,7 +50,7 @@ reviewed_by: ""
 
 (d) Người khách không làm gì nguy hiểm, nhưng người bên cạnh thì có. Giọt chất lỏng không hỏi đó là dung dịch của ai.
 
-(e) Nitrogen lỏng sôi rất mạnh khi gặp cái bình còn ấm, và các giọt nhảy ra ngoài. Nó lạnh quá mức chịu đựng của da và mắt, nên cả khuôn mặt phải được che.
+(e) Nitơ lỏng sôi rất mạnh khi gặp cái bình còn ấm, và các giọt nhảy ra ngoài. Nó lạnh quá mức chịu đựng của da và mắt, nên cả khuôn mặt phải được che.
 :::
 
 ::: answer exr:eha-four-measures
