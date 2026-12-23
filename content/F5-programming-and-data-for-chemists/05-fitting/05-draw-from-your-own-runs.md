@@ -6,7 +6,7 @@ Somebody asks how long you need to go to school. You looked at your watch today:
 
 ## Eighteen runs in one fit {#sec:cur-eighteen-runs}
 
-In P4 you met an enzyme that opens a dye, and the dye turns from yellow to red. Jean-Marie Frère, Olivier Verlaine and André Matagne measured 18 runs, with five amounts of dye, and gave all their readings away [@frere2023]. A run is followed for a minute or a little less, and we have a reading each 3 seconds, 405 in all. Each run obeys the same law with the same two numbers: $K_\mathrm{M}$, the amount of dye at which the enzyme works at half its full rate, and $V$, the full rate (@law:hel-briggs-haldane). For a whole run the law reads
+In P4 you met an enzyme that opens a dye, and the dye turns from yellow to red. Jean-Marie Frère, Olivier Verlaine and André Matagne measured 18 runs, with five amounts of dye, and gave all their readings away [@frere2023]. A run is followed for a minute or a little more, and we have a reading each 3 seconds, 405 in all. Each run obeys the same law with the same two numbers: $K_\mathrm{M}$, the amount of dye at which the enzyme works at half its full rate, and $V$, the full rate (@law:hel-briggs-haldane). For a whole run the law reads
 
 $$ s_0 - s + K_\mathrm{M} \ln\frac{s_0}{s} = V t , $$ {#eq:cur-whole-run}
 
@@ -49,7 +49,7 @@ A slip is drawn, noted and put back. After 18 draws you have a new set of runs, 
 
 Why put it back? Without that you would draw the same 18 runs each time, and the answer would never move. With it, each bag is what another week in the same laboratory might have given: a few more of the fast runs, a few less of the slow ones.
 
-Do it once with a small bag, five runs with the lowest amount of dye. Their values of $V$ are 0.582 (run 201), 0.497 (202), 0.528 (203), 0.522 (204) and 0.584 (205). A die has six faces, so a 6 means "throw again". The throws 3, 1, 3, 5, 2 give the values 0.528, 0.582, 0.528, 0.584 and 0.497, with the mean 0.544. The throws 4, 4, 2, 1, 3 give 0.530. After a hundred rounds you see how much a mean of five such runs moves about.
+Do it once with a small bag, five runs with the lowest amount of dye. Their values of $V$ are 0.582 (run 201), 0.497 (202), 0.528 (203), 0.522 (204) and 0.583 (205). A die has six faces, so a 6 means "throw again". The throws 3, 1, 3, 5, 2 give the values 0.528, 0.582, 0.528, 0.583 and 0.497, with the mean 0.544. The throws 4, 4, 2, 1, 3 give 0.530. After a hundred rounds you see how much a mean of five such runs moves about.
 
 ::: definition def:cur-bootstrap (Bootstrap) {lean="none: a definition, with nothing to prove"}
 The **bootstrap** finds the uncertainty of a result from the data themselves. It draws a new set of the same size from the old one, puts each piece back after drawing it, computes the result again, and repeats this many times. The scatter of the results is the uncertainty.

@@ -118,7 +118,7 @@ For @exr:cur-known-or-free-end. Three curves with a free end, fitted to the firs
 :::
 
 ::: exercise exr:cur-bag-with-a-die {level=2 kind=computation}
-Take the five runs of @sec:cur-names-in-a-bag with $V$ = 0.582, 0.497, 0.528, 0.522 and 0.584. A die gave these throws, and each 6 was left out:
+Take the five runs of @sec:cur-names-in-a-bag with $V$ = 0.582, 0.497, 0.528, 0.522 and 0.583. A die gave these throws, and each 6 was left out:
 
 2 5 2 4 4 · 1 3 3 5 1 · 4 2 2 3 4 · 5 5 1 3 2 · 3 4 1 4 2 · 1 1 5 2 5
 
@@ -126,7 +126,7 @@ Take the five runs of @sec:cur-names-in-a-bag with $V$ = 0.582, 0.497, 0.528, 0.
 
 (b) Compute the standard deviation of the six means.
 
-(c) The standard deviation of the five values is 0.039. F3 gives $0.039/\sqrt5$ for the uncertainty of their mean. Compare.
+(c) The standard deviation of the five values is 0.038. F3 gives $0.038/\sqrt5$ for the uncertainty of their mean. Compare.
 
 (d) Go on with your own die, if you like. How many different bags are there, if the order of the draws counts?
 :::

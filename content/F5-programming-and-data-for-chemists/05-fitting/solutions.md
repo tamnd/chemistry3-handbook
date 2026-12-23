@@ -35,7 +35,7 @@ title: Solutions
 ::: answer chk:draw-from-your-own-runs
 1. The report does not say what the ± contains. How many runs were there? Is the ± from the scatter of the points or from the scatter of the runs? You could also ask which model was used, and which numbers were held fixed.
 2. The program gives the uncertainty from the scatter of the 1000 readings round the curve. The scatter from run to run needs several runs, and with one slip in the bag you draw the same run each time.
-3. Runs 202, 205, 202, 204 and 204. The mean is $(0.497 + 0.584 + 0.497 + 0.522 + 0.522)/5 = 0.524$.
+3. Runs 202, 205, 202, 204 and 204. The mean is $(0.497 + 0.583 + 0.497 + 0.522 + 0.522)/5 = 0.524$.
 4. Zero. Each time he has all the slips in his hand, only in another order.
 :::
 
@@ -164,15 +164,15 @@ So $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, and $A_0$ has dropped out. From eac
 :::
 
 ::: answer exr:cur-bag-with-a-die
-(a) 0.524, 0.561, 0.513, 0.555, 0.530, 0.566. (b) 0.022. (c) 0.017. (d) 3125.
+(a) 0.524, 0.561, 0.513, 0.555, 0.530, 0.565. (b) 0.022. (c) 0.017. (d) 3125.
 :::
 
 ::: solution exr:cur-bag-with-a-die
-(a) The first bag has the runs 2, 5, 2, 4, 4: $(0.497 + 0.584 + 0.497 + 0.522 + 0.522)/5 = 0.524$. The others go the same way.
+(a) The first bag has the runs 2, 5, 2, 4, 4: $(0.497 + 0.583 + 0.497 + 0.522 + 0.522)/5 = 0.524$. The others go the same way.
 
-(b) The mean of the six means is 0.542, and their standard deviation is 0.022.
+(b) The mean of the six means is 0.541, and their standard deviation is 0.022.
 
-(c) $0.039/2.24 = 0.017$. The two agree as well as they can with six bags. With thousands of bags the scatter comes to 0.0155. It is a little below 0.017, because the bag has the true mean of its own five runs inside, and a small bag makes this visible. For five runs the factor is $\sqrt{4/5}$.
+(c) $0.038/2.24 = 0.017$. The two agree as well as they can with six bags. With thousands of bags the scatter comes to 0.0154. It is a little below 0.017, because the bag has the true mean of its own five runs inside, and a small bag makes this visible. For five runs the factor is $\sqrt{4/5}$.
 
 (d) $5^5 = 3125$. The number of different *sets*, without the order, is only 126. This is why a bag with few runs in it cannot tell you much.
 :::
