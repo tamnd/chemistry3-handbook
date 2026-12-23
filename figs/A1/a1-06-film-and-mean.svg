@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-06-film-and-mean from figs/A1/a1-06-film-and-mean.py, function film; fig:act-film -->
-<metadata id="m3-figure">{"name": "a1-06-film-and-mean", "source": "figs/A1/a1-06-film-and-mean.py", "function": "film", "labels": ["fig:act-film"], "sha256": "8e3a1229a94a87911cbc6042146351e7a2acf77c681a9347ec83d3c28653d31a", "kind": "particles", "alt": "Ten small circles, each with a plus ion in the middle and between two and eight ions around it, in no order. At the right two hundred such moments laid over each other: a speckled disc with more blue dots than orange ones, 447 against 346."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-film-and-mean", "source": "figs/A1/a1-06-film-and-mean.py", "function": "film", "labels": ["fig:act-film"], "sha256": "bcf814694e3ae0c959716cd3f75b5804040e9f0b17261de30b197336cc0b8db0", "kind": "particles", "alt": "Ten small circles, each with a plus ion in the middle and between two and eight ions around it, in no order. At the right two hundred such moments laid over each other: a speckled disc with more blue dots than orange ones, 447 against 346."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

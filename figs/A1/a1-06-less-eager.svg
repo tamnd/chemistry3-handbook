@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure a1-06-less-eager from figs/A1/a1-06-less-eager.py, function hollow; fig:act-less-eager -->
-<metadata id="m3-figure">{"name": "a1-06-less-eager", "source": "figs/A1/a1-06-less-eager.py", "function": "hollow", "labels": ["fig:act-less-eager"], "sha256": "bbe16648f618b916e0bdf8f650cf76ba316bd297b898cfa3e106e15cf627c1d3", "kind": "energy-profile", "alt": "Three hollows below a line for the ion alone in water: 0.6 kJ/mol deep for one charge, 2.4 for two charges and 5.5 for three. At the right the energy of the heat, RT, 2.5 kJ/mol high."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-less-eager", "source": "figs/A1/a1-06-less-eager.py", "function": "hollow", "labels": ["fig:act-less-eager"], "sha256": "30e0fb49cf7cf0f0d14616400a637be061ad7bdb644d819b6cb252f07c16a312", "kind": "energy-profile", "alt": "Three hollows below a line for the ion alone in water: 0.6 kJ/mol deep for one charge, 2.4 for two charges and 5.5 for three. At the right the energy of the heat, RT, 2.5 kJ/mol high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
