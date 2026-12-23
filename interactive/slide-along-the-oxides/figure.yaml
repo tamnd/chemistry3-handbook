@@ -1,0 +1,47 @@
+# S13, chapter 10. The highest oxide of each element of row 3 with water and with the juice of red cabbage. The behaviour is that
+# of the page of LibreTexts in refs/libretextsoxides2026; the colours are drawn after photos/red-cabbage-nine-tubes. The still
+# picture is figs/S13/s13-10-slide-along-the-oxides.py.
+inputs:
+  - key: k
+    label: {en: "Step along row 3 (1 sodium to 7 chlorine)", vi: "Bước dọc theo chu kì 3 (1 natri đến 7 chlorine)"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+readout:
+  - key: outer
+    label: {en: "Outer electrons", vi: "Số electron lớp ngoài"}
+    digits: 0
+  - key: ratio
+    label: {en: "Oxygen atoms for each atom of the element", vi: "Số nguyên tử oxygen ứng với mỗi nguyên tử của nguyên tố"}
+    digits: 1
+say:
+  base:
+    en: "A strong base: the juice is yellow. Foretell the next cup before you go on."
+    vi: "Một base mạnh: nước bắp cải có màu vàng. Hãy đoán cốc tiếp theo trước khi đi tiếp."
+  weak:
+    en: "A weak base, because only a little dissolves: the juice is blue-green."
+    vi: "Một base yếu, vì chỉ tan rất ít: nước bắp cải có màu xanh lam lục."
+  both:
+    en: "It does not dissolve in water. But it reacts with an acid and also with a strong base."
+    vi: "Chất này không tan trong nước. Nhưng nó phản ứng với acid và cả với base mạnh."
+  none:
+    en: "It does not dissolve in water. It reacts with a hot strong base, but not with common acids."
+    vi: "Chất này không tan trong nước. Nó phản ứng với base mạnh và nóng, nhưng không phản ứng với các acid thông thường."
+  acid:
+    en: "An acid: the juice is red. A non-metal stands in this oxide."
+    vi: "Một acid: nước bắp cải có màu đỏ. Trong oxide này có một phi kim."
+# By hand: Na2O 1/2, MgO 1, Al2O3 3/2, SiO2 2, P2O5 5/2, SO3 3, Cl2O7 7/2; each number is half the number of outer electrons.
+checks:
+  - in: {k: 1}
+    out: {outer: 1, ratio: 0.5, say: base}
+  - in: {k: 2}
+    out: {outer: 2, ratio: 1, say: weak}
+  - in: {k: 3}
+    out: {outer: 3, ratio: 1.5, say: both}
+  - in: {k: 4}
+    out: {outer: 4, ratio: 2, say: none}
+  - in: {k: 5}
+    out: {outer: 5, ratio: 2.5, say: acid}
+  - in: {k: 7}
+    out: {outer: 7, ratio: 3.5, say: acid}
