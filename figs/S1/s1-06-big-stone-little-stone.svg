@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-06-big-stone-little-stone from figs/S1/s1-06-big-stone-little-stone.py, function big_stone_little_stone; fig:flo-big-stone-little-stone -->
-<metadata id="m3-figure">{"name": "s1-06-big-stone-little-stone", "source": "figs/S1/s1-06-big-stone-little-stone.py", "function": "big_stone_little_stone", "labels": ["fig:flo-big-stone-little-stone"], "sha256": "a2a7cb9e99996c6c02cbda27a32178d3fe96af0c462867897d6d96fac313055b", "kind": "drawing", "alt": "A wide clear tub with water. A large stone and a small stone both lie on the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-big-stone-little-stone", "source": "figs/S1/s1-06-big-stone-little-stone.py", "function": "big_stone_little_stone", "labels": ["fig:flo-big-stone-little-stone"], "sha256": "033e08d8f9336bc63578cecb5d1edf18f8ce59da66bc9be8cf4106352fecb5a4", "kind": "drawing", "alt": "A wide clear tub with water. A large stone and a small stone both lie on the bottom."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 57 84 L 206 84 L 206 173.96 L 57 173.96 Z M 57 84 "/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s1-06-ship-of-steel from figs/S1/s1-06-ship-of-steel.py, function ship_of_steel; fig:flo-ship-of-steel -->
-<metadata id="m3-figure">{"name": "s1-06-ship-of-steel", "source": "figs/S1/s1-06-ship-of-steel.py", "function": "ship_of_steel", "labels": ["fig:flo-ship-of-steel"], "sha256": "454105558af7a478be2fac8be719576bb748621fbf7130158329ea86a6feab39", "kind": "drawing", "alt": "A large metal ship with many windows and two red funnels lies at the top of the sea. Under the water lies a small metal spoon on the bottom of the sea. Beside the ship stands a large question mark."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-ship-of-steel", "source": "figs/S1/s1-06-ship-of-steel.py", "function": "ship_of_steel", "labels": ["fig:flo-ship-of-steel"], "sha256": "e0507432a42c2dad3717cf4e0627c57dfe160f7f86ca43b4060b43bc4e088648", "kind": "drawing", "alt": "A large metal ship with many windows and two red funnels lies at the top of the sea. Under the water lies a small metal spoon on the bottom of the sea. Beside the ship stands a large question mark."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.18 179 L 368.76 179 L 368.76 209.96 L 2.18 209.96 Z M 2.18 179 "/>
