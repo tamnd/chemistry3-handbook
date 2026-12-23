@@ -430,6 +430,16 @@ entries:
     home: F1
     source: choice of this project
     note: "a term of physics; it follows bảo toàn khối lượng. No textbook was opened for this term yet"
+  - en: partial derivative
+    vi: đạo hàm riêng
+    home: F1
+    source: choice of this project
+    note: "the slope with one variable changed and the others held. A term of university mathematics. No textbook was opened for this term yet"
+  - en: exact differential
+    vi: vi phân chính xác
+    home: F1
+    source: choice of this project
+    note: "its sum does not depend on the way. The words vi phân toàn phần are kept for the total differential, the sum of all partial changes. No textbook was opened for this term yet"
   # F2 Laboratory Practice and Safety
   - en: hazard
     vi: mối nguy hiểm
@@ -566,6 +576,16 @@ entries:
     vi: trung vị
     home: F3
     source: GDPT 2018
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: standard deviation of the mean
+    vi: độ lệch chuẩn của trung bình
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: reproducibility
     vi: độ tái lập
     home: F3
@@ -1181,6 +1201,21 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: energy distribution
     vi: sự phân bố năng lượng
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bond order
+    vi: bậc liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: antibonding orbital
+    vi: orbital phản liên kết
+    home: P1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nonbonding orbital
+    vi: orbital không liên kết
     home: P1
     source: choice of this project
     note: No school or university textbook was opened for this term yet

@@ -1,0 +1,32 @@
+# I1, chapter 14. Eighteen elements of the volume, each with three sentences: the atom, a substance, the world. The still picture is map-of-the-volume in
+# figs/I1/i1-14-the-ladder-again.py, with lithium, silicon and chlorine. There is no model behind it, only words, an atomic number and a group.
+inputs:
+  - key: pick
+    label: {en: "Element: 1 H, 2 Li, 3 Na, 4 K, 5 Mg, 6 Ca, 7 B, 8 Al, 9 Ga, 10 C, 11 Si, 12 Pb, 13 N, 14 P, 15 S, 16 Cl, 17 I, 18 Xe", vi: "Nguyên tố: 1 H, 2 Li, 3 Na, 4 K, 5 Mg, 6 Ca, 7 B, 8 Al, 9 Ga, 10 C, 11 Si, 12 Pb, 13 N, 14 P, 15 S, 16 Cl, 17 I, 18 Xe"}
+    min: 1
+    max: 18
+    step: 1
+    start: 2
+readout:
+  - key: number
+    label: {en: "Atomic number", vi: "Số hiệu nguyên tử"}
+    digits: 0
+  - key: group
+    label: {en: "Group", vi: "Nhóm"}
+    digits: 0
+say:
+  read:
+    en: "Say the three sentences without looking. Then join them: what in the atom makes the substance so, and what does that mean for the world?"
+    vi: "Nói lại ba câu mà không nhìn. Rồi nối chúng lại: điều gì ở nguyên tử làm chất ấy như vậy, và điều đó có nghĩa gì với thế giới?"
+# From a second program (Python), a list of the elements typed again.
+checks:
+  - in: {pick: 1}
+    out: {number: 1, group: 1, say: read}
+  - in: {pick: 2}
+    out: {number: 3, group: 1, say: read}
+  - in: {pick: 9}
+    out: {number: 31, group: 13, say: read}
+  - in: {pick: 12}
+    out: {number: 82, group: 14, say: read}
+  - in: {pick: 18}
+    out: {number: 54, group: 18, say: read}
