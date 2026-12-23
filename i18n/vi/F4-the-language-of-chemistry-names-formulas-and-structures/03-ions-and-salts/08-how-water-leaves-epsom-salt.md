@@ -67,6 +67,6 @@ Phép so sánh này có một cái bẫy. Hai nhóm không chỉ khác nhau ở 
 
 ## Thay đổi một điều
 
-- Hãy tưởng tượng bạn đun tinh thể mỗi giờ 5 °C. Bạn chờ thấy gì ở gần 40 °C, và cả đường cong đến 360 °C sẽ mất bao lâu?
+- Hãy tưởng tượng bạn đun tinh thể mỗi giờ 5 °C. Bạn dự đoán sẽ thấy gì ở gần 40 °C, và cả đường cong đến 360 °C sẽ mất bao lâu?
 - Giả sử có người chỉ đọc đường cong ở 40, 200 và 360 °C. Họ sẽ kết luận gì, và sẽ bỏ sót bước nào của bạn?
 - Muối xanh $\ce{CuSO4*5H2O}$, khi được đun chậm trong không khí ẩm, mất bốn phân tử nước đầu tiên theo hai bước, mỗi bước hai phân tử [@ferchaud2012]. Hãy vẽ đường cong của nó đến 150 °C, với khối lượng tính bằng phần trăm.
