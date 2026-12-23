@@ -461,6 +461,26 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: Stock name
+    vi: tên Stock
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: hydrate
+    vi: muối ngậm nước
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: anhydrous
+    vi: khan
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: counting word
+    vi: từ chỉ số lượng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
