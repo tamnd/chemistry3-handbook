@@ -77,13 +77,13 @@ Hãy cho mình một điểm cho hình dạng, một điểm cho phía của gó
 | 6, 1 | chóp đáy vuông | 90° | $\ce{BrF5}$: 84,8° | 1,51 |
 | 6, 2 | vuông phẳng | 90° | $\ce{XeF4}$: 90° | 0 |
 
-Muốn chấm phía của góc thì trọng tài cần một quy tắc. Bên cạnh một cặp riêng hay một liên kết đôi, "nhỏ hơn" là đúng; bên cạnh electron độc thân, "lớn hơn" là đúng. Với tất cả các góc còn lại, "gần" là đúng, nghĩa là lệch không quá ba độ. Trong sulfur dioxide, cặp riêng và các liên kết đôi chống lại nhau, nên bạn được điểm cả khi viết "gần" lẫn khi viết "nhỏ hơn". Trong $\ce{SO3}$, ba nhóm như nhau, và trong $\ce{C6H6}$ các liên kết đôi không có chỗ cố định, nên "gần" là đúng. Trong $\ce{XeF2}$ và $\ce{XeF4}$, các cặp riêng đẩy đều từ mọi phía, nên "gần" là đúng.
+Muốn chấm phía của góc thì người chấm cần một quy tắc. Bên cạnh một cặp riêng hay một liên kết đôi, "nhỏ hơn" là đúng; bên cạnh electron độc thân, "lớn hơn" là đúng. Với tất cả các góc còn lại, "gần" là đúng, nghĩa là lệch không quá ba độ. Trong sulfur dioxide, cặp riêng và các liên kết đôi chống lại nhau, nên bạn được điểm cả khi viết "gần" lẫn khi viết "nhỏ hơn". Trong $\ce{SO3}$, ba nhóm như nhau, và trong $\ce{C6H6}$ các liên kết đôi không có chỗ cố định, nên "gần" là đúng. Trong $\ce{XeF2}$ và $\ce{XeF4}$, các cặp riêng đẩy đều từ mọi phía, nên "gần" là đúng.
 
 Bạn được bao nhiêu điểm? Nếu dưới 80, hãy trở lại @fig:sha-shape-gallery và ngày mai làm lại mười phân tử. Nếu trên 110, bạn đã làm được điều chương này hứa. Bạn cầm một công thức, và bạn biết hình dạng của một vật mà bạn không nhìn thấy được.
 
 ## Nhìn lại điểm tối đa
 
-Theo quy tắc của trọng tài, mô hình được trọn 120 điểm. Nó giỏi đến thế sao? Hãy nhìn lại các câu hỏi. Chúng hỏi một hình dạng, một phía, và một câu có hay không. Đó là những câu mà mô hình trả lời được, và bài kiểm tra là do chúng tôi soạn. Bây giờ hãy hỏi nó một con số.
+Theo quy tắc của người chấm, mô hình được trọn 120 điểm. Nó giỏi đến thế sao? Hãy nhìn lại các câu hỏi. Chúng hỏi một hình dạng, một phía, và một câu có hay không. Đó là những câu mà mô hình trả lời được, và bài kiểm tra là do chúng tôi soạn. Bây giờ hãy hỏi nó một con số.
 
 @fig:sha-forty-misses đặt mỗi phân tử vào chỗ của nó theo độ lệch, tức là góc đo được trừ góc lí tưởng.
 

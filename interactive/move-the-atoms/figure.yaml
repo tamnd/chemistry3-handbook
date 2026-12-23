@@ -1,0 +1,48 @@
+# Q1, chapter 10. Two 1s functions of hydrogen, exp(-r)/sqrt(pi), at two protons d bohr apart. Overlap S = exp(-d)(1 + d + d^2/3),
+# alpha = -1/2 + exp(-2d)(1 + 1/d), beta = S(-1/2 + 1/d) - exp(-d)(1 + d), and the energies (alpha + beta)/(1 + S) for the sum
+# and (alpha - beta)/(1 - S) for the difference, in hartree. The shaded product is drawn relative to the height of a function.
+inputs:
+  - key: d
+    label: {en: "Distance of the protons (bohr)", vi: "Khoảng cách hai proton (bohr)"}
+    min: 0.6
+    max: 8
+    step: 0.1
+    start: 2.5
+readout:
+  - key: overlap
+    label: {en: "Overlap S", vi: "Độ xen phủ S"}
+    unit: ""
+    digits: 3
+  - key: sum
+    label: {en: "Energy of the sum", vi: "Năng lượng của tổng"}
+    unit: "hartree"
+    digits: 3
+  - key: difference
+    label: {en: "Energy of the difference", vi: "Năng lượng của hiệu"}
+    unit: "hartree"
+    digits: 3
+say:
+  near:
+    en: "Too near. The two protons push each other, and even the sum lies above an atom and a far proton."
+    vi: "Quá gần. Hai proton đẩy nhau, và cả tổng cũng nằm cao hơn một nguyên tử và một proton ở xa."
+  best:
+    en: "Here the sum has its lowest place. The difference has no lowest place at all."
+    vi: "Ở đây tổng có chỗ thấp nhất. Hiệu thì không có chỗ thấp nhất nào."
+  valley:
+    en: "The sum lies below an atom and a far proton: there is a bond. Look for its lowest place."
+    vi: "Tổng nằm thấp hơn một nguyên tử và một proton ở xa: có một liên kết. Hãy tìm chỗ thấp nhất."
+  far:
+    en: "Far apart, the functions share little. The two energies come together at -0.5 hartree."
+    vi: "Khi ở xa, hai hàm xen phủ rất ít. Hai năng lượng tiến lại gần nhau tại -0.5 hartree."
+# The checks come from data/Q1/h2plus-exact, which adds the kinetic and the potential energy of each function.
+checks:
+  - in: {d: 2.5}
+    out: {overlap: 0.458307909, sum: -0.564829386, difference: -0.290642213, say: best}
+  - in: {d: 1}
+    out: {overlap: 0.858385363, sum: -0.288366259, difference: 0.545401019, say: near}
+  - in: {d: 2}
+    out: {overlap: 0.586452894, sum: -0.553771495, difference: -0.160853966, say: valley}
+  - in: {d: 3.5}
+    out: {overlap: 0.259194208, sum: -0.548173917, difference: -0.414950507, say: valley}
+  - in: {d: 7}
+    out: {overlap: 0.022189128, sum: -0.504034703, difference: -0.495780236, say: far}

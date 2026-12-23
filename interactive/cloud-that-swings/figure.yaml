@@ -1,0 +1,52 @@
+# Q1, chapter 3. A sum of levels 1 and 2 of a box of 1 nm (0.376 and 1.504 eV): its cloud at each time.
+# By hand, equal parts: one swing takes 4.1357/1.128 = 3.67 fs, the average place goes from 0.320 to 0.680 nm, the left half has 92 percent at the start.
+# The checks were computed a second time in Python, by integrals over the cloud. The still picture is figs/Q1/q1-03-cloud-that-swings.py.
+inputs:
+  - key: t
+    label: {en: "Time, fs", vi: "Thời gian, fs"}
+    min: 0
+    max: 8
+    step: 0.05
+    start: 0
+  - key: two
+    label: {en: "Chance of level 2, percent", vi: "Xác suất của mức 2, phần trăm"}
+    min: 0
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: mean
+    label: {en: "Average place", vi: "Vị trí trung bình"}
+    unit: "nm"
+    digits: 3
+  - key: left
+    label: {en: "Chance of the left half", vi: "Xác suất ở nửa trái"}
+    unit: "%"
+    digits: 1
+  - key: energy
+    label: {en: "Average energy", vi: "Năng lượng trung bình"}
+    unit: "eV"
+    digits: 3
+  - key: swings
+    label: {en: "Swings so far", vi: "Số lần đung đưa"}
+    unit: ""
+    digits: 2
+say:
+  still:
+    en: "Only one level: its hand turns, and the cloud stands still."
+    vi: "Chỉ có một mức: kim của nó quay, còn đám mây đứng yên."
+  half:
+    en: "Equal parts: the cloud swings as far as it can. One swing takes 3.67 fs."
+    vi: "Hai phần bằng nhau: đám mây đung đưa xa nhất. Một lần đung đưa mất 3,67 fs."
+  part:
+    en: "Unequal parts: the swing is smaller, but it takes the same time."
+    vi: "Hai phần không bằng nhau: đung đưa ngắn hơn, nhưng vẫn mất chừng ấy thời gian."
+checks:
+  - in: {t: 0, two: 50}
+    out: {mean: 0.3198734513025106, left: 92.44131815783877, energy: 0.9400755000000003, swings: 0, say: half}
+  - in: {t: 1.85, two: 50}
+    out: {mean: 0.6800504425307432, left: 7.576613935236925, energy: 0.9400755000000003, swings: 0.504626701511826, say: half}
+  - in: {t: 1, two: 20}
+    out: {mean: 0.5205471023563523, left: 45.15870306385445, energy: 0.6016482, swings: 0.27277119000639244, say: part}
+  - in: {t: 5, two: 100}
+    out: {mean: 0.5, left: 50, energy: 1.504121, swings: 1.363855950031962, say: still}

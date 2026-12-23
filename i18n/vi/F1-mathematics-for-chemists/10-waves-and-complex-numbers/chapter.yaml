@@ -1,0 +1,10 @@
+title: Sóng và số phức
+budget: 46
+concepts: [superposition, complex-number, fourier-transform]
+figures: [f1-10-hum, f1-10-hum-to-lines, f1-10-tone, f1-10-phase, f1-10-ladder, f1-10-add-and-cancel, f1-10-two-tones-beat, f1-10-beads, f1-10-turning-arrow, f1-10-quarter-turn, f1-10-complex-plane, f1-10-multiply-turns, f1-10-slope-is-turned, f1-10-add-as-arrows, f1-10-which-way, f1-10-square-from-sines, f1-10-tone-bars, f1-10-corner-overshoot, f1-10-sieve, f1-10-wound-up, f1-10-tube-in-magnet, f1-10-fading-tone, f1-10-line-shape, f1-10-real-and-imaginary, f1-10-area-is-start, f1-10-ethanol-spectrum, f1-10-ethanol-groups, f1-10-points, f1-10-same-points, f1-10-one-turn, f1-10-long-and-short, f1-10-ethanol-short, f1-10-cut-off, f1-10-imaginary-is-nothing, f1-10-paper-circle, f1-10-lab-chains, f1-10-lab-runners, f1-10-second-record, f1-10-lab-groups, f1-10-prob-tone, f1-10-prob-arrows, f1-10-prob-hums, f1-10-prob-beats, f1-10-prob-phase, f1-10-ans-pascal, f1-10-chapter-map]
+data: [ethanol-hum]
+sources: [ernst1992, bmse000297, wikipediafid2026, wikipedianmr2026, wikipediaimaginary2026, wikipediatuningfork2026, nistco2vib2026, wikipediahnmr2026, wikipediaiq2026, wikipediagibbs2026, wikipediarelaxation2026, wikipediawagonwheel2026, wikipediaaliasing2026]
+source: content/F1-mathematics-for-chemists/10-waves-and-complex-numbers/chapter.yaml
+source_hash: 60f5da41
+translator: agent:vi-2026-12
+reviewed_by: ""
