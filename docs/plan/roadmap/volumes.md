@@ -6,21 +6,21 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 | Level | Volumes | Pages |
 | --- | --- | --- |
-| elementary | 6 | 1,010 |
+| elementary | 6 | 1,107 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
-| undergraduate | 48 | 22,994 |
+| undergraduate | 48 | 23,622 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 102,289 |
+| total | 248 | 103,014 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
-| [S School chemistry](S-school.md) | 25 | 6,975 |
-| [F Foundations and methods](F-foundations.md) | 16 | 6,758 |
+| [S School chemistry](S-school.md) | 25 | 7,072 |
+| [F Foundations and methods](F-foundations.md) | 16 | 7,092 |
 | [P Physical chemistry](P-physical.md) | 26 | 11,915 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
-| [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,560 |
+| [A Analytical chemistry and measurement](A-analytical.md) | 18 | 7,854 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,170 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,360 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,540 |
@@ -50,7 +50,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 | Code | Title | Grades | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- | --- |
-| [S1](S-school.md#s1-what-things-are-made-of) | What Things Are Made Of | 1 to 2 | none |  |  | 200 |
+| [S1](S-school.md#s1-what-things-are-made-of) | What Things Are Made Of | 1 to 2 | none |  |  | 297 |
 | [S2](S-school.md#s2-water-ice-and-steam) | Water, Ice and Steam | 1 to 2 | none |  |  | 200 |
 | [S3](S-school.md#s3-mixing-and-separating) | Mixing and Separating | 2 to 3 | S1, S2 |  |  | 140 |
 | [S4](S-school.md#s4-cooking-rusting-and-burning) | Cooking, Rusting and Burning | 3 to 4 | S3 |  |  | 150 |
@@ -88,12 +88,12 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 ## Undergraduate
 
-### Year 1 (8 volumes, 5,310 pages)
+### Year 1 (8 volumes, 5,644 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
-| [F1](F-foundations.md#f1-mathematics-for-chemists) | Mathematics for Chemists | S17 | N1, A1 |  | 604 |
-| [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 576 |
+| [F1](F-foundations.md#f1-mathematics-for-chemists) | Mathematics for Chemists | S17 | N1, A1 |  | 756 |
+| [F2](F-foundations.md#f2-laboratory-practice-and-safety) | Laboratory Practice and Safety | S23 |  |  | 758 |
 | [F3](F-foundations.md#f3-measurement-and-statistics-for-chemists) | Measurement and Statistics for Chemists | S23 | P1 | F2 | 698 |
 | [F4](F-foundations.md#f4-the-language-of-chemistry-names-formulas-and-structures) | The Language of Chemistry: Names, Formulas and Structures | S21 |  |  | 300 |
 | [P1](P-physical.md#p1-general-chemistry-the-structure-of-matter) | General Chemistry: The Structure of Matter | S18 |  |  | 808 |
@@ -101,7 +101,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [O1](O-organic.md#o1-organic-chemistry-i) | Organic Chemistry I | F4, P1 |  |  | 760 |
 | [E1](E-environment-food.md#e1-chemistry-of-everyday-things) | Chemistry of Everyday Things | S20, S22 |  |  | 711 |
 
-### Year 2 (11 volumes, 5,144 pages)
+### Year 2 (11 volumes, 5,438 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -109,7 +109,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [F6](F-foundations.md#f6-history-of-chemistry-to-1945) | History of Chemistry to 1945 | S20, S21 |  | F7 | 400 |
 | [P3](P-physical.md#p3-chemical-thermodynamics) | Chemical Thermodynamics | P2, F1 | N2 | T1 | 460 |
 | [P4](P-physical.md#p4-chemical-kinetics) | Chemical Kinetics | P2, F1 | N4 |  | 724 |
-| [A1](A-analytical.md#a1-quantitative-analysis) | Quantitative Analysis | P2, F2, F3 |  |  | 440 |
+| [A1](A-analytical.md#a1-quantitative-analysis) | Quantitative Analysis | P2, F2, F3 |  |  | 734 |
 | [A2](A-analytical.md#a2-structure-determination-by-spectroscopy) | Structure Determination by Spectroscopy | O1 |  |  | 440 |
 | [I1](I-inorganic.md#i1-main-group-chemistry) | Main Group Chemistry | P2 |  |  | 440 |
 | [O2](O-organic.md#o2-organic-chemistry-ii) | Organic Chemistry II | O1, P2 |  |  | 500 |

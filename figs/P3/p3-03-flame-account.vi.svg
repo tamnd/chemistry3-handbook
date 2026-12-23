@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p3-03-flame-account from figs/P3/p3-03-flame-account.py, function account; fig:tab-account -->
-<metadata id="m3-figure">{"name": "p3-03-flame-account", "source": "figs/P3/p3-03-flame-account.py", "function": "account", "labels": ["fig:tab-account"], "sha256": "0fbc3f115680674f6cc829741b4260f75f5e0721add55e7bad42acca6a00277f", "kind": "drawing", "sidecar": "1408bf5d8f9599ba6ae54c6ae8b5969f2f54e36c9ba022fbe670c82942449841", "alt": "A dashed border with a flame inside. From the left enter methane, oxygen and nitrogen at 298 K. To the right leave carbon dioxide, steam and the same nitrogen at 2327 K. A heat arrow at the top is blocked: q is zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-flame-account", "source": "figs/P3/p3-03-flame-account.py", "function": "account", "labels": ["fig:tab-account"], "sha256": "0fbc3f115680674f6cc829741b4260f75f5e0721add55e7bad42acca6a00277f", "kind": "drawing", "sidecar": "ed8961a25073d38608adfe8d0a3be00c477f41f8bd11bcbb88cc070760a2bed0", "alt": "A dashed border with a flame inside. From the left enter methane, oxygen and nitrogen at 298 K. To the right leave carbon dioxide, steam and the same nitrogen at 2327 K. A heat arrow at the top is blocked: q is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,4 +45,4 @@ Bạn cần ba thứ đã gặp từ trước. Định luật Hess và enthalpy 
 
 ## Dự đoán
 
-Nitrogen và hydrogen tạo ra ammonia, $\ce{N2(g) + 3H2(g) -> 2NH3(g)}$. Ở 25 °C, phản ứng này toả 92 kJ nhiệt. Nhà máy thì cho nó chạy ở 450 °C. Ở đó nó toả nhiều nhiệt hơn, ít hơn, hay vẫn thế? Hãy viết ra lựa chọn của bạn kèm một lí do. Câu trả lời nằm ở @sec:tab-two-ways.
+Nitơ và hydrogen tạo ra ammonia, $\ce{N2(g) + 3H2(g) -> 2NH3(g)}$. Ở 25 °C, phản ứng này toả 92 kJ nhiệt. Nhà máy thì cho nó chạy ở 450 °C. Ở đó nó toả nhiều nhiệt hơn, ít hơn, hay vẫn thế? Hãy viết ra lựa chọn của bạn kèm một lí do. Câu trả lời nằm ở @sec:tab-two-ways.

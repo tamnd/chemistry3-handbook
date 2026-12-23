@@ -108,7 +108,7 @@ Anh dùng Bảng 1 và được −802,4. Bình dùng Bảng 2 và được −8
 ## Cho một buổi tối dài
 
 ::: exercise exr:tab-hydrogen-flame {level=3 kind=computation}
-Ngọn lửa hydrogen trong không khí nóng đến đâu, nếu không có gì vỡ? Với mỗi mol hydrogen, lấy 1,88 mol nitrogen. Lượng nhiệt mà một mol nhận vào kể từ 25 °C, tính bằng kJ/mol, là [@janaf1998]:
+Ngọn lửa hydrogen trong không khí nóng đến đâu, nếu không có gì vỡ? Với mỗi mol hydrogen, lấy 1,88 mol nitơ. Lượng nhiệt mà một mol nhận vào kể từ 25 °C, tính bằng kJ/mol, là [@janaf1998]:
 
 | Nhiệt độ | $\ce{H2O(g)}$ | $\ce{N2}$ |
 | --- | --- | --- |

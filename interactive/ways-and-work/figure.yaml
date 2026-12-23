@@ -31,10 +31,10 @@ readout:
 say:
   locked:
     en: "The piston is locked. The pressure and the temperature change, and the gas gives no work."
-    vi: "Pít-tông bị khoá. Áp suất và nhiệt độ thay đổi, còn khí không sinh công."
+    vi: "Pit-tông bị khoá. Áp suất và nhiệt độ thay đổi, còn khí không sinh công."
   moves:
     en: "The gas lifts the piston under a constant pressure. The green field grows with each litre."
-    vi: "Khí nâng pit-tông dưới áp suất không đổi. Vùng màu xanh lục lớn lên theo từng lít."
+    vi: "Khí nâng pit-tông dưới áp suất không đổi. Diện tích màu xanh lá lớn lên theo từng lít."
   end:
     en: "At the end the gas has 20 L and 298 K, whatever pressure you set. The work depends on the pressure."
     vi: "Ở cuối đường, khí có 20 L và 298 K, dù bạn đặt áp suất nào. Công thì phụ thuộc vào áp suất."

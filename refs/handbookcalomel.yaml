@@ -1,0 +1,11 @@
+key: handbookcalomel
+type: web
+title: "Calomel"
+publisher: Mineral Data Publishing, for the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/calomel.pdf
+accessed: 2026-12-23
+open: true
+note: "A sheet of the Handbook of Mineralogy, version 1, 2001 to 2005."
+uses:
+  I1/13: "The formula and the cell of calomel."

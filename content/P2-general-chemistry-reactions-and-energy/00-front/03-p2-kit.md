@@ -57,7 +57,7 @@ Everything in these labs leaves by the kitchen sink or the waste bin, on the day
 
 - **Into the sink, one cup after another, with the water running:** solutions of salt, soda, citric acid, vinegar, peroxide, food colour and cabbage juice. The acid cups foam when they meet the soda cups.
 - **Iodine first loses its colour.** Pour the vitamin C solution of the lab into it until nothing blue or brown is left. Then it goes into the sink with much water.
-- **Into the bin:** paper strips, egg shell, oil wiped up with paper, and steel wool, still wet and in a bag.
+- **Into the bin:** paper strips, egg shell, and steel wool, still wet and in a bag. Paper with oil on it goes there too, wet with water and in a closed bag, because oily paper in a heap can get hot by itself (@sec:air-heap in volume F2). Keep it away from anything hot.
 - **Keep:** the metal strips, rinsed and dry, and the bottles, closed and out of the reach of children.
 
 ## If something goes wrong

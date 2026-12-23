@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p3-03-two-tables-two-zeros from figs/P3/p3-03-two-tables-two-zeros.py, function zeros; fig:tab-zeros -->
-<metadata id="m3-figure">{"name": "p3-03-two-tables-two-zeros", "source": "figs/P3/p3-03-two-tables-two-zeros.py", "function": "zeros", "labels": ["fig:tab-zeros"], "sha256": "dd7dfd04449c8111257db4d5bcbbbdb70786b88b06d9d2ab473d54e4aed05478", "kind": "drawing", "sidecar": "4f4f30a98312cb6cba76ac22022719c9290b137dc12ebaa910fdf27d38bcf1b8", "alt": "A table for nitrogen and three of hydrogen to two of ammonia. From the elements: 0, 0 and minus 91.88, difference minus 91.88. From free atoms: minus 945.36, minus 1307.99 and minus 2345.23, difference minus 91.88. Mixed: plus 2161.47, crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "p3-03-two-tables-two-zeros", "source": "figs/P3/p3-03-two-tables-two-zeros.py", "function": "zeros", "labels": ["fig:tab-zeros"], "sha256": "dd7dfd04449c8111257db4d5bcbbbdb70786b88b06d9d2ab473d54e4aed05478", "kind": "drawing", "sidecar": "859d4d48319941d16a3d9d11ffc5cd614502b6c70abe81eec3d7c9d8377dd73a", "alt": "A table for nitrogen and three of hydrogen to two of ammonia. From the elements: 0, 0 and minus 91.88, difference minus 91.88. From free atoms: minus 945.36, minus 1307.99 and minus 2345.23, difference minus 91.88. Mixed: plus 2161.47, crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
