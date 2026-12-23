@@ -2,6 +2,7 @@
 """Eight limits for drinking water: get the page of the agency and compare its numbers with extract/limits.csv.
 
 usage:
+  python fetch.py --check     check the form of the file, without the network
   python fetch.py             get the page and compare
   python fetch.py FILE.html   compare with a page that is there already
 """
@@ -53,19 +54,34 @@ def text():
         return r.read().decode("utf-8")
 
 
+def check(lines):
+    """Count the faults of form: eight lines, two kinds, and each number a mass above zero."""
+    faults = [] if len(lines) == 8 else [f"{len(lines)} lines, and there are eight"]
+    for line in lines:
+        if line["kind"] not in ("limit", "action level"):
+            faults.append(f"{line['substance']}: the kind {line['kind']}")
+        if not 0 < float(line["mg_per_litre"]) <= 10:
+            faults.append(f"{line['substance']}: the number {line['mg_per_litre']}")
+    print("\n".join("fault: " + x for x in faults) or "ok    eight lines")
+    return 1 if faults else 0
+
+
 def main():
+    with open(os.path.join(HERE, "extract", "limits.csv"), newline="", encoding="utf-8") as f:
+        lines = list(csv.DictReader(f))
+    if "--check" in sys.argv:
+        return check(lines)
     page = Rows()
     page.feed(text())
     faults = 0
-    with open(os.path.join(HERE, "extract", "limits.csv"), newline="", encoding="utf-8") as f:
-        for line in csv.DictReader(f):
-            row = next((r for r in page.rows if len(r) > 2 and r[0].lower().startswith(line["substance"])), None)
-            cell = row[2] if row else ""
-            m = re.search(r"Action Level=([\d.]+)", cell) if line["kind"] == "action level" else re.match(r"[\d.]+", cell)
-            there = m[m.lastindex or 0] if m else None
-            same = there == line["mg_per_litre"]
-            faults += not same
-            print(f"{'ok   ' if same else 'fault'} {line['substance']}: the file has {line['mg_per_litre']}, the page has {there}")
+    for line in lines:
+        row = next((r for r in page.rows if len(r) > 2 and r[0].lower().startswith(line["substance"])), None)
+        cell = row[2] if row else ""
+        m = re.search(r"Action Level=([\d.]+)", cell) if line["kind"] == "action level" else re.match(r"[\d.]+", cell)
+        there = m[m.lastindex or 0] if m else None
+        same = there == line["mg_per_litre"]
+        faults += not same
+        print(f"{'ok   ' if same else 'fault'} {line['substance']}: the file has {line['mg_per_litre']}, the page has {there}")
     return 1 if faults else 0
 
 
