@@ -21,7 +21,7 @@ def pieces(gas):
 
 @figure("p3-08-z-of-five-gases", size=(FULL, 3.3), aspect="auto", kind="graph",
         alt="Two graphs of pV/(RT) at 25 degrees. Up to 100 bar helium and hydrogen climb straight to 1.05 and 1.06, nitrogen stays near 1, methane sinks to 0.85, and carbon dioxide "
-            "sinks to 0.67 and drops to 0.16 at 64 bar. Up to 1000 bar all five climb, to between 1.4 and 2.1.")
+            "sinks to 0.47 and drops to 0.16 at 64 bar. Up to 1000 bar all five climb, to between 1.4 and 2.0.")
 def five(c):
     page(c, FULL, 3.3)
     a = physics.Frame(c, (0, 100), (0, 1.2), box=(0.9, 1.1, 5.4, 7.4))

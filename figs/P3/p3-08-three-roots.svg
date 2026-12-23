@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-08-three-roots from figs/P3/p3-08-three-roots.py, function roots; fig:fug-roots -->
-<metadata id="m3-figure">{"name": "p3-08-three-roots", "source": "figs/P3/p3-08-three-roots.py", "function": "roots", "labels": ["fig:fug-roots"], "sha256": "d4e3be53834d3136e2840da0dea18b4dda079a8be8681036f0048dd524747265", "kind": "graph", "alt": "Two lines of van der Waals and a level at 0.60 of the critical pressure. The cold line, at 0.88 of the critical temperature, is cut at 0.58, 1.14 and 2.53 critical volumes. The hot line, at 1.15, is cut only once, at 4.39."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-three-roots", "source": "figs/P3/p3-08-three-roots.py", "function": "roots", "labels": ["fig:fug-roots"], "sha256": "fb5c6d50f7711d418a46d28d915de6287f909cd88d7d884fafd69b8402d7b375", "kind": "graph", "alt": "Two lines of van der Waals and a level at 0.60 of the critical pressure. The cold line, at 0.88 of the critical temperature, is cut at 0.58, 1.14 and 2.53 critical volumes. The hot line, at 1.15, is cut only once, at 4.39."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

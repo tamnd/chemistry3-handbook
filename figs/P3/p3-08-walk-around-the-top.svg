@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.47pt" viewBox="0 0 378.1 241.47">
 <!-- figure p3-08-walk-around-the-top from figs/P3/p3-08-walk-around-the-top.py, function walk; fig:fug-walk -->
-<metadata id="m3-figure">{"name": "p3-08-walk-around-the-top", "source": "figs/P3/p3-08-walk-around-the-top.py", "function": "walk", "labels": ["fig:fug-walk"], "sha256": "974793c7299db8709b578146f936618685d5983d70e4550944f04926aa3fd140", "kind": "graph", "alt": "Pressure against volume of carbon dioxide on a scale of powers, with the dome. The blue way at 21 degrees goes from the gas at 50 bar through the dome at 59 bar to the liquid. The red way goes to larger volume, then up along 50 degrees to 150 bar, and left to the same liquid. Four tubes show no border on it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-walk-around-the-top", "source": "figs/P3/p3-08-walk-around-the-top.py", "function": "walk", "labels": ["fig:fug-walk"], "sha256": "c9f3991e031d77fa0f2ba078216fd008b28996ef5ca18ce6a9e9cdab63055f65", "kind": "graph", "alt": "Pressure against volume of carbon dioxide on a scale of powers, with the dome. The blue way at 21 degrees goes from the gas at 50 bar through the dome at 59 bar to the liquid. The red way goes to larger volume, then up along 50 degrees to 150 bar, and left to the same liquid. Four tubes show no border on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

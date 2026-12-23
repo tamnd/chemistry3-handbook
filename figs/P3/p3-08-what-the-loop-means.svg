@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-08-what-the-loop-means from figs/P3/p3-08-what-the-loop-means.py, function means; fig:fug-loop-means -->
-<metadata id="m3-figure">{"name": "p3-08-what-the-loop-means", "source": "figs/P3/p3-08-what-the-loop-means.py", "function": "means", "labels": ["fig:fug-loop-means"], "sha256": "fd935ed17d7e1afe5965724ce298ef96a8e0cf5d1a5dd5c152ec5d8c52cb7c88", "kind": "graph", "alt": "One cold line with a flat level. Blue: the liquid, to the left of the level. Orange: from there down to the lowest point, a liquid that should boil; and from the highest point down to the level on the right, a gas that should have drops. Red and dashed: the rising piece between them, which cannot exist. Blue again: the gas."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-what-the-loop-means", "source": "figs/P3/p3-08-what-the-loop-means.py", "function": "means", "labels": ["fig:fug-loop-means"], "sha256": "0a0ab7739bed42464fdcadca9e31842ccc1a6d41b14fb16f489400ab428ff6a9", "kind": "graph", "alt": "One cold line with a flat level. Blue: the liquid, to the left of the level. Orange: from there down to the lowest point, a liquid that should boil; and from the highest point down to the level on the right, a gas that should have drops. Red and dashed: the rising piece between them, which cannot exist. Blue again: the gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

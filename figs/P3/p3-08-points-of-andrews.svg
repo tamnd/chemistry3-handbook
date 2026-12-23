@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.47pt" viewBox="0 0 378.1 241.47">
 <!-- figure p3-08-points-of-andrews from figs/P3/p3-08-points-of-andrews.py, function points; fig:fug-points -->
-<metadata id="m3-figure">{"name": "p3-08-points-of-andrews", "source": "figs/P3/p3-08-points-of-andrews.py", "function": "points", "labels": ["fig:fug-points"], "sha256": "8acd25570e70054ccb0a4024824080afc6cb7bc0ecb0364561bf1ab95c748880", "kind": "graph", "alt": "Pressure against molar volume for five temperatures. At 13.1 and 21.5 degrees the points run flat between two corners, near 49 and 60 atmospheres. At 31.1 degrees there is a bend and no flat piece. At 35.5 and 48.1 degrees the pressure climbs all the way to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-points-of-andrews", "source": "figs/P3/p3-08-points-of-andrews.py", "function": "points", "labels": ["fig:fug-points"], "sha256": "ba819a1e7993a5b3b8e02154157d1bf6287a04309cc7a0c81b95bac9ca5f264e", "kind": "graph", "alt": "Pressure against molar volume for five temperatures. At 13.1 and 21.5 degrees the points run flat between two corners, near 49 and 60 atmospheres. At 31.1 degrees there is a bend and no flat piece. At 35.5 and 48.1 degrees the pressure climbs all the way to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

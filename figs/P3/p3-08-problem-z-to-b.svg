@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="226.87pt" viewBox="0 0 339.92 226.87">
 <!-- figure p3-08-problem-z-to-b from figs/P3/p3-08-problem-z-to-b.py, function lines; fig:fug-problem-z -->
-<metadata id="m3-figure">{"name": "p3-08-problem-z-to-b", "source": "figs/P3/p3-08-problem-z-to-b.py", "function": "lines", "labels": ["fig:fug-problem-z"], "sha256": "4ee34eb26ad332f29f0b95c70ea718602253c613739a70928864efca3275e4b9", "kind": "graph", "alt": "pV/(RT) of nitrogen from 0 to 20 bar. Five straight lines leave from 1. At 20 bar they are at 0.957 for 200 K, 0.984 for 250 K, 0.996 for 300 K, 1.002 for 350 K and 1.006 for 400 K."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-problem-z-to-b", "source": "figs/P3/p3-08-problem-z-to-b.py", "function": "lines", "labels": ["fig:fug-problem-z"], "sha256": "43f217e5e4618320971b3b633d2a76518e8228a1b9aff802d4b6e477d1508054", "kind": "graph", "alt": "pV/(RT) of nitrogen from 0 to 20 bar. Five straight lines leave from 1. At 20 bar they are at 0.957 for 200 K, 0.984 for 250 K, 0.996 for 300 K, 1.002 for 350 K and 1.006 for 400 K."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

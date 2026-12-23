@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p3-08-three-eighths from figs/P3/p3-08-three-eighths.py, function eighths; fig:fug-eighths -->
-<metadata id="m3-figure">{"name": "p3-08-three-eighths", "source": "figs/P3/p3-08-three-eighths.py", "function": "eighths", "labels": ["fig:fug-eighths"], "sha256": "41284f5f038ec5f06dd694086450490efb0380553b1e24e6871d0466effc282d", "kind": "graph", "alt": "Eight bars for the measured number: helium 0.304, hydrogen 0.303, nitrogen 0.289, argon 0.290, methane 0.286, carbon dioxide 0.275, ammonia 0.246, water 0.229. A line for van der Waals at 0.375 lies above all of them, and one for Peng and Robinson at 0.307 lies just above the first."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-three-eighths", "source": "figs/P3/p3-08-three-eighths.py", "function": "eighths", "labels": ["fig:fug-eighths"], "sha256": "5ae579a131a316ce8ab10bf2b4b0a8b6e55ef54243310ce98afc824683678f63", "kind": "graph", "alt": "Eight bars for the measured number: helium 0.304, hydrogen 0.303, nitrogen 0.289, argon 0.290, methane 0.286, carbon dioxide 0.275, ammonia 0.246, water 0.229. A line for van der Waals at 0.375 lies above all of them, and one for Peng and Robinson at 0.307 lies just above the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

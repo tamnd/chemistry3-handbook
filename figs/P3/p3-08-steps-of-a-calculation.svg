@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p3-08-steps-of-a-calculation from figs/P3/p3-08-steps-of-a-calculation.py, function ways; fig:fug-steps -->
-<metadata id="m3-figure">{"name": "p3-08-steps-of-a-calculation", "source": "figs/P3/p3-08-steps-of-a-calculation.py", "function": "ways", "labels": ["fig:fug-steps"], "sha256": "3995a073ebc7617d1907f4ba43adbb2259cb1a07235dcf263899b6c7c4ff5b09", "kind": "drawing", "alt": "A chart with two ways down. From T, p and the shares the left way goes over B of each pair to ln phi from B, for low pressure. The right way goes over a and b of each gas and over the mixed a and b to the volume and ln phi from the equation. Both end at f = phi x p and at the chemical potential."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-steps-of-a-calculation", "source": "figs/P3/p3-08-steps-of-a-calculation.py", "function": "ways", "labels": ["fig:fug-steps"], "sha256": "ac1a09f578d94a337b42d92ac2866bceee77270600599a854c6301f7ce14e53f", "kind": "drawing", "alt": "A chart with two ways down. From T, p and the shares the left way goes over B of each pair to ln phi from B, for low pressure. The right way goes over a and b of each gas and over the mixed a and b to the volume and ln phi from the equation. Both end at f = phi x p and at the chemical potential."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

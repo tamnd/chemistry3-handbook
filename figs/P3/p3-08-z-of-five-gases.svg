@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-08-z-of-five-gases from figs/P3/p3-08-z-of-five-gases.py, function five; fig:fug-five-gases -->
-<metadata id="m3-figure">{"name": "p3-08-z-of-five-gases", "source": "figs/P3/p3-08-z-of-five-gases.py", "function": "five", "labels": ["fig:fug-five-gases"], "sha256": "58d0ce2bad3728400ffa0ec69b7800cbaf46741dd17ddb881bdffb92e3059e05", "kind": "graph", "alt": "Two graphs of pV/(RT) at 25 degrees. Up to 100 bar helium and hydrogen climb straight to 1.05 and 1.06, nitrogen stays near 1, methane sinks to 0.85, and carbon dioxide sinks to 0.67 and drops to 0.16 at 64 bar. Up to 1000 bar all five climb, to between 1.4 and 2.1."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-z-of-five-gases", "source": "figs/P3/p3-08-z-of-five-gases.py", "function": "five", "labels": ["fig:fug-five-gases"], "sha256": "2b1192bc19cf87ee78cc2ab0d409421a75f970bee7fecd2e7b2ac2317eeb80f2", "kind": "graph", "alt": "Two graphs of pV/(RT) at 25 degrees. Up to 100 bar helium and hydrogen climb straight to 1.05 and 1.06, nitrogen stays near 1, methane sinks to 0.85, and carbon dioxide sinks to 0.47 and drops to 0.16 at 64 bar. Up to 1000 bar all five climb, to between 1.4 and 2.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

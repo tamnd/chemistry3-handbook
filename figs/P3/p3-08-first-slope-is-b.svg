@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-08-first-slope-is-b from figs/P3/p3-08-first-slope-is-b.py, function slope; fig:fug-first-slope -->
-<metadata id="m3-figure">{"name": "p3-08-first-slope-is-b", "source": "figs/P3/p3-08-first-slope-is-b.py", "function": "slope", "labels": ["fig:fug-first-slope"], "sha256": "08734a17b70695bc77e4818d35411c2a4240003a1a2d61f6a71cc6400f8df2b7", "kind": "graph", "alt": "pV/(RT) from 0 to 40 bar. Four straight lines leave from 1: hydrogen and helium go up a little, nitrogen goes down a little, and carbon dioxide goes down to 0.80. The measured points of the first three lie on their lines at 20 and 40 bar. Those of carbon dioxide lie below, at 0.89 and 0.76."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-first-slope-is-b", "source": "figs/P3/p3-08-first-slope-is-b.py", "function": "slope", "labels": ["fig:fug-first-slope"], "sha256": "b00c191b590fb440a92fa1dd51714dbf034f4403953cabb3b4958a084897a4a9", "kind": "graph", "alt": "pV/(RT) from 0 to 40 bar. Four straight lines leave from 1: hydrogen and helium go up a little, nitrogen goes down a little, and carbon dioxide goes down to 0.80. The measured points of the first three lie on their lines at 20 and 40 bar. Those of carbon dioxide lie below, at 0.89 and 0.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

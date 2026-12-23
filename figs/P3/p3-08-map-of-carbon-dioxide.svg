@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-08-map-of-carbon-dioxide from figs/P3/p3-08-map-of-carbon-dioxide.py, function chart; fig:fug-map -->
-<metadata id="m3-figure">{"name": "p3-08-map-of-carbon-dioxide", "source": "figs/P3/p3-08-map-of-carbon-dioxide.py", "function": "chart", "labels": ["fig:fug-map"], "sha256": "d1aa3281cbf497b70442c49e95efbbc56f6089c8da871a048294b4fdf3adb106", "kind": "graph", "alt": "Pressure against molar volume of carbon dioxide. A dome stands on the lower left with its top at 0.094 L and 73.8 bar. Lines at 13.1 and 21.5 degrees cross it as flat pieces at 48.6 and 59.3 bar. The line at 31.1 degrees passes the top, and those at 35.5 and 48.1 degrees run above it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-map-of-carbon-dioxide", "source": "figs/P3/p3-08-map-of-carbon-dioxide.py", "function": "chart", "labels": ["fig:fug-map"], "sha256": "e9dd7ef22a5bb506fa22e2f7541caa688023ef177ac7a7967c948e59ec362b78", "kind": "graph", "alt": "Pressure against molar volume of carbon dioxide. A dome stands on the lower left with its top at 0.094 L and 73.8 bar. Lines at 13.1 and 21.5 degrees cross it as flat pieces at 48.6 and 59.3 bar. The line at 31.1 degrees passes the top, and those at 35.5 and 48.1 degrees run above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -172,8 +172,8 @@
 </g>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 151.15 -58.74 L 101.28 -117.41 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="#1f2328" d="M 100.4 119.82 C 100.4 119.21 99.91 118.72 99.3 118.72 C 98.69 118.72 98.2 119.21 98.2 119.82 C 98.2 120.43 98.69 120.93 99.3 120.93 C 99.91 120.93 100.4 120.43 100.4 119.82 Z M 100.4 119.82 "/>
-<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 267.93 -126.29 L 282.05 -189.81 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
-<path fill="#1f2328" d="M 280.74 192.05 C 280.74 191.44 280.25 190.95 279.64 190.95 C 279.03 190.95 278.53 191.44 278.53 192.05 C 278.53 192.66 279.03 193.15 279.64 193.15 C 280.25 193.15 280.74 192.66 280.74 192.05 Z M 280.74 192.05 "/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 267.93 -126.29 L 282.05 -187.94 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
+<path fill="#1f2328" d="M 280.74 190.18 C 280.74 189.57 280.25 189.08 279.64 189.08 C 279.03 189.08 278.53 189.57 278.53 190.18 C 278.53 190.79 279.03 191.29 279.64 191.29 C 280.25 191.29 280.74 190.79 280.74 190.18 Z M 280.74 190.18 "/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 34.78 -221.9 L 34.78 -218.92 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 105.45 -221.9 L 105.45 -218.92 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 176.09 -221.9 L 176.09 -218.92 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.689)"/>

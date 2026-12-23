@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-08-phi-map from figs/P3/p3-08-phi-map.py, function chart; fig:fug-phi-map -->
-<metadata id="m3-figure">{"name": "p3-08-phi-map", "source": "figs/P3/p3-08-phi-map.py", "function": "chart", "labels": ["fig:fug-phi-map"], "sha256": "e6b83af6e05fea9f5f54ce69fea1963effc30069c75f41c10b6f3f86a0226aa8", "kind": "graph", "alt": "phi from 0 to 1.2 against the pressure in critical units on a scale of powers, from 0.1 to 10. Ten curves from 0.8 to 5 critical temperatures start near 1. The colder ones fall steeply; at the critical point phi is 0.64. The line at 2 sinks slowly to 0.86, that at 3 stays at 1 for a long way, and that at 5 climbs to 1.12."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-phi-map", "source": "figs/P3/p3-08-phi-map.py", "function": "chart", "labels": ["fig:fug-phi-map"], "sha256": "f3b769e9c594cd89f352712dec46fa8c259a5d86cae68d8a2a06625e191a9b37", "kind": "graph", "alt": "phi from 0 to 1.2 against the pressure in critical units on a scale of powers, from 0.1 to 10. Ten curves from 0.8 to 5 critical temperatures start near 1. The colder ones fall steeply; at the critical point phi is 0.64. The line at 2 sinks slowly to 0.86, that at 3 stays at 1 for a long way, and that at 5 climbs to 1.12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

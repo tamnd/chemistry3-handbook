@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p3-08-pair-and-virial from figs/P3/p3-08-pair-and-virial.py, function both; fig:fug-pair -->
-<metadata id="m3-figure">{"name": "p3-08-pair-and-virial", "source": "figs/P3/p3-08-pair-and-virial.py", "function": "both", "labels": ["fig:fug-pair"], "sha256": "339bb1678b039fd29ee621d6c72ef591c79a87ca8833db421ce689a5fb3fec65", "kind": "graph", "alt": "Left: the energy of two molecules against their distance. It is steep and positive below 0.37 nm, has a valley 97 K deep at 0.42 nm and comes back to zero near 1 nm. Right: the second virial coefficient against temperature. The curve goes from -110 at 120 K through zero near 325 K to +29 at 1000 K, and the points lie on it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-pair-and-virial", "source": "figs/P3/p3-08-pair-and-virial.py", "function": "both", "labels": ["fig:fug-pair"], "sha256": "b90290e39428d3e08929500eaf7f6cd9800e9dd2f58787ffa198aaad529de883", "kind": "graph", "alt": "Left: the energy of two molecules against their distance. It is steep and positive below 0.37 nm, has a valley 97 K deep at 0.42 nm and comes back to zero near 1 nm. Right: the second virial coefficient against temperature. The curve goes from -110 at 120 K through zero near 325 K to +29 at 1000 K, and the points lie on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

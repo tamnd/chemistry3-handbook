@@ -6,7 +6,7 @@ from _p3_08 import LIQUID, P, page, physics, tint, waals, words
 
 from chb.figlib import FULL, figure
 
-STATES = (("A", 3.6, 0.53), ("B", 1.15, 0.62), ("C", 0.5, 1.15), ("D", 1.7, 1.55))
+STATES = (("A", 3.75, 0.5), ("B", 1.15, 0.62), ("C", 0.5, 1.15), ("D", 1.7, 1.55))
 
 
 @figure("p3-08-check-gas-or-liquid", size=(0.9 * FULL, 2.9), aspect="auto", kind="graph",
@@ -25,9 +25,13 @@ def check(c):
     c.path([tuple(f(math.log(v), P(v, 1))) for v in vs if 0.3 <= P(v, 1) <= 1.9], color="#B45309", width=1.6)
     for name, v, p in STATES:
         q = f(math.log(v), p)
+        if name == "A":                          # the strip between the dome and the line is narrow: a dot there and the letter outside
+            c.circle(tuple(q), 0.07, n=30, fill="ink", color=None)
+            c.segment(tuple(q), (q[0] + 0.55, q[1] + 1.35), color="ink", width=0.8)
+            q = (q[0] + 0.65, q[1] + 1.6)
         c.circle(tuple(q), 0.25, n=40, fill="white", color="ink", width=1.0)
         words(c, q[0], q[1], name)
-    assert P(3.6, 1) > 0.53 and not any(a[1] < 3.6 < a[3] for a in rows if abs(a[0] - 0.53) < 0.02)
+    assert P(3.75, 1) > 0.53 and all(a[3] < 3.7 for a in rows if a[0] > 0.48)
     assert P(1.7, 1) < 1.55 and P(0.55, 1) > 1.15
     words(c, *f(math.log(2.45), 0.95), r"$T_\mathrm{c}$", "#B45309")
     words(c, 0.2, 7.0, "pressure", "mutedtext", pos="right")

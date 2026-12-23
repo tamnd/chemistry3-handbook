@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.11pt" height="126.07pt" viewBox="0 0 377.11 126.07">
 <!-- figure p3-08-corrected-pressure-in-words from figs/P3/p3-08-corrected-pressure-in-words.py, function steps; fig:fug-in-words -->
-<metadata id="m3-figure">{"name": "p3-08-corrected-pressure-in-words", "source": "figs/P3/p3-08-corrected-pressure-in-words.py", "function": "steps", "labels": ["fig:fug-in-words"], "sha256": "83710b0975ee30cc6b183b51710f230692f08b5f13a5528599d2b93e1b4348c2", "kind": "drawing", "alt": "Three boxes with arrows between them. The first says: measure the molar volume at each pressure. The second: take the area, which gives phi, and f is phi times p. The third: put f in the place of p in the formula of the chemical potential."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-corrected-pressure-in-words", "source": "figs/P3/p3-08-corrected-pressure-in-words.py", "function": "steps", "labels": ["fig:fug-in-words"], "sha256": "e07f575a6b6942b0f01bb4dd2bcfebb8fff8470bab8aa53433707caa34113efd", "kind": "drawing", "alt": "Three boxes with arrows between them. The first says: measure the molar volume at each pressure. The second: take the area, which gives phi, and f is phi times p. The third: put f in the place of p in the formula of the chemical potential."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

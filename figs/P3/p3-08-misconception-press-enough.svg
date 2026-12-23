@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="190.87pt" viewBox="0 0 359 190.87">
 <!-- figure p3-08-misconception-press-enough from figs/P3/p3-08-misconception-press-enough.py, function press_on; fig:fug-press-enough -->
-<metadata id="m3-figure">{"name": "p3-08-misconception-press-enough", "source": "figs/P3/p3-08-misconception-press-enough.py", "function": "press_on", "labels": ["fig:fug-press-enough"], "sha256": "0a56a04cc6a6a09b7b38bf35d2fb3a2650917d598ac48cc8b41b0158ac9dba03", "kind": "drawing", "alt": "Two rows of three tubes with a piston that is pushed in from the right. Below the critical temperature the pale gas shrinks, then a dark liquid stands beside the gas with a border, then all is liquid. Above it the colour of the whole filling grows darker in three steps, and no border appears."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-misconception-press-enough", "source": "figs/P3/p3-08-misconception-press-enough.py", "function": "press_on", "labels": ["fig:fug-press-enough"], "sha256": "970823d68eb67aabb258c2ec4bf4c529eb93edc203e8b0642758225417699b20", "kind": "drawing", "alt": "Two rows of three tubes with a piston that is pushed in from the right. Below the critical temperature the pale gas shrinks, then a dark liquid stands beside the gas with a border, then all is liquid. Above it the colour of the whole filling grows darker in three steps, and no border appears."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

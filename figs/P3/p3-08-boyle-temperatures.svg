@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="176.47pt" viewBox="0 0 359 176.47">
 <!-- figure p3-08-boyle-temperatures from figs/P3/p3-08-boyle-temperatures.py, function boyle; fig:fug-boyle-table -->
-<metadata id="m3-figure">{"name": "p3-08-boyle-temperatures", "source": "figs/P3/p3-08-boyle-temperatures.py", "function": "boyle", "labels": ["fig:fug-boyle-table"], "sha256": "381fbe189ba14d423ce3e5e19073db71345b3bc3be46592e9246f8a210495c11", "kind": "graph", "alt": "Four rows on a temperature scale of powers. Helium: van der Waals 17.5 K, measured 23.6 K. Hydrogen: 112 and 107 K. Nitrogen: 426 and 325 K. Carbon dioxide: 1026 and 718 K. A line marks 298 K, between hydrogen and nitrogen."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-boyle-temperatures", "source": "figs/P3/p3-08-boyle-temperatures.py", "function": "boyle", "labels": ["fig:fug-boyle-table"], "sha256": "37430f66aaecc9a6b8a14ca94bdd5cd6c76c2cf8478b779bff741a6c3749c1a6", "kind": "graph", "alt": "Four rows on a temperature scale of powers. Helium: van der Waals 17.5 K, measured 23.6 K. Hydrogen: 112 and 107 K. Nitrogen: 426 and 325 K. Carbon dioxide: 1026 and 718 K. A line marks 298 K, between hydrogen and nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

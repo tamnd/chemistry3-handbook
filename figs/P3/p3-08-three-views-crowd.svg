@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="177.02pt" viewBox="0 0 378.07 177.02">
 <!-- figure p3-08-three-views-crowd from figs/P3/p3-08-three-views-crowd.py, function views; fig:fug-three-views -->
-<metadata id="m3-figure">{"name": "p3-08-three-views-crowd", "source": "figs/P3/p3-08-three-views-crowd.py", "function": "views", "labels": ["fig:fug-three-views"], "sha256": "c9f3d0bfaddfb627beefe3d0cd4f0a3bc80bc8ca885447f1e7d337df2fa1715c", "kind": "three-views", "alt": "Left: a glass tube with a clear liquid below, a gas above and a border between them. Middle: molecules of carbon dioxide, crowded together below and far apart above. Right: the chemical potential of the liquid equals that of the gas; 0.053 and 0.293 L for one mole at 48.6 bar."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-three-views-crowd", "source": "figs/P3/p3-08-three-views-crowd.py", "function": "views", "labels": ["fig:fug-three-views"], "sha256": "756f22294b539ea416f8eb051f400a46eeb12836fb1b3842f789c8774c1a24ea", "kind": "three-views", "alt": "Left: a glass tube with a clear liquid below, a gas above and a border between them. Middle: molecules of carbon dioxide, crowded together below and far apart above. Right: the chemical potential of the liquid equals that of the gas; 0.053 and 0.293 L for one mole at 48.6 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

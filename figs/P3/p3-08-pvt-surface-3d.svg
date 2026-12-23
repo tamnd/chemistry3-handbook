@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-08-pvt-surface-3d from figs/P3/p3-08-pvt-surface-3d.py, function surface; fig:fug-surface -->
-<metadata id="m3-figure">{"name": "p3-08-pvt-surface-3d", "source": "figs/P3/p3-08-pvt-surface-3d.py", "function": "surface", "labels": ["fig:fug-surface"], "sha256": "4b09a8255fe639996b14fc85c81b5edbb29aa81f5a0deb4733d3108ede5b2696", "kind": "drawing", "alt": "A surface in space over volume to the right and temperature to the back, with the pressure as its height. It falls from a steep wall at small volume to the right. In front a shaded piece is flat along each line of one temperature. It gets narrower to the back and ends at the critical point."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-pvt-surface-3d", "source": "figs/P3/p3-08-pvt-surface-3d.py", "function": "surface", "labels": ["fig:fug-surface"], "sha256": "10227043c760544dfeebdd36ed42cd743ea79144d6cfb449d2d93a5191014a7b", "kind": "drawing", "alt": "A surface in space over volume to the right and temperature to the back, with the pressure as its height. It falls from a steep wall at small volume to the right. In front a shaded piece is flat along each line of one temperature. It gets narrower to the back and ends at the critical point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p3-08-lever-on-the-line from figs/P3/p3-08-lever-on-the-line.py, function lever; fig:fug-lever -->
-<metadata id="m3-figure">{"name": "p3-08-lever-on-the-line", "source": "figs/P3/p3-08-lever-on-the-line.py", "function": "lever", "labels": ["fig:fug-lever"], "sha256": "f93082e29801a91f0fca09c23feb636f8b866cb0d5e9f80fc599afd8af4f8fc9", "kind": "drawing", "alt": "A level line at 48.6 bar from the liquid at 0.053 L to the gas at 0.293 L for one mole. A pivot stands at 0.150 L. The arm to the liquid is 0.097 long and gives the share of gas, 0.41. The arm to the gas is 0.143 long and gives the share of liquid, 0.59. A tube beside it shows both."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-lever-on-the-line", "source": "figs/P3/p3-08-lever-on-the-line.py", "function": "lever", "labels": ["fig:fug-lever"], "sha256": "743dd8b2ae54b89f5d133db0582c68696f1227c5f105529b425528aa51d0c791", "kind": "drawing", "alt": "A level line at 48.6 bar from the liquid at 0.053 L to the gas at 0.293 L for one mole. A pivot stands at 0.150 L. The arm to the liquid is 0.097 long and gives the share of gas, 0.41. The arm to the gas is 0.143 long and gives the share of liquid, 0.59. A tube beside it shows both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("p3-08-cooling-by-a-throttle", size=(FULL, 3.3), aspect="auto", kind="graph",
-        alt="Cooling in K for each bar against temperature on a scale of powers. Each line falls and crosses zero once: helium at 45 K, hydrogen at 201 K and nitrogen at 607 K. Carbon "
+        alt="Cooling in K for each bar against temperature on a scale of powers. Each line falls. Helium crosses zero at 45 K, hydrogen at 201 K and nitrogen at 607 K. Carbon "
             "dioxide falls to 0.1 at 800 K and stays above zero. At 298 K nitrogen has 0.22, hydrogen and helium lie below zero.")
 def throttle(c):
     page(c, FULL, 3.3)

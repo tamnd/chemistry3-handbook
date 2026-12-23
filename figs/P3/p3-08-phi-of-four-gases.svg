@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-08-phi-of-four-gases from figs/P3/p3-08-phi-of-four-gases.py, function four; fig:fug-four-gases -->
-<metadata id="m3-figure">{"name": "p3-08-phi-of-four-gases", "source": "figs/P3/p3-08-phi-of-four-gases.py", "function": "four", "labels": ["fig:fug-four-gases"], "sha256": "c2627da075a610e013d9aa3832d15311143610ca994b7505430b1f31c2377c61", "kind": "graph", "alt": "phi of four gases at 723 K from 0 to 1000 bar. Nitrogen climbs to 1.57 and hydrogen to 1.31. Carbon dioxide stays near 1 up to 200 bar and reaches 1.22. Ammonia sinks slowly to 0.85. At 300 bar the points are at 1.14 for nitrogen, 1.09 for hydrogen, 1.02 for carbon dioxide and 0.92 for ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-phi-of-four-gases", "source": "figs/P3/p3-08-phi-of-four-gases.py", "function": "four", "labels": ["fig:fug-four-gases"], "sha256": "43e0d5fe595c5bda594b47dc69222776613bd3cc22f12917f9cd63f374767521", "kind": "graph", "alt": "phi of four gases at 723 K from 0 to 1000 bar. Nitrogen climbs to 1.57 and hydrogen to 1.31. Carbon dioxide stays near 1 up to 200 bar and reaches 1.22. Ammonia sinks slowly to 0.85. At 300 bar the points are at 1.14 for nitrogen, 1.09 for hydrogen, 1.02 for carbon dioxide and 0.92 for ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

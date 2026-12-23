@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-08-cooling-by-a-throttle from figs/P3/p3-08-cooling-by-a-throttle.py, function throttle; fig:fug-throttle -->
-<metadata id="m3-figure">{"name": "p3-08-cooling-by-a-throttle", "source": "figs/P3/p3-08-cooling-by-a-throttle.py", "function": "throttle", "labels": ["fig:fug-throttle"], "sha256": "c6a056f7b53c32840bf757d8459c7dca721d36c92d4013be277130d8380b7bc5", "kind": "graph", "alt": "Cooling in K for each bar against temperature on a scale of powers. Each line falls and crosses zero once: helium at 45 K, hydrogen at 201 K and nitrogen at 607 K. Carbon dioxide falls to 0.1 at 800 K and stays above zero. At 298 K nitrogen has 0.22, hydrogen and helium lie below zero."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-cooling-by-a-throttle", "source": "figs/P3/p3-08-cooling-by-a-throttle.py", "function": "throttle", "labels": ["fig:fug-throttle"], "sha256": "c95ea82d30c453231eb1f50043ba4a780845e8bc6d15444d9be2f532bdf270ab", "kind": "graph", "alt": "Cooling in K for each bar against temperature on a scale of powers. Each line falls. Helium crosses zero at 45 K, hydrogen at 201 K and nitrogen at 607 K. Carbon dioxide falls to 0.1 at 800 K and stays above zero. At 298 K nitrogen has 0.22, hydrogen and helium lie below zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p3-08-border-that-fades from figs/P3/p3-08-border-that-fades.py, function fades; fig:fug-border -->
-<metadata id="m3-figure">{"name": "p3-08-border-that-fades", "source": "figs/P3/p3-08-border-that-fades.py", "function": "fades", "labels": ["fig:fug-border"], "sha256": "94263f29111f75ea40188e68f96503a36a7d4954a019c13b76e6d0452af20dd6", "kind": "drawing", "alt": "Three closed tubes. At 29.0 degrees a border stands near the middle between a dense and a thin form, 0.63 and 0.31 kg/L. At 30.5 degrees the two shades are closer, 0.57 and 0.37 kg/L, and the border is faint. At 31.5 degrees the whole tube has one shade, 0.47 kg/L."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-border-that-fades", "source": "figs/P3/p3-08-border-that-fades.py", "function": "fades", "labels": ["fig:fug-border"], "sha256": "05e86c6d079f814110a85d72a4ba7e075cdc4a07418a68afed77f0d245518ca8", "kind": "drawing", "alt": "Three closed tubes. At 29.0 degrees a border stands near the middle between a dense and a thin form, 0.63 and 0.31 kg/L. At 30.5 degrees the two shades are closer, 0.57 and 0.37 kg/L, and the border is faint. At 31.5 degrees the whole tube has one shade, 0.47 kg/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

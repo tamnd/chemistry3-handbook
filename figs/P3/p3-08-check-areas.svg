@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="198.07pt" viewBox="0 0 339.92 198.07">
 <!-- figure p3-08-check-areas from figs/P3/p3-08-check-areas.py, function check; fig:fug-check-areas -->
-<metadata id="m3-figure">{"name": "p3-08-check-areas", "source": "figs/P3/p3-08-check-areas.py", "function": "check", "labels": ["fig:fug-check-areas"], "sha256": "8f35680558854bfbe49c5f6fa62afa3f3648ad8fe364784d8fd71b633f9f9572", "kind": "graph", "alt": "A line with a loop and a level. The area that the loop cuts out below the level is more than three times as large as the area above it."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-check-areas", "source": "figs/P3/p3-08-check-areas.py", "function": "check", "labels": ["fig:fug-check-areas"], "sha256": "1d1eb45e89f1203efd142dc0f960a9e1bd99b7bcbf821bf3b6143384ea48ef77", "kind": "graph", "alt": "A line with a loop and a level. The area that the loop cuts out below the level is more than three times as large as the area above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

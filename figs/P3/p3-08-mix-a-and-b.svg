@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p3-08-mix-a-and-b from figs/P3/p3-08-mix-a-and-b.py, function table; fig:fug-mix-table -->
-<metadata id="m3-figure">{"name": "p3-08-mix-a-and-b", "source": "figs/P3/p3-08-mix-a-and-b.py", "function": "table", "labels": ["fig:fug-mix-table"], "sha256": "45b09799e72bf7f7e57141d65985394e2f98a1ec161c443156e42290d8c6031d", "kind": "drawing", "alt": "A table with bars. Ammonia: share 0.169, a 2.56, b 0.0231. Nitrogen: share 0.208, a 0.235, b 0.0240. Hydrogen: share 0.623, a 0.222, b 0.0165. Mixture: a 0.442, b 0.0192. The bar for a of ammonia is ten times as long as the other two; the bars for b are nearly alike."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-mix-a-and-b", "source": "figs/P3/p3-08-mix-a-and-b.py", "function": "table", "labels": ["fig:fug-mix-table"], "sha256": "a167efe438c49e5762ce735e7770ba629d031fe1564b315fe89826ef0066b2c6", "kind": "drawing", "alt": "A table with bars. Ammonia: share 0.169, a 2.56, b 0.0231. Nitrogen: share 0.208, a 0.235, b 0.0240. Hydrogen: share 0.623, a 0.222, b 0.0165. Mixture: a 0.442, b 0.0192. The bar for a of ammonia is more than ten times as long as the other two; the bars for b are nearly alike."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

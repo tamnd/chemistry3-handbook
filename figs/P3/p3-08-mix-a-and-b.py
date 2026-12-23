@@ -11,7 +11,7 @@ WANT = {"NH3": ("0.169", "2.56", "0.0231"), "N2": ("0.208", "0.235", "0.0240"), 
 
 @figure("p3-08-mix-a-and-b", size=(FULL, 2.3), aspect="auto", kind="drawing",
         alt="A table with bars. Ammonia: share 0.169, a 2.56, b 0.0231. Nitrogen: share 0.208, a 0.235, b 0.0240. Hydrogen: share 0.623, a 0.222, b 0.0165. Mixture: a 0.442, b 0.0192. The bar for "
-            "a of ammonia is ten times as long as the other two; the bars for b are nearly alike.")
+            "a of ammonia is more than ten times as long as the other two; the bars for b are nearly alike.")
 def table(c):
     page(c, FULL, 2.3)
     ab = {g: peng(g, T) for g in X}

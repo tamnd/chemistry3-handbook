@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p3-08-phi-in-the-mixture from figs/P3/p3-08-phi-in-the-mixture.py, function two; fig:fug-phi-mixture -->
-<metadata id="m3-figure">{"name": "p3-08-phi-in-the-mixture", "source": "figs/P3/p3-08-phi-in-the-mixture.py", "function": "two", "labels": ["fig:fug-phi-mixture"], "sha256": "c9a0594c6bd696b2bb134ff77f8508ccecf2ae3049024c164f45761019ad79e9", "kind": "graph", "alt": "phi of ammonia from 0 to 1000 bar. Pure, it falls to 0.91 near 600 bar and comes back to 0.94. In the mixture it stays between 0.99 and 1.00 up to 380 bar and climbs to 1.09. At 100 bar the two points are at 0.971 and 0.994."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-phi-in-the-mixture", "source": "figs/P3/p3-08-phi-in-the-mixture.py", "function": "two", "labels": ["fig:fug-phi-mixture"], "sha256": "fdb40039925ab8d7871431577b6c81b1701aad4cd4473b1dbf3f191a6054236d", "kind": "graph", "alt": "phi of ammonia from 0 to 1000 bar. Pure, it falls to 0.91 near 600 bar and comes back to 0.94. In the mixture it stays between 0.99 and 1.00 up to 380 bar and climbs to 1.09. At 100 bar the two points are at 0.971 and 0.994."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

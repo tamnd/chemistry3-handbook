@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="183.67pt" viewBox="0 0 339.92 183.67">
 <!-- figure p3-08-check-phi from figs/P3/p3-08-check-phi.py, function check; fig:fug-check-phi -->
-<metadata id="m3-figure">{"name": "p3-08-check-phi", "source": "figs/P3/p3-08-check-phi.py", "function": "check", "labels": ["fig:fug-check-phi"], "sha256": "90568485d21cb72b5c240992d899ca2932ad6da13e613b3c1d40ce5b074253c7", "kind": "graph", "alt": "Three lines of (pV/(RT) - 1)/p against pressure, with a dashed line at one pressure. Line A lies below zero all the way. Line B lies above zero all the way. Line C starts below zero and crosses it at about three quarters of the way to the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-check-phi", "source": "figs/P3/p3-08-check-phi.py", "function": "check", "labels": ["fig:fug-check-phi"], "sha256": "739423c7e4cda87a5d425842f66128f35e4df11ca72de219fed939de0d5beb42", "kind": "graph", "alt": "Three lines of (pV/(RT) - 1)/p against pressure, with a dashed line at one pressure. Line A lies below zero all the way. Line B lies above zero all the way. Line C starts below zero and crosses it at about three quarters of the way to the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

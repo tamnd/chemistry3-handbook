@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-08-lab-squares-under-a-loop from figs/P3/p3-08-lab-squares-under-a-loop.py, function squares; fig:fug-squares -->
-<metadata id="m3-figure">{"name": "p3-08-lab-squares-under-a-loop", "source": "figs/P3/p3-08-lab-squares-under-a-loop.py", "function": "squares", "labels": ["fig:fug-squares"], "sha256": "152aa3ec74701fb31a37cc10f8b952b612e773480446f12f3f41ecb5206f2269", "kind": "graph", "alt": "The curve of van der Waals at 0.9 of the critical temperature on a net of small squares, volume 0.5 to 2.8 and pressure 0.40 to 0.80. It falls steeply to 0.42 at 0.72, climbs to 0.72 at 1.53 and falls slowly to 0.59 at 2.8. No level line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-lab-squares-under-a-loop", "source": "figs/P3/p3-08-lab-squares-under-a-loop.py", "function": "squares", "labels": ["fig:fug-squares"], "sha256": "7b114933cf444d1fe4247d35d99dfbeee40ef66d032336ab6b5cbc4bdc4685db", "kind": "graph", "alt": "The curve of van der Waals at 0.9 of the critical temperature on a net of small squares, volume 0.5 to 2.8 and pressure 0.40 to 0.80. It falls steeply to 0.42 at 0.72, climbs to 0.72 at 1.53 and falls slowly to 0.59 at 2.8. No level line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

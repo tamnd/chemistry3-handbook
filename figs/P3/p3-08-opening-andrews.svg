@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p3-08-opening-andrews from figs/P3/p3-08-opening-andrews.py, function opening; fig:fug-opening -->
-<metadata id="m3-figure">{"name": "p3-08-opening-andrews", "source": "figs/P3/p3-08-opening-andrews.py", "function": "opening", "labels": ["fig:fug-opening"], "sha256": "290df4f43795a64bfcd9d4193c07bbaf785f4606e5573d60c7fc980972c437fb", "kind": "drawing", "alt": "A steel block full of water with a screw at its left side. Two glass tubes stand in it and rise out of it. Mercury fills their wide feet and the lower part of their fine bore. Above the mercury one tube holds carbon dioxide and stands in a glass of warm water; the other one holds air."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-opening-andrews", "source": "figs/P3/p3-08-opening-andrews.py", "function": "opening", "labels": ["fig:fug-opening"], "sha256": "4a3ef076cc4aa7c5bb6da6134063869f72cfbbff19fdce001defc0720354c922", "kind": "drawing", "alt": "A steel block full of water with a screw at its left side. Two glass tubes stand in it and rise out of it. Mercury fills their wide feet and the lower part of their fine bore. Above the mercury one tube holds carbon dioxide and stands in a glass of water; the other one holds air."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

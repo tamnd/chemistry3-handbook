@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.87pt" height="183.67pt" viewBox="0 0 374.87 183.67">
 <!-- figure p3-08-three-pairs from figs/P3/p3-08-three-pairs.py, function pairs; fig:fug-three-pairs -->
-<metadata id="m3-figure">{"name": "p3-08-three-pairs", "source": "figs/P3/p3-08-three-pairs.py", "function": "pairs", "labels": ["fig:fug-three-pairs"], "sha256": "4ee9254dda41d082917acae582f8c9b5ee48b10514576918260bd135ee741a5d", "kind": "particles", "alt": "A box with three dark molecules, gas 1, and seven light ones, gas 2. Beside it are the three kinds of pairs with their chances: two dark ones 0.3 times 0.3 is 0.09, one of each 2 times 0.3 times 0.7 is 0.42, two light ones 0.7 times 0.7 is 0.49."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-three-pairs", "source": "figs/P3/p3-08-three-pairs.py", "function": "pairs", "labels": ["fig:fug-three-pairs"], "sha256": "536de34cdb3f49ca2f42b32b79b6b3d65fdea172d9f51b517774e8a85fc7842b", "kind": "particles", "alt": "A box with three dark molecules, gas 1, and seven light ones, gas 2. Beside it are the three kinds of pairs with their chances: two dark ones 0.3 times 0.3 is 0.09, one of each 2 times 0.3 times 0.7 is 0.42, two light ones 0.7 times 0.7 is 0.49."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

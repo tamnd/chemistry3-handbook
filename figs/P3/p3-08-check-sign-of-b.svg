@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="183.67pt" viewBox="0 0 339.92 183.67">
 <!-- figure p3-08-check-sign-of-b from figs/P3/p3-08-check-sign-of-b.py, function check; fig:fug-check-sign -->
-<metadata id="m3-figure">{"name": "p3-08-check-sign-of-b", "source": "figs/P3/p3-08-check-sign-of-b.py", "function": "check", "labels": ["fig:fug-check-sign"], "sha256": "ce139565fdfddede2dae33f4fc4ff24cb28214c874bee7bcda093f20f4dbb124", "kind": "particles", "alt": "Two boxes of the same size with twelve round molecules each. In box A ten of them touch in five pairs and two are alone. In box B all twelve are alone and lie far from each other."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-check-sign-of-b", "source": "figs/P3/p3-08-check-sign-of-b.py", "function": "check", "labels": ["fig:fug-check-sign"], "sha256": "9eb157ea858bd3d5384a1df54dbbfc3872ea21ee034cfe58e4aea67152cad007", "kind": "particles", "alt": "Two boxes of the same size with twelve round molecules each. In box A ten of them touch in five pairs and two are alone. In box B all twelve are alone and lie far from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

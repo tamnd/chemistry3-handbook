@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure p3-08-where-p-fails from figs/P3/p3-08-where-p-fails.py, function fails; fig:fug-p-fails -->
-<metadata id="m3-figure">{"name": "p3-08-where-p-fails", "source": "figs/P3/p3-08-where-p-fails.py", "function": "fails", "labels": ["fig:fug-p-fails"], "sha256": "601ee6ad25b12fe539fa1bef7fcc42ca32bc339bc9605f688a4b8de6dbdbdc8b", "kind": "graph", "alt": "Chemical potential against pressure on a scale of powers, from 5 to 100 bar. The dashed line of the ideal gas is straight. The curve of carbon dioxide starts on it and bends away below it: 0.56 kJ/mol lower at 50 bar and 1.26 kJ/mol lower at 100 bar."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-where-p-fails", "source": "figs/P3/p3-08-where-p-fails.py", "function": "fails", "labels": ["fig:fug-p-fails"], "sha256": "00a109e5246aeaec7ce3a2b772fd191af3c2875cb186960cb4ab029ebf423315", "kind": "graph", "alt": "Chemical potential against pressure on a scale of powers, from 5 to 100 bar. The dashed line of the ideal gas is straight. The curve of carbon dioxide starts on it and bends away below it: 0.56 kJ/mol lower at 50 bar and 1.26 kJ/mol lower at 100 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

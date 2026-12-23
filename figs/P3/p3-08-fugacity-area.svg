@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p3-08-fugacity-area from figs/P3/p3-08-fugacity-area.py, function area; fig:fug-area -->
-<metadata id="m3-figure">{"name": "p3-08-fugacity-area", "source": "figs/P3/p3-08-fugacity-area.py", "function": "area", "labels": ["fig:fug-area"], "sha256": "abf32fa0d09be596d7c14d67cb41fe5221056400bcfb9996bb5e4a70b65aea02", "kind": "graph", "alt": "Two graphs against pressure from 0 to 100 bar. Above, a curve below zero goes from -3.9 to -6.3 thousandths for each bar, and the area between it and zero is filled up to 50 bar. Below, phi falls from 1 to 0.62, with a point at 50 bar and 0.81."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-fugacity-area", "source": "figs/P3/p3-08-fugacity-area.py", "function": "area", "labels": ["fig:fug-area"], "sha256": "851e6a207198e8c69eaa2cc095d2e9b41e6d235ca86d3bfde7299795a848fa01", "kind": "graph", "alt": "Two graphs against pressure from 0 to 100 bar. Above, a curve below zero goes from -3.9 to -6.3 thousandths for each bar, and the area between it and zero is filled up to 50 bar. Below, phi falls from 1 to 0.62, with a point at 50 bar and 0.81."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

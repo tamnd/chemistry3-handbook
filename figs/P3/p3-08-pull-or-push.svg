@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p3-08-pull-or-push from figs/P3/p3-08-pull-or-push.py, function two; fig:fug-pull-push -->
-<metadata id="m3-figure">{"name": "p3-08-pull-or-push", "source": "figs/P3/p3-08-pull-or-push.py", "function": "two", "labels": ["fig:fug-pull-push"], "sha256": "6bf681650b49130cc19d50842485f9b56997a1ec8cbace951f2cb42be40c8217", "kind": "particles", "alt": "Two boxes with nine nitrogen molecules each. In the cold box six of them stand in three pairs and the arrows of motion are short; B is negative. In the hot box all nine are single and the arrows are long; B is positive."}</metadata>
+<metadata id="m3-figure">{"name": "p3-08-pull-or-push", "source": "figs/P3/p3-08-pull-or-push.py", "function": "two", "labels": ["fig:fug-pull-push"], "sha256": "2cf6e8b4cd8a1b778237983075bec71d673e9805a1ef17509e25cfc5364a6b84", "kind": "particles", "alt": "Two boxes with nine nitrogen molecules each. In the cold box six of them stand in three pairs and the arrows of motion are short; B is negative. In the hot box all nine are single and the arrows are long; B is positive."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
