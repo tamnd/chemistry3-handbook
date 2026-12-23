@@ -35,5 +35,5 @@ Gấp sách lại và trả lời sau một ngày. Mục ghi trong ngoặc có c
 1. Vì sao đường cong $C_p/T$ cao nhất ở 44 K, trong khi chính $C_p$ thì tăng suốt cả quãng? (@sec:low-two-curves)
 2. Đã biết nhiệt dung của một tinh thể ở 3 K. Làm sao tìm entropy của nó ở đó mà không cần tích phân? (@sec:low-third-power)
 3. Định luật thứ ba nói đến ba điều nào? (@sec:low-third-law)
-4. Vì sao nitrogen rắn không giữ phần dư, còn carbon monoxide thì có? (@sec:low-co)
+4. Vì sao nitơ rắn không giữ phần dư, còn carbon monoxide thì có? (@sec:low-co)
 5. Nhiệt và ánh sáng cho hai con số về entropy của hydrogen. Một cái lò phân xử giữa chúng bằng cách nào? (@sec:low-slope)

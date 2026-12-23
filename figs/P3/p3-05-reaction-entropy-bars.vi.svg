@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure p3-05-reaction-entropy-bars from figs/P3/p3-05-reaction-entropy-bars.py, function bars; fig:low-reaction-bars -->
-<metadata id="m3-figure">{"name": "p3-05-reaction-entropy-bars", "source": "figs/P3/p3-05-reaction-entropy-bars.py", "function": "bars", "labels": ["fig:low-reaction-bars"], "sha256": "6503a29ddd6f5a4f61829615c931cf48fde9aaefb40a0e3a3b952955022c1602", "kind": "graph", "sidecar": "a925f562e6690c758e056afb228608b14749597525043b1fd896eceee26833f2", "alt": "Two bars. Before: one mole of nitrogen with 191.6 and three moles of hydrogen with 392.0, together 583.6. After: two moles of ammonia with 385.5. The second bar is shorter by 198.1."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-reaction-entropy-bars", "source": "figs/P3/p3-05-reaction-entropy-bars.py", "function": "bars", "labels": ["fig:low-reaction-bars"], "sha256": "6503a29ddd6f5a4f61829615c931cf48fde9aaefb40a0e3a3b952955022c1602", "kind": "graph", "sidecar": "a6987885f66df66d4abb154eab938af5be2a81ccb767f6a26353ee01f1353c7b", "alt": "Two bars. Before: one mole of nitrogen with 191.6 and three moles of hydrogen with 392.0, together 583.6. After: two moles of ammonia with 385.5. The second bar is shorter by 198.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

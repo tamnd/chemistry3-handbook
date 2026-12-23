@@ -41,7 +41,7 @@ reviewed_by: ""
 1. Nó tăng ở A, nơi một chất rắn cho ra một chất khí. Nó giảm ở B, nơi bốn phân tử khí thành hai. Nó hầu như không đổi ở C, nơi hai phân tử khí thành hai phân tử khác.
 2. $\ce{Kr}$, vì nó nặng hơn. $\ce{H2O(g)}$, vì nó là chất khí. $\ce{CO2}$, vì nó nặng hơn và có thêm một nguyên tử để uốn và quay.
 3. $\Delta S = +170$ J/(mol K).
-4. Số không của nhiệt là do con người chọn và trao cho các đơn chất. Số không của entropy nằm ở 0 K, và từ đó đến nay nitrogen đã ấm lên.
+4. Số không của nhiệt là do con người chọn và trao cho các đơn chất. Số không của entropy nằm ở 0 K, và từ đó đến nay nitơ đã ấm lên.
 :::
 
 ## Những bước đầu tiên

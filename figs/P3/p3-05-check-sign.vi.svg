@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p3-05-check-sign from figs/P3/p3-05-check-sign.py, function three; fig:low-check-sign -->
-<metadata id="m3-figure">{"name": "p3-05-check-sign", "source": "figs/P3/p3-05-check-sign.py", "function": "three", "labels": ["fig:low-check-sign"], "sha256": "13587fae7bc55f6c643de6a21b602aa91383888965c4146dc4ea77332eabae29", "kind": "particles", "sidecar": "123df22f828ccbba23ea9b308afbb65088502f91c24a63b2af2140a6cd7c36b4", "alt": "Three reactions. A: a small crystal of ammonium chloride becomes three molecules of ammonia and three of hydrogen chloride in the gas. B: one molecule of nitrogen and three of hydrogen become two of ammonia. C: one of hydrogen and one of chlorine become two of hydrogen chloride."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-check-sign", "source": "figs/P3/p3-05-check-sign.py", "function": "three", "labels": ["fig:low-check-sign"], "sha256": "13587fae7bc55f6c643de6a21b602aa91383888965c4146dc4ea77332eabae29", "kind": "particles", "sidecar": "381fa57a94705dfb7ef602d814590608da41e98b6432674f2320182d134b538b", "alt": "Three reactions. A: a small crystal of ammonium chloride becomes three molecules of ammonia and three of hydrogen chloride in the gas. B: one molecule of nitrogen and three of hydrogen become two of ammonia. C: one of hydrogen and one of chlorine become two of hydrogen chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

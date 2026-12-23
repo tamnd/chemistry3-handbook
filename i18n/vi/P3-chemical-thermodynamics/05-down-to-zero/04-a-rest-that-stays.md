@@ -52,7 +52,7 @@ Con số này gần với giá trị đo được. Đây là một mô hình ch�
 
 Những cái que khác cũng thế. $\ce{NNO}$, khí cười, có hai đầu gần giống nhau, và phần dư của nó là 6. Một phân tử vòng có một nguyên tử chlorine ở đầu này và một nguyên tử bromine ở đầu kia có 5,7 [@kozliak2008]. Cả hai đều gần $R\ln 2$, nên những phân tử này hầu như chẳng quan tâm mình nằm kiểu nào.
 
-Còn nitrogen thì sao? Que của nó cũng có hai đầu. Nhưng hai đầu ấy *giống hệt nhau*. Quay đầu một phân tử $\ce{N2}$ thì chẳng có gì thay đổi. Bạn không thể tính đó là kiểu thứ hai, và không có phần dư nào.
+Còn nitơ thì sao? Que của nó cũng có hai đầu. Nhưng hai đầu ấy *giống hệt nhau*. Quay đầu một phân tử $\ce{N2}$ thì chẳng có gì thay đổi. Bạn không thể tính đó là kiểu thứ hai, và không có phần dư nào.
 
 @fig:low-ladder có chiếc thang của những con số này. Mỗi khi thấy một khoảng hụt giữa nhiệt và ánh sáng, nhà hoá học nhìn vào chiếc thang này trước tiên.
 

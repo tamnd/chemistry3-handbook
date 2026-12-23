@@ -78,7 +78,7 @@ Hai tinh thể của thiếc, hai đường cong, một điểm xuất phát. Ha
 
 Hãy để ý một chi tiết, vì nó dạy ta một điều. Giá trị tốt nhất cho thiếc trắng ngày nay là 51,2 J/(mol K) [@robie1995], còn Lewis và Randall có 46,7. Con số của họ nhỏ quá một phần mười. Vậy mà vòng đi vẫn khép. Nếu cả hai tinh thể được đo bằng cùng một nhiệt kế, và đầu lạnh được phỏng đoán theo cùng một cách cho cả hai, thì hai sai số gần như bằng nhau, và chúng mất đi khi ta lấy hiệu.
 
-Một vòng với thiếc thì chưa đủ cho một định luật. Lewis và Randall kể ra nhiều vòng nữa, với sulfur, với chlorine, với các muối của bạc và chì. Phần lớn đều khép. Những vòng không khép còn đáng chú ý hơn, và chúng là chuyện tiếp theo.
+Một vòng với thiếc thì chưa đủ cho một định luật. Lewis và Randall kể ra nhiều vòng nữa, với lưu huỳnh, với chlorine, với các muối của bạc và chì. Phần lớn đều khép. Những vòng không khép còn đáng chú ý hơn, và chúng là chuyện tiếp theo.
 
 ::: check chk:low-stairs
 1. @fig:low-check-stairs có cầu thang của một chất chưa biết. Hãy đọc ra điểm nóng chảy, nhiệt nóng chảy và nhiệt hoá hơi của nó.

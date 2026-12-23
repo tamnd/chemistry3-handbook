@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure p3-05-check-which-keeps from figs/P3/p3-05-check-which-keeps.py, function four; fig:low-check-keeps -->
-<metadata id="m3-figure">{"name": "p3-05-check-which-keeps", "source": "figs/P3/p3-05-check-which-keeps.py", "function": "four", "labels": ["fig:low-check-keeps"], "sha256": "17df904174b1357a486c3efe3acae95de74cb778c9fd36438cfb085c7ed3fda1", "kind": "particles", "sidecar": "adc404b7974cab2f028e1a0956fe70a8d84e1d62deab72f15a831dcabafcd7ef", "alt": "Four small layers of nine particles: single atoms of argon, rods of carbon dioxide with a carbon atom in the middle and equal ends, rods of laughing gas with two nitrogen atoms and one oxygen atom, and pairs of hydrogen and chlorine."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-check-which-keeps", "source": "figs/P3/p3-05-check-which-keeps.py", "function": "four", "labels": ["fig:low-check-keeps"], "sha256": "17df904174b1357a486c3efe3acae95de74cb778c9fd36438cfb085c7ed3fda1", "kind": "particles", "sidecar": "0d7272089141ae8db1dcff640aabc3c710ac421bbb4594a49076c27a4d255e4a", "alt": "Four small layers of nine particles: single atoms of argon, rods of carbon dioxide with a carbon atom in the middle and equal ends, rods of laughing gas with two nitrogen atoms and one oxygen atom, and pairs of hydrogen and chlorine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
