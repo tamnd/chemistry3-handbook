@@ -5,7 +5,7 @@ title: Equal volumes, equal numbers
 The scale gave one fact. The second one comes from a measuring glass, and it was found with gases. Chemists shut gases in glass tubes and read their volumes in litres, always at the same temperature and the same pressure. Two results are enough for us. @fig:kar-litres-of-gay-lussac has both.
 
 ::: figure fig:kar-litres-of-gay-lussac {fig=s15-04-litres-of-gay-lussac width=1}
-Two results with gases, each at one temperature and one pressure. Above: hydrogen and chlorine give hydrogen chloride. Below: hydrogen and oxygen give steam. This picture is wrong about the cubes: a gas has no shape of its own.
+Two results with gases, each at one temperature and one pressure. First row: hydrogen and chlorine give hydrogen chloride. Second row: hydrogen and oxygen give steam. This picture is wrong about the cubes: a gas has no shape of its own.
 :::
 
 - One litre of hydrogen and one litre of chlorine give two litres of hydrogen chloride [@avogadro1811].
