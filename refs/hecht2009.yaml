@@ -1,0 +1,15 @@
+key: hecht2009
+type: article
+authors: [M. H. Hecht, S. P. Kounaves, R. C. Quinn, S. J. West, S. M. M. Young, D. W. Ming, D. C. Catling, B. C. Clark, W. V. Boynton, J. Hoffman, L. P. DeFlores, K. Gospodinova, J. Kapit, P. H. Smith]
+title: "Detection of perchlorate and the soluble chemistry of Martian soil at the Phoenix lander site"
+journal: Science
+volume: 325
+number: 5936
+year: 2009
+pages: 64-67
+doi: 10.1126/science.1172466
+open: false
+note: Only the abstract was read.
+uses:
+  I1/03: 0.4 to 0.6 percent of perchlorate in the soil at the landing site, by mass.
+  I1/11: Perchlorate in the soil of Mars.

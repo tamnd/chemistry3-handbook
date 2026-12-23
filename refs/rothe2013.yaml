@@ -1,0 +1,15 @@
+key: rothe2013
+type: article
+authors: [S. Rothe, A. N. Andreyev, S. Antalic, A. Borschevsky, L. Capponi, "and others"]
+title: "Measurement of the first ionization potential of astatine by laser ionization spectroscopy"
+journal: Nature Communications
+volume: 4
+year: 2013
+pages: "1835"
+doi: 10.1038/ncomms2819
+url: https://www.nature.com/articles/ncomms2819
+accessed: 2026-12-23
+open: true
+note: "The ionization energy of astatine is 9.31751 eV. The paper estimates 0.07 g of astatine in the crust of the Earth."
+uses:
+  I1/11: "The ionization energy of astatine, its amount in the Earth and the mass of the sample."
