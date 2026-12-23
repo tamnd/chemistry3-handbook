@@ -1367,7 +1367,7 @@
   term:
     en: smoothing
   home: F5/07-spectra/05-noise-and-smoothing
-  prerequisites: [outlier]
+  prerequisites: [peak-area]
 - id: implicit-method
   term:
     en: implicit method
