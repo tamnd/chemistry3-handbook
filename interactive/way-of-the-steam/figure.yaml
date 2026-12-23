@@ -1,0 +1,30 @@
+# S2, chapter 5. A ring goes along the way from the spout into the air and says what is there. The still picture is
+# figs/S2/s2-05-spout-large.py, with all three rings. Nothing here is a thing to do at a kettle.
+inputs:
+  - key: place
+    label: {en: "Move the ring along", vi: "Đưa vòng tròn đi tiếp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: rings
+    label: {en: "Rings", vi: "Số vòng tròn"}
+    digits: 0
+say:
+  steam:
+    en: "Ring 1 is on the gap. You see nothing there, but steam is there. It is hot and it burns."
+    vi: "Vòng 1 ở chỗ trống. Con không thấy gì, nhưng ở đó có hơi nước. Hơi nước rất nóng và gây bỏng."
+  cloud:
+    en: "Ring 2 is on the white cloud. This is not steam any more. It is made of tiny drops of water."
+    vi: "Vòng 2 ở đám mây trắng. Đây không còn là hơi nước nữa. Nó gồm những giọt nước rất nhỏ."
+  air:
+    en: "Ring 3 is after the cloud. The tiny drops have evaporated. Their water is in the air, and you cannot see it."
+    vi: "Vòng 3 ở sau đám mây. Những giọt nước nhỏ đã bay hơi. Nước ở trong không khí, và con không nhìn thấy."
+checks:
+  - in: {place: 1}
+    out: {rings: 1, say: steam}
+  - in: {place: 2}
+    out: {rings: 2, say: cloud}
+  - in: {place: 3}
+    out: {rings: 3, say: air}
