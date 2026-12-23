@@ -1,0 +1,11 @@
+key: wikipediainfrared2026
+type: web
+title: "Infrared"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Infrared"
+accessed: 2026-12-23
+open: true
+note: "William Herschel put a thermometer beyond the red end of the spectrum of the sun and published it in 1800. The year is the year of reading."
+uses:
+  A2/05: "The history of infrared light."

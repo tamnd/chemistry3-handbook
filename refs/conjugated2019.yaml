@@ -7,3 +7,5 @@ url: https://chem.libretexts.org/Courses/Winona_State_University/Klein_and_Strau
 accessed: 2026-12-23
 open: true
 note: "For the wavelengths of ethene, 1,3-butadiene and 1,3,5-hexatriene and for the colour of carotene. Licence CC BY-NC-SA 4.0."
+uses:
+  A2/05: "Ethene takes light at 171 nm, as the row of one double bond."

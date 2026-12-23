@@ -8,30 +8,30 @@ inputs:
     step: 10
     start: 0
   - key: s
-    label: {en: "Step away from this day (d)", vi: "Bước đi khỏi ngày đó (d)"}
+    label: {en: "Step away from this day (d)", vi: "Bước tính từ ngày đó (d)"}
     min: 10
     max: 150
     step: 10
     start: 80
 readout:
   - key: gap
-    label: {en: "Gap after the step", vi: "Khoảng hở sau cả bước"}
+    label: {en: "Gap after the step", vi: "Độ lệch sau cả bước"}
     unit: "%"
     digits: 2
   - key: small
-    label: {en: "Gap after half of it", vi: "Khoảng hở sau nửa bước"}
+    label: {en: "Gap after half of it", vi: "Độ lệch sau nửa bước"}
     unit: "%"
     digits: 2
   - key: ratio
-    label: {en: "One divided by the other", vi: "Tỉ số của hai khoảng hở"}
+    label: {en: "One divided by the other", vi: "Tỉ số của hai độ lệch"}
     digits: 2
 say:
   four:
     en: "Twice the step gives nearly four times the gap: {ratio}. Now move the point where the tangent touches. Does this number change?"
-    vi: "Bước dài gấp đôi cho khoảng hở gần gấp bốn: {ratio}. Bây giờ hãy dời điểm tiếp xúc. Con số này có thay đổi không?"
+    vi: "Bước dài gấp đôi cho độ lệch gần gấp bốn: {ratio}. Bây giờ hãy dời chỗ tiếp tuyến chạm đường cong. Con số này có thay đổi không?"
   fewer:
     en: "The gap grows by a factor of {ratio}, less than four. The step is no longer small, and the next term of the series counts. Make the step shorter."
-    vi: "Khoảng hở tăng {ratio} lần, ít hơn bốn lần. Bước không còn nhỏ nữa, và số hạng tiếp theo của chuỗi bắt đầu có ảnh hưởng. Hãy rút ngắn bước."
+    vi: "Độ lệch tăng {ratio} lần, ít hơn bốn lần. Bước không còn nhỏ nữa, và số hạng tiếp theo của chuỗi trở nên đáng kể. Hãy rút ngắn bước."
 # By hand for p = 0 and s = 80: k t = 0.40073, the curve has 0.66983 and the line 0.59927, so the gap is 0.0706. For 40 days it is 0.0188
 # (the table of Section 12.1). The factor exp(-k p) stands in both gaps, so the ratio does not depend on p.
 checks:

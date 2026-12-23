@@ -1,0 +1,63 @@
+# I1, chapter 9. The molecule P4 to turn: four atoms, six edges of 219.9 pm (refs/wikipediaallotropesp2026.yaml), 60 degrees in every corner of a face.
+# The angle "on the page" is that of the marked corner in the flat picture, without the small effect of the near eye.
+# The still picture is figs/I1/i1-09-three-bonds.py, p4-tetrahedron-3d.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 the bonds, 1 one face, 2 the lone pairs", vi: "Hiện: 0 các liên kết, 1 một mặt, 2 các cặp electron riêng"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: edge
+    label: {en: "Each edge", vi: "Mỗi cạnh"}
+    unit: "pm"
+    digits: 1
+  - key: angle
+    label: {en: "Marked angle in the molecule", vi: "Góc được đánh dấu, trong phân tử"}
+    unit: "°"
+    digits: 0
+  - key: page
+    label: {en: "The same angle on the page", vi: "Cùng góc đó, trên trang"}
+    unit: "°"
+    digits: 0
+say:
+  bonds:
+    en: "Follow the sticks from any ball. There are three, and all four balls are equal."
+    vi: "Hãy đi theo các thanh từ một quả cầu bất kì. Luôn có ba thanh, và bốn quả cầu đều như nhau."
+  face:
+    en: "The coloured face has three equal sides. Turn it until it lies flat on the page."
+    vi: "Mặt được tô màu có ba cạnh bằng nhau. Hãy xoay cho đến khi nó nằm phẳng trên trang."
+  flat:
+    en: "Now the coloured face lies flat on the page, and you see its real angle: 60°."
+    vi: "Bây giờ mặt được tô màu nằm phẳng trên trang, và bạn thấy góc thật của nó: 60°."
+  pairs:
+    en: "Each atom has one pair for itself. The four pairs point outward, away from the cage."
+    vi: "Mỗi nguyên tử có một cặp electron riêng. Bốn cặp này hướng ra ngoài, xa khỏi lồng."
+# From a second program (Python), written another way.
+checks:
+  - in: {show: 0, turn: 20, tilt: 15}
+    out: {edge: 219.9, angle: 60, page: 65.55004848039, say: bonds}
+  - in: {show: 1, turn: 20, tilt: 15}
+    out: {edge: 219.9, angle: 60, page: 65.55004848039, say: face}
+  - in: {show: 1, turn: 60, tilt: 20}
+    out: {edge: 219.9, angle: 60, page: 59.99894340684, say: flat}
+  - in: {show: 1, turn: -120, tilt: -20}
+    out: {edge: 219.9, angle: 60, page: 59.99894340684, say: flat}
+  - in: {show: 1, turn: -75, tilt: 40}
+    out: {edge: 219.9, angle: 60, page: 93.4988165155, say: face}
+  - in: {show: 2, turn: 0, tilt: 90}
+    out: {edge: 219.9, angle: 60, page: 30.0, say: pairs}

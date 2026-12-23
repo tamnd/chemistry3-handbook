@@ -20,7 +20,7 @@ Công là lực nhân với quãng đường, và thể tích đã tăng thêm $
 $$ w = -p_\mathrm{ext}\,A\,\Delta x = -p_\mathrm{ext}\,\Delta V. $$ {#eq:acc-work}
 
 Với 5 lít khí trong không khí ở 1 bar, ta được
-$$ w = -\qty{100{,}000}{Pa} \times \qty{0.0050}{m^3} = \qty{-500}{J}. $$
+$$ w = -\qty{100\,000}{Pa} \times \qty{0.0050}{m^3} = \qty{-500}{J}. $$
 
 Có một lối tính nhanh đáng nhớ: 1 L nhân với 1 bar là 100 J. Theo chiều ngược lại, cũng công thức ấy dùng được. Khi không khí ép một chất khí co lại, $\Delta V$ âm và $w$ dương.
 

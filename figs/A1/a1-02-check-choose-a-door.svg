@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure a1-02-check-choose-a-door from figs/A1/a1-02-check-choose-a-door.py, function samples; fig:sep-check-door -->
-<metadata id="m3-figure">{"name": "a1-02-check-choose-a-door", "source": "figs/A1/a1-02-check-choose-a-door.py", "function": "samples", "labels": ["fig:sep-check-door"], "sha256": "c24048c23a81914cd1307c6c4c54a63b843b94317c3271d120e9a6e19320e533", "kind": "drawing", "alt": "Four pictures. (a) Cubes of rock salt; the analyte is chloride. (b) A broken eggshell; the analyte is calcium. (c) A leaf of spinach; the analyte is iron. (d) A pane of window glass; the analyte is silicon."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-check-choose-a-door", "source": "figs/A1/a1-02-check-choose-a-door.py", "function": "samples", "labels": ["fig:sep-check-door"], "sha256": "1a2418ccc3127e9ef9d622bce0ae3c3f7bd1a0129304b5ee09ee3a8223f61311", "kind": "drawing", "alt": "Four pictures. (a) Cubes of rock salt; the analyte is chloride. (b) A broken eggshell; the analyte is calcium. (c) A leaf of spinach; the analyte is iron. (d) A pane of window glass; the analyte is silicon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

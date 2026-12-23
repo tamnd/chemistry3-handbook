@@ -40,4 +40,4 @@ Volume P2 lends the table of river waters of Chapter 2 [@hem1985].
 
 ## In this series
 
-Volume A1 takes the budget into the analytical laboratory, with calibration and the smallest amount that a method can find. Volume F5 has the programs for larger sets of data. The mathematics of chance is in `math3:P1`, and errors in physics are in `physics3:F2`. Some of these books are not written yet.
+Volume A1 takes the budget into the analytical laboratory, with calibration and the smallest amount that a method can find. Volume F5 has the programs for larger sets of data. The mathematics of chance is in math3:P1, and errors in physics are in physics3:F2. Some of these books are not written yet.
