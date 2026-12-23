@@ -48,7 +48,7 @@ The flat form is about 50 kJ/mol lower. Ultraviolet light, of 300 to 400 nm, tur
 
 ## A dye with a proton {#sec:dzn-proton}
 
-You may have used methyl orange when you measured an acid. In vinegar it is red, and in soap water it is yellow. Now you can say why.
+You may have used methyl orange when you measured an acid. It is a dye for measuring and not for food. In vinegar it is red, and in soap water it is yellow. Now you can say why.
 
 In acid a proton binds to the bridge, at a nitrogen atom. The bridge is now poor and pulls. At the other end the $\ce{N(CH3)2}$ group gives. So the red form has a strong taker and a strong giver in one row, and it takes light of 510 nm. Without the proton the pull is weaker, and it takes light of 458 nm [@wikipediamethylorange2026].
 
@@ -83,7 +83,7 @@ The anion of 4-nitrophenol. In the first drawing the minus is on the oxygen atom
 :::
 
 ::: example ex:dzn-yellow
-**Yellow or not in blood?** *4-Nitrophenol has a p$K_\mathrm{a}$ of 7.16 and phenol has 9.99. By which factor is the first one the stronger acid? Which share of each is an anion at pH 7.4, the pH of blood?*
+**Yellow or not at pH 7.4?** *4-Nitrophenol has a p$K_\mathrm{a}$ of 7.16 and phenol has 9.99. By which factor is the first one the stronger acid? Which share of each is an anion at pH 7.4, the pH of blood?*
 
 *Solution.* The factor is $10^{9.99 - 7.16} = 10^{2.83}$, about 680.
 
@@ -92,7 +92,7 @@ The share of the anion is $1/(1 + 10^{\mathrm{p}K_\mathrm{a} - \mathrm{pH}})$. F
 *Check.* At pH 7.4 the first acid is a little above its p$K_\mathrm{a}$, so more than half must be anion. The second is more than two units below, so it must be less than one part in a hundred.
 :::
 
-Chemists use this yellow as a flag. They hang a molecule of 4-nitrophenol on something that an enzyme cuts. As long as it hangs there it has no free $\ce{O-}$, and the solution has no colour. With each cut one yellow ion comes free. So you can see with your eyes how fast an enzyme works.
+The substance is a poison: it irritates the skin and the eyes, and it harms the blood of somebody who swallows it [@wikipedianitrophenol2026]. In a lab chemists use its yellow as a flag. They hang a molecule of 4-nitrophenol on something that an enzyme cuts. As long as it hangs there it has no free $\ce{O-}$, and the solution has no colour. With each cut one yellow ion comes free. So you can see with your eyes how fast an enzyme works.
 
 ::: figure fig:dzn-indigo {fig=o2-11-indigo-old-and-new width=1}
 Blue in two centuries. On the left the plant, and next to it how much land it needed in 1897. On the right the barrels of a factory. The molecule in both is the same.

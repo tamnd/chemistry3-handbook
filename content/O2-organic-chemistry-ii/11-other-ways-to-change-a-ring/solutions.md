@@ -137,7 +137,7 @@ The two forms for @exr:dzn-two-bands. Above, without the proton. Below, with it,
 :::
 
 ::: answer exr:dzn-cloth-in-vinegar
-1. It has taken a proton at the bridge. 3. With water, or with a little soap. 5. No, never.
+1. It has taken a proton at the bridge. 3. With water, or with a little soap. 5. In the toilet and on tiles, for example.
 :::
 
 ::: solution exr:dzn-cloth-in-vinegar
@@ -145,7 +145,7 @@ The two forms for @exr:dzn-two-bands. Above, without the proton. Below, with it,
 2. Neither. If the dye had gone out, the water would be coloured and the cloth pale. A change that goes back with soap water has destroyed nothing.
 3. Rinsing with much water takes the acid away. Soap water is weakly basic and does it faster.
 4. Take the giver away, or take one that does not help a proton at the bridge, or make the bridge poorer with takers. Then the proton binds only at a pH far below that of vinegar. Azobenzene without guests takes a proton only in an acid far stronger than that.
-5. Vinegar and bleach never come together. A poisonous gas forms at once. This is so in every wash and with every acid cleaner, and it has nothing to do with this dye.
+5. In the toilet, when one cleaner has bleach and the other one an acid. On tiles and in a kettle, where cleaners against lime are acids. In a bucket for the floor. A poisonous gas forms at once each time, so the two never come together. This has nothing to do with the dye.
 :::
 
 ::: answer exr:dzn-eight-rings

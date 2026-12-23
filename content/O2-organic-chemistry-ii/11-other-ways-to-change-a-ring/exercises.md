@@ -105,7 +105,7 @@ A cloth was dyed with an orange-yellow azo dye that has a $\ce{N(CH3)2}$ group. 
 2. Has the dye been washed out or destroyed? How could he find out without a machine?
 3. How does the yellow come back?
 4. A maker of cloth wants a dye that does not do this. What would you change in the molecule?
-5. A neighbour says: "Put some bleach in as well." What do you answer?
+5. A neighbour says: "Put some bleach in as well." Nobody may do this: bleach and vinegar together give a poisonous gas. In which other places of a house could a bleach and an acid meet?
 :::
 
 ::: exercise exr:dzn-eight-rings {level=2 kind=context views=true}
