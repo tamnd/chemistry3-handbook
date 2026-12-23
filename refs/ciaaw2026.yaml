@@ -13,4 +13,5 @@ uses:
   S15/03: The atomic masses on the tiles, in four digits.
   S15/05: "The atomic masses of the wall table, with which every slip is computed."
   S15/06: "The atomic masses in all sums, in four digits."
+  S15/07: "The atomic masses in all sums, in four digits."
   S15/08: "The atomic masses in all sums, in four digits."
