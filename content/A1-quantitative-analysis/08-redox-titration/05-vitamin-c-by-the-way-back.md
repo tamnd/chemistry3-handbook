@@ -38,7 +38,7 @@ Why would anybody take the longer way? Vitamin C in water gives electrons to the
 
 But a difference has a price. Harvey has the numbers of an orange juice [@harvey94]. Into 5.00 mL of juice went 50.00 mL of iodine with 0.01023 mol/L, and 13.82 mL of thiosulfate with 0.07203 mol/L came back. The iodine was 0.5115 mmol, the rest was 0.4977 mmol, and the vitamin is what lies between: 0.0138 mmol, or 48.5 mg in 100 mL.
 
-Look at the three numbers again. The juice used less than 3 percent of the iodine! If the burette is wrong by 0.10 mL, the rest is wrong by 0.0036 mmol, and the vitamin is wrong by 26 percent. As an exercise in arithmetic this is fine. As a plan it is poor. Take a fifth of the iodine, or more juice, so that about half of the iodine comes back. Before you go there and back, ask how much of the way is yours.
+Look at the three numbers again. The juice used less than 3 percent of the iodine! If the burette is wrong by 0.10 mL, the rest is wrong by 0.0036 mmol, and the vitamin is wrong by 26 percent. As an exercise in arithmetic this is fine. As a plan it is poor. Take a fifth of the iodine and four times as much juice. Then the juice uses 54 percent of the iodine, and about half of it comes back. Before you go there and back, ask how much of the way is yours.
 
 ## Who else answers? {#sec:rdx-who-else}
 

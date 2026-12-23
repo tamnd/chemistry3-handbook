@@ -35,7 +35,7 @@ In the mountains $8.36/9.09 = 0.920$ and $700/760 = 0.921$. The amount follows t
 
 The sensor need not be broken. At noon green plants make oxygen faster than it can leave, and the water holds 126 percent of the table. Come back before sunrise and look again.
 
-**Change one thing.** Use another bottle, 300 mL, and find the concentration of thiosulfate with which a millilitre again means 1 mg/L.
+**Change one thing.** Use another bottle, 300 mL, and find the concentration of thiosulfate with which a millilitre again means 1 mg/L. (You should get 0.0375 mol/L.)
 
 ## Is it six? {#sec:rdx-six-section}
 
@@ -58,4 +58,4 @@ With five the same charge would need 120.0 percent of dichromate in the bottle, 
 
 Now the second method. It has no ammeter and no clock. It weighs a different substance and counts with another one. Two ways that share only the law of the account agree so well that NIST puts an uncertainty of 0.0044 percent on their mean. This is what a good test of @law:rdx-electron-count looks like.
 
-**Change one thing.** Do question 2 for iron(II). If somebody believed that it gives two electrons, what would a pure iron salt look like on the certificate?
+**Change one thing.** Do question 2 for iron(II). If somebody believed that it gives two electrons, what would a pure iron salt look like on the certificate? (Like a salt with 50 percent of iron(II).)

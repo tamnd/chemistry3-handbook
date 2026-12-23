@@ -29,16 +29,16 @@ So the brown in the flask is mostly triiodide [@harvey94]. For the account nothi
 
 ## Where the thiosulfate gets its number {#sec:rdx-standard}
 
-Thiosulfate cannot be weighed in as a standard. Its solution slowly decomposes, and some bacteria even live on it [@harvey94]. So its concentration is measured, with a substance that can be trusted. One of these is potassium dichromate. NIST sells a bottle of 60 g with a certificate: 99.9954 percent, with an expanded uncertainty of 0.0044 percent [@srm136f].
+Thiosulfate cannot be weighed in as a standard. Its solution slowly decomposes, and some bacteria even live on it [@harvey94]. So its concentration is measured, with a substance that can be trusted. One of these is potassium dichromate. NIST sells a bottle of 60 g with a certificate: 99.9954 percent, with an expanded uncertainty of 0.0044 percent. It asks for portions of 250 mg or more [@srm136f].
 
 ::: example ex:rdx-dichromate (A number for the burette)
 Dichromate is poisonous and can cause cancer. The weighing and the titration belong in a supervised laboratory, and here you do the sum.
 
-A portion of 0.2452 g is weighed. With $M = \qty{294.18}{g/mol}$ this is
-$$ n = \frac{\qty{0.2452}{g} \times 0.99995}{\qty{294.18}{g/mol}} = \qty{0.8335}{mmol}. $$
+A portion of 0.2551 g is weighed. With $M = \qty{294.18}{g/mol}$ this is
+$$ n = \frac{\qty{0.2551}{g} \times 0.99995}{\qty{294.18}{g/mol}} = \qty{0.8671}{mmol}. $$
 Each dichromate ion takes six electrons, by way of the iodine, and each thiosulfate gives one. So the flask needs
-$$ 6 \times \qty{0.8335}{mmol} = \qty{5.001}{mmol} $$
-of thiosulfate. The burette shows 49.86 mL at the end. The concentration is $5.001/49.86 = \qty{0.1003}{mol/L}$.
+$$ 6 \times \qty{0.8671}{mmol} = \qty{5.203}{mmol} $$
+of thiosulfate. The burette shows 47.30 mL at the end. The concentration is $5.203/47.30 = \qty{0.1100}{mol/L}$.
 :::
 
 The burette now has a number, and it owes this number to the dichromate. Each result of the next weeks hangs on that one bottle.
@@ -96,7 +96,7 @@ The cure is cheap: a stopper on the flask, much iodide (it holds the iodine back
 ::: example ex:rdx-bleed (One percent into the air)
 In @ex:rdx-dichromate, 1 percent of the iodine leaves before it is counted. Which way does the *concentration of the thiosulfate* go wrong?
 
-The burette stops 1 percent early, at 49.36 mL. The amount of 5.001 mmol comes from the balance and does not change. So the concentration comes out as $5.001/49.36 = \qty{0.1013}{mol/L}$, which is 1 percent too **high**.
+The burette stops 1 percent early, at 46.83 mL. The amount of 5.203 mmol comes from the balance and does not change. So the concentration comes out as $5.203/46.83 = \qty{0.1111}{mol/L}$, which is 1 percent too **high**.
 
 Next week the same burette is used for a sample. If that flask was closed, its volume is right, it is multiplied by a concentration that is too high, and the result is 1 percent too **high**. If the sample leaks as well, its volume is 1 percent too small, and the two errors cancel.
 :::

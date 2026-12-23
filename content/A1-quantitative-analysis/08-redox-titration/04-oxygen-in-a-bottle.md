@@ -8,7 +8,7 @@ Until then, chemists had boiled the water, caught the gases over mercury and ana
 
 ## Five stations {#sec:rdx-stations}
 
-Why not add iodide and be done? By the ladder, oxygen takes electrons from it (@fig:rdx-ladder). But it does so slowly, and a chemist does not want to wait for days while the air comes in. Manganese(II) in a base is fast. So manganese is the porter who takes the electrons to the door, and iodide waits outside.
+Why not add iodide and be done? By the ladder, oxygen takes electrons from it (@fig:rdx-ladder). But it does so slowly, and a chemist does not want to wait for days while the air comes in. Manganese(II) in a base is fast. So manganese is the porter who takes the electrons to the door, and iodide waits at the door. It goes into the bottle together with the base, and nothing happens to it until the acid comes.
 
 @fig:rdx-winkler shows what one sees, station by station.
 
@@ -22,7 +22,7 @@ The five stations of the method: white flakes, brown flakes, a clear brown liqui
 $$ \ce{2Mn(OH)2 + O2 -> 2MnO2 + 2H2O} $$ {#eq:rdx-fixed}
 Oxygen is now part of a solid. It is *fixed*. From this moment on it cannot leave.
 
-**Dissolved.** Acid goes in. The brown solid takes electrons from iodide, and the liquid has the brown of iodine:
+**Dissolved.** Acid goes in. The brown solid takes electrons from the iodide that has been waiting in the base, and the liquid has the brown of iodine:
 $$ \ce{MnO2 + 3I- + 4H+ -> Mn^2+ + I3- + 2H2O} $$ {#eq:rdx-freed}
 
 **Blue, and clear.** Thiosulfate counts the iodine, as in @sec:rdx-starch.
@@ -67,7 +67,7 @@ A bottle filled to the brim, and one with a bubble. The squares count the oxygen
 The most that a bubble of air at 20 °C can add to the result, if all its oxygen reacts, in a bottle of 300 mL.
 :::
 
-This is why the bottle is filled to the brim and closed under water, and why the first liquids go in below the surface. After the brown station the danger is over. The acid can come later, at the bench. But a bottle that waits must stay closed, for the other hole is open as soon as there is iodine (@sec:rdx-leaks).
+This is why the bottle is filled to the brim and closed under water, and why the first liquids go in below the surface. After the brown station the danger is *not* over. There is more white hydroxide in the bottle than the oxygen of the water can use, and the rest would catch the oxygen of new air as well. So the bottle may wait for the acid, but it waits closed. Once the acid is in, manganese(II) takes no more oxygen, and a bubble can no longer make it brown. From then on the other hole is open, for now there is iodine (@sec:rdx-leaks).
 
 The water itself can cheat as well. Nitrite takes part in the iodine reaction, so laboratories remove it with sodium azide, which is a strong poison [@harvey94; @wikipediaazide2026]. Iron(II) gives electrons and has to be removed, too. The strip of the seven verbs knows this: before you measure, you separate.
 
