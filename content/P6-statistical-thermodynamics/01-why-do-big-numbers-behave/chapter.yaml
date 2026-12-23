@@ -1,0 +1,6 @@
+title: Why Do Big Numbers Behave?
+budget: 40
+concepts: [microstate, macrostate, most-probable-distribution]
+figures: [p6-01-opening-ten-and-a-thousand, p6-01-three-views, p6-01-two-dice-table, p6-01-way-and-distribution, p6-01-three-dice-by-hand, p6-01-each-way-is-equal, p6-01-check-which-has-more-ways, p6-01-two-bets, p6-01-throw-more-squares, p6-01-mean-of-many-dice, p6-01-needle-that-stands-still, p6-01-check-how-wide, p6-01-multiply-and-add, p6-01-shares-to-ways, p6-01-peak-in-logarithm, p6-01-one-move, p6-01-largest-term-takes-all, p6-01-check-add-or-multiply, p6-01-waiting-time, p6-01-expansion-by-count, p6-01-same-as-in-p3, p6-01-wall-that-slides, p6-01-check-three-parts, p6-01-one-assumption, p6-01-not-every-way-is-visited, p6-01-tidy-or-many, p6-01-lab-sheet-throws, p6-01-lab-twenty-throws, p6-01-flashes-ratio, p6-01-problem-two-pictures, p6-01-problem-ink, p6-01-problem-two-colours, p6-01-summary-count-and-logarithm]
+data: [F1/rutherford-geiger-1910]
+sources: [bennett2007, galilei1898, rutherford1910, sharp2015, tversky1971]

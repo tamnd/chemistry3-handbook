@@ -199,3 +199,8 @@
   dim: 1
   unit: 1
   home: P6/13-neighbours-on-a-grid
+- symbol: \delta
+  name: gap between a share and one half
+  dim: 1
+  unit: 1
+  home: P6/01-why-do-big-numbers-behave

@@ -38,7 +38,7 @@ The same throw of five squares, told twice. The way has a name for each square. 
 
 With three dice the difference between the two words costs real money. Which sum comes more often, 9 or 10?
 
-Write down the triples. For 9 you find 1 2 6, 1 3 5, 1 4 4, 2 2 5, 2 3 4 and 3 3 3. For 10 you find 1 3 6, 1 4 5, 2 2 6, 2 3 5, 2 4 4 and 3 3 4. That is six for each. So 9 and 10 look equally likely, and a player may believe it for a long time.
+Write down the triples. For 9 you find 1 2 6, 1 3 5, 1 4 4, 2 2 5, 2 3 4 and 3 3 3. For 10 you find 1 3 6, 1 4 5, 2 2 6, 2 3 5, 2 4 4 and 3 3 4. That is six for each. So 9 and 10 look equally likely. The players of Galileo's time knew from long practice that they are not, and somebody ordered him to find the reason [@galilei1898].
 
 ::: figure fig:thr-three-dice-by-hand {fig=p6-01-three-dice-by-hand width=1}
 The triples of the sums 9 and 10, and in how many orders the three dice can show each of them. Six triples each, but 25 ways against 27.
