@@ -17,16 +17,16 @@ Tính cho mỗi electron trong đám mây, vòng carbon nào được lợi nhi�
 Bạn cần hai tờ giấy, một cây bút chì, một cái thước, một thước đo góc và một cái compa. Công việc mất khoảng một giờ. Mũi compa rất nhọn. Hãy lót một miếng bìa cứng dưới tờ giấy, và khép compa lại mỗi khi đặt nó xuống, để nó không đâm vào tay hay vào mặt bàn.
 
 ::: figure fig:huc-lab-compass-sheet {fig=q1-12-lab-compass-sheet width=1}
-Tờ giấy với vòng năm. Bán kính là 10 cm, nên 5 cm trên thước là một $\beta$. Mọi góc đều đo từ đường đi thẳng xuống dưới.
+Tờ giấy với vòng năm. Bán kính là 10 cm, nên 5 cm trên thước là một $\beta$. Mọi góc đều đo từ vạch đi thẳng xuống dưới.
 :::
 
 **Vẽ hình.**
 
-1. Vẽ một đường tròn có bán kính 10 cm. Vẽ đường thẳng ngang từ trái sang phải đi qua tâm. Đường này là $\alpha$.
-2. Vẽ đường thẳng từ tâm đi thẳng xuống dưới. Chỗ nó gặp đường tròn là đỉnh thứ nhất.
-3. Với một vòng $N$ nguyên tử, góc từ đỉnh này đến đỉnh kế tiếp là 360°/$N$. Hãy đo các góc ở tâm bằng thước đo góc, và đánh dấu các đỉnh trên đường tròn.
-4. Đo độ cao của mỗi đỉnh ở trên hay ở dưới đường $\alpha$. Chia cho 5 cm. Đỉnh nằm *dưới* đường ấy có $x$ dương.
-5. Làm như thế với $N$ = 3, 4, 5, 6, 7 và 8. Nếu bạn dùng ba màu thì một đường tròn đủ chỗ cho ba vòng.
+1. Vẽ một hình tròn có bán kính 10 cm. Kẻ một vạch ngang từ trái sang phải đi qua tâm. Vạch này là $\alpha$.
+2. Kẻ một vạch từ tâm đi thẳng xuống dưới. Chỗ nó gặp hình tròn là đỉnh thứ nhất.
+3. Với một vòng $N$ nguyên tử, góc từ đỉnh này đến đỉnh kế tiếp là 360°/$N$. Hãy đo các góc ở tâm bằng thước đo góc, và đánh dấu các đỉnh trên hình tròn.
+4. Đo độ cao của mỗi đỉnh ở trên hay ở dưới vạch $\alpha$. Chia cho 5 cm. Đỉnh nằm *dưới* vạch ấy có $x$ dương.
+5. Làm như thế với $N$ = 3, 4, 5, 6, 7 và 8. Nếu bạn dùng ba màu thì một hình tròn đủ chỗ cho ba vòng.
 
 **Lập bảng.** Với mỗi vòng, hãy viết các giá trị $x$, từ lớn nhất đến nhỏ nhất.
 
