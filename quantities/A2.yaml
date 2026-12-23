@@ -1,0 +1,109 @@
+# A2 Structure Determination by Spectroscopy (quantities/README.md)
+#
+# A2 takes the letters of F4, P1 and O1. The entries here are the signs that are new in A2 or that have another meaning than in those volumes (docs/plan/volumes/A2.md, Section 1). The sign m/z is one sign and no quotient of two quantities, so it has no entry, and a page writes it in the text or in a table. A shift in ppm and a share in percent are pure numbers. The writer of a chapter adds its own.
+
+- symbol: D
+  name: degree of unsaturation
+  dim: 1
+  unit: 1
+  home: A2
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: A2
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: A2
+- symbol: n
+  name: amount of substance
+  dim: N
+  unit: mol
+  home: A2/01-two-colourless-liquids
+- symbol: p
+  name: share of an isotope in the atoms
+  dim: 1
+  unit: 1
+  home: A2/03-twin-peaks
+- symbol: n
+  name: number of atoms of one element
+  dim: 1
+  unit: 1
+  home: A2/03-twin-peaks
+- symbol: \tilde{\nu}
+  name: wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: A2
+- symbol: \nu
+  name: frequency
+  dim: T^-1
+  unit: Hz
+  home: A2
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: A2
+- symbol: k_\mathrm{f}
+  name: force constant of a bond
+  dim: M T^-2
+  unit: N/m
+  home: A2/05-singing-bond
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: A2/05-singing-bond
+- symbol: T
+  name: transmittance
+  dim: 1
+  unit: 1
+  home: A2/05-singing-bond
+- symbol: B_0
+  name: field of the magnet
+  dim: M I^-1 T^-2
+  unit: T
+  home: A2
+- symbol: \delta
+  name: chemical shift
+  dim: 1
+  unit: 1
+  home: A2
+- symbol: J
+  name: coupling constant
+  dim: T^-1
+  unit: Hz
+  home: A2
+- symbol: n
+  name: number of equal neighbours
+  dim: 1
+  unit: 1
+  home: A2/08-talking-neighbours
+- symbol: \varphi
+  name: turn angle of a bond
+  dim: 1
+  unit: rad
+  home: A2
+- symbol: k
+  name: rate constant of an exchange
+  dim: T^-1
+  unit: 1/s
+  home: A2/09-vanishing-signal
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: A2/09-vanishing-signal
+- symbol: r
+  name: distance between two nuclei
+  dim: L
+  unit: m
+  home: A2/11-spice-jar
+- symbol: e
+  name: excess of one hand
+  dim: 1
+  unit: 1
+  home: A2/12-two-hands
