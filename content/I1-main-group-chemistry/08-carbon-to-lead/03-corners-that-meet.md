@@ -95,7 +95,7 @@ Some frames are so open that they have rooms and corridors. They are called *zeo
 Left, a dense frame. Right, an open frame with a room in it, drawn flat. The frame stays, and what lives in the room can change: water leaves and comes back, and one ion can take the place of another.
 :::
 
-Ions in the rooms can be traded against others in water. You met this in E1, Chapter 8: the zeolite in a washing powder takes calcium out of hard water and gives sodium back. The frame itself stays as it is.
+Ions in the rooms can be traded against others in water. You met this in E1, Chapter 8 (@fig:lau-cage): the zeolite in a washing powder takes calcium out of hard water and gives sodium back. The frame itself stays as it is.
 
 ::: figure fig:sil-check-formulas {fig=i1-08-check-read-formula width=0.9}
 For the check: four minerals and their formulas.

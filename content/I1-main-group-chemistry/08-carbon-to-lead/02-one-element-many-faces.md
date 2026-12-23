@@ -58,7 +58,7 @@ Put the three words in a row. *Isotopes* have different nuclei. *Isomers* are di
 
 ## Why your diamond stays {#sec:sil-diamond-stays}
 
-Which face lies lowest? P2 gave you the answer with a surprise in it. Graphite is lower, by 2.90 kJ/mol (@ex:why-diamond). A diamond on your finger is on its way uphill already, and still it does not move. @fig:sil-diamond-uphill shows why. The step down is tiny. The hill before it is not. To reach graphite, atoms must let go of neighbours, and to take a mole of graphite fully apart into atoms costs 717 kJ.
+Which face lies lowest? P2 gave you the answer with a surprise in it. Graphite is lower, by 2.90 kJ/mol (@ex:why-diamond). A diamond on a finger sits one step above the lead of a pencil, and still it does not come down. @fig:sil-diamond-uphill shows why. The step down is tiny. The hill before it is not. To reach graphite, atoms must let go of neighbours, and to take a mole of graphite fully apart into atoms costs 717 kJ.
 
 ::: figure fig:sil-diamond-uphill {fig=i1-08-diamond-is-uphill width=0.95}
 Diamond, graphite and free atoms on one scale, in kJ/mol. The step of 2.9 is as thin as the line that shows it. The height of the hill between the two solids is not known to us, so it is drawn with a broken line.
