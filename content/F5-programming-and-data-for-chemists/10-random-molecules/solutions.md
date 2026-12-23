@@ -36,7 +36,7 @@ title: Solutions
 1. A and C. Both go down. B and D go up, and they need the dice.
 2. A move up is kept with the chance $\mathrm{e}^{-2} = 0.135$. The share is $1/(1 + \mathrm{e}^{2}) = 0.119$.
 3. One half. Moves that were kept take turns: up, down, up, down.
-4. No. The rule gives the right shares after many moves, but a move is not a time. How fast a molecule really climbs depends on the barrier and on its neighbours, and nothing of that is in the rule.
+4. No. The rule gives the right shares after many moves, but a move is not a time. How fast a molecule climbs depends on the barrier and on its neighbours, and nothing of that is in the rule.
 :::
 
 ## First steps
@@ -122,7 +122,7 @@ title: Solutions
 ::: solution exr:rnd-one-third
 (a) Two sides of six are 1/3. So $30 \times 2/3 = 20$ stay, and the spread is $\sqrt{30 \times 1/3 \times 2/3} = 2.6$.
 
-(b) After $s$ throws the share $(2/3)^s$ is left. It is one half when $s = \ln 2/\ln 1.5 = 1.71$. There is no such throw, of course. It says that after two throws a little less than half are left.
+(b) After $s$ throws the share $(2/3)^s$ is left. It is one half when $s = \ln 2/\ln 1.5 = 1.71$. There is no throw number 1.71. The number says that after two throws a little less than half are left.
 
 (c) 25 is 5 more than expected, or 1.9 spreads. This many or more are left in about 3.5 percent of all first throws. In a class with 30 tables it will happen at one of them. Throw again before you blame the dice.
 :::

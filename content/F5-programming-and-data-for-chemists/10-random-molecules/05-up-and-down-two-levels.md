@@ -65,7 +65,10 @@ seed 10
   10000 moves: 0.2718
  100000 moves: 0.2713
 1000000 moves: 0.2693
+...
 ```
+
+The last line of the output is left out here. It belongs to @sec:rnd-ladder.
 
 ## Why it ends at Boltzmann {#sec:rnd-balance}
 
@@ -112,6 +115,12 @@ Take a ladder with ten steps, each $0.5\,k_\mathrm{B}T$ higher than the one befo
 ::: figure fig:rnd-ladder {fig=f5-10-ladder-of-levels width=1}
 Ten levels with equal gaps of half a $k_\mathrm{B}T$. The bars are the shares after 200,000 moves of the program, and the rings are the law of Boltzmann.
 :::
+
+The program `10-levels` prints the ten shares in its last line:
+
+```text
+ten levels: 0.394 0.241 0.147 0.089 0.054 0.032 0.020 0.012 0.007 0.004
+```
 
 Each step has 0.61 times the share of the step under it, because $\mathrm{e}^{-0.5} = 0.61$ (@sec:cha-ladder). Nobody told the program that. It knows only how to go from one step to the next.
 

@@ -15,7 +15,7 @@ func main() {
 	fmt.Println("seed", seed)
 
 	// region minutes
-	k := math.Ln2 / 10            // per minute
+	k := math.Ln2 / 10           // per minute
 	chance := 1 - math.Exp(-k*1) // for a step of 1 minute
 	left := dice.Steps(30, 60, chance, dice.New(seed))
 	for t := 0; t <= 60; t = t + 10 {

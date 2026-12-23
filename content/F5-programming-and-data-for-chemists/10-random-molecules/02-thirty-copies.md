@@ -125,7 +125,7 @@ For this small question we need no computer at all. Each copy is like a coin, an
 How often each count comes after one half-life, for a cell that began with 30 copies. The bars are the exact chances, and the dots are the thousand cells of the program.
 :::
 
-::: example ex:rnd-fifteen (How often is it really fifteen?)
+::: example ex:rnd-fifteen (How often is it fifteen?)
 Of 30 copies, exactly 15 can be left in 155,117,520 ways, and there are $2^{30}$ = 1,073,741,824 ways in all. The chance is the one divided by the other, 0.1445.
 
 | Copies left | Chance in percent |
