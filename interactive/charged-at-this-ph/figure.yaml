@@ -1,0 +1,45 @@
+# E1, chapter 12. The share of the molecules of a weak acid that have lost their hydrogen ion, against the pH:
+# 1/(1 + 10^(h - pH)), with h the pH at which half of them have lost it. For aspirin h is 3.5 (PubChem, compound 2244).
+# The still picture is figs/E1/e1-12-charged-or-not.py.
+inputs:
+  - key: ph
+    label: {en: "pH around the molecules", vi: "pH xung quanh các phân tử"}
+    min: 1
+    max: 9
+    step: 0.1
+    start: 1.7
+  - key: half
+    label: {en: "pH at which half are charged", vi: "pH mà tại đó một nửa mang điện"}
+    min: 2
+    max: 8
+    step: 0.1
+    start: 3.5
+readout:
+  - key: charged
+    label: {en: "Charged", vi: "Mang điện"}
+    unit: "%"
+    digits: 1
+  - key: free
+    label: {en: "With no charge, of 1000 molecules", vi: "Không mang điện, trong 1000 phân tử"}
+    unit: ""
+    digits: 0
+say:
+  low:
+    en: "Nearly all of them keep their hydrogen ion and have no charge. They can pass the skin of a cell."
+    vi: "Hầu hết giữ ion hydro và không mang điện. Chúng có thể đi qua màng tế bào."
+  half:
+    en: "Both forms are there. A small step of pH changes much."
+    vi: "Cả hai dạng cùng có mặt. pH đổi một chút là thay đổi nhiều."
+  high:
+    en: "Nearly all have a charge, and water holds them back. The few with no charge pass, and then the others share out again."
+    vi: "Hầu hết mang điện và bị nước giữ lại. Một ít không mang điện đi qua, rồi phần còn lại chia lại thành hai dạng."
+# By hand: two steps above the half it is 100 to 1, so 100/101 = 99.0099 percent.
+checks:
+  - in: {ph: 5.5, half: 3.5}
+    out: {charged: 99.0099009901, free: 9.90099009901, say: high}
+  - in: {ph: 3.5, half: 3.5}
+    out: {charged: 50, free: 500, say: half}
+  - in: {ph: 1.5, half: 3.5}
+    out: {charged: 0.990099009901, free: 990.099009901, say: low}
+  - in: {ph: 6.5, half: 7.5}
+    out: {charged: 9.09090909091, free: 909.090909091, say: half}

@@ -1,0 +1,47 @@
+# S13, chapter 12. The share of carbon-14 in a find, and the age that the simple clock shows when a part of its carbon is new.
+# share = (1 - f) (1/2)^(t/5700 y) + f, and the age shown is 5700 y times log2(1/share). The still picture is figs/S13/s13-12-clock-of-a-bone.py.
+inputs:
+  - key: age
+    label: {en: "True age of the find (years)", vi: "Tuổi thật của mẫu (năm)"}
+    min: 0
+    max: 50000
+    step: 100
+    start: 5700
+  - key: fresh
+    label: {en: "New carbon in the find (parts in 100)", vi: "Carbon mới trong mẫu (phần trong 100)"}
+    min: 0
+    max: 5
+    step: 0.5
+    start: 0
+readout:
+  - key: share
+    label: {en: "Carbon-14 left", vi: "Carbon-14 còn lại"}
+    unit: "%"
+    digits: 2
+  - key: seen
+    label: {en: "Age that the clock shows (years)", vi: "Tuổi mà đồng hồ chỉ (năm)"}
+    unit: ""
+    digits: 0
+say:
+  alive:
+    en: "On the day of death nothing has gone yet. Let the find grow old."
+    vi: "Vào ngày chết, chưa có gì mất đi. Hãy để mẫu già đi."
+  clean:
+    en: "The find is clean, and the clock is right. Go on to a great age, and then add a little new carbon."
+    vi: "Mẫu sạch, và đồng hồ chỉ đúng. Hãy kéo đến tuổi thật lớn, rồi thêm một chút carbon mới."
+  small:
+    en: "The find looks {gap} years too young. For a young find a little new carbon does not matter much."
+    vi: "Mẫu trông trẻ hơn {gap} năm. Với mẫu trẻ, một chút carbon mới không ảnh hưởng nhiều."
+  large:
+    en: "The find looks {gap} years too young. The new carbon has more carbon-14 than the clock allows for."
+    vi: "Mẫu trông trẻ hơn {gap} năm. Carbon mới có nhiều carbon-14 hơn mức mà đồng hồ tính đến."
+# By hand: two half-lives, 25 %; at 50 000 years 0.2288 % is left, and with 1 part of new carbon 0.99 × 0.2288 + 1 = 1.2265 %.
+checks:
+  - in: {age: 0, fresh: 0}
+    out: {share: 100, seen: 0, say: alive}
+  - in: {age: 11400, fresh: 0}
+    out: {share: 25, seen: 11400, say: clean}
+  - in: {age: 50000, fresh: 1}
+    out: {share: 1.226475485, seen: 36191.225420, gap: 13809, say: large}
+  - in: {age: 5700, fresh: 1}
+    out: {share: 50.5, seen: 5618.174830, gap: 82, say: small}

@@ -1,1 +1,0 @@
-- Added: the back matter of F2: tables of hazard lines, vapours, waste groups and accident reports, the symbols, a glossary, the list of all labs, empty sheets to copy, and the page on pictures, data and the next volumes.

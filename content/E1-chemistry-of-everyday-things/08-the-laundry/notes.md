@@ -10,7 +10,7 @@ Enzymes in laundry powder were a trade with ups and downs. In the factories the 
 
 ## One open question
 
-How cold can a wash become? At 30 °C the four stains can be removed, with good chemistry. But a study of 2025 found that a household wash without an oxidizing substance does not lower the number of bacteria on worn clothes, although they smell better afterwards [@diezlopez2025]. Which of these bacteria matter for a healthy family, and which do not? We found no full answer.
+How cold can a wash become? At 30 °C the four stains can be removed, with good chemistry. But a study of 2025 washed worn synthetic T-shirts in a wool cycle at about 30 °C, without an oxidizing substance. They smelled better afterwards, and yet they had more living bacteria on them than before [@diezlopez2025]. Which of these bacteria matter for a healthy family, and which do not? We found no full answer.
 
 ## Where it goes
 

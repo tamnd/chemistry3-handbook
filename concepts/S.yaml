@@ -296,7 +296,7 @@
     vi: khí hiếm
   forms:
     en: [noble gases]
-  home: S13/11-families
+  home: S13/11-families/01-too-heavy-nitrogen
   prerequisites: [group-of-the-table]
 - id: alkali-metal
   term:
@@ -304,7 +304,7 @@
     vi: kim loại kiềm
   forms:
     en: [alkali metals]
-  home: S13/11-families
+  home: S13/11-families/02-soft-metals
   prerequisites: [group-of-the-table]
 - id: halogen
   term:
@@ -312,14 +312,14 @@
     vi: halogen
   forms:
     en: [halogens]
-  home: S13/11-families
+  home: S13/11-families/03-salt-makers
   prerequisites: [group-of-the-table]
 - id: displacement-of-a-halogen
   term:
     en: displacement of a halogen
   forms:
     en: [displacements of halogens]
-  home: S13/11-families
+  home: S13/11-families/03-salt-makers
   prerequisites: [halogen, chemical-reaction]
 - id: radioactive-decay
   term:
@@ -327,12 +327,12 @@
     vi: phân rã phóng xạ
   forms:
     en: [radioactive decays]
-  home: S13/12-unstable-hearts
+  home: S13/12-unstable-hearts/01-nuclei-that-change
   prerequisites: [atomic-nucleus]
 - id: contamination-and-irradiation
   term:
     en: contamination and irradiation
   forms:
     en: [contamination, irradiation]
-  home: S13/12-unstable-hearts
+  home: S13/12-unstable-hearts/04-near-and-inside
   prerequisites: [radioactive-decay]

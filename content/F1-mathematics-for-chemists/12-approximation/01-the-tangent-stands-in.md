@@ -56,6 +56,10 @@ $$ \mathrm{e}^{-u} > 1 - u. $$
 $$ 0 \;<\; \mathrm{e}^{-kt} - (1 - kt) \;<\; \frac{(kt)^2}{2} \qquad \text{for } kt > 0. $$ {#eq:apx-gap}
 :::
 
+::: lean der:apx-tangent
+**A computer checked this.** Lean checked both sides of @eq:apx-gap for every $kt$ above zero. The proof is about the exponential. Whether a real substance decays like an exponential is a question for an experiment.
+:::
+
 Two things are in this line. It says on which side you are wrong: the straight line is always too low. And it says how much at the most: half of the square of $kt$. You can work this out without a single exponential. For 20 days it is $0.1002^2/2 = 0.0050$, and the table has 0.0049. @fig:apx-gap draws the gap and its bound.
 
 ::: figure fig:apx-gap {fig=f1-12-gap width=1 interactive=tangent-gap}

@@ -1,0 +1,11 @@
+# The pair of sulfur makes a bond to carbon, and in the same step the pair of the C-Br bond leaves with bromine.
+id: methanethiolate-and-bromoethane
+name: the methanethiolate ion and bromoethane
+states:
+  - smiles: "[CH3:1][S-:2].[CH3:3][CH2:4][Br:5]"
+    xy: {1: [-1.1, 0], 2: [0, 0], 3: [2.1, -1], 4: [2.1, 0], 5: [3.2, 0]}
+    arrows:
+      - {from: 2, to: 2-4}
+      - {from: 4-5, to: 5}
+  - smiles: "[CH3:1][S:2][CH2:4][CH3:3].[Br-:5]"
+    xy: {1: [-1.1, 0], 2: [0, 0], 3: [1.85, -0.7], 4: [0.95, -0.2], 5: [3.2, 0]}

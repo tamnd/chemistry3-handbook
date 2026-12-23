@@ -1,0 +1,64 @@
+# S13, chapter 12. A sample that decays by chance. Each atom gets the time of its decay from the generator mulberry32, with the start
+# number of the run, so that each run is the same each time. The still picture is figs/S13/s13-12-twenty-atoms-two-thousand.py.
+inputs:
+  - key: n
+    label: {en: "Number of atoms", vi: "Số nguyên tử"}
+    min: 20
+    max: 2000
+    step: 20
+    start: 20
+  - key: half
+    label: {en: "Half-life (min)", vi: "Chu kì bán rã (min)"}
+    min: 1
+    max: 20
+    step: 1
+    start: 5
+  - key: t
+    label: {en: "Time (min)", vi: "Thời gian (min)"}
+    min: 0
+    max: 20
+    step: 0.5
+    start: 5
+  - key: run
+    label: {en: "Run", vi: "Lần chạy"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: left
+    label: {en: "Atoms left", vi: "Số nguyên tử còn lại"}
+    unit: ""
+    digits: 0
+  - key: rule
+    label: {en: "Half and half again gives", vi: "Quy tắc một nửa cho"}
+    unit: ""
+    digits: 1
+  - key: gap
+    label: {en: "Gap, as a part of all atoms", vi: "Độ lệch, so với tất cả nguyên tử"}
+    unit: "%"
+    digits: 1
+say:
+  start:
+    en: "At the start all atoms are there. Let the time run."
+    vi: "Lúc bắt đầu, mọi nguyên tử đều còn. Hãy cho thời gian chạy."
+  few:
+    en: "With few atoms the steps are rough. Change the run: other atoms go, at other times."
+    vi: "Với ít nguyên tử, các bậc rất thô. Hãy đổi lần chạy: các nguyên tử khác phân rã, vào lúc khác."
+  some:
+    en: "The steps are close to the line now. Change the run, and look at how much the gap changes."
+    vi: "Bây giờ các bậc đã gần đường cong. Hãy đổi lần chạy và xem độ lệch thay đổi bao nhiêu."
+  many:
+    en: "With so many atoms every run looks the same. Each atom is still pure chance."
+    vi: "Với nhiều nguyên tử như vậy, lần chạy nào trông cũng giống nhau. Mỗi nguyên tử vẫn hoàn toàn ngẫu nhiên."
+# The counts were computed a second time in Python with the same generator. By hand: 20 atoms after one half-life, 10; 2000 atoms after
+# 10 minutes with a half-life of 5, 500.
+checks:
+  - in: {n: 20, half: 5, t: 5, run: 1}
+    out: {left: 8, rule: 10, gap: 10, say: few}
+  - in: {n: 2000, half: 5, t: 10, run: 1}
+    out: {left: 472, rule: 500, gap: 1.4, say: many}
+  - in: {n: 200, half: 3, t: 9, run: 7}
+    out: {left: 29, rule: 25, gap: 2, say: some}
+  - in: {n: 20, half: 5, t: 0, run: 1}
+    out: {left: 20, rule: 20, gap: 0, say: start}
