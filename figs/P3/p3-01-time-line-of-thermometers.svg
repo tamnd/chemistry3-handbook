@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="190.87pt" viewBox="0 0 370.9 190.87">
 <!-- figure p3-01-time-line-of-thermometers from figs/P3/p3-01-time-line-of-thermometers.py, function line; fig:zer-time-line -->
-<metadata id="m3-figure">{"name": "p3-01-time-line-of-thermometers", "source": "figs/P3/p3-01-time-line-of-thermometers.py", "function": "line", "labels": ["fig:zer-time-line"], "sha256": "048bf4f4bac9b52478a1d347fa3f4c42b2d873af77feca4ae6b5830c308add78", "kind": "map", "alt": "A time line from 1700 to 2025. 1724: Fahrenheit, a scale of a liquid. 1730s: Réaumur and Delisle with other scales. 1848: Kelvin, a scale that starts at the cold end. 1939: the zeroth law gets its number. 1954: one point, water at 273.16 kelvin. 2019: the kelvin from the constant k."}</metadata>
+<metadata id="m3-figure">{"name": "p3-01-time-line-of-thermometers", "source": "figs/P3/p3-01-time-line-of-thermometers.py", "function": "line", "labels": ["fig:zer-time-line"], "sha256": "166b4762dee7d2f2e28d2d8724fa0d724c62d2e12aa735b161336c3aa5d680dd", "kind": "map", "alt": "A time line from 1700 to 2025. 1724: Fahrenheit, a scale of a liquid. 1730s: Réaumur and Delisle with other scales. 1848: Kelvin, a scale that starts at the cold end. 1939: the zeroth law gets its number. 1954: one point, water at 273.16 kelvin. 2019: the kelvin from the constant k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -150,6 +150,9 @@
 </g>
 <g id="glyph-2-0">
 <path d="M 0.3 -0.64 C 0.25 -0.47 0.17 -0.23 0.17 -0.16 C 0.17 -0.02 0.27 0.09 0.55 0.09 C 0.89 0.09 0.89 -0.31 0.95 -0.64 L 1.28 -2.09 C 1.36 -2.12 1.42 -2.12 1.48 -2.12 C 1.55 -2.12 1.61 -2.06 1.66 -1.98 C 1.81 -1.69 1.92 -1.23 2.09 -0.83 C 2.39 -0.19 2.61 0.09 2.98 0.09 C 3.28 0.09 3.59 -0.19 3.89 -0.69 C 3.83 -0.77 3.78 -0.81 3.69 -0.81 C 3.52 -0.55 3.33 -0.38 3.22 -0.38 C 3.05 -0.38 2.98 -0.53 2.91 -0.72 C 2.66 -1.2 2.53 -1.56 2.41 -1.81 C 2.27 -2.09 2.22 -2.22 1.92 -2.3 L 1.92 -2.33 L 2.38 -2.73 C 2.81 -3.14 3.06 -3.3 3.23 -3.3 C 3.47 -3.3 3.44 -3.17 3.75 -3.17 C 3.88 -3.17 4.16 -3.34 4.16 -3.61 C 4.16 -3.88 3.95 -3.94 3.72 -3.94 C 3.42 -3.94 2.89 -3.59 2.23 -3.02 L 1.88 -2.72 C 1.73 -2.58 1.55 -2.44 1.36 -2.44 L 2 -5.22 C 2.12 -5.8 2.22 -6.16 2.22 -6.16 C 2.22 -6.22 2.19 -6.25 2.11 -6.25 C 1.88 -6.16 1.23 -6.05 0.86 -6.02 L 0.83 -5.8 C 0.83 -5.78 0.84 -5.75 0.88 -5.75 L 1.16 -5.73 C 1.27 -5.73 1.34 -5.69 1.34 -5.48 C 1.34 -5.39 1.33 -5.23 1.28 -5.05 Z M 0.3 -0.64 "/>
+</g>
+<g id="glyph-3-0">
+<path d="M 0.89 -3.84 C 0.67 -3.84 0.34 -3.86 0.11 -3.86 C 0.08 -3.83 0.08 -3.7 0.11 -3.67 C 0.53 -3.64 0.62 -3.61 0.62 -3.12 L 0.62 -0.73 C 0.62 -0.23 0.53 -0.2 0.11 -0.19 C 0.08 -0.16 0.08 -0.03 0.11 0.02 C 0.34 0 0.67 0 0.89 0 C 1.11 0 1.27 0.02 1.77 0.02 C 2.95 0.02 3.27 -0.58 3.27 -1.09 C 3.27 -1.67 2.86 -2 2.34 -2.16 C 2.64 -2.31 2.91 -2.62 2.91 -2.94 C 2.91 -3.34 2.73 -3.86 1.62 -3.86 C 1.42 -3.86 1.09 -3.84 0.89 -3.84 Z M 1.14 -1.98 L 1.55 -1.98 C 2.38 -1.98 2.7 -1.52 2.7 -0.98 C 2.7 -0.55 2.55 -0.19 1.64 -0.19 C 1.22 -0.19 1.14 -0.34 1.14 -0.7 Z M 1.14 -3.28 C 1.14 -3.59 1.14 -3.66 1.66 -3.66 C 2 -3.66 2.42 -3.48 2.42 -2.88 C 2.42 -2.36 2.08 -2.19 1.58 -2.19 L 1.14 -2.19 Z M 1.14 -3.28 "/>
 </g>
 </g>
 <clipPath id="clip-0">
@@ -491,16 +494,19 @@
 <use xlink:href="#glyph-0-10" x="351.642" y="144.909"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-16" x="301.519" y="157.628"/>
-<use xlink:href="#glyph-0-18" x="305.354" y="157.628"/>
-<use xlink:href="#glyph-0-11" x="309.87" y="157.628"/>
-<use xlink:href="#glyph-0-15" x="314.726" y="157.628"/>
-<use xlink:href="#glyph-0-13" x="318.221" y="157.628"/>
-<use xlink:href="#glyph-0-7" x="321.052" y="157.628"/>
-<use xlink:href="#glyph-0-11" x="325.147" y="157.628"/>
-<use xlink:href="#glyph-0-13" x="330.003" y="157.628"/>
+<use xlink:href="#glyph-0-16" x="299.756" y="157.628"/>
+<use xlink:href="#glyph-0-18" x="303.591" y="157.628"/>
+<use xlink:href="#glyph-0-11" x="308.106" y="157.628"/>
+<use xlink:href="#glyph-0-15" x="312.963" y="157.628"/>
+<use xlink:href="#glyph-0-13" x="316.457" y="157.628"/>
+<use xlink:href="#glyph-0-7" x="319.289" y="157.628"/>
+<use xlink:href="#glyph-0-11" x="323.384" y="157.628"/>
+<use xlink:href="#glyph-0-13" x="328.24" y="157.628"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="335.075" y="157.628"/>
+<use xlink:href="#glyph-2-0" x="333.312" y="157.628"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-3-0" x="337.165" y="159.51"/>
 </g>
 </svg>

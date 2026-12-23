@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure
 W, H = FULL, 2.7
 EVENTS = ((1724, 1, 1.35, WARM, ("1724", "Fahrenheit:", "a scale of a liquid")), (1735, -1, 1.7, WARM, ("1730s", "Réaumur and Delisle", "with other scales")),
           (1848, 1, 5.8, COLD, ("1848", "Kelvin: a scale", "that starts at the cold end")), (1939, -1, 7.55, GREY, ("1939", "the zeroth law", "gets its number")),
-          (1954, 1, 9.6, COLD, ("1954", "one point: water", "at 273.16 K")), (2019, -1, 11.7, WARM, ("2019", "the kelvin from the", "constant $k$")))
+          (1954, 1, 9.6, COLD, ("1954", "one point: water", "at 273.16 K")), (2019, -1, 11.7, WARM, ("2019", "the kelvin from the", r"constant $k_\mathrm{B}$")))
 
 
 @figure("p3-01-time-line-of-thermometers", size=(W, H), kind="map",

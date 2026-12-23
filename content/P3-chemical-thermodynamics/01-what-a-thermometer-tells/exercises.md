@@ -106,7 +106,7 @@ For @exr:zer-map-of-a-gas. The step from C to A runs slowly in a bath.
 ::: exercise exr:zer-sauna-and-pot {level=2 kind=context}
 Healthy adults sit for ten minutes in a sauna with air of 90 °C, and the air does not burn their skin. Water of 90 °C burns the skin at once. Both have the same temperature. (Nobody tests this. All the work is on paper.)
 
-1. The touch factor of water at 90 °C is 1650 and that of still air at 90 °C is 5.5, both in the unit of @eq:zer-touch. Where does skin of 32 °C go in the first moment, in each case?
+1. The touch factor of water at 90 °C is 1650 and that of still air at 90 °C is 5.5, both in the unit of @eq:zer-touch. (We worked them out from the conductivity, the density and the heat capacity of water and of nitrogen [@nistfluid2026].) Where does skin of 32 °C go in the first moment, in each case?
 2. How many times more heat flows into the skin from the water? The flow is proportional to $\beta_1\beta_2/(\beta_1 + \beta_2)$.
 3. A bench of pine with a steel nail in it has 80 °C. Where does the skin go on the wood and on the nail?
 4. Why does this not break the zeroth law?

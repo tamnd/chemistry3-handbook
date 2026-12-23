@@ -59,7 +59,7 @@ Two cubes that weigh the same, on two things that have the same temperature. The
 | cube after 30 min, g | 9.3 | | 14.6 | |
 | cube gone after about, min | 62 | | 190 | |
 
-The program has a room of 20 °C and a pot with a bottom of steel 0.8 mm thick. The heat that the air brings is our guess. When we changed the guess, the cube on steel needed 27 to 78 minutes and the cube on wood 146 to 255 minutes. So your times will be different from ours. The order should be the same.
+The program has a room of 20 °C and a pot with a bottom of steel 0.8 mm thick. The heat that the air brings is our guess. When we changed the guess, the cube on steel needed 52 to 78 minutes and the cube on wood 146 to 255 minutes. So your times will be different from ours. The order should be the same.
 
 :::
 
@@ -109,5 +109,5 @@ These are the causes that we expect. No reader has sent a result yet.
 ## Change one thing
 
 - **Lay a dry folded paper between the pot and a new cube.** Is it now more like steel or more like wood? Decide first.
-- **Take a pot with a thick bottom.** Will the ice be faster or slower? Our program has an answer. Do you get the same one?
+- **Take a pot with a thick bottom.** Will the ice be faster or slower? Decide first. In our program a bottom of 3 mm instead of 0.8 mm melts the cube in 27 minutes instead of 62, because more steel brings the heat from the side.
 - **Think of a sauna.** In a room of 80 °C, which spoon would feel hotter? Use @eq:zer-touch with a skin of 32 °C, and leave the experiment on paper. It is in @exr:zer-sauna-and-pot.
