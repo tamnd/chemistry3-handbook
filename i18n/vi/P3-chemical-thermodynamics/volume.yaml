@@ -1,0 +1,35 @@
+code: P3
+title: Nhiệt động lực học hoá học
+description: >-
+  Một chiếc thìa bằng thép và một chiếc thìa gỗ nằm qua đêm trên cùng một cái bàn. Buổi sáng, thìa thép cho cảm giác lạnh hơn, nhưng nó không hề lạnh hơn. Từ chiếc thìa ấy, tập sách đi đến một con số của năm 1923: ở 450 °C và 100 atm, có bao nhiêu ammonia khi cân bằng với nitơ và hydrogen? Bạn tự mình xây con đường tới đó, bằng bốn định luật và một quyển sổ. Bạn tìm ra năng lượng của chiếc bơm xe đạp đi đâu, vì sao cà phê nguội đi mà không bao giờ tự nóng lên, muối làm gì với nước đá trên mặt đường, và vì sao một chai nước có gas hết gas. Mỗi chữ cái của môn học đến cùng với câu hỏi cần nó và với dụng cụ đo được nó. Cuối cùng, bạn tính phần ammonia, so nó với số đo, và nói được mình chắc chắn đến đâu.
+slug: chemical-thermodynamics
+level: undergraduate
+year: 2
+budget: 460
+prerequisites: [P2, F1]
+math3: [N2]
+phys3: [T1]
+cas: [68, 69]
+units: SI
+lean_lib: P3
+thermo: codata
+status: draft
+chapters:
+  - 01-what-a-thermometer-tells
+  - 02-where-did-the-energy-go
+  - 03-the-heat-tables
+  - 04-the-one-way-street
+  - 05-down-to-zero
+  - 06-two-energies
+  - 07-what-pushes-matter
+  - 08-gases-that-do-not-behave
+  - 09-ice-water-steam
+  - 10-the-mixing-problem
+  - 11-salt-on-the-road
+  - 12-the-balance-point
+  - 13-heat-it-or-squeeze-it
+  - 14-one-reaction-pulls-another
+source: content/P3-chemical-thermodynamics/volume.yaml
+source_hash: 39d4a195
+translator: agent:vi-2026-12
+reviewed_by: ""
