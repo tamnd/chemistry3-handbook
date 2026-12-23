@@ -1,0 +1,52 @@
+# P4, chapter 12. Two walkers side by side on squared paper take turns by the rules of the lab "Two walkers", until they are 4 squares
+# apart. Twenty games with fixed throws. The still picture is figs/P4/p4-12-two-in-a-cage.py: game 11 after 0, 4 and 7 turns.
+inputs:
+  - key: visit
+    label: {en: "Game", vi: "Ván số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 11
+  - key: turn
+    label: {en: "Turns", vi: "Số lượt"}
+    min: 0
+    max: 18
+    step: 1
+    start: 0
+readout:
+  - key: turns
+    label: {en: "Turns that were played", vi: "Số lượt đã chơi"}
+    digits: 0
+  - key: touches
+    label: {en: "Touches after the start", vi: "Số lần chạm sau lúc đầu"}
+    digits: 0
+  - key: apart
+    label: {en: "Squares from A to B", vi: "Số ô từ A đến B"}
+    digits: 0
+say:
+  start:
+    en: "The two stand side by side. Go on turn by turn, and guess how often they touch before they part."
+    vi: "Hai bên đứng cạnh nhau. Hãy đi từng lượt và đoán xem họ chạm nhau bao nhiêu lần trước khi rời nhau."
+  beside:
+    en: "Side by side again: this turn counts as a touch."
+    vi: "Lại đứng cạnh nhau: lượt này được tính là một lần chạm."
+  near:
+    en: "Not side by side, but still near. They may come back."
+    vi: "Không đứng cạnh nhau, nhưng vẫn ở gần. Họ có thể quay lại."
+  parted:
+    en: "They have parted, with {touches} touches in {turns} turns. Take another game: the numbers differ much."
+    vi: "Họ đã rời nhau, với {touches} lần chạm trong {turns} lượt. Hãy chọn ván khác: các con số khác nhau nhiều."
+# From the functions of the figure programs in Python (figs/P4/_p4_12.py).
+checks:
+  - in: {visit: 11, turn: 0}
+    out: {turns: 0, touches: 0, apart: 1, say: start}
+  - in: {visit: 11, turn: 4}
+    out: {turns: 4, touches: 3, apart: 1, say: beside}
+  - in: {visit: 11, turn: 18}
+    out: {turns: 7, touches: 4, apart: 4, say: parted}
+  - in: {visit: 10, turn: 7}
+    out: {turns: 7, touches: 2, apart: 3, say: near}
+  - in: {visit: 4, turn: 18}
+    out: {turns: 4, touches: 0, apart: 4, say: parted}
+  - in: {visit: 20, turn: 14}
+    out: {turns: 14, touches: 3, apart: 2, say: near}
