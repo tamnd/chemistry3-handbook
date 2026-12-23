@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.52pt" height="194.5pt" viewBox="0 0 328.52 194.5">
 <!-- figure o1-06-forms-double from figs/O1/o1-06-forms-double.py, function doubles; fig:mir-doubles -->
-<metadata id="m3-figure">{"name": "o1-06-forms-double", "source": "figs/O1/o1-06-forms-double.py", "function": "doubles", "labels": ["fig:mir-doubles"], "sha256": "323f37adaf6ca423be697cdf1a8629b8aff19e0ada45eaa876a3c228ab4ad5d1", "kind": "graph", "alt": "Points on a straight line, with a scale at the left on which each step is a factor of two. One centre has 2 forms, menthol with three centres 8, the open form of glucose with four 16, cholesterol with eight 256, and table sugar with nine 512."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-forms-double", "source": "figs/O1/o1-06-forms-double.py", "function": "doubles", "labels": ["fig:mir-doubles"], "sha256": "6cfff837299b3f19493ae737b60ab8d941ea5ff1dd341b3a7e0abb99ed6e7c85", "kind": "graph", "alt": "Points on a straight line, with a scale at the left on which each step is a factor of two. One centre has 2 forms, menthol with three centres 8, the open form of glucose with four 16, cholesterol with eight 256, and table sugar with nine 512."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -33,9 +33,6 @@
 </g>
 <g id="glyph-0-9">
 <path d="M 2.59 -2.03 C 2.39 -1.31 1.88 -0.52 0.81 -0.11 C 0.81 -0.02 0.84 0.06 0.92 0.09 C 1.72 -0.14 2.22 -0.48 2.66 -1 C 3.16 -1.56 3.39 -2.3 3.39 -2.92 C 3.39 -4.53 2.48 -4.84 1.88 -4.84 C 0.83 -4.84 0.39 -3.84 0.39 -3.16 C 0.39 -2.47 0.77 -1.86 1.84 -1.86 C 2.05 -1.86 2.36 -1.92 2.59 -2.03 Z M 2.67 -2.33 C 2.41 -2.14 2.14 -2.14 2.02 -2.14 C 1.23 -2.14 1.06 -2.91 1.06 -3.3 C 1.06 -4.17 1.39 -4.58 1.78 -4.58 C 2.28 -4.58 2.73 -4.3 2.73 -2.94 C 2.73 -2.77 2.72 -2.55 2.67 -2.33 Z M 2.67 -2.33 "/>
-</g>
-<g id="glyph-0-10">
-<path d="M 0.83 -0.75 C 0.58 -0.75 0.41 -0.59 0.41 -0.36 C 0.41 -0.12 0.61 -0.05 0.75 -0.02 C 0.91 0 1.05 0.05 1.05 0.23 C 1.05 0.39 0.75 0.77 0.34 0.86 C 0.34 0.95 0.36 1 0.41 1.06 C 0.89 0.97 1.36 0.59 1.36 0.03 C 1.36 -0.45 1.14 -0.75 0.83 -0.75 Z M 0.83 -0.75 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 1.52 -3.2 C 1.52 -3.47 1.5 -3.8 1.45 -3.88 C 1.44 -3.92 1.41 -3.95 1.34 -3.95 C 1.09 -3.86 0.86 -3.77 0.23 -3.69 C 0.22 -3.64 0.23 -3.5 0.27 -3.44 C 0.73 -3.39 0.84 -3.36 0.84 -2.83 L 0.84 -1.09 C 0.84 -0.36 0.72 -0.31 0.23 -0.28 C 0.17 -0.22 0.17 -0.03 0.23 0.02 C 0.5 0.02 0.84 0 1.2 0 C 1.56 0 1.83 0.02 2.09 0.02 C 2.16 -0.03 2.16 -0.22 2.09 -0.28 C 1.64 -0.33 1.55 -0.36 1.55 -1.09 L 1.55 -2.56 C 1.55 -2.75 1.62 -2.84 1.7 -2.94 C 2.06 -3.28 2.39 -3.45 2.66 -3.45 C 3 -3.45 3.25 -3.25 3.25 -2.64 L 3.25 -1.09 C 3.25 -0.36 3.19 -0.31 2.7 -0.28 C 2.66 -0.22 2.66 -0.03 2.7 0.02 C 2.92 0.02 3.25 0 3.61 0 C 3.97 0 4.27 0.02 4.48 0.02 C 4.53 -0.03 4.53 -0.22 4.48 -0.28 C 4.05 -0.31 3.95 -0.36 3.95 -1.09 L 3.95 -2.52 C 3.95 -2.64 3.95 -2.77 3.95 -2.88 C 4.38 -3.34 4.78 -3.45 5.12 -3.45 C 5.47 -3.45 5.67 -3.27 5.67 -2.66 L 5.67 -1.09 C 5.67 -0.36 5.58 -0.31 5.11 -0.28 C 5.06 -0.22 5.06 -0.03 5.11 0.02 C 5.33 0.02 5.67 0 6.03 0 C 6.38 0 6.69 0.02 6.94 0.02 C 6.98 -0.03 6.98 -0.22 6.94 -0.28 C 6.45 -0.31 6.38 -0.36 6.38 -1.09 L 6.38 -2.5 C 6.38 -3.3 6.23 -3.92 5.45 -3.92 C 5 -3.92 4.44 -3.75 3.98 -3.27 C 3.95 -3.23 3.89 -3.19 3.88 -3.27 C 3.8 -3.64 3.45 -3.92 2.98 -3.92 C 2.47 -3.92 2 -3.62 1.62 -3.2 C 1.58 -3.16 1.53 -3.09 1.52 -3.2 Z M 1.52 -3.2 "/>
@@ -246,11 +243,10 @@
 <use xlink:href="#glyph-0-2" x="37.356" y="39.713"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="24.518" y="25.709"/>
-<use xlink:href="#glyph-0-10" x="28.214" y="25.709"/>
-<use xlink:href="#glyph-0-0" x="29.963" y="25.709"/>
-<use xlink:href="#glyph-0-2" x="33.66" y="25.709"/>
-<use xlink:href="#glyph-0-4" x="37.356" y="25.709"/>
+<use xlink:href="#glyph-0-1" x="26.267" y="26.198"/>
+<use xlink:href="#glyph-0-0" x="29.963" y="26.198"/>
+<use xlink:href="#glyph-0-2" x="33.66" y="26.198"/>
+<use xlink:href="#glyph-0-4" x="37.356" y="26.198"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="122.384" y="125.496"/>

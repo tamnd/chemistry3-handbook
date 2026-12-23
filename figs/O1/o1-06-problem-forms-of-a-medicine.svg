@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="176.47pt" viewBox="0 0 301.76 176.47">
 <!-- figure o1-06-problem-forms-of-a-medicine from figs/O1/o1-06-problem-forms-of-a-medicine.py, function problem; fig:mir-problem-medicine -->
-<metadata id="m3-figure">{"name": "o1-06-problem-forms-of-a-medicine", "source": "figs/O1/o1-06-problem-forms-of-a-medicine.py", "function": "problem", "labels": ["fig:mir-problem-medicine"], "sha256": "71f1e33602cb3db9690db7d3398b4f4556950b3e625b146ede078500c152dda4", "kind": "structure", "alt": "The skeletal formula of sertraline: two rings that share a side, a ring with two chlorine atoms on a wedge at one end, and a group NH with a methyl group on a wedge at the other end. Under it: (1S,4S)-sertraline."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-problem-forms-of-a-medicine", "source": "figs/O1/o1-06-problem-forms-of-a-medicine.py", "function": "problem", "labels": ["fig:mir-problem-medicine"], "sha256": "5130fe76561828eceb506005978b3a4c89afa47eca4ba68f051d3a5db99f25bc", "kind": "structure", "alt": "The skeletal formula of sertraline: two rings that share a side, a ring with two chlorine atoms on a broken wedge at one end, and a group NH with a methyl group on a broken wedge at the other end. Under it: (1S,4S)-sertraline."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -36,4 +36,4 @@ def cards(c):
         for text, s in ((left, -1), (right, 1)):
             parts = text.split(" and ") if " and " in text else text.split(", ") if ", " in text else text.split(" ", 1)
             for j, t in enumerate(parts):
-                words(c, x + s * 1.02, y + (0.2 * (len(parts) - 1) - 0.4 * j), r"\small " + t)
+                words(c, x + s * (0.7 if text == "N" else 1.02), y + (0.2 * (len(parts) - 1) - 0.4 * j), r"\small " + t)

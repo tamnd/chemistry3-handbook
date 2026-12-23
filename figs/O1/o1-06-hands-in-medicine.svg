@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o1-06-hands-in-medicine from figs/O1/o1-06-hands-in-medicine.py, function cards; fig:mir-medicine -->
-<metadata id="m3-figure">{"name": "o1-06-hands-in-medicine", "source": "figs/O1/o1-06-hands-in-medicine.py", "function": "cards", "labels": ["fig:mir-medicine"], "sha256": "73bb486ee4c2886589e1ed9a37b0f7ad43a568ab36edb56a4496c67293aaf7f4", "kind": "drawing", "alt": "Four cards. Omeprazole and esomeprazole, S, with a sulfur atom as the centre and an electron pair at the fourth place. Citalopram and escitalopram, S. Cetirizine and levocetirizine, R. Albuterol and levalbuterol, R. In the last three the centre is a carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-hands-in-medicine", "source": "figs/O1/o1-06-hands-in-medicine.py", "function": "cards", "labels": ["fig:mir-medicine"], "sha256": "2b01bf55d30bf1f936ee5d7dc18b423676d6f277ffb15117c144090a3918ef8f", "kind": "drawing", "alt": "Four cards. Omeprazole and esomeprazole, S, with a sulfur atom as the centre and an electron pair at the fourth place. Citalopram and escitalopram, S. Cetirizine and levocetirizine, R. Albuterol and levalbuterol, R. In the last three the centre is a carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -464,7 +464,7 @@
 <use xlink:href="#glyph-0-7" x="208.525" y="143.812"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-27" x="260.079" y="138.411"/>
+<use xlink:href="#glyph-0-27" x="251.228" y="138.411"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="311.601" y="18.393"/>

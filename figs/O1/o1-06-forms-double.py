@@ -17,7 +17,7 @@ NAMED = (("menthol", 3, "structures/menthol-1r2s5r.yaml"), ("glucose, open form"
 def doubles(c):
     page(c, W, 2.75)
     f = physics.Frame(c, (0, 10), (0, 10), box=(1.6, 1.2, 10.2, 6.2))
-    f.axes("", "", "", "", xticks=range(11), yticks=range(11), yticklabels=[str(2 ** k) if k < 10 else "1{,}024" for k in range(11)])
+    f.axes("", "", "", "", xticks=range(11), yticks=range(11), yticklabels=[str(2 ** k) if k < 10 else "1024" for k in range(11)])
     c.segment(tuple(f(0, 0)), tuple(f(10, 10)), color="light", width=1.4)
     for n in range(11):
         c.circle(tuple(f(n, n)), 0.07, n=24, fill="white", color=ONE, width=1.0)

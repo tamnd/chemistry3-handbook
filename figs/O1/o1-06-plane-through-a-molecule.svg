@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="174.32pt" viewBox="0 0 311.12 174.32">
 <!-- figure o1-06-plane-through-a-molecule from figs/O1/o1-06-plane-through-a-molecule.py, function through; fig:mir-plane-molecule -->
-<metadata id="m3-figure">{"name": "o1-06-plane-through-a-molecule", "source": "figs/O1/o1-06-plane-through-a-molecule.py", "function": "through", "labels": ["fig:mir-plane-molecule"], "sha256": "f2a92e136f316d7acf934db82e055cbd2965b922a9c3f388fd123a8f3561765e", "kind": "molecule-3d", "alt": "A model of propan-2-ol with a pale plane that goes through its middle carbon atom, the oxygen atom and one hydrogen atom. One CH3 group is on the left of the plane, the other on the right, and each is the mirror image of the other."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-plane-through-a-molecule", "source": "figs/O1/o1-06-plane-through-a-molecule.py", "function": "through", "labels": ["fig:mir-plane-molecule"], "sha256": "9de9645606b5e472b462609786e89f9ff869b092d08c79d5aa2dbe1bf1baafb6", "kind": "molecule-3d", "alt": "A model of propan-2-ol with a pale plane that goes through its middle carbon atom, the hydrogen atom of this carbon atom, and the O and H of the OH group. One CH3 group is on the left of the plane, the other on the right, and each is the mirror image of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

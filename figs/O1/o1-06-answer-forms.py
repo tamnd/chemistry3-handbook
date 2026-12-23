@@ -34,5 +34,8 @@ def forms(c):
         link(c, spot[a], spot[b], colour=OTHER, width=2.0, back=True)
     link(c, spot["SS"], spot["SR"], "diastereomers", colour=IN, width=1.1, dash="dashed", back=True)
     link(c, spot["RS"], spot["RR"], "diastereomers", side=-1, colour=IN, width=1.1, dash="dashed", back=True)
+    beside = {k: (x - 1.45, y, 1.0, 3.1) for k, (x, y) in at.items()}     # left of the names
+    for a, b in (("SS", "RS"), ("SR", "RR")):
+        link(c, beside[a], beside[b], colour=IN, width=1.1, dash="dashed", back=True)
     words(c, 6.73, 3.55, "enantiomers", OTHER)
     c.fixed = 0

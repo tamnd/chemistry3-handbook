@@ -42,10 +42,10 @@ Now put the mirror in any other place $N$. You get the image in $N$ from the ima
 So the image in $N$ is the thing itself in another position. Turn it back, and it matches. A thing with a mirror plane is achiral.
 :::
 
-With molecules it goes in the same way. @fig:mir-plane-molecule has propan-2-ol, the alcohol of many hand gels. The plane goes through the oxygen atom, the middle carbon atom and its hydrogen atom. One $\ce{CH3}$ is on the left and the other on the right. Propan-2-ol has no hand.
+With molecules it goes in the same way. @fig:mir-plane-molecule has propan-2-ol, the alcohol of many hand gels. The plane goes through the middle carbon atom, its hydrogen atom and the whole OH group. One $\ce{CH3}$ is on the left and the other on the right. Propan-2-ol has no hand.
 
 ::: figure fig:mir-plane-molecule {fig=o1-06-plane-through-a-molecule width=0.85}
-Propan-2-ol and a mirror plane. The atoms O, C and H of the middle lie in the plane.
+Propan-2-ol and a mirror plane. The middle carbon atom, its H, and the whole OH group lie in the plane.
 :::
 
 Every flat molecule has a mirror plane for free: the sheet of paper in which it lies. Benzene, ethene and caffeine are flat or nearly flat, and they need no longer test.
@@ -69,7 +69,7 @@ An atom is a **stereocentre** if an exchange of two of its groups gives a molecu
 You can try both molecules in @fig:mir-onto-itself. The large balls are the molecule and the small ones its mirror image. The number tells how far apart like atoms are on average. For 2-bromopropane one turn brings it to zero. For 2-bromobutane it never gets there.
 
 ::: figure fig:mir-onto-itself {fig=o1-06-mirror-onto-itself width=0.95 interactive=mirror-onto-itself}
-A molecule with its mirror image laid on it, as well as a turn allows. Left: 2-bromopropane, where the two match. Right: 2-bromobutane, where they do not.
+A molecule with its mirror image laid on it, as well as a turn allows. Left: 2-bromopropane, where the two match. Right: 2-bromobutane, where they do not. The hydrogen atoms are left out.
 :::
 
 ::: example ex:mir-test-three (Three molecules, two tests)

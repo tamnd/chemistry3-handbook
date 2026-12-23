@@ -77,8 +77,8 @@ def flat(c):
     words(c, q[0] + 0.1, q[1] + 0.22, "O")
     star(c, at, 0.12)
     for side, y in ((1, 5.55), (-1, 1.95)):
-        broad(c, (at[0] - 0.75, at[1] + 2.75 * side), (at[0] - 0.75, at[1] + 1.05 * side), 0.3, IN)
-        words(c, at[0] - 0.2, at[1] + 2.4 * side, "H, from above" if side == 1 else "H, from below", IN, pos="right")
+        broad(c, (at[0], at[1] + 2.75 * side), (at[0], at[1] + 1.05 * side), 0.3, IN)
+        words(c, at[0] + 0.45, at[1] + 2.4 * side, "H, from above" if side == 1 else "H, from below", IN, pos="right")
         place = product(side)
         broad(c, (6.1, 3.8 + 0.55 * side), (7.3, 3.8 + 1.2 * side), 0.2)
         draw(c, place, (9.75, y))

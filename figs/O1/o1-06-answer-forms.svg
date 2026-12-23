@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure o1-06-answer-forms from figs/O1/o1-06-answer-forms.py, function forms; fig:mir-answer-medicine -->
-<metadata id="m3-figure">{"name": "o1-06-answer-forms", "source": "figs/O1/o1-06-answer-forms.py", "function": "forms", "labels": ["fig:mir-answer-medicine"], "sha256": "83f648a10eb7f531c0079c70c0fea133fb3eb69e56aedf0cb58e54bcb6eb18b7", "kind": "structure", "alt": "Four drawings of sertraline in a square: (1S,4S) and (1S,4R) above, (1R,4S) and (1R,4R) below. Thick arrows along the diagonals mean enantiomers, broken arrows along the sides mean diastereomers."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-answer-forms", "source": "figs/O1/o1-06-answer-forms.py", "function": "forms", "labels": ["fig:mir-answer-medicine"], "sha256": "b35c9b48701bc007bd02d63227155dac6fe932671d52b5948d5c3c87e6742b7a", "kind": "structure", "alt": "Four drawings of sertraline in a square: (1S,4S) and (1S,4R) above, (1R,4S) and (1R,4R) below. Thick arrows along the diagonals mean enantiomers, broken arrows along the sides mean diastereomers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -211,6 +211,12 @@
 <path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 140.49 -182.58 L 240.8 -182.58 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(-0.996, 0, 0, 0.996, 140.562, 184.458)"/>
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0.996, 0, 0, -0.996, 236.337, 184.458)"/>
+<path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 36.17 -106.34 L 36.17 -135.6 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
+<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.996, -0.996, 0, 34.541, 110.573)"/>
+<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.996, 0.996, 0, 34.541, 135.572)"/>
+<path fill="none" stroke-width="1.096" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 264.76 -106.34 L 264.76 -135.6 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
+<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.996, -0.996, 0, 262.29, 110.573)"/>
+<path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.996, 0.996, 0, 262.29, 135.572)"/>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="30.77" y="90.099"/>
 </g>

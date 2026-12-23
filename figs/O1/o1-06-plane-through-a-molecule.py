@@ -33,8 +33,8 @@ def even(mol):
 
 
 @figure("o1-06-plane-through-a-molecule", size=(WIDE, 2.35), aspect="auto", kind="molecule-3d",
-        alt="A model of propan-2-ol with a pale plane that goes through its middle carbon atom, the oxygen atom and one hydrogen atom. One CH3 group is "
-            "on the left of the plane, the other on the right, and each is the mirror image of the other.")
+        alt="A model of propan-2-ol with a pale plane that goes through its middle carbon atom, the hydrogen atom of this carbon atom, "
+            "and the O and H of the OH group. One CH3 group is on the left of the plane, the other on the right, and each is the mirror image of the other.")
 def through(c):
     page(c, WIDE, 2.35)
     mol = molecules.structure("structures/propan-2-ol.yaml")
