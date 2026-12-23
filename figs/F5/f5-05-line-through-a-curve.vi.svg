@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="201.56pt" viewBox="0 0 375.7 201.56">
 <!-- figure f5-05-line-through-a-curve from figs/F5/f5-05-line.py, function three_lines; fig:cur-line-through-a-curve -->
-<metadata id="m3-figure">{"name": "f5-05-line-through-a-curve", "source": "figs/F5/f5-05-line.py", "function": "three_lines", "labels": ["fig:cur-line-through-a-curve"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "e8fcc384990c3aecc391646209b478dd1640ced6cab446ce100ec9825b045df2", "alt": "Three columns for runs up to 0.5, 1 and 2 minutes. Above, the falling curve with eleven points and the best straight line: its slopes are minus 0.785, minus 0.625 and minus 0.413 in place of minus 1. Below, what is left over on one scale: each time a bow, plus at both ends and minus in the middle, larger from left to right."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-line-through-a-curve", "source": "figs/F5/f5-05-line.py", "function": "three_lines", "labels": ["fig:cur-line-through-a-curve"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "c874a35341960c4d85d92d029b0dd0ff45acb3c04a7971ef9e569cfd689f7e85", "alt": "Three columns for runs up to 0.5, 1 and 2 minutes. Above, the falling curve with eleven points and the best straight line: its slopes are minus 0.785, minus 0.625 and minus 0.413 in place of minus 1. Below, what is left over on one scale: each time a bow, plus at both ends and minus in the middle, larger from left to right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

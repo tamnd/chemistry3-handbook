@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure f5-05-problem-free-end from figs/F5/f5-05-problems.py, function free_end; fig:cur-problem-free-end -->
-<metadata id="m3-figure">{"name": "f5-05-problem-free-end", "source": "figs/F5/f5-05-problems.py", "function": "free_end", "labels": ["fig:cur-problem-free-end"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "c27869e35f95861656a91e9bf23543b0a05197d70d1570e81a5332abfe91ef36", "alt": "The pressure of run 26 against time, 16 measured dots that rise from 73 at 3 minutes to 320 mmHg at 38 minutes. Three curves with a free end: from the first 4 readings the curve rises far above the later points and ends at 414, from the first 8 at 341, from all 16 at 330. A thin line marks the end in the paper, 331.3."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-problem-free-end", "source": "figs/F5/f5-05-problems.py", "function": "free_end", "labels": ["fig:cur-problem-free-end"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "9b02828faf517699ca110ab327589c09d2ccbf5ea0c5005880a624ff1b792db7", "alt": "The pressure of run 26 against time, 16 measured dots that rise from 73 at 3 minutes to 320 mmHg at 38 minutes. Three curves with a free end: from the first 4 readings the curve rises far above the later points and ends at 414, from the first 8 at 341, from all 16 at 330. A thin line marks the end in the paper, 331.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

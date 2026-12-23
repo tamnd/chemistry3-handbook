@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.86pt" height="162.07pt" viewBox="0 0 373.86 162.07">
 <!-- figure f5-05-line-of-logarithms from figs/F5/f5-05-line.py, function logarithms; fig:cur-line-of-logarithms -->
-<metadata id="m3-figure">{"name": "f5-05-line-of-logarithms", "source": "figs/F5/f5-05-line.py", "function": "logarithms", "labels": ["fig:cur-line-of-logarithms"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "e8fcc384990c3aecc391646209b478dd1640ced6cab446ce100ec9825b045df2", "alt": "Left the signal against time from 0 to 3 minutes, with four points and four equal bars of 0.02 up and down. Right the logarithm of the signal, a straight line from 0 to minus 3. The first bar is too small to see, and the last one goes 0.34 up and 0.51 down."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-line-of-logarithms", "source": "figs/F5/f5-05-line.py", "function": "logarithms", "labels": ["fig:cur-line-of-logarithms"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "c874a35341960c4d85d92d029b0dd0ff45acb3c04a7971ef9e569cfd689f7e85", "alt": "Left the signal against time from 0 to 3 minutes, with four points and four equal bars of 0.02 up and down. Right the logarithm of the signal, a straight line from 0 to minus 3. The first bar is too small to see, and the last one goes 0.34 up and 0.51 down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

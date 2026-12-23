@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="204.05pt" viewBox="0 0 365.29 204.05">
 <!-- figure f5-05-two-decays-one-line from figs/F5/f5-05-models.py, function one_for_two; fig:cur-two-decays-one-line -->
-<metadata id="m3-figure">{"name": "f5-05-two-decays-one-line", "source": "figs/F5/f5-05-models.py", "function": "one_for_two", "labels": ["fig:cur-two-decays-one-line"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "Above: 41 computed points that fall from 1 to 0.01 in 4 nanoseconds, and a curve that goes through nearly all of them. Below: what is left, twenty times larger. It begins at plus 0.023, dips to minus 0.007, comes back above zero at about 1.7 and stays there: one slow wave."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-two-decays-one-line", "source": "figs/F5/f5-05-models.py", "function": "one_for_two", "labels": ["fig:cur-two-decays-one-line"], "sha256": "0ec9754973f2a7b88ef977c3a347e9f698f64faba5b5e5ffc52eb93dd6eae133", "kind": "graph", "sidecar": "05669afc73df75b6ed9fb8d7aadf35d8de0e7b12e76ba26060cbd0235096af82", "alt": "Above: 41 computed points that fall from 1 to 0.01 in 4 nanoseconds, and a curve that goes through nearly all of them. Below: what is left, twenty times larger. It begins at plus 0.023, dips to minus 0.013 at 0.5, comes back above zero at about 1.2, reaches plus 0.010 and stays above zero: one slow wave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

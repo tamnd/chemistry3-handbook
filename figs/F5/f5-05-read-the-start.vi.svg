@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-05-read-the-start from figs/F5/f5-05-starts.py, function ruler; fig:cur-read-the-start -->
-<metadata id="m3-figure">{"name": "f5-05-read-the-start", "source": "figs/F5/f5-05-starts.py", "function": "ruler", "labels": ["fig:cur-read-the-start"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "9aa1faced68acca5f921291ee53aff1809778224034d4daae783de14c53356f8", "alt": "Invented points that fall from 0.82 to 0.10 in 16 minutes. A line at the top marks the start 0.82, a line at the bottom the end 0.10. A line at half of the way, 0.46, meets the points at 3.0 minutes. A second, orange line at 0.41, half of the height above zero, meets them at 3.7 minutes and is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-read-the-start", "source": "figs/F5/f5-05-starts.py", "function": "ruler", "labels": ["fig:cur-read-the-start"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "4a8a0c48b331a64535b3114c7521ed4384399d402a845e04dd5df73a6e44f69f", "alt": "Invented points that fall from 0.82 to 0.10 in 16 minutes. A line at the top marks the start 0.82, a line at the bottom the end 0.10. A line at half of the way, 0.46, meets the points at 3.0 minutes. A second, orange line at 0.41, half of the height above zero, meets them at 3.7 minutes and is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -70,7 +70,7 @@ Trong tiếng Anh, bootstrap là cái quai ở cổ giày. Cái tên này đến
 6. Lấy độ lệch chuẩn của các hằng số làm độ không đảm bảo của chúng.
 :::
 
-Trong tên của khung này, một chữ quan trọng hơn mọi chữ khác: *trọn*. Nếu bạn bỏ vào túi 405 số đo chứ không phải các lần đo, bạn lại coi chúng là những nhân chứng tự do. Kết quả là một số ± nhỏ như trước. Hãy bỏ vào túi thứ gì mỗi lượt đều làm lại từ đầu. Ở đây, đó là lần đo.
+Trong tên của khung này, một chữ quan trọng hơn mọi chữ khác: *trọn*. Nếu bạn bỏ vào túi 405 số đo chứ không phải các lần đo, bạn lại coi chúng là những nhân chứng tự do. Kết quả là một số ± nhỏ như trước. Hãy bỏ vào túi thứ mà mỗi lần đo đều được làm mới từ đầu. Ở đây, đó là lần đo.
 
 ## Con xúc xắc ai cũng kiểm tra được {#sec:cur-a-die}
 

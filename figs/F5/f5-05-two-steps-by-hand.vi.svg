@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="155.72pt" viewBox="0 0 375.7 155.72">
 <!-- figure f5-05-two-steps-by-hand from figs/F5/f5-05-walk.py, function hand; fig:cur-two-steps -->
-<metadata id="m3-figure">{"name": "f5-05-two-steps-by-hand", "source": "figs/F5/f5-05-walk.py", "function": "hand", "labels": ["fig:cur-two-steps"], "sha256": "145171ce3cd2b32117a30522ec44f804d4a6860d3ec8274e911440bfe99db70b", "kind": "graph", "sidecar": "f66ffa36ab12ae528810723d82c4ed5296e6f5550fd43d825966264073e376f0", "alt": "Three plots with the same four invented points. Left the curve for k 0.300 with arrows of 0.141, 0.149 and 0.207 down to the points, S 0.0846. Middle the curve for k 0.460, much nearer, S 0.0036. Right the curve for 0.496, S 0.0020, and nothing is left to do."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-two-steps-by-hand", "source": "figs/F5/f5-05-walk.py", "function": "hand", "labels": ["fig:cur-two-steps"], "sha256": "3ed0c26ea5ff2de4b171a60adbf85a767bd6aaef637d82a29abdc7bf5ac6bf41", "kind": "graph", "sidecar": "3a42c3c39ed3cba7847bb489119b87443ca9f77db8ac0349111bcf79d0e95ca1", "alt": "Three plots with the same four invented points. Left the curve for k 0.300 with arrows of 0.141, 0.149 and 0.207 down to the points, S 0.0846. Middle the curve for k 0.460, much nearer, S 0.0036. Right the curve for 0.496, S 0.0016, and nothing is left to do."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

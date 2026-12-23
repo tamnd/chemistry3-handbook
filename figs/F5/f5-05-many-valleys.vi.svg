@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.55pt" height="173.24pt" viewBox="0 0 361.55 173.24">
 <!-- figure f5-05-many-valleys from figs/F5/f5-05-starts.py, function valleys; fig:cur-many-valleys -->
-<metadata id="m3-figure">{"name": "f5-05-many-valleys", "source": "figs/F5/f5-05-starts.py", "function": "valleys", "labels": ["fig:cur-many-valleys"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "9aa1faced68acca5f921291ee53aff1809778224034d4daae783de14c53356f8", "alt": "The sum of squares S against the frequency from 0.3 to 0.7 per second. S lies near 40 almost everywhere. In the middle there is a deep, narrow valley down to zero at 0.5. Three small valleys stand on each side, with rings at 0.326, 0.377, 0.428, 0.571, 0.623 and 0.673."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-many-valleys", "source": "figs/F5/f5-05-starts.py", "function": "valleys", "labels": ["fig:cur-many-valleys"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "4a8a0c48b331a64535b3114c7521ed4384399d402a845e04dd5df73a6e44f69f", "alt": "The sum of squares S against the frequency from 0.3 to 0.7 per second. S lies near 40 almost everywhere. In the middle there is a deep, narrow valley down to zero at 0.5. Three small valleys stand on each side, with rings at 0.326, 0.377, 0.428, 0.571, 0.623 and 0.673."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

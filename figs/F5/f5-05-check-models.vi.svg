@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.7pt" height="157.48pt" viewBox="0 0 375.7 157.48">
 <!-- figure f5-05-check-models from figs/F5/f5-05-models.py, function two_models; fig:cur-check-models -->
-<metadata id="m3-figure">{"name": "f5-05-check-models", "source": "figs/F5/f5-05-models.py", "function": "two_models", "labels": ["fig:cur-check-models"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "The same fifteen invented points two times. Left, a smooth falling curve with 2 free numbers and a typical miss of 0.021. Right, a curve with 5 free numbers that follows the points a little more closely, with a typical miss of 0.018."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-check-models", "source": "figs/F5/f5-05-models.py", "function": "two_models", "labels": ["fig:cur-check-models"], "sha256": "0ec9754973f2a7b88ef977c3a347e9f698f64faba5b5e5ffc52eb93dd6eae133", "kind": "graph", "sidecar": "05669afc73df75b6ed9fb8d7aadf35d8de0e7b12e76ba26060cbd0235096af82", "alt": "The same fifteen invented points two times. Left, a smooth falling curve with 2 free numbers and a typical miss of 0.021. Right, a curve with 5 free numbers that follows the points a little more closely, with a typical miss of 0.018."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

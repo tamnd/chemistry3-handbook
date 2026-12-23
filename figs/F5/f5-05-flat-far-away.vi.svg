@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-05-flat-far-away from figs/F5/f5-05-starts.py, function flat; fig:cur-flat -->
-<metadata id="m3-figure">{"name": "f5-05-flat-far-away", "source": "figs/F5/f5-05-starts.py", "function": "flat", "labels": ["fig:cur-flat"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "9aa1faced68acca5f921291ee53aff1809778224034d4daae783de14c53356f8", "alt": "S against k on a logarithmic axis from 0.1 to 10,000. A valley with its floor at k 1. To the right the curve climbs to 2.03 and is flat from about 20 to the end. The start 20 stands at the edge of the plain, the start 300 far out on it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-flat-far-away", "source": "figs/F5/f5-05-starts.py", "function": "flat", "labels": ["fig:cur-flat"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "4a8a0c48b331a64535b3114c7521ed4384399d402a845e04dd5df73a6e44f69f", "alt": "S against k on a logarithmic axis from 0.1 to 10,000. A valley with its floor at k 1. To the right the curve climbs to 2.03 and is flat from about 20 to the end. The start 20 stands at the edge of the plain, the start 300 far out on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

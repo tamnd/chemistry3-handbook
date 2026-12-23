@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-05-ten-starts from figs/F5/f5-05-starts.py, function ten; fig:cur-ten-starts -->
-<metadata id="m3-figure">{"name": "f5-05-ten-starts", "source": "figs/F5/f5-05-starts.py", "function": "ten", "labels": ["fig:cur-ten-starts"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "9aa1faced68acca5f921291ee53aff1809778224034d4daae783de14c53356f8", "alt": "Two number lines for the frequency from 0.3 to 0.7. Ten starts stand on the upper one, and an arrow leads from each to its end on the lower one. Four blue arrows, from 0.41, 0.46, 0.48 and 0.52, meet at 0.500. The six others end at 0.326, 0.377, 0.428, 0.571 twice and 0.623."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-ten-starts", "source": "figs/F5/f5-05-starts.py", "function": "ten", "labels": ["fig:cur-ten-starts"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "4a8a0c48b331a64535b3114c7521ed4384399d402a845e04dd5df73a6e44f69f", "alt": "Two number lines for the frequency from 0.3 to 0.7. Ten starts stand on the upper one, and an arrow leads from each to its end on the lower one. Four blue arrows, from 0.41, 0.46, 0.48 and 0.52, meet at 0.500. The six others end at 0.326, 0.377, 0.428, 0.571 twice and 0.623."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

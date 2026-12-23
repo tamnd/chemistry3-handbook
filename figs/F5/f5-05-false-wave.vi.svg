@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-05-false-wave from figs/F5/f5-05-starts.py, function wave; fig:cur-false-wave -->
-<metadata id="m3-figure">{"name": "f5-05-false-wave", "source": "figs/F5/f5-05-starts.py", "function": "wave", "labels": ["fig:cur-false-wave"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "9aa1faced68acca5f921291ee53aff1809778224034d4daae783de14c53356f8", "alt": "81 computed points of a wave with ten turns in 20 seconds and a height of 1. The orange curve with the frequency 0.428 has 8.6 turns and only a fifth of the height. It goes with the points at the beginning and at the end and against them in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-false-wave", "source": "figs/F5/f5-05-starts.py", "function": "wave", "labels": ["fig:cur-false-wave"], "sha256": "305eef69018615c4969e68a7698d6f459c137de5da2def7f529b0790255c9226", "kind": "graph", "sidecar": "4a8a0c48b331a64535b3114c7521ed4384399d402a845e04dd5df73a6e44f69f", "alt": "81 computed points of a wave with ten turns in 20 seconds and a height of 1. The orange curve with the frequency 0.428 has 8.6 turns and only a fifth of the height. It goes with the points at the beginning and at the end and against them in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

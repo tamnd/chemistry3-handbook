@@ -22,8 +22,3 @@
 "Which numbers are held or tied?": "Số nào bị giữ cố định hay ràng buộc?"
 "What does the $\\pm$ contain?": "Trong dấu $\\pm$ có những gì?"
 "A card with six questions to a fit, each with the section it comes from. Which model, how many free numbers: 5.1 and 5.4. Where did the walk start: 5.2 and 5.3. What is left over, a mess or a shape: 5.1 and 5.4. How large is the typical miss: 5.4. Which numbers are held or tied: 5.2. What does the uncertainty contain: 5.5.": "Một tấm thẻ có sáu câu hỏi dành cho một phép khớp, mỗi câu kèm số mục đã nói về nó. Mô hình nào, bao nhiêu số tự do: 5.1 và 5.4. Cuộc đi bắt đầu từ đâu: 5.2 và 5.3. Phần còn lại lộn xộn hay có hình dạng: 5.1 và 5.4. Độ lệch điển hình lớn cỡ nào: 5.4. Số nào bị giữ cố định hay ràng buộc: 5.2. Trong độ không đảm bảo có những gì: 5.5."
-"5.1, 5.4": "mục 5{.}1, 5{.}4"
-"5.2, 5.3": "mục 5{.}2, 5{.}3"
-"5.4": "mục 5{.}4"
-"5.2": "mục 5{.}2"
-"5.5": "mục 5{.}5"

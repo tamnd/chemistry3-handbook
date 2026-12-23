@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.03pt" height="176.47pt" viewBox="0 0 374.03 176.47">
 <!-- figure f5-05-problem-log-weights from figs/F5/f5-05-problems.py, function weights; fig:cur-problem-log-weights -->
-<metadata id="m3-figure">{"name": "f5-05-problem-log-weights", "source": "figs/F5/f5-05-problems.py", "function": "weights", "labels": ["fig:cur-problem-log-weights"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "c27869e35f95861656a91e9bf23543b0a05197d70d1570e81a5332abfe91ef36", "alt": "Four invented points on two kinds of paper. Left the signal with the curve for k 0.497, which passes a little below the third point and a little above the last. Right the logarithm of the signal with two lines: the line of the plain logarithms, slope 0.512, and the dashed line for 0.497, which misses the last point by more."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-problem-log-weights", "source": "figs/F5/f5-05-problems.py", "function": "weights", "labels": ["fig:cur-problem-log-weights"], "sha256": "3e29f853f7ce447835c28891382afd602a6badacacae27774650ec62344aeb9b", "kind": "graph", "sidecar": "9b02828faf517699ca110ab327589c09d2ccbf5ea0c5005880a624ff1b792db7", "alt": "Four invented points on two kinds of paper. Left the signal with the curve for k 0.497, which passes a little below the third point and a little above the last. Right the logarithm of the signal with two lines: the line of the plain logarithms, slope 0.512, and the dashed line for 0.497, which misses the last point by more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

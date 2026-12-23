@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-05-keep-some-back from figs/F5/f5-05-models.py, function kept; fig:cur-keep-back -->
-<metadata id="m3-figure">{"name": "f5-05-keep-some-back", "source": "figs/F5/f5-05-models.py", "function": "kept", "labels": ["fig:cur-keep-back"], "sha256": "b3d8d312dbf4a518e3ae9139453e8adc60f1abab8f28a96fdb05ca4020e1b088", "kind": "graph", "sidecar": "7dfb80074d662ea991541c4d190640ffa85cf8f9dc8cf0ad60574415c49cbed5", "alt": "Twenty-one simulated points of a decay. The first fourteen stand on white and were used for the fit, the last seven on grey and were kept back. The curve of the decay goes on through the grey points. A polynomial of degree 5 follows the white points and then leaves the grey ones."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-keep-some-back", "source": "figs/F5/f5-05-models.py", "function": "kept", "labels": ["fig:cur-keep-back"], "sha256": "0ec9754973f2a7b88ef977c3a347e9f698f64faba5b5e5ffc52eb93dd6eae133", "kind": "graph", "sidecar": "05669afc73df75b6ed9fb8d7aadf35d8de0e7b12e76ba26060cbd0235096af82", "alt": "Twenty-one simulated points of a decay. The first fourteen stand on white and were used for the fit, the last seven on grey and were kept back. The curve of the decay goes on through the grey points. A polynomial of degree 5 follows the white points and then leaves the grey ones."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

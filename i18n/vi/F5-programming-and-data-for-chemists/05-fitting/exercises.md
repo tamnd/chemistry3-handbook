@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn làm được tất cả các bài bằng bút chì và một cái máy tính bỏ túi. Ở chỗ nào cần chương trình, kết quả in ra của nó đã có sẵn trong bài. Các con số là do chúng tôi bịa ra, nếu không có nói khác.
+Bạn làm được tất cả các bài bằng bút chì và một cái máy tính bỏ túi. Ở chỗ nào cần chương trình, kết quả in ra của nó đã có sẵn trong bài. Các con số là do chúng tôi bịa ra, nếu không nói gì khác.
 
 ## Những bước đầu tiên
 

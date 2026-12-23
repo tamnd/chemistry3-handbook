@@ -264,7 +264,7 @@ Vậy $A_0 + \Delta = \sum g_i y_i/\sum g_i^2$, và $A_0$ đã biến mất. B�
 :::
 
 ::: hint exr:cur-tied-with-099
-Ở (a), hãy đặt 0,99 vào $1/\sqrt{1-\rho^2}$. Ở (c), phần còn lại là $u - \rho v$. Hãy bình phương rồi cộng lại.
+Ở (a), hãy thay 0,99 vào $1/\sqrt{1-\rho^2}$. Ở (c), phần còn lại là $u - \rho v$. Hãy bình phương rồi cộng lại.
 :::
 
 ::: answer exr:cur-tied-with-099

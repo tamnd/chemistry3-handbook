@@ -66,7 +66,7 @@ Mô hình thứ nhất là cốc nước của Newton: đã biết nhiệt độ
 
 Nếu không có máy tính, hãy làm bằng bút chì. Với mỗi số đo, lấy chênh lệch với căn phòng, tìm logarit của nó, rồi vẽ theo thời gian. Đặt thước dọc theo bốn mươi phút cuối. Năm phút đầu có nằm trên cùng đường thẳng ấy không?
 
-**Chúng tôi chờ đợi điều gì.** Bảng số của chúng tôi được tính cho một căn phòng 21 °C và một cốc nước bắt đầu ở 46 °C. Nó không phải số đo. Trong những phút đầu, một ít nhiệt đi vào thành cốc còn lạnh, và nước ấm mất nhiều hơn phần của Newton vì nó bốc hơi. Với một bảng như vậy, chương trình in ra ba dòng, lần lượt cho căn phòng đã biết, căn phòng tự do và phần mất nhiệt thứ hai:
+**Chúng tôi dự đoán điều gì.** Bảng số của chúng tôi được tính cho một căn phòng 21 °C và một cốc nước bắt đầu ở 46 °C. Nó không phải số đo. Trong những phút đầu, một ít nhiệt đi vào thành cốc còn lạnh, và nước ấm mất nhiều hơn phần của Newton vì nó bốc hơi. Với một bảng như vậy, chương trình in ra ba dòng, lần lượt cho căn phòng đã biết, căn phòng tự do và phần mất nhiệt thứ hai:
 
 ```text
 $ go run ./F5/cmd/05-cup

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-05-code-of-the-step from figs/F5/f5-05-walk.py, function machine; fig:cur-code-step -->
-<metadata id="m3-figure">{"name": "f5-05-code-of-the-step", "source": "figs/F5/f5-05-walk.py", "function": "machine", "labels": ["fig:cur-code-step"], "sha256": "145171ce3cd2b32117a30522ec44f804d4a6860d3ec8274e911440bfe99db70b", "kind": "drawing", "sidecar": "f66ffa36ab12ae528810723d82c4ed5296e6f5550fd43d825966264073e376f0", "alt": "Three stations from left to right. First two rows of slopes at the four times: for the height 1, 0.741, 0.549, 0.407 and for k 0, minus 0.741, minus 1.098, minus 1.220. Then own slopes of k, with the part of the height taken out: 0.817, minus 0.135, minus 0.649, minus 0.887. Then Share with the misses gives the step 0.158 for k."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-code-of-the-step", "source": "figs/F5/f5-05-walk.py", "function": "machine", "labels": ["fig:cur-code-step"], "sha256": "3ed0c26ea5ff2de4b171a60adbf85a767bd6aaef637d82a29abdc7bf5ac6bf41", "kind": "drawing", "sidecar": "3a42c3c39ed3cba7847bb489119b87443ca9f77db8ac0349111bcf79d0e95ca1", "alt": "Three stations from left to right. First two rows of slopes at the four times: for the height 1, 0.741, 0.549, 0.407 and for k 0, minus 0.741, minus 1.098, minus 1.220. Then own slopes of k, with the part of the height taken out: 0.817, minus 0.135, minus 0.649, minus 0.887. Then Share with the misses gives the step 0.158 for k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

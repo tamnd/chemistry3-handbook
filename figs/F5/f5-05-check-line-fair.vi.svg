@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-05-check-line-fair from figs/F5/f5-05-line.py, function check; fig:cur-check-line -->
-<metadata id="m3-figure">{"name": "f5-05-check-line-fair", "source": "figs/F5/f5-05-line.py", "function": "check", "labels": ["fig:cur-check-line"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "e8fcc384990c3aecc391646209b478dd1640ced6cab446ce100ec9825b045df2", "alt": "Three plots of what is left over, A, B and C, ten invented points each. A: plus at both ends and minus in the middle. B: plus and minus in no order, about the same size everywhere. C: small at the left and larger and larger to the right, plus and minus in turn."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-check-line-fair", "source": "figs/F5/f5-05-line.py", "function": "check", "labels": ["fig:cur-check-line"], "sha256": "a757931df032741d7f4b5eed74d20142bc56a305a55ffac6cacd8e5fe9a80581", "kind": "graph", "sidecar": "c874a35341960c4d85d92d029b0dd0ff45acb3c04a7971ef9e569cfd689f7e85", "alt": "Three plots of what is left over, A, B and C, ten invented points each. A: plus at both ends and minus in the middle. B: plus and minus in no order, about the same size everywhere. C: small at the left and larger and larger to the right, plus and minus in turn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
