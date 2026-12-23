@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure f5-03-last-value-checks from figs/F5/f5-03-packed.py, function last_value; fig:fil-last-value-checks -->
-<metadata id="m3-figure">{"name": "f5-03-last-value-checks", "source": "figs/F5/f5-03-packed.py", "function": "last_value", "labels": ["fig:fil-last-value-checks"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "drawing", "alt": "Two rows. In the file as it was, the steps end at 128 and the last line, 700.158A28, says 128: a tick. In the file with a lost sign the steps end at 109 and the last line says 128: a cross, and the program says that a sign is wrong or lost."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-last-value-checks", "source": "figs/F5/f5-03-packed.py", "function": "last_value", "labels": ["fig:fil-last-value-checks"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "drawing", "alt": "Two rows. In the file as it was, the steps end at 128 and the last line, 700.158A28, says 128: a tick. In the file with a lost sign the steps end at 109 and the last line says 128: a cross, and the program says that a sign is wrong or lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

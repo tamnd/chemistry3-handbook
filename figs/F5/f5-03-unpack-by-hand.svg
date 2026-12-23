@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.91pt" height="162.27pt" viewBox="0 0 362.91 162.27">
 <!-- figure f5-03-unpack-by-hand from figs/F5/f5-03-packed.py, function unpack_by_hand; fig:fil-unpack-by-hand -->
-<metadata id="m3-figure">{"name": "f5-03-unpack-by-hand", "source": "figs/F5/f5-03-packed.py", "function": "unpack_by_hand", "labels": ["fig:fil-unpack-by-hand"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "The packed line A02K5J2%j1TL in twelve boxes. The first four pieces are read. Below, the readings so far as filled dots: 102, 127, 139 and 139, and three empty places for the rest."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-unpack-by-hand", "source": "figs/F5/f5-03-packed.py", "function": "unpack_by_hand", "labels": ["fig:fil-unpack-by-hand"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "graph", "alt": "The packed line A02K5J2%j1TL in twelve boxes. The first four pieces are read. Below, the readings so far as filled dots: 102, 127, 139 and 139, and three empty places for the rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

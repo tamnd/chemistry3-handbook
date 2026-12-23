@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.44pt" height="151.27pt" viewBox="0 0 331.44 151.27">
 <!-- figure f5-03-answer-unpacked from figs/F5/f5-03-packed.py, function answer; fig:fil-answer-unpacked -->
-<metadata id="m3-figure">{"name": "f5-03-answer-unpacked", "source": "figs/F5/f5-03-packed.py", "function": "answer", "labels": ["fig:fil-answer-unpacked"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "The readings of B5K4J1%j3TkN as eight dots: 25, 49, 60, 60, 47, 34, 32 and 37. An arrow leads from each to the next, with its piece beside it: K4, J1, percent, j3, T, k and N."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-answer-unpacked", "source": "figs/F5/f5-03-packed.py", "function": "answer", "labels": ["fig:fil-answer-unpacked"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "graph", "alt": "The readings of B5K4J1%j3TkN as eight dots: 25, 49, 60, 60, 47, 34, 32 and 37. An arrow leads from each to the next, with its piece beside it: K4, J1, percent, j3, T, k and N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

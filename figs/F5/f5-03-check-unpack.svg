@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure f5-03-check-unpack from figs/F5/f5-03-packed.py, function check_unpack; fig:fil-check-unpack -->
-<metadata id="m3-figure">{"name": "f5-03-check-unpack", "source": "figs/F5/f5-03-packed.py", "function": "check_unpack", "labels": ["fig:fil-check-unpack"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "drawing", "alt": "The packed line C0J1TkLl in eight boxes, and below it six empty boxes with the numbers 1 to 6 for the readings."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-check-unpack", "source": "figs/F5/f5-03-packed.py", "function": "check_unpack", "labels": ["fig:fil-check-unpack"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "drawing", "alt": "The packed line C0J1TkLl in eight boxes, and below it six empty boxes with the numbers 1 to 6 for the readings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

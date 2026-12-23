@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-03-packed-line from figs/F5/f5-03-packed.py, function packed_line; fig:fil-packed-line -->
-<metadata id="m3-figure">{"name": "f5-03-packed-line", "source": "figs/F5/f5-03-packed.py", "function": "packed_line", "labels": ["fig:fil-packed-line"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "drawing", "alt": "Three kinds of signs. A value: the at sign for 0, A to I for 1 to 9, a to i for minus 1 to minus 9. A step: the percent sign for 0, J to R for 1 to 9, j to r for minus 1 to minus 9. A count: S to Z for 1 to 8, s for 9. Below, the line A02K5J2%j1TL cut into the pieces A02, K5, J2, percent, j1, T and L."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-packed-line", "source": "figs/F5/f5-03-packed.py", "function": "packed_line", "labels": ["fig:fil-packed-line"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "drawing", "alt": "Three kinds of signs. A value: the at sign for 0, A to I for 1 to 9, a to i for minus 1 to minus 9. A step: the percent sign for 0, J to R for 1 to 9, j to r for minus 1 to minus 9. A count: S to Z for 1 to 8, s for 9. Below, the line A02K5J2%j1TL cut into the pieces A02, K5, J2, percent, j1, T and L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

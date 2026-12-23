@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.71pt" height="191.07pt" viewBox="0 0 369.71 191.07">
 <!-- figure f5-03-differences-are-small from figs/F5/f5-03-packed.py, function differences; fig:fil-differences-are-small -->
-<metadata id="m3-figure">{"name": "f5-03-differences-are-small", "source": "figs/F5/f5-03-packed.py", "function": "differences", "labels": ["fig:fil-differences-are-small"], "sha256": "1e802ccd4556c619614dc01d7a2c34af7c34cc0c0f5f6a4ffa7e20ef4e9e162a", "kind": "graph", "alt": "Two graphs with one scale. Above, the 53 readings of the spectrum, which go from 0 to 128. Below, the 52 steps between them, all between minus 5 and 21, near the line of zero."}</metadata>
+<metadata id="m3-figure">{"name": "f5-03-differences-are-small", "source": "figs/F5/f5-03-packed.py", "function": "differences", "labels": ["fig:fil-differences-are-small"], "sha256": "dd41a6ec4002f88d344b55e82c9cb200240085c70770926f38011d3d0c8eeb80", "kind": "graph", "alt": "Two graphs with one scale. Above, the 53 readings of the spectrum, which go from 0 to 128. Below, the 52 steps between them, all between minus 5 and 21, near the line of zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
