@@ -16,7 +16,7 @@ Bây giờ đến lượt bạn. Tám bản sao ở đầu chương nằm trong 
 
 Hãy viết dự đoán của bạn trước khi bắt đầu: ______ bài.
 
-:::: lab lab:tst-hunt-eight-bugs (Tám bản sao, tám lỗi) {kind=data data="examples/F5/hunt, làm riêng cho cuốn sách này"}
+:::: lab lab:tst-hunt-eight-bugs (Tám bản sao, tám lỗi) {kind=data data="examples/F5/hunt, made for this book"}
 
 Dữ liệu ở đây là tám chương trình, và bạn tìm xem chúng sai ở đâu. Có hai cách làm.
 
