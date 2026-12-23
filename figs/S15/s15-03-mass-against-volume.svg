@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure s15-03-mass-against-volume from figs/S15/s15-03-mass-against-volume.py, function f; fig:tbl-mass-against-volume -->
-<metadata id="m3-figure">{"name": "s15-03-mass-against-volume", "source": "figs/S15/s15-03-mass-against-volume.py", "function": "f", "labels": ["fig:tbl-mass-against-volume"], "sha256": "5e898583d84963fc2583aa17731a9b5ca44d47f19731116b1d2699f074084538", "kind": "graph", "alt": "A graph with the volume of one mole in mL to the right and the mass of one mole in g up. Points: water 18, 18; salt 27, 58; baking soda 38, 84; chalk 37, 100; sulfur 15, 32; aluminium 10, 27; iron 7, 56; copper 7, 64; gold 10, 197. Two dashed lines from the corner are the densities of water and of gold. An arrow at the edge says that sugar lies at 217 mL and 342 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-mass-against-volume", "source": "figs/S15/s15-03-mass-against-volume.py", "function": "f", "labels": ["fig:tbl-mass-against-volume"], "sha256": "bf7a78505a7472696917f641a1e1aaf6ceb6862ce5473937d2899cdb50fb19cb", "kind": "graph", "alt": "A graph with the volume of one mole in mL to the right and the mass of one mole in g up. Points: water 18, 18; salt 27, 58; baking soda 38, 84; chalk 37, 100; sulfur 15, 32; aluminium 10, 27; iron 7, 56; copper 7, 64; gold 10, 197. Two dashed lines from the corner are the densities of water and of gold. An arrow at the edge says that sugar lies at 217 mL and 342 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

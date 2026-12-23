@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.88pt" height="207.79pt" viewBox="0 0 348.88 207.79">
 <!-- figure s15-03-gas-does-not-fit from figs/S15/s15-03-gas-does-not-fit.py, function f; fig:tbl-gas-does-not-fit -->
-<metadata id="m3-figure">{"name": "s15-03-gas-does-not-fit", "source": "figs/S15/s15-03-gas-does-not-fit.py", "function": "f", "labels": ["fig:tbl-gas-does-not-fit"], "sha256": "1d7a02a253a0aeb4ba2983d13686af2297b438ba361df73e6cfc5ec354d2cadb", "kind": "drawing", "alt": "A large cube with an edge of 29 cm, one mole of a gas at 25 degrees Celsius and 1 bar, 24.8 L, with a few molecules of oxygen far apart in it. Beside it a small cube with an edge of 2.6 cm, one mole of water, 18 mL."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-gas-does-not-fit", "source": "figs/S15/s15-03-gas-does-not-fit.py", "function": "f", "labels": ["fig:tbl-gas-does-not-fit"], "sha256": "dc144e10eb0ece534f842cf3bfa534639917c39d699e35e27d4e7dd8dc7efa01", "kind": "drawing", "alt": "A large cube with an edge of 29 cm, one mole of a gas at 25 degrees Celsius and 1 bar, 24.8 L, with a few molecules of oxygen far apart in it. Beside it a small cube with an edge of 2.6 cm, one mole of water, 18 mL."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure s15-03-which-way-to-divide from figs/S15/s15-03-which-way-to-divide.py, function f; fig:tbl-which-way-to-divide -->
-<metadata id="m3-figure">{"name": "s15-03-which-way-to-divide", "source": "figs/S15/s15-03-which-way-to-divide.py", "function": "f", "labels": ["fig:tbl-which-way-to-divide"], "sha256": "e853a5b3212560f9048be5508f725b4f671471defd481f4f849276e97402ee24", "kind": "drawing", "alt": "Two rows. Both start with 10 g of salt on a scale. In the upper row the sum divides by 58.4 and gives 0.17 mol, less than the number of grams: it can be right. In the lower row it multiplies and gives 584 mol, and this would be a sack of 34 kg."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-which-way-to-divide", "source": "figs/S15/s15-03-which-way-to-divide.py", "function": "f", "labels": ["fig:tbl-which-way-to-divide"], "sha256": "e7c2b42671489f072cecedd27ddd4388170d0e691e0772151205f3ddd3b6e248", "kind": "drawing", "alt": "Two rows. Both start with 10 g of salt on a scale. In the upper row the sum divides by 58.4 and gives 0.17 mol, less than the number of grams: it can be right. In the lower row it multiplies and gives 584 mol, and this would be a sack of 34 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

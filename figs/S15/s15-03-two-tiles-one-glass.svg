@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s15-03-two-tiles-one-glass from figs/S15/s15-03-two-tiles-one-glass.py, function f; fig:tbl-two-tiles-one-glass -->
-<metadata id="m3-figure">{"name": "s15-03-two-tiles-one-glass", "source": "figs/S15/s15-03-two-tiles-one-glass.py", "function": "f", "labels": ["fig:tbl-two-tiles-one-glass"], "sha256": "dee57be47c9a9ba36ebce3a7e159c2bcaf108bd49dfcdb03e479f20a802acaf2", "kind": "drawing", "alt": "On the left the tiles of hydrogen, 1.008, and oxygen, 16.00, with the sum 1.008 plus 1.008 plus 16.00 equals 18.02. On the right a small glass with a sip of water on a pocket scale that shows 18.0 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-two-tiles-one-glass", "source": "figs/S15/s15-03-two-tiles-one-glass.py", "function": "f", "labels": ["fig:tbl-two-tiles-one-glass"], "sha256": "24ae31188e5423a36f2397991e5e2ff90c0af8e235dd600afc4e8063df2a74c0", "kind": "drawing", "alt": "On the left the tiles of hydrogen, 1.008, and oxygen, 16.00, with the sum 1.008 plus 1.008 plus 16.00 equals 18.02. On the right a small glass with a sip of water on a pocket scale that shows 18.0 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

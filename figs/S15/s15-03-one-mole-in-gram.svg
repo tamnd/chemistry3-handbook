@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure s15-03-one-mole-in-gram from figs/S15/s15-03-one-mole-in-gram.py, function f; fig:tbl-one-mole-in-gram -->
-<metadata id="m3-figure">{"name": "s15-03-one-mole-in-gram", "source": "figs/S15/s15-03-one-mole-in-gram.py", "function": "f", "labels": ["fig:tbl-one-mole-in-gram"], "sha256": "05c11958d9381e6cfa1a1a0b44210d9a43fa3e544e00ebe7b64eee20459119b9", "kind": "drawing", "alt": "Three scales, each with a pile of equal balls on its pan. The scale with one mole of hydrogen atoms shows 1.008 g, the one with one mole of carbon atoms 12.01 g, the one with one mole of oxygen atoms 16.00 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-one-mole-in-gram", "source": "figs/S15/s15-03-one-mole-in-gram.py", "function": "f", "labels": ["fig:tbl-one-mole-in-gram"], "sha256": "e93d99af16271677c6c1eca64899e109a77ff06944a75c19929418abe09bfc0f", "kind": "drawing", "alt": "Three scales, each with a pile of equal balls on its pan. The scale with one mole of hydrogen atoms shows 1.008 g, the one with one mole of carbon atoms 12.01 g, the one with one mole of oxygen atoms 16.00 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

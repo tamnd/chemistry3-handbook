@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure s15-03-cross-the-map from figs/S15/s15-03-cross-the-map.py, function f; fig:tbl-cross-the-map -->
-<metadata id="m3-figure">{"name": "s15-03-cross-the-map", "source": "figs/S15/s15-03-cross-the-map.py", "function": "f", "labels": ["fig:tbl-cross-the-map"], "sha256": "9ae1dcfb161e8a7e1efdf443227ed97fb282c15c7879035802c858aa3d55c5b6", "kind": "map", "alt": "The map with numbers for sugar. Mass 4.0 g, then divided by 342.3 g/mol gives 0.0117 mol in the middle, then times 6.02 times ten to the 23 gives 7.0 times ten to the 21 molecules."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-cross-the-map", "source": "figs/S15/s15-03-cross-the-map.py", "function": "f", "labels": ["fig:tbl-cross-the-map"], "sha256": "10ee47131dae4b383821774b4cc4d77a169fa33119d4286a29c6897198bac654", "kind": "map", "alt": "The map with numbers for sugar. Mass 4.0 g, then divided by 342.3 g/mol gives 0.0117 mol in the middle, then times 6.02 times ten to the 23 gives 7.0 times ten to the 21 molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

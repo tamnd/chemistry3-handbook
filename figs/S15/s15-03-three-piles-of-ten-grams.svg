@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s15-03-three-piles-of-ten-grams from figs/S15/s15-03-three-piles-of-ten-grams.py, function f; fig:tbl-three-piles-of-ten-grams -->
-<metadata id="m3-figure">{"name": "s15-03-three-piles-of-ten-grams", "source": "figs/S15/s15-03-three-piles-of-ten-grams.py", "function": "f", "labels": ["fig:tbl-three-piles-of-ten-grams"], "sha256": "90d586283b787b5252bb013eeb260cf1bcde91a863b2dd8c92ed406a90316758", "kind": "drawing", "alt": "Three pocket scales side by side. Each shows 10.0 g. On the first is a small glass with water, on the second a heap of salt, on the third a heap of sugar."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-three-piles-of-ten-grams", "source": "figs/S15/s15-03-three-piles-of-ten-grams.py", "function": "f", "labels": ["fig:tbl-three-piles-of-ten-grams"], "sha256": "9a0080cb28937d42461c287cda1869b1c1a5e0908ea0e0b0ed0fb64bd707e052", "kind": "drawing", "alt": "Three pocket scales side by side. Each shows 10.0 g. On the first is a small glass with water, on the second a heap of salt, on the third a heap of sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

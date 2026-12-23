@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure s15-03-check-map from figs/S15/s15-03-check-map.py, function f; fig:tbl-check-map -->
-<metadata id="m3-figure">{"name": "s15-03-check-map", "source": "figs/S15/s15-03-check-map.py", "function": "f", "labels": ["fig:tbl-check-map"], "sha256": "97aa50ba7a4db257e79c2a5ac4b1dc1785b6a6124a58c9302f7002e287f4116b", "kind": "map", "alt": "The map for water. Mass 9.0 g, then a road with the sign: divide by 18.0 g/mol. The place in the middle has an empty field for the moles. The second road has an empty sign. On the right stands 3.0 times ten to the 23 molecules."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-check-map", "source": "figs/S15/s15-03-check-map.py", "function": "f", "labels": ["fig:tbl-check-map"], "sha256": "ce32de6dcafcc0fd97bc1b4af80709df0cf5f7fc103b75a9df81aa4771729c90", "kind": "map", "alt": "The map for water. Mass 9.0 g, then a road with the sign: divide by 18.0 g/mol. The place in the middle has an empty field for the moles. The second road has an empty sign. On the right stands 3.0 times ten to the 23 molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

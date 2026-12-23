@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s15-03-summary-map from figs/S15/s15-03-summary-map.py, function f; fig:tbl-summary-map -->
-<metadata id="m3-figure">{"name": "s15-03-summary-map", "source": "figs/S15/s15-03-summary-map.py", "function": "f", "labels": ["fig:tbl-summary-map"], "sha256": "1d1cfdf7245e0879c94a61056ba410492c03096749fc05511c10492a4584f88a", "kind": "map", "alt": "The map with mass m, moles n in the middle and particles N, and the two roads with M and N A. Under the place in the middle two dashed empty places wait: the roads of Chapter 9 and of Chapter 10."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-summary-map", "source": "figs/S15/s15-03-summary-map.py", "function": "f", "labels": ["fig:tbl-summary-map"], "sha256": "0d8ad97453cdd75e8d96126766116047cf22ee52704d78390994771288305382", "kind": "map", "alt": "The map with mass m, moles n in the middle and particles N, and the two roads with M and N A. Under the place in the middle two dashed empty places wait: the roads of Chapter 9 and of Chapter 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

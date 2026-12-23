@@ -10,7 +10,7 @@ The plane of @sec:tbl-units was the first type of its company that counted fuel 
 
 ## How exact is "the same number"?
 
-This chapter says that one gram is 6.022 × 10²³ times 1 u. Until 2019 this was exact, because the mole was defined with 12 g of carbon-12. Since then the number of a mole is fixed, and the masses of atoms are measured [@sibrochure2019]. The two could now differ a little. The best measurements say that they agree to better than one part in a thousand million [@codata2022]. No scale in a school can see this. Volume P1 has the full story.
+This chapter says that one gram is 6.022 × 10²³ times 1 u. Until 2019 this was exact, because the mole was defined with 12 g of carbon-12. Since then the number of a mole is fixed, and the masses of atoms are measured [@sibrochure2019]. The two could now differ a little. The best measurements say that they agree to about one part in a thousand million [@codata2022]. No scale in a school can see this. Volume P1 has the full story.
 
 The mass of an ion differs from the mass of its atom by the mass of the electrons. One electron has 0.00055 u. So Na⁺ has 22.99 u, as Na has.
 
@@ -25,7 +25,7 @@ The three rules "gram to mole", "mole to gram", "mole to particle" are one idea 
 
 The triangle to cover with a finger is not in this book. We found no study that compares it with a map or with units, so this is a choice and no finding. A teacher of mathematics tells of a lesson in which the density got the place at the top of its triangle, where the mass belongs. The class noticed it only when the answers came out wrong [@foster2021]. The same essay says what speaks for the triangle: it saves steps when the head is full. If your class knows it, let them check its answers with the units.
 
-Two small studies stand behind the slips of this chapter. In the examination of @mis:tbl-heavier-is-more the candidates were 16 and 17 years old, and the authors say with care that a direct link from mass to moles is "probably" behind the answer [@goh1987]. In a class of 32 students in Indonesia, 7 divided the molar mass by the mass, so their fraction stood on its head [@christianto2025]. The two tell that such slips happen. They do not say how often they happen in your class.
+Two small studies stand behind the slips of this chapter. In the examination of @mis:tbl-heavier-is-more the candidates were 16 and 17 years old, and the authors say with care that a direct link from mass to moles is "probably" behind the answer [@goh1987]. In a class of 32 students in Indonesia, 7 divided the molar mass by the mass, so their fraction stood on its head [@christianto2025]. The two studies show that such slips happen. They do not say how often they happen in your class.
 
 @lab:tbl-one-tenth-of-a-mole needs one pocket scale for each group. Let the class write down the order of the heights before the first packet is opened. Please read the safety block to the class. @lab:tbl-ten-substances needs only paper.
 :::

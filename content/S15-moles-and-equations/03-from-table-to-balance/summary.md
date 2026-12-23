@@ -10,7 +10,7 @@ The sum of two tiles is 18.02, and a sip of water has 18 g. Now you know why the
 - *From grams to moles.* Divide the mass by the molar mass (@eq:tbl-amount). To go back, multiply.
 - *The map.* All ways go through the moles (@law:tbl-map).
 - *Two checks.* The unit that is left must be the one you want. And the number of moles is smaller than the number of grams (@sec:tbl-units).
-- *Equal masses, unequal numbers.* In 10 g the light particles are more (@sec:tbl-ten-grams).
+- *Equal masses, unequal numbers.* In 10 g there are more of the light particles (@sec:tbl-ten-grams).
 - *Equal numbers, unequal sizes.* A mole of a heavy atom can be a small piece (@sec:tbl-gold-is-small).
 
 ::: figure fig:tbl-summary-map {fig=s15-03-summary-map width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.12pt" height="111.67pt" viewBox="0 0 340.12 111.67">
 <!-- figure s15-03-sum-in-a-table from figs/S15/s15-03-sum-in-a-table.py, function f; fig:tbl-sum-in-a-table -->
-<metadata id="m3-figure">{"name": "s15-03-sum-in-a-table", "source": "figs/S15/s15-03-sum-in-a-table.py", "function": "f", "labels": ["fig:tbl-sum-in-a-table"], "sha256": "1044a5f5d9f720b400e69587487cb5ba9e628de8743f98089dcd87611a7cb4c4", "kind": "drawing", "alt": "A table with the columns atom, how many, each in g/mol, together in g/mol. Ca: 1, 40.08, 40.08. C: 1, 12.01, 12.01. O: 3, 16.00, 48.00. The last line gives the sum, 100.1."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-sum-in-a-table", "source": "figs/S15/s15-03-sum-in-a-table.py", "function": "f", "labels": ["fig:tbl-sum-in-a-table"], "sha256": "b71901fcfc20070680383d6239701b1635503cfa50618d90298ec825a63109a3", "kind": "drawing", "alt": "A table with the columns atom, how many, each in g/mol, together in g/mol. Ca: 1, 40.08, 40.08. C: 1, 12.01, 12.01. O: 3, 16.00, 48.00. The last line gives the sum, 100.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

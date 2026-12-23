@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure s15-03-ten-substances from figs/S15/s15-03-ten-substances.py, function f; fig:tbl-ten-substances -->
-<metadata id="m3-figure">{"name": "s15-03-ten-substances", "source": "figs/S15/s15-03-ten-substances.py", "function": "f", "labels": ["fig:tbl-ten-substances"], "sha256": "453ceb62f3fd6e9f5a58d3b1785828e1ad764c6bffeb9793f47d3ccee1174388", "kind": "drawing", "alt": "Ten cubes drawn to one scale, each with its name and the mass of one mole. Upper row: water 18.02 g, salt 58.44 g, baking soda 84.01 g, chalk 100.1 g, sugar 342.3 g, which is by far the largest. Lower row: sulfur 32.06 g, aluminium 26.98 g, iron 55.85 g, copper 63.55 g, gold 197.0 g."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-ten-substances", "source": "figs/S15/s15-03-ten-substances.py", "function": "f", "labels": ["fig:tbl-ten-substances"], "sha256": "120c433610c84f5ba48f00c6a891751dd4ab93b91328f4aeb8d841cffe326e79", "kind": "drawing", "alt": "Ten cubes drawn to one scale, each with its name and the mass of one mole. Upper row: water 18.02 g, salt 58.44 g, baking soda 84.01 g, chalk 100.1 g, sugar 342.3 g, which is by far the largest. Lower row: sulfur 32.06 g, aluminium 26.98 g, iron 55.85 g, copper 63.55 g, gold 197.0 g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

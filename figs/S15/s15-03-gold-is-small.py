@@ -3,7 +3,7 @@
 from _s15 import MARK, page
 from _s15_03 import LOOK, cube, edge, turn_of, words
 
-from chb.figlib import FULL, elements, figure
+from chb.figlib import FULL, figure
 from chb.figlib import chem as ch
 
 COLOURS = "real"   # dark mode of the site keeps them
@@ -28,7 +28,7 @@ def f(c):
         for i in range(16):
             p = (x + s * (i % 4 + 0.5), 2.2 + s * (i // 4 + 0.5))
             if name == "gold":
-                elements.atom(c, p, "Au", r=0.5 * s, show="none")
+                c.circle(p, 0.5 * s, n=36, fill=LOOK["gold"], color="ink", width=0.6)
             else:
                 ch.molecule(c, p, "H2O", r=0.31 * s, turn=turn_of(i))
         words(c, x + a / 2, 1.65, ["gold atoms" if name == "gold" else "water molecules"])

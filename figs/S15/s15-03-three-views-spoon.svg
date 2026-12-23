@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure s15-03-three-views-spoon from figs/S15/s15-03-three-views-spoon.py, function views; fig:tbl-three-views-spoon -->
-<metadata id="m3-figure">{"name": "s15-03-three-views-spoon", "source": "figs/S15/s15-03-three-views-spoon.py", "function": "views", "labels": ["fig:tbl-three-views-spoon"], "sha256": "1c3ef9151c08422944e03056c7fc3f7c161828739099a5781f6fe6911f535eb4", "kind": "three-views", "alt": "A spoon of sugar in three views. What you see: a teaspoon with 4.0 g of sugar. What the particles do: six blocks, each one a molecule of sugar, that stay in their places. What the symbols say: n is 0.0117 mol, and N is 7.0 times ten to the 21."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-three-views-spoon", "source": "figs/S15/s15-03-three-views-spoon.py", "function": "views", "labels": ["fig:tbl-three-views-spoon"], "sha256": "2de8f7569cee4096eae4b41840e1c9146e5873e53726ba238001f8a028c39fc9", "kind": "three-views", "alt": "A spoon of sugar in three views. What you see: a teaspoon with 4.0 g of sugar. What the particles do: six blocks, each one a molecule of sugar, that stay in their places. What the symbols say: n is 0.0117 mol, and N is 7.0 times ten to the 21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s15-03-misconception-triangle from figs/S15/s15-03-misconception-triangle.py, function f; fig:tbl-misconception-triangle -->
-<metadata id="m3-figure">{"name": "s15-03-misconception-triangle", "source": "figs/S15/s15-03-misconception-triangle.py", "function": "f", "labels": ["fig:tbl-misconception-triangle"], "sha256": "74b6a39263dd6a98fbac35030e013e3d72c3ea3e9386c3b94def31ac076ce495", "kind": "drawing", "alt": "The question: how many molecules are in 4.0 g of sugar? On the left a triangle with m above, n and M below. It has no place for the number of molecules. On the right the map with mass, moles and particles, and two arrows that go through the middle."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-misconception-triangle", "source": "figs/S15/s15-03-misconception-triangle.py", "function": "f", "labels": ["fig:tbl-misconception-triangle"], "sha256": "bdbbffe85dc731ab0d6390f44ae57221c75e39fa23eb00f3da70319ad9caccfb", "kind": "drawing", "alt": "The question: how many molecules are in 4.0 g of sugar? On the left a triangle with m above, n and M below. It has no place for the number of molecules. On the right the map with mass, moles and particles, and two arrows that go through the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

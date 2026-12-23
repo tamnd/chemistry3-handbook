@@ -55,7 +55,7 @@ def sci(x, digits=3):
 def tile(c, x, y, symbol, w=1.7, h=2.1, name=True):
     """A tile of the wall table with its lower left corner at (x, y): the number of protons, the sign, and the mass."""
     e = _ROWS[symbol]
-    c.rounded_rect(x, y, x + w, y + h, 0.1, width=1.0, fill=tint("#" + elements.element(symbol).fill, 0.55))
+    c.rounded_rect(x, y, x + w, y + h, 0.1, width=1.0, fill=LOOK["gold"] if symbol == "Au" else tint("#" + elements.element(symbol).fill, 0.55))
     c.text((x + 0.1, y + h - 0.27), str(e["number"]), pos="right", gap=1)
     c.label((x + w / 2, y + 0.55 * h + (0.05 if name else 0)), rf"\mathrm{{{symbol}}}", pos="center", size="Large")
     m = WALL[symbol]

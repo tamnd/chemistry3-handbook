@@ -12,7 +12,7 @@ Guess first: which three of the ten need the least room for one mole? ______
 
 ::: lab lab:tbl-ten-substances (Ten moles on one graph) {kind=data data=element-cards}
 
-You need a pencil, a ruler and a calculator, and about 40 minutes. The densities are for 25 °C and for pieces without air in them.
+You need a pencil, a ruler and a calculator, and about 40 minutes. The densities are for pieces without air in them, at 25 °C, and that of sugar at 17 °C.
 
 | Substance | One particle | Mass of one mole, g | Density, g/mL | Volume of one mole, mL |
 | --- | --- | ---: | ---: | --- |

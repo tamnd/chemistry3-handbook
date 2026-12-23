@@ -56,9 +56,9 @@ One mole of gold and one mole of water as cubes at the same scale, and a look in
 
 What does this say about the atoms? Both cubes have 6.02 × 10²³ particles. The gold has the smaller cube. So each gold atom has less room than each water molecule: 10.2 mL against 18.0 mL.
 
-A gold atom has 79 protons and 79 electrons, and still it needs less room than three small atoms together. Its large nucleus pulls the electrons close. And the atoms of a metal lie like balls in a box, with little room between them.
+A gold atom has 79 protons and 79 electrons, and still it needs less room than three small atoms together. The 79 protons pull the electrons close. And the atoms of a metal lie like balls in a box, with little room between them.
 
-The mass of an atom does not tell you its size. @fig:tbl-mass-against-volume puts all ten substances on one graph. If heavier meant larger, the points would lie on one line that goes up. They do not.
+The mass of an atom does not tell you its size. @fig:tbl-mass-against-volume puts nine of the ten substances on one graph. Sugar lies outside of it, where the arrow points. If heavier meant larger, the points would lie on one line that goes up. They do not.
 
 ::: figure fig:tbl-mass-against-volume {fig=s15-03-mass-against-volume width=1}
 The mass of one mole against its volume for nine substances. Sugar lies far outside, at 342 g and 217 mL. The dashed lines are the densities of water and of gold.

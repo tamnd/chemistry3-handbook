@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure s15-03-one-atom-in-u from figs/S15/s15-03-one-atom-in-u.py, function f; fig:tbl-one-atom-in-u -->
-<metadata id="m3-figure">{"name": "s15-03-one-atom-in-u", "source": "figs/S15/s15-03-one-atom-in-u.py", "function": "f", "labels": ["fig:tbl-one-atom-in-u"], "sha256": "4e3b2e96a57d551e086eb86bb34e1bea5f5b46395104cbb9ce045a44f72a55e7", "kind": "drawing", "alt": "Three scales, each with one atom on its pan. The scale with the hydrogen atom shows 1.008 u, the one with the carbon atom 12.01 u, the one with the oxygen atom 16.00 u."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-one-atom-in-u", "source": "figs/S15/s15-03-one-atom-in-u.py", "function": "f", "labels": ["fig:tbl-one-atom-in-u"], "sha256": "4a990a44c0644c62a9529891b6264938fef62b989058611f71bd1c102d64d796", "kind": "drawing", "alt": "Three scales, each with one atom on its pan. The scale with the hydrogen atom shows 1.008 u, the one with the carbon atom 12.01 u, the one with the oxygen atom 16.00 u."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

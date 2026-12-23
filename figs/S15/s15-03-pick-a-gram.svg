@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure s15-03-pick-a-gram from figs/S15/s15-03-pick-a-gram.py, function f; fig:tbl-pick-a-gram -->
-<metadata id="m3-figure">{"name": "s15-03-pick-a-gram", "source": "figs/S15/s15-03-pick-a-gram.py", "function": "f", "labels": ["fig:tbl-pick-a-gram"], "sha256": "30899e01e1ea4fb023c5d49985ded30e664bd80553eb4e025eb406d45f158350", "kind": "drawing", "alt": "Three pocket scales with 10 g each of water, salt and sugar. Over each one stands a bar for the moles: 0.56 mol for water, 0.17 mol for salt, 0.029 mol for sugar."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-pick-a-gram", "source": "figs/S15/s15-03-pick-a-gram.py", "function": "f", "labels": ["fig:tbl-pick-a-gram"], "sha256": "13d110a2980abd9c226e2ae57d46189d9bf8766572922dd808664f26d023700a", "kind": "drawing", "alt": "Three pocket scales with 10 g each of water, salt and sugar. Over each one stands a bar for the moles: 0.56 mol for water, 0.17 mol for salt, 0.029 mol for sugar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

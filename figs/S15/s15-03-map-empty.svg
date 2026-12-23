@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure s15-03-map-empty from figs/S15/s15-03-map-empty.py, function f; fig:tbl-map-empty -->
-<metadata id="m3-figure">{"name": "s15-03-map-empty", "source": "figs/S15/s15-03-map-empty.py", "function": "f", "labels": ["fig:tbl-map-empty"], "sha256": "406f96f074a5b59bab6dc2232026de6a686be80b4a5c30f94b399688a34d5d4e", "kind": "map", "alt": "Three boxes in a row: mass m, moles n in the middle, particles N. A road with the sign M joins the first two, and a road with the sign N A joins the last two. Over the roads: divide by M, times N A. Under them, for the way back: times M, divide by N A. No road joins the first box and the last one."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-map-empty", "source": "figs/S15/s15-03-map-empty.py", "function": "f", "labels": ["fig:tbl-map-empty"], "sha256": "94cd0ea6988e4e696c5def006fe19e53b4f542c9f924c9b0d6b2f7080e43fbf3", "kind": "map", "alt": "Three boxes in a row: mass m, moles n in the middle, particles N. A road with the sign M joins the first two, and a road with the sign N A joins the last two. Over the roads: divide by M, times N A. Under them, for the way back: times M, divide by N A. No road joins the first box and the last one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.94pt" height="115.27pt" viewBox="0 0 358.94 115.27">
 <!-- figure s15-03-water-inside-counts-too from figs/S15/s15-03-water-inside-counts-too.py, function f; fig:tbl-water-inside-counts-too -->
-<metadata id="m3-figure">{"name": "s15-03-water-inside-counts-too", "source": "figs/S15/s15-03-water-inside-counts-too.py", "function": "f", "labels": ["fig:tbl-water-inside-counts-too"], "sha256": "3c67ea427e150c05570080d5143eae04c4feb7ca116687b8e703d65adf1d607b", "kind": "drawing", "alt": "A bar of six parts, drawn to scale. The first long part is CuSO4 with 159.6. Five short blue parts are five molecules of water with 18.02 each. The whole bar is 249.7 g/mol."}</metadata>
+<metadata id="m3-figure">{"name": "s15-03-water-inside-counts-too", "source": "figs/S15/s15-03-water-inside-counts-too.py", "function": "f", "labels": ["fig:tbl-water-inside-counts-too"], "sha256": "22e6e47f0c734a8eae5660979cf29a3eca0c151b78bb2fa5fdabecf8e08fff84", "kind": "drawing", "alt": "A bar of six parts, drawn to scale. The first long part is CuSO4 with 159.6. Five short blue parts are five molecules of water with 18.02 each. The whole bar is 249.7 g/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
