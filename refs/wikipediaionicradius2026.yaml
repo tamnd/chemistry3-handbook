@@ -10,3 +10,4 @@ note: Read for the table of crystal radii after Shannon (1976), six neighbours. 
 uses:
   I1/01: The sizes of ions in crystals.
   P7/01: "The radii of lithium, sodium, potassium and chloride in crystals."
+  P7/03: "The distance of potassium and fluoride in a crystal."

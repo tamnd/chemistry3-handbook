@@ -1396,16 +1396,16 @@
     vi: thuyết Debye-Hückel
   forms:
     en: [theory of Debye and Hückel]
-  home: P7/03-ions-are-never-alone
-  prerequisites: [ionic-atmosphere, activity-coefficient, ionic-strength]
+  home: P7/03-ions-are-never-alone/03-what-the-cloud-pays
+  prerequisites: [ionic-atmosphere, activity-coefficient, ionic-strength, debye-length]
 - id: debye-length
   term:
     en: Debye length
     vi: độ dài Debye
   forms:
     en: [Debye lengths]
-  home: P7/03-ions-are-never-alone
-  prerequisites: [debye-huckel-theory]
+  home: P7/03-ions-are-never-alone/02-how-thick-is-the-cloud
+  prerequisites: [ionic-atmosphere, ionic-strength]
 - id: double-layer
   term:
     en: double layer
