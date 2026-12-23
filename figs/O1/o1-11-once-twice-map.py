@@ -5,9 +5,9 @@ from _o1_11 import centred, page, way, words
 from chb.figlib import FULL, figure
 
 H = 3.15
-ROWS = [("H–H", ("propene", "propene"), ("propane", "propane")),
-        ("H–Br", ("2-bromopropene", "2-bromopropene"), ("2-2-dibromopropane", "2,2-dibromopropane")),
-        ("Br–Br", ("1e-1-2-dibromopropene", "(E)-1,2-dibromopropene"), ("1-1-2-2-tetrabromopropane", "1,1,2,2-tetrabromopropane"))]
+ROWS = [(r"$\mathrm{H_2}$", ("propene", "propene"), ("propane", "propane")),
+        (r"$\mathrm{HBr}$", ("2-bromopropene", "2-bromopropene"), ("2-2-dibromopropane", "2,2-dibromopropane")),
+        (r"$\mathrm{Br_2}$", ("1e-1-2-dibromopropene", "(E)-1,2-dibromopropene"), ("1-1-2-2-tetrabromopropane", "1,1,2,2-tetrabromopropane"))]
 
 
 @figure("o1-11-once-twice-map", size=(FULL, H), aspect="auto", kind="structure",
