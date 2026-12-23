@@ -1,0 +1,40 @@
+# I1, chapter 13. The first electron of an atom in the simple picture of one electron on a circle: speed Z times 1/137.036 of the speed
+# of light, and a circle that is smaller by the factor gamma. It is a model for the innermost electron only.
+# The still picture is figs/I1/i1-13-fast-electrons.py, orbit-shrinks.
+inputs:
+  - key: z
+    label: {en: "Protons in the nucleus", vi: "Số proton trong hạt nhân"}
+    min: 1
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: share
+    label: {en: "Speed of the first electron, share of the speed of light", vi: "Tốc độ của electron đầu tiên, so với tốc độ ánh sáng"}
+    unit: "%"
+    digits: 1
+  - key: speed
+    label: {en: "The same, in thousand km in one second", vi: "Cũng tốc độ đó, nghìn km trong một giây"}
+    digits: 0
+  - key: shrink
+    label: {en: "Its circle is smaller by", vi: "Vòng tròn của nó nhỏ đi"}
+    unit: "%"
+    digits: 1
+say:
+  small:
+    en: "Less than one percent. For the light elements you may leave relativity out."
+    vi: "Chưa tới một phần trăm. Với các nguyên tố nhẹ, có thể bỏ qua thuyết tương đối."
+  some:
+    en: "The circle is a little smaller. A fine measurement sees it, and the eye does not."
+    vi: "Vòng tròn nhỏ đi một ít. Một phép đo tinh thấy được, mắt thường thì không."
+  large:
+    en: "More than a tenth. This holds for the innermost electron. The outer ones follow in their own ways, and this sum gives no number for them."
+    vi: "Hơn một phần mười. Điều này đúng với electron trong cùng. Các electron ngoài biến đổi theo cách riêng, và phép tính này không cho con số nào cho chúng."
+# From a second program (Python). By hand for 80: 80/137.036 = 0.58379, its square 0.34081, the root of 0.65919 is 0.81190.
+checks:
+  - in: {z: 1}
+    out: {share: 0.7297352573756914, speed: 2.1876912649792115, shrink: 0.002662603176561973, say: small}
+  - in: {z: 50}
+    out: {share: 36.486762868784574, speed: 109.38456324896059, shrink: 6.8940596129490554, say: some}
+  - in: {z: 80}
+    out: {share: 58.37882059005531, speed: 175.01530119833694, shrink: 18.80940136620414, say: large}

@@ -7,3 +7,5 @@ url: https://webbook.nist.gov/cgi/cbook.cgi?ID=B4000020&Mask=800
 accessed: 2026-12-23
 open: true
 note: The table of T. Shimanouchi (1972). Symmetric stretch 1333 (not in the infrared; two Raman lines at 1388.15 and 1285.40, which the table marks as a Fermi resonance with twice the bend), bend 667, antisymmetric stretch 2349 per centimetre (very strong in the infrared). The year is the year of reading.
+uses:
+  Q1/04: "The three vibrations of carbon dioxide, for the problem on the glow of the ground."
