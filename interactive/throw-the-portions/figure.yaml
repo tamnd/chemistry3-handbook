@@ -1,0 +1,44 @@
+# P4, chapter 9. Ten portions are thrown into five springs. All 1001 ways are equally likely, and in 126 of them the marked spring has five or more. The throws come from a
+# generator with a fixed start, so each series can be repeated. The still picture is figs/P4/p4-09-throw-the-portions.py.
+inputs:
+  - key: n
+    label: {en: "Number of throws", vi: "Số lần gieo"}
+    min: 1
+    max: 1000
+    step: 1
+    start: 1
+  - key: seed
+    label: {en: "Which series of throws", vi: "Loạt gieo số mấy"}
+    min: 1
+    max: 20
+    step: 1
+    start: 4
+readout:
+  - key: marked
+    label: {en: "Portions in the marked spring in this throw", vi: "Số phần ở lò xo được đánh dấu trong lần gieo này"}
+    digits: 0
+  - key: good
+    label: {en: "Good throws so far", vi: "Số lần gieo tốt đến lúc này"}
+    digits: 0
+  - key: share
+    label: {en: "Share of good throws", vi: "Tỉ lệ các lần gieo tốt"}
+    digits: 3
+say:
+  enough:
+    en: "The marked spring has {marked} portions. A good throw: the molecule would open."
+    vi: "Lò xo được đánh dấu có {marked} phần. Một lần gieo tốt: phân tử sẽ mở ra."
+  too-few:
+    en: "The marked spring has only {marked}. The energy is in the wrong place. Throw again."
+    vi: "Lò xo được đánh dấu chỉ có {marked}. Năng lượng ở sai chỗ. Hãy gieo lại."
+  many:
+    en: "The share settles near the count of all ways, 0.126. How far is it still away? Take another series."
+    vi: "Tỉ lệ ổn định dần gần số đếm từ mọi cách, 0,126. Nó còn cách bao xa? Hãy chọn một loạt gieo khác."
+checks:
+  - in: {n: 1, seed: 4}
+    out: {good: 0, share: 0, marked: 0, say: too-few}
+  - in: {n: 2, seed: 4}
+    out: {good: 1, share: 0.5, marked: 9, say: enough}
+  - in: {n: 200, seed: 4}
+    out: {good: 22, share: 0.11, marked: 1, say: many}
+  - in: {n: 1000, seed: 1}
+    out: {good: 137, share: 0.137, marked: 1, say: many}

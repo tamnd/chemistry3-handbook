@@ -1,0 +1,11 @@
+key: wikipediadiffusioncontrolled2026
+type: web
+title: "Diffusion-controlled reaction"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Diffusion-controlled_reaction
+accessed: 2026-12-23
+open: true
+note: "The limit with and without charges. We compared the formulas with our own derivation."
+uses:
+  P4/12: "The form of the factor for charges."

@@ -1,0 +1,14 @@
+key: hinshelwood1926
+type: article
+authors: [Cyril Norman Hinshelwood]
+title: "On the theory of unimolecular reactions"
+journal: "Proceedings of the Royal Society of London, Series A"
+volume: 113
+number: 763
+year: 1926
+pages: 230-233
+doi: 10.1098/rspa.1926.0149
+open: false
+note: "Energy in many ways to swing makes molecules with much energy more common. We read the abstract."
+uses:
+  P4/09: "Many springs make hot molecules more common."

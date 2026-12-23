@@ -1,0 +1,14 @@
+key: schindler1974
+type: article
+authors: [David W. Schindler]
+title: "Eutrophication and Recovery in Experimental Lakes: Implications for Lake Management"
+journal: Science
+volume: 184
+number: 4139
+year: 1974
+pages: 897-899
+doi: 10.1126/science.184.4139.897
+open: false
+note: The two basins of one lake, one with phosphate, and the second lake that got better when only the phosphate was stopped. We read only the abstract, in the open index Crossref.
+uses:
+  I1/09: "The lake in two halves, and the second lake that got better."
