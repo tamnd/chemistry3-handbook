@@ -16,7 +16,7 @@ So water has no shape of its own. It takes the shape of its pot. It goes into ea
 
 Is it more water in the tall jug? It looks like more. Mai pours it back into the cup. The cup is as full as before.
 
-So it was the same water all the time.
+So it was the same water all the time. The long box had the same water too.
 
 Now Sam tilts a jug. Grandfather tilts a block of ice.
 

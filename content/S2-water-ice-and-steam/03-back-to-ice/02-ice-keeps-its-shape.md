@@ -21,19 +21,19 @@ Grandfather takes the block out of the cup. It does not run away. It still looks
 He did the same with three other pots.
 
 ::: figure fig:bck-turned-out {fig=s2-03-turned-out width=1}
-Three pots and three blocks. Which ones belong together?
+Three pots and three blocks. Which ones belong together? You see the star from the top.
 :::
 
 Water takes the shape of its pot. Then it freezes. The pot goes away, and the shape stays. Ice keeps its shape as long as it is freezing cold.
 
 ::: figure fig:bck-choose-a-pot {fig=s2-03-choose-a-pot interactive=choose-a-pot width=1}
-Five pots with water, and the ice from each pot.
+Five pots with water, and the ice from each pot. You see the star and the heart from the top.
 :::
 
 Point to a pot. What will its ice look like?
 
 ::: note {for=parents}
-Ask: Which pot was this? Do not say: The cold went into the water. The freezer is a place for you and never for a child, because cold things in it stick to skin. Nothing closed and no glass goes into it, because water needs more room when it freezes and can burst a bottle.
+Ask: Which pot was this? Do not say: The cold went into the water. This is a story. Small shapes of ice can stop the breath of a child. The freezer is a place for you and never for a child, because cold things in it stick to skin. Nothing closed and no glass goes into it, because water needs more room when it freezes and can burst a bottle.
 :::
 
 ::: check chk:ice-keeps-its-shape

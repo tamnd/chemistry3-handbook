@@ -3,7 +3,7 @@ title: Problems
 ---
 
 ::: note {for=parents}
-A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home.
+A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home. The stars and hearts of ice are a story. Small shapes of ice can stop the breath of a child.
 :::
 
 ::: exercise exr:bck-which-pot {level=1 kind=context}
@@ -15,7 +15,7 @@ Four pots and four blocks of ice.
 :::
 
 ::: exercise exr:bck-where-is-the-water {level=1 kind=context}
-Each pot is half full. Draw the water in each one, or show the top of the water with a finger.
+Fill each pot up to the red mark. Draw the water, or show its top with a finger. Jug 4 has no mark. It is jug 3 with the same water, but it leans.
 
 ::: figure fig:bck-problem-where-is-the-water {fig=s2-03-problem-where-is-the-water width=1}
 A bowl, a box, a jug, and a tilted jug.
@@ -44,7 +44,7 @@ True or silly?
 - A: Water has corners when it is in a box.
 - B: Ice runs away when you take the pot away.
 - C: Ice is water that is hard.
-- D: Water needs a pot like a star to be water.
+- D: Water needs a pot to be water.
 :::
 
 ::: exercise exr:bck-boot {level=1 kind=context}

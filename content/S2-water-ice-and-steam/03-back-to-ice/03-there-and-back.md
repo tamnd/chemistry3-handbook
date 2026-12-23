@@ -4,13 +4,15 @@ title: There and back
 
 Do you still know the riddle? Here is its story.
 
+Yesterday the water was in a jug. Then it froze in a pot like a star.
+
 ::: figure fig:bck-star-to-heart {fig=s2-03-star-to-heart width=1}
-A star, a jug of water, a heart.
+The star, a jug of water, and the heart.
 :::
 
-A star of ice lies in a jug. The star melts, because the kitchen is warm. Now there is water in the jug.
+Today Grandfather lays the star into the jug. The star melts, because the kitchen is warm. Now there is water in the jug again.
 
-Grandfather pours the water into a pot like a heart. He sets it into the freezer. The water freezes. The next day it is a heart of ice.
+Grandfather pours the water into a pot like a heart. He sets it into the freezer. The water freezes. Tomorrow it is a heart of ice.
 
 What was the star made of? It was water. And the heart? It is the same water. So the answer to the riddle is: water!
 
@@ -22,7 +24,7 @@ Water freezes. Ice melts. It can go round again and again.
 
 Ice is still water. It is only hard and cold.
 
-This happens outside too. The Sun shines on a roof with snow. A little snow melts and runs down to the edge. There it is in the cold air, and it freezes again.
+This happens outside too. Snow is ice, in small bits. The Sun shines on a roof with snow. A little snow melts and runs down to the edge. There it is in the cold air, and it freezes again.
 
 ::: figure fig:bck-icicle {fig=s2-03-icicle width=1}
 Mai and Sam look at an icicle through the window.

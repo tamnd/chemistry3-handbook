@@ -5,9 +5,9 @@ title: Is it still water?
 Two ideas that sound right. What do you say to them?
 
 ::: misconception mis:bck-two-stuffs
-"Ice is hard and water is wet. So ice is something else than water."
+"Ice is hard and water is wet. So ice is something other than water."
 
-They do look like two things. But nobody put anything in, and nobody took anything out. The water froze, and later it melts again. Ice is water. Go back to @sec:there-and-back.
+They do look like two things. But nobody put anything in, and nobody took anything out. The water froze. Later the ice melts. Ice is water. Go back to @sec:there-and-back.
 :::
 
 ::: misconception mis:bck-tall-has-more
