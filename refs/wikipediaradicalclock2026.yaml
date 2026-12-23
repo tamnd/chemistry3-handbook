@@ -7,3 +7,5 @@ url: https://en.wikipedia.org/wiki/Radical_clock
 accessed: 2026-12-23
 open: true
 note: "Rate constants at 298 K: 2.3e5 per second for the ring closure of the 5-hexenyl radical, 8.6e7 per second for the ring opening of the cyclopropylmethyl radical."
+uses:
+  O1/12: "The problem about a radical clock with its two rate constants, and the enzyme in the notes."
