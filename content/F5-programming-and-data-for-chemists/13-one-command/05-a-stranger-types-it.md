@@ -34,7 +34,7 @@ We have promised a test in @sec:onc-fixed. A processor may multiply and add in o
 
 We looked in two ways. First we told Go to make the program for newer processors of the same family, so that it may multiply and add in one step where the lines allow it. The five files came out with the five checksums of the book.
 
-Then we took the other big family, arm64. It sits in nearly every phone and in many laptops. Go can make a program for a processor that is not there: two settings, `GOOS=linux GOARCH=arm64`, stand in front of `go build`. In the program that came out we found 56 instructions that multiply and add in one step. For the test we did not use a real computer of this kind. We ran the program in an *emulator*, a program that plays another processor, instruction by instruction. That is slow. What takes seconds took twelve minutes on a busy server. The last line was the one we had hoped for:
+Then we took the other big family, arm64. It sits in nearly every phone and in many laptops. Go can make a program for a processor that is not there: two settings, `GOOS=linux GOARCH=arm64`, stand in front of `go build`. In the program that came out we found 56 instructions that multiply and add in one step, and 31 of them belong to the packages of this volume. For the test we did not use a real computer of this kind. We ran the program in an *emulator*, a program that plays another processor, instruction by instruction. That is slow. What takes seconds took twelve minutes on a busy server. The last line was the one we had hoped for:
 
 ```text
 5 files made, and all have the checksums of the book
