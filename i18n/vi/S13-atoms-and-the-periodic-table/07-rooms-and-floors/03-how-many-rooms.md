@@ -1,7 +1,7 @@
 ---
 title: Có bao nhiêu phòng?
 source: content/S13-atoms-and-the-periodic-table/07-rooms-and-floors/03-how-many-rooms.md
-source_hash: 6c5267a1
+source_hash: 80300146
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
