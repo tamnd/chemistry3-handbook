@@ -45,9 +45,9 @@ For one of them the ladder has no answer. Which one is it, and what could you do
 ::: exercise exr:acy-link-and-unit {level=1 kind=context}
 Three chains are written in one line, and the dots mean that they go on.
 
-- *(a)* $\ce{...O-CH2-CO-O-CH2-CO-O-CH2-CO...}$
-- *(b)* $\ce{...NH-(CH2)5-CO-NH-(CH2)5-CO...}$
-- *(c)* $\ce{...O-CH2CH2-O-CO-(CH2)4-CO-O-CH2CH2-O...}$
+- *(a)* $\cdots\,\ce{O-CH2-CO-O-CH2-CO-O-CH2-CO}\,\cdots$
+- *(b)* $\cdots\,\ce{NH-(CH2)5-CO-NH-(CH2)5-CO}\,\cdots$
+- *(c)* $\cdots\,\ce{O-CH2CH2-O-CO-(CH2)4-CO-O-CH2CH2-O}\,\cdots$
 
 For each one: is the link an ester or an amide? What is the unit, or what are the two units? What do you get when water opens all links? Which chain would you choose for a rope, and which one for a thread that must go away?
 :::

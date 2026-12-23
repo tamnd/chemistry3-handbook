@@ -8,9 +8,16 @@ title: A smell of fruit
 
 Neither acetic acid nor an alcohol smells of fruit. The ester of the two does. How can a nose tell so early that a reaction has begun, when the balance has not even been reached?
 
-::: lab lab:acy-fruit-smell (What one notices when an ester is made) {kind=supervised}
+:::: lab lab:acy-fruit-smell (What one notices when an ester is made) {kind=supervised data=acyl-half-lives}
 
-**Safety, before you read on.** Not at home. In the laboratory this needs a strong acid, which burns skin and eyes and eats holes into clothes, and it gives a vapour that catches fire. It is work for a class with a trained person in a laboratory, with safety glasses, gloves and moving air, and with no flame in the room. The instructions come from the laboratory, from its own written procedure. You find none on this page. What is left over is waste, and the laboratory collects it. For an accident the laboratory has its emergency number on the wall. Do you know the one of your country?
+::: safety {ghs=GHS02,GHS05,GHS07}
+
+Not at home. In a laboratory this needs a strong acid, which burns skin and eyes and eats holes into clothes, and it gives a vapour that catches fire. It is work for a class with a trained person in the room, with safety glasses, gloves and moving air, and with no flame anywhere. The instructions come from the laboratory, from its own written procedure. You find none on this page.
+
+- **What is left over** is waste, and the laboratory collects it. Nothing goes into the sink.
+- **For an accident** the laboratory has its emergency number on the wall. Do you know the one of your country?
+
+:::
 
 **What one notices.** At the start the room smells of vinegar, sharp and thin. Then there is a second smell under it, round and sweet: pears. With another alcohol, 3-methylbutan-1-ol, it is bananas. The two starting liquids have no colour, and the ester has none. So the eye gets no message. With a cold you would say that nothing has happened.
 
@@ -19,7 +26,9 @@ Neither acetic acid nor an alcohol smells of fruit. The ester of the two does. H
 **Why the full share does not come.** With equal parts, the mixture rests at two thirds (@sec:acy-share). From then on ester is made and cut equally fast. The smell of vinegar never goes away completely, and now you know its share.
 
 **What the strong acid does.** It lends a proton and gets it back (@fig:acy-fischer). It makes the way shorter and not the share larger.
-:::
+
+**If you have no laboratory, use the table.** The smell of an ester lasts as long as the ester. Take ethyl acetate, ethyl propanoate and ethyl butanoate from the table of @lab:acy-centuries. Each of them is in water of pH 7 in a closed bottle. Which one has lost a tenth after four months? What would change if the water were as sour as a lemon, with pH 2?
+::::
 
 ## Three questions to think about
 

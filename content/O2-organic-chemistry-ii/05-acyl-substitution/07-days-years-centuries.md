@@ -12,7 +12,7 @@ You have two reasons why one acyl compound waits longer than another one: how mu
 
 All the work here is with numbers. Do not prepare any of these mixtures.
 
-*Table 1. Esters in water of 25 °C and pH 7* [@mabey1978, p. 411]. $k_\mathrm{h}$ is in units of \qty{e-9}{1/s}.
+*Table 1. Esters in water of 25 °C and pH 7* [@mabey1978, p. 411]. $k_\mathrm{h}$ is in units of $10^{-9}$ per second.
 
 | Ester | Acid part | Alcohol part | $k_\mathrm{h}$ |
 | ------------------ | ------------ | ------------ | ---: |
@@ -27,7 +27,7 @@ All the work here is with numbers. Do not prepare any of these mixtures.
 | methyl chloroacetate | chloroacetic | methyl | 14,000 |
 | methyl dichloroacetate | dichloroacetic | methyl | 300,000 |
 
-*Table 2. Amides* [@mabey1978, p. 413]. $k_\mathrm{A}$ and $k_\mathrm{B}$ are in units of \qty{e-6}{L/(mol.s)}, $k_\mathrm{h}$ is in \qty{e-12}{1/s}. There is no part for water.
+*Table 2. Amides* [@mabey1978, p. 413]. $k_\mathrm{A}$ and $k_\mathrm{B}$ are in units of $10^{-6}$ L/(mol s), $k_\mathrm{h}$ is in units of $10^{-12}$ per second. There is no part for water.
 
 | Amide | $k_\mathrm{A}$ | $k_\mathrm{B}$ | $k_\mathrm{h}$, printed |
 | ------------------ | ---: | ---: | ---: |
@@ -62,6 +62,16 @@ The strength of the acid against the rate of its ester. The first point is the e
 
 If the half-lives are off by a factor of 2.3, you have used $\log$ in the place of $\ln$. If they are off by 365, you have mixed days and years. If step 6 gives a million times too much, look at the units above the table: the constants are millionths, and at pH 7 both ions have the concentration $10^{-7}$ mol/L.
 
-## What you found
+## The answers to steps 3 to 6
 
-The answers to steps 3 to 6 are in the solutions, at the end. A last thought on step 6. The error in the row has been in print since 1978, in a table that many people have used. It was not hidden. One only had to add two numbers.
+Stop here if your own answers are not on paper yet.
+
+*Step 3.* In the alcohol part the half-life grows by $11/2.6 = 4.2$ and then by $2.6/0.16 = 16$. In the acid part the factors are $11/8.8 = 1.25$ and $8.8/2.3 = 3.8$. More room taken means a longer wait, on both sides of the C=O. The first $\ce{CH3}$ costs little and the next one more, as at the crowded door of Volume O1.
+
+*Step 4.* From acetic to chloroacetic acid the constant grows by 3.1 powers of ten over 1.89 units, and from there to dichloroacetic acid by 1.3 powers over 1.52 units. That is 1.6 and 0.9 for each unit, and 1.3 over the whole way. The three points make a bent line. With three points, two alcohol parts and one bend you have a trend and not a law.
+
+*Step 5.* In phenyl acetate the ring sits at the oxygen atom of the ester. It takes a part of the pair, and phenoxide is a good leaving group (9.99). In benzyl acetate a $\ce{CH2}$ group stands in between. The ring can pull a little through it, but it cannot take the pair. A ring is no reason by itself. Its place is.
+
+*Step 6.* Pentanamide. The sum is $\qty{7.95e-12}{1/s}$, and \qty{1.96e-12}{1/s} is printed, a factor of 4.1. If $k_\mathrm{B}$ were 14.1 and not 74.1, the sum would be 1.95, and the row would agree. One digit, a 7 for a 1, would explain it. To test the idea, look for the measured values in the same report, on page 401, and for the paper that they come from. We tested it with page 401 only: the values there lead to about 14 as well. Until somebody has looked into the first paper, it stays an idea with a good reason.
+
+A last thought on step 6. The error in the row has been in print since 1978, in a table that many people have used. It was not hidden. One only had to add two numbers.

@@ -20,7 +20,7 @@ And look at what we have made. The ammonium ion has used its lone pair, so it is
 
 ## Make the acid less patient {#sec:acy-help}
 
-What would you do? The acid is too patient because its $\ce{OH}$ leaves badly and gives a proton away. So exchange it for something that leaves well. That goes up the ladder, and @rule:acy-downhill says that it costs something. When it is done, the amine comes, and everything goes down by itself.
+What would you do? The acid is too patient because its $\ce{OH}$ leaves badly and gives a proton away. So exchange it for something that leaves well. That goes up the ladder, and @law:acy-downhill says that it costs something. When it is done, the amine comes, and everything goes down by itself.
 
 ::: figure fig:acy-activate {fig=o2-05-activate-first width=1}
 The same trick in a flask and in a cell. First the acid is lifted to a higher step of the ladder, and something else pays for it. Then the nitrogen atom comes, and the way goes down. Z is a group that leaves well.

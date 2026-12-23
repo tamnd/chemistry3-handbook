@@ -51,7 +51,7 @@ An acid chloride and an anhydride react with water by themselves. A thioester wa
 
 @fig:acy-ladder gives you more than an order. It gives a direction.
 
-::: rule rule:acy-downhill (From the less patient to the more patient)
+::: law law:acy-downhill (From the less patient to the more patient) {lean="none: a rule of nature from many reactions, with exceptions"}
 An acyl compound can be made from one that stands higher on the ladder by one acyl substitution, without other help. To go up, a reaction needs help from outside: another reaction that pays for it.
 :::
 

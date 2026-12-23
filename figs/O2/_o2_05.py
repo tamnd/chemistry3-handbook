@@ -205,6 +205,17 @@ def dots(c, p, side, n=3, gap=0.13):
         c.circle((p[0] + side * gap * (k + 1.2), p[1]), 0.032, n=12, fill="ink", color=None, layer=MARK)
 
 
+def bottle(c, x, y, high, colour="ink"):
+    """A drink bottle with the middle of its base at (x, y)."""
+    h, w = high, 0.15 * high
+    half = [(0, 0), (0.85 * w, 0), (w, 0.03 * h), (w, 0.3 * h), (0.9 * w, 0.34 * h), (0.9 * w, 0.44 * h), (w, 0.48 * h), (w, 0.62 * h), (0.75 * w, 0.76 * h), (0.36 * w, 0.87 * h),
+            (0.36 * w, 0.93 * h)]
+    c.polygon([(x + u, y + v) for u, v in half] + [(x - u, y + v) for u, v in reversed(half)], fill=tint("#1D4ED8", 0.9), color=colour, width=1.1, layer=FILL)
+    c.polygon([(x + s * 0.44 * w, y + v * h) for s, v in ((-1, 0.93), (1, 0.93), (1, 1.0), (-1, 1.0))], fill="#1D4ED8", color=colour, width=0.8, layer=FILL)
+    for v in (0.34, 0.39, 0.44):
+        c.segment((x - 0.9 * w, y + v * h), (x + 0.9 * w, y + v * h), color="muted", width=0.5)
+
+
 def seconds(name):
     return half_life(name)
 
@@ -223,6 +234,6 @@ def scale(c, x0, x1, y, lo, hi, ticks=(), colour="ink"):
 
 
 __all__ = ["CENTRE", "CROSS", "Canvas", "FILL", "FLAT", "HEAVY", "HYDROLYSIS", "IN", "MARK", "OUT", "PKA", "PLACES", "POOR", "PT", "R3", "RICH", "RIGHT", "STRUT",
-           "TAIL", "TRAFFIC", "WRONG", "YEAR", "acyl", "bent", "both", "corner", "cross", "dots", "general", "half_life", "heavy", "hook", "lines",
+           "TAIL", "TRAFFIC", "WRONG", "YEAR", "acyl", "bent", "both", "bottle", "corner", "cross", "dots", "general", "half_life", "heavy", "hook", "lines",
            "mark", "molecules", "move", "np", "page", "panel", "put", "record", "ring", "scale", "seconds", "shape", "share", "short", "state", "step", "tint", "way", "word",
            "words", "zig"]

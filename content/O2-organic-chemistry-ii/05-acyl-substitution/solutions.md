@@ -71,18 +71,19 @@ For the rope take (b), for an amide waits longest. For the thread that has to go
 
 ## Two ideas at once
 
-::: solution exr:acy-marked-oxygen
+:::: solution exr:acy-marked-oxygen
 @fig:acy-answer-mark has the drawings.
 
 - *(a)* What the eye sees: a clear liquid before and after, perhaps with a drop of ester that gets smaller. The mark cannot be seen. In the particles some esters have the mark and some have none. In the equations move A goes both ways, move L goes both ways, and the last step, the proton to hydroxide, goes one way.
 - *(b)* In three places. In an ester that was not touched, or that came back with it. In the benzoate ion, where it sits at one of two oxygen atoms that are alike. And in a hydroxide ion or a water molecule, when it was the marked oxygen atom that left.
 - *(c)* No. The oxygen atom of methanol was in the $\ce{OCH3}$ group from the start. Its bond to $\ce{CH3}$ is never cut, and it never becomes the oxygen atom of the C=O.
 - *(d)* Yes. The marked partner comes in, a proton moves, and the old oxygen atom leaves. The ester has the mark now. It is the same experiment, told from the other side.
-:::
 
 ::: figure fig:acy-answer-mark {fig=o2-05-answer-marked-oxygen width=1}
 The answer to @exr:acy-marked-oxygen. The filled dot is heavy oxygen. After the proton has moved, the two oxygen atoms of the middle are alike, and either of them can leave.
 :::
+
+::::
 
 ::: solution exr:acy-judge
 - *(a)* Drawing B is right. The acid has a proton on the oxygen atom of its C=O, and a neutral ethanol molecule brings the pair. The second arrow goes from the C=O to its oxygen atom. In drawing A the partner is an ethoxide ion. In a strong acid no such ion is there. In drawing C the arrow starts at the carbon atom and ends at ethanol. An arrow starts where the pair is, and the pair is at the oxygen atom of ethanol.
@@ -208,15 +209,3 @@ At pH 8.1 the hydroxide has $10^{-5.9}$ mol/L. For (b), one in ten is open when 
 
 *(e)* Two of many. Are the pieces harmful to what lives in the sea? And does something use them up, or do they only become too small to see? A plastic that falls into invisible bits is not gone.
 :::
-
-## Days, years, centuries
-
-These are the answers to steps 3 to 6 of @lab:acy-centuries.
-
-*Step 3.* In the alcohol part the half-life grows by $11/2.6 = 4.2$ and then by $2.6/0.16 = 16$. In the acid part the factors are $11/8.8 = 1.25$ and $8.8/2.3 = 3.8$. More room taken means a longer wait, on both sides of the C=O. The first $\ce{CH3}$ costs little and the next one more, as at the crowded door of Volume O1.
-
-*Step 4.* From acetic to chloroacetic acid the constant grows by 3.1 powers of ten over 1.89 units, and from there to dichloroacetic acid by 1.3 powers over 1.52 units. That is 1.6 and 0.9 for each unit, and 1.3 over the whole way. The three points make a bent line. With three points, two alcohol parts and one bend you have a trend and not a law.
-
-*Step 5.* In phenyl acetate the ring sits at the oxygen atom of the ester. It takes a part of the pair, and phenoxide is a good leaving group (9.99). In benzyl acetate a $\ce{CH2}$ group stands in between. The ring can pull a little through it, but it cannot take the pair. A ring is no reason by itself. Its place is.
-
-*Step 6.* Pentanamide. The sum is $\qty{7.95e-12}{1/s}$, and \qty{1.96e-12}{1/s} is printed, a factor of 4.1. If $k_\mathrm{B}$ were 14.1 and not 74.1, the sum would be 1.95, and the row would agree. One digit, a 7 for a 1, would explain it. To test the idea, look for the measured values in the same report, on page 401, and for the paper that they come from. We tested it with page 401 only: the values there lead to about 14 as well. Until somebody has looked into the first paper, it stays an idea with a good reason.
