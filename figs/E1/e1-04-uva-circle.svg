@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e1-04-uva-circle from figs/E1/e1-04-uva-circle.py, function third; fig:sun-uva -->
-<metadata id="m3-figure">{"name": "e1-04-uva-circle", "source": "figs/E1/e1-04-uva-circle.py", "function": "third", "labels": ["fig:sun-uva"], "sha256": "17b6276c99f61f7d2fb4121dfc8ad30ac1913ef7d2723d95f33ec41f17e936b0", "kind": "drawing", "alt": "Two pairs of bars. Lotion A has SPF 30 and a UVA factor of 12, more than the third, which is 10. It may have the letters UVA in a circle. Lotion B has SPF 30 and a UVA factor of 5, and it may not."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-uva-circle", "source": "figs/E1/e1-04-uva-circle.py", "function": "third", "labels": ["fig:sun-uva"], "sha256": "ab47ad46be7289d9c2a0041fb01dc57bfe4a9e9af29682b1c203080cd4d4a1f6", "kind": "drawing", "alt": "Two pairs of bars. Lotion A has SPF 30 and a UVA factor of 12, more than the third, which is 10. It may have the letters UVA in a circle. Lotion B has SPF 30 and a UVA factor of 5, and it may not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

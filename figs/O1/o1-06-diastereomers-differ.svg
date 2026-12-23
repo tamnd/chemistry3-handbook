@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.97pt" height="176.47pt" viewBox="0 0 361.97 176.47">
 <!-- figure o1-06-diastereomers-differ from figs/O1/o1-06-diastereomers-differ.py, function differ; fig:mir-dia-differ -->
-<metadata id="m3-figure">{"name": "o1-06-diastereomers-differ", "source": "figs/O1/o1-06-diastereomers-differ.py", "function": "differ", "labels": ["fig:mir-dia-differ"], "sha256": "04fd01dd8ca2f092b54e8e9d8963cf430ca03d8f524318b037b4075135ff4c6e", "kind": "graph", "alt": "Six rows with a bar for the melting point and the mass that dissolves in 1 L of water. (R,R)-tartaric acid 169 to 172 degrees and 1.33 kg, (S,S) the same, meso 165 to 166 degrees and 1.25 kg, the racemate 206 degrees and 0.21 kg, maleic acid 131 degrees and 0.78 kg, fumaric acid 287 degrees and 0.006 kg."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-diastereomers-differ", "source": "figs/O1/o1-06-diastereomers-differ.py", "function": "differ", "labels": ["fig:mir-dia-differ"], "sha256": "f2f9dff48c919c5619e5201aca1be124b7451190ef27fc464c38e56ae0fd6921", "kind": "graph", "alt": "Six rows with a bar for the melting point and the mass that dissolves in 1 L of water. (R,R)-tartaric acid 169 to 172 degrees and 1.33 kg, (S,S) the same, meso 165 to 166 degrees and 1.25 kg, the racemate 206 degrees and 0.21 kg, maleic acid 131 degrees and 0.78 kg, fumaric acid 287 degrees and 0.006 kg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

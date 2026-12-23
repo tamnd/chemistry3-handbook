@@ -116,7 +116,7 @@ What was not used does the same trip. A dose that is twice as large does not mak
 *The product stays in its first bottle with its label, locked away or out of sight and reach of children, and never in a cup or a drink bottle.*
 
 - **In the mouth:** take the capsule away, wash the child's face and hands, wipe out the mouth gently, and call the poison centre or the emergency number of your country at once. Do not make the child throw up.
-- **In an eye:** rinse at once with gently running water for at least 15 to 20 minutes, and somebody calls while you rinse.
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **A child who breathes badly or does not wake up** needs the emergency number at once, and not the poison centre [@poisoncontrolfirstaid2026].
 :::
 

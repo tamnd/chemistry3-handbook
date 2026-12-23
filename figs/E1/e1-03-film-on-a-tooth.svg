@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure e1-03-film-on-a-tooth from figs/E1/e1-03-film-on-a-tooth.py, function film; fig:tee-film -->
-<metadata id="m3-figure">{"name": "e1-03-film-on-a-tooth", "source": "figs/E1/e1-03-film-on-a-tooth.py", "function": "film", "labels": ["fig:tee-film"], "sha256": "19967599b005c88004f96747a2e81ba014dc7dcf018ebc6171a92856350defc6", "kind": "drawing", "alt": "A layer of enamel at the bottom, a film full of round and long bacteria on it, and saliva on top. An arrow for sugar goes from the saliva into the film. Arrows for acid go from the film up into the saliva and down into the enamel."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-film-on-a-tooth", "source": "figs/E1/e1-03-film-on-a-tooth.py", "function": "film", "labels": ["fig:tee-film"], "sha256": "3cac42138614adec1b12350faac38ad05250ba84c48afa206660e01b752d47c1", "kind": "drawing", "alt": "A layer of enamel at the bottom, a film full of round and long bacteria on it, and saliva on top. An arrow for sugar goes from the saliva into the film. Arrows for acid go from the film up into the saliva and down into the enamel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

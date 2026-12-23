@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:the-day-on-one-line
 1. Two examples. The pan: the small thing is its skin of chromium oxide, and 5 nm is a thickness. The wash: the ion is calcium, and 2.65 g is the washing soda that ten litres of hard water take before the powder does anything else.
-2. The surfactants, because a cream needs a molecule with two ends, and the long chains, which make the film. The list of ingredients on the bottle tells you. Your bottle may have more rows than that.
+2. The molecules with two ends. The cream is oil in water, in small drops, and these molecules lie around each drop as a coat and keep the drops apart (@sec:sun-cream). On another bottle the list may name long chains too, which hold the film together.
 3. About one. $0.9/0.040$ is about 22, so it is a little more than one step of ten and much less than two.
 4. The job. On the surface of the teeth a small mass can be enough. You need to know how much the job takes, and the mass by itself does not say it.
 :::

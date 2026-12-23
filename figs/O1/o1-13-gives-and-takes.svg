@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-13-gives-and-takes from figs/O1/o1-13-gives-and-takes.py, function gives_and_takes; fig:oxy-gives-and-takes -->
-<metadata id="m3-figure">{"name": "o1-13-gives-and-takes", "source": "figs/O1/o1-13-gives-and-takes.py", "function": "gives_and_takes", "labels": ["fig:oxy-gives-and-takes"], "sha256": "9c4e051c56c7a459bb39c149149cc169106ddbd2525d4e9b152f1ac0b7187c02", "kind": "mechanism", "alt": "Two lines. In the first, an amide ion takes the hydrogen atom from the oxygen atom of ethanol, and ammonia and the ethoxide ion are there. In the second, a lone pair of ethanol takes a hydrogen atom from an oxonium ion, and ethanol with a plus sign on oxygen and water are there."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-gives-and-takes", "source": "figs/O1/o1-13-gives-and-takes.py", "function": "gives_and_takes", "labels": ["fig:oxy-gives-and-takes"], "sha256": "50c8ec6eb048ff18f4a5ebf8f7df652f3b9f91dd8ddf7e55c870792e133de19e", "kind": "mechanism", "alt": "Two lines. In the first, an amide ion takes the hydrogen atom from the oxygen atom of ethanol, and ammonia and the ethoxide ion are there. In the second, a lone pair of ethanol takes a hydrogen atom from an oxonium ion, and ethanol with a plus sign on oxygen and water are there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

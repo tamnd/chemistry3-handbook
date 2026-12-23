@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.22pt" height="136.87pt" viewBox="0 0 363.22 136.87">
 <!-- figure e1-11-cold-phone from figs/E1/e1-11-cold-phone.py, function cold_phone; fig:led-cold-phone -->
-<metadata id="m3-figure">{"name": "e1-11-cold-phone", "source": "figs/E1/e1-11-cold-phone.py", "function": "cold_phone", "labels": ["fig:led-cold-phone"], "sha256": "81beca1a8b30ca49b70c34a3686971eec79da1a7924e95f9e6e1efc2b6f12261", "kind": "graph", "alt": "Two rows. In a warm room a long bar of ten parts and a phone that shines. At minus 20 degrees Celsius a bar of three parts and a dark phone."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-cold-phone", "source": "figs/E1/e1-11-cold-phone.py", "function": "cold_phone", "labels": ["fig:led-cold-phone"], "sha256": "ceb31159344d3ed3282f454844b138e0e6926db95055259f99936a5eecc04bd4", "kind": "graph", "alt": "Two rows. In a warm room a long bar of ten parts and a phone that shines. At minus 20 degrees Celsius a bar of three parts and a dark phone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

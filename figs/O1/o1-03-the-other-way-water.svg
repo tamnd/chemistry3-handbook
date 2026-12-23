@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure o1-03-the-other-way-water from figs/O1/o1-03-the-other-way-water.py, function other_way; fig:whe-water -->
-<metadata id="m3-figure">{"name": "o1-03-the-other-way-water", "source": "figs/O1/o1-03-the-other-way-water.py", "function": "other_way", "labels": ["fig:whe-water"], "sha256": "0994269c318490fc7aa16574ca517d1544c47bdf975ab370b1e0a2cc4231e689", "kind": "particles", "alt": "On the left a small dark red ball with a minus and eight molecules of water in a ring. Each turns a hydrogen to the ball. On the right a large pale red ball with a minus. Four molecules of water turn a hydrogen to it, and six others lie in all directions."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-the-other-way-water", "source": "figs/O1/o1-03-the-other-way-water.py", "function": "other_way", "labels": ["fig:whe-water"], "sha256": "6f563628f97828962948397637560018452a7fb9cd11f9096f4bb1693708dc93", "kind": "particles", "alt": "On the left a small dark red ball with a minus and eight molecules of water in a ring. Each turns a hydrogen to the ball. On the right a large pale red ball with a minus. Four molecules of water turn a hydrogen to it, and six others lie in all directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,69 @@
+# S14, chapter 12. The thirty substances of the chapter at one temperature. The reader slides the temperature and sees which row
+# melts first. Numbers of data/S14/thirty-substances. The still picture is figs/S14/s14-12-melting-of-thirty.py.
+inputs:
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -220
+    max: 3800
+    step: 20
+    start: 20
+readout:
+  - key: solid
+    label: {en: "Solids", vi: "Chất rắn"}
+    unit: ""
+    digits: 0
+  - key: liquid
+    label: {en: "Liquids", vi: "Chất lỏng"}
+    unit: ""
+    digits: 0
+  - key: gas
+    label: {en: "Gases", vi: "Chất khí"}
+    unit: ""
+    digits: 0
+  - key: broken
+    label: {en: "Broken up", vi: "Đã phân huỷ"}
+    unit: ""
+    digits: 0
+say:
+  cold:
+    en: "It is so cold that every metal here is solid, and mercury too. Which row has the first liquids and gases?"
+    vi: "Lạnh đến mức mọi kim loại ở đây đều rắn, kể cả thuỷ ngân. Hàng nào có chất lỏng và chất khí đầu tiên?"
+  early:
+    en: "Some solids made of molecules are left, and all ionic solids. At least one metal of the list is liquid already. Which one melts first?"
+    vi: "Vẫn còn vài chất rắn gồm phân tử, và mọi chất rắn ion đều còn rắn. Ít nhất một kim loại trong danh sách đã là chất lỏng. Kim loại nào nóng chảy trước tiên?"
+  gap:
+    en: "No solid made of molecules is left, and all ionic solids still stand. That is why one look at 300 °C tells so much."
+    vi: "Không còn chất rắn phân tử nào, còn mọi chất rắn ion vẫn rắn. Vì vậy chỉ một lần thử ở 300 °C đã cho biết nhiều điều."
+  middle:
+    en: "Ionic solids melt one after the other, and metals too. In this range the temperature does not tell ions, metals and giant nets apart."
+    vi: "Các chất rắn ion lần lượt nóng chảy, các kim loại cũng vậy. Trong khoảng này, nhiệt độ không phân biệt được ion, kim loại và mạng."
+  last:
+    en: "All ionic solids are liquid or gas now. Which solids are left, and what holds their atoms?"
+    vi: "Mọi chất rắn ion đã thành lỏng hoặc khí. Còn lại những chất rắn nào, và điều gì giữ các nguyên tử của chúng?"
+  none:
+    en: "No solid of the thirty is left. Slide back slowly. Which one comes back first?"
+    vi: "Trong ba mươi chất, không còn chất rắn nào. Hãy kéo lùi từ từ. Chất nào trở lại trước tiên?"
+# Counted by a script from data/S14/thirty-substances/extract/thirty.csv, which is separate from this figure.
+checks:
+  - in: {t: -200}
+    out: {solid: 29, liquid: 1, gas: 0, broken: 0, say: cold}
+  - in: {t: -180}
+    out: {solid: 28, liquid: 1, gas: 1, broken: 0, say: cold}
+  - in: {t: 20}
+    out: {solid: 22, liquid: 4, gas: 4, broken: 0, say: early}
+  - in: {t: 100}
+    out: {solid: 20, liquid: 4, gas: 6, broken: 0, say: early}
+  - in: {t: 300}
+    out: {solid: 16, liquid: 4, gas: 9, broken: 1, say: gap}
+  - in: {t: 800}
+    out: {solid: 11, liquid: 6, gas: 12, broken: 1, say: middle}
+  - in: {t: 1000}
+    out: {solid: 9, liquid: 7, gas: 13, broken: 1, say: middle}
+  - in: {t: 2000}
+    out: {solid: 4, liquid: 7, gas: 18, broken: 1, say: middle}
+  - in: {t: 2860}
+    out: {solid: 2, liquid: 3, gas: 23, broken: 2, say: last}
+  - in: {t: 3000}
+    out: {solid: 2, liquid: 2, gas: 24, broken: 2, say: last}
+  - in: {t: 3700}
+    out: {solid: 0, liquid: 1, gas: 27, broken: 2, say: none}

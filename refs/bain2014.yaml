@@ -1,0 +1,15 @@
+key: bain2014
+type: article
+authors: [Kinsey Bain, Alena Moon, Michael R. Mack, Marcy H. Towns]
+title: "A review of research on the teaching and learning of thermodynamics at the university level"
+journal: Chemistry Education Research and Practice
+volume: 15
+number: 3
+year: 2014
+pages: 320-335
+doi: 10.1039/c4rp00011k
+url: https://doi.org/10.1039/c4rp00011k
+open: false
+note: A review of studies on how university students understand thermodynamics. For this book only the abstract was read.
+uses:
+  P3/12: Research on wrong ideas about the Gibbs energy.
