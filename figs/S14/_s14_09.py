@@ -12,8 +12,9 @@ import random
 
 import numpy as np
 from _s14 import MARK, MINUS, PLUS
+from _s14_06 import built
 
-from chb.figlib import FILL, molecules, tint
+from chb.figlib import FILL, models, molecules, tint
 from chb.figlib import chem as ch
 
 HOLD = MARK                                        # the force between molecules: always dots
@@ -53,7 +54,7 @@ MINUS_SIGN = "−"
 
 def deg(x, unit=True):
     """A temperature for a word: a real minus sign, and the unit."""
-    n = round(x)
+    n = math.floor(x + 0.5)
     return (r"$-$" if n < 0 else "") + str(abs(n)) + (" °C" if unit else "")
 
 
@@ -152,3 +153,32 @@ def tick(c, p, good=True, s=0.28):
 
 def mol(name):
     return molecules.structure(f"structures/{name}.yaml")
+
+
+# ------------------------------------------------------------------------------------------ the four pairs of a problem
+# Name in the tables, record in structures/ or the two atoms with their distance in angstroms, formula, electrons, dipole moment in D, turn, tilt and scale of the model.
+PAIRS = ((("methane", "methane", "CH$_4$", 10, 0, 20, 15, 0.52), ("tetrachloromethane", "tetrachloromethane", "CCl$_4$", 74, 0, 20, 15, 0.52)),
+         (("hexane", "hexane", "C$_6$H$_{14}$", 50, 0, 0, 8, 0.38), ("2,2-dimethylbutane", "2-2-dimethylbutane", "C$_6$H$_{14}$", 50, 0, 20, 10, 0.38)),
+         (("propane", "propane", "C$_3$H$_8$", 26, 0.084, 0, 10, 0.5), ("chloromethane", "chloromethane", "CH$_3$Cl", 26, 1.87, 0, 10, 0.5)),
+         (("hydrogen chloride", (("H", 1.275), "Cl"), "HCl", 18, 1.08, 0, 0, 0.7), ("chlorine", (("Cl", 1.988), "Cl"), "Cl$_2$", 34, 0, 0, 0, 0.7)))
+
+
+def four_pairs(c, words):
+    """The eight molecules of PAIRS in four frames, 13.46 cm by 9.1 cm. words(pair) gives the two lines under each molecule and
+    one line for the foot of the frame, or None."""
+    for k, two in enumerate(PAIRS):
+        x0, y0 = 0.15 + 6.68 * (k % 2), 4.65 - 4.55 * (k // 2)
+        c.rounded_rect(x0, y0, x0 + 6.48, y0 + 4.4, 0.12, color="muted", width=0.8)
+        c.text((x0 + 0.4, y0 + 4.05), f"({'abcd'[k]})")
+        lines, foot = words(two)
+        for j, (_, file, formula, _, _, turn, tilt, scale) in enumerate(two):
+            x, y = x0 + 1.75 + 3.0 * j, y0 + 2.95
+            if isinstance(file, str):
+                models.molecule(c, mol(file), turn=turn, tilt=tilt, scale=scale, at=(x, y))
+            else:
+                (one, long), other = file
+                built(c, [(one, (-long / 2, 0, 0)), (other, (long / 2, 0, 0))], [(0, 1, 1)], scale=scale, at=(x, y))
+            for i, line in enumerate((formula, *lines[j])):
+                c.text((x, y0 + 1.55 - 0.42 * i), r"\strut " + line, size="" if i == 0 else "small")
+        if foot:
+            c.text((x0 + 3.24, y0 + 0.3), r"\strut " + foot, color=HOLD, size="small")

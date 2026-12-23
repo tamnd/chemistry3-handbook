@@ -1,0 +1,43 @@
+# S14, chapter 9. Two neighbours of pentane, or of 2,2-dimethylpropane, that touch as well as a search could find. The still picture is
+# figs/S14/s14-09-turn-the-pentanes.py.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Molecules: 0 the chain, 1 the cross", vi: "Phân tử: 0 mạch thẳng, 1 hình chữ thập"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 12
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: lines
+    label: {en: "Pairs of H atoms closer than 340 pm", vi: "Số cặp nguyên tử H gần nhau hơn 340 pm"}
+    digits: 0
+  - key: apart
+    label: {en: "From the middle of one molecule to the middle of the other", vi: "Từ tâm phân tử này đến tâm phân tử kia"}
+    unit: "pm"
+    digits: 0
+say:
+  chain:
+    en: "Two chains, pentane. They lie on each other along their whole length. Turn the pair, and look for a gap."
+    vi: "Hai mạch thẳng, pentane. Chúng nằm sát nhau trên suốt chiều dài. Hãy xoay cặp này và tìm khe hở."
+  cross:
+    en: "Two crosses, 2,2-dimethylpropane. They touch only in the middle, and the arms outside have no partner."
+    vi: "Hai hình chữ thập, 2,2-dimethylpropane. Chúng chỉ chạm nhau ở giữa, còn các nhánh bên ngoài không có nguyên tử nào kề bên."
+# From a second program (figs/S14/_s14_09_pairs.py and numpy): the number of close pairs, and the distance of the middles.
+checks:
+  - in: {kind: 0, turn: 12, tilt: 12}
+    out: {lines: 17, apart: 393.7059702410674, say: chain}
+  - in: {kind: 1, turn: 100, tilt: -40}
+    out: {lines: 10, apart: 521.2941607922771, say: cross}

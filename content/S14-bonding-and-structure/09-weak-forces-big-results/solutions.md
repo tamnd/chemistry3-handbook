@@ -119,7 +119,7 @@ The lower ones are: methane (a), the branched molecule (b), propane (c) and HCl 
 @fig:gec-solution-pairs has the reasons and the boiling points.
 
 ::: figure fig:gec-solution-pairs {fig=s14-09-solution-who-boils-first width=1}
-The four pairs with their boiling points [@rossini1952] and the question that decides. The branched molecule in (b) is from [@linstrom2026].
+The four pairs with their boiling points [@rossini1952] and the question that decides. Propane and hexane are from [@rossini1947], and the branched molecule in (b) is from [@linstrom2026].
 :::
 
 (d) is the hard one. HCl has ends, and $\ce{Cl2}$ has none. If you ask only for ends, HCl should boil higher. But $\ce{Cl2}$ has nearly twice as many electrons. The size comes first in the list, and here it is right. You could not be sure of this before you looked. In a pair with a smaller difference in size the ends can win.
@@ -226,7 +226,7 @@ Each little cube has sides of 1, so each side of a cube is one square. A block o
 
 (c) The stick now has 27 squares to touch, and the side of the block has $3 \times 3 = 9$. So the ratio is 3. For 1000 cubes it would be 10.
 
-(d) Pentane is the stick, and the cross is the block. The cubes hide at least three things. Molecules are not flat on their sides. A real chain bends and turns. And in a liquid a molecule has neighbours on all sides, not only one.
+(d) Pentane is the stick, and the cross is the block. The cubes hide several things, and one is enough. Molecules are not flat on their sides. A real chain bends and turns. And in a liquid a molecule has neighbours on all sides, not only one.
 :::
 
 ::: hint exr:gec-friend

@@ -3,6 +3,7 @@
 import math
 
 from _s14 import MINUS, PLUS, page
+from _s14_06 import built
 from _s14_09 import HOLD, hold
 
 from chb.figlib import FULL, figure, tint
@@ -44,14 +45,9 @@ def kinds(c):
     for i in range(3):
         for j in range(4):
             c.circle((9.42 + 0.52 * i + (0.24 if j % 2 else 0), 2.42 + 0.47 * j), 0.2, fill="#D98F5C", color="ink", width=0.6)
-    r = 0.375
-    ring = [(r * math.sin(math.radians(60 * k)), r * math.cos(math.radians(60 * k))) for k in range(6)]
-    lines = set()
-    for j, row in enumerate(((11.875, 12.525), (11.55, 12.2, 12.85), (11.875, 12.525))):
-        for x in row:
-            at = [(round(x + u, 2), round(2.55 + 1.5 * r * j + v, 2)) for u, v in ring]
-            lines |= {tuple(sorted((at[k - 1], at[k]))) for k in range(6)}
-    for a, b in sorted(lines):
-        c.segment(a, b, width=1.6)
-    for q in sorted({q for w in lines for q in w}):
-        c.circle(q, 0.09, fill="#43474D", color="ink", width=0.5)
+    # a piece of diamond: one atom, its four neighbours, and their neighbours
+    first = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]
+    places = [(0, 0, 0)] + first + [tuple(a - b for a, b in zip(p, q, strict=True)) for p in first for q in first if p != q]
+    bonds = [(i, j, 1) for i in range(len(places)) for j in range(i) if math.isclose(math.dist(places[i], places[j]), math.sqrt(3))]
+    assert len(places) == 17 and len(bonds) == 16
+    built(c, [("C", tuple(0.89 * u for u in p)) for p in places], bonds, turn=22, tilt=3, scale=0.37, at=(12.2, 3.2))

@@ -45,7 +45,7 @@ The gas of a camping stove is a chain with three or four carbon atoms. The wax o
 :::
 
 ::: figure fig:gec-problem-pairs {fig=s14-09-problem-who-boils-first width=1}
-For @exr:gec-who-boils-first. Four pairs, with the number of electrons and the dipole moment of each molecule [@nelson1967]. "None" stands for less than 0.1 D.
+For @exr:gec-who-boils-first. Four pairs, with the number of electrons and the dipole moment of each molecule [@nelson1967]. "No ends" stands for less than 0.1 D.
 :::
 
 ::: exercise exr:gec-school-bag {level=2 kind=computation}
@@ -57,7 +57,7 @@ A school bag has a mass of 6.0 kg. Suppose that hairs like those of a gecko hold
 :::
 
 ::: figure fig:gec-problem-prices {fig=s14-09-problem-prices width=1}
-For @exr:gec-bars-without-names. Two prices for each of four substances, A to D. The two halves have different scales.
+For @exr:gec-bars-without-names. Two prices for each of four substances, A to D. The upper bars belong to the upper scale, and the lower bars to the lower scale.
 :::
 
 ::: exercise exr:gec-liquid-neon {level=2 kind=derivation}

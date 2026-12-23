@@ -21,7 +21,7 @@ A *[dipole-dipole force]{.idx}* is the pull between molecules that have two ends
 How much do the ends help? To find out, the comparison must be fair. We need two molecules with the same number of electrons and nearly the same shape, one with ends and one without. Then the dispersion force is about the same in both, and what is left comes from the ends.
 
 ::: figure fig:gec-same-size {fig=s14-09-same-size-different-ends width=1}
-Four pairs with equal electrons. In each pair the molecule without ends, or nearly without, is on the left. The arrow shows how much higher the other one boils. The boiling points are from [@rossini1952] and, for ethene, from [@linstrom2026].
+Four pairs with equal electrons. In each pair the molecule without ends, or nearly without, is on the left. The blue number says how much higher the other one boils. The boiling points are from [@rossini1952], for ethane and propane from [@rossini1947], and for ethene from [@linstrom2026].
 :::
 
 | Electrons | No ends, or hardly any | Boils at (°C) | Two ends | Dipole moment (D) | Boils at (°C) | Gain |
@@ -47,7 +47,7 @@ Three molecules with ends. (a) The dipole moment falls from HCl to HI [@nelson19
 
 The dipole moment falls from 1.08 D to 0.44 D. If the ends decided, HI would boil at the lowest temperature. It boils at the highest, −35 °C against −85 °C for HCl. The 54 electrons of HI win against the ends of HCl. So for molecules of different size, look at the size first.
 
-You may ask where HF is. It has 10 electrons and boils at 20 °C, higher than all three. It breaks the rule by a hundred degrees. So do water and ammonia. We leave them out here because they have something more, and Chapter 10 is about them.
+You may ask where HF is. It has 10 electrons and boils at 20 °C, higher than all three. It breaks the rule by more than a hundred degrees. So do water and ammonia. We leave them out here because they have something more, and Chapter 10 is about them.
 
 ::: example ex:gec-same-size (Two molecules from the same atoms)
 Ethanol, $\ce{CH3CH2OH}$, and dimethyl ether, $\ce{CH3OCH3}$, both have the formula $\ce{C2H6O}$. Ethanol is the alcohol in wine. It boils at 78.5 °C. The ether boils at −24.8 °C [@rossini1952].

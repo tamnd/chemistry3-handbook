@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
 <!-- figure s14-09-three-views-weak from figs/S14/s14-09-three-views-weak.py, function views; fig:gec-three-views -->
-<metadata id="m3-figure">{"name": "s14-09-three-views-weak", "source": "figs/S14/s14-09-three-views-weak.py", "function": "views", "labels": ["fig:gec-three-views"], "sha256": "7f09bc3f3b2ad0d8513d9f6ac6ed1b67f2ebfc556a861544b93261518b2113fe", "kind": "three-views", "alt": "Three views of boiling water. A pot with a lid on a hot plate, with bubbles in the water and drops under the lid. Water molecules that touch, and above them four whole water molecules far apart. The symbols: H2O as a liquid becomes H2O as a gas, with the same formula on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-three-views-weak", "source": "figs/S14/s14-09-three-views-weak.py", "function": "views", "labels": ["fig:gec-three-views"], "sha256": "f91d4121667135746aae20a68685ccf5d3e0ed15c7aec2640a67de83cd087510", "kind": "three-views", "alt": "Three views of boiling water. A pot with a lid on a hot plate, with bubbles in the water and drops under the lid. Water molecules that touch, and above them four whole water molecules far apart. The symbols: H2O as a liquid becomes H2O as a gas, with the same formula on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

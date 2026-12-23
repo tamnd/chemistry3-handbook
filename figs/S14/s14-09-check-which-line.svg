@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.14pt" height="122.47pt" viewBox="0 0 290.14 122.47">
 <!-- figure s14-09-check-which-line from figs/S14/s14-09-check-which-line.py, function which; fig:gec-check-which-line -->
-<metadata id="m3-figure">{"name": "s14-09-check-which-line", "source": "figs/S14/s14-09-check-which-line.py", "function": "which", "labels": ["fig:gec-check-which-line"], "sha256": "f53b501f8b5d27866bd902bc89916e7ddc2cbfe0596199b769f58afc8b7f3180", "kind": "structure", "alt": "Two molecules of ammonia side by side, each with N in the middle and three H. Letter a stands at a thick line from N to H in the left molecule, b at a row of dots from an H of the left molecule to the N of the right one, and c at a thick line from N to H in the right molecule."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-check-which-line", "source": "figs/S14/s14-09-check-which-line.py", "function": "which", "labels": ["fig:gec-check-which-line"], "sha256": "02fc5f07b2d6494c38568657eee5deb6c76dbf31b35daff42d3391599c2350bf", "kind": "structure", "alt": "Two molecules of ammonia side by side, each with N in the middle and three H. Letter a stands at a thick line from N to H in the left molecule, b at a row of dots from an H of the left molecule to the N of the right one, and c at a thick line from N to H in the right molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

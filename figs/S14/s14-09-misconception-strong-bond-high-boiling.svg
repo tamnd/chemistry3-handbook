@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.83pt" height="136.08pt" viewBox="0 0 359.83 136.08">
 <!-- figure s14-09-misconception-strong-bond-high-boiling from figs/S14/s14-09-misconception-strong-bond-high-boiling.py, function two; fig:gec-strong-bond -->
-<metadata id="m3-figure">{"name": "s14-09-misconception-strong-bond-high-boiling", "source": "figs/S14/s14-09-misconception-strong-bond-high-boiling.py", "function": "two", "labels": ["fig:gec-strong-bond"], "sha256": "e7f2c6af8598700cac694d468eac7a334616f28d2ed61cfdbcec8a11d863e110", "kind": "graph", "alt": "Bars for nitrogen and water in two groups. Upper group, inside, the price of one bond: nitrogen 9.80 eV, water 4.80 eV. Lower group, between, the price to leave the liquid, on a scale twenty times larger: nitrogen 0.058 eV, water 0.456 eV. Nitrogen boils at minus 196 °C, water at 100 °C."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-misconception-strong-bond-high-boiling", "source": "figs/S14/s14-09-misconception-strong-bond-high-boiling.py", "function": "two", "labels": ["fig:gec-strong-bond"], "sha256": "4316b46e7d16008ab6b1efeb82cad9232e4cf8dfddbd9045540803cb5788a097", "kind": "graph", "alt": "Bars for nitrogen and water in two groups. Upper group, inside, the price of one bond: nitrogen 9.80 eV, water 4.80 eV. Lower group, between, the price to leave the liquid, on a scale twenty times larger: nitrogen 0.058 eV, water 0.456 eV. Nitrogen boils at minus 196 °C, water at 100 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

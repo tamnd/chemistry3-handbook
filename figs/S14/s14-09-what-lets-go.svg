@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.75pt" height="135.97pt" viewBox="0 0 360.75 135.97">
 <!-- figure s14-09-what-lets-go from figs/S14/s14-09-what-lets-go.py, function prices; fig:gec-what-lets-go -->
-<metadata id="m3-figure">{"name": "s14-09-what-lets-go", "source": "figs/S14/s14-09-what-lets-go.py", "function": "prices", "labels": ["fig:gec-what-lets-go"], "sha256": "ca24cdb522d70dca2798c276c229cbe56f8e8661929171e3b4b6ace950c3d277", "kind": "graph", "alt": "Two pairs of bars on one scale from 0 to 18 electronvolts. Water: 0.456 eV to leave the liquid, 9.60 eV to break all bonds. Methane: 0.085 eV to leave the liquid, too thin to see well, and 17.2 eV to break all bonds."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-what-lets-go", "source": "figs/S14/s14-09-what-lets-go.py", "function": "prices", "labels": ["fig:gec-what-lets-go"], "sha256": "787b7bc28e0a63fb7551b1f30aa2590cdc7cefdbf9fa7b3572b3a7e0aac1550d", "kind": "graph", "alt": "Two pairs of bars on one scale from 0 to 18 electronvolts. Water: 0.456 eV to leave the liquid, 9.60 eV to break all bonds. Methane: 0.085 eV to leave the liquid, too thin to see well, and 17.2 eV to break all bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

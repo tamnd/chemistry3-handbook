@@ -43,7 +43,7 @@ You do this with an adult. The adult pours the alcohol and stays until the cloth
 - Two small cups with a name on each, *water* and *alcohol, poison*. One empty cup, wide and heavy, as a stand.
 - Water, which has stood in the room for an hour in its cup. The closed bottle of alcohol has stood beside it.
 - Safety glasses for both of you.
-- The bottle: rubbing alcohol from the pharmacy, 70 %, in its own bottle with its label. The adult reads the label first. No stronger alcohol, no burning spirit and no bottle without a label will do.
+- The bottle: rubbing alcohol from the pharmacy, 70 %, in its own bottle with its label. The adult reads the label first. It must say 2-propanol, isopropanol or isopropyl alcohol. No stronger alcohol, no burning spirit and no bottle without a label will do.
 
 ::: figure fig:gec-lab-cloth {fig=s14-09-lab-cooling-cloth width=1}
 The cloth is wrapped once around the tip of the probe. The probe lies across an empty cup, so that air can reach the cloth from all sides. The bottle is closed and far away.
@@ -97,7 +97,7 @@ Now be careful. It is tempting to write: "Alcohol gets colder, so its molecules 
 | water | 0.46 | 2440 | 100 |
 | 2-propanol | 0.47 | 750 | 82 |
 
-The prices are from [@cox1989] and [@linstrom2026]. For one molecule they are the same, as far as the measurement can tell! A molecule of 2-propanol has 34 electrons and touches its neighbours in many places. A molecule of water is tiny, and yet it costs as much. That is a sign that water has something more, and Chapter 10 says what.
+The prices are from [@cox1989] and [@linstrom2026]. For one molecule they are the same, as far as the measurement can tell! A molecule of 2-propanol has 34 electrons and touches its neighbours in many places. A molecule of water is tiny, and yet it costs as much. That is a sign that water has something more, and Chapter 10 says what. 2-Propanol has a little of it too, once in each molecule.
 
 So why does the cloth with alcohol get colder? Two reasons have to do with speed, and none with the price.
 

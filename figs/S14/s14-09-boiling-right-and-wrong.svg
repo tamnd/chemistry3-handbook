@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.54pt" height="156.19pt" viewBox="0 0 384.54 156.19">
 <!-- figure s14-09-boiling-right-and-wrong from figs/S14/s14-09-boiling-right-and-wrong.py, function bubbles; fig:gec-boiling-right-and-wrong -->
-<metadata id="m3-figure">{"name": "s14-09-boiling-right-and-wrong", "source": "figs/S14/s14-09-boiling-right-and-wrong.py", "function": "bubbles", "labels": ["fig:gec-boiling-right-and-wrong"], "sha256": "4e6418ec4bbd69c503fc4c09138eca143e7217dd2cf155d9450ecdf9457cee18", "kind": "particles", "alt": "Two drawings of a bubble in liquid water. (a) Right: the bubble holds six whole water molecules, far apart. (b) Wrong: the bubble holds twelve single hydrogen atoms and six single oxygen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-boiling-right-and-wrong", "source": "figs/S14/s14-09-boiling-right-and-wrong.py", "function": "bubbles", "labels": ["fig:gec-boiling-right-and-wrong"], "sha256": "7ac92297f518ee98ca92bca731df3b555d7eec0018c434bddcd281f42fe1385b", "kind": "particles", "alt": "Two drawings of a bubble in liquid water. (a) Right: the bubble holds six whole water molecules, far apart. (b) Wrong: the bubble holds twelve single hydrogen atoms and six single oxygen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.54pt" height="167.47pt" viewBox="0 0 384.54 167.47">
 <!-- figure s14-09-misconception-bonds-break-in-boiling from figs/S14/s14-09-misconception-bonds-break-in-boiling.py, function lid; fig:gec-lid -->
-<metadata id="m3-figure">{"name": "s14-09-misconception-bonds-break-in-boiling", "source": "figs/S14/s14-09-misconception-bonds-break-in-boiling.py", "function": "lid", "labels": ["fig:gec-lid"], "sha256": "bbe07fcf94d008450bd2d28ed403bbf55e4368deb05f7637bfc94403dbc6191b", "kind": "drawing", "alt": "Two pots of boiling water with a lid. (a) If the bonds broke: a bubble holds four hydrogen and two oxygen molecules, the lid is dry, and a cross says that this is wrong. (b) If whole molecules leave: a bubble holds four water molecules, drops hang under the lid, and a tick says that this is right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-misconception-bonds-break-in-boiling", "source": "figs/S14/s14-09-misconception-bonds-break-in-boiling.py", "function": "lid", "labels": ["fig:gec-lid"], "sha256": "661c63628d53277df54ed8359b5a5799c2378348d865a8200e9ce9695518528a", "kind": "drawing", "alt": "Two pots of boiling water with a lid. (a) If the bonds broke: a bubble holds four hydrogen and two oxygen molecules, the lid is dry, and a cross says that this is wrong. (b) If whole molecules leave: a bubble holds four water molecules, drops hang under the lid, and a tick says that this is right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

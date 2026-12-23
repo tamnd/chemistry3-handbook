@@ -9,7 +9,7 @@ Dispersion forces have a short reach. Go to twice the distance, and nearly all o
 Go back to your prediction. Three liquids have the formula $\ce{C5H12}$. Each molecule has 42 electrons, and none has ends worth speaking of. By the count they should boil at one temperature.
 
 ::: figure fig:gec-three-pentanes {fig=s14-09-three-pentanes width=1}
-Three molecules with the formula $\ce{C5H12}$ and their boiling points [@rossini1952]. From left to right the molecule gets shorter and rounder.
+Three molecules with the formula $\ce{C5H12}$ and their boiling points [@rossini1947]. From left to right the molecule gets shorter and rounder.
 :::
 
 They do not. The chain boils at 36 °C, the chain with a branch at 28 °C, and the cross at 10 °C. The right letter is C. On a warm summer day the first is a liquid in its bottle, and the last is a gas.
@@ -31,7 +31,7 @@ So a rule with the shape: *with equal electrons, the long molecule boils higher 
 Now make the chain longer. Each step adds one carbon atom and two hydrogen atoms, $\ce{CH2}$. This is eight electrons more, and a longer line to touch. Both work in the same direction, so the boiling points climb.
 
 ::: figure fig:gec-chains-climb {fig=s14-09-chains-climb width=1}
-Straight chains from one carbon atom to ten [@rossini1952; @linstrom2026]. The first four are gases in a room, and the others are liquids. The steps get smaller, but they do not stop.
+Straight chains from one carbon atom to ten [@rossini1952; @rossini1947; @linstrom2026]. The first four are gases in a room, and the others are liquids. The steps get smaller, but they do not stop.
 :::
 
 You know these substances. Methane, with one carbon atom, comes through the gas pipe. Propane and butane, with three and four, are in the bottle of a camping stove. Chains with five to about ten are in petrol. A chain with 20 carbon atoms melts only at 37 °C [@linstrom2026], so in your room it is a solid, soft and white. The wax of a candle is made of such chains, and of longer ones.
@@ -53,7 +53,7 @@ From the toe to the glass in four steps. Each picture shows a small part of the 
 ::: example ex:gec-hairs (How many hairs does a gecko need?)
 In 2002 a group around Kellar Autumn measured the pull of one hair: 40 µN, or 0.000040 N [@autumn2002].
 
-*The weight.* A large gecko has a mass of 50 g, or 0.050 kg. The earth pulls at it with
+*The weight.* Take a large gecko of 50 g, or 0.050 kg. The earth pulls at it with
 $$ 0.050 \times 9.81 = 0.49 \text{ N}. $$
 
 *The hairs.* We divide the weight by the pull of one hair:

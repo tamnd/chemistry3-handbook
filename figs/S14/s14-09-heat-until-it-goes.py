@@ -24,6 +24,7 @@ def broken(t):
 
 
 assert [round(100 * broken(t), n) for t, n in ((1000, 3), (1500, 2), (2000, 1), (2500, 1), (3000, 0))] == [0.002, 0.16, 1.9, 8.8, 24]
+R = 0.2
 BOXES = ((20, START, "liquid", "liquid, all whole", 2), (150, START, "gas", "gas, all whole", 5), (3000, HOT_GAS, "gas", "gas, 24 of 100 broken", 9))
 
 
@@ -36,10 +37,10 @@ def heating(c):
         x = 0.2 + 4.5 * k
         vessel = ch.box(c, x, 1.0, x + 4.05, 4.7)
         if state == "liquid":
-            places = packed((x + 0.32, 1.32, x + 3.73, 2.83), 0.62, seed)
+            places = packed((x + 0.4, 1.4, x + 3.65, 2.9), 0.6, seed)
             assert len(places) == inside["H2O"]
-            waters(c, places, 0.23, seed)
+            waters(c, places, R, seed)
         else:
-            ch.fill(c, vessel, inside, r=0.23, state=state, seed=seed, show="none")
+            ch.fill(c, vessel, inside, r=R, state=state, seed=seed, show="none", gap=0.17)
         c.text((x + 2.02, 5.15), f"{t} °C", color=HOLD)
         c.text((x + 2.02, 0.5), words, size="small")

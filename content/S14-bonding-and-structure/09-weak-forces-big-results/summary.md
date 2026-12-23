@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-You began with a foot on a pane of glass. Now you know what holds it: the same weak force that keeps a puddle together.
+You began with a foot on a pane of glass. Now you know what holds it: a weak force between molecules. The same force keeps liquid argon and the wax of a candle together.
 
 - *Two prices.* Boiling takes whole molecules out of the liquid. For water this costs 0.456 eV, and to break the molecule costs 21 times as much (@ex:gec-boil-or-break, @mod:gec-two-prices).
 - *Look between, not inside.* Nitrogen has one of the dearest bonds, and it boils at −196 °C (@mis:gec-strong-bond-high-boiling).

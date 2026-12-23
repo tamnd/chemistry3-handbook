@@ -37,7 +37,7 @@ This lab needs a pencil and paper. You put twenty substances into one picture an
 | $\ce{C9H20}$ | 74 | 151 |
 | $\ce{C10H22}$ | 82 | 174 |
 
-The numbers are from [@rossini1952], [@robie1995] and, for neon and the chain with ten carbon atoms, [@linstrom2026]. All are rounded to one degree.
+The numbers are from [@rossini1952] and, for the chains, [@rossini1947], for iodine [@robie1995] and, for neon and the chain with ten carbon atoms, [@linstrom2026]. All are rounded to one degree.
 
 **Your work.**
 
@@ -64,7 +64,7 @@ Do your own work first.
 
 So a forecast of one step inside a long, smooth row is good to a degree or two. A forecast at the end of a short row can miss by thirty.
 
-**Where do the numbers come from?** The table of 1952 collects measurements from many laboratories. For the light chains different sources agree within about one degree. For radon the value is −62 °C and good to a degree or so. Nobody can keep much of it, because its atoms fall apart.
+**Where do the numbers come from?** The two tables, of 1947 for the chains and of 1952 for the others, collect measurements from many laboratories. For the light chains different sources agree within about one degree. For radon the value is −62 °C and good to a degree or so. Nobody can keep much of it, because its atoms fall apart.
 
 ## Change one thing {#sec:gec-climb-change}
 

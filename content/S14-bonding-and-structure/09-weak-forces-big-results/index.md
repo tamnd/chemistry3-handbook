@@ -10,7 +10,7 @@ A gecko walks up a wall of glass and goes on along the ceiling, with its head do
 
 What holds it? No bond joins the foot and the glass. The atoms of the foot share no electrons with the atoms of the wall. If they did, the gecko would leave a piece of its foot behind with each step.
 
-So there must be a second kind of hold, one between molecules that keep all their electrons for themselves. It is weak. You will see that one of its links is hundreds of times cheaper than a bond. But it is everywhere, and it works for all substances. Without it there would be no puddle, no candle and no butter. **How can something so weak hold up an animal?**
+So there must be a second kind of hold, one between molecules that keep all their electrons for themselves. It is weak. You will see that a link between two atoms can be hundreds of times cheaper than a bond. But it is everywhere, and it works for all substances. Without it there would be no puddle, no candle and no butter. **How can something so weak hold up an animal?**
 
 ## Goals
 
