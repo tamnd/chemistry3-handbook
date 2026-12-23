@@ -11,5 +11,6 @@ open: true
 note: Pages 41 to 43 have sodium chloride. The edge of the cell is 5.6402 angstroms at 26 degrees Celsius, so two neighbours are 282.0 pm apart.
 uses:
   I1/02: The cells of sodium chloride and caesium chloride.
+  I1/04: The edge of the cell of sodium fluoride.
   I1/08: The cells of diamond, gray tin and lead sulfide.
   S14/03: The peaks of NaCl with copper rays, and the weak peak of the cut corner.

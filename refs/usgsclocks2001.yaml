@@ -7,3 +7,5 @@ url: https://pubs.usgs.gov/gip/geotime/radiometric.html
 accessed: 2026-12-23
 open: true
 note: "The parents and the half-lives of lead-206, lead-207, lead-208 and argon-40. Also how carbon-14 is made in the air, and the age of the granite of Half Dome."
+uses:
+  I1/12: "Potassium-40 and argon-40, with a half-life of 1.25 billion years."

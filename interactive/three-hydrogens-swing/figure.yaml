@@ -1,0 +1,56 @@
+# P4, chapter 8. The motions of three hydrogen atoms at the pass. The reader chooses a motion and pushes the atoms along it. The energies are fits to our computed
+# points in data/P4/three-hydrogens. The still picture is figs/P4/p4-08-three-hydrogens-swing.py.
+uses: space
+inputs:
+  - key: kind
+    label: {en: "Motion 1, 2 or 3", vi: "Chuyển động 1, 2 hoặc 3"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "How far, to one side or the other", vi: "Đi bao xa, về bên này hoặc bên kia"}
+    min: -1
+    max: 1
+    step: 0.25
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: a
+    label: {en: "Distance on the left", vi: "Khoảng cách bên trái"}
+    unit: "pm"
+    digits: 0
+  - key: b
+    label: {en: "Distance on the right", vi: "Khoảng cách bên phải"}
+    unit: "pm"
+    digits: 0
+  - key: bend
+    label: {en: "Bend of the row, degrees", vi: "Độ gập của hàng, độ"}
+    digits: 0
+say:
+  rest:
+    en: "At the pass, at rest. Choose a motion and move the second slider."
+    vi: "Ở đèo, đứng yên. Hãy chọn một chuyển động rồi kéo thanh thứ hai."
+  swing:
+    en: "The outer atoms go out and in together. The energy rises on both sides, so the row swings back."
+    vi: "Hai nguyên tử ngoài cùng ra và vào với nhau. Năng lượng tăng ở cả hai phía, nên hàng dao động trở lại."
+  bend:
+    en: "The row bends by {bend} degrees. The energy rises, and the row swings back. There is a second bend, forward and back."
+    vi: "Hàng gập {bend} độ. Năng lượng tăng, và hàng dao động trở lại. Còn một kiểu gập thứ hai, ra trước và ra sau."
+  over:
+    en: "The middle atom goes from one partner to the other. The energy falls on both sides: this is the way over."
+    vi: "Nguyên tử ở giữa đi từ bạn này sang bạn kia. Năng lượng giảm ở cả hai phía: đây là đường qua đèo."
+checks:
+  - in: {kind: 1, go: 0, turn: 0}
+    out: {a: 93, b: 93, bend: 0, e: 0, say: rest}
+  - in: {kind: 1, go: 1, turn: 30}
+    out: {a: 97, b: 97, bend: 0, e: 2.239917828, say: swing}
+  - in: {kind: 2, go: -1, turn: 0}
+    out: {a: 93, b: 93, bend: 20, e: 2.5605616, say: bend}
+  - in: {kind: 3, go: 0.5, turn: 0}
+    out: {a: 99, b: 87, bend: 0, e: -0.86743031344, say: over}

@@ -2,7 +2,7 @@
 # the tangent at the volume of the slider. The still picture is figs/F1/f1-04-titration-slope.py.
 inputs:
   - key: volume
-    label: {en: "Volume of the base (mL)", vi: "Thể tích bazơ (mL)"}
+    label: {en: "Volume of the base (mL)", vi: "Thể tích base (mL)"}
     min: 1.0
     max: 34.0
     step: 0.1
@@ -19,19 +19,19 @@ readout:
 say:
   start:
     en: "There is hardly any ethanoate yet. The pH still rises a little faster."
-    vi: "Hầu như chưa có ion etanoat. pH vẫn còn tăng nhanh hơn một chút."
+    vi: "Hầu như chưa có ion ethanoate. pH vẫn còn tăng nhanh hơn một chút."
   buffer:
     en: "The curve is almost flat. Acid that is left catches the hydroxide."
-    vi: "Đường cong gần như nằm ngang. Phần axit còn lại bắt lấy hiđroxit."
+    vi: "Đường cong gần như nằm ngang. Phần acid còn lại bắt lấy hydroxide."
   near:
     en: "The acid runs out, and the slope grows from drop to drop."
-    vi: "Axit sắp hết, và độ dốc tăng lên sau từng giọt."
+    vi: "Acid sắp hết, và độ dốc tăng lên sau từng giọt."
   leap:
     en: "The leap. Here the curve is steepest, and the equivalence point is at 24.15 mL."
     vi: "Bước nhảy. Ở đây đường cong dốc nhất, và điểm tương đương ở 24,15 mL."
   after:
     en: "All the acid has reacted. More base changes the pH less and less."
-    vi: "Toàn bộ axit đã phản ứng. Thêm bazơ làm pH thay đổi ngày càng ít."
+    vi: "Toàn bộ acid đã phản ứng. Càng thêm base, pH càng ít thay đổi."
 # The pH solves the charge balance h - Kw/h + 0.1 v/(25 + v) - (0.0966 x 25/(25 + v)) Ka/(Ka + h) = 0. The slope is its
 # derivative; a difference quotient with steps of 0.00001 mL gives the same to eight digits.
 checks:

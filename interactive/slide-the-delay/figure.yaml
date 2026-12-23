@@ -1,0 +1,38 @@
+# P4, chapter 13. An invented mixture gets a flash at the time zero, and the reader moves the second flash. The hidden substance lives 2.0 µs, and all of it
+# becomes the product. The still picture is figs/P4/p4-13-slide-the-delay.py.
+inputs:
+  - key: delay
+    label: {en: "The second flash comes after, µs", vi: "Chớp sáng thứ hai đến sau, µs"}
+    min: -1
+    max: 10
+    step: 0.5
+    start: 0.5
+readout:
+  - key: hidden
+    label: {en: "Hidden band, percent of its largest height", vi: "Dải ẩn, phần trăm của chiều cao lớn nhất"}
+    digits: 0
+  - key: product
+    label: {en: "Band of the product, percent of its largest height", vi: "Dải của sản phẩm, phần trăm của chiều cao lớn nhất"}
+    digits: 0
+say:
+  before:
+    en: "The second light comes before the first. You see the mixture as it was, with one band."
+    vi: "Ánh sáng thứ hai đến trước chớp thứ nhất. Bạn thấy hỗn hợp như lúc đầu, với một dải."
+  early:
+    en: "The first band is lower, and a new one stands beside it. This is the hidden substance."
+    vi: "Dải thứ nhất thấp hơn, và một dải mới đứng cạnh nó. Đó là chất ẩn."
+  late:
+    en: "What the hidden band loses, the band of the product wins. Both change with the same 2.0 µs."
+    vi: "Dải ẩn mất bao nhiêu thì dải của sản phẩm được bấy nhiêu. Cả hai thay đổi với cùng 2,0 µs."
+  end:
+    en: "The hidden band is nearly gone. Somebody who looks only now does not know that it was there."
+    vi: "Dải ẩn gần như đã mất. Người chỉ nhìn vào lúc này sẽ không biết rằng nó đã từng ở đó."
+checks:
+  - in: {delay: -1}
+    out: {hidden: 0.0, product: 0.0, say: before}
+  - in: {delay: 0}
+    out: {hidden: 100.0, product: 0.0, say: early}
+  - in: {delay: 2}
+    out: {hidden: 36.787944117144235, product: 63.212055882855765, say: late}
+  - in: {delay: 8}
+    out: {hidden: 1.8315638888734178, product: 98.16843611112658, say: end}

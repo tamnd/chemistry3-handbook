@@ -1,0 +1,46 @@
+# I1, chapter 3. The reader sets the points of chlorine at pH 0 one by one. The heights are those of the data set I1/heats-i1:
+# NBS Technical Note 270 (public domain) and single values of the edition of 1982 (refs/wagman1982.yaml).
+# The still picture is figs/I1/i1-03-a-map-with-valleys.py, frost-chlorine-acid.
+inputs:
+  - key: point
+    label: {en: "Point: 0 Cl-, 1 HClO, 2 HClO2, 3 ClO3-, 4 ClO4-", vi: "Điểm: 0 Cl-, 1 HClO, 2 HClO2, 3 ClO3-, 4 ClO4-"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: height
+    label: {en: "Your height", vi: "Độ cao bạn đặt"}
+    unit: "V"
+    min: -2
+    max: 11
+    step: 0.05
+    start: 0
+readout:
+  - key: slope
+    label: {en: "Slope of your piece", vi: "Độ dốc đoạn của bạn"}
+    unit: "V"
+    digits: 3
+  - key: need
+    label: {en: "Potential on Latimer's line", vi: "Thế trên dãy Latimer"}
+    unit: "V"
+    digits: 3
+say:
+  low:
+    en: "Your piece is too flat. Multiply the potential by the electrons, and add this to the height before."
+    vi: "Đoạn của bạn quá thoải. Nhân thế với số electron, rồi cộng vào độ cao trước đó."
+  high:
+    en: "Your piece is too steep. Multiply the potential by the electrons, and add this to the height before."
+    vi: "Đoạn của bạn quá dốc. Nhân thế với số electron, rồi cộng vào độ cao trước đó."
+  hit:
+    en: "This is the place. The slope agrees with the line of Latimer. Go on with the next point."
+    vi: "Đúng chỗ rồi. Độ dốc khớp với dãy Latimer. Hãy sang điểm kế tiếp."
+# From a second program (Python, over the data set). By hand for HClO2: 1.630 + 2 x 1.673 = 4.976, and a height of 5.00 gives (5.00 - 1.630)/2 = 1.685.
+checks:
+  - in: {point: 1, height: 0}
+    out: {slope: 0, need: 1.6296, say: low}
+  - in: {point: 2, height: 5}
+    out: {slope: 1.6852, need: 1.67345, say: hit}
+  - in: {point: 0, height: -1.35}
+    out: {slope: 1.35, need: 1.3601, say: hit}
+  - in: {point: 4, height: 11}
+    out: {slope: 1.8547, need: 1.2259, say: high}

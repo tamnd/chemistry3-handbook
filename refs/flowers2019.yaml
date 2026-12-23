@@ -9,5 +9,8 @@ url: https://openstax.org/details/books/chemistry-2e
 open: true
 note: A complete first course that is free to read and to download, with many worked problems.
 uses:
+  P4/04: "A second voice on elementary steps and mechanisms, free to read."
   P4/06: "A second voice on mechanisms with a hidden substance. The chapter takes no number from it."
   P4/10: "A second voice on reaction mechanisms. The chapter takes no number from it."
+  P4/11: "A second voice on catalysis. The chapter takes no number from it."
+  P4/13: "A second voice on rates. The chapter takes no number from it."
