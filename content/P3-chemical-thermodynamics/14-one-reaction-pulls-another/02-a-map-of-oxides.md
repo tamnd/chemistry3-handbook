@@ -35,7 +35,7 @@ All values are in kJ for 1 mol of $\ce{O2}$. The two empty places are above the 
 
 @fig:cou-ellingham-turn is the map. High on the map are the metals that hold oxygen weakly. Far down are those that hold it hard. Copper is at the top and magnesium at the bottom.
 
-::: figure fig:cou-ellingham-turn {fig=p3-14-ellingham-turn width=1}
+::: figure fig:cou-ellingham-turn {fig=p3-14-ellingham-turn width=1 interactive=ellingham-turn}
 The map of oxides. Each line is a reaction that takes 1 mol of $\ce{O2}$, with every gas at 1 bar. Computed from the tables of [@robie1995].
 :::
 

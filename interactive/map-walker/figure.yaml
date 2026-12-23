@@ -1,0 +1,63 @@
+# O1, chapter 9. A walk over the map of shares (fig:eli-map): five bromides and three kinds of partner. Four boxes show which ways are open; the bar
+# shows the share of alkene where the papers of 1948 give one (data/O1/elimination-1948), and says so where no number could be checked.
+# The still picture is figs/O1/o1-09-share-map.py.
+inputs:
+  - key: b
+    label: {en: "Bromide: 1 bromomethane, 2 bromoethane, 3 1-bromo-2-methylpropane, 4 2-bromopropane, 5 2-bromo-2-methylpropane", vi: "Bromide: 1 bromomethane, 2 bromoethane, 3 1-bromo-2-methylpropane, 4 2-bromopropane, 5 2-bromo-2-methylpropane"}
+    unit: ""
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+  - key: p
+    label: {en: "Partner: 1 good nucleophile and weak base, 2 the solvent only, 3 strong base (ethoxide)", vi: "Đối tác: 1 nucleophile tốt và base yếu, 2 chỉ có dung môi, 3 base mạnh (ethoxide)"}
+    unit: ""
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: c
+    label: {en: "Carbon groups on the carbon atom with bromine", vi: "Số nhóm carbon gắn vào nguyên tử C mang brom"}
+    unit: ""
+    digits: 0
+  - key: h
+    label: {en: "Hydrogen atoms that can leave", vi: "Số nguyên tử H có thể rời đi"}
+    unit: ""
+    digits: 0
+  - key: open
+    label: {en: "Ways that are open", vi: "Số đường đang mở"}
+    unit: ""
+    digits: 0
+say:
+  none:
+    en: "No carbon atom stands beside the one with bromine. So no alkene can form, with any partner."
+    vi: "Không có nguyên tử carbon nào bên cạnh nguyên tử C mang brom. Vì vậy không thể tạo alkene, với bất kì đối tác nào."
+  measured:
+    en: "Of 100 molecules, {x} become an alkene. This was measured at {t} °C. Change one thing, foretell the bar, and then look."
+    vi: "Trong 100 phân tử, {x} phân tử thành alkene. Số này đo ở {t} °C. Hãy đổi một yếu tố, dự đoán thanh màu, rồi nhìn."
+  exchange:
+    en: "We found no number for this field that we could check. A weak base takes few protons, and the way to carbon is open. So expect mostly exchange, and say that it is a guess with a reason."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Base yếu lấy ít proton, còn đường tới carbon đang mở. Vậy hãy dự đoán chủ yếu là phản ứng thế, và nói rõ đó là dự đoán có lí do."
+  cation:
+    en: "We found no number for this field that we could check. The way from behind is closed, so the cation decides: some exchange and some alkene."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Đường từ phía sau đã đóng, nên cation quyết định: một phần thế và một phần alkene."
+  slow:
+    en: "We found no number for this field that we could check. The partner is weak and a cation is too costly here. So every way is slow."
+    vi: "Chúng tôi không tìm được số nào kiểm chứng được cho ô này. Đối tác yếu và cation ở đây quá tốn năng lượng. Vì vậy mọi đường đều chậm."
+# Shares from the tables of 1948; carbon groups, hydrogen atoms and ways counted by hand from the formulas.
+checks:
+  - in: {b: 4, p: 3}
+    out: {c: 2, h: 6, open: 2, x: 79, t: 55, say: measured}
+  - in: {b: 1, p: 3}
+    out: {c: 0, h: 0, open: 1, x: 0, say: none}
+  - in: {b: 5, p: 2}
+    out: {c: 3, h: 9, open: 2, x: 19, t: 25, say: measured}
+  - in: {b: 5, p: 3}
+    out: {c: 3, h: 9, open: 1, x: 91, t: 25, say: measured}
+  - in: {b: 3, p: 1}
+    out: {c: 1, h: 1, open: 1, say: exchange}
+  - in: {b: 2, p: 2}
+    out: {c: 1, h: 3, open: 0, say: slow}
+  - in: {b: 5, p: 1}
+    out: {c: 3, h: 9, open: 2, say: cation}
