@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="107.36pt" viewBox="0 0 378.1 107.36">
 <!-- figure p2-09-recipe-test from figs/P2/p2-09-recipe-test.py, function recipe_test; fig:buf-recipe-test -->
-<metadata id="m3-figure">{"name": "p2-09-recipe-test", "source": "figs/P2/p2-09-recipe-test.py", "function": "recipe_test", "labels": ["fig:buf-recipe-test"], "sha256": "f5d2ff9dcaa94833fdcdb8ad1339efec4d8dc32db81fa2fb8f9e08223cb8cb1b", "kind": "graph", "sidecar": "a79ade254e10a68bbdd66077450625aae41ce2e4b39556f037a0054d2ae07fe8", "alt": "An axis of the pH from 7.3 to 7.8 with two rows. At 25 degrees the simple equation says 7.742, the line with the crowd 7.396, and the measured value is 7.413. At 38 degrees they are 7.728, 7.374 and 7.382. A band of a tenth of a step shows how far healthy blood moves."}</metadata>
+<metadata id="m3-figure">{"name": "p2-09-recipe-test", "source": "figs/P2/p2-09-recipe-test.py", "function": "recipe_test", "labels": ["fig:buf-recipe-test"], "sha256": "f5d2ff9dcaa94833fdcdb8ad1339efec4d8dc32db81fa2fb8f9e08223cb8cb1b", "kind": "graph", "sidecar": "70c664054ed7bc6dd9e1f46220a38b410425e0d6145162ddccac6dc559e4d9db", "alt": "An axis of the pH from 7.3 to 7.8 with two rows. At 25 degrees the simple equation says 7.742, the line with the crowd 7.396, and the measured value is 7.413. At 38 degrees they are 7.728, 7.374 and 7.382. A band of a tenth of a step shows how far healthy blood moves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

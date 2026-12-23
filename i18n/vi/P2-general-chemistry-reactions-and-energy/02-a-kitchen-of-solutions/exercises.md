@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P2-general-chemistry-reactions-and-energy/02-a-kitchen-of-solutions/exercises.md
-source_hash: 0bd045c9
+source_hash: 25f2d7e9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Chiếc hộp bên trái của @fig:sol-exr-three-drawings có một lít dung d
 :::
 
 ::: figure fig:sol-exr-three-drawings {fig=p2-02-problem-three-drawings width=1}
-Cho @exr:sol-three-drawings. Mỗi hình tròn là một phân tử đường, và nước không được vẽ.
+Dùng cho @exr:sol-three-drawings. Mỗi hình tròn là một phân tử đường, và nước không được vẽ.
 :::
 
 ::: exercise exr:sol-six-mixtures {level=1 kind=data}
@@ -35,7 +35,7 @@ Trong mỗi cốc của @fig:sol-exr-six-mixtures, hai dung dịch trong suốt 
 :::
 
 ::: figure fig:sol-exr-six-mixtures {fig=p2-02-problem-six-mixtures width=1}
-Cho @exr:sol-six-mixtures. Sáu cái cốc đúng lúc đang trộn, trước khi có điều gì xảy ra.
+Dùng cho @exr:sol-six-mixtures. Sáu cái cốc đúng lúc đang trộn, trước khi có điều gì xảy ra.
 :::
 
 ::: exercise exr:sol-drip {level=1 kind=context}
@@ -53,7 +53,7 @@ Hai dung dịch đã được rót vào nhau. @fig:sol-exr-box-to-equation cho t
 :::
 
 ::: figure fig:sol-exr-box-to-equation {fig=p2-02-problem-box-to-equation width=1}
-Cho @exr:sol-box-to-equation. Khối chất rắn nằm dưới đáy cốc. Nước không được vẽ.
+Dùng cho @exr:sol-box-to-equation. Khối chất rắn nằm dưới đáy cốc. Nước không được vẽ.
 :::
 
 ::: exercise exr:sol-two-sodas {level=2 kind=computation}
@@ -65,7 +65,7 @@ Một người bạn có dung dịch gốc 0,50 mol/L và cần một lít loạ
 :::
 
 ::: figure fig:sol-exr-added-litre {fig=p2-02-problem-added-litre width=1}
-Cho @exr:sol-added-litre. Nhãn là do người bạn viết.
+Dùng cho @exr:sol-added-litre. Nhãn là do người bạn viết.
 :::
 
 ::: exercise exr:sol-five-titres {level=2 kind=data}
@@ -81,7 +81,7 @@ Trong một phòng thí nghiệm nhà trường, 20,0 mL barium hydroxide 0,050 
 :::
 
 ::: figure fig:sol-exr-lamp {fig=p2-02-problem-lamp width=1}
-Cho @exr:sol-lamp. Điện tích của mọi ion dương tự do, tính như thể cả hai chất rắn đều lấy hết những gì chúng lấy được.
+Dùng cho @exr:sol-lamp. Điện tích của mọi ion dương tự do, tính như thể cả hai chất rắn đều lấy hết những gì chúng lấy được.
 :::
 
 ::: exercise exr:sol-soften {level=2 kind=context}
@@ -103,19 +103,19 @@ Bạn rót $V_1$ một dung dịch có nồng độ $c_1$ vào $V_2$ một dung 
 :::
 
 ::: exercise exr:sol-meter-range {level=3 kind=data}
-Có người dùng điện thoại đo mười cốc đã biết, đến 40 phần trăm dung dịch gốc, rồi vẽ một đường thẳng qua năm cốc đầu. Đường ấy là $A = 0{,}004 + 0{,}0490\,x$ với $x$ tính bằng phần trăm, và năm điểm đầu tản mát quanh nó 0,008. @fig:sol-exr-meter-range cho thấy cả mười điểm nằm cách nó bao xa. (Các số đọc là số mô phỏng.) Bạn tin máy đo này đến tỉ lệ nào? Lúc ấy độ hấp thụ là bao nhiêu? Cốc cuối cùng cho $A = 1{,}71$. Từ đó hãy tính ánh sáng lạc, theo tỉ lệ với ánh sáng của một cốc nước thường.
+Có người dùng điện thoại đo mười cốc đã biết, đến 40 phần trăm dung dịch gốc, rồi vẽ một đường thẳng qua năm cốc đầu. Đường ấy là $A = 0{,}004 + 0{,}0490\,x$ với $x$ tính bằng phần trăm, và năm điểm đầu phân tán quanh nó 0,008. @fig:sol-exr-meter-range cho thấy cả mười điểm nằm cách nó bao xa. (Các số đo là số mô phỏng.) Bạn tin máy đo này đến tỉ lệ nào? Lúc ấy độ hấp thụ là bao nhiêu? Cốc cuối cùng cho $A = 1{,}71$. Từ đó hãy tính ánh sáng lạc, theo tỉ lệ với ánh sáng của một cốc nước thường.
 :::
 
 ::: figure fig:sol-exr-meter-range {fig=p2-02-problem-meter-range width=1}
-Cho @exr:sol-meter-range. Khoảng lệch của từng số đọc so với đường thẳng qua năm điểm đầu.
+Dùng cho @exr:sol-meter-range. Khoảng lệch của từng số đo so với đường thẳng qua năm điểm đầu.
 :::
 
 ::: exercise exr:sol-missing-ion {level=3 kind=data}
-Năm 1963, có người ước lượng nước sông trung bình của thế giới [@hem1985, Table 3]. Chúng tôi đã lấy một ion ra khỏi danh sách, và @fig:sol-exr-missing-ion cho thấy phần còn lại. Tính bằng mmol điện tích trong một lít: calcium 0,749, magnesium 0,337, sodium 0,274, potassium 0,059; hydrogencarbonate 0,951, chloride 0,220, nitrate 0,017. Ion bị thiếu mang điện tích dấu gì, và có bao nhiêu? Đó là ion nào, và một lít có bao nhiêu miligam? Hãy dùng bản đồ để lập một phép thử cho nó, và tính xem 100 mL cho bạn bao nhiêu chất rắn. Có điều gì khác giải thích được khoảng hụt không?
+Năm 1963, có người ước lượng nước sông trung bình của thế giới [@hem1985, Table 3]. Chúng tôi đã lấy một ion ra khỏi danh sách, và @fig:sol-exr-missing-ion cho thấy phần còn lại. Tính bằng mmol điện tích trong một lít: calcium 0,749; magnesium 0,337; sodium 0,274; potassium 0,059; rồi hydrogencarbonate 0,951; chloride 0,220; nitrate 0,017. Ion bị thiếu mang điện tích dấu gì, và có bao nhiêu? Đó là ion nào, và một lít có bao nhiêu miligam? Hãy dùng bản đồ để lập một phép thử cho nó, và tính xem 100 mL cho bạn bao nhiêu chất rắn. Có điều gì khác giải thích được khoảng hụt không?
 :::
 
 ::: figure fig:sol-exr-missing-ion {fig=p2-02-problem-missing-ion width=1}
-Cho @exr:sol-missing-ion. Điện tích trong một lít nước của con sông trung bình của thế giới, theo ước lượng năm 1963, với một ion bị lấy ra [@hem1985]. Hai mẩu nhỏ ở cuối là potassium và nitrate.
+Dùng cho @exr:sol-missing-ion. Điện tích trong một lít nước của con sông trung bình của thế giới, theo ước lượng năm 1963, với một ion bị lấy ra [@hem1985]. Hai mẩu nhỏ ở cuối là potassium và nitrate.
 :::
 
 ::: exercise exr:sol-five-bottles {level=3 kind=context}
@@ -123,5 +123,5 @@ Trong một phòng thí nghiệm nhà trường, năm cái chai bị rơi mất 
 :::
 
 ::: figure fig:sol-exr-five-bottles {fig=p2-02-problem-five-bottles width=1}
-Cho @exr:sol-five-bottles. Các giọt của năm chất lỏng, trộn từng đôi một. Hình vẽ theo các quy tắc của @mod:sol-solubility-rules, và chưa ai làm chiếc đĩa này.
+Dùng cho @exr:sol-five-bottles. Các giọt của năm chất lỏng, trộn từng đôi một. Hình vẽ theo các quy tắc của @mod:sol-solubility-rules, và chưa ai làm chiếc đĩa này.
 :::

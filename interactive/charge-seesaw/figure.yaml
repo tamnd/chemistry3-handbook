@@ -20,7 +20,7 @@ readout:
 say:
   even:
     en: "As many electrons as protons. The charge is 0, so this is a neutral atom."
-    vi: "Số electron bằng số proton. Điện tích bằng 0, vậy đây là một nguyên tử trung hòa."
+    vi: "Số electron bằng số proton. Điện tích bằng 0, vậy đây là một nguyên tử trung hoà."
   plus:
     en: "Electrons are missing. The charge is +{charge}, so this is an ion."
     vi: "Thiếu electron. Điện tích là +{charge}, vậy đây là một ion."
@@ -29,7 +29,7 @@ say:
     vi: "Số electron nhiều hơn số proton. Điện tích là {charge}, vậy đây là một ion."
   far:
     en: "You can write this down, with the charge {charge}. In chemistry a single atom with so much charge is rare."
-    vi: "Bạn có thể viết ra như vậy, với điện tích {charge}. Trong hóa học hiếm khi gặp một nguyên tử có điện tích lớn như thế."
+    vi: "Bạn có thể viết ra như vậy, với điện tích {charge}. Trong hoá học hiếm khi gặp một nguyên tử có điện tích lớn như thế."
 # By hand: charge = p - e.
 checks:
   - in: {p: 11, e: 11}

@@ -1,0 +1,9 @@
+key: nistviscosity2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Thermophysical Properties of Fluid Systems, viscosities of gases"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/chemistry/fluid/
+accessed: 2026-12-23
+open: true
+note: "At 298.15 K and 101.325 kPa, in micropascal seconds: nitrogen 17.805, oxygen 20.550, hydrogen 8.9003, carbon dioxide 14.915."

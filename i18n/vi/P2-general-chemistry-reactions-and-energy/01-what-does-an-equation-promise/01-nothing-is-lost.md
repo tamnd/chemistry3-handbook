@@ -27,10 +27,10 @@ Vì vậy không ai làm việc này ở nhà, dù với chai, với lọ hay v�
 Vậy ai đã làm thí nghiệm này? Nhiều người, trong nhiều năm, và rất cẩn thận. Ở Berlin, Hans Landolt cân những bình thuỷ tinh hàn kín trước và sau phản ứng, suốt 17 năm. Sau đó J. J. Manley ở Oxford làm lại một trong các thí nghiệm ấy, còn cẩn thận hơn nữa [@manley1913].
 
 ::: experiment xp:eqp-sealed-vessel (Một bình kín, cân 135 lần)
-Manley cho barium chloride (bari clorua) và sodium sulfate (natri sunfat) phản ứng trong nước, bên trong một bình thuỷ tinh kín. Bình cùng các chất lỏng nặng khoảng 109 g. Ông cân 72 lần trước phản ứng và 63 lần sau phản ứng. Giá trị trung bình thay đổi \qty{0.0007}{mg}, còn các lần đọc tản mát trong khoảng \qty{0.006}{mg} [@manley1913, p. 260].
+Manley cho barium chloride (bari clorua) và sodium sulfate (natri sunfat) phản ứng trong nước, bên trong một bình thuỷ tinh kín. Bình cùng các chất lỏng nặng khoảng 109 g. Ông cân 72 lần trước phản ứng và 63 lần sau phản ứng. Giá trị trung bình thay đổi \qty{0.0007}{mg}, còn các số đo phân tán trong khoảng \qty{0.006}{mg} [@manley1913, p. 260].
 :::
 
-Như thế là nhỏ đến mức nào? @fig:eqp-one-in-a-hundred-million đặt các con số lên cùng một trục. Chỉ một hạt muối ăn đã nặng gấp mười lần độ tản mát của các lần đọc. Độ thay đổi ông tìm được còn nhỏ hơn nữa, nên ông không phân biệt được nó với số không. Nếu trong phản ứng này có khối lượng sinh ra hay mất đi, thì phần ấy nhỏ hơn khoảng một phần mười triệu.
+Như thế là nhỏ đến mức nào? @fig:eqp-one-in-a-hundred-million đặt các con số lên cùng một trục. Chỉ một hạt muối ăn đã nặng gấp mười lần độ phân tán của các số đo. Độ thay đổi ông tìm được còn nhỏ hơn nữa, nên ông không phân biệt được nó với số không. Nếu trong phản ứng này có khối lượng sinh ra hay mất đi, thì phần ấy nhỏ hơn khoảng một phần mười triệu.
 
 ::: figure fig:eqp-one-in-a-hundred-million {fig=p2-01-one-in-a-hundred-million width=1}
 Các khối lượng trong thí nghiệm của [@manley1913, p. 260]. Mỗi nấc trên trục gấp mười lần nấc trước. Hạt muối là một khối lập phương cạnh 0,3 mm.
