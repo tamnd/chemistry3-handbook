@@ -12,7 +12,7 @@ assert abs(EXACT - 3.03e-8) < 1e-10 and abs(math.log10(EXACT) + 7.5189) < 1e-4
 
 
 @figure("f5-09-below-zero", size=(FULL * 0.9, 2.75), kind="graph",
-        alt="A curve against the amount of H plus from minus 1 to 2.2 in units of ten to the minus 7 mol/L. The left part below zero is hatched and called forbidden. The curve crosses zero at 0.30. At the guess 1.0 the balance is 3 too high, and the tangent there crosses zero at minus 0.5, in the forbidden part.")
+        alt="A curve against the amount of H plus from minus 1 to 2.2 in units of ten to the minus 7 mol/L. The left part below zero is tinted and called forbidden. The curve crosses zero at 0.30. At the guess 1.0 the balance is 3 too high, and the tangent there crosses zero at minus 0.5, in the forbidden part.")
 def below_zero(c):
     page(c, FULL * 0.9, 2.75)
     p = Plot(c, (1.3, 1.25, 11.8, 6.1), (-1.0, 2.2), (-5.5, 6.5))

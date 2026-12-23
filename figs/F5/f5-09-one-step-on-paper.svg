@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure f5-09-one-step-on-paper from figs/F5/f5-09-steps.py, function on_paper; fig:eqc-paper-step -->
-<metadata id="m3-figure">{"name": "f5-09-one-step-on-paper", "source": "figs/F5/f5-09-steps.py", "function": "on_paper", "labels": ["fig:eqc-paper-step"], "sha256": "c040891c42d4295222466c5b5b046d265528953d53d8da7a9d237e435a2d8fff", "kind": "drawing", "alt": "A table with two rows for the acetic acid. First guess minus 3: H plus 0.00100, HAc 0.0571, the sum misses by minus 0.0419, slope 0.265, step plus 0.158. Second guess minus 2.842: 0.00144, 0.1183, plus 0.0197, 0.548, minus 0.036. The new guess is minus 2.878."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-one-step-on-paper", "source": "figs/F5/f5-09-steps.py", "function": "on_paper", "labels": ["fig:eqc-paper-step"], "sha256": "80a194b3f5c0b79524e8e20ec8a17861e1d1f5ed5d6863fd269d4a02630ba199", "kind": "drawing", "alt": "A table with two rows for the acetic acid. First guess minus 3: H plus 0.00100, HAc 0.0571, the sum misses by minus 0.0419, slope 0.265, step plus 0.158. Second guess minus 2.842: 0.00144, 0.1183, plus 0.0197, 0.548, minus 0.036. The new guess is minus 2.878."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
