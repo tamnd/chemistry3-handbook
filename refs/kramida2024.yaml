@@ -14,3 +14,4 @@ uses:
   I1/02: Up to three ionization energies of 15 elements, from lithium to thallium.
   I1/04: The first ionization energies of hydrogen and of the elements from lithium to fluorine.
   I1/12: "The first ionization energies of helium, neon, argon, krypton, xenon and radon, which are in data/I1/noble-prices, and the lowest 5d level of the xenon atom, 9.89 eV. Read on 2026-12-23."
+  Q1/06: "The first ionization energies from hydrogen to argon, all of helium, lithium, beryllium and magnesium, and the levels 1s2s of helium, in data/Q1/ionization-energies. Read on 2026-12-23."
