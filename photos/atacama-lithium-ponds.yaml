@@ -1,0 +1,8 @@
+what: Ponds of brine in the Salar de Atacama in Chile, seen from space.
+source: https://commons.wikimedia.org/wiki/File:Salar_de_Atacama_Lithium_salt_ponds_2018.jpg
+author: NASA Earth Observatory, Lauren Dauphin
+licence: public domain
+changed: cut, without the title and the bar of the original; the scale comes from that bar
+date_read: 2026-12-23
+date: "2018-11-04"
+scale: {from: [31, 520], to: [85, 520], length: 3 km}

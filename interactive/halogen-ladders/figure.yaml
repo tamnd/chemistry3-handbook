@@ -1,0 +1,66 @@
+# I1, chapter 11. Two ladders side by side, from sodium and a halogen to one mole of the salt, at 25 °C. The numbers are those of the table in the
+# section, from the tables of 1982 (refs/wagman1982.yaml). The last step is the heat of the salt less the three steps before it. The still picture is
+# figs/I1/i1-11-why-fluorine-wins.py, who-pays-for-fluorine.
+inputs:
+  - key: left
+    label: {en: "Left: 0 fluorine, 1 chlorine, 2 bromine, 3 iodine", vi: "Trái: 0 fluorine, 1 chlorine, 2 bromine, 3 iodine"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: right
+    label: {en: "Right: 0 fluorine, 1 chlorine, 2 bromine, 3 iodine", vi: "Phải: 0 fluorine, 1 chlorine, 2 bromine, 3 iodine"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: step
+    label: {en: "Steps: 1 metal, 2 atoms, 3 electron, 4 crystal", vi: "Bước: 1 kim loại, 2 nguyên tử, 3 electron, 4 tinh thể"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: gain
+    label: {en: "This step pays more on the left by", vi: "Bước này có lợi hơn ở bên trái"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: lead
+    label: {en: "The left lies lower by", vi: "Bên trái nằm thấp hơn"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  same:
+    en: "The same halogen stands on both sides. Choose another one for one side."
+    vi: "Hai bên là cùng một halogen. Hãy chọn chất khác cho một bên."
+  start:
+    en: "The elements stand at zero. Which halogen will end lower? Take the first step."
+    vi: "Các đơn chất nằm ở mức không. Halogen nào sẽ xuống thấp hơn? Hãy đi bước đầu tiên."
+  metal:
+    en: "Sodium becomes ions. This costs the same on both sides, so it cannot decide."
+    vi: "Natri biến thành ion. Bước này tốn như nhau ở hai bên, nên nó không quyết định được."
+  atoms:
+    en: "The halogen becomes single atoms. For fluorine this costs the least, because its bond is weak."
+    vi: "Halogen tách thành từng nguyên tử. Fluorine tốn ít nhất, vì liên kết của nó yếu."
+  electron:
+    en: "Each atom takes an electron. Chlorine pays the most here, not fluorine."
+    vi: "Mỗi nguyên tử nhận một electron. Ở bước này chlorine trả nhiều nhất, không phải fluorine."
+  crystal:
+    en: "The ions come together. The smallest negative ion comes closest to the metal ion, and this step pays the most."
+    vi: "Các ion lại gần nhau. Ion âm nhỏ nhất tới gần ion kim loại nhất, và bước này trả nhiều nhất."
+# By hand for F and Cl: 121.679 - 78.99 = 42.689; -354.8 + 334.4 = -20.4; -787.4 + 927.6 = 140.2; together 162.489.
+checks:
+  - in: {left: 0, right: 1, step: 0}
+    out: {a: 0, b: 0, gain: 0, lead: 0, say: start}
+  - in: {left: 0, right: 1, step: 1}
+    out: {a: 609.4, b: 609.4, gain: 0.0, lead: 0.0, say: metal}
+  - in: {left: 0, right: 1, step: 2}
+    out: {a: 688.39, b: 731.079, gain: 42.689, lead: 42.689, say: atoms}
+  - in: {left: 0, right: 1, step: 3}
+    out: {a: 353.99, b: 376.279, gain: -20.4, lead: 22.289, say: electron}
+  - in: {left: 0, right: 1, step: 4}
+    out: {a: -573.61, b: -411.121, gain: 140.2, lead: 162.489, say: crystal}
+  - in: {left: 1, right: 3, step: 4}
+    out: {a: -411.121, b: -287.662, gain: 87.3, lead: 123.459, say: crystal}
+  - in: {left: 2, right: 2, step: 4}
+    out: {a: -361.116, b: -361.116, gain: 0.0, lead: 0.0, say: same}

@@ -1,0 +1,6 @@
+"table": "bảng"
+"one compressibility": "một hệ số nén duy nhất"
+"falling with the pressure": "giảm theo áp suất"
+"prediction minus table (bar)": "dự đoán trừ bảng (bar)"
+"temperature (°C)": "nhiệt độ (°C)"
+"The prediction minus the table, in bar, against the temperature from 25 to 65 degrees. With one compressibility the points fall further and further below zero, to minus 24 bar at 65 degrees. With a compressibility that falls with the pressure they stay within 7 bar of zero and end at minus 5 bar.": "Dự đoán trừ con số trong bảng, tính bằng bar, theo nhiệt độ từ 25 đến 65 độ. Với một hệ số nén duy nhất, các điểm càng lúc càng xuống dưới số không, đến âm 24 bar ở 65 độ. Với hệ số nén giảm theo áp suất, chúng cách số không không quá 7 bar và kết thúc ở âm 5 bar."
