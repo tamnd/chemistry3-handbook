@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure s14-04-lab-both-builds from figs/S14/s14-04-lab-both-builds.py, function builds; fig:shr-lab-both-builds -->
-<metadata id="m3-figure">{"name": "s14-04-lab-both-builds", "source": "figs/S14/s14-04-lab-both-builds.py", "function": "builds", "labels": ["fig:shr-lab-both-builds"], "sha256": "4002ac26aca629fadbf6ae9c455d7b4bba3f8c363dfef76080f3e509773eb9c7", "kind": "drawing", "alt": "Two models of clay balls and toothpicks. Left: C, C and O in a row; the oxygen ball holds one C and one H. Right: C, O and C in a row; the oxygen ball holds two C. A ring marks the oxygen ball in both."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-lab-both-builds", "source": "figs/S14/s14-04-lab-both-builds.py", "function": "builds", "labels": ["fig:shr-lab-both-builds"], "sha256": "e2d2ebef73a9d2548d49979373259679127a6b86acb0c16836963cbacc28f5f9", "kind": "drawing", "alt": "Two models of clay balls and toothpicks. Left: C, C and O in a row; the oxygen ball holds one C and one H. Right: C, O and C in a row; the oxygen ball holds two C. A ring marks the oxygen ball in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

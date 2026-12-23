@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.94pt" height="174.08pt" viewBox="0 0 300.94 174.08">
 <!-- figure s14-04-shorter-and-dearer from figs/S14/s14-04-shorter-and-dearer.py, function dearer; fig:shr-shorter-and-dearer -->
-<metadata id="m3-figure">{"name": "s14-04-shorter-and-dearer", "source": "figs/S14/s14-04-shorter-and-dearer.py", "function": "dearer", "labels": ["fig:shr-shorter-and-dearer"], "sha256": "bf038624eff0ced49e968b93c5fc571021357816ef6d6fea6916ee07310e3ee3", "kind": "graph", "alt": "A graph with the length from 110 to 160 pm along the bottom and the price from 0 to 10 eV upward. Three points on a bent line: the single bond at 154 pm and 3.4 eV, the double bond at 134 pm and 6.1 eV, the triple bond at 120 pm and 8.4 eV."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-shorter-and-dearer", "source": "figs/S14/s14-04-shorter-and-dearer.py", "function": "dearer", "labels": ["fig:shr-shorter-and-dearer"], "sha256": "8747d1596997ede0459badc92a1f91f4649176ab15faa4dd68eaa147b3bcbe4c", "kind": "graph", "alt": "A graph with the length from 110 to 160 pm along the bottom and the price from 0 to 10 eV upward. Three points on a bent line: the single bond at 154 pm and 3.4 eV, the double bond at 134 pm and 6.1 eV, the triple bond at 120 pm and 8.4 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

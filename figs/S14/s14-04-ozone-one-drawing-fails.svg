@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s14-04-ozone-one-drawing-fails from figs/S14/s14-04-ozone-one-drawing-fails.py, function ozone; fig:shr-ozone-one-drawing-fails -->
-<metadata id="m3-figure">{"name": "s14-04-ozone-one-drawing-fails", "source": "figs/S14/s14-04-ozone-one-drawing-fails.py", "function": "ozone", "labels": ["fig:shr-ozone-one-drawing-fails"], "sha256": "f7d1d81252f8f6e07660ec3e94b2c1fe937f872f29c71bd85ec4a344eea162d3", "kind": "drawing", "alt": "Left, the drawing of ozone with one line on the left side and two lines on the right side, and the words long and short. Right, the measured molecule: both distances are 127.8 pm."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-ozone-one-drawing-fails", "source": "figs/S14/s14-04-ozone-one-drawing-fails.py", "function": "ozone", "labels": ["fig:shr-ozone-one-drawing-fails"], "sha256": "1f5a59a28ffa1da3812712e5b39f7d560fcb81ec70eb5b92bcdeb73c25ccebc2", "kind": "drawing", "alt": "Left, the drawing of ozone with one line on the left side and two lines on the right side, and the words long and short. Right, the measured molecule: both distances are 127.8 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.63pt" height="104.47pt" viewBox="0 0 286.63 104.47">
 <!-- figure s14-04-carbon-monoxide from figs/S14/s14-04-carbon-monoxide.py, function monoxide; fig:shr-carbon-monoxide -->
-<metadata id="m3-figure">{"name": "s14-04-carbon-monoxide", "source": "figs/S14/s14-04-carbon-monoxide.py", "function": "monoxide", "labels": ["fig:shr-carbon-monoxide"], "sha256": "44b24e7f7f0985d2ffad5c970e116b9849fa72a0f5d4658869c3b6e6363ff3f8", "kind": "drawing", "alt": "Left, N and N with three pairs of dots between them: in each pair one full dot of the left atom and one open dot of the right atom. Right, C and O with three pairs: two pairs with one dot of each atom, and one pair with two open dots of oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-carbon-monoxide", "source": "figs/S14/s14-04-carbon-monoxide.py", "function": "monoxide", "labels": ["fig:shr-carbon-monoxide"], "sha256": "27da44fa81ee8e43cec7850112721a1b7c4a80d7f544b0c0ebe551e3d5b337b3", "kind": "drawing", "alt": "Left, N and N with three pairs of dots between them: in each pair one full dot of the left atom and one open dot of the right atom. Right, C and O with three pairs: two pairs with one dot of each atom, and one pair with two open dots of oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

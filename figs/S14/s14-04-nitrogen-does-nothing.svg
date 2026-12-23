@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure s14-04-nitrogen-does-nothing from figs/S14/s14-04-nitrogen-does-nothing.py, function air; fig:shr-nitrogen-does-nothing -->
-<metadata id="m3-figure">{"name": "s14-04-nitrogen-does-nothing", "source": "figs/S14/s14-04-nitrogen-does-nothing.py", "function": "air", "labels": ["fig:shr-nitrogen-does-nothing"], "sha256": "a74aa06e7b9a06e59a91c13db7a96bd0f9dbf0234b2f048efa396b98829cc07d", "kind": "particles", "alt": "Left, a box with 78 blue molecules of nitrogen, 21 red molecules of oxygen and one ball of argon. Right, two bars: the bond in N2 costs 9.80 eV, and the bond in O2 costs 5.17 eV."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-nitrogen-does-nothing", "source": "figs/S14/s14-04-nitrogen-does-nothing.py", "function": "air", "labels": ["fig:shr-nitrogen-does-nothing"], "sha256": "943fe61d527ab45e8359b9b6cedf38ecc6acd38af3f836c2a87150c709852726", "kind": "particles", "alt": "Left, a box with 78 blue molecules of nitrogen, 21 red molecules of oxygen and one ball of argon. Right, two bars: the bond in N2 costs 9.80 eV, and the bond in O2 costs 5.17 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

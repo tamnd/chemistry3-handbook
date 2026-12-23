@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure s14-04-density-of-three from figs/S14/s14-04-density-of-three.py, function density; fig:shr-density-of-three -->
-<metadata id="m3-figure">{"name": "s14-04-density-of-three", "source": "figs/S14/s14-04-density-of-three.py", "function": "density", "labels": ["fig:shr-density-of-three"], "sha256": "259590ea9136ff7c6d1d1999493ffeb964b19df79faf3c83ff6c47e22a1d80bc", "kind": "orbital", "alt": "Above, nitrogen with three lines, oxygen with two lines and carbon dioxide with two double lines. Below each its cloud, as lines of equal density at one scale. The inner lines go round each nucleus, and the outer lines go round the whole molecule."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-density-of-three", "source": "figs/S14/s14-04-density-of-three.py", "function": "density", "labels": ["fig:shr-density-of-three"], "sha256": "3a30b08d2a960367a0742d5990af99fa4535035850e3b6f96c57a07e8bc548fc", "kind": "orbital", "alt": "Above, nitrogen with three lines, oxygen with two lines and carbon dioxide with two double lines. Below each its cloud, as lines of equal density at one scale. The inner lines go round each nucleus, and the outer lines go round the whole molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

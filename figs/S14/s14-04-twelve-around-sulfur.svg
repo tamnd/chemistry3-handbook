@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.51pt" height="122.47pt" viewBox="0 0 179.51 122.47">
 <!-- figure s14-04-twelve-around-sulfur from figs/S14/s14-04-twelve-around-sulfur.py, function twelve; fig:shr-twelve-around-sulfur -->
-<metadata id="m3-figure">{"name": "s14-04-twelve-around-sulfur", "source": "figs/S14/s14-04-twelve-around-sulfur.py", "function": "twelve", "labels": ["fig:shr-twelve-around-sulfur"], "sha256": "319768ecf4aae231a182ed023821b71ff2784d307a4e0fbd328d8ccb7b763380", "kind": "drawing", "alt": "S in the middle with six lines to six F in a ring. Each F has three lone pairs, and sulfur has none."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-twelve-around-sulfur", "source": "figs/S14/s14-04-twelve-around-sulfur.py", "function": "twelve", "labels": ["fig:shr-twelve-around-sulfur"], "sha256": "0e0df58d628c7337f544195a2201e381eef5a65cdf8650c17ddbcb633a10eab0", "kind": "drawing", "alt": "S in the middle with six lines to six F in a ring. Each F has three lone pairs, and sulfur has none."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

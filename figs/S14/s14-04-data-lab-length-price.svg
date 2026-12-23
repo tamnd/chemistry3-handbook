@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.88pt" height="231.68pt" viewBox="0 0 300.88 231.68">
 <!-- figure s14-04-data-lab-length-price from figs/S14/s14-04-data-lab-length-price.py, function axes; fig:shr-data-lab-length-price -->
-<metadata id="m3-figure">{"name": "s14-04-data-lab-length-price", "source": "figs/S14/s14-04-data-lab-length-price.py", "function": "axes", "labels": ["fig:shr-data-lab-length-price"], "sha256": "822c3bef0356d23eddcd9c891da03fc652a1bd54407d3dc4f2eccc14d0ffc879", "kind": "graph", "alt": "Empty axes on a grid: the length from 100 to 160 pm along the bottom, and the average price from 0 to 12 eV upward. One cross stands there, at 153.6 pm and 3.43 eV, with the name C-C."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-data-lab-length-price", "source": "figs/S14/s14-04-data-lab-length-price.py", "function": "axes", "labels": ["fig:shr-data-lab-length-price"], "sha256": "163f2f32414f25e14a749c460d580302251a06fad3d8abafbfde4ddf39c9eca6", "kind": "graph", "alt": "Empty axes on a grid: the length from 100 to 160 pm along the bottom, and the average price from 0 to 12 eV upward. One cross stands there, at 153.6 pm and 3.43 eV, with the name C-C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

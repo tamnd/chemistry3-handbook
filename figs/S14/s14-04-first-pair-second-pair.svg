@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure s14-04-first-pair-second-pair from figs/S14/s14-04-first-pair-second-pair.py, function pairs; fig:shr-first-pair-second-pair -->
-<metadata id="m3-figure">{"name": "s14-04-first-pair-second-pair", "source": "figs/S14/s14-04-first-pair-second-pair.py", "function": "pairs", "labels": ["fig:shr-first-pair-second-pair"], "sha256": "fa45038e0c1e1d761e1d2f9a978742af2c47c9db20ef597c43f8b622c588f0cf", "kind": "orbital", "alt": "Two pictures of the same two carbon atoms. Left, the first pair: one cloud that covers the line between the nuclei. Right, the second pair: one half of the cloud above the line and one half below it, and nothing on the line."}</metadata>
+<metadata id="m3-figure">{"name": "s14-04-first-pair-second-pair", "source": "figs/S14/s14-04-first-pair-second-pair.py", "function": "pairs", "labels": ["fig:shr-first-pair-second-pair"], "sha256": "ddee1247a8e9ba850ea70f2f8171bfc0de9a1980446da238bbf3077e57d0e423", "kind": "orbital", "alt": "Two pictures of the same two carbon atoms. Left, the first pair: one cloud that covers the line between the nuclei. Right, the second pair: one half of the cloud above the line and one half below it, and nothing on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
