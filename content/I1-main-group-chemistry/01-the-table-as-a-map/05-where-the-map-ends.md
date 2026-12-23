@@ -38,7 +38,7 @@ One multiple bond against the same number of single bonds, in kJ/mol. In row 2 t
 
 Oxygen and sulfur tell the same story, 498 against 288 and 429 against 532. You will see it again with carbon and silicon in @sec:sil-two-bills, where it makes the difference between a gas and a rock.
 
-::: law law:trd-first-member (The first member is odd) {lean="none: a rule from experience, with exceptions"}
+::: law law:trd-first-member (The first member is odd) {evidence=lab:trd-map-with-walls lean="none: a rule from experience, with exceptions"}
 The first member of a p group is much smaller than the others. It makes strong double and triple bonds, its single bonds to its own kind are weak from nitrogen on, and it seldom has more than four neighbours.
 
 *Limits.* Boron has no strong multiple bond to itself in its elements. In crystals and in metal compounds a carbon or oxygen atom can have more than four neighbours. In group 18 the first member is helium, which has no p electrons at all.

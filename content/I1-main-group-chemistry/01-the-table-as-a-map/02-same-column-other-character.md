@@ -38,7 +38,7 @@ The elements on the stair are called *half-metals*, or *metalloids*. Six are on 
 
 ## From base to acid, downhill {#sec:trd-oxides}
 
-The oxides follow the same slope. You know the row: sodium oxide is a base, aluminium oxide does both, and the oxide of sulfur gives an acid. Now go down a column instead. @fig:trd-oxide-colours has the colours, and in its moving form you pick an oxide and watch what it does to the juice of red cabbage.
+The oxides follow the same slope. You know the row: sodium oxide is a base, aluminium oxide does both, and the oxide of sulfur gives an acid. Now go down a column instead. @fig:trd-oxide-colours has the colours, and in its moving form you pick a square and see with what its oxide reacts: with an acid, with a base, or with both.
 
 ::: figure fig:trd-oxide-colours {fig=i1-01-oxide-colours width=1 interactive=oxide-chooser}
 What the oxide with the usual highest oxidation number does: a base, an acid, or both. White squares have no such oxide, or we have no source. After [@libretextsoxides2026; @wikipediaamphoterism2026; @wikipediaindium2026; @wikipediathallium2026].

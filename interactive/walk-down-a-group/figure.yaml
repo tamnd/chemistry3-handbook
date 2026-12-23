@@ -1,0 +1,63 @@
+# I1, chapter 1. Walk down group 13, 14 or 15 and watch the radius of the atom, the price of the first electron or the price of all outer
+# electrons. Data: covalent radii of data/S13/covalent-radii (refs/cordero2008.yaml; thallium, lead and bismuth from
+# refs/wikipediacovalentradius2026.yaml) and data/I1/ionization-i1 (refs/kramida2024.yaml).
+# The still picture is figs/I1/i1-01-two-steps-forward-one-back.py, step-back-in-three-groups.
+inputs:
+  - key: group
+    label: {en: "Group", vi: "Nhóm"}
+    min: 13
+    max: 15
+    step: 1
+    start: 13
+  - key: property
+    label: {en: "Property: 0 radius, 1 first electron, 2 all outer electrons", vi: "Tính chất: 0 bán kính, 1 electron thứ nhất, 2 mọi electron lớp ngoài"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: row
+    label: {en: "Row", vi: "Chu kì"}
+    min: 2
+    max: 6
+    step: 1
+    start: 2
+readout:
+  - key: value
+    label: {en: "Here, in pm or in kJ/mol", vi: "Tại đây, tính bằng pm hoặc kJ/mol"}
+    digits: 0
+  - key: step
+    label: {en: "Step from the row above", vi: "Bước nhảy từ chu kì phía trên"}
+    digits: 0
+say:
+  top:
+    en: "You stand at the top. Foretell which way the next point goes, and then take a step."
+    vi: "Bạn đang đứng trên cùng. Hãy đoán điểm tiếp theo đi về phía nào, rồi bước một bước."
+  down:
+    en: "A step in the usual direction: down a group the atom grows and its electrons get cheaper."
+    vi: "Một bước theo hướng thường gặp: đi xuống một nhóm, nguyên tử lớn lên và electron của nó rẻ đi."
+  short:
+    en: "The usual direction, but the step is short, less than 5 percent. Something new came in on the way."
+    vi: "Đúng hướng thường gặp, nhưng bước này ngắn, chưa đến 5 phần trăm. Trên đường đi đã có thêm điều gì đó mới."
+  back:
+    en: "A step back. Which electrons came in between this row and the row above?"
+    vi: "Một bước lùi. Những electron nào đã thêm vào giữa chu kì này và chu kì phía trên?"
+# From a second program (Python). By hand: gallium 5523 and aluminium 5139, a step of +384.
+checks:
+  - in: {group: 13, property: 2, row: 2}
+    out: {value: 6887.454819782761, step: 0, say: top}
+  - in: {group: 13, property: 2, row: 3}
+    out: {value: 5138.997996447487, step: -1748.4568233352738, say: down}
+  - in: {group: 13, property: 2, row: 4}
+    out: {value: 5522.839900585888, step: 383.84190413840133, say: back}
+  - in: {group: 13, property: 0, row: 4}
+    out: {value: 122.0, step: 1.0, say: short}
+  - in: {group: 14, property: 2, row: 6}
+    out: {value: 9331.968590593699, step: 337.31763219492314, say: back}
+  - in: {group: 14, property: 1, row: 4}
+    out: {value: 762.1796095353523, step: -24.33794260060938, say: short}
+  - in: {group: 15, property: 2, row: 4}
+    out: {value: 16368.42301682861, step: -702.5141414909976, say: short}
+  - in: {group: 15, property: 1, row: 6}
+    out: {value: 702.9454309255739, step: -127.63784075758088, say: down}
+  - in: {group: 15, property: 0, row: 5}
+    out: {value: 139.0, step: 20.0, say: down}

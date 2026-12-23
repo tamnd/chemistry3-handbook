@@ -142,7 +142,7 @@ The map cannot decide it. The compound is not known: all attempts have failed so
 ::: solution exr:trd-does-brf7-exist
 *For it* speaks the column: seven outer electrons, and iodine makes $\ce{IF7}$.
 
-*Against it* speak two walls. Bromine stands in row 4 behind the ten d electrons. To reach +7 it must put its two 4s electrons into bonds, and these are held too strongly. The perbromate ion had the same trouble. And there is the room. A bromine atom has a radius of 120 pm and an iodine atom 139 [@cordero2008], and seven neighbours need a lot of room.
+*Against it* speak two walls. Bromine stands in row 4 behind the ten d electrons. To reach +7 it must put its two 4s electrons into bonds, and these are held too strongly. The perbromate ion had the same trouble. And there is the room. A bromine atom has a radius of 120 pm and an iodine atom 139 [@cordero2008], and seven neighbours need more than a bromine atom has.
 
 So an honest answer is "probably not, or hard to make". Then look it up. People have tried, and they got $\ce{BrF5}$ and fluorine instead. This is no proof that it can never exist. The perbromate ion was "impossible" for a hundred years, too.
 :::

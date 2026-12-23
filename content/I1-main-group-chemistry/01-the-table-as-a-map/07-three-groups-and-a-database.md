@@ -65,6 +65,6 @@ Write your answers down before you read on.
 - *c. The page cannot say.* It shows *where* the step is. The cause is an idea that fits, and it needs another test.
 - *d. The page shows it* for the step from row 3 to row 4: about +2.0, +0.6 and −1.8 eV for one s electron. In the lower step the means are +1.7, +1.5 and +0.7.
 
-*Asking.* You could add elements that have the ten d electrons and not the f electrons, and others with both. The metals just before gallium and thallium are such pairs, zinc, cadmium and mercury. The first electron costs 9.39, 8.99 and 10.44 eV. The step from cadmium to mercury goes up by 1.45, and the fourteen f electrons lie between them. That supports sentence *c*. A full test is a computation in which somebody takes the f electrons away, and Chapter 13 says what came out.
+*Asking.* You could add elements that have the ten d electrons and not the f electrons, and others with both. The metals right before gallium and thallium are such pairs, zinc, cadmium and mercury. The first electron costs 9.39, 8.99 and 10.44 eV. The step from cadmium to mercury goes up by 1.45, and the fourteen f electrons lie between them. That supports sentence *c*. A full test is a computation in which somebody takes the f electrons away, and Chapter 13 says what came out.
 
 In which row, then, did the hidden charge come in? In row 4 for the first time, with the d electrons, and in row 6 for the second time, with the f electrons. You have now found it in the numbers yourself.
