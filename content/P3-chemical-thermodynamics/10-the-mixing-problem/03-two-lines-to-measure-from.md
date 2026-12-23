@@ -48,12 +48,12 @@ The coefficient says how far the measured curve is from the line that you chose:
 At $x_\mathrm{B} = 0.4934$ and $T = \qty{308.32}{K}$ chloroform in acetone has the pressure $p_\mathrm{B} = \qty{111.6}{mmHg}$. Pure chloroform has $p_\mathrm{B}^* = \qty{293.1}{mmHg}$, and Henry's constant is $K_\mathrm{H} = \qty{148}{mmHg}$.
 
 *From Raoult's line:*
-$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.381, $$
-$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = 0.77. $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{111.6}{293.1} = 0.381, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{x_\mathrm{B}} = \frac{0.381}{0.4934} = 0.77. $$
 
 *From Henry's line:*
-$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = 0.754, $$
-$$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = 1.53. $$
+$$ a_\mathrm{H} = \frac{p_\mathrm{B}}{K_\mathrm{H}} = \frac{111.6}{148} = 0.754, $$
+$$ \gamma_\mathrm{H} = \frac{a_\mathrm{H}}{x_\mathrm{B}} = \frac{0.754}{0.4934} = 1.53. $$
 
 *Which one is right?* Both. The two standard states are apart by
 $$ RT\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \const{R}\,T\ln\frac{p_\mathrm{B}^*}{K_\mathrm{H}} = \qty{1.75}{kJ/mol}, $$
@@ -72,7 +72,7 @@ In @ex:mix-one-liquid-two-numbers the liquid has one mole fraction, 0.4934, and 
 
 ## A table of reference states {#sec:mix-reference-states}
 
-Now collect what chemists have agreed on. Each row of the table answers one question: above what do we count?
+Now collect what chemists have agreed on. Each row of the table answers one question: above what do we count? @fig:mix-reference-states draws four of the answers.
 
 | B is | Standard state, where $a_\mathrm{B} = 1$ | $a_\mathrm{B}$ in general | $a_\mathrm{B}$ in simple cases |
 | --- | --- | --- | --- |
@@ -131,12 +131,12 @@ This rule holds for a pure solid. When a second substance goes *into* the crysta
 From what you weigh to what drives. Only the box in the middle needs a decision, and only the box after it needs an experiment.
 :::
 
-::: figure fig:mix-check-reference {fig=p3-10-check-reference width=0.9}
-For the questions. Four substances and four empty places.
-:::
-
 ::: check chk:two-lines
 1. Fill the four empty places of @fig:mix-check-reference: from which state do you count, and about how large is the activity?
 2. Somebody tells you that a substance has the activity 0.5 in a certain solution. What must you ask before you can compute its chemical potential?
 3. For chloroform among much acetone, which of the two activity coefficients is near 1? What are both at $x_\mathrm{B} = 0.0595$, where $p_\mathrm{B}$ is 9.3 mmHg?
+:::
+
+::: figure fig:mix-check-reference {fig=p3-10-check-reference width=0.9}
+For the questions. Four substances and four empty places.
 :::

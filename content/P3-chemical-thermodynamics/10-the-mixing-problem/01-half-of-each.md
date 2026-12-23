@@ -95,13 +95,13 @@ A law of pressures becomes a law of energies in four lines. The vapour is the me
 We want $\mu_\mathrm{B}$ in the liquid. The liquid stands in balance with its vapour, and the vapour is thin enough to be an ideal gas.
 
 *Step 1. Put the liquid and the vapour side by side.* There is no net change, so B has the same push in both. In the vapour we know it:
-$$ \mu_\mathrm{B}(\text{mixture}) = \mu_\mathrm{B}^\circ + RT\ln\frac{p_\mathrm{B}}{p^\circ}. $$
+$$ \mu_\mathrm{B} = \mu_\mathrm{B}^\circ + RT\ln\frac{p_\mathrm{B}}{p^\circ}. $$
 
 *Step 2. Do the same for pure B at the same temperature.* Its vapour has the pressure $p_\mathrm{B}^*$:
 $$ \mu_\mathrm{B}^* = \mu_\mathrm{B}^\circ + RT\ln\frac{p_\mathrm{B}^*}{p^\circ}. $$
 
 *Step 3. Subtract.* The standard value belongs to the gas and is the same in both lines, so it drops out. A difference of logarithms is the logarithm of the ratio, and $p^\circ$ drops out as well:
-$$ \mu_\mathrm{B}(\text{mixture}) = \mu_\mathrm{B}^* + RT\ln\frac{p_\mathrm{B}}{p_\mathrm{B}^*}. $$ {#eq:mix-mu-from-pressure}
+$$ \mu_\mathrm{B} = \mu_\mathrm{B}^* + RT\ln\frac{p_\mathrm{B}}{p_\mathrm{B}^*}. $$ {#eq:mix-mu-from-pressure}
 
 *Step 4. Use Raoult's law.* The ratio of the pressures is $x_\mathrm{B}$:
 $$ \mu_\mathrm{B} = \mu_\mathrm{B}^* + RT\ln x_\mathrm{B}. $$ {#eq:mix-ideal-mu}
@@ -142,12 +142,12 @@ The pressure of the mixture is even below that of both pure liquids. The middle 
 
 Before we give up the law, look at the ends of the table. With 91.8 % chloroform the pressure of the chloroform was 266.3 mmHg, and the law gives 269.0. For the substance that is nearly pure, the law comes back. It does so in all three mixtures of Zawidzki that this chapter uses. The next section looks at the other substance in the same glass, the one that is rare.
 
-::: figure fig:mix-check-raoult {fig=p3-10-check-raoult width=0.8}
-For the questions. Pressure over mixtures of two liquids P and Q that obey Raoult's law, at one temperature.
-:::
-
 ::: check chk:half-of-each
 1. In @fig:mix-check-raoult, read the vapour pressures of pure P and pure Q. What are the parts and the total at $x_\mathrm{P} = 0.25$?
 2. What is the mole fraction of P in the vapour over this mixture? Is it larger or smaller than in the liquid, and could you have said so before you computed?
 3. A friend dissolves 1 mol of sugar in 99 mol of water and 1 mol of glycerol in another 99 mol. The sugar molecule is almost four times as heavy. In which glass does the vapour pressure of the water fall more?
+:::
+
+::: figure fig:mix-check-raoult {fig=p3-10-check-raoult width=0.8}
+For the questions. Pressure over mixtures of two liquids P and Q that obey Raoult's law, at one temperature.
 :::

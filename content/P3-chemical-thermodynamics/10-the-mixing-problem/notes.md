@@ -8,7 +8,7 @@ title: Notes
 William Henry read his paper on gases in water in 1803 [@henry1803]. He saw his law as a law of volumes: water takes up the same volume of a gas at every pressure. A gas that is pressed to half its volume brings twice the matter into the same space. Raoult's rule came in 1887, from liquids and barometer tubes [@raoult1887]. Raoult did not need a theory. He compared the loss for one molecule in a hundred, in one solvent after another, and saw that it was always nearly the same number. We read his paper in the English translation of 1899.
 :::
 
-What went wrong first? Raoult's exceptions. Some dissolved substances gave half of the expected effect, and he concluded that their molecules go in pairs. In water many salts gave more than they should, and this looked worse. Chapter 11 has the end of that story: a salt is not one particle in water but two or more.
+What went wrong first? Raoult's exceptions. Some dissolved substances gave half of the expected effect, and he concluded that their molecules go in pairs. In water many salts gave more than they should, and this looked worse. Chapter 11 has the end of that story: a salt is not one particle in water but two or more. @fig:mix-lewis-1907 has the years.
 
 ## Why Lewis invented the activity
 

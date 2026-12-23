@@ -12,7 +12,7 @@ Three numbers are enough. The vapour is nearly ideal, so $p_\mathrm{A} = y_\math
 
 ## Eleven rows {#sec:mix-eleven-rows}
 
-Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
+Here is the table for chloroform and acetone at 35.17 °C, where A is chloroform. Each row is the mean of measurements that lie close together [@zawidzki1900, Table 39]. We left out five of the sixteen rows, and @fig:mix-table-of-1900 has the rest as bars. In the row 0.2680 the paper prints 0.2630, but its two runs have 0.2657 and 0.2704, and their mean is 0.2680. It is no slip of the printer: he computed his curve for this row with 0.2630 too. An error of 1900, found by one line of arithmetic.
 
 | $x_\mathrm{A}$ | $p_\mathrm{A}$, mmHg | $p_\mathrm{B}$, mmHg | $p$, mmHg |
 | --- | --- | --- | --- |
@@ -37,10 +37,10 @@ The eleven mixtures as bars. The lower part of each bar is chloroform and the up
 ::: example ex:mix-activity-of-both (Two activities from one row)
 Take the row with $x_\mathrm{A} = 0.4934$. The parts are $p_\mathrm{A} = \qty{111.6}{mmHg}$ and $p_\mathrm{B} = \qty{143.9}{mmHg}$, and the pure liquids have $p_\mathrm{A}^* = \qty{293.1}{mmHg}$ and $p_\mathrm{B}^* = \qty{344.5}{mmHg}$. We count both from the pure liquid. Then
 
-$$ a_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{A}^*} = 0.381, $$
-$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = 0.418, $$
-$$ \gamma_\mathrm{A} = \frac{a_\mathrm{A}}{x_\mathrm{A}} = 0.77, $$
-$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = 0.82. $$
+$$ a_\mathrm{A} = \frac{p_\mathrm{A}}{p_\mathrm{A}^*} = \frac{111.6}{293.1} = 0.381, $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{143.9}{344.5} = 0.418, $$
+$$ \gamma_\mathrm{A} = \frac{a_\mathrm{A}}{x_\mathrm{A}} = \frac{0.381}{0.4934} = 0.77, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = \frac{0.418}{0.5066} = 0.82. $$
 
 *In words.* Half of the molecules are chloroform, and it pushes to get out like the 38 % of an ideal mixture. The unit of the pressure drops out, so a table in mmHg does not have to be changed.
 
@@ -109,12 +109,12 @@ $$ \frac{\gamma_\mathrm{A}}{\gamma_\mathrm{B}} = \frac{y_\mathrm{A}\,x_\mathrm{B
 
 If the gauge showed 5 % too much for all mixtures and for the pure liquids too, the areas would still agree. The test checks the compositions and the two pure liquids. A table that fails it is wrong. A table that passes is only not proved wrong. The sharper test takes one substance only, computes the other from it step by step, and compares row by row. @exr:mix-two-paths does this.
 
-::: figure fig:mix-check-gamma {fig=p3-10-check-gamma width=0.8}
-For the questions. Activity coefficients from three laboratories for three different mixtures, each counted from the pure liquids.
-:::
-
 ::: check chk:measure-an-activity
 1. Compute both activities and both coefficients for the row $x_\mathrm{A} = 0.8022$ of the table. Which coefficient is nearer to 1, and why?
 2. In @fig:mix-check-gamma, one of the three pictures breaks the law of Gibbs and Duhem at every point. Which one? Look at the slopes.
 3. An activity coefficient of acetone is 5.9. Does this mean that there is more acetone in the glass than was put in?
+:::
+
+::: figure fig:mix-check-gamma {fig=p3-10-check-gamma width=0.8}
+For the questions. Activity coefficients from three laboratories for three different mixtures, each counted from the pure liquids.
 :::

@@ -46,6 +46,8 @@ $$ G_\mathrm{m}^\mathrm{E} = \const{R}\,T\,(x_\mathrm{A}\ln\gamma_\mathrm{A} + (
 *Compare.* The ideal part at this composition is $\const{R}\,T\,(x_\mathrm{A}\ln x_\mathrm{A} + (1 - x_\mathrm{A})\ln(1 - x_\mathrm{A})) = \qty{-1.74}{kJ/mol}$. So the attraction between the strangers adds a third to what the entropy gives. The energy of one hydrogen bond is many times larger, but not every molecule has one, and the bond costs entropy.
 :::
 
+One such number for each measured mixture gives @fig:mix-excess-of-g. It has all three pairs of 1900.
+
 ::: figure fig:mix-excess-of-g {fig=p3-10-excess-of-g width=1}
 The excess Gibbs energy of three mixtures, computed from the pressures of 1900 [@zawidzki1900]. Below zero the strangers hold harder than the friends, above zero less hard.
 :::
@@ -130,12 +132,12 @@ Why does it come at the top of the pressure curve? Left of the top, one more dro
 
 This sets a limit to boiling as a way to part liquids. In @fig:mix-richer-vapour each step brought you nearer to a pure liquid. Here the steps end at the azeotrope and cannot pass it. And it is a good test for a word: "it boils at one constant temperature" does *not* tell you that a liquid is pure. Change the pressure, and the azeotrope moves to another composition. A pure substance cannot do that.
 
-::: figure fig:mix-check-hump {fig=p3-10-check-hump width=0.8}
-For the questions. $\Delta_\mathrm{mix}G_\mathrm{m}$ against the mole fraction for one pair of liquids at three temperatures, 1, 2 and 3.
-:::
-
 ::: check chk:friends-and-strangers
 1. In @fig:mix-check-hump, at which of the three temperatures can the pair stand as two layers? Which temperature is the highest, if the pair follows @mod:mix-regular?
 2. A pair has $\Omega = \qty{6.0}{kJ/mol}$. Will it mix in all proportions at 25 °C? At which temperature does the answer change?
 3. A mixture of two liquids boils at one steady temperature from the first drop to the last. Name two different things that it can be, and one measurement that tells them apart.
+:::
+
+::: figure fig:mix-check-hump {fig=p3-10-check-hump width=0.8}
+For the questions. $\Delta_\mathrm{mix}G_\mathrm{m}$ against the mole fraction for one pair of liquids at three temperatures, 1, 2 and 3.
 :::

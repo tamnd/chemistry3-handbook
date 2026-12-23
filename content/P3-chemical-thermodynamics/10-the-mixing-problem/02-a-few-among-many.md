@@ -16,7 +16,7 @@ Zawidzki also has mixtures with little chloroform in much acetone. These are the
 | 0.1217 | 20.1 | 165 | 35.7 |
 | 0.1835 | 31.8 | 173 | 53.8 |
 
-The pressure is only a little more than half of what Raoult's law gives. But look at the third column. The pressure divided by the mole fraction is not 293, and it is nearly the same number three times. The fewer chloroform molecules there are, the less it changes. So at the rare end the pressure is again proportional to the mole fraction, with another factor.
+The pressure is only a little more than half of what Raoult's law gives. But look at the third column. The pressure divided by the mole fraction is not 293, and it is nearly the same number three times. The fewer chloroform molecules there are, the less it changes. So at the rare end the pressure is again proportional to the mole fraction, with another factor. @fig:mix-henry-line shows the new line.
 
 ::: figure fig:mix-henry-line {fig=p3-10-henry-line width=1}
 Chloroform in much acetone at 35.17 °C. The dots are measured [@zawidzki1900]. Raoult's line, drawn to 293 mmHg for pure chloroform, passes far above them. The dots leave zero along another line, the one that would reach 148 mmHg at $x = 1$.
@@ -116,7 +116,7 @@ The most oxygen that fresh water holds under air at 1 atm, from the formula of [
 ::: misconception mis:mix-warm-holds-more (Warm water holds more gas)
 *"Sugar dissolves better in hot water, so gas does too. And you see it: when water gets warm, bubbles come."*
 
-The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils, because the air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it for one pot. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
+The bubbles say the opposite. They sit on the wall of the pot at 50 °C, long before the water boils. The air that was dissolved in the cold water has no place in the warm water and comes *out*. @fig:mix-misconception-gas-hides-in-warm counts it for one pot, and in @lab:mix-fizzy your scale shows it. Sugar and oxygen go opposite ways, and there is no one rule for all that dissolves.
 :::
 
 ::: figure fig:mix-misconception-gas-hides-in-warm {fig=p3-10-misconception-gas-hides-in-warm width=1}
@@ -145,12 +145,12 @@ Why do bubbles come, and why does the gas not leave quietly through the surface?
 
 You can also call the bubbles without a drop of new gas. Pull on the water: when the pressure above it falls, even water that has stood open for an hour gives bubbles again. We only describe this and do not ask you to do it, because the usual way uses a closed syringe, and a closed vessel is no place for water that makes gas.
 
-::: figure fig:mix-check-henry {fig=p3-10-check-henry width=0.8}
-For the questions. The amount of two gases R and S in 1 kg of water at 25 °C against the pressure of each gas.
-:::
-
 ::: check chk:a-few-among-many
 1. In @fig:mix-check-henry, which gas has the larger $k$, and which one has the larger $K_\mathrm{H}$?
 2. A closed bottle stands in the sun and gets warm. The amount of gas in it does not change. What happens to the pressure under the cap, and why?
 3. In a thin solution the solvent obeys Raoult's law. A student writes: "So the solute obeys Raoult's law too, by Gibbs and Duhem." Which step of @der:mix-raoult-gives-henry did the student read too fast?
+:::
+
+::: figure fig:mix-check-henry {fig=p3-10-check-henry width=0.8}
+For the questions. The amount of two gases R and S in 1 kg of water at 25 °C against the pressure of each gas.
 :::
