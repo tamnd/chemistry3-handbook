@@ -43,12 +43,12 @@ title: Solutions
 1. The red line is b, from $n = 3$ to $n = 2$. The shortest wavelength belongs to the largest step, and that is d, from $n = 2$ to $n = 1$. The jump c from 4 to 3 is infrared.
 2. The length $a_0$ has the mass under the line. With 207 times the mass it is $53/207 = 0.26$ pm. With the reduced mass, 186 electron masses, it is 0.28 pm.
 3. For hydrogen. Its nucleus is the lightest of all, so it moves the most.
-4. Errors by chance have both signs. When all four are positive, something is missing in the calculation. The size alone does not tell whether it is an error of the measurement or of the theory.
+4. Errors by chance have both signs. When all four are positive, something is missing in the calculation. The size by itself does not tell whether it is an error of the measurement or of the theory.
 :::
 
 ## First steps
 
-::: answer exr:hat-which-jump
+::: solution exr:hat-which-jump
 *(a)* The energy is $13.598 \times (1/9 - 1/25) = 0.9670$ eV, and so $\lambda = 1239.84/0.9670 = 1282$ nm. That is infrared, and no eye sees it.
 
 *(b)* The energy is $1239.84/97.25 = 12.749$ eV. So $1/n^2 = 1 - 12.749/13.598 = 0.0624$, which is $1/16$. It starts on $n = 4$.
@@ -56,15 +56,15 @@ title: Solutions
 *(c)* No. The jumps that end on $n = 2$ have 656 and 486 nm, and nothing between them. Those that end on $n = 1$ have at most 122 nm, and those that end on $n = 3$ have at least 821 nm. The line comes from something else in the lamp.
 :::
 
-::: answer exr:hat-nodes-of-four-p
+::: solution exr:hat-nodes-of-four-p
 *(a)* Three in all. One is the plane of $x$ and $y$, because $\ell = 1$. Two are balls.
 
 *(b)* $x^2 - 20x + 80 = 0$ gives $x = 10 \pm 2\sqrt5$, which is 5.53 and 14.47. In pm: 293 and 766.
 
-*(c)* The factor $x$ times $x^2/80$, so $x^3$. In $u = rR$ the highest power is 4. That is $n$, and it alone fixes the energy.
+*(c)* The factor $x$ times $x^2/80$, so $x^3$. In $u = rR$ the highest power is 4. That is $n$, and it fixes the energy without the others.
 :::
 
-::: answer exr:hat-change-the-units
+::: solution exr:hat-change-the-units
 *(a)* $2.075 \times 52.918 = 109.8$ pm.
 
 *(b)* $0.0100 \times 27.2114 = 0.272$ eV, and $0.0100 \times 2625.5 = 26.3$ kJ/mol. A step that looks small on the screen is a large one for a chemist.
@@ -74,7 +74,7 @@ title: Solutions
 *(d)* The unit is wrong. It is −13.6 eV, or −0.5 hartree. As written, the atom would have the energy −370 eV.
 :::
 
-::: answer exr:hat-which-curve-is-which
+::: solution exr:hat-which-curve-is-which
 *(a)* A is 2p, B is 2s, C is 1s and D is 3d.
 
 *(b)* The cut has a small disc of one sign, a ring of zero at 106 pm, and a wide ring of the other sign. The function $u$ starts at zero, makes a small hill, goes through zero at 106 pm and makes a large hill below the axis, with its bottom at 277 pm. The level is $n = 2$, at a quarter of the depth of $n = 1$.
@@ -84,7 +84,7 @@ title: Solutions
 
 ## Two ideas at once
 
-::: answer exr:hat-three-averages
+::: solution exr:hat-three-averages
 *(a)* $4 \times 2!/2^3 = 1$.
 
 *(b)* $\langle x^2\rangle = 4 \times 4!/2^5 = 3$. The root is $\sqrt3 = 1.732$, and so 91.7 pm. The square gives more weight to the far places, so it lies beyond both.
@@ -94,7 +94,7 @@ title: Solutions
 *(d)* All four are halved. In the function only $Zr/a_0$ appears.
 :::
 
-::: answer exr:hat-hill-of-two-p
+::: solution exr:hat-hill-of-two-p
 *(a)* $P \sim x^4\mathrm{e}^{-x}$. The slope is $(4x^3 - x^4)\mathrm{e}^{-x}$, and it is zero at $x = 4$. That is 212 pm.
 
 *(b)* The lowest power of $u$ is $\ell + 1 = n$, and the highest is $n$. So there is only one power, and $\kappa = 1/na_0$. The square is $r^{2n}\mathrm{e}^{-2r/na_0}$. Its slope is zero where $2n/r = 2/na_0$, at $r = n^2a_0$.
@@ -104,7 +104,7 @@ title: Solutions
 *(d)* At the bottom of $V_\ell$ a ball at rest would lie. The electron has energy of motion, too, and its wave needs room. To the left the wall is steep, and to the right the way is open. So the wave leans to the right.
 :::
 
-::: answer exr:hat-inside-the-proton
+::: solution exr:hat-inside-the-proton
 *(a)* The ratio is $0.84\ \mathrm{fm}/52\,918\ \mathrm{fm} = 1.6 \times 10^{-5}$. Its third power is $4 \times 10^{-15}$. So about $10^{-15}$ to $10^{-14}$.
 
 *(b)* The area under $4x^2$ from 0 to $1.59 \times 10^{-5}$ is $\frac43x^3 = 5.3 \times 10^{-15}$.
@@ -114,7 +114,7 @@ title: Solutions
 *(d)* Its cloud is smaller by the factor 207 in each direction, or 186 with the reduced mass. The third power of 186 is 6.4 million. The energy of the 1s state then feels a little how large the proton is. So one can measure the size of the proton with muons.
 :::
 
-::: answer exr:hat-an-unknown-slice
+::: solution exr:hat-an-unknown-slice
 *(a)* One ball and one plane are two nodes, so $n = 3$ and $\ell = 1$. The plane contains the $x$ axis and is crossed by $z$. It is $3\mathrm{p}_z$. (The radius of 318 pm agrees with @ex:hat-find-nodes.)
 
 *(b)* Four fields: inside the circle one sign above the $x$ axis and the other one below. Outside the circle each half has the opposite sign of its inner part.
@@ -126,7 +126,7 @@ title: Solutions
 *(e)* Two hills, at 159 and 635 pm, with a zero at 318 pm. The curve does not show the plane, because it adds up all directions.
 :::
 
-::: answer exr:hat-lines-of-helium
+::: solution exr:hat-lines-of-helium
 *(a)* With $Z = 2$ the energy of a jump is $4 \times 13.6\,(1/16 - 1/n^2) = 13.6\,(1/4 - 1/(n/2)^2)$. For an even $n$ this is the Balmer line that starts on $n/2$.
 
 *(b)* They end on 4 and start on 6, 7, 8, 9 and 10. Those with 7 and 9 have no partner, the lines at 541.31 and 454.29 nm.
@@ -136,7 +136,7 @@ title: Solutions
 *(d)* $1/1836.15 - 1/7294.3 = 5.446 \times 10^{-4} - 1.371 \times 10^{-4} = 4.075 \times 10^{-4}$, so 408 parts in a million. From (c): $656.470/656.202 - 1 = 4.08 \times 10^{-4}$. They agree.
 :::
 
-::: answer exr:hat-fifty
+::: solution exr:hat-fifty
 *(a)* The hill is at $50^2 \times 52.9$ pm = 132 nm. That is 2500 times as far as in 1s. The diameter is more than a quarter of a micrometre. Blue light has a wave of 450 nm, not twice as long.
 
 *(b)* $13.598/2500 = 0.00544$ eV, or 5.4 meV. A neighbour can give five times as much.

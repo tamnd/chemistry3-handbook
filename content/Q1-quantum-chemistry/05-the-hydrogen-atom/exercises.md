@@ -104,7 +104,7 @@ For @exr:hat-fifty. The hill of the radial distribution for the states with $\el
 ## An evening's work
 
 ::: exercise exr:hat-right-angle {level=3 kind=derivation}
-Two states of one atom with different energies have a zero overlap (Chapter 3). For s states this means that the area under $R_1R_2\,r^2$ is zero. Find 2s from this alone.
+Two states of one atom with different energies have a zero overlap (Chapter 3). For s states this means that the area under $R_1R_2\,r^2$ is zero. Find 2s from this and nothing else.
 
 - *(a)* Take $R = (1 + cx)\,\mathrm{e}^{-x/2}$, with $x = r/a_0$. Which $c$ makes the overlap with 1s zero?
 - *(b)* Compare it with @ex:hat-two-s. There we asked something else. Do the two demands agree?

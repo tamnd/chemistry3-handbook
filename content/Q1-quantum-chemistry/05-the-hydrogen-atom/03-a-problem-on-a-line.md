@@ -86,7 +86,7 @@ The pencil finds the levels one by one. There is a way to get all of them in hal
 
 *In between* let $u$ be a sum of powers times this tail. The lowest power is $\ell + 1$. Call the highest one $n$, so that $u = (\ldots + c\,r^n)\,\mathrm{e}^{-\kappa r}$. Now look only at the two highest powers in the equation. The bend of $r^n\mathrm{e}^{-\kappa r}$ begins with $\kappa^2r^n - 2n\kappa\,r^{n-1}$. The terms with $r^n$ cancel, because of the choice of $\kappa$. The terms with $r^{n-1}$ must cancel, too:
 $$ \frac{\hbar^2}{2m_\mathrm{e}}\cdot2n\kappa = \frac{Ze^2}{4\pi\varepsilon_0}, \qquad\text{so}\qquad \kappa = \frac{Z}{n\,a_0}. $$ {#eq:hat-kappa}
-Lower powers of $u$ give nothing for $r^{n-1}$ that is not cancelled already. So the highest power alone fixes the energy.
+Lower powers of $u$ give nothing for $r^{n-1}$ that is not cancelled already. So the highest power by itself fixes the energy.
 :::
 
 Is a sum that never ends allowed? The equation has such solutions, one for each other energy. They grow at the end like $\mathrm{e}^{+\kappa r}$. These are the curves that run away.

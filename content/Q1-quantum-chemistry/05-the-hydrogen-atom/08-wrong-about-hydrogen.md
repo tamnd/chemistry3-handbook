@@ -7,7 +7,7 @@ The word "orbital" sounds like "orbit", the drawings look like balloons, and the
 ::: misconception mis:hat-orbital-is-a-box (An orbital is a box for electrons)
 A student writes: "Hydrogen has one electron in the 1s orbital, and the 2s orbital is empty." Where in the atom is the empty 2s orbital?
 
-Nowhere. An orbital is a function, the solution of an equation (@eq:hat-product). "The electron is in 1s" is a short way of saying that its state is this function. "2s is empty" says that no electron has that state. It does not say that a room is waiting (@fig:hat-error-orbital-as-a-box). In northern Greece 192 students of the last school year were asked to say what an orbital is. Of these, 102 gave an answer that the authors count as a misconception, for example that orbitals are "areas where electrons can be found", and 38 gave one that agrees with science [@zarkadis2024].
+Nowhere. An orbital is a function, the solution of an equation (@eq:hat-product, @sec:hat-count-states). "The electron is in 1s" is a short way of saying that its state is this function. "2s is empty" says that no electron has that state. It does not say that a room is waiting (@fig:hat-error-orbital-as-a-box). In northern Greece 192 students of the last school year were asked to say what an orbital is. Of these, 102 gave an answer that the authors count as a misconception, for example that orbitals are "areas where electrons can be found", and 38 gave one that agrees with science [@zarkadis2024].
 :::
 
 ::: figure fig:hat-error-orbital-as-a-box {fig=q1-05-error-orbital-as-a-box width=0.95}
@@ -37,7 +37,7 @@ The function $u$ of 2s. Left, crossed out: a ball that jumps over the node. Righ
 ::: misconception mis:hat-higher-is-farther (Farther out does not mean higher)
 In hydrogen 3s, 3p and 3d have the same energy. Are they equally far from the nucleus?
 
-No. The average distances are 714, 661 and 556 pm (@ex:hat-average-distances). The energy tells the average of $1/r$ and not of $r$. An s electron is often far out and sometimes close to the nucleus. The close moments weigh much in $1/r$, and the two effects cancel.
+No. The average distances are 714, 661 and 556 pm (@ex:hat-average-distances, @sec:hat-average-distance). The energy tells the average of $1/r$ and not of $r$. An s electron is often far out and sometimes close to the nucleus. The close moments weigh much in $1/r$, and the two effects cancel.
 :::
 
 ::: misconception mis:hat-leaves-are-the-cloud (The leaves are not the size of the cloud)

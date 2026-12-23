@@ -83,7 +83,7 @@ The radial distributions of six states, with the outer hill (a line up from the 
 Look at the row once more. In one level the s state is *farther out* in average than the d state, and it comes *closer* to the nucleus, too. Both are true. An s electron goes on long trips and also comes home.
 
 ::: example ex:hat-behind-the-limit (Where a ball could not be)
-A ball with the energy −13.6 eV has to turn back where the pull alone is −13.6 eV. This is at $1.440/13.606 = 0.1058$ nm, which is two Bohr radii. How often is the electron of 1s farther out? With $x = 2$ in the formula of @ex:hat-inside-one-bohr the share outside is $\mathrm{e}^{-4}(1 + 4 + 8) = 0.238$.
+A ball with the energy −13.6 eV has to turn back where the pull by itself is −13.6 eV. This is at $1.440/13.606 = 0.1058$ nm, which is two Bohr radii. How often is the electron of 1s farther out? With $x = 2$ in the formula of @ex:hat-inside-one-bohr the share outside is $\mathrm{e}^{-4}(1 + 4 + 8) = 0.238$.
 
 In 24 of 100 cases the electron is where a ball could not go. It is the tail in a wall of Chapter 2, and no small one. In 2s it is 19 %, and in 3d 17 %.
 :::
