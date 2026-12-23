@@ -183,7 +183,7 @@ The way back for @exr:imi-way-back, in order and with the letters.
 1. The free amine has no charge and goes into the air. The ion has a charge and stays with its partner in the water.
 2. The amount is $48/192 = \qty{0.25}{mol/L}$. With $K = 10^{-3}$ you get $h^2 = K(0.25 - h)$, so $h = 0.0153$ and the pH is 1.8.
 3. $1/(1 + 10^{9.80 - 1.8}) = 1.0 \times 10^{-8}$. At pH 7 it is $1/(1 + 10^{2.80}) = 1.6 \times 10^{-3}$. This is 160,000 times as much. The nose needs little. And what goes into the air is made again from the ion, so the smell goes on for a long time.
-4. Soap raises the pH, and the amine becomes free again. If the salt was rinsed away before, nothing is left that could smell.
+4. Soap raises the pH, and the amine becomes free again. If the salt was rinsed away before, nothing is left that could smell. Never put bleach on a cloth with lemon juice on it: bleach and an acid give a poisonous gas [@njbleach2026].
 5. An imine needs two hydrogen atoms on nitrogen, and this amine has none. By @mod:imi-count-the-hydrogens nothing lasting comes.
 :::
 

@@ -18,7 +18,7 @@ This group with C=N has a name.
 
 An imine with a proton on its nitrogen atom has four bonds at N and a plus sign. It is called an *iminium ion*. Older books say "Schiff base" for an imine, after the chemist Hugo Schiff, and papers about the eye still do [@wikipediaschiffbase2026].
 
-These reactions stay on paper here. Propan-1-amine burns easily, and its liquid and its vapour burn the skin, the eyes and the lungs. Ethanal is extremely flammable and may cause cancer. Benzaldehyde irritates the skin and the lungs [@pubchemamines2026].
+These reactions stay on paper here. Propan-1-amine burns easily, and its liquid and its vapour burn the skin, the eyes and the lungs. It is also poisonous through the skin and when it is breathed in. Ethanal is extremely flammable and may cause cancer. Benzaldehyde irritates the skin and the lungs [@pubchemamines2026].
 
 ## Six frames {#sec:imi-frames}
 

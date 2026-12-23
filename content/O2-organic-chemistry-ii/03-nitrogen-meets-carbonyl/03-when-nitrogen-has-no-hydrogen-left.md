@@ -36,7 +36,7 @@ Take an amine and an aldehyde or a ketone, with a little acid.
 - *None*: there is no lasting product.
 :::
 
-The third line needs a word. A tertiary amine such as triethylamine has a lone pair, and it can add to C=O. Then nitrogen has four bonds and a plus sign, and there is no hydrogen atom on it that could leave. So the way on is shut. The only group that leaves easily is the amine itself, and it goes back where it came from.
+The third line needs a word. A tertiary amine such as triethylamine has a lone pair, and it can add to C=O. Then nitrogen has four bonds and a plus sign, and there is no hydrogen atom on it that could leave. So the way on is shut. The only group that leaves easily is the amine itself, and it goes back where it came from. (Triethylamine burns easily and burns the skin and the eyes, and it is poisonous through the skin and when it is breathed in [@pubchemamines2026]. It too stays on paper.)
 
 ::: example ex:imi-three-cases
 **Three amines and one ketone.** *What does acetone give with aniline, with morpholine and with triethylamine?*

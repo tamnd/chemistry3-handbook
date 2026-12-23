@@ -11,7 +11,7 @@ Retinal in its two forms. On the left the double bond between carbon atoms 11 an
 Look at the end of the chain in @fig:imi-bent-straight. There is a C=O. The protein around it is called opsin, and its chain has many amino acids. One of them, number 296 in cattle, is a lysine [@andruniow2004]. The side chain of lysine is four carbon atoms with an $\ce{NH2}$ at the end. A primary amine, near an aldehyde: you can say what comes. Retinal and lysine make an imine, and this is the bond of the opening figure. The protein with its dye is called rhodopsin.
 
 ::: figure fig:imi-pocket {fig=o2-03-retinal-on-lysine width=1 interactive=retinal-on-lysine}
-Retinal in the pocket of rhodopsin from cattle, from a crystal [@pdb1u19]. The C=N to lysine 296 is in colour. The dashed line goes to an oxygen atom of glutamate 113, and it is 3.5 Å long.
+Retinal in the pocket of rhodopsin from cattle, from a crystal [@pdb1u19]. The C=N to lysine 296 is in colour. The dashed line goes to an oxygen atom of glutamate 113, and it is 3.4 Å long.
 :::
 
 ::: example ex:imi-lysine
@@ -59,7 +59,7 @@ The protein does not only hold the dye. It chooses the colour. In your own eye t
 ::: example ex:imi-keeps-the-proton
 **Who keeps the proton in place?** *In solution the ion of the imine is an acid, and a base takes its proton. In rhodopsin the proton stays. Look at @fig:imi-pocket and find a reason.*
 
-*Solution.* Beside the nitrogen atom, 3.5 Å away, there is an oxygen atom of glutamate 113. Its acid group has lost its proton and carries a minus sign. A plus and a minus so close together hold each other. To take the proton away means to leave the minus sign without its partner.
+*Solution.* Beside the nitrogen atom, 3.4 Å away, there is an oxygen atom of glutamate 113. Its acid group has lost its proton and carries a minus sign. A plus and a minus so close together hold each other. To take the proton away means to leave the minus sign without its partner.
 
 *Check.* There is an experiment for it. When the glutamate was exchanged for a glutamine, which has no charge, much of the pigment lost the proton at once. Its band moved to 380 nm, and now it depended on the pH [@sakmar1989]. In rhodopsin itself the number of this proton is above 16, or the water cannot reach it at all [@steinberg1993].
 :::

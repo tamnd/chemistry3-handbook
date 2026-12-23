@@ -11,7 +11,7 @@ SCALE, AT = 0.56, (5.0, 4.4)
 @figure("o2-03-retinal-on-lysine", size=(FULL, H), aspect="auto", kind="molecule-3d",
         alt="A model of retinal with its ring on the left and its bent chain going right. At its end a double bond, with a coloured band behind it, "
             "joins it to the nitrogen atom of lysine 296, whose side chain goes down. A dashed line goes from the nitrogen atom to an oxygen atom of "
-            "glutamate 113 at the right: 3.5 angstroms.")
+            "glutamate 113 at the right: 3.4 angstroms.")
 def pocket(c):
     page(c, FULL, H)
     p = [models._place(np.array(a[1:]), 0, 0, AT, SCALE)[0] for a in POCKET]
@@ -23,4 +23,4 @@ def pocket(c):
     lines(c, p[24][0] + 0.75, p[24][1] + 0.3, ("lysine 296",), "ink", "right")
     lines(c, p[26][0] - 0.2, p[26][1] + 0.65, ("glutamate 113",), RICH)
     m = (p[20] + p[30]) / 2
-    lines(c, m[0] + 0.5, m[1] - 0.35, ("3.5 Å",), "ink", "right")
+    lines(c, m[0] + 0.5, m[1] - 0.35, ("3.4 Å",), "ink", "right")
