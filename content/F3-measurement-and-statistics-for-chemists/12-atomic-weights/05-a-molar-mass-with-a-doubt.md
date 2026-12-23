@@ -91,13 +91,17 @@ $$ m = u_m\,\frac{M}{u(M)}. $$ {#eq:awt-crossover}
 Below this mass the balance is the weaker part. Above it the table is, and a larger sample does not help any more.
 :::
 
-With $u_m = 0.1$ mg and pure carbon you get 2.1 g. Few people weigh that much carbon to a tenth of a milligram. For lithium carbonate, Li₂CO₃, it is 0.22 g, and for lead oxide it is 43 mg. These are ordinary amounts. So here are three works in which the atomic weight can be the largest line:
+With $u_m = 0.1$ mg and pure carbon you get 2.1 g. Few people weigh that much carbon to a tenth of a milligram. For lithium carbonate, Li₂CO₃, it is 0.22 g, and for lead oxide it is 43 mg. These are ordinary amounts. @fig:awt-when-the-table-takes-over shows the three crossings. So here are three works in which the atomic weight can be the largest line:
 
 - counting the moles in a weighed portion of a lithium salt or a lead salt;
 - finding the amount of argon from its mass;
 - comparing isotopes, where the change of the atomic weight is itself the result.
 
 In the first two you are not helpless. Ask the maker for the isotopes in this batch, or have them measured. A line of knowledge about the bottle beats the whole table, as the mine did in @ex:awt-lead-oxide.
+
+::: figure fig:awt-when-the-table-takes-over {fig=f3-12-when-the-table-takes-over width=0.8}
+The doubt of a weighing falls with the mass on the balance, and the doubt of a molar mass stays. Left of its dot a level line is broken, because the balance is the weaker part there. Right of the dot the table is.
+:::
 
 ## Do you need the mole at all? {#sec:awt-what-cancels}
 

@@ -36,7 +36,11 @@ We can still say how large the shared part is. Give each package a push $g$ of i
 $$ s_\mathrm{means}^2 = s_g^2 + \frac{s^2}{N}. $$ {#eq:sca-shared-part}
 With the numbers of the example,
 $$ s_g = \sqrt{(\qty{0.0076}{g})^2 - (\qty{0.0022}{g})^2} = \qty{0.0073}{g}. $$
-For one coin this is small, a fifth of its scatter. For the mean of 250 coins it is nearly everything.
+For one coin this is small, a fifth of its scatter. For the mean of 250 coins it is nearly everything (@fig:sca-small-push-large-share).
+
+::: figure fig:sca-small-push-large-share {fig=f3-03-small-push-large-share width=1}
+The push of the package, the square in the lower left corner, in the square of one coin and in the square of a mean of 250 coins. The push is equal in both. What shrinks is the rest. Computed from the sums that we made of the list of [@shkedy2006].
+:::
 
 And now let $N$ grow in @eq:sca-shared-part. The second term goes to zero, and the first does not move. A package with a million coins would still be off by 0.007 g, typically. Repeating has a floor, and the floor is what the readings share.
 

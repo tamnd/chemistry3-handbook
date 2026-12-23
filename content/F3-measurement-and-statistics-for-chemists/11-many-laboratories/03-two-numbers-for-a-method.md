@@ -58,7 +58,7 @@ $$ u = \sqrt{s_\mathrm{L}^2 + \frac{s_\mathrm{r}^2}{N}}. $$ {#eq:man-one-report}
 For L118 its own three results give $1.0/\sqrt{3} = 0.6$ mg/kg. With the trial it is $\sqrt{12.9^2 + 6.8^2/3} = 13.5$ mg/kg, more than twenty times as much. The certified value lies 10 mg/kg away from its mean. Measured with the 0.6 that is a disaster. Measured with the 13.5 it is ordinary (@fig:man-honest-bar).
 
 ::: figure fig:man-honest-bar {fig=f3-11-honest-bar width=1}
-One mean with two bars. Each bar reaches one standard uncertainty to each side, and so does the band of the certified value. Computed from [@phillips2016, Table 2].
+One mean with two bars. Each bar reaches one standard uncertainty to each side, and so does the band of the certified value. Computed from [@phillips2016, Table 2 and page 6].
 :::
 
 So how do you know the numbers of a method without a trial of your own? Good written methods come with them. Behind such a method there was a trial, and at its end you find a line like "$s_\mathrm{r} = 0.9$ percent, $s_\mathrm{R} = 1.6$ percent". After thousands of trials with foods and medicines there is also a rule of thumb: the scatter inside a laboratory is typically one half to two thirds of the scatter among laboratories [@horwitz2006, page 1095]. In our trial without L137 it is $6.8/14.6 = 0.47$, a little less than a half.
