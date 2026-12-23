@@ -1,0 +1,38 @@
+# S2, chapter 10. One slice of apple on its line, looked at once a day. The sizes are of the story, nobody measured them. The still
+# picture is figs/S2/s2-10-slice-day-by-day.py: the same slice on the same five days in one row.
+inputs:
+  - key: day
+    label: {en: "Look again on the next day", vi: "Ngày hôm sau nhìn lại"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: day
+    label: {en: "Day", vi: "Ngày"}
+    digits: 0
+say:
+  one:
+    en: "It is day 1. Sam draws a line round the slice. The slice fills the line. How will it look tomorrow? Guess, then move on."
+    vi: "Hôm nay là ngày 1. Sam vẽ một đường quanh lát táo. Lát táo vừa khít đường vẽ. Ngày mai nó sẽ ra sao? Hãy đoán, rồi đi tiếp."
+  two:
+    en: "It is day 2. There is a gap between the slice and the line. Water went out into the air."
+    vi: "Ngày 2. Giữa lát táo và đường vẽ có một khe hở. Nước đã đi ra không khí."
+  three:
+    en: "It is day 3. The gap is wider. The line stays as it was."
+    vi: "Ngày 3. Khe hở rộng hơn. Đường vẽ vẫn như cũ."
+  four:
+    en: "It is day 4. The slice is still a little smaller. It has more waves now."
+    vi: "Ngày 4. Lát táo lại nhỏ đi một chút. Bây giờ nó gợn sóng nhiều hơn."
+  five:
+    en: "It is day 5. The slice is small and it bends. The line shows how large it was."
+    vi: "Ngày 5. Lát táo nhỏ và cong. Đường vẽ cho thấy lúc đầu nó to bằng nào."
+checks:
+  - in: {day: 1}
+    out: {day: 1, size: 1, say: one}
+  - in: {day: 2}
+    out: {day: 2, size: 0.892, say: two}
+  - in: {day: 3}
+    out: {day: 3, size: 0.8245, say: three}
+  - in: {day: 5}
+    out: {day: 5, size: 0.73, say: five}
