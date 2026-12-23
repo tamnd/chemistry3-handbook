@@ -195,7 +195,7 @@ On the flat part the acid has run out. One acid molecule gives one CO₂.
 
 (c) 0.0209 mol × 84.01 g/mol = 1.76 g of soda. This lies between the second cup and the third.
 
-(d) One cup on the flat part gives the answer. The second and the third flat cup show that it really is flat. The first two cups show that the gas goes up with the soda first, as the equation says. *Second way:* they give 0.52 g and 0.53 g for each gram, and the sum promises 0.524.
+(d) One cup on the flat part gives the answer. The second and the third flat cup show that the line is flat. The first two cups show that the gas goes up with the soda first, as the equation says. *Second way:* they give 0.52 g and 0.53 g for each gram, and the sum promises 0.524.
 :::
 
 ::: answer exr:run-three-at-once

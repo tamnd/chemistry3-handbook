@@ -61,7 +61,7 @@ The equation 2 H₂ + O₂ → 2 H₂O says nothing about a rest. It only tells 
 Three starts and three ends. Each box has made the same four molecules of water. Only the rest is different.
 :::
 
-The three boxes made the same number of molecules of water. More of one reagent alone did not help.
+The three boxes made the same number of molecules of water. More of only one reagent did not help.
 
 ## Fewer, and still left over {#sec:run-fewer-but-left}
 

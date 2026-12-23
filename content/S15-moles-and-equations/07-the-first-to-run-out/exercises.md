@@ -67,7 +67,7 @@ Pancakes for four people take 250 g of flour, 500 mL of milk, 2 eggs, 50 g of bu
 ::: exercise exr:run-too-much-air {level=2 kind=context}
 A factory burns methane for heat: CH₄ + 2 O₂ → CO₂ + 2 H₂O. It gives the flame 10 percent more air than the methane needs.
 
-(a) How many kilograms of oxygen does 1.0 kg of methane need? How many go in? (b) Name a danger that the extra air keeps away. (c) Why does the factory not take twice as much air, to be quite sure?
+(a) How many kilograms of oxygen does 1.0 kg of methane need? How many go in? (b) Name a danger that the extra air keeps away. (c) Why does the factory not take twice as much air, to be sure?
 :::
 
 ::: exercise exr:run-divides-grams {level=2 kind=derivation}

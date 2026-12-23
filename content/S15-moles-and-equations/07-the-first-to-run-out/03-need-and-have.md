@@ -53,7 +53,7 @@ $$ n(\mathrm{H_2}) = \frac{\qty{4.00}{g}}{\qty{2.016}{g/mol}} = \qty{1.98}{mol},
 The need beside the have. The oxygen needs 1.00 mol of H₂, and 1.98 mol are there. The dashed part of the bar is what is left over.
 :::
 
-The hydrogen had the smaller mass, and it is left over. Nearly half of it finds no partner. Bình made his slip in the very first sentence. He compared grams.
+The hydrogen had the smaller mass, and it is left over. Nearly half of it finds no partner. Bình made his slip in the first sentence. He compared grams.
 
 ::: figure fig:run-smaller-mass-stays {fig=s15-07-smaller-mass-stays width=1}
 What went in and what is there afterwards, in grams. Both bars are equally long. The small mass of hydrogen was more than enough.
@@ -112,5 +112,5 @@ The middle view and the sum tell what the eye cannot. Here all of the acid has r
 :::
 
 ::: figure fig:run-check-two-masses {fig=s15-07-check-two-masses width=1}
-For the first question. Iron and sulfur become very hot when they react, so this one stays on paper.
+For the first question. Iron and sulfur get red-hot when they react, so this one stays on paper.
 :::

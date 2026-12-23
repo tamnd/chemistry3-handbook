@@ -50,7 +50,7 @@ At the corner both run out together. This is the one point where nothing is left
 **Check by estimate.** The gas has a little more than half of the mass of the soda. Half of 3.5 g is 1.75 g.
 :::
 
-Both numbers come from the acid alone. So the height of the flat part tells how much acid was in the cup. You can turn this round, and measure acid with a scale. @exr:run-height-to-vinegar does it.
+Both numbers come from the acid and from nothing else. So the height of the flat part tells how much acid was in the cup. You can turn this round, and measure acid with a scale. @exr:run-height-to-vinegar does it.
 
 ## What is in a quiet cup? {#sec:run-quiet-cup}
 
@@ -76,7 +76,7 @@ Now look at one cup in time. At the start there is much of both. The bars of bot
 Move along the reaction of 0.500 mol of O₂ and 1.98 mol of H₂. The hydrogen goes down twice as fast as the oxygen. When the oxygen is gone, nothing moves any more.
 :::
 
-The one that is left over does not go on alone. It would need a partner for it.
+The one that is left over cannot go on. It would need a partner for it.
 
 ## One step further: the corner moves {#sec:run-corner-moves}
 

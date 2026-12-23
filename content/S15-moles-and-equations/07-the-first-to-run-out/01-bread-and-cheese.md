@@ -46,7 +46,7 @@ Two tables with the same four slices of cheese. On the left the cheese runs out.
 
 Four slices of cheese need eight slices of bread, and there are only six. So the bread runs out after three sandwiches. One slice of cheese is left. The bread was the larger pile, and it ran out all the same, because each sandwich takes two slices of it.
 
-So the size of the pile does not decide alone. You must look at the pile and at the recipe together.
+So the size of the pile does not decide. You must look at the pile and at the recipe together.
 
 ## Two names {#sec:run-two-names}
 
