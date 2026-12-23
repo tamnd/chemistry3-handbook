@@ -5,7 +5,7 @@ title: Wrong Ideas about the End
 ::: misconception mis:abt-ends-at-seven (The titration ends at pH 7)
 A person titrates ammonia with hydrochloric acid and has a pH meter. "I stop at 7," the person says, "because then acid and base are equal." How much is missing?
 
-At pH 7 there are 24.86 mL in the flask and not 25.00. This is an error of 0.6 percent, and it comes back in each run. The idea has a good reason. The first titration that most people meet is a strong acid with a strong base, and that one does end at 7. The word "neutralization" helps, too, because it sounds like a promise. But "equal amounts" is about what was added, and "pH 7" is about the water. After the reaction the flask is not empty: it holds the partner of the weak one, and the partner is an acid or a base itself. @fig:abt-seven has three ends, at 5.3, at 7.0 and at 8.7. All three are at 25.00 mL, and @sec:abt-mirror says why the pH is not 7.
+At pH 7, 24.86 mL of the acid have run in, and not 25.00. This is an error of 0.6 percent, and it comes back in each run. The idea has a good reason. The first titration that most people meet is a strong acid with a strong base, and that one does end at 7. The word "neutralization" helps, too, because it sounds like a promise. But "equal amounts" is about what was added, and "pH 7" is about the water. After the reaction the flask is not empty: it holds the partner of the weak one, and the partner is an acid or a base itself. @fig:abt-seven has three ends, at 5.3, at 7.0 and at 8.7. All three are at 25.00 mL, and @sec:abt-mirror says why the pH is not 7.
 
 We looked for a study that counts how many learners think so, and we found none that we could read.
 :::

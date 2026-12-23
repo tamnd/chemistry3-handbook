@@ -82,7 +82,7 @@ With ammonium in the place of ethanoic acid it is the other way round. The first
 
 ## Points from 1955 {#sec:abt-real}
 
-All the curves in this chapter were computed. Does a real flask obey them? In 1955 Vincent Bower and Roger Bates at the National Bureau of Standards in Washington published tables for people who needed a solution with a given pH. The tables say how much sodium hydroxide goes to 50 mL of a solution with 0.1 mol/L of the acid salt, and all of it is made up to 100 mL [@bower1955]. Read them the other way round, and they are titration curves (@fig:abt-real).
+All the curves in this chapter were computed. Does a real flask obey them? In 1955 Vincent Bower and Roger Bates at the National Bureau of Standards in Washington published tables for people who needed a solution with a given pH. The tables say how much sodium hydroxide goes to 50 mL of a solution with 0.1 mol/L of an acid salt, or of boric acid with potassium chloride, and all of it is made up to 100 mL [@bower1955]. Read them the other way round, and they are titration curves (@fig:abt-real).
 
 ::: figure fig:abt-real {fig=a1-05-real-curve-1955 width=1}
 Potassium hydrogen phthalate, potassium dihydrogen phosphate and boric acid with sodium hydroxide. The dots are the values of the tables of 1955. The lines are computed with the constants of our table. Data: [@bower1955].

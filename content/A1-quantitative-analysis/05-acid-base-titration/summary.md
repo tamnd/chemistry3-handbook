@@ -15,7 +15,7 @@ One curve, one equation, four questions. The crowd changes slowly all along the 
 - *Below* $K_\mathrm{a}c' = 10^{-8}$ do not begin. Change the crowd: a stronger partner, the question from the other side, another solvent.
 - *A dye has a window.* Each border is a pH, and each pH is a volume. So a wrong dye has an error in millilitres, and it is a bias.
 - *Two faults* make the error of an end point: acid that is left, $h/K_\mathrm{a}$, and base that is too much, $K_\mathrm{w}/(hc')$.
-- *Carbon dioxide* is an acid that comes and goes. Stop below pH 6, or drive it out, or let it disturb the standard in the same way.
+- *Carbon dioxide* is an acid that comes and goes. Stop well below pH 6, or drive it out, or let it disturb the standard in the same way.
 - *Several protons* show several cliffs only if their constants are far from each other and far from the water.
 - *When an error cannot be removed*, make it twice, and divide.
 

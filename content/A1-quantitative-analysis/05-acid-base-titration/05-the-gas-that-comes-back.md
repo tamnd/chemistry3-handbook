@@ -29,9 +29,9 @@ Does it matter for the result? That depends on two things: how much gas is there
 | $10^{-4}$ | 25.04 | +0.2 % |
 | $10^{-3}$, water that fizzed a minute ago | 25.49 | +2 % |
 
-With a strong solution, water from the air does no harm. With a thin one it does. A strong acid with 0.001 mol/L, in water that stood in air, needs 25.43 mL up to pH 8.2, and without the gas it needs 25.08 mL.
+With a strong solution, water from the air does no harm. With a thin one it does. A strong acid with 0.001 mol/L, with $10^{-5}$ mol/L of the gas in the full flask, needs 25.58 mL up to pH 8.2, and without the gas it needs 25.08 mL.
 
-And if you stop below pH 6? Then the gas is still a gas and no ion. It has taken no base, and you have no error at all [@harveyac92]. A strong acid and methyl red do not even notice the air.
+And if you stop below pH 6? Then most of the gas is still a gas and no ion, and it has taken hardly any base [@harveyac92]. At pH 6 about 31 percent of it is an ion, and at pH 5 only 4 percent. For water that fizzed a minute ago, the last row of the table, this is an error of 0.15 mL at pH 6 and of 0.02 mL at pH 5. A strong acid and methyl red do not even notice the air.
 
 So there are two ways to live with the gas. Stop at a low pH, if the cliff is high enough to allow it. Or drive the gas out: stir, wait, let a stream of clean air or nitrogen run through, or use water that was boiled and cooled. Laboratories do both.
 
