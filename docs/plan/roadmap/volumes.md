@@ -6,17 +6,17 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 
 | Level | Volumes | Pages |
 | --- | --- | --- |
-| elementary | 6 | 1,107 |
+| elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,575 |
 | undergraduate | 48 | 23,961 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 103,353 |
+| total | 248 | 103,462 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
-| [S School chemistry](S-school.md) | 25 | 7,072 |
+| [S School chemistry](S-school.md) | 25 | 7,181 |
 | [F Foundations and methods](F-foundations.md) | 16 | 7,092 |
 | [P Physical chemistry](P-physical.md) | 26 | 12,254 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,760 |
@@ -51,7 +51,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | Code | Title | Grades | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- | --- |
 | [S1](S-school.md#s1-what-things-are-made-of) | What Things Are Made Of | 1 to 2 | none |  |  | 297 |
-| [S2](S-school.md#s2-water-ice-and-steam) | Water, Ice and Steam | 1 to 2 | none |  |  | 200 |
+| [S2](S-school.md#s2-water-ice-and-steam) | Water, Ice and Steam | 1 to 2 | none |  |  | 309 |
 | [S3](S-school.md#s3-mixing-and-separating) | Mixing and Separating | 2 to 3 | S1, S2 |  |  | 140 |
 | [S4](S-school.md#s4-cooking-rusting-and-burning) | Cooking, Rusting and Burning | 3 to 4 | S3 |  |  | 150 |
 | [S5](S-school.md#s5-air-rocks-and-soil) | Air, Rocks and Soil | 3 to 4 | S3 |  |  | 150 |
