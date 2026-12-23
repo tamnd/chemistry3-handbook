@@ -138,7 +138,7 @@ This is a program of a page, and it holds a paper.
 ## What came out {#sec:onc-came-out}
 
 ::: example ex:onc-frere (Figure 2 of a paper of 2023)
-You are in the folder `examples`. You type one line, wait a second or two, and read:
+You are in the folder `examples`. You type one line, wait a few seconds, and read:
 
 ```text
 $ go run ./F5/cmd/13-rebuild
@@ -188,20 +188,38 @@ Could it have happened to you? It happens to everybody who draws a figure late i
 
 A program that only ever says "all is well" may be blind. So we break it, three times.
 
-*Another seed.* The die begins at another place, so the bags are others.
+*Another seed.* The die begins at another place, so the bags are others. The results go into a folder of their own, so that ours stay as they are.
 
 ```text
-@@SEED7@@
+$ go run ./F5/cmd/13-rebuild -seed 7 -made made/seed7
+K_M in umol/L, V in umol/L per minute, k_cat per second
+rate after 48.9 s      K_M     48.7 +- 3.6    paper 49 +- 2.7
+                       V       37.7 +- 1.5    paper 37 +- 1.3
+law after 48.9 s       K_M     29.1 +- 2.0    paper 29 +- 4
+                       V       32.3 +- 1.3    paper 33 +- 1.3
+law, whole runs        K_M     30.2 +- 2.2    paper 31 +- 3
+                       V       33.0 +- 1.4    paper 33.2 +- 1.4
+                       k_cat    918 +- 39     paper 920 +- 40
+made/seed7/table.txt: its checksum begins with 36620501, and this is not in F5/data/13-made.txt; is it another version?
 ```
 
-@@SEEDTEXT@@
+Search for the change. It is one digit: 2.3 has become 2.2. All constants are the same, because the die has nothing to do with them, and an uncertainty from 300 bags is itself a little uncertain. The four other files passed the comparison. The table did not, and the program says so. This is what a seed is for: not to make the number better, but to make it the same.
 
 *One digit in the readings.* You have seen this in @sec:onc-list. The program stops before the first step.
 
 *Another choice.* Leave out the first reading of each run, with the clock set back.
 
 ```text
-@@SKIP1@@
+$ go run ./F5/cmd/13-rebuild -skip 1 -made made/skip1
+K_M in umol/L, V in umol/L per minute, k_cat per second
+rate after 48.9 s      K_M     48.4 +- 3.6    paper 49 +- 2.7
+                       V       37.5 +- 1.6    paper 37 +- 1.3
+law after 48.9 s       K_M     28.6 +- 1.9    paper 29 +- 4
+                       V       32.0 +- 1.3    paper 33 +- 1.3
+law, whole runs        K_M     29.8 +- 2.3    paper 31 +- 3
+                       V       32.8 +- 1.4    paper 33.2 +- 1.4
+                       k_cat    911 +- 40     paper 920 +- 40
+made/skip1/rates.csv: its checksum begins with d3d10791, and this is not in F5/data/13-made.txt; is it another version?
 ```
 
 Four files of the five would be others too, since each start is another reading now. The program stops at the first one that it finds. It does not say that your choice is bad. It says that this is not the table of the book, and it leaves the thinking to you.
