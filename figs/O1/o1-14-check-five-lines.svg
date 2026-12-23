@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-14-check-five-lines from figs/O1/o1-14-check-five-lines.py, function check_five; fig:map-check-five -->
-<metadata id="m3-figure">{"name": "o1-14-check-five-lines", "source": "figs/O1/o1-14-check-five-lines.py", "function": "check_five", "labels": ["fig:map-check-five"], "sha256": "5abac23409fa658ad830b72569300bbcb1982bbb2c0e2a283d6a15fa46d4e8c8", "kind": "drawing", "alt": "Above, a chain with a branch: a carbon atom with bromine, then a CH2, then a carbon atom with two methyl groups. Its partner is an ion of two carbon atoms and a sulfur atom with a minus sign. Below stand five empty lines with the words electrons, places, charges, shape and hill."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-check-five-lines", "source": "figs/O1/o1-14-check-five-lines.py", "function": "check_five", "labels": ["fig:map-check-five"], "sha256": "17899dc4ef5b37bd1b53b4029d22c28a2d40471aa1d7c4f729c80bea177f696b", "kind": "drawing", "alt": "Above, a chain with a branch: a carbon atom with bromine, then a CH2, then a carbon atom with two methyl groups. Its partner is an ion of two carbon atoms and a sulfur atom with a minus sign. Below stand five empty lines with the words electrons, places, charges, shape and hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

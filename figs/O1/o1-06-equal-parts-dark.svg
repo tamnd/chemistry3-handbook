@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure o1-06-equal-parts-dark from figs/O1/o1-06-equal-parts-dark.py, function equal; fig:mir-equal -->
-<metadata id="m3-figure">{"name": "o1-06-equal-parts-dark", "source": "figs/O1/o1-06-equal-parts-dark.py", "function": "equal", "labels": ["fig:mir-equal"], "sha256": "b5273a43c293fe085fd1b4d0285e859fd1c5c44777a44090163d55b26e16c5de", "kind": "particles", "alt": "A field with 200 small flags. 100 point to the right and 100 to the left, in a random order. A dial beside the field has an upright line: the light is not turned."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-equal-parts-dark", "source": "figs/O1/o1-06-equal-parts-dark.py", "function": "equal", "labels": ["fig:mir-equal"], "sha256": "f2714c968b20c114b74830fda60c3f8476e938a17fc4c90952cca4c9e4159f0f", "kind": "particles", "alt": "A field with 200 small flags. 100 point to the right and 100 to the left, in a random order. A dial beside the field has an upright line: the light is not turned."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

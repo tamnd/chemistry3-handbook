@@ -9,3 +9,5 @@ doi: 10.6028/NBS.CIRC.539v3
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular539v3.pdf
 open: true
 note: Page 12 has indium. Its density from the size of the cell is 7.286 grams per cubic centimetre at 26 degrees Celsius.
+uses:
+  I1/02: The cells of sodium bromide and caesium bromide.

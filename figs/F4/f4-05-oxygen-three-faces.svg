@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="138.32pt" viewBox="0 0 386.72 138.32">
 <!-- figure f4-05-oxygen-three-faces from figs/F4/f4-05-oxygen-three-faces.py, function oxygen_three_faces; fig:ske-oxygen -->
-<metadata id="m3-figure">{"name": "f4-05-oxygen-three-faces", "source": "figs/F4/f4-05-oxygen-three-faces.py", "function": "oxygen_three_faces", "labels": ["fig:ske-oxygen"], "sha256": "3738e41dae0382335130412378eee67890d979f990820e2392cfb8d0578f4a2f", "kind": "structure", "alt": "Three skeletons with the lone pairs of oxygen. Ethanol with OH: 2 bonds and 2 pairs. Acetone with a double line to O: 2 bonds and 2 pairs. The acetate ion has one O like that of acetone, and one O with a single line, 3 pairs and a minus."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-oxygen-three-faces", "source": "figs/F4/f4-05-oxygen-three-faces.py", "function": "oxygen_three_faces", "labels": ["fig:ske-oxygen"], "sha256": "1eda533f25ed1a5a1cdce7cf8907e96e03bdb6353c42779e14d7827cd526f763", "kind": "structure", "alt": "Three skeletons with the lone pairs of oxygen. Ethanol with OH: 2 bonds and 2 pairs. Acetone with a double line to O: 2 bonds and 2 pairs. The acetate ion has one O like that of acetone, and one O with a single line, 3 pairs and a minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

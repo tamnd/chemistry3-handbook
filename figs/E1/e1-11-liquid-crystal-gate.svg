@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.34pt" height="202.89pt" viewBox="0 0 370.34 202.89">
 <!-- figure e1-11-liquid-crystal-gate from figs/E1/e1-11-liquid-crystal-gate.py, function gate; fig:led-liquid-crystal-gate -->
-<metadata id="m3-figure">{"name": "e1-11-liquid-crystal-gate", "source": "figs/E1/e1-11-liquid-crystal-gate.py", "function": "gate", "labels": ["fig:led-liquid-crystal-gate"], "sha256": "82b48d431f7423c5ee5a596b111caa16c30012cac3bfb89e23e3a949a21b43ce", "kind": "mechanism", "alt": "Two pictures of the same point. White light comes from below through a first film into a layer of long molecules. Left, no field: the molecules turn step by step from lying along the page to pointing at the reader, the light turns with them, passes the second film and a green window. Right, with a field: the molecules stand upright, the light is not turned, and the second film stops it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-liquid-crystal-gate", "source": "figs/E1/e1-11-liquid-crystal-gate.py", "function": "gate", "labels": ["fig:led-liquid-crystal-gate"], "sha256": "679cb8a7cb5f64e2b1d636ecfecc386c5385c406e40817ff4b11ed0b34baa070", "kind": "mechanism", "alt": "Two pictures of the same point. White light comes from below through a first film into a layer of long molecules. Left, no field: the molecules turn step by step from lying along the page to pointing at the reader, the light turns with them, passes the second film and a green window. Right, with a field: the molecules stand upright, the light is not turned, and the second film stops it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

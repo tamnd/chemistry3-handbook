@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e1-03-what-trials-saw from figs/E1/e1-03-what-trials-saw.py, function trials; fig:tee-trials -->
-<metadata id="m3-figure">{"name": "e1-03-what-trials-saw", "source": "figs/E1/e1-03-what-trials-saw.py", "function": "trials", "labels": ["fig:tee-trials"], "sha256": "fbaa2cd74d5afefd66888c79f3e21dd48a4038b25519dd8a2dff383e6f653f5e", "kind": "graph", "alt": "Three points with bars, left of a line at zero. 1000 to 1250 ppm against no fluoride: minus 0.28. 1450 to 1500 ppm against no fluoride: minus 0.36. The higher strength against the lower: minus 0.08, and its bar almost touches zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-what-trials-saw", "source": "figs/E1/e1-03-what-trials-saw.py", "function": "trials", "labels": ["fig:tee-trials"], "sha256": "a97292f7c1895a8a7cb1049eda93bca23473b193835c7ad882b191bd85a23dc4", "kind": "graph", "alt": "Three points with bars, left of a line at zero. 1000 to 1250 ppm against no fluoride: minus 0.28. 1450 to 1500 ppm against no fluoride: minus 0.36. The higher strength against the lower: minus 0.08, and its bar almost touches zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

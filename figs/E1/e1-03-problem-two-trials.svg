@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.95pt" height="147.67pt" viewBox="0 0 356.95 147.67">
 <!-- figure e1-03-problem-two-trials from figs/E1/e1-03-problem-two-trials.py, function trials; fig:tee-exr-trials -->
-<metadata id="m3-figure">{"name": "e1-03-problem-two-trials", "source": "figs/E1/e1-03-problem-two-trials.py", "function": "trials", "labels": ["fig:tee-exr-trials"], "sha256": "873ac7651e78dfad97373401d046a69181423a048ae0020d5dcf632b080fde02", "kind": "graph", "alt": "Four bars of new holes per child in two years. Company A: 2.0 without its paste and 1.5 with it. Company B: 0.40 without its paste and 0.28 with it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-problem-two-trials", "source": "figs/E1/e1-03-problem-two-trials.py", "function": "trials", "labels": ["fig:tee-exr-trials"], "sha256": "05b295c1a0e610dc452511a32f93ef7aeca47beae7815090bd8c538f382b7747", "kind": "graph", "alt": "Four bars of new holes per child in two years. Company A: 2.0 without its paste and 1.5 with it. Company B: 0.40 without its paste and 0.28 with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

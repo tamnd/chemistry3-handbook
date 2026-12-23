@@ -59,7 +59,7 @@ Bạn đã biết chiếc thang của D-glucose từ Chương 6. Các nhóm $\ce
 Tartaric acid (axit tactric) có trong quả nho. Công thức của nó là $\ce{HOOC-CH(OH)-CH(OH)-COOH}$. Nó có hai tâm, nên @eq:han-two-to-the-n hứa bốn dạng. @fig:han-tartaric có đủ bốn hàng chữ. Hãy tìm hai hình vẽ cùng một phân tử.
 
 ::: figure fig:han-tartaric {fig=f4-11-tartaric-three width=1}
-Bốn chữ thập của tartaric acid. Đường đứt nét ở hai hình sau chia mỗi hình thành hai nửa.
+Bốn chữ thập của tartaric acid. Đường nét đứt ở hai hình sau chia mỗi hình thành hai nửa.
 :::
 
 ::: example ex:han-tartaric (Ba tartaric acid)

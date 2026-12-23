@@ -53,7 +53,7 @@ title: Solutions
 ::: solution exr:uni-pump
 1. The minute cancels, and nothing else does. What is left is $\mathrm{mL^2\,mol/(L^2\,h)}$, and nobody can use this unit.
 2. The millilitre stands on top at the start, so it must stand below in the factor:
-$$ 2.0\,\frac{\mathrm{mL}}{\mathrm{min}} \times \frac{60\,\mathrm{min}}{1\,\mathrm{h}} \times \frac{1\,\mathrm{L}}{1000\,\mathrm{mL}} \times \frac{0.15\,\mathrm{mol}}{1\,\mathrm{L}} = 0.018\,\frac{\mathrm{mol}}{\mathrm{h}}. $$
+$$ \qty{2.0}{}\,\frac{\mathrm{mL}}{\mathrm{min}} \times \frac{60\,\mathrm{min}}{1\,\mathrm{h}} \times \frac{1\,\mathrm{L}}{1000\,\mathrm{mL}} \times \frac{\qty{0.15}{}\,\mathrm{mol}}{1\,\mathrm{L}} = \qty{0.018}{}\,\frac{\mathrm{mol}}{\mathrm{h}}. $$
 His number is too large by a million, because a factor of 1000 went the wrong way.
 3. The 0.15 mol/L. It says what is in *this* solution, and for another bottle it is another number. It may be in the chain because the solution of the pump is this one.
 :::
@@ -123,7 +123,7 @@ On your rulers the first and the fourth statement are ways, and the second and t
 1. $\dfrac{6.0 \times 10^{-3}\,\mathrm{m^3}}{1.0 \times 10^{5}\,\mathrm{m}} = 6.0 \times 10^{-8}\,\mathrm{m^2}$. A square millimetre is $10^{-6}\,\mathrm{m^2}$, so this is 0.060 mm².
 2. It is the area of the cut through the thread. The volume of a thread is its cut times its length, so the cut is volume divided by length. For a round thread $\pi d^2/4 = 0.060$ mm² gives $d = 0.28$ mm. A thread of a quarter of a millimetre along the whole way is all that the engine needs.
 3. A length divided by a volume is $1/\mathrm{length^2}$, one divided by an area. A large number means a thin thread, so it is good. For this car
-$$ \frac{100\,\mathrm{km}}{6.0\,\mathrm{L}} \times \frac{1\,\mathrm{mile}}{1.609\,\mathrm{km}} \times \frac{3.785\,\mathrm{L}}{1\,\mathrm{gallon}} = 39\,\frac{\mathrm{miles}}{\mathrm{gallon}}. $$
+$$ \frac{100\,\mathrm{km}}{\qty{6.0}{}\,\mathrm{L}} \times \frac{1\,\text{mile}}{\qty{1.609}{}\,\mathrm{km}} \times \frac{\qty{3.785}{}\,\mathrm{L}}{1\,\text{gallon}} = 39\,\frac{\text{miles}}{\text{gallon}}. $$
 :::
 
 ::: answer exr:uni-lost-heads
@@ -153,7 +153,7 @@ kg/m³, µPa s, mN/m, J/(g K), kPa, 10⁻⁹ m²/s. The head in g/L is right too
 ::: solution exr:uni-dye-line
 1. The rise is 0.82, a pure number, and the run is 5 mg/L. The slope is $0.82/(5\,\mathrm{mg/L}) = 0.164$ L/mg.
 2. The slope is $\varepsilon l$ for one milligram in a litre. Divide by the cell, and change the milligrams to moles:
-$$ \varepsilon = \frac{0.164\,\mathrm{L}}{1\,\mathrm{mg} \times 1.00\,\mathrm{cm}} \times \frac{1000\,\mathrm{mg}}{1\,\mathrm{g}} \times \frac{792.8\,\mathrm{g}}{1\,\mathrm{mol}} = 1.30 \times 10^{5}\,\frac{\mathrm{L}}{\mathrm{mol\,cm}}. $$
+$$ \varepsilon = \frac{\qty{0.164}{}\,\mathrm{L}}{1\,\mathrm{mg} \times \qty{1.00}{}\,\mathrm{cm}} \times \frac{1000\,\mathrm{mg}}{1\,\mathrm{g}} \times \frac{\qty{792.8}{}\,\mathrm{g}}{1\,\mathrm{mol}} = \qty{1.30}{} \times 10^{5}\,\frac{\mathrm{L}}{\mathrm{mol\,cm}}. $$
 It is the value of @ex:uni-absorption.
 3. The slope becomes 0.82 L/mg, because the light passes five times as many molecules. $\varepsilon$ belongs to the dye and not to the cell. A slope of a graph can change with the instrument, and a constant of a substance cannot.
 :::
@@ -164,7 +164,7 @@ It is the value of @ex:uni-absorption.
 
 ::: solution exr:uni-air-420
 1. $p/(RT) = 40.34$ mol/m³ counts the molecules of the air. Then
-$$ 40.34\,\frac{\mathrm{mol\ air}}{\mathrm{m^3}} \times \frac{420\,\mathrm{mol}\ \ce{CO2}}{10^6\,\mathrm{mol\ air}} \times \frac{44.01\,\mathrm{g}}{1\,\mathrm{mol}\ \ce{CO2}} \times \frac{1000\,\mathrm{mg}}{1\,\mathrm{g}} = 746\,\frac{\mathrm{mg}}{\mathrm{m^3}}. $$
+$$ \qty{40.34}{}\,\frac{\mathrm{mol}\ \text{air}}{\mathrm{m^3}} \times \frac{420\,\mathrm{mol}\ \ce{CO2}}{10^6\,\mathrm{mol}\ \text{air}} \times \frac{\qty{44.01}{}\,\mathrm{g}}{1\,\mathrm{mol}\ \ce{CO2}} \times \frac{1000\,\mathrm{mg}}{1\,\mathrm{g}} = 746\,\frac{\mathrm{mg}}{\mathrm{m^3}}. $$
 2. $p/(RT)$ is a law of nature with its constant. The 420 in a million and the 44.01 g/mol are properties, the first of our air and the second of the substance. Only 1000 mg/g is equal to one.
 3. The air is thinner, but its mixture is the same, so 420 in a million stays. In a cubic metre there are fewer molecules of every sort: $0.70 \times 746 = 522$ mg.
 4. $746\,\mathrm{mg/m^3} \times 40\,\mathrm{m^3} = 30$ g. This is less than one mole, in a room where all the air together has a mass of nearly fifty kilograms.
@@ -201,9 +201,9 @@ Begin with $a/b$. You know from @sec:uni-unit-of-a-constant what it is. For part
 
 ::: solution exr:uni-critical
 1. $b$ is a volume for one mole. $a/b$ is an energy for one mole. An energy per mole divided by $R$ is a temperature, and an energy per mole divided by a volume per mole is a pressure:
-$$ \frac{a}{bR} = \frac{3.66}{0.0428 \times 0.08314}\,\mathrm{K} = 1028\,\mathrm{K}, \qquad \frac{a}{b^2} = 1998\,\mathrm{bar}. $$
+$$ \frac{a}{bR} = \frac{\qty{3.66}{}}{\qty{0.0428}{} \times \qty{0.08314}{}}\,\mathrm{K} = 1028\,\mathrm{K}, \qquad \frac{a}{b^2} = 1998\,\mathrm{bar}. $$
 There is no other way. The kelvin stands only in $R$, the bar only in $a$ and $R$, and the litre always goes with the mole. These are three conditions for three powers.
-2. $304/1028 = 0.296$, and $73.8/1998 = 0.0369$.
+2. $304/1028 = 0.296$, and $73.8/1998 = 0.0369$. Your numbers are 3.4 and 27 times too large.
 3. $8/27 = 0.2963$ and $1/27 = 0.0370$, so 305 K and 74.0 bar, and $3b = 0.128$ L/mol. Now the formulas, for one mole:
 $$ \frac{RT}{V - b} - \frac{a}{V^2} = \frac{8a/(27b)}{2b} - \frac{a}{9b^2} = \frac{4a}{27b^2} - \frac{3a}{27b^2} = \frac{a}{27b^2}. $$
 This is the pressure, as it must be.
@@ -220,7 +220,7 @@ Write all three units with kg, m and s. For the length, first find the powers fo
 
 ::: solution exr:uni-size-of-an-atom
 1. The units are kg for $m$, $\mathrm{kg\,m^3/s^2}$ for $q$ and $\mathrm{kg\,m^2/s}$ for $\hbar$. For $m^a q^b \hbar^c$ the second gives $-2b - c = 0$, the kilogram $a + b + c = 0$, and the metre $3b + 2c = 1$. With $c = -2b$ the last line is $-b = 1$. So $b = -1$, $c = 2$, $a = -1$:
-$$ \frac{\hbar^2}{m\,q} = \frac{(1.0546 \times 10^{-34})^2}{9.109 \times 10^{-31} \times 2.307 \times 10^{-28}}\,\mathrm{m} = 5.29 \times 10^{-11}\,\mathrm{m}. $$
+$$ \frac{\hbar^2}{m\,q} = \frac{(\qty{1.0546}{} \times 10^{-34})^2}{\qty{9.109}{} \times 10^{-31} \times \qty{2.307}{} \times 10^{-28}}\,\mathrm{m} = \qty{5.29}{} \times 10^{-11}\,\mathrm{m}. $$
 This is 0.0529 nm, the radius of Bohr's smallest circle.
 2. $q$ divided by a length is an energy: $q \times mq/\hbar^2 = mq^2/\hbar^2 = 4.36 \times 10^{-18}$ J, or 27.2 eV. It is two times 13.6 eV. The pure number in front is one half, and the units cannot give it.
 3. The mass stands below the line. So the atom is 207 times smaller, $2.6 \times 10^{-13}$ m.
