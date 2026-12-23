@@ -17,7 +17,7 @@ def crowd(c):
     page(c, FULL, H)
     f = frame(c, (0, 40), (0, 0.42), (0.9, 1.1, 9.3, 6.2))
     f.axes("E", r"\mathrm{share\ per\ kJ/mol}", r"\mathrm{kJ/mol}", "", xticks=(0, 10, 20, 30, 40), yticks=(0, 0.1, 0.2, 0.3, 0.4), over=0.25)
-    p = lambda e, rt: math.exp(-e / rt) / rt                # noqa: E731
+    p = lambda e, rt: math.exp(-e / rt) / rt
     e = np.linspace(E0, 40, 60)
     area(c, f, [(E0, 0), *[(v, p(v, RT)) for v in e], (40, 0)], READY, 0.45)
     text(c, *f(24, 0.075), "these react", READY, "right", gap=3, size="footnotesize")

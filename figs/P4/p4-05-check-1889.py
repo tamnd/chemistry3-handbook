@@ -1,6 +1,6 @@
 """P4, Chapter 5, fig:war-check-1889. Three things and ten degrees more: a pressure, a sugar solution, a molecule."""
 
-from _p4_05 import COLD, FULL, INK, WARM, WATER, ZERO, card, cup, factor, math, page, text, tint
+from _p4_05 import COLD, FULL, INK, WARM, WATER, card, cup, factor, math, page, text, tint
 
 from chb.figlib import figure
 

@@ -5,7 +5,7 @@ from _p4_05 import COLD, LINE, WARM, WIDE, frame, math, page, text
 from chb.figlib import figure
 
 H = 2.7
-k = lambda t: 3.3 * math.exp(530 / t)                      # noqa: E731, in 1e-39 cm6/s
+k = lambda t: 3.3 * math.exp(530 / t)
 assert [f"{k(t):.1f}" for t in (270, 600)] == ["23.5", "8.0"] and f"{k(308.15) / k(298.15):.2f}" == "0.94"
 
 

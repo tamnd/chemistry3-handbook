@@ -5,7 +5,7 @@ from _p4_05 import FULL, INK, LINE, N2O5, READY, SOLID, ZERO, area, dots, frame,
 from chb.figlib import figure
 
 H = 2.8
-line = lambda t: math.exp(N2O5.ln(1 / (t + ZERO)))                                    # noqa: E731
+line = lambda t: math.exp(N2O5.ln(1 / (t + ZERO)))
 RATIO = SOLID / line(0)
 assert f"{RATIO:.2f}" == "1.05" and f"{100 * float(N2O5.u(1 / 373.15)):.0f}" == "6"
 

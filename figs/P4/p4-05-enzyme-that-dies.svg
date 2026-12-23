@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.31pt" height="193.57pt" viewBox="0 0 376.31 193.57">
 <!-- figure p4-05-enzyme-that-dies from figs/P4/p4-05-enzyme-that-dies.py, function enzyme; fig:war-enzyme -->
-<metadata id="m3-figure">{"name": "p4-05-enzyme-that-dies", "source": "figs/P4/p4-05-enzyme-that-dies.py", "function": "enzyme", "labels": ["fig:war-enzyme"], "sha256": "e388f361bcbee843352fdb43cbec4586555446261211abf40679b295c8ed324f", "kind": "graph", "alt": "Left, the speed of the enzyme against the temperature: it rises to a top near 40 degrees and then falls to almost nothing at 60. Right, the logarithm of the same speed against 1/T: a straight line in the cold, a rounded top, and a steep fall at the warm end, left."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-enzyme-that-dies", "source": "figs/P4/p4-05-enzyme-that-dies.py", "function": "enzyme", "labels": ["fig:war-enzyme"], "sha256": "0edc3e38edfa78d1492e678f728fcc0d2ff603b5b2f435683fca5ee5029f5566", "kind": "graph", "alt": "Left, the speed of the enzyme against the temperature: it rises to a top near 40 degrees and then falls to almost nothing at 60. Right, the logarithm of the same speed against 1/T: a straight line in the cold, a rounded top, and a steep fall at the warm end, left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,16 +244,16 @@
 <use xlink:href="#glyph-3-4" x="85.479" y="153.943"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-13" x="107.615" y="79.217"/>
-<use xlink:href="#glyph-3-14" x="112.366" y="79.217"/>
-<use xlink:href="#glyph-3-10" x="117.215" y="79.217"/>
-<use xlink:href="#glyph-3-11" x="119.988" y="79.217"/>
-<use xlink:href="#glyph-3-12" x="124.497" y="79.217"/>
-<use xlink:href="#glyph-3-4" x="126.859" y="79.217"/>
-<use xlink:href="#glyph-3-3" x="131.386" y="79.217"/>
+<use xlink:href="#glyph-3-13" x="125.264" y="104.984"/>
+<use xlink:href="#glyph-3-14" x="130.015" y="104.984"/>
+<use xlink:href="#glyph-3-10" x="134.864" y="104.984"/>
+<use xlink:href="#glyph-3-11" x="137.637" y="104.984"/>
+<use xlink:href="#glyph-3-12" x="142.146" y="104.984"/>
+<use xlink:href="#glyph-3-4" x="144.508" y="104.984"/>
+<use xlink:href="#glyph-3-3" x="149.035" y="104.984"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-4" x="135.448" y="79.217"/>
+<use xlink:href="#glyph-3-4" x="153.097" y="104.984"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-5" x="212.936" y="175.465"/>

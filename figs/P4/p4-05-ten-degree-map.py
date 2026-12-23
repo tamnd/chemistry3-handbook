@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 H = 2.9
 CASES = ((0, 10, COLD), (25, 35, READY), (200, 210, WARM))
-two = lambda a, b: math.log(2) * R / (1 / (a + ZERO) - 1 / (b + ZERO)) / 1e3          # noqa: E731
+two = lambda a, b: math.log(2) * R / (1 / (a + ZERO) - 1 / (b + ZERO)) / 1e3
 assert [round(two(a, b)) for a, b, _ in CASES] == [45, 53, 132]
 
 

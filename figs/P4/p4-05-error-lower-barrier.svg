@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.48pt" height="205.27pt" viewBox="0 0 298.48 205.27">
 <!-- figure p4-05-error-lower-barrier from figs/P4/p4-05-error-lower-barrier.py, function same; fig:war-error-lower-barrier -->
-<metadata id="m3-figure">{"name": "p4-05-error-lower-barrier", "source": "figs/P4/p4-05-error-lower-barrier.py", "function": "same", "labels": ["fig:war-error-lower-barrier"], "sha256": "6702fa8f2cdf377c2c6b36f2bf3565e69998738299e0b488f93a695580d9d2c3", "kind": "energy-profile", "alt": "One curve of energy along the path, from the start over a hill to the end. A thick blue curve and a thin red one lie on top of each other: 25 and 35 degrees. Two cards above the hill: 5.2 and 10 in ten billion have enough energy."}</metadata>
+<metadata id="m3-figure">{"name": "p4-05-error-lower-barrier", "source": "figs/P4/p4-05-error-lower-barrier.py", "function": "same", "labels": ["fig:war-error-lower-barrier"], "sha256": "cde39f8718bd6b7d65074a6f2174a0ac51c3f207fa6579cdb2f61e68c73089de", "kind": "energy-profile", "alt": "One curve of energy along the path, from the start over a hill to the end. A thick blue curve and a thin red one lie on top of each other: 25 and 35 degrees. Two cards above the hill: 5.2 and 10 in ten billion have enough energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,16 +154,16 @@
 <use xlink:href="#glyph-0-1" x="178.707" y="193.225"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-0-13" x="139.554" y="93.074"/>
-<use xlink:href="#glyph-0-14" x="143.708" y="93.074"/>
+<use xlink:href="#glyph-0-13" x="119.932" y="93.074"/>
+<use xlink:href="#glyph-0-14" x="124.087" y="93.074"/>
 </g>
 <g fill="#334155">
-<use xlink:href="#glyph-0-15" x="139.554" y="107.12"/>
-<use xlink:href="#glyph-0-16" x="144.128" y="107.12"/>
-<use xlink:href="#glyph-0-17" x="147.005" y="107.12"/>
-<use xlink:href="#glyph-0-18" x="149.891" y="107.12"/>
-<use xlink:href="#glyph-0-9" x="156.949" y="107.12"/>
-<use xlink:href="#glyph-0-19" x="161.452" y="107.12"/>
+<use xlink:href="#glyph-0-15" x="103.984" y="104.72"/>
+<use xlink:href="#glyph-0-16" x="108.558" y="104.72"/>
+<use xlink:href="#glyph-0-17" x="111.435" y="104.72"/>
+<use xlink:href="#glyph-0-18" x="114.321" y="104.72"/>
+<use xlink:href="#glyph-0-9" x="121.379" y="104.72"/>
+<use xlink:href="#glyph-0-19" x="125.882" y="104.72"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="40.875" y="129.397"/>

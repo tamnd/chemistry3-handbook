@@ -1,7 +1,7 @@
 """P4, Chapter 5, fig:war-sugar-of-1889. The eight sets of 1889 as lines of ln k against 1/T, shifted so that all are seen."""
 
 from _p4 import STRUT
-from _p4_05 import FULL, INK, LINE, SETS, SLOPES, ZERO, Line, dots, frame, kelvin_top, page, text
+from _p4_05 import FULL, INK, LINE, SETS, SLOPES, Line, dots, frame, kelvin_top, page, text
 
 from chb.figlib import figure
 

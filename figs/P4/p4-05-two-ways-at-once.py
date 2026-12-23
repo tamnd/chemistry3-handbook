@@ -5,9 +5,9 @@ from _p4_05 import COLD, LINE, READY, USED, WARM, WIDE, R, frame, math, page, te
 from chb.figlib import figure
 
 H, TX = 2.9, 350
-y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)          # noqa: E731, x = 1000/T; zero at the crossing
-both = lambda x: math.log(math.exp(y(50, x)) + math.exp(y(100, x)))       # noqa: E731
-w1 = lambda t: 1 / (1 + math.exp(y(100, 1000 / t) - y(50, 1000 / t)))     # noqa: E731
+y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)
+both = lambda x: math.log(math.exp(y(50, x)) + math.exp(y(100, x)))
+w1 = lambda t: 1 / (1 + math.exp(y(100, 1000 / t) - y(50, 1000 / t)))
 assert [f"{50 * w1(t) + 100 * (1 - w1(t)):.1f}" for t in (300, 325, 350, 375, 400)] == ["52.7", "60.5", "75.0", "87.9", "94.8"]
 
 

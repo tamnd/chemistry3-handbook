@@ -7,7 +7,7 @@ from chb.figlib import figure
 H = 2.7
 E0, N = 40e3, 10
 y = lambda x: -N * math.log(x) - E0 / R * x / 1e3 + N * math.log(3) + E0 / R * 3 / 1e3       # x = 1000/T, zero at 333 K
-slope = lambda t: (E0 + N * R * t) / 1e3                                                     # noqa: E731, kJ/mol
+slope = lambda t: (E0 + N * R * t) / 1e3
 assert [round(slope(t)) for t in (300, 400)] == [65, 73]
 
 

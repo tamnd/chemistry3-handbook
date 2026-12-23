@@ -5,9 +5,9 @@ from _p4_05 import COLD, FULL, LINE, READY, WARM, ZERO, R, factor, frame, math, 
 from chb.figlib import figure
 
 H, E, DH, TM = 2.9, 50, 300, 45
-rate = lambda t: factor(E, 25, t) / (1 + factor(DH, TM, t))        # noqa: E731, against the step alone at 25 °C
+rate = lambda t: factor(E, 25, t) / (1 + factor(DH, TM, t))
 top = max(range(3000, 5500), key=lambda i: rate(i / 100)) / 100
-low = lambda t: E - DH * (1 - 1 / (1 + factor(DH, TM, t)))         # noqa: E731, the slope in kJ/mol
+low = lambda t: E - DH * (1 - 1 / (1 + factor(DH, TM, t)))
 assert abs(top - 40.5) < 0.1 and f"{rate(top) / rate(25):.2f}" == "2.27" and round(low(20)) == 50 and low(55) < -220
 
 
@@ -23,11 +23,11 @@ def enzyme(c):
     c.circle(f(top, rate(top)), 0.1, n=30, color=READY, fill="white", width=1.1)
     text(c, *f(top, rate(top)), "best at 40", READY, "above", gap=5, size="footnotesize")
     text(c, *f(27, 0.3), "folded", COLD, size="footnotesize")
-    text(c, *f(50, 1.75), "unfolded", WARM, size="footnotesize")
+    text(c, *f(59, 1.25), "unfolded", WARM, size="footnotesize")
     g = frame(c, (2.98, 3.7), (-3.2, 1.9), (8.2, 0.95, 12.2, 6.2))
     g.axes("1000/T", r"\ln(\mathrm{speed})", r"\mathrm{K}^{-1}", "", xticks=(3.0, 3.2, 3.4, 3.6), yticks=(), over=0.2)
-    lg = lambda x: math.log(rate(1000 / x - ZERO))                  # noqa: E731
-    step = lambda x: -E * 1e3 / R * (x / 1e3 - 1 / (25 + ZERO))     # noqa: E731
+    lg = lambda x: math.log(rate(1000 / x - ZERO))
+    step = lambda x: -E * 1e3 / R * (x / 1e3 - 1 / (25 + ZERO))
     c.segment(g(3.25, step(3.25)), g(3.09, step(3.09)), color="muted", width=0.9, dash="dashed")
     g.curve(lg, 3.0, 3.69, color=LINE, width=1.8, n=200)
     text(c, *g(3.45, lg(3.45)), "50 kJ/mol", COLD, "above right", gap=4, size="footnotesize")

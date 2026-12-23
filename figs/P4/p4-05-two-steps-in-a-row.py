@@ -5,8 +5,8 @@ from _p4_05 import COLD, LINE, READY, USED, WARM, WIDE, R, frame, math, page, te
 from chb.figlib import figure
 
 H, TX = 2.9, 330
-y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)          # noqa: E731
-both = lambda x: -math.log(math.exp(-y(80, x)) + math.exp(-y(16, x)))     # noqa: E731
+y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)
+both = lambda x: -math.log(math.exp(-y(80, x)) + math.exp(-y(16, x)))
 
 
 def slope(t):

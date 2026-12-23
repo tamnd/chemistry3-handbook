@@ -5,7 +5,7 @@ from _p4_05 import INK, LINE, N2O5, READY, WIDE, ZERO, area, dots, frame, np, pa
 from chb.figlib import figure
 
 H = 2.7
-u = lambda t: 100 * float(N2O5.u(1 / (t + ZERO)))          # noqa: E731
+u = lambda t: 100 * float(N2O5.u(1 / (t + ZERO)))
 assert [round(u(t), 1) for t in (0, 44.4)] == [6.6, 1.8]
 
 

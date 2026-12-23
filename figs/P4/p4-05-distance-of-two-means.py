@@ -5,8 +5,8 @@ from _p4_05 import INK, READY, USED, WIDE, R, frame, page, text
 from chb.figlib import figure
 
 H = 2.5
-allm = lambda t: R * t / 1e3                                # noqa: E731
-rich = lambda t: 50 + R * t / 1e3                           # noqa: E731
+allm = lambda t: R * t / 1e3
+rich = lambda t: 50 + R * t / 1e3
 assert abs(rich(700) - allm(700) - 50) < 1e-9
 
 

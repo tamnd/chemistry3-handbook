@@ -5,8 +5,8 @@ from _p4_05 import FULL, INK, LINE, READY, ZERO, R, area, factor, frame, math, p
 from chb.figlib import figure
 
 H = 2.9
-half = lambda e: math.log10(math.log(2) / 1e13) + e * 1e3 / R / (25 + ZERO) / math.log(10)     # noqa: E731
-barrier = lambda s: (math.log10(s) - math.log10(math.log(2) / 1e13)) * R * (25 + ZERO) * math.log(10) / 1e3     # noqa: E731
+half = lambda e: math.log10(math.log(2) / 1e13) + e * 1e3 / R / (25 + ZERO) / math.log(10)
+barrier = lambda s: (math.log10(s) - math.log10(math.log(2) / 1e13)) * R * (25 + ZERO) * math.log(10) / 1e3
 MONTH = 30 * 86400
 LOW, HIGH = barrier(1), barrier(MONTH)
 assert round(LOW) == 75 and round(HIGH) == 112 and [round(factor(e, 25, 35), 1) for e in (LOW, HIGH)] == [2.7, 4.3]

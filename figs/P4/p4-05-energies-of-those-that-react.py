@@ -7,7 +7,7 @@ from chb.figlib import FILL, figure
 H, RT, E0 = 2.8, R * 298.15 / 1e3, 50.0
 assert f"{RT:.1f} {E0 + RT:.1f}" == "2.5 52.5" and f"{math.exp(E0 / RT):.0e}" == "6e+08"
 X0, Y0, KX, KY = 0.9, 1.15, 0.262, 4.3                      # cm; the axis is cut from 20 to 45
-px = lambda e: X0 + KX * (e if e <= 20 else e - 45 + 23)    # noqa: E731
+px = lambda e: X0 + KX * (e if e <= 20 else e - 45 + 23)
 
 
 @figure("p4-05-energies-of-those-that-react", size=(FULL, H), kind="graph",

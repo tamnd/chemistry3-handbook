@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 H = 2.6
 T, K = SETS[3][1:]
-speed = lambda t: K[0] * math.sqrt((t + ZERO) / (25 + ZERO))       # noqa: E731
+speed = lambda t: K[0] * math.sqrt((t + ZERO) / (25 + ZERO))
 assert round(speed(55), 1) == 10.1 and round(K[-1] / K[0]) == 51
 
 

@@ -5,8 +5,8 @@ from _p4_05 import COLD, GREY, LINE, READY, WARM, WIDE, R, frame, math, page, te
 from chb.figlib import figure
 
 H, E = 2.7, 20
-over = lambda x: -E * 1e3 / R * (x / 1e3 - 1 / 300)         # noqa: E731, ln k over the barrier; x = 1000/T
-total = lambda x: math.log(math.exp(over(x)) + math.exp(-9))        # noqa: E731
+over = lambda x: -E * 1e3 / R * (x / 1e3 - 1 / 300)
+total = lambda x: math.log(math.exp(over(x)) + math.exp(-9))
 assert total(10) - over(10) > 6 and abs(total(3) - over(3)) < 0.01
 
 

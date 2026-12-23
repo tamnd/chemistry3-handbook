@@ -23,7 +23,7 @@ def lab(c):
     m, u = L.ln(x / 1e3), L.u(x / 1e3)
     area(c, f, [*zip(x, m + u, strict=True), *zip(x[::-1], (m - u)[::-1], strict=True)], LINE, 0.75)
     c.segment(f(x[0], m[0]), f(x[-1], m[-1]), color=LINE, width=1.3)
-    y = lambda v: L.ym - 53e3 / R * (v / 1e3 - L.xm)        # noqa: E731
+    y = lambda v: L.ym - 53e3 / R * (v / 1e3 - L.xm)
     c.segment(f(3.16, y(3.16)), f(3.55, y(3.55)), color=GREY, width=1.1, dash="dashed")
     rings(c, f, L.x * 1e3, L.y, INK, 2.0)
     text(c, *f(3.24, y(3.24)), "53 kJ/mol", GREY, "right", gap=8, size="footnotesize")

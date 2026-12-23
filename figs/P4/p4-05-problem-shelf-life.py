@@ -5,7 +5,7 @@ from _p4_05 import COLD, LINE, WARM, WIDE, factor, frame, math, page, text
 from chb.figlib import figure
 
 H = 2.7
-days = lambda e, t: 90 * factor(e, t, 40)                  # noqa: E731
+days = lambda e, t: 90 * factor(e, t, 40)
 assert [round(days(e, 20), -1) for e in (75, 85, 95)] == [640, 830, 1080]
 
 

@@ -5,9 +5,9 @@ from _p4_05 import FULL, LINE, READY, USED, R, frame, math, page, text
 from chb.figlib import figure
 
 H, E1, E2, TX = 2.8, 40, 100, 350
-y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)          # noqa: E731
+y = lambda e, x: -e * 1e3 / R * (x / 1e3 - 1 / TX)
 CASES = (("side by side", 1), ("in a row", -1))
-both = lambda x, s: s * math.log(math.exp(s * y(E1, x)) + math.exp(s * y(E2, x)))             # noqa: E731
+both = lambda x, s: s * math.log(math.exp(s * y(E1, x)) + math.exp(s * y(E2, x)))
 
 
 def slope(t, s):

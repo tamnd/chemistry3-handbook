@@ -6,8 +6,8 @@ from chb.figlib import figure
 
 H = 2.5
 FIT = pl.linear_fit(N2O5.x, N2O5.y + 0.5 * np.log(N2O5.x))
-root = lambda x: FIT(x) - 0.5 * np.log(x)                  # noqa: E731
-ratio = lambda t: 100 * (math.exp(root(1 / (t + ZERO)) - N2O5.ln(1 / (t + ZERO))) - 1)                # noqa: E731
+root = lambda x: FIT(x) - 0.5 * np.log(x)
+ratio = lambda t: 100 * (math.exp(root(1 / (t + ZERO)) - N2O5.ln(1 / (t + ZERO))) - 1)
 assert f"{-FIT.slope * R / 1e3:.1f}" == "102.3" and max(abs(ratio(t)) for t in range(25, 66)) < 0.051
 assert 7 < 2 * 100 * N2O5.s < 8.5                          # the scatter, up and down: about forty times 0.2 percent
 

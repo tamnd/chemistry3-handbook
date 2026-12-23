@@ -5,7 +5,7 @@ from _p4_05 import COLD, GREY, INK, WARM, WIDE, ZERO, R, frame, math, page, tag,
 from chb.figlib import figure
 
 H, E = 2.9, 53
-share = lambda t: math.exp(-E * 1e3 / R / (t + ZERO))      # noqa: E731
+share = lambda t: math.exp(-E * 1e3 / R / (t + ZERO))
 assert [f"{share(t):.1e}" for t in (25, 35)] == ["5.2e-10", "1.0e-09"]
 path = lambda u: 24 - 44 / (1 + math.exp(-16 * (u - 0.6))) + (77 - 24 + 44 / (1 + math.exp(-16 * (0.45 - 0.6)))) * math.exp(-((u - 0.45) / 0.15) ** 2)
 
@@ -27,8 +27,8 @@ def same(c):
     x = max(range(500), key=lambda i: path(i / 500)) / 500
     c.segment(f(0.03, s), f(0.66, s), color=GREY, width=0.7, dash="dashed")
     c.arrow(f(x, s), f(x, top - 2), color=INK, width=1.1)
-    text(c, *f(x, s + 21), "53", INK, "right", gap=5)
-    text(c, *f(x, s + 9), "kJ/mol", INK, "right", gap=5, size="footnotesize")
+    text(c, *f(x, s + 21), "53", INK, "left", gap=3)
+    text(c, *f(x, s + 11), "kJ/mol", INK, "left", gap=3, size="scriptsize")
     text(c, *f(0.1, s), "start", "ink", "below", gap=7, size="footnotesize")
     text(c, *f(0.92, path(0.92)), "end", "ink", "above", gap=7, size="footnotesize")
     y = f(0, 97)[1]

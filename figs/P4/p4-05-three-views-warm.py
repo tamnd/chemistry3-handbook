@@ -23,7 +23,7 @@ def crowd(c, x0, y0, w, h, ready, colour, seed):
         y = y0 + (j + 0.5) * h / ny + rng.uniform(-0.06, 0.06)
         big = (i, j) in chosen
         a = rng.uniform(0, 2 * math.pi)
-        l = 0.45 if big else 0.27                      # noqa: E741
+        l = 0.45 if big else 0.27
         c.arrow((x, y), (x + l * math.cos(a), y + l * math.sin(a)), color=READY if big else "muted", width=1.1 if big else 0.6)
         c.circle((x, y), 0.1, n=30, color=READY if big else INK, fill=tint(READY, 0.2) if big else tint(INK, 0.75), width=0.6)
 
