@@ -2,7 +2,7 @@
 title: Air, Light and Rescue
 ---
 
-A bottle of sunflower oil stands on the window sill of a kitchen. After some months it smells like old paint. Nobody put anything in, and the cap was closed most of the time. A second bottle from the same shop stood in the cupboard, and it is still good. This is the story of the two rubber bands again. Now you have all the parts to explain both.
+A bottle of sunflower oil stands on the window sill of a kitchen. After some months it smells like old paint. Nobody eats such an oil any more. It goes into the bin in its closed bottle, and not into the sink. Nobody put anything in, and the cap was closed most of the time. A second bottle from the same shop stood in the cupboard, and it still smells fresh. This is the story of the two rubber bands again. Now you have all the parts to explain both.
 
 ## The partner that is everywhere {#sec:rad-oxygen}
 

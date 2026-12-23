@@ -6,7 +6,7 @@ You know what propene and hydrogen bromide give: 2-bromopropane, because the pro
 
 ## One bottle, two answers {#sec:rad-two-bottles}
 
-In Chicago, Morris Kharasch and Frank Mayo had the same trouble with another alkene, 3-bromoprop-1-ene, which is called allyl bromide. With hydrogen bromide it gave now 1,2-dibromopropane and now 1,3-dibromopropane. Other chemists had seen such changes too, and they blamed the solvent. In 1933 the two men printed what they had found when they changed one thing at a time [@kharaschmayo1933]. @fig:rad-story-1933 shows the heart of it, with numbers from a later page about Kharasch [@wikipediakharasch2026].
+In Chicago, Morris Kharasch and Frank Mayo had the same trouble with another alkene, 3-bromoprop-1-ene, which is called allyl bromide. It is poisonous, and so is hydrogen bromide, and only trained people work with the two, in a hood. With hydrogen bromide it gave now 1,2-dibromopropane and now 1,3-dibromopropane. Other chemists had seen such changes too, and they blamed the solvent. In 1933 the two men printed what they had found when they changed one thing at a time [@kharaschmayo1933]. @fig:rad-story-1933 shows the heart of it, with numbers from a later page about Kharasch [@wikipediakharasch2026].
 
 ::: figure fig:rad-story-1933 {fig=o1-12-story-1933 width=1}
 Allyl bromide and hydrogen bromide in closed tubes, drawn after [@wikipediakharasch2026]. For the last tube the page gives no share, so its bar has none.
@@ -14,7 +14,11 @@ Allyl bromide and hydrogen bromide in closed tubes, drawn after [@wikipediakhara
 
 Look at the times first. Without air the reaction is slow. With air it is much faster, and its product is another one. A substance that is only *there* in a small amount makes a big difference in speed, and a second small amount of something else takes the difference away again. Where have you met this? A few radicals do much, and if something catches them, it stops much. This is how a chain behaves.
 
-The oxygen itself is only the beginning of the story. An alkene that stands in air slowly takes up oxygen, and *peroxides* form, molecules with an O−O bond. A colour test showed them in the old bottles, though nobody had isolated them. So the age of a bottle decided which product came out. An O−O bond is one of the weakest bonds in organic chemistry. In a peroxide of the kind RO−OH it costs about 197 kJ/mol [@blanksby2003], less than half of a C−H bond. Warmth or light breaks it evenly, and two radicals are there.
+The oxygen itself is only the beginning of the story. An alkene that stands in air slowly takes up oxygen, and *peroxides* form, molecules with an O−O bond. A colour test showed them in the old bottles, though nobody had isolated them. So the age of a bottle decided which product came out.
+
+Such an old bottle is dangerous, because peroxides can explode. Nobody touches it or turns its cap. Everybody leaves the room and calls the person who is responsible (@sec:was-old).
+
+Why do peroxides fall apart so easily? An O−O bond is one of the weakest bonds in organic chemistry. In a peroxide of the kind RO−OH it costs about 197 kJ/mol [@blanksby2003], less than half of a C−H bond. Warmth or light breaks it evenly, and two radicals are there.
 
 An oxygen radical gains much from a hydrogen atom: the new O−H bond of an alcohol pays about 440 kJ/mol, and the H−Br bond costs 366. So the radical takes the hydrogen atom from hydrogen bromide, and a bromine atom is left:
 $$ \ce{RO^. + HBr -> ROH + Br^.}. $$
