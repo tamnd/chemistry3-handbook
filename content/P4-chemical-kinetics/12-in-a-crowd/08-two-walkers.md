@@ -10,7 +10,7 @@ Two partners stand side by side in a crowd. How often do they touch before they 
 
 ::: lab lab:cro-two-walkers (Two walkers on squared paper) {kind=activity materials=none}
 
-You need squared paper, a pencil and a phone that throws dice. An hour is enough for twenty games. With real dice, no child under six is in the room, because a small child can choke on a dice, and you count the dice at the end.
+You need squared paper, a pencil and a phone that throws dice. An hour is enough for twenty games. With real dice, no child under six is in the room, because a small child can choke on one, and you count the dice at the end.
 
 ::: figure fig:cro-lab-walkers {fig=p4-12-lab-two-walkers width=1}
 The start, the six results of a throw, and the end of a game. Two walkers touch when their squares have a side in common.
@@ -42,8 +42,8 @@ Do your own work first. @fig:cro-lab-example has twenty games of a program.
 Twenty games played by a program, sorted by the number of touches after the start. Simulated.
 :::
 
-With these rules one can compute what comes out in the long run. The mean is 1.7 strokes in a game, and a game has 6.8 turns. In 36 of 100 games there is no stroke at all. So most visits are short, and a few are long: the spread of the strokes is 2.2, larger than the mean. Your mean of twenty games will lie between about 1.2 and 2.2 in two of three cases. This is not a poor lab. It is what chance does with twenty games.
+With these rules one can compute what comes out in the long run. The mean is 1.7 strokes in a game, and a game has 6.8 turns. In 37 of 100 games there is no stroke at all. So most visits are short, and a few are long: the spread of the strokes is 2.2, larger than the mean. Your mean of twenty games will lie between about 1.2 and 2.2 in two of three cases. This is not a poor lab. It is what chance does with twenty games.
 
-Now think about the thicker paper. If each step is made only half as often, each game has about twice as many turns, and about twice as many strokes. But the *way* of the two walkers, drawn on the paper, is the same as before. It takes longer, and that is all. In a thick liquid a visit is long, visits are rare, and the two cancel for a slow act. This is why the slow partner of @ex:cro-way-and-act did not notice the liquid.
+Now think about the thicker paper. If each step is made only half as often, a game has nearly twice as many turns, 12.7 in place of 6.8. And it has more than twice as many strokes, 3.9 in place of 1.7. But the *way* of the two walkers, drawn on the paper, is the same as before. It takes longer, and that is all. In a thick liquid a visit is long, visits are rare, and the two cancel for a slow act. This is why the slow partner of @ex:cro-way-and-act did not notice the liquid.
 
 **What this lab leaves out.** On paper a walker has two directions to get lost in, and in a liquid it has three. With the same rules in space the mean falls from 1.7 strokes to 0.8. So flat walkers come back *more often* than molecules do. There is something to it in nature too: partners that sit in a membrane or on a surface find each other again and again. Next, our rule ends the visit at 4 squares, and a real pair may come back from any distance. And last, a real cage has walls. A walker here has free squares on all sides, and a molecule must wait until a neighbour moves. So the hundred bumps of @ex:cro-visits are mostly bumps *between two steps*, and this game does not count them.

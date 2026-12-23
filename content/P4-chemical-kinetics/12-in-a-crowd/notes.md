@@ -5,10 +5,10 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Marian Smoluchowski died of dysentery in Kraków in September 1917, at the age of 45 [@wikipediasmoluchowski2026]. The paper with the stream to a ball came out in print after that, with the date of 1918. It was about gold. Richard Zsigmondy had counted grains of gold that clump in water, and the formulas fitted his counts. In the summary Smoluchowski looks at molecules only at the end, and there he says that in a chemical reaction no more than a tiny part of the hits leads to a union [@smoluchowski1918]. He built the speed limit and did not think that a reaction would ever reach it.
+Marian Smoluchowski died of dysentery in Kraków in September 1917, at the age of 45 [@wikipediasmoluchowski2026]. His paper with the stream to a ball stands in the volume of its journal for 1918. It was about gold. Richard Zsigmondy had counted grains of gold that clump in water, and the formulas fitted his counts. In the summary Smoluchowski looks at molecules only at the end, and there he says that in a chemical reaction no more than a tiny part of the hits leads to a union [@smoluchowski1918]. He built the speed limit, and this summary does not think of a reaction that reaches it.
 :::
 
-The other end of the story is a method. In the 1950s nobody could measure how fast $\ce{H3O+}$ and $\ce{OH-}$ meet. You cannot mix two solutions in a nanosecond. Manfred Eigen did not mix them. He took water, in which both are always there, and pushed the balance a little with a pulse of electric field. Then he watched it come back. In his lecture of 1967 he names those on whose ideas the limit stands: Smoluchowski, Langevin, Onsager and Debye [@eigen1967, page 170]. Chapter 13 has his method.
+The other end of the story is a method. For a long time nobody could measure how fast $\ce{H3O+}$ and $\ce{OH-}$ meet. You cannot mix two solutions in a nanosecond. Manfred Eigen did not mix them. He took water, in which both are always there, and pushed the balance a little with a pulse of electric field. Then he watched it come back. In his lecture of 1967 he names those on whose ideas the limit stands: Smoluchowski, Langevin, Onsager and Debye [@eigen1967, page 170]. Chapter 13 has his method.
 
 For the cage we have two years and two pairs of names: Franck and Rabinowitch in 1934 and Rabinowitch and Wood in 1936 [@franck1934; @rabinowitch1936]. We read the records and not the papers.
 

@@ -12,7 +12,7 @@ No clever molecule, no catalyst and no enzyme gets past this limit, as long as i
 
 ## A stream to a ball {#sec:cro-stream}
 
-Marian Smoluchowski found the way in 1917, and he was not thinking of molecules. He wanted to know how fast grains of gold in water clump together. The summary of his paper gives the picture: each grain has a ball of attraction round it, and as soon as another grain enters this ball, the two stay together for ever [@smoluchowski1918].
+Marian Smoluchowski found the way in his last years, and he was not thinking of molecules. He wanted to know how fast grains of gold in water clump together. The summary of his paper gives the picture: each grain has a ball of attraction round it, and as soon as another grain enters this ball, the two stay together for ever [@smoluchowski1918].
 
 Do the same with one molecule A. Hold it still, and draw a ball with the radius $d$ round its centre. The distance $d$ is the one at which A and B touch, centre to centre. Each B that reaches the ball is gone at once. So there is no B at the ball, and far away its concentration is $c$. In between there is a slope, and down a slope there runs a stream (@fig:cro-stream).
 
