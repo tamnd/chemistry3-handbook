@@ -26,7 +26,7 @@ def circles(c):
             c.path([m] + pts, closed=True, color=colour, width=1.0, fill=tint(colour, 0.7))
             q = math.radians(at - turn / 2)
             d = 0.52 * r if s > 30 else 0.58 * r
-            c.text((m[0] + d * math.cos(q), m[1] + d * math.sin(q)), name, size="footnotesize")
+            c.text((m[0] + d * math.cos(q), m[1] + d * math.sin(q)), name, size="scriptsize" if s < 20 else "footnotesize")
             at -= turn
         c.text((m[0], 0.95), STRUT + a)
         c.text((m[0], 0.5), STRUT + b)
