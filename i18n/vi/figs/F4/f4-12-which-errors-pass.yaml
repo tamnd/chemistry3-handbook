@@ -1,0 +1,5 @@
+"wrong digits": "số cách viết sai"
+"check": "kiểm tra"
+"place, counted from the right": "vị trí, đếm từ bên phải"
+"dark, with the number on top: passes the test": "đậm, số ghi ở trên: qua được phép kiểm tra"
+"Eight bars, one for each place from the right. The check digit and the places 1, 3 and 7 have no slip that passes. At place 2 there are 60 of 540, at place 4 50 of 519, at place 5 153 of 338 and at place 6 25 of 219.": "Tám cột, mỗi cột cho một vị trí tính từ bên phải. Chữ số kiểm tra và các vị trí 1, 3 và 7 không để lọt lỗi nào. Ở vị trí 2 lọt 60 trong 540, ở vị trí 4 lọt 50 trong 519, ở vị trí 5 lọt 153 trong 338 và ở vị trí 6 lọt 25 trong 219."

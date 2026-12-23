@@ -1,0 +1,12 @@
+key: soderberg2022elimination
+type: web
+authors: [Tim Soderberg]
+title: "Biological Elimination Reactions"
+publisher: "LibreTexts, Organic Chemistry (Morsch et al.)"
+year: 2022
+url: "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_(Morsch_et_al.)/11%3A_Reactions_of_Alkyl_Halides-_Nucleophilic_Substitutions_and_Eliminations/11.11%3A_Biological_Elimination_Reactions"
+accessed: 2026-12-23
+open: true
+note: "Last changed on 24 September 2022, licence CC BY-SA 4.0. Enzymes that take a group and a proton away, and how far the bond to the leaving group is open."
+uses:
+  - "O1/09: The loss of water on the way to histidine."
