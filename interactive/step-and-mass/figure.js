@@ -32,11 +32,11 @@ chbFigure("step-and-mass", (function () {
       for (k = 0; k < 3; k++) {
         out.push('<line stroke-width="' + (k === v.after ? 2.2 : 1) + '" style="' + ink("stroke", WATER) + ";stroke-opacity:" + (k === v.after ? 1 : 0.45) + '" x1="' + X0 +
           '" y1="' + t.f2(Y(share(1, k))) + '" x2="' + X1 + '" y2="' + t.f2(Y(share(100, k))) + '"/>');
-        out.push(text("num", X(1.25), Y(share(1.25, k)) - 7, (vi ? "vạch " : "step ") + t.num(Math.pow(10, -k), k) + " g", "start"));
+        out.push(text("num", X(1.25), Y(share(1.25, k)) - 7, (vi ? "bước số " : "step ") + t.num(Math.pow(10, -k), k) + " g", "start"));
       }
       out.push('<path class="ref" d="M' + t.f2(X(v.mass)) + " " + Y0 + "V" + t.f2(Y(m.share)) + '"/>');
       out.push('<circle r="4.4" style="' + ink("fill", m.say === "coarse" ? PUSH : WATER) + '" cx="' + t.f2(X(v.mass)) + '" cy="' + t.f2(Y(m.share)) + '"/>');
-      out.push(text("lab", X0 - 30, 14, vi ? "phần bị che mất, theo %" : "share that is hidden, in %", "start"));
+      out.push(text("lab", X0 - 30, 14, vi ? "phần bị giấu đi, %" : "share that is hidden, in %", "start"));
       out.push(text("lab", X1, Y0 + 31, vi ? "khối lượng, g" : "mass, g", "end"));
       return out.join("");
     },

@@ -1,0 +1,51 @@
+# F5, chapter 2. The reader plants one of eight mistakes and sees which lamps turn red, with the six chosen tests or with five more at the
+# edges. The answers come from examples/F5/cmd/02-plant. The still picture is figs/F5/f5-02-break.py (f5-02-plant-a-bug).
+inputs:
+  - key: which
+    label: {en: "Planted mistake (0 is none)", vi: "Lỗi cài vào (0 là không có)"}
+    min: 0
+    max: 8
+    step: 1
+    start: 1
+  - key: set
+    label: {en: "Five more tests at the edges (0 no, 1 yes)", vi: "Thêm năm phép thử ở biên (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: tests
+    label: {en: "Tests", vi: "Số phép thử"}
+    unit: ""
+    digits: 0
+  - key: red
+    label: {en: "Red lamps", vi: "Số đèn đỏ"}
+    unit: ""
+    digits: 0
+say:
+  right:
+    en: "This is the good program. All lamps are green, and you do not know yet if they work."
+    vi: "Đây là chương trình đúng. Mọi đèn đều xanh, và bạn chưa biết chúng có hoạt động không."
+  seen:
+    en: "The mistake is seen. Now put the sign back."
+    vi: "Lỗi đã bị phát hiện. Giờ hãy trả lại dấu cũ."
+  missed:
+    en: "All lamps are green, and the program is wrong. Which test is missing? Then add the five tests at the edges."
+    vi: "Mọi đèn đều xanh mà chương trình thì sai. Thiếu phép thử nào? Sau đó hãy thêm năm phép thử ở biên."
+  never:
+    en: "No test can see this one. It would need a symbol whose second letter is z, and no element has one."
+    vi: "Không phép thử nào thấy được lỗi này. Phải có một kí hiệu mà chữ thứ hai là z, và không nguyên tố nào có."
+# From the output of the program: 9*n is seen by sugar and by Na2SO4*10H2O, the lost 9 only by C8H9NO2, the last mistake by none.
+checks:
+  - in: {which: 1, set: 0}
+    out: {tests: 6, red: 1, say: seen}
+  - in: {which: 1, set: 1}
+    out: {tests: 11, red: 2, say: seen}
+  - in: {which: 2, set: 0}
+    out: {tests: 6, red: 0, say: missed}
+  - in: {which: 2, set: 1}
+    out: {tests: 11, red: 1, say: seen}
+  - in: {which: 8, set: 1}
+    out: {tests: 11, red: 0, say: never}
+  - in: {which: 0, set: 0}
+    out: {tests: 6, red: 0, say: right}

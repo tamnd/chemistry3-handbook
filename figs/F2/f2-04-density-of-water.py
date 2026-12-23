@@ -12,7 +12,7 @@ from chb.figlib import physics as ph
             "Dots mark 0.9991 at 15 degrees, 0.9982 at 20, 0.9978 at 22 and 0.9970 at 25 degrees.")
 def density_of_water(c):
     f = ph.Frame(c, (0, 30), (0.995, 1.0005))
-    f.axes("temperature / °C", "density / (g/mL)", xticks=[0, 5, 10, 15, 20, 25, 30], yticks=[0.995, 0.996, 0.997, 0.998, 0.999, 1.0],
+    f.axes(r"\text{temperature / °C}", r"\text{density / (g/mL)}", xticks=[0, 5, 10, 15, 20, 25, 30], yticks=[0.995, 0.996, 0.997, 0.998, 0.999, 1.0],
            yticklabels=["0.995", "0.996", "0.997", "0.998", "0.999", "1.000"], over=(0.8, 0.0002))
     f.curve(water, 0, 30, color=WATER, width=1.6)
     for t in (15, 20, 22, 25):

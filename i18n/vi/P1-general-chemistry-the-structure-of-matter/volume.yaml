@@ -5,7 +5,7 @@ description: >-
 slug: general-chemistry-the-structure-of-matter
 level: undergraduate
 year: 1
-budget: 832
+budget: 808
 prerequisites: [S18]
 math3: []
 phys3: []
@@ -29,6 +29,6 @@ chapters:
   - 13-the-crowd-in-the-box
   - 14-sticky-molecules
 source: content/P1-general-chemistry-the-structure-of-matter/volume.yaml
-source_hash: db440aa6
+source_hash: 573a8419
 translator: agent:vi-2026-12
 reviewed_by: ""
