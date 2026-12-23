@@ -1,7 +1,7 @@
 ---
 title: Đếm trước khi vẽ
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/05-skeletons/05-count-before-you-draw.md
-source_hash: b880caba
+source_hash: 921bd50f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Vậy những hydrogen vắng mặt giống như một tờ hoá đơn. Thiếu 
 
 Từ này đến từ ý nghĩ rằng hexane đã chứa đầy hydrogen, đã *bão hoà*. Tiếng Việt còn có một chữ ngắn hơn cho cùng ý ấy: một hydrocarbon như hexane gọi là hydrocarbon *no*. Khi có cả nitơ và oxygen thì số hydrogen lớn nhất là bao nhiêu?
 
-::: derivation der:ske-unsaturation (Từ công thức ra số vòng và số liên kết thêm) {lean="none: một phép đếm liên kết"}
+::: derivation der:ske-unsaturation (Từ công thức ra số vòng và số liên kết thêm)
 Một phân tử có $C$ carbon, $N$ nitơ, $O$ oxygen, $X$ nguyên tử halogen và $H$ hydrogen. Carbon có bốn liên kết, nitơ ba, oxygen hai, còn hydrogen và các halogen có một.
 
 1. *Chỉ có carbon, không có vòng, toàn liên kết đơn.* Giữ $C$ carbon lại với nhau là $C - 1$ liên kết, mỗi carbon sau carbon thứ nhất cần một. Tất cả các carbon có $4C$ liên kết để cho đi, và mỗi liên kết giữa chúng dùng mất hai. Vậy còn lại $4C - 2(C - 1) = 2C + 2$ cho hydrogen. Có nhánh cũng không thay đổi gì, vì số vạch vẫn thế.
@@ -38,6 +38,10 @@ Một phân tử có $C$ carbon, $N$ nitơ, $O$ oxygen, $X$ nguyên tử halogen
 
 Số hydrogen vắng mặt là $2C + 2 + N - X - H$, và một nửa của số ấy là
 $$ \text{số vòng} + \text{số liên kết thêm} = \frac{2C + 2 + N - H - X}{2}. $$ {#eq:ske-unsaturation}
+:::
+
+::: lean der:ske-unsaturation
+**Máy tính đã kiểm tra điều này.** Lean đã kiểm tra @eq:ske-unsaturation cho mọi phân tử mà mỗi nguyên tử có đúng số liên kết nêu ở đây. Số vòng được đếm là số vạch phải cắt cho đến khi không còn vòng nào mà phân tử vẫn là một khối liền. Điện tích, và các nguyên tử có số liên kết khác, không nằm trong chứng minh.
 :::
 
 Oxygen không có mặt trong kết quả. Thoạt nhìn tưởng là sai, nhưng bước 2 là lí do vì sao không sai. Lưu huỳnh có hai liên kết cũng vậy.

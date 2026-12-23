@@ -18,7 +18,7 @@ The number 13,597 is right. It stands on the upper scale and was read as if it s
 
 How do you get from the upper scale to the lower one? You may remember "times 0.45 or divided by 0.45", but which of the two? You need no rule for it, because the units decide.
 
-::: derivation der:usi-factor-one (Why a conversion factor changes nothing)
+::: derivation der:usi-factor-one (Why a conversion factor changes nothing) {lean="none: a proof would only divide a number by itself"}
 A pound is defined by the kilogram, and the number is exact [@thompson2008, Appendix B.8]:
 $$ 1\ \mathrm{lb} = \qty{0.45359237}{kg}. $$
 Left and right is the same mass. Divide both sides by it, once written as 1 lb and once as 0.45359237 kg:

@@ -1,0 +1,41 @@
+# P4, chapter 11. The reader moves the pressure over four powers of ten. The line is Kp/(1 + Kp), and its slope on these axes is 1/(1 + Kp),
+# the order. The still picture is figs/P4/p4-11-surface-fill-dial.py.
+inputs:
+  - key: e
+    label: {en: "Pressure: the power of ten of <var>Kp</var>", vi: "Áp suất: số mũ của mười trong <var>Kp</var>"}
+    min: -2
+    max: 2
+    step: 0.1
+    start: -1.5
+readout:
+  - key: kp
+    label: {en: "<var>Kp</var>", vi: "<var>Kp</var>"}
+    digits: 2
+  - key: theta
+    label: {en: "Full places, percent", vi: "Số chỗ đã đầy, phần trăm"}
+    digits: 0
+  - key: order
+    label: {en: "Order in the gas, the slope", vi: "Bậc theo khí, tức độ dốc"}
+    digits: 2
+say:
+  empty:
+    en: "The surface is nearly empty. Each molecule that lands finds a place, and the order is near one."
+    vi: "Bề mặt gần như trống. Phân tử nào đáp xuống cũng tìm được chỗ, và bậc gần bằng một."
+  between:
+    en: "In between. A few readings here look like a power law with the order {order}, and it is no law of its own."
+    vi: "Ở khoảng giữa. Vài số đo ở đây trông như định luật luỹ thừa với bậc {order}, nhưng đó không phải một định luật riêng."
+  full:
+    en: "The surface is nearly full. More gas only makes the queue longer, and the order is near zero."
+    vi: "Bề mặt gần như đầy. Thêm khí chỉ làm hàng chờ dài hơn, và bậc gần bằng không."
+# By hand at 0: Kp = 1, half of the places, order one half.
+checks:
+  - in: {e: -2}
+    out: {kp: 0.01, theta: 0.9900990099009901, order: 0.9900990099009901, say: empty}
+  - in: {e: -1}
+    out: {kp: 0.1, theta: 9.09090909090909, order: 0.9090909090909091, say: empty}
+  - in: {e: 0}
+    out: {kp: 1, theta: 50.0, order: 0.5, say: between}
+  - in: {e: 0.5}
+    out: {kp: 3.1622776601683795, theta: 75.97469266479578, order: 0.2402530733520421, say: between}
+  - in: {e: 2}
+    out: {kp: 100, theta: 99.00990099009901, order: 0.009900990099009901, say: full}
