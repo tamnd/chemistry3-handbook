@@ -21,11 +21,11 @@ PROTEIN_MASS, PROTEIN_RESIDUES = 33000.0, 300        # g/mol, residues: a mean p
 WATER_MASS = 18.015                      # g/mol
 PROTEIN_VOLUME = 0.73                    # cm³ for 1 g of a folded protein, about: gives the diameter of 4.2 nm
 
-# Table C: pKa of the free amino acids at 25 °C. The writer of Chapter 3 compares them with a second table. Do not mix the rows of two
-# tables in one computation
-ACID_END = {"Gly": 2.35, "Ala": 2.35, "Asp": 1.99}
-AMINO_END = {"Gly": 9.78, "His": 9.33, "Lys": 9.06}
-SIDE = {"Asp": 3.67, "Glu": 4.25, "His": 6.54, "Cys": 8.14, "Tyr": 10.13, "Lys": 10.40, "Arg": 12.3}
+# Table C: pKa at 25 °C, in two sets that must not be mixed. CHAIN is for a chain of amino acids: Thurlkill and others (2006), measured in
+# short chains of alanine, and 12.3 for Arg. FREE is for one amino acid without a chain: (acid end, amino end) or (acid end, amino end,
+# side chain), from the table "Proteinogenic amino acid" of Wikipedia
+CHAIN = {"acid end": 3.67, "Asp": 3.67, "Glu": 4.25, "His": 6.54, "amino end": 8.00, "Cys": 8.55, "Tyr": 9.84, "Lys": 10.40, "Arg": 12.3}
+FREE = {"Gly": (2.35, 9.78), "Asp": (1.88, 9.60, 3.65), "Glu": (2.19, 9.67, 4.25), "His": (1.82, 9.17, 6.00), "Lys": (2.18, 8.95, 10.53)}
 PLUS_WHEN_FULL = ("His", "Lys", "Arg")   # the others are neutral with the proton and negative without it
 GROUP = {**dict.fromkeys(("Ala", "Val", "Leu", "Ile", "Met", "Phe", "Trp", "Pro"), "oily"),
          **dict.fromkeys(("Ser", "Thr", "Asn", "Gln", "Cys", "Tyr", "His"), "polar"),
@@ -80,14 +80,14 @@ def with_proton(ph, pka):
 
 
 def charge(chain, ph):
-    """The mean charge of a peptide at one pH. chain is a list of names of three letters, from the amino end to the acid end, or one name
-    for a free amino acid. The groups count as if each were by itself. His-Glu-Lys-Ala gives +0.25 at pH 7."""
-    chain = [chain] if isinstance(chain, str) else list(chain)
-    z = with_proton(ph, AMINO_END[chain[0]]) - 1 + with_proton(ph, ACID_END[chain[-1]])
-    for name in chain:
-        if name in SIDE:
-            z += with_proton(ph, SIDE[name]) - (name not in PLUS_WHEN_FULL)
-    return z
+    """The mean charge at one pH: of a peptide, for a list of names of three letters from the amino end to the acid end (the set CHAIN), or
+    of a free amino acid, for one name (the set FREE). The groups count as if each were by itself. His-Glu-Lys-Ala gives +0.17 at pH 7."""
+    if isinstance(chain, str):
+        acid, amino, *side = FREE[chain]
+        groups = [(acid, 1), (amino, 0)] + [(pka, chain not in PLUS_WHEN_FULL) for pka in side]
+    else:
+        groups = [(CHAIN["acid end"], 1), (CHAIN["amino end"], 0)] + [(CHAIN[n], n not in PLUS_WHEN_FULL) for n in chain if n in CHAIN]
+    return sum(with_proton(ph, pka) - minus for pka, minus in groups)
 
 
 def isoelectric(chain):
