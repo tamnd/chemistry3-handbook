@@ -61,9 +61,9 @@ You know it from a car. The passenger sees another speed on the dial than the dr
 A cylinder for 100 mL is 28 mm wide inside, so its middle is 14 mm behind the front wall. By how much is the reading wrong?
 
 The line of sight falls by $\tan 20° = 0.364$ mm for each millimetre that it goes forward. So it crosses the front wall too high by
-$$ \Delta h = \qty{14}{mm} \times 0.364 = \qty{5.1}{mm}. $$
+$$ \Delta h = \qty{14}{mm} \times \qty{0.364}{} = \qty{5.1}{mm}. $$
 One millimetre of this cylinder is a disc of water, 28 mm wide. It holds $\pi \times 28^2/4 = 616$ mm³, or 0.62 mL. The reading is wrong by
-$$ \Delta V = 5.1 \times \qty{0.616}{mL} = \qty{3.1}{mL}. $$
+$$ \Delta V = \qty{5.1}{} \times \qty{0.616}{mL} = \qty{3.1}{mL}. $$
 Of the three guesses it was 3 mL. That is three lines of the scale, and it takes no more than standing up.
 :::
 
