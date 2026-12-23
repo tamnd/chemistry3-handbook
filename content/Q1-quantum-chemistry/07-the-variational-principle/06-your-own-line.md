@@ -12,7 +12,7 @@ How near to the lowest level does a curve come that a person draws by feeling? A
 
 ::: lab lab:gue-your-own-line (Your own line) {kind=activity materials=none}
 
-1. *Draw.* The box is 10 squares wide. Draw any curve from the left wall to the right wall. It is zero at both walls and has no jumps. You may use @fig:gue-lab-grid.
+1. *Draw.* The box is 10 squares wide. Draw any curve from the left wall to the right wall. It is zero at both walls, has no jumps and does not start straight up. You may use @fig:gue-lab-grid.
 2. *Read.* Write down the height $y$ at each of the 11 lines, from line 0 to line 10. The first and the last height are 0. Any unit will do.
 3. *Steps.* Write the difference $d$ from each height to the next. There are 10 steps. Test them: with their signs they add up to zero.
 4. *Two sums.* Add the squares of the ten steps, $\sum d^2$. Add the squares of the heights, $\sum y^2$.

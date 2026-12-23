@@ -18,7 +18,7 @@ That the higher eigenvalues of the matrix are bounds too is the subject of a pap
 
 ## Our numbers
 
-All energies of this chapter are our own computations. The sums of bells were tuned by a program, and a second program found the same energies with other steps. For the box with the step we solved the equation itself as well, from the two sines that must fit together at the step. The matrix with 12 blocks agrees with it to 0.0001 $E_1$. The two bells of @ex:gue-two-bells were computed in both ways of @sec:gue-overlap. The program and the tables are in the data folder `trial-energies`.
+All energies of this chapter are our own computations. The sums of bells were tuned by a program, and a second program found the same energies with other steps. For the box with the step we solved the equation itself as well, from two pieces that must fit together at the step. For the lowest level these are a sine on the left and a dying curve on the right. From the second level on both are sines. The matrix with 12 blocks agrees with it to 0.0001 $E_1$. The two bells of @ex:gue-two-bells were computed in both ways of @sec:gue-overlap. The program and the tables are in the data folder `trial-energies`.
 
 ## One open question
 

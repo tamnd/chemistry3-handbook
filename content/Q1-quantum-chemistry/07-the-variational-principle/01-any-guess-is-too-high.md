@@ -24,7 +24,7 @@ $$ 0 = \int \phi'^2\,\mathrm{d}x + \int \phi\,\phi''\,\mathrm{d}x. $$
 *Step 3. Read it.* So $-\int\phi\,\phi''\,\mathrm{d}x = \int\phi'^2\,\mathrm{d}x$. The left side is what the operator of the motion needs. The right side is the area under the square of the slope.
 :::
 
-A steep curve is an expensive curve. That is the picture of Chapter 1 in a new form: a small room means steep walls of the wave, and steep walls mean energy. Now divide by the lowest level of the box, $E_1 = h^2/(8mL^2)$. All constants go away, and what is left is a number that you can take from a drawing:
+A steep curve is an expensive curve. That is the picture of Chapter 1 in a new form: a small room means steep walls of the wave, and steep walls mean energy. So a trial function must not start straight up at a wall, as a half circle does. The area under the square of its slope has no limit. Now divide by the lowest level of the box, $E_1 = h^2/(8mL^2)$. All constants go away, and what is left is a number that you can take from a drawing:
 $$ \frac{E}{E_1} = \frac{L^2}{\pi^2}\,\frac{\int \phi'^2\,\mathrm{d}x}{\int \phi^2\,\mathrm{d}x}. $$ {#eq:gue-steepness}
 
 ::: figure fig:gue-energy-of-a-curve {fig=q1-07-energy-of-a-curve width=1}
@@ -81,6 +81,8 @@ The tent as a sum of the states of the box. Left: the chance of each level. Righ
 
 Look at what the four steps did *not* use. They never used that there is a box. They need only an operator of the energy with a lowest level and a complete set of states. So the result holds for the friend with her uneven floor, for hydrogen, for helium and for a molecule.
 
+An atom has one more thing to count. Hydrogen also has free states above zero, and they belong to its complete set. There the sum of step 2 goes over into an area. All free states lie above the lowest level too, so the signs of step 4 stay as they are.
+
 ::: law law:gue-variational (The variational principle) {evidence=lab:gue-bells-for-hydrogen lean="none: the four steps of der:gue-variational for a finite set of states; planned for the Lean phase of the volume"}
 The average energy of every trial function lies at the lowest level of the system or above it:
 $$ E[\phi] = \frac{\int \phi\,\hat H\phi\,\mathrm{d}\tau}{\int \phi^2\,\mathrm{d}\tau} \ge E_1. $$ {#eq:gue-variational}
@@ -97,7 +99,7 @@ Read the fine print as well, because each line of it has caught somebody.
 
 ::: check chk:gue-below
 1. Four students compute the energy of four trial functions for a box with $E_1$ = 0.376 eV. They get 0.41, 0.377, 0.36 and 3.4 eV. Which number is certainly wrong? Which could be right although it looks silly?
-2. A curve is the right function plus another state, with the shares $c_1^2$ = 0.90 and $c_4^2$ = 0.10. What is its energy in units of $E_1$?
+2. A curve is the right function plus another state, with the chances $c_1^2$ = 0.90 and $c_4^2$ = 0.10. What is its energy in units of $E_1$?
 3. In @fig:gue-under-the-line there are three curves and three bars. Which bar cannot belong to any curve?
 4. Why does the principle say nothing about the curve $\phi = 1$ from wall to wall, which jumps to zero at the walls?
 :::
@@ -143,7 +145,7 @@ Left: the right function with a tenth of state 2, 3 or 10 added. Right: the erro
 :::
 
 ::: pitfall pit:gue-square-only (The square needs the right centre)
-The rule of the square holds for the energy and for the states of the energy. It does not hold for other averages. The average *place* of the electron changes in step with $\epsilon$, and not with its square. @sec:gue-what-energy-hides shows what this does.
+The rule of the square holds for the energy and for the states of the energy. It does not hold for other averages. With a little of state 2 mixed in, the average *place* of the electron moves in step with $\epsilon$, and not with its square. @sec:gue-what-energy-hides shows what this does.
 :::
 
 ::: check chk:gue-square

@@ -28,7 +28,7 @@ The same functions and two questions. For one to six bells: the error of the ene
 
 The far tail is a second such place. The electron is seldom there, and the energy hardly cares. But two atoms that come near each other touch first with their tails.
 
-And the center can be wrong as well. Here is a case with two curves that you can compute yourself.
+And the middle can be wrong as well. Here is a case with two curves that you can compute yourself.
 
 ::: example ex:gue-two-guesses (The lower energy loses)
 Two guesses for the plain box. A is $\psi_1 + 0.1\,\psi_2$ and B is $\psi_1 + 0.05\,\psi_{10}$. The electron of the true state is on the left in 50 percent of all measurements.
@@ -38,7 +38,7 @@ Two guesses for the plain box. A is $\psi_1 + 0.1\,\psi_2$ and B is $\psi_1 + 0.
 *The chance to be on the left.* For A it is $\tfrac12 + 2 \times 0.1 \times 0.4244/1.01 = 0.584$. For B the area under $\psi_1\psi_{10}$ on the left is 0.0643, and the chance is $\tfrac12 + 2 \times 0.05 \times 0.0643/1.0025 = 0.506$. Now B is much better.
 :::
 
-So a guess can win with its energy and lose with everything else. The error of the energy goes with the square of the wrong share. The error of the place goes with the share itself (@fig:gue-two-guesses). If you choose guesses by the energy only, you know that the energy is good, and you know little more.
+So a guess can win with its energy and lose with another question. The error of the energy goes with the square of the wrong share. The error of the place goes with the share itself (@fig:gue-two-guesses). If you choose guesses by the energy only, you know that the energy is good, and you know little more.
 
 ::: figure fig:gue-two-guesses {fig=q1-07-two-guesses width=1}
 The guesses A and B for the plain box, each with the right function dashed. A leans to the left and has a good energy. B has small quick waves, stays centred, and has a bad energy.

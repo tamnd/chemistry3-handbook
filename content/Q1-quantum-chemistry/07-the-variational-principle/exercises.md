@@ -65,7 +65,7 @@ The curve $\phi = x^2(1 - x)$ in a box of length 1 leans to one side.
 
 - *(a)* Where is its top?
 - *(b)* Show that its energy is $14/\pi^2$, and give the error in percent.
-- *(c)* The shares of the first two states are $c_1^2 = 0.874$ and $c_2^2 = 0.123$. Which energy do these two shares give? Where is the rest?
+- *(c)* The chances of the first two states are $c_1^2 = 0.874$ and $c_2^2 = 0.123$. Which energy do these two states give? Where is the rest?
 - *(d)* Add a second function that mends the fault, without any integral. Which one would you choose?
 :::
 
@@ -129,11 +129,11 @@ Here are the best sums of bells for hydrogen once more, with two errors for each
 ::: exercise exr:gue-how-much-is-right {level=3 kind=derivation}
 From the energy you can learn something about the function after all.
 
-- *(a)* Show that the share of all wrong states together is at most
+- *(a)* Show that the chance of all wrong states together is at most
 $$ 1 - c_1^2 \le \frac{E[\phi] - E_1}{E_2 - E_1}. $$
-- *(b)* What does this promise for the parabola in the box? The computed share is $c_1^2 = 960/\pi^6$. Compare.
+- *(b)* What does this promise for the parabola in the box? The computed chance is $c_1^2 = 960/\pi^6$. Compare.
 - *(c)* The parabola is symmetric. How can you make the promise much better?
-- *(d)* What does the formula promise for one bell in hydrogen, with $E_2 = -\tfrac18E_\mathrm{h}$? The computed share is 0.957.
+- *(d)* What does the formula promise for one bell in hydrogen, with $E_2 = -\tfrac18E_\mathrm{h}$? The computed chance of the lowest state is 0.957.
 :::
 
 ::: exercise exr:gue-odd-state {level=3 kind=derivation}

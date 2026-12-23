@@ -27,7 +27,7 @@ title: Solutions
 ::: answer chk:gue-mixture
 1. The coupling becomes $+0.8488$, and nothing else in the table changes. The energies stay. The best mixture has $c_2 = -0.2633\,c_1$, and the cloud leans to the right.
 2. The first function by itself, with the energy 2. Without a coupling nothing is won by mixing.
-3. Cloud B leans to the left. It belongs to the box whose right half is raised. Cloud C has two hills and belongs to the box with a raised middle. Cloud A leans to the right and belongs to none.
+3. Cloud B leans to the left. It belongs to the box whose right half is raised. Cloud C has two hills and belongs to the box with a high bump in the middle. Cloud A leans to the right and belongs to none.
 4. Higher. With the wrong sign the mixture leans to the expensive side. Its energy is 2.613.
 :::
 
@@ -147,7 +147,7 @@ State 2 is odd about the middle, and the bump is even. Its coupling to both stat
 
 *(c)* From 6.2 to 1 percent is a factor of 6.2. The energy needs $6.2^{1/0.35} = 180$. So you would need an error of about $3 \times 10^{-7}E_\mathrm{h}$.
 
-*(d)* For example: "On this line an energy error of $10^{-5}E_\mathrm{h}$ still leaves about 3 percent in the density at the nucleus, so do not take that density from our function."
+*(d)* For example: "On this line an energy error of $10^{-5}E_\mathrm{h}$ still leaves 3 to 4 percent in the density at the nucleus, so do not take that density from our function."
 :::
 
 ## An evening each
@@ -159,11 +159,11 @@ Start with @eq:gue-excess. All levels from the second one on lie at $E_2$ or hig
 ::: solution exr:gue-how-much-is-right
 *(a)* In @eq:gue-excess each bracket is at least $E_2 - E_1$. So $E[\phi] - E_1 \ge (c_2^2 + c_3^2 + \cdots)(E_2 - E_1)$, and the sum in the bracket is $1 - c_1^2$. Divide by $E_2 - E_1$.
 
-*(b)* The wrong share is at most $0.0132/3 = 0.0044$, so $c_1^2$ is at least 0.9956. The computed value is $960/\pi^6 = 0.99856$. The promise holds, and the truth is better.
+*(b)* The chance of all wrong states is at most $0.0132/3 = 0.0044$, so $c_1^2$ is at least 0.9956. The computed value is $960/\pi^6 = 0.99856$. The promise holds, and the truth is better.
 
-*(c)* A symmetric curve has no share of state 2. The first state that can be mixed in is the third, with $E_3 - E_1 = 8$. So the wrong share is at most $0.0132/8 = 0.0017$, and $c_1^2$ is at least 0.9983.
+*(c)* A symmetric curve has no share of state 2. The first state that can be mixed in is the third, with $E_3 - E_1 = 8$. So their chance is at most $0.0132/8 = 0.0017$, and $c_1^2$ is at least 0.9983.
 
-*(d)* The error is 0.0756 and the gap 0.375. So the wrong share is at most 0.202, and $c_1^2$ is at least 0.798. The computed 0.957 is well above.
+*(d)* The error is 0.0756 and the gap 0.375. So their chance is at most 0.202, and $c_1^2$ is at least 0.798. The computed 0.957 is well above.
 :::
 
 ::: hint exr:gue-odd-state
@@ -217,7 +217,7 @@ Look at the third line of the list each time before you say anything about the s
 
 *(b)* No. The printed number is the average over a sample. It has a statistical error of 0.0006, and it lies 0.0007 below the line. Such a distance is common. The *true* average energy of the function lies above the line. A number that stayed below by ten of its errors would be a sign of a fault in the program.
 
-*(c)* The energy is good. By @exr:gue-how-much-is-right only a small share of other states can be in the function. You do not know the density at the nucleus or far outside. Ask for one of these quantities, at several stages of the learning.
+*(c)* The energy is good. By @exr:gue-how-much-is-right only a small chance is left for the other states. You do not know the density at the nucleus or far outside. Ask for one of these quantities, at several stages of the learning.
 
 *(d)* The first one. If both programs have the same $\hat H$ and no fault, the lower average belongs to the better guess, and 0.014 is about ten times the error of the difference. For a method without the principle a lower number may also be a worse one. (Lower means better for the energy. For other questions, see @mis:gue-right-everywhere.)
 :::

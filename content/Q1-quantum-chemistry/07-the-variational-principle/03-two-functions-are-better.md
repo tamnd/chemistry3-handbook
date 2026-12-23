@@ -80,7 +80,7 @@ The two are 1.7765 and 5.2235. Check: their sum is 7, as on the diagonal.
 *The cloud.* Its chance to be on the left is $\tfrac12 + 2c_1c_2 \times 0.4244 = 0.709$.
 :::
 
-Is this good? The step in a box is one of the few cases where you can also solve the equation itself, with two sines that must fit together at the step (Chapter 2). The right energy is $1.7658\,E_1$, and the right chance on the left is 0.720. With the first state and nothing else we had 2, which is too high by 0.234. With two functions the error is 0.011. A single number $c_2$ has removed 95 percent of it.
+Is this good? The step in a box is one of the few cases where you can also solve the equation itself, with two pieces that must fit together at the step (Chapter 2). The right energy is $1.7658\,E_1$, and it lies below the raised floor at $2E_1$. So the piece on the left is a sine, and the one on the right is a dying curve. The right chance on the left is 0.720. In 28 percent of all measurements the electron is on the right, where a ball of this energy could not be. With the first state and nothing else we had 2, which is too high by 0.234. With two functions the error is 0.011. A single number $c_2$ has removed 95 percent of it.
 
 So both levels have moved. The lower one went from 2 to 1.78 and the upper one from 5 to 5.22 (@fig:gue-push-apart). F1 calls this the rule of the coupling: it pushes two levels apart. Now you see it as a result of the variational principle too. The lowest mixture is at least as good as the better one of the two functions by itself. It cannot be worse, because "all of the first and nothing of the second" is one of the mixtures.
 
