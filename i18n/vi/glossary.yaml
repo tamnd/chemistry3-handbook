@@ -712,6 +712,21 @@ entries:
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: stereodescriptor
+    vi: kí hiệu lập thể
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: E and Z isomers
+    vi: đồng phân E và Z
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: meso form
+    vi: dạng meso
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
