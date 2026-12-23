@@ -56,7 +56,7 @@ A single place. (a) Three of four times the count is 0, and once it is 1, so the
 
 ::: example ex:cha-coins (Twenty coins)
 You throw 20 coins. The mean is 10, and
-$$ \sigma = \sqrt{20 \times \tfrac12 \times \tfrac12} = \sqrt5 = 2.2. $$
+$$ \sigma = \sqrt{20 \times \tfrac12 \times \tfrac12} = \sqrt5 = \qty{2.2}{}. $$
 Expect about 10, give or take 2. Add up the bars of @eq:cha-binomial to see what this is worth. From 8 to 12 heads come in 73.7 % of the throws. Five or fewer, or fifteen or more, come in 4.1 %.
 
 @fig:cha-twenty-coins compares the bars with 100 throws that a computer simulated. They do not agree bar by bar. Why should they? Each bar is a count too, and it has its own spread.
@@ -142,7 +142,7 @@ The cell is full of groups that can hold an $\ce{H+}$ ion, on proteins and on sm
 
 ::: example ex:cha-bacterium (How far does 29 stray?)
 Say that groups with 10 mmol/L hold an ion. In 1.5 fL there are $0.010\ \mathrm{mol/L} \times 1.5\times10^{-15}\ \mathrm{L} \times \const[4]{N_A} = 9\times10^6$ of them. The mean number of free ions is 28.6, so one group in 320,000 has let go at any moment. That is rare enough for @eq:cha-root:
-$$ \sigma = \sqrt{28.6} = 5.3. $$
+$$ \sigma = \sqrt{\qty{28.6}{}} = \qty{5.3}{}. $$
 Did we need the 10 mmol/L? No. With 1 or 100 mmol/L the root is the same.
 
 A picture of the cell shows 29 ions, give or take 5. In 94 % of the pictures the number is from 20 to 40, as @fig:cha-cell-counts shows. @fig:cha-snapshots has six of them.

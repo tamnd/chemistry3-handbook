@@ -1,0 +1,6 @@
+"$\\text{steps}$": "$\\text{số bước}$"
+"$\\text{place}$": "$\\text{vị trí}$"
+"(a)~ten walks": "(a)~mười chuyến đi"
+"$\\text{walks}$": "$\\text{số chuyến đi}$"
+"(b)~the ends of 2000 walks": "(b)~điểm cuối của 2000 chuyến"
+"Left: ten jagged lines that all start at zero and spread out over 100 steps. They end between 14 below and 20 above. A shaded band, open to the right, shows the root of the number of steps. Right: bars for the ends of 2000 such walks, highest at zero, with a bell curve over them.": "Trái: mười đường gấp khúc đều bắt đầu ở số không và toả ra trong 100 bước. Chúng kết thúc giữa 14 ở phía dưới và 20 ở phía trên. Một dải tô màu mở về bên phải cho thấy căn của số bước. Phải: các cột cho điểm cuối của 2000 chuyến đi như thế, cao nhất ở số không, với một hình chuông phủ lên."
