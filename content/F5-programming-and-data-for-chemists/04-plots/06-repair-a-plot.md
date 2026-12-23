@@ -69,7 +69,7 @@ The seven faults, what each of them does to the eye, and the repair.
 The worst ones are the second and the seventh. Because the axis runs upside down, a loss looks like a gain. And who would guess that fourteen years were left out? Here is the plot after the repair:
 
 ::: figure fig:plt-repaired {fig=f5-04-repaired-plot width=1}
-The yearly means of all 35 full years at Mauna Loa [@scripps2026]. The source gives no uncertainty for them. In 1991, 1992 and 2023 there are only 7, 9 and 8 months with a measurement, and the source filled the gaps with a smooth curve.
+The yearly means of all 35 years from 1991 to 2025 at Mauna Loa [@scripps2026]. The source gives no uncertainty for them. In 1991, 1992 and 2023 there are only 7, 9 and 8 months with a measurement, and the source filled the gaps with a smooth curve.
 :::
 
 The oxygen falls in each of these years, and it falls faster now than at the beginning. You could not see either in the first plot. Look also at what the caption says. The plot has no little lines, because the source gives no uncertainty, and we do not invent one. And three points rest on fewer months than the others. A caption is the place for what a point cannot show.

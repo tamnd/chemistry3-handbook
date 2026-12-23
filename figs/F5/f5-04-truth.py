@@ -78,8 +78,8 @@ def same_mean(c):
     bars_and_points(c, groups, 0.5, 1, 1.3, a)
     b = Axes(c, (7.7, 0.95, 12.8, 5.2), (0, 2), (0, 15), (), marks((0, 5, 10, 15)), "", "reading in mg")
     for k, (name, values) in enumerate(groups):
-        for v, s in zip(values, side([round(v * 2.4) for v in values] if k else values)):
-            b.dot(0.5 + k + 0.09 * s, v, open_=True, r=0.09)
+        for v, s in zip(values, side([round(v) for v in values] if k else values)):
+            b.dot(0.5 + k + 0.1 * s, v, open_=True, r=0.09)
         (p, y) = b(0.5 + k, 10)
         c.segment((p - 0.6, y), (p + 0.6, y), color=RAW, width=1.0)
         c.text((p, 0.6), STRUT + name, size=FINE)

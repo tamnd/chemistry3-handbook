@@ -61,7 +61,7 @@ This is the freedom, and with it comes a duty. If you choose a window, choose it
 ::: misconception mis:plt-neutral (A plot shows the data as they are)
 *The idea:* the numbers are the numbers, and the plot only makes them visible. Nobody can argue with a plot.
 
-*What is true:* @fig:plt-neutral has the yield of the same five weeks twice, 71, 72, 71, 73 and 74 percent. In one window it looks as if nothing had changed, and in the other like a great step forward. Both are correct. Which one is fair? As in @sec:plt-window, that depends on something that is in neither of them: by how much does the yield change when nobody does anything? If it scatters by 2 percent from week to week, the left plot is the better one. If it scatters by 0.2, the right one is. So give the scatter with the plot.
+*What is true:* @fig:plt-neutral has the yield of the same five weeks twice, 71, 72, 71, 73 and 74 percent. In one window it looks as if nothing had changed, and in the other like a great step forward. Both are correct, for the window is a choice (@sec:plt-window). Which one is fair? That depends on something that is in neither of them: by how much does the yield change when nobody does anything? If it scatters by 2 percent from week to week, the left plot is the better one. If it scatters by 0.2, the right one is. So give the scatter with the plot.
 
 We looked for a study that counts how many people hold this idea, and we found none.
 :::

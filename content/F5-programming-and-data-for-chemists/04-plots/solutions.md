@@ -142,7 +142,7 @@ For example: "temperature in °C"; "$c$ in mol/L" or "$c$ in mmol/L" with the ri
 
 (c) The axis has no name and no unit. The years 1995, 2005, 2015, 2020, 2022 and 2023 stand at equal distances, although they are 10, 10, 5, 2 and 1 years apart. The heading tells you what to see before you have looked. Nobody says how well a single value is known, or how many samples were taken.
 
-(d) @fig:plt-newspaper-good has one way. The points stand at their true years, and the axis has a name and a unit. We began it at 0, because somebody who drinks from the river wants to know how much there is. If the question is whether the nitrate grows, a window from 23 to 26 mg/L with points is fair as well, together with the uncertainty of one value.
+(d) @fig:plt-newspaper-good has one way. The points stand at their true years, and the axis has a name and a unit. We began it at 0, because somebody whose tap water is made from the river wants to know how much there is. If the question is whether the nitrate grows, a window from 23 to 26 mg/L with points is fair as well, together with the uncertainty of one value.
 
 (e) With $f = 2l - h$ the lengths are $h - f = 2h - 2l$ and $l - f = h - l$. The first is twice the second, whatever $h$ and $l$ are. For 102 and 100 we get $f = 200 - 102 = 98$. This is the floor of the firm on the first page.
 :::
@@ -256,7 +256,7 @@ Per meg means "in a million". For (b) and (c) you need only the length of the ax
 
 (c) $737.2/1\,000\,000 \times 300 = 0.22$ pixels. The line is flat, and no eye can see that it falls.
 
-(d) To the first person show the plot with all the oxygen. The loss of 34 years is not even one pixel, and nobody will run out of air to breathe from this. To the second show the window from −900 to 0. Neither plot is a lie, for each answers its own question. It would be a lie to show the flat one to the second person, and to say: "Look, nothing happens." The oxygen that is missing has gone into carbon dioxide, and a small loss of oxygen is a large gain of that.
+(d) To the first person show the plot with all the oxygen. The loss of 34 years is not even one pixel, and nobody will run out of air to breathe from this. To the second show the window from −900 to 0. Neither plot is a lie, for each answers its own question. It would be a lie to show the flat one to the second person, and to say: "Look, nothing happens." The oxygen that is missing has gone into carbon dioxide and water. For the carbon dioxide of the air, of which there is so little, this is a large gain.
 
 (e) Before: $(252.7 - 108.5)/9 = 16.0$ per meg in a year. After: $(845.7 - 252.7)/25 = 23.7$ per meg in a year. The loss is about one and a half times as fast as it was.
 :::
@@ -298,7 +298,7 @@ What could change the conclusion: the axis from 80, the unnamed lines and the th
 
 (c) One possible letter:
 
-"Dear authors, the new method saves two steps, and we would like to see it in print. We have one request, and it concerns the figure. Please show the three readings of each method as points instead of bars, and name the quantity and its unit at the axis. The axis begins at 80, and so the bars look three times as different as the numbers are. Please say in the caption what the little lines are. Give the difference of the two methods with its interval for 95 percent, because a reader needs its size and not only a $p$. Red and green look alike to some readers, but with names below the columns you need no colours at all. If the difference is still clear then, the figure will convince more people than it does now."
+"Dear authors, the new method saves two steps, and we would like to see it in print. We have one request, and it concerns the figure. Please show the three readings of each method as points instead of bars, and name the quantity and its unit at the axis. The axis begins at 80, and so one bar looks three times as high as the other, while the numbers differ by a tenth. Please say in the caption what the little lines are. Give the difference of the two methods with its interval for 95 percent, because a reader needs its size and not only a $p$. Red and green look alike to some readers, but with names below the columns you need no colours at all. If the difference is still clear then, the figure will convince more people than it does now."
 
 (d) There is no single answer. A sentence with "you forgot" can become one with "the reader cannot see". It says the same, and it speaks about the figure.
 :::

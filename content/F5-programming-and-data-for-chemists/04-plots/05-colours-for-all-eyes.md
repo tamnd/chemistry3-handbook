@@ -80,7 +80,7 @@ Colours often stand for numbers, for example on a map of temperatures, or in a p
 One smooth hill, seen from above in two sets of colours, each with its copy in grey. The hill has one top and no edge.
 :::
 
-Follow the grey copy of the rainbow in @fig:plt-rainbow from the left to the middle. It gets lighter, and then darker again. The lightest place is at yellow, and yellow stands neither at the top nor at the foot of the hill. So the eye sees a bright band on each side and a dark hole in the middle, where there is one smooth hill. In colour it finds edges where the colours change fast, and a broad flat field in the green. The data have none of this. Three researchers write that a rainbow can bend what you see by more than 7 percent of the whole range of the data [@crameri2020].
+Follow the grey copy of the rainbow in @fig:plt-rainbow from the left to the middle. It gets lighter, and then darker again. The lightest place is at yellow, and yellow stands neither at the top nor at the foot of the hill. So the eye sees a bright band on each side and a dark hole in the middle, where there is one smooth hill. In colour it finds edges where the colours change fast. The data have none of this. Three researchers write that a rainbow can bend what you see by more than 7 percent of the whole range of the data [@crameri2020].
 
 The lower pair begins dark and gets lighter in even steps. Its grey copy still has one hill, and nobody has to ask which colour means "more".
 
@@ -99,7 +99,7 @@ In the middle picture of @fig:plt-eyes red and green have become the same brown.
 ::: misconception mis:plt-same-eyes (All eyes see the same colours)
 *The idea:* I can see that the curves are red and green. So everybody can.
 
-*What is true:* one man in twelve or thereabouts cannot rely on it. Often he will not say so, for he has seen plots like this all his life. The cure is no special plot for a few people. A pair of colours that also differ in lightness (@sec:plt-other-eyes) is good for all: for other eyes, for the old printer, for the bad lamp in the lecture hall.
+*What is true:* one man in twelve or thereabouts cannot rely on it. Often he will not say so, for he has seen plots like this all his life. The cure is no special plot for a few people. A pair of colours that also differ in lightness (@sec:plt-lightness) is good for all: for other eyes, for the old printer, for the bad lamp in the lecture hall.
 :::
 
 The picture is a computation, and nobody with other eyes has looked at our figure for us. If you know somebody with such eyes, show it to him or her, and ask.
