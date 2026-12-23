@@ -50,7 +50,7 @@ Glycerol mixes with water in every ratio. @fig:osm-problem-antifreeze has the te
 :::
 
 ::: figure fig:osm-problem-antifreeze {fig=p3-11-problem-antifreeze width=0.9}
-For @exr:osm-antifreeze. The freezing curve of glycerol and water. Data: [@hall1928].
+For @exr:osm-antifreeze. The freezing curve of glycerol and water. Worked out from the table of [@hall1928].
 :::
 
 ::: exercise exr:osm-hundred-metres {level=2 kind=estimation}

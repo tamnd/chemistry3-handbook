@@ -4,8 +4,13 @@ authors: ["Benjamin A. Jackson", "Jordan Harshman", "Evangelos Miliordos"]
 title: "Addressing the Hypervalent Model: A Straightforward Explanation of Traditionally Hypervalent Molecules"
 journal: "Journal of Chemical Education"
 volume: 97
+number: 10
 year: 2020
 pages: "3638-3646"
 doi: 10.1021/acs.jchemed.0c00368
+open: false
 accessed: 2026-12-23
 note: "The abstract was read. The idea of an octet that grows with d orbitals lives on in teaching, although calculations speak against it. The paper treats compounds of phosphorus and sulfur and not of xenon."
+uses:
+  I1/10: "For teachers, a drawing of the octet instead of twelve electrons."
+  I1/12: "For teachers, that the octet that grows with d orbitals lives on in teaching."

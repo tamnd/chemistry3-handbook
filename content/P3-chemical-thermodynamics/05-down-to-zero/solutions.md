@@ -117,7 +117,7 @@ At $n = 0$ the heat capacity is the same at all temperatures. That is the old ru
 2. One mole of gas gives one mole of gas, and the solid has little entropy, so the value is near zero: $213.79 - 5.74 - 205.15 = +2.9$ J/(mol K).
 3. A liquid gives a gas, so the sign is plus: $188.84 - 69.95 = +118.9$ J/(mol K).
 
-The slope of $\Delta G$ is $-\Delta S$. For reaction 2 it is nearly zero. So the line of burning carbon runs flat, and this will matter in Chapter 7, where metals are made with carbon.
+The slope of $\Delta G$ is $-\Delta S$. For reaction 2 it is nearly zero. So the line of burning carbon runs flat, and this will matter in Chapter 14, where metals are made with carbon.
 :::
 
 ::: answer exr:low-coins

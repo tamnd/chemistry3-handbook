@@ -48,7 +48,7 @@ $$ \Delta G^\circ = -285.83 + 48.69 = \qty{-237.14}{kJ}. $$
 ::: example ex:gib-methane (Natural gas)
 **The border** runs around the cell again: $\ce{CH4 + 2 O2 -> CO2 + 2 H2O(l)}$ at 25 °C. The tables give −890.4 kJ for $\Delta H^\circ$ and −817.9 kJ for $\Delta G^\circ$ [@cox1989; @wagman1968].
 
-The share is $817.9/890.4 = 0.919$. So for each 100 J of heat of a gas stove, 91.9 J of work were possible. The station of Bouchain at the end of Chapter 4 got 62 J of them [@wikipediacombinedcycle2026].
+The share is $817.9/890.4 = 0.919$. So for each 100 J of heat of a gas stove, 91.9 J of work were possible. The station of Bouchain at the end of Chapter 4 has a share of 62 % [@wikipediacombinedcycle2026]. Such stations usually count from the smaller heat, the one with steam at the end, 802.3 kJ. If this one does so too, it gets about 56 J out of our 100 J.
 :::
 
 ## Heat is no limit {#sec:gib-heat-is-no-limit}
