@@ -5,7 +5,7 @@ title: The way through the house
 Put your finger on the teapot. That is where we begin. Now follow the way from room to room. Where does it end?
 
 ::: figure fig:s1-map {fig=s1-00-map width=1}
-Eleven rooms, one for each chapter. Teddy waits in the last one.
+Twelve rooms: one for each of the eleven chapters, and one for Teddy.
 :::
 
 1. Why is a teapot not made of chocolate?

@@ -43,6 +43,17 @@ def lines(a, x0, x1, ys, color="#9AA3AF", width=1.4):
         a.stroke([(x0, y), (x1, y)], color, width, soft=False)
 
 
+def towelling(a, x0, y0, x1, y1):
+    """A flat piece of an old yellow towel, with two white bands."""
+    a.shape(box(x0, y0, x1, y1, 0.05), "#F6C93C", None)
+    h = y1 - y0
+    for q in (0.16, 0.74):
+        a.shape(box(x0, y0 + q * h, x1, y0 + (q + 0.1) * h, 0.01), "#FFFFFF", None)
+    for q in np.arange(x0 + 0.14, x1 - 0.05, 0.16):
+        a.stroke([(q, y0 + 0.32 * h), (q, y0 + 0.68 * h)], "#D9A51E", 0.9, soft=False)
+    a.shape(box(x0, y0, x1, y1, 0.05), "none", "#8A6410", 1.3)
+
+
 def grid(c, n, per, height, gap=0.16, words=(), fills=None):
     """n cards, `per` in a row, that fill a page FULL wide and this many inches high. Gives for each card its box and its Art."""
     page(c, FULL, height)
@@ -68,14 +79,14 @@ def material(a, name):
 
 
 def _window(c, b, kind):
-    x, y = (b[0] + b[2]) / 2, b[1] + 1.15
+    x, y = (b[0] + b[2]) / 2, b[1] + 1.22
     a = Art(c)
-    frame(a, x - 1.0, y, x + 1.0, y + 1.5, kind)
+    frame(a, x - 0.85, y, x + 0.85, y + 1.25, kind)
     if kind == "clear":
-        cat(Art(c, (x - 0.1, y + 0.03), 0.48))
-        shine(a, x - 1.0, y, x + 1.0, y + 1.5)
+        cat(Art(c, (x - 0.08, y + 0.03), 0.4))
+        shine(a, x - 0.85, y, x + 0.85, y + 1.25)
     elif kind == "cloudy":
-        ghost(c, lambda pen: cat(Art(pen, (x - 0.1, y + 0.12), 0.44)), soft=9)
+        ghost(c, lambda pen: cat(Art(pen, (x - 0.08, y + 0.1), 0.35)), soft=8)
 
 
 def word(c, b, a, w):
@@ -84,8 +95,8 @@ def word(c, b, a, w):
     if w in NINE:
         material(a, w)
     elif w == "thing":
-        glazed_cup(a.sub((-0.65, 0.2), 1.1), "pottery")
-        finger(a.sub((0.62, 0.95), 0.62))
+        glazed_cup(a.sub((-0.7, 0.2), 1.0), "pottery")
+        finger(a.sub((0.55, 0.9), 0.48))
     elif w == "material":
         for p, m, t in (((-0.95, 0.9), "wood", 8), ((0.95, 0.9), "metal", -8), ((0, 0.45), "cloth", 0)):
             thing(a.sub(p, 0.95, turn=t), "swatch", m)
@@ -97,10 +108,10 @@ def word(c, b, a, w):
         lens(c, p, r)
     elif w == "hard":
         thing(a.sub((0, 0.2)), "stone", "stone")
-        finger(a.sub((0.35, 1.3), 0.5), nail=True)
+        finger(a.sub((0.35, 1.3), 0.42), nail=True)
     elif w == "soft":
         cushion(a.sub((-0.1, 0.4), 0.85), 0.35)
-        finger(a.sub((-0.1, 1.12), 0.55))
+        finger(a.sub((-0.1, 1.12), 0.46))
     elif w == "bendy":
         bent_card(a.sub((0.05, 0.6), 0.8), 1.3, 0.8)
     elif w == "stiff":
@@ -131,19 +142,18 @@ def word(c, b, a, w):
             else:
                 lie(c, "stone", (x, low + 0.04), 0.5)
     elif w in ("pull", "no pull"):
-        can(a.sub((-0.85, 0.3), 0.72), "steel" if w == "pull" else "aluminium")
-        magnet(a.sub((0.42 if w == "pull" else 1.0, 1.2), 0.75, turn=-90))
-        if w == "pull":
-            a.stroke([(-0.05, 2.25), (-0.5, 2.25)], INK, 2.0, soft=False)
+        near = w == "pull"
+        can(a.sub((-0.5 if near else -0.95, 0.25), 0.95), "steel" if near else "aluminium")
+        magnet(a.sub((0.62 if near else 1.25, 1.4), 0.85, turn=-90))
     elif w in ("squash", "bend", "twist", "stretch"):
         towel_move(a.sub((0, 1.3), 0.82), w)
     elif w == "runny":
         tray(a.sub((0, 0.9), 1.45))
         pool(a.sub((0, 0.92)), 0.95)
     elif w == "grain":
-        p = (x - 0.25, y + 1.95)
-        view(c, p, 0.75, "sand", n=6, size=0.42)
-        lens(c, p, 0.75)
+        p = (x - 0.25, y + 2.08)
+        view(c, p, 0.6, "sand", n=5, size=0.38)
+        lens(c, p, 0.6)
     elif w == "lump":
         tray(a.sub((0, 0.75), 1.45))
         block(a, (0, 1.1), (0.95, 0.95, 0.8), 40, fill="#FFEBC8", line="#A5835A")
@@ -161,4 +171,4 @@ def dictionary(c, height, words, per=4):
 
 
 __all__ = ["CM", "EDGE", "INK", "NO", "WATER", "WATER_EDGE", "YES", "Art", "bowl", "box", "coat", "cross", "dictionary", "glazed_cup", "grid", "hoops", "jug", "lines", "material",
-           "oval", "page", "person", "shopping", "sieve", "spline", "table", "teddy", "thing", "tick", "tube"]
+           "oval", "page", "person", "shopping", "sieve", "spline", "table", "teddy", "thing", "tick", "towelling", "tube"]

@@ -33,7 +33,7 @@ These rules stand behind the eight pictures. They hold for each lab, for the mus
 - **Mouth and hands.** Nobody tastes or smells a thing from a lab, not even salt, sugar or fruit. Everybody washes the hands at the end.
 - **Nothing hot, nothing with a plug or a battery.** No flame, no oven, no lamp, and never the sun through a lens.
 - **No glass and no pottery** in the hands of the child. Nobody knocks near a window.
-- **Plastic.** Take one flat, stiff piece, such as the cover of a school folder. Never take a bag or cling film. You lay it down yourself, and you put it away after the test.
+- **Plastic.** Take one flat, stiff piece, such as the cover of a school folder. Never take a bag or cling film. You lay it down yourself, and nobody lays it on a face or a head. You put it away after the test.
 - **No balloon, no rubber band and no string.**
 - **Scissors** are for you. Cut before the child comes, and put them away.
 - **One large magnet.** You hold it the whole time, and you lock it up afterwards.
@@ -58,8 +58,10 @@ Ask: Whom do you tell when I am not in the room? Do not say: Nothing will go wro
 
 The emergency number: ______. The poison centre: ______.
 
-- **Call the emergency number at once** when a child chokes, or was with the face under water and coughs. Do the same when a child may have swallowed a magnet or a battery. A swallowed magnet is an emergency, also when the child feels well [@poisoncontrolmagnets2026].
+- **Call the emergency number at once** when somebody collapses, has a seizure, has trouble breathing or cannot be woken [@poisoncontrolfirstaid2026]. This comes first, whatever the lab was.
+- **We also say: call it at once** when a child chokes, was with the face under water and coughs, or may have swallowed a magnet or a battery. Do not wait until the child feels ill. This line is our own rule, to be careful.
+- **A swallowed magnet or battery:** do not make the child vomit [@poisoncontrolmagnets2026; @poisoncontrolbattery2026]. After a magnet, give nothing to eat or drink [@poisoncontrolmagnets2026]. A button battery can do severe damage in two hours [@poisoncontrolbattery2026].
 - **A child has eaten salt:** call the poison centre at once, and do not make the child vomit [@poisoncontrolfirstaid2026]. Much salt is poison for a small child [@poisoncontrolsalt2026].
 - **A grain in an eye:** nobody rubs. Rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 
-This list is short on purpose. It has only what our sources say, and no person with training in first aid has read it yet.
+This list is short on purpose. Apart from our own rule in the second line, it has only what our sources say. No person with training in first aid has read it yet.

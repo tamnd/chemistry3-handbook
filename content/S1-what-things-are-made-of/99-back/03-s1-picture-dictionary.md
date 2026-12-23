@@ -18,12 +18,12 @@ A thing, a material and a clue. Then the nine materials of this book.
 | :------------ | :------------------------------ | :----------- | :------------- |
 | thing | what you can point at | @sec:a-thing-and-its-material | đồ vật |
 | material | what a thing is made of | @sec:a-thing-and-its-material | vật liệu |
-| clue | what tells you the material | @sec:look-touch-knock | manh mối |
+| clue | what tells you the material | @sec:look-touch-knock | dấu hiệu |
 | wood | it has lines, and it says tock | @sec:nine-names | gỗ |
 | metal | it shines, and it says ding | @sec:nine-names | kim loại |
 | plastic | people make it, in all colours | @sec:nine-names | nhựa |
 | glass | you can see through it, and it can break | @sec:nine-names | thuỷ tinh |
-| pottery | clay that was made hard in a hot oven | @sec:nine-names | sứ |
+| pottery | clay that was made hard in a hot oven | @sec:nine-names | sứ, gốm |
 | paper | thin sheets that tear | @sec:nine-names | giấy |
 | cloth | made of threads | @sec:nine-names | vải |
 | rubber | it bends and stretches | @sec:nine-names | cao su |
@@ -63,7 +63,7 @@ In the water, at the magnet, in your hands and on a tray.
 | pull | what a magnet does to a steel can | @sec:pull-or-no-pull | hút |
 | no pull | the magnet does nothing | @sec:pull-or-no-pull | không hút |
 | squash | press it together | @sec:four-hand-moves | bóp |
-| bend | bring the two ends together | @sec:four-hand-moves | bẻ cong |
+| bend | bring the two ends together | @sec:four-hand-moves | uốn cong |
 | twist | turn the two ends, each its own way | @sec:four-hand-moves | vặn |
 | stretch | pull it longer | @sec:four-hand-moves | kéo giãn |
 | runny | it lies flat by itself | @sec:flat-or-heap | chảy được |
@@ -79,7 +79,7 @@ Two cans, a fair test and a new job.
 
 | Word | We say | Read | Vietnamese |
 | :------------ | :------------------------------ | :----------- | :------------- |
-| iron | the metal that a magnet pulls | @sec:two-cans | sắt |
+| iron | a metal that a magnet pulls | @sec:two-cans | sắt |
 | steel | a metal made from iron | @sec:two-cans | thép |
 | aluminium | a light metal that a magnet does not pull | @sec:two-cans | nhôm |
 | fair test | only one thing is different | @sec:keep-it-fair | thí nghiệm công bằng |

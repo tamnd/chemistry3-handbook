@@ -19,7 +19,7 @@ def one_spread(c):
     for d in (-1, 1):
         a.shape(np.array([(6.73, 0.35), (6.73 + 6.2 * d, 0.45), (6.73 + 6.2 * d, 7.25), (6.73, 7.1)]), "#FFFDF8", INK, 1.2)
     a.stroke([(6.73, 0.35), (6.73, 7.1)], "#B9B3A6", 3.0, soft=False)
-    a.c.text((1.75, 6.45), "What is it made of?", pos="right", size="LARGE", color=INK)
+    a.c.text((1.7, 6.45), "What is it made of?", pos="right", size="Large", color=INK)
     a.shape(box(1.6, 1.0, 6.2, 5.7, 0.2), "#FFF6E3", "#C9B99C", 1.1)
     a.stroke([(1.6, 1.75), (6.2, 1.75)], "#C9B08A", 1.3, soft=False)
     thing(Art(c, (3.0, 1.35), 1.15), "chair", "wood")

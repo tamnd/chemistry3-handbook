@@ -22,14 +22,14 @@ def ten_things(c):
             a.stroke([(0.05, y + h), (13.4, y + h)], "#C9B99C", 1.4, soft=False)
         a.shape(box(0.3, y + 0.2, 2.9, y + h - 0.2, 0.1), "#FFF6E3", "#C9B99C", 1.1)
         ys = (y + 1.45, y + 0.5)
-        for x0, x1 in ((3.3, 5.7), (6.1, 9.1), (9.6, 13.0)):
-            if x0 == 6.1:
+        for x0, x1 in ((3.2, 5.5), (5.8, 9.4), (9.7, 13.1)):
+            if x0 == 5.8:
                 lines(a, x0, x1, (y + 0.95,))
             else:
                 lines(a, x0, x1, ys)
         if k < 2:
             name, made, clue, why = ROWS[k]
-            for x, q, w in ((3.4, ys[0], name), (3.4, ys[1], made), (6.2, y + 0.95, clue), (9.7, ys[0], why[0]), (9.7, ys[1], why[1])):
+            for x, q, w in ((3.3, ys[0], name), (3.3, ys[1], made), (5.9, y + 0.95, clue), (9.8, ys[0], why[0]), (9.8, ys[1], why[1])):
                 c.text((x, q + 0.27), STRUT + w, pos="right", size=WORD, color="#264A78")
     thing(Art(c, (1.45, 0.05 + 2 * h + 0.4), 0.68), "boot", "rubber")
     thing(Art(c, (0.75, 0.05 + h + 0.55), 0.78, turn=-55), "spoon", "wood")

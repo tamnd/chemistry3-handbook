@@ -1,4 +1,4 @@
-"""S1, Front matter, fig:s1-kit. The things for the labs; the three that most homes do not have carry a basket."""
+"""S1, Front matter, fig:s1-kit. The things for the labs; the four to buy carry a basket."""
 
 from _s1 import bowl, jug, lens, sieve, thing
 from _s1_00 import Art, grid, shopping
@@ -15,16 +15,16 @@ WORDS = ("bowl", "jug", "sieve", "cups", "spoon", "towel", "sponge", "magnet", "
 
 @figure("s1-00-kit", size=(FULL, 2.7), kind="drawing",
         alt="Ten cards with a word on each: a clear bowl, a jug with water, a blue plastic sieve, three clear cups, a wooden spoon, a towel, a yellow sponge, a dark grey magnet, "
-            "a large hand lens and a heap of sand on a tray. The last three cards are yellow and have a small shopping basket in the corner.")
+            "a large hand lens and a heap of sand on a tray. The last four cards are yellow and have a small shopping basket in the corner.")
 def kit(c):
-    for k, ((x0, y0, x1, y1), a) in enumerate(grid(c, 10, 5, 2.7, words=WORDS, fills=["#FFFFFF"] * 7 + ["#FFF1C9"] * 3)):
+    for k, ((x0, y0, x1, y1), a) in enumerate(grid(c, 10, 5, 2.7, words=WORDS, fills=["#FFFFFF"] * 6 + ["#FFF1C9"] * 4)):
         x, w = (x0 + x1) / 2, WORDS[k]
         if w == "bowl":
             bowl(a.sub((0, 0.6), 0.95), 0.0)
         elif w == "jug":
             jug(a.sub((0, 0.3), 0.9))
         elif w == "sieve":
-            sieve(a.sub((-0.4, 0.4), 0.95))
+            sieve(a.sub((-0.32, 0.6), 0.78))
         elif w == "cups":
             for dx in (-0.72, 0, 0.72):
                 cup(c, x + dx, y0 + 1.2, 0.42, water=False)
@@ -42,5 +42,5 @@ def kit(c):
         else:
             tray(a.sub((-0.1, 0.7), 1.25))
             heap(a.sub((-0.1, 0.65)), "sand", 0.85)
-        if k > 6:
+        if k > 5:
             shopping(Art(c, (x1 - 0.45, y1 - 0.75), 0.55))

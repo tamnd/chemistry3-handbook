@@ -35,25 +35,26 @@ Read Chapters 1 to 4 first, in this order. After them you may take Chapters 5 to
 ## What you need {#sec:s1-kit}
 
 ::: figure fig:s1-kit {fig=s1-00-kit width=1}
-Things for the labs. The three with a basket are to buy, and most homes have the others.
+Things for the labs. The four with a basket are to buy, and most homes have the others.
 :::
 
-Each lab has its own list with the sizes and the amounts. This table is only for the shopping and the search in the cupboards.
+Each lab has its own list with the sizes and the amounts. This table is only for the shopping and the search in the cupboards. Have a pencil and paper ready for every lab.
 
 | Lab | What you need | Minutes |
 | :------------------ | :-------------------------------------------- | -----: |
 | @lab:cho-paper-spoon | half a sheet of paper, a large wooden spoon, two plastic bowls, a jug, a towel | 15 |
 | @lab:mat-hunt | paper cards, a pencil | 20 |
-| @lab:fee-box | a cardboard box, a towel, a new sponge, a wooden spoon, a sock, a newspaper, a clean rubber boot, an empty plastic bottle | 15 |
+| @lab:fee-box | a cardboard box, a towel, **a new sponge**, a wooden spoon, a sock, a newspaper, a clean rubber boot, an empty plastic bottle that held only drinking water | 15 |
 | @lab:wet-teddy | cotton, kitchen paper, the stiff plastic cover of a school folder, a plastic sieve, a clear plastic bowl, three equal plastic cups, a long teaspoon | 20 |
 | @lab:clr-picture | a picture book, baking paper, kitchen paper, writing paper, cotton, thick card, stiff clear plastic | 15 |
-| @lab:flo-bowl | a large clear plastic bowl, a jug, two towels, a metal spoon, a wooden spoon, a wooden board, an apple, a stone, an empty plastic bottle | 20 |
-| @lab:stk-walk | **one large magnet**, the lid of a biscuit box, a steel can, an aluminium can | 15 |
-| @lab:bnd-four | a new sponge, a small towel, a sock, paper | 15 |
+| @lab:flo-bowl | a large clear plastic bowl, a jug, two towels, a metal spoon, a wooden spoon, a wooden board, an apple, a stone, an empty plastic bottle that held only drinking water | 20 |
+| @lab:stk-walk | **one large magnet**, the lid of a biscuit box, two full cans, closed and not dented: one of steel and one of aluminium | 15 |
+| @lab:bnd-four | **a new sponge**, a small towel, a sock, paper | 15 |
 | @lab:grn-tilt | three clear plastic jars, salt, sugar, **washed play sand**, **a large plastic hand lens**, safety glasses for you | 20 |
 | @lab:frm-labels | five pieces of clothing with labels, three cards | 15 |
 | @lab:new-paper | newspaper, a plastic bowl, a wooden spoon, a flat plastic sieve, two old towels | 20, and a day to dry |
 
-- **The magnet** is a dark grey school magnet in one piece, larger than the fist of the child. Read the box of its lab before you buy one. If anybody in the home has a pacemaker or another device in the body, buy none.
+- **The magnet** is a dark grey school magnet in one piece, larger than the fist of the child. Never buy a small or shiny one, a set, or one in a plastic case. Read the box of its lab before you buy one. Does anybody in the home have a pacemaker, a hearing implant, an insulin pump or another device in or on the body? Then buy none. Ask guests too, before each time.
+- **The sponge** is new, and there is no cleaning product in it.
 - **No magnet, no lens?** Chapters 7 and 9 have picture stories for a home without them.
 - **The lab with old paper** puts ink on the bowl, the sieve and the spoon. They do not go back to the kitchen. So take old ones, or do this lab last.

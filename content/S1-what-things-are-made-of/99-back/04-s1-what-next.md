@@ -12,11 +12,13 @@ What the pieces in this book do. A full dot is yes, a half dot is "some do", and
 
 The table speaks of the pieces that the book shows: a wooden spoon, a school folder, a glazed pot, a rubber boot. It is common knowledge, and we did not measure it. Your child will find things that do something else. Say "let us look", and enjoy it.
 
-- **Wood that sinks:** ebony does. A stone that floats: many pieces of pumice do, because they are full of holes.
-- **Metal that floats:** an empty steel bowl does, when it stands the right way up.
-- **Steel that a magnet does not pull:** some spoons and pans of stainless steel. Some coins stick, and some do not.
+Here is what some of the half dots mean, and one "no" that is not the whole story:
+
+- **Metal and the magnet:** some spoons and pans of stainless steel do not stick.
 - **Metal that bends:** thin foil does. A thick piece of the same metal does not.
-- **Cloth that keeps water off:** wool can hold a few drops for a while.
+- **Cloth and water:** wool can hold a few drops for a while.
+
+The table does not say what floats. Most wood does, and most stones and pieces of metal sink. But ebony is a wood that sinks. Many pieces of pumice are stones that float, because they are full of holes. An empty steel bowl floats too, when it stands the right way up.
 
 ## What children often think {#sec:s1-ideas}
 
@@ -25,7 +27,7 @@ Each chapter has a page with ideas that many people have. Are they only ours, or
 | The idea | Read | A study? |
 | :------------------------------ | :----------- | :------------------------------ |
 | A cup is made of cup. | @sec:made-of-cup | 84 children of 3 to 13 years. The younger ones sorted by thing and by material without a clear line [@krnel2003]. |
-| What is it like? "It is for soup." | @sec:what-it-is-like | 108 children. The youngest told what a thing is for [@tsapali2018]. |
+| What is it like? "It is for soup." | @sec:what-it-is-like | 108 children. The youngest spoke of its looks and of what it is for [@tsapali2018]. |
 | Heavy things sink. | @sec:heavy-things-sink | Four of six pupils spoke first of weight [@thompson2006]. In another study no simple rule was found [@kohn1987]. |
 | All metal sticks to a magnet. | @sec:all-metal | Nearly all of 28 kindergarten children said so [@vanhook2007]. |
 | A powder is no solid. | @sec:sand-is-not-runny | Of 48 kindergarten children only about one in five put powders with the solid things [@stachel1986]. |

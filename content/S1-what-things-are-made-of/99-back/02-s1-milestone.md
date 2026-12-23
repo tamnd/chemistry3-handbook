@@ -25,7 +25,7 @@ Mai has done two rows. The third row is for you. Take a large paper for all ten.
 "The pillow is made of cloth," says Sam. "It is soft." That is one reason. Can you find a second one for him?
 
 ::: note {for=parents}
-Ask: What would go wrong with another material? Do not say: That is not a reason. When two reasons are hard to find, go back to the word cards in @sec:a-word-for-the-job.
+Ask: What would go wrong with another material? Do not say: That is not a reason. The window is only looked at. Nobody touches it or knocks on it. When two reasons are hard to find, go back to the word cards in @sec:a-word-for-the-job.
 :::
 
 This table is a help for you and not an answer sheet. Other reasons are fine when the thing in the room shows them.
@@ -35,7 +35,7 @@ This table is a help for you and not an answer sheet. Other reasons are fine whe
 | window | glass | I can see out, and no rain comes in |
 | pillow | cloth | it is soft, and it bends |
 | boot | rubber | it is waterproof, and it bends |
-| wooden spoon | wood | it is hard, and it does not get hot fast |
+| wooden spoon | wood | it is hard, and it is stiff |
 | towel | cloth | it soaks up water, and it is soft |
 
 ## A dry bear {#sec:s1-dry-bear}
@@ -57,7 +57,7 @@ Your graph. The grown-up writes the name of each cloth in its box.
 Two rows are the same? That is a good answer too. Now choose by your second reason.
 
 ::: note {for=parents}
-Ask: Is this test fair? How do you know? Do not say: You took the wrong one. Good cloths are pieces of an old shirt, an old towel and an old woollen jumper. Cut three flat squares of 15 cm before the child comes. Take no plastic this time, and nobody wears a wet cloth.
+Ask: Is this test fair? How do you know? Do not say: You took the wrong one. Good cloths are pieces of an old shirt, an old towel and an old woollen jumper. Cut three flat squares of 15 cm before the child comes, and take away loose threads. Take no plastic this time, and nobody wears a wet cloth. All three will drip in the end. The test finds the best of three and not a real raincoat, which has a thin skin of plastic (@sec:the-best-raincoat).
 :::
 
 ## You have done it {#sec:s1-done}

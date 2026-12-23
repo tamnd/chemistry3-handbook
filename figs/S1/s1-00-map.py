@@ -3,7 +3,8 @@
 from itertools import pairwise
 
 import numpy as np
-from _s1 import CM, INK, Art, box, drop, page, pot, teddy, thing
+from _s1 import CM, INK, Art, box, drop, page, pot, table, teddy, thing
+from _s1_00 import towelling
 from _s1_03 import sock
 from _s1_04 import coat
 from _s1_05 import cat, frame, shine
@@ -17,7 +18,7 @@ from _s1_11 import arrow, news, paper_roll
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
-W, H, GAP = 3.1, 2.4, 0.12
+W, H, GAP = 3.02, 2.4, 0.12
 WALLS = ("#FDEBD0", "#E3F0FA", "#E9F4E4", "#FBE6EE")
 
 
@@ -29,7 +30,7 @@ def room(k):
 
 @figure("s1-00-map", size=(FULL, 3.6), kind="drawing",
         alt="A house with a red roof and three floors of four rooms. A dashed way with an arrow goes from room 1 at the lower left to room 12 at the upper right. The rooms have a chocolate teapot, a "
-            "chair with a pan, a sock, Teddy in a yellow raincoat, a cat behind a window, an apple in a tub of water, a magnet at a can, a towel in two hands, water and a heap on trays, "
+            "chair with a pan, a sock, Teddy in a yellow raincoat, a cat behind a window, an apple in a tub of water on a table, a magnet at a can, a towel in two hands, water and a heap on trays, "
             "a sheep with a jumper, a newspaper with a roll of paper, and Teddy with three cloths.")
 def the_map(c):
     page(c, FULL, 3.6)
@@ -46,7 +47,7 @@ def the_map(c):
     for k in range(1, 13):
         x, y = room(k)
         way.append((x + W / 2, y + 0.2))
-    way[0], way[-1] = (way[0][0] - 0.9, way[0][1]), (way[-1][0] - 1.0, way[-1][1])
+    way[0], way[-1] = (way[0][0] - 0.9, way[0][1]), (way[-1][0] - 1.5, way[-1][1])
     out = [way[0]]
     for i, j in ((3, 4), (7, 8)):                            # a ladder to the next floor, at the outer wall
         d = 1 if i == 3 else -1
@@ -65,14 +66,14 @@ def the_map(c):
             continue
         for t in range(n):
             a.stroke([p + (q - p) * t / n, p + (q - p) * (t + 0.55) / n], "#C2562E", 2.6, soft=False)
-    arrow(a, [out[-1], (out[-1][0] + 0.45, out[-1][1])], width=3.0, head=0.25)
+    arrow(a, [out[-1], (out[-1][0] + 0.42, out[-1][1])], width=3.0, head=0.25)
 
     def at(k, dx=0.0, dy=0.45, s=0.6, turn=0):
         x, y = room(k)
         return Art(c, (x + W / 2 + dx, y + dy), s, turn=turn)
-    pot(at(1, 0.15, 0.45, 0.62), "chocolate")
+    pot(at(1, 0.1, 0.45, 0.5), "chocolate")
     thing(at(2, -0.35, 0.45, 0.72), "chair", "wood")
-    thing(at(2, 0.75, 0.45, 0.4), "pan", "metal")
+    thing(at(2, 0.6, 0.45, 0.4), "pan", "metal")
     sock(at(3, -0.65, 1.1, 0.75), 1.0)
     left, right = (-1.7, 1.6), (1.7, 1.6)
     x, y = room(4)
@@ -81,12 +82,13 @@ def the_map(c):
         drop(a, (x + W / 2 + dx, y + dy), 0.09)
     x, y = room(5)
     f = Art(c)
-    frame(f, x + 0.85, y + 0.75, x + 2.35, y + 2.05, "clear")
-    cat(Art(c, (x + 1.55, y + 0.78), 0.41))
-    shine(f, x + 0.85, y + 0.75, x + 2.35, y + 2.05)
+    frame(f, x + 1.05, y + 0.85, x + 2.35, y + 2.05, "clear")
+    cat(Art(c, (x + 1.62, y + 0.88), 0.37))
+    shine(f, x + 1.05, y + 0.85, x + 2.35, y + 2.05)
     x, y = room(6)
-    with tub(c, x + W / 2 + 0.1, y + 0.42, 0.95, 1.2, 0.65) as (t, _):
-        floats(c, "apple", x + W / 2 + 0.1, t, 0.5)
+    table(c, x + 0.72, x + 2.88, y + 1.05, 0.25, leg=y + 0.42)
+    with tub(c, x + 1.8, y + 0.92, 0.8, 1.0, 0.55) as (t, _):
+        floats(c, "apple", x + 1.8, t, 0.42)
     can(at(7, 0.0, 0.42, 0.52), "steel")
     magnet(at(7, 0.0, 1.98, 0.52))
     towel_move(at(8, 0.1, 1.2, 0.62), "twist")
@@ -97,13 +99,15 @@ def the_map(c):
     sheep(at(10, -0.6, 0.45, 0.42))
     jumper(at(10, 0.78, 0.55, 0.5))
     news(at(11, -0.6, 0.45, 0.62))
-    paper_roll(at(11, 0.75, 1.0, 0.5))
+    paper_roll(at(11, 0.65, 1.0, 0.38))
     x, y = room(12)
-    a.stroke([(x + 0.95, y + 2.1), (x + 2.95, y + 2.1)], "#7A4B22", 2.4, soft=False)
-    for dx, m in ((1.25, "cloth"), (1.95, "wool"), (2.65, "sponge")):
-        a.made(box(x + dx - 0.28, y + 1.1, x + dx + 0.28, y + 2.1, 0.03), m, step=0.6)
-    teddy(c, (x + 2.0, y + 0.36), 0.32)
+    a.stroke([(x + 1.5, y + 2.1), (x + 2.92, y + 2.1)], "#7A4B22", 2.4, soft=False)
+    for dx, m in ((1.75, "cloth"), (2.21, "wool")):
+        a.made(box(x + dx - 0.2, y + 1.0, x + dx + 0.2, y + 2.1, 0.03), m, step=0.6)
+    towelling(a, x + 2.47, y + 1.0, x + 2.87, y + 2.1)
+    teddy(c, (x + 0.98, y + 0.36), 0.27)
     for k in range(1, 13):
         x, y = room(k)
-        a.dot((x + 0.36, y + H - 0.36), 0.3, INK, None)
-        c.text((x + 0.36, y + H - 0.36), rf"\textbf{{{k}}}", color="white", size="large")
+        x += 0.82 if k == 8 else 0.36                       # the ladder stands in the corner of room 8
+        a.dot((x, y + H - 0.36), 0.3, INK, None)
+        c.text((x, y + H - 0.36), rf"\textbf{{{k}}}", color="white", size="large")

@@ -17,7 +17,7 @@ def phone(a):
 
 def bubble(a, x, y, tip, r=(0.62, 0.55)):
     """A speech bubble whose tip points at the mouth."""
-    a.shape(tube([(x + (tip[0] - x) * 0.45, y + (tip[1] - y) * 0.45), tip], 0.3, 0.04, soft=False), "#FFFFFF", INK, 1.2)
+    a.shape(tube([(x + (tip[0] - x) * 0.3, y + (tip[1] - y) * 0.3), tip], 0.3, 0.04, soft=False), "#FFFFFF", INK, 1.2)
     a.shape(oval((x, y), *r), "#FFFFFF", INK, 1.2)
     a.shape(oval((x, y), r[0] - 0.05, r[1] - 0.05), "#FFFFFF", None)
 
@@ -35,9 +35,9 @@ def call(c):
     person(c, "sam", (x0 + 1.15, y), 0.5, right=(1.75, 3.9), mood="o", look=(1, 0.6))
     person(c, "grandfather", (x0 + 3.15, y), 0.46, look=(-1, -0.8))
     bubble(a, x0 + 2.0, y + 4.55, (x0 + 1.45, y + 3.0), r=(0.6, 0.5))
-    a.word((x0 + 2.0, y + 4.55), "!", size="Large")
+    a.word((x0 + 2.0, y + 4.55), r"\textbf{!}")
     x0 = b[1][0]
-    person(c, "sam", (x0 + 0.95, y), 0.5, look=(1, 0.6))
+    person(c, "sam", (x0 + 0.95, y), 0.5, mood="flat", look=(1, 0.6))
     p = person(c, "grandfather", (x0 + 2.75, y), 0.46, right=(1.35, 4.6), mood="o")
     phone(p.sub((1.28, 5.0), 0.85, turn=-8))
     hand(p, "grandfather", (1.45, 4.62))

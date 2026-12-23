@@ -6,7 +6,7 @@ from _s1 import CM, INK, STRUT, WORD, Art, box, oval, page, thing
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
-HEAD = (("hard", 4.35), ("bends", 5.75), ("stretches", 7.35), ("waterproof", 9.2), ("see-through", 11.05), ("magnet", 12.65))
+HEAD = (("hard", 4.35), ("bends", 5.75), ("stretches", 7.2), ("waterproof", 9.0), ("see-through", 11.02), ("magnet", 12.7))
 ROWS = (("wood", "#+oooo"), ("metal", "#+o#o+"), ("plastic", "+++#+o"), ("glass", "#oo##o"), ("pottery", "#oo#oo"), ("paper", "o#oo+o"), ("cloth", "o#+o+o"), ("rubber", "o###oo"), ("stone", "#oo+oo"))
 
 
