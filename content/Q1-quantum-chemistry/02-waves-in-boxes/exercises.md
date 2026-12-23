@@ -124,7 +124,7 @@ In carotene and its relatives double and single bonds do alternate. Here are the
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | $\lambda$, nm | 217 | 260 | 302 | 346 | 369 | 451 | 475 | 504 |
 
-- *(a)* Each double bond brings two electrons, and the box has $2q + 1$ bonds. With Kuhn's bond length the jump of a flat box is $18.8/(2q + 1)$ eV. What does it give for $q = 2$ and for $q = 15$?
+- *(a)* Each double bond brings two electrons, and the box has $2q + 1$ bonds. In these chains Kuhn takes 146 pm for a single bond and 135 pm for a double bond. Use the mean of the two. Show that the jump of a flat box is $19.0\ \mathrm{eV}/(2q + 1)$. (Kuhn prints 18.8.) What does it give for $q = 2$ and for $q = 15$?
 - *(b)* Plot the measured photon energy against $1/(2q + 1)$, and lay a line through the points. What does it say for a chain without end?
 - *(c)* Do the same for our four dyes, against $1/N$. What is different?
 - *(d)* A floor with hills and valleys holds the electrons of the highest full level in the valleys, which are the double bonds. The next level has its hills of $\psi^2$ on the single bonds. Explain with this why a gap stays.

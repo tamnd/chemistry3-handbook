@@ -165,15 +165,15 @@ For (b) use the ends of the table, $1/(2q+1) = 0.2$ and 0.032. A chain without e
 :::
 
 ::: answer exr:box-gap-that-stays
-*(a)* 3.76 eV for $q = 2$ and 0.61 eV for $q = 15$. The measured photons have 5.71 and 2.46 eV. So the flat box fails, and for the long chain it fails by a factor of four.
+*(a)* The mean is 140.5 pm. There are $2q$ electrons, so the jump goes from level $q$ to level $q + 1$. In a box of $2q + 1$ bonds it is $0.376\,(2q + 1)/[(2q + 1) \times 0.1405]^2 = 19.0/(2q + 1)$ eV. This gives 3.81 eV for $q = 2$ and 0.61 eV for $q = 15$. The measured photons have 5.71 and 2.46 eV. So the flat box fails, and for the long chain it fails by a factor of four.
 
-*(b)* Our line is $1.86\ \mathrm{eV} + 19.7\ \mathrm{eV}/(2q + 1)$. For a chain without end 1.86 eV are left. The slope is close to the 18.8 of the box.
+*(b)* Our line is $1.86\ \mathrm{eV} + 19.7\ \mathrm{eV}/(2q + 1)$. For a chain without end 1.86 eV are left. The slope is close to the 19.0 of the box.
 
 *(c)* The four dyes give $0.35\ \mathrm{eV} + 15.4\ \mathrm{eV}/N$. Their line goes nearly to zero. Their bonds are all alike, and those of carotene are not.
 
 *(d)* The two states have about the same bend. But one of them has its electrons where the floor is low, and the other one where the floor is high. The difference stays, however long the chain is. Kuhn made this into a formula with one number for the hills, 2.0 eV, and it follows the table within 9 % [@kuhn1949].
 
-*(e)* Blue needs a dye that takes orange light near 600 nm, 2.07 eV. Our line reaches this at $q = 46$. No chain in the table is a third as long. So the relatives of carotene are yellow, orange and red.
+*(e)* Blue needs a dye that takes orange light near 600 nm, 2.07 eV. Our line reaches this at $q = 46$. The longest chain in the table is a third as long. So the relatives of carotene are yellow, orange and red.
 :::
 
 ::: hint exr:box-no-overlap

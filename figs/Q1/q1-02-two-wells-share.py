@@ -41,7 +41,7 @@ def state(even):
             v = y * math.cos(k * z) + s / k * math.sin(k * z)
         else:
             v = end * math.exp(-q * (u - D / 2 - W))
-        return v if even or x >= 0 else -v
+        return v if even or x <= 0 else -v      # the first hill is positive
 
     xs = np.linspace(-1.1, 1.1, 441)
     top = max(abs(f(x)) for x in xs)
@@ -54,7 +54,7 @@ assert (round(ONE, 3), round(LOW[0], 3), round(HIGH[0], 3)) == (0.814, 0.766, 0.
 
 @figure("q1-02-two-wells-share", size=(FULL, H), kind="graph",
         alt="The same two wells twice, each 0.5 nanometres wide with a wall of 0.2 nanometres between them. Left, a level at 0.766 electronvolts: the function is positive in both wells and does not reach zero between them. "
-            "Right, a level at 0.859: the function changes its sign in the middle. In the middle of the picture a small scale of energy shows both levels and a thin line at 0.814 between them.")
+            "Right, a level at 0.859: the function is positive in the left well, negative in the right one, and zero in the middle. In the middle of the picture a small scale of energy shows both levels and a dashed line at 0.814 between them.")
 def share(c):
     page(c, FULL, H)
     for x0, (e, pts), name in ((0.3, LOW, "same sign"), (9.0, HIGH, "opposite sign")):

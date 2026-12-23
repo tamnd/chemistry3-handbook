@@ -32,6 +32,7 @@ def drum(c):
         c.path([(x0 + s / 2, y0), (x0 + s / 2, y0 + s)] if right else [(x0, y0 + s / 2), (x0 + s, y0 + s / 2)], color=INK, width=1.1)
         text(c, x0 + s / 2, 0.55, name, INK, size="normalsize")
         text(c, x0 - 0.15, y0 + s / 2, "$y$", INK, "left", gap=1)
+        text(c, x0 + s + 0.15, y0, "$x$", INK, "right", gap=1)
     c.path([(6.7 + 0.55 * math.cos(t), 3.5 + 0.55 * math.sin(t)) for t in np.linspace(math.pi, math.pi / 2 - 1.0, 30)], color=KINETIC, width=1.6, arrow="->")
     text(c, 6.7, 2.95, "quarter", KINETIC, "below", gap=2)
     text(c, 6.7, 2.5, "turn", KINETIC, "below", gap=2)

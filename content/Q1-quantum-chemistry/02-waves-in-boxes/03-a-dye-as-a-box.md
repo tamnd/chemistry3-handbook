@@ -52,7 +52,7 @@ Nothing was adjusted. The length came from a table of bonds, and $N$ from counti
 The energy of the photon against the length of the chain. Dots: measured. Line: @eq:box-gap, computed. Both fall in the same way, and the line lies too high.
 :::
 
-What do you make of such a table? The first look is a disappointment. Every number is wrong, and the first dye should be colourless, if we believe the box. The second look is better. The order is right. The step for two more carbons is 126 nm in the model and, on average, 112 nm in the glasses. A theory that knows the mass of the electron and the length of a bond, and nothing about dyes, gets the colour of a dye to one fifth.
+What do you make of such a table? The first look is a disappointment. Every number is wrong, and the first dye should be colourless, if we believe the box. The second look is better. The order is right. The step for two more carbons is 126 nm in the model and, on average, 112 nm in the glasses. A theory that knows the mass of the electron and the length of a bond, and nothing about dyes, gets the colour of a dye to about one fifth.
 
 ## The colour that is left {#sec:box-colour-left}
 
@@ -65,7 +65,7 @@ Which light the four dyes take out, and which colour is left for your eye. The b
 So "a longer chain looks redder" is wrong, and "a longer chain *takes* redder light" is right. The colour in the glass walks the other way round: yellow, purple, blue-green. @fig:box-three-views-dye has the whole story of one glass on one line.
 
 ::: figure fig:box-three-views-dye {fig=q1-02-three-views-dye width=1}
-The second dye in three views. Left, the colour in the glass. Middle, the chain with its cloud. Right, eight electrons in the levels of a box of 1.11 nm.
+The second dye in three views. Left, the colour in the glass. Middle, the chain with its cloud. Right, eight electrons in the levels of a box of 1.11 nm. The jump of 2.74 eV is what the box gives. The green light that the real dye takes has 2.23 eV.
 :::
 
 ## Where the box fails {#sec:box-fails}

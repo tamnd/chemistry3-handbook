@@ -40,7 +40,7 @@ Benzene has six carbon atoms in a ring, with bonds of 139 pm, and each atom give
 $$ \frac{4 \times \qty{0.376}{eV.nm^2}}{(\qty{0.834}{nm})^2} = \qty{2.162}{eV}. $$
 Two electrons go to $j = 0$, and four to $j = \pm 1$. The smallest jump goes from 1 to 2:
 $$ (2^2 - 1^2) \times \qty{2.162}{eV} = \qty{6.49}{eV}. $$
-This is light of 191 nm, far in the ultraviolet. So the model says that benzene has no colour, and that is right. Six electrons on a *chain* of the same length took violet light at 328 nm. Closing the ring nearly doubles the jump.
+This is light of 191 nm, far in the ultraviolet. So the model says that benzene has no colour, and that is right. Six electrons on a *chain* of the same length took ultraviolet light at 328 nm. Closing the ring nearly doubles the jump.
 :::
 
 If you count the way along a circle through the six atoms, and not along the bonds, it is a little longer, and the jump becomes 5.9 eV. So do not read more than the size from such a number. Kuhn used the same idea for the dye of blood. He saw it as a closed ring for electrons [@kuhn1949].

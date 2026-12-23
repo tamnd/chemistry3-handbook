@@ -60,7 +60,7 @@ Take two wells of 0.5 nm with walls of 5 eV. One such well has its lowest level 
 | 0.1 | 0.666 | 0.931 |
 
 ::: figure fig:box-two-wells-share {fig=q1-02-two-wells-share width=0.97}
-Two wells of 0.5 nm with a wall of 0.2 nm between them. In the lower state the function goes across without a node, and in the higher state it has a node in the middle. The thin line is the level of one well. Computed.
+Two wells of 0.5 nm with a wall of 0.2 nm between them. In the lower state the function goes across without a node, and in the higher state it has a node in the middle. The dashed line is the level of one well. Computed.
 :::
 
 Look at the lower one. Between the wells the function does not have to fall to zero, so it can be flatter everywhere. Less bend is less energy. The electron that has two wells has a lower energy than the electron in one, although neither well got deeper. It has more room.

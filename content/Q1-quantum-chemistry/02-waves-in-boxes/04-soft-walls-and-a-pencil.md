@@ -98,7 +98,7 @@ The levels of a box of 1 nm. Left with hard walls, right with walls of 5 eV. Eac
 Three things to see. First, each level is lower than its brother with hard walls. The wave leaks a little into the wall, so it has more room and bends less. Second, there are only four levels. An electron with more than 5 eV is not held. Its curve swings outside, too, and does not run away, so for it *each* energy is allowed. Zhu and Singh asked students in several courses about wells of this kind, and about 40 % thought that a well with finite walls has separate levels only [@zhu2012]. Third, the higher the level, the more the electron is outside.
 
 ::: remark
-**Is there a formula after all?** For this one well you can fit a cosine inside to a falling curve outside, by hand. The fit works only when $\frac{\pi L}{\lambda}\tan\frac{\pi L}{\lambda} = \frac{\kappa L}{2}$, with $\kappa$ from the next section. You still have to find the energy by trial. Change the shape of the floor a little, and even this is gone. The pencil does not mind.
+**Is there a formula after all?** For this one well you can fit a cosine inside to a falling curve outside, by hand. The fit works only when $\frac{\pi L}{\lambda}\tan\frac{\pi L}{\lambda} = \frac{\kappa L}{2}$, with $\kappa$ from the next section. This gives levels 1 and 3. For 2 and 4 take a sine, and there is a second formula of the same kind. You still have to find the energy by trial. Change the shape of the floor a little, and even this is gone. The pencil does not mind.
 :::
 
 ::: check chk:box-pencil

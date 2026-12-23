@@ -14,7 +14,7 @@ $$ \psi = A \sin\frac{2\pi x}{\lambda}. $$
 
 *Step 2. What does the right wall ask for?* The sine must be zero at $x = L$. A sine is zero after each half wave. So there must be a whole number of half waves in the box, $L = j\lambda/2$, with $j = 1, 2, 3, \ldots$
 
-*Step 3. Which numbers are left out?* With $j = 0$ the function is zero everywhere. Then there is no electron. A negative $j$ gives the same function with the opposite sign, and this is the same state.
+*Step 3. Which numbers are left out?* With $j = 0$ the function is zero everywhere. Then there is no electron. A negative $j$ gives the same function with the opposite sign, and this is the same state. In the pictures of this chapter the first hill is always positive.
 
 *Step 4. The energy.* Put $\lambda = 2L/j$ into @eq:box-motion.
 :::
