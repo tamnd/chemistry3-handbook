@@ -48,7 +48,7 @@ This is the sentence that builds the cage, and it is the same in every chapter o
 
 A second sentence belongs to it. *Use one product at a time, from its own bottle, and rinse it away before the next one. If the label does not say that two products may meet, they do not meet.* The label knows what is in its own bottle. It does not know what stands beside it.
 
-If something has gone wrong, the order depends on the place [@poisoncontrolfirstaid2026]. Something is in an eye or on the skin: rinse at once with plenty of running water, and call while you rinse. There is a sharp smell, or somebody has trouble breathing: everybody goes out into fresh air first, and then you call. In all other cases the call comes first. You call the poison centre, or the emergency number of your country. Somebody else brings the pack to the telephone. Its name and its list help the people at the other end.
+If something has gone wrong, the order depends on the place [@poisoncontrolfirstaid2026]. Something is in an eye or on the skin: rinse at once with plenty of running water, and call while you rinse. Do not stop until they tell you to. There is a sharp smell, or somebody has trouble breathing: everybody goes out into fresh air first, and then you call. In all other cases the call comes first. You call the poison centre, or the emergency number of your country. Somebody else brings the pack to the telephone. Its name and its list help the people at the other end.
 
 ## How much, and by which way {#sec:cla-how-much}
 

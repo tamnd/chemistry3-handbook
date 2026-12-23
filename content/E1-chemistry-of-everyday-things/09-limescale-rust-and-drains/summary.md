@@ -18,7 +18,7 @@ Five kinds of dirt, five kinds of cleaner, and the two bars that hold for all of
 - *Choose by the kind of the dirt and not by the strength* (@law:scl-like-the-dirt).
 - *One product at a time,* from its own bottle, rinsed away before the next. What the label does not allow does not meet (@law:scl-one-at-a-time).
 - *Bleach meets water and nothing else,* in no bucket, no toilet and no pipe (@sec:scl-bleach, @sec:scl-pair).
-- *When something goes wrong:* out of bad air, water on skin and eye for at least 20 minutes, and a call to the poison centre or the emergency number (@sec:scl-if).
+- *When something goes wrong:* out of bad air, water on skin and eye at once, and a call to the poison centre or the emergency number while it runs (@sec:scl-if).
 
 ## The sums and their limits
 
