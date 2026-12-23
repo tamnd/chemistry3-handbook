@@ -18,7 +18,7 @@ Mai looks for more white clouds.
 Over a cup, on a field, in the sky.
 :::
 
-All three are made of tiny drops of water. High clouds can also be made of tiny bits of ice.
+All three are made of tiny drops of water. High clouds can also be made of tiny bits of ice, like the thin stripes in picture 3.
 
 Fog is a cloud that lies on the ground. So Mai can walk in it, hand in hand with Grandfather.
 

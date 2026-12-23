@@ -15,7 +15,7 @@ Where did the white go? Did it fall down? Did it fly home?
 The tiny drops evaporate, as the puddle did in Chapter 1. Their water is still there. It is in the air, and you cannot see it.
 
 ::: figure fig:stm-cloud-over-tea {fig=s2-05-cloud-over-tea width=1}
-Hot tea stays with Grandfather.
+The arrow shows where the water goes. You cannot see it.
 :::
 
 The cloud over the tea ends too. New drops come from below, and the drops at the top evaporate.

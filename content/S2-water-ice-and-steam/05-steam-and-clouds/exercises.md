@@ -23,7 +23,7 @@ Fog, dark smoke, a cloud, dust, a breath in winter.
 :::
 
 ::: exercise exr:stm-mixed-breath {level=1 kind=context}
-The story of Sam's breath is mixed up. Say the letters in the right order.
+It is cold outside. Sam comes out of the door and breathes out one time. The pictures are mixed up. Say the letters in the right order.
 
 ::: figure fig:stm-problem-mixed-story {fig=s2-05-problem-mixed-story width=1}
 Four pictures in the wrong order.

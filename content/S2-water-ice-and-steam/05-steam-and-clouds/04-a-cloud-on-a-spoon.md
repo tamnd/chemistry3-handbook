@@ -40,8 +40,8 @@ This box is for the adult. No person has tested this lab yet, so try it first wi
 Wait, breathe, look, look again.
 :::
 
-5. Do the same with the other spoon. Then make a pause.
-6. Draw on your sheet what you saw on each spoon.
+5. Draw on your sheet what you saw. Then make a pause.
+6. Do the same with the other spoon.
 
 ::: figure fig:stm-lab-two-spoons {fig=s2-05-lab-two-spoons width=1}
 Copy this on your sheet. Draw the white patches.
@@ -59,7 +59,7 @@ The white patch, as a lens shows it.
 
 Then the drops evaporate. On the cold spoon this takes longer.
 
-Did the other spoon get white too? That can happen, because your breath is warmer than both spoons. Was there no white at all? Then the grown-up cools the spoon again.
+Did the other spoon get white too? That can happen. There is water in your warm breath, and both spoons are cooler. Was there no white at all? Then the grown-up cools the spoon again.
 
 ::: note {for=parents}
 Ask: Where did this water come from? Do not say: The spoon sweats. In damp air the cold spoon gets white before any breath. That is no mistake, because the air of the room has water in it too.

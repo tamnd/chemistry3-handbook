@@ -13,8 +13,8 @@ readout:
     digits: 0
 say:
   steam:
-    en: "Ring 1 is on the gap. You see nothing there, but steam is there. It is hot and it burns."
-    vi: "Vòng 1 ở chỗ trống. Con không thấy gì, nhưng ở đó có hơi nước. Hơi nước rất nóng và gây bỏng."
+    en: "Ring 1 is on the gap. You see nothing there, but steam is there. It is hot, and it can burn your skin."
+    vi: "Vòng 1 ở chỗ trống. Con không thấy gì, nhưng ở đó có hơi nước. Hơi nước rất nóng và có thể làm con bị bỏng da."
   cloud:
     en: "Ring 2 is on the white cloud. This is not steam any more. It is made of tiny drops of water."
     vi: "Vòng 2 ở đám mây trắng. Đây không còn là hơi nước nữa. Nó gồm những giọt nước rất nhỏ."
