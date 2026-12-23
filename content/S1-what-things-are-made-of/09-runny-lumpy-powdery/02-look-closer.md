@@ -2,7 +2,7 @@
 title: Look closer
 ---
 
-"Why does sand make a heap?" asks Sam. Then he should look closer.
+"Why does sand make a heap?" asks Sam. "Look closer," says grandfather.
 
 ::: figure fig:grn-beach-hand-grain {fig=s1-09-beach-hand-grain width=1}
 The beach, a hand with sand, and the sand in a hand lens.
