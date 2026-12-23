@@ -20,7 +20,7 @@ You look at twenty plastic things at home. For each one you write down what it d
 - **Nothing is opened, emptied, heated, cut or burned.** You look, you press gently with your fingers, and you read. A full thing stays upright on its place.
 - **The adult lifts down** what stands high or is heavy. Nobody climbs on a chair.
 - **Something broken stays where it is.** Broken plastic has sharp edges, and the adult takes it away.
-- **Plastic bags are no toy.** A child can choke in one. So no child under six years takes part, and the bags go back to their place at once.
+- **Plastic bags are no toy.** A child can choke in one. Small lids can stick in a throat too. So no child under six years is in the room, and the bags go back to their place at once.
 - **Safety glasses:** you need none, because nothing here can splash, and nothing is bent until it breaks.
 - **Throw away:** nothing. Each thing goes back to its place. Afterwards wash your hands.
 - **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
@@ -29,7 +29,7 @@ You look at twenty plastic things at home. For each one you write down what it d
 
 **The page.** Draw a table with six columns: the thing, clear or milky, stiff or soft, what it is for, my guess, the number.
 
-1. Choose the things with the adult. Take as many different ones as you can: a clear bottle, a white bottle, a yoghurt cup, a lid, a bag, a box for the freezer, a disposable cup.
+1. Choose the things with the adult. Take as many different ones as you can: a clear bottle for water, a white bottle of milk, a yoghurt cup, a lid, a bag, a box for the freezer, a disposable cup.
 2. Look through the thing. Can you read a letter through it (clear), or only see light (milky)? If it is dyed, write "dyed".
 3. Press it gently. Does it spring back, does it stay bent, or does it not give way?
 4. Write down your guess with the help of the table under the lab, and only now look for the triangle. It is on the bottom, or near the edge.
@@ -63,7 +63,7 @@ Do not be sad about ten wrong guesses. You had only your eyes and two fingers. A
 
 - **The number is too small to read.** Take a photograph and make it larger, or let light fall on it from the side.
 - **There are two numbers.** One of them is often the number of the mould, and it has no triangle round it.
-- **All twenty are a 5.** Then you have only looked at lids and lunch boxes. Take a bottle and a bag.
+- **All twenty are a 5.** Then you have only looked at lids and lunch boxes. Take a bottle for a drink and a bag for food.
 
 ## Change one thing
 

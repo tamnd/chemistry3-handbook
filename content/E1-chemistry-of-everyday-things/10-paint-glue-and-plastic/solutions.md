@@ -15,7 +15,7 @@ title: Solutions
 1. Linseed oil. It took up 3 g more than it lost. Wall paint would get lighter, and the glue from two tubes would stay at 50 g.
 2. Each hook needs a place. If one tube is in excess, many hooks or places are left over. The net has holes and stays soft.
 3. Water, from the air. Each time the tube was open, some moist air went in.
-4. In a bin the heat of the reaction cannot get out, so the rags get warmer and react faster. On a line each rag has air on both sides, and the heat goes away.
+4. In a bin the heat of the reaction cannot get out, so the rags get warmer and react faster. On a line outside, away from things that burn, each rag has air on both sides, and the heat goes away.
 :::
 
 ::: answer chk:why-two-things-hold
@@ -136,7 +136,7 @@ A: at the border to the cup. B: in the glue. C: beside the joint. The owner of C
 :::
 
 ::: solution exr:glu-broken-cup
-In case A the adhesion on the cup failed. The next time the owner cleans the cup better, so that no fat is on it. In case B the cohesion failed. The layer was too thick, or the cup was used before the glue had stopped. A thinner layer and more time help. In case C the joint was stronger than the cup.
+In case A the adhesion on the cup failed. The next time the owner cleans the cup better, so that no fat is on it. In case B the cohesion failed. The layer was too thick, or the cup was used before the glue had stopped. A thinner layer and more time help. In case C the joint was stronger than the cup. None of the three cups is for hot drinks any more: heat and water make a glued joint weak, and a handle that comes off drops hot tea on a leg. Such a cup can hold pencils.
 :::
 
 ## Longer ones

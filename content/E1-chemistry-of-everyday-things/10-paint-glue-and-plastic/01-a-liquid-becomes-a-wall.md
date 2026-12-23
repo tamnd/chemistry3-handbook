@@ -92,7 +92,7 @@ The wet film, the dry film and a hair, all drawn 400 times as large as they are.
 
 A thin layer shows each mistake. If you roll a can that is meant for 100 square metres over 150, the dry film has only 27 µm, and the old colour looks through. @fig:glu-spread-the-can has the lines for three cans.
 
-::: figure fig:glu-spread-the-can {fig=e1-10-spread-the-can width=1}
+::: figure fig:glu-spread-the-can {fig=e1-10-spread-the-can width=1 interactive=spread-the-can}
 How thick the dry film is when a can is spread over more and more wall. Computed for a paint with 40 percent solids.
 :::
 

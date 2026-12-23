@@ -64,7 +64,7 @@ They gave it water. The liquid is made of small molecules called cyanoacrylate, 
 How a chain of instant glue starts. The curved arrows show where pairs of electrons go. R stands for a small group, in most tubes $\ce{C2H5}$.
 :::
 
-::: figure fig:glu-chain-grows {fig=e1-10-chain-grows width=1}
+::: figure fig:glu-chain-grows {fig=e1-10-chain-grows width=1 interactive=chain-grows}
 The chain after the start, after one step, after two and after nine. The negative charge is always on the last unit. That is why the next one always comes to the end.
 :::
 

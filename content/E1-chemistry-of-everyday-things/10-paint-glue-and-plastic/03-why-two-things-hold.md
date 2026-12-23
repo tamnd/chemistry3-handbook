@@ -81,11 +81,11 @@ In the left picture there is a second message. The rough plates held more than t
 Roughening does two things. It takes off what lies loosely on the ground, such as old paint and rust. And it makes more ground: a surface with hills has more area than a flat one, and more molecules find a neighbour. It does this only for a glue that runs into the valleys. For a glue that stays round on the hills, more hills are worse.
 
 ::: pitfall pit:glu-old-paint (Old paint is not sanded)
-In many countries paint had lead in it for a long time. In the United States it was forbidden for homes in 1978, so homes from before that year are more likely to have such paint. As long as it is in good shape, it is usually no problem. Sandpaper turns it into dust, and the dust harms people, small children most of all [@epalead2026]. So nobody sands, scrapes or burns off paint in an old house before a trained person has tested it. The same agency advises to hire a certified firm for the work [@epaleaddiy2026]. In your country the health office or the building office knows whom to ask (@fig:glu-old-paint-and-lead). (Page of 12 November 2026.)
+In many countries paint had lead in it for a long time. In the United States it was forbidden for homes in 1978, so homes from before that year are more likely to have such paint. The year is another one in each country, and in some it is much later. If you do not know it, act as if the paint has lead in it. As long as it is in good shape, it is usually no problem. Sandpaper turns it into dust, and the dust harms people, small children most of all [@epalead2026]. So nobody sands, scrapes or burns off paint in an old house before a trained person has tested it. The same agency advises to hire a certified firm for the work [@epaleaddiy2026]. In your country the health office or the building office knows whom to ask (@fig:glu-old-paint-and-lead). (Page of 12 November 2026.)
 :::
 
 ::: figure fig:glu-old-paint-and-lead {fig=e1-10-old-paint-and-lead width=1}
-Before anybody touches old paint: three questions and whom to ask.
+Before anybody touches old paint: three questions and whom to ask. The years differ from country to country. If you do not know them, take the way "yes".
 :::
 
 ## Which glue for what? {#sec:glu-which}

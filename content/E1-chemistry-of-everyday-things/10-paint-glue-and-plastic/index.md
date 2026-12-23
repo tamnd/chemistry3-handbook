@@ -18,7 +18,7 @@ Three things that stick, then. One took an hour, one took seconds, and one never
 
 After this chapter you can:
 
-- tell with a kitchen scale whether a film dries or reacts;
+- say from its mass whether a film dries or reacts;
 - compute how thick a coat of paint is, wet and dry;
 - say why a thin layer of glue on clean ground holds better than a thick one, and where this rule ends;
 - explain with one drawing why a tape comes off at its end and does not slide;

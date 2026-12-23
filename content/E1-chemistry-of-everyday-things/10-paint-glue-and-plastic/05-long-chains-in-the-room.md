@@ -50,7 +50,7 @@ At room temperature the tangle of a clear cup is frozen. The chains tremble, but
 
 A plastic with crystals is different. Its tangle gets soft too, often far below 0 °C. That is why a polypropylene cup is tough and not brittle. The crystals hold it in its shape until they melt, and this is a second and much higher point. @fig:glu-warm-the-chains has both points for six plastics, with the numbers of a trade page [@kunststoffprofi2026].
 
-::: figure fig:glu-warm-the-chains {fig=e1-10-warm-the-chains width=1}
+::: figure fig:glu-warm-the-chains {fig=e1-10-warm-the-chains width=1 interactive=warm-the-chains}
 Six plastics on a thermometer. An open mark stands where the tangle gets soft, and a full mark where the crystals melt. Guide values from a trade page [@kunststoffprofi2026].
 :::
 
