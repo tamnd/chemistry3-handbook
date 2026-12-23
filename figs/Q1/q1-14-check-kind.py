@@ -8,7 +8,7 @@ H = 3.6
 
 
 @figure("q1-14-check-kind", size=(FULL, H), kind="graph",
-        alt="Four small graphs of energy against distance, each with a full and a broken line. For hydrogen and for fluorine the broken line climbs away from the full one. For two hydrogen atoms with equal spins and for the ion HeH+ the two lines stay side by side.")
+        alt="Four small graphs of energy against distance, each with a full and a broken line. For hydrogen and for fluorine the broken line climbs away from the full one; for fluorine the lines end at 3.8 bohr. For two hydrogen atoms with equal spins and for the ion HeH+ the two lines stay side by side.")
 def kinds(c):
     page(c, FULL, H)
     k, f2 = read("kinds"), read("f2-curve")
@@ -18,6 +18,7 @@ def kinds(c):
     for one, two, words in (("H2_one", "H2_all", r"1. $\mathrm{H_2}$"), ("HeH_one", "HeH_all", r"2. $\mathrm{HeH^+}$"), ("H2triplet_one", "H2triplet_all", "3. two H, equal spins")):
         end = k[-1][two]
         sets.append((x, [(q[one] - end) * ev for q in k], [(q[two] - end) * ev for q in k], words))
+    f2 = [q for q in f2 if q["R_angstrom"] < 2.05]                 # farther out coupled clusters fail, too
     sets.append(([q["R_angstrom"] / 0.529177 for q in f2], [q["one_eV"] for q in f2], [q["cc_eV"] for q in f2], r"4. $\mathrm{F_2}$"))
     for i, (xs, a, b, words) in enumerate(sets):
         x0, y0 = 1.0 + 6.75 * (i % 2), 5.35 - 4.25 * (i // 2)

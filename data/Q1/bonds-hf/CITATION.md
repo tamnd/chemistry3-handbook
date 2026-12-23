@@ -24,7 +24,7 @@ Two kinds of numbers are in this folder.
 | `extract/dodge.csv` | Helium: the chance for one electron on a line through the nucleus when the other one is found 0.6 bohr above it |
 | `extract/decide.csv` | The same for hydrogen at 1.4 and at 6 bohr, with one electron at the first nucleus |
 | `extract/two-electron-ions.csv` | A nucleus of charge 1 to 6 with two electrons |
-| `extract/f2-curve.csv` | Fluorine at many distances by one determinant, by one determinant with two sets of orbitals, and by CCSD(T) |
+| `extract/f2-curve.csv` | Fluorine at many distances by one determinant, by one determinant with two sets of orbitals, and by CCSD(T). Beyond about 2.1 Å the last column is wrong, because CCSD(T) starts from one determinant and this start is no longer good. The chapter shows it only up to 2.0 Å |
 | `extract/co-dipole.csv` | The dipole of carbon monoxide at ten distances, set aug-cc-pVTZ. Plus means that the minus end is at the carbon |
 | `extract/water-weights.csv`, `extract/water-energy.csv` | Water with all configurations of the set 6-31G: the weights in falling order, and the energies |
 | `extract/two-configurations.csv` | Fluorine at its length with two configurations, and beryllium with $2\mathrm{s}^2$ and the three $2\mathrm{p}^2$: the energies, and the shares |

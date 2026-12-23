@@ -106,5 +106,5 @@ And there is a look at the function: ask the program for the largest weight. If 
 :::
 
 ::: figure fig:mis-check-kind {fig=q1-14-check-kind width=1}
-For question 1. The energy against the distance: full line, all configurations; broken line, one determinant. The zero is the end of the full line far away. Computed for this book.
+For question 1. The energy against the distance: full line, all configurations; broken line, one determinant. The zero is the energy of the two pieces far apart. For $\ce{F2}$ the full line is made with coupled clusters. It ends at 3.8 bohr, because farther out this method fails as well. Computed for this book.
 :::
