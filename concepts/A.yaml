@@ -500,13 +500,13 @@
   term:
     en: chemical exchange
     vi: trao đổi hoá học
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/02-shake-with-heavy-water
   prerequisites: [chemical-shift, rate-constant]
 - id: coalescence
   term:
     en: coalescence
     vi: sự nhập vạch
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/04-two-lines-melt-into-one
   prerequisites: [chemical-exchange]
 - id: cosy
   term:

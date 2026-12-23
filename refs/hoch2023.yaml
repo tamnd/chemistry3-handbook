@@ -1,0 +1,15 @@
+key: hoch2023
+type: article
+authors: [Jeffrey C. Hoch, Kumaran Baskaran, Harrison Burr, John Chin, Hamid R. Eghbalnia, Toshimichi Fujiwara, Michael R. Gryk, Takeshi Iwata, Chojiro Kojima, Genji Kurisu, Dmitri Maziuk, Yohei Miyanoiri, Jonathan R. Wedell, Colin Wilburn, Hongyang Yao, Masashi Yokochi]
+title: "Biological Magnetic Resonance Data Bank"
+journal: Nucleic Acids Research
+volume: 51
+number: D1
+pages: "D368-D376"
+year: 2023
+doi: 10.1093/nar/gkac1050
+accessed: 2026-12-23
+open: true
+note: "We read only the abstract."
+uses:
+  A2/09: "The paper on the data bank from which the measured sheets come. The abstract only."
