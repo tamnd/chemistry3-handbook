@@ -50,7 +50,7 @@ def summary(c):
     # the line
     for k, (right, left, words) in enumerate(((("H", "C"), "R", "aldehyde"), (("R", "C"), "R", "ketone"), (("OR", "O"), "R", "ester"), (("NH_2", "N"), "R", "amide"))):
         x = 7.65 + 1.52 * k
-        acyl(c, x, 2.35, right=right, left=left, bond=0.58)
+        acyl(c, x, 2.35, right=right, left=left, bond=0.5)
         c.circle((x, 1.45), 0.08, color=None, fill=CENTRE)
         say(c, x, 1.05, words)
     c.arrow((7.05, 1.45), (13.2, 1.45), color=CENTRE, width=1.2)

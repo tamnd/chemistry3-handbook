@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o2-01-problem-which-face from figs/O2/o2-01-problem-which-face.py, function face; fig:mov-problem-face -->
-<metadata id="m3-figure">{"name": "o2-01-problem-which-face", "source": "figs/O2/o2-01-problem-which-face.py", "function": "face", "labels": ["fig:mov-problem-face"], "sha256": "ebeb3b2a4d823e6af41cb0dfb2e903465d2c19cf02200be44301308f1029846c", "kind": "structure", "alt": "Three flat molecules seen from above and a little from the front. In each one the oxygen atom of C=O is at the back, a little to the right, and a hydride ion stands above the carbon atom. Ethanal has a methyl group on the left and an H atom on the right. Pentan-3-one has an ethyl group on each side. Pentan-2-one has a propyl group on the left and a methyl group on the right."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-which-face", "source": "figs/O2/o2-01-problem-which-face.py", "function": "face", "labels": ["fig:mov-problem-face"], "sha256": "98deaff7dcb3a63e5498c31b69806ac30a9fc21c69c050cf82e7636fb70769b3", "kind": "structure", "alt": "Three flat molecules seen from above and a little from the front. In each one the oxygen atom of C=O is at the back, a little to the right, and a hydride ion stands above the carbon atom. Ethanal has a methyl group on the left and an H atom on the right. Pentan-3-one has an ethyl group on each side. Pentan-2-one has a propyl group on the left and a methyl group on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -51,7 +51,8 @@
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 66.13 -74.81 L 73.76 -68.91 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 64.4 -72.76 L 72 -66.87 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 65.28 -73.79 L 37.84 -73.79 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
-<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 65.28 -73.79 L 72.43 -79.34 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
+<path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 65.28 -73.79 L 77.16 -83 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
+<path fill="#ffffff" stroke-width="0.1" stroke="#ffffff" stroke-miterlimit="10" d="M 83.25 -83 C 83.25 -79.79 80.53 -77.19 77.16 -77.19 C 73.79 -77.19 71.06 -79.79 71.06 -83 C 71.06 -86.21 73.79 -88.81 77.16 -88.81 C 80.53 -88.81 83.25 -86.21 83.25 -83 Z M 83.25 -83 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
 <path fill="#ffffff" stroke-width="1.096" stroke="#1d4ed8" stroke-miterlimit="10" d="M 73.59 -29.17 C 73.59 -24.8 69.87 -21.26 65.28 -21.26 C 60.7 -21.26 56.98 -24.8 56.98 -29.17 C 56.98 -33.54 60.7 -37.08 65.28 -37.08 C 69.87 -37.08 73.59 -33.54 73.59 -29.17 Z M 73.59 -29.17 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
 <path fill="none" stroke-width="1.196" stroke="#1d4ed8" stroke-miterlimit="10" d="M 65.28 -39.17 L 65.28 -64.34 " transform="matrix(0.996, 0, 0, -0.996, -1.375, 2.545)"/>
 <path fill="#1d4ed8" stroke-width="0.921" stroke="#1d4ed8" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.996, 0.996, 0, 63.626, 64.453)"/>
@@ -76,7 +77,7 @@
 <g fill="#c30503">
 <use xlink:href="#glyph-0-0" x="72.77" y="69.395"/>
 </g>
-<g fill="#1d4ed8">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="72.194" y="88.066"/>
 </g>
 <g fill="#1d4ed8">

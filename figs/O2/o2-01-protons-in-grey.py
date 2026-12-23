@@ -12,9 +12,9 @@ FLAT = {"m": (-S, -L), "o": (S, -L), "e": (2 * S, 0)}
 WAY = [
     shape("ester", "CC(=O)OC", [(-S, -L), (0, 0), (0, 1), (S, -L), (2 * S, 0)]),
     shape("ester with a proton", "CC(=[OH+])OC", [(-S, -L), (0, 0), (0, 1), (S, -L), (2 * S, 0)]),
-    shape("first adduct", "CC(O)([OH2+])OC", [(-S, -L), (0, 0), (0, 1), (0, -1), (S, -L), (2 * S, 0)]),
-    shape("adduct", "CC(O)(O)OC", [(-S, -L), (0, 0), (0, 1), (0, -1), (S, -L), (2 * S, 0)]),
-    shape("adduct with a proton", "CC(O)(O)[OH+]C", [(-S, -L), (0, 0), (0, 1), (0, -1), (S, -L), (2 * S, 0)]),
+    shape("first adduct", "CC(O)([OH2+])OC", [(-S, -L), (0, 0), (0, 1), (-0.35, -0.94), (S, -L), (2 * S, 0)]),
+    shape("adduct", "CC(O)(O)OC", [(-S, -L), (0, 0), (0, 1), (-0.35, -0.94), (S, -L), (2 * S, 0)]),
+    shape("adduct with a proton", "CC(O)(O)[OH+]C", [(-S, -L), (0, 0), (0, 1), (-0.35, -0.94), (S, -L), (2 * S, 0)]),
     shape("acid with a proton", "CC(=[OH+])O", [(-S, -L), (0, 0), (0, 1), (S, -L)]),
     shape("acid", "CC(=O)O", [(-S, -L), (0, 0), (0, 1), (S, -L)])]
 BEFORE = ("H^+", "H_2O", "-H^+", "H^+", "-CH_3OH", "-H^+")

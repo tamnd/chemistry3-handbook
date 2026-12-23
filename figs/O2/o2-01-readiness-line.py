@@ -17,7 +17,7 @@ def line(c):
     page(c, FULL, H)
     for k, (right, left, words) in enumerate(SEVEN):
         x = 1.05 + 1.9 * k
-        acyl(c, x, 3.5, right=right, left=left, bond=0.66)
+        acyl(c, x, 3.5, right=right, left=left, bond=0.58)
         c.circle((x, 2.35), 0.09, color=None, fill=CENTRE)
         for j, s in enumerate(words):
             say(c, x, 1.75 - 0.42 * j, s)

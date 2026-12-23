@@ -56,7 +56,7 @@ Take care not to go too far with this. It is tempting to say "40 % of the second
 
 What the second drawing gives you is a *place*. It puts the plus on carbon, and it shows that a pair is missing there. In the next section a partner brings this pair. The mechanisms of the whole volume can be read from this one drawing.
 
-Turn the map in @fig:mov-map-turn and look at it from the edge and from above. From the edge you see the red end and the blue end. From above the carbon atom, the blue place lies open. Nothing stands in front of it, because the molecule is flat.
+Turn the map in @fig:mov-map-turn and look at it from the edge and from above. From the edge you see the red end and the blue end. From above the carbon atom, the blue place lies open. Nothing stands in front of it, because the molecule is flat. The darkest blue lies at the end with the two H atoms, because this part of the skin is the farthest from the minus of oxygen. Carbon itself is paler, but it is the atom with an empty place for a pair.
 
 ::: figure fig:mov-map-turn {fig=o2-01-methanal-map-turn width=1 interactive=methanal-map-turn}
 The charge map of methanal in space. The colours are those of @fig:mov-charge. Look for the side from which a negative partner has a free way to the blue place.

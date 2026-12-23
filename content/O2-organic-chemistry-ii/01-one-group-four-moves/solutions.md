@@ -172,7 +172,7 @@ in V/m.
 3. $\const{R}T$ at 25 °C is 2.48 kJ/mol, and $77/2.48 = 31$. A hydrogen bond has about a quarter of it.
 4. The water molecules between and around the two turn their ends and make the field smaller. And the ion is surrounded by water molecules that it holds with several hydrogen bonds. Some of these have to go before the pair can reach carbon. In the gas, without water, the full 77 kJ/mol would pull.
 
-A second look: with the dipole formula $2\mu/(4\pi\varepsilon_0 r^3)$ the field is $5.2 \times 10^9$ V/m. It is 8 % lower, because at 3 Å the molecule is not yet small against the distance.
+A second look: with the dipole formula $2\mu/(4\pi\varepsilon_0 r^3)$ the field is $5.2 \times 10^9$ V/m. It is 7 % lower, because at 3 Å the molecule is not yet small against the distance.
 :::
 
 ::: hint exr:mov-what-else-fits
@@ -258,5 +258,5 @@ The product has C=O at the place where the second molecule of ester was attacked
 2. The missing frame has a carbon atom with four single bonds: to $\ce{CH3}$, to $\ce{O-}$, to $\ce{OCH3}$ and to the new $\ce{CH2}$ that carries the other ester group. In short, $\ce{CH3C(O-)(OCH3)CH2COOCH3}$.
 3. A pair of $\ce{O-}$ comes back and makes C=O, and methoxide goes with its pair. The product is methyl 3-oxobutanoate, $\ce{CH3COCH2COOCH3}$.
 4. "H, E, L". Chapter 8 adds one more letter, because the product has an H atom that is much more acidic than the one of the start.
-5. With pentan-3-one the frame has two ethyl groups, $\ce{O-}$ and the new $\ce{CH2}$. None of the carbon groups leaves, so the oxygen atom takes a proton. The word is "H, E".
+5. With pentan-3-one the frame has two ethyl groups, $\ce{O-}$ and the new $\ce{CH2}$. None of the carbon groups leaves in this step, so the oxygen atom takes a proton. The word is "H, E".
 :::

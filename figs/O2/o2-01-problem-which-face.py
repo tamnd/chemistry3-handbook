@@ -38,13 +38,16 @@ def face(c):
         bonds = [("C", "O", 2)]
         for tag, atoms in (("l", left), ("r", right)):
             if atoms == "H":
-                places["h"], words["h"] = way(330, 1.3), "H"
+                places["h"] = way(330, 1.3)
                 bonds.append(("C", "h", 1))
                 continue
             for k, p in enumerate(atoms):
                 places[f"{tag}{k}"] = p
                 bonds.append(("C" if k == 0 else f"{tag}{k - 1}", f"{tag}{k}", 1))
         see = sticks(c, places, bonds, words, (x, 1.65), -30, TILT, SCALE)
+        if "h" in places:                       # black: only the hydride that comes in is blue
+            c.circle(see(places["h"]), 0.22, color="white", width=0.1, fill="white")
+            c.label(see(places["h"]), "\\mathrm{H}", pos="center", color="ink")
         q = see((0, 2.9, 0))
         c.circle(q, 0.3, color=IN, width=1.1, fill="white")
         c.label(q, "\\mathrm{H^-}", pos="center", color=IN)

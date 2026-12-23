@@ -25,8 +25,8 @@ AFTER = [(0, 1.42, 0), (0, 0, 0), down(0, 1.32), (-0.9, 1.75, 0), down(120, 1.10
 
 
 @figure("o2-01-flat-becomes-tetrahedral", size=(FULL, H), aspect="auto", kind="mechanism",
-        alt="Left: a flat molecule of methanal with balls for C, O and two H atoms, and a hydroxide ion above the carbon atom. An arrow leads to the right. Right: the carbon atom has a new bond up to the "
-            "oxygen atom of hydroxide, and its three old bonds point down and outward. The angle between two old bonds is about 120 degrees before and about 109.5 degrees after.")
+        alt="Left: a flat molecule of methanal with balls for C, O and two H atoms, and a hydroxide ion with its minus sign above the carbon atom. An arrow leads to the right. Right: the carbon atom has a new bond up to the "
+            "oxygen atom of hydroxide, its three old bonds point down and outward, and the old oxygen atom has the minus sign. The angle between two old bonds is about 120 degrees before and about 109.5 degrees after.")
 def fold(c):
     page(c, FULL, H)
     flat = molecules.structure("structures/formaldehyde.yaml")
@@ -35,6 +35,8 @@ def fold(c):
     ion = mo.molecule({"id": "hydroxide", "name": "hydroxide", "smiles": "[OH-]", "charge": -1, "space": {"source": "by hand", "xyz": [(0, 0, 0), (-0.9, 0.35, 0)]}})
     w = np.array([-0.45, 2.35, 0])
     models.molecule(c, flat, turn, tilt, scale, a, xyz=FLAT, more=models.pieces(c, ion, turn, tilt, scale, a, xyz=[tuple(w), tuple(w + (-0.9, 0.3, 0))]))
+    o = np.array(a) + scale * models.view(w, turn, tilt)[:2]
+    c.label(o + (0.42, 0.3), "-", pos="center", gap=0)
     c.arrow(np.array(a) + scale * models.view(w * 0.78, turn, tilt)[:2], np.array(a) + scale * models.view(w * 0.27, turn, tilt)[:2], color=IN, width=1.2)
     molecules.reaction_arrow(c, (6.1, 2.6), "<=>", 1.2)
     after = mo.molecule({"id": "adduct", "name": "adduct", "smiles": "OC[O-]", "charge": -1, "space": {"source": "by hand", "xyz": AFTER}})
@@ -42,5 +44,7 @@ def fold(c):
     p, q = (np.array(b) + scale * models.view(np.array(v, float), turn, tilt)[:2] for v in ((0, 0.37, 0), (0, 1.05, 0)))
     models.molecule(c, after, turn, tilt, scale, b, xyz=AFTER)
     c.segment(p, q, color=IN, width=3.2)
+    o = np.array(b) + scale * models.view(np.array(AFTER[2], float), turn, tilt)[:2]
+    c.label(o + (0.42, 0.3), "-", pos="center", gap=0)
     say(c, 3.1, 0.4, "flat: about 120° between the old bonds")
     say(c, 9.9, 0.4, "folded: about 109.5°")

@@ -78,9 +78,9 @@ Many learners know that oxygen is the greedy atom, and yet they bring the pair t
 Two drawings with a fault, and the right one. Count the bonds at carbon in A and the electrons at oxygen in B.
 :::
 
-In A the pair comes to carbon and the double bond stays. Then carbon has five bonds, which means ten electrons, and it has room for eight. In B the pair goes to oxygen. Oxygen has eight electrons already, so it is full, and it is the *rich* end. A negative ion that comes near it is pushed away. In C there are two arrows. Carbon gets one bond and gives one up, and oxygen gets a third lone pair and the minus sign.
+In A the pair comes to carbon and the double bond stays. Then carbon has five bonds, which means ten electrons, and it has room for eight. In B the pair goes to oxygen. Oxygen has eight electrons already, so it is full (with the new pair it would have ten), and it is the *rich* end. A negative ion that comes near it is pushed away. In C there are two arrows. Carbon gets one bond and gives one up, and oxygen gets a third lone pair and the minus sign.
 
-There is a short test for all such drawings. First find the poor atom. Then count to four at carbon. Then add up the charges: they are the same before and after. In C the hydroxide ion brings −1, and the product has −1 at the other oxygen atom.
+There is a short test for all such drawings. First find the poor atom. Then count to four at carbon. Then add up the charges: they are the same before and after. In C the hydroxide ion brings −1, and the product has −1 at the other oxygen atom. In A and B the sum is −1 too, so the charges do not find these two faults. The count of the electrons does.
 
 One question of the opening is still open. Hydroxide, hydride and ammonia: do they all go the same way? They do. The pair is a different one each time, from oxygen, from a B−H or Al−H bond in the usual reagents, or from nitrogen. The place where it goes is the same carbon atom, and the direction is the same too.
 
