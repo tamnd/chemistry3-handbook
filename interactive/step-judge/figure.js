@@ -21,7 +21,7 @@ chbFigure("step-judge", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var l = LINES[v.line - 1], can = l[3] === 1, say = "ask";
-      if (v.guess > 0) say = ((v.guess === 1) === can ? "right" : "wrong") + (can ? "_step" : "_sum");
+      if (v.guess > 0) say = ((v.guess === 1) === can ? "right" : "wrong") + (can ? "-step" : "-sum");
       return { before: sum(l[1]), after: sum(l[2]), can: can, say: say };
     },
     draw: function (v, m, t) {

@@ -24,6 +24,7 @@ Take these three steps as given: $\ce{2NO -> N2O2}$, then $\ce{N2O2 + H2 -> N2O 
 :::
 
 ::: exercise exr:ste-one-row {level=1 kind=derivation}
+<!-- chb:allow Q002 A, B, C and I are letters for substances here and not boron, carbon and iodine -->
 A list has the steps $\ce{A + B -> I}$ with $k_1$, its way back with $k_{-1}$, and $\ce{I + B -> C}$ with $k_2$. Make the table of steps. Write the rate equation of B. Why does B stand in two different terms with a minus sign?
 :::
 
@@ -62,6 +63,7 @@ For @exr:ste-dead-twice. Four lists for one equation. "Fast" with two arrows mea
 :::
 
 ::: exercise exr:ste-lost-atom {level=2 kind=context views=true}
+<!-- chb:allow Q002 the third step has lost an atom, and the reader has to find it -->
 Somebody gives you this list for burning hydrogen: $\ce{H + O2 -> OH + O}$, then $\ce{O + H2 -> OH + H}$, then $\ce{OH + H2 -> H2O}$. One atom gets lost. Find it with a table for the atoms: a column for each step, and a row for H and one for O. Repair the list, and draw the particles of the repaired step. Now let the first two steps run once and the third one twice. How many H atoms were there before, and how many are there after?
 :::
 

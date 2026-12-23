@@ -47,7 +47,7 @@ That a list adds up to the right equation is the first test and the weakest one.
 ::: check chk:steps-that-add-up
 1. Add the three steps of @fig:ste-check-adds-up. Do they give the equation that stands below them?
 2. In the list of question 1, which substances are hidden, and is one of them a catalyst?
-3. A list has the steps $\ce{A -> B}$, $\ce{B -> C}$ and $\ce{C -> A}$. What is the sum, and what does this list do?
+3. A list has the steps $\ce{A -> X}$, $\ce{X -> Y}$ and $\ce{Y -> A}$. What is the sum, and what does this list do?
 4. Somebody adds $\ce{Br2 -> 2Br}$, $\ce{Br + H2 -> HBr + H}$ and $\ce{H + Br2 -> HBr + Br}$, each once. What stands in the sum that should not be there? Which of the three may you leave out of the sum?
 :::
 

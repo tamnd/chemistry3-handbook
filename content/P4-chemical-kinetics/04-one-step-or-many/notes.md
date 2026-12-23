@@ -18,7 +18,7 @@ How do you make sure that a list of steps is complete? Every method of this chap
 
 ## Where it goes
 
-Chapter 5 asks what the constant of a step does when it gets warmer. Chapter 6 goes on with the table: it asks when a hidden substance stays small, and which step the rate belongs to. Chapter 9 takes the step with one partner and finds a second one behind it. In Chapter 10 the five steps of hydrogen and bromine give a law with a sum in the denominator. Networks with many steps, and rings that turn because something pays for them, have their own volume, P17. Hydrogen and iodine come back in P14, on a computed landscape.
+Chapter 5 asks what the constant of a step does when it gets warmer. Chapter 6 goes on with the table: it asks when a hidden substance stays small, and which step the rate belongs to. Chapter 9 takes the step with one partner and finds a second one behind it. In Chapter 10 the five steps of hydrogen and bromine give a law with a sum in the denominator. Networks with many steps, and rings that turn because something pays for them, have their own volume, P17. Hydrogen and iodine come back in P14, on a computed map of the energy.
 
 ## Other books
 

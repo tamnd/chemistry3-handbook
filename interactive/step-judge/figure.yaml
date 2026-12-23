@@ -25,27 +25,27 @@ say:
   ask:
     en: "{before} on the left, {after} on the right. Can all this happen in one event? Decide, and move the second slider."
     vi: "Vế trái có {before} hạt, vế phải có {after}. Tất cả có thể xảy ra trong một sự kiện không? Hãy quyết định rồi kéo thanh trượt thứ hai."
-  right_step:
+  right-step:
     en: "Right. This line can be one step. It need not be one: only experiments can tell."
     vi: "Đúng. Dòng này có thể là một bước. Nó không nhất thiết là một bước: chỉ thí nghiệm mới cho biết."
-  right_sum:
+  right-sum:
     en: "Right. This line is only a sum. Too much would have to happen in one event."
     vi: "Đúng. Dòng này chỉ là tổng. Quá nhiều thứ sẽ phải xảy ra trong một sự kiện."
-  wrong_step:
+  wrong-step:
     en: "Look again. This line can be one step: few particles meet, and few bonds change."
     vi: "Hãy nhìn lại. Dòng này có thể là một bước: ít hạt gặp nhau, và ít liên kết thay đổi."
-  wrong_sum:
+  wrong-sum:
     en: "Look again. This line cannot be one step. Count the partners, the pieces and the bonds that change."
     vi: "Hãy nhìn lại. Dòng này không thể là một bước. Hãy đếm các hạt gặp nhau, các mảnh và các liên kết thay đổi."
 # By hand: the numbers in front of the formulas of each side are added.
 checks:
   - in: {line: 1, guess: 1}
-    out: {before: 2, after: 2, say: right_step}
+    out: {before: 2, after: 2, say: right-step}
   - in: {line: 5, guess: 1}
-    out: {before: 9, after: 10, say: wrong_sum}
+    out: {before: 9, after: 10, say: wrong-sum}
   - in: {line: 7, guess: 2}
-    out: {before: 2, after: 5, say: right_sum}
+    out: {before: 2, after: 5, say: right-sum}
   - in: {line: 8, guess: 2}
-    out: {before: 3, after: 2, say: wrong_step}
+    out: {before: 3, after: 2, say: wrong-step}
   - in: {line: 4, guess: 0}
     out: {before: 1, after: 2, say: ask}

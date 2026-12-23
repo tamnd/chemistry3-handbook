@@ -74,7 +74,7 @@ They do, over a factor of 30,000 in the constant. Look more closely, and at the 
 
 Go round the ring A, B, C once. The equilibrium constants of the three steps are $[\mathrm{B}]/[\mathrm{A}]$, $[\mathrm{C}]/[\mathrm{B}]$ and $[\mathrm{A}]/[\mathrm{C}]$. Multiply them, and everything cancels. The product is 1. Each of them is a ratio of two rate constants, and this gives the law.
 
-::: law law:ste-ring (The constants of a ring) {evidence=def:ste-detailed-balance lean="none: it follows in one line from detailed balance"}
+::: law law:ste-ring (The constants of a ring) {evidence=lab:ste-the-iodide-of-1899 lean="none: it follows in one line from detailed balance"}
 When the steps of a mechanism form a closed ring, the product of the rate constants one way round equals the product the other way round. For three substances:
 $$ k_\mathrm{AB}\, k_\mathrm{BC}\, k_\mathrm{CA} = k_\mathrm{BA}\, k_\mathrm{CB}\, k_\mathrm{AC}. $$ {#eq:ste-ring}
 :::

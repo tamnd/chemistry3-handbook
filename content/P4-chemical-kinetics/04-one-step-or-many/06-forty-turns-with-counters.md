@@ -8,7 +8,7 @@ title: Forty turns with counters
 
 In the game there are two rules. In the first an A and a B make a pair, and in the second a pair turns into a product. The product comes only from the second rule, and this rule knows nothing of A and B. Which law will the product follow? Write down a guess: does the number of new products in ten turns stay the same, or does it fall like the A, or faster than the A?
 
-::: lab lab:ste-counters (Two rules and forty turns) {kind=activity materials=none}
+::: lab lab:ste-counters (Two rules and forty turns) {kind=activity materials="coin 1 piece"}
 
 This takes about 40 minutes. You need paper, a pencil and a coin. You also need a way to draw a number from 1 to 20: twenty small slips of paper in a bowl, or a phone that gives random numbers.
 
@@ -59,6 +59,6 @@ Left, one game that the program played, with invented luck. Right, the mean of a
 
 **What it cannot tell.** The game has no way back and no temperature, and 20 counters are not a mole. Chapter 6 takes the slow rule and the fast rule apart and says when the hidden substance stays small.
 
-::: note {for=teacher}
+::: note {for=teachers}
 Four pairs of pupils can put their tables together. Then the mean is smooth enough to see the line of 1/A. Let one group play the changed rule without telling the others, and ask the class to find out from the tables which group it was.
 :::

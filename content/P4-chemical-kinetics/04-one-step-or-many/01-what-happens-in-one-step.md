@@ -56,7 +56,7 @@ For a sum you must measure the law. For a step you can write it down, and here i
 
 ::: law law:ste-rate-of-a-step (The rate of an elementary step) {evidence=lab:ste-counters lean="none: a statement about nature, for a mixture in which the partners are spread at random"}
 The rate of an elementary step is a constant times the concentration of each particle that takes part, each counted as often as it takes part. For steps with one and with two particles:
-$$ \ce{A ->}:\; r = k\,[\mathrm{A}], \qquad \ce{A + B ->}:\; r = k\,[\mathrm{A}][\mathrm{B}], \qquad \ce{2A ->}:\; r = k\,[\mathrm{A}]^2. $$ {#eq:ste-rate-of-a-step}
+$$ \ce{A -> P}:\; r = k\,[\mathrm{A}], \qquad \ce{A + B -> P}:\; r = k\,[\mathrm{A}][\mathrm{B}], \qquad \ce{2A -> P}:\; r = k\,[\mathrm{A}]^2. $$ {#eq:ste-rate-of-a-step}
 The constant depends on the temperature, and not on the concentrations.
 :::
 

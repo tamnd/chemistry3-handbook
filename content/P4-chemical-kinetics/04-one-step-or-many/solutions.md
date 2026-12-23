@@ -216,7 +216,7 @@ Here are three that we like, and you may have better ones.
 
 *A beam of $\ce{I2}$ with a chosen energy.* Let $\ce{I2}$ that is shaken nearly to its limit meet $\ce{H2}$, where no free atoms are. If HI comes out, bound pairs can react, and "only free atoms" is dead. If it does not, the in-between story gets into trouble.
 
-*A computed landscape.* Compute the energy for many places of the four atoms with today's methods, let the atoms run on it, and count which paths lead to HI. The stories differ in where the iodine is when hydrogen arrives. The weak point is the landscape. An error of a few kJ/mol can change the answer.
+*A computed map of the energy.* Compute the energy for many places of the four atoms with today's methods, let the atoms run on it, and count which paths lead to HI. The stories differ in where the iodine is when hydrogen arrives. The weak point is the map. An error of a few kJ/mol can change the answer.
 
 Which one first? The first one has the best number to compare with. The second asks the sharpest question. The third is the cheapest one, and it can tell you which energy the second one should use. We would begin there.
 :::
