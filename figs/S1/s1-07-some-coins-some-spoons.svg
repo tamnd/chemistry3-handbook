@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-07-some-coins-some-spoons from figs/S1/s1-07-some-coins-some-spoons.py, function some_coins_some_spoons; fig:stk-some-coins-some-spoons -->
-<metadata id="m3-figure">{"name": "s1-07-some-coins-some-spoons", "source": "figs/S1/s1-07-some-coins-some-spoons.py", "function": "some_coins_some_spoons", "labels": ["fig:stk-some-coins-some-spoons"], "sha256": "fc30fbe976416a9d037538649cc3b977ae918d9575e62fa56a27e17659094e98", "kind": "drawing", "alt": "Two pictures, and in each the grandfather holds the magnet in his hand. Left, with the word pull: a metal spoon and a brown coin hang from the magnet. Right, with the words no pull: a spoon and a coin that look the same lie on the table, and nothing hangs from the magnet."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-some-coins-some-spoons", "source": "figs/S1/s1-07-some-coins-some-spoons.py", "function": "some_coins_some_spoons", "labels": ["fig:stk-some-coins-some-spoons"], "sha256": "a5024203fb16b2fc6ea47ca0d44ccdfc2fb1fbded5215b8432744364833602e3", "kind": "drawing", "alt": "Two pictures, and in each the grandfather holds the magnet in his hand. Left, with the word pull: a metal spoon and a brown coin hang from the magnet. Right, with the words no pull: a spoon and a coin that look the same lie on the table, and nothing hangs from the magnet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

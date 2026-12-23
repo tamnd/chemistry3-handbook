@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s1-05-cloudy-on-purpose from figs/S1/s1-05-cloudy-on-purpose.py, function cloudy_on_purpose; fig:clr-cloudy-on-purpose -->
-<metadata id="m3-figure">{"name": "s1-05-cloudy-on-purpose", "source": "figs/S1/s1-05-cloudy-on-purpose.py", "function": "cloudy_on_purpose", "labels": ["fig:clr-cloudy-on-purpose"], "sha256": "9a8f1402d2be8b394b08f73ee75bafa19643dde9ac875bfdb501eac92d4b8311", "kind": "drawing", "alt": "Two pictures. Left: a bath tub under a window of cloudy glass; behind the glass is a soft shape of a tree. Right: a lamp on a table, and its cloudy shade glows."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-cloudy-on-purpose", "source": "figs/S1/s1-05-cloudy-on-purpose.py", "function": "cloudy_on_purpose", "labels": ["fig:clr-cloudy-on-purpose"], "sha256": "1c899cc9395fc59f9fe7580286b5e78308bbb2caee21a9071cec6d8006af03f0", "kind": "drawing", "alt": "Two pictures. Left: a bath tub under a window of cloudy glass; behind the glass is a soft shape of a tree. Right: a lamp on a table, and its cloudy shade glows."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 30 1.98 L 155 1.98 L 155 112 L 30 112 Z M 30 1.98 "/>

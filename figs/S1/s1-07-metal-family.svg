@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure s1-07-metal-family from figs/S1/s1-07-metal-family.py, function metal_family; fig:stk-metal-family -->
-<metadata id="m3-figure">{"name": "s1-07-metal-family", "source": "figs/S1/s1-07-metal-family.py", "function": "metal_family", "labels": ["fig:stk-metal-family"], "sha256": "76f74d8609a661e6dc9975a4d98aad960eefa074460a651571c76ac8108cd9a5", "kind": "drawing", "alt": "A big blue hoop with the word metal. Inside it lies a small orange hoop with the word sticks. The small hoop holds an iron pan and a steel can. The big hoop also holds, outside the small one, an aluminium can, a red-brown copper pot and a gold ring."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-metal-family", "source": "figs/S1/s1-07-metal-family.py", "function": "metal_family", "labels": ["fig:stk-metal-family"], "sha256": "b004f4ee6093f4c588fe5c46b3ab6592f531f04e28362c8a5fecb12dd25a08c3", "kind": "drawing", "alt": "A big blue hoop with the word metal. Inside it lies a small orange hoop with the word sticks. The small hoop holds an iron pan and a steel can. The big hoop also holds, outside the small one, an aluminium can, a red-brown copper pot and a gold ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

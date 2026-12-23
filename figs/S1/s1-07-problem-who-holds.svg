@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-07-problem-who-holds from figs/S1/s1-07-problem-who-holds.py, function problem_who_holds; fig:stk-problem-who-holds -->
-<metadata id="m3-figure">{"name": "s1-07-problem-who-holds", "source": "figs/S1/s1-07-problem-who-holds.py", "function": "problem_who_holds", "labels": ["fig:stk-problem-who-holds"], "sha256": "c34121d4133a95df9c13f58bffb96bcce4deca21e32294a6c5b6ffbe8e36a5c8", "kind": "story", "alt": "Teddy sits on the left. The grandfather stands in the middle with the big grey magnet in his hands. Mai stands on the right and points at it."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-problem-who-holds", "source": "figs/S1/s1-07-problem-who-holds.py", "function": "problem_who_holds", "labels": ["fig:stk-problem-who-holds"], "sha256": "f531e48bf75dfd35650f4b556d519b00f979a7fbdff0c2a663f1bf6abfd1c5ae", "kind": "story", "alt": "Teddy sits on the left. The grandfather stands in the middle with the big grey magnet in his hands. Mai stands on the right and points at it."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2 2 L 367 2 L 367 188.75 L 2 188.75 Z M 2 2 "/>

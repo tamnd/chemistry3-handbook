@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure s1-05-problem-places from figs/S1/s1-05-problem-places.py, function problem_places; fig:clr-problem-places -->
-<metadata id="m3-figure">{"name": "s1-05-problem-places", "source": "figs/S1/s1-05-problem-places.py", "function": "problem_places", "labels": ["fig:clr-problem-places"], "sha256": "3832271d327491135a0d49f92a48427de36aaff6b963ae0ec152ce7fabf7fb84", "kind": "drawing", "alt": "Two hoops that lie over each other. Number 1 is in the hoop clear only, 2 in the middle, 3 in the hoop bends only, and 4 outside both."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-problem-places", "source": "figs/S1/s1-05-problem-places.py", "function": "problem_places", "labels": ["fig:clr-problem-places"], "sha256": "b7b96dda13fecc2c00d40bcd66e9eec7f8de8d3a850fc9cb4c9f41a36ca2cdcf", "kind": "drawing", "alt": "Two hoops that lie over each other. Number 1 is in the hoop clear only, 2 in the middle, 3 in the hoop bends only, and 4 outside both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

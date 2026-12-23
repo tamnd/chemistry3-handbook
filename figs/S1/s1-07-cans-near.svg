@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure s1-07-cans-near from figs/S1/s1-07-cans-near.py, function cans_near; fig:stk-cans-near -->
-<metadata id="m3-figure">{"name": "s1-07-cans-near", "source": "figs/S1/s1-07-cans-near.py", "function": "cans_near", "labels": ["fig:stk-cans-near"], "sha256": "0c0e7324db2639ca0d154013a207ea13960a534668b85f53652a1777d7e74596", "kind": "drawing", "alt": "Two large cans of shining metal. The left one has rings round it and a square blue sign with the word steel. The right one has a narrow neck and a round orange sign with the word aluminium."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-cans-near", "source": "figs/S1/s1-07-cans-near.py", "function": "cans_near", "labels": ["fig:stk-cans-near"], "sha256": "a1aa32c8f526696936d1c8a67b989d4b222d0f4511b7304c1998e4016dfee809", "kind": "drawing", "alt": "Two large cans of shining metal. The left one has rings round it and a square blue sign with the word steel. The right one has a narrow neck and a round orange sign with the word aluminium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

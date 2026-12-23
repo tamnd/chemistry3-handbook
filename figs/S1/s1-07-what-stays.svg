@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure s1-07-what-stays from figs/S1/s1-07-what-stays.py, function what_stays; fig:stk-what-stays -->
-<metadata id="m3-figure">{"name": "s1-07-what-stays", "source": "figs/S1/s1-07-what-stays.py", "function": "what_stays", "labels": ["fig:stk-what-stays"], "sha256": "716ade3b6e21c5be8096122a37038c370be0a4142ad8f4e9674c511dece69efa", "kind": "drawing", "alt": "Four things on the ground, each with the word of its material: a tyre, rubber. A chair, wood. A can with a round sign, aluminium. A ball, plastic."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-what-stays", "source": "figs/S1/s1-07-what-stays.py", "function": "what_stays", "labels": ["fig:stk-what-stays"], "sha256": "03ed4d7db2c30d71bc23d9d2f6d1beca56349e6b069ce5f0aa2b0529e9ace233", "kind": "drawing", "alt": "Four things on the ground, each with the word of its material: a tyre, rubber. A chair, wood. A can with a round sign, aluminium. A ball, plastic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure s1-05-two-hoops from figs/S1/s1-05-two-hoops.py, function two_hoops; fig:clr-two-hoops -->
-<metadata id="m3-figure">{"name": "s1-05-two-hoops", "source": "figs/S1/s1-05-two-hoops.py", "function": "two_hoops", "labels": ["fig:clr-two-hoops"], "sha256": "d98ba63dec9f77a97b683eb708c8fb322bfb91811c776e1a369c800340d7fd81", "kind": "drawing", "alt": "Two hoops that lie over each other, with the words clear and bends. A card with a window pane lies in the first hoop, a card with a sock in the second, and a card with a clear sheet that is bent lies in the middle, in both hoops."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-two-hoops", "source": "figs/S1/s1-05-two-hoops.py", "function": "two_hoops", "labels": ["fig:clr-two-hoops"], "sha256": "5df6ef4d14679c34347453b46cfb118393ac7d908639359f35b7a6a598867c4e", "kind": "drawing", "alt": "Two hoops that lie over each other, with the words clear and bends. A card with a window pane lies in the first hoop, a card with a sock in the second, and a card with a clear sheet that is bent lies in the middle, in both hoops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

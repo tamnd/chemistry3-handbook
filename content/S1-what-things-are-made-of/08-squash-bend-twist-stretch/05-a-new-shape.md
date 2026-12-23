@@ -11,7 +11,7 @@ The snake is gone. But squash, bend, twist and stretch only make a new shape. Al
 ::: misconception mis:bnd-bent-is-not-broken (Bent is not broken)
 "My paper stays bent," says Sam. "So it is broken." Is he right?
 
-It is easy to think so. But a paper boat stays bent at each fold, and it is a good boat. Broken means that a thing cannot do its job now. The torn cup is broken, because nobody can drink from it.
+It is easy to think so. But think of the paper boat in @sec:does-it-come-back. It stays bent at each fold, and it is a good boat. Broken means that a thing cannot do its job now. The torn cup is broken, because nobody can drink from it.
 :::
 
 ::: note {for=parents}

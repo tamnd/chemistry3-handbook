@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s1-05-one-two-four-sheets from figs/S1/s1-05-one-two-four-sheets.py, function one_two_four_sheets; fig:clr-more-sheets -->
-<metadata id="m3-figure">{"name": "s1-05-one-two-four-sheets", "source": "figs/S1/s1-05-one-two-four-sheets.py", "function": "one_two_four_sheets", "labels": ["fig:clr-more-sheets"], "sha256": "4d9452e9df7dda08be69567b873377fa979aba1f6965aab37ba869a0735b0182", "kind": "drawing", "alt": "Three pictures of the same cat under baking paper. One sheet: the cat is pale. Two sheets: it is paler. Four sheets: only a pale shape of it is left."}</metadata>
+<metadata id="m3-figure">{"name": "s1-05-one-two-four-sheets", "source": "figs/S1/s1-05-one-two-four-sheets.py", "function": "one_two_four_sheets", "labels": ["fig:clr-more-sheets"], "sha256": "5d7d10d33afb40b73739770600d99bd29e8b988f1dbf894e1f824119a1432a66", "kind": "drawing", "alt": "Three pictures of the same cat under baking paper. One sheet: the cat is pale. Two sheets: it is paler. Four sheets: only a pale shape of it is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
