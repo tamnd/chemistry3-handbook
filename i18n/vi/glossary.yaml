@@ -2537,6 +2537,26 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: Gibbs energy of reaction
+    vi: năng lượng Gibbs của phản ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: standard Gibbs energy of reaction
+    vi: năng lượng Gibbs chuẩn của phản ứng
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: water-gas reaction
+    vi: phản ứng khí than ướt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: indicator paper
+    vi: giấy chỉ thị
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
