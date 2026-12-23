@@ -39,7 +39,7 @@ Bạn làm bài này cùng một người lớn. Người lớn thổi bóng, bu
 - **Bề ngang không quá 15 cm.** Một quả bóng chưa căng thì mềm và hiếm khi nổ. Nó cũng là một mô hình tốt hơn.
 - **Đeo:** kính bảo hộ, cả hai người, từ quả bóng đầu tiên cho đến khi quả cuối cùng đã xẹp. Bóng có thể nổ gần mặt bạn, và một mảnh cao su bay rất nhanh.
 - **Không có lửa và không có ghim.** Để đèn nóng và vật nhọn tránh xa các quả bóng. Không đưa quả bóng nào lại gần tai, vì tiếng nổ rất to.
-- **Nếu có chuyện không ổn:** khi một người không thở được hoặc khó thở, hãy gọi số cấp cứu của nước bạn ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Khi một mảnh cao su bắn vào mắt, hãy đi khám ngay. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** khi một người không thở được hoặc khó thở, hãy gọi số cấp cứu của nước bạn ngay. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Khi một mảnh cao su bắn vào mắt, đừng dụi, và hãy nhờ y tế giúp ngay. Ghi số cấp cứu của nước bạn vào đây trước khi bắt đầu: ______
 - **Vứt bỏ:** tất cả bóng và tất cả các mảnh, do người lớn bỏ vào thùng rác có nắp. Không giữ lại quả nào để dùng sau, và không thả quả nào bay đi.
 
 :::
