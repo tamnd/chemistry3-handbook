@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/00-front/03-f4-kit.md
-source_hash: 4e5bb097
+source_hash: bb890b34
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
