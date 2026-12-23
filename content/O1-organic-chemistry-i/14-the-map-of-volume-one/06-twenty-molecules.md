@@ -6,7 +6,7 @@ title: Twenty Molecules
 
 ## The question
 
-Twenty molecules wait on the next pages, each with a partner. Nobody tells you the names of the reactions. A few are old friends in new clothes, and three of them have even stood in this chapter. Most of them you have not seen before. What will come out, and how sure are you?
+Twenty molecules wait on the next pages, each with a partner. Nobody tells you the names of the reactions. A few are old friends in new clothes, and some have even stood in this chapter. What will come out, and how sure are you?
 
 This is no examination. There is no mark and no clock. Leave the table of Section 14.2 open if you like, for it will not help you much. It tells you what *can* happen, and here you must say what *does*.
 
@@ -49,11 +49,11 @@ Cards 16 to 20. Card 19 has the working end of vitamin E, without its long chain
 Look here only after you have written your five lines. The products are drawn in @fig:map-answers-one and @fig:map-answers-two. The table says which gate decides, and where the matter stands in this volume.
 
 ::: figure fig:map-answers-one {fig=o1-14-answer-pictures-one-to-ten width=1}
-The products of cards 1 to 10. Where a card has two hands in equal parts, both are drawn or named.
+The products of cards 1 to 10. Both hands come in equal parts on card 1 for the first chloride, on card 8, on card 9 from (*Z*), and on card 10.
 :::
 
 ::: figure fig:map-answers-two {fig=o1-14-answer-pictures-eleven-to-twenty width=1}
-The products of cards 11 to 20.
+The products of cards 11 to 20. Two of them have a hand, 3-bromobut-1-ene on card 11 and the alkene on card 17, and both hands come in equal parts.
 :::
 
 | Card | What comes out, and why | Gate | Chapter |
@@ -67,7 +67,7 @@ The products of cards 11 to 20.
 | 7 | 1-Bromo-1-methylcyclohexane. The proton goes where it leaves the tertiary cation. No hand, for two arms of the ring are alike. | charges | 10 |
 | 8 | *trans*-1,2-Dibromocyclohexane, both hands in equal parts. The bridge covers one side, and bromide opens it from the other. | shape | 10 |
 | 9 | From (*E*) the *meso* form, from (*Z*) the pair of two hands. The same step from two sides, on two different shapes. | shape | 10 |
-| 10 | *trans*-2-Methylcyclohexan-1-ol, both hands. Boron goes to the free end, and hydrogen comes to the same side. Then the O-H group takes the exact place of boron. | electrons, shape | 10 |
+| 10 | *trans*-2-Methylcyclohexan-1-ol, both hands. Boron goes to the carbon atom with fewer neighbours, and hydrogen comes to the same side. Then the O-H group takes the exact place of boron. | electrons, shape | 10 |
 | 11 | 3-Bromobut-1-ene and 1-bromobut-2-ene: 71 to 29 in the cold, 15 to 85 in the warm. | hill | 11 |
 | 12 | 2-Bromo-2-methylpropane, nearly nothing else. Bromine is choosy, and the tertiary C-H bond is the weakest. | hill | 12 |
 | 13 | With the peroxide 1-bromopropane, without it 2-bromopropane. What arrives first is a bromine *atom* in one flask and a *proton* in the other. | electrons | 12 |
@@ -85,7 +85,7 @@ Card 17 is the card on which a person stares longest. Two molecules, the same at
 
 **Electrons.** The base brings the best pair. So far the two molecules are alike.
 
-**Places.** The base can go to a hydrogen atom beside the carbon atom with bromine, or to this carbon atom. The carbon atom is secondary, and the base is strong and thick. So the hydrogen atom it is. Still alike.
+**Places.** The base can go to a hydrogen atom beside the carbon atom with bromine, or to this carbon atom. The carbon atom is secondary, and the base is strong. So the hydrogen atom it is. Still alike.
 
 **Charges.** Bromide leaves well. Alike.
 

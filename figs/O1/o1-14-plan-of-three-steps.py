@@ -1,4 +1,4 @@
-"""O1, Chapter 14, fig:map-three-plan. From pentanenitrile back to but-1-ene, with the forward step under each open arrow."""
+"""O1, Chapter 14, fig:map-three-plan. From pentanenitrile back to but-1-ene, with the forward step above each open arrow."""
 
 from _o1_14 import backward, mol, page, words
 
@@ -11,7 +11,7 @@ PLAN = [("pentanenitrile", "cyanide ion", "bromide leaves"), ("1-bromobutane", "
 
 @figure("o1-14-plan-of-three-steps", size=(FULL, H), aspect="auto", kind="drawing",
         alt="A plan in four stations, read from the target with open arrows: pentanenitrile, 1-bromobutane, butan-1-ol, "
-            "but-1-ene. Under each open arrow stands the forward step: the cyanide ion comes in and bromide leaves; a proton and "
+            "but-1-ene. Above each open arrow stands the forward step: the cyanide ion comes in and bromide leaves; a proton and "
             "then bromide come in and water leaves; borane and then a peroxide bring in H and OH. The carbon atoms are counted: 5, 4, "
             "4, 4.")
 def three_steps(c):

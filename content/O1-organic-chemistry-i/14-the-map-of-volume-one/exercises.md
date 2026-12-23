@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-These are the last problems of the volume, and they mix all its chapters. One star is a first step, two stars need two ideas, and three stars can take an evening. In each problem the order is the same: five gates first, then the product, and the name last or never. All of it is work for paper.
+These are the last problems of the volume, and they mix all its chapters. One star is a first step, two stars need two ideas, and three stars can take an evening. In each problem the order is the same: five gates first, then the product, and the name last or never. All of it is work for paper. The partners have names here and in the solutions, and no page of this chapter is a recipe.
 
 ## First steps
 
@@ -33,9 +33,10 @@ a) hydrogen bromide; b) hydrogen bromide and a radical to begin with; c) borane,
 A bromo-alcohol closes to a ring or joins to a chain. We made up two constants for it: $k_1 = \qty{2.0e-4}{1/s}$ for the ring and $k_2 = \qty{4.0e-3}{L/(mol.s)}$ for the first bond of the chain.
 
 1. Compute the concentration $C$ at which both are equally fast.
-2. What is the share of the ring at 0.50 mol/L and at 0.0050 mol/L?
+2. What is the share of the ring at the start, at 0.50 mol/L and at 0.0050 mol/L?
 3. How long is the half-life of the ring closing by itself? Does it depend on the dilution?
-4. How many litres do you need for 0.10 mol of the ring, at each of the two concentrations? Why do chemists let such a molecule run in *slowly* and not dilute it with a bathtub?
+4. While the molecules are used up, the share of the ring climbs. Why? Counted over the whole batch, the ring gets 24 % if you begin at 0.50 mol/L, and 95 % if you begin at 0.0050 mol/L. How many litres do you need for 0.10 mol of the ring in each case?
+5. Why do chemists let such a molecule run in *slowly* and not dilute it with a bathtub?
 :::
 
 ## Two ideas at once
@@ -95,7 +96,7 @@ RBr came with one hand only. The alcohol that forms has 54 % of one hand and 46 
 :::
 
 ::: exercise exr:map-water-in-the-cell {level=2 kind=context}
-In nearly each cell of your body water adds to a double bond. The start is fumarate, $\ce{^-OOC-CH=CH-COO^-}$ with the (*E*) form, and the product is malate, $\ce{^-OOC-CH(OH)-CH2-COO^-}$. The enzyme makes only the (*S*) form of it, and it brings H and OH from two sides [@wikipediafumarase2026].
+In nearly every cell of your body water adds to a double bond. The start is fumarate, $\ce{^-OOC-CH=CH-COO^-}$ with the (*E*) form, and the product is malate, $\ce{^-OOC-CH(OH)-CH2-COO^-}$. The enzyme makes only the (*S*) form of it, and it brings H and OH from two sides [@wikipediafumarase2026].
 
 1. Which way of the map is this, seen from outside?
 2. A chemist takes water, a strong acid and no enzyme. Which hands of the product do you expect? Why is it different in the cell?
@@ -105,7 +106,7 @@ In nearly each cell of your body water adds to a double bond. The start is fumar
 :::
 
 ::: exercise exr:map-table-of-1940 {level=2 kind=data}
-In 1940 a group in London measured how fast four bromides disappear in ethanol with 20 % water at 55 °C, once without a base and once with hydroxide [@bateman1940]. The first column has $k_1$ in $10^{-5}$ s⁻¹, and the second has $k_2$ in $10^{-5}$ L/(mol s).
+In 1940 a group in London measured how fast four bromides exchange their bromine atom in ethanol with 20 % water at 55 °C, once without a base and once with hydroxide [@bateman1940]. The part that becomes an alkene is taken off, so the numbers are for the exchange by itself. The first column has $k_1$ in $10^{-5}$ s⁻¹, and the second has $k_2$ in $10^{-5}$ L/(mol s).
 
 | Bromide | without a base | with hydroxide |
 | --- | --- | --- |
@@ -118,7 +119,7 @@ In 1940 a group in London measured how fast four bromides disappear in ethanol w
 2. The second column falls from line to line. Which gate is it?
 3. The first column stays about the same for three lines and then jumps. By which factor? Which gate is it?
 4. Somebody says: "The first column shows that bromomethane makes a cation when there is no base." Which partner did this person forget?
-5. Compute the half-lives of 2-bromo-2-methylpropane and of bromoethane without a base.
+5. Compute the half-lives of bromomethane and of bromoethane without a base. Why would the same sum be wrong for 2-bromo-2-methylpropane?
 :::
 
 ## Longer ones
@@ -161,20 +162,24 @@ How many different molecules can you reach from but-1-ene with at most three arr
 :::
 
 ::: exercise exr:map-ring-sizes {level=3 kind=derivation}
-Two chains bite their own tails. In the first a nitrogen atom pushes bromide out. Its rates are given relative to the ring of five [@brown2011]. In the second it is the oxygen atom of a $\ce{COO-}$ group, and you know its numbers $C$ [@weathers2005].
+A chain bites its own tail. The oxygen atom of a $\ce{COO-}$ group pushes a bromide ion out, as in @sec:map-ring. Here are more sizes from the same table [@weathers2005].
 
-| Atoms in the ring | nitrogen, relative rate | oxygen, $C$ in mol/L |
-| --- | --- | --- |
-| 3 | 0.001 | 0.012 |
-| 4 | 0.00002 | 13.5 |
-| 5 | 1 | 1600 |
-| 6 | 0.02 | 14.5 |
+| Atoms in the ring | $C$ in mol/L |
+| --- | --- |
+| 3 | 0.0123 |
+| 4 | 13.5 |
+| 5 | 1600 |
+| 6 | 14.5 |
+| 8 | 0.00057 |
+| 10 | 0.0019 |
+| 13 | 0.018 |
+| 23 | 0.034 |
 
-1. Order the four sizes for each chain. On what do the two series agree?
-2. Turn the ratios of the nitrogen chain into differences of height, with $\Delta = RT \ln(\text{ratio})$ at 25 °C.
+1. Draw $\log C$ against the size of the ring. Where is the best place, and where is the worst?
+2. Turn the ratios to the ring of five into differences of height for 3, 4, 6 and 8, with $\Delta = RT \ln(1600/C)$. Take 25 °C. The table does not name its temperature, so give two figures and no more.
 3. Two arguments work against each other: the strain of the ring, and the chance that both ends meet. Write for each argument how it changes from 3 to 6. Which sizes does it explain?
-4. The ring of three in the oxygen chain contains the carbon atom of the C=O group. Why could this ring be harder to make than the ring of three with nitrogen?
-5. Would you use the first column to foretell the time of closing for a chain with a sulfur atom? What would you take from it?
+4. After 8 the numbers climb again, although the ends of a longer chain meet less often. What must have become smaller?
+5. Would you use this table to foretell the time of closing for a chain with a sulfur atom? What would you take from it?
 :::
 
 ::: exercise exr:map-computer {level=3 kind=context}
@@ -193,5 +198,5 @@ Make three cards for a friend, with molecules from this volume that you change a
 1. The first should be plain. The second should look like the first and go another way. The third should have no safe answer.
 2. Write the solution for each: five lines, the product or the shares, and the gate.
 3. For the third card, write which measurement would settle it.
-4. Give the fronts away. When your friend has an answer that is not in your solution, go through his five lines before you say "wrong". Who was right?
+4. Give the fronts away. When your friend has an answer that is not in your solution, go through the five lines before you say "wrong". Who was right?
 :::

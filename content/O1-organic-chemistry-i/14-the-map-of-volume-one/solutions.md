@@ -2,15 +2,13 @@
 title: Solutions
 ---
 
-All of this is for paper, as the problems are. The partners have names here, and no page of this chapter is a recipe.
-
 ## Answers to the checks
 
 ::: answer chk:map-five
 1. *Electrons:* the pairs of the sulfur atom with the minus sign. *Places:* the carbon atom beside bromine. The hydrogen atoms on the next carbon atom are the second best. *Charges:* bromide leaves well, and the charge goes with it. *Shape:* the branch sits one carbon atom farther away, so the way from behind is open. *Hill:* sulfur is a good partner for carbon and a weak base, so nearly all goes to the sulfide.
 2. Gate 3. Only the second one leaves a cation that can bear its charge. Gate 4 helps, for the way from behind is open in the first and shut in the second.
 3. Gate 2. A proton on oxygen is a better place for the base, and after that the pair of the alkoxide has its own target.
-4. The share is $C/(C + c) = 0.90$, so $c = C/9 = \qty{0.0061}{mol/L}$.
+4. The share at the start is $C/(C + c) = 0.90$, so $c = C/9 = \qty{0.0061}{mol/L}$.
 5. A chain. The ring would have eight atoms, seven of carbon and one of oxygen. The relative gives 0.6 % for the ring of eight.
 :::
 
@@ -32,8 +30,8 @@ All of this is for paper, as the problems are. The partners have names here, and
 
 ::: answer chk:map-sure
 1. Dispute 1: D. Dispute 2: B. Dispute 3: A. Experiment C is left over. The melting point tells you what the product is, and not how it was made.
-2. It kills each story with the base in the slowest step, so also the exchange in one step. It does not prove a cation. It only leaves room for one.
-3. For example: "I expect the *trans* form, both hands, because the bridge covers one side and bromide must come from the other. I would test it by its melting point against that of the *cis* form, and by light: the product should not turn it."
+2. It kills each story that needs the base in the slowest step or before it, so also the exchange in one step. It does not prove a cation. It only leaves room for one.
+3. For example: "I expect the *trans* form, both hands, because the bridge covers one side and bromide must come from the other. I would test it by its melting point against that of the *cis* form." Light can show only that both hands are there in equal parts. It cannot tell the two forms apart, for the *cis* form does not turn it either.
 4. Another mechanism can lead to the same product. The product kills only the stories that promise something else.
 :::
 
@@ -48,7 +46,7 @@ All of this is for paper, as the problems are. The partners have names here, and
 2. The group would have to leave as a hydroxide ion, and this is a bad leaving group. Nothing happens.
 3. Three methyl groups shut the way from behind. You get 2-methylpropene, and also the alcohol if there is water.
 4. All C-H bonds could react. The weakest one, at the middle carbon atom, has the lowest pass, so 2-bromopropane is ahead.
-5. The new acid would be carbonic acid with 6.35, and the old one is phenol with 9.99. $K = 10^{6.35 - 9.99} \approx 2 \times 10^{-4}$. Hardly a proton moves.
+5. The new acid would be carbonic acid with a $\mathrm{p}K_\mathrm{a}$ of 6.35, and the old one is phenol with 9.99. $K = 10^{6.35 - 9.99} \approx 2 \times 10^{-4}$. Hardly a proton moves.
 6. The nitrogen atom of the ammonium ion has four bonds and no free pair. There is nothing that could begin.
 7. The proton goes to the end, because the tertiary cation bears its charge best. Water takes the cation, and 2-methylpropan-2-ol forms.
 8. There is no hydrogen atom at the triple bond. The acidic place of but-1-yne is missing here.
@@ -60,19 +58,20 @@ All of this is for paper, as the problems are. The partners have names here, and
 
 ::: solution exr:map-one-start
 1. In a) the proton goes to the end. In b) a bromine atom goes to the end. In c) boron does, and the O-H group takes its place.
-2. In a) the flat cation is open on two sides. In d) the carbon atom in the chain gets four different neighbours, and the bridge forms on either side of the double bond with the same chance.
+2. In a) the flat cation is open on either side. In d) the carbon atom in the chain gets four different neighbours, and the bridge forms on either side of the double bond with the same chance.
 3. Before: six chains with a double bond and six pairs Br-Br. After: six molecules of 1,2-dibromobutane and nothing else, and the number of molecules has fallen from twelve to six. For d) one sees the brown colour go. For e) one sees nothing in the liquid, but the volume of the gas gets smaller.
 :::
 
 ::: answer exr:map-two-dilutions
-1. 0.050 mol/L. 2. 9.1 % and 91 %. 3. 58 minutes, at each dilution. 4. About 2.2 L and 22 L.
+1. 0.050 mol/L. 2. 9.1 % and 91 %. 3. 58 minutes, at each dilution. 4. About 0.83 L and 21 L.
 :::
 
 ::: solution exr:map-two-dilutions
 1. $C = k_1/k_2 = 2.0 \times 10^{-4} / 4.0 \times 10^{-3} = \qty{0.050}{mol/L}$.
 2. The share is $C/(C + c)$. At 0.50 mol/L it is $0.050/0.55 = 0.091$, and at 0.0050 mol/L it is $0.050/0.055 = 0.91$.
 3. $\ln 2 / k_1 = 0.693 / 2.0 \times 10^{-4} = \qty{3.5e3}{s}$, or 58 minutes. A step with one particle does not know how many others are about.
-4. At 0.50 mol/L you need $0.10/0.091 = 1.1$ mol of the start, and this is in 2.2 L. At 0.0050 mol/L you need 0.11 mol in 22 L. If the molecule runs in slowly, only a little of it is there at any moment. So the solution is thin all the time, although the flask is small. The rest has already closed.
+4. The concentration $c$ falls, and in $C/(C + c)$ a smaller $c$ gives a larger share. For 0.10 mol of the ring you need $0.10/0.24 = 0.42$ mol of the start, and at 0.50 mol/L this is in 0.83 L. At 0.0050 mol/L you need $0.10/0.95 = 0.105$ mol in 21 L.
+5. If the molecule runs in slowly, only a little of it is there at any moment. So the solution is thin all the time, although the flask is small. The rest has already closed.
 :::
 
 ## Two ideas at once
@@ -141,7 +140,7 @@ What each plan gives, and how B and C are mended.
 :::
 
 ::: answer exr:map-table-of-1940
-1. 0.00016, 0.00081 and 0.050 mol/L. 3. About 4300 from the third line to the fourth. 5. 69 s and 5.8 days.
+1. 0.00016, 0.00081 and 0.050 mol/L. 3. About 4300 from the third line to the fourth. 5. 2.3 days and 5.8 days.
 :::
 
 ::: solution exr:map-table-of-1940
@@ -149,7 +148,7 @@ What each plan gives, and how B and C are mended.
 2. Gate 4. Each methyl group more at the carbon atom stands in the way of a pair from behind. From the first line to the third it costs a factor of 450.
 3. $1010/0.237 = 4300$. This is gate 3. Only the tertiary cation bears its charge well enough here.
 4. Water, and ethanol too. Both have lone pairs, and they are the solvent. An exchange with the solvent also has a rate that depends on the bromide only, because the amount of solvent does not change. So the first column can hold two stories, and the numbers here do not tell them apart.
-5. $0.693/(1010 \times 10^{-5}) = \qty{69}{s}$. $0.693/(0.139 \times 10^{-5}) = \qty{5.0e5}{s}$, or 5.8 days.
+5. $0.693/(0.349 \times 10^{-5}) = \qty{2.0e5}{s}$, or 2.3 days. $0.693/(0.139 \times 10^{-5}) = \qty{5.0e5}{s}$, or 5.8 days. 2-Bromo-2-methylpropane goes a second way at the same time, to the alkene, and this way is not in the table. So it is gone faster than its number says.
 :::
 
 ## Longer ones
@@ -220,15 +219,15 @@ A factor of 10 at 25 °C is 5.7 kJ/mol.
 :::
 
 ::: answer exr:map-ring-sizes
-1. Nitrogen: 5, 6, 3, 4. Oxygen: 5, 6, 4, 3. The ring of five is first and the ring of six is second in both. 2. 17, 27, 0 and 9.7 kJ/mol for 3, 4, 5 and 6.
+1. The best is 5 and the worst is 8. 2. 29, 12, 12 and 37 kJ/mol for 3, 4, 6 and 8. 4. The strain.
 :::
 
 ::: solution exr:map-ring-sizes
-1. The orders agree on 5 before 6 before the rest, and they disagree on 3 and 4. For oxygen, 4 and 6 are nearly equal.
-2. $RT = \qty{2.48}{kJ/mol}$. For three atoms $2.48 \times \ln 1000 = 17$, for four $2.48 \times \ln 50000 = 27$, for six $2.48 \times \ln 50 = 9.7$, all in kJ/mol above the ring of five.
-3. *Strain:* large at 3 and 4, small at 5, nearly none at 6. *Meeting:* the best at 3, where both ends are neighbours of one atom, and worse with each bond that can turn. Strain explains why 5 beats 3 and 4. Meeting explains why 3 can beat 4, although both have strain, and why 5 beats 6. Neither argument by itself gives the order 5, 6, 3, 4.
-4. The carbon atom of C=O has angles near 120°, and in the ring it is pressed down to about 60°. For a carbon atom with four neighbours the way from 109.5° to 60° is shorter. So the strain is larger, and this ring comes last.
-5. No. The numbers belong to nitrogen, to bromide and to one solvent. From the table you take the order, five first and six second, and the size of the effects: factors of 50 and more and not of 2.
+1. The logarithms are $-1.9$, 1.1, 3.2, 1.2, $-3.2$, $-2.7$, $-1.7$ and $-1.5$. There is a sharp peak at 5, a deep valley at 8, and then a slow climb.
+2. $RT = \qty{2.48}{kJ/mol}$. For three atoms $\ln(1600/0.0123) = 11.8$, which gives 29. For four and for six the logarithm is 4.8 and 4.7, so 12 for both. For eight it is 14.8, which gives 37. All are in kJ/mol above the ring of five.
+3. *Strain:* large at 3 and 4, small at 5, nearly none at 6. *Meeting:* the best at 3, where both ends are neighbours of one atom, and worse with each bond that can turn. Strain explains why 5 beats 3 and 4. Meeting explains why 5 beats 6. Neither argument by itself puts the peak at 5.
+4. The strain. In a ring of 8 to 10 atoms the hydrogen atoms on the inside press against each other, and the bonds cannot all stand in their best positions. A ring of 13 or 23 atoms has room. What is left is the meeting, and it gets worse only slowly.
+5. No. The numbers belong to this oxygen atom, to bromide and to one solvent. From the table you take the order, five first and six well behind, and the size of the effects: factors of 100 and more and not of 2.
 :::
 
 ::: hint exr:map-computer

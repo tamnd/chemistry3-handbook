@@ -30,13 +30,13 @@ Four targets, with a broken line across each bond that a reaction of this volume
 
 After the cut you have two pieces, and each bond had a pair. So give the pair to one piece. This piece becomes the partner with the rich pair, and the other becomes the partner with the poor place. For an ether, oxygen takes the pair and becomes the alkoxide. The carbon atom gets a leaving group, and bromine is a good choice.
 
-An ether has two C-O bonds, so it has two plans. Are they equal? Take 2-ethoxy-2-methylpropane in @fig:map-two-plans. Cut on one side, and you need an ethoxide ion and 2-bromo-2-methylpropane. Cut on the other side, and you need the *tert*-butoxide ion and bromoethane.
+An ether has two C-O bonds, so it has two plans. Are they equal? Take 2-methoxy-2-methylpropane in @fig:map-two-plans. Cut on one side, and you need a methoxide ion and 2-bromo-2-methylpropane. Cut on the other side, and you need the *tert*-butoxide ion and bromomethane.
 
 ::: figure fig:map-two-plans {fig=o1-14-plan-of-two-steps width=1}
 One target and two cuts. One plan gives the ether, and the other gives an alkene.
 :::
 
-Send both plans through the five gates, forwards. The first plan stops at gate 4. The carbon atom with bromine has three neighbours, and a base meets a hydrogen atom long before it meets this carbon atom. You get 2-methylpropene and no ether. In the second plan the carbon atom has one neighbour, and the way is open. The base is large and could take a hydrogen atom of bromoethane, but the exchange is still the main stream. So you choose the second cut.
+Send both plans through the five gates, forwards. The first plan stops at gate 4. The carbon atom with bromine has three neighbours, and a base meets a hydrogen atom long before it meets this carbon atom. You get 2-methylpropene and no ether. In the second plan the carbon atom with bromine has no carbon neighbour at all. So the way from behind is open. And a double bond needs two carbon atoms, so no alkene can come, however strong the base is. You choose the second cut.
 
 Do you see what happened? Backwards you find *all* plans, and forwards you throw the bad ones out. You need both directions, and you need them in this order.
 
@@ -74,7 +74,7 @@ A plan can be right step by step and still fail. The fault is often in a part of
 In the plan the pair goes to carbon. But the proton at the other end of the same molecule is nearer to every pair.
 :::
 
-Here somebody hopes to lengthen a chain. The ion of propyne is to push the bromide out of 3-bromopropan-1-ol. The carbon atom with bromine is open, bromide leaves well, and all gates look good. But the molecule has an O-H group too. The acid of the ion is an alkyne with 25, and the alcohol has about 16. So the ion takes the proton of the O-H group, at nearly every meeting. The rich pair is gone before it sees the carbon atom.
+Here somebody hopes to lengthen a chain. The ion of propyne is to push the bromide out of 3-bromopropan-1-ol. The carbon atom with bromine is open, bromide leaves well, and all gates look good. But the molecule has an O-H group too. The acid of the ion is an alkyne with a $\mathrm{p}K_\mathrm{a}$ of 25, and the alcohol has about 16. So the ion takes the proton of the O-H group, at nearly every meeting. The rich pair is gone before it sees the carbon atom.
 
 So here is the last question for any plan. *Which other places in my molecule can my partner reach as well, or better?* A strong base finds each O-H group. An acid finds each double bond. An oxidant finds each alcohol. Chemists have ways round this. One can cover a group for a time and uncover it later. O4 tells you how. In this volume a plan with such a fault gets a cross.
 

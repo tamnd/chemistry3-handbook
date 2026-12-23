@@ -14,7 +14,7 @@ This volume has called five kinds of witnesses. @fig:map-evidence has them side 
 Five kinds of evidence, what each one can say, and what it cannot say.
 :::
 
-**The rate** tells you which particles take part in the slowest step. If twice as much base makes the reaction twice as fast, the base is there at the highest pass. If it makes no difference, the base comes later or never. The rate is silent on all that happens after the slowest step.
+**The rate** tells you which particles are needed on the way up to the highest pass, in the slowest step or before it. If twice as much base makes the reaction twice as fast, the base is needed there. But it need not stand on the pass itself. Think of the chain in @sec:map-unknown. Twice as much hydroxide makes twice as many ions of the chain, so the ring forms twice as fast. When the ring closes, the hydroxide ion has long gone away as water. If the base makes no difference, it comes later or never. The rate is silent on all that happens after the slowest step.
 
 **The hand** tells you from which side the partner came. In 1935 two clocks showed that each exchange in 2-iodooctane turns the molecule inside out. The ratio of the clocks was 1.92 with an error of 0.16, and 2 was expected for inside out at each act. A value of 1 was expected for half and half. So the second story was dead. Chapter 8 has the whole case.
 

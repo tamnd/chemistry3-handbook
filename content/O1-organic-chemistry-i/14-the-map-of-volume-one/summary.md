@@ -22,7 +22,7 @@ The volume on one page: five questions, a picture for each, and one thing to loo
 | Rule of this chapter | Where it stops |
 | ------------------------------ | -------------------------------------------- |
 | the five questions in this order | they need numbers at gates 3 and 5; without a number you get a guess |
-| the ring of five closes first | measured for two relatives, and not for each chain |
+| the ring of five closes first | measured for one relative, and not for each chain |
 | the map with 26 ways | the reactions of this volume only; the C=O group, the aromatic ring and the light have maps of their own |
 | the shorter plan is the better one | not if a short plan has a step with a poor share |
 

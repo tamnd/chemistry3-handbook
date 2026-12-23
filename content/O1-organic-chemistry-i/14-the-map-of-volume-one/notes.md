@@ -4,7 +4,7 @@ title: Notes
 
 ## Where the numbers come from
 
-The table with ring sizes is from the thesis of Thomas Weathers, who took the values from a paper of Illuminati, Mandolini and Masci of 1977 [@weathers2005]. The other series, with nitrogen, stands in a thesis of the University of Warwick and goes back to Freundlich and Salomon, 1933 [@brown2011]. We opened the two theses and not the two papers. The numbers for the ring of seven with nitrogen differ by a factor of ten between two places where we found them, so we left it out.
+The table with ring sizes is from the thesis of Thomas Weathers, who took the values from a paper of Illuminati, Mandolini and Masci of 1977 [@weathers2005]. We opened the thesis and not the paper.
 
 All other numbers of this chapter come from the chapters before it, and their sources stand there.
 

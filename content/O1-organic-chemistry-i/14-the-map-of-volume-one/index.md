@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-Here are twelve small steps. Do each one in your head, in one breath. If you hesitate, read the section again that stands in the last column. It is no shame to go back. Most readers have two or three of these.
+Here are twelve small steps. Do each one in your head, in one breath. If you hesitate, read the section again that stands in the last column. It is no shame to go back.
 
 | No. | What happens? | Read again |
 | --- | --- | --- |

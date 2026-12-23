@@ -32,7 +32,7 @@ Now take the page from the beginning of the chapter. The molecule is 4-bromobuta
 What you would see, what the particles do, and what you write. The page has five lines and no name of a reaction.
 :::
 
-**Gate 1, electrons.** Two oxygen atoms have lone pairs, one in the hydroxide ion and one in the chain. The ion is richer. So the hydroxide ion begins.
+**Gate 1, electrons.** Two oxygen atoms have lone pairs, one in the hydroxide ion and one in the chain. The ion is richer. The bromine atom has three pairs as well, but it holds them more tightly, and they begin nothing here. So the hydroxide ion begins.
 
 **Gate 2, places.** Look at @fig:map-unknown-charges for the poor places of the chain. There are two. The hydrogen atom on oxygen can take a pair, because oxygen will keep the old one. The carbon atom beside bromine can take a pair, because bromine will leave with the old one. A third place is hidden: a hydrogen atom one carbon farther in, whose loss would make a double bond.
 
@@ -40,9 +40,9 @@ What you would see, what the particles do, and what you write. The page has five
 4-Bromobutan-1-ol with its rich and poor places, a sketch by hand and not a calculation. The sign beside each area says the same as the colour, and the numbers are the three places of the text.
 :::
 
-**Gate 3, charges.** Which place goes first? A proton on oxygen goes at nearly every meeting, and a carbon atom waits. So first there is a step of a proton, and it gives an alkoxide ion. How much of it? A relative helps. Ethanol has 15.9, and water has 14.0. With 1 mol/L of hydroxide, about $10^{14.0-15.9} \approx 0.013$ of the chains have lost their proton. That is one chain in eighty. Is this enough? Yes, if the ion is used up, for then the balance makes new ones.
+**Gate 3, charges.** Which place goes first? A proton on oxygen goes very fast, and a carbon atom waits. So first there is a step of a proton, and it gives an alkoxide ion. How much of it? A relative helps. Ethanol has a $\mathrm{p}K_\mathrm{a}$ of 15.9, and water has 14.0. With 1 mol/L of hydroxide, about $10^{14.0-15.9} \approx 0.013$ of the chains have lost their proton. That is one chain in eighty. Is this enough? Yes, if the ion is used up, for then the balance makes new ones.
 
-**Gate 4, shape.** Now there is a pair on oxygen that is as rich as the hydroxide ion, and it is *tied to its own target*. Four carbon atoms away there is a poor carbon with a bromine atom on it. Can the pair reach it? It must come from behind, on the line of the C-Br bond. Take a model, or turn the one in @fig:map-bite. The chain bends round, the oxygen atom comes in from the far side, and nothing has to be forced. Five atoms stand in a ring, and a ring of five is nearly free of strain.
+**Gate 4, shape.** Now there is a pair on oxygen that is as rich as the hydroxide ion, and it is *tied to its own target*. Four carbon atoms away there is a poor carbon with a bromine atom on it. Can the pair reach it? It must come from behind, on the line of the C-Br bond. Take a model, or turn the one in @fig:map-bite. The chain bends round, the oxygen atom comes in from the far side, and nothing has to be forced. Five atoms stand in a ring, and a ring of five has little strain.
 
 ::: figure fig:map-bite {fig=o1-14-gate-four-shape width=1}
 The chain bites its own tail. Oxygen stands behind the carbon atom, nearly in one line with the bond to bromine. The model is computed, and the two curved arrows on the right are the step.
@@ -58,22 +58,22 @@ So you write in the empty place on the right: a ring of four carbon atoms and on
 
 $$\frac{\text{ring}}{\text{chain}} = \frac{k_1 c}{k_2 c^2} = \frac{C}{c}, \qquad C = \frac{k_1}{k_2}.$$
 
-The number $C$ has the unit of a concentration. It is the concentration at which ring and chain are equally fast. Below it the ring is ahead. Chemists have measured $C$ for a close relative of our case. In this relative the oxygen atom of a $\ce{COO-}$ group bites the far end of its own chain and pushes a bromide ion out [@weathers2005].
+The number $C$ has the unit of a concentration. It is the concentration at which ring and chain are equally fast. Below it the ring is ahead. The share of the ring is $C/(C + c)$. This holds at the start, for $c$ falls while the chains are used up, and then the ring gets a larger part. Chemists have measured $C$ for a close relative of our case. In this relative the oxygen atom of a $\ce{COO-}$ group bites the far end of its own chain and pushes a bromide ion out [@weathers2005].
 
-| Atoms in the ring | $C$ in mol/L | Share of ring at 0.1 mol/L |
+| Atoms in the ring | $C$ in mol/L | Share of ring at the start, at 0.1 mol/L |
 | --- | --- | --- |
 | 5 | 1600 | 99.99 % |
 | 6 | 14.5 | 99.3 % |
-| 7 | 0.055 | 36 % |
+| 7 | 0.0551 | 36 % |
 | 8 | 0.00057 | 0.6 % |
 
 What a fall! A ring of five would beat the chain even if you could pack 1600 mol into one litre, which nobody can. Pure water has 55 mol in a litre. A ring of eight has hardly a chance. But look at @fig:map-ring-share: if you thin the solution, the ring of eight comes up. There are now fewer partners about, and the chain has time to find its own end.
 
 ::: figure fig:map-ring-share {fig=o1-14-ring-against-chain width=1}
-The share of rings against the concentration, for three sizes of ring, computed from the measured numbers of the relative.
+The share of rings at the start against the concentration, for three sizes of ring, computed from the measured numbers of the relative.
 :::
 
-Two forces make this table. A short chain has its ends near each other, but the ring must bend its bonds. A long chain has no strain, but its two ends are seldom at the same place. The ring of five has a little of both troubles and not much of either. For another relative, where a nitrogen atom bites, the order is 5 before 6 before 3 before 4, and five is again the first by a factor of fifty [@brown2011].
+Two things make this table. A short chain has its ends near each other, but the ring must bend its bonds. A long chain has no strain, but its two ends are seldom at the same place. The ring of five has a little of both troubles and not much of either.
 
 ::: example ex:map-ring-or-chain
 **Five lines for the unknown.** *Write the answer for 4-bromobutan-1-ol and a hydroxide ion in five lines, and say how sure you are.*
@@ -111,7 +111,7 @@ Two molecules that look alike and go two ways, and two that look different and d
 1. In @fig:map-check-five you see a case with five empty lines. Fill them in. Do not write a name.
 2. Which gate decides between 1-bromobutane and 2-bromo-2-methylpropane when each of them stands in water?
 3. A friend says: "4-Bromobutan-1-ol is a bromide, and with a base bromides give alkenes." Which gate did your friend skip?
-4. A ring of seven has $C = 0.055$ mol/L in the table. At which concentration do you get 90 % ring?
+4. A ring of seven has $C = 0.0551$ mol/L in the table. At which concentration do you get 90 % ring at the start?
 5. What do you write for 7-bromoheptan-1-ol and a base at 0.1 mol/L: the ring of eight, or a chain?
 :::
 

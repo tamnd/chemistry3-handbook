@@ -114,7 +114,7 @@ Way 25 and way 13 make a nice pair. Both give an ether, and both have a haloalka
 ::: check chk:map-ways
 1. In @fig:map-check-way you see three pairs of families. Find the shortest way for each, and write its numbers.
 2. From which family can you reach a C=O group in one step? There are three.
-3. Which two ways lead from but-1-ene to an alcohol, and which alcohol does each one give?
+3. Which two ways lead from but-1-ene to an alcohol with one O-H group, and which alcohol does each one give?
 4. No way on the map leads into the box "alkyne" from outside. What does this mean for a plan that needs a triple bond?
 5. (*R*)-Butan-2-ol goes through way 25 with bromoethane. Which hand has the ether? Is a new letter needed, and does anything turn in space?
 :::

@@ -15,7 +15,7 @@ def share(ring, conc):
 
 
 @figure("o1-14-ring-against-chain", size=(FULL, 2.6), aspect="auto", kind="graph",
-        alt="The share of rings in percent against the concentration from 0.00001 to 1 mol per litre, with ten times more at "
+        alt="The share of rings at the start, in percent, against the concentration from 0.00001 to 1 mol per litre, with ten times more at "
             "each mark. The curve of the ring of five stays at 100. The curve of the ring of seven begins at 100 and falls to 36 at "
             "0.1 and 5 at 1. The curve of the ring of eight begins at 98 and falls to 36 at 0.001 and to nearly 0 at 0.1.")
 def ring_against_chain(c):

@@ -15,10 +15,12 @@ LOOK = (("lone pairs, a minus sign,", "the second line of C=C"),
 
 @figure("o1-14-summary-volume-on-a-page", size=(FULL, H), aspect="auto", kind="drawing",
         alt="Five rows, one for each gate. Electrons: ethoxide and an alkene, look for lone pairs, a minus sign, the second line "
-            "of C=C. Places: propan-1-ol with a ring round the hydrogen atom of the OH group, look for a proton first, then "
-            "carbon with a leaving group. Charges: the tertiary cation, look for a weaker base than before and a cation with "
-            "neighbours. Shape: hydroxide comes to chloromethane from behind and chloride goes, look for a free way "
-            "from behind. Hill: two passes of different height, look for shares and not verdicts.")
+            "of C=C. Places: 4-bromobutan-1-ol with two rings, 1 round the hydrogen atom of the OH group and 2 round the "
+            "carbon atom beside bromine, look for a proton first, then carbon with a group that can leave. Charges: a chloride "
+            "ion and the tertiary cation, look for a weaker base than before and a cation with neighbours. Shape: hydroxide "
+            "comes to chloromethane from behind and chloride goes, look for a way that is free from behind, for bonds exactly "
+            "opposite, and for five or six atoms in a ring. Hill: two passes of different height, look for shares and not "
+            "verdicts; warmth helps the loss of HX.")
 def on_a_page(c):
     page(c, FULL, H)
     for k, gate in enumerate(GATES):
