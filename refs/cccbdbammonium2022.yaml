@@ -1,0 +1,9 @@
+key: cccbdbammonium2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: data for the ammonium cation"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=14798039&charge=1
+accessed: 2026-12-23
+open: true
+note: The page gives the point group Td, in which the four bonds are equal. It gives no measured bond length.

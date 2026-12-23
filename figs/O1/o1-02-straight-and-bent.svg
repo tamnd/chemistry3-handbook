@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="174.32pt" viewBox="0 0 386.72 174.32">
 <!-- figure o1-02-straight-and-bent from figs/O1/o1-02-straight-and-bent.py, function straight_and_bent; fig:drw-straight-bent -->
-<metadata id="m3-figure">{"name": "o1-02-straight-and-bent", "source": "figs/O1/o1-02-straight-and-bent.py", "function": "straight_and_bent", "labels": ["fig:drw-straight-bent"], "sha256": "ce2c94670cb9452b6a5491dd94a06dc29c6cbb949923a4dcdf793e9d41253245", "kind": "structure", "alt": "Stearic acid is a straight zigzag of 18 carbon atoms in a long flat box. Oleic acid has a double bond in the middle and a bend; its box is a little shorter and more than two times as high. They melt at 69 and at 16 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "o1-02-straight-and-bent", "source": "figs/O1/o1-02-straight-and-bent.py", "function": "straight_and_bent", "labels": ["fig:drw-straight-bent"], "sha256": "5f24412e6ef2aeb0ca886589b0d8c9001f6fc7e28457cf8e4f0eefe0fc7e63d4", "kind": "structure", "alt": "Stearic acid is a straight zigzag of 18 carbon atoms in a long flat box. Oleic acid has a double bond in the middle and a bend; its box is a little shorter and more than two times as high. They melt at 69 and at 16 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

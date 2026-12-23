@@ -1,0 +1,1 @@
+- Added: E1, Chapter 9: the interactive figure `claws-on-iron`. The reader puts oxalate ions on an iron ion one by one and turns the model. The chapter has three moving figures now.
