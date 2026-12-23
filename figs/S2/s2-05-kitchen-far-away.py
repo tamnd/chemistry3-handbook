@@ -9,7 +9,7 @@ COLOURS = "real"
 
 
 @figure("s2-05-kitchen-far-away", size=(FULL, 3.3), kind="story",
-        alt="A kitchen. On the left a kettle stands at the back of a worktop, and a white cloud is in the air near its spout. Grandfather stands beside it. "
+        alt="A kitchen. On the left a kettle stands on a hot plate at the back of a worktop, and a white cloud is in the air near its spout. Grandfather stands beside it. "
             "Far away on the right, on the other side of the room, Mai and Sam sit at a table and look.")
 def kitchen_far_away(c):
     page(c, FULL, 3.3)
@@ -20,7 +20,8 @@ def kitchen_far_away(c):
         a.shape(box(x, 1.75, x + 1.55, 3.45, 0.05), "#C3DACB", "#3E6B53", 1.1)
         a.dot((x + (1.3 if x < 1 else 0.25), 2.75), 0.09, "#F6C34C", INK, 0.9)
     a.shape(box(0.2, 3.85, 4.15, 4.15, 0.06), "#E9BE8A", "#9A6A3A", 1.3)
-    k = Art(c, (1.2, 4.15), 0.62)
+    a.shape(box(0.35, 4.13, 2.1, 4.28, 0.05), "#3B4049", INK, 1.1)
+    k = Art(c, (1.2, 4.27), 0.62)
     kettle(k)
     whitecloud(k.sub((SPOUT[0] + 0.95, SPOUT[1] + 0.75), 0.95), DRIFT[:6])
     person(c, "grandfather", (6.45, 1.0), 0.6, left=(-1.2, 2.1), right=(1.15, 2.2), look=(-1.0, -0.2))

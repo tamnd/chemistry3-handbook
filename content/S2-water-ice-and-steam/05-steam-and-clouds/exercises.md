@@ -3,7 +3,7 @@ title: Problems
 ---
 
 ::: note {for=parents}
-A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home, and none needs a kettle or hot tea.
+A problem with one star needs one idea. A problem with two stars needs two. No problem needs a new test at home, and none needs a kettle or hot tea. A child who looks out of a window stands on the floor and does not climb.
 :::
 
 ::: exercise exr:stm-point-to-steam {level=1 kind=context}
