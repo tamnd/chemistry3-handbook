@@ -11,9 +11,9 @@ from chb.figlib import FULL, figure
 def three(c):
     page(c, FULL, 2.3)
     for x, words in zip((8.95, 10.65, 12.45), ("what", "where", "expected"), strict=True):
-        c.text((x, 5.45), STRUT + words, color=RAW)
-    rows = ((4.4, ["error"], (0, 0, 0)), (3.05, ["invalid input"], (0, 0, 0)),
-            (1.1, ['position 4: found "L",', "which is no element;", 'did you mean "NaCl"?'], (1, 1, 1)))
+        c.text((x, 5.5), STRUT + words, color=RAW)
+    rows = ((4.5, ["error"], (0, 0, 0)), (3.2, ["invalid input"], (0, 0, 0)),
+            (1.3, ['position 4: found "L",', "which is no element;", 'did you mean "NaCl"?'], (1, 1, 1)))
     for y, words, marks in rows:
         h = 0.3 + 0.28 * len(words)
         good = all(marks)

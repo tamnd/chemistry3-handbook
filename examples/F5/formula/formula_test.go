@@ -69,37 +69,37 @@ func TestAlum(t *testing.T) {
 
 func TestFaults(t *testing.T) {
 	for text, want := range map[string]string{
-		"":                  `the formula is empty; write one like H2O`,
-		"Water":             `position 1: found "Wa", which is no element`,
-		"NaCL":              `position 4: found "L", which is no element; did you mean "NaCl"?`,
-		"MgCL2":             `position 4: found "L", which is no element; did you mean "MgCl2"?`,
-		"Nacl":              `position 3: found "c"; a symbol begins with a capital; did you mean "NaCl"?`,
-		"nacl":              `position 1: found "n"; a symbol begins with a capital`,
-		"NaOh":              `position 3: found "Oh", which is no element; did you mean "NaOH"?`,
-		"h2o":               `position 1: found "h"; a symbol begins with a capital; did you mean "H2o"?`,
-		"Ca(OH2":            `position 3: this bracket is never closed`,
-		"CaOH)2":            `position 5: found ")", but no bracket is open`,
-		"Ca()2":             `position 4: found ")", but nothing stands in this bracket`,
-		"NaHC03":            `position 5: found a number that begins with 0; a count begins with 1 to 9`,
-		"2H2O":              `position 1: found "2"; a number stands behind a symbol, behind a bracket or behind the dot`,
-		"Ca(2OH)":           `position 4: found "2"; a number stands behind a symbol, behind a bracket or behind the dot`,
-		"H1234567":          `position 2: found a number with 7 digits; at most 6 are read`,
-		"CuSO4·":            `position 6: the formula ends here, but a group of atoms must follow the dot`,
-		"CuSO4·5":           `position 7: the formula ends here, but a group of atoms must follow the dot`,
-		"·5H2O":             `position 1: found "·"; a dot stands between two groups, and each bracket is closed before it`,
-		"CuSO4··H2O":        `position 7: found "·"; a dot stands between two groups, and each bracket is closed before it`,
-		"Ca(OH·H2O)":        `position 6: found "·"; a dot stands between two groups, and each bracket is closed before it`,
-		"H₂O":               `position 2: found "₂"; write the small figure as a plain 2`,
-		"CuSO4•5H2O":        `position 6: found "•"; this looks like the dot of a hydrate and is another sign; write · or *`,
-		"[Co(NH3)6]Cl3":     `position 1: found "["; only round brackets are read`,
-		"SO4-2":             `position 4: found "-"; charges are not read`,
-		"H2 O":              `position 3: found " "; a formula has capitals, small letters, digits, ( ) and the dot ·`,
-		"((H999999)999999)": `H counts to 1000000000000 atoms or more, and this program stops there`,
+		"":                   `the formula is empty; write one like H2O`,
+		"Water":              `position 1: found "Wa", which is no element`,
+		"NaCL":               `position 4: found "L", which is no element; did you mean "NaCl"?`,
+		"MgCL2":              `position 4: found "L", which is no element; did you mean "MgCl2"?`,
+		"Nacl":               `position 3: found "c"; a symbol begins with a capital; did you mean "NaCl"?`,
+		"nacl":               `position 1: found "n"; a symbol begins with a capital`,
+		"NaOh":               `position 3: found "Oh", which is no element; did you mean "NaOH"?`,
+		"h2o":                `position 1: found "h"; a symbol begins with a capital`,
+		"Ca(OH2":             `position 3: this bracket is never closed`,
+		"CaOH)2":             `position 5: found ")", but no bracket is open`,
+		"Ca()2":              `position 4: found ")", but nothing stands in this bracket`,
+		"NaHC03":             `position 5: found a number that begins with 0; a count begins with 1 to 9`,
+		"2H2O":               `position 1: found "2"; a number stands behind a symbol, behind a bracket or behind the dot`,
+		"Ca(2OH)":            `position 4: found "2"; a number stands behind a symbol, behind a bracket or behind the dot`,
+		"H1234567":           `position 2: found a number with 7 digits; at most 6 are read`,
+		"CuSO4·":             `position 6: the formula ends here, but a group of atoms must follow the dot`,
+		"CuSO4·5":            `position 7: the formula ends here, but a group of atoms must follow the dot`,
+		"·5H2O":              `position 1: found "·"; a dot stands between two groups, and each bracket is closed before it`,
+		"CuSO4··H2O":         `position 7: found "·"; a dot stands between two groups, and each bracket is closed before it`,
+		"Ca(OH·H2O)":         `position 6: found "·"; a dot stands between two groups, and each bracket is closed before it`,
+		"H₂O":                `position 2: found "₂"; write the small figure as a plain 2`,
+		"CuSO4•5H2O":         `position 6: found "•"; this looks like the dot of a hydrate and is another sign; write · or *`,
+		"[Co(NH3)6]Cl3":      `position 1: found "["; only round brackets are read`,
+		"SO4-2":              `position 4: found "-"; charges are not read`,
+		"H2 O":               `position 3: found " "; a formula has capitals, small letters, digits, ( ) and the dot ·`,
+		"((H999999)999999)2": `H counts to 1000000000000 atoms or more, and this program stops there`,
 	} {
 		atoms, err := Parse(text)
 		if err == nil {
 			t.Errorf("%q was read as %v", text, atoms)
-		} else if text != "((H999999)999999)" && err.Error() != want {
+		} else if err.Error() != want {
 			t.Errorf("%q:\n got %s\nwant %s", text, err, want)
 		}
 	}

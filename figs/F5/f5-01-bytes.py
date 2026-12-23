@@ -66,7 +66,7 @@ def count_water(see, do, symbols):
     for k in range(5):
         px, py = ((1.4, 3.6), (3.8, 4.1), (6.2, 3.6), (8.5, 4.1), (5.0, 1.9))[k]
         water(do, px, py, 0.62, turn=(20, -25, 10, 35, 0)[k])
-        do.text((px + 0.95, py + 0.55), STRUT + str(k + 1), size=FINE, color=CHOSEN)
+        do.text((px, py), STRUT + str(k + 1), size=FINE, color="white")
     do.text((5, 0.55), STRUT + "one unit, spread out", size=FINE)
     symbols.label((5, 7.2), r"\mathrm{CuSO_4 \cdot 5\,H_2O}", pos="center")
     for y, a, b in ((5.4, r"\mathrm{CuSO_4}", "159.602"), (4.2, r"\mathrm{5\,H_2O}", "90.075"), (2.7, "", "249.677")):

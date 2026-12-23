@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure f5-01-cut-the-formula from figs/F5/f5-01-cut.py, function scissors; no label -->
-<metadata id="m3-figure">{"name": "f5-01-cut-the-formula", "source": "figs/F5/f5-01-cut.py", "function": "scissors", "labels": [], "sha256": "1d6a77d770798a75ed785d49fcde8382e5a099ac412e1028d8bd666a300eda22", "kind": "drawing", "alt": "The nine characters of C12H22O11 in a strip. A pair of scissors stands between the 1 and the 2 of the first number, and there the program does not cut, because a digit after a digit belongs to the same number. Below lie the six pieces that the program makes: C, 12, H, 22, O, 11."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-cut-the-formula", "source": "figs/F5/f5-01-cut.py", "function": "scissors", "labels": [], "sha256": "dd25de856d6d9333b93d3b84d042c46c3c1fbb0dfd0e4d85d4821cb9b3218ed3", "kind": "drawing", "alt": "The nine characters of C12H22O11 in a strip. A pair of scissors stands between the 1 and the 2 of the first number, and there the program does not cut, because a digit after a digit belongs to the same number. Below lie the six pieces that the program makes: C, 12, H, 22, O, 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

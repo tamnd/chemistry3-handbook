@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure f5-01-many-dots from figs/F5/f5-01-bytes.py, function dots; no label -->
-<metadata id="m3-figure">{"name": "f5-01-many-dots", "source": "figs/F5/f5-01-bytes.py", "function": "dots", "labels": [], "sha256": "395e0ef269069ea17f9c70d1366624db930256c45b4fa25d543342d4661ba984", "kind": "drawing", "alt": "A table of six signs that look like a dot of a hydrate. The middle dot has number 183 and two bytes, and the program reads it. The star has number 42 and one byte, and the program reads it too. The full stop, 46, one byte. The bullet, 8226, three bytes. The dot for times, 8901, three bytes. The small x, 120, one byte. The program refuses these four."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-many-dots", "source": "figs/F5/f5-01-bytes.py", "function": "dots", "labels": [], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "drawing", "alt": "A table of six signs that look like a dot of a hydrate. The middle dot has number 183 and two bytes, and the program reads it. The star has number 42 and one byte, and the program reads it too. The full stop, 46, one byte. The bullet, 8226, three bytes. The dot for times, 8901, three bytes. The small x, 120, one byte. The program refuses these four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

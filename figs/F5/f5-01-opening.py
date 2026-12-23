@@ -67,9 +67,10 @@ def two_looks(c):
     card(c, 6.95, 0.1, 13.4, 5.9, fill="#FBFCFD")
     c.text((3.25, 5.5), STRUT + "a person")
     c.text((10.17, 5.5), STRUT + "a program")
-    c.rounded_rect(2.75, 3.3, 4.2, 4.4, 0.2, color=CHOSEN, width=1.5, fill=tint(CHOSEN, 0.85))
-    c.label((3.3, 3.85), r"\mathrm{Ca(OH)_2}", pos="center", size="Large")
-    c.path([(4.5, 3.4), (4.35, 2.9), (3.6, 2.85), (3.48, 3.2)], color=CHOSEN, width=1.4, arrow="->", smooth=True)
+    c.rounded_rect(2.98, 3.35, 4.52, 4.4, 0.2, color=CHOSEN, width=1.5, fill=tint(CHOSEN, 0.85))
+    c.label((2.9, 3.87), r"\mathrm{Ca}", pos="left", gap=0, size="Large")
+    c.label((3.07, 3.85), r"\mathrm{(OH)_2}", pos="right", gap=0, size="Large")
+    c.path([(4.3, 3.25), (4.2, 2.85), (3.75, 2.8), (3.6, 3.2)], color=CHOSEN, width=1.4, arrow="->", smooth=True)
     lines(c, 0.5, 2.1, ["The 2 belongs to the whole", "bracket. So there are two O", "and two H. Seen at once."])
     fills = {k: "#E5E7EB" for k in range(7)} | {4: tint(CHOSEN, 0.8)}
     mids = strip(c, 7.4, 3.5, LIME, w=0.8, h=0.85, fills=fills, inks={k: RAW for k in range(7)} | {4: "ink"}, places=True)

@@ -39,6 +39,13 @@ func main() {
 		fmt.Println(text, len([]rune(text)), len(text))
 	}
 
+	fmt.Println("the bytes of a formula, each one taken for a character")
+	text := "CuSO4·5H2O"
+	for i := 0; i < len(text); i++ {
+		fmt.Print(string(rune(text[i])))
+	}
+	fmt.Println()
+
 	fmt.Println("formulas of the questions, the problems and the lab")
 	for _, text := range []string{
 		"CO", "Co", "Ca(OH)2", "Mg(OH)2", "Al(OH)3", "He(LiNe)2", "MgCL2", "MgCl2",

@@ -31,8 +31,8 @@ def kinds(c):
         c.path([(x - 1.12, 3.5), (x - 0.88, 1.75), (x + 0.88, 1.75), (x + 1.12, 3.5)], color=colour, width=1.6, fill=tint(colour, 0.88))
         n = len(some)
         for i, r in enumerate(some):
-            a = x + 0.62 * (i - (n - 1) / 2)
-            c.polygon([(a - 0.27, 2.2), (a + 0.27, 2.2), (a + 0.27, 2.85), (a - 0.27, 2.85)], fill="white", color="ink", width=0.8)
+            a = x + 0.52 * (i - (n - 1) / 2)
+            c.polygon([(a - 0.22, 2.2), (a + 0.22, 2.2), (a + 0.22, 2.85), (a - 0.22, 2.85)], fill="white", color="ink", width=0.8)
             c.text((a, 2.52), tt(r))
         c.text((x, 4.1), STRUT + name, color=colour)
         lines(c, x, 1.25, words, pos="center", size=FINE)
@@ -142,19 +142,19 @@ def slip(c):
         code(c, x, 5.2, [prog], 6.55, step=0.6, marks=None if good else {(0, 18, 19): BAD})
         for y, text in ((3.0, "H2O"), (1.55, "C12H22O11")):
             row(c, x + 0.1, y + 0.3, text)
-            a = x + 2.05
-            c.arrow((a - 0.2, y + 0.3), (a + 0.12, y + 0.3), color="muted", width=1.1)
+            a = x + 1.98
+            c.arrow((a - 0.06, y + 0.3), (a + 0.18, y + 0.3), color="muted", width=1.1)
             a += 0.25
             pieces = cut(text)
             for k, p in enumerate(pieces):
                 lost = not good and text == "H2O" and k == 2
                 if lost:
                     a += 0.12
-                strip(c, a, y, p, w=0.42, h=0.6, fills={0: "white", 1: "white"} if lost else dyed(p), inks={0: RAW} if lost else None)
+                strip(c, a, y, p, w=0.39, h=0.6, fills={0: "white", 1: "white"} if lost else dyed(p), inks={0: RAW} if lost else None)
                 if lost:
-                    cross(c, a + 0.21, y + 0.3, 0.33, LOST)
+                    cross(c, a + 0.195, y + 0.3, 0.33, LOST)
                     c.text((a + 0.75, y + 0.3), STRUT + "never read", pos="right", gap=0, color=LOST)
-                a += 0.42 * len(p) + 0.1
+                a += 0.39 * len(p) + 0.08
         (tick if good else cross)(c, x + 0.35, 0.65)
         c.text((x + 0.8, 0.65), STRUT + ("right for both" if good else "wrong for one, right for the other"), pos="right", gap=0, color=GOOD if good else BAD)
 

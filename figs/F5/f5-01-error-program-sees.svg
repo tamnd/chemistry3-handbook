@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure f5-01-error-program-sees from figs/F5/f5-01-messages.py, function sees; no label -->
-<metadata id="m3-figure">{"name": "f5-01-error-program-sees", "source": "figs/F5/f5-01-messages.py", "function": "sees", "labels": [], "sha256": "6a160b4b43337df07157216677550663e105f778940daf8ed5467a92dec09cb5", "kind": "drawing", "alt": "A wrong idea and the fact. The idea: the program knows that OH is a group, and so it doubles both atoms. The fact: it follows six rules, and it reads He(LiNe)2 without a word and prints 58.243 gram per mole, although no such substance exists."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-error-program-sees", "source": "figs/F5/f5-01-messages.py", "function": "sees", "labels": [], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "A wrong idea and the fact. The idea: the program knows that OH is a group, and so it doubles both atoms. The fact: it follows six rules, and it reads He(LiNe)2 without a word and prints 58.243 gram per mole, although no such substance exists."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

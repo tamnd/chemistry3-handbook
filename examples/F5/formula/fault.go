@@ -127,14 +127,12 @@ func hint(signs []rune, i int) string {
 		better[i+1] = signs[i+1] - 'a' + 'A'
 	case i > 0 && isCapital(signs[i-1]): // CL: try Cl
 		better[i] = r - 'A' + 'a'
-		i = i - 1
-	}
-	first, next := symbol(better, i)
-	if string(better) == string(signs) || !isElement(first) {
+	default:
 		return ""
 	}
-	if next < len(better) && isCapital(better[next]) {
-		if second, _ := symbol(better, next); !isElement(second) {
+	for _, piece := range Cut(string(better)) { // a guess is given only when all of it can be read
+		first := []rune(piece)[0]
+		if isSmall(first) || (isCapital(first) && !isElement(piece)) {
 			return ""
 		}
 	}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="286.77pt" height="108.07pt" viewBox="0 0 286.77 108.07">
 <!-- figure f5-01-check-bytes from figs/F5/f5-01-bytes.py, function check; no label -->
-<metadata id="m3-figure">{"name": "f5-01-check-bytes", "source": "figs/F5/f5-01-bytes.py", "function": "check", "labels": [], "sha256": "395e0ef269069ea17f9c70d1366624db930256c45b4fa25d543342d4661ba984", "kind": "drawing", "alt": "Check question. Four lines of text, A to D. A: H2O. B: Na2SO4 dot 10H2O. C: 5, space, degree sign, C. D: the micro sign and g."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-check-bytes", "source": "figs/F5/f5-01-bytes.py", "function": "check", "labels": [], "sha256": "624e4aa8d9193b6a2d5c6ff0457dd4a63f41bc7e0863ade258f5ccd5a400768d", "kind": "drawing", "alt": "Check question. Four lines of text, A to D. A: H2O. B: Na2SO4 dot 10H2O. C: 5, space, degree sign, C. D: the micro sign and g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

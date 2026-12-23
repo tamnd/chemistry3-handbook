@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-01-ask-back from figs/F5/f5-01-messages.py, function ask; no label -->
-<metadata id="m3-figure">{"name": "f5-01-ask-back", "source": "figs/F5/f5-01-messages.py", "function": "ask", "labels": [], "sha256": "6a160b4b43337df07157216677550663e105f778940daf8ed5467a92dec09cb5", "kind": "drawing", "alt": "Three ways to treat the input NaCL. First, guess in silence: it prints 58.44, and nobody learns that the input was wrong. Second, stop in silence: it prints nothing. Third, say where: position 4, found L; the person mends it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-01-ask-back", "source": "figs/F5/f5-01-messages.py", "function": "ask", "labels": [], "sha256": "42bf0cad113669dbe3c2b10a7e431338df45d0d2c38835f889567dae510b253a", "kind": "drawing", "alt": "Three ways to treat the input NaCL. First, guess in silence: it prints 58.44, and nobody learns that the input was wrong. Second, stop in silence: it prints nothing. Third, say where: position 4, found L; the person mends it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
