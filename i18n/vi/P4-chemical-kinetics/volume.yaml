@@ -5,7 +5,7 @@ description: >-
 slug: chemical-kinetics
 level: undergraduate
 year: 2
-budget: 724                      # chapters 628 and solutions 64, from four drafts of chapters (plan, Section 2.3); front and back matter 30 and index 2 are from the plan
+budget: 751                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 652, front and back matter 40, index 1, solutions 58
 prerequisites: [P2, F1]
 math3: [N4]
 phys3: []
@@ -31,6 +31,6 @@ chapters:
   - 14-back-and-forth
   - 15-the-clock-again
 source: content/P4-chemical-kinetics/volume.yaml
-source_hash: 6834c4fe
+source_hash: 3116dc27
 translator: agent:vi-2026-12
 reviewed_by: ""

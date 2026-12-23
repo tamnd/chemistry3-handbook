@@ -16,12 +16,12 @@ Hãy viết điều này trước khi bắt đầu: ba viên giống nhau, làm 
 
 ::: lab lab:rat-cup-on-the-scale (Cái cốc trên cân) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="effervescent-tablet 3 tablets, water, safety-glasses 2 pieces, pocket-scale 1 piece"}
 
-Bạn thả một viên vitamin C sủi bọt vào một cốc nước để hở trên một cái cân bỏ túi, và điện thoại quay phim con số trong năm phút. Bạn làm như vậy ba lần, và thêm một lần chỉ với nước.
+Bạn thả một viên sủi vitamin C vào một cốc nước để hở trên một cái cân bỏ túi, và điện thoại quay phim con số trong năm phút. Bạn làm như vậy ba lần, và thêm một lần chỉ với nước.
 
 ::: safety {ghs=none}
 
 - **Đeo:** mọi người ở bàn đều đeo kính bảo hộ, mỗi người một chiếc, kể cả người lớn và người phụ giúp, từ viên đầu tiên đến lần tráng cuối cùng. Bọt khí bắn những giọt nhỏ của một chất lỏng có tính acid lên không khí.
-- **Viên nào:** chỉ dùng viên vitamin C. Không bao giờ lấy viên có thuốc giảm đau hay một loại thuốc khác. Hãy đọc nhãn trên ống cùng với người lớn.
+- **Viên nào:** chỉ dùng viên sủi vitamin C. Không bao giờ lấy viên có thuốc giảm đau hay một loại thuốc khác. Hãy đọc nhãn trên ống cùng với người lớn.
 - **Một viên, một cốc để hở.** Nước nhiều nhất đến nửa cốc. Không bao giờ cho một viên đã ướt hay nước vào ống, vào chai, hoặc vào hộp có nắp. Khí có thể làm nó nổ tung.
 - **Không để mặt phía trên cốc.** Điện thoại nhìn từ bên cạnh.
 - **Không phải đồ uống.** Không ai uống thứ ở trong cốc, và không ai ăn viên nào. Đóng nắp ống ngay và để nó ở nơi trẻ em không với tới, vì các viên trông như kẹo.

@@ -47,7 +47,7 @@ Một dung dịch A có nồng độ 0,50 mol/L chảy vào một bình, mỗi p
 :::
 
 ::: exercise exr:rat-noise-and-distance {level=2 kind=derivation}
-Dùng @eq:rat-noise-of-slope để chỉ ra hai số đọc phải cách nhau bao xa cho một độ dốc có độ không đảm bảo đo mong muốn $u_\text{độ dốc}$. Sau đó áp dụng cho đoạn phim. Cái cân có $u$ = 8,5 mg, và cốc mất 5 mg/s. Hai điểm phải cách chỗ chính giữa bao xa để có độ không đảm bảo đo 1 phần trăm? Trong lần chạy của chúng ta có làm được không? Nếu không, bạn sẽ đổi điều gì?
+Dùng @eq:rat-noise-of-slope để chỉ ra hai số đọc phải cách nhau bao xa cho một độ dốc có độ không đảm bảo đo mong muốn $u_\mathrm{slope}$. Sau đó áp dụng cho đoạn phim. Cái cân có $u$ = 8,5 mg, và cốc mất 5 mg/s. Hai điểm phải cách chỗ chính giữa bao xa để có độ không đảm bảo đo 1 phần trăm? Trong lần chạy của chúng ta có làm được không? Nếu không, bạn sẽ đổi điều gì?
 :::
 
 ::: exercise exr:rat-run-11 {level=2 kind=data views=true}

@@ -1,0 +1,8 @@
+"the limit": "giới hạn"
+"there is no gap:": "không có chênh lệch:"
+"5 of 100 false alarms, at both ends": "5 trên 100 báo động nhầm, hai đầu"
+"the true gap is 2.80 $u$:": "chênh lệch thật 2,80 $u$:"
+"80 of 100 found": "80 trên 100 tìm thấy"
+"20 of 100 missed": "20 trên 100 bỏ sót"
+"gap that you find, divided by its uncertainty $u$": "chênh lệch tìm được, chia cho độ không đảm bảo $u$ của nó"
+"Two bells one above the other on one axis, the gap found divided by u. The upper bell stands over zero, and the parts beyond minus 1.96 and plus 1.96 are marked: together 5 of 100. The lower bell stands over 2.80. The part below 1.96 is marked, 20 of 100 missed, and 80 of 100 lie above the limit.": "Hai hình chuông, hình này trên hình kia, theo cùng một trục là chênh lệch tìm được chia cho u. Hình trên đứng ở số không, và các phần ngoài âm 1,96 và cộng 1,96 được đánh dấu: tổng cộng 5 trên 100. Hình dưới đứng ở 2,80. Phần dưới 1,96 được đánh dấu, 20 trên 100 bỏ sót, và 80 trên 100 nằm trên giới hạn."
