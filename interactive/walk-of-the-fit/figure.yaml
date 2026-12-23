@@ -1,0 +1,50 @@
+# F5, chapter 5. A plain walk of least squares on the 21 points of e^-t from 0 to 4 minutes. The reader sets the start of k and the number of
+# steps. The dots change k only, the squares change the height (start 1) and k. No step is made smaller here. A walk is "lost" when k is
+# farther than 20 from zero: the number itself is made by rounding. The still picture is figs/F5/f5-05-far.py.
+inputs:
+  - key: start
+    label: {en: "Start of k, per minute", vi: "Giá trị đầu của k, mỗi phút"}
+    min: 0.2
+    max: 6
+    step: 0.1
+    start: 6
+  - key: steps
+    label: {en: "Steps", vi: "Số bước"}
+    min: 0
+    max: 30
+    step: 1
+    start: 30
+readout:
+  - key: k
+    label: {en: "k of the walk with only k", vi: "k của cuộc đi chỉ với k"}
+    digits: 3
+say:
+  begin:
+    en: "Both walks stand at the start. Make the first step."
+    vi: "Cả hai cuộc đi đang đứng ở điểm đầu. Hãy đi bước thứ nhất."
+  way:
+    en: "Not at home yet. The right answer is 1, the dashed line."
+    vi: "Chưa về đến nơi. Đáp án đúng là 1, đường nét đứt."
+  lost:
+    en: "The squares are lost: k ran out of the plot and stands where all slopes are zero. The dots are still on their way."
+    vi: "Các ô vuông đã lạc: k chạy ra khỏi hình và đứng ở nơi mọi độ dốc bằng không. Các chấm tròn vẫn đang đi."
+  one:
+    en: "The dots are at home, and the squares are lost. They had the same start and the same points."
+    vi: "Các chấm tròn đã về đến nơi, còn các ô vuông thì lạc. Cả hai có cùng điểm đầu và cùng các điểm đo."
+  both:
+    en: "Both walks are at home. This was a good start."
+    vi: "Cả hai cuộc đi đều về đến nơi. Đây là một điểm đầu tốt."
+# The checks come from another program (Python, 60 digits), which walks with k only. After one step from 6 the text has -6.336.
+checks:
+  - in: {start: 6, steps: 1}
+    out: {k: -6.335876174626, say: way}
+  - in: {start: 6, steps: 30}
+    out: {k: 0.9996095528774, say: one}
+  - in: {start: 0.3, steps: 2}
+    out: {k: 0.8973001563848, say: way}
+  - in: {start: 0.3, steps: 5}
+    out: {k: 0.9999999984884, say: both}
+  - in: {start: 3, steps: 9}
+    out: {k: 0.9999989022989, say: both}
+  - in: {start: 6, steps: 0}
+    out: {k: 6, say: begin}

@@ -23,11 +23,11 @@ Bạn cân 20 lần bơm, từng lần một. Sau đó người thứ hai làm m
 Hãy đọc phần này trước. Bài thực hành chỉ dùng nước, nhưng nước, cái cân và ống tiêm đều có thể gây rắc rối.
 
 - **Mặc gì:** cả hai người đeo kính bảo hộ, vì ống tiêm đẩy mạnh thì nước bắn ra, mà ở bước đầu tiên đầu ống hướng lên trên.
-- **Ống tiêm:** dùng ống mới mua ở hiệu thuốc, chưa bao giờ gắn kim. Để cái nắp nhỏ của nó xa trẻ nhỏ, vì trẻ có thể bị nghẹn. Sau bài thực hành, viết chữ "thực hành" lên ống tiêm, và không bao giờ dùng nó để cho uống thuốc hay cho ăn.
+- **Ống tiêm:** dùng ống mới mua ở hiệu thuốc, chưa bao giờ gắn kim. Để cái nắp nhỏ của nó xa trẻ nhỏ, vì trẻ có thể bị hóc. Sau bài thực hành, viết chữ "thí nghiệm" lên ống tiêm, và không bao giờ dùng nó để cho uống thuốc hay cho ăn.
 - **Cái cân:** dùng cân chạy bằng pin. Nước và ổ điện phải ở xa nhau, nên không dùng cân có dây cắm điện. Lau ngay các giọt nước trên cân và trên sàn, vì sàn ướt thì trơn.
 - **Pin:** cân nhỏ thường có pin cúc áo. Một viên pin mắc trong họng trẻ nhỏ gây tổn thương nặng trong vòng hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp pin luôn đóng kín, và sau bài thực hành, cân được cất ở nơi trẻ nhỏ không với tới.
 - **Đổ bỏ:** nước đổ vào bồn rửa. Không ai uống nước này, vì nó đã đi qua ống tiêm thực hành. Rửa cốc bằng xà phòng.
-- **Nếu có chuyện không ổn:** khi có người bị nghẹn, hoặc đã nuốt phải một mảnh nhỏ hay một viên pin, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Không làm cho người ấy nôn. Ghi số vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** khi có người bị hóc, hoặc đã nuốt phải một mảnh nhỏ hay một viên pin, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Không làm cho người ấy nôn. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
 
@@ -125,7 +125,7 @@ Ai trong hai người đúng? Hai mươi lần bơm không nói được, và ng
 - **$s$ lớn hơn 0,3 g.** Còn không khí trong thân ống, hoặc giọt cuối lúc rơi lúc không. Hãy nhìn đầu ống sau mỗi lần đẩy.
 - **Số hiện chạy trong lúc bạn đọc.** Cân đứng ở chỗ có gió lùa, hoặc cốc chạm vào vật gì đó.
 
-## Thay đổi một thứ
+## Thay đổi một điều
 
 - Chạm đầu ống vào thành trong của cốc sau mỗi lần đẩy, để giọt cuối lúc nào cũng vào cốc. Cái gì thay đổi, trung bình, độ phân tán hay cả hai?
 - Lấy đến 2 mL chứ không phải 10 mL. $s$ có nhỏ đi năm lần không, hay vẫn thế? Điều này nói gì về nguyên nhân của nó?

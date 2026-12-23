@@ -25,7 +25,7 @@ assert [f"{(p + q) / 2:.3f}" for _, _, p, q in FOUND] == ["0.998", "1.004", "0.9
             "In D both portions lie near 0.966, and the notebook promises 0.969.")
 def check(c):
     f = ph.Frame(c, (0.4, 6.6), (0.935, 1.035), box=(0, 0, 8.6, 5.2))
-    f.axes("", "concentration", "", "mol/L", xticks=(), yticks=(0.94, 0.96, 0.98, 1.00, 1.02))
+    f.axes("", r"\text{concentration (mol/L)}", "", "", xticks=(), yticks=(0.94, 0.96, 0.98, 1.00, 1.02))
     for i, (name, plan, p, q) in enumerate(FOUND, 1):
         mean = (p + q) / 2
         c.path([f(i - 0.33, mean - 0.006), f(i + 0.33, mean - 0.006), f(i + 0.33, mean + 0.006), f(i - 0.33, mean + 0.006)], closed=True, color=None, fill=tint(GOOD, 0.82))

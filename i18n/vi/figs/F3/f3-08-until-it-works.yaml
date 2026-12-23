@@ -1,0 +1,4 @@
+"one test": "một phép thử"
+"false alarms in 100": "báo động nhầm trên 100"
+"readings in each group, so far": "số đọc trong mỗi nhóm, đến lúc này"
+"A line that rises from 5 false alarms in 100 at five readings to 12 at ten and 27 at fifty. A dashed level line at 5 is what a single test promises.": "Một đường đi lên từ 5 lần báo động nhầm trên 100 ở năm số đọc, đến 12 ở mười số đọc và 27 ở năm mươi. Một đường nét gạch nằm ngang ở 5 là điều mà một phép thử duy nhất hứa hẹn."
