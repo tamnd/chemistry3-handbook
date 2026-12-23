@@ -1,0 +1,65 @@
+# Q1, chapter 13. Two bells exp(-g (x - A)^2) on a line and their product, which is one bell. The overlap is that of the normalized bells in space.
+# The still picture is figs/Q1/q1-13-move-the-bells.py with two equal bells at 1, 2 and 3 bohr.
+inputs:
+  - key: left
+    label: {en: "Exponent of the left bell, in 1/bohr²", vi: "Số mũ của chuông bên trái, theo 1/bohr²"}
+    min: 0.2
+    max: 2
+    step: 0.1
+    start: 0.5
+  - key: right
+    label: {en: "Exponent of the right bell, in 1/bohr²", vi: "Số mũ của chuông bên phải, theo 1/bohr²"}
+    min: 0.2
+    max: 2
+    step: 0.1
+    start: 0.5
+  - key: apart
+    label: {en: "Distance, in bohr", vi: "Khoảng cách, theo bohr"}
+    min: 0
+    max: 5
+    step: 0.1
+    start: 2
+readout:
+  - key: sum
+    label: {en: "Exponent of the product", vi: "Số mũ của tích"}
+    digits: 1
+  - key: place
+    label: {en: "Its centre, in bohr from the left bell", vi: "Tâm của tích, theo bohr tính từ chuông bên trái"}
+    digits: 2
+  - key: high
+    label: {en: "Its height", vi: "Độ cao của tích"}
+    digits: 3
+  - key: overlap
+    label: {en: "Overlap <var>S</var>", vi: "Độ xen phủ <var>S</var>"}
+    digits: 3
+say:
+  same:
+    en: "Both bells stand at one place. The product is as high as they are, and narrower."
+    vi: "Hai chuông đứng cùng một chỗ. Tích cao bằng chúng và hẹp hơn."
+  middle:
+    en: "Two equal bells. The product stands in the middle, and its width does not depend on the distance."
+    vi: "Hai chuông giống nhau. Tích đứng ở chính giữa, và bề rộng của nó không phụ thuộc vào khoảng cách."
+  narrow:
+    en: "The product stands nearer to the narrow bell."
+    vi: "Tích đứng gần chuông hẹp hơn."
+  far:
+    en: "The bells are so far apart that the product is nearly gone. The overlap is under 0.05."
+    vi: "Hai chuông ở xa nhau đến mức tích gần như biến mất. Độ xen phủ nhỏ hơn 0,05."
+# From the formulas of Section 13.3 in Python.
+checks:
+  - in: {left: 1.2, right: 0.4, apart: 1.6}
+    out: {sum: 1.6, place: 0.4000000000, high: 0.4639400211, overlap: 0.3739019976, say: narrow}
+  - in: {left: 0.5, right: 0.5, apart: 0}
+    out: {sum: 1, place: 0.0000000000, high: 1.0000000000, overlap: 1.0000000000, say: same}
+  - in: {left: 0.5, right: 0.5, apart: 2}
+    out: {sum: 1, place: 1.0000000000, high: 0.3678794412, overlap: 0.3678794412, say: middle}
+  - in: {left: 0.5, right: 0.5, apart: 3}
+    out: {sum: 1, place: 1.5000000000, high: 0.1053992246, overlap: 0.1053992246, say: middle}
+  - in: {left: 1.5, right: 0.5, apart: 2}
+    out: {sum: 2, place: 0.5000000000, high: 0.2231301601, overlap: 0.1798267207, say: narrow}
+  - in: {left: 2, right: 2, apart: 5}
+    out: {sum: 4, place: 2.5000000000, high: 0.0000000000, overlap: 0.0000000000, say: far}
+  - in: {left: 0.2, right: 2, apart: 1}
+    out: {sum: 2.2, place: 0.9090909091, high: 0.8337529181, overlap: 0.3634907242, say: narrow}
+  - in: {left: 1, right: 1, apart: 1.5}
+    out: {sum: 2, place: 0.7500000000, high: 0.3246524674, overlap: 0.3246524674, say: middle}

@@ -1,0 +1,12 @@
+id: z-1-2-dichloroethene
+name: (Z)-1,2-dichloroethene
+formula: C2H2Cl2
+charge: 0
+smiles: 'Cl/C=C\Cl'
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.083, 0.125]
+    - [-0.217, 0.625]
+    - [0.65, 0.125]
+    - [0.65, -0.875]
