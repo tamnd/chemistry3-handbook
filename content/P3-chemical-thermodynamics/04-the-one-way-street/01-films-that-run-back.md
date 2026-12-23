@@ -13,7 +13,7 @@ Five events. The arrow points the way in which everybody has seen them. No arrow
 Take the coffee and put numbers on it. A cup holds 250 g of coffee, which is water for our purpose, with 4.18 J for each gram and kelvin. On its way from 80 °C to 20 °C it gives the room
 $$ \qty{250}{g}\times\qty{4.18}{J/(g K)}\times\qty{60}{K} = \qty{62700}{J}. $$
 
-This is a lot of energy. As work it could lift the cup of coffee 25 kilometres high. And it does not go far away. It is in the air and the walls of your room, all 62,700 J of it. @fig:one-account-is-fine has the account of both films. In the backward film the room loses 62,700 J, the coffee gains 62,700 J, and the sum is zero, as the first law wants it.
+As work it could lift the cup of coffee 25 kilometres high. And it does not go far away. It is in the air and the walls of your room, all 62,700 J of it. @fig:one-account-is-fine has the account of both films. In the backward film the room loses 62,700 J, the coffee gains 62,700 J, and the sum is zero, as the first law demands.
 
 ::: figure fig:one-account-is-fine {fig=p3-04-account-is-fine width=1}
 The same border around cup and room, for both films. Inside it one stock goes down and the other goes up by the same amount. The first law is content with both.
@@ -31,7 +31,7 @@ One cubic metre of water that cools by 1 K gives 4.18 million joules. A ship tha
 
 The law that forbids the ship was found twice within a year. Clausius published it in May 1850, and Thomson came to it from another side at the beginning of 1851 [@thomson1882, p. 181]. Each of them has his own sentence.
 
-::: law law:one-second-law-in-words (The second law in words) {lean="none: a law of nature"}
+::: law law:one-second-law-in-words (The second law in words) {evidence=lab:one-ice-and-water lean="none: a law of nature"}
 **Clausius.** No process does nothing else than bring heat from a colder body to a warmer one.
 
 **Kelvin.** No engine that works in rounds does nothing else than take heat from one bath and turn it into work.
@@ -50,7 +50,7 @@ Small words carry the weight in both sentences.
 - *Nothing else.* A fridge brings heat from the cold food to the warm kitchen all day. But it has a plug. Work enters, and this is the "something else".
 - *In rounds.* A gas that stands in a warm bath and pushes a piston turns heat from the bath into work, every joule of it (Chapter 2). But it does this once. At the end the gas is large, and the machine is not where it was. To push again, somebody has to squeeze the gas first.
 
-Now the words "by itself" get a clear meaning for the whole volume. A change runs **by itself** when it needs no work from outside. Coffee cools by itself. So does water in a freezer, all the way to ice: the heat goes from the water to the colder air, and no work is needed for that. The work goes into the motor that keeps the air cold. The word says nothing about the time. Books call such a change *spontaneous*, which sounds like a sudden idea, and many of these changes take a thousand years. We use the short words.
+Now the words "by itself" get a clear meaning for the whole volume. A change runs *by itself* when it needs no work from outside. Coffee cools by itself. So does water in a freezer, all the way to ice: the heat goes from the water to the colder air, and no work is needed for that. The work goes into the motor that keeps the air cold. The word says nothing about the time. Books call such a change *spontaneous*, which sounds like a sudden idea, and many of these changes take a thousand years. We use the short words.
 
 ## One sentence forbids the other {#sec:one-same-law}
 
@@ -72,7 +72,7 @@ So whoever breaks the first sentence can break the second. The numbers do not ma
 A usual engine and a machine that breaks the law of Clausius. Together they take 30 J from the hot bath and turn all of it into work. The cold bath ends each round as it began.
 :::
 
-A law like this is not proved. It is a rule about nature, and it has the same standing as the first law: nobody has ever shown a machine that breaks it. What we can prove is what follows from it, and that is a lot. The next three sections get a number out of these two sentences.
+A law like this is not proved. It is a rule about nature, and it has the same standing as the first law: nobody has ever shown a machine that breaks it. What we can prove is what follows from it, and that is much. The next three sections get a number out of these two sentences.
 
 @fig:one-three-views-cooling shows where we are going. The first view is what you see. The second is the reason, which P2 has counted. The third is the number of this chapter.
 

@@ -21,7 +21,7 @@ In warm seas the water has 25 °C at the top and 5 °C at great depth. An engine
 :::
 
 ::: exercise exr:one-steps {level=1 kind=computation}
-One mole of a gas at 25 °C goes from 2 bar to 1 bar and back, each way in $N$ equal steps. The work lost on the round is $1240/N$ joules. How much is lost with 4 steps? How many steps are needed to lose less than 1 J? And is there a number of steps with no loss?
+One mole of a gas at 25 °C goes from 2 bar to 1 bar and back, each way in $N$ equal steps. The work lost on the round is $1240/N$ joules. How much is lost with 4 steps? How many steps are needed to lose less than 1 J? And can any count of steps bring the loss to zero?
 :::
 
 ::: exercise exr:one-water-on-a-graph {level=1 kind=data views=true}

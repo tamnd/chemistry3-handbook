@@ -19,7 +19,7 @@ You may know an answer. In volume P2, Chapter 4, we counted the ways in which en
 After this chapter you can:
 
 - name events that the first law allows and that nobody sees, and say which law forbids them;
-- say what a slowest path is, and compute the work on a path with 1, 2, 10 or very many steps;
+- say what a slowest path is, and compute the work on a path with 1, 2, 10 or a million steps;
 - compute the largest share of heat that an engine can turn into work;
 - compute the change of entropy of a system and of its room for coffee, ice, a mixture and a gas.
 

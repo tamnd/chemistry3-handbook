@@ -10,7 +10,7 @@ Warm water and ice-cold water meet in one cup. After a minute the cup has one te
 
 Say your guess before you start. After one hour the water at the bottom and the water at the top differ by ______ °C, because ______. The entropy of all the water together has changed by a number ______ (above, below or equal to) zero.
 
-::: lab lab:one-ice-and-water (Mix once, wait an hour) {kind=home kit=kitchen,measuring adult=true materials="warm-water 150 mL, water 100 mL, ice 100 g, pocket-scale 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
+::: lab lab:one-ice-and-water (Mix once, wait an hour) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="warm-water 150 mL, water 100 mL, ice 100 g, pocket-scale 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
 
 You need warm water from the tap, cold water, a handful of ice cubes, a pocket scale that can carry 300 g, and a kitchen thermometer that shows 0.1 °C. Lay out a jug, a spoon, a clock and safety glasses for two. For the mixing take two large paper cups, one inside the other, which hold at least 300 mL. The cold water gets a third paper cup. The lab takes an hour and a half, and most of it is waiting. @fig:one-lab-mix-and-count shows the cups.
 

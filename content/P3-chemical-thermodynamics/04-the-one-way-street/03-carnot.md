@@ -4,7 +4,7 @@ title: Carnot
 
 ## A question from 1824 {#sec:one-1824}
 
-In 1824 a young French officer, Sadi Carnot, published a small book on the motive power of fire. Steam engines drained mines and drove ships by then, and people built them better from year to year, by trying and, as his brother wrote later, almost by chance [@carnot1824, p. 31]. Carnot asked what trying cannot answer. Is there an end to it? And would another substance than steam do better, the vapour of alcohol or a gas [@carnot1824, p. 48-50]?
+In 1824 a young French officer, Sadi Carnot (@fig:one-carnot-1824), published a small book on the motive power of fire. Steam engines drained mines and drove ships by then, and people built them better from year to year, by trying and, as his brother wrote later, almost by chance [@carnot1824, p. 31]. Carnot asked what trying cannot answer. Is there an end to it? And would another substance than steam do better, the vapour of alcohol or a gas [@carnot1824, p. 48-50]?
 
 ::: figure fig:one-carnot-1824 {fig=p3-04-carnot-1824 width=0.85}
 Sadi Carnot at 17, in the uniform of his school. He called heat a substance that falls like water, and his answer was right all the same. Engraving after a painting by Louis-Léopold Boilly, 1813; public domain.
@@ -22,7 +22,7 @@ A **heat engine** works in rounds. In each round it takes heat from a hot bath, 
 
 $$ q_\mathrm{h} + q_\mathrm{c} + w = 0. $$ {#eq:one-round}
 
-What we pay for is $q_\mathrm{h}$, and what we want is the work $-w$. Their ratio is the share of the heat that becomes work:
+What we pay for is $q_\mathrm{h}$, and what we get for it is the work $-w$. Their ratio is the share of the heat that becomes work:
 
 $$ \eta = \frac{-w}{q_\mathrm{h}} = 1 + \frac{q_\mathrm{c}}{q_\mathrm{h}}. $$ {#eq:one-share}
 
@@ -60,7 +60,7 @@ $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot
 
 The amount of gas is gone, and so are the volumes and the heat capacity. Only two temperatures are left, in kelvin.
 
-@fig:one-carnot-square has a round in numbers. One mole takes $\qty{8.314}{J/(mol K)}\times\qty{500}{K}\times\ln 2 = \qty{2882}{J}$ from the bath at 500 K, gives 1729 J to the bath at 300 K, and does 1153 J of work. That is 40 % of the heat, and $1 - 300/500$ is 40 % too. In the second plane, with $S$ in place of the pressure, the same round is a plain rectangle. @sec:one-round-trip says what this $S$ is.
+@fig:one-carnot-square has a round in numbers. One mole takes $\const[4]{R}\times\qty{500}{K}\times\ln 2 = \qty{2882}{J}$ from the bath at 500 K, gives 1729 J to the bath at 300 K, and does 1153 J of work. That is 40 % of the heat, and $1 - 300/500$ is 40 % too. In the second plane, with $S$ in place of the pressure, the same round is a plain rectangle. @sec:one-round-trip says what this $S$ is.
 
 ::: figure fig:one-carnot-square {fig=p3-04-carnot-square width=1 interactive=carnot-square}
 The same round in two planes. (a) Pressure against volume: the area inside is the work of a round, 1153 J. (b) Temperature against entropy: the round is a rectangle, and the area inside is the same 1153 J.
@@ -94,9 +94,9 @@ Every step of our round is balanced, so it can run backward. Backward it takes h
 An engine with a share of 50 %, if there were one, drives the best round backward. The hot bath ends as it began. Together the two take 10 J from the cold bath and turn all of it into work. This is the ship.
 :::
 
-Heat from one bath became work, and nothing else happened. The sentence of Kelvin forbids it, so the offer is false. The numbers 50 and 40 do not matter: any share above that of our round leads to the same end. So **no engine between two baths has a larger share than** @eq:one-carnot, and all engines with a reversible round have the same one, with a gas or steam or alcohol inside. This was the answer to Carnot's second question. In his words, the motive power of heat "is independent of the agents employed to realize it" [@carnot1824, p. 68].
+Heat from one bath became work, and nothing else happened. The sentence of Kelvin forbids it, so the offer is false. The numbers 50 and 40 do not matter: any share above that of our round leads to the same end. So no engine between two baths has a larger share than @eq:one-carnot, and all engines with a reversible round have the same one, with a gas or steam or alcohol inside. This was the answer to Carnot's second question. In his words, the motive power of heat "is independent of the agents employed to realize it" [@carnot1824, p. 68].
 
-There is more in it than an answer for builders. If the ratio of the two heats is the same for every substance, it is a property of the two temperatures and of nothing else. So @eq:one-heat-ratio can serve as a thermometer that needs no substance. The kelvin rests on this, and the gas thermometer of Chapter 1 agrees with it, because we have just run the round with a gas.
+There is more in it than an answer for builders. If the ratio of the two heats is the same for every substance, it is a property of the two temperatures and of nothing else. So @eq:one-heat-ratio can serve as a thermometer that needs no substance. The kelvin rests on this, and the gas thermometer of Chapter 1 agrees with it, because the round above ran with a gas.
 
 ## Real power stations {#sec:one-real-stations}
 
@@ -106,11 +106,11 @@ How near do people come? @fig:one-real-power-stations has eight stations [@espos
 The share of heat that became work in eight power stations, and the largest share between their two temperatures. The numbers are observed values that Esposito and others collected.
 :::
 
-This is the answer to the question from the start of the chapter. A river that takes 64 % of the heat of a station is not a sign of bad work. With steam of 581 K and a cold side of 288 K the law wants at least half of the heat for the cold side, and good engineers bring the rest close to what a quick engine can do. A station has to deliver its work today, and so it cannot take the slowest path.
+This is the answer to the question from the start of the chapter. A river that takes 64 % of the heat of a station is not a sign of bad work. With steam of 581 K and a cold side of 288 K, at least half of the heat has to go to the cold side by law. A station has to deliver its work today, and so it cannot take the slowest path.
 
 ## The engine that runs backward {#sec:one-heat-pump}
 
-Run the best round backward and you have a fridge, or a heat pump. The two are one machine. In a fridge we want the heat to leave the cold side, and in a heat pump we want it to arrive on the warm side, in a house.
+Run the best round backward and you have a fridge, or a heat pump. The two are one machine. A fridge is there to take heat from the cold side, and a heat pump to bring it to the warm side, into a house.
 
 ::: example ex:one-heat-pump (Heat for a house)
 The air outside has 0 °C, and warm water of 35 °C flows under the floor of a house. How much heat can come into the house for each joule of work? The round runs backward, so all signs turn, but @eq:one-carnot still gives the ratio of work and heat on the warm side:

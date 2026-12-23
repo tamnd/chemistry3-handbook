@@ -17,11 +17,11 @@ Now take the sand off in two portions. The gas first pushes against 1.5 bar and 
 The same gas between the same two states. (a) Half of the weight goes at once, and the piston jumps. (b) The sand goes grain by grain. At each moment the sand presses nearly as hard as the gas does, and one grain more would turn the piston round.
 :::
 
-How much is lost? For equal steps of the pressure from $p_1$ down to $p_2$ you can add up the rectangles, or you can see it in one step. On the way out the gas pushes in each step against the pressure at the *end* of the step, on the way in the sand presses in the same step with the pressure at the *other* end. The two rectangles of a step differ by one step of the pressure, $(p_1-p_2)/N$, times the width of the rectangle. All widths together are $V_2-V_1$. So the gap after $N$ steps out and $N$ steps in is
+How much is lost? For equal steps of the pressure from $p_1$ down to $p_2$ you can add up the rectangles, or you can see it in one step. On the way out the gas pushes in each step against the pressure at the *end* of the step. On the way in the sand presses in the same step with the pressure at the *other* end. The two rectangles of a step differ by one step of the pressure, $(p_1-p_2)/N$, times the width of the rectangle. All widths together are $V_2-V_1$. So the gap after $N$ steps out and $N$ steps in is
 $$ \frac{(p_1-p_2)(V_2-V_1)}{N} = \frac{\qty{1240}{J}}{N}. $$ {#eq:one-gap}
 
 @fig:one-steps-get-finer has the numbers. Both sums run to the same limit, one from below and one from above. The limit is the area under the curve of the gas (Chapter 2),
-$$ RT\ln\frac{V_2}{V_1} = \qty{8.314}{J/(mol K)}\times\qty{298.15}{K}\times\ln 2 = \qty{1718}{J/mol}. $$
+$$ RT\ln\frac{V_2}{V_1} = \const[4]{R}\times\qty{298.15}{K}\times\ln 2 = \qty{1718}{J/mol}. $$
 
 ::: figure fig:one-steps-get-finer {fig=p3-04-steps-get-finer width=1 interactive=steps-get-finer}
 Work out and work in for one mole at 25 °C between 2 bar and 1 bar. (a) Four steps: the light rectangles are the work out, and the dark rims on top are what the way back costs more. (b) The two sums against the number of steps. The gap is 1240 J divided by the number.
@@ -66,7 +66,7 @@ We can put real events on a scale. Let the gas go out and back between the same 
 How much of the work for the way back was won on the way out? The gas goes between 2 bar and 1 bar at 25 °C. The first four values are computed with equal steps. On the left end the gas streams into an empty flask and does no work at all.
 :::
 
-At the left end stands a gas that streams into an empty flask. Nothing pushes against it, so its work is zero, and all the work of the way back has to come from somebody. A tyre that bursts, a match and a falling glass are near this end. At the right end the scale has a mark and no event. A good piston in a slow engine comes near it, and so does a battery that gives a very small current. Chapter 6 uses this.
+At the left end stands a gas that streams into an empty flask. Nothing pushes against it, so its work is zero, and all the work of the way back has to come from somebody. A tyre that bursts, a match and a falling glass are near this end. At the right end the scale has a mark and no event. A good piston in a slow engine comes near it, and so does a battery that gives a tiny current. Chapter 6 uses this.
 
 Between the ends lie all things that happen. You can say of each how far it is from the right end, and the next sections turn this into a number that holds for any event, with or without a piston.
 

@@ -47,7 +47,7 @@ $$ \Delta S = C_p\ln\frac{T_2}{T_1}. $$ {#eq:one-warm-entropy}
 
 ## Does steam know it? {#sec:one-steam}
 
-An ideal gas is a kind witness, because our derivation began with it. Take a substance that is not ideal, and take two paths. One mole of steam starts at 140 °C and 1 bar and ends at 200 °C and 2 bar. It can get warm first and be pressed then, or be pressed first and get warm then. @fig:one-steam-two-paths has both. The numbers come from the steam table of NIST [@nistfluid2026].
+An ideal gas is a kind witness, because our derivation began with it. Take a substance that is not ideal, and take two paths. One mole of steam starts at 140 °C and 1 bar and ends at 200 °C and 2 bar. It can get warm first and be pressed then, or be pressed first and get warm then. @fig:one-steam-two-paths has both, and @fig:one-steam-in-numbers has the sums of the example. The numbers come from the steam table of NIST [@nistfluid2026].
 
 ::: figure fig:one-steam-two-paths {fig=p3-04-steam-two-paths width=1}
 Two paths for one mole of steam from 140 °C and 1 bar to 200 °C and 2 bar. The heat of each leg stands beside it, and below it the entropy of the leg.
@@ -69,7 +69,7 @@ Then the pressure goes up at 200 °C. The area under the curve of $p$ against $V
 The example as an account. The last line is what the steam table itself prints for the entropy, 135.26 minus 136.33 J/(mol K).
 :::
 
-@fig:one-steam-in-numbers has all legs side by side. What does this test show? The table is made from one equation that was fitted to the measurements of many laboratories. The people who made the equation knew the second law, so the table obeys it, as it must. The test on nature lies deeper: one equation that obeys the law fits volumes and heats that were measured in different ways and in different places. In the data lab you make this test with your own steps.
+What does this test show? The table is made from one equation that was fitted to the measurements of many laboratories. The people who made the equation knew the second law, so the table obeys it, as it must. The test on nature lies deeper: one equation that obeys the law fits volumes and heats that were measured in different ways and in different places. In the data lab you make this test with your own steps.
 
 ## Heat as an area {#sec:one-ts-area}
 
