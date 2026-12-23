@@ -23,10 +23,10 @@ say:
 # By a separate program that goes through all formulas of C, H, N (4 at most) and O (8 at most).
 checks:
   - in: {net: 1}
-    out: {half: 0.0002, n: 1, say: one}
+    out: {half: 0.0001660623, n: 1, say: one}
   - in: {net: 5}
-    out: {half: 0.0008, n: 1, say: one}
+    out: {half: 0.0008303115, n: 1, say: one}
   - in: {net: 20}
-    out: {half: 0.0033, n: 3, say: more}
+    out: {half: 0.003321246, n: 3, say: more}
   - in: {net: 100}
-    out: {half: 0.0166, n: 13, say: more}
+    out: {half: 0.01660623, n: 13, say: more}

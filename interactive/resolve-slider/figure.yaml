@@ -30,16 +30,16 @@ say:
 # By a separate program that sums the four hills on a finer grid: 2 tops from 1200, 3 from 1700, 4 from 3400. The width is 44/R.
 checks:
   - in: {power: 1000}
-    out: {width: 0.0440, n: 1, say: one}
+    out: {width: 0.044, n: 1, say: one}
   - in: {power: 1100}
-    out: {width: 0.0400, n: 1, say: one}
+    out: {width: 0.04, n: 1, say: one}
   - in: {power: 1200}
-    out: {width: 0.0367, n: 2, say: two}
+    out: {width: 0.0366666666667, n: 2, say: two}
   - in: {power: 1700}
-    out: {width: 0.0259, n: 3, say: three}
+    out: {width: 0.0258823529412, n: 3, say: three}
   - in: {power: 3300}
-    out: {width: 0.0133, n: 3, say: three}
+    out: {width: 0.0133333333333, n: 3, say: three}
   - in: {power: 3400}
-    out: {width: 0.0129, n: 4, say: four}
+    out: {width: 0.0129411764706, n: 4, say: four}
   - in: {power: 20000}
     out: {width: 0.0022, n: 4, say: four}

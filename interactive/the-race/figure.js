@@ -1,7 +1,7 @@
 /* A2, chapter 2: four ions with one charge start at the same moment on a track of one metre. The marks below the tracks are the arrivals.
    The still twin is figs/A2/a2-02-the-race.py. */
 chbFigure("the-race", (function () {
-  var U = 1.66053907e-27, E = 1.602176634e-19, MASSES = [43, 44, 45, 58], X0 = 70, X1 = 490, Y0 = 26, STEP = 38, AXIS = 262, END = 18;
+  var U = 1.66053906892e-27, E = 1.602176634e-19, MASSES = [43, 44, 45, 58], X0 = 70, X1 = 490, Y0 = 26, STEP = 38, AXIS = 262, END = 18;
   var MASS = "#B45309", GREY = "#6B7280", INK = "#1a1a1a";
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 76%, var(--ink, #1a1a1a))"'; }

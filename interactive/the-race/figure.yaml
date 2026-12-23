@@ -40,12 +40,12 @@ say:
 # 5000 V gives 6.676, 6.753, 7.753 µs for 43, 44 and 58 u.
 checks:
   - in: {voltage: 3000, moment: 0}
-    out: {first: 8.62, last: 10.01, gap: 100, say: start}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: start}
   - in: {voltage: 3000, moment: 6}
-    out: {first: 8.62, last: 10.01, gap: 100, say: run}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: run}
   - in: {voltage: 3000, moment: 9}
-    out: {first: 8.62, last: 10.01, gap: 100, say: some}
+    out: {first: 8.618425955358, last: 10.009392594753, gap: 99.638292274534, say: some}
   - in: {voltage: 1000, moment: 18}
-    out: {first: 14.93, last: 17.34, gap: 173, say: all}
+    out: {first: 14.927551635950, last: 17.336776527015, gap: 172.578584598890, say: all}
   - in: {voltage: 5000, moment: 7}
-    out: {first: 6.68, last: 7.75, gap: 77, say: some}
+    out: {first: 6.675804039125, last: 7.753242165026, gap: 77.179489324763, say: some}
