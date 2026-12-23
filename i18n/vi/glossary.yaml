@@ -2067,6 +2067,21 @@ entries:
     home: P3
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: efficiency of an engine
+    vi: hiệu suất của động cơ
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Carnot cycle
+    vi: chu trình Carnot
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: heat pump
+    vi: bơm nhiệt
+    home: P3
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # P4 Chemical Kinetics
   - en: transition state
     vi: trạng thái chuyển tiếp
