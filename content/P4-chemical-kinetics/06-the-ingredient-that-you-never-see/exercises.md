@@ -19,7 +19,7 @@ In a chain $\ce{A -> B -> C}$, $k_1$ is 0.030 and $k_2$ is 0.60 per minute. How 
 :::
 
 ::: exercise exr:nev-short-way-or-not {level=1 kind=computation views=true}
-Three mechanisms $\ce{A <=> B}$, $\ce{B -> C}$ have these constants, in 1/s.
+Three mechanisms $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C}$ have these constants, in 1/s.
 
 | Mechanism | $k_1$ | $k_{-1}$ | $k_2$ |
 | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ For @exr:nev-nitrogen-and-oxygen. Two $\ce{NO}$ meet, part again or wait for an 
 :::
 
 ::: exercise exr:nev-sum-below {level=2 kind=derivation}
-A complex A loses a partner, $\ce{A <=> B + P}$, and the hidden B takes a new one, $\ce{B + D -> C}$. Find the rate law. What is the order in D when there is little D, and when there is a lot? What does more P do in each of the two cases? A friend measures only with a lot of D and says: "D is not in the law, so D is not in the mechanism." What do you answer?
+A complex A loses a partner, $\ce{A <=> B + P}$, and the hidden B takes a new one, $\mathrm{B} + \mathrm{D} \longrightarrow \mathrm{C}$. Find the rate law. What is the order in D when there is little D, and when there is a lot? What does more P do in each of the two cases? A friend measures only with a lot of D and says: "D is not in the law, so D is not in the mechanism." What do you answer?
 :::
 
 ::: exercise exr:nev-gas-with-no {level=2 kind=context}
@@ -82,7 +82,7 @@ Show that the controls of all steps add up to 1, for any list of steps with a st
 :::
 
 ::: exercise exr:nev-two-hidden {level=3 kind=derivation}
-Now two hidden substances in a row: $\ce{A <=> B}$, $\ce{B <=> D}$, $\ce{D -> C}$, with $k_1$, $k_{-1}$, $k_2$, $k_{-2}$ and $k_3$. Write a balance for B and one for D, and find the whole constant. Show that it becomes $k_1$ when nobody turns back. Find the three controls, and check that they add up to 1. Which one is large when both ways back are fast?
+Now two hidden substances in a row: $\ce{A <=> B}$, $\mathrm{B} \rightleftharpoons \mathrm{D}$, $\mathrm{D} \longrightarrow \mathrm{C}$, with $k_1$, $k_{-1}$, $k_2$, $k_{-2}$ and $k_3$. Write a balance for B and one for D, and find the whole constant. Show that it becomes $k_1$ when nobody turns back. Find the three controls, and check that they add up to 1. Which one is large when both ways back are fast?
 :::
 
 ::: exercise exr:nev-search-failed {level=3 kind=context}

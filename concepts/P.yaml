@@ -1195,7 +1195,7 @@
   prerequisites: [reaction-mechanism, detailed-balance]
 - id: rate-control
   term:
-    en: rate control
+    en: degree of rate control
     vi: mức kiểm soát tốc độ
   home: P4/06-the-ingredient-that-you-never-see/04-which-step-controls
   prerequisites: [rate-determining-step]

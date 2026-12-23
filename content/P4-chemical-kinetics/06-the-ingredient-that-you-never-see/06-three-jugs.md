@@ -17,11 +17,14 @@ You move one litre of cold water from a jug A through a jug B into a bowl C, in 
 ::: safety {ghs=none}
 
 - **Cold water only.** Take it from the cold tap. This lab needs no warm water.
-- **Jugs of plastic**, because wet hands drop things and broken glass cuts. The bowl is not of glass either.
+- **Jugs and bowl:** plastic and not glass, because wet hands drop things and broken glass cuts.
+- **Safety glasses:** cold water from the tap needs none.
 - **The floor stays dry.** Wet floors are slippery. Put a towel under the jugs, and wipe up drops at once.
 - **No socket, no cable and no device** near the water. Do the lab at a kitchen table or outside.
-- **Small children:** children from six years can play, with an adult at the table. No child under six is alone with a bowl of water, not for a moment, because a small child can drown in shallow water. Empty the bowl as soon as you have finished.
-- **Not for drinking.** Many hands were in this water. Give it to plants or pour it into the sink. Then wash the jugs with soap.
+- **Small children:** children from six years can play, with an adult at the table. No child under six stays with a bowl of water without an adult, not for a moment, because a small child can drown in shallow water. Empty the bowl as soon as you have finished.
+- **Not for drinking.** Many hands were in this water.
+- **Throw away:** give the water to plants or pour it down the sink. Then wash the jugs with soap.
+- **If something goes wrong, call the emergency number of your country.** Write the number here before you start: ______
 
 :::
 

@@ -164,7 +164,7 @@ The colour by itself is useless here. A stock that stands still looks the same w
 ::: solution exr:nev-equal-constants
 $10/20 = 0.500$, and $0.500/0.4875 = 1.026$. The warning is $q = 1/20 = 0.05$, times $10/20$, so 0.025.
 
-Step 1 faster: $1.1 \times 10/(11 + 10) = 0.5238$, which is 4.8 percent more. Step 2 faster: $1 \times 11/(10 + 11) = 0.5238$, the same. Each has the control 0.5, and 0.5 times 10 percent is 5. The small rest is there because 10 percent is not a very small change. Both faster: $1.1 \times 11/22 = 0.55$, exactly 10 percent more. When all steps get faster by a factor, the whole does too.
+Step 1 faster: $1.1 \times 10/(11 + 10) = 0.5238$, which is 4.8 percent more. Step 2 faster: $1 \times 11/(10 + 11) = 0.5238$, the same. Each has the control 0.5, and 0.5 times 10 percent is 5. The small rest is there because 10 percent is not a small change. Both faster: $1.1 \times 11/22 = 0.55$, exactly 10 percent more. When all steps get faster by a factor, the whole does too.
 :::
 
 ::: hint exr:nev-sum-is-one
@@ -242,15 +242,15 @@ The catcher tells you about the share of B that turns back. The product P does n
 :::
 
 ::: answer exr:nev-what-next
-One good pair: $\ce{A <=> B}$, $\ce{B -> C + P}$ with the band from B, and the same mechanism with the band from a dead end E. The time at which the product grows after the flash tells them apart. Other pairs are right too.
+One good pair: $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C} + \mathrm{P}$ with the band from B, and the same mechanism with the band from a dead end E. The time at which the product grows after the flash tells them apart. Other pairs are right too.
 :::
 
 ::: solution exr:nev-what-next
 From the catcher: in the plain reaction half of the B turn back, $k_{-1} = k_2$, and the caught reaction shows $k_1$. From P: the way back needs no P, so P is made in the second step or later.
 
-*Mechanism 1.* $\ce{A <=> B}$, $\ce{B -> C + P}$, and the band belongs to B.
+*Mechanism 1.* $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C} + \mathrm{P}$, and the band belongs to B.
 
-*Mechanism 2.* The same steps, and beside them $\ce{B <=> E}$. The band belongs to E, which can only go back.
+*Mechanism 2.* The same steps, and beside them $\mathrm{B} \rightleftharpoons \mathrm{E}$. The band belongs to E, which can only go back.
 
 *The measurement.* Follow the band and the product C after one flash, in the same record. In mechanism 1 the product must grow with the same time constant with which the band falls. In mechanism 2 the band can last long after most of the product has formed, or it can grow in while C grows. A second record with the catcher would help: in mechanism 1 the band must get shorter.
 

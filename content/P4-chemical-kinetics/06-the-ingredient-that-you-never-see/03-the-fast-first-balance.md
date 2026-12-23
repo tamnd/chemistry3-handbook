@@ -25,7 +25,7 @@ A **pre-equilibrium** is a first step that goes back and forth much more often t
 :::
 
 ::: law law:nev-both-limits (The whole constant and its two ends)
-For $\ce{A <=> B}$, $\ce{B -> C}$ with little B, the rate is $k\,[\mathrm{A}]$ with
+For $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C}$ with little B, the rate is $k\,[\mathrm{A}]$ with
 $$ k = \frac{k_1k_2}{k_{-1} + k_2}, \qquad k \to k_1 \text{ for } k_{-1} \ll k_2, \qquad k \to K k_2 \text{ for } k_{-1} \gg k_2. $$ {#eq:nev-both-limits}
 The whole constant is always below both ends. It misses $K k_2$ by the factor $1 + k_2/k_{-1}$, and it misses $k_1$ by the factor $1 + k_{-1}/k_2$.
 :::

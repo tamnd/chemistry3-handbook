@@ -6,7 +6,7 @@ title: When is it fair?
 
 ## The question
 
-You have nine mechanisms of the kind $\ce{A <=> B}$, $\ce{B -> C}$. In how many of them may you use the steady state? In how many the short way $Kk_2$? And could you have known it before you had the exact answer?
+You have nine mechanisms of the kind $\ce{A <=> B}$, $\mathrm{B} \longrightarrow \mathrm{C}$. In how many of them may you use the steady state? In how many the short way $Kk_2$? And could you have known it before you had the exact answer?
 
 ::: lab lab:nev-when-is-it-fair (When is it fair?) {kind=data}
 

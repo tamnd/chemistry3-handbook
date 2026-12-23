@@ -60,7 +60,7 @@ This is the hardest of the four tests. A mechanism brings a list of steps, and e
 
 ## Add some of the product {#sec:nev-add-product}
 
-There is a fifth test, and it needs no new substance. Say that the first step sets something free, $\ce{A <=> B + P}$, and that $\ce{B -> C}$ follows. The way back now needs a P. So P from outside sends more B home, and the reaction gets *slower*. The five lines give
+There is a fifth test, and it needs no new substance. Say that the first step sets something free, $\ce{A <=> B + P}$, and that $\mathrm{B} \longrightarrow \mathrm{C}$ follows. The way back now needs a P. So P from outside sends more B home, and the reaction gets *slower*. The five lines give
 $$ r = \frac{k_1k_2[\mathrm{A}]}{k_{-1}[\mathrm{P}] + k_2}. $$ {#eq:nev-with-product}
 
 ::: figure fig:nev-added-from-outside {fig=p4-06-added-from-outside width=1}

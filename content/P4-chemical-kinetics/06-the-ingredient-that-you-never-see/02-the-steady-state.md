@@ -32,7 +32,7 @@ The word "steady" is not a good one, because it sounds like rest. @fig:nev-stead
 ## Five lines from the steps to a law {#sec:nev-five-lines}
 
 Now a mechanism in which the first step also goes back. It is the smallest one that has everything, and we shall use it to the end of the chapter:
-$$ \ce{A <=> B}, \qquad \ce{B -> C}, $$
+$$ \ce{A <=> B}, \qquad \mathrm{B} \longrightarrow \mathrm{C}, $$
 with $k_1$ for the way to B, $k_{-1}$ for the way back and $k_2$ for the way on.
 
 ::: derivation der:nev-whole (The law of a hidden substance with a way back) {lean="none: a balance of two flows and four steps of algebra"}
@@ -110,7 +110,7 @@ This law has a limit that you should keep in mind. It speaks of a substance that
 ::: check chk:the-steady-state
 1. In a chain $k_1$ is 0.02 and $k_2$ is 0.5 per second. How long is the beginning, and how large is the error of the short formula after it?
 2. A learner writes $\frac{\mathrm{d}[\mathrm{B}]}{\mathrm{d}t} = 0$ and concludes that no C forms, "since nothing changes". Which of the pictures of @fig:nev-steady-is-not-still does this learner have in mind?
-3. A mechanism has the steps $\ce{A -> B + D}$, $\ce{B + D -> A}$ and $\ce{B -> C}$. Write the balance of B, with $k_1$, $k_{-1}$ and $k_2$.
+3. A mechanism has the steps $\ce{A -> B + D}$, $\ce{B + D -> A}$ and $\mathrm{B} \longrightarrow \mathrm{C}$. Write the balance of B, with $k_1$, $k_{-1}$ and $k_2$.
 4. @fig:nev-check-fair shows three runs. In which of them may you use a steady state for B, and from when on?
 :::
 
