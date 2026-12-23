@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure e2-01-three-views-a-box from figs/E2/e2-01-boxes.py, function views; fig:wdg-three-views -->
-<metadata id="m3-figure">{"name": "e2-01-three-views-a-box", "source": "figs/E2/e2-01-boxes.py", "function": "views", "labels": ["fig:wdg-three-views"], "sha256": "3e4831f8bc53ebb4442d5d5d35fff85cccebba4bca8ef7de276bc30325985b13", "kind": "three-views", "alt": "Three pictures side by side. A street with houses that fade in the haze. A cube of air with many grey and blue pairs of balls and one red molecule. The words: change of the store is source minus loss."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-three-views-a-box", "source": "figs/E2/e2-01-boxes.py", "function": "views", "labels": ["fig:wdg-three-views"], "sha256": "8f127f80db6f0ab9e0391fa658145001d0be5f67fa21ee67ddd2a918c594a654", "kind": "three-views", "alt": "Three pictures side by side. A street with houses that fade in the haze. A cube of air with many grey and blue pairs of balls and one red molecule. The words: change of the store is source minus loss."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -74,7 +74,7 @@ What stands on the table. Left: the glass, which is the box. In the middle the m
 3. **The residence time.** From @eq:wdg-tau-k you expect $1/0.2 = 5$ rounds. But read from the curve after how many rounds 37 percent are left. Computed: 4.5. Why are the two not the same? In the glass a fifth leaves all at once, and in a tub it leaves bit by bit. While it leaves bit by bit, clean water is already mixed in. With small steps the two numbers come together (@der:wdg-approach).
 4. **The clean glass.** After how many rounds is less than one percent left? Compute it: $0.8^{\,n} = 0.01$ gives $n = \log 0.01/\log 0.8 = 20.6$, so 21 rounds. You would need 840 mL of clean water for a glass of 200 mL.
 
-**What your data rule out.** "Five times a fifth is all of it." If this were true, the sixth cup would be clear. Is it?
+**What your data rule out.** "Five times a fifth is all of it." If this were true, the glass would be clear after round 5. Is it?
 
 **Errors that a repeat does not show.** Cabbage juice changes its colour with the pH, and tap water has its own pH. So the *kind* of colour can change while you wash, from purple towards blue. Then judge how strong it is, and not which colour it is. That is hard, and it is why we made the scale with tap water too. Another error hides in the marked cup. If you always take out 45 mL and put in 40, the glass gets emptier, and each round takes a larger share.
 

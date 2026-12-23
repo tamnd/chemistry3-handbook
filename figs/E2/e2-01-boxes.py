@@ -168,10 +168,10 @@ def million(c):
 
 
 @figure("e2-01-ppb-to-tonnes", size=(FULL, 2.3), kind="drawing",
-        alt="Four boxes in the shape of a U. All the air, 5.1 times ten to the 18 kilograms, is divided by 28.97 grams for a mole and gives 1.77 times ten to the 20 moles. Times one billionth this is 1.77 times ten to the 11 moles. Times 16.04 grams for a mole it is 2.84 times ten to the 12 grams, or 2.84 teragrams.")
+        alt="Four boxes in the shape of a U. All the air, 5.12 times ten to the 18 kilograms, is divided by 28.97 grams for a mole and gives 1.77 times ten to the 20 moles. Times one billionth this is 1.77 times ten to the 11 moles. Times 16.04 grams for a mole it is 2.84 times ten to the 12 grams, or 2.84 teragrams.")
 def tonnes(c):
     page(c, FULL, 2.3)
-    boxes = ((2.5, 4.6, "all the air", r"$5.1\times 10^{18}\ \mathrm{kg}$", AIR), (10.96, 4.6, "all molecules of air", r"$1.77\times 10^{20}\ \mathrm{mol}$", AIR),
+    boxes = ((2.5, 4.6, "all the air", r"$5.12\times 10^{18}\ \mathrm{kg}$", AIR), (10.96, 4.6, "all molecules of air", r"$1.77\times 10^{20}\ \mathrm{mol}$", AIR),
              (10.96, 1.4, "1 ppb of them", r"$1.77\times 10^{11}\ \mathrm{mol}$", STUFF), (2.5, 1.4, "methane", r"$2.84\times 10^{12}\ \mathrm{g} = 2.84\ \mathrm{Tg}$", STUFF))
     for x, y, name, value, ink in boxes:
         c.rounded_rect(x - 2.2, y - 0.75, x + 2.2, y + 0.75, 0.14, color=ink, width=1.3, fill=tint(ink, 0.92))

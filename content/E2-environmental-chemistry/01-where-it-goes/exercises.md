@@ -143,7 +143,7 @@ The source of a gas grows by the share $g$ each year, for a long time, and the s
 :::
 
 ::: exercise exr:wdg-bend-of-methane {level=3 kind=data}
-Can one box with a *constant* source explain the methane of the last forty years? The table has the measured growth of methane in the air, as means of a few years. They were computed from the yearly numbers of the NOAA [@noaach42026].
+Can one box with a *constant* source explain the methane of the last forty years? The table has the measured growth of methane in the air, as means of a few years. They were computed from the yearly numbers of the NOAA [@noaach42026]. Some years between the rows are left out, and one of them is unusual: in 1998 the growth was 12.1 ppb.
 
 | Years | Middle | Growth, ppb in a year |
 | --- | ---: | ---: |
@@ -158,7 +158,7 @@ Can one box with a *constant* source explain the methane of the last forty years
 
 1. Suppose that the source has not changed since 1985, and take $\tau = 9.1$ years. Show with @eq:wdg-approach that the *growth* falls as $\mathrm{e}^{-t/\tau}$.
 2. Compute the growth that this model foretells for each row.
-3. Draw both, the measured growth as dots and the model as a line. Up to which row does the model do well?
+3. Draw both, the measured growth as dots and the model as a line. Add the year 1998. Which dots lie near the line, and which do not?
 4. What must have happened after 2006? Name two different answers, and say which of them the chapter calls "still argued about".
 5. Give one good reason for which even the good rows do not prove the model.
 :::

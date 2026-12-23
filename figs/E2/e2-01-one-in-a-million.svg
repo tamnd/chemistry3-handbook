@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure e2-01-one-in-a-million from figs/E2/e2-01-boxes.py, function million; fig:wdg-one-in-a-million -->
-<metadata id="m3-figure">{"name": "e2-01-one-in-a-million", "source": "figs/E2/e2-01-boxes.py", "function": "million", "labels": ["fig:wdg-one-in-a-million"], "sha256": "3e4831f8bc53ebb4442d5d5d35fff85cccebba4bca8ef7de276bc30325985b13", "kind": "drawing", "alt": "On the left a sheet with forty by twenty-five grey dots, and one of them is red. On the right a field of a thousand very small sheets, and one of them is red."}</metadata>
+<metadata id="m3-figure">{"name": "e2-01-one-in-a-million", "source": "figs/E2/e2-01-boxes.py", "function": "million", "labels": ["fig:wdg-one-in-a-million"], "sha256": "8f127f80db6f0ab9e0391fa658145001d0be5f67fa21ee67ddd2a918c594a654", "kind": "drawing", "alt": "On the left a sheet with forty by twenty-five grey dots, and one of them is red. On the right a field of a thousand very small sheets, and one of them is red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

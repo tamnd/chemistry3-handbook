@@ -18,7 +18,7 @@ The long row of the methane begins in 1983. Since then people at many places by 
 
 ## Our numbers
 
-- **The mass of the air** is $5.1\times 10^{18}$ kg, or $1.77\times 10^{20}$ mol. It follows from a mean pressure of 984 hPa at the ground and an area of $5.1\times 10^{14}$ m². Chapter 3 computes it.
+- **The mass of the air** is $5.12\times 10^{18}$ kg, or $1.77\times 10^{20}$ mol. It follows from a mean pressure of 984 hPa at the ground and an area of $5.1\times 10^{14}$ m². Chapter 3 computes it.
 - **Water, 24 mm.** This is computed from 8.9 days and from 1000 mm of rain in a year, a round number. We did not take it from a measurement.
 - **1 ppb of methane is 2.75 Tg.** The number is from Saunois and colleagues [@saunois2025]. A plain count of moles gives 2.84.
 - **The growth of the methane.** The numbers of each year are typed from the page of the NOAA of 16 December 2026 and stand in `data/E2/greenhouse-index`. The last ones can still change by a little, because new samples come in.
