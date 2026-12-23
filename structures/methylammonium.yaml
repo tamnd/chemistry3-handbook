@@ -1,0 +1,7 @@
+id: methylammonium
+name: methylammonium ion
+formula: CH6N
+charge: 1
+smiles: "C[NH3+]"
+pairs: [0, 0]
+layout: {by: hand, xy: [[0, 0], [1, 0]]}

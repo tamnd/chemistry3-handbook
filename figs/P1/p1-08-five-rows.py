@@ -22,7 +22,7 @@ assert JUMP == {"2 to 13": [-1.024, -1.660, -0.111, 0.093, 0.896], "15 to 16": [
             "from 3.3 to just below zero.")
 def rows(c):
     f = ph.Frame(c, (0.6, 9.1), (0, 23), box=(0, 0, 5.3, 5.0))
-    f.axes("group", r"E_\mathrm{i}", "", "eV", xticks=range(1, 9), yticks=(0, 5, 10, 15, 20), grid=False,
+    f.axes(r"\text{group}", r"E_\mathrm{i}", "", "eV", xticks=range(1, 9), yticks=(0, 5, 10, 15, 20), grid=False,
            xticklabels=[str(g) for g in GROUPS])
     for n, es in E.items():
         pts = [(k, e) for k, e in enumerate(es, 1) if e]
@@ -33,13 +33,13 @@ def rows(c):
         c.text(f(8.2, es[-1]), ("row 2" if n == 2 else str(n)), pos="right", color=SHADE[n], gap=2, size="footnotesize")
     c.text(f(1.3, 20.6), "(a)", pos="right", gap=0)
     g = ph.Frame(c, (1.6, 6.4), (-2.3, 3.9), box=(7.5, 0, 11.6, 5.0))
-    g.axes("row", r"\text{step}", "", "eV", xticks=(2, 3, 4, 5, 6), yticks=(-2, -1, 0, 1, 2, 3), grid=False)
+    g.axes(r"\text{row}", r"\text{step}", "", "eV", xticks=(2, 3, 4, 5, 6), yticks=(-2, -1, 0, 1, 2, 3), grid=False)
     c.segment(g(1.6, 0), g(6.4, 0), color="muted", width=0.8)
     for name, _, _, colour in STEPS:
         g.curve((tuple(E), JUMP[name]), color=colour, width=1.1)
         for n, d in zip(E, JUMP[name], strict=True):
             c.point(g(n, d), color=colour, r=2.0)
-    c.text(g(3.3, 2.75), "14 to 15", pos="center", color=PUSH, size="footnotesize")
+    c.text(g(3.75, 2.75), "14 to 15", pos="center", color=PUSH, size="footnotesize")
     c.text(g(3.55, -1.35), "2 to 13", pos="right", color=LEFT, size="footnotesize")
     c.text(g(2.15, 0.35), "15 to 16", pos="right", color=PULL, size="footnotesize")
     c.text(g(6.3, 3.6), "(b)", pos="left", gap=0)

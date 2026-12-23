@@ -1,7 +1,7 @@
 ---
 title: Chiếc hộp tách ánh sáng
 source: content/P1-general-chemistry-the-structure-of-matter/05-the-bar-code-of-light/08-a-box-that-sorts-light.md
-source_hash: 3c096e2c
+source_hash: cad6a40c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Bạn dựng một chiếc hộp, nhìn qua nó vào ba thứ ánh sáng, và đ
 
 - **Không bao giờ nhìn mặt trời, không bao giờ nhìn tia laser.** Không nhìn qua hộp, không nhìn qua phim, không nhìn hình phản chiếu trên đĩa CD. Ánh sáng như vậy có thể làm hại mắt bạn suốt đời. Hãy làm sau khi mặt trời lặn, để không tia nắng nào lọt được vào hộp. Bút chỉ laser phải để ngoài phòng.
 - **Đèn.** Dùng một ngọn đèn trong phòng có chụp trắng, cách khe nửa mét. Đừng nhìn gần vào một bóng LED trần hay vào đèn của điện thoại. Không ai mở đèn ra hay chạm vào dây điện của đèn. Đừng dùng đèn ống huỳnh quang hay bóng đèn tiết kiệm điện loại cũ, vì khi vỡ chúng làm thoát thuỷ ngân.
-- **Nến.** Người lớn thắp nến và ở bên cạnh cho đến khi nến tắt. Nến đứng trên một cái đĩa sứ, bên cạnh có một cái nắp kim loại và một cốc nước. Chiếc hộp làm bằng giấy và cháy được, nên nó đứng trên một cái bàn khác, cách một mét. Nó ở yên đó, kể cả khi ngọn nến trông mờ qua phim. Gần ngọn lửa không có rèm, không có giấy nào khác và không có cồn y tế. Buộc tóc dài ra sau.
+- **Nến.** Người lớn thắp nến và ở bên cạnh cho đến khi nến tắt. Nến đứng trên một cái đĩa sứ, bên cạnh có một cái nắp kim loại và một cốc nước. Chiếc hộp làm bằng giấy và cháy được, nên nó đứng trên một cái bàn khác, cách một mét. Nó ở yên đó, kể cả khi ngọn nến trông mờ qua phim. Gần ngọn lửa không có rèm, không có giấy nào khác và không có cồn y tế. Buộc tóc dài ra sau. Trong lúc nến cháy, và cho đến khi sáp đã cứng, trong phòng không có trẻ dưới sáu tuổi và không có con vật nào.
 - **Không đổ nước lên sáp nến đang cháy.** Không ai dội nước lên đó, vì nước làm sáp nóng văng tung toé [@humberside2019] và có thể làm lửa lan ra. Nếu nến cháy quá cao, người lớn lấy nắp kim loại úp lên. Một sở cứu hoả cũng khuyên như vậy khi mỡ cháy trong chảo [@fdnypassover2026]. Cốc nước chỉ dành cho giấy bị cháy.
 - **Cắt.** Người lớn cắt các lỗ trên hộp.
 - **Chỉ dùng đĩa CD khi bạn không có phim, và chỉ dùng đĩa CD còn nguyên vẹn.** Không ai cắt, bẻ hay bóc nó, vì mảnh vỡ có cạnh sắc như dao. Đừng dùng đĩa CD đã có vết nứt.

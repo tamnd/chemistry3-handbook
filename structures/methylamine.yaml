@@ -6,3 +6,13 @@ charge: 0
 smiles: "CN"
 pairs: [0, 1]
 layout: {by: hand, xy: [[0, 0], [1, 0]]}
+space:
+  source: "calculated: the places with the least energy with B3LYP/def2-SVPD, PySCF 2.15.1, data/O1/charges-o1"
+  xyz:
+    - [0, 0, 0]
+    - [1.3996, -0.1459, 0.3847]
+    - [-0.211, -0.1606, -1.075]
+    - [-0.3471, 1.0093, 0.2637]
+    - [-0.6114, -0.7118, 0.5728]
+    - [1.7528, -1.0772, 0.1841]
+    - [1.9975, 0.516, -0.1021]

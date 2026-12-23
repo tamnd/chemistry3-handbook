@@ -16,12 +16,12 @@ Hãy viết dự đoán trước khi bắt đầu. Tôi ngắm vào một điể
 
 ::: lab lab:orb-darts (Ngắm vào một điểm một trăm lần) {kind=home kit=kitchen,pharmacy materials="safety-glasses 2 pieces"}
 
-Bạn cần một cây bút lông có đầu mềm, loại mực rửa được, hai tờ giấy, một cái compa, một cây thước, mười tờ giấy báo, một cái bàn và kính bảo hộ. Bút cũ là tốt nhất, vì đầu bút sẽ bị cùn. Nếu có ai ngồi cùng bàn với bạn, người ấy cũng cần kính bảo hộ. Bài này mất chừng 40 phút.
+Bạn cần một cây bút dạ (bút lông) có đầu mềm, loại mực rửa được, hai tờ giấy, một cái compa, một cây thước, mười tờ giấy báo, một cái bàn và kính bảo hộ. Bút cũ là tốt nhất, vì đầu bút sẽ bị cùn. Nếu có ai ngồi cùng bàn với bạn, người ấy cũng cần kính bảo hộ. Bài này mất chừng 40 phút.
 
 ::: safety {}
 
 - **Đeo kính bảo hộ.** Cây bút rơi đầu xuống có thể nảy lên, và một giọt mực có thể bắn ra. Hãy ngả người ra sau, để mặt bạn không bao giờ ở phía trên tờ giấy.
-- **Ở đây chỉ thả bút lông có đầu mềm.** Bút chì, bút bi, compa hay phi tiêu có mũi nhọn cứng, có thể đâm vào tay hoặc chân. Vì vậy hãy gập compa lại và cất đi trước mỗi loạt thả bút.
+- **Ở đây chỉ thả bút dạ (bút lông) có đầu mềm.** Bút chì, bút bi, compa hay phi tiêu có mũi nhọn cứng, có thể đâm vào tay hoặc chân. Vì vậy hãy gập compa lại và cất đi trước mỗi loạt thả bút.
 - **Buông bút ra, không ném.** Đầu bút bắt đầu ở độ cao 20 cm trên tờ giấy, không cao hơn, vì bút rơi từ cao hơn thì nảy xa hơn. Tay kia để trên đùi. Nếu bút lăn khỏi bàn, cứ để nó rơi rồi nhặt lên sau.
 - **Nắp bút có thể mắc lại trong họng trẻ nhỏ.** Vì vậy hãy làm bài này ở phòng không có trẻ dưới sáu tuổi, và giữ nắp bút trong túi áo hoặc túi quần của bạn. Cuối buổi, hãy đậy nắp vào bút, và để bút ở chỗ trẻ nhỏ không với tới được.
 - **Mực:** giấy báo giữ cho mặt bàn không bị dây mực. Không ăn, không uống ở đây, và rửa tay khi làm xong.

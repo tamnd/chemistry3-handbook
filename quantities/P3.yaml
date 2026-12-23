@@ -233,3 +233,8 @@
   dim: L^3 N^-1
   unit: m^3/mol
   home: P3/07-what-pushes-matter
+- symbol: \eta
+  name: share of the heat that an engine turns into work
+  dim: 1
+  unit: 1
+  home: P3/04-the-one-way-street

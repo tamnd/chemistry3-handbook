@@ -87,6 +87,12 @@ Our simulated bags. The first ten are the hollow dots. The violet bar is the ran
 | Five empty bags, g | 1.54 | |
 | Tea in the packet, g | 41.1 | |
 
+The last line needs a second look, and @fig:rep-lab-what-the-packet-holds has its parts.
+
+::: figure fig:rep-lab-what-the-packet-holds {fig=f3-07-lab-what-the-packet-holds width=0.85}
+The one weighing of all twenty bags, cut into its parts. The paper is four times the mass of the five empty bags, $4 \times 1.54 = 6.16$ g. The tea is what remains, and it is a little more than the 40 g on the packet. Simulated.
+:::
+
 Read our two sentences only after you have written yours.
 
 - *For the neighbour:* "A bag of this tea has about 2.4 g with its paper, and nearly every bag lies between 2.2 and 2.5 g."

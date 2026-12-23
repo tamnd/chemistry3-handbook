@@ -1,0 +1,2 @@
+- Added: Fourteen figures in Chapters 2, 3 and 12 of F3, among them one for the paper lab with two thousand coins. Each number in them comes from the text or from the data of the volume.
+- Fixed: In F3, the figure of the Avogadro and the Planck constant now shows all its dots, the small bottle on the scale recalls the safety glasses, and two captions of Chapter 11 name the page of the certified value.

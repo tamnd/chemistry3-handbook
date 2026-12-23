@@ -13,7 +13,7 @@ P. J. Linstrom and W. G. Mallard (editors), *NIST Chemistry WebBook*, NIST Stand
 
 ## Which value the books use
 
-The volume uses one value for each molecule, and `figs/O1/_o1_numbers.py` has it. For ethane, propane, butane, 2-methylpropane and pentane it is the first row of the file. For cyclopropane it is 53.3 kJ/mol (Knowlton and Rossini 1949), for cyclohexane −123.1 kJ/mol (Prosen and co-authors 1946), and for cyclobutane the sum of 3.0 and 23.9 kJ/mol. For cycloheptane it is the sum of −156.4 and 38.5 kJ/mol.
+The volume uses one value for each molecule, and `figs/O1/_o1_numbers.py` has it. For ethane, propane, butane, 2-methylpropane and pentane it is the first row of the file. For cyclopropane it is 53.3 kJ/mol (Knowlton and Rossini 1949), for cyclohexane −123.1 kJ/mol (Prosen and co-authors 1946), and for cyclobutane 26.6 kJ/mol, the middle of the sums from 26.2 to 27.0. For cycloheptane it is the sum of −156.4 and 38.5 kJ/mol.
 
 ## Uncertainty
 
