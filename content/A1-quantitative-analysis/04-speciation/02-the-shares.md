@@ -2,7 +2,7 @@
 title: The Shares
 ---
 
-You dip a strip of indicator paper into a glass of lemonade with some baking soda in it, and the scale beside it says pH 5. How much citric acid is in the glass? The strip cannot tell you. But ask another question, and it knows nearly everything. Of 100 citric acid molecules in this glass, how many still have all three protons, how many have two, how many one, and how many none?
+You dip a strip of indicator paper into an open glass of lemonade with some baking soda in it, and the scale beside it says pH 5. From now on this glass is a sample and not a drink. How much citric acid is in the glass? The strip cannot tell you. But ask another question, and it knows nearly everything. Of 100 citric acid molecules in this glass, how many still have all three protons, how many have two, how many one, and how many none?
 
 You do not need the concentration for that. You need the pH, three constants from a table, and the fact that 100 is 100.
 

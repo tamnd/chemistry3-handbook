@@ -2,7 +2,7 @@
 title: Nothing Is Lost, Nothing Is Charged
 ---
 
-In a litre of water are 9.6 g of citric acid and 1.7 g of baking soda. That is 0.050 mol of the acid and 0.020 mol of the soda. It fizzed at first, and now it is quiet. What is in the glass?
+In a litre of water, in an open jug, are 9.6 g of citric acid and 1.7 g of baking soda. That is 0.050 mol of the acid and 0.020 mol of the soda. It fizzed at first, and now it is quiet. What is in the glass?
 
 Write down every particle that you can think of: $\ce{H2O}$, $\ce{H3O+}$, $\ce{OH-}$, $\ce{Na+}$, four forms of citric acid, and $\ce{CO2}$, $\ce{HCO3-}$ and $\ce{CO3^2-}$ from the soda. That makes eleven. There is always plenty of water, and the sodium is as much as you put in, but nine concentrations are unknown. Still, you know what went in. And you know that the glass does not give you an electric shock when you lift it. These two sentences do more than they seem to. A bookkeeper would open two accounts with them (@fig:spc-two-accounts).
 
@@ -75,7 +75,11 @@ The river closes to half a percent, with nine different ions in the sums. The tw
 The two sums of three waters, from the analyses in [@hem1985]. In the two springs the account closes only with $\ce{H+}$ or $\ce{OH-}$ (striped).
 :::
 
-How well should it close? Hem gives a rule for ordinary water with 250 to 1000 mg of dissolved matter in a litre. If the work was careful, the two sums differ by not more than 1 or 2 percent of their total [@hem1985, p. 164]. In Lemonade Spring they differ by 1.69, which is 2.5 percent of the total of 67.4. He gives a reason for this spring: a part of the sulfate is $\ce{HSO4-}$, which has one charge and not two, and the report does not list it. The sulfate was measured well and counted wrongly. So the balance of charge finds not only slips of the hand. It can also point to a form that is not on the list. And when the two sums agree to the last digit, be careful. Many old reports did not measure the sodium at all. They took what was missing in the sum and called it sodium.
+How well should it close? Hem gives a rule for ordinary water with 250 to 1000 mg of dissolved matter in a litre. If the work was careful, the two sums differ by not more than 1 or 2 percent of their total [@hem1985, p. 164]. In Lemonade Spring they differ by 1.69, which is 2.5 percent of the total of 67.4. Hem divides by the sum of both sides, so his percent is about half of the 5 percent above.
+
+What may be wrong in Lemonade Spring? The weak number is the 12.6. Nobody measured this amount. It was computed from the pH, and a pH of 1.9 can mean everything from 1.85 to 1.95. That is a range from 14.1 to 11.2 mmol/L, and it is wider than the gap. One form is also missing in the report. Hem notes that a good part of the acidity of this water sits in $\ce{HSO4-}$ [@hem1985, p. 110], which has one charge and not two. If you count it, the minus side gets smaller and the gap wider. So the balance points at the pH, and not at the sulfate.
+
+This is what the balance of charge can do for you. It finds slips of the hand, it shows which number is weaker than it looks, and it asks for forms that are not on the list. When the two sums agree to the last digit, be careful, too. Many old reports did not measure the sodium at all. They took what was missing in the sum and called it sodium.
 
 ## The water gives too {#sec:spc-water-gives}
 
