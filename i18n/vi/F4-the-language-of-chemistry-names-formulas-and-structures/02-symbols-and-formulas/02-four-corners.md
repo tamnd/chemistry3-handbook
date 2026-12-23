@@ -22,7 +22,7 @@ Hai góc bên phải nói về *việc nguyên tử làm cùng các nguyên tử
 
 Chỗ phía trước nói về *cả hạt*. Nó cho biết có bao nhiêu hạt như vậy.
 
-Ta hãy điền từng chỗ một. @fig:sym-corner-by-corner bắt đầu bằng một chữ O để trơn, rồi mỗi tấm thẻ đổi một con số. Hãy lấy tay che các hình, nhìn kí hiệu và nói bạn chờ thấy gì.
+Ta hãy điền từng chỗ một. @fig:sym-corner-by-corner bắt đầu bằng một chữ O để trơn, rồi mỗi tấm thẻ đổi một con số. Hãy lấy tay che các hình, nhìn kí hiệu và đoán xem bạn sẽ thấy gì.
 
 ::: figure fig:sym-corner-by-corner {fig=f4-02-corner-by-corner width=1}
 Một chữ cái và năm cách thêm một con số. Các quả cầu không vẽ theo tỉ lệ, và nguyên tử nặng hơn cũng to bằng nguyên tử thường.

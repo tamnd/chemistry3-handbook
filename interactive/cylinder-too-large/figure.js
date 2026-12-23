@@ -37,7 +37,7 @@ chbFigure("cylinder-too-large", (function () {
       });
       out.push('<path class="axis" d="M' + X0 + " " + (TOP - 2) + "V" + low + "H" + X1 + '"/>');
       out.push(text("lab", 8, 14, vi ? "ống đong" : "cylinder", "start"));
-      out.push(text("lab", X1, 14, vi ? "sai số cho phép, theo % lượng nước" : "allowed error, in % of the water", "end"));
+      out.push(text("lab", X1, 14, vi ? "mức sai cho phép, % lượng nước" : "allowed error, in % of the water", "end"));
       return out.join("");
     },
   };

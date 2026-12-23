@@ -1,0 +1,15 @@
+id: 2-ethylbutanal
+name: 2-ethylbutanal
+formula: C6H12O
+charge: 0
+smiles: "CCC(CC)C=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.856, -0.214]
+    - [0.99, -0.714]
+    - [0.124, -0.214]
+    - [-0.742, -0.714]
+    - [-1.608, -0.214]
+    - [0.124, 0.786]
+    - [-0.742, 1.286]

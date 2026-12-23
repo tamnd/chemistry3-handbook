@@ -468,7 +468,7 @@
     vi: tỉ khối của chất khí
   forms:
     en: [relative gas densities]
-  home: S15/04-the-quarrel-at-karlsruhe
+  home: S15/04-the-quarrel-at-karlsruhe/02-equal-volumes-equal-numbers
   prerequisites: [relative-atomic-mass]
 - id: stoichiometric-coefficient
   term:
@@ -476,7 +476,7 @@
     vi: hệ số
   forms:
     en: [coefficients]
-  home: S15/06-reading-an-equation-aloud
+  home: S15/06-reading-an-equation-aloud/02-the-large-and-the-small-number
   prerequisites: [chemical-equation]
 - id: reagent-in-excess
   term:
@@ -492,7 +492,7 @@
     vi: khối lượng sản phẩm theo lí thuyết
   forms:
     en: [theoretical yields]
-  home: S15/08-never-all-of-it
+  home: S15/08-never-all-of-it/01-promised-and-made
   prerequisites: [limiting-reagent]
 - id: parts-per-million
   term:

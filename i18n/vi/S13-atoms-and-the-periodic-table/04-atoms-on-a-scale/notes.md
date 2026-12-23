@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S13-atoms-and-the-periodic-table/04-atoms-on-a-scale/notes.md
-source_hash: 7c731b8c
+source_hash: 642d2aca
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bài thực hành với đậu chạy tốt khi mười nhóm đưa các lần l
 
 Chương 8 xếp các nguyên tố theo thứ tự của những khối lượng này, và Chương 9 tìm thấy ba chỗ mà thứ tự ấy không đúng. Bây giờ bạn đoán được lí do: một trung bình tuỳ thuộc vào các tỉ lệ, mà các tỉ lệ thì không theo quy luật nào mà bảng tuần hoàn biết. Chương 12 kể phần chì-206 dư ra từ đâu đến.
 
-Tập S15 và tập S16 đi từ khối lượng của một nguyên tử đến khối lượng mà bạn cân được, với một số nguyên tử cố định rất lớn. Tập F3 hỏi các con số trên tường chắc chắn đến đâu. Tập ấy có một chương chỉ nói về chữ số cuối cùng.
+Tập S15 đi từ khối lượng của một nguyên tử đến khối lượng mà bạn cân được, với một số nguyên tử cố định rất lớn. Tập F3 hỏi các con số trên tường chắc chắn đến đâu. Tập ấy có một chương chỉ nói về chữ số cuối cùng.
 
 ## Cùng trao đổi
 
