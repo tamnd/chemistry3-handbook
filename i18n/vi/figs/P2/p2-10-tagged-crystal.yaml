@@ -1,0 +1,7 @@
+"start": "lúc đầu"
+"end": "lúc cuối"
+"$\\text{time}\\;(\\mathrm{\\text{min}})$": "$\\text{phút}$"
+"$\\text{marked ions}$": "$\\text{số ion có dấu}$"
+"in the layer": "ở lớp ngoài"
+"in the water": "trong nước"
+"Left: two drawings with 5 ions in the water over a layer of 15 ions. At the start all 5 in the water are marked and none in the layer. At the end 1 in the water and 4 in the layer are marked. Right: the marked ions against the time. Those in the water fall from 100 to 25, those in the layer rise from 0 to 75.": "Bên trái: hai hình vẽ với 5 ion trong nước phía trên một lớp 15 ion. Lúc đầu cả 5 ion trong nước có dấu và lớp ngoài không có dấu nào. Lúc cuối có 1 ion trong nước và 4 ion ở lớp ngoài có dấu. Bên phải: số ion có dấu theo thời gian. Trong nước nó giảm từ 100 đến 25, ở lớp ngoài nó tăng từ 0 đến 75."

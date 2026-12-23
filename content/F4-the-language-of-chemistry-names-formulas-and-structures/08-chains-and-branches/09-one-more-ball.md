@@ -61,7 +61,7 @@ Finish your own list first. @fig:chn-lab-grow has the first model with its six p
 The seventh carbon at each place of hexane. Six places give three molecules, because the chain is the same from both ends.
 :::
 
-| New molecule | From hexane | From 2-methyl-pentane | From 3-methyl-pentane | From 2,2-dimethyl-butane | From 2,3-dimethyl-butane | Strokes |
+| New molecule | From hexane | From 2-methylpentane | From 3-methylpentane | From 2,2-dimethylbutane | From 2,3-dimethylbutane | Strokes |
 | -------- | --- | --- | --- | --- | --- | --- |
 | heptane | 2 | | | | | 2 |
 | 2-methylhexane | 2 | 1 | | | | 3 |

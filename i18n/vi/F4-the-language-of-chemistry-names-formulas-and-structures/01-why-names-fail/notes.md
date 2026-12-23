@@ -30,11 +30,11 @@ Nhà hoá học vẫn sống cùng tên thông thường, và giữ chúng ở n
 
 Người học hoá bằng tiếng Việt còn gặp thêm một chuyện: sách cũ và sách mới viết tên theo hai lối. Natri clorua và sodium chloride là một, axit clohiđric và hydrochloric acid cũng là một. Quyển này dùng tên quốc tế và ghi tên cũ trong ngoặc ở chỗ gặp lần đầu. Khi hai cái tên làm bạn phân vân, cách chữa vẫn như trong cả chương: hãy nhìn công thức.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 2 hỏi công thức nói điều gì và giấu điều gì. Chương 3 dựng tên của các muối như ta dùng ngày nay, và chữ số La Mã của @exr:nam-one-for-two có chỗ ở đó. Các hợp chất của carbon nhận tên ở Chương 8. Những con số và dòng chữ cho máy tính đến ở Chương 12, còn Chương 13 nói về tên thuốc, nơi mà một tên cho hai thứ lại là điều nguy hiểm. Còn những con người đứng sau các cái tên thì xin đợi tập nói về lịch sử hoá học.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Đọc tiếp thì hay nhất là chính quyển *Méthode de nomenclature chimique*, kể cả khi vốn tiếng Pháp của bạn ít ỏi [@guyton1787]. Bản chụp sách ai cũng xem được. Danh sách dài, có tên cũ bên trái và tên mới bên phải, bắt đầu sau các bài nói của những tác giả, và bạn mở trang nào cũng được. Về các hành tinh và kim loại của chúng, Carmen Giunta giữ một bảng giải nghĩa các từ hoá học cũ, viết cho người đọc những bài báo xưa [@giunta2026].
 

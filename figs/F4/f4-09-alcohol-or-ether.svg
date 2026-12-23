@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-09-alcohol-or-ether from figs/F4/f4-09-alcohol-or-ether.py, function alcohol_or_ether; fig:grp-alcohol-or-ether -->
-<metadata id="m3-figure">{"name": "f4-09-alcohol-or-ether", "source": "figs/F4/f4-09-alcohol-or-ether.py", "function": "alcohol_or_ether", "labels": ["fig:grp-alcohol-or-ether"], "sha256": "dda7c31be62bdef2a4a338372f3091da98aff200b3b78b25ef7551439d6a53d6", "kind": "structure", "alt": "Two molecules with the formula C2H6O, each with all atoms as letters and as a skeleton. In ethanol the band covers O and H at the end of the chain. In methoxymethane the oxygen stands between two carbons. The first is a liquid at room temperature, the second a gas."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-alcohol-or-ether", "source": "figs/F4/f4-09-alcohol-or-ether.py", "function": "alcohol_or_ether", "labels": ["fig:grp-alcohol-or-ether"], "sha256": "ecbed7bf87df8e18104d1d3b8c8d224769f940b7cb6039c0066276ce8fe3015b", "kind": "structure", "alt": "Two molecules with the formula C2H6O, each with all atoms as letters and as a skeleton. In ethanol the band covers O and H at the end of the chain. In methoxymethane the oxygen stands between two carbons. The first is a liquid at room temperature, the second a gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

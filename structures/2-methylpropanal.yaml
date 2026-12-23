@@ -1,0 +1,13 @@
+id: 2-methylpropanal
+name: 2-methylpropanal
+formula: C4H8O
+charge: 0
+smiles: "CC(C)C=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.212, 0.5]
+    - [-0.346, 0]
+    - [-0.346, -1]
+    - [0.52, 0.5]
+    - [1.386, 0]

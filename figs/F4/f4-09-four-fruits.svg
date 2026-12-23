@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure f4-09-four-fruits from figs/F4/f4-09-four-fruits.py, function four_fruits; fig:grp-four-esters -->
-<metadata id="m3-figure">{"name": "f4-09-four-fruits", "source": "figs/F4/f4-09-four-fruits.py", "function": "four_fruits", "labels": ["fig:grp-four-esters"], "sha256": "88fccbe6d65371c495a7a31ebb29b947c50feda6acd3322b4a9fb54f3f593ac8", "kind": "structure", "alt": "Four skeletons in two rows. Ethyl butanoate smells of pineapple, 3-methylbutyl ethanoate of banana, methyl salicylate of wintergreen, and ethyl ethanoate smells fruity. In each the side with the C=O has a coloured band and the other side a grey band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-four-fruits", "source": "figs/F4/f4-09-four-fruits.py", "function": "four_fruits", "labels": ["fig:grp-four-esters"], "sha256": "55f04b8af0423690d3caabfe7fc648d62780bddd134278ce010a8ce9595c904a", "kind": "structure", "alt": "Four skeletons in two rows. Ethyl butanoate smells of pineapple, 3-methylbutyl ethanoate of banana, methyl salicylate of wintergreen, and ethyl ethanoate smells fruity. In each the side with the C=O has a coloured band and the other side a grey band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

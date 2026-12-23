@@ -1,0 +1,13 @@
+# The E2 step of cis-1-bromo-4-tert-butylcyclohexane, drawn on the chair. The bromine atom stands upright on the atom 1, and the
+# hydrogen atom 7 stands upright on its neighbour, on the other side. The large group lies flat on the atom 4.
+id: cis-bromide-and-methoxide
+name: methoxide takes the hydrogen atom opposite an upright bromine atom
+states:
+  - smiles: "[CH3:21][O-:20].[H:7][CH:2]1[CH2:3][CH:4]([C:8]([CH3:9])([CH3:10])[CH3:11])[CH2:5][CH2:6][CH:1]1[Br:12]"
+    xy: {1: [-1.148, 0.266], 2: [-0.804, -0.411], 3: [0.345, -0.071], 4: [1.148, -0.266], 5: [0.804, 0.411], 6: [-0.345, 0.071], 7: [-0.804, -1.187], 8: [2.067, 0.006], 9: [2.217, 0.956], 10: [2.967, 0.256], 11: [2.317, -0.894], 12: [-1.148, 1.237], 20: [-2.154, -1.537], 21: [-3.054, -1.187]}
+    arrows:
+      - {from: 20, to: 20-7}
+      - {from: 2-7, to: 1-2}
+      - {from: 1-12, to: 12}
+  - smiles: "[CH3:21][O:20][H:7].[CH:1]1=[CH:2][CH2:3][CH:4]([C:8]([CH3:9])([CH3:10])[CH3:11])[CH2:5][CH2:6]1.[Br-:12]"
+    xy: {1: [-0.866, 0.500], 2: [-0.866, -0.500], 3: [-0.000, -1.000], 4: [0.866, -0.500], 5: [0.866, 0.500], 6: [0.000, 1.000], 7: [-2.400, -1.200], 8: [1.732, -1.000], 9: [2.232, -0.134], 10: [2.598, -1.500], 11: [1.232, -1.866], 12: [-2.700, 1.000], 20: [-3.200, -1.200], 21: [-3.800, -0.400]}

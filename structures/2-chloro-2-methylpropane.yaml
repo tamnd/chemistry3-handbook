@@ -1,0 +1,13 @@
+id: 2-chloro-2-methylpropane
+name: 2-chloro-2-methylpropane
+formula: C4H9Cl
+charge: 0
+smiles: "CC(C)(C)Cl"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-0.866, -0.5]
+    - [0, 0]
+    - [0.866, 0.5]
+    - [0.5, -0.866]
+    - [-0.5, 0.866]

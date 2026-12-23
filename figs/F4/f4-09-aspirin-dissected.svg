@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f4-09-aspirin-dissected from figs/F4/f4-09-aspirin-dissected.py, function aspirin_dissected; fig:grp-aspirin -->
-<metadata id="m3-figure">{"name": "f4-09-aspirin-dissected", "source": "figs/F4/f4-09-aspirin-dissected.py", "function": "aspirin_dissected", "labels": ["fig:grp-aspirin"], "sha256": "bf5c10787816b8e8597eba7f37b2a5c3abe6b999834bab888366592e489712cd", "kind": "structure", "alt": "The skeleton of aspirin over its name 2-(acetyloxy)benzoic acid. The CH3 with its C=O has a yellow band for acetyl, the oxygen between has a violet band for oxy, the ring a green band and the acid group a red band for benzoic acid. In the ring the numbers 1 and 2 stand at the carbons with the acid and with the oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-aspirin-dissected", "source": "figs/F4/f4-09-aspirin-dissected.py", "function": "aspirin_dissected", "labels": ["fig:grp-aspirin"], "sha256": "fb3caf5f5aa1eda64aeff8431c3b1c2fc889b7079e791d4648648ea8204270fc", "kind": "structure", "alt": "The skeleton of aspirin over its name 2-(acetyloxy)benzoic acid. The CH3 with its C=O has a yellow band for acetyl, the oxygen between has a violet band for oxy, the ring a green band and the acid group a red band for benzoic acid. In the ring the numbers 1 and 2 stand at the carbons with the acid and with the oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -19,7 +19,7 @@ Những gì cái túi giữ lại bên trong. Các vạch đôi nhỏ là phân 
 Đuôi của tên cho biết giữa các carbon có gì. *-ane* là chỉ có liên kết đơn, *-ene* là có một liên kết đôi, và *-yne* là có một liên kết ba. @fig:chn-endings đặt cả ba lên gốc từ của bốn carbon. Trong sách tiếng Việt cũ, ba đuôi ấy là -an, -en và -in.
 
 ::: figure fig:chn-endings {fig=f4-08-ene-and-yne width=1}
-Bốn phân tử có bốn carbon trong một hàng. Mỗi liên kết thêm giữa các carbon giá hai hydrogen, như ở Mục 5.5.
+Bốn phân tử có bốn carbon trong một hàng. Mỗi liên kết thêm giữa các carbon làm mất hai hydrogen, như ở Mục 5.5.
 :::
 
 Hãy nhìn hai công thức cuối. Chúng giống nhau. Mạch có hai liên kết đôi và mạch có một liên kết ba là đồng phân cấu tạo của nhau, và chỉ có cái tên phân biệt được chúng.
@@ -72,7 +72,7 @@ Hai liên kết đôi làm thành một *diene* (đien). Mỗi liên kết cần
 
 *Tên.* 2-Methylbuta-1,3-diene. Tên cũ là isoprene (isopren).
 
-*Công thức.* Alkane có năm carbon thì có 12 hydrogen. Hai liên kết đôi giá bốn hydrogen, vậy là $\ce{C5H8}$.
+*Công thức.* Alkane có năm carbon thì có 12 hydrogen. Hai liên kết đôi làm mất bốn hydrogen, vậy là $\ce{C5H8}$.
 :::
 
 ::: figure fig:chn-isoprene {fig=f4-08-isoprene width=1}

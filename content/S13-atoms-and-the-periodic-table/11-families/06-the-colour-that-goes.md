@@ -18,7 +18,7 @@ You put four different amounts of vitamin water into open cups. Then you add iod
 
 An adult does this lab with you, from the first bottle to the last rinse. The pictograms are flame (GHS02), exclamation mark (GHS07) and environment (GHS09), all for the iodine tincture.
 
-- **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, one pair of each for each person. Wear an old shirt, because iodine stains. A person with an allergy to iodine does not do this lab and does not sit at its table. This holds for the adult too.
+- **Wear:** everybody at the table, the adult too, wears safety glasses and gloves the whole time, one pair of each for each person. The gloves are without latex, for example nitrile, if anybody at the table may have an allergy to latex. Wear an old shirt, because iodine stains. A person with an allergy to iodine does not do this lab and does not sit at its table. This holds for the adult too.
 - **No flame.** The tincture is about half alcohol, so there is no flame and no smoking in the room. Open a window, and close the bottle after the last drop.
 - **Never with a cleaning product.** The tincture and the iodine water do not meet ammonia, bleach or anything else from the cleaning cupboard. Poisonous gases can form.
 - **One bowl and no second one.** The adult counts 15 drops into the bowl, never more than 20. When the bowl is empty, the lab is over. Do not add drops and do not fill a new bowl.
@@ -27,7 +27,7 @@ An adult does this lab with you, from the first bottle to the last rinse. The pi
 - **Not for food.** Nobody drinks from the cups or the bowl, and nobody eats the tablet. Write "not a drink" and the name on the bowl and on the jar. The cups, bowl, jar, spoons and syringes do not go back to the kitchen.
 - **A spill:** pour vitamin water on it until the colour is gone, then wipe it with a wet cloth. The same water takes a stain off the skin.
 - **Throw away:** add vitamin water to the cups and to the bowl until no colour is left. Then all of it goes down the sink with water. The closed bottle of tincture goes back where no child can reach it.
-- **In an eye:** rinse at once with running water, for at least 15 to 20 minutes, and take out contact lenses. Then call the poison centre [@poisoncontrol2026].
+- **In an eye:** rinse at once with a lot of running water. Contact lenses come out if this is easy, and the water goes on. Call the emergency number or the poison centre while you rinse, and do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Swallowed:** call the poison centre at once, and do not make the person throw up [@kasilo1991].
 - **If something goes wrong, call the poison centre or the emergency number of your country.** Write the number here before you start: ______
 

@@ -28,11 +28,11 @@ Lần tới vào cửa hàng, hãy nhìn nhãn của một lọ keo, một chai 
 
 Một chương trình làm được những gì bạn đã làm trong chương này. Hãy vẽ một khung trong phần mềm vẽ cấu trúc, và nó viết ra cái tên. PubChem in những tên do máy tính tạo ra như thế trên các trang của mình [@pubchem2026]. Hãy lấy một phân tử từ @fig:chn-ten-chains, gọi tên nó rồi so sánh. Nếu bạn và chương trình không khớp nhau, trước hết hãy tìm xem có mạch nào dài hơn không, rồi xem chương trình theo quy tắc của năm nào.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Ở Chương 9, đuôi của tên trở nên quan trọng hơn cả mạch, vì nó cho biết phân tử mang nhóm nguyên tử nào. Chương 10 khép mạch lại thành vòng. Hai dạng của but-2-ene nhận những chữ cái của mình ở Chương 11. Chương 12 viết một khung thành một dòng chữ, và ở đó câu hỏi của chương này trở lại: làm sao để mỗi phân tử có một dòng, và chỉ một dòng? Mạch làm gì khi nó xoay quanh các liên kết là chuyện của Tập O1, còn Tập T9 đi theo xăng qua nhà máy lọc dầu.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Chính các quy tắc thì ai cũng đọc được trên mạng mà không mất tiền, trong bản năm 2013 [@favre2014]. Phần về mạch chính là P-44, và phần về các con số là P-14. Chúng được viết cho những người đặt tên để kiếm sống, vì vậy mỗi lần hãy lấy một ví dụ và che lời giải đi. Muốn luyện tập thêm một cách nhẹ nhàng hơn thì có cuốn sách mở của Flowers và các tác giả khác [@flowers2019].
 
