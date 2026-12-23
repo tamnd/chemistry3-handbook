@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e1-03-problem-three-days from figs/E1/e1-03-problem-three-days.py, function days; fig:tee-exr-days -->
-<metadata id="m3-figure">{"name": "e1-03-problem-three-days", "source": "figs/E1/e1-03-problem-three-days.py", "function": "days", "labels": ["fig:tee-exr-days"], "sha256": "7fcf686700f05755b10ff470523c6ca10f37bdadd45f752e162c46d657b97aee", "kind": "graph", "alt": "Three lines of time from 6 in the morning to 10 in the evening. Mia has three meals. Tom has three meals and six sweets, half an hour apart, from 2 pm on. Lena has three meals and six sweets at once at 3 pm."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-problem-three-days", "source": "figs/E1/e1-03-problem-three-days.py", "function": "days", "labels": ["fig:tee-exr-days"], "sha256": "94af1d763df2398cb2102b6e6f070c29b28b5497ae67201e6dda52d33fa0afa7", "kind": "graph", "alt": "Three lines of time from 6 in the morning to 10 in the evening. Mia has three meals. Tom has three meals and six sweets, half an hour apart, from 2 pm on. Lena has three meals and six sweets at once at 3 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

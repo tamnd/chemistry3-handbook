@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o1-06-polarimeter-parts from figs/O1/o1-06-polarimeter-parts.py, function parts; fig:mir-polarimeter -->
-<metadata id="m3-figure">{"name": "o1-06-polarimeter-parts", "source": "figs/O1/o1-06-polarimeter-parts.py", "function": "parts", "labels": ["fig:mir-polarimeter"], "sha256": "d7aec5c63b620890d430e3d3f341ce0e48e362c19ad3f83db1483714b3871e25", "kind": "apparatus", "alt": "From left to right: a lamp, a first film, a tube with sugar water, a second film in a round scale, and an eye that looks back to the lamp. A dial before the tube has an upright arrow. The dial behind the tube has the arrow turned with the clock by 33 degrees, and the scale of the second film shows this angle."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-polarimeter-parts", "source": "figs/O1/o1-06-polarimeter-parts.py", "function": "parts", "labels": ["fig:mir-polarimeter"], "sha256": "d46b99da0cf069eec32b7d963b017dfc76ae5345aa266d3705940acfce847f42", "kind": "apparatus", "alt": "From left to right: a lamp, a first film, a tube with sugar water, a second film in a round scale, and an eye that looks back to the lamp. A dial before the tube has an upright arrow. The dial behind the tube has the arrow turned with the clock by 33 degrees, and the scale of the second film shows this angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

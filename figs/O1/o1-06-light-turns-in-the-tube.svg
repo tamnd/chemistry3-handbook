@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o1-06-light-turns-in-the-tube from figs/O1/o1-06-light-turns-in-the-tube.py, function three; fig:mir-tube -->
-<metadata id="m3-figure">{"name": "o1-06-light-turns-in-the-tube", "source": "figs/O1/o1-06-light-turns-in-the-tube.py", "function": "three", "labels": ["fig:mir-tube"], "sha256": "aede2b62f6939e4885483da61dafb9e3be70aca524e304110e3379843fa05e46", "kind": "apparatus", "alt": "Three tubes of 5, 10 and 15 cm with the same solution of sugar. A dial with an upright arrow stands before each tube. Behind the tubes the arrow is turned with the clock by 17, 33 and 50 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-light-turns-in-the-tube", "source": "figs/O1/o1-06-light-turns-in-the-tube.py", "function": "three", "labels": ["fig:mir-tube"], "sha256": "2744547f92d91a7a740f9f26ce34a11af0abbe2cfcbb4f65940994597f3a69a0", "kind": "apparatus", "alt": "Three tubes of 5, 10 and 15 cm with the same solution of sugar. A dial with an upright arrow stands before each tube. Behind the tubes the arrow is turned with the clock by 17, 33 and 50 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

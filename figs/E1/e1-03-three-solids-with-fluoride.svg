@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure e1-03-three-solids-with-fluoride from figs/E1/e1-03-three-solids-with-fluoride.py, function solids; fig:tee-solids -->
-<metadata id="m3-figure">{"name": "e1-03-three-solids-with-fluoride", "source": "figs/E1/e1-03-three-solids-with-fluoride.py", "function": "solids", "labels": ["fig:tee-solids"], "sha256": "4532af971bdabb15c6293d672fb07434254d831714eca5df496e53f3d3595b15", "kind": "drawing", "alt": "A table with three solids. Hydroxyapatite has no fluoride, fluorapatite has 3.8 percent of its mass, and calcium fluoride has 48.7 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-three-solids-with-fluoride", "source": "figs/E1/e1-03-three-solids-with-fluoride.py", "function": "solids", "labels": ["fig:tee-solids"], "sha256": "59e1690135e4fceaa311bbba683e7c1bf2126665023585812b3d8770f1b58656", "kind": "drawing", "alt": "A table with three solids. Hydroxyapatite has no fluoride, fluorapatite has 3.8 percent of its mass, and calcium fluoride has 48.7 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

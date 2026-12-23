@@ -24,7 +24,7 @@ This gives a test. Suppose that the electron had moved over completely. Then the
 
 ::: example ex:bon-share (Two shares of a charge)
 *Hydrogen chloride.* The bond length is 127.5 pm. One whole charge at each nucleus would give
-$$ 4.803\ \text{debye} \times \frac{127.5}{100} = 6.12\ \text{debye}. $$
+$$ \qty{4.803}{}\ \text{debye} \times \frac{\qty{127.5}{}}{100} = \qty{6.12}{}\ \text{debye}. $$
 The measured value is 1.08 D [@nelson1967]. The share is $1.08/6.12 = 0.18$, so 18 percent of a charge has moved.
 
 *Sodium chloride in the gas.* The length is 236.1 pm, and one whole charge would give 11.34 D. Measured are 9.00 D. The share is $9.00/11.34 = 0.79$, so 79 percent has moved.
