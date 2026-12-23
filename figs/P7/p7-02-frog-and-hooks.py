@@ -19,7 +19,6 @@ def frog(c):
     c.path([(0.4, 5.0), (5.4, 5.0), (5.4, 5.3), (0.4, 5.3)], closed=True, width=0.7, fill=tint(METAL, 0.35))
     c.path([(4.7, 0.5), (5.0, 0.5), (5.0, 5.0), (4.7, 5.0)], closed=True, width=0.7, fill=tint(METAL, 0.35))
     c.path([(2.6, 5.0), (2.6, 4.35)], width=2.2, color=GREY)
-    c.arc((2.45, 4.35), 0.15, 180, 360, width=2.2, color=GREY)
     legs = ([(2.4, 4.05), (1.75, 3.2), (2.3, 2.2), (1.6, 1.35)], [(2.65, 4.05), (3.35, 3.35), (3.35, 2.4), (4.35, 1.75)])
     for leg in legs:
         c.path(leg, color=SKIN, width=7.5, smooth=True)

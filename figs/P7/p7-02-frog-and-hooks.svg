@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p7-02-frog-and-hooks from figs/P7/p7-02-frog-and-hooks.py, function frog; fig:sit-frog-and-hooks -->
-<metadata id="m3-figure">{"name": "p7-02-frog-and-hooks", "source": "figs/P7/p7-02-frog-and-hooks.py", "function": "frog", "labels": ["fig:sit-frog-and-hooks"], "sha256": "d82af606e44a78d1a6219bfc4c76628191ac9d2b1948a9151bf57020be60df88", "kind": "drawing", "alt": "Left: two legs of a frog hang from a metal hook on an iron rail, and one foot touches an iron post. Right: the same as a loop with three parts, nerve and muscle, first metal and second metal, and a question mark at each of the three places where two parts touch."}</metadata>
+<metadata id="m3-figure">{"name": "p7-02-frog-and-hooks", "source": "figs/P7/p7-02-frog-and-hooks.py", "function": "frog", "labels": ["fig:sit-frog-and-hooks"], "sha256": "6f4a6c2f902b43405500286a5584c8a89000183efdcfee2881af4ccbac31d860", "kind": "drawing", "alt": "Left: two legs of a frog hang from a metal hook on an iron rail, and one foot touches an iron post. Right: the same as a loop with three parts, nerve and muscle, first metal and second metal, and a question mark at each of the three places where two parts touch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -90,7 +90,6 @@
 <path fill="#92989f" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 25.26 -26.05 L 159.76 -26.05 L 159.76 -18 L 25.26 -18 Z M 25.26 -26.05 " transform="matrix(0.998, 0, 0, -0.998, -11.929, 2.562)"/>
 <path fill="#92989f" stroke-width="0.697" stroke="#1f2328" stroke-miterlimit="10" d="M 140.94 -147.12 L 148.99 -147.12 L 148.99 -26.05 L 140.94 -26.05 Z M 140.94 -147.12 " transform="matrix(0.998, 0, 0, -0.998, -11.929, 2.562)"/>
 <path fill="none" stroke-width="2.192" stroke="#6b7280" stroke-miterlimit="10" d="M 84.44 -26.05 L 84.44 -43.54 " transform="matrix(0.998, 0, 0, -0.998, -11.929, 2.562)"/>
-<path fill="none" stroke-width="2.192" stroke="#6b7280" stroke-miterlimit="10" d="M 76.37 -43.54 L 76.37 -43.77 L 76.4 -43.97 L 76.42 -44.19 L 76.45 -44.39 L 76.51 -44.62 L 76.56 -44.81 L 76.74 -45.21 L 76.82 -45.41 L 76.93 -45.58 L 77.05 -45.78 L 77.16 -45.95 L 77.3 -46.12 L 77.44 -46.29 L 77.59 -46.43 L 77.75 -46.57 L 77.93 -46.72 L 78.09 -46.86 L 78.27 -46.97 L 78.43 -47.09 L 78.63 -47.17 L 78.83 -47.25 L 79.03 -47.34 L 79.23 -47.39 L 79.46 -47.45 L 79.66 -47.51 L 79.88 -47.54 L 80.08 -47.57 L 80.73 -47.57 L 80.93 -47.54 L 81.16 -47.51 L 81.36 -47.45 L 81.58 -47.39 L 81.78 -47.34 L 81.98 -47.25 L 82.18 -47.17 L 82.35 -47.09 L 82.55 -46.97 L 82.72 -46.86 L 82.89 -46.72 L 83.05 -46.57 L 83.23 -46.43 L 83.37 -46.29 L 83.51 -46.12 L 83.65 -45.95 L 83.77 -45.78 L 83.88 -45.58 L 83.99 -45.41 L 84.08 -45.21 L 84.25 -44.81 L 84.3 -44.62 L 84.36 -44.39 L 84.39 -44.19 L 84.42 -43.97 L 84.44 -43.77 L 84.44 -43.54 " transform="matrix(0.998, 0, 0, -0.998, -11.929, 2.562)"/>
 <g clip-path="url(#clip-0)">
 <path fill="none" stroke-width="7.472" stroke="#7a8f5a" stroke-miterlimit="10" d="M 79.06 -51.62 C 79.06 -51.62 61.94 -67.57 61.57 -74.47 C 61.2 -81.37 76.92 -94.46 76.37 -101.37 C 75.81 -108.27 57.54 -124.24 57.54 -124.24 " transform="matrix(0.998, 0, 0, -0.998, -11.929, 2.562)"/>
 </g>

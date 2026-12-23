@@ -72,7 +72,7 @@ The 45 voltages that ten couples can give with each other, in volts, from [@wagm
 | iron with silver chloride | 0.631 | 0.662 | −31 |
 | magnesium with copper | 2.696 | 2.709 | −13 |
 
-**Who is to blame?** Look at the frames in @fig:sit-any-two-rungs. They do not lie about at random. They stand in rows and columns: iron, magnesium and bromine. Zinc agrees with silver, silver with chlorine and chlorine with lead. As soon as iron comes in, about 30 mV are off. So it is iron, and not its nine partners. If you leave these three couples out, 21 cells remain, and all of them agree within 5 mV.
+**Who is to blame?** (The table subtracts the printed numbers.) Look at the frames in @fig:sit-any-two-rungs. They do not lie about at random. They stand in rows and columns: iron, magnesium and bromine. Zinc agrees with silver, silver with chlorine and chlorine with lead. As soon as iron comes in, about 30 mV are off. So it is iron, and not its nine partners. If you leave these three couples out, 21 cells remain, and all of them agree within 5 mV.
 
 **Which table is right about iron?** We do not know, and the triangle cannot tell. It says only that the two differ. We also do not know how far they are independent, because the second one collects its values from several handbooks. A new measurement with a source and a date would help. A third table would not, if it copied one of the two.
 
