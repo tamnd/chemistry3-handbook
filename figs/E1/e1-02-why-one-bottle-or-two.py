@@ -1,6 +1,6 @@
 """E1, Chapter 2, fig:hai-bottles. Shampoo and conditioner side by side: the sign of the head, the job, and what is left on the hair."""
 
-from _e1 import FAT, MINUS, PLUS, page, surfactant, water
+from _e1 import MINUS, PLUS, page, surfactant, water
 from _e1_02 import STRUT, ground, tint
 from _e1_tails import coat, on_solid
 
@@ -29,4 +29,3 @@ def two_bottles(c):
         c.text((x + 0.85, 1.12), STRUT + name, color=colour)
         c.text(((x0 + x1) / 2, 1.12), STRUT + lines[0])
         c.text(((x0 + x1) / 2, 0.62), STRUT + lines[1])
-    assert FAT
