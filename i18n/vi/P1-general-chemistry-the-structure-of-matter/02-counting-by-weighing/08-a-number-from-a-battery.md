@@ -26,7 +26,7 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 - **Không có lửa.** Cửa sổ mở. Trong phòng không có nến, bếp ga hay thuốc lá nào đang cháy.
 - **Bốn giới hạn.** Một viên pin 9 V. Nhiều nhất 100 mA. Nhiều nhất 5 mL khí trong ống. Nhiều nhất 25 phút có dòng điện, tính chung cả hai lần chạy và phần khởi động. Chạm đến giới hạn nào trước thì tháo pin ngay lúc đó.
 - **Chỉ cây bút chì âm đứng dưới ống.** Cây kia sinh ra oxygen. Hydrogen và oxygen trong cùng một ống có thể nổ. Cây bút chì dương luôn cách miệng ống ít nhất 5 cm, và khí của nó bay ra không khí (@fig:mol-lab-one-pencil).
-- **Đầu dưới của ống luôn luôn hở.** Trong suốt bài, pít tông nằm ngoài vỏ ống tiêm. Miệng rộng của ống luôn để hở và chìm dưới nước. Như vậy khí đẩy được nước ra, và áp suất không tăng lên.
+- **Đầu dưới của ống luôn luôn hở.** Trong suốt bài, pit-tông nằm ngoài vỏ ống tiêm. Miệng rộng của ống luôn để hở và chìm dưới nước. Như vậy khí đẩy được nước ra, và áp suất không tăng lên.
 - **Chỉ dùng soda giặt. Không bao giờ dùng muối ăn.** Nước muối có dòng điện chạy qua sinh ra chlorine (clo), thứ khí làm hại phổi. Nếu có muối rơi vào bát, hoặc nếu bạn ngửi thấy mùi bể bơi, hãy tháo pin, ra khỏi phòng và để không khí trong phòng thay hết. Sau đó mới đổ nước đi.
 - **Viên pin.** Hai cực của nó không bao giờ chạm vào nhau, vào đồng xu hay vào một mảnh kim loại khác. Nếu dây hoặc bút chì ấm lên, hãy tháo pin. Không cho trẻ dưới sáu tuổi ngồi ở bàn này. Để viên pin, đất nặn và bút chì nhọn ngoài tầm với của trẻ nhỏ và vật nuôi.
 - **Khi đổ ra ngoài:** tháo pin trước, rồi lau bàn bằng khăn ướt.
@@ -52,7 +52,7 @@ Bạn đọc nhỏ tuổi làm bài này khi có một người lớn ngồi nga
 **Chuẩn bị.** Viên pin nằm trong hộp cho đến bước 7.
 
 1. Mở cửa sổ. Tắt mọi ngọn lửa. Đeo kính và găng tay.
-2. Rút pít tông ra khỏi vỏ ống tiêm. Cất nó vào ngăn kéo: hôm nay bạn không cần đến nó. Đầu ống nằm phía trên vạch 0 của thang chia. Lấy ngón tay bịt đầu ống, quay đầu ống xuống dưới, rồi đếm số giọt nước cần để đầy đến vạch 0. Khoảng 20 giọt là 1 mL. Ghi thể tích này lại.
+2. Rút pit-tông ra khỏi vỏ ống tiêm. Cất nó vào ngăn kéo: hôm nay bạn không cần đến nó. Đầu ống nằm phía trên vạch 0 của thang chia. Lấy ngón tay bịt đầu ống, quay đầu ống xuống dưới, rồi đếm số giọt nước cần để đầy đến vạch 0. Khoảng 20 giọt là 1 mL. Ghi thể tích này lại.
 3. Khuấy 5 g soda giặt vào 500 mL nước trong bát. Ghi nhiệt độ của nước. Ghi áp suất không khí ở chỗ bạn, lấy từ một trang dự báo thời tiết. Nếu trang ấy cho áp suất ở mực nước biển thì cứ mỗi 10 m độ cao bạn trừ đi 0,12 kPa.
 4. Đặt nghiêng từng cây bút chì, một đầu nhọn trong nước, một đầu nhọn khô. Giữ nó bằng một viên đất nặn. Hai cây đứng ở hai đầu bát.
 5. Dìm vỏ ống tiêm xuống nước, đầu ống hướng lên trên, cho đến khi hết không khí bên trong. Bịt đầu ống bằng đất nặn. Nâng ống lên, nhưng giữ miệng rộng của nó dưới mặt nước. Bây giờ ống đầy nước, và thang chia bắt đầu từ trên.
