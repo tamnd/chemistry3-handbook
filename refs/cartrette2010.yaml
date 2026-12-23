@@ -1,0 +1,17 @@
+key: cartrette2010
+type: article
+authors:
+  - "David P. Cartrette"
+  - "George M. Bodner"
+title: "Non-mathematical problem solving in organic chemistry"
+journal: "Journal of Research in Science Teaching"
+volume: "47"
+number: "6"
+year: 2010
+pages: "643-660"
+doi: "10.1002/tea.20306"
+open: false
+note: "Only the abstract was read."
+uses:
+  A2/01: "How 15 graduate students and teachers worked out a structure from a formula, an infrared and a proton spectrum, and what the more successful ones did. The abstract only."
+  A2/10: "That the more successful ones drew pieces, took more out of the spectra and checked the finished structure against them. The abstract only."

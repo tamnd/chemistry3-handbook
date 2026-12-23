@@ -1,0 +1,9 @@
+key: bmrb2026
+type: web
+title: "Biological Magnetic Resonance Data Bank"
+publisher: "BMRB, a member of the Worldwide Protein Data Bank"
+year: 2026
+url: https://bmrb.io
+accessed: 2026-12-23
+open: true
+note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md and data/A2/bmrb-maps/CITATION.md. The page on the data policy was read, too."

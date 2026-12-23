@@ -1,0 +1,59 @@
+---
+title: Cards and a Pencil
+---
+
+## Which joint can you do without? {#sec:crs-string-question}
+
+Detectives in films pin photos on a wall and join them with red string. For linalool a sheet of paper and a pencil do the same work, and nothing has a point. In this lab you put the molecule together with your hands. Then a second person rubs out a part of the clues, and you find out whether you needed them.
+
+Guess first: there are three joints. If all threads of one joint are gone, can you still build the molecule?
+
+No person has done this lab yet. We tried it on paper only, by writing down all ways to join the cards.
+
+::: lab lab:crs-string (Which joint has no thread?) {kind=home kit=none adult=true materials="Two sheets of paper; a pencil; an eraser; scissors; a second person"}
+
+::: safety {}
+
+- **Scissors:** children cut only with an adult beside them. Or an adult cuts the four cards. You can also fold the paper along a line and tear it.
+- **No pins and no string.** A line with a pencil does the same work, and nobody steps on it.
+- **At the end:** close the scissors and put them away. The paper goes into the paper bin.
+
+:::
+
+**You need.** Two sheets of paper, a pencil, an eraser and scissors, and a second person.
+
+1. Cut one sheet into four cards. Write on them: $\ce{CH2=CH}$, $\ce{CH2-CH2}$, $\ce{CH=C(CH3)2}$ and $\ce{C(CH3)(OH)}$.
+2. Write the letters of the carbon lines beside the carbon atoms: D and A on the first card, F and I on the second one, C, B, H and J on the third, E and G on the fourth.
+3. Make a small ring at each free end: one on the first card, two on the second, one on the third, two on the fourth.
+4. Lay the cards on the second sheet with much space between them.
+5. Now take the table of threads in @sec:crs-three-joints. For each thread draw one line on the sheet between the two cards that it joins.
+6. Push the cards together where the lines are, ring to ring. Write the molecule down.
+7. Give the sheet to the second person. This person chooses one joint and rubs out all its lines, while you look away.
+8. Take all cards apart. Which molecules can you build with the lines that are left? All four cards must be in one molecule.
+9. Do it again with two joints rubbed out.
+
+:::
+
+## Compare {#sec:crs-string-compare}
+
+*One joint is gone.* Whichever it was, only linalool comes back. If two joints are held by threads, the last two rings have nobody left but each other. So for this molecule the third joint is free of charge. Are its threads useless, then? No. They are the test. If the last joint were the wrong one, its threads would be missing, and you would know that a card is wrong.
+
+*Two joints are gone.* Now it depends on which one is left.
+
+| Threads that are left | Molecules from all four cards |
+| --- | --- |
+| only the joint A to E | one: linalool |
+| only the joint I to C | one: linalool |
+| only the joint E to F | two: linalool and the second molecule of @fig:crs-other-ways |
+
+The joint of the two cards in the middle says least, because both suspects have it. A clue that all suspects can explain strikes out nobody. In Chapter 1 you met the same thing in the table of suspects, as a column in which nobody gets a line.
+
+## Where paper is not like a molecule {#sec:crs-string-wrong}
+
+- Paper cards join as you like. Real groups have a valence for each atom, and the rings stand for it.
+- In the lab a line is there or not. In a map a spot has a height, and a weak one deserves a thin line. You can draw it so.
+- The cards were given to you. In a real case cutting them is half of the work.
+
+## Change one thing {#sec:crs-string-change}
+
+Add a fifth card, $\ce{CH2}$ with two rings, so that the molecule has one carbon atom more. How many molecules can you build now from all five cards? Try to find a system before you count. @exr:crs-pair-the-ends has a formula for it.
