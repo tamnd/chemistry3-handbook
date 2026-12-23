@@ -49,7 +49,7 @@ Go the other way. For $Z = 1$ @eq:hli-row gives $-0.74$ eV. A negative price: th
 
 How small can a nucleus be and still hold two electrons? Nature has no nucleus with 0.95 of a proton, but the equation takes any number. One cloud with one size needs $Z = 1.067$ (@exr:hli-critical-charge). With 22 terms we found that the second electron holds down to about 0.91. So nature's lightest nucleus lies between the two. H⁻ exists, and only because the electrons avoid each other.
 
-You have seen it today, if the sun was out. The outer gas of the sun is mostly hydrogen, at about 6300 K, and a few of its atoms carry a second electron. Rupert Wildt suggested in 1939 that they make this gas opaque [@bhatia2020]. Light with more than 0.754 eV sets the second electron free. That is light with less than 1644 nm, and so all the light that we see is among it. @fig:hli-hydride-in-the-sun has the curve.
+You have seen its light today, if the sun was out. The outer gas of the sun is mostly hydrogen, at about 6300 K, and a few of its atoms carry a second electron. Rupert Wildt suggested in 1939 that they make this gas opaque [@bhatia2020]. Light with more than 0.754 eV sets the second electron free. That is light with less than 1644 nm, and so all the light that we see is among it. @fig:hli-hydride-in-the-sun has the curve.
 
 ::: figure fig:hli-hydride-in-the-sun {fig=q1-08-hydride-in-the-sun width=0.95}
 How strongly H⁻ takes light in, against the wavelength. Computed with the simple formula for a loosely held electron that Bhatia and Pesnell print [@bhatia2020]. The highest point is near 820 nm, and beyond 1644 nm the photon is too small.
