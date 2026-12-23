@@ -16,8 +16,8 @@ def base_route(c):
     a, p = st(c, M, 1, 0.15, y, bond=0.8, left=True)
     b, q = st(c, M, 2, 4.25, y, bond=0.8, left=True)
     d, r = st(c, M, 3, 9.25, y, bond=0.8, left=True)
-    for f in (p, q, r):
-        ring(c, f(4), NEW, 0.3)
+    for f, dx in ((p, -0.14), (q, 0.14), (r, 0.14)):
+        ring(c, (f(4)[0] + dx, f(4)[1]), NEW, 0.4)
     for f in (q, r):
         ring(c, f(5), TRAFFIC, 0.22)
     ring(c, p(2), CENTRE, 0.2)
