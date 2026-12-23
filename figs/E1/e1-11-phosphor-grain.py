@@ -8,7 +8,7 @@ from chb.figlib import FULL, figure, tint
 
 @figure("e1-11-phosphor-grain", size=(FULL, 2.5), kind="mechanism",
         alt="Left: a crystal of yellow balls in rows with one larger ball among them, the guest Ce. A blue wave goes in and a yellow wave comes out. Right: the "
-            "same as a ladder. An electron goes up a high step, slides down a little, with small wavy lines for warmth, and falls the rest, with yellow light.")
+            "same as a ladder. An electron goes up a high step, slides down a little, with a brown arrow for a little warmth, and falls the rest, with yellow light.")
 def grain(c):
     page(c, FULL, 2.5)
     s = 0.62

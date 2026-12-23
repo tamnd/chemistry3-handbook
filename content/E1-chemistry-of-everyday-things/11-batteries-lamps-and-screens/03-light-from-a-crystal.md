@@ -31,7 +31,7 @@ So the height of the step decides the colour. A high step gives a photon with mu
 We measure the step in electronvolts, eV. One electronvolt is the energy that an electron gets from a battery of one volt. Then one number does all the work. Divide 1240 by the energy in eV, and you get the wavelength in nm. Divide 1240 by the wavelength, and you are back at the energy.
 
 ::: example ex:led-step (From a wave to a step)
-How much energy has one photon of blue light with a wavelength of 450 nm? And one of yellow light with 560 nm?
+How much energy has one photon of blue light with a wavelength of 450 nm? And one of greenish yellow light with 560 nm, the middle of what the powder in @sec:led-powder gives?
 $$ \frac{1240}{450} = 2.76 \qquad\text{and}\qquad \frac{1240}{560} = 2.21. $$
 The blue photon has 2.76 eV and the yellow one 2.21 eV. So a blue LED needs a step of about 2.8 eV. It cannot shine on a battery cell of 1.5 volts, because such a cell gives each electron only 1.5 eV.
 
@@ -68,7 +68,7 @@ Of 100 parts of energy, how many become light [@nobelphysics2014background]? The
 
 An LED gets warm too, because the part that does not become light becomes warmth. It is little, but it all sits in a tiny crystal. So the crystal lies on metal, which carries the warmth away.
 
-Is it safe to look into it? Your eye closes by itself before a flame, but the bright point of an LED is small, and one looks longer than one should. Nobody looks from near into a bare LED or into the light of a phone. Look at what the lamp shines on.
+Is it safe to look into it? The bright point of an LED is small, and one looks longer than one should. Nobody looks from near into a bare LED or into the light of a phone. Look at what the lamp shines on.
 
 ## The old lamp with mercury {#sec:led-broken-lamp}
 

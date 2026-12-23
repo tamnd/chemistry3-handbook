@@ -35,7 +35,7 @@ There are materials that collect two photons and give one back with more energy.
 What does it cost? You can compute that without knowing anything about the powder.
 
 ::: example ex:led-lost (What is lost on the way to yellow)
-A blue photon of 450 nm goes in, and a yellow one of 560 nm comes out. The first has 2.76 eV and the second 2.21 eV (@ex:led-step). The energy that is left is the quotient of the two, and that is the same as
+A blue photon of 450 nm goes in, and a yellow one of 560 nm comes out. The first has 2.76 eV and the second 2.21 eV (@ex:led-step). The share of the energy that is left is the second divided by the first, and that is the same as
 $$ \frac{450}{560} = 0.804. $$
 So 80.4 percent of the energy goes on as light, and 19.6 percent becomes warmth. This is so if *every* photon does its work. No better powder can change it. Only two other colours could.
 :::
@@ -68,7 +68,7 @@ On a shelf in the shop lie two lamps with the same brightness. On one stands *wa
 The same blue chip with much powder and with little. The curves are drawn by us to show the idea, and they are not measured.
 :::
 
-The number for this is in kelvins, K. It says how hot a wire would have to be to give light of that tint. About 2700 K is warm, 6500 K is cool. So the *lower* number is the warmer light. This is upside down, and one gets used to it.
+The number for this is in kelvins, K. It says how hot a glowing body would have to be to give light of that tint. About 2700 K is warm, 6500 K is cool. So the *lower* number is the warmer light. This is upside down, and one gets used to it.
 
 ## What the box tells you {#sec:led-box}
 

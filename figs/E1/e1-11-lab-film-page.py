@@ -5,11 +5,11 @@ from _e1_11 import box, words
 
 from chb.figlib import FULL, figure
 
-ROWS = ("lamp", "white page", "red page", "yellow page", "candle")
+ROWS = ("lamp", "white strip", "red strip", "yellow strip", "candle")
 
 
 @figure("e1-11-lab-film-page", size=(FULL, 3.1), kind="drawing",
-        alt="A page to fill in. Five rows, for the lamp, the white page, the red page, the yellow page and the candle. Each row has a white mark for the slit at the "
+        alt="A page to fill in. Five rows, for the lamp, the white strip, the red strip, the yellow strip and the candle. Each row has a white mark for the slit at the "
             "left, an empty box for the band, and a line for notes. Above the boxes stands blue at the left and red at the right.")
 def rows(c):
     page(c, FULL, 3.1)

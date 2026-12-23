@@ -20,7 +20,7 @@ This is a data set to analyse. Do not do the experiment: a lithium-ion cell that
 
 ## Two ways
 
-The capacities were taken out by two programs, `fetch.py` and an older one that reads the tables with another reader. At the end of the first day the older one had read 44 of the 55 cells. All 2304 numbers of these cells were the same to 0.1 mAh.
+The capacities were taken out by two programs, `fetch.py` and an older one that reads the tables with another reader. All 2884 numbers of the 55 cells were the same to 0.1 mAh.
 
 ## Uncertainty
 

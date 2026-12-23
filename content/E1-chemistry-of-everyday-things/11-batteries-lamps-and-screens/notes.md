@@ -10,7 +10,7 @@ Three people shared the Nobel Prize in Chemistry of 2019, and each of them did o
 In 1986 he tested what he had made in a place that was built for dangerous tests. He dropped a heavy piece of iron on the cell, and nothing happened. When he did the same with a cell that had lithium metal in it, it exploded. He called the first test the moment when the lithium-ion battery was born. (A modern cell holds more energy. Nobody repeats this test outside such a place.) In 1991 the first such batteries were in the shops.
 :::
 
-The blue light has a story about patience. In 1986 most laboratories had given up on gallium nitride, because no good crystals would grow. Akasaki and Amano went on with it, and so did Nakamura, who worked for a small company on the island of Shikoku [@nobelphysics2014]. Akasaki and Amano also learned something by chance. Their crystal shone more strongly while they looked at it with an electron microscope. The beam had driven hydrogen out of the crystal, and Nakamura found out why that helped.
+The blue light has a story about patience. Many had tried gallium nitride and failed, because no good crystals would grow. Akasaki and Amano stayed with it, and so did Nakamura later, who worked for a small company on the island of Shikoku [@nobelphysics2014]. Akasaki and Amano also learned something by chance. Their crystal shone more strongly while they looked at it with an electron microscope. The beam had driven hydrogen out of the crystal, and Nakamura found out why that helped.
 
 ## For teachers
 

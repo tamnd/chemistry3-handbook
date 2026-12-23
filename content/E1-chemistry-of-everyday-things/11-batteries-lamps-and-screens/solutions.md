@@ -46,7 +46,7 @@ title: Solutions
 :::
 
 ::: solution exr:led-your-phone
-$5.00 \times 3.85 = 19.25$ Wh, and $19.25 \times 3.6 = 69.3$ kJ. The charge is 5/4 of the charge in @ex:led-phone, so the lithium is too: $1.03 \times 5/4 = 1.29$ g. Only the charge counts for the lithium. The volts do not come in.
+$5.00 \times 3.85 = 19.25$ Wh, and $19.25 \times 3.6 = 69.3$ kJ. The charge is 5/4 of the charge in @ex:led-phone, so the lithium is too: $1.04 \times 5/4 = 1.30$ g. Only the charge counts for the lithium. The volts do not come in.
 :::
 
 ::: answer exr:led-two-ways
@@ -70,7 +70,7 @@ $1240/2.1 = 590$ and $1240/520 = 2.38$. A check: 520 nm is shorter than 590 nm, 
 :::
 
 ::: solution exr:led-lamp-for-a-year
-$11 \times 5 \times 365 = 20075$ watt hours, or 20.1 kWh. Times 0.25 it is 5.02.
+$11 \times 5 \times 365 = 20{,}075$ watt hours, or 20.1 kWh. Times 0.25 it is 5.02.
 :::
 
 ::: answer exr:led-cold-phone
@@ -88,7 +88,7 @@ In the cold liquid the ions move slowly. The phone asked for more current than t
 :::
 
 ::: solution exr:led-car-battery
-$60000/3.7 = 16216$ ampere hours. This is $16216 \times 3600 = 5.84 \times 10^7$ coulombs, and with $\const[4]{e}$ for each electron they are $3.64 \times 10^{26}$ electrons, or 605 mol. As much lithium moves: $605 \times 6.94 = 4200$ g. The phone had 0.149 mol, and $605/0.149$ is about 4000. The battery of the car is much heavier than 4.2 kg, for the same reason as in @fig:led-one-gram-of-lithium: the rooms weigh more than the guests.
+$60{,}000/3.7 = 16{,}216$ ampere hours. This is $16{,}216 \times 3600 = 5.84 \times 10^7$ coulombs, and with $\const[4]{e}$ for each electron they are $3.64 \times 10^{26}$ electrons, or 605 mol. As much lithium moves: $605 \times 6.94 = 4200$ g. The phone had 0.149 mol, and $605/0.149$ is about 4000. The battery of the car is much heavier than 4.2 kg, for the same reason as in @fig:led-one-gram-of-lithium: the rooms weigh more than the guests.
 :::
 
 ::: answer exr:led-four-spectra
@@ -164,7 +164,7 @@ The hours on a box are a mean of many lamps. Think of a class in school: when do
 :::
 
 ::: answer exr:led-lasts-forever
-13.7 years with three hours a day, and 1.7 years day and night. After 15,000 hours some lamps are dark and others go on. The small parts that turn the current of the socket into the right one can fail, and so can a solder joint, or the powder and the glue get darker. A true sentence is: "Expected to last 15,000 hours. That is about 13 years with three hours a day. Single lamps can fail earlier."
+13.7 years with three hours a day, and 1.7 years day and night. After 15,000 hours some lamps are dark and others go on. The small parts that turn the current of the socket into the right one can fail, and so can a solder joint, or the powder and the glue get darker. A true sentence is: "Expected to last 15,000 hours. That is nearly 14 years with three hours a day. Single lamps can fail earlier."
 :::
 
 ::: hint exr:led-first-and-second-half

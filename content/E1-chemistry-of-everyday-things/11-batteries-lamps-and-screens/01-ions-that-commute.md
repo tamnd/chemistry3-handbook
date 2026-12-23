@@ -96,11 +96,11 @@ A battery has $4000$ mAh, which is 4 ampere hours, and 3.85 volts. How much ener
 
 *Energy.* Ampere hours times volts are watt hours:
 $$ 4.00 \times 3.85 = 15.4. $$
-One watt for one hour is 3600 joules, so 15.4 Wh are $15.4 \times 3600 = 55440$ joules, or 55 kJ.
+One watt for one hour is 3600 joules, so 15.4 Wh are $15.4 \times 3600 = 55{,}440$ joules, or 55 kJ.
 
-*Lithium.* One ampere for one hour is 3600 coulombs of charge. So the charge is $4.00 \times 3600 = 14400$ coulombs. One electron has $\const[4]{e}$:
-$$ \frac{\qty{14400}{C}}{\const[4]{e}} = 8.99 \times 10^{22}. $$
-As many electrons go round, and as many lithium ions cross over. The Avogadro constant, $\const[4]{N_A}$, says how many particles are in a mole, and a mole of lithium weighs 6.94 g. So this is 0.149 mol, and its mass is $0.149 \times 6.94 = 1.03$ g.
+*Lithium.* One ampere for one hour is 3600 coulombs of charge. So the charge is $4.00 \times 3600 = 14{,}400$ coulombs. One electron has $\const[4]{e}$:
+$$ \frac{14{,}400\ \text{C}}{\const[4]{e}} = 8.99 \times 10^{22}. $$
+As many electrons go round, and as many lithium ions cross over. The Avogadro constant, $\const[4]{N_A}$, says how many particles are in a mole, and a mole of lithium weighs 6.94 g. So this is 0.1492 mol, and its mass is $0.1492 \times 6.94 = 1.04$ g.
 
 About *one gram* of lithium goes over in the day and comes back at night. @fig:led-one-gram-of-lithium puts this gram beside the rooms that it needs.
 :::
@@ -115,7 +115,7 @@ So does the full battery weigh more? On the carbon side it does, by one gram, an
 
 ## Why lithium? {#sec:led-why-lithium}
 
-A traveller should have little luggage. @fig:led-why-lithium shows how many grams of a metal must move to bring the same number of electrons to work. For lithium it is 6.9 g, for zinc 33 g and for lead 104 g. None of the other three comes near it. Lithium also gives its electrons away easily, so each electron brings much energy with it.
+A traveller should have little luggage. @fig:led-why-lithium shows how many grams of a metal must move to bring the same number of electrons to work. For lithium it is 6.9 g, for sodium 23 g, for zinc 33 g and for lead 104 g. None of the other three comes near it. Lithium also gives its electrons away easily, so each electron brings much energy with it.
 
 ::: figure fig:led-why-lithium {fig=e1-11-why-lithium width=1}
 Grams of metal for one mole of electrons. Zinc and lead atoms give two electrons each, so their atomic mass is divided by two.
