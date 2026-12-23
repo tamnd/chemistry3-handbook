@@ -13,7 +13,7 @@ reviewed_by: ""
 
 **Trở lại một chút.** Nhiều đồ vật làm cả hai. Cục giấy bung ra một chút, và chiếc tất cũ thì dài hơn trước một chút. Hai nhóm trong chương chỉ là cách xếp loại đầu tiên.
 
-**Những chiếc máy.** Chiếc máy ép như trong hình ép thùng giấy và giấy cũ thành khối để tái chế [@wikipediabaler2026]. Có máy uốn ống sao cho ống cứ cong như thế [@wikipediatubebending2026]. Dây thừng làm từ những sợi dài vặn vào nhau [@wikipediaropewalk2026]. Dây kim loại được làm ra khi máy kéo kim loại qua một cái lỗ, hết lần này đến lần khác. Nó mỏng hơn và dài hơn, và vẫn là kim loại ấy [@wikipediawiredrawing2026].
+**Những chiếc máy.** Chiếc máy ép như trong hình ép thùng giấy và giấy cũ thành khối để tái chế [@wikipediabaler2026]. Có máy uốn ống sao cho ống cứ cong như thế [@wikipediatubebending2026]. Dây thừng làm từ những sợi dài vặn vào nhau [@wikipediaropewalk2026]. Dây kim loại được làm ra khi máy kéo kim loại qua một cái lỗ, hết lần này đến lần khác. Nó mảnh hơn và dài hơn, và vẫn là kim loại ấy [@wikipediawiredrawing2026].
 
 **Tiếp theo là gì.** Nước đá tan là một thay đổi kiểu khác, có trong tập S2. Trong lửa, giấy biến thành một vật liệu mới. Điều đó có trong tập S6. Bây giờ đừng kể cho trẻ, và đừng cho trẻ xem lửa.
 :::

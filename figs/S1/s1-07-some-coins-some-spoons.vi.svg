@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure s1-07-some-coins-some-spoons from figs/S1/s1-07-some-coins-some-spoons.py, function some_coins_some_spoons; fig:stk-some-coins-some-spoons -->
-<metadata id="m3-figure">{"name": "s1-07-some-coins-some-spoons", "source": "figs/S1/s1-07-some-coins-some-spoons.py", "function": "some_coins_some_spoons", "labels": ["fig:stk-some-coins-some-spoons"], "sha256": "9e8b1328ac7bd28d2aa2963905d64b844c5d775d824b2282c298b4995c16bd93", "kind": "drawing", "sidecar": "14b1521c93c034ae4bafb65fc5c204ca3867f08fd5aead009ce8b866e33c8f3b", "alt": "Two pictures, and in each the grandfather holds the magnet in his hand. Left, with the word pull: a metal spoon and a brown coin hang from the magnet. Right, with the words no pull: a spoon and a coin that look the same lie on the table, and nothing hangs from the magnet."}</metadata>
+<metadata id="m3-figure">{"name": "s1-07-some-coins-some-spoons", "source": "figs/S1/s1-07-some-coins-some-spoons.py", "function": "some_coins_some_spoons", "labels": ["fig:stk-some-coins-some-spoons"], "sha256": "9e8b1328ac7bd28d2aa2963905d64b844c5d775d824b2282c298b4995c16bd93", "kind": "drawing", "sidecar": "dfcf865fadbe2ac2eee7562593bf1e6cd182d5f701ffd9a2c451af826e70caf8", "alt": "Two pictures, and in each the grandfather holds the magnet in his hand. Left, with the word pull: a metal spoon and a brown coin hang from the magnet. Right, with the words no pull: a spoon and a coin that look the same lie on the table, and nothing hangs from the magnet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -217,15 +217,15 @@
 <use xlink:href="#glyph-1-2" x="56.213" y="84.45"/>
 </g>
 <g fill="#2b2b33">
-<use xlink:href="#glyph-1-3" x="190.913" y="84.45"/>
-<use xlink:href="#glyph-1-0" x="199.706" y="84.45"/>
-<use xlink:href="#glyph-1-4" x="208.945" y="84.45"/>
-<use xlink:href="#glyph-1-5" x="217.6" y="84.45"/>
-<use xlink:href="#glyph-1-6" x="226.908" y="84.45"/>
+<use xlink:href="#glyph-1-3" x="204.952" y="74.427"/>
+<use xlink:href="#glyph-1-0" x="213.745" y="74.427"/>
+<use xlink:href="#glyph-1-4" x="222.984" y="74.427"/>
+<use xlink:href="#glyph-1-5" x="231.639" y="74.427"/>
+<use xlink:href="#glyph-1-6" x="240.947" y="74.427"/>
 </g>
 <g fill="#2b2b33">
-<use xlink:href="#glyph-1-0" x="239.788" y="84.45"/>
-<use xlink:href="#glyph-1-1" x="249.027" y="84.45"/>
-<use xlink:href="#glyph-1-2" x="258.146" y="84.45"/>
+<use xlink:href="#glyph-1-0" x="215.35" y="95.954"/>
+<use xlink:href="#glyph-1-1" x="224.59" y="95.954"/>
+<use xlink:href="#glyph-1-2" x="233.709" y="95.954"/>
 </g>
 </svg>
