@@ -24,7 +24,7 @@ A piece of graphene, seen at an angle. It has a length and a width, and its heig
 Konstantin Novoselov, on the left, and Andre Geim in Stockholm, on 7 December 2010. Photograph: Holger Motzkau, Wikimedia Commons, CC BY-SA 3.0.
 :::
 
-How little is one layer? One square metre of graphene weighs 0.76 mg. You compute this number in @exr:gia-one-square-metre. A football field has 105 m times 68 m, which is 7140 m². One layer over the whole field weighs 5.4 g, as much as a sheet of paper (@fig:gia-football-field).
+How little is one layer? One square metre of graphene weighs 0.76 mg. You compute this number in @exr:gia-one-square-metre. A football field has 105 m times 68 m, which is 7140 m² [@wikipediafootballpitch2026]. One layer over the whole field weighs 5.4 g, as much as a sheet of paper (@fig:gia-football-field).
 
 ::: figure fig:gia-football-field {fig=s14-11-football-field width=1}
 One layer of carbon atoms over a football field, and a sheet of paper. Both weigh about 5 g.
@@ -54,7 +54,7 @@ The ball has 60 corners, 12 rings of five and 20 rings of six. How many bonds ar
 
 The three leaders of the work received the Nobel Prize in Chemistry in 1996. In 1985 they had a mass and a good idea, but no picture. Five years later others made grams of the stuff, and then it could be measured in many ways [@nobelchemistry1996].
 
-Is $\ce{C60}$ a giant? No. It ends after 60 atoms, so it is a molecule, and its solid is a crystal of molecules. It behaves like one: it dissolves in some liquids like those in paint thinner, with a purple colour, and diamond and graphite never do that [@wikipediac60a2026].
+Is $\ce{C60}$ a giant? No. It ends after 60 atoms, so it is a molecule, and its solid is a crystal of molecules. It behaves like one: it dissolves in some liquids like those in paint thinner, with a purple colour, and diamond and graphite never do that [@wikipediafullerene2026].
 
 ## Roll a tube {#sec:gia-roll-a-tube}
 

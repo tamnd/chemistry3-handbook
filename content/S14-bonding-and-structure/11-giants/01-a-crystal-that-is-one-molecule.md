@@ -43,7 +43,7 @@ A crystal of molecules and a giant structure. On the left you can pull a molecul
 :::
 
 - *To scratch it*, you must push atoms out of their places. Each one is held by four bonds, and each bond has a direction. So diamond is hard.
-- *To melt it or to make a gas of it*, you must break bonds, and a lot of heat is needed for that. To take all atoms of diamond apart costs 7.43 eV for each atom [@wagman1968]. Each bond belongs to two atoms, so there are two bonds for each atom, and one bond costs 3.71 eV.
+- *To melt it or to make a gas of it*, you must break bonds, and this costs much energy. To take all atoms of diamond apart costs 7.43 eV for each atom [@wagman1968]. Each bond belongs to two atoms, so there are two bonds for each atom, and one bond costs 3.71 eV.
 - *To dissolve it*, water would have to pull atoms out of the net. No attraction to water pays 7.43 eV. So diamond, sand and graphite do not dissolve.
 - *To send a current through it*, you need charges that can move. All four outer electrons of each atom sit in bonds. So diamond does not conduct.
 

@@ -54,7 +54,7 @@ A piece of a solid or a liquid that is between about 1 nm and 100 nm wide is cal
 From an atom to a hair. Each large step to the right is ten times as long as the one before it.
 :::
 
-What changes? An atom on the surface has missing neighbours, so it holds on to the rest less well, and it can bind something from outside. So a fine powder reacts faster than a lump. It can also melt earlier. A piece of gold melts at 1064 °C, and particles of gold of 2.5 nm melt at about 300 °C. Fine gold in water is deep red [@wikipediananoparticle2026]. The kind of atom and the kind of bond are the same.
+What changes? An atom on the surface has missing neighbours, so it holds on to the rest less well, and it can bind something from outside. So a fine powder reacts faster than a lump. It can also melt earlier. A piece of gold melts at 1064 °C, and particles of gold of 2.5 nm melt at about 300 °C. Fine gold in water is red [@wikipediananoparticle2026]. The kind of atom and the kind of bond are the same.
 
 ::: misconception mis:gia-nano-is-new (Nano is a new kind of substance)
 "Nano" says how large a piece is, and not what it is made of. Soot from a candle, smoke and the dust of the sea all have such pieces, and they are as old as fire and wind. A nanoparticle of silver is silver. But some of its properties are others than those of a spoon, because many of its atoms are on the surface, as @sec:gia-cut-the-cube shows. We found no study on this idea.
@@ -62,7 +62,7 @@ What changes? An atom on the surface has missing neighbours, so it holds on to t
 
 ## Small dust and your lungs {#sec:gia-small-dust}
 
-One thing about size is well known, and it is no secret of science. Fine dust of quartz harms the lungs. People who breathe the dust of cut or ground stone at work can get silicosis, a hardening of the lungs, and other diseases [@hsesilica2012]. A grain of beach sand is too large to get so far. The dust of a saw is not. That is why we grind no sand in this book, and you should not do it either.
+One thing about size is well known, and it is no secret of science. Fine dust of quartz harms the lungs. People who breathe the dust of cut or ground stone at work can get silicosis, a hardening of the lungs, and other diseases [@hsesilica2024]. A grain of beach sand is too large to get so far. The dust of a saw is not. That is why we grind no sand in this book, and you should not do it either.
 
 About made nanoparticles much less is known. The health agency of the United States writes that we know little about their effects on people, and that well-known materials may be a hazard at this size [@niehsnano2026]. "Nano" on a label says neither "dangerous" nor "safe". It says that you should ask which substance it is, and if it can get into the air.
 

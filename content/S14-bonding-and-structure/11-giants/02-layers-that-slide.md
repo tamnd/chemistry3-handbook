@@ -22,7 +22,7 @@ The bonds in graphite are *stronger* than those in diamond. They are shorter, 14
 "Graphite is soft" is a sentence about the gap. "The bond is strong" is a sentence about the line in the layer. Both are true.
 :::
 
-One is short and strong, the other is long and weak, and both are in the same crystal. Diamond has only the first kind, in all directions. This is the whole secret. In @fig:gia-soft-and-strong you can push the upper layer. Watch the distances: nothing inside the layer changes.
+One is short and strong, the other is long and weak, and both are in the same crystal. Diamond has only the first kind, in all directions. In @fig:gia-soft-and-strong you can push the upper layer. Watch the distances: nothing inside the layer changes.
 
 ::: figure fig:gia-soft-and-strong {fig=s14-11-soft-and-strong width=1 interactive=soft-and-strong}
 You push the upper layer to the right. The rings in it stay whole, and the gap stays open. On paper you see the start and a later moment.
@@ -51,7 +51,7 @@ Suppose a flake in your line is 30 nm thick. How many layers are in it?
 
 One layer takes 0.335 nm. So it has $30/0.335 = 90$ layers.
 
-Ninety layers is a lot for an atom. For your eye it is nothing: a sheet of paper of 0.1 mm is more than 3000 times as thick as the flake.
+For an atom this is a high pile. For your eye it is nothing: a sheet of paper of 0.1 mm is more than 3000 times as thick as the flake.
 :::
 
 ## The fourth electron {#sec:gia-the-fourth-electron}

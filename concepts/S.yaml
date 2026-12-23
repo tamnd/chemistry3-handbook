@@ -423,7 +423,7 @@
     vi: tinh thể nguyên tử
   forms:
     en: [giant covalent structures]
-  home: S14/11-giants
+  home: S14/11-giants/01-a-crystal-that-is-one-molecule
   prerequisites: [covalent-bond, crystal]
 - id: allotrope
   term:
@@ -431,7 +431,7 @@
     vi: dạng thù hình
   forms:
     en: [allotropes]
-  home: S14/11-giants
+  home: S14/11-giants/02-layers-that-slide
   prerequisites: [element]
 - id: nanoparticle
   term:
@@ -439,7 +439,7 @@
     vi: hạt nano
   forms:
     en: [nanoparticles]
-  home: S14/11-giants
+  home: S14/11-giants/04-long-and-tiny
   prerequisites: [atom]
 - id: structure-property-link
   term:

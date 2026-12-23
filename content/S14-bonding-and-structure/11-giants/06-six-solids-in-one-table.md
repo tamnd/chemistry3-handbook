@@ -21,7 +21,7 @@ Four solids of carbon and two others stand in one table. Which numbers go togeth
 | quartz | Si: 4 O, O: 2 Si | 161 pm | 2.65 g/cm³ | 7 | about $10^{-18}$, as glass |
 | graphene | 3 C | 142 pm | no thickness of its own | none | see question 4 |
 
-The sources are [@wyckoff1963; @handbookgraphite; @handbookquartz; @codata2022; @wikipediac60a2026; @wikipediaconductivity2026; @wikipediamohs2026].
+The sources are [@wyckoff1963; @handbookgraphite; @handbookquartz; @codata2022; @wikipediafullerene2026; @wikipediaconductivity2026; @wikipediamohs2026].
 
 1. **Plot.** Put the bond length on the lower axis of @fig:gia-data-lab and the hardness on the other one. Use diamond, silicon, quartz and graphite, with 1.5 for graphite.
 2. **Look for the odd one.** Three points tell a story: the shorter the bond, the harder the solid. One point does not follow. Which one?
