@@ -1,0 +1,11 @@
+key: dwi2026
+type: web
+title: Drinking Water Standards and Regulations
+publisher: Drinking Water Inspectorate
+year: 2026
+url: https://www.dwi.gov.uk/drinking-water-standards-and-regulations-2/
+accessed: 2026-12-23
+open: true
+note: The table of the limits for tap water in England and Wales. Nitrate has 50 with the unit mgNO3/L, so the unit itself says that the whole ion is counted.
+uses:
+  A1/14: "The limit of 50 mg of nitrate in a litre of tap water."

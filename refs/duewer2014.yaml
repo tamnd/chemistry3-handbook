@@ -1,0 +1,12 @@
+key: duewer2014
+type: report
+authors: [David L. Duewer, Jeanice B. Thomas]
+title: "NIST Micronutrients Measurement Quality Assurance Program Winter 2013 Comparability Studies"
+publisher: National Institute of Standards and Technology
+number: NIST IR 7880-41
+year: 2014
+doi: 10.6028/NIST.IR.7880-41
+open: true
+note: Read are the introduction, the letters and the tables of round robin 38, vitamin C in human serum. The laboratories have code letters. The corrected values were calculated with more digits than the report prints.
+uses:
+  A1/14: "Nine laboratories and one serum with vitamin C, the two control samples, and the correction for shift and tilt."
