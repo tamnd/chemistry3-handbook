@@ -7,3 +7,5 @@ url: "https://tsapps.nist.gov/srmext/certificates/136f.pdf"
 accessed: 2026-12-23
 open: true
 note: "Issue of 23 January 2023, valid until 1 February 2028. The certified value is 99.9954 percent with an expanded uncertainty of 0.0044 percent (k = 2.00)."
+uses:
+  A1/08: "The value, the uncertainty and the two methods, for the data lab and the example with dichromate."

@@ -8,3 +8,5 @@ pages: "2093"
 doi: 10.1039/jr9480002093
 open: false
 note: "The paper that compares all the bromides. We read parts of the scan. The numbers are in data/O1/elimination-1948."
+uses:
+  O1/09: The comparison of the bromides, the share of alkene without a strong base, and the pair of a chloride and a sulfur ion through one cation.

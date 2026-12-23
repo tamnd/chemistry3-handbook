@@ -1,0 +1,40 @@
+# A1, chapter 8. Two pairs with one electron each, and the jump of the potential at the end when the reader moves them apart. The end is at 50 mL,
+# and the jump is read from 49.9 to 50.1 mL, as in Section 8.3. 0.05916 V for a factor of ten at 25 °C.
+# The still picture is figs/A1/a1-08-jump-by-distance.py.
+inputs:
+  - key: apart
+    label: {en: "Distance between the two pairs", vi: "Khoảng cách giữa hai cặp"}
+    unit: "V"
+    min: 0.1
+    max: 1.2
+    step: 0.01
+    start: 0.93
+readout:
+  - key: leap
+    label: {en: "Jump from 49.9 to 50.1 mL", vi: "Bước nhảy từ 49.9 đến 50.1 mL"}
+    unit: "V"
+    digits: 2
+  - key: middle
+    label: {en: "Potential at the end, above the lower pair", vi: "Thế tại điểm cuối, so với cặp dưới"}
+    unit: "V"
+    digits: 2
+say:
+  cliff:
+    en: "A cliff. Two drops carry the potential over it, and many dyes would show the end."
+    vi: "Một vách dựng đứng. Hai giọt đưa thế vượt qua nó, và nhiều chất chỉ thị cho thấy được điểm cuối."
+  step:
+    en: "A small step. The dye must fit well, or a meter must read the curve."
+    vi: "Một bậc nhỏ. Chất chỉ thị phải thật phù hợp, hoặc phải dùng máy đo để đọc đường cong."
+  slope:
+    en: "No jump that a dye could show. These two pairs are too near to each other for a titration."
+    vi: "Không có bước nhảy nào mà chất chỉ thị cho thấy được. Hai cặp này quá gần nhau để chuẩn độ."
+# By a program apart from this one: 0.6107 V at a distance of 0.93 V, 0.2807 at 0.60, 0.0828 at 0.40 and 0.0174 at 0.30. The end lies in the middle.
+checks:
+  - in: {apart: 0.93}
+    out: {leap: 0.6107093062668479, middle: 0.465, say: cliff}
+  - in: {apart: 0.6}
+    out: {leap: 0.28071023263103834, middle: 0.3, say: cliff}
+  - in: {apart: 0.4}
+    out: {leap: 0.08280286917130447, middle: 0.2, say: step}
+  - in: {apart: 0.3}
+    out: {leap: 0.017356011198084054, middle: 0.15, say: slope}

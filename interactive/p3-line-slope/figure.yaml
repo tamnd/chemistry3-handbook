@@ -1,0 +1,44 @@
+# P3, chapter 9. The slope of a border between two phases, dp/dT = ΔS/ΔV. The reader chooses both changes. The still picture is
+# figs/P3/p3-09-line-slope.py. The line is drawn straight from its starting point.
+inputs:
+  - key: s
+    label: {en: "Change of entropy (J/(mol K))", vi: "Độ biến thiên entropy (J/(mol K))"}
+    min: 5
+    max: 60
+    step: 1
+    start: 22
+  - key: v
+    label: {en: "Change of volume (cm³/mol)", vi: "Độ biến thiên thể tích (cm³/mol)"}
+    min: -5
+    max: 20
+    step: 0.1
+    start: -1.6
+readout:
+  - key: one
+    label: {en: "Shift for 1 atm", vi: "Độ dời khi thêm 1 atm"}
+    unit: "K"
+    digits: 4
+  - key: ten
+    label: {en: "Shift for 10 MPa", vi: "Độ dời khi thêm 10 MPa"}
+    unit: "K"
+    digits: 2
+say:
+  left:
+    en: "The phase of the warm side has less room. Pressure helps it, so the line leans to the left. Ice and water are like this, with 22 and −1.6."
+    vi: "Pha ở phía nóng chiếm ít chỗ hơn. Áp suất giúp nó, nên đường nghiêng sang trái. Nước đá và nước lỏng là như thế, với 22 và −1,6."
+  right:
+    en: "The phase of the warm side has more room. Pressure helps the other phase, so the line leans to the right. Most solids melt like this."
+    vi: "Pha ở phía nóng chiếm nhiều chỗ hơn. Áp suất giúp pha kia, nên đường nghiêng sang phải. Đa số chất rắn nóng chảy như thế."
+  same:
+    en: "Both phases have the same room. Then pressure helps neither of them, and the line stands upright."
+    vi: "Hai pha chiếm cùng một chỗ. Áp suất không giúp bên nào, và đường đứng thẳng."
+# computed again in Python: 0.101325 v/s and 10 v/s
+checks:
+  - in: {s: 22, v: -1.6}
+    out: {one: -0.0073690909, ten: -0.7272727272727273, say: left}
+  - in: {s: 22, v: 0}
+    out: {one: 0.0, ten: 0.0, say: same}
+  - in: {s: 50, v: 15}
+    out: {one: 0.0303975, ten: 3.0, say: right}
+  - in: {s: 10, v: -5}
+    out: {one: -0.0506625, ten: -5.0, say: left}

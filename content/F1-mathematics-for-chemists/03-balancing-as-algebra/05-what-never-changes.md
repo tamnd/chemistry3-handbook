@@ -77,7 +77,7 @@ There is also a use on the good days. Four concentrations and two sums: so you n
 
 ::: example ex:bal-chain (A turns into B, and B into C)
 Each molecule of A turns into one of B, and each B into one of C. The columns are $(-1, 1, 0)$ and $(0, -1, 1)$. Each adds up to zero, so $n_\mathrm{A} + n_\mathrm{B} + n_\mathrm{C}$ does not change. Start with \qty{1.000}{mol} of A. After some time \qty{0.368}{mol} of A is left and \qty{0.264}{mol} of C is there. How much B is there?
-$$ 1.000 - 0.368 - 0.264 = \qty{0.368}{mol}. $$
+$$ \qty{1.000}{} - \qty{0.368}{} - \qty{0.264}{} = \qty{0.368}{mol}. $$
 The substance in the middle is often the one that is hard to catch. The total gives it to you (@fig:bal-chain-total).
 :::
 
