@@ -8,7 +8,7 @@ H = 3.0
 
 
 @figure("q1-14-bonds-on-trial", size=(FULL, H), kind="graph",
-        alt="Four groups of three bars in electronvolts: one determinant, coupled clusters, measured. Nitrogen 5.1, 9.4, 9.9. Carbon monoxide 7.8, 10.9, 11.2. Hydrogen fluoride 4.3, 5.9, 6.1. Fluorine minus 1.4, 1.5, 1.7.")
+        alt="Four groups of three bars in electronvolts: one determinant, coupled clusters, measured. Nitrogen 5.0, 9.4, 9.9. Carbon monoxide 7.5, 10.9, 11.2. Hydrogen fluoride 4.2, 5.9, 6.1. Fluorine minus 1.6, 1.5, 1.7.")
 def bars(c):
     page(c, FULL, H)
     f = frame(c, (0, 16), (-2.2, 12.2), (1.0, 0.5, 13.2, 6.5))

@@ -8,7 +8,7 @@ H = 2.75
 
 
 @figure("q1-14-opening-four-bars", size=(MOST, H), kind="graph",
-        alt="Four pairs of bars in electronvolts. Measured: nitrogen 9.9, carbon monoxide 11.2, hydrogen fluoride 6.1, fluorine 1.7. One determinant: 5.1, 7.8, 4.3, and for fluorine a bar that points down to minus 1.4.")
+        alt="Four pairs of bars in electronvolts. Measured: nitrogen 9.9, carbon monoxide 11.2, hydrogen fluoride 6.1, fluorine 1.7. One determinant: 5.0, 7.5, 4.2, and for fluorine a bar that points down to minus 1.6.")
 def bars(c):
     page(c, MOST, H)
     f = frame(c, (0, 12), (-2.4, 12.4), (1.1, 0.5, 11.8, 6.0))

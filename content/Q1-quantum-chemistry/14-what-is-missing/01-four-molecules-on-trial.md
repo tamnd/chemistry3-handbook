@@ -10,14 +10,14 @@ A method is on trial. It is the best single determinant, the method of Chapter 1
 *The question.* How much energy does it take to pull a molecule apart into its two atoms, by one determinant?
 
 *The way.* We compute the energy of the molecule at its measured length, and the energies of the two atoms, all with the set cc-pVTZ. In an atom the orbitals of the two spins may differ, because its lonely electrons need that. The energy of the atoms minus the energy of the molecule is the depth of the valley. For $\ce{N2}$ it is
-$$ 2 \times (-54.3973) - (-108.9834) = 0.1887\ E_\mathrm{h} = 5.1\ \text{eV} . $$
+$$ 2 \times (-54.4007) - (-108.9835) = 0.1821\ E_\mathrm{h} = 5.0\ \text{eV} . $$
 
 | Molecule | One determinant | Coupled clusters | Measured |
 | --- | --- | --- | --- |
-| $\ce{N2}$ | 5.1 eV | 9.4 eV | 9.9 eV |
-| $\ce{CO}$ | 7.8 eV | 10.9 eV | 11.2 eV |
-| $\ce{HF}$ | 4.3 eV | 5.9 eV | 6.1 eV |
-| $\ce{F2}$ | −1.4 eV | 1.5 eV | 1.7 eV |
+| $\ce{N2}$ | 5.0 eV | 9.4 eV | 9.9 eV |
+| $\ce{CO}$ | 7.5 eV | 10.9 eV | 11.2 eV |
+| $\ce{HF}$ | 4.2 eV | 5.9 eV | 6.1 eV |
+| $\ce{F2}$ | −1.6 eV | 1.5 eV | 1.7 eV |
 
 *Look at the columns.* The first one is much too small everywhere, by 2 to 5 eV. The second one is a better method, with the same functions. It is off by a few tenths of an electronvolt, and most of that is the fault of the set.
 :::
@@ -34,7 +34,7 @@ The molecule $\ce{F2}$ is not a cloud without any valley, by the way. If you pul
 
 ## How long {#sec:mis-how-long}
 
-Lengths are a different story. You saw the table in @sec:scf-molecules. All bonds come out too short, by 1 to 3 pm, and that is only one to three percent. $\ce{F2}$ is 8 pm too short. With coupled clusters the lengths are right to about half a picometre (@fig:mis-lengths-on-trial).
+Lengths are a different story. You saw the table in @sec:scf-molecules. All bonds come out too short, by 1 to 3 pm, and that is only one to three percent. $\ce{F2}$ is 8 pm too short. With coupled clusters the lengths are right within one picometre (@fig:mis-lengths-on-trial).
 
 ::: figure fig:mis-lengths-on-trial {fig=q1-14-lengths-on-trial width=0.9}
 The computed length minus the measured one, for five molecules. One determinant is always on the short side. Coupled clusters in the same set are close to zero.

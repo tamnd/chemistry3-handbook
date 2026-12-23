@@ -8,7 +8,7 @@ W, H = 4.5, 2.6
 
 
 @figure("q1-14-check-trial", size=(W, H), kind="graph",
-        alt="Three pairs of bars in electronvolts. Molecule 1: one determinant minus 1.4, measured 1.7. Molecule 2: 3.6 and 4.7. Molecule 3: 5.1 and 9.9.")
+        alt="Three pairs of bars in electronvolts. Molecule 1: one determinant minus 1.6, measured 1.7. Molecule 2: 3.6 and 4.7. Molecule 3: 5.0 and 9.9.")
 def bars(c):
     page(c, W, H)
     f = frame(c, (0, 9), (-2.4, 11), (1.0, 0.4, 10.9, 5.6))

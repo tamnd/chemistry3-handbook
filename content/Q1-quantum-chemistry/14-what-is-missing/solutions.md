@@ -8,7 +8,7 @@ title: Solutions
 1. The one below zero is $\ce{F2}$. The tallest measured bar, 9.9 eV, is $\ce{N2}$, and one determinant has only half of it. The third is $\ce{H2}$. It has one pair, and it misses only about 1 eV.
 2. For the length the molecule is compared with itself, and the error is nearly the same on both sides of the comparison. For the strength it is compared with two atoms, and there a pair is broken.
 3. At 5.1 D you may believe the sign, because the error of the method is some tenths of a debye. At 0.2 D you may not.
-4. It is right that the energy has a lowest place, so the nuclei would vibrate there for a while. It is wrong that this makes a molecule that lasts. Two free atoms are lower in this calculation, by 1.4 eV.
+4. It is right that the energy has a lowest place, so the nuclei would vibrate there for a while. It is wrong that this makes a molecule that lasts. Two free atoms are lower in this calculation, by 1.6 eV.
 :::
 
 ::: answer chk:mis-rest
