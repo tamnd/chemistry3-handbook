@@ -22,7 +22,7 @@ Trước hết hãy viết ra điều bạn đoán. Trong bốn cốc, tôi sẽ
 
 - Sáu kim loại: $\ce{Mg^2+}$, $\ce{Ca^2+}$, $\ce{Zn^2+}$, $\ce{Cu^2+}$, $\ce{Al^3+}$, $\ce{Fe^3+}$.
 - Bốn giá trị pH: 2, 5, 10, 12.
-- Hai trợ thủ: "chất che giấu nhôm" và "đường quay về với kẽm".
+- Hai trợ thủ: "chất che giấu nhôm" và "cách quay về với kẽm".
 
 ::: figure fig:edt-lab-cards {fig=a1-07-lab-four-cards width=1}
 Bốn trong mười hai tấm thẻ. Thẻ của một kim loại mang hàng của nó trong bảng.
@@ -77,7 +77,7 @@ Vậy hai cốc làm xong chỉ với công cụ duy nhất là pH, còn B cần
 | --- | --- |
 | Bạn định làm cốc B ở pH 10. | Cả hai con số đều trên 8. Bạn đã nhìn quy tắc 2 mà chưa nhìn quy tắc 3. |
 | Bạn định làm cốc B ở pH 5, nơi hai kim loại cũng cách nhau 1,9. | Khoảng cách không phụ thuộc vào pH. Hãy nhìn @eq:edt-alpha-k: $\alpha$ như nhau cho cả hai. |
-| Bạn cho cốc D đi đường quay về với kẽm. | Khi đó kẽm vừa ở trong cốc vừa ở trong burette. Đường quay về cần một kim loại thứ hai chưa có mặt ở đó. |
+| Bạn cho cốc D đi cách quay về với kẽm. | Khi đó kẽm vừa ở trong cốc vừa ở trong burette. Cách quay về cần một kim loại thứ hai chưa có mặt ở đó. |
 | Người thứ hai nói "vậy là EDTA không thích magnesium". | Hãy hỏi điều gì sẽ xảy ra ở pH 10. Cái càng vẫn thế, và các proton đã đi rồi. |
 
 ## Thay đổi một điều {#sec:edt-lab-change}
