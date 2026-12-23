@@ -1,0 +1,30 @@
+code: O1
+title: Organic Chemistry I
+description: >-
+  Many people are afraid of organic chemistry before they open the book, because they have heard that it is a pack of flash cards. This volume has no cards. It has five questions: where are the electrons, where can they go, which charge is most stable, what is the shape, and how high is the hill? You ask them of a drop of olive oil, of a sugar cube, of a headache tablet and of an old bottle of ether. In the middle of the book you follow two clocks that ran in London in 1935 and find that a molecule turns inside out like an umbrella. At the end you open twenty reactions that you have never seen, and you say what each of them does.
+slug: organic-chemistry-i
+level: undergraduate
+year: 1
+budget: 500
+prerequisites: [F4, P1]
+math3: []
+phys3: []
+cas: [21, 23]
+units: SI
+lean_lib: O1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-carbon
+  - 02-drawing-without-fear
+  - 03-where-the-electrons-are
+  - 04-the-curved-arrow
+  - 05-molecules-that-turn
+  - 06-left-and-right
+  - 07-the-energy-hill
+  - 08-sn2-and-sn1
+  - 09-e2-and-e1
+  - 10-alkenes
+  - 11-alkynes-and-conjugation
+  - 12-radicals
+  - 13-alcohols-ethers-and-epoxides
+  - 14-the-map-of-volume-one

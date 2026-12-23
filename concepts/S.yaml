@@ -186,7 +186,7 @@
     vi: hạt nhân nguyên tử
   forms:
     en: [atomic nuclei]
-  home: S13/02-the-shell-that-came-back
+  home: S13/02-the-shell-that-came-back/03-a-small-heavy-centre
   prerequisites: [atom]
 - id: proton-number
   term:
@@ -202,7 +202,7 @@
     vi: lớp electron
   forms:
     en: [electron shells]
-  home: S13/06-tearing-off-electrons
+  home: S13/06-tearing-off-electrons/03-the-jumps-make-groups
   prerequisites: [atom]
 - id: periodic-table
   term:
@@ -226,7 +226,7 @@
     vi: hạt alpha
   forms:
     en: [alpha particles]
-  home: S13/02-the-shell-that-came-back
+  home: S13/02-the-shell-that-came-back/01-a-particle-to-shoot-with
   prerequisites: [atom]
 - id: proton
   term:

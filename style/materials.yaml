@@ -299,6 +299,29 @@ turmeric:
   buy: {en: "a food shop, among the spices", vi: "cửa hàng thực phẩm, quầy gia vị"}
   disposal: {en: "the sink with water, and the paper into the waste bin", vi: "phần nước đổ vào bồn rửa rồi xả nước, giấy bỏ thùng rác"}
   note: "It stains cloth, skin and wood, so the reader wears old clothes and works on an old plate or a tray. Not eaten from the lab, and nothing of the lab goes back to the food. Ask everybody for allergies first. Keep it away from the eyes: safety glasses for everybody."
+soap:
+  name: {en: "bar soap for the hands", vi: "bánh xà phòng rửa tay"}
+  words: {en: ["bar soap", "soap flakes", "flakes of soap"], vi: ["bánh xà phòng", "vụn xà phòng"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  source: "CLP Regulation (EC) No 1272/2008, consolidated text of 2026-07-01: Annex VI has no entry for the sodium or potassium salts of the fatty acids of soap, and Article 1(5)(c) leaves finished cosmetic products out"
+  looked: 2026-12-23
+  buy: {en: "a food shop, among the things for the body", vi: "cửa hàng tạp hóa, quầy đồ vệ sinh cá nhân"}
+  disposal: {en: "the sink, with much water", vi: "đổ vào bồn rửa, xả nhiều nước"}
+  note: "A plain bar for the hands and nothing else: no soap powder, no liquid soap, no dish soap, no soap for floors or clothes, for those are cleaning products or mixtures with other surfactants. Flakes are cut from the bar, and the water for them has at most 50 °C and cools before the lab goes on. No pictogram does not mean harmless: soap stings in the eye, so safety glasses for everybody, and nobody swallows it. A jar with soap water is never closed with vinegar, baking soda, yeast or another acid in it. The vessel of the lab does not go back to the food."
+toothpaste:
+  name: {en: "toothpaste", vi: "kem đánh răng"}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 5 g}
+  adult: true
+  source: "CLP Regulation (EC) No 1272/2008, consolidated text of 2026-07-01: Article 1(5)(c) leaves finished cosmetic products out. National Capital Poison Center, My child ate toothpaste, for the fluoride: small amounts swallowed by mistake are unlikely to be toxic, large amounts of fluoride can be"
+  looked: 2026-12-23
+  buy: {en: "a food shop or a pharmacy", vi: "cửa hàng tạp hóa hoặc nhà thuốc"}
+  disposal: {en: "wipe it off into the waste bin, then rinse with water", vi: "lau vào thùng rác, sau đó xả nước"}
+  note: "Only on the shell of an egg, never made at home and never for the body in a lab. It contains fluoride, so nobody eats it, and the saucer stands for the night out of the reach of children and animals, with a note beside it. The shell is that of a boiled egg, or it is washed, and hands are washed with soap after a raw egg. The paste is wiped off into the bin and the shell is rinsed before it goes into vinegar. The glasses with vinegar stay open. Safety glasses for everybody."
 
 paper-bag:
   name: {en: "paper bag", vi: "túi giấy"}
