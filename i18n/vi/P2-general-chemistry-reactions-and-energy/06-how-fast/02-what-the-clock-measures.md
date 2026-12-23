@@ -96,7 +96,7 @@ Hãy xem công thức nói gì. Thời gian chờ là một lượng chia cho m�
 Hãy đảo @eq:fas-switching-time lại: $r = (c_0 - b_0)/t_\mathrm{s}$. Bạn rót vào một lượng vitamin C đã biết và đọc một thời gian. Bạn có được tốc độ của một phản ứng mà bạn không bao giờ nhìn thấy. @fig:fas-the-clock-is-a-rate-meter vẽ điều đó: độ dốc chính là tốc độ.
 
 ::: figure fig:fas-the-clock-is-a-rate-meter {fig=p2-06-the-clock-is-a-rate-meter width=0.8}
-Một lượng đã biết và một thời gian cho ra một tốc độ. Hỗn hợp thứ ba của [@kerr2019] có 3,263 mmol/L vitamin C và chuyển xanh sau 119,6 s, trung bình của hai lần đo. Đường thẳng là mô hình. Không ai đo lượng vitamin C trong lúc chờ.
+Một lượng đã biết và một thời gian cho ra một tốc độ. Hỗn hợp thứ ba của [@kerr2019] có 3,263 mmol/L vitamin C và chuyển sang màu xanh lam sau 119,6 s, trung bình của hai lần đo. Đường thẳng là mô hình. Không ai đo lượng vitamin C trong lúc chờ.
 :::
 
 ::: example ex:fas-rate-of-the-clock (Tốc độ đằng sau thời gian chờ)
@@ -112,9 +112,9 @@ Tốc độ này gấp khoảng hai lần tốc độ của khí trong @ex:fas-t
 
 ## Vì sao đột ngột đến thế? {#sec:fas-why-so-sudden}
 
-Trước và sau lúc chuyển màu, giai đoạn chậm tạo ra iodine nhanh như nhau. Vậy sao cốc không chuyển xanh từ từ?
+Trước và sau lúc chuyển màu, giai đoạn chậm tạo ra iodine nhanh như nhau. Vậy sao cốc không chuyển sang màu xanh lam từ từ?
 
-Tinh bột chỉ cần một vết iodine là chuyển xanh. Ta lấy \qty{2e-5}{mol/L} làm con số tròn cho mức mắt nhìn thấy. Mỗi giây giai đoạn chậm tạo ra $\qty{2.73e-5}{mol/L}$. Vậy nó vượt mức này trong vòng một giây sau khi hết vitamin C, như trong @fig:fas-why-so-sudden. Ngay cả khi mắt bạn cần gấp mười lần như vậy, sự chuyển màu cũng chỉ mất vài giây, sau khi đã chờ hai phút.
+Tinh bột chỉ cần một vết iodine là chuyển sang màu xanh lam. Ta lấy \qty{2e-5}{mol/L} làm con số tròn cho mức mắt nhìn thấy. Mỗi giây giai đoạn chậm tạo ra $\qty{2.73e-5}{mol/L}$. Vậy nó vượt mức này trong vòng một giây sau khi hết vitamin C, như trong @fig:fas-why-so-sudden. Ngay cả khi mắt bạn cần gấp mười lần như vậy, sự chuyển màu cũng chỉ mất vài giây, sau khi đã chờ hai phút.
 
 ::: figure fig:fas-why-so-sudden {fig=p2-06-why-so-sudden width=0.8}
 Những giây cuối cùng, tính bằng mô hình của [@kerr2019]. Trục đứng là trục logarit. Iodine vượt đường mức 0,7 s sau khi hết vitamin C. Đường mức, 20 µmol/L, là con số tròn cho mức mắt nhìn thấy khi có tinh bột.

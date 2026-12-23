@@ -18,7 +18,7 @@ Một pin mô phỏng đang thắp sáng một chiếc đèn. Màu của cốc �
 
 Có hai điều cần giải thích. Vì sao sức điện động giữ được lâu như thế? Và cái gì báo cho phản ứng dừng lại?
 
-## Giá của thêm một ion {#sec:ele-nernst}
+## Thêm một ion thì mất bao nhiêu {#sec:ele-nernst}
 
 Sức điện động là năng lượng Gibbs cho mỗi điện tích, vậy hãy nhìn năng lượng Gibbs. Chương 5 đã tìm ra nó thay đổi theo hỗn hợp thế nào: $\Delta G = \Delta G^\circ + RT\ln Q_\mathrm{r}$. Với pin của ta, $Q_\mathrm{r} = [\ce{Zn^2+}]/[\ce{Cu^2+}]$, và nó lớn lên với mỗi ion đồng bám vào lá.
 
@@ -34,7 +34,7 @@ $$ E = E^\circ - \frac{RT}{zF}\ln Q_\mathrm{r}. $$ {#eq:ele-nernst}
 Ở 25 °C, phương trình này là $E = E^\circ - \dfrac{\qty{0.05916}{V}}{z}\log Q_\mathrm{r}$.
 :::
 
-Tên này là tên của Walther Nernst. Khi $z = 1$, thương số tăng mười lần thì mất 59,2 mV, và khi $z = 2$ thì mất một nửa.
+Phương trình mang tên Walther Nernst. Khi $z = 1$, thương số tăng mười lần thì mất 59,2 mV, và khi $z = 2$ thì mất một nửa.
 
 ::: example ex:ele-nernst (Ít đồng, nhiều kẽm)
 Trong câu hỏi thứ ba của mục "Bạn đã sẵn sàng chưa?", pin có 0,010 mol/L $\ce{Cu^2+}$ và 1,0 mol/L $\ce{Zn^2+}$, vậy $Q_\mathrm{r} = 100$ và $\log Q_\mathrm{r} = 2$:
