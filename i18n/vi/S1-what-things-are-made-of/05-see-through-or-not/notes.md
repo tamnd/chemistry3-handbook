@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: note {for=parents}
-**Chương này để làm gì.** Trẻ học một từ ở giữa. Nhiều trẻ chỉ có hai cách nói, "nhìn qua được" và "không nhìn qua được". Chương trình lớp 1 của nước Anh cũng chỉ có hai từ [@dfescience2013]. Sách này dùng ba từ mà trẻ dễ nói: "trong suốt", "mờ" và "kín". "Kín" ở đây chỉ có nghĩa là không nhìn thấy gì qua nó. Trong sách cho người lớn, vật như thế gọi là vật không trong suốt, hay vật chắn sáng. Chúng tôi không tìm thấy nghiên cứu nào cho biết có bao nhiêu trẻ thiếu từ ở giữa.
+**Chương này để làm gì.** Trẻ học một từ ở giữa. Nhiều trẻ chỉ có hai cách nói, "nhìn qua được" và "không nhìn qua được". Chương trình của nước Anh ở năm học thứ nhất (Year 1, trẻ 5 đến 6 tuổi) cũng chỉ có hai từ [@dfescience2013]. Sách này dùng ba từ mà trẻ dễ nói: "trong suốt", "mờ" và "kín". "Kín" ở đây chỉ có nghĩa là không nhìn thấy gì qua nó. Trong sách cho người lớn, vật như thế gọi là vật không trong suốt, hay vật chắn sáng. Chúng tôi không tìm thấy nghiên cứu nào cho biết có bao nhiêu trẻ thiếu từ ở giữa.
 
 **Vì sao giấy mỏng thì mờ.** Giấy làm bằng các sợi, giữa các sợi có không khí. Các sợi cho ánh sáng đi qua, còn không khí làm cho tờ giấy trắng và khó nhìn qua. Loại giấy có ít không khí bên trong, như giấy can, cho thấy rõ bức tranh ở dưới [@wikipediatracing2026].
 
