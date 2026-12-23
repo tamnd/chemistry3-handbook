@@ -1,0 +1,39 @@
+# P4, chapter 1. The reader slides two points apart on an invented decay with 0.1 per minute and sees the two errors of the slope at
+# minute 10. Each reading has a scatter of 0.5 percent of its size there. The still picture is figs/P4/p4-01-choose-the-distance.py: the
+# best distance, 2.5 minutes to each side.
+inputs:
+  - key: h
+    label: {en: "Distance to each side, <var>h</var> (min)", vi: "Khoảng cách về mỗi phía, <var>h</var> (min)"}
+    min: 0.5
+    max: 9
+    step: 0.5
+    start: 0.5
+readout:
+  - key: jumps
+    label: {en: "Error from the jumps (%)", vi: "Sai số do số nhảy (%)"}
+    digits: 1
+  - key: bend
+    label: {en: "Error from the bend (%)", vi: "Sai số do độ cong (%)"}
+    digits: 1
+  - key: both
+    label: {en: "Both together (%)", vi: "Cả hai cùng lúc (%)"}
+    digits: 1
+say:
+  near:
+    en: "The points are near. The curve is nearly straight between them, but the jumps cost {jumps} percent."
+    vi: "Hai điểm ở gần nhau. Đường cong giữa chúng gần như thẳng, nhưng số nhảy làm sai {jumps} phần trăm."
+  good:
+    en: "This is close to the best distance. The two errors are about equal, and together they are {both} percent."
+    vi: "Đây là gần khoảng cách tốt nhất. Hai sai số xấp xỉ nhau, và cộng lại là {both} phần trăm."
+  far:
+    en: "The points are far. The jumps hardly matter now, but the bend makes the slope {bend} percent too steep."
+    vi: "Hai điểm ở xa nhau. Số nhảy hầu như không còn quan trọng, nhưng độ cong làm độ dốc lớn hơn {bend} phần trăm."
+# By hand at h = 2.5: x = k h = 0.25, 0.5/(1.41421 x 0.25) = 1.41421, and sinh(0.25)/0.25 - 1 = 0.010449. The text uses the first
+# term of the bend, x^2/6 = 0.010417.
+checks:
+  - in: {h: 2.5}
+    out: {jumps: 1.414213562373095, bend: 1.0449267232673032, both: 1.7583719336358117, say: good}
+  - in: {h: 0.5}
+    out: {jumps: 7.071067811865474, bend: 0.04167187531010086, both: 7.0711906030874205, say: near}
+  - in: {h: 9}
+    out: {jumps: 0.39283710065919303, bend: 14.057413967575027, both: 14.062901850024687, say: far}

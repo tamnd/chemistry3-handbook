@@ -83,7 +83,7 @@ Ba đỉnh, ở gần 700, 38 và 17 eV. Diện tích của chúng tỉ lệ nh�
 :::
 
 ::: solution exr:per-draw-fluorine
-Mỗi phân lớp cho một đỉnh. Các độ sâu đo được là 696,7, 37,9 và 17,4 eV, và @fig:per-answer-fluorine là hình vẽ. Đỉnh 1s nằm rất xa về bên trái so với hai đỉnh kia. Trên trục lôgarit, từ 696,7 đến 37,9 là 18 lần, và từ 37,9 đến 17,4 là 2,2 lần. Đỉnh cuối lớn gấp 2,5 lần mỗi đỉnh kia. Nếu bạn vẽ nó lớn gấp ba thì bạn đã vẽ neon.
+Mỗi phân lớp cho một đỉnh. Các độ sâu đo được là 696,7; 37,9 và 17,4 eV, và @fig:per-answer-fluorine là hình vẽ. Đỉnh 1s nằm rất xa về bên trái so với hai đỉnh kia. Trên trục logarit, từ 696,7 đến 37,9 là 18 lần, và từ 37,9 đến 17,4 là 2,2 lần. Đỉnh cuối lớn gấp 2,5 lần mỗi đỉnh kia. Nếu bạn vẽ nó lớn gấp ba thì bạn đã vẽ neon.
 
 ::: figure fig:per-answer-fluorine {fig=p1-07-answer-fluorine width=0.85}
 Phổ của fluorine. Các độ sâu là số đo được [@kramida2024], còn diện tích được vẽ theo số electron.
@@ -107,7 +107,7 @@ Cấu hình electron ủng hộ chỗ trên lithium: $1\mathrm{s}^1$ và $2\math
 :::
 
 ::: answer exr:per-old-coin
-Các độ sâu là 284,2, 932,7 và 1021,8 eV: carbon, đồng và kẽm. Đồng xu bằng đồng thau. Carbon đến từ những gì bám trên bề mặt.
+Các độ sâu là 284,2; 932,7 và 1021,8 eV: carbon, đồng và kẽm. Đồng xu bằng đồng thau. Carbon đến từ những gì bám trên bề mặt.
 :::
 
 ::: solution exr:per-old-coin
@@ -150,7 +150,7 @@ Các electron 2s của neon nằm ở 48,5 eV. Photon có 40,8 eV nên không gi
 
 ::: solution exr:per-argon-key
 1. Photon cần ít nhất 3205,9 eV, nên bước sóng nhiều nhất là $1239{,}84/3205{,}9 = 0{,}3867$ nm.
-2. Photon của nhôm có $1559{,}6 - 72{,}6 = 1487{,}0$ eV. Như thế là đủ cho bốn mức ngoài. Các electron bay ra với 1160,7, 1238,6, 1457,8 và 1471,2 eV. Nó chưa bằng một nửa số mà 1s đòi hỏi.
+2. Photon của nhôm có $1559{,}6 - 72{,}6 = 1487{,}0$ eV. Như thế là đủ cho bốn mức ngoài. Các electron bay ra với 1160,7; 1238,6; 1457,8 và 1471,2 eV. Nó chưa bằng một nửa số mà 1s đòi hỏi.
 3. Photon của chính argon có $3205{,}9 - 248{,}4 = 2957{,}5$ eV, vẫn quá ít. Lúc nào cũng quá ít: một electron rơi từ 2p toả ra ít hơn cái giá của cả đoạn đi ra ngoài. Kali cho $3608{,}4 - 294{,}6 = 3313{,}8$ eV, và như thế là đủ. Vậy nguyên tố ngay sau argon làm được việc này.
 :::
 

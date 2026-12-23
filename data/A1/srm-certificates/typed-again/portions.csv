@@ -1,0 +1,9 @@
+material,page,measured,portion_g,meaning
+SRM 1548b,2,nitrogen,0.1,smallest
+SRM 1548b,2,most elements,0.5,smallest
+SRM 1548b,2,"boron, chlorine, sulfur",1,smallest
+SRM 1548b,2,"aluminium, silicon",4,smallest
+SRM 3233,3,iodine,0.3,used
+SRM 3233,3,many metals,0.5,used
+SRM 3233,3,vitamin E,10,used
+SRM 84L,2,acid,0.3,more than
