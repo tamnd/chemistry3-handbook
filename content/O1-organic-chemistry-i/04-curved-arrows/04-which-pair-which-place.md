@@ -46,6 +46,12 @@ When the two partners meet, the two levels mix. One new level lies lower than bo
 
 This picture also tells you why two full places do not join. If both levels are full, there are four electrons. Two go down and two must go up, and nothing is gained. The rule from Section 4.1 and this one are the same rule, seen from two sides.
 
+Where are these two levels in space? Look at @fig:psh-pair-in-space. The full place of ammonia is on the side of nitrogen where no hydrogen atom sits. The empty place of chloromethane belongs to the bond between carbon and chlorine, and its largest part lies behind the carbon atom, on the side away from chlorine. So not every side is open to the pair. It comes from behind, between the three hydrogen atoms. Chapter 8 tells you what follows from this for the shape of the product.
+
+::: figure fig:psh-pair-in-space {fig=o1-04-pair-to-place-turn width=1 interactive=pair-to-place-turn}
+The full place at nitrogen and the empty place behind carbon, the dark ball. The atoms stand where measurements put them. The distance between the two molecules and the two drops are drawn by hand.
+:::
+
 ## One base, two places {#sec:psh-two-places}
 
 Take the hydroxide ion as the giver, with one of its three pairs. In @fig:psh-carbon-or-proton it meets ethanoic acid first and then chloromethane.
@@ -56,7 +62,7 @@ The same pair goes to a proton in the first row, and to a carbon atom in the sec
 
 Both rows have two arrows, and both have the same grammar. In the first row the pair goes to a proton, and in the second row to a carbon atom. How different the two are in the laboratory! The first step happens at nearly every meeting. The second one is slower by far, and Chapter 8 shows you how it can be measured. A proton is small and sits on the outside of its molecule. The carbon atom sits behind three hydrogen atoms, and the pair has to come in from the right side.
 
-So you have a rule of thumb for a mixture. When a base can reach an acid proton and a carbon atom, the proton goes first. In Chapter 8 you will use it to answer a question that looks hard: why can you not keep a strong base in alcohol and expect it to stay what it was?
+So you have a rule of thumb for a mixture. When a base can reach an acid proton and a carbon atom, the proton goes first. It answers a question that looks hard: why can you not keep a stronger base in alcohol and expect it to stay what it was? The alcohol has a proton to give, so the base that lasts is the one that the alcohol leaves behind (@sec:whe-solvent). In Chapter 9 that base meets a haloalkane.
 
 ::: example ex:psh-water-both-ways
 **Water has two faces.** *Water meets hydrogen chloride in one flask and ammonia in another. Which part of the water molecule takes part in each step?*

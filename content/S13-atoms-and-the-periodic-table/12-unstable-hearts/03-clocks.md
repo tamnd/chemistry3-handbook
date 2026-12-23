@@ -25,7 +25,7 @@ A bone has a quarter of the carbon-14 that a living animal has. A quarter is a h
 <!-- chb:allow U003 years are words here -->
 $$ t = 2 \times 5700 \text{ years} = 11{,}400 \text{ years} $$
 Now look at a bone that is 50,000 years old:
-$$ n = \frac{50{,}000 \text{ years}}{5700 \text{ years}} = 8.8, \qquad \left(\tfrac{1}{2}\right)^{8.8} = 0.0023 $$
+$$ n = \frac{50{,}000 \text{ years}}{5700 \text{ years}} = \qty{8.8}{}, \qquad \left(\tfrac{1}{2}\right)^{\qty{8.8}{}} = \qty{0.0023}{} $$
 Only 0.23 percent of the carbon-14 is left. That is hard to measure. And there is something worse.
 :::
 

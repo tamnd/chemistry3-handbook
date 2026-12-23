@@ -1,0 +1,14 @@
+key: cepeda2006
+type: article
+authors: [Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted, Doug Rohrer]
+title: "Distributed practice in verbal recall tasks: a review and quantitative synthesis"
+journal: "Psychological Bulletin"
+volume: 132
+number: 3
+year: 2006
+pages: 354-380
+doi: 10.1037/0033-2909.132.3.354
+open: false
+note: "A review of 839 assessments in 317 experiments: practice that is spread out over time gives better recall than practice in one block. We read the abstract only."
+uses:
+  O1/00: spread practice is better than one block

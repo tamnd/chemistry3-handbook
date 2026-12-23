@@ -1,0 +1,16 @@
+key: charette2010
+type: article
+authors: [Matthew A. Charette, Walter H. F. Smith]
+title: "The Volume of Earth's Ocean"
+journal: "Oceanography"
+volume: 23
+number: 2
+pages: "112-114"
+year: 2010
+doi: 10.5670/oceanog.2010.51
+url: "https://tos.org/oceanography/article/the-volume-of-earths-ocean"
+accessed: 2026-12-23
+open: true
+note: "1.3324 billion cubic kilometres, with a doubt below one percent."
+uses:
+  I1/14: "The volume of the sea."
