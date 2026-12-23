@@ -7,7 +7,11 @@ You have met all three in this chapter. In each box, give your own answer to the
 ::: misconception mis:man-good-repeats (Good repeats do not make a good laboratory)
 You have two reports about the same tablets. The first laboratory found 142, 141 and 140 mg/kg, and the second one 122, 129 and 143. Which report do you take?
 
-Most people take the first. A person whose results agree has worked with care, and care should be paid. But the first is L118, 10 mg/kg above the certified value, and the second is L123, which hits it. The repeats see only what changes from one portion to the next. The standard solution, the acid and the oven were the same in all three, so their errors are in all three (@sec:man-what-a-house-brings). With no other help you do not know which report is better. Ask both laboratories for their result with a known sample (@sec:a-sample-that-knows-itself).
+Most people take the first. A person whose results agree has worked with care, and care should be paid. But the first is L118, 10 mg/kg above the certified value, and the second is L123, which hits it (@fig:man-which-report). The repeats see only what changes from one portion to the next. The standard solution, the acid and the oven were the same in all three, so their errors are in all three (@sec:man-what-a-house-brings). With no other help you do not know which report is better. Ask both laboratories for their result with a known sample (@sec:a-sample-that-knows-itself).
+:::
+
+::: figure fig:man-which-report {fig=f3-11-which-report width=1}
+The same six results two times. Left: all that you have in your hand. Right: the long line is the certified value, and the short lines are the two means. Data: [@phillips2016, Table 2 and page 6].
 :::
 
 ::: misconception mis:man-mean-is-truth (The mean of many laboratories is not always the truth)

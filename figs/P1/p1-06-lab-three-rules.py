@@ -32,7 +32,9 @@ assert round(rival(1)(112.5)) == 61 and round(rival(0.25)(112.5)) == 156
             "and five near 105 volts lie on it. At 112 volts one other curve is far below the readings, at 61 "
             "picometres, and the other is far above them, at 156 picometres.")
 def three_rules(c):
-    pl.plot_frame(c, 25, 128, 0, 260, x="voltage, V", y="wavelength, pm", xticks=(30, 50, 70, 90, 110), yticks=(0, 50, 100, 150, 200, 250))
+    pl.plot_frame(c, 25, 128, 0, 260, x="", y="", xticks=(30, 50, 70, 90, 110), yticks=(0, 50, 100, 150, 200, 250))
+    c.text((76, 0), "voltage in V", pos="below", gap=16, size="footnotesize")
+    c.text((25, 276), "wavelength in pm", pos="right", gap=6, size="footnotesize")
     xs = [27 + 0.5 * i for i in range(182)]
     for p in (1, 0.25):
         c.path([(x, rival(p)(x)) for x in xs if rival(p)(x) < 250], color=SHADE, width=0.9, dash="dashed")

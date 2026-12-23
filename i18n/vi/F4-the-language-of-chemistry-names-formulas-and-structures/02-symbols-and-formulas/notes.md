@@ -22,11 +22,11 @@ Có một thiết bị tên là máy khối phổ. Nó đo khối lượng của
 
 Các trang tìm kiếm trên mạng cũng nhận công thức. Nếu bạn gõ $\ce{C10H14O}$ vào một trang như thế, bạn được một danh sách dài, trong đó có cả carvone lẫn thymol.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Chương 3 viết công thức của muối từ các ion, còn Chương 4 viết công thức của phức chất. Chương 5 biến công thức cấu tạo thu gọn thành một bộ khung, và Chương 6 vẽ "bàn tay". Chương 12 có một dòng chữ giữ được mọi liên kết để máy tính đọc. Các nhà hoá học đã tìm ra khối lượng nguyên tử bằng cách nào thì Tập F3 kể, còn cách đếm bằng mol thì ở Tập P1.
 
-## Các sách khác
+## Những cuốn sách khác
 
 Quyển sách mở của Flowers và các tác giả khác có kí hiệu, công thức và phần trăm ở những chương đầu, với nhiều bài tập đã giải [@flowers2019]. Chúng tôi không lấy bài tập nào từ đó.
 

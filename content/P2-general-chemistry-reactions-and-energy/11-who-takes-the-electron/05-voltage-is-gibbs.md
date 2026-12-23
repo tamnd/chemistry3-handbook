@@ -72,7 +72,7 @@ One fact on three scales, for reactions with two electrons at 25 °C. On the sit
 
 ::: example ex:ele-k (How much blue is left?)
 For zinc and copper with \qty{1.1015}{V},
-$$ \log K = \frac{2 \times \qty{1.1015}{V}}{\qty{0.05916}{V}} = 37.24, \qquad K = 1.7 \times 10^{37}. $$
+$$ \log K = \frac{2 \times \qty{1.1015}{V}}{\qty{0.05916}{V}} = \qty{37.24}{}, \qquad K = \qty{1.7}{} \times 10^{37}. $$
 Give a solution of $\ce{Cu^2+}$ enough zinc, and let it end with 1 mol/L of $\ce{Zn^2+}$. Then $[\ce{Cu^2+}]$ at equilibrium is $1/K$, or \qty{5.8e-38}{mol/L}. That is one copper ion in 29 cubic kilometres of solution. A concentration like this has no meaning for a beaker. In plain words: all of it is gone.
 :::
 

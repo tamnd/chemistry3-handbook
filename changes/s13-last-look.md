@@ -1,0 +1,2 @@
+- Added: S13, Chapter 8: a figure of the test of Mendeleev with selenium, a card that he knew and covered.
+- Fixed: S13, "How a chapter goes" names the parts of a chapter in the order in which they stand.

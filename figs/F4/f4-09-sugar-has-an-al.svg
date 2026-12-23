@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f4-09-sugar-has-an-al from figs/F4/f4-09-sugar-has-an-al.py, function sugar_has_an_al; fig:grp-glucose -->
-<metadata id="m3-figure">{"name": "f4-09-sugar-has-an-al", "source": "figs/F4/f4-09-sugar-has-an-al.py", "function": "sugar_has_an_al", "labels": ["fig:grp-glucose"], "sha256": "95ce3457bcee7a1823c9ec38181edd70f253d05a1c7caa088d8ae4ac261d1c3b", "kind": "structure", "alt": "The skeleton of the open chain of glucose with the numbers 1 to 6 at its carbons. Carbon 1 is a C=O with an H and has a band for the aldehyde. Each of the other five carbons has an OH with a blue band."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-sugar-has-an-al", "source": "figs/F4/f4-09-sugar-has-an-al.py", "function": "sugar_has_an_al", "labels": ["fig:grp-glucose"], "sha256": "fb8473b7a978ece56f8abb2ee8a0b241662e582076774d9d2c9d2ff94ab01d83", "kind": "structure", "alt": "The skeleton of the open chain of glucose with the numbers 1 to 6 at its carbons. Carbon 1 is a C=O with an H and has a band for the aldehyde. Each of the other five carbons has an OH with a blue band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,25 @@
+id: trichloroethanoate
+name: trichloroethanoate ion
+formula: C2Cl3O2
+charge: -1
+smiles: "C(Cl)(Cl)(Cl)C(=O)[O-]"
+layout:
+  by: hand
+  xy:
+    - [-0.866, -0.5]
+    - [-1.366, 0.366]
+    - [-1.832, -0.759]
+    - [-0.866, -1.5]
+    - [0, 0]
+    - [0, 1]
+    - [0.866, -0.5]
+space:
+  source: "calculated: the places with the least energy with B3LYP/def2-SVPD, PySCF 2.15.1, data/O1/charges-o1"
+  xyz:
+    - [0, 0, 0]
+    - [-0.601, -0.785, -1.5251]
+    - [-0.8636, -0.7729, 1.3885]
+    - [-0.4837, 1.7523, -0.0403]
+    - [1.6345, -0.1188, 0.0822]
+    - [2.0497, -0.6972, 1.089]
+    - [2.1783, 0.4035, -0.8955]

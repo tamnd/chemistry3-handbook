@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Từ khối lượng riêng của khí chlorine, người ta tìm ra rằng một nguyên tử chlorine có khối lượng trung bình 35,45 u. Với các nhà hoá học thế kỉ mười chín, đó là một con số lạ. Biết bao nguyên tử khác có khối lượng gần với số nguyên: carbon 12, nitrogen (nitơ) 14, oxygen 16, sodium (natri) 23. Nửa đơn vị thì có nghĩa gì?
+Từ khối lượng riêng của khí chlorine, người ta tìm ra rằng một nguyên tử chlorine có khối lượng trung bình 35,45 u. Với các nhà hoá học thế kỉ mười chín, đó là một con số lạ. Biết bao nguyên tử khác có khối lượng gần với số nguyên: carbon 12, nitơ (nitrogen) 14, oxygen 16, natri (sodium) 23. Nửa đơn vị thì có nghĩa gì?
 
 Cái cân trong phòng thí nghiệm không trả lời được. Mỗi lần nó cân từ một triệu triệu nguyên tử trở lên, và bạn chỉ nhận được số trung bình. Trong một cái lọ đựng những đồng xu 35 g và những đồng 37 g, trung bình có thể là 35,45 g, mà chẳng đồng nào nặng như thế. Vậy phải cân từng nguyên tử một.
 
@@ -18,7 +18,7 @@ Bạn đã gặp các dụng cụ cần cho việc này ở @sec:a-ray-that-bend
 Một loại máy đo phổ khối lượng. Với 3000 V và từ trường 0,5 T, các ion có khối lượng 35 đi theo một vòng tròn bán kính 9,3 cm. Các ion có khối lượng 37 cần 9,6 cm. Chỗ chênh lệch được vẽ lớn gấp năm lần thật.
 :::
 
-Hãy đi theo các ion. Ion nào cũng đã mất một electron, nên ion nào cũng nhận cùng một năng lượng từ 3000 V. Với cùng năng lượng, ion nặng chậm hơn ion nhẹ, nhưng nó cũng khó bẻ hướng hơn, và điều này nặng kí hơn. Ion nặng đi vòng tròn rộng hơn. Hai dòng ion đến nơi cách nhau chừng 5 mm, và một máy đếm cho biết mỗi dòng có bao nhiêu ion. Đồ thị của số đếm theo khối lượng gọi là **phổ khối lượng**.
+Hãy đi theo các ion. Ion nào cũng đã mất một electron, nên ion nào cũng nhận cùng một năng lượng từ 3000 V. Với cùng năng lượng, ion nặng chậm hơn ion nhẹ, nhưng nó cũng khó bẻ hướng hơn, và điều thứ hai thắng. Ion nặng đi vòng tròn rộng hơn. Hai dòng ion đến nơi cách nhau chừng 5 mm, và một máy đếm cho biết mỗi dòng có bao nhiêu ion. Đồ thị của số đếm theo khối lượng gọi là **phổ khối lượng**.
 
 ::: experiment xp:nuc-aston-chlorine (Chlorine trên kính ảnh)
 Năm 1919, Francis Aston cho một dòng ion dương, lấy từ một ống chứa hợp chất của chlorine, đi qua máy của mình [@aston1922, pp. 65-66]. Trên kính ảnh có bốn vạch sắc nét, ở 35, 36, 37 và 38. Không có vạch nào ở nguyên tử khối thời đó, 35,46. Các vạch 36 và 38 là của những nguyên tử chlorine mang theo một nguyên tử hydrogen, HCl⁺. Với một dòng ion âm thì chỉ còn lại 35 và 37.
@@ -94,7 +94,7 @@ $$ \overline{m} = \qty{0.758}{} \times m_1 + \qty{0.242}{} \times m_2 = \qty{35.
 Khối lượng trung bình là điểm mà ở đó đòn cân thăng bằng. Đống lớn ở phía cánh tay đòn ngắn. Các số trên mũi tên tính bằng u.
 :::
 
-Đòn cân cũng cho thấy vì sao 36 không thể đúng, dù nó nằm chính giữa 35 và 37. Chính giữa chỉ là điểm thăng bằng khi hai đống bằng nhau. Bromine gần như vậy. Nó có hai đồng vị ⁷⁹Br với 78,91834 u và ⁸¹Br với 80,91629 u, và khối lượng trung bình là 79,904 u [@ciaaw2026]. Theo @eq:nuc-share, phần của ⁷⁹Br là $1{,}01229/1{,}99795 = 0{,}507$. Nguyên tử nặng và nguyên tử nhẹ nhiều gần bằng nhau, và bromine tự nhiên không có lấy một nguyên tử nào có số khối 80.
+Đòn cân cũng cho thấy vì sao 36 không thể đúng, dù nó nằm chính giữa 35 và 37. Chính giữa chỉ là điểm thăng bằng khi hai đống bằng nhau. Bromine gần như vậy. Nó có hai đồng vị ⁷⁹Br với 78,91834 u và ⁸¹Br với 80,91629 u, và khối lượng trung bình là 79,904 u [@ciaaw2026]. Theo @eq:nuc-share, phần của ⁷⁹Br là $1{,}01229/1{,}99795 = 0{,}507$. Hai loại nguyên tử có số lượng gần bằng nhau, và bromine tự nhiên không có lấy một nguyên tử nào có số khối 80.
 
 Con số 35,45 chắc chắn đến đâu? Khối lượng của các đồng vị được biết đến tám chữ số và hơn nữa. Phần của mỗi loại thì kém chắc hơn, và không phải ở đâu cũng như nhau, vì những biến đổi chậm trong tự nhiên tách các nguyên tử nặng và nhẹ ra khỏi nhau một chút. Trong các vật liệu thông thường trên Trái Đất, khối lượng trung bình của chlorine đi từ 35,446 u đến 35,457 u [@ciaaw2026]. Viết nhiều chữ số hơn bốn chữ số của 35,45 thì đúng với lọ này mà sai với lọ kia.
 
@@ -112,11 +112,11 @@ Hãy ghép một phân tử từ hai nguyên tử nhặt lên mà không nhìn. 
 | 37 | 35 | 72 | $x_2 \times x_1$ |
 | 37 | 37 | 74 | $x_2 \times x_2$ |
 
-Máy đo không phân biệt được hai dòng giữa, vì chúng có cùng khối lượng. Vậy chúng gộp thành một vạch, và phần của vạch này là $2x_1x_2$. Ba vạch có các phần $x_1^2$, $2x_1x_2$ và $x_2^2$. Tổng của chúng là $(x_1 + x_2)^2 = 1$, nên không cặp nào bị bỏ quên. @fig:nuc-cl2-pattern vẽ bốn dòng ấy thành một hình vuông.
+Máy đo không phân biệt được hai hàng giữa của bảng, vì chúng có cùng khối lượng. Vậy chúng gộp thành một vạch, và phần của vạch này là $2x_1x_2$. Ba vạch có các phần $x_1^2$, $2x_1x_2$ và $x_2^2$. Tổng của chúng là $(x_1 + x_2)^2 = 1$, nên không cặp nào bị bỏ quên. @fig:nuc-cl2-pattern vẽ bốn hàng ấy thành một hình vuông.
 :::
 
 ::: lean der:nuc-chlorine-pattern
-**Máy tính đã kiểm tra điều này.** Lean là một chương trình kiểm tra chứng minh, từng bước một. Ở đây nó đếm cho một phân tử có số nguyên tử chlorine $n$ bất kì. Vạch có $k$ nguyên tử nặng có phần là $x_1^{\,n-k}\,x_2^{\,k}$, nhân với số cách chọn $k$ chỗ trong $n$ chỗ. Với hai nguyên tử thì đó là ba vạch ở trên. Lean cũng kiểm tra đường đi ngược trong @der:nuc-mean-mass: khối lượng trung bình quyết định phần của hai đồng vị. Nó nhận sẵn điều này: mỗi nguyên tử của phân tử được chọn một cách ngẫu nhiên.
+**Máy tính đã kiểm tra điều này.** Lean là một chương trình kiểm tra chứng minh, từng bước một. Ở đây nó đếm cho một phân tử có số nguyên tử chlorine $n$ bất kì. Vạch có $k$ nguyên tử nặng có phần là $x_1^{\,n-k}\,x_2^{\,k}$, nhân với số cách chọn $k$ chỗ trong $n$ chỗ. Với hai nguyên tử thì đó là ba vạch ở trên. Lean cũng kiểm tra đường đi ngược trong @der:nuc-mean-mass: khối lượng trung bình quyết định phần của hai đồng vị. Nó coi điều này là đã cho: mỗi nguyên tử của phân tử được chọn một cách ngẫu nhiên.
 :::
 
 ::: example ex:nuc-cl2 (Ba vạch của Cl₂)
@@ -130,7 +130,7 @@ $$ x_1^2 = \qty{0.575}{}, \qquad 2x_1x_2 = \qty{0.367}{}, \qquad x_2^2 = \qty{0.
 (a) Mỗi cạnh của hình vuông được cắt theo phần của ³⁵Cl, nên các diện tích là phần của các cặp, tính bằng phần trăm. (b) Hai ô bằng nhau dồn vào một vạch, ở 72 (tính được).
 :::
 
-Người ta dễ quên vạch giữa, hoặc nghĩ rằng chỉ có một vạch ở 71, hai lần 35,5. Nhưng không phân tử nào có số khối 71. Hình vuông cho thấy cặp pha trộn phổ biến đến mức nào: hơn một phần ba số phân tử.
+Người ta dễ quên vạch giữa, hoặc nghĩ rằng chỉ có một vạch ở 71, hai lần 35,5. Nhưng không phân tử nào có số khối 71. Hình vuông cho thấy cặp gồm hai loại nguyên tử khác nhau phổ biến đến mức nào: hơn một phần ba số phân tử.
 
 Một dãy vạch như thế là một dấu vân tay. Trong @fig:nuc-pattern-builder, các vạch của chlorine đi xuống từ trái sang phải như một cầu thang, của bromine thì cao nhất ở giữa, còn phân tử có mỗi loại một nguyên tử lại khác nữa. Hai vạch cách nhau 2 đơn vị, cao chừng 3 với 1, cho nhà hoá học biết rằng trong ion có lẽ có một nguyên tử chlorine, trước khi biết bất cứ điều gì khác về nó.
 

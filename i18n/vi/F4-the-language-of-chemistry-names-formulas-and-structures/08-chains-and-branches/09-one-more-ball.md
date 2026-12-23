@@ -1,7 +1,7 @@
 ---
 title: Thêm một viên nữa
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/08-chains-and-branches/09-one-more-ball.md
-source_hash: 98b54591
+source_hash: 346fcb34
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -65,7 +65,7 @@ Hãy làm xong danh sách của bạn trước đã. @fig:chn-lab-grow có mô h
 Carbon thứ bảy ở từng chỗ của hexane. Sáu chỗ cho ba phân tử, vì mạch nhìn từ hai đầu đều như nhau.
 :::
 
-| Phân tử mới | Từ hexane | Từ 2-methyl-pentane | Từ 3-methyl-pentane | Từ 2,2-dimethyl-butane | Từ 2,3-dimethyl-butane | Số vạch |
+| Phân tử mới | Từ hexane | Từ 2-methylpentane | Từ 3-methylpentane | Từ 2,2-dimethylbutane | Từ 2,3-dimethylbutane | Số vạch |
 | -------- | --- | --- | --- | --- | --- | --- |
 | heptane | 2 | | | | | 2 |
 | 2-methylhexane | 2 | 1 | | | | 3 |

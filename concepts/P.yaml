@@ -873,7 +873,7 @@
   term:
     en: thermal equilibrium
     vi: cân bằng nhiệt
-  home: P3/01-what-a-thermometer-tells
+  home: P3/01-what-a-thermometer-tells/01-when-two-bodies-stop
   prerequisites: [thermodynamic-temperature]
 - id: state-function
   term:
@@ -881,7 +881,7 @@
     vi: hàm trạng thái
   forms:
     en: [state functions]
-  home: P3/01-what-a-thermometer-tells
+  home: P3/01-what-a-thermometer-tells/04-the-path-forgets
   prerequisites: [thermal-equilibrium, exact-differential]
 - id: internal-energy
   term:

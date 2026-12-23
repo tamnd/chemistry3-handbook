@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure f4-09-two-styles-one-salt from figs/F4/f4-09-two-styles-one-salt.py, function two_styles_one_salt; fig:grp-two-styles -->
-<metadata id="m3-figure">{"name": "f4-09-two-styles-one-salt", "source": "figs/F4/f4-09-two-styles-one-salt.py", "function": "two_styles_one_salt", "labels": ["fig:grp-two-styles"], "sha256": "e2f3966e2342e3195abf725af8179480597bcb994d337d218b73999be86e93f2", "kind": "drawing", "alt": "The skeleton of the hydrogen glutamate ion with a sodium ion beside it. The end with O and a minus sign has a red band, the NH2 a green one, and the end with OH and C=O a yellow one. Below stand two names in tags: sodium hydrogen glutamate, and sodium 2-amino-5-hydroxy-5-oxopentanoate, with the parts in the colours of the bands."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-two-styles-one-salt", "source": "figs/F4/f4-09-two-styles-one-salt.py", "function": "two_styles_one_salt", "labels": ["fig:grp-two-styles"], "sha256": "71433c0c0b452adb3638b64e749e42d7e6bdbfa17296de511c884a0175ddaacf", "kind": "drawing", "alt": "The skeleton of the hydrogen glutamate ion with a sodium ion beside it. The end with O and a minus sign has a red band, the NH2 a green one, and the end with OH and C=O a yellow one. Below stand two names in tags: sodium hydrogen glutamate, and sodium 2-amino-5-hydroxy-5-oxopentanoate, with the parts in the colours of the bands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

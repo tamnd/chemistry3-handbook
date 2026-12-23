@@ -79,7 +79,7 @@ How much argon is in your lungs right now? Guess first: a drop, a spoonful or a 
 :::
 
 ::: exercise exr:fam-false-member {level=3 kind=data}
-In an invented world somebody has put five metals into one column, and one of them does not belong there. Which one is it?
+In an invented world somebody has put five metals into one column, and one of them does not belong there. Which one is it? Two of the metals break a row. Say for each one what it breaks. Which of the two would you take out, and why not the other one?
 
 | Metal | Mass of an atom, u | Melts at, °C | First price, eV | Ion | On water |
 | ------ | -----------: | -----------: | -----------: | ------ | ------------------ |
@@ -88,6 +88,4 @@ In an invented world somebody has put five metals into one column, and one of th
 | Cino | 55 | 575 | 5.3 | +2 | many bubbles |
 | Dure | 74 | 490 | 5.1 | +1 | none |
 | Efa | 101 | 455 | 4.8 | +2 | bubbles, gets hot |
-
-Two of the metals break a row. Say for each one what it breaks. Which of the two would you take out, and why not the other one?
 :::

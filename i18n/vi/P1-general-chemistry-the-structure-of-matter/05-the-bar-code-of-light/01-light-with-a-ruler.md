@@ -58,9 +58,9 @@ Trong chân không, mọi loại ánh sáng có cùng một tốc độ, $\const
 $$ c = \lambda\,\nu. $$ {#eq:lin-speed}
 Ở đây $\nu$, chữ cái Hy Lạp nuy, là [tần số]{.idx}, tính bằng héc, nghĩa là "trong mỗi giây". Sóng dài có tần số thấp, sóng ngắn có tần số cao. Vạch đỏ của hydrogen có bước sóng 656,46 nm trong chân không, nên
 $$ \nu = \frac{c}{\lambda} = \frac{\const[5]{c}}{\qty{656.46}{nm}} = \qty{4.5668e14}{Hz}, $$
-tức là hơn bốn trăm triệu triệu sóng trong một giây.
+tức là hơn bốn trăm nghìn tỉ sóng trong một giây.
 
-Những màu bạn thấy nằm trong các bước sóng từ chừng 380 nm, màu tím, đến chừng 750 nm, màu đỏ. Hai đầu ấy không rõ nét, và cũng không giống nhau ở mọi người. Mắt bạn thấy chưa đến một khoảng gấp đôi trên một thang không có điểm cuối, như @fig:lin-spectrum-ruler cho thấy. Ở cả hai phía còn có ánh sáng cùng bản chất, mang những tên khác.
+Những màu bạn thấy nằm trong các bước sóng từ chừng 380 nm, màu tím, đến chừng 750 nm, màu đỏ. Hai đầu ấy không rõ nét, và cũng không giống nhau ở mọi người. Từ đầu này sang đầu kia, bước sóng còn chưa tăng gấp đôi, trên một thang không có điểm cuối, như @fig:lin-spectrum-ruler cho thấy. Ở cả hai phía còn có ánh sáng cùng bản chất, mang những tên khác.
 
 ::: figure fig:lin-spectrum-ruler {fig=p1-05-spectrum-ruler width=1}
 Ánh sáng ở mọi bước sóng. Ở đây màu đỏ nằm bên trái, khác với các dải khác trong sách, vì sóng ngắn dần về bên phải. Mỗi vạch chia ở thang dưới ngắn hơn vạch bên trái nó mười lần. Các chữ cho biết ánh sáng ấy làm gì với vật chất. Ranh giới giữa các tên là quy ước, không phải định luật của tự nhiên, và mỗi cuốn sách vẽ chúng ở một chỗ khác.
@@ -82,7 +82,7 @@ Ngọn nến cho một dải liền không có khoảng trống. Ánh sáng củ
 
 Ngọn đèn thứ ba là hydrogen, một chất khí loãng, trong đó nguyên tử nào cũng ở xa nguyên tử bên cạnh. Dòng điện làm nhiều phân tử của nó vỡ ra thành nguyên tử, và các nguyên tử cho bốn vạch. (Những phân tử còn lại góp thêm một ánh sáng yếu gồm rất nhiều vạch mảnh. Hình bỏ phần ấy đi.) Dải liền là của một đám đông nguyên tử chạm vào nhau, còn vạch là của từng nguyên tử riêng lẻ.
 
-Ánh sáng mà một chất phát ra, xếp theo bước sóng, là **quang phổ phát xạ** của nó. Với khí loãng của một nguyên tố, đó là một [quang phổ vạch]{.idx}, và không có hai nguyên tố nào có quang phổ giống nhau. Các con số đọc được tới nhiều chữ số. Vạch đỏ của hydrogen ở 656,28 nm trong không khí. Trong chân không nó ở 656,46 nm, vì trong không khí ánh sáng đi chậm hơn ba phần vạn, nên các sóng ở đó sát nhau hơn. Trong chương này, những bước sóng mà mắt thấy được đều ghi theo giá trị trong không khí, như các bảng số vẫn ghi, còn những bước sóng dưới 200 nm thì ghi theo giá trị trong chân không, vì ánh sáng ấy không đi qua được không khí.
+Ánh sáng mà một chất phát ra, xếp theo bước sóng, là **quang phổ phát xạ** của nó. Với khí loãng của một nguyên tố, đó là một [quang phổ vạch]{.idx}, và không có hai nguyên tố nào có quang phổ giống nhau. Người ta đo được chúng tới nhiều chữ số. Vạch đỏ của hydrogen ở 656,28 nm trong không khí. Trong chân không nó ở 656,46 nm, vì trong không khí ánh sáng đi chậm hơn ba phần vạn, nên các sóng ở đó sát nhau hơn. Trong chương này, những bước sóng mà mắt thấy được đều ghi theo giá trị trong không khí, như các bảng số vẫn ghi, còn những bước sóng dưới 200 nm thì ghi theo giá trị trong chân không, vì ánh sáng ấy không đi qua được không khí.
 
 Bây giờ bạn có bốn con số: 656,28; 486,13; 434,05 và 410,17 nm. Trông chúng chẳng có quy luật gì. Trước khi đi tìm quy luật, bạn cần biết một bước sóng có ý nghĩa gì với một electron, và mục sau bắt đầu bằng một ngọn đèn quá yếu mà vẫn làm được việc.
 

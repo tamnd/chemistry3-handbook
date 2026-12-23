@@ -24,7 +24,7 @@ Chemists speak of a family in two ways. In the periodic table it is a column of 
 
 ## For teachers
 
-The sentence "which part of the drawing tells you that?" is the best question of this chapter. Ask it after each right answer as well. In studies many students could draw a structure and could not say what follows from it [@cooper2010]. The trainer of @sec:drw-half-minute works well with two people: one reads aloud, and the other holds the table.
+The sentence "which part of the drawing tells you that?" is the best question of this chapter. Ask it after each right answer as well. A study with students at all levels reports that they have trouble with the drawing, and that many do not connect the skill with the reasons for learning it [@cooper2010]. The trainer of @sec:drw-half-minute works well with two people: one reads aloud, and the other holds the table.
 
 The home lab takes three to five days. No person has tried it, and we would like to hear what the olive oil did.
 
