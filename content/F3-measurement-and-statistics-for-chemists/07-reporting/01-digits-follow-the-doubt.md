@@ -85,7 +85,7 @@ The rule from school says: a product or a quotient gets as many significant digi
 A tile is 9.9 cm wide and 10.1 cm long, and each length has the standard uncertainty 0.1 cm. How large is its area?
 
 *By the rule.* The width has two significant digits and the length three. The product 99.99 gets two:
-$$ 1.0 \times 10^2\ \mathrm{cm^2}. $$
+$$ \qty{1.0}{} \times 10^2\ \mathrm{cm^2}. $$
 *With the doubt.* Both lengths are uncertain by 1 percent. An error of the width by 1 percent changes the area by 1 percent, and the same holds for the length. The two errors do not know of each other, so their squares add, and the area is uncertain by $\sqrt{1.01^2 + 0.99^2} = 1.41$ percent. That gives
 $$ \qty{100.0}{cm^2} \pm \qty{1.4}{cm^2}. $$
 The last digit of $1.0 \times 10^2$ is worth 10 cm². So the rule rounds to a step that is seven times the uncertainty. If the lengths had been 9.8 and 10.4 cm, the area would be 101.9 cm², and the rule would move it by more than one uncertainty.

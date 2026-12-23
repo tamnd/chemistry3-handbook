@@ -912,6 +912,31 @@ entries:
     home: F3
     source: TCVN
     note: "the word of the policy AR 07 of the accreditation office (2022, in Vietnamese and English). TCVN 6165:2009 itself was not opened"
+  - en: expanded uncertainty
+    vi: độ không đảm bảo đo mở rộng
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: confidence interval
+    vi: khoảng tin cậy
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degrees of freedom
+    vi: bậc tự do
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: error bar
+    vi: thanh sai số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: probable error
+    vi: sai số xác suất
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: residual
     vi: phần dư
     home: F3
@@ -3976,5 +4001,20 @@ entries:
   - en: static correlation
     vi: tương quan tĩnh
     home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: p-value
+    vi: giá trị P
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: t-test
+    vi: phép thử t
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: paired comparison
+    vi: so sánh theo cặp
+    home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
