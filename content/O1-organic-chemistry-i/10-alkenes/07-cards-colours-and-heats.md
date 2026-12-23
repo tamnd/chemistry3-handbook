@@ -43,7 +43,7 @@ Now four questions.
 3. One mole of cyclohexene weighs 82.1 g and takes up 159.8 g of bromine. How much does 1.00 g take up? And 1.00 g of limonene from the peel of an orange, with 136.2 g/mol and two double bonds?
 4. The heat of formation is −4.3 kJ/mol for cyclohexene and −123.1 for cyclohexane, both as gases [@linstrom2026]. How much heat does hydrogen give with cyclohexene? Is it closer to (*Z*)- or to (*E*)-but-2-ene, and why?
 
-The answers: in question 2 the chemist keeps the light away, or looks at once, because the double bond is fast. In question 3 it is $159.8/82.1 = \qty{1.95}{g}$, and $2 \times 159.8/136.2 = \qty{2.35}{g}$. Limonene is heavier, but it has two clouds. In question 4 the heat is $-123.1 + 4.3 = \qty{-118.8}{kJ/mol}$. That is close to the *Z* form with −117.9, and it must be so: a small ring holds both ends of the double bond on one side.
+The answers: in question 2 the chemist keeps the light away, or looks at once, because the double bond is fast. In question 3 it is $159.8/82.1 = \qty{1.95}{g}$, and $2 \times 159.8/136.2 = \qty{2.35}{g}$. Limonene is heavier, but it has two clouds. In question 4 the heat is $-123.1 + 4.3 = \qty{-118.8}{kJ/mol}$. That is close to the *Z* form with −117.9, and that fits: a small ring holds both ends of the double bond on one side.
 
 ## One side or two {#sec:alk-two-sides-lab}
 
@@ -64,7 +64,7 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, a glu
 
 **The cards.** Cut four strips of paper, each as long as your hand and three fingers wide. Each strip is a flat molecule of but-2-ene, seen from above. Draw a line across the middle. The two halves are the two carbon atoms, and the double bond goes across the line from one to the other.
 
-On two strips, write $\ce{CH3}$ on the *same* long edge of both halves and H on the other edge. These are the *Z* forms. On the other two strips, write $\ce{CH3}$ on *opposite* edges. These are the *E* forms. Cut eight small circles from the coloured paper. They are the partners.
+On two strips, write $\ce{CH3}$ on the *same* long edge of both halves and H on the other edge. These are the *Z* forms. On the other two strips, write $\ce{CH3}$ on *opposite* edges. These are the *E* forms. Write each $\ce{CH3}$ and each H on the back too, at the same edge, because one half will be turned over later. Cut eight small circles from the coloured paper. They are the partners.
 
 **Your work.**
 
@@ -76,7 +76,7 @@ On two strips, write $\ce{CH3}$ on the *same* long edge of both halves and H on 
 
 :::
 
-Do your four strips agree with this table?
+Do your four strips agree with this table? There are four products, but only three of them are different: the *meso* form and the two hands of the pair.
 
 | Alkene | Partners from one side | Partners from two sides |
 | --- | --- | --- |
@@ -102,7 +102,7 @@ You need a pencil and a calculator. The table has heats of formation of gases at
 
 1. Compute the six heats of hydrogenation with @eq:alk-heat. Do not look at @ex:alk-heats before you have your own.
 2. Put them in order. Count the alkyl groups on each double bond and write the number beside it. What is the first group worth, and what is the second one worth?
-3. Now take the errors. When two numbers with the errors $a$ and $b$ are subtracted, the result has the error $\sqrt{a^2 + b^2}$, if the errors have nothing to do with each other. Which of the six heats is the least sure?
+3. Now take the errors. When two numbers with the errors $a$ and $b$ are subtracted, the result has the error $\sqrt{a^2 + b^2}$, if the errors have nothing to do with each other. Which of the heats is the least sure? The table has no error for propene, so leave that heat out.
 4. (*E*)-But-2-ene and 2-methylpropene are 1.5 kJ/mol apart. Compute the error of this difference. Can you be sure of the order?
 5. Another team measured butane in 1951 and found −127.1 kJ/mol. Take this number. Which of your answers change, and which do not?
 

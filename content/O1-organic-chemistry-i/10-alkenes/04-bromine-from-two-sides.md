@@ -43,7 +43,7 @@ A bridge that the products asked for, and 48 years until a crystal showed it.
 :::
 
 ::: misconception mis:alk-bridge-as-two (The bridge is one of two drawings)
-*"The bromine atom jumps between the two carbon atoms, and the ring is the average."* Teachers meet this idea, but we have found no study that counts how often. It mixes up two things. Two resonance drawings have all atoms at the same places, and only pairs differ (@def:arr-resonance-arrow). In the ring the bromine atom sits in the middle, over both carbon atoms, and it has a bond to each. An open cation with bromine on one side would have its atoms at other places. So it would be another molecule and not another drawing. The model in @sec:alk-bridge says that the ring is a valley of its own.
+*"The bromine atom jumps between the two carbon atoms, and the ring is the average."* It is easy to think so, but we have found no study that counts how often people do. The idea mixes up two things. Two resonance drawings have all atoms at the same places, and only pairs differ (@def:arr-resonance-arrow). In the ring the bromine atom sits in the middle, over both carbon atoms, and it has a bond to each. An open cation with bromine on one side would have its atoms at other places. So it would be another molecule and not another drawing. The model in @sec:alk-bridge says that the ring is a valley of its own.
 :::
 
 ## From the form to the hand {#sec:alk-hands}
@@ -55,7 +55,7 @@ Now the side matters. In ethene you cannot see it, because the ends of 1,2-dibro
 
 *Solution.* Lay the molecule flat and look at @fig:alk-e-gives-meso. One bromine atom comes from above and the other from below. In the *E* form the two groups $\ce{CH3}$ point to different sides. After the addition you turn one end by half a turn about the single bond, so that both bromine atoms are on the same side. Then both $\ce{CH3}$ are on the same side too, and both hydrogen atoms. The molecule has a mirror plane. It is the *meso* form, (2*R*,3*S*).
 
-In the *Z* form the two groups $\ce{CH3}$ begin on the same side. Do the same turn, and the groups do not match. There is no mirror plane. The molecule is (2*R*,3*R*), or (2*S*,3*S*) when the bridge sat on the other face. Both faces are equal, so both hands form in equal amounts.
+In the *Z* form the two groups $\ce{CH3}$ begin on the same side. Do the same turn, and the groups do not match. There is no mirror plane. The molecule is (2*R*,3*R*) or (2*S*,3*S*). Which one it is depends on which of the two carbon atoms of the bridge the bromide ion comes to. Both are equal, so both hands form in equal amounts.
 
 *Check.* From one alkene there comes one set of products, and from the other alkene the other set. Nothing is mixed. A test in the other direction works too: if you know that the product is the *meso* form, the alkene was *E*.
 :::

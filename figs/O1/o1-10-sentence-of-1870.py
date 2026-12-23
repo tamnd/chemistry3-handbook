@@ -5,7 +5,7 @@ from _o1_10 import GREY, HIGH, LOW, RIGHT, page, tint, words
 from chb.figlib import FULL, figure
 
 H = 2.35
-EVENTS = [(1870, ["Markovnikov:", "a sentence,", "no reason"], LOW), (1897, ["the electron", "is found"], GREY),
+EVENTS = [(1870, ["Markovnikov:", "a sentence,", "no electrons"], LOW), (1897, ["the electron", "is found"], GREY),
           (1922, ["Rafsky: one product,", "and gas tubes", "that do not fit"], HIGH), (1933, ["why the gas", "tubes do not fit"], HIGH)]
 
 
@@ -14,7 +14,7 @@ def at(year):
 
 
 @figure("o1-10-sentence-of-1870", size=(FULL, H), kind="story",
-        alt="A line of time. 1870: Markovnikov, a sentence without a reason. 1897: the electron is found. 1922: Rafsky finds one product, and gas tubes that do not "
+        alt="A line of time. 1870: Markovnikov, a sentence, and nobody knows electrons. 1897: the electron is found. 1922: Rafsky finds one product, and gas tubes that do not "
             "fit. 1933: the reason why the gas tubes do not fit. At the end, a box: the pair and the better cation give the reason.")
 def sentence(c):
     page(c, FULL, H)

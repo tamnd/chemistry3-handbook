@@ -34,7 +34,7 @@ def butenes(c):
         c.segment((x - 1.3, y(e)), (x + 1.3, y(e)), width=1.4)
         c.path([(x, y(e)), (x, BASE + 0.03)], color=LOW, width=0.9, arrow="->")
         words(c, x + 0.15, (y(e) + y(100)) / 2, f"{e:.1f}", LOW, "right")
-        mid(c, record, x, y(e) + 0.55, bond=0.6)
+        mid(c, record, x, y(e) + (0.62 if name.startswith("(Z)") else 0.5), bond=0.6)
         words(c, x - 0.15, y(e) - 0.35, SHOW[name], GREY, "left")
     mid(c, "butane", 5.45, 0.45, bond=0.5)
     words(c, 6.6, 0.42, "one butane for all three", GREY, "right")

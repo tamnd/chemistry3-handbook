@@ -20,7 +20,7 @@ So the flask does not ask which *product* is lower. What does it ask?
 *Check.* At 290 °C the same difference would give only 4 to 1, and the tubes had 1.2 to 1. So heat is not all that counts. The straight chain can turn into three shapes for each one of the branched molecule, and at high temperature this helps it.
 :::
 
-Look at what this means for the first question. The heats would allow 14 to 1, and the hot tubes had 1.2 to 1. The cold tube without water had one product and no trace of the other. A product that lies 76 kJ/mol down does not climb back at room temperature, so the two bromides never have a chance to compare their heights. The choice is made earlier. @fig:alk-product-heats puts the numbers side by side.
+Look at what this means for the first question. The heats would allow 14 to 1, and the hot tubes had 1.2 to 1. The cold tube without water had one product, and nothing else that her method could see. A product that lies 76 kJ/mol down does not climb back at room temperature, so the two bromides never have a chance to compare their heights. The choice is made earlier. @fig:alk-product-heats puts the numbers side by side.
 
 ::: figure fig:alk-product-heats {fig=o1-10-product-heats-do-not-decide width=1}
 What the heights of the products would give, and what was found [@rafsky1922].
@@ -30,9 +30,9 @@ What the heights of the products would give, and what was found [@rafsky1922].
 
 Follow the pair. The cloud lies over two carbon atoms, and the proton can go to either of them. Suppose that it goes to the end of the chain. Then the middle carbon atom has lost its share, and the plus sign is in the middle: $\ce{CH3-CH^+-CH3}$. This is a *secondary* cation, with two alkyl groups at the poor place. Now suppose that the proton goes to the middle. Then the plus sign is at the end: $\ce{CH3-CH2-CH2+}$. This is a *primary* cation, with one alkyl group.
 
-You know the order from the head of the volume: tertiary, secondary, primary. How large are the steps? In the gas one can measure how much heat comes out when a proton joins a molecule. With ethene it is 680.5 kJ/mol, and a primary cation forms. With propene it is 751.6, and with 2-methylpropene, which gives a tertiary cation, it is 802.1 kJ/mol [@linstrom2026]. So one more alkyl group is worth 71 kJ/mol at first, and then 50.
+You know the order from the head of the volume: tertiary, secondary, primary. How large are the steps? In the gas one can measure how much heat comes out when a proton joins a molecule. With ethene it is 680.5 kJ/mol, and a primary cation forms. With propene it is 751.6, and with 2-methylpropene, which gives a tertiary cation, it is 802.1 kJ/mol [@linstrom2026]. So one more alkyl group is worth about 70 kJ/mol at first, and then about 50. These numbers are not pure steps between cations: they also hold the small differences between the alkenes, and in the gas the cation from ethene has a bridge.
 
-In a liquid the steps are smaller, because the neighbours help each cation, and they help the poorest one most. But compare 71 with the 6.5 kJ/mol between the products. That is another world. In @fig:alk-two-hills you see both ways as a drawing in the style of Chapter 7: one valley at the start, and two hills.
+In a liquid the steps are smaller, because the neighbours help each cation, and they help the poorest one most. But compare 70 with the 6.5 kJ/mol between the products. That is another world. In @fig:alk-two-hills you see both ways as a drawing in the style of Chapter 7: one valley at the start, and two hills.
 
 ::: figure fig:alk-two-hills {fig=o1-10-two-hills-from-propene width=1}
 Two ways out of one valley. The first hill of each way leads to a cation. The better cation lies lower, and the hill before it is lower too. The ends are measured heats, and the hills and the valleys of the cations are drawn.
@@ -60,7 +60,7 @@ When an acid $\ce{HX}$ joins an alkene over a cation, the proton goes to that ca
 *Where it holds:* for steps over a cation. *Where it says nothing:* when both cations are equally good. *Where it fails in the short form:* when something else than an alkyl group helps the cation.
 :::
 
-Vladimir Markovnikov wrote it down in Russian in 1869, and in German a year later [@markownikoff1870; @lewis2020]. In English his sentence is this. "The addition will take place in such a way that the halogen is joined to the least hydrogenated carbon atom; that is, to that carbon atom which is most under the influence of other carbon atoms" [@rafsky1922, page 21]. Read the second half again. Nobody knew electrons at that time, and nobody had thought of a cation of carbon. But he put his finger on the other carbon atoms and not on the hydrogen. @fig:alk-sentence shows how long the reason took.
+Vladimir Markovnikov wrote it down in Russian in 1869, and in German a year later [@markownikoff1870; @lewis2020]. In English his sentence is this. "When an unsymmetrical hydrocarbon combines with a halogen hydride, the addition will take place in such a way that the halogen is joined to the least hydrogenated carbon atom; that is, to that carbon atom which is most under the influence of other carbon atoms" [@rafsky1922, pages 13 and 14]. Read the second half again. Nobody knew electrons at that time, and nobody had thought of a cation of carbon. But he put his finger on the other carbon atoms and not on the hydrogen. @fig:alk-sentence shows how long the reason took.
 
 ::: figure fig:alk-sentence {fig=o1-10-sentence-of-1870 width=1}
 A sentence, and the reason that came after it.

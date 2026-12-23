@@ -14,5 +14,5 @@ H = 2.6
 def turn(c):
     page(c, FULL, H)
     for x, a, b, name in ((2.3, 0, 4, "from the side"), (6.9, 90, 4, "from the front"), (11.2, 0, 86, "from above")):
-        together(c, bridge((1.35, -3.0, 0.0)), a, b, 0.95, (x, 3.75))
+        together(c, bridge((1.9, -3.0, 0.0)), a, b, 0.95, (x, 3.75))
         words(c, x, 0.25, name, GREY)

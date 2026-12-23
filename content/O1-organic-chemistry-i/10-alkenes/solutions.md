@@ -17,7 +17,7 @@ Propene and 2-methylpropene: the proton goes to the end. 2-Methylbut-2-ene: it g
 :::
 
 ::: answer chk:alk-which-hand
-In the first line the alkene is (*E*)-but-2-ene, because the product is the *meso* form. In the second line the product of cyclopentene is the *trans* dibromide. In the third line (*Z*)-but-2-ene gives the pair (2*R*,3*R*) and (2*S*,3*S*). You need two drawings in the second and in the third line, because the bridge can sit on either face.
+In the first line the alkene is (*E*)-but-2-ene, because the product is the *meso* form. In the second line the product of cyclopentene is the *trans* dibromide. In the third line (*Z*)-but-2-ene gives the pair (2*R*,3*R*) and (2*S*,3*S*). You need two drawings in the second and in the third line, because the bromide ion can come to either of the two carbon atoms of the bridge. Both are equal, and each gives one hand.
 :::
 
 ::: answer chk:alk-which-way-water
@@ -69,7 +69,7 @@ It takes out ethene. The gas would tell all fruits to ripen, and each ripe fruit
 :::
 
 ::: solution exr:alk-grams-of-bromine
-The bromine is $1.20/159.8 = \qty{7.51e-3}{mol}$, and there is the same number of moles of double bonds. The oil is $2.00/885 = \qty{2.26e-3}{mol}$. So there are $7.51/2.26 = 3.3$ double bonds for each molecule. It need not be a whole number, because an oil is a mixture. Some of its molecules have three double bonds, others have four or five.
+The bromine is $1.20/159.8 = \qty{7.51e-3}{mol}$, and there is the same number of moles of double bonds. The oil is $2.00/885 = \qty{2.26e-3}{mol}$. So there are $7.51/2.26 = 3.3$ double bonds for each molecule. It need not be a whole number, because an oil is a mixture. Some of its molecules have three double bonds, others have fewer or more.
 :::
 
 ## One more idea
@@ -111,7 +111,7 @@ Drawing B is right.
 :::
 
 ::: solution exr:alk-three-drawings
-Drawing B is right. The bromide ion comes from the side away from the bridge, and the pair of one bond C−Br goes back to the bridge atom. In drawing A the bromide ion comes from the side of the bridge. Then both bromine atoms would be on the same side, and cyclohexene would give the *cis* dibromide, which is not found. In drawing C the arrow goes from the plus sign to the bromide ion. An arrow starts at a pair, and a plus sign has none. If it were true, an electron pair would come from nowhere.
+Drawing B is right. The bromide ion comes from the side away from the bridge, and the pair of one bond C−Br goes back to the bridge atom. In drawing A the bromide ion comes from the side of the bridge. Then both bromine atoms would be on the same side, and cyclohexene would give the *cis* dibromide, which is not found. The second arrow is missing too. The bond C−Br of the bridge does not break, so one carbon atom would have five bonds. In drawing C the arrow goes from the plus sign to the bromide ion. An arrow starts at a pair, and a plus sign has none. If it were true, an electron pair would come from nowhere.
 :::
 
 ::: answer exr:alk-wrong-sign

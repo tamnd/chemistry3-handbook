@@ -51,7 +51,7 @@ Is this a rule against Markovnikov? It looks like one, and it is often called so
 @fig:alk-other-way has the two partners side by side. In $\ce{HBr}$ hydrogen is the poor end. In the bond between boron and hydrogen, hydrogen is the *richer* end: its electronegativity is 2.20, and that of boron is 2.04 (@def:pul-electronegativity). So boron plays the part of the proton. It goes to the end of the chain, and the branched carbon atom bears a part of the plus sign for a moment. Then the hydrogen atom arrives there with its pair.
 
 ::: figure fig:alk-other-way {fig=o1-10-why-the-other-way-round width=1}
-Two partners with their poor and their rich ends. The poor end goes to the carbon atom with more hydrogen atoms both times. In hydrogen bromide this end is hydrogen, and in borane it is boron.
+Two partners with their poor and their rich ends. The poor end goes to the carbon atom with more hydrogen atoms both times. In hydrogen bromide this end is hydrogen, and in borane it is boron. Hydrogen bromide does it in two steps, borane in one.
 :::
 
 There is a second reason, and it points the same way. Boron with its other groups is large, and hydrogen is small. At the end of the chain there is more room. How much each reason counts, a single experiment cannot tell you. That the two go together is why the result is so clean.

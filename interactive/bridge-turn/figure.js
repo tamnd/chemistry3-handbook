@@ -3,7 +3,7 @@
 chbFigure("bridge-turn", (function () {
   var S = chbSpace, W = 420, H = 270;
   var BRIDGE = { atoms: [["C", -0.75, 0, 0], ["C", 0.75, 0, 0], ["Br", 0, 1.96, 0], ["H", -1.22, -0.22, -0.96], ["H", -1.22, -0.22, 0.96], ["H", 1.22, -0.22, -0.96],
-      ["H", 1.22, -0.22, 0.96], ["Br", 1.35, -3, 0]],
+      ["H", 1.22, -0.22, 0.96], ["Br", 1.9, -3, 0]],
     bonds: [[0, 1, 1], [1, 2, 1], [2, 0, 1], [0, 3, 1], [0, 4, 1], [1, 5, 1], [1, 6, 1]] };
 
   function bond(v) {                                            // the angle between the eye and the bond of the two carbon atoms
@@ -23,7 +23,7 @@ chbFigure("bridge-turn", (function () {
         var p = S.place(at, o);
         return '<text class="lab" style="font-size:15px" text-anchor="middle" x="' + t.f2(p.x + 21) + '" y="' + t.f2(p.y - 11) + '">' + text + "</text>";
       }
-      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(S.molecule(BRIDGE, o, t.f2)) + sign([0, 1.96, 0], "+") + sign([1.35, -3, 0], "\u2212");
+      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(S.molecule(BRIDGE, o, t.f2)) + sign([0, 1.96, 0], "+") + sign([1.9, -3, 0], "\u2212");
     },
   };
 })());
