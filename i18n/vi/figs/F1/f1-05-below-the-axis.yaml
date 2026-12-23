@@ -1,0 +1,6 @@
+"current out of the cell (A)": "dòng điện ra khỏi pin (A)"
+"time (min)": "thời gian (min)"
+"lamp on": "đèn sáng"
+"off": "ngắt"
+"charger": "bộ sạc"
+"The current out of a cell over 60 minutes. For 30 minutes it is 0.40 ampere, a green box of 720 coulombs above the axis. For ten minutes it is zero. For 20 minutes it is minus 0.30 ampere, a red box of 360 coulombs below the axis. Above the graph stand three circuits: cell and lamp, an open switch, cell and charger with the current turned round.": "Dòng điện ra khỏi một pin trong 60 phút. Trong 30 phút, nó là 0,40 ampe, một ô màu xanh lá 720 culông ở trên trục. Trong mười phút, nó bằng không. Trong 20 phút, nó là âm 0,30 ampe, một ô màu đỏ 360 culông ở dưới trục. Phía trên đồ thị có ba mạch điện: pin và đèn, công tắc mở, pin và bộ sạc với dòng điện đổi chiều."

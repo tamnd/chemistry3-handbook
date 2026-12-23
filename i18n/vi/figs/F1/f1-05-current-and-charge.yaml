@@ -1,0 +1,5 @@
+"current (A)": "dòng điện (A)"
+"slope 0.18 C/s": "độ dốc 0,18 C/s"
+"charge that has passed (C)": "điện tích đã đi qua (C)"
+"time (min)": "thời gian (min)"
+"Two graphs over 40 minutes, one above the other. Above, the current falls from 0.50 to 0.01 ampere. The area of the first ten minutes is green, 190 coulombs. Below, the charge rises from zero towards a dashed line at 300 coulombs. At ten minutes it is 190 coulombs, and the tangent there has the slope 0.18 coulombs in each second.": "Hai đồ thị trong 40 phút, đồ thị này trên đồ thị kia. Trên: dòng điện giảm từ 0,50 xuống 0,01 ampe. Diện tích của mười phút đầu màu xanh lá, 190 culông. Dưới: điện tích tăng từ không, tiến đến một đường nét đứt ở 300 culông. Ở phút thứ mười, nó là 190 culông, và tiếp tuyến tại đó có độ dốc 0,18 culông mỗi giây."
