@@ -142,7 +142,7 @@ After 4.4 hours, with 54 percent of the start as B. An hour later it is 53 perce
 
 ::: solution exr:req-best-stop
 $k_1 = \ln 2/2.0 = 0.3466$ and $k_2 = \ln 2/5.0 = 0.1386$ per hour, so $r = k_2/k_1 = 0.40$. By @eq:req-tmax
-$$ t_\mathrm{max} = \frac{\ln 0.40}{0.1386 - 0.3466}\ \mathrm{h} = \frac{0.9163}{0.2079}\ \mathrm{h} = \qty{4.4}{h}. $$
+$$ t_\mathrm{max} = \frac{\ln \qty{0.40}{}}{\qty{0.1386}{} - \qty{0.3466}{}}\ \mathrm{h} = \frac{\qty{0.9163}{}}{\qty{0.2079}{}}\ \mathrm{h} = \qty{4.4}{h}. $$
 At this time A is $\mathrm{e}^{-0.3466 \times 4.406} = 0.217$, and B is $0.217/0.40 = 0.543$. After 5.4 hours @eq:req-chain gives 0.532. That is 2 percent less than the best, because a curve is flat near its top. The chemist can stop at any time from 3.1 to 6.0 hours and still gets 95 percent of the best amount.
 
 For the other order $t_\mathrm{max}$ does not change, by its symmetry. But now $r = 2.5$. A is $\mathrm{e}^{-0.1386 \times 4.406} = 0.543$, and B is $0.543/2.5 = 0.217$. The numbers of A and B have changed places too. When the wanted substance goes away faster than it comes, no clock will save it.
@@ -220,7 +220,7 @@ It is A → B → C with two equal constants, 0.050 per minute. The second tank 
 
 ::: solution exr:req-two-tanks
 In each minute $5.0/100 = 0.050$ of a tank is replaced. Let $m_1$ and $m_2$ be the masses of dye. Then
-$$ \frac{\mathrm{d}m_1}{\mathrm{d}t} = -0.050\,m_1, \qquad \frac{\mathrm{d}m_2}{\mathrm{d}t} = 0.050\,m_1 - 0.050\,m_2. $$
+$$ \frac{\mathrm{d}m_1}{\mathrm{d}t} = -\qty{0.050}{}\,m_1, \qquad \frac{\mathrm{d}m_2}{\mathrm{d}t} = \qty{0.050}{}\,m_1 - \qty{0.050}{}\,m_2. $$
 Nothing changes chemically here, but the equations do not know that. By @eq:req-equal $m_2 = 20\ \mathrm{g} \times kt\,\mathrm{e}^{-kt}$. The top is at $1/k = 20$ min, with $20/\mathrm{e} = 7.4$ g in 100 L.
 
 A tank of 50 L has $k_2 = 0.10$ per minute. The top is at $\ln 2/0.050 = 13.9$ min. By then the first tank has fallen to $20 \times \mathrm{e}^{-0.693} = 10$ g, and by @eq:req-top $m_2 = 10 \times 0.050/0.10 = 5.0$ g. In 50 L that is 0.10 g/L.
