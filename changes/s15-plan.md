@@ -1,0 +1,2 @@
+- Added: The working plan of volume S15, Moles and Equations: 12 chapters with their sections, worked numbers, figures, labs, problems and sources, and the milestone of a mass of gas that the reader foretells. The plan marks a short way for a reader of grade 8 and the pages that go one step further. Eight chapters can start at once.
+- Changed: The labs of S15 count coins and dry beans and no longer rice, every cup with gas stays open, and the sugar in a drink comes from printed densities.

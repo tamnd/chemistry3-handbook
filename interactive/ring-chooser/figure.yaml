@@ -1,0 +1,50 @@
+# I1, chapter 5. Does the ion fit the ring? The diameters of the holes and of the ions are Pedersen's, in ångström (refs/pedersen1987.yaml).
+# The still picture is figs/I1/i1-05-a-ring-that-chooses.py, ring-and-five-balls. Size is the first question only: the text shows
+# where this picture fails.
+inputs:
+  - key: ring
+    label: {en: "Oxygen atoms in the ring", vi: "Số nguyên tử oxygen trong vòng"}
+    min: 4
+    max: 6
+    step: 1
+    start: 6
+  - key: ion
+    label: {en: "Ion: 0 Li, 1 Na, 2 K, 3 Rb, 4 Cs", vi: "Ion: 0 Li, 1 Na, 2 K, 3 Rb, 4 Cs"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: wide
+    label: {en: "Diameter of the ion", vi: "Đường kính ion"}
+    unit: "Å"
+    digits: 2
+  - key: low
+    label: {en: "Hole, smallest", vi: "Lỗ, nhỏ nhất"}
+    unit: "Å"
+    digits: 1
+  - key: high
+    label: {en: "Hole, largest", vi: "Lỗ, lớn nhất"}
+    unit: "Å"
+    digits: 1
+say:
+  rattles:
+    en: "The ion is smaller than the hole. It rattles, and it cannot touch all the oxygen atoms at once."
+    vi: "Ion nhỏ hơn lỗ. Nó lắc lư và không thể chạm mọi nguyên tử oxygen cùng lúc."
+  sits:
+    en: "The ion lies in the range of the hole. It sits among the oxygen atoms."
+    vi: "Kích thước ion nằm trong khoảng của lỗ. Nó nằm gọn giữa các nguyên tử oxygen."
+  above:
+    en: "The ion is larger than the hole. It stands above the ring."
+    vi: "Ion lớn hơn lỗ. Nó nằm phía trên vòng."
+checks:
+  - in: {ring: 6, ion: 0}
+    out: {wide: 1.36, low: 2.6, high: 3.2, say: rattles}
+  - in: {ring: 6, ion: 2}
+    out: {wide: 2.66, low: 2.6, high: 3.2, say: sits}
+  - in: {ring: 6, ion: 4}
+    out: {wide: 3.34, low: 2.6, high: 3.2, say: above}
+  - in: {ring: 4, ion: 0}
+    out: {wide: 1.36, low: 1.2, high: 1.5, say: sits}
+  - in: {ring: 5, ion: 1}
+    out: {wide: 1.94, low: 1.7, high: 2.2, say: sits}

@@ -1,0 +1,12 @@
+key: pechtl2007
+type: article
+authors: [S. Pechtl, G. Schmitz, R. von Glasow]
+title: "Modelling iodide-iodate speciation in atmospheric aerosol: Contributions of inorganic and organic iodine chemistry"
+journal: Atmospheric Chemistry and Physics
+volume: 7
+number: 5
+year: 2007
+pages: 1381-1393
+doi: 10.5194/acp-7-1381-2007
+open: true
+note: "Read for its Table 1, which gives the constant of HOI with iodide in acid, 4.4e12 L2/(mol2 s), taken there from a paper of 1962, and an upper limit of about 5e9 L/(mol s). P4, Chapter 15, computes the fork of the clock with it."
