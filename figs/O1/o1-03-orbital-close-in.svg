@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure o1-03-orbital-close-in from figs/O1/o1-03-orbital-close-in.py, function close_in; fig:whe-close-in -->
-<metadata id="m3-figure">{"name": "o1-03-orbital-close-in", "source": "figs/O1/o1-03-orbital-close-in.py", "function": "close_in", "labels": ["fig:whe-close-in"], "sha256": "da8b43769abf0ebd9726e4dc1df484d4553aa95362bae3ec2eb875beabbcc031", "kind": "orbital", "alt": "On the left two curves against the distance from a carbon nucleus. The curve of the s orbital has a small hill near 0.1 angstrom, falls to zero and has a large hill near 0.9. The curve of the p orbital starts flat and has one hill near 0.65. On the right three round charts: the share of s is one half for the pair of ethyne, one third for ethene and one quarter for methane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-03-orbital-close-in", "source": "figs/O1/o1-03-orbital-close-in.py", "function": "close_in", "labels": ["fig:whe-close-in"], "sha256": "12c08c31af10feed99da12e254cbc2ee2b4b12da3360a46ed5df1a3293e46658", "kind": "orbital", "alt": "On the left two curves against the distance from a carbon nucleus. The curve of the s orbital has a small hill near 0.1 angstrom, falls to zero and has a large hill near 0.9. The curve of the p orbital starts flat and has one hill near 0.65. On the right three round charts: the share of s is one half for the pair of ethyne, one third for ethene and one quarter for methane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

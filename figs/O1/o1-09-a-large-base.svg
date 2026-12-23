@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.16pt" height="183.87pt" viewBox="0 0 331.16 183.87">
 <!-- figure o1-09-a-large-base from figs/O1/o1-09-a-large-base.py, function large_base; fig:eli-large-base -->
-<metadata id="m3-figure">{"name": "o1-09-a-large-base", "source": "figs/O1/o1-09-a-large-base.py", "function": "large_base", "labels": ["fig:eli-large-base"], "sha256": "b435d66bf714fdc9dc6f407db1e49a0f85ca2b9f7a94c1cce2474f3f084f2761", "kind": "molecule-3d", "alt": "Two pictures with balls as large as the room that the atoms take. Left, the ethoxide ion with its red oxygen atom at the inner hydrogen atom of the bromide, which is green. Right, the tert-butoxide ion, whose three methyl groups surround the oxygen atom, at an outer hydrogen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-a-large-base", "source": "figs/O1/o1-09-a-large-base.py", "function": "large_base", "labels": ["fig:eli-large-base"], "sha256": "b0ccc121d4c109b8d306d9a718f6783dcce3cc07c444ae8ba2afdbfa4efa1cf4", "kind": "molecule-3d", "alt": "Two pictures with balls as large as the room that the atoms take. Left, the ethoxide ion with its red oxygen atom at the inner hydrogen atom of the bromide, which is green. Right, the tert-butoxide ion, whose three methyl groups surround the oxygen atom, at an outer hydrogen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

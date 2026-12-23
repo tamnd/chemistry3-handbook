@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="231.92pt" viewBox="0 0 386.72 231.92">
 <!-- figure o1-11-once-twice-map from figs/O1/o1-11-once-twice-map.py, function once_twice; fig:cjg-once-twice -->
-<metadata id="m3-figure">{"name": "o1-11-once-twice-map", "source": "figs/O1/o1-11-once-twice-map.py", "function": "once_twice", "labels": ["fig:cjg-once-twice"], "sha256": "658ce4e50bff791aa304074f056402d0f68df272a181a72149f24bde160f4bc6", "kind": "structure", "alt": "Propyne on the left and three rows of arrows. With hydrogen: propene, then propane. With hydrogen bromide: 2-bromopropene, then 2,2-dibromopropane. With bromine: (E)-1,2-dibromopropene, then 1,1,2,2-tetrabromopropane."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-once-twice-map", "source": "figs/O1/o1-11-once-twice-map.py", "function": "once_twice", "labels": ["fig:cjg-once-twice"], "sha256": "404a41c0bef565794e9f63cd5904932dfd5e6cd9f3fe5afd751d4632a334ae8b", "kind": "structure", "alt": "Propyne on the left and three rows of arrows. With hydrogen: propene, then propane. With hydrogen bromide: 2-bromopropene, then 2,2-dibromopropane. With bromine: (E)-1,2-dibromopropene, then 1,1,2,2-tetrabromopropane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

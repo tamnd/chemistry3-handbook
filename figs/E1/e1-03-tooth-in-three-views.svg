@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure e1-03-tooth-in-three-views from figs/E1/e1-03-tooth-in-three-views.py, function views; fig:tee-views -->
-<metadata id="m3-figure">{"name": "e1-03-tooth-in-three-views", "source": "figs/E1/e1-03-tooth-in-three-views.py", "function": "views", "labels": ["fig:tee-views"], "sha256": "67cd721e5e695b4841ec177c1688d2429c283280effc9ff19959675f694a14c8", "kind": "three-views", "alt": "What you see: a white tooth. What the particles do: calcium, phosphate and hydroxide ions lie side by side in a crystal. What the symbols say: Ca5(PO4)3OH, with ten plus charges and ten minus charges."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-tooth-in-three-views", "source": "figs/E1/e1-03-tooth-in-three-views.py", "function": "views", "labels": ["fig:tee-views"], "sha256": "b2e0508bee80510f209ce1843b23b3f1ffd7bb03846de30aaa4dfd6a19e6b7cc", "kind": "three-views", "alt": "What you see: a white tooth. What the particles do: calcium, phosphate and hydroxide ions lie side by side in a crystal. What the symbols say: Ca5(PO4)3OH, with ten plus charges and ten minus charges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
