@@ -17,11 +17,11 @@ ACETONE = shape("propanone", "CC(=O)C", [(-S, -0.5), (0, 0), (0, 1), (S, -0.5)])
 def out(c):
     page(c, FULL, H)
     y, x = 2.6, 0.3
-    _, e = frame(c, M, 1, x, y, pin=2, bond=0.95)
+    _, e = frame(c, M, 1, x, y, pin=2, bond=0.95, letters=(5,))
     say(c, (x + e) / 2, 0.4, "a ring of six", "mutedtext")
     molecules.reaction_arrow(c, (e + 0.3, y + 0.1), "->", 0.9)
     x = e + 1.5
-    _, e = frame(c, M, 2, x, y, pin=2, bond=0.95)
+    _, e = frame(c, M, 2, x, y, pin=2, bond=0.95, letters=(5,))
     say(c, (x + e) / 2, 0.4, r"enol and \(\mathrm{CO_2}\)", "mutedtext")
     molecules.reaction_arrow(c, (e + 0.3, y + 0.1), "<=>", 0.9)
     middle(c, ACETONE, 12.1, y + 0.2, 0.95)

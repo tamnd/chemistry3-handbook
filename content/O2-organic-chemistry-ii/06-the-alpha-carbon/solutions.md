@@ -69,12 +69,12 @@ The dione can lose an H from the middle, and then the C=C stands between the C(O
 :::
 
 ::: answer exr:alp-share-from-constant
-1. $+111$ kJ/mol. 2. 0.33, less than one molecule. 3. $K_\mathrm{E} = 0.031$ and $+8.6$ kJ/mol.
+1. $+111$ kJ/mol. 2. About 0.3, a third of a molecule. 3. $K_\mathrm{E} = 0.031$ and $+8.6$ kJ/mol.
 :::
 
 ::: solution exr:alp-share-from-constant
 1. $\log_{10}(4 \times 10^{-20}) = -19.4$, and $19.4 \times 5.71 = 111$.
-2. $8.1 \times 10^{18} \times 4 \times 10^{-20} = 0.33$. A third of a molecule does not exist. The number is a mean over time: in one moment out of three there is an enol somewhere in the milligram, and in the other two there is none.
+2. $8.1 \times 10^{18} \times 4 \times 10^{-20} \approx 0.3$. A third of a molecule does not exist. The number is a mean over time: in one moment out of three there is an enol somewhere in the milligram, and in the other two there is none.
 3. $0.03/0.97 = 0.031$. The logarithm is $-1.51$, and $1.51 \times 5.71 = 8.6$.
 
 Compare question 1 with ethanal, 35.6 kJ/mol. The ester pays three times as much. It loses the push of its second oxygen atom into C=O, and an enol has no C=O to push into.

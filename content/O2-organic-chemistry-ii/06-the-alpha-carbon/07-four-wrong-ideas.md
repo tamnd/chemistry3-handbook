@@ -25,5 +25,5 @@ It takes one of the three of $\ce{CH3}$. The bond of the H atom in CHO is not be
 ::: misconception mis:alp-small-share (A small share is not a slow or a useless one)
 Only one molecule of ethanal in 1.7 million is an enol. Can a reaction that needs the enol be of any use?
 
-Yes. The share tells how many there are at *one moment*. When one is used up, another one forms. All molecules can go through a state in which there is never more than one in a million. What counts for the speed is how fast new ones form, and this is a rate and not a share. The acetone of @sec:alp-deuterium gets all its hydrogen atoms changed in this way, though there is almost no enolate in the glass at any time.
+Yes. The share tells how many there are at *one moment*. When one is used up, another one forms. All molecules can go through a state in which there is never more than one in a million. What counts for the speed is how fast new ones form, and this is a rate and not a share. The pentan-3-one of @sec:alp-deuterium gets all four alpha hydrogen atoms changed in this way, though there is almost no enolate in the glass at any time.
 :::

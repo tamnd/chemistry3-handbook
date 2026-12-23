@@ -15,7 +15,7 @@ FLAT = shape("the enolate", "CC1=C([O-])CCCC1", [ME, C2, C1, O, C6, C5, C4, C3])
 
 
 @figure("o2-06-hand-gets-lost", size=(FULL, H), aspect="auto", kind="structure",
-        alt="Left, (R)-2-methylcyclohexan-1-one with the methyl group on a wedge and the H atom behind. In the middle the flat enolate with C=C at the same carbon atom and O minus. Two arrows go to the right. "
+        alt="Left, (R)-2-methylcyclohexan-1-one with the methyl group on a wedge and the H atom behind. In the middle the flat enolate with C=C at the same carbon atom and O minus. Two arrows go to the right, each with the words one half. "
             "The upper one, with the proton from behind, gives the (R) ketone again. The lower one, with the proton from the front, gives the (S) ketone, with the methyl group behind.")
 def hand(c):
     page(c, FULL, H)
@@ -31,6 +31,7 @@ def hand(c):
         yy = y + 1.95 * s - (0.1 if s == 1 else 0.05)
         c.path([(7.75, y - 0.1 + 0.25 * s), (9.75, y - 0.1 + 1.3 * s)], color=colour, width=1.2, arrow="->")
         say(c, 8.35 if s == 1 else 8.1, y - 0.1 + 1.45 * s, words, colour)
+        say(c, 9.4, y - 0.1 + 0.42 * s, "one half", "mutedtext")
         d = middle(c, m, 11.2, yy, b)
         halo(c, d.atom(2), colour, 0.22)
         say(c, 12.75, yy, rf"\textbf{{(\textit{{{name}}})}}", colour)

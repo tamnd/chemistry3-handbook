@@ -9,7 +9,7 @@ The bottle of the opening holds two substances that turn into each other. In thi
 @fig:alp-three-views has the two forms of ethanal. In the *keto form* the hydrogen atom is on the alpha carbon, and there is a C=O bond. In the *enol form* the hydrogen atom is on oxygen, and there is a C=C bond. The word *enol* says what it is: *-en-* for the double bond and *-ol* for the OH.
 
 ::: figure fig:alp-three-views {fig=o2-06-three-views-enol width=1}
-Three views of one liquid. The eye sees a clear liquid at rest. The molecules change all the time. The equation has two arrows, for the change goes both ways.
+Three views of one liquid. The eye sees a clear liquid at rest. The molecules change all the time. The middle view has one enol so that you can see it. In a real glass it is one molecule in 1.7 million. The equation has two arrows, for the change goes both ways.
 :::
 
 ::: definition def:alp-tautomers (Tautomers) {lean="none: a definition, with nothing to prove"}

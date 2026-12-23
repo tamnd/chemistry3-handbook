@@ -12,7 +12,7 @@ MARKS = ((5, "\\alpha", CENTRE), (6, "\\beta", IN), (7, "\\gamma", OUT), (2, "\\
 
 
 @figure("o2-06-alpha-beta-gamma", size=(FULL, H), aspect="auto", kind="structure",
-        alt="The skeleton of heptan-3-one. The carbon atom of C=O has no letter. To the right of it the carbon atoms have the letters alpha, beta and gamma, and the last one has none. To the left of it they have alpha and beta. Two arrows go outward from C=O.")
+        alt="The skeleton of heptan-3-one. The carbon atom of C=O has no letter. To the right of it the carbon atoms have the letters alpha, beta and gamma, and the last one has none. To the left of it they have alpha and beta. Below C=O stand the words count from here, and two arrows go outward from them.")
 def greek(c):
     page(c, FULL, H)
     d = middle(c, M, 6.73, 2.55, 1.2)
@@ -22,8 +22,7 @@ def greek(c):
         c.circle(p, 0.09, color=None, fill=ink)
         c.label(p + (0, 0.42 * up), words, pos="center", color=ink)
     mid = d.atom(3)
-    say(c, mid[0] + 0.28, mid[1] + 0.55, "begin here", "mutedtext", "right")
     y = 0.55
-    c.arrow((mid[0] + 0.5, y), (d.atom(8)[0], y), color="muted", width=0.9)
-    c.arrow((mid[0] - 0.5, y), (d.atom(1)[0], y), color="muted", width=0.9)
-    say(c, mid[0], y, "C=O", "mutedtext")
+    c.arrow((mid[0] + 1.3, y), (d.atom(8)[0], y), color="muted", width=0.9)
+    c.arrow((mid[0] - 1.3, y), (d.atom(1)[0], y), color="muted", width=0.9)
+    say(c, mid[0], y, "count from here", "mutedtext")
