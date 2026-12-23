@@ -1205,7 +1205,7 @@
     vi: tần số va chạm
   forms:
     en: [collision frequencies]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/01-one-molecule-on-its-way
   prerequisites: [rate-constant]
 - id: steric-factor
   term:
@@ -1213,7 +1213,7 @@
     vi: thừa số không gian
   forms:
     en: [steric factors]
-  home: P4/07-counting-collisions
+  home: P4/07-counting-collisions/04-the-steric-factor
   prerequisites: [collision-frequency, activation-energy]
 - id: eyring-equation
   term:
