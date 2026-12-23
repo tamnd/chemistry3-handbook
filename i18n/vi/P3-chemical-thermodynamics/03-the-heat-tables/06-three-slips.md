@@ -13,7 +13,7 @@ Hai mẫu cháy trong hai bình thép. Nhiệt kế thứ nhất tăng 3 K, nhi�
 
 Bạn không nói được. Trong tích ở @eq:tab-rise, độ tăng chỉ là một nửa. Nếu thùng thứ nhất chứa 1 L nước và thùng thứ hai chứa 3 L, mẫu thứ hai đã toả gấp đôi. Với các *phần* của nhiệt cũng vậy: nhiệt kế không cho bạn biết chín phần mười đã đi vào nước (@sec:tab-room). Trước hết hãy hỏi cái gì ấm lên, và một kelvin của nó tốn bao nhiêu.
 
-Chỗ nhầm này còn một nửa nữa. Hỏi nhiệt ở đâu ra, nhiều người đáp: "từ những liên kết bị phá". Phá một liên kết thì lúc nào cũng tốn năng lượng. @fig:tab-bonds có cuốn sổ của hydrogen khi cháy. Hai tác giả đã xem bài viết của 207 sinh viên về nhiệt trong dung dịch. Phần lớn khó khăn nằm ở điểm này: nhiệt là kết quả sau cùng của những liên kết bị phá và những liên kết hình thành [@greenbowe2003, abstract]. (Chúng tôi chỉ đọc phần tóm tắt.) P2 đã gặp chỗ nhầm này với ngọn lửa methane (@mis:hea-breaking-pays).
+Chỗ nhầm này còn một nửa nữa. Hỏi nhiệt ở đâu ra, nhiều người đáp: "từ những liên kết bị phá". Phá một liên kết thì lúc nào cũng tốn năng lượng. @fig:tab-bonds có cuốn sổ của hydrogen khi cháy. Hai tác giả đã xem bài viết của 207 sinh viên về nhiệt trong dung dịch. Phần lớn khó khăn nằm ở điểm này: nhiệt là kết quả sau cùng của những liên kết bị phá và những liên kết hình thành [@greenbowe2003]. (Chúng tôi chỉ đọc phần tóm tắt.) P2 đã gặp chỗ nhầm này với ngọn lửa methane (@mis:hea-breaking-pays).
 :::
 
 ::: figure fig:tab-bonds {fig=p3-03-misconception-bond-gives width=0.9}
@@ -25,7 +25,7 @@ Phá thì tốn, hình thành thì được trả lại. Hai mol hydrogen và m�
 
 Sai hai chỗ. Số −385 không nằm trong acid. Nó là bước từ các đơn chất đến acid, và có người đã chọn số không cho các đơn chất (@sec:tab-zero). Chọn mốc khác thì cũng acid ấy có con số khác. Thứ hai, nhiệt không phải là một thứ mà chất chứa bên trong. Nhiệt là cái đi qua ranh giới trong lúc có chuyện xảy ra. Một chất có trạng thái, và cùng với trạng thái là một enthalpy mà không ai cho được giá trị tuyệt đối. Chỉ đo được phần thay đổi.
 
-Hai nhà nghiên cứu ở Thuỵ Điển đã hỏi sinh viên của hai trường đại học xem enthalpy là gì, trong ba nghiên cứu nhỏ [@nilsson2014, abstract]. (Chúng tôi chỉ đọc phần tóm tắt.) Nếu bạn thấy khó nói thì cũng có nhiều người như bạn. Cách này giúp được: hãy nói "biến thiên enthalpy *của phản ứng này*", và lần nào cũng nêu điểm đầu và điểm cuối.
+Hai nhà nghiên cứu ở Thuỵ Điển đã hỏi sinh viên của hai trường đại học xem enthalpy là gì, trong ba nghiên cứu nhỏ [@nilsson2014]. (Chúng tôi chỉ đọc phần tóm tắt.) Nếu bạn thấy khó nói thì cũng có nhiều người như bạn. Cách này giúp được: hãy nói "biến thiên enthalpy *của phản ứng này*", và lần nào cũng nêu điểm đầu và điểm cuối.
 :::
 
 ::: misconception mis:tab-one-number (Nhiệt của phản ứng không phải là một con số cho mọi nhiệt độ)

@@ -21,7 +21,7 @@ Hãy đi từ bình kín sang bình hở, hoặc ngược lại. Nước ở đ�
 :::
 
 ::: exercise exr:tab-crisps {level=1 kind=context}
-Một gói khoai tây chiên, nhãn hiệu do chúng tôi đặt ra, có trong 100 g: chất béo 33 g, carbohydrate 52 g, protein 6 g, chất xơ 4 g. Các hệ số ở @fig:tab-label.
+Một gói khoai tây lát chiên giòn, nhãn hiệu do chúng tôi đặt ra, có trong 100 g: chất béo 33 g, carbohydrate 52 g, protein 6 g, chất xơ 4 g. Các hệ số ở @fig:tab-label.
 
 1. Trên gói phải ghi bao nhiêu kcal và bao nhiêu kJ?
 2. Bao nhiêu phần năng lượng đến từ chất béo?
