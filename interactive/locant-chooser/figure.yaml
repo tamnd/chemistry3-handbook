@@ -26,10 +26,10 @@ readout:
 say:
   lower:
     en: "This set is {first}, {second}, {third}. From the other end it is {of}, {os}, {ot}. The first pair that differs says: this direction is right."
-    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}. Cặp khác nhau đầu tiên cho biết hướng này đúng."
+    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}. Cặp khác nhau đầu tiên cho biết chiều này đúng."
   higher:
     en: "This set is {first}, {second}, {third}. From the other end it is {of}, {os}, {ot}, and that set is lower at the first difference. Turn round."
-    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}, thấp hơn ở chỗ khác nhau đầu tiên. Hãy đổi hướng."
+    vi: "Bộ này là {first}, {second}, {third}. Từ đầu kia là {of}, {os}, {ot}, thấp hơn ở chỗ khác nhau đầu tiên. Hãy đếm theo chiều kia."
 # By hand: a number k from the left is n + 1 - k from the right. 2,2,4 of 5 gives 4,4,2; 3,5,5 of 7 gives 5,3,3; 2,7,8 of 10
 # gives 9,4,3.
 checks:
