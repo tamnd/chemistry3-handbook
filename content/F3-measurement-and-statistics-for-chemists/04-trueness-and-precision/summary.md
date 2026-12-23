@@ -7,7 +7,7 @@ The rod had 0.0678 ± 0.0003 percent of magnesium at the end of Chapter 3. Now i
 - *Two questions.* How close do the readings lie to each other? That is the precision, and $s$ answers it (@def:tru-precision). How close does their mean lie to the true value? That is the trueness, and the readings by themselves do not answer it (@def:tru-trueness).
 - *The search.* A second group of readings can show a bias, if the bias counts differently in it: a known value, a blank, a known addition, two things and their sum, another method. Each test is blind to something. Three ways to take nitrogen from the air agree, and all three weigh the argon.
 - *The order.* Write down the time. What you want to compare belongs in the same round. A, B, A takes a steady drift out, and shuffled cards turn any drift into scatter.
-- *The signs.* If nothing changed, first and second result win equally often. 38 against 8 comes by chance once in 108 000 times.
+- *The signs.* If nothing changed, first and second result win equally often. 38 against 8 comes by chance once in 108,000 times.
 - *The size of $s$.* It depends on what was allowed to change: nothing, the day, or the whole laboratory. So a report has to say it.
 
 And when you have found a bias? @fig:tru-summary-map has the four ways, the best one first.
