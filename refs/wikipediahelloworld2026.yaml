@@ -1,0 +1,11 @@
+key: wikipediahelloworld2026
+type: web
+title: "\"Hello, World!\" program"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program"
+accessed: 2026-12-23
+open: true
+note: "Where the custom comes from that a first program prints a greeting: a tutorial by Brian Kernighan and the book on C of 1978."
+uses:
+  F5/01: "The custom of the first program."
