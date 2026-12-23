@@ -1,11 +1,14 @@
 """F5, Chapter 11, the opening and the first figure: a line of letters, its rings, caffeine three times, ethanol three times."""
 
+import dataclasses
+
 from _f5_11 import CAFFEINE, CHOLESTEROL, FINE, RAW, STRUT, Graph, card, layout, net, page, pairs, put, tags, tt
 
 from chb.figlib import FULL, figure, models, molecules, style, table
 from chb.figlib import chem as ch
 
 ROUND = molecules.structure("structures/cholesterol.yaml")
+FLAT = dataclasses.replace(ROUND, atoms=[dataclasses.replace(a, stereo=()) for a in ROUND.atoms])  # the line has no hands
 WAKE = molecules.structure("structures/caffeine.yaml")
 WINE = molecules.structure("structures/ethanol.yaml")
 
@@ -20,36 +23,36 @@ def opening(c):
     pitch = 13.0 / 47
     for k, ch_ in enumerate(CHOLESTEROL):
         c.text((0.23 + (k + 0.5) * pitch, 6.22), tt(ch_))
-    molecules.skeletal(c, ROUND, (9.26, 0.96), bond=0.95)
+    molecules.skeletal(c, FLAT, (9.26, 0.96), bond=0.95)
 
 
 @figure("f5-11-three-views-caffeine", size=(FULL, 2.95), panels=3, kind="three-views",
         alt="Three views of caffeine. What you see: a closed jar with white powder and a label. What the particles do: a model of one molecule with 24 atoms, two rings side by side. What the "
             "symbols say: the list of 14 atoms besides hydrogen and the list of 15 bonds as pairs of numbers, with the formula below.")
 def three_views(see, do, symbols):
-    w, h = 4.36, 5.9
+    w, h = 4.12, 5.9
     ch.three_views(see, do, symbols, frame=False)
     for c in (see, do, symbols):
         c.view(0, w, 0, h)
         c.path([(0, 0), (w, 0), (w, h), (0, h)], color="light", width=style.AXIS, closed=True, layer=0)
         c.fixed = 0
-    see.rounded_rect(0.95, 1.3, 3.41, 4.6, 0.3, color="ink", width=1.1, fill="#F8FAFC")
-    see.polygon([(1.03, 1.55), (1.25, 1.38), (3.11, 1.38), (3.33, 1.55), (3.33, 3.6), (2.7, 3.75), (2.1, 3.62), (1.5, 3.78), (1.03, 3.65)], fill="#E9ECEF", color="muted", width=0.7)
-    see.rounded_rect(0.85, 4.6, 3.51, 5.1, 0.1, color="ink", width=1.0, fill="#94A3B8")
-    see.rounded_rect(1.3, 1.95, 3.06, 2.85, 0.08, color="muted", width=0.7, fill="white")
-    see.text((2.18, 2.4), STRUT + "caffeine")
-    see.text((2.18, 0.6), STRUT + "a white powder")
-    models.molecule(do, WAKE, 0, 0, scale=0.5, at=(2.18, 3.1))
-    do.text((2.18, 0.6), STRUT + "one molecule")
+    see.rounded_rect(0.83, 1.3, 3.29, 4.6, 0.3, color="ink", width=1.1, fill="#F8FAFC")
+    see.polygon([(0.91, 1.55), (1.13, 1.38), (2.99, 1.38), (3.21, 1.55), (3.21, 3.6), (2.58, 3.75), (1.98, 3.62), (1.38, 3.78), (0.91, 3.65)], fill="#E9ECEF", color="muted", width=0.7)
+    see.rounded_rect(0.73, 4.6, 3.39, 5.1, 0.1, color="ink", width=1.0, fill="#94A3B8")
+    see.rounded_rect(1.18, 1.95, 2.94, 2.85, 0.08, color="muted", width=0.7, fill="white")
+    see.text((2.06, 2.4), STRUT + "caffeine")
+    see.text((2.06, 0.6), STRUT + "a white powder")
+    models.molecule(do, WAKE, 0, 0, scale=0.42, at=(2.06, 3.1))
+    do.text((2.06, 0.6), STRUT + "one molecule")
     g = Graph(CAFFEINE)
-    symbols.text((0.75, 5.4), STRUT + "atoms")
-    symbols.text((2.95, 5.4), STRUT + "bonds")
+    symbols.text((0.85, 5.4), STRUT + "atoms")
+    symbols.text((2.94, 5.4), STRUT + "bonds")
     for k, s in enumerate(g.atoms):
-        symbols.text((0.45 + 0.7 * (k // 7), 4.85 - 0.5 * (k % 7)), tt(f"{k + 1:2d} {s}"), size=FINE)
+        symbols.text((0.40 + 0.94 * (k // 7), 4.85 - 0.49 * (k % 7)), tt(f"{k + 1:2d} {s}"), size=FINE)
     for k, (a, b) in enumerate(pairs(g)):
-        symbols.text((1.98 + 0.78 * (k // 5), 4.85 - 0.5 * (k % 5)), tt(f"{a},{b}"), size=FINE)
+        symbols.text((2.56 + 0.92 * (k // 8), 4.85 - 0.49 * (k % 8)), tt(f"{a},{b}"), size=FINE)
     assert g.formula() == "C8H10N4O2"
-    symbols.label((2.18, 0.6), r"\mathrm{C_8H_{10}N_4O_2}", pos="center")
+    symbols.label((2.06, 0.6), r"\mathrm{C_8H_{10}N_4O_2}", pos="center")
 
 
 @figure("f5-11-drawing-graph-table", size=(FULL, 1.95), kind="drawing",

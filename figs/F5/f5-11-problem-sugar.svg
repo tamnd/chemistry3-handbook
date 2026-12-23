@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure f5-11-problem-sugar from figs/F5/f5-11-lab.py, function sugar; fig:gph-problem-sugar -->
-<metadata id="m3-figure">{"name": "f5-11-problem-sugar", "source": "figs/F5/f5-11-lab.py", "function": "sugar", "labels": ["fig:gph-problem-sugar"], "sha256": "9c1b28773ef633a3ea5731716f3dcfc3a46e228ac0478e00ce0c657b60736f15", "kind": "drawing", "alt": "Sucrose as numbered discs and lines, without hydrogens. A ring of five on one side with the atoms 3, 4, 5, 20 and 22, and a ring of six on the other side with the atoms 9, 10, 11, 14, 16 and 18. The oxygen 8 joins atom 5 to atom 9."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-problem-sugar", "source": "figs/F5/f5-11-lab.py", "function": "sugar", "labels": ["fig:gph-problem-sugar"], "sha256": "1636fc1e4840be4d037e236facf2279c1322c292b99d2a753e0e0c0bfc2dbaf4", "kind": "drawing", "alt": "Sucrose as numbered discs and lines, without hydrogens. A ring of five on one side with the atoms 3, 4, 5, 20 and 22, and a ring of six on the other side with the atoms 9, 10, 11, 14, 16 and 18. The oxygen 8 joins atom 5 to atom 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -186,59 +186,59 @@
 <use xlink:href="#glyph-0-10" x="126.464" y="118.007"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="144.074" y="87.424"/>
-<use xlink:href="#glyph-0-11" x="148.229" y="87.424"/>
+<use xlink:href="#glyph-0-2" x="146.193" y="86.181"/>
+<use xlink:href="#glyph-0-11" x="150.347" y="86.181"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="97.892" y="72.142"/>
-<use xlink:href="#glyph-0-2" x="102.046" y="72.142"/>
+<use xlink:href="#glyph-0-2" x="95.773" y="70.927"/>
+<use xlink:href="#glyph-0-2" x="99.928" y="70.927"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="97.892" y="41.56"/>
-<use xlink:href="#glyph-0-3" x="102.046" y="41.56"/>
+<use xlink:href="#glyph-0-2" x="95.773" y="40.345"/>
+<use xlink:href="#glyph-0-3" x="99.928" y="40.345"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="144.074" y="26.215"/>
-<use xlink:href="#glyph-0-4" x="148.229" y="26.215"/>
+<use xlink:href="#glyph-0-2" x="146.193" y="25"/>
+<use xlink:href="#glyph-0-4" x="150.347" y="25"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="71.396" y="98.815"/>
-<use xlink:href="#glyph-0-5" x="75.551" y="98.815"/>
+<use xlink:href="#glyph-0-2" x="69.278" y="100.03"/>
+<use xlink:href="#glyph-0-5" x="73.433" y="100.03"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="44.901" y="72.115"/>
-<use xlink:href="#glyph-0-6" x="49.056" y="72.115"/>
+<use xlink:href="#glyph-0-2" x="42.783" y="70.901"/>
+<use xlink:href="#glyph-0-6" x="46.937" y="70.901"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="71.396" y="118.015"/>
-<use xlink:href="#glyph-0-7" x="75.551" y="118.015"/>
+<use xlink:href="#glyph-0-2" x="69.278" y="116.801"/>
+<use xlink:href="#glyph-0-7" x="73.433" y="116.801"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="44.901" y="144.685"/>
-<use xlink:href="#glyph-0-8" x="49.056" y="144.685"/>
+<use xlink:href="#glyph-0-2" x="42.783" y="145.899"/>
+<use xlink:href="#glyph-0-8" x="46.937" y="145.899"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="97.892" y="144.68"/>
-<use xlink:href="#glyph-0-9" x="102.046" y="144.68"/>
+<use xlink:href="#glyph-0-2" x="95.773" y="145.895"/>
+<use xlink:href="#glyph-0-9" x="99.928" y="145.895"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="107.749" y="180.967"/>
-<use xlink:href="#glyph-0-10" x="111.904" y="180.967"/>
+<use xlink:href="#glyph-0-2" x="107.749" y="183.396"/>
+<use xlink:href="#glyph-0-10" x="111.904" y="183.396"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="205.877" y="161.204"/>
-<use xlink:href="#glyph-0-11" x="210.032" y="161.204"/>
+<use xlink:href="#glyph-0-3" x="207.205" y="163.238"/>
+<use xlink:href="#glyph-0-11" x="211.359" y="163.238"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="178.704" y="188.046"/>
-<use xlink:href="#glyph-0-2" x="182.859" y="188.046"/>
+<use xlink:href="#glyph-0-3" x="177.49" y="190.164"/>
+<use xlink:href="#glyph-0-2" x="181.644" y="190.164"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="241.1" y="145.535"/>
-<use xlink:href="#glyph-0-3" x="245.255" y="145.535"/>
+<use xlink:href="#glyph-0-3" x="243.445" y="144.913"/>
+<use xlink:href="#glyph-0-3" x="247.6" y="144.913"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="258.218" y="179.677"/>
-<use xlink:href="#glyph-0-4" x="262.372" y="179.677"/>
+<use xlink:href="#glyph-0-3" x="259.856" y="181.485"/>
+<use xlink:href="#glyph-0-4" x="264.011" y="181.485"/>
 </g>
 </svg>

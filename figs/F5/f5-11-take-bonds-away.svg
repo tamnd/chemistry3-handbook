@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure f5-11-take-bonds-away from figs/F5/f5-11-rings.py, function away; fig:gph-take-away -->
-<metadata id="m3-figure">{"name": "f5-11-take-bonds-away", "source": "figs/F5/f5-11-rings.py", "function": "away", "labels": ["fig:gph-take-away"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "Left, naphthalene with ten atoms and eleven bonds. Right, the same atoms, and two bonds are taken away: the bond from 1 to 10 and the common side from 4 to 9. Broken orange lines with crosses stand at their places. The ten atoms still hang together on nine bonds."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-take-bonds-away", "source": "figs/F5/f5-11-rings.py", "function": "away", "labels": ["fig:gph-take-away"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "Left, naphthalene with ten atoms and eleven bonds. Right, the same atoms, and two bonds are taken away: the bond from 1 to 10 and the common side from 4 to 9. Broken orange lines with crosses stand at their places. The ten atoms still hang together on nine bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -199,8 +199,8 @@
 <use xlink:href="#glyph-0-9" x="79.059" y="86.137"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="113.018" y="118.48"/>
-<use xlink:href="#glyph-0-10" x="117.178" y="118.48"/>
+<use xlink:href="#glyph-0-1" x="113.018" y="120.913"/>
+<use xlink:href="#glyph-0-10" x="117.178" y="120.913"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="37.179" y="139.482"/>
@@ -351,8 +351,8 @@
 <use xlink:href="#glyph-0-9" x="263.215" y="86.137"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="297.174" y="118.48"/>
-<use xlink:href="#glyph-0-10" x="301.335" y="118.48"/>
+<use xlink:href="#glyph-0-1" x="297.174" y="120.913"/>
+<use xlink:href="#glyph-0-10" x="301.335" y="120.913"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="223.388" y="139.482"/>

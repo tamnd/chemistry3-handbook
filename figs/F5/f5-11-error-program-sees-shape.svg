@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-11-error-program-sees-shape from figs/F5/f5-11-space.py, function shape; fig:gph-program-sees -->
-<metadata id="m3-figure">{"name": "f5-11-error-program-sees-shape", "source": "figs/F5/f5-11-space.py", "function": "shape", "labels": ["fig:gph-program-sees"], "sha256": "5923b3613ff88c7fed8e838885394d924939d4a7d4b218f670360df2acb0ef68", "kind": "drawing", "alt": "Left, six carbon discs joined in a ring, but one is pulled far to the right, so that two long lines run to it and it looks like no ring. The program says 6 minus 6 plus 1 is 1. Right, seven discs in a chain that is bent round until its two ends lie on each other. No bond joins the ends. It looks closed, and the program says 6 minus 7 plus 1 is 0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-error-program-sees-shape", "source": "figs/F5/f5-11-space.py", "function": "shape", "labels": ["fig:gph-program-sees"], "sha256": "9da981d145cbbb4e428c208a4882793b2e5d16fc9f672330348190763b8069de", "kind": "drawing", "alt": "Left, six carbon discs joined in a ring, but one is pulled far to the right, so that two long lines run to it and it looks like no ring. The program says 6 minus 6 plus 1 is 1. Right, seven discs in a chain that is bent round until its two ends lie on each other. No bond joins the ends. It looks closed, and the program says 6 minus 7 plus 1 is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

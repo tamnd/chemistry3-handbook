@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.15pt" height="189.85pt" viewBox="0 0 361.15 189.85">
 <!-- figure f5-11-branch-on-the-pile from figs/F5/f5-11-reading.py, function branch; fig:gph-branch -->
-<metadata id="m3-figure">{"name": "f5-11-branch-on-the-pile", "source": "figs/F5/f5-11-reading.py", "function": "branch", "labels": ["fig:gph-branch"], "sha256": "e0726267184545b04a8bdeeb45cb52ba4b592bcf3ab0073d7e9d78c895218b88", "kind": "drawing", "alt": "The line CC(C)=O in five pictures. One: two atoms, the finger on atom 2, an empty pile. Two: after the opening bracket the number of atom 2 lies on the pile. Three: atom 3 hangs on atom 2 and has the finger. Four: after the closing bracket the pile is empty and the finger is back on atom 2. Five: the oxygen, atom 4, is joined to atom 2 by a double bond."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-branch-on-the-pile", "source": "figs/F5/f5-11-reading.py", "function": "branch", "labels": ["fig:gph-branch"], "sha256": "03eb6462a596ccdc4c583391f26be93bed7c1167a1227883d7474f01c246a316", "kind": "drawing", "alt": "The line CC(C)=O in five pictures. One: two atoms, the finger on atom 2, an empty pile. Two: after the opening bracket the number of atom 2 lies on the pile. Three: atom 3 hangs on atom 2 and has the finger. Four: after the closing bracket the pile is empty and the finger is back on atom 2. Five: the oxygen, atom 4, is joined to atom 2 by a double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="343.12pt" height="72.07pt" viewBox="0 0 343.12 72.07">
 <!-- figure f5-11-problem-broken-line from figs/F5/f5-11-lab.py, function broken; fig:gph-problem-broken -->
-<metadata id="m3-figure">{"name": "f5-11-problem-broken-line", "source": "figs/F5/f5-11-lab.py", "function": "broken", "labels": ["fig:gph-problem-broken"], "sha256": "9c1b28773ef633a3ea5731716f3dcfc3a46e228ac0478e00ce0c657b60736f15", "kind": "drawing", "alt": "The line CC1CCC(C(C)C)C(O)C in 18 boxes with the places 1 to 18 under them."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-problem-broken-line", "source": "figs/F5/f5-11-lab.py", "function": "broken", "labels": ["fig:gph-problem-broken"], "sha256": "1636fc1e4840be4d037e236facf2279c1322c292b99d2a753e0e0c0bfc2dbaf4", "kind": "drawing", "alt": "The line CC1CCC(C(C)C)C(O)C in 18 boxes with the places 1 to 18 under them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

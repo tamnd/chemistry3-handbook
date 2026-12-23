@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="221.12pt" viewBox="0 0 367.64 221.12">
 <!-- figure f5-11-answer-sugar from figs/F5/f5-11-lab.py, function answer; fig:gph-answer-sugar -->
-<metadata id="m3-figure">{"name": "f5-11-answer-sugar", "source": "figs/F5/f5-11-lab.py", "function": "answer", "labels": ["fig:gph-answer-sugar"], "sha256": "9c1b28773ef633a3ea5731716f3dcfc3a46e228ac0478e00ce0c657b60736f15", "kind": "drawing", "alt": "The table of neighbours of the 23 atoms of sucrose in three columns. For example 5 C has 4, 6 and 8 and one more ring atom, 8 O has 5 and 9, 9 C has 8, 10 and 18. Below stands: 48 entries for 24 bonds."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-answer-sugar", "source": "figs/F5/f5-11-lab.py", "function": "answer", "labels": ["fig:gph-answer-sugar"], "sha256": "1636fc1e4840be4d037e236facf2279c1322c292b99d2a753e0e0c0bfc2dbaf4", "kind": "drawing", "alt": "The table of neighbours of the 23 atoms of sucrose in three columns. For example 5 C has 4, 6 and 8 and one more ring atom, 8 O has 5 and 9, 9 C has 8, 10 and 18. Below stands: 48 entries for 24 bonds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

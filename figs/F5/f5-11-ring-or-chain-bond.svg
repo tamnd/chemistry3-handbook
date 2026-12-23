@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-11-ring-or-chain-bond from figs/F5/f5-11-rings.py, function ring_or_chain; fig:gph-ring-or-chain -->
-<metadata id="m3-figure">{"name": "f5-11-ring-or-chain-bond", "source": "figs/F5/f5-11-rings.py", "function": "ring_or_chain", "labels": ["fig:gph-ring-or-chain"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "Menthol twice, each time with one bond taken away. Left, the bond from 4 to 5 in the ring: all eleven atoms still hang together, one piece. Right, the bond from 2 to 4 in the chain: three carbon atoms with a shaded ground have come off, two pieces."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-ring-or-chain-bond", "source": "figs/F5/f5-11-rings.py", "function": "ring_or_chain", "labels": ["fig:gph-ring-or-chain"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "Menthol twice, each time with one bond taken away. Left, the bond from 4 to 5 in the ring: all eleven atoms still hang together, one piece. Right, the bond from 2 to 4 in the chain: three carbon atoms with a shaded ground have come off, two pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -200,12 +200,12 @@
 <use xlink:href="#glyph-0-10" x="102.328" y="142.147"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="64.732" y="110.315"/>
-<use xlink:href="#glyph-0-11" x="68.891" y="110.315"/>
+<use xlink:href="#glyph-0-2" x="62.639" y="109.1"/>
+<use xlink:href="#glyph-0-11" x="66.799" y="109.1"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="39.028" y="136.499"/>
-<use xlink:href="#glyph-0-2" x="43.187" y="136.499"/>
+<use xlink:href="#glyph-0-2" x="36.936" y="137.715"/>
+<use xlink:href="#glyph-0-2" x="41.095" y="137.715"/>
 </g>
 <g fill="#0f6868">
 <use xlink:href="#glyph-0-12" x="30.78" y="170.784"/>
@@ -314,12 +314,12 @@
 <use xlink:href="#glyph-0-10" x="287.345" y="142.147"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="249.749" y="110.315"/>
-<use xlink:href="#glyph-0-11" x="253.908" y="110.315"/>
+<use xlink:href="#glyph-0-2" x="247.657" y="109.1"/>
+<use xlink:href="#glyph-0-11" x="251.816" y="109.1"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="224.074" y="136.499"/>
-<use xlink:href="#glyph-0-2" x="228.233" y="136.499"/>
+<use xlink:href="#glyph-0-2" x="221.981" y="137.715"/>
+<use xlink:href="#glyph-0-2" x="226.14" y="137.715"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-0-19" x="211.322" y="170.784"/>

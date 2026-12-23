@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure f5-11-turn-cholesterol from figs/F5/f5-11-space.py, function turn; fig:gph-turn -->
-<metadata id="m3-figure">{"name": "f5-11-turn-cholesterol", "source": "figs/F5/f5-11-space.py", "function": "turn", "labels": ["fig:gph-turn"], "sha256": "5923b3613ff88c7fed8e838885394d924939d4a7d4b218f670360df2acb0ef68", "kind": "drawing", "alt": "Cholesterol in space without hydrogens, twice. Left from above: four blue rings side by side and grey bonds in the chain. Right the same molecule tilted by 75 degrees, almost from the side: the rings are a wavy band and not flat. Below stands 31 minus 28 plus 1 is 4, for both."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-turn-cholesterol", "source": "figs/F5/f5-11-space.py", "function": "turn", "labels": ["fig:gph-turn"], "sha256": "9da981d145cbbb4e428c208a4882793b2e5d16fc9f672330348190763b8069de", "kind": "drawing", "alt": "Cholesterol in space without hydrogens, twice. Left from above: four blue rings side by side and grey bonds in the chain. Right the same molecule tilted by 75 degrees, almost from the side: the rings are a wavy band and not flat. Below stands 31 minus 28 plus 1 is 4, for both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure f5-11-check-hydrogens from figs/F5/f5-11-hydrogens.py, function check; fig:gph-check-hydrogens -->
-<metadata id="m3-figure">{"name": "f5-11-check-hydrogens", "source": "figs/F5/f5-11-hydrogens.py", "function": "check", "labels": ["fig:gph-check-hydrogens"], "sha256": "c1cbdb2eeecedcf88ea3bf661220e662a327eaaf16c73bf3eda4f7e705f5ebb4", "kind": "drawing", "alt": "Paracetamol as discs and lines with numbers from 1 to 11 at its atoms, and a circle in the flat ring: the methyl end is 1, the carbon beside it 2, its double-bonded oxygen 3, the nitrogen 4, the ring carbons 5 to 8, 10 and 11, and the oxygen on the ring 9. The hydrogens are left out."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-check-hydrogens", "source": "figs/F5/f5-11-hydrogens.py", "function": "check", "labels": ["fig:gph-check-hydrogens"], "sha256": "7c4120bb80e2cf7ac7e3cdf13dbf35bb4a72535c156570f7d1859f511c5e9ea0", "kind": "drawing", "alt": "Paracetamol as discs and lines with numbers from 1 to 11 at its atoms, and a circle in the flat ring: the methyl end is 1, the carbon beside it 2, its double-bonded oxygen 3, the nitrogen 4, the ring carbons 5 to 8, 10 and 11, and the oxygen on the ring 9. The hydrogens are left out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -130,11 +130,11 @@
 <use xlink:href="#glyph-0-11" x="267.345" y="24.661"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-3" x="196.74" y="19.279"/>
-<use xlink:href="#glyph-0-12" x="200.891" y="19.279"/>
+<use xlink:href="#glyph-0-3" x="196.74" y="16.909"/>
+<use xlink:href="#glyph-0-12" x="200.891" y="16.909"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-0-3" x="157.818" y="41.773"/>
-<use xlink:href="#glyph-0-3" x="161.969" y="41.773"/>
+<use xlink:href="#glyph-0-3" x="155.758" y="40.616"/>
+<use xlink:href="#glyph-0-3" x="159.909" y="40.616"/>
 </g>
 </svg>

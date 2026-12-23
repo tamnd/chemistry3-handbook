@@ -58,7 +58,7 @@ def grows(c):
     for p in pts:
         c.circle(p, 0.06, n=20, fill=CHOSEN, color=CHOSEN)
     assert math.factorial(10) == 3628800 and f"{math.factorial(20):.1e}" == "2.4e+18" and f"{math.factorial(28):.0e}" == "3e+29"
-    for n, words, dx, dy in ((3, "3 atoms: 6", 0.1, 1.1), (10, "10 atoms: 3,628,800", -0.3, 1.25), (20, r"20 atoms: $2 \times 10^{18}$", 0.6, -1.0),
+    for n, words, dx, dy in ((3, "3 atoms: 6", 0.1, 1.1), (10, "10 atoms: 3,628,800", -0.3, 1.25), (20, r"20 atoms: $2 \times 10^{18}$", 0.6, -1.35),
                              (28, r"cholesterol, 28 atoms: $3 \times 10^{29}$", -3.9, 0.3)):
         p = at(n, math.factorial(n))
         q = (p[0] + dx, p[1] + dy)
@@ -76,7 +76,7 @@ def spread(c):
     assert rounds == [[1, 3, 1, 2, 1], [3, 4, 3, 4, 2], [4, 10, 4, 6, 4], [10, 14, 10, 14, 6]]
     for k, numbers in enumerate(rounds):
         x, y = 3.4 + 6.7 * (k % 2), 4.55 - 2.95 * (k // 2)
-        at = put(WINGS, (x + 0.55, y), 1.15)
+        at = put(WINGS, (x + 0.2, y), 1.15)
         for a, b, _ in BRANCH.bonds:
             c.segment(at[a - 1], at[b - 1], color=RAW, width=1.8)
         for j, p in enumerate(at, 1):
@@ -84,7 +84,7 @@ def spread(c):
             c.circle(p, 0.33, fill=tint(CHOSEN, 0.8) if twin else "white", color=CHOSEN if twin else "ink", width=1.6 if twin else 1.0)
             c.text(p, STRUT + str(numbers[j - 1]))
         c.text((x - 3.2, y + 0.85), STRUT + ("start" if not k else f"round {k}"), pos="right", gap=0, color=RAW)
-    at = put(WINGS, (3.95, 4.55), 1.15)
+    at = put(WINGS, (3.6, 4.55), 1.15)
     for j in (1, 3):
         c.text(at[j - 1] + (0.45, 0), STRUT + f"atom {j}", pos="right", gap=0, size=FINE, color=CHOSEN)
     c.segment((6.73, 0.2), (6.73, 5.8), color="light", width=1.0)
@@ -93,7 +93,7 @@ def spread(c):
 
 @figure("f5-11-same-numbers-other-molecule", size=(FULL, 2.45), kind="drawing",
         alt="Left, two rings of six carbons that share a side. Right, two rings of five carbons joined by one bond. Both have ten atoms and eleven bonds, and in both the two atoms with three neighbours carry a 3 and the others a 2. Bonds in rings are blue; the "
-            "bond between the two rings on the right is grey and broken.")
+            "bond between the two rings on the right is orange and broken.")
 def same_numbers(c):
     page(c, FULL, 2.45)
     a, b = Graph("C1CCC2CCCCC2C1"), Graph("C1CCCC1C1CCCC1")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure f5-11-lab-line-to-model from figs/F5/f5-11-lab.py, function lab_line; fig:gph-lab-line -->
-<metadata id="m3-figure">{"name": "f5-11-lab-line-to-model", "source": "figs/F5/f5-11-lab.py", "function": "lab_line", "labels": ["fig:gph-lab-line"], "sha256": "9c1b28773ef633a3ea5731716f3dcfc3a46e228ac0478e00ce0c657b60736f15", "kind": "drawing", "alt": "Two looks at a table. Left, after five signs of the line C1CCCC1C: four paper circles in a chain with three strings, a coin beside circle 4, and circle 1 is noted in the box of the digit 1. Right, at the end: six circles, a ring of five closed by a string from 5 to 1, circle 6 on circle 5, the box empty."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-lab-line-to-model", "source": "figs/F5/f5-11-lab.py", "function": "lab_line", "labels": ["fig:gph-lab-line"], "sha256": "1636fc1e4840be4d037e236facf2279c1322c292b99d2a753e0e0c0bfc2dbaf4", "kind": "drawing", "alt": "Two looks at a table. Left, after five signs of the line C1CCCC1C: four paper circles in a chain with three strings, a coin beside circle 4, and circle 1 is noted in the box of the digit 1. Right, at the end: six circles, a ring of five closed by a string from 5 to 1, circle 6 on circle 5, the box empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

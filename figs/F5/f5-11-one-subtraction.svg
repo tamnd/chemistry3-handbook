@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="221.12pt" viewBox="0 0 367.64 221.12">
 <!-- figure f5-11-one-subtraction from figs/F5/f5-11-rings.py, function subtraction; fig:gph-subtraction -->
-<metadata id="m3-figure">{"name": "f5-11-one-subtraction", "source": "figs/F5/f5-11-rings.py", "function": "subtraction", "labels": ["fig:gph-subtraction"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "A table of nine molecules with their atoms, bonds and rings. Ethanol 3, 2, 0. Cyclohexane 6, 6, 1. Benzene 6, 6, 1. Menthol 11, 11, 1. Naphthalene 10, 11, 2. Caffeine 14, 15, 2. Sucrose 23, 24, 2. Adamantane 10, 12, 3. Cholesterol 28, 31, 4."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-one-subtraction", "source": "figs/F5/f5-11-rings.py", "function": "subtraction", "labels": ["fig:gph-subtraction"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "A table of nine molecules with their atoms, bonds and rings. Ethanol 3, 2, 0. Cyclohexane 6, 6, 1. Benzene 6, 6, 1. Menthol 11, 11, 1. Naphthalene 10, 11, 2. Caffeine 14, 15, 2. Sucrose 23, 24, 2. Adamantane 10, 12, 3. Cholesterol 28, 31, 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

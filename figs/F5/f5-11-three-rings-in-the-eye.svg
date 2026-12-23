@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure f5-11-three-rings-in-the-eye from figs/F5/f5-11-rings.py, function three; fig:gph-three-rings -->
-<metadata id="m3-figure">{"name": "f5-11-three-rings-in-the-eye", "source": "figs/F5/f5-11-rings.py", "function": "three", "labels": ["fig:gph-three-rings"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "Naphthalene three times with a coloured way along its bonds. First the left ring, six bonds. Then the right ring, six bonds. Then the outer edge, ten bonds, without the common side. Between the pictures stand a plus and an equals sign."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-three-rings-in-the-eye", "source": "figs/F5/f5-11-rings.py", "function": "three", "labels": ["fig:gph-three-rings"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "Naphthalene three times with a coloured way along its bonds. First the left ring, six bonds. Then the right ring, six bonds. Then the outer edge, ten bonds, without the common side. Between the pictures stand a plus and an equals sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

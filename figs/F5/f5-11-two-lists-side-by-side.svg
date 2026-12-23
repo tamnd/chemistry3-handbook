@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure f5-11-two-lists-side-by-side from figs/F5/f5-11-lists.py, function two_lists; fig:gph-two-lists -->
-<metadata id="m3-figure">{"name": "f5-11-two-lists-side-by-side", "source": "figs/F5/f5-11-lists.py", "function": "two_lists", "labels": ["fig:gph-two-lists"], "sha256": "2c0230f1e0e76b94eab4c1332d4a1761f2b5bbfb888b4d2dd87d62790d949316", "kind": "drawing", "alt": "Acetone as three discs of carbon and one of oxygen with the numbers 1 to 4. Beside it the list of atoms: 1 C, 2 C, 3 C, 4 O. On the right the list of bonds: 1 and 2 with order 1, 2 and 3 with order 1, 2 and 4 with order 2. The three places with atom 2 have a blue ground."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-two-lists-side-by-side", "source": "figs/F5/f5-11-lists.py", "function": "two_lists", "labels": ["fig:gph-two-lists"], "sha256": "c89655b9131a033d00011e3bdceda26043915ade98d550fcd92a045cfaac673c", "kind": "drawing", "alt": "Acetone as three discs of carbon and one of oxygen with the numbers 1 to 4. Beside it the list of atoms: 1 C, 2 C, 3 C, 4 O. On the right the list of bonds: 1 and 2 with order 1, 2 and 3 with order 1, 2 and 4 with order 2. The three places with atom 2 have a blue ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

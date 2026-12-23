@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure f5-11-same-formula-other-graph from figs/F5/f5-11-same.py, function same_formula; fig:gph-same-formula -->
-<metadata id="m3-figure">{"name": "f5-11-same-formula-other-graph", "source": "figs/F5/f5-11-same.py", "function": "same_formula", "labels": ["fig:gph-same-formula"], "sha256": "89b03f176f1d4f8c01faea492b821426a386e5ec77c1ba605399a3afbbd90646", "kind": "drawing", "alt": "Ethanol and dimethyl ether as chains of three discs with the numbers of their neighbours, 1, 2 and 1. Three rows compare them. Formula: C2H6O and C2H6O, no difference. Numbers: 1, 1, 2 and 1, 1, 2, no difference. Symbols with numbers: C1, C2, O1 and C1, C1, O2, different."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-same-formula-other-graph", "source": "figs/F5/f5-11-same.py", "function": "same_formula", "labels": ["fig:gph-same-formula"], "sha256": "8bad6b17f6871e48c9d7a9a9df678ed5b7e710bdc07cdd3d1ff4800f4bf29db1", "kind": "drawing", "alt": "Ethanol and dimethyl ether as chains of three discs with the numbers of their neighbours, 1, 2 and 1. Three rows compare them. Formula: C2H6O and C2H6O, no difference. Numbers: 1, 1, 2 and 1, 1, 2, no difference. Symbols with numbers: C1, C2, O1 and C1, C1, O2, different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

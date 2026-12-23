@@ -16,7 +16,7 @@ func fault(signs []rune) error {
 		place, sign := i+1, signs[i]
 		switch {
 		case sign == '=' || sign == '#':
-			if !whole {
+			if behindBracket := i > 0 && signs[i-1] == '('; !whole && !behindBracket {
 				return fmt.Errorf("position %d: found %q, but no atom stands before it", place, string(sign))
 			}
 			bond, whole = place, false

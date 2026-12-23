@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.86pt" height="126.07pt" viewBox="0 0 307.86 126.07">
 <!-- figure f5-11-two-pieces from figs/F5/f5-11-rings.py, function two; fig:gph-two-pieces -->
-<metadata id="m3-figure">{"name": "f5-11-two-pieces", "source": "figs/F5/f5-11-rings.py", "function": "two", "labels": ["fig:gph-two-pieces"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "Sodium benzoate as a graph. Left alone a disc for the sodium ion with a plus. Right a ring of six carbons with one carbon and two oxygens beside it, one with a double bond and one with a minus. Two frames mark the two pieces."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-two-pieces", "source": "figs/F5/f5-11-rings.py", "function": "two", "labels": ["fig:gph-two-pieces"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "Sodium benzoate as a graph. Left alone a disc for the sodium ion with a plus. Right a ring of six carbons with one carbon and two oxygens beside it, one with a double bond and one with a minus. Two frames mark the two pieces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

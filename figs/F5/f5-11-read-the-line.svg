@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure f5-11-read-the-line from figs/F5/f5-11-reading.py, function read; fig:gph-read-the-line -->
-<metadata id="m3-figure">{"name": "f5-11-read-the-line", "source": "figs/F5/f5-11-reading.py", "function": "read", "labels": ["fig:gph-read-the-line"], "sha256": "e0726267184545b04a8bdeeb45cb52ba4b592bcf3ab0073d7e9d78c895218b88", "kind": "drawing", "alt": "Menthol after ten signs of 17. The line stands in 17 boxes, and the first ten have a blue ground. Below are seven atoms and six bonds, with the finger on atom 7. On the right the pile is empty, and atom 4 waits in the place for the digit 1."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-read-the-line", "source": "figs/F5/f5-11-reading.py", "function": "read", "labels": ["fig:gph-read-the-line"], "sha256": "03eb6462a596ccdc4c583391f26be93bed7c1167a1227883d7474f01c246a316", "kind": "drawing", "alt": "Menthol after ten signs of 17. The line stands in 17 boxes, and the first ten have a blue ground. Below are seven atoms and six bonds, with the finger on atom 7. On the right the pile is empty, and atom 4 waits in the place for the digit 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

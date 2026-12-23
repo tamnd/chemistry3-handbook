@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.78pt" height="122.47pt" viewBox="0 0 342.78 122.47">
 <!-- figure f5-11-check-rings from figs/F5/f5-11-space.py, function check; fig:gph-check-rings -->
-<metadata id="m3-figure">{"name": "f5-11-check-rings", "source": "figs/F5/f5-11-space.py", "function": "check", "labels": ["fig:gph-check-rings"], "sha256": "5923b3613ff88c7fed8e838885394d924939d4a7d4b218f670360df2acb0ef68", "kind": "drawing", "alt": "Three graphs of points and lines. A: five points on a circle, each joined to the two that are not beside it, so that the lines form a star. B: four points as a square with its four sides and both diagonals. C: seven points in a bent chain whose two ends come close together but are not joined."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-check-rings", "source": "figs/F5/f5-11-space.py", "function": "check", "labels": ["fig:gph-check-rings"], "sha256": "9da981d145cbbb4e428c208a4882793b2e5d16fc9f672330348190763b8069de", "kind": "drawing", "alt": "Three graphs of points and lines. A: five points on a circle, each joined to the two that are not beside it, so that the lines form a star. B: four points as a square with its four sides and both diagonals. C: seven points in a bent chain whose two ends come close together but are not joined."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

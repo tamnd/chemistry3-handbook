@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-11-walk-over-all-atoms from figs/F5/f5-11-rings.py, function over_all; fig:gph-walk -->
-<metadata id="m3-figure">{"name": "f5-11-walk-over-all-atoms", "source": "figs/F5/f5-11-rings.py", "function": "over_all", "labels": ["fig:gph-walk"], "sha256": "c82910cb0157d5e53cdce3ccbc734e3cc6f375ee635f43946b78ea409b4d7075", "kind": "drawing", "alt": "Naphthalene as ten numbered carbon discs with eleven bonds. Nine bonds are thick and blue and have small arrows in the direction of the walk. Two bonds are orange and broken. The key says: nine led to a new atom, two lead to an atom that has a mark."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-walk-over-all-atoms", "source": "figs/F5/f5-11-rings.py", "function": "over_all", "labels": ["fig:gph-walk"], "sha256": "d968d1b443884a23df25a4ae821520623b1e00d943891668f3d0b1654f73f3e4", "kind": "drawing", "alt": "Naphthalene as ten numbered carbon discs with eleven bonds. Nine bonds are thick and blue, and the walk goes over them from 1 to 10. Two bonds are orange and broken. The key says: nine led to a new atom, two lead to an atom that has a mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,8 +181,8 @@
 <use xlink:href="#glyph-0-9" x="108.335" y="94.892"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="147.667" y="131.091"/>
-<use xlink:href="#glyph-0-10" x="151.812" y="131.091"/>
+<use xlink:href="#glyph-0-1" x="147.667" y="133.487"/>
+<use xlink:href="#glyph-0-10" x="151.812" y="133.487"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="264.32" y="37.895"/>
