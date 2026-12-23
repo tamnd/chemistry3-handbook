@@ -1,0 +1,8 @@
+"reaction": "phản ứng"
+"gas before": "khí trước"
+"gas after": "khí sau"
+"$\\Delta n_\\mathrm{gas}$": "$\\Delta n_\\mathrm{gas}$"
+"$RT\\,\\Delta n_\\mathrm{gas}$": "$RT\\,\\Delta n_\\mathrm{gas}$"
+"none": "không"
+"each dot is 1 mol of gas; last column in kJ/mol": "mỗi chấm là 1 mol khí; cột cuối tính bằng kJ/mol"
+"A table with the moles of gas before and after. Carbon: 1 and 1, change 0. Methane: 3 and 1, change minus 2, minus 4.96 kJ/mol. Hydrogen: 1.5 and none, minus 3.72. Ammonia: 4 and 2, minus 4.96. Zinc in acid: none and 1, plus 2.48.": "Một bảng ghi số mol khí trước và sau. Carbon: 1 và 1, thay đổi 0. Methane: 3 và 1, thay đổi trừ 2, trừ 4,96 kJ/mol. Hydrogen: 1,5 và không có, trừ 3,72. Ammonia: 4 và 2, trừ 4,96. Kẽm trong acid: không có và 1, cộng 2,48."

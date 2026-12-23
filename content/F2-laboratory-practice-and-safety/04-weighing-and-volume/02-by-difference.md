@@ -49,7 +49,7 @@ It forgives nothing that happens between the two readings. A new fingerprint cou
 The difference has a price. There are two readings, and each of them has its own step.
 
 A display with steps of $d$ hides where you are between two steps. F3, Chapter 1, turns this into a standard uncertainty: $d/\sqrt{12}$, a little less than a third of a step. For a difference the squares of two of them add, so
-$$ u = \sqrt{\frac{d^2}{12} + \frac{d^2}{12}} = \frac{d}{\sqrt{6}} = 0.41\,d. $$ {#eq:wei-two-steps}
+$$ u = \sqrt{\frac{d^2}{12} + \frac{d^2}{12}} = \frac{d}{\sqrt{6}} = \qty{0.41}{}\,d. $$ {#eq:wei-two-steps}
 
 This is the same number of grams, whether you weigh a spoon of salt or a bag of flour. As a share of the mass it is not the same at all.
 

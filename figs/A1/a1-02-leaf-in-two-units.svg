@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-02-leaf-in-two-units from figs/A1/a1-02-leaf-in-two-units.py, function leaf; fig:sep-two-units -->
-<metadata id="m3-figure">{"name": "a1-02-leaf-in-two-units", "source": "figs/A1/a1-02-leaf-in-two-units.py", "function": "leaf", "labels": ["fig:sep-two-units"], "sha256": "7b047ec494a81b6933fbcc6133fa73026030097ade8a3f075822a87c31330144", "kind": "graph", "alt": "Two columns. The left one is 100 grams of fresh leaf: 82 grams of water and 18 grams of dry matter with 3.0 milligrams of iron. The right one is only the 18 grams of dry matter, with the same 3.0 milligrams. Beside the left: 3.0 milligrams in 100 grams as received. Beside the right: 16.7 milligrams in 100 grams dry."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-leaf-in-two-units", "source": "figs/A1/a1-02-leaf-in-two-units.py", "function": "leaf", "labels": ["fig:sep-two-units"], "sha256": "5372f3b683c5005f98945c111bd718a7760215cd5063f8653acd3a6fc6d34f0e", "kind": "graph", "alt": "Two columns. The left one is 100 grams of fresh leaf: 82 grams of water and 18 grams of dry matter with 3.0 milligrams of iron. The right one is only the 18 grams of dry matter, with the same 3.0 milligrams. Beside the left: 3.0 milligrams in 100 grams as received. Beside the right: 16.7 milligrams in 100 grams dry."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

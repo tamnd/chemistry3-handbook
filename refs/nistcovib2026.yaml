@@ -1,0 +1,11 @@
+key: nistcovib2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Carbon monoxide, constants of diatomic molecules"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://webbook.nist.gov/cgi/cbook.cgi?ID=C630080&Mask=1000"
+accessed: 2026-12-23
+open: true
+note: "2169.81 and 13.29 per centimetre for the first and the second constant of the vibration, so the first step is 2143.2. From the tables of Huber and Herzberg. The year is the year of reading."
+uses:
+  A2/05: "The first step of carbon monoxide, 2143 per centimetre."

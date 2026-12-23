@@ -16,7 +16,7 @@ From cold gases to hot ammonia. One way warms the four moles of gas first. The o
 - *React first.* The reaction at 298 K gives 91.8 kJ. Then you warm 2 mol of ammonia to 723 K. That costs 36.0 kJ.
 
 Both ways have the same start and the same end, so the two sums are equal:
-$$ 49.9 + \Delta H(\qty{723}{K}) = -91.8 + 36.0, \qquad \Delta H(\qty{723}{K}) = \qty{-105.7}{kJ/mol}. $$
+$$ \qty{49.9}{} + \Delta H(\qty{723}{K}) = -\qty{91.8}{} + \qty{36.0}{}, \qquad \Delta H(\qty{723}{K}) = \qty{-105.7}{kJ/mol}. $$
 
 So the hot reaction gives *more* heat, by 14 kJ or 15 percent. The bonds are nearly the same, but there is one more thing on the bill. Hot gases carry energy. Four moles of hot gas carry more than two moles of hot ammonia, and the difference comes out as heat. (The table of JANAF starts from −91.80 and not from −91.88. The 0.08 has nothing to do with our question.)
 
@@ -51,11 +51,11 @@ The heat capacity of five gases at constant pressure. Hydrogen and nitrogen hard
 *Inside the border:* the gases of the reaction, all at one temperature. *Across it:* heat, at constant pressure.
 
 At 298 K the heat capacities are 29.12 for nitrogen, 28.84 for hydrogen and 35.65 for ammonia, in J/(mol K). So
-$$ \Delta C_p = 2 \times 35.65 - 29.12 - 3 \times 28.84 = \qty{-44.3}{J/(mol K)}. $$
+$$ \Delta C_p = 2 \times \qty{35.65}{} - \qty{29.12}{} - 3 \times \qty{28.84}{} = \qty{-44.3}{J/(mol K)}. $$
 *A first answer.* Let us pretend that this number stays. From 298 K to 723 K are 425 K, so
-$$ \Delta H(\qty{723}{K}) = -91.8 - 0.0443 \times 425 = \qty{-110.6}{kJ/mol}. $$
+$$ \Delta H(\qty{723}{K}) = -\qty{91.8}{} - \qty{0.0443}{} \times 425 = \qty{-110.6}{kJ/mol}. $$
 *A better answer.* $\Delta C_p$ does not stay. Ammonia climbs in @fig:tab-cp, so the gap gets smaller, from −44 at 298 K to −21 at 723 K. The area between the curves is 13.9 kJ, and
-$$ \Delta H(\qty{723}{K}) = -91.8 - 13.9 = \qty{-105.7}{kJ/mol}. $$
+$$ \Delta H(\qty{723}{K}) = -\qty{91.8}{} - \qty{13.9}{} = \qty{-105.7}{kJ/mol}. $$
 This is what the two ways gave. The first answer has the right direction, and it goes too far by 5 kJ.
 :::
 

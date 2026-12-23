@@ -24,7 +24,7 @@ All the work here is with numbers. In each experiment the lead fell twenty times
 **What you need besides.** One inch is 2.54 cm. A step of 1 °F is $\frac{5}{9}$ K. The lead that pulls has 26.13 kg, after the friction of the pulleys has been taken off. The springing of the strings adds 23 J to each experiment. Water and metal together count as 6316 g of water.
 
 **The room.** Before or after each experiment Joule left everything as it was for the same time, with the wheel at rest. So he knew what the air of the cellar did. We drew a line through his forty trials at rest. If the air is warmer by $d$ than the mean of the water (in °F), the water gains
-$$ e = 0.0464\,d - 0.0020 $$ {#eq:acc-room}
+$$ e = \qty{0.0464}{}\,d - \qty{0.0020}{} $$ {#eq:acc-room}
 in °F during one experiment, without any stirring.
 
 **Your work.**
