@@ -137,14 +137,14 @@
     en: oxoacid
   forms:
     en: [oxoacids]
-  home: I1/11-the-halogens
+  home: I1/11-the-halogens/04-four-acids-of-chlorine
   prerequisites: [acid, oxidation-number]
 - id: interhalogen
   term:
     en: interhalogen
   forms:
     en: [interhalogens]
-  home: I1/11-the-halogens
+  home: I1/11-the-halogens/06-neighbours-and-a-missing-row
   prerequisites: [halogen]
 - id: noble-gas-compound
   term:
