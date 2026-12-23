@@ -27,13 +27,13 @@ readout:
     unit: ""
     digits: 0
   - key: ends
-    label: {en: "Ends", vi: "Số đầu mạch"}
+    label: {en: "Ends", vi: "Số đầu mút"}
     unit: ""
     digits: 0
 say:
   work:
     en: "Turn the model until no ball hides another. Then find the longest way from end to end."
-    vi: "Hãy xoay mô hình đến khi không quả cầu nào che quả cầu khác. Sau đó tìm đường dài nhất từ đầu này đến đầu kia."
+    vi: "Hãy xoay mô hình đến khi không viên nào che viên khác. Sau đó tìm đường dài nhất từ đầu mút này đến đầu mút kia."
 # By hand: an end is a carbon with one neighbour. A chain with one branch has three ends, a chain with two has four.
 checks:
   - in: {pick: 1}

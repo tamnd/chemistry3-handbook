@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f4-09-number-goes-to-the-winner from figs/F4/f4-09-number-goes-to-the-winner.py, function number_goes_to_the_winner; fig:grp-winner-number -->
-<metadata id="m3-figure">{"name": "f4-09-number-goes-to-the-winner", "source": "figs/F4/f4-09-number-goes-to-the-winner.py", "function": "number_goes_to_the_winner", "labels": ["fig:grp-winner-number"], "sha256": "3280ffc9b68a79c612fe09a6ac09395fb7686c885c7232934edde5b24b75dd21", "kind": "drawing", "alt": "The skeleton of 5-chlorohex-3-en-2-ol twice. On the left the numbers begin at the end near the OH: OH at 2, double bond at 3, chlorine at 5, with a hook. On the right they begin at the end near the chlorine: chlorine at 2, OH at 5, with a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f4-09-number-goes-to-the-winner", "source": "figs/F4/f4-09-number-goes-to-the-winner.py", "function": "number_goes_to_the_winner", "labels": ["fig:grp-winner-number"], "sha256": "48dd2966e28861a652afff6e94005711f64d8d405d3ec82ecf054eb8eb1bfe75", "kind": "drawing", "alt": "The skeleton of 5-chlorohex-3-en-2-ol twice. On the left the numbers begin at the end near the OH: OH at 2, double bond at 3, chlorine at 5, with a hook. On the right they begin at the end near the chlorine: chlorine at 2, OH at 5, with a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

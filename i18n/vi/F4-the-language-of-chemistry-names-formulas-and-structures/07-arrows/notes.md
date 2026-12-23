@@ -20,11 +20,11 @@ Mũi tên cong là chữ viết hằng ngày của hoá học hữu cơ. Một b
 
 Máy tính cũng đọc được mũi tên, nhưng chúng cần nhiều hơn một hình vẽ. Hình động của @fig:arr-push làm một phần nhỏ của việc ấy: nó nhận mũi tên của bạn, chuyển cặp electron, rồi đếm ở từng nguyên tử.
 
-## Chương này dẫn đến đâu
+## Từ đây đi tiếp
 
 Tập O1 bắt đầu ở chỗ chương này kết thúc. Ở đó bạn không kiểm tra một mũi tên người khác đã vẽ, mà tự vẽ nó khi còn chưa biết sản phẩm. Tập O2 dùng mũi tên nửa đầu cho ngọn lửa và cho hoá học của khí quyển, và trở lại với $\leftrightarrow$ cho những vòng như benzene (benzen). Một cân bằng nghiêng về một bên bao xa, tính bằng con số, thì có ở Tập P2.
 
-## Các sách khác
+## Những cuốn sách khác
 
 *Chemistry 2e* của Flowers và các tác giả khác được đọc miễn phí, và có nhiều công thức Lewis để bạn tập tìm các cặp electron [@flowers2019]. *Chemical Principles* của Atkins, Jones và Laverman là một giọng kể thứ hai về cộng hưởng và cân bằng [@atkins2016]. Hãy mở mỗi cuốn ở một phân tử mà bạn biết, và tìm xem nó theo quy ước nào cho mũi tên lưỡng cực. Chúng tôi không lấy bài tập nào từ hai cuốn ấy.
 

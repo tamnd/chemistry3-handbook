@@ -16,7 +16,7 @@ Bạn có một cái cân nhà bếp, trong túi áo lại có sẵn 20 đồng 
 
 Ngân hàng cũng làm y như thế với cả bao tiền xu. Đếm hàng nghìn đồng bằng tay thì mất nhiều giờ, mà người mệt thì hay nhầm. Cân thì trả lời trong một giây.
 
-Bây giờ lấy một thìa cà phê muối ăn. Nó nặng chừng 5 g và gồm toàn ion, tức những nguyên tử mang điện của sodium (natri) và chlorine (clo). Không ai nhìn thấy một ion nào trong thìa, cũng không ai đếm được chúng bằng tay. Vậy có bao nhiêu ion? Mời cả nhóm biểu quyết, còn nếu ngồi một mình thì bạn tự chọn:
+Bây giờ lấy một thìa cà phê muối ăn. Nó nặng chừng 5 g và gồm toàn ion, tức những nguyên tử mang điện của natri (sodium) và chlorine (clo). Không ai nhìn thấy một ion nào trong thìa, cũng không ai đếm được chúng bằng tay. Vậy có bao nhiêu ion? Mời cả nhóm biểu quyết, còn nếu ngồi một mình thì bạn tự chọn:
 
 1. Chừng bằng số người trên Trái Đất, tám tỉ.
 2. Chia cho mỗi người trên Trái Đất thì được chừng một triệu.

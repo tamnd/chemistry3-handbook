@@ -27,7 +27,7 @@ readout:
   - key: lead
     label: {en: "The near product is the main one for", vi: "Sản phẩm gần là sản phẩm chính trong"}
     unit: "h"
-    digits: 1
+    digits: 2
 say:
   hills:
     en: "The mixture is still as the hills made it. The lower hill rules: kinetic control."

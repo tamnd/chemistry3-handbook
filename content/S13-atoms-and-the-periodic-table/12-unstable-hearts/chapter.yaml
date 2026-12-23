@@ -1,5 +1,5 @@
 title: Unstable Hearts
-budget: 35
+budget: 36   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [radioactive-decay, contamination-and-irradiation]
 figures:
   - s13-12-it-comes-back

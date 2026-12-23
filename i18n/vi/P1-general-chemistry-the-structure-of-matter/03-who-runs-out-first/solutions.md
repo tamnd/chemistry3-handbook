@@ -13,7 +13,7 @@ reviewed_by: ""
 2. Bốn mol sắt cần ba mol oxygen, nên cần $0{,}20 \times 3/4 = 0{,}15$ mol.
 3. Methane có $16{,}0/16{,}043 = 0{,}997$ mol. Nó cần lượng oxygen gấp đôi, 1,995 mol, nặng $1{,}995 \times 31{,}998 = 63{,}8$ g. Khí này cần khối lượng oxygen gấp bốn lần chính nó.
 4. "Bạn đã đếm phân tử, không phải gam." Bốn mol ấy nặng $28{,}014 + 6{,}048 = 34{,}062$ g, và hai mol ammonia cũng nặng như thế. Số phân tử ít đi, nhưng mỗi phân tử có nhiều nguyên tử hơn.
-5. Hydrogen nhiều hơn, gấp $28{,}014/2{,}016 = 13{,}9$ lần. Phương trình chỉ cần gấp ba, nên nitrogen bị thiếu.
+5. Hydrogen nhiều hơn, gấp $28{,}014/2{,}016 = 13{,}9$ lần. Phương trình chỉ cần gấp ba, nên nitơ bị thiếu.
 :::
 
 
@@ -70,7 +70,7 @@ Nước: $1{,}984 \times 18{,}015 = 35{,}7$ g. Oxygen: còn lại $1{,}250 - 0{,
 1. $\ce{2NO + O2 -> 2NO2}$. 2. Bốn phân tử $\ce{NO2}$ và hai phân tử $\ce{NO}$. 3. Ban đầu 6, 2, 0; thay đổi −4, −2, +4; cuối 2, 0, 4. 4. Một phân tử.
 :::
 ::: solution exr:lim-draw-the-box
-Có sáu $\ce{NO}$ và hai $\ce{O2}$. Hai thương là $6/2 = 3$ và $2/1 = 2$, nên phản ứng xảy ra hai lần và oxygen hết. Theo thứ tự $\ce{NO}$, $\ce{O2}$, $\ce{NO2}$, các hàng là 6, 2, 0, rồi −4, −2, +4, và 2, 0, 4. Hình bạn vẽ phải có sáu nguyên tử nitrogen và mười nguyên tử oxygen, như trong hộp đầu. Sáu $\ce{NO}$ cần ba $\ce{O2}$, nên thêm một là đủ.
+Có sáu $\ce{NO}$ và hai $\ce{O2}$. Hai thương là $6/2 = 3$ và $2/1 = 2$, nên phản ứng xảy ra hai lần và oxygen hết. Theo thứ tự $\ce{NO}$, $\ce{O2}$, $\ce{NO2}$, các hàng là 6, 2, 0, rồi −4, −2, +4, và 2, 0, 4. Hình bạn vẽ phải có sáu nguyên tử nitơ và mười nguyên tử oxygen, như trong hộp đầu. Sáu $\ce{NO}$ cần ba $\ce{O2}$, nên thêm một là đủ.
 :::
 
 ::: answer exr:lim-find-the-mistake

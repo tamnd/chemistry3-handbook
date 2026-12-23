@@ -1,0 +1,4 @@
+"no node": "không có nút"
+"1 node": "1 nút"
+"2 nodes": "2 nút"
+"Six slices through clouds in a table. The columns are n = 1, 2 and 3, the rows s, p and d. Nodes are dashed: none in 1s, one circle in 2s, two circles in 3s, one straight line in 2p, a line and a circle in 3p, two crossed lines in 3d. Under the columns: 0, 1 and 2 nodes.": "Sáu lát cắt qua các đám mây, xếp thành bảng. Các cột là n = 1, 2 và 3, các hàng là s, p và d. Các nút vẽ nét đứt: 1s không có nút, 2s có một vòng tròn, 3s có hai vòng tròn, 2p có một đường thẳng, 3p có một đường thẳng và một vòng tròn, 3d có hai đường thẳng cắt nhau. Dưới các cột ghi: 0, 1 và 2 nút."

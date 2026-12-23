@@ -1,5 +1,5 @@
 title: Families
-budget: 35
+budget: 38   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
 concepts: [noble-gas, alkali-metal, halogen, displacement-of-a-halogen]
 figures:
   - s13-11-two-rows-of-dots

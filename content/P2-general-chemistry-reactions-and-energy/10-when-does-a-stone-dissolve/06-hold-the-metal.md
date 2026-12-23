@@ -45,9 +45,9 @@ The share of silver without ammonia, with one molecule and with two, against the
 ::: example ex:sto-ammonia (Silver chloride in ammonia)
 How much silver chloride dissolves in water with \qty{1.0}{mol/L} of ammonia? Add the two steps:
 $$ \ce{AgCl(s) + 2NH3(aq) <=> Ag(NH3)2+(aq) + Cl-(aq)}, $$
-$$ K = 1.8 \times 10^{-10} \times 1.7 \times 10^{7} = 3.1 \times 10^{-3}. $$
+$$ K = \qty{1.8}{} \times 10^{-10} \times \qty{1.7}{} \times 10^{7} = \qty{3.1}{} \times 10^{-3}. $$
 If $s$ dissolves, there is $s$ of the complex, $s$ of chloride, and $1.0 - 2s$ of ammonia is left:
-$$ \frac{s \times s}{(1.0 - 2s)^2} = 3.1 \times 10^{-3}. $$
+$$ \frac{s \times s}{(\qty{1.0}{} - 2s)^2} = \qty{3.1}{} \times 10^{-3}. $$
 Both sides are squares. The root is $s/(1.0 - 2s) = 0.0557$, and so $s = 0.0557/1.111 = 0.050$.
 
 That is \qty{0.050}{mol/L}, or 7.2 g in a litre. In pure water it was 1.9 mg. A white solid that no one would call soluble has gone into the clear water nearly four thousand times better.
