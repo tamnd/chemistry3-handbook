@@ -1,0 +1,45 @@
+# A1, chapter 9. The same 72 pairs of ions in 1 to 36 crystals. The figure is a flat picture, and the number of crystals for each speed is chosen, not measured.
+# The still picture is figs/A1/a1-09-seeds-or-growth.py.
+inputs:
+  - key: k
+    label: {en: "How fast the solutions come together: 1 slow, 7 fast", vi: "Hai dung dịch gặp nhau nhanh đến mức nào: 1 chậm, 7 nhanh"}
+    min: 1
+    max: 7
+    step: 1
+    start: 2
+readout:
+  - key: n
+    label: {en: "Crystals", vi: "Số tinh thể"}
+    digits: 0
+  - key: pairs
+    label: {en: "Pairs of ions in each", vi: "Số cặp ion trong mỗi tinh thể"}
+    digits: 0
+  - key: edge
+    label: {en: "Ions at an edge", vi: "Ion nằm ở rìa"}
+    unit: "%"
+    digits: 0
+say:
+  few:
+    en: "Few seeds begin, and each one gets many ions. A filter holds such crystals."
+    vi: "Ít mầm bắt đầu, và mỗi mầm nhận được nhiều ion. Giấy lọc giữ được những tinh thể như vậy."
+  between:
+    en: "More seeds share the same ions. Each crystal gets smaller, and more ions lie at an edge."
+    vi: "Nhiều mầm hơn chia nhau cùng số ion đó. Mỗi tinh thể nhỏ đi, và nhiều ion hơn nằm ở rìa."
+  many:
+    en: "Many seeds at once, and none finds enough ions to grow. Nearly every ion lies at an edge, where guests can sit."
+    vi: "Rất nhiều mầm cùng lúc, và không mầm nào có đủ ion để lớn. Gần như mọi ion nằm ở rìa, nơi các ion lạ có thể bám vào."
+checks:
+  - in: {k: 1}
+    out: {n: 1, pairs: 72, edge: 30.555555555555557, say: few}
+  - in: {k: 2}
+    out: {n: 2, pairs: 36, edge: 41.666666666666664, say: few}
+  - in: {k: 3}
+    out: {n: 4, pairs: 18, edge: 55.55555555555556, say: between}
+  - in: {k: 4}
+    out: {n: 6, pairs: 12, edge: 66.66666666666667, say: between}
+  - in: {k: 5}
+    out: {n: 12, pairs: 6, edge: 83.33333333333333, say: between}
+  - in: {k: 6}
+    out: {n: 18, pairs: 4, edge: 100, say: many}
+  - in: {k: 7}
+    out: {n: 36, pairs: 2, edge: 100, say: many}

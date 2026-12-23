@@ -1,0 +1,46 @@
+# A1, chapter 9. A block of silver chloride, five ions in each direction, with a bromide ion on the place for chloride in its middle. The still picture is
+# figs/A1/a1-09-crystal-with-guest.py.
+uses: space
+inputs:
+  - key: gone
+    label: {en: "Layers that are taken away", vi: "Số lớp được bỏ đi"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn the crystal, degrees", vi: "Xoay tinh thể, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: cl
+    label: {en: "Chloride ions, blue", vi: "Ion chloride, xanh"}
+    digits: 0
+  - key: ag
+    label: {en: "Silver ions, orange", vi: "Ion bạc, cam"}
+    digits: 0
+say:
+  hidden:
+    en: "The guest is inside, and no wash water reaches it. Take layers away to find it."
+    vi: "Ion lạ nằm bên trong, và nước rửa không chạm tới nó. Hãy bỏ bớt các lớp để tìm nó."
+  open:
+    en: "There it is, violet, on a place for chloride. It has the same charge and is a little larger."
+    vi: "Nó đây, màu tím, ở một chỗ của chloride. Nó có cùng điện tích và lớn hơn một chút."
+  behind:
+    en: "The crystal is open now, but the open side is turned away. Turn it back."
+    vi: "Tinh thể đã được mở, nhưng mặt mở quay ra xa. Hãy xoay nó lại."
+checks:
+  - in: {gone: 0, turn: 30, tilt: 20}
+    out: {cl: 62, ag: 62, say: hidden}
+  - in: {gone: 2, turn: 30, tilt: 20}
+    out: {cl: 37, ag: 37, say: open}
+  - in: {gone: 2, turn: 180, tilt: 0}
+    out: {cl: 37, ag: 37, say: behind}

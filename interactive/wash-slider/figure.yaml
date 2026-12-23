@@ -1,0 +1,41 @@
+# A1, chapter 2. A bed of sand is washed with 60 mL of water in one to six equal portions. After each portion the sand holds r mL. The still picture is
+# figs/A1/a1-02-wash-slider.py, with 6 mL and one, two and three portions.
+inputs:
+  - key: n
+    label: {en: "Number of portions", vi: "Số phần nước"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+  - key: r
+    label: {en: "Water that the sand holds, mL", vi: "Lượng nước cát giữ lại, mL"}
+    min: 3
+    max: 9
+    step: 1
+    start: 6
+readout:
+  - key: each
+    label: {en: "Each portion", vi: "Mỗi phần"}
+    unit: mL
+    digits: 0
+  - key: share
+    label: {en: "Salt that is left", vi: "Lượng muối còn lại"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "All the water at once. The film that stays on the sand is as salty as the water that ran out."
+    vi: "Toàn bộ nước trong một lần. Lớp nước bám lại trên cát mặn như phần nước đã chảy ra."
+  worth:
+    en: "The same water, and less salt is left. One portion more was worth the work."
+    vi: "Cùng một lượng nước mà muối còn lại ít hơn. Thêm một phần nữa là đáng công."
+  little:
+    en: "The last portion more took away less than 1 percent of the salt."
+    vi: "Phần thêm sau cùng lấy đi chưa đến 1 phần trăm lượng muối."
+checks:
+  - in: {n: 1, r: 6}
+    out: {each: 60, share: 10, say: one}
+  - in: {n: 3, r: 6}
+    out: {each: 20, share: 1.5976331360946747, say: worth}
+  - in: {n: 6, r: 9}
+    out: {each: 10, share: 2.146283327120603, say: little}

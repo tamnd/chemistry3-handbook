@@ -1,0 +1,58 @@
+# A1, chapter 2. Four steps, and the reader chooses how much each of them lets pass. The start is the example of the text, four steps of 95 percent. The still picture
+# is figs/A1/a1-02-loss-builder.py.
+inputs:
+  - key: a
+    label: {en: "Step 1 lets pass, %", vi: "Bước 1 giữ lại, %"}
+    min: 50
+    max: 100
+    step: 1
+    start: 95
+  - key: b
+    label: {en: "Step 2 lets pass, %", vi: "Bước 2 giữ lại, %"}
+    min: 50
+    max: 100
+    step: 1
+    start: 95
+  - key: c
+    label: {en: "Step 3 lets pass, %", vi: "Bước 3 giữ lại, %"}
+    min: 50
+    max: 100
+    step: 1
+    start: 95
+  - key: d
+    label: {en: "Step 4 lets pass, %", vi: "Bước 4 giữ lại, %"}
+    min: 50
+    max: 100
+    step: 1
+    start: 95
+readout:
+  - key: end
+    label: {en: "Arrives at the end", vi: "Còn lại ở cuối"}
+    unit: "%"
+    digits: 1
+  - key: lost
+    label: {en: "Lost on the way", vi: "Mất dọc đường"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "Nothing is lost. No real method does this."
+    vi: "Không mất gì cả. Không phương pháp thật nào làm được như vậy."
+  good:
+    en: "Four good steps. Small losses add up all the same."
+    vi: "Bốn bước đều tốt. Dù vậy, các mất mát nhỏ vẫn cộng lại."
+  add:
+    en: "No step looks bad, and the end is well below 100. Losses go only one way."
+    vi: "Không bước nào trông tệ, nhưng kết quả vẫn thấp hơn 100 rõ rệt. Mất mát chỉ đi theo một chiều."
+  bad:
+    en: "The worst step decides. Whatever you do with the others, the end cannot be higher than this step lets pass."
+    vi: "Bước tệ nhất quyết định. Dù các bước khác thế nào, kết quả cuối không thể cao hơn phần mà bước này giữ lại."
+checks:
+  - in: {a: 95, b: 95, c: 95, d: 95}
+    out: {end: 81.450625, lost: 18.549374999999998, say: add}
+  - in: {a: 99, b: 70, c: 99, d: 99}
+    out: {end: 67.92093, lost: 32.07907, say: bad}
+  - in: {a: 99, b: 99, c: 99, d: 99}
+    out: {end: 96.059601, lost: 3.9403989999999993, say: good}
+  - in: {a: 100, b: 100, c: 100, d: 100}
+    out: {end: 100, lost: 0, say: all}
