@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure s1-02-three-clues from figs/S1/s1-02-three-clues.py, function three_clues; fig:mat-three-clues -->
-<metadata id="m3-figure">{"name": "s1-02-three-clues", "source": "figs/S1/s1-02-three-clues.py", "function": "three_clues", "labels": ["fig:mat-three-clues"], "sha256": "01c12df9635c29d2a5b6db9a972cbdc7e48bcb1e305f1f2d313e356c1a2c8f0f", "kind": "drawing", "alt": "Three cards with a word on each. Look: Mai looks at a large board of wood with brown lines. Touch: Sam has his hand on a violet towel. Knock: Mai knocks on a door with her hand, and three small curved lines show the sound."}</metadata>
+<metadata id="m3-figure">{"name": "s1-02-three-clues", "source": "figs/S1/s1-02-three-clues.py", "function": "three_clues", "labels": ["fig:mat-three-clues"], "sha256": "8bd2bd78ff17fa7561da32becebe79d5b619d760cee057ab7439d8bade45cef0", "kind": "drawing", "alt": "Three cards with a word on each. Look: Mai looks at a large board of wood with brown lines. Touch: Sam has his hand on a violet towel. Knock: Mai knocks on a door with her hand, and three small curved lines show the sound."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

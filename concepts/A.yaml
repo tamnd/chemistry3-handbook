@@ -72,13 +72,13 @@
     vi: chất chuẩn gốc
   forms:
     en: [primary standards]
-  home: A1/03-standards
+  home: A1/03-standards/02-a-solid-that-holds-still
   prerequisites: [standard-solution]
 - id: standardisation
   term:
     en: standardisation
     vi: sự chuẩn hoá
-  home: A1/03-standards
+  home: A1/03-standards/03-one-solution-measures-another
   prerequisites: [primary-standard]
 - id: speciation
   term:
@@ -103,7 +103,7 @@
     vi: chuẩn độ
   forms:
     en: [titrations]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [neutralization, standard-solution]
   first_met: S15
 - id: equivalence-point
@@ -112,7 +112,7 @@
     vi: điểm tương đương
   forms:
     en: [equivalence points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration]
 - id: end-point
   term:
@@ -120,7 +120,7 @@
     vi: điểm cuối
   forms:
     en: [end points]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, equivalence-point]
 - id: titration-curve
   term:
@@ -128,7 +128,7 @@
     vi: đường chuẩn độ
   forms:
     en: [titration curves]
-  home: A1/05-acid-base-titration
+  home: A1/05-acid-base-titration/01-what-each-drop-does
   prerequisites: [titration, ph]
 - id: ionic-strength
   term:
@@ -136,7 +136,7 @@
     vi: lực ion
   forms:
     en: [ionic strengths]
-  home: A1/06-activity
+  home: A1/06-activity/02-a-cloud-round-an-ion
   prerequisites: [ion, amount-concentration]
 - id: ionic-atmosphere
   term:
@@ -144,15 +144,15 @@
     vi: khí quyển ion
   forms:
     en: [ionic atmospheres]
-  home: A1/06-activity
-  prerequisites: [ionic-strength]
+  home: A1/06-activity/02-a-cloud-round-an-ion
+  prerequisites: [ion]
 - id: mean-activity-coefficient
   term:
     en: mean activity coefficient
     vi: hệ số hoạt độ trung bình
   forms:
     en: [mean activity coefficients]
-  home: A1/06-activity
+  home: A1/06-activity/03-how-much-less-eager
   prerequisites: [ionic-strength]
 - id: edta
   term:
@@ -188,7 +188,7 @@
   term:
     en: iodometry
     vi: phép chuẩn độ iodine
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/02-iodine-the-middleman
   prerequisites: [titration, oxidation-number]
 - id: formal-potential
   term:
@@ -196,7 +196,7 @@
     vi: thế điều kiện
   forms:
     en: [formal potentials]
-  home: A1/08-redox-titration
+  home: A1/08-redox-titration/03-the-curve-in-volts
   prerequisites: [electrode-potential]
 - id: gravimetry
   term:

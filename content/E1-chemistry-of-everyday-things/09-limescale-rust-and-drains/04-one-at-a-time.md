@@ -144,7 +144,7 @@ If somebody has trouble breathing, collapses or cannot be woken, call the emerge
 
 ## Hazard and risk {#sec:scl-hazard}
 
-After so many warnings, should such bottles be in a house at all? Hazard is what a thing can do. Risk is how likely that is, with the way you use it. The hazard of a bleach is in the bottle, and you cannot change it. The risk is in the cupboard, in the bucket and in the habit, and all three are yours. A bottle that you did not buy has no risk at all. For most of the dirt in a home, water, dish soap, a cloth and some time are enough.
+After so many warnings, should such bottles be in a house at all? Hazard is what a thing can do. Risk is how likely that is, and how bad it would be, with the way you use it. The hazard of a bleach is in the bottle, and you cannot change it. The risk is in the cupboard, in the bucket and in the habit, and all three are yours. A bottle that you did not buy has no risk at all. For most of the dirt in a home, water, dish soap, a cloth and some time are enough.
 
 ::: check chk:one-at-a-time
 1. A stain does not go away with dish soap. A friend says: "Take more, or add something." What does @law:scl-like-the-dirt say, and what does @law:scl-one-at-a-time say?

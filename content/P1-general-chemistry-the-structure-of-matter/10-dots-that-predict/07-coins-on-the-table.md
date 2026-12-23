@@ -56,7 +56,7 @@ Nitrogen in two moves. Each move takes a pair that counted for one atom and puts
 
 Play first. Then look here.
 
-- **The pairs.** Between the letters lie 2 pairs for $\ce{H2O}$, 3 for $\ce{NH3}$, 3 for $\ce{N2}$, 4 for HCN and 4 for $\ce{CO2}$. These are the numbers of @eq:lew-bond-count. The count of each atom climbs by two when a pair moves into the middle, and the number of coins stays. That is the whole proof of the formula, and you had it in your hands.
+- **The pairs.** Between the letters lie 2 pairs for $\ce{H2O}$, 3 for $\ce{NH3}$, 3 for $\ce{N2}$, 4 for HCN and 4 for $\ce{CO2}$. These are the numbers of @eq:lew-bond-count. When a pair moves into the middle, one atom counts two more, and the number of coins stays. That is the whole proof of the formula, and you had it in your hands.
 - **The different tables.** The first four molecules have one full table each. $\ce{CO2}$ has three: two pairs on each side, or three on the left and one on the right, or the other way round. The game cannot tell you which one is best. For this you need the formal charge of @sec:lew-choosing.
 - **The coins that you could not place.** If a table will not come out, count first. In nearly every case a coin is missing, or there is one too many.
 

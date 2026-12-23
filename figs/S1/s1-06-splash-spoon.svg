@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure s1-06-splash-spoon from figs/S1/s1-06-splash-spoon.py, function splash_spoon; fig:flo-splash-spoon -->
-<metadata id="m3-figure">{"name": "s1-06-splash-spoon", "source": "figs/S1/s1-06-splash-spoon.py", "function": "splash_spoon", "labels": ["fig:flo-splash-spoon"], "sha256": "1eac538f41991056c3bec8184ad168c2859998c56547e4085f144ff63b22c702", "kind": "drawing", "alt": "Three numbered pictures of a clear tub on a table. One: a hand holds a small metal spoon over the water. Two: the spoon goes down in the water, and drops fly up. Three: the spoon lies on the bottom of the tub."}</metadata>
+<metadata id="m3-figure">{"name": "s1-06-splash-spoon", "source": "figs/S1/s1-06-splash-spoon.py", "function": "splash_spoon", "labels": ["fig:flo-splash-spoon"], "sha256": "8a0f65b156b1a5b2e5ef89c808917ca9c27be214094d993f6b03e507f8e3b63a", "kind": "drawing", "alt": "Three numbered pictures of a clear tub on a table. One: a hand holds a small metal spoon over the water. Two: the spoon goes down in the water, and drops fly up. Three: the spoon lies on the bottom of the tub."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

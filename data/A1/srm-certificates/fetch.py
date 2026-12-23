@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The portions in three certificates of NIST (SRM 1548b, SRM 3233, SRM 84L): check the typed numbers.
+"""Portions and values in six certificates of NIST (SRM 1548b, 3233, 84L, 136f, 919b, 186g): check the typed numbers.
 
 usage:
   python3 -I fetch.py DIR       download the certificates to DIR and compare their checksums, then check the numbers
@@ -13,7 +13,7 @@ import sys
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCES = {name: "https://tsapps.nist.gov/srmext/certificates/" + name for name in ("1548b.pdf", "3233.pdf", "84L.pdf")}
+SOURCES = {name: "https://tsapps.nist.gov/srmext/certificates/" + name for name in ("1548b.pdf", "3233.pdf", "84L.pdf", "136f.pdf", "919b.pdf", "186g.pdf")}
 
 faults = []
 
@@ -34,8 +34,8 @@ def check():
             fault(f"{name}: the two typings are not the same")
     rows = table("extract", "portions")
     grams = [float(r["portion_g"]) for r in rows]
-    if len(rows) != 8 or min(grams) != 0.1 or max(grams) != 10:
-        fault("portions: not eight rows from 0.1 g to 10 g")
+    if len(rows) != 10 or min(grams) != 0.1 or max(grams) != 10:
+        fault("portions: not ten rows from 0.1 g to 10 g")
     if {r["meaning"] for r in rows} != {"smallest", "used", "more than"}:
         fault("portions: a meaning is wrong")
     for r in table("extract", "values"):
