@@ -28,7 +28,7 @@ Soda and vinegar in three views. This picture is wrong about the middle: in the 
 
 ## Why not grams? {#sec:lou-not-grams}
 
-Because the pieces are not equally heavy. A molecule of oxygen has 16 times the mass of a molecule of hydrogen. So let the scale tell the same story, for two moles, one mole and two moles:
+Because the pieces are not equally heavy. A molecule of oxygen has about 16 times the mass of a molecule of hydrogen. So let the scale tell the same story, for two moles, one mole and two moles:
 
 - 2 mol of H₂ have 2 × 2.016 g = 4.0 g;
 - 1 mol of O₂ has 32.0 g;

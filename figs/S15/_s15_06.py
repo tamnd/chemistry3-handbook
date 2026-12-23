@@ -136,6 +136,17 @@ def write(c, x, y, tex, size="Large", **how):
 
 
 # --------------------------------------------------------------------------------------------------------------------- things
+def way(c, knots, colour=MARK, width=1.3):
+    """An arrow along a smooth line through the knots."""
+    pts = []
+    for i in range(len(knots) - 1):
+        q = [knots[max(i - 1, 0)], knots[i], knots[i + 1], knots[min(i + 2, len(knots) - 1)]]
+        for t in [k / 8 for k in range(8)]:
+            pts.append(tuple(0.5 * (2 * q[1][d] + (q[2][d] - q[0][d]) * t + (2 * q[0][d] - 5 * q[1][d] + 4 * q[2][d] - q[3][d]) * t ** 2
+                                    + (3 * q[1][d] - q[0][d] - 3 * q[2][d] + q[3][d]) * t ** 3) for d in (0, 1)))
+    c.path([*pts, knots[-1]], color=colour, width=width, arrow="->")
+
+
 def person(c, x, y, colour=GREY, h=1.7):
     """A head and shoulders with the middle of the foot at (x, y)."""
     w = 0.62 * h
@@ -202,4 +213,4 @@ def candle(c, x, y, h, flame=True, w=0.7):
 
 
 __all__ = ["HOLE", "M", "SHAPES", "atoms", "balance", "bars", "candle", "cross", "crowd", "eq", "flesh", "fm", "group", "line", "mol", "parse", "person",
-           "pocket_scale", "says", "tick", "wide", "write"]
+           "pocket_scale", "says", "tick", "way", "wide", "write"]

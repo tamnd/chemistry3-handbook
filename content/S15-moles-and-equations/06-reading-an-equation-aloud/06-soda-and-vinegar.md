@@ -11,7 +11,7 @@ Can you say before the lab how much lighter the cup gets? The sum is in @ex:lou-
 Write your number on this line before you open a packet: 5.0 g of baking soda give ______ g of gas.
 
 ::: figure fig:lou-lab-open-cup {fig=s15-06-lab-open-cup width=1}
-The cup on the scale, the spoon, and the way of the gas. A drawing, because nobody has done the lab yet. The face stays at the side, where the eye is drawn.
+The scale, the cup beside it, the spoon, and the way of the gas. A drawing, because nobody has done the lab yet. The face stays at the side, where the eye is drawn.
 :::
 
 ::: lab lab:lou-soda-and-vinegar (How much lighter?) {kind=home kit=kitchen,measuring,pharmacy materials="baking-soda 5 g, vinegar 200 mL 5 %, water 1 L, pocket-scale 1 piece, safety-glasses 2 pieces"}

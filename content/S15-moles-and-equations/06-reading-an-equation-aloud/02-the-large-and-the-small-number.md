@@ -44,7 +44,7 @@ Two boxes, before and after. In each step one whole molecule comes in, until all
 
 An equation in which all atoms fit is *balanced*. A small table helps you to see when you are there. @fig:lou-count-table has one line for each kind of atom.
 
-::: figure fig:lou-count-table {fig=s15-06-count-table width=0.95}
+::: figure fig:lou-count-table {fig=s15-06-count-table width=1}
 The count for the three steps. When both sides agree in each line, the equation is balanced.
 :::
 

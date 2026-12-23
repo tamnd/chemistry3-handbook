@@ -20,10 +20,10 @@ def views(see, do, symbols):
         see.circle((x, y), 0.36 + 0.07 * (k % 3), n=24, width=0.6, fill="white")
     see.text((5.0, 7.6), "it foams", pos="center")
     see.text((5.0, 0.9), "soda in vinegar", pos="center")
-    for x, y, s in ((1.4, 7.3, "Na+"), (4.0, 7.2, "HCO3-"), (7.7, 7.2, "CH3COOH"), (1.4, 2.0, "Na+"), (4.1, 2.0, "CH3COO-"), (6.4, 2.9, "H2O"), (8.0, 1.3, "CO2")):
-        ch.molecule(do, (x, y), s, r=0.62, show="symbol" if s == "Na+" else "mark", shapes=SHAPES)
+    for x, y, s in ((1.3, 7.3, "Na+"), (4.0, 7.2, "HCO3-"), (7.7, 7.2, "CH3COOH"), (1.3, 2.0, "Na+"), (4.2, 2.0, "CH3COO-"), (8.0, 3.1, "H2O"), (8.0, 1.2, "CO2")):
+        ch.molecule(do, (x, y), s, r=0.82 if s == "Na+" else 0.6, show="symbol" if s == "Na+" else "mark", shapes=SHAPES)
     do.arrow((5.0, 5.3), (5.0, 4.1), color=MARK, width=1.4)
-    for k, t in enumerate((fm("NaHCO3") + "+" + fm("CH3COOH"), r"\downarrow", fm("CH3COONa") + "+" + fm("H2O"), "+" + fm("CO2"))):
+    for k, t in enumerate((fm("NaHCO3") + " + " + fm("CH3COOH"), r"\downarrow", fm("CH3COONa") + " + " + fm("H2O"), r"{} + " + fm("CO2"))):
         symbols.label((5.0, 7.8 - 1.35 * k), t, pos="center")
     symbols.text((5.0, 1.9), "one for one,", pos="center")
     symbols.text((5.0, 0.9), "and one of each", pos="center")

@@ -1,6 +1,6 @@
 """S15, Chapter 6, fig:lou-data-lab-fuels. Empty axes for the four fuels of the data lab."""
 
-from _s15 import page
+from _s15 import STRUT, page
 
 from chb.figlib import FULL, figure
 
@@ -18,8 +18,8 @@ def f(c):
     c.segment((2.2, Y(0)), (13.0, Y(0)), width=1.0)
     c.arrow((2.2, Y(0)), (2.2, Y(3.85)), width=1.0)
     for k, name in enumerate(("methane", "propane", "octane", "ethanol")):
-        c.text((3.7 + 2.6 * k, 0.55), name)
-        c.segment((3.1 + 2.6 * k, Y(0)), (4.3 + 2.6 * k, Y(0)), width=2.0)
+        c.text((3.7 + 2.6 * k, 0.55), STRUT + name)
+        c.segment((3.7 + 2.6 * k, Y(0) - 0.12), (3.7 + 2.6 * k, Y(0)), width=0.8)
     c.text((1.0, 3.2), r"grams of")
     c.text((1.0, 2.75), r"CO$_2$ from")
     c.text((1.0, 2.3), r"1.0 g")

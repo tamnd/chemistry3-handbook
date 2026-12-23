@@ -16,10 +16,10 @@ def balls(text):
     names = [s for side in parse(text) for _, s in side]
 
     def draw(c, x, y):
-        w = [wide(s, 0.24) for s in names]
+        w = [wide(s, 0.21) for s in names]
         u = x - (sum(w) + 0.35 * (len(w) - 1)) / 2
         for s, v in zip(names, w, strict=True):
-            mol(c, u + v / 2, y, s, 0.24)
+            mol(c, u + v / 2, y, s, 0.21)
             u += v + 0.35
     return draw
 
@@ -28,5 +28,5 @@ def balls(text):
         alt="Four lines with an empty place in front of each formula. 1: H2 plus Cl2 to HCl. 2: N2 plus H2 to NH3. 3: CH4 plus O2 to CO2 plus H2O. 4: Mg plus O2 to MgO. Beside each line one ball picture of each formula.")
 def f(c):
     page(c, FULL, 2.15)
-    table(c, 0.2, 5.3, (0.9, 7.3, 4.9), [[f"({k + 1})", f"${eq(t, check=False)}$", balls(t)] for k, t in enumerate(LINES)], heads=("", "fill in the numbers", "one of each"),
+    table(c, 0.2, 5.3, (0.9, 6.7, 5.5), [[f"({k + 1})", f"${eq(t, check=False)}$", balls(t)] for k, t in enumerate(LINES)], heads=("", "fill in the numbers", "one of each"),
           high=1.13, head=0.6)

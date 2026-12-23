@@ -4,6 +4,8 @@ import math
 
 from _s15 import MARK, open_cup, page, pocket_scale, spoon
 
+from _s15_06 import way
+
 from chb.figlib import FULL, figure, tint
 
 
@@ -16,22 +18,25 @@ def eye(c, x, y, r=0.55):
 
 
 @figure("s15-06-lab-open-cup", size=(FULL, 2.2), kind="apparatus",
-        alt="A wide open cup with vinegar on a pocket scale. A spoon with baking soda is at its rim on the left. Arrows show the gas that runs over the rim. An eye looks from the right side, at the height of the cup and not over it.")
+        alt="A pocket scale at the left, for the weighing before and after. Beside it a wide open cup with vinegar. A spoon with baking soda is over its rim. Arrows show the gas that runs over the rim. An eye looks from the right side, at the height of the cup and not over it.")
 def f(c):
     page(c, FULL, 2.2)
-    y = pocket_scale(c, 5.9, 0.35, "118.0 g", 5.2)
-    open_cup(c, 5.9, y, 4.6, 2.0, 0.4)
+    y = 0.6
+    c.segment((0.3, y), (13.2, y), color="muted", width=0.8)
+    pocket_scale(c, 1.95, y, "0.00 g", 3.0)
+    c.text((1.95, 2.35), "weigh before")
+    c.text((1.95, 1.9), "and after")
+    open_cup(c, 6.9, y, 4.4, 2.1, 0.4)
     for k in range(9):
-        c.circle((4.3 + 0.4 * k, y + 0.86 + 0.05 * (k % 2)), 0.1 + 0.02 * (k % 3), n=16, width=0.5, fill="white")
-    spoon(c, 2.6, 4.45, 2.6)
-    c.arrow((3.1, 4.4), (4.6, 3.75), width=1.0)
-    c.text((1.35, 5.1), "soda, in small portions", pos="right")
-    c.path([(7.4, 2.6), (7.9, 3.55), (8.6, 3.4), (8.95, 2.3), (9.15, 1.4)], color=MARK, width=1.3, arrow="->")
-    c.path([(4.4, 2.6), (3.9, 3.5), (3.2, 3.3), (2.85, 2.3), (2.65, 1.4)], color=MARK, width=1.3, arrow="->")
-    c.text((1.4, 2.45), "the gas", color=MARK)
-    c.text((1.4, 2.0), "runs over", color=MARK)
-    c.text((5.9, 4.4), "no lid", color="mutedtext")
-    eye(c, 12.3, 2.4)
-    c.segment((11.6, 2.4), (9.5, 2.4), color="muted", width=0.8, dash="dashed")
-    c.text((11.3, 3.25), "look from the side,")
-    c.text((11.3, 1.55), "never from over the cup")
+        c.circle((5.3 + 0.4 * k, y + 0.88 + 0.05 * (k % 2)), 0.1 + 0.02 * (k % 3), n=16, width=0.5, fill="white")
+    spoon(c, 4.0, 4.3, 2.4)
+    c.arrow((4.55, 4.0), (5.7, 3.2), width=1.0)
+    c.text((3.9, 5.1), "soda, in small portions")
+    for s in (-1, 1):
+        way(c, [(6.9 + s * u, v) for u, v in ((1.5, 2.2), (2.0, 2.95), (2.55, 2.8), (2.85, 1.9), (3.0, 1.0))])
+    c.text((9.6, 4.35), "the gas runs over the rim", color=MARK)
+    c.segment((9.4, 4.1), (9.2, 3.2), color=MARK, width=0.6)
+    eye(c, 12.5, 2.4)
+    c.segment((11.8, 2.4), (10.3, 2.4), color="muted", width=0.8, dash="dashed")
+    c.text((11.7, 3.2), "look from the side,")
+    c.text((11.7, 1.6), "never from over it")

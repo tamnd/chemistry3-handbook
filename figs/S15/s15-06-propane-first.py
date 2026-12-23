@@ -15,4 +15,4 @@ assert COUNT == [(3, 3), (8, 8), (10, 10)]
 def f(c):
     page(c, FULL, 1.45)
     rows = [[f"{w} {a}", f"${eq(t, check=a == 'O')}$", f"{a}: {n[0]} and {n[1]}"] for w, (a, t), n in zip(("first", "then", "last"), LINES, COUNT, strict=True)]
-    table(c, 0.2, 3.5, (2.0, 7.9, 3.2), rows, heads=("which atom", "the line", "the count"), high=0.9, head=0.6, colours=(None, None, MARK))
+    table(c, 0.2, 3.5, (2.4, 7.5, 3.2), rows, heads=("which atom", "the line", "the count"), high=0.9, head=0.6, colours=(None, None, MARK))
