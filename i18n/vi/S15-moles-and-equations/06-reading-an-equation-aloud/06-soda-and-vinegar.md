@@ -20,7 +20,7 @@ Cái cân, cái cốc bên cạnh, cái thìa, và lối đi của khí. Đây l
 
 ::: lab lab:lou-soda-and-vinegar (Nhẹ đi bao nhiêu?) {kind=home kit=kitchen,measuring,pharmacy materials="baking-soda 5 g, vinegar 200 mL 5 %, water 1 L, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
-Bạn cần hai cốc nhựa giống nhau, thấp và rộng miệng, mỗi cốc khoảng 500 mL. Chúng không có nắp. Bạn cũng cần một cái thìa khô, một cốc giấy nhỏ và khô để đựng baking soda, một cái đồng hồ, và một cái cân bỏ túi có bước 0,01 g. Hãy dành ra khoảng một giờ.
+Bạn cần hai cốc nhựa giống nhau, thấp và rộng miệng, mỗi cốc khoảng 500 mL. Chúng không có nắp. Bạn cũng cần một cái thìa khô, một cốc giấy nhỏ và khô để đựng baking soda, một cái đồng hồ, và một cái cân bỏ túi có độ chia 0,01 g. Hãy dành ra khoảng một giờ.
 
 Trước hết là một phép tính cho cái cân của bạn. Cốc rộng có lẽ nặng 15 g, giấm 100 g, còn baking soda cùng cốc giấy của nó là 8 g. Tất cả là 123 g. Khối lượng lớn nhất mà cân chịu được phải hơn thế. Nếu cân chỉ chịu được 100 g, hãy lấy một nửa mọi thứ: 50 mL và 2,5 g.
 
@@ -47,7 +47,7 @@ Hãy đọc phần này trước. Mối nguy là một chất khí cần lối t
 
 1. Viết tên lên các cốc: "baking soda" và "đối chứng".
 2. Cho 100 mL giấm vào mỗi cốc.
-3. Đặt cốc giấy không lên cân rồi chỉnh số về không. Dùng thìa cho vào khoảng 5,0 g baking soda. Ghi lại số chỉ của cân, đến 0,01 g.
+3. Đặt cốc giấy rỗng lên cân rồi chỉnh số về 0. Dùng thìa cho vào khoảng 5,0 g baking soda. Ghi lại số chỉ của cân, đến 0,01 g.
 4. Bây giờ cân chung mọi thứ của cốc thứ nhất: cốc có giấm, và cốc giấy có baking soda đặt bên cạnh hoặc trên miệng cốc. Ghi lại khối lượng này và giờ cân.
 5. Cân cả cốc đối chứng. Trong cốc này chỉ có giấm.
 
