@@ -1,0 +1,44 @@
+# A2, chapter 3. The pattern of a molecule with 1 to 120 carbon atoms. Only the two stable isotopes of carbon count here.
+# Share of carbon-13 from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-carbon-slider.py.
+inputs:
+  - key: atoms
+    label: {en: "Carbon atoms", vi: "Số nguyên tử cacbon"}
+    min: 1
+    max: 120
+    step: 1
+    start: 30
+readout:
+  - key: ratio
+    label: {en: "M+1 in percent of M", vi: "M+1 tính theo phần trăm của M"}
+    unit: "%"
+    digits: 1
+  - key: none13
+    label: {en: "Ions without carbon-13", vi: "Ion không có cacbon-13"}
+    unit: "%"
+    digits: 1
+  - key: top
+    label: {en: "Heavy atoms in the most common ion", vi: "Số nguyên tử nặng trong ion nhiều nhất"}
+    digits: 0
+say:
+  small:
+    en: "A small molecule. M+1 is small, and M+2 stays below 1 percent."
+    vi: "Một phân tử nhỏ. Vạch M+1 thấp, và vạch M+2 còn dưới 1 phần trăm."
+  middle:
+    en: "M is still the tallest bar. M+1 grows by about 1.1 percent of M with each carbon atom, and M+2 grows faster and faster."
+    vi: "M vẫn là vạch cao nhất. Mỗi nguyên tử cacbon làm M+1 tăng thêm khoảng 1,1 phần trăm của M, còn M+2 tăng ngày càng nhanh."
+  large:
+    en: "From 93 carbon atoms on, the most common ion has one heavy carbon atom. M is no longer the tallest bar."
+    vi: "Từ 93 nguyên tử cacbon trở lên, ion nhiều nhất có một nguyên tử cacbon nặng. M không còn là vạch cao nhất nữa."
+checks:
+  - in: {atoms: 1}
+    out: {ratio: 1.0815728293, none13: 98.93, top: 0, say: small}
+  - in: {atoms: 13}
+    out: {ratio: 14.0604467806, none13: 86.9489051933, top: 0, say: small}
+  - in: {atoms: 30}
+    out: {ratio: 32.4471848782, none13: 72.4169571248, top: 0, say: middle}
+  - in: {atoms: 92}
+    out: {ratio: 99.5047002931, none13: 37.168654084, top: 0, say: middle}
+  - in: {atoms: 93}
+    out: {ratio: 100.5862731224, none13: 36.7709494853, top: 1, say: large}
+  - in: {atoms: 120}
+    out: {ratio: 129.7887395128, none13: 27.5017980902, top: 1, say: large}

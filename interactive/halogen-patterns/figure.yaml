@@ -1,0 +1,59 @@
+# A2, chapter 3. The pattern of an ion with up to four chlorine and up to four bromine atoms. The bars stand two units apart.
+# Shares of the heavy isotopes from the NIST table (data/A2/halogen-shares). The still picture is figs/A2/a2-03-pattern-builder.py.
+inputs:
+  - key: cl
+    label: {en: "Chlorine atoms", vi: "Số nguyên tử clo"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: br
+    label: {en: "Bromine atoms", vi: "Số nguyên tử brom"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: m0
+    label: {en: "M", vi: "M"}
+    unit: "%"
+    digits: 1
+  - key: m2
+    label: {en: "M+2", vi: "M+2"}
+    unit: "%"
+    digits: 1
+  - key: m4
+    label: {en: "M+4", vi: "M+4"}
+    unit: "%"
+    digits: 1
+  - key: bars
+    label: {en: "Number of bars", vi: "Số vạch"}
+    digits: 0
+say:
+  empty:
+    en: "No halogen atom, and one bar. Add an atom and watch the bar split."
+    vi: "Không có nguyên tử halogen nào, và chỉ có một vạch. Hãy thêm một nguyên tử và xem vạch tách ra."
+  chlorine:
+    en: "Only chlorine. The light weight is three times as common as the heavy one, so the first bars are the tall ones. With four atoms the second bar passes the first."
+    vi: "Chỉ có clo. Loại nhẹ nhiều gấp ba loại nặng, nên các vạch đầu là các vạch cao. Với bốn nguyên tử, vạch thứ hai vượt vạch thứ nhất."
+  bromine:
+    en: "Only bromine. Both weights are nearly equally common, so the left half and the right half of the pattern are nearly the same."
+    vi: "Chỉ có brom. Hai loại nặng và nhẹ nhiều gần bằng nhau, nên nửa trái và nửa phải của dãy vạch gần như giống nhau."
+  mixed:
+    en: "Both halogens. The bars stand two units apart as before, and chlorine pulls the pattern to the light side."
+    vi: "Có cả hai halogen. Các vạch vẫn cách nhau hai đơn vị, và clo kéo dãy vạch về phía nhẹ."
+checks:
+  - in: {cl: 0, br: 0}
+    out: {m0: 100, m2: 0, m4: 0, bars: 1, say: empty}
+  - in: {cl: 1, br: 0}
+    out: {m0: 100, m2: 31.9957761352, m4: 0, bars: 2, say: chlorine}
+  - in: {cl: 4, br: 0}
+    out: {m0: 78.1353135314, m2: 100, m4: 47.9936642027, bars: 5, say: chlorine}
+  - in: {cl: 0, br: 2}
+    out: {m0: 51.3993104847, m2: 100, m4: 48.6387847702, bars: 3, say: bromine}
+  - in: {cl: 1, br: 1}
+    out: {m0: 77.3554668037, m2: 100, m4: 24.0766673263, bars: 3, say: mixed}
+  - in: {cl: 2, br: 1}
+    out: {m0: 62.0081506473, m2: 100, m4: 44.9476768093, bars: 4, say: mixed}
+  - in: {cl: 4, br: 4}
+    out: {m0: 7.424030809, m2: 38.3891720431, m4: 83.683283858, bars: 9, say: mixed}
