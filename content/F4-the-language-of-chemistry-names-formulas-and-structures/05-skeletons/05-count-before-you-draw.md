@@ -22,7 +22,7 @@ The **degree of unsaturation** of a molecule is the number of its rings plus the
 
 The word comes from the idea that hexane is full, or *saturated*, with hydrogen. What is the largest number of hydrogens, when there are nitrogen and oxygen too?
 
-::: derivation der:ske-unsaturation (Rings and extra bonds from a formula) {lean="none: a count of bonds"}
+::: derivation der:ske-unsaturation (Rings and extra bonds from a formula)
 A molecule has $C$ carbons, $N$ nitrogens, $O$ oxygens, $X$ halogen atoms and $H$ hydrogens. Carbon has four bonds, nitrogen three, oxygen two, and hydrogen and the halogens one.
 
 1. *Only carbon, no ring, single bonds.* The $C$ carbons are held together by $C - 1$ bonds, one for each carbon after the first. All carbons together have $4C$ bonds to give, and each bond between them uses two of these. So $4C - 2(C - 1) = 2C + 2$ are left for hydrogen. Branches change nothing, because the number of lines stays the same.
@@ -34,6 +34,10 @@ A molecule has $C$ carbons, $N$ nitrogens, $O$ oxygens, $X$ halogen atoms and $H
 
 The number of missing hydrogens is $2C + 2 + N - X - H$, and half of it is
 $$ \text{rings} + \text{extra bonds} = \frac{2C + 2 + N - H - X}{2}. $$ {#eq:ske-unsaturation}
+:::
+
+::: lean der:ske-unsaturation
+**A computer checked this.** Lean checked @eq:ske-unsaturation for every molecule in which each atom has the number of bonds named here. It counted the rings as the bonds that you must cut until no ring is left and the molecule is still in one piece. Charges, and atoms with another number of bonds, are not in the proof.
 :::
 
 Oxygen does not appear in the result. This looks like an error at first, and step 2 is the reason why it is none. Sulfur with two bonds behaves in the same way.

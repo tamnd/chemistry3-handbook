@@ -15,7 +15,7 @@ The far reading has two effects at once. It goes away from the mean, and it stre
 ## Where the ceiling lies {#sec:odd-ceiling}
 
 ::: derivation der:odd-ceiling (No reading can be farther than this)
-Take $N$ readings. One of them, the far one, lies at the distance $d$ from the mean of all.
+Take $N$ readings that are not all equal. So there are at least two of them, and $s$ is not zero. One reading, the far one, lies at the distance $d$ from the mean of all.
 
 1. The distances from the mean add up to zero, so the other $N - 1$ readings together lie by $d$ on the opposite side. On the average each of them is $d/(N-1)$ away from the mean.
 2. We want $s$ as small as it can be. The far one gives $d^2$ to the sum of squares, whatever the others do. The others give the least when they are all equal, for any spread among them only adds squares. Then they give $(N-1)\left(\dfrac{d}{N-1}\right)^2 = \dfrac{d^2}{N-1}$.
@@ -24,6 +24,10 @@ Take $N$ readings. One of them, the far one, lies at the distance $d$ from the m
 5. Then the distance in units of $s$ is at most
 $$ G \le \frac{N-1}{\sqrt{N}}. $$ {#eq:odd-ceiling}
 The size of $d$ has dropped out.
+:::
+
+::: lean der:odd-ceiling
+**A computer checked this.** Lean checked @eq:odd-ceiling for any number of readings that are not all equal. It also checked the least case of step 2. When all readings but one are equal, that one lies just at the ceiling, near or far.
 :::
 
 @fig:odd-ceiling-balance shows the least case for five readings: $s$ is at least $d\sqrt{5}/4 = 0.56\,d$, and $G$ is at most 1.79.

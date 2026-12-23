@@ -30,7 +30,7 @@ Two means of the same two masses. Only the one with weights agrees with the wall
 
 A mean in which each value counts with its share is a *weighted mean*. We state it once in words and once as a formula.
 
-::: law law:iso-weighted-mean (The mean mass of the atoms of an element) {evidence=lab:iso-beans lean="none: the sum of all masses divided by their number, written with shares"}
+::: law law:iso-weighted-mean (The mean mass of the atoms of an element) {evidence=lab:iso-beans}
 Multiply the mass of each isotope by its share, and add up all the products. The sum is the mean mass of an atom.
 
 As a formula, with the masses $m_1$, $m_2$ and so on, and the shares $x_1$, $x_2$ and so on, written as decimal numbers:

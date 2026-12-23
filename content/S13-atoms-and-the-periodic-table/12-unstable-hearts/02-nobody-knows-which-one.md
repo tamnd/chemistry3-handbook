@@ -44,7 +44,7 @@ The *[half-life]{.idx}* is the time after which half of the atoms are left, in t
 
 @fig:dec-half-and-half-again shows what this does to a sample, step by step.
 
-::: law law:dec-half (Half and half again) {evidence=lab:dec-1900 lean="none: an empirical law"}
+::: law law:dec-half (Half and half again) {evidence=lab:dec-1900}
 After each half-life half of what was there is left. After $n$ half-lives the share $(1/2)^n$ is left. The number $n$ need not be a whole number.
 :::
 
