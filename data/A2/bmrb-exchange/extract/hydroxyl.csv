@@ -1,0 +1,16 @@
+record,carrier,solvent,shift_ppm,lines,splitting_hz,width_hz
+bmse000520,alcohol,CDCl3,1.69,1,,9
+bmse000540,alcohol,CDCl3,1.85,1,,32
+bmse000585,alcohol,DMSO,4.42,3,5.1,1.9
+bmse000586,alcohol,DMSO,4.43,3,5.1,1.6
+bmse000592,alcohol,DMSO,4.75,3,5.5,1.7
+bmse000602,alcohol,DMSO,4.76,3,5.4,1.3
+bmse000612,alcohol,DMSO,4.77,3,5.4,1.7
+bmse000586,phenol,DMSO,8.01,1,,2
+bmse000612,phenol,DMSO,8.36,1,,2
+bmse000585,phenol,DMSO,8.62,1,,2
+bmse000602,phenol,DMSO,8.99,1,,1
+bmse000592,phenol,DMSO,9.43,1,,1
+bmse000597,phenol,DMSO,10.26,1,,4
+bmse000582,phenol,DMSO,10.61,1,,48
+bmse000583,phenol,DMSO,10.22,1,,46

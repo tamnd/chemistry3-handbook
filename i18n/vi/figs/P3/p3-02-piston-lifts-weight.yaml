@@ -1,0 +1,5 @@
+"outside: $p_{\\mathrm{ext}}$": "bên ngoài: $p_{\\mathrm{ext}}$"
+"$F = p_{\\mathrm{ext}}\\,A$": "$F = p_{\\mathrm{ext}}\\,A$"
+"$F\\,\\Delta x = p_{\\mathrm{ext}}\\,\\Delta V$": "$F\\,\\Delta x = p_{\\mathrm{ext}}\\,\\Delta V$"
+"area $A$": "diện tích $A$"
+"A cylinder with gas and a piston, before and after. Arrows from above show the push of the outer pressure on the piston, F equals p ext times A. The piston has moved up by delta x, and the new part of the volume is shaded: delta V equals A times delta x.": "Một xi lanh có khí và pit-tông, lúc trước và lúc sau. Các mũi tên từ phía trên cho thấy áp suất bên ngoài đẩy lên pit-tông, F bằng p ext nhân A. Pit-tông đã đi lên delta x, và phần thể tích mới được tô màu: delta V bằng A nhân delta x."

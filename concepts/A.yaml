@@ -439,7 +439,7 @@
     vi: phổ cộng hưởng từ hạt nhân
   forms:
     en: [NMR spectra]
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/01-one-carbon-in-a-hundred
   prerequisites: [photon, isotope]
 - id: chemical-shift
   term:
@@ -447,19 +447,19 @@
     vi: độ chuyển dịch hoá học
   forms:
     en: [chemical shifts]
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/02-a-ruler-of-220
   prerequisites: [nmr-spectrum]
 - id: equivalent-nuclei
   term:
     en: equivalent nuclei
     vi: hạt nhân tương đương
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/03-kinds-not-atoms
   prerequisites: [chemical-shift]
 - id: dept
   term:
     en: DEPT
     vi: DEPT
-  home: A2/06-quiet-carbons
+  home: A2/06-quiet-carbons/04-how-many-hydrogens-on-it
   prerequisites: [nmr-spectrum]
 - id: nuclear-shielding
   term:
@@ -501,13 +501,13 @@
   term:
     en: chemical exchange
     vi: trao đổi hoá học
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/02-shake-with-heavy-water
   prerequisites: [chemical-shift, rate-constant]
 - id: coalescence
   term:
     en: coalescence
     vi: sự nhập vạch
-  home: A2/09-vanishing-signal
+  home: A2/09-vanishing-signal/04-two-lines-melt-into-one
   prerequisites: [chemical-exchange]
 - id: cosy
   term:
