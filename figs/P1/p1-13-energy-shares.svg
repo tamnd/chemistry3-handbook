@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.38pt" height="138.18pt" viewBox="0 0 372.38 138.18">
 <!-- figure p1-13-energy-shares from figs/P1/p1-13-energy-shares.py, function energy_shares; fig:gas-energy-shares -->
-<metadata id="m3-figure">{"name": "p1-13-energy-shares", "source": "figs/P1/p1-13-energy-shares.py", "function": "energy_shares", "labels": ["fig:gas-energy-shares"], "sha256": "d23dbaff3c581ae2bcb05819e2c206f38f36a85cd7cb8c2478826ff3d8a5a1ca", "kind": "graph", "alt": "The share of the meetings against their energy at 298 and at 308 kelvin. Both curves fall from the left and nearly cover each other. The part above 10 kilojoule per mole is shaded, and beside it drawn ten times as high: there the curve for 308 kelvin lies above the other one."}</metadata>
+<metadata id="m3-figure">{"name": "p1-13-energy-shares", "source": "figs/P1/p1-13-energy-shares.py", "function": "energy_shares", "labels": ["fig:gas-energy-shares"], "sha256": "3094e5ebdd616813501f4b0213f579a8898e1f113a4f44243b9ef35ad422d4fb", "kind": "graph", "alt": "The share of the meetings against their energy at 298 and at 308 kelvin. Both curves fall from the left and nearly cover each other. The part above 10 kilojoule per mole is shaded, and beside it drawn twenty times as high: there the curve for 308 kelvin lies above the other one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
