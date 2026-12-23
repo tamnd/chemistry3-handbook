@@ -31,7 +31,7 @@ For most bonds the step for the electrons is far too large. Ethene, with a singl
 It wakes up when double bonds stand in a row. From @sec:cjg-step you know that the step gets smaller with each double bond that joins the row, and the wavelength longer.
 
 ::: definition def:ifr-chromophore (Chromophore) {lean="none: a name for a part of a molecule"}
-The part of a molecule that takes up ultraviolet or visible light is its **chromophore**. In most organic molecules it is a row of [[conjugation|conjugated]] double bonds or a benzene ring.
+The part of a molecule that takes up ultraviolet or visible light is its **chromophore**. In most organic molecules it is a row of [[conjugation>|conjugated]] double bonds or a benzene ring.
 :::
 
 | Substance | Double bonds in the row | Band at |

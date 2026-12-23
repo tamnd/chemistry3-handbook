@@ -30,7 +30,7 @@ For small changes $s$ of the length of a bond, the force that brings it back is 
 
 A single bond has about 300 to 800 N/m, a double bond 900 to 1300, and a triple bond 1500 to 2300. You will compute these numbers from spectra yourself. A spring with 500 N/m gets one centimetre longer when half a kilogram hangs on it. You can buy one in a shop. So a bond is no strange thing as springs go. What is strange is how little hangs on it.
 
-But which mass counts, when a ball hangs at *each* end? Not the sum, and not the larger one. It is the [[reduced-mass|reduced mass]]
+But which mass counts, when a ball hangs at *each* end? Not the sum, and not the larger one. It is the [[reduced-mass>|reduced mass]]
 $$ m_\mathrm{r} = \frac{m_1 m_2}{m_1 + m_2}. $$ {#eq:ifr-reduced-mass}
 
 ::: theorem thm:ifr-spring (The note of two balls on a spring) {lean="none: mechanics of two points, derived in the text"}
@@ -147,7 +147,7 @@ Three things follow, and you will use all of them:
 
 ## What the instrument draws {#sec:ifr-valley}
 
-The instrument sends light of all these wavenumbers through a thin layer of the sample. For each wavenumber it compares how much comes out with how much went in. The share that comes out is the [[transmittance]] $T$. Where no bond swings with the note of the light, all of it comes through, and the line runs at the top, near 100 %. Where a bond takes the light away, the line falls (@fig:ifr-how-light-is-lost).
+The instrument sends light of all these wavenumbers through a thin layer of the sample. For each wavenumber it compares how much comes out with how much went in. The share that comes out is the **transmittance** $T$. Where no bond swings with the note of the light, all of it comes through, and the line runs at the top, near 100 %. Where a bond takes the light away, the line falls (@fig:ifr-how-light-is-lost).
 
 ::: figure fig:ifr-how-light-is-lost {fig=a2-05-how-light-is-lost width=1}
 Light of three notes falls on a layer. Two pass, and at the third one a bond takes most of it. Below is the curve that the instrument draws: the valley is the light that is missing. Invented for this page.
