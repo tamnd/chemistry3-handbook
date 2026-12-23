@@ -542,6 +542,51 @@ entries:
     home: F2
     source: choice of this project
     note: "one batch is một mẻ. No textbook was opened for this term yet"
+  - en: filtration
+    vi: lọc
+    home: F2
+    source: choice of this project
+    note: "the paper is giấy lọc, the solid on it bánh chất rắn. No textbook was opened for this term yet"
+  - en: filtrate
+    vi: dịch lọc
+    home: F2
+    source: choice of this project
+    note: "what goes through the paper. No textbook was opened for this term yet"
+  - en: suction filtration
+    vi: lọc hút
+    home: F2
+    source: choice of this project
+    note: "the set-up is bộ lọc hút, its bottle against water that runs back is bình bẫy. No textbook was opened for this term yet"
+  - en: solubility curve
+    vi: đường cong độ tan
+    home: F2
+    source: choice of this project
+    note: "in a sentence the text says đường cong. No textbook was opened for this term yet"
+  - en: supersaturation
+    vi: sự quá bão hoà
+    home: F2
+    source: choice of this project
+    note: "the solution is dung dịch quá bão hoà. No textbook was opened for this term yet"
+  - en: seed crystal
+    vi: mầm tinh thể
+    home: F2
+    source: choice of this project
+    note: "mầm for short. No textbook was opened for this term yet"
+  - en: mother liquor
+    vi: nước cái
+    home: F2
+    source: choice of this project
+    note: "the liquid that is left when the crystals have come out. No textbook was opened for this term yet"
+  - en: washing water
+    vi: nước rửa
+    home: F2
+    source: choice of this project
+    note: "one wash is một lần rửa. No textbook was opened for this term yet"
+  - en: constant mass
+    vi: khối lượng không đổi
+    home: F2
+    source: choice of this project
+    note: "two weighings a day apart agree. No textbook was opened for this term yet"
   - en: near miss
     vi: lần suýt gặp nạn
     home: F2
