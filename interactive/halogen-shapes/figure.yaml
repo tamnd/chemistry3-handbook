@@ -52,7 +52,7 @@ say:
   ring:
     en: "Seven bonds and no lone pair. Tilt it by 90 degrees to see the ring of five."
     vi: "Bảy liên kết và không có cặp electron riêng nào. Hãy nghiêng 90 độ để thấy vòng năm nguyên tử."
-  off:
+  hidden:
     en: "The lone pairs are hidden. The atoms that are left give the shape its name."
     vi: "Các cặp electron riêng đã ẩn. Những nguyên tử còn lại cho hình dạng cái tên của nó."
 # By counting: 7 electrons of the middle atom and one from each fluorine, in pairs. ClF 8/2 = 4, ClF3 10/2 = 5, BrF5 12/2 = 6, IF7 14/2 = 7.
@@ -66,6 +66,6 @@ checks:
   - in: {which: 3, lone: 1, turn: 20, tilt: 15}
     out: {bonds: 7, lone: 0, pairs: 7, say: ring}
   - in: {which: 1, lone: 0, turn: 20, tilt: 15}
-    out: {bonds: 3, lone: 2, pairs: 5, say: off}
+    out: {bonds: 3, lone: 2, pairs: 5, say: hidden}
   - in: {which: 3, lone: 0, turn: 20, tilt: 15}
     out: {bonds: 7, lone: 0, pairs: 7, say: ring}

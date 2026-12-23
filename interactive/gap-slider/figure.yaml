@@ -45,16 +45,16 @@ say:
 # From a second program (Python, `model` of the still picture). By hand: 1239.84/2.25 = 551.04 nm.
 checks:
   - in: {gap: 4.0, much: 1}
-    out: {peak: 309.96, lost: 0.6571, say: none}
+    out: {peak: 309.96, lost: 0.6571492523, say: none}
   - in: {gap: 3.1, much: 1}
-    out: {peak: 399.9484, lost: 30.3521, say: yellow}
+    out: {peak: 399.9483870968, lost: 30.3520536602, say: yellow}
   - in: {gap: 2.6, much: 1}
-    out: {peak: 476.8615, lost: 62.7669, say: red}
+    out: {peak: 476.8615384615, lost: 62.7668768987, say: red}
   - in: {gap: 2.25, much: 1}
-    out: {peak: 551.04, lost: 72.3094, say: violet}
+    out: {peak: 551.04, lost: 72.3094310663, say: violet}
   - in: {gap: 3.0, much: 4}
-    out: {peak: 413.28, lost: 58.1678, say: red}
+    out: {peak: 413.28, lost: 58.1677563405, say: red}
   - in: {gap: 1.9, much: 1}
-    out: {peak: 652.5474, lost: 59.3998, say: blue}
+    out: {peak: 652.5473684211, lost: 59.3997956746, say: blue}
   - in: {gap: 2.35, much: 4}
-    out: {peak: 527.5915, lost: 97.1154, say: dark}
+    out: {peak: 527.5914893617, lost: 97.1154120981, say: dark}

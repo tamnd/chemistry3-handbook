@@ -15,7 +15,7 @@ chbFigure("halogen-shapes", (function () {
     drag: { x: "turn", y: "tilt" },
     model: function (v) {
       var s = SET[v.which], q = s.at.length - s.bonds;
-      return { bonds: s.bonds, lone: q, pairs: s.at.length, say: v.lone || !q ? ["line", "tee", "pyramid", "ring"][v.which] : "off" };
+      return { bonds: s.bonds, lone: q, pairs: s.at.length, say: v.lone || !q ? ["line", "tee", "pyramid", "ring"][v.which] : "hidden" };
     },
     draw: function (v, m, t) {
       var s = SET[v.which], o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 135, scale: 56 }, parts, mol = { atoms: [[s.mid, 0, 0, 0]], bonds: [] };
