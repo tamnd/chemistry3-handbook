@@ -1,0 +1,14 @@
+key: zanotto1998
+type: article
+authors: [Edgar Dutra Zanotto]
+title: "Do cathedral glasses flow?"
+journal: American Journal of Physics
+volume: 66
+number: 5
+year: 1998
+pages: "392-395"
+doi: 10.1119/1.19026
+open: false
+note: A calculation of the time that glass needs to flow at room temperature, against the story of old church windows. Only the abstract was read, at OpenAlex.
+uses:
+  I1/08: The time is far beyond any human one, so the thick lower edge of an old pane does not come from flow.
