@@ -10,7 +10,7 @@ Onions before and after. On the left sliced red onions, on the right fried onion
 
 ## A pan of onions {#sec:imi-brown}
 
-Onions have sugars, and they have amino acids. In the heat both react with each other. This is the *Maillard reaction*, after Louis Camille Maillard, who described it in 1912. It gives bread its brown crust and coffee its colour [@wikipediamaillard2026].
+Look at the two pictures in @fig:imi-onion. Onions have sugars, and they have amino acids. In the heat both react with each other. This is the *Maillard reaction*, after Louis Camille Maillard, who described it in 1912. It gives bread its brown crust and coffee its colour [@wikipediamaillard2026].
 
 The first step is yours. A sugar such as glucose is a ring most of the time. In a small part of its molecules the ring is open, and there is an aldehyde group at the end. (We give no share here. You will meet the number in Chapter 13.) The amino group of an amino acid adds, water leaves, and there is a C=N.
 

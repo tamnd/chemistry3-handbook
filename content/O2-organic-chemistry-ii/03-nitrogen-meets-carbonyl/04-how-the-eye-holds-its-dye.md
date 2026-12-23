@@ -72,7 +72,7 @@ A C=C does not turn in the dark (@sec:eli-e-or-z). In ethene the hill for a turn
 The chain before and after the light, seen from the side. In the pocket the bent form is twisted, by 41 degrees at the bond 11-12. You can turn the bond in small steps and watch the distance between the two ends.
 :::
 
-Look at the place of the lysine. The nitrogen atom is fixed at one end of the dye, and the ring sits firmly at the other end. When the chain stretches, one of the two has to give way, and it pushes on the protein. This push is the signal. It is a small thing: from the carbon atom at the ring to the last one of the chain it is 10.0 Å in the bent form of the crystal, and 10.9 Å in the straight one as computed.
+Look at the place of the lysine. The nitrogen atom is fixed at one end of the dye, and the ring sits firmly at the other end. When the chain stretches, one of the two has to give way, and it pushes on the protein. This push is the signal. It is a small thing: from the carbon atom at the ring to the last one of the chain it is 10.0 Å in the bent form of the crystal. If only this one bond turns to *trans* and all the rest stays as it is, it becomes 11.1 Å.
 
 ::: misconception mis:imi-light-breaks
 "The light breaks the bond between the dye and the protein." No, not in this step. The light turns the C=C at atoms 11 and 12, and the C=N to the lysine is still closed. It opens later, in the dark, and what opens it is water. The two steps have different places in the molecule and different causes.

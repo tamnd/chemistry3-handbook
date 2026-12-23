@@ -230,6 +230,44 @@ def balls(c, name, x, y, scale=0.3, turn=0, tilt=0, **kw):
     models.molecule(c, record(name), turn, tilt, scale, at=(x, y), hydrogens=True, **kw)
 
 
+# ---------------------------------------------------------------------------------------------- the dye in its pocket
+# The heavy atoms of chain A in the crystal of rhodopsin from cattle, Protein Data Bank 1U19 (refs/pdb1u19.yaml), turned so that the chain lies
+# along x: 1 to 20 retinal in the order of its record, 21 to 26 lysine 296 from the nitrogen atom to the chain of the protein, 27 to 31 the end of
+# glutamate 113. The bonds have the numbers from 1.
+POCKET = [
+    ("C", -1.866, -1.797, -1.897), ("C", -2.779, -1.228, -0.835), ("C", -2.691, 0.022, -0.153), ("C", -3.888, 0.48, 0.798), ("C", -4.942,
+    -0.621, 1.07), ("C", -5.189, -1.581, -0.052), ("C", -3.911, -2.216, -0.567), ("C", -4.678, 1.676, 0.204), ("C", -3.393, 0.894, 2.224),
+    ("C", -1.475, 0.904, -0.282), ("C", -0.158, 0.613, -0.494), ("C", 1.033, 1.474, -0.518), ("C", 2.233, 0.815, -0.583), ("C", 3.548, 1.439,
+    -0.536), ("C", 4.719, 0.696, -0.468), ("C", 5.072, -0.53, 0.3), ("C", 6.379, -0.862, 0.191), ("C", 7.086, -1.859, 0.929), ("C", 4.077,
+    -1.301, 1.138), ("C", 0.823, 2.982, -0.468), ("N", 8.268, -2.255, 0.476), ("C", 9.19, -3.369, 0.786), ("C", 8.825, -4.848, 0.764), ("C",
+    7.388, -5.285, 0.552), ("C", 7.332, -6.763, 0.241), ("C", 5.899, -7.173, 0.117), ("C", 11.141, 2.191, -3.09), ("C", 11.639, 1.072,
+    -2.208), ("C", 10.516, 0.234, -1.657), ("O", 9.563, 0.836, -1.117), ("O", 10.583, -1.016, -1.76)]
+TIES = [
+    (1, 2, 1), (2, 3, 2), (3, 4, 1), (4, 5, 1), (5, 6, 1), (6, 7, 1), (7, 2, 1), (4, 8, 1), (4, 9, 1), (3, 10, 1), (10, 11, 2), (11, 12, 1),
+    (12, 13, 2), (13, 14, 1), (14, 15, 2), (15, 16, 1), (16, 17, 2), (17, 18, 1), (16, 19, 1), (12, 20, 1), (18, 21, 2), (21, 22, 1), (22, 23,
+    1), (23, 24, 1), (24, 25, 1), (25, 26, 1), (27, 28, 1), (28, 29, 1), (29, 30, 2), (29, 31, 1)]
+
+
+def turn_bond(degrees):
+    """The places of the 20 atoms of retinal with the angle of the chain at the bond 11-12 set to -degrees. The ring half stays, and all the other
+    lengths and angles are those of the crystal, where the angle is 41 degrees."""
+    q = np.array([p[1:] for p in POCKET[:20]])
+    o, axis = q[13], (q[14] - q[13]) / np.linalg.norm(q[14] - q[13])
+    b, d = q[12] - o, q[15] - q[14]
+    v, w = b - (b @ axis) * axis, d - (d @ axis) * axis
+    g = math.radians(-degrees) - math.atan2(np.cross(axis, v) @ w, v @ w)
+    for i in range(15, 19):
+        r = q[i] - o
+        q[i] = o + r * math.cos(g) + np.cross(axis, r) * math.sin(g) + axis * (axis @ r) * (1 - math.cos(g))
+    return q
+
+
+def solid(atoms, bonds):
+    """A molecule for the models: atoms are (symbol, x, y, z), and no hydrogen atoms are added."""
+    return mole.Molecule("", [mole.Atom(a[0]) for a in atoms], [mole.Bond(a - 1, b - 1, n) for a, b, n in bonds],
+                         record={"space": {"source": "1U19", "xyz": [list(a[1:]) for a in atoms]}})
+
+
 # ---------------------------------------------------------------------------------------------- numbers of the chapter
 def free(ph, pka):
     """The free part of an amine."""
@@ -256,7 +294,7 @@ def band(x, middle, height=1.0, half=1900.0):
     return height * np.exp(-math.log(2) * ((1e7 / x - 1e7 / middle) / half) ** 2)
 
 
-__all__ = ["CENTRE", "Canvas", "FILL", "FULL", "IN", "MARK", "MOVES", "OUT", "PT", "R3", "RICH", "RIGHT", "RT", "STRUT", "TRAFFIC", "WIDE", "WRONG",
+__all__ = ["CENTRE", "Canvas", "FILL", "FULL", "IN", "MARK", "MOVES", "OUT", "POCKET", "PT", "R3", "RICH", "RIGHT", "RT", "STRUT", "TIES", "TRAFFIC", "WIDE", "WRONG",
            "axes", "balls", "band", "bent", "both", "card", "ce", "copy", "corner", "cross", "dye", "energy", "figure", "frame", "free", "general",
-           "hook", "lines", "mark", "math", "mole", "models", "molecules", "move", "np", "page", "rate", "record", "ring", "sign", "sk", "step",
-           "tag", "tint", "top", "turned", "wavy", "words"]
+           "hook", "lines", "mark", "math", "mole", "models", "molecules", "move", "np", "page", "rate", "record", "ring", "sign", "sk", "solid", "step",
+           "tag", "tint", "top", "turn_bond", "turned", "wavy", "words"]
