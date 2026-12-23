@@ -45,4 +45,4 @@ def rich(c):
             c.label((x - 0.6, y + 0.3), r"\scriptstyle -", pos="center")
             c.label((x + 0.75, y), r"\mathrm{PPh_3}", pos="center")
             c.label((x + 0.53, y + 0.3), r"\scriptstyle +", pos="center")
-        c.circle(p, 0.4 if kind in ("mg", "br", "yl") else 0.27, color="#86198F", width=1.4)
+        c.circle(p, 0.47 if kind in ("mg", "br", "yl") else 0.27, color="#86198F", width=1.4)

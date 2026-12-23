@@ -23,13 +23,13 @@ def summary(c):
         plus(c, 4.05, y - 0.15)
         sk(c, "acetone", 5.2, y - 0.15, 0.62)
         go(c, 6.5, y - 0.15, 2.1, "" if k == 2 else WATER)
-        move(c, "A", 7.3 if k == 2 else 7.5, y + 0.55, 0.2)
+        move(c, "A", 7.3 if k == 2 else 7.55, y + (0.55 if k == 2 else 0.72), 0.2)
         if k == 2:
-            move(c, "L*", 7.8, y + 0.55, 0.2)
+            move(c, "L*", 7.82, y + 0.55, 0.2)
         d = sk(c, ("2-methylpentan-2-ol", "propan-2-ol", "2-methylbut-2-ene")[k], 10.6, y - 0.12, 0.62, h=(2,) if k == 1 else ())
         if k == 0:
             new(c, d, 3, 4)
         elif k == 1:
             new(c, d, 2, len(d.mol.atoms) + 1) if len(d.at) > len(d.mol.atoms) else None
         else:
-            new(c, d, 2, 3)
+            new(c, d, 2, 4)

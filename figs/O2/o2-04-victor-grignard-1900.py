@@ -14,7 +14,7 @@ METAL, HALIDE, KETONE = "#4B5563", "#B45309", "#1D4ED8"
             "haloalkane go into the first box, and only then comes the ketone at a second box, with the words: works each time.")
 def story(c):
     page(c, FULL, H)
-    for x, wide, year, who in ((0.05, 3.3, "1849", "Frankland"), (3.5, 3.9, "1898", "Barbier"), (7.55, 5.85, "1900", "Grignard")):
+    for x, wide, year, who in ((0.05, 2.9, "1849", "Frankland"), (3.1, 4.1, "1898", "Barbier"), (7.35, 6.05, "1900", "Grignard")):
         field(c, x, 0.05, x + wide, 6.75)
         say(c, x + 0.2, 6.35, year, pos="right")
         say(c, x + wide - 0.2, 6.35, who, "mutedtext", "left")
@@ -26,12 +26,12 @@ def story(c):
     def vessel(x, y, w, h=1.3):
         c.path([(x - w / 2, y + h), (x - w / 2, y), (x + w / 2, y), (x + w / 2, y + h)], color="ink", width=1.2)
 
-    c.label((1.7, 3.7), r"\mathrm{C{-}Zn}", pos="center")
-    say(c, 1.7, 2.0, "carbon and zinc,", "mutedtext")
-    say(c, 1.7, 1.55, "burns in air", "mutedtext")
+    c.label((1.5, 3.7), r"\mathrm{C{-}Zn}", pos="center")
+    say(c, 1.5, 2.0, "carbon and zinc,", "mutedtext")
+    say(c, 1.5, 1.55, "burns in air", "mutedtext")
     for k, (words, colour) in enumerate((("metal", METAL), ("haloalkane", HALIDE), ("ketone", KETONE))):
-        card(4.45, 5.45 - 0.7 * k, words, colour, 1.75)
-        c.arrow((5.35, 5.45 - 0.7 * k), (6.0, 3.65 + 0.12 * (1 - k)), color=GREY, width=0.9)
+        card(4.2, 5.45 - 0.7 * k, words, colour, 1.75)
+        c.arrow((5.13, 5.45 - 0.7 * k), (6.0, 3.65 + 0.12 * (1 - k)), color=GREY, width=0.9)
     vessel(6.1, 2.2, 1.7)
     say(c, 5.45, 1.55, "all together:", "mutedtext")
     say(c, 5.45, 1.1, "once it worked", "mutedtext")
@@ -43,6 +43,6 @@ def story(c):
     c.arrow((8.65, 4.4), (8.65, 3.0), color=GREY, width=0.9)
     c.arrow((11.7, 4.75), (11.7, 3.0), color=GREY, width=0.9)
     c.arrow((9.65, 2.6), (10.7, 2.6), color="ink", width=1.1)
-    say(c, 8.65, 1.55, "first the reagent,", "mutedtext")
-    say(c, 11.7, 1.55, "then the partner:", "mutedtext")
+    say(c, 8.65, 1.55, "first the reagent", "mutedtext")
+    say(c, 11.7, 1.55, "then the partner", "mutedtext")
     say(c, 10.2, 0.9, "it works each time")

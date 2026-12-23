@@ -175,7 +175,7 @@ def flat(c, x, y, right, back, front, colour=GREY, long=1.0, plate=True):
     the front left. Each of back and front is the words of the group. From above the way right, back, front goes round against the clock."""
     a, b, d = (x + long, y), (x - 0.62 * long, y + 0.42 * long), (x - 0.72 * long, y - 0.44 * long)
     if plate:
-        c.polygon([(x - 1.75 * long, y - 0.78 * long), (x + 1.25 * long, y - 0.78 * long), (x + 1.75 * long, y + 0.78 * long), (x - 1.25 * long, y + 0.78 * long)],
+        c.polygon([(x - 1.75 * long - 0.4, y - 0.78 * long), (x + 1.25 * long, y - 0.78 * long), (x + 1.75 * long, y + 0.78 * long), (x - 1.25 * long - 0.4, y + 0.78 * long)],
                   color=colour, width=0.8, fill=tint(colour, 0.85), layer=FILL)
     for s in (-0.045, 0.045):
         c.segment((x + 0.06, y + s), (a[0] - 0.17, y + s), color="ink", width=1.1)

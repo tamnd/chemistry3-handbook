@@ -16,7 +16,7 @@ def hands(c):
     me, et = r"\mathrm{CH_3}", r"\mathrm{C_2H_5}"
     for x, name, back, front in ((2.35, "acetone", me, me), (6.85, "butan-2-one", et, me), (11.35, "pentan-3-one", et, et)):
         y = 2.75
-        flat(c, x, y, r"\mathrm{O}", back, front, long=1.05)
+        flat(c, x, y, r"\mathrm{O}", back, front, long=0.95)
         for s in (1, -1):
             hydride(c, x, y + 1.85 * s)
             c.arrow((x, y + 1.6 * s), (x, y + 0.95 * s), color=IN, width=1.0)

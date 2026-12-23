@@ -22,11 +22,12 @@ def deck(c):
     page(c, FULL, H)
     say(c, 0.05, 8.15, "Givers", IN, "right")
     say(c, 0.05, 5.4, "Partners", OUT, "right")
-    for k, (name, words) in enumerate(GIVERS):
-        x = 0.05 + 2.7 * k
-        field(c, x, 5.75, x + 2.55, 7.8, IN, tint(IN, 0.94))
-        giver(c, name, x + 1.27, 6.95, 0.44)
-        say(c, x + 1.27, 6.08, words, IN if words != "?" else "ink")
+    x = 0.05
+    for (name, words), wide in zip(GIVERS, (2.2, 2.5, 3.2, 2.05, 2.9), strict=True):
+        field(c, x, 5.75, x + wide, 7.8, IN, tint(IN, 0.94))
+        giver(c, name, x + wide / 2, 6.95, 0.44)
+        say(c, x + wide / 2, 6.08, words, IN if words != "?" else "ink")
+        x += wide + 0.12
     for k, (name, words) in enumerate(PARTNERS):
         n = 4 if k < 4 else 3
         wide = 3.25 if n == 4 else 4.37
