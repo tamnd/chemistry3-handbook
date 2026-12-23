@@ -16,7 +16,7 @@ This is why the machine for it, the polarimeter, was the first witness in the hi
 
 ## From an angle to two shares {#sec:hnd-shares}
 
-A pure hand has a [[specific-rotation|specific rotation]] $[\alpha]$ (@def:mir-specific-rotation). A mixture of both hands shows only what is left over after left and right have undone each other. In O1 you turned this into two formulas for the excess $e$ and the two shares, @eq:mir-excess and @eq:mir-share. Here we use them on the case. An encyclopedia gives −61° for (*R*)-carvone and +61° for (*S*)-carvone [@wikipediacarvone2026].
+A pure hand has a [[specific-rotation>|specific rotation]] $[\alpha]$ (@def:mir-specific-rotation). A mixture of both hands shows only what is left over after left and right have undone each other. In O1 you turned this into two formulas for the excess $e$ and the two shares, @eq:mir-excess and @eq:mir-share. Here we use them on the case. An encyclopedia gives −61° for (*R*)-carvone and +61° for (*S*)-carvone [@wikipediacarvone2026].
 
 ::: example ex:hnd-angle (Four samples of carvone)
 *The invented readings*, already divided by the length of the tube and the density: −54.9°, −48.8°, −30.5° and −12.2°.
@@ -72,4 +72,4 @@ Mint and caraway smell different although every spectrum is the same. By @law:hn
 
 Carvone is a lucky case. In one study a group of 20 people could tell apart only three of ten pairs of mirror images [@laska1999]. So "they smell the same" would not be a clue at all.
 
-And there is a rule that no clue is worth breaking. **Nobody smells, tastes or opens a bottle without a sure label to find out what is in it.** Some vapours hurt at the first breath, and some give no warning. The noses in the studies got known, clean substances in known amounts. You have a polarimeter for this case, and in the next section you get something better.
+And there is a rule that no clue is worth breaking. **Nobody smells, tastes or opens a bottle without a sure label to find out what is in it.** Some vapours harm. The noses in the studies got known, clean substances in known amounts. You have a polarimeter for this case, and in the next section you get something better.

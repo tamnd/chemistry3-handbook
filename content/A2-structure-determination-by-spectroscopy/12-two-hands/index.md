@@ -8,7 +8,7 @@ The two forms of carvone, with a mirror between them. The labels of the bottles 
 
 Two bottles stand on the bench. Both labels say "carvone", in the same handwriting. The substance in the one is made by spearmint, and it is the main smell of its leaves. The substance in the other one comes from the seeds of caraway [@wikipediacarvone2026]. Someone filled them on the same day, and nobody wrote down which is which.
 
-You are a careful detective by now, so you do not open a bottle to smell at it. You send a drop of each to the four witnesses. The mass witness says $\ce{C10H14O}$ for both. The infrared witness draws the same curve twice. The carbon witness gives ten lines, and they are the same ten: 199.86, 146.69, 144.70, 135.40, 110.45, 43.13, 42.43, 31.21, 20.54 and 15.73 ppm. The proton witness has nothing to add. All four of them swear that you hold two bottles of one substance.
+You are a careful detective by now, so nobody opens a bottle to smell at it. The people of the laboratory have measured a drop of each with the four witnesses. The mass witness says $\ce{C10H14O}$ for both. The infrared witness draws the same curve twice. The carbon witness gives ten lines, and they are the same ten: 199.86, 146.69, 144.70, 135.40, 110.45, 43.13, 42.43, 31.21, 20.54 and 15.73 ppm. The proton witness has nothing to add. All four of them swear that you hold two bottles of one substance.
 
 They are wrong, and they are not lying. The nose of a person tells the two substances apart, and this has been tested with samples that were made in three different ways [@friedman1971]. The two molecules are built from the same atoms with the same bonds. But one is the mirror image of the other, as your left hand is of your right one.
 
@@ -19,7 +19,7 @@ Left: what you can see and touch, two bottles with one label. Middle: what the m
 :::
 
 ::: figure fig:hnd-look-here {fig=a2-12-look-here-first width=1}
-Look here first. Carvone has one carbon atom with four different neighbours. It has the ring in the colour. All of this chapter hangs on this one atom.
+Look here first. Carvone has one carbon atom with four different neighbours. It has the ring in the colour, and the numbers 1 to 4 stand at the neighbours. All of this chapter hangs on this one atom.
 :::
 
 ::: figure fig:hnd-field {fig=a2-12-field-which-hand width=1}
@@ -38,7 +38,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need three things. The first is the hand of a molecule, with its [[enantiomers]], its [[diastereomers]] and the turning of light (O1 Chapter 6, @sec:mir-three-things). The second is the area of a proton signal (Chapter 7). The third is the comb of two hydrogens that talk to each other (Chapter 8).
+You need three things. The first is the hand of a molecule, with its [[enantiomers>]], its [[diastereomers>]] and the turning of light (O1 Chapter 6, @sec:mir-three-things). The second is the area of a proton signal (Chapter 7). The third is the comb of two hydrogens that talk to each other (Chapter 8).
 
 1. A sample has 90 molecules of one hand and 10 of the other in every hundred. What is its excess?
 2. Which two of these are mirror images: (2*R*,3*R*), (2*R*,3*S*), (2*S*,3*S*)?

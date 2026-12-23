@@ -4,10 +4,10 @@ title: Two Hydrogens That Are Not Twins
 
 ## Four spots for two groups {#sec:hnd-four-spots}
 
-Go back to the tube with *one* hand of carvone, and no helper. Its ring has two $\ce{CH2}$ groups. In Chapter 10 you read a map that ties each hydrogen to its own carbon atom, the [[hsqc|HSQC]]. Two groups, two spots, you would say. @fig:hnd-hsqc shows the part of the measured map with these groups. There are four spots for them, two on each carbon line.
+Go back to the tube with *one* hand of carvone, and no helper. Its ring has two $\ce{CH2}$ groups. In Chapter 10 you read a map that ties each hydrogen to its own carbon atom, the [[hsqc>|HSQC]]. Two groups, two spots, you would say. @fig:hnd-hsqc shows the part of the measured map with these groups. There are four spots for them, two on each carbon line.
 
 ::: figure fig:hnd-hsqc {fig=a2-12-carvone-hsqc width=1}
-A part of the HSQC of (*R*)-carvone. Two spots at the height of one carbon line belong to one $\ce{CH2}$ group. The single spot between them is the CH of the centre. Measured: record 1202 of the BMRB, by Maria Nesterova, Lawrence Clos, Christopher Stancic, Mark Anderson and John Markley, 500 MHz, in CDCl₃ [@bmrb2026]; we cut out a range and drew it again.
+A part of the HSQC of (*R*)-carvone. Two spots at the height of one carbon line belong to one $\ce{CH2}$ group. The single spot at the lower left is the CH of the centre. Measured: record 1202 of the BMRB, by Maria Nesterova, Lawrence Clos, Christopher Stancic, Mark Anderson and John Markley, 500 MHz, in CDCl₃ [@bmrb2026]; we cut out a range and drew it again.
 :::
 
 ::: example ex:hnd-one-ch2 (One carbon, two shifts)
@@ -35,7 +35,7 @@ The test on three molecules. The marked hydrogens of the $\ce{CH2}$ group are re
 - **Two diastereomers.** The two hydrogens stand in different surroundings. They have two shifts.
 
 ::: definition def:hnd-diastereotopic (Diastereotopic) {lean="none: a definition by a test on paper"}
-Two atoms or groups of one molecule are **[[diastereotopic]]** if the replacement of the one or of the other by a new group gives two diastereomers. Their shifts are different in principle, in every solvent.
+Two atoms or groups of one molecule are **diastereotopic** if the replacement of the one or of the other by a new group gives two diastereomers. Their shifts are different in principle, in every solvent.
 :::
 
 ::: example ex:hnd-test (The test on 2-bromobutane)

@@ -12,14 +12,14 @@ Try it with your own hands. A right glove goes easily on a right hand. On a left
 One right glove meets a right hand and a left hand. The two pairs are different things, and you can see it from outside. Below, a paper bag meets the same two hands and finds nothing.
 :::
 
-Now do it with molecules. Take a mixture of two hands, and join each molecule to a helper of which you have only one hand. Say the helper is *S*. From the *R* hand you get *R*-*S*, and from the *S* hand *S*-*S*. The mirror image of *R*-*S* is *S*-*R*, and that is not in the tube. So the two products are no mirror pair. They are [[diastereomers]]: different distances, different shielding, different lines.
+Now do it with molecules. Take a mixture of two hands, and join each molecule to a helper of which you have only one hand. Say the helper is *S*. From the *R* hand you get *R*-*S*, and from the *S* hand *S*-*S*. The mirror image of *R*-*S* is *S*-*R*, and that is not in the tube. So the two products are no mirror pair. They are [[diastereomers>]]: different distances, different shielding, different lines.
 
 ::: figure fig:hnd-helper-makes-two {fig=a2-12-helper-makes-two width=1}
 The two hands of butan-2-ol, each joined to one hand of the helper acid MTPA. The part of the helper is the same in both. The two products have the letters *R*,*S* and *S*,*S*. Drawn from the records of the two structures.
 :::
 
 ::: definition def:hnd-chiral-derivatising-agent (Chiral helper) {lean="none: a name for a use"}
-A **[[chiral-derivatising-agent|chiral helper]]** is a substance with one hand that is joined to a sample, so that the two hands of the sample become two diastereomers. In papers it is called a *chiral derivatising agent*.
+A **chiral helper** is a substance with one hand that is joined to a sample, so that the two hands of the sample become two diastereomers. In papers it is called a *chiral derivatising agent*.
 :::
 
 The best known helper is an acid with a long name, 3,3,3-trifluoro-2-methoxy-2-phenylpropanoic acid. Everybody says MTPA or *Mosher's acid*, after Harry Mosher, who used it first [@wikipediamosheracid2026]. It joins to an alcohol as an ester, and to an amine as an amide. Look at what sits on its centre: a benzene ring, a $\ce{CF3}$ group, an $\ce{OCH3}$ group and the carbon atom of the acid. There is no hydrogen on the centre. The hand of the helper stays as it is while the ester is made. The $\ce{OCH3}$ group gives one tall line in an empty place, and fluorine gives a second spectrum with hardly any other line in it.

@@ -29,7 +29,7 @@ Look at an ester of MTPA. In the shape that chemists use for this argument, thre
 You know from Chapter 7 what the face of a ring does. The electrons that go round in it weaken the field above and below the ring, and a hydrogen there has a *lower* shift. So the arm on the side of the ring moves to lower shift (@fig:hnd-helper-shield).
 
 ::: figure fig:hnd-helper-shield {fig=a2-12-helper-as-a-shield width=1}
-(*R*)-Butan-2-ol as an ester of the two hands of MTPA, in the shape of the model. On the left the ring stands over the $\ce{CH3}$ group beside the centre, on the right over the $\ce{CH2CH3}$ group. Drawn from the records of the structures, with the bonds turned into the plane of the model.
+(*R*)-Butan-2-ol as an ester of the two hands of MTPA, in the shape of the model. The broken line is the plane of the model, seen on its edge. In the left picture the ring is on the side of the $\ce{CH3}$ arm, in the right picture on the side of the $\ce{CH2CH3}$ arm. Drawn from the records of the structures, with the bonds turned into the plane of the model.
 :::
 
 One ester is not enough, because you do not know the shift without the ring. So one makes *two* esters, one with each hand of the helper. In one of them the first arm is in the shade, in the other one the second arm. Subtract the two lists, always in the same direction: $\Delta\delta = \delta_S - \delta_R$, the shift in the ester of the *S* acid less the shift in the ester of the *R* acid.
@@ -55,10 +55,10 @@ The help comes from the inner electrons. If the energy of the X-rays is close to
 
 Today the computer gives one number with each structure, the *Flack number*. It says how large the share of the mirror image would have to be to explain the pairs [@wikipediaflack2026].
 
-- **Near 0**, with a small uncertainty: the drawn hand fits.
-- **Near 1**: the mirror image fits. Turn the drawing round.
-- **Near one half**: both hands are in the crystal, or two crystals have grown into each other.
-- **A large uncertainty**: the atoms are too light, and the number says nothing.
+- *Near 0*, with a small uncertainty: the drawn hand fits.
+- *Near 1*: the mirror image fits. Turn the drawing round.
+- *Near one half*: both hands are in the crystal, or two crystals have grown into each other.
+- *A large uncertainty*: the atoms are too light, and the number says nothing.
 
 And the crystal is one crystal. It may come from a bottle with 5 % of the other hand, and it does not have to have the same shares as the bottle.
 

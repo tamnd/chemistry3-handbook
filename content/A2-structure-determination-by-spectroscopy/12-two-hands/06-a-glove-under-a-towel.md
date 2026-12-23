@@ -16,13 +16,13 @@ One person feels, and the other one deals and writes. It takes about half an hou
 
 ::: safety
 
-- **Eyes stay free.** The things are hidden under a towel on the table. Nothing goes over a face or round a neck.
+- **Eyes stay free.** The things are hidden under a towel on the table. Nothing goes over a face or round a neck. Nothing here can splash, fly or break, so you need no safety glasses.
 - **Sit.** The person who feels sits at the table the whole time.
 - **Gloves:** two pairs of household gloves, new, or washed and dry. Take no glove that was ever used with a cleaning product, a paint or a garden product: rests of it can hurt the skin.
 - **Allergy:** no glove has latex in it. Read the pack. If it does not say what the gloves are made of, take other ones.
-- **Children:** a child under six does not take part, and a child under 14 does this with an adult beside.
-- **Afterwards:** wash your hands with soap. The gloves are for the kitchen again, and the towel goes into the wash.
-- **If something goes wrong:** if the skin itches or gets red, stop, take the gloves off the table and wash the skin with water. If somebody cannot breathe well, or if lips or face swell, call the emergency number of your country at once.
+- **Children:** a child under six does not take part and gets no paper ball to play with, and a child under 14 does this with an adult beside.
+- **Afterwards:** wash your hands with soap. The gloves are for the kitchen again, and the towel goes into the wash. The slips and the paper ball go into the waste bin for paper.
+- **If something goes wrong:** if somebody cannot breathe well, or if lips or face swell, call the emergency number at once. If the skin itches or gets red, stop, take the gloves off the table and wash the skin with water and soap. Write the emergency number of your country here before you start: ______
 
 :::
 
@@ -49,6 +49,7 @@ The table. The hands and the gloves are under the towel, and the eyes are free. 
 7. Make two balls of paper from two equal sheets, as alike as you can. Make a small pencil dot on one of them. The dot stands for "left", and no dot stands for "right".
 8. Put the tool back into the drawer. Lay a third ball under the towel as the new tool.
 9. Do ten rounds as before, with the two balls in place of the gloves.
+10. At the end the slips and the balls go into the waste paper.
 
 :::
 
@@ -56,8 +57,8 @@ The table. The hands and the gloves are under the towel, and the eyes are free. 
 
 Do your own rounds first. This is what we expect, and what chance gives.
 
-- **With the glove** you should be right nearly every time. A left glove and a right one do not cover each other when both have the palm down: the thumbs point to opposite sides.
-- **With the ball** you guess. Chance gives 5 of 10 on average. In 89 of 100 such series the number lies between 3 and 7. Eight or more happens by luck in 5 of 100.
+- *With the glove* you should be right nearly every time. A left glove and a right one do not cover each other when both have the palm down: the thumbs point to opposite sides.
+- *With the ball* you guess. Chance gives 5 of 10 on average. In 89 of 100 such series the number lies between 3 and 7. Eight or more happens by luck in 5 of 100.
 
 The tool with a hand finds the hand. The ball has no hand, and it finds nothing, although your fingers are just as good in both rounds. This is @law:hnd-no-hand-no-difference on a kitchen table, and the glove is the chiral helper of @def:hnd-chiral-derivatising-agent.
 
