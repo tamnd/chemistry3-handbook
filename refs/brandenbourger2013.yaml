@@ -1,0 +1,12 @@
+key: brandenbourger2013
+type: preprint
+authors: [Martin Brandenbourger, Stéphane Dorbolo]
+title: "Electrically charged droplet: Influence of the generator configuration and the nature of the liquid"
+year: 2013
+arxiv: "1304.4080"
+url: https://arxiv.org/abs/1304.4080
+accessed: 2026-12-23
+open: true
+note: Drops fell from a needle between two metal plates with a voltage of up to 200 V, and each drop gave its charge to a metal cup. The charge of drops of water grew in proportion to the voltage. Twice distilled water, ethanol, acetone and octane took up charge in nearly the same way, so the polarity of the molecules does not decide. Silicone oil, which conducts far less, took up hardly any.
+uses:
+  S14/05: Drops of a liquid that form near a charged plate carry a charge, also when the molecules have no ends.

@@ -9,24 +9,24 @@ inputs:
     start: 1
 readout:
   - key: row
-    label: {en: "Row: 1 is clear, 2 is cloudy, 3 is dark", vi: "Hàng: 1 là trong suốt, 2 là mờ, 3 là không nhìn qua được"}
+    label: {en: "Row: 1 is clear, 2 is cloudy, 3 is dark", vi: "Hàng: 1 là trong suốt, 2 là mờ, 3 là kín"}
     digits: 0
 say:
   plastic:
     en: "Clear plastic. You see all of the cat."
-    vi: "Nhựa trong suốt. Bạn thấy rõ cả con mèo."
+    vi: "Nhựa trong suốt. Em thấy rõ cả con mèo."
   baking:
     en: "Baking paper. You see the cat, but it is pale."
-    vi: "Giấy nướng bánh. Bạn thấy con mèo, nhưng nó nhạt màu."
+    vi: "Giấy nướng bánh. Em thấy con mèo, nhưng nó nhạt đi."
   kitchen:
     en: "Kitchen paper. The cat is paler."
-    vi: "Giấy bếp. Con mèo nhạt màu hơn."
+    vi: "Giấy lau bếp. Con mèo nhạt hơn nữa."
   writing:
     en: "Writing paper. You see only a little of the cat."
-    vi: "Giấy viết. Bạn chỉ thấy con mèo một chút."
+    vi: "Giấy viết. Em chỉ thấy con mèo một chút thôi."
   card:
     en: "Thick card. You see nothing of the cat."
-    vi: "Bìa dày. Bạn không thấy con mèo."
+    vi: "Bìa dày. Em không thấy con mèo đâu."
 checks:
   - in: {sheet: 1}
     out: {row: 1, say: plastic}
