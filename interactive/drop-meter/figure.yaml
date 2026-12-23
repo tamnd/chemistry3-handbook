@@ -1,0 +1,51 @@
+# E1, chapter 6. Two readings with a ruler give the contact angle of a small drop, theta = 2 arctan(2h/w), and the volume of the piece of
+# a ball, pi h (3 (w/2)^2 + h^2)/6. Above 10 mm^3 the weight of the water bends the drop, by about 3 degrees at 41 and 6 at 109. The still picture is figs/E1/e1-06-angle-read-three-times.py.
+inputs:
+  - key: width
+    label: {en: "Width of the drop on the floor, mm", vi: "Bề rộng của giọt trên mặt chảo, mm"}
+    min: 1
+    max: 5
+    step: 0.25
+    start: 3
+  - key: height
+    label: {en: "Height of the drop, mm", vi: "Chiều cao của giọt, mm"}
+    min: 0.25
+    max: 3
+    step: 0.05
+    start: 1.5
+readout:
+  - key: angle
+    label: {en: "Contact angle, degrees", vi: "Góc tiếp xúc, độ"}
+    digits: 0
+  - key: volume
+    label: {en: "Water in the drop, mm³", vi: "Lượng nước trong giọt, mm³"}
+    digits: 1
+say:
+  heavy:
+    en: "Too much water for this formula. A real drop of this size is pressed flat by its own weight."
+    vi: "Quá nhiều nước cho công thức này. Giọt thật cỡ này bị chính trọng lượng của nó ép bẹt xuống."
+  flat:
+    en: "A flat drop. The floor pulls at the water, as clean glass and the skin of a metal do."
+    vi: "Giọt nằm bẹt. Mặt chảo kéo nước về phía nó, như thủy tinh sạch và lớp vỏ của kim loại."
+  middle:
+    en: "In between. The floor holds the water, but not well."
+    vi: "Ở mức giữa. Mặt chảo có giữ nước, nhưng không chặt."
+  half:
+    en: "Exactly half a ball. The height is half the width, and the line at the edge stands upright."
+    vi: "Đúng một nửa quả cầu. Chiều cao bằng nửa bề rộng, và đường ở mép giọt đứng thẳng."
+  tall:
+    en: "The drop leans over its own edge. The floor hardly holds the water."
+    vi: "Giọt nhô ra ngoài mép của nó. Mặt chảo hầu như không giữ nước."
+# By hand: 2 * 0.75/4 = 0.375 has the arctan 20.556 degrees, twice is 41.112; pi * 0.75 * (3 * 4 + 0.5625)/6 = 4.933. 2 * 1.75/2.5 = 1.4 has
+# 54.462 degrees, twice is 108.925; pi * 1.75 * (3 * 1.5625 + 3.0625)/6 = 7.101. 3 and 1.5: half a ball, 2 pi 3.375/3 = 7.069. 5 and 2.5: 32.72.
+checks:
+  - in: {width: 4, height: 0.75}
+    out: {angle: 41.11209043916693, volume: 4.933282213840222, say: flat}
+  - in: {width: 2.5, height: 1.75}
+    out: {angle: 108.92464441605124, volume: 7.1013083940519275, say: tall}
+  - in: {width: 3, height: 1.5}
+    out: {angle: 90.0, volume: 7.0685834705770345, say: half}
+  - in: {width: 2.5, height: 1}
+    out: {angle: 77.31961650818019, volume: 2.9779680362153247, say: middle}
+  - in: {width: 5, height: 2.5}
+    out: {angle: 90.0, volume: 32.72492347489368, say: heavy}

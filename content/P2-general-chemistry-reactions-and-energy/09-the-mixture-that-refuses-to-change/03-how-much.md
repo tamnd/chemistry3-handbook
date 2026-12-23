@@ -48,7 +48,7 @@ Three terms, and each has a meaning. The first belongs to the buffer. It is prop
 
 Now the best place. The first term is largest where $K_\mathrm{a}h/(K_\mathrm{a}+h)^2$ is largest. A square is never negative, so $(K_\mathrm{a}-h)^2 \ge 0$. Add $4K_\mathrm{a}h$ to both sides, and you have $(K_\mathrm{a}+h)^2 \ge 4K_\mathrm{a}h$. So the fraction is never more than $\frac{1}{4}$, and it is $\frac{1}{4}$ only if $h = K_\mathrm{a}$. In words, the best place is where the pH is the $\mathrm{p}K_\mathrm{a}$ and the two partners are equal. There
 
-$$ \beta \approx \frac{\ln 10}{4}\,c = 0.576\,c. $$ {#eq:buf-best}
+$$ \beta \approx \frac{\ln 10}{4}\,c = \qty{0.576}{}\,c. $$ {#eq:buf-best}
 
 ::: lean der:buf-capacity
 **A computer checked this.** Lean checked that the slope of @eq:buf-charge against the pH is @eq:buf-capacity, at every pH. It also checked that the buffer term has its highest point at $h = K_\mathrm{a}$ and only there. This is true for each weak acid. The balance of the charges and the two constants went in as they are, so the result is good for a dilute solution.

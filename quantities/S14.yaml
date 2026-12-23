@@ -1,0 +1,65 @@
+# S14 Bonding and Structure (quantities/README.md)
+#
+# An energy belongs to one bond or one pair of particles, in eV in the text, so its dimension has no "per mole". Bond energy
+# is D as in P1, where it counts for one mole. The writer of a chapter adds its own.
+
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: S14
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: S14
+- symbol: \rho
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: S14
+- symbol: d
+  name: distance between two nuclei
+  dim: L
+  unit: m
+  home: S14
+- symbol: E
+  name: energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S14
+- symbol: D
+  name: bond energy
+  dim: M L^2 T^-2
+  unit: J
+  home: S14
+- symbol: q
+  name: electric charge
+  dim: I T
+  unit: C
+  home: S14
+- symbol: \lambda
+  name: wavelength
+  dim: L
+  unit: m
+  home: S14
+- symbol: \theta
+  name: angle between the ray and the layer
+  dim: 1
+  unit: rad
+  home: S14/03-the-first-look-inside-a-crystal
+- symbol: a
+  name: edge of the unit cell
+  dim: L
+  unit: m
+  home: S14
+- symbol: \chi
+  name: electronegativity
+  dim: 1
+  unit: 1
+  home: S14
+- symbol: \mu
+  name: dipole moment
+  dim: I T L
+  unit: C m
+  home: S14

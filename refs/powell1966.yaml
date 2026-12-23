@@ -1,0 +1,10 @@
+key: powell1966
+type: web
+authors: [R. W. Powell, C. Y. Ho, P. E. Liley]
+title: Thermal Conductivity of Selected Materials
+publisher: National Bureau of Standards, NSRDS-NBS 8
+year: 1966
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds8.pdf
+accessed: 2026-12-23
+open: true
+note: Table 2b has the recommended values for aluminium, copper and iron. At 400 K they are 240, 392 and 69 W/(m K).

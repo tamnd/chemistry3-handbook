@@ -33,7 +33,7 @@ The beaker has \qty{10.0}{mmol} of each partner, and \qty{1.0}{mmol} of strong a
 *First the reaction, in millimoles.* The base falls to $10.0 - 1.0 = 9.0$. The acid grows to $10.0 + 1.0 = 11.0$.
 
 *Then the ratio.*
-$$ \mathrm{pH} = 4.76 + \log_{10}\frac{9.0}{11.0} = 4.76 - 0.09 = 4.67. $$
+$$ \mathrm{pH} = \qty{4.76}{} + \log_{10}\frac{\qty{9.0}{}}{\qty{11.0}{}} = \qty{4.76}{} - \qty{0.09}{} = \qty{4.67}{}. $$
 
 With \qty{1.0}{mmol} of strong base it is the other way round, $4.76 + \log_{10}(11.0/9.0) = 4.85$. In water the same acid gives $-\log_{10}(0.0010/0.101) = 2.00$. The full balance of the charges from Chapter 8 gives 4.67, 4.85 and 2.00 too.
 :::

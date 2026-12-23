@@ -251,6 +251,67 @@ entries:
     home: S13
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  # S14 Bonding and Structure
+  - en: ionic lattice
+    vi: mạng tinh thể ion
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: state symbol
+    vi: kí hiệu trạng thái
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: crystal
+    vi: tinh thể
+    home: S14
+    source: GDPT 2018
+  - en: X-ray diffraction
+    vi: nhiễu xạ tia X
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: lone pair
+    vi: cặp electron riêng
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: double bond
+    vi: liên kết đôi
+    home: S14
+    source: GDPT 2018
+  - en: triple bond
+    vi: liên kết ba
+    home: S14
+    source: GDPT 2018
+  - en: dative bond
+    vi: liên kết cho nhận
+    home: S14
+    source: GDPT 2018
+  - en: valence
+    vi: hoá trị
+    home: S14
+    source: GDPT 2018
+  - en: tetrahedral shape
+    vi: dạng tứ diện
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: giant covalent structure
+    vi: tinh thể nguyên tử
+    home: S14
+    source: choice of this project
+    note: "the word of the older school books; the programme of 2018 has examples only"
+  - en: allotrope
+    vi: dạng thù hình
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
+  - en: nanoparticle
+    vi: hạt nano
+    home: S14
+    source: choice of this project
+    note: "no school textbook was opened for this term yet"
   # F1 Mathematics for Chemists
   - en: slope
     vi: độ dốc
@@ -518,6 +579,81 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: corner (of a skeleton)
     vi: đỉnh
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wedge drawing
+    vi: công thức nét nêm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: full wedge
+    vi: nét nêm đậm
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: broken wedge
+    vi: nét nêm đứt
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wavy line
+    vi: nét lượn sóng
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Newman projection
+    vi: công thức chiếu Newman
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Fischer projection
+    vi: công thức chiếu Fischer
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Haworth projection
+    vi: công thức chiếu Haworth
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: chair form
+    vi: dạng ghế
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: boat form
+    vi: dạng thuyền
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: turn angle
+    vi: góc xoay
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: staggered
+    vi: xen kẽ
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: eclipsed
+    vi: che khuất
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: axial position
+    vi: vị trí trục (axial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equatorial position
+    vi: vị trí biên (equatorial)
+    home: F4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ring flip
+    vi: vòng đảo
     home: F4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -1506,6 +1642,76 @@ entries:
     vi: đường chuẩn
     home: A1
     source: university textbooks
+  # I1 Main Group Chemistry
+  - en: Born-Haber cycle
+    vi: chu trình Born-Haber
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: lattice enthalpy
+    vi: năng lượng mạng lưới
+    home: I1
+    source: GDPT 2018
+  - en: Madelung constant
+    vi: hằng số Madelung
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Latimer diagram
+    vi: giản đồ Latimer
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Frost diagram
+    vi: giản đồ Frost
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: disproportionation
+    vi: sự tự oxi hoá khử
+    home: I1
+    source: choice of this project
+    note: "the school books of 2018 write about a reaction in which one element is both the oxidizing and the reducing agent; no textbook was opened for the noun yet"
+  - en: hydride
+    vi: hydride
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: solvated electron
+    vi: electron solvate hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: superoxide
+    vi: superoxide
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: three-centre bond
+    vi: liên kết ba tâm
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electron-deficient
+    vi: thiếu electron
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: silicate
+    vi: silicate
+    home: I1
+    source: choice of this project
+    note: "the IUPAC name, as for all compounds"
+  - en: inert pair effect
+    vi: hiệu ứng cặp electron trơ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: amalgam
+    vi: hỗn hống
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   # I2 Coordination Chemistry
   - en: coordination complex
     vi: phức chất
@@ -1781,10 +1987,6 @@ entries:
   # M2 Solid State Chemistry
   - en: unit cell
     vi: ô mạng cơ sở
-    home: M2
-    source: GDPT 2018
-  - en: lattice enthalpy
-    vi: năng lượng mạng lưới
     home: M2
     source: GDPT 2018
   # E1 Chemistry of Everyday Things

@@ -88,7 +88,7 @@
 - id: chirality
   term:
     en: chirality
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [electron-pair-repulsion]
 - id: stereocentre
   term:
@@ -96,7 +96,7 @@
     vi: trung tâm lập thể
   forms:
     en: [stereocentres]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [chirality]
 - id: enantiomers
   term:
@@ -104,14 +104,14 @@
     vi: đồng phân đối quang
   forms:
     en: [enantiomer]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/01-does-it-have-a-hand
   prerequisites: [chirality]
 - id: diastereomers
   term:
     en: diastereomers
   forms:
     en: [diastereomer]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/04-more-than-one-centre
   prerequisites: [enantiomers, stereocentre]
 - id: racemate
   term:
@@ -119,7 +119,7 @@
     vi: hỗn hợp racemic
   forms:
     en: [racemates]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/03-half-and-half
   prerequisites: [enantiomers]
 - id: specific-rotation
   term:
@@ -127,13 +127,13 @@
     vi: độ quay cực riêng
   forms:
     en: [specific rotations]
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/02-turning-light
   prerequisites: [enantiomers]
 - id: enantiomeric-excess
   term:
     en: enantiomeric excess
     vi: lượng dư đối quang
-  home: O1/06-left-and-right
+  home: O1/06-mirror-images/03-half-and-half
   prerequisites: [enantiomers, racemate]
 - id: energy-profile
   term:

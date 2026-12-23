@@ -1,0 +1,30 @@
+code: I1
+title: Main Group Chemistry
+description: >-
+  Why is table salt NaCl, and never NaCl2? Why does carbon make a gas with oxygen while silicon makes a stone? Why did everybody believe for sixty years that xenon does nothing? The forty or so elements of this volume build the sea, the rocks, the air, your bones and the glass of your window. You do not learn them as a list. You learn three tools, a map of the table, a ladder of energies and a chart of oxidation numbers, and with them you go through the table one family at a time. At the end you look at a formula that you have never seen, and you say from data if such a substance can exist.
+slug: main-group-chemistry
+level: undergraduate
+year: 2
+budget: 440
+prerequisites: [P2]
+math3: []
+phys3: []
+cas: [78]
+units: SI
+lean_lib: I1
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-table-as-a-map
+  - 02-why-salts-have-their-formulas
+  - 03-redox-maps-of-an-element
+  - 04-hydrogen
+  - 05-the-alkali-metals
+  - 06-the-alkaline-earths
+  - 07-boron-and-aluminium
+  - 08-carbon-to-lead
+  - 09-nitrogen-and-phosphorus
+  - 10-oxygen-and-sulfur
+  - 11-the-halogens
+  - 12-the-noble-gases
+  - 13-mercury-and-the-inert-pair
+  - 14-elements-in-the-world

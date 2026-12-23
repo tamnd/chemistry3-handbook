@@ -300,6 +300,7 @@
     en: [bond energies]
   home: P1/09-give-share-or-pool/01-a-valley-for-two
   prerequisites: [covalent-bond]
+  first_met: S14
 - id: bond-length
   term:
     en: bond length
@@ -341,6 +342,7 @@
     vi: cộng hưởng
   home: P1/10-dots-that-predict/03-more-than-one-drawing
   prerequisites: [lewis-structure]
+  first_met: S14
 - id: octet-rule
   term:
     en: octet rule
@@ -353,6 +355,7 @@
     en: delocalization
   home: P1/10-dots-that-predict/03-more-than-one-drawing
   prerequisites: [resonance]
+  first_met: S14
 - id: electron-pair-repulsion
   term:
     en: electron-pair repulsion
@@ -367,6 +370,7 @@
     en: [dipole moments]
   home: P1/11-why-is-water-bent/04-arrows-that-add
   prerequisites: [electronegativity]
+  first_met: S14
 - id: electron-domain
   term:
     en: electron domain
@@ -374,6 +378,7 @@
     en: [electron domains]
   home: P1/11-why-is-water-bent/01-groups-that-keep-away
   prerequisites: [lewis-structure]
+  first_met: S14
 - id: polar-molecule
   term:
     en: polar molecule
@@ -428,6 +433,7 @@
     en: [sigma bonds]
   home: P1/12-the-magnet-and-the-liquid-oxygen/03-the-second-row
   prerequisites: [molecular-orbital]
+  first_met: S14
 - id: pi-bond
   term:
     en: pi bond
@@ -436,6 +442,7 @@
     en: [pi bonds]
   home: P1/12-the-magnet-and-the-liquid-oxygen/03-the-second-row
   prerequisites: [molecular-orbital]
+  first_met: S14
 - id: paramagnetism
   term:
     en: paramagnetism
@@ -506,6 +513,7 @@
     en: [dispersion forces]
   home: P1/14-sticky-molecules/02-clouds-that-lean
   prerequisites: [intermolecular-force]
+  first_met: S14
 - id: dipole-dipole-force
   term:
     en: dipole-dipole force
@@ -513,6 +521,7 @@
     en: [dipole-dipole forces]
   home: P1/14-sticky-molecules/03-poles-that-turn
   prerequisites: [intermolecular-force, dipole-moment]
+  first_met: S14
 - id: surface-tension
   term:
     en: surface tension

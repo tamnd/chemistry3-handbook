@@ -70,10 +70,10 @@ Each bond between two carbons is 1.53 Å long, and we take the angle of 109.47°
 *At 0°* both hands point the same way, and nothing is between the ends across the bond. The distance is 2.55 Å.
 
 *At 60°* the two hands and the line between their tips make a triangle with three equal sides. So the ends are 1.44 Å apart across the bond. The two parts are at a right angle:
-$$ \sqrt{2.55^2 + 1.44^2} = 2.93. $$
+$$ \sqrt{\qty{2.55}{}^2 + \qty{1.44}{}^2} = \qty{2.93}{}. $$
 
 *At 180°* the hands point in opposite directions, and the ends are $2 \times 1.44 = 2.88$ Å apart across the bond:
-$$ \sqrt{2.55^2 + 2.88^2} = 3.85. $$
+$$ \sqrt{\qty{2.55}{}^2 + \qty{2.88}{}^2} = \qty{3.85}{}. $$
 
 The three distances are 2.55 Å, 2.93 Å and 3.85 Å. The shortest is 1.30 Å shorter than the longest, and $1.30 / 3.85 = 0.34$. That is a third.
 :::

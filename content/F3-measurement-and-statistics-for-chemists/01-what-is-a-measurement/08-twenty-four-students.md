@@ -47,7 +47,7 @@ Do your own work first.
 The class in the order of the means. Dots: single results. Short lines: the mean of each student. Data: [@youden1984, Table 2].
 :::
 
-**Mixed.** Our first ten shuffles gave 0.0056, 0.0073, 0.0086, 0.0117, 0.0074, 0.0049, 0.0070, 0.0068, 0.0083 and 0.0075 mm. Nine of them are much smaller than the 0.0117 mm of the class. The fourth one is as large. What do you do with such a list? We could have started the program with another number and shown you ten nicer ones, but then we would have picked the evidence. Ten shuffles are too few, that is all. So we let the program shuffle 400 000 times. The typical distance is 0.0075 mm, and it is 0.0117 mm or more about 3 times in 1000. Our fourth shuffle was rare luck. @fig:val-lab-shuffled-class has the class and the first three.
+**Mixed.** Our first ten shuffles gave 0.0056, 0.0073, 0.0086, 0.0117, 0.0074, 0.0049, 0.0070, 0.0068, 0.0083 and 0.0075 mm. Nine of them are much smaller than the 0.0117 mm of the class. The fourth one is as large. What do you do with such a list? We could have started the program with another number and shown you ten nicer ones, but then we would have picked the evidence. Ten shuffles are too few, that is all. So we let the program shuffle 400,000 times. The typical distance is 0.0075 mm, and it is 0.0117 mm or more about 3 times in 1000. Our fourth shuffle was rare luck. @fig:val-lab-shuffled-class has the class and the first three.
 
 ::: figure fig:val-lab-shuffled-class {fig=f3-01-lab-shuffled-class width=0.85}
 The 24 means of the class (top), and 24 means of simulated students who are only a mixture of all 95 results. These are the first three shuffles of our program. Each stroke is one mean. Data: [@youden1984, Table 2].

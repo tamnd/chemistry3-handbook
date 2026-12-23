@@ -1,0 +1,7 @@
+drink,cups,below_75_mg,from_75_to_200_mg,above_200_mg,mean_percent_of_400_mg
+espresso,58,34,24,0,18.8
+latte,46,16,30,0,24.4
+cappuccino,46,14,31,1,25.8
+americano,58,4,43,11,35.9
+ground coffee at home,65,65,0,0,5.8
+instant coffee at home,26,23,3,0,16.0

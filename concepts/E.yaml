@@ -55,7 +55,7 @@
     vi: hiệu suất chiết
   forms:
     en: [extraction yields]
-  home: E1/05-coffee-tea-and-a-cup-of-water
+  home: E1/05-coffee-tea-and-a-cup-of-water/02-strength-and-yield
   prerequisites: [extraction]
 - id: passive-layer
   term:
@@ -63,7 +63,7 @@
     vi: lớp thụ động
   forms:
     en: [passive layers]
-  home: E1/06-pots-and-pans
+  home: E1/06-pots-and-pans/01-a-metal-with-a-skin
   prerequisites: [metallic-bond, corrosion]
 - id: contact-angle
   term:
@@ -71,7 +71,7 @@
     vi: góc tiếp xúc
   forms:
     en: [contact angles]
-  home: E1/06-pots-and-pans
+  home: E1/06-pots-and-pans/02-why-food-holds-on
   prerequisites: [surface-tension]
 - id: leavening
   term:

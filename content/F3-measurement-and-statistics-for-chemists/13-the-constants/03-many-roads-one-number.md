@@ -8,7 +8,7 @@ There is such a road, and it looks like a joke. It is a balance.
 
 ## A balance that knows about light {#sec:con-a-balance}
 
-A weight hangs on a coil of wire, the coil sits in a magnet, and a current goes through the wire. When the current is right, the coil holds the weight. So a mass is compared with electricity. The electrical standards of today rest on effects of the quantum world, and in all of them there is one constant, the Planck constant $h$. At the end of the work the balance says what $h$ is [@andreas2011]. Such a machine is called a Kibble balance.
+A weight hangs on a coil of wire, the coil sits in a magnet, and a current goes through the wire. When the current is right, the coil holds the weight. So a mass is compared with electricity. The electrical standards of today rest on effects of the quantum world, and in all of them there is one constant, the Planck constant $h$. At the end of the work the balance says what $h$ is [@andreas2011]. Such a machine is called a [Kibble balance]{.idx}.
 
 But we want $N_\mathrm{A}$, not $h$. Here chemistry gets a present from physics. The *product* $N_\mathrm{A}h$ has been known for a long time, and far better than either of the two. It can be found from other measurements, above all from the colours of the light of hydrogen. In 2015 it was known to 0.7 parts in a thousand million [@azuma2015]. So whoever measures one of the constants has the other for nothing (@fig:con-watt-and-ball).
 
@@ -30,7 +30,7 @@ Seven values of the Avogadro constant, each with one standard uncertainty. Blue:
 
 You cannot take the plain mean. The value from France has an uncertainty five times as large as that of the two balls of 2017, and it should not have the same say. So each value gets votes, as in the question at the start of this chapter: $w = 1/u^2$. The weighted mean is the sum of all $w\,x$, divided by the sum of all votes $w$. Its uncertainty is one over the root of the votes.
 
-Then comes the test. For each value, take its distance from the mean and divide by its own uncertainty. If the uncertainties are honest, these numbers are mostly near 1. Square them and add them up; this sum is called $\chi^2$. With seven values and one mean, you expect about $7-1 = 6$. The root of what you got over what you expected is the *Birge ratio* $R_\mathrm{B}$. It says how many times too small the uncertainties look.
+Then comes the test of Chapter 11 (@def:man-birge). For each value, take its distance from the mean and divide by its own uncertainty. If the uncertainties are honest, these numbers are mostly near 1. Square them and add them up; this sum is $\chi^2$. With seven values and one mean, you expect about $7-1 = 6$. The root of what you got over what you expected is the Birge ratio $R_\mathrm{B}$. It says how many times too small the uncertainties look.
 
 ::: example ex:con-seven-values (Joining the seven)
 We treat the seven values as if they shared nothing. This is not true to the last digit, because the balls share instruments, but it will do for a first look. The values are 0.76(12), 0.84(15), 0.526(70), 1.48(34), 0.953(81), 0.772(55) and 0.52(35). What is their mean, and are the uncertainties honest?
