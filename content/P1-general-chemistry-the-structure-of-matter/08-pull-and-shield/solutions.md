@@ -221,7 +221,7 @@ Solve the first equation for $Z_\mathrm{eff}$, as in @eq:pul-road, and put the r
 
 ::: solution exr:pul-radius-from-price
 1. From the price, $Z_\mathrm{eff} = n\sqrt{E_\mathrm{i}/13.606\ \text{eV}}$. Then
-$$ r \approx 52.9\ \text{pm} \times \frac{n^2}{Z_\mathrm{eff}} = 52.9\ \text{pm} \times n\,\sqrt{\frac{13.606\ \text{eV}}{E_\mathrm{i}}}. $$
+$$ r \approx \qty{52.9}{}\ \text{pm} \times \frac{n^2}{Z_\mathrm{eff}} = \qty{52.9}{}\ \text{pm} \times n\,\sqrt{\frac{\qty{13.606}{}\ \text{eV}}{E_\mathrm{i}}}. $$
 Check with hydrogen: $n = 1$ and $E_\mathrm{i} = 13.6$ eV give 52.9 pm.
 
 2. For lithium $52.9 \times 2 \times \sqrt{13.606/5.392} = 168$ pm. The others follow in the same way. Divide by the covalent radii, and you get a factor of 1.3 for Li. It is about 1.6 for Na, F and Cl, 1.8 for K, 2.0 for Al and 2.6 for Ga.

@@ -23,8 +23,12 @@ Write down what you expect before you open the table: one student differs from a
 
 **Part two, mix them.** The highest and the lowest of 24 means differ in any case, also when nobody has a habit. So we ask how far apart they would be then.
 
-5. **Shuffle.** Put the 95 results into one column, and a column of random numbers beside it. Sort by the random numbers. Now cut the column into groups of four from the top. The last group has three. These are 24 "students" who never lived, and none of them has a habit.
+5. **Shuffle.** Put the 95 results into one column, and a column of random numbers beside it. Sort by the random numbers. Now cut the column into groups of four from the top. The last group has three (@fig:val-lab-cards). These are 24 "students" who never lived, and none of them has a habit.
 6. **Again.** Compute the 24 means and the distance from the lowest to the highest. Sort anew, and do this ten times. Write the ten distances beside the real one.
+
+::: figure fig:val-lab-cards {fig=f3-01-lab-cards width=1}
+Step 5, with only a few of the 95 rows. On the left are the results as they stand in the table, each with its random number and the letter of the student. On the right the random numbers are in order, and the letters are mixed. The cuts come after every fourth row, so three are left for the last group. The random numbers are simulated. Data: [@youden1984, Table 2].
+:::
 
 **Part three, one result.**
 

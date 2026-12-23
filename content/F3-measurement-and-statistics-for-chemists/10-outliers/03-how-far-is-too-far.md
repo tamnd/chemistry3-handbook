@@ -20,7 +20,11 @@ For five readings the middle of the crowd is at 1.4, for 24 at 2.2, and for 100 
 
 ## The test of Grubbs {#sec:odd-grubbs-test}
 
-Frank Grubbs, a statistician, worked out such a limit in 1950, and the [test of Grubbs]{.idx} uses it [@nistgrubbs]. The idea is this. Suppose that all readings come from one bell. Find the distance that the farthest reading passes in only 5 of 100 such sets. That distance is the limit for this $N$. If your $G$ is larger, then either you have met one of the rare sets, or the far value does not belong to the bell.
+Frank Grubbs, a statistician, worked out such a limit in 1950, and the [test of Grubbs]{.idx} uses it [@nistgrubbs]. The idea is this. Suppose that all readings come from one bell. Find the distance that the farthest reading passes in only 5 of 100 such sets. That distance is the limit for this $N$. If your $G$ is larger, then either you have met one of the rare sets, or the far value does not belong to the bell. @fig:odd-limit-from-the-crowd finds the limit for 24 readings in this way.
+
+::: figure fig:odd-limit-from-the-crowd {fig=f3-10-limit-from-the-crowd width=1}
+The distance $G$ of the farthest reading in 20,000 simulated sets of 24 readings, all from one bell. The height of a bar is the number of sets. The dark bars lie beyond 2.80, and they hold 5 of 100 sets. The arrow is the $G$ of the flour, which @ex:odd-flour computes. Data of the flour: [@possolo2015, example E22].
+:::
 
 | $N$ | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 15 | 20 | 24 | 30 | 50 | 100 |
 | ------- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

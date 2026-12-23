@@ -7,6 +7,16 @@
   dim: 1
   unit: 1
   home: P4/01-what-is-a-rate
+- symbol: r
+  name: rate of reaction
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P4
+- symbol: h
+  name: time from the middle to a point on one side
+  dim: T
+  unit: s
+  home: P4/01-what-is-a-rate
 - symbol: r_0
   name: initial rate
   dim: N L^-3 T^-1
