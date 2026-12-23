@@ -1,0 +1,17 @@
+id: 3-5-dimethylphenol
+name: 3,5-dimethylphenol
+formula: C8H10O
+charge: 0
+smiles: "Cc1cc(C)cc(O)c1"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.732, -1]
+    - [0.866, -0.5]
+    - [0.866, 0.5]
+    - [0, 1]
+    - [0, 2]
+    - [-0.866, 0.5]
+    - [-0.866, -0.5]
+    - [-1.732, -1]
+    - [0, -1]
