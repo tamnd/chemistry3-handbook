@@ -1,0 +1,14 @@
+key: wagman1981
+type: report
+authors: [D. D. Wagman, W. H. Evans, V. B. Parker, R. H. Schumm, R. L. Nuttall]
+title: "Selected Values of Chemical Thermodynamic Properties: Compounds of Uranium, Protactinium, Thorium, Actinium, and the Alkali Metals"
+publisher: National Bureau of Standards, Washington, D.C.
+number: Technical Note 270-8
+year: 1981
+doi: 10.6028/NBS.TN.270-8
+url: https://doi.org/10.6028/NBS.TN.270-8
+open: true
+accessed: 2026-12-23
+note: Enthalpies of formation in kcal/mol and entropies in cal/(K mol) at 298.15 K.
+uses:
+  I1/01: The heats of formation and entropies of the carbonates and oxides of lithium and sodium.

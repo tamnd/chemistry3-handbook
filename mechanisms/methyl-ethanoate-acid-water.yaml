@@ -1,0 +1,19 @@
+# The first two steps of the acid way of an ester with water. The oxygen of the C=O takes a proton from the oxonium ion.
+# Then the oxygen of a water molecule comes to the carbon atom, and the pair of the C=O goes to its oxygen.
+id: methyl-ethanoate-acid-water
+name: methyl ethanoate takes a proton and then a water molecule
+states:
+  - smiles: "[CH3:1][C:2](=[O:3])[O:4][CH3:5].[H:6][O+:7]([H:8])[H:9]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.866, -0.5], 5: [1.732, 0], 6: [1.45, 1.35], 7: [2.4, 1.35], 8: [2.9, 2.0], 9: [2.9, 0.7]}
+    arrows:
+      - {from: 3, to: 3-6}
+      - {from: 6-7, to: 7}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2](=[O+:3][H:6])[O:4][CH3:5].[O:7]([H:8])[H:9]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 6: [0.866, 1.5], 4: [0.866, -0.5], 5: [1.732, 0], 7: [-1.7, 0.95], 8: [-2.6, 0.75], 9: [-1.9, 1.85]}
+    arrows:
+      - {from: 7, to: 7-2}
+      - {from: 2-3, to: 3}
+    then: "->"
+  - smiles: "[CH3:1][C:2]([O:3][H:6])([O+:7]([H:8])[H:9])[O:4][CH3:5]"
+    xy: {1: [0, -1], 2: [0, 0], 3: [0, 1], 6: [0.866, 1.5], 4: [1, 0], 5: [1.866, 0.5], 7: [-1, 0], 8: [-1.5, 0.866], 9: [-1.866, -0.5]}

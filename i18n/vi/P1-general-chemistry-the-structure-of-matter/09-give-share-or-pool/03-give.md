@@ -67,10 +67,10 @@ Liên kết giữa các ion trái dấu là **liên kết ion**. Cái giữ các
 
 Điều cuối cùng ấy làm mọi thứ khác đi. Cặp electron dùng chung của $\ce{H2}$ nằm giữa hai nguyên tử và thuộc về chúng. Một điện tích thì không có địa chỉ như thế. Ion chloride hút mọi ion dương quanh nó, dù gần hay xa.
 
-Vậy hãy đem thêm ion đến. Trường hợp đơn giản nhất là một hàng dài có dấu xen kẽ, như trong @fig:bon-row-of-ions. Hãy ngồi lên ion natri ở giữa. Gần bạn nhất là hai ion chloride ở khoảng cách $d$, và chúng hút. Sau chúng là hai ion natri ở $2d$. Chúng đẩy, nhưng ở xa hơn nên đẩy yếu hơn. Rồi hai ion nữa hút, và cứ thế.
+Vậy hãy đem thêm ion đến. Trường hợp đơn giản nhất là một hàng dài có dấu xen kẽ, như trong @fig:bon-row-of-ions. Hãy ngồi lên ion sodium ở giữa. Gần bạn nhất là hai ion chloride ở khoảng cách $d$, và chúng hút. Sau chúng là hai ion sodium ở $2d$. Chúng đẩy, nhưng ở xa hơn nên đẩy yếu hơn. Rồi hai ion nữa hút, và cứ thế.
 
 ::: figure fig:bon-row-of-ions {fig=p1-09-row-of-ions width=1}
-Một hàng ion. Ở trên là phần đóng góp của mỗi ion xung quanh cho ion natri ở giữa, khi một cặp ở khoảng cách $d$ được tính là 1. Ở dưới là tổng của cả hai phía, từng bước một. Nó nhảy lên nhảy xuống và khép dần về 1,386.
+Một hàng ion. Ở trên là phần đóng góp của mỗi ion xung quanh cho ion sodium ở giữa, khi một cặp ở khoảng cách $d$ được tính là 1. Ở dưới là tổng của cả hai phía, từng bước một. Nó nhảy lên nhảy xuống và khép dần về 1,386.
 :::
 
 ::: derivation der:bon-row (Tổng dọc theo một hàng)
@@ -86,10 +86,10 @@ Tổng trong ngoặc là một chuỗi quen thuộc của toán học, và giá 
 Một ion trong hàng được giữ mạnh gấp 1,386 lần một ion trong một cặp riêng lẻ. Vậy một cặp được lợi khi nhập vào một hàng. Bây giờ hãy xếp các hàng cạnh nhau và chồng các lớp lên nhau. Đó là tinh thể, và @fig:bon-count-six-neighbours cho bạn đứng vào bên trong nó.
 
 ::: figure fig:bon-count-six-neighbours {fig=p1-09-count-six-neighbours width=1 interactive=count-six-neighbours}
-Một ion natri trong tinh thể muối, cùng với các ion quanh nó. Sáu ion gần nhất đều mang dấu kia, và đều cách nó 282 pm. Khoảng cách này đo bằng tia X [@swanson1953]. Các quả cầu được vẽ nhỏ, để bạn nhìn xuyên qua được cả khối.
+Một ion sodium trong tinh thể muối, cùng với các ion quanh nó. Sáu ion gần nhất đều mang dấu kia, và đều cách nó 282 pm. Khoảng cách này đo bằng tia X [@swanson1953]. Các quả cầu được vẽ nhỏ, để bạn nhìn xuyên qua được cả khối.
 :::
 
-Hãy thử tìm bạn cặp của ion ở giữa. Có sáu ion có thể nhận danh hiệu ấy, và không ion nào gần hơn các ion khác. Chọn một ion chloride thì bạn cũng thấy như thế: sáu ion natri, tất cả ở 282 pm.
+Hãy thử tìm bạn cặp của ion ở giữa. Có sáu ion có thể nhận danh hiệu ấy, và không ion nào gần hơn các ion khác. Chọn một ion chloride thì bạn cũng thấy như thế: sáu ion sodium, tất cả ở 282 pm.
 
 ::: misconception mis:bon-salt-molecules (Muối gồm các phân tử NaCl)
 *"Một nguyên tử natri đã cho electron của nó cho một nguyên tử chlorine, nên hai nguyên tử này thuộc về nhau. Những ion khác ở quanh chỉ bị hút thôi."* Các nhà nghiên cứu đã đưa những câu như thế cho sinh viên mới vào đại học ở Hi Lạp và Thổ Nhĩ Kì. Rất nhiều sinh viên đồng ý, giống như những người khác ở Anh trước đó [@taber2012].
@@ -103,7 +103,7 @@ Phân tử NaCl có tồn tại. Bạn gặp chúng trong hơi nóng phía trên
 Hai câu trả lời mà tia X có thể cho, với natri (nhỏ) và chlorine (lớn). (a) Một đống phân tử có một khoảng cách ngắn và một khoảng cách dài. (b) Trong muối, mọi ion kề bên đều cách như nhau, sang phải, lên trên và ra phía trước. Các quả cầu được vẽ nhỏ để bạn thấy các khoảng cách.
 :::
 
-Vậy công thức NaCl nói gì? Nó nói một và một. Cứ mỗi ion natri thì có một ion chloride, dù trong một hạt nhỏ hay trong một khối to bằng ngôi nhà. Trong một công thức loại này không có chỗ cho từ "phân tử". Ta nói [đơn vị công thức]{.idx}.
+Vậy công thức NaCl nói gì? Nó nói một và một. Cứ mỗi ion sodium thì có một ion chloride, dù trong một hạt nhỏ hay trong một khối to bằng ngôi nhà. Trong một công thức loại này không có chỗ cho từ "phân tử". Ta nói [đơn vị công thức]{.idx}.
 
 ## Cộng cả một tinh thể {#sec:bon-adding-up}
 

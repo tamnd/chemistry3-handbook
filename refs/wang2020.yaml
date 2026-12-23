@@ -1,0 +1,16 @@
+key: wang2020
+type: article
+authors: [Zhen-Ling Wang, Han-Shi Hu, László von Szentpály, Hermann Stoll, Stephan Fritzsche, Pekka Pyykkö, W. H. Eugen Schwarz, Jun Li]
+title: "Understanding the Uniqueness of 2p Elements in Periodic Tables"
+journal: Chemistry - A European Journal
+volume: 26
+number: "67"
+year: 2020
+pages: 15558-15564
+doi: 10.1002/chem.202003920
+url: https://doi.org/10.1002/chem.202003920
+open: true
+accessed: 2026-12-23
+note: Read for the sizes of the outer s and p clouds. In row 2 both are about equally large. From row 3 on the s cloud is 20 to 30 percent smaller than the p cloud. Licence CC BY.
+uses:
+  I1/01: The reason why the first member of a p group is odd.
