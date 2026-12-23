@@ -5,10 +5,10 @@ chbFigure("stain-finder", (function () {
   var WORDS = {
     en: { dirt: ["stone", "rust", "fat", "colour", "germs"], ground: ["glass, steel", "marble", "white cloth", "dyed cloth", "not known"],
       take: ["an acid", "a chelator", "dish soap", "a bleach", "clean, then disinfect"], one: "1. What kind of dirt is it?", two: "2. What is under it?",
-      three: "3. What does the label say?", soap: "water, dish soap, a cloth" },
+      three: "3. What does the label say?", kill: "a disinfectant", soap: "water, dish soap, a cloth" },
     vi: { dirt: ["đá vôi", "gỉ sắt", "dầu mỡ", "màu", "vi khuẩn"], ground: ["kính, thép", "đá hoa", "vải trắng", "vải màu", "chưa biết"],
       take: ["acid", "chất tạo chelat", "nước rửa bát", "thuốc tẩy", "lau sạch, rồi khử khuẩn"], one: "1. Vết bẩn loại gì?", two: "2. Bên dưới là gì?",
-      three: "3. Nhãn ghi gì?", soap: "nước, nước rửa bát, khăn" },
+      three: "3. Nhãn ghi gì?", kill: "thuốc khử khuẩn", soap: "nước, nước rửa bát, khăn" },
   };
   /* The answer for each dirt (row) on each ground (column). */
   var SAY = [["acid", "marble", "crust", "crust", "unknown"], ["holder", "marble", "cloth", "cloth", "unknown"], ["soap", "soap", "soap", "soap", "soap"],
@@ -39,7 +39,7 @@ chbFigure("stain-finder", (function () {
       for (k = 0; k < 5; k++) out.push(chip(9 + 82 * k, 98, 74, words.ground[k], GREY, k === v.ground - 1));
       out.push(text(9, 156, words.three, "start"));
       if (m.fits) out.push(chip(90, 164, 240, words.take[v.dirt - 1] + " ✓", GOOD, true));
-      else out.push(chip(9, 164, 196, words.soap + " ✓", GOOD, true), chip(215, 164, 196, words.take[v.dirt - 1] + " ✗", BAD, true));
+      else out.push(chip(9, 164, 196, words.soap + " ✓", GOOD, true), chip(215, 164, 196, (v.dirt === 5 ? words.kill : words.take[v.dirt - 1]) + " ✗", BAD, true));
       return out.join("");
     },
   };

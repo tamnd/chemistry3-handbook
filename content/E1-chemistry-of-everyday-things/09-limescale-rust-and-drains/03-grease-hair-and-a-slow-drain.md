@@ -51,7 +51,7 @@ The first kind is a strong base, most often sodium hydroxide, which is also call
 How strong is strong? The pH says it. One step of pH is a factor of ten in hydrogen ions (@sec:pro-factor). @fig:scl-ladder puts the bottle on one ladder with things that you know.
 
 ::: figure fig:scl-ladder {fig=e1-09-ladder-of-the-house width=1}
-The pH of things in a house. Bars and the full point are measured: lemon and vinegar [@fda2007], the tap water of one city [@reddy2016], bath soap [@tarun2014]. Open points are computed for a solution in water: 0.10 mol of washing soda in a litre, and 1 mol of caustic soda in a litre. For baking soda the amount hardly matters. In the red fields European law takes a product as one that burns the skin, unless a test shows something else [@clp2008, Annex I, 3.2].
+The pH of things in a house. Bars and the full point are measured: lemon and vinegar [@fda2007], the tap water of one city [@reddy2016], bath soap [@tarun2014]. Open points are computed for a solution in water: 0.10 mol of washing soda in a litre, and 1 mol of caustic soda, which is 40 g, in a litre. For baking soda the amount hardly matters. In the red fields European law takes a product as one that burns the skin, unless a test shows something else [@clp2008, Annex I, 3.2].
 :::
 
 ::: example ex:scl-ph-ladder (From the salad to the drain)
