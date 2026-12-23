@@ -2,7 +2,7 @@
 title: Two reactions at once
 ---
 
-Blow steam over glowing coal, and a gas comes out that burns. Whole towns were once lit with such a gas. Two things happen in the bed of coal:
+When steam blows over glowing coal, a gas comes out that burns. Whole towns were once lit with such a gas. Two things happen in the bed of coal:
 $$ \ce{C(s) + H2O(g) <=> CO(g) + H2(g)}, $$ {#eq:ext-steam-carbon}
 $$ \ce{CO(g) + H2O(g) <=> CO2(g) + H2(g)}. $$ {#eq:ext-shift-again}
 The second one is our old friend. It uses the $\ce{CO}$ that the first one makes, and both use the same steam. Which of them do you compute first?

@@ -53,6 +53,6 @@ Do your own work first.
 
 - Take $\Delta G^\circ = \qty{+2.00}{kJ/mol}$. You need only new values for the line. Where is the lowest point now?
 - Take −5.00 kJ/mol. Can you draw this curve without any new sum?
-- Heat the cylinder to 1000 K and pretend that $\Delta G^\circ$ stays at +5.00 kJ/mol. The rope hangs 3.35 times lower. What happens to the lowest point?
+- Suppose that the cylinder is at 1000 K, and pretend that $\Delta G^\circ$ stays at +5.00 kJ/mol. The rope hangs 3.35 times lower. What happens to the lowest point?
 
 **Our answers.** For +2.00 it is at 0.31, and the sum there is −0.91 kJ. For −5.00 the picture is the mirror image of yours, tilted to the other side: the lowest point is at 0.883, and it lies 0.31 kJ below pure B. At 1000 K it is at 0.35. A hotter mixture cares less about the line.

@@ -6,7 +6,7 @@ title: The Balance Point
 A glass of sparkling water with an indicator strip, and the step that makes it sour. The step goes uphill. A drawing, with the values of @sec:ext-carbonic.
 :::
 
-Open a bottle of sparkling water and take a sip. It pricks, and it is a little sour, although the label lists nothing but water, some salts and carbon dioxide. There is no lemon in it. A strip of indicator paper agrees with your tongue and shows a pH near 4.
+A sip of sparkling water pricks on the tongue, and it is a little sour, although the label lists nothing but water, some salts and carbon dioxide. There is no lemon in it. A strip of indicator paper agrees with your tongue and shows a pH near 4.
 
 A gas makes the water sour. Some of the carbon dioxide joins with water, and the product is an acid:
 $$ \ce{CO2(aq) + H2O(l) <=> H2CO3(aq)}. $$
