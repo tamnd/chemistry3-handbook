@@ -42,7 +42,7 @@ On the labels of many foods and creams you find BHT, or E 321. It protects fat a
 
 ## Who goes first? {#sec:dir-order}
 
-You want a ring with a bromine atom and a benzoyl group, $\ce{C6H5-C(=O)-}$. There are two steps, and so there are two orders. Does it matter?
+You want a ring with a bromine atom and a benzoyl group, $\ce{-C(=O)-C6H5}$. There are two steps, and so there are two orders. Does it matter?
 
 Bromine first. It sends to *ortho* and *para*, so the benzoyl group goes opposite, or beside. You get 4-bromobenzophenone, with some of the 2-bromo compound.
 

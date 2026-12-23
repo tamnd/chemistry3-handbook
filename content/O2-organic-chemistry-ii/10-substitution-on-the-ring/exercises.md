@@ -18,7 +18,7 @@ A hydrogen ion comes to chlorobenzene.
 :::
 
 ::: exercise exr:dir-six-guests {level=1 kind=context}
-Six rings have one guest each: A $\ce{C(CH3)3}$, B $\ce{SO3H}$, C Br, D the benzoyl group $\ce{C6H5-C(=O)-}$, E $\ce{OCH3}$, F $\ce{N(CH3)3+}$. A newcomer E comes.
+Six rings have one guest each: A $\ce{C(CH3)3}$, B $\ce{SO3H}$, C Br, D the benzoyl group $\ce{-C(=O)-C6H5}$, E $\ce{OCH3}$, F $\ce{N(CH3)3+}$. A newcomer E comes.
 
 1. For each ring look at the atom that sits on the ring. Does it have a lone pair? Is it poor?
 2. Where does the newcomer go?

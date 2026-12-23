@@ -15,7 +15,7 @@ One question, three answers. Begin at the top and follow the way for the guest t
 - *Where?* At *ortho* and *para* one drawing of the ion has the plus under the guest. At *meta* there is none. A guest that helps a plus sends to *ortho* and *para*, and one that harms it sends to *meta* (@mod:dir-look-under-the-guest).
 - *How fast?* This is another question. A halogen makes the ring slow and still sends to *ortho* and *para* (@sec:dir-halogen).
 - *One place.* From the speed and a share comes the factor of one place, compared with a place of benzene (@der:dir-share-to-factor).
-- *Two groups.* The one who comes first decides where the second one sits. If two guests disagree, the stronger giver wins (@sec:dir-order, @sec:dir-differ).
+- *Two groups.* The one who comes first decides where the second one sits. If two guests disagree, the stronger giver wins (@sec:dir-order).
 
 ## The laws and their limits
 
@@ -32,6 +32,6 @@ Close the book and answer them a day from now. The section in brackets has the a
 
 1. Which atoms lie in one plane in the arenium ion, and which carbon atom has no part in the cloud? (@sec:dir-ion)
 2. How do we know that the proton leaves after the slow step? (@sec:dir-slow)
-3. Why does an acyl group come only once, and an alkyl group again and again? (@sec:dir-acyl, @sec:dir-alkyl)
+3. Why does an acyl group come only once, and an alkyl group again and again? (@sec:dir-alkyl)
 4. Why does $\ce{OCH3}$ send to *para*, although oxygen pulls electrons? (@sec:dir-giver)
 5. You want 3-bromobenzophenone. Which group goes on first? (@sec:dir-order)

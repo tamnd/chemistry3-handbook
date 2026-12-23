@@ -53,7 +53,7 @@ Two ways from benzene with a chain of four carbon atoms. The upper one is direct
 ::: example ex:dir-detour
 **Which acyl group?** *You want benzene with the unchanged chain $\ce{-CH2CH(CH3)2}$ on paper. Which acyl group do you bring?*
 
-*Solution.* The carbon atom at the ring was C=O before the reduction. So the acyl group is $\ce{(CH3)2CH-C(=O)-}$, and the ion is $\ce{(CH3)2CH-C#O+}$.
+*Solution.* The carbon atom at the ring was C=O before the reduction. So the acyl group is $\ce{-C(=O)-CH(CH3)2}$, and the ion is $\ce{(CH3)2CH-C#O+}$.
 
 *Check.* The chain has four carbon atoms in the product, and the acyl group has four as well, with that of C=O. People often forget this one and bring a group that is too long by one. By the direct way the plus would have started at the end of the chain. It would have moved to the carbon atom with the two methyl groups, and the ring would sit there.
 :::
