@@ -104,15 +104,15 @@ For the last question you can defend other answers. A graphite edge on a drill w
 :::
 
 ::: answer exr:gia-density-of-diamond
-3.51 g/cm³. With 18 atoms it would be 7.9 g/cm³.
+3.52 g/cm³. With 18 atoms it would be 7.9 g/cm³.
 :::
 
 ::: solution exr:gia-density-of-diamond
-*The mass:* $8 \times 12.01 \times 1.6605 \times 10^{-24} = 1.595 \times 10^{-22}$ g.
+*The mass:* $8 \times 12.01 \times 1.6605 \times 10^{-24} = 1.5954 \times 10^{-22}$ g.
 
-*The volume:* the edge is $3.567 \times 10^{-8}$ cm, and its cube is $4.538 \times 10^{-23}$ cm³.
+*The volume:* the edge is $3.567 \times 10^{-8}$ cm, and its cube is $4.5385 \times 10^{-23}$ cm³.
 
-*The density:* $1.595/0.4538 = 3.51$ g/cm³. The balance gives 3.52, so the two agree to 0.3 %.
+*The density:* $1.5954/0.45385 = 3.52$ g/cm³. The box and the balance agree.
 
 With 18 atoms you get 7.91 g/cm³, as heavy as iron. He forgot that the 8 corner atoms and the 6 face atoms also belong to the neighbour boxes. The shares give $8 \times 1/8 + 6 \times 1/2 + 4 = 8$.
 :::
@@ -196,11 +196,11 @@ Take one atom, not one mole. First find how much room it gives up when graphite 
 :::
 
 ::: answer exr:gia-press-a-diamond
-(a) 8.82 and 5.66 cubic ångströms. (b) About $1.0 \times 10^{9}$ Pa, which is 1.0 GPa.
+(a) 8.82 and 5.67 cubic ångströms. (b) About $1.0 \times 10^{9}$ Pa, which is 1.0 GPa.
 :::
 
 ::: solution exr:gia-press-a-diamond
-(a) One atom has the mass $12.01 \times 1.6605 \times 10^{-24} = 1.994 \times 10^{-23}$ g. In diamond it takes $1.994 \times 10^{-23}/3.52 = 5.66 \times 10^{-24}$ cm³. In graphite it takes $8.82 \times 10^{-24}$ cm³.
+(a) One atom has the mass $12.01 \times 1.6605 \times 10^{-24} = 1.9943 \times 10^{-23}$ g. In diamond it takes $1.9943 \times 10^{-23}/3.52 = 5.666 \times 10^{-24}$ cm³. In graphite it takes $8.824 \times 10^{-24}$ cm³.
 
 (b) The difference is $3.16 \times 10^{-24}$ cm³ $= 3.16 \times 10^{-30}$ m³. The energy is $0.02 \times 1.602 \times 10^{-19} = 3.2 \times 10^{-21}$ J. So $p = 3.2 \times 10^{-21}/3.16 \times 10^{-30} = 1.0 \times 10^{9}$ Pa.
 
