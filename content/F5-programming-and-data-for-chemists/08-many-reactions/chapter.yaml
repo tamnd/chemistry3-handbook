@@ -1,0 +1,49 @@
+title: "Many Reactions"
+budget: 44
+concepts: [implicit-method, step-size-control]
+figures:
+  - f5-08-opening-storm-and-calm
+  - f5-08-three-views-network
+  - f5-08-order-from-the-left-side
+  - f5-08-list-to-table
+  - f5-08-tanks-and-pipes
+  - f5-08-one-loop
+  - f5-08-write-the-steps
+  - f5-08-check-table
+  - f5-08-three-sizes
+  - f5-08-fast-and-slow-numbers
+  - f5-08-jump-over
+  - f5-08-lengthen-the-step
+  - f5-08-steps-for-nothing
+  - f5-08-when-it-breaks
+  - f5-08-sum-is-one-in-the-storm
+  - f5-08-error-wild-is-chemistry
+  - f5-08-check-storm
+  - f5-08-slope-at-the-end
+  - f5-08-never-negative
+  - f5-08-two-methods
+  - f5-08-equation-in-each-step
+  - f5-08-calm-is-not-exact
+  - f5-08-check-implicit
+  - f5-08-one-and-two-halves
+  - f5-08-refused-step
+  - f5-08-steps-get-longer
+  - f5-08-turn-the-tolerance
+  - f5-08-check-tolerance
+  - f5-08-air-as-a-network
+  - f5-08-one-day-in-the-air
+  - f5-08-twenty-powers-of-ten
+  - f5-08-which-step-matters
+  - f5-08-atoms-counted
+  - f5-08-model-knows-only-its-list
+  - f5-08-check-air
+  - f5-08-lab-robertson-table
+  - f5-08-lab-dominoes-fast-slow
+  - f5-08-error-smaller-is-always-better
+  - f5-08-problem-four-steps
+  - f5-08-problem-lost-atom
+  - f5-08-answer-four-steps
+  - f5-08-summary-many
+sims: []
+data: [clean-air-24]
+sources: [atkinson2004, atkinson2006, saunders2003, sundialsroberts2026]
