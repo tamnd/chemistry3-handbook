@@ -3,7 +3,7 @@
 Two sources are in this folder.
 
 - **Computed.** All energies from one determinant, or from all arrangements, were computed for Chemistry 3.0 with PySCF 2.15.1 by the program `fetch.py` in this folder.
-- **Measured.** The ionization energies are from A. Kramida, Yu. Ralchenko, J. Reader and the NIST ASD Team, *NIST Atomic Spectra Database*, <https://physics.nist.gov/asd>, read on 2026-12-23. The book reference is `kramida2024` in `refs/kramida2024.yaml`.
+- **Measured.** The ionization energies are from A. Kramida, Yu. Ralchenko, J. Reader and the NIST ASD Team, *NIST Atomic Spectra Database*, <https://physics.nist.gov/asd>, read on 2026-12-23. The table was saved as the text `HNe.txt`. It stays outside this folder, and `SHA256SUMS` has its checksum. The book reference is `kramida2024` in `refs/kramida2024.yaml`.
 
 ## What it holds
 

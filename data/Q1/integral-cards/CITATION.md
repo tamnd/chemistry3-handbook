@@ -1,10 +1,10 @@
 # Citation
 
-Computed for Chemistry 3.0 with the standard library of Python by the program `fetch.py` in this folder. Nothing was measured, and nothing was downloaded.
+Computed for Chemistry 3.0 with the standard library of Python by the program `fetch.py` in this folder. Nothing was measured, and nothing was downloaded. So the program is the source, and `SHA256SUMS` has its checksum too.
 
 ## What the numbers are
 
-The method of Hartree and Fock with two functions, one at each nucleus. Each function is the mixture of three bells that comes closest to $\mathrm{e}^{-\zeta r}$ (book reference `wikipediastong2026` in `refs/wikipediastong2026.yaml`). The exponents $\zeta$ are 1.24 for hydrogen and 2.0925 for helium.
+The method of Hartree and Fock with two functions, one at each nucleus. Each function is the mixture of three bells that comes closest to $\mathrm{e}^{-\zeta r}$ (this set has the name STO-3G, see <https://en.wikipedia.org/wiki/STO-nG_basis_sets>, book reference `wikipediastong2026` in `refs/wikipediastong2026.yaml`). The exponents $\zeta$ are 1.24 for hydrogen and 2.0925 for helium.
 
 `extract/cards.csv` has the integrals, in hartree.
 
