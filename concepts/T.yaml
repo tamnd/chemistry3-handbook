@@ -59,7 +59,7 @@
     vi: lưu lượng khối lượng
   forms:
     en: [mass flows]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/01-how-much-each-hour
   prerequisites: []
 - id: molar-flow
   term:
@@ -67,7 +67,7 @@
     vi: lưu lượng mol
   forms:
     en: [molar flows]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/03-moles-in-a-pipe
   prerequisites: [mass-flow, amount-of-substance]
 - id: basis-of-calculation
   term:
@@ -75,7 +75,7 @@
     vi: cơ sở tính toán
   forms:
     en: [bases of a calculation]
-  home: T1/02-units-flow-and-composition
+  home: T1/02-units-flow-and-composition/05-choose-a-basis
   prerequisites: [mass-flow]
 - id: steady-state
   term:

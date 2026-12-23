@@ -1,0 +1,53 @@
+# T1, chapter 2. The water that passes a mark in one second, as a round box in a pipe of glass. The flow is that of the tap in the chapter, 0.125 L in each second.
+# speed = flow / area, area = pi d^2 / 4. Widths are drawn ten times too large against lengths. The still picture is figs/T1/t1-02-box-in-the-pipe.py.
+uses: space
+inputs:
+  - key: d
+    label: {en: "Width of the pipe, mm", vi: "Đường kính trong của ống, mm"}
+    min: 10
+    max: 30
+    step: 1
+    start: 20
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -50
+    max: 50
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 30
+    step: 2
+    start: 12
+readout:
+  - key: area
+    label: {en: "Area of the opening", vi: "Diện tích miệng ống"}
+    unit: "cm²"
+    digits: 2
+  - key: v
+    label: {en: "Speed of the water", vi: "Tốc độ của nước"}
+    unit: "m/s"
+    digits: 2
+  - key: box
+    label: {en: "Volume of the box", vi: "Thể tích khối nước"}
+    unit: "L"
+    digits: 3
+say:
+  narrow:
+    en: "A narrow pipe, a long box. The same water goes by in each second, only faster."
+    vi: "Ống hẹp thì khối nước dài. Mỗi giây vẫn bấy nhiêu nước đi qua, chỉ nhanh hơn."
+  middle:
+    en: "The box is as long as the way of the water in one second. Halve the width and look at the speed."
+    vi: "Khối nước dài đúng bằng quãng đường nước đi trong một giây. Hãy giảm đường kính còn một nửa rồi xem tốc độ."
+  wide:
+    en: "A wide pipe, a short box. The water is slow, and the flow has not changed."
+    vi: "Ống rộng thì khối nước ngắn. Nước chảy chậm, còn lưu lượng vẫn như cũ."
+# By hand: d = 20 mm gives 3.14159 cm2 and 125 cm3/s / 3.14159 cm2 = 39.79 cm/s; half the width gives four times that, 159.2 cm/s.
+checks:
+  - in: {d: 20, turn: 30, tilt: 12}
+    out: {area: 3.141592653589793, v: 0.3978873577297384, box: 0.125, say: middle}
+  - in: {d: 10, turn: 30, tilt: 12}
+    out: {area: 0.7853981633974483, v: 1.5915494309189535, box: 0.125, say: narrow}
+  - in: {d: 30, turn: 0, tilt: 0}
+    out: {area: 7.0685834705770345, v: 0.17683882565766149, box: 0.125, say: wide}
