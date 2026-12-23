@@ -1,0 +1,10 @@
+key: nmrzgpr2022
+type: web
+title: "1D Water Suppression: ZGPR"
+publisher: "NMR Experiments, The City University of New York"
+year: 2022
+url: https://nmrexperimentsdcf.ws.gc.cuny.edu/2022/10/03/zgpr/
+accessed: 2026-12-23
+open: true
+uses:
+  A2/09: "The program zgpr sends weak radio waves at the line of the water before each push. It can weaken signals of protons that change places with the water."

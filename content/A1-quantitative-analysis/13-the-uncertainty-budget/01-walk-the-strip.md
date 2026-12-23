@@ -32,8 +32,8 @@ Here $V$ is the volume of iodine from the burette, $V_0$ the volume that a blank
 
 A list has one weakness. All its lines look alike, although some of them belong together. A drawing shows this better. Write the result at the right and draw a line to it, like the spine of a fish. For each group of causes draw a large bone, and for each cause a small bone that ends on the large one (@fig:ubg-bones).
 
-::: figure fig:ubg-bones {fig=a1-13-bones-of-a-result width=1}
-The bones of one result. The spine leads to the mass of vitamin C in a tablet. The four large bones are the four doubts of the opening. A bone that ends on another bone acts through it.
+::: figure fig:ubg-bones {fig=a1-13-bones-of-a-result interactive=grow-the-bones width=1}
+The bones of one result. The spine leads to the mass of vitamin C in a tablet. The four large bones are the four doubts of the opening. A bone that ends on another bone acts through it. In the web edition you walk along the verbs and the bones grow. Leave out one verb there, and see how complete the drawing still seems.
 :::
 
 The guide of the European laboratories recommends such a drawing before any number is written, and calls it a cause and effect diagram [@ellison2012]. It is also known as a fishbone. How do you draw it?

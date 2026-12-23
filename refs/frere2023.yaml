@@ -12,4 +12,5 @@ accessed: 2026-12-23
 open: true
 note: "A beta-lactamase and the dye nitrocefin, with the whole records of the runs at Zenodo (doi 10.5281/zenodo.10059024, CC BY 4.0). We read the paper and took 18 runs."
 uses:
+  F5/05: "The records of 18 runs of one enzyme, fitted together and drawn again run by run, and the constant of the paper."
   P4/11: "Whole records of an enzyme at five starts, for the data lab, and the two constants of the paper."

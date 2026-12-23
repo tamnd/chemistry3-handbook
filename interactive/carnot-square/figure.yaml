@@ -2,46 +2,46 @@
 # figs/P3/p3-04-carnot-square.py.
 inputs:
   - key: hot
-    label: {en: "Hot bath, K", vi: "Bể nóng, K"}
+    label: {en: "Hot bath, K", vi: "Nguồn nóng, K"}
     min: 360
     max: 600
     step: 10
     start: 500
   - key: cold
-    label: {en: "Cold bath, K", vi: "Bể lạnh, K"}
+    label: {en: "Cold bath, K", vi: "Nguồn lạnh, K"}
     min: 280
     max: 340
     step: 5
     start: 300
   - key: place
-    label: {en: "Place on the round, strokes", vi: "Vị trí trên vòng, số kỳ"}
+    label: {en: "Place on the round, strokes", vi: "Vị trí trong chu trình, số kì"}
     min: 0
     max: 4
     step: 0.1
     start: 0.5
 readout:
   - key: heat
-    label: {en: "Heat from the hot bath, J", vi: "Nhiệt từ bể nóng, J"}
+    label: {en: "Heat from the hot bath, J", vi: "Nhiệt từ nguồn nóng, J"}
     digits: 0
   - key: work
     label: {en: "Work of a round, J", vi: "Công của một vòng, J"}
     digits: 0
   - key: share
-    label: {en: "Share, %", vi: "Tỉ lệ, %"}
+    label: {en: "Share, %", vi: "Hiệu suất, %"}
     digits: 1
 say:
   one:
     en: "Stroke 1, on the hot bath. The gas gets wider, takes in heat, and its entropy grows."
-    vi: "Kỳ 1, trên bể nóng. Khí nở ra, nhận nhiệt, và entropy của nó tăng."
+    vi: "Kì 1, trên nguồn nóng. Khí nở ra, nhận nhiệt, và entropy của nó tăng."
   two:
     en: "Stroke 2, in the sleeve. The gas gets wider and colder, and no heat comes in: the entropy stands still."
-    vi: "Kỳ 2, trong vỏ cách nhiệt. Khí nở ra và lạnh đi, không có nhiệt vào: entropy đứng yên."
+    vi: "Kì 2, trong lớp bọc. Khí nở ra và lạnh đi, không có nhiệt vào: entropy đứng yên."
   three:
     en: "Stroke 3, on the cold bath. The gas gives away the entropy that it took in. Heat has to go with it."
-    vi: "Kỳ 3, trên bể lạnh. Khí trả lại entropy đã nhận. Nhiệt phải đi kèm theo."
+    vi: "Kì 3, trên nguồn lạnh. Khí trả lại entropy đã nhận. Nhiệt phải đi kèm theo."
   four:
     en: "Stroke 4, in the sleeve. The gas gets warm again, back to the start."
-    vi: "Kỳ 4, trong vỏ cách nhiệt. Khí nóng lên và trở về lúc đầu."
+    vi: "Kì 4, trong lớp bọc. Khí nóng lên và trở về trạng thái đầu."
 # By hand: the heat of stroke 1 is R T ln 2, 5.763146 J/K times the temperature of the hot bath: 2881.6 J at 500 K. The work is 5.763146 J/K times the difference of the two temperatures.
 checks:
   - in: {hot: 500, cold: 300, place: 0.5}

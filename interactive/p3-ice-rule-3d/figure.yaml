@@ -5,7 +5,7 @@
 uses: space
 inputs:
   - key: pattern
-    label: {en: "Pattern", vi: "Kiểu sắp xếp"}
+    label: {en: "Pattern", vi: "Hoạ tiết"}
     min: 1
     max: 12
     step: 1
@@ -24,11 +24,11 @@ inputs:
     start: -32
 readout:
   - key: near
-    label: {en: "Hydrogen atoms near to the blue atom", vi: "Số nguyên tử hydrogen ở gần nguyên tử xanh"}
+    label: {en: "Hydrogen atoms near to the blue atom", vi: "Số nguyên tử hydrogen ở gần nguyên tử xanh lam"}
     unit: ""
     digits: 0
   - key: far
-    label: {en: "Hydrogen atoms on its lines that are far", vi: "Số nguyên tử hydrogen ở xa trên các đường của nó"}
+    label: {en: "Hydrogen atoms on its lines that are far", vi: "Số nguyên tử hydrogen ở xa, trên các đoạn nối của nó"}
     unit: ""
     digits: 0
   - key: way
@@ -38,13 +38,13 @@ readout:
 say:
   first:
     en: "Look at the two yellow hydrogen atoms. They belong to the blue oxygen atom. Now pick another pattern."
-    vi: "Hãy nhìn hai nguyên tử hydrogen màu vàng. Chúng thuộc về nguyên tử oxygen màu xanh. Giờ hãy chọn kiểu khác."
+    vi: "Hãy nhìn hai nguyên tử hydrogen màu vàng. Chúng thuộc về nguyên tử oxygen màu xanh lam. Giờ hãy chọn hoạ tiết khác."
   other:
     en: "The oxygen atoms did not move. Again two are near and two are far, but not the same ones."
-    vi: "Các nguyên tử oxygen không đổi chỗ. Vẫn hai nguyên tử ở gần và hai ở xa, nhưng không phải vẫn những nguyên tử ấy."
+    vi: "Các nguyên tử oxygen không đổi chỗ. Vẫn hai nguyên tử ở gần và hai ở xa, nhưng không còn là bộ cũ."
   again:
     en: "The blue atom has a way that you have seen before. Look at its neighbours: the pattern as a whole is new."
-    vi: "Nguyên tử xanh có cách mà ta đã gặp. Hãy nhìn các nguyên tử lân cận: cả kiểu sắp xếp thì vẫn mới."
+    vi: "Nguyên tử xanh lam có một cách mà bạn đã gặp. Hãy nhìn các láng giềng của nó: cả hoạ tiết thì vẫn mới."
 # The rule was checked for all 27 atoms in all twelve patterns by the search in Python.
 checks:
   - in: {pattern: 1, turn: -6, tilt: -32}

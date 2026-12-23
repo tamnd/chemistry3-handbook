@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-02-funnel-and-column from figs/A1/a1-02-funnel-and-column.py, function both; fig:sep-funnel-column -->
-<metadata id="m3-figure">{"name": "a1-02-funnel-and-column", "source": "figs/A1/a1-02-funnel-and-column.py", "function": "both", "labels": ["fig:sep-funnel-column"], "sha256": "a21ed63af8026643edbf1469917cbf5ce73d02ca3389675208e62a73912e912b", "kind": "drawing", "alt": "Left: a separating funnel with two layers; both dyes are in both layers, 50 and 65 of a hundred parts in the lower one. Middle: a column of many thin layers with two bands of colour, one above the other. Right: how much of each dye is at each height; the two hills hardly overlap."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-funnel-and-column", "source": "figs/A1/a1-02-funnel-and-column.py", "function": "both", "labels": ["fig:sep-funnel-column"], "sha256": "275a6bcfba6234c5da4dd36aa8c0bffb84ee6fa3dbb09dfdfebf3841931d5331", "kind": "drawing", "alt": "Left: a separating funnel with two layers; both dyes are in both layers, 50 and 65 of a hundred parts in the lower one. Middle: a column of many thin layers with two bands of colour, one above the other. Right: how much of each dye is at each height; the two hills hardly overlap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
