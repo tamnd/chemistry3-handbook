@@ -12,7 +12,7 @@ title: Answers
 :::
 
 ::: answer chk:cld-two-cases
-1. 5-Methylbenzene-1,3-diol, $\ce{C7H8O2}$. The ion weighs 124.0524, and 124 is the piece that both mass spectra end with. The mirror stays, so there are five carbon lines for seven atoms.
+1. 5-Methylbenzene-1,3-diol, $\ce{C7H8O2}$. The ion weighs 124.0519, and 124 is the piece that both mass spectra end with. The mirror stays, so there are five carbon lines for seven atoms.
 2. In 1, 2, 3 the three hydrogen atoms stand in a row: a doublet, a triplet and a doublet with about 8 Hz. In 1, 2, 4 two are neighbours and one is apart: a doublet with 8 Hz, a doublet of doublets with 8 and 2 Hz, and a doublet with 2 Hz.
 3. For example: the wide band at 3357 and the 5.65 of the OH, which it does not have; the missing CH₃ line between 50 and 60 ppm, which it must have twice; nine carbon lines, while it has seven. The loss of 42 does not fit either.
 4. Yes. In a flat molecule the plane of the paper is a mirror too, but each atom lies on it, and no atom is laid on another. File 17 is such a molecule. So nine lines for nine atoms mean only: no mirror that lays one atom on another.
@@ -83,7 +83,7 @@ The triplet at 0.88 is a CH₃ beside a CH₂. The sextet at 1.55 has five neigh
 
 *Rivals.* 2-Methylpropanoic acid (file 2). The esters of this formula would have a CH₂ or a CH₃ on oxygen, above 50 ppm.
 
-*Record.* BMRB [bmse000402](https://doi.org/10.13018/BMSE000402), by Q. Cui, I. Lewis, F. Jofre, M. E. Anderson and J. L. Markley, 2008. *Hazard.* Burns skin and eyes. [@pubchemfile032026]
+*Record.* BMRB [bmse000402](https://doi.org/10.13018/BMSE000402), by Q. Cui, I. Lewis, F. Jofre, M. E. Anderson and J. L. Markley, 2008. *Hazard.* Burns skin and eyes. Some reports add: harmful when swallowed. [@pubchemfile032026]
 :::
 
 ::: answer exr:cld-file-4
@@ -97,7 +97,7 @@ $D = 2$, and four lines stand between 100 and 160 ppm: two C=C. Two of the four 
 
 *Rivals.* Penta-1,3-diene has a CH₃ that is split by its neighbour, and only one $\ce{=CH2}$. Penta-1,4-diene has three lines.
 
-*Record.* BMRB [bmse000844](https://doi.org/10.13018/BMSE000844), by F. Jofre, M. E. Anderson and J. L. Markley, 2011. *Hazard.* Catches fire extremely easily. It may cause cancer, and it is suspected of changing genes. [@pubchemfile042026]
+*Record.* BMRB [bmse000844](https://doi.org/10.13018/BMSE000844), by F. Jofre, M. E. Anderson and J. L. Markley, 2011. *Hazard.* Catches fire extremely easily. It may cause cancer, and it is suspected of changing genes. A smaller group of reports adds that it can cause an allergy of the skin, and asthma when it is breathed in. [@pubchemfile042026]
 :::
 
 ::: answer exr:cld-file-5
@@ -245,7 +245,7 @@ $D = 5$. 196.0 (C) is a ketone, and 26.3 with 2.47 is the CH₃ beside it. Two d
 
 *Rivals.* Methyl benzoate has five hydrogen atoms on the ring, and its CH₃ is on oxygen near 52. 4-Methylbenzoic acid has its C=O near 170. 4-Methoxybenzaldehyde has a CHO. Phenyl ethanoate has five hydrogen atoms on the ring.
 
-*Record.* BMRB [bmse000670](https://doi.org/10.13018/BMSE000670), by F. Jofre, M. E. Anderson, J. L. Markley and R. Rapolu, 2010. *Hazard.* Irritates the eyes. Nearly half of the reports say: harmful when swallowed. [@pubchemfile142026]
+*Record.* BMRB [bmse000670](https://doi.org/10.13018/BMSE000670), by F. Jofre, M. E. Anderson, J. L. Markley and R. Rapolu, 2010. *Hazard.* Irritates the eyes. Nearly half of the reports say: harmful when swallowed. As many say: harmful to life in water. [@pubchemfile142026]
 :::
 
 ::: answer exr:cld-file-15
@@ -383,7 +383,9 @@ Two doublets with 8 Hz and a singlet: two hydrogen atoms are neighbours, and one
 
 *Where the case turns.* The CH₃ sees 120.4 and 116.5, and both are CH. So it sits *between* two CH, in position 4. If the CH₃ sat beside the acid, it would see one CH and one carbon atom without hydrogen.
 
-*Rivals.* 4-Hydroxy-2-methylbenzoic acid falls by this spot. 2-Hydroxy-5-methylbenzoic acid also has a CH₃ between two CH. There the proton without a neighbour stands beside the CH₃ and the acid, near 7.6, and not at 6.76. For 6.76 it has to stand beside the OH.
+*May we trust 116.5?* This is a fair question, because 115.3 has no hydrogen, and it stands only 1.2 ppm away. The spot is wider than that, but its top is sharp enough. It lies at 116.45. The two other spots of this CH₃ have their tops at 145.53 and 120.44, less than 0.05 ppm from their lines. A second witness says the same. The carbon atom that carries the acid stands at 115.3. In file 16, with the oxygen atom opposite the acid, it stands at 131.6. An oxygen atom *beside* it pushes it much farther to the right. The OH sits beside the acid.
+
+*Rivals.* 4-Hydroxy-2-methylbenzoic acid falls by both: its CH₃ sees only one CH, and its OH is opposite the acid. 2-Hydroxy-5-methylbenzoic acid also has a CH₃ between two CH. There the proton without a neighbour stands beside the CH₃ and the acid, near 7.6, and not at 6.76. For 6.76 it has to stand beside the OH.
 
 *Record.* BMRB [bmse000624](https://doi.org/10.13018/BMSE000624), by F. Jofre, M. E. Anderson and J. L. Markley, 2009. *Hazard.* Harmful when swallowed. It irritates skin, eyes and airways. [@pubchemfile232026]
 :::
@@ -499,7 +501,9 @@ The mass gives $\ce{C13H20O}$, $D = 4$: a ketone, two C=C and one ring. The thir
 
 *Where the case turns.* The two CH₃ at 1.07 see 34.0, 39.7 and 136. So the carbon atom that carries them stands between a CH₂ and the C=C of the ring. The CH₃ at 1.76 sees 136 and 33.5. So the other end of this C=C has a CH₃ and then a CH₂. The three CH₂ in a row, 39.7, 18.9 and 33.5, close the ring.
 
-*Rivals.* In α-ionone the C=C of the ring has a CH, and there is one more CH in the ring. With 136.2 and 135.9 we cannot say which end is which, and we leave these two open.
+*Rivals.* In α-ionone the C=C of the ring has a CH, and there is one more CH in the ring. The figure has one more tall spot, 2.30 with 143.2. It goes over four bonds, from the CH₃ over the C=O to the far CH of the C=C. A double bond on the way can do this. The spot fits, but do not build on it.
+
+With 136.2 and 135.9 we cannot say which end is which, and we leave these two open.
 
 *Record.* BMRB [bmse001269](https://doi.org/10.13018/BMSE001269), by M. Nesterova, P. F. Cobra and J. L. Markley, 2018. *Hazard.* Poisonous to life in water. Some national lists add that it irritates the skin. [@pubchemfile292026]
 :::
@@ -627,12 +631,12 @@ In position 4 the way from the proton at 6.84 to the carbon atom at 40.7 has thr
 :::
 
 ::: answer exr:cld-one-line-less
-Our shortest file has the formula $\ce{C11H12O4}$ and three facts from the proton list: 6.72 (t, 1.8 Hz, 1H), 2.35 (s, 3H) and 2.27 (s, 6H). Perhaps you find a shorter one. We searched by hand and not with a program.
+Our shortest file has the formula $\ce{C11H12O4}$ and four facts: 6.72 (t, 1.8 Hz, 1H), 2.35 (s, 3H) and 2.27 (s, 6H) from the proton list, and 112.6 (CH) from the carbon list. Perhaps you find a shorter one. We searched by hand and not with a program.
 :::
 
 ::: hint exr:cld-one-line-less
-1. The triplet with 1.8 Hz says: one hydrogen atom of the ring has two equal partners that are not its close neighbours. So the pattern is 1, 3, 5 with two equal groups. The singlet for 6H gives a CH₃ in each of the two equal groups, and the one for 3H gives one in the third.
-2. Without the 3H, methyl 3,5-dimethylphenyl ethanedioate comes back, with its CH₃ on oxygen. Without the 6H, a ring with $\ce{CH3}$ and two groups -CH₂-CO₂H comes back. Without the triplet, the pattern with the CH₃ between the two ethanoates comes back.
+1. The triplet with 1.8 Hz says: one hydrogen atom of the ring has two equal partners that are not its close neighbours. So the pattern is 1, 3, 5 with two equal groups. The singlet for 6H gives a CH₃ in each of the two equal groups, and the one for 3H gives one in the third. The carbon line at 112.6 is a CH between two oxygen atoms. So the two equal groups hang on oxygen.
+2. Without 112.6, 3,5-dimethylphenyl ethanoyl carbonate comes back, (CH₃)₂C₆H₃-O-CO-O-CO-CH₃. Its lone CH stands between two C-CH₃, near 128. Without the 3H, a ring with two CH₃ and the group -O-CH₂-CO-CO₂H comes back. Its two CH beside the oxygen atom stand near 112 as well. Without the 6H, a ring with CH₃, a methanoate and a propanoate comes back. Without the triplet, the pattern with the two ethanoates in 1 and 3 and the CH₃ in 4 comes back. It also has a CH between two oxygen atoms, and our rules are too rough to part a few ppm.
 3. For it: each fact has work to do, and the reader learns what one line is worth. Against it: a single slip breaks the case, and step 7 has nothing left to test with. Real files have more facts than they need, and that is why you can find the slip in file 21.
 :::
 

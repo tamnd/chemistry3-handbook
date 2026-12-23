@@ -278,7 +278,7 @@ File 23, with the HMBC beside the carbon. The CH₃ at 2.31 sees three carbon at
 
 - Carbon: 175.8 (C), 159.7 (C), 145.5 (C), 130.5 (CH), 120.4 (CH), 116.5 (CH), 115.3 (C), 20.8 (CH₃)
 - Proton: 7.69 (d, 8.0 Hz, 1H), 6.79 (d, 8.0 Hz, 1H), 6.76 (s, 1H), 2.31 (s, 3H)
-- Maps: HMBC, tall spots: 2.31 with 145.5, 120.4 and 116.5; 7.69 with 159.7, 145.5 and 175.8; 6.76 with 120.4, 115.3 and 20.8.
+- Maps: HMBC, tall spots: 2.31 with 145.5, 120.4 and 116.5; 7.69 with 159.7, 145.5 and 175.8; 6.76 with 120.4, 20.8 and a place between 116.5 and 115.3. The lines at 116.5 and 115.3 stand closer together than a spot of this map is wide. The spot of 2.31 has its top at 116.45.
 :::
 
 ::: figure fig:cld-sheet-24 {fig=a2-14-sheet-24 width=1}
@@ -451,7 +451,7 @@ File 30. On the full scale the septet at 2.96 nearly disappears. The slip above 
 20. Both carbon atoms of the ring that have no hydrogen, 160.2 and 153.2, stand beside the oxygen atom. So the CHO and the CH₃ sit in 2 and 5.
 21. Four hydrogen atoms in a row, beginning beside the N. So the group sits in position 2.
 22. A ring of six: -CO-CH=C(CH₃)-CH₂-C(CH₃)₂-CH₂-, and the end joins the beginning.
-23. The CH₃ at 2.31 sees *two* CH of the ring, 120.4 and 116.5. So it stands between them. The OH sits beside the acid.
+23. The CH₃ at 2.31 sees *two* CH of the ring, 120.4 and 116.5. The top of the second spot, at 116.45, tells you that it is not 115.3. So the CH₃ stands between two CH. The OH sits beside the acid.
 24. Ring, CH₂, CH₂, acid, with the OH opposite the chain.
 25. The spot from 4.30 to 168.1 goes over the oxygen atom. So the C=O sits between the ring and the oxygen atom, and the chain has five carbon atoms.
 26. The proton at 8.02 has only a step of 1.7 Hz. It has no close neighbour. In which of the two positions of the ring system is there such a proton?
