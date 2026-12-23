@@ -1,0 +1,12 @@
+# invented for Chapter 3 of F5: water in a pan; the heater went on at 3.0 min
+time_min;temp_C
+0;
+1;21.0
+2;21.0
+3;21.1
+4;21.0
+5;25.1
+6;29.0
+7;33.1
+8;37.0
+;41.1

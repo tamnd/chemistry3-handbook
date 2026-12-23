@@ -82,7 +82,7 @@ The volume of water that takes up 100 mL at 20 °C. On the right the same change
 Some solid has warmed the water while it dissolved, and somebody could not wait. The flask of 100 mL is filled to the ring at 30 °C. Later it is at 20 °C, like the room. How large is the error?
 
 The mass does not change. NIST gives the density of water as 0.99565 g/mL at 30 °C and 0.99820 g/mL at 20 °C, and a weak solution grows almost like water. So the volume is now
-$$ V = \qty{100.00}{mL} \times \frac{0.99565}{0.99820} = \qty{99.74}{mL}. $$
+$$ V = \qty{100.00}{mL} \times \frac{\qty{0.99565}{}}{\qty{0.99820}{}} = \qty{99.74}{mL}. $$
 The missing 0.26 mL are 2.3 mm in the neck. The amount of the solute is what it was, but the volume is smaller by 0.26 percent, so the concentration is too *high* by 0.26 percent.
 :::
 

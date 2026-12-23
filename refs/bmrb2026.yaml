@@ -7,3 +7,5 @@ url: https://bmrb.io
 accessed: 2026-12-23
 open: true
 note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md and data/A2/bmrb-maps/CITATION.md. The page on the data policy was read, too."
+uses:
+  A2/09: "Fifteen records of small molecules, with their proton shifts, eleven measured curves and the settings of the instrument. They are in data/A2/bmrb-exchange."

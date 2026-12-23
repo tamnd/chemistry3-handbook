@@ -1,0 +1,17 @@
+id: 2-methylphenyl-methanol
+name: (2-methylphenyl)methanol
+formula: C8H10O
+charge: 0
+smiles: "Cc1ccccc1CO"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0.481, -1.611]
+    - [0.481, -0.611]
+    - [1.347, -0.111]
+    - [1.347, 0.889]
+    - [0.481, 1.389]
+    - [-0.385, 0.889]
+    - [-0.385, -0.111]
+    - [-1.251, -0.611]
+    - [-2.117, -0.111]
