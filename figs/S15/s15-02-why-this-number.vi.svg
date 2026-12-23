@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure s15-02-why-this-number from figs/S15/s15-02-why-this-number.py, function same; fig:doz-why-this-number -->
-<metadata id="m3-figure">{"name": "s15-02-why-this-number", "source": "figs/S15/s15-02-why-this-number.py", "function": "same", "labels": ["fig:doz-why-this-number"], "sha256": "07a31b13e59451c461823020b9440a6f61a27fe02d9eb1eeaad5882e964a34cc", "kind": "drawing", "sidecar": "ec27c6371149feaf6dceff2be31add480cee6f47cf8c08c93d65fa0da6d927a2", "alt": "Two rows. First row: one atom of carbon-12 has 12 u, and a mole of these atoms on a scale shows 12.0 g. Second row: one atom of iron has 55.85 u, and a mole of iron atoms on a scale shows 55.85 g. Between them an arrow with times 6.02 times ten to the 23."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-why-this-number", "source": "figs/S15/s15-02-why-this-number.py", "function": "same", "labels": ["fig:doz-why-this-number"], "sha256": "07a31b13e59451c461823020b9440a6f61a27fe02d9eb1eeaad5882e964a34cc", "kind": "drawing", "sidecar": "d6e3abdf98f7dea81ff966d207eb1cff1c4aeffad851e8b1126df0d89fbe6ec9", "alt": "Two rows. First row: one atom of carbon-12 has 12 u, and a mole of these atoms on a scale shows 12.0 g. Second row: one atom of iron has 55.85 u, and a mole of iron atoms on a scale shows 55.85 g. Between them an arrow with times 6.02 times ten to the 23."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

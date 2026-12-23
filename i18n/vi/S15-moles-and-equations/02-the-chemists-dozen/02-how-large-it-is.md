@@ -86,7 +86,7 @@ Ngay cả một micromol cũng là 6,02 × 10¹⁷ hạt. Như thế là gần b
 
 ::: check chk:how-large-it-is
 1. Trong 2,0 mol nước có bao nhiêu phân tử?
-2. @fig:doz-check-number cho hai lượng. Lượng nào có nhiều hạt hơn? Hãy trả lời mà không dùng máy tính bỏ túi.
+2. @fig:doz-check-number cho hai lượng. Lượng nào có nhiều hạt hơn? Hãy trả lời mà không dùng máy tính cầm tay.
 3. Một phép tính cho bạn "0,5 mol = 8,3 × 10⁻²⁵ phân tử". Làm sao bạn thấy ngay là sai, và người tính đã làm gì?
 :::
 

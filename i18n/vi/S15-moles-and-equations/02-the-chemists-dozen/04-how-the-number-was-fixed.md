@@ -18,7 +18,7 @@ Câu trả lời là một con số chẳng ai bịa ra. Nó cho biết 1 g gấ
 
 Vậy câu trả lời có hai phần. *Việc* con số trên ô và số gam trùng nhau là một lựa chọn. Còn con số *nào* làm được việc ấy thì tự nhiên đã quyết định, bằng khối lượng của các nguyên tử. Con người phải đo mới biết.
 
-Từ năm 1971, mol gắn với 12 g carbon-12 [@cgpm1971]. Năm 2018, các nước thành viên của Công ước Mét bỏ phiếu chọn một cách khác. Kể từ ngày 20 tháng 5 năm 2019, chính con số được giữ cố định, với tất cả các chữ số của nó, và không phép đo nào đổi được nó nữa [@cgpm2018]. Một mol carbon-12 vẫn có 12 g, ít nhất là theo mọi cái cân trên Trái Đất. @fig:doz-before-and-after-2019 đặt hai cách cạnh nhau.
+Từ năm 1971, mol gắn với 12 g carbon-12 [@cgpm1971]. Năm 2018, các nước thành viên của Công ước Mét bỏ phiếu chọn một cách khác. Kể từ ngày 20 tháng 5 năm 2019, chính con số được giữ cố định, với tất cả các chữ số của nó, và không phép đo nào đổi được nó nữa [@cgpm2018]. Một mol carbon-12 vẫn có 12 g, ít nhất là trong mức mà các cái cân trên Trái Đất đo được. @fig:doz-before-and-after-2019 đặt hai cách cạnh nhau.
 
 ::: figure fig:doz-before-and-after-2019 {fig=s15-02-before-and-after-2019 width=1}
 Một thứ được giữ cố định theo thoả thuận, và thứ kia phải đo. Năm 2019, hai thứ đổi chỗ cho nhau.

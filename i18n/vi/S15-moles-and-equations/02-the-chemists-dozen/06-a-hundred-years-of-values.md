@@ -16,7 +16,7 @@ Hãy đoán trước: bao nhiêu thanh chạm tới con số ngày nay?
 
 ::: lab lab:doz-history (Một trăm năm, chín giá trị) {kind=data data=silicon-cell}
 
-Bạn cần giấy, một cây bút chì và một máy tính bỏ túi, và khoảng 40 phút. Các giá trị trong bảng tính theo đơn vị 10²³ cho mỗi mol. Con số sau dấu ± là độ không chắc chắn mà các tác giả đưa ra.
+Bạn cần giấy, một cây bút chì và một máy tính cầm tay, và khoảng 40 phút. Các giá trị trong bảng tính theo đơn vị 10²³ cho mỗi mol. Con số sau dấu ± là độ không chắc chắn mà các tác giả đưa ra.
 
 | Năm | Giá trị và độ không chắc chắn | Tìm ra bằng cách nào |
 | ------: | --------------------------- | ----------------------------------------- |
