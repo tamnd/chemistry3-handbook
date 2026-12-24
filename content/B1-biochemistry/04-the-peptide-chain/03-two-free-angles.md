@@ -34,7 +34,7 @@ In the crystal the first and the last α carbon of ubiquitin are 37 Å apart. Ho
 
 Two free angles, each with 360°: is each pair possible? Try it (@fig:pep-turn). Take a residue in the middle of a chain and turn φ and ψ in steps. At most settings an O runs into another O, or an H into a carbon. Two atoms without a bond cannot come as close as they like. For each pair of elements there is a distance at which they push each other away.
 
-::: figure fig:pep-turn {fig=b1-04-turn-phi-psi interactive=b1-04-turn-phi-psi width=0.9}
+::: figure fig:pep-turn {fig=b1-04-turn-phi-psi interactive=turn-phi-psi width=0.9}
 An alanine between two links. Step through the two angles. Where atoms come too close, a line joins them. Computed with the limits of the table in @sec:pep-bumps.
 :::
 

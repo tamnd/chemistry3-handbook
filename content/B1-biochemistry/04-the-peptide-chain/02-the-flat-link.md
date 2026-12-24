@@ -44,7 +44,7 @@ A double bond does not turn. Half of it is enough to make turning expensive. For
 
 So six atoms lie in one plane: the α carbon, C and O of the one residue, and N, H and the α carbon of the next one (@fig:pep-flat-six). Turn the model and look along the edge. It is a card.
 
-::: figure fig:pep-flat-six {fig=b1-04-flat-six interactive=b1-04-flat-six width=0.9}
+::: figure fig:pep-flat-six {fig=b1-04-flat-six interactive=flat-six width=0.9}
 Six atoms of one link, between residues 24 and 25 of ubiquitin, with the side chains cut away. Turn it until you see the edge. The atoms are from 1UBQ, and the H is computed.
 :::
 

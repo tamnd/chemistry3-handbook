@@ -16,7 +16,7 @@ So take the same pair of φ and ψ at each corner. What shape do you get? A step
 
 Set all pairs near $-60°$ and $-45°$, and the chain winds up like the cord of an old telephone (@fig:pep-helix-atoms).
 
-::: figure fig:pep-helix-atoms {fig=b1-04-helix-from-atoms interactive=b1-04-helix-from-atoms width=0.9}
+::: figure fig:pep-helix-atoms {fig=b1-04-helix-from-atoms interactive=helix-from-atoms width=0.9}
 The helix of ubiquitin, residues 23 to 34, from 1UBQ. *First:* all atoms of the backbone with the hydrogen bonds. *Then:* the same helix as a ribbon. A ribbon is a drawing of the path and no thing.
 :::
 
