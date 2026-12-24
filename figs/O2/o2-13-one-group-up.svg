@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure o2-13-one-group-up from figs/O2/o2-13-one-group-up.py, function one_up; fig:sug-one-up -->
-<metadata id="m3-figure">{"name": "o2-13-one-group-up", "source": "figs/O2/o2-13-one-group-up.py", "function": "one_up", "labels": ["fig:sug-one-up"], "sha256": "405fb4c3d9cb7babb023f67de139d32ad88afc12d4b5a978a4892bed14f45d6d", "kind": "structure", "alt": "Four chairs in two rows. β-Glucose: all groups point outward. β-Mannose: the OH of carbon 2 stands up, in brown. β-Galactose: the OH of carbon 4 stands up. α-Glucose: the OH of carbon 1 hangs down."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-one-group-up", "source": "figs/O2/o2-13-one-group-up.py", "function": "one_up", "labels": ["fig:sug-one-up"], "sha256": "4495f57e4fc7114b9bd06909ed64d3c86d7e525706e5d1a459eb7596f2c7b41b", "kind": "structure", "alt": "Four chairs in two rows. β-Glucose: all groups point outward. β-Mannose: the OH of carbon 2 stands up, in brown. β-Galactose: the OH of carbon 4 stands up. α-Glucose: the OH of carbon 1 hangs down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

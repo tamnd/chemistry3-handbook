@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="108.07pt" viewBox="0 0 378.1 108.07">
 <!-- figure o2-13-problem-three-chairs from figs/O2/o2-13-problem-three-chairs.py, function three; fig:sug-problem-three-chairs -->
-<metadata id="m3-figure">{"name": "o2-13-problem-three-chairs", "source": "figs/O2/o2-13-problem-three-chairs.py", "function": "three", "labels": ["fig:sug-problem-three-chairs"], "sha256": "cdaf0bd27b207376eeec5ac8049d2b281b663c9888508dd7c8aaa072d416d744", "kind": "structure", "alt": "Three chairs, A, B and C. In A one OH stands up at the front right corner. In B one OH stands up at the left corner. In C a group hangs straight down at the left corner, although this corner points up."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-problem-three-chairs", "source": "figs/O2/o2-13-problem-three-chairs.py", "function": "three", "labels": ["fig:sug-problem-three-chairs"], "sha256": "e131ba715bfcaf9744c860c10481602dcdd71805b928a2bbe5d05b38507758c5", "kind": "structure", "alt": "Three chairs, A, B and C. In A one OH stands up at the front right corner. In B one OH stands up at the left corner. In C a group hangs straight down at the left corner, although this corner points up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

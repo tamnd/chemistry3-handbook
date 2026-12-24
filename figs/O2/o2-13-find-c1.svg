@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-13-find-c1 from figs/O2/o2-13-find-c1.py, function find; fig:sug-find-c1 -->
-<metadata id="m3-figure">{"name": "o2-13-find-c1", "source": "figs/O2/o2-13-find-c1.py", "function": "find", "labels": ["fig:sug-find-c1"], "sha256": "113e5dc87ac7d49a43ff2470fb51f7da4640840f94e159daa04292d74d3a70ac", "kind": "structure", "alt": "Three rings with the number of oxygen atoms beside each corner. In a flat ring of glucose the corners have 1, 1, 1, 1 and at the right end 2. In a chair of galactose it is the same. In the last ring, which is turned over, the corner with 2 is at the right end again, and CH2OH points down."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-find-c1", "source": "figs/O2/o2-13-find-c1.py", "function": "find", "labels": ["fig:sug-find-c1"], "sha256": "1d8b8983195d9e8577a61a812762c601ef6f530091ddf84c99128e78d40b0794", "kind": "structure", "alt": "Three rings with the number of oxygen atoms beside each corner. In a flat ring of glucose the corners have 1, 1, 1, 1 and at the right end 2. In a chair of galactose it is the same. In the last ring, which is turned over, the corner with 2 is at the right end again, and CH2OH points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,7 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 38.95 -69.11 L 53.49 -53.29 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 53.49 -53.29 L 77.87 -53.29 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 82.57 -84.93 L 82.57 -97.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 53.49 -84.93 L 53.49 -78.18 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 53.49 -84.93 L 53.49 -79.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 38.95 -69.11 L 38.95 -82.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 53.49 -53.29 L 53.49 -40.34 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 97.14 -69.11 L 97.14 -82.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
@@ -125,7 +125,7 @@
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 285.54 -71.8 L 298.97 -88.55 L 301.16 -86.65 Z M 285.54 -71.8 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="2.989" stroke="#1f2328" stroke-miterlimit="10" d="M 300.08 -87.59 L 324.46 -87.59 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 329.16 -55.98 L 329.16 -43.03 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 300.08 -55.98 L 300.08 -62.7 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 300.08 -55.98 L 300.08 -61.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 285.54 -71.8 L 285.54 -58.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 300.08 -87.59 L 300.08 -100.55 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 343.71 -71.8 L 343.71 -58.85 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.582)"/>
@@ -139,10 +139,10 @@
 <use xlink:href="#glyph-0-1" x="84.07" y="107.641"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="48.478" y="78.909"/>
+<use xlink:href="#glyph-0-0" x="48.478" y="79.757"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="55.027" y="78.909"/>
+<use xlink:href="#glyph-0-1" x="55.027" y="79.757"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="27.172" y="91.861"/>
@@ -223,10 +223,10 @@
 <use xlink:href="#glyph-0-1" x="330.046" y="43.842"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="294.482" y="72.574"/>
+<use xlink:href="#glyph-0-0" x="294.482" y="71.726"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="301.031" y="72.574"/>
+<use xlink:href="#glyph-0-1" x="301.031" y="71.726"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="273.147" y="59.622"/>

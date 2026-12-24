@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure o2-13-check-number-the-ring from figs/O2/o2-13-check-number-the-ring.py, function check; fig:sug-check-number -->
-<metadata id="m3-figure">{"name": "o2-13-check-number-the-ring", "source": "figs/O2/o2-13-check-number-the-ring.py", "function": "check", "labels": ["fig:sug-check-number"], "sha256": "82763512b1ceb93ca6ae0b523d3efa0310922115bb3f84c7552da46b10132302", "kind": "structure", "alt": "Two flat rings without numbers. The first has six corners and stands on its head: the oxygen atom of the ring is below at the left, and a CH2OH hangs down at the right. The second has five corners. At its right corner it has both an OH and a CH2OH, and at its left corner a CH2OH."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-check-number-the-ring", "source": "figs/O2/o2-13-check-number-the-ring.py", "function": "check", "labels": ["fig:sug-check-number"], "sha256": "22d1d98a66a3f052d9d123cabe0fdd31d77c83de35b5286bafcc51de85163630", "kind": "structure", "alt": "Two flat rings without numbers. The first has six corners and stands on its head: the oxygen atom of the ring is below at the left, and a CH2OH hangs down at the right. The second has five corners. At its right corner it has both an OH and a CH2OH, and at its left corner a CH2OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -60,8 +60,8 @@
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 137.31 -55.65 L 123.17 -38.38 L 120.99 -40.22 Z M 137.31 -55.65 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 137.31 -55.65 L 122.06 -71.97 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 122.06 -71.97 L 96.29 -71.97 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 91.59 -39.32 L 91.59 -46.46 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 122.06 -39.32 L 122.06 -46.46 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 91.59 -39.32 L 91.59 -45.58 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 122.06 -39.32 L 122.06 -45.58 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 137.31 -55.65 L 137.31 -42.06 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 122.06 -71.97 L 122.06 -85.52 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 76.36 -55.65 L 76.36 -69.2 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
@@ -70,7 +70,7 @@
 <path fill="none" stroke-width="2.989" stroke="#1f2328" stroke-miterlimit="10" d="M 286.87 -74.75 L 253.73 -74.75 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="#1f2328" stroke-width="0.199" stroke="#1f2328" stroke-miterlimit="10" d="M 240.98 -54.03 L 252.46 -75.46 L 254.98 -74.04 Z M 240.98 -54.03 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 240.98 -54.03 L 266.06 -42.01 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 286.87 -74.75 L 286.87 -67.07 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 286.87 -74.75 L 286.87 -67.97 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 253.73 -74.75 L 253.73 -89.15 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 240.98 -54.03 L 240.98 -39.63 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 299.6 -54.03 L 299.6 -39.63 " transform="matrix(0.997, 0, 0, -0.997, -1.714, 2.55)"/>
@@ -79,16 +79,16 @@
 <use xlink:href="#glyph-0-0" x="86.503" y="77.224"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="86.503" y="56.272"/>
+<use xlink:href="#glyph-0-0" x="86.503" y="55.396"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="93.05" y="56.272"/>
+<use xlink:href="#glyph-0-1" x="93.05" y="55.396"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="110.101" y="56.272"/>
+<use xlink:href="#glyph-0-1" x="110.101" y="55.396"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="116.898" y="56.272"/>
+<use xlink:href="#glyph-0-0" x="116.898" y="55.396"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-0" x="132.11" y="42.898"/>
@@ -121,10 +121,10 @@
 <use xlink:href="#glyph-0-0" x="264.748" y="45.33"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="274.462" y="67.837"/>
+<use xlink:href="#glyph-0-1" x="274.462" y="68.741"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-0-0" x="281.288" y="67.837"/>
+<use xlink:href="#glyph-0-0" x="281.288" y="68.741"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-0" x="248.235" y="98.854"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure o2-13-problem-find-c1 from figs/O2/o2-13-problem-find-c1.py, function four; fig:sug-problem-find-c1 -->
-<metadata id="m3-figure">{"name": "o2-13-problem-find-c1", "source": "figs/O2/o2-13-problem-find-c1.py", "function": "four", "labels": ["fig:sug-problem-find-c1"], "sha256": "6b594824bf582e2a42e9154e6e2f929a7884cb06a04148ebaad7b283452dd902", "kind": "structure", "alt": "Four drawings of sugars without numbers. A is a flat ring with the oxygen atom at the back right. B is a chair that stands on its head. C is a flat ring on its head, with the oxygen atom at the lower left. D is a chair with the oxygen atom at the back right."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-problem-find-c1", "source": "figs/O2/o2-13-problem-find-c1.py", "function": "four", "labels": ["fig:sug-problem-find-c1"], "sha256": "eef013fb9b3e15d4c5fd885bbdd20121be20b2f7e46ed8280b7223d04b738169", "kind": "structure", "alt": "Four drawings of sugars without numbers. A is a flat ring with the oxygen atom at the back right. B is a chair that stands on its head. C is a flat ring on its head, with the oxygen atom at the lower left. D is a chair with the oxygen atom at the back right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -65,7 +65,7 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 68.03 -53.77 L 83.28 -36.99 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 83.28 -36.99 L 109.05 -36.99 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 113.76 -70.58 L 113.76 -84.53 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 83.28 -70.58 L 83.28 -63.21 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 83.28 -70.58 L 83.28 -64.12 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 68.03 -53.77 L 68.03 -67.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 83.28 -36.99 L 83.28 -23.05 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 129 -53.77 L 129 -67.75 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
@@ -87,7 +87,7 @@
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 129 -161.4 L 113.76 -178.22 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 113.76 -178.22 L 87.99 -178.22 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 83.28 -144.63 L 83.28 -130.68 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 113.76 -144.63 L 113.76 -152 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 113.76 -144.63 L 113.76 -151.09 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 129 -161.4 L 129 -147.46 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 113.76 -178.22 L 113.76 -192.16 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 68.03 -161.4 L 68.03 -147.46 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.646)"/>
@@ -116,10 +116,10 @@
 <use xlink:href="#glyph-1-1" x="115.149" y="94.47"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-0" x="78.2" y="63.985"/>
+<use xlink:href="#glyph-1-0" x="78.2" y="64.862"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="84.749" y="63.985"/>
+<use xlink:href="#glyph-1-1" x="84.749" y="64.862"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="56.187" y="77.729"/>
@@ -206,10 +206,10 @@
 <use xlink:href="#glyph-1-1" x="84.749" y="131.29"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="101.801" y="161.775"/>
+<use xlink:href="#glyph-1-1" x="101.801" y="160.899"/>
 </g>
 <g fill="#c30503">
-<use xlink:href="#glyph-1-0" x="108.601" y="161.775"/>
+<use xlink:href="#glyph-1-0" x="108.601" y="160.899"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-1-0" x="123.815" y="148.032"/>

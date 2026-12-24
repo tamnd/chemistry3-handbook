@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o2-13-locked-c1 from figs/O2/o2-13-locked-c1.py, function locked; fig:sug-locked -->
-<metadata id="m3-figure">{"name": "o2-13-locked-c1", "source": "figs/O2/o2-13-locked-c1.py", "function": "locked", "labels": ["fig:sug-locked"], "sha256": "e140e5e10bb71cb078902b27f631e4d7524b3a6f284db24c1d0d092142f78706", "kind": "structure", "alt": "Two chairs of glucose. The left one has OH at carbon 1 and an open lock beside it. The right one has OCH3 at carbon 1, in brown, and a closed lock. All other groups are the same."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-locked-c1", "source": "figs/O2/o2-13-locked-c1.py", "function": "locked", "labels": ["fig:sug-locked"], "sha256": "41cff64b679062e85049033f342b907adc772d22645487d10658506741ce440d", "kind": "structure", "alt": "Two chairs of glucose. The left one has OH at carbon 1 and an open lock beside it. The right one has OCH3 at carbon 1, in brown, and a closed lock. All other groups are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,8 +4,10 @@ A sugar is a short record: the atoms round its ring and, for each of them, the g
 round clockwise. SUGARS has them, and each was compared with the hands of its record in structures/. All four drawings take the groups from the same record, so they
 cannot differ. The canvas is in centimetres (_o2.page). α is brown and β is blue, and the carbon atom with two oxygen atoms has a green disc."""
 
+import csv
 import math
 import re
+from pathlib import Path
 
 import numpy as np
 from _o2 import CENTRE, IN, OUT, STRUT, TRAFFIC, WRONG, page, tint
@@ -15,6 +17,7 @@ from chb.figlib import elements
 from chb.figlib.molecules import _write
 from chb.figlib.tikz import FILL
 
+DIAL = Path(__file__).resolve().parents[2] / "data/O2/glucose-dial/extract"
 GREY = TRAFFIC
 ALPHA, BETA = OUT, IN
 HONEY, SYRUP = "#D9A441", "#F3DFA6"
@@ -437,5 +440,172 @@ def polar(deg, r=1.0):
     return r * np.array([math.cos(math.radians(deg)), math.sin(math.radians(deg))])
 
 
-__all__ = ["ALPHA", "BETA", "CENTRE", "CM", "Chair", "Flat", "GREY", "HONEY", "IN", "OUT", "SUGARS", "SYRUP", "Skeleton", "WRONG", "arrow", "bent", "bridge", "disc", "door",
-           "group", "heading", "ladder", "lock", "number", "page", "pair", "panel", "polar", "say", "stop", "tag", "tie", "tint", "wedge"]
+# ---------------------------------------------------------------------------------------------------------------- numbers: the readings, a frame with scales, a ruler
+def readings(form, celsius="20"):
+    """The readings of Isbell and Pigman in °S: the times in minutes, the readings, and the one at the end."""
+    with open(DIAL / "readings.csv", encoding="utf-8") as h:
+        rows = [r for r in csv.DictReader(h) if r["form"] == form and r["celsius"] == celsius]
+    return ([float(r["minutes"]) for r in rows if r["minutes"] != "end"], [float(r["reading_degree_s"]) for r in rows if r["minutes"] != "end"],
+            next(float(r["reading_degree_s"]) for r in rows if r["minutes"] == "end"))
+
+
+def fit(form, celsius="20"):
+    """Their fitted line: the end in °S, start minus end, the decimal rate for a minute, and the degrees of an angle for one °S."""
+    with open(DIAL / "lines.csv", encoding="utf-8") as h:
+        r = next(r for r in csv.DictReader(h) if r["form"] == form and r["celsius"] == celsius)
+    return tuple(float(r[k]) for k in ("end_reading", "start_minus_end", "decimal_rate_per_minute", "degrees_per_reading"))
+
+
+class Frame:
+    """A frame with two scales. f(x, y) gives the place on the page."""
+
+    def __init__(self, c, box, xs, ys, xticks, yticks, across="", up="", grid=True):
+        self.box, self.xs, self.ys = box, xs, ys
+        x0, y0, x1, y1 = box
+        for t in yticks:
+            q = self(xs[0], t)
+            if grid:
+                c.segment(q, (x1, q[1]), color="light", width=0.5)
+            c.text((x0 - 0.12, q[1]), minus(t), pos="left", gap=0)
+        for t in xticks:
+            q = self(t, ys[0])
+            c.segment(q, q - (0, 0.09), color="ink", width=0.7)
+            c.text((q[0], y0 - 0.3), minus(t), gap=0)
+        c.path([(x0, y1), (x0, y0), (x1, y0)], color="ink", width=0.9)
+        if across:
+            c.text((x1, y0 - 0.72), STRUT + across, pos="left", gap=0)
+        if up:
+            c.text((x0, y1 + 0.3), STRUT + up, pos="right", gap=0)
+
+    def __call__(self, x, y):
+        x0, y0, x1, y1 = self.box
+        return np.array([x0 + (x - self.xs[0]) / (self.xs[1] - self.xs[0]) * (x1 - x0), y0 + (y - self.ys[0]) / (self.ys[1] - self.ys[0]) * (y1 - y0)])
+
+
+def minus(t, sign=False):
+    """A number for a scale, with a true minus."""
+    words = f"{abs(t):g}"
+    return "$-$" + words if t < 0 else ("+" if sign and t > 0 else "") + words
+
+
+def ruler(c, x0, x1, y, beta, alpha, end, name, step=10, ask=True):
+    """A ruler from pure β to pure α, with a mark at the end of the dial."""
+    at = lambda v: x0 + (v - beta) / (alpha - beta) * (x1 - x0)
+    c.polygon([(x0, y), (x1, y), (x1, y + 0.5), (x0, y + 0.5)], color="ink", width=0.9, fill=tint(HONEY, 0.82))
+    v = math.ceil(beta / step) * step
+    while v <= alpha:
+        c.segment((at(v), y), (at(v), y + (0.26 if v % (5 * step) == 0 else 0.15)), color="ink", width=0.7)
+        v += step
+    for v, form, colour in ((beta, "β", BETA), (alpha, "α", ALPHA)):
+        heading(c, at(v), y + 0.85, f"pure {form} {name}".strip(), colour)
+        c.text((at(v), y - 0.3), f"{v:+.1f}".replace("-", "$-$"), color=colour, gap=0)
+    m = at(end)
+    c.polygon([(m, y + 0.5), (m - 0.16, y + 0.86), (m + 0.16, y + 0.86)], color=CENTRE, width=0.5, fill=CENTRE)
+    say(c, m, y + 1.12, "at the end " + minus(end, True), CENTRE)
+    for a, b, colour in ((x0, m, BETA), (m, x1, ALPHA)):
+        c.path([(a + 0.06, y - 0.78), (b - 0.06, y - 0.78)], color=colour, width=1.1, arrow="<->")
+    return at
+
+
+# ---------------------------------------------------------------------------------------------------------------- the open chain, bent like a ring
+class Open:
+    """The bent open chain, or the ring at the moment after it has closed. way is "up" or "down": where the oxygen atom of carbon 1 is. The OH groups of
+    carbon 2, 3 and 4 are left out. bond=True joins the oxygen atom of carbon 5 to carbon 1. o5 and o1 are the letters of the two oxygen atoms."""
+
+    def __init__(self, c, x, y, size=1.1, way="up", bond=False, o5="OH", o1="O", double=True, numbers=(1, 2, 5), wide=1.6, tint_o=None):
+        s = 1 if way == "up" else -1
+        flat = {"O": (0.5, 0.56), 1: (1.0, 0.0), 2: (0.5, -0.56), 3: (-0.5, -0.56), 4: (-1.0, 0.0), 5: (-0.5, 0.56)}
+        if not bond:
+            flat.update({"O": (0.34, 0.66), 1: (1.2, -0.12)})
+        self.at = at = {k: np.array([x, y]) + size * np.array(q) for k, q in flat.items()}
+        disc(c, at[1])
+        for a, b in ((2, 3), (3, 4), (4, 5)):
+            c.segment(at[a], at[b], color="ink", width=1.0)
+        c.segment(at[1], at[2], color="ink", width=1.0)
+        tie(c, at[5], at["O"])
+        self.o1 = o = at[1] + (0, s * 0.78 * size)
+        self.six = at[5] + (0, 0.62 * size)
+        tie(c, at[5], self.six)
+        group(c, self.six, "CH2OH", "left")
+        if double:
+            u = np.array([0.045, 0])
+            for d in (-1, 1):
+                c.segment(at[1] + d * u, stop(at[1], o) + d * u, color="ink", width=1.0)
+            q = at[1] + (0.42 * size, -0.12 * s)
+            group(c, q, "H")
+            tie(c, at[1], q)
+        else:
+            tie(c, at[1], o)
+        group(c, o, o1, colour=tint_o)
+        if bond:
+            c.segment(stop(at[1], at["O"]), at[1], color=OUT, width=wide)
+        group(c, at["O"], "O")
+        self.h = None
+        if o5 == "OH":
+            self.h = at["O"] + (0.06, 0.46 * size)
+            tie(c, at["O"], self.h)
+            group(c, self.h, "H")
+        for k in numbers:
+            d = {1: (-0.24, 0.02), 2: (0.1, -0.25), 5: (0.05, -0.27)}[k]
+            number(c, at[k] + d, k, CENTRE if k == 1 else "mutedtext")
+
+    def __getitem__(self, k):
+        return self.at[k]
+
+
+def dots(c, p, deg, colour="ink"):
+    """A pair of electrons beside the letter at p, in the direction deg."""
+    u, n = polar(deg, 0.23), polar(deg + 90, 0.055)
+    for s in (-1, 1):
+        c.circle(np.asarray(p) + u + s * n, 0.028, color=colour, width=0.3, fill=colour)
+
+
+def charge(c, p, sign, colour=None):
+    colour = colour or (OUT if sign == "+" else IN)
+    c.circle(p, 0.12, color=colour, width=0.6, fill="white")
+    c.segment((p[0] - 0.065, p[1]), (p[0] + 0.065, p[1]), color=colour, width=0.8)
+    if sign == "+":
+        c.segment((p[0], p[1] - 0.065), (p[0], p[1] + 0.065), color=colour, width=0.8)
+
+
+def both_ways(c, x, y, w=0.7, colour="ink"):
+    """Two half arrows, one each way."""
+    c.path([(x - w / 2, y + 0.06), (x + w / 2, y + 0.06), (x + w / 2 - 0.16, y + 0.17)], color=colour, width=0.9)
+    c.path([(x + w / 2, y - 0.06), (x - w / 2, y - 0.06), (x - w / 2 + 0.16, y - 0.17)], color=colour, width=0.9)
+
+
+# ---------------------------------------------------------------------------------------------------------------- things of the kitchen
+def jar(c, x, y, w=2.6, h=3.0, level=0.72, fill=HONEY, lid=None, grains=0, seed=3):
+    """A glass jar on the line y. grains is the number of pale crystals in it."""
+    a, b = x - w / 2, x + w / 2
+    top = y + level * h
+    c.rounded_rect(a + 0.08, y + 0.08, b - 0.08, top, 0.16, color=None, fill=fill, layer=FILL)
+    c.rounded_rect(a, y, b, y + h, 0.24, color=GREY, width=1.3)
+    if lid:
+        c.rounded_rect(a + 0.1, y + h, b - 0.1, y + h + 0.45, 0.08, color=GREY, width=1.0, fill=lid)
+    specks(c, (a + 0.2, y + 0.2, b - 0.2, top - 0.12), grains, seed)
+
+
+def oval(c, p, a, b, colour=GREY, width=1.0, fill=None, turn=0.0):
+    """An ellipse with the half axes a and b."""
+    t, w = np.linspace(0, 2 * np.pi, 49)[:-1], math.radians(turn)
+    x, y = a * np.cos(t), b * np.sin(t)
+    c.polygon(np.column_stack([p[0] + x * math.cos(w) - y * math.sin(w), p[1] + x * math.sin(w) + y * math.cos(w)]), color=colour, width=width, fill=fill)
+
+
+def specks(c, box, n, seed=3, r=(0.05, 0.11), fill="white"):
+    """n small crystals in a box: cut squares, each turned in its own way."""
+    rng = np.random.default_rng(seed)
+    x0, y0, x1, y1 = box
+    done = []
+    for _ in range(60 * n):
+        if len(done) == n:
+            break
+        p, s, a = rng.uniform((x0, y0), (x1, y1)), rng.uniform(*r), rng.uniform(0, 90)
+        if all(np.hypot(*(p - q)) > s + t + 0.02 for q, t in done):
+            done.append((p, s))
+            c.polygon([p + polar(a + d, s * k) for d, k in ((0, 1.3), (70, 0.9), (180, 1.3), (250, 0.9))], color=GREY, width=0.35, fill=fill)
+
+
+__all__ = ["ALPHA", "BETA", "CENTRE", "CM", "Chair", "Flat", "Frame", "GREY", "HONEY", "IN", "OUT", "Open", "SUGARS", "SYRUP", "Skeleton", "WRONG", "arrow", "bent", "both_ways", "bridge", "charge", "disc", "door", "dots", "fit",
+           "group", "heading", "jar", "ladder", "lock", "minus", "number", "oval", "page", "pair", "panel", "polar", "readings", "ruler", "say", "specks", "stop", "tag", "tie", "tint", "wedge"]
