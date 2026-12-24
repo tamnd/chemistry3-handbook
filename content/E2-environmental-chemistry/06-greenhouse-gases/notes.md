@@ -40,4 +40,4 @@ Chapter 7 follows the CO₂ into rain and rock, and Chapter 8 into the sea. Chap
 2. Methane is felt soon and is soon gone. CO₂ stays. If you could cut only one of them for ten years, which one, and why? Is there a right answer?
 3. The haze harms lungs, and it hides warming. What do you think of cleaning the air first?
 
-And one thing to show. Take a bag of 10,000 grains of rice, 200 g or so. Colour four grains with a pen and mix them in. Ask a friend to find them. Then tell the story of the photon that comes from the ground, for which only the four coloured ones are there.
+And one thing to show. Take a bag of 10,000 grains of rice, 200 g or so. Colour four grains with a pen and mix them in. Ask a friend to find them. Then tell the story of the photon that comes from the ground, for which only the four coloured ones are there. This rice is for looking only. Write "not for eating" on the bag, and nobody cooks it later.
