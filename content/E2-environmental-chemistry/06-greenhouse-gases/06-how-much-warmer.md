@@ -40,7 +40,7 @@ There are more feedbacks:
 
 - *Ice.* Less snow and ice throw less light back. The ground is darker and takes in more. This pushes in the same direction.
 - *Air at height.* When the air warms, the high air of the tropics warms more than the ground. Warm air up there sends more light to space. This holds back a part of what the vapour does, so the two are counted together.
-- *Clouds.* They do both (@fig:ghg-clouds). A low, thick cloud is white from above and warm on top. It throws sunlight back and lets the earth send nearly as much as before, so it cools. A high, thin cloud lets sunlight in and is very cold on top, so it warms. What counts is which clouds get more and which get less.
+- *Clouds.* They do both (@fig:ghg-clouds). A low, thick cloud is white from above and warm on top. It throws sunlight back and lets the earth send nearly as much as before, so it cools. A high, thin cloud lets sunlight in and is cold on top, so it warms. What counts is which clouds get more and which get less.
 
 ::: figure fig:ghg-clouds {fig=e2-06-clouds-both-ways width=1}
 Two clouds that do the opposite. Left, a low and thick one throws much sunlight back, and its warm top sends much infrared light. Right, a high and thin one lets the sun through, and its cold top sends little. The numbers are temperatures of the cloud top, invented and typical. A drawing.
@@ -67,7 +67,7 @@ A doubling pushes with 4.0 ± 0.3 W/m² in their account. So the first line give
 With all three lines together the group got 2.6 to 3.9 K. By their account the true number lies in this range with a chance of two in three. When they changed what they had put in, it still lay between 2.3 and 4.5 K. Less than 2 K does not fit any of the three lines well, and more than 4.5 K is rather unlikely [@sherwood2020] (@fig:ghg-feedback).
 
 ::: figure fig:ghg-feedback {fig=e2-06-without-and-with-feedback width=1}
-What a doubling of CO₂ gives. On top the sum without any feedback. Below it six answers: Arrhenius 1896, Plass 1956, Manabe and Wetherald 1967, and the group of 2020 with its range. The thick line holds two of three chances, and the thin line is what they got when they changed their suppositions [@arrhenius1896; @plass1956; @manabe1967; @sherwood2020].
+What a doubling of CO₂ gives. On top the sum without any feedback. Below it four answers: Arrhenius 1896, Plass 1956, Manabe and Wetherald 1967, and the group of 2020 with its range. The thick line holds two of three chances, and the thin line is what they got when they changed their suppositions [@arrhenius1896; @plass1956; @manabe1967; @sherwood2020].
 :::
 
 Notice how old the question is. Svante Arrhenius, whom you know from the rate of reactions (@law:war-arrhenius), did the sum by hand in 1896. He had measured light from the moon, which another man had taken for another purpose, and he got 5 to 6 degrees [@arrhenius1896]. That was too much, but it was the right question. In 1967 Syukuro Manabe and Richard Wetherald let the water vapour follow the temperature and got about 2 [@manabe1967]. More than fifty years later the range is 2.6 to 3.9. So the number has not become sharp. But it has not moved away either.

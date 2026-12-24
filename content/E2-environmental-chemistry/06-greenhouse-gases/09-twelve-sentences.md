@@ -35,7 +35,7 @@ Boyes and Stanisstreet asked children of 13 and 14 years. About 80 percent held 
 :::
 
 ::: misconception mis:ghg-water-does-it (Water vapour is the strongest, so CO₂ does not matter)
-The first half is right. The second half forgets who leads. Vapour stays for nine days and follows the temperature. CO₂ stays for a very long time and sets it. We found no study about this idea.
+The first half is right. The second half forgets who leads. Vapour stays for nine days and follows the temperature. CO₂ stays for centuries and sets it. We found no study about this idea.
 
 *A better sentence:* CO₂ pushes, and water makes the push larger (@sec:ghg-water).
 :::
@@ -62,7 +62,7 @@ Or this one, from the other side: "Science says that we have ten years left." Th
 | Whose CO₂ is it? | From 278 ppm around 1750 to 425.6 in 2025 [@noaaaggi2026]. Less oxygen, less $\ce{^{13}C}$, and less $\ce{^{14}C}$ before 1950 [@graven2020; @scripps2026]. | People gave out 11.2 GtC a year from 2015 to 2024, and half of it stayed [@friedlingstein2026]. | How much the land takes up in one year: 2.4 ± 0.8 GtC from 2015 to 2024. The models of the land do not agree. Better counts of forests and soils would help. |
 | How hard does it push? | At two stations the light from CO₂ grew by 0.2 W/m² in ten years [@feldman2015]. | CO₂ 2.37 W/m² in 2025, and all together 3.10 [2.35 to 3.83] [@forster2026]. | How much the haze has hidden. By the clouds it changed, −0.76 [−1.37 to −0.23]. To count drops in clean and in dirty clouds would help. |
 | How warm did it get, and why? | 2016 to 2025 was 1.26 °C [1.13 to 1.36] warmer than 1850 to 1900 [@forster2026]. | People made 1.37 °C [1.1 to 1.7] in 2025, sun and volcanoes 0.04. | How much of it was hidden by haze and will come out when the air gets cleaner. |
-| What does a doubling give? | The past, cold and warm. Each piece of it has its own error. | 1.0 to 1.2 °C if nothing else changed. | 2.6 to 3.9 °C is the range of Sherwood and colleagues [@sherwood2020]. Large climate models, each by itself, gave from 1.8 to 5.6. The quarrel is about clouds, above all low ones over the sea. |
+| What does a doubling give? | The past, cold and warm. Each piece of it has its own error. | 1.0 to 1.2 °C if nothing else changed. | 2.6 to 3.9 °C is the range of Sherwood and colleagues [@sherwood2020]. Large climate models, each by itself, gave from 1.8 to 5.6 [@sherwood2020]. The quarrel is about clouds, above all low ones over the sea. |
 
 The square brackets give a range. For the pushes and for the measured warming the authors make it so wide that it should hold nine times in ten. For the part made by people, and for the doubling, it should hold at least two times in three. The land has a plus-minus of one standard deviation.
 

@@ -46,7 +46,7 @@ Say for each sentence if it is *measured*, *calculated* or *still argued about*.
 ## Two ideas at once
 
 ::: exercise exr:ghg-other-balls {level=2 kind=computation}
-1. The clouds do two things: they are white, and they take infrared light. Take only their white away. The albedo is then 0.15, a number of ours. What temperature has the bare ball?
+1. The clouds do two things: they are white, and they take infrared light. Take only their white away. The albedo is then 0.15, an invented number. What temperature has the bare ball?
 2. Suppose instead that ice covers the whole earth and that the albedo is 0.6, invented too. What temperature has the ball now?
 3. In which of the two cases is the sea in danger to stay frozen, once it is frozen? Say why with the word *feedback*.
 4. By how much would the sun have to become brighter to warm the bare ball by one degree? Give it in percent, and in W/m² of $S_0$. Hint: what is the slope of a fourth power?

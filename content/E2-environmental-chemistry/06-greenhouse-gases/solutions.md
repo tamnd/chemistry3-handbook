@@ -117,7 +117,7 @@ Measured: 1, 5, 8. Calculated: 2, 3, 6. Still argued about: 4, 7.
 :::
 
 ::: answer exr:ghg-cold-above
-More CO₂ sends more light to space, so the layer cools; ozone warms it with ultraviolet light; a stronger sun would warm it, less ozone would cool it; ozone alone would make the upper stratosphere warmer again now.
+More CO₂ sends more light to space, so the layer cools; ozone warms it with ultraviolet light; a stronger sun would warm it, less ozone would cool it; ozone by itself would make the upper stratosphere warmer again now.
 :::
 
 ::: solution exr:ghg-cold-above
@@ -176,7 +176,7 @@ From space you see only the layer, because no light of the ground gets through. 
 :::
 
 ::: answer exr:ghg-one-layer
-Earth 255 K and 303 K; Mars 210 K and 249 K; the earth more, by 48 against 40 degrees; Mars has very little air; about 111 layers.
+Earth 255 K and 303 K; Mars 210 K and 249 K; the earth more, by 48 against 40 degrees; Mars has hardly any air; about 111 layers.
 :::
 
 ::: solution exr:ghg-one-layer
