@@ -1,0 +1,15 @@
+key: shayit2025
+type: article
+authors: [Agam Shayit, Can Liao, Shiv Upadhyay, Hang Hu, Tianyuan Zhang, A. Eugene DePrince III, Chao Yang, Xiaosong Li]
+title: "Numerically exact configuration interaction at quadrillion-determinant scale"
+journal: Nature Communications
+volume: 16
+pages: "11016"
+year: 2025
+doi: 10.1038/s41467-025-65967-7
+url: https://doi.org/10.1038/s41467-025-65967-7
+accessed: 2026-12-24
+open: true
+note: "A calculation with more than 10^15 determinants on many computers at once. Open under CC BY-NC-ND 4.0, so nothing of it was copied."
+uses:
+  Q1/14: "The size of the largest mixing of configurations that we found, its time and its number of computers."

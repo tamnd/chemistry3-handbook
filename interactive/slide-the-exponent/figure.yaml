@@ -1,0 +1,58 @@
+# S15, chapter 1. A line of lengths from 10^-10 m to 10^4 m. The reader slides along it, and the thing whose size is nearest to the mark
+# appears. The sizes are those of figs/S15/s15-01-slide-the-exponent.py, the still picture.
+inputs:
+  - key: step
+    label: {en: "Exponent", vi: "Số mũ"}
+    min: -10
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Steps to the left of 1", vi: "Số bước sang trái, tính từ 1"}
+    unit: ""
+    digits: 0
+  - key: right
+    label: {en: "Steps to the right of 1", vi: "Số bước sang phải, tính từ 1"}
+    unit: ""
+    digits: 0
+say:
+  atom:
+    en: "An atom. A hair is six steps away, and each step makes things ten times as large."
+    vi: "Một nguyên tử. Sợi tóc cách đây sáu bước, và mỗi bước làm mọi thứ lớn gấp mười."
+  virus:
+    en: "A virus. It is about a thousand atoms wide: three steps."
+    vi: "Một con virus. Bề ngang của nó bằng khoảng một nghìn nguyên tử: ba bước."
+  hair:
+    en: "The width of a hair. From here to the atom there are six steps, and to the football field six again."
+    vi: "Bề dày sợi tóc. Từ đây đến nguyên tử là sáu bước, và đến sân bóng đá cũng sáu bước."
+  rice:
+    en: "The length of a grain of rice, nearest to a hundredth of a metre."
+    vi: "Chiều dài hạt gạo, gần một phần trăm mét nhất."
+  child:
+    en: "One metre, a small child. No step to the left and none to the right."
+    vi: "Một mét, một em bé. Không bước nào sang trái, không bước nào sang phải."
+  field:
+    en: "The length of a football field, about a hundred metres."
+    vi: "Chiều dài sân bóng đá, khoảng một trăm mét."
+  mountain:
+    en: "The highest mountain, nearest to ten thousand metres."
+    vi: "Ngọn núi cao nhất, gần mười nghìn mét nhất."
+  small:
+    en: "Nothing from our list lives here. Look at the zeros, and slide on."
+    vi: "Danh sách của chúng ta không có vật nào ở đây. Hãy nhìn các số không và trượt tiếp."
+  large:
+    en: "Nothing from our list lives here. Can you think of something that is this long?"
+    vi: "Danh sách của chúng ta không có vật nào ở đây. Bạn có nghĩ ra vật nào dài như thế không?"
+# By hand: 10^-4 is four steps to the left, 10^2 is two steps to the right, and 10^0 = 1 is where we start.
+checks:
+  - in: {step: -10}
+    out: {left: 10, right: 0, say: atom}
+  - in: {step: -4}
+    out: {left: 4, right: 0, say: hair}
+  - in: {step: -3}
+    out: {left: 3, right: 0, say: small}
+  - in: {step: 0}
+    out: {left: 0, right: 0, say: child}
+  - in: {step: 2}
+    out: {left: 0, right: 2, say: field}

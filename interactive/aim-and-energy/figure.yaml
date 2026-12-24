@@ -2,13 +2,13 @@
 # energy along the line of the centres is e (1 - b^2). The still picture is figs/P4/p4-07-aim-and-energy.py: 100 kJ/mol and b = 0.5.
 inputs:
   - key: e
-    label: {en: "Energy of the meeting (kJ/mol)", vi: "Năng lượng của lần gặp (kJ/mol)"}
+    label: {en: "Energy of the meeting (kJ/mol)", vi: "Năng lượng của cuộc gặp (kJ/mol)"}
     min: 5
     max: 200
     step: 5
     start: 100
   - key: b
-    label: {en: "Distance past the centre, in diameters", vi: "Khoảng lệch khỏi tâm, tính theo đường kính"}
+    label: {en: "Distance past the centre, in diameters", vi: "Độ lệch khỏi tâm, tính theo đường kính"}
     min: 0
     max: 1.2
     step: 0.05
@@ -19,23 +19,23 @@ readout:
     unit: "kJ/mol"
     digits: 0
   - key: spot
-    label: {en: "Radius of the good spot, in diameters", vi: "Bán kính vùng tốt, tính theo đường kính"}
+    label: {en: "Radius of the good spot, in diameters", vi: "Bán kính vết tốt, tính theo đường kính"}
     unit: ""
     digits: 2
   - key: disc
-    label: {en: "Good part of the disc", vi: "Phần tốt của đĩa"}
+    label: {en: "Good part of the disc", vi: "Phần tốt của cái đĩa"}
     unit: "%"
     digits: 0
 say:
   good:
     en: "{part} kJ/mol lie along the line, and that is enough. This meeting can react."
-    vi: "{part} kJ/mol nằm dọc đường nối tâm, và như vậy là đủ. Lần gặp này có thể phản ứng."
+    vi: "{part} kJ/mol nằm dọc đường nối tâm, và như vậy là đủ. Cuộc gặp này có thể phản ứng."
   side:
     en: "The energy is above 50, but only {part} kJ/mol lie along the line. The meeting fails because of its aim."
-    vi: "Năng lượng lớn hơn 50, nhưng chỉ {part} kJ/mol nằm dọc đường nối tâm. Lần gặp thất bại vì hướng bay lệch."
+    vi: "Năng lượng lớn hơn 50, nhưng chỉ {part} kJ/mol nằm dọc đường nối tâm. Cuộc gặp hỏng vì ngắm lệch."
   never:
     en: "The whole energy is below 50 kJ/mol. No aim helps here."
-    vi: "Toàn bộ năng lượng nhỏ hơn 50 kJ/mol. Không hướng bay nào giúp được."
+    vi: "Toàn bộ năng lượng nhỏ hơn 50 kJ/mol. Ngắm kiểu gì cũng vô ích."
   miss:
     en: "The centres stay further apart than one diameter. The two do not touch."
     vi: "Hai tâm luôn cách nhau hơn một đường kính. Hai phân tử không chạm nhau."

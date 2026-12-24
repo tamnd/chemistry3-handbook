@@ -28,8 +28,8 @@ The price of the first electron, in kJ/mol. The dashed line is the price that th
 
 ::: example ex:nob-bet (From electron volts to a bet)
 The first ionization energy is 12.0697 eV for the oxygen molecule and 12.12984 eV for the xenon atom. One electron volt for each particle is 96.4853 kJ for one mole. So
-$$ \ce{O2}: \quad 12.0697 \times 96.4853 = \qty{1164.5}{kJ/mol}, $$
-$$ \ce{Xe}: \quad 12.12984 \times 96.4853 = \qty{1170.4}{kJ/mol}. $$
+$$ \ce{O2}: \quad \qty{12.0697}{} \times \qty{96.4853}{} = \qty{1164.5}{kJ/mol}, $$
+$$ \ce{Xe}: \quad \qty{12.12984}{} \times \qty{96.4853}{} = \qty{1170.4}{kJ/mol}. $$
 The gap is 0.060 eV, or 5.8 kJ/mol. That is half a percent of the price.
 
 It is a strange echo. Half a percent too *much* had given the noble gases to the world. Half a percent too *little* to matter took their name away.
@@ -66,9 +66,9 @@ Let a gas G, either $\ce{O2}$ or $\ce{Xe}$, go with the platinum fluoride into a
 The heat of the whole way is $E_1 - A - L$. Now subtract the way with oxygen from the way with xenon. The unknown $A$ drops out:
 $$ \Delta = \bigl(E_1(\ce{Xe}) - E_1(\ce{O2})\bigr) - \bigl(L(\ce{Xe}) - L(\ce{O2})\bigr). $$
 The first bracket is 5.8. For the second we need two lattices that nobody had measured. @eq:cyc-kapustinskii needs only the sum of two sizes. Take 420 pm for the oxygen salt. This is an assumption, and we will test it. Then
-$$ L(\ce{O2}) = 121380 \times \frac{2}{420}\left(1 - \frac{34.5}{420}\right) = \qty{530.5}{kJ/mol}. $$
+$$ L(\ce{O2}) = 121380 \times \frac{2}{420}\left(1 - \frac{\qty{34.5}{}}{420}\right) = \qty{530.5}{kJ/mol}. $$
 Is $\ce{Xe+}$ larger than $\ce{O2+}$? Say that the distance grows by 5 percent, to 441 pm. The same formula gives 507.4 kJ/mol, so 23 are lost. Together
-$$ \Delta \approx 5.8 + 23.1 \approx \qty{29}{kJ/mol}. $$
+$$ \Delta \approx \qty{5.8}{} + \qty{23.1}{} \approx \qty{29}{kJ/mol}. $$
 :::
 
 So the bet was a little worse than the two numbers say. The way with xenon ends about 29 kJ/mol higher than the way with oxygen, and not 6. Did Bartlett lose then? That depends on one thing: how far does the *oxygen* salt lie below its gases? If it is by more than 29, the xenon salt lies below its gases too. The red solid sat in its vessel and did not fall back into gases. So a good distance was likely, and the bet was good.

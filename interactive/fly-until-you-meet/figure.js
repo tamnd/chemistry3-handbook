@@ -48,11 +48,11 @@ chbFigure("fly-until-you-meet", (function () {
       way.forEach(function (s) { out.push(stroke(X(s[0]), Y(s[1]), X(s[2]), Y(s[3]), "#1D4ED8", 1.6)); });
       out.push(disc(X(0), Y(0), 3.2, "#334155", 1));
       way.forEach(function (s, i) { if (s[4]) out.push(disc(X(s[2]), Y(s[3]), 2.2, i === 7 ? "#B45309" : "#86198F", 1)); });
-      [[vi ? "quãng đường tự do" : "free path", m.path < 1000 ? t.num(m.path, 0) + " nm" : t.num(m.path / 1000, 2) + " µm"], [vi ? "số lần gặp trong 1 ns" : "meetings in 1 ns", t.num(m.often, m.often < 1 ? 2 : 1)],
-        [vi ? "số lần gặp trong khung" : "meetings in the window", t.num(m.met, 0) + (vi ? " trên 8" : " of 8")]].forEach(function (b, i) {
+      [[vi ? "quãng đường tự do" : "free path", m.path < 1000 ? t.num(m.path, 0) + " nm" : t.num(m.path / 1000, 2) + " µm"], [vi ? "số cuộc gặp trong 1 ns" : "meetings in 1 ns", t.num(m.often, m.often < 1 ? 2 : 1)],
+        [vi ? "số cuộc gặp trong khung" : "meetings in the window", t.num(m.met, 0) + (vi ? " trên 8" : " of 8")]].forEach(function (b, i) {
         out.push(text("num", 244, 34 + 44 * i, b[0], "start"), text("lab", 244, 52 + 44 * i, b[1], "start"));
       });
-      [["#334155", vi ? "điểm bắt đầu" : "start"], ["#86198F", vi ? "một lần gặp" : "a meeting"], ["#B45309", vi ? "lần gặp thứ tám" : "the eighth meeting"]].forEach(function (b, i) {
+      [["#334155", vi ? "xuất phát" : "start"], ["#86198F", vi ? "một cuộc gặp" : "a meeting"], ["#B45309", vi ? "cuộc gặp thứ tám" : "the eighth meeting"]].forEach(function (b, i) {
         out.push(disc(249, 168 + 18 * i, 2.8, b[0], 1), text("num", 260, 172 + 18 * i, b[1], "start"));
       });
       return out.join("");
