@@ -108,6 +108,7 @@ def still(c, x, y, s=1.0, colour=COPPER, fire=True):
     """An old still with one arm: a furnace of bricks with its foot at (x, y), a pot in it, a head, an arm down to the right, and a
     flask on a block. No filling is drawn. Gives the places of the parts."""
     p = lambda u, v: (x + s * u, y + s * v)
+    round_body(c, POT, x, y + 1.3 * s, s, CLAY, 0.55)
     c.polygon([p(-1.15, 0), p(1.15, 0), p(1.0, 1.75), p(-1.0, 1.75)], color=BRICK, fill=tint(BRICK, 0.72), width=1.1)
     for i, v in enumerate((0.35, 0.7, 1.05, 1.4)):
         w = 1.15 - 0.15 * v / 1.75
@@ -121,7 +122,6 @@ def still(c, x, y, s=1.0, colour=COPPER, fire=True):
         flames(c, x - 0.36 * s, x + 0.36 * s, y, 0.55 * s, 3)
     arm = [p(0.7, 3.27), p(2.62, 1.98), p(2.52, 1.84), p(0.62, 3.05)]
     c.polygon([p(2.1, 0), p(3.3, 0), p(3.3, 0.5), p(2.1, 0.5)], color=WOOD, fill=tint(WOOD, 0.7), width=1.0)
-    round_body(c, POT, x, y + 1.3 * s, s, CLAY, 0.55)
     c.polygon([p(-1.02, 1.62), p(1.02, 1.62), p(1.02, 1.78), p(-1.02, 1.78)], color=BRICK, fill=tint(BRICK, 0.6), width=1.0)
     round_body(c, FLASK, x + 2.68 * s, y + 0.5 * s, s, GLASS, 0.9, 1.0)
     c.polygon(arm, color=colour, fill=tint(colour, 0.6), width=1.1)
@@ -164,11 +164,28 @@ def coin(c, x, y, r=0.45, colour=SILVER, turn=0.28, h=0.12):
     c.polygon(e(0), color=GLASS, fill=tint(colour, 0.7), width=0.9)
 
 
+def plane(c, box, xr, yr, xticks, yticks, xname, yname):
+    """Two axes round a box (x0, y0, x1, y1) with ticks and names. Gives the function that turns a pair of values into a place."""
+    x0, y0, x1, y1 = box
+    at = lambda u, v: (x0 + (x1 - x0) * (u - xr[0]) / (xr[1] - xr[0]), y0 + (y1 - y0) * (v - yr[0]) / (yr[1] - yr[0]))
+    for v in yticks:
+        c.segment((x0, at(0, v)[1]), (x1, at(0, v)[1]), color="#D8DDE3", width=0.5)
+        c.text((x0 - 0.12, at(0, v)[1]), STRUT + f"{v}", pos="left", gap=0, size="footnotesize")
+    for u in xticks:
+        c.segment((at(u, 0)[0], y0), (at(u, 0)[0], y0 - 0.1), color=INK, width=0.8)
+        c.text((at(u, 0)[0], y0 - 0.32), STRUT + f"{u}", size="footnotesize")
+    c.segment((x0, y0), (x1, y0), color=INK, width=1.0)
+    c.segment((x0, y0), (x0, y1), color=INK, width=1.0)
+    c.text(((x0 + x1) / 2, y0 - 0.8), STRUT + xname, size="footnotesize")
+    c.text((x0 - 0.5, y1 + 0.35), STRUT + yname, pos="right", gap=0, size="footnotesize")
+    return at
+
+
 def curve(c, points, color, width=1.6, dash="solid"):
     c.path(points, color=color, width=width, dash=dash)
 
 
 __all__ = ["BRASS", "BRICK", "CLAY", "COPPER", "DENSITY", "FIRE", "FULL", "GLASS", "GOLD", "GREY", "INK", "KINDS", "PYRITE", "SILVER", "SLIP",
            "SOURCE", "STRUT", "TODAY", "TUNGSTEN", "W", "WATER", "WIDE", "WOOD", "alloy", "card", "ch", "chair", "coin", "curve", "dot",
-           "figure", "flames", "glass", "land", "lump", "mark", "math", "mid", "page", "ph", "random", "ring", "round_body", "say", "scale",
+           "figure", "flames", "glass", "land", "lump", "mark", "math", "mid", "page", "ph", "plane", "random", "ring", "round_body", "say", "scale",
            "smooth", "span", "still", "strip", "tint", "today", "when"]

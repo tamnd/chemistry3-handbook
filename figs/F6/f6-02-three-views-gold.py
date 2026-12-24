@@ -1,7 +1,7 @@
 """F6, Chapter 2, fig:alc-three-views. One ring in three views. The middle box has 12 atoms of gold and 12 of silver: 66 percent of
 the mass is 51.5 percent of the atoms."""
 
-from _f6_02 import DENSITY, FULL, GOLD, GREY, SILVER, W, alloy, ch, card, figure, page, random, ring, say, tint
+from _f6_02 import DENSITY, FULL, GOLD, GREY, SILVER, W, alloy, card, ch, figure, page, random, ring, say, tint
 
 SHARE = 0.66
 atoms = (SHARE / 196.97) / (SHARE / 196.97 + (1 - SHARE) / 107.87)

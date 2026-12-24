@@ -1,7 +1,7 @@
 """F6, Chapter 2, fig:alc-opening. A room in Alexandria about the year 300, as we imagine it: a furnace with a still, a book, and an
 empty chair with a name."""
 
-from _f6_02 import CLAY, FULL, GREY, W, WATER, WOOD, chair, figure, page, round_body, say, still, tint
+from _f6_02 import CLAY, FULL, GREY, WATER, WOOD, W, chair, figure, page, round_body, say, still, tint
 
 JAR = ((0.05, 0.0), (0.42, 0.1), (0.55, 0.55), (0.3, 1.0), (0.2, 1.2), (0.28, 1.32))
 

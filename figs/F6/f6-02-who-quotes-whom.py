@@ -3,7 +3,7 @@
 from _f6_02 import FULL, GREY, SOURCE, W, card, figure, page, say, span, when
 
 STOPS = ((300, "Zosimos", ["quotes what", "he chooses"]), (775, "a collector", ["in Constantinople", "puts books together"]),
-         (1000, "a copyist", ["writes the book", "now in Venice"]), (1887, "a printer", ["in Paris", "sets the Greek"]))
+         (1000, "a copyist", ["writes the book", "now in Venice"]), (1887, "a printer", ["in Paris", "prints them"]))
 
 
 @figure("f6-02-who-quotes-whom", size=(FULL, 2.2), aspect="auto", kind="story",
@@ -27,7 +27,6 @@ def quotes(c):
         say(c, m, 4.5, r"\textbf{" + name + "}", color=colour)
         say(c, m, 3.98, words)
         c.segment((m, 3.13), (x, 1.75), color=colour, width=0.7)
-        q = boxes[k + 1][0] if k < 4 else W - 0.55
         c.path([(m, 4.9), (m, 5.25), (((boxes[k + 1][0] + boxes[k + 1][1]) / 2) if k < 4 else W - 0.4, 5.25),
                 (((boxes[k + 1][0] + boxes[k + 1][1]) / 2) if k < 4 else W - 0.4, 4.92)], color="ink", width=1.0, arrow="->")
     say(c, W - 0.4, 4.6, "we", color="ink")

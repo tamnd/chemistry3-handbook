@@ -1,6 +1,6 @@
 """F6, Chapter 2, fig:alc-look-first. The water bath: the fire touches the large vessel only."""
 
-from _f6_02 import FULL, GLASS, GREY, SLIP, WATER, figure, flames, glass, page, say, tint, today
+from _f6_02 import FULL, GLASS, GREY, SLIP, WATER, figure, flames, glass, page, say, tint
 
 
 @figure("f6-02-look-here-first", size=(FULL, 2.35), aspect="auto", kind="drawing",

@@ -5,12 +5,12 @@ Hardness and the densities of gold and pyrite: handbook of mineralogy. Density o
 from _f6_02 import BRASS, FULL, GOLD, GREY, PYRITE, W, card, figure, lump, page, say, tint
 
 COLOURS = "real"
-ROWS = (("gold", GOLD, "2.5 to 3", 19.3), ("pyrite", PYRITE, "6 to 6.5", 5.0), ("brass", BRASS, "not looked up", 8.6))
+ROWS = (("gold", GOLD, "2.5 to 3", 19.3), ("pyrite", PYRITE, "6 to 6.5", 5.0), ("brass", BRASS, "not given here", 8.6))
 
 
 @figure("f6-02-yellow-is-not-gold", size=(FULL, 2.35), aspect="auto", kind="drawing",
         alt="Three yellow things in three rows with their hardness and a bar for the density. Gold: hardness 2.5 to 3, density 19.3. Pyrite, drawn as a cube: hardness 6 to 6.5, density 5.0. "
-            "Brass: hardness not looked up, density 8.6 grams per cubic centimetre.")
+            "Brass: hardness not given here, density 8.6 grams per cubic centimetre.")
 def yellow(c):
     page(c, FULL, 2.35)
     say(c, 4.95, 5.6, "hardness", color=GREY)
