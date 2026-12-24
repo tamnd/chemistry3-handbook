@@ -237,11 +237,11 @@
   prerequisites: [enzyme-inhibitor]
 - id: monosaccharide
   term:
-    en: simple sugar
+    en: monosaccharide
     vi: đường đơn
   forms:
-    en: [simple sugars]
-  home: B1/10-carbohydrates
+    en: [monosaccharides, simple sugar, simple sugars]
+  home: B1/10-carbohydrates/01-glucose-as-the-measure
   prerequisites: [functional-group]
 - id: polysaccharide
   term:
@@ -249,7 +249,7 @@
     vi: polysaccharide
   forms:
     en: [polysaccharides]
-  home: B1/10-carbohydrates
+  home: B1/10-carbohydrates/04-starch-and-paper
   prerequisites: [monosaccharide]
 - id: lipid
   term:
@@ -257,7 +257,7 @@
     vi: lipid
   forms:
     en: [lipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [biomolecule]
 - id: phospholipid
   term:
@@ -265,7 +265,7 @@
     vi: phospholipid
   forms:
     en: [phospholipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [lipid]
 - id: lipid-bilayer
   term:
@@ -273,7 +273,7 @@
     vi: lớp kép lipid
   forms:
     en: [bilayers]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/02-ball-or-sheet
   prerequisites: [phospholipid, hydrophobic-effect]
 - id: membrane-permeability
   term:
@@ -281,7 +281,7 @@
     vi: tính thấm của màng
   forms:
     en: [permeabilities]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/04-who-may-pass
   prerequisites: [lipid-bilayer]
 - id: nucleotide
   term:

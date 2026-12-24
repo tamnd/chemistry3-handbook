@@ -28,7 +28,7 @@ def store(c, x, y, w=1.7, color="ink", fill="#DBEAFE"):
 def five(c):
     page(c, FULL, 2.85)
     rows = (("the unit", "water boils", "100 °C", "373.15 K", True), ("the sign", "melting, freezing", r"$+6.01$ kJ/mol", r"$-6.01$ kJ/mol", True),
-            ("the temperature", "density of water", "0.9999 at 1 °C", "0.9970 at 25 °C", True), ("the form", "soda, in g/mol", "105.99, dry", "286.14, with water", True),
+            ("the temperature", "water, in g/cm³", "0.9999 at 1 °C", "0.9970 at 25 °C", True), ("the form", "soda, in g/mol", "105.99, dry", "286.14, with water", True),
             ("a mistake", "sugar, in g/mol", "342.297", "324.297", False))
     for k, (reason, what, a, b, good) in enumerate(rows):
         y = 6.4 - 1.36 * k

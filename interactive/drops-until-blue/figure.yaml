@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 1
   - key: drops
-    label: {en: "Drops of iodine", vi: "Số giọt i-ốt"}
+    label: {en: "Drops of iodine", vi: "Số giọt iodine"}
     min: 0
     max: 45
     step: 1
@@ -23,7 +23,7 @@ readout:
 say:
   empty:
     en: "5.0 mL of juice, 15 mL of water and starch. Nobody has told you the amount. Add drops, and stop at the first blue that stays."
-    vi: "5,0 mL nước ép, 15 mL nước và tinh bột. Không ai cho bạn biết lượng vitamin C. Hãy thêm từng giọt, và dừng ở màu xanh đầu tiên không tan đi."
+    vi: "5,0 mL nước cam, 15 mL nước và tinh bột. Không ai cho bạn biết lượng vitamin C. Hãy thêm từng giọt, và dừng ở màu xanh đầu tiên không tan đi."
   gone:
     en: "The blue is gone at once. Go on."
     vi: "Màu xanh biến mất ngay. Hãy tiếp tục."

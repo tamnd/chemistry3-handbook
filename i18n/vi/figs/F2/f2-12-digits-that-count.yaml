@@ -1,0 +1,4 @@
+"the scale shows tenths": "cân có một chữ số sau dấu phẩy"
+"the scale shows hundredths": "cân có hai chữ số sau dấu phẩy"
+"mass, g": "\\begin{tabular}[t]{@{}l@{}}~\\\\[-1.5mm]khối\\\\lượng, g\\end{tabular}"
+"A line for the mass from 4.94 to 5.06 g. The entry 5.0 g covers a wide band from 4.95 to 5.05 g. The entry 5.00 g covers a band from 4.995 to 5.005 g, which is ten times narrower.": "Một trục khối lượng từ 4,94 đến 5,06 g. Dòng ghi 5,0 g chiếm một dải rộng từ 4,95 đến 5,05 g. Dòng ghi 5,00 g chiếm một dải từ 4,995 đến 5,005 g, hẹp hơn mười lần."

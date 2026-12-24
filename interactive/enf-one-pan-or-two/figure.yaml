@@ -1,0 +1,45 @@
+# T1, chapter 8. 1000 kg of juice become 230.8 kg of syrup in one to four pans. The still picture is figs/T1/t1-08-one-pan-or-two.py.
+inputs:
+  - key: pans
+    label: {en: "Pans in a row", vi: "Số thiết bị nối tiếp"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: fresh
+    label: {en: "Fresh steam", vi: "Hơi mới"}
+    unit: "kg"
+    digits: 0
+  - key: ratio
+    label: {en: "For one kilogram of water", vi: "Cho một kilôgam nước bay hơi"}
+    unit: "kg"
+    digits: 2
+  - key: saved
+    label: {en: "The last pan has saved", vi: "Thiết bị cuối tiết kiệm được"}
+    unit: "kg"
+    digits: 0
+say:
+  one:
+    en: "One pan needs a little more than one kilogram of steam for each kilogram of water."
+    vi: "Một thiết bị cần hơn một kilôgam hơi một chút cho mỗi kilôgam nước."
+  two:
+    en: "The steam of the first pan boils the juice in the second one. About half of the fresh steam is enough."
+    vi: "Hơi của thiết bị đầu làm sôi nước mía ở thiết bị thứ hai. Khoảng một nửa lượng hơi mới là đủ."
+  three:
+    en: "About a third is enough now. But the third pan saves far less than the second one did."
+    vi: "Giờ khoảng một phần ba là đủ. Nhưng thiết bị thứ ba tiết kiệm ít hơn nhiều so với thiết bị thứ hai."
+  four:
+    en: "The fourth pan saves only about 70 kg, and it costs as much as each of the others."
+    vi: "Thiết bị thứ tư chỉ tiết kiệm khoảng 70 kg, mà giá của nó bằng mỗi thiết bị kia."
+# By hand for one pan: (1000 x 3.8 x 20 + 769.2 x 2256.5)/2202.1 = 822.7146 kg. For two pans the page solves it: 416.0707 kg.
+# For three and four pans an own Python program gave the numbers below.
+checks:
+  - in: {pans: 1}
+    out: {fresh: 822.7145906, ratio: 1.069571751, saved: 0, say: one}
+  - in: {pans: 2}
+    out: {fresh: 416.0707293, ratio: 0.5409135846, saved: 406.6438613, say: two}
+  - in: {pans: 3}
+    out: {fresh: 280.1549168, ratio: 0.3642159605, saved: 135.9158125, say: three}
+  - in: {pans: 4}
+    out: {fresh: 209.6007138, ratio: 0.2724918276, saved: 70.554203, say: four}

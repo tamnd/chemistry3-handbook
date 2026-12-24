@@ -1,0 +1,12 @@
+key: buckland1906
+type: book
+authors: [Charles Edward Buckland]
+title: "Dictionary of Indian Biography"
+publisher: "Swan Sonnenschein"
+year: 1906
+url: "https://archive.org/details/dictionaryofindi00buck"
+accessed: 2026-12-24
+open: true
+note: "Short lives of people in India, printed in London in 1906. Read as the text of the scan."
+uses:
+  F6/10: "The life of Dinabandhu Mitra."

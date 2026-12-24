@@ -44,7 +44,7 @@ Three things. *Every day*: you measured on one morning. *Wastes*: this is what y
 
 ::: example ex:day-tap-doubt (The doubt of the tap)
 The mean of the five times is 12.5 minutes. They scatter by 0.29 minutes, and the mean of five is better by $\sqrt{5}$, so its doubt is 0.13 minutes, or 1.0 percent. The scale shows whole grams, so 100 g may be wrong by about 1 g, and this is another 1 percent. Together
-$$ \sqrt{1.0^2 + 1.0^2} = 1.4 \text{ percent,} $$
+$$ \sqrt{\qty{1.0}{}^2 + \qty{1.0}{}^2} = \qty{1.4}{} \text{ percent,} $$
 and 1.4 percent of 11.5 litres are 0.2 litres.
 :::
 
