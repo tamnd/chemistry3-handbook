@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-09-total-of-h from figs/F5/f5-09-totals.py, function total_h; fig:eqc-total-of-h -->
-<metadata id="m3-figure">{"name": "f5-09-total-of-h", "source": "figs/F5/f5-09-totals.py", "function": "total_h", "labels": ["fig:eqc-total-of-h"], "sha256": "cd28957fdf536739665f1d2d232c62d794f70ee3c6c92b511fba8cdf8df56a53", "kind": "drawing", "alt": "Three bottles with 1 mmol/L of hydrogen chloride, sodium chloride and sodium hydroxide. A scale shows the total of H plus: plus 1 for the acid, 0 for the salt and minus 1 for the base. The amounts of H plus are ten to the minus 3, ten to the minus 7 and ten to the minus 11 mol/L."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-total-of-h", "source": "figs/F5/f5-09-totals.py", "function": "total_h", "labels": ["fig:eqc-total-of-h"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "alt": "Three bottles with 1 mmol/L of hydrogen chloride, sodium chloride and sodium hydroxide. A scale shows the total of H plus: plus 1 for the acid, 0 for the salt and minus 1 for the base. The amounts of H plus are ten to the minus 3, ten to the minus 7 and ten to the minus 11 mol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

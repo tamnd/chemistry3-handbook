@@ -10,7 +10,7 @@ Double all constants of the table, only not the one of water. The pH moves from 
 
 Look at what holds the pH. In this water it is the pair with the largest amounts, $\ce{CO2}$ and $\ce{HCO3-}$. Take @eq:eqc-mass-action for both, and subtract one from the other:
 
-$$ \mathrm{pH} = \lg K_{\ce{CO2}} - \lg K_{\ce{HCO3-}} + \lg \frac{[\ce{HCO3-}]}{[\ce{CO2}]} = 16.681 - 10.329 + \lg\frac{3.862}{0.2176} = 7.601 . $$
+$$ \mathrm{pH} = \lg K_{\ce{CO2}} - \lg K_{\ce{HCO3-}} + \lg \frac{[\ce{HCO3-}]}{[\ce{CO2}]} = \qty{16.681}{} - \qty{10.329}{} + \lg\frac{\qty{3.862}{}}{\qty{0.2176}{}} = \qty{7.601}{} . $$
 
 Only the *difference* of the two constants counts. Double both, and it stays. Double one of them, and it moves by $\lg 2 = 0.30$. The program says that the pH then goes up by 0.24 for $\ce{CO2}$ and down by 0.23 for $\ce{HCO3-}$. It is a little less than 0.30, because the amounts give way.
 

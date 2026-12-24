@@ -1,0 +1,58 @@
+# F6, chapter 9. The screw of 1862, drawn with the weights of 1869. The weight runs down along a line that is wound on a cylinder.
+# One turn has a length in units of weight, 16 on the first screw. The readouts are the angles from the line of lithium.
+# The still picture is figs/F6/f6-09-table-that-turns.py.
+inputs:
+  - key: per
+    label: {en: "Units of weight in one turn", vi: "Số đơn vị khối lượng trong một vòng"}
+    min: 12
+    max: 20
+    step: 0.5
+    start: 16
+  - key: turn
+    label: {en: "Turn the cylinder, in degrees", vi: "Xoay hình trụ, theo độ"}
+    min: -180
+    max: 180
+    step: 10
+    start: 0
+readout:
+  - key: na
+    label: {en: "Sodium is beside lithium by", vi: "Natri lệch khỏi lithi"}
+    unit: "°"
+    digits: 0
+  - key: k
+    label: {en: "Potassium is beside lithium by", vi: "Kali lệch khỏi lithi"}
+    unit: "°"
+    digits: 0
+  - key: rb
+    label: {en: "Rubidium is beside lithium by", vi: "Rubidi lệch khỏi lithi"}
+    unit: "°"
+    digits: 0
+  - key: mn
+    label: {en: "Manganese is beside lithium by", vi: "Mangan lệch khỏi lithi"}
+    unit: "°"
+    digits: 0
+say:
+  sixteen:
+    en: "One turn is 16 units, as on the screw of 1862. Lithium, sodium and potassium stand over each other. So does manganese, which is no friend of theirs, and rubidium is far away."
+    vi: "Một vòng là 16 đơn vị, như trên đường xoắn năm 1862. Lithi, natri và kali đứng thẳng hàng trên nhau. Mangan cũng vậy, dù không cùng họ, còn rubidi thì ở xa."
+  nearly:
+    en: "With 15.5 units rubidium comes near, and the others move away a little. Manganese is still in the way. No length of the turn is good for all."
+    vi: "Với 15,5 đơn vị, rubidi lại gần, còn các nguyên tố kia lệch đi một chút. Mangan vẫn chen vào. Không có độ dài vòng nào hợp với tất cả."
+  near:
+    en: "The friends of lithium stand near each other, but not in one line. Try 16."
+    vi: "Các nguyên tố cùng họ với lithi đứng gần nhau nhưng không thẳng hàng. Hãy thử 16."
+  apart:
+    en: "The families are gone. With this turn the friends of lithium are spread around the cylinder."
+    vi: "Các họ đã biến mất. Với vòng này, các nguyên tố cùng họ với lithi nằm rải quanh hình trụ."
+# From a program in Python with fractions: 360 times the rest of the difference of weights after full turns, divided by the turn.
+checks:
+  - in: {per: 16, turn: 0}
+    out: {na: 0, k: 0, rb: -36, mn: 0, say: sixteen}
+  - in: {per: 15.5, turn: 40}
+    out: {na: 11.61290322581, k: 23.22580645161, rb: 20.90322580645, mn: 34.83870967742, say: nearly}
+  - in: {per: 17, turn: -90}
+    out: {na: -21.17647058824, k: -42.35294117647, rb: -139.7647058824, mn: -63.52941176471, say: near}
+  - in: {per: 13, turn: 180}
+    out: {na: 83.07692307692, k: 166.1538461538, rb: 11.07692307692, mn: -110.7692307692, say: apart}
+  - in: {per: 20, turn: 10}
+    out: {na: -72, k: -144, rb: -28.8, mn: 144, say: apart}

@@ -38,7 +38,7 @@ say:
     vi: "Hai bên là cùng một nửa: không có khoảng cách, không có điện áp."
   peroxide:
     en: "Hydrogen peroxide stands on two rungs. It can give electrons to itself, and so it falls apart."
-    vi: "Hydro peroxide đứng ở hai bậc. Nó có thể nhường electron cho chính nó, vì vậy nó phân huỷ."
+    vi: "Hydrogen peroxide đứng ở hai bậc. Nó có thể nhường electron cho chính nó, vì vậy nó phân huỷ."
 checks:
   - in: {left: 4, right: 9}
     out: {volt: 1.1015, n: 2, say: start}

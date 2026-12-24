@@ -1,0 +1,12 @@
+key: hallpap2016
+type: book
+authors: [Peter Hallpap, Arno Martin]
+title: "Johann Wolfgang Döbereiner (1780-1849) und das Hellfeldsche Haus in Jena"
+publisher: "Gesellschaft Deutscher Chemiker"
+year: 2016
+url: "https://archiv.gdch.de/fileadmin/downloads/GDCh/historische_staetten/jena.pdf"
+accessed: 2026-12-24
+open: true
+note: "In German. A booklet for a historic place of chemistry. It has the years as an apprentice in pharmacies from the age of fourteen and the call to Jena in August 1810."
+uses:
+  F6/09: "The life of Döbereiner before 1829."

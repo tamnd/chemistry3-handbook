@@ -1,0 +1,7 @@
+"$\\text{has reacted}\\;(\\mathrm{\\%})$": "$\\text{đã phản ứng}\\;(\\mathrm{\\%})$"
+"$\\text{largest gap}\\;(\\mathrm{\\%})$": "$\\text{khoảng cách lớn nhất}\\;(\\mathrm{\\%})$"
+"the points jump": "mức nhảy của các điểm"
+"$\\text{order }2$": "$\\text{bậc }2$"
+"$\\text{order }0$": "$\\text{bậc }0$"
+"$\\text{order }\\tfrac{3}{2}$": "$\\text{bậc }\\tfrac{3}{2}$"
+"The largest gap in percent against the part that has reacted, for a truth of order 2, 3/2 and 0. All three start flat near zero and then climb. A line across at 1 percent is crossed at about 32 percent by the orders 2 and 0 and at 43 percent by the order 3/2. At 80 percent the gaps are 9.2, 4.6 and 8.0.": "Khoảng cách lớn nhất tính bằng phần trăm theo phần đã phản ứng, khi sự thật là bậc 2, 3/2 và 0. Cả ba đường bắt đầu nằm phẳng gần 0 rồi leo lên. Một đường ngang ở 1 phần trăm bị cắt ở khoảng 32 phần trăm với bậc 2 và bậc 0, và ở 43 phần trăm với bậc 3/2. Ở 80 phần trăm, các khoảng cách là 9,2; 4,6 và 8,0."

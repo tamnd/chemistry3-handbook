@@ -34,10 +34,10 @@ In square rows each coin lies beside a coin of the next row. In packed rows each
 
 ::: example ex:met-coins (How much of the table is covered?)
 *Square rows.* Give each coin its own square tile. The tile is as wide as the coin. With the width $w$ the tile has the area $w \times w$. The coin has the area $\pi/4 \times w \times w$. So the covered share is
-$$ \frac{\pi}{4} = 0.785. $$
+$$ \frac{\pi}{4} = \qty{0.785}{}. $$
 
 *Packed rows.* The rows are closer. From one row to the next it is only $0.866\,w$, because the centres of three coins make a triangle with equal sides. The tile is as wide as before but less high.
-$$ \frac{0.785}{0.866} = 0.907 $$
+$$ \frac{\qty{0.785}{}}{\qty{0.866}{}} = \qty{0.907}{} $$
 
 So 78.5 percent of the table is covered in square rows, and 90.7 percent in packed rows. @exr:met-covered-share asks for the exact number.
 :::
@@ -91,7 +91,7 @@ $$ 8 \times \frac{1}{8} + 6 \times \frac{1}{2} = 4 $$
 *Volume.* The edge is 361.5 pm, or $3.615 \times 10^{-8}$ cm. The cube has $4.7242 \times 10^{-23}$ cm³.
 
 *Density.*
-$$ \frac{4.2210 \times 10^{-22}\ \mathrm{g}}{4.7242 \times 10^{-23}\ \mathrm{cm^3}} = 8.93\ \mathrm{g/cm^3} $$
+$$ \frac{\qty{4.2210e-22}{}\ \mathrm{g}}{\qty{4.7242e-23}{}\ \mathrm{cm^3}} = \qty{8.93}{}\ \mathrm{g/cm^3} $$
 :::
 
 With two atoms in the cube the result would be 4.47, and with five it would be 11.2. @fig:met-density-from-the-cell compares these numbers with the balance.

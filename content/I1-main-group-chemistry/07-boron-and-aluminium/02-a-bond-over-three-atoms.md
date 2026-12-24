@@ -71,7 +71,7 @@ You will derive the square root yourself in @exr:bor-three-in-a-row. Count with 
 ## What a bridge pays {#sec:bor-price-of-a-bridge}
 
 Does nature agree with the model? The tables have the heats of $\ce{BH3}$ and $\ce{B2H6}$ as gases, 24 and 8.5 kcal/mol [@wagman1968]. In kilojoules,
-$$ \ce{2BH3(g) -> B2H6(g)}, \qquad \Delta H = 35.6 - 2 \times 100.4 = \qty{-165}{kJ/mol}. $$
+$$ \ce{2BH3(g) -> B2H6(g)}, \qquad \Delta H = \qty{35.6}{} - 2 \times \qty{100.4}{} = \qty{-165}{kJ/mol}. $$
 
 So two molecules of $\ce{BH3}$ do join, and there are two new places where they hold each other, not one. That is your prediction settled: about 200, and the bond is in the middle twice. For the heat of $\ce{BH3}$ the old table prints no decimal, so do not trust the last digits.
 

@@ -11,7 +11,7 @@ A trench at the landing site of Phoenix, June 2008. The white places are ice of 
 :::
 
 Think about @fig:fro-mars with the map in your hand. Perchlorate stands at 9.742 V, and chloride at −1.360. The straight line between them has the slope
-$$ \frac{9.742 - (-1.360)}{8} = \qty{1.388}{V}. $$
+$$ \frac{\qty{9.742}{} - (\qty{-1.360}{})}{8} = \qty{1.388}{V}. $$
 The step from oxygen to water has 1.229 V. So the map says that perchlorate can take electrons even from water. Chloride and oxygen would be left, and 123 kJ would come out for each mole. This gap of 0.159 V is the same at every pH, for both steps need one $\ce{H+}$ for each electron.
 
 And yet it is there, in a soil with ice in it. The map is not wrong. It was asked the wrong question. It compares the two ends of a way, and it does not know what lies between them.

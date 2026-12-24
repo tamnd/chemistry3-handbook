@@ -79,7 +79,7 @@ How fast the ions spread in water at 30 °C, and how large a ball in water would
 ::: example ex:alm-with-water (Heat with water)
 For $\ce{M(s) + H2O(l) -> M+(aq) + OH-(aq) + 1/2 H2(g)}$ the enthalpies of formation give the heat for one mole of metal. Take lithium, in kJ/mol [@wagman1982]:
 <!-- chb:allow N007 the enthalpies are printed in this block, from the table that it cites; the volume names no table of its own -->
-$$ \Delta H^\circ = \underbrace{-278.49}_{\ce{Li+}} + \underbrace{(-229.99)}_{\ce{OH-}} - \underbrace{(-285.83)}_{\ce{H2O}} = \qty{-222.7}{kJ/mol}. $$
+$$ \Delta H^\circ = \underbrace{\qty{-278.49}{}}_{\ce{Li+}} + \underbrace{(\qty{-229.99}{})}_{\ce{OH-}} - \underbrace{(\qty{-285.83}{})}_{\ce{H2O}} = \qty{-222.7}{kJ/mol}. $$
 Sodium has −184.3, potassium −196.5, rubidium −195.3 and caesium −202.4. Lithium gives the most.
 :::
 

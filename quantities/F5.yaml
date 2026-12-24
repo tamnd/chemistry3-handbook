@@ -87,6 +87,11 @@
   dim: 1
   unit: 1
   home: F5/11-graphs
+- symbol: P
+  name: number of pieces of a molecular graph
+  dim: 1
+  unit: 1
+  home: F5/11-graphs
 - symbol: R
   name: number of rings in a molecular graph
   dim: 1
