@@ -3682,6 +3682,41 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: dead time
+    vi: thời gian chết
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: temperature jump
+    vi: cú nhảy nhiệt độ
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: viscosity
+    vi: độ nhớt
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative permittivity
+    vi: hằng số điện môi tương đối
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion limit
+    vi: giới hạn khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean life
+    vi: thời gian sống trung bình
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: pseudo-first-order
     vi: giả bậc một
     home: P4
