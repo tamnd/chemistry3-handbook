@@ -40,6 +40,6 @@ def three(c):
         if i > 2:
             a = PLACE[5 - i]
             assert order[5 - i] == 6 - i
-            for lo, hi in ((1.18, 0.98), (0.27, -0.8)):                              # a gap for the number
+            for lo, hi in ((1.1, 0.96), (0.27, -0.8)):                              # a gap for the number
                 c.segment(polar(lo, a, m), polar(hi, a, m), color=MIRROR, width=1.6, dash=DASH[MIRROR])
         c.label((x, 0.55), ("E", "C_3", "C_3^{-1}", r"\sigma", r"\sigma", r"\sigma")[i], pos="center", color=color)

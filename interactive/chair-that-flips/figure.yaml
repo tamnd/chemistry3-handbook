@@ -13,13 +13,13 @@ inputs:
     min: -180
     max: 180
     step: 5
-    start: 65
+    start: 75
   - key: tilt
     label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
     min: -90
     max: 90
     step: 5
-    start: 15
+    start: 25
 readout:
   - key: up
     label: {en: "Dark hydrogen atoms that stand along the axis", vi: "Số nguyên tử hydro sẫm nằm dọc theo trục"}

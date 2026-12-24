@@ -24,7 +24,7 @@ def waves(c):
                 c.path([(X(x[0]), y), *part, (X(x[-1]), y)], closed=True, color=None, fill=tint(color, 0.7))
         c.path([(X(a), Y(sign * q)) for a, q in zip(x[::4], w[::4], strict=True)], color="ink", width=1.6)
         c.segment((X(-0.95), y), (X(0.95), y), color="ink", width=0.7)
-        c.text((m, y - 1.2), words, size="small")
+        c.text((m, y - 1.4), words, size="small")
     c.arrow((5.6, 5.35), (6.9, 5.35), width=1.6)
     c.arrow((5.6, 1.85), (6.9, 1.85), width=1.6)
     c.text((6.25, 5.7), "sum", size="small")
