@@ -35,7 +35,7 @@ Here are seven sentences about DDT. Say for each if it is *measured*, *calculate
 4. In the penguins of 2004 to 2006 the ratio of DDT to DDE was lower than in 1964.
 5. The glaciers of one coast give 1 to 4 kg a year to the sea.
 6. The load of the animals of the south still falls.
-7. One kilogram of organic carbon holds as much DDT as 151,000 L of water.
+7. DDE is in eggs that penguins of the Ross Sea laid between 1997 and 2021.
 
 Then take sentence 3. What had to be known to calculate it, and what tells us that the real time may be longer?
 :::

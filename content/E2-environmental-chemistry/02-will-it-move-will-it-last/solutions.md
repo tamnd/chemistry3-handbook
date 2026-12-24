@@ -43,8 +43,8 @@ title: Answers
 ::: solution exr:mvl-quarter-air
 1. The air holds as much as $0.224 \times 0.25 = 0.056$ L of water. The share is $0.056/(0.056 + 0.75) = 0.070$.
 2. Now it is $0.224 \times 0.75 = 0.168$ L, against 0.25 L of water. The share is $0.168/0.418 = 0.40$. The air has become more, *and* the water has become less.
-3. Each time 7.0 percent go, and 93.0 percent stay. After three times $0.930^3 = 0.81$.
-4. $0.930^{\,n} = 0.5$ gives $n = \log 0.5/\log 0.930 = 9.6$. So ten times.
+3. Each time 6.95 percent go, and 93.05 percent stay. After three times $0.9305^3 = 0.81$.
+4. $0.9305^{\,n} = 0.5$ gives $n = \log 0.5/\log 0.9305 = 9.6$. So ten times.
 :::
 
 ::: answer exr:mvl-rain-takes
@@ -54,7 +54,7 @@ title: Answers
 ::: solution exr:mvl-rain-takes
 1. The smaller $K_\mathrm{aw}$ is, the more is in the drop: hydrogen peroxide, ethanoic acid, sulfur dioxide, benzene, methane.
 2. For hydrogen peroxide in a cloud about five of the ten dots are in the drop. For methane all ten are in the air. To see one of them in the drop you would have to draw 60 million.
-3. Sulfur dioxide becomes $\ce{HSO3-}$, and ethanoic acid becomes ethanoate. The drop holds more of them than the ratio says. So sulfur dioxide can come before ethanoic acid when the drop is not acid.
+3. Sulfur dioxide becomes $\ce{HSO3-}$, and ethanoic acid becomes ethanoate. The drop holds more of them than the ratio says. So sulfur dioxide can come before ethanoic acid, but only in a drop that is a little basic. Usual rain is a little acid.
 4. For example: "This gas jumps into the rain and falls down with it." And: "This gas does not go into the rain, so it stays up there."
 :::
 
@@ -63,7 +63,7 @@ Measured: 1, 4 and 7. Calculated: 2, 3 and 5. Still argued about: 6.
 :::
 
 ::: solution exr:mvl-fill-the-ledger
-1. Measured, with marked atoms in a soil outdoors. 2. Calculated, for a world that is invented. 3. Calculated, from a rate constant and from the amount of OH in the air. 4. Measured. 5. Calculated from measured samples, and so an estimate. 6. Still argued about. 7. Measured, with the usual scatter of such values.
+1. Measured, with marked atoms in a soil outdoors. 2. Calculated, for a world that is invented. 3. Calculated, from a rate constant and from the amount of OH in the air. 4. Measured. 5. Calculated from measured samples, and so an estimate. 6. Still argued about. 7. Measured, in fifty eggs.
 
 For sentence 3 one needs the rate constant of DDT with OH, which is itself an estimate, and a mean amount of OH. DDT is found thousands of kilometres from its sources, and one half of it in the air sits on particles, where the OH hardly reaches it. Both say that the real time may be longer.
 :::
@@ -94,7 +94,7 @@ For sentence 3 one needs the rate constant of DDT with OH, which is itself an es
 :::
 
 ::: answer exr:mvl-two-samples
-1. 6 years. 2. 0.50 mg/kg. 3. 19 years. 4. No sample shows it. Between 0.25 and 0.5 mg/kg. 5. Look at the solution.
+1. 6 years. 2. 0.50 mg/kg. 3. 19 years. 4. No sample shows it. Between 0.20 and 0.52 mg/kg. 5. Look at the solution.
 :::
 
 ::: solution exr:mvl-two-samples

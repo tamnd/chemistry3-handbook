@@ -6,11 +6,11 @@ title: Will It Move, Will It Last?
 The fields are far in the north, and the penguin stands on the ice of the far south. The question mark is this chapter. The land is drawn from open map data, and the ice cap below is only sketched.
 :::
 
-A penguin has never seen a field. It lives where no plant with a stalk grows, at the edge of the ice, thousands of kilometres from the nearest farm. Nobody ever sprayed an insect there.
+A penguin has never seen a field. It lives at the edge of the ice, thousands of kilometres from the nearest farm. Nobody ever sprayed an insect there.
 
 In 1966 a paper of four pages came out. Its title says what was found: "DDT residues in Adelie penguins and a crabeater seal from Antarctica" [@sladen1966]. DDT is a molecule that was made to kill insects. The fields on which it was used lie on the other side of the sea. How did it get into the fat of a penguin?
 
-You may think of a ship, a careless visitor, a barrel that fell over. But forty years later people looked again, on another coast, and it was still there [@geisz2008]. By then many countries had stopped using DDT for more than thirty years.
+You may think of a ship, a careless visitor, a barrel that fell over. But forty years after that paper another group looked at penguins of the Antarctic Peninsula. DDT was still in them, and there was no less of it than thirty years before [@geisz2008].
 
 There is no secret way. The molecule went through the air, the water and the soil, like everything else. What you need to know about it fits on a small card: three numbers and one time. How does it share itself between air and water? Between water and fat? How much does a soil hold? And how long does it last until something takes it apart?
 
