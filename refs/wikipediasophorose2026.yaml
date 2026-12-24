@@ -1,0 +1,11 @@
+key: wikipediasophorose2026
+type: web
+title: "Sophorose"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Sophorose"
+accessed: 2026-12-24
+open: true
+note: "A pair with a β-1,2 bond, isolated in 1938 from the pods of Sophora japonica."
+uses:
+  B1/10: "A row in data/B1/glucose-pairs."

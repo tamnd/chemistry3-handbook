@@ -59,12 +59,16 @@ Press on ice and water at −1 °C. At 1 bar the ice has the lower $G$, by 22 J 
 
 There is one more slope, and it is the most used of all. Reactions are often measured at several temperatures, each time with one $\Delta G$. Is the heat of the reaction hidden in them?
 
-::: derivation der:gib-gibbs-helmholtz (A heat without a calorimeter) {lean="none: the rule for a quotient"}
+::: derivation der:gib-gibbs-helmholtz (A heat without a calorimeter)
 Divide $G$ by $T$ and ask for the slope with $T$ at constant pressure:
 $$ \frac{\partial}{\partial T}\left(\frac{G}{T}\right)_p = \frac1T\left(\frac{\partial G}{\partial T}\right)_p - \frac{G}{T^2} = -\frac{S}{T} - \frac{G}{T^2} = -\frac{TS + G}{T^2} = -\frac{H}{T^2}. $$
 A small step of $1/T$ is $-\mathrm{d}T/T^2$. So the minus sign and the $T^2$ go away when we use $1/T$ as the axis:
 $$ \left(\frac{\partial (G/T)}{\partial (1/T)}\right)_p = H. $$ {#eq:gib-gibbs-helmholtz}
 It holds for each substance, so it holds for a difference too: the slope of $\Delta G/T$ against $1/T$ is $\Delta H$.
+:::
+
+::: lean der:gib-gibbs-helmholtz
+**A computer checked this.** Lean checked both forms, the slope of $G/T$ with $T$ and the slope with $1/T$, at constant pressure and for each temperature above zero. Two things went in: the slope of $G$ with $T$ is $-S$, and $H = G + TS$.
 :::
 
 This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Water stands still beside its vapour when both have the same $G$. Then $\Delta G^\circ$ of the vapour at 1 bar is only the climb from the vapour pressure $p$ up to 1 bar, $\Delta G^\circ = RT\ln(\qty{1}{bar}/p)$. So a pressure gauge measures $\Delta G^\circ/T$.
