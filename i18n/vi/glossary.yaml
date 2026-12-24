@@ -412,6 +412,11 @@ entries:
     home: S14
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: link between structure and property
+    vi: mối liên hệ giữa cấu trúc và tính chất
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # F1 Mathematics for Chemists
   - en: complex number
     vi: số phức

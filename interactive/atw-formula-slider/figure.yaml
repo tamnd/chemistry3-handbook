@@ -1,0 +1,54 @@
+# F6, chapter 6. One analysis of water and three formulas: the weight of an atom of oxygen hangs on both.
+# The still picture is figs/F6/f6-06-formula-slider.py.
+inputs:
+  - key: formula
+    label: {en: "Formula: 0 is HO, 1 is H2O, 2 is HO2", vi: "Công thức: 0 là HO, 1 là H2O, 2 là HO2"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: ratio
+    label: {en: "Analysis: parts of oxygen to 1 part of hydrogen", vi: "Phân tích: số phần oxygen ứng với 1 phần hydrogen"}
+    min: 5
+    max: 8
+    step: 0.1
+    start: 7
+readout:
+  - key: weight
+    label: {en: "Weight of an atom of oxygen, hydrogen = 1", vi: "Khối lượng một nguyên tử oxygen, hydrogen = 1"}
+    unit: ""
+    digits: 2
+  - key: share
+    label: {en: "Oxygen in water, by weight", vi: "Phần oxygen trong nước, theo khối lượng"}
+    unit: "%"
+    digits: 1
+say:
+  ho:
+    en: "One atom of each. The weight of oxygen is the number of the analysis itself. So Dalton read it."
+    vi: "Mỗi loại một nguyên tử. Khối lượng oxygen chính là con số của phép phân tích. Dalton đã đọc như vậy."
+  hho:
+    en: "Two atoms of hydrogen share the one part. So the oxygen atom must weigh twice the number of the analysis."
+    vi: "Hai nguyên tử hydrogen chia nhau một phần. Vì vậy nguyên tử oxygen phải nặng gấp đôi con số phân tích."
+  hoo:
+    en: "Two atoms of oxygen share their parts. So each weighs half the number. The bars do not complain."
+    vi: "Hai nguyên tử oxygen chia nhau phần của mình. Vậy mỗi nguyên tử nặng bằng nửa con số. Các thanh không phản đối."
+# Worked out by hand: ratio times hydrogens over oxygens; the share is ratio over (ratio + 1).
+checks:
+  - in: {formula: 0, ratio: 5}
+    out: {weight: 5.0, share: 83.3333333333, say: ho}
+  - in: {formula: 0, ratio: 7}
+    out: {weight: 7.0, share: 87.5, say: ho}
+  - in: {formula: 0, ratio: 8}
+    out: {weight: 8.0, share: 88.8888888889, say: ho}
+  - in: {formula: 1, ratio: 5}
+    out: {weight: 10.0, share: 83.3333333333, say: hho}
+  - in: {formula: 1, ratio: 7}
+    out: {weight: 14.0, share: 87.5, say: hho}
+  - in: {formula: 1, ratio: 8}
+    out: {weight: 16.0, share: 88.8888888889, say: hho}
+  - in: {formula: 2, ratio: 5}
+    out: {weight: 2.5, share: 83.3333333333, say: hoo}
+  - in: {formula: 2, ratio: 7}
+    out: {weight: 3.5, share: 87.5, say: hoo}
+  - in: {formula: 2, ratio: 8}
+    out: {weight: 4.0, share: 88.8888888889, say: hoo}

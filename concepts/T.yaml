@@ -117,7 +117,7 @@
     vi: dòng tuần hoàn
   forms:
     en: [recycles]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/01-round-again
   prerequisites: [mass-balance, flow-sheet]
 - id: single-pass-conversion
   term:
@@ -125,7 +125,7 @@
     vi: độ chuyển hoá một lượt
   forms:
     en: [single-pass conversions]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/02-one-pass-and-the-whole-plant
   prerequisites: [conversion, recycle]
 - id: purge
   term:
@@ -133,7 +133,7 @@
     vi: dòng xả
   forms:
     en: [purges]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/04-what-piles-up
   prerequisites: [recycle]
 - id: bypass
   term:
@@ -141,7 +141,7 @@
     vi: dòng đi tắt
   forms:
     en: [bypasses]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/06-the-side-road
   prerequisites: [mass-balance, flow-sheet]
 - id: relative-humidity
   term:
@@ -239,7 +239,7 @@
     vi: thời gian lưu trung bình
   forms:
     en: [mean times in a tank]
-  home: T1/10-balances-in-time
+  home: T1/10-balances-in-time/02-a-tank-that-washes-out
   prerequisites: [accumulation]
 - id: tear-stream
   term:

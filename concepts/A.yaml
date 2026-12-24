@@ -126,7 +126,7 @@
 - id: titration-curve
   term:
     en: titration curve
-    vi: đường chuẩn độ
+    vi: đường cong chuẩn độ
   forms:
     en: [titration curves]
   home: A1/05-acid-base-titration/01-what-each-drop-does
