@@ -181,7 +181,7 @@ Tiny discs have a second gift. A current of a nanoampere loses almost no voltage
 We said that no voltage helps against the ceiling. The other way round: how much voltage does a current lose because the partner is rare at the metal? Take a metal in a solution of its own ions, with a crossing so quick that it costs nothing.
 
 ::: derivation der:way-voltage-of-a-lack (The voltage of a lack) {lean="none: the law of Nernst with the concentration at the metal"}
-*At the metal.* The crossing is at balance with the concentration that is really there, $c_\mathrm{s}$. So the potential of the metal differs from the one at rest by the [[nernst-equation|Nernst equation]]:
+*At the metal.* The crossing is at balance with the concentration that is there, $c_\mathrm{s}$. So the potential of the metal differs from the one at rest by the [[nernst-equation>|Nernst equation]]:
 $$ \eta = \frac{RT}{zF}\ln\frac{c_\mathrm{s}}{c^*}. $$
 
 *The profile.* When ions are deposited, @eq:way-straight gives $c_\mathrm{s}/c^* = 1 - |j|/j_\mathrm{lim}$.

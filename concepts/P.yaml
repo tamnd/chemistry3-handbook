@@ -1701,7 +1701,7 @@
     vi: dòng giới hạn
   forms:
     en: [limiting currents, limiting current density]
-  home: P7/09-the-way-to-the-electrode
+  home: P7/09-the-way-to-the-electrode/04-stirring-sets-a-limit
   prerequisites: [diffusion]
 - id: cottrell-equation
   term:
@@ -1709,8 +1709,8 @@
     vi: phương trình Cottrell
   forms:
     en: [Cottrell's law]
-  home: P7/09-the-way-to-the-electrode
-  prerequisites: [limiting-current]
+  home: P7/09-the-way-to-the-electrode/03-the-current-falls-with-the-root
+  prerequisites: [diffusion]
 - id: cyclic-voltammogram
   term:
     en: cyclic voltammogram

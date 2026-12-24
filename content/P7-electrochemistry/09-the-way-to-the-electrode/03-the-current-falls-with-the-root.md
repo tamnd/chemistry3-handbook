@@ -45,7 +45,7 @@ The function $g$ has a name, the *error function*, written erf. You find it in e
 Draw the tangent at the metal and follow it up to $c^*$. It arrives there at the distance $\sqrt{\pi Dt}$.
 
 ::: definition def:way-diffusion-layer (Diffusion layer) {lean="none: a definition"}
-The **diffusion layer** is the piece of liquid beside an electrode in which the concentration differs from the one far away. Its thickness is where the tangent at the metal reaches $c^*$:
+The *diffusion layer* is the piece of liquid beside an electrode in which the concentration differs from the one far away. Its thickness is where the tangent at the metal reaches $c^*$:
 $$ \delta = \frac{c^*}{(\partial c/\partial x)_{x=0}}. $$ {#eq:way-delta}
 After a step in still liquid $\delta = \sqrt{\pi Dt}$.
 :::

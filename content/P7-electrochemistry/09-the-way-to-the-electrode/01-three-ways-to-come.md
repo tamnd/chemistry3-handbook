@@ -20,13 +20,13 @@ An electrode that uses up its partner, in three views. You see a plate in a glas
 
 A particle can come to the metal in three ways.
 
-- **It walks.** Each particle makes random steps. Where many stand on one side and few on the other, more steps lead from the full side to the empty one. This is [[diffusion]].
+- **It walks.** Each particle makes random steps. Where many stand on one side and few on the other, more steps lead from the full side to the empty one. This is [[diffusion>]].
 - **It is pulled.** An ion in an electric field drifts, as in Chapter 1. Books call this *migration*.
 - **It flows.** The water itself moves and takes everything with it. Books call this *convection*.
 
 All three can work at the same time, and their streams add up. Let $J$ be the amount that crosses one square metre in one second. For a kind of ion B along one line,
 $$ J = -D\frac{\mathrm{d}c}{\mathrm{d}x} \;\mp\; u_\mathrm{B}\,c\,\frac{\mathrm{d}\varphi}{\mathrm{d}x} \;+\; c\,v. $$ {#eq:way-three-ways}
-The first term is the walk, with the [[diffusion]] coefficient $D$. The second is the pull, with the mobility $u_\mathrm{B}$ of @def:mob-mobility; the upper sign is for a plus ion and the lower for a minus ion. The third is the flow, with the speed $v$ of the water.
+The first term is the walk, with the [[diffusion>]] coefficient $D$. The second is the pull, with the mobility $u_\mathrm{B}$ of @def:mob-mobility; the upper sign is for a plus ion and the lower for a minus ion. The third is the flow, with the speed $v$ of the water.
 
 ::: example ex:way-one-second (How far in one second?)
 An ion has $D = \qty{7e-10}{m^2/s}$. It is in 0.1 mol/L potassium chloride at 25 °C, which carries 1 mA/cm². How far does it get in one second by its walk, by the pull, and in water that a spoon moves with 1 cm/s?
