@@ -12,6 +12,7 @@ title: A ladder of paper
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
 - *No child under six years and no pet* is in the room, for small pieces of paper fall down. Put the scissors away afterwards.
 - *Afterwards* the paper goes into the paper bin.
+- *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
 :::
 
 You need a sheet of strong paper, a ruler, a pencil, scissors and a second person. The lab takes about 30 minutes.

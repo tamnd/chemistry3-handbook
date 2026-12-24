@@ -11,12 +11,12 @@ title: Threads in a glass
 ::: safety {ghs=GHS02,GHS07}
 An adult does all steps with the bottle of alcohol. The pictograms are flame (GHS02) and exclamation mark (GHS07), both for the rubbing alcohol.
 
-- *Alcohol burns, and its vapour too.* No flame, no hot stove, no candle and no smoking in the room. Open a window. The adult closes the bottle at once after pouring.
+- *Alcohol burns, and its vapour too.* No flame, no hot stove, no candle and no smoking in the room. Open a window. The adult closes the bottle at once after pouring, and does not leave the table while the cup of alcohol is open.
 - *Never in a freezer* and never near a heater. A cup with ice cubes and water is cold enough.
 - *Never with a cleaning product.* The alcohol does not meet bleach or anything else for cleaning.
 - *Allergy.* A person with an allergy to strawberries does not do this lab and does not sit at its table.
-- *Safety glasses* for everybody at the table, until all is washed.
-- *Not for food.* Lay a slip "LAB, do not eat" beside the fruit and a slip "LAB, do not drink" beside the glasses. Nobody tastes anything, also not the rest of the fruit.
+- *Safety glasses*, one pair for each person at the table, from before the bottle is opened until all is washed.
+- *Not for food.* Lay a slip "LAB, do not eat" beside the fruit and a slip "LAB, do not drink" beside the glasses and beside the cup of alcohol, for it looks like water. Nobody tastes anything, also not the rest of the fruit.
 - *No child under six years and no pet* is in the room until all is put away.
 - *Throw away:* the adult pours the liquids down the sink with much water. Filter and fruit go into the bin. The adult washes glasses and fork with soap, and locks the bottle away. All wash their hands.
 - *In an eye:* rinse at once with running water, and take contact lenses out if that is easy. Somebody else calls the poison centre while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first and then call.
@@ -29,8 +29,8 @@ You need about five strawberries, fresh or thawed, shavings of a plain bar of ha
 
 **The steps.**
 
-1. The adult pours 50 mL of rubbing alcohol into a small cup, closes the bottle and sets the cup into the ice water. It stays there for 20 minutes.
-2. All put on safety glasses. Stir a pinch of soap shavings and a pinch of salt into half a cup of lukewarm water, slowly, so that there is not much foam.
+1. All put on safety glasses. The adult pours 50 mL of rubbing alcohol into a small cup, closes the bottle and sets the cup into the ice water, with the slip "LAB, do not drink" beside it. It stays there for 20 minutes, and the adult stays beside it.
+2. Stir a pinch of soap shavings and a pinch of salt into half a cup of lukewarm water, slowly, so that there is not much foam.
 3. Take the green leaves off the strawberries. Crush the fruit with the fork in a cup until you see no large piece.
 4. Add three spoons of the soap water. Stir slowly for two minutes.
 5. Hang the coffee filter into the narrow glass and pour the mush into it. Wait until the glass has two fingers of red juice. Do not press the filter.
@@ -52,7 +52,7 @@ What you may see, as a drawing. White threads or a cloud stand at the border and
 
 *Why can you see it?* One thread is 2 nm wide, and no eye sees that. A fibre in the glass is a rope of a huge number of threads, with other things between them.
 
-*What if nothing comes?* This can happen. Hand soap is weaker than what the recipes use, and it can form flakes with hard water. White flakes that sink are soap and not DNA. Alcohol of 70 percent already has much water in it, and when it mixes with the juice little is left of its effect. Write "nothing" in that case. It is a result.
+*What if nothing comes?* This can happen. Hand soap is weaker than what the recipes use, and it can form flakes with hard water. White flakes that sink are soap and not DNA. Alcohol of 70 percent already has much water in it, and when it mixes with the juice little is left of its effect. Do not take a stronger alcohol for it, because that catches fire more easily. Write "nothing" in that case. It is a good result.
 
 ## What this lab leaves out {#sec:dna-glass-leaves-out}
 

@@ -2,7 +2,7 @@
 title: One OH group
 ---
 
-DNA and RNA differ in one atom of the sugar. At carbon 2′ RNA has an OH group, and DNA has an H atom. Is this worth a second name? Leave both in weak base, and look a day later. The strand of DNA is still long. The strand of RNA has fallen into pieces.
+DNA and RNA differ in one atom of the sugar. At carbon 2′ RNA has an OH group, and DNA has an H atom. Is this worth a second name? Somebody leaves both in weak base and looks a day later. The strand of DNA is still long. The strand of RNA has fallen into pieces.
 
 ## The neighbour attacks {#sec:dna-rna-breaks}
 
