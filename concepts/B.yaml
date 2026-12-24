@@ -155,13 +155,13 @@
     vi: đường cong liên kết
   forms:
     en: [binding curves]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/01-one-seat
   prerequisites: [equilibrium-constant]
 - id: cooperative-binding
   term:
     en: cooperative binding
     vi: liên kết hợp tác
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/03-four-seats
   prerequisites: [ligand-binding-curve]
 - id: hill-coefficient
   term:
@@ -169,7 +169,7 @@
     vi: hệ số Hill
   forms:
     en: [Hill numbers]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/03-four-seats
   prerequisites: [cooperative-binding]
 - id: allosteric-effect
   term:
@@ -177,13 +177,13 @@
     vi: hiệu ứng dị lập thể
   forms:
     en: [allosteric effects]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/04-two-shapes
   prerequisites: [protein]
 - id: bohr-effect
   term:
     en: Bohr effect
     vi: hiệu ứng Bohr
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/05-acid-lets-go
   prerequisites: [allosteric-effect]
 - id: active-site
   term:

@@ -1,0 +1,55 @@
+# B1, chapter 6. The seat of oxygen in myoglobin, from the crystal 1MBO, to turn. One slider marks a distance. The still picture is
+# figs/B1/b1-06-myoglobin-pocket.py.
+uses: space
+inputs:
+  - key: mark
+    label: {en: "Marked distance", vi: "Khoảng cách được đánh dấu"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 14
+readout:
+  - key: length
+    label: {en: "Marked distance", vi: "Khoảng cách được đánh dấu"}
+    unit: "Å"
+    digits: 2
+say:
+  hold:
+    en: "From the iron to the histidine below the ring. This bond holds the iron in the chain."
+    vi: "Từ sắt đến histidine bên dưới vòng. Liên kết này giữ sắt trong chuỗi."
+  seat:
+    en: "From the iron to the first oxygen atom. This is the seat."
+    vi: "Từ sắt đến nguyên tử oxygen thứ nhất. Đây là chỗ ngồi."
+  guest:
+    en: "From one oxygen atom to the other. They are still one molecule, and it leans."
+    vi: "Từ nguyên tử oxygen này đến nguyên tử kia. Chúng vẫn là một phân tử, và phân tử ấy nằm nghiêng."
+  bridge:
+    en: "From the second oxygen atom to the second histidine. This is the right distance for a hydrogen bond."
+    vi: "Từ nguyên tử oxygen thứ hai đến histidine thứ hai. Đây là khoảng cách vừa cho một liên kết hydrogen."
+  above:
+    en: "You look from above. The flat ring lies open, with the iron in its middle."
+    vi: "Bạn nhìn từ trên xuống. Vòng phẳng mở ra trước mắt, với sắt ở giữa."
+# From a second program (Python with numpy) with the places in hundredths of an angstrom.
+checks:
+  - in: {mark: 1, turn: 0, tilt: 14}
+    out: {length: 2.06767985917, say: hold}
+  - in: {mark: 2, turn: 0, tilt: 14}
+    out: {length: 1.82756668825, say: seat}
+  - in: {mark: 3, turn: 0, tilt: 14}
+    out: {length: 1.21840059094, say: guest}
+  - in: {mark: 4, turn: 0, tilt: 14}
+    out: {length: 2.75840533642, say: bridge}
+  - in: {mark: 2, turn: 40, tilt: 90}
+    out: {length: 1.82756668825, say: above}

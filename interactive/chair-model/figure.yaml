@@ -32,7 +32,7 @@ readout:
 say:
   upright:
     en: "CH₃ is up and upright. It stands close to the upright H atoms of corners 3 and 5. Now flip the ring."
-    vi: "CH₃ ở phía trên và đứng. Nó ở gần các H đứng của góc 3 và góc 5. Bây giờ hãy lật vòng."
+    vi: "CH₃ ở phía trên và đứng. Nó ở gần các H đứng của góc 3 và góc 5. Bây giờ hãy đảo vòng."
   outward:
     en: "CH₃ points outward and has more room. It is still the upper one of the two lines at corner 1."
     vi: "CH₃ hướng ra ngoài và có nhiều chỗ hơn. Nó vẫn là đường phía trên trong hai đường ở góc 1."
