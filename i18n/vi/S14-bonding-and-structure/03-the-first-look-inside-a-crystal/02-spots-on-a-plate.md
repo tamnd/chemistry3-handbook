@@ -29,12 +29,12 @@ Xoay một phần tư vòng thì không có gì thay đổi, và một khối l�
 Hai người đẩy một đứa trẻ trên xích đu. Nếu họ đẩy cùng lúc thì xích đu lên cao. Nếu một người đẩy tới trong khi người kia kéo lại thì không có gì xảy ra. Sóng cũng như thế, như @fig:brg-two-waves-in-step cho thấy.
 
 ::: figure fig:brg-two-waves-in-step {fig=s14-03-two-waves-in-step width=1}
-Hai sóng bằng nhau gặp nhau. Bên trái chúng cùng nhịp, và tổng cao gấp đôi. Bên phải sóng thứ hai trễ nửa sóng, và tổng bằng không.
+Hai sóng bằng nhau gặp nhau. Bên trái chúng cùng nhịp, và tổng cao gấp đôi. Bên phải sóng thứ hai trễ nửa sóng, và tổng bằng 0.
 :::
 
 *Cùng nhịp* nghĩa là đỉnh sóng gặp đỉnh sóng. Hai sóng cùng nhịp khi một sóng trễ đúng một sóng, hay hai sóng, hay một số nguyên sóng nào đó. Khi nó trễ nửa sóng thì đỉnh gặp hõm, và chúng triệt tiêu nhau.
 
-Bây giờ hãy nghĩ đến một triệu sóng, mỗi sóng đến từ một nguyên tử riêng. Ở hầu hết các hướng, chúng đến nơi với đủ mọi độ trễ. Sóng này có đỉnh thì sóng kia có hõm, và tổng bằng không. Chỉ ở một vài hướng *tất cả* mới cùng nhịp. Ở đó tổng rất lớn. Đó là một đốm.
+Bây giờ hãy nghĩ đến một triệu sóng, mỗi sóng đến từ một nguyên tử riêng. Ở hầu hết các hướng, chúng đến nơi với đủ mọi độ trễ. Sóng này có đỉnh thì sóng kia có hõm, và tổng bằng 0. Chỉ ở một vài hướng *tất cả* mới cùng nhịp. Ở đó tổng rất lớn. Đó là một đốm.
 
 Ngay tối nay bạn có thể thấy điều này với ánh sáng. Đừng bao giờ làm với Mặt Trời hay với tia laser, vì tấm vải không bảo vệ được mắt bạn. Hãy nhìn một ngọn đèn đường ở xa qua một tấm rèm mỏng hoặc một chiếc ô (@fig:brg-lamp-through-cloth).
 
@@ -88,6 +88,6 @@ Dùng cho @chk:brg-which-grid. Ngọn đèn và bức tường như nhau trong c
 
 Bây giờ hãy đọc ngược quy tắc này. Biết bước sóng, đo góc, thì ra bước. Một hình gồm nhiều đốm là cái thước cho những vật không ai nhìn thấy. Với ánh sáng, bạn đo các vạch trên một tấm phim. Với tia X, bạn đo các nguyên tử.
 
-::: definition def:brg-x-ray-diffraction (Nhiễu xạ tia X) {lean="none: a definition, with nothing to prove"}
+::: definition def:brg-x-ray-diffraction (Nhiễu xạ tia X) {lean="none: một định nghĩa, không có gì để chứng minh"}
 Khi tia X đi qua một tinh thể, các sóng từ những nguyên tử của nó chỉ cùng nhịp ở một vài hướng. Hiện tượng này gọi là **nhiễu xạ tia X**. Góc của các hướng ấy cho biết các khoảng cách trong tinh thể.
 :::

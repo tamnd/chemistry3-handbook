@@ -1,0 +1,11 @@
+key: rscgallium
+type: web
+title: "Gallium"
+publisher: "Royal Society of Chemistry"
+year: 2026
+url: "https://periodic-table.rsc.org/element/31/gallium"
+accessed: 2026-12-24
+open: true
+note: "The page of the element with a part on its history. The page changes with time, so the year is the year of reading."
+uses:
+  F6/09: "The zinc ore for the first piece of gallium."

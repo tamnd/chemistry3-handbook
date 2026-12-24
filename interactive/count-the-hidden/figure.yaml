@@ -12,27 +12,27 @@ readout:
     label: {en: "Lines at this carbon", vi: "Số nét tại carbon này"}
     digits: 0
   - key: here
-    label: {en: "Hydrogens hidden here", vi: "Số hydro ẩn tại đây"}
+    label: {en: "Hydrogens hidden here", vi: "Số hydrogen ẩn tại đây"}
     digits: 0
   - key: sum
-    label: {en: "Hidden hydrogens so far", vi: "Tổng số hydro ẩn đến lúc này"}
+    label: {en: "Hidden hydrogens so far", vi: "Tổng số hydrogen ẩn đến lúc này"}
     digits: 0
 say:
   start:
     en: "No carbon is counted yet. Go to the first end, and foretell its number of hydrogens."
-    vi: "Chưa đếm carbon nào. Hãy đến đầu nét thứ nhất và đoán số hydro của nó."
+    vi: "Chưa đếm carbon nào. Hãy đến đầu nét thứ nhất và đoán số hydrogen của nó."
   end:
     en: "One line comes to this end, so 4 less {lines} gives {here} hydrogens. The sum is {sum}."
-    vi: "Có một nét đi tới đầu này, nên 4 trừ {lines} cho {here} hydro. Tổng là {sum}."
+    vi: "Có một nét đi tới đầu này, nên 4 trừ {lines} cho {here} hydrogen. Tổng là {sum}."
   corner:
     en: "This corner has {lines} lines, because a double line counts as two. So {here} hydrogen is hidden, and the sum is {sum}."
-    vi: "Góc này có {lines} nét, vì nét đôi tính là hai. Vậy có {here} hydro bị ẩn, và tổng là {sum}."
+    vi: "Góc này có {lines} nét, vì nét đôi tính là hai. Vậy có {here} hydrogen bị ẩn, và tổng là {sum}."
   none:
     en: "This corner has {lines} lines already. No hydrogen fits here, and the sum stays {sum}."
-    vi: "Góc này đã có {lines} nét. Không còn chỗ cho hydro, và tổng vẫn là {sum}."
+    vi: "Góc này đã có {lines} nét. Không còn chỗ cho hydrogen, và tổng vẫn là {sum}."
   done:
     en: "All {carbons} carbons are counted, with {sum} hidden hydrogens. With the letters N and O this is the whole formula."
-    vi: "Đã đếm đủ {carbons} carbon, với {sum} hydro ẩn. Thêm các chữ N và O là có công thức đầy đủ."
+    vi: "Đã đếm đủ {carbons} carbon, với {sum} hydrogen ẩn. Thêm các chữ N và O là có công thức đầy đủ."
 # By hand: three ends with 4 - 1 = 3 hydrogens, one corner with 4 - 3 = 1, four corners with 4 - 4 = 0. The sum is 10.
 checks:
   - in: {k: 0}

@@ -1,0 +1,5 @@
+"ethanal: too heavy": "ethanal: quá nặng"
+"propane: too light": "propane: quá nhẹ"
+"error $\\Delta$ in ppm": "sai số $\\Delta$, ppm"
+"mass of the ion in u": "khối lượng của ion, u"
+"The error in ppm against the mass from 25 to 45 u. Five rings for ethanal lie above zero, from 34 at 26 u down to 12 at 44 u. Six squares for propane lie below zero, between 14 and 20 below.": "Sai số theo ppm vẽ theo khối lượng từ 25 đến 45 u. Năm vòng tròn của ethanal nằm trên số 0, từ 34 ở 26 u xuống 12 ở 44 u. Sáu hình vuông của propane nằm dưới số 0, thấp hơn từ 14 đến 20."

@@ -20,13 +20,13 @@ readout:
 say:
   hidden:
     en: "Up to here the four curves are nowhere more than 9 apart. Points that jump by two or three make one curve of them."
-    vi: "Cho đến đây, không chỗ nào bốn đường cách nhau quá 9. Các điểm nhảy hai hay ba đơn vị sẽ làm chúng trông như một đường."
+    vi: "Cho đến đây, không ở đâu bốn đường cách nhau quá 9. Nếu các điểm nhảy hai hay ba đơn vị thì chúng trông như một đường."
   parting:
     en: "Now they part, and the order of the curves has turned round: the one that was highest before ten ticks is the lowest now."
     vi: "Bây giờ chúng tách ra, và thứ tự đã đảo lại: đường cao nhất trước nhịp mười nay là đường thấp nhất."
   open:
     en: "One curve is at zero. The highest one still has {d}. Now anybody can tell them apart."
-    vi: "Một đường đã về không. Đường cao nhất vẫn còn {d}. Bây giờ ai cũng phân biệt được chúng."
+    vi: "Một đường đã về 0. Đường cao nhất vẫn còn {d}. Bây giờ ai cũng phân biệt được chúng."
 # By hand at tick 15: 100 - 75 = 25; 1/2.5 = 0.4, so 40, and they are 15 apart.
 checks:
   - in: {t: 15}

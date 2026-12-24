@@ -41,9 +41,9 @@ You have met this before without the word. In a glass of hydrogen peroxide one m
 ::: example ex:fro-chlorine-in-water (Chlorine in clean water)
 The Gibbs energies of formation at 25 °C are, in kJ/mol: $\ce{Cl2(aq)}$ +6.94, $\ce{H2O}$ −237.129, $\ce{Cl-}$ −131.228, $\ce{HClO}$ −79.9, and zero for $\ce{H+}$ [@wagman1982]. So for @eq:fro-chlorine-water
 <!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
-$$ \Delta G^\circ = (-131.228 - 79.9) - (6.94 - 237.129) = \qty{+19.06}{kJ/mol}, $$
+$$ \Delta G^\circ = (\qty{-131.228}{} - \qty{79.9}{}) - (\qty{6.94}{} - \qty{237.129}{}) = \qty{+19.06}{kJ/mol}, $$
 <!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
-$$ K = \mathrm{e}^{-19060/(8.314 \times 298.15)} = \qty{4.6e-4}{}. $$
+$$ K = \mathrm{e}^{-\qty{19060}{}/(\qty{8.314}{} \times \qty{298.15}{})} = \qty{4.6e-4}{}. $$
 The constant is small, and still a part of the chlorine reacts, since at the start there is nothing on the right side. Let the water hold $c = \qty{0.09}{mol/L}$ before anything happens. This is about what it takes up from chlorine gas at normal pressure. If $x$ of it has turned, there are $x$ of each product:
 $$ \frac{x^3}{c - x} = K. $$
 Try values. With $x = 0.030$ the left side is $\qty{4.5e-4}{}$, and that is nearly right. So $x = \qty{0.030}{mol/L}$, and 33 percent of the chlorine has turned.

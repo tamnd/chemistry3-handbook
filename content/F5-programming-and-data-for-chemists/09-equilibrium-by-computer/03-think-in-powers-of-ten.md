@@ -20,7 +20,7 @@ A litre of pure water gets 0.3 µmol of $\ce{NaOH}$. How much $\ce{H+}$ is in it
 There is one stone, $\ce{H+}$, with the amount $h$. There are two species, $\ce{H+}$ with $h$ and $\ce{OH-}$ with $10^{-14}/h$. The total of $\ce{H+}$ is $-3 \times 10^{-7}$ mol/L, so
 $$ h - \frac{10^{-14}}{h} = -3 \times 10^{-7}. $$
 Guess $h = 10^{-7}$, as in pure water. The left side is then $10^{-7} - 10^{-7} = 0$. It is too high by $3 \times 10^{-7}$. The slope is $1 + 10^{-14}/h^2 = 1 + 1 = 2$. So the step is $-3 \times 10^{-7}/2 = -1.5 \times 10^{-7}$, and the new guess is
-$$ h = 1.0 \times 10^{-7} - 1.5 \times 10^{-7} = -0.5 \times 10^{-7}. $$
+$$ h = \qty{1.0}{} \times 10^{-7} - \qty{1.5}{} \times 10^{-7} = -\qty{0.5}{} \times 10^{-7}. $$
 Minus fifty billionths of a mole. We calculated without a mistake and landed at an amount that does not exist.
 :::
 
@@ -44,9 +44,9 @@ What is the slope now? If the logarithm of an amount grows by 0.01, the amount g
 Take the balance of the stone $j$, which is $f_j = \sum_i a_{ij} c_i - T_j$. Move the logarithm $x_k$ of one stone by a little, $\delta$, and leave the others.
 
 By @eq:eqc-mass-action the logarithm of the amount $c_i$ moves by $a_{ik}\delta$. So $c_i$ itself changes by $2.303\, c_i\, a_{ik}\, \delta$. In the balance it stands with the factor $a_{ij}$. Add up all species:
-$$ \frac{\text{change of } f_j}{\delta} = 2.303 \sum_i a_{ij}\, a_{ik}\, c_i . $$ {#eq:eqc-slope}
+$$ \frac{\text{change of } f_j}{\delta} = \qty{2.303}{} \sum_i a_{ij}\, a_{ik}\, c_i . $$ {#eq:eqc-slope}
 The step $d_1 \ldots d_5$ is the one that would bring all five balances to zero if the slopes stayed as they are:
-$$ 2.303 \sum_k \Big( \sum_i a_{ij} a_{ik} c_i \Big)\, d_k = -f_j, \qquad j = 1 \ldots 5. $$ {#eq:eqc-step}
+$$ \qty{2.303}{} \sum_k \Big( \sum_i a_{ij} a_{ik} c_i \Big)\, d_k = -f_j, \qquad j = 1 \ldots 5. $$ {#eq:eqc-step}
 In words: the slope is made of the same table and the same amounts as the balance. Nothing new has to be looked up.
 :::
 
@@ -89,7 +89,7 @@ There is the phosphate below zero, $-9.03 \times 10^{-9}$ mol/L. And since four 
 The stones are $\ce{H+}$ and the ion $\ce{Ac-}$. The acid is $\ce{HAc}$ with $\lg K = 4.757$ [@harveyacpka2026]. We put in 0.10 mol/L of the acid, so both totals are 0.10.
 
 In acid there is hardly any $\ce{OH-}$. Then both balances say the same, and $\ce{H+}$ and $\ce{Ac-}$ are equal: every $\ce{HAc}$ that breaks gives one of each. So one unknown is enough, $x = \lg[\ce{H+}]$, and
-$$ f = 10^{x} + 10^{\,4.757 + 2x} - 0.10. $$
+$$ f = 10^{x} + 10^{\,\qty{4.757}{} + 2x} - \qty{0.10}{}. $$
 *First step.* Guess $x = -3$. Then $\ce{H+}$ is 0.00100 and $\ce{HAc}$ is $10^{-1.243} = 0.05715$. The sum is 0.05815, too small by 0.04185. The slope is $2.303 \times (0.00100 + 2 \times 0.05715) = 0.2655$. The factor 2 is there because $x$ stands twice in $\ce{HAc}$. The step is $0.04185/0.2655 = +0.158$, and the new guess is $x = -2.842$.
 
 *Second step.* $\ce{H+}$ is 0.00144 and $\ce{HAc}$ is $10^{-0.927} = 0.1183$. The sum is 0.1197, now too large by 0.0197. The slope is 0.548, the step is $-0.036$, and $x = -2.878$.

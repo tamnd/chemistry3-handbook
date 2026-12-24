@@ -1,0 +1,11 @@
+key: cod2020223
+type: web
+title: "Crystallography Open Database, entry 2020223: hexaamminecobalt(III) pentachloridocuprate(II)"
+publisher: Crystallography Open Database
+year: 1992
+url: https://www.crystallography.net/cod/2020223.html
+accessed: 2026-12-24
+open: true
+note: "F d -3 c; the entry gives no temperature. It takes the places of the atoms from T. Aoyama, S. Ohba, Y. Saito and I. Bernal, Acta Crystallographica C 48, 1992, pages 246 to 250."
+uses:
+  I2/01: "Five chlorine atoms round copper, two at 230.0 and three at 239.4 pm, computed from the cell."

@@ -54,8 +54,8 @@ chbFigure("bend-reader", (function () {
       [2.4, 2.6, 2.8, 3.0, 3.2, 3.4].forEach(function (x) { out.push(text("num", f.X(x), 198, t.num(x, 1))); });
       out.push(cut(f, function (x) { return y(v.a, x); }, 2.4, 3.4, -8, 8, "#1D4ED8", 1), cut(f, function (x) { return y(v.b, x); }, 2.4, 3.4, -8, 8, "#86198F", 1));
       out.push(cut(f, function (x) { return both(v, x); }, 2.4, 3.4, -8, 8, "#0F6868", 2.8));
-      out.push(text("num", 36, 178, vi ? "nóng" : "warm", "start"), text("num", 286, 40, vi ? "lạnh" : "cold", "end"));
-      out.push(text("lab", 306, 48, v.row ? (vi ? "nối tiếp" : "in a row") : (vi ? "song song" : "side by side"), "start"));
+      out.push(text("num", 36, 178, vi ? "ấm" : "warm", "start"), text("num", 286, 40, vi ? "lạnh" : "cold", "end"));
+      out.push(text("lab", 306, 48, v.row ? (vi ? "nối tiếp nhau" : "in a row") : (vi ? "song song" : "side by side"), "start"));
       [[84, vi ? "độ dốc ở 400 K" : "slope at 400 K", m.warm], [130, vi ? "độ dốc ở 300 K" : "slope at 300 K", m.cold]].forEach(function (b) {
         out.push(text("num", 306, b[0], b[1], "start"), text("lab", 306, b[0] + 17, t.num(b[2], 0) + " kJ/mol", "start"));
       });
