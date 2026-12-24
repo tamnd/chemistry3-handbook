@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-filter-and-size from figs/A1/a1-09-filter-and-size.py, function papers; fig:grv-filter-size -->
-<metadata id="m3-figure">{"name": "a1-09-filter-and-size", "source": "figs/A1/a1-09-filter-and-size.py", "function": "papers", "labels": ["fig:grv-filter-size"], "sha256": "2a9a648a916cabd945f3a517b27335c8e7aa3c0a11cfdc0f79031b9dba6bafe8", "kind": "drawing", "alt": "Three papers with holes at one scale, and on each of them grains of 40, 10 and 1 micrometres. The fast paper with holes of 20 to 25 micrometres holds only the largest grain. The medium paper with 8 micrometres holds the two larger ones. The slow paper with 2 to 3 micrometres holds them too, and the smallest grain runs through all three."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-filter-and-size", "source": "figs/A1/a1-09-filter-and-size.py", "function": "papers", "labels": ["fig:grv-filter-size"], "sha256": "bb981fa1f2ac46f802fb5689afb49a4b5f0ae1b47717d9ddc6c48ca07078360a", "kind": "drawing", "alt": "Three papers with holes at one scale, and on each of them grains of 40, 10 and 1 micrometres. The fast paper with holes of 20 to 25 micrometres holds only the largest grain. The medium paper with 8 micrometres holds the two larger ones. The slow paper with 2 to 3 micrometres holds them too, and the smallest grain runs through all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
