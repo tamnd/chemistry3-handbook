@@ -1,0 +1,11 @@
+key: wikipediaabsoluteelectrode2026
+type: web
+title: "Absolute electrode potential"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Absolute_electrode_potential
+accessed: 2026-12-24
+open: true
+note: "The page was read for the definition, the recommended 4.44 V at 25 degrees Celsius, and the two ways to count the energy of the free electron."
+uses:
+  P7/14: "The definition of the absolute potential and the value 4.44 V."
