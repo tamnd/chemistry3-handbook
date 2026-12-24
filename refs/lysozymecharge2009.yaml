@@ -1,0 +1,16 @@
+key: lysozymecharge2009
+type: article
+authors: [Christoph Gögelein, Gerhard Nägele, Remco Tuinier, Thomas Gibaud, Anna Stradner, Peter Schurtenberger]
+title: "A simple patchy colloid model for the phase behavior of lysozyme dispersions"
+journal: Journal of Chemical Physics
+volume: 129
+number: 8
+year: 2008
+pages: "085102"
+doi: 10.1063/1.2951987
+url: https://arxiv.org/abs/0901.4916
+accessed: 2026-12-24
+open: true
+note: "The open copy was read. It says that lysozyme carries a net charge of 8 at pH 7.8, known from titrations, and names another paper for it."
+uses:
+  B1/03: "A measured charge of lysozyme."

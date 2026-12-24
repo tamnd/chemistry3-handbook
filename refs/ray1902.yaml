@@ -1,0 +1,12 @@
+key: ray1902
+type: book
+authors: [Prafulla Chandra Ray]
+title: "A History of Hindu Chemistry from the Earliest Times to the Middle of the Sixteenth Century A.D., volume I"
+publisher: "Williams and Norgate, London"
+year: 1902
+url: https://archive.org/details/historyofhinduch01rayp
+accessed: 2026-12-24
+open: true
+note: "We read the preface and parts of the introduction. Pages xxxiii and xxxiv, with the words of al-Biruni, were compared with the page images."
+uses:
+  F6/02: "What al-Biruni heard in India, the dates of Nagarjuna, and why Ray wrote the book."

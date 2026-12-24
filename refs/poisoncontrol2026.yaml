@@ -17,13 +17,17 @@ uses:
   A1/11: "First aid for the eye, in the labs with food colour."
   A1/12: "First aid for an eye, on the supervised page: water, and a call while the water runs."
   A2/05: "Rinse the eye at once and for at least 15 to 20 minutes, in the lab with red water."
+  B1/03: "First aid for vinegar in an eye, in the lab with milk."
+  F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
   F6/00: "Water in the eye for 15 to 20 minutes and a call, on the safety page."
+  F6/03: "First aid for the eye, in the lab with red cabbage."
   I1/02: "First aid for the eye, in the lab with salt crystals."
   I1/06: First aid for the eye, in the lab with an eggshell.
   I1/10: "First aid for the eye, in the lab with the fizzy cabbage."
-  F5/03: "First aid for the eye, in the lab with ten glasses of blue water."
   P3/02: "First aid for a grain in an eye, in the lab with sand."
   P4/11: "First aid for the eye, in the lab with yeast and peroxide."
+  P7/01: "First aid for the eye in the home lab."
+  P7/02: "First aid for salt water in an eye, in the lab with the stack of coins and foil."
   S1/09: First aid for a grain in an eye, in the lab with closed jars.
   S14/10: First aid when oil gets into an eye.
   S14/12: What to do when a grain or a drop gets into an eye in the home lab.

@@ -36,7 +36,7 @@ All changes push the surplus the same way: down. A line that only falls can pass
 The surplus of plus charge in 0.050 mol/L of citric acid, with no sodium, with 0.020 and with 0.100 mol/L. Each curve falls all the way and crosses zero once. The crossing is the pH.
 :::
 
-::: derivation der:spc-one-ph (The surplus only falls) {lean="none: a derivation on paper, from the weights of a mean"}
+::: derivation der:spc-one-ph (The surplus only falls)
 *The mean charge.* Let $h$ fall to $h/r$, with $r > 1$. The form that has lost $i$ protons has $h^i$ below the line in @eq:spc-terms, so its term $t_i$ is multiplied by $r^i$.
 
 Before the change the mean is $\bar{z}$. The distances from a mean, each multiplied by its term, add up to zero:
@@ -44,6 +44,10 @@ $$ \sum_i (i - \bar{z})\,t_i = 0 . $$
 After the change the terms are $r^i t_i$. Divide all of them by $r^{\bar{z}}$. This changes no share, and each term now has the factor $r^{\,i - \bar{z}}$. For a form above the old mean this factor is larger than 1, and for a form below it is smaller than 1. So the positive distances count for more than before and the negative ones for less. Their sum is now larger than zero, and this means that the new mean lies above $\bar{z}$.
 
 *The surplus.* When $h$ falls, $-\bar{z}\,c_\mathrm{T}$ falls, and so does $-K_\mathrm{w}/h$. The sodium stays. So $S$ falls at every step, and it is zero at one pH at most. For a large $h$ the surplus is positive. For a small $h$ the term $-K_\mathrm{w}/h$ makes it negative. Between them $S$ makes no jump, so there is exactly one such pH.
+:::
+
+::: lean der:spc-one-ph
+**A computer checked this.** Lean checked it for any number of acids in one glass, each with any number of protons, and for any amount of sodium or chloride. For each such mixture exactly one positive $h$ closes the account. The constants went in as they are, as positive numbers. How large they are in your lemonade, only a measurement can say.
 :::
 
 This is more than a comfort for people who like proofs. It tells you how to search. If the surplus at your guess is positive, the pH is higher. If it is negative, the pH is lower. You never have to ask in which direction to go, and you cannot get lost.
