@@ -2,7 +2,7 @@
 title: The staircase
 ---
 
-Heat a gas in a closed vessel. No piston moves, so all the energy stays with the molecules. The energy for one mole and one degree is $C_V$. It asks a simple question. *How many places are there in a molecule where energy can go?*
+In a laboratory a gas is heated in a closed vessel. The pressure goes up, and a weak vessel could burst, so this is no work for a kitchen. No piston moves, so all the energy stays with the molecules. The energy for one mole and one degree is $C_V$. It asks a simple question. *How many places are there in a molecule where energy can go?*
 
 ## Six samples {#sec:stp-six}
 

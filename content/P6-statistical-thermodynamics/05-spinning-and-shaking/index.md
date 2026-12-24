@@ -2,7 +2,7 @@
 title: Spinning and Shaking
 ---
 
-Take one mole of a gas in a closed vessel and warm it by one degree. Argon asks for 12.5 joules. Nitrogen asks for 20.8, and the vapour of iodine asks for 28.6. Hydrogen asks for 20.5 on a warm day. But at −220 °C the same hydrogen asks for 12.5, just as argon does. Why are there steps, and why does hydrogen go down one of them when it gets cold?
+Think of one mole of a gas in a closed vessel that gets warmer by one degree. Argon asks for 12.5 joules. Nitrogen asks for 20.8, and the vapour of iodine asks for 28.6. Hydrogen asks for 20.5 on a warm day. But at −220 °C the same hydrogen asks for 12.5, just as argon does. Why are there steps, and why does hydrogen go down one of them when it gets cold?
 
 ::: figure fig:stp-opening {fig=p6-05-opening-staircase width=1}
 The heat capacity of six samples at constant volume, as a staircase. Each stair is one $R$ higher than the one before. Beside each stair stands the motion that comes in there. Chlorine sits between two stairs.

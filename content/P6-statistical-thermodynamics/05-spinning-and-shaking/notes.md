@@ -40,4 +40,4 @@ The page of the catalog about carbon monoxide shows how a list of lines is made,
 2. Three waves of light tell you the heat capacity of a gas to one part in a thousand. Would you still pay for the heater? For which gases first?
 3. The same count is right for the gas and tells you that a *crystal* has a secret. Do you know another case where a good theory of one thing found something out about another thing?
 
-And one thing to do. Take clay of two colours and toothpicks. Build water, ammonia and methane. Let somebody close the eyes while you turn one of them. Can they tell afterwards if you did it? The number of turns that you can hide is the symmetry number, when you count the turn by nothing too.
+And one thing to do. Take clay of two colours and toothpicks. Build water, ammonia and methane. The ends of the toothpicks stick in the clay, and no child under six is in the room. Let somebody close the eyes while you turn one of them, and leave it on the table. Can they tell afterwards if you did it? The number of turns that you can hide is the symmetry number, when you count the turn by nothing too. At the end count the toothpicks and put them away.
