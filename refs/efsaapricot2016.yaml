@@ -1,0 +1,12 @@
+key: efsaapricot2016
+type: web
+authors: [European Food Safety Authority]
+title: "Apricot kernels pose risk of cyanide poisoning"
+publisher: "European Food Safety Authority"
+year: 2016
+url: "https://www.efsa.europa.eu/en/press/news/160427"
+accessed: 2026-12-24
+open: true
+note: "Raw kernels of apricots give a poison after they are eaten, and in extreme cases it kills."
+uses:
+  O2/01: "Why the lab has no kernels of apricots and no bitter almonds."
