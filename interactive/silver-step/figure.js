@@ -32,7 +32,7 @@ chbFigure("silver-step", (function () {
       for (i = 0; i <= 50; i += 10) out.push('<path class="tick" d="M' + X(i) + " " + Y0 + 'v4"/>', text("num", X(i), Y0 + 15, String(i)));
       for (p = 0; p <= 10; p += 2) out.push('<path class="grid" d="M' + X0 + " " + Y(p) + "L" + X1 + " " + Y(p) + '"/>', text("num", X0 - 6, Y(p) + 3.5, String(p), "end"));
       out.push('<path class="axis" d="M' + X0 + " " + Y(10) + "L" + X0 + " " + Y0 + "L" + X1 + " " + Y0 + '"/>');
-      out.push(text("lab", (X0 + X1) / 2, Y0 + 33, vi ? "bạc nitrat đã thêm, mL" : "silver nitrate added, mL"));
+      out.push(text("lab", (X0 + X1) / 2, Y0 + 33, vi ? "silver nitrate đã thêm, mL" : "silver nitrate added, mL"));
       [["pcl", BLUE, "pCl"], ["pag", RUST, "pAg"]].forEach(function (c) {
         var gone = [], rest = [], k, at;
         for (k = 1; k <= 500; k++) {

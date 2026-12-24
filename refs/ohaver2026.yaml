@@ -1,0 +1,12 @@
+key: ohaver2026
+type: web
+authors: [Tom O'Haver]
+title: "A Pragmatic Introduction to Signal Processing: Integration and Peak Area Measurement"
+publisher: University of Maryland
+year: 2026
+url: https://terpconnect.umd.edu/~toh/spectrum/Integration.html
+accessed: 2026-12-24
+open: true
+note: "The page has no year of its own that we saw; 2026 is the year in which we read it. We read the parts on the perpendicular drop, on the number of readings and on the floor."
+uses:
+  F5/06: "What the cut at the valley assumes, how many readings a bell needs, and that the floor is the hardest part."

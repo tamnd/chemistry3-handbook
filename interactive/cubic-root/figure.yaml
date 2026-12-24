@@ -2,7 +2,7 @@
 # they are equal at one pH. The reader sets the pKa and the concentration. The still picture is figs/P2/p2-08-cubic-root.py.
 inputs:
   - key: pk
-    label: {en: "pKa of the acid", vi: "pKa của axit"}
+    label: {en: "pKa of the acid", vi: "pKa của acid"}
     min: 0
     max: 12
     step: 0.01
@@ -32,10 +32,10 @@ say:
     vi: "Ít phân tử phân li. Công thức ngắn và kết quả chính xác khớp nhau ở chữ số thập phân thứ nhất."
   part:
     en: "A good part of the acid is split now, and the short formula is off. The crossing is still one point."
-    vi: "Bây giờ một phần đáng kể của axit đã phân li, và công thức ngắn bị sai. Giao điểm vẫn chỉ có một."
+    vi: "Bây giờ một phần đáng kể của acid đã phân li, và công thức ngắn bị sai. Giao điểm vẫn chỉ có một."
   water:
     en: "Most of the charge comes from the water itself. The acid hardly moves the pH."
-    vi: "Phần lớn điện tích đến từ chính nước. Axit hầu như không làm thay đổi pH."
+    vi: "Phần lớn điện tích đến từ chính nước. Acid hầu như không làm thay đổi pH."
 checks:
   - in: {pk: 4.76, x: -1}
     out: {ph: 2.882862536135044, split: 1.3095963661544991, short: 2.88, say: short}

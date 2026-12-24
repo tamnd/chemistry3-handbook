@@ -38,7 +38,7 @@ The pH of ethanoic acid with 0.10 mol/L. Above: the plus charge less the minus c
 
 ::: example ex:num-acetic (The pH without a shortcut)
 Ethanoic acid has $\mathrm{p}K_\mathrm{a} = 4.76$ [@iupac2026], so $K_\mathrm{a} = 1.738\times10^{-5}$. The first guess is pH 4, and this is $h = 10^{-4}$. The minus side is
-$$ \frac{1.738\times10^{-5} \times 0.10}{10^{-4} + 1.738\times10^{-5}} + \frac{10^{-14}}{10^{-4}} = \frac{1.738\times10^{-6}}{1.174\times10^{-4}} + 10^{-10} = 0.0148. $$
+$$ \frac{\qty{1.738e-5}{} \times \qty{0.10}{}}{10^{-4} + \qty{1.738e-5}{}} + \frac{10^{-14}}{10^{-4}} = \frac{\qty{1.738e-6}{}}{\qty{1.174e-4}{}} + 10^{-10} = \qty{0.0148}{}. $$
 The plus side is 0.0001. There is far too much minus, so pH 4 is too high. The root lies between 1 and 4, and the next guess is 2.5.
 
 @fig:num-halving-table has the first six guesses. Do the second, the third and the fourth yourself with a pocket calculator before you compare. The button $10^x$ turns the pH into $h$, and the hydroxide may be left out here, since it is a hundred million times smaller than the rest.

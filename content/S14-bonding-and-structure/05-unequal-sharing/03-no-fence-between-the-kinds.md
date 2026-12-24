@@ -16,7 +16,7 @@ You need one number to compare with. A whole plus and a whole minus, 100 pm apar
 *Measured.* HCl has 1.08 D [@nelson1967], and its nuclei are 127 pm apart.
 
 *Compare.* Suppose that a whole electron had moved from hydrogen to chlorine. Then the dipole moment would be
-$$ 4.80\ \mathrm{D} \times \frac{127}{100} = 6.1\ \mathrm{D}. $$
+$$ \qty{4.80}{}\ \mathrm{D} \times \frac{127}{100} = \qty{6.1}{}\ \mathrm{D}. $$
 
 *Divide.* $1.08 \div 6.1 = 0.18$. The molecule behaves as if 18 percent of an electron had moved.
 

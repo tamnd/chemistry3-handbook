@@ -38,7 +38,7 @@ A reaction can run when its Gibbs energy is negative. With $\Delta H$ and $\Delt
 $$ \Delta G = \Delta H - T\,\Delta S. $$
 
 The entropies of $\ce{CaO}$, $\ce{CO2}$ and $\ce{CaCO3}$ are 39.75, 213.74 and 92.9 J/(mol K). So
-$$ \Delta S = 39.75 + 213.74 - 92.9 = \qty{+160.6}{J/(mol.K)}. $$
+$$ \Delta S = \qty{39.75}{} + \qty{213.74}{} - \qty{92.9}{} = \qty{+160.6}{J/(mol.K)}. $$
 Nearly all of it is the gas. The two solids almost cancel.
 
 $\Delta G$ is zero when both terms are equal:
@@ -72,7 +72,7 @@ Magnesium carbonate falls apart a thousand degrees earlier than barium carbonate
 By how much less does the crystal of the *oxide* pay when you go from magnesium to barium? Go by way of the free ions. First the carbonate crystal comes apart. Then the free carbonate ion splits into an oxide ion and $\ce{CO2}$, and this step does not know the metal. Then the oxide crystal forms.
 
 The heat of the whole reaction rises from 100.6 to 269.3 kJ/mol, by 168.7. The first step becomes cheaper by 567.6, the 568 of @ex:ear-two-roads. The second stays the same. So the third must bring less, by
-$$ 567.6 + 168.7 = \qty{736.3}{kJ/mol}. $$
+$$ \qty{567.6}{} + \qty{168.7}{} = \qty{736.3}{kJ/mol}. $$
 
 Put it under the other anions: sulfate 500, carbonate 568, fluoride 604, hydroxide 668, oxide 736. The oxide loses most.
 :::
@@ -93,7 +93,7 @@ Cement is made from limestone and clay in a kiln, at a heat that drives off all 
 
 ::: example ex:ear-tonne-of-lime (The gas that is in the stone)
 How much carbon dioxide leaves for one tonne of lime? One mole of $\ce{CaO}$ is 56.08 g, and one mole of $\ce{CO2}$ is 44.01 g. So
-$$ \qty{1000}{kg} \times \frac{44.01}{56.08} = \qty{785}{kg}. $$
+$$ \qty{1000}{kg} \times \frac{\qty{44.01}{}}{\qty{56.08}{}} = \qty{785}{kg}. $$
 This comes out of the stone. It comes even if the kiln is heated by the sun, and the fuel adds more.
 :::
 

@@ -77,7 +77,7 @@ Với quy tắc 4, độ dốc ở các độ cao 0, 1, 2 và 4 là 0; 0,2; 0,4 
 :::
 
 ::: solution exr:req-test-it
-Quy tắc hàm hợp cho thừa số đứng trước: số mũ $-at^2/2$ có độ dốc $-at$. Vế phải của phương trình là $-a\,t$ nhân với hàm số, và đó là cùng một thứ.
+Quy tắc dây chuyền cho thừa số đứng trước: số mũ $-at^2/2$ có độ dốc $-at$. Vế phải của phương trình là $-a\,t$ nhân với hàm số, và đó là cùng một thứ.
 
 Vế trái có đơn vị mol/(L min) khi thời gian tính bằng phút. Ở vế phải có $a$, một thời gian và một nồng độ. Vậy $a$ phải tính bằng 1/min². Khi ấy số mũ là một con số không có đơn vị, đúng như phải thế.
 
