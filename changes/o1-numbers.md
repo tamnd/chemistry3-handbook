@@ -1,1 +1,0 @@
-- Fixed: The map of O1, Chapter 14, agrees with Chapters 9 to 13: way 8 goes by bromine and water and then a base, card 19 has 356 kJ/mol, and a new paragraph says what the sheet leaves out.

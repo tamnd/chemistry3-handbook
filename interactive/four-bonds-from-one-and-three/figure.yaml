@@ -1,0 +1,115 @@
+# F7, chapter 10. The sum of the orbital 2a1 of methane and of the three 1t2, each with the sign that you choose. The still picture is figs/F7/f7-10-four-bonds-from-one-and-three.py.
+# The share on a hydrogen atom is counted so that a whole bond has 1. The lengths of the clouds at the carbon atom are only a sketch.
+uses: space
+inputs:
+  - key: x
+    label: {en: "Orbital 1t₂ along x (−1 with minus, 0 without, 1 with plus)", vi: "Orbital 1t₂ dọc theo x (−1 dấu trừ, 0 không dùng, 1 dấu cộng)"}
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: y
+    label: {en: "Orbital 1t₂ along y (−1 with minus, 0 without, 1 with plus)", vi: "Orbital 1t₂ dọc theo y (−1 dấu trừ, 0 không dùng, 1 dấu cộng)"}
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: z
+    label: {en: "Orbital 1t₂ along z (−1 with minus, 0 without, 1 with plus)", vi: "Orbital 1t₂ dọc theo z (−1 dấu trừ, 0 không dùng, 1 dấu cộng)"}
+    min: -1
+    max: 1
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 16
+readout:
+  - key: one
+    label: {en: "Share on hydrogen atom 1", vi: "Phần ở nguyên tử hydro 1"}
+    digits: 2
+  - key: two
+    label: {en: "Share on hydrogen atom 2", vi: "Phần ở nguyên tử hydro 2"}
+    digits: 2
+  - key: three
+    label: {en: "Share on hydrogen atom 3", vi: "Phần ở nguyên tử hydro 3"}
+    digits: 2
+  - key: four
+    label: {en: "Share on hydrogen atom 4", vi: "Phần ở nguyên tử hydro 4"}
+    digits: 2
+say:
+  none:
+    en: "Only 2a₁ is there. All four hydrogen atoms have the same share."
+    vi: "Chỉ có 2a₁. Cả bốn nguyên tử hydro có phần như nhau."
+  few:
+    en: "The sum leans to one side, but it belongs to more than one hydrogen atom. Use all three."
+    vi: "Tổng nghiêng về một phía, nhưng nó thuộc về nhiều hơn một nguyên tử hydro. Hãy dùng cả ba."
+  bond:
+    en: "At one hydrogen atom all four agree, and at the other three they cancel. This is one bond."
+    vi: "Ở một nguyên tử hydro cả bốn đều cùng dấu, và ở ba nguyên tử kia chúng triệt tiêu nhau. Đây là một liên kết."
+  gap:
+    en: "These signs belong to no atom. The plus side points into a gap between three hydrogen atoms. Change one sign."
+    vi: "Các dấu này không thuộc về nguyên tử nào. Phía dương chỉ vào khoảng trống giữa ba nguyên tử hydro. Hãy đổi một dấu."
+checks:
+  - in: {x: -1, y: -1, z: -1, turn: 0, tilt: 0}
+    out: {one: -0.5, two: 0.5, three: 0.5, four: 0.5, say: gap}
+  - in: {x: -1, y: -1, z: 0, turn: 0, tilt: 0}
+    out: {one: -0.25, two: 0.25, three: 0.25, four: 0.75, say: few}
+  - in: {x: -1, y: -1, z: 1, turn: 0, tilt: 0}
+    out: {one: 0, two: 0, three: 0, four: 1, say: bond}
+  - in: {x: -1, y: 0, z: -1, turn: 0, tilt: 0}
+    out: {one: -0.25, two: 0.25, three: 0.75, four: 0.25, say: few}
+  - in: {x: -1, y: 0, z: 0, turn: 0, tilt: 0}
+    out: {one: 0, two: 0, three: 0.5, four: 0.5, say: few}
+  - in: {x: -1, y: 0, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.25, two: -0.25, three: 0.25, four: 0.75, say: few}
+  - in: {x: -1, y: 1, z: -1, turn: 0, tilt: 0}
+    out: {one: 0, two: 0, three: 1, four: 0, say: bond}
+  - in: {x: -1, y: 1, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.25, two: -0.25, three: 0.75, four: 0.25, say: few}
+  - in: {x: -1, y: 1, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.5, two: -0.5, three: 0.5, four: 0.5, say: gap}
+  - in: {x: 0, y: -1, z: -1, turn: 0, tilt: 0}
+    out: {one: -0.25, two: 0.75, three: 0.25, four: 0.25, say: few}
+  - in: {x: 0, y: -1, z: 0, turn: 0, tilt: 0}
+    out: {one: 0, two: 0.5, three: 0, four: 0.5, say: few}
+  - in: {x: 0, y: -1, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.25, two: 0.25, three: -0.25, four: 0.75, say: few}
+  - in: {x: 0, y: 0, z: -1, turn: 0, tilt: 0}
+    out: {one: 0, two: 0.5, three: 0.5, four: 0, say: few}
+  - in: {x: 0, y: 0, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.25, two: 0.25, three: 0.25, four: 0.25, say: none}
+  - in: {x: 0, y: 0, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.5, two: 0, three: 0, four: 0.5, say: few}
+  - in: {x: 0, y: 1, z: -1, turn: 0, tilt: 0}
+    out: {one: 0.25, two: 0.25, three: 0.75, four: -0.25, say: few}
+  - in: {x: 0, y: 1, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.5, two: 0, three: 0.5, four: 0, say: few}
+  - in: {x: 0, y: 1, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.75, two: -0.25, three: 0.25, four: 0.25, say: few}
+  - in: {x: 1, y: -1, z: -1, turn: 0, tilt: 0}
+    out: {one: 0, two: 1, three: 0, four: 0, say: bond}
+  - in: {x: 1, y: -1, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.25, two: 0.75, three: -0.25, four: 0.25, say: few}
+  - in: {x: 1, y: -1, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.5, two: 0.5, three: -0.5, four: 0.5, say: gap}
+  - in: {x: 1, y: 0, z: -1, turn: 0, tilt: 0}
+    out: {one: 0.25, two: 0.75, three: 0.25, four: -0.25, say: few}
+  - in: {x: 1, y: 0, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.5, two: 0.5, three: 0, four: 0, say: few}
+  - in: {x: 1, y: 0, z: 1, turn: 0, tilt: 0}
+    out: {one: 0.75, two: 0.25, three: -0.25, four: 0.25, say: few}
+  - in: {x: 1, y: 1, z: -1, turn: 0, tilt: 0}
+    out: {one: 0.5, two: 0.5, three: 0.5, four: -0.5, say: gap}
+  - in: {x: 1, y: 1, z: 0, turn: 0, tilt: 0}
+    out: {one: 0.75, two: 0.25, three: 0.25, four: -0.25, say: few}
+  - in: {x: 1, y: 1, z: 1, turn: 0, tilt: 0}
+    out: {one: 1, two: 0, three: 0, four: 0, say: bond}

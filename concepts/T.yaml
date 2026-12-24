@@ -147,7 +147,7 @@
   term:
     en: relative humidity
     vi: độ ẩm tương đối
-  home: T1/06-gases-liquids-and-vapour-pressure
+  home: T1/06-gases-liquids-and-vapour-pressure/04-water-in-the-air
   prerequisites: [vapour-pressure]
 - id: humidity-ratio
   term:
@@ -155,7 +155,7 @@
     vi: dung ẩm
   forms:
     en: [humidity ratios]
-  home: T1/06-gases-liquids-and-vapour-pressure
+  home: T1/06-gases-liquids-and-vapour-pressure/04-water-in-the-air
   prerequisites: [relative-humidity]
 - id: dew-point
   term:
@@ -163,7 +163,7 @@
     vi: điểm sương
   forms:
     en: [dew points]
-  home: T1/06-gases-liquids-and-vapour-pressure
+  home: T1/06-gases-liquids-and-vapour-pressure/05-the-dew-point
   prerequisites: [relative-humidity]
 - id: bubble-point
   term:
@@ -223,7 +223,7 @@
     vi: nhiệt trị
   forms:
     en: [heating values]
-  home: T1/09-energy-with-reactions
+  home: T1/09-energy-with-reactions/02-two-heating-values
   prerequisites: [enthalpy-of-formation]
 - id: adiabatic-flame-temperature
   term:
@@ -231,7 +231,7 @@
     vi: nhiệt độ ngọn lửa đoạn nhiệt
   forms:
     en: [adiabatic flame temperatures]
-  home: T1/09-energy-with-reactions
+  home: T1/09-energy-with-reactions/04-how-hot-can-a-flame-be
   prerequisites: [heating-value, energy-balance]
 - id: mean-time-in-a-tank
   term:

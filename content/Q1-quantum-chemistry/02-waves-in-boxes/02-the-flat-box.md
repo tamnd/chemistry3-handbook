@@ -94,9 +94,9 @@ The first part is what a ball would give that rolls to and fro: a piece of one t
 How likely is the middle third of the box? Here $a = L/3$ and $b = 2L/3$.
 
 For $j = 1$ the two sines are those of 240° and 120°, which are $-0.866$ and $0.866$. So
-$$ P_1 = \frac{1}{3} + \frac{1.7321}{2\pi} = \qty{0.609}{}. $$
+$$ P_1 = \frac{1}{3} + \frac{\qty{1.7321}{}}{2\pi} = \qty{0.609}{}. $$
 For $j = 2$ they are the sines of 480° and 240°, which are $0.866$ and $-0.866$:
-$$ P_2 = \frac{1}{3} - \frac{1.7321}{4\pi} = \qty{0.196}{}. $$
+$$ P_2 = \frac{1}{3} - \frac{\qty{1.7321}{}}{4\pi} = \qty{0.196}{}. $$
 :::
 
 In the lowest state the electron is in the middle third in six of ten tries. In the second state the middle is a node, and it is there in only two of ten. @fig:box-chance-in-a-window lets you put the window where you like.

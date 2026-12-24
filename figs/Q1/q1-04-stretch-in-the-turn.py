@@ -17,7 +17,7 @@ assert round(START, 3) == 115271.936 and round(SLOPE, 5) == -0.73395 and abs(Y -
 def straight(c):
     page(c, MOST, H)
     f = frame(c, (0, 70), (115215, 115282), (2.0, 0.95, 10.8, 5.85))
-    f.axes("(J+1)^2", r"\nu/(J+1)", "", r"\mathrm{MHz}", xticks=(0, 10, 20, 30, 40, 50, 60, 70), yticks=(115220, 115240, 115260, 115280), yticklabels=["115,220", "115,240", "115,260", "115,280"], over=(0.15, 0.25))
+    f.axes("(J+1)^2", r"\nu/(J+1)", "", r"\mathrm{MHz}", xticks=(0, 10, 20, 30, 40, 50, 60, 70), yticks=(115220, 115240, 115260, 115280), yticklabels=["115{,}220", "115{,}240", "115{,}260", "115{,}280"], over=(0.15, 0.25))
     c.segment(f(0, START), f(70, START + 70 * SLOPE), color=GREY, width=1.3)
     for x, y in zip(X, Y):
         c.circle(f(x, y), 0.09, n=30, color=TOTAL, fill=TOTAL)

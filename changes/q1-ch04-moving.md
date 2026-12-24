@@ -1,1 +1,0 @@
-- Added: four moving figures in Q1 Chapter 4. Climb the ladder of a spring to level 30, swap the nuclei of a hydrogen molecule, turn the functions on a ball, and warm carbon monoxide from 10 K to 1,000 K.
