@@ -91,7 +91,7 @@ Now we can go back to the shelf. The two jars hold nearly the same thing.
 A large study of 490 honeys found, on average, 17.2 % water, 38.2 % fructose, 31.3 % glucose, 7.3 % of maltose and its relatives, and only 1.3 % sucrose [@white1962]. The sucrose of the flowers is cut almost to the end. So honey is a syrup of cut sugar that was made by bees. Is it another thing than the syrup of the baker? For the light and for carbon 1 it is not. It has a little more in it, acids and scents and traces of enzymes, and that is why it tastes of a meadow.
 
 ::: figure fig:sug-honey-turn {fig=o2-13-honey-jar-turn width=1 interactive=honey-jar-turn}
-Sucrose, and next to it glucose and fructose, the two halves. Turn them and find the oxygen atom that was in the middle. On which of the two halves is it now? You cannot say, because water has brought another one.
+Sucrose, and next to it glucose and fructose, the two halves. Turn them and find the oxygen atom that was in the middle. On which of the two halves is it now? The drawing does not tell you, because water has brought another one, and the two look alike.
 :::
 
 What goes hard is the glucose. Fructose loves water and keeps it. It is the most soluble of the common sugars, and it takes moisture from the air [@wikipediafructose2026]. Glucose is much less soluble, and there is far more of it in honey than the little water can hold. So it should come out as crystals. But it must first find its place in a crystal, in a liquid as thick as tar and full of other molecules that do not fit. This takes months.

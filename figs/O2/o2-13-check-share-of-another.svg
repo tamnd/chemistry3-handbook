@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
 <!-- figure o2-13-check-share-of-another from figs/O2/o2-13-check-share-of-another.py, function share; fig:sug-check-share -->
-<metadata id="m3-figure">{"name": "o2-13-check-share-of-another", "source": "figs/O2/o2-13-check-share-of-another.py", "function": "share", "labels": ["fig:sug-check-share"], "sha256": "8d476f600c39c8fa9adef28fb04e6abd4b23ce5cfd21945c46a687459c9217e0", "kind": "graph", "alt": "A ruler. Its left end is pure β-mannose at -17.0 and its right end is pure α-mannose at +29.3. A green mark stands at +14.2, nearer to the right end. A thicker line shows the zero."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-check-share-of-another", "source": "figs/O2/o2-13-check-share-of-another.py", "function": "share", "labels": ["fig:sug-check-share"], "sha256": "cd99920f519bc84ec5eb0088bd99d3e9107ebcdbd74798f367cb412966136d02", "kind": "graph", "alt": "A ruler. Its left end is pure β-mannose at -17.0 and its right end is pure α-mannose at +29.3. A green mark stands at +14.2, nearer to the right end. A thicker line shows the zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

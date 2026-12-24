@@ -14,7 +14,7 @@ def sides(c):
     for x, form, colour, words in ((3.4, "a", ALPHA, "α: the OH of carbon 1 is down"), (10.05, "b", BETA, "β: the OH of carbon 1 is up")):
         panel(c, x - 3.25, 0.1, x + 3.25, 6.85)
         heading(c, x, 6.4, words, colour)
-        Flat(c, x, 4.6, "glc", form, 1.0, colours={1: colour})
-        Chair(c, x, 1.7, "glc", form, 1.0, colours={1: colour})
-    say(c, 3.4, 0.4, "upright in the chair")
-    say(c, 10.05, 0.4, "outward in the chair")
+        Flat(c, x, 4.65, "glc", form, 1.0, colours={1: colour})
+        Chair(c, x, 1.85, "glc", form, 1.0, colours={1: colour})
+    say(c, 3.4, 0.33, "upright in the chair")
+    say(c, 10.05, 0.33, "outward in the chair")

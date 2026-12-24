@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-13-three-views-glucose from figs/O2/o2-13-three-views-glucose.py, function views; fig:sug-three-views -->
-<metadata id="m3-figure">{"name": "o2-13-three-views-glucose", "source": "figs/O2/o2-13-three-views-glucose.py", "function": "views", "labels": ["fig:sug-three-views"], "sha256": "a8a08a575b9cf73b5f6f86a8058b4845d9f98c943c64b326bc422a43c7938c82", "kind": "three-views", "alt": "Three fields. What you see: a spoon with white crystals over a glass of water. What the molecules do: many closed rings in water and one open chain among them. What we write: a ring with OH down, below it the open chain, below it a ring with OH up, with arrows both ways."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-three-views-glucose", "source": "figs/O2/o2-13-three-views-glucose.py", "function": "views", "labels": ["fig:sug-three-views"], "sha256": "469bc2ca11d0737632b799232337ace025d1229b62132c8a311bdc93a502d3e7", "kind": "three-views", "alt": "Three fields. What you see: a spoon with white crystals over a glass of water. What the molecules do: many closed rings in water and one open chain among them. What we write: a ring with OH down, below it the open chain, below it a ring with OH up, with arrows both ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

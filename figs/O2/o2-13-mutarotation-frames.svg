@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-13-mutarotation-frames from figs/O2/o2-13-mutarotation-frames.py, function frames; fig:sug-frames -->
-<metadata id="m3-figure">{"name": "o2-13-mutarotation-frames", "source": "figs/O2/o2-13-mutarotation-frames.py", "function": "frames", "labels": ["fig:sug-frames"], "sha256": "d917ff7a2609ebc248fed7027edf07a0409e9ce8eb018e251393cc631962a37f", "kind": "structure", "alt": "Three frames. 1, open: the α ring with OH down at carbon 1. One arrow goes from the ring bond to the ring oxygen atom, which gets a grey proton. 2, turn: the open chain. The C=O points down, a dotted copy points up, and a curved arrow goes from one to the other. 3, close: the β ring with OH up at carbon 1."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-mutarotation-frames", "source": "figs/O2/o2-13-mutarotation-frames.py", "function": "frames", "labels": ["fig:sug-frames"], "sha256": "c6691a930fb65c1eca64b7559e05967a1802dcb1d863053bcdee377ad4d57403", "kind": "structure", "alt": "Three frames. 1, open: the α ring with OH down at carbon 1. One arrow goes from the ring bond to the ring oxygen atom, which gets a grey proton. 2, turn: the open chain. The C=O points down, a dotted copy points up, and a curved arrow goes from one to the other. 3, close: the β ring with OH up at carbon 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

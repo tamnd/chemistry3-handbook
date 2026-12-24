@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure o2-13-check-count-the-rim from figs/O2/o2-13-check-count-the-rim.py, function check; fig:sug-check-rim -->
-<metadata id="m3-figure">{"name": "o2-13-check-count-the-rim", "source": "figs/O2/o2-13-check-count-the-rim.py", "function": "check", "labels": ["fig:sug-check-rim"], "sha256": "dfd40936b653bdbad40ebb2643e3479380f4cc987f07e6188f58f60649f908bd", "kind": "structure", "alt": "Three chairs, A, B and C, each with the oxygen atom at the back right and a CH2OH at the back left. In A the OH groups of carbon 2 and carbon 4 stand up. In B no group stands up. In C the OH of carbon 4 stands up."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-check-count-the-rim", "source": "figs/O2/o2-13-check-count-the-rim.py", "function": "check", "labels": ["fig:sug-check-rim"], "sha256": "070a93d3d8b7665c27f7e5913357bf67ef4c4842426fd0125e7c2ac1a312ed9e", "kind": "structure", "alt": "Three chairs, A, B and C, each with the oxygen atom at the back right and a CH2OH at the back left. In A the OH groups of carbon 2 and carbon 4 stand up. In B no group stands up. In C the OH of carbon 4 stands up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

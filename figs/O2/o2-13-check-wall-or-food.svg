@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-13-check-wall-or-food from figs/O2/o2-13-check-wall-or-food.py, function check; fig:sug-check-wall -->
-<metadata id="m3-figure">{"name": "o2-13-check-wall-or-food", "source": "figs/O2/o2-13-check-wall-or-food.py", "function": "check", "labels": ["fig:sug-check-wall"], "sha256": "1f488aeb9b8eb0416a1be872b015f18ab0a34888f28698161b2ead1cbaa30885", "kind": "structure", "alt": "Three pieces of chains, A, B and C, each with two rings. In A and in B the oxygen atom between the rings is above, and every second ring is turned over. In B carbon 2 has a group NHCOCH3 in place of OH. In C the oxygen atom is below, and both rings stand the same way up."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-check-wall-or-food", "source": "figs/O2/o2-13-check-wall-or-food.py", "function": "check", "labels": ["fig:sug-check-wall"], "sha256": "1814816d5c1e5710d7daf75f12765c12c3f14452d15c347d3280fdf7fee3cad2", "kind": "structure", "alt": "Three pieces of chains, A, B and C, each with two rings. In A and in B the oxygen atom between the rings is above, and every second ring is turned over. In B carbon 2 has a group NHCOCH3 in place of OH. In C the oxygen atom is below, and both rings stand the same way up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

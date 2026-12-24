@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-13-chain-to-ring from figs/O2/o2-13-chain-to-ring.py, function close; fig:sug-chain-to-ring -->
-<metadata id="m3-figure">{"name": "o2-13-chain-to-ring", "source": "figs/O2/o2-13-chain-to-ring.py", "function": "close", "labels": ["fig:sug-chain-to-ring"], "sha256": "7a80ee51246826666aad6751de6fe96b470a55e84c336ee82893d1a530c7e694", "kind": "structure", "alt": "Three drawings. In the first a bent chain has an OH at carbon 5 and a C=O at carbon 1. One arrow goes from the pair of this oxygen atom to carbon 1, and one from the C=O to its oxygen atom. In the second the ring is closed, with a plus at the ring oxygen atom and a minus at the other. In the third a proton has moved, and carbon 1 has an OH."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-chain-to-ring", "source": "figs/O2/o2-13-chain-to-ring.py", "function": "close", "labels": ["fig:sug-chain-to-ring"], "sha256": "fe58576e8fd716195bfabc9b1d01e553288fb04daeb8045f693a1dd523366284", "kind": "structure", "alt": "Three drawings. In the first a bent chain has an OH at carbon 5 and a C=O at carbon 1. One arrow goes from the pair of this oxygen atom to carbon 1, and one from the C=O to its oxygen atom. In the second the ring is closed, with a plus at the ring oxygen atom and a minus at the other. In the third a proton has moved, and carbon 1 has an OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

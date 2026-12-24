@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-13-find-c1 from figs/O2/o2-13-find-c1.py, function find; fig:sug-find-c1 -->
-<metadata id="m3-figure">{"name": "o2-13-find-c1", "source": "figs/O2/o2-13-find-c1.py", "function": "find", "labels": ["fig:sug-find-c1"], "sha256": "1d8b8983195d9e8577a61a812762c601ef6f530091ddf84c99128e78d40b0794", "kind": "structure", "alt": "Three rings with the number of oxygen atoms beside each corner. In a flat ring of glucose the corners have 1, 1, 1, 1 and at the right end 2. In a chair of galactose it is the same. In the last ring, which is turned over, the corner with 2 is at the right end again, and CH2OH points down."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-find-c1", "source": "figs/O2/o2-13-find-c1.py", "function": "find", "labels": ["fig:sug-find-c1"], "sha256": "07f2d1d249910136cae814117f27541381da506e559d875087401ca32f498696", "kind": "structure", "alt": "Three rings with the number of oxygen atoms beside each corner. In a flat ring of glucose the corners have 1, 1, 1, 1 and at the right end 2. In a chair of galactose it is the same. In the last ring, which is turned over, the corner with 2 is at the right end again, and CH2OH points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

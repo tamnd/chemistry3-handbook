@@ -13,7 +13,8 @@ import numpy as np
 from _o2 import CENTRE, IN, OUT, STRUT, TRAFFIC, WRONG, page, tint
 from _o2 import bent as _bent
 
-from chb.figlib import elements
+from chb import molecule as mo
+from chb.figlib import elements, models
 from chb.figlib.molecules import _write
 from chb.figlib.tikz import FILL
 
@@ -206,12 +207,22 @@ class Flat(Sugar):
                 else:
                     c.segment(self[k], q, color=colour or "ink", width=1.0)
         if numbers:
-            for k in self.ring[1:]:
-                q0 = s * flat[self.ring.index(k)]
-                side, level = np.sign(q0[0]), np.sign(q0[1])
-                m = self[k] + ((-0.25 * side, -0.02) if abs(q0[1]) < 0.3 else (0.2 * side, 0.2 * level) if s * q0[1] < 0 else (-0.17 * side, -0.2 * level))
-                number(c, m, k, CENTRE if k == self.first else "mutedtext")
+            self.put_numbers({k: k for k in self.ring[1:]})
             self._six()
+
+    def put_numbers(self, names):
+        """names gives for a corner the number that is written there."""
+        for k, n in names.items():
+            q0 = self[k] - self.o
+            side, level = np.sign(q0[0]), np.sign(q0[1])
+            inner = self.two[k][0 if q0[1] < 0 else 1] if self.s * self.su > 0 else self.two[k][1 if q0[1] < 0 else 0]
+            if abs(q0[1]) < 0.2:
+                d = (-0.25 * side, -0.02)
+            elif q0[1] < 0:
+                d = (0.2 * side, 0.2 * level)
+            else:
+                d = (-0.17 * side, -0.2 * level) if not inner else (0.0, 0.25)
+            number(self.c, self[k] + d, n, CENTRE if n == self.first else "mutedtext")
 
 
 INSIDE = ((0, 0), (-0.2, 0.22), (0.16, 0.18), (0.2, 0.19), (0.2, -0.16), (0.0, -0.25))          # the way from a corner of the chair to its number
@@ -586,6 +597,24 @@ def jar(c, x, y, w=2.6, h=3.0, level=0.72, fill=HONEY, lid=None, grains=0, seed=
     specks(c, (a + 0.2, y + 0.2, b - 0.2, top - 0.12), grains, seed)
 
 
+def tile(c, p, r=0.42, turn=0.0, colour=GREY, fill="white", o=None, width=1.3, sides=6):
+    """A ring as a small tile. o is the number of the corner with the oxygen atom."""
+    q = [np.asarray(p, float) + r * polar(turn + 360 / sides * k) for k in range(sides)]
+    c.polygon(q, color=colour, width=width, fill=fill)
+    if o is not None:
+        c.circle(q[o], 0.2 * r + 0.02, color="ink", width=0.4, fill=elements.colour("O"))
+    return q
+
+
+def key(c, x, y, letter, colour, s=1.0):
+    """A key with a letter in its bow."""
+    c.segment((x + 0.3 * s, y), (x + 1.15 * s, y), color=colour, width=2.4)
+    for d in (0.8, 1.05):
+        c.segment((x + d * s, y), (x + d * s, y - 0.2 * s), color=colour, width=2.0)
+    c.circle((x, y), 0.3 * s, color=colour, width=2.0, fill="white")
+    c.text((x, y), letter, color=colour)
+
+
 def oval(c, p, a, b, colour=GREY, width=1.0, fill=None, turn=0.0):
     """An ellipse with the half axes a and b."""
     t, w = np.linspace(0, 2 * np.pi, 49)[:-1], math.radians(turn)
@@ -607,5 +636,151 @@ def specks(c, box, n, seed=3, r=(0.05, 0.11), fill="white"):
             c.polygon([p + polar(a + d, s * k) for d, k in ((0, 1.3), (70, 0.9), (180, 1.3), (250, 0.9))], color=GREY, width=0.35, fill=fill)
 
 
-__all__ = ["ALPHA", "BETA", "CENTRE", "CM", "Chair", "Flat", "Frame", "GREY", "HONEY", "IN", "OUT", "Open", "SUGARS", "SYRUP", "Skeleton", "WRONG", "arrow", "bent", "both_ways", "bridge", "charge", "disc", "door", "dots", "fit",
-           "group", "heading", "jar", "ladder", "lock", "minus", "number", "oval", "page", "pair", "panel", "polar", "readings", "ruler", "say", "specks", "stop", "tag", "tie", "tint", "wedge"]
+__all__ = ["ALPHA", "BETA", "CENTRE", "CM", "Chair", "Flat", "Frame", "GREY", "HONEY", "IN", "OUT", "Open", "SUGARS", "SYRUP", "Skeleton", "WRONG", "arrow",
+           "bent", "BONDS", "between", "both_ways", "bridge", "charge", "cut_sucrose", "disc", "door", "dots", "fit", "group", "heading", "jar", "key",
+           "ladder", "lock", "minus", "number", "oval", "page", "pair", "panel", "part", "polar", "readings", "rings_round", "ruler", "say", "solid",
+           "specks", "stop", "tag", "tie", "tile", "tint", "wedge"]
+
+
+# ---------------------------------------------------------------------------------------------------------------- in space, and between two drawings
+def solid(name):
+    """The record of a molecule as (molecule with all its H atoms, places in angstroms), turned so that the middle plane of its first ring of six lies level and
+    the ring oxygen atom is at the back. For a sugar with the numbers going round clockwise from above, above is up. Gives also the atoms of the ring: O and carbon 1 to 5."""
+    full, places = mo.solid(mo.load(str(Path(__file__).resolve().parents[2] / "structures" / f"{name}.yaml")))
+    p = np.asarray(places, float)
+    ring = ring_of(full)
+    mid = p[ring].mean(axis=0)
+    up = sum(np.cross(p[ring[k]] - mid, p[ring[(k + 1) % 6]] - mid) for k in range(6))
+    up = -up / np.linalg.norm(up)                                              # clockwise from above
+    back = p[ring[0]] - mid
+    back = back - back @ up * up
+    back /= np.linalg.norm(back)
+    right = np.cross(up, -back)
+    return full, np.stack([(p - mid) @ right, (p - mid) @ up, -(p - mid) @ back], axis=1), ring
+
+
+def ring_of(full):
+    """The atoms of the ring of six with one oxygen atom: O, then carbon 1 (it has two oxygen atoms) to carbon 5."""
+    sym = [a.symbol for a in full.atoms]
+    for o in (i for i, s in enumerate(sym) if s == "O"):
+        for first in full._near(o):
+            if sum(sym[j] == "O" for j in full._near(first)) != 2:
+                continue
+            ways = [[first]]
+            while ways:
+                w = ways.pop()
+                if len(w) == 5:
+                    if o in full._near(w[-1]):
+                        return [o, *w]
+                    continue
+                ways += [[*w, j] for j in full._near(w[-1]) if sym[j] == "C" and j not in w]
+    raise ValueError("no ring of six with one oxygen atom")
+
+
+def part(full, places, keep, add=None):
+    """Some atoms of a molecule as a molecule of their own. add = (atom of keep, atom outside): one more H atom in the direction of the bond that was cut."""
+    keep = list(keep)
+    new = {i: k for k, i in enumerate(keep)}
+    atoms, xyz = [full.atoms[i] for i in keep], [places[i] for i in keep]
+    bonds = [mo.Bond(new[b.a], new[b.b], b.order) for b in full.bonds if b.a in new and b.b in new]
+    if add:
+        i, j = add
+        u = places[j] - places[i]
+        bonds.append(mo.Bond(new[i], len(atoms)))
+        atoms.append(mo.Atom("H"))
+        xyz.append(places[i] + 0.97 * u / np.linalg.norm(u))
+    xyz = np.array(xyz)
+    heavy = [k for k, a in enumerate(atoms) if a.symbol != "H"]
+    return mo.Molecule("", atoms, bonds, record={"space": {"xyz": (xyz - (xyz[heavy].min(axis=0) + xyz[heavy].max(axis=0)) / 2).tolist()}})
+
+
+def cut_sucrose():
+    """Sucrose and its two halves as they sit in it, moved apart. The oxygen atom between them is in both halves, and each has a new H atom on it. For each molecule
+    comes the number of this oxygen atom and those of the carbon atoms that hold two oxygen atoms."""
+    full, p, ring = solid("sucrose")
+    sym = [a.symbol for a in full.atoms]
+    c1 = ring[1]
+    mid = next(o for o in full._near(c1) if sym[o] == "O" and o != ring[0])
+    c2 = next(j for j in full._near(mid) if j != c1)
+
+    def side(start):
+        seen, todo = {mid}, [start]
+        while todo:
+            i = todo.pop()
+            if i not in seen:
+                seen.add(i)
+                todo += [j for j in full._near(i) if j not in seen]
+        return sorted(seen)
+
+    glucose, fructose = side(c1), side(c2)
+    whole = part(full, p, range(len(sym)))
+    return [(whole, [mid], [c1, c2]), (part(full, p, glucose, (mid, c2)), [glucose.index(mid)], [glucose.index(c1)]),
+            (part(full, p, fructose, (mid, c1)), [fructose.index(mid)], [fructose.index(c2)])]
+
+
+def rings_round(c, mol, marks, turn, tilt, scale, at, colour):
+    """A ring round each marked atom of a molecule in space."""
+    _, places = mo.solid(mol)
+    for i in marks:
+        q = models.view(places[i], turn, tilt)
+        f = 14 / (14 - q[2])
+        c.circle(np.asarray(at) + scale * f * np.asarray(q[:2]), 0.44 * scale * f, color=colour, width=1.8)
+
+
+def stages():
+    """The four drawings of β-glucose as places of the same atoms, with a bond of the ring as the length 1 or nearly so: ladder, flat ring, chair, skeleton.
+    1 to 6 are the carbon atoms, "O" is the oxygen atom of the ring, and "a" to "d" are those of carbon 1 to 4."""
+    class Nothing:
+        def __getattr__(self, name):
+            return lambda *a, **k: None
+
+    names = {1: "a", 2: "b", 3: "c", 4: "d", 5: 6}
+    ladder_at = {k: np.array([0.0, 2.52 - 0.72 * k]) for k in range(1, 7)}
+    arms = {"a": ladder_at[1] + (0.5, 0.42), **{n: ladder_at[k] + (0.68 * s, 0) for k, n, s in ((2, "b", 1), (3, "c", -1), (4, "d", 1), (5, "O", 1))}}
+    beside = {1: (0.3, -0.06), 2: (-0.27, 0), 3: (0.27, 0), 4: (-0.27, 0), 5: (-0.27, 0)}
+    out = [({**ladder_at, **arms}, beside)]
+    flat_beside = {1: (0.25, -0.16), 2: (-0.05, 0.25), 3: (0, -0.27), 4: (-0.22, 0.14), 5: (-0.26, 0.07)}
+    for kind, size, near in ((Flat, 1.15, flat_beside), (Chair, 1.1, {**{k: INSIDE[k] for k in range(2, 6)}, 1: (0.08, -0.28)}), (Skeleton, 1.05, None)):
+        r = kind(Nothing(), 0, 0, "glc", "b", size, mark=False)
+        at = {**r.at, **{names[k]: q for (k, way), q in r.tip.items() if r.two[k][0 if way == "up" else 1]}}
+        out.append((at, near or {**{k: -0.32 * at[k] for k in range(2, 6)}, 1: np.array([0, -0.32])}))
+    return out
+
+
+BONDS = ((1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (5, "O"), (1, "a"), (2, "b"), (3, "c"), (4, "d"))
+
+
+def curl():
+    """For each bond of BONDS its length and its angle in the ladder and in the flat ring. The chain curls clockwise, and so do O3 and carbon 6."""
+    (a, _), (b, _) = stages()[:2]
+    out = []
+    for i, j in BONDS:
+        (l0, a0), (l1, a1) = ((np.hypot(*(s[j] - s[i])), math.degrees(math.atan2(*(s[j] - s[i])[::-1]))) for s in (a, b))
+        if j == "c":
+            a0 = -180.0
+        if j in (2, 3, 4, 5, 6, "c"):
+            while a1 > a0:
+                a1 -= 360
+        out.append((l0, a0, l1, a1))
+    return out
+
+
+def between(t):
+    """The places at the step t, from 0 (ladder) to 3 (skeleton), and the ways from the carbon atoms to their numbers. In the first step the chain curls: each bond
+    turns, so what was right goes down. At 0.65 the chain is a C, and then carbon 5 turns: its OH comes up and carbon 6 goes out of the way."""
+    s = stages()
+    k = min(int(t), 2)
+    w = t - k
+    f = w if k else min(w / 0.65, 1)
+    near = {n: (1 - f) * np.array(s[k][1][n]) + f * np.array(s[k + 1][1][n]) for n in range(1, 6)}
+    if k:
+        return {n: (1 - w) * s[k][0][n] + w * s[k + 1][0][n] for n in s[k][0]}, near
+    at = {1: np.zeros(2)}
+    u, v = min(w / 0.65, 1), max((w - 0.65) / 0.35, 0)
+    for (i, j), (l0, a0, l1, a1) in zip(BONDS, curl(), strict=True):
+        way = {"O": -45.0, 6: -330.0}.get(j, a1)
+        far = (1 - v) * l0 + v * l1 if j == "O" else (1 - u) * l0 + u * l1
+        at[j] = at[i] + far * polar((1 - u) * a0 + u * way + v * (a1 - way))
+    ends = [np.mean([x[n] for n in range(1, 6)], axis=0) for x in (s[0][0], s[1][0])]
+    move = (1 - w) * ends[0] + w * ends[1] - np.mean([at[n] for n in range(1, 6)], axis=0)
+    return {n: q + move for n, q in at.items()}, near

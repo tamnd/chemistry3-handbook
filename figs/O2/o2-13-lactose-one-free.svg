@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o2-13-lactose-one-free from figs/O2/o2-13-lactose-one-free.py, function lactose; fig:sug-lactose -->
-<metadata id="m3-figure">{"name": "o2-13-lactose-one-free", "source": "figs/O2/o2-13-lactose-one-free.py", "function": "lactose", "labels": ["fig:sug-lactose"], "sha256": "bbb5354e3fa2142c8a52c805d00e4a60d43a1318b56603a44a6e2c24dd844a8b", "kind": "structure", "alt": "Lactose. At the left a ring of galactose, at the right a ring of glucose that is turned over. An oxygen atom above joins carbon 1 of galactose with carbon 4 of glucose. A closed lock stands beside carbon 1 of galactose, and an open lock beside carbon 1 of glucose, which has an OH."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-lactose-one-free", "source": "figs/O2/o2-13-lactose-one-free.py", "function": "lactose", "labels": ["fig:sug-lactose"], "sha256": "74958d5707c673f49cef8882cda313efb9655cde6623f3237c98adb58f9a214d", "kind": "structure", "alt": "Lactose. At the left a ring of galactose, at the right a ring of glucose that is turned over. An oxygen atom above joins carbon 1 of galactose with carbon 4 of glucose. A closed lock stands beside carbon 1 of galactose, and an open lock beside carbon 1 of glucose, which has an OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -212,7 +212,7 @@
 <use xlink:href="#glyph-2-1" x="251.827" y="62.046"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-2-2" x="229.429" y="62.014"/>
+<use xlink:href="#glyph-2-2" x="224.735" y="49.995"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-3" x="215.742" y="74.404"/>

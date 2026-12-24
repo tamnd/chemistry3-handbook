@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure o2-13-bees-cut-sucrose from figs/O2/o2-13-bees-cut-sucrose.py, function bees; fig:sug-bees -->
-<metadata id="m3-figure">{"name": "o2-13-bees-cut-sucrose", "source": "figs/O2/o2-13-bees-cut-sucrose.py", "function": "bees", "labels": ["fig:sug-bees"], "sha256": "056ac07be53b4db17e46ea52566d7bcee412264d3a61749ab747ede0fc430ece", "kind": "structure", "alt": "Above, sucrose: glucose and fructose joined by an oxygen atom, with closed locks at carbon 1 and carbon 2, and a dashed line across the bond. An arrow with water and the enzyme goes down. Below, glucose with an OH and an open lock at carbon 1, and fructose with an OH and an open lock at carbon 2."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-bees-cut-sucrose", "source": "figs/O2/o2-13-bees-cut-sucrose.py", "function": "bees", "labels": ["fig:sug-bees"], "sha256": "4f5fe167d6ea34186718774fa596be9ef1d5dc5013340856f7ed3d9d246b9ee4", "kind": "structure", "alt": "Above, sucrose: glucose and fructose joined by an oxygen atom, with closed locks at carbon 1 and carbon 2, and a dashed line across the bond. An arrow with water and the enzyme goes down. Below, glucose with an OH and an open lock at carbon 1, and fructose with an OH and an open lock at carbon 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

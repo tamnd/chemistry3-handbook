@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-13-answer-new-sugar from figs/O2/o2-13-answer-new-sugar.py, function answer; fig:sug-answer-new -->
-<metadata id="m3-figure">{"name": "o2-13-answer-new-sugar", "source": "figs/O2/o2-13-answer-new-sugar.py", "function": "answer", "labels": ["fig:sug-answer-new"], "sha256": "8a5ca48f0a696e065ede57a9139d6ebc1a66db2c8de6da1486fd9d5056503340", "kind": "structure", "alt": "Two rings. At the left galactose, with its oxygen atom at carbon 1 pointing up. From this oxygen atom a bond goes to the CH2 group of glucose at the right. Glucose has an OH at carbon 1 with an open lock."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-answer-new-sugar", "source": "figs/O2/o2-13-answer-new-sugar.py", "function": "answer", "labels": ["fig:sug-answer-new"], "sha256": "147517d24bc18411941ee624c6cd20b841ac654de1e4a5e678c8bab9a71c2c3f", "kind": "structure", "alt": "Two rings. At the left galactose, with its oxygen atom at carbon 1 pointing up. From this oxygen atom a bond goes to the CH2 group of glucose at the right. Glucose has an OH at carbon 1 with an open lock."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

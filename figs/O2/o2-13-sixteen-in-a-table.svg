@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-13-sixteen-in-a-table from figs/O2/o2-13-sixteen-in-a-table.py, function table; fig:sug-sixteen -->
-<metadata id="m3-figure">{"name": "o2-13-sixteen-in-a-table", "source": "figs/O2/o2-13-sixteen-in-a-table.py", "function": "table", "labels": ["fig:sug-sixteen"], "sha256": "41226ba2b93aefd186bf0120babe667b5d8cc35964d917b0414b68c2704deb57", "kind": "structure", "alt": "A table of the eight D sugars with R or L for carbon atoms 2, 3 and 4: allose RRR, altrose LRR, glucose RLR, mannose LLR, gulose RRL, idose LRL, galactose RLL, talose LLL. Carbon 5 is R in all. Glucose, mannose and galactose are printed dark."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-sixteen-in-a-table", "source": "figs/O2/o2-13-sixteen-in-a-table.py", "function": "table", "labels": ["fig:sug-sixteen"], "sha256": "86bfc018884f19293bbe5e8d9d0223ba28e744612f97f920f79fcdaabb5e645a", "kind": "structure", "alt": "A table of the eight D sugars with R or L for carbon atoms 2, 3 and 4: allose RRR, altrose LRR, glucose RLR, mannose LLR, gulose RRL, idose LRL, galactose RLL, talose LLL. Carbon 5 is R in all. Glucose, mannose and galactose are printed dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

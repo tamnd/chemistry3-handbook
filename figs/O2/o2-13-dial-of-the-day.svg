@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o2-13-dial-of-the-day from figs/O2/o2-13-dial-of-the-day.py, function dial; fig:sug-dial -->
-<metadata id="m3-figure">{"name": "o2-13-dial-of-the-day", "source": "figs/O2/o2-13-dial-of-the-day.py", "function": "dial", "labels": ["fig:sug-dial"], "sha256": "df7e50de3b9f68a5578c8a5221e0072660517b50d0c5230d88afae3e1b478df2", "kind": "graph", "alt": "A graph of the specific rotation against time in minutes. The points of α-glucose start at 112 and fall. The points of β-glucose start at 18.7 and climb. After 180 minutes both are close to a dotted line at 52.7."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-dial-of-the-day", "source": "figs/O2/o2-13-dial-of-the-day.py", "function": "dial", "labels": ["fig:sug-dial"], "sha256": "61fa5ba8e2fc2ba4d87300ea33ef15084a8fe32211b1f132f8c92d63c0b2f4e7", "kind": "graph", "alt": "A graph of the specific rotation against time in minutes. The points of α-glucose start at 112 and fall. The points of β-glucose start at 18.7 and climb. After 180 minutes both are close to a dotted line at 52.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

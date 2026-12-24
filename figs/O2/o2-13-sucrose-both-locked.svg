@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure o2-13-sucrose-both-locked from figs/O2/o2-13-sucrose-both-locked.py, function sucrose; fig:sug-sucrose -->
-<metadata id="m3-figure">{"name": "o2-13-sucrose-both-locked", "source": "figs/O2/o2-13-sucrose-both-locked.py", "function": "sucrose", "labels": ["fig:sug-sucrose"], "sha256": "90053e7dd6c4c22e48166fef13f936c94bd7afeb75a928d965fcd8fed5d2d0cf", "kind": "structure", "alt": "Sucrose. At the left a ring of six, glucose, at the right a ring of five, fructose. A brown oxygen atom below joins carbon 1 of glucose with carbon 2 of fructose. A closed lock stands beside each of these two carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-sucrose-both-locked", "source": "figs/O2/o2-13-sucrose-both-locked.py", "function": "sucrose", "labels": ["fig:sug-sucrose"], "sha256": "9a6bffa365e4293aa4a2efbb88801a7f78cccb840e6a0de01d70c892d805cf8f", "kind": "structure", "alt": "Sucrose. At the left a ring of six, glucose, at the right a ring of five, fructose. A brown oxygen atom below joins carbon 1 of glucose with carbon 2 of fructose. A closed lock stands beside each of these two carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

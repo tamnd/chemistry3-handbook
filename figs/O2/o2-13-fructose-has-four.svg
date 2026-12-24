@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o2-13-fructose-has-four from figs/O2/o2-13-fructose-has-four.py, function fructose; fig:sug-fructose -->
-<metadata id="m3-figure">{"name": "o2-13-fructose-has-four", "source": "figs/O2/o2-13-fructose-has-four.py", "function": "fructose", "labels": ["fig:sug-fructose"], "sha256": "66853642721df0077ee39eb27af8dac1603571e0f28b358c71e26abb40f6d94b", "kind": "graph", "alt": "Five bars for the forms of fructose: β ring of six 68.2 %, β ring of five 22.4 %, α ring of five 6.2 %, α ring of six 2.7 %, open chain 0.5 %."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-fructose-has-four", "source": "figs/O2/o2-13-fructose-has-four.py", "function": "fructose", "labels": ["fig:sug-fructose"], "sha256": "be47dbd0d5427f5d8a51116969f15f5b2b335f2cd47a5f2b67b7abbb00f6122a", "kind": "graph", "alt": "Five bars for the forms of fructose: β ring of six 68.2 %, β ring of five 22.4 %, α ring of five 6.2 %, α ring of six 2.7 %, open chain 0.5 %."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

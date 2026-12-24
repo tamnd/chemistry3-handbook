@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure o2-13-check-number-the-ring from figs/O2/o2-13-check-number-the-ring.py, function check; fig:sug-check-number -->
-<metadata id="m3-figure">{"name": "o2-13-check-number-the-ring", "source": "figs/O2/o2-13-check-number-the-ring.py", "function": "check", "labels": ["fig:sug-check-number"], "sha256": "22d1d98a66a3f052d9d123cabe0fdd31d77c83de35b5286bafcc51de85163630", "kind": "structure", "alt": "Two flat rings without numbers. The first has six corners and stands on its head: the oxygen atom of the ring is below at the left, and a CH2OH hangs down at the right. The second has five corners. At its right corner it has both an OH and a CH2OH, and at its left corner a CH2OH."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-check-number-the-ring", "source": "figs/O2/o2-13-check-number-the-ring.py", "function": "check", "labels": ["fig:sug-check-number"], "sha256": "1a54560012bdcc6f9d31c7c3848fd9f4c6362354709252992b4bcb7a17f11b41", "kind": "structure", "alt": "Two flat rings without numbers. The first has six corners and stands on its head: the oxygen atom of the ring is below at the left, and a CH2OH hangs down at the right. The second has five corners. At its right corner it has both an OH and a CH2OH, and at its left corner a CH2OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

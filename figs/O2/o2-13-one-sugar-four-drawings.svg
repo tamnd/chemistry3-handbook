@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o2-13-one-sugar-four-drawings from figs/O2/o2-13-one-sugar-four-drawings.py, function four; fig:sug-four-drawings -->
-<metadata id="m3-figure">{"name": "o2-13-one-sugar-four-drawings", "source": "figs/O2/o2-13-one-sugar-four-drawings.py", "function": "four", "labels": ["fig:sug-four-drawings"], "sha256": "094f8d8cf1f22dab92ca7c910eb00f5979d936405df9408db4d28080bcbbe336", "kind": "structure", "alt": "Four drawings of glucose with the numbers 1 to 6 at the carbon atoms. A ladder with CHO at the top and OH right, left, right, right. A flat ring with OH up at carbon 1, down at 2, up at 3, down at 4 and CH2OH up at 5. A chair in which all these groups point outward. A six-cornered ring with full and broken wedges. A green disc lies on carbon 1 in all four."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-one-sugar-four-drawings", "source": "figs/O2/o2-13-one-sugar-four-drawings.py", "function": "four", "labels": ["fig:sug-four-drawings"], "sha256": "9e80815dbaa95612e18352827ea1bf178ebf0ab1ba8b20b8ab56e7b5bed14fcd", "kind": "structure", "alt": "Four drawings of glucose with the numbers 1 to 6 at the carbon atoms. A ladder with CHO at the top and OH right, left, right, right. A flat ring with OH up at carbon 1, down at 2, up at 3, down at 4 and CH2OH up at 5. A chair in which all these groups point outward. A six-cornered ring with full and broken wedges. A green disc lies on carbon 1 in all four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

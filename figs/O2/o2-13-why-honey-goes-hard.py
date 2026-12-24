@@ -25,7 +25,7 @@ def honey(c):
     for x0 in (0.1, 7.7):
         c.rounded_rect(x0, 1.45, x0 + 5.65, 7.0, 0.2, color=GREY, width=1.2, fill=tint(HONEY, 0.72), layer=FILL)
     rng = np.random.default_rng(11)
-    kinds = [(6, OUT)] * 16 + [(5, CENTRE)] * 18 + [(0, IN)] * 26
+    kinds = [(6, OUT)] * 18 + [(5, CENTRE)] * 18 + [(0, IN)] * 26
     done = []
     for sides, colour in kinds:
         r = 0.3 if sides else 0.13
@@ -45,7 +45,7 @@ def honey(c):
                 drop(c, p + (0.35, 0.24))
         held.append((x - 0.6, y - 0.6, x + 2.6, y + 2.1))
     done = []
-    for sides, colour in [(5, CENTRE)] * 18 + [(0, IN)] * 10:
+    for sides, colour in [(5, CENTRE)] * 18 + [(0, IN)] * 8:
         r = 0.3 if sides else 0.13
         for _ in range(4000):
             p = rng.uniform((8.05, 1.8), (13.0, 6.65))
@@ -53,6 +53,8 @@ def honey(c):
                 done.append((p, r))
                 sugar(c, p, sides, colour, rng.uniform(0, 60)) if sides else drop(c, p)
                 break
+        else:
+            raise ValueError("no room for all molecules")
     arrow(c, (5.95, 4.2), (7.5, 4.2), "months")
     say(c, 2.92, 1.05, "clear honey")
     say(c, 10.52, 1.05, "hard honey")

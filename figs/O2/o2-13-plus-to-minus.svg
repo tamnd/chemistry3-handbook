@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o2-13-plus-to-minus from figs/O2/o2-13-plus-to-minus.py, function cut; fig:sug-plus-to-minus -->
-<metadata id="m3-figure">{"name": "o2-13-plus-to-minus", "source": "figs/O2/o2-13-plus-to-minus.py", "function": "cut", "labels": ["fig:sug-plus-to-minus"], "sha256": "80abe05630a4dbb0b398ee442009f045da0c358b922716fcf51e46e993feb751", "kind": "graph", "alt": "A straight line on a graph of the turn of light against the part of the sucrose that is cut, in percent. It starts at +66.5 and ends at -20. It crosses zero at 77 percent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-plus-to-minus", "source": "figs/O2/o2-13-plus-to-minus.py", "function": "cut", "labels": ["fig:sug-plus-to-minus"], "sha256": "b11037901bdc628a22c41dab78570f6515f7c4f7b11965fc200827437313b678", "kind": "graph", "alt": "A straight line on a graph of the turn of light against the part of the sucrose that is cut, in percent. It starts at +66.5 and ends at -20. It crosses zero at 77 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

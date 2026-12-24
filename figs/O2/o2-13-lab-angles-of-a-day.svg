@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o2-13-lab-angles-of-a-day from figs/O2/o2-13-lab-angles-of-a-day.py, function angles; fig:sug-lab-angles -->
-<metadata id="m3-figure">{"name": "o2-13-lab-angles-of-a-day", "source": "figs/O2/o2-13-lab-angles-of-a-day.py", "function": "angles", "labels": ["fig:sug-lab-angles"], "sha256": "ef9f45cd0427787807c5e52c9dfc45174483a2d8f4daa00fc3bf2d0500911771", "kind": "graph", "alt": "A graph of readings in degrees of the sugar scale against minutes, points only. Eight points of the α run fall from 50 to 26. Eight points of the β run climb from 9 to 23. A dotted line lies at 37.4, half of the way for α, and another at 16.3, half of the way for β."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-lab-angles-of-a-day", "source": "figs/O2/o2-13-lab-angles-of-a-day.py", "function": "angles", "labels": ["fig:sug-lab-angles"], "sha256": "cd05e28302dd25c4cff68eb8cb1e864ff0a42e80bc9bebd329fa1cdb18867f82", "kind": "graph", "alt": "A graph of readings in degrees of the sugar scale against minutes, points only. Eight points of the α run fall from 50 to 26. Eight points of the β run climb from 9 to 23. A dotted line lies at 37.4, half of the way for α, and another at 16.3, half of the way for β."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

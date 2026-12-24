@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.47pt" viewBox="0 0 378.1 169.47">
 <!-- figure o2-13-the-odd-preference from figs/O2/o2-13-the-odd-preference.py, function odd; fig:sug-odd -->
-<metadata id="m3-figure">{"name": "o2-13-the-odd-preference", "source": "figs/O2/o2-13-the-odd-preference.py", "function": "odd", "labels": ["fig:sug-odd"], "sha256": "fa2855fa40e0e61e046dc0086591efe69a964b5ddfb58f6d15ccd39561d4cbf5", "kind": "graph", "alt": "Two pairs of steps on a scale of energy. In both β is at zero. At the left, by the crowd, α lies 3.6 higher. At the right, by the dial, α lies only 1.36 higher. A green arrow of 2.2 points down between the two α steps: something helps α."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-the-odd-preference", "source": "figs/O2/o2-13-the-odd-preference.py", "function": "odd", "labels": ["fig:sug-odd"], "sha256": "67596ef8e6b746791c1b9fd550f67aba995d355f8763eb666c3be6ad9511ba4a", "kind": "graph", "alt": "Two pairs of steps on a scale of energy. In both β is at zero. At the left, by the crowd, α lies 3.6 higher. At the right, by the dial, α lies only 1.36 higher. A green arrow of 2.2 points down between the two α steps: something helps α."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

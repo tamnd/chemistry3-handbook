@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure o2-13-sugar-that-reacts from figs/O2/o2-13-sugar-that-reacts.py, function reacts; fig:sug-reacts -->
-<metadata id="m3-figure">{"name": "o2-13-sugar-that-reacts", "source": "figs/O2/o2-13-sugar-that-reacts.py", "function": "reacts", "labels": ["fig:sug-reacts"], "sha256": "cd4966947fae22da09ff73f381682de15ed82f6465a6834d2319736ec931d0de", "kind": "structure", "alt": "Above, a ring of glucose, arrows both ways, and the open chain with CHO. From there an arrow goes to an acid with COOH. Blue copper ions with two plus charges take up electrons at this arrow and become red-brown with one plus charge. Below, a sugar with a closed lock at carbon 1, and an arrow that is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "o2-13-sugar-that-reacts", "source": "figs/O2/o2-13-sugar-that-reacts.py", "function": "reacts", "labels": ["fig:sug-reacts"], "sha256": "da8b9071cc5d5a862bf82090eecc486183e23caa56f58d79ac07459d5bd1aecd", "kind": "structure", "alt": "Above, a ring of glucose, arrows both ways, and the open chain with CHO. From there an arrow goes to an acid with COOH. Blue copper ions with two plus charges take up electrons at this arrow and become red-brown with one plus charge. Below, a sugar with a closed lock at carbon 1, and an arrow that is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
