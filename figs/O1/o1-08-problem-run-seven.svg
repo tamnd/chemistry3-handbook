@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.44pt" height="176.47pt" viewBox="0 0 296.44 176.47">
 <!-- figure o1-08-problem-run-seven from figs/O1/o1-08-problem-run-seven.py, function run_seven; fig:sub-problem-seven -->
-<metadata id="m3-figure">{"name": "o1-08-problem-run-seven", "source": "figs/O1/o1-08-problem-run-seven.py", "function": "run_seven", "labels": ["fig:sub-problem-seven"], "sha256": "8b65b837ea486293e02b88204a5265378fff258877485c30bc6c2a322f75d001", "kind": "graph", "alt": "A graph of ln of the angle against the time from 0 to 10 thousand seconds. Ten points fall on a straight line from 0.59 at the start to -0.87 at 9794 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-problem-run-seven", "source": "figs/O1/o1-08-problem-run-seven.py", "function": "run_seven", "labels": ["fig:sub-problem-seven"], "sha256": "cfce611eab4b1974a2faa7f55a880fcd2d36aa35f8e7a9d91be9e319547286b5", "kind": "graph", "alt": "A graph of ln of the angle against the time from 0 to 10 thousand seconds. Ten points fall on a straight line from 0.59 at the start to -0.87 at 9794 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

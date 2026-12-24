@@ -8,7 +8,7 @@ In P1 a formula came with a small print: *for heavy nuclei it comes out a little
 
 Put one electron around a nucleus with $Z$ protons, on the smallest of Bohr's circles (@mod:lin-bohr). It is bound with $13.6\,Z^2$ eV, and its energy of motion has the same size. Hydrogen's electron then moves at 2190 km in one second. That is fast, but light is 137 times faster. The energy goes with the square of the speed, so the speed goes with $Z$ itself:
 
-$$ \frac{v}{c} = Z\alpha, \qquad \alpha = \frac{1}{137.036}. $$ {#eq:ine-speed}
+$$ \frac{v}{c} = Z\alpha, \qquad \alpha = \frac{1}{\qty{137.036}{}}. $$ {#eq:ine-speed}
 
 The number $\alpha$ is called the fine-structure constant. You derive the formula in @exr:ine-derive-speed.
 

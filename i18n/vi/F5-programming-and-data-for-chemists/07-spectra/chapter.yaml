@@ -1,0 +1,52 @@
+title: "Phổ"
+budget: 42
+concepts: [discrete-fourier-transform, aliasing, interferogram, window-function, smoothing]
+figures:
+  - f5-07-opening-wavy-line
+  - f5-07-three-views-infrared
+  - f5-07-multiply-and-add
+  - f5-07-eight-readings
+  - f5-07-ask-each-frequency
+  - f5-07-clock-hands
+  - f5-07-there-and-back
+  - f5-07-mirror-half
+  - f5-07-fast-by-halves
+  - f5-07-work-against-size
+  - f5-07-check-eight
+  - f5-07-two-mirrors
+  - f5-07-one-colour-one-wave
+  - f5-07-two-colours-beats
+  - f5-07-burst-in-the-middle
+  - f5-07-walk-the-mirror
+  - f5-07-laser-as-a-ruler
+  - f5-07-check-record
+  - f5-07-cut-shorter
+  - f5-07-two-lines-part
+  - f5-07-slow-that-is-fast
+  - f5-07-read-too-seldom
+  - f5-07-folded-line
+  - f5-07-check-alias
+  - f5-07-hard-end
+  - f5-07-three-windows
+  - f5-07-small-beside-large
+  - f5-07-zeros-at-the-end
+  - f5-07-check-window
+  - f5-07-sixteen-scans
+  - f5-07-mean-of-neighbours
+  - f5-07-parabola-through-five
+  - f5-07-smooth-too-much
+  - f5-07-same-area-less-height
+  - f5-07-error-smooth-is-better
+  - f5-07-check-smooth
+  - f5-07-lab-wheel-strips
+  - f5-07-problem-hum-of-the-mains
+  - f5-07-problem-ethanol-hum
+  - f5-07-answer-hum
+  - f5-07-summary-spectra
+sims: []
+data: []
+sources: [bmse000297, cooley1965, herres1984, nistco2vib2026, savitzky1964, schmid2022, steinier1972, wikipediafastfourier2026, wikipediaftir2026, wikipediahann2026, wikipediamichelson2026, wikipediaphotosensitive2026, wikipediasavitzky2026]
+source: content/F5-programming-and-data-for-chemists/07-spectra/chapter.yaml
+source_hash: 0f3570d6
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-02-hemiacetal-is-in-between from figs/O2/o2-02-hemiacetal-is-in-between.py, function between; fig:add-hemiacetal -->
-<metadata id="m3-figure">{"name": "o2-02-hemiacetal-is-in-between", "source": "figs/O2/o2-02-hemiacetal-is-in-between.py", "function": "between", "labels": ["fig:add-hemiacetal"], "sha256": "cdb7eb6d6ede78bdbcaab702464c4ec7e7daa287c3db0f8f1731a2bbfd532af9", "kind": "structure", "alt": "Ethanal, then its hemiacetal with one OH group and one OCH2CH3 group on the old carbon atom, then the acetal with two OCH2CH3 groups. The signs between them are double arrows. Over the first one stands ethanol comes in, over the second one ethanol comes in and water goes out. The old carbon atom has a teal ring. The numbers of single bonds to oxygen are 0, 2 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-hemiacetal-is-in-between", "source": "figs/O2/o2-02-hemiacetal-is-in-between.py", "function": "between", "labels": ["fig:add-hemiacetal"], "sha256": "a304b9737c46921cc41f0cf0e09a741f72e04700363982335e92d5f805de2cd1", "kind": "structure", "alt": "Ethanal, then its hemiacetal with one OH group and one OCH2CH3 group on the old carbon atom, then the acetal with two OCH2CH3 groups. The signs between them are double arrows. Over the first one stands ethanol comes in, over the second one ethanol comes in and water goes out. The old carbon atom has a teal ring. The numbers of single bonds to oxygen are 0, 2 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

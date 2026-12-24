@@ -434,7 +434,7 @@
 - id: giant-covalent-structure
   term:
     en: giant covalent structure
-    vi: tinh thể nguyên tử
+    vi: cấu trúc cộng hoá trị khổng lồ
   forms:
     en: [giant covalent structures]
   home: S14/11-giants/01-a-crystal-that-is-one-molecule
@@ -458,6 +458,7 @@
 - id: structure-property-link
   term:
     en: link between structure and property
+    vi: mối liên hệ giữa cấu trúc và tính chất
   forms:
     en: [links between structure and property]
   home: S14/12-from-structure-to-property/01-four-questions-for-a-solid
@@ -498,5 +499,5 @@
   term:
     en: parts per million
     vi: phần triệu
-  home: S15/09-moles-in-water
+  home: S15/09-moles-in-water/04-small-amounts
   prerequisites: [mass-fraction]

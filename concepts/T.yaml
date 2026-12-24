@@ -19,7 +19,7 @@
     vi: độ chuyển hoá
   forms:
     en: [conversions]
-  home: T1/04-balances-with-reactions
+  home: T1/04-balances-with-reactions/03-conversion-selectivity-yield
   prerequisites: [mass-balance, limiting-reagent]
 - id: selectivity
   term:
@@ -27,7 +27,7 @@
     vi: độ chọn lọc
   forms:
     en: [selectivities]
-  home: T1/04-balances-with-reactions
+  home: T1/04-balances-with-reactions/03-conversion-selectivity-yield
   prerequisites: [conversion]
 - id: flow-sheet
   term:
@@ -101,7 +101,7 @@
   term:
     en: excess air
     vi: không khí dư
-  home: T1/04-balances-with-reactions
+  home: T1/04-balances-with-reactions/04-air-for-a-flame
   prerequisites: [limiting-reagent]
 - id: atom-balance
   term:
@@ -109,7 +109,7 @@
     vi: cân bằng nguyên tử
   forms:
     en: [atom balances]
-  home: T1/04-balances-with-reactions
+  home: T1/04-balances-with-reactions/01-the-atoms-stay
   prerequisites: [mass-balance, atom-matrix]
 - id: recycle
   term:
@@ -117,7 +117,7 @@
     vi: dòng tuần hoàn
   forms:
     en: [recycles]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/01-round-again
   prerequisites: [mass-balance, flow-sheet]
 - id: single-pass-conversion
   term:
@@ -125,7 +125,7 @@
     vi: độ chuyển hoá một lượt
   forms:
     en: [single-pass conversions]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/02-one-pass-and-the-whole-plant
   prerequisites: [conversion, recycle]
 - id: purge
   term:
@@ -133,7 +133,7 @@
     vi: dòng xả
   forms:
     en: [purges]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/04-what-piles-up
   prerequisites: [recycle]
 - id: bypass
   term:
@@ -141,7 +141,7 @@
     vi: dòng đi tắt
   forms:
     en: [bypasses]
-  home: T1/05-recycle-bypass-and-purge
+  home: T1/05-recycle-bypass-and-purge/06-the-side-road
   prerequisites: [mass-balance, flow-sheet]
 - id: relative-humidity
   term:

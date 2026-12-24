@@ -1,0 +1,11 @@
+key: wikipediapeptidyl2026
+type: web
+title: "Peptidyl transferase center"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Peptidyl_transferase_center
+accessed: 2026-12-24
+open: true
+note: "The chain is held as an ester, and the amine of the next unit attacks it. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/14: "The link in the ribosome."
