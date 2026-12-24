@@ -32,7 +32,7 @@ Trong phút này, chu kì của lần chạy 1 là bao nhiêu?
 *Kiểm tra bằng một mức khác.* Ở 610 mV và ở 700 mV cũng có mười hai chỗ cắt, và giá trị trung bình là 5,18 s và 5,19 s. Câu trả lời không tuỳ vào mức mà ta chọn.
 :::
 
-Đây là hàng rào có mười hai cái cọc và mười một khoảng trống. Ở đây nó làm người mới học sai mất bốn phần trăm.
+Đây là hàng rào có mười hai cái cọc và mười một khoảng trống. Ở đây nó làm người mới học sai mất tám phần trăm.
 
 ## Năm lần như nhau {#sec:osc-five-times}
 
