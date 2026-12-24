@@ -1,3 +1,0 @@
-- Added: Chapter 3 of volume P1 in Vietnamese, "Chất nào hết trước?": the opening, Sections 3.1 to 3.7 with the lab of the five cups, the problems and solutions, the summary, the notes, and the Vietnamese words of its 34 figures.
-- Changed: decimals in the displayed equations of P1 Chapter 3 are written so that each language prints its own decimal sign.
-- Changed: the Vietnamese words of the moving figure `aspirin-turn` print a decimal comma.

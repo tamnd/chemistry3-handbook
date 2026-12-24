@@ -88,7 +88,7 @@ Chỉ có một chất ẩn X có nồng độ thay đổi, mọi chất khác �
 ::: exercise exr:osc-edges-of-f {level=3 kind=derivation}
 Hãy tìm hai mép của dao động trong mô hình của @eq:osc-oregonator khi $q$ rất nhỏ. Trạng thái nghỉ mất chỗ bám khi một cú đẩy nhỏ theo $x$ lớn lên nhanh hơn mức $z$ có thể đuổi kịp: khi
 $$ \frac1\varepsilon\,\frac{\partial}{\partial x}\left[x(1-x) - fz\,\frac{x-q}{x+q}\right] > 1 \quad\text{ở điểm nghỉ.} $$
-Hãy chứng tỏ rằng điều này cho $f > \tfrac12(1+\varepsilon)$ ở mép dưới và $1 - (f^2-1)/(2f) > \varepsilon$ ở mép trên. Tính cả hai với $\varepsilon = 0{,}04$ và so với @ex:osc-oregonator. Còn lại gì khi $\varepsilon$ tiến đến không?
+Hãy chứng tỏ rằng điều này cho $f > \tfrac12(1+\varepsilon)$ ở mép dưới và $1 - (f^2-1)/(2f) > \varepsilon$ ở mép trên. Tính cả hai với $\varepsilon = 0{,}04$ và so với @ex:osc-oregonator. Còn lại gì khi $\varepsilon$ tiến đến 0?
 :::
 
 ::: exercise exr:osc-what-next {level=3 kind=context}

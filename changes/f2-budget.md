@@ -1,1 +1,0 @@
-- Changed: The page budget of F2 is counted in the draft of the whole volume: 758 pages, of which 638 are the fourteen chapters, 48 the front matter, the back matter and the index, and 72 the solutions.
