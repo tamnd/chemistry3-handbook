@@ -10,3 +10,5 @@ pages: 1079-1099
 doi: 10.1002/tea.3660291006
 open: false
 note: Documents the belief that electrons move through the salt bridge.
+uses:
+  P7/01: "The belief that electrons move through the liquid."

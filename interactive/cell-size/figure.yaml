@@ -1,0 +1,42 @@
+# B1, chapter 1. A hundred copies of one protein in a round cell that grows from 1 fL to 2000 fL. The slider n gives the volume
+# 10^(n/10) fL. The dots are much larger than the molecules. The still picture is figs/B1/b1-01-cell-size-slider.py.
+inputs:
+  - key: n
+    label: {en: "Size of the cell (ten steps make it ten times larger)", vi: "Kích thước tế bào (mười nấc là lớn gấp mười lần)"}
+    min: 0
+    max: 33
+    step: 1
+    start: 0
+readout:
+  - key: volume
+    label: {en: "Volume", vi: "Thể tích"}
+    unit: "fL"
+    digits: 1
+  - key: wide
+    label: {en: "Width", vi: "Chiều rộng"}
+    unit: "µm"
+    digits: 1
+  - key: conc
+    label: {en: "100 copies are", vi: "100 bản sao là"}
+    unit: "nmol/L"
+    digits: 2
+say:
+  small:
+    en: "A cell of the size of a bacterium. A hundred copies are far more than 1 nmol/L."
+    vi: "Tế bào cỡ một vi khuẩn. Một trăm bản sao là nhiều hơn 1 nmol/L rất xa."
+  middle:
+    en: "The number of copies is the same, and the concentration falls. Ten times the volume gives one tenth."
+    vi: "Số bản sao vẫn thế, còn nồng độ giảm. Thể tích gấp mười thì nồng độ còn một phần mười."
+  large:
+    en: "A cell of the size of a human cell in a dish. The same hundred copies are less than 1 nmol/L."
+    vi: "Tế bào cỡ một tế bào người nuôi trong đĩa. Vẫn một trăm bản sao ấy, nay chưa tới 1 nmol/L."
+# From a second program (Python): 100 / N_A / volume, and the ball of this volume by its radius, not by its width.
+checks:
+  - in: {n: 0}
+    out: {volume: 1, wide: 1.240700981799, conc: 166.0539067174, say: small}
+  - in: {n: 10}
+    out: {volume: 10, wide: 2.673009235144, conc: 16.60539067174, say: middle}
+  - in: {n: 23}
+    out: {volume: 199.5262314969, wide: 7.249929652782, conc: 0.8322409814069, say: middle}
+  - in: {n: 33}
+    out: {volume: 1995.262314969, wide: 15.61949994424, conc: 0.08322409814069, say: large}
