@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b1-11-lab-cups-of-cabbage from figs/B1/b1-11-lab-cups-of-cabbage.py, function f; fig:lip-cups -->
-<metadata id="m3-figure">{"name": "b1-11-lab-cups-of-cabbage", "source": "figs/B1/b1-11-lab-cups-of-cabbage.py", "function": "f", "labels": ["fig:lip-cups"], "sha256": "ce667bd2aba9350cdd4474fd64e3bde9763ca903e7503c660f438dcbd97b252a", "kind": "drawing", "alt": "Four cups with ten squares of red cabbage at the bottom. Cold: the water has a trace of violet. Warm: the water is white and has a question mark. Salt: a trace of violet. Frozen: strong violet."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-lab-cups-of-cabbage", "source": "figs/B1/b1-11-lab-cups-of-cabbage.py", "function": "f", "labels": ["fig:lip-cups"], "sha256": "db5bef048fc66509859c612dc84414226d8a5522f26dffed9a203a1ea04e2934", "kind": "drawing", "alt": "Four cups with ten squares of red cabbage at the bottom. Cold: the water has a trace of violet. Warm: the water is white and has a question mark. Salt: a trace of violet. Frozen: strong violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

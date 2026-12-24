@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.88pt" height="154.87pt" viewBox="0 0 365.88 154.87">
 <!-- figure b1-11-summary-membrane from figs/B1/b1-11-summary-membrane.py, function f; fig:lip-summary -->
-<metadata id="m3-figure">{"name": "b1-11-summary-membrane", "source": "figs/B1/b1-11-summary-membrane.py", "function": "f", "labels": ["fig:lip-summary"], "sha256": "940f258495a2009995ab8222297616e3f880bbb54fb8391081860e1a0e6797f1", "kind": "drawing", "alt": "Five small pictures in a row. Shape: one sign with a head and two tails. Sheet: two layers of signs. Flow: a red sign in the upper layer with an arrow to the side. Passage: an ochre molecule goes through the sheet, and an ion turns back. Door: a protein with a channel, and an ion goes through."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-summary-membrane", "source": "figs/B1/b1-11-summary-membrane.py", "function": "f", "labels": ["fig:lip-summary"], "sha256": "793e321931cb221ee50532cd7368e5f909a0e4633dda80d550bd5683ded27e44", "kind": "drawing", "alt": "Five small pictures in a row. Shape: one sign with a head and two tails. Sheet: two layers of signs. Flow: a red sign in the upper layer with an arrow to the side. Passage: an ochre molecule goes through the sheet, and an ion turns back. Door: a protein with a channel, and an ion goes through."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

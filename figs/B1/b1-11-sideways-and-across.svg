@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.04pt" height="172.87pt" viewBox="0 0 368.04 172.87">
 <!-- figure b1-11-sideways-and-across from figs/B1/b1-11-sideways-and-across.py, function f; fig:lip-times -->
-<metadata id="m3-figure">{"name": "b1-11-sideways-and-across", "source": "figs/B1/b1-11-sideways-and-across.py", "function": "f", "labels": ["fig:lip-times"], "sha256": "70b61836d419c47f425c369fc50095e61dcfbe34d612daf38f1b2aaa8fb124df", "kind": "graph", "alt": "A scale of time from 10 to the minus 8 to 10 to the 8 seconds, each line a factor of ten. A step to a neighbour takes 0.16 microseconds. The way along a bacterium of 2 micrometres takes 1 second. The change of the layer: 8.5 hours, 140 hours, and more than 1000 hours, with an arrow to the right. One hour, one day and one year are marked below."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-sideways-and-across", "source": "figs/B1/b1-11-sideways-and-across.py", "function": "f", "labels": ["fig:lip-times"], "sha256": "6010fa3d8daaa9261030aa935448b0eee446a32132eea1cbf886f9fdfd23ae86", "kind": "graph", "alt": "A scale of time from 10 to the minus 8 to 10 to the 8 seconds, each line a factor of ten. A step to a neighbour takes 0.16 microseconds. The way along a bacterium of 2 micrometres takes 1 second. The change of the layer: 8.5 hours, 140 hours, and more than 1000 hours, with an arrow to the right. One hour, one day and one year are marked below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

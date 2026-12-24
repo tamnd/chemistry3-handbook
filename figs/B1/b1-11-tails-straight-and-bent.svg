@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
 <!-- figure b1-11-tails-straight-and-bent from figs/B1/b1-11-tails-straight-and-bent.py, function f; fig:lip-tails -->
-<metadata id="m3-figure">{"name": "b1-11-tails-straight-and-bent", "source": "figs/B1/b1-11-tails-straight-and-bent.py", "function": "f", "labels": ["fig:lip-tails"], "sha256": "fbd3f425bfa6c61011766d4bfa183d45547af5fa225fad8ce782da4c80cefe83", "kind": "structure", "alt": "Left: stearic acid as a straight zigzag with 18 carbon atoms, and below it four straight bars that lie close together and fill a box. Right: oleic acid with a double bond in the middle and a bend there, and below it four bent bars that lie at different angles, with red gaps between them in the box."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-tails-straight-and-bent", "source": "figs/B1/b1-11-tails-straight-and-bent.py", "function": "f", "labels": ["fig:lip-tails"], "sha256": "bbc9ebc94abc89cc9e54abb39e8602a122326d54f62bdef90f200689c7c60967", "kind": "structure", "alt": "Left: stearic acid as a straight zigzag with 18 carbon atoms, and below it four straight bars that lie close together and fill a box. Right: oleic acid with a double bond in the middle and a bend there, and below it four bent bars that lie at different angles, with red gaps between them in the box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

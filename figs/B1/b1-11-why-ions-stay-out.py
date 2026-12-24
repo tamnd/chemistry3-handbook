@@ -28,7 +28,7 @@ def f(c):
     page(c, FULL, H)
     for x0, name in ((0.1, "at the edge"), (6.85, "in the middle, with company")):
         mid = x0 + 3.25
-        dent = (lambda x, m=mid: 1.18 * math.exp(-((x - m) / 0.62) ** 2)) if x0 > 1 else (lambda x: 0.0)
+        dent = (lambda x, m=mid: 1.18 * math.exp(-((x - m) / 0.8) ** 2)) if x0 > 1 else (lambda x: 0.0)
         c.polygon([(x0, 0.95), (x0 + 6.5, 0.95), (x0 + 6.5, 6.6), (x0, 6.6)], color=None, fill=SEA, layer=FILL)
         xs = np.linspace(x0, x0 + 6.5, 80)
         top = [(x, Y + HALF - dent(x)) for x in xs]
@@ -36,7 +36,7 @@ def f(c):
         for k in range(14):
             x = x0 + 0.33 + 5.84 * k / 13
             if x0 > 1:
-                x += 0.12 * math.copysign(1, mid - x) * math.exp(-((x - mid) / 0.8) ** 2)
+                x += 0.24 * math.copysign(1, x - mid) * math.exp(-((x - mid) / 0.9) ** 2)
             d = dent(x)
             if x0 < 1 and k in (9,):
                 continue
@@ -56,7 +56,7 @@ def f(c):
     say(c, x + 0.6, 6.2, "oily", "#7C4A03", "right")
     m = 6.85 + 3.25
     ion(c, (m, 3.72))
-    for q in ((m - 0.3, 4.12), (m + 0.28, 4.15), (m, 4.32), (m - 0.4, 3.62), (m + 0.4, 3.62), (m + 0.12, 3.3), (m - 0.18, 4.72), (m + 0.22, 4.78), (m - 0.02, 5.1)):
+    for q in ((m - 0.02, 4.16), (m + 0.12, 4.52), (m - 0.4, 3.6), (m + 0.4, 3.62), (m + 0.03, 3.28), (m - 0.24, 4.72), (m + 0.36, 4.88), (m - 0.02, 5.1)):
         drop(c, q)
     say(c, 0.1 + 3.25, 0.5, "the water would have to stay behind", GREY)
     say(c, m, 0.5, "a dent, with heads and water", GREY)

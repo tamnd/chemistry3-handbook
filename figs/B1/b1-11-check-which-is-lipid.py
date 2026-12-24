@@ -28,6 +28,6 @@ def f(c):
     twin(c, q[2], stop(q[2], d, 0.15), INK, 1.0, 1, 0.06)
     group(c, d, "O")
     c.path(zigzag(q[2], 0, 15, b, -1), color=INK, width=1.1)
-    Phospholipid(c, (8.1, 6.45), b=0.335, tail=INK, head=INK)
+    Phospholipid(c, (8.45, 6.45), b=0.335, tail=INK, head=INK)
     Bare(c, "beta-d-glucose", (2.75, 1.7), 0.52, letters=True, paint=lambda k: INK)
     Bare(c, "tristearin", (9.5, 1.75), 0.3, paint=lambda k: INK)

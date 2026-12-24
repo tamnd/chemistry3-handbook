@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure b1-11-channel-and-pump from figs/B1/b1-11-channel-and-pump.py, function f; fig:lip-doors -->
-<metadata id="m3-figure">{"name": "b1-11-channel-and-pump", "source": "figs/B1/b1-11-channel-and-pump.py", "function": "f", "labels": ["fig:lip-doors"], "sha256": "d868308401119317db9305a1cfab635db42b01617dccb711fe22b1fa3c7117ee", "kind": "drawing", "alt": "One sheet with three proteins, outside above and inside below. A channel: two halves with a narrow gap, ions in a row, many above and few below, a million in a second or more. A carrier: open to the top with one sugar in its pocket, many sugars above and few below, about 100 in a second. A pump: three sodium ions go up and two potassium ions go down, and one ATP pays."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-channel-and-pump", "source": "figs/B1/b1-11-channel-and-pump.py", "function": "f", "labels": ["fig:lip-doors"], "sha256": "64c757b675de672f09e44fb21adeb5c9f878b0183ae3724c0a71b8f8c26d55ab", "kind": "drawing", "alt": "One sheet with three proteins, outside above and inside below. A channel: two halves with a narrow gap, ions in a row, many above and few below, a million in a second or more. A carrier: open to the top with one sugar in its pocket, many sugars above and few below, about 100 in a second. A pump: three sodium ions go up and two potassium ions go down, and one ATP pays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -318,6 +318,8 @@
 <g clip-path="url(#clip-11)">
 <path fill="none" stroke-width="0.996" stroke="#4d7c0f" stroke-miterlimit="10" d="M 369.24 -135.33 C 369.24 -132.92 367.29 -130.96 364.88 -130.96 C 362.47 -130.96 360.51 -132.92 360.51 -135.33 C 360.51 -137.74 362.47 -139.69 364.88 -139.69 C 367.29 -139.69 369.24 -137.74 369.24 -135.33 Z M 369.24 -135.33 " transform="matrix(0.997, 0, 0, -0.997, -4.261, 2.684)"/>
 </g>
+<path fill="#dbebf9" d="M 44.82 146.04 L 88.43 146.04 L 88.43 72.44 L 44.82 72.44 Z M 44.82 146.04 "/>
+<path fill="#dbebf9" d="M 175.12 112.51 L 198.02 112.51 L 198.02 72.44 L 175.12 72.44 Z M 175.12 112.51 "/>
 <path fill="#abcaca" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 92.92 -69.93 L 83.37 -69.93 L 76.54 -94.54 L 76.54 -119.14 L 83.37 -143.72 L 92.92 -143.72 Z M 92.92 -69.93 " transform="matrix(0.997, 0, 0, -0.997, -4.261, 2.684)"/>
 <path fill="#abcaca" stroke-width="1.196" stroke="#0f6868" stroke-miterlimit="10" d="M 49.21 -69.93 L 58.76 -69.93 L 65.59 -94.54 L 65.59 -119.14 L 58.76 -143.72 L 49.21 -143.72 Z M 49.21 -69.93 " transform="matrix(0.997, 0, 0, -0.997, -4.261, 2.684)"/>
 <path fill="#af89ea" stroke-width="0.996" stroke="#6d28d9" stroke-miterlimit="10" d="M 74.89 -79.51 C 74.89 -77.4 73.18 -75.69 71.06 -75.69 C 68.95 -75.69 67.24 -77.4 67.24 -79.51 C 67.24 -81.63 68.95 -83.34 71.06 -83.34 C 73.18 -83.34 74.89 -81.63 74.89 -79.51 Z M 74.89 -79.51 " transform="matrix(0.997, 0, 0, -0.997, -4.261, 2.684)"/>

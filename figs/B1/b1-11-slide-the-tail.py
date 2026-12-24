@@ -4,6 +4,7 @@ import numpy as np
 from _b1 import page
 from _b1_11 import EDGE, GREY, TAIL, Frame, heading, say, tint
 from chb.figlib import FULL, figure
+from chb.figlib.tikz import FILL
 
 H = 3.0
 
@@ -19,7 +20,6 @@ def f(c):
     box = (1.35, 1.35, 10.6, 6.75)
     g = Frame(c, box, (0.35, 0.85), (0, 1.2), (0.4, 0.5, 0.6, 0.7, 0.8), (0, 1 / 3, 0.5, 1), "area of the head, nm²", "$p$",
               ywords={1 / 3: "1/3", 0.5: "1/2"}, grid=False)
-    from chb.figlib.tikz import FILL
     for lo, hi, name, k in ((0, 1 / 3, "ball", 0.62), (1 / 3, 0.5, "rod", 0.78), (0.5, 1, "sheet", 0.9), (1, 1.2, "turned over", 0.78)):
         a, b = g(0.35, lo), g(0.85, hi)
         c.polygon([a, (b[0], a[1]), b, (a[0], b[1])], color=None, fill=tint("#4D7C0F" if name != "turned over" else EDGE, k), layer=FILL)

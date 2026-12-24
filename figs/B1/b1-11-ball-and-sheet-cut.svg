@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-11-ball-and-sheet-cut from figs/B1/b1-11-ball-and-sheet-cut.py, function f; fig:lip-ball-sheet -->
-<metadata id="m3-figure">{"name": "b1-11-ball-and-sheet-cut", "source": "figs/B1/b1-11-ball-and-sheet-cut.py", "function": "f", "labels": ["fig:lip-ball-sheet"], "sha256": "785c14503f9c9cd6e71a9ec34edcc6273960b1a0eec5a86965793879e21ba6bf", "kind": "drawing", "alt": "Left: a small ball cut open, with fourteen heads around it and tails that fill the middle, 3.3 nanometres of oil across. Right on the same scale: a piece of a sheet with two layers of heads and 2.8 nanometres of oil between them. A bar of 1 nanometre. Water is around both."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-ball-and-sheet-cut", "source": "figs/B1/b1-11-ball-and-sheet-cut.py", "function": "f", "labels": ["fig:lip-ball-sheet"], "sha256": "e553c54022007f0f289a37afd6b2e1a0775ced84776858e4b6fac86d46481ef6", "kind": "drawing", "alt": "Left: a small ball cut open, with fourteen heads around it and tails that fill the middle, 3.3 nanometres of oil across. Right on the same scale: a piece of a sheet with two layers of heads and 2.8 nanometres of oil between them. A bar of 1 nanometre. Water is around both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

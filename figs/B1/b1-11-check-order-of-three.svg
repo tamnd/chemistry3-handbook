@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-11-check-order-of-three from figs/B1/b1-11-check-order-of-three.py, function f; fig:lip-order-of-three -->
-<metadata id="m3-figure">{"name": "b1-11-check-order-of-three", "source": "figs/B1/b1-11-check-order-of-three.py", "function": "f", "labels": ["fig:lip-order-of-three"], "sha256": "ada0ab1215585ecdba9cfd128e9b80a4657cb4a98ff4a30a0cce341e452ad163", "kind": "graph", "alt": "The share inside from 0 to 100 percent against time from 10 to the minus 5 to 10 to the 8 seconds in powers of ten. Three curves with the same shape. X passes one half near 1 millisecond, Y near 6 seconds, Z near a million seconds."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-check-order-of-three", "source": "figs/B1/b1-11-check-order-of-three.py", "function": "f", "labels": ["fig:lip-order-of-three"], "sha256": "98433748031500749ad632c0cc681584cd9feff8c507f1eb08b46b1f6bea8850", "kind": "graph", "alt": "The share inside from 0 to 100 percent against time from 10 to the minus 5 to 10 to the 8 seconds in powers of ten. Three curves with the same shape. X passes one half near 1 millisecond, Y near 6 seconds, Z near a million seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

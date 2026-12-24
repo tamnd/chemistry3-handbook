@@ -25,6 +25,6 @@ def f(c):
     for x in (4.95, 9.2):
         c.segment((x, 0.4), (x, 8.0), color="light", width=0.8)
     Bare(c, "tristearin", (2.42, 4.2), 0.247, turn=0, paint=oily("tristearin"))
-    m = Phospholipid(c, (7.5, 5.2), b=0.3, turn=-90, letters=True, width=1.1)
+    m = Phospholipid(c, (7.5, 4.95), b=0.3, turn=-90, letters=True, width=1.1)
     say(c, 8.0, m.n[1] + 0.05, "charges", HEAD, "right")
     Bare(c, "cholesterol", (11.35, 4.2), 0.5, turn=90, paint=lambda k: TAIL)

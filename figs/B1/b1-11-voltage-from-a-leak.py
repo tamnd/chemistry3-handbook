@@ -32,6 +32,7 @@ def f(c):
         c.polygon([(x0, Y - HALF), (x0 + 4.26, Y - HALF), (x0 + 4.26, Y + HALF), (x0, Y + HALF)], color=None, fill=tint(TAIL, 0.86))
         for a, b, s in ((x0 + 0.2, mid - 0.95, k), (mid + 0.95, x0 + 4.06, k + 5)):
             sheet(c, a, b, Y, half=HALF, step=0.3, r=0.11, soft=0.02, seed=s, width=1.0, jitter=0.01)
+        c.polygon([(mid - 0.75, Y - 0.85), (mid + 0.75, Y - 0.85), (mid + 0.75, Y + 0.85), (mid - 0.75, Y + 0.85)], color=None, fill=SEA)
         for s in (1, -1):
             c.polygon([(mid + s * 0.75, Y + 0.85), (mid + s * 0.42, Y + 0.85), (mid + s * 0.42, Y - 0.85), (mid + s * 0.75, Y - 0.85)], color=PROTEIN, width=1.1, fill=tint(PROTEIN, 0.65))
         heading(c, mid, 7.4, name)

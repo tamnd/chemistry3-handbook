@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure b1-11-check-cold-fish from figs/B1/b1-11-check-cold-fish.py, function f; fig:lip-cold-fish -->
-<metadata id="m3-figure">{"name": "b1-11-check-cold-fish", "source": "figs/B1/b1-11-check-cold-fish.py", "function": "f", "labels": ["fig:lip-cold-fish"], "sha256": "56065c8c54745bba07b3a1a723c269f260af2a7949f1fb7f7abd07623dc915e7", "kind": "graph", "alt": "Two bars of 100 tails each. Fish A: 45 with no bend, 35 with one, 20 with two and more. Fish B: 30 with no bend, 30 with one, 40 with two and more."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-check-cold-fish", "source": "figs/B1/b1-11-check-cold-fish.py", "function": "f", "labels": ["fig:lip-cold-fish"], "sha256": "5ee1f1e784faea697f5ce1d8095150a7ceabf1b0b249f540de9806778f7b0f8f", "kind": "graph", "alt": "Two bars of 100 tails each. Fish A: 45 with no bend, 35 with one, 20 with two and more. Fish B: 30 with no bend, 30 with one, 40 with two and more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

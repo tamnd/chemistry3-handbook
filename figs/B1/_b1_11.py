@@ -185,21 +185,25 @@ class Phospholipid:
         twin(c, self.low[8], self.low[9], tail, width * 1.25, side, 0.19 * b)
         put(o3, "O")
         # the head
-        p = f(-3 * h, -0.5)
-        a, d, e = f(-3 * h, 0.55), f(-3 * h, -1.55), f(-4 * h, 0)
+        k = max(1.1, 0.48 / b) if letters else 1.0                                  # longer bonds at P, so that they can be seen between the letters
+        u, w = -(2 + k) * h, -k / 2
+        p = f(u, w)
+        a, d, e = f(u, w + k), f(u, w - k), f(u - k * h, 0)
         for q in (o3, a, d, e):
             c.segment(stop(q, p, room), stop(p, q, room), color=head, width=width)
         twin(c, stop(a, p, room), stop(p, a, room), head, width, side, 0.17 * b, 0.0)
-        g, i, n = f(-5 * h, -0.5), f(-6 * h, 0), f(-7 * h, -0.5)
+        x = u - k * h
+        g, i, n = f(x - h, -0.5), f(x - 2 * h, 0), f(x - 3 * h, -0.5)
         c.path([stop(g, e, room), g, i, stop(i, n, room)], color=head, width=width)
         for t in (110, 180, 250):
-            c.segment(stop(n + b * (m @ polar(t)), n, room), n + b * (m @ polar(t)), color=head, width=width)
+            q = n + max(b, 0.34 if letters else 0) * (m @ polar(t))
+            c.segment(stop(q, n, room), q, color=head, width=width)
         for q, s in ((p, "P"), (a, "O"), (d, "O"), (e, "O"), (n, "N")):
             put(q, s)
         self.p, self.n, self.minus, self.plus = p, n, d, n
         if letters:
             c.text(d + ((0.2, 0.14) if not turn or flip else (-0.2, 0.16)), r"\footnotesize $-$", color="#BE123C", gap=0)
-            c.text(n + (0.2, 0.16), r"\footnotesize $+$", color="#1D4ED8", gap=0)
+            c.text(n + ((0.17, 0.27) if turn else (0.12, 0.27)), r"\footnotesize $+$", color="#1D4ED8", gap=0)
 
 
 class Bare:

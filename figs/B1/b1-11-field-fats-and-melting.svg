@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure b1-11-field-fats-and-melting from figs/B1/b1-11-field-fats-and-melting.py, function f; fig:lip-fats -->
-<metadata id="m3-figure">{"name": "b1-11-field-fats-and-melting", "source": "figs/B1/b1-11-field-fats-and-melting.py", "function": "f", "labels": ["fig:lip-fats"], "sha256": "40a436e1182f4d9badd4f736d324505bf7f3c94c2efae95e861f39a7ca12e1d9", "kind": "graph", "alt": "Left: four melting points against the number of bends. Stearic acid, no bend, 69 °C. Oleic acid, one, 13 to 16 °C. Linoleic acid, two, near minus 6 °C. Linolenic acid, three, minus 16 to minus 11 °C. Right: seven bars of 100 percent. Coconut oil is 82 percent straight tails, butter and beef fat about 50, lard 39, olive oil 14 with 73 percent of one bend, canola oil 7 with 63, sunflower oil 10 with 66 percent of two bends and more."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-field-fats-and-melting", "source": "figs/B1/b1-11-field-fats-and-melting.py", "function": "f", "labels": ["fig:lip-fats"], "sha256": "acaab93262c9bf16d0e135e6ccfb893cd3f411d57a007cf210c6e5bfcfdbd516", "kind": "graph", "alt": "Left: four melting points against the number of bends. Stearic acid, no bend, 69 °C. Oleic acid, one, 13 to 16 °C. Linoleic acid, two, near minus 6 °C. Linolenic acid, three, minus 16 to minus 11 °C. Right: seven bars of 100 percent. Coconut oil is 82 percent straight tails, butter and beef fat about 50, lard 39, olive oil 14 with 73 percent of one bend, canola oil 7 with 63, sunflower oil 10 with 66 percent of two bends and more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

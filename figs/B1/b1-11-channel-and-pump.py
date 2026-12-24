@@ -32,6 +32,8 @@ def f(c):
     for x0, x1, s in ((0.35, a - 1.0, 1), (a + 1.0, b - 1.05, 2), (b + 1.05, d - 1.05, 3), (d + 1.05, 13.1, 4)):
         sheet(c, x0, x1, Y, half=HALF, step=0.42, r=0.16, soft=0.04, seed=s)
     t, u = Y + HALF + 0.3, Y - HALF - 0.3
+    c.polygon([(a - 0.8, u), (a + 0.8, u), (a + 0.8, t), (a - 0.8, t)], color=None, fill=SEA)
+    c.polygon([(b - 0.42, Y - 0.12), (b + 0.42, Y - 0.12), (b + 0.42, t), (b - 0.42, t)], color=None, fill=SEA)
     for s in (1, -1):
         part(c, [(a + s * 0.8, t), (a + s * 0.45, t), (a + s * 0.2, Y + 0.45), (a + s * 0.2, Y - 0.45), (a + s * 0.45, u), (a + s * 0.8, u)])
     for y in (Y + 1.0, Y + 0.5, Y + 0.05, Y - 0.4, Y - 0.95):

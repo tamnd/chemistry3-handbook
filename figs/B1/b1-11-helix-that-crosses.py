@@ -23,7 +23,7 @@ def f(c):
     h = 0.2
     c.polygon([(0.1, Y - OILHALF - h), (13.36, Y - OILHALF - h), (13.36, Y + OILHALF + h), (0.1, Y + OILHALF + h)], color=None, fill=tint(TAIL, 0.88))
     mid = 6.7
-    sheet(c, 0.4, 5.75, Y, half=OILHALF + h, step=0.5, r=h, soft=0.06, seed=2)
+    sheet(c, 0.4, 5.6, Y, half=OILHALF + h, step=0.5, r=h, soft=0.06, seed=2)
     sheet(c, 7.65, 13.05, Y, half=OILHALF + h, step=0.5, r=h, soft=0.06, seed=3)
     lo, hi = Y - OILHALF - 0.6, Y + OILHALF + 0.6
     z = np.linspace(lo, hi, 700)
@@ -39,9 +39,9 @@ def f(c):
                     s = slice(max(start - 1, 0), min(i + 1, len(z)))
                     c.path(np.column_stack([x[s], z[s]]), color=tint(ink(z[start]), k) if k else ink(z[start]), width=width)
                 start = i
-    upright(c, 5.98, Y - OILHALF, 2 * OILHALF, "", "left")
-    c.rounded_rect(3.55, Y - 0.28, 5.8, Y + 0.28, 0.1, color=None, fill="white")
-    say(c, 5.75, Y, "3 nm of oil", "ink", "left")
+    upright(c, 6.02, Y - OILHALF, 2 * OILHALF, "", "left")
+    c.rounded_rect(3.7, Y - 0.28, 5.95, Y + 0.28, 0.1, color=None, fill="white")
+    say(c, 5.85, Y, "3 nm of oil", "ink", "left")
     say(c, 0.9, 7.95, "water", GREY)
     say(c, 0.9, 2.45, "water", GREY)
     kinds = [*ENDS[0], *["oily"] * 20, *ENDS[1]]

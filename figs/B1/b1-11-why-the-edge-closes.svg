@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-11-why-the-edge-closes from figs/B1/b1-11-why-the-edge-closes.py, function f; fig:lip-edge -->
-<metadata id="m3-figure">{"name": "b1-11-why-the-edge-closes", "source": "figs/B1/b1-11-why-the-edge-closes.py", "function": "f", "labels": ["fig:lip-edge"], "sha256": "1164dfcba9ed5d295750a087f0505863179301eb91657df3b18f5734caec3840", "kind": "drawing", "alt": "Three steps with arrows. A flat piece of a sheet from the side, with a red mark at both ends. The same piece bent to a cup, with the red ends nearer to each other. A closed ball without an end and with water inside."}</metadata>
+<metadata id="m3-figure">{"name": "b1-11-why-the-edge-closes", "source": "figs/B1/b1-11-why-the-edge-closes.py", "function": "f", "labels": ["fig:lip-edge"], "sha256": "ab3fd38150686e5974a22e426456230f1c4f3dad1e6c31dd01ec92b2681be747", "kind": "drawing", "alt": "Three steps with arrows. A flat piece of a sheet from the side, with a red mark at both ends. The same piece bent to a cup, with the red ends nearer to each other. A closed ball without an end and with water inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
