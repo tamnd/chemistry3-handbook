@@ -1,0 +1,38 @@
+# F5, chapter 13. The reader sets the last four digits of one line of a file, and the checksum of the whole file is computed again. The
+# still picture is figs/F5/f5-13-sums.py (f5-13-change-a-letter). Nothing moves by itself.
+inputs:
+  - key: digits
+    label: {en: "The four digits behind the point", vi: "Bốn chữ số sau dấu thập phân"}
+    min: 2300
+    max: 2499
+    step: 1
+    start: 2388
+readout:
+  - key: other
+    label: {en: "Signs that are others now, of 64", vi: "Số kí tự đã khác, trên 64"}
+    digits: 0
+  - key: equal
+    label: {en: "Signs that are the same", vi: "Số kí tự còn giống"}
+    digits: 0
+say:
+  measured:
+    en: "This is the file as it was measured. All 64 signs are the same."
+    vi: "Đây là tệp đúng như đã đo. Cả 64 kí tự đều giống."
+  changed:
+    en: "The file is another one. The signs with a box are the same by chance, about one in 16."
+    vi: "Tệp đã khác. Những kí tự có khung chỉ giống nhau do may rủi, khoảng 1 trên 16."
+# Computed once more with the hashlib of Python over the whole file of 6496 characters. The checksums begin with
+# 2387: 681c1c51, 2388: 16d54e10, 2386: 576c0b85, 2300: 2f686ca2, 2499: 6def70c4, 2450: 833281ce.
+checks:
+  - in: {digits: 2387}
+    out: {other: 0, equal: 64, say: measured}
+  - in: {digits: 2388}
+    out: {other: 61, equal: 3, say: changed}
+  - in: {digits: 2386}
+    out: {other: 59, equal: 5, say: changed}
+  - in: {digits: 2300}
+    out: {other: 60, equal: 4, say: changed}
+  - in: {digits: 2499}
+    out: {other: 60, equal: 4, say: changed}
+  - in: {digits: 2450}
+    out: {other: 63, equal: 1, say: changed}

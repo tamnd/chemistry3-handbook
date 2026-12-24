@@ -44,6 +44,10 @@ $$ w = -\int_{V_1}^{V_2} p\,\mathrm{d}V. $$ {#eq:acc-area}
 $$ w = -nRT\,\ln\frac{V_2}{V_1}. $$ {#eq:acc-w-isothermal}
 :::
 
+::: lean der:acc-slow-work
+**A computer checked this.** Lean checked @eq:acc-w-isothermal for an ideal gas at one temperature, also when the gas is pressed together. It also compared the slowest path with one single step against the pressure at the end. For each gas that grows, the single step gives less work. That the pressure outside follows the gas on the whole way went in as it is. In a real cylinder the piston needs a small difference to move.
+:::
+
 For our gas the logarithm of 3 is 1.0986, and the work is $-\qty{8.314}{} \times 300 \times 1.0986\;\mathrm{J} = \qty{-2.74}{kJ}$. This is the most that anybody can get out of this gas on the way between these two states in a bath of 300 K.
 
 Now push the gas back. If you do it in one step, you must press with 3 bar all the way, and it costs 4.99 kJ. With more steps it gets cheaper, down to the same 2.74 kJ:

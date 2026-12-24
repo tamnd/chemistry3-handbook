@@ -44,7 +44,7 @@ chbFigure("halogen-ladders", (function () {
         });
         out.push(text("lab", x + 92, H - 8, (vi ? "đang ở " : "now at ") + sign(e, 0) + " kJ/mol"));
       });
-      if (!v.step) out.push(text("num", W / 2, ZERO + 18, vi ? "các đơn chất" : "the elements"));
+      if (!v.step) out.push(text("num", W / 2, ZERO + 18, vi ? "các nguyên tố" : "the elements"));
       return out.join("");
     },
   };

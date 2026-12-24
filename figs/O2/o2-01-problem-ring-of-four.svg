@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure o2-01-problem-ring-of-four from figs/O2/o2-01-problem-ring-of-four.py, function ring; fig:mov-problem-ring -->
-<metadata id="m3-figure">{"name": "o2-01-problem-ring-of-four", "source": "figs/O2/o2-01-problem-ring-of-four.py", "function": "ring", "labels": ["fig:mov-problem-ring"], "sha256": "7a5db09133bff0c34c348b3ea2855e410bd0f8998ad203bbe3fa2d545c34223d", "kind": "structure", "alt": "A ring of four carbon atoms with C=O at its left corner. The angle inside the ring at the carbon atom of C=O is 93.1 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-problem-ring-of-four", "source": "figs/O2/o2-01-problem-ring-of-four.py", "function": "ring", "labels": ["fig:mov-problem-ring"], "sha256": "c23a0c06f6396fe386307bd102819f7a5efb9bda75d0bad3454b3c9f853a9047", "kind": "structure", "alt": "A ring of four carbon atoms with C=O at its left corner. The angle inside the ring at the carbon atom of C=O is 93.1 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

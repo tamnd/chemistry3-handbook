@@ -51,7 +51,7 @@ Oxygen goes from −1 to −2 and to 0, so this is a disproportionation (@def:fr
 ::: example ex:sul-peroxide (How far down, and why not today?)
 The Gibbs energies of formation in water are −134.1 kJ/mol for $\ce{H2O2}$ and −237.2 for $\ce{H2O}$ [@wagman1968]. For one mole of peroxide
 <!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
-$$ \Delta G^\circ = -237.2 - (-134.1) = \qty{-103.1}{kJ/mol}. $$
+$$ \Delta G^\circ = -\qty{237.2}{} - (\qty{-134.1}{}) = \qty{-103.1}{kJ/mol}. $$
 At 25 °C the constant of balance for one mole of peroxide is $\mathrm{e}^{103100/(8.314 \times 298)} = \mathrm{e}^{41.6}$, a number with 19 digits. If only the energy counted, the bottle would hold water and nothing else.
 
 But to pull the two oxygen atoms apart costs about 210 kJ/mol [@petersson2026]. In @est:cat-alone this gave a half-life of more than a million million years at room temperature. What spoils the bottle is a side road, the wall and the dust in it.

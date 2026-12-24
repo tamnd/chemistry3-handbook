@@ -1,3 +1,0 @@
-- Added: F5 Chapter 2, "Tests", in Vietnamese, with its 36 figures and the words of testing in the glossary.
-- Fixed: Section 1 of F5 Chapter 2 now says "the line of" aluminium sulfate in the figure where the tests stand in lines, not in columns.
-- Changed: two sentences of F5 Chapter 1 in Vietnamese read better.

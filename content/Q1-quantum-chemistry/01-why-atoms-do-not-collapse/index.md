@@ -15,7 +15,7 @@ So the pan should be gone before you can read this word. It is not. You sat on a
 This is where quantum chemistry begins, and it begins without a difficult equation. You need two costs and one sum. At the end of the chapter you have the size of an atom and the energy that holds it together, both with a pencil. Then you do the same for atoms that you will never see in a bottle. @fig:col-three-views shows what we are after.
 
 ::: figure fig:col-three-views {fig=q1-01-three-views-hydrogen width=1}
-Hydrogen in three views. In the balloon, a light gas that lasts. Among the particles, the electron as a cloud around the nucleus, far too small to see. On the page, a sum of two costs with a lowest place.
+Hydrogen in three views. In the balloon, a light gas that lasts. Among the particles, the electron as a cloud around the nucleus, far too small to see. On the page, a sum of two costs with a lowest place. Hydrogen burns, so a real balloon gets helium.
 :::
 
 ## Goals

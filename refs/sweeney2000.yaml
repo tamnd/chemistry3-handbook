@@ -1,0 +1,16 @@
+key: sweeney2000
+type: article
+authors:
+  - "Linda Booth Sweeney"
+  - "John D. Sterman"
+title: "Bathtub dynamics: initial results of a systems thinking inventory"
+journal: "System Dynamics Review"
+volume: "16"
+number: "4"
+year: 2000
+pages: "249-286"
+doi: "10.1002/sdr.198"
+open: false
+note: "Only the abstract was read."
+uses:
+  E2/01: "Short tasks on stores and flows for students of a business school, who understood them poorly. The abstract only."

@@ -1,0 +1,12 @@
+key: bionumbersph2026
+type: web
+title: "Cell Biology by the Numbers: What is the pH of a cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-is-the-ph-of-a-cell/
+accessed: 2026-12-24
+open: true
+note: "pH 7.2 to 7.8 in E. coli; 10 to 100 mM of acid for one unit of pH."
+uses:
+  B1/01: "The pH and the buffer of a cell."
+  B1/02: "The size of the buffer in a cell, and a page for further reading."

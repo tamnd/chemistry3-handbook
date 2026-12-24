@@ -1,0 +1,10 @@
+title: "Vì sao nguyên tử không sụp vào trong"
+budget: 40
+concepts: []
+figures: [q1-01-opening-lives-of-things, q1-01-three-views-hydrogen, q1-01-planet-that-sends-light, q1-01-spiral-in-200000-turns, q1-01-fall-frame-by-frame, q1-01-colours-that-should-smear, q1-01-what-the-old-laws-get-right, q1-01-check-which-law-fails, q1-01-wave-in-a-shrinking-room, q1-01-cost-grows-as-the-square, q1-01-squeeze-the-room, q1-01-diffraction-as-evidence, q1-01-no-hand-that-pushes, q1-01-spread-both-ways, q1-01-check-double-the-room, q1-01-five-rooms-table, q1-01-two-costs-one-sum, q1-01-ball-in-the-cost-valley, q1-01-slope-is-zero-here, q1-01-half-and-minus-one, q1-01-constants-in-the-size, q1-01-if-planck-were-larger, q1-01-measured-against-found, q1-01-check-lowest-place, q1-01-charge-two-three-four, q1-01-muon-and-electron, q1-01-check-heavy-brother, q1-01-positron-as-a-nucleus, q1-01-scale-any-atom, q1-01-speed-against-light, q1-01-energies-over-z-squared, q1-01-guess-of-the-room, q1-01-what-is-r, q1-01-next-question-two-atoms, q1-01-lab-graph-sheet, q1-01-lab-line-of-ions, q1-01-error-electron-orbits, q1-01-error-repelled-by-the-nucleus, q1-01-problem-iron-with-one-electron, q1-01-summary-two-costs]
+data: [one-electron-ions]
+sources: [antognini2013, bohr1922, davisson1927, fee1993, kramida2024, lieb1976, olsen2017, pdg2024, stefani2009]
+source: content/Q1-quantum-chemistry/01-why-atoms-do-not-collapse/chapter.yaml
+source_hash: f2cd66be
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -15,3 +15,4 @@ note: "Tables of the mean activity coefficient for salts with single charges, fr
 uses:
   A1/06: "The values for sodium chloride, hydrochloric acid and potassium nitrate at 25 °C; they are in data/A1/hamer-wu-nacl."
   P7/03: "The activity coefficients of hydrochloric acid, sodium chloride and potassium nitrate, for the test of four formulas."
+  P7/05: "The activity coefficients of hydrochloric acid at 25 °C, beside those from the cell."

@@ -9,51 +9,51 @@ inputs:
     start: 1
 readout:
   - key: weight
-    label: {en: "Weight of this card in 1869", vi: "Khối lượng của lá bài này năm 1869"}
+    label: {en: "Weight of this card in 1869", vi: "Trọng lượng của lá bài này năm 1869"}
     digits: 1
   - key: cry
-    label: {en: "Cards that cry out so far", vi: "Số lá bài sai chỗ cho đến nay"}
+    label: {en: "Cards that cry out so far", vi: "Số lá bài kêu lên cho đến lúc này"}
     digits: 0
   - key: rare
-    label: {en: "Rare earths for the sheet of doubt", vi: "Số đất hiếm phải để riêng vì còn nghi ngờ"}
+    label: {en: "Rare earths for the sheet of doubt", vi: "Số nguyên tố đất hiếm trên tờ \"nghi ngờ\""}
     digits: 0
 say:
   easy:
     en: "The card goes under its friends. The first cards are easy."
-    vi: "Lá bài nằm cùng hàng với các nguyên tố giống nó. Những lá đầu tiên rất dễ."
+    vi: "Lá bài nằm dưới các bạn của nó. Những lá đầu tiên rất dễ."
   fits:
     en: "The card sits with its friends."
-    vi: "Lá bài nằm cùng các nguyên tố giống nó."
+    vi: "Lá bài ngồi cùng các bạn của nó."
   rare:
     en: "A rare earth. It has no friends in its line. Lay it on the sheet of doubt and go on."
-    vi: "Một đất hiếm. Trong hàng của nó không có nguyên tố nào giống nó. Hãy để riêng và chơi tiếp."
+    vi: "Một nguyên tố đất hiếm. Trong dòng của nó không có bạn nào. Hãy đặt nó lên tờ \"nghi ngờ\" rồi chơi tiếp."
   in:
     en: "Indium, 75.6. Arsenic already has the place at 75, and indium is a soft metal. It lands at the foot of the sheet."
-    vi: "Indi, 75,6. Arsenic đã giữ chỗ ở 75, còn indi là một kim loại mềm. Nó bị đặt ở cuối tờ giấy."
+    vi: "Indium, 75,6. Arsenic đã có chỗ ở 75, còn indium là một kim loại mềm. Nó rơi xuống cuối tờ giấy."
   u:
     en: "Uranium, 116. One of the heaviest metals sits in the line of aluminium, one of the lightest."
-    vi: "Urani, 116. Một trong những kim loại nặng nhất nằm cùng hàng với nhôm, một trong những kim loại nhẹ nhất."
+    vi: "Uranium, 116. Một trong những kim loại nặng nhất ngồi trong dòng của nhôm, một trong những kim loại nhẹ nhất."
   th:
     en: "Thorium, 118. Tin has 118 as well. Two cards, one chair."
-    vi: "Thori, 118. Thiếc cũng có 118. Hai lá bài, một chỗ ngồi."
+    vi: "Thorium, 118. Thiếc cũng có 118. Hai lá bài, một cái ghế."
   te:
     en: "Tellurium, 128. It sits well, but iodine with 127 is lighter and comes after it. The order runs backwards."
-    vi: "Teluri, 128. Nó ngồi đúng họ, nhưng iod với 127 lại nhẹ hơn mà đứng sau. Thứ tự bị đảo ngược."
+    vi: "Tellurium, 128. Nó ngồi đúng chỗ, nhưng iodine với 127 nhẹ hơn mà lại đứng sau nó. Thứ tự đi ngược."
   au:
     en: "Gold, 197. It sits with aluminium, and its friends copper and silver are two lines higher."
-    vi: "Vàng, 197. Nó nằm cùng nhôm, còn các bạn của nó là đồng và bạc ở trên đó hai hàng."
+    vi: "Vàng, 197. Nó ngồi cùng nhôm, còn các bạn của nó là đồng và bạc ở cao hơn hai dòng."
   hg:
     en: "Mercury, 200. It took the chair of gold behind silver. Its own chair behind cadmium is empty."
-    vi: "Thủy ngân, 200. Nó chiếm chỗ của vàng sau bạc. Chỗ của chính nó sau cadmi thì trống."
+    vi: "Thuỷ ngân, 200. Nó chiếm cái ghế của vàng sau bạc. Cái ghế của chính nó sau cadmium thì trống."
   tl:
     en: "Thallium, 204. It sits with lithium, sodium and potassium."
-    vi: "Tali, 204. Nó nằm cùng lithi, natri và kali."
+    vi: "Thallium, 204. Nó ngồi cùng lithium, natri và kali."
   pb:
     en: "Lead, 207. It sits with calcium and barium, and the chair behind tin is empty."
-    vi: "Chì, 207. Nó nằm cùng calci và bari, còn chỗ sau thiếc thì trống."
+    vi: "Chì, 207. Nó ngồi cùng calcium và barium, còn cái ghế sau thiếc thì trống."
   end:
     en: "All 63 cards lie. Eight cry out, and five rare earths are in doubt. Would you still believe the pattern?"
-    vi: "Cả 63 lá đã nằm trên bàn. Tám lá sai chỗ, năm đất hiếm còn nghi ngờ. Bạn có còn tin vào quy luật này không?"
+    vi: "Cả 63 lá đã nằm trên bàn. Tám lá kêu lên, và năm nguyên tố đất hiếm còn bị nghi ngờ. Bạn có còn tin vào quy luật này không?"
 # Counted in Python from data/F6/cards-1869/extract/cards.csv.
 checks:
   - in: {step: 1}

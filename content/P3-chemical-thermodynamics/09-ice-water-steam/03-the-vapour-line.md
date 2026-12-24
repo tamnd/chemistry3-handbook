@@ -47,6 +47,10 @@ $$ \boxed{\ln\frac{p_2}{p_1} = -\frac{\Delta_\mathrm{vap}H}{R}\left(\frac{1}{T_2
 *Three checks.* The units: J/mol divided by J/(mol K) and by K is a pure number. The direction: if $T_2 > T_1$, the bracket is negative and $\ln(p_2/p_1)$ is positive, so the pressure grows with the temperature. A number: from 100 to 120 °C the formula gives a factor of 1.95, and the table has 1.96.
 :::
 
+::: lean der:ice-clausius-clapeyron
+**A computer checked this.** Lean checked step 4: from the slope of the line to @eq:ice-cc, for any two temperatures above zero. The three assumptions went in with that slope. They are a liquid without volume, an ideal gas and a constant heat. What each of them costs, no proof can say.
+:::
+
 A plot of $\ln p$ against $1/T$ is a straight line, and its slope is $-\Delta_\mathrm{vap}H/R$. In F1 you used this line on trust (@eq:lgs-vapour). Now you know where it comes from. @fig:ice-one-over-t has three liquids. A steep line belongs to a liquid whose molecules hold each other well.
 
 ::: figure fig:ice-one-over-t {fig=p3-09-straight-in-one-over-t width=1}
@@ -109,7 +113,7 @@ You can hold that with one arm. @sec:ice-lab-question is the lab.
 
 In a room the vapour is not under its own pressure. Air is there too, and it adds 1 bar on the water. Does that change $p^*$? Only by a hair: @exr:ice-hundred-bar shows that 100 bar of gas raise it by 8 percent, so 1 bar raises it by less than a tenth of a percent. So the part of the pressure that comes from water, $p_\mathrm{w}$, can be compared with the same line as before.
 
-The *relative humidity* is $p_\mathrm{w}/p^*$. If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew). Below it water falls out, as dew, as fog, or on a cold bottle.
+The *relative humidity* is $p_\mathrm{w}/p^*$ (@def:vap-relative-humidity). If it is less than 1, water evaporates and the laundry dries, at 20 °C as well as at 100. If it is 1, there is balance. When the air gets colder, $p_\mathrm{w}$ stays and $p^*$ falls. The temperature at which they meet is the *dew point* (@fig:ice-dew; Volume T1 works with it in @def:vap-dew-point). Below it water falls out, as dew, as fog, or on a cold bottle.
 
 ::: figure fig:ice-dew {fig=p3-09-drying-air width=1}
 The dew point as a walk to the left. Air of 25 °C with 60 percent humidity has 0.0190 bar of water. It keeps this value while it cools, until it meets the line at 16.7 °C.

@@ -1,2 +1,0 @@
-- Added: F5 Chapter 3, "Files from Instruments", in Vietnamese, with its 38 figures and the words of files and columns in the glossary.
-- Fixed: the interactive picture of the packed line says "mẩu" and "giá trị kiểm tra" in Vietnamese, as the chapter does.

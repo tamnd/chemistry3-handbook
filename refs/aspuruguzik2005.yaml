@@ -1,0 +1,15 @@
+key: aspuruguzik2005
+type: article
+authors: [Alán Aspuru-Guzik, Anthony D. Dutoi, Peter J. Love, Martin Head-Gordon]
+title: "Simulated Quantum Computation of Molecular Energies"
+journal: Science
+volume: 309
+pages: "1704-1707"
+year: 2005
+doi: 10.1126/science.1113479
+url: https://doi.org/10.1126/science.1113479
+accessed: 2026-12-24
+open: false
+note: "We read the abstract only. It says that the number of quantum bits grows in a straight line with the number of basis functions, and the number of steps as a power of it."
+uses:
+  Q1/14: "The number of quantum bits for a molecule, in the problem on the next water molecule."

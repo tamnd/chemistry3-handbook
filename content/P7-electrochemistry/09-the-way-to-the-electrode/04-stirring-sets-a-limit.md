@@ -106,7 +106,7 @@ At pH 10 there is only about 0.1 mmol/L of $\ce{OH-}$, so the metal is soon hung
 The limiting current of a gold disc against the root of its speed, for three values of pH. Dots: read by us from the open data at the flattest place of each curve. Lines: through zero and the mean of the dots. Data: Hideg and others, 2026, CC BY 4.0 [@hideg2026]; we took means and divided by the area of the disc.
 :::
 
-The dots lie on lines through zero, within 8 percent for these three. Between the lowest and the highest line the concentration grows by a factor of 6.4, and so does the current: 6.5. The metal does not matter either. On platinum, in the same water, the ceiling is within 6 percent of that on gold, although platinum reaches it 0.15 V earlier.
+The dots lie on lines through zero, within 8 percent for these three. Between the lowest and the highest line the concentration grows by a factor of 6.4, and so does the current: 6.5. The metal does not matter either. On platinum, in the same water, the ceiling is within 6 percent of that on gold, although platinum reaches it more than a tenth of a volt earlier.
 
 ## Two waits in a row {#sec:way-two-in-a-row}
 

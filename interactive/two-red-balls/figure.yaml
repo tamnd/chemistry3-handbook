@@ -1,0 +1,218 @@
+# F7, chapter 7. An octahedron with two red and four blue corners, and one turn of each class. The still picture is figs/F7/f7-07-two-red-balls.py.
+# The drawings 1 to 3 have the red corners opposite each other, the drawings 4 to 15 have them side by side.
+uses: space
+inputs:
+  - key: drawing
+    label: {en: "Drawing", vi: "Hình vẽ số"}
+    min: 1
+    max: 15
+    step: 1
+    start: 6
+  - key: do
+    label: {en: "Turn (0 none, 1 third, 2 half through two edges, 3 quarter, 4 half)", vi: "Phép quay (0 không, 1 một phần ba, 2 nửa vòng qua hai cạnh, 3 góc vuông, 4 nửa vòng)"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: go
+    label: {en: "How much of the turn is done, percent", vi: "Đã quay bao nhiêu, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -16
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 14
+readout:
+  - key: angle
+    label: {en: "Angle between the two red corners, seen from the middle, degrees", vi: "Góc giữa hai đỉnh đỏ, nhìn từ tâm, độ"}
+    digits: 0
+  - key: stay
+    label: {en: "How many of the 15 drawings this turn leaves as they are", vi: "Phép quay này giữ nguyên bao nhiêu trong 15 hình vẽ"}
+    digits: 0
+say:
+  none:
+    en: "The first move turns nothing, so all fifteen drawings stay. Choose a turn."
+    vi: "Phép đầu tiên không quay gì cả, nên cả mười lăm hình vẽ đều giữ nguyên. Hãy chọn một phép quay."
+  way:
+    en: "The broken rings show where the red corners were. Turn on to 100 percent."
+    vi: "Các vòng nét đứt cho biết các đỉnh đỏ đã ở đâu. Hãy quay tiếp đến 100 phần trăm."
+  same:
+    en: "Red stands where red stood. This turn leaves this drawing as it is."
+    vi: "Màu đỏ nằm đúng chỗ màu đỏ cũ. Phép quay này giữ nguyên hình vẽ này."
+  three:
+    en: "Now it is another drawing of the same thing. The red corners are still opposite, so it is one of the three."
+    vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn đối diện nhau, nên nó là một trong ba hình."
+  twelve:
+    en: "Now it is another drawing of the same thing. The red corners are still neighbors, so it is one of the twelve."
+    vi: "Bây giờ đó là một hình vẽ khác của cùng một vật. Các đỉnh đỏ vẫn kề nhau, nên nó là một trong mười hai hình."
+checks:
+  - in: {drawing: 1, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 15, say: none}
+  - in: {drawing: 1, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 0, say: three}
+  - in: {drawing: 1, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: same}
+  - in: {drawing: 1, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 1, say: same}
+  - in: {drawing: 1, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: same}
+  - in: {drawing: 2, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 15, say: none}
+  - in: {drawing: 2, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 0, say: three}
+  - in: {drawing: 2, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: three}
+  - in: {drawing: 2, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 1, say: three}
+  - in: {drawing: 2, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: same}
+  - in: {drawing: 3, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 15, say: none}
+  - in: {drawing: 3, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 0, say: three}
+  - in: {drawing: 3, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: three}
+  - in: {drawing: 3, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 1, say: three}
+  - in: {drawing: 3, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 180, stay: 3, say: same}
+  - in: {drawing: 4, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 4, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 4, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 4, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 4, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 5, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 5, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 5, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 5, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 5, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 6, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 6, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 6, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 6, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 6, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 7, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 7, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 7, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 7, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 7, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 8, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 8, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 8, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: same}
+  - in: {drawing: 8, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 8, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 9, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 9, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 9, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 9, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 9, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 10, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 10, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 10, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 10, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 10, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 11, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 11, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 11, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 11, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 11, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 12, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 12, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 12, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 12, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 12, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 13, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 13, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 13, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: same}
+  - in: {drawing: 13, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 13, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 14, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 14, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 14, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 14, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 14, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 15, do: 0, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 15, do: 1, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: twelve}
+  - in: {drawing: 15, do: 2, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 15, do: 3, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: twelve}
+  - in: {drawing: 15, do: 4, go: 100, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: twelve}
+  - in: {drawing: 5, do: 0, go: 40, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 15, say: none}
+  - in: {drawing: 5, do: 1, go: 40, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 0, say: way}
+  - in: {drawing: 5, do: 2, go: 40, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: way}
+  - in: {drawing: 5, do: 3, go: 40, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 1, say: way}
+  - in: {drawing: 5, do: 4, go: 40, turn: 0, tilt: 0}
+    out: {angle: 90, stay: 3, say: way}

@@ -1,0 +1,19 @@
+key: turner2017
+type: article
+authors:
+  - "Alexander J. Turner"
+  - "Christian Frankenberg"
+  - "Paul O. Wennberg"
+  - "Daniel J. Jacob"
+title: "Ambiguity in the causes for decadal trends in atmospheric methane and hydroxyl"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "114"
+number: "21"
+year: 2017
+pages: "5367-5372"
+doi: "10.1073/pnas.1616020114"
+open: true
+note: "Only the abstract was read. Free to read."
+uses:
+  E2/01: "A model with two boxes fits the measured methane with a change of the sources and also with a change of the sink. The abstract only."
+  E2/03: "The measurements fit more than one story of methane and OH. The abstract only."

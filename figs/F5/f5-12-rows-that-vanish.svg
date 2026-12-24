@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure f5-12-rows-that-vanish from figs/F5/f5-12-two.py, function vanish; fig:dbs-vanish -->
-<metadata id="m3-figure">{"name": "f5-12-rows-that-vanish", "source": "figs/F5/f5-12-two.py", "function": "vanish", "labels": ["fig:dbs-vanish"], "sha256": "e05f4ef9cf2f527218b597d30024f070fcc55414dc58e1b411e5d1620bdfa7ef", "kind": "drawing", "alt": "Two lists of fifty lines each. 47 small squares of the first list are joined to 47 squares of the second. Three squares of each list are left over: W-07, W-23 and W-41 in the first, and W-7, W23 and w-41 in the second. The samples are invented."}</metadata>
+<metadata id="m3-figure">{"name": "f5-12-rows-that-vanish", "source": "figs/F5/f5-12-two.py", "function": "vanish", "labels": ["fig:dbs-vanish"], "sha256": "9063b6c44c5181bc5cc6c036102dbdf55db429b485e0d0d5c5e4c8e95800b757", "kind": "drawing", "alt": "Two lists of fifty lines each. 47 small squares of the first list are joined to 47 squares of the second. Three squares of each list are left over: W-07, W-23 and W-41 in the first, and W-7, W23 and w-41 in the second. The samples are invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
