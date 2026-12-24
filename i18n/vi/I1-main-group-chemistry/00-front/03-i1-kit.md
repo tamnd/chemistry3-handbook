@@ -48,7 +48,7 @@ Các quy tắc trong tám hình.
 - **Có thứ bắn vào mắt:** rửa ngay bằng nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và vẫn rửa tiếp. Trong lúc bạn rửa, một người khác gọi trung tâm chống độc. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - **Hạt đậu hay viên đất nặn mắc trong mũi hay trong tai:** đừng tự lấy ra ở nhà. Hãy đi khám bác sĩ ngay trong ngày.
 - **Vết cắt nhỏ vì kéo:** ấn một miếng vải sạch lên vết cắt và giữ yên. Nếu sau mười phút máu chưa cầm, hoặc vết cắt rộng, hãy đi khám bác sĩ. Khi một vết cắt chảy máu nhiều, hãy gọi số cấp cứu.
-- **Không khí có mùi gắt sau khi hai chất tẩy rửa gặp nhau:** mọi người ra ngay chỗ thoáng khí ở ngoài, và một người gọi điện từ đó.
+- **Có khí bốc lên sau khi hai chất tẩy rửa gặp nhau:** mọi người ra ngay chỗ thoáng khí ở ngoài, và một người gọi điện từ đó.
 - **Nếu bạn không chắc, hãy gọi.** Mười cuộc gọi thừa vẫn tốt hơn một cuộc gọi thiếu.
 
 Làm xong, các chất lỏng vào bồn rửa cùng với nước, lần lượt từng thứ một. Hạt đậu, vỏ trứng và sợi len vào thùng rác, còn giấy vào chỗ giấy vụn. Tăm thì bỏ vào một cái hộp hay túi đóng kín trước, rồi mới vào thùng rác. Đất nặn trở lại gói của nó, ở nơi trẻ nhỏ không với tới. Thứ gì đã dùng cho bài thực hành thì không trở lại bếp.

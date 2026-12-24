@@ -42,7 +42,7 @@ Nếu bạn đã học môn này một lần, và tất cả những gì còn l�
 
 Một tác giả lập kế hoạch và dẫn dắt bộ sách. Các tác tử AI viết phần lớn lời văn, hình vẽ và chương trình của tập này. Mỗi chương có hai tác tử AI khác đọc, một đọc phần hoá học và một đọc phần an toàn. Rồi một tác tử đọc qua tất cả các chương và sửa những chỗ không khớp nhau. Bản tiếng Việt cũng do một tác tử AI viết, và hai tác tử khác đọc lại. Những tác tử như thế có thể sai mà nghe vẫn rất chắc chắn, nên cuốn sách không dựa vào lời của chúng:
 
-- Các giá trị nhiệt, giá của electron và khoảng cách đến từ những bảng mà ai cũng xem được, và bảng nào cũng có tên ghi bên cạnh. Các tệp nằm trong kho lưu trữ của cuốn sách.
+- Các giá trị nhiệt, giá của electron và khoảng cách đến từ những bảng mà ai cũng xem được, và bảng nào cũng có tên ghi bên cạnh. Các tệp nằm trong kho mã nguồn của cuốn sách.
 - Các chương trình tính các con số và vẽ các hình. Nhiều chương trình trong số ấy dừng lại khi lời văn nói một con số khác.
 - Chỗ nào hai bảng không khớp nhau, chương sách cho xem cả hai và nói nó chọn bảng nào.
 - Có một tác tử chỉ lo về an toàn. Chưa có người nào được đào tạo về an toàn đọc các trang của nó.

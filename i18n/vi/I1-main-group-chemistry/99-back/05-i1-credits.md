@@ -86,7 +86,7 @@ Sau hơn một nửa bảng này là một cái tên. Donald Wagman và các đ�
 
 ## Phần chữ
 
-Mỗi chương kết thúc bằng phần ghi chú riêng, nơi các khẳng định và câu chuyện có nguồn của chúng, và bằng danh sách những tài liệu mà chương ấy trích dẫn. Các ý nghĩ sai trong những khung "Lỗi hay gặp" lấy từ các nghiên cứu với người học, nếu có nghiên cứu như thế. Khung nào không dựa vào nghiên cứu thì nói rõ điều đó.
+Mỗi chương kết thúc bằng phần ghi chú riêng, nơi các khẳng định và câu chuyện có nguồn của chúng, và bằng danh sách những tài liệu mà chương ấy trích dẫn. Các ý trong những khung "Quan niệm sai" lấy từ các nghiên cứu với người học, nếu có nghiên cứu như thế. Khung nào không dựa vào nghiên cứu thì nói rõ điều đó.
 
 ## Từ đây đi tiếp
 
