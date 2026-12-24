@@ -6563,3 +6563,23 @@ entries:
     home: I1
     source: choice of this project
     note: "a compound in which the atom of a noble gas has bonds. A gas atom in a cage does not count. No textbook was opened for this term yet"
+  - en: critical element
+    vi: nguyên tố trọng yếu
+    home: I1
+    source: choice of this project
+    note: "an element with a supply that fails easily and a loss that would be large. Always for somebody and for one year. No textbook was opened for this term yet"
+  - en: residence time
+    vi: thời gian lưu
+    home: I1
+    source: choice of this project
+    note: "store over flow, the mean stay of an atom in a store. No textbook was opened for this term yet"
+  - en: companion element
+    vi: nguyên tố đi kèm
+    home: I1
+    source: choice of this project
+    note: "an element that is dug up only together with another one. No textbook was opened for this term yet"
+  - en: scrap
+    vi: phế liệu
+    home: I1
+    source: choice of this project
+    note: "used metal that is melted again. No textbook was opened for this term yet"
