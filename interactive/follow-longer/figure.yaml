@@ -3,7 +3,7 @@
 # The still picture is figs/P4/p4-02-follow-longer.py: the end at one half-life.
 inputs:
   - key: t
-    label: {en: "End of the run (first half-lives)", vi: "Lúc kết thúc (chu kỳ bán huỷ đầu)"}
+    label: {en: "End of the run (first half-lives)", vi: "Lần chạy dừng sau (chu kì bán huỷ đầu)"}
     min: 0.4
     max: 4
     step: 0.2
@@ -14,11 +14,11 @@ readout:
     unit: "%"
     digits: 0
   - key: one
-    label: {en: "Order 1 leaves over", vi: "Bậc 1 còn dư"}
+    label: {en: "Order 1 leaves over", vi: "Phần dư với bậc 1"}
     unit: "%"
     digits: 1
   - key: two
-    label: {en: "Order 2 leaves over", vi: "Bậc 2 còn dư"}
+    label: {en: "Order 2 leaves over", vi: "Phần dư với bậc 2"}
     unit: "%"
     digits: 1
 say:
@@ -27,10 +27,10 @@ say:
     vi: "Cả hai đường đều đi qua các điểm tốt như mức các điểm cho phép. Lần chạy này không quyết định được."
   doubt:
     en: "Order 1 leaves {one} percent over, and the points jump by 1. You begin to doubt it."
-    vi: "Bậc 1 để lại {one} phần trăm, còn các điểm chỉ nhảy 1 phần trăm. Bạn bắt đầu nghi ngờ nó."
+    vi: "Bậc 1 để lại phần dư {one} phần trăm, còn các điểm chỉ nhảy 1 phần trăm. Bạn bắt đầu nghi ngờ nó."
   clear:
     en: "Order 1 leaves {one} percent over, and its misses have a pattern. Order 2 stays within the jump of the points."
-    vi: "Bậc 1 để lại {one} phần trăm, và các chỗ lệch có quy luật. Bậc 2 vẫn nằm trong độ nhảy của các điểm."
+    vi: "Bậc 1 để lại phần dư {one} phần trăm, và các chỗ lệch có quy luật. Bậc 2 vẫn nằm trong mức nhảy của các điểm."
 # The numbers of the first check were found with a second program as well (numpy, a grid of 2401 values of k): 2.0 and 0.4 at t = 1.
 checks:
   - in: {t: 1}

@@ -21,6 +21,6 @@ def control(c):
             c.path([f(a, 0), f(a + 0.3, 0), f(a + 0.3, v), f(a, v)], closed=True, color=col, width=0.9, fill=tint(col, 0.55 if k else 0.8))
             c.label(f(a + 0.15, v), WORDS[i][k], pos="above", gap=3, color=col, tick=True)
         c.label((f(i + 0.5, 0)[0], 0.35), "\\mathrm{" + "PQR"[i] + "}", pos="center")
-    for x, y, col, words, pale in ((8.9, 5.55, USED, "step 1", 0.8), (10.3, 5.55, FORMED, "step 2", 0.55)):
+    for x, y, col, words, pale in ((8.1, 5.55, USED, "step 1", 0.8), (10.3, 5.55, FORMED, "step 2", 0.55)):
         c.path([(x - 0.3, y - 0.13), (x - 0.04, y - 0.13), (x - 0.04, y + 0.13), (x - 0.3, y + 0.13)], closed=True, color=col, width=0.9, fill=tint(col, pale))
         c.text((x, y), words, pos="right", gap=2, color=col)

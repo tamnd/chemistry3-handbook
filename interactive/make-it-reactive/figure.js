@@ -24,7 +24,7 @@ chbFigure("make-it-reactive", (function () {
     [0, 0.25, 0.5, 0.75, 1].forEach(function (y) { if (y) out.push(line("grid", L, Y(y), E, Y(y))); out.push(text("num", L - 6, Y(y) + 3.5, t.num(y, y % 0.5 ? 2 : y % 1 ? 1 : 0), "end")); });
     [0, 1, 2, 3, 4].forEach(function (x) { if (x) out.push(line("grid", X(x), T, X(x), B)); out.push(text("num", X(x), B + 14, t.num(x, 0))); });
     out.push(line("axis", L, B, E + 8, B), line("axis", L, B, L, T - 8));
-    out.push(text("lab", E + 8, B + 30, vi ? "thời gian, giờ" : "time, h", "end"), text("lab", L + 6, T - 9, vi ? "phần so với lượng ban đầu" : "part of the start", "start"));
+    out.push(text("lab", E + 8, B + 30, vi ? "thời gian, giờ" : "time, h", "end"), text("lab", L + 6, T - 9, vi ? "phần so với lúc đầu" : "part of the start", "start"));
   }
   function curve(t, fn, hex, w, dash) {
     var pts = [], i, x;

@@ -15,7 +15,7 @@ inputs:
     start: 25
 readout:
   - key: f
-    label: {en: "Factor for ten degrees more", vi: "Hệ số khi thêm mười độ"}
+    label: {en: "Factor for ten degrees more", vi: "Thừa số khi thêm mười độ"}
     digits: 2
 say:
   below:
@@ -23,7 +23,7 @@ say:
     vi: "Thêm mười độ làm phản ứng này nhanh gấp {f} lần. Như vậy chưa đến gấp đôi: rào năng lượng quá thấp so với quy tắc ở nhiệt độ này."
   two:
     en: "Here the old rule is true. Now move the temperature and leave the barrier: the factor changes."
-    vi: "Ở đây quy tắc cũ đúng. Hãy đổi nhiệt độ và giữ nguyên rào năng lượng: hệ số sẽ thay đổi."
+    vi: "Ở đây quy tắc cũ đúng. Hãy đổi nhiệt độ và giữ nguyên rào năng lượng: thừa số sẽ thay đổi."
   above:
     en: "Ten degrees more make this reaction {f} times as fast. That is more than double."
     vi: "Thêm mười độ làm phản ứng này nhanh gấp {f} lần. Như vậy là hơn gấp đôi."

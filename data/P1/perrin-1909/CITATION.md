@@ -32,4 +32,4 @@ A program that reads images typed the numbers of the French book from the pictur
 - The found numbers of `rings.csv` have the sum 501, and the text says 500.
 - A dot of `track.csv` was read to about a tenth of a square, or 0.3 µm.
 - The value for the blue of the sky has a question mark in the book.
-- The temperature of the water is not printed for any of these series.
+- The French book prints no temperature of the water with these series. The text of 1910 gives 20 °C for the grains with the radius 0.212 µm. We found no temperature for the smaller grains.
