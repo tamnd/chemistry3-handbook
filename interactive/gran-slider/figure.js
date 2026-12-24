@@ -28,7 +28,7 @@ chbFigure("gran-slider", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       [0, 60, 120, 180, 240].forEach(function (y) { out.push(line(y ? "grid" : "axis", L, Y(y), R, Y(y)), text("num", L - 6, Y(y) + 4, y, "end")); });
       [10, 12, 14, 16, 18, 20, 22, 24].forEach(function (x) { out.push(line("grid", X(x), T, X(x), B), text("num", X(x), B + 15, x)); });
-      out.push(line("axis", L, T, L, B), text("lab", (L + R) / 2, H - 12, vi ? "bazơ đã thêm, mL" : "base added, mL"), text("lab", L - 40, 13, "V · 10^(\u2212pH), 10\u207B\u2076 mL", "start"));
+      out.push(line("axis", L, T, L, B), text("lab", (L + R) / 2, H - 12, vi ? "base đã thêm, mL" : "base added, mL"), text("lab", L - 40, 13, "V · 10^(\u2212pH), 10\u207B\u2076 mL", "start"));
       var x0 = Math.max(10, m.end + 240 / m.steep);
       out.push(stroke(LINE, 2.4, false, [[X(x0), Y(m.steep * (x0 - m.end))], [X(m.end), Y(0)]]));
       points(v).forEach(function (q, i) { out.push(dot(X(q[0]), Y(Math.min(240, q[1])), 5, i < v.cover ? "#9CA3AF" : LINE, i < v.cover)); });

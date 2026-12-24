@@ -34,7 +34,7 @@ A cube around one ion, with its border ions cut, and the next larger one. The pa
 
 With this cut, the sum obeys. The cubes with one, two, three, four and five steps to each side give
 
-$$ 1.4560, \quad 1.7518, \quad 1.7470, \quad 1.7477, \quad 1.7475, $$
+$$ \qty{1.4560}{}, \quad \qty{1.7518}{}, \quad \qty{1.7470}{}, \quad \qty{1.7477}{}, \quad \qty{1.7475}{}, $$
 
 and @fig:cyc-sum-that-settles shows how fast the line becomes flat.
 
@@ -81,8 +81,8 @@ Two things in this table are worth a second look. First, eight neighbours are ha
 
 ::: example ex:cyc-pull-of-mgo (Magnesium oxide against sodium fluoride)
 Both have the rock salt pattern, and their distances are similar: 231.7 pm in $\ce{NaF}$ and 210.65 pm in $\ce{MgO}$ [@swanson1953a]. By @eq:cyc-madelung the pull is
-$$ \ce{NaF}: \quad 1.7476 \times \frac{138935}{231.7} = \qty{1048}{kJ/mol}, $$
-$$ \ce{MgO}: \quad 1.7476 \times \frac{138935 \times 4}{210.65} = \qty{4611}{kJ/mol}. $$
+$$ \ce{NaF}: \quad \qty{1.7476}{} \times \frac{\qty{138935}{}}{\qty{231.7}{}} = \qty{1048}{kJ/mol}, $$
+$$ \ce{MgO}: \quad \qty{1.7476}{} \times \frac{\qty{138935}{} \times 4}{\qty{210.65}{}} = \qty{4611}{kJ/mol}. $$
 The factor is 4.4. The charges give 4, since both are doubled. The shorter distance gives the other 1.1. No wonder that magnesia, which is $\ce{MgO}$, lines ovens.
 :::
 
