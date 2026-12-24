@@ -6,7 +6,7 @@ P. J. Linstrom and W. G. Mallard (editors), *NIST Chemistry WebBook*, NIST Stand
 
 | File | What it holds |
 | --- | --- |
-| `extract/gases.csv` | Every heat of formation of the gas at 298 K that the WebBook lists for 40 hydrocarbons and radicals of Chapter 2 of volume O3, in kJ/mol, with its error, its method and its first author: open chains, branched alkanes, rings, molecules with two rings, and the pieces that are left when one hydrogen is taken away |
+| `extract/gases.csv` | Every heat of formation of the gas at 298 K that the WebBook lists for the 43 molecules, radicals and atoms of Chapter 2 of volume O3, in kJ/mol, with its error, its method and its first author: open chains, branched alkanes, rings, molecules with two rings, the pieces that are left when one hydrogen is taken away, and water with its two pieces |
 | `extract/liquids.csv` | For cyclobutane, cycloheptane and cyclononane, which have no value for the gas: the heats of formation of the liquid and the heats of vaporization |
 
 `fetch.py` reads both files from the pages. Nothing was typed by hand. Some of the molecules are in `data/O1/gas-heats-o1` too, from the same pages and with the same values.

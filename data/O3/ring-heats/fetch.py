@@ -27,7 +27,8 @@ CAGES = {"bicyclo-1-1-0-butane": 157335, "bicyclo-2-1-0-pentane": 185944, "bicyc
          "bicyclo-4-1-0-heptane": 286088, "spiropentane": 157404, "bicyclo-2-2-1-heptane": 279232, "trans-decalin": 493027}
 RADICALS = {"methyl": 2229074, "methylene": 2465567, "methylidyne": 3315375, "ethyl": 2025561, "isopropyl": 2025550,
             "tert-butyl": 1605738, "benzyl": 2154565, "phenyl": 2396012, "methane": 74828, "benzene": 71432, "toluene": 108883}
-GASES = {**CHAINS, **BRANCHED, **RINGS, **CAGES, **RADICALS}
+WATER = {"water": 7732185, "hydroxyl": 3352576, "oxygen-atom": 17778802}
+GASES = {**CHAINS, **BRANCHED, **RINGS, **CAGES, **RADICALS, **WATER}
 LIQUIDS = {"cyclobutane": 287230, "cycloheptane": 291645, "cyclononane": 293550}   # gas from the liquid and the vaporization
 HEAD = ("molecule", "quantity", "value_kJ_mol", "error_kJ_mol", "method", "reference")
 STEP = -20.7                      # one more CH2 in an open chain, kJ/mol
