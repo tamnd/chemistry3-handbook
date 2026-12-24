@@ -27,7 +27,7 @@ If only chance decides, then the parts go with the numbers of hydrogen atoms, an
 
 *Solution.* By @eq:eli-preference
 
-$$ q = \frac{71.1}{28.9}\cdot\frac{6}{2} = 2.46 \times 3 = 7.4. $$
+$$ q = \frac{\qty{71.1}{}}{\qty{28.9}{}}\cdot\frac{6}{2} = \qty{2.46}{} \times 3 = \qty{7.4}{}. $$
 
 One inner hydrogen atom leaves 7.4 times as often as one outer one. At 25 °C this factor belongs to a difference of $2.48 \times \ln 7.4 = \qty{5.0}{kJ/mol}$ between the hills.
 

@@ -26,7 +26,7 @@ say:
     vi: "Chỉ chương trình nói 99 phần trăm mới đưa bạn tới 95, và bạn phải tin danh sách gần như hoàn toàn."
   none:
     en: "None of the three reaches 95 percent. More suspects on the list help more than a better program."
-    vi: "Không chương trình nào đạt 95 phần trăm. Thêm ứng viên vào danh sách có ích hơn một chương trình tốt hơn."
+    vi: "Không chương trình nào đạt 95 phần trăm. Thêm nghi phạm vào danh sách có ích hơn một chương trình tốt hơn."
   low:
     en: "You think that the right one is probably missing. Now the program tells you hardly anything about A."
     vi: "Bạn nghĩ rằng cấu trúc đúng có lẽ không có trong danh sách. Lúc này chương trình hầu như không cho biết gì về A."
