@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.93pt" height="233.87pt" viewBox="0 0 327.93 233.87">
 <!-- figure o2-02-share-against-k from figs/O2/o2-02-share-against-k.py, function share_curve; fig:add-share-curve -->
-<metadata id="m3-figure">{"name": "o2-02-share-against-k", "source": "figs/O2/o2-02-share-against-k.py", "function": "share_curve", "labels": ["fig:add-share-curve"], "sha256": "b6228b9a968b096785ef81e6d28d85b35adbed76895802335189e10fba563eba", "kind": "graph", "alt": "A curve in the form of an S. The horizontal axis is the constant from 10 to the power minus 4 to 10 to the power 4. A second line below has the energy from +22.8 to -22.8 kJ/mol. The upright axis is the share from 0 to 100 percent. Acetone lies at 0.20 percent, ethanal at 55 percent and methanal at 99.95 percent. The curve goes through 50 percent where the constant is 1 and the energy is zero."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-share-against-k", "source": "figs/O2/o2-02-share-against-k.py", "function": "share_curve", "labels": ["fig:add-share-curve"], "sha256": "540b61212bdb003e914e274ef5fa2d2c07489bf0315ce09afb9c4bbaa48fa1c8", "kind": "graph", "alt": "A curve in the form of an S. The horizontal axis is the constant from 10 to the power minus 4 to 10 to the power 4. A second line below has the energy from +22.8 to -22.8 kJ/mol. The upright axis is the share from 0 to 100 percent. Acetone lies at 0.20 percent, ethanal at 55 percent and methanal at 99.95 percent. The curve goes through 50 percent where the constant is 1 and the energy is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

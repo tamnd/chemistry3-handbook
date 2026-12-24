@@ -11,3 +11,4 @@ open: false
 note: "Only the abstract was read, in the Crossref record. It gives the state before the work: the width of the ring from naphthalene and anthracene is 2.49 angstroms, a flat ring as in graphite needs 2.46 and a bent one as in diamond 2.52, so nobody could decide. The chief difficulty was that the unit cell always held more than one molecule."
 uses:
   F6/08: "A benzene ring in a crystal, seen with X-rays."
+  O2/09: "The flat ring of six carbon atoms, seen with X-rays."

@@ -1,0 +1,14 @@
+key: ojha2022
+type: article
+authors: [Kasinath Ojha, Katharina Doblhoff-Dier, Marc T. M. Koper]
+title: "Double-layer structure of the Pt(111)-aqueous electrolyte interface"
+journal: Proceedings of the National Academy of Sciences
+volume: 119
+number: 3
+year: 2022
+pages: e2116016119
+doi: 10.1073/pnas.2116016119
+open: true
+note: "The dip in the capacitance of a platinum crystal in thin acid, how four salts fill it, and a model with weak attraction of the ions. Read at PubMed Central, PMC8784099, licence CC BY-NC-ND 4.0. No figure is taken from it."
+uses:
+  P7/04: "How the curves were measured, the area of the crystal, and what the authors propose."
