@@ -15,3 +15,4 @@ note: "Measured in short chains of alanine at 25 °C and 0.1 M KCl. The summary 
 uses:
   B1/02: "The pKa values of the groups in a chain, for the shares at each pH and the buffer of a cell."
   B1/03: "The pKa values of the groups in a chain."
+  B1/07: "The values of the side chains for the curve against pH."
