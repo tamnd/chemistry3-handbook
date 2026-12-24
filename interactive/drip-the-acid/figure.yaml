@@ -2,7 +2,7 @@
 # picture is figs/F5/f5-09-read.py (f5-09-drip-the-acid), and the start is its dotted line.
 inputs:
   - key: acid
-    label: {en: "Acid added, mmol/L", vi: "Axit đã thêm, mmol/L"}
+    label: {en: "Acid added, mmol/L", vi: "Acid đã thêm, mmol/L"}
     min: 0
     max: 5
     step: 0.25
@@ -20,13 +20,13 @@ readout:
 say:
   none:
     en: "The well water as it is. Add a little acid and watch HCO₃⁻."
-    vi: "Nước giếng như ban đầu. Hãy thêm một ít axit và để ý HCO₃⁻."
+    vi: "Nước giếng như ban đầu. Hãy thêm một ít acid và để ý HCO₃⁻."
   holds:
     en: "The water resists. HCO₃⁻ takes the H⁺ and becomes CO₂, so the pH falls slowly."
     vi: "Nước còn chống lại được. HCO₃⁻ nhận H⁺ và thành CO₂, nên pH giảm chậm."
   last:
     en: "Hardly any HCO₃⁻ is left. The next drop of acid will move the pH far."
-    vi: "HCO₃⁻ gần như đã hết. Giọt axit tiếp theo sẽ làm pH đổi rất nhiều."
+    vi: "HCO₃⁻ gần như đã hết. Giọt acid tiếp theo sẽ làm pH đổi rất nhiều."
   gone:
     en: "The HCO₃⁻ is used up. The new H⁺ stays free, and the pH is low."
     vi: "HCO₃⁻ đã dùng hết. H⁺ thêm vào ở lại trong nước, và pH thấp."

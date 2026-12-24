@@ -781,6 +781,38 @@ balloon:
   buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
   disposal: {en: "the waste bin", vi: "thùng rác"}
   note: "A small part: a piece of a balloon can choke a small child. Not for a person with an allergy to latex."
+
+# The home labs of T1: a slice of bread that dries, and a leaking bottle that comes to rest (the bottle is also in P4)
+
+slice-of-bread:
+  name: {en: "slice of bread", vi: "lát bánh mì"}
+  words: {en: ["slice of bread", "slices of bread"], vi: ["lát bánh mì"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 2 pieces}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food, after one day at most", vi: "thùng rác thực phẩm, sau nhiều nhất một ngày"}
+  note: "It lies in the open for one day at most, on its own plate and out of the reach of small children and animals. Then it goes into the bin, also when it still looks good, because mould and germs do not always show. Nobody eats it, nobody smells at it, and no animal gets it."
+drink-bottle:
+  name: {en: "plastic bottle of a drink", vi: "chai nhựa đựng nước uống"}
+  words: {en: ["plastic bottle of a drink", "bottle of a drink"], vi: ["chai nhựa đựng nước uống"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 piece}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the collection of plastic, with the cap on", vi: "thùng gom nhựa tái chế, vặn nắp lại"}
+  note: "Empty and clean, of 1.5 L at most, of thin clear plastic. Never of glass, never one that held a cleaner or another product that is no drink, and never one with a sports cap, because a small child can choke on its parts. It holds water from the cold tap only. The one exception is the salt water of lab:rec-salt-and-sand: there the old label comes off first, 'salt water, not for drinking' stands on the bottle, and the bottle is emptied and thrown away at the end of the lab. It is never closed with a gas or with ice in it, because it can burst. Nobody drinks from it again."
+drawing-pin:
+  name: {en: "drawing pin", vi: "đinh ghim"}
+  words: {en: ["drawing pin", "drawing pins"], vi: ["đinh ghim"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 2 pieces}
+  adult: true
+  buy: {en: "a shop for school things", vi: "cửa hàng văn phòng phẩm"}
+  disposal: {en: "back into its box, for the next time", vi: "cất lại vào hộp để dùng lần sau"}
+  note: "It is sharp and small, and a child can swallow it. An adult uses it, with safety glasses on, and pushes away from the hand. The pins are counted before and after, and they go back into the box at once. Not in a room with a child under six years or an animal. When a pin is swallowed or cannot be found and a child was there, call the emergency number at once."
+
 plastic-mirror:
   name: {en: "flat plastic mirror", vi: "gương phẳng bằng nhựa"}
   words: {en: ["plastic mirror", "plastic mirrors"], vi: ["gương nhựa", "gương phẳng bằng nhựa"]}
@@ -801,3 +833,62 @@ paper-straw:
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "the waste bin; the cut pieces are swept up", vi: "thùng rác; quét gọn các mẩu đã cắt"}
   note: "Dry straws of paper, for the rods of a model. They are cut with scissors on a table, in pieces of 3 cm or more. No straw of a lab goes into the mouth, and none is used for drinking afterwards. A short piece can choke: no child under six years and no animal is in the room, and the pieces are counted before and after. Nobody runs or walks about with a straw or a model in the hand. Not near a flame."
+
+# The three home labs of O2: a table of smells, a fish with lemon, and two saucers
+
+cinnamon-stick:
+  name: {en: "cinnamon stick", vi: "thanh quế"}
+  words: {en: ["cinnamon stick", "stick of cinnamon"], vi: ["thanh quế"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 piece}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "Only as a stick, and never as a powder, because a powder of cinnamon that is breathed in hurts the lungs. For the nose only: nobody eats it, burns it or puts it into water. Not for a person with an allergy to cinnamon."
+vanilla-sugar:
+  name: {en: "vanilla sugar", vi: "đường vani"}
+  words: {en: ["vanilla sugar"], vi: ["đường vani"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 10 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "From a food shop, in its paper bag. No essence and no bottle of aroma in its place. For the nose only in a lab, and nobody eats it afterwards."
+almond-biscuit:
+  name: {en: "almond biscuit or marzipan", vi: "bánh hạnh nhân"}
+  words: {en: ["almond biscuit", "marzipan"], vi: ["bánh hạnh nhân", "kẹo hạnh nhân"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 piece}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "A person with an allergy to nuts, or to another part of the food, does not take part, and then this food stays out of the room for all. No bitter almonds, no kernels of apricots, no bottle of aroma and no oil for perfume in its place. For the nose only in a lab, and nobody eats it afterwards."
+cucumber:
+  name: {en: "cucumber", vi: "dưa chuột"}
+  words: {en: ["cucumber", "slice of cucumber", "slices of cucumber"], vi: ["dưa chuột", "lát dưa chuột"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 1 piece}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food", vi: "thùng rác thực phẩm"}
+  note: "An adult cuts it, because a knife cuts the skin. Used on the day it is cut, and thrown away at the end of the lab. Not for a person with an allergy to it."
+honey:
+  name: {en: "honey", vi: "mật ong"}
+  words: {en: ["honey"], vi: ["mật ong"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 10 g}
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the sink, with water", vi: "đổ vào bồn rửa, xả nước"}
+  note: "Honey is not for children under one year, also not a taste of it, because it can hold germs that make a small child gravely ill. In a lab nobody eats it. The saucer has a label that says it is no food and stands where no small child and no animal can reach it. Not for a person with an allergy to honey or to pollen."
+raw-fish:
+  name: {en: "raw fish", vi: "cá sống"}
+  words: {en: ["raw fish"], vi: ["cá sống"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 20 g}
+  adult: true
+  buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
+  disposal: {en: "the waste bin for food, in a closed bag, on the same day", vi: "thùng rác thực phẩm, trong túi buộc kín, trong ngày"}
+  note: "An adult handles it. It comes from the refrigerator shortly before the lab and goes away at once after it. The nose comes near the plate and nobody touches the fish. A person with an allergy to fish is not in the room. No child under six years takes part, and animals stay away. Hands are washed with soap before anything else is touched, and the plate and the knife are washed with hot water and soap."
