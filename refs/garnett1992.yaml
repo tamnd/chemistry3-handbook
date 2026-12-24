@@ -12,3 +12,4 @@ open: false
 note: Documents the belief that electrons move through the salt bridge.
 uses:
   P7/01: "The belief that electrons move through the liquid."
+  P7/13: "The belief that a battery is a store of electrons or of current."
