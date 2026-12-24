@@ -1,0 +1,11 @@
+key: wikipediagit2026
+type: web
+title: "Git"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Git"
+accessed: 2026-12-24
+open: true
+note: "The beginning of Git in April 2005, and its checksums."
+uses:
+  F5/13: "Who began to write Git, when and why, and how soon it kept its own history."

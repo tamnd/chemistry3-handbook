@@ -1,0 +1,52 @@
+# F6, chapter 10. One hundred new substances and five questions. The numbers are invented and show only the kind of thing that happens.
+# The still picture is figs/F6/f6-10-laboratory-as-a-machine.py.
+inputs:
+  - key: step
+    label: {en: "The next question", vi: "Câu hỏi tiếp theo"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Still in the house", vi: "Còn trong nhà"}
+    digits: 0
+  - key: stop
+    label: {en: "Stopped by this question", vi: "Bị câu hỏi này chặn lại"}
+    digits: 0
+  - key: shelf
+    label: {en: "On the shelf", vi: "Trên kệ"}
+    digits: 0
+say:
+  start:
+    en: "One hundred new substances stand on the table. Which of them will be a colour? Nobody in the house knows."
+    vi: "Một trăm chất mới nằm trên bàn. Chất nào sẽ thành thuốc nhuộm? Không ai trong nhà biết."
+  new:
+    en: "Twenty were old friends or mixtures. That is written down, and nobody has to make them again."
+    vi: "Hai mươi chất là chất cũ hoặc hỗn hợp. Điều đó được ghi lại, và không ai phải làm lại chúng."
+  stain:
+    en: "Fifty have no colour, or no fibre takes them. This is the largest fall. A coloured substance is not yet a dye."
+    vi: "Năm mươi chất không có màu, hoặc không sợi nào nhận chúng. Đây là lần giảm lớn nhất. Một chất có màu chưa phải là thuốc nhuộm."
+  hold:
+    en: "Twenty more go, because the washing or the sun takes them away. This question is older than chemistry."
+    vi: "Thêm hai mươi chất bị loại, vì giặt hoặc nắng làm chúng phai. Câu hỏi này có trước cả hóa học."
+  make:
+    en: "Six are good dyes and too dear, or never twice the same. Now the engineers have asked."
+    vi: "Sáu chất là thuốc nhuộm tốt nhưng quá đắt, hoặc mỗi lần làm ra một khác. Lần này các kỹ sư là người hỏi."
+  sold:
+    en: "Two are sold. The other 98 have a description each, and the next idea may begin at the shelf."
+    vi: "Hai chất được bán. 98 chất còn lại đều có bản mô tả, và ý tưởng tiếp theo có thể bắt đầu từ chiếc kệ."
+# Counted in Python from the row 100, 80, 30, 10, 4, 2.
+checks:
+  - in: {step: 0}
+    out: {left: 100, stop: 0, shelf: 0, say: start}
+  - in: {step: 1}
+    out: {left: 80, stop: 20, shelf: 20, say: new}
+  - in: {step: 2}
+    out: {left: 30, stop: 50, shelf: 70, say: stain}
+  - in: {step: 3}
+    out: {left: 10, stop: 20, shelf: 90, say: hold}
+  - in: {step: 4}
+    out: {left: 4, stop: 6, shelf: 96, say: make}
+  - in: {step: 5}
+    out: {left: 2, stop: 2, shelf: 98, say: sold}
