@@ -51,7 +51,7 @@ Dành cho @exr:nob-crystal-of-xef2. Cái ô trong không gian, và đáy của n
 :::
 
 ::: exercise exr:nob-shape-of-xeof2 {level=2 kind=context views=true}
-Trong $\ce{XeOF2}$, xenon giữ hai nguyên tử fluorine và một nguyên tử oxygen. Oxygen lấy một cặp của xenon cho liên kết của nó và không thêm gì vào phép đếm. Có bao nhiêu miền? Những nguyên tử nào đứng ở hai cực, và những nguyên tử nào trên vòng đai, nếu các cặp electron riêng và những liên kết béo muốn chỗ rộng của vòng đai? Hãy vẽ phân tử nhìn từ bên cạnh và nhìn từ một cực. Ở một trong hai cách nhìn, bạn thấy chữ cái nào?
+Trong $\ce{XeOF2}$, xenon giữ hai nguyên tử fluorine và một nguyên tử oxygen. Oxygen lấy một cặp của xenon cho liên kết của nó và không thêm gì vào phép đếm. Có bao nhiêu miền? Những nguyên tử nào đứng ở hai cực, và những nguyên tử nào trên vòng đai, nếu các cặp electron riêng và những liên kết dày muốn chỗ rộng của vòng đai? Hãy vẽ phân tử nhìn từ bên cạnh và nhìn từ một cực. Ở một trong hai cách nhìn, bạn thấy chữ cái nào?
 :::
 
 ::: exercise exr:nob-does-it-exist {level=2 kind=computation}

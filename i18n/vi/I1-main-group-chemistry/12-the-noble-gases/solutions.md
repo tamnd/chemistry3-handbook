@@ -46,13 +46,13 @@ reviewed_by: ""
 ## Những bước đầu tiên
 
 ::: answer exr:nob-count-three
-$\ce{KrF2}$: 5 cặp, một đường thẳng. $\ce{BrF5}$: 6 cặp, một hình chóp trên một hình vuông. $\ce{ICl2-}$: 5 cặp, một đường thẳng. Chất đầu và chất cuối được dựng như $\ce{XeF2}$.
+$\ce{KrF2}$: 5 cặp, một đường thẳng. $\ce{BrF5}$: 6 cặp, một hình chóp đáy vuông. $\ce{ICl2-}$: 5 cặp, một đường thẳng. Chất đầu và chất cuối được dựng như $\ce{XeF2}$.
 :::
 
 ::: solution exr:nob-count-three
 Krypton mang đến 8 electron, và hai nguyên tử fluorine thêm 2. Thế là 10, tức 5 cặp, với 2 liên kết và 3 cặp electron riêng. Các cặp electron riêng lấy vòng đai, và còn lại một đường thẳng.
 
-Bromine mang đến 7, và năm nguyên tử fluorine thêm 5. Thế là 12, tức 6 cặp, trong đó có một cặp electron riêng. Bỏ một đỉnh khỏi một hình tám mặt, thì còn lại một hình chóp trên một hình vuông.
+Bromine mang đến 7, và năm nguyên tử fluorine thêm 5. Thế là 12, tức 6 cặp, trong đó có một cặp electron riêng. Bỏ một đỉnh khỏi một hình tám mặt, thì còn lại một hình chóp đáy vuông.
 
 Iodine mang đến 7, hai nguyên tử chlorine thêm 2, và điện tích thêm 1. Lại là 10, và lại là một đường thẳng. Ion này có số electron lớp ngoài bằng $\ce{XeF2}$. Người ta đã biết nó từ lâu trước năm 1962, và không ai lấy làm lạ. Vậy hình dạng thì không mới, chỉ nguyên tử ở giữa là mới.
 :::
@@ -132,7 +132,7 @@ Năm miền. Hai nguyên tử fluorine đứng ở hai cực, còn oxygen và ha
 ::: solution exr:nob-shape-of-xeof2
 Xenon mang đến 8 electron, hai nguyên tử fluorine thêm 2, và oxygen không thêm gì. Thế là 5 cặp. Một cặp giữ oxygen, hai cặp giữ các nguyên tử fluorine, và hai cặp là cặp electron riêng.
 
-Vòng đai rộng hơn hai cực. Vậy các cặp electron riêng và liên kết với oxygen, vốn được vẽ béo hơn, đến đó. Hai nguyên tử fluorine nhận hai cực. Nhìn từ bên cạnh, đường F−Xe−F là vạch ngang của chữ T đặt nằm, và Xe−O là chân của nó. Nhìn từ một cực, một fluorine che xenon và che cả fluorine kia, còn oxygen chìa ra một bên. Bạn thấy một vạch ngắn và không thấy chữ T nào.
+Vòng đai rộng hơn hai cực. Vậy các cặp electron riêng và liên kết với oxygen, vốn được vẽ dày hơn, đến đó. Hai nguyên tử fluorine nhận hai cực. Nhìn từ bên cạnh, đường F−Xe−F là vạch ngang của chữ T đặt nằm, và Xe−O là chân của nó. Nhìn từ một cực, một fluorine che xenon và che cả fluorine kia, còn oxygen chìa ra một bên. Bạn thấy một vạch ngắn và không thấy chữ T nào.
 :::
 
 ::: answer exr:nob-does-it-exist

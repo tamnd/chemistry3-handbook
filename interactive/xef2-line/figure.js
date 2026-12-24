@@ -10,7 +10,7 @@ chbFigure("xef2-line", (function () {
       return { seen: 200 * LONG * share, angle: 180, say: share > 0.85 ? "side" : share < 0.3 ? "end" : "between" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 66 };
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 62 };
       var parts = S.molecule(MOLECULE, o, t.f2).concat(BELT.map(function (d) { return S.lobe([0.3 * d[0], 0.3 * d[1], 0.3 * d[2]], d, o, t.f2, 2); }));
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(parts);
     }
