@@ -6,7 +6,7 @@ from _i2_02 import atom, bond, chelate, letter, metal, page, panel, unit
 
 from chb.figlib import FULL, figure
 
-SCALE = 0.0096
+SCALE = 0.0083
 
 
 @figure("i2-02-oxalate-and-acac", size=(FULL, 2.45), aspect="auto", kind="structure",

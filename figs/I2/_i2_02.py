@@ -109,9 +109,10 @@ def metal(c, p, word="M", r=0.32, size="footnotesize", charge=""):
         c.label(p, tex(word, charge), pos="center", size=size, tick=True, gap=0)
 
 
-def letter(c, p, word, element=None, size="small"):
+def letter(c, p, word, element=None, size="small", white=True):
     """An atom as a letter on white, for a drawing with lines."""
-    c.circle(p, 0.15, fill="white", color=None)
+    if white:
+        c.circle(p, 0.15, fill="white", color=None)
     c.label(p, tex(word), pos="center", size=size, tick=True, gap=0, color=HUE[element] if element else "ink")
 
 
