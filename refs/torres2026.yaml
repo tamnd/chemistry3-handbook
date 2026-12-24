@@ -1,0 +1,10 @@
+key: torres2026
+type: preprint
+authors: [A. D. Torres, B. C. Garain, M. Barbatti, R. R. Oliveira, A. B. Rocha]
+title: "VCMC: A Python Monte Carlo Workflow for Optical Electron-Phonon Coupling on Crystalline Systems"
+year: 2026
+arxiv: "2611.38409"
+url: https://arxiv.org/abs/2611.38409
+accessed: 2026-12-24
+open: true
+note: "Read in part, for formaldehyde as a well-known case: its transition from A1 to A2 near 4 eV is forbidden for the dipole and gets its strength from three of the six vibrations."
