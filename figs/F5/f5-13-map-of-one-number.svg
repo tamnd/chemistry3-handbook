@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f5-13-map-of-one-number from figs/F5/f5-13-folder.py, function way; fig:onc-way -->
-<metadata id="m3-figure">{"name": "f5-13-map-of-one-number", "source": "figs/F5/f5-13-folder.py", "function": "way", "labels": ["fig:onc-way"], "sha256": "93416fad328a06e3c48d9ba8f4b01250460d5fdcc330e48133c1dc34633de39c", "kind": "drawing", "alt": "The way of a number in five stations: a cell with a solution, a table of readings, readings in micromoles, a fit, and a page with K M equals 31. Under the way stand five signs with a cross, the things that get lost: which cell it was, that the first reading was left out, which constant was used, where the fit began, and that somebody rounded."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-map-of-one-number", "source": "figs/F5/f5-13-folder.py", "function": "way", "labels": ["fig:onc-way"], "sha256": "87b012546d2ee61b98807ad8cdbf1189a87aed7f8465cf887e462df94037c486", "kind": "drawing", "alt": "The way of a number in five stations: a cell with a solution, a table of readings, readings in micromoles, a fit, and a page with K M equals 31. Under the way stand five signs with a cross, the things that get lost: which cell it was, that the first reading was left out, which constant was used, where the fit began, and that somebody rounded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

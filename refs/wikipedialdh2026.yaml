@@ -1,0 +1,11 @@
+key: wikipedialdh2026
+type: web
+title: "Lactate dehydrogenase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lactate_dehydrogenase
+accessed: 2026-12-24
+open: true
+note: "Read for the step from pyruvate to lactate with NADH."
+uses:
+  O2/04: "The hydride step in the cell."

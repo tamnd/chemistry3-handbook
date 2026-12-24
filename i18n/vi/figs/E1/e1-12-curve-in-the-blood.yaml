@@ -1,0 +1,8 @@
+"A curve of the amount in the blood against the time from 0 to 24 hours. It climbs to a top after about two hours and falls slowly. Left of the top the ground is tinted: more comes in. Two dots at 8 and at 12 hours show that the amount halves in four hours.": "Một đường cong cho lượng chất trong máu theo thời gian từ 0 đến 24 giờ. Nó lên đến đỉnh sau khoảng hai giờ rồi giảm chậm. Phần nền bên trái đỉnh được tô màu: vào nhiều hơn ra. Hai chấm ở 8 giờ và 12 giờ cho thấy lượng này còn một nửa sau bốn giờ."
+"top: as much leaves as comes in": "đỉnh: vào bao nhiêu, ra bấy nhiêu"
+"more comes in": "vào nhiều hơn"
+"more goes out than comes in": "ra nhiều hơn vào"
+"half": "một nửa"
+"4 hours": "4 giờ"
+"hours after the tablet": "số giờ sau khi uống"
+"amount in the blood": "lượng chất trong máu"
