@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure o3-02-lab-straw-joints from figs/O3/o3-02-lab-straw-joints.py, function lab_straw_joints; fig:str-straw-lab -->
-<metadata id="m3-figure">{"name": "o3-02-lab-straw-joints", "source": "figs/O3/o3-02-lab-straw-joints.py", "function": "lab_straw_joints", "labels": ["fig:str-straw-lab"], "sha256": "2da5e10096bad4ba88674ad4f51ea7ac928fee4fb74f86aef082556722149ecb", "kind": "drawing", "alt": "Four steps. First, the paper protractor: a line of 10 centimetres to the right of the point O, a point 10 above O and 3.5 to the left, and the angle of 109.5 degrees. Second, a joint from wire with two taped ends. Third, four straws with three joints, laid out as a flat zigzag. Fourth, the same chain curled up on the table, with an arrow over the gap between its two ends."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-lab-straw-joints", "source": "figs/O3/o3-02-lab-straw-joints.py", "function": "lab_straw_joints", "labels": ["fig:str-straw-lab"], "sha256": "2a8b18b695f03a26389cecfefc6272cf7c2a1b6e393c30c93e487203a372042d", "kind": "drawing", "alt": "Four steps. First, the paper protractor: a line of 10 centimetres to the right of the point O, a point 10 above O and 3.5 to the left, and the angle of 109.5 degrees. Second, a joint from wire with two taped ends. Third, four straws with three joints, laid out as a flat zigzag. Fourth, the same chain curled up on the table, with an arrow over the gap between its two ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

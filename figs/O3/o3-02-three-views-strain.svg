@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o3-02-three-views-strain from figs/O3/o3-02-three-views-strain.py, function three_views_strain; fig:str-three-views -->
-<metadata id="m3-figure">{"name": "o3-02-three-views-strain", "source": "figs/O3/o3-02-three-views-strain.py", "function": "three_views_strain", "labels": ["fig:str-three-views"], "sha256": "ba08fce05d69c26ab7ab467a105d9865f594b953a168dab1afacdbfaee59a38e", "kind": "three-views", "alt": "Three frames. (a) What you see: a small flame on a burner. (b) What the particles do: a model of cyclopropane, a triangle of three carbon atoms with two hydrogen atoms on each. (c) What the symbols say: the equation of burning, and 2091.4 kilojoules for one mole of the whole molecule."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-three-views-strain", "source": "figs/O3/o3-02-three-views-strain.py", "function": "three_views_strain", "labels": ["fig:str-three-views"], "sha256": "22b1499ff6010de6b40fdb9b8c2a3012651bdb4477ad3aed75a45b60577b36a3", "kind": "three-views", "alt": "Three frames. (a) What you see: a small flame on a burner. (b) What the particles do: a model of cyclopropane, a triangle of three carbon atoms with two hydrogen atoms on each. (c) What the symbols say: the equation of burning, and 2091.4 kilojoules for one mole of the whole molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

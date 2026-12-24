@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-02-cut-into-groups from figs/O3/o3-02-cut-into-groups.py, function cut_into_groups; fig:str-cut -->
-<metadata id="m3-figure">{"name": "o3-02-cut-into-groups", "source": "figs/O3/o3-02-cut-into-groups.py", "function": "cut_into_groups", "labels": ["fig:str-cut"], "sha256": "1b0d3223e2a7f676dda563f3d56f7cba064ccc7f3a60386d432b05c9b6c36e1c", "kind": "structure", "alt": "2-Methylbutane as five groups in boxes: three CH3, one CH2 and one CH, joined by four bonds. A dashed cut goes through the middle of each bond. On the right the same pieces in three piles with their neighbours: CH3 beside one carbon atom, CH2 between two, CH between three."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-cut-into-groups", "source": "figs/O3/o3-02-cut-into-groups.py", "function": "cut_into_groups", "labels": ["fig:str-cut"], "sha256": "ee077daf543c174b3453cde10ac57bda3697c66bccdcc31646cb8c2d7a145bdf", "kind": "structure", "alt": "2-Methylbutane as five groups in boxes: three CH3, one CH2 and one CH, joined by four bonds. A dashed cut goes through the middle of each bond. On the right the same pieces in three piles with their neighbours: CH3 beside one carbon atom, CH2 between two, CH between three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

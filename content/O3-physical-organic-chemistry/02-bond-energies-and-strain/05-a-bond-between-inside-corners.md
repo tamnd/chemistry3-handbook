@@ -7,7 +7,7 @@ Take two carbon atoms. Put three $\ce{CH2}$ bridges between them, each bound to 
 Count the bonds of the two atoms inside. Each holds three bridges, and that makes three. Where is the fourth?
 
 ::: figure fig:str-propellane {fig=o3-02-propellane-turn width=1 interactive=propellane-turn}
-[1.1.1]Propellane. Turn it until you look along the axis, and the two inside atoms hide each other. The distance between them is measured, and the lengths of the side bonds are taken from cyclopropane.
+[1.1.1]Propellane. Turn it until you look along the axis, and the two inside atoms hide each other. The distance between them is measured. The side bonds and the hydrogen atoms have the shape of cyclopropane.
 :::
 
 There is nobody left but the other inside atom. If each of them is to have four bonds, they must be bound to each other, in the middle of the cage. Three rings of three then share this one side.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.48pt" height="136.87pt" viewBox="0 0 370.48 136.87">
 <!-- figure o3-02-problem-two-fused-rings from figs/O3/o3-02-problem-two-fused-rings.py, function problem_two_fused_rings; fig:str-problem-fused -->
-<metadata id="m3-figure">{"name": "o3-02-problem-two-fused-rings", "source": "figs/O3/o3-02-problem-two-fused-rings.py", "function": "problem_two_fused_rings", "labels": ["fig:str-problem-fused"], "sha256": "04859b14c5818064562adf9d4e4db3a5af675494c101a358d20cf4392f28ae2b", "kind": "structure", "alt": "Four molecules as plain lines. A ring of four, a ring of five and a ring of six each share one side with a ring of three. In spiropentane two rings of three have only one corner in common."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-problem-two-fused-rings", "source": "figs/O3/o3-02-problem-two-fused-rings.py", "function": "problem_two_fused_rings", "labels": ["fig:str-problem-fused"], "sha256": "d7d753174885f4201b3e5b40717edd6b6b0bafcbe2e907dd6b40db7884c5b4a7", "kind": "structure", "alt": "Four molecules as plain lines. A ring of four, a ring of five and a ring of six each share one side with a ring of three. In spiropentane two rings of three have only one corner in common."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

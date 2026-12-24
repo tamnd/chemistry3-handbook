@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.95pt" height="165.67pt" viewBox="0 0 368.95 165.67">
 <!-- figure o3-02-opening-straw-rings from figs/O3/o3-02-opening-straw-rings.py, function opening_straw_rings; fig:str-opening -->
-<metadata id="m3-figure">{"name": "o3-02-opening-straw-rings", "source": "figs/O3/o3-02-opening-straw-rings.py", "function": "opening_straw_rings", "labels": ["fig:str-opening"], "sha256": "f74f4fb9eb0ac2b2172031e12faa9869f67ee7ebcd1eda9f28c3232f0597c902", "kind": "drawing", "alt": "Three rings from paper straws of one length, with a bent wire in each corner. The ring of three has corners of 60 degrees. Dashed lines at its upper corner show how wide a free joint of 109.5 degrees opens. In the ring of four the corners have 90 degrees, with the same dashed lines at one corner. The ring of six folds and has 109.5 degrees, so nothing is bent."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-opening-straw-rings", "source": "figs/O3/o3-02-opening-straw-rings.py", "function": "opening_straw_rings", "labels": ["fig:str-opening"], "sha256": "c052bc7a702dc67179f73e0cb0335cb01836d3e9985755f5d48d86c451420d9c", "kind": "drawing", "alt": "Three rings from paper straws of one length, with a bent wire in each corner. The ring of three has corners of 60 degrees. Dashed lines at its upper corner show how wide a free joint of 109.5 degrees opens. In the ring of four the corners have 90 degrees, with the same dashed lines at one corner. The ring of six folds and has 109.5 degrees, so nothing is bent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

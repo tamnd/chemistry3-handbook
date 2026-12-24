@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-02-first-bond-and-mean-bond from figs/O3/o3-02-first-bond-and-mean-bond.py, function first_bond_and_mean_bond; fig:str-four-steps -->
-<metadata id="m3-figure">{"name": "o3-02-first-bond-and-mean-bond", "source": "figs/O3/o3-02-first-bond-and-mean-bond.py", "function": "first_bond_and_mean_bond", "labels": ["fig:str-four-steps"], "sha256": "c7e96cc8f51f18a4d5254265b5afd6383c02b8fff37fc88c14b9df51f485d320", "kind": "graph", "alt": "Four bars for the four steps that take methane apart: 438, 459, 426 and 341 kilojoules per mole. A dashed line across them at 416 is the mean. None of the bars ends on this line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-first-bond-and-mean-bond", "source": "figs/O3/o3-02-first-bond-and-mean-bond.py", "function": "first_bond_and_mean_bond", "labels": ["fig:str-four-steps"], "sha256": "68ff6f5184f0c57e1a6657c9ac8fa4684e5b33fd70fa9c847c1921e2cda7b349", "kind": "graph", "alt": "Four bars for the four steps that take methane apart: 438, 459, 426 and 341 kilojoules per mole. A dashed line across them at 416 is the mean. None of the bars ends on this line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

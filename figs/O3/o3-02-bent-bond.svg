@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure o3-02-bent-bond from figs/O3/o3-02-bent-bond.py, function bent_bond; fig:str-bent-bond -->
-<metadata id="m3-figure">{"name": "o3-02-bent-bond", "source": "figs/O3/o3-02-bent-bond.py", "function": "bent_bond", "labels": ["fig:str-bent-bond"], "sha256": "4a8263fc56b3eaf0b8bb0727dd04c0e093d68d922b9c73efb07ef4b675f810d5", "kind": "orbital", "alt": "Two pairs of atoms with the word model. Left, two long orbitals point at each other, and their shaded overlap lies on the line between the atoms. Right, the two orbitals point 22.5 degrees past the line, and their overlap lies above it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-bent-bond", "source": "figs/O3/o3-02-bent-bond.py", "function": "bent_bond", "labels": ["fig:str-bent-bond"], "sha256": "2b1fb3c9670259d78503e056b7bd3ea9239d08390ef62599e69971a885bb03f2", "kind": "orbital", "alt": "Two pairs of atoms with the word model. Left, two long orbitals point at each other, and their shaded overlap lies on the line between the atoms. Right, the two orbitals point 22.5 degrees past the line, and their overlap lies above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-02-ladder-of-c-h from figs/O3/o3-02-ladder-of-c-h.py, function ladder_of_c_h; fig:str-ladder -->
-<metadata id="m3-figure">{"name": "o3-02-ladder-of-c-h", "source": "figs/O3/o3-02-ladder-of-c-h.py", "function": "ladder_of_c_h", "labels": ["fig:str-ladder"], "sha256": "4a3c38d5a01592fe92875d92f08f64d9788b97b56ffcc26cf8a8b0abbffeb5fa", "kind": "graph", "alt": "Six molecules from left to right with the energy of their first C-H bond, from the WebBook: toluene 375, 2-methylpropane 400, propane 413, ethane 421, methane 440 and benzene 474 kilojoules per mole. An open mark beside each full one shows the value of a review. A dashed line at 416 is the mean of the four bonds of methane."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-ladder-of-c-h", "source": "figs/O3/o3-02-ladder-of-c-h.py", "function": "ladder_of_c_h", "labels": ["fig:str-ladder"], "sha256": "898a6d3f37d6aa82e49d39e90d8690464c79642f629061e00c03500ce1fd2968", "kind": "graph", "alt": "Six molecules from left to right with the energy of their first C-H bond, from the WebBook: toluene 375, 2-methylpropane 400, propane 413, ethane 421, methane 440 and benzene 474 kilojoules per mole. An open mark beside each full one shows the value of a review. A dashed line at 416 is the mean of the four bonds of methane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

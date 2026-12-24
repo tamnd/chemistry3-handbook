@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-02-lab-angle-against-price from figs/O3/o3-02-lab-angle-against-price.py, function lab_angle_against_price; fig:str-gap-price -->
-<metadata id="m3-figure">{"name": "o3-02-lab-angle-against-price", "source": "figs/O3/o3-02-lab-angle-against-price.py", "function": "lab_angle_against_price", "labels": ["fig:str-gap-price"], "sha256": "dabaa017a0b697ad35b244a36194c6e7241527aa412b2f4aceb5e3872e238888", "kind": "graph", "alt": "An empty page for the results. Across, the gap in sides from 0 to 2. Upwards, the strain for each CH2 group from 0 to 40 kilojoules per mole. There is a light grid and no point."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-lab-angle-against-price", "source": "figs/O3/o3-02-lab-angle-against-price.py", "function": "lab_angle_against_price", "labels": ["fig:str-gap-price"], "sha256": "e50655c5d6091a3c644c5aa459f295b65d72aa77508f2ecc2dd4e62ccc801088", "kind": "graph", "alt": "An empty page for the results. Across, the gap in sides from 0 to 2. Upwards, the strain for each CH2 group from 0 to 40 kilojoules per mole. There is a light grid and no point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

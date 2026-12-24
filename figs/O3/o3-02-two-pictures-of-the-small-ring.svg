@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-02-two-pictures-of-the-small-ring from figs/O3/o3-02-two-pictures-of-the-small-ring.py, function two_pictures_of_the_small_ring; fig:str-two-pictures -->
-<metadata id="m3-figure">{"name": "o3-02-two-pictures-of-the-small-ring", "source": "figs/O3/o3-02-two-pictures-of-the-small-ring.py", "function": "two_pictures_of_the_small_ring", "labels": ["fig:str-two-pictures"], "sha256": "024823f405047d4ca276e911d769ebc9a0560424056058d8e97df4370667573f", "kind": "orbital", "alt": "Two pictures of one ring of three carbon atoms, with the word model over each. Left, three bonds that bow outward along the sides of the triangle. Right, three orbitals that meet in the middle of the triangle, and three p orbitals that lie along its edge, each with a plus lobe and a minus lobe."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-two-pictures-of-the-small-ring", "source": "figs/O3/o3-02-two-pictures-of-the-small-ring.py", "function": "two_pictures_of_the_small_ring", "labels": ["fig:str-two-pictures"], "sha256": "fa2e69a4ed93b3a509a60aca1a86daafb1645b8d9324a853da8635a28d8ef25b", "kind": "orbital", "alt": "Two pictures of one ring of three carbon atoms, with the word model over each. Left, three bonds that bow outward along the sides of the triangle. Right, three orbitals that meet in the middle of the triangle, and three p orbitals that lie along its edge, each with a plus lobe and a minus lobe."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

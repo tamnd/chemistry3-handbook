@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-02-summary-price-list from figs/O3/o3-02-summary-price-list.py, function summary_price_list; fig:str-summary -->
-<metadata id="m3-figure">{"name": "o3-02-summary-price-list", "source": "figs/O3/o3-02-summary-price-list.py", "function": "summary_price_list", "labels": ["fig:str-summary"], "sha256": "a0f1432981966f205b3fe237116bd7a515fdcd4e68382582edcac1985d448501", "kind": "drawing", "alt": "Three price lists. Groups of an open chain: CH3 minus 42.2, CH2 minus 20.7, CH minus 7.9, C plus 2.1, a close pair plus 3.3. Rings, strain in all: three 115, four 109, five 27, six 1, seven 27, eight 40. First C-H bond: toluene 375, 2-methylpropane 400, propane 413, ethane 421, methane 440, benzene 474."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-summary-price-list", "source": "figs/O3/o3-02-summary-price-list.py", "function": "summary_price_list", "labels": ["fig:str-summary"], "sha256": "211009d3ec0a53720ec9fec3946e225cccfc8c08a8ca8a66dccf5237557598e4", "kind": "drawing", "alt": "Three price lists. Groups of an open chain: CH3 minus 42.2, CH2 minus 20.7, CH minus 7.9, C plus 2.1, a close pair plus 3.3. Rings, strain in all: three 115, four 109, five 27, six 1, seven 27, eight 40. First C-H bond: toluene 375, 2-methylpropane 400, propane 413, ethane 421, methane 440, benzene 474."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

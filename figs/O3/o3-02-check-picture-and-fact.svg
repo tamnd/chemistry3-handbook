@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-02-check-picture-and-fact from figs/O3/o3-02-check-picture-and-fact.py, function check_picture_and_fact; fig:str-check-picture -->
-<metadata id="m3-figure">{"name": "o3-02-check-picture-and-fact", "source": "figs/O3/o3-02-check-picture-and-fact.py", "function": "check_picture_and_fact", "labels": ["fig:str-check-picture"], "sha256": "369f9b12a5e5c6e277ca68e89ec43b05d69f147c301d5d0a6db6757e7f681621", "kind": "drawing", "alt": "Four facts on the left: density lies outside the line between two atoms; the angle H-C-H is 114.5 degrees; the strain is 115 kilojoules per mole; the ring takes up a hydrogen ion nearly like propene. Two pictures on the right: three bent bonds, and Walsh's orbitals. Rings mark the ends of the arrows."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-check-picture-and-fact", "source": "figs/O3/o3-02-check-picture-and-fact.py", "function": "check_picture_and_fact", "labels": ["fig:str-check-picture"], "sha256": "376d1ae76dac719f4d24d10444258e2d724e9338b613e3ca07ea87d0bb65033f", "kind": "drawing", "alt": "Four facts on the left: density lies outside the line between two atoms; the angle H-C-H is 114.5 degrees; the strain is 115 kilojoules per mole; the ring takes up a hydrogen ion nearly like propene. Two pictures on the right: three bent bonds, and Walsh's orbitals. Rings mark the ends of the arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

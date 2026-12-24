@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-02-problem-heat-bar from figs/O3/o3-02-problem-heat-bar.py, function problem_heat_bar; fig:str-problem-bars -->
-<metadata id="m3-figure">{"name": "o3-02-problem-heat-bar", "source": "figs/O3/o3-02-problem-heat-bar.py", "function": "problem_heat_bar", "labels": ["fig:str-problem-bars"], "sha256": "be022d0dbceb1c51237a8d54609e1727281bf651df18fd3c142a35c584a9ad5e", "kind": "graph", "alt": "Four bars with the letters A, B, C and D for the heat from burning one mole of four gases with the formula C6H14: 4184.1, 4194.7, 4176.3 and 4187.6 kilojoules. The axis begins at 4170."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-problem-heat-bar", "source": "figs/O3/o3-02-problem-heat-bar.py", "function": "problem_heat_bar", "labels": ["fig:str-problem-bars"], "sha256": "79d2a7963cb01bc13c552a61c3bb273b549733fe0a35eed1926a4fbe8deedcca", "kind": "graph", "alt": "Four bars with the letters A, B, C and D for the heat from burning one mole of four gases with the formula C6H14: 4184.1, 4194.7, 4176.3 and 4187.6 kilojoules. The axis begins at 4170."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

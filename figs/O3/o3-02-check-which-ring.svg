@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-02-check-which-ring from figs/O3/o3-02-check-which-ring.py, function check_which_ring; fig:str-check-ring -->
-<metadata id="m3-figure">{"name": "o3-02-check-which-ring", "source": "figs/O3/o3-02-check-which-ring.py", "function": "check_which_ring", "labels": ["fig:str-check-ring"], "sha256": "d57a0dd30fb4abb73d34ed5579a05ca917dad6e88d29b7e5ae433becd6b97728", "kind": "graph", "alt": "Four bars above a line at 658.6 kilojoules per mole, the heat of a free CH2 group. Bar A stands 38.5 above the line, B 27.4, C 0.2 and D 5.2."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-check-which-ring", "source": "figs/O3/o3-02-check-which-ring.py", "function": "check_which_ring", "labels": ["fig:str-check-ring"], "sha256": "de0f8893ff87e080fc998021375f1e154bc5d7cb8ed3373a027cdffc33ac13d8", "kind": "graph", "alt": "Four bars above a line at 658.6 kilojoules per mole, the heat of a free CH2 group. Bar A stands 38.5 above the line, B 27.4, C 0.2 and D 5.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

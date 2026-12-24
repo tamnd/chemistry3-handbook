@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-02-reference-moves-the-zero from figs/O3/o3-02-reference-moves-the-zero.py, function reference_moves_the_zero; fig:str-reference -->
-<metadata id="m3-figure">{"name": "o3-02-reference-moves-the-zero", "source": "figs/O3/o3-02-reference-moves-the-zero.py", "function": "reference_moves_the_zero", "labels": ["fig:str-reference"], "sha256": "9027f2c62650144522b101019b6420e501277d30d15244b6cef9b8b8e13d496f", "kind": "graph", "alt": "Three pairs of levels for cyclopropane. The upper level is 53.3 kilojoules per mole each time. The lower one is three times the heat of a free group. With minus 20.7 the strain is 115.4, with minus 20.5 it is 114.8, and with minus 20.9 it is 116.0. The heights of the lower levels are drawn with larger differences."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-reference-moves-the-zero", "source": "figs/O3/o3-02-reference-moves-the-zero.py", "function": "reference_moves_the_zero", "labels": ["fig:str-reference"], "sha256": "46c5f6cd3ef33d7b8a37c7dfa15132202ab5af09081501b310f0455fb6868c2b", "kind": "graph", "alt": "Three pairs of levels for cyclopropane. The upper level is 53.3 kilojoules per mole each time. The lower one is three times the heat of a free group. With minus 20.7 the strain is 115.4, with minus 20.5 it is 114.8, and with minus 20.9 it is 116.0. The heights of the lower levels are drawn with larger differences."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

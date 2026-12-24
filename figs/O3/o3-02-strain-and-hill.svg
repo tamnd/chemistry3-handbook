@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o3-02-strain-and-hill from figs/O3/o3-02-strain-and-hill.py, function strain_and_hill; fig:str-strain-hill -->
-<metadata id="m3-figure">{"name": "o3-02-strain-and-hill", "source": "figs/O3/o3-02-strain-and-hill.py", "function": "strain_and_hill", "labels": ["fig:str-strain-hill"], "sha256": "580c6766e03fdf007a7b5d7579b849301c51d29d0eab2320e56abc84dc4d8d95", "kind": "energy-profile", "alt": "Two hills beside each other on one scale. The propellane starts 427 kilojoules per mole above its free groups and climbs 115. Cyclopropane starts 115 above its free groups and climbs 274. After each pass the curve goes down."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-strain-and-hill", "source": "figs/O3/o3-02-strain-and-hill.py", "function": "strain_and_hill", "labels": ["fig:str-strain-hill"], "sha256": "fd61df5109af765a4ef90d59008d895596ad7ab2476f28d6796940557ce2aa95", "kind": "energy-profile", "alt": "Two hills beside each other on one scale. The propellane starts 427 kilojoules per mole above its free groups and climbs 115. Cyclopropane starts 115 above its free groups and climbs 274. After each pass the curve goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

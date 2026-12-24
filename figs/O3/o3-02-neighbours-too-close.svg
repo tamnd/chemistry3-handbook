@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.84pt" height="176.47pt" viewBox="0 0 374.84 176.47">
 <!-- figure o3-02-neighbours-too-close from figs/O3/o3-02-neighbours-too-close.py, function neighbours_too_close; fig:str-crowd -->
-<metadata id="m3-figure">{"name": "o3-02-neighbours-too-close", "source": "figs/O3/o3-02-neighbours-too-close.py", "function": "neighbours_too_close", "labels": ["fig:str-crowd"], "sha256": "7a3649b06e0731600ff8fcaa5fa4a9525e730e971d4d74f30111adb832185c05", "kind": "structure", "alt": "2,2,3,3-Tetramethylbutane in two views. Along the middle bond three CH3 groups in front stand between three behind, 60 degrees apart, and six dashed lines join the neighbours round the ring. From the side the middle bond carries three CH3 groups at each end."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-neighbours-too-close", "source": "figs/O3/o3-02-neighbours-too-close.py", "function": "neighbours_too_close", "labels": ["fig:str-crowd"], "sha256": "35489861fd6a2d7a8df9e1ac48e8c78b6b3e1b62d1c23b07bbdd37b3746d5510", "kind": "structure", "alt": "2,2,3,3-Tetramethylbutane in two views. Along the middle bond three CH3 groups in front stand between three behind, 60 degrees apart, and six dashed lines join the neighbours round the ring. From the side the middle bond carries three CH3 groups at each end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

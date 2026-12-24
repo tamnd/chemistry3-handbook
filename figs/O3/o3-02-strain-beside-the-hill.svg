@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.57pt" height="208.87pt" viewBox="0 0 372.57 208.87">
 <!-- figure o3-02-strain-beside-the-hill from figs/O3/o3-02-strain-beside-the-hill.py, function strain_beside_the_hill; fig:str-beside-hill -->
-<metadata id="m3-figure">{"name": "o3-02-strain-beside-the-hill", "source": "figs/O3/o3-02-strain-beside-the-hill.py", "function": "strain_beside_the_hill", "labels": ["fig:str-beside-hill"], "sha256": "46578998b357a54713246a44f2b9cab9bbcaee23732951d9e650c2d2a78fcf40", "kind": "graph", "alt": "Seven rings as points, strain across and the hill for opening upwards, in kilojoules per mole. Cyclobutane 109 and 262, cyclopropane 115 and 274, bicyclo[3.1.0]hexane 142 and 240, bicyclo[2.1.1]hexane 163 and 230, bicyclo[2.2.0]hexane 223 and 151, bicyclo[2.1.0]pentane 229 and 191, spiropentane 266 and 232. No line is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-strain-beside-the-hill", "source": "figs/O3/o3-02-strain-beside-the-hill.py", "function": "strain_beside_the_hill", "labels": ["fig:str-beside-hill"], "sha256": "34e8c1ab80808d83bd414acc1b4f28870cff36132b5e9a3694ceb50e17621765", "kind": "graph", "alt": "Seven rings as points, strain across and the hill for opening upwards, in kilojoules per mole. Cyclobutane 109 and 262, cyclopropane 115 and 274, bicyclo[3.1.0]hexane 142 and 240, bicyclo[2.1.1]hexane 163 and 230, bicyclo[2.2.0]hexane 223 and 151, bicyclo[2.1.0]pentane 229 and 191, spiropentane 266 and 232. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

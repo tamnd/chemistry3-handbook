@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.27pt" height="165.67pt" viewBox="0 0 375.27 165.67">
 <!-- figure o3-02-short-bond-wide-angle from figs/O3/o3-02-short-bond-wide-angle.py, function short_bond_wide_angle; fig:str-short-wide -->
-<metadata id="m3-figure">{"name": "o3-02-short-bond-wide-angle", "source": "figs/O3/o3-02-short-bond-wide-angle.py", "function": "short_bond_wide_angle", "labels": ["fig:str-short-wide"], "sha256": "f246dfe15439944af61b898a61e13c3898da9d55ab0414c7f5976d32eeffc50a", "kind": "structure", "alt": "Three measured shapes in front view. Propane: C-C 153 picometres and H-C-H 106 degrees. Cyclopropane: C-C 150 picometres and H-C-H 114.5 degrees. Ethene: C-C 134 picometres and H-C-H 117.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-short-bond-wide-angle", "source": "figs/O3/o3-02-short-bond-wide-angle.py", "function": "short_bond_wide_angle", "labels": ["fig:str-short-wide"], "sha256": "43f402e642d9f9e2591068f15f0a8ceb821393c5b71d207ef58422e1f5c43314", "kind": "structure", "alt": "Three measured shapes in front view. Propane: C-C 153 picometres and H-C-H 106 degrees. Cyclopropane: C-C 150 picometres and H-C-H 114.5 degrees. Ethene: C-C 134 picometres and H-C-H 117.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

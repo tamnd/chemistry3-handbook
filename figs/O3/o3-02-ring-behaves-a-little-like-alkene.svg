@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o3-02-ring-behaves-a-little-like-alkene from figs/O3/o3-02-ring-behaves-a-little-like-alkene.py, function ring_behaves_a_little_like_alkene; fig:str-like-alkene -->
-<metadata id="m3-figure">{"name": "o3-02-ring-behaves-a-little-like-alkene", "source": "figs/O3/o3-02-ring-behaves-a-little-like-alkene.py", "function": "ring_behaves_a_little_like_alkene", "labels": ["fig:str-like-alkene"], "sha256": "86754c5e3532a91f3be25ad7c4f814edf5f930b187e19f3f895c231a7a580cd9", "kind": "graph", "alt": "A line of energies from 600 to 780 kilojoules per mole with four marks: propane 626, cyclohexane 687, cyclopropane 750 and propene 752. Cyclopropane stands beside propene."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-ring-behaves-a-little-like-alkene", "source": "figs/O3/o3-02-ring-behaves-a-little-like-alkene.py", "function": "ring_behaves_a_little_like_alkene", "labels": ["fig:str-like-alkene"], "sha256": "e477773367feeedc347fd62d2c218b0d1604e5102b6532e97a9671f855292fb0", "kind": "graph", "alt": "A line of energies from 600 to 780 kilojoules per mole with four marks: propane 626, cyclohexane 687, cyclopropane 750 and propene 752. Cyclopropane stands beside propene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.07pt" viewBox="0 0 378.1 191.07">
 <!-- figure o3-02-take-one-hydrogen from figs/O3/o3-02-take-one-hydrogen.py, function take_one_hydrogen; fig:str-take-one -->
-<metadata id="m3-figure">{"name": "o3-02-take-one-hydrogen", "source": "figs/O3/o3-02-take-one-hydrogen.py", "function": "take_one_hydrogen", "labels": ["fig:str-take-one"], "sha256": "b0cdddc7b519e5cd7edf15c7126f5b3f997d1a7baa4f2def0dbd899e04e05e24", "kind": "energy-profile", "alt": "Levels for 2-methylpropane, written RH. A dotted line at zero stands for the elements. The molecule lies 134.2 below it. The radical and a hydrogen atom lie 48.0 plus 218.0, or 266.0, above it. The height between the two levels is the bond dissociation energy, 400.2 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-take-one-hydrogen", "source": "figs/O3/o3-02-take-one-hydrogen.py", "function": "take_one_hydrogen", "labels": ["fig:str-take-one"], "sha256": "49ea346e899066da16655618a79057b18badd51ed2f32e78d427a9c16a928cfc", "kind": "energy-profile", "alt": "Levels for 2-methylpropane, written RH. A dotted line at zero stands for the elements. The molecule lies 134.2 below it. The radical and a hydrogen atom lie 48.0 plus 218.0, or 266.0, above it. The height between the two levels is the bond dissociation energy, 400.2 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

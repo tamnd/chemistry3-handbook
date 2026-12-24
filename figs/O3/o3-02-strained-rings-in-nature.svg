@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-02-strained-rings-in-nature from figs/O3/o3-02-strained-rings-in-nature.py, function strained_rings_in_nature; fig:str-nature -->
-<metadata id="m3-figure">{"name": "o3-02-strained-rings-in-nature", "source": "figs/O3/o3-02-strained-rings-in-nature.py", "function": "strained_rings_in_nature", "labels": ["fig:str-nature"], "sha256": "cd96c69b16812eec1cab03601c0f81cbecc0565fa5896aca5d1a22546a3fbf24", "kind": "structure", "alt": "Three hydrocarbons as plain lines, with the small ring in orange and the larger ring in blue. Alpha-pinene has a ring of four inside a ring of six with one double bond. 3-Carene has a ring of three on one side of a ring of six with one double bond. Sabinene has a ring of three on one side of a ring of five."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-strained-rings-in-nature", "source": "figs/O3/o3-02-strained-rings-in-nature.py", "function": "strained_rings_in_nature", "labels": ["fig:str-nature"], "sha256": "c36e69f3f937c245b7220034c5bcd37e3c8e40350c7a5808f671edea0096a86b", "kind": "structure", "alt": "Three hydrocarbons as plain lines, with the small ring in orange and the larger ring in blue. Alpha-pinene has a ring of four inside a ring of six with one double bond. 3-Carene has a ring of three on one side of a ring of six with one double bond. Sabinene has a ring of three on one side of a ring of five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

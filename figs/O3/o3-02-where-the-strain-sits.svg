@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-02-where-the-strain-sits from figs/O3/o3-02-where-the-strain-sits.py, function where_the_strain_sits; fig:str-where -->
-<metadata id="m3-figure">{"name": "o3-02-where-the-strain-sits", "source": "figs/O3/o3-02-where-the-strain-sits.py", "function": "where_the_strain_sits", "labels": ["fig:str-where"], "sha256": "525bd61d432c16fb2d73b492b1ed59292a09fa88dc5804dbca0f6fbe989a0229", "kind": "drawing", "alt": "Three frames with the word model. Angles: two bonds at a corner bent together. Twist: two hydrogen atoms that hide two behind them. Crowding: two hydrogen atoms that touch across a ring. Three arrows lead to a box at the right with the sum, and only this sum comes from a flame."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-where-the-strain-sits", "source": "figs/O3/o3-02-where-the-strain-sits.py", "function": "where_the_strain_sits", "labels": ["fig:str-where"], "sha256": "39b034758da6c251572a37bb44b2771eb35fc443b802c90e8cae2fd31d9d5118", "kind": "drawing", "alt": "Three frames with the word model. Angles: two bonds at a corner bent together. Twist: two hydrogen atoms that hide two behind them. Crowding: two hydrogen atoms that touch across a ring. Three arrows lead to a box at the right with the sum, and only this sum comes from a flame."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

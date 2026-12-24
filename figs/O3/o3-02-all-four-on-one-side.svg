@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-02-all-four-on-one-side from figs/O3/o3-02-all-four-on-one-side.py, function all_four_on_one_side; fig:str-one-side -->
-<metadata id="m3-figure">{"name": "o3-02-all-four-on-one-side", "source": "figs/O3/o3-02-all-four-on-one-side.py", "function": "all_four_on_one_side", "labels": ["fig:str-one-side"], "sha256": "946cdb72684eebb1269badd37e293af8b4088d5d0dd26b8755b75ea2dcba4068", "kind": "structure", "alt": "Left, a carbon atom of methane with a dashed line for a sheet of paper through it: two of its hydrogen atoms are drawn on one side of the line and two on the other. Right, an inside atom of the propellane with the same dashed line: its three bridges and the other inside atom all lie on the right side of it."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-all-four-on-one-side", "source": "figs/O3/o3-02-all-four-on-one-side.py", "function": "all_four_on_one_side", "labels": ["fig:str-one-side"], "sha256": "5f0d2904ae4f35389e4770d1b794f156f8984652fc574c1fabc0189851b4780c", "kind": "structure", "alt": "Left, a carbon atom of methane with a dashed line for a sheet of paper through it: two of its hydrogen atoms are drawn on one side of the line and two on the other. Right, an inside atom of the propellane with the same dashed line: its three bridges and the other inside atom all lie on the right side of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure o3-02-misconception-energy-in-the-bond from figs/O3/o3-02-misconception-energy-in-the-bond.py, function misconception_energy_in_the_bond; fig:str-store -->
-<metadata id="m3-figure">{"name": "o3-02-misconception-energy-in-the-bond", "source": "figs/O3/o3-02-misconception-energy-in-the-bond.py", "function": "misconception_energy_in_the_bond", "labels": ["fig:str-store"], "sha256": "3b6892fd516f5c51653be0efdd9ac6f45de9ea4e7e7f0dbfa55af2fea080f729", "kind": "drawing", "alt": "Left, a bond drawn as a box full of energy, crossed out. Right, a bond drawn as a debt under the level of two free pieces. The bond in an open chain is 364 kilojoules per mole deep, and the bond in the strained ring only 274."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-misconception-energy-in-the-bond", "source": "figs/O3/o3-02-misconception-energy-in-the-bond.py", "function": "misconception_energy_in_the_bond", "labels": ["fig:str-store"], "sha256": "8ecb2bf32519c06631a5fee29008bd82d355369bffccaa2dd94b4f7701d0982d", "kind": "drawing", "alt": "Left, a bond drawn as a box full of energy, crossed out. Right, a bond drawn as a debt under the level of two free pieces. The bond in an open chain is 364 kilojoules per mole deep, and the bond in the strained ring only 274."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

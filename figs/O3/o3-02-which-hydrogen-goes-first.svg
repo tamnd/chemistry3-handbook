@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure o3-02-which-hydrogen-goes-first from figs/O3/o3-02-which-hydrogen-goes-first.py, function which_hydrogen_goes_first; fig:str-which-hydrogen -->
-<metadata id="m3-figure">{"name": "o3-02-which-hydrogen-goes-first", "source": "figs/O3/o3-02-which-hydrogen-goes-first.py", "function": "which_hydrogen_goes_first", "labels": ["fig:str-which-hydrogen"], "sha256": "bd42b02c36242bae8f8b07d4796c553f25d53a06711fb344f17d1f1efa485ac4", "kind": "structure", "alt": "2-Methylbutane with all its atoms. Nine hydrogen atoms sit on the three end carbon atoms, two on the carbon atom in the chain, and one at the branch. The model energies are 421 kilojoules per mole at an end, 413 in the chain and 400 at the branch."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-which-hydrogen-goes-first", "source": "figs/O3/o3-02-which-hydrogen-goes-first.py", "function": "which_hydrogen_goes_first", "labels": ["fig:str-which-hydrogen"], "sha256": "3bb9006f2a6d8d880d9dbdb3150ed5bcde2c1277b284334ce51bf04dd7da2163", "kind": "structure", "alt": "2-Methylbutane with all its atoms. Nine hydrogen atoms sit on the three end carbon atoms, two on the carbon atom in the chain, and one at the branch. The model energies are 421 kilojoules per mole at an end, 413 in the chain and 400 at the branch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

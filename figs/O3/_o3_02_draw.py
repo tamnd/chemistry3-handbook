@@ -11,7 +11,7 @@ import numpy as np
 from _o3 import CENTRE, GREY, IN, OUT, POINT, STRUT, hook, model, page, tint
 from _o3_ideas import blank, box, card, link
 
-from chb.figlib import BACK, FILL, FULL, figure
+from chb.figlib import BACK, FILL, FULL, elements, figure, models
 
 SMALL_RING, LARGE_RING, FREE = "#B45309", "#1D4ED8", "#4B5563"     # a small ring, a larger one, a chain without strain
 STRAW, WIRE = "#D9A05B", "#374151"
@@ -132,6 +132,29 @@ def bond_letters(c, p, text, r=0.24, colour="ink"):
     words(c, p[0], p[1], text, colour)
 
 
-__all__ = ["BACK", "CENTRE", "FILL", "FREE", "FULL", "GREY", "IN", "LARGE_RING", "OUT", "POINT", "SMALL_RING", "STRAW", "STRUT", "WIRE", "axes", "bar", "blank", "bond_letters",
+def balls(c, atoms, bonds, turn, tilt, scale, at, dashes=(), marked=()):
+    """Balls and sticks from plain places in angstroms, turned and tilted, as in interactive/. dashes are pairs of atoms with a dashed
+    line, marked are atoms with a ring round them."""
+    places = np.array([a[1:] for a in atoms], float)
+    size = [models.radius(a[0]) for a in atoms]
+    spot = [models._place(p, turn, tilt, at, scale) for p in places]
+    parts = []
+    for i, j in bonds:
+        d = np.linalg.norm(places[j] - places[i])
+        u, v = (tuple(models._place(places[i] + s * (places[j] - places[i]), turn, tilt, at, scale)[0]) for s in (size[i] / d, 1 - size[j] / d))
+        parts.append(((spot[i][1] + spot[j][1]) / 2, lambda u=u, v=v: c.segment(u, v, color="ink", width=1.1)))
+    for i, j in dashes:
+        parts.append((min(spot[i][1], spot[j][1]) - 0.01, lambda i=i, j=j: c.segment(tuple(spot[i][0]), tuple(spot[j][0]), color="#BE123C", width=1.1, dash="dashed")))
+    for i, (p, z, f) in enumerate(spot):
+        r = scale * f * size[i]
+        hidden = any(k != i and spot[k][1] > z and np.linalg.norm(spot[k][0] - p) < scale * spot[k][2] * size[k] + 0.4 * r for k in range(len(atoms)))
+        parts.append((z, lambda i=i, p=p, r=r, hidden=hidden: elements.atom(c, p, atoms[i][0], r, "none" if hidden else "symbol")))
+        if i in marked:
+            parts.append((z + 0.01, lambda p=p, r=r: c.circle(p, r + 0.05, color="#B45309", width=1.5)))
+    c.fixed = 1.0
+    models._paint(parts)
+
+
+__all__ = ["BACK", "CENTRE", "FILL", "FREE", "FULL", "GREY", "IN", "LARGE_RING", "OUT", "POINT", "SMALL_RING", "STRAW", "STRUT", "WIRE", "axes", "balls", "bar", "blank", "bond_letters",
            "bones", "box", "card", "closed", "figure", "frame", "hook", "level", "lines", "link", "math", "model", "np", "page", "ring", "rise", "straw", "straws", "tint",
            "wire", "words"]

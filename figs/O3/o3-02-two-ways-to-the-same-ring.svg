@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o3-02-two-ways-to-the-same-ring from figs/O3/o3-02-two-ways-to-the-same-ring.py, function two_ways_to_the_same_ring; fig:str-two-ways -->
-<metadata id="m3-figure">{"name": "o3-02-two-ways-to-the-same-ring", "source": "figs/O3/o3-02-two-ways-to-the-same-ring.py", "function": "two_ways_to_the_same_ring", "labels": ["fig:str-two-ways"], "sha256": "46ec46d5ba47feee81b1b55c185a73eeaf309289a1a8e3a8aa15dff89df1a512", "kind": "energy-profile", "alt": "Two ladders for cyclopropane. On the left the elements stand at zero, three free CH2 groups at minus 62.1 and the ring at plus 53.3 kilojoules per mole. On the right the ring and the free groups stand above carbon dioxide and water, by 2091.4 and by 1975.9. The height between the free groups and the ring is the strain, the same on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-two-ways-to-the-same-ring", "source": "figs/O3/o3-02-two-ways-to-the-same-ring.py", "function": "two_ways_to_the_same_ring", "labels": ["fig:str-two-ways"], "sha256": "40de00514720d2e3d41e65290f8fc898929f5e0d24f5d597baff73c2936b4ba7", "kind": "energy-profile", "alt": "Two ladders for cyclopropane. On the left the elements stand at zero, three free CH2 groups at minus 62.1 and the ring at plus 53.3 kilojoules per mole. On the right the ring and the free groups stand above carbon dioxide and water, by 2091.4 and by 1975.9. The height between the free groups and the ring is the strain, the same on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

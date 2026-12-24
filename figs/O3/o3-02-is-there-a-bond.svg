@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o3-02-is-there-a-bond from figs/O3/o3-02-is-there-a-bond.py, function is_there_a_bond; fig:str-is-there -->
-<metadata id="m3-figure">{"name": "o3-02-is-there-a-bond", "source": "figs/O3/o3-02-is-there-a-bond.py", "function": "is_there_a_bond", "labels": ["fig:str-is-there"], "sha256": "d16f4de28ce8322a951a8dbdafcba3b0bc110cc2bbcb9b3777edb32430e11bce", "kind": "graph", "alt": "Two invented curves of the electron density along the line between the two inside atoms, 160 picometres apart, with the word model. Both have a tall peak at each atom. In the middle the solid curve stays high, and the dashed curve goes down nearly to zero."}</metadata>
+<metadata id="m3-figure">{"name": "o3-02-is-there-a-bond", "source": "figs/O3/o3-02-is-there-a-bond.py", "function": "is_there_a_bond", "labels": ["fig:str-is-there"], "sha256": "2ac7826a4aea2143dd677748096b4186ebc52f1f3b188be8e767c738521dbac2", "kind": "graph", "alt": "Two invented curves of the electron density along the line between the two inside atoms, 160 picometres apart, with the word model. Both have a tall peak at each atom. In the middle the solid curve stays high, and the dashed curve goes down nearly to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
