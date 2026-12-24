@@ -1,0 +1,78 @@
+# F7, chapter 2. Methane in a cube, with a turn about one of seven lines and a mirror across this line that you can switch on. The still picture is figs/F7/f7-02-methane-in-a-cube.py.
+# The hydrogen atoms sit at four corners of a cube with the half edge 0.628 angstroms, as in structures/methane.yaml.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Line (1 to 4 through corners, 5 to 7 through faces)", vi: "Đường (1 đến 4 qua đỉnh, 5 đến 7 qua mặt)"}
+    min: 1
+    max: 7
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn about the line by, degrees", vi: "Quay quanh đường này một góc, độ"}
+    min: 0
+    max: 360
+    step: 30
+    start: 0
+  - key: flat
+    label: {en: "Then the mirror across the line (0 no, 1 yes)", vi: "Rồi gương vuông góc với đường (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. The rings mark the four taken corners."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Các vòng đánh dấu bốn đỉnh có nguyên tử."
+  turn:
+    en: "A turn that is a move. Lines through corners give C3 and its square, lines through faces give C2."
+    vi: "Một phép quay đối xứng. Đường qua đỉnh cho C3 và bình phương của nó, đường qua mặt cho C2."
+  both:
+    en: "Turn and mirror together are a move: the improper turn S4 on a line through two faces."
+    vi: "Quay và gương cùng nhau là một phép đối xứng: phép quay phản xạ S4 trên đường qua hai mặt."
+  wrong:
+    en: "Not every atom is in a ring. Change the angle, or switch the mirror."
+    vi: "Không phải nguyên tử nào cũng nằm trong vòng. Hãy đổi góc, hoặc bật tắt gương."
+checks:
+  - in: {pick: 1, by: 120, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {pick: 1, by: 180, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 2, by: 240, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {pick: 4, by: 120, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {pick: 1, by: 120, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {pick: 5, by: 180, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {pick: 5, by: 90, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {pick: 5, by: 90, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {pick: 6, by: 270, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {pick: 7, by: 90, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {pick: 7, by: 180, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {pick: 3, by: 0, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {pick: 3, by: 0, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}

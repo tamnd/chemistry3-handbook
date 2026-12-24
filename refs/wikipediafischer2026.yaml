@@ -1,0 +1,11 @@
+key: wikipediafischer2026
+type: web
+title: "Fischer-Speier esterification"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Fischer%E2%80%93Speier_esterification
+accessed: 2026-12-24
+open: true
+note: "Emil Fischer and Arthur Speier described esters from an acid and an alcohol with an acid catalyst in 1895. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  O2/05: "The year and the names of the acid way to an ester."

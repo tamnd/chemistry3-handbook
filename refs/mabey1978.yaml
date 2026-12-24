@@ -1,0 +1,16 @@
+key: mabey1978
+type: article
+authors: [W. Mabey, T. Mill]
+title: "Critical review of hydrolysis of organic compounds in water under environmental conditions"
+journal: Journal of Physical and Chemical Reference Data
+volume: 7
+number: 2
+year: 1978
+pages: 383-415
+doi: 10.1063/1.555572
+url: https://srd.nist.gov/JPCRD/jpcrd114.pdf
+accessed: 2026-12-24
+open: true
+note: "Read as page images: the esters (Table 5.6, page 411), the amides (Table 5.8, page 413), and the measured constants on pages 396 and 401. The amides were measured at 75 °C and carried to 25 °C."
+uses:
+  O2/05: "The half-lives, the three constants of each ester and amide, and the row with a misprint."

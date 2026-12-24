@@ -101,7 +101,7 @@ How much gas 1 kg of water takes at a pressure of 1 bar of that gas, from the co
 Fresh water stands under air at a pressure of 1 atm and 25 °C. How much oxygen is in it?
 
 Dry air has 20.95 % oxygen. Over water a part of the pressure is water vapour, $p_\mathrm{w} = \qty{3.17}{kPa}$. So the pressure of the oxygen is
-$$ p_\mathrm{B} = 0.2095\,(\const[4]{atm} - p_\mathrm{w}) = \qty{20.6}{kPa}. $$
+$$ p_\mathrm{B} = \qty{0.2095}{}\,(\const[4]{atm} - p_\mathrm{w}) = \qty{20.6}{kPa}. $$
 With $k = \qty{0.0013}{mol/(kg bar)}$ the water holds
 $$ b = k\,p_\mathrm{B} = \qty{2.67e-4}{mol/kg}, $$
 and with $M = \qty{32.00}{g/mol}$ this is $b\,M = \qty{8.6}{mg/kg}$.

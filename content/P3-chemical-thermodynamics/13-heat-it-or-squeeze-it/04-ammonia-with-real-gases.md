@@ -34,7 +34,7 @@ There is a knot in this. To compute $\phi$ we must know the mixture. To find the
 The system is the mixture of @ex:sqz-ideal, now with real gases. We need its share of ammonia at 450 °C and 101.325 bar.
 
 *First round.* Start with the ideal answer, 16.18 percent. For this mixture the equation of Peng and Robinson gives $\phi$ of 1.0359 for nitrogen, 1.0231 for hydrogen and 0.9947 for ammonia. So
-$$ K_\phi = \frac{0.9947^2}{1.0359 \times 1.0231^3} = 0.892, \qquad q = \frac{0.2303}{\sqrt{0.892}} = 0.2439. $$
+$$ K_\phi = \frac{\qty{0.9947}{}^2}{\qty{1.0359}{} \times \qty{1.0231}{}^3} = \qty{0.892}{}, \qquad q = \frac{\qty{0.2303}{}}{\sqrt{\qty{0.892}{}}} = \qty{0.2439}{}. $$
 @eq:sqz-root turns this into $y = 0.1686$.
 
 *Second round.* With 16.86 percent of ammonia the factors hardly move, $K_\phi = 0.891$ and $y = 0.1687$. A third round changes nothing. The answer is 16.9 percent.

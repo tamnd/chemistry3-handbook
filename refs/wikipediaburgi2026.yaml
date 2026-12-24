@@ -1,0 +1,11 @@
+key: wikipediaburgi2026
+type: web
+title: "Bürgi-Dunitz angle"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/B%C3%BCrgi%E2%80%93Dunitz_angle
+accessed: 2026-12-24
+open: true
+note: "The angle at which a partner with a lone pair comes to C=O, how it was found from crystals, and the reasons that are given for it."
+uses:
+  O2/01: "The angle of 105 degrees with its spread of 5, the 107 degrees of the computation for a hydride and methanal, and the two reasons."

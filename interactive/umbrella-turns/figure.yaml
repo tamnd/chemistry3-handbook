@@ -43,7 +43,7 @@ say:
     vi: "Ba nguyên tử hydrogen đứng thẳng, cùng một mặt phẳng với carbon. Đây là đỉnh đồi."
   after:
     en: "The three hydrogen atoms lean to the right, away from oxygen. The umbrella is inside out."
-    vi: "Ba nguyên tử hydrogen ngả sang phải, ra xa oxygen. Chiếc ô đã lộn ngược."
+    vi: "Ba nguyên tử hydrogen ngả sang phải, ra xa oxygen. Chiếc ô đã lộn từ trong ra ngoài."
 # By hand: 1.43 + 0.6 ln 2 = 1.8459, 1.94 + 0.6 ln 2 = 2.3559, and at 98 percent asin(0.96/3) = 18.66 degrees.
 checks:
   - in: {part: 50, turn: 0, tilt: 0}

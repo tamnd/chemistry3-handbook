@@ -23,7 +23,7 @@ inputs:
     start: -24
 readout:
   - key: right
-    label: {en: "Water that went to the sugar", vi: "Số phân tử nước đã sang phía có đường"}
+    label: {en: "Water that went to the sugar", vi: "Số phân tử nước đã sang bên có đường"}
     unit: ""
     digits: 0
   - key: left
@@ -40,7 +40,7 @@ say:
     vi: "Sáu phân tử đường lớn ở bên phải. Hãy nhìn các khe trên vách. Rồi đi từng bước và đếm."
   more:
     en: "Water passes in both directions, but more of it goes to the sugar. No sugar has passed."
-    vi: "Nước đi qua theo cả hai chiều, nhưng sang phía có đường nhiều hơn. Không phân tử đường nào đi qua."
+    vi: "Nước đi qua theo cả hai chiều, nhưng sang bên có đường nhiều hơn. Không phân tử đường nào đi qua."
   even:
     en: "Now as many go to the right as to the left. The traffic goes on, and the numbers on the two sides stay about the same."
     vi: "Bây giờ số đi sang phải bằng số đi sang trái. Nước vẫn đi qua, còn số phân tử ở hai bên gần như không đổi."
