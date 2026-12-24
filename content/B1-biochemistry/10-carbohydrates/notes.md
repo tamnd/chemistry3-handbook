@@ -7,7 +7,7 @@ title: Notes
 ::: note {for=history}
 In 1838 Anselme Payen in Paris treated wood from many plants and was left with the same white fibre each time. He determined its formula, found that it was that of starch, and in 1839 a report on his work gave it the name cellulose [@wikipediapayen2026]. So from the first day it was known that the two have one formula. What made them differ stayed open for almost a hundred years.
 
-Emil Fischer worked out which of the sixteen is glucose. He had no picture of a molecule. He had crystals, the turn of light, and reactions that make the two ends of a chain alike. He received the Nobel Prize in Chemistry in 1902 [@wikipediafischer2026].
+Emil Fischer worked out which of the sixteen is glucose. He had no picture of a molecule. He had crystals, the turn of light, and reactions that make the two ends of a chain alike. He received the Nobel Prize in Chemistry in 1902 [@wikipediaemilfischer2026].
 
 Starch has turned blue with iodine since 1814 [@wikipediastarchtest2026]. Charles Hanes proposed in 1937 that the chain is a coil, and Karl Freudenberg wrote in 1939 that the iodine stands inside it. The question what the iodine row is made of is still open [@pesek2024].
 
