@@ -23,13 +23,13 @@ readout:
 say:
   hollow:
     en: "Little alcohol: each mole of it has {lostB} cm³ less than in the pure liquid. A mole of water has as much as at home, or a little more."
-    vi: "Ít cồn: mỗi mol cồn chiếm ít hơn {lostB} cm³ so với khi nguyên chất. Một mol nước thì chiếm bằng khi nguyên chất, hoặc nhiều hơn một chút."
+    vi: "Ít cồn: mỗi mol cồn chiếm ít hơn {lostB} cm³ so với khi tinh khiết. Một mol nước thì chiếm bằng khi tinh khiết, hoặc nhiều hơn một chút."
   middle:
     en: "Both have less room than at home: the alcohol {lostB} cm³ for each mole, the water {lostA} cm³."
-    vi: "Cả hai đều chiếm ít chỗ hơn khi nguyên chất: cồn ít hơn {lostB} cm³ mỗi mol, nước ít hơn {lostA} cm³."
+    vi: "Cả hai đều chiếm ít chỗ hơn khi tinh khiết: cồn ít hơn {lostB} cm³ mỗi mol, nước ít hơn {lostA} cm³."
   rich:
     en: "Much alcohol: now a mole of water has lost more, {lostA} cm³. The alcohol is nearly as at home."
-    vi: "Nhiều cồn: giờ một mol nước mất nhiều hơn, {lostA} cm³. Cồn thì gần như khi nguyên chất."
+    vi: "Nhiều cồn: giờ một mol nước mất nhiều hơn, {lostA} cm³. Cồn thì gần như khi tinh khiết."
 # The row of 44 percent is the example of Section 7.4, there with a chord from 40 to 48 percent: 17.5 and 56.1.
 # The same values come from numpy.polyfit in figs/P3/_p3_07.py.
 checks:
