@@ -23,13 +23,13 @@ readout:
 say:
   closed:
     en: "The two bonds do not stand opposite. The way to this alkene is closed. Turn on."
-    vi: "Hai liên kết không đối nhau. Đường đến alkene này đóng. Hãy xoay tiếp."
+    vi: "Hai liên kết không đối nhau. Lối đến alkene này đang đóng. Hãy xoay tiếp."
   near:
     en: "Nearly there. The clouds of the two bonds begin to stand side by side."
     vi: "Gần tới rồi. Hai đám mây electron của hai liên kết bắt đầu đứng cạnh nhau."
   same:
     en: "H and Br hide each other. The bonds lie in one plane, but the molecule stands on top of a hill."
-    vi: "H và Br che nhau. Hai liên kết nằm trong một mặt phẳng, nhưng phân tử đang ở trên đỉnh dốc."
+    vi: "H và Br che nhau. Hai liên kết nằm trong một mặt phẳng, nhưng phân tử đang ở trên đỉnh đồi."
   open:
     en: "H stands opposite to Br, and E2 can happen."
     vi: "H đứng đối diện Br, và E2 có thể xảy ra."

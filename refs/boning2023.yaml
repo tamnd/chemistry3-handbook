@@ -1,0 +1,12 @@
+key: boning2023
+type: article
+authors: ["Dieter Böning", "Wolfgang M. Kuebler", "Dominik Vogel", "Wilhelm Bloch"]
+title: "The oxygen dissociation curve of blood in COVID-19-An update"
+journal: "Frontiers in Medicine"
+volume: "10"
+year: 2023
+pages: "1098547"
+doi: 10.3389/fmed.2023.1098547
+note: "Open, CC BY. Read in part: the standard half pressure of 26.7 mmHg, the Hill number 2.7, and the coefficients for acid and for temperature."
+uses:
+  B1/06: "How far acid and warmth move the curve."

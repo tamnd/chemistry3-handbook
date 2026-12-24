@@ -21,16 +21,16 @@ readout:
 say:
   side:
     en: "The corners 2 and 10 stand left and right, and the bridge goes over the square from one to the other. Their hydrogen atoms look away from each other."
-    vi: "Hai đỉnh 2 và 10 nằm ở hai bên, cầu nối vắt qua hình vuông từ đỉnh này sang đỉnh kia. Hai nguyên tử hydrogen của chúng hướng ra xa nhau."
+    vi: "Hai đỉnh 2 và 10 nằm ở hai bên, cây cầu vắt qua hình vuông từ đỉnh này sang đỉnh kia. Hai nguyên tử hydrogen của chúng hướng ra xa nhau."
   front:
     en: "One of the corners 2 and 10 stands behind the other. The square looks like a bent sheet of paper."
-    vi: "Trong hai đỉnh 2 và 10, một đỉnh đứng sau đỉnh kia. Hình vuông trông như một tờ giấy gập."
+    vi: "Trong hai đỉnh 2 và 10, một đỉnh đứng sau đỉnh kia. Hình vuông trông như một tờ giấy bị bẻ cong."
   above:
     en: "From above, the bridge lies across the square, from corner to corner."
-    vi: "Nhìn từ trên xuống, cầu nối nằm vắt ngang hình vuông, từ đỉnh này sang đỉnh đối diện."
+    vi: "Nhìn từ trên xuống, cây cầu nằm vắt ngang hình vuông, từ đỉnh này sang đỉnh đối diện."
   below:
     en: "From below, the ring of seven is in front, and the bridge is behind the square."
-    vi: "Nhìn từ dưới lên, vòng bảy cạnh nằm phía trước, còn cầu nối ở sau hình vuông."
+    vi: "Nhìn từ dưới lên, vòng bảy cạnh nằm phía trước, còn cây cầu ở sau hình vuông."
   other:
     en: "Follow the coloured bonds: 2, 3, 10, 9. Are 2 and 10 neighbours or opposite corners?"
     vi: "Hãy đi theo các liên kết có màu: 2, 3, 10, 9. Hai đỉnh 2 và 10 kề nhau hay đối diện nhau?"

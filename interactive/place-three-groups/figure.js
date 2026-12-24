@@ -33,7 +33,7 @@ chbFigure("place-three-groups", (function () {
         out.push(line(p, q, here.length ? INK : "stroke:#6B7280;stroke-width:1.2"));
         q = corner(k, R + 42);
         q[0] += here.length ? (k === 2 || k === 3 ? 1 : k === 1 || k === 4 ? 0 : -1) * 4.2 * (here.join(" ").length - 2) : 0;
-        out.push(word(Math.max(q[0], 46), q[1], here.length ? here.join(" + ") : "H", here.length > 1 ? "fill:#BE123C" : here.length ? "font-weight:bold" : "fill:#6B7280"));
+        out.push(word(Math.max(q[0], here.length === 3 ? 60 : 46), q[1], here.length ? here.join(" + ") : "H", here.length > 1 ? "fill:#BE123C" : here.length ? "font-weight:bold" : "fill:#6B7280"));
       }
       for (n = 1; n <= 10; n++) {
         k = 28 + (n - 1) * 30;
