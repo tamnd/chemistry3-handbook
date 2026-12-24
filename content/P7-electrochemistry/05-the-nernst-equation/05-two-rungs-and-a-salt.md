@@ -19,7 +19,7 @@ Silver stands in a table of potentials more than once. The bare metal in its ion
 $$ E^\circ(\ce{AgX}/\ce{Ag}) = E^\circ(\ce{Ag+}/\ce{Ag}) + \frac{RT}{F}\ln K_\mathrm{sp}. $$ {#eq:nst-coated-metal}
 :::
 
-Volume P2 used one such pair to get the $K_\mathrm{sp}$ of silver chloride (@ex:ele-silver-chloride). Now you see why it works for every salt and every partner that takes silver ions away. It works for a dissolved partner too. Ammonia holds a silver ion between two molecules, and with ammonia and the product at the activity one, only $10^{-7.24}$ of free silver is left.
+Volume P2 used one such pair to get the $K_\mathrm{sp}$ of silver chloride (@ex:ele-silver-chloride). Now you see why it works for every salt and every partner that takes silver ions away. It works for a dissolved partner too. Ammonia holds a silver ion between two molecules, and with ammonia and the product at the activity one, only $10^{-7.24}$ of free silver is left. (On paper only. Such a mixture has dangers of its own, and a laboratory never keeps it: @sec:hold-the-metal.)
 
 ::: figure fig:nst-silver-hub {fig=p7-05-silver-hub width=1}
 One metal with five partners. Each partner leaves another activity of free silver ions, and this sets the rung. A rung is 59 mV lower for each power of ten. The constants are those of Volume P2 [@wagman1968; @wagman1969].
@@ -101,6 +101,6 @@ When do you use which one? If you know the activities, take the standard potenti
 ::: check chk:two-rungs-and-a-salt
 1. Which curve of @fig:nst-check-which-product is iodide, and which is chloride? How do you see it before the jump, and how at the jump?
 2. A table has $-0.152$ V for silver with silver iodide and 0.073 V for silver with silver bromide. By which factor is the $K_\mathrm{sp}$ of the iodide smaller?
-3. You put ammonia into the water of a bare silver strip in its ions. Does the potential rise or fall?
+3. On paper, ammonia comes into the water of a bare silver strip in its ions. Does the potential rise or fall?
 4. Why does the cloud shift the potential of $\ce{Fe^3+}/\ce{Fe^2+}$ five times as much as that of $\ce{Ag+}/\ce{Ag}$?
 :::
