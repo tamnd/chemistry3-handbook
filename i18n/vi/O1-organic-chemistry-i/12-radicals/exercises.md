@@ -43,7 +43,7 @@ Butane có sáu nguyên tử hydrogen bậc một và bốn nguyên tử hydroge
 :::
 
 ::: exercise exr:rad-colour-and-bond {level=1 kind=computation}
-Các photon có bước sóng $\lambda$ mang $119\,600/\lambda$ kJ cho mỗi mol, với $\lambda$ tính bằng nanomét.
+Các photon có bước sóng $\lambda$ mang $119\,600/\lambda$ kJ cho mỗi mol, với $\lambda$ tính bằng nanômét.
 
 1. Ánh sáng tím 400 nm và ánh sáng đỏ 700 nm có bao nhiêu năng lượng, tính bằng kJ/mol?
 2. Mỗi loại ánh sáng ấy có thể cắt được liên kết nào trong số này: I−I (151), Br−Br (193), O−O trong một peroxide (197), Cl−Cl (243)?

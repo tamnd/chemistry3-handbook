@@ -42,7 +42,7 @@ Hãy so với @eq:sub-second-order, ở đó có tác nhân nucleophile. Ở đ�
 
 Bây giờ câu trả lời cho câu đố đã gần. Trong phản ứng SN2, có năm bạn đứng quanh một nguyên tử carbon, và các nhánh cản đường. Trong giai đoạn thứ nhất của SN1, không ai đi vào. Một bạn đi ra, và bốn thành ba. Chẳng có gì để chen chúc.
 
-Các nhánh còn giúp thêm. @sec:hil-why-methyl-helps cho thấy vì sao: các liên kết của những nhóm CH₃ bên cạnh chia một chút electron cho chỗ trống, và điều đó hạ năng lượng của ion. Ba láng giềng làm việc này tốt hơn hai. Tốt hơn bao nhiêu? Trong ethanol có 20% nước ở 55 °C, 2-bromo-2-methylpropane đổi bromine với hằng số $\qty{0.0101}{1/s}$, và 2-bromopropane với $\qty{0.00000237}{1/s}$ [@bateman1940]. Nhánh thứ ba làm phản ứng nhanh hơn 4000 lần, trong khi ở SN2 mỗi nhánh làm nó chậm đi.
+Các nhánh còn giúp thêm. @sec:hil-why-methyl-helps cho thấy vì sao: các liên kết của những nhóm CH₃ bên cạnh chia một chút electron cho chỗ trống, và điều đó hạ năng lượng của ion. Ba láng giềng làm việc này tốt hơn hai. Tốt hơn bao nhiêu? Trong ethanol có 20% nước ở 55 °C, 2-bromo-2-methylpropane đổi bromine với hằng số $\qty{0.0101}{1/s}$, và 2-bromopropane với $\qty{0.00000237}{1/s}$ [@bateman1940]. Nhánh thứ ba làm phản ứng nhanh lên hơn 4000 lần, trong khi ở SN2 mỗi nhánh làm nó chậm đi.
 
 ::: model mod:sub-branches-help (Các nhánh làm SN1 nhanh lên) {lean="none: tóm tắt các kết quả đo"}
 Trong phản ứng SN1, dấu cộng có càng nhiều láng giềng carbon thì phản ứng càng nhanh: bậc ba trước bậc hai. Ở nguyên tử carbon bậc một hoặc methyl, một cation tự do có quá nhiều năng lượng, và trong các dung môi thường gặp không thấy lối SN1.

@@ -1,7 +1,7 @@
 ---
 title: Một nhóm có hai mặt
 source: content/O1-organic-chemistry-i/13-alcohols-ethers-and-epoxides/01-a-group-with-two-faces.md
-source_hash: ebe01956
+source_hash: e93bdd2a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bốn trong số các phân tử này có công thức $\ce{C4H10O}$. Phân tử
 
 ## Cho đi một proton {#sec:oxy-gives}
 
-Bây giờ cũng nguyên tử hydrogen ấy ra đi hẳn, không mang theo cặp electron. Alcohol là một acid, và là một acid yếu. Con số của ethanol là $\mathrm{p}K_\mathrm{a} = 15.9$, của methanol là 15,5, và nước có 14,0. Phần còn lại của ethanol là ion $\ce{CH3CH2O-}$, một *alkoxide*. Điện tích âm của nó nằm trên một nguyên tử oxygen và không có chỗ nào khác để đi.
+Bây giờ cũng nguyên tử hydrogen ấy ra đi hẳn, không mang theo cặp electron. Alcohol là một acid, và là một acid yếu. Con số của ethanol là $\mathrm{p}K_\mathrm{a} = 15{,}9$, của methanol là 15,5, và nước có 14,0. Phần còn lại của ethanol là ion $\ce{CH3CH2O-}$, một *alkoxide*. Điện tích âm của nó nằm trên một nguyên tử oxygen và không có chỗ nào khác để đi.
 
 Những gì đứng cạnh nhóm OH làm con số ấy thay đổi. Ba nguyên tử fluorine kéo các electron qua mạch và giúp mang điện tích: 2,2,2-trifluoroethanol có 12,4. Ba nhóm $\ce{CH3}$ không cho dung môi đến gần điện tích: 2-methylpropan-2-ol có 19,2. Trong phenol, nhóm OH nằm trên một vòng có thể nhận một phần điện tích, và con số tụt xuống 10,0. Chuyện ấy thuộc về Tập O2.
 
@@ -58,8 +58,8 @@ Base nào đủ mạnh để làm ra một alkoxide? Bạn có thể tính đư�
 *Ethanol và ion hydroxide, $\ce{HO-}$, với lượng bằng nhau, gặp nhau trong một dung môi không tham gia. Phần nào của ethanol trở thành ethoxide? Và nếu base là ion amide, $\ce{NH2-}$, thì sao?*
 
 *Lời giải.* Proton có thể nằm ở hai chỗ, và hiệu của hai $\mathrm{p}K_\mathrm{a}$ cho hằng số cân bằng. Với hydroxide, có acid liên hợp là nước với 14,0,
-$$ K = 10^{14.0 - 15.9} = 10^{-1.9} = \qty{0.013}{}. $$
-Nếu phần $x$ đã phản ứng, thì $x^2/(1-x)^2 = 0{,}013$. Lấy căn bậc hai được $x/(1-x) = 0{,}11$, vậy $x = 0{,}10$. Cứ mười phân tử thì có một phân tử đã cho proton. Với ion amide, có acid liên hợp là ammonia với 35,0, hằng số là $10^{35.0 - 15.9} = 10^{19}$. Ethanol không còn lại chút nào.
+$$ K = 10^{\qty{14.0}{} - \qty{15.9}{}} = 10^{-\qty{1.9}{}} = \qty{0.013}{}. $$
+Nếu phần $x$ đã phản ứng, thì $x^2/(1-x)^2 = 0{,}013$. Lấy căn bậc hai được $x/(1-x) = 0{,}11$, vậy $x = 0{,}10$. Cứ mười phân tử thì có một phân tử đã cho proton. Với ion amide, có acid liên hợp là ammonia với 35,0, hằng số là $10^{35{,}0 - 15{,}9} = 10^{19}$. Ethanol không còn lại chút nào.
 
 *Kiểm tra.* Nếu hằng số bằng 1, phần ấy sẽ là một nửa. Hằng số nhỏ hơn 1, và phần ấy cũng nhỏ hơn một nửa.
 :::

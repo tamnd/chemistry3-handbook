@@ -75,7 +75,7 @@ Phenol, 2,2,2-trifluoroethanol, nước, methanol, 2-methylpropan-2-ol. Các h�
 ::: solution exr:oxy-who-gives
 Các con số là 10,0; 12,4; 14,0; 15,5 và 19,2, nên thứ tự là phenol, 2,2,2-trifluoroethanol, nước, methanol, 2-methylpropan-2-ol.
 
-Với alcohol có fluorine, $K = 10^{14.0 - 12.4} = 10^{1.6} = 40$. Alkoxide là phần chính. Với alcohol bậc ba, $K = 10^{14.0 - 19.2} = 10^{-5.2} = 6 \times 10^{-6}$, và gần như toàn bộ alcohol giữ nguyên.
+Với alcohol có fluorine, $K = 10^{14{,}0 - 12{,}4} = 10^{1{,}6} = 40$. Alkoxide là phần chính. Với alcohol bậc ba, $K = 10^{14{,}0 - 19{,}2} = 10^{-5{,}2} = 6 \times 10^{-6}$, và gần như toàn bộ alcohol giữ nguyên.
 :::
 
 ::: answer exr:oxy-old-bottle

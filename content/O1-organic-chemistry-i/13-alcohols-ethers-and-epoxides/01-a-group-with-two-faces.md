@@ -54,7 +54,7 @@ Which base is strong enough to make an alkoxide? You can compute it.
 *Equal amounts of ethanol and of hydroxide ion, $\ce{HO-}$, come together in a solvent that takes no part. Which share of the ethanol becomes ethoxide? And what if the base is the amide ion, $\ce{NH2-}$?*
 
 *Solution.* The proton can sit on two places, and the difference of the two $\mathrm{p}K_\mathrm{a}$ gives the constant. For hydroxide, whose partner is water with 14.0,
-$$ K = 10^{14.0 - 15.9} = 10^{-1.9} = \qty{0.013}{}. $$
+$$ K = 10^{\qty{14.0}{} - \qty{15.9}{}} = 10^{-\qty{1.9}{}} = \qty{0.013}{}. $$
 If the share $x$ has reacted, then $x^2/(1-x)^2 = 0.013$. The root is $x/(1-x) = 0.11$, so $x = 0.10$. One molecule in ten has given its proton. For the amide ion, whose partner is ammonia with 35.0, the constant is $10^{35.0 - 15.9} = 10^{19}$. Nothing of the ethanol is left.
 
 *Check.* If the constant were 1, the share would be one half. The constant is smaller than 1, and so is the share smaller than one half.
