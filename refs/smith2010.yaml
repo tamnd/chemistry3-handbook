@@ -1,0 +1,13 @@
+key: smith2010
+type: article
+authors: [Trevor I. Smith, John R. Thompson, Donald B. Mountcastle]
+title: "Addressing Student Difficulties with Statistical Mechanics: The Boltzmann Factor"
+journal: AIP Conference Proceedings
+year: 2010
+pages: 305-308
+doi: 10.1063/1.3515230
+accessed: 2026-12-24
+open: false
+note: A work sheet that leads students through the derivation of the Boltzmann factor and of the canonical partition function. More of its users solved the questions of the authors than of the students who only heard lectures. We read only the abstract.
+uses:
+  P6/03: "A work sheet for the factor and the sum over states."

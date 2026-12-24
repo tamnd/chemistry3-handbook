@@ -68,7 +68,7 @@ Diamond, graphite and free atoms on one scale, in kJ/mol. The step of 2.9 is as 
 Diamond takes less room. So press on both, and the one with less room gains. Under a pressure $p$, one mole of graphite pays $p\,V$ for its volume, and the difference to diamond is
 $$ \Delta G(p) = \Delta G^\circ - p\,(V_\mathrm{graphite} - V_\mathrm{diamond}). $$ {#eq:sil-pressure}
 The way from graphite to diamond costs 2900 J/mol, and the difference of the volumes, 5.312 less 3.416, is 1.896 cm³/mol or $1.896\times10^{-6}$ m³/mol. The two are equal at
-$$ p = \frac{2900}{1.896\times10^{-6}} = \qty{1.53e9}{Pa}. $$
+$$ p = \frac{2900}{\qty{1.896e-6}{}} = \qty{1.53e9}{Pa}. $$
 That is 1.5 GPa, about 15,000 times the pressure of the air, at 25 °C.
 :::
 

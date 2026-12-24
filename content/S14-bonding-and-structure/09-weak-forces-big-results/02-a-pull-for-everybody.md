@@ -50,7 +50,7 @@ Two valleys. (a) Two hydrogen atoms with a bond. (b) Two argon atoms with no bon
 At room temperature all atoms fly about and bump into each other. A typical push at 20 °C brings about 0.025 eV. This is the energy that we get from the temperature, and hot things push harder than cold ones.
 
 *Compare.* A pair of argon atoms is held by 0.0123 eV. The push is twice as large:
-$$ 0.025 \div 0.0123 = 2.0. $$
+$$ \qty{0.025}{} \div \qty{0.0123}{} = \qty{2.0}{}. $$
 So a pair does not live long. The next push breaks it, and argon is a gas.
 
 *Now cool it.* At −186 °C the typical push has fallen to 0.0075 eV. Now the hold is larger than the push. And in a liquid each atom has not one neighbour but up to twelve. To take one atom out of liquid argon costs 0.068 eV [@rossini1952]. So the atoms stay together, and argon is a liquid.
