@@ -44,7 +44,7 @@ Two plants and two bitter molecules. Caffeine keeps animals and other plants awa
 
 *Caffeine* is made by the coffee bush and the tea bush. It protects the plant against animals that would eat it, and in the ground it keeps the seeds of other plants from growing. And in the nectar of some flowers there is a little of it, and honey bees come back for it [@wikipediacaffeine2026].
 
-*Quinine* comes from the bark of the cinchona tree. Pelletier and Caventou in France isolated it in 1820, and for a long time it was the medicine against malaria [@wikipediaquinine2026]. It is also in tonic water. If you hold a glass of tonic under a lamp with ultraviolet light, it glows blue.
+*Quinine* comes from the bark of the cinchona tree. Pelletier and Caventou in France isolated it in 1820, and for a long time it was the medicine against malaria [@wikipediaquinine2026]. It is also in tonic water. Under a lamp with ultraviolet light a glass of tonic glows blue. (Nobody looks into such a lamp, because its light can harm the eyes.)
 
 Are the two bases? By their name they should be. Look at their nitrogen atoms.
 

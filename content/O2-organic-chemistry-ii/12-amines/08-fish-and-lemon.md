@@ -12,7 +12,7 @@ The table of the lab. Two plates with the same fish, one with lemon juice and on
 
 Write your prediction down first. The nose will find less fish on the plate with ______, and in six trials out of six or only in ______.
 
-::: lab lab:amn-fish-and-lemon (Two plates and one nose) {kind=home kit=kitchen,pharmacy adult=true materials="raw-fish 20 g, fruit 200 g, water, safety-glasses 2 pieces, coin 1 piece"}
+::: lab lab:amn-fish-and-lemon (Two plates and one nose) {kind=home kit=kitchen,pharmacy adult=true materials="raw-fish 20 g, fruit 200 g, water, safety-glasses 3 pieces, coin 1 piece"}
 
 You need fish that will be cooked and eaten *today*. An adult is there the whole time. Take two equal small plates, two small spoons, a lemon, a coin, a pencil and two slips of paper.
 
@@ -41,7 +41,7 @@ Read this box first.
 **The test.**
 
 4. A teaspoon of lemon juice goes on the fish of plate L, and a teaspoon of water on the fish of plate W. Wait for one minute.
-5. The second person comes in and closes the eyes. The adult holds one plate and then the other one about a hand's width below the nose. The person says on which plate the smell of *fish* is weaker, and also whether there is a smell of lemon.
+5. The second person comes in, puts the safety glasses on at the door, and only then closes the eyes. The adult holds one plate and then the other one about a hand's width below the nose. The person says on which plate the smell of *fish* is weaker, and also whether there is a smell of lemon.
 6. The person goes out, and the plates are changed or not changed by the toss of a coin. Do this six times. Write down each answer.
 
 | Trial | Plate first | Weaker smell of fish: first or second | Lemon noticed? |
