@@ -38,12 +38,12 @@ checks:
   - in: {deals: 0, evening: 1}
     out: {hits: 0, hope: 0, say: start}
   - in: {deals: 20, evening: 1}
-    out: {hits: 0, hope: 0.286, say: none}
+    out: {hits: 0, hope: 0.2857142857142857, say: none}
   - in: {deals: 5, evening: 5}
-    out: {hits: 1, hope: 0.0714, say: hit}
+    out: {hits: 1, hope: 0.07142857142857142, say: hit}
   - in: {deals: 70, evening: 5}
     out: {hits: 3, hope: 1, say: some}
   - in: {deals: 20, evening: 8}
-    out: {hits: 2, hope: 0.286, say: some}
+    out: {hits: 2, hope: 0.2857142857142857, say: some}
   - in: {deals: 70, evening: 7}
     out: {hits: 3, hope: 1, say: some}
