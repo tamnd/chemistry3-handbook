@@ -1,0 +1,15 @@
+key: fosella2025
+type: article
+authors: [Joseph Fosella, Jasmin Ceja-Vega, Amani Rabadi, Micaela Panella, Jessica Said, Wilber Perla, Christopher Poust, Mary Herrera, Sunghee Lee]
+title: "Biophysical Consequences for Exposure of Model Cell Membranes to Perfluoroalkyl Substances"
+journal: "The Journal of Physical Chemistry B"
+year: 2025
+volume: 129
+number: 31
+pages: "7951-7963"
+doi: 10.1021/acs.jpcb.5c02472
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12337092/
+open: true
+note: "Free copy at PubMed Central, CC BY 4.0. Sheets of DOPC, two tails with 18 carbon atoms and one cis double bond in the middle, change at about -17 °C. The paper gives -18.3 ± 3.6 °C from older work."
+uses:
+  B1/11: "The temperature at which a sheet of a lipid with one bend in each tail turns stiff."
