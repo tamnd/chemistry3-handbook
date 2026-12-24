@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-09-ageing from figs/A1/a1-09-ageing.py, function ageing; fig:grv-ageing -->
-<metadata id="m3-figure">{"name": "a1-09-ageing", "source": "figs/A1/a1-09-ageing.py", "function": "ageing", "labels": ["fig:grv-ageing"], "sha256": "121c793d27d43fa20193d9668b839609e37537662efa8eb6cd164c7d0319323e", "kind": "particles", "alt": "Two pictures of the same place. In the evening three crystals of middle size and 36 tiny ones. In the morning the tiny ones are gone, only pale outlines show where they were, and the three crystals are larger. Together they cover the same area as before."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-ageing", "source": "figs/A1/a1-09-ageing.py", "function": "ageing", "labels": ["fig:grv-ageing"], "sha256": "3f34d740378afba60ea96d283a36535831f6d37f785cd29bbbe18336f3d36d6b", "kind": "particles", "alt": "Two pictures of the same place. In the evening three crystals of middle size and 36 tiny ones. In the morning the tiny ones are gone, only pale outlines show where they were, and the three crystals are larger. Together they cover the same area as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

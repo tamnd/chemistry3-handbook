@@ -3682,6 +3682,41 @@ entries:
     home: P4
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: dead time
+    vi: thời gian chết
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: temperature jump
+    vi: cú nhảy nhiệt độ
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: viscosity
+    vi: độ nhớt
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative permittivity
+    vi: hằng số điện môi tương đối
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion coefficient
+    vi: hệ số khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffusion limit
+    vi: giới hạn khuếch tán
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean life
+    vi: thời gian sống trung bình
+    home: P4
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: pseudo-first-order
     vi: giả bậc một
     home: P4
@@ -4052,6 +4087,91 @@ entries:
     note: No school or university textbook was opened for this term yet
   - en: mean charge
     vi: điện tích trung bình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nucleation
+    vi: sự tạo mầm
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: occlusion
+    vi: sự hấp lưu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: inclusion (in a crystal)
+    vi: sự lẫn đồng hình
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: digestion (of a precipitate)
+    vi: làm muồi kết tủa
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: peptisation
+    vi: sự pepti hoá
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: homogeneous precipitation
+    vi: kết tủa đồng thể
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: primary method
+    vi: phương pháp gốc
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: crucible
+    vi: chén nung
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: slit
+    vi: khe
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bandwidth
+    vi: bề rộng dải
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: absorption spectrum
+    vi: phổ hấp thụ
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: detector
+    vi: đầu dò
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: diffraction grating
+    vi: cách tử
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cuvette
+    vi: cuvette
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: isosbestic point
+    vi: điểm đẳng quang
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: colorimeter
+    vi: máy so màu
+    home: A1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: methylene blue
+    vi: xanh methylene
     home: A1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
@@ -5574,6 +5694,196 @@ entries:
     vi: rủi ro
     home: E2
     source: university textbooks
+  - en: box model
+    vi: mô hình hộp
+    home: E2
+    source: choice of this project
+    note: 'a part of nature counted as one box with ways in and ways out. No textbook was opened for this term yet'
+  - en: residence time
+    vi: thời gian lưu
+    home: E2
+    source: choice of this project
+    note: 'the store divided by the source in the steady state; the papers also say lifetime. No textbook was opened for this term yet'
+  - en: share of molecules in air
+    vi: tỉ lệ mol trong không khí
+    home: E2
+    source: choice of this project
+    note: 'in ppm, ppb and ppt of dry air; the papers say mixing ratio. No textbook was opened for this term yet'
+  - en: octanol-water ratio
+    vi: hệ số phân bố octanol-nước
+    home: E2
+    source: choice of this project
+    note: 'the partition coefficient between octanol and water. No textbook was opened for this term yet'
+  - en: sorption
+    vi: sự hấp thu và hấp phụ
+    home: E2
+    source: choice of this project
+    note: 'a solid takes up a substance on its surface or in itself. No textbook was opened for this term yet'
+  - en: persistence
+    vi: độ bền vững trong môi trường
+    home: E2
+    source: choice of this project
+    note: 'how long a substance lasts in air, water or soil. No textbook was opened for this term yet'
+  - en: scale height
+    vi: độ cao đặc trưng
+    home: E2
+    source: choice of this project
+    note: 'the height in which the pressure of the air falls to 37 percent. No textbook was opened for this term yet'
+  - en: troposphere
+    vi: tầng đối lưu
+    home: E2
+    source: choice of this project
+    note: 'the lowest layer of the air. No textbook was opened for this term yet'
+  - en: stratosphere
+    vi: tầng bình lưu
+    home: E2
+    source: choice of this project
+    note: 'the layer above the troposphere, where it gets warmer with height. No textbook was opened for this term yet'
+  - en: Dobson unit
+    vi: đơn vị Dobson
+    home: E2
+    source: choice of this project
+    note: '0.01 mm of pure ozone at 0 °C and 1 atm. No textbook was opened for this term yet'
+  - en: "Chapman's reactions"
+    vi: chu trình Chapman
+    home: E2
+    source: choice of this project
+    note: 'the four reactions of oxygen and light of 1930. No textbook was opened for this term yet'
+  - en: catalytic loss of ozone
+    vi: sự phân huỷ ozone có xúc tác
+    home: E2
+    source: choice of this project
+    note: 'two reactions that take away ozone and give their catalyst back. No textbook was opened for this term yet'
+  - en: ozone hole
+    vi: lỗ thủng tầng ozone
+    home: E2
+    source: choice of this project
+    note: 'the part of the ozone layer over the Antarctic with less than 220 Dobson units in spring. No textbook was opened for this term yet'
+  - en: smog
+    vi: khói mù
+    home: E2
+    source: choice of this project
+    note: 'the bad air of a town, from coal smoke or from sunlight and exhaust; smog from light is khói mù quang hoá. No textbook was opened for this term yet'
+  - en: temperature inversion
+    vi: nghịch nhiệt
+    home: E2
+    source: choice of this project
+    note: 'a warm layer of air over a cold one. No textbook was opened for this term yet'
+  - en: fine particles
+    vi: bụi mịn
+    home: E2
+    source: choice of this project
+    note: 'the particles below 2.5 µm. No textbook was opened for this term yet'
+  - en: radiative forcing
+    vi: cưỡng bức bức xạ
+    home: E2
+    source: choice of this project
+    note: 'how much the balance of energy of the earth is changed, in W/m². No textbook was opened for this term yet'
+  - en: carbon budget
+    vi: ngân sách carbon
+    home: E2
+    source: choice of this project
+    note: 'where the carbon of one year comes from and where it goes. No textbook was opened for this term yet'
+  - en: climate sensitivity
+    vi: độ nhạy khí hậu
+    home: E2
+    source: choice of this project
+    note: 'the warming after a doubling of carbon dioxide. No textbook was opened for this term yet'
+  - en: weathering
+    vi: phong hoá
+    home: E2
+    source: choice of this project
+    note: 'water and carbon dioxide take ions out of rock. No textbook was opened for this term yet'
+  - en: charge balance of a water
+    vi: cân bằng điện tích của nước
+    home: E2
+    source: choice of this project
+    note: 'the positive and the negative charges of the ions in a litre are equal. No textbook was opened for this term yet'
+  - en: acid rain
+    vi: mưa acid
+    home: E2
+    source: choice of this project
+    note: 'rain with more acid than carbon dioxide gives it. No textbook was opened for this term yet'
+  - en: oxygen demand
+    vi: nhu cầu oxygen
+    home: E2
+    source: choice of this project
+    note: 'the oxygen that the waste in a litre of water uses. No textbook was opened for this term yet'
+  - en: oxygen sag
+    vi: đường cong suy giảm oxygen
+    home: E2
+    source: choice of this project
+    note: 'the dip in the oxygen of a river below a pipe. No textbook was opened for this term yet'
+  - en: eutrophication
+    vi: phú dưỡng
+    home: E2
+    source: choice of this project
+    note: 'too much food for algae, and what follows; phì dưỡng is in use too. No textbook was opened for this term yet'
+  - en: flocculation
+    vi: sự tạo bông
+    home: E2
+    source: choice of this project
+    note: 'small grains join to large loose flocs that sink; the step before it is sự keo tụ. No textbook was opened for this term yet'
+  - en: by-product of disinfection
+    vi: sản phẩm phụ của quá trình khử trùng
+    home: E2
+    source: choice of this project
+    note: 'a substance that chlorine or ozone makes from what is in the water. No textbook was opened for this term yet'
+  - en: form of a metal in nature
+    vi: dạng tồn tại của kim loại trong tự nhiên
+    home: E2
+    source: choice of this project
+    note: 'which ion, which molecule or which solid a metal is in. No textbook was opened for this term yet'
+  - en: methylmercury
+    vi: methylmercury
+    home: E2
+    source: choice of this project
+    note: 'the name follows the rule for compounds of GDPT 2018; metyl thủy ngân is the older form. No textbook was opened for this term yet'
+  - en: persistent organic pollutant
+    vi: chất ô nhiễm hữu cơ khó phân huỷ
+    home: E2
+    source: choice of this project
+    note: 'a molecule on the lists of the Stockholm Convention, or one like it. No textbook was opened for this term yet'
+  - en: biomagnification
+    vi: khuếch đại sinh học
+    home: E2
+    source: choice of this project
+    note: 'more of a substance in each step of a food chain. No textbook was opened for this term yet'
+  - en: PFAS
+    vi: PFAS
+    home: E2
+    source: choice of this project
+    note: 'the group of molecules with chains of carbon and fluorine; the Vietnamese text keeps the short name. No textbook was opened for this term yet'
+  - en: microplastic
+    vi: vi nhựa
+    home: E2
+    source: choice of this project
+    note: 'pieces of plastic below 5 mm. No textbook was opened for this term yet'
+  - en: plume
+    vi: vệt ô nhiễm
+    home: E2
+    source: choice of this project
+    note: 'the water in the ground that carries a pollutant away from its source. No textbook was opened for this term yet'
+  - en: retardation factor
+    vi: hệ số trễ
+    home: E2
+    source: choice of this project
+    note: 'how many times slower than the water a substance goes. No textbook was opened for this term yet'
+  - en: reactive wall
+    vi: tường phản ứng thấm
+    home: E2
+    source: choice of this project
+    note: 'a wall of iron grains in the way of the ground water. No textbook was opened for this term yet'
+  - en: values below the limit
+    vi: dữ liệu dưới giới hạn phát hiện
+    home: E2
+    source: choice of this project
+    note: 'a list in which some values are only known to be smaller than a limit. No textbook was opened for this term yet'
+  - en: precautionary principle
+    vi: nguyên tắc phòng ngừa
+    home: E2
+    source: choice of this project
+    note: 'to act before the proof is complete, when the harm would be large. No textbook was opened for this term yet'
   # T1 Chemical Engineering Principles
   - en: mass balance
     vi: cân bằng vật chất
@@ -6383,3 +6693,38 @@ entries:
     home: I1
     source: choice of this project
     note: "algae that grow so fast that the water turns green. No textbook was opened for this term yet"
+  - en: ozone
+    vi: ozone
+    home: I1
+    source: choice of this project
+    note: "the name of IUPAC in English, with ozon in brackets at the first use. No textbook was opened for this term yet"
+  - en: ring (of atoms)
+    vi: vòng
+    home: I1
+    source: choice of this project
+    note: "a closed row of atoms, as in the eight atoms of sulfur. No textbook was opened for this term yet"
+  - en: floor temperature
+    vi: nhiệt độ sàn
+    home: I1
+    source: choice of this project
+    note: "above it the chains of a substance grow, below it they do not. No textbook was opened for this term yet"
+  - en: peroxide bond
+    vi: liên kết peroxide
+    home: I1
+    source: choice of this project
+    note: "a single bond between two oxygen atoms. No textbook was opened for this term yet"
+  - en: plastic sulfur
+    vi: lưu huỳnh dẻo
+    home: I1
+    source: choice of this project
+    note: "liquid sulfur that was cooled fast, soft like rubber. No textbook was opened for this term yet"
+  - en: hypervalent
+    vi: siêu hoá trị
+    home: I1
+    source: choice of this project
+    note: "more neighbours than eight electrons have pairs. No textbook was opened for this term yet"
+  - en: four-electron bond
+    vi: liên kết bốn electron
+    home: I1
+    source: choice of this project
+    note: "three atoms in a line that share four electrons. No textbook was opened for this term yet"

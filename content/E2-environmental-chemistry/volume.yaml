@@ -1,0 +1,30 @@
+code: E2
+title: Environmental Chemistry
+description: >-
+  Where does it go, once it has left the pipe? This volume follows single substances through air, water, soil and living things: carbon dioxide and ozone, nitrate and oxygen, mercury and lead, DDT, plastic and PFAS. You count each of them like money in a box, with what comes in, what goes out and how long it stays. You compute why an ozone hole opens over the Antarctic, why a river has the least oxygen two days below a town, and why a molecule from a field ends in a penguin. Each chapter keeps a ledger with three columns: what was measured, what is calculated, and what people still argue about. No pollutant is made or collected here. At the end you take a sentence from the news and check it with open data.
+slug: environmental-chemistry
+level: undergraduate
+year: 2
+budget: 440                      # the plan counts 584; Chapters 1 and 4 are built and counted first (docs/plan/volumes/E2.md, Section 2.3)
+prerequisites: [P2]
+math3: []
+phys3: []
+cas: [59, 61]
+units: SI
+lean_lib: E2
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-where-it-goes
+  - 02-will-it-move-will-it-last
+  - 03-the-air-we-have
+  - 04-the-ozone-layer
+  - 05-smog
+  - 06-greenhouse-gases
+  - 07-natural-water
+  - 08-oxygen-nutrients-and-dead-rivers
+  - 09-clean-water
+  - 10-metals
+  - 11-pesticides-plastics-and-persistent-molecules
+  - 12-waste-and-repair
+  - 13-measuring-a-trace
+  - 14-risk-and-decision

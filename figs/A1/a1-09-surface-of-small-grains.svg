@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-surface-of-small-grains from figs/A1/a1-09-surface-of-small-grains.py, function surface; fig:grv-surface-share -->
-<metadata id="m3-figure">{"name": "a1-09-surface-of-small-grains", "source": "figs/A1/a1-09-surface-of-small-grains.py", "function": "surface", "labels": ["fig:grv-surface-share"], "sha256": "cadcec38ff7eb701d483f11d940d9524a6595f29b3e716a18a18ef334f8b9d62", "kind": "graph", "alt": "A line that falls from the upper left to the lower right, both axes in steps of ten. The share of the ions at the surface is 10 nm: 16 percent; 100 nm: 1.7 percent; 1 µm: 0.17 percent; 10 µm: 0.017 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-surface-of-small-grains", "source": "figs/A1/a1-09-surface-of-small-grains.py", "function": "surface", "labels": ["fig:grv-surface-share"], "sha256": "9569b15aa4ebb22de437d9a4458fd9c4edd936119f67e31b30a9656a55c353d6", "kind": "graph", "alt": "A line that falls from the upper left to the lower right, both axes in steps of ten. The share of the ions at the surface is 10 nm: 16 percent; 100 nm: 1.7 percent; 1 µm: 0.17 percent; 10 µm: 0.017 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

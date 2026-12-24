@@ -1,0 +1,11 @@
+key: mitlicense2026
+type: web
+title: "MIT License"
+publisher: Choose a License, GitHub
+year: 2026
+url: "https://choosealicense.com/licenses/mit/"
+accessed: 2026-12-24
+open: true
+note: "The text of the MIT licence with a short summary."
+uses:
+  F5/13: "What the licence of the programs of this book allows and asks for."

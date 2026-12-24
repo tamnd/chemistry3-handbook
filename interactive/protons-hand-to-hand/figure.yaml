@@ -25,7 +25,7 @@ readout:
     label: {en: "The molecule with three protons, counted from the first", vi: "Phân tử có ba proton, đếm từ phân tử đầu"}
     digits: 0
   - key: far
-    label: {en: "Way of the charge", vi: "Quãng đường của điện tích"}
+    label: {en: "Way of the charge", vi: "Đường đi của điện tích"}
     unit: "nm"
     digits: 2
 say:

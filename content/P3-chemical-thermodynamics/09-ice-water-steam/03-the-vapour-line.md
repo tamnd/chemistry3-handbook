@@ -47,6 +47,10 @@ $$ \boxed{\ln\frac{p_2}{p_1} = -\frac{\Delta_\mathrm{vap}H}{R}\left(\frac{1}{T_2
 *Three checks.* The units: J/mol divided by J/(mol K) and by K is a pure number. The direction: if $T_2 > T_1$, the bracket is negative and $\ln(p_2/p_1)$ is positive, so the pressure grows with the temperature. A number: from 100 to 120 °C the formula gives a factor of 1.95, and the table has 1.96.
 :::
 
+::: lean der:ice-clausius-clapeyron
+**A computer checked this.** Lean checked step 4: from the slope of the line to @eq:ice-cc, for any two temperatures above zero. The three assumptions went in with that slope. They are a liquid without volume, an ideal gas and a constant heat. What each of them costs, no proof can say.
+:::
+
 A plot of $\ln p$ against $1/T$ is a straight line, and its slope is $-\Delta_\mathrm{vap}H/R$. In F1 you used this line on trust (@eq:lgs-vapour). Now you know where it comes from. @fig:ice-one-over-t has three liquids. A steep line belongs to a liquid whose molecules hold each other well.
 
 ::: figure fig:ice-one-over-t {fig=p3-09-straight-in-one-over-t width=1}
