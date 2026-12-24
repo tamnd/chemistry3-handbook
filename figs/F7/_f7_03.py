@@ -170,7 +170,8 @@ def gem(c, name, v, fill=PAPER):
             continue
         mid = sum(face) / len(face)
         a = (face[0] - mid) / np.linalg.norm(face[0] - mid)
-        face.sort(key=lambda p, a=a, b=np.cross(w, a), mid=mid: math.atan2((p - mid) @ b, (p - mid) @ a))
+        across = np.cross(w, a)
+        face.sort(key=lambda p, a=a, b=across, mid=mid: math.atan2((p - mid) @ b, (p - mid) @ a))
         slope = _spot(w, v[0], v[1], 1, (0, 0))
         (front if slope[1] > 1e-6 else back).append(([_spot(p, *v)[0] for p in face], slope[0][0]))
     for pts, _ in front:
@@ -244,5 +245,43 @@ def tag(c, at, yes, s=0.2):
     (hook if yes else cross)(c, at, s) if yes else cross(c, at, 0.85 * s)
 
 
-__all__ = ["ALTERNATE", "C", "DARK", "SHAPES", "E3", "FLAT", "FOOT", "GHOST", "IMPROPER", "INVERSION", "MIRROR", "PAPER", "RED", "RIGHT", "SAME", "SHADE", "TURN", "WRONG", "charge", "covered", "cross", "dart", "flaps", "gem", "honeycomb", "hook", "level",
-           "lost", "page", "pointing", "pressed", "quartz", "sheet", "shown", "spin", "symbols", "tag", "top"]
+__all__ = [
+    "ALTERNATE",
+    "DARK",
+    "E3",
+    "FLAT",
+    "FOOT",
+    "GHOST",
+    "IMPROPER",
+    "INVERSION",
+    "MIRROR",
+    "PAPER",
+    "RED",
+    "RIGHT",
+    "SAME",
+    "SHADE",
+    "SHAPES",
+    "TURN",
+    "WRONG",
+    "C",
+    "charge",
+    "covered",
+    "cross",
+    "dart",
+    "flaps",
+    "gem",
+    "honeycomb",
+    "hook",
+    "level",
+    "lost",
+    "page",
+    "pointing",
+    "pressed",
+    "quartz",
+    "sheet",
+    "shown",
+    "spin",
+    "symbols",
+    "tag",
+    "top",
+]

@@ -1,5 +1,6 @@
 """F7, Chapter 3, fig:fbd-quartz. Quartz along its main axis and from the side, and what the inversion makes of it."""
 
+import itertools
 import math
 
 import numpy as np
@@ -16,7 +17,7 @@ def spiral():
     atoms = [(s, q - AXIS) for s, q in atoms]
     near = sorted((n for n, (s, q) in enumerate(atoms) if s == "Si" and np.hypot(q[0], q[1]) < 1.9 and -0.1 < q[2] < 1.4 * C), key=lambda n: atoms[n][1][2])
     chain = [near[0]]
-    for a, b in zip(near, near[1:], strict=False):
+    for a, b in itertools.pairwise(near):
         o = [j for i, j in bonds if i == a and (b, j) in bonds]
         assert len(o) == 1                                                      # one oxygen atom joins two neighbours
         chain += [o[0], b]
@@ -60,9 +61,10 @@ def both(c):
         c.path([(at[0] + 0.33 * math.cos(u), at[1] + 0.33 * math.sin(u)) for u in t], color=TURN, width=1.8, arrow="->")
         # from the side: the page has x to the right and the main axis up
         k, foot = 0.62, (x + 5.45, 1.75)
-        side = lambda q, foot=foot, s=sign, k=k, top=max(atoms[n][1][2] for n in chain): (foot[0] + k * s * q[0], foot[1] + k * (q[2] if s > 0 else top - q[2]))
+        height = max(atoms[n][1][2] for n in chain)
+        side = lambda q, foot=foot, s=sign, k=k, top=height: (foot[0] + k * s * q[0], foot[1] + k * (q[2] if s > 0 else top - q[2]))
         depth = {n: -sign * atoms[n][1][1] for n in chain}
-        items = [(depth[n], "atom", n, None) for n in chain] + [((depth[a] + depth[b]) / 2, "bond", a, b) for a, b in zip(chain, chain[1:], strict=False)]
+        items = [(depth[n], "atom", n, None) for n in chain] + [((depth[a] + depth[b]) / 2, "bond", a, b) for a, b in itertools.pairwise(chain)]
         c.segment((foot[0], 1.35), (foot[0], 6.7), color=TURN, width=1.0, dash="dashed")
         for d, kind, a, b in sorted(items, key=lambda t: t[0]):
             if kind == "bond":

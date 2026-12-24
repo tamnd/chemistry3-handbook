@@ -20,7 +20,7 @@ def turned(c):
             c.segment(at, end, color="ink", width=1.6)
             elements.atom(c, end, "F", 0.3)
         elements.atom(c, at, "B", 0.3)
-        beside = lambda a, d: (at[0] + d * math.cos(math.radians(a)) + 0.42 * math.cos(math.radians(a - 90)), at[1] + d * math.sin(math.radians(a)) + 0.42 * math.sin(math.radians(a - 90)))
+        beside = lambda a, d, at=at: (at[0] + d * math.cos(math.radians(a)) + 0.42 * math.cos(math.radians(a - 90)), at[1] + d * math.sin(math.radians(a)) + 0.42 * math.sin(math.radians(a - 90)))
         if k == 1:
             c.arrow(beside(90, 0.15), beside(90, 1.5), color="muted", width=1.6, dash="dashed")
         if k < 2:
