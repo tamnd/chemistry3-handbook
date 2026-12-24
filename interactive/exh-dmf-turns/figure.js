@@ -50,7 +50,7 @@ chbFigure("exh-dmf-turns", (function () {
       out.push('<line class="ax" x1="278" y1="200" x2="438" y2="200"/><line class="ax" x1="278" y1="200" x2="278" y2="40"/>');
       [0, 90, 180].forEach(function (q) { out.push('<line class="ax" x1="' + X(q) + '" y1="200" x2="' + X(q) + '" y2="205"/>', text("num", X(q), 219, q + "°")); });
       [0, 50, 88].forEach(function (e) { out.push('<line class="ax" x1="274" y1="' + Y(e) + '" x2="278" y2="' + Y(e) + '"/>', text("num", 270, Y(e) + 4, String(e), "end")); });
-      out.push(text("lab", 278, 24, vi ? "năng lượng, kJ/mol" : "energy, kJ/mol", "start"), text("lab", 358, 244, vi ? "góc xoay" : "angle of the turn"));
+      out.push(text("lab", 278, 24, vi ? "năng lượng, kJ/mol" : "energy, kJ/mol", "start"), text("lab", 358, 244, vi ? "góc quay" : "angle of the turn"));
       for (i = 0; i <= 90; i++) path += (i ? "L" : "M") + t.f2(X(2 * i)) + " " + t.f2(Y(energy(2 * i)));
       out.push('<path d="' + path + '" fill="none" stroke-width="2.2" ' + ink("stroke", GREY) + "/>");
       out.push('<circle cx="' + t.f2(X(v.angle)) + '" cy="' + t.f2(Y(m.energy)) + '" r="6" ' + ink("fill", RED) + "/>");
