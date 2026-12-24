@@ -26,7 +26,7 @@ Ba câu hỏi quyết định.
 
 Đứng sau chương này là hai bộ sưu tập mở. Ngân hàng dữ liệu BMRB có một phần cho các phân tử nhỏ, với các tệp thô của mỗi phép đo [@bmrb2026; @hoch2023]. Kho Chemotion có các bản ghi của nhiều nhóm nghiên cứu, với các vạch đã viết ra và một giấy phép cho mỗi bản ghi [@chemotioncases2026]. Cả hai mở được bằng một trình duyệt, không cần tài khoản.
 
-Hãy bắt đầu với những chất mà bạn đã biết từ tập này và có thể gặp trong nhà bếp hay trong vườn: vanillin, carvone, thymol, linalool. Tên của chúng có in trong các Chương 7 đến 12, nên bạn của bạn đã gặp chúng. Cho lần thử đầu tiên thì như thế là tốt. Sau đó hãy lấy những chất khác từ chính hai bộ sưu tập ấy, và giữ quy tắc của tập này: một hồ sơ nói về một chất mà ai cũng có thể nói đến. Không lấy ma tuý hay thuốc, không lấy chất độc mà người ta biết tên, và không lấy thứ gì phát nổ. Nếu bạn không chắc về một chất, hãy lấy chất khác. Có đủ cho mọi người.
+Hãy bắt đầu với những chất mà bạn đã biết từ tập này và có thể gặp trong nhà bếp hay trong vườn: vanillin, carvone, thymol, linalool. Tên của chúng có in trong các Chương 7 đến 12, nên bạn của bạn đã gặp chúng. Cho lần thử đầu tiên thì như thế là tốt. Sau đó hãy lấy những chất khác từ chính hai bộ sưu tập ấy, và giữ quy tắc của tập này: một hồ sơ nói về một chất mà ai cũng có thể nói đến. Không lấy thuốc, không lấy chất độc mà người ta biết tên, và không lấy thứ gì phát nổ. Nếu bạn không chắc về một chất, hãy lấy chất khác. Có đủ cho mọi người.
 
 ::: lab lab:cld-write-a-case (Một vụ án tồn đọng của riêng bạn) {kind=activity materials=none}
 
