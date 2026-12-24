@@ -10,7 +10,7 @@ These are the answers to the twelve questions of @sec:f5-are-you-ready. The answ
 4. $(4.2 - 3.0)/(5 - 2) = \qty{0.40}{mV/min}$. Without the unit this is half an answer.
 5. $\tfrac12(0 + 4) + \tfrac12(4 + 2) = \qty{5}{mV.s}$. In Chapter 6 a program adds such strips, a thousand at a time.
 6. The slope at the start is $-0.2$ per second, so the step goes down by 0.10, to 0.90. The true curve is at 0.905. The small gap is the subject of Chapter 8.
-7. No. The wave turns twice in each second, so you need more than four looks in a second. With three it seems to turn once.
+7. No. The wave turns twice in each second, so you need more than four looks in a second. With three it seems to turn once in a second.
 8. $\left(\tfrac12\right)^4 = \tfrac{1}{16}$, about 6 percent.
 9. The mean is 10.2 mL, and the standard deviation is 0.1 mL: the three distances are $-0.1$, 0.1 and 0, their squares add up to 0.02, and you divide by *two*.
 10. By $0.3/\sqrt 9 = \qty{0.1}{mL}$.

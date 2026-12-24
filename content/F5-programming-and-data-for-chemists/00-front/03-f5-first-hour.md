@@ -12,7 +12,7 @@ You need the Go tools and nothing else. They are free. Type the address `go.dev/
 | :------------ | :--------------- | :------------------------------------------ |
 | Windows 10 or later | ends with `.msi` | open it and follow the questions; then close every window for commands and open a new one |
 | Mac, macOS 13 or later | ends with `.pkg` | open it and follow the questions; then open a new window for commands |
-| Linux | ends with `.tar.gz` | follow the three lines on the page `go.dev/doc/install`; look twice at the one that deletes an old Go, for it asks nothing |
+| Linux | ends with `.tar.gz` | follow the three lines on the page `go.dev/doc/install`; look twice at the one that deletes an old Go, for it asks nothing; the line with `PATH` may count only after you have signed in again |
 
 These steps are from the page of the Go project [@goinstall2026]. A Mac has one of two kinds of processor, and the page offers a file for each. "About This Mac" in the menu with the apple says which one you have.
 
@@ -48,7 +48,7 @@ $ go mod init water
 go: creating new go.mod: module water
 ```
 
-Open a program that writes plain text. The simple editor of your computer is good enough, but a program for letters, with fonts and margins, is not. Type this:
+Open a program that writes plain text. The simple editor of your computer is good enough, but a program for letters, with fonts and margins, is not. On a Mac the simple editor is TextEdit, and it begins with a text for letters. So choose "Make Plain Text" in its menu "Format" before you type [@appletextedit2026]. Then look at your first quotation mark. If it is curved, Go will not take it (message 7 below). Type this:
 
 ```go file=examples/F5/cmd/00-water/main.go region=whole
 package main
@@ -77,7 +77,16 @@ That was a program. You wrote it, and a machine did what you wrote. Look at it f
 
 ## Eight messages that you will meet {#sec:f5-eight-messages}
 
-Break your program eight times, one break at a time, and mend it after each. Before each run say aloud what the message will be. @fig:f5-eight-messages has the breaks and the messages. A message begins with the file, the line and the place in the line: `./main.go:8:23` is line 8, character 23. Look there first, and then one line higher, because a bracket that is missing is often noticed one line too late.
+Break your program eight times, one break at a time, and mend it after each. Before each run say aloud what the message will be. @fig:f5-eight-messages has the breaks and the messages. Four of them need something that your nine lines do not have. Here is what you type for them:
+
+| Message | Type this |
+| :------ | :------------------------------------------------ |
+| 2 | a new line above the one with `mass`: `carbon := 12.011` |
+| 3 | a new line under `import "fmt"`: `import "math"` |
+| 5 | two new lines above the one with `mass`: `atoms := 2` and `hydrogen := 1.008`; then change that line to `mass := atoms*hydrogen + 15.999` |
+| 6 | a new line under the one with `name`: `name := "water"` |
+
+For message 4 take away the round bracket at the end of the line with `Println`, and not the one in the last line. For message 8 type `cd ..` before you run it. Read the front of a message, too. It begins with the file, the line and the place in the line: `./main.go:8:23` is line 8, character 23. Look there first, and then one line higher, because a bracket that is missing is often noticed one line too late.
 
 ::: figure fig:f5-eight-messages {fig=f5-00-eight-messages width=1}
 Eight messages of Go 1.26.5, each from a small program that we broke in this way, without the place in front. What it means is in your words and not in the words of the machine.

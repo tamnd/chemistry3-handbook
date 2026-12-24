@@ -10,7 +10,7 @@ from chb.figlib import FULL, figure
 ROWS = [("the line with mass is gone", ["undefined: mass"], "I have never heard this name."),
         ("a box that nobody uses", ["declared and not used: carbon"], "You filled it. Did you forget it?"),
         ("a tool box that nobody uses", ['"math" imported and not used'], "Take the line out."),
-        ("the last bracket is gone", ["syntax error: unexpected newline in argument list;", "possibly missing comma or )"], "Something is still open."),
+        ("the ) of Println is gone", ["syntax error: unexpected newline in argument list;", "possibly missing comma or )"], "Something is still open."),
         ("an int times a float64", ["invalid operation: atoms * hydrogen", "(mismatched types int and float64)"], "Say that you mean it."),
         ("a second := for one name", ["no new variables on left side of :="], "The box is there. Use only =."),
         ("the curved quotation marks", ["invalid character U+201C"], "It comes from a letter program."),

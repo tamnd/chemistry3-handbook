@@ -20,7 +20,7 @@ This book teaches you to write such programs, from the first line on. You do not
 - Test a program, so that you may believe it a little.
 - Open a file from an instrument that nobody has explained to you, and see what is missing in it.
 - Draw a plot that does not lie, and find the place where another one does.
-- Fit a curve, and say when a computer has fitted it well and wrongly.
+- Fit a curve, and say when a computer has fitted it well, and still wrongly.
 - Measure a peak, make a spectrum, and follow twenty-four reactions at once.
 - Ask a list of equilibrium constants what is in a bottle of water.
 - Throw dice for thirty molecules in a cell, and know how far you can trust the answer.
@@ -43,7 +43,7 @@ You do *not* need a computer to read this book. Every output stands on the page,
 
 One author plans and leads this series. AI agents wrote most of the text, the figures and the programs of this volume. Two other AI agents read each chapter, one for its chemistry and its teaching and one for its safety. A machine can write a wrong program and praise it, so we checked it:
 
-- Each program on these pages is a file in the repository, and 111 tests run on them. What a program prints on the page is what it printed for us, with Go 1.26.5 on Linux.
+- Each program on these pages is a file in the repository, and 123 tests run on them. What a program prints on the page is what it printed for us, with Go 1.26.5 on Linux.
 - Many numbers were computed a second time by another program. The notes say which.
 - Measured values come from papers and data sets with their names. A number that we made up is called "invented", and a computed curve says so.
 
