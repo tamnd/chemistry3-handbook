@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-05-heat-against-volts from figs/P7/p7-05-heat-against-volts.py, function climb; fig:nst-heat-against-volts -->
-<metadata id="m3-figure">{"name": "p7-05-heat-against-volts", "source": "figs/P7/p7-05-heat-against-volts.py", "function": "climb", "labels": ["fig:nst-heat-against-volts"], "sha256": "f60fb3feb909452a0b11e3575bd14e8ee9b7f9ffb75a43dfc63aed783c1c9015", "kind": "graph", "alt": "A falling curve: the part of single charges that climb a step, against the height of the step from 0 to 130 millivolts. It starts at 1. Dots mark 1 of 2.7 at 25.7 millivolts, 1 of 10 at 59.2 and 1 of 100 at 118."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-heat-against-volts", "source": "figs/P7/p7-05-heat-against-volts.py", "function": "climb", "labels": ["fig:nst-heat-against-volts"], "sha256": "74f7c9f45aa3e9a2f070ade4c5e2d31b48099cfe20480ee4f633836f343d47ed", "kind": "graph", "alt": "A falling curve: the part of single charges that climb a step, against the height of the step from 0 to 130 millivolts. It starts at 1. Dots mark 1 of 2.7 at 25.7 millivolts, 1 of 10 at 59.2 and 1 of 100 at 118."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -299,38 +299,38 @@
 <use xlink:href="#glyph-1-22" x="246.86" y="133.6"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-24" x="254.132" y="132.384"/>
-<use xlink:href="#glyph-1-24" x="258.292" y="132.384"/>
-<use xlink:href="#glyph-1-25" x="262.451" y="132.384"/>
+<use xlink:href="#glyph-1-24" x="236.374" y="121.582"/>
+<use xlink:href="#glyph-1-24" x="240.533" y="121.582"/>
+<use xlink:href="#glyph-1-25" x="244.692" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-10" x="268.846" y="132.384"/>
-<use xlink:href="#glyph-1-11" x="275.912" y="132.384"/>
-<use xlink:href="#glyph-1-21" x="281.744" y="132.384"/>
+<use xlink:href="#glyph-1-10" x="251.088" y="121.582"/>
+<use xlink:href="#glyph-1-11" x="258.154" y="121.582"/>
+<use xlink:href="#glyph-1-21" x="263.985" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="286.09" y="132.384"/>
-<use xlink:href="#glyph-1-22" x="290.598" y="132.384"/>
-<use xlink:href="#glyph-1-1" x="295.446" y="132.384"/>
+<use xlink:href="#glyph-1-5" x="268.332" y="121.582"/>
+<use xlink:href="#glyph-1-22" x="272.84" y="121.582"/>
+<use xlink:href="#glyph-1-1" x="277.688" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="301.68" y="132.384"/>
-<use xlink:href="#glyph-1-6" x="306.188" y="132.384"/>
+<use xlink:href="#glyph-1-5" x="283.922" y="121.582"/>
+<use xlink:href="#glyph-1-6" x="288.43" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-12" x="311.197" y="132.384"/>
+<use xlink:href="#glyph-1-12" x="293.439" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="317.521" y="132.384"/>
-<use xlink:href="#glyph-1-26" x="322.333" y="132.384"/>
-<use xlink:href="#glyph-1-22" x="327.082" y="132.384"/>
-<use xlink:href="#glyph-1-27" x="331.93" y="132.384"/>
-<use xlink:href="#glyph-1-13" x="336.456" y="132.384"/>
+<use xlink:href="#glyph-1-0" x="299.763" y="121.582"/>
+<use xlink:href="#glyph-1-26" x="304.575" y="121.582"/>
+<use xlink:href="#glyph-1-22" x="309.324" y="121.582"/>
+<use xlink:href="#glyph-1-27" x="314.172" y="121.582"/>
+<use xlink:href="#glyph-1-13" x="318.698" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="339.721" y="132.384"/>
+<use xlink:href="#glyph-1-1" x="321.962" y="121.582"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-27" x="343.772" y="132.384"/>
+<use xlink:href="#glyph-1-27" x="326.014" y="121.582"/>
 </g>
 </svg>

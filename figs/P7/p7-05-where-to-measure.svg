@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-05-where-to-measure from figs/P7/p7-05-where-to-measure.py, function errors; fig:nst-where-to-measure -->
-<metadata id="m3-figure">{"name": "p7-05-where-to-measure", "source": "figs/P7/p7-05-where-to-measure.py", "function": "errors", "labels": ["fig:nst-where-to-measure"], "sha256": "0317f27517a6633003905ae2947bb9d68fe3c7e9347a653ec29e6d407afe6dfb", "kind": "graph", "alt": "Two errors in millivolts against the molality from 0.0002 to 0.1, in powers of ten. The error of a trace of acid falls from 0.5 to nearly zero. The error of an unknown size rises from nearly zero to 0.6. They cross near 0.002, at 0.04 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-where-to-measure", "source": "figs/P7/p7-05-where-to-measure.py", "function": "errors", "labels": ["fig:nst-where-to-measure"], "sha256": "01fc2a72fd6c479383a64b27146b5bc97b3f83a4cc5c01deaf01159ad05829ea", "kind": "graph", "alt": "Two errors in millivolts against the molality from 0.0002 to 0.1, in powers of ten. The error of a trace of acid falls from 0.5 to nearly zero. The error of an unknown size rises from nearly zero to 0.6. They cross near 0.002, at 0.04 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -254,26 +254,26 @@
 <use xlink:href="#glyph-2-20" x="119.154" y="85.223"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-3" x="212.723" y="78.85"/>
+<use xlink:href="#glyph-2-3" x="194.111" y="78.85"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-16" x="219.057" y="78.85"/>
-<use xlink:href="#glyph-2-4" x="222.552" y="78.85"/>
-<use xlink:href="#glyph-2-21" x="224.98" y="78.85"/>
-<use xlink:href="#glyph-2-11" x="228.779" y="78.85"/>
+<use xlink:href="#glyph-2-16" x="200.446" y="78.85"/>
+<use xlink:href="#glyph-2-4" x="203.94" y="78.85"/>
+<use xlink:href="#glyph-2-21" x="206.369" y="78.85"/>
+<use xlink:href="#glyph-2-11" x="210.168" y="78.85"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-22" x="235.025" y="78.85"/>
-<use xlink:href="#glyph-2-1" x="239.881" y="78.85"/>
-<use xlink:href="#glyph-2-5" x="244.397" y="78.85"/>
+<use xlink:href="#glyph-2-22" x="216.413" y="78.85"/>
+<use xlink:href="#glyph-2-1" x="221.27" y="78.85"/>
+<use xlink:href="#glyph-2-5" x="225.786" y="78.85"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-9" x="249.469" y="78.85"/>
-<use xlink:href="#glyph-2-22" x="254.056" y="78.85"/>
-<use xlink:href="#glyph-2-1" x="258.913" y="78.85"/>
+<use xlink:href="#glyph-2-9" x="230.857" y="78.85"/>
+<use xlink:href="#glyph-2-22" x="235.445" y="78.85"/>
+<use xlink:href="#glyph-2-1" x="240.301" y="78.85"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-23" x="263.375" y="78.85"/>
-<use xlink:href="#glyph-2-22" x="270.068" y="78.85"/>
+<use xlink:href="#glyph-2-23" x="244.763" y="78.85"/>
+<use xlink:href="#glyph-2-22" x="251.457" y="78.85"/>
 </g>
 </svg>

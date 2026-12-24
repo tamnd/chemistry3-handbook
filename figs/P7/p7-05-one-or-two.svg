@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-05-one-or-two from figs/P7/p7-05-one-or-two.py, function slopes; fig:nst-one-or-two -->
-<metadata id="m3-figure">{"name": "p7-05-one-or-two", "source": "figs/P7/p7-05-one-or-two.py", "function": "slopes", "labels": ["fig:nst-one-or-two"], "sha256": "176c743d74c9d8b9ce6b54dd9f3a50914ac3f68da041af4f6024e50d68490326", "kind": "graph", "alt": "Two rising lines against the activity of the ion from 0.0001 to 1, in powers of ten. Silver goes from 0.56 to 0.80 volts, with a step of 59.2 millivolts for each power of ten. Copper goes from 0.22 to 0.34 volts, with a step of 29.6."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-one-or-two", "source": "figs/P7/p7-05-one-or-two.py", "function": "slopes", "labels": ["fig:nst-one-or-two"], "sha256": "cdf8f77e2532dd33386a003bb25dd1f1512dcc8c7c6fb38f914b0685cf395027", "kind": "graph", "alt": "Two rising lines against the activity of the ion from 0.0001 to 1, in powers of ten. Silver goes from 0.56 to 0.80 volts, with a step of 59.2 millivolts for each power of ten. Copper goes from 0.22 to 0.34 volts, with a step of 29.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,14 +296,14 @@
 <use xlink:href="#glyph-1-5" x="335.561" y="114.9"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-20" x="252.892" y="124.089"/>
-<use xlink:href="#glyph-2-18" x="257.058" y="124.089"/>
-<use xlink:href="#glyph-2-19" x="261.225" y="124.089"/>
-<use xlink:href="#glyph-2-25" x="263.196" y="124.089"/>
+<use xlink:href="#glyph-2-20" x="252.892" y="131.85"/>
+<use xlink:href="#glyph-2-18" x="257.058" y="131.85"/>
+<use xlink:href="#glyph-2-19" x="261.225" y="131.85"/>
+<use xlink:href="#glyph-2-25" x="263.196" y="131.85"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-21" x="269.603" y="124.089"/>
-<use xlink:href="#glyph-2-14" x="276.681" y="124.089"/>
+<use xlink:href="#glyph-2-21" x="269.603" y="131.85"/>
+<use xlink:href="#glyph-2-14" x="276.681" y="131.85"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="188.438" y="134.599"/>

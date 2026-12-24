@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.83pt" height="190.87pt" viewBox="0 0 296.83 190.87">
 <!-- figure p7-05-problem-two-strips from figs/P7/p7-05-problem-two-strips.py, function strips; fig:nst-problem-two-strips -->
-<metadata id="m3-figure">{"name": "p7-05-problem-two-strips", "source": "figs/P7/p7-05-problem-two-strips.py", "function": "strips", "labels": ["fig:nst-problem-two-strips"], "sha256": "1a58e8672a62c75875f6e4c4d1756022b460ad722b31b5779984ba02c60e2d79", "kind": "apparatus", "alt": "Two glasses with a bridge between them, and a silver strip in each. The left glass has silver nitrate. The right glass has potassium iodide, and its strip has a coat of silver iodide. Wires go to a meter that shows -709 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-problem-two-strips", "source": "figs/P7/p7-05-problem-two-strips.py", "function": "strips", "labels": ["fig:nst-problem-two-strips"], "sha256": "5552e7f20ffcf067c41bcaf7b1b67080e950ac4abd078dd989889b55bb645d0e", "kind": "apparatus", "alt": "Two glasses with a bridge between them, and a silver strip in each. The left glass has silver nitrate. The right glass has potassium iodide, and its strip has a coat of silver iodide. Wires go to a meter that shows -709 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -191,9 +191,9 @@
 <use xlink:href="#glyph-0-21" x="190.78" y="16.669"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="258.733" y="109.16"/>
-<use xlink:href="#glyph-0-13" x="262.568" y="109.16"/>
-<use xlink:href="#glyph-0-8" x="267.084" y="109.16"/>
-<use xlink:href="#glyph-0-7" x="271.178" y="109.16"/>
+<use xlink:href="#glyph-0-25" x="224.178" y="125.42"/>
+<use xlink:href="#glyph-0-13" x="228.013" y="125.42"/>
+<use xlink:href="#glyph-0-8" x="232.529" y="125.42"/>
+<use xlink:href="#glyph-0-7" x="236.624" y="125.42"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-05-gamma-with-warmth from figs/P7/p7-05-gamma-with-warmth.py, function warmth; fig:nst-gamma-with-warmth -->
-<metadata id="m3-figure">{"name": "p7-05-gamma-with-warmth", "source": "figs/P7/p7-05-gamma-with-warmth.py", "function": "warmth", "labels": ["fig:nst-gamma-with-warmth"], "sha256": "0e5d661f4ce98580042d01f86d07960fbb2a1cb74f1ff37d9a5feb0540b12d7f", "kind": "graph", "alt": "The activity coefficient at 0.1 moles in a kilogram of water against the temperature. Eleven dots fall from 0.807 at 0 degrees Celsius to 0.765 at 90. A line for the law with a size falls beside them from 0.791 to 0.756, about 0.01 lower."}</metadata>
+<metadata id="m3-figure">{"name": "p7-05-gamma-with-warmth", "source": "figs/P7/p7-05-gamma-with-warmth.py", "function": "warmth", "labels": ["fig:nst-gamma-with-warmth"], "sha256": "5a05f72cd1463e764f8cbb048bdbb4a9f564e071347fd2bd71b60366032842b3", "kind": "graph", "alt": "The activity coefficient at 0.1 moles in a kilogram of water against the temperature. Eleven dots fall from 0.807 at 0 degrees Celsius to 0.765 at 90. A line for the law with a size falls beside them a little lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
