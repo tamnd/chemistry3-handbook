@@ -36,8 +36,8 @@ The two sides of the ammonia equation at 450 °C. The curve belongs to the mixtu
 
 ::: example ex:sqz-ideal (Ammonia at 450 °C and 100 atmospheres)
 The system is a mixture of nitrogen, hydrogen and ammonia, made from one part of $\ce{N2}$ and three of $\ce{H2}$. It is in balance at 450 °C and 100 atm, which is 101.325 bar. We treat it as ideal, so $K_\phi = 1$. With $K = 4.90 \times 10^{-5}$ the root of $K$ is $7.00 \times 10^{-3}$, and
-$$ q = 0.3248 \times 101.325 \times 7.00 \times 10^{-3} = 0.230. $$
-$$ y = \frac{1 + 0.461 - \sqrt{1.921}}{0.461} = \frac{0.0746}{0.461} = 0.162. $$
+$$ q = \qty{0.3248}{} \times \qty{101.325}{} \times \qty{7.00}{} \times 10^{-3} = \qty{0.230}{}. $$
+$$ y = \frac{1 + \qty{0.461}{} - \sqrt{\qty{1.921}{}}}{\qty{0.461}{}} = \frac{\qty{0.0746}{}}{\qty{0.461}{}} = \qty{0.162}{}. $$
 The calculation gives 16.2 percent of ammonia. Larson and Dodge found 16.35.
 
 *Second way.* Put the root back. The shares are 0.162, 0.2095 and 0.6286, so the partial pressures are 16.4 bar for ammonia, 21.2 for nitrogen and 63.7 for hydrogen. Then $16.40^2/(21.23 \times 63.70^3) = 4.90 \times 10^{-5}$.

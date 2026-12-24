@@ -1,0 +1,12 @@
+key: monod1965
+type: article
+authors: ["Jacques Monod", "Jeffries Wyman", "Jean-Pierre Changeux"]
+title: "On the nature of allosteric transitions: A plausible model"
+journal: "Journal of Molecular Biology"
+volume: "12"
+year: 1965
+pages: "88-118"
+doi: 10.1016/s0022-2836(65)80285-6
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/06: "The model in which the molecule switches as a whole."

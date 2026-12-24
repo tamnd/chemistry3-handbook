@@ -1,0 +1,53 @@
+# F7, chapter 2. Methane with 0 to 4 chlorine atoms in place of hydrogen atoms, and the axes and mirrors that are left. The still picture is figs/F7/f7-02-one-chlorine-two-chlorine.py.
+# A move of the four corners is one of their 24 orders. It stays when it sends chlorine to chlorine. The lengths are 1.09 for C-H and 1.77 angstroms for C-Cl, with the angles of the tetrahedron.
+uses: space
+inputs:
+  - key: many
+    label: {en: "Chlorine atoms", vi: "Số nguyên tử chlorine"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: moves
+    label: {en: "Moves", vi: "Số phép đối xứng"}
+    digits: 0
+  - key: threes
+    label: {en: "Axes of order three", vi: "Số trục bậc ba"}
+    digits: 0
+  - key: mirrors
+    label: {en: "Mirrors", vi: "Số mặt phẳng gương"}
+    digits: 0
+say:
+  same:
+    en: "Four equal atoms: 24 moves, box Td. Only the axes of order three are drawn. The six mirrors would hide the molecule."
+    vi: "Bốn nguyên tử giống nhau: 24 phép, nhóm Td. Chỉ vẽ các trục bậc ba. Sáu gương sẽ che mất phân tử."
+  one:
+    en: "One atom is different from the other three. Only the axis through it is left, with three mirrors: 6 moves, box C3v."
+    vi: "Một nguyên tử khác với ba nguyên tử còn lại. Chỉ còn trục đi qua nó và ba gương: 6 phép, nhóm C3v."
+  two:
+    en: "Two of each kind: a half-turn axis and two mirrors are left. That makes 4 moves, box C2v."
+    vi: "Mỗi loại hai nguyên tử: còn một trục bậc hai và hai gương. Tất cả là 4 phép, nhóm C2v."
+checks:
+  - in: {many: 0, turn: 0, tilt: 0}
+    out: {moves: 24, threes: 4, mirrors: 6, say: same}
+  - in: {many: 1, turn: 0, tilt: 0}
+    out: {moves: 6, threes: 1, mirrors: 3, say: one}
+  - in: {many: 2, turn: 0, tilt: 0}
+    out: {moves: 4, threes: 0, mirrors: 2, say: two}
+  - in: {many: 3, turn: 0, tilt: 0}
+    out: {moves: 6, threes: 1, mirrors: 3, say: one}
+  - in: {many: 4, turn: 0, tilt: 0}
+    out: {moves: 24, threes: 4, mirrors: 6, say: same}

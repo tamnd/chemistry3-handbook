@@ -8,7 +8,7 @@ Back to the ten photographs. You know the valleys of butane now, a low one and t
 
 You have the tool already. In @der:cha-boltzmann the chance to find a molecule in one arrangement falls with its energy, by the factor $\mathrm{e}^{-E/(RT)}$ for one mole. We call this factor the *weight* of the shape.
 
-::: derivation der:trn-share-of-a-shape (The share of a shape) {lean="none: a rule for a crowd of molecules, from the law of Boltzmann"}
+::: derivation der:trn-share-of-a-shape (The share of a shape)
 1. A molecule has some conformers, numbered 1, 2, 3 and so on. Give the lowest one the energy 0, and call the energies of the others $E_1, E_2, \ldots$ above it, for one mole.
 2. We take all valleys as equally wide. Then each conformer counts as one arrangement, and the chance to find a molecule in conformer $i$ goes as its weight
 <!-- chb:allow U004 the energy is given for one mole of molecules -->
@@ -17,13 +17,17 @@ $$ w_i = \mathrm{e}^{-E_i/(RT)}. $$
 $$ x_i = \frac{w_i}{w_1 + w_2 + w_3 + \ldots}. $$ {#eq:trn-share}
 :::
 
+::: lean der:trn-share-of-a-shape
+**A computer checked this.** Lean checked @eq:trn-share for any number of conformers. The shares add up to 1, and the lower of two conformers always has the larger share. It also checked that the ratio of two shares needs only the difference of their energies. So you may count the energy from any zero you like. Two things went in as they are: the law of Boltzmann, and that all valleys are equally wide.
+:::
+
 If several conformers have the same energy, each of them stands in the sum by itself. Butane has two gauche forms, a left one and a right one, so the weight of gauche stands there twice. To forget the second one is the most common mistake in this sum.
 
 ::: example ex:trn-seventy-percent (Seventy percent)
 **The shares of butane.** *The gauche forms lie 3.8 kJ/mol above anti. Which part of the molecules is anti at 25 °C?*
 
 *Solution.* The weight of anti is 1. The weight of each gauche form at $T = \qty{298.15}{K}$ is
-$$ \mathrm{e}^{-\frac{\qty{3.8}{kJ/mol}}{\const[4]{R} \times T}} = 0.216. $$
+$$ \mathrm{e}^{-\frac{\qty{3.8}{kJ/mol}}{\const[4]{R} \times T}} = \qty{0.216}{}. $$
 The sum of the weights is $1 + 0.216 + 0.216 = 1.432$. The share of anti is $1/1.432 = 0.698$, and that is 70 percent. Each gauche form has $0.216/1.432 = 0.151$, or 15 percent.
 
 *Check.* The three shares of @fig:trn-three-valleys add up to 1. And they lie where they must: more than a third for the lowest form, less than a third for each of the others.
@@ -79,7 +83,7 @@ Decane has ten carbon atoms in a row. It is one of the many liquids in petroleum
 **Seven bonds that turn.** *@fig:trn-decane has four shapes of decane. Each of the seven inner C-C bonds of decane is anti with the chance 0.698, as in butane. Which part of the molecules is fully stretched, and how many bonds are gauche on average?*
 
 *Solution.* We take the bonds as if none knew about the others. Then the chances multiply. All seven bonds are anti in
-$$ 0.698^7 = 0.081 $$
+$$ \qty{0.698}{}^7 = \qty{0.081}{} $$
 of the molecules. That is 8 percent, or one molecule in twelve. The mean number of gauche bonds is $7 \times (1 - 0.698) = 2.1$.
 
 *Check.* A chain with one turning bond is butane, and $0.698^1$ gives its 70 percent back. Each further bond must lower the share, and it does.

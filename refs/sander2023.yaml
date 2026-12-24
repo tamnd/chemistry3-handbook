@@ -1,0 +1,14 @@
+key: sander2023
+type: article
+authors:
+  - "Rolf Sander"
+title: "Compilation of Henry's law constants (version 5.0.0) for water as solvent"
+journal: "Atmospheric Chemistry and Physics"
+volume: "23"
+year: 2023
+pages: "10901-12440"
+doi: "10.5194/acp-23-10901-2023"
+open: true
+note: "Read in parts: the introduction with the definitions and symbols, and the rows of about 45 substances. Licence CC BY 4.0. The rows of 26 substances are in data/E2/henry-constants."
+uses:
+  E2/02: "The constants of Henry's law of 26 substances at 25 degrees Celsius and how they change with the temperature, and the warning that 'a large constant' means nothing until the kind of constant is named."

@@ -23,10 +23,10 @@ readout:
 say:
   better:
     en: "This is the better cation of the two. The hill to it is lower, so most molecules go this way."
-    vi: "Đây là cation bền hơn trong hai cation. Ngọn đồi dẫn tới nó thấp hơn, nên phần lớn phân tử đi đường này."
+    vi: "Đây là cation tốt hơn trong hai cation. Ngọn đồi dẫn tới nó thấp hơn, nên phần lớn phân tử đi lối này."
   worse:
     en: "The other place for the proton leaves a better cation. Move the second slider."
-    vi: "Nếu proton vào đầu kia, cation còn lại sẽ bền hơn. Hãy kéo thanh trượt thứ hai."
+    vi: "Nếu proton vào chỗ kia thì cation còn lại tốt hơn. Hãy kéo thanh trượt thứ hai."
 # By hand: propene, H to b leaves (CH3)2CH+ with 2 alkyl groups, H to a leaves CH3CH2CH2+ with 1. 2-Methylpropene: 3 and 1.
 # 2-Methylbut-2-ene: 3 and 2.
 checks:

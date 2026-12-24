@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p3-05-entropy-and-size from figs/P3/p3-05-entropy-and-size.py, function size; fig:low-size -->
-<metadata id="m3-figure">{"name": "p3-05-entropy-and-size", "source": "figs/P3/p3-05-entropy-and-size.py", "function": "size", "labels": ["fig:low-size"], "sha256": "3fe63893ac3962927b44e661e8ada234ecb86111600aab1b41c0ee94555466fb", "kind": "graph", "sidecar": "03e2c7d3f7c257765cb5e8dd0c29a89d4ad00798ad6fb740fd4bfbee78508b8e", "alt": "Entropy of 13 gases against molar mass on a scale of equal factors. Helium, neon, argon, krypton and xenon lie on a straight line from 126 to 170. Hydrogen, ammonia, nitrogen, oxygen, hydrogen chloride, carbon dioxide, sulfur dioxide and chlorine lie above the line."}</metadata>
+<metadata id="m3-figure">{"name": "p3-05-entropy-and-size", "source": "figs/P3/p3-05-entropy-and-size.py", "function": "size", "labels": ["fig:low-size"], "sha256": "3fe63893ac3962927b44e661e8ada234ecb86111600aab1b41c0ee94555466fb", "kind": "graph", "sidecar": "a42143c95b98f211522816072e9925ac50222d6be55d96315c004ceef138dd0b", "alt": "Entropy of 13 gases against molar mass on a scale of equal factors. Helium, neon, argon, krypton and xenon lie on a straight line from 126 to 170. Hydrogen, ammonia, nitrogen, oxygen, hydrogen chloride, carbon dioxide, sulfur dioxide and chlorine lie above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

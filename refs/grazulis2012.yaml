@@ -1,0 +1,16 @@
+key: grazulis2012
+type: article
+authors: [Saulius Gražulis, Adriana Daškevič, Andrius Merkys, Daniel Chateigner, Luca Lutterotti, Miguel Quirós, Nadezhda R. Serebryanaya, Peter Moeck, Robert T. Downs, Armel Le Bail]
+title: "Crystallography Open Database (COD): an open-access collection of crystal structures and platform for world-wide collaboration"
+journal: Nucleic Acids Research
+volume: 40
+number: D1
+pages: D420-D427
+year: 2012
+doi: 10.1093/nar/gkr900
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3245043/
+accessed: 2026-12-24
+open: true
+note: "Read for the beginning of the collection in 2003, for its first rule (do not invent data) and for its view of a record as a statement about what a paper reports."
+uses:
+  F5/12: "What a record promises, and how the Crystallography Open Database began."

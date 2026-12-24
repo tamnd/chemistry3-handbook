@@ -1,0 +1,12 @@
+key: koshland1966
+type: article
+authors: ["D. E. Koshland", "G. Némethy", "D. Filmer"]
+title: "Comparison of Experimental Binding Data and Theoretical Models in Proteins Containing Subunits"
+journal: "Biochemistry"
+volume: "5"
+year: 1966
+pages: "365-385"
+doi: 10.1021/bi00865a047
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/06: "The model in which one seat after the other changes."

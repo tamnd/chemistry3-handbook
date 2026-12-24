@@ -1,0 +1,11 @@
+key: wikipediaperutz2026
+type: web
+title: "Max Perutz"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Max_Perutz"
+accessed: 2026-12-24
+open: true
+note: "From Vienna to Cambridge; heavy atoms in 1953, the structure in 1959, the Nobel Prize of 1962."
+uses:
+  B1/06: "The history of the structure."
