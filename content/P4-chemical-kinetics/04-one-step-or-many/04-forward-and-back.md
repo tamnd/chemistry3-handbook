@@ -56,7 +56,7 @@ The idea of 1899. Two rows of closed bulbs hang in a warm bath. One row begins w
 At 700 K Bodenstein found 0.172 for the forward constant and 0.00310 for the way back. His unit of concentration is that of a gas at 0 °C and 1 atm, and his unit of time is the minute. At rest, 21.57 percent of the HI were split. Do the three numbers fit?
 
 Begin with 1 of HI. At rest there is $1 - 0.2157 = 0.7843$ of HI, and half of 0.2157 of each element, 0.1079. So
-$$ K = \frac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]} = \frac{0.7843^2}{0.1079^2} = 52.9. $$
+$$ K = \frac{[\ce{HI}]^2}{[\ce{H2}][\ce{I2}]} = \frac{(\qty{0.7843}{})^2}{(\qty{0.1079}{})^2} = \qty{52.9}{}. $$
 The way back and $K$ then give a forward constant of $0.00310 \times 52.9 = 0.164$. He had found 0.172. The two agree within 5 percent.
 
 What is this in our units? The unit of concentration is 1/22.414 mol/L, so $k = 0.172 \times 22.414/60 = 0.0643$ L/(mol s). One more step is needed. Bodenstein counts how fast HI grows, and one turn of the equation gives two HI. For $\ce{H2 + I2 -> 2HI}$ as written, $k_1$ is half of it, 0.0321 L/(mol s).

@@ -1,0 +1,55 @@
+# T1, chapter 1. A text about a waterworks becomes a flow sheet, one sentence at a time.
+# The still picture, with the sheet complete, is figs/T1/t1-01-text-to-drawing.py.
+inputs:
+  - key: n
+    label: {en: "Sentences read", vi: "Số câu đã đọc"}
+    min: 0
+    max: 8
+    step: 1
+    start: 7
+readout:
+  - key: boxes
+    label: {en: "Boxes", vi: "Số hộp"}
+  - key: streams
+    label: {en: "Streams", vi: "Số dòng"}
+  - key: ends
+    label: {en: "Streams with one end outside", vi: "Số dòng có một đầu ở bên ngoài"}
+say:
+  empty:
+    en: "Read the text to the end first. Then go through it again, one sentence at a time."
+    vi: "Trước hết hãy đọc hết bài. Sau đó đọc lại, mỗi lần một câu."
+  river:
+    en: "\"Water comes from a river.\" A thing that comes: an arrow. It begins outside, and it has no box yet."
+    vi: "\"Nước lấy từ sông.\" Một thứ đi vào: một mũi tên. Nó bắt đầu ở bên ngoài và chưa có hộp nào."
+  mix:
+    en: "\"A salt solution is stirred into it.\" Stirred into: the first box, and a second arrow from outside."
+    vi: "\"Một dung dịch muối được khuấy vào.\" Khuấy vào: hộp thứ nhất, và mũi tên thứ hai từ bên ngoài."
+  basin:
+    en: "\"The cloudy water flows on into a calm basin.\" This arrow has a box at both ends."
+    vi: "\"Nước đục chảy tiếp vào một bể lặng.\" Mũi tên này có hộp ở cả hai đầu."
+  mud:
+    en: "\"The flakes sink and are drawn off as mud.\" The second box parts. What leaves for good gets a bar."
+    vi: "\"Các bông cặn chìm xuống và được rút ra thành bùn.\" Hộp thứ hai làm việc tách. Dòng đi hẳn ra ngoài có một vạch ngang."
+  sand:
+    en: "\"The water from the top goes through a bed of sand.\" The third box, and an arrow that leads to it."
+    vi: "\"Nước ở trên đi qua một lớp cát.\" Hộp thứ ba, và một mũi tên dẫn tới nó."
+  flakes:
+    en: "\"The last flakes are washed out of the sand.\" What a filter holds back needs a way out too."
+    vi: "\"Các bông cặn cuối cùng được rửa khỏi cát.\" Thứ mà bể lọc giữ lại cũng cần một lối ra."
+  town:
+    en: "\"The clear water leaves for the town.\" The last arrow ends outside. The sheet is ready."
+    vi: "\"Nước trong chảy về thành phố.\" Mũi tên cuối cùng kết thúc ở bên ngoài. Sơ đồ đã xong."
+  test:
+    en: "Now test it. Each box has a way in and a way out, and each number stands once."
+    vi: "Bây giờ hãy kiểm tra. Hộp nào cũng có lối vào và lối ra, và mỗi số chỉ có một lần."
+checks:
+  - in: {n: 0}
+    out: {boxes: 0, streams: 0, ends: 0, say: empty}
+  - in: {n: 3}
+    out: {boxes: 2, streams: 3, ends: 2, say: basin}
+  - in: {n: 5}
+    out: {boxes: 3, streams: 5, ends: 3, say: sand}
+  - in: {n: 7}
+    out: {boxes: 3, streams: 7, ends: 5, say: town}
+  - in: {n: 8}
+    out: {boxes: 3, streams: 7, ends: 5, say: test}
