@@ -8,7 +8,7 @@ The sum of the diagonal is a number on paper. In this lab you take it in your ha
 
 **The question.** Which of the nine arrows help the character of a move, and which of them only change places?
 
-:::: lab lab:wig-nine-arrows (Water with nine arrows) {kind=home kit=models,kitchen adult=true materials="clay 200 g, paper straw 2 pieces, paper 4 pieces"}
+:::: lab lab:wig-nine-arrows (Water with nine arrows) {kind=home kit=models,kitchen adult=true materials="clay 200 g, paper-straw 2 pieces, paper 4 pieces"}
 
 You need modelling clay from a shop in two colours, at most 200 g together, two dry paper straws, four sheets of paper, a pencil, three coloured pencils, a ruler and scissors. The lab takes about 40 minutes.
 

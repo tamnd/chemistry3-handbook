@@ -84,7 +84,7 @@ This is stronger than it looks. We did not know the springs, and we did not solv
 
 We know of no study that counted this slip. It is easy to make, because the letter comes from the row, and the row looks like one thing.
 
-**A test for yourself.** After each count multiply each letter by the first number of its row and add up. If the sum is not $3N - 6$ or $3N - 5$, look again.
+**A test for yourself.** After each count multiply each letter by the first number of its row and add up. If the sum is not $3N - 6$ or $3N - 5$, look again. @sec:wig-pairs shows both patterns of one letter.
 :::
 
 ::: figure fig:wig-error-pair {fig=f7-08-error-pair-counted-once width=1}

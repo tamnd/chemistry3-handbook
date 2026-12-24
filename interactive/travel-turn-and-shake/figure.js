@@ -44,7 +44,7 @@ chbFigure("travel-turn-and-shake", (function () {
       return { one: long(a), two: long(b), bend: angle(a, b), say: v.swing === 0 ? "rest" : ["travel", "turning", "shake"][Math.floor((v.way - 1) / 3)] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 122, scale: 88 }, now = moved(v), k = v.way - 1, j = k % 3, pieces = S.molecule({ atoms: now.map(function (p, i) { return ["OHH"[i]].concat(room(p)); }), bonds: [[0, 1, 1], [0, 2, 1]] }, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 140, scale: 70 }, now = moved(v), k = v.way - 1, j = k % 3, pieces = S.molecule({ atoms: now.map(function (p, i) { return ["OHH"[i]].concat(room(p)); }), bonds: [[0, 1, 1], [0, 2, 1]] }, o, t.f2);
       AT.forEach(function (p, i) {
         var u = [0, 0, 0], d = sub(p, MID);
         if (k < 3) u[j] = 1;

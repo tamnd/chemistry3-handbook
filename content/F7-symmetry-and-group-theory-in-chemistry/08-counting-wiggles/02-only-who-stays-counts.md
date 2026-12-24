@@ -71,7 +71,7 @@ Together $\Gamma_{3N} = 3\mathrm{A_1} + \mathrm{A_2} + 4\mathrm{E}$. Is this twe
 
 We know of no study that counted this slip. It is easy to make, because the whole volume has trained you to say "it looks as before".
 
-**A test for yourself.** Write numbers on the atoms, H1 and H2. After the move, is the *number* at its old place? With −3 in the place of −1 the sums do not come out: $\tfrac14(9 - 3 + 1 + 3) = 2.5$, and there is no half of a pattern.
+**A test for yourself.** Write numbers on the atoms, H1 and H2. After the move, is the *number* at its old place? The lab @lab:wig-nine-arrows does this with two balls of clay. With −3 in the place of −1 the sums do not come out: $\tfrac14(9 - 3 + 1 + 3) = 2.5$, and there is no half of a pattern.
 :::
 
 ## Seven atoms, forty-eight moves {#sec:wig-sf6}

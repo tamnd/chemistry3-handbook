@@ -37,7 +37,7 @@ chbFigure("three-arrows-each", (function () {
       return { one: long(a), two: long(b), bend: angle(a, b), say: v.step === 0 ? "rest" : ["oxygen", "left", "right"][Math.floor((v.which - 1) / 3)] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 122, scale: 88 }, now = moved(v), pieces = S.molecule({ atoms: now.map(function (p, i) { return ["OHH"[i]].concat(room(p)); }), bonds: [[0, 1, 1], [0, 2, 1]] }, o, t.f2);
+      var o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 144, scale: 72 }, now = moved(v), pieces = S.molecule({ atoms: now.map(function (p, i) { return ["OHH"[i]].concat(room(p)); }), bonds: [[0, 1, 1], [0, 2, 1]] }, o, t.f2);
       now.forEach(function (p, i) {
         [0, 1, 2].forEach(function (j) { var u = [0, 0, 0]; u[j] = 1; pieces.push(shot(p, u, 0.42, o, t, 3 * i + j === v.which - 1 ? COLOUR[j] : "#B8C0CC")); });
       });

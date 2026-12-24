@@ -24,7 +24,7 @@ chbFigure("who-stays-in-sf6", (function () {
     var u = MOVES[k][0], s = MOVES[k][2], first = s === 1 ? g : MOVES[k][1] === 0 ? 0 : Math.min(1, 2 * g), then = s === 1 ? 0 : MOVES[k][1] === 0 ? g : Math.max(0, 2 * g - 1);
     var a = MOVES[k][1] * first * Math.PI / 180, c = Math.cos(a), n = Math.sin(a), d = u[0] * p[0] + u[1] * p[1] + u[2] * p[2];
     var x = [u[1] * p[2] - u[2] * p[1], u[2] * p[0] - u[0] * p[2], u[0] * p[1] - u[1] * p[0]];
-    return p.map(function (q, i) { return q * c + x[i] * n + u[i] * d * (1 - c) - 2 * then * d * u[i]; });
+    return p.map(function (q, i) { return q * c + x[i] * n + u[i] * d * (1 - c) - 2 * (Math.abs(then - 0.5) < 0.01 ? 0.49 : then) * d * u[i]; });
   }
   function stays(k) {
     return AT.map(function (p) { var q = step(p, k, 1); return Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]) < 1e-3; });
