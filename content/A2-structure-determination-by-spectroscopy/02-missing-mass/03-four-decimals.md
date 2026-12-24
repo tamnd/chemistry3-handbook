@@ -71,11 +71,11 @@ People use a second definition, too, with two neighbours that have a valley betw
 Which resolving power does an instrument need to show carbon dioxide and dinitrogen monoxide as two peaks?
 
 The two ions have 43.98928 u and 44.00051 u. The gap is 0.01123 u. In millionths of the mass this is
-$$ \frac{0.01123}{44} = 255 \times 10^{-6} , $$
+$$ \frac{\qty{0.01123}{}}{44} = 255 \times 10^{-6} , $$
 or 255 ppm. In this chapter ppm means a millionth of a mass, and it has nothing to do with a concentration.
 
 Two equal hills begin to show a dip between them when their distance is about their width. So $\Delta m$ should not be larger than 0.0112 u, and
-$$ R = \frac{44}{0.0112} = 3900 . $$
+$$ R = \frac{44}{\qty{0.0112}{}} = 3900 . $$
 
 An instrument with $R = 1000$ has peaks that are 0.044 u wide. It sees one hump. Ethanal and propane are 0.036 u apart, and for them a resolving power of about 1200 is enough.
 :::
@@ -96,7 +96,7 @@ $$ \Delta = \frac{m_\text{measured} - m_\text{computed}}{m_\text{computed}} \tim
 The record of ethanal has its molecular ion at 44.02619. Compare it with all four gases of the opening.
 
 The ion of ethanal has 44.02567 u. So
-$$ \Delta = \frac{44.02619 - 44.02567}{44.02567} \times 10^{6} = \frac{0.00052}{44.02567} \times 10^{6} = 12\ \text{ppm} . $$
+$$ \Delta = \frac{\qty{44.02619}{} - \qty{44.02567}{}}{\qty{44.02567}{}} \times 10^{6} = \frac{\qty{0.00052}{}}{\qty{44.02567}{}} \times 10^{6} = 12\ \text{ppm} . $$
 
 The same sum for the other three:
 
