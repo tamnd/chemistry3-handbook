@@ -18,7 +18,7 @@ We read the general articles and not the papers of Hill, Perutz, Kendrew, Monod 
 
 A small lamp on a finger, as nurses use it, shines red light through the skin and measures how much comes out. It works because of the factor of ten at 660 nm in @fig:hbn-colour [@wikipediahemoglobin2026]. How such a device is read is a matter for the people who are trained for it.
 
-The two shapes are also a pattern for many other proteins. Enzymes with several chains often have a loose and a firm shape, and a small molecule from another part of the cell decides between them. You will meet such a brake in Chapter 14.
+The two shapes are also a pattern for many other proteins. Enzymes with several chains often have a loose and a firm shape, and a small molecule from another part of the cell sets which one is more common. You will meet such a brake in Chapter 14.
 
 ## Where it goes
 

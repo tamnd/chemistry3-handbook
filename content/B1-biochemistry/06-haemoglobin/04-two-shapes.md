@@ -30,9 +30,9 @@ The four irons and their distances in ångström, without oxygen and with it. Th
 
 Max Perutz worked on this molecule for most of his life. In 1970 he had both shapes on his table and wrote down the way of the news [@perutz1970; @wikipediaperutz2026]. You can follow it with the distances of the two crystals. Take a β chain.
 
-1. *The iron* steps into the ring, by about 0.4 Å.
+1. *The iron* steps into the ring, by about 0.4 Å. (The mean over all four chains was 0.33 Å in @ex:hbn-iron-moves. In the β chains it is a little more.)
 2. *The histidine* is bound to the iron, so it is pulled along. Its nitrogen atom moves by 0.5 Å.
-3. *The helix* that carries this histidine moves with it. Seen from the ring, its backbone shifts by 1.5 Å at the histidine itself.
+3. *The helix* that carries this histidine moves with it. Seen from the ring, its backbone shifts by about 1.5 Å at the histidine itself. How one lays the two rings on each other changes this by 0.1 or 0.2 Å.
 4. *The corner* behind the helix moves most, by 2 to 3 Å. It lies at the border to the other pair of chains.
 5. *At the border* a side chain of this corner fits into a groove of the α chain opposite. There are two good fits and nothing between them. So the border jumps from one to the other.
 
@@ -40,9 +40,9 @@ Max Perutz worked on this molecule for most of his life. In 1970 he had both sha
 The way from the iron to the border, in one β chain. The numbers are the moves from the shape without oxygen to the shape with it, seen from the ring (computed from 2DN2 and 2DN1).
 :::
 
-The jump breaks old contacts and makes new ones. One pair shows it well. In the T shape the acid side chain of Asp 99 in the β chain lies 2.5 Å from the OH group of Tyr 42 in the α chain opposite, and that is a hydrogen bond. In the R shape the two are 8.0 Å apart. Another pair does the opposite: Asp 94 of the α chain and Asn 102 of the β chain come from 5.7 to 4.5 Å.
+The jump breaks old contacts and makes new ones. One pair shows it well. In the T shape the acid side chain of Asp 99 in the β chain lies 2.5 Å from the OH group of Tyr 42 in the α chain opposite, and that is a hydrogen bond. In the R shape the two are 8.0 Å apart. Another pair does the opposite: Asp 94 of the α chain and Asn 102 of the β chain are 5.7 Å apart in T. In R they are only 2.8 Å apart, and there *this* is a hydrogen bond.
 
-At the ends of the chains the T shape has contacts of plus and minus that the R shape does not have. The acid end of the β chain lies 2.6 Å from the positive side chain of a lysine in the α chain opposite. In the R shape it is 17.5 Å away. Such pairs are the *clamps* of the T shape. They hold it so well that the first oxygen molecule has to work against them, and this is why its seat is a bad one. When some seats are taken, the clamps no longer pay, and they open. From then on the other seats hold firmly.
+At the ends of the chains the T shape has contacts of plus and minus that the R shape does not have. The acid end of the β chain lies 2.6 Å from the positive side chain of a lysine in the α chain opposite. In the R shape it is 17.5 Å away. Such pairs are the *clamps* of the T shape. They hold it so well that the first oxygen molecule has to work against them, and this is why its seat is a bad one. When some seats are taken, the clamps no longer balance the firmer hold of R, and they open. From then on the other seats hold firmly.
 
 ::: definition def:hbn-allosteric (Allosteric effect) {lean="none: a definition, with nothing to prove"}
 In an **allosteric effect** a guest that sits at one place of a protein changes, by a change of the shape, what happens at another place of the same protein.

@@ -85,7 +85,7 @@ Take carriers with the Hill number of blood, 2.7, and with four different half p
 :::
 
 ::: exercise exr:hbn-before-birth {level=2 kind=context}
-The blood of a child before birth has a half pressure of about 20 mmHg [@woyke2022], and that of an adult 26.6 mmHg. In the wall between the two bloods the oxygen has a pressure of about 4.0 kPa. Take 2.7 as the Hill number of both.
+The blood of a child before birth has a half pressure of about 20 mmHg [@woyke2022], and that of an adult 26.6 mmHg. (The source of @sec:acid-lets-go has 2.5 kPa, a little less than these 20 mmHg.) In the wall between the two bloods the oxygen has a pressure of about 4.0 kPa. Take 2.7 as the Hill number of both.
 
 1. Compute the saturation of both bloods at 4.0 kPa.
 2. Why does oxygen go from the mother to the child, and not back?
@@ -99,7 +99,7 @@ Without a carrier, blood would have only the oxygen that dissolves in it. At 13.
 1. How much oxygen would a litre deliver between 13.3 and 5.3 kPa?
 2. A body at rest uses about 10.5 mmol of oxygen each minute. How many litres would the heart have to pump in a minute?
 3. A heart pumps about 5 litres in a minute at rest. By which factor does haemoglobin help?
-4. This factor is larger than the 65 of @ex:hbn-per-litre. Why?
+4. Is this factor larger or smaller than the 65 of @ex:hbn-per-litre? Why are the two not the same?
 :::
 
 ::: exercise exr:hbn-change-one-side-chain {level=2 kind=context views=true}
@@ -149,7 +149,7 @@ Without a carrier, blood would have only the oxygen that dissolves in it. At 13.
 
 1. Read the half pressure. By which factor must the pressure rise from 10 to 90 percent, about? Compare with 81.
 2. Compute the Hill number from the points at 1 and 4 kPa.
-3. The person says: "The seats hinder each other." Find another explanation in which no seat knows of another one, and test it with numbers at three pressures.
+3. The person says: "The seats hinder each other." Find another explanation in which each seat acts by itself, and test it with numbers at three pressures.
 4. What could one measure to decide between the two?
 :::
 

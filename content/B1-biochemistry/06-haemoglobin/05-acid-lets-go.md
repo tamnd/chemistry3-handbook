@@ -30,7 +30,7 @@ The pH in a muscle falls from 7.4 to 7.2. How far does the half pressure move? W
 
 Why does a proton act on oxygen? They do not fight for the same seat. The proton sits far from the iron, at the end of the β chain, and it acts through the shape.
 
-The last residue of the β chain is a histidine, His 146. In the T shape its ring lies 2.6 Å from the negative side chain of Asp 94 in the same chain. A histidine with an extra proton has a positive charge, and next to a negative neighbour it is well off. In the R shape the end of the chain has moved, and the same two atoms are 12.3 Å apart. There the proton has no such partner (@fig:hbn-protons).
+The last residue of the β chain is a histidine, His 146. In the T shape its ring lies 2.6 Å from the negative side chain of Asp 94 in the same chain. A histidine with an extra proton has a positive charge, and next to a negative neighbour it is held better. In the R shape the end of the chain has moved, and the same two atoms are 12.3 Å apart. There the proton has no such partner (@fig:hbn-protons).
 
 ::: figure fig:hbn-protons {fig=b1-06-where-protons-sit width=1}
 The end of a β chain in the two shapes. On the left the histidine with its proton lies beside a negative side chain. On the right the partner is too far away, and the proton leaves at pH 7.4. The distances are those of 2DN2 and 2DN1.
@@ -44,7 +44,7 @@ Ask one question. *In which shape is the other guest held better?* What sits bet
 
 ## Two more guests {#sec:hbn-more-guests}
 
-*Carbon dioxide* acts in two ways. Most of it reacts with water to hydrogencarbonate and a proton, and an enzyme in the red cell makes this quick. That proton does what you have just seen. A smaller part, 20 to 25 percent of what is carried away, binds to the chain itself [@wikipediahemoglobin2026]. It joins the amino group at the beginning of a chain, a place where no oxygen sits. Its product has a negative charge, and it fits better in the T shape. Both ways lead to the right.
+*Carbon dioxide* acts in two ways. Most of it reacts with water to hydrogencarbonate and a proton, and an enzyme in the red cell makes this quick. That proton does what you have just seen. A smaller part binds to the chain itself. The sources do not agree on its size, and the numbers go from a tenth to a quarter of what is carried away [@wikipediahemoglobin2026]. It joins the amino group at the beginning of a chain, a place where no oxygen sits. Its product has a negative charge, and it fits better in the T shape. Both ways lead to the right.
 
 *A small molecule in the gap.* Red cells contain about 5 mmol/L of a small molecule with one acid group and two phosphate groups, all of them negative at the pH of blood. Its name is 2,3-bisphosphoglycerate, and we write *BPG*. It is about 9 Å wide. In the T shape the gap between the β chains has room for it, and lysine and histidine side chains with positive charges stand around it. In the R shape the gap is too narrow [@wikipediabpg2026]. So BPG holds the T shape together, one molecule for four seats. Without it the hold on oxygen would be firmer, and blood would deliver less.
 

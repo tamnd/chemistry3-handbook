@@ -89,7 +89,7 @@ A litre of blood has about 150 g of haemoglobin. How much oxygen can it bind? Ho
 A litre of air has about 9 mmol of oxygen too. So a litre of blood carries as much oxygen as a litre of air. Without haemoglobin the heart would have to pump sixty-five times as much for the same work.
 
 ::: check chk:hbn-which-carrier
-@fig:hbn-check-carrier has three carriers X, Y and Z. A tissue is loaded at 12 kPa and unloaded at 4 kPa.
+@fig:hbn-check-carrier has three carriers X, Y and Z. Each of them is loaded in the lung at 12 kPa and unloaded in a tissue at 4 kPa.
 
 1. Which of them have seats that work together? How do you see it?
 2. Which one delivers most between 12 and 4 kPa?

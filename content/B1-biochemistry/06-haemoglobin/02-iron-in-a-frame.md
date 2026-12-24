@@ -20,7 +20,7 @@ The iron is iron(II), and it has room for six neighbours. Four are the nitrogen 
 - From the iron to the first oxygen atom it is 1.83 Å.
 - The two oxygen atoms are 1.22 Å apart. They are still one molecule.
 - The oxygen molecule does not stand straight on the iron. It leans, with an angle of 116° at the first oxygen atom.
-- A second histidine is near to the seat. It does not touch the iron. Its N-H group is 2.8 Å from the second oxygen atom, the right distance for a hydrogen bond.
+- A second histidine is near to the seat. It does not touch the iron. The nitrogen atom of its N-H group is 2.8 Å from the second oxygen atom, the right distance for a hydrogen bond.
 
 ::: figure fig:hbn-pocket {fig=b1-06-myoglobin-pocket width=1 interactive=pocket-of-the-guest}
 The seat in myoglobin with its guest, from 1MBO. Below the ring a histidine holds the iron. Above it the oxygen molecule leans to one side, where the second histidine meets it. On the web page you can turn it.

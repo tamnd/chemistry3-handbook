@@ -108,7 +108,7 @@ At 4.0 kPa the child has 0.75 and the adult 0.58. At 2.7 kPa they have 0.51 and 
 :::
 
 ::: solution exr:hbn-before-birth
-*(1)* 20 mmHg is 2.67 kPa. $(4.0/2.67)^{2.7} = 2.99$ gives 0.75, and $(4.0/3.55)^{2.7} = 1.38$ gives 0.58. *(2)* At one and the same pressure the blood of the child is not full yet when that of the mother is at rest with it. So it takes up more, and this keeps the pressure on its side low. Oxygen always goes from the higher pressure to the lower one. *(3)* In its own tissues the child gets less from each seat: at 2.7 kPa half of the seats are still taken. *(4)* The histidine in the gap helps to hold BPG, and BPG holds the T shape. With serine the hold on BPG is weaker, so more molecules are in the R shape. In the R shape all four seats hold oxygen more firmly.
+*(1)* 20 mmHg is 2.67 kPa. $(4.0/2.67)^{2.7} = 2.99$ gives 0.75, and $(4.0/3.55)^{2.7} = 1.38$ gives 0.58. *(2)* At 4.0 kPa the blood of the mother keeps 58 of 100 seats, and that of the child fills 75. So the child's blood takes up oxygen that the mother's blood lets go, and this keeps the pressure on its side low. Oxygen always goes from the higher pressure to the lower one. *(3)* In its own tissues the child gets less from each seat: at 2.7 kPa half of the seats are still taken. *(4)* The histidine in the gap helps to hold BPG, and BPG holds the T shape. With serine the hold on BPG is weaker, so more molecules are in the R shape. In the R shape all four seats hold oxygen more firmly.
 :::
 
 ::: answer exr:hbn-without-carrier
@@ -116,7 +116,7 @@ At 4.0 kPa the child has 0.75 and the adult 0.58. At 2.7 kPa they have 0.51 and 
 :::
 
 ::: solution exr:hbn-without-carrier
-*(1)* At 5.3 kPa a litre has $0.138 \times 5.3/13.3 = 0.055$ mmol. The difference is 0.083 mmol. *(2)* $10.5/0.083 = 127$ L in a minute. *(3)* $127/5 = 25$. *(4)* It is not larger, it is *smaller*, and the problem has misled you. The 65 compares what is *carried*. The 25 compares what is *delivered* at rest. Dissolved gas gives away 60 percent of its load between the two pressures, and haemoglobin only 23 percent, because it keeps a reserve. In hard work the factor grows.
+*(1)* At 5.3 kPa a litre has $0.138 \times 5.3/13.3 = 0.055$ mmol. The difference is 0.083 mmol. *(2)* $10.5/0.083 = 127$ L in a minute. *(3)* $127/5 = 25$. *(4)* It is *smaller*. The 65 compares what is *carried*. The 25 compares what is *delivered* at rest. Dissolved gas gives away 60 percent of its load between the two pressures, and haemoglobin only 23 percent, because it keeps a reserve. In hard work the factor grows.
 :::
 
 ::: answer exr:hbn-change-one-side-chain

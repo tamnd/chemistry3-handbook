@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-One molecule has to hold oxygen firmly in the lung and loosely in a muscle. With one seat this cannot be done well. Four seats in one molecule can do it, because the molecule has two shapes, and the guests decide which one is more common. @fig:hbn-summary puts the four steps on one line.
+One molecule has to hold oxygen firmly in the lung and loosely in a muscle. With one seat this cannot be done well. Four seats in one molecule can do it, because the molecule has two shapes, and the guests that sit there set which one is more common. @fig:hbn-summary puts the four steps on one line.
 
 ::: figure fig:hbn-summary {fig=b1-06-summary-carrier width=1}
 From the seat to the body: the iron and its histidine, the curve, the switch, and the guests that move the curve.
