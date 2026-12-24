@@ -1,0 +1,14 @@
+key: walter1986
+type: article
+authors: [Anne Walter, John Gutknecht]
+title: "Permeability of small nonelectrolytes through lipid bilayer membranes"
+journal: "The Journal of Membrane Biology"
+volume: 90
+number: 3
+year: 1986
+pages: "207-217"
+doi: 10.1007/BF01870127
+open: false
+note: "The paper was not opened. We read its Table 1 as a picture on BioNumbers, BNID 110816, and the abstract. The table is in data/B1/lipid-ladder."
+uses:
+  B1/11: "The permeabilities of ten small molecules without a charge."

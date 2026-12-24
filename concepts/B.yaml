@@ -27,7 +27,7 @@
     vi: protein
   forms:
     en: [proteins]
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [peptide-bond]
 - id: enzyme
   term:
@@ -141,13 +141,13 @@
   term:
     en: denaturation
     vi: sự biến tính
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [protein]
 - id: protein-folding
   term:
     en: folding
     vi: sự cuộn gấp protein
-  home: B1/05-folding
+  home: B1/05-folding/02-the-chain-knows
   prerequisites: [protein, hydrophobic-effect]
 - id: ligand-binding-curve
   term:
@@ -257,7 +257,7 @@
     vi: lipid
   forms:
     en: [lipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [biomolecule]
 - id: phospholipid
   term:
@@ -265,7 +265,7 @@
     vi: phospholipid
   forms:
     en: [phospholipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [lipid]
 - id: lipid-bilayer
   term:
@@ -273,7 +273,7 @@
     vi: lớp kép lipid
   forms:
     en: [bilayers]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/02-ball-or-sheet
   prerequisites: [phospholipid, hydrophobic-effect]
 - id: membrane-permeability
   term:
@@ -281,7 +281,7 @@
     vi: tính thấm của màng
   forms:
     en: [permeabilities]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/04-who-may-pass
   prerequisites: [lipid-bilayer]
 - id: nucleotide
   term:

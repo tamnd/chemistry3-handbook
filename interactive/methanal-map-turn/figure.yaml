@@ -17,29 +17,29 @@ inputs:
     start: 0
 readout:
   - key: blue
-    label: {en: "Blue on the skin that you see", vi: "Phần xanh trên bề mặt nhìn thấy"}
+    label: {en: "Blue on the skin that you see", vi: "Phần màu lam trên mặt bạn nhìn thấy"}
     unit: "%"
     digits: 0
   - key: red
-    label: {en: "Red", vi: "Phần đỏ"}
+    label: {en: "Red", vi: "Phần màu đỏ"}
     unit: "%"
     digits: 0
 say:
   edge:
     en: "You look at the edge. The molecule is flat, with a blue end and a red end. Now tilt it to 90°."
-    vi: "Bạn đang nhìn vào cạnh. Phân tử phẳng, có một đầu xanh và một đầu đỏ. Bây giờ hãy nghiêng nó đến 90°."
+    vi: "Bạn đang nhìn vào cạnh. Phân tử phẳng, có một đầu màu lam và một đầu màu đỏ. Bây giờ hãy nghiêng nó đến 90°."
   above:
     en: "You look at the flat side. The carbon atom lies open in the blue part, and no other atom stands in front of it."
-    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Nguyên tử carbon nằm lộ ra trong phần xanh, không có nguyên tử nào che phía trước."
+    vi: "Bạn đang nhìn vào mặt phẳng. Nguyên tử carbon nằm lộ ra trong phần màu lam, và không nguyên tử nào đứng trước nó."
   oxygen:
     en: "You look at the oxygen atom. It is red, and it hides the carbon atom. A negative partner has no way in from here."
-    vi: "Bạn đang nhìn vào nguyên tử oxygen. Nó màu đỏ và che nguyên tử carbon. Tiểu phân mang điện âm không thể đi vào từ phía này."
+    vi: "Bạn đang nhìn vào nguyên tử oxygen. Nó màu đỏ và che nguyên tử carbon. Từ phía này, một bạn phản ứng mang điện âm không có lối vào."
   hydrogen:
     en: "You look between the two H atoms. The side is blue, but the H atoms stand in the way to carbon."
-    vi: "Bạn đang nhìn vào giữa hai nguyên tử H. Phía này màu xanh, nhưng hai nguyên tử H cản đường tới carbon."
+    vi: "Bạn đang nhìn vào giữa hai nguyên tử H. Phía này màu lam, nhưng hai nguyên tử H chắn đường đến carbon."
   between:
     en: "You look from a slant. Turn on, until the carbon atom lies free in the blue part."
-    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi nguyên tử carbon nằm lộ ra trong phần xanh."
+    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi nguyên tử carbon nằm lộ ra trong phần màu lam."
 # The parts of the visible skin beyond the first step of colour, counted on the same grid by a second program in Python.
 checks:
   - in: {turn: 0, tilt: 0}

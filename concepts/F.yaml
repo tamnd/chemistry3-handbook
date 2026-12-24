@@ -1676,14 +1676,14 @@
   term:
     en: fractional crystallisation
     vi: kết tinh phân đoạn
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram
   prerequisites: []
 - id: x-ray-line
   term:
     en: X-ray line
   forms:
     en: [X-ray lines]
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/03-the-roll-call
   prerequisites: [proton-number]
 - id: dual-use
   term:
@@ -1836,7 +1836,7 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:

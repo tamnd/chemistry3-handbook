@@ -1,0 +1,11 @@
+key: cod9009874
+type: web
+title: "Crystallography Open Database, entry 9009874: cobalt(II) chloride dihydrate"
+publisher: Crystallography Open Database
+year: 1966
+url: https://www.crystallography.net/cod/9009874.html
+accessed: 2026-12-24
+open: true
+note: "C 2/m, with the cell at 298 K. The title of the paper says that the places of the atoms were found at 5 K. It takes the places of the atoms from B. Morosin, Journal of Chemical Physics 44, 1966, pages 252 to 257, doi:10.1063/1.1726454."
+uses:
+  I2/02: "The chain with two chlorides between each two cobalt atoms."
