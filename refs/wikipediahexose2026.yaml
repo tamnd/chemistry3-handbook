@@ -1,0 +1,11 @@
+key: wikipediahexose2026
+type: web
+title: "Hexose"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Hexose
+accessed: 2026-12-24
+open: true
+note: "The version of 4 December 2026. There are 16 open sugars of the kind of glucose, in 8 pairs of mirror images."
+uses:
+  O2/13: "The count of the 16 sugars and their eight names."
