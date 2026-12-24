@@ -1,0 +1,53 @@
+# F7, chapter 3. A square paper with four flaps, up and down in turn, to test with five mirrors, the inversion and a half turn. The still picture is figs/F7/f7-03-four-flaps-model.py.
+# The mirrors 1 and 2 go through the middles of the sides, 3 and 4 through the corners, 5 lies in the paper.
+uses: space
+inputs:
+  - key: do
+    label: {en: "Test (0 none, 1 to 4 upright mirrors, 5 mirror in the paper, 6 inversion, 7 half turn)", vi: "Phép thử (0 không, 1 đến 4 gương đứng, 5 gương nằm trong tờ giấy, 6 nghịch đảo, 7 nửa vòng quay)"}
+    min: 0
+    max: 7
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 24
+readout:
+  - key: miss
+    label: {en: "Flaps that come to an empty place", vi: "Số cánh giấy rơi vào chỗ trống"}
+    digits: 0
+say:
+  start:
+    en: "The red lines mark the places of the four flaps, and the red dot follows one of them. Is there a mirror? Try all five."
+    vi: "Các đường đỏ đánh dấu chỗ của bốn cánh giấy, chấm đỏ đi theo một cánh. Có gương nào không? Hãy thử cả năm gương."
+  wrong:
+    en: "All four flaps fall beside their places. This test does not end with the same paper."
+    vi: "Cả bốn cánh giấy đều rơi ra ngoài chỗ của chúng. Phép thử này không cho lại đúng tờ giấy."
+  move:
+    en: "The half turn fits, but it is a turn and tells nothing about a hand. Look at the next figure for the step that decides."
+    vi: "Nửa vòng quay thì khớp, nhưng nó là phép quay và không cho biết gì về tay. Hãy xem hình tiếp theo để thấy bước quyết định."
+checks:
+  - in: {do: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {do: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 2, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 3, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 4, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 5, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 6, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {do: 7, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}

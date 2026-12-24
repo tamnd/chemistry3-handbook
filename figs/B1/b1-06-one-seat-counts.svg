@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure b1-06-one-seat-counts from figs/B1/b1-06-one-seat-counts.py, function f; fig:hbn-one-seat-counts -->
-<metadata id="m3-figure">{"name": "b1-06-one-seat-counts", "source": "figs/B1/b1-06-one-seat-counts.py", "function": "f", "labels": ["fig:hbn-one-seat-counts"], "sha256": "506142cbd9bad1091d867710bb124b3482e673f923ca9dd10b4886bc70214559", "kind": "particles", "alt": "Three boxes with twelve molecules each. A molecule is a round body with one notch for a guest. In the left box four of the twelve notches hold a red guest, in the middle box six, in the right box eight. Free guests fly between the molecules, two on the left, four in the middle and eight on the right."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-one-seat-counts", "source": "figs/B1/b1-06-one-seat-counts.py", "function": "f", "labels": ["fig:hbn-one-seat-counts"], "sha256": "ca5b73056050f04b2a941cfb5eeed49f62efb28432262b532c4a8999efb598e6", "kind": "particles", "alt": "Three boxes with twelve molecules each. A molecule is a round body with one notch for a guest. In the left box four of the twelve notches hold a red guest, in the middle box six, in the right box eight. Free guests fly between the molecules, two on the left, four in the middle and eight on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

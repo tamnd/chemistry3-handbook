@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-06-iron-steps-in from figs/B1/b1-06-iron-steps-in.py, function f; fig:hbn-iron-steps -->
-<metadata id="m3-figure">{"name": "b1-06-iron-steps-in", "source": "figs/B1/b1-06-iron-steps-in.py", "function": "f", "labels": ["fig:hbn-iron-steps"], "sha256": "35a8e099e1680cb0c7c5d83a1059f940b532f5f57ad42c724b4f22475b81cf6b", "kind": "structure", "alt": "Two drawings of the haem from the side as a line with a nitrogen atom on each side. Left, without oxygen: the iron stands 0.34 angstrom below the line and the histidine under it. Right, with oxygen: the iron lies in the line, a leaning oxygen molecule stands on it, and the histidine has moved up by the same distance."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-iron-steps-in", "source": "figs/B1/b1-06-iron-steps-in.py", "function": "f", "labels": ["fig:hbn-iron-steps"], "sha256": "b16f60ad6276e3e2b0cbd64c4b6a05ba7065862ed21d6a55afcfd079379dbc8f", "kind": "structure", "alt": "Two drawings of the haem from the side as a line with a nitrogen atom on each side. Left, without oxygen: the iron stands 0.34 angstrom below the line and the histidine under it. Right, with oxygen: the iron lies in the line, a leaning oxygen molecule stands on it, and the histidine has moved up by the same distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
