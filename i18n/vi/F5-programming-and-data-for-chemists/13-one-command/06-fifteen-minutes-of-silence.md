@@ -74,7 +74,7 @@ Bạn cần một người bạn từ mười tuổi trở lên, một máy tín
 - **Mắt và lưng:** sau mười lăm phút, cả hai đứng dậy và nhìn ra ngoài cửa sổ một lúc.
 - **Trẻ nhỏ:** không để trẻ dưới sáu tuổi ngồi ở bàn có bút chì và dây điện.
 - **Vứt bỏ:** bỏ hai tờ giấy vào chỗ giấy vụn, nếu bạn không giữ chúng cùng cuốn sổ.
-- **Nếu có chuyện không ổn:** không dùng tay trần rút phích cắm đang nóng hoặc đang bốc khói. Hãy rời khỏi phòng và đưa mọi người cùng ra, gọi một người lớn, và hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** không chạm vào phích cắm đang nóng hoặc đang bốc khói. Hãy rời khỏi phòng và đưa mọi người cùng ra, gọi một người lớn, và hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 114 khi có khói hoặc cháy và 115 khi có người bị thương, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
 
