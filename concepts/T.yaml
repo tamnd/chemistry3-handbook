@@ -223,7 +223,7 @@
     vi: nhiệt trị
   forms:
     en: [heating values]
-  home: T1/09-energy-with-reactions
+  home: T1/09-energy-with-reactions/02-two-heating-values
   prerequisites: [enthalpy-of-formation]
 - id: adiabatic-flame-temperature
   term:
@@ -231,7 +231,7 @@
     vi: nhiệt độ ngọn lửa đoạn nhiệt
   forms:
     en: [adiabatic flame temperatures]
-  home: T1/09-energy-with-reactions
+  home: T1/09-energy-with-reactions/04-how-hot-can-a-flame-be
   prerequisites: [heating-value, energy-balance]
 - id: mean-time-in-a-tank
   term:
