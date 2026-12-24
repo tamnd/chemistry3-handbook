@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p7-07-small-voltage-is-a-resistor from figs/P7/p7-07-small-voltage-is-a-resistor.py, function small; fig:btv-small-voltage-is-a-resistor -->
-<metadata id="m3-figure">{"name": "p7-07-small-voltage-is-a-resistor", "source": "figs/P7/p7-07-small-voltage-is-a-resistor.py", "function": "small", "labels": ["fig:btv-small-voltage-is-a-resistor"], "sha256": "5c4078416b09f2493e850a1ca9ed607ae133b4391c3c21d97f9dd78921369af8", "kind": "drawing", "alt": "A circuit. From the metal on the left two ways go to the liquid: a resistor for the electrons that cross, and a capacitor for the layer that fills. Where the two ways meet, one more resistor follows: the liquid."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-small-voltage-is-a-resistor", "source": "figs/P7/p7-07-small-voltage-is-a-resistor.py", "function": "small", "labels": ["fig:btv-small-voltage-is-a-resistor"], "sha256": "b2c390e719f4589951bbef946154a5735efa70644a204943c6b52133c447ecd8", "kind": "drawing", "alt": "A circuit. From the metal on the left two ways go to the liquid: a resistor for the electrons that cross, and a capacitor for the layer that fills. Where the two ways meet, one more resistor follows: the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

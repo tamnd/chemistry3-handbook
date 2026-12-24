@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure p7-07-check-which-hill from figs/P7/p7-07-check-which-hill.py, function which; fig:btv-check-which-hill -->
-<metadata id="m3-figure">{"name": "p7-07-check-which-hill", "source": "figs/P7/p7-07-check-which-hill.py", "function": "which", "labels": ["fig:btv-check-which-hill"], "sha256": "8f308e74fcf7f8a23f879c769c23739cb34208b8ae71bc3ef89fed9c0f6240a3", "kind": "graph", "alt": "Four panels, each with the dashed hill at rest and a solid hill. A: the left end is lower, the top is lower by half of it, the right end is the same. B: the left end is higher, the top is higher by half of it. C: the left end is lower and the top has not moved. D: the left end is the same, the top is lower and the right end is lower."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-check-which-hill", "source": "figs/P7/p7-07-check-which-hill.py", "function": "which", "labels": ["fig:btv-check-which-hill"], "sha256": "1f83874d06e2a49e02d6894d8dad45b18ef2978863c0629d67babcc0d2f26dbb", "kind": "graph", "alt": "Four panels, each with the dashed hill at rest and a solid hill. A: the left end is lower, the top is lower by half of it, the right end is the same. B: the left end is higher, the top is higher by half of it. C: the left end is lower and the top has not moved. D: the left end is the same, the top is lower and the right end is lower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="124.97pt" viewBox="0 0 377.39 124.97">
 <!-- figure p7-07-two-crowds-one-border from figs/P7/p7-07-two-crowds-one-border.py, function two_crowds; fig:btv-two-crowds-one-border -->
-<metadata id="m3-figure">{"name": "p7-07-two-crowds-one-border", "source": "figs/P7/p7-07-two-crowds-one-border.py", "function": "two_crowds", "labels": ["fig:btv-two-crowds-one-border"], "sha256": "a4b464dce04bfedca4852bac05153a0a3b895bffa36b353da98a7f24606304dd", "kind": "three-views", "alt": "Three views of one silver strip at rest. What you see: a strip in water, nothing changes. What the particles do: three silver ions land on the metal and three atoms leave it as ions. What the symbols say: the current of the oxidation is plus j zero, the current of the reduction is minus j zero, and the sum is zero."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-two-crowds-one-border", "source": "figs/P7/p7-07-two-crowds-one-border.py", "function": "two_crowds", "labels": ["fig:btv-two-crowds-one-border"], "sha256": "281fa3b151d7ffb2c744dcf4cfd0c3dc4c943e57ac4ed42a68e74584afff1781", "kind": "three-views", "alt": "Three views of one silver strip at rest. What you see: a strip in water, nothing changes. What the particles do: three silver ions land on the metal and three atoms leave it as ions. What the symbols say: the current of the oxidation is plus j zero, the current of the reduction is minus j zero, and the sum is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

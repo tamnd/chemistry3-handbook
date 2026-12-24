@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-07-labelled-silver from figs/P7/p7-07-labelled-silver.py, function labelled; fig:btv-labelled-silver -->
-<metadata id="m3-figure">{"name": "p7-07-labelled-silver", "source": "figs/P7/p7-07-labelled-silver.py", "function": "labelled", "labels": ["fig:btv-labelled-silver"], "sha256": "79e4da57a5a69f8b4c643838280d76a7e3a7237f91e21a68696985e5b219db18", "kind": "particles", "alt": "Two pictures of silver in water with silver ions. Before: all 28 atoms of the metal are marked and none of the 8 ions. Later: four places at the surface of the metal hold plain atoms, and four of the eight ions are marked. The number of atoms and the number of ions are the same."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-labelled-silver", "source": "figs/P7/p7-07-labelled-silver.py", "function": "labelled", "labels": ["fig:btv-labelled-silver"], "sha256": "ff5a5e21b7f7267e54f3aa10965693bba16caf3a0a86e8917b89618ed3b6e9ce", "kind": "particles", "alt": "Two pictures of silver in water with silver ions. Before: all 28 atoms of the metal are marked and none of the 8 ions. Later: four places at the surface of the metal hold plain atoms, and four of the eight ions are marked. The number of atoms and the number of ions are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

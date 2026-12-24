@@ -1,18 +1,18 @@
-"""P7, Chapter 7, fig:btv-how-to-join-five. Seven resistances from five resistors of 100 ohm."""
+"""P7, Chapter 7, fig:btv-how-to-join-five. Seven resistances from five resistors of 1000 ohm."""
 
 from _p7 import STRUT, page
 
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
-ROWS = ((5, 500), (3, 300), (2, 200), (1, 100))
-SIDES = ((2, 50), (3, 33), (5, 20))
-assert all(100 * n == ohm for n, ohm in ROWS) and all(round(100 / n) == ohm for n, ohm in SIDES)
+ROWS = ((5, 5000), (3, 3000), (2, 2000), (1, 1000))
+SIDES = ((2, 500), (3, 333), (5, 200))
+assert all(1000 * n == ohm for n, ohm in ROWS) and all(round(1000 / n) == ohm for n, ohm in SIDES)
 
 
 @figure("p7-07-how-to-join-five", size=(FULL, 3.0), kind="drawing",
-        alt="Seven groups of equal resistors of 100 ohm. In a row: five give 500 ohm, three give 300, two give 200, one gives 100. Side by side: two give "
-            "50 ohm, three give 33, five give 20.")
+        alt="Seven groups of equal resistors of 1000 ohm. In a row: five give 5000 ohm, three give 3000, two give 2000, one gives 1000. Side by side: two give "
+            "500 ohm, three give 333, five give 200.")
 def join(c):
     page(c, FULL, 3.0)
     c.text((0.2, 7.2), STRUT + r"\textbf{in a row}", pos="right", gap=0)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p7-07-rate-or-ladder from figs/P7/p7-07-rate-or-ladder.py, function ladder; fig:btv-rate-or-ladder -->
-<metadata id="m3-figure">{"name": "p7-07-rate-or-ladder", "source": "figs/P7/p7-07-rate-or-ladder.py", "function": "ladder", "labels": ["fig:btv-rate-or-ladder"], "sha256": "9cffd60435cb37dff4120fa45538abef4f8466387afa517883de7dc8eb349b37", "kind": "drawing", "alt": "A table with four questions. The table of potentials answers which way a reaction can go and how much work it gives at best. The exchange current answers how fast it goes and shows that the metal matters. Neither answers the questions of the other."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-rate-or-ladder", "source": "figs/P7/p7-07-rate-or-ladder.py", "function": "ladder", "labels": ["fig:btv-rate-or-ladder"], "sha256": "ca796ef042719c39927de45c4b5fb15c8ce09db1854fac233e37eb447205e3b7", "kind": "drawing", "alt": "A table with four questions. The table of potentials answers which way a reaction can go and how much work it gives at best. The exchange current answers how fast it goes and shows that the metal matters. Neither answers the questions of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

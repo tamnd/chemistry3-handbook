@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure p7-07-why-lead-can-store from figs/P7/p7-07-why-lead-can-store.py, function store; fig:btv-why-lead-can-store -->
-<metadata id="m3-figure">{"name": "p7-07-why-lead-can-store", "source": "figs/P7/p7-07-why-lead-can-store.py", "function": "store", "labels": ["fig:btv-why-lead-can-store"], "sha256": "13010954a538b073070432e1eb221dd206739cc8d5eec88b6a946a92ed9a7403", "kind": "graph", "alt": "The size of the hydrogen current on an axis with powers of ten from ten to the minus 13 to 10 amperes for each square centimetre, against the potential from minus 0.5 to 0 volts. Two parallel lines rise to the left. A vertical line stands at minus 0.36 volts, the potential of the lead plate. It meets the line of platinum at 0.8 and the line of lead at ten to the minus 9."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-why-lead-can-store", "source": "figs/P7/p7-07-why-lead-can-store.py", "function": "store", "labels": ["fig:btv-why-lead-can-store"], "sha256": "2e0f8045433e46c5d074a7c12c8b9b2626f1409244678344f1d2b8e0b9ebdcfc", "kind": "graph", "alt": "The size of the hydrogen current on an axis with powers of ten from ten to the minus 13 to 10 amperes for each square centimetre, against the potential from minus 0.5 to 0 volts. Two parallel lines rise to the left. A vertical line stands at minus 0.36 volts, the potential of the lead plate. It meets the line of platinum at 0.8 and the line of lead at ten to the minus 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure p7-07-ladder-of-exchange from figs/P7/p7-07-ladder-of-exchange.py, function ladder; fig:btv-ladder-of-exchange -->
-<metadata id="m3-figure">{"name": "p7-07-ladder-of-exchange", "source": "figs/P7/p7-07-ladder-of-exchange.py", "function": "ladder", "labels": ["fig:btv-ladder-of-exchange"], "sha256": "06ab2fb9ad554f9b9d8126039141c0d72e8b05ae2e0894af311a9e928df427bb", "kind": "graph", "alt": "Thirteen metals, one in each row, with a dot at the exchange current density of hydrogen on an axis with powers of ten. From the fastest to the slowest: palladium, platinum, rhodium and iridium near ten to the minus 3 to minus 4 amperes for each square centimetre, nickel, gold and tungsten near minus 5 to 6, niobium, titanium, then cadmium, manganese, lead and mercury between minus 11 and minus 12."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-ladder-of-exchange", "source": "figs/P7/p7-07-ladder-of-exchange.py", "function": "ladder", "labels": ["fig:btv-ladder-of-exchange"], "sha256": "424a13b3702365102479e438df9f2aaf156f2f2a9304bc336e698928d2385815", "kind": "graph", "alt": "Thirteen metals, one in each row, with a dot at the exchange current density of hydrogen on an axis with powers of ten. From the fastest to the slowest: palladium, platinum, rhodium and iridium near ten to the minus 3 to minus 4 amperes for each square centimetre, nickel, gold and tungsten near minus 5 to 6, niobium, titanium, then cadmium, manganese, lead and mercury between minus 11 and minus 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

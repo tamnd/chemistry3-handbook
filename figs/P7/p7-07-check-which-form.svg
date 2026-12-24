@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
 <!-- figure p7-07-check-which-form from figs/P7/p7-07-check-which-form.py, function form; fig:btv-check-which-form -->
-<metadata id="m3-figure">{"name": "p7-07-check-which-form", "source": "figs/P7/p7-07-check-which-form.py", "function": "form", "labels": ["fig:btv-check-which-form"], "sha256": "c9e66a7eb4c8659f237b3086264e54135dda4b36cc375e803744f897d7c2afbe", "kind": "drawing", "alt": "A table with free places. The rows are the overpotentials 5, 40, 200 and minus 15 millivolts. The columns are the three forms: line, whole equation, one exponential."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-check-which-form", "source": "figs/P7/p7-07-check-which-form.py", "function": "form", "labels": ["fig:btv-check-which-form"], "sha256": "1fa7e7110aca062c8309f486375afc2e2a959b858fa6a09d7c606860e92fcb62", "kind": "drawing", "alt": "A table with free places. The rows are the overpotentials 5, 40, 200 and minus 15 millivolts. The columns are the three forms: line, whole equation, one exponential."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-data-two-ends from figs/P7/p7-07-data-two-ends.py, function ends; fig:btv-data-two-ends -->
-<metadata id="m3-figure">{"name": "p7-07-data-two-ends", "source": "figs/P7/p7-07-data-two-ends.py", "function": "ends", "labels": ["fig:btv-data-two-ends"], "sha256": "289a4480087be2b800cdac2cf999a78089362a71c5fee2f78361aca380bd2a24", "kind": "graph", "alt": "The slope of each step in millivolts for a factor of ten, from 0 to 450, against the mean current density from 0 to 1.8 amperes for each square centimetre. Fourteen filled dots rise from 77 to 443. A straight line starts at 80 and follows the dots up to 1 ampere. Beyond that the dots lie above the line, more and more."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-data-two-ends", "source": "figs/P7/p7-07-data-two-ends.py", "function": "ends", "labels": ["fig:btv-data-two-ends"], "sha256": "0e0f81c7a8172fdd8fee22b6a21c4d2fb46835b770c8090ce7e4fa8722bdcb8b", "kind": "graph", "alt": "The slope of each step in millivolts for a factor of ten, from 0 to 450, against the mean current density from 0 to 1.8 amperes for each square centimetre. Fourteen filled dots rise from 77 to 443. A straight line starts at 80 and follows the dots up to 1 ampere. Beyond that the dots lie above the line, more and more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

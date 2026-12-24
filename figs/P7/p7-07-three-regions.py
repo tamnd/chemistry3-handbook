@@ -40,4 +40,4 @@ def regions(c):
     c.text(f(LOW, -1.75), STRUT + " 29 mV", pos="right", gap=2)
     c.text(f(HIGH, -1.75), STRUT + " 78 mV", pos="right", gap=2)
     c.text(f(150, 0.55), STRUT + "dashed: the line", pos="right", gap=0)
-    c.text(f(12, 0.35), STRUT + "dotted", pos="above", gap=0)
+    c.text(f(8, 0.83), STRUT + "dotted: one exponential", pos="right", gap=0)

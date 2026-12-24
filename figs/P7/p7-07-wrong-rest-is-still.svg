@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-07-wrong-rest-is-still from figs/P7/p7-07-wrong-rest-is-still.py, function still; fig:btv-wrong-rest-is-still -->
-<metadata id="m3-figure">{"name": "p7-07-wrong-rest-is-still", "source": "figs/P7/p7-07-wrong-rest-is-still.py", "function": "still", "labels": ["fig:btv-wrong-rest-is-still"], "sha256": "eb398b9e36587188f855f90c3562e5d2f0a2f513a2b2bd0aa643790eee6b2bdb", "kind": "particles", "alt": "Two pictures of a silver strip in water with silver ions, each with a meter that shows zero. Left, marked as wrong: the ions stand in the water and nothing is on its way. Right: three ions go to the metal and three leave it."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-wrong-rest-is-still", "source": "figs/P7/p7-07-wrong-rest-is-still.py", "function": "still", "labels": ["fig:btv-wrong-rest-is-still"], "sha256": "fe37ecd1a0293bce588d43ff5cae35bd0fea2c5e31da0ce144113b67866b2b09", "kind": "particles", "alt": "Two pictures of a silver strip in water with silver ions, each with a meter that shows zero. Left, marked as wrong: the ions stand in the water and nothing is on its way. Right: three ions go to the metal and three leave it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

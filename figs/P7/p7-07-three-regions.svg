@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-three-regions from figs/P7/p7-07-three-regions.py, function regions; fig:btv-three-regions -->
-<metadata id="m3-figure">{"name": "p7-07-three-regions", "source": "figs/P7/p7-07-three-regions.py", "function": "regions", "labels": ["fig:btv-three-regions"], "sha256": "176b7d195588af71325b598603a361259e0a64b9b15d05207efc8e6c23906ec0", "kind": "graph", "alt": "The current in units of the exchange current on an axis with powers of ten from 0.01 to 100, against the overpotential from 0 to 200 millivolts. The thick curve comes from the lower left, bends, and becomes a straight line to the upper right. A dashed line, the straight-line form, follows it up to 29 millivolts. A dotted line, one exponential, follows it from 78 millivolts on. The space between is tinted."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-three-regions", "source": "figs/P7/p7-07-three-regions.py", "function": "regions", "labels": ["fig:btv-three-regions"], "sha256": "029c82d0a4d96d59d8a7609731a7d250da2a4da67efe58669cbc27d9f9a9fb26", "kind": "graph", "alt": "The current in units of the exchange current on an axis with powers of ten from 0.01 to 100, against the overpotential from 0 to 200 millivolts. The thick curve comes from the lower left, bends, and becomes a straight line to the upper right. A dashed line, the straight-line form, follows it up to 29 millivolts. A dotted line, one exponential, follows it from 78 millivolts on. The space between is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -354,13 +354,36 @@
 <use xlink:href="#glyph-1-2" x="325.236" y="88.519"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="49.929" y="88.348"/>
-<use xlink:href="#glyph-1-0" x="54.455" y="88.348"/>
-<use xlink:href="#glyph-1-5" x="58.963" y="88.348"/>
-<use xlink:href="#glyph-1-5" x="61.789" y="88.348"/>
-<use xlink:href="#glyph-1-2" x="64.616" y="88.348"/>
+<use xlink:href="#glyph-1-25" x="57.204" y="78.735"/>
+<use xlink:href="#glyph-1-0" x="61.73" y="78.735"/>
+<use xlink:href="#glyph-1-5" x="66.238" y="78.735"/>
+<use xlink:href="#glyph-1-5" x="69.064" y="78.735"/>
+<use xlink:href="#glyph-1-2" x="71.89" y="78.735"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-25" x="68.676" y="88.348"/>
+<use xlink:href="#glyph-1-25" x="75.951" y="78.735"/>
+<use xlink:href="#glyph-1-26" x="80.476" y="78.735"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="85.566" y="78.735"/>
+<use xlink:href="#glyph-1-6" x="90.073" y="78.735"/>
+<use xlink:href="#glyph-1-2" x="94.921" y="78.735"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="101.155" y="78.735"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-20" x="105.099" y="78.735"/>
+<use xlink:href="#glyph-1-4" x="109.482" y="78.735"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-0" x="114.178" y="78.735"/>
+<use xlink:href="#glyph-1-6" x="118.686" y="78.735"/>
+<use xlink:href="#glyph-1-2" x="123.533" y="78.735"/>
+<use xlink:href="#glyph-1-6" x="127.531" y="78.735"/>
+<use xlink:href="#glyph-1-5" x="132.379" y="78.735"/>
+<use xlink:href="#glyph-1-7" x="135.205" y="78.735"/>
+<use xlink:href="#glyph-1-8" x="137.629" y="78.735"/>
+<use xlink:href="#glyph-1-9" x="141.716" y="78.735"/>
 </g>
 </svg>

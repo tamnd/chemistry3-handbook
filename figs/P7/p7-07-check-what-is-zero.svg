@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p7-07-check-what-is-zero from figs/P7/p7-07-check-what-is-zero.py, function zero; fig:btv-check-what-is-zero -->
-<metadata id="m3-figure">{"name": "p7-07-check-what-is-zero", "source": "figs/P7/p7-07-check-what-is-zero.py", "function": "zero", "labels": ["fig:btv-check-what-is-zero"], "sha256": "b8dc36cdce70d2880a2c02d9a0aa7624da55206c5eb3113c0c46fd2c3f7da2e7", "kind": "drawing", "alt": "A table with one free column for the answer, zero or not. Its rows: the net current, the current of the oxidation, the overpotential, the exchange current density, the potential against the standard hydrogen electrode."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-check-what-is-zero", "source": "figs/P7/p7-07-check-what-is-zero.py", "function": "zero", "labels": ["fig:btv-check-what-is-zero"], "sha256": "1bfe3f744a661306072b8a3a7369dd8fff06fc91c39e656a4edff78cccfe32a0", "kind": "drawing", "alt": "A table with one free column for the answer, zero or not. Its rows: the net current, the current of the oxidation, the overpotential, the exchange current density, the potential against the standard hydrogen electrode."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

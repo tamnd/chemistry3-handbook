@@ -22,7 +22,7 @@ Volume P2 used 0.06 V for a factor of ten in its model of a rusting nail (@sec:c
 
 ## The labs
 
-Nobody has done @lab:btv-seven-resistors for this book yet. The forecast rests on three invented numbers, and the readings in the text are simulated. In the simulation the slope $b$ came out 14 percent too large and the resistance 11 percent too small. Real strips will do worse, because their surfaces change during the hour. @lab:btv-logarithm-in-a-fuel-cell uses real data. We read the file with a program, and no person has looked at its 220 megabytes.
+Nobody has done @lab:btv-seven-resistors for this book yet. The forecast rests on three invented numbers, and the readings in the text are simulated. In the simulation the slope $b$ came out 9 percent too large and the resistance 9 percent too small. The first plan had five resistors of 100 ohm and 30 ohm in the vinegar. The second reader computed the conductivity from the ions and found that the vinegar has far more, so we changed the resistors. *The oxygen* is the weakest point that is left. Suppose that the vinegar holds 0.25 mmol/L of it, that each molecule takes four electrons, and that it has to walk through a still layer of half a millimetre. Then 10 cm² of copper get about 0.4 mA. Each of these three numbers is a guess. Real strips will do worse, because their surfaces change during the hour. @lab:btv-logarithm-in-a-fuel-cell uses real data. We read the file with a program, and no person has looked at its 220 megabytes.
 
 ## Other books
 

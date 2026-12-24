@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-tafel-line from figs/P7/p7-07-tafel-line.py, function tafel; fig:btv-tafel-line -->
-<metadata id="m3-figure">{"name": "p7-07-tafel-line", "source": "figs/P7/p7-07-tafel-line.py", "function": "tafel", "labels": ["fig:btv-tafel-line"], "sha256": "c3dbe6c2af2173d3c091846b9589c9b05b757b6a1596c71952fe0fe4abc4576f", "kind": "graph", "alt": "The size of the overpotential from 0 to 400 millivolts against the current density on an axis with powers of ten from 0.1 to 10 thousand microamperes for each square centimetre. Eleven open rings. From 70 millivolts on they lie on a dashed straight line that meets zero at 1 microampere, the exchange current. The first three rings lie to the left of the line. A small triangle shows the slope: 118 millivolts for one factor of ten."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-tafel-line", "source": "figs/P7/p7-07-tafel-line.py", "function": "tafel", "labels": ["fig:btv-tafel-line"], "sha256": "022e170638a7482fcfd9a4a4da92bf1b5fdd7e29cf486c218da7507dad9536a5", "kind": "graph", "alt": "The size of the overpotential from 0 to 400 millivolts against the current density on an axis with powers of ten from 0.1 to 10 thousand microamperes for each square centimetre. Eleven open rings. From 70 millivolts on they lie on a dashed straight line that meets zero at 1 microampere, the exchange current. The first three rings lie to the left of the line. A small triangle shows the slope: 118 millivolts for one factor of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -99,10 +99,10 @@ LADDER = (("palladium", -3.0), ("platinum", -3.1), ("rhodium", -3.6), ("iridium"
 
 
 # ------------------------------------------------------------------------------------------ the lab with seven groups
-GROUPS = (500, 300, 200, 100, 50, 100 / 3, 20)
+GROUPS = (5000, 3000, 2000, 1000, 500, 1000 / 3, 200)
 
 
-def strips(ohm, start=900.0, slope=120.0, inner=30.0):
+def strips(ohm, start=900.0, slope=120.0, inner=150.0):
     """(mA, mV) of the two strips behind a group of `ohm`: the voltage falls by slope for a factor of ten from 1 microampere on."""
     low, high = 1e-3, 50.0
     for _ in range(100):
@@ -111,7 +111,7 @@ def strips(ohm, start=900.0, slope=120.0, inner=30.0):
     return low, low * ohm
 
 
-assert [round(strips(r)[1], 1) for r in GROUPS] == [508.6, 469.7, 434.4, 363.6, 281.2, 231.1, 171.2]
+assert [round(strips(r)[1], 1) for r in GROUPS] == [629.2, 594.6, 563.7, 500.9, 422.2, 368.8, 296.8]
 
 
 # ------------------------------------------------------------------------------------------ axes

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-where-the-top-stands from figs/P7/p7-07-where-the-top-stands.py, function stands; fig:btv-where-the-top-stands -->
-<metadata id="m3-figure">{"name": "p7-07-where-the-top-stands", "source": "figs/P7/p7-07-where-the-top-stands.py", "function": "stands", "labels": ["fig:btv-where-the-top-stands"], "sha256": "b8f0d27abff25af76e5bea0b64d7b24533ddb7ddf7d09044ef2ca464d9c82bb3", "kind": "graph", "alt": "Three hills after the left side went down by 19.3 kilojoules for each mole, each with its dashed hill at rest. In the first the top stands near the left side and goes down by 15.4, the transfer coefficient is 0.2. In the second it stands in the middle and goes down by 9.6. In the third it stands near the right side and goes down by only 3.9, the coefficient is 0.8."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-where-the-top-stands", "source": "figs/P7/p7-07-where-the-top-stands.py", "function": "stands", "labels": ["fig:btv-where-the-top-stands"], "sha256": "8bc37443d3791ff83c843c74b75ecc9d60f06a25a9cdab3852165f985f1d16ea", "kind": "graph", "alt": "Three hills after the left side went down by 19.3 kilojoules for each mole, each with its dashed hill at rest. In the first the top stands near the left side and goes down by 15.4, the transfer coefficient is 0.2. In the second it stands in the middle and goes down by 9.6. In the third it stands near the right side and goes down by only 3.9, the coefficient is 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

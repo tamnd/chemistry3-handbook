@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p7-07-two-slopes-two-stories from figs/P7/p7-07-two-slopes-two-stories.py, function stories; fig:btv-two-slopes-two-stories -->
-<metadata id="m3-figure">{"name": "p7-07-two-slopes-two-stories", "source": "figs/P7/p7-07-two-slopes-two-stories.py", "function": "stories", "labels": ["fig:btv-two-slopes-two-stories"], "sha256": "7ed837ab257492a092a6df50396852a8339263d52e72db8441d1c5ad7efa5ca3", "kind": "drawing", "alt": "A table of four stories. First step slow: 118 millivolts for a factor of ten. Second step slow with few places taken: 39. Second step slow with nearly all places taken: 118. Third step slow with few places taken: 30."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-two-slopes-two-stories", "source": "figs/P7/p7-07-two-slopes-two-stories.py", "function": "stories", "labels": ["fig:btv-two-slopes-two-stories"], "sha256": "159f59265d4172d82666fe8a494a97404e5c6571b4422b505463fffa06262b68", "kind": "drawing", "alt": "A table of four stories. First step slow: 118 millivolts for a factor of ten. Second step slow with few places taken: 39. Second step slow with nearly all places taken: 118. Third step slow with few places taken: 30."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

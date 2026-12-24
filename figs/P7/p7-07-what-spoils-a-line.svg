@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-what-spoils-a-line from figs/P7/p7-07-what-spoils-a-line.py, function spoils; fig:btv-what-spoils-a-line -->
-<metadata id="m3-figure">{"name": "p7-07-what-spoils-a-line", "source": "figs/P7/p7-07-what-spoils-a-line.py", "function": "spoils", "labels": ["fig:btv-what-spoils-a-line"], "sha256": "e08208fab6087e3b9be2c469b176821313b3d58394469551b0b4655b64a04f2d", "kind": "graph", "alt": "The size of the overpotential against the current density on an axis with powers of ten from 0.1 to 100 thousand microamperes for each square centimetre. The curve is flat at the left end, straight in a tinted middle, and bends up at the right end. A dashed straight line goes through the middle part. In the step from 1000 to 10 thousand the curve rises by 163 millivolts, the line by 118."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-what-spoils-a-line", "source": "figs/P7/p7-07-what-spoils-a-line.py", "function": "spoils", "labels": ["fig:btv-what-spoils-a-line"], "sha256": "25c4872fb0297da11efeab492b3180bb1703ad78a961c27e393f78b4c82d54bf", "kind": "graph", "alt": "The size of the overpotential against the current density on an axis with powers of ten from 0.1 to 100 thousand microamperes for each square centimetre. The curve is flat at the left end, straight in a tinted middle, and bends up at the right end. A dashed straight line goes through the middle part. In the step from 1000 to 10 thousand the curve rises by 163 millivolts, the line by 118."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

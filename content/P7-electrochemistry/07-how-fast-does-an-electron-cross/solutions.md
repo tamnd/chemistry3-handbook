@@ -64,11 +64,11 @@ The ratio is $5000/2.0 = 2500$, and $\lg2500 = 3.40$. Hydrogen comes from a redu
 :::
 
 ::: solution exr:btv-two-numbers-from-four-points
-From the first to the last point: $395 - 142 = 253$ mV for $\lg64 = 1.806$. So $b = 140$ mV and $\alpha = 59.16/140 = 0.42$. The way back from the last point is $395/140 = 2.82$ powers of ten, so $j_0 = 3.2/660 = \qty{4.9e-3}{mA/cm^2}$.
+From the first to the last point: $395 - 142 = 253$ mV for $\lg64 = 1.806$. So $b = 140$ mV and $\alpha = 59.16/140 = 0.42$. The way back from the last point is $395/140 = 2.82$ powers of ten, so $j_0 = 3.2/660 = \qty{4.8e-3}{mA/cm^2}$.
 
 At the first point the way back is $\mathrm{e}^{-38.9\times0.142} = 0.4$ percent, small enough.
 
-If the first reading is 2 mV too high and the last 2 mV too low, or the other way round, the slope moves by 2 mV and $\lg j_0$ by 0.03. That is 7 percent. So $j_0 = (4.9 \pm 0.4)\times10^{-3}$ mA/cm², one good digit and a half.
+If the first reading is 2 mV too high and the last 2 mV too low, or the other way round, the slope moves by 2 mV and $\lg j_0$ by 0.03. That is 7 percent. So $j_0 = (4.8 \pm 0.4)\times10^{-3}$ mA/cm², one good digit and a half.
 :::
 
 ::: solution exr:btv-way-back-five

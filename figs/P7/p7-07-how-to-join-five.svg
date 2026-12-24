@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-how-to-join-five from figs/P7/p7-07-how-to-join-five.py, function join; fig:btv-how-to-join-five -->
-<metadata id="m3-figure">{"name": "p7-07-how-to-join-five", "source": "figs/P7/p7-07-how-to-join-five.py", "function": "join", "labels": ["fig:btv-how-to-join-five"], "sha256": "9f448bf93863bcdded2a65ee9f6dc8ada9e03162507fb6b63cb98ae65fb5b352", "kind": "drawing", "alt": "Seven groups of equal resistors of 100 ohm. In a row: five give 500 ohm, three give 300, two give 200, one gives 100. Side by side: two give 50 ohm, three give 33, five give 20."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-how-to-join-five", "source": "figs/P7/p7-07-how-to-join-five.py", "function": "join", "labels": ["fig:btv-how-to-join-five"], "sha256": "77849b7e4b7b1f40fdb63aef994e4c96a4fe0456654ccfbf1a89ebab36a0f8f1", "kind": "drawing", "alt": "Seven groups of equal resistors of 1000 ohm. In a row: five give 5000 ohm, three give 3000, two give 2000, one gives 1000. Side by side: two give 500 ohm, three give 333, five give 200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -174,67 +174,74 @@
 <use xlink:href="#glyph-1-0" x="170.677" y="45.991"/>
 <use xlink:href="#glyph-1-1" x="174.836" y="45.991"/>
 <use xlink:href="#glyph-1-1" x="178.995" y="45.991"/>
+<use xlink:href="#glyph-1-1" x="183.154" y="45.991"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="185.39" y="45.991"/>
-<use xlink:href="#glyph-1-3" x="189.898" y="45.991"/>
-<use xlink:href="#glyph-1-4" x="194.709" y="45.991"/>
+<use xlink:href="#glyph-1-2" x="189.549" y="45.991"/>
+<use xlink:href="#glyph-1-3" x="194.057" y="45.991"/>
+<use xlink:href="#glyph-1-4" x="198.868" y="45.991"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="108.243" y="89.423"/>
 <use xlink:href="#glyph-1-1" x="112.402" y="89.423"/>
 <use xlink:href="#glyph-1-1" x="116.561" y="89.423"/>
+<use xlink:href="#glyph-1-1" x="120.72" y="89.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="122.956" y="89.423"/>
-<use xlink:href="#glyph-1-3" x="127.464" y="89.423"/>
-<use xlink:href="#glyph-1-4" x="132.276" y="89.423"/>
+<use xlink:href="#glyph-1-2" x="127.115" y="89.423"/>
+<use xlink:href="#glyph-1-3" x="131.623" y="89.423"/>
+<use xlink:href="#glyph-1-4" x="136.435" y="89.423"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="77.026" y="132.856"/>
 <use xlink:href="#glyph-1-1" x="81.185" y="132.856"/>
 <use xlink:href="#glyph-1-1" x="85.344" y="132.856"/>
+<use xlink:href="#glyph-1-1" x="89.503" y="132.856"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="91.739" y="132.856"/>
-<use xlink:href="#glyph-1-3" x="96.247" y="132.856"/>
-<use xlink:href="#glyph-1-4" x="101.059" y="132.856"/>
+<use xlink:href="#glyph-1-2" x="95.898" y="132.856"/>
+<use xlink:href="#glyph-1-3" x="100.406" y="132.856"/>
+<use xlink:href="#glyph-1-4" x="105.217" y="132.856"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-7" x="45.809" y="176.288"/>
 <use xlink:href="#glyph-1-1" x="49.968" y="176.288"/>
 <use xlink:href="#glyph-1-1" x="54.127" y="176.288"/>
+<use xlink:href="#glyph-1-1" x="58.286" y="176.288"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="60.522" y="176.288"/>
-<use xlink:href="#glyph-1-3" x="65.029" y="176.288"/>
-<use xlink:href="#glyph-1-4" x="69.841" y="176.288"/>
+<use xlink:href="#glyph-1-2" x="64.681" y="176.288"/>
+<use xlink:href="#glyph-1-3" x="69.188" y="176.288"/>
+<use xlink:href="#glyph-1-4" x="74" y="176.288"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="307.76" y="51.703"/>
 <use xlink:href="#glyph-1-1" x="311.919" y="51.703"/>
+<use xlink:href="#glyph-1-1" x="316.078" y="51.703"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="318.314" y="51.703"/>
-<use xlink:href="#glyph-1-3" x="322.822" y="51.703"/>
-<use xlink:href="#glyph-1-4" x="327.634" y="51.703"/>
+<use xlink:href="#glyph-1-2" x="322.473" y="51.703"/>
+<use xlink:href="#glyph-1-3" x="326.981" y="51.703"/>
+<use xlink:href="#glyph-1-4" x="331.793" y="51.703"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="307.76" y="95.927"/>
 <use xlink:href="#glyph-1-5" x="311.919" y="95.927"/>
+<use xlink:href="#glyph-1-5" x="316.078" y="95.927"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="318.314" y="95.927"/>
-<use xlink:href="#glyph-1-3" x="322.822" y="95.927"/>
-<use xlink:href="#glyph-1-4" x="327.634" y="95.927"/>
+<use xlink:href="#glyph-1-2" x="322.473" y="95.927"/>
+<use xlink:href="#glyph-1-3" x="326.981" y="95.927"/>
+<use xlink:href="#glyph-1-4" x="331.793" y="95.927"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="307.76" y="157.287"/>
 <use xlink:href="#glyph-1-1" x="311.919" y="157.287"/>
+<use xlink:href="#glyph-1-1" x="316.078" y="157.287"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="318.314" y="157.287"/>
-<use xlink:href="#glyph-1-3" x="322.822" y="157.287"/>
-<use xlink:href="#glyph-1-4" x="327.634" y="157.287"/>
+<use xlink:href="#glyph-1-2" x="322.473" y="157.287"/>
+<use xlink:href="#glyph-1-3" x="326.981" y="157.287"/>
+<use xlink:href="#glyph-1-4" x="331.793" y="157.287"/>
 </g>
 </svg>

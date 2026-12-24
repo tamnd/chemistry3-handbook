@@ -60,7 +60,7 @@ A test shows the size of the trouble. Another public table says that lead needs 
 All three steps of hydrogen (@eq:btv-volmer to @eq:btv-recombination) have an H on the metal in the middle. So it matters how strongly the metal holds it.
 
 - *Too weakly*, as on mercury or lead. Then H on the metal has a high energy. The first step has to go far uphill, and it is slow.
-- *Too strongly*, as on tungsten or niobium. Then the first step is easy, but the H atoms stay and take the places. The second step has to pull them off, and now that one is slow.
+- *Too strongly*. Then the first step is easy, but the H atoms stay and take the places. The second step has to pull them off, and now that one is slow. For this side we have no metal to show. Slow metals such as tungsten were once the example, but they wear a skin of oxide during the measurement, and the skin by itself makes them slow [@quaino2014].
 - *Between*. Neither step has far to climb. This is the region of platinum.
 
 ::: figure fig:btv-hydrogen-on-the-metal {fig=p7-07-hydrogen-on-the-metal width=1}

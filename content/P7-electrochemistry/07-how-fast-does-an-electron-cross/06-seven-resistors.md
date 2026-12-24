@@ -6,7 +6,7 @@ title: Seven resistors
 
 ## The question
 
-A strip of zinc and a strip of copper stand in vinegar. You let the current grow in seven steps, from about 1 to about 9 mA. How does the voltage fall? In a straight line, as behind a resistance? With the logarithm, as at an electrode far from rest? Or as a mixture of both, and then how much of each?
+A strip of zinc and a strip of copper stand in vinegar. You let the current grow in seven steps, from about 0.1 to about 1.5 mA. How does the voltage fall? In a straight line, as behind a resistance? With the logarithm, as at an electrode far from rest? Or as a mixture of both, and then how much of each?
 
 Write your prediction before you start: from the first step to the last the current grows by a factor of ______. The voltage falls by a factor of ______, because ______.
 
@@ -40,7 +40,7 @@ An adult stays at the table from the first step to the last. Food vinegar needs 
 
 - A wide glass that you will not need for food again, and 200 mL of food vinegar.
 - One zinc strip and one copper strip, about 1 cm wide and 8 cm long.
-- Five resistors of 100 ohm, a multimeter with its two wires, and four wires with clips.
+- Five resistors of 1000 ohm, a multimeter with its two wires, and four wires with clips.
 - Two wooden pegs, a clock with seconds, a pen and paper.
 - Safety glasses and gloves for each person, and a wet sponge with a rough side.
 
@@ -56,16 +56,16 @@ The strips stand 3 cm apart and do not touch. The group of resistors joins them.
 
 **Seven groups, down and up.**
 
-4. Join all five resistors in one row, as in the first line of @fig:btv-how-to-join-five. This is 500 ohm. Clip the row between the strips. Wait *one minute* and read $U$.
-5. Take the row off. Build the next group: 300, 200, 100, 50, 33 and 20 ohm. Clip it on, wait one minute, and read $U$ each time. Try to use the same time for each change.
-6. Now go back: 33, 50, 100, 200, 300 and 500 ohm, again with one minute each. The group of 20 ohm gets only one reading.
+4. Join all five resistors in one row, as in the first line of @fig:btv-how-to-join-five. This is 5000 ohm. Clip the row between the strips. Wait *one minute* and read $U$.
+5. Take the row off. Build the next group: 3000, 2000, 1000, 500, 333 and 200 ohm. Clip it on, wait one minute, and read $U$ each time. Try to use the same time for each change.
+6. Now go back: 333, 500, 1000, 2000, 3000 and 5000 ohm, again with one minute each. The group of 200 ohm gets only one reading.
 7. Take the resistors off and take both strips out of the vinegar. Count the resistors.
 
 ::: figure fig:btv-how-to-join-five {fig=p7-07-how-to-join-five width=1}
-Seven resistances from five resistors of 100 ohm. In a row they add. Side by side the current has more ways: two together have half the resistance, three a third, five a fifth.
+Seven resistances from five resistors of 1000 ohm. In a row they add. Side by side the current has more ways: two together have half the resistance, three a third, five a fifth.
 :::
 
-| group, ohm | 500 | 300 | 200 | 100 | 50 | 33 | 20 |
+| group, ohm | 5000 | 3000 | 2000 | 1000 | 500 | 333 | 200 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | $U$ on the way down, mV | | | | | | | |
 | $U$ on the way up, mV | | | | | | | |
@@ -76,7 +76,7 @@ Seven resistances from five resistors of 100 ohm. In a row they add. Side by sid
 
 ## What you see, what the particles do, what the symbols say
 
-**You see:** a number that falls when you add a way for the current, and small bubbles on the zinc and perhaps on the copper. One hour with 2 mA dissolves 2.4 mg of zinc. That is less than the strip loses to the vinegar without any current, so do not look for a hole.
+**You see:** a number that falls when you add a way for the current, and small bubbles on the zinc and perhaps on the copper. One hour with 0.5 mA dissolves 0.6 mg of zinc. That is less than the strip loses to the vinegar without any current, so do not look for a hole.
 
 **The particles:** at the zinc, atoms leave as $\ce{Zn^2+}$, and their electrons take the way through the resistors. At the copper they meet $\ce{H+}$ and the oxygen that is dissolved in the vinegar. In the vinegar, ions walk.
 
@@ -84,42 +84,46 @@ Seven resistances from five resistors of 100 ohm. In a row they add. Side by sid
 $$ U = U_0 - |\eta_\text{zinc}| - |\eta_\text{copper}| - R_\ell I. $$ {#eq:btv-lab-cell}
 $R_\ell$ is the resistance of the vinegar between the strips. We expect that the copper is the slow side, because the ladder puts hydrogen on common metals low (@sec:btv-ladder). Its $|\eta|$ should go with the logarithm of the current. The part of the vinegar goes with the current itself.
 
+**How large is $R_\ell$?** The ions tell you. Vinegar of 5 percent has 0.83 mol/L of acetic acid, but only one molecule in about 220 has given its $\ce{H+}$ away. So there are 3.8 mmol/L of $\ce{H+}$ and as many acetate ions. The bricks of Chapter 1 (@law:mob-independent-ions) give 0.15 S/m, a thirtieth part of what sea water has. Two faces of 5 cm² at a distance of 3 cm would then have 400 ohm between them. The ions also take the way around, past the edges and from the back of the strips. In a glass without walls this would bring the resistance down to about 105 ohm. Your glass lies between the two, and we take 150 ohm.
+
+This is why the five resistors have 1000 ohm and not 100. Behind 100 ohm the current would be three times as large, and the vinegar would take nearly all the volts. The logarithm would be hidden.
+
 ## The analysis
 
 1. Compute the currents. Draw $U$ against $I$, as on the left of @fig:btv-lab-two-axes. Is it a straight line? Where does it point for zero current, and what was $U_0$?
 2. Draw $U$ against $\lg I$, as on the right. Is this one straight?
-3. If neither is straight, use the trick of @sec:btv-what-spoils. Leave out the group of 33 ohm for now, because it lies close to its neighbours. For each of the five other steps compute the slope $s = -\Delta U/\Delta\lg I$, and the mean of the two currents. Draw $s$ against this mean current (@fig:btv-lab-read-the-slope).
+3. If neither is straight, use the trick of @sec:btv-what-spoils. Leave out the group of 333 ohm for now, because it lies close to its neighbours. For each of the five other steps compute the slope $s = -\Delta U/\Delta\lg I$, and the mean of the two currents. Draw $s$ against this mean current (@fig:btv-lab-read-the-slope).
 4. Lay a ruler through the five points. At zero current it shows $b$. Its rise for each ampere, divided by 2.303, is $R_\ell$ (@eq:btv-local-slope).
-5. Now use the group of 33 ohm as a test. Start from the reading at 50 ohm and compute with your two numbers what $U$ should be at 33 ohm. Compare.
+5. Now use the group of 333 ohm as a test. Start from the reading at 500 ohm and compute with your two numbers what $U$ should be at 333 ohm. Compare.
 
 ::: figure fig:btv-lab-two-axes {fig=p7-07-lab-two-axes width=1}
-The forecast for the seven groups. It is computed from invented inputs: 0.90 V at 1 µA, 120 mV for a factor of ten, and 30 ohm in the vinegar. Left: a normal axis. Right: an axis with powers of ten, with the line that the electrodes would give without the vinegar.
+The forecast for the seven groups. It is computed from invented inputs: 0.90 V at 1 µA, 120 mV for a factor of ten, and 150 ohm in the vinegar. Left: a normal axis. Right: an axis with powers of ten, with the line that the electrodes would give without the vinegar.
 :::
 
-We expect currents from 1 to 9 mA, if the surfaces are like the invented ones. Your strips will have other numbers. What should be the same is the *shape*: on the left a curve that starts steep and gets flatter, on the right a curve that starts flatter and gets steeper. Each of them tells you only half.
+We expect currents from 0.13 to 1.5 mA, if the surfaces are like the invented ones. Your strips will have other numbers. What should be the same is the *shape*: on the left a curve that starts steep and gets flatter, on the right a curve that starts flatter and gets steeper. Each of them tells you only half.
 
-You have reached the goal when you can say, with your own numbers, which part of the fall from 500 to 20 ohm belongs to the surfaces and which to the vinegar.
+You have reached the goal when you can say, with your own numbers, which part of the fall from 5000 to 200 ohm belongs to the surfaces and which to the vinegar.
 
 ## No strips? Readings for you
 
 A program made these numbers. They are simulated with the inputs of the forecast and a scatter of 1.5 mV, and no person has read them on a real meter.
 
-| group, ohm | 500 | 300 | 200 | 100 | 50 | 33.3 | 20 |
+| group, ohm | 5000 | 3000 | 2000 | 1000 | 500 | 333 | 200 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| $U$ on the way down, mV | 508 | 470 | 434 | 363 | 280 | 231 | 173 |
-| $U$ on the way up, mV | 506 | 468 | 432 | 361 | 279 | 226 | |
-| mean $U$, mV | 507 | 469 | 433 | 362 | 279.5 | 228.5 | 173 |
-| $I$, mA | 1.01 | 1.56 | 2.17 | 3.62 | 5.59 | 6.86 | 8.65 |
+| $U$ on the way down, mV | 629 | 595 | 563 | 500 | 421 | 368 | 298 |
+| $U$ on the way up, mV | 627 | 593 | 561 | 498 | 419 | 363 | |
+| mean $U$, mV | 628 | 594 | 562 | 499 | 420 | 365.5 | 298 |
+| $I$, mA | 0.126 | 0.198 | 0.281 | 0.499 | 0.840 | 1.10 | 1.49 |
 
 ::: figure fig:btv-lab-read-the-slope {fig=p7-07-lab-read-the-slope width=1}
-The slope of each step against the mean current, for the simulated readings. The line meets the axis at 137 mV and rises by 61 mV for each milliampere, which gives 27 ohm. The program that made the readings used 120 mV and 30 ohm.
+The slope of each step against the mean current, for the simulated readings. The line meets the axis at 131 mV and rises by 313 mV for each milliampere, which gives 136 ohm. The program that made the readings used 120 mV and 150 ohm.
 :::
 
-The line gives $b = 137$ mV and $R_\ell = 27$ ohm. The true inputs were 120 and 30. So a scatter of one or two millivolts moves the results by more than a tenth. The two errors belong together: a line that starts too high rises too slowly.
+The line gives $b = 131$ mV and $R_\ell = 136$ ohm. The true inputs were 120 and 150. So a scatter of one or two millivolts moves the results by nearly a tenth. The two errors belong together: a line that starts too high rises too slowly.
 
-*The test.* From 279.5 mV at 50 ohm we go to 6.86 mA. The surfaces cost $137 \times \lg(6.86/5.59) = 12$ mV more, and the vinegar $27 \times 1.27 = 34$ mV. We expect 233 mV and read 228.5.
+*The test.* From 420 mV at 500 ohm we go to 1.10 mA. The surfaces cost $131 \times \lg(1.10/0.840) = 15$ mV more, and the vinegar $136 \times 0.26 = 35$ mV. We expect 370 mV and read 365.5.
 
-*Who takes the volts?* From 500 to 20 ohm the voltage falls by 334 mV. With the true inputs the vinegar takes $30 \times 7.64 = 229$ mV of it, and the surfaces take $120 \times \lg 8.53 = 112$ mV. In this range the vinegar is the larger part. But at the first group the surfaces had already taken their share: $120 \times \lg 1014 = 361$ mV since 1 µA. A logarithm takes most of its price at the beginning.
+*Who takes the volts?* From 5000 to 200 ohm the voltage falls by 330 mV. With the true inputs the vinegar takes $150 \times 1.36 = 204$ mV of it, and the surfaces take $120 \times \lg 11.8 = 129$ mV. In this range the vinegar is the larger part. But at the first group the surfaces had already taken their share: $120 \times \lg 126 = 252$ mV since 1 µA. A logarithm takes most of its price at the beginning.
 
 ## It did not work?
 
@@ -127,12 +131,13 @@ These are the causes that we expect, because no reader has sent a result yet.
 
 - **$U$ is near zero.** The strips touch each other, or a clip hangs in the vinegar.
 - **$U$ falls and falls and never stands still.** The copper uses up the dissolved oxygen near its surface, and hydrogen has to take over. Keep to one minute for each reading, and do not wait for the end.
+- **Between two of the first groups $U$ falls by far more than in the forecast.** This too can be the oxygen. It takes electrons more easily than $\ce{H+}$ does, so it goes first. But the vinegar holds little of it. We estimate that it can feed a few tenths of a milliampere (see the notes). Above that, hydrogen has to carry the rest. Our forecast has only one slow reaction, so it does not know this step. If you see one, use only the groups below it for the line, and write down where the step is.
 - **The way up is lower than the way down by more than 20 mV.** The surfaces have changed. Give both tables, and do not take the mean.
-- **33 ohm gives a lower voltage than 20.** A clip does not hold. Count the ways for the current with your finger.
+- **333 ohm gives a lower voltage than 200.** A clip does not hold. Count the ways for the current with your finger.
 - **The slopes jump up and down.** A reading of the way down was taken after ten seconds and its neighbour after two minutes. Do both ways again with a clock.
 
 ## Change one thing
 
 - Move the strips from 3 to 6 cm. Which of the two numbers should change, and which not?
 - Lift the strips until they are only half as deep. What do you expect for $b$, and what for $R_\ell$?
-- Exchange the copper strip for a second one that is not polished. Compare $U$ at 500 ohm. You compare two exchange currents, even if you cannot name them.
+- Exchange the copper strip for a second one that is not polished. Compare $U$ at 5000 ohm. You compare two exchange currents, even if you cannot name them.

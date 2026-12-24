@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-opening-fuel-cell-curve from figs/P7/p7-07-opening-fuel-cell-curve.py, function opening; fig:btv-opening-fuel-cell-curve -->
-<metadata id="m3-figure">{"name": "p7-07-opening-fuel-cell-curve", "source": "figs/P7/p7-07-opening-fuel-cell-curve.py", "function": "opening", "labels": ["fig:btv-opening-fuel-cell-curve"], "sha256": "2aea4a6bfaac212fc5f5b1c14a1be3d82d088f41f9716c9459e9a1965ec10dba", "kind": "graph", "alt": "Two panels with the same fifteen dots, voltage from 0.6 to 0.9 volts. Left, against the current density from 0 to 1.8 amperes for each square centimetre: the dots fall steeply at first and then along a nearly straight line. Right, against the same current on an axis with powers of ten: they begin nearly straight and bend down at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-opening-fuel-cell-curve", "source": "figs/P7/p7-07-opening-fuel-cell-curve.py", "function": "opening", "labels": ["fig:btv-opening-fuel-cell-curve"], "sha256": "bde8bd5b0ac46f7e5f582a432b3e62e5ef3b54b6b7f470ab5f9920a1b54bbaf1", "kind": "graph", "alt": "Two panels with the same fifteen dots, voltage from 0.6 to 0.9 volts. Left, against the current density from 0 to 1.8 amperes for each square centimetre: the dots fall steeply at first and then along a nearly straight line. Right, against the same current on an axis with powers of ten: they begin nearly straight and bend down at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

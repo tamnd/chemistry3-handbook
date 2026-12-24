@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-error-of-the-short-forms from figs/P7/p7-07-error-of-the-short-forms.py, function error; fig:btv-error-of-the-short-forms -->
-<metadata id="m3-figure">{"name": "p7-07-error-of-the-short-forms", "source": "figs/P7/p7-07-error-of-the-short-forms.py", "function": "error", "labels": ["fig:btv-error-of-the-short-forms"], "sha256": "827b5e7672dee3c19f133b152f6da9aaa2d54e79777312141350fa07644cf29e", "kind": "graph", "alt": "The error in percent against the overpotential from 0 to 120 millivolts. The error of the straight line grows from zero and passes 5 percent at 29 millivolts. The error of one exponential comes down from above and passes 5 percent at 78 millivolts. Between them both lie above 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-error-of-the-short-forms", "source": "figs/P7/p7-07-error-of-the-short-forms.py", "function": "error", "labels": ["fig:btv-error-of-the-short-forms"], "sha256": "3a1f5711273a593f492e282a1e2dbf67b5b961a0ca06cd0f439b6caa66fb12e3", "kind": "graph", "alt": "The error in percent against the overpotential from 0 to 120 millivolts. The error of the straight line grows from zero and passes 5 percent at 29 millivolts. The error of one exponential comes down from above and passes 5 percent at 78 millivolts. Between them both lie above 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

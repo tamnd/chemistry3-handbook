@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p7-07-bubbles-on-two-metals from figs/P7/p7-07-bubbles-on-two-metals.py, function bubbles; fig:btv-bubbles-on-two-metals -->
-<metadata id="m3-figure">{"name": "p7-07-bubbles-on-two-metals", "source": "figs/P7/p7-07-bubbles-on-two-metals.py", "function": "bubbles", "labels": ["fig:btv-bubbles-on-two-metals"], "sha256": "3bbf1df5a5db6b864ec1a751d06fbfa5a246c489a17b096f542eefbb18cd28d4", "kind": "drawing", "alt": "Two glasses with the same acid and one metal wire in each, both at minus 0.12 volts. On platinum many bubbles rise, and the current is about 8 milliamperes for each square centimetre. On lead nothing is to be seen, and the current is ten to the power of minus 8 milliamperes."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-bubbles-on-two-metals", "source": "figs/P7/p7-07-bubbles-on-two-metals.py", "function": "bubbles", "labels": ["fig:btv-bubbles-on-two-metals"], "sha256": "4baa9166a9bc338cc28d7e3c5cf6c2b0caad642510b4406fdca7b12b958df7c6", "kind": "drawing", "alt": "Two glasses with the same acid and one metal wire in each, both at minus 0.12 volts. On platinum many bubbles rise, and the current is about 8 milliamperes for each square centimetre. On lead nothing is to be seen, and the current is ten to the power of minus 8 milliamperes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
