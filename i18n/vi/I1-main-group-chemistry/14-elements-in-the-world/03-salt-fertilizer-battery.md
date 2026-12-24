@@ -51,7 +51,7 @@ Bên trái: loài người, vẽ thành ba mươi cái đầu, và phần sống
 ::: misconception mis:cri-natural (Cái gì từ thiên nhiên thì vô hại)
 *"Phân chuồng là đồ tự nhiên, nên nó không hại gì cho hồ. Chỉ phân bón từ nhà máy mới hại."*
 
-Một ion nitrate từ phân chuồng và một ion nitrate từ bao phân bón là cùng một ion. Cái hồ không phân biệt được, và tảo cũng không. Cái khác nhau là trong đống phân còn có gì nữa, và các ion ra nhanh đến mức nào. Một nguyên tử không nhớ gì về nơi nó đã đến từ đó (@sec:cri-not-used-up). Trong một nghiên cứu ở Thuỵ Sĩ, nhiều người coi các chất tự nhiên là vô hại và các chất tổng hợp là có hại [@saleh2019].
+Một ion nitrate từ phân chuồng và một ion nitrate từ bao phân bón là cùng một ion. Cái hồ không phân biệt được, và tảo cũng không. Cái khác nhau là trong đống phân còn có gì nữa, và các ion ra nhanh đến mức nào. Một nguyên tử không nhớ mình từ đâu đến (@sec:cri-not-used-up). Trong một nghiên cứu ở Thuỵ Sĩ, nhiều người coi các chất tự nhiên là vô hại và các chất tổng hợp là có hại [@saleh2019].
 :::
 
 Phân bón cũng cần được cất giữ cẩn thận. Ammonium nitrate là một trong số đó, và đã có những kho chứa nó phát nổ, nên ở nhiều nước luật quy định cách giữ nó.

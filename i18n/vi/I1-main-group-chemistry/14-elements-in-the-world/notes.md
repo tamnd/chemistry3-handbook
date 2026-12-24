@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Chữ *trọng yếu* dành cho một nguyên liệu còn non trẻ, và nó đến từ những nhà nước và quân đội sợ bị cắt nguồn. Câu hỏi đằng sau nó thì cũ. Phương pháp với nhiều trục và trọng số bằng nhau là của nhóm Thomas Graedel, và các con số trong bài báo của họ dành cho năm 2008 [@graedel2015]. Từ đó đến nay vài chỗ trên bản đồ của họ đã thay đổi, và chúng tôi không nhắc lại chúng ở đây.
+Chữ *trọng yếu* dành cho một nguyên liệu còn mới, và nó đến từ những nhà nước và quân đội sợ bị cắt nguồn. Câu hỏi đằng sau nó thì cũ. Phương pháp với nhiều trục và trọng số bằng nhau là của nhóm Thomas Graedel, và các con số trong bài báo của họ dành cho năm 2008 [@graedel2015]. Từ đó đến nay vài chỗ trên bản đồ của họ đã thay đổi, và chúng tôi không nhắc lại chúng ở đây.
 
 Nhiều cuốn sách kể chuyện iodine trong muối như một thành công, và đúng là như thế. Bài báo mà chúng tôi theo nói về Hoa Kỳ [@leung2012]. Các nước khác có câu chuyện riêng của mình, với những ngày tháng khác và những con người khác.
 
