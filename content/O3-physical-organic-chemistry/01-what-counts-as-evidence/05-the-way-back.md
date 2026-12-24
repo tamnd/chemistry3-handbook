@@ -49,7 +49,7 @@ In 1938 Irving Roberts and Harold Urey made this kind of experiment with benzoic
 
 ## Where the law stops {#sec:evi-where-it-stops}
 
-Three limits belong to it, and each of them has been forgotten in print.
+Three limits belong to it, and each of them is easy to forget.
 
 - *One mixture, one temperature.* An ester is cut in base and made in acid. These are two flasks, and the law does not tie them together.
 - *Many roads are allowed.* A reaction may use ten passes at once. The law only says that each of them carries the same number both ways.
@@ -71,7 +71,7 @@ The witnesses of this volume. A higher step asks a finer question. No step is th
 | entropy and volume of activation | a loose pass if both are clearly negative, a tight one if both are clearly positive | a single structure; the solvent has its share | 6 |
 | slope for a row of substituents | the wrong sign of charge | how much charge, without a scale | 7 |
 | isotope effect of 6 or 7 | a slow step that leaves this bond whole | that the effect of 1 means "no break" | 8 |
-| ratio of two products | nothing about shapes, if the shapes change fast | which shape is common | 9 |
+| ratio of two products | two passes of equal height, if the ratio is far from 1 | which shape is common, if the shapes change fast | 9 |
 
 The second row needs a word. A marked atom rules out that *another* bond than the one you found has broken.
 
@@ -79,8 +79,10 @@ The second row needs a word. A marked atom rules out that *another* bond than th
 
 Put it all together for the ester on the desk. In @fig:evi-decision-tree you answer three questions, one after another, and watch what is left. Try the other order as well. The same models die, and some orders need fewer days.
 
+The tree has a rule: each model claims that nothing else goes on beside it. Without this rule a mark that is lost would not rule out a single step, because the exchange could be a dead end beside it (@sec:evi-mark-silent). And look at the answer "no" at the third question. It leaves A1 and A2, so it rules out nothing that the first two questions had left. A middle that always goes forward gives no mark back.
+
 ::: figure fig:evi-decision-tree {fig=o3-01-decision-tree width=1 interactive=decision-tree}
-Three questions to an ester and hydroxide, and four models. A question is a day in the laboratory. The word on each line is an answer, and the letters are the models that it leaves.
+Three questions to an ester and hydroxide, and four models. A question is a day in the laboratory. The word on each line is an answer, and the letters are the models that it leaves. Each model claims that nothing else goes on beside it.
 :::
 
 ::: figure fig:evi-check-back-the-same-way {fig=o3-01-check-back-the-same-way width=1}

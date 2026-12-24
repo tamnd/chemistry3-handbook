@@ -6,9 +6,9 @@ title: Notes
 
 Most numbers of this chapter are model numbers, and the text says so where they stand. These are from sources: the rate constant of ethyl benzoate [@roberts1977], the share of heavy oxygen in nature [@nistisotopes2015], and the density of water in the sum with 55.3 mol. The factor 3200 in @fig:evi-same-pass-both-ways is $e^{20000/(8.314 \times 298)}$.
 
-What the heavy oxygen showed we have from a page of James Ashenhurst [@ashenhurst2022] and from the slides of a course at Columbia University [@columbiaacyl2026]. Of the old papers we have read only the titles [@polanyi1934; @roberts1938; @bender1951]. The crossover test and the two dates of @sec:evi-same-pass are from two articles of Wikipedia [@wikipediacrossover2026; @wikipediamicroscopic2026]. If you have a library near you, look up one of the papers, and see if we have told it well.
+What the heavy oxygen showed we have from a page of James Ashenhurst [@ashenhurst2022] and from the slides of a course at Columbia University [@columbiaacyl2026]. Of the old papers we have read only the titles [@polanyi1934; @roberts1938; @bender1951]. The real case of the crossover test is from the thesis of John Stephenson, who tells what Hurd and Schmerling found [@stephenson1960]. Of their paper we have read only the title [@hurd1937]. What the test is called and what each case foretells we compared with an article of Wikipedia, and the two dates of @sec:evi-same-pass are from another one [@wikipediacrossover2026; @wikipediamicroscopic2026]. If you have a library near you, look up one of the papers, and see if we have told it well.
 
-We do not know a report of the test with heavy water in @sec:evi-mark-silent. In the card game its result is marked with an *m*.
+We have not found a report of the test with heavy water in @sec:evi-mark-silent that we could open. A paper of 1996 is near to it: by its title it tells how hard it is to take this proton from ethyl ethanoate in water [@amyes1996]. We have read no more than the title. In the card game its result is marked with an *m*.
 
 ## A word about words
 

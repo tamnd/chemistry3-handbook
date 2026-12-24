@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure o3-01-decision-tree from figs/O3/o3-01-decision-tree.py, function decision_tree; fig:evi-decision-tree -->
-<metadata id="m3-figure">{"name": "o3-01-decision-tree", "source": "figs/O3/o3-01-decision-tree.py", "function": "decision_tree", "labels": ["fig:evi-decision-tree"], "sha256": "b3013024d765878b84d30a157710a020cfb27ddc4954f70a44dfb5363d3feca2", "kind": "drawing", "alt": "Three questions, one under the other. Is the mark beside the ethyl group in the alcohol at the end? No leaves B. Yes leaves A1, A2 and C and leads to the second question. Is an ester without an H beside its C=O cut too? No leaves C. Yes leaves A1 and A2 and leads to the third one. Has the ester that is left over lost the mark in its C=O? No leaves A2. Yes leaves A1."}</metadata>
+<metadata id="m3-figure">{"name": "o3-01-decision-tree", "source": "figs/O3/o3-01-decision-tree.py", "function": "decision_tree", "labels": ["fig:evi-decision-tree"], "sha256": "a70569777990900550655317cba6e2b3d63cbdea341a20d817e0253f9a2de268", "kind": "drawing", "alt": "Three questions, one under the other. Is the mark beside the ethyl group in the alcohol at the end? No leaves B. Yes leaves A1, A2 and C and leads to the second question. Is an ester without an H beside its C=O cut too? No leaves C. Yes leaves A1 and A2 and leads to the third one. Has the ester that is left over lost the mark in its C=O? No leaves both A1 and A2. Yes leaves A1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,6 +156,7 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 217.65 -177.37 L 267.34 -177.37 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.68 0 L 1.37 0.85 L 2.14 0 L 1.37 -0.85 Z M 3.68 0 " transform="matrix(0.997, 0, 0, -0.997, 262.972, 179.379)"/>
 <path fill="#e6e9f3" stroke-width="1.196" stroke="#4c5fa8" stroke-miterlimit="10" d="M 293.56 -177.37 C 293.56 -172.23 289.35 -168.07 284.15 -168.07 C 278.95 -168.07 274.74 -172.23 274.74 -177.37 C 274.74 -182.5 278.95 -186.66 284.15 -186.66 C 289.35 -186.66 293.56 -182.5 293.56 -177.37 Z M 293.56 -177.37 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
+<path fill="#e6e9f3" stroke-width="1.196" stroke="#4c5fa8" stroke-miterlimit="10" d="M 317.09 -177.37 C 317.09 -172.23 312.87 -168.07 307.68 -168.07 C 302.48 -168.07 298.26 -172.23 298.26 -177.37 C 298.26 -182.5 302.48 -186.66 307.68 -186.66 C 312.87 -186.66 317.09 -182.5 317.09 -177.37 Z M 317.09 -177.37 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 115.15 -196.5 L 115.15 -209.96 " transform="matrix(0.997, 0, 0, -0.997, -1.622, 2.549)"/>
 <path fill="#1f2328" stroke-width="0.825" stroke="#1f2328" stroke-miterlimit="10" d="M 3.67 0 L 1.37 0.84 L 2.15 0 L 1.37 -0.85 Z M 3.67 0 " transform="matrix(0, 0.997, 0.997, 0, 113.175, 209.942)"/>
 <path fill="#e6e9f3" d="M 143.27 213.46 C 143.27 208.34 139.07 204.19 133.89 204.19 C 128.71 204.19 124.51 208.34 124.51 213.46 C 124.51 218.58 128.71 222.73 133.89 222.73 C 139.07 222.73 143.27 218.58 143.27 213.46 Z M 143.27 213.46 "/>
@@ -478,7 +479,11 @@
 </g>
 <g fill="#4c5fa8">
 <use xlink:href="#glyph-0-24" x="276.484" y="181.564"/>
-<use xlink:href="#glyph-0-26" x="282.697" y="181.564"/>
+<use xlink:href="#glyph-0-25" x="282.697" y="181.564"/>
+</g>
+<g fill="#4c5fa8">
+<use xlink:href="#glyph-0-24" x="299.941" y="181.564"/>
+<use xlink:href="#glyph-0-26" x="306.154" y="181.564"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-12" x="93.933" y="210.193"/>

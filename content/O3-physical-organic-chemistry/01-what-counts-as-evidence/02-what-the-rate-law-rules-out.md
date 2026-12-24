@@ -16,10 +16,12 @@ From a law to a crowd on the pass. The law names the members, one A and one B. I
 :::
 
 ::: law law:evi-composition (The rate law gives the atoms on the pass) {evidence=lab:ste-counters lean="none: a statement about nature, for a reaction with one slow pass and with steps before it that are fast"}
-When one pass is slow and every step before it is fast in both directions, the rate law tells which atoms are together on this pass. A species with the order 1 brings its atoms once, with the order 2 twice. A species with the order −1 has *left* before the pass, and its atoms are missing there. The solvent does not appear in the law.
+When one pass is slow and every step before it is fast in both directions, the rate law tells which atoms are together on this pass, as long as nearly all of each partner is still free. A species with the order 1 brings its atoms once, with the order 2 twice. A species with the order −1 has *left* before the pass, and its atoms are missing there. The solvent does not appear in the law.
 :::
 
 The order −1 surprises many readers. Suppose that A gives off a particle X in a fast step and that the rest goes over the pass. If you add X, less of the rest is there, and the rate falls. The law is $r = k[\mathrm{A}]/[\mathrm{X}]$. Take the atoms of A, take away those of X, and you have the crowd on the pass. You will use this in Chapter 5.
+
+Why must the partners be free? The law counts from the form in which most of a substance is. Suppose that nearly all of A already sits in a species together with B. More B can then do nothing, and the rate stops following it. The atoms of B are on the pass all the same, because they came along with A.
 
 So the law kills every mechanism with another crowd on its slow pass. That can be a large catch.
 
@@ -43,7 +45,7 @@ The rate against the concentration of a substance A in water, computed for two m
 
 The law for a step with water would be $r = k_2[\mathrm{A}][\ce{H2O}]$. With a concentration that does not change, you only ever see the product $k_2[\ce{H2O}]$, and you call it $k$. You cannot tell it from the $k$ of a step without water. Even two molecules of water, or ten, would not show.
 
-Now go back to the four sentences of the prediction. "C has nothing to do with the reaction" is not safe, because C may come in after the slow pass. "C is not a part of the product" fails for the same reason. "C is not needed" fails, too: without C the last step may have no partner, and the reaction stops with something else. The third sentence is the safe one, and even it needs an addition: *in the range that you tried*. A witness speaks about what he has seen.
+Now go back to the four sentences of the prediction. "C has nothing to do with the reaction" is not safe, because C may come in after the slow pass. "C is not a part of the product" fails for the same reason. "C is not needed" fails, too: without C the last step may have no partner, and the reaction stops with something else. The third sentence is the safe one, and it leans on something that stood in front of it: nearly all of A and B is free. If most of A already sat in a species with C, more C would change nothing either, and C would be on the pass. Even then it needs an addition: *in the range that you tried*. A witness speaks about what he has seen.
 
 ## Three ways to one law {#sec:evi-three-ways}
 

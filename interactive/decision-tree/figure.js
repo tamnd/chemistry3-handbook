@@ -3,7 +3,7 @@
 chbFigure("decision-tree", (function () {
   var W = 480, H = 292, NAMES = ["A1", "A2", "B", "C"], INKS = ["#4C5FA8", "#4C5FA8", "#8A6A2B", "#6B4E8A"], RED = "#BE123C";
   // LEAVES[question][answer - 1]: 1 for each model that agrees; answer 1 is yes and 2 is no
-  var LEAVES = [[[1, 1, 0, 1], [0, 0, 1, 0]], [[1, 1, 1, 0], [0, 0, 0, 1]], [[1, 0, 0, 0], [0, 1, 1, 1]]];
+  var LEAVES = [[[1, 1, 0, 1], [0, 0, 1, 0]], [[1, 1, 1, 0], [0, 0, 0, 1]], [[1, 0, 0, 0], [1, 1, 1, 1]]];
   var EN = [["Mark beside the ethyl group:", "is it in the alcohol at the end?"], ["An ester without an H beside its C=O:", "is it cut too?"], ["Mark in the C=O: has the ester", "that is left over lost a part of it?"]];
   var VI = [["Đánh dấu cạnh nhóm ethyl:", "cuối cùng dấu có ở alcohol không?"], ["Ester không có H cạnh C=O:", "có bị cắt không?"], ["Đánh dấu ở C=O: ester còn lại", "có mất một phần dấu không?"]];
   function ink(kind, hex) { return 'style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }

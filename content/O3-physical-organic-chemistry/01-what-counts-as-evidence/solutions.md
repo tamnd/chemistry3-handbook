@@ -36,7 +36,7 @@ title: Solutions
 1. The first pair and the third one. In the second pair the way there has two passes and the way back has another one, so that is a loop.
 2. 70 and 85 kJ/mol. The first one is the main way in both directions.
 3. No. These are two mixtures, and the law holds for one.
-4. The one about the ester that is left over. It is the only one that can hurt A2, and it hurts B and C as well.
+4. The one about the ester that is left over. With the answer "yes" it rules out A2, B and C at once. It is a risk, too: with "no" you have ruled out nothing on this day.
 :::
 
 ## First steps
@@ -159,7 +159,9 @@ One solution: A turns into another form $\mathrm{A}'$ and back, fast, and there 
 ::: solution exr:evi-a-fourth-mechanism
 *(a)* The balance gives $[\mathrm{A}'] = K[\mathrm{A}]$, and the slow step gives $r = k_2[\mathrm{A}'][\mathrm{B}] = k_2K[\mathrm{A}][\mathrm{B}]$. The profile has a low pass, a valley that lies higher than the beginning, and then a high pass. *(b)* A has only changed its shape, so the atoms are those of one A and one B, as the law says.
 
-*(c)* With a great deal of B, every $\mathrm{A}'$ is caught at once. Then the step from A to $\mathrm{A}'$ is the slow one, and the rate no longer follows B. It is flat, and its height is the rate of that first step. A single step forbids this.
+*(c)* With a great deal of B, every $\mathrm{A}'$ is caught at once. Then the step from A to $\mathrm{A}'$ is the slow one, and the rate no longer follows B. It gets flat, and its height is the rate of that first step. So the model forbids each rate *above* this height. A single step allows it, because there the rate grows with B without an end.
+
+The other two get flat as well, but for another reason. In them much B takes nearly all of A into the species I or D, which has the atoms of both. The fourth model forbids that such a species piles up. Here A stays as it was, and it only waits for its change of shape. So look at what is in the flask while the rate is flat.
 
 *(d)* Put a second shape $\mathrm{A}''$ before the first one, then a third, and so on. Each time the law stays, and only the constant has one factor more. So the list has no end, and "the only mechanism" cannot follow from this law. What you can say: "of those that we have thought of, this one is left".
 :::
@@ -195,7 +197,7 @@ After the crossing out only the valley of the computer is left, and it is the re
 
 *(d)* It is a reason to test the simple model first. It is no result. Nature has not signed anything.
 
-*(e)* For example: "Both mechanisms explain the orders and the products. Only one of them allows the reactant to exchange an atom before it reacts. We ask both groups to mark this atom, to stop halfway and to look at the reactant that is left. If the mark is lost, the single step falls. If it stays, the middle does not turn back." That is 60 words. The last sentence is careful: a middle that always goes forward would leave the mark in its place, too.
+*(e)* For example: "Both mechanisms explain the orders and the products. Only the middle can exchange an atom with the water. We ask both groups to mark this atom, to stop halfway and to look at the reactant that is left. If the mark is lost, a single step by itself falls. If it stays, a middle does not turn back." That is 58 words. Two places are careful. The words "by itself": the exchange could be a dead end beside a single step, and this would be a new model. And the last sentence: a middle that always goes forward would leave the mark in its place, too.
 :::
 
 ::: hint exr:evi-the-next-experiment
@@ -243,7 +245,7 @@ For each sentence ask what your colleague would say if the result were the oppos
 ::: solution exr:evi-forbids-nothing
 *(b)* For example: (1) "The way is the one with the lowest pass, and by our numbers this is way A at 25 °C." Now a mark can hurt it. (2) "There is a middle, and it turns back at least once in ten times." (3) "The share of way B grows in the order of these three esters."
 
-*(c)* A middle that turns back can lose or exchange something. Mark an atom that can leave from it, stop halfway and look at the reactant that is left. You never see the middle, but you see what it has done.
+*(c)* A middle that turns back can lose or exchange something. Mark an atom that can leave from it, stop halfway and look at the reactant that is left. You never see the middle, but you see what it has done. Then ask one question more: does the product come from this middle, or is it a dead end beside the way? For that you have to look at the start (@sec:evi-which-test).
 
 *(d)* No. "The reaction takes the way that is best" can be true. But it would also be true if everything were otherwise, and so you learn nothing from it.
 :::

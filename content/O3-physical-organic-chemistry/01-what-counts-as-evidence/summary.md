@@ -17,7 +17,7 @@ The card of the volume. Cut nothing out, but copy it to the first page of your n
 - *A marked atom* tells which bond broke, if a control shows that the mark stays quiet (@def:evi-labelling and @sec:evi-which-bond).
 - *A crossover test* tells if two halves have been apart. By chance half of the products are mixed (@def:evi-crossover and @ex:evi-statistical-pairs).
 - *The way back* goes over the same pass, for one mixture at one temperature (@law:evi-way-back and @sec:evi-where-it-stops).
-- *For ethyl ethanoate and hydroxide* model A1 is left: in, stay, and then out (@sec:evi-tree).
+- *For ethyl ethanoate and hydroxide* model A1 is left: in, stay, and then out. This holds if nothing else goes on beside it (@sec:evi-mark-silent and @sec:evi-tree).
 
 ## The signs and the formulas
 

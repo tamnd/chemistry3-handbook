@@ -45,7 +45,7 @@ These are the answers. For question 1 it is $r = k[\mathrm{A}][\mathrm{B}]$, bec
 
 ## Predict
 
-A reaction has the rate law $r = k[\mathrm{A}][\mathrm{B}]$. You add ten times as much of a third substance C, and the rate stays the same. Which of these four sentences is safe?
+A reaction has the rate law $r = k[\mathrm{A}][\mathrm{B}]$. Nearly all of A and of B is still free in the flask. You add ten times as much of a third substance C, and the rate stays the same. Which of these four sentences is safe?
 
 - C has nothing to do with the reaction.
 - C is not a part of the product.

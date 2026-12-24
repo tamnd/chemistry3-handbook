@@ -42,7 +42,7 @@ And why in *one* flask? In two flasks nobody could meet a stranger, so the answe
 What each model foretells for equal amounts of the two reactants. The mixed bar in the middle decides. Computed from chance only.
 :::
 
-A real case. In some ethers of phenol an allyl group, $\ce{CH2=CHCH2}$, moves from the oxygen atom to the ring. Does it swim? Two such ethers with different halves were together in one flask, and only the products without mixing were found [@wikipediacrossover2026]. The way with two free parts is ruled out.
+A real case. In some ethers of phenol an allyl group, $\ce{CH2=CHCH2}$, moves from the oxygen atom to the ring. Does it swim? In 1937 Charles Hurd and Louis Schmerling had two such ethers with different halves together in one flask. The product that only a mixing could give was not there [@hurd1937; @stephenson1960]. The way with two free parts is ruled out. (We could not open their paper. A thesis from Oregon of 1960 tells the result.)
 
 In such a test the sign is often a small group at a place that does not take part, and not a heavier isotope. That is a larger change, so it needs a control: does the small group leave the reaction as it was? Somebody has to compare the rates of the two reactants. If one is much faster, its halves are gone before the others come, and few can mix even if all of them swim.
 

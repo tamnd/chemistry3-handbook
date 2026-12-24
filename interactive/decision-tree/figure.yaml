@@ -31,15 +31,16 @@ say:
     en: "Nothing is asked yet. All four models give the same products and the same rate law."
     vi: "Chưa hỏi gì. Cả bốn mô hình cho cùng sản phẩm và cùng định luật tốc độ."
   several:
-    en: "More than one model is left. Ask on."
-    vi: "Còn hơn một mô hình. Hãy hỏi tiếp."
+    en: "More than one model is left. You need another question."
+    vi: "Còn hơn một mô hình. Bạn cần thêm một câu hỏi khác."
   single:
     en: "One model is left. That is not a proof: there can be models that nobody has written down."
     vi: "Còn một mô hình. Đó không phải là chứng minh: có thể còn những mô hình chưa ai viết ra."
   nobody:
     en: "All four are ruled out. Then you need a fifth model, or one of the answers is wrong."
     vi: "Cả bốn đều bị loại. Khi đó bạn cần mô hình thứ năm, hoặc có câu trả lời sai."
-# By hand from the table of Section "What it forbids": yes, yes, yes leaves A1. The answers of the sources are yes three times.
+# By hand from the table of Section "What it forbids": yes, yes, yes leaves A1. Each model claims that nothing else goes on beside it. "No" at the third question rules
+# out nothing: a middle that always goes forward gives no mark back. The answers of the sources are yes three times.
 checks:
   - in: {ethyl: 0, cousin: 0, leftover: 0}
     out: {count: 4, asked: 0, say: start}
@@ -51,5 +52,9 @@ checks:
     out: {count: 1, asked: 3, say: single}
   - in: {ethyl: 0, cousin: 0, leftover: 1}
     out: {count: 1, asked: 1, say: single}
+  - in: {ethyl: 0, cousin: 0, leftover: 2}
+    out: {count: 4, asked: 1, say: several}
+  - in: {ethyl: 1, cousin: 1, leftover: 2}
+    out: {count: 2, asked: 3, say: several}
   - in: {ethyl: 2, cousin: 2, leftover: 0}
     out: {count: 0, asked: 2, say: nobody}

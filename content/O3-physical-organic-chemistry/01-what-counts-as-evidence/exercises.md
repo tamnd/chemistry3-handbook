@@ -121,7 +121,7 @@ Three substances turn into each other in a ring: A and B, B and C, C and A, each
 
 - *(a)* Find a fourth one, derive its law, and draw its profile.
 - *(b)* What is on its slow pass? Check it with @law:evi-composition.
-- *(c)* What does it forbid that the other three allow?
+- *(c)* Now there is a great deal of B. What does your model forbid that the one step allows? And what does it forbid that the other two allow?
 - *(d)* Show that there is no end to the list. What follows for the sentence "this is the only mechanism that agrees with the data"?
 :::
 

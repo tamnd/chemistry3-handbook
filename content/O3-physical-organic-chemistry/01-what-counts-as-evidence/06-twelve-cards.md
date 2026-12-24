@@ -21,6 +21,8 @@ You need two sheets of paper and a pencil, and half an hour. It is better with t
 - **B.** Hydroxide comes to the $\ce{CH2}$ from behind, and the ion of the acid leaves.
 - **C.** Hydroxide takes a proton from the $\ce{CH3}$. The group leaves, and then $\ce{H2O}$ is taken up.
 
+A rule of the game: each model claims that nothing else goes on beside it. "One step, and a dead end next to it" is not among the four.
+
 ::: figure fig:evi-lab-cards-of-evidence {fig=o3-01-lab-cards-of-evidence width=1}
 The sheet. One row for each card: its number, the letters that are still in the game, and the question that you want to ask next. The first row is filled in as an example.
 :::
@@ -50,7 +52,7 @@ Cover this table with a sheet of paper when you play without a partner. An *r* m
 | 5 | The ester had heavy oxygen beside the ethyl group. It is in the ethanol. | r |
 | 6 | Ethyl benzoate, with no H beside its C=O, is cut by hydroxide too. | r |
 | 7 | The ester had heavy oxygen in the C=O. Ester that was left over had lost a part of it. | r |
-| 8 | The alcohol of the ester was a left-handed one. It is as left-handed at the end. | m |
+| 8 | An ester with a left-handed alcohol was cut. The alcohol is as left-handed at the end. | m |
 | 9 | A bulky group beside the C=O makes the reaction slower. | m |
 | 10 | In heavy water, the ester that is left over has no D in its $\ce{CH3}$. | m |
 | 11 | The pink colour of the indicator fades. | m |
@@ -67,7 +69,7 @@ Do not read on before you have played.
 | 1, 2, 3, 11 | none | all four models foretell it |
 | 4, 5, 8 | B | in B the bond between O and $\ce{CH2}$ breaks, and the carbon atom is turned inside out |
 | 6 | C | C needs the H; the verdict is taken over from a relative |
-| 7 | A2, B, C | only A1 has something that comes in and goes out again |
+| 7 | A2, B, C | only A1 has something that comes in and goes out again, and by the rule of the game nothing stands beside a model |
 | 9 | none | it speaks against B, but without a number it is a hint and no verdict |
 | 10 | C | in C the proton comes and goes all the time |
 | 12 | none | a computation is a model too, and its valley can be too shallow or not there at all |
@@ -86,6 +88,6 @@ Play once more, and leave card 7 in the box. How far do you get? You need two ca
 The end of the second game. Two models are left, and the line below them is for you.
 :::
 
-Fill in the last line of @fig:evi-lab-two-left: *what would you measure, and what does each of the two models forbid?* Do not write "more data". If you find it hard, look at what card 7 did: it asked for something that a middle can do, and a single step cannot.
+Fill in the last line of @fig:evi-lab-two-left: *what would you measure, and what does each of the two models forbid?* Do not write "more data". If you find it hard, look at what card 7 did: it asked for something that a middle can do, and a single step by itself cannot.
 
 *What does this lab leave out?* Real witnesses can be wrong. In the game each card is true, and in a laboratory you pay for each of them twice, once for the result and once for its control.
