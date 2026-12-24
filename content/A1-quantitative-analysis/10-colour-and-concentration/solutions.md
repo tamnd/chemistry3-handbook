@@ -139,7 +139,7 @@ For @exr:bee-two-dyes. Each reading by itself allows all mixtures on a line. The
 ::: solution exr:bee-dichromate-share
 1. Each unit of the salt has two atoms of chromium: $2 \cdot 0.100713/294.185 = 6.847 \times 10^{-4}$ mol.
 2. Each $\ce{Cr2O7^2-}$ holds two of them, so $h + 2Kh^2 = 6.847 \times 10^{-4}$. The positive solution of this quadratic equation is
-$$ h = \frac{-1 + \sqrt{1 + 8 \cdot 32.9 \cdot 6.847 \times 10^{-4}}}{4 \cdot 32.9} = 6.563 \times 10^{-4} \text{ mol/kg} . $$
+$$ h = \frac{-1 + \sqrt{1 + 8 \cdot \qty{32.9}{} \cdot \qty{6.847}{} \times 10^{-4}}}{4 \cdot \qty{32.9}{}} = \qty{6.563}{} \times 10^{-4} \text{ mol/kg} . $$
 3. $1 - 6.563/6.847 = 4.1$ percent. For the weakest solution the chromium is $1.372 \times 10^{-4}$ mol/kg, $h = 1.360 \times 10^{-4}$, and the share is 0.89 percent. The report has 4.23 and 0.90.
 4. The share is $2Kh^2$ divided by the total. As long as $h$ is nearly the total, the share grows as the concentration does. Here it grows 4.7 times, because at the strong end $h$ begins to fall behind.
 :::

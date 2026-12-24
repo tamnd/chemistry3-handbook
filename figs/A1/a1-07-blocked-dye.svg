@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="162.07pt" viewBox="0 0 365.4 162.07">
 <!-- figure a1-07-blocked-dye from figs/A1/a1-07-blocked-dye.py, function blocked; fig:edt-blocked -->
-<metadata id="m3-figure">{"name": "a1-07-blocked-dye", "source": "figs/A1/a1-07-blocked-dye.py", "function": "blocked", "labels": ["fig:edt-blocked"], "sha256": "8e86fb57d5602a491b72ba0c6ccc19d177fa0578ec5827e61d3ec4cb5d17c3f5", "kind": "particles", "alt": "Two flasks after the end. Left, a blue flask: six closed claws, four free claws and three molecules of dye without a metal. Right, a red flask: six closed claws, four free claws, and three molecules of dye that hold another metal."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-blocked-dye", "source": "figs/A1/a1-07-blocked-dye.py", "function": "blocked", "labels": ["fig:edt-blocked"], "sha256": "08ff08121637ee75573550a80d62e5b94b14691979e6b34bb79624572d7b3d84", "kind": "particles", "alt": "Two flasks after the end. Left, a blue flask: six closed claws, four free claws and three molecules of dye without a metal. Right, a red flask: six closed claws, four free claws, and three molecules of dye that hold another metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -87,10 +87,10 @@
 <path clip-rule="nonzero" d="M 2.73 117 L 44 117 L 44 159.17 L 2.73 159.17 Z M 2.73 117 "/>
 </clipPath>
 <clipPath id="clip-7">
-<path clip-rule="nonzero" d="M 99 112 L 169 112 L 169 159.17 L 99 159.17 Z M 99 112 "/>
+<path clip-rule="nonzero" d="M 92 112 L 162 112 L 162 159.17 L 92 159.17 Z M 92 112 "/>
 </clipPath>
 <clipPath id="clip-8">
-<path clip-rule="nonzero" d="M 189 131 L 222 131 L 222 159.17 L 189 159.17 Z M 189 131 "/>
+<path clip-rule="nonzero" d="M 176 131 L 208 131 L 208 159.17 L 176 159.17 Z M 176 131 "/>
 </clipPath>
 <clipPath id="clip-9">
 <path clip-rule="nonzero" d="M 240 131 L 272 131 L 272 159.17 L 240 159.17 Z M 240 131 "/>
@@ -168,11 +168,11 @@
 <path fill="none" stroke-width="1.893" stroke="#0f6868" stroke-miterlimit="10" d="M 18.09 -145.68 C 18.09 -143.79 16.58 -142.27 14.71 -142.27 C 12.85 -142.27 11.34 -143.79 11.34 -145.68 C 11.34 -147.55 12.85 -149.07 14.71 -149.07 C 16.58 -149.07 18.09 -147.55 18.09 -145.68 Z M 18.09 -145.68 " transform="matrix(0.994, 0, 0, -0.994, -0.685, 2.542)"/>
 </g>
 <g clip-path="url(#clip-7)">
-<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 134.45 -138.99 L 133.32 -139.21 L 132.21 -139.64 L 131.22 -140.23 L 130.34 -140.97 L 129.63 -141.88 L 129.03 -142.89 L 128.67 -144 L 128.47 -145.13 L 128.47 -146.3 L 128.69 -147.43 L 129.09 -148.54 L 129.66 -149.53 L 130.43 -150.44 L 131.3 -151.17 L 132.32 -151.77 L 133.4 -152.17 L 134.53 -152.36 L 135.7 -152.36 L 136.83 -152.17 L 137.94 -151.77 L 138.93 -151.2 L 139.83 -150.47 L 140.57 -149.59 L 141.17 -148.6 L 141.59 -147.49 L 141.79 -146.36 L 141.82 -145.19 L 141.62 -144.03 L 141.25 -142.95 " transform="matrix(0.994, 0, 0, -0.994, -0.685, 2.542)"/>
+<path fill="none" stroke-width="1.993" stroke="#b45309" stroke-miterlimit="10" d="M 127.76 -138.99 L 126.63 -139.21 L 125.52 -139.64 L 124.53 -140.23 L 123.65 -140.97 L 122.91 -141.88 L 122.34 -142.89 L 121.97 -144 L 121.78 -145.13 L 121.78 -146.3 L 122.01 -147.43 L 122.4 -148.54 L 122.97 -149.53 L 123.73 -150.44 L 124.61 -151.17 L 125.6 -151.77 L 126.71 -152.17 L 127.84 -152.36 L 129.01 -152.36 L 130.14 -152.17 L 131.25 -151.77 L 132.24 -151.2 L 133.14 -150.47 L 133.88 -149.59 L 134.48 -148.6 L 134.9 -147.49 L 135.1 -146.36 L 135.13 -145.19 L 134.93 -144.03 L 134.56 -142.95 " transform="matrix(0.994, 0, 0, -0.994, -0.685, 2.542)"/>
 </g>
-<path fill="#2456c8" d="M 199.68 147.39 L 205.55 153.25 L 211.38 147.39 L 205.55 141.5 Z M 199.68 147.39 "/>
+<path fill="#2456c8" d="M 186.38 147.39 L 192.24 153.25 L 198.07 147.39 L 192.24 141.5 Z M 186.38 147.39 "/>
 <g clip-path="url(#clip-8)">
-<path fill="none" stroke-width="0.697" stroke="#1f2937" stroke-miterlimit="10" d="M 201.52 -145.68 L 207.42 -151.57 L 213.28 -145.68 L 207.42 -139.75 Z M 201.52 -145.68 " transform="matrix(0.994, 0, 0, -0.994, -0.685, 2.542)"/>
+<path fill="none" stroke-width="0.697" stroke="#1f2937" stroke-miterlimit="10" d="M 188.14 -145.68 L 194.03 -151.57 L 199.9 -145.68 L 194.03 -139.75 Z M 188.14 -145.68 " transform="matrix(0.994, 0, 0, -0.994, -0.685, 2.542)"/>
 </g>
 <path fill="#b0204c" d="M 250.25 147.39 L 256.11 153.25 L 261.94 147.39 L 256.11 141.5 Z M 250.25 147.39 "/>
 <g clip-path="url(#clip-9)">
@@ -260,27 +260,27 @@
 <use xlink:href="#glyph-0-17" x="96.567" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-18" x="146.011" y="149.564"/>
-<use xlink:href="#glyph-0-19" x="148.775" y="149.564"/>
+<use xlink:href="#glyph-0-18" x="139.359" y="149.564"/>
+<use xlink:href="#glyph-0-19" x="142.123" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="152.029" y="149.564"/>
+<use xlink:href="#glyph-0-2" x="145.377" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="156.068" y="149.564"/>
+<use xlink:href="#glyph-0-2" x="149.416" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="162.281" y="149.564"/>
-<use xlink:href="#glyph-0-7" x="166.097" y="149.564"/>
-<use xlink:href="#glyph-0-5" x="168.451" y="149.564"/>
-<use xlink:href="#glyph-0-17" x="172.525" y="149.564"/>
+<use xlink:href="#glyph-0-12" x="155.63" y="149.564"/>
+<use xlink:href="#glyph-0-7" x="159.445" y="149.564"/>
+<use xlink:href="#glyph-0-5" x="161.799" y="149.564"/>
+<use xlink:href="#glyph-0-17" x="165.873" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-3" x="217.855" y="149.564"/>
-<use xlink:href="#glyph-0-4" x="222.366" y="149.564"/>
+<use xlink:href="#glyph-0-3" x="204.551" y="149.564"/>
+<use xlink:href="#glyph-0-4" x="209.063" y="149.564"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="226.895" y="149.564"/>
+<use xlink:href="#glyph-0-2" x="213.591" y="149.564"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-3" x="272.421" y="149.564"/>

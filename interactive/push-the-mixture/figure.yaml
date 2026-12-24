@@ -3,7 +3,7 @@
 # the law. The still picture is figs/P4/p4-13-push-the-mixture.py.
 inputs:
   - key: sum
-    label: {en: "[A] + [B] at rest, mmol/L", vi: "[A] + [B] khi cân bằng, mmol/L"}
+    label: {en: "[A] + [B] at rest, mmol/L", vi: "[A] + [B] lúc nghỉ, mmol/L"}
     min: 0.1
     max: 4
     step: 0.1
@@ -27,10 +27,10 @@ say:
     vi: "Không có cú đẩy thì không có gì thay đổi, và không có đường cong để đọc."
   small:
     en: "The push is small enough. Curve and law agree to 3 percent or better, with too much or too little of A."
-    vi: "Cú đẩy đủ nhỏ. Đường cong và định luật khớp nhau trong khoảng 3 phần trăm hoặc tốt hơn, dù dư hay thiếu A."
+    vi: "Cú đẩy đủ nhỏ. Đường cong và định luật khớp nhau trong khoảng 3 phần trăm hoặc tốt hơn, dù thừa hay thiếu A."
   more:
     en: "Too much of A and B, and by a large push: they meet more often, and the curve is faster than the law."
-    vi: "Dư A và B sau một cú đẩy lớn: chúng gặp nhau thường xuyên hơn, và đường cong nhanh hơn định luật."
+    vi: "Thừa A và B sau một cú đẩy lớn: chúng gặp nhau thường xuyên hơn, và đường cong nhanh hơn định luật."
   less:
     en: "Too little of A and B, and by a large push: they meet less often, and the curve is slower than the law."
     vi: "Thiếu A và B sau một cú đẩy lớn: chúng gặp nhau ít hơn, và đường cong chậm hơn định luật."

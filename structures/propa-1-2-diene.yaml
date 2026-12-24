@@ -1,0 +1,17 @@
+id: propa-1-2-diene
+name: propa-1,2-diene
+vi: propa-1,2-diene
+formula: C3H4
+smiles: "C=C=C"
+pairs: [0, 0, 0]
+layout: {by: hand, xy: [[-1, 0], [0, 0], [1, 0]]}
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry of allene, with the numbers of Herzberg, "Electronic Spectra and Electronic Structure of Polyatomic Molecules", 1966'
+  xyz:
+    - [0, 0, 1.308]
+    - [0, 0, 0]
+    - [0, 0, -1.308]
+    - [0, 0.9327, 1.8662]
+    - [0, -0.9327, 1.8662]
+    - [0.9327, 0, -1.8662]
+    - [-0.9327, 0, -1.8662]

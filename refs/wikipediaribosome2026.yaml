@@ -1,0 +1,11 @@
+key: wikipediaribosome2026
+type: web
+title: "Ribosome"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ribosome
+accessed: 2026-12-24
+open: true
+note: "About fifty proteins and three chains of RNA in a bacterial ribosome; width about 20 nm."
+uses:
+  B1/01: "What a ribosome is made of."

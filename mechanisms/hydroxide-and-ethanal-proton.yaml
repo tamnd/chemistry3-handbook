@@ -1,0 +1,14 @@
+# Hydroxide takes a proton from the carbon atom beside C=O. The pair of the C-H bond moves in, and the pi pair goes to oxygen (move H of O2).
+# Evidence: the general article on enolates (en.wikipedia.org/wiki/Enolate), read.
+id: hydroxide-and-ethanal-proton
+name: the hydroxide ion takes a proton of ethanal
+states:
+  - smiles: "[H:1][O-:2].[H:3][CH2:4][CH:5]=[O:6]"
+    xy: {1: [-3.6, 0.95], 2: [-2.8, 0.6], 3: [-1.366, 0.366], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1]}
+    arrows:
+      - {from: 2, to: 2-3}
+      - {from: 3-4, to: 4-5}
+      - {from: 5-6, to: 6}
+    then: "<=>"
+  - smiles: "[H:1][O:2][H:3].[CH2:4]=[CH:5][O-:6]"
+    xy: {1: [-3.9, 0.5], 2: [-3.034, 0], 3: [-2.168, 0.5], 4: [-0.866, -0.5], 5: [0, 0], 6: [0, 1]}

@@ -1484,7 +1484,7 @@
   term:
     en: translational partition function
     vi: tổng thống kê tịnh tiến
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
   prerequisites: [partition-function]
 - id: thermal-wavelength
   term:
@@ -1492,13 +1492,13 @@
     vi: bước sóng nhiệt
   forms:
     en: [thermal wavelengths]
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
   prerequisites: [partition-function]
 - id: indistinguishable-particles
   term:
     en: indistinguishable particles
     vi: các hạt đồng nhất
-  home: P6/04-a-gas-from-its-mass
+  home: P6/04-a-gas-from-its-mass/03-atoms-have-no-names
   prerequisites: [microstate, antisymmetry]
 - id: characteristic-temperature
   term:

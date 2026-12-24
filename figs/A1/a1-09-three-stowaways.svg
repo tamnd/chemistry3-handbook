@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.67pt" viewBox="0 0 378.1 176.67">
 <!-- figure a1-09-three-stowaways from figs/A1/a1-09-three-stowaways.py, function guests; fig:grv-stowaways -->
-<metadata id="m3-figure">{"name": "a1-09-three-stowaways", "source": "figs/A1/a1-09-three-stowaways.py", "function": "guests", "labels": ["fig:grv-stowaways"], "sha256": "64b0bc74c89b51fe4c53a4806bb87630554884201df451380065929ad5fc5382", "kind": "particles", "alt": "Three cuts through a crystal of blue and orange ions. (a) Violet ions sit outside on the edge. (b) In the middle is a hole with water and two violet ions. (c) A violet ion sits on a place of the crystal, between the others."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-three-stowaways", "source": "figs/A1/a1-09-three-stowaways.py", "function": "guests", "labels": ["fig:grv-stowaways"], "sha256": "b15219e059942fbd356348663fbf132fab4f090af44a6862d28012e23bfff829", "kind": "particles", "alt": "Three cuts through a crystal of blue and orange ions. (a) Violet ions sit outside on the edge. (b) In the middle is a hole with water and two violet ions. (c) A violet ion sits on a place of the crystal, between the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,6 @@
+"mg/L": "mg/L"
+"bar in mg/L": "thanh, tính bằng mg/L"
+"one reading": "một lần đo"
+"no end of readings": "vô số lần đo"
+"bar in percent of the amount": "thanh, phần trăm của lượng chất"
+"Left: the bar in milligrams per litre against the amount. With one reading it is nearly level, 0.030 at the ends and 0.026 in the middle. With no end of readings it is 0.017 at the ends and 0.010 in the middle. Right: the bar in percent of the amount falls from 5 percent at 0.6 to 0.3 percent at 10.": "Trái: thanh, tính bằng miligam trên lít, theo lượng chất. Với một lần đo, nó gần như nằm ngang, 0,030 ở hai đầu và 0,026 ở giữa. Với vô số lần đo, nó là 0,017 ở hai đầu và 0,010 ở giữa. Phải: thanh, tính bằng phần trăm của lượng chất, giảm từ 5 phần trăm ở 0,6 xuống 0,3 phần trăm ở 10."

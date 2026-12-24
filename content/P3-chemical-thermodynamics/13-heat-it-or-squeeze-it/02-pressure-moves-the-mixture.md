@@ -67,7 +67,7 @@ The system is one mole of $\ce{N2}$ and three moles of $\ce{H2}$, in balance at 
 *Constant volume.* The vessel has 2.043 L. The pressure of the argon is $1 \times 0.083145 \times 723.15/2.043 = \qty{29.4}{bar}$, or 29 atm. The gauge shows 129 atm. The amounts stay.
 
 *Constant pressure.* We look for the extent $\xi$ that makes the quotient equal to $K$, with $5 - 2\xi$ moles in all:
-$$ \frac{(2\xi)^2\,(5-2\xi)^2}{(1-\xi)\,(3-3\xi)^3}\left(\frac{1}{101.325}\right)^2 = 4.90 \times 10^{-5}. $$
+$$ \frac{(2\xi)^2\,(5-2\xi)^2}{(1-\xi)\,(3-3\xi)^3}\left(\frac{1}{\qty{101.325}{}}\right)^2 = \qty{4.90}{} \times 10^{-5}. $$
 Trying values between 0 and 0.279 gives $\xi = 0.237$. So there are 0.474 mol of ammonia left, and 15 percent of it went back to the start.
 
 *Second way.* Put the amounts in. The total is 4.526 mol. The partial pressures are 17.1, 51.2 and 10.6 bar, and $10.61^2/(17.08 \times 51.24^3) = 4.90 \times 10^{-5}$. The three gases together have 78 atmospheres. And a mixture without argon at 78 atmospheres has the same extent.

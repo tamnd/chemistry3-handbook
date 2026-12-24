@@ -431,7 +431,7 @@
     vi: nhóm carbonyl
   forms:
     en: [carbonyl groups]
-  home: O2/01-one-group-four-moves
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
   prerequisites: [functional-group]
 - id: acyl-group
   term:
@@ -439,7 +439,7 @@
     vi: nhóm acyl
   forms:
     en: [acyl groups]
-  home: O2/01-one-group-four-moves
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
   prerequisites: [carbonyl-group]
 - id: hemiacetal
   term:
@@ -447,7 +447,7 @@
     vi: hemiacetal
   forms:
     en: [hemiacetals]
-  home: O2/02-addition
+  home: O2/02-addition/03-an-alcohol-in-place-of-water
   prerequisites: [carbonyl-group]
 - id: acetal
   term:
@@ -455,7 +455,7 @@
     vi: acetal
   forms:
     en: [acetals]
-  home: O2/02-addition
+  home: O2/02-addition/04-the-acetal-with-all-its-protons
   prerequisites: [hemiacetal]
 - id: protecting-group
   term:
@@ -463,7 +463,7 @@
     vi: nhóm bảo vệ
   forms:
     en: [protecting groups]
-  home: O2/02-addition
+  home: O2/02-addition/05-a-coat-for-a-carbonyl
   prerequisites: [acetal]
 - id: imine
   term:
@@ -471,7 +471,7 @@
     vi: imine
   forms:
     en: [imines]
-  home: O2/03-nitrogen-meets-carbonyl
+  home: O2/03-nitrogen-meets-carbonyl/01-water-goes-out-nitrogen-stays
   prerequisites: [carbonyl-group]
 - id: enamine
   term:
@@ -479,7 +479,7 @@
     vi: enamine
   forms:
     en: [enamines]
-  home: O2/03-nitrogen-meets-carbonyl
+  home: O2/03-nitrogen-meets-carbonyl/03-when-nitrogen-has-no-hydrogen-left
   prerequisites: [imine]
 - id: organometallic-reagent
   term:
@@ -503,7 +503,7 @@
     vi: trung gian tứ diện
   forms:
     en: [tetrahedral intermediates]
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/01-in-first-then-out
   prerequisites: [acyl-group, reaction-intermediate]
 - id: acyl-substitution
   term:
@@ -511,13 +511,13 @@
     vi: phản ứng thế acyl
   forms:
     en: [acyl substitutions]
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/01-in-first-then-out
   prerequisites: [tetrahedral-intermediate]
 - id: ester-hydrolysis
   term:
     en: hydrolysis of an ester
     vi: thuỷ phân ester
-  home: O2/05-acyl-substitution
+  home: O2/05-acyl-substitution/03-years-and-centuries
   prerequisites: [acyl-substitution]
 - id: alpha-carbon
   term:
@@ -525,13 +525,13 @@
     vi: carbon alpha
   forms:
     en: [alpha carbons]
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
   prerequisites: [carbonyl-group]
 - id: tautomers
   term:
     en: tautomers
     vi: đồng phân hỗ biến
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/02-one-molecule-two-forms
   prerequisites: [enol]
 - id: enolate
   term:
@@ -539,7 +539,7 @@
     vi: enolate
   forms:
     en: [enolates]
-  home: O2/06-the-alpha-carbon
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
   prerequisites: [alpha-carbon, carbanion]
 - id: aldol-reaction
   term:

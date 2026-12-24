@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.57pt" height="165.67pt" viewBox="0 0 369.57 165.67">
 <!-- figure a1-09-three-views-silver-chloride from figs/A1/a1-09-three-views-silver-chloride.py, function views; fig:grv-three-views -->
-<metadata id="m3-figure">{"name": "a1-09-three-views-silver-chloride", "source": "figs/A1/a1-09-three-views-silver-chloride.py", "function": "views", "labels": ["fig:grv-three-views"], "sha256": "94b718f3173376e344685dfa514a958e9eda4765e093f2b5aa8e4d4ef106ca0e", "kind": "three-views", "alt": "Three pictures. What you see: a glass with a white cloud. What the ions do: silver and chloride ions sit side by side in two small crystals, a few swim near them, and some more are on their way. What you write: silver ion plus chloride ion gives solid silver chloride."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-three-views-silver-chloride", "source": "figs/A1/a1-09-three-views-silver-chloride.py", "function": "views", "labels": ["fig:grv-three-views"], "sha256": "bc2534f1327a930b180e097e48cec8dc79a0137d0b6b6f80d0f75cd49d93efa3", "kind": "three-views", "alt": "Three pictures. What you see: a glass with a white cloud. What the ions do: silver and chloride ions sit side by side in two small crystals, a few swim near them, and some more are on their way. What you write: silver ion plus chloride ion gives solid silver chloride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
