@@ -28,7 +28,7 @@ So the law kills every mechanism with another crowd on its slow pass. That can b
 
 *First what each one foretells.* Make the hydroxide ten times as strong and leave everything else. Model 1 has the law $r = k[\text{RCl}]$ and foretells the factor 1. Model 2 has $r = k[\text{RCl}][\ce{OH-}]$ and foretells the factor 10.
 
-*Then the look.* Say that the measurement gives $1.0 \pm 0.1$. (This is a model number. It is what one expects for a compound such as 2-chloro-2-methylpropane, and bromomethane would come out near 10.) Model 2 is $(10 - 1.0)/0.1 = 90$ errors away and is ruled out.
+*Then the look.* Say that the measurement gives $1.0 \pm 0.1$. (This is a model number. You have met compounds of both kinds in Volume O1.) Model 2 is $(10 - 1.0)/0.1 = 90$ errors away and is ruled out.
 
 *What is left?* Model 1, and every other mechanism without hydroxide on its slow pass. One of them could have a water molecule there.
 :::
