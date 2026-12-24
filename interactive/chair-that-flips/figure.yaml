@@ -1,0 +1,64 @@
+# F7, chapter 14. Cyclohexane on its way from one chair to the other. The still picture is figs/F7/f7-14-chair-that-flips.py.
+# The checks: the places of the atoms with bonds of fixed length, and the angles in the ring, computed in Python.
+uses: space
+inputs:
+  - key: flip
+    label: {en: "The way of the flip, percent", vi: "Quãng đường lật, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 65
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: up
+    label: {en: "Dark hydrogen atoms that stand along the axis", vi: "Số nguyên tử hydro sẫm nằm dọc theo trục"}
+    digits: 0
+  - key: bend
+    label: {en: "Widest angle in the ring, degrees", vi: "Góc rộng nhất trong vòng, độ"}
+    digits: 1
+say:
+  first:
+    en: "A chair. The six dark atoms stand along the axis of the ring, three up and three down."
+    vi: "Một cái ghế. Sáu nguyên tử sẫm nằm dọc theo trục của vòng, ba lên và ba xuống."
+  one:
+    en: "One end folds over. An angle of the ring must open, and this costs energy. The real ring also twists a little here."
+    vi: "Một đầu gập qua. Một góc của vòng phải mở ra, và điều này tốn năng lượng. Vòng thật ở đây còn xoắn một chút."
+  boat:
+    en: "The boat, halfway in this model. Both ends are on one side. The real ring avoids this shape by a twist."
+    vi: "Hình thuyền, ở giữa đường trong mô hình này. Cả hai đầu ở một phía. Vòng thật tránh hình này bằng cách xoắn đi."
+  two:
+    en: "Now the other end folds over."
+    vi: "Bây giờ đầu kia gập qua."
+  last:
+    en: "A chair again. The same six dark atoms now point outward, and no bond has broken."
+    vi: "Lại là một cái ghế. Chính sáu nguyên tử sẫm ấy nay hướng ra ngoài, và không liên kết nào bị đứt."
+checks:
+  - in: {flip: 0, turn: 25, tilt: 15}
+    out: {up: 6, bend: 111.385209381228, say: first}
+  - in: {flip: 10, turn: 25, tilt: 15}
+    out: {up: 6, bend: 119.424308013834, say: one}
+  - in: {flip: 25, turn: 25, tilt: 15}
+    out: {up: 3, bend: 124.560321779998, say: one}
+  - in: {flip: 40, turn: 25, tilt: 15}
+    out: {up: 3, bend: 119.424308013834, say: one}
+  - in: {flip: 50, turn: 25, tilt: 15}
+    out: {up: 3, bend: 111.385209381228, say: boat}
+  - in: {flip: 65, turn: 25, tilt: 15}
+    out: {up: 1, bend: 122.212629853416, say: two}
+  - in: {flip: 75, turn: 25, tilt: 15}
+    out: {up: 0, bend: 124.560321779998, say: two}
+  - in: {flip: 90, turn: 25, tilt: 15}
+    out: {up: 0, bend: 119.424308013834, say: two}
+  - in: {flip: 100, turn: 25, tilt: 15}
+    out: {up: 0, bend: 111.385209381228, say: last}

@@ -60,10 +60,10 @@ Four molecules, the time of a method, and the group that you use for it.
 How far can this go? In 1963 people thought about a molecule that nobody had made, and they said what it should do. In the same year Gerhard Schröder made it [@wikipediabullvalene2026]. It is called bullvalene, $\ce{C10H10}$. The name comes from "Bull", the nickname of William Doering, who was one of the first to think about it. Ten carbon atoms make a cage, and each of them holds one hydrogen atom. At the bottom stands a ring of three, at the top one single atom, and three arms with one double bond each lead from the ring to the top.
 
 ::: figure fig:flx-bullvalene {fig=f7-14-bullvalene-one-step width=1 interactive=bullvalene-one-step}
-One step of bullvalene. One bond of the small ring opens. A new bond closes at the other end of the two arms beside it. The three double bonds take new places.
+One step of bullvalene. One bond of the small ring opens. A new bond closes at the other end of the two arms beside it. Two of the three double bonds take new places.
 :::
 
-The step looks wild, but each atom moves only a little. One bond of the small ring opens. The two carbon atoms at the other ends of the same two arms come together, and close a new ring of three with the atom at the top. The double bonds move over. What have you got? A ring of three, three arms with a double bond, and one atom at the top. *It is bullvalene again*, and the atoms have changed their roles. There are three such steps from each form, one for each bond of the small ring.
+The step looks wild, but each atom moves only a little. One bond of the small ring opens. The two carbon atoms at the other ends of the same two arms come together, and close a new ring of three with the atom at the top. The double bonds of these two arms move over. What have you got? A ring of three, three arms with a double bond, and one atom at the top. *It is bullvalene again*, and the atoms have changed their roles. There are three such steps from each form, one for each bond of the small ring.
 
 ::: example ex:flx-bullvalene (Bullvalene)
 *The forms.* Ten atoms and ten places give $10! = 3{,}628{,}800$ orders. The shape has the group $\mathrm{C_{3v}}$, and three of its six moves are turns. So there are
