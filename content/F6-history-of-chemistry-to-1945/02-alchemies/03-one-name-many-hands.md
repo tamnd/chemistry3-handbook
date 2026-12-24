@@ -16,7 +16,7 @@ Compute again. 500 titles of 3 leaves are 1,500 leaves. In 40 years this is one 
 How much stands under one name? The same list, counted in three ways, and what one writer would have to do in 40 years. Below it the time between the life that is told of Jabir and the first people whom we know to speak of him.
 :::
 
-You see how much hangs on a small word such as "book". The large number was no proof of many hands, and the small one is no proof of one hand. A count alone does not decide it. We need other clues.
+You see how much hangs on a small word such as "book". The large number was no proof of many hands, and the small one is no proof of one hand. A count does not decide it. We need other clues.
 
 ## An old quarrel {#sec:alc-old-quarrel}
 
@@ -24,7 +24,7 @@ The doubt is not modern. In the year 987 the bookseller Ibn al-Nadim of Baghdad 
 
 Ibn al-Nadim does not agree, and he gives a reason. We translate it freely from the French: a person of merit sits down, tires his mind and his hand, and fills two thousand pages. Then he puts the name of somebody else on them, who may never have lived. He would be a fool, and nobody would do that [@berthelothoudas1893, page 32].
 
-Is it a good reason? Think of the people who today write a message and send it under a famous name. Why do they do it? They want to be read. An unknown writer in Baghdad could have three reasons to use a great name: his book was copied and sold more often; he really saw himself as a pupil who only wrote down what the master had taught; or he had something to say that was dangerous. In none of the three cases is he a fool.
+Is it a good reason? Think of the people who today write a message and send it under a famous name. Why do they do it? They want to be read. An unknown writer in Baghdad could have three reasons to use a great name: his book was copied and sold more often; he saw himself as a pupil who only wrote down what the master had taught; or he had something to say that was dangerous. In none of the three cases is he a fool.
 
 ::: definition def:alc-pseudepigraphy (Pseudepigraphy)
 *[[pseudepigraphy|Pseudepigraphy]]* means that a text stands under the name of a person who did not write it. The word says nothing on the reason. It can be a fraud, an honour for a teacher, or the mistake of a later copyist.
@@ -61,7 +61,7 @@ This is close to the real quarrel. Paul Kraus found that the texts under the nam
 So was there a man named Jabir? The honest answer today is: perhaps, and some of the oldest pieces may be his. Much under his name is not. In this volume we write "the Jabir texts" and not "Jabir discovered".
 
 ::: figure fig:alc-date-the-book {fig=f6-02-date-the-book width=1 interactive=date-the-book}
-Five clues for one book, and the years that each of them leaves open. The last bar is what they leave together. The book is invented, but its clues are of the kind that historians really have. On the website you can add one clue after the other.
+Five clues for one book, and the years that each of them leaves open. The last bar is what they leave together. The book is invented, but its clues are of the kind that historians do have. On the website you can add one clue after the other.
 :::
 
 Look at the fifth clue in @fig:alc-date-the-book. It is the name on the title page, and it does not fit the others. Whoever trusts the title page most has to throw away four other clues. Whoever trusts the four has to give up the title page. This is how one learns that a name is on a book and the person is not in it.
@@ -101,7 +101,7 @@ The words of Zosimos came to Baghdad, and the words of Baghdad came to Paris. Ho
 People carried them, and people translated them. From Greek into Syriac, the language of many Christians in the east, or straight into Arabic. That was mostly in the eighth and ninth centuries, and Baghdad had the money and the paper for it. Later the way went from Arabic into Latin, above all in Spain, in the twelfth century.
 
 ::: figure fig:alc-roads {fig=f6-02-translation-roads width=1}
-The roads of the books, very much simplified. Each arrow is a change of language. The word *alchemy* took this road itself: Greek or Egyptian, then Arabic *al-kimiya*, then Latin *alchimia*.
+The roads of the books, much simplified. Each arrow is a change of language. The word *alchemy* took this road itself: Greek or Egyptian, then Arabic *al-kimiya*, then Latin *alchimia*.
 :::
 
 One of the first Latin books on alchemy has a foreword by the translator, Robert. "Your Latin world does not yet know what alchemy is", he writes, and so he decided to translate this book. It has a date, the eleventh of February 1182 [@berthelot1893, pages 68 and 235]. That sounds good. But other books give the year 1144 for a translation by a Robert [@plessnerjabir]. The gap is 38 years, and this is just the gap between two ways in which people in Spain counted the years. Even a date with a day and a month needs a historian.

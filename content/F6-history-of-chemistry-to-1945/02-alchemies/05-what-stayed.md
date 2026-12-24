@@ -18,7 +18,7 @@ What was all this for? Brahe wanted medicines, not gold. About the gold makers h
 
 Look at @fig:alc-shards once more. Four things went on.
 
-*The vessels.* The still with an arm, the furnace with an even heat, the bath, the joint that is tight. The alchemists of three languages improved them for more than a thousand years. Boyle and Lavoisier, whom you will meet in the next two chapters, bought them ready-made.
+*The vessels.* The still with an arm, the furnace with an even heat, the bath, the joint that is tight. The alchemists of three languages improved them for more than a thousand years. Boyle and Lavoisier, whom you will meet in the next two chapters, still worked with such vessels.
 
 *The sorting.* Substances are put together by what they do and not by how they look. You saw the three groups in @tbl:alc-spirits.
 
@@ -63,7 +63,7 @@ A man comes to town and offers to teach the making of gold. He asks for 50 g of 
 
 *Conclude.* Either the art does not work, or it costs much more than he says, or there is another reason why he would rather teach. Ask him for this reason. If he has none, keep your gold.
 
-*Check.* Does the sum prove that gold cannot be made? No. It says something about *this offer*. A person who really could do it would hardly go from door to door.
+*Check.* Does the sum prove that gold cannot be made? No. It says something about *this offer*. A person who could do it would hardly go from door to door.
 :::
 
 The same sum works for every offer with which "anyone can get rich in a week". It needs no chemistry.

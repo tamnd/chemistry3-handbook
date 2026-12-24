@@ -57,7 +57,7 @@ An old still with one arm and its parts, drawn after the description in words. L
 
 The vessel that Zosimos has from Maria has three arms and three flasks, and it is called *tribikos*. The text says of what the tubes are made, how they are fastened, and that the joints are closed with flour paste. It also explains why the glass flasks have to be large and strong: hot liquid runs into them, and they must not crack [@berthelotruelle1888, page 229]. Who writes so has seen a flask crack.
 
-There is no dream in these lines. If you cut them out and showed them alone to a chemist, she would say: a colleague.
+There is no dream in these lines. If you cut them out and showed only them to a chemist, she would say: a colleague.
 
 ## Who quotes whom? {#sec:alc-who-quotes}
 
@@ -98,7 +98,7 @@ The texts themselves give reasons, and they are not all the same.
 - *The value.* A secret that everybody can read is worth nothing.
 - *Danger.* Zosimos ends one dream with the advice to show such a thing to nobody and to be content with oneself, "for silence teaches virtue" [@berthelotruelle1888, page 121].
 - *The right reader.* The meaning was for somebody who had already learned with a master. The riddle is a door with a lock.
-- *It is no riddle at all.* Sometimes a word that sounds like magic was simply the name of a thing in the workshop, and we have lost the list.
+- *It is no riddle at all.* Sometimes a word that sounds like a spell was simply the name of a thing in the workshop, and we have lost the list.
 :::
 
 Not everybody was happy with this. In a small Arabic work that carries the name of Jabir, whom you will meet in @sec:alc-many-hands, the master himself is told off by his own teacher. We translate from the French: these books have confused the minds of the seekers. They have used up what they had, they have become poor, and want has driven them to strike false coins. "And the fault of all this lies with you." The teacher asks for one book that is simple and clear and has no riddles [@berthelothoudas1893, pages 133 and 134].

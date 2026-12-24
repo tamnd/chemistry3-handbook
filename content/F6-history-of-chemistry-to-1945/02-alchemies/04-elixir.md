@@ -6,7 +6,7 @@ title: The Medicine That Killed
 
 Put an apple and a gold ring into a drawer, and look again after a year. The apple is brown and soft. The ring is as it was. A body is more like the apple.
 
-In China learned people drew a conclusion from this. Ge Hong, who lived from 283 to 343, wrote a large work on how one can reach a very long life. Every herb, he says, is gone when it burns. Mercury is different: it can be changed into something else, and it can be changed back [@liukuriyama2020]. So is it not strange that people look for a long life in herbs? What cannot save itself from decay cannot save us. We have to look among the things that last.
+In China learned people drew a conclusion from this. Ge Hong, who lived from 283 to 343, wrote a large work on how one can reach a long life. Every herb, he says, is gone when it burns. Mercury is different: it can be changed into something else, and it can be changed back [@liukuriyama2020]. So is it not strange that people look for a long life in herbs? What cannot save itself from decay cannot save us. We have to look among the things that last.
 
 A medicine made of lasting things, mostly of minerals and metals, is called an *elixir*. The word came to us through the Arabic *al-iksir*. In Baghdad and later in Europe the elixir was often meant to heal a metal, so that it became gold. In China it was often meant to heal the body, so that it did not die. The thought behind both is the same, that of @def:alc-alchemy: something incomplete is to become complete.
 
@@ -22,7 +22,7 @@ Gold lasts because its atoms hardly react with air or water. A body lives becaus
 
 ## Six rulers {#sec:alc-six-rulers}
 
-Did nobody notice? People noticed very early. A medical book of the third century already warns that mercury can kill [@liukuriyama2020]. And there was an old poem with the lines
+Did nobody notice? People noticed early. A medical book of the third century already warns that mercury can kill [@liukuriyama2020]. And there was an old poem with the lines
 
 > Those who take medicine to become immortal
 > are for the most part ruined by the medicine.

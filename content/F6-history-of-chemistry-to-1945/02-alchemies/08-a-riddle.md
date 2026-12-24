@@ -21,11 +21,11 @@ The six lines as a picture. It is ours, and no old book has it. A picture alread
 
 ::: lab lab:alc-riddle (Three keys for one door) {kind=activity materials=none}
 
-You need about 20 minutes, alone or with a friend.
+You need about 20 minutes, by yourself or with a friend.
 
 1. *First key: the workshop.* Read the lines as if a craftsman had written them who does not want to be understood by everybody. What could be the temple of one stone, with one narrow entrance? What could be the spring? What happens to the man? Write one line for each.
 2. *Second key: the soul.* Read them as if a priest had written them. Who is the man of copper now, and what is the gold?
-3. *Third key: the dream.* Read them as if somebody had really dreamed them. Which things would come from his day, and which ones have no reason at all?
+3. *Third key: the dream.* Read them as if somebody had dreamed them. Which things would come from his day, and which ones have no reason at all?
 4. Give each key a mark from 0 to 3: how many of the six lines does it open?
 5. Look for a line that *only one* key opens. If there is one, what is it worth? If there is none, what does this say?
 
@@ -46,7 +46,7 @@ You need about 20 minutes, alone or with a friend.
 
 *The soul.* In another place Zosimos tells Theosebeia to work on herself until her soul is perfect. A study of the year 2021 takes both sides together: what happens to the metal and what happens to the human being are for him one and the same kind of change, because a fine *spirit* is at work in both [@rinotas2021]. Then the man of gold is not a picture *for* a metal. He is just as much the reader.
 
-*The dream.* Zosimos himself says that he slept. And as soon as he wakes up, he asks himself whether the dream was about his waters (@sec:alc-day). So the first person who tried a key on this door was the dreamer. He took the key of the workshop. But a dream that is told in order to teach something may never have been dreamed at all.
+*The dream.* Zosimos himself says that he slept. And as soon as he wakes up, he asks himself whether the dream was about his waters (@sec:alc-day). So the first person who tried a key on this door was the dreamer. He took the key of the workshop. But a dream that is told to teach something may never have been dreamed at all.
 
 Which one is right? Most readers find that each key opens at least four of the six lines. We did, too. This is why the question is still in doubt: a riddle that fits three keys does not say which of them is the right one. You know this from the ring with the density 15.0. *One result, several causes.* For the ring we had a second test, the colour. For the text the second test would be a sentence in which Zosimos says plainly what he means. Historians look for such sentences in his other works, and the study of 2021 did just this.
 

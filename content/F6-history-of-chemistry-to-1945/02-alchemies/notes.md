@@ -46,7 +46,7 @@ In Chapter 3 Boyle takes the "principles" of the makers apart, the common stuff 
 
 ## Read on
 
-Ray's history of chemistry in India is free on the web, and its introduction reads like a talk with an angry and very learned friend [@ray1902]. The study on the shards of Uraniborg is free as well, and it has photographs of the shards [@tycho2024]. For the elixir read the chapter of Yan Liu and Shigehisa Kuriyama [@liukuriyama2020].
+Ray's history of chemistry in India is free on the web, and its introduction reads like a talk with an angry and learned friend [@ray1902]. The study on the shards of Uraniborg is free as well, and it has photographs of the shards [@tycho2024]. For the elixir read the chapter of Yan Liu and Shigehisa Kuriyama [@liukuriyama2020].
 
 ## Talk about it
 

@@ -17,7 +17,7 @@ def spread(c):
     assert all(8.75 < r < 9.05 for r in rho) and round(mean, 1) == 8.9 and round(4.99 / BUBBLE, 1) == 8.7
     at = plane(c, (1.1, 1.25, 11.9, 6.1), (0, 11), (8.4, 9.3), range(1, 11), (8.4, 8.6, 8.8, 9.0, 9.2), "coin", "density in g/cm³")
     c.segment(at(0, mean), at(11, mean), color=GREY, width=1.0, dash="dashed")
-    say(c, at(0.12, 0)[0], at(0, 8.945)[1], "mean", pos="right", color=GREY)
+    say(c, at(10.35, 0)[0], at(0, 8.945)[1], "mean", pos="right", color=GREY)
     for k, (m, v, r) in enumerate(zip(MASS, VOLUME, rho, strict=True), 1):
         lo, hi = at(k, m / (v + 0.01)), at(k, m / (v - 0.01))
         c.segment(lo, hi, color=SOURCE, width=1.1)

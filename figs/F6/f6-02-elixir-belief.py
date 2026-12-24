@@ -11,9 +11,9 @@ LINKS = (("1", ["Gold lasts.", "An apple rots."], ["a good", "observation"], TOD
             "nobody has tested it. Link 4: so a thing that lasts makes us last; it hangs on link 3.")
 def chain(c):
     page(c, FULL, 2.2)
-    a, b, y = 1.72, 0.62, 2.75
+    a, b, y = 1.6, 0.62, 2.75
     for k, (n, words, verdict, colour) in enumerate(LINKS):
-        x = 1.8 + 3.36 * k
+        x = 1.86 + 3.2 * k
         gap = 0.22 if n == "3" else 0.0
         for lo, hi in ((gap + 0.02, math.pi - gap - 0.02), (math.pi + gap + 0.02, 2 * math.pi - gap - 0.02)) if gap else ((0, 2 * math.pi),):
             c.path([(x + a * math.cos(lo + (hi - lo) * i / 60), y + b * math.sin(lo + (hi - lo) * i / 60)) for i in range(61)], color=colour, width=4.0)

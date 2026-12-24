@@ -58,7 +58,7 @@ The coin hangs from the pencil, and the pencil lies on the books. The cup stands
 Ten coins of one kind. The numbers are invented. The bars show what one step of the scale, 0.01 g, does to the result. The open point is coin 7 at its first trial, with a bubble. Draw your own points beside them.
 :::
 
-*The spread.* The invented coins lie between 8.8 and 9.0 g/cm³, and their mean is 8.9. The coins themselves differ very little. It is the last digit of the scale that makes the points dance. A small coin has a volume of only half a cubic centimetre, and in half a cubic centimetre one step of the scale is already two percent. The range of a result comes from the weakest number in it, and here this is the volume.
+*The spread.* The invented coins lie between 8.8 and 9.0 g/cm³, and their mean is 8.9. The coins themselves differ little. It is the last digit of the scale that makes the points dance. A small coin has a volume of only half a cubic centimetre, and in half a cubic centimetre one step of the scale is already two percent. The range of a result comes from the weakest number in it, and here this is the volume.
 
 *What the coin is not.* Silver has 10.5 g/cm³. A coin with 8.9 is not silver, however bright it is. Aluminium with 2.7 is out, and so is steel, which has a little less than 7.9. This "no" is strong. You could defend it in front of a judge.
 

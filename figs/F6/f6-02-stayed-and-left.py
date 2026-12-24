@@ -2,7 +2,7 @@
 
 from _f6_02 import FULL, GREY, SLIP, TODAY, W, card, figure, page, say
 
-ROWS = (("vessels and furnaces", "Boyle and Lavoisier buy them ready-made"), ("sorting by what a thing does", "metals, salts, acids"), ("trying again", "ten trials, and the range between them"),
+ROWS = (("vessels and furnaces", "Boyle and Lavoisier use them"), ("sorting by what a thing does", "metals, salts, acids"), ("trying again", "ten trials, and the range between them"),
         ("substances", "first made or first described here"), ("the goal: gold from lead", ""), ("the secret", ""))
 
 

@@ -33,7 +33,7 @@ def temple(c):
     c.path([(3.6, 3.15), (3.6, 3.75), (9.55, 3.75), (9.55, 2.75)], color=GREY, width=1.1, arrow="->", dash="dashed")
     c.path([(9.95, 2.2), (11.45, 2.2)], color=GREY, width=1.1, arrow="->", dash="dashed")
     say(c, 3.6, 5.9, "a temple of one stone")
-    say(c, 2.35, 1.95, ["the", "spring"], color="#1F5F96")
+    say(c, 2.35, 2.25, ["the", "spring"], color="#1F5F96")
     say(c, 7.6, 1.45, "the snake", color="#2F5F2B")
     say(c, 9.55, 0.15, "silver", color="#475569")
     say(c, 11.85, 0.15, "gold", color="#8A6A12")

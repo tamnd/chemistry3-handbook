@@ -10,7 +10,7 @@ Three yellow pieces lie on a table (@fig:alc-yellow). One is gold. One is brass,
 Three yellow things and what one can find out about them. Hardness: a higher number scratches a lower one. The values for gold and pyrite are from a handbook of minerals [@handbookgold; @handbookpyrite], the density of brass is from a list of the year 1121 [@khanikoff1860].
 :::
 
-Your eye alone can go wrong. The colour of gold changes with what is in it: with silver it gets paler, with copper it gets redder [@handbookgold]. Your tooth is a better tool, and people really did bite on coins, because gold is soft. But lead is soft as well. The balance and the water do more. A cube of gold with a side of 1 cm has a mass of 19.3 g. The same cube of pyrite has 5.0 g, and one of brass 8.6 g. No polish and no colour changes this number.
+Your eye can go wrong. The colour of gold changes with what is in it: with silver it gets paler, with copper it gets redder [@handbookgold]. Your tooth is a better tool, and people did bite on coins, because gold is soft. But lead is soft as well. The balance and the water do more. A cube of gold with a side of 1 cm has a mass of 19.3 g. The same cube of pyrite has 5.0 g, and one of brass 8.6 g. No polish and no colour changes this number.
 
 And this brings us to the great claim.
 
@@ -138,14 +138,14 @@ The five-cent coin of the United States has a mass of 5.00 g. The law says that 
 
 *Compare.* Brass, with about 8.6, is out. Copper, with 8.93, is inside. So is nickel, with 8.91. So are all mixtures of the two.
 
-*Check.* Your eye sees at once what the balance cannot see: the coin is not red. Colour and density *together* say more than each of them alone.
+*Check.* Your eye sees at once what the balance cannot see: the coin is not red. Colour and density *together* say more than each of them by itself.
 :::
 
 ## Was the claim silly? {#sec:alc-was-it-silly}
 
 You have learned in school that lead stays lead. So the wish to make gold out of it looks foolish. Try to forget it for a page.
 
-You live in the year 1100. You have seen a green stone go into a furnace and red metal come out. You have seen the red metal turn yellow with a pale earth. You have seen sand and ash turn into glass. All around you matter changes, and it changes for good. A learned friend tells you that all metals are made of the same basic stuff, only more or less ripe. Gold is the ripe one. The mountain needs a very long time to make it so. Why should a person with a good furnace not be able to help?
+You live in the year 1100. You have seen a green stone go into a furnace and red metal come out. You have seen the red metal turn yellow with a pale earth. You have seen sand and ash turn into glass. All around you matter changes, and it changes for good. A learned friend tells you that all metals are made of the same basic stuff, only more or less ripe. Gold is the ripe one. The mountain needs a long time to make it so. Why should a person with a good furnace not be able to help?
 
 The thought was so common that al-Khazini has to complain about it. The people, he writes, hear the scholars say that gold is the most perfect of the metals, and then
 

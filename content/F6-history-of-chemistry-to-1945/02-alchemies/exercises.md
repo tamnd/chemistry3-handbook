@@ -149,7 +149,7 @@ For this sum on paper we need one more digit: gold has 19.28 g/cm³ and tungsten
 1. A bar of 100 g is made of tungsten *only*, under a thin skin of gold. By how much does its volume differ from that of a bar of gold? Does the scale see it?
 2. From which mass on would a bar of tungsten only be seen with this scale?
 3. Take a bar of 1000 g. How much silver in honest gold changes the volume by just as much as a heart that fills the whole bar?
-4. So what would a judge have to know very well before he may say "tungsten"?
+4. So what would a judge have to know well before he may say "tungsten"?
 :::
 
 ::: exercise exr:alc-year-900 (A fair case for gold) {level=3 kind=context views=true}

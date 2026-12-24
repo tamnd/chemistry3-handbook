@@ -59,7 +59,7 @@ More than one answer is right here. What counts is the reason.
 1. $6.00/0.48 = 12.5$ g/cm³.
 2. With silver $w = 0.35$, with copper $w = 0.53$.
 3. With copper he says a little less than the truth: 53 percent. With silver he says more than the truth: only 35 percent.
-4. Copper makes gold redder, so the 53 percent are more likely. But a goldsmith often adds silver *and* copper. Then the share lies between the two numbers, and the density alone cannot say where.
+4. Copper makes gold redder, so the 53 percent are more likely. But a goldsmith often adds silver *and* copper. Then the share lies between the two numbers, and the density by itself cannot say where.
 :::
 
 ::: solution exr:alc-bubble
@@ -70,7 +70,7 @@ More than one answer is right here. What counts is the reason.
 :::
 
 ::: solution exr:alc-ring-to-atoms
-1. With much silver the yellow is paler. For the eye alone this is not enough, because nobody knows how pale is too pale.
+1. With much silver the yellow is paler. For the eye this is not enough, because nobody knows how pale is too pale.
 2. There are 12 gold atoms and 12 silver atoms. The sum: in 100 g of the ring there are $66/196.97 = 0.335$ mol of gold and $34/107.87 = 0.315$ mol of silver. The share is $0.335/0.650 = 0.52$. Of 100 atoms 52 are gold, about one in two.
 3. An atom of gold has nearly twice the mass of an atom of silver. So half of the atoms make two thirds of the mass.
 4. None. The atoms have moved, and the ring has another form, but there are as many of each kind as before. If silver became gold, the number of the gold atoms would grow, and with it the density. This is what a judge with a balance would see.
