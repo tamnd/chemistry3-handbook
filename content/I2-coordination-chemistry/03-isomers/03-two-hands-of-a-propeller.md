@@ -19,7 +19,7 @@ Both ions seen along the axis on which the three blades sit. Three nitrogen atom
 :::
 
 ::: definition def:cis-propeller (Lambda and Delta) {lean="none: a definition, with nothing to prove"}
-Look along the axis on which the three ligands sit like blades. Follow each blade *away* from you, from its near atom to its far atom. If it goes against the clock, the ion is **Λ** (lambda). If it goes with the clock, the ion is **Δ** (delta). This difference between two ions is called **propeller chirality**.
+Look along the axis on which the three ligands sit like blades. Follow each blade *away* from you, from its near atom to its far atom. If it goes against the clock, the ion is Λ (lambda). If it goes with the clock, the ion is Δ (delta). This difference between two ions is called **propeller chirality**.
 :::
 
 Lambda is the left hand and delta the right one [@wikipediacoordinationcomplex2026]. Compare them with a screw. An ordinary screw goes into the wood when you turn it with the clock, and it is a right screw, like Δ. A trick for the exam: Λ and "left" begin with the same sound.

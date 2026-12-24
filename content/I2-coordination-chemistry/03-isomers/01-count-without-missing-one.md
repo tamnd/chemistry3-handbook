@@ -42,9 +42,9 @@ How many forms has $\ce{[MA4B2]}$ as an octahedron, and how many as a flat hexag
 
 *How long is the list?* The first B has six places, the second has five, and it does not matter which came first. So there are $6 \times 5/2 = 15$ pairs of places. The four A fill the rest.
 
-*The octahedron.* Take the pair "above, below". Turning brings it onto "left, right" and onto "front, behind". That is 3 pairs, all with 180° at the metal. Cross them out. 12 are left. Take "above, front". A quarter of a turn about the upright line gives "above, right", and so on, and tipping the ion gives the rest. All 12 have a right angle, and each can be turned into each. The list is empty, and we began twice: **2 forms**.
+*The octahedron.* Take the pair "above, below". Turning brings it onto "left, right" and onto "front, behind". That is 3 pairs, all with 180° at the metal. Cross them out. 12 are left. Take "above, front". A quarter of a turn about the upright line gives "above, right", and so on, and tipping the ion gives the rest. All 12 have a right angle, and each can be turned into each. The list is empty, and we began twice: 2 forms.
 
-*The hexagon.* The 15 pairs are 6 pairs of neighbours, 6 pairs with one place between them, and 3 pairs across. No turn changes the distance of two corners. So we begin three times: **3 forms**.
+*The hexagon.* The 15 pairs are 6 pairs of neighbours, 6 pairs with one place between them, and 3 pairs across. No turn changes the distance of two corners. So we begin three times: 3 forms.
 
 *Check.* $3 + 12 = 15$ and $6 + 6 + 3 = 15$. Nothing is lost.
 :::

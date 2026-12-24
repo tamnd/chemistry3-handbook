@@ -33,7 +33,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:cis-which-atom-holds
-1. In the first one. The nitrogen of the nitrite is the atom near to cobalt, and both oxygen atoms are equally far away. In the second one an oxygen is near, and the other oxygen is far.
+1. In the first one. The atom next to cobalt has the two others beside it, both at 123 pm. So it is the middle atom of the nitrite, the nitrogen. In the second one the atom next to cobalt is an end, and an end is oxygen. The two distances inside the nitrite are not alike, 129 and 120 pm.
 2. (nitrito-κ*N*) and (nitrito-κ*O*).
 3. All five other ligands are ammonia. Whatever is across from the nitrite, it is ammonia.
 4. Six:

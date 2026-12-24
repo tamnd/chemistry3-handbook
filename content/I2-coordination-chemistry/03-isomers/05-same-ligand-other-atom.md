@@ -73,7 +73,7 @@ So the bottle with the red salt is a clock. Today it is an isomer, and some day 
 Now the nicest experiment of the chapter. M. Kubota and S. Ohba took a crystal of the yellow salt and cooled it to 116 K, which is −157 °C. They measured it with X-rays. Then they let the light of a xenon lamp fall on it, for 40 minutes and then for longer, up to 150 minutes, and measured each time [@cod2100829].
 
 ::: figure fig:cis-light-moves {fig=i2-03-light-moves-the-ligand width=1}
-The nitrite in one crystal before the lamp and after 40 minutes of light. In the first picture there is one nitrite, held by nitrogen. In the second there are two pictures in one: most ions are as before, and some hold with oxygen. The place of the red part is uncertain by 5 pm and more.
+The nitrite in one crystal before the lamp and after 40 minutes of light. In the first picture there is one nitrite, held by nitrogen. In the second there are two pictures in one: most ions are as before, and some hold with oxygen. The five ammonia are not drawn. The place of the red part is uncertain by 5 pm and more.
 :::
 
 After the light a second nitrite appeared, faint, on top of the first: the same place at the metal, but now an oxygen sits there, and the nitrogen is bent away. An angle of 140° at the oxygen shows it. Some of the ligands had turned round *inside the solid*, without melting, without a solvent, and the crystal was still a crystal. The volume of its cell grew by less than one part in a thousand.

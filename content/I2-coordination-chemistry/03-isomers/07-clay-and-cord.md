@@ -20,7 +20,7 @@ You do this with an adult at the table. It takes about an hour. You need 100 g o
 - **Eyes:** both of you wear safety glasses from the first toothpick until the last one is back in the cup. A bent wire springs.
 - **Push away from the hand:** the ball lies on the mat, you hold it at its sides, and you push the toothpick in by its middle. No finger is behind the place where the point goes in, and no finger is on the end.
 - **No child under six and no pet is in the room.** Small balls of clay and bits of wire can choke them.
-- **Count** the toothpicks and all pieces before and after. Nobody runs with a model.
+- **Counting:** the toothpicks and all pieces are counted before and after. Nobody runs with a model.
 - **Keep the wire away from sockets and batteries.** It carries electricity.
 - **The clay does not go into the mouth or into the sink,** and nobody puts it into an oven. Wash your hands at the end.
 - **Throw away:** the toothpicks go into the waste bin, wrapped in paper. The wires go there with their ends taped. Keep the clay.
