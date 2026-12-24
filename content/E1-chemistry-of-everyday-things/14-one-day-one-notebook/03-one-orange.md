@@ -149,7 +149,7 @@ Look at @fig:day-doubt once more. Would ten runs in place of three help? The dro
 
 Say that a carton in the shop has "40 mg in 100 mL" on it. (We made this carton up.) Your orange has 46 ± 2. Is it better than the carton? @fig:day-band puts the two on one line.
 
-::: figure fig:day-band {fig=e1-14-result-with-a-band width=0.8}
+::: figure fig:day-band {fig=e1-14-result-with-a-band width=0.82}
 A result is a band and not a point. The number of the carton lies three doubts away from the middle of yours.
 :::
 

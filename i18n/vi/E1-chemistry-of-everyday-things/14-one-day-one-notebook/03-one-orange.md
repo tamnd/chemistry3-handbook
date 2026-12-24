@@ -1,7 +1,7 @@
 ---
 title: Một quả cam
 source: content/E1-chemistry-of-everyday-things/14-one-day-one-notebook/03-one-orange.md
-source_hash: 533e4e9a
+source_hash: afac6449
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -153,7 +153,7 @@ Hãy nhìn @fig:day-doubt thêm một lần nữa. Mười lượt thay vì ba l
 
 Giả sử một hộp nước cam ở cửa hàng có ghi "40 mg trong 100 mL". (Hộp này do chúng tôi nghĩ ra.) Quả cam của bạn có 46 ± 2. Nó có tốt hơn hộp kia không? @fig:day-band đặt cả hai lên một đường thẳng.
 
-::: figure fig:day-band {fig=e1-14-result-with-a-band width=0.8}
+::: figure fig:day-band {fig=e1-14-result-with-a-band width=0.82}
 Một kết quả là một dải chứ không phải một điểm. Con số trên hộp nằm cách điểm giữa của bạn ba lần độ chưa chắc.
 :::
 

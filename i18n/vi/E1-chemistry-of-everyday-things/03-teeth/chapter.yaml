@@ -6,6 +6,6 @@ sims: []
 data: [apatite-solubility-1977]
 sources: [buti2017, enax2026, wang2021, bowen2013, mankar2024, mcdowell1977, dawes2003, zimmer2015, sato2021, sudradjat2024, opydo2022, ogaard1988, nhsteeth2025, walsh2019, nidcrfluoride2025, eucosmetics2009, poisoncontroltoothpaste2026, poisoncontrol2026, poisoncontrolfirstaid2026, gao2014, kraus1992, cod9001233, cod9001232]
 source: content/E1-chemistry-of-everyday-things/03-teeth/chapter.yaml
-source_hash: ebcc311e
+source_hash: d033309d
 translator: agent:vi-2026-12
 reviewed_by: ""

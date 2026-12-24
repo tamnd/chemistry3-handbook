@@ -44,6 +44,6 @@ sims: []
 data: [hair-combing]
 sources: [cordero2008, csirohair2008, davies2026, eucosmetics2009, fernandes2023, gavazzonidias2014, gavazzonidias2015, gyenge2026, kaushik2020, lu1993, marrafa2026, mcmullen2021, monselise2017, poisoncontrolfirstaid2026, preinbergs2023, ramos2026, rozin2005, sato2025, tarun2014, tham2026, wattsmoore2025, yang2014, zi2025]
 source: content/E1-chemistry-of-everyday-things/02-shampoo-and-conditioner/chapter.yaml
-source_hash: f0ddb48d
+source_hash: 4e6d7064
 translator: agent:vi-2026-12
 reviewed_by: ""

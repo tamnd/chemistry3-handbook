@@ -1,7 +1,7 @@
 ---
 title: Vì sao pin già đi
 source: content/E1-chemistry-of-everyday-things/11-batteries-lamps-and-screens/02-why-a-battery-gets-old.md
-source_hash: 4634a801
+source_hash: 95fd4391
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Vậy trong một viên pin cũ có hai chuyện. Kẻ lữ hành ít đi, và c
 Việc ấy diễn ra nhanh đến đâu? Có những người đã đo và chia sẻ các bảng số của họ. Trong một phòng thí nghiệm, 55 viên pin cùng loại, mỗi viên to bằng ngón tay, được sạc rồi xả, hết lần này đến lần khác, cho đến khi chúng kiệt sức [@zhu2022]. Một số nằm trong buồng 25 °C, một số ở 35 °C và một số ở 45 °C. @fig:led-five-hundred-charges cho thấy chúng còn chứa được bao nhiêu.
 
 ::: figure fig:led-five-hundred-charges {fig=e1-11-five-hundred-charges width=1}
-Phần mà một viên pin còn chứa được, tính bằng phần trăm của lần sạc đầu. Mỗi nét là một viên, tính từ các bảng số mở của @zhu2022. Có nét dừng sớm vì tệp số liệu của viên ấy hết ở đó. Vài lần sạc bị ngắt giữa chừng đã được bỏ ra.
+Phần mà một viên pin còn chứa được, tính bằng phần trăm của lần sạc đầu. Mỗi nét là một viên, tính từ các bảng số mở của Zhu và những người khác [@zhu2022]. Có nét dừng sớm vì tệp số liệu của viên ấy hết ở đó. Vài lần sạc bị ngắt giữa chừng đã được bỏ ra.
 :::
 
 Hãy đọc một nét từ trái sang phải. Lúc đầu nó dốc: lớp màng mới đang được xây. Rồi nó đi xuống đều đặn. Viên pin ở 25 °C có nét đậm còn chứa 95 phần trăm sau 100 lần sạc, 89 phần trăm sau 300 lần và 78 phần trăm sau 480 lần. (Có bốn viên ở 25 °C chạy cho đến khi kiệt sức, và đây là viên tốt nhất trong bốn viên.) Gần cuối, nét lại bẻ xuống. Một nghiên cứu lớn khác tìm thấy đúng ba đoạn này ở gần như mọi viên pin mà họ sạc rồi xả nhiều lần [@luh2024].
