@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p7-07-electron-in-the-metal from figs/P7/p7-07-electron-in-the-metal.py, function metal; fig:btv-electron-in-the-metal -->
-<metadata id="m3-figure">{"name": "p7-07-electron-in-the-metal", "source": "figs/P7/p7-07-electron-in-the-metal.py", "function": "metal", "labels": ["fig:btv-electron-in-the-metal"], "sha256": "51721c2ff19eeec825290d4545a1203a56d5c04a1a20099e05ff1bd496d97e7c", "kind": "graph", "alt": "Three pictures on one scale of energy. In each a metal is a grey column that is filled with electrons up to a level, and beside it stands a step in the water, always at the same height. At minus 0.2 volts the electrons reach 19.3 kilojoules for each mole above the step, at 0 volts they are level with it, at plus 0.2 volts they end 19.3 below it."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-electron-in-the-metal", "source": "figs/P7/p7-07-electron-in-the-metal.py", "function": "metal", "labels": ["fig:btv-electron-in-the-metal"], "sha256": "e312f0b8a3cc3937469ba9af3f60b01fa321263e18ab683520d473e3835585dd", "kind": "graph", "alt": "Three pictures on one scale of energy. In each a metal is a grey column that is filled with electrons up to a level, and beside it stands a step in the water, always at the same height. At minus 0.2 volts the electrons reach 19.3 kilojoules for each mole above the step, at 0 volts they are level with it, at plus 0.2 volts they end 19.3 below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

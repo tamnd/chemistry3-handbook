@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p7-07-rest-is-not-still from figs/P7/p7-07-rest-is-not-still.py, function still; fig:btv-rest-is-not-still -->
-<metadata id="m3-figure">{"name": "p7-07-rest-is-not-still", "source": "figs/P7/p7-07-rest-is-not-still.py", "function": "still", "labels": ["fig:btv-rest-is-not-still"], "sha256": "ff6e2de5c3d80f607ed017d0a3eab6ce15c284224c474a2c68fb81355913e4ed", "kind": "graph", "alt": "Three curves against the overpotential from minus 50 to plus 50 millivolts, in units of the exchange current. The oxidation is above zero and grows to the right, the reduction is below zero and grows to the left. At zero they are plus 1 and minus 1. Their sum is a thick line that passes through zero there."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-rest-is-not-still", "source": "figs/P7/p7-07-rest-is-not-still.py", "function": "still", "labels": ["fig:btv-rest-is-not-still"], "sha256": "f4e211b82e00b1e8b78c0c60463c2c0f68757bdd18db9c0c0e2b12757c8a20ee", "kind": "graph", "alt": "Three curves against the overpotential from minus 50 to plus 50 millivolts, in units of the exchange current. The oxidation is above zero and grows to the right, the reduction is below zero and grows to the left. At zero they are plus 1 and minus 1. Their sum is a thick line that passes through zero there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

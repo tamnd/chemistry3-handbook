@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-tilt-the-hill from figs/P7/p7-07-tilt-the-hill.py, function tilt; fig:btv-tilt-the-hill -->
-<metadata id="m3-figure">{"name": "p7-07-tilt-the-hill", "source": "figs/P7/p7-07-tilt-the-hill.py", "function": "tilt", "labels": ["fig:btv-tilt-the-hill"], "sha256": "075f68fd1e2ce638e0cd10ff41ce234d2d2748f458af2132f9239de4b7e5a989", "kind": "graph", "alt": "Three hills side by side, at minus 0.2, 0 and plus 0.2 volts. The right end has the same height in all three. The left end is high in the first and low in the last, and the top moves half as far. Heights from the left and from the right: 40.4 and 59.6, then 50 and 50, then 59.6 and 40.4. The hill at rest is dashed in the first and the last."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-tilt-the-hill", "source": "figs/P7/p7-07-tilt-the-hill.py", "function": "tilt", "labels": ["fig:btv-tilt-the-hill"], "sha256": "96b5e29449dd67e590100eaaa071bca9d531c7f1a22d1e12f0680833995be05d", "kind": "graph", "alt": "Three hills side by side, at minus 0.2, 0 and plus 0.2 volts. The right end has the same height in all three. The left end is high in the first and low in the last, and the top moves half as far. Heights from the left and from the right: 40.4 and 59.6, then 50 and 50, then 59.6 and 40.4. The hill at rest is dashed in the first and the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

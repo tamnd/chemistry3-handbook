@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-error-of-the-short-forms from figs/P7/p7-07-error-of-the-short-forms.py, function error; fig:btv-error-of-the-short-forms -->
-<metadata id="m3-figure">{"name": "p7-07-error-of-the-short-forms", "source": "figs/P7/p7-07-error-of-the-short-forms.py", "function": "error", "labels": ["fig:btv-error-of-the-short-forms"], "sha256": "8986e282121792e614f5aa4b79282c415fa33a266a17bccac9b88eaf95546690", "kind": "graph", "alt": "The error in percent against the overpotential from 0 to 120 millivolts. The error of the straight line grows from zero and passes 5 percent at 29 millivolts. The error of one exponential comes down from above and passes 5 percent at 78 millivolts. Between them both lie above 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-error-of-the-short-forms", "source": "figs/P7/p7-07-error-of-the-short-forms.py", "function": "error", "labels": ["fig:btv-error-of-the-short-forms"], "sha256": "827b5e7672dee3c19f133b152f6da9aaa2d54e79777312141350fa07644cf29e", "kind": "graph", "alt": "The error in percent against the overpotential from 0 to 120 millivolts. The error of the straight line grows from zero and passes 5 percent at 29 millivolts. The error of one exponential comes down from above and passes 5 percent at 78 millivolts. Between them both lie above 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -281,25 +281,25 @@
 <use xlink:href="#glyph-1-12" x="259.377" y="157.027"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-5" x="200.123" y="64.681"/>
-<use xlink:href="#glyph-1-15" x="202.943" y="64.681"/>
-<use xlink:href="#glyph-1-2" x="207.744" y="64.681"/>
+<use xlink:href="#glyph-1-5" x="220.466" y="64.681"/>
+<use xlink:href="#glyph-1-15" x="223.286" y="64.681"/>
+<use xlink:href="#glyph-1-2" x="228.087" y="64.681"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-21" x="213.965" y="64.681"/>
-<use xlink:href="#glyph-1-5" x="217.445" y="64.681"/>
-<use xlink:href="#glyph-1-3" x="220.265" y="64.681"/>
-<use xlink:href="#glyph-1-8" x="223.585" y="64.681"/>
-<use xlink:href="#glyph-1-7" x="227.664" y="64.681"/>
-<use xlink:href="#glyph-1-22" x="230.082" y="64.681"/>
-<use xlink:href="#glyph-1-15" x="234.545" y="64.681"/>
-<use xlink:href="#glyph-1-5" x="239.346" y="64.681"/>
+<use xlink:href="#glyph-1-21" x="234.308" y="64.681"/>
+<use xlink:href="#glyph-1-5" x="237.788" y="64.681"/>
+<use xlink:href="#glyph-1-3" x="240.608" y="64.681"/>
+<use xlink:href="#glyph-1-8" x="243.928" y="64.681"/>
+<use xlink:href="#glyph-1-7" x="248.007" y="64.681"/>
+<use xlink:href="#glyph-1-22" x="250.425" y="64.681"/>
+<use xlink:href="#glyph-1-15" x="254.887" y="64.681"/>
+<use xlink:href="#glyph-1-5" x="259.689" y="64.681"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-1-9" x="244.397" y="64.681"/>
-<use xlink:href="#glyph-1-7" x="246.753" y="64.681"/>
-<use xlink:href="#glyph-1-6" x="249.172" y="64.681"/>
-<use xlink:href="#glyph-1-2" x="254.009" y="64.681"/>
+<use xlink:href="#glyph-1-9" x="264.74" y="64.681"/>
+<use xlink:href="#glyph-1-7" x="267.096" y="64.681"/>
+<use xlink:href="#glyph-1-6" x="269.515" y="64.681"/>
+<use xlink:href="#glyph-1-2" x="274.352" y="64.681"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="64.615" y="43.295"/>

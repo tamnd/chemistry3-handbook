@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-three-regions from figs/P7/p7-07-three-regions.py, function regions; fig:btv-three-regions -->
-<metadata id="m3-figure">{"name": "p7-07-three-regions", "source": "figs/P7/p7-07-three-regions.py", "function": "regions", "labels": ["fig:btv-three-regions"], "sha256": "ef784f47669708fcd9c5022d5a67f514bac2dfcc6cd38643f1ccc1cc57071afe", "kind": "graph", "alt": "The current in units of the exchange current on an axis with powers of ten from 0.01 to 100, against the overpotential from 0 to 200 millivolts. The thick curve comes from the lower left, bends, and becomes a straight line to the upper right. A dashed line, the straight-line form, follows it up to 29 millivolts. A dotted line, one exponential, follows it from 78 millivolts on. The space between is tinted."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-three-regions", "source": "figs/P7/p7-07-three-regions.py", "function": "regions", "labels": ["fig:btv-three-regions"], "sha256": "176b7d195588af71325b598603a361259e0a64b9b15d05207efc8e6c23906ec0", "kind": "graph", "alt": "The current in units of the exchange current on an axis with powers of ten from 0.01 to 100, against the overpotential from 0 to 200 millivolts. The thick curve comes from the lower left, bends, and becomes a straight line to the upper right. A dashed line, the straight-line form, follows it up to 29 millivolts. A dotted line, one exponential, follows it from 78 millivolts on. The space between is tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

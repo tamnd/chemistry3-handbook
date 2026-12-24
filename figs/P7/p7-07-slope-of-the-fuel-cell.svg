@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-slope-of-the-fuel-cell from figs/P7/p7-07-slope-of-the-fuel-cell.py, function slope; fig:btv-slope-of-the-fuel-cell -->
-<metadata id="m3-figure">{"name": "p7-07-slope-of-the-fuel-cell", "source": "figs/P7/p7-07-slope-of-the-fuel-cell.py", "function": "slope", "labels": ["fig:btv-slope-of-the-fuel-cell"], "sha256": "eda489d2a7aaede52ee95e31c31edc4277cb3147e6b8fbb91b77699fe9557b29", "kind": "graph", "alt": "The voltage of a fuel cell from 700 to 900 millivolts against the current density on an axis with powers of ten from 0.02 to 1 ampere for each square centimetre. Ten filled dots fall to the right and form a bow. A dashed straight line misses them: the dots in the middle lie above it, the first and the last below. A solid curve that bends goes through all of them."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-slope-of-the-fuel-cell", "source": "figs/P7/p7-07-slope-of-the-fuel-cell.py", "function": "slope", "labels": ["fig:btv-slope-of-the-fuel-cell"], "sha256": "9acc0bdb58b741f52cbdd6febf4848ade0d8b173eead7fbc727c6b5ee51a1b08", "kind": "graph", "alt": "The voltage of a fuel cell from 700 to 900 millivolts against the current density on an axis with powers of ten from 0.02 to 1 ampere for each square centimetre. Ten filled dots fall to the right and form a bow. A dashed straight line misses them: the dots in the middle lie above it, the first and the last below. A solid curve that bends goes through all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

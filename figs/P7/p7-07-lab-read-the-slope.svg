@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p7-07-lab-read-the-slope from figs/P7/p7-07-lab-read-the-slope.py, function read; fig:btv-lab-read-the-slope -->
-<metadata id="m3-figure">{"name": "p7-07-lab-read-the-slope", "source": "figs/P7/p7-07-lab-read-the-slope.py", "function": "read", "labels": ["fig:btv-lab-read-the-slope"], "sha256": "5637734f427b2db99fb96e06b85d9696d9a7a2be7a56370c1e00769b0e9ed8cb", "kind": "graph", "alt": "The slope of each step in millivolts for a factor of ten, from 0 to 600, against the mean current from 0 to 8 milliamperes. Five open rings rise from 202 to 562 and lie close to a straight line that starts at 137. A dashed line, the inputs of the program, starts at 120 and is a little steeper."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-lab-read-the-slope", "source": "figs/P7/p7-07-lab-read-the-slope.py", "function": "read", "labels": ["fig:btv-lab-read-the-slope"], "sha256": "56ddeeb1cc71279b3f6ce826792df5cf872be08cfc2ce08e28bb9fdf034368a4", "kind": "graph", "alt": "The slope of each step in millivolts for a factor of ten, from 0 to 600, against the mean current from 0 to 8 milliamperes. Five open rings rise from 202 to 562 and lie close to a straight line that starts at 137. A dashed line, the inputs of the program, starts at 120 and is a little steeper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

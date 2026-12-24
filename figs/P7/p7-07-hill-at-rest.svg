@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p7-07-hill-at-rest from figs/P7/p7-07-hill-at-rest.py, function rest; fig:btv-hill-at-rest -->
-<metadata id="m3-figure">{"name": "p7-07-hill-at-rest", "source": "figs/P7/p7-07-hill-at-rest.py", "function": "rest", "labels": ["fig:btv-hill-at-rest"], "sha256": "b0ba38e7c537b9e94eeb3325bcc905f18b7adb6cb02e44f4991706132ccbbda0", "kind": "graph", "alt": "A curve of the energy along the way of one electron. Two flat ends at the same height and a hill between them, 50 kilojoules for each mole above both. Below the left end stands: oxidized form, electron still in the metal. Below the right end: reduced form."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-hill-at-rest", "source": "figs/P7/p7-07-hill-at-rest.py", "function": "rest", "labels": ["fig:btv-hill-at-rest"], "sha256": "ea0ef191b332692ed0dabca6183e4cd0cfdf07399920bee4d8a53b5648ca582b", "kind": "graph", "alt": "A curve of the energy along the way of one electron. Two flat ends at the same height and a hill between them, 50 kilojoules for each mole above both. Below the left end stands: oxidized form, electron still in the metal. Below the right end: reduced form."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

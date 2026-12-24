@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-07-whole-equation from figs/P7/p7-07-whole-equation.py, function whole; fig:btv-whole-equation -->
-<metadata id="m3-figure">{"name": "p7-07-whole-equation", "source": "figs/P7/p7-07-whole-equation.py", "function": "whole", "labels": ["fig:btv-whole-equation"], "sha256": "ef560f8e524f516ba8c07acfdbf9388638b86d7ad91416d9553ece5c8c98ff54", "kind": "graph", "alt": "The current in units of the exchange current against the overpotential from minus 150 to plus 150 millivolts. The thick curve goes from minus 18.5 through zero to plus 18.5, flat in the middle and steep at both ends. A thin solid line, the oxidation, lies on it at the right, and a thin dashed line, the reduction, lies on it at the left."}</metadata>
+<metadata id="m3-figure">{"name": "p7-07-whole-equation", "source": "figs/P7/p7-07-whole-equation.py", "function": "whole", "labels": ["fig:btv-whole-equation"], "sha256": "f2c7f8eb25f7a91072093b81f1188e57a7b875f224bd2b1502f7e03c10a66d09", "kind": "graph", "alt": "The current in units of the exchange current against the overpotential from minus 150 to plus 150 millivolts. The thick curve goes from minus 18.5 through zero to plus 18.5, flat in the middle and steep at both ends. A thin solid line, the oxidation, lies on it at the right, and a thin dashed line, the reduction, lies on it at the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -302,10 +302,10 @@
 <use xlink:href="#glyph-2-7" x="312.333" y="37.876"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-2-8" x="45.158" y="174.903"/>
-<use xlink:href="#glyph-2-4" x="50.954" y="174.903"/>
-<use xlink:href="#glyph-2-5" x="55.113" y="174.903"/>
-<use xlink:href="#glyph-2-6" x="59.272" y="174.903"/>
-<use xlink:href="#glyph-2-7" x="61.24" y="174.903"/>
+<use xlink:href="#glyph-2-8" x="46.516" y="168.937"/>
+<use xlink:href="#glyph-2-4" x="52.312" y="168.937"/>
+<use xlink:href="#glyph-2-5" x="56.471" y="168.937"/>
+<use xlink:href="#glyph-2-6" x="60.63" y="168.937"/>
+<use xlink:href="#glyph-2-7" x="62.597" y="168.937"/>
 </g>
 </svg>
