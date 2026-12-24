@@ -1,0 +1,11 @@
+key: wikipediabilayerphase2026
+type: web
+title: "Lipid bilayer phase behavior"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Lipid_bilayer_phase_behavior
+accessed: 2026-12-24
+open: true
+note: "A table of the temperatures at which sheets of one lipid change from fluid to gel."
+uses:
+  B1/11: "The five temperatures of the table on stiff sheets."

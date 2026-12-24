@@ -1,0 +1,14 @@
+key: nagy2022
+type: article
+authors: [Roland Nagy, Réka Kothencz, Máté Hartyányi, László Bartha]
+title: "Relationship between Some Colloidal Properties of Non-Ionic-Anionic Surfactant Mixtures"
+journal: "Processes"
+volume: 10
+number: 6
+year: 2022
+pages: "1136"
+doi: 10.3390/pr10061136
+open: true
+note: "The formulas for the volume and the length of a chain, after Tanford, and the borders of the packing number."
+uses:
+  B1/11: "The size of a tail from its number of carbon atoms."
