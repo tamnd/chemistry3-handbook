@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure b1-10-check-which-material from figs/B1/b1-10-check-which-material.py, function f; fig:swe-which-material -->
-<metadata id="m3-figure">{"name": "b1-10-check-which-material", "source": "figs/B1/b1-10-check-which-material.py", "function": "f", "labels": ["fig:swe-which-material"], "sha256": "d619f386fbb257e7ee14d9672224c7d67b7d66d73e204016b80d7804c251ac06", "kind": "drawing", "alt": "Four cards with a line of 40 dots for the units of a chain. A: links alpha-1,4 along the chain, no branches. B: links beta-1,4 along the chain, no branches. C: links alpha-1,4 along the chain, and a side chain with an alpha-1,6 link at about each 13th unit. D: the same, with a side chain at about each 25th unit."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-check-which-material", "source": "figs/B1/b1-10-check-which-material.py", "function": "f", "labels": ["fig:swe-which-material"], "sha256": "60911cc173aa1d9f81e173522210c891e8efad655b8a6253c26c871dc2f8b482", "kind": "drawing", "alt": "Four cards with a line of 40 dots for the units of a chain. A: links alpha-1,4 along the chain, no branches. B: links beta-1,4 along the chain, no branches. C: links alpha-1,4 along the chain, and a side chain with an alpha-1,6 link at about each 13th unit. D: the same, with a side chain at about each 25th unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

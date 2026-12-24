@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b1-10-ends-count from figs/B1/b1-10-ends-count.py, function f; fig:swe-ends -->
-<metadata id="m3-figure">{"name": "b1-10-ends-count", "source": "figs/B1/b1-10-ends-count.py", "function": "f", "labels": ["fig:swe-ends"], "sha256": "2b8630c944d36662a8c179a1b5993f5eb1913390fa8d05684f7719c78533f965", "kind": "graph", "alt": "Two graphs over the number of tiers from 1 to 12. In the upper one, with a scale in steps of ten, the dots of the outer chains lie on a straight line from 1 to 2048. In the lower one the part of all chains that lies in the last tier begins at 1, falls to 0.67 with two tiers and 0.57 with three, and stays near one half."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-ends-count", "source": "figs/B1/b1-10-ends-count.py", "function": "f", "labels": ["fig:swe-ends"], "sha256": "e8fd17ac2fcfe8e5514d31292a5cc229815e7e9128ab0611d9cd0756b26f9985", "kind": "graph", "alt": "Two graphs over the number of tiers from 1 to 12. In the upper one, with a scale in steps of ten, the dots of the outer chains lie on a straight line from 1 to 2048. In the lower one the part of all chains that lies in the last tier begins at 1, falls to 0.67 with two tiers and 0.57 with three, and stays near one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

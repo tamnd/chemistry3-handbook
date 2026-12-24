@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure b1-10-field-family-of-glucose from figs/B1/b1-10-field-family-of-glucose.py, function f; fig:swe-family -->
-<metadata id="m3-figure">{"name": "b1-10-field-family-of-glucose", "source": "figs/B1/b1-10-field-family-of-glucose.py", "function": "f", "labels": ["fig:swe-family"], "sha256": "ae749089fcf08cda237732bac88aeb6b3ee60d2bd271a2cf5c6813d440a6efec", "kind": "structure", "alt": "Four rings. Glucose: a chair with all groups flat. Mannose: the same chair, but the OH group of carbon 2 stands upright, in colour. Galactose: the OH group of carbon 4 stands upright, in colour. Fructose: a flat ring of five with the ring oxygen atom, carbon 2 with an OH group and a CH2OH group in colour, and carbon 3, 4 and 5 as in glucose."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-field-family-of-glucose", "source": "figs/B1/b1-10-field-family-of-glucose.py", "function": "f", "labels": ["fig:swe-family"], "sha256": "a310a76d6547aab9972cd1ccfe91a52c892e8fe02c6ee1d08295be78874d9b05", "kind": "structure", "alt": "Four rings. Glucose: a chair with all groups flat. Mannose: the same chair, but the OH group of carbon 2 stands upright, in colour. Galactose: the OH group of carbon 4 stands upright, in colour. Fructose: a flat ring of five with the ring oxygen atom, carbon 2 with an OH group and a CH2OH group in colour, and carbon 3, 4 and 5 as in glucose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

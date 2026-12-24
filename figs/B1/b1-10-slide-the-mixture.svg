@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-10-slide-the-mixture from figs/B1/b1-10-slide-the-mixture.py, function f; fig:swe-slide -->
-<metadata id="m3-figure">{"name": "b1-10-slide-the-mixture", "source": "figs/B1/b1-10-slide-the-mixture.py", "function": "f", "labels": ["fig:swe-slide"], "sha256": "8b256fc4408c2732fecc6de5037059f673d7a2b0a3a617ac893f7ada89722aa8", "kind": "graph", "alt": "A graph of the turn of light against the share of alpha from 0 to 1. The straight line goes from 18.7 at the share 0 to 112.2 at the share 1. A mark at the share 0.363 goes up to the line and then left to 52.6. A table beside it gives the share, the turn and the energy: 0.2 with 37.4 and 3.44 kilojoules per mole, 0.363 with 52.6 and 1.40, 0.5 with 65.5 and 0, 0.8 with 93.5 and minus 3.44."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-slide-the-mixture", "source": "figs/B1/b1-10-slide-the-mixture.py", "function": "f", "labels": ["fig:swe-slide"], "sha256": "98cd2548e20e8849f180efce1d86be2940d5bf595bd74800754d7f5ede0b2fb3", "kind": "graph", "alt": "A graph of the turn of light against the share of alpha from 0 to 1. The straight line goes from 18.7 at the share 0 to 112.2 at the share 1. A mark at the share 0.363 goes up to the line and then left to 52.6. A table beside it gives the share, the turn and the energy: 0.2 with 37.4 and 3.44 kilojoules per mole, 0.363 with 52.6 and 1.40, 0.5 with 65.5 and 0, 0.8 with 93.5 and minus 3.44."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

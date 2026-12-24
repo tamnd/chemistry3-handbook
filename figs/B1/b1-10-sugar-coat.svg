@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
 <!-- figure b1-10-sugar-coat from figs/B1/b1-10-sugar-coat.py, function f; fig:swe-coat -->
-<metadata id="m3-figure">{"name": "b1-10-sugar-coat", "source": "figs/B1/b1-10-sugar-coat.py", "function": "f", "labels": ["fig:swe-coat"], "sha256": "919d0133a7b27c7af0b2b72cbfc76ade5757686ea459e377781c9fc9084df95c", "kind": "drawing", "alt": "A cut through the outside of a cell. Below a membrane, a double row of lipids 4 nanometres thick. Two proteins stand in it. One is long and reaches about 20 nanometres outward, and eight short branched chains of small coloured hexagons stand on both of its sides. The other one is round and carries three such chains. A ruler shows 10 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-sugar-coat", "source": "figs/B1/b1-10-sugar-coat.py", "function": "f", "labels": ["fig:swe-coat"], "sha256": "042b3bdbff63f6f095da2ad10260557fcb34eb2df499af3cfd115986151d7fdd", "kind": "drawing", "alt": "A cut through the outside of a cell. Below a membrane, a double row of lipids 4 nanometres thick. Two proteins stand in it. One is long and reaches about 20 nanometres outward, and eight short branched chains of small coloured hexagons stand on both of its sides. The other one is round and carries three such chains. A ruler shows 10 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
