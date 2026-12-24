@@ -1,0 +1,5 @@
+"ceiling $(N-1)/\\sqrt{N}$": "trần $(N-1)/\\sqrt{N}$"
+"limit of Grubbs, 5 percent": "giới hạn Grubbs, 5 phần trăm"
+"three times $s$": "ba lần $s$"
+"28.95 in the flour": "28,95 trong bột mì"
+"A graph over the number of readings from 3 to 30. The ceiling climbs from 1.15 at 3 to 2.85 at 10, 4.69 at 24 and 5.3 at 30. The limit of Grubbs climbs from 1.15 to 2.29, 2.80 and 2.91. The room between them is shaded; it is closed at 3 and opens to the right. A dashed line at 3 meets the ceiling at 11 readings. The 28.95 of the flour lies at 4.66, close under the ceiling.": "Một đồ thị theo số lượng số đọc từ 3 đến 30. Cái trần đi lên từ 1,15 ở 3 đến 2,85 ở 10; 4,69 ở 24 và 5,3 ở 30. Giới hạn Grubbs đi lên từ 1,15 đến 2,29; 2,80 và 2,91. Khoảng trống giữa hai đường được tô; nó khép lại ở 3 và mở ra về bên phải. Một đường nét gạch ở 3 gặp cái trần ở 11 số đọc. Giá trị 28,95 của bột mì nằm ở 4,66, sát dưới trần."

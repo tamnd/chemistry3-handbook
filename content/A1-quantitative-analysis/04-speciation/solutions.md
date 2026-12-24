@@ -273,7 +273,7 @@ The chloride is the only fixed ion. The balance becomes a quadratic equation for
 (a) Pure water already has pH 7. An acid only brings protons, so with it the pH must be lower.
 
 (b) $h = 10^{-7} + K_\mathrm{w}/h$, where $10^{-7}$ is the chloride. Multiply by $h$: $h^2 - 10^{-7} h - 10^{-14} = 0$. The positive answer is
-$$ h = \frac{10^{-7} + \sqrt{10^{-14} + 4 \times 10^{-14}}}{2} = 1.62 \times 10^{-7} . $$
+$$ h = \frac{10^{-7} + \sqrt{10^{-14} + 4 \times 10^{-14}}}{2} = \qty{1.62}{} \times 10^{-7} . $$
 
 (c) The acid gave $1.00 \times 10^{-7}$ of the $1.62 \times 10^{-7}$, which is 62 percent. The rest is from the water. Pure water would have given $1.00 \times 10^{-7}$. So the water gives less when an acid is there: $0.62 \times 10^{-7}$.
 
