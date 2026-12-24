@@ -1,0 +1,11 @@
+key: nciformaldehyde2024
+type: web
+title: "Formaldehyde"
+publisher: National Cancer Institute
+year: 2024
+url: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/formaldehyde
+accessed: 2026-12-24
+open: true
+note: "What formaldehyde is, how people breathe it in, and the cancers that it causes in workers."
+uses:
+  O2/01: "The warning about methanal."

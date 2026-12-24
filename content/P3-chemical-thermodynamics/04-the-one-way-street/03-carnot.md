@@ -43,7 +43,7 @@ This makes four strokes, and @fig:one-four-strokes shows them.
 3. It touches the cold bath and is pressed slowly from $V_3$ to $V_4$. It gives heat away.
 4. In the sleeve it is pressed on from $V_4$ to $V_1$ and gets warm again, up to $T_\mathrm{h}$.
 
-::: derivation der:one-carnot (The largest share) {lean="none: two logarithms and a ratio"}
+::: derivation der:one-carnot (The largest share)
 Take $n$ moles of an ideal gas. In strokes 1 and 3 its temperature stays the same, so its energy stays the same too, and the heat is the work that it does (Chapter 2):
 $$ q_\mathrm{h} = nRT_\mathrm{h}\ln\frac{V_2}{V_1}, \qquad q_\mathrm{c} = nRT_\mathrm{c}\ln\frac{V_4}{V_3}. $$
 In strokes 2 and 4 no heat goes in or out, and $T V^{R/C_{V,\mathrm{m}}}$ keeps its value. Stroke 2 links $V_2$ with $V_3$, stroke 4 links $V_1$ with $V_4$:
@@ -52,6 +52,10 @@ Divide the first by the second. The temperatures drop out, and $V_2/V_1 = V_3/V_
 $$ \frac{q_\mathrm{c}}{q_\mathrm{h}} = -\frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-heat-ratio}
 With @eq:one-share the share is
 $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot}
+:::
+
+::: lean der:one-carnot
+**A computer checked this.** Lean checked @eq:one-heat-ratio and @eq:one-carnot from the four strokes of an ideal gas. Then it checked something larger, with the same things as given as in @sec:one-same-law. An engine that can run backward has the largest share of all engines between the same two baths. So all engines that can run backward have the same share, whatever is inside. For all other engines Lean proved only that their share is not larger. That friction makes it smaller is physics.
 :::
 
 ::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}

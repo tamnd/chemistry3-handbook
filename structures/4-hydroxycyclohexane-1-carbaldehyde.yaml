@@ -1,0 +1,17 @@
+id: 4-hydroxycyclohexane-1-carbaldehyde
+name: 4-hydroxycyclohexane-1-carbaldehyde
+formula: C7H12O2
+charge: 0
+smiles: "OC1CCC(CC1)C=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.021, -1.056]
+    - [-1.155, -0.556]
+    - [-0.289, -1.056]
+    - [0.577, -0.556]
+    - [0.577, 0.444]
+    - [-0.289, 0.944]
+    - [-1.155, 0.444]
+    - [1.443, 0.944]
+    - [2.309, 0.444]

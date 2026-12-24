@@ -1,0 +1,11 @@
+key: cod7061269
+type: web
+title: "Crystallography Open Database, entry 7061269: copper sulfate without water, the white salt"
+publisher: Crystallography Open Database
+year: 2022
+url: https://www.crystallography.net/cod/7061269.html
+accessed: 2026-12-24
+open: true
+note: "P n m a, measured at 100 K, colour given as clear colourless. From M. A. Ibrahim and R. T. Boeré, New Journal of Chemistry 46, 2022, pages 5479 to 5488."
+uses:
+  I2/04: "Six oxygen atoms of sulfates round copper, two each at 192, 204 and 236 pm, computed from the cell."

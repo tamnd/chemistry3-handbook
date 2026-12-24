@@ -1,0 +1,5 @@
+"pure ammonia": "ammonia tinh khiết"
+"in the mixture": "trong hỗn hợp"
+"$\\phi$ \\strut of ammonia": "$\\phi$ \\strut của ammonia"
+"pressure in bar": "áp suất, bar"
+"phi of ammonia from 0 to 1000 bar. Pure, it falls to 0.91 near 600 bar and comes back to 0.94. In the mixture it stays between 0.99 and 1.00 up to 380 bar and climbs to 1.09. At 100 bar the two points are at 0.971 and 0.994.": "phi của ammonia từ 0 đến 1000 bar. Khi tinh khiết, nó giảm đến 0,91 ở gần 600 bar rồi trở lại 0,94. Trong hỗn hợp, nó ở giữa 0,99 và 1,00 cho đến 380 bar rồi tăng đến 1,09. Ở 100 bar, hai điểm nằm tại 0,971 và 0,994."

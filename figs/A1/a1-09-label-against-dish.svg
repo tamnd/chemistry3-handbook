@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure a1-09-label-against-dish from figs/A1/a1-09-label-against-dish.py, function three; fig:grv-label-against-dish -->
-<metadata id="m3-figure">{"name": "a1-09-label-against-dish", "source": "figs/A1/a1-09-label-against-dish.py", "function": "three", "labels": ["fig:grv-label-against-dish"], "sha256": "80f4bacd550c4fb9bdede99e5c5efef32adc5195ba644ff7b26a491288b3a3e9", "kind": "drawing", "alt": "Three panels. First: a list of ions with a sum line, never dried. Second: a dish in an oven with the thermometer at 180 degrees. Third: a dish in an oven with the thermometer at 103 to 105 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-label-against-dish", "source": "figs/A1/a1-09-label-against-dish.py", "function": "three", "labels": ["fig:grv-label-against-dish"], "sha256": "2e0703c14feca472a58bd0d134f49d7762aaa9822bf1923b47a1585ad516120c", "kind": "drawing", "alt": "Three panels. First: a list of ions with a sum line, never dried. Second: a dish in an oven with the thermometer at 180 degrees. Third: a dish in an oven with the thermometer at 103 to 105 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
