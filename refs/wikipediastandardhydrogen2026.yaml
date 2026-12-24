@@ -1,0 +1,11 @@
+key: wikipediastandardhydrogen2026
+type: web
+title: "Standard hydrogen electrode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Standard_hydrogen_electrode
+accessed: 2026-12-23
+open: true
+note: "The page was read for the build of the electrode and the meaning of its zero."
+uses:
+  P7/02: "The zero of the scale of potentials."

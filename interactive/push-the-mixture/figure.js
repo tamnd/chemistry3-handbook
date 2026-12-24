@@ -38,7 +38,7 @@ chbFigure("push-the-mixture", (function () {
       var out = [], vi = t.lang === "vi", exact = [], law = [], r = bend(v), i, x, e, f, down = v.size < 0, a;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       a = down ? [-60, -40, -20, 0] : [0, 20, 40, 60];
-      f = plane(out, [52, 36, 430, 222], [0, 500, 1000, 1500, 2000, 2500], a, "<tspan class=\"it\">t</tspan> (µs)", vi ? "dư so với cân bằng (% của A)" : "too much of A (% of A)", 0, t);
+      f = plane(out, [52, 36, 430, 222], [0, 500, 1000, 1500, 2000, 2500], a, "<tspan class=\"it\">t</tspan> (µs)", vi ? "A thừa ra (% của A)" : "too much of A (% of A)", 0, t);
       for (i = 0; i <= 250; i++) {
         x = 10 * i; e = Math.exp(-x / m.law);
         law.push([x, v.size * e]); exact.push([x, v.size * e / (1 + r * (1 - e))]);

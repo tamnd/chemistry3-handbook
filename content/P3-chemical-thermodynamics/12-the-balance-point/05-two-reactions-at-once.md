@@ -13,7 +13,7 @@ Neither. If you solve the first, the second spoils its balance. If you then solv
 
 Give each reaction its own extent, $\xi_1$ and $\xi_2$. A mixture is now a point on a map, and $G_\mathrm{sys}$ is the height of the land above it.
 
-::: derivation der:ext-two-slopes (Two reactions, two slopes, one lowest point) {lean="none: the same sum as for one reaction, sorted by two extents"}
+::: derivation der:ext-two-slopes (Two reactions, two slopes, one lowest point)
 The system is closed, at constant temperature and pressure. Two reactions can run in it.
 
 *Step 1.* Each amount changes by both reactions, and the changes add:
@@ -25,6 +25,10 @@ $$ \mathrm{d}G_\mathrm{sys} = \Delta G_1\,\mathrm{d}\xi_1 + \Delta G_2\,\mathrm{
 *Step 3.* The two extents can change independently of each other. If $\Delta G_1$ were not zero, a small step in $\xi_1$ with $\mathrm{d}\xi_2 = 0$ would lower $G_\mathrm{sys}$ in one of the two directions. The same holds for $\Delta G_2$. So at the lowest point *both* are zero.
 
 *Step 4.* For each of them the four lines of @der:ext-k-from-g hold without a change. Therefore $Q_1 = K_1$ and $Q_2 = K_2$ in one and the same mixture.
+:::
+
+::: lean der:ext-two-slopes
+**A computer checked this.** The derivation shows that all slopes are zero at the lowest point. Lean checked the other direction, and not this one. Any number of ideal gases may stand over any number of pure solids, and any number of reactions may run. If all slopes are zero in one mixture, and no gas is missing in it, every other gas that the reactions can make lies higher, so there is no second lowest point. One thing went in: each molecule of the gas has at least one atom that never goes into a solid. Over carbon these are the atoms of H and O. Lean did not check that a point with all slopes zero exists.
 :::
 
 @fig:ext-two-valleys-at-once is the map of this land for steam over hot carbon.

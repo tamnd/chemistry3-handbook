@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-09-balance-as-counter from figs/A1/a1-09-balance-as-counter.py, function counter; fig:grv-balance-counter -->
-<metadata id="m3-figure">{"name": "a1-09-balance-as-counter", "source": "figs/A1/a1-09-balance-as-counter.py", "function": "counter", "labels": ["fig:grv-balance-counter"], "sha256": "fadfcfa0a18425759ef1af654b827e4fc2d62cad01f401d117020e0767e42c3b", "kind": "drawing", "alt": "Two balances with an arrow between them. On the left one lies a piece of silver, 7.24427 grams, and below it stand six silver atoms. On the right one lies a white solid, 9.62508 grams, and below it stand six pairs of one silver and one chlorine each. Over the arrow stands: each silver takes one chlorine, 2.38081 grams more."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-balance-as-counter", "source": "figs/A1/a1-09-balance-as-counter.py", "function": "counter", "labels": ["fig:grv-balance-counter"], "sha256": "04bcb8d1d30bee726315bd1659a90f5b8a5dfc534f25bcf3b42e4b2991d76c44", "kind": "drawing", "alt": "Two balances with an arrow between them. On the left one lies a piece of silver, 7.24427 grams, and below it stand six silver atoms. On the right one lies a white solid, 9.62508 grams, and below it stand six pairs of one silver and one chlorine each. Over the arrow stands: each silver takes one chlorine, 2.38081 grams more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

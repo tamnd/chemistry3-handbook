@@ -1,7 +1,7 @@
 ---
 title: Dòng vòng
 source: content/A2-structure-determination-by-spectroscopy/07-shielded-proton/05-the-ring-current.md
-source_hash: f259d983
+source_hash: 06ca649b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Vạch đo được ở 5,45, cách một phần tư ppm. Chính hai chỗ ấy 
 Bây giờ bạn có vòng ở 7,36. Một nhóm trên vòng làm gì? Có nhóm kéo electron ra khỏi vòng, có nhóm đẩy electron vào. Tập O1 có lí do (@sec:whe-share-and-pull). Trên bản đồ bạn thấy điều này:
 
 ::: figure fig:shi-pushes {fig=a2-07-ring-pushes-and-pulls width=1}
-4-Hydroxybenzaldehyde. Hai hydrogen cạnh CHO đứng bên trái benzene, và hai hydrogen cạnh OH đứng bên phải nó. Các độ chuyển dịch của bản ghi 582 của BMRB, do Francisca Jofre, Mark Anderson và John Markley làm, 500 MHz, trong DMSO [@bmrb2026]; benzene trong DMSO lấy từ @fulmer2010.
+4-Hydroxybenzaldehyde. Hai hydrogen cạnh CHO đứng bên trái benzene, và hai hydrogen cạnh OH đứng bên phải nó. Các độ chuyển dịch của bản ghi 582 của BMRB, do Francisca Jofre, Mark Anderson và John Markley làm, 500 MHz, trong DMSO [@bmrb2026]; benzene trong DMSO lấy từ các bảng của Fulmer và cộng sự [@fulmer2010].
 :::
 
 - Một C=O trên vòng *kéo*. Các hydrogen cạnh nó đi sang trái. Trong phân tử này chúng đứng ở 7,76 ppm.

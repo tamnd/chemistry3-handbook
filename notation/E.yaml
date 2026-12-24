@@ -25,6 +25,12 @@ conventions:
   - "The unit kWh is 3.6 MJ. A chapter that uses it says so once."
   - "A result stands first in grams, millilitres or spoons, and then in moles where a chapter counts particles."
   - "An ingredient has up to four names: the word on the pack, the name in the European list for cosmetics, the name of the chemist and the formula. A chapter uses the word on the pack after the first use."
+  - "In E2 the units ppm, ppb and ppt are shares of the molecules of dry air: one in a million, one in a billion (10^9), one in a trillion (10^12). In E1 ppm is one milligram in one kilogram, and the two are not the same. For water E2 writes mg/L, µg/L and ng/L and never ppm."
+  - "One Tg is one million tonnes, one Gt and one Pg are one billion tonnes. Carbon is counted as GtC, and 1 GtC is 3.664 Gt of carbon dioxide."
+  - "A range is part of its number, as in 575 [553 to 586] Tg. The text says once what the range means in its source: one standard deviation, 68 percent, 90 percent, or the lowest and the highest of the models."
+  - "The four boxes of E2 have one colour and one sign each in the whole volume: air a cloud, water a wave, soil a hatch, living things a leaf. A source is an arrow with a full head, a sink an arrow with an open head."
+  - "In E2 the constant of Henry's law has the form of P2, concentration over pressure, and a large value means that the gas goes into the water. In P3 the same sign is a pressure and goes the other way."
+  - "The Dobson unit DU, BOD_5, PM_2.5 and PM_10 stand upright. The letter H is the scale height in E2, S is a source and never an entropy, and F stands only in the forcing Delta F."
 
 symbols:
   # E1 Chemistry of Everyday Things
@@ -130,3 +136,153 @@ symbols:
     concept: contact-angle
     volume: E1/06-pots-and-pans
     local: false
+  - latex: m
+    macro: ""
+    meaning: mass of a substance in a box, the store
+    concept: box-model
+    volume: E2
+    local: false
+  - latex: S
+    macro: ""
+    meaning: source, the mass that enters a box in a unit of time
+    concept: box-model
+    volume: E2
+    local: false
+  - latex: k
+    macro: ""
+    meaning: rate constant of a loss, the share that leaves in a unit of time
+    concept: rate-constant
+    volume: E2
+    local: false
+  - latex: \tau
+    macro: ""
+    meaning: residence time
+    concept: residence-time
+    volume: E2
+    local: false
+  - latex: t_{1/2}
+    macro: ""
+    meaning: half-life
+    concept: half-life
+    volume: E2
+    local: false
+  - latex: K_\mathrm{aw}
+    macro: ""
+    meaning: concentration in air divided by concentration in water
+    concept: partition-coefficient
+    volume: E2
+    local: false
+  - latex: K_\mathrm{H}
+    macro: ""
+    meaning: constant of Henry's law, concentration in water divided by pressure of the gas
+    concept: henry-law
+    volume: E2
+    local: false
+  - latex: K_\mathrm{ow}
+    macro: ""
+    meaning: concentration in octanol divided by concentration in water
+    concept: octanol-water-ratio
+    volume: E2
+    local: false
+  - latex: K_\mathrm{oc}
+    macro: ""
+    meaning: amount in the organic carbon of a soil divided by amount in water
+    concept: sorption
+    volume: E2
+    local: false
+  - latex: f_\mathrm{oc}
+    macro: ""
+    meaning: share of organic carbon in the mass of a soil
+    concept: sorption
+    volume: E2
+    local: false
+  - latex: K_\mathrm{d}
+    macro: ""
+    meaning: amount in one kilogram of soil divided by amount in one litre of water
+    concept: sorption
+    volume: E2
+    local: false
+  - latex: H
+    macro: ""
+    meaning: scale height of the air
+    concept: scale-height
+    volume: E2
+    local: false
+  - latex: p
+    macro: ""
+    meaning: pressure
+    concept: gas-pressure
+    volume: E2
+    local: false
+  - latex: n
+    macro: ""
+    meaning: number of molecules in one cubic centimetre
+    concept: ""
+    volume: E2
+    local: false
+  - latex: T
+    macro: ""
+    meaning: temperature
+    concept: thermodynamic-temperature
+    volume: E2
+    local: false
+  - latex: J
+    macro: ""
+    meaning: rate constant of a reaction with light
+    concept: rate-constant
+    volume: E2
+    local: false
+  - latex: \Delta F
+    macro: ""
+    meaning: radiative forcing
+    concept: radiative-forcing
+    volume: E2
+    local: false
+  - latex: D
+    macro: ""
+    meaning: oxygen deficit, saturation minus what is there
+    concept: oxygen-sag
+    volume: E2/08-oxygen-nutrients-and-dead-rivers
+    local: true
+  - latex: L
+    macro: ""
+    meaning: oxygen demand that is still in the water
+    concept: oxygen-demand
+    volume: E2/08-oxygen-nutrients-and-dead-rivers
+    local: true
+  - latex: L_0
+    macro: ""
+    meaning: oxygen demand at the pipe
+    concept: oxygen-demand
+    volume: E2/08-oxygen-nutrients-and-dead-rivers
+    local: true
+  - latex: k_\mathrm{d}
+    macro: ""
+    meaning: rate constant of the decay of the waste
+    concept: rate-constant
+    volume: E2/08-oxygen-nutrients-and-dead-rivers
+    local: true
+  - latex: k_\mathrm{r}
+    macro: ""
+    meaning: rate constant of the new air
+    concept: rate-constant
+    volume: E2/08-oxygen-nutrients-and-dead-rivers
+    local: true
+  - latex: R_\mathrm{f}
+    macro: ""
+    meaning: retardation factor
+    concept: retardation-factor
+    volume: E2/12-waste-and-repair
+    local: true
+  - latex: s
+    macro: ""
+    meaning: standard deviation of the blanks
+    concept: standard-deviation
+    volume: E2/13-measuring-a-trace
+    local: true
+  - latex: c_\mathrm{L}
+    macro: ""
+    meaning: detection limit as a concentration
+    concept: detection-limit
+    volume: E2/13-measuring-a-trace
+    local: true

@@ -23,7 +23,7 @@ def blocked(c):
                 dye(c, x - 0.05, y - 0.05, 0.24, holds=holds)
             else:
                 ring(c, x, y, 0.25, holds="Mg" if what == "closed" else None, turn=40 + 80 * i)
-    for x, words, what in ((0.4, "magnesium in a claw", 0), (4.9, "free claw", 1), (7.6, "dye", 2), (9.5, "dye with another metal", 3)):
+    for x, words, what in ((0.4, "magnesium in a claw", 0), (4.65, "free claw", 1), (7.1, "dye", 2), (9.5, "dye with another metal", 3)):
         if what < 2:
             ring(c, x, 0.42, 0.25, holds=None if what else "Mg")
         else:

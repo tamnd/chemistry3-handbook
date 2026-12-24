@@ -1,0 +1,12 @@
+key: maling
+type: web
+authors: [Ma Ling]
+title: "馬氏南唐書, 卷二十四 (History of the Southern Tang by Ma, Book 24)"
+publisher: "Wikisource"
+year: 2026
+url: https://zh.wikisource.org/wiki/%E9%A6%AC%E6%B0%8F%E5%8D%97%E5%94%90%E6%9B%B8/%E5%8D%B724
+accessed: 2026-12-24
+open: true
+note: "In Chinese, in the version 2073805 of the page. The writer tells of Geng and doubts the matter. The translation is ours, and nobody who studies classical Chinese has checked it."
+uses:
+  F6/02: "The second report on Geng Xiansheng, with a doubt."
