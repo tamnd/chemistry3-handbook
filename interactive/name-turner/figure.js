@@ -5,16 +5,16 @@ chbFigure("name-turner", (function () {
   var W = 400, H = 190, MARK = "#0F6868", BAND = "#B45309";
   /* old name; 1787; today in English and in Vietnamese; the two parts in both languages; which parts the old name tells */
   var OLD = [
-    ["sucre de saturne", "acétite de plomb", "lead(II) acetate", "chì(II) axetat", ["lead", "chì"], ["acetate", "axetat"], [1, 0]],
-    ["vitriol de Chypre", "sulfate de cuivre", "copper(II) sulfate", "đồng(II) sunfat", ["copper", "đồng"], ["sulfate", "sunfat"], [0, 0]],
-    ["sel d'Epsom", "sulfate de magnésie", "magnesium sulfate", "magie sunfat", ["magnesium", "magie"], ["sulfate", "sunfat"], [0, 0]],
-    ["sel de Glauber", "sulfate de soude", "sodium sulfate", "natri sunfat", ["sodium", "natri"], ["sulfate", "sunfat"], [0, 0]],
-    ["sel marin", "muriate de soude", "sodium chloride", "natri clorua", ["sodium", "natri"], ["chloride", "clorua"], [0, 0]],
-    ["safran de mars", "oxide de fer", "iron oxide", "oxit sắt", ["iron", "sắt"], ["oxygen", "oxi"], [1, 0]],
-    ["beurre de zinc", "muriate de zinc sublimé", "zinc chloride", "kẽm clorua", ["zinc", "kẽm"], ["chloride", "clorua"], [1, 0]],
-    ["cristaux de lune", "nitrate d'argent", "silver nitrate", "bạc nitrat", ["silver", "bạc"], ["nitrate", "nitrat"], [1, 0]],
-    ["huile de vitriol", "acide sulfurique", "sulfuric acid", "axit sunfuric", ["an acid", "axit"], ["sulfur", "lưu huỳnh"], [0, 0]],
-    ["lait de chaux", "chaux délayée dans l'eau", "calcium hydroxide in water", "canxi hiđroxit trong nước", ["lime", "vôi"], ["water", "nước"], [1, 0]]
+    ["sucre de saturne", "acétite de plomb", "lead(II) acetate", "lead(II) acetate", ["lead", "chì"], ["acetate", "acetate"], [1, 0]],
+    ["vitriol de Chypre", "sulfate de cuivre", "copper(II) sulfate", "copper(II) sulfate", ["copper", "đồng"], ["sulfate", "sulfate"], [0, 0]],
+    ["sel d'Epsom", "sulfate de magnésie", "magnesium sulfate", "magnesium sulfate", ["magnesium", "magnesium"], ["sulfate", "sulfate"], [0, 0]],
+    ["sel de Glauber", "sulfate de soude", "sodium sulfate", "sodium sulfate", ["sodium", "natri"], ["sulfate", "sulfate"], [0, 0]],
+    ["sel marin", "muriate de soude", "sodium chloride", "sodium chloride", ["sodium", "natri"], ["chloride", "chloride"], [0, 0]],
+    ["safran de mars", "oxide de fer", "iron oxide", "iron oxide", ["iron", "sắt"], ["oxygen", "oxygen"], [1, 0]],
+    ["beurre de zinc", "muriate de zinc sublimé", "zinc chloride", "zinc chloride", ["zinc", "kẽm"], ["chloride", "chloride"], [1, 0]],
+    ["cristaux de lune", "nitrate d'argent", "silver nitrate", "silver nitrate", ["silver", "bạc"], ["nitrate", "nitrate"], [1, 0]],
+    ["huile de vitriol", "acide sulfurique", "sulfuric acid", "sulfuric acid", ["an acid", "acid"], ["sulfur", "lưu huỳnh"], [0, 0]],
+    ["lait de chaux", "chaux délayée dans l'eau", "calcium hydroxide in water", "calcium hydroxide trong nước", ["lime", "vôi"], ["water", "nước"], [1, 0]]
   ];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 76%, var(--ink, #1a1a1a))"'; }

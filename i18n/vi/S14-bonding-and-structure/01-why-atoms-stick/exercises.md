@@ -45,7 +45,7 @@ Sổ thu chi của hydrogen và fluorine, có hai chỗ trống. Số 6,17 eV l�
 :::
 
 ::: exercise exr:tie-alone-in-space {level=2 kind=derivation}
-Hai nguyên tử hydrogen ở xa nhau và gần như đứng yên. Chúng có năng lượng bằng không. Chúng rơi về phía nhau, và không có ai khác ở gần. Năng lượng của cả cặp không mất đi đâu được. (a) Khi đi qua 74 pm, chúng có bao nhiêu năng lượng chuyển động? (b) Trên đường trở ra, khi ở 120 pm, chúng có bao nhiêu? (c) Vì sao chúng không thể dừng ở khoảng cách nào trong quãng ấy? (d) Một hạt thứ ba làm thay đổi điều gì trong các phép tính của bạn?
+Hai nguyên tử hydrogen ở xa nhau và gần như đứng yên. Chúng có năng lượng bằng 0. Chúng rơi về phía nhau, và không có ai khác ở gần. Năng lượng của cả cặp không mất đi đâu được. (a) Khi đi qua 74 pm, chúng có bao nhiêu năng lượng chuyển động? (b) Trên đường trở ra, khi ở 120 pm, chúng có bao nhiêu? (c) Vì sao chúng không thể dừng ở khoảng cách nào trong quãng ấy? (d) Một hạt thứ ba làm thay đổi điều gì trong các phép tính của bạn?
 :::
 
 ::: exercise exr:tie-upside-down {level=2 kind=context views=true}
