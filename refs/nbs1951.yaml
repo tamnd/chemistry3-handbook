@@ -1,0 +1,13 @@
+key: nbs1951
+type: book
+authors: [National Bureau of Standards]
+title: "Tables of Chemical Kinetics: Homogeneous Reactions, NBS Circular 510"
+publisher: U.S. Government Printing Office, Washington
+year: 1951
+url: https://archive.org/details/circularofbureau510nati
+accessed: 2026-12-24
+open: true
+note: "A work of the government of the United States. The pages are pictures, and some exponents in them are hard to read or cannot be right."
+uses:
+  O3/07: "Table 212.442, ethyl benzoates with hydroxide in several media, and seven rows of Table 212.471, chloromethyl benzenes in acetone with water. Typed once by an AI agent from pictures of the pages, on 2026-12-24."
+  O3/11: "The rate constants of 2-chloro-2-methylpropane in ethanol with water at 25 °C, and at five temperatures in ethanol with water (80 percent). Typed once by an AI agent from pictures of the pages, on 2026-12-24."
