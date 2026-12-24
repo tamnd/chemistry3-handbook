@@ -1,0 +1,11 @@
+key: handbookhalite
+type: web
+title: "Halite (Handbook of Mineralogy)"
+publisher: Mineral Data Publishing and the Mineralogical Society of America
+year: 2005
+url: https://www.handbookofmineralogy.org/pdfs/halite.pdf
+accessed: 2026-12-24
+open: true
+note: "The point group is 4/m -3 2/m, the largest of the cube, and the edge of the cell is 5.6404 angstroms."
+uses:
+  F7/03: "The crystal class of rock salt."
