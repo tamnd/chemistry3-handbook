@@ -33,7 +33,7 @@ inputs:
     start: 6
 readout:
   - key: left
-    label: {en: "Steps still in question", vi: "Số bước còn nghi ngờ"}
+    label: {en: "Steps still in question", vi: "Số bước còn bị nghi ngờ"}
     digits: 0
   - key: looks
     label: {en: "Looks that were needed", vi: "Số lần đã xem"}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f5-13-folder-tree from figs/F5/f5-13-folder.py, function tree; fig:onc-tree -->
-<metadata id="m3-figure">{"name": "f5-13-folder-tree", "source": "figs/F5/f5-13-folder.py", "function": "tree", "labels": ["fig:onc-tree"], "sha256": "93416fad328a06e3c48d9ba8f4b01250460d5fdcc330e48133c1dc34633de39c", "kind": "drawing", "alt": "A tree of folders. From the top folder, the repository of the book, one branch leads to data, P4, frere-enzyme with readings.csv, runs.csv and SHA256SUMS, in grey. The other leads to examples with F5 in blue, which holds rebuild and cmd/13-rebuild, and to the folder made with a broken frame, which holds rates.csv, three plots and table.txt."}</metadata>
+<metadata id="m3-figure">{"name": "f5-13-folder-tree", "source": "figs/F5/f5-13-folder.py", "function": "tree", "labels": ["fig:onc-tree"], "sha256": "87b012546d2ee61b98807ad8cdbf1189a87aed7f8465cf887e462df94037c486", "kind": "drawing", "alt": "A tree of folders. From the top folder, the repository of the book, one branch leads to data, P4, frere-enzyme with readings.csv, runs.csv and SHA256SUMS, in grey. The other leads to examples with F5 in blue, which holds rebuild and cmd/13-rebuild, and to the folder made with a broken frame, which holds rates.csv, three plots and table.txt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

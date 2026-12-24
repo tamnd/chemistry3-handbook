@@ -87,9 +87,9 @@ Mọi thứ cho cái thang, vẽ cùng một tỉ lệ. Hàng trên: những th�
 
 **Màu là một góc.** Hãy xếp các màu thành một vòng tròn, như ở bên trái của @fig:pro-lab-hue. Vị trí trên vòng gọi là góc màu (hue), một góc từ 0 đến 360 độ. Góc màu không phụ thuộc vào việc nước bắp cải đậm hay nhạt, trời sáng hay tối.
 
-Chia ba con số của cốc cho ba con số của tấm bìa. Làm thế là bỏ được màu của ánh đèn hay của bầu trời. Gọi các kết quả là $r$, $g$ và $b$. Gọi $d$ là số lớn nhất trừ số nhỏ nhất. Góc màu là
+Chia ba con số của cốc cho ba con số của tấm bìa. Làm thế là bỏ được màu của ánh đèn hay của bầu trời. Gọi các kết quả là $r$, $g$ và $b$. Gọi $d$ là số lớn nhất trừ số nhỏ nhất. Con số lớn nhất là con số trội. Góc màu là
 
-$$ h = 60\,\frac{g-b}{d} \ \ (r\ \text{lớn nhất}), \qquad h = 60\left(2 + \frac{b-r}{d}\right) \ \ (g\ \text{lớn nhất}), \qquad h = 60\left(4 + \frac{r-g}{d}\right) \ \ (b\ \text{lớn nhất}). $$ {#eq:pro-hue}
+$$ h = 60\,\frac{g-b}{d} \ \ (r\ \text{trội}), \qquad h = 60\left(2 + \frac{b-r}{d}\right) \ \ (g\ \text{trội}), \qquad h = 60\left(4 + \frac{r-g}{d}\right) \ \ (b\ \text{trội}). $$ {#eq:pro-hue}
 
 Màu đỏ nằm đúng chỗ vòng tròn khép lại. Nếu một cốc đỏ cho bạn chưa đến 20 thì hãy cộng thêm 360, nếu không hàng số của bạn sẽ nhảy vọt.
 
