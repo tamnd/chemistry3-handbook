@@ -1911,6 +1911,56 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: provenance
+    vi: lai lịch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: version control
+    vi: quản lí phiên bản
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: version
+    vi: phiên bản
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: history (of a folder)
+    vi: lịch sử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: step (of a history)
+    vi: bước
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: checksum
+    vi: tổng kiểm tra
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: archive (for data)
+    vi: kho lưu trữ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: flag (of a command)
+    vi: cờ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: emulator
+    vi: trình giả lập
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: conflict (of two versions)
+    vi: xung đột
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: command
     vi: lệnh
     home: F5

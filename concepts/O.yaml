@@ -495,7 +495,7 @@
     vi: tác nhân cơ kim
   forms:
     en: [organometallic reagents]
-  home: O2/04-carbon-and-hydride
+  home: O2/04-carbon-and-hydride/01-a-carbon-that-is-rich
   prerequisites: [carbonyl-group]
 - id: ylide
   term:
@@ -503,7 +503,7 @@
     vi: ylide
   forms:
     en: [ylides]
-  home: O2/04-carbon-and-hydride
+  home: O2/04-carbon-and-hydride/05-an-oxygen-for-a-carbon
   prerequisites: [formal-charge]
 - id: tetrahedral-intermediate
   term:
