@@ -82,5 +82,5 @@ Có thể thật không? Thuỷ tinh mỏng, nhưng vẫn là thuỷ tinh. Đi�
 :::
 
 ::: figure fig:elc-check-moves {fig=a1-12-check-who-moves width=1}
-Dùng cho phần kiểm tra. Hai pin với mẫu của chúng. "Ref" là sợi dây bạc có áo trong potassium chloride 3,5 mol/L. Trong pin A, cái nút của nó chứa đầy potassium nitrate.
+Dùng cho phần kiểm tra. Hai pin với mẫu của chúng. "So sánh" là sợi dây bạc có áo trong potassium chloride 3,5 mol/L. Trong pin A, cái nút của nó chứa đầy potassium nitrate.
 :::

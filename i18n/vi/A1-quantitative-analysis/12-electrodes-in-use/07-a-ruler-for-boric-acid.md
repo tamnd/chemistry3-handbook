@@ -46,7 +46,7 @@ Các tích là 10,9; 9,27; 7,76; 6,43; 5,31; 4,37; 3,57 và 2,92. Đường th�
 
 Con số nào đúng? Trong bình có 50 mL dung dịch 0,1 mol/L, nên điểm cuối phải ở 50,0 mL. Tám điểm trúng vào đó. Đừng tự hào quá. Nếu bạn đi lại qua @sec:elc-bends một lần nữa, bạn tìm thấy hai lỗi kéo đường thẳng này về hai phía ngược nhau.
 
-*Bốn điểm cuối uốn ra ngoài.* Hãy nhìn dọc theo cái thước của bước 3: hai điểm cuối cùng nằm trên nó. Trong một dung dịch có pH 10,2, một ít hydroxide vẫn tự do và chưa gặp boric acid nào. Vậy burette đã cho nhiều hơn lượng mà acid đã nhận. Với điểm cuối cùng, phần ấy là chừng 0,2 mL, và với điểm thứ nhất trong tám điểm là 0,04 mL. Nếu bạn trừ nó ra ở mọi điểm thì tám điểm cho 49,8 mL và bốn điểm cuối cho chừng 50,7 mL.
+*Bốn điểm cuối uốn ra ngoài.* Hãy nhìn dọc theo cái thước của bước 3: hai điểm cuối cùng nằm phía trên nó. Trong một dung dịch có pH 10,2, một ít hydroxide vẫn tự do và chưa gặp boric acid nào. Vậy burette đã cho nhiều hơn lượng mà acid đã nhận. Với điểm cuối cùng, phần ấy là chừng 0,2 mL, và với điểm thứ nhất trong tám điểm là 0,04 mL. Nếu bạn trừ nó ra ở mọi điểm thì tám điểm cho 49,8 mL và bốn điểm cuối cho chừng 50,7 mL.
 
 *Những điểm đầu trong tám điểm nằm hơi quá cao.* Khi chúng được đo, trong bình vẫn còn đủ boric acid để ghép với borate. Điều đó làm đường thẳng hơi quá dốc, và nó gặp trục quá sớm. Có lẽ vì thế mà còn lại 49,8 mL chứ không phải 50,0 khi bạn đã trừ phần hydroxide tự do.
 
