@@ -1,0 +1,11 @@
+# Acetone with a proton on its oxygen atom takes up a water molecule.
+id: water-and-protonated-acetone
+name: water and acetone with a proton
+states:
+  - smiles: "[CH3:1][C:2](=[O+:3][H:5])[CH3:4].[O:6]([H:7])[H:8]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [-0.866, 1.5], 4: [0.4, -0.92], 6: [2.0, 0.3], 7: [2.6, 1.1], 8: [2.7, -0.4]}
+    arrows:
+      - {from: 6, to: 6-2}
+      - {from: 2-3, to: 3}
+  - smiles: "[CH3:1][C:2]([O:3][H:5])([CH3:4])[O+:6]([H:7])[H:8]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 5: [-0.866, 1.5], 4: [0.2, -1.0], 6: [1.0, 0], 7: [1.6, 0.8], 8: [1.7, -0.7]}

@@ -1,0 +1,64 @@
+# F7, chapter 2. A mirror along the axis of water, ammonia and bromine pentafluoride, to turn about the axis. The still picture is figs/F7/f7-02-box-c-n-v.py.
+# The places are those of the records, turned about the axis so that the mirrors come at whole steps. The broken orange rings are the mirror pictures.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 water, 2 ammonia, 3 bromine pentafluoride)", vi: "Phân tử (1 nước, 2 ammonia, 3 bromine pentafluoride)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: at
+    label: {en: "Turn the mirror about the axis, degrees", vi: "Xoay gương quanh trục, độ"}
+    min: 0
+    max: 175
+    step: 5
+    start: 20
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 35
+readout:
+  - key: miss
+    label: {en: "Pictures that lie on no atom of their kind", vi: "Số ảnh không trùng nguyên tử cùng loại"}
+    digits: 0
+say:
+  move:
+    en: "Each picture lies on an atom of its kind: this is a mirror of the molecule. Go on and count them all."
+    vi: "Mỗi ảnh đều trùng một nguyên tử cùng loại: đây là mặt phẳng gương của phân tử. Hãy tìm tiếp và đếm tất cả."
+  wrong:
+    en: "Some broken rings are empty: no mirror at this angle."
+    vi: "Có vòng nét đứt còn trống: ở góc này không có mặt phẳng gương."
+checks:
+  - in: {pick: 1, at: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 90, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 45, turn: 0, tilt: 0}
+    out: {miss: 2, say: wrong}
+  - in: {pick: 2, at: 90, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 30, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 150, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 0, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {pick: 3, at: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 3, at: 45, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 3, at: 90, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 3, at: 135, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 3, at: 20, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}

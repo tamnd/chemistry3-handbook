@@ -15,7 +15,7 @@ inputs:
     start: 0.35
 readout:
   - key: w
-    label: {en: "Change of the mass (invented line)", vi: "Thay đổi khối lượng (đường tự đặt)"}
+    label: {en: "Change of the mass (invented line)", vi: "Thay đổi khối lượng (đường cong tự nghĩ ra)"}
     unit: "%"
     digits: 1
   - key: p
@@ -25,13 +25,13 @@ readout:
 say:
   into:
     en: "The water outside has the higher potential. It goes into the cells, and the stick gets heavy and stiff."
-    vi: "Nước bên ngoài có thế cao hơn. Nó đi vào tế bào, và miếng cà rốt nặng lên và cứng."
+    vi: "Nước bên ngoài có thế hoá học cao hơn. Nó đi vào tế bào, và thanh cà rốt nặng lên và cứng."
   still:
     en: "The mass stays. Now the sugar water that you mixed tells you the strength inside the cells."
     vi: "Khối lượng không đổi. Bây giờ nước đường ta đã pha cho biết nồng độ bên trong tế bào."
   leaves:
     en: "The water in the cells has the higher potential. It goes out, and the stick gets light and soft."
-    vi: "Nước trong tế bào có thế cao hơn. Nó đi ra, và miếng cà rốt nhẹ đi và mềm."
+    vi: "Nước trong tế bào có thế hoá học cao hơn. Nó đi ra, và thanh cà rốt nhẹ đi và mềm."
 # computed again in Python: 34 (i - c) and 0.0831446 x 293.15 (i - c)
 checks:
   - in: {c: 0, i: 0.35}

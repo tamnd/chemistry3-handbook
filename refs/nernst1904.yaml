@@ -10,3 +10,5 @@ url: https://archive.org/details/theoreticalchemi00nernrich
 accessed: 2026-12-22
 open: true
 note: Revised by R. A. Lehfeldt after the fourth German edition. Measurements of Berthelot and Pean de Saint-Gilles on ester from both sides (pages 447 to 449 and 569), of the brothers Natanson on N2O4 at 49.7 °C (page 440), and of Lemoine on hydrogen iodide (page 435).
+uses:
+  O2/05: "The list of the shares of ester on page 449, as points in the graph."
