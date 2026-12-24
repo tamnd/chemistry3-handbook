@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-08-area-each-summer from figs/E2/e2-08-green.py, function gulf; fig:bod-gulf -->
-<metadata id="m3-figure">{"name": "e2-08-area-each-summer", "source": "figs/E2/e2-08-green.py", "function": "gulf", "labels": ["fig:bod-gulf"], "sha256": "0476d6200ee5981462d8f266741dec15f453cbf1870b5a133191c17d5e64360f", "kind": "graph", "alt": "Bars for each summer from 1985 to 2025, in thousand square kilometres. Most lie between 5 and 20. The largest, 22.7, belongs to 2017, the smallest, 0.04, to 1988. 1989 and 2016 are empty. A broken line at 5 is the goal."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-area-each-summer", "source": "figs/E2/e2-08-green.py", "function": "gulf", "labels": ["fig:bod-gulf"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "graph", "alt": "Bars for each summer from 1985 to 2025, in thousand square kilometres. Most lie between 5 and 20. The largest, 22.7, belongs to 2017, the smallest, 0.04, to 1988. 1989 and 2016 are empty. A broken line at 5 is the goal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

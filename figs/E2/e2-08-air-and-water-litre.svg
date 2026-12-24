@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure e2-08-air-and-water-litre from figs/E2/e2-08-water.py, function litres; fig:bod-two-litres -->
-<metadata id="m3-figure">{"name": "e2-08-air-and-water-litre", "source": "figs/E2/e2-08-water.py", "function": "litres", "labels": ["fig:bod-two-litres"], "sha256": "800d94d70926e99d776afcaf3084e6c04036dbde016ca4481bb31ea8aa4cdc72", "kind": "particles", "alt": "Two squares of the same size, each one the front of a litre. The left one, air, is crowded with 279 red dots. The right one, water, has 9 red dots."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-air-and-water-litre", "source": "figs/E2/e2-08-water.py", "function": "litres", "labels": ["fig:bod-two-litres"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "particles", "alt": "Two squares of the same size, each one the front of a litre. The left one, air, is crowded with 279 red dots. The right one, water, has 9 red dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

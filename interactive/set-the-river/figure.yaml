@@ -2,7 +2,7 @@
 # At T degrees C: k_d = 0.3 x 1.047^(T - 20) a day (4.7 percent for each degree: Streeter and Phelps 1925), k_r = air x 1.024^(T - 20) (the 2.4
 # percent are our assumption). The saturation is data/A1/oxygen-in-water at 1013 hPa. The lowest point is where the slope of D is zero, or at the
 # pipe when k_d L0 is not larger than k_r D0. Where the formula goes below zero oxygen the figure shows zero, and the formula is not valid any more.
-# The checks were computed by halving the interval of the slope and by small steps. The still picture is figs/E2/e2-08-sag.py (sag).
+# The checks were computed by halving the interval of the slope and by small steps. The still picture is figs/E2/e2-08-sag.py (four-rivers).
 inputs:
   - key: demand
     label: {en: "Oxygen demand below the pipe, mg/L", vi: "Nhu cầu oxy ngay sau ống xả, mg/L"}

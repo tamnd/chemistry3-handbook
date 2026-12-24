@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-08-three-views-of-37-years from figs/E2/e2-08-green.py, function years; fig:bod-37-years -->
-<metadata id="m3-figure">{"name": "e2-08-three-views-of-37-years", "source": "figs/E2/e2-08-green.py", "function": "years", "labels": ["fig:bod-37-years"], "sha256": "0476d6200ee5981462d8f266741dec15f453cbf1870b5a133191c17d5e64360f", "kind": "three-views", "alt": "Two graphs under each other with the same years, 1969 to 2005. Above: nitrogen starts at 249, rises to 308, falls to 110 in 1975 and to zero in 1990. Phosphorus stays near 24 kilograms a year. Below: the ratio of the two starts at 12, falls to about 5 in 1975 and to 0 in 1990. A broken line marks 7.2."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-three-views-of-37-years", "source": "figs/E2/e2-08-green.py", "function": "years", "labels": ["fig:bod-37-years"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "three-views", "alt": "Two graphs under each other with the same years, 1969 to 2005. Above: nitrogen starts at 249, rises to 308, falls to 110 in 1975 and to zero in 1990. Phosphorus stays near 24 kilograms a year. Below: the ratio of the two starts at 12, falls to about 5 in 1975 and to 0 in 1990. A broken line marks 7.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

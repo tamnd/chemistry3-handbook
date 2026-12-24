@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-08-what-an-alga-is-made-of from figs/E2/e2-08-green.py, function alga; fig:bod-alga -->
-<metadata id="m3-figure">{"name": "e2-08-what-an-alga-is-made-of", "source": "figs/E2/e2-08-green.py", "function": "alga", "labels": ["fig:bod-alga"], "sha256": "0476d6200ee5981462d8f266741dec15f453cbf1870b5a133191c17d5e64360f", "kind": "particles", "alt": "A green cell with many dots in it: 106 black ones, 16 blue ones and one orange one, which is larger. At the right the names: 106 carbon, 16 nitrogen, 1 phosphorus."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-what-an-alga-is-made-of", "source": "figs/E2/e2-08-green.py", "function": "alga", "labels": ["fig:bod-alga"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "particles", "alt": "A green cell with many dots in it: 106 black ones, 16 blue ones and one orange one, which is larger. At the right the names: 106 carbon, 16 nitrogen, 1 phosphorus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

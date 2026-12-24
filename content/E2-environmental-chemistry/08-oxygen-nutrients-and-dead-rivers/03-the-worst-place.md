@@ -114,8 +114,8 @@ And here is a sag that nobody made with a pipe. In August 2022 a storm rained on
 
 Now play with it. Which change helps the river most: half of the waste, a faster river, or a cooler summer?
 
-::: figure fig:bod-set {fig=e2-08-sag width=1 interactive=set-the-river}
-On the web you set the demand below the pipe, the new air and the temperature. The curve of the oxygen and its lowest point follow. In print you see the river of @fig:bod-sag again. Computed; how the warmth changes the new air is our assumption.
+::: figure fig:bod-set {fig=e2-08-four-rivers width=1 interactive=set-the-river}
+On the web you set the demand below the pipe, the new air and the temperature. The curve of the oxygen and its lowest point follow. In print you see four rivers: the one of @fig:bod-sag, and the same one with one change each. The dots are the lowest points. Computed; how the warmth changes the new air is our assumption.
 :::
 
 Some results, always with $D_0 = 1$ mg/L:

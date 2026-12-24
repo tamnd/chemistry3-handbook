@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-08-oxygen-against-warmth from figs/E2/e2-08-water.py, function warmth; fig:bod-warmth -->
-<metadata id="m3-figure">{"name": "e2-08-oxygen-against-warmth", "source": "figs/E2/e2-08-water.py", "function": "warmth", "labels": ["fig:bod-warmth"], "sha256": "24dcdde75ff4f185e44a68d8e10620fb16c1f0f763818ce0558e321512092679", "kind": "graph", "alt": "Oxygen in clean water, from 0 to 16 milligrams in a litre, against the temperature from 0 to 30 degrees Celsius. Two falling lines, flatter to the right. The upper one, at the sea, goes from 14.6 at 0 degrees through 9.1 at 20 to 7.6 at 30. The lower one, about 700 metres higher, lies 8 percent below it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-oxygen-against-warmth", "source": "figs/E2/e2-08-water.py", "function": "warmth", "labels": ["fig:bod-warmth"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "graph", "alt": "Oxygen in clean water, from 0 to 16 milligrams in a litre, against the temperature from 0 to 30 degrees Celsius. Two falling lines, flatter to the right. The upper one, at the sea, goes from 14.6 at 0 degrees through 9.1 at 20 to 7.6 at 30. The lower one, about 700 metres higher, lies 8 percent below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

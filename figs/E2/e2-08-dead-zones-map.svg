@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-08-dead-zones-map from figs/E2/e2-08-green.py, function world; fig:bod-map -->
-<metadata id="m3-figure">{"name": "e2-08-dead-zones-map", "source": "figs/E2/e2-08-green.py", "function": "world", "labels": ["fig:bod-map"], "sha256": "0476d6200ee5981462d8f266741dec15f453cbf1870b5a133191c17d5e64360f", "kind": "map", "alt": "A map of the land of the world as an outline. Seven marks with names: northern Gulf, Chesapeake Bay, Baltic Sea, Black Sea, Osaka Bay and Bolinao in the Philippines as rings, and the Thames as a full dot."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-dead-zones-map", "source": "figs/E2/e2-08-green.py", "function": "world", "labels": ["fig:bod-map"], "sha256": "c1a25e1890a0c607ee0a71ef9421697cfad23bd27aefa304424fe2805a3bd8ca", "kind": "map", "alt": "A map of the land of the world as an outline. Seven marks with names: northern Gulf, Chesapeake Bay, Baltic Sea, Black Sea, Osaka Bay and Bolinao in the Philippines as rings, and the Thames as a full dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-08-look-here-first from figs/E2/e2-08-sag.py, function look; fig:bod-look-here -->
-<metadata id="m3-figure">{"name": "e2-08-look-here-first", "source": "figs/E2/e2-08-sag.py", "function": "look", "labels": ["fig:bod-look-here"], "sha256": "16ec143601a354be2ae5de54b7f7007d96209fa6eda572af4d108e6cbc7efc65", "kind": "graph", "alt": "The oxygen in a river along its way, from 0 to 10 milligrams in a litre. Up to a brown arrow, the waste water of a town, the line is level at 8. Behind the arrow it falls slowly, is lowest at about 90 kilometres, and rises again far down the river."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-look-here-first", "source": "figs/E2/e2-08-sag.py", "function": "look", "labels": ["fig:bod-look-here"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "graph", "alt": "The oxygen in a river along its way, from 0 to 10 milligrams in a litre. Up to a brown arrow, the waste water of a town, the line is level at 8. Behind the arrow it falls slowly, is lowest at about 90 kilometres, and rises again far down the river."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

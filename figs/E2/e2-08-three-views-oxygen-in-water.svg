@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-08-three-views-oxygen-in-water from figs/E2/e2-08-water.py, function views; fig:bod-three-views -->
-<metadata id="m3-figure">{"name": "e2-08-three-views-oxygen-in-water", "source": "figs/E2/e2-08-water.py", "function": "views", "labels": ["fig:bod-three-views"], "sha256": "24dcdde75ff4f185e44a68d8e10620fb16c1f0f763818ce0558e321512092679", "kind": "three-views", "alt": "Three panels. What you see: water with fish that hang under the surface. What the molecules do: about thirty molecules of water, crowded, and between them one molecule of oxygen, two atoms side by side. What we write: O2 dissolved, 9.09 milligrams in a litre, and one O2 for about 200,000 H2O."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-three-views-oxygen-in-water", "source": "figs/E2/e2-08-water.py", "function": "views", "labels": ["fig:bod-three-views"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "three-views", "alt": "Three panels. What you see: water with fish that hang under the surface. What the molecules do: about thirty molecules of water, crowded, and between them one molecule of oxygen, two atoms side by side. What we write: O2 dissolved, 9.09 milligrams in a litre, and one O2 for about 200,000 H2O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

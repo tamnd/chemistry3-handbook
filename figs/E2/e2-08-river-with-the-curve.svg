@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.13pt" height="221.29pt" viewBox="0 0 363.13 221.29">
 <!-- figure e2-08-river-with-the-curve from figs/E2/e2-08-sag.py, function river; fig:bod-river -->
-<metadata id="m3-figure">{"name": "e2-08-river-with-the-curve", "source": "figs/E2/e2-08-sag.py", "function": "river", "labels": ["fig:bod-river"], "sha256": "39588115d08af5896a1f495f755ca8e66e1c00d7d3857d005da80981b497467f", "kind": "drawing", "alt": "Above a curve of the oxygen along 260 kilometres. It falls from 8 to 3.8 milligrams in a litre at 92 kilometres and rises again. Below it the river from the side: a town with a pipe at the left, where two fish swim, and a second town at 92 kilometres, where three fish hang under the surface. Far to the right a fish swims again."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-river-with-the-curve", "source": "figs/E2/e2-08-sag.py", "function": "river", "labels": ["fig:bod-river"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "drawing", "alt": "Above a curve of the oxygen along 260 kilometres. It falls from 8 to 3.8 milligrams in a litre at 92 kilometres and rises again. Below it the river from the side: a town with a pipe at the left, where two fish swim, and a second town at 92 kilometres, where three fish hang under the surface. Far to the right a fish swims again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

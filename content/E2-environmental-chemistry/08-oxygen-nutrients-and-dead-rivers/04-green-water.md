@@ -62,7 +62,7 @@ The sum: 1 mole of phosphorus has 30.97 g. The 138 moles of oxygen have $138 \ti
 
 ## Green above, dark below {#sec:bod-bloom}
 
-But algae *make* oxygen. In 8.1 they filled the river with it every afternoon. How can they take the breath of a lake?
+But algae *make* oxygen. In @sec:bod-day-and-night they filled the river with it every afternoon. How can they take the breath of a lake?
 
 Because the giving and the taking happen in two places. Look at a deep lake in summer (@fig:bod-bloom).
 

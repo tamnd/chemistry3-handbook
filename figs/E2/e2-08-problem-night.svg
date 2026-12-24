@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.8pt" height="187.19pt" viewBox="0 0 366.8 187.19">
 <!-- figure e2-08-problem-night from figs/E2/e2-08-water.py, function night; fig:bod-night -->
-<metadata id="m3-figure">{"name": "e2-08-problem-night", "source": "figs/E2/e2-08-water.py", "function": "night", "labels": ["fig:bod-night"], "sha256": "800d94d70926e99d776afcaf3084e6c04036dbde016ca4481bb31ea8aa4cdc72", "kind": "graph", "alt": "The oxygen of a river in one night on squared paper. Six rings at the hours 0, 2, 4, 6, 8 and 10 after sunset fall from 9.0 through 7.4, 6.3, 5.4 and 4.8 to 4.3 milligrams in a litre, first fast and then slowly. A broken line at 9.0 is the saturation."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-problem-night", "source": "figs/E2/e2-08-water.py", "function": "night", "labels": ["fig:bod-night"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "graph", "alt": "The oxygen of a river in one night on squared paper. Six rings at the hours 0, 2, 4, 6, 8 and 10 after sunset fall from 9.0 through 7.4, 6.3, 5.4 and 4.8 to 4.3 milligrams in a litre, first fast and then slowly. A broken line at 9.0 is the saturation."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

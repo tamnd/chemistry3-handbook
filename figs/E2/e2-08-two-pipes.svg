@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-08-two-pipes from figs/E2/e2-08-sag.py, function pipes; fig:bod-two-pipes -->
-<metadata id="m3-figure">{"name": "e2-08-two-pipes", "source": "figs/E2/e2-08-sag.py", "function": "pipes", "labels": ["fig:bod-two-pipes"], "sha256": "16ec143601a354be2ae5de54b7f7007d96209fa6eda572af4d108e6cbc7efc65", "kind": "graph", "alt": "Oxygen from 0 to 10 milligrams in a litre against days after the first pipe. Both lines fall together to 6.3 at two days. There a second arrow comes in. The full line falls on to 4.4 at 3.7 days and rises slowly. The broken line, with the first town only, rises from two days on."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-two-pipes", "source": "figs/E2/e2-08-sag.py", "function": "pipes", "labels": ["fig:bod-two-pipes"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "graph", "alt": "Oxygen from 0 to 10 milligrams in a litre against days after the first pipe. Both lines fall together to 6.3 at two days. There a second arrow comes in. The full line falls on to 4.4 at 3.7 days and rises slowly. The broken line, with the first town only, rises from two days on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

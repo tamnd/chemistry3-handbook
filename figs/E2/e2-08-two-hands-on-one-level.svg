@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-08-two-hands-on-one-level from figs/E2/e2-08-sag.py, function hands; fig:bod-two-hands -->
-<metadata id="m3-figure">{"name": "e2-08-two-hands-on-one-level", "source": "figs/E2/e2-08-sag.py", "function": "hands", "labels": ["fig:bod-two-hands"], "sha256": "39588115d08af5896a1f495f755ca8e66e1c00d7d3857d005da80981b497467f", "kind": "drawing", "alt": "Two tubs with a tap above and a hole below, and a broken line for the saturation near the top of each. Left, just below the pipe: the level is high, a thin arrow comes in from the air and a wide arrow goes out to the microbes, so the level falls. Right, far down the river: the level is low, a wide arrow comes in and a thin one goes out, so the level rises."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-two-hands-on-one-level", "source": "figs/E2/e2-08-sag.py", "function": "hands", "labels": ["fig:bod-two-hands"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "drawing", "alt": "Two tubs with a tap above and a hole below, and a broken line for the saturation near the top of each. Left, just below the pipe: the level is high, a thin arrow comes in from the air and a wide arrow goes out to the microbes, so the level falls. Right, far down the river: the level is low, a wide arrow comes in and a thin one goes out, so the level rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

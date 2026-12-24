@@ -1,13 +1,17 @@
 """E2, Chapter 8: the river below a pipe. The first look, the two hands, the sag, the river, two towns, two rivers, the error."""
 
 from _e2_08 import (
+    AIR,
     BLUE,
     COMPUTED,
     FILL,
     FINE,
     FULL,
+    FULL_AT,
     GREY,
     INK,
+    KD,
+    KR,
     S20,
     SOIL,
     STUFF,
@@ -161,6 +165,28 @@ def pipes(c):
     p.text(4.0, 3.6, "4.4 mg/L", STUFF, pos="center")
     p.text(5.0, 8.35, "the first town only", STUFF, pos="center", size=FINE)
     p.text(7.0, 5.6, "both", STUFF)
+
+
+@figure("e2-08-four-rivers", size=(FULL, 2.9), kind="graph",
+        alt="Oxygen from 0 to 10 milligrams in a litre against days after the pipe, for four rivers that start near 8 or 7. The river of the text falls to 3.8 at 2.1 days. With half of the waste the lowest is 6.3, with twice as much new air 5.8 at 1.4 days, and in a warm summer of 25 degrees 2.6 at 1.8 days.")
+def four(c):
+    page(c, FULL, 2.9)
+    p = Plot(c, (1.4, 1.25, 12.9, 6.6), (0, 10), (0, 10))
+    p.axes(range(0, 11, 1), range(0, 11, 2), "days after the pipe", "oxygen, mg/L")
+    grid(p, (2, 4, 6, 8, 10))
+    t = np.linspace(0, 10, 600)
+    warm = {"kd": KD * 1.047 ** 5, "kr": KR * 1.024 ** 5}
+    for full, change, day, low, style, width, color in (
+            (S20, {}, 2.1, 3.8, "solid", 2.4, STUFF), (S20, {"l0": 10.0}, 2.0, 6.3, "dashed", 1.8, STUFF),
+            (S20, {"kr": 1.2}, 1.4, 5.8, "solid", 1.6, AIR), (FULL_AT[25], warm, 1.8, 2.6, "solid", 1.6, WASTE)):
+        when, most = lowest(**change)
+        assert abs(when - day) < 0.05 and abs(full - most - low) < 0.05, (when, full - most)
+        p.points(t, full - lack(t, **change), color, width, style)
+        p.dots([when], [full - most], 2.4, color)
+    p.text(1.1, 7.35, "half of the waste", STUFF, pos="right", size=FINE)
+    p.text(2.35, 5.45, "twice the new air", AIR, pos="right", size=FINE)
+    p.text(1.75, 4.6, "as it was", STUFF, pos="right", size=FINE)
+    p.text(3.4, 2.65, "a warm summer, 25 °C", WASTE, pos="right", size=FINE)
 
 
 @figure("e2-08-check-sag", size=(FULL, 2.6), kind="graph",

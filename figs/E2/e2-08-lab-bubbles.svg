@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-08-lab-bubbles from figs/E2/e2-08-water.py, function lab; fig:bod-lab -->
-<metadata id="m3-figure">{"name": "e2-08-lab-bubbles", "source": "figs/E2/e2-08-water.py", "function": "lab", "labels": ["fig:bod-lab"], "sha256": "800d94d70926e99d776afcaf3084e6c04036dbde016ca4481bb31ea8aa4cdc72", "kind": "apparatus", "alt": "Two clear cups with water. Cup A at the left stands on the table, taken out of the refrigerator for a moment, with four small bubbles on its wall. Cup B at the right stands in a bowl of warm water with a thermometer, and many small bubbles sit on its wall and on its ground."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-lab-bubbles", "source": "figs/E2/e2-08-water.py", "function": "lab", "labels": ["fig:bod-lab"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "apparatus", "alt": "Two clear cups with water. Cup A at the left stands on the table, taken out of the refrigerator for a moment, with four small bubbles on its wall. Cup B at the right stands in a bowl of warm water with a thermometer, and many small bubbles sit on its wall and on its ground."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,7 +132,7 @@
 <path fill="#ffffff" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 318.02 -135.98 L 322.36 -135.98 L 333.22 -41.02 L 328.88 -41.02 Z M 318.02 -135.98 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="none" stroke-width="1.594" stroke="#2563eb" stroke-miterlimit="10" d="M 320.75 -133.26 L 325.62 -89.86 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 332.39 -51.87 L 337.84 -43.74 L 339.2 -35.6 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
-<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 234.74 -53.24 L 230.66 -106.13 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
+<path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 198.09 -58.65 L 229.84 -104.77 " transform="matrix(0.995, 0, 0, -0.995, -5.016, 2.544)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="80.839" y="61.747"/>
 </g>
@@ -227,27 +227,27 @@
 <use xlink:href="#glyph-1-6" x="350.391" y="32.037"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-21" x="183.744" y="49.615"/>
-<use xlink:href="#glyph-1-22" x="188.144" y="49.615"/>
-<use xlink:href="#glyph-1-21" x="192.883" y="49.615"/>
-<use xlink:href="#glyph-1-21" x="197.283" y="49.615"/>
-<use xlink:href="#glyph-1-2" x="201.682" y="49.615"/>
-<use xlink:href="#glyph-1-10" x="204.038" y="49.615"/>
-<use xlink:href="#glyph-1-20" x="208.028" y="49.615"/>
+<use xlink:href="#glyph-1-21" x="148.617" y="55.004"/>
+<use xlink:href="#glyph-1-22" x="153.017" y="55.004"/>
+<use xlink:href="#glyph-1-21" x="157.756" y="55.004"/>
+<use xlink:href="#glyph-1-21" x="162.156" y="55.004"/>
+<use xlink:href="#glyph-1-2" x="166.556" y="55.004"/>
+<use xlink:href="#glyph-1-10" x="168.912" y="55.004"/>
+<use xlink:href="#glyph-1-20" x="172.901" y="55.004"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-1" x="213.739" y="49.615"/>
-<use xlink:href="#glyph-1-14" x="218.237" y="49.615"/>
+<use xlink:href="#glyph-1-1" x="178.613" y="55.004"/>
+<use xlink:href="#glyph-1-14" x="183.11" y="55.004"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="225.305" y="49.615"/>
-<use xlink:href="#glyph-1-9" x="228.125" y="49.615"/>
-<use xlink:href="#glyph-1-10" x="232.927" y="49.615"/>
+<use xlink:href="#glyph-1-8" x="190.179" y="55.004"/>
+<use xlink:href="#glyph-1-9" x="192.999" y="55.004"/>
+<use xlink:href="#glyph-1-10" x="197.8" y="55.004"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-15" x="239.147" y="49.615"/>
-<use xlink:href="#glyph-1-13" x="245.814" y="49.615"/>
-<use xlink:href="#glyph-1-2" x="249.892" y="49.615"/>
-<use xlink:href="#glyph-1-2" x="252.248" y="49.615"/>
+<use xlink:href="#glyph-1-15" x="204.021" y="55.004"/>
+<use xlink:href="#glyph-1-13" x="210.687" y="55.004"/>
+<use xlink:href="#glyph-1-2" x="214.766" y="55.004"/>
+<use xlink:href="#glyph-1-2" x="217.122" y="55.004"/>
 </g>
 </svg>

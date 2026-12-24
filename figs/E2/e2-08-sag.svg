@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure e2-08-sag from figs/E2/e2-08-sag.py, function sag; fig:bod-sag, fig:bod-set -->
-<metadata id="m3-figure">{"name": "e2-08-sag", "source": "figs/E2/e2-08-sag.py", "function": "sag", "labels": ["fig:bod-sag", "fig:bod-set"], "sha256": "16ec143601a354be2ae5de54b7f7007d96209fa6eda572af4d108e6cbc7efc65", "kind": "graph", "alt": "Milligrams in a litre against days after the pipe, 0 to 10. The oxygen begins at 8.1, falls to 3.8 at 2.1 days and rises again toward a level dashed line at 9.1. A brown broken line, the demand that is left, falls from 20 toward zero. Eleven small rings of a walk in half days lie a little below the oxygen line around its lowest place."}</metadata>
+<!-- figure e2-08-sag from figs/E2/e2-08-sag.py, function sag; fig:bod-sag -->
+<metadata id="m3-figure">{"name": "e2-08-sag", "source": "figs/E2/e2-08-sag.py", "function": "sag", "labels": ["fig:bod-sag"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "graph", "alt": "Milligrams in a litre against days after the pipe, 0 to 10. The oxygen begins at 8.1, falls to 3.8 at 2.1 days and rises again toward a level dashed line at 9.1. A brown broken line, the demand that is left, falls from 20 toward zero. Eleven small rings of a walk in half days lie a little below the oxygen line around its lowest place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

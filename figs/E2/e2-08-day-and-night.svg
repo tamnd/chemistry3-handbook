@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.22pt" height="227.07pt" viewBox="0 0 370.22 227.07">
 <!-- figure e2-08-day-and-night from figs/E2/e2-08-water.py, function day; fig:bod-day-and-night -->
-<metadata id="m3-figure">{"name": "e2-08-day-and-night", "source": "figs/E2/e2-08-water.py", "function": "day", "labels": ["fig:bod-day-and-night"], "sha256": "800d94d70926e99d776afcaf3084e6c04036dbde016ca4481bb31ea8aa4cdc72", "kind": "graph", "alt": "Oxygen in a river over three days, from 6 to 11 milligrams in a litre. A wave with three hills: it is lowest near sunrise, at about 7 to 8, and highest late in the afternoon, at 9 to 11. The nights are grey, and in each of them the line falls. A broken line, the saturation, stays near 9.6. Only the last hills reach above it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-day-and-night", "source": "figs/E2/e2-08-water.py", "function": "day", "labels": ["fig:bod-day-and-night"], "sha256": "fcba0189bdb007bc32c5ffd7976e0ca5d11c27c7412fdd527d29134953c43097", "kind": "graph", "alt": "Oxygen in a river over three days, from 6 to 11 milligrams in a litre. A wave with three hills: it is lowest near sunrise, at about 7 to 8, and highest late in the afternoon, at 9 to 11. The nights are grey, and in each of them the line falls. A broken line, the saturation, stays near 9.6. Only the last hills reach above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-08-error-worst-at-the-pipe from figs/E2/e2-08-sag.py, function error; fig:bod-error -->
-<metadata id="m3-figure">{"name": "e2-08-error-worst-at-the-pipe", "source": "figs/E2/e2-08-sag.py", "function": "error", "labels": ["fig:bod-error"], "sha256": "f7223847dd4ec695e45fabcebe7b4045829709a9c8ce4871c7773e67e07e9b77", "kind": "graph", "alt": "Oxygen against the way down the river. A grey broken curve drops straight down at the pipe and then only rises; it is struck out. A red full curve falls slowly, has its lowest place far below the pipe, and rises."}</metadata>
+<metadata id="m3-figure">{"name": "e2-08-error-worst-at-the-pipe", "source": "figs/E2/e2-08-sag.py", "function": "error", "labels": ["fig:bod-error"], "sha256": "8e017a5fe358c06a473c8d089e05b9137acf59ec74c33d54165583d6f600aade", "kind": "graph", "alt": "Oxygen against the way down the river. A grey broken curve drops straight down at the pipe and then only rises; it is struck out. A red full curve falls slowly, has its lowest place far below the pipe, and rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
