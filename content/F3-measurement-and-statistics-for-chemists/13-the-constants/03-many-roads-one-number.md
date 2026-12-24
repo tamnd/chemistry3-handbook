@@ -42,7 +42,7 @@ We treat the seven values as if they shared nothing. This is not true to the las
 *Uncertainty.* $1/\sqrt{818} = 0.035$. So the mean is 0.752(35), or 6.022140752(35).
 
 *Test.* The distances from the mean, each in its own uncertainty, are 0.1, 0.6, $-3.2$, 2.1, 2.5, 0.4 and $-0.7$. Their squares add up to $\chi^2 = 22$, where about 6 was expected. The Birge ratio is
-$$ R_\mathrm{B} = \sqrt{\frac{22}{6}} = 1.9. $$
+$$ R_\mathrm{B} = \sqrt{\frac{22}{6}} = \qty{1.9}{}. $$
 
 *Look back.* The mean is good, but its uncertainty is not. If the seven had been honest, a $\chi^2$ as large as 22 would come about once in a thousand times. Something is not in the budgets.
 :::

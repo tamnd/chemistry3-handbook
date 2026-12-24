@@ -42,7 +42,7 @@ The third is fear. After a lesson on Minamata some learners will not eat fish, a
 
 ## Where it goes
 
-The colours of metals and the d block proper are in I2 and I3. The zinc finger has its place in B4, and the full theory of fast electrons is in Q. Chapter 14 asks where all these elements come from and where they go. There you will meet mercury, lead and cadmium once more, as goods and as waste.
+The colours of metals and the d block proper are in I2 and I3. The zinc finger has its place in I4, and the full theory of fast electrons is in Q. Chapter 14 asks where all these elements come from and where they go. There you will meet mercury, lead and cadmium once more, as goods and as waste.
 
 ## Talk about it
 
