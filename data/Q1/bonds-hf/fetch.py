@@ -437,6 +437,17 @@ def check():
             near(f"the share at {r} bohr in the smallest set", (1 - d / math.hypot(d, tie)) / 2, printed[3], printed[4])
     near("the second configuration at 1.4 bohr", small[1.4]["E_one"] - small[1.4]["E_all"], 0.0206, 4)
     near("the second configuration at 2 bohr", small[2]["E_one"] - small[2]["E_all"], 0.0393, 4)
+    rest, rule = table("atoms-rest", "atom"), []
+    for n, (a, printed) in enumerate(zip(("He", "Li", "Be", "B", "C", "N", "O", "F", "Ne"), (1.15, 1.23, 2.58, 3.30, 4.14, 5.06, 6.79, 8.69, 10.68)), 2):
+        q = rest[a]
+        near(f"the rest of {a} from its two sets", -(64 * (q["cc_Q"] - q["one_Q"]) - 27 * (q["cc_T"] - q["one_T"])) / 37 * EV, q["rest_eV"], 3)
+        near(f"the rest of {a}", q["rest_eV"], printed, 2)
+        singles = 3 - abs(3 - (n - 4)) if n > 4 else n % 2      # electrons without a partner
+        rule.append(1.15 * (n - singles) / 2 + 0.85 * max(n - 4, 0) - q["rest_eV"])
+    if max(map(abs, rule)) > 0.3:
+        print("fault: the solution says that the rule is wrong by no more than 0.3 eV")
+        faults += 1
+    near("the jump from lithium to beryllium", rest["Be"]["rest_eV"] - rest["Li"]["rest_eV"], 1.35, 2)
     pair_of = table("two-configurations", "molecule")
     near("the strength of F2 with two configurations", (pair_of["F2"]["E_atoms"] - pair_of["F2"]["E_two"]) * EV, 0.7, 1)
     near("the first weight of beryllium", pair_of["Be"]["share1"], 0.9, 1)

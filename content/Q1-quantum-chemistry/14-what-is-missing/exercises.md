@@ -163,7 +163,10 @@ Two $\ce{H2}$ molecules are far apart, each at 1.4 bohr, in the smallest set. Wr
 ::: exercise exr:mis-fit-the-rest {level=3 kind=data}
 The rest of the first atoms, computed with coupled clusters and a large set:
 
-RESTTABLE
+| Atom | He | Li | Be | B | C | N | O | F | Ne |
+| ---- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Electrons | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Rest in eV | 1.15 | 1.23 | 2.58 | 3.30 | 4.14 | 5.06 | 6.79 | 8.69 | 10.68 |
 
 - *(a)* Draw the rest against half the number of electrons.
 - *(b)* Lay a line from the origin through helium, and one through neon. Which rests lie outside the two?

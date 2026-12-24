@@ -38,7 +38,7 @@ The word *correlation* is well chosen. Two things are correlated when the one te
 
 ## Count the pairs {#sec:mis-count-pairs}
 
-Helium has one pair, and its rest is 1.1 eV. Neon has five, and its rest is 10.6 eV. Is there a rule?
+Helium has one pair, and its rest is 1.1 eV. Neon has five, and its rest is 10.7 eV. Is there a rule?
 
 ::: figure fig:mis-rest-for-each-pair {fig=q1-14-rest-for-each-pair width=1}
 The rest of the atoms from helium to neon against half the number of their electrons, computed with coupled clusters and a large set. The two lines have a slope of 1 and of 2 eV for each pair.
@@ -46,7 +46,7 @@ The rest of the atoms from helium to neon against half the number of their elect
 
 There is one, and it is rough (@fig:mis-rest-for-each-pair). *Each pair costs between 1 and 2 eV*. A pair by itself has about 1.1 eV. In a crowded atom like neon an electron has to avoid the electrons of the other pairs, too, and then the share of each pair goes up to 2.1 eV.
 
-Two details of the figure are worth a look. From helium to lithium the rest hardly grows, because the third electron is far away from the other two. From lithium to beryllium it jumps by 1.3 eV. The new electron completes a second pair, and this pair has empty 2p orbitals close by. Chapter 13 has promised that we come back to beryllium, and we do in @sec:mis-must-decide.
+Two details of the figure are worth a look. From helium to lithium the rest hardly grows, because the third electron is far away from the other two. From lithium to beryllium it jumps by 1.35 eV. The new electron completes a second pair, and this pair has empty 2p orbitals close by. Chapter 13 has promised that we come back to beryllium, and we do in @sec:mis-must-decide.
 
 Electrons of equal spin have a small rest as well. But the minus sign keeps them apart already, for nothing (@sec:spi-hold-one). So most of the rest belongs to opposite spins.
 

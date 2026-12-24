@@ -46,7 +46,7 @@ When does the second kind come? When an empty orbital lies *close above* a fille
 - in many compounds of metals with several d electrons;
 - in some excited states, and at the top of some hills in reactions.
 
-So the promise of Chapter 13 is kept. Beryllium misses 1.3 eV for its outer pair, more than an ordinary pair by itself, because two of its configurations lie close together. The outer pair has a comfortable way to keep apart, and the average cloud does not know it.
+So the promise of Chapter 13 is kept. Beryllium misses 1.35 eV more than lithium, for its outer pair, more than an ordinary pair by itself, because two of its configurations lie close together. The outer pair has a comfortable way to keep apart, and the average cloud does not know it.
 
 ## You pull the bond {#sec:mis-pull-three}
 

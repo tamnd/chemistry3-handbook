@@ -188,7 +188,21 @@ Count for each atom the pairs of opposite spin that share an orbital. Then look 
 :::
 
 ::: answer exr:mis-fit-the-rest
-FITSOL
+*(a)* The dots are those of @fig:mis-rest-for-each-pair.
+
+*(b)* The line through helium has 1.15 eV for each pair, and the one through neon has 2.14 eV. Only lithium lies outside. Its 1.23 eV is below the first line, at 1.72 eV. Its third electron is by itself and far away.
+
+*(c)* From boron to nitrogen the steps are 0.84 and 0.92 eV. From nitrogen to neon they are 1.73, 1.89 and 1.99 eV, twice as much. An electron that finds a partner of the other spin in its orbital costs more than one that has to avoid only electrons of equal spin there.
+
+*(d)* Ours: 1.15 eV for each pair in one orbital, and 0.85 eV more for each electron in 2p. This gives
+
+| Atom | He | Li | Be | B | C | N | O | F | Ne |
+| ---- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Rule in eV | 1.15 | 1.15 | 2.30 | 3.15 | 4.00 | 4.85 | 6.85 | 8.85 | 10.85 |
+
+No atom is wrong by more than 0.3 eV. Water has five pairs, and six electrons more than the first four of oxygen. The rule gives $5 \times 1.15 + 6 \times 0.85 = 10.85$ eV, and 10.1 eV is right. $\ce{N2}$ has seven pairs, and six electrons beyond the first four of each atom. The rule gives $7 \times 1.15 + 6 \times 0.85 = 13.15$ eV, and about 15 eV is right.
+
+*(e)* For the two molecules the rule is wrong by 0.8 and by about 2 eV. A bond has 2 to 10 eV, and a question in chemistry often turns on 0.1 eV. So the rule tells you how large the rest is, and whether a program has gone wrong by a factor of two. It does not tell you the strength of a bond.
 :::
 
 ::: hint exr:mis-card-for-a-museum
