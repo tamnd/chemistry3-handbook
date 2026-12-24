@@ -23,7 +23,7 @@ Bài này mất khoảng 45 phút, một mình hoặc cùng một người nữa
 - **Kéo:** hãy ngồi xuống khi cắt, và giữ mũi kéo xa bạn và xa người khác. Bạn cũng có thể xé giấy dọc theo thước, và khi đó không cần kéo.
 - **Có trẻ nhỏ bên cạnh:** kéo là của bạn, không phải của em nhỏ. Không ai cho thẻ hay vụn giấy vào miệng.
 - **Vứt bỏ:** vụn giấy vào chỗ giấy bỏ.
-- **Khi có chuyện không ổn:** ấn một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hoặc nếu có người bị hóc, hãy gọi ngay số cấp cứu. Ghi số ấy vào đây trước khi bắt đầu: ______
+- **Nếu có chuyện không ổn:** ấn một miếng vải sạch lên vết cắt. Nếu máu không ngừng chảy, hoặc nếu có người bị hóc, hãy gọi ngay số cấp cứu của nước bạn. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 - Ở đây mọi thứ đều là giấy. Không cần hoá chất nào, và không có gì trong bài này là lí do để đi kiếm một chất.
 
 :::
