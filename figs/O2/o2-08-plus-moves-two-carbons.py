@@ -26,7 +26,7 @@ PROPENE = laid(places("propene"), 3, 1, 2)
 @figure("o2-08-plus-moves-two-carbons", size=(FULL, H), aspect="auto", kind="mechanism",
         alt="Top: propenal in three drawings with arrows of resonance between them. In the first one C=C and C=O have their pairs. In the second one oxygen has a minus and the C=O carbon a plus. "
             "In the third one the double bond stands between C1 and C2, and the plus is at the far carbon. Bottom: the skin of propene and the skin of propenal in colours. "
-            "Propene is pale. Propenal is red at oxygen and blue on the side of the hydrogen atoms, also at the far end.")
+            "Propene is pale red over its C=C and nearly without colour elsewhere. Propenal is red at oxygen and blue on the side of the hydrogen atoms, also at the far end.")
 def plus(c):
     page(c, FULL, H)
     s = step("propenal-three-drawings")

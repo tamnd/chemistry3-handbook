@@ -18,7 +18,7 @@ The end product of propenal and glutathione can be measured in urine. People who
 
 ## Where the charge maps come from
 
-The two maps of @fig:mic-plus-moves are calculated with the free program PySCF [@sun2026], in the way of volume O1. It gives the pull that a charge would feel on the skin of the molecule. The places of the atoms of propenal are measured [@cccbdbpropenal2022]. In the calculation the dipole moment of propenal is DDD D, and the measured one is 3.12 D. So the map is near the truth, but it belongs to a molecule that is far from all others.
+The two maps of @fig:mic-plus-moves are calculated with the free program PySCF [@sun2026], in the way of volume O1. It gives the pull that a charge would feel on the skin of the molecule. The places of the atoms of propenal are measured [@cccbdbpropenal2022]. In the calculation the dipole moment of propenal is 3.46 D, and the measured one is 3.12 D. So the colours of propenal are about a tenth too strong, and they belong to a molecule that is far from all others. The carbon atom at the far end has a negative number in both molecules. But with its two hydrogen atoms the far end has −0.20 of an elementary charge in propene and −0.02 in propenal. This is the difference that you see in the map.
 
 ## Where it goes
 

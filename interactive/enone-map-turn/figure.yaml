@@ -1,0 +1,55 @@
+# O2, chapter 8. Propene and propenal with the calculated charge on their skin. The charges come from data/O1/charges-o1 (propene) and from
+# data/O2/propenal-charges, one program for both. The skin is at 1.2 times the radius of each atom, and the steps of colour are those of the still
+# picture figs/O2/o2-08-plus-moves-two-carbons.py. The far carbon atom lies at the left.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn the molecules, degrees", vi: "Xoay các phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: propene
+    label: {en: "Red on the skin that you see: propene", vi: "Phần đỏ trên bề mặt nhìn thấy: propene"}
+    unit: "%"
+    digits: 0
+  - key: propenal
+    label: {en: "Propenal", vi: "Propenal"}
+    unit: "%"
+    digits: 0
+say:
+  face:
+    en: "You look at the flat side. Compare the left ends: the C=C of propene lies in red, and the C=C of propenal does not."
+    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Hãy so sánh hai đầu bên trái: C=C của propene nằm trong phần đỏ, còn C=C của propenal thì không."
+  far:
+    en: "You look at the far end. In propenal it is blue: here a partner with a pair is drawn in."
+    vi: "Bạn đang nhìn vào đầu xa. Ở propenal đầu này màu xanh: một tiểu phân có cặp electron bị hút vào đây."
+  near:
+    en: "You look at the other end: a CH₃ group in propene, and the red oxygen atom in propenal."
+    vi: "Bạn đang nhìn vào đầu kia: nhóm CH₃ ở propene, và nguyên tử oxygen màu đỏ ở propenal."
+  between:
+    en: "You look from a slant. Turn on, until you see the flat side or one of the ends."
+    vi: "Bạn đang nhìn chéo. Hãy xoay tiếp cho đến khi thấy mặt phẳng hoặc một đầu của phân tử."
+# The part of the visible skin with a potential below -0.02 e/angstrom, counted on a grid of 0.15 angstrom by a second program in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {propene: 32.08020050125313, propenal: 24.460966542750928, say: face}
+  - in: {turn: 0, tilt: 45}
+    out: {propene: 25.61531449407475, propenal: 28.06584362139918, say: between}
+  - in: {turn: 0, tilt: 90}
+    out: {propene: 14.407582938388625, propenal: 30.9009009009009, say: between}
+  - in: {turn: 90, tilt: 0}
+    out: {propene: 20.54958183990442, propenal: 0.0, say: far}
+  - in: {turn: -90, tilt: 0}
+    out: {propene: 0.0, propenal: 61.91616766467066, say: near}
+  - in: {turn: 35, tilt: -60}
+    out: {propene: 20.573689416419388, propenal: 17.630597014925375, say: between}
+  - in: {turn: 180, tilt: -20}
+    out: {propene: 30.657557643040136, propenal: 23.954372623574145, say: face}
