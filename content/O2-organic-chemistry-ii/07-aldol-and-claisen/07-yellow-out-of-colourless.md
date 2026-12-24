@@ -14,6 +14,7 @@ Colour can come from a dye, from a metal ion or from a flame. Here nobody puts a
 
 Not at home. In a laboratory this needs a strong base. A splash of it in the eye can take the sight, and on the skin it burns. The vapour of one of the liquids catches fire, and the solid irritates [@wikipediadibenzylideneacetone2026]. It is work for a class with a trained person in the room, with safety glasses, gloves and moving air, and with no flame anywhere. The instructions come from the laboratory, from its own written procedure. You find none on this page.
 
+- When something has splashed into an eye, the eye is held under running water at once and for many minutes, while somebody else calls the emergency number. The laboratory has an eye wash for this.
 - What is left over is waste, and the laboratory collects it. Nothing goes into the sink.
 - For an accident the laboratory has its emergency number on the wall. Do you know the one of your country?
 

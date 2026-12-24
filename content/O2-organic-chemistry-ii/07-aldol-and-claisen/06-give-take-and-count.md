@@ -48,10 +48,10 @@ Take half an hour. You need two sheets of stiff paper, a pair of scissors, a pen
 Three of the orange cards stay in the game, and all five of the blue ones. The number in the ring counts the alpha hydrogens. The pair at the bottom is propanal with ethanal, and its product has five carbon atoms.
 :::
 
-**Compare.** The table has three rows and five columns, so there are fifteen fields.
+**Compare.** The table has three rows and five columns, so there are fifteen fields. The columns are the blue cards, with the numbers of the first table.
 
-| Giver | methanal | ethanal | propanal | 2-methylpropanal | 2,2-dimethylpropanal |
-| ------------------ | --- | --- | --- | --- | --- |
+| Giver | card 1 | card 2 | card 3 | card 4 | card 5 |
+| ------------------ | ------ | ------ | ------ | ------ | ------ |
 | ethanal | 3 | 4 | 5 | 6 | 7 |
 | propanal | 4 | 5 | 6 | 7 | 8 |
 | 2-methylpropanal | 5 | 6 | 7 | 8 | 9 |

@@ -42,13 +42,13 @@ The system is one mole of steam with more than enough carbon, at 1000 K and 1 ba
 
 The JANAF tables give [@janaf1998]
 <!-- chb:allow N006 the values are those of the JANAF tables, which are the source of this chapter; chb takes another table -->
-$$ \Delta G^\circ_1 = -200.275 + 192.590 = \qty{-7.685}{kJ/mol}, \qquad K_1 = \mathrm{e}^{7.685/8.314} = 2.520, $$
+$$ \Delta G^\circ_1 = -\qty{200.275}{} + \qty{192.590}{} = \qty{-7.685}{kJ/mol}, \qquad K_1 = \mathrm{e}^{\qty{7.685}{}/\qty{8.314}{}} = \qty{2.520}{}, $$
 <!-- chb:allow N007 the values are those of the JANAF tables at 1000 K, printed in the chapter -->
-$$ \Delta G^\circ_2 = \qty{-3.021}{kJ/mol}, \qquad K_2 = 1.438. $$
+$$ \Delta G^\circ_2 = \qty{-3.021}{kJ/mol}, \qquad K_2 = \qty{1.438}{}. $$
 Carbon is a pure solid and counts as 1.
 
 *Four unknown pressures need four equations.* Two are the constants, with all pressures in bar:
-$$ \frac{p(\ce{CO})\,p(\ce{H2})}{p(\ce{H2O})} = 2.520, \qquad \frac{p(\ce{CO2})\,p(\ce{H2})}{p(\ce{CO})\,p(\ce{H2O})} = 1.438. $$
+$$ \frac{p(\ce{CO})\,p(\ce{H2})}{p(\ce{H2O})} = \qty{2.520}{}, \qquad \frac{p(\ce{CO2})\,p(\ce{H2})}{p(\ce{CO})\,p(\ce{H2O})} = \qty{1.438}{}. $$
 The third is the account of the atoms. All hydrogen and oxygen came in as steam, with one O for each two H. In the gas as a whole this must still be so:
 $$ p(\ce{H2O}) + p(\ce{H2}) = p(\ce{H2O}) + p(\ce{CO}) + 2p(\ce{CO2}), \quad\text{so}\quad p(\ce{H2}) = p(\ce{CO}) + 2p(\ce{CO2}). $$
 The fourth is the sum, 1 bar.
@@ -95,9 +95,9 @@ It does not matter *which* two of the three you take. Each pair spans the same m
 ## One price for each element {#sec:ext-element-prices}
 
 With thirty substances nobody writes reactions. There is a shorter way to say what balance is. At the lowest point of @ex:ext-steam-on-carbon compute the price of hydrogen gas and split it into two halves:
-$$ \mu_\mathrm{H} = \tfrac{1}{2}\,\mu(\ce{H2}) = \tfrac{1}{2} \times 8.314\,\ln 0.5008 = \qty{-2.875}{kJ/mol}. $$
+$$ \mu_\mathrm{H} = \tfrac{1}{2}\,\mu(\ce{H2}) = \tfrac{1}{2} \times \qty{8.314}{}\,\ln \qty{0.5008}{} = \qty{-2.875}{kJ/mol}. $$
 Carbon is a pure element, so $\mu_\mathrm{C} = 0$. From $\ce{CO}$ we get the price of oxygen atoms:
-$$ \mu_\mathrm{O} = \mu(\ce{CO}) - \mu_\mathrm{C} = -200.275 + 8.314\,\ln 0.3561 = \qty{-208.86}{kJ/mol}. $$
+$$ \mu_\mathrm{O} = \mu(\ce{CO}) - \mu_\mathrm{C} = -\qty{200.275}{} + \qty{8.314}{}\,\ln \qty{0.3561}{} = \qty{-208.86}{kJ/mol}. $$
 Now *predict* the price of $\ce{CO2}$: twice that of oxygen, −417.72. And from the table? $-395.886 + 8.314\,\ln 0.0724 = -417.72$. Steam should cost $2 \times (-2.875) - 208.86 = -214.61$, and it has $-192.590 + 8.314\,\ln 0.0708 = -214.61$.
 
 So in balance each element has one price, and each molecule costs the sum of its atoms. If one molecule cost more than its atoms do elsewhere, it would pay to take it apart and to build something else.

@@ -65,8 +65,8 @@ Chapter 7 had two rooms and one substance. Matter went to the room with the lowe
 What are the prices? For each gas we have $\mu_\mathrm{B} = \mu^\circ_\mathrm{B} + RT\ln(p_\mathrm{B}/p^\circ)$. The starts $\mu^\circ_\mathrm{B}$ need a common zero. The tables put it at the elements: carbon as graphite, $\ce{H2}$ and $\ce{O2}$ at 1 bar, all at the temperature in question. With this choice $\mu^\circ_\mathrm{B}$ is the Gibbs energy of formation. At 1000 K the JANAF tables have −200.275 kJ/mol for $\ce{CO}$, −192.590 for steam and −395.886 for $\ce{CO2}$. Hydrogen is an element and has zero [@janaf1998].
 
 At the point $\xi = \qty{0.1}{mol}$, the cylinder holds 0.9 mol each of the reactants and 0.1 mol each of the products, 2 mol in all. So the partial pressures are 0.45 and 0.05 bar. With $RT = \qty{8.314}{kJ/mol}$ at 1000 K,
-$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -200.275 - 192.590 + 2 \times 8.314 \times \ln 0.45 = \qty{-406.1}{kJ/mol}, $$
-$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -395.886 + 0 + 2 \times 8.314 \times \ln 0.05 = \qty{-445.7}{kJ/mol}. $$
+$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -\qty{200.275}{} - \qty{192.590}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.45}{} = \qty{-406.1}{kJ/mol}, $$
+$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -\qty{395.886}{} + 0 + 2 \times \qty{8.314}{} \times \ln \qty{0.05}{} = \qty{-445.7}{kJ/mol}. $$
 The products are cheaper by 39.6 kJ/mol. So here $\Delta G = \qty{-39.6}{kJ/mol}$, and the reaction goes to the right.
 
 What happens to the two prices further along the road? @fig:ext-two-potentials-meet follows them to the other end.
@@ -83,8 +83,8 @@ Come from the other end, with pure $\ce{CO2}$ and $\ce{H2}$, and you walk the sa
 A gas at 1000 K has $\ce{CO}$ and steam at 0.1 bar each, and $\ce{CO2}$ and hydrogen at 0.4 bar each. The system is this gas in a closed cylinder with a catalyst, and @eq:ext-shift can run in it. Which way does it go?
 
 The prices of the two sides are
-$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -392.865 + 2 \times 8.314 \times \ln 0.1 = \qty{-431.2}{kJ/mol}, $$
-$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -395.886 + 2 \times 8.314 \times \ln 0.4 = \qty{-411.1}{kJ/mol}. $$
+$$ \mu(\ce{CO}) + \mu(\ce{H2O}) = -\qty{392.865}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.1}{} = \qty{-431.2}{kJ/mol}, $$
+$$ \mu(\ce{CO2}) + \mu(\ce{H2}) = -\qty{395.886}{} + 2 \times \qty{8.314}{} \times \ln \qty{0.4}{} = \qty{-411.1}{kJ/mol}. $$
 So $\Delta G = -411.1 - (-431.2) = \qty{+20.0}{kJ/mol}$. It is positive, and the reaction as written goes to the left: $\ce{CO2}$ and hydrogen turn back into $\ce{CO}$ and steam.
 
 *Second way.* Turn the equation around, and ask again. For $\ce{CO2 + H2 <=> CO + H2O}$ all stoichiometric numbers change their sign, so $\Delta G = \qty{-20.0}{kJ/mol}$, and this reaction goes to the right. It is the same event under another name. $\Delta G$ belongs to an equation, and you must say which one.
