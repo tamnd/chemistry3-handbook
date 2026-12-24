@@ -30,7 +30,7 @@ say:
     vi: "Một câu hỏi trước đó đã bác bỏ hình này. Hãy quay lại và tìm lỗi đầu tiên."
   d1:
     en: "Refused. The tail is at a proton, and a proton has no pair of its own. The pair is at nitrogen, so the arrow must start there."
-    vi: "Bị bác bỏ. Đuôi mũi tên ở một proton, mà proton không có cặp electron riêng. Cặp electron ở nitrogen, nên mũi tên phải bắt đầu từ đó."
+    vi: "Bị bác bỏ. Đuôi mũi tên ở một proton, mà proton không có cặp electron riêng. Cặp electron ở nitơ, nên mũi tên phải bắt đầu từ đó."
   d2:
     en: "Refused. The tail is at a carbon atom with an empty place. The pair is at chloride, so the arrow must start there."
     vi: "Bị bác bỏ. Đuôi mũi tên ở một nguyên tử carbon còn chỗ trống. Cặp electron ở ion chloride, nên mũi tên phải bắt đầu từ đó."
@@ -42,7 +42,7 @@ say:
     vi: "Bị bác bỏ. Đuôi mũi tên ở chỗ trống trên giấy. Cặp electron có thể đi đến proton nằm ở liên kết đôi."
   d5:
     en: "Refused. Nitrogen has four lines. With one more it would have 10 electrons, and there is room for 8."
-    vi: "Bị bác bỏ. Nitrogen đã có bốn liên kết. Thêm một liên kết nữa thì nó có 10 electron, mà chỉ có chỗ cho 8."
+    vi: "Bị bác bỏ. Nitơ đã có bốn liên kết. Thêm một liên kết nữa thì nó có 10 electron, mà chỉ có chỗ cho 8."
   d6:
     en: "Refused. Carbon would have five lines, and that is 10 electrons. A second arrow must take the line C-Cl away."
     vi: "Bị bác bỏ. Carbon sẽ có năm liên kết, tức là 10 electron. Cần mũi tên thứ hai để lấy liên kết C-Cl đi."
