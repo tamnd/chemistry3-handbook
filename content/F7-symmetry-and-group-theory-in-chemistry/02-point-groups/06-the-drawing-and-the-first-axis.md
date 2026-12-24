@@ -15,7 +15,7 @@ Two wrong ideas cost more boxes than all others in this chapter. One of them has
 Which ones were hidden? The main axis hardly ever was: 113 of 119 were found on paper. Of the axes across, only 54 of 102 were found there, and of the improper turns 41 of 102.
 
 ::: figure fig:knd-data-model {fig=f7-02-data-found-by-model width=1}
-What 17 students found from the drawing, what they found with the model, and what they missed. A question that asked for a drawing helped in a few cases between the two. Drawn from the counts in the study [@markut2023].
+What 17 students found from the drawing, what they found with the model, and what they missed. A question that asked for a drawing helped in a few cases between the two. The six rows hold 578 of the 714 cases. Drawn from the counts in the study [@markut2023].
 :::
 
 Read the figure with care. The model came second, when the students had already thought about the molecule. So the study does not say what a group would find that starts with the model. It does show that a second look with a thing in the hand is worth its time. The number of students is small.

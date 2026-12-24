@@ -1,0 +1,76 @@
+# F7, chapter 2. Xenon tetrafluoride and staggered ethane, with a line across the main axis to try half turns. The still picture is figs/F7/f7-02-check-axes-across.py.
+# The places of xenon tetrafluoride are those of the record; ethane is drawn with 1.536 angstroms for C-C.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 xenon tetrafluoride, 2 ethane)", vi: "Phân tử (1 xenon tetrafluoride, 2 ethane)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: at
+    label: {en: "Turn the blue line about the main axis, degrees", vi: "Xoay đường xanh quanh trục chính, độ"}
+    min: 0
+    max: 175
+    step: 5
+    start: 20
+  - key: by
+    label: {en: "Then turn the molecule about the blue line by, degrees", vi: "Rồi quay phân tử quanh đường xanh một góc, độ"}
+    min: 0
+    max: 180
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 22
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "Set the blue line, then turn to 180°. Write down each angle of the line that fits, and count."
+    vi: "Hãy đặt đường xanh rồi quay đến 180°. Ghi lại mỗi góc của đường khớp được, rồi đếm."
+  way:
+    en: "On the way. Go on to 180°."
+    vi: "Đang quay. Hãy quay tiếp đến 180°."
+  move:
+    en: "It fits: one axis across is found. Go on until you come round."
+    vi: "Khớp: đã tìm được một trục ngang. Hãy tìm tiếp cho đến khi hết một vòng."
+  wrong:
+    en: "It does not fit. Try another angle of the line."
+    vi: "Không khớp. Hãy thử một góc khác của đường."
+checks:
+  - in: {pick: 1, at: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 45, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 90, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 135, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 1, at: 20, by: 180, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {pick: 1, at: 45, by: 90, turn: 0, tilt: 0}
+    out: {miss: 4, say: way}
+  - in: {pick: 2, at: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 60, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 120, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {pick: 2, at: 90, by: 180, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {pick: 2, at: 30, by: 180, turn: 0, tilt: 0}
+    out: {miss: 6, say: wrong}
+  - in: {pick: 2, at: 10, by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}

@@ -33,6 +33,10 @@ BOXES = [
 ]
 
 
+# the drawer of the opening: the forty by colour, down the columns. Oxygen first, then fluorine and chlorine, then the rest
+DRAWER = ["CO2", "SO2", "SO3", "O3", "NO2", "N2O", "COS", "H2O", "H2O2", "H2CO", "CH3OH", "C2H5OH", "SF6", "BF3", "PF5", "SF4", "BrF5", "ClF3", "XeF2", "XeF4", "NF3", "PF3", "BeCl2", "CCl4", "CHCl3", "CH2Cl2", "CH3Cl", "CH4", "SiH4", "C2H2", "C2H4", "C2H6", "C6H6", "HCN", "CS2", "NH3", "PH3", "AsH3", "H2S", "H2Se"]
+
+
 def ce(formula):
     """A formula in TeX with its numbers below: SF6."""
     return r"\mathrm{" + "".join(f"_{{{ch}}}" if ch.isdigit() else ch for ch in formula) + "}"
@@ -140,28 +144,64 @@ def show(c, model, v, parts=()):
     models.molecule(c, mol, v[0], v[1], scale=v[2], at=v[3], xyz=xyz, more=elems(c, v, parts))
 
 
-def along(c, at, r, front, back, lines=(), planes=(), n=2, hub="C", symbol="H", ends=1.55):
+def along(c, at, r, front, back, lines=(), planes=(), n=2, hub="C", ends=1.55, dash="solid", size=0.15):
     """The view along the main axis: filled dots at the angles front, open rings at the angles back, axes across at the angles lines and
     mirrors at the angles planes. Angles run counter-clockwise from the right."""
     def spot(d, a):
         return at[0] + d * math.cos(math.radians(a)), at[1] + d * math.sin(math.radians(a))
     for a in planes:
-        c.segment(spot(1.35 * r, a), spot(-1.35 * r, a), color=MIRROR, width=1.3, dash="dashed")
+        c.segment(spot(1.75 * r, a), spot(-1.75 * r, a), color=MIRROR, width=1.5, dash="dashed")
     for a in lines:
-        c.segment(spot(ends * r, a), spot(-ends * r, a), color=TURN, width=1.2, dash="solid")
-        mark(c, spot(ends * r + 0.14, a), n, 0.15)
+        c.segment(spot(ends * r, a), spot(-ends * r, a), color=TURN, width=1.2, dash=dash)
+        if n:
+            mark(c, spot(ends * r + 0.16, a), n, 0.15)
     same = [a for a in back if any(abs((a - b + 180) % 360 - 180) < 1 for b in front)]
     for a in back:
         c.segment(at, spot(r, a), color="muted", width=1.0)
-        c.circle(spot(r, a), 0.27 if a in same else 0.17, color="ink", fill="white", width=1.2)
+        c.circle(spot(r, a), 1.7 * size if a in same else size, color="ink", fill="white", width=1.2)
     for a in front:
         c.segment(at, spot(r, a), color="ink", width=1.5)
-        c.circle(spot(r, a), 0.15, color="ink", fill="#334155", width=1.0)
-    elements.atom(c, at, hub, 0.24)
+        c.circle(spot(r, a), size, color="ink", fill="#334155", width=1.0)
+    if hub:
+        elements.atom(c, at, hub, 0.24)
+
+
+def fits(xyz, matrix, off=0.03):
+    """Whether the move with this matrix carries each place onto a place. Enough for a set of equal atoms, and used to check what is drawn."""
+    xyz = np.asarray(xyz, float)
+    return all(min(np.linalg.norm(xyz - p, axis=1)) < off for p in xyz @ np.asarray(matrix, float).T)
+
+
+def half_turn(way):
+    u = np.asarray(way, float) / np.linalg.norm(way)
+    return 2 * np.outer(u, u) - np.eye(3)
+
+
+def mirror(normal):
+    return -half_turn(normal)
 
 
 QUESTIONS = ("a line?", "a cube?", "which main axis?", "axes across?", "a mirror across?", "a mirror along?")
 
 
-__all__ = ["BOXES", "IMPROPER", "INVERSION", "MIRROR", "QUESTIONS", "TURN", "X", "Y", "Z", "allene", "along", "boric_acid", "box_name", "ce", "elems", "ethane", "made",
+def ask(c, at, n, words, w=3.35, h=0.72):
+    """A question of the path: a box with its number at the left. at is the middle of the left edge."""
+    c.rounded_rect(at[0], at[1] - h / 2, at[0] + w, at[1] + h / 2, 0.12, color="muted", fill="light", width=1.0)
+    c.circle((at[0] + 0.4, at[1]), 0.25, color="ink", fill="white", width=1.0)
+    c.label((at[0] + 0.4, at[1]), str(n), pos="center")
+    c.text((at[0] + 0.8, at[1]), words, pos="right", gap=0)
+
+
+def cell(c, at, name, model, way, scale, beside=1.1):
+    """An end of the path: a molecule, and the name of its box beside it."""
+    show(c, model, (*way, scale, at))
+    c.label((at[0] + beside, at[1]), box_name(name), pos="center")
+
+
+def lying(model):
+    """The same molecule with its main axis along x."""
+    return model[0], model[1][:, [1, 0, 2]] * [1, 1, -1]
+
+
+__all__ = ["BOXES", "DRAWER", "IMPROPER", "INVERSION", "MIRROR", "QUESTIONS", "TURN", "X", "Y", "Z", "allene", "along", "ask", "boric_acid", "box_name", "ce", "cell", "elems", "ethane", "fits", "half_turn", "lying", "made", "mirror",
            "only_centre", "read", "ring", "sf5cl", "show", "sixty", "upright"]

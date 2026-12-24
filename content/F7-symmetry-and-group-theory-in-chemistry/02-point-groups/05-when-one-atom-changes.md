@@ -13,7 +13,7 @@ Paint a second ball. Now a move may exchange the two green balls or leave both. 
 With three green balls you can look at the one white ball that is left. A move must leave it where it is. So we are back at 6, in the box of chloromethane. And with four green balls all are alike again: 24.
 
 ::: figure fig:knd-chlorine {fig=f7-02-one-chlorine-two-chlorine width=1 interactive=one-chlorine-two-chlorine}
-Methane with 0, 1, 2, 3 and 4 chlorine atoms, and the axes and mirrors that are left. In the middle the number is lowest.
+Methane with 0, 1, 2, 3 and 4 chlorine atoms, and the axes and mirrors that are left. For the two outer ones only the axes of order three are drawn. In the middle the number is lowest.
 :::
 
 So the order from the start of this chapter is: $\ce{CCl4}$ with 24, then $\ce{CH3Cl}$ and $\ce{CHCl3}$ with 6 each, and $\ce{CH2Cl2}$ with 4. More chlorine does not mean less symmetry. What counts is how the *different* atoms are spread.
@@ -39,7 +39,7 @@ One doubt remains. In a true molecule the places do not stay. The angle H-C-H is
 Now we can put the drawer in order.
 
 ::: figure fig:knd-forty {fig=f7-02-forty-in-their-boxes width=1}
-The forty molecules of the drawer in their boxes. The number under each name is the number of moves.
+The forty molecules of the drawer in their boxes. The number under each name is the number of moves. The grey numbers are those from the drawer in @fig:knd-drawer.
 :::
 
 What do you see? Ten of the forty lie in the box of water, although they have between three and five atoms and five different shapes. Seven lie in the box of ammonia, and two of these are cut out of methane. Boron trifluoride and phosphorus pentafluoride are together. Only two molecules, methanol and ethanol, have a single mirror, and only hydrogen peroxide has a half turn and nothing else. None of the forty has the empty list $\mathrm{C_1}$. The forty are small, and small molecules with few kinds of atoms are rich in moves.
