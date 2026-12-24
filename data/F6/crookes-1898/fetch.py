@@ -5,7 +5,7 @@ usage:
   python fetch.py --check     compute the sums of the tables again, without the network
   python fetch.py FOLDER      get the machine-read text of the book of 1899 into FOLDER, and look for the numbers in it
 
-Table XXI and Table XXII stand on page 63 of the book of 1917. That page was read by eye, and this program does not read it.
+Table XXI and Table XXII stand on page 63 of the book of 1917. Its numbers were taken from the picture of the page, and this program does not read it.
 """
 
 import csv
