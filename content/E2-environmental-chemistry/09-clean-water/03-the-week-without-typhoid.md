@@ -27,7 +27,7 @@ $$ \ce{HOCl + H2O <=> H3O+ + OCl-}, \qquad \mathrm{p}K_\mathrm{a} = 7.55. $$ {#e
 The value is for 25 °C, from the table of Wagman and colleagues [@wagman1982].
 
 ::: figure fig:tap-hocl-model {fig=e2-09-hocl-model width=1}
-Hypochlorous acid and its ion. The acid has no charge and can get into a germ. The ion has a charge, and the germ keeps it out better. Models from computed shapes.
+Hypochlorous acid and its ion. The acid has no charge and can get into a germ. The ion has a charge, and the germ keeps it out better. The shape of the acid is measured [@cccbdbhocl2022]. We drew the ion with the same distance between its two atoms.
 :::
 
 The two are not equally good. The acid is a small molecule without a charge, a little like water. It gets through the skin of a germ. The ion has a negative charge and stays outside more often (@sec:mvl-charge). So the acid is the strong form [@dwichlorine2026]. Inside it takes electrons at many places at once: from proteins, from the sulfur in them, from the molecules that carry the energy [@wikipediahypochlorousacid2026]. A germ can repair one kind of damage. It cannot repair everything at the same time.
@@ -83,7 +83,7 @@ Back to the line that falls. In 1908 Cincinnati started its works, and in 1910 t
 Not by one line. Something else can have changed in the same years, and much did (@fig:tap-something-else). To find out, you need many towns that took their steps in different years. Then you ask whether each line falls after *its own* date.
 
 ::: figure fig:tap-something-else {fig=e2-09-clean-water-or-something-else width=1}
-What can make the line fall. The arrows go from a cause to the deaths. Some causes come with the works, others would have come without it. A drawing of the question, and no result.
+What can make the line fall. The arrows go from a cause to the deaths. Some causes come with the works, others would have come without it [@phillips2020]. A drawing of the question, and no result.
 :::
 
 Two groups of economists did this for the large cities of the United States, and they came to different answers.

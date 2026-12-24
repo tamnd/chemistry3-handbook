@@ -37,7 +37,7 @@ The jug with a filter on a kitchen table is the same thing in small, often with 
 There is a door that holds even nitrate. It is a thin skin of a polymer that lets water molecules through and hardly any ion. Works use such skins to make drinking water from the sea.
 
 ::: figure fig:tap-membrane {fig=e2-09-membrane width=1}
-What goes through which wall. From left to right the openings get finer: sand, a membrane for germs, a membrane for salt. The sizes stand in powers of ten below them. A drawing.
+What goes through which wall. From left to right the openings get finer: sand, a membrane for germs, a membrane for salt. The sizes stand in powers of ten below them. The gap in the sand is our own sum, the two others are from [@wikipediareverseosmosis2026]. A drawing.
 :::
 
 Why does not every works take this one wall instead of the row of doors? Water does not go through on its own. Without help it runs the wrong way, from the clean side to the salty one, because this mixes them (osmosis, P2). For the sea a pump must first beat a pressure of about 27 bar, and then push harder still. A cubic metre of water from the sea takes about 3 to 5.5 kWh of electricity [@wikipediareverseosmosis2026]. And a part of the water is lost, because it must carry the salt away. With a small device in a home the loss is 20 to 30 percent of the water, and the inspectors see no reason for it in an ordinary home [@dwifilters2026].

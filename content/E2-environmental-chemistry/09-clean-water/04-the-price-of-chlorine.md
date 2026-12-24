@@ -64,10 +64,10 @@ Now put the germs beside it. This is the one table of the chapter that you shoul
 The second number is from Iro Evlampidou and colleagues. They took measured trihalomethanes from 26 countries, a mean of 11.7 µg/L, and the ratios of the studies of people. They calculated 6561 cases in a year, and their own range goes from 3389 to 9537 [@evlampidou2020]. We divided by the 405 million grown-up people of their table.
 
 ::: figure fig:tap-two-dangers {fig=e2-09-two-dangers width=1}
-The two numbers of the table, in powers of ten. The left bar is counted. The right bar is calculated and has the range of its authors. They do not count the same thing: left are deaths from one illness, right are cases. Data: [@phillips2020; @evlampidou2020].
+The two numbers of the table, in powers of ten. The upper one is counted. The lower one is calculated and has the range of its authors. They do not count the same thing: above are deaths from one illness, below are cases. Data: [@phillips2020; @evlampidou2020].
 :::
 
-*Is this a fair comparison?* Not in full, and it is good to say why. One side has deaths and the other one cases. One is a town of 1900 and the other one is Europe a hundred years later. And typhoid is only one of the illnesses that water carries, so the left bar is too short. All this does not turn the order around. A town that leaves out the chlorine *to avoid the by-products* gives up much to win little.
+*Is this a fair comparison?* Not in full, and it is good to say why. One side has deaths and the other one cases. One is a town of 1900 and the other one is Europe a hundred years later. And typhoid is only one of the illnesses that water carries, so the 43 is too small. All this does not turn the order around. A town that leaves out the chlorine *to avoid the by-products* gives up much to win little.
 
 So is the matter closed? No. A limit asks another question: *how low should it be?* And here people who know the data do not agree.
 
