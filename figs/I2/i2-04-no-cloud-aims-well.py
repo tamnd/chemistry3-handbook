@@ -2,8 +2,7 @@
 
 import math
 
-from _i2_04 import AIMS, BETWEEN, H, INSIDE, S, cloud, d, page
-
+from _i2_04 import AIMS, BETWEEN, INSIDE, H, S, cloud, d, page
 from chb.figlib import FULL, figure
 
 

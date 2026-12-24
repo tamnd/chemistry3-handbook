@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-aims. One cloud of each kind in the plane of four charges, seen from above."""
 
 from _i2_04 import AIMS, BETWEEN, RING, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 

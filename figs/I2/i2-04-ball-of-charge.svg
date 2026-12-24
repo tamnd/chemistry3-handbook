@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure i2-04-ball-of-charge from figs/I2/i2-04-ball-of-charge.py, function ball_of_charge; no label -->
-<metadata id="m3-figure">{"name": "i2-04-ball-of-charge", "source": "figs/I2/i2-04-ball-of-charge.py", "function": "ball_of_charge", "labels": [], "sha256": "5e8a9edd66f4fa72d555277c019fee8ef509c09b884117a06fc99d457afbd6cb", "kind": "energy-profile", "alt": "Three columns. The free ion: five levels at one low height. In a ball of charge: five levels at one height, much higher. With six charges: two levels above this height and three below it, two marks up and three marks down. Between the last two columns a broken line marks the mean."}</metadata>
+<!-- figure i2-04-ball-of-charge from figs/I2/i2-04-ball-of-charge.py, function ball_of_charge; fig:cfs-ball -->
+<metadata id="m3-figure">{"name": "i2-04-ball-of-charge", "source": "figs/I2/i2-04-ball-of-charge.py", "function": "ball_of_charge", "labels": ["fig:cfs-ball"], "sha256": "3120fa4f483911eeea1c680b0a357c5a99b5ae31f186a6ea8601a6074b051976", "kind": "energy-profile", "alt": "Three columns. The free ion: five levels at one low height. In a ball of charge: five levels at one height, much higher. With six charges: two levels above this height and three below it, two marks up and three marks down. Between the last two columns a broken line marks the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

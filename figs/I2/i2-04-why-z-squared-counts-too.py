@@ -1,9 +1,7 @@
 """I2, Chapter 4, fig:cfs-z-squared. The cloud z2 made of two clover leaves that aim at charges."""
 
 import numpy as np
-from _i2_04 import AIMS, AMPLITUDE, GREY, page
-from _i2_04 import _hull, cloud, seen, tint
-
+from _i2_04 import AIMS, AMPLITUDE, GREY, _hull, cloud, page, seen, tint
 from chb.figlib import FULL, figure
 
 

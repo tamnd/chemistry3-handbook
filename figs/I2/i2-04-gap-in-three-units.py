@@ -2,7 +2,6 @@
 
 from _i2_04 import formula, light, page
 from _i2_numbers import GAP, KJ, nanometres
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"
@@ -16,7 +15,7 @@ ROWS = (("[Ni(H2O)6]2+", r"[Ni(H_2O)_6]^{2+}", 0), ("[Fe(H2O)6]2+", r"[Fe(H_2O)_
             "water at 10,400, chromium with water at 17,400, titanium with water at 20,300, cobalt with ammonia at 22,900, chromium with cyanide at 26,600.")
 def gap_in_three_units(c):
     page(c, FULL, 2.45)
-    x = lambda w: 1.35 + 10.3 * (w - 8000) / 20000        # noqa: E731
+    x = lambda w: 1.35 + 10.3 * (w - 8000) / 20000
     top = 3.55
     n = 90
     a, b = nanometres(700), nanometres(400)

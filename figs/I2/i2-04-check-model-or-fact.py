@@ -1,16 +1,16 @@
 """I2, Chapter 4, fig:cfs-check-model. Six cards to sort into measured and computed with charges."""
 
 from _i2_04 import page
-
 from chb.figlib import FULL, figure
 
 CARDS = (("A", r"$+0.6$ and $-0.4$", "of the gap"), ("B", r"20,300 cm$^{-1}$", "titanium with six water"), ("C", "four ninths", "tetrahedron to octahedron"),
-         ("D", "227 pm", "cobalt to chloride"), ("E", "0", "the gap with neutral ligands"), ("F", r"$2{,}937$ kJ/mol", "zinc ion into water"))
+         ("D", "227 pm", "cobalt to chloride"), ("E", "0", "the gap with neutral ligands"), ("F", r"$2{,}805$ kJ/mol", r"$\mathrm{Zn^{2+}}$ and $\mathrm{2\,Cl^-}$ into water"))
 
 
 @figure("i2-04-check-model-or-fact", size=(FULL, 1.75), aspect="auto", kind="drawing",
         alt="Six cards. A: plus 0.6 and minus 0.4 of the gap. B: 20,300 per centimetre, titanium with six water. C: four ninths, tetrahedron to octahedron. D: 227 pm, cobalt "
-            "to chloride. E: 0, the gap with neutral ligands. F: 2,937 kilojoules per mole, zinc ion into water.")
+            "to chloride. E: 0, the gap with neutral ligands. F: 2,805 kilojoules per mole, a zinc ion "
+            "and two chloride ions into water.")
 def check_model_or_fact(c):
     page(c, FULL, 1.75)
     for k, (letter, one, two) in enumerate(CARDS):

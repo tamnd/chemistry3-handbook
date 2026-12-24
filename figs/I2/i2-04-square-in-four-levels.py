@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-square. The four levels of a square, computed with charges and the cloud of nickel(II)."""
 
 from _i2_04 import AIMS, BETWEEN, GREY, RING, SIX, T, cloud, d, energies, page, stair
-
 from chb.figlib import FULL, figure
 
 

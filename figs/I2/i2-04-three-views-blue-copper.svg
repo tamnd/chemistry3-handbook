@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="125.34pt" viewBox="0 0 378.07 125.34">
-<!-- figure i2-04-three-views-blue-copper from figs/I2/i2-04-three-views-blue-copper.py, function three_views_blue_copper; no label -->
-<metadata id="m3-figure">{"name": "i2-04-three-views-blue-copper", "source": "figs/I2/i2-04-three-views-blue-copper.py", "function": "three_views_blue_copper", "labels": [], "sha256": "a64fc90e639f53ddbbadd532c50f39c210b36362f849958241ee3ff5b13b982c", "kind": "three-views", "alt": "Three views of blue copper sulfate. What you see: blue grains in a closed dish. What the particles do: a copper with four water near it, and an oxygen of a sulfate above and below, a little further away. What the symbols say: the formula of the crystal, with four water in the bracket and one outside."}</metadata>
+<!-- figure i2-04-three-views-blue-copper from figs/I2/i2-04-three-views-blue-copper.py, function three_views_blue_copper; fig:cfs-three-views -->
+<metadata id="m3-figure">{"name": "i2-04-three-views-blue-copper", "source": "figs/I2/i2-04-three-views-blue-copper.py", "function": "three_views_blue_copper", "labels": ["fig:cfs-three-views"], "sha256": "741b1d24c01b9ee447e50f231bc264ad0256eb4264f732cb9385c17a9a623dbd", "kind": "three-views", "alt": "Three views of blue copper sulfate. What you see: blue grains in a closed dish. What the particles do: a copper with four water near it, and an oxygen of a sulfate above and below, a little further away. What the symbols say: the formula of the crystal, with four water in the bracket and one outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

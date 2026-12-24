@@ -2,7 +2,6 @@
 
 from _i2_04 import AIMS, BETWEEN, SIX, energies, page
 from _i2_numbers import GAP, KJ
-
 from chb.figlib import FULL, figure
 
 FAR, NEAR = (400, 300, 250, 205), 205

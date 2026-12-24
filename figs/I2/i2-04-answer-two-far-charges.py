@@ -1,7 +1,6 @@
 """I2, Chapter 4, the answer to fig:cfs-two-charges: three levels, computed with the cloud of nickel(II)."""
 
 from _i2_04 import AIMS, AXIAL, BETWEEN, GREY, d, energies, page, stair
-
 from chb.figlib import FULL, figure
 
 

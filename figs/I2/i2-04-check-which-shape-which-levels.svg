@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure i2-04-check-which-shape-which-levels from figs/I2/i2-04-check-which-shape-which-levels.py, function check_which_shape_which_levels; no label -->
-<metadata id="m3-figure">{"name": "i2-04-check-which-shape-which-levels", "source": "figs/I2/i2-04-check-which-shape-which-levels.py", "function": "check_which_shape_which_levels", "labels": [], "sha256": "b44066917aa32020229d9da99f9fc354987b49f24ac5ea05690a5018b0417b38", "kind": "energy-profile", "alt": "Three patterns of five levels, named A, B and C. A has three above and two below, close together. B has one high, one in the middle, then two together and one a little lower. C has two above and three below, far apart."}</metadata>
+<!-- figure i2-04-check-which-shape-which-levels from figs/I2/i2-04-check-which-shape-which-levels.py, function check_which_shape_which_levels; fig:cfs-check-levels -->
+<metadata id="m3-figure">{"name": "i2-04-check-which-shape-which-levels", "source": "figs/I2/i2-04-check-which-shape-which-levels.py", "function": "check_which_shape_which_levels", "labels": ["fig:cfs-check-levels"], "sha256": "1b51bd3230f523d6761171303d2dd686b60cd99cb8278b37fbeb4ea7645201b0", "kind": "energy-profile", "alt": "Three patterns of five levels, named A, B and C. A has three above and two below, close together. B has one high, one in the middle, then two together and one a little lower. C has two above and three below, far apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

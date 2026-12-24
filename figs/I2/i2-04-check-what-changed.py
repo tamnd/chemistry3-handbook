@@ -2,7 +2,6 @@
 
 from _i2_04 import formula, page
 from _i2_complex import octahedron
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

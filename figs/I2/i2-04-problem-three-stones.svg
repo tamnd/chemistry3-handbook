@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure i2-04-problem-three-stones from figs/I2/i2-04-problem-three-stones.py, function problem_three_stones; no label -->
-<metadata id="m3-figure">{"name": "i2-04-problem-three-stones", "source": "figs/I2/i2-04-problem-three-stones.py", "function": "problem_three_stones", "labels": [], "sha256": "5e2fe3ffe595b07288957cc9c1de6829038343471d85644e90f8eb006feb4b89", "kind": "graph", "alt": "A graph of the gap of chromium(III) from 15,000 to 20,000 per centimetre against the distance from chromium to oxygen, 195 to 200 pm. A curve falls slowly through the point of ruby, 196.5 pm and 18,070. Spinel at 198.0 pm and 18,520 stands above the curve, emerald at 197.3 pm and 16,130 stands far below it. Each point has a bar of 1 pm to both sides."}</metadata>
+<!-- figure i2-04-problem-three-stones from figs/I2/i2-04-problem-three-stones.py, function problem_three_stones; fig:cfs-stones -->
+<metadata id="m3-figure">{"name": "i2-04-problem-three-stones", "source": "figs/I2/i2-04-problem-three-stones.py", "function": "problem_three_stones", "labels": ["fig:cfs-stones"], "sha256": "7f341689a55731d6539c2f1a5817dae38012fa7cb2bc3df04f87df715e591dd1", "kind": "graph", "alt": "A graph of the gap of chromium(III) from 15,000 to 20,000 per centimetre against the distance from chromium to oxygen, 195 to 200 pm. A curve falls slowly through the point of ruby, 196.5 pm and 18,070. Spinel at 198.0 pm and 18,520 stands above the curve, emerald at 197.3 pm and 16,130 stands far below it. Each point has a bar of 1 pm to both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

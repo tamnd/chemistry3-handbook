@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-turned-over. Octahedron and tetrahedron with the same charges at the same distance, on one scale."""
 
 from _i2_04 import AIMS, BETWEEN, FOUR, SIX, energies, page, stair
-
 from chb.figlib import FULL, figure
 
 

@@ -2,7 +2,6 @@
 
 from _i2 import cross, hook
 from _i2_04 import page, panel
-
 from chb.figlib import FULL, figure
 
 RIGHT = ("six charges: two up, three down", "four corners: the other way round", "a tetrahedron: a smaller gap", "one gap explains several numbers")

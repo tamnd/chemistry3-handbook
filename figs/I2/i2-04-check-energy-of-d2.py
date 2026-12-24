@@ -2,7 +2,6 @@
 
 from _i2 import AIMS, BETWEEN
 from _i2_04 import page
-
 from chb.figlib import FULL, boxes, figure
 
 WAYS = (("P", ("u", "u", ""), ("", "")), ("Q", ("u", "", ""), ("u", "")), ("R", ("", "", ""), ("u", "u")))

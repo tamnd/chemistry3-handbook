@@ -1,7 +1,20 @@
 """I2, Chapter 4, fig:cfs-summary. Octahedron, tetrahedron and square on one scale."""
 
-from _i2_04 import AIMS, BETWEEN, CUBE, FOUR, GREY, RING, SIX, charge, d, energies, page, seen, stair
-
+from _i2_04 import (
+    AIMS,
+    BETWEEN,
+    CUBE,
+    FOUR,
+    GREY,
+    RING,
+    SIX,
+    charge,
+    d,
+    energies,
+    page,
+    seen,
+    stair,
+)
 from chb.figlib import FULL, figure
 
 

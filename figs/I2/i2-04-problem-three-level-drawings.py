@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-three-drawings. Three drawings of the levels of a tetrahedral complex of one metal ion."""
 
 from _i2_04 import AIMS, BETWEEN, page, panel
-
 from chb.figlib import FULL, figure
 
 

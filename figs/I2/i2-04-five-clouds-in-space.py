@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-five-clouds. The five d orbitals in space, all seen from the same side."""
 
 from _i2_04 import FIVE, GREY, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 

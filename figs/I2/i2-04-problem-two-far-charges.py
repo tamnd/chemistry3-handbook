@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-two-charges. Two charges on one axis and the five clouds to sort."""
 
 from _i2_04 import AXIAL, FIVE, GREY, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 

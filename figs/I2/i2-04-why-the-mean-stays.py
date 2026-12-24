@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-balance. Two weights at the arm 3 and three weights at the arm 2 keep a beam level."""
 
 from _i2_04 import AIMS, BETWEEN, page, tint
-
 from chb.figlib import FULL, figure
 
 

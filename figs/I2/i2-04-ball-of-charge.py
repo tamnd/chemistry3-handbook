@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-ball. The way from the free ion to the octahedron in two steps: up, then apart."""
 
 from _i2_04 import AIMS, BETWEEN, GREY, SIX, charge, energies, page, seen, stair
-
 from chb.figlib import FULL, figure
 
 

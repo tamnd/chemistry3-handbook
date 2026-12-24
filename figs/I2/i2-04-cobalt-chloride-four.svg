@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i2-04-cobalt-chloride-four from figs/I2/i2-04-cobalt-chloride-four.py, function cobalt_chloride_four; no label -->
-<metadata id="m3-figure">{"name": "i2-04-cobalt-chloride-four", "source": "figs/I2/i2-04-cobalt-chloride-four.py", "function": "cobalt_chloride_four", "labels": [], "sha256": "a91f50a033ce930cdf68879f166cd833c1abdbaee280d8b5be977d318430cba4", "kind": "molecule-3d", "alt": "Left a cobalt with four chlorides at the corners of a tetrahedron, all at 227 pm. Right a cobalt with six water at 206 to 210 pm. Under them the gaps: 3,300 and 9,300 per centimetre."}</metadata>
+<!-- figure i2-04-cobalt-chloride-four from figs/I2/i2-04-cobalt-chloride-four.py, function cobalt_chloride_four; fig:cfs-cobalt -->
+<metadata id="m3-figure">{"name": "i2-04-cobalt-chloride-four", "source": "figs/I2/i2-04-cobalt-chloride-four.py", "function": "cobalt_chloride_four", "labels": ["fig:cfs-cobalt"], "sha256": "d57b48d0b5c38251b90020873385ea8225462c11c11eff3a031f47f134934683", "kind": "molecule-3d", "alt": "Left a cobalt with four chlorides at the corners of a tetrahedron, all at 227 pm. Right a cobalt with six water at 206 to 210 pm. Under them the gaps: 3,300 and 9,300 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,6 @@
 
 from _i2_04 import page, tint
 from _i2_numbers import GAP
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

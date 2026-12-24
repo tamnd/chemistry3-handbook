@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-cube. Eight charges on the corners of a cube, and every second one of them: a tetrahedron."""
 
 from _i2_04 import CUBE, FOUR, charge, energies, page, seen
-
 from chb.figlib import FULL, figure
 
 
@@ -13,7 +12,7 @@ def cube_with_half_its_corners(c):
     s = 2.55
     for x, spots, one, two in ((3.4, CUBE, "eight corners: a cube", "cube"), (10.0, FOUR, "every second corner: a tetrahedron", "four")):
         o = (x, 3.45)
-        put = lambda p, o=o: (o[0] + s * seen(p, 24, 18)[0], o[1] + s * seen(p, 24, 18)[1])        # noqa: E731
+        put = lambda p, o=o: (o[0] + s * seen(p, 24, 18)[0], o[1] + s * seen(p, 24, 18)[1])
         order = sorted(CUBE, key=lambda p: seen(p, 24, 18)[2])
         far = order[0]
         for i, p in enumerate(CUBE):

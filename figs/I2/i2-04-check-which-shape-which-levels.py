@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-check-levels. Three patterns of levels without names."""
 
 from _i2_04 import FOUR, GREY, RING, SIX, energies, page, stair
-
 from chb.figlib import FULL, figure
 
 

@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-check-sort. Four charges that stand between the axes x and y: the axes were laid in another way."""
 
 from _i2_04 import GREY, H, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 TURNED = ((H, H, 0), (-H, H, 0), (-H, -H, 0), (H, -H, 0))

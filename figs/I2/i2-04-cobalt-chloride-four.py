@@ -4,7 +4,6 @@ import math
 
 from _i2_04 import SIX, model, page
 from _i2_numbers import DISTANCES, GAP, TUTTON
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

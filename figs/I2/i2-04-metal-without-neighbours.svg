@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="120.36pt" viewBox="0 0 378.1 120.36">
-<!-- figure i2-04-metal-without-neighbours from figs/I2/i2-04-metal-without-neighbours.py, function metal_without_neighbours; no label -->
-<metadata id="m3-figure">{"name": "i2-04-metal-without-neighbours", "source": "figs/I2/i2-04-metal-without-neighbours.py", "function": "metal_without_neighbours", "labels": [], "sha256": "1df995008640b8dd2be008415018a644b793131f8de47d9272b4e8d8b3969d87", "kind": "energy-profile", "alt": "Five short lines at one height, each with the small picture of its cloud above it. An arrow at the left says energy. All five have the same energy."}</metadata>
+<!-- figure i2-04-metal-without-neighbours from figs/I2/i2-04-metal-without-neighbours.py, function metal_without_neighbours; fig:cfs-free -->
+<metadata id="m3-figure">{"name": "i2-04-metal-without-neighbours", "source": "figs/I2/i2-04-metal-without-neighbours.py", "function": "metal_without_neighbours", "labels": ["fig:cfs-free"], "sha256": "17e6c34fddac8acbd2d2b8ba88c2edc11d4cd1a34647a9a4092db934837a5c22", "kind": "energy-profile", "alt": "Five short lines at one height, each with the small picture of its cloud above it. An arrow at the left says energy. All five have the same energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-sorted. The five clouds with six charges on two shelves."""
 
 from _i2_04 import AIMS, BETWEEN, SIX, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 

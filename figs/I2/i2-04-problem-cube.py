@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-problem-cube. Two clouds between eight charges on the corners of a cube."""
 
 from _i2_04 import CUBE, GREY, cloud, d, page, seen
-
 from chb.figlib import FULL, figure
 
 
@@ -13,7 +12,7 @@ def problem_cube(c):
     s, reach = 1.45, 1.75
     for x, name, turn in ((3.5, "z2", 24), (10.0, "yz", 42)):
         o = (x, 3.3)
-        put = lambda p, o=o, turn=turn: (o[0] + s * reach * seen(p, turn, 18)[0], o[1] + s * reach * seen(p, turn, 18)[1])        # noqa: E731
+        put = lambda p, o=o, turn=turn: (o[0] + s * reach * seen(p, turn, 18)[0], o[1] + s * reach * seen(p, turn, 18)[1])
         for i, p in enumerate(CUBE):
             for q in CUBE[i + 1:]:
                 if sum(abs(u - v) > 1e-9 for u, v in zip(p, q, strict=True)) == 1:

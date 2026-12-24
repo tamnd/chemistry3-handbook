@@ -13,7 +13,7 @@ Run the file to check it.
 
 import math
 from functools import lru_cache
-from itertools import product
+from itertools import pairwise, product
 
 import numpy as np
 from _i2 import AIMS, BETWEEN, DISC, INSIDE, page, tint
@@ -47,7 +47,7 @@ def seen(p, turn, tilt):
 
 
 def _hull(pts):
-    pts = sorted(set((round(x, 5), round(y, 5)) for x, y in pts))
+    pts = sorted({(round(x, 5), round(y, 5)) for x, y in pts})
 
     def half(row):
         out = []
@@ -242,7 +242,7 @@ def light(w):
     """The colour of light of the wavelength w in nm on a page, for 400 to 700."""
     stops = ((400, (76, 29, 149)), (440, (37, 60, 220)), (480, (14, 140, 210)), (510, (16, 160, 90)), (550, (90, 180, 30)), (580, (235, 200, 20)),
              (610, (240, 130, 20)), (650, (215, 40, 35)), (700, (130, 15, 20)))
-    for (a, x), (b, y) in zip(stops, stops[1:], strict=False):
+    for (a, x), (b, y) in pairwise(stops):
         if w <= b:
             f = max(0.0, (w - a) / (b - a))
             return "#" + "".join(f"{round(u + f * (v - u)):02X}" for u, v in zip(x, y, strict=True))
@@ -260,7 +260,7 @@ def panel(c, x0, y0, x1, y1, title="", bold=False, fill=None):
 
 
 def check():
-    near = lambda a, b, e=1e-9: abs(a - b) < e        # noqa: E731
+    near = lambda a, b, e=1e-9: abs(a - b) < e
     six = energies(SIX)
     assert all(near(six[n], 0.6) for n in ("z2", "x2-y2")) and all(near(six[n], -0.4) for n in ("xy", "xz", "yz"))
     assert near(sum(six.values()), 0)
@@ -277,13 +277,43 @@ def check():
     flat, two = energies(RING), energies(AXIAL)
     assert flat["x2-y2"] > flat["xy"] > flat["xz"] > flat["z2"] and two["z2"] > two["xz"] > two["xy"]
     corner = CUBE[0]
-    angle = lambda a: math.degrees(math.acos(sum(u * v for u, v in zip(a, corner, strict=True))))        # noqa: E731
+    angle = lambda a: math.degrees(math.acos(sum(u * v for u, v in zip(a, corner, strict=True))))
     assert near(angle((0, 0, 1)), 54.7356, 1e-3) and near(angle((H, H, 0)), 35.2644, 1e-3)
     print("Chapter 4 of I2: checked, T =", round(T, 3), {k: round(v, 2) for k, v in flat.items()}, {k: round(v, 2) for k, v in two.items()})
 
 
-__all__ = ["AIMS", "AXIAL", "BETWEEN", "CUBE", "DISC", "FIVE", "FOUR", "GREY", "H", "HUE", "INSIDE", "LOBES", "NICKEL", "RING", "SIX", "T", "TEX",
-           "charge", "check", "cloud", "d", "energies", "formula", "light", "model", "page", "panel", "seen", "stair", "tint"]
+__all__ = [
+    "AIMS",
+    "AXIAL",
+    "BETWEEN",
+    "CUBE",
+    "DISC",
+    "FIVE",
+    "FOUR",
+    "GREY",
+    "HUE",
+    "INSIDE",
+    "LOBES",
+    "NICKEL",
+    "RING",
+    "SIX",
+    "TEX",
+    "H",
+    "T",
+    "charge",
+    "check",
+    "cloud",
+    "d",
+    "energies",
+    "formula",
+    "light",
+    "model",
+    "page",
+    "panel",
+    "seen",
+    "stair",
+    "tint",
+]
 
 if __name__ == "__main__":
     check()

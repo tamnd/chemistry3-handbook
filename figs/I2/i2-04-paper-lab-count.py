@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-paper-count. One turn of the clover leaf on the sheet: four hits, and none."""
 
 from _i2_04 import AIMS, BETWEEN, RING, charge, cloud, page
-
 from chb.figlib import FULL, figure
 
 

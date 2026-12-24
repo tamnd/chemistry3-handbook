@@ -3,7 +3,6 @@
 import numpy as np
 from _i2_04 import page
 from _i2_numbers import STONES
-
 from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 

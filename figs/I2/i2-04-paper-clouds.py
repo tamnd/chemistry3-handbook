@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-paper-clouds. The two paper clouds and the sheet with four charges of the paper lab."""
 
 from _i2_04 import GREY, RING, charge, cloud, page, panel
-
 from chb.figlib import FULL, figure
 
 

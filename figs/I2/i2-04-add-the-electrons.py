@@ -2,7 +2,6 @@
 
 from _i2 import fill, shelves
 from _i2_04 import page
-
 from chb.figlib import FULL, figure
 
 IONS = (("Ti^{3+}", 1), ("V^{3+}", 2), ("Cr^{3+}", 3))

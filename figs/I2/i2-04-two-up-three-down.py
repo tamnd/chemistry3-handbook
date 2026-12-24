@@ -2,7 +2,6 @@
 
 from _i2 import shelves
 from _i2_04 import AIMS, BETWEEN, page
-
 from chb.figlib import FULL, figure
 
 

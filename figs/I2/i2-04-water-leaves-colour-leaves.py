@@ -3,7 +3,6 @@
 import math
 
 from _i2_04 import model, page
-
 from chb.figlib import FULL, figure
 
 COLOURS = "real"

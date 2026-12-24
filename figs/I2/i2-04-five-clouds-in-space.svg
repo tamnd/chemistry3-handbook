@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="115.27pt" viewBox="0 0 377.62 115.27">
-<!-- figure i2-04-five-clouds-in-space from figs/I2/i2-04-five-clouds-in-space.py, function five_clouds_in_space; no label -->
-<metadata id="m3-figure">{"name": "i2-04-five-clouds-in-space", "source": "figs/I2/i2-04-five-clouds-in-space.py", "function": "five_clouds_in_space", "labels": [], "sha256": "6c2d7c21d5c83287b630be201420055e88dc92d912b3f21238c25b92ccef14ba", "kind": "orbital", "alt": "Five clouds in a row, each on three axes x, y and z. The first has a long lobe up, one down and a ring round the middle. The other four are clover leaves of four lobes: one with its lobes on the axes x and y, and three with their lobes between two axes."}</metadata>
+<!-- figure i2-04-five-clouds-in-space from figs/I2/i2-04-five-clouds-in-space.py, function five_clouds_in_space; fig:cfs-five-clouds -->
+<metadata id="m3-figure">{"name": "i2-04-five-clouds-in-space", "source": "figs/I2/i2-04-five-clouds-in-space.py", "function": "five_clouds_in_space", "labels": ["fig:cfs-five-clouds"], "sha256": "7a463dd4fdf05d3547a135c894435bc7d0b46541fd561785b54d791db5adf4e4", "kind": "orbital", "alt": "Five clouds in a row, each on three axes x, y and z. The first has a long lobe up, one down and a ring round the middle. The other four are clover leaves of four lobes: one with its lobes on the axes x and y, and three with their lobes between two axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

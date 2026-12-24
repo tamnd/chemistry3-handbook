@@ -2,7 +2,6 @@
 
 from _i2_04 import formula, page
 from _i2_numbers import GAP
-
 from chb.figlib import FULL, figure, photo
 
 COLOURS = "real"

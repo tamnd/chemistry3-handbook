@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-free. Five orbitals of a free ion with one energy."""
 
 from _i2_04 import FIVE, GREY, cloud, d, page
-
 from chb.figlib import FULL, figure
 
 

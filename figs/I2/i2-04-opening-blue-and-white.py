@@ -1,7 +1,6 @@
 """I2, Chapter 4, fig:cfs-opening. Blue copper sulfate, the white one, and water on the white one."""
 
 from _i2_04 import page
-
 from chb.figlib import FULL, figure, photo
 
 COLOURS = "real"

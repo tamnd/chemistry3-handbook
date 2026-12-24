@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure i2-04-problem-two-far-charges from figs/I2/i2-04-problem-two-far-charges.py, function problem_two_far_charges; no label -->
-<metadata id="m3-figure">{"name": "i2-04-problem-two-far-charges", "source": "figs/I2/i2-04-problem-two-far-charges.py", "function": "problem_two_far_charges", "labels": [], "sha256": "6747be0f1e2acfa4856d6a052088af7fb29d6d73919f0ec80d2ebdad4dc44184", "kind": "orbital", "alt": "The five d orbitals in a row, all grey. Each one stands between two negative charges, one above it and one below it on the z axis."}</metadata>
+<!-- figure i2-04-problem-two-far-charges from figs/I2/i2-04-problem-two-far-charges.py, function problem_two_far_charges; fig:cfs-two-charges -->
+<metadata id="m3-figure">{"name": "i2-04-problem-two-far-charges", "source": "figs/I2/i2-04-problem-two-far-charges.py", "function": "problem_two_far_charges", "labels": ["fig:cfs-two-charges"], "sha256": "07a226cd0682bfddfe99671075f6cacaa0edbb39c512e89713db9c1fcceffa44", "kind": "orbital", "alt": "The five d orbitals in a row, all grey. Each one stands between two negative charges, one above it and one below it on the z axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
