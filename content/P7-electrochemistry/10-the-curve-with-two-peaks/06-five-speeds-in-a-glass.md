@@ -47,7 +47,7 @@ Do your own work first. The rest of the page has our results.
 | 150 | 392 | 107.5 | 278 | 0.2555 | 97 |
 
 ::: figure fig:duk-lab-five-speeds {fig=p7-10-lab-five-speeds width=1}
-The five measured curves, and the two ways to read their first peak. From zero (rings), the numbers climb. From the current before the peak (dots), they stay. Data: Vanegas, 2024, CC BY 4.0 [@vanegas2024]; the division is ours.
+The five measured curves, and the two ways to read their first peak. From zero (upper dots), the numbers climb. From the current before the peak (lower dots), they stay. Data: Vanegas, 2024, CC BY 4.0 [@vanegas2024]; the division is ours.
 :::
 
 **The root.** The prediction is $\sqrt{6.25} = 2.5$. Raw, the peak grows 3.2 times, and that is too much. Without the current at 0.10 V it grows 2.44 times. The third column of numbers is the same within 4 percent. So the ions walk.

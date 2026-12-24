@@ -57,7 +57,7 @@ Here are some moments of the same scan, computed step by step:
 | past the middle, mV | time, s | part that has reacted at the metal | length $\delta$, µm | current density, µA/cm² |
 | ------ | ------ | ------ | ------ | ------ |
 | −100 | 1.0 | 0.02 | 14 | 10 |
-| −50 | 1.5 | 0.13 | 14 | 59 |
+| −50 | 1.5 | 0.13 | 14 | 60 |
 | 0 | 2.0 | 0.50 | 18 | 191 |
 | 28.5 | 2.3 | 0.75 | 23 | 225 |
 | 50 | 2.5 | 0.88 | 28 | 212 |

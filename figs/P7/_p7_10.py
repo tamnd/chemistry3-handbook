@@ -173,12 +173,37 @@ def arrow_on(c, f, line, at, colour="accent", size=0.18):
             (x - 0.6 * size * ux + 0.6 * size * uy, y - 0.6 * size * uy - 0.6 * size * ux)], closed=True, color=colour, width=0.3, fill=colour, layer=MARK)
 
 
+def draw(c, f, curve, n, colour="accent", width=2.1, dash="solid", heads=(0.42, 0.42), size=0.18):
+    """A whole voltammogram in the frame f, with an arrow head on the way there and one on the way back at these parts of the ways."""
+    f.curve(([p[0] for p in curve], [p[1] for p in curve]), color=colour, width=width, dash=dash)
+    for part, line in zip(heads, (curve[: n + 1], curve[n:]), strict=True):
+        if part:
+            arrow_on(c, f, line, round(part * len(line)), colour, size)
+
+
+def zero(c, f, y=0):
+    """The line without a current."""
+    c.segment(f(f.xr[0], y), f(f.xr[1], y), color="muted", width=0.8)
+
+
+def spot(c, f, x, y, words="", pos="right", gap=5, r=0.09, full=True, colour="ink", **more):
+    """A marked place on a curve and its name."""
+    c.circle(f(x, y), r, color=colour, width=1.0, fill=colour if full else "white", layer=MARK)
+    if words:
+        c.text(f(x, y), STRUT + words, pos=pos, gap=gap, **more)
+
+
+def moment(curve, n, mv, back=False):
+    """The number of steps when the scan is at mv millivolts, on the way there or on the way back."""
+    return 1 + min(range(n, len(curve)) if back else range(n), key=lambda k: abs(curve[k][0] - mv))
+
+
 def thin(points, step):
     """Each step-th point and the last one."""
     return [*points[::step], points[-1]]
 
 
 __all__ = ["BACK", "BAD", "C", "CAPACITY", "COBALT", "D", "DISC", "ELECTRON", "F", "GOOD", "GREY", "IRON", "MARK", "METAL", "MIDDLE", "OXIDIZED",
-           "REDUCED", "RT_F", "SPEEDS", "STRUT", "WATER", "arrow_on", "bisect", "cobalt", "cobalt_peaks", "cross", "crowd", "duck", "grid", "iron",
-           "iron_peaks", "key", "layer", "measured", "metal", "names", "peaks", "profile", "scan", "split", "tangent", "tempo", "thin", "tick", "tint",
-           "unit", "volts", "water"]
+           "REDUCED", "RT_F", "SPEEDS", "STRUT", "WATER", "arrow_on", "bisect", "cobalt", "cobalt_peaks", "cross", "crowd", "draw", "duck", "grid", "iron",
+           "iron_peaks", "key", "layer", "measured", "metal", "moment", "names", "peaks", "profile", "scan", "split", "spot", "tangent", "tempo", "thin", "tick", "tint",
+           "unit", "volts", "water", "zero"]
