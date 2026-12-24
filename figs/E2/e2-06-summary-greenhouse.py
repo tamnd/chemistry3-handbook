@@ -19,7 +19,7 @@ def draw(c):
         words(c, x + W / 2, 1.0, b, size=FINE)
         words(c, x + W / 2, 0.52, d, size=FINE)
         if k < 4:
-            c.arrow((x + W - 0.18, 7.3), (x + W + 0.5, 7.3), width=1.2)
+            c.arrow((x + W - 0.18, 7.3), (x + W + 0.38, 7.3), width=1.2)
     sun(c, 0.7, 6.1, 0.32)
     earth(c, 1.65, 3.4, 0.62)
     for k in range(3):

@@ -19,4 +19,4 @@ def draw(c):
     p.text(1935, 408, "instruments at two", STUFF, pos="left")
     p.text(1935, 399, "stations, from 1959 on", STUFF, pos="left")
     p.text(700, 299, "air from the ice of Law Dome", WATER)
-    p.show("1750", (1660, 319), 1750, float(np.interp(1750, year, ppm)) + 1.5)
+    p.show("1750", (1660, 319), 1750, float(np.interp(1750, year, ppm)) + 1.5, pos="left")

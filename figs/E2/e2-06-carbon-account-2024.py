@@ -14,7 +14,7 @@ def draw(c):
     words(c, 6.5, 7.75, "2024")
     words(c, 6.5, 4.85, "11.6 in")
     words(c, 6.5, 4.3, "13.2 found")
-    for y, v, a, b, color in ((5.4, 10.3, "coal, oil, gas", "and cement", STUFF), (2.6, 1.3, "change of the land", "(forest cut and grown)", SOIL)):
+    for y, v, a, b, color in ((5.4, 10.3, "coal, oil, gas", "and cement", STUFF), (2.6, 1.3, "change of the land", "(forests)", SOIL)):
         flow(c, (3.2, y), (4.95, y), K * v, color=color)
         words(c, 0.15, y + 0.5, a, color, pos="right", size=FINE)
         words(c, 0.15, y + 0.05, b, color, pos="right", size=FINE)

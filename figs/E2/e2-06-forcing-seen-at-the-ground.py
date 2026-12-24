@@ -18,6 +18,6 @@ def draw(c):
         p.points(t, 0.2 * s, INK, 1.9)
         p.axes((2000, 2005, 2010), (-0.1, 0, 0.1, 0.2, 0.3), fx="{:.0f}", zero=True)
         words(c, x0 + 2.65, 6.5, place)
-        p.show(f"swing of a year, {wide:.2f}", (2005.6, -0.068), 2002.1, -0.02 if wide > 0.12 else 0.0, pos="right", size=FINE)
-        p.show(f"0.2 ± {fan:.2f} in ten years", (2004.6, 0.31), 2008.8, 0.176, size=FINE)
+        p.show("swing within a year", (2005.6, -0.068), 2002.1, -0.02 if wide > 0.12 else 0.0, pos="right", size=FINE)
+        p.show(f"0.2 ± {fan:.2f} in ten years", (2004.6, 0.295), 2008.8, 0.176, pos="above", size=FINE)
     words(c, 1.2, 7.05, "more infrared light from CO₂, in W/m², since 2000", pos="right", size=FINE)

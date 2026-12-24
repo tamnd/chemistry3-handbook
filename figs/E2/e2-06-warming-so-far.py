@@ -15,7 +15,7 @@ def draw(c):
     p.dots(year, seen, 1.7)
     ok = ~np.isnan(people)
     p.points(year[ok], people[ok], STUFF, 1.9)
-    p.show("measured, year by year", (1905, 0.55), 1939, 0.22, pos="center")
+    p.show("measured, year by year", (1922, 0.62), 1939, 0.36, pos="left")
     c.segment(p.at(1978, 0.99), p.at(1997, 0.74), color=STUFF, width=0.7)
     p.text(1948, 1.07, "calculated to come from people", STUFF)
     p.text(2016, 1.51, "2024", pos="left", size=FINE)

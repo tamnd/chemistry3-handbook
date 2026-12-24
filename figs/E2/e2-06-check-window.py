@@ -9,13 +9,13 @@ H = 3.0
         alt="The measured spectrum over the Niger again. Thin lines show black bodies at 320, 290, 255 and 215 kelvin. Three dots are marked: C near 690 in the bite on the lowest thin line, A near 1180 just under the highest, and B near 1400 on the line of 255 kelvin.")
 def draw(c):
     page(c, FULL, H)
-    p = Plot(c, (1.35, 1.25, 12.2, 6.9), (400, 1600), (0, 180))
-    p.axes(range(400, 1601, 200), range(0, 181, 30), xlabel="wavenumber in 1/cm")
+    p = Plot(c, (1.35, 1.25, 12.2, 6.9), (400, 1600), (0, 200))
+    p.axes(range(400, 1601, 200), range(0, 201, 40), xlabel="wavenumber in 1/cm")
     c.text((0.4, 7.3), r"\strut light in mW/(m² sr cm$^{-1}$)", pos="right", gap=0)
     nu = np.linspace(400, 1600, 300)
     for t in (320, 290, 255, 215):
         p.points(nu, planck(nu, t), COMPUTED, 0.8)
-    for t, x, up in ((320, 480, 10), (290, 480, 10), (255, 480, 10), (215, 480, 8)):
+    for t, x, up in ((320, 1330, 11), (290, 880, 10), (255, 880, 9), (215, 880, 8)):
         p.text(x, float(planck(x, t)) + up, f"{t} K", COMPUTED, size=FINE)
     x, y = niger()
     p.points(x, y, INK, 1.4)

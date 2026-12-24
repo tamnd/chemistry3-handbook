@@ -12,7 +12,7 @@ def draw(c):
     from_file = {r["forcer"]: tuple(float(r[k]) for k in ("mean_W_per_m2", "low_W_per_m2", "high_W_per_m2")) for r in rows("E2/climate-indicators/extract/forcing-2025.csv")}
     ROWS = (("co2", "carbon dioxide", STUFF), ("ch4", "methane", STUFF), ("n2o", "nitrous oxide", STUFF), ("halogenated", "CFCs, HFCs and others", STUFF), ("ozone", "ozone", STUFF),
             ("aerosol_radiation", "haze, by its light", AIR), ("aerosol_cloud", "haze, by the clouds", AIR), ("people", "all together", INK))
-    p = Plot(c, (4.3, 1.25, 12.9, 8.2), (-1.5, 4), (0, 8.4))
+    p = Plot(c, (4.3, 1.25, 12.5, 8.2), (-1.5, 4), (0, 8.4))
     p.axes(range(-1, 5), xlabel="forcing in 2025 against 1750, in W/m²", left=False)
     c.segment(p.at(0, 0), p.at(0, 8.4), width=0.8)
     for k, (key, said, color) in enumerate(ROWS):

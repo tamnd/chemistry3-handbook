@@ -23,4 +23,4 @@ def draw(c):
         p.text(0.75 * x, 1.05, "twice" if n > 1 else "", "#1D4ED8", size=FINE)
         low = y
     p.dots([425.6], [float(force(425.6))], 2.8)
-    p.text(500, 2.15, "2025", pos="right")
+    p.text(395, 2.75, "2025", pos="left")

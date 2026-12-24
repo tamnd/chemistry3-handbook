@@ -12,9 +12,9 @@ def draw(c):
     p = Plot(c, (1.35, 1.25, 12.6, 6.9), (0, 400), (0, 1))
     p.axes(range(0, 401, 50), (0, 0.25, 0.5, 0.75, 1), xlabel="years after the stop", ylabel="push in W/m²")
     for v in (0.25, 0.5, 0.75, 1):
-        c.segment(p.at(0, v), p.at(400, v), color="rule", width=0.4, layer=BACK)
+        c.segment(p.at(0, v), p.at(400, v), color="#D5D8DD", width=0.5, layer=BACK)
     for v in range(50, 401, 50):
-        c.segment(p.at(v, 0), p.at(v, 1), color="rule", width=0.4, layer=BACK)
+        c.segment(p.at(v, 0), p.at(v, 1), color="#D5D8DD", width=0.5, layer=BACK)
     t = np.linspace(0, 400, 500)
     p.points(t, np.exp(-t / 9), BLUE, 1.9)
     p.points(t, 0.25 + 0.75 * np.exp(-t / 150), STUFF, 1.9)

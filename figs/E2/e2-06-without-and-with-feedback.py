@@ -12,7 +12,7 @@ def draw(c):
     p = Plot(c, (5.0, 1.25, 13.1, 7.8), (0, 7), (0, 5.6))
     p.axes(range(8), xlabel="warming for twice as much CO₂, in degrees", left=False)
     for v in range(1, 8):
-        c.segment(p.at(v, 0), p.at(v, 5.6), color="rule", width=0.4, layer=BACK)
+        c.segment(p.at(v, 0), p.at(v, 5.6), color="#D5D8DD", width=0.5, layer=BACK)
     c.segment(p.at(0, 0), p.at(0, 5.6), width=0.8)
     for k, (a, b) in enumerate((("nothing else changes", "a sum"), ("Arrhenius 1896", "water, by hand"), ("Plass 1956", "one sum of the light"), ("Manabe and Wetherald 1967", "water, a computer"), ("Sherwood and 24 others 2020", "all that was known"))):
         y = 5.0 - k * 1.05 - (0.2 if k else 0)

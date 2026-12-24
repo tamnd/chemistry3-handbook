@@ -24,4 +24,4 @@ def draw(c):
         p.dots(m[good], v[good], 2.8, color)
         for n, line in enumerate(name.split("|")):
             words(c, 10.65, p.at(0, v[good][-1])[1] - 0.46 * n, line, color, pos="right")
-    p.show("the leaves of the north grow", (8.9, 430.9), 7.2, 427.6)
+    p.show("the leaves of the north grow", (7.7, 430.4), 7.2, 427.6, pos="right")
