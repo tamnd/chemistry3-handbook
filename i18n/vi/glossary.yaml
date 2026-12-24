@@ -3876,6 +3876,11 @@ entries:
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: crown ether
+    vi: ether vương miện
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   - en: superoxide
     vi: superoxide
     home: I1
@@ -3903,6 +3908,61 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: amalgam
     vi: hỗn hống
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diagonal relationship
+    vi: quan hệ đường chéo
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: secondary periodicity
+    vi: tính tuần hoàn thứ cấp
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: half-metal
+    vi: á kim
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: standard potential
+    vi: thế điện cực chuẩn
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: resistivity
+    vi: điện trở suất
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hydration enthalpy
+    vi: enthalpy hydrat hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radius ratio
+    vi: tỉ số kích thước
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rock salt structure
+    vi: kiểu mạng muối mỏ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zinc blende structure
+    vi: kiểu mạng sphalerit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fluorite structure
+    vi: kiểu mạng fluorit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: compressibility
+    vi: độ nén
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
