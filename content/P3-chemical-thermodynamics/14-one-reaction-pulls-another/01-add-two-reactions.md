@@ -14,7 +14,7 @@ This one runs. Its constant is $7.6 \times 10^{20}$. Its gas is carbon monoxide.
 
 One reaction makes $\ce{O2}$, and the other one uses it up. Write one below the other and add them. The oxygen stands on both sides and drops out:
 
-$$ \ce{SnO2(s) + 2C(s) -> Sn(l) + 2CO(g)} \qquad \Delta G^\circ = 367.3 - 399.8 = \qty{-32.5}{kJ/mol}. $$ {#eq:cou-sum}
+$$ \ce{SnO2(s) + 2C(s) -> Sn(l) + 2CO(g)} \qquad \Delta G^\circ = \qty{367.3}{} - \qty{399.8}{} = \qty{-32.5}{kJ/mol}. $$ {#eq:cou-sum}
 
 The sum is negative. So with carbon, and with carbon monoxide at 1 bar, tin ore *can* turn into tin at 1000 K. @fig:cou-add-two-steps shows the two steps, a long one up and a slightly longer one down.
 
@@ -80,7 +80,7 @@ Inside the border are tin ore, carbon and the gas around them at 1000 K. Gas can
 
 With $\ce{CO2}$ the sum is $\ce{SnO2 + C -> Sn + CO2}$ and
 <!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
-$$ \Delta G^\circ = 367.3 - 395.9 = \qty{-28.6}{kJ/mol}, \qquad K = 31. $$
+$$ \Delta G^\circ = \qty{367.3}{} - \qty{395.9}{} = \qty{-28.6}{kJ/mol}, \qquad K = 31. $$
 With $\ce{CO}$ it was −32.5 kJ/mol and 50. For 1 mol of oxygen the two are near to each other, and both are below zero. So both gases will be there.
 
 *How sure?* The report gives the uncertainty of $\Delta G^\circ$ at 298 K, between 0.1 and 1.3 kJ/mol for 1 mol of an oxide. One kilojoule is a factor of 1.13 in $K$ at 1000 K. So the signs are safe, and the third digit of a constant is not.

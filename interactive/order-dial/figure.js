@@ -39,7 +39,7 @@ chbFigure("order-dial", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", f;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      f = plane(out, [38, 26, 380, 194], [0, 1, 2, 3, 4, 5], [0, 25, 50, 75, 100], vi ? "thời gian (chu kỳ bán huỷ đầu tiên)" : "time (first half-lives)", vi ? "còn lại (%)" : "left (%)", t);
+      f = plane(out, [38, 26, 380, 194], [0, 1, 2, 3, 4, 5], [0, 25, 50, 75, 100], vi ? "thời gian (chu kì bán huỷ đầu tiên)" : "time (first half-lives)", vi ? "còn lại (%)" : "left (%)", t);
       [0, 1, 3].forEach(function (n) { out.push(f.curve(function (x) { return 100 * left(n, x); }, 0, n ? 5 : 2, "#6B7280", 0.8)); });
       out.push(text("num", f.X(1.72), f.Y(100 * left(0, 1.72)) - 6, "0", "start"), text("num", 388, f.Y(100 * left(1, 5)) + 3, "1", "start"), text("num", 388, f.Y(100 * left(3, 5)) + 3, "3", "start"));
       out.push(f.curve(function (x) { return 100 * left(v.n, x); }, 0, m.end ? Math.min(5, m.end) : 5, COL, 2.6));

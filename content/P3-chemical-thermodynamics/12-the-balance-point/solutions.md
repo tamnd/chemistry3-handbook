@@ -97,7 +97,7 @@ $6 \times 10^{-9}$ of a molecule in the glass. About $7 \times 10^9$ molecules o
 0.01 mol are $6 \times 10^{21}$ molecules, and $6 \times 10^{21} \times 10^{-30} = 6 \times 10^{-9}$. There is no part of a molecule. The number is a mean over time: if the reaction had a way to run, one molecule would be B for six billionths of the time. Nobody could ever notice it.
 
 For $\ce{NO}$ the constant is a quotient of squares, $p(\ce{NO})^2 = K\,p(\ce{N2})\,p(\ce{O2})$. So
-$$ p(\ce{NO}) = \sqrt{5 \times 10^{-31} \times 0.78 \times 0.21} = \qty{3e-16}{bar}. $$
+$$ p(\ce{NO}) = \sqrt{5 \times 10^{-31} \times \qty{0.78}{} \times \qty{0.21}{}} = \qty{3e-16}{bar}. $$
 One cubic metre at 1 bar holds 40 mol, or $2.4 \times 10^{25}$ molecules. The share $3 \times 10^{-16}$ of it is $7 \times 10^9$ molecules. The square root makes a power of −31 into one of −16. So never compare constants of equations with different forms. (Real air often has far more $\ce{NO}$, from engines and lightning. It is not in balance.)
 :::
 
@@ -117,7 +117,7 @@ $9.2 \times 10^{-8}$ bar, 8 percent above the value from the table. $10^{-7}$ ba
 
 ::: solution exr:ext-copper-at-1200
 The line climbs by $(249.8 - 191.0)/400 = \qty{0.147}{kJ/mol}$ for each kelvin. At 1200 K it is at $-191.0 + 200 \times 0.147 = \qty{-161.6}{kJ/mol}$. The oxygen has this price over copper and oxide:
-$$ \ln\frac{p(\ce{O2})}{p^\circ} = -\frac{161.6}{8.314 \times 1.200} = -16.20, \qquad p(\ce{O2}) = \qty{9.2e-8}{bar}. $$
+$$ \ln\frac{p(\ce{O2})}{p^\circ} = -\frac{\qty{161.6}{}}{\qty{8.314}{} \times \qty{1.200}{}} = -\qty{16.20}{}, \qquad p(\ce{O2}) = \qty{9.2e-8}{bar}. $$
 The table value −162.4 gives $8.5 \times 10^{-8}$ bar. The line is off by 0.8 kJ/mol, and that makes 8 percent in the pressure.
 
 A vacuum with $10^{-7}$ bar of oxygen has slightly more than the balance pressure, so copper would turn to oxide. But 1 kJ/mol of error in the table is already 10 percent of the pressure. So this case is too close to call. With $10^{-8}$ bar the metal is safe, and with $10^{-6}$ it is not.
@@ -143,7 +143,7 @@ The quotient $Q_\mathrm{r}$ of each mixture changes by the same factor as $K$. S
 
 ::: solution exr:ext-jar-with-salt
 *One gram* is 4.00 mmol. At 33 percent the vapour has $0.33 \times 0.0313 = \qty{0.0103}{bar}$, and one litre of it holds
-$$ n = \frac{pV}{RT} = \frac{0.0103}{24.79} = \qty{4.2e-4}{mol}. $$
+$$ n = \frac{pV}{RT} = \frac{\qty{0.0103}{}}{\qty{24.79}{}} = \qty{4.2e-4}{mol}. $$
 Each formula unit gives two waters on the way from five to three, so $2.1 \times 10^{-4}$ mol of the salt have changed, 5 percent. Both salts are there, and the humidity is 33 percent.
 
 *Twenty milligrams* are $8.0 \times 10^{-5}$ mol. If all of it goes from five to three waters, it gives $1.6 \times 10^{-4}$ mol of vapour. This fills the litre to $1.6 \times 10^{-4} \times 24.79 = \qty{0.0040}{bar}$, 13 percent. That is below the first step, so no salt with five waters is left. It is also below the second step at 22 percent. So the salt with three waters gives water off too, until 22 percent is reached. This needs $0.22 \times 0.0313/24.79 = 2.8 \times 10^{-4}$ mol of vapour in all, so $1.2 \times 10^{-4}$ more. At two waters each, $6 \times 10^{-5}$ mol of the salt go from three to one, about three quarters of it. The rest keeps its three waters. In the figure you stand on the middle step, at about 1.5 waters for each $\ce{CuSO4}$.
@@ -159,11 +159,11 @@ Which of the two given equations must be turned around so that carbon drops out?
 
 ::: solution exr:ext-two-paths
 *Path 1.* Take the first equation minus the second. Carbon drops out, and
-$$ \Delta G^\circ = 19.492 - (-7.685) = \qty{+27.177}{kJ/mol}, \qquad K = \mathrm{e}^{-27.177/8.314} = 0.0381. $$
+$$ \Delta G^\circ = \qty{19.492}{} - (\qty{-7.685}{}) = \qty{+27.177}{kJ/mol}, \qquad K = \mathrm{e}^{-\qty{27.177}{}/\qty{8.314}{}} = \qty{0.0381}{}. $$
 *Path 2.* In a gas that is in balance with carbon both quotients have their constants:
-$$ \frac{p(\ce{CH4})}{p(\ce{H2})^2} = 0.0959, \qquad \frac{p(\ce{CO})\,p(\ce{H2})}{p(\ce{H2O})} = 2.520. $$
+$$ \frac{p(\ce{CH4})}{p(\ce{H2})^2} = \qty{0.0959}{}, \qquad \frac{p(\ce{CO})\,p(\ce{H2})}{p(\ce{H2O})} = \qty{2.520}{}. $$
 Divide the first by the second:
-$$ \frac{p(\ce{CH4})\,p(\ce{H2O})}{p(\ce{CO})\,p(\ce{H2})^3} = \frac{0.0959}{2.520} = 0.0381. $$
+$$ \frac{p(\ce{CH4})\,p(\ce{H2O})}{p(\ce{CO})\,p(\ce{H2})^3} = \frac{\qty{0.0959}{}}{\qty{2.520}{}} = \qty{0.0381}{}. $$
 *Without carbon.* $\Delta G^\circ$ of the reaction contains only the four gases, so $K$ is a property of them. Carbon helped us to find it, like a scaffold. In a vessel without carbon the two single quotients may have other values, but at balance their ratio is 0.038 all the same. Path 1 shows this directly, because the price of carbon cancels in the sum. Path 2 is the better one for somebody who trusts mixtures more than tables: all of its numbers could be read from a gas.
 :::
 

@@ -19,11 +19,11 @@ You can walk up as well. Suppose that somebody finds next month that scale 2 sho
 ::: example ex:nbk-page-to-percent (How much of 98.1 can we say?)
 On page 23 stand sand 19.8 g, salt 9.6 g and clips 2.0 g, out of 32.0 g. So the share that came back is
 
-$$ \frac{19.8 + 9.6 + 2.0}{32.0} = \frac{31.4}{32.0} = 0.981 = 98.1\,\%. $$
+$$ \frac{\qty{19.8}{} + \qty{9.6}{} + \qty{2.0}{}}{\qty{32.0}{}} = \frac{\qty{31.4}{}}{\qty{32.0}{}} = \qty{0.981}{} = \qty{98.1}{}\,\%. $$
 
 Is the last digit worth anything? The scale has steps of 0.1 g, so each reading can be off by 0.05 g. Three readings went into the 32.0 g, and five into the 31.4 g: sand with filter, the filter, salt with dish, the dish, and the clips. In the worst case all of them are off in the direction that hurts. Then the masses are $32.0 \pm 0.15$ and $31.4 \pm 0.25$ grams, and the share lies between
 
-$$ \frac{31.15}{32.15} = 96.9\,\% \quad \text{and} \quad \frac{31.65}{31.85} = 99.4\,\%. $$
+$$ \frac{\qty{31.15}{}}{\qty{32.15}{}} = \qty{96.9}{}\,\% \quad \text{and} \quad \frac{\qty{31.65}{}}{\qty{31.85}{}} = \qty{99.4}{}\,\%. $$
 
 So the honest sentence is "about 98 % came back". The page keeps 98.1, and the claim drops the last digit.
 

@@ -1,0 +1,7 @@
+"List 1": "Danh sách 1"
+"$\\text{slow}$": "$\\text{chậm}$"
+"$\\text{fast}$": "$\\text{nhanh}$"
+"List 2": "Danh sách 2"
+"List 3": "Danh sách 3"
+"List 4": "Danh sách 4"
+"Four lists. List 1: A and B give I, slow, then I and A give P, fast. List 2: 2 A give I and back, fast, then I and B give P, slow. List 3: A and B give I and back, fast, then I and A give P, slow. List 4: A gives I, slow, then I and A give J, fast, then J and B give P, fast.": "Bốn danh sách. Danh sách 1: A và B cho I, chậm, rồi I và A cho P, nhanh. Danh sách 2: 2 A cho I và trở lại, nhanh, rồi I và B cho P, chậm. Danh sách 3: A và B cho I và trở lại, nhanh, rồi I và A cho P, chậm. Danh sách 4: A cho I, chậm, rồi I và A cho J, nhanh, rồi J và B cho P, nhanh."

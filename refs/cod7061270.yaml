@@ -1,0 +1,11 @@
+key: cod7061270
+type: web
+title: "Crystallography Open Database, entry 7061270: copper sulfate with five water, the blue salt"
+publisher: Crystallography Open Database
+year: 2022
+url: https://www.crystallography.net/cod/7061270.html
+accessed: 2026-12-24
+open: true
+note: "P -1, measured at 100 K, colour given as clear blue. From M. A. Ibrahim and R. T. Boeré, New Journal of Chemistry 46, 2022, pages 5479 to 5488."
+uses:
+  I2/04: "Four water at 197 and 198 pm and two oxygen atoms of sulfates at 236 pm round the first copper, computed from the cell."

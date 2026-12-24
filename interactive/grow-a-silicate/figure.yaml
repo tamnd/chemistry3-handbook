@@ -13,18 +13,18 @@ readout:
     label: {en: "Shared corners for each tetrahedron", vi: "Số đỉnh chung của mỗi tứ diện"}
     digits: 1
   - key: ratio
-    label: {en: "Oxygen for each silicon", vi: "Số oxi cho mỗi silic"}
+    label: {en: "Oxygen for each silicon", vi: "Số oxygen cho mỗi silicon"}
     digits: 2
   - key: charge
-    label: {en: "Charge for each silicon", vi: "Điện tích cho mỗi silic"}
+    label: {en: "Charge for each silicon", vi: "Điện tích cho mỗi silicon"}
     digits: 1
 say:
   island:
     en: "An island. All four corners are free. Forsterite is built from it."
-    vi: "Một đảo. Cả bốn đỉnh đều tự do. Forsterit được xây từ kiểu này."
+    vi: "Một đảo. Cả bốn đỉnh đều tự do. Forsterite được xây từ kiểu này."
   pair:
     en: "A pair. One oxygen belongs to both, so there are seven for two silicons. Thortveitite has it."
-    vi: "Một cặp. Một oxi thuộc về cả hai, nên có bảy oxi cho hai silic. Thortveitit có kiểu này."
+    vi: "Một cặp. Một oxygen thuộc về cả hai, nên có bảy oxygen cho hai silicon. Thortveitite có kiểu này."
   ring:
     en: "A ring of six. Each tetrahedron shares two corners. Emerald has it."
     vi: "Một vòng sáu. Mỗi tứ diện có hai đỉnh chung. Ngọc lục bảo có kiểu này."
@@ -33,7 +33,7 @@ say:
     vi: "Một mạch. Lại hai đỉnh chung, nên tỉ lệ giống như ở vòng. Công thức không phân biệt được hai kiểu này."
   double:
     en: "A double chain. Half of the tetrahedra share two corners and half share three. Tremolite has it."
-    vi: "Một mạch đôi. Một nửa số tứ diện có hai đỉnh chung, một nửa có ba. Tremolit có kiểu này."
+    vi: "Một mạch đôi. Một nửa số tứ diện có hai đỉnh chung, một nửa có ba. Tremolite có kiểu này."
   sheet:
     en: "A sheet. Three corners are shared, and only the one that points at you is free. Talc and mica have it."
     vi: "Một lớp. Ba đỉnh là chung, chỉ còn đỉnh hướng về phía bạn tự do. Talc và mica có kiểu này."

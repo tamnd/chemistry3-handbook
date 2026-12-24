@@ -14,7 +14,7 @@ Hãy nhìn phân tử ammonia trong @fig:shr-both-from-nitrogen. Nitơ có một
 Ammonia và một ion hydrogen tạo thành ion ammonium $\ce{NH4+}$. Cặp riêng của nitơ trở thành cặp chung. Không electron nào mất đi và không electron nào sinh thêm.
 :::
 
-::: definition def:shr-dative-bond (Liên kết cho nhận) {lean="none: a definition, with nothing to prove"}
+::: definition def:shr-dative-bond (Liên kết cho nhận) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Liên kết cho nhận** là một cặp chung mà cả hai electron đều đến từ một trong hai nguyên tử. Trên trang này chúng tôi đánh dấu nó bằng một mũi tên, đi từ nguyên tử đã mang cặp electron đến: $\mathrm{N \rightarrow H}$.
 :::
 

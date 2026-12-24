@@ -1,0 +1,15 @@
+id: bromochlorofluoromethane
+name: bromochlorofluoromethane
+vi: bromochlorofluoromethane
+formula: CHBrClF
+smiles: "C(Br)(Cl)F"
+pairs: [0, 3, 3, 3]
+layout: {by: hand, xy: [[0, 0], [1, 0], [0, -1], [-1, 0]]}
+space:
+  source: "NIST CCCBDB, Release 22, experimental geometry, with the numbers of Bauder, Beil, Luckhaus, Müller and Quack 1997, 10.1063/1.473759"
+  xyz:
+    - [-0.5726, 0.4481, 0.4097]
+    - [1.1957, -0.1834, -0.0279]
+    - [-1.8109, -0.6845, -0.0687]
+    - [-0.7774, 1.6418, -0.2001]
+    - [-0.6318, 0.5898, 1.4868]

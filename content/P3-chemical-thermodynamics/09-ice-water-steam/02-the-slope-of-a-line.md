@@ -30,6 +30,10 @@ $$ \boxed{\frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\Delta H}{T\,\Delta V}} $$ {#e
 *Three checks.* The units: J/mol divided by K and by m³/mol is J/m³ for each kelvin, and J/m³ is Pa. The names: if you swap $\alpha$ and $\beta$, both $\Delta H$ and $\Delta V$ change their sign, and the slope stays. Thomson's ice: you will see in a moment.
 :::
 
+::: lean der:ice-clapeyron
+**A computer checked this.** Lean checked @eq:ice-clapeyron-s and @eq:ice-clapeyron for any two phases with different volumes. Three things went in. The two potentials are $H_\mathrm{m} - TS_\mathrm{m}$ and have the slopes $-S_\mathrm{m}$ and $V_\mathrm{m}$, they are equal along the whole border near the point, and the border has a slope there. For ice and water the slope is a matter of measured numbers.
+:::
+
 This is the **Clapeyron equation**. Look at what is not in it. There is no gas law, no molecule, and no word on what kind of phases they are. It holds for ice and water, for water and steam, and for graphite and diamond. It holds exactly.
 
 Now the ice. Melting takes $\Delta H = 6010$ J/mol. The volume goes from 19.65 to 18.02 cm³ for a mole, so $\Delta V = -1.634$ cm³/mol. The slope is

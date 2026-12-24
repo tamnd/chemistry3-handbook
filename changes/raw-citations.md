@@ -1,0 +1,1 @@
+- Changed: Eleven citations in E1, F5, P3, P4, Q1 and A2, and one in the Vietnamese A2, stood without brackets and were printed as their raw key. Each has the name of its source and brackets now.

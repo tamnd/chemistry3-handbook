@@ -547,7 +547,7 @@
 - id: mixed-melting-point
   term:
     en: mixed melting point
-    vi: nhiệt độ nóng chảy hỗn hợp
+    vi: điểm nóng chảy hỗn hợp
   forms:
     en: [mixed melting points]
   home: F2/10-is-it-pure/03-mix-and-melt-again
@@ -555,6 +555,7 @@
 - id: laboratory-notebook
   term:
     en: laboratory notebook
+    vi: sổ thí nghiệm
   forms:
     en: [laboratory notebooks]
   home: F2/12-the-notebook/01-a-page-for-a-stranger
@@ -562,6 +563,7 @@
 - id: raw-data
   term:
     en: raw data
+    vi: số liệu thô
   forms:
     en: []
   home: F2/12-the-notebook/02-write-it-when-it-happens
@@ -569,6 +571,7 @@
 - id: standard-operating-procedure
   term:
     en: standard operating procedure
+    vi: quy trình thao tác chuẩn
   forms:
     en: [standard operating procedures, SOP]
   home: F2/12-the-notebook/03-from-a-page-to-a-claim
@@ -576,6 +579,7 @@
 - id: distillation
   term:
     en: distillation
+    vi: chưng cất
   forms:
     en: [distillations]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -583,6 +587,7 @@
 - id: distillate
   term:
     en: distillate
+    vi: phần cất
   forms:
     en: [distillates]
   home: F2/08-liquids-from-liquids/01-up-as-vapour-down-as-drops
@@ -590,6 +595,7 @@
 - id: separating-funnel
   term:
     en: separating funnel
+    vi: phễu chiết
   forms:
     en: [separating funnels]
   home: F2/08-liquids-from-liquids/03-two-layers
@@ -597,6 +603,7 @@
 - id: extraction
   term:
     en: extraction
+    vi: chiết
   forms:
     en: [extractions]
   home: F2/08-liquids-from-liquids/04-many-small-portions
@@ -604,6 +611,7 @@
 - id: emulsion
   term:
     en: emulsion
+    vi: nhũ tương
   forms:
     en: [emulsions]
   home: F2/08-liquids-from-liquids/05-when-the-layers-do-not-part
@@ -611,6 +619,7 @@
 - id: stationary-phase
   term:
     en: stationary phase
+    vi: pha tĩnh
   forms:
     en: [stationary phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -618,6 +627,7 @@
 - id: mobile-phase
   term:
     en: mobile phase
+    vi: pha động
   forms:
     en: [mobile phases]
   home: F2/09-following-a-reaction/01-spots-that-walk
@@ -625,11 +635,13 @@
 - id: chromatography
   term:
     en: chromatography
+    vi: sắc kí
   home: F2/09-following-a-reaction/01-spots-that-walk
   prerequisites: [stationary-phase, mobile-phase]
 - id: retention-factor
   term:
     en: retention factor
+    vi: hệ số lưu giữ
   forms:
     en: [retention factors]
   home: F2/09-following-a-reaction/02-a-number-for-a-spot
@@ -637,6 +649,7 @@
 - id: thin-layer-chromatography
   term:
     en: thin-layer chromatography
+    vi: sắc kí lớp mỏng
   home: F2/09-following-a-reaction/03-a-plate-of-silica
   prerequisites: [chromatography, retention-factor]
 
@@ -1201,6 +1214,7 @@
 - id: pyrophoric-substance
   term:
     en: pyrophoric substance
+    vi: chất tự cháy
   forms:
     en: [pyrophoric substances]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
@@ -1208,6 +1222,7 @@
 - id: inert-atmosphere
   term:
     en: inert atmosphere
+    vi: môi trường khí trơ
   forms:
     en: [inert atmospheres]
   home: F2/11-keeping-air-out/01-air-is-a-reagent
@@ -1215,6 +1230,7 @@
 - id: cold-trap
   term:
     en: cold trap
+    vi: bẫy lạnh
   forms:
     en: [cold traps]
   home: F2/11-keeping-air-out/02-a-line-with-two-taps
@@ -1222,6 +1238,7 @@
 - id: hazardous-waste
   term:
     en: hazardous waste
+    vi: chất thải nguy hại
   forms:
     en: [hazardous wastes]
   home: F2/13-waste-and-storage/01-plan-the-waste-first
@@ -1229,6 +1246,7 @@
 - id: incompatible-substances
   term:
     en: incompatible substances
+    vi: các chất kị nhau
   forms:
     en: [incompatible, incompatible liquids]
   home: F2/13-waste-and-storage/03-the-right-bottle
@@ -1236,11 +1254,13 @@
 - id: secondary-containment
   term:
     en: secondary containment
+    vi: vật chứa thứ hai
   home: F2/13-waste-and-storage/03-the-right-bottle
   prerequisites: [hazardous-waste]
 - id: peroxide-former
   term:
     en: peroxide former
+    vi: chất tạo peroxide
   forms:
     en: [peroxide former, peroxide formers]
   home: F2/13-waste-and-storage/04-who-stands-beside-whom
@@ -1280,6 +1300,7 @@
 - id: unit-test
   term:
     en: unit test
+    vi: bài kiểm thử đơn vị
   forms:
     en: [unit tests]
   home: F5/02-tests/01-eight-green-lamps
@@ -1287,6 +1308,7 @@
 - id: tolerance
   term:
     en: tolerance
+    vi: dung sai
   forms:
     en: [tolerances]
   home: F5/02-tests/02-nearly-the-same
@@ -1294,6 +1316,7 @@
 - id: rounding-error
   term:
     en: rounding error
+    vi: sai số làm tròn
   forms:
     en: [rounding errors]
   home: F5/02-tests/02-nearly-the-same
@@ -1301,21 +1324,25 @@
 - id: metadata
   term:
     en: metadata
+    vi: siêu dữ liệu
   home: F5/03-files-from-instruments/04-what-the-file-does-not-say
   prerequisites: [raw-data]
 - id: jcamp-dx
   term:
     en: JCAMP-DX
+    vi: JCAMP-DX
   home: F5/03-files-from-instruments/03-a-spectrum-in-53-characters
   prerequisites: [metadata]
 - id: lightness
   term:
     en: lightness
+    vi: độ sáng
   home: F5/04-plots/05-colours-for-all-eyes
   prerequisites: []
 - id: nonlinear-fit
   term:
     en: non-linear fit
+    vi: phép khớp phi tuyến
   forms:
     en: [non-linear fits]
   home: F5/05-fitting/02-walk-downhill
@@ -1323,6 +1350,7 @@
 - id: starting-values
   term:
     en: starting value
+    vi: giá trị đầu
   forms:
     en: [starting values]
   home: F5/05-fitting/03-where-you-start
@@ -1330,6 +1358,7 @@
 - id: false-minimum
   term:
     en: false minimum
+    vi: cực tiểu giả
   forms:
     en: [false minima]
   home: F5/05-fitting/03-where-you-start
@@ -1337,11 +1366,13 @@
 - id: overfitting
   term:
     en: overfitting
+    vi: quá khớp
   home: F5/05-fitting/04-two-models-one-curve
   prerequisites: [least-squares, residual]
 - id: bootstrap
   term:
     en: bootstrap
+    vi: bootstrap
   home: F5/05-fitting/05-draw-from-your-own-runs
   prerequisites: [standard-uncertainty]
 - id: baseline
@@ -1409,6 +1440,7 @@
 - id: component
   term:
     en: component
+    vi: cấu tử
   forms:
     en: [components]
   home: F5/09-equilibrium-by-computer/01-building-stones
@@ -1416,6 +1448,7 @@
 - id: pseudorandom-number
   term:
     en: pseudorandom number
+    vi: số giả ngẫu nhiên
   forms:
     en: [pseudorandom numbers]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1423,6 +1456,7 @@
 - id: random-seed
   term:
     en: seed
+    vi: hạt giống
   forms:
     en: [seeds]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1430,6 +1464,7 @@
 - id: monte-carlo-method
   term:
     en: Monte Carlo method
+    vi: phương pháp Monte Carlo
   forms:
     en: [Monte Carlo methods]
   home: F5/10-random-molecules/02-thirty-copies
@@ -1437,6 +1472,7 @@
 - id: metropolis-rule
   term:
     en: Metropolis rule
+    vi: quy tắc Metropolis
   home: F5/10-random-molecules/05-up-and-down-two-levels
   prerequisites: [monte-carlo-method]
 - id: adjacency-list
@@ -1456,6 +1492,7 @@
 - id: application-programming-interface
   term:
     en: application programming interface
+    vi: giao diện lập trình ứng dụng
   forms:
     en: [application programming interfaces]
   home: F5/12-databases/02-ask-a-small-server
@@ -1502,19 +1539,19 @@
   term:
     en: alchemy
     vi: giả kim thuật
-  home: F6/02-alchemies
+  home: F6/02-alchemies/01-what-did-they-do-all-day
   prerequisites: []
 - id: transmutation
   term:
     en: transmutation
   forms:
     en: [transmutations]
-  home: F6/02-alchemies
+  home: F6/02-alchemies/02-is-it-gold
   prerequisites: [alchemy]
 - id: pseudepigraphy
   term:
     en: pseudepigraphy
-  home: F6/02-alchemies
+  home: F6/02-alchemies/03-one-name-many-hands
   prerequisites: []
 - id: primary-source
   term:
@@ -1553,12 +1590,12 @@
 - id: priority
   term:
     en: priority
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/01-who-was-first
   prerequisites: [primary-source]
 - id: caloric
   term:
     en: caloric
-  home: F6/05-three-people-one-gas
+  home: F6/05-three-people-one-gas/04-the-ice-and-the-guinea-pig
   prerequisites: []
 - id: equivalent-weight
   term:
@@ -1600,14 +1637,14 @@
     vi: bộ ba nguyên tố
   forms:
     en: [triads]
-  home: F6/09-the-table
+  home: F6/09-the-table/01-three-in-a-row
   prerequisites: [relative-atomic-mass]
 - id: forecast-by-neighbours
   term:
     en: forecast by neighbours
   forms:
     en: [forecasts by neighbours]
-  home: F6/09-the-table
+  home: F6/09-the-table/04-the-gap-under-aluminium
   prerequisites: [periodic-law]
 - id: synthetic-dye
   term:
@@ -1666,3 +1703,229 @@
     en: survival of sources
   home: F6/14-who-is-missing
   prerequisites: [primary-source]
+- id: symmetry-operation
+  term:
+    en: symmetry operation
+    vi: phép đối xứng
+  forms:
+    en: [symmetry operations]
+  home: F7/01-the-moves-that-change-nothing/01-nobody-can-tell
+  prerequisites: []
+- id: symmetry-element
+  term:
+    en: symmetry element
+    vi: yếu tố đối xứng
+  forms:
+    en: [symmetry elements]
+  home: F7/01-the-moves-that-change-nothing/02-turns
+  prerequisites: [symmetry-operation]
+- id: inversion-centre
+  term:
+    en: inversion centre
+    vi: tâm đối xứng
+  forms:
+    en: [inversion centres]
+  home: F7/01-the-moves-that-change-nothing/04-through-the-middle
+  prerequisites: [symmetry-element]
+- id: improper-rotation
+  term:
+    en: improper rotation
+    vi: phép quay phản xạ
+  forms:
+    en: [improper rotations]
+  home: F7/01-the-moves-that-change-nothing/05-turn-and-mirror-in-one
+  prerequisites: [symmetry-element]
+- id: point-group
+  term:
+    en: point group
+    vi: nhóm điểm
+  forms:
+    en: [point groups]
+  home: F7/02-point-groups/01-one-question-at-a-time
+  prerequisites: [symmetry-operation]
+- id: principal-axis
+  term:
+    en: principal axis
+    vi: trục chính
+  forms:
+    en: [principal axes]
+  home: F7/02-point-groups/01-one-question-at-a-time
+  prerequisites: [symmetry-element]
+- id: piezoelectricity
+  term:
+    en: piezoelectricity
+    vi: hiện tượng áp điện
+  home: F7/03-what-symmetry-forbids-at-once
+  prerequisites: [inversion-centre, crystal]
+- id: mathematical-group
+  term:
+    en: mathematical group
+    vi: nhóm (toán học)
+  forms:
+    en: [mathematical groups]
+  home: F7/04-multiplication-tables/02-what-makes-a-group
+  prerequisites: [symmetry-operation]
+- id: class-of-moves
+  term:
+    en: class of moves
+    vi: lớp các phép đối xứng
+  forms:
+    en: [classes of moves]
+  home: F7/04-multiplication-tables/05-the-same-from-another-side
+  prerequisites: [mathematical-group]
+- id: subgroup
+  term:
+    en: subgroup
+    vi: nhóm con
+  forms:
+    en: [subgroups]
+  home: F7/04-multiplication-tables/04-groups-in-a-group
+  prerequisites: [mathematical-group]
+- id: matrix-representation
+  term:
+    en: matrix representation
+    vi: biểu diễn ma trận
+  forms:
+    en: [matrix representations]
+  home: F7/05-moves-as-matrices/02-they-multiply-as-the-moves
+  prerequisites: [mathematical-group]
+- id: character-of-a-move
+  term:
+    en: character of a move
+    vi: đặc biểu
+  forms:
+    en: [characters of the moves]
+  home: F7/05-moves-as-matrices/04-the-sum-of-the-diagonal
+  prerequisites: [matrix-representation]
+- id: irreducible-representation
+  term:
+    en: irreducible representation
+    vi: biểu diễn bất khả quy
+  forms:
+    en: [irreducible representations]
+  home: F7/06-the-character-table
+  prerequisites: [matrix-representation]
+- id: character-table
+  term:
+    en: character table
+    vi: bảng đặc biểu
+  forms:
+    en: [character tables]
+  home: F7/06-the-character-table
+  prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
+- id: reduction-formula
+  term:
+    en: reduction formula
+    vi: công thức khai triển biểu diễn
+  home: F7/07-taking-apart
+  prerequisites: [character-table]
+- id: direct-product
+  term:
+    en: direct product
+    vi: tích trực tiếp
+  forms:
+    en: [direct products]
+  home: F7/07-taking-apart
+  prerequisites: [character-table]
+- id: degree-of-freedom
+  term:
+    en: degree of freedom of a molecule
+    vi: bậc tự do của phân tử
+  forms:
+    en: [degrees of freedom of a molecule]
+  home: F7/08-counting-wiggles
+  prerequisites: []
+- id: zero-integral-rule
+  term:
+    en: rule of the zero integral
+    vi: quy tắc tích phân bằng 0
+  home: F7/09-which-ones-light-can-see
+  prerequisites: [direct-product]
+- id: mutual-exclusion-rule
+  term:
+    en: rule of mutual exclusion
+    vi: quy tắc loại trừ lẫn nhau
+  home: F7/09-which-ones-light-can-see
+  prerequisites: [zero-integral-rule, inversion-centre]
+- id: projection-operator
+  term:
+    en: projection operator
+    vi: toán tử chiếu
+  forms:
+    en: [projection operators]
+  home: F7/10-combining-orbitals
+  prerequisites: [reduction-formula]
+- id: symmetry-adapted-combination
+  term:
+    en: symmetry-adapted combination
+    vi: tổ hợp thích ứng đối xứng
+  forms:
+    en: [symmetry-adapted combinations]
+  home: F7/10-combining-orbitals
+  prerequisites: [projection-operator]
+- id: ligand-group-orbital
+  term:
+    en: ligand group orbital
+    vi: orbital nhóm phối tử
+  forms:
+    en: [ligand group orbitals]
+  home: F7/11-octahedra
+  prerequisites: [symmetry-adapted-combination]
+- id: descent-in-symmetry
+  term:
+    en: descent in symmetry
+    vi: sự hạ bậc đối xứng
+  home: F7/12-symmetry-that-breaks
+  prerequisites: [subgroup, character-table]
+- id: jahn-teller-theorem
+  term:
+    en: Jahn-Teller theorem
+    vi: định lí Jahn-Teller
+  home: F7/12-symmetry-that-breaks
+  prerequisites: [descent-in-symmetry]
+- id: plane-lattice
+  term:
+    en: plane lattice
+    vi: mạng phẳng
+  forms:
+    en: [plane lattices]
+  home: F7/13-crystals
+  prerequisites: []
+- id: plane-group
+  term:
+    en: plane group
+    vi: nhóm phẳng
+  forms:
+    en: [plane groups]
+  home: F7/13-crystals
+  prerequisites: [plane-lattice, point-group]
+- id: crystallographic-restriction
+  term:
+    en: crystallographic restriction
+    vi: giới hạn tinh thể học
+  home: F7/13-crystals
+  prerequisites: [plane-lattice]
+- id: quasicrystal
+  term:
+    en: quasicrystal
+    vi: giả tinh thể
+  forms:
+    en: [quasicrystals]
+  home: F7/13-crystals
+  prerequisites: [crystallographic-restriction]
+- id: fluxional-molecule
+  term:
+    en: fluxional molecule
+    vi: phân tử linh động
+  forms:
+    en: [fluxional molecules]
+  home: F7/14-fluxional-molecules
+  prerequisites: [point-group]
+- id: permutation-group
+  term:
+    en: permutation group
+    vi: nhóm hoán vị
+  forms:
+    en: [permutation groups]
+  home: F7/14-fluxional-molecules
+  prerequisites: [mathematical-group]

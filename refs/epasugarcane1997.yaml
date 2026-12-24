@@ -1,0 +1,11 @@
+key: epasugarcane1997
+type: web
+title: "AP-42, Section 9.10.1.1: Sugarcane Processing"
+publisher: United States Environmental Protection Agency
+year: 1997
+url: https://www.epa.gov/sites/default/files/2020-10/documents/c9s10-1a.pdf
+accessed: 2026-12-24
+open: true
+note: "Read for the order of the steps in a mill for raw sugar, the share of dissolved matter in the syrup and the number of pans in the evaporator."
+uses:
+  T1/01: The order of the steps in the mill, 65 percent in the syrup, five pans as a rule.

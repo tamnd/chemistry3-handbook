@@ -1,0 +1,11 @@
+key: wikipediatransalaska2026
+type: web
+title: "Trans-Alaska Pipeline System"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Trans-Alaska_Pipeline_System
+accessed: 2026-12-24
+open: true
+note: "Length 1288 km, diameter 1.22 m, a mean of 80,836.5 m3 of oil a day in 2015. In 2018 the oil needed 18 days from end to end, in 1988 it needed 4.5 days."
+uses:
+  T1/02: The flow and the speed of the oil in a long pipeline.

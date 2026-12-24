@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 2
   - key: share
-    label: {en: "One slice lets through, percent", vi: "Mỗi lát cho qua, phần trăm"}
+    label: {en: "One slice lets through, percent", vi: "Một lát cho đi qua, phần trăm"}
     min: 30
     max: 95
     step: 5
@@ -25,13 +25,13 @@ readout:
 say:
   none:
     en: "No slice: all the light comes through, and the absorbance is 0. Add one."
-    vi: "Chưa có lát nào: ánh sáng qua hết và độ hấp thụ bằng 0. Hãy thêm một lát."
+    vi: "Không có lát nào: mọi ánh sáng đi qua, và độ hấp thụ là 0. Hãy thêm một lát."
   some:
     en: "One slice more multiplies the light by the same factor and adds the same step to the absorbance."
-    vi: "Thêm một lát thì ánh sáng nhân với cùng một thừa số, còn độ hấp thụ cộng thêm cùng một bậc."
+    vi: "Thêm một lát thì ánh sáng nhân với cùng một thừa số, và độ hấp thụ cộng thêm cùng một bậc."
   little:
     en: "Less than 1 percent of the light is left. The bars of the light are hard to tell apart now. The stairs are not."
-    vi: "Còn chưa đến 1 phần trăm ánh sáng. Các cột ánh sáng giờ khó phân biệt, còn các bậc thang thì không."
+    vi: "Còn lại chưa đến 1 phần trăm ánh sáng. Các thanh của ánh sáng bây giờ khó phân biệt. Các bậc thang thì không."
 # By hand: 0.8 x 0.8 = 0.64 and -log 0.64 = 0.194; 0.8^4 = 0.4096; 0.5^10 = 1/1024, which is 0.1 percent, and 10 log 2 = 3.010.
 checks:
   - in: {slices: 0, share: 80}

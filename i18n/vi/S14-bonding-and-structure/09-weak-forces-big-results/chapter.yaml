@@ -1,0 +1,17 @@
+title: Lực yếu, kết quả lớn
+budget: 36
+concepts: []
+figures: [s14-09-gecko-on-glass, s14-09-three-views-weak, s14-09-misconception-bonds-break-in-boiling, s14-09-inside-and-between, s14-09-boiling-right-and-wrong,
+  s14-09-what-lets-go, s14-09-heat-until-it-goes, s14-09-misconception-strong-bond-high-boiling, s14-09-giants-have-no-between, s14-09-check-which-line,
+  s14-09-for-a-moment, s14-09-the-neighbour-answers, s14-09-lean-together, s14-09-argon-valley, s14-09-noble-gases-climb,
+  s14-09-halogens-climb, s14-09-check-order-three, s14-09-three-pentanes, s14-09-touching-length, s14-09-turn-the-pentanes,
+  s14-09-chains-climb, s14-09-foot-hair-tip, s14-09-peel-at-an-angle, s14-09-two-ends-meet, s14-09-same-size-different-ends,
+  s14-09-ends-lose-against-size, s14-09-three-names, s14-09-lab-cooling-cloth, s14-09-lab-two-curves, s14-09-data-lab-climb,
+  s14-09-problem-who-boils-first, s14-09-problem-prices, s14-09-solution-who-boils-first, s14-09-summary-weak-forces]
+sims: []
+data: [P1/rossini-1952]
+sources: [autumn2000, autumn2002, cooper2015, cox1989, henderleiter2001, linstrom2026, nelson1967, patkowski2010, peterson1989, poisoncontrol2026, poisoncontrolbattery2026, robie1995, rossini1947, rossini1952, schmidt2009, vanderwaals1910]
+source: content/S14-bonding-and-structure/09-weak-forces-big-results/chapter.yaml
+source_hash: 8289d134
+translator: agent:vi-2026-12
+reviewed_by: ""
