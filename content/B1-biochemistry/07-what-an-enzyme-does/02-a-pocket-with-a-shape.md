@@ -50,7 +50,9 @@ In Chapter 3 you saw that proteins are built from one hand only. Now you see wha
 A pocket with three places, and two molecules that are mirror images. The left one meets all three. The right one meets any two of them, and then its third group is on the wrong side. Drawn, not measured.
 :::
 
-How large is the misfit in a real pocket? We took the sugar of 1HEW and made its mirror image in the computer. Four of its atoms have a partner for a hydrogen bond. We laid three of them exactly on their places. Then the fourth one was wrong by at least \qty{3.7}{Å}, whichever three we took. Why the fourth here, and not the third? In the computer there is no floor. The mirror image may come from behind, and from there it reaches any three points. A fourth point stops it. In a pocket the floor does this work, and three places are enough. That is more than the length of a hydrogen bond. A real molecule can bend a little, so do not take the number as the last word. But it cannot bend by that much.
+How large is the misfit in a real pocket? We took the sugar of 1HEW and made its mirror image in the computer. Four of its atoms have a partner for a hydrogen bond. We laid three of them exactly on their places. Then the fourth one was wrong by at least \qty{3.7}{Å}, whichever three we took. That is more than the length of a hydrogen bond. A real molecule can bend a little, so do not take the number as the last word. But it cannot bend by that much.
+
+Why the fourth here, and not the third? In the computer there is no floor. The mirror image may come from behind, and from there it reaches any three points. A fourth point stops it. In a pocket the floor does this work, and three places are enough.
 
 So an enzyme can pick one hand out of a mixture of both, and it can make one hand from a substrate that has none. A bottle cannot, because everything in it is as good for the left hand as for the right one. You know the reason from Volume O1: to tell two hands apart, you need a hand (@sec:mir-image).
 

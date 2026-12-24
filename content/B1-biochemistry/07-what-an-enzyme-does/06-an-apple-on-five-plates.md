@@ -20,7 +20,7 @@ The dangers are the knife, a splash of vinegar, warm water, an allergy, oil on t
 - *Who is there.* No child under six years and no animal is in the room until all is put away.
 - *Throw it away.* The slices go into the bin for food. Vinegar and water go into the sink. An adult takes up the oil with kitchen paper, makes this paper wet with water, puts it into a small bag, closes the bag at once and puts it into the bin, away from anything hot. No empty bag stays on the table. Wash plates, bowls, cup, spoon, table and hands with soap, and wipe up oil on the floor at once.
 - *In an eye:* rinse at once with much running water. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you. If you are by yourself, rinse for 15 to 20 minutes first [@poisoncontrol2026].
-- *Help.* Call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. For all else call the poison centre. Write the number here before you start: ______
+- *Help.* Call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened, and for a cut that does not stop bleeding. For something swallowed or in an eye, call the poison centre. Write the number here before you start: ______
 :::
 
 You need one large apple, two bowls of the same size, a measuring cup, five white plates, a small spoon, a clock and a telephone with a camera. An adult works with you. It takes an hour and a half.
