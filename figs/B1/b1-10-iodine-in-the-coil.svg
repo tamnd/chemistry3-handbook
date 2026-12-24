@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-10-iodine-in-the-coil from figs/B1/b1-10-iodine-in-the-coil.py, function f; fig:swe-iodine -->
-<metadata id="m3-figure">{"name": "b1-10-iodine-in-the-coil", "source": "figs/B1/b1-10-iodine-in-the-coil.py", "function": "f", "labels": ["fig:swe-iodine"], "sha256": "d16f9476587d8554bcfd590e9cb6a89cf352f9d8fcb0473051246b8faee02e3f", "kind": "molecule-3d", "alt": "The back half of a coil of glucose units lying on its side, three turns long, as sticks. In front of it, in the middle, a row of eight dark blue balls runs from left to right. Neighbours overlap a little. An arrow over one turn says 8 ångström, and an arrow between two balls says 3.1 ångström."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-iodine-in-the-coil", "source": "figs/B1/b1-10-iodine-in-the-coil.py", "function": "f", "labels": ["fig:swe-iodine"], "sha256": "de37b4801407365c736bc0439f07a851393234609edd41f10571bc6acf7d97bd", "kind": "molecule-3d", "alt": "The back half of a coil of glucose units lying on its side, three turns long, as sticks. In front of it, in the middle, a row of eight dark blue balls runs from left to right. Neighbours overlap a little. An arrow over one turn says 8 ångström, and an arrow between two balls says 3.1 ångström."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
