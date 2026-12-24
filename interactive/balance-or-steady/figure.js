@@ -35,7 +35,7 @@ chbFigure("balance-or-steady", (function () {
       [-1, 0, 1, 2, 3].forEach(function (q) { if (q > -1) out.push(line("grid", X(q), T, X(q), B)); out.push(text("num", X(q), B + 14, t.num(Math.pow(10, q), q < 0 ? 1 : 0))); });
       [-2, -1, 0].forEach(function (q) { out.push(line("grid", L, Y(q), E, Y(q)), text("num", L - 6, Y(q) + 3.5, t.num(Math.pow(10, q), -q), "end")); });
       out.push(line("axis", L, B, E + 8, B), line("axis", L, B, L, T - 8));
-      out.push(text("lab", E + 8, B + 31, vi ? "đường về, 1/s" : "way back, 1/s", "end"), text("lab", L + 6, T - 10, vi ? "hằng số chung, 1/s" : "constant of the whole, 1/s", "start"));
+      out.push(text("lab", E + 8, B + 31, vi ? "đường về, 1/s" : "way back, 1/s", "end"), text("lab", L + 6, T - 10, vi ? "hằng số toàn phần, 1/s" : "constant of the whole, 1/s", "start"));
       out.push(line("alt", X(0.6), Y(0.4), X(3), Y(-2)));
       for (i = 0; i <= 80; i++) { u = -1 + i / 20; pts.push(t.f2(X(u)) + "," + t.f2(Y(1 - Math.log(Math.pow(10, u) + 10) / Math.LN10))); }
       out.push('<polyline fill="none" stroke-width="2" ' + ink("stroke", A) + ' points="' + pts.join(" ") + '"/>');

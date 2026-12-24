@@ -22,7 +22,7 @@ def f(c):
     for x in (7.35, 8.2, 9.05):
         c.arrow((x, 1.75), (x, 2.45), color="#0369A1", width=0.9, dash="dashed")
     c.text((8.2, 2.75), "water leaves")
-    c.path([(7.15, 3.1), (9.25, 3.1), (9.25, 3.95), (7.15, 3.95)], closed=True, width=0.8, fill=tint("#D4A017", 0.85))
+    c.path([(6.1, 3.1), (10.3, 3.1), (10.3, 3.95), (6.1, 3.95)], closed=True, width=0.8, fill=tint("#D4A017", 0.85))
     c.text((8.2, 3.7), STRUT + "lab, not food")
     c.text((8.2, 3.33), STRUT + "salt, date")
     y = pocket_scale(c, 12.0, 1.15, "? g", 2.3)

@@ -31,7 +31,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. Two small balls both carry a positive charge. Do they pull each other or push each other? What changes when one of them is negative? Volume S14 has the charges.
+1. Two small balls both carry a positive charge. Do they pull each other or push each other? What changes when one of them is negative? Volume physics3:S20 has the charges.
 2. A ball with the mass $m$ and the speed $v$ has the energy $\tfrac{1}{2}mv^2$. The speed doubles. What happens to the energy?
 3. In a jar 75 of 100 coins have a mass of 3.5 g, and the other 25 have 3.7 g. What is the mean mass of a coin?
 4. One mole of hydrogen atoms has a mass of 1.008 g. What is the mass of one atom? Chapter 2 of this volume has the way from the mole to the atom.
