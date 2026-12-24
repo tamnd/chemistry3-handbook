@@ -1,0 +1,54 @@
+# B1, chapter 3. The two hands of alanine: with a mirror between them, with only one of them turned, and laid on each other. The places are those of
+# figs/B1/_b1_03_space.py. The still picture is figs/B1/b1-03-two-hands-alanine.py. The misfit is the root mean square distance between like atoms,
+# C, N and O only, for this one shape of the molecule. Turns about its single bonds are not tried.
+uses: space
+inputs:
+  - key: show
+    label: {en: "1 with a mirror, 2 turn the right one only, 3 laid on each other", vi: "1 có gương ở giữa, 2 chỉ xoay phân tử bên phải, 3 chồng lên nhau"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: now
+    label: {en: "Misfit in this position", vi: "Độ lệch ở vị trí này"}
+    unit: "Å"
+    digits: 2
+  - key: best
+    label: {en: "Smallest misfit of all turns", vi: "Độ lệch nhỏ nhất của mọi cách xoay"}
+    unit: "Å"
+    digits: 2
+say:
+  mirror:
+    en: "Each molecule is the mirror image of the other. They turn in opposite ways, as you and your image do."
+    vi: "Mỗi phân tử là ảnh trong gương của phân tử kia. Chúng xoay ngược chiều nhau, giống như bạn và ảnh của bạn trong gương."
+  one:
+    en: "The left molecule stands still. Turn the right one until it looks like the left one, and watch the misfit. It never becomes zero."
+    vi: "Phân tử bên trái đứng yên. Hãy xoay phân tử bên phải cho giống phân tử bên trái và theo dõi độ lệch. Độ lệch không bao giờ bằng không."
+  laid:
+    en: "Here D-alanine, in teal, lies as near as it can to L-alanine. The two do not match. Hydrogen atoms are left out."
+    vi: "Ở đây D-alanine, màu xanh lục, nằm sát nhất có thể với L-alanine. Hai phân tử vẫn không trùng nhau. Các nguyên tử hydrogen không được vẽ."
+# The values come from numpy (the method of Kabsch) and from the same turns as matrices in Python, apart from the figure.
+checks:
+  - in: {show: 1, turn: 30, tilt: 0}
+    out: {now: 2.13160449257, best: 0.986788008242, say: mirror}
+  - in: {show: 2, turn: 0, tilt: 0}
+    out: {now: 2.24150886681, best: 0.986788008242, say: one}
+  - in: {show: 2, turn: 180, tilt: 0}
+    out: {now: 1.3703213735, best: 0.986788008242, say: one}
+  - in: {show: 2, turn: -170, tilt: -75}
+    out: {now: 1.01227437644, best: 0.986788008242, say: one}
+  - in: {show: 3, turn: 40, tilt: 20}
+    out: {now: 0.986788008242, best: 0.986788008242, say: laid}

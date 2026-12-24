@@ -44,6 +44,8 @@ def fails(c):
     c.segment((0.3, 4.05), (13.1, 4.05), color="light", width=0.8)
     diene = molecules.structure("structures/penta-2-3-diene.yaml")
     _, at = rows(diene)
+    ends = [np.cross(at[i] - at[j], at[j] - at[2]) for i, j in ((0, 1), (4, 3))]
+    assert abs(ends[0] @ ends[1]) < 0.02 * np.linalg.norm(ends[0]) * np.linalg.norm(ends[1])    # the two ends stand at right angles
     image = at * (-1, 1, 1)
     seven = [0, 1, 2, 3, 4, 8, 9]                       # the five carbon atoms and the hydrogen atoms of C2 and C4
     miss = min(laid(at[seven], image[seven], order)[1] for order in ([0, 1, 2, 3, 4, 5, 6], [4, 3, 2, 1, 0, 6, 5]))

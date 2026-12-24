@@ -32,7 +32,7 @@ chbFigure("nitrogen-in-a-room", (function () {
       out.push('<rect x="' + (TX + 7) + '" y="' + t.f2(ty(m.oxygen)) + '" width="12" height="' + t.f2(FOOT - ty(m.oxygen)) + '" fill="' + colour + '"/>');
       out.push('<rect x="' + TX + '" y="' + TOP + '" width="26" height="' + (FOOT - TOP) + '" fill="none" stroke="#1a1a1a" stroke-width="1.5"/>');
       [[20.9, vi ? "không khí" : "air"], [14, vi ? "mau mệt" : "tired"], [10, vi ? "ngất" : "faint"], [0, ""]].forEach(function (a) {
-        out.push('<path d="M' + (TX + 26) + " " + t.f2(ty(a[0])) + 'h6" stroke="#1a1a1a"/><text class="tick" x="' + (TX + 36) + '" y="' + t.f2(ty(a[0]) + 4) + '">' + t.num(a[0], a[0] === 20.9 ? 1 : 0) + " " + a[1] + "</text>");
+        out.push('<path d="M' + (TX + 26) + " " + t.f2(ty(a[0])) + 'h6" stroke="#1a1a1a"/><text class="tick" x="' + (TX + 36) + '" y="' + t.f2(ty(a[0]) + 4) + '">' + t.num(a[0], a[0] === 20.9 ? 1 : 0) + (a[1].length > 7 ? '<tspan x="' + (TX + 36) + '" dy="17">' : " ") + a[1] + (a[1].length > 7 ? "</tspan>" : "") + "</text>");
       });
       out.push('<text class="lab" x="' + (TX + 13) + '" y="284" text-anchor="middle">' + (vi ? "% oxygen" : "% oxygen") + "</text>");
       return out.join("");

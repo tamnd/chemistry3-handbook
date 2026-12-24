@@ -1,0 +1,16 @@
+key: zwitterion2005
+type: article
+authors: [Kevin Leung, Susan B. Rempe]
+title: "Ab initio molecular dynamics study of glycine intramolecular proton transfer in water"
+journal: Journal of Chemical Physics
+volume: 122
+number: 18
+year: 2005
+pages: "184506"
+doi: 10.1063/1.1885445
+url: https://arxiv.org/abs/cond-mat/0503301
+accessed: 2026-12-24
+open: true
+note: "The open copy was read. It gives 7.27 kcal/mol for the zwitterion against the form without charges, from an earlier measurement."
+uses:
+  B1/03: "How rare the form of glycine without charges is."

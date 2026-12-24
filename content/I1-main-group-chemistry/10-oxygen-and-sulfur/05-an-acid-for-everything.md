@@ -37,7 +37,7 @@ The same road as a staircase, down from sulfur to the thin acid. On the website 
 
 ::: example ex:sul-s-in-acid (How much acid is in 85 million tonnes?)
 A mole of sulfur has 32.06 g and a mole of the acid 98.07 g, and there is one sulfur atom in both. If all the sulfur of 2024 had become acid, this would be
-$$ 85 \times \frac{98.07}{32.06} = 260\ \text{million tonnes}. $$
+$$ 85 \times \frac{\qty{98.07}{}}{\qty{32.06}{}} = 260\ \text{million tonnes}. $$
 With nine tenths it is 234. The nine tenths are the share of the United States, and we do not know that of the world. So say "between 200 and 260", some 30 kg for each person on Earth.
 :::
 
@@ -69,7 +69,7 @@ What can come your way is a battery. Keep a car battery closed. Do not touch one
 
 At the number +6 stands one more substance, and it is the opposite of an acid that attacks everything. Sulfur hexafluoride, $\ce{SF6}$, is a gas that does almost nothing. You can keep it with water for years. Is this because it lies so low? No. Against water it lies high, by more than 300 kJ/mol. It has a way down and does not take it.
 
-::: figure fig:sul-octahedron {fig=i1-10-octahedron-that-sleeps width=0.95}
+::: figure fig:sul-octahedron {fig=i1-10-octahedron-that-sleeps width=0.99}
 Left, $\ce{SF6}$: six fluorine atoms close the sulfur atom in from all sides. Right, $\ce{SF4}$: a lone pair and an open side. The lengths and angles are measured [@nistgeometry2022]; the spheres show how much room the atoms take.
 :::
 

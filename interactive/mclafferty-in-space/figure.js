@@ -15,6 +15,14 @@ chbFigure("mclafferty-in-space", (function () {
     });
   }
 
+  // How much smaller the picture must be so that every ball stays inside. pts has [x, y, z, radius]; room has the free way left, right, up and down.
+  function fit(pts, o, room) {
+    return pts.reduce(function (s, a) {
+      var p = S.place(a, o), r = o.scale * p.f * a[3], x = p.x - o.cx, y = p.y - o.cy;
+      return Math.min(s, room[0] / Math.max(r - x, 1), room[1] / Math.max(r + x, 1), room[2] / Math.max(r - y, 1), room[3] / Math.max(r + y, 1));
+    }, 1);
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -22,6 +30,7 @@ chbFigure("mclafferty-in-space", (function () {
     draw: function (v, m, t) {
       var o = { turn: v.turn, tilt: v.tilt, cx: W / 2 - (v.step === 2 ? 32 : 0), cy: H / 2 - 2, scale: 58 }, at = atoms(v.step), vi = t.lang === "vi";
       var bonds = REST.concat([[0, 1, v.step === 2 ? 2 : 1], v.step ? [4, 5, 1] : [0, 5, 1]], v.step === 2 ? [] : [[1, 2, 1]]);
+      o.scale *= fit(at.map(function (a) { return a.slice(1).concat(a[0] === "H" ? 0.27 : 0.5); }), o, [o.cx - 2, W - 2 - o.cx, o.cy - 2, H - 2 - o.cy]);
       function put(i) { return S.place(at[i].slice(1), o); }
       var parts = S.molecule({ atoms: at, bonds: bonds }, o, t.f2);
       (v.step === 2 ? [] : v.step ? [[0, 5]] : [[4, 5]]).forEach(function (b) {

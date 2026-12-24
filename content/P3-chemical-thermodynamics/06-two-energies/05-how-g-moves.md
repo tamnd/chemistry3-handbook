@@ -32,7 +32,7 @@ $$ \Delta G = RT\ln\frac{p_2}{p_1}. $$ {#eq:gib-g-gas}
 **The border** runs around one mole at 25 °C.
 
 **Liquid water.** Its mean volume between the two pressures is 18.03 cm³. So
-$$ \Delta G = 18.03\times10^{-6}\times99\times10^5 = \qty{178.5}{J} = \qty{0.179}{kJ}. $$
+$$ \Delta G = \qty{18.03e-6}{}\times99\times10^5 = \qty{178.5}{J} = \qty{0.179}{kJ}. $$
 
 **An ideal gas.** $\Delta G = 8.314\times298.15\times\ln 100 = \qty{11.4}{kJ}$.
 
@@ -59,12 +59,16 @@ Press on ice and water at −1 °C. At 1 bar the ice has the lower $G$, by 22 J 
 
 There is one more slope, and it is the most used of all. Reactions are often measured at several temperatures, each time with one $\Delta G$. Is the heat of the reaction hidden in them?
 
-::: derivation der:gib-gibbs-helmholtz (A heat without a calorimeter) {lean="none: the rule for a quotient"}
+::: derivation der:gib-gibbs-helmholtz (A heat without a calorimeter)
 Divide $G$ by $T$ and ask for the slope with $T$ at constant pressure:
 $$ \frac{\partial}{\partial T}\left(\frac{G}{T}\right)_p = \frac1T\left(\frac{\partial G}{\partial T}\right)_p - \frac{G}{T^2} = -\frac{S}{T} - \frac{G}{T^2} = -\frac{TS + G}{T^2} = -\frac{H}{T^2}. $$
 A small step of $1/T$ is $-\mathrm{d}T/T^2$. So the minus sign and the $T^2$ go away when we use $1/T$ as the axis:
 $$ \left(\frac{\partial (G/T)}{\partial (1/T)}\right)_p = H. $$ {#eq:gib-gibbs-helmholtz}
 It holds for each substance, so it holds for a difference too: the slope of $\Delta G/T$ against $1/T$ is $\Delta H$.
+:::
+
+::: lean der:gib-gibbs-helmholtz
+**A computer checked this.** Lean checked both forms, the slope of $G/T$ with $T$ and the slope with $1/T$, at constant pressure and for each temperature above zero. Two things went in: the slope of $G$ with $T$ is $-S$, and $H = G + TS$.
 :::
 
 This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Water stands still beside its vapour when both have the same $G$. Then $\Delta G^\circ$ of the vapour at 1 bar is only the climb from the vapour pressure $p$ up to 1 bar, $\Delta G^\circ = RT\ln(\qty{1}{bar}/p)$. So a pressure gauge measures $\Delta G^\circ/T$.
@@ -75,7 +79,7 @@ This is the equation of Gibbs and Helmholtz. Try it on water that evaporates. Wa
 **Two values.** Compute $\Delta G^\circ/T$. At 25 °C it is $8.314\times\ln(1/0.03170) = 28.70$ J/K, and at 75 °C it is $8.314\times\ln(1/0.38597) = 7.91$ J/K.
 
 **The slope.** $1/T$ is 3.3540 and 2.8723 in units of $10^{-3}$ K⁻¹. So the slope is
-$$ \frac{28.70 - 7.91}{(3.3540-2.8723)\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
+$$ \frac{\qty{28.70}{} - \qty{7.91}{}}{(\qty{3.3540}{}-\qty{2.8723}{})\times10^{-3}} = \qty{43.2}{kJ/mol}, $$
 and this is $\Delta H^\circ$. A calorimeter finds 44.0 kJ/mol at 25 °C and 40.7 kJ/mol at 100 °C (@chk:gibbs has the first). Our line runs between the two, and so does its slope. No heat was measured here.
 :::
 

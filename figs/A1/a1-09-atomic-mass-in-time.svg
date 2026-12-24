@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a1-09-atomic-mass-in-time from figs/A1/a1-09-atomic-mass-in-time.py, function years; fig:grv-atomic-mass -->
-<metadata id="m3-figure">{"name": "a1-09-atomic-mass-in-time", "source": "figs/A1/a1-09-atomic-mass-in-time.py", "function": "years", "labels": ["fig:grv-atomic-mass"], "sha256": "b38e2a8ddaadc70330fab0175a13f4ae2248c8593d39f6e6d2a84fce1ae014b5", "kind": "graph", "alt": "The molar mass of silver against the year. In 1905 the value in use was 107.930, a ring without a bar. In 1961 it is 107.870 with a bar of 0.003, in 1967 107.868 with a bar of 0.001. From 1981 on it is 107.8682 with a bar smaller than the point, and a line runs from there to today."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-atomic-mass-in-time", "source": "figs/A1/a1-09-atomic-mass-in-time.py", "function": "years", "labels": ["fig:grv-atomic-mass"], "sha256": "cbee675ea972e28d6235c6530240c2902a752f643e1deefba6b495cbb220c1da", "kind": "graph", "alt": "The molar mass of silver against the year. In 1905 the value in use was 107.930, a ring without a bar. In 1961 it is 107.870 with a bar of 0.003, in 1967 107.868 with a bar of 0.001. From 1981 on it is 107.8682 with a bar smaller than the point, and a line runs from there to today."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

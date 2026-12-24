@@ -1,0 +1,49 @@
+# O2, chapter 3. One of three carbonyl compounds and one of four amines, on paper, and what the chapter's count says about the product. The two lists
+# are closed. The still picture is figs/O2/o2-03-imine-builder.py.
+inputs:
+  - key: carbonyl
+    label: {en: "Carbonyl compound: 1 ethanal, 2 acetone, 3 benzaldehyde", vi: "Hợp chất carbonyl: 1 ethanal, 2 acetone, 3 benzaldehyde"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: amine
+    label: {en: "Amine: 1 propan-1-amine, 2 aniline, 3 morpholine, 4 triethylamine", vi: "Amine: 1 propan-1-amine, 2 aniline, 3 morpholine, 4 triethylamine"}
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: on_n
+    label: {en: "H on nitrogen", vi: "Số H trên nitrogen"}
+    digits: 0
+  - key: beside
+    label: {en: "H beside the C=O", vi: "Số H trên carbon cạnh C=O"}
+    digits: 0
+say:
+  imine:
+    en: "Two hydrogen atoms on nitrogen: both go into the water, and the product is an imine. The moves are A and L."
+    vi: "Hai nguyên tử hydrogen trên nitrogen: cả hai đi vào nước, và sản phẩm là một imine. Các bước là A và L."
+  enamine:
+    en: "One hydrogen atom on nitrogen. The second one of the water comes from the carbon atom beside the C=O: an enamine. The moves are A, L and H."
+    vi: "Một nguyên tử hydrogen trên nitrogen. Nguyên tử thứ hai của nước đến từ carbon cạnh C=O: một enamine. Các bước là A, L và H."
+  stop:
+    en: "One hydrogen atom on nitrogen, and none on the carbon atom beside the C=O. The way stops at the iminium ion, and it goes back."
+    vi: "Một nguyên tử hydrogen trên nitrogen, và không có nguyên tử nào trên carbon cạnh C=O. Con đường dừng ở ion iminium rồi quay lại."
+  none:
+    en: "No hydrogen atom on nitrogen. The amine can add, but then it only can leave again. Nothing lasting is made."
+    vi: "Không có nguyên tử hydrogen trên nitrogen. Amine có thể cộng vào, nhưng sau đó chỉ có thể rời đi. Không có sản phẩm bền nào."
+# By hand on the drawings: CH3-CHO has 3 H beside the C=O, CH3-CO-CH3 has 6, C6H5-CHO has 0. RNH2 has 2 H on N, the ring NH has 1, NR3 has 0.
+checks:
+  - in: {carbonyl: 1, amine: 1}
+    out: {on_n: 2, beside: 3, say: imine}
+  - in: {carbonyl: 2, amine: 2}
+    out: {on_n: 2, beside: 6, say: imine}
+  - in: {carbonyl: 2, amine: 3}
+    out: {on_n: 1, beside: 6, say: enamine}
+  - in: {carbonyl: 3, amine: 1}
+    out: {on_n: 2, beside: 0, say: imine}
+  - in: {carbonyl: 3, amine: 3}
+    out: {on_n: 1, beside: 0, say: stop}
+  - in: {carbonyl: 1, amine: 4}
+    out: {on_n: 0, beside: 3, say: none}

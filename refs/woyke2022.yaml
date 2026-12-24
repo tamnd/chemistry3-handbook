@@ -1,0 +1,12 @@
+key: woyke2022
+type: article
+authors: ["Simon Woyke", "Hermann Brugger", "Mathias Ströhle", "Thomas Haller", "Hannes Gatterer", "Tomas Dal Cappello", "Giacomo Strapazzon"]
+title: "Effects of Carbon Dioxide and Temperature on the Oxygen-Hemoglobin Dissociation Curve of Human Blood: Implications for Avalanche Victims"
+journal: "Frontiers in Medicine"
+volume: "8"
+year: 2022
+pages: "808025"
+doi: 10.3389/fmed.2021.808025
+note: "Open, CC BY. Read in part: methods, results and Table 3. The numbers are in data/B1/blood-curve-2022."
+uses:
+  B1/06: "The measured curve of 30 people."

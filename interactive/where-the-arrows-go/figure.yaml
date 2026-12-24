@@ -1,0 +1,59 @@
+# F7, chapter 5. The arrows x and y under a turn, and the square of the four numbers of their tips. The still picture is figs/F7/f7-05-where-the-arrows-go.py.
+# The checks are the entries of a turn matrix that is computed in Python.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn the two arrows by, degrees", vi: "Quay hai mũi tên một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+readout:
+  - key: a
+    label: {en: "Arrow x now points to the right by", vi: "Mũi tên x bây giờ hướng sang phải"}
+    digits: 2
+  - key: b
+    label: {en: "Arrow x now points up by", vi: "Mũi tên x bây giờ hướng lên"}
+    digits: 2
+  - key: c
+    label: {en: "Arrow y now points to the right by", vi: "Mũi tên y bây giờ hướng sang phải"}
+    digits: 2
+  - key: d
+    label: {en: "Arrow y now points up by", vi: "Mũi tên y bây giờ hướng lên"}
+    digits: 2
+say:
+  start:
+    en: "Nothing has turned. Each arrow has kept its own numbers: this is the square of the move E."
+    vi: "Chưa quay gì cả. Mỗi mũi tên giữ các số của nó: đây là bảng số của phép E."
+  whole:
+    en: "A turn by quarters. Each arrow lies along a line of the paper, so all four numbers are whole."
+    vi: "Quay theo từng phần tư vòng. Mỗi mũi tên nằm dọc một đường kẻ của giấy, nên cả bốn số đều nguyên."
+  third:
+    en: "This is a turn of ammonia. The broken lines show the two numbers of the arrow x."
+    vi: "Đây là một phép quay của ammonia. Các đường đứt cho thấy hai số của mũi tên x."
+  other:
+    en: "Read the tip of x: how far to the right, how far up? This is the first column. Then do the same for y."
+    vi: "Hãy đọc đầu mũi tên x: sang phải bao nhiêu, lên bao nhiêu? Đó là cột thứ nhất. Rồi làm như vậy với y."
+checks:
+  - in: {by: 0}
+    out: {a: 1, b: 0, c: 0, d: 1, say: start}
+  - in: {by: 15}
+    out: {a: 0.965925826289, b: 0.258819045103, c: -0.258819045103, d: 0.965925826289, say: other}
+  - in: {by: 45}
+    out: {a: 0.707106781187, b: 0.707106781187, c: -0.707106781187, d: 0.707106781187, say: other}
+  - in: {by: 90}
+    out: {a: 0, b: 1, c: -1, d: 0, say: whole}
+  - in: {by: 120}
+    out: {a: -0.5, b: 0.866025403784, c: -0.866025403784, d: -0.5, say: third}
+  - in: {by: 180}
+    out: {a: -1, b: 0, c: 0, d: -1, say: whole}
+  - in: {by: 225}
+    out: {a: -0.707106781187, b: -0.707106781187, c: 0.707106781187, d: -0.707106781187, say: other}
+  - in: {by: 240}
+    out: {a: -0.5, b: -0.866025403784, c: 0.866025403784, d: -0.5, say: third}
+  - in: {by: 270}
+    out: {a: 0, b: -1, c: 1, d: 0, say: whole}
+  - in: {by: 330}
+    out: {a: 0.866025403784, b: -0.5, c: 0.5, d: 0.866025403784, say: other}
+  - in: {by: 360}
+    out: {a: 1, b: 0, c: 0, d: 1, say: start}
