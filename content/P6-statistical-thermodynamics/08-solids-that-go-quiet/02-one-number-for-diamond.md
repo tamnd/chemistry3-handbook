@@ -90,7 +90,9 @@ In @eq:qui-einstein only the quotient $T/\theta_\mathrm{E}$ appears. So each sol
 Thirty heats of ten solids [@janaf1998] over the temperature divided by the step of each solid. The step comes from the heat at 100 K. So the points at 100 K lie on the curve by our choice, and the open question is about the other twenty.
 :::
 
-The points of silicon at 298 K and of aluminium at 200 K are neighbours in @fig:qui-one-curve. One solid at one temperature is the same as another solid at another temperature. Diamond at 1000 K does what copper does at 180 K. Physicists speak of corresponding states.
+The points of silicon at 298 K and of aluminium at 200 K are neighbours in @fig:qui-one-curve. On one perfect curve, one solid at one temperature is the same as another solid at another temperature. Diamond at 1000 K does what copper does at 180 K. Physicists speak of corresponding states.
+
+Now look for the points that miss. Of the twenty, sixteen lie within 0.06 of the curve, in parts of $3R$. Lead and iron at 298 K lie higher, by 0.08 and 0.09. Silicon and beryllium at 200 K lie lower, by 0.09 and 0.06. So one number for each solid does much, and it does not do everything. @sec:qui-too-quiet finds the first reason in the cold.
 
 ::: check chk:qui-lead-or-diamond
 @fig:qui-check-curves has four curves without names. They belong to lead, copper, silicon and diamond. *(a)* Which is which? *(b)* A fifth solid takes half of $3R$ at 100 K. How large is its step?

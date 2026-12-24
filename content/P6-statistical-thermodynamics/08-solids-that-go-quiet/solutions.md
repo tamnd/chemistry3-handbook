@@ -21,7 +21,7 @@ $\ce{AgCl}$ and $\ce{MgO}$ have two atoms, so six shakes and 49.9 J/(K mol). $\c
 :::
 
 ::: answer chk:qui-hot-points
-At 1500 K the curve is flat. One percent of the heat there is worth some hundred kelvin in $\theta_\mathrm{D}$. Tell him to go to the cold. Best is a place where the curve is steep, below a fifth of $\theta_\mathrm{D}$. At 100 K an error of 3 % in the heat makes only 1 % in $\theta_\mathrm{D}$, because of the third power.
+At 1500 K the curve is flat. One percent of the heat there is worth more than 100 K in $\theta_\mathrm{D}$. Tell him to go to the cold. Best is a place where the curve is steep, below a fifth of $\theta_\mathrm{D}$. At 100 K an error of 3 % in the heat makes only 1 % in $\theta_\mathrm{D}$, because of the third power.
 :::
 
 ## First steps
