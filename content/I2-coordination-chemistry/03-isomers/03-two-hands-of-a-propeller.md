@@ -9,7 +9,7 @@ Three molecules of en have six nitrogen atoms, and all six are alike. So there i
 ## Three blades {#sec:cis-blades}
 
 ::: figure fig:cis-propeller {fig=i2-03-propeller-left-right width=1 interactive=propeller-left-right}
-The ion $\ce{[Co(en)3]^3+}$ and its mirror image. The left one was measured in a crystal, the right one is computed from it with a mirror. Hydrogen atoms are left out. On the web page you turn both and see whether one can ever cover the other.
+The ion $\ce{[Co(en)3]^3+}$ and its mirror image. The left one was measured in a crystal, the right one is computed from it with a mirror. Hydrogen atoms are left out. On the web page you turn the one on the right and see whether it can ever cover the other.
 :::
 
 Each en holds two neighbouring corners. The three together look like the blades of a propeller on a ship. And a propeller has a hand. The one pushes water backwards when it turns with the clock, and the other when it turns against it. You cannot make the one into the other by walking round it.
