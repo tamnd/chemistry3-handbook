@@ -1,0 +1,14 @@
+key: lu2022porphyrin
+type: article
+authors: [Xiaoyan Lu, Shuang Wang, Jian-Hua Qin]
+title: "Isolating Fe-O2 Intermediates in Dioxygen Activation by Iron Porphyrin Complexes"
+journal: Molecules
+volume: 27
+number: 15
+year: 2022
+pages: "4690"
+doi: 10.3390/molecules27154690
+open: true
+note: "CC BY 4.0. A review; it reports the finding of Pauling and Coryell of 1936, whose paper we have not opened."
+uses:
+  I2/06: "The finding of 1936 that haemoglobin with oxygen is pushed out of a field."

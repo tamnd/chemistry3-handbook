@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i2-04-error-split-orbital from figs/I2/i2-04-error-split-orbital.py, function error_split_orbital; fig:cfs-error-split -->
-<metadata id="m3-figure">{"name": "i2-04-error-split-orbital", "source": "figs/I2/i2-04-error-split-orbital.py", "function": "error_split_orbital", "labels": ["fig:cfs-error-split"], "sha256": "16eb228fecb3ebded876c3ec24b8aa56a3c4c91afccd5d0712ccd4e858d0aa92", "kind": "orbital", "alt": "Left, with a cross: one clover leaf with four lobes, an arrow, and two halves with two lobes each. Right, with a hook: five whole clouds in one row, an arrow, and the same five whole clouds in two rows, two above and three below."}</metadata>
+<metadata id="m3-figure">{"name": "i2-04-error-split-orbital", "source": "figs/I2/i2-04-error-split-orbital.py", "function": "error_split_orbital", "labels": ["fig:cfs-error-split"], "sha256": "ff2fb5fa20b11ef0087a23b224f62dad3794f79ab4afe85c65dd104aef56bc32", "kind": "orbital", "alt": "Left, with a cross: one clover leaf with four lobes, an arrow, and two halves with two lobes each. Right, with a hook: five whole clouds in one row, an arrow, and the same five whole clouds in two rows, two above and three below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
