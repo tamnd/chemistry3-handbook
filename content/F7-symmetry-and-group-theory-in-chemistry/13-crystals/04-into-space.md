@@ -46,7 +46,7 @@ A single flake of snow does not show any of this. Nobody can see on its outside 
 Take all moves of a crystal, and leave out every push. What remains is a group of turns and improper turns about one point. It is called the **crystal class** of the crystal.
 :::
 
-So the class is a point group, one of those that you met in Chapter 2. But only five orders are allowed. This makes the list short, and you can count it on paper.
+So the class is a point group, one of those that you met in Chapter 2. But only five orders are allowed. This makes the list short. In @sec:fbd-classes a program counted it, and the reason for the five orders was still open. Now you have the reason, and you can count on paper.
 
 | Family of Chapter 2 | Members | Number |
 | -------------------------------- | -------------------------------------- | ---- |
@@ -72,7 +72,7 @@ There are 32 crystal classes. Of these
 - 20 can give an electric voltage when you press them.
 :::
 
-Two of these lines are easy to see. An arrow from minus to plus must fit after each move. A centre turns it round, and so does a half turn across it. What is left are the families $\mathrm{C}_n$ and $\mathrm{C}_{n\mathrm{v}}$ with $\mathrm{C_s}$: 5 and 4 and 1 make 10. Pressing is a different matter, because a press has no front and no back. It is the same from both sides. With a centre no voltage can come from it: turn everything round, and the press is the same, but the voltage would have to change its sign. So the 11 classes with a centre are out, and 21 remain. One of these, $\mathrm{O}$, has so many turns that they too forbid it. That makes 20. (The program that counted them is in the data set of this chapter.) Read such a line with care. It says what the moves *allow*. How large the voltage is, or if you can measure it at all, no group will tell you.
+Two of these lines are easy to see. An arrow from minus to plus must fit after each move. A centre turns it round, and so does a half turn across it. What is left are the families $\mathrm{C}_n$ and $\mathrm{C}_{n\mathrm{v}}$ with $\mathrm{C_s}$: 5 and 4 and 1 make 10. Pressing is a different matter, because a press has no front and no back. You know from @prop:fbd-voltage that a centre forbids the voltage. So 11 classes are out, and 21 remain. One of these, $\mathrm{O}$, has so many turns that they too forbid it (@ex:fbd-count-of-classes). That makes 20. Read such a line with care. It says what the moves *allow*. How large the voltage is, or if you can measure it at all, no group will tell you.
 
 ::: figure fig:wlp-classes {fig=f7-13-thirty-two-classes width=1}
 The 32 classes with both of their names. The signs say what each class allows.
