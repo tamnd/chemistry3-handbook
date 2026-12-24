@@ -41,7 +41,7 @@ def bends(c):
         models.molecule(c, mol, v[0], v[1], scale=v[2], at=v[3], more=more)
         c.text((3.2 + 6.4 * k, 1.05), ("bends along $y$", "bends along $x$")[k])
         c.label((3.2 + 6.4 * k, 0.45), r"\text{printed as}\ " + row(name), pos="center", color=(Y, X)[k])
-    w = (38, 27, 0.72, (6.35, 5.7))
+    w = (38, 27, 0.68, (6.35, 5.6))
     for raw, color, word in (((0, 0, 1), X, "x"), ((0, 1, 0), Y, "y"), ((1, 0, 0), Z, "z")):
         c.arrow(w[3], _spot(raw, *w)[0], color=color, width=1.5)
         c.label(_spot([1.42 * q for q in raw], *w)[0], word, pos="center", size="small", color=color)

@@ -33,7 +33,7 @@ def books(c):
         c.label((a[0] + 1.15, a[1]), right, pos="center", color=colors[0])
         c.label((a[0], a[1] + 1.2), "z", pos="center", color=Z)
         c.label((a[0] - 0.38, a[1] - 0.25), other, pos="center", color=colors[1])
-        c.text((x0 + 4.75, 3.05), f"{other} points", size="small")
+        c.text((x0 + 4.75, 3.05), f"${other}$ points", size="small")
         c.text((x0 + 4.75, 2.6), ("to you", "away from you")[k], size="small")
         c.text((x0 + 3.05, 1.2), f"the numbers are {signs(ROWS['C2v'][name])}", size="small")
         c.label((x0 + 3.05, 0.55), r"\text{the row is}\ " + row(name), pos="center", color=MIRROR)
