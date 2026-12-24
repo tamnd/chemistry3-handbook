@@ -17,7 +17,7 @@ Ask what stands to the right of 57. There is a peak at 86 with 23 percent. A pie
 ::: misconception mis:mas-axis-is-molar-mass (The axis shows the molar mass)
 "Chloromethane has the molar mass 50.49, so I look at 50.5." Say what this person will see.
 
-Nothing. The balance in the laboratory weighs a crowd of $10^{20}$ molecules or more, and the mean of the crowd is 50.49 u. The instrument counts single ions, and every one of them has ³⁵Cl or ³⁷Cl. @fig:mas-average in @sec:mas-not-a-count has the empty place. A mean can be a number that no member of the crowd has. The mean number of children in a family is one example, and you know others.
+Nothing. The balance in the laboratory weighs a crowd of $10^{20}$ molecules or more, and the mean of the crowd is 50.49 u. The instrument counts single ions, and every one of them has ³⁵Cl or ³⁷Cl. @fig:mas-average in @sec:mas-average has the empty place. A mean can be a number that no member of the crowd has. The mean number of children in a family is one example, and you know others.
 :::
 
 ::: misconception mis:mas-computer-finds-it (The computer finds the formula)

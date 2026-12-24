@@ -29,13 +29,13 @@ readout:
 say:
   free:
     en: "Look for a mirror: turn the molecule until one half hides the other."
-    vi: "Hãy tìm mặt phẳng gương: xoay phân tử cho đến khi một nửa che nửa kia."
+    vi: "Hãy tìm một tấm gương: xoay phân tử cho đến khi một nửa che nửa kia."
   mirror:
     en: "Here stands a mirror. Each atom in the front half hides an atom with the same letter in the back half."
-    vi: "Ở đây có một mặt phẳng gương. Mỗi nguyên tử ở nửa trước che một nguyên tử cùng chữ cái ở nửa sau."
+    vi: "Ở đây có một tấm gương. Mỗi nguyên tử ở nửa trước che một nguyên tử cùng chữ cái ở nửa sau."
   other:
     en: "Some atoms hide each other, but their letters differ. No mirror stands across this view. Turn on."
-    vi: "Một số nguyên tử che nhau, nhưng chữ cái của chúng khác nhau. Hướng nhìn này không có gương. Hãy xoay tiếp."
+    vi: "Một số nguyên tử che nhau, nhưng chữ cái của chúng khác nhau. Nhìn từ hướng này thì không có gương nào. Hãy xoay tiếp."
 # The kinds come from the neighbours in the records, and the pairs from a second program (Python) with the places of the records.
 checks:
   - in: {number: 1, turn: 20, tilt: 25}

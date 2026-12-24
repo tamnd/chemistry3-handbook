@@ -7,3 +7,5 @@ year: 1910
 url: https://web.lemoyne.edu/giunta/perrin.html
 open: true
 note: Perrin gives the number of molecules in one gram-molecule the name of Avogadro, and measures it. We read the excerpt on the page of C. Giunta.
+uses:
+  P6/02: "The counts of the grains with the radius 0.14 µm, and the temperature of 20 °C for the larger ones."

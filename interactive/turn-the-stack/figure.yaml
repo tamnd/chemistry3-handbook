@@ -16,7 +16,7 @@ inputs:
     step: 1
     start: 1
   - key: small
-    label: {en: "Balls: 0 full size, 1 small", vi: "Quả cầu: 0 đúng cỡ, 1 nhỏ"}
+    label: {en: "Balls: 0 full size, 1 small", vi: "Quả bóng: 0 đúng cỡ, 1 nhỏ"}
     min: 0
     max: 1
     step: 1
@@ -35,13 +35,13 @@ inputs:
     start: 20
 readout:
   - key: touch
-    label: {en: "Balls that touch the red one", vi: "Số quả cầu chạm quả màu đỏ"}
+    label: {en: "Balls that touch the red one", vi: "Số quả bóng chạm quả màu đỏ"}
     unit: ""
     digits: 0
 say:
   one:
     en: "One packed layer. The red ball touches {touch} others. Add a layer: its balls sit in the hollows."
-    vi: "Một lớp xếp khít. Quả đỏ chạm {touch} quả khác. Hãy thêm một lớp: các quả của nó nằm trong chỗ lõm."
+    vi: "Một lớp xếp khít. Quả bóng đỏ chạm {touch} quả khác. Hãy thêm một lớp: các quả của nó nằm trong chỗ trũng."
   two:
     en: "The red ball is in the upper layer now. It touches 6 beside it and 3 under it, so {touch} in all."
     vi: "Giờ quả đỏ ở lớp trên. Nó chạm 6 quả bên cạnh và 3 quả ở dưới, tất cả là {touch}."
@@ -50,7 +50,7 @@ say:
     vi: "Lớp thứ ba nằm ngay trên lớp thứ nhất. Hãy nghiêng cho tới khi nhìn thẳng từ trên xuống: có lỗ xuyên qua mọi lớp."
   second:
     en: "The third layer stands above hollows that were free. From straight above no hole goes through. The red ball still touches {touch}."
-    vi: "Lớp thứ ba nằm trên những chỗ lõm còn trống. Nhìn thẳng từ trên xuống không có lỗ nào xuyên qua. Quả đỏ vẫn chạm {touch} quả."
+    vi: "Lớp thứ ba nằm trên những chỗ trũng còn trống. Nhìn thẳng từ trên xuống không có lỗ nào xuyên qua. Quả đỏ vẫn chạm {touch} quả."
 # By hand: 6 in the own layer, 3 in each layer beside it.
 checks:
   - in: {layers: 1, way: 1, small: 0}

@@ -23,13 +23,13 @@ readout:
 say:
   one:
     en: "One step keeps the slope of the start for ten minutes. Double the number of steps and look at the miss."
-    vi: "Một bước giữ nguyên độ dốc ban đầu suốt mười phút. Hãy gấp đôi số bước và xem sai số."
+    vi: "Một bước giữ nguyên độ dốc lúc đầu suốt mười phút. Hãy gấp đôi số bước và xem phần lệch."
   few:
     en: "Each corner is a new look at the slope. Double the number of steps and look at the miss."
-    vi: "Mỗi góc là một lần đo lại độ dốc. Hãy gấp đôi số bước và xem sai số."
+    vi: "Mỗi chỗ gãy là một lần nhìn lại độ dốc. Hãy gấp đôi số bước và xem phần lệch."
   many:
     en: "Twice as many steps, half the miss. The chain comes near to the curve and stays below it."
-    vi: "Số bước gấp đôi, sai số còn một nửa. Đường gấp khúc tới gần đường cong và luôn nằm dưới."
+    vi: "Số bước gấp đôi, phần lệch còn một nửa. Đường gấp khúc lại gần đường cong và vẫn nằm dưới."
 # Computed with figs/F1/_f1_13.py. By hand: five steps multiply by 0.82 each, 0.82^5 = 0.3707; the formula gives exp(-0.9) = 0.4066.
 checks:
   - in: {steps: 1}

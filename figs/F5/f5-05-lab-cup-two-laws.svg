@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.73pt" height="181.41pt" viewBox="0 0 375.73 181.41">
 <!-- figure f5-05-lab-cup-two-laws from figs/F5/f5-05-lab.py, function two_laws; fig:cur-lab-two-laws -->
-<metadata id="m3-figure">{"name": "f5-05-lab-cup-two-laws", "source": "figs/F5/f5-05-lab.py", "function": "two_laws", "labels": ["fig:cur-lab-two-laws"], "sha256": "d922b72d6333a6d59b14c0a6db1192f52dea064b605fc16fcfddae3cf4e9c443", "kind": "graph", "alt": "Left: computed temperatures of a cup that fall from 46 to 29 degrees in an hour. Newton's curve with a room of 21 degrees begins too low, at 43.7, and lies above the points between 10 and 40 minutes. Right: the logarithm of the difference to the room. A straight line fits the last forty minutes, and the first points lie above it."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-lab-cup-two-laws", "source": "figs/F5/f5-05-lab.py", "function": "two_laws", "labels": ["fig:cur-lab-two-laws"], "sha256": "012549ecdbcd5738836e094aa05dbfb285b8a123cfda5e399ea02721fb723f0b", "kind": "graph", "alt": "Left: computed temperatures of a cup that fall from 46 to 29 degrees in an hour. Newton's curve with a room of 21 degrees begins too low, at 43.7, and lies above the points between 10 and 40 minutes. Right: the logarithm of the difference to the room. A straight line fits the last forty minutes, and the first points lie above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
