@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure f5-05-lab-cup from figs/F5/f5-05-lab.py, function table; fig:cur-lab-cup -->
-<metadata id="m3-figure">{"name": "f5-05-lab-cup", "source": "figs/F5/f5-05-lab.py", "function": "table", "labels": ["fig:cur-lab-cup"], "sha256": "d922b72d6333a6d59b14c0a6db1192f52dea064b605fc16fcfddae3cf4e9c443", "kind": "apparatus", "alt": "A table. On the left a tray with a heavy cup of warm water, and in the water the metal probe of a kitchen thermometer, whose display shows 45.8 degrees. In the middle a clock. On the right a paper with two columns: the times 0, half, 1, one and a half and 2 minutes are written already, the temperatures are empty."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-lab-cup", "source": "figs/F5/f5-05-lab.py", "function": "table", "labels": ["fig:cur-lab-cup"], "sha256": "012549ecdbcd5738836e094aa05dbfb285b8a123cfda5e399ea02721fb723f0b", "kind": "apparatus", "alt": "A table. On the left a tray with a heavy cup of warm water, and in the water the metal probe of a kitchen thermometer, whose display shows 45.8 degrees. In the middle a clock. On the right a paper with two columns: the times 0, half, 1, one and a half and 2 minutes are written already, the temperatures are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

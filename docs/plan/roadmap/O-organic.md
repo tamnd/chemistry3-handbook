@@ -55,7 +55,7 @@ prereqs: [F4, P1]
 math3: []
 phys3: []
 cas: [21, 23]
-pages: 760
+pages: 778
 status: planned
 ```
 
@@ -98,7 +98,7 @@ status: planned
 
 **Why read it.** Volume I ended with a promise that a few ideas go a long way. Here they pay. The carbonyl group, C=O, is in sugars, proteins, fats, aspirin, nylon and the smell of vanilla, and it does four things only. You will learn the four moves, combine them, and then recognise them in the reactions that keep you alive. The second half does the same for benzene.
 
-**Milestone.** On one large sheet you draw two dozen reactions of carbonyl compounds as combinations of four moves (add to C=O, push out a leaving group, pull a proton from the neighbour carbon, attack with the enolate). Then you predict the order of hydration of formaldehyde, acetaldehyde and acetone and compare it with the measured constants, about 2,000, 1 and 0.001: a factor of more than a million from two methyl groups.
+**Milestone.** On one large sheet you draw two dozen reactions of carbonyl compounds as combinations of four moves (add to C=O, push out a leaving group, pull a proton from the neighbour carbon, attack with the enolate). Then you predict the order of hydration of formaldehyde, acetaldehyde and acetone and compare it with the measured constants, about 2,000, 1.2 and 0.002: a factor of about a million from two methyl groups.
 
 **Chapters.** Part I The four moves. 1 One Group, Four Moves: why does so much chemistry happen at C=O? Its dipole, its π* orbital and the angle of attack; 2 Addition: why does water add to formaldehyde and hardly to acetone? Hydrates, acetals, the ring form of glucose; 3 Nitrogen Meets Carbonyl: how does your eye catch light? Imines, enamines and the bond of retinal to its protein; 4 Carbon and Hydride as Nucleophiles: how do you build a carbon skeleton? Carbon with a metal, hydride and the Wittig idea; 5 Substitution at the Acyl Group: why is an amide patient and an acyl chloride violent? One tetrahedral intermediate and a ladder of leaving groups; 6 The Alpha Carbon: why is this C-H more acidic than that of methane by about forty powers of ten? Enols and enolates; 7 Aldol and Claisen: how do two carbonyl compounds join, and why do cells use the same step? Glycolysis run backwards and the growth of fatty acids; 8 Conjugate Addition: where does the nucleophile go when it has a choice? Hard and soft ends, Michael and Robinson. Part II Aromatic rings. 9 Benzene: why does it refuse to add? The missing 150 kJ/mol of its hydrogenation; 10 Substitution on the Ring: who tells the newcomer where to sit? Directing groups from the stability of one cation; 11 Other Ways to Change a Ring: why does a fluorine leave a ring first? Attack by a pair, diazonium ions as a picture, dyes, side chains. Part III Together. 12 Amines: why does lemon take the smell from fish, and why is a medicine sold as a salt? 13 Sugars: why does honey turn hard after months while a syrup of cut sugar stays clear? Two forms of one ring, the running dial, the bond between two sugars; 14 Peptides and Acyl Transfer in Life: what do aspirin, penicillin and a protease have in common? The amide again, and an acyl group on a serine; 15 The Second Map: which two halves gave this molecule? A synthesis planned on paper, and one reaction from a 2026 paper.
 

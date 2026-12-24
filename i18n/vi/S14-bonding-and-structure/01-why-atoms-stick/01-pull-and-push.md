@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Nguyên tử hydrogen trung hoà về điện. Nó có một dấu cộng và một dấu trừ, cộng lại bằng không. Nguyên tử bên cạnh cũng vậy. Hai vật chẳng có điện tích gì thì sao lại hút nhau?
+Nguyên tử hydrogen trung hoà về điện. Nó có một dấu cộng và một dấu trừ, cộng lại bằng 0. Nguyên tử bên cạnh cũng vậy. Hai vật chẳng có điện tích gì thì sao lại hút nhau?
 
 Vì các điện tích vẫn còn ở đó. Trung hoà không có nghĩa là trống rỗng. Trung hoà nghĩa là có bao nhiêu dấu cộng thì có bấy nhiêu dấu trừ. Khi hai nguyên tử ở gần nhau, mỗi điện tích của nguyên tử này tác dụng lên từng điện tích của nguyên tử kia.
 
