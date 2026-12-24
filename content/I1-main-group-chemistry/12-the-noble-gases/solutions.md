@@ -89,7 +89,7 @@ Mercury is a poison, and its vapour should stay in the glass. So the lamp must n
 
 ::: solution exr:nob-rayleigh-again
 Let $x$ be the share of argon. The mixture weighs
-$$ 2.2990 + x\,(3.278 - 2.2990) = 2.3102, \qquad x = \frac{0.0112}{0.979} = 0.0114. $$
+$$ \qty{2.2990}{} + x\,(\qty{3.278}{} - \qty{2.2990}{}) = \qty{2.3102}{}, \qquad x = \frac{\qty{0.0112}{}}{\qty{0.979}{}} = \qty{0.0114}{}. $$
 The air has $0.934/79.02 = 0.0118$ of argon in its nitrogen and argon together.
 
 Look at how a small gap grew. The two weights differ by half a percent, and the share is more than one percent, because argon is only 1.43 times as heavy as nitrogen. An error of one milligram in a weighing changes $x$ by 0.1 percent. So the globe gives the share to about a tenth.
@@ -162,7 +162,7 @@ $$ -\frac{242760}{420^2}\left(1 - \frac{69}{420}\right) = \qty{-1.15}{kJ/mol}\ \
 Times 21 it gives 24. The full formula gave 23, since the slope becomes flatter on the way.
 
 The bet on krypton with the same distance as oxygen is worse by its electron, 186.2. The bet on xenon is worse by 5.8 and by the loss of the lattice. So the loss may be 180.4, and the lattice may fall to $530.5 - 180.4 = 350.1$. Solve
-$$ \frac{242760}{r}\left(1 - \frac{34.5}{r}\right) = 350.1. $$
+$$ \frac{242760}{r}\left(1 - \frac{\qty{34.5}{}}{r}\right) = \qty{350.1}{}. $$
 By trying, or with the formula for squares, $r = \qty{657}{pm}$. That is 56 percent more than 420. The step from one ion with a single charge to another does not change the distance by so much. So the unknown sizes cannot turn the verdict, and this is worth more than a good guess for one size.
 :::
 
@@ -192,7 +192,7 @@ If $N$ atoms of potassium-40 are left, there were $N \times 2^{t/1.25}$ at the s
 
 ::: solution exr:nob-age-of-a-rock
 For each potassium-40 atom that is left, $2^{t/1.25} - 1$ are gone, and of these 0.107 became argon. So
-$$ R = 0.107\left(2^{t/1.25} - 1\right), \qquad t = 1.25\,\frac{\ln(1 + R/0.107)}{\ln 2}. $$
+$$ R = \qty{0.107}{}\left(2^{t/\qty{1.25}{}} - 1\right), \qquad t = \qty{1.25}{}\,\frac{\ln(1 + R/\qty{0.107}{})}{\ln 2}. $$
 With $R = 0.0500$ it gives $t = 0.69$, with 0.0496 also 0.69, and with 0.0107 it gives 0.17.
 
 The formula has a condition in it: all the argon stayed. Heat opens the crystal, and argon goes. Then the clock starts again, or half of it does. So the 0.17 is not the age of the lava. It is also not surely the age of the fire, for some old argon may have stayed. It says only that the fire is not older than 0.17 billion years, if no argon came in from outside.
