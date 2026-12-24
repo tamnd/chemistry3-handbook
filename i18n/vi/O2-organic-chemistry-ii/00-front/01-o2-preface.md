@@ -14,7 +14,7 @@ Tập này chỉ lấy một nhóm gồm hai nguyên tử, một carbon và mộ
 Bốn động tác của tập này và sáu phản ứng ghép từ chúng. Hãy tìm chỗ của mỗi chữ cái ở bên trái, rồi đọc các từ ở bên phải từ trái sang phải. Tên của các phản ứng thì phần sau của sách mới nói đến.
 :::
 
-Nửa sau của tập nói về các vòng. Hình vẽ của benzene có ba liên kết đôi, thế mà benzene không cư xử như chúng. Bạn sẽ thấy sự bình thản của nó lớn bao nhiêu, tính bằng kilojoule, và thấy một nhóm trên vòng quyết định nhóm tiếp theo vào chỗ nào ra sao. Ở phần cuối, nhóm C=O và cái vòng gặp nitơ, trong các amine, đường, peptide và thuốc.
+Nửa sau của tập nói về các vòng. Hình vẽ của benzene có ba liên kết đôi, thế mà benzene không cư xử như chúng. Bạn sẽ thấy sự bình thản của nó lớn bao nhiêu, tính bằng kilôjun, và thấy một nhóm trên vòng quyết định nhóm tiếp theo vào chỗ nào ra sao. Ở phần cuối, nhóm C=O và cái vòng gặp nitơ, trong các amine, đường, peptide và thuốc.
 
 ## Cuối sách bạn làm được gì
 

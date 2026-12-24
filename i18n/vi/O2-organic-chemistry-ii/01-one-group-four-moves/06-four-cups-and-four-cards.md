@@ -101,7 +101,7 @@ Hãy dành ra nửa giờ. Bạn cần hai tờ giấy cứng, một cái kéo v
 **Việc của bạn.**
 
 1. Trộn các mẩu giấy. Đặt từng mẩu lên thẻ của nó. Có hai mẩu không thuộc về thẻ nào. Đó là hai mẩu nào, và vì sao?
-2. Hãy quay ngược mẩu 11: mẩu nào là đường về của nó, và mẩu ấy nằm trên thẻ nào?
+2. Hãy quay ngược mẩu 11: mẩu nào là lối về của nó, và mẩu ấy nằm trên thẻ nào?
 3. Tìm hai mẩu nối tiếp nhau trong cùng một phản ứng. Viết từ của phản ứng ấy.
 4. Cho các tấm thẻ và các mẩu giấy vào một phong bì, và giữ nó trong sách. Ở Chương 2, bạn lấy chồng A ra và thêm các proton.
 

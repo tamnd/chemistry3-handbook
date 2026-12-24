@@ -130,7 +130,7 @@ Vỏ cam có mùi của limonene, $\ce{C10H16}$. Cây bạc hà lục có mùi c
 Một ion hydroxide ở cách điểm giữa của liên kết C=O trong methanal 3 Å, trên đường kéo dài của liên kết và ở bên phía carbon.
 
 1. Hãy lấy hai điểm có điện tích $\pm 0{,}40\,e$, mỗi điểm cách điểm giữa 0,60 Å. Hãy tính điện trường ở chỗ của ion. Điện trường của một điện tích $q$ ở khoảng cách $r$ là $q/(4\pi\varepsilon_0 r^2)$, và với một điện tích nguyên tố ở cách 1 Å, nó bằng $1{,}44 \times 10^{11}$ V/m.
-2. Ion được lợi bao nhiêu năng lượng khi đi từ rất xa đến chỗ này? Điện thế của một điện tích nguyên tố ở cách 1 Å là 14,4 V. Hãy trả lời bằng kJ/mol. Một volt nhân với một điện tích nguyên tố là 96,5 kJ/mol.
+2. Ion được lợi bao nhiêu năng lượng khi đi từ rất xa đến chỗ này? Điện thế của một điện tích nguyên tố ở cách 1 Å là 14,4 V. Hãy trả lời bằng kJ/mol. Một vôn nhân với một điện tích nguyên tố là 96,5 kJ/mol.
 3. Hãy so nó với năng lượng nhiệt $RT$ ở 25 °C, và với năng lượng của một liên kết hydrogen trong nước, khoảng 20 kJ/mol.
 4. Trong nước, ion chịu tác dụng yếu hơn thế nhiều. Hãy nêu hai lí do.
 :::
