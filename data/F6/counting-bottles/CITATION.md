@@ -13,6 +13,8 @@ References of the book: `richardson1901`, `ladenburg1876` and `dsbloschmidt`.
 - `extract/places.csv`: three substances C6H4Br2 and three substances C6H4(NH2)2 with their melting points and boiling points in degrees Celsius as printed, and for the second set the number of acids from which each one was made.
 - `extract/size.csv`: the numbers of the sum of 1865 as the dictionary prints them.
 
+`SHA256SUMS` also holds the checksums of the page pictures from which the tables were typed. They are not in this folder. `n51` in a name is the number of the picture in the scan at archive.org, and not the printed page number. The file `ladenburg1876.txt` is the text of the scan.
+
 ## Uncertainty
 
 - The papers of Körner, Griess and Loschmidt themselves were not opened. The numbers come from the two reports.
