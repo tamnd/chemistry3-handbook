@@ -8,6 +8,7 @@ year: 2022
 url: https://csl.noaa.gov/assessments/ozone/2022/
 accessed: 2026-12-24
 open: true
-note: "509 pages. Free to read at the NOAA Chemical Sciences Laboratory. Read in parts: the summary for decision makers and the parts on CFC-11."
+note: "509 pages. Free to read at the NOAA Chemical Sciences Laboratory. Read in parts: the summary for decision makers, the parts on CFC-11, and the Twenty Questions and Answers About the Ozone Layer."
 uses:
   E2/01: "The 52 years that CFC-11 stays in the air, and the 45 Gg of it that the world still gave off in 2019."
+  E2/04: "The ozone layer in numbers: where it is, how it fell and how it heals, the lifetimes of the gases, the rise of CFC-11 after 2012, and what is open."

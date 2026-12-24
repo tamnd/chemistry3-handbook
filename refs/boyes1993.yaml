@@ -1,0 +1,16 @@
+key: boyes1993
+type: article
+authors:
+  - "E. Boyes"
+  - "M. Stanisstreet"
+title: "The 'Greenhouse Effect': children's perceptions of causes, consequences and cures"
+journal: International Journal of Science Education
+volume: 15
+number: 5
+year: 1993
+pages: "531-552"
+doi: 10.1080/0950069930150507
+open: false
+note: "The abstract was read, not the paper."
+uses:
+  E2/04: "The wrong idea that the ozone hole warms the earth."

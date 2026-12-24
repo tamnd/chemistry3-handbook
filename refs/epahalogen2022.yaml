@@ -1,0 +1,13 @@
+key: epahalogen2022
+type: dataset
+authors:
+  - "U.S. Environmental Protection Agency"
+title: "Climate Change Indicators: Global Atmospheric Concentrations of Selected Halogenated Gases, 1978 to 2021"
+publisher: U.S. Environmental Protection Agency
+year: 2022
+url: https://www.epa.gov/system/files/other-files/2022-07/ghg-concentrations_fig-4.csv
+accessed: 2026-12-24
+open: true
+note: "The file behind Figure 4, web update of July 2022, was read. It names the network AGAGE and NOAA as its sources."
+uses:
+  E2/04: "CFC-12 and trichloroethane in the air of each year, before and after the treaty."
