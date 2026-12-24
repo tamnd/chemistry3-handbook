@@ -1,0 +1,5 @@
+"$\\mathrm{number\\ of\\ steps}$": "$\\text{số bước}$"
+"all digits kept": "giữ mọi chữ số"
+"rounded to six decimals": "sáu chữ số sau dấu phẩy"
+"The error of the share against the number of steps, both on scales with powers of ten. A straight line falls by ten for each ten times more steps. The points with six decimals follow it from ten to ten thousand steps, where the error is 0.00002. Then they turn and climb: 0.0001 with a hundred thousand steps, 0.15 with a million and 0.59 with two million.": "Sai số của phần còn lại theo số bước, cả hai trên thang luỹ thừa của mười. Một đường thẳng giảm mười lần mỗi khi số bước tăng mười lần. Các chấm có sáu chữ số sau dấu phẩy đi theo nó từ mười đến mười nghìn bước, nơi sai số là 0,00002. Rồi chúng quay lại và leo lên: 0,0001 với một trăm nghìn bước, 0,15 với một triệu và 0,59 với hai triệu."
+"$\\mathrm{error}$": "$\\text{sai số}$"
