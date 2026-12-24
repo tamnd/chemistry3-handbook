@@ -40,14 +40,14 @@ Năm bản ghi, trên trục thường. Tính ra cho cuốn sách này, có nhi�
 
 **Việc của bạn.**
 
-1. **Năm thời gian.** Hãy vẽ logarit tự nhiên của số phần trăm theo thời gian. Đặt một đường thẳng qua mỗi bản ghi, từ $\ln 100$ ở thời điểm không, và đọc $\tau$. Hãy bỏ những gì thấp hơn 8 phần trăm, và nói vì sao.
-2. **Một đường thẳng.** Hãy tính $1/\tau$ và vẽ nó theo $[\mathrm{A}] + [\mathrm{B}]$. Hãy đọc độ dốc và tung độ gốc.
+1. **Năm thời gian.** Hãy vẽ logarit tự nhiên của số phần trăm theo thời gian. Kẻ một vạch thẳng qua mỗi bản ghi, từ $\ln 100$ ở thời điểm không, và đọc $\tau$. Hãy bỏ những gì thấp hơn 8 phần trăm, và nói vì sao.
+2. **Một vạch thẳng.** Hãy tính $1/\tau$ và vẽ nó theo $[\mathrm{A}] + [\mathrm{B}]$. Hãy đọc độ dốc và tung độ gốc.
 3. **Hằng số cân bằng, hai lần.** Một lần từ $k_1/k_{-1}$, và một lần từ các lượng lúc nghỉ, $[\mathrm{C}]/([\mathrm{A}][\mathrm{B}])$. Chúng có khớp nhau không?
 4. **Một cách nhanh.** Chỉ lấy điểm ở 8 µs của mỗi bản ghi. Bạn đi được đến đâu?
 
 :::
 
-**Thêm một câu hỏi, về nước.** Một bản ghi của nước tinh khiết ở 25 °C cho $\tau$ = 36 µs. Chỉ có một hỗn hợp, nên không có đường thẳng nào. Vì sao bạn vẫn lấy được một hằng số tốc độ? Hãy tìm nó.
+**Thêm một câu hỏi, về nước.** Một bản ghi của nước tinh khiết ở 25 °C cho $\tau$ = 36 µs. Chỉ có một hỗn hợp, nên không kẻ được vạch thẳng nào. Vì sao bạn vẫn lấy được một hằng số tốc độ? Hãy tìm nó.
 
 ## So sánh
 

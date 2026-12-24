@@ -22,7 +22,7 @@ Một cuộc trở về như thế trông ra sao? Bạn có thể nghĩ rằng b
 
 ## Gần trạng thái nghỉ, mọi đường cong đều giống nhau {#sec:jum-all-alike}
 
-Gọi $x$ là khoảng cách đến trạng thái nghỉ mới. Tốc độ chung của phản ứng phụ thuộc vào $x$, và ở $x = 0$ nó bằng không, vì trạng thái nghỉ có nghĩa là thế. Vậy đường cong của nó đi qua điểm không ở đó. Bây giờ hãy nhìn một mẩu đường cong nhỏ đến mức bạn không thấy nó cong. Đó là một đường thẳng đi qua điểm không. Mà tốc độ tỉ lệ với khoảng cách thì cho một hàm mũ, bất kể phản ứng có bậc nào.
+Gọi $x$ là khoảng cách đến trạng thái nghỉ mới. Tốc độ chung của phản ứng phụ thuộc vào $x$, và ở $x = 0$ nó bằng 0, vì trạng thái nghỉ có nghĩa là thế. Vậy đường cong của nó đi qua điểm không ở đó. Bây giờ hãy nhìn một mẩu đường cong nhỏ đến mức bạn không thấy nó cong. Đó là một đường thẳng đi qua điểm không. Mà tốc độ tỉ lệ với khoảng cách thì cho một hàm mũ, bất kể phản ứng có bậc nào.
 
 ::: figure fig:jum-same-end-for-each-order {fig=p4-13-same-end-for-each-order width=1}
 Ba phản ứng theo ba định luật khác nhau, trên trục logarit. Ở xa trạng thái nghỉ, mỗi phản ứng đi một đường riêng. Ở gần trạng thái nghỉ, cả ba là những đường thẳng có cùng độ dốc. Kết quả tính toán.
@@ -51,7 +51,7 @@ Bây giờ đến con số. Với $\ce{A + B <=> C}$ thì $\tau$ bằng bao nhi�
 $$ \frac{\mathrm{d}x}{\mathrm{d}t} = -k_1([\mathrm{A}] + x)([\mathrm{B}] + x) + k_{-1}([\mathrm{C}] - x). $$
 
 *Dòng 2. Nhân ra, rồi gom các số hạng cùng loại:*
-$$ \frac{\mathrm{d}x}{\mathrm{d}t} = \underbrace{-k_1[\mathrm{A}][\mathrm{B}] + k_{-1}[\mathrm{C}]}_{\text{bằng không, vì đây là trạng thái nghỉ}} - \left(k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}\right)x - k_1x^2. $$ {#eq:jum-with-the-square}
+$$ \frac{\mathrm{d}x}{\mathrm{d}t} = \underbrace{-k_1[\mathrm{A}][\mathrm{B}] + k_{-1}[\mathrm{C}]}_{\text{bằng 0, vì đây là trạng thái nghỉ}} - \left(k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}\right)x - k_1x^2. $$ {#eq:jum-with-the-square}
 
 *Dòng 3. Bỏ bình phương đi.* Khi $x$ bằng một phần trăm của các lượng thì $x^2$ là một phần trăm của một phần trăm. Còn lại là @eq:jum-small-push với
 $$ \frac{1}{\tau} = k_1([\mathrm{A}] + [\mathrm{B}]) + k_{-1}. $$ {#eq:jum-relaxation}

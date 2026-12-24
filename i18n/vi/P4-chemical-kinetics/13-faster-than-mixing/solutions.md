@@ -30,7 +30,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:the-flash
-1. Dải cao nhất ngay sau chớp rồi về không là dải của chất ẩn. Dải mất một phần trong chớp rồi cứ thấp như thế là chất đầu. Dải bắt đầu từ không rồi lên đến một mức là sản phẩm.
+1. Dải cao nhất ngay sau chớp rồi về không là dải của chất ẩn. Dải mất một phần trong chớp rồi cứ thấp như thế là chất đầu. Dải bắt đầu từ 0 rồi lên đến một mức là sản phẩm.
 2. Mọi màu ở một thời điểm. Phổ cho biết nó là gì. Một màu ở mọi thời điểm cho biết nó đi nhanh thế nào.
 3. Hai phân tử của nó gặp nhau. Số bạn cặp gấp đôi thì mỗi lần chờ còn một nửa. Nếu nó tự rã ra thì thời gian vẫn như cũ.
 4. Chỉ 1 ms. Một đời sống 20 µs dài bằng chính ngọn đèn, còn một đời sống 1 µs đã hết trước khi đèn tắt.
@@ -230,7 +230,7 @@ Những câu trả lời khác cũng có thể đúng. Điều đáng kể là l
 
 *(b)* Một máy dòng dừng. Hai xilanh khởi động nó, và đầu dò cho ánh phát ra ghi theo một đồng hồ điện tử. 20 ms dài hơn nhiều so với thời gian chết khoảng 1 ms. Hãy hỏi mỗi lần bắn dùng bao nhiêu chất. Một miligam phải đủ cho năm lần bắn hoặc hơn, ở nhiều nồng độ.
 
-*(c)* Một cú đẩy nhỏ, chẳng hạn một cú nhảy nhiệt độ. Hỗn hợp đã ở trạng thái nghỉ, và đó đúng là điều phương pháp này muốn. Hãy hỏi nhiệt của phản ứng. Nếu nó bằng không, hãy hỏi độ thay đổi thể tích.
+*(c)* Một cú đẩy nhỏ, chẳng hạn một cú nhảy nhiệt độ. Hỗn hợp đã ở trạng thái nghỉ, và đó đúng là điều phương pháp này muốn. Hãy hỏi nhiệt của phản ứng. Nếu nó bằng 0, hãy hỏi độ thay đổi thể tích.
 
 *(d)* Một chùm bơm và một chùm dò ngắn hơn 1 ps nhiều, cùng một chiếc gương trên đường ray. Chớp thứ nhất khởi động nó, và quãng đường của chớp thứ hai là đồng hồ. Hãy hỏi phân tử mở một nửa hấp thụ ở màu nào, hoặc lấy một chùm dò có nhiều màu.
 :::

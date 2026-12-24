@@ -39,7 +39,7 @@ Phương pháp nào với tới thời gian nào. Các thanh đã làm tròn, v�
 
 ## Dòng chảy là đồng hồ {#sec:jum-stream-is-the-clock}
 
-Năm 1923, Hamilton Hartridge và Francis Roughton có một ý hay. Hãy ép hai chất lỏng qua hai lỗ nhỏ vào cùng một ống, mạnh đến mức chúng trộn vào nhau ngay lập tức. Hỗn hợp chạy dọc theo ống, và *nó vừa chạy vừa phản ứng*. Cách bộ trộn một centimét, nó già hơn một chút so với lúc ở bộ trộn. Cách hai centimét, nó già gấp đôi. Mỗi chỗ trong ống có một tuổi riêng, và giữ tuổi ấy chừng nào dòng còn chảy [@eigen1967].
+Năm 1923, Hamilton Hartridge và Francis Roughton có một ý hay. Hãy ép hai chất lỏng qua hai lỗ nhỏ vào cùng một ống, mạnh đến mức chúng trộn vào nhau ngay lập tức. Hỗn hợp chạy dọc theo ống, và *nó vừa chạy vừa phản ứng*. Cách bộ trộn một xentimét, nó già hơn một chút so với lúc ở bộ trộn. Cách hai xentimét, nó già gấp đôi. Mỗi chỗ trong ống có một tuổi riêng, và giữ tuổi ấy chừng nào dòng còn chảy [@eigen1967].
 
 ::: figure fig:jum-jet-meets-jet {fig=p4-13-jet-meets-jet width=1}
 Hai dòng gặp nhau trong một bộ trộn rồi chạy tiếp trong một ống, 10 m mỗi giây. Các dấu trên ống là chiều dài, và những con số bên dưới là tuổi. Màu nhạt dần dọc theo ống và đứng yên theo thời gian. Hình vẽ minh hoạ.
@@ -47,7 +47,7 @@ Hai dòng gặp nhau trong một bộ trộn rồi chạy tiếp trong một ố
 
 Hãy xem điều này làm được gì. Mỗi mẩu chất lỏng thì nhanh. Nhưng *chỗ nhìn* đứng yên, và bạn có thể nhìn vào đó bao lâu tuỳ thích. Một con mắt chậm và một dụng cụ chậm là đủ. Cái phải nhanh là máy bơm.
 
-::: example ex:jum-flow (Từ một centimét đến một miligiây)
+::: example ex:jum-flow (Từ một xentimét đến một miligiây)
 Một dòng chảy với 10 m/s. Cách bộ trộn 1,0 cm, hỗn hợp bao nhiêu tuổi?
 $$ t = \frac{d}{v} = \frac{\qty{0.010}{m}}{\qty{10}{m/s}} = \qty{1.0e-3}{s}. $$
 Ở 1 cm, 2 cm và 5 cm, bạn thấy phản ứng sau 1, 2 và 5 ms. Nếu ở đó bạn thấy còn 80, 64 và 33 phần trăm lượng ban đầu thì mỗi miligiây ứng với $\ln 0{,}80 = -0{,}223$, và $k$ = 223 mỗi giây. Chu kì bán huỷ là 3,1 ms. Không ai bấm được đồng hồ nhanh như thế.
