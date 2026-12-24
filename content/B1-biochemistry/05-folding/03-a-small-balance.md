@@ -20,7 +20,7 @@ Look at the two numbers. *They are nearly the same.* We cannot even say from thi
 The balance of ribonuclease at 25 °C. The two long bars are our rough estimates, and each may be wrong by a hundred kilojoules or more. The short bar is measured.
 :::
 
-The rest has been measured. For ribonuclease at 25 °C it is about **42 kJ/mol** (computed by us from the melting data of @klink2000). Collections of data on many proteins show the same size, about 40 kJ/mol [@manrubia2021]. So the nearest answer to the question at the start is *40 kJ*. That is the size of two or three hydrogen bonds, for a molecule with about 1900 atoms.
+The rest has been measured. For ribonuclease at 25 °C it is about *42 kJ/mol* (computed by us from the melting data of @klink2000). Collections of data on many proteins show the same size, about 40 kJ/mol [@manrubia2021]. So the nearest answer to the question at the start is *40 kJ*. That is the size of two or three hydrogen bonds, for a molecule with about 1900 atoms.
 
 ## Oily inside {#sec:fld-inside}
 

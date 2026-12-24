@@ -42,7 +42,7 @@ A straight chain has 0.364 nm for each residue (@sec:pep-ruler). With 385 residu
 *Check.* The folded ball is 5 nm across and has 8.9 nm from middle to middle, so about 4 nm of water lie between two balls. That is enough to slide.
 :::
 
-So the balls have room, and the open chains have not. A chain that opens lies across the places of many neighbours, and these are opening too. Their oily side chains are now in the water. What do oily things in water do? They come together. This time the partner is often on *another* chain. Strands of different chains lie down side by side as well, and make sheets. In hot egg white some S-S bridges change their partners too, and then two chains are really bonded [@akkouche2012].
+So the balls have room, and the open chains have not. A chain that opens lies across the places of many neighbours, and these are opening too. Their oily side chains are now in the water. What do oily things in water do? They come together. This time the partner is often on *another* chain. Strands of different chains lie down side by side as well, and make sheets. In hot egg white some S-S bridges change their partners too, and then a covalent bond joins two chains [@akkouche2012].
 
 The end is a net that goes through the whole pan (@fig:fld-field-stick). The net holds the water, and so the white is firm and still 90 % water. Its lumps are as large as the waves of light and larger. They throw the light to all sides, and what throws all colours to all sides looks white, as milk and clouds do.
 

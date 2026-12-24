@@ -47,7 +47,7 @@ Do your own work first.
 
 *Water.* The egg white stays clear for the most part. You see threads in it, because egg white is not one liquid of the same thickness everywhere. Perhaps you also see a thin cloud. Egg white has some proteins of the group of *globulins*, and these do not dissolve in pure water. They need a little salt [@wikipediaglobulin2026]. A raw egg has its own salt, and you have diluted it.
 
-*Salt water.* We expect the clearest of the three glasses. So here salt keeps proteins in the water, and it does not turn them white. That fits with @sec:fld-three-ways: salt alone does not open a ball. It is a surprise only for a person who has read that "salt makes protein fall out". That happens too, but it needs far more salt.
+*Salt water.* We expect the clearest of the three glasses. So here salt keeps proteins in the water, and it does not turn them white. That fits with @sec:fld-three-ways: salt by itself does not open a ball. It is a surprise only for a person who has read that "salt makes protein fall out". That happens too, but it needs far more salt.
 
 *Vinegar.* We expect white flakes or a white skin within some minutes, and more of it after an hour. The acid gives protons to the COO⁻ groups. Many balls open, and their chains stick. It is softer than cooked egg, because fewer chains take part.
 
@@ -59,6 +59,6 @@ Do your own work first.
 
 It shows that heat is not needed to turn egg white white. It shows that two kitchen substances, salt and acid, do different things to the same protein.
 
-It does *not* show single chains that open. You see only the second act, the sticking. That the chains opened before is known from other experiments. And if a glass stays clear, this does not prove that all its proteins are folded. A loose chain that is alone throws no light.
+It does *not* show single chains that open. You see only the second act, the sticking. That the chains opened before is known from other experiments. And if a glass stays clear, this does not prove that all its proteins are folded. A loose chain with no neighbour throws no light.
 
 If you want to go on, change *one* thing: one teaspoon of vinegar and two of water in place of three of vinegar. Do you get more white, less, or the same? Nobody has written down a result for this page yet.

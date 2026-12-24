@@ -18,7 +18,7 @@ Ribonuclease from the file 7RSA. The path of the chain with its four bridges in 
 
 The group did the following. We tell it as history, and it is no recipe. Follow it in @fig:fld-anfinsen.
 
-*First they opened the protein.* A lot of urea in the water weakens the holds inside the ball. A second substance, a *thiol*, brings electrons and turns each S-S into two SH. What is left is a loose chain with eight free SH groups. It does no work at all.
+*First they opened the protein.* Much urea in the water weakens the holds inside the ball. A second substance, a *thiol*, brings electrons and turns each S-S into two SH. What is left is a loose chain with eight free SH groups. It does no work at all.
 
 *Then they took both substances away.* In the air the SH groups slowly close to bridges again. After some hours the protein did its work again, and no test could tell it from the native one [@anfinsen1972].
 
@@ -46,7 +46,7 @@ What did they measure? The protein that had closed in urea did about 1 percent o
 Eight cysteines, four bridges. The first one has seven partners to choose from, the next one five, then three, then one. One path in 105 is the native one, with the thick line.
 :::
 
-And now the most beautiful part. They took the urea away and added a trace of the thiol. The thiol does not know the right pairs. It only opens a bridge now and then, so that the two SH groups can choose again. In some hours the scrambled protein turned into the native one, with all its work [@anfinsen1972]. From 104 wrong ways and one right way, *all chains went to the same one*. A wrong bridge can open and close again. A right one sits inside a firm shape, where the thiol hardly reaches it. So the bridges were not leading. They followed.
+And now the most beautiful part. They took the urea away and added a trace of the thiol. The thiol does not choose the right pairs. It only opens a bridge now and then, so that the two SH groups can choose again. In some hours the scrambled protein turned into the native one, with all its work [@anfinsen1972]. From 104 wrong ways and one right way, *all chains went to the same one*. A wrong bridge can open and close again. A right one sits inside a firm shape, where the thiol hardly reaches it. So the bridges were not leading. They followed.
 
 ::: figure fig:fld-activity {fig=b1-05-activity-that-returns width=0.9}
 The work of ribonuclease after four treatments, as a share of the native protein. The values are the ones that Anfinsen gives in his lecture. The dashed line is pure chance, 1 in 105.

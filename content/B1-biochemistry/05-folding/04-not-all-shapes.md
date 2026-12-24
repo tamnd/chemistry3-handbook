@@ -42,13 +42,13 @@ The walls are not smooth. There are pits at the side: shapes with some wrong con
 
 A real chain has too many shapes for a list. So take a toy. Put six beads on squared paper, each bead on a corner of the squares, and each one next to the bead before. Two beads cannot have the same place. How many shapes are there? If we count a shape and its mirror image once, and do not count the turned ones, there are 36.
 
-Now give the beads letters. Beads 1, 4 and 6 are oily, the others polar. Two oily beads that lie side by side and are not neighbours in the chain make a *contact*. Look at all the 36 shapes in @fig:fld-lattice. 28 have no contact, 7 have one, and **a single one has two**. This toy has a native state, and the letters have chosen it.
+Now give the beads letters. Beads 1, 4 and 6 are oily, the others polar. Two oily beads that lie side by side and are not neighbours in the chain make a *contact*. Look at all the 36 shapes in @fig:fld-lattice. 28 have no contact, 7 have one, and *a single one has two*. This toy has a native state, and the letters have chosen it.
 
 ::: figure fig:fld-lattice {fig=b1-05-little-lattice-chain width=1}
 All 36 shapes of a chain of six beads on squares. The oily beads are ochre. The thick frame marks the only shape with two contacts.
 :::
 
-Let each contact be worth 10 kJ/mol, as one square nanometre of oily surface is. Then at 25 °C the best shape alone has 88 percent of the chains, and the other 35 shapes share the rest. At 100 °C it has 76 percent. You can see here what was hidden in the formulas of the last section: *one* good shape stands against *many* poor ones, and heat gives weight to the many.
+Let each contact be worth 10 kJ/mol, as one square nanometre of oily surface is. Then at 25 °C the best shape has 88 percent of the chains, and the other 35 shapes share the rest. At 100 °C it has 76 percent. You can see here what was hidden in the formulas of the last section: *one* good shape stands against *many* poor ones, and heat gives weight to the many.
 
 The toy also shows how fast the count grows. For 4, 6, 8, 10 and 12 beads there are 5, 36, 272, 2034 and 15,037 shapes. Each new bead gives nearly three times as many.
 
