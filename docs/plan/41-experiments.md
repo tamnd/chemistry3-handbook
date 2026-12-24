@@ -58,7 +58,7 @@ Each data set has a fetch script, checksums, a licence and a citation in `data/<
 | --- | --- | --- |
 | P2, P4 | Rates of historic and modern reactions, with temperature | The original papers, typed by two people and compared |
 | P3 | Vapour pressures, heat capacities, enthalpies | NIST Chemistry WebBook and other tables, within their terms |
-| P5 | Infrared and rotational lines of small molecules | HITRAN and the NIST databases, within their terms |
+| P5 | Infrared bands of gases, iodine vapour, Raman lines, heat light of the Earth, constants of small molecules | Infrared library of the US EPA (1992), MPI-Mainz atlas, Rasetti (1929), PREFIRE mission, NIST Chemistry WebBook, within their terms |
 | A2 | ¹H and ¹³C NMR, infrared and mass spectra of unknowns | NMRShiftDB, MassBank |
 | A6, M2 | Crystal structures | Crystallography Open Database |
 | B1, B9 | Protein structures | Protein Data Bank, AlphaFold Database |
