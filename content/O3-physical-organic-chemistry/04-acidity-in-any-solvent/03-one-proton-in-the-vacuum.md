@@ -51,7 +51,7 @@ An anion in a liquid can lean on its neighbours. In the gas it has only itself.
 Methoxide and the anion of *tert*-butanol in the gas. The minus pushes the electron clouds of the C−H and C−C bonds a little away from itself. The more clouds are near, the more they give way together, and the lower lies the anion.
 :::
 
-The minus on the oxygen atom pushes at all the electron clouds around it. They give way a little, and their far sides become richer. In this way each group near the charge takes a part of the strain. How easily a cloud gives way is its [[polarizability]], and a big group has more of it than a small one (@fig:sup-bigger). A hydrogen atom has almost none. So the anion of *tert*-butanol, with three methyl groups, is better off than methoxide, and that of water, with one hydrogen atom, is worst off.
+The minus on the oxygen atom pushes at all the electron clouds around it. They give way a little, and their far sides become richer. In this way each group near the charge takes a part of the strain. How easily a cloud gives way is its polarizability (you meet the word again in Q1), and a big group has more of it than a small one (@fig:sup-bigger). A hydrogen atom has almost none. So the anion of *tert*-butanol, with three methyl groups, is better off than methoxide, and that of water, with one hydrogen atom, is worst off.
 
 The minus on the anion of toluene sits on carbon, which is a bad place for it. But it spreads into the ring, and the ring is big and soft. Together this brings toluene level with methanol.
 

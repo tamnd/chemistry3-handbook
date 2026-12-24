@@ -60,7 +60,7 @@ The middle term, 1312 kJ/mol, is the same for each acid in the world. What diffe
 All numbers but the last column are in kJ/mol. The sums and the measured values agree to within 1 kJ/mol. This is how the ladder of Section 4.3 gets its feet on the ground.
 
 ::: figure fig:sup-costs {fig=o3-04-three-costs-of-an-acid width=1}
-Three costs of four acids, each measured from hydrogen iodide. The bond makes HF weak. The electron helps it a little. Water helps it much more, and still not enough.
+Three costs of four acids, each measured from hydrogen iodide. The bond makes HF weak. The electron helps it a little. Water helps it much more, and still not enough. The three bars of HF add up to 80 kJ/mol and not to 77, because the first two are heats and the third is a Gibbs energy.
 :::
 
 Many people say that HF is weak *because fluorine holds on so tightly*, or that HF should be strong *because fluorine is so greedy*. The columns tell you what each argument is worth. The electron goes to fluorine and to iodine at nearly the same gain, 328 and 295. The bond differs by 272. So in the gas HF is far behind HI, by 236 kJ/mol of Gibbs energy. Then comes the water. It holds the small fluoride ion much better than the big iodide ion, and it gives 159 back. What is left is 77 kJ/mol, and that is 13.5 units: 3.2 against −10.3. P2 showed the bond (@ex:pro-hf-hi). Now you know the other two.
@@ -78,7 +78,7 @@ The first water at hydroxide sets 113 kJ/mol free, more than four times as much 
 So the great part of the help comes from the first handful of molecules. You can hold such an ion in your hand in the web edition (@fig:sup-shell).
 
 ::: figure fig:sup-shell {fig=o3-04-solvent-shell-turn width=1 interactive=solvent-shell-turn}
-Methoxide with three water molecules. Each of them points one hydrogen atom at the oxygen atom with the minus. The model was built by hand, with a distance of 1.7 Å between H and O. Turn it and look for the side where a fourth one would find room.
+Methoxide with three water molecules. Each of them points one hydrogen atom at the oxygen atom with the minus. The model was built by hand, with a distance of 1.7 Å between H and O. Turn it and look for the side where a fourth one would find room. In the web edition you can add that one, or take all of them away.
 :::
 
 ::: pitfall pit:sup-not-one-ion (What the cycle cannot tell)

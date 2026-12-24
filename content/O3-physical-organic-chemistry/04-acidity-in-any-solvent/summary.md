@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-What did the water do? It held the small anion well and the big one badly, and so it turned the order of the alcohols upside down. The molecules had nothing to do with it. @fig:sup-summary has one acid in its three places.
+What did the water do? It held the small anion well and the big one badly, and so it turned the order of the alcohols upside down. The molecules had nothing to do with it. @fig:sup-summary has four acids in their three places.
 
 ::: figure fig:sup-summary {fig=o3-04-summary-three-places width=1}
 Four acids, three places, twelve numbers. Read a row, and you see one molecule. Read a column, and you see what a place does to all of them.

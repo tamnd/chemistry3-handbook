@@ -56,7 +56,7 @@ Go back to the table. Methanol moves by 13.5 units, and that is 77 kJ/mol. Model
 (What about the proton? It also changes its host, from water to DMSO. But it does so in every row, by the same amount. So it cannot make one row different from the next.)
 
 ::: figure fig:sup-spread {fig=o3-04-spread-anion-loses-less width=1}
-Where the minus sits in methoxide, in phenoxide and in the anion of cyclopentadiene. The stronger the red, the more of the minus. A charge that is spread over many atoms gives each water molecule only a little to hold.
+Where the minus sits in methoxide, in phenoxide and in the anion of cyclopentadiene. The stronger the red, the more of the minus. A charge that is spread over many atoms gives each water molecule only a little to hold. The shares come from a small count by Hückel's method, not from a measurement.
 :::
 
 You know from O1 that a spread charge makes a good acid (@sec:whe-share-and-pull). Now you see the other side of it. An anion whose charge is spread inside the molecule gets less from the solvent, and so it loses less when the solvent changes. 4-Nitrophenol and phenol differ by 2.8 units in water and by 7.2 in DMSO. The nitro group is the same. In water both anions are helped from outside, and that covers up a good part of what the group does inside.
@@ -74,7 +74,7 @@ Methanol shifts by 13.5 units, or 77.1 kJ/mol. Phenol shifts by 8.0 units, or 45
 In the web edition you can walk through the acids one by one (@fig:sup-two-scales).
 
 ::: figure fig:sup-two-scales {fig=o3-04-two-scales-slider width=1 interactive=two-scales-slider}
-One acid at a time. On the left its anion, and on the right its place on the two rulers. Watch the length of the slanted line: it is what the anion loses. In the printed book you see phenol. All acids together are in @fig:sup-water-dmso.
+One acid at a time. On the left you see what stays when the proton is gone, for nine of the eleven acids an anion. On the right is its place on the two rulers. The slanted line shows what the anion loses. In the printed book you see phenol. All acids together are in @fig:sup-water-dmso.
 :::
 
 ## Choose a base {#sec:sup-choose}

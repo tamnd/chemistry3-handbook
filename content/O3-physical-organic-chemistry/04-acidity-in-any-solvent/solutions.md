@@ -87,7 +87,7 @@ title: Solutions
 *(d)* *What one sees:* a clear liquid both times. *The particles:* in water the ion has water molecules around its oxygen atom, each with one hydrogen atom turned to it. Most of the ions have taken a proton back from the water. In DMSO no hydrogen bond holds the oxygen atom, and the methyl groups of the solvent lie loosely around the ion. *The symbols:* $\ce{CH3COCH2^-(aq)}$ and $\ce{CH3COCH2^-(DMSO)}$. If your two drawings differ only in the names of the molecules, look once more at which end of the solvent points to the ion.
 :::
 
-::: solution exr:sup-missing-side
+:::: solution exr:sup-missing-side
 *(a)* The lower way costs $5.71 \times (-7.3) = -41.7$ kJ/mol. So the missing side is $-41.7 - 1372.8 = -1414.5$ kJ/mol.
 
 *(b)* $5.71 \times (-9.8) = -55.9$, and $-55.9 - 1331.8 = -1387.7$ kJ/mol.
@@ -95,11 +95,11 @@ title: Solutions
 *(c)* By $1414.5 - 1387.7 = 27$ kJ/mol. The proton has dropped out. We left out the difference between the whole molecules HCl and HBr in water. Both are neutral and small, so it should be a few kJ/mol at most. And −7.3 and −9.8 are not measured in water, so one unit of doubt adds 6 kJ/mol.
 
 *(d)* None of them. The first two contain the proton as well as the anion. The third is a difference of two ions. It may stand in a table with the title "chloride against bromide". The finished cycle is @fig:sup-answer-missing.
-:::
 
 ::: figure fig:sup-answer-missing {fig=o3-04-answer-missing-side width=1}
 The cycle for hydrogen chloride with all its numbers. Go round it once: the sum is zero.
 :::
+::::
 
 ::: solution exr:sup-mixed-sum
 *(a)* 4.76 is from water, 22.6 from DMSO.
