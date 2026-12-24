@@ -1,0 +1,16 @@
+key: phillips2020
+type: article
+authors: [Maile T. Phillips, Katharine A. Owers, Bryan T. Grenfell, Virginia E. Pitzer]
+title: "Changes in historical typhoid transmission across 16 U.S. cities, 1889-1931: Quantifying the impact of investments in water and sewer infrastructures"
+journal: PLOS Neglected Tropical Diseases
+volume: 14
+number: 3
+year: 2020
+pages: "e0008048"
+doi: 10.1371/journal.pntd.0008048
+url: https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0008048
+accessed: 2026-12-23
+open: true
+note: "The text and the data files were read. The deaths from typhoid of Pittsburgh and Milwaukee for each year come from the files. Licence CC BY 4.0."
+uses:
+  I1/11: "The deaths in two cities, and the finding that money for water and money for sewers cannot be told apart."

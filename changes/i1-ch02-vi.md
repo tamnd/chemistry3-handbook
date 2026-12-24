@@ -1,0 +1,2 @@
+- Added: Chapter 2 of I1, "Why Salts Have Their Formulas", in Vietnamese, with the Vietnamese labels of 48 figures.
+- Changed: I1 Chapter 2, 15 displayed equations write their numbers with `\qty`, and two labels of figures stand further from their neighbours. The values are the same.

@@ -1,0 +1,48 @@
+# A2, chapter 12. (S)-2-Bromobutane along the bond from the CH2 group to the centre. The order of the groups with the clock is that of
+# structures/2-bromobutane-s.yaml, computed in the still picture figs/A2/a2-12-ch2-beside-a-centre.py: behind Br, CH3, H, and in front
+# Ha, Hb, CH3. The angles are counted with the clock from Br.
+inputs:
+  - key: turn
+    label: {en: "Turn the front, degrees", vi: "Xoay phía trước, độ"}
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+readout:
+  - key: ha
+    label: {en: "H a, degrees from Br", vi: "H a, số độ tính từ Br"}
+    unit: ""
+    digits: 0
+  - key: hb
+    label: {en: "H b, degrees from Br", vi: "H b, số độ tính từ Br"}
+    unit: ""
+    digits: 0
+  - key: me
+    label: {en: "CH3 of the front, degrees from Br", vi: "CH3 phía trước, số độ tính từ Br"}
+    unit: ""
+    digits: 0
+say:
+  ha:
+    en: "H<sub>a</sub> is in the gap between Br and CH<sub>3</sub>. The front CH<sub>3</sub> stands between H and Br."
+    vi: "H<sub>a</sub> ở trong khe giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa H và Br."
+  hb:
+    en: "H<sub>b</sub> is in the gap between Br and CH<sub>3</sub>. The front CH<sub>3</sub> stands between CH<sub>3</sub> and H: other company."
+    vi: "H<sub>b</sub> ở trong khe giữa Br và CH<sub>3</sub>. Nhóm CH<sub>3</sub> phía trước đứng giữa CH<sub>3</sub> và H: bạn đồng hành đã khác."
+  me:
+    en: "The front CH<sub>3</sub> is in the gap between Br and CH<sub>3</sub>."
+    vi: "Nhóm CH<sub>3</sub> phía trước ở trong khe giữa Br và CH<sub>3</sub>."
+  over:
+    en: "Each group of the front covers one behind it. The molecule stays here for a short time only."
+    vi: "Mỗi nhóm phía trước che một nhóm phía sau. Phân tử chỉ ở vị trí này trong thời gian ngắn."
+  between:
+    en: "On the way from one position to the next."
+    vi: "Đang trên đường từ vị trí này sang vị trí kế tiếp."
+checks:
+  - in: {turn: 0}
+    out: {ha: 60, hb: 180, me: 300, say: ha}
+  - in: {turn: 240}
+    out: {ha: 300, hb: 60, me: 180, say: hb}
+  - in: {turn: 120}
+    out: {ha: 180, hb: 300, me: 60, say: me}
+  - in: {turn: 180}
+    out: {ha: 240, hb: 0, me: 120, say: over}

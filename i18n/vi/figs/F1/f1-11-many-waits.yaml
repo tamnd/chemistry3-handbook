@@ -1,0 +1,7 @@
+"$\\text{distance from the mean, in } \\sigma$": "$\\text{cách trung bình mấy } \\sigma$"
+"1 wait": "1 lần đợi"
+"3 waits": "3 lần đợi"
+"10 waits": "10 lần đợi"
+"50 waits": "50 lần đợi"
+"the bell (dashed)": "hình chuông (nét đứt)"
+"Five curves against the distance from the mean in units of the spread. The curve for one wait jumps up at minus 1 and falls to the right. The curve for 3 waits is a lopsided hill, the one for 10 is nearly even, and the one for 50 is close to the dashed bell.": "Năm đường cong theo khoảng cách đến trung bình, tính bằng độ phân tán. Đường của một lần đợi nhảy lên ở trừ 1 rồi giảm về bên phải. Đường của 3 lần đợi là một quả đồi lệch, đường của 10 lần gần cân đối, và đường của 50 lần sát với hình chuông nét đứt."

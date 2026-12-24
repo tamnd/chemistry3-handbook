@@ -10,3 +10,5 @@ pages: 541-552
 doi: 10.1098/rspa.1951.0048
 open: false
 note: "Orbitals as sums of given functions, with a matrix that depends on its own solution. We read the abstract."
+uses:
+  Q1/13: "The equation of the orbitals, found at the same time as by Roothaan."

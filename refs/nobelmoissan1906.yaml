@@ -1,0 +1,12 @@
+key: nobelmoissan1906
+type: web
+title: "The Nobel Prize in Chemistry 1906: Award ceremony speech"
+publisher: Nobel Prize Outreach
+year: 1906
+url: https://www.nobelprize.org/prizes/chemistry/1906/ceremony-speech/
+accessed: 2026-12-23
+open: true
+note: "The speech for Henri Moissan. It calls fluorine a savage beast among the elements."
+uses:
+  I1/11: "The words about fluorine in the opening."
+  F6/05: The year 1886 of fluorine.

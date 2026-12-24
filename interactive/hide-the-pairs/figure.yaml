@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 3
   - key: show
-    label: {en: "Show the lone pairs (0 or 1)", vi: "Hiện các cặp electron tự do (0 hoặc 1)"}
+    label: {en: "Show the lone pairs (0 or 1)", vi: "Hiện các cặp riêng (0 hoặc 1)"}
     min: 0
     max: 1
     step: 1
@@ -32,7 +32,7 @@ readout:
     unit: ""
     digits: 0
   - key: pairs
-    label: {en: "Lone pairs at the middle", vi: "Số cặp electron tự do ở nguyên tử giữa"}
+    label: {en: "Lone pairs at the middle", vi: "Số cặp riêng ở nguyên tử giữa"}
     unit: ""
     digits: 0
   - key: angle
@@ -42,19 +42,19 @@ readout:
 say:
   methane:
     en: "Methane has no lone pair. Hidden or shown, you see the same thing: a tetrahedron."
-    vi: "Methane không có cặp electron tự do. Ẩn hay hiện, bạn đều thấy như nhau: một tứ diện."
+    vi: "Methane không có cặp riêng. Ẩn hay hiện, bạn đều thấy như nhau: một tứ diện."
   ammonia0:
     en: "You see only the atoms: a low pyramid. Why do the three H not lie in one plane with N? Set the lone pairs to 1."
-    vi: "Bạn chỉ thấy các nguyên tử: một hình tháp thấp. Vì sao ba H không nằm cùng mặt phẳng với N? Hãy đặt cặp electron tự do thành 1."
+    vi: "Bạn chỉ thấy các nguyên tử: một hình chóp thấp. Vì sao ba H không nằm cùng mặt phẳng với N? Hãy đặt cặp riêng thành 1."
   ammonia1:
     en: "Four groups in the directions of a tetrahedron. One of them is a lone pair, and it pushes the three bonds down."
-    vi: "Bốn nhóm theo các hướng của một tứ diện. Một nhóm là cặp electron tự do, và nó đẩy ba liên kết xuống."
+    vi: "Bốn nhóm theo các hướng của một tứ diện. Một nhóm là cặp riêng, và nó đẩy ba liên kết xuống."
   water0:
     en: "You see only the atoms: a bent molecule. Why is it not straight? Set the lone pairs to 1."
-    vi: "Bạn chỉ thấy các nguyên tử: một phân tử gấp khúc. Vì sao nó không thẳng? Hãy đặt cặp electron tự do thành 1."
+    vi: "Bạn chỉ thấy các nguyên tử: một phân tử gãy khúc. Vì sao nó không thẳng? Hãy đặt cặp riêng thành 1."
   water1:
     en: "Four groups again. Two of them are lone pairs. Turn the molecule: one pair is in front, and one is at the back."
-    vi: "Lại là bốn nhóm. Hai nhóm là cặp electron tự do. Hãy xoay phân tử: một cặp ở phía trước, một cặp ở phía sau."
+    vi: "Lại là bốn nhóm. Hai nhóm là cặp riêng. Hãy xoay phân tử: một cặp ở phía trước, một cặp ở phía sau."
 # The measured angles are those of the NIST collection: 109.5 (its cosine is -1/3), 106.7 and 104.5 degrees.
 checks:
   - in: {n: 1, show: 0}

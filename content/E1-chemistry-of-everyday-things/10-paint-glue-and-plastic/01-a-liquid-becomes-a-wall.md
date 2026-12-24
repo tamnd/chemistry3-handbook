@@ -84,9 +84,9 @@ How much wall do you get out of a can? The can promises that ten litres are enou
 
 ::: example ex:glu-wall (Ten litres on a hundred square metres)
 Ten litres are $0.010\ \text{m}^3$. They are spread on $100\ \text{m}^2$. The thickness is volume divided by area:
-$$ \frac{0.010\ \text{m}^3}{100\ \text{m}^2} = 0.00010\ \text{m} = 0.10\ \text{mm}. $$
+$$ \frac{\qty{0.010}{m^3}}{\qty{100}{m^2}} = \qty{0.00010}{m} = \qty{0.10}{mm}. $$
 This is the wet film. In our paint 40 percent of the volume is solid and stays. The dry film has
-$$ 0.40 \times 0.10\ \text{mm} = 0.040\ \text{mm}. $$
+$$ \qty{0.40}{} \times \qty{0.10}{mm} = \qty{0.040}{mm}. $$
 That is 40 µm. A hair from your head is 60 to 80 µm wide [@bionumbershair2026]. So one coat of paint is about half as thick as a hair, and you see it as a *wall*.
 :::
 

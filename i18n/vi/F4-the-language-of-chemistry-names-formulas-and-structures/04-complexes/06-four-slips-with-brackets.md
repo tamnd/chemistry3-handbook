@@ -17,7 +17,7 @@ Nó cho năm: bốn $\ce{K+}$ và một $\ce{[Fe(CN)6]^4-}$. Hai là số loại
 Một đơn vị công thức $\ce{K4[Fe(CN)6]}$ trong nước, đếm theo ba cách. Mỗi ô có cùng mười bảy nguyên tử. Chỉ ô thứ nhất cho thấy điều xảy ra: sáu carbon giữ lấy sắt, và mỗi carbon giữ nitơ của nó. Sắt, carbon và nitơ rời nhau ở ô cuối không ghi điện tích, vì sự vỡ như thế không xảy ra.
 :::
 
-Chúng tôi không tìm thấy nghiên cứu nào hỏi câu này về một phức chất. Có một nghiên cứu về những ion bạn đã biết từ Chương 3. Ở bang Tennessee (Hoa Kì), 105 sinh viên viết phương trình cho calcium carbonate và nước. Ở bài của 32 người, ion carbonate vỡ thành các mảnh nhỏ hơn, và 8 người làm như vậy với ion sulfate của potassium sulfate [@naah2012, Table 3]. Vậy hãy tìm nhóm nguyên tử ở lại với nhau, và đếm nó là một.
+Chúng tôi không tìm thấy nghiên cứu nào hỏi câu này về một phức chất. Có một nghiên cứu về những ion bạn đã biết từ Chương 3. Ở bang Tennessee (Hoa Kỳ), 105 sinh viên viết phương trình cho calcium carbonate và nước. Ở bài của 32 người, ion carbonate vỡ thành các mảnh nhỏ hơn, và 8 người làm như vậy với ion sulfate của potassium sulfate [@naah2012, Table 3]. Vậy hãy tìm nhóm nguyên tử ở lại với nhau, và đếm nó là một.
 :::
 
 ::: misconception mis:cpx-numeral-is-charge (Số La Mã không phải là điện tích của ion)

@@ -1,0 +1,50 @@
+# A2, chapter 4. The ion of butanal folded into its ring of six, in three steps, to turn. The places are a model: a folded butanal molecule with the
+# force field MMFF94 of RDKit 2026.09.3 (seed 1, the hydrogen atom held near the oxygen atom). For the second and third step only the hydrogen atom and
+# the leaving half are moved, and no step was computed for the ion. The still picture is figs/A2/a2-04-six-atoms-in-a-ring.py.
+uses: space
+inputs:
+  - key: step
+    label: {en: "Step: 0 before, 1 the jump, 2 the break", vi: "Bước: 0 trước, 1 nhảy, 2 đứt"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 4
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -88
+    max: 88
+    step: 4
+    start: 12
+readout:
+  - key: oh
+    label: {en: "From the oxygen atom to the hydrogen atom, in this model", vi: "Từ nguyên tử oxygen đến nguyên tử hydrogen, trong mô hình này"}
+    unit: "pm"
+    digits: 0
+  - key: mass
+    label: {en: "Mass of the ion", vi: "Khối lượng của ion"}
+    unit: "u"
+    digits: 0
+say:
+  before:
+    en: "Oxygen, carbon 1, 2, 3 and 4 and one hydrogen atom stand in a ring. The ring is bent like a chair and not flat."
+    vi: "Oxygen, carbon 1, 2, 3, 4 và một nguyên tử hydrogen đứng thành vòng. Vòng gấp như chiếc ghế chứ không phẳng."
+  jump:
+    en: "The hydrogen atom sits on the oxygen atom now. Nothing has left, so the mass is the same and no peak shows this step."
+    vi: "Nguyên tử hydrogen giờ nằm trên nguyên tử oxygen. Chưa có gì rời đi, nên khối lượng vẫn thế và không pic nào cho thấy bước này."
+  apart:
+    en: "The bond between carbon 2 and 3 is open. Ethene leaves with 28, and the ion at 44 stays."
+    vi: "Liên kết giữa carbon 2 và 3 đã đứt. Ethene rời đi với 28, và ion ở 44 ở lại."
+# By hand: the places of O and H in figure.js are 1.93, 0.48 and 0.32 apart, and the root of 3.7249 + 0.2304 + 0.1024 is 2.0145. The bond O-H is set to 97 pm.
+checks:
+  - in: {step: 0, turn: 0, tilt: 12}
+    out: {oh: 201.4373351690297, mass: 72, say: before}
+  - in: {step: 1, turn: 40, tilt: 12}
+    out: {oh: 97, mass: 72, say: jump}
+  - in: {step: 2, turn: 0, tilt: -20}
+    out: {oh: 97, mass: 44, say: apart}

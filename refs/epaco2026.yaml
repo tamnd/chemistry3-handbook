@@ -9,3 +9,7 @@ open: true
 note: Last updated on 15 July 2026. No colour, no smell, can kill before one is aware of it; no car idles in a garage; no generator runs in a home or garage, even with open doors and windows.
 uses:
   P3/12: "Carbon monoxide has no smell and kills; the warning at its first mention."
+  S15/06: "Carbon monoxide is poisonous and has no colour and no smell, at its first mention."
+  S15/07: "Carbon monoxide in a flame with too little air, and why nobody may light a stove in a tent."
+  S15/08: "Carbon monoxide is poisonous and has no colour and no smell, at its first mention."
+  F6/01: "Carbon monoxide has no colour and no smell and can kill before one is aware of it, beside the picture of the furnace."

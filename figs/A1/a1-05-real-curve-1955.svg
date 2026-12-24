@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-05-real-curve-1955 from figs/A1/a1-05-real-curve-1955.py, function real; fig:abt-real -->
-<metadata id="m3-figure">{"name": "a1-05-real-curve-1955", "source": "figs/A1/a1-05-real-curve-1955.py", "function": "real", "labels": ["fig:abt-real"], "sha256": "f9cd9d98d984700ab75a95c0e98d118c34b304df2b0d64633f155b6f56f0d13e", "kind": "graph", "alt": "Three computed curves between 0 and 50 mL of base, for phthalate from pH 4 to 7, for phosphate from pH 5 to 9 and for boric acid from pH 7 to 11, with measured dots. The dots of phthalate and phosphate lie a little under their lines, the dots of boric acid nearly on it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-05-real-curve-1955", "source": "figs/A1/a1-05-real-curve-1955.py", "function": "real", "labels": ["fig:abt-real"], "sha256": "b6484e8f50c8e5d6ca83dd9878ce0545a72852965bde129a82f6f6bf36f9200b", "kind": "graph", "alt": "Three computed curves between 0 and 50 mL of base, for phthalate from pH 4 to 7, for phosphate from pH 5 to 9 and for boric acid from pH 7 to 11, with measured dots. The dots of phthalate and phosphate lie a little under their lines, the dots of boric acid nearly on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

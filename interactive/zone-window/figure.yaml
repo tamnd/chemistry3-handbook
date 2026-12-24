@@ -1,0 +1,50 @@
+# A2, chapter 5. A window that jumps from zone to zone over the spectrum of liquid ethanol. The curve is the light left by a film of 8 micrometres, computed from the
+# measured numbers of data/A2/liquid-films/extract/films.csv, every 8 cm-1. The still picture is figs/A2/a2-05-zone-window.py.
+inputs:
+  - key: at
+    label: {en: "Place of the window, cm⁻¹", vi: "Vị trí cửa sổ, cm⁻¹"}
+    min: 650
+    max: 3950
+    step: 50
+    start: 3250
+readout:
+  - key: deep
+    label: {en: "Deepest valley in the window", vi: "Đáy sâu nhất trong cửa sổ"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: light
+    label: {en: "Light left there", vi: "Ánh sáng còn lại ở đó"}
+    unit: "%"
+    digits: 0
+say:
+  left:
+    en: "The left end: O-H, N-H and C-H. Ask: is a wide valley there, and are there needles left of 3000? Here is a wide O-H, and C-H only right of 3000."
+    vi: "Đầu bên trái: O-H, N-H và C-H. Hãy hỏi: có vùng lõm rộng không, có cây kim nào ở bên trái 3000 không? Ở đây có O-H rộng, và C-H chỉ nằm bên phải 3000."
+  triple:
+    en: "The zone of the triple bonds. Ask: is anything here at all? Here is nothing that counts."
+    vi: "Vùng của liên kết ba. Hãy hỏi: ở đây có gì không? Ở đây không có gì đáng kể."
+  middle:
+    en: "The middle: C=O. Ask: is there a strong valley? Here is none, so there is no C=O."
+    vi: "Phần giữa: C=O. Hãy hỏi: có vùng lõm sâu nào không? Ở đây không có, vậy không có C=O."
+  double:
+    en: "The strip beside the middle: C=C and benzene rings. They can be weak, so ask here after the C=O. Here is no valley with its own floor."
+    vi: "Dải đất bên cạnh phần giữa: C=C và vòng benzene. Chúng có thể yếu, nên hãy hỏi ở đây sau C=O. Ở đây không có đáy nào riêng."
+  forest:
+    en: "The forest: single bonds and bends. Come here last, with a question. Is there a C-O? Yes, two strong valleys near 1050 and 1090."
+    vi: "Khu rừng: liên kết đơn và các dao động uốn. Hãy đến đây sau cùng, với một câu hỏi. Có C-O không? Có, hai vùng lõm sâu gần 1050 và 1090."
+  gap:
+    en: "Between two zones. Few bonds sing here."
+    vi: "Giữa hai vùng. Ít liên kết hát ở đây."
+checks:
+  - in: {at: 3250}
+    out: {deep: 2976, light: 4.04040404, say: left}
+  - in: {at: 2150}
+    out: {deep: 2256, light: 96.96969697, say: triple}
+  - in: {at: 1700}
+    out: {deep: 1752, light: 97.97979798, say: middle}
+  - in: {at: 1550}
+    out: {deep: 1504, light: 84.84848485, say: double}
+  - in: {at: 1000}
+    out: {deep: 1048, light: 2.02020202, say: forest}
+  - in: {at: 2400}
+    out: {deep: 2488, light: 91.91919192, say: gap}

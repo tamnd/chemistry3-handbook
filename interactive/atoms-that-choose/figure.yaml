@@ -1,0 +1,68 @@
+# I1, chapter 9. The bill for four atoms of one element: two pairs with triple bonds against one tetrahedron with six single bonds. The prices come from
+# data/I1/group-15 (NBS Technical Note 270-3, 1968). The second slider is a game: it changes the price of the single bond, and that change is invented.
+# The still picture is figs/I1/i1-09-three-bonds.py, atoms-that-choose.
+inputs:
+  - key: element
+    label: {en: "Element: 1 nitrogen, 2 phosphorus, 3 arsenic", vi: "Nguyên tố: 1 nitơ, 2 phosphorus, 3 arsenic"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: change
+    label: {en: "Change each single bond by, kJ/mol (invented)", vi: "Đổi giá mỗi liên kết đơn, kJ/mol (bịa ra)"}
+    min: -60
+    max: 180
+    step: 10
+    start: 0
+readout:
+  - key: pairs
+    label: {en: "Two pairs", vi: "Hai cặp"}
+    unit: kJ
+    digits: 0
+  - key: cage
+    label: {en: "One tetrahedron", vi: "Một tứ diện"}
+    unit: kJ
+    digits: 0
+  - key: gap
+    label: {en: "The better one wins by", vi: "Bên thắng hơn"}
+    unit: kJ
+    digits: 0
+say:
+  nitrogen:
+    en: "Two triple bonds bring almost twice as much as six single ones. Nitrogen goes for pairs."
+    vi: "Hai liên kết ba cho gần gấp đôi sáu liên kết đơn. Nitơ chọn dạng cặp."
+  phosphorus:
+    en: "Six single bonds bring more than two triple ones. Phosphorus goes for the tetrahedron."
+    vi: "Sáu liên kết đơn cho nhiều hơn hai liên kết ba. Phosphorus chọn tứ diện."
+  arsenic:
+    en: "Arsenic chooses as phosphorus does. Below the third row nothing new happens."
+    vi: "Arsenic chọn giống phosphorus. Dưới chu kì 3 không có gì mới."
+  same:
+    en: "With this invented price the choice is still the same. Try more, or the other direction."
+    vi: "Với giá bịa ra này, lựa chọn vẫn như cũ. Hãy kéo thêm, hoặc kéo theo chiều ngược lại."
+  cage:
+    en: "Now the tetrahedron wins. Only with a single bond about twice as strong would nitrogen choose as phosphorus does."
+    vi: "Bây giờ tứ diện thắng. Chỉ khi liên kết đơn mạnh gần gấp đôi, nitơ mới chọn như phosphorus."
+  pairs:
+    en: "Now the pairs win. For phosphorus a single bond about a fifth weaker is enough, for arsenic a little more than a quarter."
+    vi: "Bây giờ các cặp thắng. Với phosphorus chỉ cần liên kết đơn yếu đi khoảng một phần năm, với arsenic hơn một phần tư một chút."
+# From a second program (Python), written another way.
+checks:
+  - in: {element: 1, change: 0}
+    out: {pairs: 1890.816, cage: 949.584, gap: 941.232, say: nitrogen}
+  - in: {element: 2, change: 0}
+    out: {pairs: 969.852, cage: 1199.634, gap: 229.782, say: phosphorus}
+  - in: {element: 3, change: 0}
+    out: {pairs: 765.672, cage: 1066.086, gap: 300.414, say: arsenic}
+  - in: {element: 1, change: 150}
+    out: {pairs: 1890.816, cage: 1849.584, gap: 41.232, say: same}
+  - in: {element: 1, change: 160}
+    out: {pairs: 1890.816, cage: 1909.584, gap: 18.768, say: cage}
+  - in: {element: 2, change: -30}
+    out: {pairs: 969.852, cage: 1019.634, gap: 49.782, say: same}
+  - in: {element: 2, change: -40}
+    out: {pairs: 969.852, cage: 959.634, gap: 10.218, say: pairs}
+  - in: {element: 3, change: -50}
+    out: {pairs: 765.672, cage: 766.086, gap: 0.414, say: same}
+  - in: {element: 3, change: -60}
+    out: {pairs: 765.672, cage: 706.086, gap: 59.586, say: pairs}

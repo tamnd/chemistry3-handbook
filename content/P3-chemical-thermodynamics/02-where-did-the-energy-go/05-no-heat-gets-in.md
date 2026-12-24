@@ -50,7 +50,7 @@ The number $\gamma$ is 1.67 for helium, 1.40 for nitrogen and for air, and 1.29 
 *What crosses the border.* Work comes in. For the heat we take zero, and we look at this again below.
 
 *The temperature.* With $\gamma = 1.40$ the exponent in @eq:acc-adiabat-tp is $0.40/1.40 = 0.286$:
-$$ T_2 = \qty{293}{K} \times 3^{0.286} = \qty{401}{K}, \quad\text{or } \qty{128}{°C}. $$
+$$ T_2 = \qty{293}{K} \times 3^{\qty{0.286}{}} = \qty{401}{K}, \quad\text{or } \qty{128}{°C}. $$
 
 *The work.* $w = \Delta U = \qty{20.8}{J/(mol.K)} \times \qty{108}{K} \times \qty{1}{mol} = \qty{2.25}{kJ}$.
 

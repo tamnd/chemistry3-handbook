@@ -1,0 +1,54 @@
+# F5, chapter 7. The record of a lamp, the sum of one wave for each colour (eq:fou-interferogram), while the mirror goes from -30 to 30 micrometres.
+# One colour: 1000 per cm. Two: 1000 and 1100. Many: 500 to 3500 in steps of 50, highest at 1500. The still picture is figs/F5/f5-07-mirror.py.
+inputs:
+  - key: mirror
+    label: {en: "Place of the mirror, micrometres", vi: "Vị trí của gương, micrômét"}
+    min: -30
+    max: 30
+    step: 0.5
+    start: 15
+  - key: lamp
+    label: {en: "Colours of the lamp: 1, 2, or 3 for many", vi: "Số màu của đèn: 1, 2, hoặc 3 là nhiều màu"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+readout:
+  - key: path
+    label: {en: "Path difference", vi: "Hiệu đường đi"}
+    unit: "µm"
+    digits: 0
+  - key: swing
+    label: {en: "Reading, as a part of the greatest", vi: "Số đo, so với giá trị lớn nhất"}
+    unit: ""
+    digits: 2
+say:
+  middle:
+    en: "Both ways are equally long. All waves of the lamp stand top on top, so the reading is as large as it can be."
+    vi: "Hai đường đi dài bằng nhau. Mọi sóng của đèn đều trùng đỉnh, nên số đo lớn hết mức."
+  one:
+    en: "One colour gives one even wave. It never gets weaker."
+    vi: "Một màu cho một sóng đều. Sóng này không yếu đi."
+  two:
+    en: "Two colours get out of step and come together again. The record swells and fades."
+    vi: "Hai màu lệch nhịp rồi lại trùng nhịp. Bản ghi mạnh lên rồi yếu đi."
+  many:
+    en: "Many colours agree in the middle only. Away from it they cancel, and the record is nearly flat."
+    vi: "Nhiều màu chỉ trùng nhau ở giữa. Ra xa thì chúng triệt tiêu nhau, và bản ghi gần như phẳng."
+checks:
+  - in: {mirror: 0, lamp: 3}
+    out: {path: 0, swing: 1.0, say: middle}
+  - in: {mirror: 0, lamp: 1}
+    out: {path: 0, swing: 1.0, say: middle}
+  - in: {mirror: 2.5, lamp: 1}
+    out: {path: 5.0, swing: -1.0, say: one}
+  - in: {mirror: -20, lamp: 1}
+    out: {path: -40, swing: 1.0, say: one}
+  - in: {mirror: 25, lamp: 2}
+    out: {path: 50, swing: 0.0, say: two}
+  - in: {mirror: 10, lamp: 2}
+    out: {path: 20, swing: 0.654508497187, say: two}
+  - in: {mirror: 2, lamp: 3}
+    out: {path: 4, swing: -0.303626665816, say: many}
+  - in: {mirror: 15, lamp: 3}
+    out: {path: 30, swing: -0.002897766653, say: many}

@@ -48,21 +48,21 @@ In each table the order is a topological order inside the phase, with more depen
 | 2 | P2 General Chemistry: Reactions and Energy | 853 | 211 | P1 |
 | 3 | F1 Mathematics for Chemists | 756 | 196 | S17 |
 | 4 | F4 The Language of Chemistry: Names, Formulas and Structures | 300 | 147 | S21 |
-| 5 | O1 Organic Chemistry I | 760 | 146 | F4, P1 |
+| 5 | O1 Organic Chemistry I | 778 | 146 | F4, P1 |
 | 6 | F3 Measurement and Statistics for Chemists | 698 | 66 | S23 |
 | 7 | F2 Laboratory Practice and Safety | 758 | 36 | S23 |
 | 8 | E1 Chemistry of Everyday Things | 711 | 0 | S20, S22 |
 
-Total: 8 volumes, 5,644 pages.
+Total: 8 volumes, 5,662 pages.
 
 ### Phase 4: year 2
 
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
-| 1 | P3 Chemical Thermodynamics | 460 | 133 | P2, F1 |
-| 2 | P4 Chemical Kinetics | 724 | 118 | P2, F1 |
+| 1 | P3 Chemical Thermodynamics | 772 | 133 | P2, F1 |
+| 2 | P4 Chemical Kinetics | 751 | 118 | P2, F1 |
 | 3 | O2 Organic Chemistry II | 500 | 104 | O1, P2 |
-| 4 | I1 Main Group Chemistry | 440 | 82 | P2 |
+| 4 | I1 Main Group Chemistry | 751 | 82 | P2 |
 | 5 | B1 Biochemistry | 500 | 51 | O1, P2 |
 | 6 | A2 Structure Determination by Spectroscopy | 440 | 50 | O1 |
 | 7 | F5 Programming and Data for Chemists | 380 | 35 | F1, F3 |
@@ -71,7 +71,7 @@ Total: 8 volumes, 5,644 pages.
 | 10 | E2 Environmental Chemistry | 440 | 12 | P2 |
 | 11 | F6 History of Chemistry to 1945 | 400 | 2 | S20, S21 |
 
-Total: 11 volumes, 5,438 pages.
+Total: 11 volumes, 6,088 pages.
 
 ### Phase 5: year 3
 
@@ -310,7 +310,7 @@ Total: 90 volumes, 36,000 pages.
 | Order | Volume | Pages | Dependents | Prerequisites |
 | --- | --- | --- | --- | --- |
 | 1 | S13 Atoms and the Periodic Table | 514 | 235 | S10, S11 |
-| 2 | S14 Bonding and Structure | 441 | 230 | S13 |
+| 2 | S14 Bonding and Structure | 534 | 230 | S13 |
 | 3 | S15 Moles and Equations | 300 | 233 | S13 |
 | 4 | S16 Gases, Solutions and States of Matter | 300 | 229 | S14, S15 |
 | 5 | S17 Energy and Rates of Reaction | 320 | 228 | S16 |
@@ -335,7 +335,7 @@ Total: 90 volumes, 36,000 pages.
 | 24 | S24 Olympiad Chemistry: Physical and Inorganic | 400 | 1 | S20 |
 | 25 | S25 Olympiad Chemistry: Organic, Analytical and Biological | 400 | 0 | S22, S23, S24 |
 
-Total: 25 volumes, 7,072 pages.
+Total: 25 volumes, 7,165 pages.
 
 <!-- /gen -->
 

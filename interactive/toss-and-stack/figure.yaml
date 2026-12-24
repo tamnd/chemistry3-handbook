@@ -1,0 +1,54 @@
+# A2, chapter 3. Molecules with two chlorine atoms, drawn by chance: the shares with no, one and two heavy atoms beside the computed ones.
+# The still picture is figs/A2/a2-03-toss-and-stack.py; figs/A2/_a2_03.py has the same random rule.
+inputs:
+  - key: stage
+    label: {en: "Molecules: 1 is 10, 2 is 100, 3 is 1000, 4 is 10,000", vi: "Số phân tử: 1 là 10, 2 là 100, 3 là 1000, 4 là 10 000"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: run
+    label: {en: "Run number", vi: "Lần chạy số"}
+    min: 1
+    max: 30
+    step: 1
+    start: 1
+readout:
+  - key: light
+    label: {en: "No heavy atom", vi: "Không có nguyên tử nặng"}
+    unit: "%"
+    digits: 1
+  - key: mixed
+    label: {en: "One heavy atom", vi: "Một nguyên tử nặng"}
+    unit: "%"
+    digits: 1
+  - key: heavy
+    label: {en: "Two heavy atoms", vi: "Hai nguyên tử nặng"}
+    unit: "%"
+    digits: 1
+say:
+  ten:
+    en: "Ten molecules. Change the run number: the bars jump, and often one of them is empty."
+    vi: "Mười phân tử. Hãy đổi số lần chạy: các cột nhảy lên xuống, và nhiều khi có một cột trống."
+  hundred:
+    en: "A hundred molecules. The order of the bars is right in most runs, and the heights still miss the rings by several percent."
+    vi: "Một trăm phân tử. Ở hầu hết các lần chạy, thứ tự của các cột đã đúng, nhưng chiều cao vẫn lệch khỏi vòng tròn vài phần trăm."
+  thousand:
+    en: "A thousand molecules. The bars miss the rings by about 1 or 2 percent."
+    vi: "Một nghìn phân tử. Các cột lệch khỏi vòng tròn khoảng 1 hoặc 2 phần trăm."
+  many:
+    en: "Ten thousand molecules. The bars reach the rings within about half a percent, in run after run."
+    vi: "Mười nghìn phân tử. Các cột tới sát vòng tròn, chỉ lệch khoảng nửa phần trăm, hết lần chạy này đến lần chạy khác."
+checks:
+  - in: {stage: 1, run: 1}
+    out: {light: 80, mixed: 20, heavy: 0, say: ten}
+  - in: {stage: 2, run: 1}
+    out: {light: 66, mixed: 29, heavy: 5, say: hundred}
+  - in: {stage: 2, run: 7}
+    out: {light: 50, mixed: 43, heavy: 7, say: hundred}
+  - in: {stage: 3, run: 4}
+    out: {light: 55.3, mixed: 39.6, heavy: 5.1, say: thousand}
+  - in: {stage: 4, run: 1}
+    out: {light: 57.6, mixed: 36.6, heavy: 5.8, say: many}
+  - in: {stage: 4, run: 30}
+    out: {light: 57, mixed: 37.24, heavy: 5.76, say: many}

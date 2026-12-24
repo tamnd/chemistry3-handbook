@@ -1,0 +1,60 @@
+# A2, chapter 5. The three vibrations of water in space. The places of the atoms are those of structures/water.yaml, the wavenumbers those of the gas from the
+# table of the chapter. In each motion the middle of the mass stays, so the oxygen atom goes the other way and 16 times less far. The motions are far too large.
+# The still picture is figs/A2/a2-05-stretch-and-bend.py.
+uses: space
+inputs:
+  - key: mode
+    label: {en: "Motion: 1 both longer, 2 one longer and one shorter, 3 the angle", vi: "Chuyển động: 1 cả hai dài ra, 2 một dài một ngắn, 3 góc"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: far
+    label: {en: "How far, from one end of the swing to the other", vi: "Đi xa bao nhiêu, từ đầu này đến đầu kia của dao động"}
+    min: -100
+    max: 100
+    step: 10
+    start: 100
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: note
+    label: {en: "Measured note", vi: "Nốt đo được"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: angle
+    label: {en: "Angle in the drawing", vi: "Góc trong hình"}
+    unit: "°"
+    digits: 1
+say:
+  rest:
+    en: "Here the atoms pass their places at rest. They are fastest now."
+    vi: "Lúc này các nguyên tử đi qua vị trí cân bằng. Chúng đang nhanh nhất."
+  same:
+    en: "Both bonds are longer or shorter at the same time. The oxygen atom moves a little the other way."
+    vi: "Hai liên kết cùng dài ra hoặc cùng ngắn lại. Nguyên tử oxygen dời một chút theo chiều ngược lại."
+  other:
+    en: "One bond is longer while the other is shorter. This note is the highest of the three."
+    vi: "Một liên kết dài ra trong khi liên kết kia ngắn lại. Nốt này cao nhất trong ba nốt."
+  bend:
+    en: "The angle opens and closes, and the bonds keep almost their length. To bend is easier than to stretch, so this note is the lowest."
+    vi: "Góc mở ra rồi khép lại, còn độ dài liên kết gần như không đổi. Uốn dễ hơn kéo dãn, nên nốt này thấp nhất."
+checks:
+  - in: {mode: 1, far: 0, turn: 0, tilt: 0}
+    out: {note: 3657, angle: 104.47983881836642, say: rest}
+  - in: {mode: 1, far: 100, turn: 20, tilt: 10}
+    out: {note: 3657, say: same}
+  - in: {mode: 2, far: 100, turn: 0, tilt: 0}
+    out: {note: 3756, say: other}
+  - in: {mode: 3, far: -100, turn: 0, tilt: 0}
+    out: {note: 1595, say: bend}

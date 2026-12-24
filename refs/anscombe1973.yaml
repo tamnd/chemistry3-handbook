@@ -10,3 +10,5 @@ pages: 17-21
 doi: 10.1080/00031305.1973.10478966
 open: false
 note: The first print of the four sets. We did not read the paper; the numbers come from the NIST/SEMATECH e-Handbook.
+uses:
+  F5/05: "The four sets of numbers with one line and one r², in the notes."

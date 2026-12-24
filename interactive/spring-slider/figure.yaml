@@ -1,0 +1,58 @@
+# A2, chapter 5. Two balls on a spring: the note is 130.28 times the root of the spring over the reduced mass. The still picture is figs/A2/a2-05-spring-slider.py.
+inputs:
+  - key: k
+    label: {en: "Spring, N/m", vi: "Lò xo, N/m"}
+    min: 300
+    max: 1900
+    step: 10
+    start: 1200
+  - key: left
+    label: {en: "Left atom: 1 is C, 2 is N, 3 is O", vi: "Nguyên tử bên trái: 1 là C, 2 là N, 3 là O"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: right
+    label: {en: "Right atom: 1 is H, 2 is heavy hydrogen D, 3 is C, 4 is N, 5 is O", vi: "Nguyên tử bên phải: 1 là H, 2 là hydrogen nặng D, 3 là C, 4 là N, 5 là O"}
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: mass
+    label: {en: "Reduced mass", vi: "Khối lượng rút gọn"}
+    unit: "u"
+    digits: 3
+  - key: note
+    label: {en: "Note", vi: "Nốt"}
+    unit: "cm⁻¹"
+    digits: 0
+say:
+  left:
+    en: "This note lies at the left end. A light ball swings fast, whatever is at the other end of the spring."
+    vi: "Nốt này nằm ở đầu bên trái. Quả cầu nhẹ dao động nhanh, dù ở đầu kia của lò xo là gì."
+  triple:
+    en: "This note lies in the zone of the triple bonds, or near it."
+    vi: "Nốt này nằm trong vùng của liên kết ba, hoặc gần đó."
+  middle:
+    en: "This note lies in the middle, where the C=O sings."
+    vi: "Nốt này nằm ở phần giữa, nơi C=O hát."
+  between:
+    en: "This note lies beside the middle, where the double bonds of carbon sing."
+    vi: "Nốt này nằm cạnh phần giữa, nơi các liên kết đôi của carbon hát."
+  forest:
+    en: "This note lies in the forest. A real single bond does not swing by itself here, so the number is a rough one."
+    vi: "Nốt này nằm trong khu rừng. Ở đây một liên kết đơn thật không dao động riêng lẻ, nên con số chỉ là gần đúng."
+checks:
+  - in: {k: 1200, left: 1, right: 5}
+    out: {mass: 6.8562243258, note: 1723.55784533, say: middle}
+  - in: {k: 500, left: 1, right: 1}
+    out: {mass: 0.9298892989, note: 3020.97497087, say: left}
+  - in: {k: 500, left: 1, right: 2}
+    out: {mass: 1.7245611531, note: 2218.31620873, say: triple}
+  - in: {k: 350, left: 1, right: 3}
+    out: {mass: 6.0000000000, note: 995.02993590, say: forest}
+  - in: {k: 770, left: 3, right: 1}
+    out: {mass: 0.9482420749, note: 3712.47469098, say: left}
+  - in: {k: 950, left: 1, right: 3}
+    out: {mass: 6.0000000000, note: 1639.32071705, say: between}

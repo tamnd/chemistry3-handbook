@@ -1,0 +1,48 @@
+# A2, chapter 8. Two nuclei with the distance d and the step J, solved exactly (eq:cpl-two-spins): with D = sqrt(d^2 + J^2) the outer lines stand at (D + J)/2 with the height 1 - J/D, and the
+# inner ones at (D - J)/2 with 1 + J/D. "outer" is the height of an outer line for one inner line. Each line is 1 Hz wide. The still picture is figs/A2/a2-08-roof-slider.py.
+inputs:
+  - key: distance
+    label: {en: "Distance of the two shifts, Hz", vi: "Khoảng cách của hai độ chuyển dịch, Hz"}
+    min: 0
+    max: 200
+    step: 2
+    start: 200
+  - key: step
+    label: {en: "Step between the partners, Hz", vi: "Bước giữa hai bạn cặp, Hz"}
+    min: 1
+    max: 16
+    step: 1
+    start: 8
+readout:
+  - key: ratio
+    label: {en: "Distance, in steps", vi: "Khoảng cách, tính bằng bước"}
+    unit: ""
+    digits: 1
+  - key: outer
+    label: {en: "Outer line, for one inner line", vi: "Vạch ngoài so với vạch trong"}
+    unit: ""
+    digits: 2
+say:
+  count:
+    en: "Two clean doublets. Here you may count and measure. Bring them closer."
+    vi: "Hai vạch đôi gọn gàng. Ở đây bạn được đếm và đo. Hãy đưa chúng lại gần nhau."
+  care:
+    en: "The roof is steep now. The step is still right, but count with care."
+    vi: "Mái nhà bây giờ đã dốc. Bước vẫn đúng, nhưng hãy đếm cẩn thận."
+  stop:
+    en: "Do not count here. Four lines, or what looks like one, and no simple rule fits."
+    vi: "Đừng đếm ở đây. Có bốn vạch, hoặc trông như một vạch, và không quy tắc đơn giản nào dùng được."
+  one:
+    en: "The shifts are equal. The outer lines are gone, and one line is left. The step is still there, and you cannot see it."
+    vi: "Hai độ chuyển dịch bằng nhau. Các vạch ngoài đã mất, và còn lại một vạch. Bước vẫn có đó, nhưng bạn không thấy được."
+checks:
+  - in: {distance: 200, step: 8}
+    out: {ratio: 25, outer: 0.92313602558, say: count}
+  - in: {distance: 40, step: 8}
+    out: {ratio: 5, outer: 0.672078438913, say: care}
+  - in: {distance: 20, step: 8}
+    out: {ratio: 2.5, outer: 0.458373630858, say: stop}
+  - in: {distance: 0, step: 8}
+    out: {ratio: 0, outer: 0, say: one}
+  - in: {distance: 6, step: 8}
+    out: {ratio: 0.75, outer: 0.111111111111, say: stop}

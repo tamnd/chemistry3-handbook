@@ -1,0 +1,60 @@
+# A2, chapter 1. The case of bottle A: nine suspects and four clues in any order. The still picture is figs/A2/a2-01-nine-to-one.py.
+inputs:
+  - key: carbon
+    label: {en: "Carbon: two lines (0 not asked, 1 asked)", vi: "Carbon: hai vạch (0 chưa hỏi, 1 đã hỏi)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: band
+    label: {en: "Infrared: C=O band at 1715", vi: "Hồng ngoại: dải C=O ở 1715"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: wide
+    label: {en: "Infrared: no wide OH band", vi: "Hồng ngoại: không có dải OH rộng"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: proton
+    label: {en: "Proton: one line", vi: "Proton: một vạch"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Suspects that are left", vi: "Số nghi phạm còn lại"}
+    digits: 0
+  - key: once
+    label: {en: "Suspects with one cross only", vi: "Số nghi phạm chỉ có một dấu chéo"}
+    digits: 0
+say:
+  start:
+    en: "Nobody has spoken yet. Choose a clue, and begin with any of the four."
+    vi: "Chưa nhân chứng nào lên tiếng. Hãy chọn một manh mối, bắt đầu từ bất kì manh mối nào."
+  some:
+    en: "More than one suspect is left. Which clue would you ask for next?"
+    vi: "Vẫn còn nhiều hơn một nghi phạm. Bạn muốn hỏi manh mối nào tiếp theo?"
+  weak:
+    en: "One suspect is left. But some of the others have one cross only, so one clue that is read wrongly could change the end."
+    vi: "Chỉ còn một nghi phạm. Nhưng vài nghi phạm khác chỉ có một dấu chéo, nên chỉ cần đọc sai một manh mối là kết quả có thể khác."
+  safe:
+    en: "One suspect is left, and each of the others has two crosses or more."
+    vi: "Chỉ còn một nghi phạm, và mỗi nghi phạm khác có từ hai dấu chéo trở lên."
+# Counted by hand in the table of ex:clu-nine-to-one.
+checks:
+  - in: {carbon: 0, band: 0, wide: 0, proton: 0}
+    out: {left: 9, once: 0, say: start}
+  - in: {carbon: 1, band: 0, wide: 0, proton: 0}
+    out: {left: 3, once: 6, say: some}
+  - in: {carbon: 0, band: 0, wide: 1, proton: 0}
+    out: {left: 5, once: 4, say: some}
+  - in: {carbon: 1, band: 1, wide: 0, proton: 0}
+    out: {left: 1, once: 3, say: weak}
+  - in: {carbon: 0, band: 0, wide: 0, proton: 1}
+    out: {left: 1, once: 8, say: weak}
+  - in: {carbon: 1, band: 1, wide: 1, proton: 1}
+    out: {left: 1, once: 0, say: safe}

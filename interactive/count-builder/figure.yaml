@@ -1,0 +1,79 @@
+# A2, chapter 6. Groups R and S on the six corners of a benzene ring, and the kinds of ring atoms. The still picture is figs/A2/a2-06-count-builder.py.
+inputs:
+  - key: c1
+    label: {en: "Corner 1 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 1 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 1
+  - key: c2
+    label: {en: "Corner 2 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 2 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: c3
+    label: {en: "Corner 3 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 3 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: c4
+    label: {en: "Corner 4 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 4 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: c5
+    label: {en: "Corner 5 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 5 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: c6
+    label: {en: "Corner 6 (0 = H, 1 = R, 2 = S)", vi: "Đỉnh 6 (0 = H, 1 = R, 2 = S)"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: kinds
+    label: {en: "Kinds of ring atoms", vi: "Số loại nguyên tử của vòng"}
+    digits: 0
+  - key: moves
+    label: {en: "Turns and mirrors that change nothing, of 12", vi: "Số phép quay và phép gương không làm đổi hình, trong 12"}
+    digits: 0
+say:
+  one:
+    en: "All six corners are alike: at most one line for the ring."
+    vi: "Cả sáu đỉnh đều giống nhau: vòng cho nhiều nhất một vạch."
+  some:
+    en: "Some corners change places when the ring turns or goes through a mirror. They share a letter and a line."
+    vi: "Một số đỉnh đổi chỗ cho nhau khi vòng quay hoặc soi gương. Chúng có chung một chữ cái và một vạch."
+  six:
+    en: "No turn and no mirror brings one corner to another. Six corners, six letters."
+    vi: "Không phép quay hay phép gương nào đưa đỉnh này đến đỉnh khác. Sáu đỉnh, sáu chữ cái."
+# From a second program (Python): two corners are of one kind when the ring reads the same from both, clockwise or the other way.
+checks:
+  - in: {c1: 0, c2: 0, c3: 0, c4: 0, c5: 0, c6: 0}
+    out: {kinds: 1, moves: 12, say: one}
+  - in: {c1: 1, c2: 0, c3: 0, c4: 0, c5: 0, c6: 0}
+    out: {kinds: 4, moves: 2, say: some}
+  - in: {c1: 1, c2: 1, c3: 0, c4: 0, c5: 0, c6: 0}
+    out: {kinds: 3, moves: 2, say: some}
+  - in: {c1: 1, c2: 0, c3: 1, c4: 0, c5: 0, c6: 0}
+    out: {kinds: 4, moves: 2, say: some}
+  - in: {c1: 1, c2: 0, c3: 0, c4: 1, c5: 0, c6: 0}
+    out: {kinds: 2, moves: 4, say: some}
+  - in: {c1: 1, c2: 0, c3: 0, c4: 2, c5: 0, c6: 0}
+    out: {kinds: 4, moves: 2, say: some}
+  - in: {c1: 1, c2: 2, c3: 0, c4: 0, c5: 0, c6: 0}
+    out: {kinds: 6, moves: 1, say: six}
+  - in: {c1: 1, c2: 0, c3: 1, c4: 0, c5: 1, c6: 0}
+    out: {kinds: 2, moves: 6, say: some}
+  - in: {c1: 1, c2: 1, c3: 0, c4: 1, c5: 0, c6: 0}
+    out: {kinds: 6, moves: 1, say: six}
+  - in: {c1: 1, c2: 1, c3: 1, c4: 1, c5: 1, c6: 1}
+    out: {kinds: 1, moves: 12, say: one}
+  - in: {c1: 1, c2: 2, c3: 0, c4: 1, c5: 2, c6: 0}
+    out: {kinds: 3, moves: 2, say: some}

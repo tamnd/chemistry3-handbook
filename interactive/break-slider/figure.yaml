@@ -1,0 +1,40 @@
+# A2, chapter 4. The reader moves one cut along the chain of hexane, and the two ions of this cut light up in the measured spectrum
+# (data/A2/empa-ei, record N_HEXANE). The still picture is figs/A2/a2-04-hexane-steps.py.
+inputs:
+  - key: cut
+    label: {en: "The bond that breaks, counted from the left", vi: "Liên kết bị đứt, đếm từ bên trái"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: left
+    label: {en: "Mass of the left piece", vi: "Khối lượng mảnh bên trái"}
+    unit: "u"
+    digits: 0
+  - key: right
+    label: {en: "Mass of the right piece", vi: "Khối lượng mảnh bên phải"}
+    unit: "u"
+    digits: 0
+say:
+  end:
+    en: "The bond at an end hardly breaks. The ion at 71 has only 6 percent. The record begins at 19, so it cannot show 15."
+    vi: "Liên kết ở đầu mạch hầu như không đứt. Ion ở 71 chỉ có 6 phần trăm. Bản ghi bắt đầu từ 19 nên không thể cho thấy 15."
+  second:
+    en: "The larger piece keeps the charge more often: 57 has 100 percent, and 29 has 34."
+    vi: "Mảnh lớn hơn giữ điện tích thường xuyên hơn: 57 có 100 phần trăm, còn 29 có 34."
+  middle:
+    en: "Two equal halves. Whichever has the charge, the peak stands at 43."
+    vi: "Hai nửa bằng nhau. Dù nửa nào giữ điện tích, pic vẫn nằm ở 43."
+# By hand: CH3 is 15 and each CH2 is 14, so the left piece has 15 + 14 x (cut - 1), and the two pieces are 86 together.
+checks:
+  - in: {cut: 1}
+    out: {left: 15, right: 71, say: end}
+  - in: {cut: 2}
+    out: {left: 29, right: 57, say: second}
+  - in: {cut: 3}
+    out: {left: 43, right: 43, say: middle}
+  - in: {cut: 4}
+    out: {left: 57, right: 29, say: second}
+  - in: {cut: 5}
+    out: {left: 71, right: 15, say: end}

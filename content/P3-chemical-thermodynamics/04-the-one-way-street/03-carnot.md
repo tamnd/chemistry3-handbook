@@ -68,9 +68,9 @@ The amount of gas is gone, and so are the volumes and the heat capacity. Only tw
 
 ::: example ex:one-largest-share (Two steam engines)
 An old steam engine works with steam of 100 °C and cooling water of 20 °C. At best
-$$ \eta_\mathrm{max} = 1 - \frac{\qty{293.15}{K}}{\qty{373.15}{K}} = 0.214. $$
+$$ \eta_\mathrm{max} = 1 - \frac{\qty{293.15}{K}}{\qty{373.15}{K}} = \qty{0.214}{}. $$
 Of 1000 J of heat at most 214 J become work, however well the engine is built. A modern power station heats its steam to 550 °C and has a river at 30 °C:
-$$ \eta_\mathrm{max} = 1 - \frac{\qty{303.15}{K}}{\qty{823.15}{K}} = 0.632. $$
+$$ \eta_\mathrm{max} = 1 - \frac{\qty{303.15}{K}}{\qty{823.15}{K}} = \qty{0.632}{}. $$
 Do not put in degrees Celsius. $1 - 20/100$ would promise 80 %. And with ice water as the cold bath $1 - 0/100$ would promise everything, which the sentence of Kelvin forbids.
 :::
 
@@ -118,7 +118,7 @@ Run the best round backward and you have a fridge, or a heat pump. The two are o
 
 ::: example ex:one-heat-pump (Heat for a house)
 The air outside has 0 °C, and warm water of 35 °C flows under the floor of a house. How much heat can come into the house for each joule of work? The round runs backward, so all signs turn, but @eq:one-carnot still gives the ratio of work and heat on the warm side:
-$$ \frac{-q_\mathrm{h}}{w} = \frac{T_\mathrm{h}}{T_\mathrm{h}-T_\mathrm{c}} = \frac{\qty{308.15}{K}}{\qty{35}{K}} = 8.80. $$
+$$ \frac{-q_\mathrm{h}}{w} = \frac{T_\mathrm{h}}{T_\mathrm{h}-T_\mathrm{c}} = \frac{\qty{308.15}{K}}{\qty{35}{K}} = \qty{8.80}{}. $$
 At best 1 J of work brings 8.80 J of heat into the house. Of these, 7.80 J come from the cold air outside. A real pump reaches less.
 :::
 

@@ -2,7 +2,7 @@
    On the right both works on one scale, with the slowest path as a dashed line. See figure.yaml. */
 chbFigure("steps-get-finer", (function () {
   var W = 400, H = 225, X0 = 42, X1 = 258, Y0 = 180, Y1 = 34, WORK = "#1D4ED8", HEAT = "#BE123C", INK = "#5A6470", RT = 8.314462618 * 298.15;
-  var WORDS = { en: ["volume, L", "pressure, bar", "out", "in", "slowest"], vi: ["thể tích, L", "áp suất, bar", "ra", "vào", "chậm nhất"] };
+  var WORDS = { en: ["volume, L", "pressure, bar", "out", "in", "slowest"], vi: ["thể tích, L", "áp suất, bar", "lượt đi", "lượt về", "chậm nhất"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
   function vol(p) { return RT / 100 / p; }

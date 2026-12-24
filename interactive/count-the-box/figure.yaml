@@ -22,7 +22,7 @@ inputs:
     start: 20
 readout:
   - key: balls
-    label: {en: "Balls that you see on these places", vi: "Số quả cầu thấy ở các chỗ này"}
+    label: {en: "Balls that you see on these places", vi: "Số quả bóng thấy ở các chỗ này"}
     unit: ""
     digits: 0
   - key: boxes
@@ -36,16 +36,16 @@ readout:
 say:
   corner:
     en: "Large balls, chloride. {balls} corners with 1/8 each make {own}."
-    vi: "Quả cầu lớn, ion chloride. {balls} đỉnh, mỗi đỉnh 1/8, thành {own}."
+    vi: "Quả bóng to, ion chloride. {balls} đỉnh, mỗi đỉnh 1/8, cộng lại là {own}."
   face:
     en: "Large balls, chloride. {balls} faces with 1/2 each make {own}. With the corners that is 4 chloride ions."
-    vi: "Quả cầu lớn, ion chloride. {balls} mặt, mỗi mặt 1/2, thành {own}. Cộng với các đỉnh là 4 ion chloride."
+    vi: "Quả bóng to, ion chloride. {balls} mặt, mỗi mặt 1/2, cộng lại là {own}. Cộng với các đỉnh là 4 ion chloride."
   edge:
     en: "Small balls, sodium. {balls} edges with 1/4 each make {own}."
-    vi: "Quả cầu nhỏ, ion natri. {balls} cạnh, mỗi cạnh 1/4, thành {own}."
+    vi: "Quả bóng nhỏ, ion sodium. {balls} cạnh, mỗi cạnh 1/4, cộng lại là {own}."
   centre:
     en: "One small ball, sodium, and no other box has a part of it. With the edges that is 4 sodium ions."
-    vi: "Một quả cầu nhỏ, ion natri, và không hộp nào khác có phần ở nó. Cộng với các cạnh là 4 ion natri."
+    vi: "Một quả bóng nhỏ, ion sodium, và không hộp nào khác có phần ở nó. Cộng với các cạnh là 4 ion sodium."
 # By hand: 8/8 = 1, 6/2 = 3, 12/4 = 3, 1/1 = 1.
 checks:
   - in: {place: 1}

@@ -1,0 +1,38 @@
+# A2, chapter 11. Two protons are pulled apart, and the bars show what is left of the effect with 1/r^6, and of the light of a lamp with 1/r^2.
+# The still picture is figs/A2/a2-11-distance-slider.py.
+inputs:
+  - key: r
+    label: {en: "Distance of the two protons, in Å", vi: "Khoảng cách giữa hai proton, tính bằng Å"}
+    min: 2
+    max: 6
+    step: 0.1
+    start: 2.5
+readout:
+  - key: effect
+    label: {en: "Effect, with 100 at 2 Å", vi: "Hiệu ứng, lấy 100 ở 2 Å"}
+    unit: ""
+    digits: 1
+  - key: lamp
+    label: {en: "Light of a lamp over the same way, for comparison", vi: "Ánh sáng của một ngọn đèn trên cùng quãng đường, để so sánh"}
+    unit: ""
+    digits: 1
+say:
+  near:
+    en: "A clear effect. If you see one like this, the two protons are near each other."
+    vi: "Một hiệu ứng rõ. Nếu bạn thấy một hiệu ứng như thế này, hai proton ở gần nhau."
+  edge:
+    en: "Little is left. In many spectra the noise is as large as this effect."
+    vi: "Còn lại rất ít. Trên nhiều tờ phổ, nhiễu cũng lớn bằng hiệu ứng này."
+  gone:
+    en: "Nothing to be seen. This does not say how far apart the two are, and it strikes out nobody."
+    vi: "Không còn gì để thấy. Điều này không nói hai proton cách nhau bao xa, và không gạch bỏ ai cả."
+# By hand: 100 x (2/r)^6 and 100 x (2/r)^2. At 4 Å they are 100/64 and 100/4.
+checks:
+  - in: {r: 2}
+    out: {effect: 100, lamp: 100, say: near}
+  - in: {r: 3}
+    out: {effect: 8.779149519890261, lamp: 44.44444444444444, say: near}
+  - in: {r: 4}
+    out: {effect: 1.5625, lamp: 25, say: edge}
+  - in: {r: 5}
+    out: {effect: 0.4096, lamp: 16, say: gone}

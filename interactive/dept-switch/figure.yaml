@@ -1,0 +1,65 @@
+# A2, chapter 6. The ten carbon lines of linalool in three traces, and a question for each line. The still picture is figs/A2/a2-06-dept-switch.py.
+inputs:
+  - key: trace
+    label: {en: "Trace: 0 all carbon atoms, 1 DEPT-90, 2 DEPT-135", vi: "Phổ: 0 mọi nguyên tử carbon, 1 DEPT-90, 2 DEPT-135"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: line
+    label: {en: "Line, counted from the left", vi: "Vạch, đếm từ bên trái"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: guess
+    label: {en: "Hydrogen atoms on this carbon (−1 = no answer yet)", vi: "Số nguyên tử hydrogen trên carbon này (−1 = chưa trả lời)"}
+    min: -1
+    max: 3
+    step: 1
+    start: -1
+readout:
+  - key: shift
+    label: {en: "Shift of the line", vi: "Độ chuyển dịch của vạch"}
+    unit: "ppm"
+    digits: 2
+  - key: way
+    label: {en: "In this trace (1 up, 0 gone, −1 down)", vi: "Trong phổ này (1 lên, 0 biến mất, −1 xuống)"}
+    digits: 0
+say:
+  ask:
+    en: "Look at the marked line in all three traces. Then say how many hydrogen atoms sit on its carbon."
+    vi: "Hãy xem vạch được đánh dấu trong cả ba phổ. Rồi cho biết có bao nhiêu nguyên tử hydrogen trên carbon đó."
+  wrong:
+    en: "This does not fit all three traces. Look again at DEPT-90 and at DEPT-135: up, down or gone?"
+    vi: "Câu trả lời này không khớp với cả ba phổ. Hãy xem lại DEPT-90 và DEPT-135: lên, xuống hay biến mất?"
+  right0:
+    en: "It fits: the line is gone in both DEPT traces, so no hydrogen atom sits on this carbon."
+    vi: "Khớp: vạch biến mất trong cả hai phổ DEPT, nên trên carbon này không có nguyên tử hydrogen nào."
+  right1:
+    en: "It fits: the line stands in DEPT-90, and only CH does this."
+    vi: "Khớp: vạch có mặt trong DEPT-90, và chỉ CH mới như vậy."
+  right2:
+    en: "It fits: the line points down in DEPT-135, and only CH₂ does this."
+    vi: "Khớp: vạch hướng xuống trong DEPT-135, và chỉ CH₂ mới như vậy."
+  right3:
+    en: "It fits: the line points up in DEPT-135 and is gone in DEPT-90. That leaves CH₃."
+    vi: "Khớp: vạch hướng lên trong DEPT-135 và biến mất trong DEPT-90. Chỉ còn CH₃."
+# The shifts are the list of record 1138 of the BMRB, and the hydrogen atoms those of the record in structures/linalool.yaml, read by a second program.
+checks:
+  - in: {trace: 0, line: 1, guess: -1}
+    out: {shift: 145.0, way: 1, say: ask}
+  - in: {trace: 1, line: 2, guess: 0}
+    out: {shift: 132.01, way: 0, say: right0}
+  - in: {trace: 2, line: 10, guess: 3}
+    out: {shift: 17.71, way: 1, say: right3}
+  - in: {trace: 2, line: 4, guess: 2}
+    out: {shift: 111.7, way: -1, say: right2}
+  - in: {trace: 1, line: 1, guess: 1}
+    out: {shift: 145.0, way: 1, say: right1}
+  - in: {trace: 2, line: 1, guess: 3}
+    out: {shift: 145.0, way: 1, say: wrong}
+  - in: {trace: 1, line: 4, guess: 1}
+    out: {shift: 111.7, way: 0, say: wrong}
+  - in: {trace: 2, line: 5, guess: -1}
+    out: {shift: 73.51, way: 0, say: ask}

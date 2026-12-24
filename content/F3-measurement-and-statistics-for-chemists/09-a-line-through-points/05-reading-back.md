@@ -16,12 +16,12 @@ First the line. We have five means and five fractions, and the residuals have pa
 
 ::: example ex:fit-sulfur-dioxide (The label of C05)
 **The line.** For the five standards $\bar{x} = 49.998$ and $S_{xx} = 260.1$, both in micromoles per mole, and
-$$ y = -0.0068 + 0.020165\,x, \qquad u = 0.00072. $$
+$$ y = \qty{-0.0068}{} + \qty{0.020165}{}\,x, \qquad u = \qty{0.00072}{}. $$
 
 **Across.** The mean of 21 readings of C05 is $y_0 = 0.99179$. Go from this height across to the line (@fig:fit-sulfur-dioxide-line).
 
 **Down.** Solve the line for $x$:
-$$ x_0 = \frac{y_0 - A}{B} = \frac{0.99179 + 0.0068}{0.020165} = 49.52. $$
+$$ x_0 = \frac{y_0 - A}{B} = \frac{\qty{0.99179}{} + \qty{0.0068}{}}{\qty{0.020165}{}} = \qty{49.52}{}. $$
 C05 holds 49.52 µmol of sulfur dioxide in a mole of gas.
 
 **Does it make sense?** The ratio of C05 is a little below that of S113, which has 50.18. The answer is a little below 50.18 too.
@@ -64,7 +64,7 @@ For C05 we take the pieces one by one, because its 21 readings have their own sc
 - *The line.* C05 lies only 0.48 from the mean of the standards, so the last term is next to nothing. What stays is $0.00072/(0.020165\sqrt{5}) = 0.016$ µmol/mol.
 
 The two happen to be equal. Together they give $\sqrt{0.016^2 + 0.016^2} = 0.023$. So the result is
-$$ x_0 = 49.521 \pm 0.023\ \mu\mathrm{mol/mol}. $$
+$$ x_0 = \qty{49.521}{} \pm \qty{0.023}{}\ \mu\mathrm{mol/mol}. $$
 
 Now the three people can compare. The two neighbours gave 49.54, and this is less than one uncertainty away. Their number was not wrong. But they could not know how good it was, and the one with five standards can.
 
