@@ -42,4 +42,4 @@ The paper of 1819 is free to read in English, with its table of thirteen element
 2. "Diamond is cold, so its atoms are lazy." Say the same thing without a will and without a mood.
 3. A quantity that nobody can take out is called an energy. Is this fair? What would you lose if you called it zero?
 
-And one thing to do. Take a long rubber band or a string, fix one end, and move the other end slowly up and down. Then do it faster, until two halves swing against each other. Which one costs your hand more? The slack string is enough. Do not stretch a rubber band hard, because it can snap back into an eye.
+And one thing to do. Take a string of about two metres. Tie one end to the leg of a table, and move the other end slowly up and down. Then do it faster, until two halves swing against each other. Which one costs your hand more? A slack string is enough. Put it away afterwards, because somebody can trip over it.

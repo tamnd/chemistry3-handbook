@@ -21,7 +21,7 @@ You need an evening of ten minutes and half an hour on the next day. Beside the 
 ::: safety {}
 
 - **Help:** write the emergency number and the number of the poison centre of your country here before you begin: ____________. Call the emergency number at once when somebody cannot be awakened, has a seizure or does not breathe. Call the poison centre when somebody has drunk salt water.
-- **Who is there:** an adult is in the room when you are under twelve, and an adult weighs with you. No child under six years is there.
+- **Who is there:** an adult is in the room when you are under twelve, and an adult weighs with you. No child under six years is there, and no pet.
 - **Nobody drinks the salt water or tastes it.** So much salt can poison a person, above all a child [@poisoncontrolsalt2026]. Never use it to make somebody vomit. Write "lab, do not drink" on both cups. Somebody stays with them until they are empty.
 - **The box with the salt** gets the label "for the lab, not for food". It stands at the back of the refrigerator, out of reach of small children.
 - **Refrigerator, never freezer.** At −18 °C salt can hurt a wet finger. Salt with ice gets colder still and can injure the skin like a burn. So no ice comes near this lab.
