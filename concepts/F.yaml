@@ -1726,7 +1726,7 @@
     vi: nhóm (toán học)
   forms:
     en: [mathematical groups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/02-what-makes-a-group
   prerequisites: [symmetry-operation]
 - id: class-of-moves
   term:
@@ -1734,7 +1734,7 @@
     vi: lớp các phép đối xứng
   forms:
     en: [classes of moves]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/05-the-same-from-another-side
   prerequisites: [mathematical-group]
 - id: subgroup
   term:
@@ -1742,7 +1742,7 @@
     vi: nhóm con
   forms:
     en: [subgroups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/04-groups-in-a-group
   prerequisites: [mathematical-group]
 - id: matrix-representation
   term:
