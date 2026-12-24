@@ -1,19 +1,29 @@
 # Citation
 
-Own calculation, so there is no source to fetch. The tables come from `figs/F7/_f7_groups.py` of this repository, <https://github.com/tamnd/chemistry3-handbook>. That program builds each group from one to four moves, finds its classes, and tests the length of the rows and the right angles between them.
+Fifteen character tables, found by a program of Chemistry 3.0. No table was copied and nothing was downloaded. Everybody can make the same file with `fetch.py`.
 
-## Files
+A list to compare with stands at <https://en.wikipedia.org/wiki/List_of_character_tables_for_chemically_important_3D_point_groups>, opened on 24 December 2026. A program compared all fifteen tables with it: the names of the rows, the sizes of the classes and the 666 numbers are the same.
 
-| File | What it holds |
+## File
+
+`extract/tables.csv` has one line for each number of each table, 666 in all.
+
+| Column | What it holds |
 | --- | --- |
-| `extract/character-tables.csv` | `group`: the point group. `row`: the row of its table. `class`: the class of moves, with `s` for a mirror. `moves_in_class`: how many moves are in the class. `character`: the character, with six digits |
+| `group` | the name of the group, after Schoenflies, without a small line |
+| `moves` | how many moves the group has |
+| `row` | the name of the row; `'` and `"` are one prime and two |
+| `class` | the name of the class; `s` stands for a mirror |
+| `class_size` | how many moves the class has |
+| `character` | the sum of the diagonal |
 
-## Check
+## How it was made
 
-The source is a calculation, so `SHA256SUMS` has the checksum of the program in this folder.
-
-`python fetch.py --check` computes the tables again, compares them with the file, and tests that each row has the length one and that two rows give zero.
+The program has the moves of each group as matrices for x, y and z. It finds the classes from them. Then it looks for all rows of +1 and −1 that multiply as the moves do, takes the sums for x, y and z, multiplies rows by rows, and takes away what is known, until there are as many rows as classes. It stops if two rows do not stand at a right angle, if the squares of the first column do not add up to the number of moves, or if a row differs from the table that the figures of the volume use.
 
 ## Uncertainty
 
-None from a measurement. The names of the rows depend on the choice of axes, which stands at the head of `_f7_groups.py`: many books exchange B1 and B2 of C2v.
+- Nothing here is measured. All numbers are whole numbers, and the program stops if one is not.
+- The names of the rows and classes were typed by us. The numbers do not depend on them.
+- The names depend on the choice of the axes. Other books can exchange the numbers 1 and 2 in the names of some rows.
+- No group with a row that needs complex numbers is among the fifteen.
