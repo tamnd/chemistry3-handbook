@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-10-three-views-starch from figs/B1/b1-10-three-views-starch.py, function f; fig:swe-three-views -->
-<metadata id="m3-figure">{"name": "b1-10-three-views-starch", "source": "figs/B1/b1-10-three-views-starch.py", "function": "f", "labels": ["fig:swe-three-views"], "sha256": "bc20d666101ab1124854ad38e402fa6efc72cb87699b297b16c0d70631f038bd", "kind": "three-views", "alt": "Three panels. Left, for the eye: a heap of white powder, and below it the same heap with a dark blue top where iodine fell. Middle, the molecule: a coil of twelve glucose units as sticks, two turns long, with a ruler of 1 nanometre. Right, the formula: one flat ring of glucose in brackets with the letter n, and an oxygen atom in brown that leads out of the brackets to the next unit."}</metadata>
+<metadata id="m3-figure">{"name": "b1-10-three-views-starch", "source": "figs/B1/b1-10-three-views-starch.py", "function": "f", "labels": ["fig:swe-three-views"], "sha256": "13ad61191628233ae7028e8b7bd807115b49be4fff176710d83b9291f14799ea", "kind": "three-views", "alt": "Three panels. Left, for the eye: a heap of white powder, and below it the same heap with a dark blue top where iodine fell. Middle, the molecule: a coil of twelve glucose units as sticks, two turns long, with a ruler of 1 nanometre. Right, the formula: one flat ring of glucose in brackets with the letter n, and an oxygen atom in brown that leads out of the brackets to the next unit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

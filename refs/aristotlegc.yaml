@@ -1,0 +1,12 @@
+key: aristotlegc
+type: web
+authors: [Aristotle]
+title: "On Generation and Corruption, Book II, translated by H. H. Joachim"
+publisher: "The Internet Classics Archive"
+year: 1922
+url: http://classics.mit.edu/Aristotle/gener_corr.2.ii.html
+accessed: 2026-12-24
+open: true
+note: "We read Parts 3 and 4 of Book II, on the four pairs of qualities and on the change of one element into another. The page on the web gives no year. The year here is that of the Oxford translation, which we did not check in a printed copy."
+uses:
+  F6/03: "Fire is hot and dry, air is hot and moist, water is cold and moist, earth is cold and dry."
