@@ -31,8 +31,8 @@ chbFigure("zero-and-slope", (function () {
       if (wrong) out.push(stroke(BAD, 1.4, true, [[X(v.ph), Y(m.volts)], [X(m.shown), Y(m.volts)], [X(m.shown), B]]));
       out.push(stroke(SAMPLE, 1.2, true, [[X(v.ph), Y(m.volts)], [X(v.ph), B]]), dot(X(v.ph), Y(m.volts), 5, SAMPLE));
       if (wrong) out.push(dot(X(m.shown), Y(m.volts), 5, BAD, true));
-      out.push(text("lab", R - 4, T + 12, vi ? "đường liền: điện cực hôm nay" : "solid line: the stick today", "end"));
-      if (!v.again) out.push(text("lab", R - 4, T + 28, vi ? "đường đứt: điều máy đo tin" : "dashed line: what the meter believes", "end"));
+      out.push(text("lab", R - 4, T + 12, vi ? "nét liền: cái que hôm nay" : "solid line: the stick today", "end"));
+      if (!v.again) out.push(text("lab", R - 4, T + 28, vi ? "nét đứt: điều máy đo tin" : "dashed line: what the meter believes", "end"));
       return out.join("");
     }
   };

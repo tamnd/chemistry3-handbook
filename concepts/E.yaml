@@ -266,19 +266,19 @@
     vi: độ cao đặc trưng
   forms:
     en: [scale heights]
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/02-half-of-it-is-below-you
   prerequisites: [gas-pressure]
 - id: troposphere
   term:
     en: troposphere
     vi: tầng đối lưu
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/03-the-layer-that-mixes
   prerequisites: [gas-pressure]
 - id: stratosphere
   term:
     en: stratosphere
     vi: tầng bình lưu
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/03-the-layer-that-mixes
   prerequisites: [troposphere]
 - id: dobson-unit
   term:

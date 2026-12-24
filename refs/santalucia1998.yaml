@@ -1,0 +1,12 @@
+key: santalucia1998
+type: article
+authors: ["John SantaLucia"]
+title: "A unified view of polymer, dumbbell, and oligonucleotide DNA nearest-neighbor thermodynamics"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "95"
+year: 1998
+pages: "1460-1465"
+doi: 10.1073/pnas.95.4.1460
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/12: "The paper that the page with the table names."

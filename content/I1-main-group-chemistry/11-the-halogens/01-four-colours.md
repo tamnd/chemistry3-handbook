@@ -23,7 +23,7 @@ $$ E = \frac{\qty{1239.84}{eV.nm}}{\lambda}. $$ {#eq:hal-gap}
 
 ::: example ex:hal-gap-of-iodine (From green light to a gap)
 Iodine vapour takes most light away at 525 nm [@atkinson2007]. This is green. The gap is
-$$ E = \frac{1239.84}{525} = \qty{2.36}{eV}, $$
+$$ E = \frac{\qty{1239.84}{}}{525} = \qty{2.36}{eV}, $$
 or $2.36 \times 96.485 = \qty{228}{kJ/mol}$. Now go the other way. Which light would a gap of 3.76 eV take? $1239.84/3.76 = \qty{330}{nm}$, and this is ultraviolet. You do not see that it is missing.
 :::
 

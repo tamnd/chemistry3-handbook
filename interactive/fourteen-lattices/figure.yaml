@@ -1,0 +1,80 @@
+# F7, chapter 13. The fourteen lattices in space, one box at a time. The still picture is figs/F7/f7-13-fourteen-lattices.py.
+# The checks: the points in one box by its letter, and the largest turn found in Python by trying the turns 2, 3, 4 and 6 about many axes on 343 or more points.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Lattice (1 to 14)", vi: "Mạng (1 đến 14)"}
+    min: 1
+    max: 14
+    step: 1
+    start: 14
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: points
+    label: {en: "Points of the lattice in one box", vi: "Số điểm mạng trong một ô"}
+    digits: 0
+  - key: order
+    label: {en: "Largest turn of this kind of lattice", vi: "Bậc quay lớn nhất của loại mạng này"}
+    digits: 0
+say:
+  tric:
+    en: "Triclinic: no edge has to fit any other one, and no angle is 90 degrees."
+    vi: "Hệ ba nghiêng: không cạnh nào phải bằng cạnh nào, và không góc nào là 90 độ."
+  mono:
+    en: "Monoclinic: one edge stands at right angles to the other two. A half turn about it fits."
+    vi: "Hệ một nghiêng: một cạnh vuông góc với hai cạnh kia. Quay nửa vòng quanh cạnh đó thì khớp."
+  orth:
+    en: "Orthorhombic: three right angles and three different edges, like a shoe box."
+    vi: "Hệ trực thoi: ba góc vuông và ba cạnh khác nhau, như một hộp giày."
+  tetr:
+    en: "Tetragonal: the floor is a square, and the height is another length."
+    vi: "Hệ bốn phương: đáy là hình vuông, và chiều cao có độ dài khác."
+  rhom:
+    en: "Rhombohedral: a cube that was pulled along its diagonal. The axis of order 3 stands upright here."
+    vi: "Hệ ba phương: một khối lập phương bị kéo dọc đường chéo. Ở đây trục bậc 3 đứng thẳng."
+  hexa:
+    en: "Hexagonal: the floor has angles of 60 and 120 degrees. Three such boxes make a six-sided column."
+    vi: "Hệ sáu phương: đáy có góc 60 và 120 độ. Ba ô như thế tạo thành một cột sáu cạnh."
+  cube:
+    en: "Cubic: all edges are equal and all angles are 90 degrees. P, I and F are the three boxes of Volume S14."
+    vi: "Hệ lập phương: mọi cạnh bằng nhau và mọi góc là 90 độ. P, I và F là ba ô của Tập S14."
+checks:
+  - in: {which: 1, turn: 25, tilt: 15}
+    out: {points: 1, order: 1, say: tric}
+  - in: {which: 2, turn: 25, tilt: 15}
+    out: {points: 1, order: 2, say: mono}
+  - in: {which: 3, turn: 25, tilt: 15}
+    out: {points: 2, order: 2, say: mono}
+  - in: {which: 4, turn: 25, tilt: 15}
+    out: {points: 1, order: 2, say: orth}
+  - in: {which: 5, turn: 25, tilt: 15}
+    out: {points: 2, order: 2, say: orth}
+  - in: {which: 6, turn: 25, tilt: 15}
+    out: {points: 2, order: 2, say: orth}
+  - in: {which: 7, turn: 25, tilt: 15}
+    out: {points: 4, order: 2, say: orth}
+  - in: {which: 8, turn: 25, tilt: 15}
+    out: {points: 1, order: 4, say: tetr}
+  - in: {which: 9, turn: 25, tilt: 15}
+    out: {points: 2, order: 4, say: tetr}
+  - in: {which: 10, turn: 25, tilt: 15}
+    out: {points: 1, order: 3, say: rhom}
+  - in: {which: 11, turn: 25, tilt: 15}
+    out: {points: 1, order: 6, say: hexa}
+  - in: {which: 12, turn: 25, tilt: 15}
+    out: {points: 1, order: 4, say: cube}
+  - in: {which: 13, turn: 25, tilt: 15}
+    out: {points: 2, order: 4, say: cube}
+  - in: {which: 14, turn: 25, tilt: 15}
+    out: {points: 4, order: 4, say: cube}

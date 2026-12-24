@@ -1,0 +1,1 @@
+- Added: F5 Chapter 7, "Spectra", in Vietnamese, with its figures and the words of spectra in the glossary.

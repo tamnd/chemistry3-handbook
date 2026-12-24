@@ -1,0 +1,11 @@
+key: epabagasse2026
+type: web
+title: "AP-42, Section 1.8: Bagasse Combustion in Sugar Mills"
+publisher: United States Environmental Protection Agency
+year: 1996
+url: https://www.epa.gov/sites/default/files/2020-09/documents/1.8_bagasse_combustion_in_sugar_mills.pdf
+accessed: 2026-12-24
+open: true
+note: "Wet fibre as it is burned has 3000 to 4000 Btu for each pound, that is 7.0 to 9.3 MJ/kg, and most of it has 45 to 55 percent of water. The page does not say which of the two heating values it means."
+uses:
+  T1/09: "The heat of the wet fibre of a sugar mill."

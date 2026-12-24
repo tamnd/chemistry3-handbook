@@ -1,2 +1,0 @@
-- Changed: The page budget of F3 is counted again from the built draft, with the 43 added figures in it: 698 pages, and it was 704.
-- Fixed: The caption of the figure with the push of the package in Chapter 3 of F3 says that the sides are scatters and the areas their squares.

@@ -1,0 +1,16 @@
+key: trenberthsmith2005
+type: article
+authors:
+  - "Kevin E. Trenberth"
+  - "Lesley Smith"
+title: "The Mass of the Atmosphere: A Constraint on Global Analyses"
+journal: "Journal of Climate"
+volume: "18"
+number: "6"
+year: 2005
+pages: "864-875"
+doi: "10.1175/JCLI-3299.1"
+open: true
+note: "Only the abstract was read."
+uses:
+  E2/03: "The mean pressure at the ground, 985.50 hPa, and the mass of the whole air. The abstract only."

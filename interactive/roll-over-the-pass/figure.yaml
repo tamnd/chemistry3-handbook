@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: s
-    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên đường đi (pm tính từ đèo)"}
+    label: {en: "Place on the way (pm from the pass)", vi: "Vị trí trên con đường (pm tính từ đèo)"}
     min: -100
     max: 100
     step: 5
@@ -39,13 +39,13 @@ say:
     vi: "Trong thung lũng thứ nhất: một cặp, và một nguyên tử ở xa. Hãy đưa điểm về phía đèo."
   slope:
     en: "On the slope, at {e} kJ/mol. Turn the model and look across the way: the ground rises on both sides."
-    vi: "Trên sườn dốc, ở {e} kJ/mol. Hãy xoay mô hình và nhìn ngang đường đi: mặt đất dốc lên ở cả hai bên."
+    vi: "Trên sườn dốc, ở {e} kJ/mol. Hãy xoay mô hình và nhìn ngang con đường: mặt đất dốc lên ở cả hai bên."
   pass:
     en: "On the pass: {e} kJ/mol. Along the way this is a top. Across the way it is a bottom."
-    vi: "Trên đèo: {e} kJ/mol. Dọc theo đường đi, đây là đỉnh. Ngang đường đi, đây là đáy."
+    vi: "Trên đèo: {e} kJ/mol. Dọc theo con đường, đây là đỉnh. Ngang con đường, đây là đáy."
   end:
     en: "In the second valley: a new pair, and the old partner flies away."
-    vi: "Trong thung lũng thứ hai: một cặp mới, và bạn cũ bay đi."
+    vi: "Trong thung lũng thứ hai: một cặp mới, và nguyên tử cũ bay đi."
 checks:
   - in: {s: -100, turn: 0, tilt: 26}
     out: {a: 189, b: 74.5, e: 6, say: start}

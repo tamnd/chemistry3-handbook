@@ -2,7 +2,7 @@
 # The points of 1789 are those of the book, and the points of today are those of the chapter. The still picture is figs/F6/f6-05-melted-ice-slider.py.
 inputs:
   - key: ice
-    label: {en: "Pounds of ice for one pound of fuel", vi: "Số pound băng cho một pound nhiên liệu"}
+    label: {en: "Pounds of ice for one pound of fuel", vi: "Số pound nước đá cho một pound nhiên liệu"}
     min: 0
     max: 450
     step: 0.5
@@ -19,28 +19,28 @@ readout:
     unit: "kJ/g"
     digits: 1
   - key: water
-    label: {en: "Water that runs out of the inner ice", vi: "Nước chảy ra từ lớp băng trong"}
+    label: {en: "Water that runs out of the inner ice", vi: "Nước chảy ra từ nước đá bên trong"}
     unit: "kg"
     digits: 2
 say:
   none:
     en: "No ice has melted, so no heat has come out."
-    vi: "Không có băng nào tan, vậy không có nhiệt nào thoát ra."
+    vi: "Không có nước đá nào tan, vậy không có nhiệt nào thoát ra."
   pair:
     en: "Charcoal and phosphorus of 1789 lie nearly on one spot. Charcoal is still right today. Phosphorus is not."
-    vi: "Than củi và phosphorus năm 1789 nằm gần như cùng một chỗ. Than củi đến nay vẫn đúng. Phosphorus thì không."
+    vi: "Than và phosphorus của năm 1789 nằm gần như cùng một chỗ. Con số của than đến nay vẫn đúng. Của phosphorus thì không."
   phosphorus:
     en: "Here phosphorus should have been. The machine of 1789 gave more than a third too much."
-    vi: "Phốt pho đáng lẽ phải ở đây. Máy năm 1789 cho kết quả cao hơn giá trị đúng trên một phần ba."
+    vi: "Đáng lẽ phosphorus phải ở đây. Cái máy năm 1789 cho nhiều hơn giá trị đúng trên một phần ba."
   old:
     en: "Hydrogen in 1789: three times as much ice as charcoal, and still almost a third too little."
-    vi: "Hydrogen năm 1789: lượng băng gấp ba than củi, mà vẫn thiếu gần một phần ba."
+    vi: "Hydrogen năm 1789: nước đá nhiều gấp ba lần so với than, mà vẫn thiếu gần một phần ba."
   now:
     en: "Hydrogen today. No fuel of this chapter gives more heat for one gram."
-    vi: "Hydrogen theo số liệu hôm nay. Không nhiên liệu nào trong chương này cho nhiều nhiệt hơn trên một gam."
+    vi: "Hydrogen ngày nay. Trong chương này không nhiên liệu nào cho nhiều nhiệt hơn từ một gam."
   line:
     en: "Three more pounds of ice for one pound of fuel mean one more kilojoule for each gram."
-    vi: "Thêm ba pound băng cho một pound nhiên liệu nghĩa là thêm một kilôjun cho mỗi gam."
+    vi: "Thêm ba pound nước đá cho một pound nhiên liệu nghĩa là thêm một kilôjun cho mỗi gam."
 # Computed in Python: 0.334 kJ/g times the pounds, and pounds times grams.
 checks:
   - in: {ice: 0, fuel: 10}

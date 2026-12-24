@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-12-check-stop-the-chain from figs/O1/o1-12-check-stop-the-chain.py, function check_stop; fig:rad-check-stop -->
-<metadata id="m3-figure">{"name": "o1-12-check-stop-the-chain", "source": "figs/O1/o1-12-check-stop-the-chain.py", "function": "check_stop", "labels": ["fig:rad-check-stop"], "sha256": "0029353e87eff2700c2530e8ac5c180e701bfa2a94cf418dac2d1f265cd35bdf", "kind": "structure", "alt": "Four molecules. BHT, a benzene ring with an O-H group and two large groups beside it. Decane, a chain of ten carbons. Ascorbic acid, a small ring with an O-H group on each end of a double bond. Menthol, a ring without double bonds with one O-H group."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-check-stop-the-chain", "source": "figs/O1/o1-12-check-stop-the-chain.py", "function": "check_stop", "labels": ["fig:rad-check-stop"], "sha256": "1bfdb8a24aabd946d859d34f79d49d8995401ff73605d3ad3972e6dd42d85bb4", "kind": "structure", "alt": "Four molecules. BHT, a benzene ring with an O-H group and two large groups beside it. Decane, a chain of ten carbons. Ascorbic acid, a small ring with an O-H group on each end of a double bond. Menthol, a ring without double bonds with one O-H group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

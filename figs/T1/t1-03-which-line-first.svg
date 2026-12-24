@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t1-03-which-line-first from figs/T1/t1-03-which-line-first.py, function way; fig:mbl-which-line-first -->
-<metadata id="m3-figure">{"name": "t1-03-which-line-first", "source": "figs/T1/t1-03-which-line-first.py", "function": "way", "labels": ["fig:mbl-which-line-first"], "sha256": "fc36f04b414c796218445690c6594a8be5d0c466d4148613c9d3acab59740b78", "kind": "drawing", "alt": "Three boxes in a row: boil down, dry, mix. 1000 kg of milk with 13 percent of dry stuff come in. Between the first two boxes the stream has 45 percent and no mass, between the next two 96 percent and no mass. Water leaves the first two boxes at the top. 65 kg of sugar enter the mixer from below, and a powder without numbers leaves. In a ring at each dotted line stands what is free: 0 at the first box, 1 at the dryer, 1 at the mixer, 2 at the line round the whole."}</metadata>
+<metadata id="m3-figure">{"name": "t1-03-which-line-first", "source": "figs/T1/t1-03-which-line-first.py", "function": "way", "labels": ["fig:mbl-which-line-first"], "sha256": "862039a16aa6519b15ad08948020cb80ea93fd98d6a63bc8e02cefb8c3463d7a", "kind": "drawing", "alt": "Three boxes in a row: boil down, dry, mix. 1000 kg of milk with 13 percent of dry stuff come in. Between the first two boxes the stream has 45 percent and no mass, between the next two 96 percent and no mass. Water leaves the first two boxes at the top. 65 kg of sugar enter the mixer from below, and a powder without numbers leaves. In a ring at each dotted line stands what is free: 0 at the first box, 1 at the dryer, 1 at the mixer, 2 at the line round the whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,21 +249,21 @@
 <use xlink:href="#glyph-0-18" x="158.809" y="94.887"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-27" x="137.141" y="128.698"/>
-<use xlink:href="#glyph-0-16" x="141.299" y="128.698"/>
+<use xlink:href="#glyph-0-27" x="137.141" y="138.14"/>
+<use xlink:href="#glyph-0-16" x="141.299" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="147.693" y="128.698"/>
+<use xlink:href="#glyph-0-25" x="147.693" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="152.396" y="128.698"/>
-<use xlink:href="#glyph-0-7" x="156.393" y="128.698"/>
+<use xlink:href="#glyph-0-13" x="152.396" y="138.14"/>
+<use xlink:href="#glyph-0-7" x="156.393" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="159.657" y="128.698"/>
-<use xlink:href="#glyph-0-13" x="163.484" y="128.698"/>
-<use xlink:href="#glyph-0-6" x="167.481" y="128.698"/>
-<use xlink:href="#glyph-0-12" x="172.328" y="128.698"/>
+<use xlink:href="#glyph-0-26" x="159.657" y="138.14"/>
+<use xlink:href="#glyph-0-13" x="163.484" y="138.14"/>
+<use xlink:href="#glyph-0-6" x="167.481" y="138.14"/>
+<use xlink:href="#glyph-0-12" x="172.328" y="138.14"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="238.759" y="94.887"/>
@@ -273,21 +273,21 @@
 <use xlink:href="#glyph-0-18" x="250.205" y="94.887"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-28" x="227.717" y="128.698"/>
-<use xlink:href="#glyph-0-15" x="231.875" y="128.698"/>
+<use xlink:href="#glyph-0-28" x="227.717" y="138.14"/>
+<use xlink:href="#glyph-0-15" x="231.875" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-25" x="238.269" y="128.698"/>
+<use xlink:href="#glyph-0-25" x="238.269" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="242.972" y="128.698"/>
-<use xlink:href="#glyph-0-7" x="246.969" y="128.698"/>
+<use xlink:href="#glyph-0-13" x="242.972" y="138.14"/>
+<use xlink:href="#glyph-0-7" x="246.969" y="138.14"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-26" x="250.233" y="128.698"/>
-<use xlink:href="#glyph-0-13" x="254.06" y="128.698"/>
-<use xlink:href="#glyph-0-6" x="258.057" y="128.698"/>
-<use xlink:href="#glyph-0-12" x="262.904" y="128.698"/>
+<use xlink:href="#glyph-0-26" x="250.233" y="138.14"/>
+<use xlink:href="#glyph-0-13" x="254.06" y="138.14"/>
+<use xlink:href="#glyph-0-6" x="258.057" y="138.14"/>
+<use xlink:href="#glyph-0-12" x="262.904" y="138.14"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-14" x="339.315" y="94.887"/>

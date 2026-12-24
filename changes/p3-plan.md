@@ -1,1 +1,0 @@
-- Added: the detailed plan of P3, Chemical Thermodynamics: 14 chapters with their sections, 606 figures, labs, problems, data and sources, and shared tables so that twelve chapters can start at once. The entry of P3 in the roadmap now gives three numbers for ammonia at 450 °C and 100 atm: 16.2 percent for ideal gases, 16.9 for real ones, and 16.35 measured in 1923.

@@ -1,0 +1,55 @@
+body,group,acting,moves,colors,drawings,left_as_they_are,different
+octahedron,Oh,turns,24,AAAAAB,6,1E:6 8C3:0 6C2':0 6C4:2 3C2:2,1
+octahedron,Oh,all moves,48,AAAAAB,6,1E:6 8C3:0 6C2':0 6C4:2 3C2:2 1i:0 8S6:0 6sd:2 6S4:0 3sh:4,1
+octahedron,Oh,turns,24,AAAABB,15,1E:15 8C3:0 6C2':3 6C4:1 3C2:3,2
+octahedron,Oh,all moves,48,AAAABB,15,1E:15 8C3:0 6C2':3 6C4:1 3C2:3 1i:3 8S6:0 6sd:3 6S4:1 3sh:7,2
+octahedron,Oh,turns,24,AAABBB,20,1E:20 8C3:2 6C2':0 6C4:0 3C2:4,2
+octahedron,Oh,all moves,48,AAABBB,20,1E:20 8C3:2 6C2':0 6C4:0 3C2:4 1i:0 8S6:0 6sd:4 6S4:0 3sh:8,2
+octahedron,Oh,turns,24,AAAABC,30,1E:30 8C3:0 6C2':0 6C4:2 3C2:2,2
+octahedron,Oh,all moves,48,AAAABC,30,1E:30 8C3:0 6C2':0 6C4:2 3C2:2 1i:0 8S6:0 6sd:2 6S4:0 3sh:12,2
+octahedron,Oh,turns,24,AAABBC,60,1E:60 8C3:0 6C2':0 6C4:0 3C2:4,3
+octahedron,Oh,all moves,48,AAABBC,60,1E:60 8C3:0 6C2':0 6C4:0 3C2:4 1i:0 8S6:0 6sd:4 6S4:0 3sh:16,3
+octahedron,Oh,turns,24,AABBCC,90,1E:90 8C3:0 6C2':6 6C4:0 3C2:6,6
+octahedron,Oh,all moves,48,AABBCC,90,1E:90 8C3:0 6C2':6 6C4:0 3C2:6 1i:6 8S6:0 6sd:6 6S4:0 3sh:18,5
+octahedron,Oh,turns,24,AABBCD,180,1E:180 8C3:0 6C2':0 6C4:0 3C2:4,8
+octahedron,Oh,all moves,48,AABBCD,180,1E:180 8C3:0 6C2':0 6C4:0 3C2:4 1i:0 8S6:0 6sd:4 6S4:0 3sh:24,6
+octahedron,Oh,turns,24,ABCDEF,720,1E:720 8C3:0 6C2':0 6C4:0 3C2:0,30
+octahedron,Oh,all moves,48,ABCDEF,720,1E:720 8C3:0 6C2':0 6C4:0 3C2:0 1i:0 8S6:0 6sd:0 6S4:0 3sh:0,15
+octahedron,Oh,turns,24,any of 2,64,1E:64 8C3:4 6C2':8 6C4:8 3C2:16,10
+octahedron,Oh,all moves,48,any of 2,64,1E:64 8C3:4 6C2':8 6C4:8 3C2:16 1i:8 8S6:2 6sd:16 6S4:4 3sh:32,10
+octahedron,Oh,turns,24,any of 3,729,1E:729 8C3:9 6C2':27 6C4:27 3C2:81,57
+octahedron,Oh,all moves,48,any of 3,729,1E:729 8C3:9 6C2':27 6C4:27 3C2:81 1i:27 8S6:3 6sd:81 6S4:9 3sh:243,56
+cube corners,Oh,turns,24,any of 2,256,1E:256 8C3:16 6C2':16 6C4:4 3C2:16,23
+cube corners,Oh,all moves,48,any of 2,256,1E:256 8C3:16 6C2':16 6C4:4 3C2:16 1i:16 8S6:4 6sd:64 6S4:4 3sh:16,22
+tetrahedron,Td,turns,12,AABB,6,1E:6 8C3:0 3C2:2,1
+tetrahedron,Td,all moves,24,AABB,6,1E:6 8C3:0 3C2:2 6S4:0 6sd:2,1
+tetrahedron,Td,turns,12,AABC,12,1E:12 8C3:0 3C2:0,1
+tetrahedron,Td,all moves,24,AABC,12,1E:12 8C3:0 3C2:0 6S4:0 6sd:2,1
+tetrahedron,Td,turns,12,ABCD,24,1E:24 8C3:0 3C2:0,2
+tetrahedron,Td,all moves,24,ABCD,24,1E:24 8C3:0 3C2:0 6S4:0 6sd:0,1
+square,D4h,turns,8,AABB,6,1E:6 2C4:0 1C2:2 2C2':2 2C2'':2,2
+square,D4h,all moves,16,AABB,6,1E:6 2C4:0 1C2:2 2C2':2 2C2'':2 1i:2 2S4:0 1sh:6 2sv:2 2sd:2,2
+square,D4h,turns,8,AABC,12,1E:12 2C4:0 1C2:0 2C2':2 2C2'':0,2
+square,D4h,all moves,16,AABC,12,1E:12 2C4:0 1C2:0 2C2':2 2C2'':0 1i:0 2S4:0 1sh:12 2sv:2 2sd:0,2
+square,D4h,turns,8,ABCD,24,1E:24 2C4:0 1C2:0 2C2':0 2C2'':0,3
+square,D4h,all moves,16,ABCD,24,1E:24 2C4:0 1C2:0 2C2':0 2C2'':0 1i:0 2S4:0 1sh:24 2sv:0 2sd:0,3
+hexagon,D6h,turns,12,AAAABB,15,1E:15 2C6:0 2C3:0 1C2:3 3C2':3 3C2'':3,3
+hexagon,D6h,all moves,24,AAAABB,15,1E:15 2C6:0 2C3:0 1C2:3 3C2':3 3C2'':3 1i:3 2S3:0 2S6:0 1sh:15 3sd:3 3sv:3,3
+hexagon,D6h,turns,12,AAABBB,20,1E:20 2C6:0 2C3:2 1C2:0 3C2':4 3C2'':0,3
+hexagon,D6h,all moves,24,AAABBB,20,1E:20 2C6:0 2C3:2 1C2:0 3C2':4 3C2'':0 1i:0 2S3:2 2S6:0 1sh:20 3sd:0 3sv:4,3
+hexagon,D6h,turns,12,AAAABC,30,1E:30 2C6:0 2C3:0 1C2:0 3C2':2 3C2'':0,3
+hexagon,D6h,all moves,24,AAAABC,30,1E:30 2C6:0 2C3:0 1C2:0 3C2':2 3C2'':0 1i:0 2S3:0 2S6:0 1sh:30 3sd:0 3sv:2,3
+hexagon,D6h,turns,12,AAABBC,60,1E:60 2C6:0 2C3:0 1C2:0 3C2':4 3C2'':0,6
+hexagon,D6h,all moves,24,AAABBC,60,1E:60 2C6:0 2C3:0 1C2:0 3C2':4 3C2'':0 1i:0 2S3:0 2S6:0 1sh:60 3sd:0 3sv:4,6
+hexagon,D6h,turns,12,AAABCD,120,1E:120 2C6:0 2C3:0 1C2:0 3C2':0 3C2'':0,10
+hexagon,D6h,all moves,24,AAABCD,120,1E:120 2C6:0 2C3:0 1C2:0 3C2':0 3C2'':0 1i:0 2S3:0 2S6:0 1sh:120 3sd:0 3sv:0,10
+prism,D3h,turns,6,AAAABB,15,1E:15 2C3:0 3C2:3,4
+prism,D3h,all moves,12,AAAABB,15,1E:15 2C3:0 3C2:3 1sh:3 2S3:0 3sv:3,3
+prism,D3h,turns,6,AAABBB,20,1E:20 2C3:2 3C2:0,4
+prism,D3h,all moves,12,AAABBB,20,1E:20 2C3:2 3C2:0 1sh:0 2S3:0 3sv:4,3
+bipyramid,D3h,turns,6,AAABB,10,1E:10 2C3:1 3C2:2,3
+bipyramid,D3h,all moves,12,AAABB,10,1E:10 2C3:1 3C2:2 1sh:4 2S3:1 3sv:4,3
+bipyramid,D3h,turns,6,AAABC,20,1E:20 2C3:2 3C2:0,4
+bipyramid,D3h,all moves,12,AAABC,20,1E:20 2C3:2 3C2:0 1sh:6 2S3:0 3sv:6,4
+bipyramid,D3h,turns,6,AABBC,30,1E:30 2C3:0 3C2:2,6
+bipyramid,D3h,all moves,12,AABBC,30,1E:30 2C3:0 3C2:2 1sh:6 2S3:0 3sv:6,5

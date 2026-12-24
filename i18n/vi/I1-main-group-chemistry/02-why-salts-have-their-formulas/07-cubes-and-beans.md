@@ -1,7 +1,7 @@
 ---
 title: Khối lập phương trong đĩa, và một tinh thể bằng hạt đậu
 source: content/I1-main-group-chemistry/02-why-salts-have-their-formulas/07-cubes-and-beans.md
-source_hash: 2b29d542
+source_hash: bf40e822
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Hãy đọc phần này trước. Mối nguy ở đây là có người uống n
 
 - **Nước muối:** cốc này chứa hơn 30 g muối. Chừng ấy muối làm người ta ốm nặng, và trẻ nhỏ còn dễ bị hơn [@poisoncontrolsalt2026]. Vì vậy hãy viết "nước muối, không được uống" lên cốc và lên đĩa. Trong những ngày để yên, cốc và đĩa nằm ở chỗ không đứa trẻ nào và không con vật nào với tới được.
 - **Nước ấm:** nước lấy từ vòi và nóng nhiều nhất 50 °C. Người lớn rót nước. Trong bài này không có gì được đun, trên bếp hay bằng cách nào khác.
-- **Mắt và tay:** đeo kính bảo hộ khi bạn rót và khuấy, và khi bạn nhấc tinh thể ra khỏi đĩa. Nước muối bắn vào mắt thì xót. Khi bị vào mắt: rửa ngay dưới nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Sau đó gọi trung tâm chống độc [@poisoncontrol2026]. Làm xong thì rửa tay.
+- **Mắt và tay:** đeo kính bảo hộ khi bạn rót và khuấy, và khi bạn nhấc tinh thể ra khỏi đĩa. Nước muối bắn vào mắt thì xót. Khi bị vào mắt: rửa ngay dưới nước chảy, ít nhất 15 đến 20 phút, và tháo kính áp tròng. Trong lúc bạn rửa, một người khác gọi trung tâm chống độc. Nếu không có ai khác ở đó, hãy rửa trước rồi mới gọi [@poisoncontrol2026]. Làm xong thì rửa tay.
 - **Cái cân:** một số cân bỏ túi có pin cúc áo, và trẻ nhỏ nuốt phải pin cúc áo có thể bị tổn thương nặng chỉ trong hai giờ [@poisoncontrolbattery2026]. Vì vậy nắp hộp pin luôn đóng kín, và sau bài thực hành thì cất cân ở chỗ trẻ nhỏ không với tới. Nếu một đứa trẻ đã nuốt phải pin, hãy gọi ngay số cấp cứu, và không làm cho trẻ nôn.
 - **Không phải để ăn:** không ai nếm các tinh thể, và muối không quay lại nhà bếp. Rửa sạch cốc, thìa và đĩa.
 - **Vứt bỏ:** muối và nước muối đổ vào chậu rửa cùng với thật nhiều nước.
