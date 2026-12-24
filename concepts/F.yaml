@@ -1624,12 +1624,12 @@
 - id: type-theory
   term:
     en: theory of types
-  home: F6/08-the-shape-of-molecules
+  home: F6/08-the-shape-of-molecules/01-letters-that-change-places
   prerequisites: [chemical-formula]
 - id: isomer-counting
   term:
     en: counting of isomers
-  home: F6/08-the-shape-of-molecules
+  home: F6/08-the-shape-of-molecules/04-count-what-you-cannot-see
   prerequisites: [constitutional-isomers]
 - id: triad
   term:
