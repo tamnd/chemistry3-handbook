@@ -47,7 +47,7 @@ A molecule often has a small group and one more move that goes well with all oth
 trans-1,2-Dichloroethene with its axis, its centre and its mirror, and the four rows from two signs.
 :::
 
-Compare this table with the one of water. The columns have other headings, and the rows stand in another order. The numbers are the same four rows of signs. Two boxes with quite different molecules can have one and the same table of numbers. You met this in Chapter 4: their tables of moves have the same pattern. The numbers follow from the pattern, and only the names tell you what the moves do in space.
+Compare this table with the one of water. The columns have other headings, and the rows stand in another order. The numbers are the same four rows of signs. Two boxes with different molecules can have one and the same table of numbers. You met this in Chapter 4: their tables of moves have the same pattern. The numbers follow from the pattern, and only the names tell you what the moves do in space.
 
 ::: remark
 g and u stand for the German words *gerade* and *ungerade*, "even" and "odd". They speak of the centre and of nothing else. Ammonia and water have no centre, so their rows have no g and no u.

@@ -68,7 +68,7 @@ The bend in the direction $x$ is then printed as $\mathrm{B_{3u}}$, and the bend
 ## Axes first {#sec:chr-axes-first}
 
 ::: example ex:chr-water-in-two-books (One motion, two names)
-*The case.* The two O–H bonds of water can stretch in turn: one becomes longer while the other one becomes shorter. One book says that this motion belongs to $\mathrm{B_2}$. Another one says $\mathrm{B_1}$. Which one has the misprint?
+*The case.* The two O-H bonds of water can stretch in turn: one becomes longer while the other one becomes shorter. One book says that this motion belongs to $\mathrm{B_2}$. Another one says $\mathrm{B_1}$. Which one has the misprint?
 
 *Look at the axes.* In the first book the molecule lies in the plane $yz$. The motion is carried along by the mirror of the molecule and reversed by the mirror across it. The mirror across is $\sigma(xz)$ there, so the numbers are 1, −1, −1, 1. This is $\mathrm{B_2}$.
 
