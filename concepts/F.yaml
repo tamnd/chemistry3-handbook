@@ -1820,7 +1820,7 @@
   term:
     en: reduction formula
     vi: công thức khai triển biểu diễn
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/01-how-much-of-each-row
   prerequisites: [character-table]
 - id: direct-product
   term:
@@ -1828,7 +1828,7 @@
     vi: tích trực tiếp
   forms:
     en: [direct products]
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/03-row-times-row
   prerequisites: [character-table]
 - id: degree-of-freedom
   term:
@@ -1856,7 +1856,7 @@
     vi: toán tử chiếu
   forms:
     en: [projection operators]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [reduction-formula]
 - id: symmetry-adapted-combination
   term:
@@ -1864,7 +1864,7 @@
     vi: tổ hợp thích ứng đối xứng
   forms:
     en: [symmetry-adapted combinations]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [projection-operator]
 - id: ligand-group-orbital
   term:
