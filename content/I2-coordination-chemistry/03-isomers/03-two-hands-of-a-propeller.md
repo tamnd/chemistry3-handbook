@@ -62,7 +62,7 @@ Three en on a prism, the two forms. The mirror plane is drawn in grey. What is o
 
 It took years. A left and a right salt go into the water together and come out together. To part them, somebody needs a helper that has a hand itself (@sec:mir-helper). Victor King, a student of Werner from America, did about two thousand crystallizations in 1910 and 1911, and in June 1911 it worked [@wikipediaking2026]. The salts that Werner names first in his lecture are not the propellers with three en. They have two en and two different ligands side by side. In 1911 too, Werner printed the first of a long row of papers on the cobalt atom with hands [@werner1911].
 
-In 1913 he could give the list [@nobel1913]. The propellers with three en: with cobalt, with chromium and with rhodium, all taken apart. Another propeller, with iron and three larger molecules, too. And then a second kind, which closes the circle with our two bottles.
+In 1913 he could give the list [@nobel1913]. The propellers with three en: with cobalt, with chromium and with rhodium, all taken apart. The one with cobalt is a yellow-orange salt, and both of its hands have this colour [@wikipediacoen32026]. Another propeller, with iron and three larger molecules, too. And then a second kind, which closes the circle with our two bottles.
 
 ::: example ex:cis-two-en-two-chloride (The green ion and the violet ion)
 How many forms has $\ce{[CoCl2(en)2]+}$, and which of them have a hand?

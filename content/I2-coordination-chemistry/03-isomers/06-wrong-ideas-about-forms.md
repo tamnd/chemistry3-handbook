@@ -2,7 +2,7 @@
 title: Four Wrong Ideas about Forms
 ---
 
-For each idea we say what evidence we have that people think so. In this chapter it is thin. We found one small study about isomers of complexes, and none that counts these four mistakes.
+For each idea we say what evidence we have that people think so. In this chapter it is thin. Of 140 university students many gave wrong answers about complexes, of many different kinds [@sreenivasulu2019], but we could read only the summary. We found one small study about isomers of complexes, and none that counts these four mistakes.
 
 ::: misconception mis:cis-two-drawings (Two drawings are two isomers)
 "I have drawn four different pictures of $\ce{[MA4B2]}$. So there are four isomers."

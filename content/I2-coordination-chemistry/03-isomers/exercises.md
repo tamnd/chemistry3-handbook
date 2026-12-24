@@ -141,7 +141,7 @@ A solution of pure Λ-$\ce{[Co(en)3]^3+}$ turns yellow light by an angle that we
 ## An evening's work
 
 ::: exercise exr:cis-count-by-turns {level=3 kind=derivation}
-Count the forms of $\ce{[MA2B2C2]}$ on the octahedron with the turns alone, without a list and without a tree (@der:cis-count-of-forms).
+Count the forms of $\ce{[MA2B2C2]}$ on the octahedron only with the turns, without a list and without a tree (@der:cis-count-of-forms).
 
 1. Sort the 24 turns into the five kinds of @fig:cis-turns. For each kind write down which corners stay and which change places in pairs, in threes or in fours.
 2. An arrangement is unchanged when all corners of such a group have the same ligand. For each kind of turn, count these arrangements.

@@ -37,7 +37,7 @@ The lab takes about 90 minutes, by yourself or with a second person. You need th
 | prism, mirror images as one | | |
 | octahedron | | |
 
-**3. The bottles.** Now read what chemists had found by 1913. With four ligands of one kind and two of another: two forms, in more than twenty series with cobalt alone, and never a third. With three and three: one compound was named, with two forms [@nobel1913]. Write behind each shape: does it ask for more than was found, for less, or for the same?
+**3. The bottles.** Now read what chemists had found by 1913. With four ligands of one kind and two of another: two forms, in more than twenty series for cobalt, and never a third. With three and three: one compound was named, with two forms [@nobel1913]. Write behind each shape: does it ask for more than was found, for less, or for the same?
 
 **4. How sure?** Write one sentence that begins with "The octahedron is", and one that begins with "It could still be that". Then give a number in percent. This step is the point of the page. Do not go on before you have written both.
 

@@ -58,7 +58,9 @@ Let a shape allow $n$ forms of a formula. If *more* than $n$ forms are found, th
 This holds when the forms differ only in the places of the ligands round the metal.
 :::
 
-Read the last sentence twice. It has a hole in it, and in @sec:cis-one-place-two-forms something will crawl through.
+See the first half at work, with four places instead of six. There are two salts with the formula $\ce{[PtCl2(NH3)2]}$ (@sec:cpx-square). On a tetrahedron every corner is a neighbour of every other one, so it allows one form of $\ce{MA2B2}$. Two were found. The tetrahedron is out, at least for one of them. A flat square allows two, cis and trans, and so it stays.
+
+Now read the last sentence of the law twice. It has a hole in it, and in @sec:cis-one-place-two-forms something will crawl through.
 
 So a thing that exists is a strong witness, and a thing that is missing is a weak one. Weak is not nothing. One series with a missing form says little. More than twenty series, all with the *same* form missing, say much more. But how much more? That depends on whether the twenty are twenty different accidents or one accident twenty times over. You will put numbers on this in @exr:cis-how-sure.
 
@@ -70,7 +72,7 @@ This is not only a matter of caution. Werner had an empty place on his own shelf
 The empty place for the violet salt with four ammonia. The octahedron asked for it from the beginning. The bottle came fourteen years later.
 :::
 
-The octahedron says that $\ce{[CoCl2(NH3)4]Cl}$ must have two forms. In 1893 there was one, the green one. Where was the violet one? The twins that people knew had en in them or a similar molecule with carbon. Some said, "with some semblance of justification", as Werner put it later, that the carbon was the reason for the twins, and not the places round the metal [@nobel1913].
+The octahedron says that $\ce{[CoCl2(NH3)4]Cl}$ must have two forms. In 1893 there was one, the green one. Its old name was *praseo*, and a violet twin would be a *violeo* salt [@wikipediametalammine2026]. Where was it? The twins that people knew had en in them or a similar molecule with carbon. Some said, "with some semblance of justification", as Werner put it later, that the carbon was the reason for the twins, and not the places round the metal [@nobel1913].
 
 In 1907 Werner described the violet salt with four ammonia and no carbon in the ion [@werner1907violeo]. The place was filled after fourteen years.
 
