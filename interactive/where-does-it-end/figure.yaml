@@ -37,7 +37,7 @@ say:
     vi: "Phần lớn nằm trong nước. Nó đi theo dòng sông."
   soil:
     en: "Most of it is held in the soil. Read the share of the air too: it is small, and it is not zero."
-    vi: "Phần lớn được giữ trong đất. Hãy đọc cả phần trong không khí: nhỏ, nhưng không bằng không."
+    vi: "Phần lớn được giữ trong đất. Hãy đọc cả phần trong không khí: nhỏ, nhưng khác 0."
   between:
     en: "Near a border no box has most of it. A small error in a ratio changes the answer here."
     vi: "Gần ranh giới, không hộp nào giữ phần lớn. Ở đây một sai số nhỏ của tỉ số cũng làm đổi câu trả lời."

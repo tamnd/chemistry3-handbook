@@ -24,10 +24,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # what must stand in the text of each profile, with one space for each gap
 PHRASES = {
     "tp21": ["Log Kow -0.24", "Log Koc 0.73 (estimated)"],
-    "tp115": ["Log Kow 1.46", "Log Koc 1.21–1.96"],
-    "tp3": ["Log Kow 2.13", "Log Koc 1.8–1.9"],
-    "tp67": ["Log Kow 3.30", "Log Koc 2.05–3.97"],
-    "tp18": ["Log Kow 3.40", "Log Koc 2.2–2.54"],
+    "tp115": ["Log Kow 1.46", "Log Koc 1.21\u20131.96"],
+    "tp3": ["Log Kow 2.13", "Log Koc 1.8\u20131.9"],
+    "tp67": ["Log Kow 3.30", "Log Koc 2.05\u20133.97"],
+    "tp18": ["Log Kow 3.40", "Log Koc 2.2\u20132.54"],
     "tp90": ["Log octanol/water 5.73", "Log Koc 6.08", "5.22 Kenaga", "3.59"],
     "tp35": [
         "Molecular weight 354.5 318.03b", "Water 0.025 mg/L at 25°Cb 0.12 mg/L", "Log Kow 6.91b 6.51b", "Log Koc 5.18e 4.70f", "8.3x10-6 atm-m3/molb",
