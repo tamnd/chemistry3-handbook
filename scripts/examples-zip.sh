@@ -2,12 +2,12 @@
 # Pack the programs of the books and the data that they read into one small zip file.
 #
 #   scripts/examples-zip.sh REF FILE.zip     scripts/examples-zip.sh v0.1.15 chemistry3-examples-v0.1.15.zip
-#   scripts/examples-zip.sh --test [REF]     pack REF (HEAD), unpack it in an empty folder, look at the licences
-#                                            and the checksums, and run go vet, go test and the first program there
+#   scripts/examples-zip.sh --test [REF]     pack REF (HEAD), unpack it in an empty folder, look for the licence
+#                                            files, and run go vet, go test and the first program there
 #
 # The files come from the commit REF and not from the working tree. The zip file has one folder with the name of the
-# zip file, and in it examples/, the two licences, README.md (examples/README.md) and each folder of data/ that a
-# program or the text of F5 names. The workflow books.yml adds the file to each release (docs/releasing.md).
+# zip file, and in it examples/, elements.yaml (a test reads it), the two licences, README.md (examples/README.md) and
+# each folder of data/ that a program or the text of F5 names. The workflow books.yml adds the file to each release (docs/releasing.md).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -22,7 +22,7 @@ pack() { # commit, zip file
   # shellcheck disable=SC2086 # one word for each folder
   git archive --format=zip --prefix="$name/" \
     --add-virtual-file="$name/README.md:$(git show "$1:examples/README.md")" \
-    -o "$2" "$1" LICENSE LICENSE-CODE examples ':(exclude)examples/README.md' $data
+    -o "$2" "$1" LICENSE LICENSE-CODE elements.yaml examples ':(exclude)examples/README.md' $data
 }
 
 try() ( # commit; the ( ) keep the cd and the trap here
@@ -45,7 +45,7 @@ try() ( # commit; the ( ) keep the cd and the trap here
   [ "$bad" = 0 ] || exit 1
   cd examples
   "${GO:-go}" vet ./...
-  "${GO:-go}" test ./...
+  "${GO:-go}" test ./... | { grep -v "no test files" || true; }
   "${GO:-go}" run ./F5/cmd/01-water | tee "$tmp/water.txt"
   grep -q '^H2O ' "$tmp/water.txt"
 )
