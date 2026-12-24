@@ -41,7 +41,7 @@ These are the answers. In question 1 it is $0.693/0.0139 = 50$ seconds. In quest
 
 > **A fast balance before the step.** When the way back is much faster than the way on, the first step is close to equilibrium, and the equilibrium constant gives the amount of the hidden substance (@def:nev-pre-equilibrium). The steady state contains this case. You reach it when $k_2$ is small beside $k_{-1}$.
 
-One more word before we start. People say "the slow step" as if each reaction had one. In this volume we use it only when one step has nearly all the control over the rate (@def:nev-rate-control). In the bend that comes now, the control moves from one step to another while you change a concentration. There is no such thing as *the* slow step of that reaction.
+One more word before we start. People say "the slow step" as if each reaction had one. In this volume we use it only when one step has nearly all the control over the rate (@def:nev-rate-control). In the bend that comes now, one step keeps the control at every concentration. What moves is the place where the molecules wait (@sec:hid-valley).
 
 ## Predict
 

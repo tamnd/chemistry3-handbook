@@ -6,6 +6,6 @@ year: 2026
 url: https://en.wikipedia.org/wiki/Functional_response
 accessed: 2026-12-24
 open: true
-note: "How the number of prey that an animal takes depends on their density, the game with discs on a board, and the likeness to the law of Michaelis and Menten."
+note: "How the number of prey that an animal takes depends on their density, the disc equation of Holling, and its likeness to the law of Michaelis and Menten."
 uses:
-  O3/05: "The game with a hand and discs behind the home lab."
+  O3/05: "The disc equation of ecology beside the law of an enzyme, before the home lab."

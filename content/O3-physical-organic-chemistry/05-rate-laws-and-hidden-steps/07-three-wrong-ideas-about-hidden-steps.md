@@ -25,7 +25,7 @@ Half of the product carries the trap. It took part after the climb, and a rate k
 ::: misconception mis:hid-bend-shows-the-way (A bend does not show a pair on the way)
 "The rate has a ceiling, so the reaction goes through the pair AB." What would you see if the pair were a car park?
 
-The same ceiling, and the same half point (@fig:hid-same-bend-twice, @der:hid-dead-end-same-bend). The bend rules out that A and B stay strangers until the end. It says nothing about the road that the pairs take. For that you need the first milliseconds, or another experiment on which the two models disagree (@sec:hid-first-moments).
+The same ceiling, and the same half point (@fig:hid-same-bend-twice, @der:hid-dead-end-same-bend). The bend rules out a single step with nothing beside it. It says nothing about the road that the pairs take. For that you need the first milliseconds, or another experiment on which the two models disagree (@sec:hid-first-moments).
 :::
 
 For the second and the third idea we found no study. We have met them in sentences of our own, and that was reason enough.

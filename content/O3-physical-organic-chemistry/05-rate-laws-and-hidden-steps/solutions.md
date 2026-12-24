@@ -22,7 +22,7 @@ title: Answers
 1. In model A, $k$ is the ceiling, 0.30 per second. In model B, $k_2 = 0.30 \times 50 = 15$ L/(mol s).
 2. In map 1 X is on the way, and in map 3 as well. In map 2 it is a dead end. Maps 1 and 2 bend with B. In map 3 A changes into X without any B, so the share of X is the same at each concentration, and the rate is of order one in B.
 3. By the mean life of a pair, $1/5000$ s, which is 0.2 milliseconds. No: that is less than the error of the clock. Try it in the cold, where a pair lives longer.
-4. "The bend rules out that A and B stay apart until the last step." It does not say what the pair does.
+4. "The bend rules out that A and B react in one step, and that nothing else happens beside it." In model B the product does form in one step, from a free A and a free B. But the pair stands beside it. The bend does not say what the pair does.
 :::
 
 ::: answer chk:the-common-ion
@@ -232,6 +232,8 @@ The slope is the same in both models. Look at where the line would have started.
 
 ::: solution exr:hid-late-or-early
 *(a)* The slope is 1.2 % in 20 ms, so 0.60 per second. At 40 ms the line has 3.0 %, which is 50 ms of this slope. So the line starts at −10 ms.
+
+So little of A is used up in 80 ms that we leave the loss out.
 
 *(b)* The balance is reached with $2000 \times 0.025 + 50 = 100$ per second, in steps of 10 ms. A line that begins 10 ms *before* the mixing means an early start. That agrees with the dead end. Model A foretells +10 ms.
 

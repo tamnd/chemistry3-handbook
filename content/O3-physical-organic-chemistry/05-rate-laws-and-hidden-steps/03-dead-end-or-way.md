@@ -2,7 +2,7 @@
 title: Dead end or way?
 ---
 
-The curve bends, so there is a pair. And since there is a pair, the reaction goes through it. The first sentence is good. The second one does not follow, and a great many people have written it.
+Say that the curve bends, and that A and B do form a pair. "So the reaction goes through the pair." This does not follow, and a great many people have written it.
 
 ::: figure fig:hid-way-and-dead-end {fig=o3-05-way-and-dead-end width=1}
 Two models. In A the pair is a station on the way to the product. In B the pair is a car park: whoever stands there has to come back before the trip goes on.
@@ -31,7 +31,9 @@ Model. The law of model A with $k$ = 2.0 per second, and the law of model B with
 
 No run of this kind can separate the two, however good it is. If your error were a thousandth, you would only know better that both fit. This is the point of Chapter 1 in its sharpest form: a rate law tells you what is in the highest pass, and how many of each. In both models one A and one B are there. A pair in a valley and a free A with a free B have the same composition.
 
-The numbers do not mean the same. In model A the ceiling is the speed of the pair. In model B the pair has no speed at all, and the ceiling is $k_2/K$. The half point is $1/K$ in both. So from the bend you may say "A and B make a pair, and half of A is in pairs at this concentration". You may not say what the pair does.
+The numbers do not mean the same. In model A the ceiling is the speed of the pair. In model B the pair has no speed at all, and the ceiling is $k_2/K$. The half point is $1/K$ in both. So if there is a pair, the bend tells you at which concentration half of A is in it. It does not tell you what the pair does.
+
+And there may be no pair at all. Let A open slowly to a cation that can go home before B catches it. Then $k_\mathrm{obs} = k_1k_2[\ce{B}]/(k_{-1} + k_2[\ce{B}])$, and this curve has the same form, too. Here nothing is full. The ceiling is $k_1$, the speed at which A opens by itself. So ask first whether you can see the pair, by a colour or a band, or whether A changes slowly when no B is there.
 
 ## The first milliseconds {#sec:hid-first-moments}
 
@@ -77,7 +79,7 @@ And if neither model fits? Both can be true together. A flask may hold one pair 
 1. A fit gives $K$ = 50 L/mol and a ceiling of 0.30 per second. What is $k$ in model A? What is $k_2$ in model B?
 2. @fig:hid-check-dead-end has three maps. In which of them is X on the way? In which of them does $k_\mathrm{obs}$ bend with B? All balances are fast.
 3. The pairs of a model fall apart with 5000 per second. How far apart are the starts of model A and model B? Can you see it, if your clock is good to half a millisecond?
-4. Finish the sentence: "The bend rules out that ______".
+4. Finish the sentence: "The bend rules out that A and B react in one step, and that ______".
 :::
 
 ::: figure fig:hid-check-dead-end {fig=o3-05-check-dead-end width=1}

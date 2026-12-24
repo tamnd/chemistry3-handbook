@@ -8,7 +8,7 @@ title: One blind hand
 
 A hand with closed eyes picks beans from a tray, one at a time. Put twice as many beans on the tray. Does the hand pick twice as many? Write down your guess: with 80 beans on the tray the hand picks ______ times as many as with 3 beans.
 
-Teachers of ecology use such a game. In it a blindfolded hand looks for discs on a board, and the hand stands for an animal that hunts. The curve that comes out has the same law as an enzyme [@wikipediafunctionalresponse2026]. Here the hand stands for A, and the beans stand for B.
+In ecology the same question is asked about an animal that hunts. With twice as much prey around it, does it eat twice as much? One of the answers, the disc equation of Holling, has the same form as the law of an enzyme [@wikipediafunctionalresponse2026]. Here the hand stands for A, and the beans stand for B.
 
 ::: lab lab:hid-one-blind-hand (Does a hand get full?) {kind=home kit=kitchen,measuring materials="dry-beans 40 g"}
 
@@ -18,7 +18,7 @@ Two people need about 30 minutes. One of you picks, and the other one is the clo
 
 Read this first. Nothing here is hot, sharp or wet, but beans are small, and a floor with beans on it is a place to fall.
 
-- **Who is there:** no child under six years is in the room, because a bean can block the breath or get stuck in a nose or an ear.
+- **Who is there:** no child under six years and no pet is in the room, because a bean can block the breath or get stuck in a nose or an ear.
 - **The place:** you both sit at a table. The eyes are closed only while the hand picks.
 - **Eyes:** you need no safety glasses, because nothing flies, splashes or breaks.
 - **The beans:** dry soybeans or other dry beans, but no kidney beans, because raw ones are poisonous. No bean goes into a mouth, and nobody cooks or eats the beans afterwards.

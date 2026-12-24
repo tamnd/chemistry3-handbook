@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-A bend says: *something is full*. A brake says: *something goes home*. @fig:hid-summary-card has both laws side by side.
+A bend asks: *what is full?* A brake asks: *what goes home?* @fig:hid-summary-card has both laws side by side.
 
 ::: figure fig:hid-summary-card {fig=o3-05-summary-bend-and-brake width=1}
 The two laws of the chapter on one card, each with its question, its two ends and the experiment that must come next.
@@ -10,7 +10,8 @@ The two laws of the chapter on one card, each with its question, its two ends an
 
 - *Make one partner boring.* In large excess it hardly changes, and each run gives one number, $k_\mathrm{obs}$ (@sec:hid-excess). With twenty times as much, the error is 5 % at most (@ex:hid-excess).
 - *An intercept is a second way* that does not need the partner. Check it with a run without the partner (@sec:hid-intercept).
-- *Saturation* means that nearly all of A is bound. The ceiling is $k$, and the half point is $1/K$ (@def:hid-saturation, @law:hid-bend).
+- *Saturation* means that nearly all of A is bound. If the pair reacts, the ceiling is $k$, and the half point is $1/K$ (@def:hid-saturation, @law:hid-bend).
+- *A bend can come without a pair:* a cation with a way home gives one, too, and then nothing is full (@sec:hid-same-curve).
 - *The order falls from 1 to 0* along the bend. It is the share of A that is free (@eq:hid-order).
 - *Fit the curve and not its reciprocal,* because the reciprocal gives the worst point the longest lever (@sec:hid-straighten).
 - *A dead end has the same bend* (@der:hid-dead-end-same-bend). The first milliseconds separate the two: late with a way, early with a dead end (@sec:hid-first-moments).

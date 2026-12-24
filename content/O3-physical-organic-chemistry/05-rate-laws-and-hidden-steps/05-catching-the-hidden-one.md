@@ -71,7 +71,7 @@ Four kinds of evidence for a hidden species, from light to heavy, each with the 
 
 | Evidence | It rules out | It leaves open |
 | --- | --- | --- |
-| a bend or a brake in the rate | one step without anything between | what the hidden one is, and with a bend also whether it is on the way |
+| a bend or a brake in the rate | one step with nothing between and nothing beside it | what the hidden one is, and with a bend also whether it is on the way |
 | a colour or a band | that nothing is there | whether it is on the way |
 | a trap: same rate, new product | that all product comes in one step from the start | whether what was caught is the *free* one |
 | an independent start: same products, constants that fit | a wrong structure for the hidden one | whether a second way runs beside it |
