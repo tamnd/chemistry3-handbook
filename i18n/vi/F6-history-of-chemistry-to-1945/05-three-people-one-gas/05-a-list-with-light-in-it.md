@@ -95,7 +95,7 @@ Dành cho @chk:tpo-which-stay. Năm tấm thẻ trên bàn của một nhà hoá
 
 Cuốn sách ra ở Paris năm 1789. Tháng 7 cùng năm, ngục Bastille thất thủ. Trong bốn năm, hai cuộc cách mạng đi cạnh nhau, và lúc đầu chúng giúp nhau. Các đơn vị đo cũ với pound và grain phải ra đi, và Lavoisier ngồi trong uỷ ban lo các đơn vị mới [@sciencehistorylavoisier2026].
 
-Nhưng ông có hai chỗ làm. Ở một chỗ, ông cân các chất khí. Ở chỗ kia, ông thu thuế. Từ năm 1768 ông là thành viên của *Ferme générale*, một công ti của những người giàu thu thuế cho nhà vua và giữ lại một khoản lời lớn cho mình [@sciencehistorylavoisier2026]. Người ta ghét công ti ấy, và ghét có lí do. Tiền loại này đã làm ông giàu thêm, và một phòng thí nghiệm như của ông thì không rẻ. Cha của Marie-Anne Paulze Lavoisier cũng là thành viên.
+Nhưng ông có hai chỗ làm. Ở một chỗ, ông cân các chất khí. Ở chỗ kia, ông thu thuế. Từ năm 1768 ông là thành viên của *Ferme générale*, một công ty của những người giàu thu thuế cho nhà vua và giữ lại một khoản lời lớn cho mình [@sciencehistorylavoisier2026]. Người ta ghét công ty ấy, và ghét có lí do. Tiền loại này đã làm ông giàu thêm, và một phòng thí nghiệm như của ông thì không rẻ. Cha của Marie-Anne Paulze Lavoisier cũng là thành viên.
 
 ::: figure fig:tpo-revolutions {fig=f6-05-revolution-and-revolution width=1}
 Hai dòng với cùng các năm: điều gì xảy ra trong hoá học, và điều gì xảy ra ở nước Pháp. Hãy nhìn năm 1789 và hai năm cuối.

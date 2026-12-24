@@ -16,7 +16,7 @@ Bạn hay tra bách khoa toàn thư trên mạng. Chúng tôi cũng thế. Một
 
 | | Trang | Câu | Con số dẫn tới |
 | --- | --- | --- | --- |
-| 1 | Zawar | "Bằng chứng khảo cổ cho thấy việc khai thác kẽm và sản xuất quy mô lớn đã diễn ra ở Zawar muộn nhất là từ năm 750 TCN." | một trang của công ti sở hữu cái mỏ; một bài trên một tuần báo năm 2021 |
+| 1 | Zawar | "Bằng chứng khảo cổ cho thấy việc khai thác kẽm và sản xuất quy mô lớn đã diễn ra ở Zawar muộn nhất là từ năm 750 TCN." | một trang của công ty sở hữu cái mỏ; một bài trên một tuần báo năm 2021 |
 | 2 | Egyptian blue | "Nó được tổng hợp lần đầu ở Ai Cập dưới Vương triều thứ Tư và được dùng rộng rãi cho đến cuối thời kì La Mã ở châu Âu" | một cuốn cẩm nang về chất màu năm 2004 |
 | 3 | Egyptian blue | Trang ấy nói rằng bằng chứng sớm nhất "nằm trên một cái bát bằng thạch cao tuyết hoa có niên đại cuối thời kì tiền triều đại, hay Naqada III (khoảng năm 3250 TCN)", nay ở một bảo tàng tại Boston. | một chương sách năm 2016 của nhà nghiên cứu đã xem xét cái bát |
 | 4 | Egyptian blue | "nó chỉ được nhắc đến lần đầu trong văn học La Mã, bởi Vitruvius, vào thế kỉ thứ nhất TCN" | chính cuốn sách của Vitruvius, quyển VII, chương 11 |
@@ -37,7 +37,7 @@ Bạn hay tra bách khoa toàn thư trên mạng. Chúng tôi cũng thế. Một
 
 ## So sánh {#sec:fcm-ten-compare}
 
-**Phân loại.** *Đồ vật:* câu 3, 5 và 8. Ở cả ba câu, chính những người đã xem xét đồ vật viết ra nguồn. *Văn bản:* câu 4, và cả câu 10, thông qua một cuốn sách dịch văn bản ấy. *Sách:* câu 2, câu 6 và nửa đầu của câu 7. Có thể đó là những cuốn rất hay, nhưng bạn phải đi thêm một bước nữa mới biết chúng đứng trên điều gì. *Không có gì:* câu 9 và nửa sau của câu 7. Câu 1 không vừa ô nào. Một trang của công ti và một tờ tạp chí chỉ kể lại điều người khác đã tìm thấy.
+**Phân loại.** *Đồ vật:* câu 3, 5 và 8. Ở cả ba câu, chính những người đã xem xét đồ vật viết ra nguồn. *Văn bản:* câu 4, và cả câu 10, thông qua một cuốn sách dịch văn bản ấy. *Sách:* câu 2, câu 6 và nửa đầu của câu 7. Có thể đó là những cuốn rất hay, nhưng bạn phải đi thêm một bước nữa mới biết chúng đứng trên điều gì. *Không có gì:* câu 9 và nửa sau của câu 7. Câu 1 không vừa ô nào. Một trang của công ty và một tờ tạp chí chỉ kể lại điều người khác đã tìm thấy.
 
 **Chỗ cãi nhau.** Câu 2 nói Vương triều thứ Tư, tức là khoảng năm 2600 TCN, còn câu 3 nói khoảng năm 3250 TCN. Một phát hiện cổ hơn đã được đưa vào, mà không ai sửa câu cũ hơn. Một trang do nhiều người viết có thể chứa hai thế kỉ cùng một lúc. Câu 4 cũng có chỗ cãi nhau. Nguồn của nó là nguồn tốt nhất có thể có, chính văn bản cổ. Nhưng văn bản ấy chỉ có thể cho thấy rằng Vitruvius đã viết về màu lam. Nó không thể cho thấy rằng trước ông không ai viết, và vài dòng sau đó, cũng trang ấy nhắc đến Theophrastus, một người Hy Lạp sống sớm hơn, với một từ chỉ một màu lam từ Ai Cập.
 

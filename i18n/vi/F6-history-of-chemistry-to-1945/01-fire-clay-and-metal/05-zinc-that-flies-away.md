@@ -20,7 +20,7 @@ Nếu ở đó có đồng thì đồng bắt lấy một phần hơi, và đồ
 
 ## Cái bình cổ hẹp {#sec:fcm-narrow-neck}
 
-Zawar nằm giữa những ngọn đồi của Rajasthan, miền tây bắc Ấn Độ. Các sườn đồi phủ đầy hàng nghìn bình đất sét đã dùng xong. Đầu những năm 1980, người của Bảo tàng Anh, của trường đại học ở Baroda và của công ti nay khai mỏ tại đó đã khai quật những cái lò từng chứa các bình ấy [@kharakwalzinc]. Mỗi lò chứa 36 cái [@stein2012]. @fig:fcm-retort cho thấy ý tưởng của một cái bình. Cũng như cái lò ở @sec:fcm-green-stone, đây là thứ để đọc chứ không phải để làm thử.
+Zawar nằm giữa những ngọn đồi của Rajasthan, miền tây bắc Ấn Độ. Các sườn đồi phủ đầy hàng nghìn bình đất sét đã dùng xong. Đầu những năm 1980, người của Bảo tàng Anh, của trường đại học ở Baroda và của công ty nay khai mỏ tại đó đã khai quật những cái lò từng chứa các bình ấy [@kharakwalzinc]. Mỗi lò chứa 36 cái [@stein2012]. @fig:fcm-retort cho thấy ý tưởng của một cái bình. Cũng như cái lò ở @sec:fcm-green-stone, đây là thứ để đọc chứ không phải để làm thử.
 
 ::: figure fig:fcm-retort {fig=f6-01-zawar-retort width=1 interactive=fcm-zawar-retort}
 Một cái bình thuộc loại đã dùng ở Zawar, để nguyên và cắt ra. Thân bình đứng trong gian nóng, còn cổ bình chúc xuống gian mát. Hãy xoay nó và mở nó ra. Đây là hình phác một ý tưởng, không theo một phát hiện nào: các kích thước là do chúng tôi chọn.

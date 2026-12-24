@@ -56,7 +56,7 @@ Cuốn sách của Agricola bằng tiếng Anh có miễn phí trên mạng, v�
 
 *Lắc quặng* (@sec:fcm-shake-change). Chúng tôi chờ đợi rằng độ thu hồi gần như giữ nguyên, vì mỗi hạt to đều tìm đường lên theo cùng một cách. Hàm lượng giảm xuống còn khoảng một phần tư, vì trong cùng một lớp đậu chỉ có 5 hạt to. Người thợ mỏ thiệt vì hàm lượng: vẫn chừng ấy công việc, và nhiều lửa hơn cho mỗi gam kim loại. Chưa ai làm thử điều này.
 
-*Mười câu* (@sec:fcm-ten-change). Không có con số nào là đúng. Khi chúng tôi đi theo mười câu của chương này, ba câu kết thúc ở một đồ vật, hai ở một văn bản cổ, ba ở một cuốn sách khác, và những câu còn lại ở một công ti hoặc ở chỗ không có gì.
+*Mười câu* (@sec:fcm-ten-change). Không có con số nào là đúng. Khi chúng tôi đi theo mười câu của chương này, ba câu kết thúc ở một đồ vật, hai ở một văn bản cổ, ba ở một cuốn sách khác, và những câu còn lại ở một công ty hoặc ở chỗ không có gì.
 
 ## Nguồn của các bức ảnh {#sec:fcm-credits}
 
