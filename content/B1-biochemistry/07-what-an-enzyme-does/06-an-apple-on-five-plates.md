@@ -18,7 +18,7 @@ All things come from the food shop, so there is no pictogram. The dangers are th
 - *Only these five.* No other liquid of the household is tried, and no cleaning product is on the table.
 - *Battery.* A thermometer can have a button battery. Its lid stays closed, and it lies where no small child can reach it, because a swallowed battery burns the throat within two hours [@poisoncontrolbattery2026].
 - *Who is there.* No child under six years and no animal is in the room until all is put away.
-- *Throw it away.* The slices go into the bin for food. Vinegar and water go into the sink. Take up the oil with kitchen paper, make this paper wet with water, and put it into a closed bag and then into the bin, away from anything hot. Wash plates, table and hands with soap, and wipe up oil on the floor at once.
+- *Throw it away.* The slices go into the bin for food. Vinegar and water go into the sink. An adult takes up the oil with kitchen paper, makes this paper wet with water, puts it into a small bag, closes the bag at once and puts it into the bin, away from anything hot. No empty bag stays on the table. Wash plates, table and hands with soap, and wipe up oil on the floor at once.
 - *In an eye:* rinse at once with much running water. Somebody calls the poison centre or the emergency number while you rinse. If you are by yourself, rinse for 15 to 20 minutes first [@poisoncontrol2026].
 - *If something else goes wrong,* call the poison centre or the emergency number. Write the number here before you start: ______
 :::

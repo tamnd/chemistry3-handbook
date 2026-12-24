@@ -153,6 +153,31 @@ rate constant of a step in which three partners meet: hằng số tốc độ c�
 equilibrium constant of the splitting of iodine, as a concentration: hằng số cân bằng của phản ứng tách iodine, tính theo nồng độ
 part of the hydrogen iodide that is split: phần hydrogen iodide đã bị phân huỷ
 
+# P7 Electrochemistry
+
+conductivity: độ dẫn điện
+molar conductivity of a salt: độ dẫn điện mol của một muối
+molar conductivity of an ion: độ dẫn điện mol của một ion
+mobility of an ion: độ linh động của một ion
+transport number of the ion B: số tải của ion B
+ionic strength on the molality scale: lực ion theo thang nồng độ molan
+thickness of the ion cloud: bề dày của đám mây ion
+relative permittivity: hằng số điện môi tương đối
+Faraday constant divided by RT: hằng số Faraday chia cho RT
+charge on a unit of surface: điện tích trên một đơn vị diện tích
+capacitance of the double layer for a unit of surface: điện dung của lớp điện kép trên một đơn vị diện tích
+voltage of a cell with a current: điện áp của pin khi có dòng điện
+current density: mật độ dòng điện
+overpotential: quá thế
+transfer coefficient of the reduction: hệ số chuyển điện tích của quá trình khử
+rate constant of an electrode at the formal potential: hằng số tốc độ của điện cực tại thế hình thức
+resistance of the electron step times the area: điện trở của bước chuyển electron nhân với diện tích
+permeability of a wall for B: độ thấm của màng đối với B
+thickness of the still layer: bề dày của lớp đứng yên
+speed at which the voltage changes: tốc độ quét thế
+impedance times the area: tổng trở nhân với diện tích
+work function of a metal: công thoát electron của kim loại
+
 # E1 Chemistry of Everyday Things
 
 sun protection factor: chỉ số chống nắng
@@ -249,24 +274,6 @@ resonance integral between two neighbours: tích phân cộng hưởng giữa ha
 bond order between two atoms: bậc liên kết giữa hai nguyên tử
 number of electrons at an atom: số electron tại một nguyên tử
 energy of an orbital: năng lượng của một orbital
-
-# I2 Coordination Chemistry
-
-molar conductivity: độ dẫn điện mol
-gap in an octahedron: độ tách trong trường bát diện
-gap in a tetrahedron: độ tách trong trường tứ diện
-pairing energy: năng lượng ghép đôi
-molar magnetic susceptibility: độ cảm từ mol
-effective magnetic moment: moment từ hiệu dụng
-number of unpaired electrons: số electron độc thân
-shift of a d orbital by one ligand along the bond: độ dịch mức của orbital d do một phối tử, dọc theo liên kết
-shift of a d orbital by one ligand beside the bond: độ dịch mức của orbital d do một phối tử, ở hai bên liên kết
-stepwise constant: hằng số bền từng nấc
-constant for several ligands together: hằng số bền chung cho nhiều phối tử
-mean number of ligands on a metal: số phối tử trung bình trên một kim loại
-share of the metal that carries a number of ligands: phần kim loại mang một số phối tử nhất định
-mean time that one ligand stays: thời gian lưu trung bình của một phối tử
-
 diffusion coefficient: hệ số khuếch tán
 distance between two neighbours in a cell: khoảng cách giữa hai phân tử cạnh nhau trong tế bào
 distance that a molecule goes: quãng đường mà một phân tử đi được
@@ -284,3 +291,20 @@ rate constant for parting: hằng số tốc độ của bước tách ra
 constant of an inhibitor: hằng số của chất ức chế
 permeability of a membrane: độ thấm của màng
 specific activity: hoạt độ riêng
+
+# I2 Coordination Chemistry
+
+molar conductivity: độ dẫn điện mol
+gap in an octahedron: độ tách trong trường bát diện
+gap in a tetrahedron: độ tách trong trường tứ diện
+pairing energy: năng lượng ghép đôi
+molar magnetic susceptibility: độ cảm từ mol
+effective magnetic moment: moment từ hiệu dụng
+number of unpaired electrons: số electron độc thân
+shift of a d orbital by one ligand along the bond: độ dịch mức của orbital d do một phối tử, dọc theo liên kết
+shift of a d orbital by one ligand beside the bond: độ dịch mức của orbital d do một phối tử, ở hai bên liên kết
+stepwise constant: hằng số bền từng nấc
+constant for several ligands together: hằng số bền chung cho nhiều phối tử
+mean number of ligands on a metal: số phối tử trung bình trên một kim loại
+share of the metal that carries a number of ligands: phần kim loại mang một số phối tử nhất định
+mean time that one ligand stays: thời gian lưu trung bình của một phối tử
