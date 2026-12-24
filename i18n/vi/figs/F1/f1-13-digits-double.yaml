@@ -1,0 +1,5 @@
+"step": "bước"
+"halving": "chia đôi"
+"tangents": "tiếp tuyến"
+"start": "đầu"
+"A table with five rows, the start and four steps. Halving: the guess is wrong by at most 1.5, 0.75, 0.38, 0.19 and 0.09, and its bars grow by the same small piece each time. Tangents: wrong by 1.7, 0.47, 0.063, 0.0014 and 0.0000008, and its bars double.": "Một bảng có năm hàng, lúc đầu và bốn bước. Chia đôi: giá trị đoán sai nhiều nhất 1,5; 0,75; 0,38; 0,19 và 0,09, và các thanh lần nào cũng dài thêm cùng một mẩu nhỏ. Tiếp tuyến: sai 1,7; 0,47; 0,063; 0,0014 và 0,0000008, và các thanh dài gấp đôi."

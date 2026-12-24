@@ -24,7 +24,7 @@ Trước và sau. Các vòng tròn là cách đếm electron, không phải đư
 
 Hãy đếm lại. Natri có 11 dấu cộng mà chỉ còn 10 dấu trừ. Thừa ra một dấu cộng, nên bây giờ nó là một [ion sodium]{.idx}, $\ce{Na+}$. Chlorine có 17 dấu cộng và 18 dấu trừ. Nó là một [ion chloride]{.idx}, $\ce{Cl-}$. Tên của phi kim có đuôi *-ide* khi nguyên tử của nó đã thành một ion âm. Oxygen cho oxide, và lưu huỳnh (sulfur) cho sulfide.
 
-Không có proton nào đi đâu cả, và không hạt nhân nào thay đổi. Một electron đã chuyển chỗ, và hai điện tích xuất hiện. Bạn kiểm tra được bằng một phép cộng: trước đó, điện tích của hai nguyên tử cộng lại bằng không, và sau đó là $+1 - 1 = 0$.
+Không có proton nào đi đâu cả, và không hạt nhân nào thay đổi. Một electron đã chuyển chỗ, và hai điện tích xuất hiện. Bạn kiểm tra được bằng một phép cộng: trước đó, điện tích của hai nguyên tử cộng lại bằng 0, và sau đó là $+1 - 1 = 0$.
 
 ## Vì sao là electron này, và vì sao chỉ một? {#sec:giv-why-one}
 
