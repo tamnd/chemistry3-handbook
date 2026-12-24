@@ -25,7 +25,7 @@ Chín bộ số, và những cột trống dành cho bạn. Mọi hằng số th
 1. **Hai công thức.** Với mỗi bộ số, hãy tính hằng số của trạng thái dừng, $k_1k_2/(k_{-1} + k_2)$, và lối tắt, $k_1k_2/k_{-1}$.
 2. **Hai sai số.** Mỗi công thức lệch khỏi hằng số chính xác bao nhiêu phần trăm? Hãy đánh dấu mọi kết quả đúng đến 5 phần trăm.
 3. **Hai con số cho một tấm bản đồ.** Tính $k_{-1}/k_2$ và $q = k_1/(k_{-1} + k_2)$. Đặt chín bộ số thành chín điểm trên một bản đồ có hai trục này, cả hai đều logarit, và cho mỗi điểm một trong ba dấu: cả hai đều tốt, chỉ trạng thái dừng tốt, không công thức nào tốt.
-4. **Một đường ranh.** Hãy vẽ một đường giữa "tốt" và "không công thức nào". Ở phía bên phải của bản đồ, nó nằm ở $q$ nào? Ở bên trái thì nó làm gì?
+4. **Một ranh giới.** Hãy vẽ ranh giới giữa "tốt" và "không công thức nào". Ở phía bên phải của bản đồ, nó nằm ở $q$ nào? Ở bên trái thì nó làm gì?
 5. **Một lời cảnh báo tốt hơn.** Bài đọc nói rằng sai số của hằng số vào khoảng $q\,k_{-1}/(k_{-1} + k_2)$ khi nó nhỏ. Hãy thử điều này trên chín sai số của bạn. Nó hỏng ở đâu?
 
 :::
@@ -53,7 +53,7 @@ Chín bộ số trên bản đồ những chỗ dùng được. Hình vuông: c�
 @fig:nev-answer-map là bản đồ của chúng tôi cho phần thứ ba của công việc.
 
 - **Bao nhiêu?** Trạng thái dừng đúng đến 5 phần trăm trong năm trên chín bộ số: 1, 2, 3, 5 và 9. Lối tắt đúng trong một bộ, bộ đầu tiên.
-- **Bạn có thể biết trước không?** Có. Ở phía bên phải của bản đồ, đường ranh nằm gần $q = 0{,}05$. Ở bên trái, nó đi lên, vì ở đó gần như mọi B đều đi tiếp, và hằng số là $k_1$ dù có phần dư hay không. Bộ 5 cho thấy điều đó: $q$ là 0,10, thế mà hằng số đúng đến một phần nghìn.
+- **Bạn có thể biết trước không?** Có. Ở phía bên phải của bản đồ, ranh giới nằm gần $q = 0{,}05$. Ở bên trái, nó đi lên, vì ở đó gần như mọi B đều đi tiếp, và hằng số là $k_1$ dù có phần dư hay không. Bộ 5 cho thấy điều đó: $q$ là 0,10, thế mà hằng số đúng đến một phần nghìn.
 - **Mọi sai số có cùng một dấu.** Cả hai công thức đều quá cao trong cả chín bộ. Trạng thái dừng quên rằng một ít chất đang nằm trong B.
 - **Lời cảnh báo tốt hơn** báo trước 0,5; 0,04; 1,3; 10 và 0,1 phần trăm cho năm bộ đầu, và điều này khớp. Với bộ 7, nó nói 29, và cũng đúng. Với bộ 6 nó nói 25 và với bộ 8 nó nói 8, trong khi sai số thật là 31 và 25. Nó được lập ra cho một $q$ nhỏ, còn ở đó $q$ là 0,5 và 0,9.
 

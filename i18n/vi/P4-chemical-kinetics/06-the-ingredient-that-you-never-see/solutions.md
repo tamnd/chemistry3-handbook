@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:how-to-look-for-it
 1. Có một chất nấp bên trong, và chất bắt lấy hết nó. Bây giờ tốc độ là tốc độ của giai đoạn tạo ra nó. Trong phản ứng bình thường, khoảng một nửa của nó đã quay về.
-2. Tự nó thì không. Nếu B nằm trên đường đi và mất đi trong vòng một micro giây thì sản phẩm từ tia chớp này cũng sẽ có mặt trong vòng một micro giây. Hoặc dải ấy là một ngõ cụt, hoặc một chất nấp bên trong thứ hai đến sau nó và kéo dài một mili giây.
+2. Tự nó thì không. Nếu B nằm trên đường đi và mất đi trong vòng một micrô giây thì sản phẩm từ tia chớp này cũng sẽ có mặt trong vòng một micrô giây. Hoặc dải ấy là một ngõ cụt, hoặc một chất nấp bên trong thứ hai đến sau nó và kéo dài một mili giây.
 3. Tốc độ chỉ đếm thứ mất đi. Một lần mở ra rồi đóng lại không làm thay đổi áp suất, cũng không làm thay đổi lượng chất, nên không tốc độ nào cho thấy nó. Dấu thì cho thấy.
 4. Câu chuyện thứ nhất, một đường về có thả ra một thứ gì đó: hãy thêm chính sản phẩm này. Câu chuyện thứ hai, một chất nấp bên trong có màu: tia chớp và ánh sáng. Câu chuyện thứ ba, một phân tử trao đổi một phần của nó mà không mất đi: các nguyên tử nặng.
 :::
@@ -216,7 +216,7 @@ Mọi thứ trở thành C đều đi qua B, nếu nhóm ấy nói đúng. Lúc 
 :::
 
 ::: solution exr:nev-search-failed
-Hằng số là $0{,}693/600 = \qty{1.16e-3}{1/s}$, và dòng lúc đầu là $1{,}16 \times 10^{-3} \times 0{,}010 = \qty{1.16e-5}{mol/(L s)}$. Lượng tồn ở dưới $\qty{1.0e-6}{mol/L}$. Vậy thời gian ở lại dưới $1{,}0 \times 10^{-6}/1{,}16 \times 10^{-5} = 0{,}087$ s. Một B ở lại một mili giây, hay một micro giây, thì cũng khớp.
+Hằng số là $0{,}693/600 = \qty{1.16e-3}{1/s}$, và dòng lúc đầu là $1{,}16 \times 10^{-3} \times 0{,}010 = \qty{1.16e-5}{mol/(L s)}$. Lượng tồn ở dưới $\qty{1.0e-6}{mol/L}$. Vậy thời gian ở lại dưới $1{,}0 \times 10^{-6}/1{,}16 \times 10^{-5} = 0{,}087$ s. Một B ở lại một mili giây, hay một micrô giây, thì cũng khớp.
 
 *Một chất bắt.* Nếu B có thật thì sản phẩm thay đổi, hoặc tốc độ tăng lên rồi thôi không tăng nữa. Nếu không thì không có gì xảy ra, hoặc tốc độ cứ tăng mãi vì chất bắt tấn công A.
 
