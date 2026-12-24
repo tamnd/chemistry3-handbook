@@ -1610,13 +1610,13 @@
   term:
     en: Ising model
     vi: mô hình Ising
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/01-a-ring-of-four
   prerequisites: [boltzmann-factor, partition-function]
 - id: lattice-gas
   term:
     en: lattice gas
     vi: khí mạng
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [ising-model]
 - id: order-parameter
   term:
@@ -1624,7 +1624,7 @@
     vi: tham số trật tự
   forms:
     en: [order parameters]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/03-a-change-at-one-temperature
   prerequisites: [ising-model, critical-point]
 - id: mean-field
   term:
@@ -1632,13 +1632,13 @@
     vi: trường trung bình
   forms:
     en: [mean fields]
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/05-the-average-neighbour
   prerequisites: [ising-model]
 - id: cooperativity
   term:
     en: cooperativity
     vi: tính hợp tác
-  home: P6/13-neighbours-on-a-grid
+  home: P6/13-neighbours-on-a-grid/04-full-places-and-empty-places
   prerequisites: [lattice-gas]
 
 - id: overpotential

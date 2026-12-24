@@ -686,3 +686,12 @@ number of atoms in a molecular graph: số nguyên tử trong một đồ thị 
 number of bonds in a molecular graph: số liên kết trong một đồ thị phân tử
 number of pieces of a molecular graph: số mảnh rời của một đồ thị phân tử
 number of rings in a molecular graph: số vòng trong một đồ thị phân tử
+price of a pair of neighbours in units of kT: giá của một cặp láng giềng tính theo kT
+temperature of the change of a grid: nhiệt độ chuyển của mạng
+factor of a full place: thừa số của một chỗ đầy
+bonus of a pair of full neighbours: phần thưởng của một cặp láng giềng đầy
+factor for the start of a wound piece: thừa số cho chỗ bắt đầu một đoạn xoắn
+factor for one more wound link: thừa số cho thêm một mắt xoắn
+links in a wound piece: số mắt trong một đoạn xoắn
+links of a thread that can wind up: số mắt của sợi có thể xoắn
+number of squares of a grid: số ô của mạng
