@@ -1,0 +1,11 @@
+key: nasavenus2024
+type: web
+title: Venus Fact Sheet
+publisher: National Aeronautics and Space Administration
+year: 2024
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html
+accessed: 2026-12-24
+open: true
+note: "The gases, the pressure and the temperature of Venus, page of 11 January 2024."
+uses:
+  E2/03: "The air of Venus, beside the earth and Mars."
