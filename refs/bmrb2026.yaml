@@ -6,6 +6,10 @@ year: 2026
 url: https://bmrb.io
 accessed: 2026-12-23
 open: true
-note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md. The page on the data policy was read, too."
+note: "The records that the book uses are listed in data/A2/bmrb-protons/CITATION.md, data/A2/bmrb-combs/CITATION.md and data/A2/bmrb-carvacrol/CITATION.md. The page on the data policy was read, too."
 uses:
   A2/09: "Fifteen records of small molecules, with their proton shifts, eleven measured curves and the settings of the instrument. They are in data/A2/bmrb-exchange."
+  A2/10: "The maps of linalool (record 1138) and vanillin (record 597), read from the raw files. They are in data/A2/bmrb-maps."
+  A2/11: "Record bmse001154, carvacrol: the proton and carbon spectra and three maps, by M. Nesterova, L. Clos, C. Stancic, M. Anderson and J. Markley, and the page on the data policy. Read on 2026-12-23."
+  A2/14: "The records of 22 of the thirty files, listed in data/A2/cold-cases/CITATION.md, and the place where a reader can look for more."
+  O2/06: "Record bmse000944, ethyl 3-oxobutanoate in CDCl3 at 500 MHz: the areas of its lines, in data/O2/acac-proton-spectrum."

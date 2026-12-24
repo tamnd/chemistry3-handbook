@@ -1,0 +1,47 @@
+title: "One Command"
+budget: 44
+concepts: [provenance, version-control, checksum]
+figures:
+  - f5-13-opening-hundred-strangers
+  - f5-13-three-views-result
+  - f5-13-map-of-one-number
+  - f5-13-folder-tree
+  - f5-13-folder-from-the-drawer
+  - f5-13-made-or-measured
+  - f5-13-first-page-of-a-folder
+  - f5-13-check-folder
+  - f5-13-history-as-beads
+  - f5-13-what-changed
+  - f5-13-good-sentence-bad-sentence
+  - f5-13-find-the-day
+  - f5-13-two-people-one-line
+  - f5-13-never-in-the-history
+  - f5-13-check-history
+  - f5-13-one-character-all-signs
+  - f5-13-change-a-letter
+  - f5-13-list-of-checksums
+  - f5-13-what-must-be-fixed
+  - f5-13-last-digit-differs
+  - f5-13-check-same-file
+  - f5-13-figure-of-the-paper
+  - f5-13-eighteen-runs
+  - f5-13-follow-one-point
+  - f5-13-chain-of-programs
+  - f5-13-the-one-command
+  - f5-13-ours-and-theirs
+  - f5-13-what-we-did-differently
+  - f5-13-check-chain
+  - f5-13-stranger-at-the-door
+  - f5-13-three-homes
+  - f5-13-licence-ladder
+  - f5-13-number-that-stays
+  - f5-13-check-licence
+  - f5-13-lab-rebuild-page
+  - f5-13-error-safe-on-my-laptop
+  - f5-13-error-same-computer
+  - f5-13-problem-lost-paper
+  - f5-13-answer-map
+  - f5-13-map-of-the-volume
+sims: []
+data: [P4/frere-enzyme]
+sources: [backblaze2025, ccby2026, ccbysa2026, cczero2026, choosealicense2026, fips180, frere2023, gospec2026, mitlicense2026, sandve2013, taschuk2017, trisovic2022, vines2014, wikipediabirthday2026, wikipediadoi2026, wikipediagit2026, wikipediasha2026, wilson2017]

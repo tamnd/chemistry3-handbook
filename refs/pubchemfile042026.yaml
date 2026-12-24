@@ -1,0 +1,11 @@
+key: pubchemfile042026
+type: web
+title: PubChem, compound 6557, GHS classification
+publisher: National Center for Biotechnology Information, U.S. National Library of Medicine
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/6557#section=GHS-Classification
+accessed: 2026-12-23
+open: true
+note: "The page collects the hazard classes from several places. Shares that it names for the reports to the European Chemicals Agency: H224 in > 99.9%, H341 in > 99.9%, H350 in > 99.9%, H412 in 91.1%. These shares are from 2428 reports. A second, smaller group of 145 reports has H317 in 65.5% and H334 in 57.9%, and 33.8% of this group name no hazard."
+uses:
+  A2/14: "The hazard line of file 4. Read through the open interface of PubChem, section GHS Classification."

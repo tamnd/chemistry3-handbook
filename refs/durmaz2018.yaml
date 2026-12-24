@@ -1,0 +1,15 @@
+key: durmaz2018
+type: article
+authors: [Mustafa Durmaz]
+title: "Determination of Prospective Chemistry Teachers' Cognitive Structures and Misconceptions About Stereochemistry"
+journal: Journal of Education and Training Studies
+volume: "6"
+issue: "9"
+pages: "13"
+year: 2018
+doi: 10.11114/jets.v6i9.3353
+url: https://files.eric.ed.gov/fulltext/EJ1184372.pdf
+open: true
+note: "Four questions on chirality were given to 28 students who want to become chemistry teachers. The numbers of right answers were 20, 7, 5 and 2."
+uses:
+  F7/03: "How many of 28 students found out whether a molecule has a hand."

@@ -1,0 +1,38 @@
+# A2, chapter 14. Three hints for the first case, one after another. The still picture is figs/A2/a2-14-peel-the-hints.py.
+inputs:
+  - key: hint
+    label: {en: "Hints that you have read", vi: "Số gợi ý bạn đã đọc"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: ways
+    label: {en: "Ways that the sheet still allows", vi: "Số cách mà tờ phổ còn cho phép"}
+    digits: 0
+  - key: strokes
+    label: {en: "Strokes in your margin", vi: "Số gạch ở lề của bạn"}
+    digits: 0
+say:
+  none:
+    en: "You have three groups and a ring, and ten ways to join them. You are stuck in step 6."
+    vi: "Bạn có ba nhóm và một vòng, và mười cách để nối chúng. Bạn đang kẹt ở bước 6."
+  where:
+    en: "First hint, where to look: is there a comb with 8 Hz among the lines of the ring? It names a place and no result."
+    vi: "Gợi ý thứ nhất, nhìn vào đâu: trong các vạch của vòng có chiếc lược nào với bước 8 Hz không? Nó chỉ ra một chỗ, không cho kết quả."
+  means:
+    en: "Second hint, what it means: there is none, so no two hydrogen atoms of the ring are neighbours. The rest is a small step."
+    vi: "Gợi ý thứ hai, nghĩa là gì: không có, vậy không có hai nguyên tử hydrogen nào của vòng nằm cạnh nhau. Phần còn lại chỉ là một bước nhỏ."
+  joins:
+    en: "Third hint, how it joins: the groups sit in 1, 3 and 5. Now only the names of the lines are left for you."
+    vi: "Gợi ý thứ ba, nối ra sao: các nhóm đứng ở 1, 3 và 5. Giờ bạn chỉ còn phải đặt tên cho các vạch."
+# The first hint shows a place and strikes nothing out; nine of the ten ways have two hydrogen atoms side by side.
+checks:
+  - in: {hint: 0}
+    out: {ways: 10, strokes: 0, say: none}
+  - in: {hint: 1}
+    out: {ways: 10, strokes: 1, say: where}
+  - in: {hint: 2}
+    out: {ways: 1, strokes: 2, say: means}
+  - in: {hint: 3}
+    out: {ways: 1, strokes: 3, say: joins}

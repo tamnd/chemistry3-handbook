@@ -12,7 +12,7 @@ Write your guess before you start. With two of each I expect ______ forms, becau
 
 A drawing can hide that two forms are one. A model cannot, since you can turn it and lay it beside another one. For that you need more than one model at a time. Here you build up to six.
 
-::: lab lab:cpx-models (How many can you build?) {kind=home kit=models,pharmacy adult=true materials="clay 200 g, toothpicks 40 pieces, safety-glasses 2 pieces"}
+::: lab lab:cpx-models (How many can you build?) {kind=home kit=kitchen,models,pharmacy adult=true materials="clay 200 g, toothpicks 40 pieces, safety-glasses 2 pieces, dice 1 piece"}
 
 You do this with an adult at the table. If you are an adult, one more person makes it easier, because one can hold and the other can compare. The lab takes about two hours, and you can stop after step 9. You need 40 toothpicks, 200 g of modelling clay in any colour, a large sheet of paper as a mat, a second sheet with a good corner, a pencil, a cup and a die.
 
@@ -20,7 +20,7 @@ You do this with an adult at the table. If you are an adult, one more person mak
 
 - **Wear:** safety glasses, everybody at the table, from the first toothpick until the last one is back in the cup. Most of the time a point stands free, and faces come close to the models.
 - **Points.** Push a toothpick only with its middle between two fingers, and never with a finger on its end. Hold the clay at the sides, so that no finger is behind the place where the point goes in. Never hold the clay in your palm while you push.
-- **No small child is in the room, and none under six years.** Small balls of clay and pieces of wood can block the breathing of a child. Pets stay outside too.
+- **No small child is in the room, and none under six years.** Small balls of clay, pieces of wood and the die can block the breathing of a child. Pets stay outside too.
 - **Nothing here is for eating.** The clay is not food, also when it looks like sweets, and no toothpick of this lab goes into a mouth. If somebody at the table has an allergy, read the label of the clay first. Wash your hands at the end.
 - **No heat.** The models do not go into an oven, and no flame is near them, because the toothpicks burn.
 - **Take the models apart on the same day.** Count the toothpicks: all 40 must be there. Do not leave a model on a chair, on the floor or in a bed.

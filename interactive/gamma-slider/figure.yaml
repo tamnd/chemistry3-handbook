@@ -30,13 +30,13 @@ readout:
 say:
   same:
     en: "Here the two rules agree within 2 percent. The short one will do."
-    vi: "Ở đây hai quy tắc khớp nhau trong khoảng 2 phần trăm. Dùng quy tắc ngắn là đủ."
+    vi: "Ở đây hai quy tắc lệch nhau không quá 2 phần trăm. Dùng quy tắc ngắn là đủ."
   part:
     en: "The two rules part. Take the rule of Davies."
     vi: "Hai quy tắc bắt đầu tách nhau. Hãy dùng quy tắc Davies."
   far:
     en: "Above 0.5 mol/L the rule of Davies goes up too early. Trust a measurement here."
-    vi: "Trên 0,5 mol/L, đường Davies đi lên quá sớm. Ở đây hãy tin vào số đo."
+    vi: "Trên 0,5 mol/L, quy tắc Davies đi lên quá sớm. Ở đây hãy tin một phép đo."
 checks:
   - in: {z: 1, i: 0.001}
     out: {davies: 0.9650506422971322, law: 0.9636160094164827, gap: 0.14865881828072247, say: same}

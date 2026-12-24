@@ -22,7 +22,7 @@ readout:
 say:
   low:
     en: "This is the smallest sum that these steps can reach. The best line of all has 223."
-    vi: "Đây là tổng nhỏ nhất mà các bước này đạt được. Đường tốt nhất có tổng 223."
+    vi: "Đây là tổng nhỏ nhất mà các bước này đạt được. Đường thẳng tốt nhất có tổng 223."
   near:
     en: "The squares are small, but one of the two numbers can still be better."
     vi: "Các hình vuông đã nhỏ, nhưng một trong hai con số vẫn có thể tốt hơn."

@@ -15,7 +15,7 @@ inputs:
     step: 1
     start: 4
   - key: step
-    label: {en: "Roads you have walked", vi: "Số đường đã đi"}
+    label: {en: "Roads you have walked", vi: "Số lối đã đi"}
     min: 0
     max: 2
     step: 1
@@ -31,10 +31,10 @@ say:
     vi: "Bạn đang ở cái cân. Khối lượng của một mol nằm gọn mấy lần trong số gam này? Hãy đoán trước."
   middle:
     en: "You are in the middle. Stop and say aloud: this is {n} mol, and mol of what?"
-    vi: "Bạn đang ở giữa đường. Hãy dừng lại và nói to: đây là {n} mol, và là mol của chất gì?"
+    vi: "Bạn đang ở chỗ giữa. Hãy dừng lại và nói to: đây là {n} mol, và là mol của chất gì?"
   end:
     en: "You are at the particles. Now go back in your head: which key do you press first?"
-    vi: "Bạn đã tới số hạt. Bây giờ hãy đi ngược lại trong đầu: phải bấm phép tính nào trước?"
+    vi: "Bạn đã tới số hạt. Bây giờ hãy đi ngược lại trong đầu: phép tính nào phải làm trước?"
 # By hand: 4/342.3 = 0.011686 mol, and times 602.214 this is 7.037 (in 10^21). 18.02 g is not on the slider: 9/18.02 = 0.49945 mol, 300.77.
 # N is in units of 10^21 particles.
 checks:

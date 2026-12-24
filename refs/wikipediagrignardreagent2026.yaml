@@ -1,0 +1,11 @@
+key: wikipediagrignardreagent2026
+type: web
+title: "Grignard reagent"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Grignard_reagent
+accessed: 2026-12-24
+open: true
+note: "Read for the neighbours of the magnesium atom in ether, and for water that reacts first."
+uses:
+  O2/04: "The solvent on the metal, and water as the faster partner."

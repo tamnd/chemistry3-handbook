@@ -36,7 +36,7 @@ What does it cost? You can compute that without knowing anything about the powde
 
 ::: example ex:led-lost (What is lost on the way to yellow)
 A blue photon of 450 nm goes in, and a yellow one of 560 nm comes out. The first has 2.76 eV and the second 2.21 eV (@ex:led-step). The share of the energy that is left is the second divided by the first, and that is the same as
-$$ \frac{450}{560} = 0.804. $$
+$$ \frac{450}{560} = \qty{0.804}{}. $$
 So 80.4 percent of the energy goes on as light, and 19.6 percent becomes warmth. This is so if *every* photon does its work. No better powder can change it. Only two other colours could.
 :::
 
@@ -89,7 +89,7 @@ Read it in this order.
 A lamp is on for three hours each day. How much energy does it need in a year, if it is a bulb of 75 W, and if it is an LED of 9 W?
 
 A year has $3 \times 365 = 1095$ such hours. In kilowatt hours the two need
-$$ \frac{75 \times 1095}{1000} = 82.1 \qquad\text{and}\qquad \frac{9 \times 1095}{1000} = 9.9. $$
+$$ \frac{75 \times 1095}{1000} = \qty{82.1}{} \qquad\text{and}\qquad \frac{9 \times 1095}{1000} = \qty{9.9}{}. $$
 The difference is 72 kWh. (A kilowatt hour is 3.6 MJ.) Multiply it by the price on your own bill, and you know what one bulb costs you. @fig:led-bill-of-a-year has two more lamps beside these.
 :::
 

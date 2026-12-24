@@ -2,19 +2,19 @@
 # line says. The still picture is figs/A1/a1-11-additions-slider.py.
 inputs:
   - key: b
-    label: {en: "Slope in this soup, L/mg (in water 0.050)", vi: "Độ dốc trong món canh này, L/mg (trong nước là 0,050)"}
+    label: {en: "Slope in this soup, L/mg (in water 0.050)", vi: "Độ dốc trong món súp này, L/mg (trong nước là 0,050)"}
     min: 0.01
     max: 0.06
     step: 0.001
     start: 0.03
   - key: c
-    label: {en: "Dye in the soup, mg/L", vi: "Phẩm màu trong canh, mg/L"}
+    label: {en: "Dye in the soup, mg/L", vi: "Chất màu trong súp, mg/L"}
     min: 0
     max: 4
     step: 0.1
     start: 2
   - key: up
-    label: {en: "Signal that the soup itself adds to each glass", vi: "Tín hiệu mà chính món canh thêm vào mỗi cốc"}
+    label: {en: "Signal that the soup itself adds to each glass", vi: "Tín hiệu mà chính món súp thêm vào mỗi cốc"}
     min: 0
     max: 0.04
     step: 0.005
@@ -25,19 +25,19 @@ readout:
     unit: ""
     digits: 3
   - key: found
-    label: {en: "Found by running back to the axis", vi: "Kết quả khi kéo đường về trục"}
+    label: {en: "Found by running back to the axis", vi: "Tìm được khi chạy ngược về trục"}
     unit: "mg/L"
     digits: 2
 say:
   same:
     en: "Whatever the slope is, the line runs back to what is in the soup."
-    vi: "Độ dốc là bao nhiêu cũng được: đường thẳng luôn kéo về đúng lượng có trong canh."
+    vi: "Dù độ dốc là bao nhiêu, đường thẳng vẫn chạy ngược về lượng có trong súp."
   shift:
     en: "The soup adds a signal of its own to each glass. The ring no longer lies on the grey mark, and more additions do not help."
-    vi: "Món canh thêm tín hiệu của riêng nó vào mỗi cốc. Vòng tròn không còn nằm trên vạch xám, và thêm nhiều lần nữa cũng không giúp được."
+    vi: "Món súp thêm một tín hiệu của riêng nó vào mỗi cốc. Vòng tròn không còn nằm trên vạch xám, và thêm nhiều lần nữa thì không giúp được gì."
   empty:
     en: "Nothing is in the soup, and the line runs through zero."
-    vi: "Trong canh không có gì, và đường thẳng đi qua gốc."
+    vi: "Trong súp không có chất màu, và đường thẳng đi qua số 0."
 # By hand: (0.04 * 2 + 0.02) / 0.04 = 2.5.
 checks:
   - in: {b: 0.045, c: 2, up: 0}

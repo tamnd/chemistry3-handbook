@@ -16,9 +16,9 @@ One field has the mass 158, one has 162, and *two* fields have 160. A molecule w
 
 ::: example ex:twp-two-bromines (Two bromine atoms, with numbers)
 The shares are $p = 0.5069$ for ⁷⁹Br and $q = 0.4931$ for ⁸¹Br. The three chances are:
-$$ p^2 = 0.2569, \qquad 2pq = 0.4999, \qquad q^2 = 0.2431. $$
+$$ p^2 = \qty{0.2569}{}, \qquad 2pq = \qty{0.4999}{}, \qquad q^2 = \qty{0.2431}{}. $$
 Together they are 1, as they must be. Divide by the largest one and multiply by 100:
-$$ 51.4 : 100 : 48.6. $$
+$$ \qty{51.4}{} : 100 : \qty{48.6}{}. $$
 Dibromomethane, $\ce{CH2Br2}$, has its molecular ion at 172, 174 and 176. The record of Empa has the heights 51.8, 100 and 53.1 [@empaei2025]. The first number fits. The last one is 4.5 points too high, and we do not know why. The shape is still easy to see, and no other small number of halogen atoms has it.
 :::
 
@@ -34,7 +34,7 @@ Chlorine throws a coin that falls on "heavy" only one time in four. The table is
 
 ::: example ex:twp-dichloromethane (Dichloromethane)
 With $p = 0.7576$ and $q = 0.2424$:
-$$ p^2 = 0.5740, \qquad 2pq = 0.3673, \qquad q^2 = 0.0588, $$
+$$ p^2 = \qty{0.5740}{}, \qquad 2pq = \qty{0.3673}{}, \qquad q^2 = \qty{0.0588}{}, $$
 and with the tallest one set to 100 this is $100 : 64.0 : 10.2$. The record of dichloromethane, $\ce{CH2Cl2}$, has 100 : 63.7 : 10.1 at 84, 86 and 88 [@empaei2025]. All three agree within half a point.
 
 The tallest peak below them is at 49, with a neighbour at 51 that has 32.6 percent of its height. This is the signature of one chlorine atom. And 84 less 49 is 35.

@@ -10,3 +10,5 @@ url: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1893_12
 accessed: 2026-12-23
 open: true
 note: Read in the scan. Conductivities at 25 degrees Celsius of salts of cobalt and platinum with ammonia, for one formula mass in 125 to 2000 litres. No DOI was found for it.
+uses:
+  I2/01: "The conductivities of all salts of the chapter and of its data set, and a picture of the table on page 43."

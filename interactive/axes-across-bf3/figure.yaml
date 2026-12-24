@@ -1,0 +1,60 @@
+# F7, chapter 2. Boron trifluoride with a line across the main axis, about which it makes a half turn. The still picture is figs/F7/f7-02-axes-across-bf3.py.
+# The places are those of the record, with one fluorine atom at 90 degrees. The grey line is the main axis.
+uses: space
+inputs:
+  - key: at
+    label: {en: "Turn the blue line about the main axis, degrees", vi: "Xoay đường xanh quanh trục chính, độ"}
+    min: 0
+    max: 175
+    step: 5
+    start: 0
+  - key: by
+    label: {en: "Then turn the molecule about the blue line by, degrees", vi: "Rồi quay phân tử quanh đường xanh một góc, độ"}
+    min: 0
+    max: 180
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "Set the blue line first. Tilt the view by 90° to look along the grey main axis. Then turn."
+    vi: "Trước hết hãy đặt đường xanh. Nghiêng góc nhìn 90° để nhìn dọc theo trục chính màu xám. Rồi hãy quay."
+  way:
+    en: "On the way. Go on to 180°."
+    vi: "Đang quay. Hãy quay tiếp đến 180°."
+  move:
+    en: "The half turn fits: the blue line is an axis. Two fluorine atoms have changed places, and the third has turned where it stood."
+    vi: "Quay nửa vòng thì khớp: đường xanh là một trục. Hai nguyên tử fluorine đã đổi chỗ, nguyên tử thứ ba quay tại chỗ."
+  wrong:
+    en: "The half turn does not fit. Set the line through a fluorine atom."
+    vi: "Quay nửa vòng không khớp. Hãy đặt đường này đi qua một nguyên tử fluorine."
+checks:
+  - in: {at: 0, by: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {at: 90, by: 90, turn: 0, tilt: 0}
+    out: {miss: 2, say: way}
+  - in: {at: 90, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {at: 30, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {at: 150, by: 180, turn: 0, tilt: 0}
+    out: {miss: 0, say: move}
+  - in: {at: 0, by: 180, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}
+  - in: {at: 60, by: 180, turn: 0, tilt: 0}
+    out: {miss: 3, say: wrong}

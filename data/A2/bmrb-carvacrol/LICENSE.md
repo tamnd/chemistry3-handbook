@@ -1,0 +1,7 @@
+# Licence
+
+Read on 2026-12-23.
+
+- The page on the data policy of the metabolomics part of the BMRB, <https://bmrb.io/metabolomics/data_policy.shtml>, says that the data are "made publicly available free of charge". It names no licence. The charter of the wwPDB, of which the BMRB is a member, puts the data of its core archives under CC0 1.0, and its appendix names the codes of these records. No page states the licence of a single record of the metabolomics part, and we say so openly.
+- The files in `extract/` are made from the record by `fetch.py`. `CITATION.md` names the depositors of the record and says what we changed.
+- `fetch.py` is part of Chemistry 3.0 and has the licence `LICENSE-CODE` of this repository.

@@ -1,0 +1,55 @@
+# F5, chapter 9. One bottle with 2 mmol/L of NaHCO3 and some CO2, written with four sets of stones. The still picture is
+# figs/F5/f5-09-words.py (f5-09-choose-the-stones), and it shows the first two sets with 0.5 mmol/L of CO2.
+inputs:
+  - key: set
+    label: {en: "Set of stones", vi: "Bộ gạch số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: gas
+    label: {en: "CO₂ put in, mmol/L", vi: "CO₂ cho vào, mmol/L"}
+    min: 0
+    max: 3
+    step: 0.5
+    start: 0.5
+readout:
+  - key: one
+    label: {en: "Total of the first stone, mmol/L", vi: "Tổng của viên gạch thứ nhất, mmol/L"}
+    digits: 1
+  - key: two
+    label: {en: "Total of the second stone, mmol/L", vi: "Tổng của viên gạch thứ hai, mmol/L"}
+    digits: 1
+  - key: pH
+    label: {en: "pH", vi: "pH"}
+    digits: 2
+say:
+  first:
+    en: "H⁺ and CO₃²⁻, the set of this chapter. Look at the pH, then choose another set."
+    vi: "H⁺ và CO₃²⁻, bộ gạch của chương này. Hãy nhìn pH, rồi chọn bộ khác."
+  second:
+    en: "H⁺ and HCO₃⁻. Now CO₃²⁻ is a word: one HCO₃⁻ with an H⁺ taken away. The column of amounts did not move."
+    vi: "H⁺ và HCO₃⁻. Giờ CO₃²⁻ là một từ: một HCO₃⁻ bị lấy đi một H⁺. Cột lượng chất không hề đổi."
+  third:
+    en: "H⁺ and CO₂. The total of H⁺ is below zero, since each HCO₃⁻ is a CO₂ (with water) without one H⁺. The water is the same."
+    vi: "H⁺ và CO₂. Tổng của H⁺ nhỏ hơn 0, vì mỗi HCO₃⁻ là một CO₂ (cùng nước) thiếu một H⁺. Nước vẫn là nước ấy."
+  fourth:
+    en: "OH⁻ and CO₂. Now even H⁺ is a word, water without an OH⁻. The amounts are the same once more."
+    vi: "OH⁻ và CO₂. Giờ ngay cả H⁺ cũng là một từ: nước thiếu một OH⁻. Các lượng chất vẫn y như trước."
+# Worked out in Python with another solver than the one of the figure. By hand: with the first set HCO3- counts 1 and 1, CO2 counts
+# 2 and 1, so 2.0 and 0.5 mmol/L give the totals 3.0 and 2.5. The pH is near 6.352 + lg(2.0/0.5) = 6.95.
+checks:
+  - in: {set: 1, gas: 0.5}
+    out: {one: 3, two: 2.5, pH: 6.952988598421, bicarbonate: 1.998340226108, gas: 0.500819041018, say: first}
+  - in: {set: 2, gas: 0.5}
+    out: {one: 0.5, two: 2.5, pH: 6.952988598421, bicarbonate: 1.998340226108, gas: 0.500819041018, say: second}
+  - in: {set: 3, gas: 0.5}
+    out: {one: -2, two: 2.5, pH: 6.952988598421, bicarbonate: 1.998340226108, gas: 0.500819041018, say: third}
+  - in: {set: 4, gas: 0.5}
+    out: {one: 2, two: 2.5, pH: 6.952988598421, bicarbonate: 1.998340226108, gas: 0.500819041018, say: fourth}
+  - in: {set: 1, gas: 0}
+    out: {one: 2, two: 2, pH: 8.318113755357, bicarbonate: 1.95970079557, gas: 0.021187319396, say: first}
+  - in: {set: 4, gas: 3}
+    out: {one: 2, two: 5, pH: 6.176063150762, bicarbonate: 2.000370388873, gas: 2.99948895017, say: fourth}
+  - in: {set: 2, gas: 2}
+    out: {one: 2, two: 4, pH: 6.352045925485, bicarbonate: 2.000000291905, gas: 1.999788808384, say: second}

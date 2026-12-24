@@ -74,7 +74,7 @@ The simulated readings with their two lines. At $t_\mathrm{m}$ = 205 s they give
 The account has three parts. The warm water loses heat. This heat melts the ice, and then it warms the melted ice from 0 °C to $T_2$. With $c = 4.18$ J/(g K), the mass of warm water $m_\mathrm{w}$ and the mass of ice $m_\mathrm{i}$:
 $$ c\,m_\mathrm{w}(T_1 - T_2) = m_\mathrm{i}\,L + c\,m_\mathrm{i}\,T_2. $$ {#eq:tab-ice}
 Here $T_2$ is in °C, since the melted ice starts from 0 °C. The simulated run gives
-$$ L = \frac{4.18 \times (200 \times 23.92 - 50 \times 15.59)}{50} = \qty{335}{J/g}. $$
+$$ L = \frac{\qty{4.18}{} \times (200 \times \qty{23.92}{} - 50 \times \qty{15.59}{})}{50} = \qty{335}{J/g}. $$
 
 Now do the same without the lines. Take the last reading before the ice, 39.7 °C, and the last one of all, 16.4 °C. You get 321 J/g, which is four percent too low. The two lines were worth it.
 

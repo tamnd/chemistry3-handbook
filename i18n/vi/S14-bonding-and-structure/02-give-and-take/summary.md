@@ -13,7 +13,7 @@ Từ vị trí trong bảng tuần hoàn đến bốn tính chất của một m
 :::
 
 - *Ion.* Nguyên tử kim loại ở các cột đầu tiên mất các electron ngoài cùng. Nguyên tử phi kim nhận thêm electron. Cột cho bạn biết điện tích (@sec:giv-why-one).
-- *Công thức.* Trong mọi muối, các điện tích cộng lại bằng không (@mod:giv-zero-sum). Từ đó bạn có các con số trong công thức.
+- *Công thức.* Trong mọi muối, các điện tích cộng lại bằng 0 (@mod:giv-zero-sum). Từ đó bạn có các con số trong công thức.
 - *Sổ thu chi.* Bước đi từ natri sang chlorine tốn 1,53 eV khi hai nguyên tử ở xa nhau. Lực hút giữa các ion trả khoản ấy, và còn dư nhiều (@sec:giv-the-pull-pays).
 - *Cái giữ các ion lại* là lực hút giữa hạt dương và hạt âm. Nó không phải là electron đã chuyển chỗ.
 - *Mạng tinh thể.* Mỗi ion trong muối ăn có sáu hàng xóm như nhau, mang dấu ngược lại. Ở đó không có phân tử, và NaCl nghĩa là một đối một (@sec:giv-what-nacl-says).
@@ -35,7 +35,7 @@ Từ vị trí trong bảng tuần hoàn đến bốn tính chất của một m
 | $\ce{Na+}$, $\ce{O^2-}$ | một ion, với độ lớn điện tích đứng trước dấu | @sec:an-electron-moves-over |
 | (s), (l), (g), (aq) | rắn, lỏng, khí, tan trong nước | @sec:giv-state-symbols |
 | $d$ | khoảng cách giữa hai hạt nhân, tính bằng pm hoặc nm | @sec:giv-the-pull-pays |
-| $E$ | năng lượng của hai điện tích, tính bằng eV; bằng không khi chúng ở xa nhau | @law:giv-two-charges |
+| $E$ | năng lượng của hai điện tích, tính bằng eV; bằng 0 khi chúng ở xa nhau | @law:giv-two-charges |
 
 ## Sáu câu hỏi cho ngày mai
 

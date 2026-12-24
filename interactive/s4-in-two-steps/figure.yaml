@@ -1,0 +1,67 @@
+# F7, chapter 1. Methane in a cube, with a turn about the upright axis and a flat mirror that you can switch on. The still picture is figs/F7/f7-01-s4-in-two-steps.py.
+# The cube has the edge 2, and the hydrogen atoms sit at four of its corners. The number counts atoms at a corner that was empty at the start, or at no corner.
+uses: space
+inputs:
+  - key: by
+    label: {en: "First step: turn by, degrees", vi: "Bước một: quay một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: flat
+    label: {en: "Second step: the mirror across the axis (0 no, 1 yes)", vi: "Bước hai: gương vuông góc với trục (0 không, 1 có)"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: miss
+    label: {en: "Hydrogen atoms outside a ring", vi: "Số nguyên tử hydrogen nằm ngoài vòng"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. The four rings mark the taken corners, and the red dot follows one atom."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Bốn vòng đánh dấu các đỉnh có nguyên tử, chấm đỏ đi theo một nguyên tử."
+  turn:
+    en: "A turn that is a move: every ring holds a hydrogen atom. No mirror was needed."
+    vi: "Một phép quay đối xứng: mỗi vòng đều có một nguyên tử hydrogen. Không cần đến gương."
+  wrong:
+    en: "Not every ring is filled. The turn by itself is no move. Now try the mirror too."
+    vi: "Không phải vòng nào cũng có nguyên tử. Chỉ quay thì chưa phải phép đối xứng. Hãy thử thêm gương."
+  both:
+    en: "Now all four are right. Turn and mirror together are one move, the improper turn."
+    vi: "Bây giờ cả bốn đều đúng chỗ. Quay và gương cùng nhau là một phép đối xứng: phép quay phản xạ."
+  wrongboth:
+    en: "Turn and mirror are done, and the atoms are still outside the rings. Change the angle."
+    vi: "Đã quay và đã soi gương, nhưng các nguyên tử vẫn nằm ngoài vòng. Hãy đổi góc."
+checks:
+  - in: {by: 0, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}
+  - in: {by: 90, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrong}
+  - in: {by: 90, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {by: 180, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: turn}
+  - in: {by: 180, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrongboth}
+  - in: {by: 270, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 0, say: both}
+  - in: {by: 0, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrongboth}
+  - in: {by: 45, flat: 1, turn: 0, tilt: 0}
+    out: {miss: 4, say: wrongboth}
+  - in: {by: 360, flat: 0, turn: 0, tilt: 0}
+    out: {miss: 0, say: start}

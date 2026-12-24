@@ -11,3 +11,5 @@ open: true
 note: "The heat that melts 1 g of ice at 0 °C, 333.5 J, from measurements of the years before, computed again. A work of the US government."
 uses:
   P3/11: The heat that melts ice, for the slope of the freezing line of a brine.
+  F6/05: "The heat that melts ice, for the ice machine of 1783."
+  T1/08: "The heat that melts ice, beside the heats of warming and of boiling."

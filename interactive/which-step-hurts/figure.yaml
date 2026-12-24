@@ -1,0 +1,57 @@
+# S15, chapter 12. The doubt of 5.0 g / 84.01 g/mol * 44.01 g/mol in percent, in the worst case: half of the last place of each number, in percent of the
+# number, and all of them added. The still picture is figs/S15/s15-12-which-step-hurts.py: 1.02, 1.02 and 0.12 percent.
+inputs:
+  - key: s
+    label: {en: "Places after the point on the scale", vi: "Số chữ số sau dấu phẩy của cân"}
+    unit: ""
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: a
+    label: {en: "Places after the point in the molar masses", vi: "Số chữ số sau dấu phẩy của khối lượng mol"}
+    unit: ""
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+  - key: d
+    label: {en: "Digits of the calculator", vi: "Số chữ số của máy tính"}
+    unit: ""
+    min: 4
+    max: 10
+    step: 1
+    start: 10
+readout:
+  - key: all
+    label: {en: "Doubt of the grams of gas", vi: "Chỗ chưa chắc của số gam khí"}
+    unit: "%"
+    digits: 3
+  - key: scale
+    label: {en: "from the scale", vi: "do cái cân"}
+    unit: "%"
+    digits: 3
+  - key: molar
+    label: {en: "from the molar masses", vi: "do khối lượng mol"}
+    unit: "%"
+    digits: 3
+say:
+  scale:
+    en: "The scale has the longest bar. A finer scale helps most."
+    vi: "Cái cân có thanh dài nhất. Cân có độ chia nhỏ hơn sẽ giúp nhiều nhất."
+  molar:
+    en: "Now the molar masses have the longest bar. Their next digit helps most."
+    vi: "Bây giờ khối lượng mol có thanh dài nhất. Thêm một chữ số ở đó sẽ giúp nhiều nhất."
+  digits:
+    en: "Only now the calculator has the longest bar. This takes a scale with three places and a calculator with four digits."
+    vi: "Đến lúc này máy tính mới có thanh dài nhất. Phải có cân ba chữ số thập phân và máy tính chỉ bốn chữ số thì mới vậy."
+# By hand: 0.05/5 = 1 percent. 0.005/84.01 = 0.00595 percent and 0.005/44.01 = 0.01136 percent. Four digits of 2.619 leave 0.0005/2.619 = 0.019 percent.
+checks:
+  - in: {s: 1, a: 2, d: 10}
+    out: {all: 1.017312745814633, scale: 1, molar: 0.01731272672578959, say: scale}
+  - in: {s: 2, a: 2, d: 10}
+    out: {all: 0.117312745814633, scale: 0.1, molar: 0.01731272672578959, say: scale}
+  - in: {s: 3, a: 2, d: 10}
+    out: {all: 0.02731274581463303, scale: 0.01, molar: 0.01731272672578959, say: molar}
+  - in: {s: 3, a: 2, d: 4}
+    out: {all: 0.04640157017046126, scale: 0.01, molar: 0.01731272672578959, say: digits}

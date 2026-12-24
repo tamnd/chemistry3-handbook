@@ -28,11 +28,11 @@ Câu hỏi kia là về từ ngữ. Từ điển của ngành đo lường nói 
 
 Chương 5 gom mọi chỗ đáng ngờ của một kết quả vào một bảng, cả những chỗ đến từ độ phân tán lẫn những chỗ đến từ một độ chệch như của thanh kim loại. Chương 8 trở lại với các đồng xu và với câu hỏi hiếm đến đâu thì đủ hiếm. Chương 9 tìm số không bị sai và hệ số bị sai cùng một lúc, bằng một đường thẳng qua nhiều điểm đã biết. Chương 11 gửi một mẫu đến nhiều phòng thí nghiệm và tháo rời độ phân tán.
 
-## Sách khác
+## Những cuốn sách khác
 
 Youden có thêm nhiều ví dụ về những độ dời ẩn náu, và ông chỉ cách lập kế hoạch công việc để chúng lộ ra [@youden1984]. Bài báo của Rayleigh về việc cân các chất khí đọc như nhật kí của những độ chệch nhỏ: mỡ ở khoá, việc lau thuỷ tinh, quả cầu co lại khi bị hút hết khí ra [@rayleigh1893]. Về từ ngữ, hãy tra từ điển của ngành đo lường [@jcgm2012]. Nó không mất tiền, và nó được viết để tra chứ không phải để đọc.
 
-## Cùng bàn luận
+## Cùng trao đổi
 
 1. Một xét nghiệm không bao giờ bỏ sót người bệnh nhưng gọi nhiều người khoẻ là có bệnh. Một xét nghiệm khác bỏ sót vài người, còn tính trung bình thì đúng. Bạn dùng được những từ nào của chương này ở đây, và những từ nào không hợp?
 2. Cái cân trong phòng tắm của bạn hiện dư 2 kg, và bạn biết điều đó. Bạn muốn biết mình có nhẹ đi không. Bạn có cần một cái cân tốt hơn không?

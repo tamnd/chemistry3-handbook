@@ -1,0 +1,11 @@
+key: cod2100664
+type: web
+title: "Crystallography Open Database, entry 2100664: ethane-1,2-diamine"
+publisher: Crystallography Open Database
+year: 2006
+url: https://www.crystallography.net/cod/2100664.html
+accessed: 2026-12-24
+open: true
+note: "P 21/c, 224 K. It takes the places of the atoms from A. Budzianowski, A. Olejniczak and A. Katrusiak, Acta Crystallographica B 62, 2006, pages 1078 to 1089, doi:10.1107/S010876810602982X."
+uses:
+  I2/02: "The distance of the two nitrogen atoms in the molecule without a metal."

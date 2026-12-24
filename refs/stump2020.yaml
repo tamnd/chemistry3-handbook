@@ -1,0 +1,13 @@
+key: stump2020
+type: article
+authors: [Emily M. Stump, Courtney L. White, Gina Passante, N. G. Holmes]
+title: "Student reasoning about sources of experimental measurement uncertainty in quantum versus classical mechanics"
+journal: 2020 Physics Education Research Conference Proceedings
+year: 2020
+doi: 10.1119/perc.2020.pr.Stump
+arxiv: "2007.06675"
+url: https://arxiv.org/abs/2007.06675
+open: true
+note: "Interviews with 19 physics students, 17 undergraduates and two graduate students, from two institutions in the United States. We read the summary, the introduction, the method and the discussion of the second version at arXiv."
+uses:
+  S15/12: "Students tend to mix the doubt of a measurement with mistakes, for the second misconception."

@@ -1,0 +1,30 @@
+code: F6
+title: History of Chemistry to 1945
+description: >-
+  Somebody made beer in a clay pot about five thousand years ago and did not wash it well. No king wrote of it, and today the dirt in the pot tells us what grew in the fields and stood on the fire. This volume asks one question again and again: how could anybody know this, on that day, with that balance? You get the numbers that lay on the table in 1774, in 1860 or in 1914, with their mistakes, and only the ideas that people had then. You defend phlogiston, and you feel why good chemists did not let it go. You find the weight of an atom from the gas densities of 1858, and you foretell the density of a metal that nobody has seen. You also ask each time who else was in the room, because the book on the shelf often names one person where the paper names five. At the end you can take a famous story, look for the page on which it stands, and say what is known, what is told, and what nobody wrote down.
+slug: history-of-chemistry-to-1945
+level: undergraduate
+year: 2
+budget: 745                      # 14 chapters 659, solutions 50, index 3, front and back matter 32; from Chapters 5 and 9, which are built and counted (docs/plan/volumes/F6.md, Section 2.3)
+prerequisites: [S20, S21]
+math3: []
+phys3: [F7]
+cas: [20]
+units: SI
+lean_lib: F6
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-fire-clay-and-metal
+  - 02-alchemies
+  - 03-the-sceptic
+  - 04-phlogiston
+  - 05-three-people-one-gas
+  - 06-atoms-with-weights
+  - 07-karlsruhe
+  - 08-the-shape-of-molecules
+  - 09-the-table
+  - 10-colour-and-money
+  - 11-ions-rays-and-bonds
+  - 12-bread-and-war
+  - 13-new-matter
+  - 14-who-is-missing

@@ -11,3 +11,5 @@ doi: 10.1063/1.1744264
 accessed: 2026-12-23
 open: false
 note: "We read only the abstract."
+uses:
+  F5/09: "The search for the lowest free energy of a mixture."

@@ -1,0 +1,11 @@
+key: bionumberscharge2026
+type: web
+title: "Fraction of potassium ions in cytosol that need flow out in order to alter the membrane potential by 100mV, BNID 106433"
+publisher: BioNumbers
+year: 2026
+url: https://bionumbers.hms.harvard.edu/bionumber.aspx?id=106433
+accessed: 2026-12-24
+open: true
+note: "One microcoulomb for each square centimetre and volt."
+uses:
+  B1/11: "How many ions make the voltage of a cell."

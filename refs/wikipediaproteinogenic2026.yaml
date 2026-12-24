@@ -1,0 +1,11 @@
+key: wikipediaproteinogenic2026
+type: web
+title: "Proteinogenic amino acid"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Proteinogenic_amino_acid
+accessed: 2026-12-24
+open: true
+note: "Volume of each part in a chain, side chains, and pKa values of the free amino acids and of the side chains."
+uses:
+  B1/03: "The volumes of the map, two pKa values of glycine, and the pKa of arginine in a chain."

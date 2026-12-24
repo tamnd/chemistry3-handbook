@@ -1,0 +1,11 @@
+title: Chuẩn độ oxi hoá khử
+budget: 42
+concepts: [iodometry, formal-potential]
+figures: [a1-08-opening-two-bottles, a1-08-look-here-first, a1-08-factor-in-one-line, a1-08-electrons-go-through, a1-08-count-four-titrations, a1-08-check-which-factor, a1-08-pairs-on-a-ladder, a1-08-iodine-made-and-counted, a1-08-triiodide-holds-iodine, a1-08-straw-yellow-then-starch, a1-08-coil-of-starch, a1-08-three-views-iodine-end, a1-08-starch-too-early, a1-08-two-leaks, a1-08-leak-clock, a1-08-check-early-or-late, a1-08-two-pairs-one-solution, a1-08-volts-against-volume, a1-08-same-half-way-point, a1-08-jump-by-distance, a1-08-dye-that-loses-electrons, a1-08-check-read-volts, a1-08-winkler-chain, a1-08-oxygen-against-temperature, a1-08-river-below-a-town, a1-08-bottle-to-the-brim, a1-08-one-bubble-cheats, a1-08-check-mg-per-litre, a1-08-vitamin-c-gives-two, a1-08-direct-or-back, a1-08-who-else-answers, a1-08-part-two-choice, a1-08-silver-copper-iron-table, a1-08-error-last-titrant-is-one, a1-08-lab-electron-cards, a1-08-data-lab-points, a1-08-lab-supervised-view, a1-08-summary-electron-road, a1-08-problem-lie-eight, a1-08-problem-two-curves, a1-08-problem-bleach-on-paper, a1-08-answer-two-curves]
+sources: [brandriet2014, harvey94, pisoschi2008, poisoncontrol2026, pubchem2026, rounds2020, sanger1997, srm136f, wikipediaazide2026, wikipediastarchtest2026, wikipediawinkler2026, wikipediawinklertest2026, winkler1888]
+sims: []
+data: [oxygen-in-water, srm-certificates]
+source: content/A1-quantitative-analysis/08-redox-titration/chapter.yaml
+source_hash: faa7fe55
+translator: agent:vi-2026-12
+reviewed_by: ""

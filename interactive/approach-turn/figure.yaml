@@ -1,0 +1,62 @@
+# O2, chapter 1. A partner Nu above the carbon atom of methanal, at 105 degrees to C=O, with the empty cloud at carbon. The angle of 105 degrees is
+# the one of Section 1.3, and the distance of 2.3 angstroms is chosen for the drawing. The still picture is figs/O2/o2-01-approach-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay, độ"}
+    min: -180
+    max: 180
+    step: 2
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 8
+readout:
+  - key: bond
+    label: {en: "How much of the length of C=O you see", vi: "Thấy bao nhiêu phần chiều dài của C=O"}
+    unit: "%"
+    digits: 0
+  - key: way
+    label: {en: "How much of the way to Nu", vi: "Thấy bao nhiêu phần của lối đến Nu"}
+    unit: "%"
+    digits: 0
+say:
+  edge:
+    en: "You see both lines at nearly their full length, so the angle in this view is the true one: 105°."
+    vi: "Bạn thấy cả hai đường gần như đủ chiều dài, nên góc trong hình này là góc thật: 105°."
+  hydrogen:
+    en: "You look along C=O from the side of the H atoms. The partner stands in the middle between them, above the plane."
+    vi: "Bạn đang nhìn dọc theo C=O từ phía các nguyên tử H. Bạn phản ứng đứng chính giữa chúng, ở trên mặt phẳng."
+  oxygen:
+    en: "You look along C=O from the side of oxygen. The oxygen atom hides carbon. The partner leans away from it, to the back."
+    vi: "Bạn đang nhìn dọc theo C=O từ phía oxygen. Nguyên tử oxygen che carbon. Bạn phản ứng ngả ra xa nó, về phía sau."
+  above:
+    en: "You look from above, along the way of the partner. The carbon atom lies open below it."
+    vi: "Bạn đang nhìn từ trên xuống, dọc theo lối đi của bạn phản ứng. Nguyên tử carbon nằm lộ ra ở dưới."
+  below:
+    en: "You look from below. The other lobe of the empty cloud is here, and a partner could come from this side too."
+    vi: "Bạn đang nhìn từ dưới lên. Thuỳ kia của đám mây trống ở đây, và một bạn phản ứng cũng có thể đến từ phía này."
+  between:
+    en: "The angle looks larger or smaller than it is, because a line that points at you looks short."
+    vi: "Góc trông lớn hơn hoặc nhỏ hơn góc thật, vì một đường chĩa về phía bạn thì trông ngắn đi."
+# By hand: a line with the part p along the direction to the eye shows sqrt(1 - p^2) of its length. The computed values are from a second program.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {bond: 100.0, way: 100.0, say: edge}
+  - in: {turn: 0, tilt: 8}
+    out: {bond: 100.0, way: 99.09229713405298, say: edge}
+  - in: {turn: 90, tilt: 0}
+    out: {bond: 6.123233995736766e-15, way: 96.59258262890683, say: hydrogen}
+  - in: {turn: -90, tilt: 0}
+    out: {bond: 6.123233995736766e-15, way: 96.59258262890683, say: oxygen}
+  - in: {turn: 0, tilt: 90}
+    out: {bond: 100.0, way: 25.881904510252085, say: above}
+  - in: {turn: 40, tilt: -70}
+    out: {bond: 97.55345200486781, way: 52.553341675247026, say: below}
+  - in: {turn: 40, tilt: 20}
+    out: {bond: 79.69670564250822, way: 87.35699102258438, say: between}
+  - in: {turn: 68, tilt: 12}
+    out: {bond: 42.129714422181806, way: 90.01615733960917, say: hydrogen}

@@ -1,0 +1,11 @@
+key: wikipediafolding2026
+type: web
+title: "Protein folding"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Protein_folding
+accessed: 2026-12-24
+open: true
+note: "Read for the times of a turn of a helix and of small proteins, and for the diseases of folding."
+uses:
+  B1/05: "The times of folding, and amyloid."
