@@ -60,7 +60,7 @@ chbFigure("box-c-n", (function () {
       return { miss: miss, say: v.by % 360 === 0 ? "start" : miss ? "wrong" : "move" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 155, scale: 88 }, one = LIST[0];
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 155, scale: 82 }, one = LIST[0];
       function f(p) { return spin(p, v.by); }
       var pieces = model(f, one.atoms, one.bonds, o, t).concat(axis([0, 1, 0], 1.25, 2, o, t, false, BLUE), [dot(f(one.atoms[2].slice(1)), o, t)]);
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces);
