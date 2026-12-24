@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F5-programming-and-data-for-chemists/06-peaks/notes.md
-source_hash: bc5f3686
+source_hash: 89976833
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Chưa có người nào làm thử @lab:pks-drop-on-film. Nếu tiết học ng�
 ## Các con số lấy từ đâu
 
 - *Tính ra.* Các con số cho chuông và cho chuông có đuôi đến từ những chương trình trong `examples/F5/cmd` có tên bắt đầu bằng `06-`. Một chương trình thứ hai, viết bằng ngôn ngữ khác và dùng công thức cho diện tích dưới cái chuông, cho cùng các giá trị.
-- *Số của người khác.* 40 000 cặp pic là lấy từ một bài báo mà chúng tôi đã đọc phần phương pháp và phần kết quả [@forssen2026]. Các sai số trên đuôi lấy từ @enmark2026. Tom O'Haver, trong trang viết về diện tích của ông, cũng nói rằng nhát cắt ở thung lũng chỉ đúng với những pic có độ cao và hình dạng gần như nhau, đứng trên nền bằng [@ohaver2026].
+- *Số của người khác.* 40 000 cặp pic là lấy từ một bài báo mà chúng tôi đã đọc phần phương pháp và phần kết quả [@forssen2026]. Các sai số trên đuôi lấy từ bài báo của Enmark và cộng sự [@enmark2026]. Tom O'Haver, trong trang viết về diện tích của ông, cũng nói rằng nhát cắt ở thung lũng chỉ đúng với những pic có độ cao và hình dạng gần như nhau, đứng trên nền bằng [@ohaver2026].
 - *Đo được.* Furan và mẫu trắng lấy từ số liệu của Fischer và các cộng sự [@fischer2023], theo giấy phép CC BY 4.0. Thư mục `data/F5/liquid-chromatogram` ghi rõ chúng tôi đã lấy những tệp nào và đã đổi những gì: dấu phẩy thập phân và dấu tab, không đổi con số nào.
 - *Của chúng tôi.* Quy tắc năm số đo trong độ rộng ở nửa độ cao, và thứ tự các loại nền ở @sec:pks-ask, là lời khuyên. Chúng suy ra từ các con số ở đây, và sách khác có quy tắc khác.
 - *Bịa ra.* Hai người ở đầu chương, khu chợ, phòng thí nghiệm có sản phẩm phụ, Ann và Bo, các con số trong bảng ở @sec:pks-lab-stays và mọi con số trong các bài tập, trừ @exr:pks-amount, bài có độ dốc lấy từ các dung dịch chuẩn đã đo.
