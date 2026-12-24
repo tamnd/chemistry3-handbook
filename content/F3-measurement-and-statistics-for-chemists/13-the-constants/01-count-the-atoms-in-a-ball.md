@@ -67,7 +67,7 @@ The ball Si28kg01a has $V = \qty{431.0694336}{cm^3}$, $a_\mathrm{Si} = \qty{543.
 *The cell.* The edge is $\qty{5.430996218e-8}{cm}$, and its cube is $\qty{1.6019114e-22}{cm^3}$.
 
 *The atoms.* With @eq:con-atoms
-$$ N = \frac{8\times 431.0694336}{1.6019114\times10^{-22}} = 2.1527754\times10^{25}. $$
+$$ N = \frac{8\times \qty{431.0694336}{}}{\qty{1.6019114e-22}{}} = \qty{2.1527754e25}{}. $$
 
 *The amount.* $n = \qty{1000.110721}{g}/\qty{27.976942674}{g/mol} = \qty{35.747677}{mol}$.
 

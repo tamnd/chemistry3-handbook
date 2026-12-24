@@ -1,0 +1,51 @@
+# F5, chapter 12. The reader lets two neighbours in the number of water change places, or types one digit wrong, and sees if the last digit
+# notices it. The still picture is figs/F5/f5-12-digits.py (f5-12-swap-two-digits). Nothing moves by itself.
+inputs:
+  - key: pair
+    label: {en: "Swap digit number ... with the next one", vi: "Đổi chỗ chữ số thứ ... với chữ số kế tiếp"}
+    min: 1
+    max: 6
+    step: 1
+    start: 5
+  - key: digit
+    label: {en: "Type digit number ... wrong", vi: "Gõ sai chữ số thứ"}
+    min: 1
+    max: 6
+    step: 1
+    start: 5
+  - key: value
+    label: {en: "and type this in its place", vi: "và gõ số này vào chỗ đó"}
+    min: 0
+    max: 9
+    step: 1
+    start: 6
+readout:
+  - key: swapsum
+    label: {en: "Sum after the swap", vi: "Tổng sau khi đổi chỗ"}
+    digits: 0
+  - key: typesum
+    label: {en: "Sum with the digit that you typed", vi: "Tổng với chữ số bạn đã gõ"}
+    digits: 0
+say:
+  silent:
+    en: "The digit is wrong, and the last digit still agrees. This slip goes through."
+    vi: "Chữ số đã sai mà chữ số cuối vẫn khớp. Lỗi này lọt qua."
+  rings:
+    en: "The last digit does not agree with the digit that you typed. The slip is found."
+    vi: "Chữ số cuối không khớp với chữ số bạn đã gõ. Lỗi bị phát hiện."
+  same:
+    en: "This is the right digit. The sum is 105, as for water."
+    vi: "Đây là chữ số đúng. Tổng là 105, như của nước."
+# By hand, with 7 7 3 2 1 8 and the places 6 5 4 3 2 1: 105. Swap 1 and 8: 112. A 6 for the 1: 105 + 2 x 5 = 115. An 8 for the 3: 105 + 4 x 5 =
+# 125. A 1 for the second 7: 105 - 5 x 6 = 75. A 3 for the 8: 100. Swap 8 and 5: 102, and the last digit is then an 8.
+checks:
+  - in: {pair: 5, digit: 5, value: 6}
+    out: {swapsum: 112, typesum: 115, say: silent}
+  - in: {pair: 1, digit: 3, value: 8}
+    out: {swapsum: 105, typesum: 125, say: silent}
+  - in: {pair: 2, digit: 2, value: 1}
+    out: {swapsum: 101, typesum: 75, say: silent}
+  - in: {pair: 6, digit: 6, value: 3}
+    out: {swapsum: 102, typesum: 100, say: rings}
+  - in: {pair: 5, digit: 1, value: 7}
+    out: {swapsum: 112, typesum: 105, say: same}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure o1-04-poorest-place from figs/O1/o1-04-poorest-place.py, function poorest_place; fig:psh-poorest -->
-<metadata id="m3-figure">{"name": "o1-04-poorest-place", "source": "figs/O1/o1-04-poorest-place.py", "function": "poorest_place", "labels": ["fig:psh-poorest"], "sha256": "69222def63c583429956656836b195f87b1fbe4aa1ee2f5bae1654cd4814ae54", "kind": "drawing", "alt": "The ion of choline with rings around three places. Nitrogen has four lines and a plus sign: no room. The carbon atom beside it: room only if a whole group leaves. The hydrogen atom of the OH group: room, if oxygen keeps the pair of the bond."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-poorest-place", "source": "figs/O1/o1-04-poorest-place.py", "function": "poorest_place", "labels": ["fig:psh-poorest"], "sha256": "0eae5387d72e0b08801c4da9628ef401ba09b96356a9971ae06c6facf7ac8524", "kind": "drawing", "alt": "The ion of choline with rings around three places. Nitrogen has four lines and a plus sign: no room. The carbon atom beside it: room only if a whole group leaves. The hydrogen atom of the OH group: room, if oxygen keeps the pair of the bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

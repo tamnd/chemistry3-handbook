@@ -23,7 +23,7 @@ If several conformers have the same energy, each of them stands in the sum by it
 **The shares of butane.** *The gauche forms lie 3.8 kJ/mol above anti. Which part of the molecules is anti at 25 °C?*
 
 *Solution.* The weight of anti is 1. The weight of each gauche form at $T = \qty{298.15}{K}$ is
-$$ \mathrm{e}^{-\frac{\qty{3.8}{kJ/mol}}{\const[4]{R} \times T}} = 0.216. $$
+$$ \mathrm{e}^{-\frac{\qty{3.8}{kJ/mol}}{\const[4]{R} \times T}} = \qty{0.216}{}. $$
 The sum of the weights is $1 + 0.216 + 0.216 = 1.432$. The share of anti is $1/1.432 = 0.698$, and that is 70 percent. Each gauche form has $0.216/1.432 = 0.151$, or 15 percent.
 
 *Check.* The three shares of @fig:trn-three-valleys add up to 1. And they lie where they must: more than a third for the lowest form, less than a third for each of the others.
@@ -79,7 +79,7 @@ Decane has ten carbon atoms in a row. It is one of the many liquids in petroleum
 **Seven bonds that turn.** *@fig:trn-decane has four shapes of decane. Each of the seven inner C-C bonds of decane is anti with the chance 0.698, as in butane. Which part of the molecules is fully stretched, and how many bonds are gauche on average?*
 
 *Solution.* We take the bonds as if none knew about the others. Then the chances multiply. All seven bonds are anti in
-$$ 0.698^7 = 0.081 $$
+$$ \qty{0.698}{}^7 = \qty{0.081}{} $$
 of the molecules. That is 8 percent, or one molecule in twelve. The mean number of gauche bonds is $7 \times (1 - 0.698) = 2.1$.
 
 *Check.* A chain with one turning bond is butane, and $0.698^1$ gives its 70 percent back. Each further bond must lower the share, and it does.

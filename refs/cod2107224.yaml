@@ -9,3 +9,4 @@ open: true
 note: "I 4/m c m; the entry gives no temperature. It takes the places of the atoms from B. N. Figgis, E. S. Kucharski and P. A. Reynolds, Acta Crystallographica B 45, 1989, pages 232 to 240."
 uses:
   I2/01: "Four chlorine atoms at 226.8 pm from cobalt, and the fifth one far away, computed from the cell."
+  I2/04: "Four chlorine atoms at 226.8 pm from cobalt, in the corners of a tetrahedron."

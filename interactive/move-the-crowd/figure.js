@@ -47,7 +47,7 @@ chbFigure("move-the-crowd", (function () {
       out.push(line("ref", f.X(v.e), f.Y(0), f.X(v.e), f.Y(0.13)), text("num", f.X(v.e) + 4, f.Y(0.12), vi ? "giới hạn" : "limit", "start"));
       out.push(line("", f.X(m.all), f.Y(0), f.X(m.all), f.Y(y), ' stroke-width="1.2" ' + ink("stroke", "#BE123C")), line("", f.X(m.react), f.Y(0), f.X(m.react), f.Y(y), ' stroke-width="1.2" ' + ink("stroke", "#86198F")));
       out.push(line("", f.X(m.all), f.Y(y), f.X(m.react), f.Y(y), ' stroke-width="1.4" ' + ink("stroke", "#334155")), text("lab", (f.X(m.all) + f.X(m.react)) / 2, f.Y(y) - 5, t.num(m.gap, 0) + " kJ/mol"));
-      [[60, vi ? "trung bình của tất cả" : "mean of all", t.num(m.all, 1) + " kJ/mol"], [106, vi ? "trung bình của phân tử phản ứng" : "mean of those that react", t.num(m.react, 1) + " kJ/mol"], [152, vi ? "phần đã sẵn sàng" : "share that is ready", t.num(m.share, m.share < 0.1 ? 3 : m.share < 1 ? 2 : 1) + " %"]].forEach(function (b) {
+      [[60, vi ? "trung bình của tất cả" : "mean of all", t.num(m.all, 1) + " kJ/mol"], [106, vi ? "trung bình của phần phản ứng" : "mean of those that react", t.num(m.react, 1) + " kJ/mol"], [152, vi ? "phần đã sẵn sàng" : "share that is ready", t.num(m.share, m.share < 0.1 ? 3 : m.share < 1 ? 2 : 1) + " %"]].forEach(function (b) {
         out.push(text("num", 306, b[0], b[1], "start"), text("lab", 306, b[0] + 17, b[2], "start"));
       });
       return out.join("");
