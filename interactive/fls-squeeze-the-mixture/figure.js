@@ -36,7 +36,7 @@ chbFigure("fls-squeeze-the-mixture", (function () {
       out += path([at(Z, 1), at(Z, v.p)], "#6B7280", 1.2, true);
       if (m.say === "both") { out += path([at(m.x, v.p), at(Z, v.p)], LIQ, 3.5) + path([at(Z, v.p), at(m.y, v.p)], VAP, 3.5) + ring(at(m.x, v.p), LIQ) + ring(at(m.y, v.p), VAP); }
       out += ring(at(Z, v.p), "#6B7280", true);
-      out += text(66, 62, vi ? "lỏng" : "liquid", "start", LIQ) + text(X1 - 4, 212, vi ? "hơi" : "vapour", "end", VAP);
+      out += text(66, 62, vi ? "lỏng" : "liquid", "start", LIQ) + text(X1 - 4, 224, vi ? "hơi" : "vapour", "end", VAP);
       /* the tank: 24 molecules, half of each kind */
       var nl = Math.round(N * (1 - m.b)), pl = Math.round(nl * m.x), ng = N - nl, pg = N / 2 - pl, cols = 6, step = (TR - TL) / cols, rows;
       if (m.say === "both") { nl = Math.max(1, Math.min(N - 1, nl)); pl = Math.min(nl, Math.round(nl * m.x)); ng = N - nl; pg = N / 2 - pl; }

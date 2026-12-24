@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-07-opening-two-tents from figs/T1/t1-07-opening-two-tents.py, function way; fig:fls-opening-two-tents -->
-<metadata id="m3-figure">{"name": "t1-07-opening-two-tents", "source": "figs/T1/t1-07-opening-two-tents.py", "function": "way", "labels": ["fig:fls-opening-two-tents"], "sha256": "3adb7a9d26662bacdc58e24fc36465429093e9a96a0ceba034edc499a6ca0410", "kind": "drawing", "alt": "Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 0 degrees Celsius with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove."}</metadata>
+<metadata id="m3-figure">{"name": "t1-07-opening-two-tents", "source": "figs/T1/t1-07-opening-two-tents.py", "function": "way", "labels": ["fig:fls-opening-two-tents"], "sha256": "ad0f1750c5a45b6270b80e1399943d49c25eff2ec66a81cccd06fcce0c4cc2a1", "kind": "drawing", "alt": "Two scenes with the same small stove, which stands on a gas cartridge in the open air. Left a warm evening of 20 degrees Celsius with a low sun: a high blue flame under a pot. Right a cold morning of 0 degrees Celsius with snow on the ground: a small weak flame under the same pot. In both scenes a tent stands far behind the stove."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -76,8 +76,8 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 11.03 -147 L 43.83 -116.96 L 76.59 -138.82 L 117.56 -103.3 L 158.54 -136.09 L 187.23 -122.43 L 187.23 -147 Z M 11.03 -147 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 </g>
 <path fill="#f08a24" d="M 171.09 94.56 C 171.09 88.25 165.96 83.13 159.65 83.13 C 153.34 83.13 148.21 88.25 148.21 94.56 C 148.21 100.88 153.34 106 159.65 106 C 165.96 106 171.09 100.88 171.09 94.56 Z M 171.09 94.56 "/>
-<path fill="#d8e4f0" d="M 190.93 148.97 L 366.41 148.97 L 366.41 21.1 L 190.93 21.1 Z M 190.93 148.97 "/>
-<path fill="#ffffff" d="M 190.93 206.12 L 366.41 206.12 L 366.41 148.97 L 190.93 148.97 Z M 190.93 206.12 "/>
+<path fill="#c9d8e8" d="M 190.93 148.97 L 366.41 148.97 L 366.41 21.1 L 190.93 21.1 Z M 190.93 148.97 "/>
+<path fill="#eef3f8" d="M 190.93 206.12 L 366.41 206.12 L 366.41 148.97 L 190.93 148.97 Z M 190.93 206.12 "/>
 <path fill="#9fa3ac" d="M 190.93 148.97 L 223.57 119.04 L 256.24 140.81 L 297.04 105.43 L 337.84 138.1 L 366.41 124.49 L 366.41 148.97 Z M 190.93 148.97 "/>
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 195.42 -147 L 228.19 -116.96 L 260.99 -138.82 L 301.95 -103.3 L 342.91 -136.09 L 371.6 -122.43 L 371.6 -147 Z M 195.42 -147 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>

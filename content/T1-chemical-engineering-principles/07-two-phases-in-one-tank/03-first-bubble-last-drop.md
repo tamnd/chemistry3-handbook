@@ -21,7 +21,7 @@ One tank at five pressures, with the same 24 molecules in all. Red is propane, g
 In a pure substance all of this would happen at *one* pressure. Here it takes from 3.33 to 5.22 bar. And in each moment between, *both* layers have a mixture of their own, and both mixtures change.
 
 ::: definition def:fls-bubble-point (Bubble point and dew point of a mixture) {lean="none: a definition, with nothing to prove"}
-Take a mixture at a fixed temperature. The pressure at which its liquid makes the first bubble is the **bubble point** of the mixture. The pressure at which its vapour makes the first drop is its **dew point**. At a fixed pressure, both words stand for a temperature in the same way.
+Take a mixture at a fixed temperature. The pressure at which its liquid makes the first bubble is the **bubble point** of the mixture. The pressure at which its vapour makes the first drop is its *dew point*. At a fixed pressure, both words stand for a temperature in the same way.
 :::
 
 You know the dew point from moist air (Chapter 6). It is the same idea: the first drop. In air only the water could become a drop. Here both substances take part, and the drop has a mixture.

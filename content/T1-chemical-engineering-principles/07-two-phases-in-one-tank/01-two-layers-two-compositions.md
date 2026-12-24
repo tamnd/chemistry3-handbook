@@ -51,7 +51,7 @@ The table as three lines. The dashed line is the pressure of the air at the sea.
 :::
 
 ::: pitfall
-**"The liquid pushes the gas out."** It does not. What pushes is the vapour. The liquid only refills it: some molecules leave through the valve, and others evaporate and take their places. When the pressure of the vapour is no higher than that of the air, the liquid may slosh as much as it likes.
+*"The liquid pushes the gas out."* It does not. What pushes is the vapour. The liquid only refills it: some molecules leave through the valve, and others evaporate and take their places. When the pressure of the vapour is no higher than that of the air, the liquid may slosh as much as it likes.
 :::
 
 ## What the shops sell {#sec:fls-shops}

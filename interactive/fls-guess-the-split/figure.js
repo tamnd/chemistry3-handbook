@@ -25,7 +25,7 @@ chbFigure("fls-guess-the-split", (function () {
       /* the two sums of the shares: both must be 1 */
       [[m.liquid, LIQ, vi ? "lỏng" : "liquid"], [m.vapour, VAP, vi ? "hơi" : "vapour"]].forEach(function (b, k) {
         var x = F0 + 58 * k, h = TALL * b[0] / 1.4;
-        out += '<rect x="' + x + '" y="' + (FOOT - h).toFixed(1) + '" width="40" height="' + h.toFixed(1) + '" fill="' + b[1] + '" fill-opacity="0.4" stroke="' + b[1] + '" stroke-width="1.2"/>' + text(x + 20, FOOT - h - 6, num(b[0], 2)) + text(x + 20, FOOT + 16, b[2], "middle", b[1]);
+        out += '<rect x="' + x + '" y="' + (FOOT - h).toFixed(1) + '" width="40" height="' + h.toFixed(1) + '" fill="' + b[1] + '" fill-opacity="0.4" stroke="' + b[1] + '" stroke-width="1.2"/>' + text(x + 20, FOOT - 8, num(b[0], 2)) + text(x + 20, FOOT + 16, b[2], "middle", b[1]);
       });
       out += line(F0 - 12, FOOT, F0 + 110, FOOT, "#6B7280", 1.2) + line(F0 - 12, FOOT - TALL / 1.4, F0 + 110, FOOT - TALL / 1.4, "#6B7280", 1.2, true) + text(F0 - 16, FOOT - TALL / 1.4 + 4, "1", "end");
       return out + text(F0 + 49, 250, vi ? "tổng các tỉ lệ" : "sum of the shares");
