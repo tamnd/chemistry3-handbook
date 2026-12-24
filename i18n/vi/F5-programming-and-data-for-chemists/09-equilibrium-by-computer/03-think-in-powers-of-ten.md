@@ -10,13 +10,13 @@ Năm phương trình có luỹ thừa bên trong thì không có công thức n�
 
 ## Đoán, đếm, so {#sec:eqc-guess}
 
-Một lần đoán là năm con số, mỗi viên gạch một số. Từ đó cái bảng cho ra 15 lượng. Ta đếm các viên gạch trong đó rồi so với các tổng. Tất cả chỉ có thế. Nếu đếm được quá nhiều calcium thì số đoán cho calcium đã quá cao, hoặc số đoán cho carbonate, hoặc cả hai. Vậy là các cuốn sổ kéo lẫn nhau, và ta phải dời cả năm số cùng một lúc.
+Một lần đoán là năm con số, mỗi viên gạch một số. Từ đó cái bảng cho ra 15 lượng. Ta đếm các viên gạch trong đó rồi so với các tổng. Tất cả chỉ có thế. Như vậy mỗi viên gạch có một *cuốn sổ*: đếm được bao nhiêu, trừ đi tổng. Nếu đếm được quá nhiều calcium thì số đoán cho calcium đã quá cao, hoặc số đoán cho carbonate, hoặc cả hai. Vậy là các cuốn sổ kéo lẫn nhau, và ta phải dời cả năm số cùng một lúc.
 
 Dời bao xa? Với mỗi cuốn sổ, ta hỏi độ dốc: nếu một ẩn số tăng một chút thì tổng tăng bao nhiêu? Nếu các tổng là những đường thẳng thì một bước là xong. Chúng không thẳng, nên ta đi một bước rồi hỏi lại.
 
 Nghe thì có vẻ chắc chắn được. Hãy thử với một cái chai đơn giản đến mức chỉ cần bút chì.
 
-## Nhỏ hơn không {#sec:eqc-below-zero}
+## Nhỏ hơn 0 {#sec:eqc-below-zero}
 
 ::: example ex:eqc-below-zero (Một chút base)
 Cho 0,3 µmol $\ce{NaOH}$ vào một lít nước tinh khiết. Trong đó có bao nhiêu $\ce{H+}$?
@@ -29,14 +29,14 @@ Trừ năm mươi phần tỉ của một mol. Ta tính không sai chỗ nào m�
 :::
 
 ::: figure fig:eqc-below-zero {fig=f5-09-below-zero width=0.9}
-Bước đi của @ex:eqc-below-zero. Đường cong là cuốn sổ của H⁺, phía trên vạch là thừa và phía dưới là thiếu. Tiếp tuyến tại số đoán cắt mức không ở nhầm phía. Các giá trị được tính ra.
+Bước đi của @ex:eqc-below-zero. Đường cong là cuốn sổ của H⁺, phía trên vạch là thừa và phía dưới là thiếu. Tiếp tuyến tại số đoán cắt mức 0 ở nhầm phía. Các giá trị được tính ra.
 :::
 
 Sai ở đâu? Không phải ở độ dốc. Tiếp tuyến không biết gì về hoá học. Với nó, các lượng cứ thế đi tiếp sang bên trái số không, như thể sau bức tường còn một căn phòng. Một chương trình không để ý điều này sẽ tính tiếp với dấu trừ. Trong ví dụ của ta, nó đi tiếp rồi dừng ở $h = -3{,}3 \times 10^{-7}$. Hãy thay số ấy vào cuốn sổ. Cuốn sổ khớp hoàn toàn, và kết quả thì vô nghĩa.
 
 ## Bước theo logarit {#sec:eqc-steps-in-logs}
 
-Bây giờ vẫn cái chai ấy, vẫn độ dốc ấy. Nhưng lần này ta không hỏi lượng. Ta hỏi *luỹ thừa của mười* của nó. Hãy viết $h = 10^x$ và tìm $x$. Dù $x$ là gì, trừ bảy, trừ bốn trăm hay cộng ba, thì $10^x$ vẫn lớn hơn không. Bức tường không còn nữa, vì nó đã lùi ra xa vô tận.
+Bây giờ vẫn cái chai ấy, vẫn độ dốc ấy. Nhưng lần này ta không hỏi lượng. Ta hỏi *luỹ thừa của mười* của nó. Hãy viết $h = 10^x$ và tìm $x$. Dù $x$ là gì, trừ bảy, trừ bốn trăm hay cộng ba, thì $10^x$ vẫn lớn hơn 0. Bức tường không còn nữa, vì nó đã lùi ra xa vô tận.
 
 ::: figure fig:eqc-ladder {fig=f5-09-powers-as-a-ladder width=0.8}
 Các lượng đứng trên một chiếc thang. Mỗi nấc gấp mười lần nấc bên dưới. Bạn leo xuống bao lâu tuỳ thích, và không bao giờ tới số không. Đây là các lượng trong nước giếng.
@@ -49,7 +49,7 @@ Hãy lấy cuốn sổ của viên gạch $j$, tức là $f_j = \sum_i a_{ij} c_
 
 Theo @eq:eqc-mass-action, logarit của lượng $c_i$ dời đi $a_{ik}\delta$. Vậy bản thân $c_i$ thay đổi $2{,}303\, c_i\, a_{ik}\, \delta$. Trong cuốn sổ, nó đứng với hệ số $a_{ij}$. Cộng lại trên mọi dạng:
 $$ \frac{\text{thay đổi của } f_j}{\delta} = \qty{2.303}{} \sum_i a_{ij}\, a_{ik}\, c_i . $$ {#eq:eqc-slope}
-Bước $d_1 \ldots d_5$ là bước sẽ đưa cả năm cuốn sổ về không, nếu các độ dốc giữ nguyên như bây giờ:
+Bước $d_1 \ldots d_5$ là bước sẽ đưa cả năm cuốn sổ về 0, nếu các độ dốc giữ nguyên như bây giờ:
 $$ \qty{2.303}{} \sum_k \Big( \sum_i a_{ij} a_{ik} c_i \Big)\, d_k = -f_j, \qquad j = 1 \ldots 5. $$ {#eq:eqc-step}
 Nói bằng lời: độ dốc được làm từ đúng cái bảng ấy và đúng những lượng ấy, như chính cuốn sổ. Không phải tra thêm thứ gì.
 :::
@@ -85,7 +85,7 @@ PO4-3       -9.03e-09    9.98e-08
 NH3          1.11e-06    1.02e-07
 ```
 
-Cột giữa (`plain amounts`) tính với lượng thường, cột phải (`logarithms`) tính với logarit. Phosphate nhỏ hơn không nằm ở kia, $-9{,}03 \times 10^{-9}$ mol/L. Và vì bốn dạng khác cũng có phosphate bên trong, chúng cùng tụt xuống dưới không.
+Cột giữa (`plain amounts`) tính với lượng thường, cột phải (`logarithms`) tính với logarit. Phosphate nhỏ hơn 0 nằm ở kia, $-9{,}03 \times 10^{-9}$ mol/L. Và vì bốn dạng khác cũng có phosphate bên trong, chúng cùng tụt xuống dưới 0.
 
 ## Một acid, hai bước trên giấy {#sec:eqc-one-acid}
 
@@ -120,7 +120,7 @@ HAc     0.0987 mol/L
 
 Với nước giếng, các độ dốc có một bất ngờ. Lúc bắt đầu chỉ có $10^{-7}$ mol/L calcium, mà cần đến 0,002. Tiếp tuyến ở đó nằm ngang đến nỗi nó đòi một bước dài 660. Không phải gấp 660 lần. Mà là sáu trăm sáu mươi *luỹ thừa của mười*. Không máy tính nào viết nổi con số ấy, và không cái chai nào chứa nổi.
 
-Logarit đã cứu ta khỏi rơi xuống dưới không. Nó không cứu ta khỏi vọt lên quá cao. Vì vậy ta cần quy tắc thứ hai, và đó là quy tắc của người đi bộ trong sương mù: đừng bước dài hơn khoảng mình nhìn thấy. Nếu bước dài nhất trong năm bước vượt quá một luỹ thừa của mười, ta rút ngắn cả năm theo cùng một tỉ lệ. Hướng đi giữ nguyên, chỉ độ dài thay đổi.
+Logarit đã cứu ta khỏi rơi xuống dưới 0. Nó không cứu ta khỏi vọt lên quá cao. Vì vậy ta cần quy tắc thứ hai, và đó là quy tắc của người đi bộ trong sương mù: đừng bước dài hơn khoảng mình nhìn thấy. Nếu bước dài nhất trong năm bước vượt quá một luỹ thừa của mười, ta rút ngắn cả năm theo cùng một tỉ lệ. Hướng đi giữ nguyên, chỉ độ dài thay đổi.
 
 ```go file=examples/F5/bottle/bottle.go region=shorten
 // shorten makes all changes smaller by the same factor.
@@ -214,13 +214,13 @@ Hãy nhìn những bước cuối trong @fig:eqc-steps. Phần còn lệch vào 
 
 ## Có phải chỉ một đáp án? {#sec:eqc-one-answer}
 
-Giả sử một người bạn bắt đầu với số đoán khác. Liệu bạn ấy có tìm được một bộ 15 lượng thứ hai, mà mọi cuốn sổ cũng về không? Nếu thế thì chương trình chỉ là trò may rủi.
+Giả sử một người bạn bắt đầu với số đoán khác. Liệu bạn ấy có tìm được một bộ 15 lượng thứ hai, mà mọi cuốn sổ cũng về 0? Nếu thế thì chương trình chỉ là trò may rủi.
 
 ::: theorem thm:eqc-one-answer (Một đáp án) {lean="none: phát biểu mà không chứng minh; phép chứng minh cần hàm nhiều ẩn số"}
-Nếu các lượng lớn hơn không, và nếu có những lượng lớn hơn không nào đó tạo ra được năm tổng đã cho, thì có đúng một bộ lượng thoả mãn @eq:eqc-mass-action và @eq:eqc-totals.
+Nếu các lượng lớn hơn 0, và nếu có những lượng lớn hơn 0 nào đó tạo ra được năm tổng đã cho, thì có đúng một bộ lượng thoả mãn @eq:eqc-mass-action và @eq:eqc-totals.
 :::
 
-Ở đây chúng tôi không chứng minh, nhưng bạn có thể thấy vì sao. Với một ẩn số, cuốn sổ chỉ có tăng theo $x$, nên nó cắt mức không đúng một lần (@sec:num-one-crossing). Với năm ẩn số, hãy nghĩ đến một cái bát. Năm cuốn sổ là các độ dốc của một mặt cong trên năm logarit, và @eq:eqc-slope nói rằng mặt này cong lên theo mọi hướng. Một cái bát như thế có nhiều nhất một điểm thấp nhất. Ở đó mọi độ dốc bằng không, và đó là nước của chúng ta. Cái bát này có liên quan đến năng lượng tự do: khi mọi thứ cân bằng, năng lượng ấy thấp hết mức có thể. Năm 1958, White, Johnson và Dantzig đã dùng điều đó và tìm thẳng điểm thấp nhất, để biết trong những hỗn hợp phức tạp có gì [@white1958].
+Ở đây chúng tôi không chứng minh, nhưng bạn có thể thấy vì sao. Với một ẩn số, cuốn sổ chỉ có tăng theo $x$, nên nó cắt mức 0 đúng một lần (@sec:num-one-crossing). Với năm ẩn số, hãy nghĩ đến một cái bát. Năm cuốn sổ là các độ dốc của một mặt cong trên năm logarit, và @eq:eqc-slope nói rằng mặt này cong lên theo mọi hướng. Một cái bát như thế có nhiều nhất một điểm thấp nhất. Ở đó mọi độ dốc bằng 0, và đó là nước của chúng ta. Cái bát này có liên quan đến năng lượng tự do: khi mọi thứ cân bằng, năng lượng ấy thấp hết mức có thể. Năm 1958, White, Johnson và Dantzig đã dùng điều đó và tìm thẳng điểm thấp nhất, để biết trong những hỗn hợp phức tạp có gì [@white1958].
 
 ::: figure fig:eqc-check-step {fig=f5-09-check-step width=0.9}
 Dùng cho phần tự kiểm tra: ba bước, vẽ trên một chiếc thang các luỹ thừa của mười.

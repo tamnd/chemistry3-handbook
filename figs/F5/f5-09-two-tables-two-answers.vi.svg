@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-09-two-tables-two-answers from figs/F5/f5-09-doubt.py, function two_answers; fig:eqc-double-one -->
-<metadata id="m3-figure">{"name": "f5-09-two-tables-two-answers", "source": "figs/F5/f5-09-doubt.py", "function": "two_answers", "labels": ["fig:eqc-double-one"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "sidecar": "87edb9920f2ebd688499ec469cce05fd236b9da87dab3a14a96481ea12eb3db7", "alt": "Left, bars for the change of the pH when one constant is doubled: hydrogencarbonate minus 0.23, carbon dioxide plus 0.24, H2PO4 minus plus 0.02, CaCO3 minus 0.03, CaHCO3 plus 0.00, and all ten less water plus 0.01. Right, the share of the calcium with a partner: 7.8 percent with 11.435 and 3.4 percent with 6.27."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-two-tables-two-answers", "source": "figs/F5/f5-09-doubt.py", "function": "two_answers", "labels": ["fig:eqc-double-one"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "sidecar": "0a1b6d5d3c0181817ec2b3c69b4b986aff12ab2831865a4b079c8728e506b7bb", "alt": "Left, bars for the change of the pH when one constant is doubled: hydrogencarbonate minus 0.23, carbon dioxide plus 0.24, H2PO4 minus plus 0.02, CaCO3 minus 0.03, CaHCO3 plus 0.00, and all ten less water plus 0.01. Right, the share of the calcium with a partner: 7.8 percent with 11.435 and 3.4 percent with 6.27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

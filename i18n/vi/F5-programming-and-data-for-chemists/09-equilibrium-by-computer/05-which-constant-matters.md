@@ -60,7 +60,7 @@ Trong báo cáo ấy còn một chuyện thứ hai. Với $\ce{H+ + PO4^{3-} <=>
 Nếu các hằng số không chính xác, pH của ta chắc đến đâu? Bạn có thể cầm bút chì đi theo từng độ không đảm bảo qua các phương trình. Có một cách dễ hơn. Hãy dời mỗi hằng số một chút, tuỳ may rủi, và xa đến mức độ không đảm bảo của nó cho phép. Giải. Làm lại, một trăm lần. Rồi nhìn vào một trăm đáp án.
 
 ::: figure fig:eqc-shake {fig=f5-09-shake-the-constants width=0.95}
-Một trăm đáp án cho nước giếng. Trong mỗi đáp án, cả mười hằng số đều được dời đi một cách ngẫu nhiên. pH chỉ xê dịch vài phần trăm đơn vị, còn phần calcium xê dịch tới một phần ba giá trị của nó. Các giá trị được tính ra.
+Một trăm đáp án cho nước giếng. Trong mỗi đáp án, cả mười hằng số đều được dời đi một cách ngẫu nhiên. pH chỉ xê dịch vài đơn vị ở chữ số thập phân thứ hai, còn phần calcium xê dịch tới một phần ba giá trị của nó. Các giá trị được tính ra.
 :::
 
 pH là $7{,}60$, và một trăm đáp án phân tán 0,015. Phần calcium có bạn đi cùng là 7,8 phần trăm, và chúng phân tán 0,7. Hằng số nào tác động đến pH nhiều nhất? Hãy lắc từng hằng số một. Hai hằng số của $\ce{CO2}$ và $\ce{HCO3-}$ giữ pH, nhưng người ta biết chúng đến 0,01, và cả hai gộp lại chỉ làm phân tán 0,008. Hằng số của cặp $\ce{CaCO3}$ thì chỉ biết đến 0,14, và riêng nó đã làm phân tán 0,013. Vậy một hằng số ít quan trọng có thể gây hại nhiều hơn một hằng số quan trọng, nếu không ai biết rõ nó.
@@ -71,7 +71,7 @@ Nhưng hãy cẩn thận. Cách này cho bạn biết độ không đảm bảo 
 
 ## Thứ mà danh sách không có {#sec:eqc-missing}
 
-Hãy bỏ $\ce{CaHPO4}$ ra khỏi danh sách rồi giải lại. Chương trình vẫn chạy, mọi tổng đều khớp, điện tích bằng không, và pH chỉ dời đi 0,02. Nhưng $\ce{HPO4^{2-}}$ bây giờ là 0,072 mmol/L chứ không phải 0,041. Gần gấp đôi, mà không bài kiểm thử nào nhận ra.
+Hãy bỏ $\ce{CaHPO4}$ ra khỏi danh sách rồi giải lại. Chương trình vẫn chạy, mọi tổng đều khớp, điện tích bằng 0, và pH chỉ dời đi 0,02. Nhưng $\ce{HPO4^{2-}}$ bây giờ là 0,072 mmol/L chứ không phải 0,041. Gần gấp đôi, mà không bài kiểm thử nào nhận ra.
 
 ::: figure fig:eqc-missing {fig=f5-09-missing-species width=1}
 Phosphate trong nước giếng, với danh sách đầy đủ và với danh sách thiếu một cặp. Ở cả hai, mọi bài kiểm thử đều đạt. Các giá trị được tính ra.

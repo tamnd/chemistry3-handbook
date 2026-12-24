@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure f5-09-shake-the-constants from figs/F5/f5-09-doubt.py, function shake; fig:eqc-shake -->
-<metadata id="m3-figure">{"name": "f5-09-shake-the-constants", "source": "figs/F5/f5-09-doubt.py", "function": "shake", "labels": ["fig:eqc-shake"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "sidecar": "87edb9920f2ebd688499ec469cce05fd236b9da87dab3a14a96481ea12eb3db7", "alt": "A cloud of a hundred computed points. Across: the pH, from 7.56 to 7.64. Up: the share of the calcium with a partner, from 6.5 to 9.8 percent. A cross of two lines marks the answer without shaking, pH 7.60 and 7.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-shake-the-constants", "source": "figs/F5/f5-09-doubt.py", "function": "shake", "labels": ["fig:eqc-shake"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "sidecar": "0a1b6d5d3c0181817ec2b3c69b4b986aff12ab2831865a4b079c8728e506b7bb", "alt": "A cloud of a hundred computed points. Across: the pH, from 7.56 to 7.64. Up: the share of the calcium with a partner, from 6.5 to 9.8 percent. A cross of two lines marks the answer without shaking, pH 7.60 and 7.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

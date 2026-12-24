@@ -63,7 +63,7 @@ pH đo được là 6,634. Chênh lệch là 0,57, vậy $\ce{H+}$ lệch gần 
 
 Với quy tắc Davies, A16 cho ra 7,016, còn số đo là 7,003. A12 lệch 0,027 và A1 lệch 0,16. Quy tắc đúng trong khoảng 0,02 cho đến lực ion chừng 0,05 mol/L, và đúng trong khoảng 0,05 cho đến gần 0,15. Phần hiệu chỉnh đi đúng hướng, vì $\ce{HPO4^{2-}}$ có hai điện tích, và đám mây của muối giữ nó chặt hơn giữ $\ce{H2PO4-}$. Vì thế có thêm $\ce{H2PO4-}$ cho đi $\ce{H+}$ của mình, và pH giảm.
 
-Còn bước 7? Một hằng số sai sẽ làm cả 16 dung dịch dời đi một khoảng như nhau. Số 7,207 của ta cao hơn số 7,198 trong bài báo 0,009, và điều này giải thích phần lớn chỗ lệch của A16. Nó không giải thích được 0,16 của A1. Ở đó, chính quy tắc đã đi đến giới hạn của mình, như @sec:act-three-rules cho thấy với những muối khác.
+Còn bước 7? Một hằng số sai sẽ làm cả 16 dung dịch dời đi một khoảng như nhau. Số của ta là 7,207, cao hơn số 7,198 trong bài báo; chênh nhau 0,009. Điều này giải thích phần lớn chỗ lệch của A16. Nó không giải thích được 0,16 của A1. Ở đó, chính quy tắc đã đi đến giới hạn của mình, như @sec:act-three-rules cho thấy với những muối khác.
 
 **Hãy nhìn cả chính mình.** Sau bước 2, bạn có 7,20, một con số đẹp với một lí do vững. Nếu không có phép đo, bạn có nghi ngờ nó không? Nó sai nửa đơn vị pH, mà trong phép tính chẳng có gì trông lạ.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
 <!-- figure f5-09-check-totals from figs/F5/f5-09-totals.py, function check_totals; fig:eqc-check-totals -->
-<metadata id="m3-figure">{"name": "f5-09-check-totals", "source": "figs/F5/f5-09-totals.py", "function": "check_totals", "labels": ["fig:eqc-check-totals"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "sidecar": "05baed4c2f76ec8b0b9b7747bdbe94abf0d08525c603af0bb35dcc748235c109", "alt": "Left a recipe for one litre: 1.5 mmol of calcium two plus, 3 mmol of hydrogencarbonate, 0.5 mmol of carbon dioxide and 1 mmol of sodium hydroxide. Right three totals: calcium 1.5, carbonate 3.5 and H plus 5.0."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-check-totals", "source": "figs/F5/f5-09-totals.py", "function": "check_totals", "labels": ["fig:eqc-check-totals"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "sidecar": "8b42de708ef45c289fd54193a4559c254774d45ffdd8911d6c767be688c18efb", "alt": "Left a recipe for one litre: 1.5 mmol of calcium two plus, 3 mmol of hydrogencarbonate, 0.5 mmol of carbon dioxide and 1 mmol of sodium hydroxide. Right three totals: calcium 1.5, carbonate 3.5 and H plus 5.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,7 +14,7 @@ Nước trong chai này lấy từ một cái giếng. Mưa đã ngấm qua mộ
 
 Không ai thò được chiếc thìa vào chai để vớt riêng $\ce{HCO3-}$ ra. Điều ta biết là cái gì đã được cho vào: năm con số tổng. Và ta có một bảng mười hằng số mà người khác đã đo rất cẩn thận. Mười lăm lượng thì chưa biết, và tất cả dính vào nhau. Một lượng thay đổi thì 14 lượng kia cũng thay đổi.
 
-Chương trình tìm ra 15 lượng ấy sau 14 bước. Trái tim của nó là một vòng lặp hai mươi dòng. Cũng chương trình ấy, đổi đi một chỗ, thì ngay ở bước đầu đã tìm ra một lượng phosphate *nhỏ hơn không*. Như thế là còn ít hơn cả một cái chai rỗng. Chỗ thay đổi ấy là gì?
+Chương trình tìm ra 15 lượng ấy sau 14 bước. Trái tim của nó là một vòng lặp hai mươi dòng. Cũng chương trình ấy, đổi đi một chỗ, thì ngay ở bước đầu đã tìm ra một lượng phosphate *nhỏ hơn 0*. Như thế là còn ít hơn cả một cái chai rỗng. Chỗ thay đổi ấy là gì?
 
 ::: figure fig:eqc-three-views {fig=f5-09-three-views-bottle width=1}
 Cùng một thứ nước, nhìn theo ba cách. Bạn thấy một chất lỏng trong suốt. Trong đó có các ion, các phân tử và những cặp ion. Trên giấy, chúng là những từ ghép từ vài chữ cái.
@@ -27,7 +27,7 @@ Trong chương này bạn sẽ dựng chương trình ấy, trước hết bằn
 Sau chương này bạn có thể:
 
 - viết mỗi dạng trong chai bằng vài viên gạch, như viết một từ bằng chữ cái;
-- đổi một công thức pha thành các tổng, kể cả khi có tổng nhỏ hơn không;
+- đổi một công thức pha thành các tổng, kể cả khi có tổng nhỏ hơn 0;
 - tính một bước trên giấy theo luỹ thừa của mười, để không lượng nào thành âm được;
 - đọc kết quả và nói bằng ba câu trong chai có gì;
 - tìm ra hằng số quan trọng, và nói kết quả chắc đến đâu.
@@ -36,10 +36,10 @@ Sau chương này bạn có thể:
 
 1. Một acid có hằng số $\mathrm{p}K_\mathrm{a} = 4{,}76$. Ở pH nào thì một nửa của nó là ion?
 2. $\lg(2 \times 10^{-3})$ vào khoảng bao nhiêu, nếu $\lg 2 = 0{,}30$?
-3. Bạn tìm chỗ một đường cong cắt mức không, và bạn biết độ dốc của nó tại điểm bạn đoán. Làm sao để có một điểm đoán tốt hơn?
+3. Bạn tìm chỗ một đường cong cắt mức 0, và bạn biết độ dốc của nó tại điểm bạn đoán. Làm sao để có một điểm đoán tốt hơn?
 4. Một dung dịch có pH 9. Trong đó có bao nhiêu $\ce{OH-}$, tính bằng mol/L?
 
-Đây là đáp án. Câu 1: ở pH 4,76 (@def:pro-ka). Câu 2: $0{,}30 - 3 = -2{,}70$. Câu 3: bạn đi theo tiếp tuyến xuống đến mức không (@der:num-newton). Câu 4: $10^{-14}/10^{-9} = 10^{-5}$ mol/L (@def:pro-ph).
+Đây là đáp án. Câu 1: ở pH 4,76 (@def:pro-ka). Câu 2: $0{,}30 - 3 = -2{,}70$. Câu 3: bạn đi theo tiếp tuyến xuống đến mức 0 (@der:num-newton). Câu 4: $10^{-14}/10^{-9} = 10^{-5}$ mol/L (@def:pro-ph).
 
 ## Dự đoán
 

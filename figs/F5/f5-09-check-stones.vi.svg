@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="275.52pt" height="72.07pt" viewBox="0 0 275.52 72.07">
 <!-- figure f5-09-check-stones from figs/F5/f5-09-words.py, function check_stones; fig:eqc-check-stones -->
-<metadata id="m3-figure">{"name": "f5-09-check-stones", "source": "figs/F5/f5-09-words.py", "function": "check_stones", "labels": ["fig:eqc-check-stones"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "A table with the five stones as columns and two rows. The row of H2PO4 minus has 2 in the column of H plus and 1 in the column of phosphate. The row of HPO4 two minus has five empty boxes with question marks."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-check-stones", "source": "figs/F5/f5-09-words.py", "function": "check_stones", "labels": ["fig:eqc-check-stones"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "A table with the five stones as columns and two rows. The row of H2PO4 minus has 2 in the column of H plus and 1 in the column of phosphate. The row of HPO4 two minus has five empty boxes with question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

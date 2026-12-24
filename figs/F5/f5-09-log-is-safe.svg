@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333pt" height="187.27pt" viewBox="0 0 333 187.27">
 <!-- figure f5-09-log-is-safe from figs/F5/f5-09-steps.py, function log_safe; fig:eqc-log-safe -->
-<metadata id="m3-figure">{"name": "f5-09-log-is-safe", "source": "figs/F5/f5-09-steps.py", "function": "log_safe", "labels": ["fig:eqc-log-safe"], "sha256": "80a194b3f5c0b79524e8e20ec8a17861e1d1f5ed5d6863fd269d4a02630ba199", "kind": "graph", "alt": "The same balance against the logarithm of the amount of H plus, from minus 8.2 to minus 6.6. The curve rises from below zero and crosses it at minus 7.52. The tangent at the guess minus 7 crosses zero at minus 7.65, close to the answer."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-log-is-safe", "source": "figs/F5/f5-09-steps.py", "function": "log_safe", "labels": ["fig:eqc-log-safe"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "graph", "alt": "The same balance against the logarithm of the amount of H plus, from minus 8.2 to minus 6.6. The curve rises from below zero and crosses it at minus 7.52. The tangent at the guess minus 7 crosses zero at minus 7.65, close to the answer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

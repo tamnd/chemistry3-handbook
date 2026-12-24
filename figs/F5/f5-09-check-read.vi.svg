@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.95pt" height="147.67pt" viewBox="0 0 328.95 147.67">
 <!-- figure f5-09-check-read from figs/F5/f5-09-read.py, function check_read; fig:eqc-check-read -->
-<metadata id="m3-figure">{"name": "f5-09-check-read", "source": "figs/F5/f5-09-read.py", "function": "check_read", "labels": ["fig:eqc-check-read"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "d09ff9e2158aeb9582635e18371e39f4fedf33c971d77d88b362fbaadf2ea6a9", "alt": "Six open rings on a logarithmic axis from ten to the minus 5 to 10 mmol/L, marked as invented. Hydrogencarbonate stands at 5, calcium at 2, magnesium at 0.5, carbon dioxide at 0.1, carbonate at 0.01 and H plus at 0.00002 mmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-check-read", "source": "figs/F5/f5-09-read.py", "function": "check_read", "labels": ["fig:eqc-check-read"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "a0de00ab13f4e013fbece61af45d353496f494121b8ab78ec986119db6253f2c", "alt": "Six open rings on a logarithmic axis from ten to the minus 5 to 10 mmol/L, marked as invented. Hydrogencarbonate stands at 5, calcium at 2, magnesium at 0.5, carbon dioxide at 0.1, carbonate at 0.01 and H plus at 0.00002 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

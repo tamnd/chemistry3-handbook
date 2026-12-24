@@ -12,7 +12,7 @@
 "drawn six times as long": "vẽ dài gấp sáu lần"
 "A long bar for 2.0 mmol/L of calcium, divided into four parts: 1.845 free, 0.091 in the pair with hydrogencarbonate, 0.022 with carbonate and 0.042 with hydrogenphosphate. The last three parts are drawn again below, six times as long.": "Một thanh dài cho 2,0 mmol/L calcium, chia thành bốn phần: 1,845 tự do; 0,091 trong cặp với hydrogencarbonate; 0,022 với carbonate và 0,042 với hydrogenphosphate. Ba phần sau được vẽ lại ở dưới, dài gấp sáu lần."
 "$[\\mathrm{H^+}] = 10^{-3}$ mol/L": "$[\\mathrm{H^+}] = 10^{-3}$ mol/L"
-"above zero": "lớn hơn không"
+"above zero": "lớn hơn 0"
 "$[\\mathrm{H^+}] = 10^{-7}$ mol/L": "$[\\mathrm{H^+}] = 10^{-7}$ mol/L"
 "$[\\mathrm{H^+}] = 10^{-11}$ mol/L": "$[\\mathrm{H^+}] = 10^{-11}$ mol/L"
 "bars: total of $\\mathrm{H^+}$": "thanh: tổng của $\\mathrm{H^+}$"

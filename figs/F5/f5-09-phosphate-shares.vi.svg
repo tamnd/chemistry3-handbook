@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.82pt" height="194.47pt" viewBox="0 0 351.82 194.47">
 <!-- figure f5-09-phosphate-shares from figs/F5/f5-09-read.py, function shares; fig:eqc-phosphate-shares -->
-<metadata id="m3-figure">{"name": "f5-09-phosphate-shares", "source": "figs/F5/f5-09-read.py", "function": "shares", "labels": ["fig:eqc-phosphate-shares"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "d09ff9e2158aeb9582635e18371e39f4fedf33c971d77d88b362fbaadf2ea6a9", "alt": "Four curves of the share of all phosphate against the pH from 1 to 14. Phosphoric acid falls and crosses H2PO4 minus at pH 2.17. H2PO4 minus crosses HPO4 two minus at pH 7.21. HPO4 two minus crosses phosphate at pH 12.35."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-phosphate-shares", "source": "figs/F5/f5-09-read.py", "function": "shares", "labels": ["fig:eqc-phosphate-shares"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "a0de00ab13f4e013fbece61af45d353496f494121b8ab78ec986119db6253f2c", "alt": "Four curves of the share of all phosphate against the pH from 1 to 14. Phosphoric acid falls and crosses H2PO4 minus at pH 2.17. H2PO4 minus crosses HPO4 two minus at pH 7.21. HPO4 two minus crosses phosphate at pH 12.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

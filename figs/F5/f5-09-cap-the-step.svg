@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f5-09-cap-the-step from figs/F5/f5-09-steps.py, function cap_step; fig:eqc-cap -->
-<metadata id="m3-figure">{"name": "f5-09-cap-the-step", "source": "figs/F5/f5-09-steps.py", "function": "cap_step", "labels": ["fig:eqc-cap"], "sha256": "80a194b3f5c0b79524e8e20ec8a17861e1d1f5ed5d6863fd269d4a02630ba199", "kind": "graph", "alt": "The largest miss of the totals after each step, on a logarithmic axis from 1 down to ten to the minus 9. With the longest step a half the curve arrives after 17 steps, with 1 after 14, with 2 after 13 and with 5 after 16. The curve with no rule ends after the start with a cross: lost."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-cap-the-step", "source": "figs/F5/f5-09-steps.py", "function": "cap_step", "labels": ["fig:eqc-cap"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "graph", "alt": "The largest miss of the totals after each step, on a logarithmic axis from 1 down to ten to the minus 9. With the longest step a half the curve arrives after 17 steps, with 1 after 14, with 2 after 13 and with 5 after 16. The curve with no rule ends after the start with a cross: lost."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

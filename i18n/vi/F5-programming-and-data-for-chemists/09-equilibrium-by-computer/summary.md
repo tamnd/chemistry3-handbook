@@ -14,8 +14,8 @@ Cả chương trong một hàng: gọi tên các dạng, đếm những gì đã
 
 1. *Từ ghép bằng chữ cái.* Mỗi dạng được viết bằng vài viên gạch, và nước không được đếm. Ion $\ce{OH-}$ là $\ce{H+}$ lấy trừ một lần. Điện tích kiểm tra từng hàng (@def:eqc-component).
 2. *Mỗi từ một dòng.* Logarit của một lượng là một hằng số cộng với các logarit của những viên gạch làm nên nó (@law:eqc-mass-action).
-3. *Cho vào bao nhiêu, còn nguyên bấy nhiêu.* Mỗi viên gạch có một tổng, và tổng của $\ce{H+}$ có thể nhỏ hơn không (@law:eqc-totals). Các phản ứng không đợi nhau. Tất cả cùng cân bằng một lúc.
-4. *Đi theo luỹ thừa của mười.* Một bước tính với lượng thường có thể rơi xuống dưới không. Một bước theo logarit thì không. Và không bước nào dài hơn một luỹ thừa của mười (@alg:eqc-walk).
+3. *Cho vào bao nhiêu, còn nguyên bấy nhiêu.* Mỗi viên gạch có một tổng, và tổng của $\ce{H+}$ có thể nhỏ hơn 0 (@law:eqc-totals). Các phản ứng không đợi nhau. Tất cả cùng cân bằng một lúc.
+4. *Đi theo luỹ thừa của mười.* Một bước tính với lượng thường có thể rơi xuống dưới 0. Một bước theo logarit thì không. Và không bước nào dài hơn một luỹ thừa của mười (@alg:eqc-walk).
 5. *Câu trả lời chỉ tốt bằng danh sách của nó.* Chương trình tìm được các lượng chứ không tìm được các tên. Hãy nhân đôi một hằng số để xem nó có quan trọng không, xem thêm một bảng thứ hai, và so với một cái chai mà đã có người đo (@sec:eqc-shake, @sec:eqc-missing).
 
 Vẫn cái bảng ấy và cuộc đi ấy dùng được cho máu, cho nước biển, cho một cái hồ có kim loại và cho một li nước chanh. Chỉ các hàng là khác.
@@ -37,7 +37,7 @@ Vẫn cái bảng ấy và cuộc đi ấy dùng được cho máu, cho nước 
 | $c_i$ | lượng của dạng $i$, mol/L | @sec:eqc-constants |
 | $K_i$ | hằng số cho đường đi từ các viên gạch đến dạng ấy | @sec:eqc-constants |
 | $x_j$ | logarit của lượng viên gạch $j$ | @sec:eqc-constants |
-| $T_j$ | tổng của viên gạch $j$, mol/L, với $\ce{H+}$ có thể nhỏ hơn không | @sec:eqc-total-h |
+| $T_j$ | tổng của viên gạch $j$, mol/L, với $\ce{H+}$ có thể nhỏ hơn 0 | @sec:eqc-total-h |
 | $d_j$ | bước của logarit $x_j$ | @sec:eqc-steps-in-logs |
 | $z_i$ | điện tích của dạng $i$ | @sec:eqc-charge |
 | $I$ | lực ion, mol/L | @sec:eqc-salt |
@@ -49,6 +49,6 @@ Gấp sách lại, và một ngày sau hãy trả lời. Trong ngoặc là mục
 1. Bạn viết $\ce{OH-}$ bằng viên gạch $\ce{H+}$ như thế nào? (@sec:eqc-minus-one)
 2. Tổng của $\ce{H+}$ là gì, và nó không phải là gì? (@sec:eqc-total-h)
 3. Vì sao chỉ có năm ẩn số chứ không phải 15? (@sec:eqc-count)
-4. Làm sao một phép tính đúng lại đi đến một lượng nhỏ hơn không? (@sec:eqc-below-zero)
+4. Làm sao một phép tính đúng lại đi đến một lượng nhỏ hơn 0? (@sec:eqc-below-zero)
 5. Vì sao pH gần như giữ nguyên khi mọi hằng số được nhân đôi? (@sec:eqc-predict-answer)
 6. Lỗi nào mà không bài kiểm thử nào của chương trình nhìn thấy? (@sec:eqc-missing)

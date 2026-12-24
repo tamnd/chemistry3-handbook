@@ -59,10 +59,10 @@ Trước hết, tách các muối ra: 2,0 $\ce{Ca^{2+}}$, 4,0 $\ce{HCO3-}$, 0,2 
 Tổng của $\ce{H+}$ là 4,7 mmol/L. Nước có pH 7,6, nên trong số đó chỉ 0,000025 mmol/L là tự do. Gần như mọi $\ce{H+}$ đều nằm trong một từ.
 :::
 
-Một tổng có thể nhỏ hơn không được chăng? Với calcium thì không bao giờ. Với $\ce{H+}$ thì được. Hãy cho 1 mmol $\ce{NaOH}$ vào một lít nước. Nó mang theo 1 mmol $\ce{OH-}$, và theo cách viết của chúng ta, đó là $-1$ mmol $\ce{H+}$. Một tổng nhỏ hơn không chẳng phải là lỗi. Nó nói rằng phần lấy đi nhiều hơn phần cho vào, như một món nợ.
+Một tổng có thể nhỏ hơn 0 được chăng? Với calcium thì không bao giờ. Với $\ce{H+}$ thì được. Hãy cho 1 mmol $\ce{NaOH}$ vào một lít nước. Nó mang theo 1 mmol $\ce{OH-}$, và theo cách viết của chúng ta, đó là $-1$ mmol $\ce{H+}$. Một tổng nhỏ hơn 0 chẳng phải là lỗi. Nó nói rằng phần lấy đi nhiều hơn phần cho vào, như một món nợ.
 
 ::: figure fig:eqc-total-of-h {fig=f5-09-total-of-h width=1}
-Ba cái chai, mỗi chai có 1 mmol/L của một chất. Tổng của H⁺ lớn hơn không ở chai acid, bằng không ở chai nước muối và nhỏ hơn không ở chai base. Còn lượng H⁺ thì lớn hơn không ở cả ba chai.
+Ba cái chai, mỗi chai có 1 mmol/L của một chất. Tổng của H⁺ lớn hơn 0 ở chai acid, bằng 0 ở chai nước muối và nhỏ hơn 0 ở chai base. Còn lượng H⁺ thì lớn hơn 0 ở cả ba chai.
 :::
 
 Chương trình đếm bằng chính cái bảng ấy, nên không thể có chuyện đếm một kiểu mà tính một kiểu:
@@ -100,13 +100,13 @@ Ta đã biết đủ chưa? Ta tìm 15 lượng, nên cần 15 phương trình. 
 Mười lăm ẩn số và mười lăm phương trình. Biết năm viên gạch là biết tất cả. Vậy chỉ có năm ẩn số.
 :::
 
-Còn hay hơn nữa. Khi biết năm số $x_j$, bạn tính được từng lượng trong 15 lượng từ @eq:eqc-mass-action. Vậy hãy đặt định luật thứ nhất vào định luật thứ hai:
+Còn hay hơn nữa. Khi biết năm số $x_j$, bạn tính được từng lượng trong 15 lượng từ @eq:eqc-mass-action. Vậy hãy thay định luật thứ nhất vào định luật thứ hai:
 
 $$ \sum_i a_{ij}\, K_i\, 10^{\,\sum_k a_{ik} x_k} = T_j, \qquad j = 1 \ldots 5. $$ {#eq:eqc-five}
 
 Năm phương trình cho năm ẩn số. Một cái chai có một trăm dạng ghép từ năm viên gạch thì vẫn chỉ có năm ẩn số. Vì thế những viên gạch đáng công.
 
-## Điện tích là lần nhìn thứ hai {#sec:eqc-charge}
+## Điện tích giúp soát lại {#sec:eqc-charge}
 
 Nước không mang điện tích. Nếu bạn cộng điện tích dương của mọi ion rồi trừ đi các điện tích âm, bạn được số không. Nhưng quy tắc này nằm ở đâu trong các phương trình của chúng ta? Ta chưa hề dùng đến nó.
 

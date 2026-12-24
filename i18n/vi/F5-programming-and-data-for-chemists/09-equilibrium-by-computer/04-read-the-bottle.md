@@ -46,7 +46,7 @@ sum of the charges: 0.0000 mmol/L
 ::: example ex:eqc-well (Trong nước giếng có gì?)
 Hãy đi qua trang số theo một thứ tự nói lên được điều gì đó.
 
-*Thứ nhất, có thể như thế không?* Mọi lượng đều lớn hơn không. Các viên gạch cộng lại vừa khớp: với calcium, $1{,}845 + 0{,}091 + 0{,}022 + 0{,}042 = 2{,}000$. Các điện tích cộng lại bằng không.
+*Thứ nhất, có thể như thế không?* Mọi lượng đều lớn hơn 0. Các viên gạch cộng lại vừa khớp: với calcium, $1{,}845 + 0{,}091 + 0{,}022 + 0{,}042 = 2{,}000$. Các điện tích cộng lại bằng 0.
 
 *Thứ hai, pH.* Nó là 7,60. Nước hơi có tính base.
 
@@ -87,7 +87,7 @@ Bốn phosphate theo pH, mỗi dạng tính bằng phần của nó trong toàn 
 
 ## Nhỏ acid vào {#sec:eqc-drip}
 
-Có chương trình rồi, bạn hỏi được chuyện gì xảy ra *nếu*. Hãy rót một ít acid vào nước giếng. Mỗi milimol $\ce{HCl}$ thêm một milimol vào tổng của $\ce{H+}$. Chloride không làm gì khác ngoài mang điện tích. Vậy chỉ cần đổi một con số, giải lại, và làm thế với mười hay hai mươi lượng acid.
+Có chương trình rồi, bạn hỏi được những câu bắt đầu bằng *nếu như*. Hãy để chương trình rót một ít acid vào nước giếng. Mỗi milimol $\ce{HCl}$ thêm một milimol vào tổng của $\ce{H+}$. Chloride không làm gì khác ngoài mang điện tích. Vậy chỉ cần đổi một con số, giải lại, và làm thế với mười hay hai mươi lượng acid.
 
 ::: figure fig:eqc-drip {fig=f5-09-drip-the-acid interactive=drip-the-acid width=1}
 Nước giếng với ngày càng nhiều acid. Lúc đầu pH giảm chậm, vì HCO₃⁻ lấy H⁺ và thành CO₂. Khi HCO₃⁻ đã hết, ở hơn 4 mmol/L một chút, pH giảm nhanh. Trong bản web, bạn tự mình thêm acid. Các giá trị được tính ra, cho một chai kín không để khí nào thoát ra.

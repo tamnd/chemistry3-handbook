@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure f5-09-where-is-the-calcium from figs/F5/f5-09-totals.py, function calcium; fig:eqc-where-calcium -->
-<metadata id="m3-figure">{"name": "f5-09-where-is-the-calcium", "source": "figs/F5/f5-09-totals.py", "function": "calcium", "labels": ["fig:eqc-where-calcium"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "graph", "sidecar": "05baed4c2f76ec8b0b9b7747bdbe94abf0d08525c603af0bb35dcc748235c109", "alt": "A long bar for 2.0 mmol/L of calcium, divided into four parts: 1.845 free, 0.091 in the pair with hydrogencarbonate, 0.022 with carbonate and 0.042 with hydrogenphosphate. The last three parts are drawn again below, six times as long."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-where-is-the-calcium", "source": "figs/F5/f5-09-totals.py", "function": "calcium", "labels": ["fig:eqc-where-calcium"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "graph", "sidecar": "8b42de708ef45c289fd54193a4559c254774d45ffdd8911d6c767be688c18efb", "alt": "A long bar for 2.0 mmol/L of calcium, divided into four parts: 1.845 free, 0.091 in the pair with hydrogencarbonate, 0.022 with carbonate and 0.042 with hydrogenphosphate. The last three parts are drawn again below, six times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

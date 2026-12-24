@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333pt" height="187.27pt" viewBox="0 0 333 187.27">
 <!-- figure f5-09-twelve-steps from figs/F5/f5-09-steps.py, function fourteen; fig:eqc-steps -->
-<metadata id="m3-figure">{"name": "f5-09-twelve-steps", "source": "figs/F5/f5-09-steps.py", "function": "fourteen", "labels": ["fig:eqc-steps"], "sha256": "80a194b3f5c0b79524e8e20ec8a17861e1d1f5ed5d6863fd269d4a02630ba199", "kind": "graph", "alt": "The largest miss of the five totals after each of 14 steps, on a logarithmic axis. For nine steps it stays between 1 and one third. Then it falls: 0.11, 0.011, one in ten thousand, one in a hundred million, and nothing that a computer can see."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-twelve-steps", "source": "figs/F5/f5-09-steps.py", "function": "fourteen", "labels": ["fig:eqc-steps"], "sha256": "5d85a4a42f86072b247f45342cde8e07600ecfcb684b03f18cf7fb0e7f3a299d", "kind": "graph", "alt": "The largest miss of the five totals after each of 14 steps, on a logarithmic axis. For nine steps it stays between 1 and one third. Then it falls: 0.11, 0.011, one in ten thousand, one in a hundred million, and nothing that a computer can see."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

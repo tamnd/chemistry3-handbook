@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-09-count-the-unknowns from figs/F5/f5-09-totals.py, function count; fig:eqc-count -->
-<metadata id="m3-figure">{"name": "f5-09-count-the-unknowns", "source": "figs/F5/f5-09-totals.py", "function": "count", "labels": ["fig:eqc-count"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "sidecar": "05baed4c2f76ec8b0b9b7747bdbe94abf0d08525c603af0bb35dcc748235c109", "alt": "On the left fifteen empty circles, the unknown amounts. In the middle five totals and ten constants, fifteen equations. An arrow leads to the right, where only five circles are left, one for each stone, and from them fifteen filled circles follow."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-count-the-unknowns", "source": "figs/F5/f5-09-totals.py", "function": "count", "labels": ["fig:eqc-count"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "drawing", "sidecar": "8b42de708ef45c289fd54193a4559c254774d45ffdd8911d6c767be688c18efb", "alt": "On the left fifteen empty circles, the unknown amounts. In the middle five totals and ten constants, fifteen equations. An arrow leads to the right, where only five circles are left, one for each stone, and from them fifteen filled circles follow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

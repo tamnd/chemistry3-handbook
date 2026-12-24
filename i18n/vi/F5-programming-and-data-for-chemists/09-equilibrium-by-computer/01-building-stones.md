@@ -12,7 +12,7 @@ Một ngôn ngữ có hàng vạn từ mà chỉ có chừng 26 chữ cái. Nh�
 
 Hãy nhìn lại các tên trong @fig:eqc-opening. Vài tên là người quen cũ: $\ce{H+}$, $\ce{OH-}$, $\ce{Ca^{2+}}$, $\ce{NH4+}$. Rồi có một gia đình quanh carbon dioxide gồm $\ce{CO2}$, $\ce{HCO3-}$ và $\ce{CO3^{2-}}$, và một gia đình bốn thành viên quanh phosphate. Trong một gia đình, các thành viên chỉ khác nhau ở số $\ce{H+}$ mà chúng mang.
 
-Còn ba tên có thể là mới. $\ce{CaHCO3+}$, $\ce{CaCO3}$ và $\ce{CaHPO4}$ là những *cặp*. Một ion calcium và một ion âm gặp nhau trong nước rồi đi cùng nhau một lúc. $\ce{CaCO3}$ trong danh sách này không phải là phấn. Đó là một cặp duy nhất, đang tan, xung quanh toàn là nước.
+Còn ba tên có thể là mới. $\ce{CaHCO3+}$, $\ce{CaCO3}$ và $\ce{CaHPO4}$ là những *cặp*. Một ion calcium và một ion âm gặp nhau trong nước rồi đi cùng nhau một lúc. $\ce{CaCO3}$ trong danh sách này không phải là phấn. Đó là một cặp duy nhất, đã tan trong nước, xung quanh toàn là phân tử nước.
 
 Mỗi tên trong một danh sách như vậy là một *dạng*, tức là một loại hạt. Ngoài thiên nhiên danh sách dài hơn nhiều. Nước giếng thật còn có magnesium, sodium, chloride, sulfate và cả trăm thứ khác. Chúng tôi chỉ lấy những gì câu hỏi này cần, và ở @sec:eqc-missing ta sẽ hỏi: nếu quên mất thứ gì thì sao?
 
@@ -29,7 +29,7 @@ Năm chữ cái và mười lăm từ. Dạng nào cũng được viết bằng 
 :::
 
 ::: definition def:eqc-component (Cấu tử) {lean="none: chọn một cách viết, không có gì phải chứng minh"}
-**Cấu tử** của một dung dịch là một trong vài dạng mà bạn chọn ra, sao cho mọi dạng của dung dịch đều viết được bằng chúng, và mỗi dạng chỉ có một cách viết. Trong chương này ta còn gọi cấu tử là *viên gạch*. Số lần viên gạch $j$ có mặt trong dạng $i$ là số $a_{ij}$. Số ấy có thể là số nguyên lớn hơn không, bằng không, hoặc nhỏ hơn không.
+**Cấu tử** của một dung dịch là một trong vài dạng mà bạn chọn ra, sao cho mọi dạng của dung dịch đều viết được bằng chúng, và mỗi dạng chỉ có một cách viết. Trong chương này ta còn gọi cấu tử là *viên gạch*. Số lần viên gạch $j$ có mặt trong dạng $i$ là số $a_{ij}$. Số ấy có thể là số nguyên lớn hơn 0, bằng 0, hoặc nhỏ hơn 0.
 :::
 
 Từ này có một người anh em cùng tên. Trong khoa học về nóng chảy và sôi, người ta cũng đếm số cấu tử của một hệ, và hiểu đó là số chất ít nhất đủ để tạo ra mọi phần của hệ. Cùng một ý, nhưng dùng vào việc khác.

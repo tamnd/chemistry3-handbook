@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.2pt" height="117.07pt" viewBox="0 0 373.2 117.07">
 <!-- figure f5-09-three-views-bottle from figs/F5/f5-09-words.py, function three_views; fig:eqc-three-views -->
-<metadata id="m3-figure">{"name": "f5-09-three-views-bottle", "source": "figs/F5/f5-09-words.py", "function": "three_views", "labels": ["fig:eqc-three-views"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "three-views", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "Three views of the same water. What you see: a glass of clear, colourless liquid. What the particles do: one calcium ion stands by itself, another one stands beside a hydrogencarbonate ion, and there are a carbon dioxide molecule and an ammonium ion. What the symbols say: three words made from tiles, H and carbonate, two H and carbonate, and H and ammonia."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-three-views-bottle", "source": "figs/F5/f5-09-words.py", "function": "three_views", "labels": ["fig:eqc-three-views"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "three-views", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "Three views of the same water. What you see: a glass of clear, colourless liquid. What the particles do: one calcium ion stands by itself, another one stands beside a hydrogencarbonate ion, and there are a carbon dioxide molecule and an ammonium ion. What the symbols say: three words made from tiles, H and carbonate, two H and carbonate, and H and ammonia."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

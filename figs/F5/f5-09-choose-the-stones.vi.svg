@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-09-choose-the-stones from figs/F5/f5-09-words.py, function choose; fig:eqc-choose-stones -->
-<metadata id="m3-figure">{"name": "f5-09-choose-the-stones", "source": "figs/F5/f5-09-words.py", "function": "choose", "labels": ["fig:eqc-choose-stones"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "Two tables for one bottle. On the left the stones are H plus and carbonate, on the right H plus and hydrogencarbonate. The numbers in the rows and the constants differ. Below stand the five amounts in mmol/L, and they are the same for both."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-choose-the-stones", "source": "figs/F5/f5-09-words.py", "function": "choose", "labels": ["fig:eqc-choose-stones"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "Two tables for one bottle. On the left the stones are H plus and carbonate, on the right H plus and hydrogencarbonate. The numbers in the rows and the constants differ. Below stand the five amounts in mmol/L, and they are the same for both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

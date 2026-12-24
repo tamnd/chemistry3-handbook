@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure f5-09-opening-well from figs/F5/f5-09-words.py, function opening; fig:eqc-opening -->
-<metadata id="m3-figure">{"name": "f5-09-opening-well", "source": "figs/F5/f5-09-words.py", "function": "opening", "labels": ["fig:eqc-opening"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "A bottle of clear water with a label: well water. Beside it 15 species in two columns of numbers in mmol/L. The blue column, the answer of the program, has only amounts above zero, from 3.86 for hydrogencarbonate down to six times ten to the minus eight for phosphoric acid. The other column, after one plain step, has amounts below zero for some of the phosphates, and each of these has a cross."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-opening-well", "source": "figs/F5/f5-09-words.py", "function": "opening", "labels": ["fig:eqc-opening"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "A bottle of clear water with a label: well water. Beside it 15 species in two columns of numbers in mmol/L. The blue column, the answer of the program, has only amounts above zero, from 3.86 for hydrogencarbonate down to six times ten to the minus eight for phosphoric acid. The other column, after one plain step, has amounts below zero for some of the phosphates, and each of these has a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -132,12 +132,6 @@
 </g>
 <g id="glyph-0-42">
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.25 -0.11 3.56 -0.41 C 3.95 -0.8 4.14 -1.38 4.14 -1.91 C 4.14 -2.84 3.62 -3.92 2.27 -3.92 C 1.67 -3.92 1.19 -3.69 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.38 -2.91 3.38 -1.62 C 3.38 -0.5 2.78 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.77 -5.36 C 2.77 -5.5 2.62 -5.88 2.12 -5.88 C 1.75 -5.88 1.45 -5.56 1.45 -5.36 C 1.45 -5.25 1.53 -5.12 1.7 -5.12 C 1.78 -5.12 1.89 -5.2 1.89 -5.31 C 1.89 -5.38 1.88 -5.44 1.86 -5.45 C 1.84 -5.48 1.84 -5.5 1.84 -5.53 C 1.84 -5.58 1.89 -5.62 2.06 -5.62 C 2.25 -5.62 2.31 -5.55 2.31 -5.33 C 2.31 -5.23 2.27 -5.12 2.2 -5.02 C 2.09 -4.86 1.98 -4.67 1.97 -4.36 L 2.22 -4.36 C 2.25 -4.59 2.33 -4.75 2.48 -4.89 C 2.62 -5.03 2.77 -5.17 2.77 -5.36 Z M 2.77 -5.36 "/>
-</g>
-<g id="glyph-0-43">
-<path d="M 0.77 -1.09 C 0.77 -0.34 0.67 -0.31 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.47 0.02 0.77 0 1.12 0 C 1.44 0 1.73 0.02 1.94 0.02 C 2 -0.03 2 -0.22 1.94 -0.28 C 1.58 -0.31 1.47 -0.34 1.47 -1.09 L 1.47 -1.88 C 1.64 -1.86 1.77 -1.84 1.86 -1.83 C 1.95 -1.75 2.03 -1.67 2.14 -1.53 L 2.8 -0.66 C 3.06 -0.3 3.16 -0.14 3.17 -0.03 C 3.17 0 3.19 0.02 3.2 0.02 C 3.39 0.02 3.58 0 3.77 0 C 4.05 0 4.31 0.02 4.5 0.02 C 4.55 -0.03 4.55 -0.22 4.5 -0.28 C 4.19 -0.31 3.97 -0.34 3.73 -0.66 L 2.55 -2.14 C 2.52 -2.19 2.48 -2.22 2.48 -2.27 C 2.48 -2.3 2.48 -2.31 2.52 -2.34 L 3.31 -3.16 C 3.58 -3.45 3.89 -3.52 4.25 -3.56 C 4.3 -3.61 4.3 -3.8 4.25 -3.86 C 4.05 -3.84 3.8 -3.83 3.47 -3.83 C 3.12 -3.83 2.8 -3.84 2.59 -3.86 C 2.53 -3.8 2.53 -3.61 2.59 -3.56 C 3.09 -3.52 2.88 -3.2 2.8 -3.09 C 2.59 -2.84 2.31 -2.53 2.08 -2.38 C 1.89 -2.22 1.64 -2.12 1.47 -2.09 L 1.47 -5.2 C 1.47 -5.8 1.52 -6.16 1.52 -6.16 C 1.52 -6.22 1.47 -6.23 1.39 -6.23 C 1.17 -6.16 0.5 -6.03 0.14 -6 C 0.12 -5.92 0.14 -5.78 0.2 -5.73 C 0.22 -5.73 0.25 -5.73 0.28 -5.73 C 0.67 -5.7 0.77 -5.7 0.77 -5 Z M 0.77 -1.09 "/>
-</g>
-<g id="glyph-0-44">
-<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.25 0.09 C 2.81 0.09 3.25 -0.11 3.56 -0.41 C 3.95 -0.8 4.14 -1.38 4.14 -1.91 C 4.14 -2.84 3.62 -3.92 2.27 -3.92 C 1.67 -3.92 1.19 -3.69 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.38 -2.91 3.38 -1.62 C 3.38 -0.5 2.78 -0.22 2.38 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.39 -5.91 C 2.3 -5.92 2.2 -5.92 2.11 -5.91 C 1.84 -5.48 1.44 -5 1.12 -4.64 C 1.17 -4.56 1.23 -4.52 1.31 -4.5 C 1.66 -4.69 1.95 -4.95 2.25 -5.23 C 2.52 -4.95 2.83 -4.7 3.16 -4.5 C 3.25 -4.52 3.33 -4.58 3.38 -4.64 C 3.05 -5 2.66 -5.48 2.39 -5.91 Z M 2.39 -5.91 "/>
 </g>
 <g id="glyph-1-0">
 <path d="M 0.34 -1.7 C 0.28 -1.62 0.28 -1.47 0.34 -1.41 L 3.5 -1.41 C 3.58 -1.47 3.58 -1.62 3.5 -1.7 Z M 0.34 -1.7 "/>
@@ -837,20 +831,16 @@
 <use xlink:href="#glyph-1-3" x="337.024" y="208.481"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-0" x="307.497" y="225.439"/>
-<use xlink:href="#glyph-0-16" x="312.337" y="225.439"/>
-<use xlink:href="#glyph-0-42" x="317.142" y="225.439"/>
+<use xlink:href="#glyph-0-0" x="326.529" y="225.439"/>
+<use xlink:href="#glyph-0-16" x="331.369" y="225.439"/>
+<use xlink:href="#glyph-0-42" x="336.174" y="225.439"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-16" x="323.876" y="225.439"/>
-<use xlink:href="#glyph-0-22" x="328.681" y="225.439"/>
-<use xlink:href="#glyph-0-0" x="333.155" y="225.439"/>
+<use xlink:href="#glyph-0-16" x="342.908" y="225.439"/>
+<use xlink:href="#glyph-0-22" x="347.713" y="225.439"/>
+<use xlink:href="#glyph-0-0" x="352.187" y="225.439"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-43" x="340.229" y="225.439"/>
-<use xlink:href="#glyph-0-16" x="344.801" y="225.439"/>
-<use xlink:href="#glyph-0-44" x="349.606" y="225.439"/>
-<use xlink:href="#glyph-0-0" x="354.107" y="225.439"/>
-<use xlink:href="#glyph-0-4" x="358.948" y="225.439"/>
+<use xlink:href="#glyph-0-36" x="359.261" y="225.439"/>
 </g>
 </svg>

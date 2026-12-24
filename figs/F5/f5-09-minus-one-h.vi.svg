@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure f5-09-minus-one-h from figs/F5/f5-09-words.py, function minus_one; fig:eqc-minus-one -->
-<metadata id="m3-figure">{"name": "f5-09-minus-one-h", "source": "figs/F5/f5-09-words.py", "function": "minus_one", "labels": ["fig:eqc-minus-one"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "A water molecule minus one H plus gives a hydroxide ion. Under it a row of the table: OH minus has minus 1 in the column of H plus, and nothing in the others."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-minus-one-h", "source": "figs/F5/f5-09-words.py", "function": "minus_one", "labels": ["fig:eqc-minus-one"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "A water molecule minus one H plus gives a hydroxide ion. Under it a row of the table: OH minus has minus 1 in the column of H plus, and nothing in the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

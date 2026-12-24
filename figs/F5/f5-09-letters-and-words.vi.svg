@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure f5-09-letters-and-words from figs/F5/f5-09-words.py, function letters; fig:eqc-letters -->
-<metadata id="m3-figure">{"name": "f5-09-letters-and-words", "source": "figs/F5/f5-09-words.py", "function": "letters", "labels": ["fig:eqc-letters"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0f47e6a6eb77ca6e9eabfb021ee04db2a20026302a9d4ad2eafc46399b9aa84c", "alt": "At the top five tiles, the building stones: H plus, Ca two plus, carbonate, phosphate and ammonia. Below them ten words made from these tiles, for example hydrogencarbonate from one H plus and one carbonate, and phosphoric acid from three H plus and one phosphate. Hydroxide is H plus taken away."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-letters-and-words", "source": "figs/F5/f5-09-words.py", "function": "letters", "labels": ["fig:eqc-letters"], "sha256": "0a510671d14ba0de5e12900a243baa6d081233607638ca08a634c20db92d2bdd", "kind": "drawing", "sidecar": "0e76cea76cfa48e27fc316da78c224410f6954f1ea2f514e55a69b13374473dc", "alt": "At the top five tiles, the building stones: H plus, Ca two plus, carbonate, phosphate and ammonia. Below them ten words made from these tiles, for example hydrogencarbonate from one H plus and one carbonate, and phosphoric acid from three H plus and one phosphate. Hydroxide is H plus taken away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -15,7 +15,7 @@ Một thứ nước có magnesium, carbonate và sulfate. Hãy lấy các viên 
 
 (a) Viết hàng của $\ce{MgOH+}$, $\ce{HSO4-}$, $\ce{CO2}$, $\ce{MgHCO3+}$ và $\ce{MgSO4}$. Kiểm tra điện tích của từng dạng.
 
-(b) Hàng nào trong năm hàng có một số nhỏ hơn không, và vì sao?
+(b) Hàng nào trong năm hàng có một số nhỏ hơn 0, và vì sao?
 
 (c) Một bảng cho $\lg K = 1{,}07$ với $\ce{Mg^{2+} + HCO3- <=> MgHCO3+}$. Ở cột cuối của hàng bạn viết phải ghi gì?
 :::
@@ -49,7 +49,7 @@ Tổng của $\ce{H+}$ trong một cái chai là $-2$ mmol/L.
 
 (b) *Các hạt:* ion nào có mặt với lượng gần 2 mmol/L, và có bao nhiêu $\ce{H+}$ đi cùng nó? pH là bao nhiêu?
 
-(c) *Ngôn ngữ:* một người bạn hoà tan 1 mmol $\ce{Na2CO3}$ vào một lít nước. Nước trở nên có tính base. Bạn ấy nói rằng vậy thì tổng của $\ce{H+}$ ở đây chắc cũng nhỏ hơn không. Nói thế có đúng không?
+(c) *Ngôn ngữ:* một người bạn hoà tan 1 mmol $\ce{Na2CO3}$ vào một lít nước. Nước trở nên có tính base. Bạn ấy nói rằng vậy thì tổng của $\ce{H+}$ ở đây chắc cũng nhỏ hơn 0. Nói thế có đúng không?
 :::
 
 ## Thêm một ý nữa
@@ -157,7 +157,7 @@ Citric acid khi không có soda, và khi có một, hai rồi ba sodium cho mỗ
 
 (b) Acid có nồng độ 0,25 mol/L. Các tổng là bao nhiêu khi chưa có soda, và khi có một sodium cho mỗi phân tử acid?
 
-(c) Chạy chương trình với số sodium từ không đến ba, hoặc đọc kết quả của nó:
+(c) Chạy chương trình với số sodium từ 0 đến 3, hoặc đọc kết quả của nó:
 
 ```text
 $ go run ./F5/cmd/09-lemon
@@ -185,7 +185,7 @@ Hãy lấy một viên gạch chỉ có trong một dạng, là chính nó, vớ
 
 (b) Số đoán quá cao, $c > T$. Bước dài nhất có thể có là bao nhiêu, dù đoán tệ đến đâu?
 
-(c) Số đoán quá thấp, chỉ bằng một phần 10 000. Bước dài bao nhiêu? Đúng ra nó phải dài bao nhiêu?
+(c) Số đoán quá thấp, thấp hơn đáp án 10 000 lần. Bước dài bao nhiêu? Đúng ra nó phải dài bao nhiêu?
 
 (d) Vậy vì sao chương trình chỉ cần giới hạn ở một hướng? Và vì sao giới hạn một luỹ thừa của mười chỉ làm tốn thêm vài bước?
 :::

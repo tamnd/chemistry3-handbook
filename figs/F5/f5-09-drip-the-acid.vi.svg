@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.62pt" height="202.92pt" viewBox="0 0 366.62 202.92">
 <!-- figure f5-09-drip-the-acid from figs/F5/f5-09-read.py, function drip; fig:eqc-drip -->
-<metadata id="m3-figure">{"name": "f5-09-drip-the-acid", "source": "figs/F5/f5-09-read.py", "function": "drip", "labels": ["fig:eqc-drip"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "d09ff9e2158aeb9582635e18371e39f4fedf33c971d77d88b362fbaadf2ea6a9", "alt": "Two graphs against the acid added, from 0 to 5 mmol/L. Above, the pH falls slowly from 7.6 to 6 at 3 mmol/L, then fast to 3.4 at 4.5. Below, hydrogencarbonate falls in a straight line from 3.9 to nothing at a bit more than 4, and carbon dioxide rises to 4.2. A line marks 2 mmol/L of acid, where the pH is 6.33."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-drip-the-acid", "source": "figs/F5/f5-09-read.py", "function": "drip", "labels": ["fig:eqc-drip"], "sha256": "b2a9e297c7fb6938dfd52ecc700e2ccafdf8f7fd5d8d02f8a2c3ad085fdfd9ce", "kind": "graph", "sidecar": "a0de00ab13f4e013fbece61af45d353496f494121b8ab78ec986119db6253f2c", "alt": "Two graphs against the acid added, from 0 to 5 mmol/L. Above, the pH falls slowly from 7.6 to 6 at 3 mmol/L, then fast to 3.4 at 4.5. Below, hydrogencarbonate falls in a straight line from 3.9 to nothing at a bit more than 4, and carbon dioxide rises to 4.2. A line marks 2 mmol/L of acid, where the pH is 6.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

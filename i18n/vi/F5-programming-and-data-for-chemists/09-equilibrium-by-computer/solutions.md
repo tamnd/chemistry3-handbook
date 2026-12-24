@@ -92,21 +92,21 @@ reviewed_by: ""
 :::
 
 ::: answer exr:eqc-minus-two
-(a) 2 mmol $\ce{NaOH}$ hoặc 1 mmol $\ce{Ca(OH)2}$ trong một lít. (b) $\ce{OH-}$; $5 \times 10^{-12}$ mol/L $\ce{H+}$; pH 11,3. (c) Không, tổng ấy bằng không.
+(a) 2 mmol $\ce{NaOH}$ hoặc 1 mmol $\ce{Ca(OH)2}$ trong một lít. (b) $\ce{OH-}$; $5 \times 10^{-12}$ mol/L $\ce{H+}$; pH 11,3. (c) Không, tổng ấy bằng 0.
 :::
 
 ::: solution exr:eqc-minus-two
 (a) Mỗi $\ce{OH-}$ được đếm là $-1$. Vậy công thức pha nào có 2 mmol $\ce{OH-}$ và không có gì mang theo $\ce{H+}$ đều được.
 
-(b) $[\ce{OH-}] = 2 \times 10^{-3}$, nên $[\ce{H+}] = 10^{-14}/(2 \times 10^{-3}) = 5 \times 10^{-12}$ mol/L và pH là 11,3. Lượng thì lớn hơn không, dù tổng thì nhỏ hơn không.
+(b) $[\ce{OH-}] = 2 \times 10^{-3}$, nên $[\ce{H+}] = 10^{-14}/(2 \times 10^{-3}) = 5 \times 10^{-12}$ mol/L và pH là 11,3. Lượng thì lớn hơn 0, dù tổng thì nhỏ hơn 0.
 
-(c) Muối mang theo $\ce{CO3^{2-}}$, vốn là một viên gạch và không có $\ce{H+}$ nào. Vì vậy tổng của $\ce{H+}$ đúng bằng không. Nước trở nên có tính base vì một phần $\ce{CO3^{2-}}$ lấy $\ce{H+}$ của nước: $\ce{HCO3-}$ được đếm $+1$, còn $\ce{OH-}$ ở lại được đếm $-1$. Cộng lại vẫn là không. Tổng nói về công thức pha. pH nói về những gì công thức ấy đã trở thành.
+(c) Muối mang theo $\ce{CO3^{2-}}$, vốn là một viên gạch và không có $\ce{H+}$ nào. Vì vậy tổng của $\ce{H+}$ đúng bằng 0. Nước trở nên có tính base vì một phần $\ce{CO3^{2-}}$ lấy $\ce{H+}$ của nước: $\ce{HCO3-}$ được đếm $+1$, còn $\ce{OH-}$ ở lại được đếm $-1$. Cộng lại vẫn là 0. Tổng nói về công thức pha. pH nói về những gì công thức ấy đã trở thành.
 :::
 
 ## Thêm một ý nữa
 
 ::: answer exr:eqc-weak-acid-by-stones
-(a) $h - 10^{-14}/h + K h a = C$ và $a + K h a = C$. (b) $h - 10^{-14}/h - a = 0$: các điện tích cộng lại bằng không. (c) Nếu $h$ lớn hơn $10^{-7}$ nhiều.
+(a) $h - 10^{-14}/h + K h a = C$ và $a + K h a = C$. (b) $h - 10^{-14}/h - a = 0$: các điện tích cộng lại bằng 0. (c) Nếu $h$ lớn hơn $10^{-7}$ nhiều.
 :::
 
 ::: solution exr:eqc-weak-acid-by-stones
@@ -236,7 +236,7 @@ Trước hết hãy tìm độ dốc của $10^x$. Với câu (b), hãy cho $T/c
 ::: solution exr:eqc-why-one-power
 (a) Độ dốc của $10^x$ là $2{,}303\,c$. Bước là $d = -(c - T)/(2{,}303\,c) = 0{,}434\,(T/c - 1)$.
 
-(b) $T/c$ lớn hơn không, nên $d$ lớn hơn $-0{,}434$. Dù bạn đang ở quá cao đến đâu, tiếp tuyến chỉ đưa bạn xuống chưa đến nửa luỹ thừa của mười.
+(b) $T/c$ lớn hơn 0, nên $d$ lớn hơn $-0{,}434$. Dù bạn đang ở quá cao đến đâu, tiếp tuyến chỉ đưa bạn xuống chưa đến nửa luỹ thừa của mười.
 
 (c) $T/c = 10\,000$, nên $d = 0{,}434 \times 9999 = 4340$. Chỉ cần bốn luỹ thừa của mười.
 
@@ -266,7 +266,7 @@ Hãy đếm lại như ở @sec:eqc-count: thêm một ẩn số thì cần thê
 :::
 
 ::: answer exr:eqc-a-solid-that-can-form
-(a) Vượt 0,605, tức là gấp 4 lần. Đá vôi có thể tạo thành, và chương trình của ta không nói gì. (b) $\lg[\ce{Ca^{2+}}] + \lg[\ce{CO3^{2-}}] = -8{,}48$; $s$ có mặt trong cả hai cuốn sổ với hệ số 1. (c) $s$ có thể bằng không. (d) Giảm.
+(a) Vượt 0,605, tức là gấp 4 lần. Đá vôi có thể tạo thành, và chương trình của ta không nói gì. (b) $\lg[\ce{Ca^{2+}}] + \lg[\ce{CO3^{2-}}] = -8{,}48$; $s$ có mặt trong cả hai cuốn sổ với hệ số 1. (c) $s$ có thể bằng 0. (d) Giảm.
 :::
 
 ::: solution exr:eqc-a-solid-that-can-form
@@ -275,9 +275,9 @@ Hãy đếm lại như ở @sec:eqc-count: thêm một ẩn số thì cần thê
 (b) Phương trình mới chính là giới hạn ấy. Chất rắn lấy một $\ce{Ca^{2+}}$ và một $\ce{CO3^{2-}}$:
 $$ [\ce{Ca^{2+}}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + [\ce{CaHPO4}] + s = \qty{2.0}{}, $$
 $$ [\ce{CO3^{2-}}] + [\ce{HCO3-}] + [\ce{CO2}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + s = \qty{4.2}{}, $$
-tính bằng mmol/L. Sáu ẩn số, sáu phương trình. Ở đây $\ce{CaCO3}$ trong ngoặc vuông là cặp đang tan, còn $s$ là chất rắn.
+tính bằng mmol/L. Sáu ẩn số, sáu phương trình. Ở đây $\ce{CaCO3}$ trong ngoặc vuông là cặp đã tan, còn $s$ là chất rắn.
 
-(c) Nếu nước ở dưới giới hạn thì không có chất rắn, và $s = 0$. Không có logarit của số không, nên cuộc đi sẽ cứ xuống mãi, xuống mãi. Vì vậy một chương trình cho chất rắn hỏi trước: nước có vượt giới hạn không? Nếu có, nó đưa $s$ vào như một lượng thường, và lấy chất rắn ra lại khi $s$ tính được nhỏ hơn không.
+(c) Nếu nước ở dưới giới hạn thì không có chất rắn, và $s = 0$. Không có logarit của số không, nên cuộc đi sẽ cứ xuống mãi, xuống mãi. Vì vậy một chương trình cho chất rắn hỏi trước: nước có vượt giới hạn không? Nếu có, nó đưa $s$ vào như một lượng thường, và lấy chất rắn ra lại khi $s$ tính được nhỏ hơn 0.
 
 (d) $\ce{Ca^{2+} + 2 HCO3- <=> CaCO3 + CO2 + H2O}$. Chất rắn lấy $\ce{CO3^{2-}}$ từ $\ce{HCO3-}$, và $\ce{H+}$ bị bỏ lại tạo ra $\ce{CO2}$. $\ce{CO2}$ nhiều lên và $\ce{HCO3-}$ ít đi nghĩa là pH thấp hơn. Chúng tôi đã giải cho một chai kín: mỗi lít có 0,35 mmol chất rắn tạo thành, và pH giảm từ 7,60 xuống 7,15.
 :::

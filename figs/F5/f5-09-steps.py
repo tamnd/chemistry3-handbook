@@ -130,7 +130,7 @@ def on_paper(c):
     for k in range(2):
         v = y - step * (k + 2)
         c.path([(12.0, v + 0.1), (12.0, v), (1.9, v), (1.9, v - 0.12)], color=LOST, width=0.9, dash="dotted")
-    c.text((6.73, 0.95), STRUT + r"guess $\rightarrow$ amounts $\rightarrow$ miss $=$ sum $- 0.10$ $\rightarrow$ step $= -$ miss / slope $\rightarrow$ new guess")
+    c.text((6.73, 0.95), STRUT + r"guess $\rightarrow$ amounts $\rightarrow$ miss $=$ sum ${}- 0.10$ $\rightarrow$ step $= -$ miss / slope $\rightarrow$ new guess")
     c.text((6.73, 0.35), STRUT + "amounts in mol/L", size=FINE, color=RAW)
 
 
