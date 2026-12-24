@@ -26,8 +26,8 @@ readout:
     digits: 0
 say:
   face:
-    en: "You look at the flat side. Compare the left ends: the C=C of propene lies in red, and the C=C of propenal does not."
-    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Hãy so sánh hai đầu bên trái: C=C của propene nằm trong phần đỏ, còn C=C của propenal thì không."
+    en: "You look at the flat side. Compare the ends with the C=C: in propene it lies in red, and in propenal it does not."
+    vi: "Bạn đang nhìn vào mặt phẳng của phân tử. Hãy so sánh hai đầu có C=C: ở propene, C=C nằm trong phần đỏ, còn ở propenal thì không."
   far:
     en: "You look at the far end. In propenal it is blue: here a partner with a pair is drawn in."
     vi: "Bạn đang nhìn vào đầu xa. Ở propenal đầu này màu xanh: một tiểu phân có cặp electron bị hút vào đây."
