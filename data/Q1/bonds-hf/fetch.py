@@ -390,7 +390,7 @@ def check():
         near(f"{m}: missing strength", true - one, gone, 2)             # the chapter takes the rounded numbers of its own table
         near(f"{m}: error of the length", short - long, less, 1)
         near(f"{m}: the same in percent", 100 * (short - long) / long, percent, 1)
-if abs(found[m]["R_cc_pm"] - long) > 1 and m != "Cl2":
+        if abs(found[m]["R_cc_pm"] - long) > 1 and m != "Cl2":
             print(f"fault: the chapter says that coupled clusters give the length of {m} within one picometre")
             faults += 1
         sums = [sums[0] + pairs * pairs, sums[1] + pairs * gone]
@@ -437,13 +437,17 @@ if abs(found[m]["R_cc_pm"] - long) > 1 and m != "Cl2":
             near(f"the share at {r} bohr in the smallest set", (1 - d / math.hypot(d, tie)) / 2, printed[3], printed[4])
     near("the second configuration at 1.4 bohr", small[1.4]["E_one"] - small[1.4]["E_all"], 0.0206, 4)
     near("the second configuration at 2 bohr", small[2]["E_one"] - small[2]["E_all"], 0.0393, 4)
+    pair_of = table("two-configurations", "molecule")
+    near("the strength of F2 with two configurations", (pair_of["F2"]["E_atoms"] - pair_of["F2"]["E_two"]) * EV, 0.7, 1)
+    near("the first weight of beryllium", pair_of["Be"]["share1"], 0.9, 1)
+    near("the other weights of beryllium", pair_of["Be"]["share2"], 0.1, 1)
     dodge = table("dodge", "z_bohr")
     near("the second electron on the far side, in percent", 100 * (dodge[-0.6]["all"] / dodge[-0.6]["one"] - 1), 14, 0)
     if dodge[0.6]["all"] / dodge[0.6]["one"] > 2 / 3:
         print("fault: the chapter says that more than a third is gone at the mark")
         faults += 1
     for (m, n), printed in {(24, 5): 1.8e9, (48, 10): 4.3e19, (72, 15): 1.3e30, (114, 21): 1.85e45}.items():
-        near(f"the determinants for {n} pairs in {m} orbitals", math.log10(math.comb(m, n) ** 2 / printed), 0, 1.7)
+        near(f"the determinants for {n} pairs in {m} orbitals", math.log10(math.comb(m, n) ** 2 / printed), 0, 1.6)
     print("faults:", faults)
     return faults
 
