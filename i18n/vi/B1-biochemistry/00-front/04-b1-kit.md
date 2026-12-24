@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/B1-biochemistry/00-front/04-b1-kit.md
-source_hash: beacd43e
+source_hash: 9e1ebde7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -11,10 +11,10 @@ Các bài thực hành của sách này dùng thức ăn, giấy và vài thứ 
 | Chương | Bài thực hành ở nhà | Dùng gì |
 | --- | ------------------------ | ------------------------------------ |
 | 1 | tế bào đầy đến đâu | giấy, kéo |
-| 2 | nhỏ giấm vào sữa và vào nước | giấm, sữa, bắp cải tím |
+| 2 | nhỏ giấm vào sữa và vào nước | giấm, sữa, bắp cải tím, một ống tiêm không kim |
 | 3 | sữa nhả protein của nó ra | sữa, giấm, cái cân |
 | 4 | một chuỗi bằng những tấm bìa phẳng | bìa cứng, dây kẽm nhung |
-| 5 | một lòng trắng trứng trong bốn cốc | một quả trứng, giấm, muối |
+| 5 | lòng trắng trứng trong ba cái cốc | một quả trứng, giấm, muối |
 | 6 | bốn chỗ ngồi | đồng xu |
 | 7 | quả táo hoá nâu | một quả táo, giấm, muối, dầu ăn |
 | 8 | bàn tay đầy dần | những miếng tròn bằng bìa dày |
@@ -24,7 +24,7 @@ Các bài thực hành của sách này dùng thức ăn, giấy và vài thứ 
 | 12 | những sợi lấy từ quả dâu tây, và một chuỗi xoắn kép bằng giấy | dâu tây, muối, xà phòng rửa tay, cồn y tế |
 | 14 | cái gì nuôi lớp bọt | men nở làm bánh, đường |
 
-Mỗi bài có danh sách riêng với lượng chính xác, và danh sách ấy mới là danh sách phải theo. Chương 13 có một trang về một căn phòng làm việc với gel. Trang ấy chỉ để đọc, và không có bước nào để làm.
+Mỗi bài có danh sách riêng với lượng chính xác, và danh sách ấy mới là danh sách phải theo. Ống tiêm của Chương 2 là ống mới, và sau đó không ai dùng nó cho thuốc hay cho đồ ăn nữa. Cái nắp của nó có thể làm trẻ nhỏ bị hóc, nên hãy bỏ nắp vào thùng rác trước khi làm bài. Chương 13 có một trang về một căn phòng làm việc với gel. Trang ấy chỉ để đọc, và không có bước nào để làm.
 
 ## Các quy tắc cho mọi bài thực hành
 

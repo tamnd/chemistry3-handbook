@@ -1,7 +1,7 @@
 ---
 title: Kí hiệu và dấu
 source: content/B1-biochemistry/99-back/04-b1-symbols.md
-source_hash: b22074a4
+source_hash: 194554f1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -25,6 +25,7 @@ Bảng này ghi các đại lượng của cuốn sách, kèm kí hiệu và đ�
 | α, β, trong "chuỗi α" và "chuỗi β" | hai loại chuỗi của haemoglobin | Chương 6 |
 | α, β, trước tên của một đường | hai dạng của nguyên tử carbon thứ nhất, như hai bàn tay | Chương 10 |
 | $k$ và $K$ | một hằng số tốc độ và một hằng số cân bằng | khắp nơi |
+| $a$ | cái phanh mà sản phẩm đặt lên enzyme; hoạt độ riêng | Chương 8 và 13 |
 | $z$ | điện tích trung bình của một phân tử; số điện tích của một ion | Chương 3 và 13 |
 
 ## Kí hiệu trong những sách khác
