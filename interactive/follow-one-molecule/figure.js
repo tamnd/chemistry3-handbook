@@ -56,7 +56,7 @@ chbFigure("follow-one-molecule", (function () {
         x = px(l.end);
         out += '<circle r="8" ' + ink("fill", "#B45309") + ' cx="' + t.f2(x - 9) + '" cy="' + t.f2(py(e)) + '"/><circle r="8" ' + ink("fill", "#B45309") + ' cx="' + t.f2(x + 9) + '" cy="' + t.f2(py(e)) + '"/>';
       } else out += '<circle r="7" ' + ink("fill", e >= 1 ? "#BE123C" : "#1D4ED8") + ' cx="' + t.f2(x) + '" cy="' + t.f2(py(e)) + '"/>';
-      return out + text("num", X1, 24, vi ? "một phân tử tưởng tượng" : "one invented molecule", "end");
+      return out + text("num", X1, 24, vi ? "một phân tử tự đặt ra" : "one invented molecule", "end");
     },
   };
 })());

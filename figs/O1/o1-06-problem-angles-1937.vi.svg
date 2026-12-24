@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="172.87pt" viewBox="0 0 359 172.87">
 <!-- figure o1-06-problem-angles-1937 from figs/O1/o1-06-problem-angles-1937.py, function angles; fig:mir-problem-1937 -->
-<metadata id="m3-figure">{"name": "o1-06-problem-angles-1937", "source": "figs/O1/o1-06-problem-angles-1937.py", "function": "angles", "labels": ["fig:mir-problem-1937"], "sha256": "b1a50d0afff0cd811c428c9c74e248424a317088cf93f58c61c485029359e3a0", "kind": "graph", "sidecar": "2909966a55d73e15a6104673dd2ef0ad6f01007defac282b744cc8c6320a0752", "alt": "Five bars from zero: sample 1 at -11.6, sample 2 at -34.0, sample 3 at +35.5, sample 4 at -39.2 and sample 5 at -47.1 degrees. Two broken lines mark plus and minus 53.8 degrees, the best sample known then."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-problem-angles-1937", "source": "figs/O1/o1-06-problem-angles-1937.py", "function": "angles", "labels": ["fig:mir-problem-1937"], "sha256": "b1a50d0afff0cd811c428c9c74e248424a317088cf93f58c61c485029359e3a0", "kind": "graph", "sidecar": "8e41730a7c886593ff3fce9cdb57fb328eb0cd131bfbe1f6d9b1277a7a3fb294", "alt": "Five bars from zero: sample 1 at -11.6, sample 2 at -34.0, sample 3 at +35.5, sample 4 at -39.2 and sample 5 at -47.1 degrees. Two broken lines mark plus and minus 53.8 degrees, the best sample known then."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

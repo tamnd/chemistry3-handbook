@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="190.87pt" viewBox="0 0 374.67 190.87">
 <!-- figure o1-06-zero-has-two-reasons from figs/O1/o1-06-zero-has-two-reasons.py, function zero; fig:mir-zero -->
-<metadata id="m3-figure">{"name": "o1-06-zero-has-two-reasons", "source": "figs/O1/o1-06-zero-has-two-reasons.py", "function": "zero", "labels": ["fig:mir-zero"], "sha256": "6b286f3f02be52211e481ce1e14cd65912764f9176f3a541e79ab2e7e13fbaeb", "kind": "drawing", "sidecar": "9750f8a797fdced1fbcf131758e015f5d2423ee8572f5f2b690b1d501ca886e1", "alt": "A dial at zero with three lines from it. First: propan-2-ol, no molecule has a hand. Second: (R)- and (S)-2-bromobutane in equal parts, one undoes the other. Third, a warning: one hand of a substance with a small rotation, 0.12 degrees, and the scale does not show it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-zero-has-two-reasons", "source": "figs/O1/o1-06-zero-has-two-reasons.py", "function": "zero", "labels": ["fig:mir-zero"], "sha256": "6b286f3f02be52211e481ce1e14cd65912764f9176f3a541e79ab2e7e13fbaeb", "kind": "drawing", "sidecar": "ffdb362d549d8d60a5ee6b9510c49cfe295da2c3a1d594c2d01d7c9b1b877254", "alt": "A dial at zero with three lines from it. First: propan-2-ol, no molecule has a hand. Second: (R)- and (S)-2-bromobutane in equal parts, one undoes the other. Third, a warning: one hand of a substance with a small rotation, 0.12 degrees, and the scale does not show it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

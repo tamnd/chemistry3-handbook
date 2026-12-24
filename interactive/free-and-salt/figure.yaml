@@ -1,0 +1,62 @@
+# O2, chapter 12. The share of an amine without a proton, 1/(1 + 10^(pKa - pH)), with the pH and the number of the partner in the hands of the reader.
+# Beside the curve stand 100 molecules. The still picture is figs/O2/o2-12-free-against-ph.py.
+inputs:
+  - key: ph
+    label: {en: "pH of the water", vi: "pH của nước"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 7.4
+  - key: p
+    label: {en: "Number of the partner (pKa)", vi: "Con số của dạng mang proton (pKa)"}
+    min: 1
+    max: 12
+    step: 0.1
+    start: 7.9
+readout:
+  - key: free
+    label: {en: "Free amine", vi: "Amine tự do"}
+    unit: "%"
+    digits: 4
+  - key: ion
+    label: {en: "With a proton", vi: "Mang proton"}
+    unit: "%"
+    digits: 4
+say:
+  half:
+    en: "The pH is equal to the number of the partner. Half of the molecules are free, and half are ions."
+    vi: "pH đúng bằng con số của dạng mang proton. Một nửa số phân tử tự do, một nửa là ion."
+  less:
+    en: "The pH is a little below the number. More than half of the molecules have a proton, but many are free."
+    vi: "pH thấp hơn con số ấy một chút. Hơn một nửa số phân tử mang proton, nhưng vẫn còn nhiều phân tử tự do."
+  more:
+    en: "The pH is a little above the number. More than half of the molecules are free."
+    vi: "pH cao hơn con số ấy một chút. Hơn một nửa số phân tử là tự do."
+  salt:
+    en: "Nearly all of it is salt. From here each step of one unit down takes away nine tenths of the free molecules that are left."
+    vi: "Gần như tất cả là muối. Từ đây, cứ giảm một đơn vị pH thì chín phần mười số phân tử tự do còn lại mất đi."
+  free:
+    en: "Nearly all of it is free. The few ions that are left get ten times fewer with each unit up."
+    vi: "Gần như tất cả là tự do. Số ion ít ỏi còn lại giảm mười lần sau mỗi đơn vị pH tăng thêm."
+# Computed in Python from the formula.
+checks:
+  - in: {ph: 7.4, p: 7.9}
+    out: {free: 24.0253073352, ion: 75.9746926648, say: less}
+  - in: {ph: 7.4, p: 7.1}
+    out: {free: 66.6139424583, ion: 33.3860575417, say: more}
+  - in: {ph: 7.4, p: 9.5}
+    out: {free: 0.788068385033, ion: 99.211931615, say: salt}
+  - in: {ph: 6.4, p: 7.9}
+    out: {free: 3.06534300317, ion: 96.9346569968, say: less}
+  - in: {ph: 2.5, p: 9.8}
+    out: {free: 5.01187208508e-06, ion: 99.9999949881, say: salt}
+  - in: {ph: 7, p: 9.8}
+    out: {free: 0.15823852808, ion: 99.8417614719, say: salt}
+  - in: {ph: 9.8, p: 9.8}
+    out: {free: 50.0, ion: 50.0, say: half}
+  - in: {ph: 12, p: 4.6}
+    out: {free: 99.9999960189, ion: 3.98107152932e-06, say: free}
+  - in: {ph: 0, p: 12}
+    out: {free: 9.99999999999e-11, ion: 99.9999999999, say: salt}
+  - in: {ph: 14, p: 1}
+    out: {free: 100.0, ion: 9.99023086479e-12, say: free}

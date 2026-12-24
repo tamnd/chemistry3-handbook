@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-12-check-weakest-bond from figs/O1/o1-12-check-weakest-bond.py, function check_weakest_bond; fig:rad-check-weakest -->
-<metadata id="m3-figure">{"name": "o1-12-check-weakest-bond", "source": "figs/O1/o1-12-check-weakest-bond.py", "function": "check_weakest_bond", "labels": ["fig:rad-check-weakest"], "sha256": "033bfff21e6e8fb80189b8940b221352d8fafa4c58007edfafd27eb6c0d0b6c4", "kind": "drawing", "alt": "Four skeletal formulas with letters at some of their carbon atoms. A: pentane. B: 2-methylbutane. C: but-1-ene. D: ethylbenzene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-check-weakest-bond", "source": "figs/O1/o1-12-check-weakest-bond.py", "function": "check_weakest_bond", "labels": ["fig:rad-check-weakest"], "sha256": "1da2bb2c5bf25ccb8774f6b5cd3374c224cfe61058dbaa2889aaccd079e1b9f9", "kind": "drawing", "alt": "Four skeletal formulas with letters at some of their carbon atoms. A: pentane. B: 2-methylbutane. C: but-1-ene. D: ethylbenzene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

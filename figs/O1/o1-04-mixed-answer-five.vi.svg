@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o1-04-mixed-answer-five from figs/O1/o1-04-mixed-answer-five.py, function five; fig:psh-mix-five -->
-<metadata id="m3-figure">{"name": "o1-04-mixed-answer-five", "source": "figs/O1/o1-04-mixed-answer-five.py", "function": "five", "labels": ["fig:psh-mix-five"], "sha256": "c11a966cb7057b4efbce00683126103a41eaf0021cfae93dea2ae89c2523b534", "kind": "structure", "sidecar": "3fb3e98e9ec2ad8ba4f4cd326b60c7cd6cad82a2782e7c9e98270ad3b1a84833", "alt": "Five skeletal formulas with a benzene ring. P: COOH on the ring, 4.21. Q: CHO and OH at opposite corners, 7.61. R: CHO and OH at neighbour corners, 8.37. In no bottle: CHO and OH with one corner between them, no value. S: an ester of methanoic acid with the oxygen at the ring, no acid."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-mixed-answer-five", "source": "figs/O1/o1-04-mixed-answer-five.py", "function": "five", "labels": ["fig:psh-mix-five"], "sha256": "dfdb359baf423925e6880e5a4d4b6b976b7d8cf23621d06e53ebec202f86e498", "kind": "structure", "sidecar": "3fb3e98e9ec2ad8ba4f4cd326b60c7cd6cad82a2782e7c9e98270ad3b1a84833", "alt": "Five skeletal formulas with a benzene ring. P: COOH on the ring, 4.21. Q: CHO and OH at opposite corners, 7.61. R: CHO and OH at neighbour corners, 8.37. In no bottle: CHO and OH with one corner between them, no value. S: an ester of methanoic acid with the oxygen at the ring, no acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,51 @@
+# O2, chapter 12. A nitrogen atom with three groups turns inside out. The height of the hill, 29.3 kJ/mol, is that of a tertiary amine (refs/wikipediaamine2026.yaml);
+# the form of the hill between the ends is a sketch, 29.3 (1 - h^2)^2. The lengths are a sketch too. The still picture is figs/O2/o2-12-umbrella-turn.py.
+uses: space
+inputs:
+  - key: h
+    label: {en: "Nitrogen: above the groups (1), below them (-1)", vi: "Nitrogen: trên ba nhóm (1), dưới ba nhóm (-1)"}
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: hill
+    label: {en: "Height on the hill", vi: "Độ cao trên đồi năng lượng"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  up:
+    en: "The nitrogen atom is above the three groups, and its pair points up. This is a valley."
+    vi: "Nguyên tử nitrogen nằm trên ba nhóm, và cặp electron của nó hướng lên. Đây là một thung lũng."
+  way:
+    en: "On the way. The pyramid gets flatter or steeper, and no bond breaks."
+    vi: "Đang trên đường. Hình chóp dẹt đi hoặc nhọn lên, và không liên kết nào đứt."
+  flat:
+    en: "All four atoms lie in one plane. The pair is half above and half below. This is the top of the hill."
+    vi: "Cả bốn nguyên tử nằm trên một mặt phẳng. Cặp electron nửa ở trên, nửa ở dưới. Đây là đỉnh đồi."
+  down:
+    en: "The pair has come out on the other side. With three equal groups this is the first molecule again, turned over."
+    vi: "Cặp electron đã ra ở phía bên kia. Với ba nhóm giống nhau, đây lại là phân tử ban đầu, chỉ lật ngược."
+checks:
+  - in: {h: 1}
+    out: {hill: 0.0, say: up}
+  - in: {h: 0.5}
+    out: {hill: 16.48125, say: way}
+  - in: {h: 0}
+    out: {hill: 29.3, say: flat}
+  - in: {h: -0.3}
+    out: {hill: 24.26333, say: way}
+  - in: {h: -1}
+    out: {hill: 0.0, say: down}

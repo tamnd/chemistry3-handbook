@@ -21,20 +21,20 @@ readout:
     unit: "kJ/mol"
     digits: 0
   - key: heat
-    label: {en: "From the elements to the crystal", vi: "Từ đơn chất tới tinh thể"}
+    label: {en: "From the elements to the crystal", vi: "Từ các nguyên tố tới tinh thể"}
     unit: "kJ/mol"
     digits: 0
   - key: lat
-    label: {en: "Lattice enthalpy", vi: "Enthalpy mạng lưới"}
+    label: {en: "Lattice enthalpy", vi: "Năng lượng mạng lưới"}
     unit: "kJ/mol"
     digits: 0
 say:
   fluoride:
     en: "The small fluoride ion comes close to the metal ion. Go from lithium to caesium: the lattice pays less, and the ions cost less too."
-    vi: "Ion fluoride nhỏ tới gần ion kim loại. Đi từ lithium tới caesium: mạng lưới trả lại ít hơn, và các ion cũng tốn ít hơn."
+    vi: "Ion fluoride nhỏ tới gần ion kim loại. Đi từ lithium tới caesium: mạng trả lại ít hơn, và các ion cũng tốn ít hơn."
   chloride:
     en: "The ions of a chloride lie above the elements. Only the lattice brings the salt below them."
-    vi: "Các ion của muối chloride nằm cao hơn đơn chất. Chỉ có mạng lưới đưa muối xuống thấp hơn đơn chất."
+    vi: "Các ion của muối chloride nằm cao hơn các nguyên tố. Chỉ có mạng đưa muối xuống thấp hơn các nguyên tố."
 # From a second program (Python, over the data set). By hand for NaCl: 609.36 - 233.09 = 376.27, and 376.27 + 411.1 = 787.4.
 checks:
   - in: {metal: 1, halide: 1}

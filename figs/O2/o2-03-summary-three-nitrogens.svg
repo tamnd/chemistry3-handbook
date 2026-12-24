@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-03-summary-three-nitrogens from figs/O2/o2-03-summary-three-nitrogens.py, function summary; fig:imi-summary -->
-<metadata id="m3-figure">{"name": "o2-03-summary-three-nitrogens", "source": "figs/O2/o2-03-summary-three-nitrogens.py", "function": "summary", "labels": ["fig:imi-summary"], "sha256": "f8a266ad2c5ca590d88dd9db1b4b3ad480c6f3ac4158be519c3ef310c7196cde", "kind": "structure", "alt": "Three columns. Left: an amine with two hydrogen atoms on nitrogen, the letters A and L, and the imine with C=N. Middle: an amine with one hydrogen atom on nitrogen, the letters A, L and H, and the enamine with C=C. Right: an amine with no hydrogen atom on nitrogen, and a red cross: nothing that lasts."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-summary-three-nitrogens", "source": "figs/O2/o2-03-summary-three-nitrogens.py", "function": "summary", "labels": ["fig:imi-summary"], "sha256": "7991a02f087659fd38831aa08a27fe836e955fc8a5b5e2b7a6d07b4404abf68c", "kind": "structure", "alt": "Three columns. Left: an amine with two hydrogen atoms on nitrogen, the letters A and L, and the imine with C=N. Middle: an amine with one hydrogen atom on nitrogen, the letters A, L and H, and the enamine with C=C. Right: an amine with no hydrogen atom on nitrogen, and a red cross: nothing that lasts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

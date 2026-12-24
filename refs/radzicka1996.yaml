@@ -1,0 +1,16 @@
+key: radzicka1996
+type: article
+authors: [Anna Radzicka, Richard Wolfenden]
+title: "Rates of Uncatalyzed Peptide Bond Hydrolysis in Neutral Solution and the Transition State Affinities of Proteases"
+journal: Journal of the American Chemical Society
+volume: 118
+number: 26
+year: 1996
+pages: 6105-6109
+doi: 10.1021/ja954077c
+url: https://doi.org/10.1021/ja954077c
+accessed: 2026-12-24
+open: true
+note: "The summary was read, the paper was not: half-lives of 350, 500 and 600 years at 25 °C for three model compounds."
+uses:
+  O2/14: "A link in water lasts some hundred years."

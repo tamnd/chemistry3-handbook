@@ -21,7 +21,7 @@ How long was the chain in Leipzig? The turns are easy. At the start of the first
 
 ::: estimate est:whl-two-hundred (From collisions to a length)
 Atoms of bromine at 301 °C, with a diameter of 0.37 nm, have $\qty{1.4e11}{L/(mol.s)}$ as the constant of their collisions with each other. (Chapter 7 shows how to get it. We chose the diameter from the size of the atom.) One in a thousand counts, so the ends have a rate of about
-$$ 1.4 \times 10^{8} \times (1.5 \times 10^{-8})^2 / 2 \approx \qty{2e-8}{mol/(L.s)}. $$
+$$ \qty{1.4e8}{} \times (\qty{1.5e-8}{})^2 / 2 \approx \qty{2e-8}{mol/(L.s)}. $$
 The turns are $3.9 \times 10^{-6}$. So $N_\mathrm{c} \approx (3.9 \times 10^{-6})/(2 \times 10^{-8}) \approx 200$. Read this as *some hundreds*. The one in a thousand is a round number, and so is our diameter.
 :::
 
