@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
 <!-- figure i1-05-ring-and-five-balls from figs/I1/i1-05-a-ring-that-chooses.py, function rings; fig:alm-rings -->
-<metadata id="m3-figure">{"name": "i1-05-ring-and-five-balls", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "rings", "labels": ["fig:alm-rings"], "sha256": "9d299b1bcd64261202d33f8328233fed6f4a74ee3fb79227366a6d418e3ab428", "kind": "structure", "alt": "Three rings from above, at one scale: 14-crown-4 with a hole of 1.2 to 1.5 angstrom, 15-crown-5 with 1.7 to 2.2, and 18-crown-6 with 2.6 to 3.2. Under them five balls: lithium 1.36, sodium 1.94, potassium 2.66, rubidium 2.94 and caesium 3.34 angstrom across."}</metadata>
+<metadata id="m3-figure">{"name": "i1-05-ring-and-five-balls", "source": "figs/I1/i1-05-a-ring-that-chooses.py", "function": "rings", "labels": ["fig:alm-rings"], "sha256": "cdfbe4088969f445c373e613b0acc9528911a871de878b193d5cdbd53534a176", "kind": "structure", "alt": "Three rings from above, at one scale: 14-crown-4 with a hole of 1.2 to 1.5 angstrom, 15-crown-5 with 1.7 to 2.2, and 18-crown-6 with 2.6 to 3.2. Under them five balls: lithium 1.36, sodium 1.94, potassium 2.66, rubidium 2.94 and caesium 3.34 angstrom across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

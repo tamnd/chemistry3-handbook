@@ -2,13 +2,13 @@
 # figs/S14/s14-07-put-two-marks.py.
 inputs:
   - key: second
-    label: {en: "Place of the second mark", vi: "Vị trí của dấu thứ hai"}
+    label: {en: "Place of the second mark", vi: "Chỗ của dấu thứ hai"}
     min: 2
     max: 6
     step: 1
     start: 2
   - key: third
-    label: {en: "Place of a third mark (0 for none)", vi: "Vị trí của dấu thứ ba (0: không có)"}
+    label: {en: "Place of a third mark (0 for none)", vi: "Chỗ của dấu thứ ba (0: không có)"}
     min: 0
     max: 6
     step: 1
@@ -27,28 +27,28 @@ readout:
 say:
   neighbours:
     en: "The two marks are neighbours. Places 2 and 6 give this same form."
-    vi: "Hai dấu đứng cạnh nhau. Vị trí 2 và vị trí 6 cho cùng một dạng này."
+    vi: "Hai dấu đứng cạnh nhau. Chỗ 2 và chỗ 6 cho cùng một dạng này."
   double:
     en: "Neighbours, with a double bond between them. Now try place 6: turn and flip as you like, it is not the same."
-    vi: "Hai dấu cạnh nhau, và giữa chúng là liên kết đôi. Hãy thử vị trí 6: dù xoay hay lật thế nào, hai hình vẫn không giống nhau."
+    vi: "Hai dấu cạnh nhau, và giữa chúng là liên kết đôi. Hãy thử chỗ 6: dù xoay hay lật thế nào, hai hình vẫn không giống nhau."
   single:
     en: "Neighbours, with a single bond between them. Now try place 2: turn and flip as you like, it is not the same."
-    vi: "Hai dấu cạnh nhau, và giữa chúng là liên kết đơn. Hãy thử vị trí 2: dù xoay hay lật thế nào, hai hình vẫn không giống nhau."
+    vi: "Hai dấu cạnh nhau, và giữa chúng là liên kết đơn. Hãy thử chỗ 2: dù xoay hay lật thế nào, hai hình vẫn không giống nhau."
   between:
     en: "One place stands between the two marks. Places 3 and 5 give this same form."
-    vi: "Có một vị trí nằm giữa hai dấu. Vị trí 3 và vị trí 5 cho cùng một dạng này."
+    vi: "Có một chỗ nằm giữa hai dấu. Chỗ 3 và chỗ 5 cho cùng một dạng này."
   across:
     en: "The two marks stand across from each other. Only place 4 gives this form."
-    vi: "Hai dấu nằm đối diện nhau. Chỉ vị trí 4 cho dạng này."
+    vi: "Hai dấu nằm đối diện nhau. Chỉ chỗ 4 cho dạng này."
   taken:
     en: "Two marks cannot share one place. Choose another place for the third mark."
-    vi: "Hai dấu không thể ở chung một vị trí. Hãy chọn vị trí khác cho dấu thứ ba."
+    vi: "Hai dấu không thể ở chung một chỗ. Hãy chọn chỗ khác cho dấu thứ ba."
   row:
     en: "Three marks in a row."
     vi: "Ba dấu đứng liền nhau."
   equal:
     en: "Every second place has a mark. Each mark is equally far from the other two."
-    vi: "Cứ cách một vị trí lại có một dấu. Mỗi dấu cách đều hai dấu còn lại."
+    vi: "Cứ cách một chỗ lại có một dấu. Mỗi dấu cách đều hai dấu còn lại."
   mixed:
     en: "Two marks are neighbours, and the third one stands apart from them."
     vi: "Hai dấu đứng cạnh nhau, còn dấu thứ ba đứng tách ra."

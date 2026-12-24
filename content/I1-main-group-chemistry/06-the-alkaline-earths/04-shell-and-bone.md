@@ -16,7 +16,7 @@ The shell of a hen's egg weighs about 6 g, and 95 to 97 percent of it is calcium
 
 ::: example ex:ear-calcium-of-an-egg (What an egg costs the hen)
 How much calcium is in one shell? Take 6.0 g with 95 percent calcium carbonate. Calcium is 40.08 g of each 100.09 g:
-$$ \qty{6.0}{g} \times 0.95 \times \frac{40.08}{100.09} = \qty{2.3}{g}. $$
+$$ \qty{6.0}{g} \times \qty{0.95}{} \times \frac{\qty{40.08}{}}{\qty{100.09}{}} = \qty{2.3}{g}. $$
 A litre of blood plasma holds about 2 mmol of calcium [@wikipediacalciuminbiology2026], and that is 0.08 g. So the hen has to bring in the calcium of 28 litres of plasma for one egg. Its blood does not hold so much. Most of it comes from the food, and what is missing on the day it borrows from a special soft bone, which it fills up again afterwards [@wikipediamedullarybone2026].
 :::
 
@@ -53,7 +53,7 @@ Both lines rise to the left. In acid the anion takes up protons and is lost to t
 
 ::: example ex:ear-tooth-of-chalk (A tooth of chalk in the mouth)
 Take a liquid that is held at pH 7.4, and let it have no calcium yet. By the lines of @fig:ear-tooth-ph calcite in open air could give up to 26.7 mmol of calcium to a litre, and apatite 0.029. The ratio is
-$$ \frac{26.7}{0.0294} \approx 900. $$
+$$ \frac{\qty{26.7}{}}{\qty{0.0294}{}} \approx 900. $$
 Saliva does have calcium and phosphate in it, and it can hold back the loss of apatite. For calcite it would need far more than it has.
 :::
 
@@ -73,9 +73,9 @@ The energy of the exchange for one mole of the double formula, with two fluoride
 The exchange is
 $$ \ce{Ca10(PO4)6(OH)2(s) + 2F-(aq) -> Ca10(PO4)6F2(s) + 2OH-(aq)}. $$
 With the Gibbs energies of formation from the table, in kJ/mol:
-$$ \Delta G = -12983 + 2\times(-157.24) - (-12677) - 2\times(-278.79) = -62.9. $$
+$$ \Delta G = \qty{-12983}{} + 2\times(\qty{-157.24}{}) - (\qty{-12677}{}) - 2\times(\qty{-278.79}{}) = \qty{-62.9}{}. $$
 For one fluoride ion that is −31.5 kJ/mol. A step of 5.71 is one power of ten, so
-$$ K = 10^{31.45/5.71} \approx 3\times10^{5}. $$
+$$ K = 10^{\qty{31.45}{}/\qty{5.71}{}} \approx 3\times10^{5}. $$
 At equal amounts in the water, the crystal holds three hundred thousand fluoride ions for each hydroxide ion.
 :::
 

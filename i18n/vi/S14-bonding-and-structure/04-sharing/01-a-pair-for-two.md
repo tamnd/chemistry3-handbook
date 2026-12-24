@@ -48,7 +48,7 @@ Hãy thử ý ấy với lực hút ở @sec:a-pair-for-two. Nếu hạt nhân b
 
 Chlorine có sáu chấm mà không nguyên tử nào khác dùng chung. Chúng đứng thành ba cặp. Những cặp ấy có tên.
 
-::: definition def:shr-lone-pair (Cặp electron riêng) {lean="none: a definition, with nothing to prove"}
+::: definition def:shr-lone-pair (Cặp electron riêng) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Cặp electron riêng**, gọi tắt là cặp riêng, là một cặp electron lớp ngoài cùng thuộc về một nguyên tử và không tham gia liên kết nào.
 :::
 
@@ -64,7 +64,7 @@ Hãy đi dọc theo một hàng và đếm số electron quanh nguyên tử ở 
 
 Sáu phân tử này còn có một quy luật nữa. Hydrogen có một liên kết trong mọi phân tử. Oxygen có hai, nitơ có ba và carbon có bốn. Con số ấy đã được biết từ lâu, trước cả electron, và nó có tên.
 
-::: definition def:shr-valence (Hoá trị) {lean="none: a definition, with nothing to prove"}
+::: definition def:shr-valence (Hoá trị) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Hoá trị** của một nguyên tử trong phân tử là số cặp chung của nó với các nguyên tử hàng xóm. Hoá trị của H là 1, của O là 2, của N thường là 3, và của C là 4.
 :::
 

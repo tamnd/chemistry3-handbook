@@ -382,6 +382,31 @@ entries:
     home: S15
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: bond angle
+    vi: góc liên kết
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: electron group
+    vi: nhóm electron
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: repulsion of electron pairs
+    vi: sự đẩy nhau giữa các cặp electron
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trigonal planar
+    vi: tam giác phẳng
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: trigonal bipyramid
+    vi: hình chóp đôi
+    home: S14
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # F1 Mathematics for Chemists
   - en: complex number
     vi: số phức
@@ -457,6 +482,33 @@ entries:
     vi: đạo hàm
     home: F1
     source: GDPT 2018
+  - en: numerical solution
+    vi: nghiệm số
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: stiff equation
+    vi: phương trình cứng
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Newton's method
+    vi: phương pháp Newton
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Euler's method
+    vi: phương pháp Euler
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Heun's method
+    vi: phương pháp Heun
+    home: F1
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: Runge-Kutta method
+    vi: phương pháp Runge và Kutta
   - en: linear approximation
     vi: phép gần đúng tuyến tính
     home: F1
@@ -1383,6 +1435,107 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: separator
+    vi: dấu phân cách
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: field (of a line)
+    vi: trường
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: row
+    vi: hàng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: column
+    vi: cột
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: head (of a file)
+    vi: phần đầu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gap (in a table)
+    vi: chỗ trống
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: reader (program)
+    vi: chương trình đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: raw data
+    vi: dữ liệu thô
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: raw file
+    vi: tệp thô
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: metadata
+    vi: siêu dữ liệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: check value
+    vi: giá trị kiểm tra
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: packed line
+    vi: dòng nén
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: semicolon
+    vi: dấu chấm phẩy
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tab
+    vi: tab
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+    kept: true
+  - en: plain-text editor
+    vi: trình soạn thảo văn bản thuần
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: read-only
+    vi: chỉ đọc
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sensor
+    vi: cảm biến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pixel
+    vi: điểm ảnh
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: gain (of a sensor)
+    vi: hệ số khuếch đại
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: licence
+    vi: giấy phép
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: repository
     vi: kho mã
     home: F5
@@ -1443,6 +1596,76 @@ entries:
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: plot
+    vi: đồ thị
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: scale (of an axis)
+    vi: thang đo
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tick (on an axis)
+    vi: vạch chia
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: axis
+    vi: trục
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: window (of a plot)
+    vi: cửa sổ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: key (of a plot)
+    vi: chú giải
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: caption
+    vi: chú thích
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bar plot
+    vi: đồ thị cột
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: logarithmic axis
+    vi: trục logarit
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: squared paper
+    vi: giấy kẻ ô
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: lightness (of a colour)
+    vi: độ sáng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cone (of the eye)
+    vi: tế bào nón
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: browser
+    vi: trình duyệt
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: printer without colour
+    vi: máy in đen trắng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: token
     vi: token
     home: F5
@@ -1467,12 +1690,203 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: component
+    vi: cấu tử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: species (kind of particle)
+    vi: dạng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ion pair
+    vi: cặp ion
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: total (of a component)
+    vi: tổng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recipe (what was put in)
+    vi: công thức pha
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: balance (of a component)
+    vi: cuốn sổ
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: miss (of a balance)
+    vi: phần còn lệch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: guess (starting value)
+    vi: số đoán
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tangent
+    vi: tiếp tuyến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: power of ten
+    vi: luỹ thừa của mười
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: data file
+    vi: tệp dữ liệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: limestone
+    vi: đá vôi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: well water
+    vi: nước giếng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: slice
     vi: slice
     home: F5
     source: choice of this project
     note: No school or university textbook was opened for this term yet
     kept: true
+  - en: unit test
+    vi: bài kiểm thử đơn vị
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: set of tests
+    vi: bộ kiểm thử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: test file
+    vi: tệp kiểm thử
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: wanted answer
+    vi: đáp án mong muốn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: edge (of the allowed input)
+    vi: biên
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: to plant a mistake
+    vi: cài lỗi
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: surviving mistake
+    vi: lỗi sống sót
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: rounding error
+    vi: sai số làm tròn
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: spreadsheet
+    vi: bảng tính
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fit
+    vi: phép khớp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: non-linear fit
+    vi: phép khớp phi tuyến
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fitting
+    vi: khớp đường cong
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: starting value
+    vi: giá trị đầu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: false minimum
+    vi: cực tiểu giả
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: overfitting
+    vi: quá khớp
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sum of squares
+    vi: tổng bình phương
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: miss (of a curve)
+    vi: độ lệch
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: free number (of a model)
+    vi: số tự do
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: polynomial
+    vi: đa thức
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: forecast
+    vi: dự báo
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: simulated
+    vi: mô phỏng
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: seed (of random numbers)
+    vi: hạt giống
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: signal
+    vi: tín hiệu
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: frequency
+    vi: tần số
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bootstrap
+    vi: bootstrap
+    kept: true
+    home: F5
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # P1 General Chemistry: The Structure of Matter
   - en: amount of substance
     vi: lượng chất
@@ -3462,6 +3876,11 @@ entries:
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: crown ether
+    vi: ether vương miện
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
   - en: superoxide
     vi: superoxide
     home: I1
@@ -3489,6 +3908,61 @@ entries:
     note: "no textbook was opened for this term yet"
   - en: amalgam
     vi: hỗn hống
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diagonal relationship
+    vi: quan hệ đường chéo
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: secondary periodicity
+    vi: tính tuần hoàn thứ cấp
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: half-metal
+    vi: á kim
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: standard potential
+    vi: thế điện cực chuẩn
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: resistivity
+    vi: điện trở suất
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hydration enthalpy
+    vi: enthalpy hydrat hoá
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: radius ratio
+    vi: tỉ số kích thước
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: rock salt structure
+    vi: kiểu mạng muối mỏ
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: zinc blende structure
+    vi: kiểu mạng sphalerit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: fluorite structure
+    vi: kiểu mạng fluorit
+    home: I1
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: compressibility
+    vi: độ nén
     home: I1
     source: choice of this project
     note: "no textbook was opened for this term yet"
@@ -4024,6 +4498,176 @@ entries:
     vi: tính thơm
     home: O2
     source: university textbooks
+  - en: carbonyl group
+    vi: nhóm carbonyl
+    home: O2
+    source: choice of this project
+    note: "a carbon atom and an oxygen atom with a double bond, C=O. No textbook was opened for this term yet"
+  - en: acyl group
+    vi: nhóm acyl
+    home: O2
+    source: choice of this project
+    note: "a carbonyl group together with one carbon group, RCO. No textbook was opened for this term yet"
+  - en: hemiacetal
+    vi: hemiacetal
+    home: O2
+    source: choice of this project
+    note: "one OH and one OR on the same carbon atom. No textbook was opened for this term yet"
+  - en: acetal
+    vi: acetal
+    home: O2
+    source: choice of this project
+    note: "two OR on the same carbon atom. No textbook was opened for this term yet"
+  - en: protecting group
+    vi: nhóm bảo vệ
+    home: O2
+    source: choice of this project
+    note: "a group that hides another group for some steps. No textbook was opened for this term yet"
+  - en: imine
+    vi: imine
+    home: O2
+    source: choice of this project
+    note: "the group C=N. No textbook was opened for this term yet"
+  - en: enamine
+    vi: enamine
+    home: O2
+    source: choice of this project
+    note: "an amine on a carbon atom with a double bond. No textbook was opened for this term yet"
+  - en: organometallic reagent
+    vi: tác nhân cơ kim
+    home: O2
+    source: choice of this project
+    note: "a carbon group on a metal, used as a source of a carbon with a pair. No textbook was opened for this term yet"
+  - en: ylide
+    vi: ylide
+    home: O2
+    source: choice of this project
+    note: "a plus and a minus on two neighbour atoms of one molecule. No textbook was opened for this term yet"
+  - en: tetrahedral intermediate
+    vi: trung gian tứ diện
+    home: O2
+    source: choice of this project
+    note: "the short-lived state after a partner came to the acyl carbon atom. No textbook was opened for this term yet"
+  - en: acyl substitution
+    vi: phản ứng thế acyl
+    home: O2
+    source: choice of this project
+    note: "one group on the acyl carbon atom is exchanged for another. No textbook was opened for this term yet"
+  - en: hydrolysis of an ester
+    vi: thuỷ phân ester
+    home: O2
+    source: choice of this project
+    note: "water takes an ester apart. No textbook was opened for this term yet"
+  - en: alpha carbon
+    vi: carbon alpha
+    home: O2
+    source: choice of this project
+    note: "the carbon atom beside C=O. No textbook was opened for this term yet"
+  - en: tautomers
+    vi: đồng phân hỗ biến
+    home: O2
+    source: choice of this project
+    note: "two substances that change into each other by the move of a proton. No textbook was opened for this term yet"
+  - en: enolate
+    vi: enolate
+    home: O2
+    source: choice of this project
+    note: "the ion that is left when an alpha carbon atom has given its proton. No textbook was opened for this term yet"
+  - en: aldol reaction
+    vi: phản ứng aldol
+    home: O2
+    source: choice of this project
+    note: "an enolate or enol joins the carbon atom of an aldehyde or ketone. No textbook was opened for this term yet"
+  - en: Claisen condensation
+    vi: phản ứng ngưng tụ Claisen
+    home: O2
+    source: choice of this project
+    note: "two esters join and an alcohol leaves. No textbook was opened for this term yet"
+  - en: decarboxylation
+    vi: phản ứng decarboxyl hoá
+    home: O2
+    source: choice of this project
+    note: "a molecule loses carbon dioxide. No textbook was opened for this term yet"
+  - en: conjugate addition
+    vi: phản ứng cộng liên hợp
+    home: O2
+    source: choice of this project
+    note: "a partner adds to the far carbon atom of an enone. No textbook was opened for this term yet"
+  - en: enone
+    vi: enone
+    home: O2
+    source: choice of this project
+    note: "C=C beside C=O in one conjugated system. No textbook was opened for this term yet"
+  - en: electrophilic aromatic substitution
+    vi: phản ứng thế electrophile vào vòng thơm
+    home: O2
+    source: choice of this project
+    note: "an electrophile takes the place of a hydrogen on an aromatic ring. No textbook was opened for this term yet"
+  - en: arenium ion
+    vi: ion arenium
+    home: O2
+    source: choice of this project
+    note: "the cation after the electrophile came to the ring. No textbook was opened for this term yet"
+  - en: directing group
+    vi: nhóm định hướng
+    home: O2
+    source: choice of this project
+    note: "a group on the ring that decides the place of the next one. No textbook was opened for this term yet"
+  - en: nucleophilic aromatic substitution
+    vi: phản ứng thế nucleophile vào vòng thơm
+    home: O2
+    source: choice of this project
+    note: "a nucleophile takes the place of a leaving group on an aromatic ring. No textbook was opened for this term yet"
+  - en: diazonium ion
+    vi: ion diazonium
+    home: O2
+    source: choice of this project
+    note: "the group N2 with a plus on a carbon atom. No textbook was opened for this term yet"
+  - en: amine
+    vi: amine
+    home: O2
+    source: choice of this project
+    note: "a nitrogen atom with one, two or three carbon groups and a free pair. No textbook was opened for this term yet"
+  - en: anomers
+    vi: đồng phân anomer
+    home: O2
+    source: choice of this project
+    note: "the two forms of a sugar ring that differ at C1 only. No textbook was opened for this term yet"
+  - en: mutarotation
+    vi: hiện tượng quay hỗ biến
+    home: O2
+    source: choice of this project
+    note: "the turn of light changes with time while two anomers reach their balance. No textbook was opened for this term yet"
+  - en: glycosidic bond
+    vi: liên kết glycoside
+    home: O2
+    source: choice of this project
+    note: "the bond from C1 of a sugar to the oxygen of another group. No textbook was opened for this term yet"
+  - en: acyl transfer
+    vi: phản ứng chuyển nhóm acyl
+    home: O2
+    source: choice of this project
+    note: "an acyl group goes from one partner to another. No textbook was opened for this term yet"
+  - en: lactam
+    vi: lactam
+    home: O2
+    source: choice of this project
+    note: "an amide in a ring. No textbook was opened for this term yet"
+  - en: disconnection
+    vi: phép cắt liên kết
+    home: O2
+    source: choice of this project
+    note: "a bond that is cut on paper to find two simpler parts. No textbook was opened for this term yet"
+  - en: synthon
+    vi: synthon
+    home: O2
+    source: choice of this project
+    note: "a part on paper with a plus or a minus, for which a real substance is looked for. No textbook was opened for this term yet"
+  - en: convergent plan
+    vi: kế hoạch tổng hợp hội tụ
+    home: O2
+    source: choice of this project
+    note: "a plan in which branches are made apart and meet late. No textbook was opened for this term yet"
   # B1 Biochemistry
   - en: amino acid
     vi: amino acid
@@ -4053,6 +4697,211 @@ entries:
     home: B1
     source: university textbooks
     kept: true
+  - en: biomolecule
+    vi: phân tử sinh học
+    home: B1
+    source: choice of this project
+    note: "a molecule that a living thing makes or needs. No textbook was opened for this term yet"
+  - en: crowding
+    vi: sự chật chội phân tử
+    home: B1
+    source: choice of this project
+    note: "the share of the space of a cell that large molecules take, and what follows from it; the word is to check. No textbook was opened for this term yet"
+  - en: hydrophobic effect
+    vi: hiệu ứng kị nước
+    home: B1
+    source: choice of this project
+    note: "oily surfaces come together in water, because the water has more ways then. No textbook was opened for this term yet"
+  - en: zwitterion
+    vi: ion lưỡng cực
+    home: B1
+    source: choice of this project
+    note: "a molecule with a plus and a minus at two places and the total charge zero. No textbook was opened for this term yet"
+  - en: side chain
+    vi: mạch bên
+    home: B1
+    source: choice of this project
+    note: "the part in which two amino acids differ. No textbook was opened for this term yet"
+  - en: isoelectric point
+    vi: điểm đẳng điện
+    home: B1
+    source: choice of this project
+    note: "the pH at which the mean charge is zero. No textbook was opened for this term yet"
+  - en: residue
+    vi: gốc amino acid
+    home: B1
+    source: choice of this project
+    note: "what is left of an amino acid in a chain; not the residue on a filter. No textbook was opened for this term yet"
+  - en: disulfide bond
+    vi: liên kết disulfide
+    home: B1
+    source: choice of this project
+    note: "the bond S-S between two cysteine residues. No textbook was opened for this term yet"
+  - en: Ramachandran plot
+    vi: giản đồ Ramachandran
+    home: B1
+    source: choice of this project
+    note: "a map of the two turn angles of a chain. No textbook was opened for this term yet"
+  - en: α helix
+    vi: xoắn α
+    home: B1
+    source: choice of this project
+    note: "a turn of the chain with hydrogen bonds to the fourth residue. No textbook was opened for this term yet"
+  - en: β sheet
+    vi: phiến β
+    home: B1
+    source: choice of this project
+    note: "strands side by side with hydrogen bonds between them. No textbook was opened for this term yet"
+  - en: denaturation
+    vi: sự biến tính
+    home: B1
+    source: choice of this project
+    note: "the shape goes and the chain stays. No textbook was opened for this term yet"
+  - en: folding
+    vi: sự cuộn gấp protein
+    home: B1
+    source: choice of this project
+    note: "the way of a chain into its shape. No textbook was opened for this term yet"
+  - en: binding curve
+    vi: đường cong liên kết
+    home: B1
+    source: choice of this project
+    note: "the share of the seats that are taken against the concentration or the pressure. No textbook was opened for this term yet"
+  - en: cooperative binding
+    vi: liên kết hợp tác
+    home: B1
+    source: choice of this project
+    note: "one seat that is taken makes the next one easier to take. No textbook was opened for this term yet"
+  - en: Hill number
+    vi: hệ số Hill
+    home: B1
+    source: choice of this project
+    note: "the steepness of a binding curve at its middle; many books say Hill coefficient. No textbook was opened for this term yet"
+  - en: allosteric effect
+    vi: hiệu ứng dị lập thể
+    home: B1
+    source: choice of this project
+    note: "a change at one place of a protein changes another place. No textbook was opened for this term yet"
+  - en: Bohr effect
+    vi: hiệu ứng Bohr
+    home: B1
+    source: choice of this project
+    note: "more H+ lets haemoglobin hold less oxygen; named after Christian Bohr, the father of Niels Bohr. No textbook was opened for this term yet"
+  - en: induced fit
+    vi: sự khớp cảm ứng
+    home: B1
+    source: choice of this project
+    note: "the pocket closes around the substrate. No textbook was opened for this term yet"
+  - en: catalytic triad
+    vi: bộ ba xúc tác
+    home: B1
+    source: choice of this project
+    note: "serine, histidine and aspartic acid side by side. No textbook was opened for this term yet"
+  - en: turnover number
+    vi: số vòng xúc tác
+    home: B1
+    source: choice of this project
+    note: "how many molecules one enzyme changes in a second when it is full. No textbook was opened for this term yet"
+  - en: competitive inhibition
+    vi: ức chế cạnh tranh
+    home: B1
+    source: choice of this project
+    note: "the inhibitor and the substrate need the same place. No textbook was opened for this term yet"
+  - en: irreversible inhibition
+    vi: ức chế không thuận nghịch
+    home: B1
+    source: choice of this project
+    note: "the inhibitor makes a bond and stays. No textbook was opened for this term yet"
+  - en: simple sugar
+    vi: đường đơn
+    home: B1
+    source: choice of this project
+    note: "a sugar that water does not split; also monosaccharide. No textbook was opened for this term yet"
+  - en: polysaccharide
+    vi: polysaccharide
+    home: B1
+    source: choice of this project
+    note: "a chain of many sugar units. No textbook was opened for this term yet"
+    kept: true
+  - en: lipid
+    vi: lipid
+    home: B1
+    source: choice of this project
+    note: "a biomolecule that dissolves in oil better than in water. No textbook was opened for this term yet"
+    kept: true
+  - en: phospholipid
+    vi: phospholipid
+    home: B1
+    source: choice of this project
+    note: "two oily chains and a head with a phosphate. No textbook was opened for this term yet"
+    kept: true
+  - en: bilayer
+    vi: lớp kép lipid
+    home: B1
+    source: choice of this project
+    note: "two layers of lipids, tail to tail. No textbook was opened for this term yet"
+  - en: permeability
+    vi: tính thấm của màng
+    home: B1
+    source: choice of this project
+    note: "how easily a substance passes a membrane, in cm/s. No textbook was opened for this term yet"
+  - en: nucleotide
+    vi: nucleotide
+    home: B1
+    source: choice of this project
+    note: "a base, a sugar and a phosphate. No textbook was opened for this term yet"
+    kept: true
+  - en: base pair
+    vi: cặp base
+    home: B1
+    source: choice of this project
+    note: "A with T and G with C. No textbook was opened for this term yet"
+  - en: double helix
+    vi: chuỗi xoắn kép
+    home: B1
+    source: choice of this project
+    note: "two strands around one axis. No textbook was opened for this term yet"
+  - en: melting of DNA
+    vi: sự nóng chảy DNA
+    home: B1
+    source: choice of this project
+    note: "the two strands come apart when it is warm; nothing becomes liquid. No textbook was opened for this term yet"
+  - en: specific activity
+    vi: hoạt độ riêng
+    home: B1
+    source: choice of this project
+    note: "the rate for each milligram of protein. No textbook was opened for this term yet"
+  - en: gel with detergent
+    vi: điện di SDS-PAGE
+    home: B1
+    source: choice of this project
+    note: "the lanes of a gel in which small proteins go farther; also SDS-PAGE. No textbook was opened for this term yet"
+  - en: list of peptide masses
+    vi: bản đồ khối lượng peptide
+    home: B1
+    source: choice of this project
+    note: "the masses of the pieces of one protein; the word is to check. No textbook was opened for this term yet"
+  - en: pathway
+    vi: con đường chuyển hoá
+    home: B1
+    source: choice of this project
+    note: "reactions in a row, each with its enzyme. No textbook was opened for this term yet"
+  - en: ATP
+    vi: ATP
+    home: B1
+    source: choice of this project
+    note: "adenosine triphosphate. No textbook was opened for this term yet"
+    kept: true
+  - en: feedback inhibition
+    vi: ức chế ngược
+    home: B1
+    source: choice of this project
+    note: "the last product of a pathway slows its first enzyme. No textbook was opened for this term yet"
+  - en: fermentation
+    vi: sự lên men
+    home: B1
+    source: choice of this project
+    note: "sugar gives energy without oxygen. No textbook was opened for this term yet"
   # M1 Polymer Chemistry
   - en: polymer
     vi: polymer
@@ -4223,6 +5072,171 @@ entries:
     vi: độ chọn lọc
     home: T1
     source: university textbooks
+  - en: flow sheet
+    vi: sơ đồ công nghệ
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: unit operation
+    vi: quá trình đơn vị
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: control volume
+    vi: thể tích kiểm soát
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mass flow
+    vi: lưu lượng khối lượng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: molar flow
+    vi: lưu lượng mol
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: basis of a calculation
+    vi: cơ sở tính toán
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: steady state
+    vi: trạng thái dừng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: accumulation
+    vi: sự tích luỹ
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: degrees of freedom of a balance
+    vi: số bậc tự do của bài toán cân bằng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: excess air
+    vi: không khí dư
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: atom balance
+    vi: cân bằng nguyên tử
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: recycle
+    vi: dòng tuần hoàn
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: single-pass conversion
+    vi: độ chuyển hoá một lượt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: purge
+    vi: dòng xả
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bypass
+    vi: dòng đi tắt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: relative humidity
+    vi: độ ẩm tương đối
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: humidity ratio
+    vi: dung ẩm
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dew point
+    vi: điểm sương
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: bubble point
+    vi: điểm sôi bọt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: flash separation
+    vi: bay hơi tức thời
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: energy balance
+    vi: cân bằng năng lượng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: specific enthalpy
+    vi: enthalpy riêng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: sensible heat
+    vi: nhiệt hiện
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: latent heat
+    vi: nhiệt ẩn
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: shaft work
+    vi: công trên trục
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: heating value
+    vi: nhiệt trị
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: adiabatic flame temperature
+    vi: nhiệt độ ngọn lửa đoạn nhiệt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean time in a tank
+    vi: thời gian lưu trung bình
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: tear stream
+    vi: dòng cắt
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fixed-point iteration
+    vi: phép lặp điểm bất động
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: capital cost
+    vi: chi phí đầu tư
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: operating cost
+    vi: chi phí vận hành
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: external cost
+    vi: chi phí ngoại ứng
+    home: T1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # T3 Green Chemistry
   - en: life cycle assessment
     vi: đánh giá vòng đời
@@ -4504,3 +5518,153 @@ entries:
     home: F6
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: symmetry operation
+    vi: phép đối xứng
+    home: F7
+    source: choice of this project
+    note: "a move after which nobody can tell that something moved. No textbook was opened for this term yet"
+  - en: symmetry element
+    vi: yếu tố đối xứng
+    home: F7
+    source: choice of this project
+    note: "the line, the plane or the point at which the move is done. No textbook was opened for this term yet"
+  - en: inversion centre
+    vi: tâm đối xứng
+    home: F7
+    source: choice of this project
+    note: "a point through which each part has a partner. No textbook was opened for this term yet"
+  - en: improper rotation
+    vi: phép quay phản xạ
+    home: F7
+    source: choice of this project
+    note: "a turn and a mirror across its axis, as one move. No textbook was opened for this term yet"
+  - en: point group
+    vi: nhóm điểm
+    home: F7
+    source: choice of this project
+    note: "all moves of one thing together. No textbook was opened for this term yet"
+  - en: principal axis
+    vi: trục chính
+    home: F7
+    source: choice of this project
+    note: "the axis with the most turns. No textbook was opened for this term yet"
+  - en: piezoelectricity
+    vi: hiện tượng áp điện
+    home: F7
+    source: choice of this project
+    note: "a voltage from a push on a crystal. No textbook was opened for this term yet"
+  - en: mathematical group
+    vi: nhóm (toán học)
+    home: F7
+    source: choice of this project
+    note: "a set of moves that is closed, with a way back for each. No textbook was opened for this term yet"
+  - en: class of moves
+    vi: lớp các phép đối xứng
+    home: F7
+    source: choice of this project
+    note: "moves that are the same when you look from another side. No textbook was opened for this term yet"
+  - en: subgroup
+    vi: nhóm con
+    home: F7
+    source: choice of this project
+    note: "a smaller closed set in a group. No textbook was opened for this term yet"
+  - en: matrix representation
+    vi: biểu diễn ma trận
+    home: F7
+    source: choice of this project
+    note: "matrices that multiply as the moves do. No textbook was opened for this term yet"
+  - en: character of a move
+    vi: đặc biểu
+    home: F7
+    source: choice of this project
+    note: "the sum of the diagonal of the matrix of a move. No textbook was opened for this term yet"
+  - en: irreducible representation
+    vi: biểu diễn bất khả quy
+    home: F7
+    source: choice of this project
+    note: "a set of matrices that does not fall apart: one row of the table. No textbook was opened for this term yet"
+  - en: character table
+    vi: bảng đặc biểu
+    home: F7
+    source: choice of this project
+    note: "all rows of a group for all its classes. No textbook was opened for this term yet"
+  - en: reduction formula
+    vi: công thức khai triển biểu diễn
+    home: F7
+    source: choice of this project
+    note: "how often a row is in a set of characters. No textbook was opened for this term yet"
+  - en: direct product
+    vi: tích trực tiếp
+    home: F7
+    source: choice of this project
+    note: "the characters of two things multiplied. No textbook was opened for this term yet"
+  - en: degree of freedom of a molecule
+    vi: bậc tự do của phân tử
+    home: F7
+    source: choice of this project
+    note: "one of the 3N ways in which a molecule can move. No textbook was opened for this term yet"
+  - en: rule of the zero integral
+    vi: quy tắc tích phân bằng 0
+    home: F7
+    source: choice of this project
+    note: "the integral is zero unless the product under it contains the row that no move changes. No textbook was opened for this term yet"
+  - en: rule of mutual exclusion
+    vi: quy tắc loại trừ lẫn nhau
+    home: F7
+    source: choice of this project
+    note: "with a centre, no vibration shows in both spectra. No textbook was opened for this term yet"
+  - en: projection operator
+    vi: toán tử chiếu
+    home: F7
+    source: choice of this project
+    note: "a sum over moves that keeps one row and wipes out the others. No textbook was opened for this term yet"
+  - en: symmetry-adapted combination
+    vi: tổ hợp thích ứng đối xứng
+    home: F7
+    source: choice of this project
+    note: "a mixture of functions that belongs to one row. No textbook was opened for this term yet"
+  - en: ligand group orbital
+    vi: orbital nhóm phối tử
+    home: F7
+    source: choice of this project
+    note: "a symmetry-adapted combination on the atoms around a metal. No textbook was opened for this term yet"
+  - en: descent in symmetry
+    vi: sự hạ bậc đối xứng
+    home: F7
+    source: choice of this project
+    note: "what the rows become when moves are lost. No textbook was opened for this term yet"
+  - en: Jahn-Teller theorem
+    vi: định lí Jahn-Teller
+    home: F7
+    source: choice of this project
+    note: "a shape with an unequal filling of equal levels does not stay. No textbook was opened for this term yet"
+  - en: plane lattice
+    vi: mạng phẳng
+    home: F7
+    source: choice of this project
+    note: "the points that two steps make. No textbook was opened for this term yet"
+  - en: plane group
+    vi: nhóm phẳng
+    home: F7
+    source: choice of this project
+    note: "one of the 17 ways to repeat a pattern in a plane. No textbook was opened for this term yet"
+  - en: crystallographic restriction
+    vi: giới hạn tinh thể học
+    home: F7
+    source: choice of this project
+    note: "a lattice allows only turns of order 1, 2, 3, 4 and 6. No textbook was opened for this term yet"
+  - en: quasicrystal
+    vi: giả tinh thể
+    home: F7
+    source: choice of this project
+    note: "order without a step that repeats. No textbook was opened for this term yet"
+  - en: fluxional molecule
+    vi: phân tử linh động
+    home: F7
+    source: choice of this project
+    note: "a molecule that goes through equal shapes. No textbook was opened for this term yet"
+  - en: permutation group
+    vi: nhóm hoán vị
+    home: F7
+    source: choice of this project
+    note: "exchanges of equal atoms as a group. No textbook was opened for this term yet"
