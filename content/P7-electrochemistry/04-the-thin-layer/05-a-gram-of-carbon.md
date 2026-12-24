@@ -66,7 +66,7 @@ The voltage while the same charge of 100 C runs out, for an ideal cell of 1.5 V 
 
 For one gram of carbon in all, with 25 F and 2.7 V, that is 91 J. One gram of zinc in a cell with copper gives 3.2 kJ, more than thirty times as much. But the capacitor has no reaction, so nothing wears out, and nothing is slow. A bus can fill it at each stop and brake with it again and again. The cell carries the energy, and the capacitor carries the hurry.
 
-The hurry is also its danger. A cell of 3400 F and 2.85 V was measured with a small alternating current, and its resistance was about 0.14 thousandths of an ohm [@danzer2024]. By the law of Ohm a piece of metal across its poles could draw more than ten thousand amperes. Far smaller currents make a thick wire glow. The device stores 14 kJ at its full voltage, and it gives no sign that it is charged.
+The hurry is also its danger. A cell of 3400 F and 2.85 V was measured with a small alternating current, and its resistance was about 0.14 thousandths of an ohm [@danzer2024]. By the law of Ohm a piece of metal across its poles could draw more than ten thousand amperes. Far smaller currents make a thick wire glow. The device stores 14 kJ at its full voltage, and it gives no sign that it is charged. So never join the poles of such a device with metal, and never open one.
 
 **No lab at home.** You cannot do this chapter in the kitchen. The layer at a kitchen strip cannot be told from the reaction beside it, and a large capacitor can drive a dangerous current. The next page works with open data.
 
