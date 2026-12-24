@@ -1,0 +1,49 @@
+# F7, chapter 5. A line through the middle of ammonia, and the lines to which the six moves carry it. The still picture is figs/F7/f7-05-does-it-fall-apart.py.
+# The lines are counted with the six matrices for x and y.
+uses: space
+inputs:
+  - key: at
+    label: {en: "Direction of the line, degrees", vi: "Hướng của đường thẳng, độ"}
+    min: 0
+    max: 175
+    step: 5
+    start: 20
+readout:
+  - key: lines
+    label: {en: "Different lines after the six moves", vi: "Số đường khác nhau sau sáu phép"}
+    digits: 0
+say:
+  six:
+    en: "The six moves make six lines of one. Such a line cannot be a block of its own."
+    vi: "Sáu phép biến một đường thành sáu đường. Một đường như thế không thể là một khối riêng."
+  through:
+    en: "The line goes through an atom, and the mirrors help: only three lines. But one line it is not."
+    vi: "Đường này đi qua một nguyên tử, và các gương giúp một tay: chỉ còn ba đường. Nhưng vẫn không phải một."
+  between:
+    en: "The line stands across a mirror: again three lines. Is there any direction left to try?"
+    vi: "Đường này vuông góc với một gương: lại là ba đường. Còn hướng nào để thử nữa không?"
+checks:
+  - in: {at: 0}
+    out: {lines: 3, say: through}
+  - in: {at: 5}
+    out: {lines: 6, say: six}
+  - in: {at: 20}
+    out: {lines: 6, say: six}
+  - in: {at: 30}
+    out: {lines: 3, say: between}
+  - in: {at: 45}
+    out: {lines: 6, say: six}
+  - in: {at: 60}
+    out: {lines: 3, say: through}
+  - in: {at: 85}
+    out: {lines: 6, say: six}
+  - in: {at: 90}
+    out: {lines: 3, say: between}
+  - in: {at: 115}
+    out: {lines: 6, say: six}
+  - in: {at: 120}
+    out: {lines: 3, say: through}
+  - in: {at: 150}
+    out: {lines: 3, say: between}
+  - in: {at: 175}
+    out: {lines: 6, say: six}

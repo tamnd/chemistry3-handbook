@@ -1,0 +1,37 @@
+title: "Haemoglobin"
+budget: 40
+concepts: [ligand-binding-curve, cooperative-binding, hill-coefficient, allosteric-effect, bohr-effect]
+figures:
+  - b1-06-opening-two-curves
+  - b1-06-three-views-blood
+  - b1-06-one-seat-counts
+  - b1-06-field-saturation
+  - b1-06-poor-carrier
+  - b1-06-check-read-load
+  - b1-06-haem-flat
+  - b1-06-myoglobin-pocket
+  - b1-06-iron-steps-in
+  - b1-06-why-a-pocket
+  - b1-06-colour-of-blood
+  - b1-06-check-iron
+  - b1-06-blood-curve-measured
+  - b1-06-four-seats-together
+  - b1-06-slide-hill
+  - b1-06-factor-81
+  - b1-06-delivery-bars
+  - b1-06-check-which-carrier
+  - b1-06-two-shapes-switch
+  - b1-06-iron-distances
+  - b1-06-how-the-news-travels
+  - b1-06-two-models
+  - b1-06-acid-moves-the-curve
+  - b1-06-where-protons-sit
+  - b1-06-check-warm-muscle
+  - b1-06-lab-dice-seats
+  - b1-06-error-rust
+  - b1-06-summary-carrier
+  - b1-06-problem-high-mountain
+  - b1-06-problem-ice-fish
+sims: []
+data: [B1/haemoglobin-two-shapes, B1/blood-curve-2022, B1/blood-colour]
+sources: [boning2023, hill1910, kendrew1958, koshland1966, monod1965, nhscarbonmonoxide2025, park2006, perutz1960, perutz1970, phillips1980, poisoncontrolbattery2026, prahlhb, seiyama2006, wikipediabloodgas2026, wikipediabohreffect2026, wikipediabpg2026, wikipediacardiacoutput2026, wikipediachristianbohr2026, wikipediacooperative2026, wikipediafetalhb2026, wikipediahemoglobin2026, wikipediahighaltitude2026, wikipediaicefish2026, wikipediakendrew2026, wikipediamethb2026, wikipediamyoglobin2026, wikipediaperutz2026, wikipediaredbloodcell2026, woyke2022]

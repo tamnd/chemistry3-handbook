@@ -1,0 +1,11 @@
+key: wikipediacardiacoutput2026
+type: web
+title: "Cardiac output"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Cardiac_output"
+accessed: 2026-12-24
+open: true
+note: "About 5 L of blood each minute at rest, and about a quarter of the oxygen is used."
+uses:
+  B1/06: "The estimate of the molecules that leave the heart."

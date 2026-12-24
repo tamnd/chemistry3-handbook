@@ -23,8 +23,14 @@ chbFigure("mirror-keeps-distances", (function () {
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], names = ["<tspan font-style=\"italic\">R</tspan>", "<tspan font-style=\"italic\">S</tspan>"];
       [[v.turnr, v.tiltr], [v.turns, v.tilts]].forEach(function (w, n) {
-        var o = { turn: w[0], tilt: w[1], cx: n ? 340 : 100, cy: 112, scale: 21 }, pieces = S.molecule(HANDS[n], o, t.f2), at = turned(n, w[0], w[1]);
-        var c = S.place([0, 0, 0], o);
+        var o = { turn: w[0], tilt: w[1], cx: n ? 340 : 100, cy: 112, scale: 21 }, pieces, at = turned(n, w[0], w[1]);
+        var c = S.place([0, 0, 0], o), small = 1;
+        SIX.forEach(function (i) {                                     // a smaller picture when a letter would leave the page
+          var p = S.place(HANDS[n].atoms[i].slice(1), o), dx = p.x - o.cx, dy = p.y - o.cy, l = Math.hypot(dx, dy) || 1;
+          small = Math.min(small, ((dx < 0) === (n === 0) ? 90 - 17 * Math.abs(dx) / l : 200) / Math.max(Math.abs(dx), 1), (101 - 17 * Math.abs(dy) / l) / Math.max(Math.abs(dy), 1));
+        });
+        o.scale *= small;
+        pieces = S.molecule(HANDS[n], o, t.f2);
         pieces.push({ z: c.z + 0.02, svg: '<circle cx="' + t.f2(c.x) + '" cy="' + t.f2(c.y) + '" r="11.5" fill="none" stroke-width="2.4" style="' + ink("stroke", RED) + '"/>' });
         SIX.forEach(function (i, k) {
           var p = S.place(HANDS[n].atoms[i].slice(1), o), from = k === 1 ? S.place(HANDS[n].atoms[SIX[2]].slice(1), o) : c;   // b keeps off the oxygen
