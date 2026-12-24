@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-04-lab-strip-map from figs/O1/o1-04-lab-strip-map.py, function lab_strip_map; fig:psh-strip-map -->
-<metadata id="m3-figure">{"name": "o1-04-lab-strip-map", "source": "figs/O1/o1-04-lab-strip-map.py", "function": "lab_strip_map", "labels": ["fig:psh-strip-map"], "sha256": "1f175919a9a459e6821cabfe2914ac0679681629a8bc194928187a72bd388a73", "kind": "drawing", "alt": "A long strip of paper with six rings on it, numbered 1 to 6. Under them stand the words water, soap water, vinegar, lemon juice, soap water and then vinegar, soap water and then lemon juice. The rings are empty."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-lab-strip-map", "source": "figs/O1/o1-04-lab-strip-map.py", "function": "lab_strip_map", "labels": ["fig:psh-strip-map"], "sha256": "a75f003bff6301dd726ab27d41fbc3cecf3ace2a993597aad08d2d68ec91f34f", "kind": "drawing", "alt": "A long strip of paper with six rings on it, numbered 1 to 6. Under them stand the words water, soap water, vinegar, lemon juice, soap water and then vinegar, soap water and then lemon juice. The rings are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

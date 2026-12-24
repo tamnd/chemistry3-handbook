@@ -1,0 +1,14 @@
+key: wildner2014
+type: article
+authors: [M. Wildner, G. Giester, M. Kersten, K. Langer]
+title: "Polarized electronic absorption spectra of colourless chalcocyanite, CuSO4, with a survey on crystal fields in Cu2+ minerals"
+journal: Physics and Chemistry of Minerals
+volume: 41
+pages: 669-680
+year: 2014
+doi: 10.1007/s00269-014-0681-1
+accessed: 2026-12-24
+open: false
+note: "Only the abstract was read. The four bands of white copper sulfate lie at 11,720, 10,545, 9,100 and 7,320 per centimetre, all beyond the red end of light, and the averaged field has Dq 679."
+uses:
+  I2/04: "Why white copper sulfate has no colour."

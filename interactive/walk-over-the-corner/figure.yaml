@@ -2,7 +2,7 @@
 # The still picture is figs/S15/s15-07-walk-over-the-corner.py.
 inputs:
   - key: s
-    label: {en: "Soda", vi: "Soda"}
+    label: {en: "Soda", vi: "Baking soda"}
     unit: "g"
     min: 0
     max: 5
@@ -18,22 +18,22 @@ readout:
     unit: "mol"
     digits: 4
   - key: soda
-    label: {en: "Soda left over", vi: "Soda còn dư"}
+    label: {en: "Soda left over", vi: "Baking soda còn dư"}
     unit: "mol"
     digits: 4
 say:
   none:
     en: "No soda is in the cup, so no gas forms. All of the acid is still there."
-    vi: "Trong cốc chưa có soda nên không có khí sinh ra. Toàn bộ acid vẫn còn."
+    vi: "Trong cốc chưa có baking soda nên không có khí sinh ra. Toàn bộ acid vẫn còn."
   up:
     en: "The soda runs out, and acid is left over. A little more soda gives more gas."
-    vi: "Soda hết trước, acid còn dư. Thêm một ít soda thì có thêm khí."
+    vi: "Baking soda hết trước, acid còn dư. Thêm một ít baking soda thì có thêm khí."
   corner:
     en: "This is the corner. Both run out together, and nothing is left over."
-    vi: "Đây là chỗ gãy của đường. Cả hai cùng hết, không còn dư chất nào."
+    vi: "Đây là điểm gấp khúc. Cả hai cùng hết, không còn dư chất nào."
   flat:
     en: "The acid runs out, and soda is left over. More soda gives no more gas."
-    vi: "Acid hết trước, soda còn dư. Thêm soda cũng không có thêm khí."
+    vi: "Acid hết trước, baking soda còn dư. Thêm baking soda cũng không có thêm khí."
 # By hand: 50.2 g x 0.05 / 60.052 g/mol = 0.0417971 mol of acid. 2 g / 84.008 g/mol = 0.0238073 mol of soda, x 44.01 g/mol = 1.047757 g of CO2.
 checks:
   - in: {s: 0}
