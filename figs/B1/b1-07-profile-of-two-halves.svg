@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b1-07-profile-of-two-halves from figs/B1/b1-07-profile-of-two-halves.py, function draw; fig:enz-two-halves -->
-<metadata id="m3-figure">{"name": "b1-07-profile-of-two-halves", "source": "figs/B1/b1-07-profile-of-two-halves.py", "function": "draw", "labels": ["fig:enz-two-halves"], "sha256": "8286881ee2a1e1261b9db132e619e2604d3e80deffb00567715b03553248d283", "kind": "graph", "alt": "An energy profile with two hills and a deep valley between them. Each hill has a small valley at its top, so that it has two tops: act 1 and act 2 on the first hill, act 3 and act 4 on the second. The small valleys carry an oxygen with a minus. In the deep valley a piece of the substrate hangs on the serine."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-profile-of-two-halves", "source": "figs/B1/b1-07-profile-of-two-halves.py", "function": "draw", "labels": ["fig:enz-two-halves"], "sha256": "0ddfbae83de26fb85489772b8c38dcb9592f9b3f30e8e9ac3c075a8a5270cb65", "kind": "graph", "alt": "An energy profile with two hills and a deep valley between them. Each hill has a small valley at its top, so that it has two tops: act 1 and act 2 on the first hill, act 3 and act 4 on the second. The small valleys carry an oxygen with a minus. In the deep valley a piece of the substrate hangs on the serine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

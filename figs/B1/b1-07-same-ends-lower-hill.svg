@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-07-same-ends-lower-hill from figs/B1/b1-07-same-ends-lower-hill.py, function draw; fig:enz-same-ends, fig:enz-slide -->
-<metadata id="m3-figure">{"name": "b1-07-same-ends-lower-hill", "source": "figs/B1/b1-07-same-ends-lower-hill.py", "function": "draw", "labels": ["fig:enz-same-ends", "fig:enz-slide"], "sha256": "0a604489056a1b209fe0e9c07c3f9a871cac248947b3a28b7ccbe14244a1e961", "kind": "graph", "alt": "Energy against the way of the reaction. Both curves begin at the same height S and end at the same lower height P. The grey curve without an enzyme goes over a high top. The green curve with the enzyme goes through a small valley ES and over a lower top. At the left and at the right an arrow of the same length shows by how much the climb is shorter."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-same-ends-lower-hill", "source": "figs/B1/b1-07-same-ends-lower-hill.py", "function": "draw", "labels": ["fig:enz-same-ends", "fig:enz-slide"], "sha256": "b630f2dff5baafa02de96a5318379c334adb4b1a7ef1aeb64588018960b9126a", "kind": "graph", "alt": "Energy against the way of the reaction. Both curves begin at the same height S and end at the same lower height P. The grey curve without an enzyme goes over a high top. The green curve with the enzyme goes through a small valley ES and over a lower top. At the left and at the right an arrow of the same length shows by how much the climb is shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

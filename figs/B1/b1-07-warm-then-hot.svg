@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.98pt" height="165.67pt" viewBox="0 0 367.98 165.67">
 <!-- figure b1-07-warm-then-hot from figs/B1/b1-07-warm-then-hot.py, function draw; fig:enz-warm-hot -->
-<metadata id="m3-figure">{"name": "b1-07-warm-then-hot", "source": "figs/B1/b1-07-warm-then-hot.py", "function": "draw", "labels": ["fig:enz-warm-hot"], "sha256": "f85fdc591a144bfd0e563c0837a727903d2a77bd4a5f728c7b78a2248db79368", "kind": "graph", "alt": "Three graphs from 0 to 70 degrees Celsius. The rate of one folded enzyme rises more and more steeply, to 14 times at 70 degrees. The share of folded enzymes stays at 1 up to 45 degrees and falls to nearly 0 at 65. The product of the two rises to about 4 at 50 degrees and then falls like a cliff."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-warm-then-hot", "source": "figs/B1/b1-07-warm-then-hot.py", "function": "draw", "labels": ["fig:enz-warm-hot"], "sha256": "774a45aa0504bb22ca848b23dc80dbde1697072d5eb9f0b492be34b7ba79b684", "kind": "graph", "alt": "Three graphs from 0 to 70 degrees Celsius. The rate of one folded enzyme rises more and more steeply, to 14 times at 70 degrees. The share of folded enzymes stays at 1 up to 45 degrees and falls to nearly 0 at 65. The product of the two rises to about 4 at 50 degrees and then falls like a cliff."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

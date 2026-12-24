@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure b1-07-problem-apple-data from figs/B1/b1-07-problem-apple-data.py, function draw; fig:enz-problem-apple-data -->
-<metadata id="m3-figure">{"name": "b1-07-problem-apple-data", "source": "figs/B1/b1-07-problem-apple-data.py", "function": "draw", "labels": ["fig:enz-problem-apple-data"], "sha256": "01701c9831834f56e2dfbe7f1e5731a944b57e6dd8a19a5ca5ba425164b6b8ed", "kind": "graph", "alt": "The colour of five slices, from 0 for white to 10 for dark brown, every ten minutes for an hour. At the end E is at 8.4, A at 7.8, D at 7.4, C at 4.7 and B at 0.9. After ten minutes E is at 4.2, A at 3.0, D at 2.6, C at 1.5 and B at 0.3."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-problem-apple-data", "source": "figs/B1/b1-07-problem-apple-data.py", "function": "draw", "labels": ["fig:enz-problem-apple-data"], "sha256": "dff004cdf7b92d6af25f3cd2694e091cd5a80681793aab3f1a7c8f557027a080", "kind": "graph", "alt": "The colour of five slices, from 0 for white to 10 for dark brown, every ten minutes for an hour. At the end E is at 8.4, A at 7.8, D at 7.4, C at 4.7 and B at 0.9. After ten minutes E is at 4.2, A at 3.0, D at 2.6, C at 1.5 and B at 0.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -103,6 +103,20 @@ def bond(c, p, q, order=1, cut=(0.0, 0.0), color="ink", width=1.1, side=0):
         c.segment(a + 0.1 * side * n + (0 if cut[0] else e), b + 0.1 * side * n - (0 if cut[1] else e), color=color, width=width)
 
 
+def wedge(c, p, q, way, cut=0.0, width=0.2, colour="ink"):
+    """A bond from p to q that comes towards you (way 1, a full wedge) or goes away from you (way -1, short lines). cut leaves room for a letter at q."""
+    p, q = np.asarray(p, float), np.asarray(q, float)
+    u = (q - p) / np.linalg.norm(q - p)
+    n, q = np.array([-u[1], u[0]]), q - cut * u
+    if way > 0:
+        c.polygon([p, q + width / 2 * n, q - width / 2 * n], fill=colour, color=None)
+        return
+    m = max(4, round(np.linalg.norm(q - p) / 0.13))
+    for k in range(1, m + 1):
+        a, s = p + (q - p) * k / m, width / 2 * k / m
+        c.segment(a - s * n, a + s * n, color=colour, width=1.0)
+
+
 def pair(c, p, angle, r=0.21, colour="ink"):
     """A lone pair at the distance r from the middle of a letter."""
     a = math.radians(angle)
@@ -288,4 +302,4 @@ def _arrows(p, state):
 
 
 __all__ = ["AT", "CEILING", "FORTY", "GREY", "HOUR", "RT", "STAR", "YEAR", "bend", "beside", "bond", "frame", "graph", "height", "letter", "pair",
-           "scene", "star", "way"]
+           "scene", "star", "way", "wedge"]

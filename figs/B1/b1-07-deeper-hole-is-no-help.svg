@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.38pt" height="183.3pt" viewBox="0 0 368.38 183.3">
 <!-- figure b1-07-deeper-hole-is-no-help from figs/B1/b1-07-deeper-hole-is-no-help.py, function draw; fig:enz-deeper -->
-<metadata id="m3-figure">{"name": "b1-07-deeper-hole-is-no-help", "source": "figs/B1/b1-07-deeper-hole-is-no-help.py", "function": "draw", "labels": ["fig:enz-deeper"], "sha256": "e18a6a3c7007faf15c67b1a48f35d116269031b3e14767d77f0a867d9231d4ae", "kind": "graph", "alt": "Two profiles that begin at the same height, go through a valley and then over the same top. The green one has the shallower valley. The red one has a valley that is deeper by 12 kilojoules per mole, and its climb to the top is longer by the same amount."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-deeper-hole-is-no-help", "source": "figs/B1/b1-07-deeper-hole-is-no-help.py", "function": "draw", "labels": ["fig:enz-deeper"], "sha256": "692bd78020d75adc520df75b47aa3854bcb752fbdb6b45a4c97ebf4ba75c20a3", "kind": "graph", "alt": "Two profiles that begin at the same height, go through a valley and then over the same top. The green one has the shallower valley. The red one has a valley that is deeper by 12 kilojoules per mole, and its climb to the top is longer by the same amount."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

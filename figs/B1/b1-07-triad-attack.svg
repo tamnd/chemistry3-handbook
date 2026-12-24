@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.6pt" height="156.77pt" viewBox="0 0 364.6 156.77">
 <!-- figure b1-07-triad-attack from figs/B1/b1-07-triad-attack.py, function draw; fig:enz-attack -->
-<metadata id="m3-figure">{"name": "b1-07-triad-attack", "source": "figs/B1/b1-07-triad-attack.py", "function": "draw", "labels": ["fig:enz-attack"], "sha256": "3e8df2230a439c24829a467b1e18d0c10ab5fb6c30edf2d4d80e155a58556ea5", "kind": "mechanism", "alt": "Two drawings of the pocket. Left: the amide R-CO-NH-R' beside the OH of serine, with four curved arrows: from the pair of the ring nitrogen of histidine to the H of serine, from the O-H bond to the oxygen, from a pair of this oxygen to the carbon, and from the C=O bond up to its oxygen. Right: the carbon has four single bonds, the upper oxygen has a minus and lies under two N-H groups, and histidine has a plus."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-triad-attack", "source": "figs/B1/b1-07-triad-attack.py", "function": "draw", "labels": ["fig:enz-attack"], "sha256": "eadbeca0208c4a8f695cfa42ee9441dc236c67fec1bbd005e002419d5d84d513", "kind": "mechanism", "alt": "Two drawings of the pocket. Left: the amide R-CO-NH-R' beside the OH of serine, with four curved arrows: from the pair of the ring nitrogen of histidine to the H of serine, from the O-H bond to the oxygen, from a pair of this oxygen to the carbon, and from the C=O bond up to its oxygen. Right: the carbon has four single bonds, the upper oxygen has a minus and lies under two N-H groups, and histidine has a plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

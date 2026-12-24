@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-07-field-both-ways from figs/B1/b1-07-field-both-ways.py, function draw; fig:enz-field -->
-<metadata id="m3-figure">{"name": "b1-07-field-both-ways", "source": "figs/B1/b1-07-field-both-ways.py", "function": "draw", "labels": ["fig:enz-field"], "sha256": "cc6f9778ff7112eea7fcbdeb06468740cb6a04b65fee3346f699c2737f0b8cd9", "kind": "graph", "alt": "Percent of P against the time, with steps of ten along the axis. Two green curves with the enzyme, one from 0 and one from 100 percent P, meet at 80 percent after about a second. Two grey curves without it, from the same two beginnings, stay flat for hours and meet at the same 80 percent after some days."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-field-both-ways", "source": "figs/B1/b1-07-field-both-ways.py", "function": "draw", "labels": ["fig:enz-field"], "sha256": "98c3a136e331675200942ba22a4524899ba116def65b7adc87ebb906d0c9b943", "kind": "graph", "alt": "Percent of P against the time, with steps of ten along the axis. Two green curves with the enzyme, one from 0 and one from 100 percent P, meet at 80 percent after about a second. Two grey curves without it, from the same two beginnings, stay flat for hours and meet at the same 80 percent after some days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,7 @@ You can answer this with a measured structure. *Lysozyme* from the white of an e
 Take each of the 129 amino acids and ask: is any of its atoms closer than \qty{4}{Å} to an atom of the sugar? (From here on we measure in Å, as people do with bonds. $\qty{1}{nm} = \qty{10}{Å}$, and a C-C bond is \qty{1.5}{Å} long.) A program did the count. The answer is *eleven*. With all that comes within \qty{5}{Å} it is fifteen. So nine tenths of the chain never touch the substrate. They hold the other tenth in its place.
 
 ::: figure fig:enz-pocket {fig=b1-07-contacts-in-a-pocket width=1 interactive=pocket-of-lysozyme}
-The first sugar unit in the pocket of lysozyme, on paper, with the distances in Å from 1HEW. Dotted lines are hydrogen bonds. The brown arcs are oily side chains that lie against the sugar. In the reader you turn the pocket itself, with all three units.
+The first sugar unit in the pocket of lysozyme, on paper, with the distances in Å from 1HEW. Dotted lines are hydrogen bonds. The brown arc is the flat ring of Trp 108, which lies against the $\ce{CH3}$. In the reader you turn the pocket itself, with all three units.
 :::
 
 The eleven are not neighbours in the chain. Their numbers are 56 to 59, 62, 63, 73, 101, 103, 107 and 108. In the unfolded chain they are up to 52 places apart. *The fold brings them together.* This is why an enzyme that unfolds stops working, although not one bond is cut.

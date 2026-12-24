@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure b1-07-factor-to-energy from figs/B1/b1-07-factor-to-energy.py, function draw; fig:enz-factor-energy -->
-<metadata id="m3-figure">{"name": "b1-07-factor-to-energy", "source": "figs/B1/b1-07-factor-to-energy.py", "function": "draw", "labels": ["fig:enz-factor-energy"], "sha256": "54eabcef952e081d42a71614d948d69a26e77daba8934c35204d16a509a4781c", "kind": "graph", "alt": "The factor in speed, on a scale of powers of ten, against the energy in kilojoules per mole. The graph is a straight line from 1 at zero to ten to the twelfth at 68. Three points are marked: a factor of ten at 5.7, a million at 34.2 and about twenty billion at 58.6."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-factor-to-energy", "source": "figs/B1/b1-07-factor-to-energy.py", "function": "draw", "labels": ["fig:enz-factor-energy"], "sha256": "4f47fe2003074ee4ab850c3cfc9249118c2a389bb8310c1bc51f51a278614af1", "kind": "graph", "alt": "The factor in speed, on a scale of powers of ten, against the energy in kilojoules per mole. The graph is a straight line from 1 at zero to ten to the twelfth at 68. Three points are marked: a factor of ten at 5.7, a million at 34.2 and about twenty billion at 58.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
