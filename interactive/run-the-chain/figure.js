@@ -35,8 +35,8 @@ chbFigure("run-the-chain", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", who = v.half % 2 ? "H" : "Br", r = LOOK[who][0];
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      row(out, 24, vi ? "hydro" : "hydrogen", m.h2, "H", "H", t);
-      row(out, 62, vi ? "brom" : "bromine", m.br2, "Br", "Br", t);
+      row(out, 24, vi ? "hydrogen" : "hydrogen", m.h2, "H", "H", t);
+      row(out, 62, vi ? "bromine" : "bromine", m.br2, "Br", "Br", t);
       row(out, 100, vi ? "sản phẩm" : "product", m.hbr, "H", "Br", t);
       out.push(line("grid", 14, 158, 450, 158));
       out.push(text("lab", 84, 190, vi ? "hạt mang" : "carrier", "end"), atom(116, 186, who, t));

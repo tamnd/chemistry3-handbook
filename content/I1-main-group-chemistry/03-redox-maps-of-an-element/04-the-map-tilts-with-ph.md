@@ -23,9 +23,9 @@ The step from $\ce{Cl2}$ to $\ce{Cl-}$ has no $\ce{H+}$ in it, so it stays at 1.
 
 ::: example ex:fro-chlorine-in-base (Chlorine in a basic solution)
 At pH 14 one chlorine atom goes down to $\ce{Cl-}$ and gives 1.360 V. The other one goes up to $\ce{ClO-}$, and this costs 0.420 V:
-$$ \ce{Cl2 + 2 OH- -> Cl- + ClO- + H2O} \qquad E^\circ = 1.360 - 0.420 = \qty{0.940}{V}. $$
+$$ \ce{Cl2 + 2 OH- -> Cl- + ClO- + H2O} \qquad E^\circ = \qty{1.360}{} - \qty{0.420}{} = \qty{0.940}{V}. $$
 One electron passes from atom to atom. With @eq:ele-log-k
-$$ \log K = \frac{0.940}{0.05916} = 15.9, \qquad K = \qty{8e15}{}. $$
+$$ \log K = \frac{\qty{0.940}{}}{\qty{0.05916}{}} = \qty{15.9}{}, \qquad K = \qty{8e15}{}. $$
 Start with the dissolved gas in place of the gas at 1 bar, and it is $\qty{1.3e17}{}$. Either way, no chlorine is left that anybody could find.
 :::
 
@@ -39,9 +39,9 @@ $$ \ce{HClO <=> H+ + ClO-}. $$
 ::: example ex:fro-half-and-half (The pH where both are equal)
 <!-- chb:allow N007 the energies are printed in this block, from the table that it cites; the volume names no table of its own -->
 The Gibbs energies of formation are −79.9 kJ/mol for $\ce{HClO}$ and −36.8 for $\ce{ClO-}$ [@wagman1982]. So $\Delta G^\circ = \qty{43.1}{kJ/mol}$. One unit of pH is worth $RT\ln 10 = \qty{5.708}{kJ/mol}$, and
-$$ \mathrm{p}K_\mathrm{a} = \frac{43.1}{5.708} = 7.55. $$
+$$ \mathrm{p}K_\mathrm{a} = \frac{\qty{43.1}{}}{\qty{5.708}{}} = \qty{7.55}{}. $$
 At pH 7.55 there is as much acid as ion. For any other pH, the share of the acid is
-$$ \frac{1}{1 + 10^{\,\mathrm{pH} - 7.55}}. $$ {#eq:fro-share-hclo}
+$$ \frac{1}{1 + 10^{\,\mathrm{pH} - \qty{7.55}{}}}. $$ {#eq:fro-share-hclo}
 At pH 6 this is 97 percent, at pH 9 it is 3 percent.
 :::
 

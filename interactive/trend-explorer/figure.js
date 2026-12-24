@@ -21,7 +21,7 @@ chbFigure("trend-explorer", (function () {
   var NAME = {
     en: ["covalent radius (pm)", "effective nuclear charge, rules of Slater", "first ionization energy (eV)", "electron affinity (eV)",
       "electronegativity, scale of Pauling"],
-    vi: ["bán kính cộng hóa trị (pm)", "điện tích hạt nhân hiệu dụng, quy tắc Slater", "năng lượng ion hóa thứ nhất (eV)",
+    vi: ["bán kính cộng hoá trị (pm)", "điện tích hạt nhân hiệu dụng, quy tắc Slater", "năng lượng ion hoá thứ nhất (eV)",
       "ái lực electron (eV)", "độ âm điện, thang Pauling"],
   };
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 74%, var(--ink, #1a1a1a))"'; }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.78pt" height="177.27pt" viewBox="0 0 330.78 177.27">
 <!-- figure i1-02-ladder-against-balls from figs/I1/i1-02-what-keeps-them-apart.py, function ladder_against_balls; fig:cyc-ladder-against-balls -->
-<metadata id="m3-figure">{"name": "i1-02-ladder-against-balls", "source": "figs/I1/i1-02-what-keeps-them-apart.py", "function": "ladder_against_balls", "labels": ["fig:cyc-ladder-against-balls"], "sha256": "5ff3f019878d3992d1ce0f1e6a288d02d29e7e4b2853421a69e4a75e21d8dd5c", "kind": "graph", "alt": "Thirteen points, one for each salt, from rubidium iodide at 601 and 627 to lithium fluoride at 1005 and 1046 kJ/mol. They stand in a row a little above the thin line on which the estimate and the ladder would be equal."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-ladder-against-balls", "source": "figs/I1/i1-02-what-keeps-them-apart.py", "function": "ladder_against_balls", "labels": ["fig:cyc-ladder-against-balls"], "sha256": "cde21379899cce469dd62fc85e9e9224bfe7b19e79e99e11a9047246ffbb5485", "kind": "graph", "alt": "Thirteen points, one for each salt, from rubidium iodide at 601 and 627 to lithium fluoride at 1005 and 1046 kJ/mol. They stand in a row a little above the thin line on which the estimate and the ladder would be equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
