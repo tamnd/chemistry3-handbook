@@ -14,8 +14,10 @@ The acid number, p$K_\mathrm{a}$, in water at 25 °C. A smaller number means a s
 | anilinium ion | $\ce{C6H5NH3+}$ | 4.60 | [@iupac2026] |
 | acetic acid | $\ce{CH3COOH}$ | 4.76 | [@iupac2026] |
 | benzenethiol | $\ce{C6H5SH}$ | 6.62 | [@iupac2026] |
+| imidazolium ion | $\ce{C3H5N2+}$ | 6.95 | [@iupac2026] |
 | 4-nitrophenol | $\ce{O2N-C6H4-OH}$ | 7.16 | [@iupac2026] |
 | pentane-2,4-dione, C−H in the middle | $\ce{(CH3CO)2CH2}$ | 8.95 | [@iupac2026] |
+| ammonium ion | $\ce{NH4+}$ | 9.25 | [@iupac2026] |
 | phenol | $\ce{C6H5OH}$ | 9.99 | [@iupac2026] |
 | ethanethiol | $\ce{CH3CH2SH}$ | 10.61 | [@iupac2026] |
 | methylammonium ion | $\ce{CH3NH3+}$ | 10.66 | [@iupac2026] |
@@ -97,10 +99,10 @@ The numbers are those of the big sheet (@sec:the-big-sheet). The word holds the 
 | 5 | aldehyde and primary amine | imine | A, L | @sec:imi-frames |
 | 6 | ketone and secondary amine | enamine | A, L, H | @sec:imi-two-places |
 | 7 | imine and water | aldehyde | A, L | @sec:imi-back |
-| 8 | ketone and hydride | alcohol | A | Chapter 4 |
-| 9 | aldehyde and a carbon-metal reagent | alcohol | A | Chapter 4 |
-| 10 | ester and a carbon-metal reagent | tertiary alcohol | A, L, A | Chapter 4 |
-| 11 | aldehyde and ylide | alkene | A, L\* | Chapter 4 |
+| 8 | ketone and hydride | alcohol | A | @sec:gri-from-boron |
+| 9 | aldehyde and a carbon-metal reagent | alcohol | A | @sec:gri-three-kinds |
+| 10 | ester and a carbon-metal reagent | tertiary alcohol | A, L, A | @sec:gri-ester |
+| 11 | aldehyde and ylide | alkene | A, L\* | @sec:gri-four-ring |
 | 12 | anhydride and alcohol | ester | A, L | @sec:acy-ladder |
 | 13 | acid and alcohol, with acid | ester | A, L | @sec:acy-with-acid |
 | 14 | ester and hydroxide | carboxylate | A, L | @sec:acy-with-base |
@@ -125,6 +127,8 @@ An order is a summary of measurements. It holds for like cases, and the section 
 | acyl compounds react | acyl chloride, anhydride, thioester, ester, amide, carboxylate | @sec:acy-ladder |
 | a group leaves the middle | chloride, carboxylate, thiolate, alkoxide; an amide ion hardly ever | @sec:acy-who-leaves |
 | a proton leaves beside C=O | between two C=O groups; then aldehyde, ketone, ester, amide | @sec:alp-ladder |
+| a halide leaves a poor ring | fluoride; then chloride and bromide; iodide | Chapter 11 |
+| a nitrogen atom takes a proton | alkyl amine, ammonia, imidazole, pyridine, aniline, amide | Chapter 12 |
 | a partner goes to the far end | one that can fall off again and has a soft pair; carbon with lithium stays near | @sec:mic-three-questions |
 
 ## Five wrong arrows of this volume
@@ -157,6 +161,9 @@ Each sentence stands here as people say it, so none of them is true. The box in 
 |  | OH leaves as it stands. | @mis:imi-hydroxide-leaves |
 |  | Acid helps, so more acid is always better. | @mis:imi-more-acid |
 |  | Light breaks the bond between the dye and the protein. | @mis:imi-light-breaks |
+| 4 | A Grignard reagent is a free minus on carbon. | @mis:gri-free-carbanion |
+|  | One reagent has one job. | @mis:gri-one-reagent-one-job |
+|  | A hydride is a proton. | @mis:gri-hydride-is-a-proton |
 | 5 | One group goes out while the other comes in. | @mis:acy-one-arrow |
 |  | What is stable would have to go uphill. | @mis:acy-stable-is-uphill |
 |  | Each ester uses up one proton of the acid. | @mis:acy-acid-is-used-up |
@@ -184,6 +191,7 @@ The names stand in the order of the years. These are the people that this volume
 | 1872 | Charles Wurtz | published his papers on the aldol | notes of Chapter 7 |
 | 1887 | Arthur Michael | added the enolate of a diester to a C=C bond beside an ester group | @sec:mic-michael |
 | 1895 | Emil Fischer and Arthur Speier | showed how a little acid helps an acid and an alcohol to an ester | notes of Chapter 5 |
+| 1900 | Victor Grignard | made the reagent of carbon and magnesium | @sec:gri-story |
 | 1903 | Arthur Lapworth | found that an ion attacks the C=O group first | @sec:add-lapworth |
 | 1912 | Louis Camille Maillard | described how sugars and amino acids turn brown | @sec:imi-brown |
 | 1935 | William Rapson and Robert Robinson | closed a ring from a ketone and an enone | @sec:mic-three-acts |

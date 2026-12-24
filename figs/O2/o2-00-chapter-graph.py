@@ -1,4 +1,4 @@
-"""O2, How to use this book, fig:o2-chapter-graph. The fifteen chapters, what each one uses, and the three ways through them.
+"""O2, How to use this book, fig:o2-chapter-graph. The fourteen chapters, what each one uses, and the three ways through them.
 
 The uses are those of docs/plan/volumes/O2.md, Section 3.1. An arrow that follows from two others is left out: Chapter 14 uses 2 and 3 too,
 but they stand before 5 and 12. The program tests this list against the arrows that it draws."""
@@ -11,7 +11,7 @@ from chb.figlib import FULL, figure
 H = 3.45
 NAMES = {1: "four moves", 2: "addition", 3: "nitrogen", 4: "C and $\\mathrm{H^{-}}$", 5: "acyl groups", 6: "alpha carbon", 7: "aldol, Claisen", 8: "the far end",
          9: "benzene", 10: "on the ring", 11: "other ways", 12: "amines", 13: "sugars", 14: "peptides"}
-X = (1.2, 3.6, 6.0, 8.4, 10.8)
+X = (1.25, 3.99, 6.73, 9.47, 12.21)
 UP, ATTACK, BESIDE, RING = 7.85, 6.15, 4.45, 2.75
 AT = {13: (X[1], UP), 12: (X[3], UP), 14: (X[4], UP), 6: (X[1], BESIDE), 7: (X[3], BESIDE), 8: (X[4], BESIDE), 9: (X[0], RING), 10: (X[1], RING), 11: (X[2], RING)}
 AT.update({k + 1: (x, ATTACK) for k, x in enumerate(X)})
@@ -36,23 +36,17 @@ for n, used in USES.items():
 
 
 @figure("o2-00-chapter-graph", size=(FULL, H), aspect="auto", kind="map",
-        alt="Fifteen boxes with arrows. The second row has Chapters 1 to 5, one after the other. Below it Chapter 1 leads to 6, then 7 and 8, and Chapter 5 leads to 7 too. A dashed arrow goes from 3 to 7. "
-            "Above, 2 leads to 13, 3 and 5 lead to 12, and 5 and 12 lead to 14. In the lowest row 9, 10 and 11 follow each other, in brown frames. A tall box on the right is Chapter 15, and all rows lead to it. "
+        alt="Fourteen boxes with arrows. The second row has Chapters 1 to 5, one after the other. Below it Chapter 1 leads to 6, then 7 and 8, and Chapter 5 leads to 7 too. A dashed arrow goes from 3 to 7. "
+            "Above, 2 leads to 13, 3 and 5 lead to 12, and 5 and 12 lead to 14. In the lowest row 9, 10 and 11 follow each other, in brown frames. "
             "A green dot marks the way biology soon: 1, 2, 3, 5, 6, 7, 12, 13 and 14.")
 def graph(c):
     page(c, FULL, H)
-    w, h = 1.98, 0.98
-    c.rounded_rect(12.3, RING - h / 2, 13.4, UP + h / 2, 0.12, color=GREY, width=1.2, fill=tint(GREY, 0.92))
-    for k, t in enumerate(("15", "the", "second", "map")):
-        c.text((12.85, 5.9 - 0.42 * k), STRUT + (r"\textbf{15}" if t == "15" else t), gap=0)
+    w, h = 2.2, 0.98
     boxes = {n: (*p, w, h) for n, p in AT.items()}
     for a, b in ARROWS:
         link(c, boxes[a], boxes[b], colour="ink")
     for a, b in DASHED:
         link(c, boxes[a], boxes[b], colour="ink", dash="dashed")
-    for n in (14, 5, 8, 11):
-        x, y = AT[n]
-        c.arrow((x + w / 2 + 0.05, y), (12.25, y), color="muted", width=0.9)
     for n, (x, y) in AT.items():
         first = n in (9, 10, 11)
         c.rounded_rect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, 0.12, color=BROWN if first else GREY, width=1.6 if first else 0.8, fill=tint(GREEN, 0.86) if n in SOON else "white")
