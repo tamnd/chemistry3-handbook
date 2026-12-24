@@ -261,6 +261,12 @@ chbFigure("half-lives", {
 
 Name it on the figure of the text: `::: figure fig:fas-half-life {fig=p2-06-half-life width=1 interactive=half-lives}`. `chb check` reports a missing folder, a bad slider or a check that the model does not pass (K006). The names `orbit` and `projectile` are taken: chb ships them. A model that is too large for JavaScript can run the Go simulation of the volume in the page; `docs/figures.md` of chemistry3-agent says how.
 
+## The drawings on GitHub
+
+`chb` keeps each drawing in a store, under a name that is made from its program, its data, its labels, the figure library and the versions of Tectonic and matplotlib. When one of these changes, the name changes, and `chb` draws the figure again. A run on GitHub starts with an empty computer. So the workflow [figures.yml](../.github/workflows/figures.yml) keeps this store in the cache of GitHub. Each day at 13:41 UTC it draws the figures of main that are new or changed. The workflows that build the website and the books take the store, draw only what is missing, and never write it. The summary of each run says how many drawings came from the store and how many are new.
+
+Each Sunday the workflow starts with an empty store, draws all figures and compares them with the pictures in git. The run is red when a reader would see another picture, and its summary names each one. Then run `chb figs` for these figures and look at each picture before you commit it. To do the same by hand, run `gh workflow run figures.yml -f all=true`.
+
 ## The labels in Vietnamese
 
 A program keeps its English labels. The Vietnamese labels of `figs/<code>/<name>.py` are in `i18n/vi/figs/<code>/<name>.yaml`, which maps each English label to its translation. Take the terms from `i18n/vi/glossary.yaml`, and the names of elements and compounds from the rules in [languages.md](languages.md), section 5.

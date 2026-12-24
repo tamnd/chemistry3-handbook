@@ -1,0 +1,1 @@
+- Changed: The website and the books take the drawings that did not change from a store, so a release is ready sooner. Once a week all pictures are drawn again and compared with those in the repository.

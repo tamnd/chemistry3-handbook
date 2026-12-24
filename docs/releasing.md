@@ -46,14 +46,15 @@ A minor release takes these steps. So does a patch whose notes need the hand of 
    The script writes the section `## [X.Y.Z] - YYYY-MM-DD` at the top of the releases in `CHANGELOG.md`, with one heading for each kind of change, and removes the files of `changes/`. Give another day with `--date YYYY-MM-DD`. Read the section as a reader would, and correct its words in the pull request. A note that is merged to main while the pull request is open stays in `changes/`, and CI asks for it: reset the branch to main and join again, or leave the merge for after the release. Merge the pull request.
 3. When the release needs a new chb, release chemistry3-agent first. Then open a pull request that changes `agent_version` in `EDITION`, with the result of `chb check` against the new pin. Merge it.
 4. Open the books of the prerelease `draft` and look at them: the title page, a page with a figure, a page with a table. The date in its notes shows whether they have the newest text.
-5. Build the website at main with `gh workflow run site.yml`, and wait until it is green. Read the list of the moving figures in the summary of the run and the pictures in its artifact `figures`: `chb site figures` opens each of them in Chrome, in English and in Vietnamese, and moves its sliders. A fault makes the run red. Then push the tag:
+5. For a minor release, run `scripts/full-draw.sh origin/main`. It asks for a green run that drew all pictures again with the chb of this release and compared them with git ([figures.md](figures.md#the-drawings-on-github)). When there is none, it gives the command that starts one. The books of a tag `vX.Y.0` are not built without it.
+6. Build the website at main with `gh workflow run site.yml`, and wait until it is green. Read the list of the moving figures in the summary of the run and the pictures in its artifact `figures`: `chb site figures` opens each of them in Chrome, in English and in Vietnamese, and moves its sliders. A fault makes the run red. Then push the tag:
 
    ```sh
    git fetch && git tag -a vX.Y.Z -m "Chemistry 3.0 vX.Y.Z" origin/main && git push origin vX.Y.Z
    ```
 
    The workflow runs `chb release vX.Y.Z`: the checks, the books in English and in each whole translation, and the notes. The notes come from the section of `CHANGELOG.md`, the table of the volumes (pages, figures and problems), the written chapters and the open issues with the label `doubt`.
-6. Look at the release page. Check that each file is there and opens. When the workflow failed for a reason outside the text, run it again: a release on the same commit gets its files and notes replaced.
+7. Look at the release page. Check that each file is there and opens. When the workflow failed for a reason outside the text, run it again: a release on the same commit gets its files and notes replaced.
 
 **By hand.** When GitHub Actions does not work, `uv run chb release vX.Y.Z --remote server3` from a checkout of chemistry3-agent does the same work on server3 and uploads from your computer. It needs the folder `~/chemistry3/release/` there, with a file `env.sh` that puts pandoc, Tectonic, poppler and uv on PATH. That folder does not exist yet.
 
