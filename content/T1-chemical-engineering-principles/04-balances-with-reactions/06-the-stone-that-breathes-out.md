@@ -45,15 +45,15 @@ What could the works do about the stone? A balance already shows the doors. It c
 
 ## The world's cement {#sec:rxb-world-cement}
 
-In 2024 the world made about 4,000 million tonnes of cement [@usgscement2025]. Cement is not all clinker. On average perhaps 72 percent of it is, and the share differs from country to country. Then
-$$ 4000 \times 0.72 \times 0.51 = \qty{1469}{Mt} , $$
-about 1.5 thousand million tonnes of carbon dioxide, from the stone only. A data set which counts country by country has 1,490 million tonnes for this year [@andrew2026]. Our estimate was made with three numbers and one equation.
+In 2024 the world made about 4000 million tonnes of cement [@usgscement2025]. Cement is not all clinker. For the world in 2018 about 71 percent of it was [@andrew2019], and the share differs from country to country. We take this older share for 2024, too. Then
+$$ 4000 \times 0.71 \times 0.51 = \qty{1448}{Mt} , $$
+about 1.4 thousand million tonnes of carbon dioxide, from the stone only. A data set which counts country by country has 1490 million tonnes for this year [@andrew2026]. Our estimate was made with three numbers and one equation.
 
 ::: figure fig:rxb-cement-countries {fig=t1-04-cement-countries width=1}
 The carbon dioxide from the stone in 2024, for the world and for the four countries with the most cement. The upper bar is our balance with one clinker share for all, the lower bar is the published count.
 :::
 
-For the world it fits. For single countries the same clinker share can be far off, and this is where it becomes interesting (@fig:rxb-cement-countries). In @sec:rxb-cement-lab you do it for a country that you choose.
+For the world we are only 3 percent below. For single countries the same clinker share can be far off, and this is where it becomes interesting (@fig:rxb-cement-countries). In @sec:rxb-cement-lab you do it for a country that you choose.
 
 ::: figure fig:rxb-check-lime {fig=t1-04-check-lime width=1}
 Check question. One hundred tonnes of pure limestone go into a kiln. Which of the three pictures shows the lime that comes out?

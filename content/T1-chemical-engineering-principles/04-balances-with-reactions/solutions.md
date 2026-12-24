@@ -286,7 +286,7 @@ Write two lists for each case, the unknown numbers and the equations.
 :::
 
 ::: hint exr:rxb-stove-without-carbon-dioxide
-12 of the 16 parts of the mass of methane are carbon, and carbon atoms cannot stop to exist. For part (c): soot is black, and 0.75 kg of it for each kilogram of gas would fill the kitchen. Carbon monoxide you do not see and do not smell, and it kills. If the gas did not burn at all, the methane would come out, and it can explode. Carbon dioxide is the *best* thing that can happen to the carbon of a flame. For part (d) think of a fuel without carbon. For part (e): name the balance, ask where the carbon goes, and say that a flame without a way out for its gas is a danger to life, whatever the advertisement says.
+12 of the 16 parts of the mass of methane are carbon, and carbon atoms cannot stop existing. For part (c): soot is black, and 0.75 kg of it for each kilogram of gas would fill the kitchen. Carbon monoxide you do not see and do not smell, and it kills. If the gas did not burn at all, the methane would come out, and it can explode. Carbon dioxide is the *best* thing that can happen to the carbon of a flame. For part (d) think of a fuel without carbon. For part (e): name the balance, ask where the carbon goes, and say that a flame without a way out for its gas is a danger to life, whatever the advertisement says.
 :::
 
 ::: answer exr:rxb-yield-above-conversion

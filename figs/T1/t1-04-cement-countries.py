@@ -11,13 +11,13 @@ from chb.figlib import FULL, figure
 
 H = 3.6
 DATA = (("the world", 4000, 1489.7, 1), ("China", 1900, 634.9, 1), ("India", 450, 185.5, 8), ("Vietnam", 110, 48.9, 8), ("United States", 86, 37.2, 8))
-SHARE, STONE = 0.72, 0.51
+SHARE, STONE = 0.71, 0.51
 OURS = {name: cement * SHARE * STONE for name, cement, _, _ in DATA}
-assert [round(v, 1) for v in OURS.values()] == [1468.8, 697.7, 165.2, 40.4, 31.6]
+assert [round(v, 1) for v in OURS.values()] == [1448.4, 688.0, 162.9, 39.8, 31.1]
 
 
 @figure("t1-04-cement-countries", size=(FULL, H), kind="graph",
-        alt="Pairs of bars in million tonnes. The world: 1469 by our balance, 1490 published. China: 698 and 635. Below, on a scale eight times larger, India: 165 and 186, Vietnam: 40 and 49, the United States: 32 and 37.")
+        alt="Pairs of bars in million tonnes. The world: 1448 by our balance, 1490 published. China: 688 and 635. Below, on a scale eight times larger, India: 163 and 186, Vietnam: 40 and 49, the United States: 31 and 37.")
 def way(c):
     page(c, FULL, H)
     x0, k, h = 2.9, 8.6 / 1500, 0.5

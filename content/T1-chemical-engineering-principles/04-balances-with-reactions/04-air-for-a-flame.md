@@ -87,7 +87,7 @@ $$ e = 0.895\, \frac{y}{0.21 - y} . $$ {#eq:rxb-excess-from-oxygen}
 
 *From the table.* 3 percent means 14.9 percent excess, and 6 percent means 35.8 percent excess. The boiler gets *more* air today, $1.358/1.149 = 1.18$ times as much for the same gas.
 
-*Why many people say "less".* They think: the oxygen was not used, so the flame got less of it. But the flame took what it needed, 2 mol for each mole of methane, on both days. The oxygen in the chimney is what was *left over*. If more is left over, more was brought.
+*Why "less" is tempting.* The thought goes: the oxygen was not used, so the flame got less of it. But the flame took what it needed, 2 mol for each mole of methane, on both days. The oxygen in the chimney is what was *left over*. If more is left over, more was brought.
 
 *Look back.* The meter cannot tell *where* the air came in. Air that leaks into the chimney behind the flame gives the same reading, and the flame never saw it. And a meter for oxygen does not see carbon monoxide. A good number here does not say that the gas is free of it, and an alarm for carbon monoxide is another instrument.
 :::

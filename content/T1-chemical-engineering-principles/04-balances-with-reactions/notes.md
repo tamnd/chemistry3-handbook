@@ -12,7 +12,7 @@ The cement of the countries is from a yearly report of the geological survey of 
 
 ## The first dotted line? {#sec:rxb-first-line}
 
-Antoine Lavoisier kept accounts of chemistry like a merchant. For wine he put 510 pounds of water, sugar and yeast paste into the vessel in his table, and 510 pounds came out [@lavoisier1790]. The line goes round the vessel, and it goes round the gas, too (@fig:rxb-history-lavoisier-line). This was the important step. Who forgets the gas has a gap and no law.
+Antoine Lavoisier kept accounts of chemistry like a merchant. For wine he put 510 pounds of water, sugar and yeast paste into the vessel in his table, and 510 pounds came out [@lavoisier1790]. The line goes round the vessel, and it goes round the gas, too (@fig:rxb-history-lavoisier-line). This was the important step. Whoever forgets the gas has a gap and no law.
 
 ::: figure fig:rxb-history-lavoisier-line {fig=t1-04-history-lavoisier-line width=1}
 Lavoisier's account of 1790 with the dotted line of this volume, which he did not draw. The gas has to be inside the account. The drawing is ours.
@@ -23,7 +23,7 @@ His total closed, and his rows of atoms did not. At the end 2.2 pounds of oxygen
 ## A word about words
 
 ::: note {for=teachers}
-Other books and other plants use the three words in other ways. Some define selectivity as the ratio of the wanted product to an unwanted one, some count in mass or in atoms of carbon, and some say "yield" for what we call selectivity. Before you compare two numbers, ask for the fraction. For the count of @thm:rxb-count many books say "number of independent reactions", and "species" for our substances. In a table of streams learners often close the row of all molecules first. Let them do it with ammonia, and ask where the missing ones are. That moment is worth more than the rule.
+Other books and other plants use the three words in other ways. Some define selectivity as the ratio of the wanted product to an unwanted one, some count in mass or in atoms of carbon, and some say "yield" for what we call selectivity. Before you compare two numbers, ask for the fraction. For the count of @thm:rxb-count many books say "number of independent reactions", and "species" for our substances. In a table of streams the row of all molecules is easy to close by mistake. Let them do it with ammonia, and ask where the missing ones are. That moment is worth more than the rule.
 :::
 
 ## Where it goes

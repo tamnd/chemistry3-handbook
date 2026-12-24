@@ -15,4 +15,4 @@ An AI agent read the cement from the report and wrote it into `fetch.py`. No per
 
 - All numbers of the cement for 2024 are estimates of the Survey, as the letter e says, and they are rounded to two or three digits.
 - The carbon dioxide is computed, not measured. Where a country publishes its clinker, it comes from the clinker. Elsewhere it is an estimate from the cement. The author changes older years in later versions.
-- The two columns were not made for each other. A country can sell clinker or buy it, and then the gas is counted in one country and the cement in another. For Egypt, Saudi Arabia and Turkey the two numbers would need more clinker than cement.
+- The two columns were not made for each other. A country can sell clinker or buy it, and then the gas is counted in one country and the cement in another. For Egypt, Saudi Arabia and Turkey the two numbers would need more clinker than cement, and for Iran just as much or a little more.

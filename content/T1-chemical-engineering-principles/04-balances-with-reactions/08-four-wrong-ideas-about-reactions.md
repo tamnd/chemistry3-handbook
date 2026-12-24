@@ -35,7 +35,7 @@ Up to a point the sentence is right, and below this point it is a matter of life
 ::: misconception mis:rxb-smoke-weighs-nothing (Smoke has a mass)
 A car burns 40 kg of petrol on a long drive. At the end the tank is empty, and nothing lies on the road. Has the car thrown away 40 kg?
 
-It has thrown away much more, about 125 kg of carbon dioxide and more than 50 kg of steam. A gas has a mass, and each carbon atom has taken two oxygen atoms with it. What rises is not without mass. It is only lighter than the *same volume* of the cold air around it. The opening picture of this chapter is the answer for the eye, and @sec:rxb-heavier-smoke is the answer for the pencil.
+It has thrown away much more, about 125 kg of carbon dioxide and about 50 kg of steam. A gas has a mass, and each carbon atom has taken two oxygen atoms with it. What rises is not without mass. It is only lighter than the *same volume* of the cold air around it. The opening picture of this chapter is the answer for the eye, and @sec:rxb-heavier-smoke is the answer for the pencil.
 :::
 
 The first idea is close to what the two studies looked at. For the other three we found no study. We know them from the slips that these sums invite.
