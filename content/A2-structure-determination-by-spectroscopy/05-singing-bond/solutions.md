@@ -162,7 +162,7 @@ Pent-3-en-2-one, near 220 nm. Its C=O also lies lower in the infrared. The small
 :::
 
 ::: solution exr:ifr-one-hill
-1. In pent-3-en-2-one the C=C and the C=O stand side by side in a row of two. But-3-en-2-one has its band at 219, and the molecule here has one more $\ce{CH3}$ at the end of the row, so expect it near 220 or a little above. In pent-4-en-2-one a $\ce{CH2}$ stands between the two.
+1. In pent-3-en-2-one the C=C and the C=O stand side by side in a row of two. But-3-en-2-one has its band at 210 nm, and the molecule here has one more $\ce{CH3}$ at the end of the row. With two of them there, in 4-methylpent-3-en-2-one, the band is at 236 nm [@libretextsuv2026]. So expect it between the two, near 220. In pent-4-en-2-one a $\ce{CH2}$ stands between the two.
 2. In pent-3-en-2-one. The C=O belongs to a row, so the drawing with a single C-O bond gets more weight, and the spring is softer.
 3. The bottle never was pure to the last molecule: one part in a hundred with a strong band makes a small hill. Or the double bond has moved with the time, and some molecules now are cyclohexa-1,3-diene. A curve of a fresh bottle of the same maker tells the two apart. You need the strength of the band to say how much it is.
 :::

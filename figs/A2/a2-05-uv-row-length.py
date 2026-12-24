@@ -7,7 +7,7 @@ from chb.figlib import figure
 H = 3.1
 E = lambda nm: 119627 / nm
 METHYL = ((4, 309.7), (5, 341.7), (6, 370.7), (7, 396.9))
-OTHERS = ((2, 217, "buta-1,3-diene"), (3, 258, "hexa-1,3,5-triene"), (4, 290, ""), (11, 451, "$\\beta$-carotene"))
+OTHERS = ((2, 217, "buta-1,3-diene"), (3, 258, "hexa-1,3,5-triene"), (4, 304, ""), (11, 451, "$\\beta$-carotene"))
 SLOPE, FOOT = np.polyfit([1 / n for n, _ in METHYL], [E(w) for _, w in METHYL], 1)
 assert (round(SLOPE, 1), round(FOOT, 1)) == (788.7, 190.4)
 

@@ -1,0 +1,1 @@
+- Changed: Chapter 5 of A2 no longer rests on a textbook whose publisher does not allow this use. But-3-en-2-one now stands at 210 nm and octa-1,3,5,7-tetraene at 304 nm.

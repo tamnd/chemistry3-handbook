@@ -38,21 +38,21 @@ The part of a molecule that takes up ultraviolet or visible light is its **chrom
 | --- | --- | --- |
 | ethene | 1 | 171 nm |
 | buta-1,3-diene | 2 | 217 nm |
-| but-3-en-2-one | 2, one of them C=O | 219 nm |
+| but-3-en-2-one | 2, one of them C=O | 210 nm |
 | hexa-1,3,5-triene | 3 | 258 nm |
-| octa-1,3,5,7-tetraene | 4 | 290 nm |
+| octa-1,3,5,7-tetraene | 4 | 304 nm |
 | β-carotene | 11 | 451 nm |
 
-Table: The place of the strong band, from [@mcmurry2023i], for ethene from [@conjugated2019] and for β-carotene from [@omlccarotene2026].
+Table: The place of the strong band, for ethene from [@conjugated2019], for the chains with two and three double bonds from [@libretextsuv2026], for but-3-en-2-one in alcohol from [@pubchem2026], for the chain with four from [@wikipediaconjugated2026] and for β-carotene from [@omlccarotene2026].
 
 ::: figure fig:ifr-uv-row-length {fig=a2-05-uv-row-length width=1}
-The energy of the packet against one divided by the number of double bonds in the row. The chains with a methyl group at each end lie on a line, as @eq:cjg-row says. The numbers are those of O1 Chapter 11 [@christensen2008; @mcmurry2023i; @omlccarotene2026].
+The energy of the packet against one divided by the number of double bonds in the row. The chains with a methyl group at each end lie on a line, as @eq:cjg-row says. The numbers are those of O1 Chapter 11 [@christensen2008; @libretextsuv2026; @wikipediaconjugated2026; @omlccarotene2026].
 :::
 
 You read such a spectrum with three questions, and they are short.
 
 1. *Is there a band above 200 nm at all?* If not, no long row is there, and no benzene ring.
-2. *Where does the last band lie?* The further to the right, the longer the row. At 220 nm the row is two long, near 290 nm four, and from 400 nm on you see a colour.
+2. *Where does the last band lie?* The further to the right, the longer the row. At 220 nm the row is two long, near 300 nm four, and from 400 nm on you see a colour.
 3. *How strong is it?* This needs the amount in the light and the path, and the law from P2 (@def:sol-absorbance). A strong band is a row or a ring. Weak bands can have other reasons.
 
 The curve is drawn the other way round from the infrared. The absorbance goes *up*, so a band is a hill. The axis has nanometres, and they grow from left to right. And there are no needles. A liquid has one or two wide hills and not twenty, because a molecule can swing in many ways while the electron jumps, and all these steps lie close together.
@@ -61,7 +61,7 @@ The curve is drawn the other way round from the infrared. The absorbance goes *u
 
 Cyclohexa-1,3-diene and cyclohexa-1,4-diene have the same formula, $\ce{C6H8}$, the same ring and two double bonds each. Their masses are the same, and their infrared spectra both show C=C and C-H on a double bond. But in the first the double bonds are neighbours in a row, and in the second a $\ce{CH2}$ stands on each side between them.
 
-The first has a strong band at 256 nm [@mcmurry2023i]. The second has two double bonds that do not know of each other, and each needs light below 200 nm, as in ethene (@fig:ifr-uv-two-curves). One look, and one of the two is struck out.
+The first has a strong band at 256 nm in hexane [@kaliappanuv2026]. The second has two double bonds that do not know of each other, and each needs light below 200 nm, as in ethene (@fig:ifr-uv-two-curves). One look, and one of the two is struck out.
 
 ::: figure fig:ifr-uv-two-curves {fig=a2-05-uv-two-curves width=1}
 Two isomers in ultraviolet light. Only the row makes a hill in the part that the instrument sees. The place of the hill at 256 nm is measured, and the shapes are invented for this page.
