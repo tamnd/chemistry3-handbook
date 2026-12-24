@@ -1,0 +1,11 @@
+key: bionumbersribosomes2026
+type: web
+title: "Cell Biology by the Numbers: How many ribosomes are in a cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/how-many-ribosomes-are-in-a-cell/
+accessed: 2026-12-24
+open: true
+note: "Mass of a ribosome 2.7 million g/mol; about 20 amino acids in a second at fast growth; 72,000 ribosomes at a doubling time of 24 minutes."
+uses:
+  B1/01: "Mass, number and speed of the ribosomes."

@@ -1,0 +1,11 @@
+key: wikipediadisulfide2026
+type: web
+title: "Disulfide"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Disulfide"
+accessed: 2026-12-24
+open: true
+note: "The length of the S-S bond, about 2.05 Å, and its strength, about 60 kcal/mol or 251 kJ/mol."
+uses:
+  B1/04: "Length and strength of the bridge."
