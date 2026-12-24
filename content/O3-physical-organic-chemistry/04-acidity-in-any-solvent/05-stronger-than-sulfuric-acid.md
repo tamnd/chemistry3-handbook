@@ -52,7 +52,7 @@ The first dyes were anilines with groups that pull electrons and so make them po
 ## What the scale shows {#sec:sup-read-h-zero}
 
 ::: figure fig:sup-h-scale {fig=o3-04-h-zero-scale width=1}
-From the pH of thin acids down to the strongest ones. The values are for pure liquids at room temperature and come from a general article [@wikipediahammettacidity2026].
+From the pH of thin acids down to the strongest ones. The values are for pure liquids at room temperature, each of which burns skin and eyes [@pubchem2026], and come from a general article [@wikipediahammettacidity2026].
 :::
 
 Pure trifluoroacetic acid has −2.7, pure methanesulfonic acid has −7.9 and pure sulfuric acid −11.9. (All of them burn skin and eyes severely [@pubchem2026].) That is where the ruler of the old laboratories ended.

@@ -18,7 +18,7 @@ In this equation the proton has no partner. In water it always has a partner (@s
 What it costs to take a proton away, in water and in the gas, on one scale. The bars for water are the Gibbs energies that belong to the p$K_\mathrm{a}$. In the gas even hydrogen iodide pays 1315 kJ/mol.
 :::
 
-In water the proton of methanol costs $15.5 \times 5.71 = 88$ kJ/mol. In the gas it costs 1597 ± 8 kJ/mol. That is about four times as much as breaking the bond of HCl into two atoms. It is clear now why a gas of HCl is a gas of whole molecules and no acid at all. If you insisted on a p$K_\mathrm{a}$ for methanol in the vacuum, it would be about 276. Nobody writes such numbers, and so the gas has a ladder in kJ/mol.
+In water the proton of methanol costs $15.5 \times 5.71 = 88$ kJ/mol. In the gas it costs 1597 ± 8 kJ/mol. That is about four times as much as breaking the bond of HCl into two atoms. It is clear now why a gas of HCl is a gas of whole molecules and no acid at all. If you insisted on a p$K_\mathrm{a}$ for methanol in the vacuum, you would need the Gibbs energy of this step, 1573 kJ/mol (@sec:sup-cycle uses it), and it would be about 276. Nobody writes such numbers, and so the gas has a ladder in kJ/mol.
 
 | Acid | $\Delta H_\mathrm{acid}$, kJ/mol | Acid | $\Delta H_\mathrm{acid}$, kJ/mol |
 | ------------------------ | ------------ | ------------------------ | ------------ |

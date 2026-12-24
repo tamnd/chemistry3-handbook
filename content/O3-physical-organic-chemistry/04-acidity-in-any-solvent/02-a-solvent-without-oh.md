@@ -81,7 +81,7 @@ One acid at a time. On the left you see what stays when the proton is gone, for 
 
 For a chemist this is daily bread. You have an acid HA, and you want its anion. Which base is strong enough to make it? The rule is the one of O1 (@eq:whe-k): the base must come from an acid with a *higher* number. Each unit is a factor of ten. New is one condition only. Both numbers must come from the liquid in the flask.
 
-Take acetone. It has a C−H bond beside its C=O group, and Chapter 6 of O2 needed the anion that is left when this proton goes. (Acetone catches fire easily.) Is methoxide a good base for it?
+Take acetone. It has a C−H bond beside its C=O group, and Chapter 6 of O2 needed the anion that is left when this proton goes. (Acetone catches fire easily [@pubchem2026].) Is methoxide a good base for it?
 
 - *In water,* acetone has 19.3 and methanol 15.5. So $K = 10^{15.5-19.3} = 10^{-3.8}$. One molecule in 6300: a bad deal.
 - *In DMSO,* acetone has 26.5 and methanol 29.0. So $K = 10^{29.0-26.5} = 10^{2.5}$, or 320. Nearly all of the acetone gives its proton away.
@@ -100,7 +100,7 @@ The first number is from DMSO, and the second is from water. The sum is like tak
 
 ## The left end of the DMSO window {#sec:sup-left-end}
 
-DMSO takes a proton a little less willingly than water does. So its left wall is thinner, and three acids that look equal in water step apart: hydrogen bromide has 0.9, methanesulfonic acid 1.6 and hydrogen chloride 1.8 [@reich2024]. So here is a value for HCl that is *measured* and not guessed. But it is one for DMSO. In water nobody will ever see it.
+DMSO takes a proton about as willingly as water does, so the wall stands at nearly the same place. But the acids have moved. Their anions have lost the hydrogen bonds of water, so the acids are weaker here, and three that look equal in water now stand on the near side of the wall: hydrogen bromide has 0.9, methanesulfonic acid 1.6 and hydrogen chloride 1.8 [@reich2024]. (Methanesulfonic acid burns skin and eyes severely [@pubchem2026].) So here is a value for HCl that is *measured* and not guessed. But it is one for DMSO. In water nobody will ever see it.
 
 ::: figure fig:sup-check-mixed {fig=o3-04-check-mixed-tables width=1}
 Four sums from four notebooks, for @chk:sup-dmso. Which of them may stay?
