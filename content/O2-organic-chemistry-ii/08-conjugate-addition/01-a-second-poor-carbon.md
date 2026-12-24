@@ -70,7 +70,7 @@ Four molecules for @chk:mic-doors. Look for a C=C beside a C=O.
 
 ::: check chk:mic-doors
 1. Mark all poor carbon atoms in the four molecules of @fig:mic-check-doors. Which molecule has only one?
-2. Draw the three drawings of but-3-en-2-one, $\ce{CH2=CH-CO-CH3}$, with the arrows between them.
+2. Draw the three drawings of *but-3-en-2-one*, $\ce{CH2=CH-CO-CH3}$, with the arrows between them. (It is the smallest enone, and on paper it is harmless. In a bottle its vapour is a poison that burns the eyes and the lungs.)
 3. Why does the plus never stand on the alpha carbon?
 4. A dienal has the row $\ce{CH2=CH-CH=CH-CHO}$. On which carbon atoms can the plus stand? Which rule do you see?
 5. The far carbon has a plus of a few hundredths and the near one has much more. A friend says: "So the partner always goes to the near one." Which question has he not asked?

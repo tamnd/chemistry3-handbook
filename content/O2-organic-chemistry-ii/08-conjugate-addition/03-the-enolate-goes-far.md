@@ -12,7 +12,7 @@ In 1887 Arthur Michael, a chemist from Buffalo in the state of New York, wrote a
 The enolate of diethyl propanedioate and but-3-en-2-one. Move H, move E, and a proton. The carbon atoms of the giver are orange and those of the taker are blue.
 :::
 
-Read @fig:mic-michael from the left. The molecule on the blue side is *but-3-en-2-one*, the smallest enone. Its vapour is a poison and burns the eyes and the lungs. In this book it is a drawing and stays one.
+Read @fig:mic-michael from the left. The molecule on the blue side is *but-3-en-2-one*, the smallest enone. You know its hazard from the first section: a poison that burns the eyes and the lungs. In this book it is a drawing and stays one.
 
 1. *Move H.* The base takes a proton from the $\ce{CH2}$ between the two C=O groups. The enolate is there, almost to the last molecule.
 2. *Move E.* The pair of the enolate reaches out to the far end of the enone. The pair of the C=C moves over and makes a new enolate, that of a ketone.
@@ -36,7 +36,7 @@ A new enolate of the diester is left, and it goes to the next enone. So the base
 *Check.* Compare it with the Claisen (@ex:ald-last-step). There the last proton stayed on the base, and one ethoxide was used up for each molecule. Here the last frame *makes* the giver of the next round. The two last steps look alike, and one of them costs a full amount of base and the other one nothing.
 :::
 
-This is why the givers of this reaction are often molecules with a $\ce{CH2}$ between two C=O groups (@mod:alp-between-two). They become enolates with a mild base, they can come and go, and they do not attack each other. The enolate of a simple ketone can do it too. But it is a strong base, it likes the near door as well, and it has other things in mind, for instance an aldol. Chemists often let it go in as an enamine, which is milder (Chapter 12).
+This is why the givers of this reaction are often molecules with a $\ce{CH2}$ between two C=O groups (@mod:alp-between-two). They become enolates with a mild base, they can come and go, and they do not attack each other. The enolate of a simple ketone can do it too. But it is a strong base, it goes to the near door as well, and it can do other things, for instance an aldol. Chemists often let it go in as an enamine, which is milder (Chapter 12).
 
 ## The pattern one and five {#sec:mic-one-five}
 
