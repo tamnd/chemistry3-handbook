@@ -26,7 +26,7 @@ How much overpotential do you need for 10 mA/cm² on four metals with the exchan
 Tafel lines with the same slope and three exchange currents. Read the figure along a horizontal line: for the same push the currents differ by powers of ten. Read it along a vertical line: for the same current the pushes differ by tenths of a volt. Computed.
 :::
 
-This is the sentence to take home from @fig:btv-same-gas-other-metal. *A power of ten in the exchange current costs only a tenth of a volt.* If you look at volts, the metals look alike. If you look at currents at one voltage, they are worlds apart.
+This is the sentence to take home from @fig:btv-same-gas-other-metal. *A power of ten in the exchange current costs only a tenth of a volt.* If you look at volts, the metals look alike. If you look at currents at one voltage, they differ by factors of thousands and millions.
 
 ## The ladder of exchange currents {#sec:btv-ladder}
 

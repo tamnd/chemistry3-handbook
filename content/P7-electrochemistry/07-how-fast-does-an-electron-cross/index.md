@@ -14,7 +14,7 @@ The dots of @fig:btv-opening-fuel-cell-curve come from a test of ten fuel cells,
 
 A straight line against powers of ten means that equal steps of voltage *multiply* the current. So something at the border of metal and water does not add. It multiplies. What is so sensitive?
 
-You have met one thing in chemistry that behaves like this. If you warm a reaction by a few degrees, it can run twice as fast, because a hill of energy stands in the way and only the lucky ones get over it. In this chapter a voltage moves the hill.
+You have met one thing in chemistry that behaves like this. If you warm a reaction by a few degrees, it can run twice as fast, because a hill of energy stands in the way and only a few meetings have enough energy to get over it. In this chapter a voltage moves the hill.
 
 ## Goals
 

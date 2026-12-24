@@ -35,7 +35,7 @@ At each end something waits (@fig:btv-what-spoils-a-line).
 
 *At the left end* it is the way back. Closer to rest than about 80 mV the other crowd counts, and the points fall away from the line. You can see this in @fig:btv-tafel-line.
 
-*At the right end* it is a resistance. The meter does not touch the surface itself. Between the surface and the second wire there is liquid, and the current needs voltage there too. This part grows in proportion to $j$, and on an axis with powers of ten a proportional part turns up at the end like a ski. With 5 ohm cm² of liquid, 1 mA/cm² costs 5 mV and 10 mA/cm² costs 50 mV. The slope over this last factor of ten is then 163 mV in place of 118, and a person who does not know it reports $\alpha = 0.36$.
+*At the right end* it is a resistance. The meter does not touch the surface itself. Between the surface and the second wire there is liquid, and the current needs voltage there too. This part grows in proportion to $j$, and on an axis with powers of ten a proportional part bends the right end up. With 5 ohm cm² of liquid, 1 mA/cm² costs 5 mV and 10 mA/cm² costs 50 mV. The slope over this last factor of ten is then 163 mV in place of 118, and a person who does not know it reports $\alpha = 0.36$.
 
 There is a way to see the resistance. Do not draw one line through all points. Take the slope of each short step from point to point. For a pure Tafel line all these slopes are equal. With a resistance $R$ they grow in proportion to the current:
 $$ \frac{\Delta|\eta|}{\Delta\lg|j|} \approx b + 2.303\,R\,|j|. $$ {#eq:btv-local-slope}
@@ -72,7 +72,7 @@ The fit gives $b = \qty{82}{mV}$ at about 70 °C. What $\alpha$ is this?
 
 *The ratio.* $\alpha = 68.1/82 = 0.83$.
 
-*How sure is it?* The way down of the load alone gives 86 mV and the way up 77 mV. So we say 82 ± 5 mV, and $\alpha$ between 0.78 and 0.88.
+*How sure is it?* The way down of the load gives 86 mV and the way up 77 mV. So we say 82 ± 5 mV, and $\alpha$ between 0.78 and 0.88.
 
 *Does the fit know anything about rest?* Go back along the line to 1.2 V, close to where a cell with hydrogen and air should stand at rest. You arrive at about 4 µA/cm². But the real cell showed only 0.95 V with no current. So the line goes through a region where the cell does something else, and this "$j_0$" is a number for comparing cells, not the traffic at rest.
 :::
@@ -81,10 +81,10 @@ An $\alpha$ of 0.83 for a reaction with four electrons cannot be the place of a 
 
 ## The same slope, two stories {#sec:btv-two-stories}
 
-Hydrogen shows it best. From two hydrogen ions and two electrons comes one molecule, and it does not happen in one step. Three steps are possible at a metal in acid [@quaino2014]:
-$$ \ce{H+ + e- -> H}\,(\text{on the metal}), $$ {#eq:btv-volmer}
-$$ \ce{H}\,(\text{on the metal}) + \ce{H+ + e- -> H2}, $$ {#eq:btv-heyrovsky}
-$$ 2\,\ce{H}\,(\text{on the metal}) \ce{-> H2}. $$ {#eq:btv-recombination}
+Hydrogen shows it best. From two hydrogen ions and two electrons comes one molecule, and it does not happen in one step. Three steps are possible at a metal in acid [@quaino2014]. In these lines H is an atom that sits on the metal:
+$$ \ce{H+ + e- -> H}, $$ {#eq:btv-volmer}
+$$ \ce{H + H+ + e- -> H2}, $$ {#eq:btv-heyrovsky}
+$$ \ce{2H -> H2}. $$ {#eq:btv-recombination}
 Each way to H₂ begins with the first step, and then takes the second or the third. One of them is the slowest and holds up the others. Which slope do we see?
 
 *The first step is slow.* Then we have one electron and one hill: 118 mV for $\alpha = 0.5$.
@@ -101,7 +101,7 @@ Four stories for the same gas and the slope that each gives at 25 °C, with $\al
 
 So a slope can *exclude* a story. If you find 118 mV, the last row of @fig:btv-two-slopes-two-stories is out. But a slope cannot *choose* one. Two stories give the same 118 mV, and only another kind of experiment can tell them apart: one that counts the H on the metal, for example.
 
-The number that you compute from a slope with @eq:btv-tafel is therefore called the *apparent* transfer coefficient. For one step with one electron it is the $\alpha$ of the hill. For all other reactions it is a slope in other clothes, and it may be larger than one.
+The number that you compute from a slope with @eq:btv-tafel is therefore called the *apparent* transfer coefficient. For one step with one electron it is the $\alpha$ of the hill. For all other reactions it is only another way to write the slope, and it may be larger than one.
 
 ::: check chk:reading-a-logarithm
 1. At 60 °C an oxidation has a Tafel slope of 132 mV. What is $1-\alpha$?

@@ -93,10 +93,10 @@ $R_\ell$ is the resistance of the vinegar between the strips. We expect that the
 5. Now use the group of 33 ohm as a test. Start from the reading at 50 ohm and compute with your two numbers what $U$ should be at 33 ohm. Compare.
 
 ::: figure fig:btv-lab-two-axes {fig=p7-07-lab-two-axes width=1}
-The forecast for the seven groups. It is computed from invented inputs: 0.90 V at 1 µA, 120 mV for a factor of ten, and 30 ohm in the vinegar. Left: a normal axis. Right: an axis with powers of ten, with the line that the electrodes alone would give.
+The forecast for the seven groups. It is computed from invented inputs: 0.90 V at 1 µA, 120 mV for a factor of ten, and 30 ohm in the vinegar. Left: a normal axis. Right: an axis with powers of ten, with the line that the electrodes would give without the vinegar.
 :::
 
-We expect currents from 1 to 9 mA, if the surfaces are like the invented ones. Your strips will have other numbers. What should be the same is the *shape*: on the left a curve that starts steep and gets flatter, on the right a curve that starts flatter and gets steeper. One of them alone would tell you only half.
+We expect currents from 1 to 9 mA, if the surfaces are like the invented ones. Your strips will have other numbers. What should be the same is the *shape*: on the left a curve that starts steep and gets flatter, on the right a curve that starts flatter and gets steeper. Each of them tells you only half.
 
 You have reached the goal when you can say, with your own numbers, which part of the fall from 500 to 20 ohm belongs to the surfaces and which to the vinegar.
 

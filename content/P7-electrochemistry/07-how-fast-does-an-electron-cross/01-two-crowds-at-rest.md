@@ -16,7 +16,7 @@ A silver strip at rest, in three views. You see a strip that does not change. Th
 
 Think of a bridge between two halves of a city. In the evening each half has as many people as in the morning. Did nobody use the bridge? You cannot conclude that. A thousand people may have crossed in each direction, or four. The two bridges look the same to the person who counts heads at the end of the day.
 
-How could you see the traffic itself? Mark one of the crowds. Suppose that the atoms of the strip are of a kind that you can recognise later, and the ions in the water are not. If the border is dead, the marks stay in the strip for ever. If there is traffic, marks turn up in the water, and the meter still says zero (@fig:btv-labelled-silver). Radioactive atoms are such marks. An experiment with them belongs to a laboratory that is made for it, and we use it here only as a thought.
+How could you see the traffic itself? Mark one of the crowds. Suppose that the atoms of the strip are of a kind that you can recognise later, and the ions in the water are not. If the border is dead, the marks stay in the strip. If there is traffic, marks turn up in the water, and the meter still says zero (@fig:btv-labelled-silver). Radioactive atoms are such marks. An experiment with them belongs to a laboratory that is made for it, and we use it here only as a thought.
 
 ::: figure fig:btv-labelled-silver {fig=p7-07-labelled-silver width=1}
 A thought experiment. Left: all marked atoms are in the metal. Right: later, some marks are in the water, and as many plain ones have taken their places. Nothing else has changed. A drawing without a scale.
