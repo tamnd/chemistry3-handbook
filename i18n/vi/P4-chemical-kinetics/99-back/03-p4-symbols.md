@@ -44,7 +44,7 @@ Trong tập này, số thứ cần đặt tên nhiều hơn số chữ cái. Cá
 | | tốc độ ánh sáng | Chương 13 |
 | $d$ | đường kính của một phân tử, hoặc khoảng cách của hai phân tử gặp nhau | Chương 7 |
 | | chiều dài từ bộ trộn đến cảm biến | Chương 13 |
-| $D$ | hiệu của hai chất tham gia lúc đầu | Chương 2 |
+| $D$ | hiệu nồng độ của hai chất tham gia lúc đầu | Chương 2 |
 | | hệ số khuếch tán | Chương 12 |
 | $E$ | một năng lượng, có chỉ số | từ Chương 5 trở đi |
 | | giá trị của tín hiệu lúc cuối | Chương 3 |
