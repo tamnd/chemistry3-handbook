@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t1-11-equal-ratios from figs/T1/t1-11-equal-ratios.py, function way; fig:wfs-equal-ratios -->
-<metadata id="m3-figure">{"name": "t1-11-equal-ratios", "source": "figs/T1/t1-11-equal-ratios.py", "function": "way", "labels": ["fig:wfs-equal-ratios"], "sha256": "68423f2fc2850b683dd295b24b77ed71b46dba6e070fc94585e03692c8e8c72f", "kind": "graph", "alt": "A graph with a scale of factors of ten, from 1000 down to 0.1 mol, over 120 rounds. The error of the reactants is a steep straight line from 351 mol. It falls to a tenth in 9 rounds. The error of the argon is a flat straight line from 39 mol. It falls to a tenth in 91 rounds. The two lines cross near round 10."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-equal-ratios", "source": "figs/T1/t1-11-equal-ratios.py", "function": "way", "labels": ["fig:wfs-equal-ratios"], "sha256": "56e0c1052763f43a9916ca396d30eae67a0c871256eabde6035dbbcff55d3daa", "kind": "graph", "alt": "A graph with a scale of factors of ten, from 1000 down to 0.1 mol, over 120 rounds. The error of the reactants is a steep straight line from 351 mol. It falls to a tenth in 9 rounds. The error of the argon is a flat straight line from 39 mol. It falls to a tenth in 91 rounds. The two lines cross near round 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

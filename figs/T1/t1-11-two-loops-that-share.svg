@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t1-11-two-loops-that-share from figs/T1/t1-11-two-loops-that-share.py, function way; fig:wfs-two-loops-that-share -->
-<metadata id="m3-figure">{"name": "t1-11-two-loops-that-share", "source": "figs/T1/t1-11-two-loops-that-share.py", "function": "way", "labels": ["fig:wfs-two-loops-that-share"], "sha256": "dae4d8f64c872a1f11c9acae134e5b656a3141572487cbdbf58642a77f483a3e", "kind": "drawing", "alt": "Four boxes. A thick arrow b runs down from box 1 to box 2 in the middle. From box 2 one way goes left through box 3 back to box 1, with the arrows c and a. The other way goes right through box 4 back to box 1, with the arrows d and e. A pair of scissors stands at b. Beside it: left loop a, b, c; right loop b, d, e; b stands in both lists."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-two-loops-that-share", "source": "figs/T1/t1-11-two-loops-that-share.py", "function": "way", "labels": ["fig:wfs-two-loops-that-share"], "sha256": "52fab7676b74de7ab57d7a92430658c5be31d3d964e5c92d12a0df1857d8d58c", "kind": "drawing", "alt": "Four boxes. A thick arrow b runs down from box 1 to box 2 in the middle. From box 2 one way goes left through box 3 back to box 1, with the arrows c and a. The other way goes right through box 4 back to box 1, with the arrows d and e. A pair of scissors stands at b. Beside it: left loop a, b, c; right loop b, d, e; b stands in both lists."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

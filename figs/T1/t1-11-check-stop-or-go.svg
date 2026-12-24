@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t1-11-check-stop-or-go from figs/T1/t1-11-check-stop-or-go.py, function way; fig:wfs-check-stop-or-go -->
-<metadata id="m3-figure">{"name": "t1-11-check-stop-or-go", "source": "figs/T1/t1-11-check-stop-or-go.py", "function": "way", "labels": ["fig:wfs-check-stop-or-go"], "sha256": "3519d7a5aae693ddbb3cf5ab86acb8e502f97958cc942dab42092acbef91d53e", "kind": "drawing", "alt": "Three cards, each with the recycle in mol of the last three rounds and with the account of the large line. A: 118.2, 118.9, 119.5, and 50.0 in, 49.4 out. B: 71.2, 72.0, 72.08, and 50.0 in, 49.9 out. C: 83.0, 83.0, 83.0, and 50.0 in, 47.0 out."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-check-stop-or-go", "source": "figs/T1/t1-11-check-stop-or-go.py", "function": "way", "labels": ["fig:wfs-check-stop-or-go"], "sha256": "4b54b84941e607ebe8e5b8653a363a37d2d11783d38635ecef771b642b9a46da", "kind": "drawing", "alt": "Three cards, each with the recycle in mol of the last three rounds and with the account of the large line. A: 118.2, 118.9, 119.5, and 50.0 in, 49.4 out. B: 71.2, 72.0, 72.08, and 50.0 in, 49.9 out. C: 83.0, 83.0, 83.0, and 50.0 in, 47.0 out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

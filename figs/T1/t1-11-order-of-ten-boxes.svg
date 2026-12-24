@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure t1-11-order-of-ten-boxes from figs/T1/t1-11-order-of-ten-boxes.py, function way; fig:wfs-order-of-ten-boxes -->
-<metadata id="m3-figure">{"name": "t1-11-order-of-ten-boxes", "source": "figs/T1/t1-11-order-of-ten-boxes.py", "function": "way", "labels": ["fig:wfs-order-of-ten-boxes"], "sha256": "0eb8b55b9b8c55f6110076febb17f7bab92bfa5b26e148c3ff0ec0000ff1e5ac", "kind": "drawing", "alt": "The ten boxes of the mill. Upper row: A shred, B soak, C sieve, D thicken, E blend. Lower row from right to left: F spread, G press, I dry, J wind, with H tank below F and G. A band lies round B, C and D, and another one round F, G and H. The turns are: A 1, the band of B, C and D 2, E 3, the band of F, G and H 4, I 5, J 6."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-order-of-ten-boxes", "source": "figs/T1/t1-11-order-of-ten-boxes.py", "function": "way", "labels": ["fig:wfs-order-of-ten-boxes"], "sha256": "bed75692e9d4c8fe39a63e83a7ec44aa1083cac1a2b2cbb8da254896fbaf6ec8", "kind": "drawing", "alt": "The ten boxes of the mill. Upper row: A shred, B soak, C sieve, D thicken, E blend. Lower row from right to left: F spread, G press, I dry, J wind, with H tank below F and G. A band lies round B, C and D, and another one round F, G and H. The turns are: A 1, the band of B, C and D 2, E 3, the band of F, G and H 4, I 5, J 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

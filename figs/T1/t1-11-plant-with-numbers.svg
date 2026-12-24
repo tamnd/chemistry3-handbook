@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure t1-11-plant-with-numbers from figs/T1/t1-11-plant-with-numbers.py, function way; fig:wfs-plant-with-numbers -->
-<metadata id="m3-figure">{"name": "t1-11-plant-with-numbers", "source": "figs/T1/t1-11-plant-with-numbers.py", "function": "way", "labels": ["fig:wfs-plant-with-numbers"], "sha256": "de0a051b4da14d6392251177da0436c3266ea9b3489d8ef6560c0a7ff9ebcb96", "kind": "drawing", "alt": "The ammonia loop with the total of each stream in mol: 100 fresh gas with 1 percent of argon, 490 into the reactor, 445 behind it, 45 mol of ammonia, 400 before the split, 10 in the purge, 390 in the recycle. A wavy arrow takes 2066 kJ of heat out of the reactor. In the reactor a fifth reacts, and at the split 1 part of 40 leaves."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-plant-with-numbers", "source": "figs/T1/t1-11-plant-with-numbers.py", "function": "way", "labels": ["fig:wfs-plant-with-numbers"], "sha256": "369f48d5d83e58c82b7e5828e0d231f902f20ee8e93bbb8ab828d949ba1ce21c", "kind": "drawing", "alt": "The ammonia loop with the total of each stream in mol: 100 fresh gas with 1 percent of argon, 490 into the reactor, 445 behind it, 45 mol of ammonia, 400 before the split, 10 in the purge, 390 in the recycle. A wavy arrow takes 2066 kJ of heat out of the reactor. In the reactor a fifth reacts, and at the split 1 part of 40 leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

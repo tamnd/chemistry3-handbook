@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t1-11-jump-along-the-line from figs/T1/t1-11-jump-along-the-line.py, function way; fig:wfs-jump-along-the-line -->
-<metadata id="m3-figure">{"name": "t1-11-jump-along-the-line", "source": "figs/T1/t1-11-jump-along-the-line.py", "function": "way", "labels": ["fig:wfs-jump-along-the-line"], "sha256": "55e61604b60971b179511509e3286f9a8ad632cba5ef65e8090752fcf6020cb8", "kind": "graph", "alt": "The same axes. The first two rounds are drawn as two stairs, and their upper corners are two points: guess 0 came back as 77.2, and guess 77.2 came back as 137.5. A dashed line through the two points runs on to the crossing with the line of equal numbers at 351 mol. An arrow along it is called the jump."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-jump-along-the-line", "source": "figs/T1/t1-11-jump-along-the-line.py", "function": "way", "labels": ["fig:wfs-jump-along-the-line"], "sha256": "6100a419efa54fd5a0076e273ffe7daf6dd57cac43d3d1b365357e1ba0e03753", "kind": "graph", "alt": "The same axes. The first two rounds are drawn as two stairs, and their upper corners are two points: guess 0 came back as 77.2, and guess 77.2 came back as 137.5. A dashed line through the two points runs on to the crossing with the line of equal numbers at 351 mol. An arrow along it is called the jump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

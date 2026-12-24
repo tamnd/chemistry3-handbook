@@ -41,7 +41,7 @@ Each number of the plant is made one tenth larger, and the bars show what the am
 :::
 
 | One tenth more of | Ammonia, percent | Recycle, percent | Argon before the reactor, percent |
-| ------------------------- | ---: | ---: | ---: |
+| -------------------------- | --------: | --------: | -------------: |
 | fresh gas | +10.0 | +10.0 | 0 |
 | the share that reacts in one pass | +1.0 | $-9.4$ | +8.1 |
 | the share that leaves at the split | $-0.9$ | $-2.0$ | $-7.6$ |
@@ -86,7 +86,7 @@ And if you have no idea where to begin? Then begin at the large line, as always.
 *Go round four times.* For each suspect find the value that gives 43.0 mol, and write down what else would be seen:
 
 | If it was | The number must be | Recycle, mol | Purge, mol | Argon before the reactor, percent |
-| ----------------- | ------------------- | ---: | ---: | ---: |
+| ---------------- | ------------------ | --------: | --------: | ---------------: |
 | the feed | 95.6 mol and not 100 | 373 | 9.6 | 8.2 |
 | the share of one pass | 14.2 percent and not 20 | 546 | 14.0 | 6.2 |
 | the share that leaves | 3.8 percent and not 2.5 | 356 | 14.0 | 5.8 |

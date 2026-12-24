@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.49pt" height="254.65pt" viewBox="0 0 372.49 254.65">
 <!-- figure t1-11-jump-that-misses from figs/T1/t1-11-jump-that-misses.py, function way; fig:wfs-jump-that-misses -->
-<metadata id="m3-figure">{"name": "t1-11-jump-that-misses", "source": "figs/T1/t1-11-jump-that-misses.py", "function": "way", "labels": ["fig:wfs-jump-that-misses"], "sha256": "ca5a878fc1ad8a8309b6938deba5fa49a4c1938b277368e3119407c7bfc64bf6", "kind": "graph", "alt": "Two panels. On the left the whole picture: the plant's line is slightly bent, and the dashed line through the first two points crosses the line of equal numbers at 372.5 mol, to the right of the true end at 352.4 mol. On the right the last part, enlarged: from 372.5 two rounds go down to 367.4 and 363.6, and a second jump lands at 352.4 mol."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-jump-that-misses", "source": "figs/T1/t1-11-jump-that-misses.py", "function": "way", "labels": ["fig:wfs-jump-that-misses"], "sha256": "0f671cb71588c0a1794e981e20d669dc09acea35531d5aec5bb338445f04fe70", "kind": "graph", "alt": "Two panels. On the left the whole picture: the plant's line is slightly bent, and the dashed line through the first two points crosses the line of equal numbers at 372.5 mol, to the right of the true end at 352.4 mol. On the right the last part, enlarged: from 372.5 two rounds go down to 367.4 and 363.6, and a second jump lands at 352.4 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.21pt" height="223.27pt" viewBox="0 0 372.21 223.27">
 <!-- figure t1-11-history-first-flow-sheets from figs/T1/t1-11-history-first-flow-sheets.py, function way; fig:wfs-history-first-flow-sheets -->
-<metadata id="m3-figure">{"name": "t1-11-history-first-flow-sheets", "source": "figs/T1/t1-11-history-first-flow-sheets.py", "function": "way", "labels": ["fig:wfs-history-first-flow-sheets"], "sha256": "ec7d88df4001b020ffcb5f0d3283e354bfc32f02b3a34459bc43ee2393ae163b", "kind": "story", "alt": "Three panels. By hand: a slide rule and a sheet with a table. With the first programs, from the middle of the 1950s: a cabinet with reels of tape, and a stack of punched cards. Today: a computer with a screen on which a curve climbs to a level line. Below each of them is the same round arrow, which means go round."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-history-first-flow-sheets", "source": "figs/T1/t1-11-history-first-flow-sheets.py", "function": "way", "labels": ["fig:wfs-history-first-flow-sheets"], "sha256": "e7bd483af8723765476cf4e676d3b2c698aa6d9a625fd88c1c116fba419f04e8", "kind": "story", "alt": "Three panels. By hand: a slide rule and a sheet with a table. With the first programs, from the middle of the 1950s: a cabinet with reels of tape, and a stack of punched cards. Today: a computer with a screen on which a curve climbs to a level line. Below each of them is the same round arrow, which means go round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

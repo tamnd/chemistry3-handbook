@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="252.07pt" viewBox="0 0 373.82 252.07">
 <!-- figure t1-11-staircase from figs/T1/t1-11-staircase.py, function way; fig:wfs-staircase -->
-<metadata id="m3-figure">{"name": "t1-11-staircase", "source": "figs/T1/t1-11-staircase.py", "function": "way", "labels": ["fig:wfs-staircase"], "sha256": "deca20ba22be2ffebf16d83d6328e2641ae1d81c0a3aa5b1405d661a0b89a2ee", "kind": "graph", "alt": "Guess to the right, what comes back upwards. The steep line of equal numbers starts at zero. The plant's line starts at 77.2 and is less steep. Between them a staircase climbs from an empty loop: up to 77.2, across, up to 137.5, across, up to 184.4, and so on with smaller and smaller stairs up to the crossing at 351 mol."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-staircase", "source": "figs/T1/t1-11-staircase.py", "function": "way", "labels": ["fig:wfs-staircase"], "sha256": "3cf6735e2468e0919fc458a7dd48b1cc38bbd5efe863917f3743cb1085c5b238", "kind": "graph", "alt": "Guess to the right, what comes back upwards. The steep line of equal numbers starts at zero. The plant's line starts at 77.2 and is less steep. Between them a staircase climbs from an empty loop: up to 77.2, across, up to 137.5, across, up to 184.4, and so on with smaller and smaller stairs up to the crossing at 351 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

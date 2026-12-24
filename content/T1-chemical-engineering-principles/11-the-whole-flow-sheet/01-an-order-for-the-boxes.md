@@ -25,7 +25,7 @@ Why backwards? Because you ask each box: "What are you still waiting for?" It po
 *The question.* A mill makes new paper from old paper. It has ten boxes, and we have made its sheet simpler than any real one. Which box do you calculate first, and which ones hang together?
 
 | Box | What it does | It needs what comes from |
-| --- | ------------------------------- | ---------------- |
+| ----------- | -------------------------------- | ------------------ |
 | A shred | cuts the old paper | outside |
 | B soak | stirs it with water | A and D |
 | C sieve | takes out clips and plastic | B |

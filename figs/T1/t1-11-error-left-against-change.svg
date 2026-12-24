@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t1-11-error-left-against-change from figs/T1/t1-11-error-left-against-change.py, function way; fig:wfs-error-left-against-change -->
-<metadata id="m3-figure">{"name": "t1-11-error-left-against-change", "source": "figs/T1/t1-11-error-left-against-change.py", "function": "way", "labels": ["fig:wfs-error-left-against-change"], "sha256": "a137306ad6a927dcedea337d133f59d04ef7ea8ac4531e4e5cc71ae08073bc20", "kind": "drawing", "alt": "Two lines with bars, drawn to one scale. Reactants: the change of round 20 is a short bar of 0.69 mol, and the error that is left is a bar of 2.4 mol. Argon: the change is a bar of 0.60 mol, about as short, and the error that is left is a bar of 23.5 mol, ten times as long as the one of the reactants."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-error-left-against-change", "source": "figs/T1/t1-11-error-left-against-change.py", "function": "way", "labels": ["fig:wfs-error-left-against-change"], "sha256": "7590237ebf7482a7d5009cc12be3fbbf707242ccf04500f115bf6974e192d505", "kind": "drawing", "alt": "Two lines with bars, drawn to one scale. Reactants: the change of round 20 is a short bar of 0.69 mol, and the error that is left is a bar of 2.4 mol. Argon: the change is a bar of 0.60 mol, about as short, and the error that is left is a bar of 23.5 mol, ten times as long as the one of the reactants."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -82,9 +82,9 @@
 </clipPath>
 </defs>
 <path fill="#e68863" stroke-width="0.897" stroke="#d9480f" stroke-miterlimit="10" d="M 71.24 -39.4 L 79.2 -39.4 L 79.2 -28.06 L 71.24 -28.06 Z M 71.24 -39.4 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
-<path fill="#a5bfe5" stroke-width="0.897" stroke="#1f5fbf" stroke-miterlimit="10" d="M 71.24 -58.28 L 99.53 -58.28 L 99.53 -46.94 L 71.24 -46.94 Z M 71.24 -58.28 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="#c7d7ef" stroke-width="0.897" stroke="#1f5fbf" stroke-miterlimit="10" d="M 71.24 -58.28 L 99.53 -58.28 L 99.53 -46.94 L 71.24 -46.94 Z M 71.24 -58.28 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="#e68863" stroke-width="0.897" stroke="#d9480f" stroke-miterlimit="10" d="M 71.24 -112.25 L 78.21 -112.25 L 78.21 -100.91 L 71.24 -100.91 Z M 71.24 -112.25 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
-<path fill="#d2bd99" stroke-width="0.897" stroke="#8f5b00" stroke-miterlimit="10" d="M 71.24 -131.16 L 343.99 -131.16 L 343.99 -119.82 L 71.24 -119.82 Z M 71.24 -131.16 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="#e3d6bf" stroke-width="0.897" stroke="#8f5b00" stroke-miterlimit="10" d="M 71.24 -131.16 L 343.99 -131.16 L 343.99 -119.82 L 71.24 -119.82 Z M 71.24 -131.16 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 74.3 -159.23 L 184.19 -159.23 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="#1f2328" d="M 65.96 161.3 L 68.35 162.17 L 67.55 161.3 L 68.35 160.43 Z M 65.96 161.3 "/>
 <g clip-path="url(#clip-0)">
@@ -206,25 +206,25 @@
 <use xlink:href="#glyph-0-16" x="159.967" y="110.998"/>
 <use xlink:href="#glyph-0-1" x="164.436" y="110.998"/>
 </g>
-<g fill="#8f5b00">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="163.371" y="129.849"/>
 <use xlink:href="#glyph-0-20" x="167.528" y="129.849"/>
 <use xlink:href="#glyph-0-8" x="171.685" y="129.849"/>
 <use xlink:href="#glyph-0-21" x="173.651" y="129.849"/>
 </g>
-<g fill="#8f5b00">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="180.043" y="129.849"/>
 <use xlink:href="#glyph-0-12" x="187.105" y="129.849"/>
 <use xlink:href="#glyph-0-13" x="191.611" y="129.849"/>
 </g>
-<g fill="#8f5b00">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="196.206" y="129.849"/>
 <use xlink:href="#glyph-0-0" x="200.291" y="129.849"/>
 </g>
-<g fill="#8f5b00">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="203.554" y="129.849"/>
 </g>
-<g fill="#8f5b00">
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="209.776" y="129.849"/>
 <use xlink:href="#glyph-0-19" x="216.838" y="129.849"/>
 <use xlink:href="#glyph-0-6" x="219.261" y="129.849"/>

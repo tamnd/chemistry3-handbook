@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t1-11-argon-is-the-slow-one from figs/T1/t1-11-argon-is-the-slow-one.py, function way; fig:wfs-argon-is-the-slow-one -->
-<metadata id="m3-figure">{"name": "t1-11-argon-is-the-slow-one", "source": "figs/T1/t1-11-argon-is-the-slow-one.py", "function": "way", "labels": ["fig:wfs-argon-is-the-slow-one"], "sha256": "c7c60b082447676e8301e62def919806fb9d72a042ac5f44a7ca4c6f1f26c7ec", "kind": "graph", "alt": "Two curves over 200 rounds, each as percent of its last value. The reactants shoot up and are at 99 percent after 20 rounds. The argon is at 40 percent after 20 rounds, at 72 percent after 50, at 92 percent after 100 and at 99 percent after 200."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-argon-is-the-slow-one", "source": "figs/T1/t1-11-argon-is-the-slow-one.py", "function": "way", "labels": ["fig:wfs-argon-is-the-slow-one"], "sha256": "6aa00f7dca5f4c30dac693adfbead895234a749e4d0a739af992a442443c9451", "kind": "graph", "alt": "Two curves over 200 rounds, each as percent of its last value. The reactants shoot up and are at 99 percent after 20 rounds. The argon is at 40 percent after 20 rounds, at 72 percent after 50, at 92 percent after 100 and at 99 percent after 200."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure t1-11-summary-whole-sheet from figs/T1/t1-11-summary-whole-sheet.py, function way; fig:wfs-summary-whole-sheet -->
-<metadata id="m3-figure">{"name": "t1-11-summary-whole-sheet", "source": "figs/T1/t1-11-summary-whole-sheet.py", "function": "way", "labels": ["fig:wfs-summary-whole-sheet"], "sha256": "899fcaa0d5dd56094d4bed8cecebf6866b8fb2ae0390ece00ee707276c0cb03d", "kind": "drawing", "alt": "Six panels. 1 order: a row of boxes with a band round two of them that hang together. 2 cut: a ring of boxes with scissors. 3 guess: an empty slip with a question mark at the cut. 4 round: a staircase between two lines. 5 stop: what is left is s over 1 minus s times the last change. 6 test: a line round the whole plant, what comes in must go out. An arrow leads from the test back to the round."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-summary-whole-sheet", "source": "figs/T1/t1-11-summary-whole-sheet.py", "function": "way", "labels": ["fig:wfs-summary-whole-sheet"], "sha256": "f2be5fe32104885142a24e14b1fa2462947b07f640963ec7deafd4356ca19636", "kind": "drawing", "alt": "Six panels. 1 order: a row of boxes with a band round two of them that hang together. 2 cut: a ring of boxes with scissors. 3 guess: an empty slip with a question mark at the cut. 4 round: a staircase between two lines. 5 stop: what is left is s over 1 minus s times the last change. 6 test: a line round the whole plant, what comes in must go out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

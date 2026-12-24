@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t1-11-test-with-the-large-line from figs/T1/t1-11-test-with-the-large-line.py, function way; fig:wfs-test-with-the-large-line -->
-<metadata id="m3-figure">{"name": "t1-11-test-with-the-large-line", "source": "figs/T1/t1-11-test-with-the-large-line.py", "function": "way", "labels": ["fig:wfs-test-with-the-large-line"], "sha256": "bad17fb42f8df90a4763c734f4e44a85cb19e6833388143f1377bca8c7191e54", "kind": "drawing", "alt": "On the left the plant as a small loop, with a dotted line round all of it. 99 mol of reactants and 1.00 mol of argon come in. On the right a small account. Reactants: 99.0 in, 89.4 used up, 8.9 out, 0.7 missing. Argon: 1.00 in, 0.40 out, 0.60 missing."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-test-with-the-large-line", "source": "figs/T1/t1-11-test-with-the-large-line.py", "function": "way", "labels": ["fig:wfs-test-with-the-large-line"], "sha256": "2250266cee5b52018d403306b5b8206e36045f262eb973ffdf517e45c8fbf07d", "kind": "drawing", "alt": "On the left the plant as a small loop, with a dotted line round all of it. 99 mol of reactants and 1.00 mol of argon come in. On the right a small account. Reactants: 99.0 in, 89.4 used up, 8.9 out, 0.7 missing. Argon: 1.00 in, 0.40 out, 0.60 missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

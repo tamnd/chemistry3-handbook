@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure t1-11-check-where-to-cut from figs/T1/t1-11-check-where-to-cut.py, function way; fig:wfs-check-where-to-cut -->
-<metadata id="m3-figure">{"name": "t1-11-check-where-to-cut", "source": "figs/T1/t1-11-check-where-to-cut.py", "function": "way", "labels": ["fig:wfs-check-where-to-cut"], "sha256": "d3c9cad097e77574699c3d8c72acbcb71a898f1281ccda2c5f80ab197bcc1621", "kind": "drawing", "alt": "Five boxes 1 to 5 in a row, with an arrow from each one to the next. One arrow runs back over the top from box 3 to box 2. Another one runs back along the bottom from box 5 to box 3. Something comes in at box 1 and leaves at box 5."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-check-where-to-cut", "source": "figs/T1/t1-11-check-where-to-cut.py", "function": "way", "labels": ["fig:wfs-check-where-to-cut"], "sha256": "52e4905c50a0ab2c06cef954efb2f09b0b6fa94fa853d3618ebd264eb4694347", "kind": "drawing", "alt": "Five boxes 1 to 5 in a row, with an arrow from each one to the next. One arrow runs back over the top from box 3 to box 2. Another one runs back along the bottom from box 5 to box 3. Something comes in at box 1 and leaves at box 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

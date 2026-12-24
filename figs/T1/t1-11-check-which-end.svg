@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t1-11-check-which-end from figs/T1/t1-11-check-which-end.py, function way; fig:wfs-check-which-end -->
-<metadata id="m3-figure">{"name": "t1-11-check-which-end", "source": "figs/T1/t1-11-check-which-end.py", "function": "way", "labels": ["fig:wfs-check-which-end"], "sha256": "5b43fadda988cf2518009bb3696b1d1f6f4dd149ef99c7039eecda20e1b53ffb", "kind": "graph", "alt": "Six points: 0 at round 0, then 20, 36, 48.8, 59.0 and 67.2 mol after rounds 1 to 5. The axis goes on to round 20 and to 140 mol, and the rest is empty but for a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-check-which-end", "source": "figs/T1/t1-11-check-which-end.py", "function": "way", "labels": ["fig:wfs-check-which-end"], "sha256": "4c77c7d1e21fa2fd5e6b67840897b0ca29002a4e6fc7df9a7bccf1ccd1d174c4", "kind": "graph", "alt": "Six points: 0 at round 0, then 20, 36, 48.8, 59.0 and 67.2 mol after rounds 1 to 5. The axis goes on to round 20 and to 140 mol, and the rest is empty but for a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

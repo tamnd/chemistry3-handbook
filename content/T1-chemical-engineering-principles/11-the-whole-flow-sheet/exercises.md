@@ -10,7 +10,7 @@ One star is a first step. Two stars need two ideas, or a drawing. Three stars ca
 A biscuit bakery has six boxes.
 
 | Box | What it does | It needs what comes from |
-| --- | --------------------------- | ------------------ |
+| --------- | ---------------------------- | ------------------ |
 | A weigh | flour, sugar and butter for an hour | outside |
 | B mix | makes the dough | A and D |
 | C roll | rolls it flat | B |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t1-11-three-views-loop-again from figs/T1/t1-11-three-views-loop-again.py, function way; fig:wfs-three-views-loop-again -->
-<metadata id="m3-figure">{"name": "t1-11-three-views-loop-again", "source": "figs/T1/t1-11-three-views-loop-again.py", "function": "way", "labels": ["fig:wfs-three-views-loop-again"], "sha256": "d9e6347ae2c2a1ad6dc09379a33ca928b63bc0d2898fe6dd79d5d4fdf119206d", "kind": "three-views", "alt": "Three panels of the ammonia loop. As a drawing: mix, react, part and split with an arrow that runs back. As a table: the reactants that come back are 77, 137, 184, 221 and 250 mol in rounds 1 to 5, and 351 mol at the end. As two lines: a staircase climbs between them to the point where they cross, at 351 mol."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-three-views-loop-again", "source": "figs/T1/t1-11-three-views-loop-again.py", "function": "way", "labels": ["fig:wfs-three-views-loop-again"], "sha256": "9e432353d302c7cb75e719b4adf29531a872bb175e36328819f4dc885fcdb4f5", "kind": "three-views", "alt": "Three panels of the ammonia loop. As a drawing: mix, react, part and split with an arrow that runs back. As a table: the reactants that come back are 77, 137, 184, 221 and 250 mol in rounds 1 to 5, and 351 mol at the end. As two lines: a staircase climbs between them to the point where they cross, at 351 mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t1-11-check-staircase from figs/T1/t1-11-check-staircase.py, function way; fig:wfs-check-staircase -->
-<metadata id="m3-figure">{"name": "t1-11-check-staircase", "source": "figs/T1/t1-11-check-staircase.py", "function": "way", "labels": ["fig:wfs-check-staircase"], "sha256": "4e9240361d93252f392fcb179bc30eab17e637936a14415ba4615f786d6b349d", "kind": "graph", "alt": "Three pictures with the line of equal numbers, a plant's line and two rounds from a start. A: the plant's line rises, less steeply than the line of equal numbers. B: the plant's line falls, less steeply than the other one rises. C: the plant's line falls more steeply than the other one rises."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-check-staircase", "source": "figs/T1/t1-11-check-staircase.py", "function": "way", "labels": ["fig:wfs-check-staircase"], "sha256": "6f1f7ca340ae8a811c80586ecea83e2e316efc735bb3ab6d758766876864f54d", "kind": "graph", "alt": "Three pictures with the line of equal numbers, a plant's line and two rounds from a start. A: the plant's line rises, less steeply than the line of equal numbers. B: the plant's line falls, less steeply than the other one rises. C: the plant's line falls more steeply than the other one rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

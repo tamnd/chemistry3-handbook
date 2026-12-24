@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.03pt" height="237.67pt" viewBox="0 0 373.03 237.67">
 <!-- figure t1-11-count-of-the-whole from figs/T1/t1-11-count-of-the-whole.py, function way; fig:wfs-count-of-the-whole -->
-<metadata id="m3-figure">{"name": "t1-11-count-of-the-whole", "source": "figs/T1/t1-11-count-of-the-whole.py", "function": "way", "labels": ["fig:wfs-count-of-the-whole"], "sha256": "9a6200d2c36f7cee1b302d4506b33840851e2f7ed2aa68abe57cfd1d79da9e7f", "kind": "drawing", "alt": "Left: a square for each unknown number. Streams 2, 5, 6 and 7 have three squares, for N2, H2 and Ar. Stream 3 has four, with NH3. Stream 4 has one, NH3. With one more square for how much reacts these are 18. Right: a square for each equation. Mix 3, react 4 and one rule, part 4, split 3 and three rules: 18."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-count-of-the-whole", "source": "figs/T1/t1-11-count-of-the-whole.py", "function": "way", "labels": ["fig:wfs-count-of-the-whole"], "sha256": "1e87417f504b4349c2f5112bd8e1f52e25f2a9e6b422082d900d36b9fbb2fd9d", "kind": "drawing", "alt": "Left: a square for each unknown number. Streams 2, 5, 6 and 7 have three squares, for N2, H2 and Ar. Stream 3 has four, with NH3. Stream 4 has one, NH3. With one more square for how much reacts these are 18. Right: a square for each equation. Mix 3, react 4 and one rule, part 4, split 3 and three rules: 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t1-11-opening-snake from figs/T1/t1-11-opening-snake.py, function way; fig:wfs-opening-snake -->
-<metadata id="m3-figure">{"name": "t1-11-opening-snake", "source": "figs/T1/t1-11-opening-snake.py", "function": "way", "labels": ["fig:wfs-opening-snake"], "sha256": "e5b5622713c9e7d67e0f324aac04c3689a9b29ecb13801758eac577ca678872e", "kind": "drawing", "alt": "Left: a flow sheet with ten empty boxes. Five stand in the upper row, and an arrow runs back over three of them. From the last one the way goes down to the lower row, where two boxes and a third one below them form a second loop. Right: a snake that lies in a ring and holds its own tail in its mouth."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-opening-snake", "source": "figs/T1/t1-11-opening-snake.py", "function": "way", "labels": ["fig:wfs-opening-snake"], "sha256": "31c9f52afcd52b93e30a2923f578399b1848a996df3b47df5e56e6dd540298f3", "kind": "drawing", "alt": "Left: a flow sheet with ten empty boxes. Five stand in the upper row, and an arrow runs back over three of them. From the last one the way goes down to the lower row, where two boxes and a third one below them form a second loop. Right: a snake that lies in a ring and holds its own tail in its mouth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

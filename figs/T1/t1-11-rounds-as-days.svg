@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t1-11-rounds-as-days from figs/T1/t1-11-rounds-as-days.py, function way; fig:wfs-rounds-as-days -->
-<metadata id="m3-figure">{"name": "t1-11-rounds-as-days", "source": "figs/T1/t1-11-rounds-as-days.py", "function": "way", "labels": ["fig:wfs-rounds-as-days"], "sha256": "aa8da73a69c49caeba427c2cf6659e2c54893e5fe1c39013611882d513a84261", "kind": "drawing", "alt": "Two columns, a round in the notebook and a round of the gas. From an empty loop both give 77, 137 and 184 mol of reactants in the first three rounds: alike. From 800 mol the notebook gives 701, 624 and 564 mol, and no plant has ever begun like this: not alike. At the end both stand at 351 mol: alike."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-rounds-as-days", "source": "figs/T1/t1-11-rounds-as-days.py", "function": "way", "labels": ["fig:wfs-rounds-as-days"], "sha256": "eb6e1573b08802bde51000bd1257b5b5962427817bfa629234eecb32566c0dda", "kind": "drawing", "alt": "Two columns, a round in the notebook and a round of the gas. From an empty loop both give 77, 137 and 184 mol of reactants in the first three rounds: alike. From 800 mol the notebook gives 701, 624 and 564 mol, and no plant has ever begun like this: not alike. At the end both stand at 351 mol: alike."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

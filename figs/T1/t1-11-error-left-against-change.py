@@ -20,13 +20,13 @@ def way(c):
     x0, per, h = 2.3, 0.43, 0.42
     for y, name, d, e, colour in ((4.75, "reactants", CHANGE[0], LEFT[0], REACT), (2.05, "argon", CHANGE[1], LEFT[1], ARGON)):
         words(c, 0.3, y, name, pos="right", gap=0, colour=colour)
-        for v, z, ink, k, text in ((d, y + 0.35, RED, 0.35, f"{d:.2f} mol, the last change"), (e, y - 0.35, colour, 0.6, f"{e:.1f} mol are missing")):
+        for v, z, ink, k, text in ((d, y + 0.35, RED, 0.35, f"{d:.2f} mol, the last change"), (e, y - 0.35, colour, 0.75, f"{e:.1f} mol are missing")):
             w = per * v
             c.path([(x0, z - h / 2), (x0 + w, z - h / 2), (x0 + w, z + h / 2), (x0, z + h / 2)], closed=True, color=ink, width=0.9, fill=tint(ink, k))
             if w < 8:
                 words(c, x0 + w + 0.2, z, text, pos="right", gap=0, colour=ink)
             else:
-                words(c, x0 + w / 2, z, text, colour=ink)
+                words(c, x0 + w / 2, z, text)
         c.segment((x0, y - 0.8), (x0, y + 0.8), width=1.2, layer=MARK)
     c.segment((x0, 0.45), (x0 + 10 * per, 0.45), width=1.0, arrow="<->")
     words(c, x0 + 10 * per + 0.2, 0.45, "10 mol", pos="right", gap=0, colour="mutedtext")

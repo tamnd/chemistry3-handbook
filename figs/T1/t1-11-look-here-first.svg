@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure t1-11-look-here-first from figs/T1/t1-11-look-here-first.py, function way; fig:wfs-look-here-first -->
-<metadata id="m3-figure">{"name": "t1-11-look-here-first", "source": "figs/T1/t1-11-look-here-first.py", "function": "way", "labels": ["fig:wfs-look-here-first"], "sha256": "d1c3bd1eb080ee056cedef002422a1fbc9641832fdfab157532e4c459d3ca6be", "kind": "drawing", "alt": "Left: four boxes 1 to 4 in a ring. A pair of scissors stands at the arrow from box 4 back to box 1. Right: the same four boxes in a row from left to right. The arrow into box 1 begins with the word guess, and the arrow out of box 4 ends with the word result. A dashed line under the row says: compare."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-look-here-first", "source": "figs/T1/t1-11-look-here-first.py", "function": "way", "labels": ["fig:wfs-look-here-first"], "sha256": "3648628b0da8fb22d35707ece8b414c84f5516b1ad555db0efeee6ccac86e0bd", "kind": "drawing", "alt": "Left: four boxes 1 to 4 in a ring. A pair of scissors stands at the arrow from box 4 back to box 1. Right: the same four boxes in a row from left to right. The arrow into box 1 begins with the word guess, and the arrow out of box 4 ends with the word result. A dashed line under the row says: compare."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
