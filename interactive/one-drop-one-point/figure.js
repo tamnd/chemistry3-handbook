@@ -26,7 +26,7 @@ chbFigure("one-drop-one-point", (function () {
     for (p = 0; p <= 14; p += 2) { if (p) out.push(line("grid", X0, Y(p), X1, Y(p))); out.push(text("num", X0 - 5, Y(p) + 3.5, p, "end")); }
     for (x = 0; x <= END; x += step) out.push(text("num", X(x), Y0 + 14, x));
     out.push(line("axis", X0, Y0, X1 + 4, Y0), line("axis", X0, Y0, X0, Y1 - 6), text("lab", X0 + 6, Y1 - 9, "pH", "start"));
-    out.push(text("lab", X1, Y0 + 30, vi ? "bazơ thêm vào, mL" : "base added, mL", "end"));
+    out.push(text("lab", X1, Y0 + 30, vi ? "base thêm vào, mL" : "base added, mL", "end"));
     return out;
   }
   // The curve is computed from the pH to the volume, so the steep parts have as many points as the flat ones.

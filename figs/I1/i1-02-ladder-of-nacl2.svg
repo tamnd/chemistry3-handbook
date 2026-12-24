@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure i1-02-ladder-of-nacl2 from figs/I1/i1-02-the-salt-that-is-not-there.py, function ladder_of_nacl2; fig:cyc-ladder-of-nacl2 -->
-<metadata id="m3-figure">{"name": "i1-02-ladder-of-nacl2", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "ladder_of_nacl2", "labels": ["fig:cyc-ladder-of-nacl2"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "energy-profile", "alt": "Two ladders on one scale from minus 500 to 5500 kJ/mol. NaCl: up 731, down 355, then down 787 to the crystal at minus 411. NaCl2: up 5420 for sodium with two charges and two chlorine atoms, down 710, then down 2524 with the borrowed lattice. It ends at plus 2187, high above the elements. A grey band shows 10 percent of the loan."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-ladder-of-nacl2", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "ladder_of_nacl2", "labels": ["fig:cyc-ladder-of-nacl2"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "energy-profile", "alt": "Two ladders on one scale from minus 500 to 5500 kJ/mol. NaCl: up 731, down 355, then down 787 to the crystal at minus 411. NaCl2: up 5420 for sodium with two charges and two chlorine atoms, down 710, then down 2524 with the borrowed lattice. It ends at plus 2187, high above the elements. A grey band shows 10 percent of the loan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -190,14 +190,14 @@
 <use xlink:href="#glyph-1-5" x="67.224" y="12.7"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="174.555" y="205.467"/>
-<use xlink:href="#glyph-1-5" x="178.551" y="205.467"/>
-<use xlink:href="#glyph-1-6" x="180.911" y="205.467"/>
-<use xlink:href="#glyph-1-3" x="184.907" y="205.467"/>
-<use xlink:href="#glyph-1-6" x="191.969" y="205.467"/>
-<use xlink:href="#glyph-1-7" x="195.964" y="205.467"/>
-<use xlink:href="#glyph-1-8" x="200.81" y="205.467"/>
-<use xlink:href="#glyph-1-9" x="203.634" y="205.467"/>
+<use xlink:href="#glyph-1-6" x="275.419" y="205.467"/>
+<use xlink:href="#glyph-1-5" x="279.415" y="205.467"/>
+<use xlink:href="#glyph-1-6" x="281.775" y="205.467"/>
+<use xlink:href="#glyph-1-3" x="285.771" y="205.467"/>
+<use xlink:href="#glyph-1-6" x="292.833" y="205.467"/>
+<use xlink:href="#glyph-1-7" x="296.829" y="205.467"/>
+<use xlink:href="#glyph-1-8" x="301.674" y="205.467"/>
+<use xlink:href="#glyph-1-9" x="304.499" y="205.467"/>
 </g>
 <g fill="#0284c7">
 <use xlink:href="#glyph-2-0" x="53.404" y="199.372"/>

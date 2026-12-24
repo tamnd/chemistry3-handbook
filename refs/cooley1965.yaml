@@ -1,0 +1,14 @@
+key: cooley1965
+type: article
+authors: [James W. Cooley, John W. Tukey]
+title: "An algorithm for the machine calculation of complex Fourier series"
+journal: Mathematics of Computation
+volume: 19
+number: 90
+year: 1965
+pages: 297-301
+doi: 10.1090/S0025-5718-1965-0178586-1
+open: false
+note: "Only the title was read. The paper on the fast way, for the history."
+uses:
+  F5/07: "The paper on the fast Fourier transform, not opened."

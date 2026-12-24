@@ -1,0 +1,11 @@
+key: cod2106926
+type: web
+title: "Crystallography Open Database, entry 2106926: potassium tetrachloridoplatinate(II)"
+publisher: Crystallography Open Database
+year: 1983
+url: https://www.crystallography.net/cod/2106926.html
+accessed: 2026-12-24
+open: true
+note: "P 4/m m m; the entry gives no temperature. It takes the places of the atoms from S. Ohba, S. Sato and Y. Saito, Acta Crystallographica B 39, 1983, pages 49 to 53."
+uses:
+  I2/01: "Four chlorine atoms at 230.8 pm from platinum, computed from the cell."

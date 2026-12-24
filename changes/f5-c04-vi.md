@@ -1,0 +1,2 @@
+- Added: F5 Chapter 4, "Plots", in Vietnamese, with its 40 figures and the words of plots in the glossary.
+- Fixed: the three interactive pictures of the chapter use the words of the Vietnamese text, and one description of a picture (ticks at round numbers) says what the picture shows.

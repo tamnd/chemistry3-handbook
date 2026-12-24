@@ -26,7 +26,7 @@ readout:
 say:
   low:
     en: "Nearly all of them keep their hydrogen ion and have no charge. They can pass the skin of a cell."
-    vi: "Hầu hết giữ ion hydro và không mang điện. Chúng có thể đi qua màng tế bào."
+    vi: "Hầu hết giữ ion hydrogen và không mang điện. Chúng có thể đi qua màng tế bào."
   half:
     en: "Both forms are there. A small step of pH changes much."
     vi: "Cả hai dạng cùng có mặt. pH đổi một chút là thay đổi nhiều."

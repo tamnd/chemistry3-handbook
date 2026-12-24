@@ -269,8 +269,8 @@ Count again as in @sec:eqc-count: one unknown more needs one equation more. For 
 (a) $-2.734 - 5.141 = -7.875$, and $-7.875 + 8.48 = 0.605$. The product is $10^{0.605} = 4.0$ times too large. A white layer can form on the glass. It need not form at once, since a solid has to begin somewhere. Our list has no solid, so the program cannot say a word about it.
 
 (b) The new equation is the limit itself. The solid takes one $\ce{Ca^{2+}}$ and one $\ce{CO3^{2-}}$:
-$$ [\ce{Ca^{2+}}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + [\ce{CaHPO4}] + s = 2.0, $$
-$$ [\ce{CO3^{2-}}] + [\ce{HCO3-}] + [\ce{CO2}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + s = 4.2, $$
+$$ [\ce{Ca^{2+}}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + [\ce{CaHPO4}] + s = \qty{2.0}{}, $$
+$$ [\ce{CO3^{2-}}] + [\ce{HCO3-}] + [\ce{CO2}] + [\ce{CaHCO3+}] + [\ce{CaCO3}] + s = \qty{4.2}{}, $$
 in mmol/L. Six unknowns, six equations. Here $\ce{CaCO3}$ in brackets is the dissolved pair, and $s$ is the solid.
 
 (c) If the water is under the limit, there is no solid, and $s = 0$. The logarithm of zero does not exist, so the walk would go down and down for ever. So a program for solids asks first: is the water over the limit? If yes, it puts $s$ in as a plain amount, and it takes the solid out again when $s$ comes out below zero.
