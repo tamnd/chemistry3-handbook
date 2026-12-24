@@ -114,4 +114,4 @@ For question 2. Bags with small holes in salt water. A large ion in the bag cann
 4. Is a gel in Donnan equilibrium an empty battery or a charged one? Think of what happens if you wait for a year.
 :::
 
-In this section all small ions came to rest. One voltage was right for each of them. In a living cell this is not so. Potassium asks for −86 mV and sodium for +67. No voltage can please both.
+In this section all small ions came to rest. One voltage was right for each of them. In a living cell this is not so. Potassium would come to rest at −86 mV and sodium at +67. No voltage lets both of them rest.

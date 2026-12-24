@@ -62,6 +62,6 @@ One question, "who can cross?", and three answers. Each has its own condition an
 
 1. How many ions make 90 mV? Say it as a part of the potassium, and say why it is so few.
 2. Get the voltage of a gel from two balances and one sum of charges.
-3. Potassium wants −86 mV and sodium +67 mV. Say in two sentences what decides the voltage between them.
+3. Potassium has its balance at −86 mV and sodium at +67 mV. Say in two sentences what decides the voltage between them.
 4. What is zero in a gel, and what is zero in a nerve?
 5. A meter shows pH 12.0 in a strong lye of sodium. Do you believe it?

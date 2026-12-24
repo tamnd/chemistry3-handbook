@@ -34,7 +34,7 @@ A signal made of a changing wall. Above: the ease of sodium and of potassium in 
 
 Two of the three computed values miss by 12 or 13 mV. Look for the reason before you call it a bad theory.
 
-*The contact.* The glass tube in the fibre held sea water. Where sea water touches the liquid of the fibre, there is a junction of two liquids (@der:sit-junction). It has a voltage of its own, and the meter shows the sum. The authors could not measure it. They say that 11 mV would explain the rest, and that a rough estimate gives 14. With 11 mV more on each reading the three values would be −59, +29 and −73. Now the rest and the lowest point fit, and the top does not.
+*The contact.* The glass tube in the fibre held sea water. Where sea water touches the liquid of the fibre, there is a junction of two liquids (@der:sit-junction). It has a voltage of its own, and the meter shows the sum. The authors could not measure it. They say that 11 mV would explain the rest, and that a rough estimate gives 14. With 11 mV more negative readings the three values would be −59, +29 and −73. Now the rest and the lowest point fit, and the top does not.
 
 *The height.* The height of the signal, from rest to the top, is free of this trouble, because the junction drops out of the difference. The meter says 88 mV and the equation 98.
 
@@ -72,7 +72,7 @@ Count once more, now with the capacitance that the authors use for the fibre, 1.
 The sodium that must come in for one signal of 88 mV, for a thick and for a thin fibre. The thin one is computed with the same capacitance. Measured flows are larger, because some potassium goes out while sodium still comes in.
 :::
 
-In the thick fibre the sodium inside grows by 0.0001 mmol/L, from 72 mmol/L. It would take about 300,000 signals to use up a tenth of its potassium. So a nerve with a dead pump would go on for a long time. This number is a lower limit for the ions, because the two flows overlap. In the thick fibre of a cuttlefish, a relative of the squid, 3.7 instead of 1.4 picomoles were found for one signal [@wikipediasquid2026].
+In the thick fibre the sodium inside grows by 0.0001 mmol/L, from 72 mmol/L. It would take about 300,000 signals to use up a tenth of its potassium. So a nerve with a dead pump would go on for a long time. This number is a lower limit for the ions, because the two flows overlap. In the thick fibre of a cuttlefish, a relative of the squid, one signal cost 3.7 picomoles for each square centimetre of the wall, and not 1.4 [@wikipediasquid2026].
 
 The thin fibre is another matter. It has much wall and little water. In a fibre of one thousandth of a millimetre each signal changes the potassium by one part in 6,000, and after some hundred signals the pump has to have done its work.
 

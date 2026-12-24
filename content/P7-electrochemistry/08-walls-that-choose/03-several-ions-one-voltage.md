@@ -16,7 +16,7 @@ Take the round numbers of Volume P3 for a cell at 37 °C.
 If the wall lets only potassium through, the voltage is −86.0 mV. If it lets only sodium through, it is +66.6 mV. Now both can cross.
 
 ::: figure fig:wal-two-ions-pull-two-ways {fig=p7-08-two-ions-pull-two-ways width=1}
-A scale of voltages with the two balance voltages at its ends. At any voltage between them potassium goes out and sodium comes in. The arrows show the net flow of each ion.
+A scale of voltages with the two balance voltages at its ends. At any voltage between them potassium goes out and sodium comes in. The arrows show the net flow of each ion, computed for a wall that both cross equally easily.
 :::
 
 At any voltage between the two marks, potassium runs out and sodium runs in. Both are plus ions. If more potassium goes out than sodium comes in, the inside gets more negative. This holds potassium back and pulls sodium in, until both flows are equal. If more sodium comes in, the voltage moves the other way, with the same end. So there is one voltage at which the wall stops charging:

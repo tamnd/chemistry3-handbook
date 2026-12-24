@@ -21,7 +21,7 @@ The authors of 1949 counted their voltages as outside minus inside. We turned al
 
 ## The labs
 
-@lab:wal-squid-of-1949 is a lab on paper. The table of the paper lay before us as a scan. Two programs read its numbers and agree, and no person has compared them yet. The paper is protected by copyright. We took measured numbers and no picture, and we drew all figures ourselves. No lawyer has looked at this.
+@lab:wal-squid-of-1949 is a lab on paper. The table of the paper lay before us as a scan. One program typed its numbers two times, and both copies agree. No person has compared them with the paper yet. The paper is protected by copyright. We took measured numbers and no picture, and we drew all figures ourselves. No lawyer has looked at this.
 
 We looked for a lab at home and found none that we want to print. A voltage over a wall needs two quiet electrodes with a salt bridge. A coin or a strip of zinc in each water would have a voltage of its own, and that one would hide the voltage of the wall. The gel of @sec:wal-water-follows is easier: cooked jelly swells more in clean water than in salt water. But it shows the water and not the voltage.
 
