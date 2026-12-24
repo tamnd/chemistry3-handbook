@@ -7,7 +7,7 @@ We looked for studies that count what learners think about this graph, and we fo
 ## Imaginary means not real {#sec:imp-not-real}
 
 ::: misconception mis:imp-not-real (The imaginary part is only a trick of calculation)
-*"$Z'$ is the resistance, and $Z''$ is something that the mathematics needs."* Both are shares of one measured voltage. One share is in step with the current, and the other is a quarter of a swing away (@sec:imp-one-arrow). At a metal without a reaction the whole changing part of the arrow is "imaginary", and the current through it lights the display of the instrument like any other.
+*"$Z'$ is the resistance, and $Z''$ is something that the mathematics needs."* Both are shares of one measured voltage. One share is in step with the current, and the other is a quarter of a swing away (@sec:imp-one-arrow). At a metal without a reaction the whole changing part of the arrow is "imaginary", and the instrument reads the current through it like any other.
 :::
 
 ::: figure fig:imp-wrong-imaginary-is-not-real {fig=p7-11-wrong-imaginary-is-not-real width=1}

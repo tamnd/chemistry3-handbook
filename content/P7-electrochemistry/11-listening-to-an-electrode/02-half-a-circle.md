@@ -48,7 +48,7 @@ Five frequencies, five points. For $R_\mathrm{s} = 5.0$ and $R_\mathrm{ct} = 25.
 The general reason is short, and @exr:imp-is-it-a-circle asks you for it.
 
 ::: figure fig:imp-walk-the-half-circle {fig=p7-11-walk-the-half-circle width=1 interactive=walk-the-half-circle}
-The point walks along the half circle when you change the frequency. From 31 to 3100 Hz it goes nearly the whole way. A hundred times slower or faster than that, it hardly moves. Computed.
+The point walks along the half circle when you change the frequency. From 31 to 3100 Hz it goes nearly the whole way. Below 31 Hz and above 3100 Hz it hardly moves. Computed.
 :::
 
 ## Three numbers from one arc {#sec:imp-read-the-circle}

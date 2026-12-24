@@ -65,7 +65,7 @@ Both partners have 1.0 mmol/L and $D = 7\times10^{-10}$ m²/s, and $R_\mathrm{ct
 
 *Solution.* The first factor of $\sigma_\mathrm{w}$ is $RT/(F^2\sqrt2) = 1.88\times10^{-7}$, in SI units. With $c = 1.0$ mol/m³ and $\sqrt D = 2.65\times10^{-5}$, each partner has $1/(c\sqrt D) = 3.78\times10^4$, and both have twice this. So
 $$ \sigma_\mathrm{w} = 1.42\times10^{-2}\ \text{ohm m}^2\,\text{s}^{-1/2} = 142\ \text{ohm cm}^2\,\text{s}^{-1/2}. $$
-The level part of $Z_\mathrm{w}$ equals $R_\mathrm{ct}$ when $\sqrt\omega = 142/25.7 = 5.54$. So $\omega = 30.7\ \text{s}^{-1}$, and $\nu = \qty{4.9}{Hz}$.
+The level part of $Z_\mathrm{w}$ equals $R_\mathrm{ct}$ when $\sqrt\omega = 142/25.7 = 5.53$. So $\omega = 30.5\ \text{s}^{-1}$, and $\nu = \qty{4.9}{Hz}$.
 
 *Read it.* Above 5 Hz the step at the metal is the slow part. Below 5 Hz the way is. The top of the arc is at 310 Hz, far enough away, so the arc and the line can be told apart.
 :::
@@ -80,7 +80,9 @@ What the concentration and the exchange current do to the spectrum. Little suppl
 
 This was the question of Chapter 7 and of Chapter 9, and now one curve answers it for all speeds at once. Take a frequency and look where the curve is. On the left, the liquid is what hinders the wave. In the arc, the layer and the step share the work. On the line it is the way.
 
-This also tells you what will hinder a *direct* current. That is a wave with the frequency zero, so walk along the curve to its slow end. If the last thing that you see is a line that still climbs, then the way decides, and stirring will help. If the curve comes down to the axis after the arc, the step decides, and only a better metal or a higher temperature will help.
+This also tells you what will hinder a *direct* current. That is a wave with the frequency zero, so walk along the curve to its slow end. Say that the electrode stands in a deep, still liquid. If the last thing that you see is a line at about 45° that still climbs, then the way decides, and stirring will help. If the curve comes down to the axis after the arc and stays there, the step decides, and only a better metal or a higher temperature will help.
+
+Two cases look alike and are not. A line that stands *upright* says that nearly nothing crosses, as at the capacitor. And in a stirred liquid the line at 45° also bends down to the axis. There you must compare the widths of the two parts (@exr:imp-thin-layer).
 
 How long do you have to wait for the slow end? One swing at 0.01 Hz takes 100 s. People take a few swings for each point, and in this time the electrode must not change. So the slow end is the dear part of a spectrum, and it is also the part where errors sit.
 

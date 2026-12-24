@@ -26,6 +26,7 @@ chbFigure("walk-the-half-circle", (function () {
     out.push(text("lab", X0 + U * XR / 2, Y0 + 31, "Z\u2032, ohm cm\u00b2"));
     return out;
   }
+  function hertz(nu, t) { return t.num(nu, nu < 10 ? 1 : 0).replace(/^(\d+)(\d{3})$/, t.lang === "vi" ? "$1\u202f$2" : "$1,$2"); }
   function z(nu) { var x = 2 * Math.PI * nu * RCT * C; return [RS + RCT / (1 + x * x), RCT * x / (1 + x * x)]; }
   function at(p) { return [X0 + U * p[0], Y0 - U * p[1]]; }
 
@@ -45,7 +46,7 @@ chbFigure("walk-the-half-circle", (function () {
       [31, 100, 1000, 3100].forEach(function (nu) { out.push(dot(at(z(nu)), 2.6, GREY)); });
       out.push(line(at([0, 0]), p, TEAL, 1.8), dot(p, 5.5, TEAL));
       out.push(line(p, [p[0], Y0], AMBER, 1, "3 3"));
-      out.push(text("lab", p[0] + (right ? 9 : -9), quick ? Math.min(p[1] + 5, Y0 - 5) : p[1] - 8, t.num(m.nu, m.nu < 10 ? 1 : 0) + " Hz", right ? "start" : "end", TEAL));
+      out.push(text("lab", p[0] + (right ? 9 : -9), quick ? Math.min(p[1] + 5, Y0 - 5) : p[1] - 8, hertz(m.nu, t) + " Hz", right ? "start" : "end", TEAL));
       return out.join("");
     },
   };

@@ -16,7 +16,7 @@ From a tap on the electrode to the question which part is slow. The boxes at the
 6. The width gives the exchange current density while the electrode rests (@der:imp-from-butler-volmer).
 7. Twice the area makes the arc half as large in ohm. The top keeps its frequency.
 8. Partners that have to walk answer an eighth of a turn late and make a line at 45° (@law:imp-slow-walk).
-9. The slow end of the spectrum tells what will hinder a direct current: the step or the way.
+9. In a still liquid the slow end of the spectrum tells what will hinder a direct current. An arc that ends on the axis means the step, and a line at 45° means the way.
 10. A real arc is flat, because many places have many times.
 11. Two circuits can have the same spectrum. A name for an arc needs a second reason from outside the curve.
 12. The farads of a porous carbon come late, because a fast wave fills only the mouths of the pores.
@@ -60,5 +60,5 @@ From a tap on the electrode to the question which part is slow. The boxes at the
 1. Draw two waves and turn them into one point.
 2. Draw a half circle and write the three numbers beside it. Which of them needs a frequency?
 3. Why does a walk answer an eighth of a turn late?
-4. The spectrum ends in a line that climbs. Will stirring help?
+4. The spectrum ends in a line that climbs. When will stirring help, and when not?
 5. A friend shows you a perfect fit. Which question do you ask first?

@@ -55,9 +55,9 @@ The resistance of the liquid is $d/\kappa = 0.0010/1.28 = 7.8\times10^{-4}$ ohm 
 ## Two ideas in each
 
 ::: solution exr:imp-ten-times
-*More of both.* $R_\mathrm{ct}$ falls to 2.57 ohm cm², and the top moves to 3100 Hz. $\sigma_\mathrm{w}$ goes with $1/c$ and falls to 14.2. The walk weighs as much as the step at $\sqrt\omega = 14.2/2.57 = 5.54$, and this is 4.9 Hz *as before*. Both parts have become ten times smaller, so their balance has not moved. The liquid stays at 5.0. The new curve is a small copy of the old one, with its left end in the same place.
+*More of both.* $R_\mathrm{ct}$ falls to 2.57 ohm cm², and the top moves to 3100 Hz. $\sigma_\mathrm{w}$ goes with $1/c$ and falls to 14.2. The walk weighs as much as the step at $\sqrt\omega = 14.2/2.57 = 5.53$, and this is 4.9 Hz *as before*. Both parts have become ten times smaller, so their balance has not moved. The liquid stays at 5.0. The new curve is a small copy of the old one, with its left end in the same place.
 
-*A better metal.* $R_\mathrm{ct}$ is 2.57, and $\sigma_\mathrm{w}$ stays 142. Now $\sqrt\omega = 55.4$, and the walk takes over at 490 Hz. The top would be at 3100 Hz. So the line begins much earlier, and hardly a half circle is left.
+*A better metal.* $R_\mathrm{ct}$ is 2.57, and $\sigma_\mathrm{w}$ stays 142. Now $\sqrt\omega = 55.3$, and the walk takes over at 490 Hz. The top would be at 3100 Hz. So the line begins much earlier, and hardly a half circle is left.
 :::
 
 ::: solution exr:imp-a-bad-clip

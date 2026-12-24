@@ -14,7 +14,7 @@ The first cell of the set, with the names that fit. The ring marks the crossing.
 
 *At the left* the curve starts *below* the axis. There the current is behind the voltage. No layer does that. A coil of wire does it, and so does any wire a little, because a magnetic field has to be built up and taken down. The part grows with the frequency. At 10,000 Hz it looks like $9\times10^{-8}$ henry, about what ten centimetres of wire have. So these points tell more about the wires than about the chemistry.
 
-*Then* the curve crosses the axis, near 1500 Hz. There the wires and the layers just cancel, and what is left is close to the resistance of the liquid, the metal foils and the contacts.
+*Then* the curve crosses the axis, near 1550 Hz. There the wires and the layers just cancel, and what is left is close to the resistance of the liquid, the metal foils and the contacts.
 
 *In the middle* there is an arc. It is a step, or several steps, beside their layers.
 
@@ -23,7 +23,7 @@ The first cell of the set, with the names that fit. The ring marks the crossing.
 ::: example ex:imp-cell (Three numbers from a can)
 The table has these points: 13.94 mohm at 1587 Hz with $-Z'' = -0.04$; 14.14 at 1190 Hz with 0.37; the top at 211.6 Hz with 1.39; the lowest place between arc and line at 2.8 Hz, with $Z' = 18.15$ mohm. Read the crossing, the width and the capacitance.
 
-*Solution.* The crossing lies between the first two points, close to the first one: 13.96 mohm, near 1540 Hz. The arc runs from there to 18.15, so it is 4.2 mohm wide. By @eq:imp-top
+*Solution.* The crossing lies between the first two points, close to the first one: 13.96 mohm, near 1550 Hz. The arc runs from there to 18.15, so it is 4.2 mohm wide. By @eq:imp-top
 $$ C = \frac{1}{2\pi \times 211.6 \times 4.2\times10^{-3}} = \qty{0.18}{F}. $$
 
 *Is that a layer?* At 20 µF/cm² it would need 9000 cm², or 0.9 m², of border. In a can that holds long rolled foils with grains on them, this is not absurd. It is no proof either.
@@ -63,11 +63,13 @@ In the last figure it is even worse. There the two curves are not only close. Th
 
 So is the method useless? No. But a name needs a second reason, one that does not come from the same curve.
 
-- *Change one thing.* Warm the cell: a step gets quicker, and a foil hardly changes. Use twice the area: the size changes, and the frequency does not. Stir: only the line moves.
-- *Compare with a known number.* A layer has 5 to 50 µF/cm². If your fit says 5000, it is not a smooth layer.
-- *Add a third contact.* With a reference electrode you see one electrode of the two (@sec:sit-rulers).
-- *Send half the wave.* If the curve changes, the first wave was too large.
-- *Take the slow points again.* If they do not fall on the old ones, the cell has changed while you measured.
+- *One thing is changed.* In a warmer cell a step gets quicker, and a foil hardly changes. With twice the area the size changes, and the frequency does not. In a stirred liquid only the line moves.
+- *A known number stands beside it.* A layer has 5 to 50 µF/cm². If your fit says 5000, it is not a smooth layer.
+- *A third contact.* Builders of test cells put a reference electrode in, and then they see one electrode of the two (@sec:sit-rulers).
+- *Half the wave.* If the curve changes with it, the first wave was too large.
+- *The slow points once more.* If they do not fall on the old ones, the cell has changed during the measurement.
+
+All this is work for a laboratory. Nobody warms or opens a cell from a shop.
 
 ::: figure fig:imp-what-a-fit-proves {fig=p7-11-what-a-fit-proves width=1}
 From the points to a claim about the inside of a cell. A good fit takes you over the first two steps. The third needs something from outside the curve.
@@ -97,7 +99,7 @@ Where are the other farads? They sit deep in the pores. The liquid in a pore is 
 A pore in the carbon and three waves. The fast one fills only the mouth. The slow one gets to the end. The depth goes with the root of the time of a swing. Drawn from the formula for one long pore, with invented sizes.
 :::
 
-A pore is a row of small resistors, and each has a small layer beside it. The rule for its voltage has the same form as Fick's second law. So a long pore also answers an eighth of a turn late, and it also makes a line at 45°. Nothing walks there out of need, and nothing reacts. So take care with the line in the spectrum of the can. "It has 45°, so it is diffusion" is a guess with a good chance and not a reading.
+A pore is a row of small resistors, and each has a small layer beside it. The rule for its voltage has the same form as Fick's second law. So a long pore also answers an eighth of a turn late, and it also makes a line at 45°. There a voltage pulls the ions. No difference in concentration drives them, and nothing reacts. So take care with the line in the spectrum of the can. "It has 45°, so it is diffusion" is a guess with a good chance and not a reading.
 
 ::: check chk:two-spectra
 1. The curve of the cell starts below the axis. What does that say about the current, and which part of the setup is likely to do it?
