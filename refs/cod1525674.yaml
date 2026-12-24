@@ -1,0 +1,11 @@
+key: cod1525674
+type: web
+title: "Crystallography Open Database, entry 1525674: a salt of the hexol ion"
+publisher: Crystallography Open Database
+year: 2000
+url: https://www.crystallography.net/cod/1525674.html
+accessed: 2026-12-24
+open: true
+note: "P 21/n; the entry gives no temperature and no places of hydrogen atoms. It takes the places of the atoms from I. Bernal, J. Cetrullo and S. Berhane, Journal of Coordination Chemistry 52, 2000, pages 185 to 205."
+uses:
+  I2/02: "The four cobalt atoms and six bridges of the hexol ion: distances, angles and places."

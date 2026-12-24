@@ -1,0 +1,87 @@
+# I2, chapter 2. The name of an ion with one metal and six neighbours, by the rules of @def:cpx-order-of-ligands (F4) and of the chapter: the ligands by the
+# alphabet without the word that counts, di and tri for short names, bis and tris before a name in brackets, the ending -ate for a negative ion, the
+# oxidation number in Roman figures. The lists are closed. The figure writes names and says nothing about whether an ion exists.
+# Numbers by hand: chromium(III) with four water and two chloride has 3 - 2 = 1 plus and can be cis or trans; platinum(IV) with six chloride has 2 minus;
+# iron(II) with three oxalate has 2 - 6 = 4 minus; six ligands alike, or five alike and one other, give one drawing. Three alike and three alike give two.
+inputs:
+  - key: metal
+    label: {en: "Metal: Co(III), Cr(III), Ni(II), Fe(II), Pt(IV)", vi: "Kim loại: Co(III), Cr(III), Ni(II), Fe(II), Pt(IV)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: p1
+    label: {en: "Place 1: water, ammonia, Cl, Br, OH, NCS, en, oxalate", vi: "Vị trí 1: nước, amonia, Cl, Br, OH, NCS, en, oxalate"}
+    min: 1
+    max: 8
+    step: 1
+    start: 3
+  - key: p2
+    label: {en: "Place 2, partner of 1 for en and oxalate", vi: "Vị trí 2, đi đôi với 1 khi chọn en hoặc oxalate"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: p3
+    label: {en: "Place 3", vi: "Vị trí 3"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: p4
+    label: {en: "Place 4, partner of 3", vi: "Vị trí 4, đi đôi với 3"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: p5
+    label: {en: "Place 5", vi: "Vị trí 5"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: p6
+    label: {en: "Place 6, partner of 5", vi: "Vị trí 6, đi đôi với 5"}
+    min: 1
+    max: 8
+    step: 1
+    start: 3
+readout:
+  - key: ligands
+    label: {en: "Ligands", vi: "Số phối tử"}
+    unit: ""
+    digits: 0
+  - key: neighbours
+    label: {en: "Neighbours of the metal", vi: "Số nguyên tử cho quanh kim loại"}
+    unit: ""
+    digits: 0
+  - key: charge
+    label: {en: "Charge of the whole", vi: "Điện tích của cả phức chất"}
+    unit: ""
+    digits: 0
+say:
+  one:
+    en: "Whoever reads this name can draw only this, or its mirror image."
+    vi: "Ai đọc tên này cũng chỉ vẽ được hình này, hoặc ảnh gương của nó."
+  open:
+    en: "This name fits another drawing too. Move two ligands and see that it stays the same."
+    vi: "Tên này còn đúng với hình vẽ khác nữa. Hãy đổi chỗ hai phối tử, bạn sẽ thấy tên không đổi."
+checks:
+  - in: {metal: 2, p1: 3, p2: 1, p3: 1, p4: 1, p5: 1, p6: 3}
+    out: {ligands: 6, neighbours: 6, charge: 1, say: open}
+  - in: {metal: 3, p1: 1, p2: 1, p3: 1, p4: 1, p5: 1, p6: 1}
+    out: {ligands: 6, charge: 2, say: one}
+  - in: {metal: 5, p1: 3, p2: 3, p3: 3, p4: 3, p5: 3, p6: 3}
+    out: {ligands: 6, charge: -2, say: one}
+  - in: {metal: 3, p1: 7, p2: 1, p3: 1, p4: 7, p5: 7, p6: 1}
+    out: {ligands: 3, neighbours: 6, charge: 2, say: one}
+  - in: {metal: 4, p1: 8, p2: 8, p3: 8, p4: 8, p5: 8, p6: 8}
+    out: {ligands: 3, charge: -4, say: one}
+  - in: {metal: 1, p1: 2, p2: 2, p3: 2, p4: 2, p5: 2, p6: 3}
+    out: {ligands: 6, charge: 2, say: one}
+  - in: {metal: 1, p1: 2, p2: 2, p3: 2, p4: 3, p5: 3, p6: 3}
+    out: {ligands: 6, charge: 0, say: open}
+  - in: {metal: 1, p1: 7, p2: 7, p3: 7, p4: 7, p5: 3, p6: 3}
+    out: {ligands: 4, charge: 1, say: open}
+  - in: {metal: 2, p1: 2, p2: 6, p3: 2, p4: 6, p5: 6, p6: 6}
+    out: {ligands: 6, charge: -1, say: open}
