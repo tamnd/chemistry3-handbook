@@ -1,0 +1,11 @@
+key: wikipediastandardpotentials2026
+type: web
+title: "Standard electrode potential (data page)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Standard_electrode_potential_(data_page)
+accessed: 2026-12-23
+open: true
+note: "Potentials of iron were read. The tables that the page cites were not opened."
+uses:
+  P7/02: "A second value for the potential of iron, which differs from our data set."

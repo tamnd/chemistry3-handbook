@@ -1,0 +1,27 @@
+key: textor2006
+type: article
+authors:
+  - "Christiane Textor"
+  - "Michael Schulz"
+  - "Sarah Guibert"
+  - "Stefan Kinne"
+  - "Yves J. Balkanski"
+  - "Susanne E. Bauer"
+  - "Terje Koren Berntsen"
+  - "Tore Flatlandsmo Berglen"
+  - "Oliviér Boucher"
+  - "Mian Chin"
+  - "Frank J. Dentener"
+  - "Thomas Diehl"
+  - "and others"
+title: "Analysis and quantification of the diversities of aerosol life cycles within AeroCom"
+journal: "Atmospheric Chemistry and Physics"
+volume: "6"
+number: "7"
+year: 2006
+pages: "1777-1813"
+doi: "10.5194/acp-6-1777-2006"
+open: true
+note: "Only the abstract was read. Free to read."
+uses:
+  E2/01: "The residence times of sea salt, dust and sulfate in the air, as means of sixteen models. The abstract only."

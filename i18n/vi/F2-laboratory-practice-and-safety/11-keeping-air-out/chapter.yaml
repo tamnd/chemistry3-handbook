@@ -1,0 +1,11 @@
+title: Giữ không khí ở ngoài
+budget: 38
+concepts: [pyrophoric-substance, inert-atmosphere, cold-trap]
+figures: [f2-11-apple-in-air, f2-11-one-litre-of-air, f2-11-how-much-in-a-flask, f2-11-three-views-air, f2-11-fast-and-slow-with-air, f2-11-labels-for-air, f2-11-class-and-care, f2-11-metal-under-oil, f2-11-check-what-comes-in, f2-11-double-line, f2-11-valve-two-ways, f2-11-fill-and-empty, f2-11-bubbler, f2-11-cold-trap, f2-11-blue-in-the-trap, f2-11-thick-glass, f2-11-glove-box, f2-11-through-the-lock, f2-11-three-ways-to-injure, f2-11-gas-bottle, f2-11-nitrogen-in-a-room, f2-11-dewar-and-lift, f2-11-december-2008, f2-11-coat-that-was-not-there, f2-11-ladder-for-the-case, f2-11-what-the-agreement-asks, f2-11-record-and-rumour, f2-11-lab-states-one, f2-11-lab-states-two, f2-11-lab-classes, f2-11-problem-follow-the-gas, f2-11-problem-room, f2-11-summary-keep-air-out]
+sims: []
+data: [ghs-registry]
+sources: [calosha2009, cameosodium2026, cfrarcclothing2026, clp2026, csbnitrogen2003, davy1808, galvanizers2026, lan2026, mitglovebox2023, nhsburns2026, nistfluids2026, nistwatervapour2026, noaa1976, northwesterntrap2021, pennvacuum2026, redcrossburns2026, shrestha2020, ucagreement2012, ucitrap2024, ucrgas2026, ucsbcoats2014, unmcnitrogen2026, usfastopdrop2026, wikipedialabfire2026, wikipediaschlenk2026, wong2017, woolington2018]
+source: content/F2-laboratory-practice-and-safety/11-keeping-air-out/chapter.yaml
+source_hash: ee8744c9
+translator: agent:vi-2026-12
+reviewed_by: ""

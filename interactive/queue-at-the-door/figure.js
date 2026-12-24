@@ -21,7 +21,7 @@ chbFigure("queue-at-the-door", (function () {
       }
       for (k = 0; k <= 60; k += 20) out.push('<text class="num" x="' + x(k) + '" y="' + (Y + 15) + '" text-anchor="middle">' + k + "</text>");
       out.push('<path class="line" fill="none" d="M' + X + " " + (Y - PH) + "V" + Y + "H" + (X + PW) + '"/>');
-      out.push('<text class="lab" x="' + X + '" y="20">' + (vi ? "số câu hỏi đang chờ" : "questions that wait") + "</text>");
+      out.push('<text class="lab" x="' + X + '" y="20">' + (vi ? "số câu hỏi đang đợi" : "questions that wait") + "</text>");
       out.push('<text class="lab" x="' + (X + PW / 2) + '" y="' + (Y + 33) + '" text-anchor="middle">' + (vi ? "giây" : "seconds") + "</text>");
       [[5, "#0F6868"], [4, "#B45309"]].forEach(function (q) {
         out.push('<path fill="none" stroke-width="1.4" stroke-dasharray="5 4" style="stroke:color-mix(in srgb, ' + q[1] + ' 76%, var(--ink, #1a1a1a))" d="M' + X + " " + Y + "L" + t.f2(x(60)) + " " + t.f2(y(wait(q[0], 60))) + '"/>');

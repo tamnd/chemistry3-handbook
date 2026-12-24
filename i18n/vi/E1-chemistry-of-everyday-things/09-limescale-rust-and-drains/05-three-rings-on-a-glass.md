@@ -1,7 +1,7 @@
 ---
 title: Ba cái vòng trên một tấm kính
 source: content/E1-chemistry-of-everyday-things/09-limescale-rust-and-drains/05-three-rings-on-a-glass.md
-source_hash: 6d64d0b7
+source_hash: 32a51d92
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Hãy viết điều bạn đoán trước khi bắt đầu. Vòng dày nhất đ
 Bài thực hành trong bốn hình. Giữa hình thứ hai và hình thứ ba là một ngày.
 :::
 
-::: lab lab:scl-rings (Ba cái vòng trên một tấm kính) {kind=home kit=kitchen,pharmacy adult=true materials="water, vinegar 10 mL 5 %, safety-glasses 2 pieces"}
+::: lab lab:scl-rings (Ba cái vòng trên một tấm kính) {kind=home kit=kitchen,pharmacy adult=true materials="water, rain-water 20 mL, vinegar 10 mL 5 %, safety-glasses 2 pieces"}
 
 Bạn làm mười phút hôm nay và hai mươi phút ngày mai. Ở giữa thì nước tự làm việc.
 
@@ -29,7 +29,7 @@ Bạn làm mười phút hôm nay và hai mươi phút ngày mai. Ở giữa th�
 - **Một acid và không có sản phẩm tẩy rửa.** Giấm ăn là acid duy nhất của bài này. Không có sản phẩm tẩy rửa nào ở trên bàn, và nhất là không có thuốc tẩy, vì giấm và thuốc tẩy cùng nhau làm ra một khí độc. Hãy làm ở một cái bàn, không làm trong bồn rửa hay trong phòng tắm mà hôm nay đã có người dùng một sản phẩm tẩy rửa.
 - **Mặc gì:** cả hai người đeo kính bảo hộ, từ lúc lấy giấm ra cho đến khi cất giấm đi. Bong bóng vỡ làm bắn ra những giọt nhỏ.
 - **Một người lớn** ở bên bạn khi dùng giấm, và lo mọi mảnh vỡ nếu có thứ gì bằng thuỷ tinh bị vỡ.
-- **Nước mưa** rơi vào một trong những cái cốc đặt ở ngoài trời, chỗ thoáng. Nước từ mái nhà hay máng xối mang theo chất bẩn. Không ai ra lấy nước mưa khi có giông.
+- **Nước mưa,** không quá 20 mL, rơi vào một trong những cái cốc. Cốc đứng ở chỗ thoáng ngoài trời, trên mặt đất hoặc trên sàn ban công. Không bao giờ lấy nước từ mái nhà, máng xối, thùng chứa, vũng nước hay nước lụt. Không ai nhoài người qua lan can, trèo cao, hay ra ngoài khi có giông. Không lấy nước mưa sau một vụ cháy hay một sự cố, hoặc khi cơ quan chức năng cảnh báo không khí xấu. Ghi "LAB, không được uống" lên cốc, và dùng nước mưa ngay trong ngày.
 - **Không uống và không ăn thứ gì,** kể cả nước mưa và phần giấm còn lại trong cốc. Không ai liếm một cái vòng.
 - **Trẻ nhỏ và vật nuôi:** các đĩa đứng một ngày ở nơi trẻ nhỏ và vật nuôi không với tới, bên cạnh có một tờ giấy ghi "không được uống".
 - **Dọn đi:** đổ các giọt và phần giấm còn lại vào bồn rửa bát với thật nhiều nước, nếu hôm nay chưa có ai dùng sản phẩm tẩy rửa ở đó. Khăn giấy ướt thì vào thùng rác. Tráng đĩa, cốc và thìa rồi giữ chúng cho các bài thực hành khác. Chúng không quay về bếp. Sau đó rửa tay.
