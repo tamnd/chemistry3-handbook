@@ -18,14 +18,14 @@ def way(c):
     page(c, FULL, H)
     card(c, 0.15, 0.95, 5.3, 7.2)
     card(c, 6.9, 0.95, 13.3, 7.2)
-    r = 0.27
+    r = 0.25
     for k in range(4):
         pt.molecule(c, (0.95 + 1.18 * k, 6.1), "CH4", r=r)
     for k in range(7):
         pt.molecule(c, (0.95 + 1.18 * (k % 4), 4.3 - 1.6 * (k // 4)), "O2", r=r, turn=20 * (k % 3))
     arrow(c, [(5.5, 4.1), (6.7, 4.1)], width=1.6)
     for k in range(8):
-        pt.molecule(c, (7.7 + 1.0 * (k % 4), 6.3 - 1.3 * (k // 4)), "H2O", r=r)
+        pt.molecule(c, (7.7 + 1.12 * (k % 4), 6.3 - 1.3 * (k // 4)), "H2O", r=r)
     for k in range(2):
         pt.molecule(c, (8.0 + 1.9 * k, 3.6), "CO2", r=r)
     c.rounded_rect(7.3, 1.35, 10.6, 2.6, 0.12, color=BAD, width=1.6)
