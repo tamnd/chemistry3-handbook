@@ -1889,7 +1889,7 @@
     vi: mạng phẳng
   forms:
     en: [plane lattices]
-  home: F7/13-crystals
+  home: F7/13-crystals/01-a-step-that-repeats
   prerequisites: []
 - id: plane-group
   term:
@@ -1897,13 +1897,13 @@
     vi: nhóm phẳng
   forms:
     en: [plane groups]
-  home: F7/13-crystals
+  home: F7/13-crystals/03-slide-and-mirror
   prerequisites: [plane-lattice, point-group]
 - id: crystallographic-restriction
   term:
     en: crystallographic restriction
     vi: giới hạn tinh thể học
-  home: F7/13-crystals
+  home: F7/13-crystals/02-why-no-five
   prerequisites: [plane-lattice]
 - id: quasicrystal
   term:
@@ -1911,7 +1911,7 @@
     vi: giả tinh thể
   forms:
     en: [quasicrystals]
-  home: F7/13-crystals
+  home: F7/13-crystals/05-order-without-a-step
   prerequisites: [crystallographic-restriction]
 - id: fluxional-molecule
   term:
