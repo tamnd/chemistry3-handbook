@@ -1,0 +1,10 @@
+title: The Variational Principle
+budget: 44
+concepts: [variational-principle, trial-function, overlap-integral, linear-variation]
+figures: [q1-07-opening-five-hands, q1-07-three-views-guess, q1-07-energy-of-a-curve, q1-07-parabola-against-sine, q1-07-draw-your-own, q1-07-average-of-levels, q1-07-check-under-the-line, q1-07-flat-at-the-bottom, q1-07-error-and-its-square, q1-07-width-of-the-bell, q1-07-bell-for-an-atom, q1-07-three-ways-for-one-atom, q1-07-check-too-narrow, q1-07-step-in-the-box, q1-07-element-is-an-area, q1-07-mix-two, q1-07-mixture-on-a-circle, q1-07-two-levels-push-apart, q1-07-check-mixture, q1-07-matrix-as-a-grid, q1-07-check-element, q1-07-solve-three-by-three, q1-07-coloured-matrix, q1-07-overlap-as-an-area, q1-07-axes-that-lean, q1-07-make-them-square, q1-07-good-energy-bad-tail, q1-07-two-guesses, q1-07-next-levels, q1-07-lab-eleven-points, q1-07-lab-energy-table, q1-07-two-roads, q1-07-error-lower-than-true, q1-07-error-low-energy-right-function, q1-07-summary-guess, q1-07-problem-flat-table, q1-07-problem-two-rooms, q1-07-problem-energy-by-angle, q1-07-problem-double-well, q1-07-problem-well-with-a-bump, q1-07-problem-learning-machine]
+data: [trial-energies]
+sources: [field2017, gander2012, macdonald1933, perezgarcia2016, pfau2020, ritz1909]
+source: content/Q1-quantum-chemistry/07-the-variational-principle/chapter.yaml
+source_hash: 0fcffff4
+translator: agent:vi-2026-12
+reviewed_by: ""

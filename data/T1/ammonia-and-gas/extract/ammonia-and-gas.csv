@@ -1,0 +1,13 @@
+# Ammonia and gas in the United States: U.S. Geological Survey, Mineral Commodity Summaries 2020 to 2026, public domain. Gas in the European Union: Eurostat, nrg_pc_203, CC BY 4.0. Put in one table by us.
+year,ammonia_us_usd_per_short_ton,gas_us_usd_per_million_btu,gas_eu_first_half_eur_per_GJ,gas_eu_second_half_eur_per_GJ
+2015,481,,6.769,6.1273
+2016,267,,5.0697,5.1624
+2017,247,,5.5225,5.4759
+2018,281,,6.2386,7.143
+2019,232,2.60,5.8616,4.6562
+2020,213,2.07,3.948,3.7823
+2021,578,4.12,5.6495,13.6248
+2022,1070,6.63,21.921,29.5548
+2023,470,2.60,15.137,11.31
+2024,440,2.10,9.5242,10.2331
+2025,450,3.44,11.8418,9.3117
