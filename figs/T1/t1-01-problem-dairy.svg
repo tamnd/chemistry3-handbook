@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure t1-01-problem-dairy from figs/T1/t1-01-problem-dairy.py, function way; fig:pla-problem-dairy -->
-<metadata id="m3-figure">{"name": "t1-01-problem-dairy", "source": "figs/T1/t1-01-problem-dairy.py", "function": "way", "labels": ["fig:pla-problem-dairy"], "sha256": "a165f877b4c93cf0fbf149759d0e551fabf6f85a8645b5926f4662230c6ef729", "kind": "drawing", "alt": "A table with six streams, in kilograms. 1 milk: fat 41, the rest 959, sum 1000. 2 cream: 40, 60, 100. 3 thin milk: 1, 899, 900. 4 cream that goes back: 14, 21, 35. 5 milk for sale: 15, 920, 935. 6 cream for sale: 26, 39, 65."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-problem-dairy", "source": "figs/T1/t1-01-problem-dairy.py", "function": "way", "labels": ["fig:pla-problem-dairy"], "sha256": "5f15c40fff939fac98647a887eba4a1831d5a3219de732115f4bac803520bc7b", "kind": "drawing", "alt": "A table with six streams, in kilograms. 1 milk: fat 41, the rest 959, sum 1000. 2 cream: 40, 60, 100. 3 thin milk: 1, 899, 900. 4 cream that goes back: 14, 21, 35. 5 milk for sale: 15, 920, 935. 6 cream for sale: 26, 39, 65."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

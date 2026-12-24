@@ -42,7 +42,7 @@ chbFigure("smooth-too-much", (function () {
       }
       out += curve("#1D4ED8", 2, d) + line("axis", X0, Y0, X1, Y0);
       for (k = -40; k <= 40; k += 20) out += line("tick", px(k), Y0, px(k), Y0 + 4) + text("num", px(k), Y0 + 18, t.num(k, 0));
-      out += text("num", (X0 + X1) / 2, 250, vi ? "vị trí" : "place") + text("num", X1, 34, vi ? "đỉnh thật, nét đứt" : "the true peak, dashed", "end");
+      out += text("num", (X0 + X1) / 2, 250, vi ? "vị trí" : "place") + text("num", X1, 34, vi ? "pic thật, nét đứt" : "the true peak, dashed", "end");
       return out + text("num", X1, 52, vi ? "sau khi làm trơn" : "smoothed", "end", " " + ink("fill", "#1D4ED8"));
     },
   };

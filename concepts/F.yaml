@@ -1378,6 +1378,7 @@
 - id: baseline
   term:
     en: baseline
+    vi: đường nền
   forms:
     en: [baselines]
   home: F5/06-peaks/02-the-floor
@@ -1385,6 +1386,7 @@
 - id: perpendicular-drop
   term:
     en: perpendicular drop
+    vi: đường hạ thẳng đứng
   forms:
     en: [perpendicular drops]
   home: F5/06-peaks/03-two-that-touch
@@ -1392,11 +1394,13 @@
 - id: peak-asymmetry
   term:
     en: peak asymmetry
+    vi: độ bất đối xứng của pic
   home: F5/06-peaks/04-a-peak-with-a-tail
   prerequisites: [peak-area]
 - id: discrete-fourier-transform
   term:
     en: discrete Fourier transform
+    vi: biến đổi Fourier rời rạc
   forms:
     en: [discrete Fourier transforms]
   home: F5/07-spectra/01-eight-numbers
@@ -1404,11 +1408,13 @@
 - id: aliasing
   term:
     en: aliasing
+    vi: sự chồng phổ
   home: F5/07-spectra/03-how-long-and-how-often
   prerequisites: [discrete-fourier-transform]
 - id: interferogram
   term:
     en: interferogram
+    vi: giao thoa đồ
   forms:
     en: [interferograms]
   home: F5/07-spectra/02-a-mirror-that-moves
@@ -1416,6 +1422,7 @@
 - id: window-function
   term:
     en: window function
+    vi: hàm cửa sổ
   forms:
     en: [window functions]
   home: F5/07-spectra/04-a-soft-end
@@ -1423,11 +1430,13 @@
 - id: smoothing
   term:
     en: smoothing
+    vi: làm trơn
   home: F5/07-spectra/05-noise-and-smoothing
   prerequisites: [peak-area]
 - id: implicit-method
   term:
     en: implicit method
+    vi: phương pháp ẩn
   forms:
     en: [implicit methods]
   home: F5/08-many-reactions/03-look-from-the-end
@@ -1435,6 +1444,7 @@
 - id: step-size-control
   term:
     en: step size control
+    vi: điều khiển độ dài bước
   home: F5/08-many-reactions/04-a-step-that-chooses-its-length
   prerequisites: [numerical-solution, tolerance]
 - id: component
@@ -1478,6 +1488,7 @@
 - id: adjacency-list
   term:
     en: table of neighbours
+    vi: bảng láng giềng
   forms:
     en: [tables of neighbours]
   home: F5/11-graphs/01-two-lists
@@ -1485,6 +1496,7 @@
 - id: ring-count
   term:
     en: ring count
+    vi: số vòng
   forms:
     en: [ring counts]
   home: F5/11-graphs/04-bonds-minus-atoms
@@ -1500,6 +1512,7 @@
 - id: checksum
   term:
     en: checksum
+    vi: tổng kiểm tra
   forms:
     en: [checksums]
   home: F5/13-one-command/03-a-number-for-a-file
@@ -1507,11 +1520,13 @@
 - id: version-control
   term:
     en: version control
+    vi: quản lí phiên bản
   home: F5/13-one-command/02-a-history-that-nobody-has-to-remember
   prerequisites: []
 - id: provenance
   term:
     en: provenance
+    vi: lai lịch
   home: F5/13-one-command/01-a-folder-that-explains-itself
   prerequisites: [raw-data, metadata]
 
@@ -1558,34 +1573,34 @@
     en: primary source
   forms:
     en: [primary sources]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/01-read-the-page
   prerequisites: []
 - id: principle-of-bodies
   term:
     en: principle of bodies
   forms:
     en: [principles of bodies]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/02-three-or-four-or-none
   prerequisites: []
 - id: phlogiston
   term:
     en: phlogiston
     vi: phlogiston
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/01-ten-pages-of-belief
   prerequisites: []
 - id: calx
   term:
     en: calx
   forms:
     en: [calces]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/02-the-metal-that-comes-back
   prerequisites: [phlogiston]
 - id: crucial-experiment
   term:
     en: crucial experiment
   forms:
     en: [crucial experiments]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/05-why-good-chemists-stayed
   prerequisites: []
 - id: priority
   term:
@@ -1603,18 +1618,20 @@
     vi: đương lượng
   forms:
     en: [equivalent weights]
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/03-dalton-or-the-balance
   prerequisites: []
 - id: rule-of-simplicity
   term:
-    en: rule of greatest simplicity
-  home: F6/06-atoms-with-weights
+    en: rule of simplicity
+  forms:
+    en: [rule of greatest simplicity]
+  home: F6/06-atoms-with-weights/02-one-to-one
   prerequisites: [chemical-formula]
 - id: law-of-dulong-and-petit
   term:
     en: law of Dulong and Petit
     vi: định luật Dulong-Petit
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/05-warm-metal-weighs-atoms
   prerequisites: [relative-atomic-mass]
 - id: vapour-density-method
   term:
@@ -1673,14 +1690,14 @@
   term:
     en: fractional crystallisation
     vi: kết tinh phân đoạn
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram
   prerequisites: []
 - id: x-ray-line
   term:
     en: X-ray line
   forms:
     en: [X-ray lines]
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/03-the-roll-call
   prerequisites: [proton-number]
 - id: dual-use
   term:
@@ -1755,7 +1772,7 @@
   term:
     en: piezoelectricity
     vi: hiện tượng áp điện
-  home: F7/03-what-symmetry-forbids-at-once
+  home: F7/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage
   prerequisites: [inversion-centre, crystal]
 - id: mathematical-group
   term:
@@ -1803,7 +1820,7 @@
     vi: biểu diễn bất khả quy
   forms:
     en: [irreducible representations]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [matrix-representation]
 - id: character-table
   term:
@@ -1811,13 +1828,13 @@
     vi: bảng đặc biểu
   forms:
     en: [character tables]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
 - id: reduction-formula
   term:
     en: reduction formula
     vi: công thức khai triển biểu diễn
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/01-how-much-of-each-row
   prerequisites: [character-table]
 - id: direct-product
   term:
@@ -1825,7 +1842,7 @@
     vi: tích trực tiếp
   forms:
     en: [direct products]
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/03-row-times-row
   prerequisites: [character-table]
 - id: degree-of-freedom
   term:
@@ -1833,19 +1850,19 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:
     en: rule of the zero integral
     vi: quy tắc tích phân bằng 0
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/01-zero-unless
   prerequisites: [direct-product]
 - id: mutual-exclusion-rule
   term:
     en: rule of mutual exclusion
     vi: quy tắc loại trừ lẫn nhau
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/03-raman-light-and-the-centre
   prerequisites: [zero-integral-rule, inversion-centre]
 - id: projection-operator
   term:
@@ -1853,7 +1870,7 @@
     vi: toán tử chiếu
   forms:
     en: [projection operators]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [reduction-formula]
 - id: symmetry-adapted-combination
   term:
@@ -1861,7 +1878,7 @@
     vi: tổ hợp thích ứng đối xứng
   forms:
     en: [symmetry-adapted combinations]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [projection-operator]
 - id: ligand-group-orbital
   term:
@@ -1889,7 +1906,7 @@
     vi: mạng phẳng
   forms:
     en: [plane lattices]
-  home: F7/13-crystals
+  home: F7/13-crystals/01-a-step-that-repeats
   prerequisites: []
 - id: plane-group
   term:
@@ -1897,13 +1914,29 @@
     vi: nhóm phẳng
   forms:
     en: [plane groups]
-  home: F7/13-crystals
+  home: F7/13-crystals/03-slide-and-mirror
+  prerequisites: [plane-lattice, point-group]
+- id: glide
+  term:
+    en: glide
+    vi: phép trượt gương
+  forms:
+    en: [glides]
+  home: F7/13-crystals/03-slide-and-mirror
+  prerequisites: [plane-lattice]
+- id: crystal-class
+  term:
+    en: crystal class
+    vi: lớp tinh thể
+  forms:
+    en: [crystal classes]
+  home: F7/13-crystals/04-into-space
   prerequisites: [plane-lattice, point-group]
 - id: crystallographic-restriction
   term:
     en: crystallographic restriction
     vi: giới hạn tinh thể học
-  home: F7/13-crystals
+  home: F7/13-crystals/02-why-no-five
   prerequisites: [plane-lattice]
 - id: quasicrystal
   term:
@@ -1911,7 +1944,7 @@
     vi: giả tinh thể
   forms:
     en: [quasicrystals]
-  home: F7/13-crystals
+  home: F7/13-crystals/05-order-without-a-step
   prerequisites: [crystallographic-restriction]
 - id: fluxional-molecule
   term:

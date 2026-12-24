@@ -9,7 +9,7 @@ inputs:
     step: 0.05
     start: 1.25
   - key: h
-    label: {en: "Height of the second peak", vi: "Chiều cao của đỉnh thứ hai"}
+    label: {en: "Height of the second peak", vi: "Độ cao của pic thứ hai"}
     min: 0.05
     max: 1
     step: 0.05
@@ -19,24 +19,24 @@ readout:
     label: {en: "Valley at, in σ", vi: "Thung lũng tại, theo σ"}
     digits: 2
   - key: share
-    label: {en: "The second peak gets, %", vi: "Đỉnh thứ hai được, %"}
+    label: {en: "The second peak gets, %", vi: "Pic thứ hai nhận, %"}
     digits: 1
 say:
   none:
     en: "No valley. There is nothing to cut at, so both numbers stand at 0. There are still two peaks."
-    vi: "Không có thung lũng nên không có chỗ để cắt, và cả hai số đều để là 0. Vẫn có hai đỉnh."
+    vi: "Không có thung lũng nên không có chỗ để cắt, và cả hai số đều để là 0. Vẫn có hai pic."
   same:
     en: "Two equal peaks. Each gives as much as it gets, at any distance at which there is a valley."
-    vi: "Hai đỉnh bằng nhau. Mỗi đỉnh cho bao nhiêu thì nhận bấy nhiêu, ở mọi khoảng cách còn thung lũng."
+    vi: "Hai pic bằng nhau. Mỗi pic cho bao nhiêu thì nhận bấy nhiêu, ở mọi khoảng cách còn thung lũng."
   good:
     en: "Less than 1 percent is lost."
     vi: "Mất chưa tới 1 phần trăm."
   some:
     en: "Between 1 and 5 percent are lost. Push the peaks apart, or make the small one higher."
-    vi: "Mất từ 1 đến 5 phần trăm. Hãy kéo hai đỉnh ra xa, hoặc cho đỉnh nhỏ cao hơn."
+    vi: "Mất từ 1 đến 5 phần trăm. Hãy kéo hai pic ra xa nhau, hoặc cho pic nhỏ cao hơn."
   bad:
     en: "More than 5 percent are lost. The large peak takes it."
-    vi: "Mất hơn 5 phần trăm. Đỉnh lớn lấy phần này."
+    vi: "Mất hơn 5 phần trăm. Pic lớn lấy phần này."
 # From a grid and halving in Python, with math.erfc. By hand: equal peaks have the valley in the middle and 100 percent each.
 checks:
   - in: {rs: 1.25, h: 0.2}

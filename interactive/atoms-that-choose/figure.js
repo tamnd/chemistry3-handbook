@@ -24,7 +24,7 @@ chbFigure("atoms-that-choose", (function () {
         out.push('<path class="line" style="stroke-width:' + w + '" d="M' + x + " " + y[n] + "h140" + '"/>');
         out.push('<path fill="none" stroke="' + BLUE + '" stroke-width="' + (win ? 2.6 : 1.4) + '" d="M' + a + " " + TOP + "V" + t.f2(y[n] - 7) + '"/><path fill="' + BLUE + '" d="M' + (a - 5) + " " + t.f2(y[n] - 9) + "h10l-5 8Z" + '"/>');
         out.push(text("lab", a + 8, t.f2((TOP + y[n]) / 2 + 4), t.num(n ? m.cage : m.pairs, 0), "start", ' style="font-size:13px"'));
-        out.push(text("lab", x + 96, t.f2(y[n] - 7), n ? (vi ? "một tứ diện" : "one tetrahedron") : (vi ? "hai cặp" : "two pairs")));
+        out.push(text("lab", x + 96, t.f2(y[n] - 7), n ? (vi ? "một tứ diện" : "one tetrahedron") : (vi ? "hai đôi" : "two pairs")));
       });
       [82, 132].forEach(function (x) {
         for (k = -1; k < 2; k++) out.push(stick(x - 14, t.f2(y[0] + 24 + 4 * k), x + 14, t.f2(y[0] + 24 + 4 * k)));

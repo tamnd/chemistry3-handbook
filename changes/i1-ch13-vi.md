@@ -1,0 +1,2 @@
+- Added: Chapter 13 of I1, "Mercury and the inert pair", in Vietnamese, with the Vietnamese labels of 37 figures.
+- Changed: I1 Chapter 13, displayed equations write their numbers with `\qty`, and three moving figures use the Vietnamese words of the chapter. The values are the same.

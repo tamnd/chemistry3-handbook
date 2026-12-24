@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure o2-03-opening-star-and-eye from figs/O2/o2-03-opening-star-and-eye.py, function opening; fig:imi-opening -->
-<metadata id="m3-figure">{"name": "o2-03-opening-star-and-eye", "source": "figs/O2/o2-03-opening-star-and-eye.py", "function": "opening", "labels": ["fig:imi-opening"], "sha256": "a4d868ed5709310ea2097fbd98eaf14b450f601293ad29e3f2be505dc049583f", "kind": "drawing", "alt": "Left a dark sky with one faint star. A dashed line of light goes from it to the right, through the lens of an eye that is cut open, to the back of the eye. From there two thin lines open to a rod cell with many thin discs. Below, a card shows one molecule from a disc: bent retinal, and at its end the double bond between carbon and nitrogen in colour, with a wavy line to the protein."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-opening-star-and-eye", "source": "figs/O2/o2-03-opening-star-and-eye.py", "function": "opening", "labels": ["fig:imi-opening"], "sha256": "d37de495079a81f4b528b905b2d565c509b2b2107b2ed5170366b96839004c09", "kind": "drawing", "alt": "Left a dark sky with one faint star. A dashed line of light goes from it to the right, through the lens of an eye that is cut open, to the back of the eye. From there two thin lines open to a rod cell with many thin discs. Below, a card shows one molecule from a disc: bent retinal, and at its end the double bond between carbon and nitrogen in colour, with a wavy line to the protein."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

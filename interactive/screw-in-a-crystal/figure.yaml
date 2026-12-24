@@ -1,0 +1,87 @@
+# F7, chapter 13. A screw axis with bodies round it, and a copy that you turn and push. The still picture is figs/F7/f7-13-screw-in-a-crystal.py.
+# The checks: the distance from the moved body to the nearest place, from places made in Python. The length 100 is the height of one cell.
+uses: space
+inputs:
+  - key: axis
+    label: {en: "Axis (1 to 7: 2_1, 3_1, 3_2, 4_1, 4_2, 6_1, 6_3)", vi: "Trục (1 đến 7: 2_1, 3_1, 3_2, 4_1, 4_2, 6_1, 6_3)"}
+    min: 1
+    max: 7
+    step: 1
+    start: 2
+  - key: by
+    label: {en: "Turn the rings, degrees", vi: "Quay các vòng tròn, độ"}
+    min: 0
+    max: 360
+    step: 30
+    start: 120
+  - key: up
+    label: {en: "Push them up, twelfths of the cell", vi: "Đẩy chúng lên, phần mười hai của ô"}
+    min: 0
+    max: 12
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: climb
+    label: {en: "Push, percent of the cell", vi: "Đẩy, phần trăm của ô"}
+    digits: 1
+  - key: gap
+    label: {en: "From a ring to the nearest body, percent of the cell", vi: "Từ một vòng đến vật gần nhất, phần trăm của ô"}
+    digits: 1
+say:
+  start:
+    en: "Each blue ring lies round its own body. Turn the rings, and then push them."
+    vi: "Mỗi vòng xanh nằm quanh vật của nó. Hãy quay các vòng, rồi đẩy chúng."
+  fits:
+    en: "Each ring lies round a body again. This turn with this push is a move of the crystal."
+    vi: "Mỗi vòng lại nằm quanh một vật. Phép quay này cùng với lần đẩy này là một phép của tinh thể."
+  turnonly:
+    en: "You have only turned. The rings hang beside the bodies. They need a push along the axis."
+    vi: "Bạn mới chỉ quay. Các vòng treo cạnh các vật. Chúng cần một lần đẩy dọc theo trục."
+  wrong:
+    en: "The rings do not fit. Try another push, or another turn."
+    vi: "Các vòng không khớp. Hãy thử lần đẩy khác hoặc góc quay khác."
+checks:
+  - in: {axis: 1, by: 180, up: 6, turn: 0, tilt: 15}
+    out: {climb: 50, gap: 0, say: fits}
+  - in: {axis: 1, by: 180, up: 0, turn: 0, tilt: 15}
+    out: {climb: 0, gap: 50, say: turnonly}
+  - in: {axis: 2, by: 120, up: 4, turn: 0, tilt: 15}
+    out: {climb: 33.333333333333, gap: 0, say: fits}
+  - in: {axis: 3, by: 120, up: 4, turn: 0, tilt: 15}
+    out: {climb: 33.333333333333, gap: 33.333333333333, say: wrong}
+  - in: {axis: 3, by: 120, up: 8, turn: 0, tilt: 15}
+    out: {climb: 66.666666666667, gap: 0, say: fits}
+  - in: {axis: 4, by: 90, up: 3, turn: 0, tilt: 15}
+    out: {climb: 25, gap: 0, say: fits}
+  - in: {axis: 5, by: 90, up: 6, turn: 0, tilt: 15}
+    out: {climb: 50, gap: 0, say: fits}
+  - in: {axis: 5, by: 180, up: 0, turn: 0, tilt: 15}
+    out: {climb: 0, gap: 0, say: fits}
+  - in: {axis: 6, by: 60, up: 2, turn: 0, tilt: 15}
+    out: {climb: 16.666666666667, gap: 0, say: fits}
+  - in: {axis: 7, by: 60, up: 6, turn: 0, tilt: 15}
+    out: {climb: 50, gap: 0, say: fits}
+  - in: {axis: 7, by: 60, up: 0, turn: 0, tilt: 15}
+    out: {climb: 0, gap: 42, say: turnonly}
+  - in: {axis: 7, by: 120, up: 0, turn: 0, tilt: 15}
+    out: {climb: 0, gap: 0, say: fits}
+  - in: {axis: 2, by: 0, up: 0, turn: 0, tilt: 15}
+    out: {climb: 0, gap: 0, say: start}
+  - in: {axis: 6, by: 90, up: 4, turn: 0, tilt: 15}
+    out: {climb: 33.333333333333, gap: 21.740799788612, say: wrong}
+  - in: {axis: 2, by: 360, up: 12, turn: 0, tilt: 15}
+    out: {climb: 100, gap: 0, say: fits}
+  - in: {axis: 6, by: 30, up: 1, turn: 0, tilt: 15}
+    out: {climb: 8.333333333333, gap: 23.283187494262, say: wrong}

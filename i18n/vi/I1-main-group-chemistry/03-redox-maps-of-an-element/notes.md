@@ -26,7 +26,7 @@ Trong chương này không có thí nghiệm nào với một chất, và đó l
 
 ## Các con số từ đâu ra
 
-- *Năng lượng Gibbs.* Mọi thế điện cực, độ cao, hằng số và phần đều được tính cho cuốn sách này từ các bảng năm 1982 của Cục Tiêu chuẩn Quốc gia Mỹ [@wagman1982]. Các bảng ấy có ghi bản quyền, nên bộ số liệu của chương được dựng từ các bảng cũ hơn của Cục, vốn được dùng tự do [@wagman1968]. Một chương trình tính 14 dãy từ cả hai nguồn. Hai nguồn khớp nhau trong vòng 0,001 V ở mọi bước, trừ một bước. Với nitrate đến nitrous acid (axit nitrơ), bảng cũ cho 0,914 V và bảng mới cho 0,928.
+- *Năng lượng Gibbs.* Mọi thế điện cực, độ cao, hằng số và phần đều được tính cho cuốn sách này từ các bảng năm 1982 của Cục Tiêu chuẩn Quốc gia Hoa Kỳ [@wagman1982]. Các bảng ấy có ghi bản quyền, nên bộ số liệu của chương được dựng từ các bảng cũ hơn của Cục, vốn được dùng tự do [@wagman1968]. Một chương trình tính 14 dãy từ cả hai nguồn. Hai nguồn khớp nhau trong vòng 0,001 V ở mọi bước, trừ một bước. Với nitrate đến nitrous acid (axit nitrơ), bảng cũ cho 0,914 V và bảng mới cho 0,928.
 - *Sách khác.* Các sách giáo khoa cũ có những thế lệch vài phần trăm vôn, vì chúng dùng bảng khác. Chỉ nên so các con số từ cùng một nguồn.
 - *Chlorine trong nước.* Hằng số $\qty{4.58e-4}{}$ đến từ cùng các năng lượng ấy. Dung dịch đậm nhất, 0,09 mol/L, là một giá trị tròn cho nước dưới khí chlorine ở áp suất thường, và nó đếm tất cả chlorine mà nước đã nhận, kể cả phần đã phản ứng. Các phần được tính mà không kể đến việc các ion chịu ảnh hưởng của nhau.
 - *Acid hay ion.* Giá trị 7,55 là tính ra, không phải đo được. Các giá trị đo mà bạn gặp ở nơi khác có thể lệch ở chữ số cuối.

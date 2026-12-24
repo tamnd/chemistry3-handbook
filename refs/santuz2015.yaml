@@ -1,0 +1,13 @@
+key: santuz2015
+type: dataset
+authors: [Hubert Santuz]
+title: "MD simulation trajectory and related files for POPC bilayer (CHARMM36, Gromacs 4.5)"
+publisher: Zenodo
+year: 2015
+doi: 10.5281/zenodo.14066
+url: https://zenodo.org/records/14066
+accessed: 2026-12-24
+open: true
+note: "A computed sheet of 128 phospholipids in water at 303 K, licence CC0 1.0. Twelve of the molecules are in data/B1/lipid-sheet."
+uses:
+  B1/11: "Where the atoms of a sheet are."

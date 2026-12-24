@@ -14,7 +14,7 @@ SHELVES = {
 }
 DATA = """
 S1|What Things Are Made Of|elementary|1,2|297||||
-S2|Water, Ice and Steam|elementary|1,2|200||||
+S2|Water, Ice and Steam|elementary|1,2|309||||
 S3|Mixing and Separating|elementary|2,3|140|S1,S2|||
 S4|Cooking, Rusting and Burning|elementary|3,4|150|S3|||
 S5|Air, Rocks and Soil|elementary|3,4|150|S3|||
@@ -353,6 +353,7 @@ PAGES_FROM_DRAFTS = {
  "F1": "counted in the draft of the whole volume: 13 chapters 640, front matter 16, back matter with the index 30, solutions 70 (docs/plan/volumes/F1.md, section 2.3).",
  "F2": "counted in the draft of the whole volume: 14 chapters 638, front matter 20, back matter with the index 28, solutions 72 (docs/plan/volumes/F2.md, section 2.3).",
  "S1": "counted in the draft of the whole volume in 14 pt type: 11 chapters 232, front matter 16, back matter with the index 21, solutions 28 (docs/plan/volumes/S1.md, section 2.4).",
+ "S2": "counted in the draft of the whole volume in 14 pt type: 11 chapters 252, front matter 16, back matter with the index 15, solutions 26 (docs/plan/volumes/S2.md, section 2.4).",
  "F3": "counted in the draft of the whole volume: 13 chapters 612, front matter 18, back matter with the index 18, solutions 50 (docs/plan/volumes/F3.md, section 2.3).",
  "I1": "counted in the draft of the whole volume: 14 chapters 640, front matter 24, back matter with the index 25, solutions 62 (docs/plan/volumes/I1.md, section 2.3).",
  "O1": "counted in the draft of the whole volume: 14 chapters 650, solutions 78, index 2; front and back matter 48, counted in their own draft (docs/plan/volumes/O1.md, section 2.3).",

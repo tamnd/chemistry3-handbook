@@ -1,0 +1,42 @@
+# O2, chapter 7. Two molecules of ethanal become an aldol in base, one state at a time. The atoms, the bonds and the electron arrows are those of
+# mechanisms/two-ethanal-aldol-in-base.yaml. The still picture is figs/O2/o2-07-aldol-frames.py.
+inputs:
+  - key: step
+    label: {en: "The step", vi: "Bước số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: charge
+    label: {en: "Charge of the whole field", vi: "Điện tích của cả khung"}
+    digits: 0
+  - key: chain
+    label: {en: "Carbon atoms joined to the giver, with its own", vi: "Số nguyên tử carbon trong mạch của phân tử cho"}
+    digits: 0
+  - key: arrows
+    label: {en: "Pairs of electrons that move next", vi: "Số cặp electron di chuyển tiếp theo"}
+    digits: 0
+say:
+  s1:
+    en: "Step 1, move H. The base takes a proton from the alpha carbon of the giver."
+    vi: "Bước 1, bước đi H. Base lấy một proton từ carbon alpha của phân tử cho."
+  s2:
+    en: "Step 2, move E. The enolate attacks the C=O carbon atom of a second molecule, the taker."
+    vi: "Bước 2, bước đi E. Enolate tấn công nguyên tử carbon của C=O ở phân tử thứ hai, phân tử nhận."
+  s3:
+    en: "Step 3. The new bond, drawn thick, joins two chains of two into one of four. Water gives a proton to the oxygen atom."
+    vi: "Bước 3. Liên kết mới, vẽ nét đậm, nối hai mạch hai carbon thành một mạch bốn carbon. Nước đưa một proton cho nguyên tử oxygen."
+  s4:
+    en: "The end: 3-hydroxybutanal, and the base is there again. Go back with the slider: each step can also run backwards."
+    vi: "Kết thúc: 3-hydroxybutanal, và base lại có mặt như lúc đầu. Hãy kéo thanh trượt trở lại: mỗi bước cũng có thể đi ngược."
+# Counted by hand in the four fields of the still picture.
+checks:
+  - in: {step: 1}
+    out: {charge: -1, chain: 2, arrows: 3, say: s1}
+  - in: {step: 2}
+    out: {charge: -1, chain: 2, arrows: 3, say: s2}
+  - in: {step: 3}
+    out: {charge: -1, chain: 4, arrows: 2, say: s3}
+  - in: {step: 4}
+    out: {charge: -1, chain: 4, arrows: 0, say: s4}

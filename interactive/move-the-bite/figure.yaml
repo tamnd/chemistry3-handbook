@@ -1,0 +1,83 @@
+# I2, chapter 5. One band of the form exp(-4 ln 2 ((w - top)/width)^2) in white light with the same energy at each wavelength. The part that is left is
+# 10^(-layer x band). The colour comes from the fit of Wyman, Sloan and Shirley (2013) to the eye of the CIE. By hand: 10^7/500 = 20,000 per centimetre,
+# 119,627/500 = 239 kJ/mol. The brightness and the names of the colours in the checks are from the Python program figs/I2/_i2_05.py.
+# No place of the three sliders gives green: one band cannot do it (tried for all 5,382 places).
+inputs:
+  - key: nm
+    label: {en: "Top of the band, nm", vi: "Đỉnh của dải hấp thụ, nm"}
+    min: 380
+    max: 720
+    step: 5
+    start: 440
+  - key: wide
+    label: {en: "Width at half the height, nm", vi: "Độ rộng ở nửa chiều cao, nm"}
+    min: 40
+    max: 160
+    step: 10
+    start: 80
+  - key: layer
+    label: {en: "Layer: 1 is thin, 6 is thick", vi: "Lớp dung dịch: 1 là mỏng, 6 là dày"}
+    min: 1
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: wave
+    label: {en: "Top of the band, per centimetre", vi: "Đỉnh của dải, cm⁻¹"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: kj
+    label: {en: "Energy of this light", vi: "Năng lượng của ánh sáng này"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: left
+    label: {en: "Brightness that is left", vi: "Độ sáng còn lại"}
+    unit: "%"
+    digits: 0
+say:
+  white:
+    en: "What is left looks nearly white. This band takes little of the light that the eye uses well."
+    vi: "Phần còn lại trông gần như trắng. Dải này lấy đi rất ít phần ánh sáng mà mắt nhạy."
+  yellow:
+    en: "What is left looks yellow."
+    vi: "Phần còn lại có màu vàng."
+  orange:
+    en: "What is left looks orange."
+    vi: "Phần còn lại có màu cam."
+  pink:
+    en: "What is left looks pink."
+    vi: "Phần còn lại có màu hồng."
+  red:
+    en: "What is left looks red."
+    vi: "Phần còn lại có màu đỏ."
+  purple:
+    en: "What is left looks purple. No single light of the rainbow has this colour."
+    vi: "Phần còn lại có màu đỏ tía. Không có ánh sáng đơn sắc nào mang màu này."
+  violet:
+    en: "What is left looks violet."
+    vi: "Phần còn lại có màu tím."
+  blue:
+    en: "What is left looks blue."
+    vi: "Phần còn lại có màu xanh lam."
+  bluegreen:
+    en: "What is left looks blue-green."
+    vi: "Phần còn lại có màu xanh lam pha lục."
+checks:
+  - in: {nm: 440, wide: 80, layer: 3}
+    out: {wave: 22727, kj: 272, left: 90, say: yellow}
+  - in: {nm: 500, wide: 80, layer: 3}
+    out: {wave: 20000, kj: 239, left: 50, say: pink}
+  - in: {nm: 530, wide: 80, layer: 4}
+    out: {wave: 18868, kj: 226, left: 24, say: purple}
+  - in: {nm: 560, wide: 80, layer: 4}
+    out: {wave: 17857, kj: 214, left: 16, say: violet}
+  - in: {nm: 590, wide: 80, layer: 3}
+    out: {wave: 16949, kj: 203, left: 30, say: blue}
+  - in: {nm: 650, wide: 80, layer: 3}
+    out: {wave: 15385, kj: 184, left: 73, say: bluegreen}
+  - in: {nm: 380, wide: 40, layer: 1}
+    out: {wave: 26316, kj: 315, left: 100, say: white}
+  - in: {nm: 500, wide: 160, layer: 6}
+    out: {wave: 20000, kj: 239, left: 6, say: red}
+  - in: {nm: 480, wide: 80, layer: 6}
+    out: {wave: 20833, kj: 249, left: 55, say: orange}

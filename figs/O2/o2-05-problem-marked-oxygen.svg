@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure o2-05-problem-marked-oxygen from figs/O2/o2-05-problem-marked-oxygen.py, function marked; fig:acy-problem-mark -->
-<metadata id="m3-figure">{"name": "o2-05-problem-marked-oxygen", "source": "figs/O2/o2-05-problem-marked-oxygen.py", "function": "marked", "labels": ["fig:acy-problem-mark"], "sha256": "d0c7ddd26ae1d77bc683d87ee640ca56d0212143016bfdcc891cd4007f41c53d", "kind": "structure", "alt": "Left: methyl benzoate with a filled dot at the oxygen atom of its C=O, and a hydroxide ion without a dot. An arrow leads to two empty frames. The first has the words ester that is left over, the second the words what has formed."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-problem-marked-oxygen", "source": "figs/O2/o2-05-problem-marked-oxygen.py", "function": "marked", "labels": ["fig:acy-problem-mark"], "sha256": "053a9e8f04bd9a60fd7790dced5f3dabf26b022e75c0c2dffb3e28571904df7e", "kind": "structure", "alt": "Left: methyl benzoate with a filled dot at the oxygen atom of its C=O, and a hydroxide ion without a dot. An arrow leads to two empty frames. The first has the words ester that is left over, the second the words what has formed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

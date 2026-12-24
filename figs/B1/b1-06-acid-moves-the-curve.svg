@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-06-acid-moves-the-curve from figs/B1/b1-06-acid-moves-the-curve.py, function f; fig:hbn-acid -->
-<metadata id="m3-figure">{"name": "b1-06-acid-moves-the-curve", "source": "figs/B1/b1-06-acid-moves-the-curve.py", "function": "f", "labels": ["fig:hbn-acid"], "sha256": "c90d4a11a509bd13aaeb018c61916cfe018d575a27f33617ef1bf248f62cf620", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. Three S curves side by side for pH 7.6, 7.4 and 7.2, from left to right. At 5.3 kilopascals they have 0.84, 0.75 and 0.62. At 13.3 kilopascals they are close together near 0.97."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-acid-moves-the-curve", "source": "figs/B1/b1-06-acid-moves-the-curve.py", "function": "f", "labels": ["fig:hbn-acid"], "sha256": "69d72baeae0c3d816d513ba19c88d5f27abe5a1216e78b8f11d2c78c59961950", "kind": "graph", "alt": "A graph of the share of taken seats against the pressure of oxygen in kilopascals. Three S curves side by side for pH 7.6, 7.4 and 7.2, from left to right. At 5.3 kilopascals they have 0.84, 0.75 and 0.62. At 13.3 kilopascals they are close together near 0.97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

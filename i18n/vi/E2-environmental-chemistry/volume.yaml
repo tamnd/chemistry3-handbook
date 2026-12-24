@@ -1,0 +1,34 @@
+code: E2
+title: Hoá học môi trường
+description: >-
+  Nó đi về đâu, khi đã ra khỏi đường ống? Tập này đi theo từng chất qua không khí, nước, đất và sinh vật: carbon dioxide và ozone, nitrate và oxygen, thuỷ ngân và chì, DDT, nhựa và PFAS. Bạn đếm từng chất như đếm tiền trong hộp: cái gì vào, cái gì ra, và ở lại bao lâu. Bạn tính xem vì sao có một lỗ thủng ozone mở ra trên Nam Cực, vì sao một con sông ít oxygen nhất ở chỗ cách thị trấn hai ngày nước chảy, và vì sao một phân tử từ cánh đồng lại đến được một con chim cánh cụt. Mỗi chương giữ một cuốn sổ ba cột: cái gì đo được, cái gì tính ra, và cái gì người ta còn tranh luận. Ở đây không ai làm ra hay thu gom chất ô nhiễm nào. Cuối cùng, bạn lấy một câu trong bản tin và kiểm tra nó bằng số liệu mở.
+slug: environmental-chemistry
+level: undergraduate
+year: 2
+budget: 440                      # bản kế hoạch đếm được 584; Chương 1 và Chương 4 được làm và đếm trước (docs/plan/volumes/E2.md, Section 2.3)
+prerequisites: [P2]
+math3: []
+phys3: []
+cas: [59, 61]
+units: SI
+lean_lib: E2
+status: draft                    # khung của tập; các chương đến lần lượt
+chapters:
+  - 01-where-it-goes
+  - 02-will-it-move-will-it-last
+  - 03-the-air-we-have
+  - 04-the-ozone-layer
+  - 05-smog
+  - 06-greenhouse-gases
+  - 07-natural-water
+  - 08-oxygen-nutrients-and-dead-rivers
+  - 09-clean-water
+  - 10-metals
+  - 11-pesticides-plastics-and-persistent-molecules
+  - 12-waste-and-repair
+  - 13-measuring-a-trace
+  - 14-risk-and-decision
+source: content/E2-environmental-chemistry/volume.yaml
+source_hash: de77ddb0
+translator: agent:vi-2026-12
+reviewed_by: ""
