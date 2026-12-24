@@ -76,7 +76,7 @@ So **in a molecule with a centre, no vibration shows both in infrared and in Ram
 The three lines as three pictures.
 :::
 
-It is a small derivation with a large use. You take two spectra of an unknown molecule and lay them one above the other. You do not have to understand a single band. If one vibration is clearly in both, the molecule has *no* centre. But look twice. Two different vibrations can lie at nearly the same place by chance, and the larger the molecule, the easier this happens. (In ethene, which has a centre, it happens two times, @exr:see-ethene-two-lights.) When *most* of the places agree, chance is no longer a good explanation.
+It is a small derivation with a large use. You take two spectra of an unknown molecule and lay them one above the other. You do not have to understand a single band. If one vibration is in both, the molecule has *no* centre. But look twice. Two different vibrations can lie at nearly the same place by chance, and the larger the molecule, the easier this happens. (In ethene, which has a centre, it happens two times, @exr:see-ethene-two-lights.) When *most* of the places agree, chance is no longer a good explanation.
 
 Can you turn the sentence round? "Nothing in both, so there is a centre"? Careful. The derivation speaks only of molecules that have one. A flat ring with five equal corners has no centre, because each corner lies opposite an edge. And yet, when you work out its rows, $x$, $y$ and $z$ share none with the squares. Such groups are rare, but they exist. Also, a band may be too weak to be seen. So a band in both kinds of light is strong evidence against a centre, and no common band is only a hint for one.
 

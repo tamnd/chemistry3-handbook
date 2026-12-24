@@ -26,7 +26,7 @@ title: Solutions
 :::
 
 ::: answer chk:see-forms
-1. The trans form allows one band, so it is refuted, if no leak explains the three others. The cis form allows four and fits. That is no proof. The compound could still be something quite different.
+1. The trans form allows one band, so it is refuted, if no leak explains the three others. The cis form allows four and fits. That is no proof. The compound could still be something else.
 2. The band of the pattern "together". At 170° the two arrows are nearly opposite, and only a small sum is left of them. "Against each other" gives a large sum.
 3. With Raman light. The stretch "together" has a row with g.
 4. A band that you see is there. A band that you do not see can be absent, weak or hidden under another one.
@@ -58,7 +58,7 @@ title: Solutions
 :::
 
 ::: solution exr:see-rows-by-moves
-(a) $E$ and $C_3$ leave $z$ alone. The half turn about $x$ turns $z$ round, and so do $\sigma_\mathrm{h}$ and $S_3$. The mirror $\sigma_\mathrm{v}$ holds the axis $z$, so $z$ stays. This is $\mathrm{A_2''}$.
+(a) $E$ and $C_3$ do not change $z$. The half turn about $x$ turns $z$ round, and so do $\sigma_\mathrm{h}$ and $S_3$. The mirror $\sigma_\mathrm{v}$ holds the axis $z$, so $z$ stays. This is $\mathrm{A_2''}$.
 
 (b) $E$ gives 2. A turn by 120° gives $2\cos 120° = -1$. The half turn about $x$ leaves $x$ and turns $y$ round: $1 - 1 = 0$. The mirror $\sigma_\mathrm{h}$ leaves both: 2. $S_3$ does the same to them as $C_3$: −1. The mirror $\sigma_\mathrm{v}$ holds $x$ and turns $y$ round: 0. This is $\mathrm{E'}$.
 

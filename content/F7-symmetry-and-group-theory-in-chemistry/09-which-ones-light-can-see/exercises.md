@@ -81,7 +81,7 @@ Xenon tetrafluoride, $\ce{XeF4}$, is flat and square, with the group $\mathrm{D_
 
 (c) Suppose that it were a tetrahedron like methane. Give them again.
 
-(d) You have an infrared spectrum and a Raman spectrum of the gas, and they fit your answer to (a). Which of the two other shapes is refuted by the count alone, and which one is only made hard to believe?
+(d) You have an infrared spectrum and a Raman spectrum of the gas, and they fit your answer to (a). Which of the two other shapes is refuted by the count, without any wavenumber, and which one is only made hard to believe?
 :::
 
 ::: exercise exr:see-dichloroethene {level=2 kind=data}
@@ -195,7 +195,7 @@ A compound $\ce{MA2B2}$ could be a tetrahedron, or flat with the two atoms A sid
 
 (a) How many infrared bands, Raman lines and common places does each shape allow?
 
-(b) Which two shapes can the count never tell apart? Do the stretches of the bonds M-A alone help?
+(b) Which two shapes can the count never tell apart? Does it help to count only the stretches of the bonds M-A?
 
 (c) Think of a way to decide between these two that has nothing to do with light. How many *different* substances $\ce{MA2B2}$ can there be if the shape is a tetrahedron, and how many if it is flat?
 :::

@@ -17,8 +17,8 @@ The numbers are real [@regiec2025]. You work with them on paper. Such complexes 
 *Cover* @fig:see-platinum below with a sheet.
 
 1. Draw the two forms. Mark the bonds from platinum to chlorine with arrows, once "together" and once "against each other", and write under each of the four pictures whether the arrows cancel.
-2. Write the prediction in ink: *trans gives … bands, cis gives … bands.*
-3. Go through the lists A to E. For each of them write a full sentence, and choose one of these three beginnings: "It cannot be …", "It fits …, but … is not excluded", "I cannot say".
+2. Write the prediction in ink: how many bands a trans complex gives, and how many a cis complex gives.
+3. Go through the lists A to E. For each of them write a full sentence, and choose one of three kinds of answer. The list refutes a form. Or it fits a form, but does not exclude the other one. Or you cannot say.
 4. Give each of your sentences a number from 1 to 10 for how sure you are.
 5. Now read list F. It is another complex of platinum with two chlorine atoms, from another paper [@gwee2019], and it was measured as a powder. It has one broad band. Write a sentence for it as well.
 6. For each list with one band write down *one more measurement* that could decide. It must be one whose result differs for the two forms.

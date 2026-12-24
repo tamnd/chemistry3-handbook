@@ -22,7 +22,7 @@ For one lesson take @sec:see-push, @sec:see-one-sentence, @ex:see-co2 and @sec:s
 - *Platinum and chlorine.* The six lists are from two papers [@regiec2025; @gwee2019]. Our data folder says for each list how the authors found the form.
 - *Rows.* No row is typed into a figure. A program has the moves of each group as matrices. It lets them act on $x$, $y$, $z$ and on the six products, and finds the rows from this.
 - *Integrals.* All integrals over the square were worked out by hand and with a sum over four million little squares.
-- *Patterns.* The arrows of water and boron trifluoride come from the simple model with springs of Chapter 8. Those of carbon dioxide and of the silent vibration of sulfur hexafluoride follow from the symmetry alone, because these rows come only once.
+- *Patterns.* The arrows of water and boron trifluoride come from the simple model with springs of Chapter 8. Those of carbon dioxide and of the silent vibration of sulfur hexafluoride follow from the symmetry without any springs, because these rows come only once.
 - *Not found.* We know of no study that counted how many students make the three slips of this chapter.
 
 ## Where it goes
