@@ -24,12 +24,12 @@ The carbon atom of C=O has two bonds left. What stands at the other end of them 
 Eight families. The left side of each molecule is the same, a carbon group R and C=O. Only the partner on the right changes, and it gives the name.
 :::
 
-Cover the names and look at the partner only. An H gives an **aldehyde**. A carbon atom gives a **ketone**. An OH group gives a **carboxylic acid**, and an oxygen atom that goes on to a carbon atom gives an **ester**. A nitrogen atom gives an **amide**, a sulfur atom a **thioester**, and a chlorine atom an **acyl chloride**. When two C=O groups share one oxygen atom, the compound is an **acid anhydride**. You know the aldehyde, the ketone, the acid, the ester and the amide from F4. The other three are new, and you will meet them again in Chapter 5.
+Cover the names and look at the partner only. An H gives an *aldehyde*. A carbon atom gives a *ketone*. An OH group gives a *carboxylic acid*, and an oxygen atom that goes on to a carbon atom gives an *ester*. A nitrogen atom gives an *amide*, a sulfur atom a *thioester*, and a chlorine atom an *acyl chloride*. When two C=O groups share one oxygen atom, the compound is an *acid anhydride*. You know the aldehyde, the ketone, the acid, the ester and the amide from F4. The other three are new, and you will meet them again in Chapter 5.
 
 The left part of all eight molecules needs a name too, for in many reactions this part stays whole while the partner changes.
 
 ::: definition def:mov-acyl-group {lean="none: a definition, with nothing to prove"}
-**Acyl group.** An **acyl group** is a carbonyl group with an H atom or a carbon group on one side and one free place on the other side. The acyl group of acetic acid, $\ce{CH3-C(=O)-}$, is the **acetyl group**.
+**Acyl group.** An **acyl group** is a carbonyl group with an H atom or a carbon group on one side and one free place on the other side. The acyl group of acetic acid, $\ce{CH3-C(=O)-}$, is the *acetyl group*.
 :::
 
 So acetic acid is an acetyl group with OH, and acetamide is the same acetyl group with $\ce{NH2}$. Aspirin has an acetyl group on an oxygen atom. When you read "acetyl" on a label, think of $\ce{CH3-C(=O)-}$ and ask what holds it.

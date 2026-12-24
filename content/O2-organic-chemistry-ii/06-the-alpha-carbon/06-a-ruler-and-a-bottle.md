@@ -8,24 +8,7 @@ Two labs for this chapter. The first one needs paper and scissors, and it gives 
 
 **Not yet tested by a person.** We have computed the marks and the eight answers with a program. No person has cut out this ruler yet.
 
-::: lab lab:alp-ruler-of-shares (Two strips instead of a calculator) {kind=home kit=kitchen materials=none}
-
-Take half an hour. You need one sheet of stiff paper, a ruler, a pencil, and a pair of scissors.
-
-::: safety
-
-- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child under six does not take part, and an adult helps younger children with the cutting.
-- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country.
-- **Throw away:** the snippets go into the waste paper.
-
-:::
-
-**The strips.** @fig:alp-ruler has both. Cut two strips from the long side of the sheet, each 3 cm wide.
-
-1. *The strip of acids.* Draw a line of 28 cm and make a mark at each centimetre. Write the numbers from 8 to 36 at the marks, one for each centimetre. Now enter the C−H acids of the table in @sec:alp-push above the line, each at its place. Pentane-2,4-dione is at 8.95 and ethyl acetate at 25.6.
-2. *The strip of shares.* Draw a line of 16 cm with a mark in the middle. Write "50 %" there and draw a long arrow. To the *left* of the arrow write 76 %, 91 %, 97 % and 99 % at 1, 2, 3 and 4 cm, and 99.9 % at 6 cm. To the *right* write 24 %, 9 %, 3 % and 1 % at 1, 2, 3 and 4 cm, and 0.1 % at 6 cm.
-
-**Your work.** To ask for a base, lay the long arrow at the number of *its* acid: 15.9 for ethoxide, 9.99 for the phenoxide ion, 36 for the amide base. Then look for the C−H acid on the first strip, and read the share of enolate beside it. Do it for these eight pairs, and write down each share.
+These are the eight pairs that you will ask the ruler about. They stay on paper.
 
 | No. | Base | C−H acid |
 | --- | -------------------- | -------------------- |
@@ -37,6 +20,26 @@ Take half an hour. You need one sheet of stiff paper, a ruler, a pencil, and a p
 | 6 | phenoxide | pentane-2,4-dione |
 | 7 | phenoxide | ethyl 3-oxobutanoate |
 | 8 | the amide base | ethyl acetate |
+
+::: lab lab:alp-ruler-of-shares (Two strips instead of a calculator) {kind=home kit=kitchen materials=none}
+
+Take half an hour. You need one sheet of stiff paper, a ruler, a pencil, and a pair of scissors.
+
+::: safety
+
+- **Eyes:** paper and scissors need no safety glasses. They are for every lab in which something can splash or break.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child under six does not take part, and an adult helps younger children with the cutting.
+- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country.
+- **Throw away:** the snippets go into the waste paper.
+
+:::
+
+**The strips.** @fig:alp-ruler has both. Cut two strips from the long side of the sheet, each 3 cm wide.
+
+1. *The strip of acids.* Draw a line of 28 cm and make a mark at each centimetre. Write the numbers from 8 to 36 at the marks, one for each centimetre. Now enter the C−H acids of the table in @sec:alp-push above the line, each at its place. Pentane-2,4-dione is at 8.95 and ethyl acetate at 25.6.
+2. *The strip of shares.* Draw a line of 16 cm with a mark in the middle. Write "50 %" there and draw a long arrow. To the *left* of the arrow write 76 %, 91 %, 97 % and 99 % at 1, 2, 3 and 4 cm, and 99.9 % at 6 cm. To the *right* write 24 %, 9 %, 3 % and 1 % at 1, 2, 3 and 4 cm, and 0.1 % at 6 cm.
+
+**Your work.** To ask for a base, lay the long arrow at the number of *its* acid: 15.9 for ethoxide, 9.99 for the phenoxide ion, 36 for the amide base. Then look for the C−H acid on the first strip, and read the share of enolate beside it. Do it for the eight pairs of the table above, and write down each share.
 
 :::
 
