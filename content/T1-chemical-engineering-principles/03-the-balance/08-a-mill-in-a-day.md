@@ -32,11 +32,25 @@ You only read, count and calculate. It takes about 45 minutes. Nobody visits a m
 4. In the text of the same paper the molasses has 7.88 t. Put this number into the table. What happens to the gap?
 5. Two of the rows have the word "lost". How could anybody *weigh* a loss? Write down how you would find such a number.
 
-**Part 2. A mill with two holes.** This is the mill of Chapter 1, for 100 tonnes of cane, with our round numbers. Two streams are covered in @fig:mbl-data-mill-in-a-day: the steam of the evaporator, and the whole molasses.
+**Part 2. A mill with two holes.** This is the mill of Chapter 1, for 100 tonnes of cane, with our round numbers. Two streams are covered in @fig:mbl-data-mill-in-a-day: the steam of the evaporator, and the whole molasses. The table has the others, in tonnes. An empty place means that there is none of it.
 
 ::: figure fig:mbl-data-mill-in-a-day {fig=t1-03-data-mill-in-a-day width=1}
-The mill for 100 tonnes of cane, in tonnes. Two streams have a question mark. The numbers are our round numbers.
+The mill for 100 tonnes of cane. Two streams have a question mark.
 :::
+
+| Stream | Water | Sugar | Fibre | Other |
+| -------------------------------- | ---: | ---: | ---: | ---: |
+| 1 cane | 70 | 14 | 14 | 2 |
+| 4 water for the press | 20 | | | |
+| 5 wet fibre | 14 | 1 | 14 | |
+| 7 mud | 3 | | | 1 |
+| 8 clear juice | 73 | 13 | | 1 |
+| 9 steam of the evaporator | ? | | | |
+| 10 syrup | 8 | 13 | | 1 |
+| 11 steam from the crystals | 6.8 | | | |
+| 14 molasses | ? | ? | | ? |
+| 16 steam from the dryer | 0.2 | | | |
+| 17 raw sugar | | 11 | | |
 
 6. How many numbers are missing? Count them.
 7. Put the line round the whole mill. Four substances give four balances. Does the balance of the fibre help you? How much is still free?

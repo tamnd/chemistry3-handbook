@@ -44,7 +44,7 @@ For the whole mass, and for the atoms of each element, *made* and *used up* are 
 The four terms and what they do to the store. Two of them cross the line. The other two happen inside it.
 :::
 
-In @fig:mbl-four-terms two arrows go up to the store and two go down. *In* and *out* cross the line. *Made* and *used up* do not cross anything, and that is why people forget them. Think of a candle in a closed box. No carbon dioxide comes in, none goes out, and still there is more of it at the end. It was made. The wax was used up. The whole mass in the box has not moved by a milligram.
+In @fig:mbl-four-terms two arrows fill the store and two empty it. *In* and *out* cross the line. *Made* and *used up* do not cross anything, and that is why people forget them. Think of a candle in a closed box. No carbon dioxide comes in, none goes out, and still there is more of it at the end. It was made. The wax was used up. The whole mass in the box has not moved by a milligram.
 
 In this chapter nothing reacts. We dry, boil down, mix, part and wash. So we cross out two terms, and we always say why: *no reaction*. Chapter 4 brings them back.
 

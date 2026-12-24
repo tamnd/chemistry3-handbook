@@ -5,7 +5,7 @@ title: Answers
 ## The questions of the sections
 
 ::: answer chk:mbl-first-account
-1. The kettle: *in*, *made* and *used up* are zero. The hose: *stored*, *made* and *used up*. The jar with the candle: *in*, *out* and *used up*, because carbon dioxide is only made there. The closed tin: all of them.
+1. A, the pot: *in*, *made* and *used up* are zero. B, the hose: *stored*, *made* and *used up*. C, the jar with the candle: *in*, *out* and *used up*, because carbon dioxide is only made there. D, the closed tin: all of them.
 2. $120 - 150 = -30$ kg are stored in this hour, so 270 kg are inside at the end.
 3. The dry stuff is 15 g at the beginning and at the end. At the end it is 80 percent of the whole, so the slices weigh $15/0.80 = 18.75$ g.
 4. The two percentages have different wholes, 100 g of fresh bread and 70.5 g of dry bread. They must not be taken away from each other. The bread lost 29.5 g.
