@@ -1,0 +1,13 @@
+key: amyes1996
+type: article
+authors: [Tina L. Amyes, John P. Richard]
+title: "Determination of the pKa of Ethyl Acetate: Brønsted Correlation for Deprotonation of a Simple Oxygen Ester in Aqueous Solution"
+journal: Journal of the American Chemical Society
+volume: 118
+year: 1996
+pages: 3129-3141
+doi: 10.1021/ja953664v
+open: false
+note: "The value 25.6 with an error of 0.5. We read the abstract only."
+uses:
+  O2/06: The acid number of the alpha hydrogen in the table of Section 6.1.

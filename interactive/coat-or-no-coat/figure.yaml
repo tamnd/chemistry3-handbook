@@ -1,0 +1,64 @@
+# O2, chapter 2. A plan on paper for a ring with a ketone and an ester: with a coat or without one, a mild or a strong hydride, and the
+# coat off or not. The rules are those of the text: a mild hydride changes a ketone and no ester, a strong one changes both, and an
+# acetal stands both. There are no amounts and no names of reagents. The still picture is figs/O2/o2-02-plan-with-a-coat.py.
+inputs:
+  - key: coat
+    label: {en: "First: 0 no coat, 1 a coat on the ketone", vi: "Trước hết: 0 không áo, 1 mặc áo cho ketone"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: strong
+    label: {en: "Then: 0 a mild hydride, 1 a strong one", vi: "Sau đó: 0 hydride nhẹ, 1 hydride mạnh"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: open
+    label: {en: "At the end: 0 nothing, 1 acid with water", vi: "Cuối cùng: 0 không làm gì, 1 acid với nước"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: ketones
+    label: {en: "Ketone groups that you see at the end", vi: "Số nhóm ketone thấy được lúc cuối"}
+    digits: 0
+  - key: esters
+    label: {en: "Ester groups at the end", vi: "Số nhóm ester lúc cuối"}
+    digits: 0
+  - key: ohs
+    label: {en: "OH groups at the end", vi: "Số nhóm OH lúc cuối"}
+    digits: 0
+say:
+  both:
+    en: "Both groups changed. The strong hydride cannot tell them apart, and the ketone is lost."
+    vi: "Cả hai nhóm đều đổi. Hydride mạnh không phân biệt được chúng, và ketone bị mất."
+  ketone:
+    en: "Only the ketone changed. If this is your aim, you need no coat: the mild hydride can tell the two groups apart."
+    vi: "Chỉ ketone đổi. Nếu đó là mục tiêu thì không cần áo: hydride nhẹ phân biệt được hai nhóm."
+  still:
+    en: "Nothing changed below the coat. The ketone is hidden, and the mild hydride does not touch the ester. Two steps for nothing."
+    vi: "Không có gì đổi dưới lớp áo. Ketone được che, còn hydride nhẹ không đụng đến ester. Mất công mà không được gì."
+  worn:
+    en: "Only the ester changed, but the ketone still wears its coat. What takes the coat off?"
+    vi: "Chỉ ester đổi, nhưng ketone vẫn còn mặc áo. Cái gì cởi được áo ra?"
+  aim:
+    en: "Only the ester changed, and the ketone is back. This is the plan of the lower line."
+    vi: "Chỉ ester đổi, và ketone đã trở lại. Đây chính là kế hoạch ở hàng dưới."
+# By hand, from the rules in the first lines, for each of the choices.
+checks:
+  - in: {coat: 0, strong: 1, open: 0}
+    out: {ketones: 0, esters: 0, ohs: 2, say: both}
+  - in: {coat: 0, strong: 0, open: 0}
+    out: {ketones: 0, esters: 1, ohs: 1, say: ketone}
+  - in: {coat: 0, strong: 0, open: 1}
+    out: {ketones: 0, esters: 1, ohs: 1, say: ketone}
+  - in: {coat: 1, strong: 0, open: 0}
+    out: {ketones: 0, esters: 1, ohs: 0, say: still}
+  - in: {coat: 1, strong: 0, open: 1}
+    out: {ketones: 1, esters: 1, ohs: 0, say: still}
+  - in: {coat: 1, strong: 1, open: 0}
+    out: {ketones: 0, esters: 0, ohs: 1, say: worn}
+  - in: {coat: 1, strong: 1, open: 1}
+    out: {ketones: 1, esters: 0, ohs: 1, say: aim}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure a1-09-rate-of-two-roads from figs/A1/a1-09-rate-of-two-roads.py, function roads; fig:grv-two-roads -->
-<metadata id="m3-figure">{"name": "a1-09-rate-of-two-roads", "source": "figs/A1/a1-09-rate-of-two-roads.py", "function": "roads", "labels": ["fig:grv-two-roads"], "sha256": "4e958ee29dbe7a983bea2379eec77d2148bfcb5c77069df2c120c9215d769ef3", "kind": "graph", "alt": "Two curves against the supersaturation ratio, without numbers. Growth rises as a straight line. The birth of seeds stays almost zero for a long time and then shoots up and crosses the line. Left of the crossing stands: few seeds, large crystals. Right of it: many seeds, small grains."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-rate-of-two-roads", "source": "figs/A1/a1-09-rate-of-two-roads.py", "function": "roads", "labels": ["fig:grv-two-roads"], "sha256": "81d25b5275d3f56a4ce25f895e1b46518637bc4a0583ad70286b1dd131d01941", "kind": "graph", "alt": "Two curves against the supersaturation ratio, without numbers. Growth rises as a straight line. The birth of seeds stays almost zero for a long time and then shoots up and crosses the line. Left of the crossing stands: few seeds, large crystals. Right of it: many seeds, small grains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

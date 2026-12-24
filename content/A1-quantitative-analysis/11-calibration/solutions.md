@@ -106,7 +106,7 @@ title: Answers
 
 :::: solution exr:cal-iron-in-wine
 (a) The mean of the additions is 1.5, and the mean of the readings is 0.242. The slope is
-$$ \frac{(-1.5)(-0.090) + (-0.5)(-0.029) + (0.5)(0.028) + (1.5)(0.091)}{2.25 + 0.25 + 0.25 + 2.25} = \frac{0.300}{5.00} = 0.0600 . $$
+$$ \frac{(-\qty{1.5}{})(-\qty{0.090}{}) + (-\qty{0.5}{})(-\qty{0.029}{}) + (\qty{0.5}{})(\qty{0.028}{}) + (\qty{1.5}{})(\qty{0.091}{})}{\qty{2.25}{} + \qty{0.25}{} + \qty{0.25}{} + \qty{2.25}{}} = \frac{\qty{0.300}{}}{\qty{5.00}{}} = \qty{0.0600}{} . $$
 The height at zero is $0.242 - 1.5 \times 0.0600 = 0.152$, and $0.152/0.0600 = 2.53$ mg/L (@fig:cal-answer-additions).
 
 ::: figure fig:cal-answer-additions {fig=a1-11-answer-additions width=1}
@@ -116,7 +116,7 @@ For @exr:cal-iron-in-wine. The line runs back to $-2.53$ mg/L. The bar at the cr
 (b) The wine was thinned from 20 to 50 mL. $2.53 \times 50/20 = 6.3$ mg/L.
 
 (c) The residuals are 0, 1, $-2$ and 1 thousandths. The sum of their squares is 6, and for four points and a line one divides by two: $s = 0.0017$. The crossing is $2.53 + 1.5 = 4.03$ away from the mean of the additions, so
-$$ u = \frac{0.0017}{0.0600}\sqrt{\frac{1}{4} + \frac{4.03^2}{5.00}} = 0.054\ \mathrm{mg/L} . $$
+$$ u = \frac{\qty{0.0017}{}}{\qty{0.0600}{}}\sqrt{\frac{1}{4} + \frac{\qty{4.03}{}^2}{\qty{5.00}{}}} = \qty{0.054}{}\ \mathrm{mg/L} . $$
 For the wine this is 0.14 mg/L.
 
 (d) The colour of the wine is a shift. Additions do not mend it, and each reading is too high by 0.012. The line goes down by this amount and keeps its slope: $(0.152 - 0.012)/0.0600 = 2.33$ mg/L, and $5.8$ mg/L in the wine. The background made 9 percent, four times as much as the bar.

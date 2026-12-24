@@ -14,7 +14,7 @@ chbFigure("slices-slider", (function () {
     },
     draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], vi = t.lang === "vi", top = Math.max(1, dark(v, 10)), k, h, x;
-      out.push('<text class="num" x="4" y="11">' + (vi ? "chùm sáng" : "the beam") + "</text>");
+      out.push('<text class="num" x="4" y="11">' + (vi ? "chùm ánh sáng" : "the beam") + "</text>");
       for (k = 0; k <= v.slices; k++) {
         h = 56 * left(v, k); x = k ? X0 + STEP * (k - 1) : 4;
         out.push('<rect x="' + t.f2(x) + '" y="' + t.f2(MID - h / 2) + '" width="' + t.f2(k === v.slices ? W - 4 - x : k ? STEP : X0 - 4) + '" height="' + t.f2(h) + '" fill="#F2B705" fill-opacity="0.45"/>');

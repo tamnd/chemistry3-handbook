@@ -91,7 +91,7 @@ $$ c_0 = \frac{100\,V}{600 + V} $$
 millilitres of the thin blue in it. In the simulated lab $V$ was 15 mL, and this makes 2.44 mL.
 
 The five points of the simulation give the slope 0.0935 for one millilitre and the height 0.227 (@fig:cal-lab-line). The crossing is at $-2.43$. The points scatter with 0.007, and the bar is
-$$ u = \frac{0.007}{0.0935}\sqrt{\frac{1}{5} + \frac{(2.43 + 2)^2}{10}} = 0.11\ \mathrm{mL} . $$
+$$ u = \frac{\qty{0.007}{}}{\qty{0.0935}{}}\sqrt{\frac{1}{5} + \frac{(\qty{2.43}{} + 2)^2}{10}} = \qty{0.11}{}\ \mathrm{mL} . $$
 
 ::: figure fig:cal-lab-line {fig=a1-11-lab-additions-line width=1}
 What you should get. The unknown with its additions (blue, full points) and the row in plain water (grey, open points). Simulated, with an error of 0.05 mL in each volume and of 0.7 in each red number.

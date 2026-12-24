@@ -10,3 +10,12 @@ layout:
     - [0, 0]
     - [0.866, -0.5]
     - [0, 1]
+space:
+  source: 'NIST CCCBDB, Release 22, experimental geometry, with the numbers of Sverdlov, Kovner and Krainov, "Vibrational Spectra of Polyatomic Molecules", 1974'
+  xyz:
+    - [0, 0, 1.7363]
+    - [0, 0, 0.4123]
+    - [0, 1.4382, -0.5128]
+    - [0, -1.4382, -0.5128]
+    - [0, 0.9266, 2.2713]
+    - [0, -0.9266, 2.2713]

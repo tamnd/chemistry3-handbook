@@ -1,0 +1,16 @@
+id: protonated-1-1-diethoxyethane
+name: 1,1-diethoxyethane with a proton on an oxygen atom
+formula: C6H15O2
+charge: 1
+smiles: "CC(OCC)[OH+]CC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0, 1.875]
+    - [0, 0.875]
+    - [-0.866, 0.375]
+    - [-0.866, -0.625]
+    - [-1.732, -1.125]
+    - [0.866, 0.375]
+    - [0.866, -0.625]
+    - [1.732, -1.125]

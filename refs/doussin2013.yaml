@@ -1,0 +1,11 @@
+key: doussin2013
+type: article
+authors: [Jean-François Doussin, Anne Monod]
+title: "Structure-activity relationship for the estimation of OH-oxidation rate constants of carbonyl compounds in the aqueous phase"
+journal: "Atmospheric Chemistry and Physics"
+volume: 13
+year: 2013
+pages: 11625-11641
+doi: 10.5194/acp-13-11625-2013
+open: true
+note: "Table 1 has the constants of water on C=O with a preferred value for each substance, and Table 2 the speeds. A speed with a star was calculated from the constant. The numbers are in data/O2/hydration-constants."
