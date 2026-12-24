@@ -37,7 +37,7 @@ A **temperature inversion** is a layer of air in which the temperature rises wit
 The word means "turned round". Nothing is wrong with warm air on top. It lies there as oil lies on water, and that is the trouble: it lies still. @fig:smg-kink shows such a lid, measured by a balloon.
 
 ::: figure fig:smg-kink {fig=e2-05-temperature-kink width=1}
-Two mornings over Salt Lake City, in December 2024, at five o'clock. On the 6th the air is colder at the ground than anywhere else below 3 km. On the 10th it gets colder with every step up. The dashed lines are a parcel of smoke that starts 3 degrees warmer than the ground air. Measured by weather balloons [@igra2026]; the parcel is computed.
+Two mornings over Salt Lake City, in December 2024, at five o'clock. On the 6th the air is colder at the ground than anywhere else below 3 km. On the 10th it gets colder with every step, up to 1800 m. The dashed lines are a parcel of smoke that starts 3 degrees warmer than the ground air. Measured by weather balloons [@igra2026]; the parcel is computed.
 :::
 
 ::: example ex:smg-parcel (How high does the smoke rise?)
