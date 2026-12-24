@@ -38,16 +38,16 @@ readout:
 say:
   hidden:
     en: "Turn the piece. Can you find small groups that end? Are there balls of two colours in turn? Say the name, and then set the name to 1."
-    vi: "Hãy xoay mẫu này. Bạn có tìm thấy những nhóm nhỏ tách rời nhau không? Có hai màu xen kẽ nhau không? Hãy nói tên, rồi đặt tên thành 1."
+    vi: "Hãy xoay mẫu này. Bạn có tìm thấy những nhóm nhỏ tách rời nhau không? Có hai màu xen kẽ nhau không? Hãy nói tên, rồi đặt hộp Hiện tên thành 1."
   metal:
     en: "A metal, copper. All balls are the same, and they lie close together. The pool of electrons between them is not drawn."
-    vi: "Kim loại, đồng. Mọi quả cầu giống nhau và nằm sát nhau. Biển electron ở giữa không được vẽ."
+    vi: "Kim loại, đồng. Mọi quả cầu giống nhau và nằm sát nhau. Bể electron ở giữa không được vẽ."
   molecules:
     en: "Small molecules, solid carbon dioxide. Each group of three ends, and no stick goes from one group to the next."
     vi: "Phân tử nhỏ, carbon dioxide rắn. Mỗi nhóm ba nguyên tử tách riêng, và không que nào nối nhóm này với nhóm kia."
   giant:
     en: "One net of covalent bonds, silicon. Follow the sticks: you get from each ball to each other ball. In the real crystal every atom has four neighbours."
-    vi: "Một mạng liên kết cộng hoá trị, silicon. Đi theo các que nối, bạn tới được mọi quả cầu. Trong tinh thể thật, mỗi nguyên tử có bốn nguyên tử lân cận."
+    vi: "Một mạng liên kết cộng hoá trị, silicon. Đi theo các que nối, bạn tới được mọi quả cầu. Trong tinh thể thật, mỗi nguyên tử có bốn hàng xóm."
   ions:
     en: "Ions, table salt. The two colours stand in turn in all three directions, and there is no pair that belongs together."
     vi: "Ion, muối ăn. Hai màu xen kẽ nhau theo cả ba hướng, và không có cặp nào thuộc riêng về nhau."

@@ -1,0 +1,6 @@
+"$\\text{left, \\%}$": "$\\text{còn lại, \\%}$"
+"number of steps": "số bước"
+"95 \\% a step": "95\\% mỗi bước"
+"80 \\% a step": "80\\% mỗi bước"
+"60 \\% a step": "60\\% mỗi bước"
+"What is left in percent, from 0 to 10 steps, as three rows of points that fall from 100. With 95 percent for each step 60 are left after ten steps. With 80 percent 51 are left after three steps and 11 after ten. With 60 percent 22 are left after three steps and less than 1 after ten.": "Phần còn lại tính bằng phần trăm, từ 0 đến 10 bước, là ba dãy điểm đi xuống từ 100. Với 95 phần trăm cho mỗi bước, sau mười bước còn 60. Với 80 phần trăm, sau ba bước còn 51 và sau mười bước còn 11. Với 60 phần trăm, sau ba bước còn 22 và sau mười bước còn chưa đến 1."

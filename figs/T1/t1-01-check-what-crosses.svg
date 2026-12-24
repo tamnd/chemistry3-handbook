@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t1-01-check-what-crosses from figs/T1/t1-01-check-what-crosses.py, function way; fig:pla-check-what-crosses -->
-<metadata id="m3-figure">{"name": "t1-01-check-what-crosses", "source": "figs/T1/t1-01-check-what-crosses.py", "function": "way", "labels": ["fig:pla-check-what-crosses"], "sha256": "bc8b8677c43d6e6e113042a01c71028e269177bc3f8d6152a184d36311e5b32b", "kind": "drawing", "alt": "Three boxes in a row: part, ferment, mix. Stream 1 milk enters part. Stream 2 cream leaves part at the top. Stream 3 thin milk goes to ferment. Stream 4 a culture enters ferment from above. Stream 5 plain yoghurt goes to mix. Stream 6 fruit enters mix from above, and stream 7 fruit yoghurt leaves. Line A goes round everything, B round part, C round ferment, and D round ferment and mix."}</metadata>
+<metadata id="m3-figure">{"name": "t1-01-check-what-crosses", "source": "figs/T1/t1-01-check-what-crosses.py", "function": "way", "labels": ["fig:pla-check-what-crosses"], "sha256": "aa9d832dd5498fc8580c0c6f3395311a81f8980ead2e09716dc3850094977d05", "kind": "drawing", "alt": "Three boxes in a row: part, ferment, mix. Stream 1 milk enters part. Stream 2 cream leaves part at the top. Stream 3 thin milk goes to ferment. Stream 4 a culture enters ferment from above. Stream 5 plain yoghurt goes to mix. Stream 6 fruit enters mix from above, and stream 7 fruit yoghurt leaves. Line A goes round everything, B round part, C round ferment, and D round ferment and mix."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

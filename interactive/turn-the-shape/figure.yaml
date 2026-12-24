@@ -36,7 +36,7 @@ say:
     vi: "Bạn đang nhìn dọc theo một nút. Theo hướng này hàm bằng không, ở mọi khoảng cách tới hạt nhân."
   plus:
     en: "A blue part points at you more or less. Turn until the number is zero: then you look along a node."
-    vi: "Một phần màu xanh đang hướng về phía bạn. Hãy xoay đến khi con số bằng không: lúc ấy bạn nhìn dọc theo một nút."
+    vi: "Một phần màu xanh lam đang hướng về phía bạn. Hãy xoay đến khi con số bằng không: lúc ấy bạn nhìn dọc theo một nút."
   minus:
     en: "An orange part points at you more or less. Turn until the number is zero: then you look along a node."
     vi: "Một phần màu cam đang hướng về phía bạn. Hãy xoay đến khi con số bằng không: lúc ấy bạn nhìn dọc theo một nút."

@@ -23,7 +23,7 @@ inputs:
     start: 14
 readout:
   - key: near
-    label: {en: "Nearest neighbours of the dark atom", vi: "Số nguyên tử gần nguyên tử sẫm màu nhất"}
+    label: {en: "Nearest neighbours of the dark atom", vi: "Số láng giềng gần nhất của nguyên tử sẫm màu"}
     digits: 0
   - key: d
     label: {en: "Distance to them", vi: "Khoảng cách tới chúng"}
@@ -39,10 +39,10 @@ readout:
 say:
   white:
     en: "White tin: four neighbours, and two more almost as near, on the thin sticks at 318 pm. The atoms fill the space well."
-    vi: "Thiếc trắng: bốn nguyên tử lân cận, và thêm hai nguyên tử gần như thế, trên các thanh mảnh ở 318 pm. Các nguyên tử lấp không gian khá kín."
+    vi: "Thiếc trắng: bốn láng giềng, và thêm hai láng giềng gần như thế, trên các que mảnh ở 318 pm. Các nguyên tử lấp không gian khá kín."
   grey:
     en: "Grey tin: four neighbours, nearer than in white tin, at the corners of a tetrahedron. Between them there is empty space."
-    vi: "Thiếc xám: bốn nguyên tử lân cận, gần hơn so với thiếc trắng, ở các đỉnh của một tứ diện. Giữa chúng là khoảng trống."
+    vi: "Thiếc xám: bốn láng giềng, gần hơn so với thiếc trắng, ở các đỉnh của một tứ diện. Giữa chúng là khoảng trống."
 # From a second program (Python). By hand for grey tin: 8 x 118.71 g in 6.02214e23 cells of 6.489^3 = 273.2 cubic angstroms is 5.77 g/cm3.
 checks:
   - in: {solid: 0, turn: 24, tilt: 14}

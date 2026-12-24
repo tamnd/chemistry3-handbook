@@ -84,7 +84,7 @@ The product of the parabola with levels 1, 2 and 3. The area under the first pro
 
 ::: example ex:ope-parabola-in-parts (The parabola in parts)
 The parabola of @ex:ope-parabola-energy, normalized, gives three areas:
-$$ c_1 = 0.99928, \qquad c_2 = 0, \qquad c_3 = 0.03701. $$
+$$ c_1 = \qty{0.99928}{}, \qquad c_2 = 0, \qquad c_3 = \qty{0.03701}{}. $$
 All shares with an even number are zero, because the parabola is the same from the left and from the right. For an odd number the area is $c_j = 8\sqrt{15}/(j\pi)^3$. The squares are
 $$ c_1^2 = \left(\frac{8\sqrt{15}}{\pi^3}\right)^2 = \qty{0.9986}{}, $$
 and 0.0014 for level 3. Level 5 has 0.00006.

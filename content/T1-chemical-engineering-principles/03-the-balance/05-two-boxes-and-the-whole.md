@@ -40,10 +40,10 @@ Orange juice that has been boiled down is easy to ship, but it has lost some of 
 *Which line first?* Count at the line round the whole. It cuts streams 1, 5 and 6. These have $2 + 1 + 2 = 5$ numbers, and 3 are known. There are 2 balances, so nothing is free. Begin here.
 
 *The whole plant.* The tie is the sugar: 120 kg. In the product it is 42 percent:
-$$ m_6 = \frac{\qty{120}{kg}}{0.42} = \qty{285.7}{kg} , \qquad m_5 = \qty{1000}{kg} - \qty{285.7}{kg} = \qty{714.3}{kg} . $$
+$$ m_6 = \frac{\qty{120}{kg}}{\qty{0.42}{}} = \qty{285.7}{kg} , \qquad m_5 = \qty{1000}{kg} - \qty{285.7}{kg} = \qty{714.3}{kg} . $$
 
 *The evaporator.* Now 714.3 kg of water are known. The sugar of stream 2 is the sugar of stream 4:
-$$ 0.12\,m_2 = 0.65\,(m_2 - 714.3) . $$
+$$ \qty{0.12}{}\,m_2 = \qty{0.65}{}\,(m_2 - \qty{714.3}{}) . $$
 So $0.53\,m_2 = 464.3$, and $m_2 = 876$ kg. Then $1000 - 876 = 124$ kg go round.
 
 *Check with the mixer,* which we have not used. The thick juice is $876 - 714.3 = 161.7$ kg with 105.1 kg of sugar. The 124 kg from the side road bring 14.9 kg. Together this is 120.0 kg of sugar in 285.7 kg. It agrees.
@@ -75,11 +75,11 @@ The same box, used again and again, has a surprise in it. You have sand with sal
 
 ::: example ex:mbl-washing (Three litres in two ways)
 *Once.* The sand holds 0.1 L with all the salt. 3 L of clean water come in, and all is stirred. Now the salt is spread over 3.1 L. The water runs off, and 0.1 L stays. Of the salt there stays
-$$ \frac{\qty{0.1}{L}}{\qty{3.1}{L}} = 0.032 , $$
+$$ \frac{\qty{0.1}{L}}{\qty{3.1}{L}} = \qty{0.032}{} , $$
 which is 3.2 percent.
 
 *Three times.* Each time 1 L comes in, and the salt spreads over 1.1 L. The share that stays each time is
-$$ \frac{\qty{0.1}{L}}{\qty{1.1}{L}} = 0.091 . $$
+$$ \frac{\qty{0.1}{L}}{\qty{1.1}{L}} = \qty{0.091}{} . $$
 After three times it is $0.091 \times 0.091 \times 0.091 = 0.00075$, which is 0.075 percent.
 
 *Look back.* It is the same water and the same sand, and 40 times less salt is left. The second litre meets sand that is already nearly clean, and it leaves cleaner.
