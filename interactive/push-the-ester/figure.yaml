@@ -1,0 +1,51 @@
+# O2, chapter 5. How much ester is there at the end, for n parts of alcohol and one part of acid and a constant K? The share x is the root of
+# x * x = K (1 - x)(n - x). For ethanol and acetic acid K is about 4 (Berthelot and Pean de Saint-Gilles, in Nernst 1904, p. 449). The heights of the blocks are
+# drawn against the tallest one. The still picture is figs/O2/o2-05-push-the-ester.py.
+inputs:
+  - key: n
+    label: {en: "Parts of alcohol for one part of acid", vi: "Số phần alcohol cho một phần acid"}
+    min: 0.5
+    max: 20
+    step: 0.5
+    start: 3
+  - key: k
+    label: {en: "Equilibrium constant K", vi: "Hằng số cân bằng K"}
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 4
+readout:
+  - key: x
+    label: {en: "Share of the acid that has become ester", vi: "Phần acid đã thành ester"}
+    digits: 3
+  - key: use
+    label: {en: "Share of the alcohol that has become ester", vi: "Phần alcohol đã thành ester"}
+    digits: 3
+say:
+  few:
+    en: "There is less alcohol than acid. Now the alcohol is the partner that is used better, and much acid is left."
+    vi: "Alcohol ít hơn acid. Bây giờ alcohol được dùng tốt hơn, và còn thừa nhiều acid."
+  less:
+    en: "Less than half of the acid is ester. A small constant needs a big crowd of alcohol."
+    vi: "Chưa đến một nửa lượng acid thành ester. Hằng số nhỏ thì cần rất nhiều alcohol."
+  more:
+    en: "More than half of the acid is ester. Look at the grey block: it is the price in alcohol that is left over."
+    vi: "Hơn một nửa lượng acid đã thành ester. Hãy nhìn khối màu xám: đó là cái giá, phần alcohol còn thừa."
+  nearly:
+    en: "Nearly all of the acid is ester. More alcohol would help only a little now."
+    vi: "Gần như toàn bộ acid đã thành ester. Thêm alcohol bây giờ chỉ giúp được một chút."
+# By hand: for equal parts and K = 4, x/(1 - x) = 2, so x = 2/3. For K = 1 the root is n/(1 + n), and for n = 9 it is 0.9. For n = 3 and K = 4 the
+# equation 3 x x - 16 x + 12 = 0 has the root (16 - sqrt(112))/6 = 0.9028.
+checks:
+  - in: {n: 1, k: 4}
+    out: {x: 0.6666666666667, acid: 0.3333333333333, alcohol: 0.3333333333333, use: 0.6666666666667, say: more}
+  - in: {n: 9, k: 1}
+    out: {x: 0.9, acid: 0.1, alcohol: 8.1, use: 0.1, say: more}
+  - in: {n: 3, k: 4}
+    out: {x: 0.9028324592903, acid: 0.09716754070973, alcohol: 2.09716754071, use: 0.3009441530968, say: more}
+  - in: {n: 0.5, k: 4}
+    out: {x: 0.4226497308104, acid: 0.5773502691896, alcohol: 0.07735026918963, use: 0.8452994616207, say: few}
+  - in: {n: 1, k: 0.1}
+    out: {x: 0.240253073352, acid: 0.759746926648, alcohol: 0.759746926648, use: 0.240253073352, say: less}
+  - in: {n: 20, k: 10}
+    out: {x: 0.9947929376119, acid: 0.005207062388081, alcohol: 19.00520706239, use: 0.0497396468806, say: nearly}

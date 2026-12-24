@@ -1,0 +1,70 @@
+# I2, chapter 4. The five d orbitals between negative charges, as solids that one can turn. Each lobe is the surface on which the distance from the
+# nucleus is the size of the angular part of the function; the ring of z2 is drawn a little thinner than computed. Six charges stand on the axes,
+# four in the plane of x and y on the axes, or four on every second corner of a cube. The angle is the one between a charge and the nearest lobe,
+# by hand: 0, 45 and 90 degrees, and acos(1/sqrt 3) = 54.74 and acos(sqrt(2/3)) = 35.26 degrees for a corner. The distances are not to scale.
+uses: space
+inputs:
+  - key: cloud
+    label: {en: "Cloud, 1 to 5", vi: "Đám mây, 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 2
+  - key: charges
+    label: {en: "Charges: 1 six, 2 a square, 3 four corners", vi: "Điện tích: 1 sáu, 2 hình vuông, 3 bốn đỉnh"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -30
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: hits
+    label: {en: "Lobes that point straight at a charge", vi: "Số thùy hướng thẳng vào một điện tích"}
+    unit: ""
+    digits: 0
+  - key: angle
+    label: {en: "Smallest angle between a lobe and a charge", vi: "Góc nhỏ nhất giữa một thùy và một điện tích"}
+    unit: "°"
+    digits: 1
+say:
+  at:
+    en: "This cloud aims at charges. An electron in it pays much."
+    vi: "Đám mây này hướng vào các điện tích. Electron ở trong đó phải trả giá cao."
+  between:
+    en: "Each lobe lies between the charges. An electron in it pays less."
+    vi: "Mỗi thùy nằm giữa các điện tích. Electron ở trong đó trả giá thấp hơn."
+  nearer:
+    en: "No lobe aims straight at a corner, but this cloud comes nearer to one than the others do. Here it pays more."
+    vi: "Không thùy nào hướng thẳng vào một đỉnh, nhưng đám mây này đến gần đỉnh hơn những đám mây khác. Ở đây nó phải trả giá cao hơn."
+  wider:
+    en: "The corners lie far from the lobes. Here this cloud pays less, though it paid more with six charges."
+    vi: "Các đỉnh nằm xa các thùy. Ở đây đám mây này trả giá thấp hơn, dù với sáu điện tích nó phải trả giá cao hơn."
+  away:
+    en: "The two long lobes point away from the plane of the charges. Only the ring lies in it."
+    vi: "Hai thùy dài hướng ra khỏi mặt phẳng của các điện tích. Chỉ có vành nằm trong mặt phẳng đó."
+checks:
+  - in: {cloud: 1, charges: 1, turn: -30, tilt: 20}
+    out: {hits: 2, angle: 0, say: at}
+  - in: {cloud: 2, charges: 1, turn: 0, tilt: 90}
+    out: {hits: 4, angle: 0, say: at}
+  - in: {cloud: 3, charges: 1, turn: 0, tilt: 90}
+    out: {hits: 0, angle: 45, say: between}
+  - in: {cloud: 1, charges: 2, turn: -30, tilt: 20}
+    out: {hits: 0, angle: 90, say: away}
+  - in: {cloud: 2, charges: 3, turn: -30, tilt: 20}
+    out: {hits: 0, angle: 54.74, say: wider}
+  - in: {cloud: 5, charges: 3, turn: 40, tilt: 0}
+    out: {hits: 0, angle: 35.26, say: nearer}
+  - in: {cloud: 4, charges: 2, turn: -30, tilt: 20}
+    out: {hits: 0, angle: 45, say: between}

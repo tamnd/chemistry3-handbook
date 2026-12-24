@@ -1,0 +1,11 @@
+key: cccbdbethanal2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: experimental data for CH3CHO, acetaldehyde"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/exp2x.asp?casno=75070&charge=0
+accessed: 2026-12-24
+open: true
+note: "The measured lengths, angles and dipole moment of ethanal, each with its source."
+uses:
+  O2/01: "The C=O bond of ethanal, 1.216 angstrom."

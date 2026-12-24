@@ -1,0 +1,12 @@
+key: wikipediaredbloodcell2026
+type: web
+title: "Red blood cell"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Red_blood_cell
+accessed: 2026-12-24
+open: true
+note: "Volume about 90 fL and about 270 million molecules of haemoglobin."
+uses:
+  B1/01: "The red cell of a problem."
+  B1/06: "How many molecules of haemoglobin one red cell has."
