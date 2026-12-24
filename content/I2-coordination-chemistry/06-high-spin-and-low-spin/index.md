@@ -3,7 +3,7 @@ title: High Spin and Low Spin
 ---
 
 ::: figure fig:spn-opening {fig=i2-06-opening-balance-and-magnet width=1}
-Two salts of iron(II) on one balance, with the magnet off and on. We computed the four readings from the pull on one gram in a table of 1929 [@ict1929], for a tube of half a square centimetre and a field of one tesla at its lower end.
+Two salts of iron(II) on one balance, with the magnet off and on. We computed the four readings from the pull on one gram in a table of 1929 [@ict1929], for a tube of half a square centimetre, a powder of 1 gram in a cubic centimetre and a field of one tesla at its lower end.
 :::
 
 Two glass tubes hang on a balance, one after the other. Each holds an iron salt, 20 grams of tube and powder together, and the lower end of each hangs between the poles of a strong magnet. Then the magnet is switched on.

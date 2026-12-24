@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.81pt" height="140.47pt" viewBox="0 0 371.81 140.47">
 <!-- figure i2-06-tetrahedra-stay-high from figs/I2/i2-06-tetrahedra-stay-high.py, function tetrahedra_stay_high; fig:spn-tetrahedra -->
-<metadata id="m3-figure">{"name": "i2-06-tetrahedra-stay-high", "source": "figs/I2/i2-06-tetrahedra-stay-high.py", "function": "tetrahedra_stay_high", "labels": ["fig:spn-tetrahedra"], "sha256": "ef20727935c2acbcc26cbc25bdc8fde90d19125a950b820c854284917955c318", "kind": "graph", "alt": "Three rows of points on an axis of the gap from 0 to 40,000 per centimetre. Four neighbours: cobalt(II) with iodide, bromide and chloride at 2700, 2900 and 3300, vanadium tetrachloride at 9010. Six neighbours, high spin: six points from 8500 to 14,300. Six neighbours, low spin: four points from 22,900 to 35,000."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-tetrahedra-stay-high", "source": "figs/I2/i2-06-tetrahedra-stay-high.py", "function": "tetrahedra_stay_high", "labels": ["fig:spn-tetrahedra"], "sha256": "1e547bfce41fdc04bce550172aa8b860eaea61c369c83ddc51430e36865d2255", "kind": "graph", "alt": "Three rows of points on an axis of the gap from 0 to 40,000 per centimetre. Four neighbours, small gap: cobalt(II) with iodide, bromide and chloride at 2700, 2900 and 3300, vanadium tetrachloride at 9010. Six neighbours, high spin: six points from 8500 to 14,300. Six neighbours, low spin: four points from 22,900 to 35,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,21 +216,16 @@
 <use xlink:href="#glyph-0-22" x="65.422" y="21.448"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-0-7" x="10.263" y="32.603"/>
-<use xlink:href="#glyph-0-23" x="14.345" y="32.603"/>
-<use xlink:href="#glyph-0-23" x="16.704" y="32.603"/>
+<use xlink:href="#glyph-0-22" x="10.263" y="32.603"/>
+<use xlink:href="#glyph-0-10" x="13.747" y="32.603"/>
+<use xlink:href="#glyph-0-7" x="20.804" y="32.603"/>
+<use xlink:href="#glyph-0-23" x="24.886" y="32.603"/>
+<use xlink:href="#glyph-0-23" x="27.244" y="32.603"/>
 </g>
 <g fill="#64748b">
-<use xlink:href="#glyph-0-20" x="21.295" y="32.603"/>
-<use xlink:href="#glyph-0-19" x="26.101" y="32.603"/>
-<use xlink:href="#glyph-0-6" x="28.522" y="32.603"/>
-<use xlink:href="#glyph-0-20" x="32.988" y="32.603"/>
-</g>
-<g fill="#64748b">
-<use xlink:href="#glyph-0-22" x="40.027" y="32.603"/>
-<use xlink:href="#glyph-0-8" x="43.511" y="32.603"/>
-<use xlink:href="#glyph-0-19" x="48.147" y="32.603"/>
-<use xlink:href="#glyph-0-17" x="50.567" y="32.603"/>
+<use xlink:href="#glyph-0-6" x="31.836" y="32.603"/>
+<use xlink:href="#glyph-0-7" x="36.302" y="32.603"/>
+<use xlink:href="#glyph-0-8" x="40.384" y="32.603"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-24" x="102.661" y="14.805"/>

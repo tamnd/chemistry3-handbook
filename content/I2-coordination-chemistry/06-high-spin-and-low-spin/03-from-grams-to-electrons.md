@@ -35,10 +35,10 @@ Susceptibility times temperature for four salts with the same crystal and four d
 :::
 
 ::: law law:spn-curie (Law of Curie) {lean="none: a law of measurement, with a reason for one electron below"}
-When the ions of a substance do not influence each other, and their number of single electrons stays the same, $\chi_\mathrm{m}T$ does not depend on the temperature.
+When the ions of a substance do not influence each other, their number of single electrons stays the same, and the pull comes from the spins only, $\chi_\mathrm{m}T$ does not depend on the temperature.
 :::
 
-Look at @fig:spn-flat with this law in mind. Manganese is as flat as you can wish, from 15 K up to a warm room. Nickel is nearly flat. But iron climbs by a fifth, and cobalt by more than half. So the law is good for some ions and only a rough guide for others. We come back to this in @sec:spn-orbit.
+Look at @fig:spn-flat with this law in mind. Manganese is as flat as you can wish, from 15 K up to a warm room. Nickel is nearly flat. But iron climbs by a fifth, and cobalt by more than half. In these two the pull does not come from the spins only, so the last condition of the law is not met. We come back to this in @sec:spn-orbit.
 
 ## Third step: from the pull to the number {#sec:spn-staircase}
 

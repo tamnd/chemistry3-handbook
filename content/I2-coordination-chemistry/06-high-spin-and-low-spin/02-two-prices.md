@@ -103,7 +103,7 @@ For each of three ions, one complex with high spin (full circle) and one with lo
 ::: example ex:spn-cobalt-bracket (A narrower window for cobalt(III))
 *The question.* $\ce{[CoF6]^3-}$ has a gap of $\qty{13000}{cm^-1}$ and four single electrons. $\ce{[Co(NH3)6]^3+}$ has $\qty{22900}{cm^-1}$ and none. Where is $P$?
 
-*Answer.* Between 13,000 and 22,900, which is 155 to 274 kJ/mol.
+*Answer.* Between 13,000 and 22,900, which is 156 to 274 kJ/mol.
 
 *The middle.* If you need one number, take the middle, about 18,000 with 5000 to either side. Then say that it is an estimate.
 
@@ -116,7 +116,7 @@ For each of three ions, one complex with high spin (full circle) and one with lo
 Measured gaps with four and with six neighbours. The first row has three ions $\ce{[CoX4]^2-}$, with iodide, bromide and chloride from left to right, and vanadium chloride. The numbers are from the tables of Chapter 5 [@libretextscrystalfield2022; @libretextslancashire2023].
 :::
 
-*Tetrahedra.* Four neighbours make a small gap, about half of that with six or less. In @fig:spn-tetrahedra no point of the first row comes near the points with low spin. So a tetrahedral complex of the first row of metals has high spin, as good as always. You need not ask.
+*Tetrahedra.* Four neighbours make a small gap, about half of that with six or less. The four ions in the first row of @fig:spn-tetrahedra have seven d electrons or one, and with two low places and three high ones neither number leaves a choice. So these ions cannot show that a tetrahedron has high spin. What they show is the size of the gap. All four gaps are far below the points with low spin, and gaps of this size are what we expect for three to six electrons too, where there is a choice. So a tetrahedral complex of the first row of metals has high spin, as good as always. You need not ask.
 
 *Heavier metals.* From one row of the periodic table to the next one below, the gap grows by about half. The larger d clouds also make a pair cheaper. Both go in one direction, and complexes of the second and third row with six ligands have low spin, almost without exception [@gutlich2013]. Here too you need not ask.
 

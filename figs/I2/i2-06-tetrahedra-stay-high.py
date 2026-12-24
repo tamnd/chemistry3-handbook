@@ -4,13 +4,13 @@ from _i2_06 import AIMS, BETWEEN, GAP, GREY, page, say
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import BACK
 
-ROWS = (("four neighbours", "all high spin", GREY, (("[CoI4]2-", ""), ("[CoBr4]2-", r"\mathrm{CoX_4^{2-}}"), ("[CoCl4]2-", ""), ("VCl4", r"\mathrm{VCl_4}"))),
+ROWS = (("four neighbours", "small gap", GREY, (("[CoI4]2-", ""), ("[CoBr4]2-", r"\mathrm{CoX_4^{2-}}"), ("[CoCl4]2-", ""), ("VCl4", r"\mathrm{VCl_4}"))),
         ("six neighbours", "high spin", AIMS, (("[Mn(H2O)6]2+", ""), ("[Co(H2O)6]2+", ""), ("[Fe(H2O)6]2+", ""), ("[CoF6]3-", ""), ("[Cr(H2O)6]2+", ""), ("[Fe(H2O)6]3+", ""))),
         ("six neighbours", "low spin", BETWEEN, (("[Co(NH3)6]3+", ""), ("[Fe(CN)6]4-", ""), ("[Co(CN)6]3-", ""), ("[Fe(CN)6]3-", ""))))
 
 
 @figure("i2-06-tetrahedra-stay-high", size=(FULL, 2.0), aspect="auto", kind="graph",
-        alt="Three rows of points on an axis of the gap from 0 to 40,000 per centimetre. Four neighbours: cobalt(II) with iodide, bromide and chloride at 2700, 2900 and 3300, vanadium tetrachloride at 9010. Six neighbours, high spin: "
+        alt="Three rows of points on an axis of the gap from 0 to 40,000 per centimetre. Four neighbours, small gap: cobalt(II) with iodide, bromide and chloride at 2700, 2900 and 3300, vanadium tetrachloride at 9010. Six neighbours, high spin: "
             "six points from 8500 to 14,300. Six neighbours, low spin: four points from 22,900 to 35,000.")
 def tetrahedra_stay_high(c):
     page(c, FULL, 2.0)

@@ -51,12 +51,12 @@ The whole crystal feels it. Its cell grows by 2.8 %, or 15 cubic ångströms for
 ## Jump or slope {#sec:spn-jump}
 
 ::: figure fig:spn-jump {fig=i2-06-jump-with-temperature width=1}
-The share of iron with high spin in three solids. Blue: $\ce{[Fe(phen)2(NCS)2]}$, which jumps at 176 K [@senthilkumar2021]. Green: a compound that changes slowly, computed from its heat and entropy [@de2018]. Red: a compound with triazole and iodide, warmed and cooled [@jureschi2015]. The flat ends of the blue and the red line are drawn by us.
+The share of iron with high spin in three solids. Blue: $\ce{[Fe(phen)2(NCS)2]}$, which jumps at 176 K [@senthilkumar2021]. Green: a compound that changes slowly, computed from its heat and entropy [@de2018]. Red: a compound with triazole and iodide, warmed and cooled, with the two temperatures read from the light that it reflects [@jureschi2015]. The flat ends of the blue and the red line are drawn by us.
 :::
 
 Three solids, three ways. The green one goes over a wide range of temperature, one ion here and another there, as if each decided for itself. The blue one jumps within one or two kelvin. There the ions influence each other. An ion that swells pushes against its neighbours, and the next one swells more easily.
 
-The red one is the strangest. When it is warmed, it changes at 293 K. When it is cooled, it does not go back at 293. It waits until 279 K. In between, at a pleasant 285 K, the solid can be white or pink, and which of them it is depends on where it came from. It *remembers*. People hope to build memories and sensors from such solids.
+The red one is the strangest. When it is warmed, it changes at 292 K. When it is cooled, it does not go back at 292. It waits until 275 K. In between, at a pleasant 285 K, the solid can be white or pink, and which of them it is depends on where it came from. It *remembers*. People hope to build memories and sensors from such solids.
 
 ## Why warmth favours high spin {#sec:spn-why-warm}
 
@@ -69,7 +69,7 @@ The heat $\Delta H$ is positive. The bonds have to be stretched, and this must b
 
 *More ways to point.* Four single electrons with equal spins act as one magnet with five positions, as in step 4 of @der:spn-where-the-rule-comes-from. The low-spin form has one position only. Five ways in place of one add $R \ln 5 = \qty{13.4}{J/(K.mol)}$ to the entropy.
 
-*Softer bonds.* Long bonds are loose, and a loose spring has more ways to swing at a given temperature than a stiff one. For some chains of iron(II) with triazole this share was found to be about 33 J/(K mol), more than twice that of the spins [@wolny2025].
+*Softer bonds.* Long bonds are loose, and a loose spring has more ways to swing at a given temperature than a stiff one. For $\ce{[Fe(phen)2(NCS)2]}$ this share was computed, not measured: about 33 J/(K mol), with an uncertainty of 13 [@wolny2025]. That is more than the share of the spins, even at the lower end.
 
 ::: figure fig:spn-why-warm {fig=i2-06-why-warm-is-high width=1}
 The two sides of the account for $\ce{[Fe(\text{Mebik})2(NCS)2]}$, where Mebik is a ligand with three nitrogen atoms. The heat stays the same, and $T\Delta S$ grows with the temperature. Computed from the heat and the entropy in [@de2018].
@@ -84,7 +84,7 @@ The two sides of the account for $\ce{[Fe(\text{Mebik})2(NCS)2]}$, where Mebik i
 
 *Where the entropy comes from.* The spins give 13.4 of the 85.3. The other 72 come from the looser bonds, from the looser crystal, and from whatever the fit of a simple formula to a real solid has put into this number.
 
-*What it says.* Below 260 K the heat wins, and above it the entropy. At 150 K one ion in a thousand has high spin, and at 400 K 97 of 100. The magnet agrees. The authors found $\chi_\mathrm{m}T = 0.08$ at 150 K and 3.25 at 400 K, and four single electrons give 3.00 by their spins only.
+*What it says.* Below 260 K the heat wins, and above it the entropy. At 150 K one ion in two thousand has high spin, and at 400 K 97 of 100. The magnet agrees. The authors found $\chi_\mathrm{m}T = 0.08$ at 150 K and 3.25 at 400 K, and four single electrons give 3.00 by their spins only.
 :::
 
 Not all sources agree on such numbers. For $\ce{[Fe(phen)2(NCS)2]}$ one paper cites 9 kJ/mol for the heat, with an entropy of 49 J/(K mol) [@kreutzburg2017], and another gives about 11 [@matar2015]. The first pair gives half and half at 184 K, and the jump is at 176. That is near enough for a law with two numbers, and it shows how far one can trust it.

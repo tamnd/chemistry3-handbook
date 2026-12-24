@@ -46,7 +46,7 @@ What do 41.5 millionths mean on the balance? For the tube in the opening figure 
 The pull on one gram of eleven salts near room temperature [@ict1929]. The table gives no temperature for the salts of chromium, copper and for the three that are pushed out. The bars to the left of zero are drawn to scale, and that is why you hardly see them.
 :::
 
-@fig:spn-eleven puts eleven salts on one axis. Three of them are pushed out. Zinc(II) has ten d electrons, five full pairs. No surprise there. The other two are the interesting ones: cobalt(III) with six ammonia, and iron(II) with six cyanide. Both have six d electrons, which is one more than the number of places, so one pair would be enough. Yet they have three.
+@fig:spn-eleven puts eleven salts on one axis. Three of them are pushed out. Zinc(II) has ten d electrons, five full pairs. No surprise there. The other two are the interesting ones: cobalt(III) with six ammonia, and iron(II) with six cyanide (the notes of this chapter have a line on cyanide). Both have six d electrons, which is one more than the number of places, so one pair would be enough. Yet they have three.
 
 Look also at the two salts of iron(III). In the violet alum each iron has six water, and one gram has 30.4. With six cyanide it is 7.08. Again the same metal and the same five d electrons, and again the cyanide has made single electrons disappear. Not all, this time. Five cannot make pairs without a rest.
 
