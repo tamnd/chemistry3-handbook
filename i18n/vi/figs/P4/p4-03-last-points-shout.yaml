@@ -1,0 +1,4 @@
+"equal votes, k = 0.0900": "phiếu bằng nhau, k = 0,0900"
+"earned votes, k = 0.0914": "phiếu xứng đáng, k = 0,0914"
+"residual of the logarithm": "phần dư của logarit"
+"Two plots of residuals of ln c against the time, with one scale. Left, all dots have the same size; they form a bow, and the last one lies at plus 0.03. Right, the dots shrink with their weight; the early ones lie at zero, and the last, a tiny one in a ring, lies at plus 0.07.": "Hai đồ thị phần dư của ln c theo thời gian, cùng một tỉ lệ. Bên trái, mọi chấm có cùng một cỡ; chúng tạo thành một hình cánh cung, và chấm cuối nằm ở cộng 0,03. Bên phải, các chấm nhỏ dần theo trọng số; những chấm đầu nằm ở mức 0, và chấm cuối, bé tí trong một vòng tròn, nằm ở cộng 0,07."

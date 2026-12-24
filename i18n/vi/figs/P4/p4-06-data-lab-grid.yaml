@@ -1,0 +1,6 @@
+"$\\text{set}$": "$\\text{bộ số}$"
+"$\\text{exact } k$": "$k\\text{ chính xác}$"
+"$\\text{steady}$": "$\\text{dừng}$"
+"$\\text{short}$": "$\\text{tắt}$"
+"$\\text{good to 5 \\%?}$": "$\\text{đúng đến 5 \\%?}$"
+"A table with nine rows. Set, k1, k minus 1, k2 and the exact constant: 0.2, 40, 1, 0.00486; 1, 1, 50, 0.980; 0.5, 10, 10, 0.247; 10, 90, 3, 0.292; 4, 0.5, 40, 3.94; 8, 8, 8, 3.06; 30, 100, 2, 0.456; 6, 0.6, 6, 4.38; 0.05, 2, 3, 0.0299. Three more columns are empty: steady, short, and good to 5 percent.": "Một bảng chín hàng. Các cột: bộ số, k1, k trừ 1, k2 và hằng số chính xác. Các hàng: 0,2; 40; 1; 0,00486. 1; 1; 50; 0,980. 0,5; 10; 10; 0,247. 10; 90; 3; 0,292. 4; 0,5; 40; 3,94. 8; 8; 8; 3,06. 30; 100; 2; 0,456. 6; 0,6; 6; 4,38. 0,05; 2; 3; 0,0299. Ba cột nữa còn trống: dừng, tắt, và đúng đến 5 phần trăm."

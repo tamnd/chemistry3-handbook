@@ -1,0 +1,5 @@
+"$\\text{flow}\\;(\\mathrm{1/\\text{h}})$": "$\\text{dòng}\\;(\\mathrm{1/\\text{h}})$"
+"into B": "vào B"
+"out of B": "ra khỏi B"
+"the rest: into B minus out of B": "phần dư: vào B trừ đi ra khỏi B"
+"Flows in parts of the start per hour against the time from 0 to 3 hours. The flow into B falls from 1. The flow out of B rises from zero, meets the first at 0.26 hours and then runs a little above it. The rest starts at 1, passes zero at 0.26 hours and stays slightly below zero.": "Các dòng, tính theo phần của lúc đầu mỗi giờ, theo thời gian từ 0 đến 3 giờ. Dòng vào B giảm từ 1. Dòng ra khỏi B tăng từ 0, gặp dòng thứ nhất ở 0,26 giờ rồi chạy ở phía trên nó một chút. Phần dư bắt đầu ở 1, qua 0 ở 0,26 giờ và ở lại hơi dưới 0."
