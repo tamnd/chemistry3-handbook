@@ -1,0 +1,9 @@
+name,value,unit,page
+eq19_a0,356.580,degC,338
+eq19_a1,7.30951e-2,degC/mmHg,338
+eq19_a2,-3.9866e-5,degC/mmHg2,338
+eq19_a3,3.191e-8,degC/mmHg3,338
+slope_at_boiling_point,13.6808,mmHg/degC,338
+gas_constant,1.98719,cal/(mol K),338
+entropy_solid_at_melting_point,14.34,cal/(mol K),344
+entropy_of_melting,2.38,cal/(mol K),344
