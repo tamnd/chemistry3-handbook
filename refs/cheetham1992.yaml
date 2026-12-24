@@ -1,0 +1,16 @@
+key: cheetham1992
+type: article
+authors: [J. C. Cheetham, P. J. Artymiuk, D. C. Phillips]
+title: "Refinement of an enzyme complex with inhibitor bound at partial occupancy: hen egg-white lysozyme and tri-N-acetylchitotriose at 1.75 Å resolution"
+journal: Journal of Molecular Biology
+volume: 224
+year: 1992
+pages: 613-628
+doi: 10.1016/0022-2836(92)90548-X
+url: https://www.rcsb.org/structure/1HEW
+accessed: 2026-12-24
+open: true
+note: "The places are in entry 1HEW of the Protein Data Bank, which was read. The paper was not."
+uses:
+  B1/07: "The forty distances in the pocket, and the three sugar units."
+  B1/03: "The hand of 117 amino acids in a measured structure."

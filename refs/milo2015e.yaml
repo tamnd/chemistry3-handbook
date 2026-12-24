@@ -1,0 +1,12 @@
+key: milo2015e
+type: web
+authors: [Ron Milo, Rob Phillips]
+title: "Cell Biology by the Numbers: How many reactions do enzymes carry out each second?"
+publisher: "book.bionumbers.org"
+year: 2015
+url: https://book.bionumbers.org/how-many-reactions-do-enzymes-carry-out-each-second/
+accessed: 2026-12-24
+open: true
+note: "A median of about 10 acts in a second for each enzyme, and about 400 years for a peptide bond in water at room temperature. Draft of the printed book."
+uses:
+  B1/07: "The rate of a common enzyme, and the 400 years."

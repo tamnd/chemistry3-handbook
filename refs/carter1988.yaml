@@ -1,0 +1,15 @@
+key: carter1988
+type: article
+authors: [Paul Carter, James A. Wells]
+title: "Dissecting the catalytic triad of a serine protease"
+journal: Nature
+volume: 332
+year: 1988
+pages: 564-568
+doi: 10.1038/332564a0
+url: https://www.nature.com/articles/332564a0
+accessed: 2026-12-24
+open: true
+note: "The summary was read, the paper was not: subtilisin is 10^9 to 10^10 times faster than water, and the three side chains together give about 2 x 10^6 of it."
+uses:
+  B1/07: "What the three side chains are worth."
