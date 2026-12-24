@@ -1,0 +1,85 @@
+# F7, chapter 6. An arrow, a wheel and a pair of arrows in ammonia, after one of its six moves. The still picture is figs/F7/f7-06-arrow-wheel-and-pair.py.
+# The number under the picture is the character: what the move does to the arrow or the wheel, or the sum of the diagonal for the pair.
+uses: space
+inputs:
+  - key: thing
+    label: {en: "Thing (1 arrow on the axis, 2 wheel, 3 pair of arrows)", vi: "Vật (1 mũi tên trên trục, 2 bánh xe, 3 cặp mũi tên)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: do
+    label: {en: "Move (0 none, 1 and 2 turns, 3 to 5 mirrors)", vi: "Phép (0 không làm gì, 1 và 2 quay, 3 đến 5 gương)"}
+    min: 0
+    max: 5
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 24
+readout:
+  - key: number
+    label: {en: "Number of this move in the table", vi: "Con số của phép này trong bảng"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is done yet. For one thing the number is 1, and for a pair it is 2. Now choose a move."
+    vi: "Chưa làm gì cả. Với một vật, con số là 1, với một cặp là 2. Bây giờ hãy chọn một phép."
+  same:
+    en: "After the move the thing stands as before. The number is 1."
+    vi: "Sau phép này, vật vẫn như trước. Con số là 1."
+  opposite:
+    en: "The bent arrow runs the other way now. The number is −1."
+    vi: "Mũi tên cong bây giờ chạy theo chiều ngược lại. Con số là −1."
+  pairturn:
+    en: "Each arrow of the pair becomes a mixture. Each keeps minus one half of itself, so the sum is −1."
+    vi: "Mỗi mũi tên của cặp trở thành một hỗn hợp. Mỗi mũi tên giữ lại trừ một nửa của chính nó, nên tổng là −1."
+  pairmirror:
+    en: "The two arrows keep opposite parts of themselves. The sum is 0."
+    vi: "Hai mũi tên giữ lại hai phần trái dấu của chính chúng. Tổng là 0."
+checks:
+  - in: {thing: 1, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 1, do: 1, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 2, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 3, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 4, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 1, do: 5, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 2, do: 0, turn: 0, tilt: 0}
+    out: {number: 1, say: start}
+  - in: {thing: 2, do: 1, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 2, do: 2, turn: 0, tilt: 0}
+    out: {number: 1, say: same}
+  - in: {thing: 2, do: 3, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 2, do: 4, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 2, do: 5, turn: 0, tilt: 0}
+    out: {number: -1, say: opposite}
+  - in: {thing: 3, do: 0, turn: 0, tilt: 0}
+    out: {number: 2, say: start}
+  - in: {thing: 3, do: 1, turn: 0, tilt: 0}
+    out: {number: -1, say: pairturn}
+  - in: {thing: 3, do: 2, turn: 0, tilt: 0}
+    out: {number: -1, say: pairturn}
+  - in: {thing: 3, do: 3, turn: 0, tilt: 0}
+    out: {number: 0, say: pairmirror}
+  - in: {thing: 3, do: 4, turn: 0, tilt: 0}
+    out: {number: 0, say: pairmirror}
+  - in: {thing: 3, do: 5, turn: 0, tilt: 0}
+    out: {number: 0, say: pairmirror}

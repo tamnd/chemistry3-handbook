@@ -1,0 +1,48 @@
+# O2, chapter 3. The model with two steps for one pH and one amine. The still picture is figs/O2/o2-03-ph-of-an-imine.py. The slow step changes
+# at pH 3, as in the text.
+inputs:
+  - key: ph
+    label: {en: "pH of the glass", vi: "pH của cốc"}
+    min: 0
+    max: 12
+    step: 0.1
+    start: 4.5
+  - key: number
+    label: {en: "Number of the amine (its acid)", vi: "Chỉ số của amine (theo acid của nó)"}
+    min: 2
+    max: 11
+    step: 0.1
+    start: 6
+readout:
+  - key: free
+    label: {en: "Free part of the amine", vi: "Phần amine tự do"}
+    unit: "%"
+    digits: 3
+  - key: rate
+    label: {en: "Rate, compared with the top", vi: "Tốc độ so với đỉnh"}
+    unit: "%"
+    digits: 1
+  - key: top
+    label: {en: "pH of the top", vi: "pH ở đỉnh"}
+    digits: 2
+say:
+  attack:
+    en: "Below pH 3 the attack of the amine is the slow step. Too little of the amine is free."
+    vi: "Dưới pH 3, bước tấn công của amine là bước chậm. Quá ít amine ở dạng tự do."
+  water:
+    en: "Above pH 3 the loss of water is the slow step. Too few protons are there to make OH a good group for leaving."
+    vi: "Trên pH 3, bước mất nước là bước chậm. Có quá ít proton để biến OH thành một nhóm rời đi tốt."
+  equal:
+    en: "At pH 3 the two steps take the same time."
+    vi: "Ở pH 3, hai bước mất thời gian như nhau."
+# By hand, for the number 6 and pH 4.5: free 1/(1 + 10^1.5) = 1/32.6228 = 3.0653 %, and this pH is (6 + 3)/2, so the rate is 100 %. At pH 3: free
+# 1/1001, times 1/2 for the second step, against 0.030653 x 0.030653 at the top: 0.0004995005/0.00093963 = 53.159 %.
+checks:
+  - in: {ph: 4.5, number: 6}
+    out: {free: 3.065343003171551, rate: 100, top: 4.5, say: water}
+  - in: {ph: 3, number: 6}
+    out: {free: 0.0999000999000999, rate: 53.15911854162675, top: 4.5, say: equal}
+  - in: {ph: 7, number: 6}
+    out: {free: 90.9090909090909, rate: 9.673992175358533, top: 4.5, say: water}
+  - in: {ph: 2, number: 4}
+    out: {free: 0.9900990099009901, rate: 15.593659154218507, top: 3.5, say: attack}

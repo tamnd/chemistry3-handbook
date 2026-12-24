@@ -44,7 +44,7 @@ For two places with equal shares there is a rule for the rate at the melting poi
 
 ::: law law:exh-melting-rate (The rate at the melting point) {lean="none: a property of a line shape, proved in volume P15"}
 Two equal signals without a coupling between them, which stand $\Delta\nu$ hertz apart, melt when the rate constant of the exchange is
-$$ k_\mathrm{c} = \frac{\pi\,\Delta\nu}{\sqrt{2}} \approx 2.22\,\Delta\nu. $$ {#eq:exh-melting-rate}
+$$ k_\mathrm{c} = \frac{\pi\,\Delta\nu}{\sqrt{2}} \approx \qty{2.22}{}\,\Delta\nu. $$ {#eq:exh-melting-rate}
 Here $k$ is the rate at which one place is left, and the lines must be narrow against $\Delta\nu$.
 :::
 
@@ -99,7 +99,7 @@ Mordecai Rabinovitz and Alexander Pines measured this in 1969 with great care [@
 | 119 (the lines melt) | 15.61 |
 | 128 | 29.20 |
 
-Table: The exchange of the two methyl groups in liquid *N*,*N*-dimethylmethanamide. Six of twelve values from the paper, which found $k$ and the distance of the lines together, from the whole curves [@rabinovitz1969]. {#tbl:exh-dmf-rates}
+Table: The exchange of the two methyl groups in liquid *N*,*N*-dimethylmethanamide. Six of twelve values from the paper, which found $k$ and the distance of the lines together, from the whole curves [@rabinovitz1969].
 
 A rate constant and a temperature are enough for the height of a hill. Volume P4 gives the relation in @eq:pas-height. We repeat it here:
 
@@ -116,9 +116,9 @@ The lines of *N*,*N*-dimethylmethanamide melt at 119 °C. The paper has their di
 $$ \frac{k_\mathrm{B}T}{h} = \frac{\qty{1.3806e-23}{J/K} \times \qty{392.15}{K}}{\qty{6.6261e-34}{J.s}} = \qty{8.17e12}{1/s}. $$
 
 *Hill.* $\ln(8.17\times10^{12}/18.9) = 26.79$, and $RT = 8.314 \times 392.15 = \qty{3260}{J/mol}$. So
-$$ \Delta G^\ddagger = 3.260 \times 26.79 = \qty{87.3}{kJ/mol}. $$
+$$ \Delta G^\ddagger = \qty{3.260}{} \times \qty{26.79}{} = \qty{87.3}{kJ/mol}. $$
 
-*Compare.* The whole curves gave 15.61 per second in @tbl:exh-dmf-rates, and with this rate the hill is $3.260 \times 26.98 = \qty{88.0}{kJ/mol}$. The rule was too high by a fifth, and the hill moved by less than 1 kJ/mol.
+*Compare.* The whole curves gave 15.61 per second in the table above, and with this rate the hill is $3.260 \times 26.98 = \qty{88.0}{kJ/mol}$. The rule was too high by a fifth, and the hill moved by less than 1 kJ/mol.
 
 *Why is the rule off?* It asks for narrow lines without a coupling. Here the hydrogen of H-C=O splits each line a little, by 0.5 and 0.75 Hz. Our sum with these couplings gives 17 to 18 per second. So this is a part of the answer, and the rest stays open. A top that is nearly flat also looks flat to the eye.
 

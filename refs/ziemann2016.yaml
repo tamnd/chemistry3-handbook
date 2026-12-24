@@ -11,3 +11,5 @@ doi: 10.1186/s13059-016-1044-7
 accessed: 2026-12-23
 open: true
 note: "An open article. We read it."
+uses:
+  F5/03: "The count of papers whose lists of genes were changed by a program for tables."

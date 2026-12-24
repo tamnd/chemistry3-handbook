@@ -1,0 +1,11 @@
+key: bionumbersdiffusion2026
+type: web
+title: "Cell Biology by the Numbers: What are the time scales for diffusion in cells?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-are-the-time-scales-for-diffusion-in-cells/
+accessed: 2026-12-24
+open: true
+note: "A protein: about 100 square micrometres in a second in water, about 10 in a cell, about 1 for a large protein; the rule t = x^2/(6D); carriers at about 1 micrometre in a second."
+uses:
+  B1/01: "Diffusion coefficients in a cell and the speed of carriers."

@@ -22,7 +22,7 @@ What does the arch cost? You find out when you use the line backwards.
 The line through the forty points is $y = 0.00615 + 0.72210\,L$, with the load $L$ in millions of units. The best curve with a square is $y = 0.00067 + 0.73206\,L - 0.00316\,L^2$. The cell shows 1.09146, and we know that the load was 1,500,000. What do the two say?
 
 The line gives
-$$ L = \frac{1.09146 - 0.00615}{0.72210} = 1.50299 . $$
+$$ L = \frac{\qty{1.09146}{} - \qty{0.00615}{}}{\qty{0.72210}{}} = \qty{1.50299}{} . $$
 This is 1,502,990 units, and it is 2990 too many. The curve gives 1,499,740 units, and it is wrong by 260.
 
 *Is it sensible?* The points scatter around the curve with $2.05 \times 10^{-4}$, and divided by the slope this is 284 units. So an error of 260 is what one reading of this cell does. An error of 2990 is ten times as much. At the small end it is worse: for the load of 150,000 the line says 144,080, and that is 4 percent less.

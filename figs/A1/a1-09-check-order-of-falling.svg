@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure a1-09-check-order-of-falling from figs/A1/a1-09-check-order-of-falling.py, function three; fig:grv-check-order -->
-<metadata id="m3-figure">{"name": "a1-09-check-order-of-falling", "source": "figs/A1/a1-09-check-order-of-falling.py", "function": "three", "labels": ["fig:grv-check-order"], "sha256": "dbc48ab09b5b29f24eeac1407a7fad2ce818a8d73424c9bfde432092f2a48a0c", "kind": "graph", "alt": "Three curves of pAg against the volume. Curve A begins above 14 and has steps down at 10 and at 30 millilitres. Curve B begins at about 9 and has one step at 25 millilitres. Curve C begins above 14 and has steps at 8, 20 and 28 millilitres."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-check-order-of-falling", "source": "figs/A1/a1-09-check-order-of-falling.py", "function": "three", "labels": ["fig:grv-check-order"], "sha256": "865f0d567109b476ae03aa65f4b61249e7ee135334f0baf93e12b0c638300dc2", "kind": "graph", "alt": "Three curves of pAg against the volume. Curve A begins above 14 and has steps down at 10 and at 30 millilitres. Curve B begins at about 9 and has one step at 25 millilitres. Curve C begins above 14 and has steps at 8, 20 and 28 millilitres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

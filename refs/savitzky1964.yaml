@@ -1,0 +1,14 @@
+key: savitzky1964
+type: article
+authors: [Abraham Savitzky, Marcel J. E. Golay]
+title: "Smoothing and Differentiation of Data by Simplified Least Squares Procedures"
+journal: Analytical Chemistry
+volume: 36
+number: 8
+year: 1964
+pages: 1627-1639
+doi: 10.1021/ac60214a047
+open: false
+note: "Only the title was read. The first paper on the filter, for the history."
+uses:
+  F5/07: "The first paper on smoothing with a parabola, not opened."

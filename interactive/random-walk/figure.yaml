@@ -1,0 +1,54 @@
+# B1, chapter 1. The walk of one protein in water, step by step: each step is 0.1 µm in a direction by chance. With D = 10 µm²/s a step
+# takes 0.1² / (6 D) s, which is one sixth of a millisecond. Twenty walks, each with a fixed start of the numbers by chance. Simulated.
+# The still picture is figs/B1/b1-01-random-walk-across.py, with another walk.
+inputs:
+  - key: n
+    label: {en: "Steps, <var>n</var>", vi: "Số bước, <var>n</var>"}
+    min: 0
+    max: 400
+    step: 5
+    start: 100
+  - key: walk
+    label: {en: "Number of the walk", vi: "Lần đi số"}
+    min: 1
+    max: 20
+    step: 1
+    start: 1
+readout:
+  - key: time
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "ms"
+    digits: 1
+  - key: far
+    label: {en: "Distance from the start, in space", vi: "Khoảng cách tới điểm xuất phát, trong không gian"}
+    unit: "µm"
+    digits: 2
+  - key: typical
+    label: {en: "Typical distance", vi: "Khoảng cách điển hình"}
+    unit: "µm"
+    digits: 2
+say:
+  start:
+    en: "The protein stands at its start. Give it some steps."
+    vi: "Protein đứng ở điểm xuất phát. Hãy cho nó đi vài bước."
+  near:
+    en: "This walk has come back toward its start. It is less than half as far as a typical one."
+    vi: "Lần đi này đã quay về phía điểm xuất phát. Nó chưa xa bằng một nửa khoảng cách điển hình."
+  about:
+    en: "This walk is about as far as a typical one. Take four times the steps: the dashed circle gets twice as wide."
+    vi: "Lần đi này xa gần bằng mức điển hình. Hãy lấy gấp bốn số bước: vòng tròn đứt nét rộng gấp đôi."
+  far:
+    en: "This walk has gone far, more than one and a half times the typical distance. Try another walk."
+    vi: "Lần đi này đi rất xa, hơn một lần rưỡi khoảng cách điển hình. Hãy thử lần đi khác."
+# From a second program (Python) with the same numbers by chance and whole-number arithmetic.
+checks:
+  - in: {n: 0, walk: 1}
+    out: {time: 0, far: 0, typical: 0, say: start}
+  - in: {n: 100, walk: 1}
+    out: {time: 16.66666666667, far: 0.992181213149, typical: 1, say: about}
+  - in: {n: 400, walk: 1}
+    out: {time: 66.66666666667, far: 1.665534979988, typical: 2, say: about}
+  - in: {n: 100, walk: 5}
+    out: {time: 16.66666666667, far: 0.2548354950311, typical: 1, say: near}
+  - in: {n: 25, walk: 2}
+    out: {time: 4.166666666667, far: 0.7710256036653, typical: 0.5, say: far}

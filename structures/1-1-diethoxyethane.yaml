@@ -1,0 +1,16 @@
+id: 1-1-diethoxyethane
+name: 1,1-diethoxyethane, an acetal
+formula: C6H14O2
+charge: 0
+smiles: "CC(OCC)OCC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [0, 1.875]
+    - [0, 0.875]
+    - [-0.866, 0.375]
+    - [-0.866, -0.625]
+    - [-1.732, -1.125]
+    - [0.866, 0.375]
+    - [0.866, -0.625]
+    - [1.732, -1.125]

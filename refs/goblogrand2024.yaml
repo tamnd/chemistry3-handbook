@@ -1,0 +1,12 @@
+key: goblogrand2024
+type: web
+authors: [Russ Cox]
+title: "Evolving the Go Standard Library with math/rand/v2"
+publisher: The Go Blog
+year: 2024
+url: https://go.dev/blog/randv2
+accessed: 2026-12-24
+open: true
+note: "Why the package of random numbers was made anew."
+uses:
+  F5/10: "The advice to print the seed of a test, so that a run that failed can be repeated."

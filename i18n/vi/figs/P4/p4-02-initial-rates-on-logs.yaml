@@ -1,0 +1,3 @@
+"order 1.0 ± 0.1": "bậc 1,0 ± 0,1"
+"order 1.00 ± 0.03": "bậc 1,00 ± 0,03"
+"Two graphs with logarithms on both axes, from 1 to 10. In the left one the two points lie at 1 and 2 and the fan of possible slopes opens wide. In the right one they lie at 1 and 10 and the fan is narrow. The orders are 1.0 with 0.1, and 1.00 with 0.03.": "Hai đồ thị có logarit trên cả hai trục, từ 1 đến 10. Ở đồ thị bên trái, hai điểm nằm ở 1 và 2, và chùm các độ dốc có thể có xoè rộng. Ở đồ thị bên phải, chúng nằm ở 1 và 10, và chùm ấy hẹp. Các bậc là 1,0 với 0,1, và 1,00 với 0,03."

@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 3
   - key: litres
-    label: {en: "Liquid nitrogen that becomes a gas, in litres", vi: "Lượng nitơ lỏng hóa thành khí, tính bằng lít"}
+    label: {en: "Liquid nitrogen that becomes a gas, in litres", vi: "Lượng nitơ lỏng thành khí, tính bằng lít"}
     min: 0
     max: 20
     step: 1
@@ -23,7 +23,7 @@ readout:
     unit: "m³"
     digits: 1
   - key: oxygen
-    label: {en: "Oxygen in the air", vi: "Oxy trong không khí"}
+    label: {en: "Oxygen in the air", vi: "Oxygen trong không khí"}
     unit: "%"
     digits: 1
 say:
@@ -35,10 +35,10 @@ say:
     vi: "Dưới 19,5 phần trăm, quá ít cho một nơi làm việc. Từ khoảng 16 phần trăm trở xuống, người ta nghĩ và cử động kém đi mà không tự biết."
   tired:
     en: "Less than 14 percent. A person tires quickly and judges badly, and does not smell anything."
-    vi: "Dưới 14 phần trăm. Người trong phòng mau mệt, phán đoán kém và không ngửi thấy mùi gì."
+    vi: "Dưới 14 phần trăm. Người trong phòng mau mệt, phán đoán sai và không ngửi thấy mùi gì."
   faint:
     en: "Less than 10 percent. People faint and die. Nobody goes in to help without air of their own."
-    vi: "Dưới 10 phần trăm. Người ta ngất đi rồi chết. Không ai vào cứu nếu không mang theo khí thở riêng."
+    vi: "Dưới 10 phần trăm. Người ta ngất đi rồi chết. Không ai đi vào để giúp mà không mang theo không khí để thở."
 checks:
   - in: {room: 3, litres: 0}
     out: {size: 20, gas: 0, oxygen: 20.9, say: usual}

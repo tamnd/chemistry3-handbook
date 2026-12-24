@@ -1,0 +1,45 @@
+# An aldehyde and a primary amine in weak acid give an imine and water. The pair of nitrogen comes in at the carbon atom of C=O (move A).
+# One water molecule carries a proton from nitrogen to oxygen, an oxonium ion gives one more proton to the OH, water leaves (move L), and the
+# water takes the last proton from nitrogen. Evidence: Kölmel and Kool, a review of oximes and hydrazones (refs/kolmel2017.yaml), read; the
+# numbers of the atoms go through all states. The relay by one water molecule stands for the water of the flask.
+id: ethanal-and-propan-1-amine
+name: ethanal and propan-1-amine
+states:
+  - smiles: "[CH3:1][C:2]([H:4])=[O:3].[H:6][N:5]([H:7])[CH2:22][CH2:21][CH3:20]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [0.5, -0.866], 5: [2.1, 0], 6: [2.4, 0.954], 7: [2.4, -0.954], 22: [3.1, 0], 21: [3.966, 0.5], 20: [4.832, 0]}
+    arrows:
+      - {from: 5, to: 2-5}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([H:4])([O-:3])[N+:5]([H:6])([H:7])[CH2:22][CH2:21][CH3:20].[O:10]([H:11])[H:12]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, 1], 4: [0, -1], 5: [1, 0], 6: [1.25, 0.97], 7: [1, -1], 22: [2, 0], 21: [2.866, 0.5], 20: [3.732, 0], 10: [1.35, 2.4], 11: [0.42, 2.05], 12: [2.3, 2.65]}
+    enters: [10, 11, 12]
+    arrows:
+      - {from: 3, to: 3-11}
+      - {from: 10-11, to: 10}
+      - {from: 10, to: 10-6}
+      - {from: 5-6, to: 5}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([H:4])([O:3][H:11])[N:5]([H:7])[CH2:22][CH2:21][CH3:20].[O+:13]([H:14])([H:15])[H:16]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, 1], 11: [-0.9, 1.4], 4: [0, -1], 5: [1, 0], 7: [1.25, -0.97], 22: [1.94, 0.35], 21: [2.806, 0.85], 20: [3.672, 0.35], 13: [2.1, 2], 14: [1.15, 1.7], 15: [3.05, 1.75], 16: [1.95, 2.98]}
+    enters: [13, 14, 15, 16]
+    leaves: [10, 12, 6]
+    arrows:
+      - {from: 3, to: 3-14}
+      - {from: 13-14, to: 13}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([H:4])([O+:3]([H:11])[H:14])[N:5]([H:7])[CH2:22][CH2:21][CH3:20]"
+    xy: {1: [-1, 0], 2: [0, 0], 3: [0, 1], 11: [-0.8, 1.6], 14: [0.8, 1.6], 4: [0, -1], 5: [1, 0], 7: [1.25, -0.97], 22: [1.94, 0.35], 21: [2.806, 0.85], 20: [3.672, 0.35]}
+    leaves: [13, 15, 16]
+    arrows:
+      - {from: 5, to: 2-5}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([H:4])=[N+:5]([H:7])[CH2:22][CH2:21][CH3:20].[O:3]([H:11])[H:14]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 4: [-0.5, -0.866], 5: [1, 0], 7: [1.5, 0.866], 22: [1.5, -0.866], 21: [2.5, -0.866], 20: [3, -1.732], 3: [2.7, 1.35], 11: [3, 2.3], 14: [3.65, 1.05]}
+    arrows:
+      - {from: 3, to: 3-7}
+      - {from: 5-7, to: 5}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([H:4])=[N:5][CH2:22][CH2:21][CH3:20].[O+:3]([H:7])([H:11])[H:14]"
+    xy: {1: [-0.5, 0.866], 2: [0, 0], 4: [-0.5, -0.866], 5: [1, 0], 22: [1.5, -0.866], 21: [2.5, -0.866], 20: [3, -1.732], 3: [3, 1], 7: [2.05, 1.3], 11: [3.3, 1.95], 14: [3.95, 0.7]}

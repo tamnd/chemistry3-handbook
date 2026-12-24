@@ -1,0 +1,45 @@
+title: Cuộc tranh cãi ở Karlsruhe
+budget: 34
+concepts: [relative-gas-density]
+figures:
+  - s15-04-two-cards-for-water
+  - s15-04-who-is-right
+  - s15-04-scale-says-eight-to-one
+  - s15-04-two-ways-to-share
+  - s15-04-wrong-number-runs-on
+  - s15-04-check-third-card
+  - s15-04-litres-of-gay-lussac
+  - s15-04-share-by-volume
+  - s15-04-hydrogen-comes-in-pairs
+  - s15-04-equal-bottles
+  - s15-04-swap-the-gas
+  - s15-04-against-hydrogen
+  - s15-04-from-ratio-to-molar-mass
+  - s15-04-three-views-two-bottles
+  - s15-04-check-unknown-gas
+  - s15-04-portrait-cannizzaro
+  - s15-04-hydrogen-is-one
+  - s15-04-page-of-1858
+  - s15-04-read-the-column
+  - s15-04-no-half-step
+  - s15-04-atom-is-the-smallest-share
+  - s15-04-check-oxygen-column
+  - s15-04-hall-of-the-congress
+  - s15-04-three-days
+  - s15-04-nineteen-formulas
+  - s15-04-before-and-after
+  - s15-04-road-to-the-table
+  - s15-04-paper-lab-cards
+  - s15-04-data-lab-cannizzaro
+  - s15-04-misconception-half-the-litres
+  - s15-04-problem-gas-in-a-bag
+  - s15-04-problem-volume-boxes
+  - s15-04-solution-volume-boxes
+  - s15-04-summary-volumes-choose
+sims: []
+data: [S15/cannizzaro-1858]
+sources: [cannizzaro1858, avogadro1811, gaylussac1809, wurtz1860, tilden1912, kekule1861, mendeleev1897, mendeleev1869, webbook2026, williams2024, wikipediastaendehaus2026]
+source: content/S15-moles-and-equations/04-the-quarrel-at-karlsruhe/chapter.yaml
+source_hash: deb16712
+translator: agent:vi-2026-12
+reviewed_by: ""

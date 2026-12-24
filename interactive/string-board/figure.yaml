@@ -1,0 +1,49 @@
+# A2, chapter 10. The four cards of linalool in two orders and five spots of COSY and HMBC as threads. The still picture is
+# figs/A2/a2-10-four-cards.py. Order 1 is linalool, order 2 is 2,4-dimethylocta-2,7-dien-4-ol.
+inputs:
+  - key: order
+    label: {en: "Order of the cards", vi: "Thứ tự các tấm thẻ"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: threads
+    label: {en: "Threads on the board", vi: "Số sợi chỉ trên tấm bảng"}
+    min: 0
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: held
+    label: {en: "Joints with a thread", vi: "Số mối nối có sợi chỉ"}
+    digits: 0
+  - key: loose
+    label: {en: "Threads this order cannot explain", vi: "Số sợi chỉ mà thứ tự này không giải thích được"}
+    digits: 0
+say:
+  start:
+    en: "No thread yet. Both orders are on the list. Put in the first one."
+    vi: "Chưa có sợi chỉ nào. Cả hai thứ tự đều còn trong danh sách. Hãy gắn sợi đầu tiên."
+  some:
+    en: "Joints with a thread: {held} of 3. This order explains all the threads so far."
+    vi: "Số mối nối có sợi chỉ: {held} trên 3. Đến giờ thứ tự này giải thích được mọi sợi chỉ."
+  done:
+    en: "All three joints have a thread, and no thread is left over. The other order is the one to strike out."
+    vi: "Cả ba mối nối đều có sợi chỉ, và không thừa sợi nào. Thứ tự kia mới là thứ tự phải gạch bỏ."
+  loose:
+    en: "Threads that would need four bonds or more: {loose}. A joint without a thread stays a question mark."
+    vi: "Số sợi chỉ phải đi qua bốn liên kết trở lên: {loose}. Mối nối không có sợi chỉ thì vẫn là một dấu hỏi."
+# The bonds were counted by hand in the two formulas.
+checks:
+  - in: {order: 1, threads: 0}
+    out: {held: 0, loose: 0, say: start}
+  - in: {order: 1, threads: 2}
+    out: {held: 2, loose: 0, say: some}
+  - in: {order: 1, threads: 3}
+    out: {held: 3, loose: 0, say: done}
+  - in: {order: 1, threads: 5}
+    out: {held: 3, loose: 0, say: done}
+  - in: {order: 2, threads: 1}
+    out: {held: 0, loose: 1, say: loose}
+  - in: {order: 2, threads: 5}
+    out: {held: 1, loose: 3, say: loose}

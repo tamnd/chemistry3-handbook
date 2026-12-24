@@ -1,0 +1,58 @@
+# P6, chapter 5. The three axes of a water molecule and the step of each turning. The still picture is
+# figs/P6/p6-05-water-turns-three-ways.py.
+uses: space
+inputs:
+  - key: axis
+    label: {en: "Axis: 1 from side to side, 2 through the oxygen, 3 across the plane", vi: "Trục: 1 ngang sang hai bên, 2 qua oxygen, 3 vuông góc với mặt phẳng"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: angle
+    label: {en: "Turn about the axis, degrees", vi: "Quay quanh trục, độ"}
+    min: 0
+    max: 360
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Your place, sideways, degrees", vi: "Chỗ bạn đứng, sang ngang, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: -32
+  - key: tilt
+    label: {en: "Your place, up, degrees", vi: "Chỗ bạn đứng, lên cao, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 24
+readout:
+  - key: far
+    label: {en: "Distance of a hydrogen from the axis", vi: "Khoảng cách từ hydrogen đến trục"}
+    unit: "Å"
+    digits: 3
+  - key: theta
+    label: {en: "Temperature of the step", vi: "Nhiệt độ của bậc"}
+    unit: K
+    digits: 2
+say:
+  start:
+    en: "The start. The nearer the hydrogens are to the axis, the larger the step."
+    vi: "Lúc bắt đầu. Hydrogen càng gần trục thì bậc càng lớn."
+  same:
+    en: "Half a turn about this axis exchanges the two hydrogens. This is the old position, so s = 2."
+    vi: "Nửa vòng quanh trục này đổi chỗ hai hydrogen. Đây là vị trí cũ, nên s = 2."
+  other:
+    en: "Another position. The hydrogens go on their circles, and the oxygen hardly moves."
+    vi: "Một vị trí khác. Hydrogen đi trên vòng tròn của nó, còn oxygen hầu như không dời chỗ."
+# By hand: the middle of the masses lies at 0.1173 - 2 x 1.008 x 0.5865/18.015 = 0.05167 on the axis 2. So a hydrogen is 0.5209
+# from axis 1, 0.7572 from axis 2 and sqrt(0.5209^2 + 0.7572^2) = 0.9191 from axis 3. 1.438777 x 27.877 = 40.109 K.
+checks:
+  - in: {axis: 1, angle: 0, turn: -32, tilt: 24}
+    out: {theta: 40.108783, far: 0.5208666944, say: start}
+  - in: {axis: 2, angle: 180, turn: -32, tilt: 24}
+    out: {theta: 20.87953004, far: 0.7572, say: same}
+  - in: {axis: 2, angle: 90, turn: -32, tilt: 24}
+    out: {theta: 20.87953004, far: 0.7572, say: other}
+  - in: {axis: 3, angle: 180, turn: -32, tilt: 24}
+    out: {theta: 13.3590433, far: 0.9190505717, say: other}

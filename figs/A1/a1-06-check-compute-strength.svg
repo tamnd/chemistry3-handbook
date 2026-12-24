@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure a1-06-check-compute-strength from figs/A1/a1-06-check-compute-strength.py, function four; fig:act-check-strength -->
-<metadata id="m3-figure">{"name": "a1-06-check-compute-strength", "source": "figs/A1/a1-06-check-compute-strength.py", "function": "four", "labels": ["fig:act-check-strength"], "sha256": "3b1445f192842db6f699ad5625d7732ab57a4e772b31f6b2c287b398f47f3c8b", "kind": "drawing", "alt": "Four beakers of one litre. A holds 0.10 mol of sodium ions and 0.10 of chloride. B holds 0.05 mol of calcium and 0.10 of chloride. C holds 0.05 mol of magnesium and 0.05 of sulfate. D holds 0.06 mol of sodium and 0.02 of phosphate."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-check-compute-strength", "source": "figs/A1/a1-06-check-compute-strength.py", "function": "four", "labels": ["fig:act-check-strength"], "sha256": "a8f2924f893d545c5304b7c554bf3f969669f150c395f8f596d53e09ed195c4b", "kind": "drawing", "alt": "Four beakers of one litre. A holds 0.10 mol of sodium ions and 0.10 of chloride. B holds 0.05 mol of calcium and 0.10 of chloride. C holds 0.05 mol of magnesium and 0.05 of sulfate. D holds 0.06 mol of sodium and 0.02 of phosphate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

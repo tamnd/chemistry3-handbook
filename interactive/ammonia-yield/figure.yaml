@@ -18,11 +18,11 @@ inputs:
     start: 1
 readout:
   - key: y
-    label: {en: "Ammonia at the end", vi: "Amoniac lúc cuối"}
+    label: {en: "Ammonia at the end", vi: "Ammonia lúc cuối"}
     unit: "%"
     digits: 1
   - key: left
-    label: {en: "Nitrogen and hydrogen left", vi: "Nitơ và hiđro còn lại"}
+    label: {en: "Nitrogen and hydrogen left", vi: "Nitơ và hydrogen còn lại"}
     unit: "%"
     digits: 1
 say:

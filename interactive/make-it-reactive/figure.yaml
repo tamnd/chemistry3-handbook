@@ -2,7 +2,7 @@
 # picture is figs/P4/p4-06-make-it-reactive.py, for 5 per hour.
 inputs:
   - key: r
-    label: {en: "Constant of the second step, <var>k</var>₂", vi: "Hằng số của bước thứ hai, <var>k</var>₂"}
+    label: {en: "Constant of the second step, <var>k</var>₂", vi: "Hằng số của giai đoạn thứ hai, <var>k</var>₂"}
     unit: "1/h"
     min: 2
     max: 100
@@ -10,7 +10,7 @@ inputs:
     start: 5
 readout:
   - key: most
-    label: {en: "Most of B, in parts of A at the start", vi: "Lượng B lớn nhất, so với A ban đầu"}
+    label: {en: "Most of B, in parts of A at the start", vi: "Lượng B nhiều nhất, so với A lúc đầu"}
     unit: "%"
     digits: 1
   - key: when
@@ -24,13 +24,13 @@ readout:
 say:
   big:
     en: "B is easy to see: at its top it is a seventh of the start or more."
-    vi: "Dễ thấy B: lúc nhiều nhất, B bằng một phần bảy lượng ban đầu hoặc hơn."
+    vi: "Dễ thấy B: lúc nhiều nhất, B bằng một phần bảy của lúc đầu hoặc hơn."
   small:
     en: "B sinks, and its top moves to the left. The curve of C hardly changes."
-    vi: "B giảm xuống và đỉnh của nó dời sang trái. Đường của C gần như không đổi."
+    vi: "B hạ xuống, và đỉnh của nó dời sang trái. Đường của C hầu như không thay đổi."
   rare:
     en: "B is a thin line near zero, and still each molecule of C was a B before."
-    vi: "B chỉ còn là một đường mảnh gần số không, vậy mà mỗi phân tử C đều từng là B."
+    vi: "B chỉ còn là một đường mảnh gần 0, vậy mà mỗi phân tử C đều từng là B."
 # By hand for 5: 5^(-5/4) = 0.1337, and ln 5/4 = 0.402 h = 24.1 min.
 checks:
   - in: {r: 5}

@@ -73,7 +73,7 @@ Sea water of the usual strength freezes at −1.92 °C [@ioc2010]. How hard must
 *The activity.* @eq:osm-freezing-exact gives $a_\mathrm{w} = 0.9815$.
 
 *The pressure at 25 °C.* By @eq:osm-pi-exact
-$$ \Pi = -\frac{RT}{V_\mathrm{m}}\ln a_\mathrm{w} = \qty{1372}{bar} \times 0.01867 = \qty{25.6}{bar}. $$
+$$ \Pi = -\frac{RT}{V_\mathrm{m}}\ln a_\mathrm{w} = \qty{1372}{bar} \times \qty{0.01867}{} = \qty{25.6}{bar}. $$
 
 *The work.* To press the volume $V$ through the wall at the pressure $\Pi$ takes $\Pi V$:
 $$ w = \qty{2.56e6}{Pa} \times \qty{1e-3}{m^3} = \qty{2.56}{kJ}. $$

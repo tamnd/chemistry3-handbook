@@ -45,7 +45,7 @@ chbFigure("twenty-people-again", (function () {
         if (k % 2 === 0) out.push('<text class="lab" x="' + at(k) + '" y="' + (FLOOR + 17) + '" text-anchor="middle">' + k + "</text>");
       }
       if (v.test > 1) out.push('<polyline points="' + line.join(" ") + '" fill="none" stroke-width="2.2" style="' + ink("stroke", OCHRE) + '"/>');
-      out.push('<text class="lab" x="39" y="' + (FLOOR + 17) + '" text-anchor="end">' + words[0] + "</text>");
+      out.push('<text class="lab" x="' + (words[0].length > 5 ? 2 : 39) + '" y="' + (FLOOR + 17) + '" text-anchor="' + (words[0].length > 5 ? "start" : "end") + '">' + words[0] + "</text>");
       out.push('<text class="lab" x="44" y="' + (FLOOR + 44) + '">' + words[2] + ": " + m.people + " / 20</text>");
       for (k = 0; k < 20; k++) {
         x = 53 + 17.4 * k; y = FLOOR + 66; on = k < m.people;
