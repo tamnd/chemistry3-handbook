@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.49pt" height="176.47pt" viewBox="0 0 371.49 176.47">
 <!-- figure b1-06-check-read-load from figs/B1/b1-06-check-read-load.py, function f; fig:hbn-read-load -->
-<metadata id="m3-figure">{"name": "b1-06-check-read-load", "source": "figs/B1/b1-06-check-read-load.py", "function": "f", "labels": ["fig:hbn-read-load"], "sha256": "9858de2cba3ff913b1853bca8d000f1178cb70c06dbb89a844f31ada053deb5b", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen from 0 to 14 kilopascals. Curve A crosses one half at 1 kilopascal and is flat after that. Curve B crosses one half at 6 kilopascals and rises slowly. Both are bent from the start."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-check-read-load", "source": "figs/B1/b1-06-check-read-load.py", "function": "f", "labels": ["fig:hbn-read-load"], "sha256": "ed59b10cb97c19e731a5fec23e8d50a18acf4d9522a9032adfa9779cef8d9243", "kind": "graph", "alt": "A graph with a fine grid: the share of taken seats against the pressure of oxygen from 0 to 14 kilopascals. Curve A crosses one half at 1 kilopascal and is flat after that. Curve B crosses one half at 6 kilopascals and rises slowly. Both are bent from the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

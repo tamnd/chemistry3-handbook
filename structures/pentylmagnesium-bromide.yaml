@@ -1,0 +1,15 @@
+id: pentylmagnesium-bromide
+name: pentylmagnesium bromide
+formula: C5H11BrMg
+charge: 0
+smiles: "CCCCC[Mg]Br"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, -0.357]
+    - [-1.732, 0.143]
+    - [-0.866, -0.357]
+    - [0, 0.143]
+    - [0.866, -0.357]
+    - [1.732, 0.143]
+    - [2.598, 0.643]

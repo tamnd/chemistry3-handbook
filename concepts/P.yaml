@@ -1412,7 +1412,7 @@
     vi: lớp điện kép
   forms:
     en: [double layers, electric double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [debye-length, electrochemical-potential]
 - id: double-layer-capacitance
   term:
@@ -1420,14 +1420,22 @@
     vi: điện dung của lớp điện kép
   forms:
     en: [capacitance of the double layer]
-  home: P7/04-the-thin-layer
+  home: P7/04-the-thin-layer/01-charge-without-a-reaction
   prerequisites: [double-layer]
 - id: nernst-equation
   term:
     en: Nernst equation
     vi: phương trình Nernst
-  home: P7/05-the-nernst-equation
+  home: P7/05-the-nernst-equation/01-from-one-border
   prerequisites: [galvanic-cell, chemical-potential]
+- id: thermoneutral-voltage
+  term:
+    en: thermoneutral voltage
+    vi: điện áp trung hoà nhiệt
+  forms:
+    en: [thermoneutral voltages]
+  home: P7/06-a-voltmeter-that-measures-entropy/03-cells-that-take-heat
+  prerequisites: [galvanic-cell, enthalpy]
 
 # P6 Statistical Thermodynamics
 - id: microstate
@@ -1741,5 +1749,5 @@
     vi: thế điện cực tuyệt đối
   forms:
     en: [absolute electrode potentials]
-  home: P7/14-the-absolute-question
+  home: P7/14-the-absolute-question/02-a-round-trip-through-empty-space
   prerequisites: [electrode-potential]

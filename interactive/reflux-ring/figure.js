@@ -1,7 +1,7 @@
 /* F2, chapter 6: a flask with boiling water under a condenser. The slider is the heat, and the ring climbs with it. Above 300 W
    the condenser is at its end and vapour leaves. The still twin is figs/F2/f2-06-reflux-ring.py. */
 chbFigure("reflux-ring", (function () {
-  var W = 420, H = 300, HV = 2257, ROOM = 300, X = 150, LOW = 176, TOP = 40, HOT = "#B3471B", COLD = "#3B78A8", WATER = "#1D4ED8";
+  var W = 420, H = 300, HV = 2257, ROOM = 300, X = 157, LOW = 176, TOP = 40, HOT = "#B3471B", COLD = "#3B78A8", WATER = "#1D4ED8";
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 72%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s, anchor, extra) {

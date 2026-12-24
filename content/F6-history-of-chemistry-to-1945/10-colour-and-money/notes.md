@@ -26,7 +26,7 @@ The blue of your jeans is most likely the blue of 1897, and it still sits in the
 
 ## Where it goes
 
-Volume M9 explains why a molecule has a colour at all, and what a dye is to a chemist of today. Patents, prices and rents are a subject of their own in volume F15. How one builds such molecules belongs to the O-shelf and is not told here. The big houses of this chapter come back in Chapter 12, in a war. In the next chapter somebody measures a substance for years of which there is a tenth of a gram.
+Volume M9 explains why a molecule has a colour at all, and what a dye is to a chemist of today. Patents, prices and rents are a subject of their own, and no volume of this series has it. How one builds such molecules belongs to the O-shelf and is not told here. The big houses of this chapter come back in Chapter 12, in a war. In the next chapter somebody measures a substance for years of which there is a tenth of a gram.
 
 ## Read on
 

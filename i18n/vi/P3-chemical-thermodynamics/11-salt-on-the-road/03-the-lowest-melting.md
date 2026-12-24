@@ -76,7 +76,7 @@ Bạn không cần biết gì về muối. Nước đá quyết định. @eq:osm
 $$ \ln a_\mathrm{w} = -\frac{\qty{6010}{J/mol} \times \qty{21.1}{K}}{\const[4]{R} \times \qty{252.05}{K} \times \qty{273.15}{K}} = -\qty{0.222}{}, $$
 nên $a_\mathrm{w} = 0{,}80$. Khi lạnh, nhiệt nóng chảy nhỏ hơn, khoảng 5,2 kJ/mol ở nhiệt độ này. Tính cả điều đó thì kết quả là 0,814.
 
-*Có đúng không?* Các nhà hoá học còn đo nước muối bằng những cách khác. Với $b = 5{,}20$ mol/kg, công thức @eq:osm-phi đòi $\varphi = 1{,}10$ để cho ra 0,814. Bảng của @pitzer1984 có 1,18 ở 0 °C và 5,2 mol/kg, và $\varphi$ giảm khi lạnh đi. Hai số cùng cỡ với nhau, nhưng đây là một phép kiểm tra yếu, vì bảng không có giá trị nào ở −21 °C.
+*Có đúng không?* Các nhà hoá học còn đo nước muối bằng những cách khác. Với $b = 5{,}20$ mol/kg, công thức @eq:osm-phi đòi $\varphi = 1{,}10$ để cho ra 0,814. Bảng của Pitzer, Peiper và Busey [@pitzer1984] có 1,18 ở 0 °C và 5,2 mol/kg, và $\varphi$ giảm khi lạnh đi. Hai số cùng cỡ với nhau, nhưng đây là một phép kiểm tra yếu, vì bảng không có giá trị nào ở −21 °C.
 :::
 
 ## Vì sao chiếc xe nằm nhà {#sec:osm-truck}
