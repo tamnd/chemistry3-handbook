@@ -4,7 +4,7 @@ title: The Score
 
 ## Where are the misses? {#sec:crd-where-misses}
 
-In volume S13, Chapter 8, you computed eight forecasts in percent, and all eight looked splendid. They are the eight that everybody prints. Here you take the whole list, with the forecasts that came to nothing. And you let Mendeleev play against somebody who knows no chemistry at all: a pair of dice.
+In volume S13, Chapter 8, you computed eight forecasts in percent, and all eight looked splendid. They are the eight for which one book prints both numbers. Here you take the whole list, with the forecasts that came to nothing. And you let Mendeleev play against somebody who knows no chemistry at all: a pair of dice.
 
 *Your guess.* Ten numbers from the dice lie on the table as "atomic weights of unknown elements". How many of the ten will lie within 1 percent of the weight of a real element? ______
 
@@ -32,7 +32,7 @@ Now look. The first table has all forecasts of an atomic weight that Stewart lis
 | 220 | under caesium, two steps down | I | radon, 222 | francium, 223 |
 | 235 | under tantalum | V | uranium, 238.0 | protactinium, 231.0 |
 
-The second table has the rival. A program threw ten whole numbers between 100 and 235 and a family for each.
+The second table has the rival. A program threw ten whole numbers between 100 and 235 and a family for each. Erbium, thulium and their neighbours have a valence of three, but by our rule they belong to none of the eight families.
 
 | Thrown | Family | Nearest weight today | An element that nobody had in 1871, in this family |
 | --- | --- | --- | --- |

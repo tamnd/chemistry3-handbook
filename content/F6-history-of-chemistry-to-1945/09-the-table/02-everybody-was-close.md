@@ -66,7 +66,7 @@ As an encyclopedia page tells it, Meyer had a larger table ready in July 1868, w
 Atomic volume against atomic weight: the space that one mole of the solid or liquid element takes up. Meyer drew such a curve in 1870. This one is computed from the weights and densities in a table of 1897 [@mendeleev1897], with 63 elements. The soft light metals of the lithium family sit on the peaks.
 :::
 
-The atomic volume is the weight divided by the density. Follow the line in @fig:crd-meyer-curve from the left to the right. It climbs to a peak, falls into a valley and climbs again. On each peak sits a relative of sodium. Here you *see* the word "periodic". And you see that the waves are not of equal length: the first two are short and the next ones are long.
+The atomic volume is the weight divided by the density. Follow the line in @fig:crd-meyer-curve from the left to the right. It climbs to a peak, falls into a valley and climbs again. Look at potassium, rubidium and caesium: a relative of sodium sits on each of the high peaks. (Lithium stands where the line begins. The hump at nitrogen is another matter. There the densities belong to gases that somebody had just made liquid.) Here you *see* the word "periodic". And you see that the waves are not of equal length: the first two are short and the next ones are long.
 
 ::: figure fig:crd-meyer-table {fig=f6-09-meyer-1870 width=1}
 Meyer's table of 1870, turned so that it reads like the sheet of 1869. The lines are families. The numbers are as printed, and the empty boxes are his. Indium has a question mark and the weight 113.4.
@@ -84,7 +84,7 @@ Five people and five questions, as far as our sources go. A full square means th
 
 Now read @fig:crd-who line by line. An order by weight: all five had it. Empty places: four of them, and one took his back. A number for an empty place: Newlands said it, and in the tables of Meyer and Odling you could work it out. What nobody else did is in the last two columns. Mendeleev said that some of the accepted weights were *wrong*, because his table said so. And he said how an unknown element would *behave*, so that one could find it and hold it against his words.
 
-You may not like his tone. He says himself that the others did not "venture" it [@mendeleev1897, page 26]. But you should like the risk. A table that only puts known things into order can never fail. A table that says "this weight is wrong" and "that metal will be found" can fail before everybody's eyes.
+You may not like his tone. None of the others, he writes himself, "ventured to foretell" unknown elements or to change the accepted weights [@mendeleev1897, page 26]. But you should like the risk. A table that only puts known things into order can never fail. A table that says "this weight is wrong" and "that metal will be found" can fail before everybody's eyes.
 
 ::: check chk:crd-close
 In 1864 Meyer's small table had an empty place between silicon and tin, and the number 73 could be read from the steps. Twenty-two years later germanium was found, with 72.3. Did Meyer foretell germanium? @fig:crd-check-close has three things that one can do with an empty place.

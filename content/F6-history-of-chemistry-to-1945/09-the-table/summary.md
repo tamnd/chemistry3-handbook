@@ -32,7 +32,7 @@ From the balance to the find. At each step you see what comes in, what a person 
 
 Close the book and answer them a day from now. The section in brackets has the answer.
 
-1. Why did Döbereiner throw away a set of three that fitted to one part in a thousand? (@sec:crd-one-in-the-middle)
+1. Why did Döbereiner throw away a set of three that fitted to two parts in ten thousand? (@sec:crd-one-in-the-middle)
 2. What was the good objection to the octaves, behind the joke? (@sec:crd-note-of-music)
 3. Which part of an atomic weight comes from the balance, and which part can be a guess? (@sec:crd-which-fact)
 4. Why do we divide the weight by the volume in the end, and not take the mean of the densities? (@sec:crd-density-of-the-gap)

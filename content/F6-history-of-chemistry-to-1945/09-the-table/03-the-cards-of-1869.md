@@ -14,7 +14,7 @@ Lay the cards in the order of the weights and begin a new line whenever an old f
 
 Then the trouble starts. After calcium come titanium, vanadium, chromium, manganese and iron. They look like nothing that lies on your table. You need the long step from @fig:crd-eight-steps: from here on the friends come back after 47 and no longer after 16. So you leave room. And now card after card comes that will not sit down.
 
-People tell that Mendeleev saw the finished table in a dream. One historian has him lay the elements as cards on a single day, 17 February by the Russian calendar [@kaji2002]. Another one writes that the dream and the cards are both "not well documented" [@babaev2009]. So we tell them as stories. What *is* on paper is the sheet, and it looks like work and not like a dream. It has eleven question marks. And there is a reason why he needed an order in just these weeks. He was writing a textbook, one volume was done, and somebody has to decide which element comes next [@kaji2002].
+People tell that Mendeleev saw the finished table in a dream. One historian writes that he made the table with the help of cards and completed it on 17 February by the Russian calendar [@kaji2002]. Out of this, people have made one great day. Another one writes that the dream and the cards are both "not well documented" [@babaev2009]. So we tell them as stories. What *is* on paper is the sheet, and it looks like work and not like a dream. It has eleven question marks. And there is a reason why he needed an order in just these weeks. He was writing a textbook, one volume was done, and somebody has to decide which element comes next [@kaji2002].
 
 ## Which cards cry out? {#sec:crd-wrong-places}
 

@@ -8,13 +8,13 @@ We go back forty years, to Jena in the year 1829. Johann Wolfgang Döbereiner ha
 
 The number is the atomic weight of bromine, measured by Jöns Jacob Berzelius in Stockholm. Bromine is young, as elements go: people have known it for three years [@pubchemelements2026]. It smells like chlorine, and its salts look like the salts of iodine. And Döbereiner has told his students for some time what its weight should be. It should be the *mean* of the other two [@dobereiner1829].
 
-He counts with oxygen as 100, as Berzelius does. Chlorine has 35.470 and iodine has 126.470 on this page. The mean is not far from the 78.383 that Berzelius has found. Then Döbereiner tries it with other families, and he had begun with one of them twelve years before. Lime, strontia and baryta. Lithia, soda and potash. Sulfur, selenium and tellurium. Each time the middle one is, more or less, the mean.
+Two scales stand side by side in this paper. For lime, soda and the metals he counts with oxygen as 100, as Berzelius does. For chlorine, sulfur and the gases oxygen is 16.026, and there chlorine has 35.470 and iodine has 126.470. This does no harm, as long as the three of one family stand on one scale. The mean is not far from the 78.383 that Berzelius has found. Then Döbereiner tries it with other families, and he had begun with one of them twelve years before. Lime, strontia and baryta. Lithia, soda and potash. Sulfur, selenium and tellurium. Each time the middle one is, more or less, the mean.
 
 ::: definition def:crd-triad (Triad) {lean="none: a definition with a tolerance that people choose"}
 A **triad** is a group of three elements that are alike in their chemistry, and in which the atomic weight of the middle one is close to the mean of the other two.
 :::
 
-There are two conditions in this sentence, and both count. The numbers must fit, *and* the elements must be alike. Döbereiner knew this himself [@dobereiner1829]. The mean of carbon and oxygen fits nitrogen to one part in a thousand. He writes the sum down and throws it away, because he sees no likeness between the three gases and the coal [@dobereiner1829].
+There are two conditions in this sentence, and both count. The numbers must fit, *and* the elements must be alike. Döbereiner knew this himself [@dobereiner1829]. The mean of carbon and oxygen is 14.141, and nitrogen has 14.138. That is a fit to two parts in ten thousand, better than any of his families. He writes the sum down and throws it away, because he sees no likeness between the two gases and the coal [@dobereiner1829].
 
 ::: figure fig:crd-triads {fig=f6-09-triads-1829 width=1}
 Four families of 1829. Each line runs from the lightest to the heaviest member, and the small square is their mean, computed. The blue dot is the middle element as it was measured. The numbers are as printed in 1829; bromine is drawn on the scale of its own family.

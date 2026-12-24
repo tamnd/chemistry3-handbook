@@ -42,7 +42,7 @@ So whose forecast was it? It was in the table by then. Anybody could take it out
 When the numbers came, there was nothing left to argue about.
 
 ::: figure fig:crd-eight-forecasts {fig=f6-09-eight-forecasts width=1}
-Eight numbers for three elements, each foretold in 1871. Zero in the middle means: foretold and found are equal. The bars show the difference in percent of the number found, computed from the pages of the *Principles* [@mendeleev1897].
+Eight numbers for three elements, each foretold in 1871. They are the ones for which the *Principles* print both numbers, so they are not a free choice, and they are not all. Zero in the middle means: foretold and found are equal. The bars show the difference in percent of the number found, computed from the pages of the *Principles* [@mendeleev1897].
 :::
 
 ::: example ex:crd-the-score (Which forecast was the worst?)
@@ -57,6 +57,8 @@ In the same way the other weights give −0.4 % for germanium (72 against 72.3) 
 The eighth number is the boiling point of the chloride of germanium. He said about 90 °C, and Winkler found 86 °C. In the Celsius scale this is 4.7 percent, a miss. Count from the absolute zero, and it is 363 K against 359 K, only 1.1 percent, and a hit.
 
 So the largest gap is the one of 90 against 86. Whether it is a miss depends on a scale. A rule for hits must say in what one measures, or it is no rule.
+
+And there is a ninth number, which stands in the book only by halves. For the density of the oxide of ekaboron the English text prints "about 8·5" as the forecast, and it does not say what was found [@mendeleev1897, page 94]. A table in another chapter has 3.86 for the oxide of scandium [@mendeleev1897, page 36]. If 8.5 is what he foretold, this is the worst miss of all. It may also be a slip of the printer. From this book nobody can decide it, so we leave the ninth number out, and we say so.
 :::
 
 Later he looked back in a footnote. When he wrote down these forecasts, he says, "I did not think I should live to see the verification" [@mendeleev1897, page 26]. He calls the three finders "the true corroborators of the periodic law" [@mendeleev1897, page 26]: the ones who made it strong.

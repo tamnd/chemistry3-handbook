@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure f6-09-lab-cards-sheet from figs/F6/f6-09-lab-cards-sheet.py, function cards; fig:crd-cards-sheet -->
-<metadata id="m3-figure">{"name": "f6-09-lab-cards-sheet", "source": "figs/F6/f6-09-lab-cards-sheet.py", "function": "cards", "labels": ["fig:crd-cards-sheet"], "sha256": "cb5f12b167d2e5df3ea68cfcf6a8c68d3bf36f2ef89dee97582cd11be9a080a1", "kind": "periodic-table", "alt": "The first 32 cards of the game, from hydrogen 1 to bromine 80, in rows of eight with dashed lines between them. Each card has the symbol, the weight of 1869, the highest oxide, the number of hydrogen atoms where there is one, and one or two words."}</metadata>
+<metadata id="m3-figure">{"name": "f6-09-lab-cards-sheet", "source": "figs/F6/f6-09-lab-cards-sheet.py", "function": "cards", "labels": ["fig:crd-cards-sheet"], "sha256": "30e9bd69227d646d2a216efccd41314eb63b495d4ff4b2cffa44d0f129dc3795", "kind": "periodic-table", "alt": "The first 32 cards of the game, from hydrogen 1 to bromine 80, in rows of eight with dashed lines between them. Each card has the symbol, the weight of 1869, the highest oxide, the number of hydrogen atoms where there is one, and one or two words."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
