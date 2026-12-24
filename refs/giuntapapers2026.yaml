@@ -1,0 +1,12 @@
+key: giuntapapers2026
+type: web
+title: "Selected Classic Papers from the History of Chemistry"
+authors: [Carmen Giunta]
+publisher: Le Moyne College
+year: 2026
+url: https://web.lemoyne.edu/giunta/papers.html
+accessed: 2026-12-24
+open: true
+note: "A list of papers in English. It names the dictionary of Macquer with the year 1766."
+uses:
+  F6/04: "The year of the first edition of the dictionary of Macquer."

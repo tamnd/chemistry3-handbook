@@ -3,7 +3,7 @@ title: The test with light
 ---
 
 Now to the empty row. When an electron falls from a higher level to a lower one, a photon takes the difference along (@eq:lin-jump in P1). The visible lines end on the level $n = 2$ (@fig:hat-three-views-hydrogen-line). So the red line has the energy
-$$ E_3 - E_2 = 13.606\ \mathrm{eV}\times\left(\frac14 - \frac19\right) = 1.8897\ \mathrm{eV}, $$
+$$ E_3 - E_2 = \qty{13.606}{eV}\times\left(\frac14 - \frac19\right) = \qty{1.8897}{eV}, $$
 and its wavelength is $1239.84/1.8897 = 656.11$ nm. The measured one is 656.46 nm.
 
 ::: figure fig:hat-three-views-hydrogen-line {fig=q1-05-three-views-hydrogen-line width=1}
@@ -33,7 +33,7 @@ It is always smaller than the smaller one of the two masses.
 :::
 
 The energy in @eq:hat-levels has the factor $m_\mathrm{e}$. So each level, and with it each line, is multiplied by
-$$ \frac{m_\mathrm{r}}{m_\mathrm{e}} = \frac{1}{1 + m_\mathrm{e}/m_\mathrm{p}} = \frac{1}{1 + 1/1836.153} = 0.999\,456 . $$ {#eq:hat-mass-factor}
+$$ \frac{m_\mathrm{r}}{m_\mathrm{e}} = \frac{1}{1 + m_\mathrm{e}/m_\mathrm{p}} = \frac{1}{1 + 1/\qty{1836.153}{}} = \qty{0.999456}{} . $$ {#eq:hat-mass-factor}
 The levels come up a little. In place of 13.6057 eV hydrogen has 13.5983 eV, and the measured price of its electron is 13.5984 eV. The question of @sec:hat-test-one-s is answered, too.
 
 ## The row is full {#sec:hat-row-is-full}
@@ -75,7 +75,7 @@ Niels Bohr saw this in 1913, in the first months of his theory. In Cambridge a s
 
 ::: example ex:hat-heavy-hydrogen (The red line of deuterium)
 The nucleus of deuterium has 3670.483 times the mass of the electron [@codata2022]. The factor is $1/(1 + 1/3670.483) = 0.999\,727\,6$. So
-$$ E = 13.605\,693 \times 0.999\,727\,6 \times \frac5{36} = 1.889\,165\ \mathrm{eV}, \qquad \lambda = 656.291\ \mathrm{nm}. $$
+$$ E = \qty{13.605693}{} \times \qty{0.9997276}{} \times \frac5{36} = \qty{1.889165}{eV}, \qquad \lambda = \qty{656.291}{nm}. $$
 Hydrogen has 656.470 nm in the same calculation. The heavy line is 0.179 nm shorter, and the measured step is 0.181 nm.
 :::
 

@@ -230,7 +230,7 @@ dice:
     middle: {amount: 5 pieces}
   buy: {en: "a toy shop, or out of a board game", vi: "cửa hàng đồ chơi, hoặc lấy từ một bộ cờ"}
   disposal: {en: "keep them for the next lab", vi: "giữ lại cho lần sau"}
-  note: "Ordinary dice with six sides and an edge of 12 mm or more, whole and with no loose parts. A small part that can choke: no child under six years and no animal is in the room, no die goes into the mouth, and the dice are counted before and after. No dice with a magnet or a battery in them. Each lab with dice has a printed list of random digits for a reader who cannot use them."
+  note: "Ordinary dice with six or ten sides, 12 mm or more from face to face, whole and with no loose parts. A small part that can choke: no child under six years and no animal is in the room, no die goes into the mouth, and the dice are counted before and after. No dice with a magnet or a battery in them. Each lab with dice has a printed list of random digits for a reader who cannot use them."
 beads:
   name: {en: "glass or plastic beads of one size, 5 to 8 mm", vi: "hạt cườm thủy tinh hoặc nhựa cùng cỡ, 5 đến 8 mm"}
   words: {en: ["beads", "glass beads", "plastic beads"], vi: ["hạt cườm", "hạt cườm thủy tinh", "hạt cườm nhựa"]}
@@ -726,14 +726,14 @@ battery-9-v:
   disposal: {en: "the collection of old batteries", vi: "điểm thu gom pin cũ"}
   note: "Never joined pole to pole. Electrolysis only in water with washing soda or Epsom salt, never in salt water, in an open vessel with the window open and no flame. Two 1.5 V cells in a row for 5 seconds, with a resistor of 100 ohm and an LED in the circuit, are inside this rule."
 resistor:
-  name: {en: "resistor, 100 ohm", vi: "điện trở 100 ôm"}
+  name: {en: "resistor, 100 ohm or 1000 ohm as the lab says", vi: "điện trở 100 ôm hoặc 1000 ôm, theo bài thực hành"}
   words: {en: ["resistor", "resistors"], vi: ["điện trở"]}
   kit: electric
   limits:
     high: {amount: 5 pieces}
   buy: {en: "a shop for electronic parts", vi: "cửa hàng linh kiện điện tử"}
   disposal: {en: "the collection of old electric things", vi: "điểm thu gom đồ điện tử cũ"}
-  note: "Only with the 1.5 V batteries of this kit, at most two in a row. A small part: keep it away from small children."
+  note: "Only with the 1.5 V batteries of this kit, at most two in a row, or with the weak cups with zinc and copper that a lab builds itself. A small part: keep it away from small children."
 pencil-lead:
   name: {en: "pencil lead", vi: "ruột bút chì"}
   words: {en: ["pencil lead", "pencil leads"], vi: ["ruột bút chì", "ruột chì"]}

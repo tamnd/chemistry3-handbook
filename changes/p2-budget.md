@@ -1,1 +1,0 @@
-- Changed: The page budget of P2 is counted in the draft of the whole volume: 853 pages, of which 742 are the thirteen chapters, 45 the front matter, the back matter and the index, and 66 the solutions.

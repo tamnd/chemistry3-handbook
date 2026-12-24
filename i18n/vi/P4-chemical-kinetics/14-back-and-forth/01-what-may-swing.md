@@ -73,11 +73,11 @@ Vậy ta có ba quy tắc, và bạn sẽ cần chúng trong suốt phần còn 
 ::: derivation der:osc-near-rest (Vì sao gần trạng thái nghỉ không có gì dao động) {lean="none: một phác thảo cho một cặp chất ẩn, với nguyên lí cân bằng chi tiết làm giả thiết"}
 Hãy xét hai chất ẩn ở gần trạng thái nghỉ, và gọi khoảng cách của chúng đến trạng thái nghỉ là $u$ và $v$. Gần điểm thấp nhất, ngọn đồi là một cái bát, $G - G_\mathrm{min} \approx \tfrac12(\alpha u^2 + \beta v^2)$ với $\alpha$ và $\beta$ dương, khi ta chọn hai khoảng cách cho thích hợp.
 
-*Bước 1.* Dao động quanh trạng thái nghỉ là một con đường đi vòng quanh nó: $u$ lớn nhất khi $v$ đi qua không, và cứ thế tiếp. Con đường như thế cần một phần xoay trong các phương trình, phần đẩy $v$ lên khi $u$ dương và đẩy $u$ xuống khi $v$ dương.
+*Bước 1.* Dao động quanh trạng thái nghỉ là một con đường đi vòng quanh nó: $u$ lớn nhất khi $v$ đi qua số không, và cứ thế tiếp. Con đường như thế cần một phần xoay trong các phương trình, phần đẩy $v$ lên khi $u$ dương và đẩy $u$ xuống khi $v$ dương.
 
 *Bước 2.* Ở trạng thái nghỉ, giai đoạn nào cũng chạy theo chiều thuận nhanh bằng theo chiều nghịch. Các nhà hoá học gọi đó là nguyên lí cân bằng chi tiết. Nó làm cho sức đẩy của $u$ lên $v$ và sức đẩy của $v$ lên $u$ bằng nhau, khi ta đo cả hai bằng đơn vị của cái bát.
 
-*Bước 3.* Hai sức đẩy bằng nhau thì cùng dấu, còn phần xoay thì cần hai dấu trái nhau. Vậy không có gì xoay cả. Mỗi khoảng cách là một tổng của những hàm mũ giảm dần. Nó có thể đi qua không một lần, nhưng nó không dao động.
+*Bước 3.* Hai sức đẩy bằng nhau thì cùng dấu, còn phần xoay thì cần hai dấu trái nhau. Vậy không có gì xoay cả. Mỗi khoảng cách là một tổng của những hàm mũ giảm dần. Nó có thể đi qua số không một lần, nhưng nó không dao động.
 :::
 
 Đây là một phác thảo, không phải một chứng minh đầy đủ. Zhabotinsky, người bạn sẽ gặp ở @sec:in-a-dish-and-in-history, nói gọn kết quả trong một câu: cân bằng chi tiết cấm dao động ở gần cân bằng, nên dao động cần một hệ ở xa cân bằng [@zhabotinsky2007].
