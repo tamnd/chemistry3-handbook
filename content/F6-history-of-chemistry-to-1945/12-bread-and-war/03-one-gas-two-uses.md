@@ -4,7 +4,7 @@ title: One Gas, Two Uses
 
 ## A table in Karlsruhe {#sec:brd-table-karlsruhe}
 
-Eleven years after the speech in Bristol, in July 1909, two visitors from a dye works on the Rhine came to a laboratory in Karlsruhe [@sheppard2020]. On a table stood an apparatus, and out of it ran a liquid with a sharp smell. It was ammonia, and its nitrogen had been air a moment before.
+Eleven years after the speech in Bristol, in July 1909, visitors from a dye works on the Rhine came to a laboratory in Karlsruhe [@sheppard2020]. On a table stood an apparatus, and out of it ran a liquid with a sharp smell. It was ammonia, and its nitrogen had been air a moment before.
 
 Air is four fifths nitrogen, and no plant can eat it in this form. That is what Crookes had meant by the discovery that was still awaited. Nitrogen *fixed* in a compound, as in ammonia or in saltpetre, is what a root can take. Now here it was, made from air and hydrogen.
 

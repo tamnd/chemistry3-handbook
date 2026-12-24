@@ -30,9 +30,9 @@ chbFigure("brd-move-the-yield", (function () {
         out.push('<line class="grid" x1="' + X0 + '" y1="' + t.f2(y(i)) + '" x2="' + X1 + '" y2="' + t.f2(y(i)) + '"/><text class="num" x="' + (X0 - 7) + '" y="' + t.f2(y(i) + 4) + '" text-anchor="end">' + i + "</text>");
       }
       [1900, 1920, 1940, 1960, 1980, 2000].forEach(function (a) {
-        out.push('<line class="ax" x1="' + t.f2(x(a)) + '" y1="' + Y0 + '" x2="' + t.f2(x(a)) + '" y2="' + (Y0 + 4) + '"/><text class="num" x="' + t.f2(x(a)) + '" y="' + (Y0 + 18) + '" text-anchor="middle">' + a + "</text>");
+        out.push('<line class="axis" x1="' + t.f2(x(a)) + '" y1="' + Y0 + '" x2="' + t.f2(x(a)) + '" y2="' + (Y0 + 4) + '"/><text class="num" x="' + t.f2(x(a)) + '" y="' + (Y0 + 18) + '" text-anchor="middle">' + a + "</text>");
       });
-      out.push('<line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="ax" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y1 + '"/>');
+      out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X1 + '" y2="' + Y0 + '"/><line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="' + Y1 + '"/>');
       words(8, 18, vi ? "triệu mẫu Anh" : "million acres");
       out.push('<line x1="' + X0 + '" y1="' + t.f2(y(LAND)) + '" x2="' + X1 + '" y2="' + t.f2(y(LAND)) + '" stroke-width="2" stroke-dasharray="7 4" ' + ink("stroke", WHEAT) + "/>");
       curve(HIS, 'stroke-width="1.6" stroke-dasharray="3 3" ' + ink("stroke", GREY));

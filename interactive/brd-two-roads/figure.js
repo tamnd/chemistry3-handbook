@@ -30,7 +30,7 @@ chbFigure("brd-two-roads", (function () {
       words(334, 158, vi ? "quân đội" : "the army", 'font-weight="bold"');
       words(334, 176, vi ? ["chưa mở", "đã hứa", "phần: ?", "phần: ?", "chiến tranh kết thúc", ""][s] : ["not open", "promised", "share: ?", "share: ?", "the war ends", ""][s]);
       // the line of time
-      out.push('<line class="ax" x1="34" y1="212" x2="426" y2="212"/>');
+      out.push('<line class="axis" x1="34" y1="212" x2="426" y2="212"/>');
       for (k = 0; k < 6; k += 1) {
         x = 45 + 74 * k;
         out.push('<circle cx="' + x + '" cy="212" r="' + (k === s ? 7 : 4) + '" ' + (k <= s ? ink("fill", BLUE) : 'fill="none" ' + ink("stroke", GREY)) + "/>");

@@ -12,7 +12,7 @@ The process has two names, the war has generals, and the speech has a knight. Lo
 
 *Setsuro Tamaru, from Japan.* He had worked with Haber on ammonia. The war drove him out of Germany, and he wrote his letter from America [@friedrichhoffmann2017].
 
-*Otto Sackur, 1880 to 1914.* He came from Breslau, like Clara Immerwahr, and he had written on the theory of gases. In December 1914 he died at the age of 34 in Haber's institute, in an accident in work for the war. Clara Haber was among the first who came to help. A colleague, Gerhard Just, lost his right hand [@friedrichhoffmann2017].
+*Otto Sackur, 1880 to 1914.* He came from Breslau, like Clara Immerwahr, and he had written on the theory of gases. In December 1914 he died at the age of 34 in Haber's institute, in an accident in work for the war. Clara Haber was among the first who came to help [@friedrichhoffmann2017]. A colleague, Gerhard Just, lost his right hand [@friedrichjames2017].
 
 *The workers of the desert.* About 40,000 people worked in the saltpetre works of Chile before the war, most of them from Chile, Peru and Bolivia [@tower1913]. Look at their faces in @fig:brd-saltpetre-photo. When the war cut off the trade with Germany, 91 of the 134 works stood still [@wisniak2001].
 

@@ -50,7 +50,7 @@ Three years of the desert. The bars are the numbers of the table. The date below
 
 Of 134 *oficinas* only 43 were still at work at the worst time [@wisniak2001]. The people who had come for the wages went away again, and no book that we have opened says how many or where to.
 
-Then the exports came back. Who bought, if Germany could not? The other side did. Saltpetre is good for wheat, and it is good for munitions too, and all the armies wanted it now. The best year of the desert was 1917 [@wisniak2001]. It was the war that filled the ships again.
+Then the exports came back. Who bought, if Germany could not? The other side did. Saltpetre is good for wheat, and it is good for munitions too, and all the armies wanted it now. For the desert, 1917 was the best year so far [@wisniak2001]. It was the war that filled the ships again.
 
 ::: check chk:brd-desert
 In @fig:brd-check-desert a part of the line is missing. A friend says: "In these years nothing was exported." What does the gap say, and what does it not say?

@@ -19,6 +19,6 @@ def exports(c):
     for y, v in OUT.items():
         dot(c, g.x(y), g.y(v), "source", 0.1)
     for y, words, dx, dy, pos in ((1830, "1830", 0.05, 0.35, "right"), (1850, "1850", 0, 0.35, "center"), (1890, "1.00", 0, 0.35, "center"), (1900, "1.45", 0, 0.38, "center"), (1911, "2.45 in 1911", -0.2, 0.1, "left"), (1913, "2.74 in 1913", 0, 0.38, "center"),
-                                  (1914, "1.85", -0.18, -0.15, "left"), (1915, "2.03", 0.05, 0.36, "center")):
+                                  (1914, "1.85", -0.18, -0.15, "left"), (1915, "2.03", 0.18, 0.05, "right")):
         say(c, g.x(y) + dx, g.y(OUT[y]) + dy, words, pos=pos, color=SOURCE)
     say(c, g.x(1870), g.y(0.55), ["no number", "in this table"], color=GREY)
