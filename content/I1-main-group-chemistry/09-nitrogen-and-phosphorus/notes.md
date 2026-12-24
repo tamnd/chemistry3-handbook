@@ -44,7 +44,7 @@ When you talk about the match makers, somebody may ask for pictures of the illne
 
 ## Where it goes
 
-Chapter 10 uses the law of this chapter a second time, for oxygen in twos and sulfur in eights, and makes the acid that opens the rock. Chapter 14 follows nitrogen, phosphorus and potassium as flows of matter. The process of Haber and Bosch is in P2, ATP in the cell in P3 and B4, the letters of DNA in B1, and lakes and rivers in E2.
+Chapter 10 uses the law of this chapter a second time, for oxygen in twos and sulfur in eights, and makes the acid that opens the rock. Chapter 14 follows nitrogen, phosphorus and potassium as flows of matter. The process of Haber and Bosch is in P2, ATP in the cell in P3 and B2, the letters of DNA in B1, and lakes and rivers in E2.
 
 ## Talk about it
 

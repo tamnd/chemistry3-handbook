@@ -377,6 +377,11 @@ entries:
     home: S15
     source: choice of this project
     note: "no school textbook was opened for this term yet"
+  - en: atom economy
+    vi: mức tiết kiệm nguyên tử
+    home: S15
+    source: choice of this project
+    note: "beside hiệu suất, the yield; no school textbook was opened for this term yet"
   - en: parts per million
     vi: phần triệu
     home: S15
@@ -1063,6 +1068,16 @@ entries:
     home: F3
     source: TCVN
     note: "TCVN 6910-1:2001, which is ISO 5725-1:1994, and the policy AR 07 of the accreditation office"
+  - en: adjustment of constants
+    vi: hiệu chỉnh các hằng số
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: defining constant
+    vi: hằng số định nghĩa
+    home: F3
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: isotopic abundance
     vi: độ phổ biến đồng vị
     home: F3
