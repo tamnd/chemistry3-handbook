@@ -1,0 +1,11 @@
+key: choosealicense2026
+type: web
+title: "No License"
+publisher: Choose a License, GitHub
+year: 2026
+url: "https://choosealicense.com/no-permission/"
+accessed: 2026-12-24
+open: true
+note: "What others may do with a work when nothing is said about it."
+uses:
+  F5/13: "Without a licence nobody else may copy, distribute or change a work."

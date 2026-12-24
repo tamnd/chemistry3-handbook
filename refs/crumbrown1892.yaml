@@ -1,0 +1,13 @@
+key: crumbrown1892
+type: article
+authors: [A. Crum Brown, John Gibson]
+title: "XXX. A rule for determining whether a given benzene mono-derivative shall give a meta-di-derivative or a mixture of ortho- and para-di-derivatives"
+journal: "Journal of the Chemical Society, Transactions"
+volume: 61
+year: 1892
+pages: "367-369"
+doi: 10.1039/CT8926100367
+open: false
+note: "We read only the title, which says what the rule is for."
+uses:
+  O2/10: "The title of 1892: a guest leads either to meta or to a mixture of ortho and para."

@@ -1,0 +1,13 @@
+key: hamer1970
+type: report
+authors: [Walter J. Hamer, Harold J. DeWane]
+title: "Electrolytic Conductance and the Conductances of the Halogen Acids in Water"
+publisher: National Bureau of Standards
+number: NSRDS-NBS 33
+year: 1970
+url: https://archive.org/details/electrolyticcond33hame
+accessed: 2026-12-23
+open: true
+note: "Table 11, page 24, has the equivalent conductance of hydrochloric acid for round concentrations, and Table 12, page 25, the equations of the curve and the scatter of the measurements about it."
+uses:
+  P7/01: "The molar conductivity of hydrochloric acid at 25 °C; it is in data/P7/hamer-dewane-1970."

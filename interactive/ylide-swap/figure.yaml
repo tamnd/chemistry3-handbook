@@ -1,0 +1,51 @@
+# O2, chapter 4. The oxygen atom of C=O and the carbon atom of an ylide change places. The table is closed: three partners with C=O and three ylides, nine
+# alkenes with one double bond and nothing else. Ask the safety reader before you add a partner or an ylide. The still picture is figs/O2/o2-04-alkene-in-one-place.py.
+inputs:
+  - key: partner
+    label: {en: "The partner: 1 methanal, 2 acetone, 3 cyclohexanone", vi: "Chất có nhóm C=O: 1 methanal, 2 acetone, 3 cyclohexanone"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: ylide
+    label: {en: "The ylide brings: 1 CH₂, 2 CHCH₃, 3 C(CH₃)₂", vi: "Ylide mang đến: 1 CH₂, 2 CHCH₃, 3 C(CH₃)₂"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: all
+    label: {en: "Carbon atoms in the alkene", vi: "Số nguyên tử carbon trong alkene"}
+    digits: 0
+say:
+  twin:
+    en: "There are two ways to this alkene in the table. Take it apart at the double bond: each of its two ends can be the one that had the oxygen atom."
+    vi: "Trong bảng có hai cách tạo ra alkene này. Hãy tách nó ở liên kết đôi: mỗi đầu trong hai đầu đều có thể là đầu từng mang nguyên tử oxygen."
+  ring:
+    en: "The double bond stands at the ring, on the carbon atom that had the oxygen atom. It does not move into the ring."
+    vi: "Liên kết đôi nằm ngay cạnh vòng, ở nguyên tử carbon từng mang nguyên tử oxygen. Nó không chuyển vào trong vòng."
+  small:
+    en: "Methanal has one carbon atom, so one end of the new double bond is CH₂."
+    vi: "Methanal có một nguyên tử carbon, vì vậy một đầu của liên kết đôi mới là CH₂."
+  plain:
+    en: "Two methyl groups stand on the end that came from acetone. An end with two equal groups leaves no choice between E and Z."
+    vi: "Đầu đến từ acetone mang hai nhóm methyl. Khi một đầu có hai nhóm giống nhau thì không có sự lựa chọn giữa E và Z."
+checks:
+  - in: {partner: 1, ylide: 1}
+    out: {all: 2, say: small}
+  - in: {partner: 1, ylide: 2}
+    out: {all: 3, say: small}
+  - in: {partner: 1, ylide: 3}
+    out: {all: 4, say: twin}
+  - in: {partner: 2, ylide: 1}
+    out: {all: 4, say: twin}
+  - in: {partner: 2, ylide: 2}
+    out: {all: 5, say: plain}
+  - in: {partner: 2, ylide: 3}
+    out: {all: 6, say: plain}
+  - in: {partner: 3, ylide: 1}
+    out: {all: 7, say: ring}
+  - in: {partner: 3, ylide: 2}
+    out: {all: 8, say: ring}
+  - in: {partner: 3, ylide: 3}
+    out: {all: 9, say: ring}

@@ -1,0 +1,49 @@
+# O2, chapter 7. The ketone on lysine 229 in the pocket of aldolase turns, and one of three bonds is measured. The still picture is
+# figs/O2/o2-07-aldolase-turn.py. The places are those of the crystal 2QUU, data/O2/aldolase-2quu.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Measure: 1 C=N, 2 nitrogen to lysine, 3 to the alpha carbon", vi: "Đo: 1 C=N, 2 nitrogen đến lysine, 3 đến carbon alpha"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -30
+    max: 30
+    step: 5
+    start: 0
+readout:
+  - key: length
+    label: {en: "Length", vi: "Độ dài"}
+    unit: "Å"
+    digits: 2
+say:
+  double:
+    en: "The bond from the ketone to the nitrogen atom of lysine. It is the shortest of the three, as a double bond is."
+    vi: "Liên kết từ ketone đến nguyên tử nitrogen của lysine. Đây là liên kết ngắn nhất trong ba liên kết, đúng như một liên kết đôi."
+  single:
+    en: "From the same nitrogen atom to the chain of lysine. This is a single bond."
+    vi: "Từ chính nguyên tử nitrogen đó đến mạch của lysine. Đây là một liên kết đơn."
+  alpha:
+    en: "From the old C=O carbon atom to the alpha carbon in the ring. The alpha carbon is the one that will attack."
+    vi: "Từ nguyên tử carbon của C=O cũ đến carbon alpha nằm trong vòng tròn. Carbon alpha chính là nguyên tử sẽ tấn công."
+# By hand from the places. C2 (-0.511, 1.301, 0.178) and N (0.783, 1.312, 0.107): the differences are 1.294, 0.011 and 0.071, and the root of
+# 1.679598 is 1.2960. N and C (1.61, 0.12, 0.332): 0.827, 1.192 and 0.225, the root of 2.155418. C2 and C3 (-1.261, 2.611, -0.081): 0.75, 1.31
+# and 0.259, the root of 2.345681. The entry itself gives 1.296, 1.467 and 1.532 for the three.
+checks:
+  - in: {pick: 1, turn: 0, tilt: 0}
+    out: {length: 1.29599305553695, say: double}
+  - in: {pick: 1, turn: 90, tilt: 30}
+    out: {length: 1.29599305553695, say: double}
+  - in: {pick: 2, turn: 0, tilt: 0}
+    out: {length: 1.468134190052122, say: single}
+  - in: {pick: 3, turn: 0, tilt: 0}
+    out: {length: 1.5315616213525334, say: alpha}

@@ -73,13 +73,13 @@ chbFigure("read-the-line", (function () {
       out.push(text(x, 84, (vi ? "Ngón tay: " : "The finger: ") + (s.last ? (vi ? "nguyên tử " : "atom ") + s.last : (vi ? "chưa có" : "nowhere yet")), 14, ' style="' + hue("fill", BLUE) + '"'));
       out.push(text(x, 112, vi ? "Chữ số đang chờ:" : "Digits that wait:", 14));
       (waits.length ? waits : [vi ? "không có" : "none"]).forEach(function (words, i) { out.push(text(x + 14, 132 + 19 * i, words, 14, waits.length ? ' style="' + hue("fill", LOST) + '"' : "")); });
-      out.push(text(x, 184, vi ? "Chồng số:" : "The pile:", 14));
+      out.push(text(x, 184, vi ? "Chồng:" : "The pile:", 14));
       out.push('<path d="M' + x + ' 262H400" stroke="currentColor" stroke-width="1.5"/>');
       s.pile.forEach(function (a, i) {
         var y = 238 - 26 * i;
         out.push('<rect x="' + (x + 12) + '" y="' + y + '" width="100" height="23" fill="' + BLUE + '" fill-opacity="0.12" stroke="currentColor" stroke-width="1"/>' + text(x + 62, y + 16, (vi ? "nguyên tử " : "atom ") + a, 13, ' text-anchor="middle"'));
       });
-      if (!s.pile.length) out.push(text(x + 62, 253, vi ? "rỗng" : "empty", 14, ' text-anchor="middle"'));
+      if (!s.pile.length) out.push(text(x + 62, 253, vi ? "trống" : "empty", 14, ' text-anchor="middle"'));
       return out.join("");
     },
   };

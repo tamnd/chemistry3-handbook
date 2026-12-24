@@ -1,0 +1,12 @@
+key: liuglycogen2021
+type: article
+authors: ["Qing-Hua Liu", "Jia-Wei Tang", "Peng-Bo Wen", "Meng-Meng Wang", "Xiao Zhang", "Liang Wang"]
+title: "From Prokaryotes to Eukaryotes: Insights Into the Molecular Structure of Glycogen Particles"
+journal: "Frontiers in Molecular Biosciences"
+volume: "8"
+year: 2021
+pages: "673315"
+doi: 10.3389/fmolb.2021.673315
+note: "Open, CC BY. Read for the numbers of the tree: chains of 13 units, two branches on each, 12 tiers, 42 nm and about 55,000 units, and the mean diameter of 20 nm. The model in it goes back to a paper of 1993 that nobody opened for this book."
+uses:
+  B1/10: "The numbers of the glycogen tree."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure f5-11-same-numbers-other-molecule from figs/F5/f5-11-same.py, function same_numbers; fig:gph-same-numbers -->
-<metadata id="m3-figure">{"name": "f5-11-same-numbers-other-molecule", "source": "figs/F5/f5-11-same.py", "function": "same_numbers", "labels": ["fig:gph-same-numbers"], "sha256": "0a51ac4048a35067ce4e5abd0eabca84dd1e0736cb48b78d1282285ea88de62f", "kind": "drawing", "alt": "Left, two rings of six carbons that share a side. Right, two rings of five carbons joined by one bond. Both have ten atoms and eleven bonds, and in both the two atoms with three neighbours carry a 3 and the others a 2. Bonds in rings are blue; the bond between the two rings on the right is orange and broken."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-same-numbers-other-molecule", "source": "figs/F5/f5-11-same.py", "function": "same_numbers", "labels": ["fig:gph-same-numbers"], "sha256": "a361b1564a2b97983ac537ee734c633a79bf0dfb1f241dab74668b37c8247d86", "kind": "drawing", "alt": "Left, two rings of six carbons that share a side. Right, two rings of five carbons joined by one bond. Both have ten atoms and eleven bonds, and in both the two atoms with three neighbours carry a 3 and the others a 2. Bonds in rings are blue; the bond between the two rings on the right is orange and broken."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

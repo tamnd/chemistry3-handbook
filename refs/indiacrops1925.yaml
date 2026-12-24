@@ -1,0 +1,12 @@
+key: indiacrops1925
+type: book
+authors: [India Department of Statistics]
+title: "Estimates of Area and Yield of Principal Crops in India, 1919-20 to 1926-27"
+publisher: "Superintendent Government Printing"
+year: 1925
+url: "https://archive.org/details/india.history.resource.108515"
+accessed: 2026-12-24
+open: true
+note: "Several editions bound together, printed from 1921 on. The tables of indigo were read as pictures of the scan. The last seasons were corrected in later editions, and we give the latest number that we saw."
+uses:
+  F6/10: "Land and crop of indigo from 1912-13 to 1925-26."

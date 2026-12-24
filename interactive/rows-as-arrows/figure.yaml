@@ -1,0 +1,61 @@
+# F7, chapter 6. The three rows of the table of ammonia as arrows, with one axis for each class. The still picture is figs/F7/f7-06-rows-as-arrows.py.
+# Along each axis an arrow goes by the character times the root of the size of the class. Grey names are classes, coloured names are rows.
+uses: space
+inputs:
+  - key: first
+    label: {en: "First row (1 for A₁, 2 for A₂, 3 for E)", vi: "Hàng thứ nhất (1 là A₁, 2 là A₂, 3 là E)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Second row", vi: "Hàng thứ hai"}
+    min: 1
+    max: 3
+    step: 1
+    start: 3
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -65
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: sum
+    label: {en: "Sum over all six moves", vi: "Tổng trên cả sáu phép"}
+    digits: 0
+  - key: angle
+    label: {en: "Angle between the two arrows, degrees", vi: "Góc giữa hai mũi tên, độ"}
+    digits: 0
+say:
+  right:
+    en: "The sum is zero, and the two arrows stand at a right angle. Turn the picture until you see it."
+    vi: "Tổng bằng không, và hai mũi tên vuông góc với nhau. Hãy xoay hình đến khi bạn thấy điều đó."
+  itself:
+    en: "A row with itself gives 6, the number of moves. This is the squared length of its arrow."
+    vi: "Một hàng nhân với chính nó cho 6, đúng bằng số phép. Đó là bình phương độ dài mũi tên của nó."
+checks:
+  - in: {first: 1, second: 1, turn: 0, tilt: 0}
+    out: {sum: 6, angle: 0, say: itself}
+  - in: {first: 1, second: 2, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 1, second: 3, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 2, second: 1, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 2, second: 2, turn: 0, tilt: 0}
+    out: {sum: 6, angle: 0, say: itself}
+  - in: {first: 2, second: 3, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 3, second: 1, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 3, second: 2, turn: 0, tilt: 0}
+    out: {sum: 0, angle: 90, say: right}
+  - in: {first: 3, second: 3, turn: 0, tilt: 0}
+    out: {sum: 6, angle: 0, say: itself}

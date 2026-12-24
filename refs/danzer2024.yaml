@@ -1,0 +1,12 @@
+key: danzer2024
+type: dataset
+authors: [Michael A. Danzer, Christian Plank, Tom Rüther]
+title: "Impedance data for various electrochemical and electrical systems"
+publisher: Zenodo
+year: 2024
+doi: 10.5281/zenodo.10794584
+accessed: 2026-12-23
+open: true
+note: "Version 1.0.0, licence CC BY 4.0. The set has the impedance of a capacitor of 3400 F at 2.85 V and 30 °C."
+uses:
+  P7/04: "The resistance of a large double-layer capacitor, for the warning about its current."
