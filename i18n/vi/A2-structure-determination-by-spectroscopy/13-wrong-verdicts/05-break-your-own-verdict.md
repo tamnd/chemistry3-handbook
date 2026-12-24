@@ -43,7 +43,7 @@ Năm phép thử cho kết luận của chính bạn, mỗi phép thử kèm v�
 :::
 
 1. **Hỏi về nghi phạm ngoài danh sách.** Viết ra thêm hai cấu trúc có cùng công thức. Dời một nguyên tử oxygen. Cho hai nguyên tử của một vòng đổi chỗ. Khoảng 60 cấu trúc khác đã được vẽ cho aquatolide, và một trong số đó là đúng.
-2. **Tìm vạch mà không gì giải thích được.** Đi qua hồ sơ từ phía ngược lại. Đừng hỏi "cấu trúc của mình có khớp không?" Với từng vạch, từng đốm và từng hằng số tương tác, hãy hỏi: "Nguyên tử nào tạo ra mày?" Trong cấu trúc cũ của aquatolide, hai proton ở C9 và C10 là láng giềng mà không thấy tương tác. Bài báo đầu tiên không đưa ra lời giải thích nào cho điều đó [@pauli2016].
+2. **Tìm vạch mà không gì giải thích được.** Đi qua hồ sơ từ phía ngược lại. Đừng hỏi "cấu trúc của mình có khớp không?" Với từng vạch, từng đốm và từng hằng số tương tác, hãy hỏi: "Nguyên tử nào tạo ra bạn?" Trong cấu trúc cũ của aquatolide, hai proton ở C9 và C10 là láng giềng mà không thấy tương tác. Bài báo đầu tiên không đưa ra lời giải thích nào cho điều đó [@pauli2016].
 3. **Báo trước một thí nghiệm mới.** Trước khi đo, hãy viết ra cấu trúc của bạn phải cho gì, và một đối thủ sẽ cho gì. Một thí nghiệm mà cả hai viết giống nhau thì không phải là phép thử.
 4. **Tính với một sai số rộng hơn.** Nhân đôi $\sigma$. Nếu kết luận của bạn chỉ sống được ở 2 ppm, hãy nói ra điều đó.
 5. **Để người khác đọc nó.** Đưa số liệu cho một người không biết câu trả lời của bạn. Đừng hỏi "Bạn có đồng ý với mình không?" mà hãy hỏi "Bạn thấy gì?" Phép thử này cần nhiều can đảm nhất và ít tiền nhất.

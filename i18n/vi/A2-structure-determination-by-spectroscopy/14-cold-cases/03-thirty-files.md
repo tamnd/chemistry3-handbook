@@ -1,7 +1,7 @@
 ---
 title: Ba mươi hồ sơ
 source: content/A2-structure-determination-by-spectroscopy/14-cold-cases/03-thirty-files.md
-source_hash: 6f2fec7c
+source_hash: 37502cd6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -436,7 +436,7 @@ Hồ sơ 30. Trên thang đầy đủ, vạch bảy ở 2,96 gần như biến m
 1. Một C≡C ở đầu mạch có một proton mà nước nặng lấy đi được. Cả hai mảnh, OH và C≡C, đều gắn vào CH₂.
 2. Còn lại $\ce{CO2H}$. C=O của nó đứng ở 190,6 vì acid đã mất proton.
 3. Mạch kết thúc ở một $\ce{CO2H}$ không còn proton. Nó khác hồ sơ 2 thế nào?
-4. Hai C=C nối trực tiếp với nhau. CH₃ gắn vào nguyên tử không có hydrogen nào khác bên cạnh, 143,8.
+4. Hai C=C nối trực tiếp với nhau. CH₃ gắn vào nguyên tử carbon không mang hydrogen, 143,8.
 5. Br-CH₂-CH₂-CO-. Trong một ester có BrCH₂-CO-O-, nhóm ethyl sẽ cho một vạch bốn ở trên 4.
 6. Nguyên tử oxygen nằm giữa CH₂ và một nguyên tử hydrogen đã đi vào nước.
 7. 155,7 là một nguyên tử carbon của vòng có OH trên đó. Nhóm kia là CH₃, ở phía đối diện.

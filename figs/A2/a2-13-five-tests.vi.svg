@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="190.87pt" viewBox="0 0 362.06 190.87">
 <!-- figure a2-13-five-tests from figs/A2/a2-13-five-tests.py, function five_tests; fig:wrg-five-tests -->
-<metadata id="m3-figure">{"name": "a2-13-five-tests", "source": "figs/A2/a2-13-five-tests.py", "function": "five_tests", "labels": ["fig:wrg-five-tests"], "sha256": "323f41c6e5c4f48780126c1b5ad3b28c3c65fee697a613117577ab9c8262de99", "kind": "story", "sidecar": "b08239eb2a8711b1962efc3557359cddab5ea50e2723e5cd5c300fd5875e3f28", "alt": "A table with five rows. 1, a suspect outside the list: which structures are missing; the hexacyclinol of today was on no list. 2, a line without an atom: aquatolide, two neighbours without a coupling. 3, a forecast: hexacyclinol, 23 lines computed in 2006. 4, a wider error: suspects A and B, 1.6 million to one becomes 35 to one. 5, another reader: aquatolide, read again after 23 years."}</metadata>
+<metadata id="m3-figure">{"name": "a2-13-five-tests", "source": "figs/A2/a2-13-five-tests.py", "function": "five_tests", "labels": ["fig:wrg-five-tests"], "sha256": "323f41c6e5c4f48780126c1b5ad3b28c3c65fee697a613117577ab9c8262de99", "kind": "story", "sidecar": "d40fe87ce9e9d4af5e3ba7fa4ea4b50fb08f9675dcbff88dd4808f0f77305cf4", "alt": "A table with five rows. 1, a suspect outside the list: which structures are missing; the hexacyclinol of today was on no list. 2, a line without an atom: aquatolide, two neighbours without a coupling. 3, a forecast: hexacyclinol, 23 lines computed in 2006. 4, a wider error: suspects A and B, 1.6 million to one becomes 35 to one. 5, another reader: aquatolide, read again after 23 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -507,10 +507,10 @@
 <use xlink:href="#glyph-0-24" x="149.219" y="78.061"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="155.542" y="78.061"/>
-<use xlink:href="#glyph-0-22" x="162.607" y="78.061"/>
-<use xlink:href="#glyph-0-29" x="166.694" y="78.061"/>
-<use xlink:href="#glyph-0-36" x="171.3" y="78.061"/>
+<use xlink:href="#glyph-0-5" x="155.542" y="78.061"/>
+<use xlink:href="#glyph-0-6" x="159.951" y="78.061"/>
+<use xlink:href="#glyph-0-7" x="164.038" y="78.061"/>
+<use xlink:href="#glyph-0-36" x="168.885" y="78.061"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-24" x="247.281" y="67.261"/>
