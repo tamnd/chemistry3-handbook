@@ -58,7 +58,7 @@ The second member of each pair is the partner at a right angle, which you find a
 :::
 
 ::: figure fig:cmb-six-atoms {fig=f7-10-six-atoms-under-moves width=1 interactive=six-atoms-under-moves}
-The hexagon and its kinds of moves. Marked atoms stay where they are. If the cloud on such an atom is turned over, it counts as −1.
+The hexagon under six of its twelve kinds of moves. Marked atoms stay where they are. If the cloud on such an atom is turned over, it counts as −1.
 :::
 
 *Why may you use only six of the 24 moves?* The other moves carry the cloud to the same six atoms again. For the four rows of this set they give the same pattern three times more. The six turns are enough to tell these four rows from each other. In a smaller box two rows can become one, and then the shortcut would mix them.
