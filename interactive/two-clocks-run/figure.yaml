@@ -4,13 +4,13 @@
 # figs/O1/o1-08-two-clocks-run.py, with 30 acts.
 inputs:
   - key: rule
-    label: {en: "Rule: 1 each act turns, 2 half of the acts turn", vi: "Quy tắc: 1 mỗi lần đều lật, 2 một nửa số lần lật"}
+    label: {en: "Rule: 1 each act turns, 2 half of the acts turn", vi: "Quy tắc: 1 lượt nào cũng lật, 2 một nửa số lượt lật"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: acts
-    label: {en: "Acts of exchange", vi: "Số lần trao đổi"}
+    label: {en: "Acts of exchange", vi: "Số lượt trao đổi"}
     min: 0
     max: 120
     step: 1
@@ -39,13 +39,13 @@ readout:
 say:
   start:
     en: "No act yet. All sixty molecules have the first hand, and the rotation is full."
-    vi: "Chưa có lần nào. Cả sáu mươi phân tử còn dạng tay ban đầu, và góc quay còn đủ."
+    vi: "Chưa có lượt nào. Cả sáu mươi phân tử còn tay ban đầu, và góc quay còn đủ."
   each:
     en: "Each act turns its molecule. A molecule that is hit two times is back in the first hand, but its iodine is new."
-    vi: "Mỗi lần trao đổi đều lật phân tử. Phân tử bị chọn hai lần trở lại dạng tay ban đầu, nhưng iodine của nó là mới."
+    vi: "Mỗi lượt đều lật phân tử của nó. Phân tử có hai lượt thì trở lại tay ban đầu, nhưng iodine của nó là mới."
   half:
     en: "Half of the acts turn the molecule, by chance. The iodine moves in as fast as before, but the rotation falls more slowly."
-    vi: "Một nửa số lần trao đổi lật phân tử, một cách ngẫu nhiên. Iodine mới vào nhanh như trước, nhưng góc quay giảm chậm hơn."
+    vi: "Một nửa số lượt lật phân tử, một cách ngẫu nhiên. Iodine mới vào nhanh như trước, nhưng góc quay giảm chậm hơn."
 # Computed a second time in Python by figs/O1/o1-08-two-clocks-run.py. The rule is exp(-2 acts/60) and exp(-acts/60).
 checks:
   - in: {rule: 1, acts: 0, run: 1}

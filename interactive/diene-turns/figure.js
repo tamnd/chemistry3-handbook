@@ -38,6 +38,14 @@ chbFigure("diene-turns", (function () {
     return { p: p, up: about(UP, u, q) };
   }
 
+  // How much smaller the picture must be so that every ball stays inside. pts has [x, y, z, radius]; room has the free way left, right, up and down.
+  function fit(pts, o, room) {
+    return pts.reduce(function (s, a) {
+      var p = S.place(a, o), r = o.scale * p.f * a[3], x = p.x - o.cx, y = p.y - o.cy;
+      return Math.min(s, room[0] / Math.max(r - x, 1), room[1] / Math.max(r + x, 1), room[2] / Math.max(r - y, 1), room[3] / Math.max(r + y, 1));
+    }, 1);
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -48,6 +56,7 @@ chbFigure("diene-turns", (function () {
     },
     draw: function (v, m, t) {
       var s = shape(v.angle), o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: H / 2, scale: 47 }, p = s.p;
+      o.scale *= fit(p.map(function (a) { return a.concat(0.36); }), o, [208, 208, 123, 123]);
       var M = { bonds: DIENE.bonds, atoms: DIENE.atoms.map(function (a, i) { return [a[0]].concat(p[i]); }) };
       var parts = S.molecule(M, o, t.f2).concat(cloud(p[0], p[1], UP, FIRST, 0.34, o, t.f2), cloud(p[2], p[3], s.up, SECOND, 0.34, o, t.f2));
       if (m.overlap > 1) {                       // the cloud over the middle bond fades with the overlap

@@ -1,0 +1,11 @@
+key: wikipediacoricycle2026
+type: web
+title: "Cori cycle"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cori_cycle
+accessed: 2026-12-24
+open: true
+note: "Lactate from the muscles goes to the liver, and the liver makes glucose from it. CC BY-SA 4.0."
+uses:
+  O2/07: "The runner of the opening page, and Section 7.5."

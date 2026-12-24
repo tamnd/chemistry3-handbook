@@ -27,7 +27,7 @@ chbFigure("pull-of-the-neighbour", (function () {
       out.push('<circle fill="none" stroke-width="1" stroke-dasharray="2 3" ' + ink("stroke", TEAL) + ' cx="120" cy="62" r="' + r.toFixed(1) + '"/>');
       out.push('<circle class="bg" stroke-width="3" stroke="' + BLUE + '" cx="120" cy="62" r="6"/>');
       out.push('<circle fill="' + ORANGE + '" fill-opacity="0.25" stroke-width="1.4" ' + ink("stroke", ORANGE) + ' cx="290" cy="62" r="34"/>');
-      out.push(text("lab", 290, 67, vi ? "hàng xóm" : "neighbour"));
+      out.push(text("lab", 290, 67, vi ? "láng giềng" : "neighbour"));
       out.push(line("", 176, 62, 246, 62, ' stroke-width="' + (0.8 + 2.4 * (1 - thick)).toFixed(2) + '" ' + ink("stroke", TEAL)));
       out.push('<path d="M246 62 l-10 -5 v10 z" ' + ink("fill", TEAL) + "/>");
       out.push(line("axis", L, AX, R, AX, ' stroke-width="1"'));

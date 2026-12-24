@@ -1,0 +1,7 @@
+"guess": "lần đoán"
+"plus, mol/L": "dương, mol/L"
+"minus, mol/L": "âm, mol/L"
+"so the guess is": "nên giá trị đoán"
+"too high": "quá cao"
+"too low": "quá thấp"
+"A table with six guesses of the pH: 4, 2.5, 3.25, 2.875, 3.0625 and 2.9688. For each guess it gives the plus and the minus charge as numbers and as two bars, and the longer bar decides whether the guess is too high or too low.": "Một bảng có sáu giá trị đoán của pH: 4; 2,5; 3,25; 2,875; 3,0625 và 2,9688. Với mỗi giá trị đoán, bảng cho điện tích dương và điện tích âm bằng số và bằng hai thanh, và thanh dài hơn quyết định giá trị đoán quá cao hay quá thấp."

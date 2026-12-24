@@ -24,13 +24,13 @@ say:
     vi: "1. Bình cầu được kẹp chặt ở đúng độ cao sẽ dùng. Bên dưới chưa có gì."
   s2:
     en: "2. The bath comes up from below on a small table. So it can go down again at any moment."
-    vi: "2. Bể đun được nâng từ dưới lên bằng bàn nâng. Nhờ vậy lúc nào cũng hạ xuống được."
+    vi: "2. Bàn nâng đưa bể từ dưới lên. Nhờ vậy lúc nào cũng hạ xuống được."
   s3:
     en: "3. The still head sits on the flask. The bulb of the thermometer is at the height of the side arm."
-    vi: "3. Lắp đầu nối lên bình cầu. Bầu nhiệt kế nằm ngang với nhánh bên."
+    vi: "3. Lắp đầu chưng cất lên bình cầu. Bầu nhiệt kế nằm ngang với nhánh bên."
   s4:
     en: "4. The condenser joins the head. The second clamp only stops it from sliding."
-    vi: "4. Nối ống sinh hàn vào đầu nối. Kẹp thứ hai chỉ giữ cho ống khỏi trượt."
+    vi: "4. Nối ống sinh hàn vào đầu chưng cất. Kẹp thứ hai chỉ giữ cho ống khỏi trượt."
   s5:
     en: "5. The receiver stands under the open end. Look along the whole way of the vapour: it ends in the open air."
     vi: "5. Đặt bình hứng dưới đầu hở. Nhìn dọc cả đường hơi đi: cuối đường thông với không khí."
@@ -39,7 +39,7 @@ say:
     vi: "6. Cho nước làm lạnh chảy trước, vào ở đầu thấp và ra ở đầu cao. Sau cùng mới đun."
   touch:
     en: "The table is on its way down, but the flask still stands in the liquid of the bath. This is not low enough."
-    vi: "Bàn nâng đang hạ, nhưng bình cầu vẫn còn ngập trong bể đun. Chưa đủ thấp."
+    vi: "Bàn nâng đang hạ, nhưng bình cầu vẫn còn ngập trong chất lỏng của bể. Chưa đủ thấp."
   free:
     en: "The flask hangs in the air, and everything above it stays where it was. A hand can do this in seconds when the water stops."
     vi: "Bình cầu treo giữa không khí, mọi thứ phía trên vẫn ở nguyên chỗ. Khi mất nước làm lạnh, chỉ vài giây là hạ xong."

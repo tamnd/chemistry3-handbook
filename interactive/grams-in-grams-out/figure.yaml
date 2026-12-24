@@ -2,7 +2,7 @@
 # dioxide, one for one. The still picture is figs/S15/s15-06-grams-in-grams-out.py, for 1.0, 5.0 and 8.4 g.
 inputs:
   - key: m
-    label: {en: "Baking soda", vi: "Muối nở"}
+    label: {en: "Baking soda", vi: "Baking soda"}
     unit: "g"
     min: 0.5
     max: 10
@@ -10,20 +10,20 @@ inputs:
     start: 5
 readout:
   - key: n
-    label: {en: "Moles of soda, and of carbon dioxide", vi: "Số mol muối nở, cũng là số mol cacbon đioxit"}
+    label: {en: "Moles of soda, and of carbon dioxide", vi: "Số mol baking soda, cũng là số mol carbon dioxide"}
     unit: "mol"
     digits: 4
   - key: g
-    label: {en: "Grams of carbon dioxide", vi: "Số gam cacbon đioxit"}
+    label: {en: "Grams of carbon dioxide", vi: "Số gam carbon dioxide"}
     unit: "g"
     digits: 2
 say:
   little:
     en: "Little soda, few moles, little gas. Before you move on, guess the gas for 5.0 g."
-    vi: "Ít muối nở thì ít mol và ít khí. Trước khi đi tiếp, hãy đoán lượng khí của 5,0 g."
+    vi: "Ít baking soda thì ít mol và ít khí. Trước khi đi tiếp, hãy đoán lượng khí của 5,0 g."
   cup:
     en: "The gas is a little more than half of the soda. The moles are equal, because the line says one for one."
-    vi: "Lượng khí hơn một nửa lượng muối nở một chút. Số mol bằng nhau, vì phương trình nói một đổi một."
+    vi: "Lượng khí hơn một nửa lượng baking soda một chút. Số mol bằng nhau, vì phương trình nói một ứng với một."
   much:
     en: "On paper you may take more. In the home lab 5 g is the most. The gas is still a little more than half."
     vi: "Trên giấy thì lấy nhiều hơn cũng được. Trong bài thực hành ở nhà, 5 g là nhiều nhất. Lượng khí vẫn hơn một nửa một chút."

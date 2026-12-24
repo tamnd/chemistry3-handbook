@@ -22,7 +22,7 @@ Quy tắc này là một con số thường gặp. Nó không phải là lí do 
 
 ## Bốn bước {#sec:shr-the-four-steps}
 
-::: model mod:shr-four-steps (Bốn bước đến một công thức Lewis) {lean="none: a rule for drawing, with nothing to prove"}
+::: model mod:shr-four-steps (Bốn bước đến một công thức Lewis) {lean="none: một quy tắc để vẽ, không có gì để chứng minh"}
 1. *Đếm.* Cộng số electron lớp ngoài cùng của tất cả các nguyên tử.
 2. *Nối.* Hai nguyên tử nào cạnh nhau thì vẽ một vạch ở giữa. Mỗi vạch dùng 2 electron.
 3. *Điền bên ngoài.* Cho các nguyên tử ở rìa những cặp riêng, đến khi mỗi nguyên tử có tám electron. Nguyên tử hydrogen đã đủ với một vạch của nó.

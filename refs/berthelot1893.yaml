@@ -1,0 +1,12 @@
+key: berthelot1893
+type: book
+authors: [Marcellin Berthelot]
+title: "La chimie au moyen âge, tome I: Essai sur la transmission de la science antique au moyen âge"
+publisher: "Imprimerie nationale, Paris"
+year: 1893
+url: https://archive.org/details/b24877797_0001
+accessed: 2026-12-24
+open: true
+note: "On the Latin translations from the Arabic. We read pages 68 and 235, with the foreword of Robert and its date."
+uses:
+  F6/02: "The foreword of the translator Robert, with the date of 1182."

@@ -24,7 +24,7 @@ chbFigure("place-your-bet", (function () {
         out.push(word(X(i), FOOT + 14, (i ? "+" : "") + t.num(i, 0), "middle", "num"));
       }
       out.push(word(X1, FOOT + 14, "kJ/mol", "end", "num"));
-      out.push(word(X(0) + 6, 18, vi ? "đường đứt: con đường của oxi" : "dashed line: the way of oxygen"));
+      out.push(word(X(0) + 6, 18, vi ? "đường đứt: con đường của oxygen" : "dashed line: the way of oxygen"));
       out.push(bar(0, m.electron, 52, UP));
       out.push(bar(m.electron, m.end, 94, CRYSTAL));
       out.push(post(m.electron, 52, 110, ink("stroke", UP) + ";stroke-width:1"));

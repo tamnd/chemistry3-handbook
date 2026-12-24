@@ -1,0 +1,51 @@
+title: "Cơ sở dữ liệu"
+budget: 42
+concepts: [application-programming-interface]
+figures:
+  - f5-12-opening-two-numbers
+  - f5-12-three-views-record
+  - f5-12-anatomy-of-a-record
+  - f5-12-way-of-a-number
+  - f5-12-check-record
+  - f5-12-check-digit-sum
+  - f5-12-swap-two-digits
+  - f5-12-error-database-knows
+  - f5-12-address-in-parts
+  - f5-12-question-and-answer
+  - f5-12-status-three-digits
+  - f5-12-check-status
+  - f5-12-answer-as-text
+  - f5-12-small-server
+  - f5-12-answer-that-is-a-page
+  - f5-12-ask-in-a-loop
+  - f5-12-queue-at-the-door
+  - f5-12-page-of-rules
+  - f5-12-store-of-answers
+  - f5-12-what-you-tell-them
+  - f5-12-wait-twice-as-long
+  - f5-12-check-manners
+  - f5-12-lines-of-a-crystal-file
+  - f5-12-density-as-a-test
+  - f5-12-cell-of-ice
+  - f5-12-check-cell
+  - f5-12-five-reasons
+  - f5-12-check-disagree
+  - f5-12-two-sources-one-paper
+  - f5-12-error-two-is-proof
+  - f5-12-outlier-in-a-list
+  - f5-12-join-by-key
+  - f5-12-rows-that-vanish
+  - f5-12-licence-of-a-number
+  - f5-12-lab-practice-server
+  - f5-12-lab-log-of-the-server
+  - f5-12-problem-list-of-twelve
+  - f5-12-problem-density
+  - f5-12-answer-density
+  - f5-12-summary-databases
+sims: []
+data: [F1/cod-1538173-ice]
+sources: [cas2026, cod2026, fourches2010, goto1990, grazulis2012, handbookquartz, heller2015, horai2010, iapws2009, nistfluid2026, pubchemsalt2026, pubchemsolubility2026, rfc6585, rfc9309, swanson1953]
+source: content/F5-programming-and-data-for-chemists/12-databases/chapter.yaml
+source_hash: 6147c109
+translator: agent:vi-2026-12
+reviewed_by: ""

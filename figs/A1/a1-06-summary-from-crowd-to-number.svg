@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a1-06-summary-from-crowd-to-number from figs/A1/a1-06-summary-from-crowd-to-number.py, function way; fig:act-summary -->
-<metadata id="m3-figure">{"name": "a1-06-summary-from-crowd-to-number", "source": "figs/A1/a1-06-summary-from-crowd-to-number.py", "function": "way", "labels": ["fig:act-summary"], "sha256": "a360329e77e31037d05b0ed1dfc6f4e1d245a0dec492c2522587c01335499d11", "kind": "map", "alt": "Four fields joined by arrows. A crowd of ions. The ionic strength, 0.104 mol/L. The step, 0.108, with the activity coefficient 0.78 for one charge. The meter: 7.20 minus 3 times 0.108 is 6.88."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-summary-from-crowd-to-number", "source": "figs/A1/a1-06-summary-from-crowd-to-number.py", "function": "way", "labels": ["fig:act-summary"], "sha256": "b4ce86ee87fb7f146f721a0c4461118b663e2dec38616474329e8460e2072fea", "kind": "map", "alt": "Four fields joined by arrows. A crowd of ions. The ionic strength, 0.104 mol/L. The step, 0.108, with the activity coefficient 0.78 for one charge. The meter: 7.20 minus 3 times 0.108 is 6.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,7 @@
     vi: amino acid
   forms:
     en: [amino acids]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [functional-group]
 - id: peptide-bond
   term:
@@ -19,7 +19,7 @@
     vi: liên kết peptide
   forms:
     en: [peptide bonds]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/01-water-leaves-a-chain-grows
   prerequisites: [amino-acid]
 - id: protein
   term:
@@ -27,7 +27,7 @@
     vi: protein
   forms:
     en: [proteins]
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [peptide-bond]
 - id: enzyme
   term:
@@ -53,3 +53,311 @@
     en: [nucleic acids]
   home: B1/12-nucleic-acids
   prerequisites: [molecule]
+- id: biomolecule
+  term:
+    en: biomolecule
+    vi: phân tử sinh học
+  forms:
+    en: [biomolecules]
+  home: B1/01-the-cell-as-a-chemist-sees-it/01-the-parts-list
+  prerequisites: [molecule]
+- id: macromolecular-crowding
+  term:
+    en: crowding
+    vi: sự chật chội phân tử
+  home: B1/01-the-cell-as-a-chemist-sees-it/04-crowded-and-fast
+  prerequisites: [biomolecule]
+- id: hydrophobic-effect
+  term:
+    en: hydrophobic effect
+    vi: hiệu ứng kị nước
+  home: B1/02-water-weak-bonds-and-ph
+  prerequisites: [hydrogen-bond, entropy]
+- id: zwitterion
+  term:
+    en: zwitterion
+    vi: ion lưỡng cực
+  forms:
+    en: [zwitterions]
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
+  prerequisites: [amino-acid]
+- id: side-chain
+  term:
+    en: side chain
+    vi: mạch bên
+  forms:
+    en: [side chains]
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
+  prerequisites: [amino-acid]
+- id: isoelectric-point
+  term:
+    en: isoelectric point
+    vi: điểm đẳng điện
+  forms:
+    en: [isoelectric points]
+  home: B1/03-amino-acids/04-charge-and-ph
+  prerequisites: [zwitterion, acid-constant]
+- id: amino-acid-residue
+  term:
+    en: residue
+    vi: gốc amino acid
+  forms:
+    en: [residues]
+  home: B1/04-the-peptide-chain/01-water-leaves-a-chain-grows
+  prerequisites: [peptide-bond]
+- id: disulfide-bond
+  term:
+    en: disulfide bond
+    vi: liên kết disulfide
+  forms:
+    en: [disulfide bonds]
+  home: B1/04-the-peptide-chain/05-bridges-of-sulfur
+  prerequisites: [side-chain]
+- id: ramachandran-plot
+  term:
+    en: Ramachandran plot
+    vi: giản đồ Ramachandran
+  forms:
+    en: [Ramachandran plots]
+  home: B1/04-the-peptide-chain/03-two-free-angles
+  prerequisites: [dihedral-angle, peptide-bond]
+- id: alpha-helix
+  term:
+    en: α helix
+    vi: xoắn α
+  forms:
+    en: [α helices]
+  home: B1/04-the-peptide-chain/04-helix-and-sheet
+  prerequisites: [peptide-bond, hydrogen-bond]
+- id: beta-sheet
+  term:
+    en: β sheet
+    vi: phiến β
+  forms:
+    en: [β sheets]
+  home: B1/04-the-peptide-chain/04-helix-and-sheet
+  prerequisites: [peptide-bond, hydrogen-bond]
+- id: denaturation
+  term:
+    en: denaturation
+    vi: sự biến tính
+  home: B1/05-folding/01-the-egg-turns-white
+  prerequisites: [protein]
+- id: protein-folding
+  term:
+    en: folding
+    vi: sự cuộn gấp protein
+  home: B1/05-folding/02-the-chain-knows
+  prerequisites: [protein, hydrophobic-effect]
+- id: ligand-binding-curve
+  term:
+    en: binding curve
+    vi: đường cong liên kết
+  forms:
+    en: [binding curves]
+  home: B1/06-haemoglobin/01-one-seat
+  prerequisites: [equilibrium-constant]
+- id: cooperative-binding
+  term:
+    en: cooperative binding
+    vi: liên kết hợp tác
+  home: B1/06-haemoglobin/03-four-seats
+  prerequisites: [ligand-binding-curve]
+- id: hill-coefficient
+  term:
+    en: Hill number
+    vi: hệ số Hill
+  forms:
+    en: [Hill numbers]
+  home: B1/06-haemoglobin/03-four-seats
+  prerequisites: [cooperative-binding]
+- id: allosteric-effect
+  term:
+    en: allosteric effect
+    vi: hiệu ứng dị lập thể
+  forms:
+    en: [allosteric effects]
+  home: B1/06-haemoglobin/04-two-shapes
+  prerequisites: [protein]
+- id: bohr-effect
+  term:
+    en: Bohr effect
+    vi: hiệu ứng Bohr
+  home: B1/06-haemoglobin/05-acid-lets-go
+  prerequisites: [allosteric-effect]
+- id: active-site
+  term:
+    en: active site
+    vi: trung tâm hoạt động
+  forms:
+    en: [active sites]
+  home: B1/07-what-an-enzyme-does
+  prerequisites: [enzyme]
+- id: induced-fit
+  term:
+    en: induced fit
+    vi: sự khớp cảm ứng
+  home: B1/07-what-an-enzyme-does
+  prerequisites: [active-site]
+- id: catalytic-triad
+  term:
+    en: catalytic triad
+    vi: bộ ba xúc tác
+  forms:
+    en: [catalytic triads]
+  home: B1/07-what-an-enzyme-does
+  prerequisites: [active-site]
+- id: turnover-number
+  term:
+    en: turnover number
+    vi: số vòng xúc tác
+  forms:
+    en: [turnover numbers]
+  home: B1/08-michaelis-menten-kinetics
+  prerequisites: [enzyme]
+- id: enzyme-inhibitor
+  term:
+    en: inhibitor
+    vi: chất ức chế
+  forms:
+    en: [inhibitors]
+  home: B1/09-inhibitors
+  prerequisites: [enzyme]
+- id: competitive-inhibition
+  term:
+    en: competitive inhibition
+    vi: ức chế cạnh tranh
+  home: B1/09-inhibitors
+  prerequisites: [enzyme-inhibitor, michaelis-constant]
+- id: irreversible-inhibition
+  term:
+    en: irreversible inhibition
+    vi: ức chế không thuận nghịch
+  home: B1/09-inhibitors
+  prerequisites: [enzyme-inhibitor]
+- id: monosaccharide
+  term:
+    en: monosaccharide
+    vi: đường đơn
+  forms:
+    en: [monosaccharides, simple sugar, simple sugars]
+  home: B1/10-carbohydrates/01-glucose-as-the-measure
+  prerequisites: [functional-group]
+- id: polysaccharide
+  term:
+    en: polysaccharide
+    vi: polysaccharide
+  forms:
+    en: [polysaccharides]
+  home: B1/10-carbohydrates/04-starch-and-paper
+  prerequisites: [monosaccharide]
+- id: lipid
+  term:
+    en: lipid
+    vi: lipid
+  forms:
+    en: [lipids]
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
+  prerequisites: [biomolecule]
+- id: phospholipid
+  term:
+    en: phospholipid
+    vi: phospholipid
+  forms:
+    en: [phospholipids]
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
+  prerequisites: [lipid]
+- id: lipid-bilayer
+  term:
+    en: bilayer
+    vi: lớp kép lipid
+  forms:
+    en: [bilayers]
+  home: B1/11-lipids-and-membranes/02-ball-or-sheet
+  prerequisites: [phospholipid, hydrophobic-effect]
+- id: membrane-permeability
+  term:
+    en: permeability
+    vi: tính thấm của màng
+  forms:
+    en: [permeabilities]
+  home: B1/11-lipids-and-membranes/04-who-may-pass
+  prerequisites: [lipid-bilayer]
+- id: nucleotide
+  term:
+    en: nucleotide
+    vi: nucleotide
+  forms:
+    en: [nucleotides]
+  home: B1/12-nucleic-acids
+  prerequisites: [nucleic-acid]
+- id: base-pair
+  term:
+    en: base pair
+    vi: cặp base
+  forms:
+    en: [base pairs]
+  home: B1/12-nucleic-acids
+  prerequisites: [nucleotide, hydrogen-bond]
+- id: double-helix
+  term:
+    en: double helix
+    vi: chuỗi xoắn kép
+  forms:
+    en: [double helices]
+  home: B1/12-nucleic-acids
+  prerequisites: [base-pair]
+- id: dna-melting
+  term:
+    en: melting of DNA
+    vi: sự nóng chảy DNA
+  home: B1/12-nucleic-acids
+  prerequisites: [double-helix]
+- id: specific-activity
+  term:
+    en: specific activity
+    vi: hoạt độ riêng
+  forms:
+    en: [specific activities]
+  home: B1/13-finding-and-weighing-biomolecules
+  prerequisites: [enzyme]
+- id: sds-page
+  term:
+    en: gel with detergent
+    vi: điện di SDS-PAGE
+  home: B1/13-finding-and-weighing-biomolecules
+  prerequisites: [protein]
+- id: peptide-mass-map
+  term:
+    en: list of peptide masses
+    vi: bản đồ khối lượng peptide
+  forms:
+    en: [lists of peptide masses]
+  home: B1/13-finding-and-weighing-biomolecules
+  prerequisites: [peptide-bond]
+- id: metabolic-pathway
+  term:
+    en: pathway
+    vi: con đường chuyển hoá
+  forms:
+    en: [pathways]
+  home: B1/14-the-paths-of-energy
+  prerequisites: [enzyme]
+- id: atp
+  term:
+    en: ATP
+    vi: ATP
+  home: B1/14-the-paths-of-energy
+  prerequisites: [nucleotide, gibbs-energy]
+- id: feedback-inhibition
+  term:
+    en: feedback inhibition
+    vi: ức chế ngược
+  home: B1/14-the-paths-of-energy
+  prerequisites: [enzyme-inhibitor, metabolic-pathway]
+- id: fermentation
+  term:
+    en: fermentation
+    vi: sự lên men
+  home: B1/14-the-paths-of-energy
+  prerequisites: [metabolic-pathway]

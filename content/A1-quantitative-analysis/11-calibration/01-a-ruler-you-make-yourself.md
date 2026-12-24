@@ -31,7 +31,7 @@ The *slope* $B$ says how much signal one unit of concentration gives. The consta
 :::
 
 The best line through the six points has $B = 0.0500$ L/mg and $A_0 = 0.0010$, and the points scatter around it with $s = 0.0012$. A sample with $A = 0.231$ has
-$$ c = \frac{0.231 - 0.001}{0.0500\ \mathrm{L/mg}} = 4.60\ \mathrm{mg/L} . $$
+$$ c = \frac{\qty{0.231}{} - \qty{0.001}{}}{\qty{0.0500}{}\ \mathrm{L/mg}} = \qty{4.60}{}\ \mathrm{mg/L} . $$
 
 Does the blank deserve a place in the table? It is tempting to say "no dye, no signal" and to nail the line to zero. But the glass with nothing is a glass like the others. Its cell has a scratch, its buffer has a faint colour, and its reading scatters too. So the blank is a *point* of the calibration and not a law. If somebody forces the line through zero when the empty glass reads 0.020, the low samples pay for it. One of the problems shows how much (@exr:cal-find-the-lie).
 

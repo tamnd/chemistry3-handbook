@@ -1,0 +1,68 @@
+# F6, chapter 10. Land and crop of indigo in India by season, as printed in the official tables (data/F6/indigo-trade).
+# Yield and share are computed: one hundredweight is 112 lb. There is no price in it, because we have no row of prices.
+# The still picture is figs/F6/f6-10-blue-of-1897.py.
+inputs:
+  - key: year
+    label: {en: "Year in which the season begins", vi: "Năm bắt đầu vụ"}
+    min: 1894
+    max: 1914
+    step: 1
+    start: 1896
+readout:
+  - key: land
+    label: {en: "Land in thousand acres", vi: "Đất, nghìn acre"}
+    digits: 0
+  - key: crop
+    label: {en: "Crop in hundredweight", vi: "Thu hoạch, hundredweight"}
+    digits: 0
+  - key: yield
+    label: {en: "Dye from one acre in pounds", vi: "Thuốc nhuộm từ một acre, pound"}
+    digits: 1
+  - key: blue
+    label: {en: "Blue still grown, in percent of 1894", vi: "Lượng màu xanh còn trồng được, phần trăm so với 1894"}
+    digits: 0
+say:
+  first:
+    en: "The first season of our table. The other seasons are compared with this one."
+    vi: "Vụ đầu tiên trong bảng của chúng ta. Các vụ khác được so với vụ này."
+  before:
+    en: "The works has nothing to sell yet, and the land still falls. Indigo went up and down before anybody was afraid."
+    vi: "Nhà máy chưa có gì để bán mà đất trồng vẫn giảm. Indigo đã lên xuống từ trước khi có ai lo sợ."
+  poor:
+    en: "More land and less dye than the year before. The weather is in this number, and no chemist."
+    vi: "Nhiều đất hơn mà ít thuốc nhuộm hơn năm trước. Trong con số này có thời tiết, không có nhà hóa học nào."
+  works:
+    en: "In this year the works sells its indigo. The plants of this season stood in the field already."
+    vi: "Năm nay nhà máy bán indigo của mình. Cây của vụ này đã đứng sẵn ngoài đồng."
+  season:
+    en: "The land grows a little and the crop falls by a fifth. A bad season is not a chemist."
+    vi: "Đất tăng một chút mà thu hoạch giảm một phần năm. Năm mất mùa không phải do nhà hóa học."
+  hill:
+    en: "The land goes up. A planter could read hope in it. Compare this hill with the one before it."
+    vi: "Đất trồng tăng lên. Chủ đồn điền có thể thấy hy vọng ở đó. Hãy so đỉnh này với đỉnh trước."
+  down:
+    en: "The land falls. Look also at the dye from one acre, which has its own ups and downs."
+    vi: "Đất trồng giảm. Hãy nhìn cả lượng thuốc nhuộm từ một acre, nó lên xuống theo cách riêng."
+  last:
+    en: "Nine acres of a hundred are left, and about eleven parts of a hundred of the blue. In this season a war begins."
+    vi: "Cứ một trăm acre chỉ còn chín, và lượng màu xanh chỉ còn khoảng mười một phần trăm. Trong vụ này một cuộc chiến bắt đầu."
+# From a program in Python with fractions that reads the table of the data folder.
+checks:
+  - in: {year: 1894}
+    out: {land: 1688.042, crop: 237494, yield: 15.75750366401, blue: 100, say: first}
+  - in: {year: 1895}
+    out: {land: 1414.002, crop: 190924, yield: 15.12267167939, blue: 80.39108356422, say: before}
+  - in: {year: 1896}
+    out: {land: 1608.901, crop: 168673, yield: 11.74178896029, blue: 71.02200476644, say: poor}
+  - in: {year: 1897}
+    out: {land: 1339.099, crop: 166812, yield: 13.95187659762, blue: 70.23840602289, say: works}
+  - in: {year: 1899}
+    out: {land: 1026.9, crop: 111890, yield: 12.20340831629, blue: 47.11276916469, say: season}
+  - in: {year: 1903}
+    out: {land: 706.634, crop: 102802, yield: 16.29390037841, blue: 43.28614617632, say: hill}
+  - in: {year: 1904}
+    out: {land: 476.9, crop: 58900, yield: 13.83266932271, blue: 24.80062654214, say: down}
+  - in: {year: 1909}
+    out: {land: 289.1, crop: 39300, yield: 15.22518159806, blue: 16.5477864704, say: hill}
+  - in: {year: 1914}
+    out: {land: 148.4, crop: 25200, yield: 19.01886792453, blue: 10.61079437796, say: last}

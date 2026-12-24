@@ -69,10 +69,10 @@ At −21.1 °C the brine has 23.3 percent. If more heat goes out, ice *and* hydr
 Pure ice stands in balance with a brine at −21.1 °C. What is the activity of the water in this brine?
 
 You do not need to know the salt. The ice decides. @eq:osm-freezing-exact, with $T = \qty{252.05}{K}$ and $\Delta T = \qty{21.1}{K}$, gives
-$$ \ln a_\mathrm{w} = -\frac{\qty{6010}{J/mol} \times \qty{21.1}{K}}{\const[4]{R} \times \qty{252.05}{K} \times \qty{273.15}{K}} = -0.222, $$
+$$ \ln a_\mathrm{w} = -\frac{\qty{6010}{J/mol} \times \qty{21.1}{K}}{\const[4]{R} \times \qty{252.05}{K} \times \qty{273.15}{K}} = -\qty{0.222}{}, $$
 so $a_\mathrm{w} = 0.80$. The heat of melting is smaller in the cold, about 5.2 kJ/mol at this temperature. With this counted, the result is 0.814.
 
-*Is it right?* Chemists have also measured the brine with other methods. With $b = 5.20$ mol/kg the formula of @eq:osm-phi asks for $\varphi = 1.10$ to give 0.814. The table of @pitzer1984 has 1.18 at 0 °C and 5.2 mol/kg, and $\varphi$ falls in the cold. The two are of the same size, but this is a weak check, because the table has no value at −21 °C.
+*Is it right?* Chemists have also measured the brine with other methods. With $b = 5.20$ mol/kg the formula of @eq:osm-phi asks for $\varphi = 1.10$ to give 0.814. The table of Pitzer, Peiper and Busey [@pitzer1984] has 1.18 at 0 °C and 5.2 mol/kg, and $\varphi$ falls in the cold. The two are of the same size, but this is a weak check, because the table has no value at −21 °C.
 :::
 
 ## Why the truck stays at home {#sec:osm-truck}

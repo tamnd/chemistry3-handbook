@@ -2,13 +2,13 @@
 # The still picture is figs/P4/p4-03-free-the-end.py: the first 10 minutes, end free.
 inputs:
   - key: free
-    label: {en: "End: 0 held, 1 free", vi: "Điểm cuối: 0 giữ, 1 thả"}
+    label: {en: "End: 0 held, 1 free", vi: "Giá trị cuối: 0 giữ, 1 thả"}
     min: 0
     max: 1
     step: 1
     start: 1
   - key: T
-    label: {en: "Follow the run for (min)", vi: "Theo dõi lần đo trong (phút)"}
+    label: {en: "Follow the run for (min)", vi: "Theo dõi lần chạy trong (phút)"}
     min: 8
     max: 38
     step: 2
@@ -18,21 +18,21 @@ readout:
     label: {en: "Rate constant <var>k</var> (1/min)", vi: "Hằng số tốc độ <var>k</var> (1/phút)"}
     digits: 4
   - key: u
-    label: {en: "Its uncertainty from the scatter (1/min)", vi: "Độ bất định của nó từ độ tản (1/phút)"}
+    label: {en: "Its uncertainty from the scatter (1/min)", vi: "Độ không đảm bảo đo của nó, từ độ phân tán (1/phút)"}
     digits: 4
   - key: E
-    label: {en: "End of the curve (mmHg)", vi: "Điểm cuối của đường cong (mmHg)"}
+    label: {en: "End of the curve (mmHg)", vi: "Giá trị cuối của đường cong (mmHg)"}
     digits: 1
 say:
   wide:
     en: "The run is too short for a free end. The end is a guess of the curve, {E} mmHg, and the interval of the constant is wide."
-    vi: "Lần đo quá ngắn để thả điểm cuối. Điểm cuối {E} mmHg là do đường cong đoán, và khoảng của hằng số thì rộng."
+    vi: "Lần chạy quá ngắn để thả giá trị cuối. Giá trị cuối {E} mmHg là do đường cong đoán ra, và khoảng của hằng số thì rộng."
   enough:
     en: "The late points hold the end at {E} mmHg. The run tells you the constant and the end."
-    vi: "Các điểm muộn giữ điểm cuối ở {E} mmHg. Lần đo cho bạn cả hằng số lẫn điểm cuối."
+    vi: "Các điểm về sau giữ giá trị cuối ở {E} mmHg. Lần chạy cho bạn cả hằng số lẫn giá trị cuối."
   held:
     en: "The interval is narrow, because you gave the end. When 331.3 mmHg is wrong, this interval does not know it."
-    vi: "Khoảng này hẹp vì bạn đã cho sẵn điểm cuối. Nếu 331,3 mmHg là sai, khoảng này không hề biết."
+    vi: "Khoảng này hẹp vì bạn đã cho sẵn giá trị cuối. Nếu 331,3 mmHg là sai, khoảng này không hề biết."
 # The numbers come from jumps of Gauss and Newton with numpy, a second way to the same lowest place.
 checks:
   - in: {free: 1, T: 10}

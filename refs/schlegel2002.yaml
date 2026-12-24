@@ -1,0 +1,16 @@
+key: schlegel2002
+type: article
+authors: [Brigitte Schlegel, Albert Härtl, Hans-Martin Dahse, Friedrich A. Gollmick, Udo Gräfe, Heinrich Dörfelt, Barbara Kappes]
+title: "Hexacyclinol, a New Antiproliferative Metabolite of Panus rudis HKI 0254"
+journal: The Journal of Antibiotics
+volume: 55
+number: 9
+pages: "814-817"
+year: 2002
+doi: 10.7164/antibiotics.55.814
+url: https://doi.org/10.7164/antibiotics.55.814
+open: true
+accessed: 2026-12-23
+note: "We read the paper on J-STAGE."
+uses:
+  A2/13: "The first structure of hexacyclinol, its mass and its list of carbon lines."

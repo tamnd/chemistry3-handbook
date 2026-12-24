@@ -1,0 +1,15 @@
+key: rougier2014
+type: article
+authors: [Nicolas P. Rougier, Michael Droettboom, Philip E. Bourne]
+title: Ten Simple Rules for Better Figures
+journal: PLOS Computational Biology
+volume: 10
+number: 9
+year: 2014
+pages: e1003833
+doi: 10.1371/journal.pcbi.1003833
+accessed: 2026-12-23
+open: true
+note: CC0. We read the paper.
+uses:
+  F5/04: "The settings of a program are nobody's choice, bars that begin at 80 mislead, and discs are compared by area and not by radius."

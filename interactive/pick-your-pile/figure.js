@@ -15,7 +15,7 @@ chbFigure("pick-your-pile", (function () {
     return t.num(m, 1) + " × 10" + String(e).split("").map(function (d) { return UP[+d]; }).join("");
   }
 
-  function thousands(hundreds, vi) { return Math.floor(hundreds / 10) + (vi ? "." : ",") + hundreds % 10 + "00"; }
+  function thousands(hundreds, vi) { return Math.floor(hundreds / 10) + (vi ? "" : ",") + hundreds % 10 + "00"; }
 
   return {
     view: "0 0 " + W + " " + H,

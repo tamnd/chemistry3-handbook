@@ -23,7 +23,7 @@ chbFigure("fair-or-not", (function () {
     [0, 0.25, 0.5, 0.75, 1].forEach(function (y) { if (y) out.push(line("grid", L, Y(y), E, Y(y))); out.push(text("num", L - 6, Y(y) + 3.5, t.num(y, y % 0.5 ? 2 : y % 1 ? 1 : 0), "end")); });
     [0, 1, 2, 3, 4].forEach(function (x) { if (x) out.push(line("grid", X(x), T, X(x), B)); out.push(text("num", X(x), B + 14, t.num(x, 0))); });
     out.push(line("axis", L, B, E + 8, B), line("axis", L, B, L, T - 8));
-    out.push(text("lab", E + 8, B + 30, vi ? "thời gian, giờ" : "time, h", "end"), text("lab", L + 6, T - 9, vi ? "phần so với lượng ban đầu" : "part of the start", "start"));
+    out.push(text("lab", E + 8, B + 30, vi ? "thời gian, giờ" : "time, h", "end"), text("lab", L + 6, T - 9, vi ? "phần so với lúc đầu" : "part of the start", "start"));
   }
   function curve(t, fn, hex, w, dash) {
     var pts = [], i, x;
@@ -44,7 +44,7 @@ chbFigure("fair-or-not", (function () {
       out.push(curve(t, function (x) { return course(v.km, v.k2, x)[0]; }, A, 1.6), curve(t, function (x) { return course(v.km, v.k2, x)[1]; }, HID, 2.6));
       out.push(curve(t, function (x) { return q * course(v.km, v.k2, x)[0]; }, GREY, 1.6, "5 3"));
       out.push(text("lab", X(1), Y(course(v.km, v.k2, 1)[0]) - 8, "A", "start", A));
-      out.push(line("", 296, 34, 320, 34, ' stroke-width="2.6" ' + ink("stroke", HID)), text("lab", 326, 38, vi ? "B, tính đúng" : "B, exact", "start"));
+      out.push(line("", 296, 34, 320, 34, ' stroke-width="2.6" ' + ink("stroke", HID)), text("lab", 326, 38, vi ? "B, chính xác" : "B, exact", "start"));
       out.push(line("", 296, 51, 320, 51, ' stroke-width="1.6" stroke-dasharray="5 3" ' + ink("stroke", GREY)), text("lab", 326, 55, vi ? "trạng thái dừng" : "steady state", "start"));
       return out.join("");
     },

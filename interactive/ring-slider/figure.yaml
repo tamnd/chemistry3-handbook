@@ -1,0 +1,64 @@
+# F6, chapter 2. The density of gold (19.3 g/cm3) with silver (10.5) or with copper (8.93), when the volumes add: 1/rho = w/19.3 + (1 - w)/rho2.
+# `water` is the reading of the scale for a ring of 10 g that hangs in water; `twin` is the share of gold that gives the same density with the other metal.
+# The still picture is figs/F6/f6-02-alloy-line.py.
+inputs:
+  - key: share
+    label: {en: "Gold, percent of the mass", vi: "Vàng, phần trăm khối lượng"}
+    min: 0
+    max: 100
+    step: 1
+    start: 66
+  - key: other
+    label: {en: "The rest is silver (1) or copper (2)", vi: "Phần còn lại là bạc (1) hoặc đồng (2)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: rho
+    label: {en: "Density", vi: "Khối lượng riêng"}
+    unit: "g/cm³"
+    digits: 1
+  - key: water
+    label: {en: "The scale shows, for a ring of 10 g", vi: "Cân chỉ, với chiếc nhẫn 10 g"}
+    unit: "g"
+    digits: 2
+  - key: twin
+    label: {en: "Gold with the other metal, same density", vi: "Vàng với kim loại kia, cùng khối lượng riêng"}
+    unit: "%"
+    digits: 0
+say:
+  pure:
+    en: "The density of pure gold. Tungsten has it too."
+    vi: "Đây là khối lượng riêng của vàng nguyên chất. Tungsten cũng có số ấy."
+  none:
+    en: "No gold is in this ring."
+    vi: "Chiếc nhẫn này không có vàng."
+  copper:
+    en: "A ring of gold and copper with more gold has this density too. The water cannot tell the two rings apart."
+    vi: "Một chiếc nhẫn vàng pha đồng, nhiều vàng hơn, cũng có khối lượng riêng này. Nước không phân biệt được hai chiếc nhẫn."
+  silver:
+    en: "A ring of gold and silver with less gold has this density too. The water cannot tell the two rings apart."
+    vi: "Một chiếc nhẫn vàng pha bạc, ít vàng hơn, cũng có khối lượng riêng này. Nước không phân biệt được hai chiếc nhẫn."
+  alone:
+    en: "Lighter than silver. No ring of gold and silver has this density."
+    vi: "Nhẹ hơn bạc. Không chiếc nhẫn vàng pha bạc nào có khối lượng riêng này."
+checks:
+  - in: {share: 66, other: 1}
+    out: {rho: 15.0200118589, water: 0.6657784357, twin: 75.4616705699, say: copper}
+  - in: {share: 75, other: 2}
+    out: {rho: 14.9576046865, water: 0.6685562434, twin: 65.3603150769, say: silver}
+  - in: {share: 100, other: 1}
+    out: {rho: 19.3000000000, water: 0.5181347150, twin: 100.0000000000, say: pure}
+  - in: {share: 0, other: 2}
+    out: {rho: 8.9300000000, water: 1.1198208287, twin: 0.0000000000, say: none}
+  - in: {share: 90, other: 1}
+    out: {rho: 17.8075571178, water: 0.5615593388, twin: 92.7828442853, say: copper}
+  - in: {share: 20, other: 2}
+    out: {rho: 10.0051666086, water: 0.9994836059, twin: 0.0000000000, say: alone}
+  - in: {share: 5, other: 2}
+    out: {rho: 9.1765300961, water: 1.0897365230, twin: 0.0000000000, say: alone}
+  - in: {share: 50, other: 2}
+    out: {rho: 12.2103436061, water: 0.8189777718, twin: 30.7206301537, say: silver}
+  - in: {share: 1, other: 1}
+    out: {rho: 10.5480949407, water: 0.9480384900, twin: 28.5501584240, say: copper}

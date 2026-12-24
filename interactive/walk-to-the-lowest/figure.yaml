@@ -8,7 +8,7 @@ inputs:
     step: 0.0005
     start: 0.08
   - key: c0
-    label: {en: "Start of the curve, <var>c</var>₀ (mmHg)", vi: "Điểm đầu của đường cong, <var>c</var>₀ (mmHg)"}
+    label: {en: "Start of the curve, <var>c</var>₀ (mmHg)", vi: "Chỗ bắt đầu của đường cong, <var>c</var>₀ (mmHg)"}
     min: 310
     max: 370
     step: 1
@@ -26,13 +26,13 @@ say:
     vi: "Bạn đang ở trên cao. Các khoảng hở đỏ có cỡ {gap} mmHg."
   valley:
     en: "You are in the valley. Now change both numbers, first one and then the other."
-    vi: "Bạn đã vào trong thung lũng. Giờ hãy đổi cả hai số, hết số này đến số kia."
+    vi: "Bạn đã vào trong thung lũng. Bây giờ hãy đổi cả hai số, hết số này đến số kia."
   near:
     en: "The curve goes through the dots as far as your eye can tell. The sum still sees a difference."
-    vi: "Mắt thường thấy đường cong đi qua các điểm. Tổng thì vẫn thấy một chỗ lệch."
+    vi: "Theo mắt bạn thì đường cong đi qua các chấm. Tổng thì vẫn thấy một sự khác nhau."
   low:
     en: "This is the bottom. No pair gives a sum much below 2.8 mmHg²."
-    vi: "Đây là đáy. Không cặp số nào cho tổng nhỏ hơn 2,8 mmHg² nhiều."
+    vi: "Đây là đáy. Không cặp số nào cho một tổng thấp hơn 2,8 mmHg² đáng kể."
 # The sums come from numpy with whole arrays.
 checks:
   - in: {k: 0.08, c0: 330}

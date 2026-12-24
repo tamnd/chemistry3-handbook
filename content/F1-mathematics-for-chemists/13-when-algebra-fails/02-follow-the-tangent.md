@@ -9,7 +9,7 @@ It is the sum of a walker. The valley lies 200 metres below me, and the path los
 ## The triangle {#sec:num-triangle}
 
 To see whether the method works, take an equation whose answer you can find in another way too. In ethanoic acid with 0.10 mol/L there is almost no hydroxide. Without it the balance becomes the quadratic equation of @sec:pro-by-hand. Write $x$ for the oxonium in mmol/L, to be rid of the powers of ten. Then
-$$ F(x) = x^2 + 0.01738\,x - 1.738 $$ {#eq:num-quadratic}
+$$ F(x) = x^2 + \qty{0.01738}{}\,x - \qty{1.738}{} $$ {#eq:num-quadratic}
 must be zero. Its slope is $F'(x) = 2x + 0.01738$. The little dash is a second way to write the derivative of @sec:the-slope-at-a-point.
 
 ::: derivation der:num-newton (A jump along the tangent) {lean="none: one line of algebra from the slope of a tangent"}
@@ -60,7 +60,7 @@ A good start is therefore worth much. The short formula of @sec:pro-short gives 
 ## A jump to nowhere {#sec:num-jump-to-nowhere}
 
 With the hydroxide and everything multiplied out, the balance is a cubic, @eq:pro-cubic. In mmol/L it reads
-$$ F(x) = x^3 + 0.01738\,x^2 - 1.738\,x - 0.000\,000\,000\,17. $$ {#eq:num-cubic}
+$$ F(x) = x^3 + \qty{0.01738}{}\,x^2 - \qty{1.738}{}\,x - \qty{0.000}{}\,000\,000\,17. $$ {#eq:num-cubic}
 The last number is so small that you may forget it for now. The slope is $3x^2 + 0.03476\,x - 1.738$. The root that we want is still 1.3097. But a cubic can have three roots, and @fig:num-tangent-fails shows that this one has.
 
 ::: figure fig:num-tangent-fails {fig=f1-13-tangent-fails width=1 interactive=tangent-start}
@@ -101,9 +101,9 @@ The pressure of one mole of carbon dioxide at 300 K. The start is the volume of 
 
 ::: example ex:num-vdw (The volume of a real gas)
 Take $a = 3.66$ L² bar/mol² and $b = 0.0428$ L/mol, as in @ex:gas-real, and $RT = 24.943$ L bar/mol. The simple law says $V = 24.943/50 = 0.4989$ L. Use this as the start. The real pressure there is
-$$ \frac{24.943}{0.4561} - \frac{3.66}{0.4989^2} = 54.69 - 14.71 = 39.98\ \mathrm{bar}, $$
+$$ \frac{\qty{24.943}{}}{\qty{0.4561}{}} - \frac{\qty{3.66}{}}{\qty{0.4989}{}^2} = \qty{54.69}{} - \qty{14.71}{} = \qty{39.98}{}\ \mathrm{bar}, $$
 so 10.02 bar are missing. The slope is
-$$ -\frac{24.943}{0.4561^2} + \frac{2 \times 3.66}{0.4989^3} = -119.9 + 58.9 = -61.0\ \mathrm{bar/L}. $$
+$$ -\frac{\qty{24.943}{}}{\qty{0.4561}{}^2} + \frac{2 \times \qty{3.66}{}}{\qty{0.4989}{}^3} = -\qty{119.9}{} + \qty{58.9}{} = -\qty{61.0}{}\ \mathrm{bar/L}. $$
 You must press harder, and the volume must shrink by $10.02/61.0 = 0.164$ L. That gives 0.335 L. The same sum there gives 0.363 L, and the next one 0.3644 L, where it stays.
 :::
 

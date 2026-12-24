@@ -153,6 +153,31 @@ rate constant of a step in which three partners meet: hằng số tốc độ c�
 equilibrium constant of the splitting of iodine, as a concentration: hằng số cân bằng của phản ứng tách iodine, tính theo nồng độ
 part of the hydrogen iodide that is split: phần hydrogen iodide đã bị phân huỷ
 
+# P7 Electrochemistry
+
+conductivity: độ dẫn điện
+molar conductivity of a salt: độ dẫn điện mol của một muối
+molar conductivity of an ion: độ dẫn điện mol của một ion
+mobility of an ion: độ linh động của một ion
+transport number of the ion B: số tải của ion B
+ionic strength on the molality scale: lực ion theo thang nồng độ molan
+thickness of the ion cloud: bề dày của đám mây ion
+relative permittivity: hằng số điện môi tương đối
+Faraday constant divided by RT: hằng số Faraday chia cho RT
+charge on a unit of surface: điện tích trên một đơn vị diện tích
+capacitance of the double layer for a unit of surface: điện dung của lớp điện kép trên một đơn vị diện tích
+voltage of a cell with a current: điện áp của pin khi có dòng điện
+current density: mật độ dòng điện
+overpotential: quá thế
+transfer coefficient of the reduction: hệ số chuyển điện tích của quá trình khử
+rate constant of an electrode at the formal potential: hằng số tốc độ của điện cực tại thế hình thức
+resistance of the electron step times the area: điện trở của bước chuyển electron nhân với diện tích
+permeability of a wall for B: độ thấm của màng đối với B
+thickness of the still layer: bề dày của lớp đứng yên
+speed at which the voltage changes: tốc độ quét thế
+impedance times the area: tổng trở nhân với diện tích
+work function of a metal: công thoát electron của kim loại
+
 # E1 Chemistry of Everyday Things
 
 sun protection factor: chỉ số chống nắng
@@ -249,3 +274,135 @@ resonance integral between two neighbours: tích phân cộng hưởng giữa ha
 bond order between two atoms: bậc liên kết giữa hai nguyên tử
 number of electrons at an atom: số electron tại một nguyên tử
 energy of an orbital: năng lượng của một orbital
+diffusion coefficient: hệ số khuếch tán
+distance between two neighbours in a cell: khoảng cách giữa hai phân tử cạnh nhau trong tế bào
+distance that a molecule goes: quãng đường mà một phân tử đi được
+mean charge of a molecule in charges of a proton: điện tích trung bình của một phân tử, tính theo điện tích proton
+isoelectric point: điểm đẳng điện
+melting temperature of a protein or of a double helix: nhiệt độ nóng chảy của protein hoặc chuỗi xoắn kép
+partial pressure of oxygen: áp suất riêng phần của oxygen
+pressure at which half of the seats are taken: áp suất tại đó một nửa số chỗ đã có oxygen
+share of the seats that are taken: tỉ lệ số chỗ đã có phân tử gắn vào
+Hill number: hệ số Hill
+rate constant without the enzyme: hằng số tốc độ khi không có enzyme
+rate constant with the enzyme (from Chapter 8 on, the turnover number): hằng số tốc độ khi có enzyme (từ Chương 8 gọi là số vòng xúc tác)
+rate constant for joining: hằng số tốc độ của bước gắn vào
+rate constant for parting: hằng số tốc độ của bước tách ra
+constant of an inhibitor: hằng số của chất ức chế
+permeability of a membrane: độ thấm của màng
+specific activity: hoạt độ riêng
+
+# E2 Environmental Chemistry
+
+source of a box: lượng đi vào hộp trong một đơn vị thời gian
+rate constant of a loss: hằng số tốc độ của sự mất đi
+residence time: thời gian lưu
+share of molecules in air: tỉ lệ mol trong không khí
+ratio of air and water: hệ số phân bố không khí-nước
+octanol-water ratio: hệ số phân bố octanol-nước
+ratio of organic carbon and water: hệ số phân bố carbon hữu cơ-nước
+share of organic carbon in a soil: phần khối lượng carbon hữu cơ trong đất
+ratio of soil and water: hệ số phân bố đất-nước
+scale height: độ cao đặc trưng
+number of molecules in a volume: số phân tử trong một đơn vị thể tích
+rate constant of a reaction with light: hằng số tốc độ của phản ứng quang hoá
+radiative forcing: cưỡng bức bức xạ
+oxygen deficit: độ thiếu hụt oxygen
+oxygen demand: nhu cầu oxygen
+oxygen demand at the pipe: nhu cầu oxygen tại miệng cống
+rate constant of the decay: hằng số tốc độ phân huỷ
+rate constant of the new air: hằng số tốc độ nạp lại oxygen
+retardation factor: hệ số trễ
+detection limit: giới hạn phát hiện
+
+# T1 Chemical Engineering Principles
+
+mass flow: lưu lượng khối lượng
+molar flow: lưu lượng mol
+volume flow: lưu lượng thể tích
+numbers that are still free: số ẩn còn tự do
+extent of reaction for each second: độ tiến triển của phản ứng trong mỗi giây
+conversion: độ chuyển hoá
+selectivity: độ chọn lọc
+yield: hiệu suất
+pressure of the water in moist air: áp suất riêng phần của hơi nước trong không khí ẩm
+relative humidity: độ ẩm tương đối
+compression factor: hệ số nén
+mole fraction in the feed of a tank with two phases: phần mol trong dòng vào của bình hai pha
+ratio of the mole fractions in vapour and liquid: tỉ số phần mol giữa pha hơi và pha lỏng
+share of the feed that is vapour: phần dòng vào đã hoá hơi
+enthalpy of one kilogram: enthalpy của một kilôgam
+heat capacity of one kilogram: nhiệt dung riêng
+flow of enthalpy: dòng enthalpy
+flow of heat into the box: dòng nhiệt đi vào hộp
+shaft work for each second: công suất trên trục
+mean time in a tank: thời gian lưu trung bình
+level in a tank: mực chất lỏng trong bình
+what one round of the loop makes of a guess: kết quả của một vòng lặp từ giá trị đoán
+
+# P6 Statistical Thermodynamics
+
+number of ways: số cách
+number of molecules in level i: số phân tử ở mức i
+share of level i: tỉ phần của mức i
+energy of a level of one molecule: năng lượng của một mức của một phân tử
+number of states with one energy: số trạng thái có cùng năng lượng
+Boltzmann constant: hằng số Boltzmann
+sum over the states of one molecule: tổng thống kê của một phân tử
+sum over the states of the whole sample: tổng thống kê của cả mẫu
+thermal wavelength: bước sóng nhiệt
+characteristic temperature of turning: nhiệt độ đặc trưng của chuyển động quay
+characteristic temperature of shaking: nhiệt độ đặc trưng của dao động
+characteristic temperature of Debye: nhiệt độ Debye
+symmetry number: số đối xứng
+constant of rotation as a wave number: hằng số quay tính bằng số sóng
+wave number of a vibration: số sóng của dao động
+energy of a pair of molecules: thế năng của một cặp phân tử
+number of molecules in one unit of volume: số phân tử trong một đơn vị thể tích
+standard deviation of a count: độ lệch chuẩn của một số đếm
+price of a pair of neighbours: năng lượng của một cặp lân cận
+mean mark of a grid: giá trị trung bình của các dấu trên lưới
+length of a link: chiều dài một mắt xích
+force on a chain: lực kéo chuỗi
+work on the sample: công thực hiện lên mẫu
+diameter of a hard ball: đường kính quả cầu cứng
+molar gas constant: hằng số khí
+lowest level for one mole: mức thấp nhất tính cho một mol
+share of level n: tỉ phần của mức n
+number of molecules in level n: số phân tử ở mức n
+speed of light: tốc độ ánh sáng
+standard deviation of the energy: độ lệch chuẩn của năng lượng
+sum over the states of one molecule for one unit of volume: tổng thống kê của một phân tử tính cho một đơn vị thể tích
+rate constant for one pair of molecules: hằng số tốc độ cho một cặp phân tử
+# I2 Coordination Chemistry
+
+molar conductivity: độ dẫn điện mol
+gap in an octahedron: độ tách trong trường bát diện
+gap in a tetrahedron: độ tách trong trường tứ diện
+pairing energy: năng lượng ghép đôi
+molar magnetic susceptibility: độ cảm từ mol
+effective magnetic moment: moment từ hiệu dụng
+number of unpaired electrons: số electron độc thân
+shift of a d orbital by one ligand along the bond: độ dịch mức của orbital d do một phối tử, dọc theo liên kết
+shift of a d orbital by one ligand beside the bond: độ dịch mức của orbital d do một phối tử, ở hai bên liên kết
+stepwise constant: hằng số bền từng nấc
+constant for several ligands together: hằng số bền chung cho nhiều phối tử
+mean number of ligands on a metal: số phối tử trung bình trên một kim loại
+share of the metal that carries a number of ligands: phần kim loại mang một số phối tử nhất định
+mean time that one ligand stays: thời gian lưu trung bình của một phối tử
+
+hydration constant: hằng số hydrate hoá
+enol constant: hằng số enol hoá
+rate constant of hydrolysis at a fixed pH: hằng số tốc độ thuỷ phân ở pH cố định
+rate constant of hydrolysis with acid: hằng số tốc độ thuỷ phân có acid
+rate constant of hydrolysis with water: hằng số tốc độ thuỷ phân bằng nước
+rate constant of hydrolysis with base: hằng số tốc độ thuỷ phân có base
+chemical shift: độ dịch chuyển hoá học
+yield of one step: hiệu suất của một bước
+number of steps: số bước
+length of a bond: độ dài liên kết
+charge at one end of a dipole: điện tích ở một đầu lưỡng cực
+sum over the levels with even J: tổng trên các mức có J chẵn
+sum over the levels with odd J: tổng trên các mức có J lẻ
+share of the para molecules: tỉ phần phân tử para
+spin of a nucleus: spin của hạt nhân

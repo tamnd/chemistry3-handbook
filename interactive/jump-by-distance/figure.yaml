@@ -11,23 +11,23 @@ inputs:
     start: 0.93
 readout:
   - key: leap
-    label: {en: "Jump from 49.9 to 50.1 mL", vi: "Bước nhảy từ 49.9 đến 50.1 mL"}
+    label: {en: "Jump from 49.9 to 50.1 mL", vi: "Cú nhảy từ 49,9 đến 50,1 mL"}
     unit: "V"
     digits: 2
   - key: middle
-    label: {en: "Potential at the end, above the lower pair", vi: "Thế tại điểm cuối, so với cặp dưới"}
+    label: {en: "Potential at the end, above the lower pair", vi: "Thế ở điểm cuối, so với cặp dưới"}
     unit: "V"
     digits: 2
 say:
   cliff:
     en: "A cliff. Two drops carry the potential over it, and many dyes would show the end."
-    vi: "Một vách dựng đứng. Hai giọt đưa thế vượt qua nó, và nhiều chất chỉ thị cho thấy được điểm cuối."
+    vi: "Một vách đứng. Hai giọt đưa thế vượt qua nó, và nhiều chất màu cho thấy được điểm cuối."
   step:
     en: "A small step. The dye must fit well, or a meter must read the curve."
-    vi: "Một bậc nhỏ. Chất chỉ thị phải thật phù hợp, hoặc phải dùng máy đo để đọc đường cong."
+    vi: "Một bậc nhỏ. Chất màu phải thật vừa, hoặc một máy đo phải đọc đường cong."
   slope:
     en: "No jump that a dye could show. These two pairs are too near to each other for a titration."
-    vi: "Không có bước nhảy nào mà chất chỉ thị cho thấy được. Hai cặp này quá gần nhau để chuẩn độ."
+    vi: "Không có cú nhảy nào mà một chất màu cho thấy được. Hai cặp này quá gần nhau, không chuẩn độ được."
 # By a program apart from this one: 0.6107 V at a distance of 0.93 V, 0.2807 at 0.60, 0.0828 at 0.40 and 0.0174 at 0.30. The end lies in the middle.
 checks:
   - in: {apart: 0.93}

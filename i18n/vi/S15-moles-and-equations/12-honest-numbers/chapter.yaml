@@ -1,0 +1,45 @@
+title: Con số trung thực
+budget: 34
+concepts: []
+figures:
+  - s15-12-ten-digits-two-digits
+  - s15-12-cut-the-tail
+  - s15-12-which-digits-count
+  - s15-12-weakest-link
+  - s15-12-counted-not-measured
+  - s15-12-round-at-the-end
+  - s15-12-misconception-more-digits
+  - s15-12-check-digits
+  - s15-12-half-a-step
+  - s15-12-bands-of-three-scales
+  - s15-12-reading-a-jug
+  - s15-12-two-bands-meet
+  - s15-12-misconception-doubt-is-a-mistake
+  - s15-12-spread-of-ten-readings
+  - s15-12-check-band
+  - s15-12-difference-adds-widths
+  - s15-12-small-difference-of-large
+  - s15-12-percents-add
+  - s15-12-which-step-hurts
+  - s15-12-budget-of-the-milestone
+  - s15-12-worst-case-or-likely
+  - s15-12-check-travel
+  - s15-12-one-digit-and-a-power
+  - s15-12-find-the-impossible
+  - s15-12-estimate-beside-sum
+  - s15-12-three-views-drop
+  - s15-12-check-estimate
+  - s15-12-lab-hundred-drops
+  - s15-12-lab-drops-graph
+  - s15-12-data-lab-ten-silver
+  - s15-12-problem-display
+  - s15-12-problem-bands
+  - s15-12-solution-bands
+  - s15-12-summary-honest-number
+sims: []
+data: [A1/richards-1905]
+sources: [kok2019, wan2021, nist2019gmp10, stump2020, ligerbelair2021, poisoncontrolbattery2026, richards1905, ellison2012]
+source: content/S15-moles-and-equations/12-honest-numbers/chapter.yaml
+source_hash: 23eb194d
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -1,0 +1,44 @@
+# A2, chapter 12. The two OCH3 lines of a pair of diastereomers, for each share of the first hand. The lines are Lorentz curves of one
+# width, their places are invented, and the areas are the shares. The still picture is figs/A2/a2-12-areas-to-excess.py.
+inputs:
+  - key: share
+    label: {en: "Share of the first hand, percent", vi: "Phần của tay thứ nhất, phần trăm"}
+    min: 0
+    max: 100
+    step: 1
+    start: 75
+readout:
+  - key: left
+    label: {en: "Area of line 1", vi: "Diện tích vạch 1"}
+    unit: ""
+    digits: 0
+  - key: right
+    label: {en: "Area of line 2", vi: "Diện tích vạch 2"}
+    unit: ""
+    digits: 0
+  - key: excess
+    label: {en: "Excess of the first hand", vi: "Lượng dư của tay thứ nhất"}
+    unit: "%"
+    digits: 0
+say:
+  left:
+    en: "Of 100 molecules, {left} have the first hand and {right} the second. The difference is {excess}."
+    vi: "Trong 100 phân tử, {left} có tay thứ nhất và {right} có tay thứ hai. Hiệu là {excess}."
+  right:
+    en: "The second hand is in excess now, and the difference has a minus sign."
+    vi: "Bây giờ tay thứ hai dư ra, và hiệu có dấu trừ."
+  half:
+    en: "As many of one hand as of the other. The excess is zero, and the light does not turn."
+    vi: "Hai tay nhiều bằng nhau. Lượng dư bằng 0, và ánh sáng không quay."
+  pure:
+    en: "One line only: one hand only, if the helper has one hand only."
+    vi: "Chỉ có một vạch: chỉ có một tay, nếu chất trợ giúp cũng chỉ có một tay."
+checks:
+  - in: {share: 95}
+    out: {left: 95, right: 5, excess: 90, say: left}
+  - in: {share: 50}
+    out: {left: 50, right: 50, excess: 0, say: half}
+  - in: {share: 20}
+    out: {left: 20, right: 80, excess: -60, say: right}
+  - in: {share: 100}
+    out: {left: 100, right: 0, excess: 100, say: pure}

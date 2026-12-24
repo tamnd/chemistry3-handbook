@@ -1,0 +1,44 @@
+# A2, chapter 13. The odds of suspect A against suspect B for an error from 2 to 10 ppm, from the invented deviations of the
+# chapter: the squares add to 15.55 and 129.60. The still picture is figs/A2/a2-13-error-slider.py.
+inputs:
+  - key: sigma
+    label: {en: "Error of a computed shift, ppm", vi: "Sai số của độ chuyển dịch tính được, ppm"}
+    min: 2
+    max: 10
+    step: 0.1
+    start: 2
+readout:
+  - key: power
+    label: {en: "Odds of A against B, as a power of ten", vi: "Tỉ số khả năng của A so với B, theo số mũ của 10"}
+    digits: 1
+  - key: share
+    label: {en: "Share of A between the two", vi: "Phần của A giữa hai nghi phạm"}
+    unit: "%"
+    digits: 5
+say:
+  far:
+    en: "A is far ahead. But are the computed shifts of your molecule as good as this error says?"
+    vi: "A dẫn trước rất xa. Nhưng các độ chuyển dịch tính cho phân tử của bạn có tốt như sai số này không?"
+  lead:
+    en: "A leads, but no longer by thousands to one. The two lists are the same as before."
+    vi: "A vẫn dẫn trước, nhưng không còn là hàng nghìn chọi một. Hai danh sách vẫn như cũ."
+  open:
+    en: "A share of less than 95 percent. With this error the list cannot strike out B."
+    vi: "Phần của A dưới 95 phần trăm. Với sai số này, danh sách không gạch bỏ được B."
+checks:
+  - in: {sigma: 2}
+    out: {power: 6.19141070763, share: 99.999935644, say: far}
+  - in: {sigma: 2.8}
+    out: {power: 3.1588830141, share: 99.9306868146, say: far}
+  - in: {sigma: 2.9}
+    out: {power: 2.94478511659, share: 99.8865715519, say: lead}
+  - in: {sigma: 4}
+    out: {power: 1.54785267691, share: 97.2456599872, say: lead}
+  - in: {sigma: 4.4}
+    out: {power: 1.27921708835, share: 95.0050668573, say: lead}
+  - in: {sigma: 4.5}
+    out: {power: 1.22299470768, share: 94.353696587, say: open}
+  - in: {sigma: 8}
+    out: {power: 0.386963169227, share: 70.909971744, say: open}
+  - in: {sigma: 10}
+    out: {power: 0.247656428305, share: 63.8820859343, say: open}

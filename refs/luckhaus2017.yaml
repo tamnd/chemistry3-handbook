@@ -1,0 +1,20 @@
+key: luckhaus2017
+type: article
+authors:
+  - "David Luckhaus"
+  - "Yo-ichi Yamamoto"
+  - "Toshinori Suzuki"
+  - "Ruth Signorell"
+title: "Genuine binding energy of the hydrated electron"
+journal: "Science Advances"
+volume: "3"
+number: "4"
+year: 2017
+pages: "e1603224"
+doi: "10.1126/sciadv.1603224"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5409453/
+accessed: 2026-12-24
+open: true
+note: "CC BY-NC 4.0. Read as the full text of Europe PMC. Only the value 3.7 eV with 0.1 eV is used, and no figure."
+uses:
+  P7/14: "The energy that light needs to take an electron out of water."

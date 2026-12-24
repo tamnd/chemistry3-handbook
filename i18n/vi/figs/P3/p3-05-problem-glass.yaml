@@ -1,0 +1,7 @@
+"crystal": "tinh thể"
+"liquid": "chất lỏng"
+"liquid, cooled too fast": "chất lỏng, lạnh đi quá nhanh"
+"glass": "thuỷ tinh"
+"$C_{p,\\mathrm{m}}$ \\strut in J/(mol K)": "$C_{p,\\mathrm{m}}$, \\strut J/(mol K)"
+"temperature in K": "nhiệt độ, tính bằng kelvin"
+"Heat capacity against temperature from 0 to 260 K. The full line of the crystal climbs to 66 at 200 K, jumps to 126 and goes on as the liquid. A dashed line goes on from the liquid down to 140 K, 60 above the crystal, and falls there to the line of the crystal.": "Nhiệt dung theo nhiệt độ từ 0 đến 260 K. Nét liền của tinh thể tăng đến 66 ở 200 K, nhảy lên 126 rồi đi tiếp thành chất lỏng. Một nét đứt đi từ chất lỏng xuống đến 140 K, cao hơn tinh thể 60, rồi ở đó hạ xuống đường của tinh thể."

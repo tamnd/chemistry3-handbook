@@ -425,3 +425,269 @@
     vi: tính thơm
   home: O2/09-benzene
   prerequisites: [resonance, molecular-orbital]
+- id: carbonyl-group
+  term:
+    en: carbonyl group
+    vi: nhóm carbonyl
+  forms:
+    en: [carbonyl groups]
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
+  prerequisites: [functional-group]
+- id: acyl-group
+  term:
+    en: acyl group
+    vi: nhóm acyl
+  forms:
+    en: [acyl groups]
+  home: O2/01-one-group-four-moves/01-a-smell-with-two-atoms
+  prerequisites: [carbonyl-group]
+- id: hemiacetal
+  term:
+    en: hemiacetal
+    vi: hemiacetal
+  forms:
+    en: [hemiacetals]
+  home: O2/02-addition/03-an-alcohol-in-place-of-water
+  prerequisites: [carbonyl-group]
+- id: acetal
+  term:
+    en: acetal
+    vi: acetal
+  forms:
+    en: [acetals]
+  home: O2/02-addition/04-the-acetal-with-all-its-protons
+  prerequisites: [hemiacetal]
+- id: protecting-group
+  term:
+    en: protecting group
+    vi: nhóm bảo vệ
+  forms:
+    en: [protecting groups]
+  home: O2/02-addition/05-a-coat-for-a-carbonyl
+  prerequisites: [acetal]
+- id: imine
+  term:
+    en: imine
+    vi: imine
+  forms:
+    en: [imines]
+  home: O2/03-nitrogen-meets-carbonyl/01-water-goes-out-nitrogen-stays
+  prerequisites: [carbonyl-group]
+- id: enamine
+  term:
+    en: enamine
+    vi: enamine
+  forms:
+    en: [enamines]
+  home: O2/03-nitrogen-meets-carbonyl/03-when-nitrogen-has-no-hydrogen-left
+  prerequisites: [imine]
+- id: organometallic-reagent
+  term:
+    en: organometallic reagent
+    vi: tác nhân cơ kim
+  forms:
+    en: [organometallic reagents]
+  home: O2/04-carbon-and-hydride/01-a-carbon-that-is-rich
+  prerequisites: [carbonyl-group]
+- id: ylide
+  term:
+    en: ylide
+    vi: ylide
+  forms:
+    en: [ylides]
+  home: O2/04-carbon-and-hydride/05-an-oxygen-for-a-carbon
+  prerequisites: [formal-charge]
+- id: tetrahedral-intermediate
+  term:
+    en: tetrahedral intermediate
+    vi: trung gian tứ diện
+  forms:
+    en: [tetrahedral intermediates]
+  home: O2/05-acyl-substitution/01-in-first-then-out
+  prerequisites: [acyl-group, reaction-intermediate]
+- id: acyl-substitution
+  term:
+    en: acyl substitution
+    vi: phản ứng thế acyl
+  forms:
+    en: [acyl substitutions]
+  home: O2/05-acyl-substitution/01-in-first-then-out
+  prerequisites: [tetrahedral-intermediate]
+- id: ester-hydrolysis
+  term:
+    en: hydrolysis of an ester
+    vi: thuỷ phân ester
+  home: O2/05-acyl-substitution/03-years-and-centuries
+  prerequisites: [acyl-substitution]
+- id: alpha-carbon
+  term:
+    en: alpha carbon
+    vi: carbon alpha
+  forms:
+    en: [alpha carbons]
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
+  prerequisites: [carbonyl-group]
+- id: tautomers
+  term:
+    en: tautomers
+    vi: đồng phân hỗ biến
+  home: O2/06-the-alpha-carbon/02-one-molecule-two-forms
+  prerequisites: [enol]
+- id: enolate
+  term:
+    en: enolate
+    vi: enolate
+  forms:
+    en: [enolates]
+  home: O2/06-the-alpha-carbon/01-the-neighbour-that-lets-go
+  prerequisites: [alpha-carbon, carbanion]
+- id: aldol-reaction
+  term:
+    en: aldol reaction
+    vi: phản ứng aldol
+  forms:
+    en: [aldol reactions]
+  home: O2/07-aldol-and-claisen/01-the-aldol-atom-by-atom
+  prerequisites: [enolate]
+- id: claisen-condensation
+  term:
+    en: Claisen condensation
+    vi: phản ứng ngưng tụ Claisen
+  forms:
+    en: [Claisen condensations]
+  home: O2/07-aldol-and-claisen/04-the-claisen-and-its-last-step
+  prerequisites: [enolate, acyl-substitution]
+- id: decarboxylation
+  term:
+    en: decarboxylation
+    vi: phản ứng decarboxyl hoá
+  forms:
+    en: [decarboxylations]
+  home: O2/07-aldol-and-claisen/05-the-cell-does-both
+  prerequisites: [enol]
+- id: conjugate-addition
+  term:
+    en: conjugate addition
+    vi: phản ứng cộng liên hợp
+  forms:
+    en: [conjugate additions]
+  home: O2/08-conjugate-addition
+  prerequisites: [enone]
+- id: enone
+  term:
+    en: enone
+    vi: enone
+  forms:
+    en: [enones]
+  home: O2/08-conjugate-addition
+  prerequisites: [conjugation, carbonyl-group]
+- id: electrophilic-aromatic-substitution
+  term:
+    en: electrophilic aromatic substitution
+    vi: phản ứng thế electrophile vào vòng thơm
+  forms:
+    en: [electrophilic aromatic substitutions]
+  home: O2/10-substitution-on-the-ring
+  prerequisites: [aromaticity, electrophile]
+- id: arenium-ion
+  term:
+    en: arenium ion
+    vi: ion arenium
+  forms:
+    en: [arenium ions]
+  home: O2/10-substitution-on-the-ring
+  prerequisites: [electrophilic-aromatic-substitution]
+- id: directing-group
+  term:
+    en: directing group
+    vi: nhóm định hướng
+  forms:
+    en: [directing groups]
+  home: O2/10-substitution-on-the-ring
+  prerequisites: [arenium-ion]
+- id: nucleophilic-aromatic-substitution
+  term:
+    en: nucleophilic aromatic substitution
+    vi: phản ứng thế nucleophile vào vòng thơm
+  forms:
+    en: [nucleophilic aromatic substitutions]
+  home: O2/11-other-ways-to-change-a-ring
+  prerequisites: [aromaticity, nucleophile]
+- id: diazonium-ion
+  term:
+    en: diazonium ion
+    vi: ion diazonium
+  forms:
+    en: [diazonium ions]
+  home: O2/11-other-ways-to-change-a-ring
+  prerequisites: [aromaticity]
+- id: amine
+  term:
+    en: amine
+    vi: amine
+  forms:
+    en: [amines]
+  home: O2/12-amines
+  prerequisites: [functional-group]
+- id: anomers
+  term:
+    en: anomers
+    vi: đồng phân anomer
+  home: O2/13-sugars
+  prerequisites: [hemiacetal, diastereomers]
+- id: mutarotation
+  term:
+    en: mutarotation
+    vi: hiện tượng quay hỗ biến
+  forms:
+    en: [mutarotations]
+  home: O2/13-sugars
+  prerequisites: [anomers, specific-rotation]
+- id: glycosidic-bond
+  term:
+    en: glycosidic bond
+    vi: liên kết glycoside
+  forms:
+    en: [glycosidic bonds]
+  home: O2/13-sugars
+  prerequisites: [acetal, anomers]
+- id: acyl-transfer
+  term:
+    en: acyl transfer
+    vi: phản ứng chuyển nhóm acyl
+  forms:
+    en: [acyl transfers]
+  home: O2/14-peptides-and-acyl-transfer
+  prerequisites: [acyl-substitution]
+- id: lactam
+  term:
+    en: lactam
+    vi: lactam
+  forms:
+    en: [lactams]
+  home: O2/14-peptides-and-acyl-transfer
+  prerequisites: [acyl-group]
+- id: disconnection
+  term:
+    en: disconnection
+    vi: phép cắt liên kết
+  forms:
+    en: [disconnections]
+  home: O2/15-the-second-map
+  prerequisites: [retrosynthetic-step]
+- id: synthon
+  term:
+    en: synthon
+    vi: synthon
+  forms:
+    en: [synthons]
+  home: O2/15-the-second-map
+  prerequisites: [disconnection]
+- id: convergent-plan
+  term:
+    en: convergent plan
+    vi: kế hoạch tổng hợp hội tụ
+  forms:
+    en: [convergent plans]
+  home: O2/15-the-second-map
+  prerequisites: [disconnection]

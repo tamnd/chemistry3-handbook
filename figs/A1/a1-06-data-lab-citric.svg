@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.82pt" height="201.67pt" viewBox="0 0 370.82 201.67">
 <!-- figure a1-06-data-lab-citric from figs/A1/a1-06-data-lab-citric.py, function citric; fig:act-lab-citric -->
-<metadata id="m3-figure">{"name": "a1-06-data-lab-citric", "source": "figs/A1/a1-06-data-lab-citric.py", "function": "citric", "labels": ["fig:act-lab-citric"], "sha256": "4ef2c8ad48011577b1abc870aadb9c23535e941dc4a705af1fbaa214392678a1", "kind": "graph", "alt": "The three constants of citric acid against the salt from 0 to 1.5 mol/L. The lines of the rule of Davies fall fast, get flat and rise again. The dots at 0.1 mol/L lie on the lines, the dots at 1.0 mol/L lie below them, by 0.3, 0.2 and 0.45."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-data-lab-citric", "source": "figs/A1/a1-06-data-lab-citric.py", "function": "citric", "labels": ["fig:act-lab-citric"], "sha256": "88fe690b9617dd7d267e5bbc6c9528a368c79a06fe1ec31672b8b4dcaabdd458", "kind": "graph", "alt": "The three constants of citric acid against the salt from 0 to 1.5 mol/L. The lines of the rule of Davies fall fast, get flat and rise again. The dots at 0.1 mol/L lie on the lines, the dots at 1.0 mol/L lie below them, by 0.3, 0.2 and 0.45."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

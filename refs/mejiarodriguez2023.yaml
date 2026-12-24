@@ -1,0 +1,13 @@
+key: mejiarodriguez2023
+type: preprint
+authors: [D. Mejia-Rodriguez, A. A. Kunitsa, E. Aprà, N. Govind]
+title: "G0W0 Ionization Potentials of First-Row Transition Metal Aqua Ions"
+year: 2023
+arxiv: "2304.03381"
+doi: 10.1021/acs.jpca.3c04419
+url: https://arxiv.org/abs/2304.03381
+accessed: 2026-12-24
+open: true
+note: "Used only for its Table 1: rate constants of the exchange of one water on nine ions, which the authors take from a review of Helm and Merbach of 2005 (10.1021/cr030726o). Nobody has opened that review for this book. Licence CC BY 4.0."
+uses:
+  I2/02: "One water stays on chromium(III) for days on average: about 4.8 days, from the constant in Table 1."

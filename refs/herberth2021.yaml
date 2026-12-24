@@ -8,4 +8,6 @@ url: https://arxiv.org/abs/2105.09186
 open: true
 note: Table 5 gives the shape of the molecule at rest, O-O 1.4518 Å, O-H 0.962 Å, the angle O-O-H 100.0° and the twist 113.7°. The authors call it semi-empirical, because a part of the corrections is calculated. We read the preprint.
 uses:
+  F7/03: "The twist of hydrogen peroxide at rest, 113.7 degrees."
   I1/10: "The shape of hydrogen peroxide."
+  A2/13: "The length of a bond between two oxygen atoms."

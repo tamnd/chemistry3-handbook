@@ -1,0 +1,47 @@
+# A2, chapter 13. The chance for suspect A when the trust in the list is T and the program says 99, 90 or 60 percent: P = T x p.
+# The still picture is figs/A2/a2-13-list-slider.py.
+inputs:
+  - key: trust
+    label: {en: "Your trust that the right one is on the list, percent", vi: "Bạn tin bao nhiêu phần trăm rằng cấu trúc đúng có trong danh sách"}
+    min: 0
+    max: 100
+    step: 1
+    start: 80
+readout:
+  - key: best
+    label: {en: "The program says 99 percent", vi: "Chương trình nói 99 phần trăm"}
+    unit: "%"
+    digits: 1
+  - key: middle
+    label: {en: "The program says 90 percent", vi: "Chương trình nói 90 phần trăm"}
+    unit: "%"
+    digits: 1
+  - key: last
+    label: {en: "The program says 60 percent", vi: "Chương trình nói 60 phần trăm"}
+    unit: "%"
+    digits: 1
+say:
+  one:
+    en: "Only the program with 99 percent brings you to 95, and you need almost full trust in your list."
+    vi: "Chỉ chương trình nói 99 phần trăm mới đưa bạn tới 95, và bạn phải tin danh sách gần như hoàn toàn."
+  none:
+    en: "None of the three reaches 95 percent. More suspects on the list help more than a better program."
+    vi: "Không chương trình nào đạt 95 phần trăm. Thêm nghi phạm vào danh sách có ích hơn một chương trình tốt hơn."
+  low:
+    en: "You think that the right one is probably missing. Now the program tells you hardly anything about A."
+    vi: "Bạn nghĩ rằng cấu trúc đúng có lẽ không có trong danh sách. Lúc này chương trình hầu như không cho biết gì về A."
+checks:
+  - in: {trust: 0}
+    out: {best: 0, middle: 0, last: 0, say: low}
+  - in: {trust: 49}
+    out: {best: 48.51, middle: 44.1, last: 29.4, say: low}
+  - in: {trust: 50}
+    out: {best: 49.5, middle: 45, last: 30, say: none}
+  - in: {trust: 80}
+    out: {best: 79.2, middle: 72, last: 48, say: none}
+  - in: {trust: 95}
+    out: {best: 94.05, middle: 85.5, last: 57, say: none}
+  - in: {trust: 96}
+    out: {best: 95.04, middle: 86.4, last: 57.6, say: one}
+  - in: {trust: 100}
+    out: {best: 99, middle: 90, last: 60, say: one}

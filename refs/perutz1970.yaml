@@ -1,0 +1,12 @@
+key: perutz1970
+type: article
+authors: ["M. F. Perutz"]
+title: "Stereochemistry of Cooperative Effects in Haemoglobin: Haem-Haem Interaction and the Problem of Allostery"
+journal: "Nature"
+volume: "228"
+year: 1970
+pages: "726-734"
+doi: 10.1038/228726a0
+note: "Only the title and the place were read, not the article."
+uses:
+  B1/06: "The way of the news from the iron to the border."

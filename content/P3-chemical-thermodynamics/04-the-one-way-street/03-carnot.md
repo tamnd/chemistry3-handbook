@@ -43,7 +43,7 @@ This makes four strokes, and @fig:one-four-strokes shows them.
 3. It touches the cold bath and is pressed slowly from $V_3$ to $V_4$. It gives heat away.
 4. In the sleeve it is pressed on from $V_4$ to $V_1$ and gets warm again, up to $T_\mathrm{h}$.
 
-::: derivation der:one-carnot (The largest share) {lean="none: two logarithms and a ratio"}
+::: derivation der:one-carnot (The largest share)
 Take $n$ moles of an ideal gas. In strokes 1 and 3 its temperature stays the same, so its energy stays the same too, and the heat is the work that it does (Chapter 2):
 $$ q_\mathrm{h} = nRT_\mathrm{h}\ln\frac{V_2}{V_1}, \qquad q_\mathrm{c} = nRT_\mathrm{c}\ln\frac{V_4}{V_3}. $$
 In strokes 2 and 4 no heat goes in or out, and $T V^{R/C_{V,\mathrm{m}}}$ keeps its value. Stroke 2 links $V_2$ with $V_3$, stroke 4 links $V_1$ with $V_4$:
@@ -52,6 +52,10 @@ Divide the first by the second. The temperatures drop out, and $V_2/V_1 = V_3/V_
 $$ \frac{q_\mathrm{c}}{q_\mathrm{h}} = -\frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-heat-ratio}
 With @eq:one-share the share is
 $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}}. $$ {#eq:one-carnot}
+:::
+
+::: lean der:one-carnot
+**A computer checked this.** Lean checked @eq:one-heat-ratio and @eq:one-carnot from the four strokes of an ideal gas. Then it checked something larger, with the same things as given as in @sec:one-same-law. An engine that can run backward has the largest share of all engines between the same two baths. So all engines that can run backward have the same share, whatever is inside. For all other engines Lean proved only that their share is not larger. That friction makes it smaller is physics.
 :::
 
 ::: figure fig:one-four-strokes {fig=p3-04-four-strokes width=1}
@@ -64,9 +68,9 @@ The amount of gas is gone, and so are the volumes and the heat capacity. Only tw
 
 ::: example ex:one-largest-share (Two steam engines)
 An old steam engine works with steam of 100 °C and cooling water of 20 °C. At best
-$$ \eta_\mathrm{max} = 1 - \frac{\qty{293.15}{K}}{\qty{373.15}{K}} = 0.214. $$
+$$ \eta_\mathrm{max} = 1 - \frac{\qty{293.15}{K}}{\qty{373.15}{K}} = \qty{0.214}{}. $$
 Of 1000 J of heat at most 214 J become work, however well the engine is built. A modern power station heats its steam to 550 °C and has a river at 30 °C:
-$$ \eta_\mathrm{max} = 1 - \frac{\qty{303.15}{K}}{\qty{823.15}{K}} = 0.632. $$
+$$ \eta_\mathrm{max} = 1 - \frac{\qty{303.15}{K}}{\qty{823.15}{K}} = \qty{0.632}{}. $$
 Do not put in degrees Celsius. $1 - 20/100$ would promise 80 %. And with ice water as the cold bath $1 - 0/100$ would promise everything, which the sentence of Kelvin forbids.
 :::
 
@@ -114,7 +118,7 @@ Run the best round backward and you have a fridge, or a heat pump. The two are o
 
 ::: example ex:one-heat-pump (Heat for a house)
 The air outside has 0 °C, and warm water of 35 °C flows under the floor of a house. How much heat can come into the house for each joule of work? The round runs backward, so all signs turn, but @eq:one-carnot still gives the ratio of work and heat on the warm side:
-$$ \frac{-q_\mathrm{h}}{w} = \frac{T_\mathrm{h}}{T_\mathrm{h}-T_\mathrm{c}} = \frac{\qty{308.15}{K}}{\qty{35}{K}} = 8.80. $$
+$$ \frac{-q_\mathrm{h}}{w} = \frac{T_\mathrm{h}}{T_\mathrm{h}-T_\mathrm{c}} = \frac{\qty{308.15}{K}}{\qty{35}{K}} = \qty{8.80}{}. $$
 At best 1 J of work brings 8.80 J of heat into the house. Of these, 7.80 J come from the cold air outside. A real pump reaches less.
 :::
 

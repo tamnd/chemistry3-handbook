@@ -10,7 +10,7 @@ The research volumes start where these end. Three of them are about energy and c
 
 One more thread runs through the shelf, and it is honesty about claims. A material makes headlines more easily than a molecule does. So each research volume names what is certified, what one group reported, and what failed: the room-temperature superconductor of 2023, the "new" compounds of a robot laboratory, the battery with no independent test. You learn which measurement would settle each case.
 
-The borders are these. Surfaces, micelles and colloid forces are in P8, diffraction in A6, and electrode kinetics in P12. Devices are elsewhere: battery cells in T15, chip making in T27, moulding and spinning of polymers in T11. Plastic waste is in T24 and E15, the smelting of ores in T10, and robot laboratories as machines in X2. Physics 3.0 owns the theory of bands (physics3:C1), soft matter (physics3:C4) and superconductivity (physics3:C7), and this shelf asks which atoms to choose and how to put them together. Math 3.0 gives the random walk (math3:P1), percolation (math3:P10) and the groups behind the crystals (math3:A3).
+The borders are these. Surfaces, micelles and colloid forces are in P8, diffraction in A6, and electrode kinetics in P7 and P12. Devices are elsewhere: battery cells in T15, chip making in T27, moulding and spinning of polymers in T11. Plastic waste is in T24 and E15, the smelting of ores in T10, and robot laboratories as machines in X2. Physics 3.0 owns the theory of bands (physics3:C1), soft matter (physics3:C4) and superconductivity (physics3:C7), and this shelf asks which atoms to choose and how to put them together. Math 3.0 gives the random walk (math3:P1), percolation (math3:P10) and the groups behind the crystals (math3:A3).
 
 ## Summary
 
@@ -349,7 +349,7 @@ state: 2026-12
 
 **Lean.** Lean can check the lever rule, the Gibbs-Duhem relation on a line of compositions, and the Avrami formula from a Poisson process of seeds. The lines of a Pourbaix diagram are linear equations with measured constants, so Lean can check the geometry of the map but not the constants. The theory of many dislocations has little support, because the physics itself is not closed.
 
-**Links.** Needs M3 and P7. Opens M23. Smelting in T10, electrode kinetics in P12, batteries as controlled corrosion in T15, coatings in T12 and T29. Elastic fields in physics3:M7, magnets in physics3:C6, old bronze in E12, random nucleation in math3:P4.
+**Links.** Needs M3 and P7. Opens M23. Smelting in T10, electrode kinetics in P7, its full theory in P12, batteries as controlled corrosion in T15, coatings in T12 and T29. Elastic fields in physics3:M7, magnets in physics3:C6, old bronze in E12, random nucleation in math3:P4.
 
 ### M9 Organic Electronics, Dyes and Pigments
 

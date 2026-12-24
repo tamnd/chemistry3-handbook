@@ -54,13 +54,13 @@ From the toe to the glass in four steps. Each picture shows a small part of the 
 In 2002 a group around Kellar Autumn measured the pull of one hair: 40 µN, or 0.000040 N [@autumn2002].
 
 *The weight.* Take a large gecko of 50 g, or 0.050 kg. The earth pulls at it with
-$$ 0.050 \times 9.81 = 0.49 \text{ N}. $$
+$$ \qty{0.050}{} \times \qty{9.81}{} = \qty{0.49}{} \text{ N}. $$
 
 *The hairs.* We divide the weight by the pull of one hair:
-$$ 0.49 \div 0.000040 = 12{,}300. $$
+$$ \qty{0.49}{} \div \qty{0.000040}{} = \qty{12300}{}. $$
 
 About 12,300 hairs are enough. The animal has nearly two million on its four feet. If all of them held at once, they would carry
-$$ 2{,}000{,}000 \times 0.000040 = 80 \text{ N}, $$
+$$ \qty{2000000}{} \times \qty{0.000040}{} = 80 \text{ N}, $$
 the weight of 8 kg. The gecko uses only a small part, and this is good. The wall is dusty, and it often has only one foot on it.
 :::
 

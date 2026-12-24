@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-06-half-way-points from figs/A1/a1-06-half-way-points.py, function points; fig:act-half-way -->
-<metadata id="m3-figure">{"name": "a1-06-half-way-points", "source": "figs/A1/a1-06-half-way-points.py", "function": "points", "labels": ["fig:act-half-way"], "sha256": "ff1f4d0978da8254d7ced7370879bfa829ed57c428c6fb02c31fc4506e30e23b", "kind": "graph", "alt": "The pH of phthalate against the millilitres of sodium hydroxide. Nineteen dots rise from 4.1 to 5.9. The curve computed with the constants of the table lies above all of them, at 25 mL by 0.33."}</metadata>
+<metadata id="m3-figure">{"name": "a1-06-half-way-points", "source": "figs/A1/a1-06-half-way-points.py", "function": "points", "labels": ["fig:act-half-way"], "sha256": "2b40da95eb40e0dc04d4d0a5328a94ce13c68e9261a65456054372c7ae520928", "kind": "graph", "alt": "The pH of phthalate against the millilitres of sodium hydroxide. Nineteen dots rise from 4.1 to 5.9. The curve computed with the constants of the table lies above all of them, at 25 mL by 0.33."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

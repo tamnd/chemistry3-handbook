@@ -24,7 +24,7 @@ chbFigure("tangent-start", (function () {
       return { start: v.start, first: path[1], steps: n, end: x, path: path, say: x > 1 ? "right" : x < -1 ? "negative" : "zero" };
     },
     draw: function (v, m, t) {
-      var out = [], r = "", open = false, i, x, y, a, b, k, op;
+      var vi = t.lang === "vi", out = [], r = "", open = false, i, x, y, a, b, k, op;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       for (i = LEFT; i <= RIGHT; i++) {
         out.push('<line class="grid" x1="' + t.f2(X(i)) + '" y1="16" x2="' + t.f2(X(i)) + '" y2="206"/>');
@@ -51,9 +51,9 @@ chbFigure("tangent-start", (function () {
         if (Math.abs(b) <= 3) out.push('<circle r="2.6" opacity="' + op + '" ' + ink("fill", PLUS) + ' cx="' + t.f2(X(b)) + '" cy="' + Y0 + '"/>');
       }
       out.push('<circle r="4" ' + ink("fill", PLUS) + ' cx="' + t.f2(X(v.start)) + '" cy="' + Y0 + '"/>');
-      out.push(text("lab", X(v.start), Y0 + 17, "start"));
+      out.push(text("lab", X(v.start), Y0 + 17, vi ? "đầu" : "start"));
       out.push('<circle r="5.5" fill="none" stroke-width="2" ' + ink("stroke", ROOT) + ' cx="' + t.f2(X(m.end)) + '" cy="' + Y0 + '"/>');
-      out.push(text("lab", X(m.end), Y0 - 10, "end"));
+      out.push(text("lab", X(m.end), Y0 - 10, vi ? "cuối" : "end"));
       return out.join("");
     }
   };

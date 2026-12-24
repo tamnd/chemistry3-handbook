@@ -54,7 +54,7 @@ Why $N - 2$? Take two points. The best line goes through both, both residuals ar
 :::
 
 For the clock the sum of squares is 223, so $u = \sqrt{223/3} = 8.6$ s, and
-$$ u_B = \frac{8.6}{\sqrt{9862.8}} = 0.087. $$
+$$ u_B = \frac{\qty{8.6}{}}{\sqrt{\qty{9862.8}{}}} = \qty{0.087}{}. $$
 The slope is $1.444 \pm 0.087$, good to 6 percent. That answers the question at the end of the last section. The rounding of the numbers moved the slope by 0.004, and this is one twentieth of $u_B$. It did no harm.
 
 Many programs call $u_B$ the [standard error]{.idx} of the slope. It is the same thing.
@@ -84,7 +84,7 @@ Now you can ask a slope a question. Divide the distance from the value that you 
 
 ::: example ex:fit-norris (Two monitors for ozone)
 NIST compared its own reading of ozone with that of another instrument, at 36 concentrations. That gives 36 pairs. If the instruments agree, the slope of one against the other is 1 and the constant is 0. The best line has [@nistnorris]
-$$ B = 1.00212 \pm 0.00043, \qquad A = -0.26 \pm 0.23. $$
+$$ B = \qty{1.00212}{} \pm \qty{0.00043}{}, \qquad A = \qty{-0.26}{} \pm \qty{0.23}{}. $$
 
 **The constant.** Zero is $0.26/0.23 = 1.1$ uncertainties away. The readings agree with zero.
 

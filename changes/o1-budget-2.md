@@ -1,0 +1,1 @@
+- Changed: O1 has a budget of 778 pages, with the front matter (18) and the back matter (30) counted in a draft.

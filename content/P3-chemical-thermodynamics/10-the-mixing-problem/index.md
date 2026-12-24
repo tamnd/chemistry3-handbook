@@ -6,7 +6,7 @@ title: The Mixing Problem
 The same bottle before and after the cap comes off. A drawing, not a photograph. The liquid on the right is the liquid on the left, one second later.
 :::
 
-A bottle of sparkling water stands on the table, and its cap is closed. Hold it against the light. The water is clear, with no bubble in it, and it can stand like this for months. Now the cap turns. There is a hiss, and in the next second bubbles rise from everywhere (@fig:mix-opening).
+A bottle of sparkling water stands on the table, and its cap is closed. Hold it in front of a lamp or a bright wall, never towards the sun. The water is clear, with no bubble in it, and it can stand like this for months. Now the cap turns. There is a hiss, and in the next second bubbles rise from everywhere (@fig:mix-opening).
 
 Nobody touched the water. Nobody warmed it, and nothing was added. The liquid after the hiss is the same liquid as before, with the same carbon dioxide in it. Yet before, the gas was content to stay in the water for months, and now it leaves in a hurry. So the reason is not in the liquid. What changed?
 

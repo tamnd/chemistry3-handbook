@@ -11,6 +11,7 @@ doi: 10.1093/nar/gkac1050
 accessed: 2026-12-23
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9825541/
 open: true
-note: "Chapter 7 read only the abstract. Chapter 6 read the paper for the archive of spectra of small molecules, which belongs to the data bank."
+note: "Chapter 7 read only the abstract. Chapter 6 read the paper for the archive of spectra of small molecules, which belongs to the data bank. Chapter 14 read the same part."
 uses:
   A2/09: "The paper on the data bank from which the measured sheets come. The abstract only."
+  A2/14: "The archive of spectra of small molecules and what it is for."

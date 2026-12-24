@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure a1-09-pag-curve from figs/A1/a1-09-pag-curve.py, function curves; fig:grv-pag-curve -->
-<metadata id="m3-figure">{"name": "a1-09-pag-curve", "source": "figs/A1/a1-09-pag-curve.py", "function": "curves", "labels": ["fig:grv-pag-curve"], "sha256": "abfe0e72052317d0e953ef411659eb7c041ff6f3c8206bb35300e052787b12de", "kind": "graph", "alt": "Two curves against the volume of silver nitrate from 0 to 50 millilitres. pCl starts at 1.30, climbs slowly, makes a steep step at 25.0 and stays near 8. pAg is its mirror image: it falls from above 8 to below 2. The two cross at 25.0 millilitres at 4.87."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-pag-curve", "source": "figs/A1/a1-09-pag-curve.py", "function": "curves", "labels": ["fig:grv-pag-curve"], "sha256": "64d414aacf02cf6d8da1baf31c64b622a3129153feadc45ea8eeb74eef893420", "kind": "graph", "alt": "Two curves against the volume of silver nitrate from 0 to 50 millilitres. pCl starts at 1.30, climbs slowly, makes a steep step at 25.0 and stays near 8. pAg is its mirror image: it falls from above 8 to below 2. The two cross at 25.0 millilitres at 4.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

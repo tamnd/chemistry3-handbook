@@ -1,0 +1,43 @@
+# A2, chapter 10. How far the hydrogen atoms of the CH3 with the line G reach in linalool. The still picture is
+# figs/A2/a2-10-two-and-three-bonds.py.
+inputs:
+  - key: bonds
+    label: {en: "Bonds from the hydrogen atom", vi: "Số liên kết tính từ hydrogen"}
+    min: 1
+    max: 7
+    step: 1
+    start: 2
+readout:
+  - key: here
+    label: {en: "Carbon atoms at this distance", vi: "Số nguyên tử carbon ở đúng khoảng này"}
+    digits: 0
+  - key: up
+    label: {en: "Carbon atoms up to here", vi: "Số nguyên tử carbon tính đến đây"}
+    digits: 0
+say:
+  own:
+    en: "One bond: the carbon atom G itself. Its spot belongs to HSQC."
+    vi: "Một liên kết: chính là nguyên tử carbon G. Đốm của nó thuộc về HSQC."
+  reach:
+    en: "Two or three bonds: here HMBC has its tall spots. The map does not say which of the two it is."
+    vi: "Hai hoặc ba liên kết: đây là chỗ HMBC có những đốm cao. Tấm bản đồ không nói là hai hay ba."
+  four:
+    en: "Four bonds: mostly nothing. In the measured map D and I have spots twenty times lower than A, E and F."
+    vi: "Bốn liên kết: phần lớn là không có gì. Trên tấm bản đồ đo được, các đốm của D và I chỉ cao bằng khoảng một phần hai mươi các đốm của A, E và F."
+  far:
+    en: "Five bonds and more: out of reach. Another proton must tell you about these carbon atoms."
+    vi: "Từ năm liên kết trở lên: ngoài tầm với. Phải nhờ một proton khác kể về những nguyên tử carbon này."
+# Counted by hand in the formula of linalool.
+checks:
+  - in: {bonds: 1}
+    out: {here: 1, up: 1, say: own}
+  - in: {bonds: 2}
+    out: {here: 1, up: 2, say: reach}
+  - in: {bonds: 3}
+    out: {here: 2, up: 4, say: reach}
+  - in: {bonds: 4}
+    out: {here: 2, up: 6, say: four}
+  - in: {bonds: 5}
+    out: {here: 1, up: 7, say: far}
+  - in: {bonds: 7}
+    out: {here: 2, up: 10, say: far}
