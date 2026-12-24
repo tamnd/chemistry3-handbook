@@ -34,13 +34,13 @@ The data labs and many figures use measurements of other people. Each set stands
 | `boiling-o1` | boiling points of small molecules | [@linstrom2026] |
 | `bond-energies-o1` | **computed**: mean bond energies | from [@wagman1968] |
 | `charges-o1` | **computed**: the charge maps of 22 molecules | a calculation of this book with PySCF [@sun2026] |
-| `diene-shares` | two products from one diene, cold and warm | [@mcmurry2023h; @libretextswade2026] |
+| `diene-shares` | two products from one diene, cold and warm | [@commonsbutadiene2026; @libretextswade2026] |
 | `elimination-1948` | the shares of alkenes from bromides with ethoxide | [@dhar1948; @dhar1948secondary; @dhar1948tertiary; @cooper1948temperature] |
 | `families-nist` | boiling points of families of molecules | [@linstrom2026] |
 | `fat-chains` | the chains in fats and oils | [@usdafdc2025] |
 | `gas-heats-o1` | heats of formation of gases | [@linstrom2026] |
 | `halogen-heats` | energies of the bonds in halogen reactions | [@nisthalomethanes2026; @blanksby2003] |
-| `halogen-shares` | the products of alkanes with chlorine and bromine | seven open textbooks and course pages, named in Chapter 12 |
+| `halogen-shares` | the products of alkanes with chlorine and bromine | six open textbook and course pages and one open lecture, named in Chapter 12 |
 | `heats-o1` | heats of formation and of hydrogenation | [@linstrom2026] |
 | `hughes-1935` | one reaction under two clocks | [@hughes1935] |
 | `hydroxide-1946` | a crowded bromide with more and more hydroxide | [@dostrovsky1946d] |

@@ -1,0 +1,1 @@
+- Changed: the acid table of O1 (Chapters 3, 4, 7, 8, 14 and the tables at the end) no longer rests on a textbook whose publisher does not allow this use. The p$K_\mathrm{a}$ of methane is now about 56 and that of hydrogen cyanide 9.21, and all counts that follow from them are new.

@@ -45,7 +45,7 @@ From other alkanes come nearly the same numbers, and one textbook gives 3.8 for 
 
 *Solution.* The products are $9 \times 1 = 9$ and $1 \times 5 = 5$, with the sum 14. This gives $9/14 = 64\ \%$ 1-chloro-2-methylpropane and $5/14 = 36\ \%$ 2-chloro-2-methylpropane.
 
-*Check.* Measured are 65 and 35 [@openstaxhalogenation2024]. The tertiary hydrogen is the one that goes most easily, and still the *primary* chloride is the main product. Nine slow ones win against one fast one.
+*Check.* A lecture at Yale gives 64 and 36 as the yields [@mcbride2011]. It does not name the experiment. The tertiary hydrogen is the one that goes most easily, and still the *primary* chloride is the main product. Nine slow ones win against one fast one.
 :::
 
 @fig:rad-share-area shows such a sum as a picture. The width of a block is the number of hydrogens, its height is the rate for each, and its area is the share.
@@ -94,15 +94,15 @@ A benzene ring next door does the same, and there the C−H bond costs 376. So a
 
 ## A page that cannot be right {#sec:rad-printed}
 
-We looked for the shares of 2-methylpropane with chlorine on five open pages for students. Four of them print 35 % of the primary and 65 % of the tertiary chloride [@reusch2023; @clark2024; @morsch2019; @potsdamradicals2026]. One prints it the other way round [@openstaxhalogenation2024]. Who is right?
+We looked for the shares of 2-methylpropane with chlorine on four open pages for students and in one open lecture. The four pages print 35 % of the primary and 65 % of the tertiary chloride [@reusch2023; @clark2024; @morsch2019; @potsdamradicals2026]. The lecture has it the other way round, with 64 % and 36 % [@mcbride2011]. Who is right?
 
-You have no gas and no lamp here, but you have @eq:rad-rate. Take the four pages at their word. Then the tertiary hydrogen has 65 %, and each of the nine others has $35/9 = 3.9\ \%$. The rate would be $65/3.9 = 16.7$. But the same pages, or their neighbours, say that a tertiary hydrogen goes about five times as easily as a primary one. The same count for the fifth page gives $35/(65/9) = 4.8$. @fig:rad-printed has both beside the count with the rate 5.
+You have no gas and no lamp here, but you have @eq:rad-rate. Take the four pages at their word. Then the tertiary hydrogen has 65 %, and each of the nine others has $35/9 = 3.9\ \%$. The rate would be $65/3.9 = 16.7$. But the same pages, or their neighbours, say that a tertiary hydrogen goes about five times as easily as a primary one. The same count for the lecture gives $36/(64/9) = 5.1$. @fig:rad-printed has both beside the count with the rate 5.
 
 ::: figure fig:rad-printed {fig=o1-12-a-printed-exchange width=1}
 Two ways to print one measurement, and the count with the rates 1 and 5. The last column has the rate for the one middle hydrogen that follows from each row.
 :::
 
-So the two numbers were exchanged on the four pages. They have the same words, and it seems that one page was the pattern for the others. Four against one is not a vote here. One line of arithmetic counts more than four pages that say the same. To be honest: we have not opened the paper with the first measurement. What we can say is that 65 % of the tertiary chloride does not agree with the rate 5, and that 35 % does.
+So the two numbers were exchanged on the four pages. They have the same words, and it seems that one page was the pattern for the others. Four against one is not a vote here. One line of arithmetic counts more than four pages that say the same. To be honest: we have not opened the paper with the first measurement. What we can say is that 65 % of the tertiary chloride does not agree with the rate 5, and that 36 % does.
 
 ::: check chk:rad-main-bromide
 1. @fig:rad-check-bromide has four molecules. Which is the main product with one bromine atom in each case?

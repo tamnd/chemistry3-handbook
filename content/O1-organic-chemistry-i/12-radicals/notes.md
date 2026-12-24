@@ -31,6 +31,6 @@ We looked for studies of how learners understand chains of radicals. We found no
 ## Talk about it
 
 1. A maker of face cream writes "with antioxidants" on the jar. What does the cream itself gain from them? What would you have to know before you believed that the skin gains something?
-2. Four pages said 65, and one page said 35. When should the majority count, and when not?
+2. Four pages said 65, and one lecture said 36. When should the majority count, and when not?
 3. The vessel of a refrigerator is closed. How did its gas get into the stratosphere? Who could have known it, and when?
 4. Glass bottles of oil look better in a shop window. Who pays for it when the oil goes bad?
