@@ -1,0 +1,11 @@
+key: pubchemlidocaine2026
+type: web
+title: "PubChem, compound 3676, lidocaine"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/3676
+accessed: 2026-12-24
+open: true
+note: "The dissociation constants of the partner, 7.86 to 8.01, and the solubility in water."
+uses:
+  O2/12: "The number of the partner, about 7.9, and the two values of a problem."

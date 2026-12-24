@@ -360,14 +360,14 @@
     en: π-donor ligand
   forms:
     en: [π-donor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: pi-acceptor-ligand
   term:
     en: π-acceptor ligand
   forms:
     en: [π-acceptor ligands]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/04-clouds-beside-the-bond
   prerequisites: [ligand, pi-bond]
 - id: ligand-field
   term:
@@ -375,7 +375,7 @@
     vi: trường phối tử
   forms:
     en: [ligand fields]
-  home: I2/08-from-charges-to-orbitals
+  home: I2/08-from-charges-to-orbitals/03-the-diagram-is-built
   prerequisites: [crystal-field-splitting, molecular-orbital]
 - id: hard-and-soft
   term:

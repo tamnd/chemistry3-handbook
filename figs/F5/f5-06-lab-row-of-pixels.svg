@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f5-06-lab-row-of-pixels from figs/F5/f5-06-lab.py, function lab_row; fig:pks-lab-row -->
-<metadata id="m3-figure">{"name": "f5-06-lab-row-of-pixels", "source": "figs/F5/f5-06-lab.py", "function": "lab_row", "labels": ["fig:pks-lab-row"], "sha256": "87ee1c18eab8c6e577856ce760fa482b28eada825c690b80cc26f5d5a5cc8e23", "kind": "graph", "alt": "Left: a blue drop, seen from above, dark in the middle and pale at the rim, with a straight row of 17 small circles through it. In the middle: the red numbers along the row, 230 at both ends and 90 in the middle. Right: 255 minus the number, a bump on a floor of 25."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-lab-row-of-pixels", "source": "figs/F5/f5-06-lab.py", "function": "lab_row", "labels": ["fig:pks-lab-row"], "sha256": "31b127996b41a1cd8a3c41cf98391de3d104a2173afad17d8feae5d50074defd", "kind": "graph", "alt": "Left: a blue drop, seen from above, dark in the middle and pale at the rim, with a straight row of 17 small circles through it. In the middle: the red numbers along the row, 230 at both ends and 90 in the middle. Right: 255 minus the number, a bump on a floor of 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

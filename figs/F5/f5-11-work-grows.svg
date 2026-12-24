@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure f5-11-work-grows from figs/F5/f5-11-same.py, function grows; fig:gph-work-grows -->
-<metadata id="m3-figure">{"name": "f5-11-work-grows", "source": "figs/F5/f5-11-same.py", "function": "grows", "labels": ["fig:gph-work-grows"], "sha256": "0a51ac4048a35067ce4e5abd0eabca84dd1e0736cb48b78d1282285ea88de62f", "kind": "graph", "alt": "A plot. To the right the number of atoms n from 0 to 30, upwards the number of ways to pair them on a scale with the lines 1, 10 to the 12, 10 to the 24 and 10 to the 36. The points rise ever more steeply: 3.6 million at 10 atoms, about 2 times 10 to the 18 at 20, about 3 times 10 to the 29 at 28, the size of cholesterol."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-work-grows", "source": "figs/F5/f5-11-same.py", "function": "grows", "labels": ["fig:gph-work-grows"], "sha256": "a361b1564a2b97983ac537ee734c633a79bf0dfb1f241dab74668b37c8247d86", "kind": "graph", "alt": "A plot. To the right the number of atoms n from 0 to 30, upwards the number of ways to pair them on a scale with the lines 1, 10 to the 12, 10 to the 24 and 10 to the 36. The points rise ever more steeply: 3.6 million at 10 atoms, about 2 times 10 to the 18 at 20, about 3 times 10 to the 29 at 28, the size of cholesterol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

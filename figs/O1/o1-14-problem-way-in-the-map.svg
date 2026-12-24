@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure o1-14-problem-way-in-the-map from figs/O1/o1-14-problem-way-in-the-map.py, function problem_way; fig:map-problem-way -->
-<metadata id="m3-figure">{"name": "o1-14-problem-way-in-the-map", "source": "figs/O1/o1-14-problem-way-in-the-map.py", "function": "problem_way", "labels": ["fig:map-problem-way"], "sha256": "f3d8824258af0fb0b704542d57781a8cb257e1df1da1a69f719c36b01003e2d1", "kind": "drawing", "alt": "A way with four arrows. The first molecule is 2-methylpropane, and after it come four empty boxes. The arrows have the numbers 1, 11, 6 and 24."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-problem-way-in-the-map", "source": "figs/O1/o1-14-problem-way-in-the-map.py", "function": "problem_way", "labels": ["fig:map-problem-way"], "sha256": "91e92c1996a7ddc1f66640818887d91d764161c4d28b8993ba1272e8ab0bd809", "kind": "drawing", "alt": "A way with four arrows. The first molecule is 2-methylpropane, and after it come four empty boxes. The arrows have the numbers 1, 11, 6 and 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o2-03-less-energy-longer-wave from figs/O2/o2-03-less-energy-longer-wave.py, function less_energy; fig:imi-less-energy -->
-<metadata id="m3-figure">{"name": "o2-03-less-energy-longer-wave", "source": "figs/O2/o2-03-less-energy-longer-wave.py", "function": "less_energy", "labels": ["fig:imi-less-energy"], "sha256": "96279b398e239b0604423f75ed760b2527862995db7f21c7fd4dc11a2839273f", "kind": "graph", "alt": "Three arrows up from one line. The first is 315 kilojoules per mole high: 380 nanometres, no proton. The second is 272: 440 nanometres, with a proton in solution. The third is 240: 498 nanometres, in the pocket. A bracket between the first and the second says 43, the proton. A bracket between the second and the third says 32, the pocket."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-less-energy-longer-wave", "source": "figs/O2/o2-03-less-energy-longer-wave.py", "function": "less_energy", "labels": ["fig:imi-less-energy"], "sha256": "b36de216036bb703eeaaba34e9001ddb54b67002b268c2761eb8db65e62f835d", "kind": "graph", "alt": "Three arrows up from one line. The first is 315 kilojoules per mole high: 380 nanometres, no proton. The second is 272: 440 nanometres, with a proton in solution. The third is 240: 498 nanometres, in the pocket. A bracket between the first and the second says 43, the proton. A bracket between the second and the third says 32, the pocket."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
