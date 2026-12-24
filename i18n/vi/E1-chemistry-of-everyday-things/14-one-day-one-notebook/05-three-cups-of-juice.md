@@ -40,7 +40,7 @@ Việc đầu tiên: một người lớn ở bên bàn từ lúc mở chai đ�
 
 | Thứ | Lượng | Để làm gì |
 | --- | --- | --- |
-| Viên vitamin C, không phải viên sủi | 1 viên 1000 mg | mẫu chuẩn, và làm mất màu lúc cuối |
+| Viên vitamin C loại thường, không tan ra bọt trong nước | 1 viên 1000 mg | mẫu chuẩn, và làm mất màu lúc cuối |
 | Cồn iodine màu nâu, 2 phần trăm | 4,5 mL | dung dịch iodine gốc |
 | Cam trong cùng một túi | 2 quả | nước cam thứ nhất và thứ hai |
 | Nước cam hộp, mới mở | 30 mL | nước cam thứ ba |
@@ -52,7 +52,7 @@ Việc đầu tiên: một người lớn ở bên bàn từ lúc mở chai đ�
 Bạn còn cần một cái cân nhà bếp, một cái rây lọc trà, hai lọ có nắp, một cái bình, những cái cốc trong sẽ không quay về bếp, một cái khay, giấy trắng và một cái đồng hồ. @fig:day-lab-table cho thấy mọi thứ đứng thế nào.
 
 ::: figure fig:day-lab-table {fig=e1-14-table-for-the-lab width=1}
-Cái bàn nhìn từ trên xuống. Cửa sổ mở. Những gì không có ở đó cũng quan trọng không kém: không có sản phẩm tẩy rửa, không có lửa, không có đồ ăn, không có trẻ nhỏ.
+Cái bàn nhìn từ trên xuống. Cửa sổ mở. Những gì không có ở đó cũng quan trọng không kém: không có sản phẩm tẩy rửa, không có gì đang cháy, không có đồ ăn, không có trẻ nhỏ.
 :::
 
 **Ba ngày trước.** Vắt một quả cam và rót nước của nó qua cái rây. Đặt vào tủ lạnh trong một cái cốc để hở, với một mẩu giấy ghi: *đồ thực hành, không được uống*.

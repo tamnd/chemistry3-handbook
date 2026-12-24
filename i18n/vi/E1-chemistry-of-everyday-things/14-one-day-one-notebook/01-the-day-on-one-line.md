@@ -1,7 +1,7 @@
 ---
 title: Một ngày trên một đường thẳng
 source: content/E1-chemistry-of-everyday-things/14-one-day-one-notebook/01-the-day-on-one-line.md
-source_hash: 8cb037e5
+source_hash: 3c67457d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

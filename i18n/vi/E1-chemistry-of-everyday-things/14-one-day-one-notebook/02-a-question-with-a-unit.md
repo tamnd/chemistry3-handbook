@@ -1,7 +1,7 @@
 ---
 title: Một câu hỏi có đơn vị
 source: content/E1-chemistry-of-everyday-things/14-one-day-one-notebook/02-a-question-with-a-unit.md
-source_hash: 81338b7b
+source_hash: bc03acc9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
