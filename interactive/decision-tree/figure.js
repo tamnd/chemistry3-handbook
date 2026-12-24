@@ -27,10 +27,10 @@ chbFigure("decision-tree", (function () {
         out.push(text(22, y + 21, q[0], "start"), text(22, y + 39, q[1], "start"), text(410, y + 30, word[a[k]], "middle", a[k] ? "#0F6868" : "#6B7280"));
       });
       NAMES.forEach(function (n, i) {
-        var x = 78 + 108 * i, y = 240;
-        out.push('<circle cx="' + x + '" cy="' + y + '" r="25" fill="none" stroke-width="2.2"' + (m.live[i] ? "" : ' stroke-dasharray="4 4"') + " " + ink("stroke", m.live[i] ? INKS[i] : "#6B7280") + "/>");
-        out.push(text(x, y + 5, n, "middle", m.live[i] ? INKS[i] : "#6B7280"));
-        if (!m.live[i]) out.push('<path fill="none" stroke-width="2.6" d="M' + (x - 19) + " " + (y - 19) + "l38 38m0 -38l-38 38" + '" ' + ink("stroke", RED) + "/>");
+        var x = 64 + 108 * i, y = 240;
+        out.push('<circle cx="' + x + '" cy="' + y + '" r="20" stroke-width="2.2"' + (m.live[i] ? ' fill="' + INKS[i] + '" fill-opacity="0.25"' : ' fill="none" stroke-dasharray="4 4"') + " " + ink("stroke", m.live[i] ? INKS[i] : "#6B7280") + "/>");
+        out.push(text(x + 27, y + 5, n, "start", m.live[i] ? INKS[i] : "#6B7280"));
+        if (!m.live[i]) out.push('<path fill="none" stroke-width="2.6" d="M' + (x - 16) + " " + (y - 16) + "l32 32m0 -32l-32 32" + '" ' + ink("stroke", RED) + "/>");
       });
       out.push(text(W / 2, 286, vi ? "dấu gạch chéo: đã bị loại" : "a cross: ruled out", "middle", "#6B7280"));
       return out.join("");
