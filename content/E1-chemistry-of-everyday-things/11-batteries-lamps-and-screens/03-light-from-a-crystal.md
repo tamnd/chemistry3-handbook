@@ -32,11 +32,11 @@ We measure the step in electronvolts, eV. One electronvolt is the energy that an
 
 ::: example ex:led-step (From a wave to a step)
 How much energy has one photon of blue light with a wavelength of 450 nm? And one of greenish yellow light with 560 nm, the middle of what the powder in @sec:led-powder gives?
-$$ \frac{1240}{450} = 2.76 \qquad\text{and}\qquad \frac{1240}{560} = 2.21. $$
+$$ \frac{1240}{450} = \qty{2.76}{} \qquad\text{and}\qquad \frac{1240}{560} = \qty{2.21}{}. $$
 The blue photon has 2.76 eV and the yellow one 2.21 eV. So a blue LED needs a step of about 2.8 eV. It cannot shine on a battery cell of 1.5 volts, because such a cell gives each electron only 1.5 eV.
 
 Now the other way. A crystal has a step of 1.9 eV. What is its colour?
-$$ \frac{1240}{1.9} = 653 $$
+$$ \frac{1240}{\qty{1.9}{}} = 653 $$
 The wave is 653 nm long, and the light is red.
 :::
 

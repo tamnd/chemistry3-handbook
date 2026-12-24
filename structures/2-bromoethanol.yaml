@@ -1,0 +1,12 @@
+id: 2-bromoethanol
+name: 2-bromoethan-1-ol
+formula: C2H5BrO
+charge: 0
+smiles: "OCCBr"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, -0.25]
+    - [0.433, 0.25]
+    - [-0.433, -0.25]
+    - [-1.299, 0.25]
