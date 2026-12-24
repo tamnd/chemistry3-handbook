@@ -27,8 +27,8 @@ Những giá trị khác cũng ra như thế.
 
 | Thời gian đợi trung bình, $1/k$ | $\Delta G^\ddagger$ ở 25 °C, kJ/mol |
 | --- | --- |
-| 1 nano giây | 21,7 |
-| 1 micro giây | 38,8 |
+| 1 nanô giây | 21,7 |
+| 1 micrô giây | 38,8 |
 | 1 mili giây | 55,9 |
 | 1 giây | 73,0 |
 | 1 giờ | 93,3 |

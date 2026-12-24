@@ -28,7 +28,7 @@ Một thung lũng không có ngọn đồi. Bên trái, hai nguyên tử đi và
 Ở trên, hai nguyên tử gặp nhau mà không có ai ở gần. Chúng rời nhau. Ở dưới, một hạt thứ ba đến đúng lúc. Nó đi ra với tốc độ lớn hơn lúc đến, và hai nguyên tử ở lại với nhau.
 :::
 
-(Hai nguyên tử có thể phát ra *ánh sáng* thay vào đó không? Có thể, nhưng phát ra một gói ánh sáng mất ít nhất vài nano giây, còn lần chạm thì xong trong chưa đến một phần nghìn tỉ của giây. Trong những đám mây loãng giữa các vì sao, nơi hạt thứ ba không bao giờ đến kịp, con đường hiếm hoi này là một trong số ít con đường còn lại.)
+(Hai nguyên tử có thể phát ra *ánh sáng* thay vào đó không? Có thể, nhưng phát ra một gói ánh sáng mất ít nhất vài nanô giây, còn lần chạm thì xong trong chưa đến một phần nghìn tỉ của giây. Trong những đám mây loãng giữa các vì sao, nơi hạt thứ ba không bao giờ đến kịp, con đường hiếm hoi này là một trong số ít con đường còn lại.)
 
 Với hai *nguyên tử* thì chỉ có một lò xo, và cặp mới tồn tại trong một dao động. Nếu cặp ấy có nhiều nguyên tử hơn, nó có nhiều lò xo hơn. Năng lượng đi vào các lò xo ấy, và phải mất một lúc nó mới trở lại chỗ mà liên kết mới có thể đứt. Vì vậy một cặp lớn hơn có thể đợi hạt thứ ba của mình. Bạn đã biết điều này từ những phân tử nóng của mục trước. Đó là cùng một việc: *cặp mới chính là một phân tử nóng.*
 

@@ -71,7 +71,7 @@ Năm 1919, nhà vật lí Jean Perrin viết một bài báo dài với tên "Ma
 *Chất khí của năm 1921* đợi 8 giờ. Ánh sáng yếu hơn mức cần một triệu lần.
 :::
 
-Còn một phép thử thứ hai, và bạn không cần phòng thí nghiệm cho nó. Hãy đặt cái bình ra nắng. Mỗi giây Mặt Trời gửi $3{,}5 \times 10^{21}$ gói loại này tới mỗi mét vuông. Đó là gấp $1{,}6 \times 10^{14}$ lần số mà thành bình gửi tới cùng mét vuông ấy. Thành bình chiếu từ mọi phía còn Mặt Trời chỉ từ một phía, nên với một phân tử thì vẫn là gấp $4 \times 10^{13}$ lần. Nếu ánh sáng từ thành bình cần 8 giờ, thì ánh nắng phải làm xong trong chưa đến một nano giây (@fig:alo-light-from-the-walls). Không ai thấy chuyện gì như thế.
+Còn một phép thử thứ hai, và bạn không cần phòng thí nghiệm cho nó. Hãy đặt cái bình ra nắng. Mỗi giây Mặt Trời gửi $3{,}5 \times 10^{21}$ gói loại này tới mỗi mét vuông. Đó là gấp $1{,}6 \times 10^{14}$ lần số mà thành bình gửi tới cùng mét vuông ấy. Thành bình chiếu từ mọi phía còn Mặt Trời chỉ từ một phía, nên với một phân tử thì vẫn là gấp $4 \times 10^{13}$ lần. Nếu ánh sáng từ thành bình cần 8 giờ, thì ánh nắng phải làm xong trong chưa đến một nanô giây (@fig:alo-light-from-the-walls). Không ai thấy chuyện gì như thế.
 
 ::: figure fig:alo-light-from-the-walls {fig=p4-09-light-from-the-walls width=1}
 Ý nghĩ của năm 1919 và hai phép thử. Các con số là số gói ánh sáng dưới 1155 nm, trên một mét vuông trong một giây. Tính cho một vật phát sáng ở 25 °C và cho Mặt Trời ở phía trên không khí.

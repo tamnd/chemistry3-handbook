@@ -87,7 +87,7 @@ $$ k_2(E) = \nu\left(1 - \frac{E_0}{E}\right)^{s-1}, \qquad \nu \approx 10^{13}\
 Phần của các dao động tốt theo năng lượng, với 3, 6 và 12 lò xo. Tính từ @eq:alo-springs.
 :::
 
-Bây giờ hãy cho cùng một năng lượng, 1,5 lần ngưỡng, vào các phân tử có cỡ khác nhau. Với 2 lò xo, thời gian đợi trung bình là 0,3 ps. Với 3 lò xo là 0,9 ps, với 6 là 24 ps, và với 12 là 18 *nano giây* (@fig:alo-large-molecule-waits). Một phân tử lớn có thể mang nhiều năng lượng hơn hẳn mức nó cần để vỡ, và trong một thời gian dài không có gì xảy ra.
+Bây giờ hãy cho cùng một năng lượng, 1,5 lần ngưỡng, vào các phân tử có cỡ khác nhau. Với 2 lò xo, thời gian đợi trung bình là 0,3 ps. Với 3 lò xo là 0,9 ps, với 6 là 24 ps, và với 12 là 18 *nanô giây* (@fig:alo-large-molecule-waits). Một phân tử lớn có thể mang nhiều năng lượng hơn hẳn mức nó cần để vỡ, và trong một thời gian dài không có gì xảy ra.
 
 ::: figure fig:alo-large-molecule-waits {fig=p4-09-large-molecule-waits width=0.97}
 Một phân tử nóng tồn tại bao lâu? Trong mọi trường hợp năng lượng là 1,5 lần ngưỡng, và chỉ có số lò xo thay đổi. Tính với $10^{13}$ dao động trong một giây.
@@ -95,7 +95,7 @@ Một phân tử nóng tồn tại bao lâu? Trong mọi trường hợp năng l
 
 ## Vì sao điểm giữa dịch đi {#sec:alo-centre-moves}
 
-Hãy trở lại với hai cái đồng hồ. Điểm giữa của vùng suy giảm là áp suất mà ở đó cả hai reo vào khoảng cùng một lúc. Phân tử nhỏ vỡ ra trong một phần nghìn tỉ của giây. Muốn chặn nó lại thì phải va vào nó trong chừng ấy thời gian, và việc này cần một chất khí đặc. Phân tử lớn đợi hàng nano giây hoặc lâu hơn, nên thỉnh thoảng một cú va là đủ.
+Hãy trở lại với hai cái đồng hồ. Điểm giữa của vùng suy giảm là áp suất mà ở đó cả hai reo vào khoảng cùng một lúc. Phân tử nhỏ vỡ ra trong một phần nghìn tỉ của giây. Muốn chặn nó lại thì phải va vào nó trong chừng ấy thời gian, và việc này cần một chất khí đặc. Phân tử lớn đợi hàng nanô giây hoặc lâu hơn, nên thỉnh thoảng một cú va là đủ.
 
 ::: figure fig:alo-why-the-half-pressure-moves {fig=p4-09-why-the-half-pressure-moves width=1}
 Đợi lâu thì cần ít cú va. Bên trái, một phân tử nhỏ trong khí đặc. Bên phải, một phân tử lớn trong khí loãng. Cả hai đều ở điểm giữa của vùng suy giảm của mình.
