@@ -6,11 +6,12 @@ from chb.figlib import FULL, figure
 
 H = 3.55
 R3 = 0.866
+BENT = {2: (0, 0), 3: (-0.707, 0.707), 4: (1, 0), 7: (1.707, 0.707), 5: (1, -1), 6: (0, -1)}
 
 
 @figure("o2-14-same-two-moves-three-times", size=(FULL, H), aspect="auto", kind="story",
         alt="A table with three columns, a plate with beans, a tablet and a dish with a mould, and four rows, the four acts. In row 1, add, a serine attacks a teal carbon atom of a C=O in "
-            "all columns. In row 2, leave, the acyl group hangs on the serine in all columns. In row 3 water comes in only in the first column. In row 4 the serine is free in the first "
+            "all columns, an amide, an ester and an amide in a ring of four. In row 2, leave, the acyl group hangs on the serine in all columns. In row 3 water comes in only in the first column. In row 4 the serine is free in the first "
             "column, and in the two others the acyl group still hangs on it.")
 def stories(c):
     page(c, FULL, H)
@@ -35,9 +36,13 @@ def stories(c):
                 _, at = serine(c, x + 0.85, y0 + 0.83, b, acyl="")
                 mark(c, at(2), CENTRE, k=0.6, r=0.19)
             if r == 0:
-                _, at = general(c, "[CH3:1][C:2](=[O:3])[CH3:4]", {1: (-R3, -0.5), 2: (0, 0), 3: (0, 1), 4: (R3, -0.5)}, x + 2.2, y0 + 0.93, names={1: "", 4: ""}, bond=b, anchor=2)
+                if k == 2:
+                    _, at = general(c, "[C:2]1(=[O:3])[N:4]([CH3:7])[CH2:5][CH2:6]1", BENT, x + 2.15, y0 + 1.12, names={7: ""}, colours={4: OUT}, bond=b, anchor=2)
+                else:
+                    _, at = general(c, "[CH3:1][C:2](=[O:3])[CH3:4]", {1: (-R3, -0.5), 2: (0, 0), 3: (0, 1), 4: (R3, -0.5)}, x + 2.2, y0 + 1.02, names={1: "", 4: ("NHR", "OR")[k]},
+                                    colours={4: OUT}, bond=b, anchor=2)
                 mark(c, at(2), CENTRE, k=0.6, r=0.19)
-                goes(c, (x + 1.12, y0 + 0.9), (x + 1.92, y0 + 0.93), IN, 1.1)
+                goes(c, (x + 1.12, y0 + 0.9), (x + 1.88, y0 + 1.03), IN, 1.1)
                 words(c, x + w - 0.2, y0 + 0.35, says[k], pos="left")
             else:
                 words(c, x + w - 0.2, y0 + 0.82, says[k], IN if says[k] == "water comes in" else OUT if gone or r == 1 else ENZYME, "left")

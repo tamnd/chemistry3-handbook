@@ -32,7 +32,7 @@ def pockets(c):
         if k == 2:
             c.path(smooth(np.array(WIDE) + (x, y))[10:-10], color=ENZYME, width=0.8, dash="dashed")
         xy = BACK | {11 + j: (-0.866 + p[0], p[1]) for j, p in enumerate(spots)}
-        _, at = general(c, CHAIN.format(side=side), xy, x, y + 0.5, names={1: "", 7: ""}, colours={15: IN} if k == 1 else {}, bond=S, anchor=3)
+        _, at = general(c, CHAIN.format(side=side), xy, x, y + 0.72, names={1: "", 7: ""}, colours={15: IN} if k == 1 else {}, bond=S, anchor=3)
         mark(c, at(4), CENTRE, k=0.6, r=0.22)
         m = (at(4) + at(6)) / 2
         c.path([m + (-0.28, -0.42), m + (0.28, 0.42)], color=OUT, width=1.5, dash="dashed")

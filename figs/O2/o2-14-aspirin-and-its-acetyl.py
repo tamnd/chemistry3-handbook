@@ -1,6 +1,6 @@
 """O2, Chapter 14, fig:ser-aspirin. Aspirin, taken apart at the bond between the acetyl group and the oxygen atom at the ring."""
 
-from _o2_14 import CENTRE, OUT, general, goes, mark, page, panel, words
+from _o2_14 import CENTRE, OUT, general, goes, mark, more, page, panel, words
 
 from chb.figlib import FULL, figure
 
@@ -25,7 +25,8 @@ def aspirin(c):
     goes(c, (5.0, 4.2), (6.5, 5.1), CENTRE, 1.1)
     goes(c, (5.0, 2.9), (6.5, 2.1), OUT, 1.1)
     panel(c, 6.8, 4.15, 13.25, 6.7, CENTRE, 0.93)
-    _, bt = general(c, "[CH3:1][C:2](=[O:13])[CH3:3]", {1: (R3, -0.5), 2: (0, 0), 13: (0, 1), 3: (-R3, -0.5)}, 8.5, 5.3, names={3: ""}, bond=b, anchor=2)
+    _, bt = general(c, "[CH3:1][C:2](=[O:13])[CH3:3]", {1: (R3, -0.5), 2: (0, 0), 13: (0, 1), 3: (-R3, -0.5)}, 8.5, 5.3, names={3: ""}, letters=(1,), bond=b, anchor=2)
+    more(c, bt(3), -1)
     mark(c, bt(2), CENTRE, k=0.6)
     words(c, 10.0, 5.65, "acetyl group", CENTRE, "right")
     words(c, 10.0, 5.15, "changes its holder", pos="right")

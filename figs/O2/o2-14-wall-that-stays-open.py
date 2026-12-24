@@ -55,15 +55,15 @@ def wall(c):
             c.path([at(7), (at(7)[0], y0 + 0.95)], color="ink", width=1.1)
             q = at(1)
             c.path([q, q + (-0.35, 0.0)], color="ink", width=1.1)
-            c.rounded_rect(q[0] - 1.35, q[1] - 0.24, q[0] - 0.35, q[1] + 0.24, 0.12, fill=tint(NOTE_INK, 0.75), color=NOTE_INK, width=0.9)
-            words(c, q[0] - 0.85, q[1], "peptide")
+            c.rounded_rect(q[0] - 1.55, q[1] - 0.24, q[0] - 0.35, q[1] + 0.24, 0.12, fill=tint(NOTE_INK, 0.75), color=NOTE_INK, width=0.9)
+            words(c, q[0] - 0.95, q[1], "peptide")
             mark(c, at(2), CENTRE, k=0.6, r=0.24)
             words(c, 9.75, y0 + 0.4, "a new link", IN, "right")
         # the amine of the neighbour thread
         y = y0 + 3.3
         general(c, "[NH2:1][CH3:2]", {1: (0, 0), 2: (1, 0)}, 11.05, y, names={2: ""}, colours={1: IN}, bond=0.72, anchor=1, h={1: "left"})
-        c.rounded_rect(11.77, y - 0.24, 12.77, y + 0.24, 0.12, fill=tint(NOTE_INK, 0.75), color=NOTE_INK, width=0.9)
-        words(c, 12.27, y, "peptide")
+        c.rounded_rect(11.77, y - 0.24, 12.97, y + 0.24, 0.12, fill=tint(NOTE_INK, 0.75), color=NOTE_INK, width=0.9)
+        words(c, 12.37, y, "peptide")
         lines(c, 12.27, y - 0.8, ["neighbour", "thread"], WALL)
         if broken:
             goes(c, (10.7, y - 0.28), (10.2, y - 0.55), IN, 1.2, "dashed")
