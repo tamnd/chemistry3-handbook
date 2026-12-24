@@ -79,7 +79,7 @@ $\xi = 0.207$ mol. The share is 7.4 percent of the whole gas and 11.6 percent of
 
 ::: solution exr:sqz-two-argon
 There are $6 - 2\xi$ moles in all:
-$$ \frac{(2\xi)^2(6-2\xi)^2}{(1-\xi)(3-3\xi)^3}\,\frac{1}{101.325^2} = 4.90 \times 10^{-5}. $$
+$$ \frac{(2\xi)^2(6-2\xi)^2}{(1-\xi)(3-3\xi)^3}\,\frac{1}{\qty{101.325}{}^2} = \qty{4.90}{} \times 10^{-5}. $$
 With $\xi = 0.20$ the left side is $4.4 \times 10^{-5}$ and with 0.21 it is $5.1 \times 10^{-5}$. The value 0.207 fits. There are 0.415 mol of ammonia in 5.585 mol of gas, 7.4 percent. Without argon it is 0.415 in 3.585 mol, 11.6 percent. The reacting gases have $3.585/5.585 = 64$ percent of the pressure, 64 atmospheres. For them the argon does not exist, so they stand as a mixture at 64 atmospheres would.
 :::
 
@@ -149,7 +149,7 @@ Compute $q$ for ideal gases first. The $\phi$ change it by one factor, $1/\sqrt{
 
 ::: solution exr:sqz-ammonia-at-300
 Ideal: $q = 0.3248 \times 303.98 \times 7.00 \times 10^{-3} = 0.691$, and @eq:sqz-root gives 0.320. Real:
-$$ K_\phi = \frac{0.971^2}{1.126 \times 1.082^3} = 0.661, \qquad q = \frac{0.691}{\sqrt{0.661}} = 0.850, \qquad y = \frac{2.700 - \sqrt{4.400}}{1.700} = 0.354. $$
+$$ K_\phi = \frac{\qty{0.971}{}^2}{\qty{1.126}{} \times \qty{1.082}{}^3} = \qty{0.661}{}, \qquad q = \frac{\qty{0.691}{}}{\sqrt{\qty{0.661}{}}} = \qty{0.850}{}, \qquad y = \frac{\qty{2.700}{} - \sqrt{\qty{4.400}{}}}{\qty{1.700}{}} = \qty{0.354}{}. $$
 Without the given numbers you go round, as in @ex:sqz-real: start with 32.0 percent, compute $\phi$, find 35.3, compute $\phi$ again, find 35.4. If the third round had still moved the answer, you would go on. We have no measured value at this pressure to compare.
 :::
 
@@ -234,6 +234,6 @@ Count the moles: $1-\alpha$, $\alpha$, $\alpha$ and $m$. Then multiply out and s
 There are $1 + \alpha + m$ moles. Each partial pressure is $p$ times the amount over this total, and the quotient is
 $$ \frac{\alpha\cdot\alpha}{1-\alpha}\,\frac{1}{1+\alpha+m}\,\frac{p}{p^\circ}. $$
 For $m = 0$ and 1 bar $\alpha^2/(1-\alpha^2) = 0.20$, so $\alpha = \sqrt{0.2/1.2} = 0.408$. For $m = 4$ we get $1.2\alpha^2 + 0.8\alpha - 1 = 0$ and
-$$ \alpha = \frac{-0.8 + \sqrt{0.64 + 4.8}}{2.4} = 0.639. $$
+$$ \alpha = \frac{-\qty{0.8}{} + \sqrt{\qty{0.64}{} + \qty{4.8}{}}}{\qty{2.4}{}} = \qty{0.639}{}. $$
 For large $m$ the left side can stay at $K$ only if $1-\alpha$ becomes small, so $\alpha$ goes to 1. Here the inert gas *helps*, because there are more molecules at the end. With $m = 4$ the reacting gases have only 1.64 of 5.64 parts of the pressure, 0.29 bar. A pump that holds pure gas at 0.29 bar gives the same $\alpha$. The inert gas lets you do it without a vacuum, and air cannot leak in. The price is that you must separate it afterwards.
 :::

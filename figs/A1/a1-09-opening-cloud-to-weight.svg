@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure a1-09-opening-cloud-to-weight from figs/A1/a1-09-opening-cloud-to-weight.py, function opening; fig:grv-opening -->
-<metadata id="m3-figure">{"name": "a1-09-opening-cloud-to-weight", "source": "figs/A1/a1-09-opening-cloud-to-weight.py", "function": "opening", "labels": ["fig:grv-opening"], "sha256": "d1c191fe7defeb17187b1acc53689b0c2acc998bf0e9f9218111c20fc4a79d04", "kind": "drawing", "alt": "Three pictures. At the moment of mixing a glass is full of white. A day later the liquid is clear and a white layer lies on the floor of the glass. Then a small white heap lies dry on a watch glass."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-opening-cloud-to-weight", "source": "figs/A1/a1-09-opening-cloud-to-weight.py", "function": "opening", "labels": ["fig:grv-opening"], "sha256": "0fa750ea012f3e46570106e059add82bce2fa6c6d25df40d22653bf71ec98896", "kind": "drawing", "alt": "Three pictures. At the moment of mixing a glass is full of white. A day later the liquid is clear and a white layer lies on the floor of the glass. Then a small white heap lies dry on a watch glass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

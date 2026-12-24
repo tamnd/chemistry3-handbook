@@ -1,0 +1,99 @@
+substance,k_hydration,temperature_K,source,kind
+methanal,2000,298,Bell 1966,review
+methanal,2270,293,Wasa and Musha 1970,experimental
+methanal,2290,298,Guthrie 2000,computed
+methanal,1278,298,Winkelman et al. 2002,experimental
+methanal,2000,298,Hilal et al. 2005,computed
+methanal,1800,298,Tur'yan 2000b,review
+methanal,4900,298,Gomez-Bombarelli 2009,computed
+methanal,2000,298,,preferred
+ethanal,1.23,297,Bell and Clunie 1952,experimental
+ethanal,1.49,298,Bell and McDougall 1960,experimental
+ethanal,0.93,298,Gruen and McTigue 1963,experimental
+ethanal,1.35,298,Bell 1966,review
+ethanal,1.20,298,Buschmann 1980,no mark
+ethanal,1.4,298,Betterton and Hoffman 1987,review
+ethanal,1.07,298,Guthrie 2000,computed
+ethanal,1.19,298,Tuy'an 2000a,review
+ethanal,1.26,298,Hilal et al. 2005,computed
+ethanal,1.20,298,Raventos-Duran et al. 2010,structure-activity
+ethanal,1.2,298,,preferred
+propanal,0.69,298,Gruen and McTigue 1963,experimental
+propanal,0.71,298,Bell 1966,review
+propanal,0.84,298,Le Henaff 1968,no mark
+propanal,0.89,298,Pocker and Dickerson 1969,experimental
+propanal,1.23,298,Buschmann 1980,no mark
+propanal,0.88,298,Knoche et al. 1985,experimental
+propanal,0.85,298,Guthrie 2000,computed
+propanal,1,298,Hilal et al. 2005,computed
+propanal,1.34,298,Gomez-Bombarelli 2009,computed
+propanal,1.20,298,Raventos-Duran et al. 2010,structure-activity
+propanal,0.85,298,,preferred
+butanal,0.48,298,Gruen and McTigue 1963,experimental
+butanal,0.43,298,Bell 1966,review
+butanal,0.64,298,Le Henaff 1968,no mark
+butanal,0.58,298,Buschmann 1980,no mark
+butanal,0.81,298,Buschmann 1982,no mark
+butanal,0.83,298,Guthrie 2000,computed
+butanal,0.79,298,Hilal et al. 2005,computed
+butanal,1.38,298,Gomez-Bombarelli 2009,computed
+butanal,1.20,298,Raventos-Duran et al. 2010,structure-activity
+butanal,0.60,298,,preferred
+2-methylpropanal,0.44,298,Gruen and McTigue 1963,experimental
+2-methylpropanal,0.51,298,Bell 1966,review
+2-methylpropanal,0.64,298,Pocker and Dickerson 1969,experimental
+2-methylpropanal,0.51,298,Sham and Joens 1995,no mark
+2-methylpropanal,0.62,298,Guthrie 2000,computed
+2-methylpropanal,0.50,298,Hilal et al. 2005,computed
+2-methylpropanal,0.83,298,Gomez-Bombarelli 2009,computed
+2-methylpropanal,1.20,298,Raventos-Duran et al. 2010,structure-activity
+2-methylpropanal,0.50,298,,preferred
+hexanal,0.41,298,Buschmann 1980,no mark
+hexanal,0.83,298,Buschmann 1982,no mark
+hexanal,0.49,298,Sham and Joens 1995,no mark
+hexanal,1.20,298,Raventos-Duran et al. 2010,structure-activity
+hexanal,0.50,298,,preferred
+"2,2-dimethylpropanal",0.23,298,Pocker and Dickerson 1969,experimental
+"2,2-dimethylpropanal",0.23,298,Guthrie 2000,computed
+"2,2-dimethylpropanal",0.13,298,Hilal et al. 2005,computed
+"2,2-dimethylpropanal",1.20,298,Raventos-Duran et al. 2010,structure-activity
+"2,2-dimethylpropanal",0.23,298,,preferred
+2-oxopropanal,2700,298,Wasa and Musha 1970,experimental
+2-oxopropanal,1270,298,Montoya and Mellado 1994,experimental
+2-oxopropanal,234,298,Raventos-Duran et al. 2010,structure-activity
+2-oxopropanal,2000,298,,preferred
+hydroxyethanal,25,298,Bell 1966,review
+hydroxyethanal,9.09,298,Sorensen 1972,experimental
+hydroxyethanal,15.7,298,Amyes and Richard 2007,experimental
+hydroxyethanal,15.7,298,,preferred
+oxoethanoic acid,300,298,Sorensen et al. 1974,experimental
+oxoethanoic acid,1100,298,Tur'yan 1998,review
+oxoethanoic acid,524,298,Raventos-Duran et al. 2010,structure-activity
+oxoethanoic acid,1100,298,,preferred
+acetone,0.0020,298,Bell 1966,review
+acetone,0.0014,298,Guthrie 2000,computed
+acetone,0.0016,298,Hilal et al. 2005,computed
+acetone,0.0038,298,Raventos-Duran et al. 2010,structure-activity
+acetone,0.0020,298,,preferred
+"butane-2,3-dione",3.3,298,Bell 1966,review
+"butane-2,3-dione",1.99,298,Greenzaid 1967,no mark
+"butane-2,3-dione",9.09,298,Wasa and Musha 1970,experimental
+"butane-2,3-dione",2.10,298,Buschmann 1980,no mark
+"butane-2,3-dione",1.85,298,Montoya and Mellado 1994,experimental
+"butane-2,3-dione",1.99,298,Hilal et al. 2005,computed
+"butane-2,3-dione",0.32,298,Gomez-Bombarelli 2009,computed
+"butane-2,3-dione",0.74,298,Raventos-Duran et al. 2010,structure-activity
+"butane-2,3-dione",2.00,298,,preferred
+pyruvic acid,2.38,298,Bell 1966,review
+pyruvic acid,1.55,298,Pocker et al. 1969,experimental
+pyruvic acid,2.26,298,Knoche et al. 1985,experimental
+pyruvic acid,1.83,298,Buschmann 1980,no mark
+pyruvic acid,1.4,298,Esposito et al. 1999,no mark
+pyruvic acid,2.09,298,Fonds et al. 2006,experimental
+pyruvic acid,2.07,298,Luedtke and McCoy 2006,experimental
+pyruvic acid,1.62,298,Raventos-Duran et al. 2010,structure-activity
+pyruvic acid,1.4,298,,preferred
+pyruvate ion,0.057,298,Pocker et al. 1969,experimental
+pyruvate ion,0.057,298,Esposito et al. 1999,experimental
+pyruvate ion,0.14,298,Luedtke and McCoy 2006,no mark
+pyruvate ion,0.06,298,,preferred
