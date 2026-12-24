@@ -43,7 +43,7 @@
     vi: hằng số Michaelis
   forms:
     en: [Michaelis constants]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/01-why-more-stops-helping
   prerequisites: [enzyme, rate-constant]
 - id: nucleic-acid
   term:
@@ -213,7 +213,7 @@
     vi: số vòng xúc tác
   forms:
     en: [turnover numbers]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/03-what-the-two-numbers-say
   prerequisites: [enzyme]
 - id: enzyme-inhibitor
   term:
