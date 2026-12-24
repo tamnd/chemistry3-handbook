@@ -13,7 +13,7 @@ Only when the hill is larger than the hole. Argon at 300 K and 1 bar takes 15 cm
 ::: misconception mis:vir-boyle-no-force (At the Boyle temperature the atoms feel nothing)
 At 409 K argon follows the gas law at low pressure. So the forces are gone at this temperature?
 
-No force knows the temperature of the gas. The pair curve is the same at 100, 409 and 700 K. At 409 K the places that are lost and the places that count more add up to nothing (@ex:vir-boyle). @fig:vir-error shows it. You see it when you look at another number. The energy of the gas still falls when you press it, and the third virial coefficient is not zero. We found no study about this one.
+No force knows the temperature of the gas. The pair curve is the same at 100, 409 and 700 K. At 409 K the places that are lost and the places that count more add up to nothing (@sec:vir-warm, @ex:vir-boyle). @fig:vir-error shows it. You see it when you look at another number. The energy of the gas still falls when you press it, and the third virial coefficient is not zero. We found no study about this one.
 :::
 
 ::: figure fig:vir-error {fig=p6-10-error-pull-makes-ideal-gas width=1}
