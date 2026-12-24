@@ -9,3 +9,5 @@ open: true
 note: "Limiting molar conductivities of ions in water at 298 K. The tables that the page cites were not opened."
 uses:
   P4/12: "The molar conductivities of the two fast ions."
+  P7/01: "Newer values of single ions beside the table of 1920, lithium, and the years of the two laws."
+  P7/02: "The conductivities of the ions of the junctions and the bridges."
