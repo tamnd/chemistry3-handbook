@@ -1,0 +1,3 @@
+- Added: the frame of volume I2, Coordination Chemistry (`status: draft`), with 29 new concepts, its signs and quantities, 23 Vietnamese terms that are choices of this project and that no person has checked, and the shared helpers for its figures: complexes in five shapes, the two shelves of d orbitals with their electrons, the passport of a complex, the shared numbers with a check, and seven tables of characters that a program tests.
+- Changed: a complex comes before the word ligand in the map of concepts, because Chapter 1 of I2 has the complex and Chapter 2 the ligand.
+- Added: seven sources for the shared numbers of I2: two tables of constants, the critical tables of 1929, two preprints and two open pages with gaps and bands.

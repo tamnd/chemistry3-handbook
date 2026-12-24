@@ -1,0 +1,4 @@
+"$\\mathrm{lines}$": "$\\text{số đường}$"
+"(a)~thirty lines": "(a)~ba mươi đường thẳng"
+"(b)~slopes of 1000 lines": "(b)~độ dốc của 1000 đường"
+"Simulated. Left: thirty thin lines, each the best line of one simulated set of five points. They lie close together at the mean of x and spread to both sides, like a bow tie. Right: a histogram of the slopes of a thousand such lines. It has the shape of a bell around 1.45, and a bar shows the width 0.087 to each side.": "Mô phỏng. Trái: ba mươi đường thẳng mảnh, mỗi đường là đường tốt nhất của một bộ năm điểm mô phỏng. Chúng nằm sát nhau ở trung bình của x và toả ra hai phía như một cái nơ. Phải: biểu đồ tần số của độ dốc một nghìn đường như thế. Nó có hình chuông quanh 1,45, và một thanh cho thấy bề rộng 0,087 về mỗi phía."
