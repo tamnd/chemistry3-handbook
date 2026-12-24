@@ -1,0 +1,97 @@
+# F7, chapter 6. Two patterns of signs on trans-1,2-dichloroethene, and the way from an atom through the centre. The still picture is figs/F7/f7-06-g-and-u.py.
+# The places of the atoms are those of the record in structures/.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pattern of signs", vi: "Kiểu dấu"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: atom
+    label: {en: "Start at atom (1 and 2 chlorine, 3 and 4 hydrogen)", vi: "Bắt đầu từ nguyên tử (1 và 2 chlorine, 3 và 4 hydrogen)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: go
+    label: {en: "Way through the centre, percent", vi: "Quãng đường qua tâm, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -30
+readout:
+  - key: product
+    label: {en: "Sign at the start times sign at the end", vi: "Dấu ở đầu nhân với dấu ở cuối"}
+    digits: 0
+say:
+  way:
+    en: "Move the red ball through the centre to the other side. Which sign do you expect there?"
+    vi: "Hãy đưa quả cầu đỏ đi qua tâm sang phía bên kia. Bạn đoán ở đó là dấu gì?"
+  g:
+    en: "The same sign at the other side. Try the other atoms: it is the same for each of them. The pattern is g."
+    vi: "Phía bên kia có cùng dấu. Hãy thử các nguyên tử khác: nguyên tử nào cũng vậy. Kiểu này là g."
+  u:
+    en: "The opposite sign at the other side. Try the other atoms: it is the same for each of them. The pattern is u."
+    vi: "Phía bên kia có dấu ngược lại. Hãy thử các nguyên tử khác: nguyên tử nào cũng vậy. Kiểu này là u."
+checks:
+  - in: {pattern: 1, atom: 1, go: 0, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 1, go: 50, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 1, go: 100, turn: 0, tilt: 0}
+    out: {product: 1, say: g}
+  - in: {pattern: 1, atom: 2, go: 0, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 2, go: 50, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 2, go: 100, turn: 0, tilt: 0}
+    out: {product: 1, say: g}
+  - in: {pattern: 1, atom: 3, go: 0, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 3, go: 50, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 3, go: 100, turn: 0, tilt: 0}
+    out: {product: 1, say: g}
+  - in: {pattern: 1, atom: 4, go: 0, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 4, go: 50, turn: 0, tilt: 0}
+    out: {product: 1, say: way}
+  - in: {pattern: 1, atom: 4, go: 100, turn: 0, tilt: 0}
+    out: {product: 1, say: g}
+  - in: {pattern: 2, atom: 1, go: 0, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 1, go: 50, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 1, go: 100, turn: 0, tilt: 0}
+    out: {product: -1, say: u}
+  - in: {pattern: 2, atom: 2, go: 0, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 2, go: 50, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 2, go: 100, turn: 0, tilt: 0}
+    out: {product: -1, say: u}
+  - in: {pattern: 2, atom: 3, go: 0, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 3, go: 50, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 3, go: 100, turn: 0, tilt: 0}
+    out: {product: -1, say: u}
+  - in: {pattern: 2, atom: 4, go: 0, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 4, go: 50, turn: 0, tilt: 0}
+    out: {product: -1, say: way}
+  - in: {pattern: 2, atom: 4, go: 100, turn: 0, tilt: 0}
+    out: {product: -1, say: u}

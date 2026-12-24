@@ -1,0 +1,11 @@
+key: jplwater2026
+type: web
+title: "JPL Molecular Spectroscopy Catalog: species 18003, water"
+publisher: Jet Propulsion Laboratory
+year: 2026
+url: https://spec.jpl.nasa.gov/ftp/pub/catalog/doc/d018003.pdf
+accessed: 2026-12-24
+open: true
+note: The information page of the entry for water. The sum over states is 178.122 at 300 K, with the spins of the nuclei counted. The year is the year of reading.
+uses:
+  P6/06: "The sum over the states of water at 300 K."
