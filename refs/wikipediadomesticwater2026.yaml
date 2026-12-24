@@ -1,0 +1,12 @@
+key: wikipediadomesticwater2026
+type: web
+title: "Residential water use in the U.S. and Canada"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Domestic_water_use
+accessed: 2026-12-24
+open: true
+note: "Read for the water of a flush and of a shower, and for the mean of 310 L for each person and day in the United States in 2015."
+uses:
+  T1/01: The water of a home for one day.
+  T1/02: The water of a home for one day.

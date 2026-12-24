@@ -34,7 +34,7 @@ One bridge before and after. No silicon atom has lost an oxygen: each still has 
 A soda-lime glass that eight laboratories measured has, in 100 g, 70.5 g of $\ce{SiO2}$, 8.7 g of $\ce{Na2O}$, 7.7 g of $\ce{K2O}$ and 11.6 g of $\ce{CaO}$ [@napolitano1974]. In moles that is 1.173 of $\ce{SiO2}$, and $0.140 + 0.082 + 0.207 = 0.429$ of the three metal oxides together.
 
 Each silica brings two oxygens and each metal oxide one:
-$$ \frac{N(\ce{O})}{N(\ce{Si})} = \frac{2\times1.173 + 0.429}{1.173} = 2.366. $$
+$$ \frac{N(\ce{O})}{N(\ce{Si})} = \frac{2\times\qty{1.173}{} + \qty{0.429}{}}{\qty{1.173}{}} = \qty{2.366}{}. $$
 Now read @eq:sil-corners backwards. $s = 2\,(4 - 2.366) = 3.27$. A silicon atom of this glass shares 3.27 corners on average and has 0.73 of a corner cut.
 :::
 
@@ -64,7 +64,7 @@ Now you need $\eta$ for a church window at room temperature. You cannot measure 
 
 ::: example ex:sil-pane (How long until you see it?)
 Glass has about 2500 kg in a cubic metre. With $\eta = 10^{24}$ Pa s:
-$$ \frac{2500 \times 9.81 \times 1}{3\times10^{24}} = 8.2\times10^{-21}\ \text{in one second}. $$
+$$ \frac{2500 \times \qty{9.81}{} \times 1}{3\times10^{24}} = \qty{8.2e-21}{}\ \text{in one second}. $$
 To get one percent shorter, the strip needs $0.01/(8.2\times10^{-21}) = 1.2\times10^{18}$ s. A year has $3.16\times10^7$ s, so this is $3.9\times10^{10}$ years. The Earth is $4.54\times10^9$ years old [@usgsage2007]. The window would need eight or nine times as long.
 :::
 
