@@ -3,12 +3,12 @@ title: What Symmetry Forbids at Once
 ---
 
 ::: figure fig:fbd-click {fig=f7-03-opening-click-of-a-lighter width=1}
-A lighter for a gas stove, closed. When you press the button, a small hammer in it hits a piece of ceramic, and a spark jumps at the tip.
+A lighter for a gas stove, closed. When you press the button, a small hammer in it hits a piece of ceramic, and a spark jumps at the tip. The picture is all that you need: a lighter is no toy, because its spark lights gas, and nobody clicks or opens one for this chapter.
 :::
 
 A lighter for a gas stove goes click, and a spark jumps at its tip. There is no battery in it and no flint. Inside sits a small piece of ceramic between two metal contacts. The button pulls a spring back and lets it go, and a hammer hits the piece. For a few millionths of a second there is a voltage of about 5000 volts between its ends [@jaenicke2020].
 
-Not every solid can do this. Give the same blow to a crystal of table salt, and no spark comes, however hard the hammer hits. Salt has charges inside, plus and minus, as many as you like. It is also hard enough to pass on the blow. What is missing? You could think that somebody has to measure this for each crystal. Or that a large computer has to calculate it.
+Not every solid can do this. If the same blow hits a crystal of table salt, no spark comes, however hard it is. Salt has charges inside, plus and minus, as many as you like. It is also hard enough to pass on the blow. What is missing? You could think that somebody has to measure this for each crystal. Or that a large computer has to calculate it.
 
 Nobody has to. Salt has a certain move in its list, and the voltage has no place in a crystal with this move. You look at the list and say "no", and you are right for each perfect crystal of salt, on this shelf or on another planet. What a real crystal with flaws does, you will read in @sec:fbd-forbidden-says. This way to say no is the first gift of the lists that you made in Chapter 2.
 

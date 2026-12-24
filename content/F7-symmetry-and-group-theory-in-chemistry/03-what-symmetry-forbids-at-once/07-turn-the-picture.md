@@ -23,7 +23,7 @@ A young reader does this lab with an adult.
 - **Children and animals.** No child under six years and no animal is in the room. Tape and small pieces of paper go into the mouth quickly.
 - **If a person chokes or has swallowed a thing, call the emergency number at once** [@poisoncontrolfirstaid2026]. Write the number here before you start: ______
 - **Wear:** safety glasses, because plastic that cracks can throw a sharp piece. Do not bend the mirror for the same reason. A mirror that has a crack or a sharp edge is not used: an adult wraps it in thick paper and puts it into the bin.
-- **Scissors.** Use scissors with round tips, cut away from your fingers, and lay them down closed.
+- **Scissors.** A child cuts only beside an adult. Use scissors with round tips, cut away from your fingers, and lay them down closed.
 - **Leave lighters closed.** This chapter speaks of a lighter. It is no part of the lab, and nobody opens one.
 - **Throw away and keep:** the paper goes into the bin for paper. The mirror goes into a drawer or a closed envelope, never on a window sill. A bent mirror collects the light of the sun and can start a fire.
 

@@ -16,7 +16,7 @@ The paper with four flaps, tested with three mirrors and with the inversion. In 
 
 A quick look now says: no mirror, no centre, so it has a hand. Do not trust the quick look. Make the mirror picture and see.
 
-Hold a mirror flat under the paper. In the picture each upper flap has become a lower one. The order is now down, up, down, up, and each flap still sits at the right end of its side. Turn this picture by 90° about the upright axis. The order is up, down, up, down again. The picture covers the paper.
+Think of a mirror that lies flat under the paper. In the picture each upper flap has become a lower one. The order is now down, up, down, up, and each flap still sits at the right end of its side. Turn this picture by 90° about the upright axis. The order is up, down, up, down again. The picture covers the paper.
 
 ::: figure fig:fbd-s4 {fig=f7-03-s4-covers-itself width=1 interactive=s4-covers-itself}
 Left the paper, in the middle its picture in a mirror that lies flat, right the picture after a quarter turn. The last one and the first one are the same thing in the same position.

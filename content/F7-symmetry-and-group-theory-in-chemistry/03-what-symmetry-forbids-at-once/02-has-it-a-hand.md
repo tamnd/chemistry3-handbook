@@ -6,7 +6,7 @@ Your left hand and your right hand have the same fingers with the same lengths. 
 
 ## The mirror picture {#sec:fbd-mirror-picture}
 
-Hold a glove for the left hand in front of a mirror. The picture in the mirror is a glove for the right hand. Do the same with a sock, and the picture is a sock that you could put on either foot. So the mirror gives us a test.
+Think of a glove for the left hand in front of a mirror. The picture in the mirror is a glove for the right hand. Do the same with a sock, and the picture is a sock that you could put on either foot. So the mirror gives us a test.
 
 A thing is *chiral* if no turn and no shift makes it cover its mirror picture. If one does, the thing is *achiral*. Volume O1 has the full story of these words (@def:mir-chirality). The word comes from the Greek word for hand, and in this chapter we say "it has a hand" as well. A chiral molecule and its mirror picture are two different molecules, a pair of *enantiomers*. O1 tells how they turn light and what they do in a body, and Chapter 11 of F4 how each of them gets its letter.
 
