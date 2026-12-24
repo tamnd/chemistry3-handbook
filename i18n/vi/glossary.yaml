@@ -5588,6 +5588,151 @@ entries:
     home: F3
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: microstate
+    vi: trạng thái vi mô
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: macrostate
+    vi: trạng thái vĩ mô
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: most probable distribution
+    vi: phân bố có xác suất lớn nhất
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Boltzmann factor
+    vi: thừa số Boltzmann
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Boltzmann distribution
+    vi: phân bố Boltzmann
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: canonical ensemble
+    vi: tập hợp chính tắc
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: partition function
+    vi: tổng thống kê
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: translational partition function
+    vi: tổng thống kê tịnh tiến
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: thermal wavelength
+    vi: bước sóng nhiệt
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: indistinguishable particles
+    vi: các hạt đồng nhất
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: characteristic temperature
+    vi: nhiệt độ đặc trưng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: equipartition
+    vi: sự phân bố đều năng lượng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: symmetry number
+    vi: số đối xứng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ortho and para hydrogen
+    vi: hydrogen ortho và hydrogen para
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: nuclear spin isomers
+    vi: đồng phân spin hạt nhân
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Einstein model
+    vi: mô hình Einstein
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Debye model
+    vi: mô hình Debye
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pair potential
+    vi: thế tương tác cặp
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: configurational integral
+    vi: tích phân cấu hình
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: pair distribution function
+    vi: hàm phân bố cặp
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: potential of mean force
+    vi: thế của lực trung bình
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: fluctuation
+    vi: thăng giáng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: ideal chain
+    vi: chuỗi lí tưởng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Jarzynski equality
+    vi: đẳng thức Jarzynski
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: Ising model
+    vi: mô hình Ising
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: lattice gas
+    vi: khí mạng
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: order parameter
+    vi: tham số trật tự
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: mean field
+    vi: trường trung bình
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: cooperativity
+    vi: tính hợp tác
+    home: P6
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: slag
     vi: xỉ
     home: F6

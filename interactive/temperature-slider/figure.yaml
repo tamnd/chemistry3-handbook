@@ -1,0 +1,41 @@
+# P6, chapter 2. Two ladders of single states in a store of the same temperature: one with equal steps and one with the levels 0, 1
+# and 3. Above the seventh level the left ladder is not drawn. The still picture is figs/P6/p6-02-temperature-slider.py.
+inputs:
+  - key: kt
+    label: {en: "kT in steps", vi: "kT tính theo bậc"}
+    min: 0.1
+    max: 5
+    step: 0.1
+    start: 1
+readout:
+  - key: low
+    label: {en: "On the lowest level, equal steps", vi: "Ở mức thấp nhất, bậc bằng nhau"}
+    unit: "%"
+    digits: 1
+  - key: gap
+    label: {en: "On the lowest level, levels 0, 1 and 3", vi: "Ở mức thấp nhất, các mức 0, 1 và 3"}
+    unit: "%"
+    digits: 1
+  - key: top
+    label: {en: "On the level 3 of the right ladder", vi: "Ở mức 3 của thang bên phải"}
+    unit: "%"
+    digits: 1
+say:
+  cold:
+    en: "Cold: at least nine of ten molecules sit on the lowest level, on both ladders."
+    vi: "Lạnh: ít nhất chín trong mười phân tử nằm ở mức thấp nhất, trên cả hai thang."
+  warm:
+    en: "Each unit of energy costs the same share on both ladders. The higher level is always the emptier one."
+    vi: "Trên cả hai thang, mỗi đơn vị năng lượng làm mất cùng một phần. Mức cao hơn luôn ít phân tử hơn."
+  hot:
+    en: "Hot: the levels become more and more alike. The lowest one is still the fullest."
+    vi: "Nóng: các mức ngày càng giống nhau. Mức thấp nhất vẫn đông nhất."
+checks:
+  - in: {kt: 0.1}
+    out: {low: 99.99546000702375, gap: 99.99546021312041, top: 9.357198152700393e-12, say: cold}
+  - in: {kt: 1}
+    out: {low: 63.212055882855765, gap: 70.53845126982412, top: 3.5119026959339728, say: warm}
+  - in: {kt: 3}
+    out: {low: 28.34686894262107, gap: 47.97518911101, top: 17.649085760252625, say: hot}
+  - in: {kt: 5}
+    out: {low: 18.12692469220182, gap: 42.23789211012717, top: 23.180646674121864, say: hot}
