@@ -84,7 +84,7 @@ Our errors, prediction minus paper, for a size of 0.50 nm. Each dot is one of th
 
 ## What makes a millivolt? {#sec:nst-budget}
 
-::: figure fig:nst-budget-of-a-millivolt {fig=p7-05-budget-of-a-millivolt width=0.92}
+::: figure fig:nst-budget-of-a-millivolt {fig=p7-05-budget-of-a-millivolt width=1}
 How much of a mistake is worth one millivolt in this cell, at 0.01 mol/kg and 25 °C. The bars show the error in mV for a usual slip in each input. Computed.
 :::
 
@@ -129,7 +129,7 @@ The cell is copper in its ions and zinc in its ions, with a bridge. Only the rat
 
 :::
 
-::: figure fig:nst-seven-ratios {fig=p7-05-seven-ratios width=0.92}
+::: figure fig:nst-seven-ratios {fig=p7-05-seven-ratios width=1}
 What the law expects for copper and zinc at 25 °C. The slope is $-29.6$ mV for each factor of ten, half of that for one electron. The points are computed from Gibbs energies [@wagman1968]. They are not measured.
 :::
 

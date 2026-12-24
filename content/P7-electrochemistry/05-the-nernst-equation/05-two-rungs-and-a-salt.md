@@ -51,7 +51,7 @@ How much silver iodide dissolves in clean water?
 
 Fifty-one ions in a microlitre, and the electrode still has a sharp potential? Here you must be careful. No traffic of 51 ions could hold a metal at rest against dirt and a meter. The coat does the work. An atom of silver at the surface meets an iodide ion, and a unit of the salt grows or goes. The iodide ions are plenty. For the law it makes no difference which way the traffic takes, because at rest only the sums count.
 
-::: figure fig:nst-check-which-product {fig=p7-05-check-which-product width=0.92}
+::: figure fig:nst-check-which-product {fig=p7-05-check-which-product width=1}
 For question 1. A silver strip in 1 mL of a solution of chloride or iodide, 0.01 mol/L each, while silver nitrate drips in. The potential of the strip against the silver nitrate that was added. Computed without clouds.
 :::
 
@@ -69,7 +69,7 @@ $\ce{Ag+ + Fe^2+ <=> Ag + Fe^3+}$, with 0.7993 V for silver and 0.7697 V for iro
 *Below that* the reaction runs the other way. With 0.01 mol/L of silver ions the strip is at 0.681 V. Now $\ce{Fe^3+}$ takes electrons from the metal, and silver dissolves.
 :::
 
-::: figure fig:nst-ladder-that-moves {fig=p7-05-ladder-that-moves width=0.92}
+::: figure fig:nst-ladder-that-moves {fig=p7-05-ladder-that-moves width=1}
 The rung of silver sinks when its ions get rare, and the rung of the irons stays where their ratio holds it. At a silver activity of 0.32 the order changes. Computed from the law.
 :::
 
@@ -90,7 +90,7 @@ $\ce{Fe^3+}$ and $\ce{Fe^2+}$ stand in a solution with $I_m = 0.010$ mol/kg. How
 *With a size of 0.50 nm.* $25.693\times5\times(-0.1009) = \qty{-13.0}{mV}$.
 :::
 
-::: figure fig:nst-formal-shift {fig=p7-05-formal-shift width=0.92}
+::: figure fig:nst-formal-shift {fig=p7-05-formal-shift width=1}
 How far the cloud moves the formal potential of the irons and of silver ions. Dashed: the limiting law. Full: a size of 0.50 nm. Computed for 25 °C.
 :::
 

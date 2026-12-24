@@ -54,7 +54,7 @@ Three ways gave 222.31 to 222.34 mV. So is the last digit safe? No. These ways s
 
 A better question is what *other people* find. The paper has a list of four other values: 222.46, 222.30, 222.54 and 222.39 mV [@bates1954]. The first three come from *one* set of readings, as you saw in Volume P2. Three groups drew their own ways to zero through the same voltages and ended 0.24 mV apart. The meter was not the trouble. The way to the edge was.
 
-::: figure fig:nst-five-values {fig=p7-05-five-values width=0.92}
+::: figure fig:nst-five-values {fig=p7-05-five-values width=1}
 Five values for the same standard potential at 25 °C. The three open squares come from the same readings, calculated by three groups. The bar has the length of the mean difference between two measurements of one cell, 0.18 mV. Data from [@bates1954].
 :::
 
@@ -62,7 +62,7 @@ There is a quiet choice in it, too. These authors counted hydrogen in atmosphere
 
 Which row of the table is best for a measurement of $E^\circ$? The thinnest, you may think, for there the theory is best. But thin acid has a trouble of its own. Suppose the water holds $2\times10^{-6}$ mol/kg of a foreign acid. In a row of 0.1 mol/kg nobody notices it. At 0.0005 mol/kg it is 0.4 percent of all acid, and it costs 0.21 mV.
 
-::: figure fig:nst-where-to-measure {fig=p7-05-where-to-measure width=0.92}
+::: figure fig:nst-where-to-measure {fig=p7-05-where-to-measure width=1}
 Two errors of $E^\circ$ against the molality. Falling line: an unknown trace of acid, $2\times10^{-6}$ mol/kg (an invented case). Rising line: a size that we know only to ±0.1 nm. Where they cross you get the best single cell. Computed for 25 °C.
 :::
 
@@ -92,7 +92,7 @@ The whole column at 25 °C is 0.966, 0.952, 0.929, 0.905, 0.876, 0.831, 0.814 an
 
 And the other temperatures? The cell answers for them too, and here the answer is new.
 
-::: figure fig:nst-gamma-with-warmth {fig=p7-05-gamma-with-warmth width=0.92}
+::: figure fig:nst-gamma-with-warmth {fig=p7-05-gamma-with-warmth width=1}
 The activity coefficient of hydrochloric acid at 0.1 mol/kg, from the voltages at eleven temperatures. Dots: from the cell. Line: the law with a size of 0.50 nm. Data from [@bates1954].
 :::
 

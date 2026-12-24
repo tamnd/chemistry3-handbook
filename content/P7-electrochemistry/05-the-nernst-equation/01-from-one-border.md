@@ -59,7 +59,7 @@ In a platinum wire no platinum ion crosses. If the water has $\ce{Fe^2+}$ and $\
 $$ \tilde\mu(\ce{Fe^3+}) + \tilde\mu_\mathrm{e} = \tilde\mu(\ce{Fe^2+}). $$
 Each iron brings its own $RT\ln a$, and they stand on opposite sides. So the *ratio* comes under the logarithm.
 
-You can do this for each half reaction. Write it so that it takes electrons, $\text{ox} + z\,\ce{e-} \ce{->} \text{red}$, and put all activities of the right side over those of the left side.
+You can do this for each half reaction. Write it so that it takes electrons, $\text{ox} + z\,\ce{e-} \rightarrow \text{red}$, and put all activities of the right side over those of the left side.
 
 ::: law law:nst-one-electrode (The law of Nernst for one electrode) {evidence=lab:nst-within-a-millivolt lean="none: a law of nature; the derivation starts from equal electrochemical potentials"}
 An electrode at rest, at which one half reaction with $z$ electrons can run both ways, has the potential
@@ -79,7 +79,7 @@ Four borders and who crosses them. The law is the same in each row. What stands 
 *Platinum with hydrogen of 1 bar at pH 7.* $0 + 0.0592 \times (-7) = \qty{-0.414}{V}$. "Zero volts for hydrogen" belongs to pH 0.
 :::
 
-::: figure fig:nst-check-sign {fig=p7-05-check-sign width=0.92}
+::: figure fig:nst-check-sign {fig=p7-05-check-sign width=1}
 For question 1. Four lines for the potential of an electrode against the logarithm of one activity. All other activities are one.
 :::
 

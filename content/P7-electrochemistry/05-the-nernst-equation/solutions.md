@@ -22,7 +22,7 @@ title: Solutions
 1. A falls by 118 mV for each factor of ten: both electrodes push the same way. B rises by 30 mV: only copper ions change.
 2. C, the level line. Each $\ce{H+}$ that the hydrogen gives, the oxygen takes, so the acid cancels.
 3. By $-51.39\times\ln1.01 = \qty{-0.51}{mV}$. This is ten times the error of our prediction.
-4. No. With 0.40 or 0.60 nm the prediction moves by only 0.15 mV. And $a$ is a number of a model. It swallows everything that points in a smooth liquid do not have.
+4. No. With 0.40 or 0.60 nm the prediction moves by only 0.15 mV. And $a$ belongs to a model. It swallows everything that points in a smooth liquid do not have.
 :::
 
 ::: answer chk:the-step-in-reverse

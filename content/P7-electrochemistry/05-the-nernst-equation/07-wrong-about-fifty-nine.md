@@ -38,4 +38,4 @@ For the acid cell of this chapter nobody minds, because its meter takes nearly n
 
 "$\ln$ or $\lg$, it does not matter." It is a factor of 2.3. The 25.7 belongs to $\ln$, and the 59.2 belongs to $\lg$. If your voltage is wrong by 2.3, you know where to look.
 
-"A concentration of zero gives an endless voltage." On paper it does. In a real glass there is always some of the ion, from the metal itself or from dirt. Or another half reaction takes over. A meter that runs to a very strange number says that nobody holds the electrode.
+"A concentration of zero gives an endless voltage." On paper it does. In a real glass there is always some of the ion, from the metal itself or from dirt. Or another half reaction takes over. A meter that runs to a strange number says that nobody holds the electrode.

@@ -83,7 +83,7 @@ One line of the table deserves a second look. The limiting law is wrong on the o
 
 Now play it for the whole page. The top row gives one voltage for each temperature. Put it into @eq:nst-common-cell, and $E^\circ$ is the only unknown. Then the same line gives the other seven rows. The constants of the cloud come from the permittivity and the density of clean water at each temperature [@iapws2011]. @lab:nst-within-a-millivolt lets you do some of it by hand.
 
-::: figure fig:nst-choose-the-size {fig=p7-05-choose-the-size width=0.92}
+::: figure fig:nst-choose-the-size {fig=p7-05-choose-the-size width=1}
 How many of the 77 hidden voltages come within 1 mV, for each size of the ions. Zero is the limiting law. With 0.50 nm it is 76. From 0.55 to 0.60 nm it is all of them. Computed from [@bates1954].
 :::
 
@@ -93,7 +93,7 @@ So 88 voltages are 11 voltages, one law and some facts about water. That is what
 
 And again the honest line: the authors smoothed the page. They fitted each temperature with a law of the cloud, and printed the smooth values [@bates1954]. A page with raw readings would be rougher. Cells that they measured twice differed by 0.18 mV in the mean, and that is less than the millivolt we asked for.
 
-::: figure fig:nst-check-how-steep {fig=p7-05-check-how-steep width=0.92}
+::: figure fig:nst-check-how-steep {fig=p7-05-check-how-steep width=1}
 For questions 1 and 2. The voltage of four cells against the logarithm of the concentration of one solution. The heights are shifted so that the lines do not cross. No clouds. Computed from the law.
 :::
 

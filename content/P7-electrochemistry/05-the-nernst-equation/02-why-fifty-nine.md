@@ -45,7 +45,7 @@ The size of 0.50 nm matters little here. With 0.40 or 0.60 nm the values at 25 Â
 
 For copper ions the factor is only half as large, 29.6 mV. Why less for the ion that has *more* charge? Because the volts have to make up for the same 5.7 kJ/mol. An ion with two charges feels each volt twice, so half the volts are enough.
 
-::: figure fig:nst-one-or-two {fig=p7-05-one-or-two width=0.92}
+::: figure fig:nst-one-or-two {fig=p7-05-one-or-two width=1}
 Two metals in their ions, against the logarithm of the activity. For silver a factor of ten is worth 59.2 mV, and for copper 29.6 mV. Computed from the law, with 0.799 V and 0.340 V.
 :::
 
