@@ -6,6 +6,6 @@ sims: [both-ways, mixture]
 data: [larson-dodge-1923]
 sources: [wagman1968, nernst1904, atkinson2004, hevesy1944, iapws1992, nistgeometry2022, hinshelwood1929, vanthoff1896, iupac2026, larson1923, haber1920, nobel1918, epa1995, ritchie2017, hackling1985, rayleigh1904, javner2024]
 source: content/P2-general-chemistry-reactions-and-energy/05-how-far/chapter.yaml
-source_hash: 5854afa3
+source_hash: 75cfcbcb
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -6,6 +6,6 @@ sims: [busy-enzymes]
 data: [michaelis-menten-1913]
 sources: [herberth2021, petersson2026, lin1991, dolhun2012, milek2018, martins2019, wagman1968, berzelius1836, hinshelwood1929, haldane1930, alsaleh2025, wolfenden2008, johnson2011, putnam2000, anwar2024, switala2002, lee2025, aoyama2024, ertl2007, suvarna2025, epacars2026, epaco2026, efsa2026bromelain, lamichhane2018, popova2018, ostwald1909, poisoncontrol2026, poisoncontrolbattery2026, kasilo1991, atkins2016, flowers2019]
 source: content/P2-general-chemistry-reactions-and-energy/07-the-way-over-the-hill/chapter.yaml
-source_hash: d9328227
+source_hash: 606cec2d
 translator: agent:vi-2026-12
 reviewed_by: ""

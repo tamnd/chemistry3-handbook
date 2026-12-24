@@ -6,6 +6,6 @@ sims: [two-blocks]
 data: [iapws-ice-water]
 sources: [wagman1968, feistel2006, giauque1936, iapws2009, iapws1992, cox1989, stern1969, emley1913, bennett2007, lambert2002, turanyi2013, clausius1867, sharp2015, berthelot1879, gibbs1906, erans2016, lieb1967, poisoncontrol2026, pubchem2026, poisoncontrolbattery2026]
 source: content/P2-general-chemistry-reactions-and-energy/04-why-does-anything-happen/chapter.yaml
-source_hash: bf63465c
+source_hash: 41a484c7
 translator: agent:vi-2026-12
 reviewed_by: ""
