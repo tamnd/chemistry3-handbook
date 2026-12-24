@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure e2-05-problem-two-stations from figs/E2/e2-05-street.py, function stations; fig:smg-problem-two -->
-<metadata id="m3-figure">{"name": "e2-05-problem-two-stations", "source": "figs/E2/e2-05-street.py", "function": "stations", "labels": ["fig:smg-problem-two"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "Ozone over the mean day of July 2024. The line of Los Angeles rises from 13 ppb at 6 h to 59 at 13 h. The line of Riverside rises from about 20 ppb to 94 at 13 h and stays above the other one through the whole day."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-problem-two-stations", "source": "figs/E2/e2-05-street.py", "function": "stations", "labels": ["fig:smg-problem-two"], "sha256": "92ad3abaeb6eacd7eaf1b35db7366bb24051263d0abd5049e78cbcb4cb901b70", "kind": "graph", "alt": "Ozone over the mean day of July 2024. The line of Los Angeles rises from 13 ppb at 6 h to 59 at 13 h. The line of Riverside rises from about 20 ppb to 94 at 13 h and stays above the other one through the whole day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

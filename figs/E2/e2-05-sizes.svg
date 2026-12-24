@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.7pt" height="190.96pt" viewBox="0 0 352.7 190.96">
 <!-- figure e2-05-sizes from figs/E2/e2-05-pictures.py, function sizes; fig:smg-sizes -->
-<metadata id="m3-figure">{"name": "e2-05-sizes", "source": "figs/E2/e2-05-pictures.py", "function": "sizes", "labels": ["fig:smg-sizes"], "sha256": "739139a0b6cd8d7a3d72b49be5449f5cf47f8a2e81778bc8a7d77f8ab60d4d6f", "kind": "drawing", "alt": "To one scale: at the left the edge of a hair, so wide that it goes far out of the picture. Beside it a grain of 10 micrometres, about as large as a coin in the picture, a grain of 2.5 micrometres, a quarter as wide, and seven grains of 0.3 micrometres, which are small dots. Below a bar of 10 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-sizes", "source": "figs/E2/e2-05-pictures.py", "function": "sizes", "labels": ["fig:smg-sizes"], "sha256": "3ec44a46f61a91887662df274700868985c6c964bdaad04dba01cae7315c7fa1", "kind": "drawing", "alt": "To one scale: at the left the edge of a hair, so wide that it goes far out of the picture. Beside it a grain of 10 micrometres, about as large as a coin in the picture, a grain of 2.5 micrometres, a quarter as wide, and seven grains of 0.3 micrometres, which are small dots. Below a bar of 10 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

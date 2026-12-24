@@ -40,7 +40,7 @@ This is the hard question of every such study, and there are three answers to it
 *You can wait until the air changes.* This is the best one, because the town stays and its air is another. In the 1980s and 1990s the air of the six cities got better, more in some and less in others (@fig:smg-better). Where the dust fell by 10 µg/m³ more, the death rate came out at 0.73 of what it would have been, with a range of 0.57 to 0.95 [@laden2006].
 
 ::: figure fig:smg-better {fig=e2-05-air-got-better width=1}
-The same six cities, before and after. Each arrow begins at the values of 1974 to 1989 and ends at those of 1990 to 1998. In four of the five towns beside Portage the dust fell, and the death rate against Portage fell with it. Topeka does not fit: a little more dust, and no higher rate. The bars of @fig:smg-six-cities would hold here too; we left them out so that the arrows can be seen. Measured [@laden2006].
+The same six cities, before and after. Each arrow begins at the values of 1974 to 1989 and ends at those of 1990 to 1998. In four of the five towns beside Portage the dust fell, and the death rate against Portage fell with it. Topeka does not fit: a little more dust, and no higher rate. The ranges are as wide here as in @fig:smg-six-cities; we left them out so that the arrows can be seen. Measured [@laden2006].
 :::
 
 The same was done with whole regions. In 51 areas of the United States the fine dust fell from 20.64 to 14.07 µg/m³ between about 1980 and 2000. In the same time the mean life there grew from 74.34 to 77.08 years. How much of it is the air? The areas whose dust fell most gained more than the others: 0.61 ± 0.20 years for 10 µg/m³ less [@pope2009].

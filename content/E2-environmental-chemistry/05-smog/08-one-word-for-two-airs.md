@@ -36,7 +36,7 @@ You see haze, and you do not see ozone. A blue summer noon with 80 ppb of it loo
 
 | Question | Measured | Calculated | Still argued about |
 | --- | --- | --- | --- |
-| How many died of the fog of 1952? | the deaths of each day: 915 on 8 December, and 296 a day before | 4000 to 12,000 more than usual | how long after the fog one must count |
+| How many died of the fog of 1952? | the deaths of each day: 915 on 8 December, and 296 a day before | 4000 to 12,000 more than usual; the 3300 of @sec:smg-five-days stop on 15 December | how long after the fog one must count |
 | What does a lid do? | 34 µg/m³ of fine dust with a lid and 4 without, in one city within five days | a lid at half the height doubles the concentration | |
 | Where does the ozone of a street come from? | NO in the morning, ozone at noon | the ring of three reactions holds some tens of ppb; it needs fumes for more | |
 | Does fine dust shorten lives? | higher death rates in dustier towns, for people with the same age and smoking | 1.08 times the rate for 10 µg/m³, with a range of 1.06 to 1.09 | how large the effect is |
@@ -46,7 +46,7 @@ You see haze, and you do not see ozone. A blue summer noon with 80 ppb of it loo
 
 One side says: we cannot tell them apart. In 2019 the environmental agency of the United States went through the studies. It found no source and no part of the dust that is linked to harm more firmly than the mass itself [@rappazzo2021].
 
-The other side says: look closer. In the daily deaths of 210 places in 16 countries, a dust with more ammonium in it went with a larger risk, and a dust with more nitrate with a smaller one [@masselot2022]. Among 13.6 million old people in the southeast of the United States the link was weakest for soil and strongest for black carbon, a part of soot [@wangyifan2022].
+The other side says: look closer. In the daily deaths of 210 places in 16 countries, a dust with more ammonium in it went with a larger risk, and a dust with more nitrate with a smaller one [@masselot2022]. Among 13.6 million old people in the southeast of the United States the link was weakest for soil and strongest for black carbon, a part of soot [@wangyifan2022]. But this study compares a place with little of a part to a place with much of it. That step is not one microgram, and it differs from part to part.
 
 Why is this so hard to settle? Because the parts come together. Where there is much traffic, there is soot, and nitrate, and noise, and little money. A study that sees all of them on the same street cannot easily say which one did it. And much hangs on the answer. If it is the soot, one must go after diesel motors. If it is the salts, one must talk to farmers about ammonia.
 

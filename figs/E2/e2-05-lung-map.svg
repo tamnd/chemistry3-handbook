@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-05-lung-map from figs/E2/e2-05-pictures.py, function lung; fig:smg-lung -->
-<metadata id="m3-figure">{"name": "e2-05-lung-map", "source": "figs/E2/e2-05-pictures.py", "function": "lung", "labels": ["fig:smg-lung"], "sha256": "739139a0b6cd8d7a3d72b49be5449f5cf47f8a2e81778bc8a7d77f8ab60d4d6f", "kind": "drawing", "alt": "Left a map of the way of the breath: nose, throat, windpipe and two lungs with tubes that fork seven times. Right three arrows that go down beside it. The one for 10 micrometres is wide at the nose and very thin where it ends deep in the lung. The one for 2.5 micrometres stays wider. The one for finer grains stays nearly as wide as it began. Below stands: some may even get into the blood."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-lung-map", "source": "figs/E2/e2-05-pictures.py", "function": "lung", "labels": ["fig:smg-lung"], "sha256": "3ec44a46f61a91887662df274700868985c6c964bdaad04dba01cae7315c7fa1", "kind": "drawing", "alt": "Left a map of the way of the breath: nose, throat, windpipe and two lungs with tubes that fork seven times. Right three arrows that go down beside it. The one for 10 micrometres is wide at the nose and very thin where it ends deep in the lung. The one for 2.5 micrometres stays wider. The one for finer grains stays nearly as wide as it began. Below stands: some may even get into the blood."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

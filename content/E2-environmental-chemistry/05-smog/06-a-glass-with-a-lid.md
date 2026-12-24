@@ -19,14 +19,14 @@ This is a model with a kitchen colour. There is no smoke in it and no flame. It 
 - **An adult** cuts the cabbage and takes the warm water from the tap. For the juice it is never hotter than 50 °C, and for the glasses never hotter than 40 °C. No kettle and no stove.
 - **Wear:** safety glasses, everybody at the table, because coloured water can splash. Wear an old shirt, too. The juice stains cloth. Put a tray or an old towel under the glasses.
 - **Only cabbage juice and tap water.** No other substance goes into a glass, and no cleaning product stands on the table.
-- **Not for drinking.** Write NOT A DRINK on both glasses, and nobody tastes the water. Wash the glasses, the jug and the spoon with soap before they go back to the kitchen.
+- **Not for drinking.** Write NOT A DRINK on both glasses and on the vessel with the juice, and nobody tastes the water. Wash the glasses, the jug and the spoon with soap before they go back to the kitchen.
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **A broken glass:** an adult picks up the pieces, with shoes on and with a thick cloth. Tall clear plastic cups are the better choice, because wet hands drop things.
 - **The thermometer:** one without mercury. Many have a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign.
 - **In an eye:** rinse with running water, and take out contact lenses. Call the poison centre while you rinse.
 - **Throw away:** the coloured water goes into the sink. The cabbage goes to the food waste.
-- **If something goes wrong, call the poison centre.** If somebody cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
+- **If something goes wrong, call the poison centre.** If somebody chokes, cannot breathe, has a seizure or cannot be awakened, call the emergency number at once. Write both numbers here before you start: ______ and ______
 
 :::
 

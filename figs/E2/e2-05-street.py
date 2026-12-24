@@ -18,6 +18,7 @@ from _e2_05 import (
     mean_day,
     np,
     page,
+    street,
     tint,
     words,
 )
@@ -75,20 +76,31 @@ def ratio(c):
         p.text(u + du, v + dv, f"{h} h", O3, pos=pos, size=FINE)
 
 
+def morning(name, weekdays):
+    """Ozone and nitrogen dioxide from 6 to 10 h, in the hours that have both: the mean of the days."""
+    when, v = street(name)
+    days = {}
+    for t, o, n in zip(when, v["O3_ppb"], v["NO2_ppb"], strict=True):
+        if t.month in SUMMER and t.weekday() in weekdays and 6 <= t.hour < 10 and not np.isnan(o + n):
+            days.setdefault(t.date(), []).append((o, n))
+    return np.mean([np.mean(d, axis=0) for d in days.values()], axis=0)
+
+
 @figure("e2-05-sunday", size=(FULL, 3.3), kind="graph",
-        alt="Left, two stacked columns for the morning from 6 to 10 h in Los Angeles. Tuesday to Friday: 19.3 ppb of ozone and 19.4 of nitrogen dioxide, together 38.7. Sunday: 28.4 and 10.6, together 39.0. Right, ozone over the day. In Los Angeles the two lines meet at 13 h near 60 ppb, and Sunday is higher in the morning. In Riverside Sunday reaches 71 and the working days 90 ppb.")
+        alt="Left, two stacked columns for the morning from 6 to 10 h in Los Angeles. Tuesday to Friday: 19.3 ppb of ozone and 18.4 of nitrogen dioxide, together 37.7. Sunday: 28.4 and 10.7, together 39.0. Right, ozone over the day. In Los Angeles the two lines meet at 13 h near 60 ppb, and Sunday is higher in the morning. In Riverside Sunday reaches 71 and the working days 90 ppb.")
 def sunday(c):
     page(c, FULL, 3.3)
     p = Plot(c, (1.25, 1.1, 4.7, 6.6), (0, 2), (0, 45))
     p.axes((), (0, 10, 20, 30, 40), "", "ppb")
     words(c, 2.97, 7.85, r"\textbf{Los Angeles}")
     words(c, 2.97, 7.42, "6 to 10 h")
-    for k, (o, n, said) in enumerate(((19.3, 19.4, "Tuesday to"), (28.4, 10.6, "Sunday"))):
+    for k, (days, said) in enumerate((((1, 2, 3, 4), "Tuesday to"), ((6,), "Sunday"))):
+        o, n = morning(LA, days)
         a, b = 0.22 + k, 0.82 + k
         c.polygon([p.at(a, 0), p.at(b, 0), p.at(b, o), p.at(a, o)], fill=tint(O3, 0.62), color=O3, width=1.0)
         c.polygon([p.at(a, o), p.at(b, o), p.at(b, o + n), p.at(a, o + n)], fill=tint(NO2, 0.62), color=NO2, width=1.0)
-        p.text((a + b) / 2, o / 2, f"{o}", O3, size=FINE)
-        p.text((a + b) / 2, o + n / 2, f"{n}", NO2, size=FINE)
+        p.text((a + b) / 2, o / 2, f"{o:.1f}", O3, size=FINE)
+        p.text((a + b) / 2, o + n / 2, f"{n:.1f}", NO2, size=FINE)
         p.text((a + b) / 2, o + n + 2.2, f"{o + n:.1f}", size=FINE)
         words(c, p.at((a + b) / 2, 0)[0], 0.8, said, size=FINE)
     words(c, p.at(0.52, 0)[0], 0.42, "Friday", size=FINE)

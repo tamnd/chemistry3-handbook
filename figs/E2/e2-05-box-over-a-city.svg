@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure e2-05-box-over-a-city from figs/E2/e2-05-pictures.py, function box; fig:smg-box -->
-<metadata id="m3-figure">{"name": "e2-05-box-over-a-city", "source": "figs/E2/e2-05-pictures.py", "function": "box", "labels": ["fig:smg-box"], "sha256": "739139a0b6cd8d7a3d72b49be5449f5cf47f8a2e81778bc8a7d77f8ab60d4d6f", "kind": "drawing", "alt": "A long box over a city. A dashed line at 1000 metres and a full line at 200 metres are two places of the lid. Clean air blows in from the left with 2 metres in a second. Smoke rises from the ground, 1 microgram from each square metre in a second. Brown air goes out on the right. The city is 20 kilometres long. At the right stands: lid at 1000 metres, 10 micrograms in a cubic metre; lid at 200 metres, 50."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-box-over-a-city", "source": "figs/E2/e2-05-pictures.py", "function": "box", "labels": ["fig:smg-box"], "sha256": "3ec44a46f61a91887662df274700868985c6c964bdaad04dba01cae7315c7fa1", "kind": "drawing", "alt": "A long box over a city. A dashed line at 1000 metres and a full line at 200 metres are two places of the lid. Clean air blows in from the left with 2 metres in a second. Smoke rises from the ground, 1 microgram from each square metre in a second. Brown air goes out on the right. The city is 20 kilometres long. At the right stands: lid at 1000 metres, 10 micrograms in a cubic metre; lid at 200 metres, 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

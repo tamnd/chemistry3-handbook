@@ -55,7 +55,7 @@ You have seen one way already. Sulfur dioxide becomes sulfuric acid in a drop. T
 $$ \ce{NH3(g) + HNO3(g) <=> NH4NO3(s)}. $$ {#eq:smg-salt}
 
 ::: figure fig:smg-gases-dust {fig=e2-05-gases-become-dust width=1}
-Two gases become a grain. Above, the molecules: ammonia takes a proton from nitric acid, and two ions are there. Below, many ions sit together in one grain of salt, with some water. This happens in cold air by itself, and nobody blew out any dust. A drawing with models.
+Two gases become a grain. Above, the molecules: ammonia takes a proton from nitric acid, and two ions are there. The red arrow shows the way of the proton, not of electrons. Below, many ions sit together in one grain of salt, with some water. This happens in cold air by itself, and nobody blew out any dust. A drawing with models.
 :::
 
 Look at the double arrow. In warm air the grain falls back into its two gases. In the cold the salt is favoured. That is one reason why this dust belongs to winter. Under the winter lids of the valleys in northern Utah 70 to 80 percent of the fine dust is this salt, by mass [@mcduffie2019].
@@ -67,7 +67,7 @@ A guess first: in the same air there were 87 ppb of nitrogen oxides, NO and $\ce
 
 The sum. A cubic metre of this air holds $88{,}300/(8.314\times 268.15) = 39.6$ mol. One ppb of it is $3.96\times 10^{-8}$ mol, and as ammonium nitrate, with 80.0 g/mol, this is 3.17 µg. The salt is $0.75\times 34 = 25.5$ µg/m³. So $25.5/3.17 = 8$ ppb of nitric acid went into the dust.
 
-*What this means:* 8 ppb of a gas, in air that still has 87 ppb of the gases from which it is made, give four times the dust of a mean day. A broom does not help against such dust. One must look at the gases.
+*What this means:* 8 ppb of a gas, in air that still has 87 ppb of the gases from which it is made, give more than three times the dust of a mean day. A broom does not help against such dust. One must look at the gases.
 :::
 
 How fast does it go? In these valleys the dust under a lid grows by 6 to 10 µg/m³ from one day to the next, until it stops growing after about six days [@mcduffie2019]. Our eight days had a slower rise, 3.8. And by a model for these valleys, half of the acid or more is made at night, high under the lid, where nitrogen dioxide and ozone meet in the dark [@mcduffie2019]. Smog does not sleep.

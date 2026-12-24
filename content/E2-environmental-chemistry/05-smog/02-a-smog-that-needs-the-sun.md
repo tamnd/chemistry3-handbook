@@ -49,7 +49,7 @@ Read it as a story in three acts.
 
 *Before sunrise* the city wakes up. Motors run, and out of them comes mostly nitrogen monoxide, NO. In the heat of a motor the nitrogen and the oxygen of the air have joined, a little of each. There is hardly any ozone.
 
-*In the morning* NO goes down, although the traffic goes on. Now the brown gas is there, nitrogen dioxide, $\ce{NO2}$. It gives the haze a part of its colour.
+*In the morning* NO goes down, although the traffic goes on. Now the brown gas is there, nitrogen dioxide, $\ce{NO2}$. It gives the haze a part of its colour, and much of it irritates the airways [@epano22026].
 
 *Around noon* both are nearly gone, and ozone has its hill. It comes when the sun is high, and it does not come from the street. Something took NO and $\ce{NO2}$ and light, and made ozone. What that is, you find out in the next section.
 

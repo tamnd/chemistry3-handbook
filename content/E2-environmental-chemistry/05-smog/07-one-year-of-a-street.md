@@ -51,7 +51,7 @@ The street of the lab in December and in July, both with the same scale. In Dece
 
 *The mean hides the lid.* The eight days have a mean of 27.3 µg/m³. The other 23 days have 8.0, and this is less than in July. So December is not a dusty month. It is a clean month with a lid on some days.
 
-**What the data rule out.** "Bad air is a thing of the winter," and "bad air is a thing of the summer." In this street the mean over eight hours was above 70 ppb of ozone on twelve days of 2024, one in June, seven in July and four in August. And 17 days had more than 20 µg/m³ of fine dust. Fourteen of them were from December to March, one was in July and two were in September. For these three the table gives no reason.
+**What the data rule out.** "Bad air is a thing of the winter," and "bad air is a thing of the summer." In this street the mean over eight hours was above 70 ppb of ozone on twelve days of 2024, one in June, seven in July and four in August. And 17 days had more than 20 µg/m³ of fine dust. Fourteen of them were from December to March, one was in July and two were in September. For the dust of July the station gives a reason of its own: it marked 20 days of this month as "wildfire". So some dust of this street comes neither from a chimney nor from a car. It is smoke of burning forests, and the mean of 11.4 µg/m³ in July has it inside.
 
 **What they do not tell.** They do not say where the gases came from. They say nothing about the next street, or about what one person breathed who sat indoors most of the day. They do not even say whether 2024 was a good or a bad year, because one year is one year (@sec:ozn-one-year).
 

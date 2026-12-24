@@ -489,7 +489,7 @@ def error(c):
 
 # ------------------------------------------------------------------------------------------------ the summary
 @figure("e2-05-summary-smog", size=(FULL, 3.6), kind="drawing",
-        alt="A table of three columns: winter smog, summer smog and the fine dust of both. Source: coal fires; cars and other exhaust; soot, and gases. Weather: cold, a lid for days; sun, a lid. Reaction: sulfur dioxide becomes sulfuric acid in a drop; light, nitrogen dioxide and fumes make ozone; ammonia and nitric acid make a salt. Bad hour: the morning; after noon; the last days under a lid. One number each: 4000 to 12,000 deaths in London in 1952; 60 ppb of ozone at 13 h in Los Angeles; 1.08 times the death rate for 10 micrograms more.")
+        alt="A table of three columns: winter smog, summer smog and the fine dust of both. Source: coal fires; cars and other exhaust; soot, and gases. Weather: cold, a lid for days; sun, a lid. Reaction: sulfur dioxide becomes sulfuric acid in a drop; light, nitrogen dioxide and fumes make ozone; ammonia and nitric acid make a salt. Bad hour: day and night; after noon; the last days under a lid. One number each: 4000 to 12,000 deaths in London in 1952; 60 ppb of ozone at 13 h in Los Angeles; 1.08 times the death rate for 10 micrograms more.")
 def summary(c):
     page(c, FULL, 3.6)
     left, w, gap = 1.75, 3.75, 0.14
@@ -497,7 +497,7 @@ def summary(c):
     said = ((("coal fires", ""), ("exhaust", "of cars and others"), ("soot, and gases", "of both smogs")),
             (("cold, no wind,", "a lid"), ("bright sun,", "a lid"), ("a lid for days,", "above all in the cold")),
             ((r"$\mathrm{SO_2 \rightarrow H_2SO_4}$", "in a drop of fog"), (r"$\mathrm{NO_2}$, fumes, light", r"$\rightarrow$ ozone"), (r"$\mathrm{NH_3 + HNO_3}$", r"$\rightarrow$ a grain of salt")),
-            (("the morning", ""), ("after noon", ""), ("no hour: it grows", "from day to day")),
+            (("day and night", ""), ("after noon", ""), ("no hour: it grows", "from day to day")),
             ((r"\textbf{4000 to 12,000}", "deaths, London 1952"), (r"\textbf{60 ppb}", "at 13 h, Los Angeles"), (r"\textbf{1.08 times}", "death rate, +10 µg/m$^3$")))
     ys = (6.05, 4.95, 3.75, 2.6, 1.25)
     for name, y in zip(("source", "weather", "reaction", "bad hour", "a number"), ys, strict=True):

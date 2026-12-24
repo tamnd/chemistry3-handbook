@@ -53,7 +53,7 @@ title: Answers
 
 ::: solution exr:smg-which-smog
 1. A has much NO and little ozone, B the reverse. In the winter the sun is low, there is little light, and the lid stays low until late. In July the ozone of B rises with the sun and has its hill after noon.
-2. On A the NO of the morning is gone at noon. On B the ozone is highest then, and early in the morning it is a small part of it. For a run the hour can matter more than the day.
+2. On A the NO of the morning is gone at noon. On B the ozone is highest then, and early in the morning it is a small part of it. For a run the hour can matter more than the day. The graph has gases only. In December look at the fine dust as well: under a lid it stays high at noon, too.
 3. After sunrise the ground gets warm, the box gets higher, and the exhaust is in more air. And fresh air from above brings ozone, which takes NO away.
 :::
 
@@ -121,13 +121,13 @@ Measured: 1, 3, 7. Calculated: 2, 4, 6. Still argued about: 5.
 :::
 
 ::: answer exr:smg-higher-chimneys
-1. The smoke now goes in above the lid, and the streets get better. None of the letters changed; the source moved out of the box. 2. It thins out as before. 3. Sulfuric acid, which comes down with the rain, far away. 4. A law about the amount that is given off, not about the height.
+1. The smoke now goes in above the lid, and the streets get better. The $q$ of the box is smaller; the $q$ of the factory is not. 2. It thins out as before. 3. Sulfuric acid, which comes down with the rain, far away. 4. A law about the amount that is given off, not about the height.
 :::
 
 ::: solution exr:smg-higher-chimneys
-1. The mouth of the chimney is at 200 m and the lid at 150 m. Now the lid protects the street from the smoke. The $q$ of the box is smaller, but the $q$ of the factory is not.
+1. The mouth of the chimney is at 200 m and the lid at 150 m. Now the lid protects the street from the smoke. So less goes into the box of the street, and its $q$ is smaller. The factory gives off as much as before.
 2. Without a lid the smoke spreads through the whole height. A higher source helps close to the chimney.
-3. More time in the air means more $\ce{SO2}$ that becomes acid before it comes down. It falls as rain and as fine dust on people who did not make it and could not vote about it. Chapter 8 is about this rain.
+3. More time in the air means more $\ce{SO2}$ that becomes acid before it comes down. It falls as rain and as fine dust on people who did not make it and could not vote about it. Chapter 7 is about this rain.
 4. For example: "No factory may give off more than so many kilograms of sulfur dioxide a day." This law takes $q$ and not the address.
 :::
 
@@ -187,7 +187,7 @@ What hides in $\ce{NO2}$ shows up in the sum. What the sum has more of was made,
 :::
 
 ::: answer exr:smg-two-stations
-1. LA 32.9, 58.9, 65.4, 56.0, 39.9; Riverside 37.4, 79.5, 96.8, 85.0, 61.2 ppb. 2. The difference is 34.4 ppb of ozone, and none of it is hidden. 3. 5.2 hours; at about 8 h.
+1. LA 32.9, 58.9, 65.4, 56.0, 39.9; Riverside 37.4, 79.5, 96.8, 85.0, 61.2 ppb. 2. Of the 34.4 ppb, 3 ppb hide in $\ce{NO2}$, and 31 ppb are something else. 3. 5.2 hours; at about 8 h.
 :::
 
 ::: solution exr:smg-two-stations

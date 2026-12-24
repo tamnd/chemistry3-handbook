@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-05-clock-of-a-summer-day from figs/E2/e2-05-street.py, function clock_day; fig:smg-clock -->
-<metadata id="m3-figure">{"name": "e2-05-clock-of-a-summer-day", "source": "figs/E2/e2-05-street.py", "function": "clock_day", "labels": ["fig:smg-clock"], "sha256": "bb843602df3bfb003846eea5a7ccd0830930ee44fff78ca6e88067411d2b5147", "kind": "graph", "alt": "The mean summer day in Los Angeles. NO is about 10 ppb from 5 to 7 in the morning and under 1 ppb from 14 h. Nitrogen dioxide is 17 ppb at 7 and falls to 5 in the afternoon. Ozone is 11 ppb at 5, 34 at 9, 60 at 13 and 46 at 17, and sinks at night."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-clock-of-a-summer-day", "source": "figs/E2/e2-05-street.py", "function": "clock_day", "labels": ["fig:smg-clock"], "sha256": "92ad3abaeb6eacd7eaf1b35db7366bb24051263d0abd5049e78cbcb4cb901b70", "kind": "graph", "alt": "The mean summer day in Los Angeles. NO is about 10 ppb from 5 to 7 in the morning and under 1 ppb from 14 h. Nitrogen dioxide is 17 ppb at 7 and falls to 5 in the afternoon. Ozone is 11 ppb at 5, 34 at 9, 60 at 13 and 46 at 17, and sinks at night."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

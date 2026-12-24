@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-05-ozone-in-the-suburb from figs/E2/e2-05-pictures.py, function suburb; fig:smg-suburb -->
-<metadata id="m3-figure">{"name": "e2-05-ozone-in-the-suburb", "source": "figs/E2/e2-05-pictures.py", "function": "suburb", "labels": ["fig:smg-suburb"], "sha256": "739139a0b6cd8d7a3d72b49be5449f5cf47f8a2e81778bc8a7d77f8ab60d4d6f", "kind": "drawing", "alt": "A strip of land from the sea on the left to the mountains on the right. Wind blows inland. Over Los Angeles many cars and houses stand under brown air with few red ozone dots. Over Riverside, behind it, stand few houses under many red dots. The numbers are 59 ppb over Los Angeles and 94 ppb over Riverside."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-ozone-in-the-suburb", "source": "figs/E2/e2-05-pictures.py", "function": "suburb", "labels": ["fig:smg-suburb"], "sha256": "3ec44a46f61a91887662df274700868985c6c964bdaad04dba01cae7315c7fa1", "kind": "drawing", "alt": "A strip of land from the sea on the left to the mountains on the right. Wind blows inland. Over Los Angeles many cars and houses stand under brown air with few red ozone dots. Over Riverside, behind it, stand few houses under many red dots. The numbers are 59 ppb over Los Angeles and 94 ppb over Riverside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

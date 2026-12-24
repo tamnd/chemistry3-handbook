@@ -33,7 +33,7 @@ Is there an amount of fine dust that does no harm? In the six cities the death r
 
 ## Where it goes
 
-Chapter 6 asks how one finds a slow trend under a noisy row. In Chapter 8 the acid of the chimneys comes down as rain, far from the city. Chapter 13 has the cheap sensors that count dust with light. Chapter 14 asks what clean air is worth, and who pays. The radicals of the fumes, and the map that shows which gas is short, are in volume E5. Dust as a haze that cools the earth is in E13. What it does to a cell is in B11.
+Chapter 6 asks how one finds a slow trend under a noisy row. In Chapter 7 the acid of the chimneys comes down as rain, far from the city. Chapter 13 has the cheap sensors that count dust with light. Chapter 14 asks what clean air is worth, and who pays. The radicals of the fumes, and the map that shows which gas is short, are in volume E5. Dust as a haze that cools the earth is in E13. What it does to a cell is in B11.
 
 ## Talk about it
 

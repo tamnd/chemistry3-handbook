@@ -64,13 +64,13 @@ Does it hold outdoors? The station in Los Angeles measures all three gases. So w
 
 | Hour | $\ce{NO2}$ over NO | $J$, 1/s | Ozone computed, ppb | Ozone measured, ppb |
 | ---: | ---: | ---: | ---: | ---: |
-| 7 | 1.7 | 0.0051 | 21 | 18 |
-| 8 | 1.9 | 0.0066 | 30 | 25 |
-| 9 | 2.6 | 0.0075 | 45 | 34 |
-| 10 | 3.7 | 0.0081 | 70 | 46 |
-| 12 | 5.3 | 0.0083 | 104 | 58 |
+| 7 | 1.7 | 0.0051 | 20 | 18 |
+| 8 | 1.9 | 0.0066 | 29 | 25 |
+| 9 | 2.6 | 0.0075 | 43 | 34 |
+| 10 | 3.7 | 0.0081 | 67 | 46 |
+| 12 | 5.3 | 0.0083 | 100 | 58 |
 
-In the morning the formula is a little too high. At noon it is nearly twice too high (@fig:smg-ratio).
+In the morning the formula is a little too high. At noon it gives 1.7 times what is there (@fig:smg-ratio).
 :::
 
 ::: figure fig:smg-ratio {fig=e2-05-ozone-against-ratio width=1}
@@ -91,7 +91,7 @@ Now add up the two in Los Angeles. At 5 in the morning ozone and $\ce{NO2}$ toge
 
 The helper is the fumes. Petrol that evaporates, paint, a tank that is being filled, and an exhaust that did not burn everything: they all give off hydrocarbons. Trees do too.
 
-You know who attacks a hydrocarbon in the air. It is OH, the radical of Chapter 3 (@sec:atm-one-missing). Take carbon monoxide as the smallest example, because its equations are short. It also comes from the exhaust.
+You know who attacks a hydrocarbon in the air. It is OH, the radical of Chapter 3 (@sec:atm-one-missing). Take carbon monoxide as the smallest example, because its equations are short. It also comes from the exhaust, and it is a poisonous gas without colour and smell [@epaco2026].
 
 ::: derivation der:smg-fumes (One fume, one ozone) {lean="none: four reactions are added up, with the steps in the text"}
 Write the steps below each other and cross out what stands on both sides.
@@ -133,10 +133,10 @@ You can look. We took the thirteen Sundays of June to August 2024 and compared t
 The number behind ± is the standard error of the mean: it says how far the mean may move because the days differ from each other.
 
 ::: figure fig:smg-sunday {fig=e2-05-sunday width=1}
-Working days and Sundays. Left, the morning in Los Angeles: ozone and $\ce{NO2}$ change places, and their sum stays. Right, ozone over the day in Los Angeles and in Riverside. Means of June to August 2024, measured [@epaairdata2026].
+Working days and Sundays. Left, the morning in Los Angeles: ozone and $\ce{NO2}$ change places, and their sum hardly moves (the parts are rounded). Right, ozone over the day in Los Angeles and in Riverside. Means of June to August 2024, measured [@epaairdata2026].
 :::
 
-*In the morning, in the city, there is more ozone on Sunday,* by half. Look what the sum does: ozone and $\ce{NO2}$ together are 38.7 ppb on a working day and 39.0 ppb on Sunday. Not one ozone molecule more was made. On working days it hides in $\ce{NO2}$, and on Sunday it comes out.
+*In the morning, in the city, there is more ozone on Sunday,* by half. Look what the sum does. We took only the hours in which both gases have a number. Ozone and $\ce{NO2}$ together are 37.7 ± 0.8 ppb on a working day and 39.0 ± 1.4 ppb on Sunday. So there is no sign that more ozone was made. On working days it hides in $\ce{NO2}$, and on Sunday it comes out.
 
 *At noon, in the city, it is the same.* The two effects cancel.
 
@@ -146,7 +146,7 @@ Working days and Sundays. Left, the morning in Los Angeles: ozone and $\ce{NO2}$
 The way of the air on a July day. Over the city fresh NO keeps the ozone down. Behind it, in the wind, the ozone goes on growing. The two numbers are measured, the means at 13 h in July 2024 [@epaairdata2026]. The land between them is drawn and not to scale.
 :::
 
-So the honest answer to "Is there more ozone on Sunday?" is a question back: *where, and when?* And one more: in which year? In 808 stations in cities ozone was 12 percent higher at the weekend, from 2005 to 2014 [@sicard2020]. In the United States about 35 percent of the stations had more at the weekend in the years 1997 to 1999. Ten years later it was less than 5 percent [@wolff2013]. In these years the cars gave off less NO, so there was less of it to hide the ozone. When the hiding stops, the ozone itself gets visible. So the ozone of a city can *rise* for a while when its air gets better.
+So the honest answer to "Is there more ozone on Sunday?" is a question back: *where, and when?* And one more: in which year? In 808 stations in cities ozone was 12 percent higher at the weekend, from 2005 to 2014 [@sicard2020]. In the United States the worst days of a weekend had at least 5 percent more ozone than those of the week at about 35 percent of the stations, in the years 1997 to 1999. In 2008 to 2010 it was less than 5 percent of the stations [@wolff2013]. In these years the cars gave off less NO, so there was less of it to hide the ozone. When the hiding stops, the ozone itself gets visible. So the ozone of a city can *rise* for a while when its air gets better.
 
 ::: check chk:smg-loop
 @fig:smg-check-loop shows NO, $\ce{NO2}$ and ozone at one place, at two moments: noon and one hour after sunset.

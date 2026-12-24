@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-05-error-one-smog from figs/E2/e2-05-pictures.py, function error; fig:smg-error -->
-<metadata id="m3-figure">{"name": "e2-05-error-one-smog", "source": "figs/E2/e2-05-pictures.py", "function": "error", "labels": ["fig:smg-error"], "sha256": "739139a0b6cd8d7a3d72b49be5449f5cf47f8a2e81778bc8a7d77f8ab60d4d6f", "kind": "drawing", "alt": "Four small pictures. Upper row, winter smog: left chimneys smoke under a lid and the air is dark; right the chimneys have green filters, and the air is much clearer. Lower row, summer smog: left chimneys, cars and sun, and many red ozone dots in the air; right the chimneys have the same filters, and there are as many red dots as before."}</metadata>
+<metadata id="m3-figure">{"name": "e2-05-error-one-smog", "source": "figs/E2/e2-05-pictures.py", "function": "error", "labels": ["fig:smg-error"], "sha256": "3ec44a46f61a91887662df274700868985c6c964bdaad04dba01cae7315c7fa1", "kind": "drawing", "alt": "Four small pictures. Upper row, winter smog: left chimneys smoke under a lid and the air is dark; right the chimneys have green filters, and the air is much clearer. Lower row, summer smog: left chimneys, cars and sun, and many red ozone dots in the air; right the chimneys have the same filters, and there are as many red dots as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
