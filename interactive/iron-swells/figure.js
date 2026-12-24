@@ -23,7 +23,7 @@ chbFigure("iron-swells", (function () {
     drag: { x: "turn", y: "tilt" },
     model: function (v) {
       var s = v.share / 100, low = (193.7 + 198 + 199.3) / 3, high = (208.3 + 220.1 + 221.6) / 3;
-      return { mean: low + s * (high - low), single: 4 * s, say: s === 0 ? "low" : s === 1 ? "high" : "mixed" };
+      return { mean: Math.round(1000 * (low + s * (high - low))) / 1000, single: 4 * s, say: s === 0 ? "low" : s === 1 ? "high" : "mixed" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", o = { turn: v.turn, tilt: v.tilt, cx: CX, cy: CY, scale: SCALE }, held = atoms(v.share / 100), out = [], i, j;

@@ -10,7 +10,7 @@ chbFigure("times-temperature-is-flat", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var p = v.n * (v.n + 2) / 8;
-      return { chi: 1e6 * p / v.kelvin, product: p, moment: Math.sqrt(v.n * (v.n + 2)), say: v.kelvin > 150 ? "warm" : "cold" };
+      return { chi: Math.round(1e6 * p / v.kelvin), product: p, moment: Math.round(1000 * Math.sqrt(v.n * (v.n + 2))) / 1000, say: v.kelvin > 150 ? "warm" : "cold" };
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], axis = "stroke:var(--ink, #1a1a1a);stroke-width:1.2", bend = [], k;
