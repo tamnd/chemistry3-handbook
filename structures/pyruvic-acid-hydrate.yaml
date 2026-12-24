@@ -1,0 +1,15 @@
+id: pyruvic-acid-hydrate
+name: 2,2-dihydroxypropanoic acid, the hydrate of pyruvic acid
+formula: C3H6O4
+charge: 0
+smiles: "CC(O)(O)C(O)=O"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.237, -0.714]
+    - [-0.371, -0.214]
+    - [0.129, -1.08]
+    - [-0.871, 0.652]
+    - [0.495, 0.286]
+    - [0.495, 1.286]
+    - [1.361, -0.214]

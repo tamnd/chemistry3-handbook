@@ -1,0 +1,5 @@
+"atom": "nguyên tử"
+"how many": "mấy cái"
+"each, g/mol": "mỗi cái, g/mol"
+"together, g/mol": "cộng lại, g/mol"
+"A table with the columns atom, how many, each in g/mol, together in g/mol. Ca: 1, 40.08, 40.08. C: 1, 12.01, 12.01. O: 3, 16.00, 48.00. The last line gives the sum, 100.1.": "Một bảng có các cột: nguyên tử, mấy cái, mỗi cái tính bằng g/mol, cộng lại tính bằng g/mol. Ca: 1; 40,08; 40,08. C: 1; 12,01; 12,01. O: 3; 16,00; 48,00. Dòng cuối là tổng, 100,1."

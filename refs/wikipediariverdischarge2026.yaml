@@ -1,0 +1,11 @@
+key: wikipediariverdischarge2026
+type: web
+title: "List of rivers by discharge"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/List_of_rivers_by_discharge
+accessed: 2026-12-24
+open: true
+note: "Mean flows at the mouth: Amazon 209,000 m3/s, Danube 6452 m3/s, Rhine 2900 m3/s."
+uses:
+  T1/02: The mean flow of the Rhine and of the Amazon.

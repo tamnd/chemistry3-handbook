@@ -14,7 +14,7 @@ assert f"{MASS:.1f} {VOLUME:.1f} {MASS + VOLUME:.1f}" == "0.2 1.1 1.3"
              "third row, the density, the two bars lie end to end and reach 1.3 percent."))
 def draw(c):
     page(c, FULL, 1.45)
-    x = line(c, 2.6, 11.4, 0.75, 0.0, 1.4, (0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4), digits=1, unit="percent")
+    x = line(c, 3.1, 11.4, 0.75, 0.0, 1.4, (0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2, 1.4), digits=1, unit="percent")
     for y, words in ((3.2, "mass"), (2.4, "volume"), (1.45, "density")):
         c.text((0.3, y), STRUT + words, pos="right")
     band(c, x(0), x(MASS), 3.2, SAID, 0.46)

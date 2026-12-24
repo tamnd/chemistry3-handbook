@@ -29,7 +29,7 @@ chbFigure("cut-the-tail", (function () {
         q = A + 0.05 * k;
         out.push('<line class="axis" x1="' + px(q).toFixed(1) + '" y1="146" x2="' + px(q).toFixed(1) + '" y2="154"/>' + text("lab", px(q), 170, t.num(q, 2)));
       }
-      out.push(text("lab", 200, 190, vi ? "gam cacbon đioxit" : "grams of carbon dioxide"));
+      out.push(text("lab", 200, 190, vi ? "gam carbon dioxide" : "grams of carbon dioxide"));
       return out.join("");
     },
   };

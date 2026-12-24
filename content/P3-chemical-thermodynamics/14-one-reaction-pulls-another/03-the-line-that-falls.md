@@ -12,7 +12,7 @@ $$ \ce{2C(s) + O2(g) -> 2CO(g)}. $$ {#eq:cou-carbon-to-co}
 
 One mole of gas goes in and two come out (@fig:cou-one-gas-becomes-two). With the entropies of the report, in J/(mol K),
 
-$$ \Delta S^\circ = 2 \times 197.27 - 2 \times 5.74 - 205.15 = \qty{+177.9}{J/K}. $$
+$$ \Delta S^\circ = 2 \times \qty{197.27}{} - 2 \times \qty{5.74}{} - \qty{205.15}{} = \qty{+177.9}{J/K}. $$
 
 A metal loses a gas and its line rises by 0.2 kJ for each kelvin. Carbon gains one, and its line falls by 0.178 kJ for each kelvin.
 
@@ -38,7 +38,7 @@ Inside the border are a metal oxide and carbon. Gas can leave, and each gas has 
 We look for the crossing of two lines, and we draw a straight piece between two columns of the table.
 
 *Tin.* At 800 K carbon has −395.6 (to $\ce{CO2}$) and tin −409.4, so tin is lower by 13.8 kJ. At 1000 K carbon has −395.9 and tin −367.3, and now carbon is lower by 28.6 kJ. In 200 K the gap changes by 42.4 kJ, so it is zero at
-$$ T = 800 + 200 \times \frac{13.8}{42.4} = \qty{865}{K}. $$
+$$ T = 800 + 200 \times \frac{\qty{13.8}{}}{\qty{42.4}{}} = \qty{865}{K}. $$
 This is below 978 K, and so it was right to take the line of $\ce{CO2}$.
 
 *Iron.* Above 978 K we need the line of $\ce{CO}$. At 800 K wüstite is lower by $423.6 - 364.4 = \qty{59.2}{kJ}$, at 1000 K carbon is lower by 1.8 kJ. The crossing is at $800 + 200 \times 59.2/61.0 = \qty{994}{K}$.
@@ -65,10 +65,10 @@ Inside the border is a grain of wüstite at 1000 K, and a stream of $\ce{CO}$ an
 
 *Two lines.* $\ce{CO}$ takes 1 mol of $\ce{O2}$ with −392.0 kJ and wüstite holds it with −398.0 kJ. @eq:cou-wustite moves half a mole, so
 <!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
-$$ \Delta G^\circ = \tfrac12(-392.0 + 398.0) = \qty{+3.0}{kJ/mol}, \qquad K = e^{-3.0/(0.008314 \times 1000)} = 0.70. $$
+$$ \Delta G^\circ = \tfrac12(\qty{-392.0}{} + \qty{398.0}{}) = \qty{+3.0}{kJ/mol}, \qquad K = e^{-\qty{3.0}{}/(\qty{0.008314}{} \times 1000)} = \qty{0.70}{}. $$
 
 *The gas.* Both solids are pure, so $K = p_{\ce{CO2}}/p_{\ce{CO}}$. At balance there are 0.70 parts of $\ce{CO2}$ for one part of $\ce{CO}$. The share of $\ce{CO}$ is
-$$ \frac{1}{1 + 0.70} = 0.59. $$
+$$ \frac{1}{1 + \qty{0.70}{}} = \qty{0.59}{}. $$
 A gas with more than 59 % of $\ce{CO}$ makes iron. A gas with less makes wüstite out of iron.
 
 <!-- chb:allow N007 the values come from the report at 1000 K, in data/P3/oxides, and not from the table of the volume -->
@@ -147,7 +147,7 @@ $$ E = \frac{\qty{467400}{J/mol}}{4 \times \const[5]{F}} = \qty{1.21}{V}. $$
 
 Every tonne of iron from carbon leaves $\ce{CO2}$ in the air. Can hydrogen do it? Its line, $\ce{2H2 + O2 -> 2H2O}$, has −385.2 kJ at 1000 K. For wüstite this gives
 
-$$ \ce{Fe_{0.947}O + H2 <=> 0.947Fe + H2O}, \qquad \Delta G^\circ = \tfrac12(-385.2 + 398.0) = \qty{+6.4}{kJ/mol}, $$
+$$ \ce{Fe_{0.947}O + H2 <=> 0.947Fe + H2O}, \qquad \Delta G^\circ = \tfrac12(\qty{-385.2}{} + \qty{398.0}{}) = \qty{+6.4}{kJ/mol}, $$
 
 and $K = 0.46$. The gas needs more than 68 % of hydrogen, against 59 % for $\ce{CO}$. So at 1000 K hydrogen is a little weaker, and it works. In @fig:cou-hydrogen-for-iron its line rises more slowly than the line of burning $\ce{CO}$, because $\ce{H2}$ has so little entropy that the step to $\ce{H2O}$ gains more of it than the step from $\ce{CO}$ to $\ce{CO2}$. At 1113 K they cross, and above it hydrogen is the stronger one.
 

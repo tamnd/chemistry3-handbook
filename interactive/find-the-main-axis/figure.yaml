@@ -1,0 +1,80 @@
+# F7, chapter 2. Five molecules that turn about the upright axis or about a line from left to right. The still picture is figs/F7/f7-02-find-the-main-axis.py.
+# The places are those of the records in structures/, with the middle of the atoms at the zero; benzene is drawn with one line for each bond.
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Molecule (1 water, 2 ammonia, 3 bromine pentafluoride, 4 benzene, 5 allene)", vi: "Phân tử (1 nước, 2 ammonia, 3 bromine pentafluoride, 4 benzene, 5 allene)"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: axis
+    label: {en: "Line (1 upright, 2 from left to right)", vi: "Đường thẳng (1 thẳng đứng, 2 từ trái sang phải)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: by
+    label: {en: "Turn about this line by, degrees", vi: "Quay quanh đường này một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: order
+    label: {en: "Order of this line (1: no axis)", vi: "Bậc của đường này (1: không phải trục)"}
+    digits: 0
+  - key: miss
+    label: {en: "Atoms that find no place of their kind", vi: "Số nguyên tử không tìm được chỗ cùng loại"}
+    digits: 0
+say:
+  start:
+    en: "The start, and also the end of a full turn. The rings mark the old places, and the red dot follows one atom."
+    vi: "Lúc bắt đầu, và cũng là lúc kết thúc một vòng quay. Các vòng đánh dấu chỗ cũ, chấm đỏ đi theo một nguyên tử."
+  move:
+    en: "Every atom lies in a ring of its own kind: a move. Is there a smaller angle that fits?"
+    vi: "Mỗi nguyên tử đều nằm trong vòng của loại mình: một phép đối xứng. Có góc nhỏ hơn nào cũng khớp không?"
+  wrong:
+    en: "This turn does not fit. Turn on. The main axis is the one with the highest order."
+    vi: "Phép quay này không khớp. Hãy quay tiếp. Trục chính là trục có bậc cao nhất."
+checks:
+  - in: {pick: 1, axis: 1, by: 180, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: move}
+  - in: {pick: 1, axis: 2, by: 180, turn: 0, tilt: 0}
+    out: {order: 1, miss: 3, say: wrong}
+  - in: {pick: 2, axis: 1, by: 120, turn: 0, tilt: 0}
+    out: {order: 3, miss: 0, say: move}
+  - in: {pick: 2, axis: 2, by: 180, turn: 0, tilt: 0}
+    out: {order: 1, miss: 4, say: wrong}
+  - in: {pick: 3, axis: 1, by: 90, turn: 0, tilt: 0}
+    out: {order: 4, miss: 0, say: move}
+  - in: {pick: 3, axis: 1, by: 45, turn: 0, tilt: 0}
+    out: {order: 4, miss: 4, say: wrong}
+  - in: {pick: 4, axis: 1, by: 60, turn: 0, tilt: 0}
+    out: {order: 6, miss: 0, say: move}
+  - in: {pick: 4, axis: 1, by: 90, turn: 0, tilt: 0}
+    out: {order: 6, miss: 12, say: wrong}
+  - in: {pick: 4, axis: 2, by: 180, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: move}
+  - in: {pick: 5, axis: 1, by: 180, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: move}
+  - in: {pick: 5, axis: 2, by: 180, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: move}
+  - in: {pick: 5, axis: 1, by: 90, turn: 0, tilt: 0}
+    out: {order: 2, miss: 4, say: wrong}
+  - in: {pick: 5, axis: 2, by: 0, turn: 0, tilt: 0}
+    out: {order: 2, miss: 0, say: start}
+  - in: {pick: 2, axis: 1, by: 360, turn: 0, tilt: 0}
+    out: {order: 3, miss: 0, say: start}

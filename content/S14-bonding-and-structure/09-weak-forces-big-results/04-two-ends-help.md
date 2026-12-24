@@ -53,7 +53,7 @@ You may ask where HF is. It has 10 electrons and boils at 20 °C, higher than al
 Ethanol, $\ce{CH3CH2OH}$, and dimethyl ether, $\ce{CH3OCH3}$, both have the formula $\ce{C2H6O}$. Ethanol is the alcohol in wine. It boils at 78.5 °C. The ether boils at −24.8 °C [@rossini1952].
 
 *The difference.*
-$$ 78.5 - (-24.8) = 103.3 \text{ degrees}. $$
+$$ \qty{78.5}{} - (\qty{-24.8}{}) = \qty{103.3}{} \text{ degrees}. $$
 
 *Size.* Both have 26 electrons. No difference.
 

@@ -1,7 +1,7 @@
 ---
 title: Đám đông trong chiếc hộp
 source: content/P1-general-chemistry-the-structure-of-matter/13-the-crowd-in-the-box/index.md
-source_hash: 3192fbcb
+source_hash: 96e84453
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Học xong chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Một quyển sách \qty{2.0}{kg} nằm trên một tấm ván 10 cm nhân 10 cm. Áp suất dưới tấm ván là bao nhiêu? Lực và áp suất có trong tập S14 của bộ sách phổ thông.
+1. Một quyển sách \qty{2.0}{kg} nằm trên một tấm ván 10 cm nhân 10 cm. Áp suất dưới tấm ván là bao nhiêu? Lực và áp suất có trong tập physics3:S9.
 2. \qty{14.0}{g} $\ce{N2}$ là bao nhiêu mol, và là bao nhiêu phân tử? Mol có trong Chương 2 của tập này.
 3. Một quả bóng \qty{0.15}{kg} bay với tốc độ \qty{20}{m/s}. Động năng của nó là bao nhiêu?
 4. Tích của hai số giữ nguyên bằng 12. Một số tăng lên gấp ba. Số kia thay đổi ra sao?

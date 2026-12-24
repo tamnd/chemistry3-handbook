@@ -1,0 +1,57 @@
+title: Nitơ và phosphorus
+budget: 46
+concepts: []
+figures:
+  - i1-09-opening-dark-room
+  - i1-09-three-views-white-phosphorus
+  - i1-09-p4-tetrahedron-3d
+  - i1-09-three-or-one
+  - i1-09-atoms-that-choose
+  - i1-09-side-overlap-fades
+  - i1-09-misconception-lazy-atom
+  - i1-09-air-without-reaction
+  - i1-09-what-opens-nitrogen
+  - i1-09-check-foretell-form
+  - i1-09-brand-1669
+  - i1-09-what-glows
+  - i1-09-three-phosphoruses
+  - i1-09-faces-of-phosphorus-ladder
+  - i1-09-matchbox
+  - i1-09-match-makers
+  - i1-09-check-which-face
+  - i1-09-odd-electron
+  - i1-09-cold-pale-warm-brown
+  - i1-09-brown-over-a-city
+  - i1-09-cages-of-oxide
+  - i1-09-oxides-on-a-line
+  - i1-09-two-maps-n-and-p
+  - i1-09-check-odd-count
+  - i1-09-acid-that-hides-a-proton
+  - i1-09-phosphate-with-ph
+  - i1-09-chain-of-phosphates
+  - i1-09-cut-a-chain
+  - i1-09-atp-where-is-the-energy
+  - i1-09-misconception-stored-energy
+  - i1-09-dna-backbone
+  - i1-09-check-energy-in-a-bond
+  - i1-09-rock-to-plate
+  - i1-09-where-the-phosphorus-goes
+  - i1-09-lake-that-turned-green
+  - i1-09-phosphate-of-the-world
+  - i1-09-years-of-rock
+  - i1-09-check-years
+  - i1-09-lab-clay-tetrahedron
+  - i1-09-data-phosphate-label
+  - i1-09-summary-n-and-p
+  - i1-09-problem-four-acids
+  - i1-09-problem-p4-and-n2
+  - i1-09-problem-tube-in-ice
+  - i1-09-problem-river-samples
+  - i1-09-problem-three-graphs
+sims: []
+data: [I1/group-15, I1/heats-i1, I1/group-14]
+sources: [barker2000, boo1998, cordell2010, csbwest2016, epanutrients2026, gajewski1986, galley2004, illinoisphosphorus2026, krafft1969, schindler1974, usgsnitrogen2025, usgsphosphate2000, usgsphosphate2025, wagman1968, wikipediaallotropesp2026, wikipediaatp2026, wikipediabrand2026, wikipediaela2026, wikipediamatchgirls2026, wikipediano22026, wikipediaphosphorousacid2026, wikipediaphosphorus2026, wikipediaphossyjaw2026]
+source: content/I1-main-group-chemistry/09-nitrogen-and-phosphorus/chapter.yaml
+source_hash: d8a7a40d
+translator: agent:vi-2026-12
+reviewed_by: ""
