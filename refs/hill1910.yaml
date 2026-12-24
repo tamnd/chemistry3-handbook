@@ -1,0 +1,12 @@
+key: hill1910
+type: article
+authors: ["Archibald Vivian Hill"]
+title: "The possible effects of the aggregation of the molecules of hæmoglobin on its dissociation curves"
+journal: "The Journal of Physiology"
+volume: "40"
+year: 1910
+pages: "iv-vii"
+doi: 10.1113/jphysiol.1910.sp001386
+note: "Only the title and the place were read, not the article. It stands in the proceedings of the Physiological Society of 22 January 1910, and the DOI leads to these."
+uses:
+  B1/06: "The equation of the S curve."

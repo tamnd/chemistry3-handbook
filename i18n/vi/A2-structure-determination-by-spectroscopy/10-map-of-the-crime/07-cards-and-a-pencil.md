@@ -18,7 +18,7 @@ Chưa có người nào làm thử bài thực hành này. Chúng tôi chỉ th�
 
 ::: safety {}
 
-- **Không kéo, không ghim, không dây.** Bạn gấp tờ giấy rồi xé. Một nét bút chì làm thay việc của sợi dây.
+- **Không dùng kéo, không dùng ghim, không dùng dây.** Bạn gấp tờ giấy rồi xé. Một nét bút chì làm thay việc của sợi dây.
 - **Bút chì:** bạn ngồi ở bàn trong lúc cầm nó, vì đầu nhọn có thể làm mắt bị thương.
 - **Mép giấy** có thể làm đứt tay. Khi ấy hãy rửa vết đứt bằng nước sạch và dán băng cá nhân.
 - **Trẻ nhỏ:** trẻ dưới sáu tuổi không được cầm các tấm thẻ, vì trẻ nhỏ có thể bị hóc một mẩu giấy.

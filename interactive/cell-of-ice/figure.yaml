@@ -1,0 +1,47 @@
+# F5, chapter 12. The reader turns the unit cell of ice, counts the oxygen atoms, and sees the density for the number that he or she counted.
+# a = b = 4.506, c = 7.346, volume 129.171 (Goto, Hondoh and Mae 1990; entry 1538173 of the Crystallography Open Database). The still picture is
+# figs/F5/f5-12-crystal.py (f5-12-cell-of-ice). Nothing moves by itself.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 16
+  - key: n
+    label: {en: "Molecules that you count in the box", vi: "Số phân tử bạn đếm được trong hộp"}
+    min: 1
+    max: 8
+    step: 1
+    start: 4
+readout:
+  - key: density
+    label: {en: "Density for this number, g/cm³", vi: "Khối lượng riêng ứng với số này, g/cm³"}
+    digits: 3
+say:
+  light:
+    en: "This is too light. The ice in your glass has about 0.92 g/cm³. Count again."
+    vi: "Nhẹ quá. Nước đá trong cốc có khoảng 0,92 g/cm³. Hãy đếm lại."
+  ice:
+    en: "This is the ice that you know: a little lighter than water, so it floats."
+    vi: "Đây đúng là nước đá bạn vẫn biết: nhẹ hơn nước một chút, nên nó nổi."
+  heavy:
+    en: "This ice would sink in water. Count again."
+    vi: "Nước đá này sẽ chìm trong nước. Hãy đếm lại."
+# By hand: 0.602214 x 129.171 = 77.789, and n x 18.015 / 77.789 is 0.2316 n. So 1: 0.2316, 2: 0.4632, 4: 0.9264, 5: 1.1580, 8: 1.8527.
+checks:
+  - in: {turn: 20, tilt: 16, n: 4}
+    out: {density: 0.9263568849, say: ice}
+  - in: {turn: 0, tilt: 0, n: 2}
+    out: {density: 0.4631784425, say: light}
+  - in: {turn: 90, tilt: 90, n: 8}
+    out: {density: 1.8527137698, say: heavy}
+  - in: {turn: -45, tilt: 30, n: 5}
+    out: {density: 1.1579461061, say: heavy}

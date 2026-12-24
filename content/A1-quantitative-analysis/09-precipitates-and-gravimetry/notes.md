@@ -16,7 +16,7 @@ One of its solids tells a story of its own. Sulfur in a fuel can be burned, caug
 
 ## Where it goes
 
-Chapter 10 begins with the instruments, and with the line of known solutions that gravimetry does not need. Chapter 12 puts a silver wire into the flask of @sec:grv-ends and reads pAg. How a seed of a crystal is born, and why most of them die, belongs to Volume P9.
+Chapter 10 begins with the instruments, and with the line of known solutions that gravimetry does not need. Chapter 12 puts a silver wire into the flask of @sec:grv-ends and reads pAg. How a seed of a crystal is born, and why most of them die, belongs to Volume M5.
 
 ## Other books
 

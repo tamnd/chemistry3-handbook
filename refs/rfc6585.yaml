@@ -1,0 +1,12 @@
+key: rfc6585
+type: web
+authors: [Mark Nottingham, Roy Fielding]
+title: "RFC 6585: Additional HTTP Status Codes"
+publisher: Internet Engineering Task Force
+year: 2012
+url: https://www.rfc-editor.org/rfc/rfc6585.txt
+accessed: 2026-12-24
+open: true
+note: "Read for the answer 429, Too Many Requests, and for the line Retry-After that may come with it."
+uses:
+  F5/12: "The answer 429, too many questions in a short time."

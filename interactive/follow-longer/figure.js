@@ -42,7 +42,7 @@ chbFigure("follow-longer", (function () {
     draw: function (v, m, t) {
       var out = [], vi = t.lang === "vi", f, c = Math.round(v.t / 0.2), i;
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
-      f = plane(out, [38, 26, 290, 194], [0, 1, 2, 3, 4], [0, 25, 50, 75, 100], vi ? "thời gian (chu kỳ bán huỷ đầu tiên)" : "time (first half-lives)", vi ? "còn lại (%)" : "left (%)", t);
+      f = plane(out, [38, 26, 290, 194], [0, 1, 2, 3, 4], [0, 25, 50, 75, 100], vi ? "thời gian (chu kì bán huỷ đầu tiên)" : "time (first half-lives)", vi ? "còn lại (%)" : "left (%)", t);
       out.push(line("alt", f.X(v.t), f.Y(0), f.X(v.t), f.Y(100)));
       out.push(f.curve(function (x) { return 100 * law(1, m.k1, x); }, 0, v.t, ONE, 2));
       out.push(f.curve(function (x) { return 100 * law(2, m.k2, x); }, 0, v.t, TWO, 2));

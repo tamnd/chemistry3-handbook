@@ -1,7 +1,7 @@
 /* O1, chapter 7: you move the end of a step, and the pass moves with it. See figure.yaml. The corner where the two curves cross is
    rounded as in figs/O1/_o1_07.py (two_curves), and its top stays at the height of the crossing. */
 chbFigure("hammond-slider", (function () {
-  var W = 420, H = 280, X0 = 40, X1 = 370, ZERO = 134, K = 0.86, LINE = 258, HILL = "#0F6868", WARM = "#BE123C", BLUE = "#1D4ED8", GREY = "#6B7280";
+  var W = 420, H = 280, X0 = 40, X1 = 370, ZERO = 134, K = 0.78, LINE = 258, HILL = "#0F6868", WARM = "#BE123C", BLUE = "#1D4ED8", GREY = "#6B7280";
 
   function ink(kind, hex) { return kind + ":color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
   function place(d, e) { return 0.5 + d / (8 * e); }

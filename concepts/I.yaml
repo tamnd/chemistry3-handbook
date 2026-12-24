@@ -132,6 +132,7 @@
 - id: catenation
   term:
     en: catenation
+    vi: sự tạo mạch
   home: I1/08-carbon-to-lead/02-one-element-many-faces
   prerequisites: [bond-energy]
 - id: oxoacid
@@ -202,7 +203,7 @@
   term:
     en: crystal field splitting
     vi: sự tách mức trong trường tinh thể
-  home: I2/04-the-crystal-field
+  home: I2/04-the-crystal-field/03-the-middle-does-not-move
   prerequisites: [coordination-complex, orbital]
 - id: spectrochemical-series
   term:
