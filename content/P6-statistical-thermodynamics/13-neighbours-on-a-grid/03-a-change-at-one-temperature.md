@@ -50,7 +50,7 @@ Turned islands with 2, 4 and 6 squares on a side in a sheet, and turned pieces o
 
 In a row a turned piece has two ends. It costs $4\varepsilon_\mathrm{n}$, for ten squares as for a million. In a sheet the island has an edge all around. An island of 10 times 10 squares has 40 unequal pairs, and it costs $80\,\varepsilon_\mathrm{n}$. One of 100 times 100 costs 800. So in the cold large islands are rare, and most squares stay as they are.
 
-But this is only half of the count. A long edge can take many forms, and each form is a way. When the edge gets one step longer, the factor falls by $\mathrm{e}^{-2K}$, and the number of forms grows by a factor between 2 and 3. In the cold the price wins. In the warm the forms win, islands of each size appear, and the agreement is gone. There must be one temperature between these two. Problem @exr:nei-island gives you a first guess of it.
+But this is only half of the count. A long edge can take many forms, and each form is a way. When the edge gets one step longer, the factor falls by $\mathrm{e}^{-2K}$, and the number of forms grows by a factor between 2 and 3. In the cold the price wins. In the warm the forms win, islands of each size appear, and the agreement is gone. There must be one temperature between these two. @exr:nei-island gives you a first guess of it.
 
 ## What is proved {#sec:nei-proved}
 
