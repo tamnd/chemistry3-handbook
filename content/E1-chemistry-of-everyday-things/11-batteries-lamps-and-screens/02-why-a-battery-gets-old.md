@@ -21,7 +21,7 @@ So two things happen in an old battery. There are fewer travellers, and they nee
 How fast does it go? Some people have measured it and given away their tables. In one laboratory 55 cells of one type, each as big as a finger, were charged and emptied again and again until they were tired [@zhu2022]. Some lay in a cabinet at 25 °C, some at 35 °C and some at 45 °C. @fig:led-five-hundred-charges shows what they could still hold.
 
 ::: figure fig:led-five-hundred-charges {fig=e1-11-five-hundred-charges width=1}
-What a cell can still hold, in percent of its first charge. Each line is one cell, computed from the open tables of @zhu2022. Some lines end early, because the file of that cell ends there. A few charges that were broken off are left out.
+What a cell can still hold, in percent of its first charge. Each line is one cell, computed from the open tables of Zhu and others [@zhu2022]. Some lines end early, because the file of that cell ends there. A few charges that were broken off are left out.
 :::
 
 Read one line from left to right. It is steep at first: the new skin is being built. Then it runs down evenly. The cell at 25 °C with the thick line holds 95 percent after 100 charges, 89 percent after 300 and 78 percent after 480. (Four cells ran at 25 °C until they were tired, and this one is the best of the four.) Near the end the line bends down again. Another large study found the same three parts in nearly all of the cells that it charged and emptied again and again [@luh2024].

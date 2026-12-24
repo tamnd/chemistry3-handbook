@@ -2,7 +2,7 @@
 chbFigure("who-can-repeat", (function () {
   var W = 420, H = 270, INK = "#1F3F77", ASK = "#B3471B", OK = "#0F6868";
   var D = [["what was in it", "có những gì"], ["how much of each", "mỗi thứ bao nhiêu"], ["how much water", "bao nhiêu nước"], ["which filter", "giấy lọc nào"],
-    ["two rinses, 15 mL", "tráng 2 lần, 15 mL"], ["water at 40 °C", "nước 40 °C"], ["stirred, no grain left", "khuấy đến khi hết hạt"], ["sand onto paper last", "cát đổ vào sau cùng"],
+    ["two rinses, 15 mL", "rửa 2 lần, 15 mL"], ["water at 40 °C", "nước 40 °C"], ["stirred, no grain left", "khuấy đến khi hết hạt"], ["sand onto paper last", "cát lên giấy sau cùng"],
     ["dried in the open air", "để khô ngoài không khí"], ["weighed on two days", "cân trong hai ngày"], ["how the paper is folded", "cách gấp giấy lọc"], ["the tube hangs free", "cuống phễu để hở"]];
   var R = [["you, tomorrow", "bạn, ngày mai", [1, 2, 3]], ["your partner", "bạn cùng nhóm", [2, 3, 5]], ["you, in a year", "bạn, sau một năm", [1, 2, 3, 5, 6, 8]],
     ["a chemist abroad", "nhà hoá học ở xa", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]], ["a beginner", "người mới học", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]]];

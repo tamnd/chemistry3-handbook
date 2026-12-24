@@ -10,3 +10,4 @@ note: "The density of sea water at the surface, 1020 to 1029 kg/m3 with the temp
 uses:
   S14/10: The density of sea water.
   T1/02: The share of salt in sea water, 3.5 percent by mass.
+  T1/03: "The mean share of salt in sea water, 35 g/kg, for the plant that makes fresh water."

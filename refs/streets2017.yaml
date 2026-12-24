@@ -1,0 +1,21 @@
+key: streets2017
+type: article
+authors:
+  - "David G. Streets"
+  - "Hannah Marie Horowitz"
+  - "Daniel J. Jacob"
+  - "Zifeng Lü"
+  - "Leonard Levin"
+  - "Arnout F. H. ter Schure"
+  - "Elsie M. Sunderland"
+title: "Total Mercury Released to the Environment by Human Activities"
+journal: "Environmental Science & Technology"
+volume: "51"
+number: "11"
+year: 2017
+pages: "5969-5977"
+doi: "10.1021/acs.est.7b00451"
+open: true
+note: "The submitted manuscript at the Office of Scientific and Technical Information was read in parts: the abstract and the sections on the box model and on its results."
+uses:
+  E2/01: "The mercury that people have set free since antiquity, the 4570 tonnes in the air of 2010, and the residence times of mercury in air, soil and sea."

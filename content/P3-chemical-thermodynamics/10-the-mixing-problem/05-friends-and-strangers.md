@@ -80,7 +80,7 @@ The curve of $G$ for a pair with $\Omega = 2.5\,RT$. A mixture at M is higher th
 
 Why must it be a tangent, and one for both? The two ends of a tangent to this curve are the two values of $\mu - \mu^*$, counted from the pure liquids (Chapter 7 did it for volumes, and the same drawing works here). One tangent for two layers means that A has the same $\mu$ in both layers, and B too. This is the condition for no net change. If you could only taste $\mu$ and nothing else, you could not tell the layers apart.
 
-::: derivation der:mix-parting (When does the hump appear?) {lean="none: a calculation with the second derivative of a function"}
+::: derivation der:mix-parting (When does the hump appear?)
 We want the smallest $\Omega$ that makes two layers. We write $x$ for $x_\mathrm{A}$ and $1 - x$ for $x_\mathrm{B}$.
 
 *Step 1. A curve with a hump bends downwards somewhere.* A curve without one bends upwards everywhere. So look at the sign of the second derivative.
@@ -98,6 +98,10 @@ $$ \Omega > 2RT. $$ {#eq:mix-hump}
 $$ T_\mathrm{c} = \frac{\Omega}{2R}. $$ {#eq:mix-critical}
 
 *Check the sign.* A negative $\Omega$ can never be larger than $2RT$. Liquids that attract each other harder than themselves always mix, and so does an ideal pair.
+:::
+
+::: lean der:mix-parting
+**A computer checked this.** Lean checked the border from both sides. For $\Omega \leq 2RT$ the curve bends upward from one end to the other. For $\Omega > 2RT$ it does not, however small the difference is. The same proof gives @eq:mix-critical. Whether two real liquids follow the model of the regular solution, only an experiment can say.
 :::
 
 The curve is the same on both sides of the middle, so the common tangent is level, and the two layers lie at the bottoms of the two valleys. There the slope of @eq:mix-first-slope is zero. @fig:mix-parting-with-temperature has the result for all temperatures: a region in which one liquid becomes two. Inside it every glass parts in the end, and the two layers have the compositions at the edges of the region. Near an edge a first drop of the new layer must form before anything happens, and that can take long. The rule for "how much of each layer" is the lever rule, and Volume P18 uses it on every page.

@@ -1,0 +1,13 @@
+key: vines2014
+type: article
+authors: [Timothy Vines, Arianne Albert, Rose Andrew, Florence Debarré, Dan Bock, Michelle Franklin, Kimberley Gilbert, Jean-Sébastien Moore, Sébastien Renaut, Diana J. Rennison]
+title: "The availability of research data declines rapidly with article age"
+journal: Current Biology
+year: 2014
+doi: 10.1016/j.cub.2013.11.014
+url: "https://arxiv.org/abs/1312.5670"
+accessed: 2026-12-24
+open: true
+note: "We read the summary at arXiv 1312.5670, and not the paper."
+uses:
+  F5/13: "The odds that the data of an article still exist fall by 17 percent for each year of its age."
