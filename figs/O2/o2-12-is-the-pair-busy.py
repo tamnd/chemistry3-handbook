@@ -17,7 +17,7 @@ def gates(c):
     base(c, 0.75, y - 0.05, r=0.3)
     c.path([(1.3, y), (10.35, y)], color=PAIR, width=1.6, arrow="->")
     hook(c, 10.85, y, 0.28)
-    lines(c, 12.25, y, ("free: about", "9 to 11"), PAIR)
+    lines(c, 12.25, y, ("free: about", "8 to 11"), PAIR)
     ask = (("is there", "a pair?"), ("beside a ring", "or a C=O?"), ("in a", "double bond?"))
     for k, x in enumerate((2.4, 5.5, 8.7)):
         for s in (-0.42, 0.42):

@@ -25,7 +25,7 @@ Why does a signal carry a charge? You can answer that with Section 12.3. A molec
 In a ring the nitrogen atom has other jobs. Chapter 9 gave you the rule for the pair, in the plane or in the cloud. Now look at what it is used for (@fig:amn-rings).
 
 ::: figure fig:amn-rings {fig=o2-12-rings-with-nitrogen-in-life width=1}
-Three rings from your body. Imidazole passes protons on. Adenine is one of the letters of DNA and holds on by hydrogen bonds. In haem four nitrogen atoms hold an atom of iron.
+Three rings from your body. Imidazole passes protons on. Adenine is one of the letters of DNA and holds on by hydrogen bonds. In haem four nitrogen atoms hold an atom of iron. (The double bonds and the side groups of haem are left out.)
 :::
 
 - *Imidazole passes protons on.* Its number is 6.95, so near the pH of a cell that both forms are always there. It sits in histidine, in many enzymes.
