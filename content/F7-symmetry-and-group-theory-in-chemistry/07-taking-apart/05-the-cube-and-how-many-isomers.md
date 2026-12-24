@@ -141,5 +141,5 @@ For the check: a square with two red and two blue balls, and the lines about whi
 1. A flat square has two red and two blue balls at its corners (@fig:apt-count-square). How many drawings are there, and how many things? Use the eight turns of the square.
 2. In @ex:apt-octahedron-two-red, why must you multiply the 1 of $C_4$ by six?
 3. How many forms has an octahedron with five red balls and one blue ball? Say it without a sum, and then find it with the mean.
-4. Somebody finds $7\tfrac12$ different things. What do you tell him?
+4. Somebody finds $7\tfrac12$ different things. What do you tell this person?
 :::

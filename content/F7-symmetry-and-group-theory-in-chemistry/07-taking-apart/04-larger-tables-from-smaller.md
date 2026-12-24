@@ -6,10 +6,10 @@ The table of the octahedron has a hundred numbers. You will write all of them do
 
 ## The same numbers for other moves {#sec:apt-same-numbers}
 
-Take a windmill with three wings and an axis across each wing. It has the moves $E$, two turns and three half turns, and its box is $\mathrm{D_3}$. Ammonia has $E$, two turns and three mirrors. Write the table of moves for both, and put half turns in place of mirrors: it is one and the same table. The characters follow from the table of moves. So $\mathrm{D_3}$ has the numbers of $\mathrm{C_{3v}}$, and nothing has to be computed.
+Take a windmill with three wings and the axis of a half turn along each wing. It has the moves $E$, two turns and three half turns, and its box is $\mathrm{D_3}$. Ammonia has $E$, two turns and three mirrors. Write the table of moves for both, and put half turns in place of mirrors: it is one and the same table. The characters follow from the table of moves. So $\mathrm{D_3}$ has the numbers of $\mathrm{C_{3v}}$, and nothing has to be computed.
 
 ::: figure fig:apt-same-table {fig=f7-07-same-table-other-moves width=1}
-Three half turns about axes in the plane, or three mirrors through the main axis. The six arrows of the windmill and the six numbers of a row do not care which of the two it is.
+Three half turns about axes in the plane, or three mirrors through the main axis. The numbers of the table are the same for both. Only the names over the columns change.
 :::
 
 What does change is who lives where. A mirror of ammonia leaves the arrow $z$ as it is, and a half turn about an axis across reverses it. So $z$ is in $\mathrm{A_1}$ in ammonia and in $\mathrm{A_2}$ in the windmill. *The numbers belong to the pattern of the moves, and the side columns belong to the moves in space.*
