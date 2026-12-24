@@ -40,7 +40,7 @@ There is no experiment with a compound of this chapter, not even as a film to co
 
 ## Where it goes
 
-Chapter 13 asks why the last electrons of mercury and thallium are held so tightly, and it uses the prices of this chapter again. Chapter 7 has the opposite of $\ce{XeF2}$, with two electrons for three atoms. Volume I5 takes up the four electrons in a line. Volume P5 has radon and the clocks, and M8 has helium that flows without friction.
+Chapter 13 asks why the last electrons of mercury and thallium are held so tightly, and it uses the prices of this chapter again. Chapter 7 has the opposite of $\ce{XeF2}$, with two electrons for three atoms. Volume I5 takes up the four electrons in a line. Volume P10 has radon and the clocks, and physics3:C3 has helium that flows without friction.
 
 ## Talk about it
 

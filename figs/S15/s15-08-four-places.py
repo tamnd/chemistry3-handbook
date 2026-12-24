@@ -21,8 +21,8 @@ def f(c):
     glass(c, 5.05, 1.4, 1.9, 2.4, 0.7)
     for x, y in ((4.45, 1.8), (4.8, 2.5), (5.3, 1.9), (5.6, 2.65), (5.15, 2.8), (5.7, 1.65)):
         c.circle((x, y), 0.06, n=12, width=0.5, color=WATER, fill=tint(WATER, 0.2))
-    lump(c, 8.35, 2.75, 1.05)
-    c.text((8.35, 2.75), STRUT + "start")
+    lump(c, 8.35, 2.8, 1.15)
+    c.text((8.38, 2.8), STRUT + "start")
     c.text((8.35, 1.55), STRUT + "outside: product")
     cloud(c, 11.65, 2.9, 2.4, 1.6, ("another", "product"), OTHER)
     for a, b, words in ((0.2, 6.6, "The product is there."), (6.8, 13.2, "The product has never formed.")):
