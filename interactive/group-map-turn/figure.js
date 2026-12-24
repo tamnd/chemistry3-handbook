@@ -73,6 +73,16 @@ chbFigure("group-map-turn", (function () {
   ];
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 76%, var(--ink, #1a1a1a))"'; }
 
+  // Moves the picture, and makes it smaller when that is not enough, so that every ball stays inside. pts has [x, y, z, radius]; box has the left, right, upper and lower border.
+  function fit(pts, o, box) {
+    var q = pts.map(function (a) { var p = S.place(a, o), r = o.scale * p.f * a[3]; return [p.x - o.cx - r, p.y - o.cy - r, p.x - o.cx + r, p.y - o.cy + r]; });
+    function end(k) { return (k < 2 ? Math.min : Math.max).apply(null, q.map(function (b) { return b[k]; })); }
+    var s = Math.min(1, (box[1] - box[0]) / (end(2) - end(0)), (box[3] - box[2]) / (end(3) - end(1)));
+    o.scale *= s;
+    o.cx = Math.min(Math.max(o.cx, box[0] - s * end(0)), box[1] - s * end(2));
+    o.cy = Math.min(Math.max(o.cy, box[2] - s * end(1)), box[3] - s * end(3));
+  }
+
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "turn", y: "tilt" },
@@ -82,11 +92,12 @@ chbFigure("group-map-turn", (function () {
     },
     draw: function (v, m, t) {
       var mol = ALL[v.pick - 1], o = { turn: mol.turn + v.turn, tilt: mol.tilt + v.tilt, cx: W / 2, cy: 132, scale: mol.scale };
+      fit(mol.atoms.map(function (a) { return a.slice(1).concat(0.36); }), o, [2, W - 2, 2, 268]);
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], names = [];
       mol.parts.forEach(function (part) {
         part[2].forEach(function (i) {
           var a = mol.atoms[i], p = S.place([a[1], a[2], a[3]], o);
-          out.push('<circle opacity="0.28" cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(0.9 * mol.scale) + '" ' + ink("fill", part[1]) + "/>");
+          out.push('<circle opacity="0.28" cx="' + t.f2(p.x) + '" cy="' + t.f2(p.y) + '" r="' + t.f2(0.9 * o.scale) + '" ' + ink("fill", part[1]) + "/>");
         });
         if (!names.some(function (n) { return n[0] === part[0]; })) names.push(part);
       });
