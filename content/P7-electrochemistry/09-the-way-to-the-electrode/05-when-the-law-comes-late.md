@@ -36,7 +36,7 @@ On the way out the current is 3.54 mA after 4.99 s and 2.57 mA after 9.99 s. Whi
 Do this for each pair of neighbours, and you get a new curve. It shows what a line drawn by eye would hide.
 
 ::: figure fig:way-slope-at-each-time {fig=p7-09-slope-at-each-time width=1}
-The power of the time, from pairs of points a factor of two or more apart. Filled dots: hydrogen goes out. Filled squares: hydrogen goes in. The line at −0.5 is Cottrell's law. The curve is the law for a foil with a closed back, computed with $D = \qty{2.2e-11}{m^2/s}$.
+The power of the time between neighbours in the table of @lab:way-when-the-law-comes-late. Filled dots: hydrogen goes out. Filled squares: hydrogen goes in. The line at −0.5 is Cottrell's law. The curve is the law for a foil with a closed back, computed with $D = \qty{2.2e-11}{m^2/s}$.
 :::
 
 On the way out the power is −0.34 at first. Between 2 and 20 s it is −0.46 to −0.48. After 50 s it falls to −1.4 and lower. So the law is there, but it comes late and it goes early. In this foil it lives for about twenty seconds.

@@ -89,7 +89,7 @@ $$ j = \frac{96{,}485\times7\times10^{-10}\times1}{4.69\times10^{-5}} = \qty{1.4
 
 So the prediction of this chapter was C. The voltage has not changed, but the way has become ten times longer. The people who said B thought of a thing that is used up at a steady pace. Here the hungry place itself moves away from the metal.
 
-::: figure fig:way-drag-the-time {fig=p7-09-drag-the-time width=1}
+::: figure fig:way-drag-the-time {fig=p7-09-drag-the-time width=1 interactive=p7-drag-the-time}
 The profile with its tangent, and the current. In the moving picture you change the time, and the slope and the current move together.
 :::
 

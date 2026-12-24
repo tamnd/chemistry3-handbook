@@ -38,8 +38,8 @@ The metal has 0 in its box and all other boxes have 1. Carry the row forward for
 *Compare.* The exact law of the next section gives a rise of 0.326 at this time. The pencil has 0.959 of it, so it is 4 percent too low.
 :::
 
-::: figure fig:way-walk-the-row {fig=p7-09-walk-the-row width=1}
-The row of boxes after 0, 1, 4 and 16 steps. In the moving picture you go forward step by step. The metal at the left eats, and the hollow grows into the liquid.
+::: figure fig:way-walk-the-row {fig=p7-09-walk-the-row width=1 interactive=p7-walk-the-row}
+The row of boxes after 0, 1, 4 and 16 steps. In the moving picture you go forward step by step. The curve there is the exact law of the next section. The metal at the left eats, and the hollow grows into the liquid.
 :::
 
 No particle in this game knows where the metal is. None of them goes there on purpose. Still, the crowd fills the empty place, and it does so because of a count: *from a full box more particles jump than from an empty one.*

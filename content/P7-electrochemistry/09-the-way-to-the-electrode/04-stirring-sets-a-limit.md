@@ -94,8 +94,8 @@ Our partner meets a disc in water at 25 °C with $\nu_\mathrm{k} = \qty{0.89e-6}
 
 In still water the layer had 14 µm after a tenth of a second. A motor holds it at that moment for as long as it runs. @fig:way-opening-stir-and-jump is explained: after 20 s of rest the layer was 0.21 mm, the disc cut it down to 14 µm, and the current grew by a factor of 14.
 
-::: figure fig:way-spin-the-disc {fig=p7-09-spin-the-disc width=1}
-The still layer and the limit of the current for one speed. In the moving picture you change the speed of the disc.
+::: figure fig:way-spin-the-disc {fig=p7-09-spin-the-disc width=1 interactive=p7-spin-the-disc}
+The still layer and the limit of the current for one speed. In the moving picture you change the speed of the disc. Its second slider makes the crossing slow; you will want it in @sec:way-two-in-a-row.
 :::
 
 Does a real disc do this? In 2026 a group in Hungary, Estonia and Switzerland published open data of a gold disc in weakly alkaline water [@hideg2026]. At a high enough potential $\ce{OH-}$ gives its electrons and becomes oxygen:
@@ -106,7 +106,7 @@ At pH 10 there is only about 0.1 mmol/L of $\ce{OH-}$, so the metal is soon hung
 The limiting current of a gold disc against the root of its speed, for three values of pH. Dots: read by us from the open data at the flattest place of each curve. Lines: through zero and the mean of the dots. Data: Hideg and others, 2026, CC BY 4.0 [@hideg2026]; we took means and divided by the area of the disc.
 :::
 
-The dots lie on lines through zero, within 8 percent for these three. Between the lowest and the highest line the concentration grows by a factor of 7.2, and so does the current: 7.0. The metal does not matter either. On platinum, in the same water, the ceiling is within 6 percent of that on gold, although platinum reaches it 0.15 V earlier.
+The dots lie on lines through zero, within 8 percent for these three. Between the lowest and the highest line the concentration grows by a factor of 6.4, and so does the current: 6.5. The metal does not matter either. On platinum, in the same water, the ceiling is within 6 percent of that on gold, although platinum reaches it 0.15 V earlier.
 
 ## Two waits in a row {#sec:way-two-in-a-row}
 
@@ -129,7 +129,7 @@ Only the second wait depends on the speed. So plot $1/j$ against $1/\sqrt\omega$
 One over the current density of the gold disc at pH 10.1, for seven speeds. Filled dots, lower line: on the ceiling. Filled squares, upper line: 0.10 V below that potential, where the current has not reached the ceiling. Both lines have about the same slope, but the upper one does not end at zero. Data: Hideg and others, 2026, CC BY 4.0 [@hideg2026]; means and reciprocals are ours.
 :::
 
-For the upper line the wait that remains is about 1.0 cm²/mA, so $j_\mathrm{k}$ is about 1 mA/cm². The squares bend a little away from the straight line. So the model of two waits is good here, but not perfect. The authors themselves use a richer one.
+For the upper line the wait that remains is about 1.0 cm²/mA, so $j_\mathrm{k}$ is about 1 mA/cm². The lower line ends a little below zero, at −0.3, because the measured ceiling grows slightly faster than the root. The squares bend a little away from their line. So the model of two waits is good here, but not perfect. The authors themselves use a richer one.
 
 Now you can say what a spoon does. It makes $j_\mathrm{lim}$ larger and leaves $j_\mathrm{k}$ as it is. If stirring changes a current, the way was slow. If it changes nothing, the crossing was slow.
 
@@ -171,7 +171,7 @@ A disc has a radius of 5 µm. Which steady current has it with our partner? How 
 :::
 
 ::: figure fig:way-small-disc-stands-still {fig=p7-09-small-disc-stands-still width=1}
-Current density after a step, on two axes with powers of ten. The large disc, 0.5 mm in radius, follows the root of the time for minutes. The tiny one, 5 µm, soon keeps its current. Computed with the two parts of @eq:way-sphere, where $\pi r/4$ stands in place of $r_0$.
+Current density after a step, on two axes with powers of ten. The large disc, 0.5 mm in radius, follows the root of the time (dashed) for about a second, and then its edge helps. The tiny one, 5 µm, soon keeps its current. Computed with the two parts of @eq:way-sphere, where $\pi r/4$ stands in place of $r_0$.
 :::
 
 Tiny discs have a second gift. A current of a nanoampere loses almost no voltage in the liquid. Volumes P12 and A7 use them as tools.
