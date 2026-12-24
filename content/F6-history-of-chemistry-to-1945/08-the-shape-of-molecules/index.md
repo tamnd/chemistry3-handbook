@@ -35,7 +35,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need the [[constitutional-isomers]] of volume F4, Chapter 8, and the two hands of a molecule from volume O1, Chapter 6. From Chapter 7 of this volume you need only one thing: about 1858 not everybody used the same atomic weights.
+You need the constitutional isomers of volume F4, Chapter 8, and the two hands of a molecule from volume O1, Chapter 6. From Chapter 7 of this volume you need only one thing: about 1858 not everybody used the same atomic weights.
 
 1. How many bonds has a carbon atom, an oxygen atom, a hydrogen atom?
 2. There are two substances with the formula $\ce{C2H6O}$. Draw both.
