@@ -15,7 +15,7 @@ Take the second line away from the first: $3e = 12$, so $e = 4$. Then $a + b = 4
 Taking apart by looking. Four times the row $\mathrm{E}$ comes off first, because it is the only one with a minus in the column of the turns. What is left has one single mirror sign.
 :::
 
-This is honest work, and for a small table it is quick. You ask which row alone can explain a number, take it away, and look at the rest. For the slip of paper from the opening it is hard: ten rows give ten equations with ten unknown numbers. We want a sum that finds *one* of the unknown numbers and does not care about the others.
+This is honest work, and for a small table it is quick. You ask which single row can explain a number, take it away, and look at the rest. For the slip of paper from the opening it is hard: ten rows give ten equations with ten unknown numbers. We want a sum that finds *one* of the unknown numbers and does not care about the others.
 
 ## How often is the row of ones in it? {#sec:apt-ones}
 
@@ -34,7 +34,7 @@ $$ n = \frac1h \sum_R \chi(R) . $$ {#eq:apt-ones}
 The number of patterns that no move changes is the mean of the characters.
 :::
 
-*This is proved, for each group with a finite number of moves.* Nothing in it was checked by example. Notice one thing more: $n$ is a number of directions, and a number of directions is whole. For the twelve arrows of ammonia the mean is $(12 + 2 \cdot 0 + 3 \cdot 2)/6 = 3$. Three patterns stay as they are under all six moves, and you found $a = 3$ by looking.
+*This is proved, for each group with a finite number of moves.* Nothing in it was checked by example. Notice one thing more: $n$ counts directions, and a count is whole. For the twelve arrows of ammonia the mean is $(12 + 2 \cdot 0 + 3 \cdot 2)/6 = 3$. Three patterns stay as they are under all six moves, and you found $a = 3$ by looking.
 
 ::: figure fig:apt-weights {fig=f7-07-weights-of-the-classes width=1}
 Six moves, one box for each. In a table the three mirrors share one column, and so its number must be taken three times.

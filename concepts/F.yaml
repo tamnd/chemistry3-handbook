@@ -1792,7 +1792,7 @@
   term:
     en: reduction formula
     vi: công thức khai triển biểu diễn
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/01-how-much-of-each-row
   prerequisites: [character-table]
 - id: direct-product
   term:
@@ -1800,7 +1800,7 @@
     vi: tích trực tiếp
   forms:
     en: [direct products]
-  home: F7/07-taking-apart
+  home: F7/07-taking-apart/03-row-times-row
   prerequisites: [character-table]
 - id: degree-of-freedom
   term:

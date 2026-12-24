@@ -7,7 +7,7 @@ Methane, a cube and an octahedron have more moves than anything else in this vol
 ## The tetrahedron {#sec:apt-tetrahedron}
 
 ::: example ex:apt-table-of-td (The table of methane)
-*The moves.* Methane has 24 moves in five classes: $E$, $8C_3$, $3C_2$, $6S_4$ and $6\sigma_\mathrm{d}$ (@ex:mtb-classes-of-methane).
+*The moves.* Methane has 24 moves in five classes: $E$, $8C_3$, $3C_2$, $6S_4$ and $6\sigma_\mathrm{d}$ (@fig:mtb-classes-methane).
 
 *The first column.* Five squares, one of them 1, add up to 24. The only way is $1 + 1 + 4 + 9 + 9$. So there are rows with 1, 1, 2, 3 and 3 directions: two letters $\mathrm{A}$, one $\mathrm{E}$ and two $\mathrm{T}$.
 
@@ -24,7 +24,7 @@ Methane, a cube and an octahedron have more moves than anything else in this vol
 The table of the tetrahedron grows, one tool after the other.
 :::
 
-Two dozen numbers and not one of them learned. *The ten right angles are checked by the program.* You can check one that no step has used, $\mathrm{T_1}$ with $\mathrm{T_2}$: $9 + 0 + 3 - 6 - 6 = 0$.
+Twenty-five numbers, and not one of them learned. *The ten right angles are checked by the program.* You can check one that no step has used, $\mathrm{T_1}$ with $\mathrm{T_2}$: $9 + 0 + 3 - 6 - 6 = 0$.
 
 ## The octahedron {#sec:apt-octahedron}
 
@@ -102,7 +102,7 @@ $$ \frac{90 + 6\cdot6 + 3\cdot6}{24} = \frac{144}{24} = 6 $$
 
 *And with mirrors?* Now let the 48 moves of the whole octahedron act, so that a thing and its mirror image count as one. The inversion leaves 6, a mirror $\sigma_\mathrm{d}$ leaves 6, a mirror $\sigma_\mathrm{h}$ leaves 18, and $S_4$ and $S_6$ leave none. The mean is $(144 + 6 + 6\cdot6 + 3\cdot18)/48 = 240/48 = 5$.
 
-*Six and five.* With turns only you find one more. So exactly one of the five shapes comes as a pair of hands: two forms that are mirror images of each other and cannot be turned into each other (@prop:fbd-hand). It is the one in which no color stands opposite itself.
+*Six and five.* With turns only you find one more. So exactly one of the five shapes comes as a pair of hands: two forms that are mirror images of each other and cannot be turned into each other (@sec:fbd-mirror-picture). It is the one in which no color stands opposite itself.
 :::
 
 ::: figure fig:apt-two-two-two {fig=f7-07-two-two-two width=1 interactive=two-two-two}
@@ -119,7 +119,7 @@ The counts of F4 again, now as means over the twelve turns of a hexagon.
 
 The four results are 3, 3, 6 and 10, as in F4 (@fig:rin-counts).
 
-The count by a mean is often called *Burnside's lemma*, after William Burnside, who proved it in a book of 1897. He named Georg Frobenius as the finder, with a work of 1887, and Augustin-Louis Cauchy knew it already in 1845. A paper of 1979 therefore calls it "the lemma that is not Burnside's" [@wikipediaburnsideslemma2026]. Frobenius is the same man who found the characters. We have not opened the old books.
+The count by a mean is often called *Burnside's lemma*, after William Burnside, who proved it in a book of 1897. He named Georg Frobenius as the finder, with a work of 1887, and Augustin-Louis Cauchy knew it already in 1845. So a paper of 1979 has the title "A lemma that is not Burnside's" [@wikipediaburnsideslemma2026]. Frobenius is the same man who found the characters. We have not opened the old books.
 
 And chemistry? Alfred Werner used such counts to find a shape that nobody could see. Three shapes were in question for six ligands round a metal: a flat hexagon, a prism and an octahedron. In his Nobel lecture he says that for a complex with four ligands of one kind and two of another the plane and the prism ask for three forms, and the octahedron asks for two. His group had looked at many series of cobalt compounds, and never found more than two forms [@nobel1913]. You can check his numbers in @exr:apt-werner.
 

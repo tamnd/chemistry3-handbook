@@ -4,7 +4,7 @@ title: When the result is not whole
 
 You cannot have two and a third patterns. So each $n_i$ is a whole number, zero or more. This makes the reduction formula one of the few tools in science that tell you themselves when you have used them badly.
 
-::: proposition prop:apt-whole-numbers (A fraction is an error) {lean="none: a number of directions is whole"}
+::: proposition prop:apt-whole-numbers (A fraction is an error) {lean="none: a count is whole"}
 If the reduction formula gives a fraction or a negative number, then there is an error in the list, in the table or in the sum. A sum over all moves that is right can always be divided by $h$.
 :::
 
@@ -65,7 +65,7 @@ A list for the three hydrogen atoms of ammonia, with three arrows on each. The f
 It would be good to end here, but we must say what the test does *not* do. A fraction proves that there is an error. Whole numbers do not prove that there is none.
 
 ::: pitfall pit:apt-whole-and-wrong (Whole numbers can be wrong, too)
-In the mirror two atoms stay, and each brings  + 1 - 1 = 1$. Somebody counts the signs the wrong way round, 569JNRXghkl1 - 1 + 1 = -1$, for both of them. With 12, 0, −2 the formula gives 1, 3 and 4: three whole numbers, and two of them are wrong. An error of 2 in the number for the mirrors moves the results by a whole step, and the test is silent.
+In the mirror two atoms stay, and each brings $1 + 1 - 1 = 1$. Somebody counts the signs the wrong way round, $-1 - 1 + 1 = -1$, for both of them. With 12, 0, −2 the formula gives 1, 3 and 4: three whole numbers, and two of them are wrong. An error of 2 in the number for the mirrors moves the results by a whole step, and the test is silent.
 
 So test the list by itself. The first number is the number of directions. For the other numbers go back to the molecule: which atoms stay, and what happens to their arrows?
 :::
