@@ -19,7 +19,7 @@ The idea has a good root. The first half of the sentence does sound like a defin
 :::
 
 ::: misconception mis:scp-plant-from-soil (A plant takes its substance from the soil)
-"A tree eats the earth with its roots, and so it grows." You may have thought so in the prediction at the start of this chapter. Then you are in good company. In a study 22 pupils were interviewed who had grown plants in class and weighed them. Many of them changed the *meaning* of the result until it fitted what they had believed before [@dauer2014]. The authors write that most high school and college students think that the added weight of a plant comes from nutrients in the soil.
+"A tree eats the earth with its roots, and so it grows." You may have thought so in the prediction at the start of this chapter. Then you are in good company. In a study 22 pupils were interviewed who had grown plants in class and weighed them. Some of them changed the *meaning* of the result until it fitted what they had believed before [@dauer2014]. The authors write that most high school and college students think that the added weight of a plant comes from nutrients in the soil.
 
 What does the balance say? In @sec:scp-willow the earth could have given 0.076 percent of the tree and not more. The rest came from water and, as you saw in @sec:scp-missing, from a gas in the air.
 

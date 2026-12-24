@@ -15,7 +15,7 @@ A good sceptic does not stop at "perhaps". He looks for a case in which the two 
 
 *What the claim demands.* The elements are in the wood before we light anything. They cannot know which kind of fire is coming. So both fires must give the same list.
 
-*What was done and seen.* Boyle takes the wood of the guaiacum, a tree of the Caribbean. Burnt with an open fire in a chimney, it gives ashes and soot. The same wood, heated in a closed vessel, gives "Oyl, Spirit, Vinegar, Water and Charcoal" [@boyle1680, page 49].
+*What was done and seen.* Boyle takes the wood of the guaiacum, a tree of the Caribbean. Burnt with an open fire in a chimney, it gives ashes and soot. The same wood, heated in a closed vessel, gives "Oyl, Spirit, Vinegar, Water and Charcoal" [@boyle1680, page 49]. "Closed" means closed to the air of the room. The vessel is a retort: it has a neck, through which the vapours leave, and a second glass receives them.
 
 *What follows.* The lists do not agree. Not one name stands on both. At least one of the two fires has done more than open the box, and we do not know which one.
 
@@ -23,7 +23,7 @@ A good sceptic does not stop at "perhaps". He looks for a case in which the two 
 :::
 
 ::: figure fig:scp-two-fires {fig=f6-03-open-and-closed-fire width=1}
-One wood and two fires. The two lists are those of Boyle. The drawing shows only what goes in and what comes out. It is a report from a laboratory of that time and nothing to try, because a shut vessel over a fire can burst.
+One wood and two fires. The two lists are those of Boyle. The drawing shows only what goes in and what comes out. It is a report from a laboratory of that time and nothing to try, because a vessel over a fire can burst.
 :::
 
 How many parts does a body have, by the way? That should at least be a fixed number. Gold stays gold in the fire and gives not one element [@boyle1680, page 33]. Many woods give three or four things. Blood gives five: phlegm, spirit, oil, salt and earth [@boyle1680, page 34]. *Phlegm* was the word for the watery part, and *spirit* for something that comes over easily and has a strong smell.
@@ -61,7 +61,7 @@ Themistius says: "All bodies are made of four elements, and the fire shows it." 
 One must be fair here as well. Carneades has not shown that there are no elements. He has not shown that there are not four of them. He has shown that *this witness* cannot settle the matter. In court this is a common result, and it does not set anybody free.
 
 ::: remark rem:scp-today-element (What we know today)
-An [[element>]] is a substance all of whose atoms have the same number of protons. Wood consists mostly of three elements, carbon, oxygen and hydrogen. None of them stands on the list of Themistius. Water, smoke and most of the ash are compounds. Many of them are only made in the fire, some with oxygen from the air. The charcoal in the closed vessel comes nearest to an element: it is mostly carbon.
+An [[element>]] is a substance all of whose atoms have the same number of protons. Wood consists mostly of three elements, carbon, oxygen and hydrogen. None of them stands on the list of Themistius. Water is a compound, and smoke and ash are mixtures, mostly of compounds. Many of these are only made in the fire, some with oxygen from the air. The charcoal in the closed vessel comes nearest to an element: it is mostly carbon.
 
 Boyle's demand "not made of any other bodies" is still a good one. His way to test it, take apart and look, needs a balance, and it can only say "not yet taken apart". This is the way that you will meet in Chapter 5.
 :::

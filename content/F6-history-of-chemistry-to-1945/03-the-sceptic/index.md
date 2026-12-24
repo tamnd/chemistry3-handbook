@@ -29,7 +29,7 @@ After this chapter you can:
 - say what fire can show about the parts of a body and what it cannot show;
 - compute what the willow of van Helmont says, and name the thing that nobody weighed;
 - use a colour as a test, and say where the test is blind;
-- name people who worked in the house of Lady Ranelagh in London, and say who told us of them.
+- name people who worked for Boyle or beside him, and say who told us of them.
 
 ## Are you ready?
 

@@ -147,7 +147,7 @@ Go from molecules to moles first: 420 of a million molecules are 420 of a millio
 1. $42 \times 420/10^6 = 0.0176$ mol. With 44.0 g/mol this is 0.78 g.
 2. 0.50 g of carbon needs $0.50 \times 44.0/12.0 = 1.8$ g of carbon dioxide.
 3. $1.83/0.78 = 2.4$ m³. If the leaf takes only a third, 7 m³ must pass it, for one gram.
-4. The hall has 15,000 m³. The tree used at least $37\,000 \times 2.4 = 88\,000$ m³, which is about six halls, and with a third about 18. In 1650 there was less carbon dioxide in the air than today, so it was more air still.
+4. The hall has 15,000 m³. The tree used at least 37,000 × 2.4 = 89,000 m³, which is about six halls, and with a third about 18. In 1650 there was less carbon dioxide in the air than today, so it was more air still.
 5. The wind blows in any case. The gas has no colour and no smell, and it is less than one molecule in two thousand. Nobody can miss what nobody knows. You need a reason to weigh the air, and the reason came in the century after him.
 :::
 

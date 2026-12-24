@@ -50,6 +50,6 @@ The pages of van Helmont on air, water, the tree and gas fit on one screen, in t
 
 ## Answers to the last question of the two labs
 
-*Violets of today* (@sec:scp-violets-change). We expect a weaker red, or a pink with some violet in it. A colour can say "more" or "less" when you compare it with a row of cups in which you know the amounts. Without such a row "a bit pink" is only a word. Nobody has tried this for the book yet.
+*Violets of today* (@sec:scp-violets-change). In a town with soft water we expect a weaker red, or a pink with some violet in it. In a town with hard water we expect almost no change from the cup with water, because what makes the water hard also uses up acid, and one drop has too little for five teaspoons. A colour can say "more" or "less" when you compare it with a row of cups in which you know the amounts. Without such a row "a bit pink" is only a word. Nobody has tried this for the book yet.
 
 *Who weighed what?* (@sec:scp-who-weighed-change). There are several good answers. A glass bell over the whole plant shuts off the air. If the plant stops growing under it, the air has something to do with it. With a second pot *without* a tree, which gets the same water, one sees how much earth is lost as dust. What helps most is a thing that weighs what one does not see, and for this somebody must first believe that there is something to weigh.

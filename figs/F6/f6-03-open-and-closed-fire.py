@@ -8,7 +8,7 @@ assert not set(OPEN) & set(CLOSED)
 
 
 @figure("f6-03-open-and-closed-fire", size=(FULL, 2.45), aspect="auto", kind="drawing",
-        alt="Two halves. Left: the wood burns in an open fire, and ashes and soot come out. Right: the same wood in a closed vessel over a fire, and oil, spirit, vinegar, water and charcoal come out. No name stands on both lists.")
+        alt="Two halves. Left: the wood burns in an open fire, and ashes and soot come out. Right: the same wood in a closed vessel over a fire, with a neck that leads into a second glass, and oil, spirit, vinegar, water and charcoal come out. No name stands on both lists.")
 def fires(c):
     canvas(c, FULL, 2.45)
     half = W / 2
@@ -24,8 +24,13 @@ def fires(c):
     for x in (1.3, 2.2):
         puff(c, x, 3.6, 1.4, 0.22)
     x = half + 0.1
-    flames(c, x + 0.6, x + 2.9, 1.0, 0.95, 5)
-    c.rounded_rect(x + 0.35, 2.05, x + 3.15, 3.3, 0.5, color=CLAY, width=1.5, fill=tint(CLAY, 0.75))
-    stick(c, x + 0.75, 2.5, x + 2.6, 2.75, 0.2)
-    say(c, x + 1.75, 3.7, "shut", color=CLAY)
+    flames(c, x + 0.35, x + 1.95, 1.0, 0.95, 4)
+    fill = tint(CLAY, 0.75)
+    c.polygon([(x + 1.5, 3.5), (x + 1.75, 3.05), (x + 2.75, 2.1), (x + 2.95, 2.3), (x + 1.85, 3.5)], color=CLAY, width=1.5, fill=fill)
+    c.rounded_rect(x + 0.2, 2.05, x + 2.1, 3.5, 0.6, color=CLAY, width=1.5, fill=fill)
+    c.polygon([(x + 1.6, 3.42), (x + 1.95, 2.95), (x + 2.3, 2.62), (x + 2.35, 2.95), (x + 1.85, 3.46)], color=fill, width=0.1, fill=fill)
+    stick(c, x + 0.5, 2.5, x + 1.75, 2.7, 0.2)
+    c.rounded_rect(x + 2.6, 1.05, x + 3.4, 2.15, 0.25, color=CLAY, width=1.2, fill="#ffffff")
+    say(c, x + 0.2, 4.6, "closed to the air,", color=CLAY, pos="right")
+    say(c, x + 0.2, 4.1, "with a neck and a glass", color=CLAY, pos="right")
     say(c, W / 2, 0.35, "The same wood. Not one name stands on both lists.")

@@ -7,7 +7,7 @@ title: Who Else Was in the Room
 On the title page stands one name. In the houses where this work was done, many people came and went. Here are those of whom at least one source tells, and we say which one.
 
 ::: figure fig:scp-house {fig=f6-03-house-in-pall-mall width=1}
-The house of Lady Ranelagh in Pall Mall, London, as a list and not as a plan. Under each name stands who tells us of the person. The last chair is for those of whom we know only the work.
+Six chairs for people around Boyle. Not all of them were in the house of Lady Ranelagh. Under each name stands who tells us of the person. The last chair is for those of whom we know only the work.
 :::
 
 *Katherine Jones, Lady Ranelagh, London, 1615 to 1691.* She was the older sister of Robert Boyle. In the 1650s he had a laboratory in her house in London, and later he lived with her until they both died. An encyclopedia of today says that they shared medical remedies, promoted each other's ideas and edited each other's manuscripts [@wikipediaranelagh2026]. In 1649, at the age of 22, he wrote to her that his laboratory was "a kind of Elysium" to him, a paradise [@dnbboyle]. The house was hers. An earl had put two houses in Pall Mall into her hands about 1664, and later there was a plan with a laboratory at the back [@surveypallmall]. She died on 23 December 1691, and he died one week later [@dnbboyle].
