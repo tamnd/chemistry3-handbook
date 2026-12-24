@@ -185,7 +185,7 @@ Trong hình của bạn, mỗi hàng chấm bắt đầu ở một H và kết t
 :::
 
 ::: solution exr:ice-strawberry
-(a) Chừng nào quả dâu còn đông cứng, nước đá giữ mọi thứ ở đúng chỗ. Vì vậy trông nó hoàn hảo. Khi nước đá tan, những vách đã vỡ không giữ được nước, và quả dâu xẹp xuống. Các công ti thực phẩm làm đông quả thật nhanh, vì khi ấy các tinh thể vẫn nhỏ và ít làm hỏng quả hơn.
+(a) Chừng nào quả dâu còn đông cứng, nước đá giữ mọi thứ ở đúng chỗ. Vì vậy trông nó hoàn hảo. Khi nước đá tan, những vách đã vỡ không giữ được nước, và quả dâu xẹp xuống. Các công ty thực phẩm làm đông quả thật nhanh, vì khi ấy các tinh thể vẫn nhỏ và ít làm hỏng quả hơn.
 
 (b) Không có nước thì không có nước đá nào lớn lên được. Vì vậy hạt giống có thể sống qua một mùa đông lạnh.
 :::

@@ -12,7 +12,7 @@ Hai cái cốc. Ở cốc bên trái, một viên nước đá nổi trên nư�
 
 Tháng Một, một cái hồ ở xứ lạnh đóng lại. Một lớp băng nằm trên mặt hồ, và người ta trượt băng trên đó. Băng chính là nước đá. Dưới lớp băng nước vẫn lỏng, và cá bơi ở đó cho đến mùa xuân.
 
-Cảnh này quen đến mức trông không còn lạ nữa. Nhưng hãy nghĩ đến một cây nến nhỏ đã cháy được một lúc. Phần sáp trong đã nóng chảy ở bên trên, còn phần sáp rắn nằm bên dưới. Gần như chất nào cũng thế: chất rắn nặng hơn chất lỏng của nó có cùng thể tích, và nó chìm. Một loại sáp thông dụng có 0,85 g trong mỗi xentimét khối khi rắn, và 0,74 g khi nóng và lỏng [@silvanava2022]. Nếu nước cũng làm như vậy, mỗi đêm lạnh sẽ gửi băng xuống đáy hồ, và băng sẽ lớn dần từ đáy lên mặt.
+Cảnh này quen đến mức trông không còn lạ nữa. Nhưng hãy nghĩ đến một cây nến nhỏ đã cháy được một lúc. Phần sáp nóng chảy, trong suốt, nằm ở bên trên, còn phần sáp rắn nằm bên dưới. Gần như chất nào cũng thế: chất rắn nặng hơn chất lỏng của nó có cùng thể tích, và nó chìm. Một loại sáp thông dụng có 0,85 g trong mỗi xentimét khối khi rắn, và 0,74 g khi nóng và lỏng [@silvanava2022]. Nếu nước cũng làm như vậy, mỗi đêm lạnh sẽ gửi băng xuống đáy hồ, và băng sẽ lớn dần từ đáy lên mặt.
 
 Nước còn làm nhiều điều lạ hơn. Trong các chất lỏng ở bếp nhà bạn, nước có phân tử nhỏ nhất, thế mà nó sôi ở nhiệt độ cao hơn cồn. Nó leo lên trong khăn giấy. Những con côn trùng nhỏ đứng được trên mặt nước. Đằng sau tất cả là một lí do, và bạn đã gặp dấu vết của nó: ethanol sôi cao hơn 103 độ so với một chất ether gồm cùng những nguyên tử ấy (@ex:gec-same-size). **Vì sao băng trên hồ không chìm?**
 

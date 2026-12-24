@@ -1,7 +1,7 @@
 ---
 title: Nước đá cần chỗ
 source: content/S14-bonding-and-structure/10-hydrogen-bonds/03-ice-needs-room.md
-source_hash: a953f4e0
+source_hash: 87fa0e92
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Vẫn những phân tử ấy, nay cần ít chỗ hơn. Đây là toàn bộ b�
 Một xentimét khối nước đá ở 0 °C có 0,9167 g [@iapws2009], và một xentimét khối nước ở 0 °C có 0,9998 g [@nistfluid2026].
 
 *Một phân tử.* Một mol nước có 18,015 g và $6{,}022 \times 10^{23}$ phân tử. Trong nước đá, một phân tử có khoảng không gian là
-$$ \frac{18.015}{0.9167 \times 6.022 \times 10^{23}} = 3.26 \times 10^{-23} \text{ cm}^3 = 0.0326 \text{ nm}^3, $$
+$$ \frac{\qty{18.015}{}}{\qty{0.9167}{} \times \qty{6.022}{} \times 10^{23}} = \qty{3.26}{} \times 10^{-23} \text{ cm}^3 = \qty{0.0326}{} \text{ nm}^3, $$
 và trong nước, cũng tính như thế, là 0,0299 nm³.
 
 *So sánh.* $0{,}0326/0{,}0299 = 1{,}09$. Nước đá cần thêm 9 phần trăm chỗ.

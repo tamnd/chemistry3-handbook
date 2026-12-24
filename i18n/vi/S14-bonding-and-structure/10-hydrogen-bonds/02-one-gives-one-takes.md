@@ -1,7 +1,7 @@
 ---
 title: Liên kết hydrogen
 source: content/S14-bonding-and-structure/10-hydrogen-bonds/02-one-gives-one-takes.md
-source_hash: 607b3be2
+source_hash: 6f3e0e48
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,10 +50,10 @@ Trong nước đá, từ oxygen đến oxygen là 276 pm [@goto1990]. Liên kế
 *Mua để tách nước đá ra.* Ở 0 °C, làm nóng chảy một mol nước đá tốn 6,01 kJ, và biến nước thành hơi tốn thêm 45,05 kJ [@rossini1952]. Cộng lại là 51,06 kJ. Trong hơi, mọi phân tử đều tự do, nên mọi hàng chấm đều đã được trả tiền.
 
 *Cho một phân tử.* Một electronvolt cho mỗi phân tử là 96,5 kJ cho một mol:
-$$ \frac{51.06}{96.5} = 0.529 \text{ eV}. $$
+$$ \frac{\qty{51.06}{}}{\qty{96.5}{}} = \qty{0.529}{} \text{ eV}. $$
 
 *Có bao nhiêu hàng chấm?* Trong nước đá, có bốn hàng chấm đi đến mỗi phân tử. Mỗi hàng chấm thuộc về hai phân tử, nên mỗi phân tử được tính $4/2 = 2$ hàng chấm. Một hàng chấm giá
-$$ \frac{0.529}{2} = 0.26 \text{ eV}. $$
+$$ \frac{\qty{0.529}{}}{2} = \qty{0.26}{} \text{ eV}. $$
 
 *So sánh.* Liên kết O-H giá 4,80 eV. Tức là đắt gấp $4{,}80/0{,}26 = 18$ lần.
 :::
