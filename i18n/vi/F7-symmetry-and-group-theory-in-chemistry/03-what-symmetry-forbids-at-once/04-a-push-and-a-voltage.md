@@ -41,7 +41,7 @@ Một lưới tổ ong gồm dấu cộng và dấu trừ, lúc nghỉ và lúc 
 Hãy tính. Lấy độ dài một mũi tên nhỏ làm 1. Hai mũi tên dưới làm thành góc 60° với đường thẳng đứng đi xuống. Tổng dọc theo đường của lực ép là
 $$ p = 1 - 2\cos 60° = 0. $$
 Khi bị ép, giả sử góc này tăng thêm 10°. Các liên kết giữ nguyên độ dài, và
-$$ p = 1 - 2\cos 70° = 1 - 0.684 = 0.316. $$
+$$ p = 1 - 2\cos 70° = 1 - \qty{0.684}{} = \qty{0.316}{}. $$
 Vậy ở mỗi dấu cộng còn lại gần một phần ba mũi tên. Dấu cộng nào trong tấm cũng cho như thế, và tất cả cộng lại với nhau. Trong một tinh thể thật, góc thay đổi ít hơn 10° rất nhiều, nhưng có rất nhiều lớp điện tích.
 
 Hãy quay lưới tổ ong 180° trong mặt phẳng của nó. Dấu cộng và dấu trừ đổi chỗ cho nhau. Với một tấm phẳng, phép quay nửa vòng cũng giống như phép nghịch đảo với một tinh thể. Lưới tổ ong không có phép ấy, còn bàn cờ thì có.
@@ -56,7 +56,7 @@ Một mảnh muối mỏ, và cũng mảnh ấy sau phép nghịch đảo qua io
 
 Thạch anh là $\ce{SiO2}$. Mỗi nguyên tử silicon nằm giữa bốn nguyên tử oxygen, và mỗi nguyên tử oxygen nối hai nguyên tử silicon. Khi ta đi dọc theo trục chính, các tứ diện leo lên theo một đường xoắn ốc. Cứ sau một phần ba vòng là đến bậc thang tiếp theo.
 
-Đường xoắn ốc thì có tay, nên thạch anh không có gương và không có tâm. Lớp của nó là $\mathrm{D_3}$: một trục bậc ba và ba phép quay nửa vòng quanh trục ngang, tất cả sáu phép. Ở đây có một khác biệt nhỏ so với phân tử. Phép quay 120° của đường xoắn ốc chỉ đưa tinh thể lên trùng với chính nó khi kèm theo một phép dời dọc theo trục, đúng một bậc thang. Với tổng các điện tích trong một mảnh lớn, một phép dời như thế, ngắn hơn một nanomet, chẳng làm khác đi chút nào. Vậy trong mọi câu hỏi của mục này, ta quên các phép dời đi. Danh sách phép còn lại gọi là *lớp tinh thể*.
+Đường xoắn ốc thì có tay, nên thạch anh không có gương và không có tâm. Lớp của nó là $\mathrm{D_3}$: một trục bậc ba và ba phép quay nửa vòng quanh trục ngang, tất cả sáu phép. Ở đây có một khác biệt nhỏ so với phân tử. Phép quay 120° của đường xoắn ốc chỉ đưa tinh thể lên trùng với chính nó khi kèm theo một phép dời dọc theo trục, đúng một bậc thang. Với tổng các điện tích trong một mảnh lớn, một phép dời như thế, ngắn hơn một nanômét, chẳng làm khác đi chút nào. Vậy trong mọi câu hỏi của mục này, ta quên các phép dời đi. Danh sách phép còn lại gọi là *lớp tinh thể*.
 
 ::: figure fig:fbd-quartz {fig=f7-03-quartz-without-a-centre width=1 interactive=quartz-without-a-centre}
 Thạch anh, nhìn dọc theo trục chính và nhìn từ bên cạnh. Các con số cho biết độ cao của nguyên tử silicon, tính bằng bậc thang. Sau ba bậc thì mẫu hình bắt đầu lại. Hình bên phải cho thấy phép nghịch đảo biến hình bên trái thành gì: đường xoắn ốc leo theo chiều ngược lại.

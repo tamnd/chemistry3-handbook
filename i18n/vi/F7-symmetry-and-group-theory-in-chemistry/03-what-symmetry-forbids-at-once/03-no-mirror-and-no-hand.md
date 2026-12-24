@@ -27,7 +27,7 @@ Bên trái là tờ giấy, ở giữa là ảnh của nó trong cái gương n�
 :::
 
 Ta có thể kiểm tra bằng số. Lấy tâm hình vuông làm gốc toạ độ, và đo bằng nửa cạnh của nó. Điểm giữa của bốn mép tự do nằm ở
-$$ (1,\ 0.7,\ h),\quad (-0.7,\ 1,\ -h),\quad (-1,\ -0.7,\ h),\quad (0.7,\ -1,\ -h). $$
+$$ (1\text{;}\ \qty{0.7}{}\text{;}\ h),\quad (-\qty{0.7}{}\text{;}\ 1\text{;}\ -h),\quad (-1\text{;}\ -\qty{0.7}{}\text{;}\ h),\quad (\qty{0.7}{}\text{;}\ -1\text{;}\ -h). $$
 Cái gương nằm phẳng đổi dấu của $z$. Phép quay một phần tư vòng đổi $(x,\ y)$ thành $(-y,\ x)$. Hãy đi theo điểm thứ nhất: $(1;\ 0{,}7;\ h)$ đi đến $(1;\ 0{,}7;\ -h)$, rồi đến $(-0{,}7;\ 1;\ -h)$. Đó là điểm thứ hai. Điểm thứ hai đi đến $(-0{,}7;\ 1;\ h)$, rồi đến $(-1;\ -0{,}7;\ h)$, tức là điểm thứ ba. Điểm thứ ba đến điểm thứ tư, và điểm thứ tư đến điểm thứ nhất. Cả bốn chỗ lại đầy.
 
 Vậy danh sách là $E$, $S_4$, $C_2$ và $S_4$ làm ba lần. Ô là $\mathrm{S_4}$. Nó có những phép có soi gương, và theo @der:fbd-hand tờ giấy không có tay. Chẳng cần đến một tấm gương nào.

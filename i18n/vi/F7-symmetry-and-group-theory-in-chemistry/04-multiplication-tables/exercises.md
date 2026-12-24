@@ -43,7 +43,7 @@ Nhiều tấm nệm có một mặt mềm cho người nằm và một mặt c�
 :::
 
 ::: exercise exr:mtb-say-it-before {level=1 kind=context views=true}
-*Hãy nói trước khi quay.* Một hộp trà có đáy vuông và chiều cao lớn hơn chiều rộng. Nó đứng trước mặt bạn, và bạn dán một nhãn nhỏ vào góc trên, phía trước, bên phải.
+*Hãy nói trước khi quay.* Một hộp chè có đáy vuông và chiều cao lớn hơn chiều rộng. Nó đứng trước mặt bạn, và bạn dán một nhãn nhỏ vào góc trên, phía trước, bên phải.
 
 Phép $R$ là phép quay một phần tư vòng quanh trục thẳng đứng, ngược chiều kim đồng hồ khi bạn nhìn từ trên. Phép $Q$ là phép quay nửa vòng quanh trục đi từ tâm hộp thẳng về phía bạn.
 
