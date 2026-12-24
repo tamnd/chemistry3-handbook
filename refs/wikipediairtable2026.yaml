@@ -9,3 +9,4 @@ open: true
 note: "Ranges of the bands of each kind of bond, among them C=O from 1650 to 1820 per centimetre, with the rings of six, five and four atoms. The year is the year of reading."
 uses:
   A2/05: "The four zones, the ruler of C=O, the rings of 1720, 1750 and 1775, O-H and N-H, and the numbers of the problems."
+  O2/05: "The C=O bands of amides, esters and anhydrides in the ladder."

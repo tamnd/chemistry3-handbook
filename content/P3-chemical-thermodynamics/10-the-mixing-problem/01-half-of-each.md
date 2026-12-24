@@ -54,7 +54,7 @@ $$ p_\mathrm{A} = x_\mathrm{A}\,p_\mathrm{A}^* = \qty{66.9}{mmHg}, $$
 $$ p_\mathrm{B} = (1 - x_\mathrm{A})\,p_\mathrm{B}^* = \qty{81.8}{mmHg}. $$
 
 Together they make $p = p_\mathrm{A} + p_\mathrm{B} = \qty{148.7}{mmHg}$, and the vapour has
-$$ y_\mathrm{A} = \frac{p_\mathrm{A}}{p} = 0.450. $$
+$$ y_\mathrm{A} = \frac{p_\mathrm{A}}{p} = \qty{0.450}{}. $$
 
 *Compare.* Zawidzki read 149.6 mmHg, and his vapour had 45.3 % dibromopropane. The pressure is off by 0.6 %. The vapour has less of A than the liquid, because A is the one that evaporates less easily.
 :::
@@ -75,7 +75,7 @@ The part of the pressure that is lost is the mole fraction of the stranger. The 
 You dissolve 100 g of sugar in 500 g of water at 25 °C. How much does the vapour pressure of the water fall?
 
 The amounts are $n_\mathrm{B} = \qty{100}{g}/\qty{342.3}{g/mol} = \qty{0.2921}{mol}$ of sugar and $n_\mathrm{A} = \qty{500}{g}/\qty{18.015}{g/mol} = \qty{27.75}{mol}$ of water. The mole fraction of the sugar is
-$$ x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A} + n_\mathrm{B}} = 0.0104. $$
+$$ x_\mathrm{B} = \frac{n_\mathrm{B}}{n_\mathrm{A} + n_\mathrm{B}} = \qty{0.0104}{}. $$
 
 Pure water has $p_\mathrm{A}^* = \qty{3.17}{kPa}$ [@linstrom2026]. It falls by
 $$ x_\mathrm{B}\,p_\mathrm{A}^* = \qty{0.033}{kPa}. $$
