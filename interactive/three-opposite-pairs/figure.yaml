@@ -1,0 +1,58 @@
+# F7, chapter 11. One of the three combinations t1u with one of the three p orbitals of the metal. The still picture is figs/F7/f7-11-three-opposite-pairs.py.
+# The overlap is counted in percent of the best one.
+uses: space
+inputs:
+  - key: pattern
+    label: {en: "Pair of ligands (1 on z, 2 on x, 3 on y)", vi: "Cặp phối tử (1 trên z, 2 trên x, 3 trên y)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: orbital
+    label: {en: "Orbital p of the metal (1 along z, 2 along x, 3 along y)", vi: "Orbital p của kim loại (1 dọc theo z, 2 dọc theo x, 3 dọc theo y)"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 24
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: overlap
+    label: {en: "Overlap, percent of the best", vi: "Độ xen phủ, phần trăm của giá trị tốt nhất"}
+    digits: 0
+say:
+  meet:
+    en: "Plus meets plus, and minus meets minus. These two are partners."
+    vi: "Dấu cộng gặp dấu cộng, dấu trừ gặp dấu trừ. Hai đám mây này là một cặp."
+  zero:
+    en: "Each ball meets as much plus as minus, so the overlap is zero."
+    vi: "Mỗi quả cầu gặp phần dương và phần âm bằng nhau, nên độ xen phủ bằng không."
+checks:
+  - in: {pattern: 1, orbital: 1, turn: 0, tilt: 0}
+    out: {overlap: 100, say: meet}
+  - in: {pattern: 1, orbital: 2, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 1, orbital: 3, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 2, orbital: 1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 2, orbital: 2, turn: 0, tilt: 0}
+    out: {overlap: 100, say: meet}
+  - in: {pattern: 2, orbital: 3, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 3, orbital: 1, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 3, orbital: 2, turn: 0, tilt: 0}
+    out: {overlap: 0, say: zero}
+  - in: {pattern: 3, orbital: 3, turn: 0, tilt: 0}
+    out: {overlap: 100, say: meet}
