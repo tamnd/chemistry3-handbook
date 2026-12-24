@@ -10,3 +10,5 @@ open: true
 note: Short formulas for liquid water at normal pressure. Equation 7 and Table 5 give the viscosity from 253.15 to 383.15 K, with an uncertainty of 1 percent. Table 8 has check values at 298.15 K.
 uses:
   P4/12: "The viscosity and the relative permittivity of water."
+  P7/01: "The viscosity of water from 0 to 100 °C."
+  P7/03: "The viscosity and the relative permittivity of water at 18 °C and at 25 °C."
