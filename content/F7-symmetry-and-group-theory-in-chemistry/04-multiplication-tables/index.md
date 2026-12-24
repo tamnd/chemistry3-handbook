@@ -44,4 +44,4 @@ The answers: In question 1 they are $E$, two turns and three mirrors (@ex:kal-am
 
 ## Predict
 
-Look at a triangle with three equal sides that lies on the table. You do two things with it: you turn it by one third against the clock, and you mirror it at the line through its right corner. Then you start again and do the same two things in the other order: first the mirror, then the turn. Do the corners end in the same places? Write "yes" or "no" before you go on. The answer is in @ex:mtb-turn-then-mirror.
+Look at a triangle with three equal sides that lies on the table. You do two things with it: you turn it by one third against the clock, and you mirror it at the line through the corner that lies on the right at that moment. Then you start again and do the same two things in the other order: first the mirror, then the turn. Do the corners end in the same places? Write "yes" or "no" before you go on. The answer is in @ex:mtb-turn-then-mirror.

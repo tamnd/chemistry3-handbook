@@ -21,4 +21,4 @@ def two(c):
         for k, name in enumerate((first, second)):
             c.arrow((3.45 + 4.55 * k, y), (4.75 + 4.55 * k, y), color=colour(name), width=1.4, dash="dashed" if name[0] == "s" else "solid")
             c.label((4.1 + 4.55 * k, y + 0.35), TEX[name], pos="center", color=colour(name))
-        c.label((1.75 + 4.55, y - 1.5), rf"{TEX[second]}\,{TEX[first]} = {TEX[then(second, first)]}", pos="center")
+        c.label((2.5 + 4.55, y - 1.5), rf"{TEX[second]}\,{TEX[first]} = {TEX[then(second, first)]}", pos="center")

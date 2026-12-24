@@ -16,7 +16,7 @@ def orders(c):
     mark(c, at, 4, 0.18)
     for r, by, name in ((0.42, 90, "C_4"), (0.66, 180, "C_2"), (0.9, 270, "C_4^3")):
         around(c, at, r, 0, by, TURN, 1.2)
-    for p, name in (((4.35, 3.0), "C_4"), ((1.0, 2.45), "C_2"), ((2.7, 0.75), "C_4^3")):
+    for p, name in (((2.7, 3.87), "C_4"), ((1.0, 2.45), "C_2"), ((2.7, 0.75), "C_4^3")):
         c.label(p, name, pos="center", color=TURN, size="small")
     for k, name in enumerate(("m_1", "m_2", "m_3", "m_4")):
         a = 45 * k

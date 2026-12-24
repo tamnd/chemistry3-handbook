@@ -13,4 +13,4 @@ def bed(c):
     names = tuple(ROLL)
     entries = [[roll(q, r) for r in names] for q in names]
     assert all(entries[k][k] == "E" for k in range(4))
-    grid(c, 2.3, 5.4, names, entries, 1.2, tex=BED, shade=lambda i, j, n: SOFT[SAME] if n == "E" else None, head=0.75)
+    grid(c, 2.3, 5.4, names, entries, 1.1, tex=BED, shade=lambda i, j, n: SOFT[SAME] if n == "E" else None, head=1.12)

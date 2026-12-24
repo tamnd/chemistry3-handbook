@@ -86,7 +86,7 @@ Two lines, and you have a tool. When you fill a table by hand, look for a move t
 The rule also fills boxes for you. If five boxes of a row are full, the sixth is known.
 
 ::: pitfall pit:mtb-latin (The puzzle is not enough)
-Is every square in which each sign stands once in each row and column the table of a group? No. The rule finds many mistakes, but not all. With five signs one can fill squares that pass this test and break the bracket rule. If you have done the moves on a real thing, the bracket rule comes with them. If you made up the table on paper, you must test it.
+Is every square in which each sign stands once in each row and column the table of a group? No. The rule finds many mistakes, but not all. With five signs one can fill squares that pass this test and break the bracket rule. If you have done the moves on a real thing, the bracket rule comes with them. If you made up the table on paper, you must test it. (Even a table from a real card can pass and be wrong. @lab:mtb-triangle-table shows two slips of the hand that this rule does not see.)
 :::
 
 ::: figure fig:mtb-is-it {fig=f7-04-check-is-it-a-group width=0.85}
