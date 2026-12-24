@@ -23,7 +23,7 @@ So far the outer atoms brought one cloud each, and the middle atom had s and p. 
 | ---------------- | ------------------------ | ------------------------ |
 | $S = \int f g\,\mathrm dV$ | zero for two different rows | it does not say how strong a bond is |
 | $S(\theta) = S_0\cos\theta$ | a ball that goes round a p cloud at one distance | for d clouds, and if the distance changes |
-| $\hat P_i = \frac{l_i}{h}\sum_R \chi_i(R)\,R$ | the part of a function that is in the row $i$ | it gives only one member of a pair at a time |
+| $\hat P_i = \frac{l_i}{h}\sum_R \chi_i(R)\,R$ | the part of a function that is in the row $i$ | it gives only one member of a pair at a time; in a row with complex numbers take the conjugate character |
 | $\alpha + x\beta$, neighbors add up to $x$ times the atom | the energies of flat rings and chains | if the distances are not equal; for numbers that must be exact |
 
 ## Signs

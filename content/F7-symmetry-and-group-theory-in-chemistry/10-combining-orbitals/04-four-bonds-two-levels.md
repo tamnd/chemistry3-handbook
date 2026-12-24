@@ -65,7 +65,7 @@ Two pictures and their questions. Lengths, angles and one bond at a time go to t
 :::
 
 ::: figure fig:cmb-error-hybrid {fig=f7-10-error-hybrid-is-a-thing width=0.95}
-What a lamp would show if each electron sat in one of four equal and separate hybrids, and what it does show.
+What a lamp would show if each electron sat in one of four equal and separate hybrids, and what it does show. The two places are measured, the shape and the height of the curves are drawn.
 :::
 
 ::: check chk:cmb-methane

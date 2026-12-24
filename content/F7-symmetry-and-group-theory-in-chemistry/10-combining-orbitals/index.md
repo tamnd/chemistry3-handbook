@@ -3,7 +3,7 @@ title: Combining Orbitals
 ---
 
 ::: figure fig:cmb-opening {fig=f7-10-opening-two-peaks-four-bonds width=1}
-Two measurements on one molecule. At the left four equal bonds. At the right the outer electrons, and they sit at two depths, six and two.
+Two measurements on one molecule. At the left four equal bonds. At the right the outer electrons, and they sit at two depths, six and two. The two places are measured, the shape and the height of the curves are drawn.
 :::
 
 Methane has four bonds. They are equally long, and each stands at the same angle to the three others. Now shine hard light on the gas and ask what an electron costs. Four equal bonds hold eight electrons, so you expect one price. The instrument shows two. Six electrons cost about 14.5 eV each, and two of them cost about 23 eV [@marie2024].

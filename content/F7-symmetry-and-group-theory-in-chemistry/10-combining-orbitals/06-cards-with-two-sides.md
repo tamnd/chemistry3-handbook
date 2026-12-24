@@ -18,7 +18,7 @@ A young reader does this lab with an adult.
 - **Children and animals.** No child under six years and no animal is in the room. A small card of paper or a bottle cap goes into the mouth quickly.
 - **If a person chokes or has swallowed a thing, call the emergency number at once** [@poisoncontrolfirstaid2026]. Write the number here before you start: ______
 - **Wear:** nothing special. Nothing here splashes or breaks into splinters, so safety glasses can stay in the box.
-- **Throw away and keep:** the cuttings go into the bin for paper. Keep the cards and the rings for Chapter 11, in a closed bag.
+- **Throw away and keep:** the cuttings go into the bin for paper. Keep the cards and the rings for Chapter 11, in a closed bag out of the reach of small children.
 
 :::
 
