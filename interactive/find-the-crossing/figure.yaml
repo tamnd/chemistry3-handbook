@@ -42,16 +42,16 @@ say:
 # By hand for the start: lg 21.6 = 1.3345, and -0.610 + 0.118 times 1.3345 is -0.4525.
 checks:
   - in: {ceiling: 21.6, eager: 0}
-    out: {e: -0.4525, j: 21.6, loss: 250.56, say: start}
+    out: {e: -0.452534457364, j: 21.6, loss: 250.56, say: start}
   - in: {ceiling: 10.8, eager: 0}
-    out: {e: -0.4881, j: 10.8, loss: 125.28, say: oxygen}
+    out: {e: -0.488055996853, j: 10.8, loss: 125.28, say: oxygen}
   - in: {ceiling: 21.6, eager: 1}
-    out: {e: -0.5705, j: 21.6, loss: 250.56, say: iron}
+    out: {e: -0.570534457364, j: 21.6, loss: 250.56, say: iron}
   - in: {ceiling: 200, eager: -1}
-    out: {e: -0.2205, j: 200, loss: 2320, say: both}
+    out: {e: -0.220478460512, j: 200, loss: 2320, say: both}
   - in: {ceiling: 2, eager: 1}
-    out: {e: -0.6925, j: 2, loss: 23.2, say: both}
+    out: {e: -0.692478460512, j: 2, loss: 23.2, say: both}
   - in: {ceiling: 2, eager: -1}
-    out: {e: -0.4565, j: 2, loss: 23.2, say: both}
+    out: {e: -0.456478460512, j: 2, loss: 23.2, say: both}
   - in: {ceiling: 200, eager: 1}
-    out: {e: -0.4565, j: 200, loss: 2320, say: both}
+    out: {e: -0.456478460512, j: 200, loss: 2320, say: both}
