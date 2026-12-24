@@ -25,7 +25,7 @@ Trước ba câu hỏi ấy còn một câu lâu đời hơn: *bao nhiêu?* Vì 
 - Trả lời "có tự xảy ra không?", "đi xa đến đâu?" và "nhanh thế nào?" cho một phản ứng, và không bao giờ lấy câu trả lời của câu này đáp cho câu kia.
 - Tìm bậc và năng lượng hoạt hoá của một phản ứng từ số liệu, của bạn và của những người đã công bố, và nói được số liệu ấy loại bỏ những cơ chế nào.
 - Tính hỗn hợp lúc cân bằng cho chất khí, acid yếu, dung dịch đệm, chất rắn hầu như không tan và pin điện hoá, bằng tay và bằng một chương trình ngắn.
-- Cầm một cốc nước biển và nói thêm carbon dioxide thì nó thay đổi thế nào, bằng những con số khớp với một bản ghi dài 35 năm.
+- Cầm một cốc nước biển và nói thêm carbon dioxide thì nó thay đổi thế nào, bằng những con số khớp với một chuỗi số đo dài 35 năm.
 
 ## Cột mốc
 

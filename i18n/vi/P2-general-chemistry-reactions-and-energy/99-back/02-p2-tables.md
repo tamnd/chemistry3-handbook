@@ -12,7 +12,7 @@ Những giá trị mà tập này dùng để tính, gom vào một chỗ. @sec:
 
 Mọi giá trị lấy từ Technical Note 270 của National Bureau of Standards (Cục Tiêu chuẩn Quốc gia Hoa Kỳ) [@wagman1968]. Nguồn ấy dùng calo, và chất khí ở 1 atm. Một chương trình đã đổi chúng sang jun và chất khí ở 1 bar, và các bảng dưới đây ghi kết quả với số chữ số mà nguồn cho phép.
 
-Chúng chắc đến đâu? Nguồn không cho độ không đảm bảo của từng giá trị. Nó nói rằng độ không đảm bảo nằm giữa 2 và 20 đơn vị của chữ số cuối mà nó in, tính bằng calo. Vì vậy chữ số cuối ở đây chỉ là khách. Hiệu của những số lớn chịu thiệt nhiều nhất: một giá trị $\Delta G^\circ$ bằng 2 kJ/mol lấy từ những số gần 1000 hầu như chỉ cho bạn biết là "gần bằng không".
+Chúng chắc đến đâu? Nguồn không cho độ không đảm bảo của từng giá trị. Nó nói rằng độ không đảm bảo nằm giữa 2 và 20 đơn vị của chữ số cuối mà nó in, tính bằng calo. Vì vậy chữ số cuối ở đây chưa đáng tin. Hiệu của những số lớn chịu thiệt nhiều nhất: một giá trị $\Delta G^\circ$ bằng 2 kJ/mol lấy từ những số gần 1000 hầu như chỉ cho bạn biết là "gần bằng không".
 
 "Không cho" nghĩa là trong nguồn, ba giá trị của dòng ấy không khớp với nhau, và chúng tôi không chép lại giá trị bị lệch. Đơn chất ở trạng thái thường gặp có hai số không. Ion trong nước được tính so với ion hydrogen, nên entropy của nó có thể âm: ion bắt nước quanh nó phải xếp trật tự.
 

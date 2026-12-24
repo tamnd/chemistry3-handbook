@@ -77,7 +77,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Enzyme | Protein do tế bào sống tạo ra để làm một phản ứng nhanh hơn | @sec:enzymes |
 | Giai đoạn quyết định tốc độ (rate-determining step) | Giai đoạn chậm đến mức nó định ra tốc độ của cả phản ứng | @sec:the-slowest-step |
 | Giai đoạn sơ cấp (elementary step) | Một thay đổi xảy ra trong đúng một lần, khi một phân tử vỡ ra hoặc hai phân tử gặp nhau | @sec:what-a-mechanism-is |
-| Giản đồ năng lượng của phản ứng (energy profile) | Hình vẽ năng lượng dọc theo đường đi từ chất đầu đến sản phẩm | @sec:the-line-of-arrhenius |
+| Giản đồ năng lượng của phản ứng (energy profile) | Hình vẽ năng lượng dọc theo đường đi từ chất phản ứng đến sản phẩm | @sec:the-line-of-arrhenius |
 | Gốc tự do (radical) | Hạt có một electron không có bạn ghép cặp | @sec:what-a-mechanism-is |
 | Hạch (kernel) | Tất cả các dãy số cân bằng được một phương trình | @sec:balancing-is-linear |
 | Hàm trạng thái (state function) | Đại lượng phụ thuộc vào trạng thái, không phụ thuộc vào đường đi đến đó | @sec:enthalpy |
@@ -140,7 +140,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và mục giải thích từ
 | Toả nhiệt (exothermic) | Đưa nhiệt ra ngoài, khi nhiệt độ lúc cuối bằng nhiệt độ lúc đầu | @sec:system-and-heat |
 | Tốc độ phản ứng (rate of reaction) | Một nồng độ thay đổi nhanh thế nào, chia cho số tỉ lượng, để chất nào cũng cho cùng một giá trị | @sec:what-a-rate-is |
 | Trạng thái chuẩn (standard state) | Trạng thái mà vòng tròn nhỏ thay cho, như 1 bar với chất khí và 1 mol/L với chất tan | @sec:enthalpy |
-| Trạng thái chuyển tiếp (transition state) | Chỗ cao nhất trên đường từ chất đầu đến sản phẩm, nơi các liên kết cũ đã đứt một nửa và các liên kết mới đã hình thành một nửa | @sec:wrong-turns |
+| Trạng thái chuyển tiếp (transition state) | Chỗ cao nhất trên đường từ chất phản ứng đến sản phẩm, nơi các liên kết cũ đã đứt một nửa và các liên kết mới đã hình thành một nửa | @sec:wrong-turns |
 | Trung tâm hoạt động (active site) | Chỗ trên một enzyme mà cơ chất nằm vào trong khi phản ứng | @sec:enzymes |
 | Trung tính (neutral) | Có $\ce{H3O+}$ nhiều bằng $\ce{OH-}$. Ở 25 °C, đó là pH 7 | @sec:water-does-both |
 | Tự diễn biến (spontaneous) | Xảy ra mà không cần công từ bên ngoài. Từ này không nói gì về nhanh hay chậm | @sec:by-itself |
