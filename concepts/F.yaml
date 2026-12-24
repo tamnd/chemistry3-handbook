@@ -1755,7 +1755,7 @@
   term:
     en: piezoelectricity
     vi: hiện tượng áp điện
-  home: F7/03-what-symmetry-forbids-at-once
+  home: F7/03-what-symmetry-forbids-at-once/04-a-push-and-a-voltage
   prerequisites: [inversion-centre, crystal]
 - id: mathematical-group
   term:
@@ -1803,7 +1803,7 @@
     vi: biểu diễn bất khả quy
   forms:
     en: [irreducible representations]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [matrix-representation]
 - id: character-table
   term:
@@ -1811,7 +1811,7 @@
     vi: bảng đặc biểu
   forms:
     en: [character tables]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
 - id: reduction-formula
   term:
