@@ -176,7 +176,7 @@
 - id: critical-element
   term:
     en: critical element
-    vi: nguyên tố thiết yếu có rủi ro nguồn cung
+    vi: nguyên tố trọng yếu
   forms:
     en: [critical elements]
   home: I1/14-elements-in-the-world/02-what-makes-an-element-critical
@@ -269,12 +269,12 @@
   term:
     en: linkage isomers
     vi: đồng phân liên kết
-  home: I2/03-isomers
+  home: I2/03-isomers/05-same-ligand-other-atom
   prerequisites: [donor-atom]
 - id: propeller-chirality
   term:
     en: propeller chirality
-  home: I2/03-isomers
+  home: I2/03-isomers/03-two-hands-of-a-propeller
   prerequisites: [denticity, chirality]
 - id: complementary-colour
   term:

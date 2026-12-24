@@ -6,8 +6,8 @@ from _t1_flowsheet import Sheet
 from chb.figlib import FULL, figure
 
 H = 2.35
-PLANTS = (("a dairy", "milk", "cream", "thin milk"), ("a sugar mill", ["cloudy", "juice"], ["clear", "juice"], "mud"),
-          ("a waterworks", ["cloudy", "water"], ["settled", "water"], "mud"))
+PLANTS = (("a dairy", "milk", "cream", "thin milk"), ("a sugar mill", ["cloudy", "juice"], ["clear", "juice{}"], "mud"),
+          ("a waterworks", ["cloudy{}", "water{}"], ["settled", "water"], "mud"))
 
 
 @figure("t1-01-same-box-other-name", size=(FULL, H), kind="drawing",
