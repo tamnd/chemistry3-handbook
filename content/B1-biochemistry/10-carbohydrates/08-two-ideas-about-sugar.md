@@ -7,7 +7,7 @@ We looked for studies that count these two ideas among learners, and we found no
 ::: misconception mis:swe-starch-no-sugar (Starch is no sugar)
 Bread does not taste sweet. Sugar is sweet, white and dissolves in tea. So starch is something else, and only sweet things have sugar in them. Is that so?
 
-Starch is not sweet, and it is made of sugar all the same. *Sweet* is what happens when a small molecule fits a place on the tongue. A chain of a thousand units does not fit there. *Sugar* in chemistry is a structure: carbon atoms with OH groups and one C=O group, open or closed. Cut the links of starch with water, and glucose is all that you get (@fig:swe-error). This happens in malt, in a ripening banana (@sec:swe-banana-compare) and in the mouth.
+Starch is not sweet, and it is made of sugar all the same. *Sweet* is what happens when a small molecule fits a place on the tongue. A chain of a thousand units does not fit there. *Sugar* in chemistry is a structure: carbon atoms with OH groups and one C=O group, open or closed. Cut the links of starch with water, and glucose is all that you get (@fig:swe-error). This happens in malt and in a ripening banana (@sec:swe-banana-compare). In the mouth it only begins, with short pieces of the chain.
 
 In daily life the two words may stay apart. A label on a packet counts "sugars" and "starch" in two lines, and that is useful, for it says how long the chains are. The chemist's sentence is: starch is a chain of sugar.
 :::

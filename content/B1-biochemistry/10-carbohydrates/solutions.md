@@ -133,7 +133,7 @@ Links inside the chain, hydrogen bonds from chain to chain in a bundle, hydrogen
 :::
 
 ::: solution exr:swe-wet-paper
-*(1)* The β-1,4 links are bonds between atoms. The hydrogen bonds between the bands make bundles and fibres. In the sheet hydrogen bonds hold one fibre to another where they cross. *(2)* At the last one. The fibres touch only at some places, and water reaches these places from all sides. It takes the OH groups for itself. Inside a bundle the bands lie so close that water does not get between them. *(3)* The thread is spun. The fibres are twisted around each other, and when you pull, they press on each other. This is friction, and water does not take it away. *(4)* It must tie fibre to fibre with something that water cannot replace, that means with bonds between atoms, like a net through the crossings.
+*(1)* The β-1,4 links are bonds between atoms. The hydrogen bonds between the bands make bundles and fibres. In the sheet hydrogen bonds hold one fibre to another where they cross. *(2)* At the last one. The fibres touch only at some places, and water reaches these places from all sides. It holds the OH groups there. Inside a bundle the bands lie so close that water does not get between them. *(3)* The thread is spun. The fibres are twisted around each other, and when you pull, they press on each other. This is friction, and water does not take it away. *(4)* It must tie fibre to fibre with something that water cannot replace, that means with bonds between atoms, like a net through the crossings.
 
 So "paper dissolves in water" is not right. It comes apart into fibres, and the fibres stay whole. The papermaker starts from there again.
 :::

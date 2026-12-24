@@ -45,7 +45,7 @@ The same number of units makes a band four times as long as the coil. The coil h
 Eight glucose units with α links, and eight with β links, at one scale. On the left you look at the coil from the side and from the end. On the right is the band. We computed the places of the atoms for this page from the measured height of a turn and the measured length of a unit, with the bond lengths of the single ring.
 :::
 
-## Why paper does not swell {#sec:swe-bands}
+## Why paper does not dissolve {#sec:swe-bands}
 
 A unit in either chain has three OH groups left, at carbon 2, 3 and 6. So both chains have the same number of hands for hydrogen bonds. The difference is who takes them.
 
@@ -57,7 +57,7 @@ Two bands of cellulose side by side. Dotted lines are hydrogen bonds. Some lie i
 
 Bands in a bundle, bundles in a fibre, fibres in a wall: this is how a tree stands. Wood is 40 to 50 percent cellulose [@wikipediawood2026]. A band cannot be made longer by pulling, for it is already straight. This is the reason why a thread of cotton hardly gives when you pull it.
 
-*The coils* cannot do this. A coil is round and hollow, and two round things touch along a line and not along a face. In a grain of starch the chains do have some order. Many of them lie in pairs, twisted around each other. But they have gaps, and most of the chains are branched, which makes order harder. When a grain of starch is warmed in water, the water gets between the chains and takes the OH groups for itself. The grain swells and gets soft. For some kinds this begins at 55 °C and for others at 85 °C [@wikipediagelatinization2026]. Every thick sauce is made of this.
+*The coils* cannot do this. A coil is round and hollow, and two round things touch along a line and not along a face. In a grain of starch the chains do have some order. Many of them lie in pairs, twisted around each other. But they have gaps, and most of the chains are branched, which makes order harder. When a grain of starch is warmed in water, the water gets between the chains and holds the OH groups. The grain swells and gets soft. For some kinds this begins at 55 °C and for others at 85 °C [@wikipediagelatinization2026]. Every thick sauce is made of this.
 
 So *insoluble* does not mean that a molecule does not like water. It is a competition for the same hands. Cellulose is full of OH groups, and a drop of water spreads on paper at once. It wets the bundles, but it cannot part them.
 
