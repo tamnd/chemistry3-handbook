@@ -32,5 +32,6 @@ def way(c):
     for u, v in ((DRY, ROOM), (DAMP, ROOM)):
         c.segment((x(v), y + 0.3), (x(v), y + 0.75), width=0.7)
         words(c, (x(u) + x(v)) / 2 + (0.35 if u == DRY else -0.2), y + 0.5, f"arm {abs(u - v):.1f}")
-    words(c, 6.73, 1.05, f"{1 - b:.3f} × {ROOM - DRY:.1f} = {(1 - b) * (ROOM - DRY):.2f}        {b:.3f} × {DAMP - ROOM:.1f} = {b * (DAMP - ROOM):.2f}")
+    words(c, 4.2, 1.05, f"{1 - b:.3f} × {ROOM - DRY:.1f} = {(1 - b) * (ROOM - DRY):.2f}")
+    words(c, 9.26, 1.05, f"{b:.3f} × {DAMP - ROOM:.1f} = {b * (DAMP - ROOM):.2f}")
     words(c, 6.73, 0.45, "for 1 kg of dry air; the scale is grams of water for each kilogram of it", colour="mutedtext")

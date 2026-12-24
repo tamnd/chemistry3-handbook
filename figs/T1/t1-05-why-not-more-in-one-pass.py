@@ -13,8 +13,8 @@ H = 2.1
         alt="A box in the middle: this chapter, the balance of the loop. A number goes into it from the left: 20 percent in each pass, given to us. Results come out on the right: ammonia, purge and recycle. Above the number stand its reasons, in Volume P2, Chapter 5: why a reaction stops on its way. Below the results stands Volume T4: how the real plant is built.")
 def way(c):
     page(c, FULL, H)
-    why = box(c, 2.4, 4.45, 4.2, 1.2, ["Volume P2, Chapter 5:", "why the reaction stops"], MASS)
-    given = box(c, 2.4, 1.7, 3.6, 1.2, ["20 percent in one pass", "a number that we are told"], "#D9480F")
+    why = box(c, 2.4, 4.45, 4.3, 1.2, ["Volume P2, Chapter 5:", "why the reaction stops"], MASS)
+    given = box(c, 2.4, 1.7, 4.3, 1.2, ["20 percent in one pass", "a number that we are told"], "#D9480F")
     here = box(c, 7.1, 1.7, 2.9, 1.2, ["this chapter:", "the balance"], strong=True)
     out = box(c, 11.4, 1.7, 3.2, 1.2, ["ammonia, purge,", "recycle"], NH3)
     real = box(c, 11.4, 4.45, 3.9, 1.2, ["Volume T4:", "how it is really built"], MASS)

@@ -8,7 +8,7 @@ title: Salt and sand
 
 You wash salty sand five times, always with the same water. What collects in the water, and where does it stop? Write down two guesses. After the first round my bottle is heavier by about ______ g. After the fifth round it is heavier by about ______ g.
 
-::: lab lab:rec-salt-and-sand (What collects in a loop?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="salt 70 g, sand 50 g, coffee-filter 6 pieces, measuring-jug 2 pieces, drink-bottle 1 piece, pocket-scale 1 piece, water, safety-glasses 2 pieces"}
+::: lab lab:rec-salt-and-sand (What collects in a loop?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="salt 70 g, sand 50 g, coffee-filter 9 pieces, measuring-jug 2 pieces, drink-bottle 1 piece, pocket-scale 1 piece, water, safety-glasses 2 pieces"}
 
 The loop is half a litre of water. In each round it goes from a bottle into a jug, washes some sand, runs through a filter and goes back into the bottle. The sand is the product. The salt is the visitor. All of it takes about an hour and a half, and the sand is weighed on the next day.
 
@@ -20,17 +20,16 @@ Read this first. A bottle with salt water looks like a bottle with a drink. This
 - **At the end the bottle goes:** it is emptied and thrown away on the same day. It never holds a drink again.
 - **Salt:** 100 g of table salt in all is the limit. This lab needs 70 g.
 - **Sand:** only washed sand with grains that you can see, never a fine powder, because the dust is bad for the lungs. It is 50 g in all, with a level teaspoon, and at most 10 g for a round. It is poured slowly and close to the jug, and nobody blows at it.
-- **Eyes:** a grain in the eye hurts. Each person who takes part wears safety glasses while the sand is poured, the helper too.
+- **Eyes:** a grain in the eye hurts. Everybody at the table wears safety glasses while sand is poured, and also on the next day, when it is dry. If a grain gets in, do not rub. Rinse with water from the tap.
 - **No heat:** the wet sand dries in the air on its filter until the next day. No oven, no microwave and no hair dryer is used, because hot grains jump and paper burns.
+- **The night:** the tray with the wet sand stands high up, where no small child and no animal can reach it. A note says "salt and sand, not for eating".
 - **The scale:** a small scale often has a button battery. A small child who swallows one can be badly hurt within two hours [@poisoncontrolbattery2026]. So the lid of the battery stays closed, and after the lab the scale goes where no small child can reach it. If somebody has swallowed a battery, call the emergency number at once, and do not make the person vomit.
 - **The floor:** wet floors are slippery. Dry each splash at once.
-- **Who is there:** an adult. No child under six years is in the room.
-- **Throw away:** the salt water goes down the sink with the tap running, and never to plants. The sand and the filters go into the bin and never into the sink, because sand blocks the pipe. Wash the jugs, the spoon and your hands.
-- **If somebody has drunk salt water:** do not make the person vomit. Call the poison centre. Its number is ______ The emergency number of your country is ______ Write both here before you start.
+- **Who is there:** an adult. No child under six years and no pet is in the room, because salt water harms an animal that drinks it, too.
+- **Throw away:** the salt water goes down the sink with the tap running, and never to plants. The sand and the filters go into the bin and never into the sink, because sand blocks the pipe. Wash your hands, and wash the jugs, the spoon and the holder with soap before they touch food again.
+- **If somebody has drunk salt water:** do not make the person vomit. Call the emergency number at once if the person collapses, has a seizure, has trouble breathing or cannot be awakened [@poisoncontrolfirstaid2026]. If not, call the poison centre at once. Write both numbers here before you start. Emergency: ______ Poison centre: ______
 
 :::
-
-**On the table.**
 
 | Thing | What to look for |
 | --- | --- |
@@ -39,6 +38,7 @@ Read this first. A bottle with salt water looks like a bottle with a drink. This
 | Table salt | 70 g |
 | Washed sand | from a shop for aquariums, 50 g |
 | Six coffee filters and a holder or a sieve | the holder fits on a jug |
+| For "Change one thing": three more filters and a second bottle | the bottle is of the same kind as the first one |
 | Pocket scale | it shows 0.1 g and carries at least 700 g |
 | Level teaspoon, cloth, tray | the tray catches what drips |
 | Safety glasses | for each person |
@@ -64,7 +64,7 @@ The way of the water in one round. The bottle is filled to its brim, so it alway
 10. Lay the filter with its sand on the tray. Write the number of the round on its edge.
 11. Go back to step 5 without new water, until you have done five rounds.
 
-**The next day.** Weigh the dry sand of each round, and throw it into the bin.
+**The next day.** Put your glasses on. Weigh the dry sand of each round. Then throw it into the bin, or keep it on its tray for "Change one thing".
 
 :::
 
@@ -89,7 +89,7 @@ What to expect. The line has the numbers of the example with its limit of 40 g. 
 :::
 
 | The bottle is heavier by | Expected | Invented | Yours |
-| ------------------------------------- | --- | --- | --- |
+| ------------------------------ | ------------ | ------------ | ------------ |
 | with 20 g of salt, g | 14 | 13.9 | |
 | after round 1, g | 5.6 | 5.5 | |
 | after round 2, g | 10.1 | 10.0 | |
@@ -113,4 +113,6 @@ It also means that the product is not clean. In round 5 there is about 0.5 g of 
 - Pour half away in each round in place of a fifth. Where does the salt stop now? Calculate it first.
 - Leave the fifth out: pour nothing away. Which way out is still there?
 
-For both, the same rules hold as before. Do only one of them, and take three rounds: with 30 g more salt you are at the limit of 100 g. For the sand use what has dried on the filters, so that no new sand is needed.
+This is for the next day, when the sand is dry. **Read the safety box again, for every line of it holds again:** the adult, the glasses, nobody under six years and no pet in the room. Your first bottle is in the bin. Take a second clean one of the same kind. An adult takes its old label off, and "salt water, not for drinking" goes on it before the salt does. Weigh it first with fresh water up to the brim. At the end it is emptied and thrown away, too.
+
+Do only one of the two changes, and take three rounds: with 30 g more salt you are at the limit of 100 g. For the sand use what has dried on the filters, so that no new sand is needed.

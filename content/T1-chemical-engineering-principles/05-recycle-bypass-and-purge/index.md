@@ -10,13 +10,13 @@ A plant makes ammonia from nitrogen and hydrogen. In each pass through its react
 
 Look at @fig:rec-opening-loop-with-widths before you read on. It has the answer without a word. Each band is as wide as its flow. Do you see where the widest one goes? It does not go to the gate. It turns round and comes back.
 
-People do this at home without a name for it. You make soup, and half of the pot is left in the evening. You do not pour it away. You put it back on the stove tomorrow and add something fresh. A plant that sends its leftovers back to the beginning can use a poor reactor and still waste little.
+Cooks do this without a name for it. A cook makes soup, and half of the pot is left in the evening. It does not go into the sink. It goes into the refrigerator, and the next day it is boiled up again with something fresh. A plant that sends its leftovers back to the beginning can use a poor reactor and still waste little.
 
 ::: figure fig:rec-three-views-loop {fig=t1-05-three-views-loop width=1}
 A pipe that turns back, seen in three ways: what you see in the plant, what goes round inside, and what stands in the account at the point where two streams meet.
 :::
 
-But the soup has a problem. Each day a little more salt comes in, and none of it leaves. After a week, would you still like to eat it? A plant has the same problem, and it decides how the plant must be built. So this chapter has two halves: how a loop saves, and what a loop collects (@fig:rec-three-views-loop).
+But the soup has a problem. With each fresh part a little more salt comes in, and none of it leaves. No cook goes on for long, because soup spoils. If he could, how would the pot taste after the tenth time? A plant has the same problem, and it decides how the plant must be built. So this chapter has two halves: how a loop saves, and what a loop collects (@fig:rec-three-views-loop).
 
 ## Goals
 

@@ -17,7 +17,7 @@ Left: the wrong idea, crossed out. Right: what happens. The feed is a ceiling.
 ::: misconception mis:rec-fills-up (A loop at rest does not fill up)
 490 mol go into the reactor in each round, and only 100 mol come through the gate. Must the plant not get fuller and fuller?
 
-Look at one point after the other. Into the mixing point go 100 and 390 mol, and out of it come 490. It is the same at all other points. Nothing is stored anywhere, and so the loop is steady, although much more goes round than comes in. Think of a roundabout in the park with twenty children on it: they go round and round, and the roundabout does not get fuller. It gets fuller when children climb on and none gets off. That is the argon without a purge (@sec:rec-visitor, @sec:rec-small-way-out).
+Look at one point after the other. Into the mixing point go 100 and 390 mol, and out of it come 490. It is the same at all other points. Nothing is stored anywhere, and so the loop is steady, although much more goes round than comes in. Think of a roundabout in the park with twenty children on it: they go round and round, and the roundabout does not get fuller. It gets fuller when children climb on and none gets off. That is the argon without a purge (@sec:rec-small-way-out).
 
 Is this a common mix-up? Fifteen professors of chemical engineering were asked which ideas their students get wrong. The confusion of a recycle or a bypass with a process that is not steady is on their list [@mccarthy2011]. This is what teachers have seen, and not a test of students.
 :::

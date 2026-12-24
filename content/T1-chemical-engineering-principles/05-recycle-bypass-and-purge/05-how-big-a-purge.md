@@ -27,6 +27,8 @@ Four numbers of the plant against the size of the purge. To the left of about 5 
 
 Read the second and the third column from the top to the bottom. The first step, from 50 to 20 mol, brings 15 mol of ammonia. The last one, from 5 to 4 mol, brings half a mole. Now read the fourth column. The recycle grows in each step, and it does not get tired. From the third row to the last one you win 3 mol of ammonia, and 118 mol more must go round.
 
+And your guess? With 10 mol of purge 9 mol of good gas leave, and with 5 mol only 4. So half the purge saves *more* than half of the good gas. The 1 mol of argon has to leave in both cases, and all that you save is good gas.
+
 So there is no row that is best in everything. Small purge: little waste, a big loop, and much argon in the reactor. Large purge: a small loop, and much waste (@fig:rec-four-curves-of-the-purge). A balance cannot tell you which row to take. It gives you the table, and the table has the question in it: what is a mole of ammonia worth to you, and what does it cost to send a mole round? Chapter 12 puts prices to both.
 
 One row can be thrown out at once. Below 1 mol the purge is smaller than the argon that comes in. Then it cannot work, even if nothing but argon left with it.

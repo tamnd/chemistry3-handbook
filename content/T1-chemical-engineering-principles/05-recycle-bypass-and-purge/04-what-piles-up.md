@@ -2,7 +2,7 @@
 title: What piles up
 ---
 
-One percent of the fresh gas is argon. Air has a little of it, and it comes along when somebody takes the nitrogen for the plant out of the air. For 100 mol of nitrogen from the air there is a bit more than 1 mol of argon [@nasaearthfacts2026]. It does no harm. It burns nothing and blocks nothing. So why did we let 10 mol of good gas leave the loop in the last section, only because of 1 mol of argon?
+One percent of the fresh gas is argon. Air has a little of it, and it comes along when somebody takes the nitrogen for the plant out of the air. For 100 mol of nitrogen from the air there is a bit more than 1 mol of argon [@nasaearthfacts2026]. For the 24.75 mol of nitrogen in our feed this makes 0.3 mol. Our 1 percent is a round number and more than the air by itself would give. In a real plant methane piles up beside the argon, and in our sums the argon does the work of both. It does not take part in the reaction, and it blocks no pipe. (A closed room is another matter: there argon can take the place of the air that people breathe.) So why did we let 10 mol of good gas leave the loop in the last section, only because of 1 mol of argon?
 
 Close that way out for a moment, and see.
 
@@ -46,9 +46,9 @@ The third question has saved many plants, and spoiled many products. When a loop
 A mill that let no water out, and the treatment that it built into its loop later. The numbers are the dissolved matter in its water.
 :::
 
-In Zülpich in Germany a mill makes thick paper for boxes out of old paper. Paper needs a great deal of water on its way, and this mill sent none of its water away. It ran like this for almost twenty years. Water left it only as vapour and in the paper, and fresh water made up for that. So all that dissolved out of the old paper stayed in the loop. Bacteria lived on it, and the paper could smell when it lay in a store [@alexandersson2003].
+In Zülpich in Germany a mill makes thick paper for boxes out of old paper. Paper needs a great deal of water on its way, and this mill sent none of its water away. It ran like this for almost twenty years. Water left it only as vapour and in the paper, and fresh water made up for that. So nearly all that dissolved out of the old paper stayed in the loop. Bacteria lived on it, and the paper could smell when it lay in a store [@alexandersson2003].
 
-The mill did not open the loop. It put a box *into* the loop that takes the dissolved matter out: bacteria in a tank eat it. The people there call it a kidney. The matter in the water fell from about 35,000 to about 8,000 mg/L, given as the oxygen that it takes to burn it, and the smell went away [@alexandersson2003]. Look at @fig:rec-history-closed-loop-mill. Do you see that the new box is a third way out?
+The mill did not open the loop. It put a box *into* the loop that takes the dissolved matter out: bacteria in a tank eat it. The people there call it a kidney. The matter in the water fell from about 35,000 to about 8000 mg/L, given as the oxygen that it takes to burn it, and the smell went away [@alexandersson2003]. Look at @fig:rec-history-closed-loop-mill. Do you see that the new box is a third way out?
 
 ## A small way out {#sec:rec-small-way-out}
 

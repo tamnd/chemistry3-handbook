@@ -24,7 +24,7 @@ def glass(c, x, y, n, seed, w=1.7, h=2.0):
 
 
 @figure("t1-05-history-closed-loop-mill", size=(FULL, H), kind="story",
-        alt="Two panels with the same mill. Old paper and fresh water come in, vapour and paper leave, and the water goes round. Before: the water has about 35,000 mg/L of dissolved matter, drawn as 35 dots in a glass. After: a box called kidney stands in the loop, matter leaves from it, and the water has about 8,000 mg/L, drawn as 8 dots.")
+        alt="Two panels with the same mill. Old paper and fresh water come in, vapour and paper leave, and the water goes round. Before: the water has about 35,000 mg/L of dissolved matter, drawn as 35 dots in a glass. After: a box called kidney stands in the loop, matter leaves from it, and the water has about 8000 mg/L, drawn as 8 dots.")
 def way(c):
     page(c, FULL, H)
     for x0, when, title in ((0.1, "before", "before"), (6.8, "after", "with a box in the loop")):
@@ -49,5 +49,5 @@ def way(c):
             arrow(c, [(a, b - 0.38), (a, b - 1.35)], "gone")
             words(c, a, b - 1.85, ["matter eaten", "by bacteria"], colour=GONE, line=0.38)
         glass(c, x0 + 4.2, 2.35, DOTS[when], 4)
-        words(c, x0 + 5.05, 1.6, [f"{DOTS[when] * EACH:,}", "mg/L"], line=0.4)
-    words(c, 6.73, 0.35, "one dot is 1,000 mg/L of dissolved matter, given as the oxygen that burns it", colour="mutedtext")
+        words(c, x0 + 5.05, 1.6, ["35,000" if when == "before" else "8000", "mg/L"], line=0.4)
+    words(c, 6.73, 0.35, "one dot is 1000 mg/L of dissolved matter, given as the oxygen that burns it", colour="mutedtext")
