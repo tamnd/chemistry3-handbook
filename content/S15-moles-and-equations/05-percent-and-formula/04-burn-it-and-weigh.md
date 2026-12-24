@@ -28,7 +28,7 @@ A sample of the blue crystals has 2.50 g. After it has lost all its water, 1.60 
 *What left?* $2.50 - 1.60 = 0.90$ g of water.
 
 *Into moles.* The pale powder has 159.6 g/mol, and water has 18.02 g/mol:
-$$ \frac{1.60}{159.6} = 0.0100\ \text{mol of}\ \ce{CuSO4}, \qquad \frac{0.90}{18.02} = 0.050\ \text{mol of}\ \ce{H2O}. $$
+$$ \frac{\qty{1.60}{}}{\qty{159.6}{}} = \qty{0.0100}{}\ \text{mol of}\ \ce{CuSO4}, \qquad \frac{\qty{0.90}{}}{\qty{18.02}{}} = \qty{0.050}{}\ \text{mol of}\ \ce{H2O}. $$
 
 *Divide by the smaller.* $0.050 / 0.0100 = 5.0$. For each unit there are five molecules of water. The formula is $\ce{CuSO4*5H2O}$.
 
@@ -55,7 +55,7 @@ A piece of magnesium has 0.243 g. The white oxide that it becomes has 0.403 g. W
 *What came in?* $0.403 - 0.243 = 0.160$ g of oxygen.
 
 *Into moles.*
-$$ \frac{0.243}{24.31} = 0.0100\ \text{mol of Mg atoms}, \qquad \frac{0.160}{16.00} = 0.0100\ \text{mol of O atoms}. $$
+$$ \frac{\qty{0.243}{}}{\qty{24.31}{}} = \qty{0.0100}{}\ \text{mol of Mg atoms}, \qquad \frac{\qty{0.160}{}}{\qty{16.00}{}} = \qty{0.0100}{}\ \text{mol of O atoms}. $$
 
 *Ratio.* One to one. The formula is $\ce{MgO}$.
 

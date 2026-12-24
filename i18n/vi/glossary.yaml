@@ -382,6 +382,15 @@ entries:
     home: S15
     source: choice of this project
     note: "beside hiệu suất, the yield; no school textbook was opened for this term yet"
+  - en: density
+    vi: khối lượng riêng
+    home: S15
+    source: GDPT 2018
+  - en: percent by mass
+    vi: nồng độ phần trăm
+    home: S15
+    source: GDPT 2018
+    note: "of a solution; the share of an element in a substance is phần trăm khối lượng"
   - en: parts per million
     vi: phần triệu
     home: S15

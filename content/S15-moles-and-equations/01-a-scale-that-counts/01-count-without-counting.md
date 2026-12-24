@@ -19,7 +19,7 @@ Count a few, weigh them, weigh all. The last box is a division.
 :::
 
 There is a second way to say the same thing. First find the mass of one grain:
-$$ \frac{2.0\ \text{g}}{100} = 0.020\ \text{g}. $$
+$$ \frac{\qty{2.0}{}\ \text{g}}{100} = \qty{0.020}{}\ \text{g}. $$
 Then ask how often this mass fits into the bag: $1000 / 0.020 = 50{,}000$. Take the way that you like better. We use the second one from now on, because it fits into one short line.
 
 ::: law law:gra-count-by-weight (Count by weight) {evidence=lab:gra-two-thousand-coins lean="none: a division; that the things are alike is a matter of experience"}
@@ -36,7 +36,7 @@ A closed bag holds equal coins. The bag with the coins has 1519 g. An empty bag 
 *Guess.* A coin has a bit less than 8 g, and $1600 / 8 = 200$. So there are about 200.
 
 *Solve.* First take away the bag: $1519 - 15 = 1504$ g. These are only coins. Then divide:
-$$ N = \frac{1504\ \text{g}}{7.52\ \text{g}} = 200. $$
+$$ N = \frac{1504\ \text{g}}{\qty{7.52}{}\ \text{g}} = 200. $$
 
 *Look back.* The grams cancel, and a number without a unit is left. That is right for a count. If you forget to take away the bag, you get 202, and two coins too many.
 :::
