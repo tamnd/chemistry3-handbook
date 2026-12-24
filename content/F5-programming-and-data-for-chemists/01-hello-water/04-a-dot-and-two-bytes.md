@@ -51,7 +51,7 @@ A program that skips the 5 gets $159.602 + 18.015 = \qty{177.617}{g/mol}$. That 
 
 ::: example ex:hlo-alum (Everything at once)
 Alum is $\ce{KAl(SO4)2.12H2O}$. It has a bracket, a dot, a number with two digits and four elements before the water. By hand, the first part gives K 1, Al 1, S 2, O 8, and the second H 24, O 12. Together: K 1, Al 1, S 2, O 20, H 24. The mass is
-$$ 39.098 + 26.982 + 2 \times 32.06 + 20 \times 15.999 + 24 \times 1.008 = \qty{474.372}{g/mol}. $$
+$$ \qty{39.098}{} + \qty{26.982}{} + 2 \times \qty{32.06}{} + 20 \times \qty{15.999}{} + 24 \times \qty{1.008}{} = \qty{474.372}{g/mol}. $$
 The program finds the same five numbers and the same mass. We could have made up a longer formula for the test. But this one stands on a real label, and it uses each rule at least once.
 :::
 

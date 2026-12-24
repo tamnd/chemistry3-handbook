@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-04-error-acid-is-one-thing from figs/A1/a1-04-error-acid-is-one-thing.py, function three; fig:spc-weak-is-not-whole -->
-<metadata id="m3-figure">{"name": "a1-04-error-acid-is-one-thing", "source": "figs/A1/a1-04-error-acid-is-one-thing.py", "function": "three", "labels": ["fig:spc-weak-is-not-whole"], "sha256": "4afc82f20fa08acb309f6c9f6ef7e0ae1c37399db7abdee58fc833244721f6fc", "kind": "particles", "alt": "Three squares with 100 dots each. In water with nothing else, at pH 2.88, one dot is dark: it has lost its proton. In a buffer of pH 5 there are 64 dark dots. In blood, at pH 7.4, all are dark."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-error-acid-is-one-thing", "source": "figs/A1/a1-04-error-acid-is-one-thing.py", "function": "three", "labels": ["fig:spc-weak-is-not-whole"], "sha256": "6c85cbe9a8c4544478a200871fc29a39a3f6a45fd89f10cceb498391a3768a79", "kind": "particles", "alt": "Three squares with 100 dots each. In water with nothing else, at pH 2.88, one dot is dark: it has lost its proton. In a buffer of pH 5 there are 64 dark dots. In blood, at pH 7.4, all are dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

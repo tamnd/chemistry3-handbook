@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure a1-04-ladder-of-terms from figs/A1/a1-04-ladder-of-terms.py, function ladder; fig:spc-ladder -->
-<metadata id="m3-figure">{"name": "a1-04-ladder-of-terms", "source": "figs/A1/a1-04-ladder-of-terms.py", "function": "ladder", "labels": ["fig:spc-ladder"], "sha256": "782633558ea3ca159367e7ab292642d39b6e0cbd382ab5f56a3520165fe820ff", "kind": "drawing", "alt": "Four steps that climb to the right. The first carries the whole citric acid with the term 1. Arrows lead up: times 74.5 gives 74.5 for the second form, times 1.73 gives 129 for the third, times 0.040 gives 5.19 for the last."}</metadata>
+<metadata id="m3-figure">{"name": "a1-04-ladder-of-terms", "source": "figs/A1/a1-04-ladder-of-terms.py", "function": "ladder", "labels": ["fig:spc-ladder"], "sha256": "bf1df94108558e1770a46b4a99cf3514e4308a6413274a8d68ee4aab84e28247", "kind": "drawing", "alt": "Four steps that climb to the right. The first carries the whole citric acid with the term 1. Arrows lead up: times 74.5 gives 74.5 for the second form, times 1.73 gives 129 for the third, times 0.040 gives 5.19 for the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

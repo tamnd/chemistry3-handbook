@@ -1,0 +1,40 @@
+# F5, chapter 8. A small push on B at 40 s. Its speed is 3393 per second, and a step from the beginning multiplies it by 1 - 3393 h.
+# By hand: h = 0.0005 s gives 1.6965 and -0.6965. The still picture is figs/F5/f5-08-storm.py (f5-08-lengthen-the-step).
+inputs:
+  - key: h
+    label: {en: "Length of the step, in ten-thousandths of a second", vi: "Độ dài của bước, tính bằng phần vạn giây"}
+    min: 1
+    max: 8
+    step: 1
+    start: 5
+readout:
+  - key: z
+    label: {en: "Speed times step", vi: "Tốc độ nhân với bước"}
+    digits: 2
+  - key: f
+    label: {en: "Each step multiplies the push by", vi: "Mỗi bước nhân cú đẩy với"}
+    digits: 2
+  - key: n
+    label: {en: "Steps for 40 s", vi: "Số bước cho 40 s"}
+    digits: 0
+say:
+  calm:
+    en: "The push fades without a jump over the line. That takes many steps."
+    vi: "Cú đẩy tắt dần mà không nhảy qua đường ngang. Như vậy phải đi nhiều bước."
+  rings:
+    en: "It jumps over the line each time, but each jump is smaller. It rings and dies out."
+    vi: "Mỗi lần nó nhảy qua đường ngang, nhưng bước nhảy sau nhỏ hơn. Nó dao động rồi tắt."
+  storm:
+    en: "Speed times step is above 2. Each jump is larger than the one before: the run breaks."
+    vi: "Tốc độ nhân với bước vượt quá 2. Mỗi bước nhảy lớn hơn bước trước: phép tính vỡ."
+checks:
+  - in: {h: 1}
+    out: {z: 0.3393000000, f: 0.6607000000, n: 400000, say: calm}
+  - in: {h: 2}
+    out: {z: 0.6786000000, f: 0.3214000000, n: 200000, say: calm}
+  - in: {h: 5}
+    out: {z: 1.6965000000, f: -0.6965000000, n: 80000, say: rings}
+  - in: {h: 6}
+    out: {z: 2.0358000000, f: -1.0358000000, n: 66666.6666666667, say: storm}
+  - in: {h: 7}
+    out: {z: 2.3751000000, f: -1.3751000000, n: 57142.8571428571, say: storm}
