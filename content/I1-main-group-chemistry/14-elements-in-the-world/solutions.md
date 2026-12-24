@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:salt-fertilizer-battery
-1. The steep line makes the change look large. A seller of fertilizer may print it to show a market that grows, and somebody who is afraid for the lakes may print it as a warning. The gentle line makes the same change look small. Somebody who wants no new rule may print that one. A fair graph has an axis from zero, even steps of years, the unit and the source, and it says that there are only three points.
+1. The steep line makes the change look large. A seller of batteries may print it to show a market that grows, and somebody who is afraid for the lakes may print it as a warning. The gentle line makes the same change look small. Somebody who wants no new rule may print that one. A fair graph has an axis from zero, even steps of years, the unit and the source, and it says that there are only three points.
 2. Number: none. Source: none. Both are nearly all $\ce{NaCl}$. If the speaker means the traces of other salts or the missing iodine, let him say how much.
 3. $1/1.03^{30} = 0.41$.
 4. No. People found more, or more of what they knew began to pay, and the use changed. The Earth was the same.

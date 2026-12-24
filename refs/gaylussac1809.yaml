@@ -9,3 +9,5 @@ pages: "207"
 url: https://web.lemoyne.edu/giunta/gaylussac.html
 open: true
 note: The volumes of gases that react are in small whole ratios. We read the English translation of the Alembic Club on the page of C. Giunta.
+uses:
+  F6/06: "The volumes of the five reactions and the words on simple proportions."

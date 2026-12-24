@@ -47,7 +47,7 @@ Hydrogen iodide falls apart on gold. When the pressure goes from 100 to 400 mm, 
 *The mean order.* $\ln 1.45/\ln 4$ = 0.27. So on average about 27 percent of the places were empty.
 
 *The constant.* Let $x = Kp$ at 100 mm. The rate goes as $\theta$, so
-$$ \frac{4x/(1+4x)}{x/(1+x)} = \frac{4(1+x)}{1+4x} = 1.45. $$
+$$ \frac{4x/(1+4x)}{x/(1+x)} = \frac{4(1+x)}{1+4x} = \qty{1.45}{}. $$
 This gives $4 + 4x = 1.45 + 5.8x$, and $x = 1.42$.
 
 *The places.* At 100 mm $\theta = 1.42/2.42$ = 0.59. At 400 mm $\theta = 5.67/6.67$ = 0.85. The empty share falls from 0.41 to 0.15, and 0.27 lies between them, as it must.

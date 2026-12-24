@@ -14,3 +14,4 @@ open: true
 note: "Table 2 has the rate in water, in hydrochloric acid and in weak bases. Read in the scan at Zenodo."
 uses:
   P4/11: "Thirteen rates of glucose in water, acid and weak base, the law with three ways, and the bottom of the valley."
+  O2/13: "That acids and bases speed the dial up."

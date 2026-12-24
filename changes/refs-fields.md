@@ -1,1 +1,0 @@
-- Fixed: Works cited of P3 Chapter 7 and O1 Chapter 9 prints what the chapter takes from ten of its sources, and 19 articles have their issue number again. The records had these fields in a form that chb does not print.
