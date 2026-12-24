@@ -64,7 +64,7 @@ Báo cáo đã làm điều này cho cả chín phòng (@fig:qua-mend). Trước
 Chín kết quả trước và sau khi hiệu chỉnh bằng hai mẫu đã biết. MI và MJ trở về nhà. MN thì đi xa ra. Số liệu: [@duewer2014].
 :::
 
-Bạn có thể tự tay làm việc đó trong @fig:qua-knobs. Ở đó bạn có hai núm vặn, một cho độ dịch và một cho độ nghiêng. Phòng MJ chỉ cần một trong hai: báo cáo có $a = 8{,}7$ và $b = 0{,}97$, còn các con số đã in cho 9,0 và 0,96. Mọi thứ MJ đo đều cao quá chừng cùng một lượng, bảy đến chín đơn vị. Điều này trông giống cái gì đối với bạn?
+Bạn có thể tự tay làm việc đó trong @fig:qua-knobs. Ở đó bạn có hai núm vặn, một cho độ dịch và một cho độ nghiêng. Phòng MJ chỉ cần một trong hai: báo cáo có $a = 8{,}7$ và $b = 0{,}97$, còn các con số đã in cho 9,0 và 0,96. Mọi thứ MJ đo đều cao hơn sự thật gần như cùng một lượng, bảy đến chín đơn vị. Điều này trông giống cái gì đối với bạn?
 
 ::: figure fig:qua-knobs {fig=a1-14-turn-the-knobs interactive=turn-the-knobs width=1}
 Một phòng thí nghiệm, hai mẫu kiểm soát và mẫu. Trên bản in, bạn thấy MJ trước và sau khi độ dịch được lấy đi. Trên bản mạng, bạn vặn hai núm cho đến khi cả hai mẫu kiểm soát nằm trên đường chéo, và khi ấy mẫu cho bạn biết nó là bao nhiêu. Số liệu: [@duewer2014].

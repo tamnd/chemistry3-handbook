@@ -43,7 +43,7 @@ $$ \bar{x} - 3s \quad\text{và}\quad \bar{x} + 3s. $$ {#eq:qua-limits}
 Một hình chuông nằm ngang trở thành một biểu đồ. Giữa hai đường chấm có 95,4 phần trăm mọi kết quả, và giữa hai giới hạn có 99,7 phần trăm. Các điểm được rút thăm.
 :::
 
-Đó là $s$ nào? Nó không phải là độ phân tán của năm lần đọc liền nhau. Mẫu kiểm soát của ngày mai sẽ gặp một nhiệt độ khác, một dung dịch khác và có lẽ một bàn tay khác. Vậy $s$ phải lấy từ những kết quả của những ngày khác nhau (@def:tru-conditions). Nếu bạn lấy độ phân tán nhỏ của một buổi sáng thì các giới hạn quá hẹp và biểu đồ báo động suốt.
+Đó là $s$ nào? Nó không phải là độ phân tán của năm lần đo liền nhau. Mẫu kiểm soát của ngày mai sẽ gặp một nhiệt độ khác, một dung dịch khác và có lẽ một bàn tay khác. Vậy $s$ phải lấy từ những kết quả của những ngày khác nhau (@def:tru-conditions). Nếu bạn lấy độ phân tán nhỏ của một buổi sáng thì các giới hạn quá hẹp và biểu đồ báo động suốt.
 
 Và bạn cần bao nhiêu ngày? David Harvey nói ít nhất là 7 đến 15 kết quả, và nói rằng 30 kết quả không phải là chuyện lạ [@harveyac21]. Một độ lệch chuẩn từ 20 kết quả tự nó đã không chắc khoảng 16 phần trăm, và từ 10 kết quả là 24 phần trăm. Vậy hãy bắt đầu với 20, và tính các đường. Rồi *đừng động đến chúng nữa*. Đây là chỗ người ta hay làm sai (@fig:qua-limits-first). Nếu tuần nào bạn cũng tính lại các giới hạn với cả những điểm mới thì một sự trôi sẽ kéo các đường đi theo, và biểu đồ không bao giờ báo động.
 

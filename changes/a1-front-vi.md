@@ -1,0 +1,3 @@
+- Added: the front matter and the back matter of A1 in Vietnamese, with 6 figures: the preface, how to use the book, the kit and the rules, six evenings before the course, the test and its answers, the tables, the symbols, the words, and the pictures and data.
+- Fixed: the kit of A1 left out the die of the home lab "The last drop" in Chapter 11. The table of the things and the rules name it now.
+- Changed: the list of words of A1 names a Vietnamese word for each term.

@@ -16,7 +16,7 @@ Kiểm tra, vẽ biểu đồ, so sánh, trả lời, rồi trở lại chỗ b�
 - *Mẫu kiểm soát* giữ nguyên không đổi và đi qua cả phương pháp mỗi ngày. Nó cho bạn biết bạn có vẫn như trước không. Nó không cho bạn biết bạn có đúng không.
 - *Biểu đồ kiểm soát* có một đường giữa và các giới hạn ở $3s$, lấy từ khoảng hai mươi kết quả của những ngày khác nhau, khi phương pháp còn tốt. Sau đó các đường ở nguyên chỗ.
 - *Một trong 370.* Một phương pháp không có lỗi nào vẫn báo động với tần suất ấy. Trong 20 ngày, điều này xảy ra với xác suất 5 phần trăm. Giới hạn ở $2s$ thì báo động một lần trong 22.
-- *Một lần báo động:* dừng, nhìn, lặp lại, viết ra. Điểm ấy ở lại trên biểu đồ cùng câu chuyện của nó.
+- *Một lần báo động:* dừng, tìm, làm lại, viết. Điểm ấy ở lại trên biểu đồ cùng câu chuyện của nó.
 - *Cái chậm thì khó thấy.* Một độ dịch bằng một $s$ lẩn trốn các điểm đơn lẻ trung bình 44 ngày. Chín điểm liên tiếp ở một bên, hoặc một trung bình có trí nhớ, nghe thấy nó sớm hơn.
 - *Bị dịch, bị nghiêng và bị phân tán.* Hai mẫu đã biết có thể chữa hai lỗi đầu: $x_0 = (x-a)/b$. Chúng không chữa được lỗi thứ ba, và chúng làm một kết quả tốt kém đi một chút.
 - *Không tìm thấy gì* được viết là "nhỏ hơn", kèm con số mà lẽ ra bạn thấy được.

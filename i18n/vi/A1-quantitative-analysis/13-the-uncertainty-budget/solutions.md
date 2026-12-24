@@ -156,7 +156,7 @@ Bộ xương của câu chuyện. Hai cái xương có một con số, và bốn
 :::
 
 ::: solution exr:ubg-good-enough-for-whom
-(a) *Người mua:* đủ. 1,6 phần trăm về mỗi phía ít hơn nhiều so với mức mà có ai nhận ra được.
+(a) *Người mua:* đủ. 1,6 phần trăm về mỗi phía nhỏ đến mức không ai nhận ra được.
 
 *Thanh tra:* 97,5 phần trăm của 500 mg là 487,5 mg. Thanh bắt đầu ở 488 mg, nên cả thanh nằm phía trên ranh giới. Vừa đủ, và không còn chỗ thừa.
 

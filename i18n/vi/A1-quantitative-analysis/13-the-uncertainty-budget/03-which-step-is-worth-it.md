@@ -25,7 +25,7 @@ $$ u = \sqrt{\qty{0.30}{}^2 + \qty{0.60}{}^2 + \qty{0.10}{}^2 + \qty{0.40}{}^2} 
 *Có hợp lí không?* Tổng lớn hơn nguồn lớn nhất một chút, và nhỏ hơn nhiều so với tổng cộng thẳng của cả bốn, là 1,4. Phải như thế mới đúng.
 :::
 
-@fig:ubg-squares vẽ bốn con số thành những hình vuông. Hình vuông của tổng có diện tích bằng cả bốn hình kia gộp lại. Bây giờ bạn thấy người bán hàng có gì để bán. Cái cân của ông ấy tác động vào hình vuông nhỏ nhất, và hình này chiếm 1,6 phần trăm diện tích. Nếu nó biến mất hẳn thì có ai nhận ra không?
+@fig:ubg-squares vẽ bốn con số thành những hình vuông. Hình vuông của tổng có diện tích bằng cả bốn hình kia gộp lại. Bây giờ bạn thấy người bán hàng có gì để bán. Cái cân của anh ta tác động vào hình vuông nhỏ nhất, và hình này chiếm 1,6 phần trăm diện tích. Nếu nó biến mất hẳn thì có ai nhận ra không?
 
 ::: figure fig:ubg-squares {fig=a1-13-squares-under-the-root width=1}
 Bốn nguồn vẽ thành hình vuông, và hình vuông của tổng có cùng diện tích. Các số bên trong là phần đóng góp, tính bằng phần trăm.

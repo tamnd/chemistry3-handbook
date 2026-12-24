@@ -8,7 +8,7 @@ STUFF = materials()
 PLAIN = {"water", "warm-water"}
 GROUPS = [("from the kitchen and the drawer", [
               ("dry beans, two sorts", ("dry-beans",), "100 pieces"), ("salt", ("salt",), "10 g"), ("sugar, baking soda", ("sugar", "baking-soda"), "5 g, 5 g"), ("lemons; red cabbage", ("fruit", "red-cabbage"), "2; 50 g"),
-              ("tea bags", ("tea-bag",), "3"), ("food colour, blue", ("food-colour",), "1 mL"), ("coffee filters", ("coffee-filter",), "2"), ("paper bag", ("paper-bag",), "1"), ("coin", ("coin",), "1"),
+              ("tea bags", ("tea-bag",), "3"), ("food colour, blue", ("food-colour",), "1 mL"), ("coffee filters", ("coffee-filter",), "2"), ("paper bag", ("paper-bag",), "1"), ("die; coin", ("dice", "coin"), "1; 1"),
               ("paper", ("paper",), "1 to 4 sheets"), ("measuring jug", ("measuring-jug",), "1")]),
           ("from the pharmacy and other shops", [
               ("safety glasses", ("safety-glasses",), "a pair each"), ("gloves", ("gloves",), "a pair each"), ("pocket scale, 0.01 g", ("pocket-scale",), "1"),
@@ -22,7 +22,7 @@ DX, DY = 0.48, 0.4
 
 @figure("a1-00-kit-matrix", size=(FULL, 3.55), aspect="auto", kind="map",
         alt="A table of dots with eighteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 9, 10 and 11, the pocket scale in 2, 3, 5, 9, 10 and 14, the syringe in 11, gloves, washing soda, "
-            "citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop.")
+            "citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, a die in 11, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop.")
 def matrix(c):
     for ch in range(1, 15):
         c.text((ch * DX, 0.08), r"\strut " + str(ch), size="small")

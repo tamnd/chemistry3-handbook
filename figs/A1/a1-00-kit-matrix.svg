@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure a1-00-kit-matrix from figs/A1/a1-00-kit-matrix.py, function matrix; fig:a1-kit-matrix -->
-<metadata id="m3-figure">{"name": "a1-00-kit-matrix", "source": "figs/A1/a1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:a1-kit-matrix"], "sha256": "e21fb24b3c6e663067972edacff701cb51e0e116689adda05b39bea9a79395bc", "kind": "map", "alt": "A table of dots with eighteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 9, 10 and 11, the pocket scale in 2, 3, 5, 9, 10 and 14, the syringe in 11, gloves, washing soda, citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop."}</metadata>
+<metadata id="m3-figure">{"name": "a1-00-kit-matrix", "source": "figs/A1/a1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:a1-kit-matrix"], "sha256": "93336181aba3f0f90e372d2cd194f5d5855d482d313e52c6c0b4294d983c2ffc", "kind": "map", "alt": "A table of dots with eighteen rows of things against the fourteen chapters. Safety glasses serve in Chapters 2, 3, 5, 9, 10 and 11, the pocket scale in 2, 3, 5, 9, 10 and 14, the syringe in 11, gloves, washing soda, citric acid, a lemon and red cabbage in 5, beans and a paper bag in 1, sand in 2, coffee filters in 2 and 5, a coin in 14, a die in 11, tea in 10, food colour in 10 and 11. Chapters 4, 6, 7, 8, 12 and 13 need nothing from a shop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -255,7 +255,7 @@
 <path fill="#c9ced6" d="M 228.46 130.96 C 228.46 130.53 228.1 130.17 227.66 130.17 C 227.23 130.17 226.87 130.53 226.87 130.96 C 226.87 131.41 227.23 131.76 227.66 131.76 C 228.1 131.76 228.46 131.41 228.46 130.96 Z M 228.46 130.96 "/>
 <path fill="#c9ced6" d="M 239.9 130.96 C 239.9 130.53 239.54 130.17 239.1 130.17 C 238.66 130.17 238.31 130.53 238.31 130.96 C 238.31 131.41 238.66 131.76 239.1 131.76 C 239.54 131.76 239.9 131.41 239.9 130.96 Z M 239.9 130.96 "/>
 <path fill="#c9ced6" d="M 251.34 130.96 C 251.34 130.53 250.98 130.17 250.54 130.17 C 250.1 130.17 249.75 130.53 249.75 130.96 C 249.75 131.41 250.1 131.76 250.54 131.76 C 250.98 131.76 251.34 131.41 251.34 130.96 Z M 251.34 130.96 "/>
-<path fill="#c9ced6" d="M 262.77 130.96 C 262.77 130.53 262.42 130.17 261.98 130.17 C 261.54 130.17 261.18 130.53 261.18 130.96 C 261.18 131.41 261.54 131.76 261.98 131.76 C 262.42 131.76 262.77 131.41 262.77 130.96 Z M 262.77 130.96 "/>
+<path fill="#0f6868" d="M 263.96 130.96 C 263.96 129.87 263.07 128.98 261.98 128.98 C 260.88 128.98 259.99 129.87 259.99 130.96 C 259.99 132.06 260.88 132.95 261.98 132.95 C 263.07 132.95 263.96 132.06 263.96 130.96 Z M 263.96 130.96 "/>
 <path fill="#c9ced6" d="M 274.21 130.96 C 274.21 130.53 273.86 130.17 273.42 130.17 C 272.98 130.17 272.62 130.53 272.62 130.96 C 272.62 131.41 272.98 131.76 273.42 131.76 C 273.86 131.76 274.21 131.41 274.21 130.96 Z M 274.21 130.96 "/>
 <path fill="#c9ced6" d="M 285.62 130.96 C 285.62 130.53 285.27 130.17 284.83 130.17 C 284.39 130.17 284.03 130.53 284.03 130.96 C 284.03 131.41 284.39 131.76 284.83 131.76 C 285.27 131.76 285.62 131.41 285.62 130.96 Z M 285.62 130.96 "/>
 <path fill="#0f6868" d="M 298.25 130.96 C 298.25 129.87 297.36 128.98 296.27 128.98 C 295.17 128.98 294.28 129.87 294.28 130.96 C 294.28 132.06 295.17 132.95 296.27 132.95 C 297.36 132.95 298.25 132.06 298.25 130.96 Z M 298.25 130.96 "/>
@@ -720,13 +720,23 @@
 <use xlink:href="#glyph-0-0" x="309.391" y="122.078"/>
 </g>
 <g fill="#1f2328">
+<use xlink:href="#glyph-0-25" x="106.034" y="133.15"/>
+<use xlink:href="#glyph-0-23" x="110.555" y="133.15"/>
+<use xlink:href="#glyph-0-15" x="112.976" y="133.15"/>
+<use xlink:href="#glyph-0-32" x="116.969" y="133.15"/>
+</g>
+<g fill="#1f2328">
 <use xlink:href="#glyph-0-10" x="121.311" y="133.15"/>
 <use xlink:href="#glyph-0-17" x="125.134" y="133.15"/>
 <use xlink:href="#glyph-0-23" x="129.637" y="133.15"/>
-<use xlink:href="#glyph-0-24" x="132.058" y="133.15"/>
+<use xlink:href="#glyph-0-24" x="132.057" y="133.15"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="309.391" y="133.15"/>
+<use xlink:href="#glyph-0-32" x="313.545" y="133.15"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="317.887" y="133.15"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-13" x="116.165" y="144.249"/>

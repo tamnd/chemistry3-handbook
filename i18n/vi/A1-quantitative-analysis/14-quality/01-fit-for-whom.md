@@ -65,7 +65,7 @@ Và bây giờ câu hỏi lại xuất hiện. Nếu kết quả phải tốt đ
 
 ## Một thay đổi nhỏ của một việc nhỏ {#sec:qua-rugged}
 
-Phương pháp của bạn sẽ được dùng bởi một người đang vội, vào một ngày nóng, với một chai của nhà sản xuất khác. Đâu đó trong công thức có một bước tha thứ cho chuyện này, và đâu đó có một bước không tha thứ (@fig:qua-small-change). Tìm ra bước ấy trước khi ngày nóng đến thì tốt hơn.
+Một người đang vội sẽ dùng phương pháp của bạn, vào một ngày nóng, với một chai của nhà sản xuất khác. Đâu đó trong công thức có một bước tha thứ cho chuyện này, và đâu đó có một bước không tha thứ (@fig:qua-small-change). Tìm ra bước ấy trước khi ngày nóng đến thì tốt hơn.
 
 ::: figure fig:qua-small-change {fig=a1-14-small-change-small-matter width=1}
 50,0 mg vitamin C thành ra thế nào khi một điều kiện xê dịch. Thêm hồ tinh bột thì không sao. Để chờ trong bình hở thì có sao, vì không khí lấy mất vitamin. Các con số do chúng tôi đặt ra.
