@@ -2,7 +2,7 @@
 # An idea to read a drawing with, no order of work. The still picture is figs/F2/f2-11-valve-two-ways.py.
 inputs:
   - key: tap
-    label: {en: "Tap: 1 to the pump, 2 closed, 3 to the gas", vi: "Khóa: 1 về phía bơm, 2 đóng, 3 về phía khí"}
+    label: {en: "Tap: 1 to the pump, 2 closed, 3 to the gas", vi: "Khoá: 1 về phía bơm, 2 đóng, 3 về phía khí"}
     min: 1
     max: 3
     step: 1
