@@ -13,7 +13,7 @@ chbFigure("mbl-evaporate-slider", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', k = WIDE / ALL, s = SUGAR * k, w = (m.left - SUGAR) * k, p = "";
-      out += text(X0, 16, vi ? "còn lại trong thiết bị" : "what is left in the vessel", "start");
+      out += text(X0, 16, vi ? "còn lại trong nồi" : "what is left in the vessel", "start");
       out += '<rect x="' + X0 + '" y="24" width="' + s + '" height="34" fill="' + INK + '" fill-opacity="0.5"/><rect x="' + (X0 + s) + '" y="24" width="' + w.toFixed(1) + '" height="34" fill="' + BLUE + '" fill-opacity="0.3"/>';
       out += '<rect class="axis" x="' + X0 + '" y="24" width="' + WIDE + '" height="34" style="stroke-opacity:0.4"/><rect class="axis" x="' + X0 + '" y="24" width="' + (s + w).toFixed(1) + '" height="34" style="stroke-width:1.6"/>';
       out += text(X0 + s / 2, 74, vi ? "đường" : "sugar") + text(X0 + s + Math.max(w / 2, 20), 74, vi ? "nước" : "water");
