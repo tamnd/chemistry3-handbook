@@ -1,0 +1,12 @@
+key: alexandersson2003
+type: thesis
+authors: [Tomas Alexandersson]
+title: "Water Reuse in Paper Mills: Measurements and Control Problems in Biological Treatment"
+publisher: Lund University
+year: 2003
+url: https://www2.iea.lth.se/publications/Theses/LTH-IEA-1036.pdf
+accessed: 2026-12-24
+open: true
+note: "Licentiate thesis, ISBN 91-88934-28-4. Chapters 4 and 5: a mill for cardboard paper in Zulpich, Germany, ran without waste water, the dissolved matter collected in its water, and a biological treatment inside the loop brought it from about 35,000 to 8,000 mg/L of oxygen demand. Section 4.3 lists the problems that other closed mills name."
+uses:
+  T1/05: "A paper mill that closed its water loop, and what collected in it."

@@ -1,0 +1,12 @@
+key: mccarthy2011
+type: article
+authors: [Joseph J. McCarthy, Robert S. Parker, Adetola Abatan, Mary Besterfield-Sacre]
+title: "Building an Evaluation Strategy for an Integrated Curriculum in Chemical Engineering"
+journal: Advances in Engineering Education
+year: 2011
+url: https://files.eric.ed.gov/fulltext/EJ1076076.pdf
+accessed: 2026-12-24
+open: true
+note: "Fifteen professors of chemical engineering named the ideas that their students get wrong. One entry says that students confuse a recycle or a bypass with an unsteady process. It is the judgement of teachers and not a test of students. Volume and pages were not looked up."
+uses:
+  T1/05: "Teachers name the mix-up of a recycle with a process that is not steady."

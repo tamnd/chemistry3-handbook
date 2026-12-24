@@ -1,0 +1,11 @@
+key: wikipediacoolingtower2026
+type: web
+title: "Cooling tower"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cooling_tower
+accessed: 2026-12-24
+open: true
+note: "Version 1389722372, read in passages. A part of the water is taken out on purpose, so that the dissolved solids stay low, and new water makes up for it and for the vapour. The page has the balance with the cycles of concentration."
+uses:
+  T1/05: "Why a cooling tower throws a part of its water away."
