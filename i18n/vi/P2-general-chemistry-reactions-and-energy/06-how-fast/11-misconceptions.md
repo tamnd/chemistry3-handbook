@@ -36,7 +36,7 @@ Phương trình viết $\ce{2N2O5 -> 4NO2 + O2}$. Bậc theo $\ce{N2O5}$ là m�
 Số 2 mời bạn nói là hai. Áp kế nói là một: với lượng khí lúc đầu gấp đôi, chu kì bán huỷ vẫn thế (@sec:fas-fingerprints). Hệ số đếm những gì đi vào và đi ra. Nó chỉ là bậc khi phương trình là một giai đoạn sơ cấp duy nhất (@sec:fas-one-event).
 :::
 
-::: misconception mis:fas-warm-means-stronger (Ấm hơn thì có thêm những lần gặp mạnh, chứ số lần gặp không tăng nhiều)
+::: misconception mis:fas-warm-means-stronger (Ấm lên: thêm lần gặp mạnh, không thêm nhiều lần gặp)
 Mười độ làm một phản ứng nhanh gấp đôi. Số lần gặp tăng thêm bao nhiêu?
 
 Khoảng 1,7 phần trăm ở cùng khối lượng riêng, và không ai nhận ra điều đó (@ex:fas-speed-is-not-enough). Thứ tăng gấp đôi là số những lần gặp hiếm hoi mang đủ năng lượng (@fig:fas-energy-distribution, trong @sec:fas-fraction-above).

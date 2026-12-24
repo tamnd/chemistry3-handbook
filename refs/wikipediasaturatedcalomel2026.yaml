@@ -1,0 +1,11 @@
+key: wikipediasaturatedcalomel2026
+type: web
+title: "Saturated calomel electrode"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Saturated_calomel_electrode
+accessed: 2026-12-23
+open: true
+note: "The page was read for the build of the electrode and its potential. The book that it cites was not opened."
+uses:
+  P7/02: "The old electrode of mercury and calomel, as history."

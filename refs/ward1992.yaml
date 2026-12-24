@@ -1,0 +1,12 @@
+key: ward1992
+type: web
+authors: [R. W. Ward]
+title: "The Constants of Alpha Quartz"
+publisher: 14th Piezoelectric Devices Conference and Exhibition
+year: 1992
+url: https://ieee-uffc.org/frequency-control/educational-resources/review-papers/constants-alpha-quartz
+accessed: 2026-12-24
+open: true
+note: "A list of measured constants of quartz: 4.5 and 4.6 for the permittivity across and along the main axis, 2.3 pC/N for the push along x."
+uses:
+  F7/03: "The permittivity of quartz in the problem with the plate."

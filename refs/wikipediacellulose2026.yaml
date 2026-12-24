@@ -7,6 +7,7 @@ url: https://en.wikipedia.org/wiki/Cellulose
 accessed: 2026-12-23
 open: true
 note: "Long chains of glucose. Their OH groups make hydrogen bonds in the chain and with the next chain."
-uses: 
+uses:
+  B1/10: "How long the chains of wood and cotton are, and how firm cellulose is in hot water."
   S14/10: The OH groups of paper and cotton.
   O2/13: "The length of its chains, how much of cotton and wood it is, and who can digest it."

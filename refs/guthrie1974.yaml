@@ -1,0 +1,14 @@
+key: guthrie1974
+type: article
+authors: [J. Peter Guthrie]
+title: "The Aldol Condensation of Acetaldehyde: the Equilibrium Constant for the Reaction and the Rate Constant for the Hydroxide Catalyzed RetroAldol Reaction"
+journal: "Canadian Journal of Chemistry"
+volume: 52
+number: 11
+year: 1974
+pages: "2037-2040"
+doi: 10.1139/v74-294
+open: false
+note: "The constant of ethanal and its aldol in water at 25 °C, 400 L/mol. Only the abstract was read. It does not say how the hydrate of ethanal was counted."
+uses:
+  O2/07: "The constant in Section 7.1."
