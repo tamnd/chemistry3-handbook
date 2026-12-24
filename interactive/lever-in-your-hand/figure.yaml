@@ -15,7 +15,7 @@ readout:
     label: {en: "Largest error at the points (%)", vi: "Độ lệch lớn nhất tại các điểm (%)"}
     digits: 1
   - key: fac
-    label: {en: "The factor A is multiplied by", vi: "Hệ số A được nhân với"}
+    label: {en: "The factor A is multiplied by", vi: "Thừa số A được nhân với"}
     digits: 2
 say:
   fit:
@@ -23,10 +23,10 @@ say:
     vi: "Đây là đường thẳng đã khớp. Hãy nghiêng nó một chút và nhìn cả hai đầu."
   near:
     en: "The five points cannot tell this line from the best one. And yet the factor at the edge is multiplied by {fac}."
-    vi: "Năm điểm không phân biệt được đường này với đường tốt nhất. Vậy mà hệ số ở mép đã được nhân với {fac}."
+    vi: "Năm điểm không phân biệt được đường này với đường tốt nhất. Vậy mà thừa số ở mép đã được nhân với {fac}."
   far:
     en: "At the points the line is off by at most {dev} percent. At the edge the factor is multiplied by {fac}."
-    vi: "Tại các điểm, đường này lệch nhiều nhất {dev} phần trăm. Ở mép, hệ số được nhân với {fac}."
+    vi: "Tại các điểm, đường này lệch nhiều nhất {dev} phần trăm. Ở mép, thừa số được nhân với {fac}."
 # By hand at 3 kJ/mol: 3000/8.314463 = 360.817 K; times 3.149402e-3 is 1.13636, and exp(1.13636) = 3.115.
 checks:
   - in: {d: 0}
