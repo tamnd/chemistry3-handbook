@@ -1,6 +1,6 @@
 /* I2, chapter 4: six negative charges come to a metal on the axes, and the five levels go apart about a mean that stays. See figure.yaml. */
 chbFigure("charges-come-near", (function () {
-  var W = 460, H = 280, CX = 118, CY = 138, X = 320, Y = 164, K = 0.0245;           // K: pixels for one per centimetre
+  var W = 480, H = 280, CX = 118, CY = 138, X = 320, Y = 164, K = 0.0245;           // K: pixels for one per centimetre
   var AIMS = "#7C3AED", BETWEEN = "#0F766E", CHARGE = "#1D4ED8";
   function gap(pm) { return 8500 * Math.pow(205 / pm, 5); }
   function lit(c) { return "fill:color-mix(in srgb, " + c + " 78%, var(--ink, #1a1a1a))"; }
