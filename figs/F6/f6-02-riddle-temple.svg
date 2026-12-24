@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359pt" height="183.87pt" viewBox="0 0 359 183.87">
 <!-- figure f6-02-riddle-temple from figs/F6/f6-02-riddle-temple.py, function temple; fig:alc-riddle -->
-<metadata id="m3-figure">{"name": "f6-02-riddle-temple", "source": "figs/F6/f6-02-riddle-temple.py", "function": "temple", "labels": ["fig:alc-riddle"], "sha256": "2dbd92ccd1ad59fa4bcbb53f0a005eee992219ac4cd5df4ee44aff453b108ddb", "kind": "drawing", "alt": "A round temple of one white stone without a seam, with one narrow entrance. A snake lies as a step before it. Inside a man of copper sits in a spring. To the right stand two more men of the same form, one of silver and one of gold, with an arrow from each to the next."}</metadata>
+<metadata id="m3-figure">{"name": "f6-02-riddle-temple", "source": "figs/F6/f6-02-riddle-temple.py", "function": "temple", "labels": ["fig:alc-riddle"], "sha256": "dd40e2987aec92f6939726ac6f188a9aebd40a9710f77bc1e4f24b9ba03c137e", "kind": "drawing", "alt": "A round temple of one white stone without a seam, with one narrow entrance. A snake lies as a step before it. Inside a man of copper sits in a spring. To the right stand two more men of the same form, one of silver and one of gold, with an arrow from each to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -133,17 +133,17 @@
 <use xlink:href="#glyph-0-2" x="137.43" y="23.526"/>
 </g>
 <g fill="#1f5f96">
-<use xlink:href="#glyph-0-1" x="61.837" y="128.93"/>
-<use xlink:href="#glyph-0-10" x="64.669" y="128.93"/>
-<use xlink:href="#glyph-0-2" x="69.489" y="128.93"/>
+<use xlink:href="#glyph-0-1" x="61.837" y="120.942"/>
+<use xlink:href="#glyph-0-10" x="64.669" y="120.942"/>
+<use xlink:href="#glyph-0-2" x="69.489" y="120.942"/>
 </g>
 <g fill="#1f5f96">
-<use xlink:href="#glyph-0-9" x="56.045" y="140.148"/>
-<use xlink:href="#glyph-0-4" x="59.539" y="140.148"/>
-<use xlink:href="#glyph-0-11" x="64.189" y="140.148"/>
-<use xlink:href="#glyph-0-12" x="67.523" y="140.148"/>
-<use xlink:href="#glyph-0-8" x="69.951" y="140.148"/>
-<use xlink:href="#glyph-0-13" x="74.807" y="140.148"/>
+<use xlink:href="#glyph-0-9" x="56.045" y="132.131"/>
+<use xlink:href="#glyph-0-4" x="59.539" y="132.131"/>
+<use xlink:href="#glyph-0-11" x="64.189" y="132.131"/>
+<use xlink:href="#glyph-0-12" x="67.523" y="132.131"/>
+<use xlink:href="#glyph-0-8" x="69.951" y="132.131"/>
+<use xlink:href="#glyph-0-13" x="74.807" y="132.131"/>
 </g>
 <g fill="#2f5f2b">
 <use xlink:href="#glyph-0-1" x="195.373" y="142.272"/>
