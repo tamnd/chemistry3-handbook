@@ -7,7 +7,7 @@ chbFigure("stain-finder", (function () {
       take: ["an acid", "a chelator", "dish soap", "a bleach", "clean, then disinfect"], one: "1. What kind of dirt is it?", two: "2. What is under it?",
       three: "3. What does the label say?", kill: "a disinfectant", soap: "water, dish soap, a cloth" },
     vi: { dirt: ["đá vôi", "gỉ sắt", "dầu mỡ", "màu", "vi khuẩn"], ground: ["kính, thép", "đá hoa", "vải trắng", "vải màu", "chưa biết"],
-      take: ["acid", "chất tạo chelat", "nước rửa bát", "thuốc tẩy", "lau sạch, rồi khử khuẩn"], one: "1. Vết bẩn loại gì?", two: "2. Bên dưới là gì?",
+      take: ["acid", "chất tạo chelate", "nước rửa bát", "thuốc tẩy", "lau sạch, rồi khử khuẩn"], one: "1. Vết bẩn loại gì?", two: "2. Bên dưới là gì?",
       three: "3. Nhãn ghi gì?", kill: "thuốc khử khuẩn", soap: "nước, nước rửa bát, khăn" },
   };
   /* The answer for each dirt (row) on each ground (column). */

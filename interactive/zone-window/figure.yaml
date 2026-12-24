@@ -19,22 +19,22 @@ readout:
 say:
   left:
     en: "The left end: O-H, N-H and C-H. Ask: is a wide valley there, and are there needles left of 3000? Here is a wide O-H, and C-H only right of 3000."
-    vi: "Đầu bên trái: O-H, N-H và C-H. Hãy hỏi: có vùng lõm rộng không, có vạch hẹp nào bên trái 3000 không? Ở đây có O-H rộng, và C-H chỉ nằm bên phải 3000."
+    vi: "Đầu bên trái: O-H, N-H và C-H. Hãy hỏi: có vùng lõm rộng không, có cây kim nào ở bên trái 3000 không? Ở đây có O-H rộng, và C-H chỉ nằm bên phải 3000."
   triple:
     en: "The zone of the triple bonds. Ask: is anything here at all? Here is nothing that counts."
     vi: "Vùng của liên kết ba. Hãy hỏi: ở đây có gì không? Ở đây không có gì đáng kể."
   middle:
     en: "The middle: C=O. Ask: is there a strong valley? Here is none, so there is no C=O."
-    vi: "Vùng giữa: C=O. Hãy hỏi: có vùng lõm sâu nào không? Ở đây không có, vậy không có C=O."
+    vi: "Phần giữa: C=O. Hãy hỏi: có vùng lõm sâu nào không? Ở đây không có, vậy không có C=O."
   double:
     en: "The strip beside the middle: C=C and benzene rings. They can be weak, so ask here after the C=O. Here is no valley with its own floor."
-    vi: "Dải bên cạnh vùng giữa: C=C và vòng benzen. Chúng có thể yếu, nên hãy hỏi ở đây sau C=O. Ở đây không có đáy nào riêng."
+    vi: "Dải đất bên cạnh phần giữa: C=C và vòng benzene. Chúng có thể yếu, nên hãy hỏi ở đây sau C=O. Ở đây không có đáy nào riêng."
   forest:
     en: "The forest: single bonds and bends. Come here last, with a question. Is there a C-O? Yes, two strong valleys near 1050 and 1090."
     vi: "Khu rừng: liên kết đơn và các dao động uốn. Hãy đến đây sau cùng, với một câu hỏi. Có C-O không? Có, hai vùng lõm sâu gần 1050 và 1090."
   gap:
     en: "Between two zones. Few bonds sing here."
-    vi: "Giữa hai vùng. Ít liên kết hấp thụ ở đây."
+    vi: "Giữa hai vùng. Ít liên kết hát ở đây."
 checks:
   - in: {at: 3250}
     out: {deep: 2976, light: 4.04040404, say: left}

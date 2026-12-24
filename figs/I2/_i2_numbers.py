@@ -46,7 +46,8 @@ DISTANCES = {
     "[Fe(NCS)2(phen)2], low spin": ((("Fe-N", (193.7, 198.0, 199.3)),), 2300188, 15),
     "CuSO4.5H2O, first site": ((("Cu-O, four", (196.9, 197.6)), ("Cu-O, two", (236.2,))), 7061270, 100),
     "CuSO4.5H2O, second site": ((("Cu-O, four", (193.6, 196.8)), ("Cu-O, two", (241.0,))), 7061270, 100),
-    "[PtCl4]2-": ((("Pt-Cl", (236.9,)),), 7243940, 293),               # a poor fit, R 0.165: look for another record
+    "[PtCl4]2-": ((("Pt-Cl", (230.8,)),), 2106926, None),
+    "[Co(NH3)6]3+": ((("Co-N", (195.5, 195.9, 198.3)),), 2106540, None),                   # one of four cobalt atoms in the crystal
     "[PtCl6]2-": ((("Pt-Cl", (231.3,)),), 2105524, 293),
     "[Ni(CN)4]2-": ((("Ni-C", (185.9, 186.1)),), 1527717, None),
     "[CoCl4]2- in Cs3CoCl5": ((("Co-Cl", (226.8,)),), 2107224, None),
