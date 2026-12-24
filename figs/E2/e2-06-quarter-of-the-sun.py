@@ -29,7 +29,7 @@ def draw(c):
     for k in range(12):
         t = math.radians(30 * k + 15)
         heat(c, (11.3 + 1.24 * math.cos(t), 3.5 + 1.24 * math.sin(t)), (11.3 + 2.05 * math.cos(t), 3.5 + 2.05 * math.sin(t)), amp=0.05, long=0.22)
-    words(c, 11.3, 1.15, "29 percent went back")
+    words(c, 11.3, 1.15, r"area $4\pi R^2$")
     c.arrow((4.65, 0.55), (5.55, 0.55))
     words(c, 5.1, 0.9, "a quarter", size=FINE)
     c.arrow((8.0, 0.55), (9.9, 0.55))

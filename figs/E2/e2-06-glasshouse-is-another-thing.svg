@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="212.64pt" viewBox="0 0 365.77 212.64">
 <!-- figure e2-06-glasshouse-is-another-thing from figs/E2/e2-06-glasshouse-is-another-thing.py, function draw; fig:ghg-glasshouse -->
-<metadata id="m3-figure">{"name": "e2-06-glasshouse-is-another-thing", "source": "figs/E2/e2-06-glasshouse-is-another-thing.py", "function": "draw", "labels": ["fig:ghg-glasshouse"], "sha256": "5e5a9985c138bba5a1648ad5676a60d313e973f51a7aa7d9048e5c3494318b55", "kind": "drawing", "alt": "Two drawings beside each other. Left, a glasshouse with a plant: round arrows show that the warm air rises, meets the roof and comes down again. Right, open ground with a plant: the warm air rises freely past the edge of the picture, and molecules of carbon dioxide take infrared light of the ground and send a part of it back down."}</metadata>
+<metadata id="m3-figure">{"name": "e2-06-glasshouse-is-another-thing", "source": "figs/E2/e2-06-glasshouse-is-another-thing.py", "function": "draw", "labels": ["fig:ghg-glasshouse"], "sha256": "ef3873533c386632cb70fc7bb608c89f304878303ea72881e6a72c4894dff4d8", "kind": "drawing", "alt": "Two drawings beside each other. Left, a glasshouse with a plant: round arrows show that the warm air rises, meets the roof and comes down again. Right, open ground with a plant: the warm air rises freely past the edge of the picture, and molecules of carbon dioxide take infrared light of the ground and send a part of it back down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -142,8 +142,8 @@
 </g>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 28.01 -46.21 L 29.03 -49.41 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 34.01 -41.81 L 36.77 -43.8 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
-<path fill="none" stroke-width="2.192" stroke="#b45309" stroke-miterlimit="10" d="M 36.31 -42.77 L 62.87 -68.12 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
-<path fill="#b45309" stroke-width="0.498" stroke="#b45309" stroke-miterlimit="10" d="M 65.79 -70.9 L 62.9 -64.29 L 59.05 -68.34 Z M 65.79 -70.9 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
+<path fill="none" stroke-width="2.192" stroke="#e0a106" stroke-miterlimit="10" d="M 36.31 -42.77 L 62.87 -68.12 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
+<path fill="#e0a106" stroke-width="0.498" stroke="#e0a106" stroke-miterlimit="10" d="M 65.79 -70.9 L 62.9 -64.29 L 59.05 -68.34 Z M 65.79 -70.9 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 127.42 -80.28 L 138.13 -49.47 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="#fcd34d" stroke-width="0.996" stroke="#b45309" stroke-miterlimit="10" d="M 216.06 -34.73 C 216.06 -29.4 211.74 -25.09 206.42 -25.09 C 201.1 -25.09 196.78 -29.4 196.78 -34.73 C 196.78 -40.05 201.1 -44.36 206.42 -44.36 C 211.74 -44.36 216.06 -40.05 216.06 -34.73 Z M 216.06 -34.73 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 218.5 -34.73 L 221.87 -34.73 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
@@ -156,8 +156,8 @@
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 202.71 -46.21 L 201.66 -49.41 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 210.16 -46.21 L 211.21 -49.41 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="1.096" stroke="#b45309" stroke-miterlimit="10" d="M 216.17 -41.81 L 218.92 -43.8 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
-<path fill="none" stroke-width="2.192" stroke="#b45309" stroke-miterlimit="10" d="M 214.47 -45.44 L 240.47 -174.13 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
-<path fill="#b45309" stroke-width="0.498" stroke="#b45309" stroke-miterlimit="10" d="M 241.26 -178.05 L 242.68 -170.99 L 237.21 -172.09 Z M 241.26 -178.05 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
+<path fill="none" stroke-width="2.192" stroke="#e0a106" stroke-miterlimit="10" d="M 214.47 -45.44 L 240.47 -174.13 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
+<path fill="#e0a106" stroke-width="0.498" stroke="#e0a106" stroke-miterlimit="10" d="M 241.26 -178.05 L 242.68 -170.99 L 237.21 -172.09 Z M 241.26 -178.05 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="1.793" stroke="#4d7c0f" stroke-miterlimit="10" d="M 218.5 -180.74 L 218.98 -167.87 L 218.5 -155.03 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="#afc493" stroke-width="0.996" stroke="#4d7c0f" stroke-miterlimit="10" d="M 218.81 -173.51 L 219.09 -172.4 L 219.43 -171.41 L 219.83 -170.48 L 220.31 -169.63 L 220.82 -168.89 L 221.42 -168.24 L 222.1 -167.67 L 222.83 -167.25 L 223.66 -166.91 L 224.54 -166.68 L 225.47 -166.51 L 226.49 -166.45 L 227.54 -166.48 L 228.67 -166.59 L 228.42 -167.7 L 228.05 -168.69 L 227.65 -169.63 L 227.2 -170.48 L 226.66 -171.21 L 226.07 -171.87 L 225.41 -172.4 L 224.68 -172.86 L 223.86 -173.2 L 222.95 -173.42 L 222.01 -173.57 L 220.99 -173.62 L 219.94 -173.62 Z M 218.81 -173.51 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>
 <path fill="none" stroke-width="0.697" stroke="#4d7c0f" stroke-miterlimit="10" d="M 218.81 -173.51 L 227.2 -167.61 " transform="matrix(0.998, 0, 0, -0.998, -1.41, 2.552)"/>

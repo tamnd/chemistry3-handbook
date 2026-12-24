@@ -16,8 +16,8 @@ def draw(c):
     x, y = 0.18 + 0.1057 * (x + rng.uniform(-0.38, 0.38, x.size)), 0.72 + 0.0985 * (y + rng.uniform(-0.38, 0.38, y.size))
     four = {int(k) for k in rng.choice(inside, 4, replace=False)}
     for row in range(DOWN):               # one path for each row of dots
-        dots = " ".join(f"({x[k]:.3f},{y[k]:.3f}) circle (0.021)" for k in range(row * ACROSS, (row + 1) * ACROSS) if k not in four)
-        c.raw(rf"\fill[fill={{rgb,255:red,122;green,136;blue,156}}] {dots};")
+        dots = " ".join(f"({x[k]:.3f},{y[k]:.3f}) -- +(.001,0)" for k in range(row * ACROSS, (row + 1) * ACROSS) if k not in four)
+        c.raw(rf"\draw[draw={{rgb,255:red,122;green,136;blue,156}},line width=1.2pt,line cap=round] {dots};")
     for k in four:
         c.circle((x[k], y[k]), 0.13, color="white", fill="white", width=1.0)
         c.point((x[k], y[k]), color=STUFF, r=3.2)

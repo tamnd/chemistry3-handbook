@@ -6,6 +6,8 @@ In the second lab you turn old air into watts, and then you hold the watts again
 
 ## From ppm to a push {#sec:ghg-ice-lab}
 
+**Not yet tested by a person.** The answers come from a calculation. No one has done this lab with pencil and squared paper for us yet.
+
 ::: lab lab:ghg-ice-and-forcing (When did the push begin?) {kind=data data=scripps-co2}
 
 You need the tables, a pocket calculator with the key ln, and squared paper. The first table has the CO₂ of the whole air in ppm. Up to 1950 it comes from the bubbles in the ice of Law Dome, and after 1958 from Mauna Loa and the South Pole. Where no sample has just this year, the value lies on the straight line between the two next to it.
@@ -39,7 +41,7 @@ The second table has means over ten years. The push of all that people changed i
 
 ## What we found
 
-These are our own results. Do yours first.
+These are the results of our calculation. Do yours first.
 
 | Year | Push of CO₂, W/m² | Year | Push of CO₂, W/m² |
 | --- | ---: | --- | ---: |

@@ -8,6 +8,8 @@ There is a famous show: two bottles in the light of a lamp, one with air and one
 
 ## Sixty-seven years {#sec:ghg-keeling-lab}
 
+**Not yet tested by a person.** The answers come from a calculation. No one has done this lab with pencil and squared paper for us yet.
+
 ::: lab lab:ghg-keeling (How fast, and how deep a breath?) {kind=data data=scripps-co2}
 
 You need the two tables, squared paper and an hour. The first table has the mean of each year on Mauna Loa, in ppm.
@@ -55,7 +57,7 @@ The second table has the months of three years, in ppm.
 
 ## What came out for us
 
-These are our own results. Do yours first.
+These are the results of our calculation. Do yours first.
 
 *The curve bends.* All points between lie below the ruler. So the steps get larger.
 
