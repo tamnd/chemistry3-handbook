@@ -4,11 +4,13 @@ National Research Council, *International Critical Tables of Numerical Data, Phy
 
 ## Files
 
-- `extract/susceptibility.csv`: 64 rows of the table, those that I2 Chapter 6 uses. The table has many more.
+- `extract/susceptibility.csv`: the numbers of 64 rows of the table, those that I2 Chapter 6 uses. The table has many more.
+- `extract/formulas.csv`: the salt of each of these rows, in the same order. The names were typed one time only.
 - `extract/salts.csv`: for each salt with single electrons the molar mass for one metal ion, the number of single electrons, and the correction for the closed shells. This file is our own work and not a copy of the page.
 
 | Column | What it holds |
 | --- | --- |
+| `row` | the number of the row in `susceptibility.csv`, from 1 |
 | `formula_in_the_table` | the formula in the order of 1929 |
 | `celsius` | the temperature *t* in °C; empty if the table has none |
 | `chi` | the susceptibility of one gram, in 10⁻⁶ cm³/g, in the units of 1929 (cgs) |

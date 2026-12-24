@@ -53,6 +53,11 @@ def check():
     rows, again = table("extract", "susceptibility"), table("typed-again", "susceptibility")
     if len(rows) != len(again):
         fault(f"{len(rows)} rows and {len(again)} rows")
+    names = table("extract", "formulas")
+    if [int(n["row"]) for n in names] != list(range(1, len(rows) + 1)):
+        fault("formulas.csv does not have one name for each row")
+    for row, name in zip(rows, names):
+        row["formula_in_the_table"] = name["formula_in_the_table"]
     for a, b in zip(rows, again):
         for column, value in b.items():
             if a[column] != value:
