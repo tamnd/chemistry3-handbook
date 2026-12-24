@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure f5-08-one-loop from figs/F5/f5-08-list.py, function one_loop; fig:mny-loop -->
-<metadata id="m3-figure">{"name": "f5-08-one-loop", "source": "figs/F5/f5-08-list.py", "function": "one_loop", "labels": ["fig:mny-loop"], "sha256": "02fd690cf742bde01832337c3569464834523b6d45e7da7f25a2733774e22bc0", "kind": "drawing", "sidecar": "9aa71e3882c67aa2d0eead25363b46428e7fe5d8ff044c9ea87988a0ff252dc4", "alt": "Six lines of the program. The outer loop goes through the steps with their rates, the inner loop goes through the substances, and the line in the middle adds the change times the rate to a slope. Beside it the second row of the table, 0, minus 1, plus 1, is multiplied by the rate 0.012 and gives 0, minus 0.012 and plus 0.012."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-one-loop", "source": "figs/F5/f5-08-list.py", "function": "one_loop", "labels": ["fig:mny-loop"], "sha256": "c8e80add69e5fa528d1b2f5394b678636396e5288be4c4d0859df1ff4a4804c3", "kind": "drawing", "sidecar": "cb696b2f0bdd6d8d181f9dcc85c06c5485f1055f737dd732b5c0f2d344c5c408", "alt": "Six lines of the program. The outer loop goes through the steps with their rates, the inner loop goes through the substances, and the line in the middle adds the change times the rate to a slope. Beside it the second row of the table, 0, minus 1, plus 1, is multiplied by the rate 0.012 and gives 0, minus 0.012 and plus 0.012."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

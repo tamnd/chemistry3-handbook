@@ -57,7 +57,7 @@ Trên giấy:
 
 Trước hết hãy đọc theo hàng. Chừng nào còn đứng vững, `middle` là phương pháp chính xác nhất, hơn hẳn hai phương pháp kia. Với 0,0005 s, cả bảy chữ số đều đúng. Nhưng nó vỡ ở gần đúng độ dài làm Euler vỡ. Trong bảng làm trên giấy bạn thấy lí do: với $z = 3$, từ 1 nó để lại 2,5. Chính xác và ổn định là hai đức tính khác nhau.
 
-Rồi hãy đọc hàng cuối từ phải sang trái. Bước dài lên bốn mươi lần, và mỗi lần đáp án kém đi một chút, không gây tiếng động nào.
+Rồi hãy đọc hàng cuối từ phải sang trái. Bước dài gấp bốn mươi lần, và cứ mỗi lần dài thêm thì đáp án kém đi một chút, không gây tiếng động nào.
 
 Bây giờ đến các cột. Với 0,001 s, hai phương pháp vỡ và một phương pháp đến nơi. Với 0,0005 s thì cả ba đều đến nơi, và lúc đó `end` là kém nhất. Vậy đáp án cho câu hỏi không phải là một cái tên. Nó tuỳ ở bước, và bước tuỳ ở phần nhanh nhất.
 

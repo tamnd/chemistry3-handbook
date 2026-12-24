@@ -37,7 +37,7 @@ Bạn đã biết quy tắc này: đó là định luật cho một giai đoạn
 Còn giai đoạn ấy làm thay đổi những gì thì bạn biết được khi đếm cả hai vế. Hai B bị lấy đi và một B được trả lại, nên B thay đổi −1 chứ không phải −2. C thay đổi +1. A không bị đụng đến.
 
 ::: figure fig:mny-table {fig=f5-08-list-to-table width=1}
-Mỗi dòng thành một hàng của bảng: cái cho ra trừ cái lấy vào. Dấu chấm thay cho số không.
+Mỗi dòng thành một hàng của bảng: cái cho ra trừ cái lấy vào. Dấu chấm thay cho số 0.
 :::
 
 Bảng trong @fig:mny-table là tất cả những gì chương trình cần biết về hoá học. Trong sách, các số của nó được gọi là $\nu_{ij}$, phần thay đổi của chất $i$ trong giai đoạn $j$. Hãy để ý rằng hai câu trả lời đến từ hai chỗ khác nhau. Tốc độ chỉ nhìn vào vế trái. Phần thay đổi thì cần cả hai vế.

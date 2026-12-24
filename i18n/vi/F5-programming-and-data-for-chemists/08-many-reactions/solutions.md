@@ -46,7 +46,7 @@ reviewed_by: ""
 ## Những bước đầu tiên
 
 ::: answer exr:mny-four-steps
-(a) Các hàng: −1 −1 +1 0 0; +1 +1 −1 0 0; 0 0 −1 +1 0; 0 −1 0 −1 +1. (b) Chỉ tốc độ đầu khác không: 2. (c) A −0,111; B −0,206; C −0,025; D +0,041; E +0,095. (d) A + C + D + E, và B + C + D + 2 E.
+(a) Các hàng: −1 −1 +1 0 0; +1 +1 −1 0 0; 0 0 −1 +1 0; 0 −1 0 −1 +1. (b) Chỉ tốc độ đầu khác 0, nó bằng 2. (c) A −0,111; B −0,206; C −0,025; D +0,041; E +0,095. (d) A + C + D + E, và B + C + D + 2 E.
 :::
 
 ::: solution exr:mny-four-steps
@@ -266,7 +266,7 @@ Cho câu (b): $\frac{1}{(1 + u)^2} = 1 - 2u + 3u^2 - \dots$ với $u = z/2$.
 
 (d) $0{,}98 = 1{,}10^{s}$, nên $s = \ln 0{,}98/\ln 1{,}10 = -0{,}21$. Với số lần là 2 thì đó là $2^{-0{,}21} = 0{,}86$, tức là −14 phần trăm. Bây giờ giai đoạn 8 và 24 ngang nhau, và bạn được chọn cái nào dễ đo hơn. Một phép ước lượng có thể đặt hai thứ cùng ở hạng nhất, và khi đó nói ra như thế là trung thực.
 
-(e) Bài báo cho ta ánh sáng không cho độ không đảm bảo nào trong bảng của nó. Vì vậy bạn không nói được HO có thể sai bao nhiêu vì ánh sáng. Một ô trống trong bảng không phải là số không. Trước khi tiêu tiền, bạn nên tìm xem ai đã đo ánh sáng này, và hỏi nó được biết rõ đến đâu.
+(e) Bài báo cho ta ánh sáng không cho độ không đảm bảo nào trong bảng của nó. Vì vậy bạn không nói được HO có thể sai bao nhiêu vì ánh sáng. Một ô trống trong bảng không phải là số 0. Trước khi tiêu tiền, bạn nên tìm xem ai đã đo ánh sáng này, và hỏi nó được biết rõ đến đâu.
 :::
 
 ::: hint exr:mny-seven-digits
