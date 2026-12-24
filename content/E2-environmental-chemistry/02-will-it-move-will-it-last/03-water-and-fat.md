@@ -35,7 +35,7 @@ Other books write $P$ or $\log P$ for the same thing. The makers of medicines ha
 ## What 6.9 means {#sec:mvl-six-point-nine}
 
 ::: figure fig:mvl-kow-ladder {fig=e2-02-kow-ladder width=1}
-The octanol-water ratio of seven substances, on a scale of powers of ten. Values as printed in the profiles of the agency ATSDR [@atsdrddt2022; @atsdrhexachlorobenzene2015; @atsdrtetrachloroethylene2019; @atsdrnaphthalene2025; @atsdrbenzene2024; @atsdrphenol2008; @atsdracetone2022]. They collect measured values.
+The octanol-water ratio of seven substances, on a scale of powers of ten. Values as printed in the profiles of the ATSDR, an agency of the United States that collects what is known about dangerous substances [@atsdrddt2022; @atsdrhexachlorobenzene2015; @atsdrtetrachloroethylene2019; @atsdrnaphthalene2025; @atsdrbenzene2024; @atsdrphenol2008; @atsdracetone2022]. The values were measured by many laboratories.
 :::
 
 | Substance | $\log K_\mathrm{ow}$ | $K_\mathrm{ow}$ | In plain words |

@@ -1,11 +1,11 @@
 key: atsdracetone2022
 type: report
 title: "Toxicological Profile for Acetone"
-publisher: "Agency for Toxic Substances and Disease Registry, Atlanta"
+publisher: "ATSDR"
 year: 2022
 url: "https://www.atsdr.cdc.gov/toxprofiles/tp21.pdf"
 accessed: 2026-12-24
 open: true
-note: "Read in parts: the table of the physical and chemical properties."
+note: "ATSDR is the Agency for Toxic Substances and Disease Registry in Atlanta. Read in parts: the table of the physical and chemical properties."
 uses:
   E2/02: "The logarithms of the octanol-water ratio and of the constant for organic carbon."
