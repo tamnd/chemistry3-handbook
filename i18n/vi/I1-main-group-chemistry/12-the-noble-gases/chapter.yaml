@@ -1,0 +1,50 @@
+title: Các khí hiếm
+budget: 42
+concepts: [noble-gas-compound]
+figures:
+  - i1-12-opening-page-of-1960
+  - i1-12-two-gaps-in-density
+  - i1-12-five-gases-in-four-years
+  - i1-12-helium-in-the-sun
+  - i1-12-where-to-put-them
+  - i1-12-check-new-column
+  - i1-12-sixty-years-of-inert
+  - i1-12-the-red-solid
+  - i1-12-two-numbers-that-match
+  - i1-12-what-it-does-not-prove
+  - i1-12-misconception-full-so-dead
+  - i1-12-check-bet-with-krypton
+  - i1-12-three-views-xenon-fluoride
+  - i1-12-domains-counted
+  - i1-12-xef2-line
+  - i1-12-xef4-square
+  - i1-12-four-electrons-three-atoms
+  - i1-12-bridge-against-line
+  - i1-12-xef6-restless
+  - i1-12-check-shape-xeo3
+  - i1-12-ladder-to-xef4
+  - i1-12-weak-but-enough
+  - i1-12-why-not-chlorine
+  - i1-12-gases-by-ionization
+  - i1-12-what-exists
+  - i1-12-misconception-compound-of-helium
+  - i1-12-check-argon
+  - i1-12-argon-out-of-potassium
+  - i1-12-where-helium-comes-from
+  - i1-12-helium-leaves
+  - i1-12-gases-at-work
+  - i1-12-radon-in-a-house
+  - i1-12-check-helium-balloon
+  - i1-12-milestone-paper-of-1962
+  - i1-12-data-seven-numbers
+  - i1-12-summary-noble-gases
+  - i1-12-problem-lamp-spectrum
+  - i1-12-problem-crystal-of-xef2
+  - i1-12-problem-age-of-a-rock
+sims: []
+data: [I1/noble-prices]
+sources: [bartlett1962, bartlettlohmann1962, burns1963, cccbdbxenon2022, claassen1962, codxenondifluoride, coll2003, dixon2007, dong2017, eparadonrisk2026, eparadonwhat2026, fields1962, graham2000, gunn1963, gunn1967, iaealivechart2026, jackson2020, jolly2008, khriachtchev2000, kramida2024, laszlo1988, levy1963, linstrom2026, nasaearth2024, noaa1976, peterson2012, pubchem2026, pubchemelements2026, ramsay1897, rayleighramsay1895, sansonetti2005, southworth2015, svec1963, taber1998, usgsclocks2001, usgshelium2025, wagman1982]
+source: content/I1-main-group-chemistry/12-the-noble-gases/chapter.yaml
+source_hash: c05e4211
+translator: agent:vi-2026-12
+reviewed_by: ""
