@@ -71,7 +71,7 @@ chbFigure("s4-in-two-steps", (function () {
       return { miss: miss, say: miss ? (v.flat ? "wrongboth" : "wrong") : v.flat ? "both" : v.by % 360 === 0 ? "start" : "turn" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 152, scale: 66 }, now = OLD.map(function (p) { return moved(p, v); });
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 152, scale: 60 }, now = OLD.map(function (p) { return moved(p, v); });
       var mol = { atoms: [["C", 0, 0, 0]].concat(now.map(function (p) { return ["H"].concat(p); })), bonds: [[0, 1, 1], [0, 2, 1], [0, 3, 1], [0, 4, 1]] };
       var pieces = S.molecule(mol, o, t.f2).concat(cube([1, 1, 1], o, t), seg([0, -1.5, 0], [0, 1.5, 0], o, t, 'stroke="' + GREEN + '" stroke-width="2"'), [sign([0, 1.6, 0], 4, o, t, true, GREEN)]);
       OLD.forEach(function (p) { pieces.push(ring(p, 0.33, o, t, 'fill="none" stroke="#6B7280" stroke-width="1.7" stroke-dasharray="5 4"')); });

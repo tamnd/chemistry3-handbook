@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure a1-09-problem-grains-to-recipe from figs/A1/a1-09-problem-grains-to-recipe.py, function three; fig:grv-grains -->
-<metadata id="m3-figure">{"name": "a1-09-problem-grains-to-recipe", "source": "figs/A1/a1-09-problem-grains-to-recipe.py", "function": "three", "labels": ["fig:grv-grains"], "sha256": "d6e206e0148b3a6fb8eaf1ad5e2e9de3ed8b1d98931512bd1a07a689301eb267", "kind": "particles", "alt": "Three fields with crystals, drawn on the same scale. P: twelve small grains with 4 pairs of ions each. Q: two large grains with 24 pairs each. R: four grains with 12 pairs each, and in the middle of each one is a blue hole with water."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-problem-grains-to-recipe", "source": "figs/A1/a1-09-problem-grains-to-recipe.py", "function": "three", "labels": ["fig:grv-grains"], "sha256": "0b5bddd10de033ae995f286dbb97dcc4bbd695aaa8187c971da4dd8ed635853d", "kind": "particles", "alt": "Three fields with crystals, drawn on the same scale. P: twelve small grains with 4 pairs of ions each. Q: two large grains with 24 pairs each. R: four grains with 12 pairs each, and in the middle of each one is a blue hole with water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

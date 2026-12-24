@@ -1,0 +1,11 @@
+title: "Rắc rối khi trộn"
+budget: 54
+concepts: [activity, activity-coefficient, ideal-solution, raoult-law, henry-law]
+figures: [p3-10-opening-cap, p3-10-three-views-solution, p3-10-ideal-lines, p3-10-fewer-can-leave, p3-10-richer-vapour, p3-10-what-ideal-means, p3-10-check-raoult, p3-10-henry-line, p3-10-solute-among-strangers, p3-10-gas-in-water, p3-10-bottle-account, p3-10-fish-in-warm-water, p3-10-diver, p3-10-check-henry, p3-10-two-reference-lines, p3-10-reference-states, p3-10-activity-as-a-map, p3-10-why-solids-count-one, p3-10-same-mu-two-zeros, p3-10-check-reference, p3-10-raoult-and-real, p3-10-measure-vapour, p3-10-table-of-1900, p3-10-activity-from-vapour, p3-10-gamma-of-both, p3-10-consistent-or-not, p3-10-chloroform-holds-acetone, p3-10-check-gamma, p3-10-g-of-mixing, p3-10-two-valleys-two-liquids, p3-10-oil-and-water, p3-10-parting-with-temperature, p3-10-same-vapour-same-liquid, p3-10-excess-of-g, p3-10-check-hump, p3-10-lab-bubbles, p3-10-lab-zawidzki-page, p3-10-misconception-solute-blocks, p3-10-misconception-gas-hides-in-warm, p3-10-lewis-1907, p3-10-problem-strange-pair, p3-10-problem-vapour-to-excess, p3-10-problem-river, p3-10-summary-mixing]
+sims: []
+data: [zawidzki-1900]
+sources: [zawidzki1900, henry1803, raoult1887, lewis1907, ict1928, linstrom2026, usgs2011, ligerbelair2021, kuntzleman2021, azizoglu2006, poisoncontrolbattery2026]
+source: content/P3-chemical-thermodynamics/10-the-mixing-problem/chapter.yaml
+source_hash: 119be657
+translator: agent:vi-2026-12
+reviewed_by: ""

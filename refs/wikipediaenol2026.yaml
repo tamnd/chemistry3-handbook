@@ -1,0 +1,11 @@
+key: wikipediaenol2026
+type: web
+title: "Enol"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Enol
+accessed: 2026-12-24
+open: true
+note: "The enol constants of ethanal (5.8 x 10^-7), of 1-phenylethanone and of pentane-2,4-dione in water, and that a proton comes to the oxygen atom of an enolate faster than to carbon. Its value for acetone does not fit the other sources, and we do not print it. CC BY-SA 4.0."
+uses:
+  O2/06: "The enol constants of Sections 6.2 and 6.4, and the enol in the breakdown of sugar."

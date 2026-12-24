@@ -1,0 +1,69 @@
+/* F7, chapter 2: hydrogen peroxide that turns about its one axis; see figure.yaml. In space x goes right, y up and z toward the reader. */
+chbFigure("box-c-n", (function () {
+  var S = chbSpace, W = 400, H = 290, BLUE = "#1D4ED8";
+  var LIST = [
+    { atoms: [["O", 0.7259, -0.2591, 0], ["O", -0.7259, -0.2591, 0], ["H", 0.8929, 0.2591, 0.7932], ["H", -0.8929, 0.2591, -0.7932]],
+    bonds: [[0, 1, 1], [0, 2, 1], [1, 3, 1]] }];
+
+  function spin(p, deg) {                                       // a turn about the upright axis, against the clock from the top
+    var a = deg * Math.PI / 180, c = Math.cos(a), s = Math.sin(a);
+    return [p[0] * c + p[2] * s, p[1], p[2] * c - p[0] * s];
+  }
+  function seg(p, q, o, t, look) {                              // a line in space in short pieces, so that a ball hides only what is behind it
+    var out = [], k, n = 12, a, b;
+    function at(s) { return S.place([0, 1, 2].map(function (i) { return p[i] + s * (q[i] - p[i]); }), o); }
+    for (k = 0; k < n; k++) {
+      a = at(k / n);
+      b = at((k + 1) / n);
+      out.push({ z: (a.z + b.z) / 2, svg: '<line x1="' + t.f2(a.x) + '" y1="' + t.f2(a.y) + '" x2="' + t.f2(b.x) + '" y2="' + t.f2(b.y) + '" ' + look + "/>" });
+    }
+    return out;
+  }
+  function ring(p, r, o, t, look) {                             // a circle that marks a place in space
+    var a = S.place(p, o);
+    return { z: a.z - 0.05, svg: '<circle cx="' + t.f2(a.x) + '" cy="' + t.f2(a.y) + '" r="' + t.f2(r * o.scale * a.f) + '" ' + look + "/>" };
+  }
+  function sign(p, n, o, t, open, colour) {                     // the sign at the end of an axis: filled for a turn, open for an improper turn
+    var a = S.place(p, o), d = [], k, b;
+    if (n === 2) d = [[0, -9], [4, -3], [4, 3], [0, 9], [-4, 3], [-4, -3]];
+    for (k = 0; n > 2 && k < n; k++) {
+      b = 2 * Math.PI * k / n - Math.PI / 2 + (n % 2 ? 0 : Math.PI / n);
+      d.push([8 * Math.cos(b), 8 * Math.sin(b)]);
+    }
+    return { z: a.z, svg: '<path d="M' + d.map(function (q) { return t.f2(a.x + q[0]) + " " + t.f2(a.y + q[1]); }).join("L") + 'Z" stroke="' + colour + '" stroke-width="2" fill="' + (open ? "#fff" : colour) + '"/>' };
+  }
+  function axis(w, half, n, o, t, open, colour) {               // an axis through the middle with its sign at one end
+    var k = half / Math.hypot(w[0], w[1], w[2]), a = w.map(function (x) { return k * x; }), b = a.map(function (x) { return -x; });
+    return seg(b, a, o, t, 'stroke="' + colour + '" stroke-width="2"').concat([sign(a.map(function (x) { return x * (1 + 0.12 / half); }), n, o, t, open, colour)]);
+  }
+  function wrong(old, f) {                                      // how many atoms come to a place where no atom of their kind was
+    return old.filter(function (a) {
+      var q = f(a.slice(1));
+      return !old.some(function (b) { return b[0] === a[0] && Math.hypot(q[0] - b[1], q[1] - b[2], q[2] - b[3]) < 0.03; });
+    }).length;
+  }
+  function model(f, old, bonds, o, t) {                         // the molecule after the move f, over rings at the old places
+    var now = old.map(function (a) { return [a[0]].concat(f(a.slice(1))); }), out = S.molecule({ atoms: now, bonds: bonds }, o, t.f2);
+    old.forEach(function (a) { out.push(ring(a.slice(1), a[0] === "H" ? 0.33 : 0.45, o, t, 'fill="none" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"')); });
+    return out;
+  }
+  function dot(p, o, t) {                                       // a red dot on the outside of one atom, to follow it
+    var a = ring(p.map(function (x) { return x * (1 + 0.32 / Math.hypot(p[0], p[1], p[2])); }), 0.07, o, t, 'fill="#BE123C"');
+    a.z += 0.5;
+    return a;
+  }
+  return {
+    view: "0 0 " + W + " " + H,
+    drag: { x: "turn", y: "tilt" },
+    model: function (v) {
+      var miss = wrong(LIST[0].atoms, function (p) { return spin(p, v.by); });
+      return { miss: miss, say: v.by % 360 === 0 ? "start" : miss ? "wrong" : "move" };
+    },
+    draw: function (v, m, t) {
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 155, scale: 82 }, one = LIST[0];
+      function f(p) { return spin(p, v.by); }
+      var pieces = model(f, one.atoms, one.bonds, o, t).concat(axis([0, 1, 0], 1.25, 2, o, t, false, BLUE), [dot(f(one.atoms[2].slice(1)), o, t)]);
+      return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces);
+    },
+  };
+})());

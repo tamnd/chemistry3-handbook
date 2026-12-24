@@ -37,8 +37,8 @@ The eleven mixtures as bars. The lower part of each bar is chloroform and the up
 ::: example ex:mix-activity-of-both (The other half of the row)
 In the row with $x_\mathrm{A} = 0.4934$ chloroform has $a_\mathrm{A} = 0.381$ and $\gamma_\mathrm{A} = 0.77$, counted from the pure liquid (@ex:mix-one-liquid-two-numbers). Now the acetone of the same row. Its part is $p_\mathrm{B} = \qty{143.9}{mmHg}$, and pure acetone has $p_\mathrm{B}^* = \qty{344.5}{mmHg}$. Then
 
-$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{143.9}{344.5} = 0.418, $$
-$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = \frac{0.418}{0.5066} = 0.82. $$
+$$ a_\mathrm{B} = \frac{p_\mathrm{B}}{p_\mathrm{B}^*} = \frac{\qty{143.9}{}}{\qty{344.5}{}} = \qty{0.418}{}, $$
+$$ \gamma_\mathrm{B} = \frac{a_\mathrm{B}}{1 - x_\mathrm{A}} = \frac{\qty{0.418}{}}{\qty{0.5066}{}} = \qty{0.82}{}. $$
 
 *In words.* Half of the molecules are acetone, and it pushes to get out like the 42 % of an ideal mixture. The unit of the pressure drops out, so a table in mmHg does not have to be changed.
 

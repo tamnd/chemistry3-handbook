@@ -1,0 +1,4 @@
+- Added: A1 Chapter 9, "Precipitates and Gravimetry", in Vietnamese, with its 45 figures.
+- Changed: A1 Chapter 9, displayed equations write their decimals with `\qty`. The values are the same.
+- Changed: the Vietnamese words of the three moving figures of A1 Chapter 9 are the words of the chapter.
+- Changed: in the Vietnamese A1 Chapters 5, 7 and 8 the scatter of results is called "độ phân tán" and the reading of an instrument "số chỉ".

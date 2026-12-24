@@ -118,7 +118,7 @@ For @exr:osm-two-carrots. Change of the mass of the sticks. The numbers are inve
 
 ::: exercise exr:osm-lowest-point {level=3 kind=computation}
 Two short formulas fit the two curves of @fig:osm-two-lines in the cold, with $t$ in °C and $b$ in mol/kg:
-$$ \text{ice:} \quad t = -(2.865\,b + 0.23\,b^2), \qquad\qquad \text{hydrate:} \quad b = 6.11 + 0.0425\,t. $$
+$$ \text{ice:} \quad t = -(\qty{2.865}{}\,b + \qty{0.23}{}\,b^2), \qquad\qquad \text{hydrate:} \quad b = \qty{6.11}{} + \qty{0.0425}{}\,t. $$
 
 1. Find the point where they meet. How many percent of salt does it have?
 2. Do it again with the ideal rule for the ice, $t = -3.72\,b$. How far is this off?
@@ -148,7 +148,7 @@ where $r$ is the share of the sea water that becomes drinking water.
 Sugar lowers the freezing point more than the ideal rule says. One idea is that each sugar molecule holds $h$ molecules of water, and that these are lost as a solvent.
 
 1. In 1 kg of water there are 55.51 mol. Show that with this idea the mole fraction of the sugar becomes
-$$ x = \frac{b}{b + 55.51 - h\,b}, $$
+$$ x = \frac{b}{b + \qty{55.51}{} - h\,b}, $$
 if $b$ is the number of moles of sugar in this kilogram.
 2. Show that for small $b$ the lowering is $\Delta T \approx K_\mathrm{f}\,b\left[1 + \left(h - \tfrac{1}{2}\right)\dfrac{b}{55.51}\right]$.
 3. Measured are 0.98 K at 0.5 mol/kg, 2.06 K at 1 mol/kg, 4.6 K at 2 mol/kg and 10.8 K at 4 mol/kg. Compute $h$ from each of them, with $x = 1 - a_\mathrm{w}$.
