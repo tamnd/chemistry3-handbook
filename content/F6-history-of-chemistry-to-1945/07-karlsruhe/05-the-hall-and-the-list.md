@@ -41,7 +41,7 @@ Six names of the list, and what these men did in the years after it. Our sources
 In his speech Cannizzaro did something that few reformers do. He told the hall that his idea was not his own. He began with Avogadro and Ampère, went on to Dumas, Gaudin and Gerhardt, and said at each name what this man had seen and where he had stopped.
 
 ::: figure fig:krl-fifty-years {fig=f6-07-fifty-years width=1}
-Fifty years of one idea, after the speech of Cannizzaro [@wurtz1860] and the study of Salvi [@salvi2026]. A full bar means that the person uses equal numbers in equal volumes. A dashed end means that he let it go again.
+Fifty years of one idea, after the speech of Cannizzaro [@wurtz1860] and the study of Salvi [@salvi2026]. A dot is a print in which the person uses equal numbers in equal volumes. A dashed tail means that he let it go again, or kept it for some gases only. How long the tail is, is our guess, but for Gerhardt.
 :::
 
 So why fifty years? Here is what you can now say with reasons, better than "they were stubborn".

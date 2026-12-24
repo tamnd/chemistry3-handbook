@@ -43,7 +43,7 @@ Given: the density of hydrogen chloride against air is 1.247. By analysis, 1 par
 :::
 
 ::: figure fig:krl-air-to-hydrogen {fig=f6-07-air-to-hydrogen width=0.9}
-One line, two rulers. Below you read the density against air, on the left the weight of the molecule. The dots are gases of the print, with $d = M/28.87$. The ring is the old measurement for hydrogen chloride.
+One line, two rulers. The lower axis has the density against air, and the left axis has the weight of the molecule. The dots are gases of the print, with $d = M/28.87$. The ring is the old measurement for hydrogen chloride.
 :::
 
 Look at the work that is shared here. The density is rough, but it *chooses*: 36.5 or 73 or some other multiple. The analysis is sharp, but it cannot choose. Cannizzaro says openly that he does this. The densities give numbers that are only near, he writes in a note, and one comes nearer by "bringing the two into harmony" with the chemical ones [@cannizzaro1858, page 7]. That is why his table has such round numbers. The harmony is no cheating, as long as it is said aloud. Chapter 6 has shown what happens when a step of 2 is hidden: the wrong number looks just as good.

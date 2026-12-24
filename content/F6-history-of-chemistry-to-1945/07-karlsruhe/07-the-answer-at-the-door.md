@@ -55,7 +55,7 @@ Seven lines of page 9, set like the page and copied by us from the English print
 :::
 
 ::: figure fig:krl-lab-shares {fig=f6-07-milestone-your-shares width=1}
-A sheet for your bars. One bar is drawn. Draw the others to the same scale, and then look for the length of the brick in each column.
+A sheet for your bars. Each field has its own scale, and in the field of oxygen one bar is drawn, 32 for the free gas. Draw the others beside it, and then look for the length of the brick in each field.
 :::
 
 ## Compare {#sec:krl-lab-door-compare}

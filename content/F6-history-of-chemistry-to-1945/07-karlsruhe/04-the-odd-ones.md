@@ -84,7 +84,7 @@ The number is wrong. In 1865 Jacques-Louis Soret found the formula $\ce{O3}$, an
 So among the four odd ones there are three that were a discovery in the making, made with care: one, four, and six that become two. And one was a wrong density. How could a reader of 1858 tell the difference? By the page itself he could not. He had to wait until somebody weighed the gas again.
 
 ::: check chk:krl-odd-one
-The page has 300 for arsenic vapour. In three compounds the share of arsenic is 75 (@fig:krl-check-odd). How many atoms are in the free molecule? If you believed in "always pairs", which weight would you give to the atom, and which formula would arsenic trichloride get, with its 106.5 of chlorine?
+The page has 300 for arsenic vapour. In its two compounds on that page the share of arsenic is 75 (@fig:krl-check-odd). How many atoms are in the free molecule? If you believed in "always pairs", which weight would you give to the atom, and which formula would arsenic trichloride get, with its 106.5 of chlorine?
 :::
 
 ::: figure fig:krl-check-odd {fig=f6-07-check-odd-one width=0.85}

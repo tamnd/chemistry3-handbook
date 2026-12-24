@@ -86,6 +86,7 @@ Four bricks for carbon: 12, 6, 4 and 3. Each of them goes into all known shares.
 
 You do not know it. A brick of 6 fits too, and so do 4 and 3. If the atom were 6, then all known molecules would have an even number of atoms of carbon: 2, 2, 4, 4, 6, 8. That is not impossible. It is only a strange accident that would need a reason, and the longer the list gets, the stranger it becomes.
 
+<!-- chb:allow W002 the word stands in the quotation from the English print -->
 So we take the largest number that fits, and we say what we have done. Cannizzaro does it in the same way. When he has found the atom of mercury, he writes that these amounts are "indivisible, at least in the sphere of chemical actions actually known" [@cannizzaro1858, page 24]. With this last expression he avoids the question, he adds, if it is possible to divide the amount further. He does not say that nothing smaller exists. He says that nothing smaller has shown itself in a molecule.
 
 ::: example ex:krl-one-more-compound (One new gas)
