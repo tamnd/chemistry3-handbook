@@ -236,11 +236,13 @@ For the face, look at the octahedron along the line through the middles of two o
 Six neighbours; 3+; tri-μ-hydroxido-bis[triamminecobalt(III)]; $2d$, $\sqrt{2}\,d$ and $2d/\sqrt{3}$, which is 382, 270 and 221 pm.
 :::
 
+::: solution exr:lig-three-bridges
+@fig:lig-answer-bridges has the account.
+
 ::: figure fig:lig-answer-bridges {fig=i2-02-answer-bridges width=1}
 The account for the ion with three bridges, and the three ways in which two octahedra can share. The distances are computed for perfect octahedra with $d = 191$ pm.
 :::
 
-::: solution exr:lig-three-bridges
 1. Three ammonia and three hydroxide at each cobalt: six. The places are $2 \times 6 = 12$. The ammonia fills 6, and three bridges fill two each, which is 6 more.
 2. $2 \times 3 + 6 \times 0 + 3 \times (-1) = +3$.
 3. $[\ce{(NH3)3Co}(\mu\text{-}\ce{OH})_3\ce{Co(NH3)3}]^{3+}$, tri-μ-hydroxido-bis[triamminecobalt(III)].
