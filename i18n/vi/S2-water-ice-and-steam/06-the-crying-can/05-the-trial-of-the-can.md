@@ -30,7 +30,7 @@ Khung này dành cho người lớn. Chưa có người nào làm thử bài nà
 
 :::
 
-**Cần có.** Hai chiếc lon mới giống nhau, loại 330 mL, có nước ngọt sẫm màu, cả hai đều đóng kín. Bốn tờ giấy bếp màu trắng. Một chiếc khăn và một chiếc đồng hồ. Một chiếc lon cần ở trong tủ lạnh một đêm. Bài này làm trong 25 phút.
+**Cần có.** Hai chiếc lon mới giống nhau, loại 330 mL, đựng đồ uống ngọt sẫm màu, cả hai đều đóng kín. Bốn tờ giấy bếp màu trắng. Một chiếc khăn và một chiếc đồng hồ. Một chiếc lon cần ở trong tủ lạnh một đêm. Bài này làm trong 25 phút.
 
 1. Hôm trước, người lớn cất một chiếc lon vào ngăn mát của tủ lạnh. Chiếc kia ở lại trong tủ bếp.
 2. Người lớn mang hai chiếc lon đến bàn và lấy khăn lau khô chúng.
