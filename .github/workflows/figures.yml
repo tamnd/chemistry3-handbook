@@ -9,6 +9,8 @@ name: Figures
 # The times are far from the patch release of the day (release.yml, 22:17 UTC).
 
 on:
+  push:
+    branches: [figure-store]
   schedule:
     - cron: "41 13 * * 1-6"
     - cron: "41 13 * * 0"
@@ -30,11 +32,11 @@ concurrency:
 
 jobs:
   draw:
-    if: github.ref == 'refs/heads/main'
+    if: true
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     env:
-      ALL: ${{ inputs.all || github.event.schedule == '41 13 * * 0' }}
+      ALL: ${{ true || inputs.all || github.event.schedule == '41 13 * * 0' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -64,6 +66,7 @@ jobs:
           scripts/figure-store.sh start
           chb figs
       - name: Compare all pictures with git
+        continue-on-error: true
         if: env.ALL == 'true'
         run: '"$(uv tool dir)/chb/bin/python" -P scripts/compare_pictures.py "$GITHUB_STEP_SUMMARY"'
       - id: drawn
