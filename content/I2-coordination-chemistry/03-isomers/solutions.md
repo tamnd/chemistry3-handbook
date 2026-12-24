@@ -27,7 +27,7 @@ title: Answers and Solutions
 
 ::: answer chk:cis-what-does-it-prove
 1. "Hands do not need carbon."
-2. "The middle cobalt has six oxygen neighbours at the corners of an octahedron." It is true, but a crystal tells it and not the light.
+2. "The middle cobalt has six oxygen neighbours, nearly at the corners of an octahedron." It is true, but a crystal tells it and not the light.
 3. "Every complex with six neighbours has hands." The green trans ion $\ce{[CoCl2(en)2]+}$ has a mirror plane.
 4. No. It is enough that Λ becomes Δ now and then, until there is as much of one as of the other. How this can happen is a question for Chapter 12.
 :::

@@ -50,9 +50,14 @@ You do this with an adult at the table. It takes about an hour. You need 100 g o
 
 10. Take one blade off. Try to lay this wire from a pen mark to the one *across*, on the other side of the metal. By how much is it too short?
 
+**Fewer blades.**
+
+11. Lay that wire in the cup. Take one blade off the other model too, so that each model has two. Can you lay one model on the other now?
+12. Take one more blade off each model, so that each has one. Try again.
+
 **At the end.**
 
-11. Take the models apart with the glasses still on. Count: 12 toothpicks, 6 pieces of wire, 2 large balls and 12 small ones.
+13. Take the models apart with the glasses still on. Count: 12 toothpicks, 6 pieces of wire, 2 large balls and 12 small ones.
 
 :::
 
@@ -76,4 +81,4 @@ The two finished models seen along a face. This is computed and not a photograph
 
 ## Change one thing {#sec:cis-clay-change}
 
-Take *one* blade off each model. Two blades are left. Can you lay one model on the other now? This is the violet cis ion with two en and two chloride, and it still has two hands. Then take off another blade of each. With one blade left, the hand is gone: the two models fit.
+In steps 11 and 12 you changed one thing, the number of blades. With *two* blades on each, the models still do not fit. This is the violet cis ion with two en and two chloride, and it still has two hands. With *one* blade on each, the hand is gone: the two models fit.

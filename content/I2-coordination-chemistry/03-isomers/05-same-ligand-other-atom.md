@@ -64,7 +64,7 @@ This is $37056 + 15154 + 23840 = 76050$, so $d = 275.8$ pm. That is 83 pm furthe
 
 ## The red one does not stay {#sec:cis-red-goes}
 
-The two are not equal partners. Leave the red salt in its bottle, at room temperature and in the dark, and slowly it turns yellow. The oxygen lets go, and the nitrogen takes the place. The nitro form is the more stable one [@muya2018; @wikipedianitrito2026].
+The two are not equal partners. In its bottle, at room temperature and in the dark, the red salt slowly turns yellow. The oxygen lets go, and the nitrogen takes the place. The nitro form is the more stable one [@muya2018; @wikipedianitrito2026].
 
 So the bottle with the red salt is a clock. Today it is an isomer, and some day it will be the other one. And this answers the second person at the shelf (@fig:cis-missing) with a true example. If the red form went over in a second instead of slowly, there would be a second form and nobody would have seen it. "Never found" can mean "never waited for us".
 
@@ -84,7 +84,7 @@ Why did they cool it? Because in the cold the red form cannot go back. At 116 K 
 What the X-rays see is a mean over all ions of the crystal. In a crystal with two kinds of ions, two half pictures lie on top of each other. The authors put the oxygen of the one kind on the same spot as the nitrogen of the other. So do not read a cobalt to oxygen distance out of this record. It was assumed and not measured.
 :::
 
-Crystals do not always bear this quietly. In a crystal of a related salt the ligands turn under ultraviolet light, and then the whole crystal jumps, a hundred to a hundred thousand times its own size [@naumov2013]. The atoms move by about a tenth of a nanometre, and the grain hops off the table. If you ever wanted to see an isomer change with the naked eye: here somebody did.
+Crystals do not always bear this quietly. In a crystal of a related salt the ligands turn under ultraviolet light, and then the whole crystal jumps, a hundred to a hundred thousand times its own size [@naumov2013]. The atoms move by about a tenth of a nanometre, and the grain hops off the table. The lamp for such light stands behind a cover, because the light harms the eyes and the skin. If you ever wanted to see an isomer change with the naked eye: here somebody did.
 
 ::: figure fig:cis-check-atom {fig=i2-03-check-which-atom-holds width=1}
 For @chk:cis-which-atom-holds. Two ions with some of their distances in pm. One is invented, and it is made to fit the rules.
