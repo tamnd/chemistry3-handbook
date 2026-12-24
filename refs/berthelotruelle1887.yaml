@@ -1,0 +1,12 @@
+key: berthelotruelle1887
+type: book
+authors: [Marcellin Berthelot, Charles-Émile Ruelle]
+title: "Collection des anciens alchimistes grecs, première livraison"
+publisher: "Georges Steinheil, Paris"
+year: 1887
+url: https://archive.org/details/collectiondesanc01bert
+accessed: 2026-12-24
+open: true
+note: "Greek texts with a French translation, and a long introduction with the papyrus of Leiden, the manuscripts and the drawings of vessels. The pages that we cite are pages of the introduction. We read parts of it, and we compared page 132 with the image."
+uses:
+  F6/02: "The papyrus of Leiden, the age of the manuscript in Venice, the furnace of Maria and the page with the name of Cleopatra."

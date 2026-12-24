@@ -41,7 +41,7 @@ chbFigure("slit-slider", (function () {
         out.push('<text class="num" x="' + t.f2(nmX(nm)) + '" y="184" text-anchor="' + (nm === 620 ? "start" : "middle") + '">' + nm + "</text>");
       });
       out.push('<text class="num" x="' + L1 + '" y="184" text-anchor="end">nm</text>');
-      out.push('<text class="num" x="' + L0 + '" y="13">' + (vi ? "phần thuốc nhuộm hấp thụ" : "what the dye takes") + "</text>");
+      out.push('<text class="num" x="' + L0 + '" y="13">' + (vi ? "phần chất màu lấy đi" : "what the dye takes") + "</text>");
       out.push('<path class="axis" d="M' + R0 + " " + TOP + "V" + BASE + "H" + R1 + '"/>');
       out.push('<path class="ref" d="M' + RX(0) + " " + t.f2(RY(0)) + "L" + RX(2) + " " + t.f2(RY(2)) + '"/>');
       line = [];
@@ -52,7 +52,7 @@ chbFigure("slit-slider", (function () {
         out.push('<text class="num" x="' + RX(x) + '" y="184" text-anchor="middle">' + x + "</text>");
         out.push('<text class="num" x="' + (R0 - 5) + '" y="' + t.f2(RY(x) + 3) + '" text-anchor="end">' + x + "</text>");
       });
-      out.push('<text class="num" x="' + (R0 - 5) + '" y="13">' + (vi ? "số đọc" : "reading") + "</text>");
+      out.push('<text class="num" x="' + (R0 - 5) + '" y="13">' + (vi ? "số chỉ" : "reading") + "</text>");
       out.push('<text class="num" x="' + R1 + '" y="197" text-anchor="end">' + (vi ? "độ hấp thụ thật" : "true absorbance") + "</text>");
       return out.join("");
     },

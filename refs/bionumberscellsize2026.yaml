@@ -1,0 +1,11 @@
+key: bionumberscellsize2026
+type: web
+title: "Cell Biology by the Numbers: How big is a human cell?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/how-big-is-a-human-cell/
+accessed: 2026-12-24
+open: true
+note: "HeLa cells about 2000 fL."
+uses:
+  B1/01: "The volume of a HeLa cell."

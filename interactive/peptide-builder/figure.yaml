@@ -1,0 +1,61 @@
+# B1, chapter 3. The mean charge of a chain of three amino acids against the pH, from the pKa values in a chain (the set CHAIN of
+# figs/B1/_b1_numbers.py: refs/thurlkill2006.yaml, and 12.3 for Arg). Each group counts as if it were by itself. Ala stands for every side chain that takes
+# and gives no proton. The still picture is figs/B1/b1-03-peptide-builder.py.
+inputs:
+  - key: one
+    label: {en: "First side chain: 1 Ala, 2 Asp, 3 Glu, 4 His, 5 Cys, 6 Tyr, 7 Lys, 8 Arg", vi: "Mạch bên thứ nhất: 1 Ala, 2 Asp, 3 Glu, 4 His, 5 Cys, 6 Tyr, 7 Lys, 8 Arg"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: two
+    label: {en: "Second side chain, same numbers", vi: "Mạch bên thứ hai, cùng số thứ tự"}
+    min: 1
+    max: 8
+    step: 1
+    start: 4
+  - key: three
+    label: {en: "Third side chain, same numbers", vi: "Mạch bên thứ ba, cùng số thứ tự"}
+    min: 1
+    max: 8
+    step: 1
+    start: 7
+  - key: ph
+    label: {en: "pH", vi: "pH"}
+    min: 0
+    max: 14
+    step: 0.1
+    start: 7
+readout:
+  - key: charge
+    label: {en: "Mean charge at this pH", vi: "Điện tích trung bình ở pH này"}
+    unit: ""
+    digits: 2
+  - key: zero
+    label: {en: "The mean charge is zero at pH", vi: "Điện tích trung bình bằng không ở pH"}
+    unit: ""
+    digits: 2
+say:
+  plus:
+    en: "The mean charge is positive. Between two plates this chain moves to the minus plate. A higher pH takes protons away."
+    vi: "Điện tích trung bình là dương. Giữa hai bản cực, chuỗi này đi về phía bản âm. pH cao hơn lấy bớt proton."
+  zero:
+    en: "Plus and minus nearly cancel here. Between two plates this chain hardly moves."
+    vi: "Ở đây điện tích dương và âm gần như triệt tiêu nhau. Giữa hai bản cực, chuỗi này hầu như không di chuyển."
+  minus:
+    en: "The mean charge is negative. Between two plates this chain moves to the plus plate. A lower pH brings protons back."
+    vi: "Điện tích trung bình là âm. Giữa hai bản cực, chuỗi này đi về phía bản dương. pH thấp hơn đưa proton trở lại."
+# By another way: the same sum with 40 digits (decimal of Python), and the zero by halving 100 times.
+checks:
+  - in: {one: 2, two: 1, three: 3, ph: 7}
+    out: {charge: -2.08819893523, zero: 3.52980182858, say: minus}
+  - in: {one: 1, two: 4, three: 7, ph: 7}
+    out: {charge: 1.16662491787, zero: 9.20834058238, say: plus}
+  - in: {one: 7, two: 8, three: 7, ph: 1}
+    out: {charge: 3.99786649824, zero: 11.5182584532, say: plus}
+  - in: {one: 5, two: 6, three: 4, ph: 7.1}
+    out: {charge: 0.0684199967291, zero: 7.197115128, say: zero}
+  - in: {one: 1, two: 1, three: 1, ph: 5.8}
+    out: {charge: 0.00108854036674, zero: 5.835, say: zero}
+  - in: {one: 3, two: 6, three: 8, ph: 12.5}
+    out: {charge: -2.6109222055, zero: 6.17356991304, say: minus}

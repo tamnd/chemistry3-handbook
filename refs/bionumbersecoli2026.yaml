@@ -1,0 +1,11 @@
+key: bionumbersecoli2026
+type: web
+title: "Cell Biology by the Numbers: How big is an E. coli cell and what is its mass?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/how-big-is-an-e-coli-cell-and-what-is-its-mass/
+accessed: 2026-12-24
+open: true
+note: "Size, volume and mass; the dry mass runs from 0.15 to 0.87 pg with the growth rate."
+uses:
+  B1/01: "Size and mass of the model bacterium."
