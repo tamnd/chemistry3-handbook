@@ -3,7 +3,7 @@
 # data/P3/water-gas). The extent of reaction 2 is held inside the triangle. The still picture is figs/P3/p3-12-two-valleys-at-once.py.
 inputs:
   - key: a
-    label: {en: "Extent of reaction 1, carbon with steam (mol)", vi: "Tiến độ phản ứng 1, cacbon với hơi nước (mol)"}
+    label: {en: "Extent of reaction 1, carbon with steam (mol)", vi: "Tiến độ phản ứng 1, carbon với hơi nước (mol)"}
     min: 0.05
     max: 0.95
     step: 0.01

@@ -20,9 +20,9 @@ What each electron costs, in kJ/mol at 25 °C. Between two bars of one element t
 
 ::: example ex:cyc-nacl2 (Sodium with two chlorides)
 The table has $\ce{Na^2+}$ at 5176.99 kJ/mol above the elements, and two $\ce{Cl-}$ at $2 \times (-233.13) = -466.26$. So the three ions lie at
-$$ 5176.99 - 466.26 = \qty{4710.7}{kJ/mol}. $$
+$$ \qty{5176.99}{} - \qty{466.26}{} = \qty{4710.7}{kJ/mol}. $$
 The borrowed crystal brings us down by 2523.6:
-$$ \Delta_\mathrm{f}H(\ce{NaCl2}) = 4710.7 - 2523.6 = \qty{+2187}{kJ/mol}. $$
+$$ \Delta_\mathrm{f}H(\ce{NaCl2}) = \qty{4710.7}{} - \qty{2523.6}{} = \qty{+2187}{kJ/mol}. $$
 The crystal would lie 2187 kJ/mol *above* the metal and the gas. With an error of 252 on the loan it is between 1935 and 2439. The sign is not in doubt.
 :::
 
@@ -42,7 +42,7 @@ Now to the other side. Magnesium has a cheap first electron too. Why does it nev
 
 ::: example ex:cyc-mgcl (Magnesium with one chloride)
 $\ce{Mg+}$ lies at 891.64 kJ/mol and $\ce{Cl-}$ at −233.13. With the loan of 787.38,
-$$ \Delta_\mathrm{f}H(\ce{MgCl}) = 891.64 - 233.13 - 787.38 = \qty{-129}{kJ/mol}. $$
+$$ \Delta_\mathrm{f}H(\ce{MgCl}) = \qty{891.64}{} - \qty{233.13}{} - \qty{787.38}{} = \qty{-129}{kJ/mol}. $$
 Below zero! Metal and gas would give out heat and become $\ce{MgCl}$. Then why is it in no bottle? Because the elements are not the only thing that it can turn into. Ask for its neighbours:
 $$ \ce{2 MgCl(s) -> Mg(s) + MgCl2(s)}. $$
 The left side lies at $2 \times (-128.9) = -257.7$, the right side at $-641.3$. So 384 kJ come out, 192 for each mole of $\ce{MgCl}$.

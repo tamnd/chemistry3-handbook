@@ -1,0 +1,59 @@
+# F7, chapter 1. A hinge of two mirrors from the top with an arm between them, and the round of its pictures as an eye before the middle sees them. The still picture is figs/F7/f7-01-hinge-of-two-mirrors.py.
+# The round has 360/a slices, and the rest is what whole slices leave of 360 degrees. The two chains of pictures meet behind the hinge.
+uses: space
+inputs:
+  - key: angle
+    label: {en: "Angle of the hinge, degrees", vi: "Góc giữa hai gương, độ"}
+    min: 30
+    max: 120
+    step: 1
+    start: 70
+  - key: thing
+    label: {en: "Between the mirrors (1 an arm with two like halves, 2 a bent arm)", vi: "Vật giữa hai gương (1 nhánh có hai nửa như nhau, 2 nhánh cong)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: slices
+    label: {en: "360° divided by the angle", vi: "360° chia cho góc"}
+    digits: 2
+  - key: rest
+    label: {en: "What whole slices leave of 360°, degrees", vi: "Phần 360° còn lại sau các lát nguyên, độ"}
+    digits: 0
+say:
+  even:
+    en: "It closes, and it would close for every thing: the number of slices is even."
+    vi: "Hình khép kín, và khép kín với mọi vật: số lát là số chẵn."
+  like:
+    en: "It closes. The number of slices is odd, so it closes only because the two halves of the arm are alike."
+    vi: "Hình khép kín. Số lát là số lẻ, nên nó chỉ khép vì hai nửa của nhánh giống nhau."
+  kink:
+    en: "The slices fill the round, but at the red line two like sides meet that do not go on. The number is odd, and the arm has no like halves."
+    vi: "Các lát lấp đầy vòng, nhưng tại đường đỏ hai phần không nối tiếp nhau. Số lát là số lẻ, và nhánh không có hai nửa giống nhau."
+  gap:
+    en: "It does not close. At the red line behind the hinge two pictures are cut."
+    vi: "Hình không khép kín. Tại đường đỏ phía sau bản lề, hai ảnh bị cắt."
+checks:
+  - in: {angle: 60, thing: 1}
+    out: {slices: 6, rest: 0, say: even}
+  - in: {angle: 60, thing: 2}
+    out: {slices: 6, rest: 0, say: even}
+  - in: {angle: 72, thing: 1}
+    out: {slices: 5, rest: 0, say: like}
+  - in: {angle: 72, thing: 2}
+    out: {slices: 5, rest: 0, say: kink}
+  - in: {angle: 70, thing: 1}
+    out: {slices: 5.142857142857, rest: 10, say: gap}
+  - in: {angle: 100, thing: 2}
+    out: {slices: 3.6, rest: 60, say: gap}
+  - in: {angle: 90, thing: 2}
+    out: {slices: 4, rest: 0, say: even}
+  - in: {angle: 120, thing: 2}
+    out: {slices: 3, rest: 0, say: kink}
+  - in: {angle: 45, thing: 2}
+    out: {slices: 8, rest: 0, say: even}
+  - in: {angle: 40, thing: 1}
+    out: {slices: 9, rest: 0, say: like}
+  - in: {angle: 51, thing: 1}
+    out: {slices: 7.058823529412, rest: 3, say: gap}

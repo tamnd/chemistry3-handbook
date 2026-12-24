@@ -29,7 +29,7 @@ chbFigure("soda-chooser", (function () {
       var vi = t.lang === "vi";
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' +
         row(34, m.sodium, 5 / BAKING * NA, vi ? "natri bên trong" : "sodium inside", MARK, t) +
-        row(110, m.gas, 5 / BAKING * GAS, vi ? "khí khi đủ axit" : "gas with enough acid", BAND, t) +
+        row(110, m.gas, 5 / BAKING * GAS, vi ? "khí khi đủ acid" : "gas with enough acid", BAND, t) +
         text("lab", X0, 182, vi ? "nét đứt: 5,0 g baking soda" : "dashed: 5.0 g of baking soda", "start");
     },
   };

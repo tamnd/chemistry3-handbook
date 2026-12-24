@@ -30,13 +30,13 @@ readout:
 say:
   rain:
     en: "Rain has met only the thin carbon dioxide of the open air. It is a weak acid and holds no stone."
-    vi: "Nước mưa mới chỉ gặp lượng carbon dioxide ít ỏi của không khí ngoài trời. Nó là axit yếu và chưa mang theo đá."
+    vi: "Nước mưa mới chỉ gặp lượng carbon dioxide ít ỏi của không khí ngoài trời. Nó là acid yếu và chưa mang theo đá."
   soil:
     en: "Roots and small living things fill the soil with carbon dioxide. The drop takes it up and becomes a little more acid."
-    vi: "Rễ cây và các sinh vật nhỏ thải carbon dioxide vào đất. Giọt nước hoà tan khí này và có tính axit mạnh hơn một chút."
+    vi: "Rễ cây và các sinh vật nhỏ thải carbon dioxide vào đất. Giọt nước hoà tan khí này và có tính acid mạnh hơn một chút."
   rock:
     en: "The acid takes limestone until the water is full. The more gas in the soil, the more stone goes along."
-    vi: "Axit hoà tan đá vôi cho đến khi nước bão hoà. Đất càng nhiều khí thì nước càng mang theo nhiều đá."
+    vi: "Acid hoà tan đá vôi cho đến khi nước bão hoà. Đất càng nhiều khí thì nước càng mang theo nhiều đá."
   cave:
     en: "The air of the cave has little carbon dioxide. Gas leaves the drop, the pH rises, and the extra stone stays in the cave."
     vi: "Không khí trong hang có ít carbon dioxide. Khí thoát khỏi giọt nước, pH tăng, và phần đá dư ở lại trong hang."

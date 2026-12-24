@@ -38,7 +38,7 @@ say:
     vi: "Mỗi bước được thêm một chút sang phải. Trong một bước bạn khó thấy điều đó. Hãy tiếp tục."
   far:
     en: "The zigzag is the same as without a battery. But the small extras add up to {drift} steps. This is the drift."
-    vi: "Đường gấp khúc giống như khi không có pin. Nhưng những phần thêm nhỏ cộng lại thành {drift} bước. Đó là sự trôi."
+    vi: "Đường ngoằn ngoèo giống như khi không có pin. Nhưng những phần thêm nhỏ cộng lại thành {drift} bước. Đó là sự trôi."
 # By hand: the 24 steps add up to zero, so 24 times 0.1 for each unit of the battery is left. One step at 35 degrees goes
 # cos 35 = 0.819 to the right.
 checks:

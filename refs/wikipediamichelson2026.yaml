@@ -1,0 +1,11 @@
+key: wikipediamichelson2026
+type: web
+title: "Michelson interferometer"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Michelson_interferometer
+accessed: 2026-12-24
+open: true
+note: "Read for the beam splitter, the two arms and the detector."
+uses:
+  F5/07: "The interferometer with one beam splitter and two mirrors."
