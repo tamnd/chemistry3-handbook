@@ -1,0 +1,14 @@
+key: doherty2023
+type: article
+authors: [Jennifer H. Doherty, Jack A. Cerchiara, Mary Pat Wenderoth]
+title: "Undergraduate students' neurophysiological reasoning: what we learn from the attractive distractors students select"
+journal: Advances in Physiology Education
+volume: 47
+number: 2
+year: 2023
+pages: "222-236"
+doi: 10.1152/advan.00128.2022
+open: false
+note: Only the abstract was read, at Europe PMC. It reports a test of 17 questions with 534 students at seven institutions.
+uses:
+  P7/08: "What students find hard about ions, gradients and voltages."

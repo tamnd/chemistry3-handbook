@@ -110,6 +110,11 @@ entries:
     vi: sự ngưng tụ
     home: S2
     source: GDPT 2018
+  - en: water cycle
+    vi: vòng tuần hoàn của nước
+    home: S2
+    source: GDPT 2018
+    note: the programme writes "vòng tuần hoàn của nước trong tự nhiên"; the last two words may be left out
   # S3 Mixing and Separating
   - en: mixture
     vi: hỗn hợp
@@ -6748,6 +6753,11 @@ entries:
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: zero-point energy
+    vi: năng lượng điểm không
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: harmonic oscillator
     vi: dao động tử điều hoà
     home: Q1
@@ -6779,7 +6789,7 @@ entries:
     source: choice of this project
     note: No school or university textbook was opened for this term yet
   - en: radial distribution
-    vi: phân bố theo bán kính
+    vi: phân bố xuyên tâm
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet

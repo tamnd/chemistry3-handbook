@@ -1,0 +1,77 @@
+molecule,group,row,infrared,infrared_state,raman,raman_state,note
+H2O,C2v,A1,3656.65,gas,3654,gas,
+H2O,C2v,A1,1594.59,gas,,,
+H2O,C2v,B1,3755.79,gas,,,
+CO2,Dooh,Sg+,ia,,1388.15 1285.40,gas,Fermi resonance with the double step of the bend
+CO2,Dooh,Pu,667.38,gas,ia,,
+CO2,Dooh,Su+,2349.16,gas,ia,,
+CH4,Td,A1,ia,,2917.0,gas,
+CH4,Td,E,1533,gas,1533.6,gas,in the infrared only through the turning of the molecule
+CH4,Td,T2,3018.9,gas,3019.5,gas,
+CH4,Td,T2,1306.2,gas,,,
+PF3,C3v,A1,892,gas,890,liquid,
+PF3,C3v,A1,487,gas,486,liquid,
+PF3,C3v,E,860,gas,840,liquid,
+PF3,C3v,E,344,gas,,,
+SF6,Oh,A1g,ia,,773.5,gas,
+SF6,Oh,Eg,ia,,641.7,gas,
+SF6,Oh,T1u,947.5,gas,ia,,
+SF6,Oh,T1u,615.5,gas,ia,,
+SF6,Oh,T2g,ia,,525,gas,
+SF6,Oh,T2u,ia,,ia,,347 from its double step
+C2H4,D2h,Ag,ia,,3026.4,gas,
+C2H4,D2h,Ag,ia,,1622.6,gas,
+C2H4,D2h,Ag,ia,,1342.2,gas,
+C2H4,D2h,Au,ia,,ia,,1023 from a sum of two steps
+C2H4,D2h,B1g,ia,,3102.5,gas,
+C2H4,D2h,B1g,ia,,1236,liquid,
+C2H4,D2h,B1u,949.3,gas,ia,,
+C2H4,D2h,B2g,ia,,943,liquid,
+C2H4,D2h,B2u,3105.5,gas,ia,,
+C2H4,D2h,B2u,826.0,gas,ia,,
+C2H4,D2h,B3u,2988.66,gas,ia,,
+C2H4,D2h,B3u,1443.5,gas,ia,,
+trans-C2H2Cl2,C2h,Ag,ia,,3073,liquid,
+trans-C2H2Cl2,C2h,Ag,ia,,1578,liquid,
+trans-C2H2Cl2,C2h,Ag,ia,,1274,liquid,
+trans-C2H2Cl2,C2h,Ag,ia,,846,liquid,
+trans-C2H2Cl2,C2h,Ag,ia,,350,liquid,
+trans-C2H2Cl2,C2h,Au,899.8,gas,ia,,
+trans-C2H2Cl2,C2h,Au,227,gas,ia,,
+trans-C2H2Cl2,C2h,Bg,ia,,763,liquid,
+trans-C2H2Cl2,C2h,Bu,3090,gas,ia,,
+trans-C2H2Cl2,C2h,Bu,1200,gas,ia,,
+trans-C2H2Cl2,C2h,Bu,828,gas,ia,,
+trans-C2H2Cl2,C2h,Bu,250,gas,ia,,
+cis-C2H2Cl2,C2v,A1,,,3077,liquid,
+cis-C2H2Cl2,C2v,A1,1590,liquid,1587,liquid,
+cis-C2H2Cl2,C2v,A1,1183,liquid,1179,liquid,
+cis-C2H2Cl2,C2v,A1,714,liquid,711,liquid,
+cis-C2H2Cl2,C2v,A1,,,173,liquid,
+cis-C2H2Cl2,C2v,A2,ia,,876,liquid,
+cis-C2H2Cl2,C2v,A2,ia,,406,liquid,
+cis-C2H2Cl2,C2v,B1,3072,gas,,,
+cis-C2H2Cl2,C2v,B1,1303,gas,,,
+cis-C2H2Cl2,C2v,B1,857,gas,,,
+cis-C2H2Cl2,C2v,B1,571,gas,563,liquid,
+cis-C2H2Cl2,C2v,B2,697,gas,,,
+C6H6,D6h,A1g,ia,,3061.9,liquid,
+C6H6,D6h,A1g,ia,,991.6,liquid,
+C6H6,D6h,A2g,ia,,1326,liquid,forbidden and still seen: weakest grade
+C6H6,D6h,A2u,673,gas,ia,,
+C6H6,D6h,B1u,3067.57,solid,ia,,forbidden and still seen: weakest grade
+C6H6,D6h,B1u,1010,solid,ia,,forbidden and still seen: weak
+C6H6,D6h,B2g,ia,,ia,,995 from sums of two steps
+C6H6,D6h,B2g,ia,,ia,,703 from sums of two steps
+C6H6,D6h,B2u,1310,liquid,ia,,forbidden and still seen: weak
+C6H6,D6h,B2u,1150,liquid,ia,,forbidden and still seen: weak
+C6H6,D6h,E1g,ia,,848.9,liquid,
+C6H6,D6h,E1u,3080 3030,liquid,ia,,Fermi resonance
+C6H6,D6h,E1u,1486,gas,ia,,
+C6H6,D6h,E1u,1038,gas,ia,,
+C6H6,D6h,E2g,ia,,3046.8,liquid,
+C6H6,D6h,E2g,ia,,1606.4 1584.6,liquid,Fermi resonance
+C6H6,D6h,E2g,ia,,1178.0,liquid,
+C6H6,D6h,E2g,ia,,605.6,liquid,
+C6H6,D6h,E2u,975,liquid,ia,,forbidden and still seen: weak
+C6H6,D6h,E2u,417.7 403.0,solid,ia,,forbidden and still seen
