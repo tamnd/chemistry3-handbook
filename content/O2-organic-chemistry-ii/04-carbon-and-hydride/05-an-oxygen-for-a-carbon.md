@@ -40,7 +40,7 @@ How did anybody find this? By a surprise. Wittig had an ylide with nitrogen in t
 
 ## Who pays? {#sec:gri-who-pays}
 
-A C=O bond is strong. Something must pay for breaking it. We calculated the energies of the four molecules of one such reaction and of the ring between them. To make the calculation short, the phosphorus atom holds three methyl groups in the place of the three rings. @fig:gri-pays shows the result.
+A C=O bond is strong. Something must pay for breaking it. We calculated the energies of the four molecules of one such reaction and of the ring between them. The real reagent has three rings on phosphorus. Our model leaves them out and has three small methyl groups there, to keep the calculation short. @fig:gri-pays shows the result.
 
 ::: figure fig:gri-pays {fig=o2-04-phosphorus-takes-oxygen width=1}
 Methanal and an ylide, the ring of four, and ethene with the oxide. Energies calculated in the gas, without a solvent, with three methyl groups on phosphorus in the place of the three rings. The passes between the valleys are not calculated.
