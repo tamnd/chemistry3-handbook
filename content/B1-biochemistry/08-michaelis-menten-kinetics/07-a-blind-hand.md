@@ -22,14 +22,14 @@ Take forty minutes. You need another person as helper, thick card, scissors, a s
 - **Eyes:** discs of card need no safety glasses. They are for every lab in which something can splash, spring or break.
 - **Count:** there are 40 discs. Count them at the end, and look on the floor for one that is missing.
 - **Throw it away:** discs without tape or glue go to the paper recycling, or into an envelope for Chapter 9, out of the reach of children.
-- **If something goes wrong:** if somebody chokes or cannot breathe, call the emergency number of your country at once. Press a clean cloth on a cut, and call an adult. Write the number here before you start: ______.
+- **If something goes wrong:** if somebody chokes or cannot breathe, call the emergency number of your country at once [@poisoncontrolfirstaid2026]. Press a clean cloth on a cut, and call an adult. Write the number here before you start: ______.
 
 :::
 
 1. An adult cuts 40 discs, 2 to 3 cm wide, out of thick card. They should all have the same size.
 2. Put the bowl beside the tray. The helper spreads 5 discs over the whole tray, flat, with none on top of another.
 3. Sit down and close your eyes. Lay one finger on the middle of the tray. At "go" move the finger over the tray until you feel one of the discs. Pick it up, drop it into the bowl, and come back to the middle of the tray. Take one at a time, and use one hand.
-4. The helper takes the discs out of the bowl one by one and lays them back on the tray, each time in another place. So the number on the tray stays nearly the same.
+4. The helper takes the discs out of the bowl one by one and lays them back on the tray, each time in another place. The helper lays them near the edge that is farthest from the moving finger. So the number on the tray stays nearly the same.
 5. After 30 seconds the helper says "stop". Count: how many discs did you move? The helper counts too, because you may lose the number.
 6. Do this three times with 5 discs. Then do it with 2, 10, 20 and 40 discs, three times each. Mix the order, so that a tired or a trained hand does not make the curve.
 7. Plot the mean of the three counts against the number of discs on the tray.

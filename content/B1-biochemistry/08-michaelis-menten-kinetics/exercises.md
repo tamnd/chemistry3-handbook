@@ -31,7 +31,7 @@ For the scheme of @fig:mmk-scheme, $k_1 = 2 \times 10^7$ L/(mol s), $k_{-1}$ = 4
 
 - *(a)* Work out the unit of $(k_{-1} + k_\mathrm{cat})/k_1$ and then the number. Write it in µmol/L.
 - *(b)* What are the units of $k_1[\mathrm{S}]$, of $k_\mathrm{cat}/K_\mathrm{M}$ and of $r_\mathrm{max}/[\mathrm{E}]_0$?
-- *(c)* Which of the four constants of the scheme has a unit that differs from the unit of the others, and why?
+- *(c)* Which of the three rate constants of the scheme has a unit that differs from the unit of the others, and why?
 :::
 
 ::: exercise exr:mmk-seats-at-three {level=1 kind=context views=true}
