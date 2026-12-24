@@ -18,7 +18,8 @@ Take forty minutes. You need two sheets of stiff paper of the size A4, a ruler, 
 
 ::: safety
 
-- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts with an adult beside it. Put the scissors away before you fold.
+- **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts only beside an adult. Put the scissors away before you fold.
+- **Who is there:** no child under six years and no animal is in the room, from the first step until all is put away.
 - **Eyes:** paper needs no safety glasses. They are for every lab in which something can splash, spring or break.
 - **Throw it away:** snippets with tape on them go into the waste bin, and clean paper goes to the paper recycling.
 - **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call an adult, or the emergency number of your country. Write the number here before you start: ______.
