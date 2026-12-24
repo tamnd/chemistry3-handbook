@@ -122,7 +122,7 @@ The four that are left have no axes across and no mirror across: $\ce{PF3}$, $\c
 
 (d) All four stay. Four points that do not lie in one plane fix the whole molecule, so only $E$ is left.
 
-(e) Only the way in which the colours are spread counts, not the colours. Four atoms can be spread in five ways: 4; 3 and 1; 2 and 2; 2, 1 and 1; 1, 1, 1 and 1. These give 24, 6, 4, 2 and 1. There is no sixth way. The step for three equal atoms is the same as for one, because the three others then form the group of three.
+(e) Only the way in which the colours are spread counts, not the colours. Four atoms can be spread in five ways: 4; 3 and 1; 2 and 2; 2, 1 and 1; 1, 1, 1 and 1. These give 24, 6, 4, 2 and 1. There is no sixth way. The split 3 and 1 has one marked atom, or three marked atoms and one unmarked. For the moves the two are the same.
 :::
 
 ::: answer exr:knd-four-around-one
