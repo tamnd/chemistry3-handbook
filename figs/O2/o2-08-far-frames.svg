@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-08-far-frames from figs/O2/o2-08-far-frames.py, function far; fig:mic-far -->
-<metadata id="m3-figure">{"name": "o2-08-far-frames", "source": "figs/O2/o2-08-far-frames.py", "function": "far", "labels": ["fig:mic-far"], "sha256": "981b866002aeb6b9c4e1102530345345fc7f6534778b50630461c13aef84b308", "kind": "mechanism", "alt": "Three fields. 1: a curved arrow goes from the pair of RS minus to the far carbon of an enone, a second one from the C=C to the bond beside it, and a third one from the C=O bond to oxygen. 2: an enolate with C=C and O minus; its pair takes a proton from water at the alpha carbon. 3: a ketone with SR on the beta carbon and a new H on the alpha carbon."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-far-frames", "source": "figs/O2/o2-08-far-frames.py", "function": "far", "labels": ["fig:mic-far"], "sha256": "eb8f83fabe95e88f6612e294991fbef81b6435746b85f20e668f194c8607aa6e", "kind": "mechanism", "alt": "Three fields. 1: a curved arrow goes from the pair of RS minus to the far carbon of an enone, a second one from the C=C to the bond beside it, and a third one from the C=O bond to oxygen. 2: an enolate with C=C and O minus; its pair takes a proton from water at the alpha carbon. 3: a ketone with SR on the beta carbon and a new H on the alpha carbon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o2-08-two-counts-in-time from figs/O2/o2-08-two-counts-in-time.py, function counts; fig:mic-time -->
-<metadata id="m3-figure">{"name": "o2-08-two-counts-in-time", "source": "figs/O2/o2-08-two-counts-in-time.py", "function": "counts", "labels": ["fig:mic-time"], "sha256": "41ba8d1d996ffd389f375da1c7948f0bcd7b605f9388753d6146b1f679cfb6b8", "kind": "graph", "alt": "A graph of the share in per cent against time, with equal steps for equal factors from 0.1 to 3000. The orange line of the near product climbs first, has its top of about 80 per cent near the time 4, and falls. The blue dashed line of the far product climbs slowly, crosses the orange line near the time 55 and ends at 98 per cent."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-two-counts-in-time", "source": "figs/O2/o2-08-two-counts-in-time.py", "function": "counts", "labels": ["fig:mic-time"], "sha256": "e21fdeb5ab085d712cfc05fd6eafb8a0f13ca997ca98697626128d1ca3bdde82", "kind": "graph", "alt": "A graph of the share in per cent against time, with equal steps for equal factors from 0.1 to 3000. The orange line of the near product climbs first, has its top of about 80 per cent near the time 4, and falls. The blue dashed line of the far product climbs slowly, crosses the orange line near the time 70 and ends at 98 per cent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,7 +102,7 @@
 <g clip-path="url(#clip-1)">
 <path fill="none" stroke-width="1.793" stroke="#1d4ed8" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 37.56 -148.96 L 39.66 -148.88 L 43.85 -148.71 L 45.92 -148.62 L 48.02 -148.54 L 50.12 -148.42 L 52.21 -148.31 L 54.28 -148.22 L 56.38 -148.08 L 58.48 -147.97 L 60.58 -147.83 L 62.65 -147.69 L 64.74 -147.54 L 66.84 -147.4 L 68.94 -147.23 L 71.01 -147.06 L 73.11 -146.89 L 75.2 -146.69 L 77.3 -146.53 L 79.37 -146.3 L 81.47 -146.1 L 83.56 -145.87 L 87.76 -145.42 L 89.83 -145.19 L 96.13 -144.43 L 98.19 -144.14 L 100.29 -143.89 L 102.39 -143.6 L 104.49 -143.32 L 106.56 -143.01 L 108.65 -142.73 L 110.75 -142.44 L 112.85 -142.13 L 114.92 -141.85 L 117.02 -141.54 L 119.11 -141.25 L 121.21 -140.97 L 123.31 -140.66 L 125.38 -140.37 L 127.47 -140.09 L 129.57 -139.83 L 131.67 -139.55 L 133.74 -139.27 L 140.03 -138.5 L 142.1 -138.25 L 144.2 -137.99 L 146.3 -137.74 L 148.39 -137.48 L 150.47 -137.23 L 152.56 -136.97 L 154.66 -136.72 L 156.76 -136.44 L 158.83 -136.15 L 160.92 -135.87 L 165.12 -135.24 L 167.22 -134.87 L 169.29 -134.53 L 171.39 -134.14 L 173.48 -133.74 L 175.58 -133.31 L 177.65 -132.86 L 181.84 -131.84 L 183.94 -131.3 L 186.01 -130.71 L 188.11 -130.11 L 190.21 -129.43 L 192.3 -128.75 L 194.37 -128.01 L 196.47 -127.22 L 198.57 -126.4 L 200.67 -125.55 L 202.73 -124.61 L 204.83 -123.62 L 206.93 -122.6 L 209.03 -121.52 L 211.13 -120.36 L 213.2 -119.14 L 215.3 -117.87 L 217.39 -116.53 L 219.49 -115.11 L 221.56 -113.64 L 223.66 -112.08 L 225.75 -110.44 L 227.85 -108.74 L 229.92 -106.95 L 232.02 -105.11 L 234.12 -103.15 L 236.21 -101.14 L 238.28 -99.05 L 240.38 -96.89 L 242.48 -94.62 L 244.58 -92.33 L 246.67 -89.91 L 248.74 -87.48 L 250.84 -84.95 L 252.94 -82.38 L 255.03 -79.77 L 257.11 -77.08 L 259.2 -74.38 L 261.3 -71.66 L 263.4 -68.91 L 265.47 -66.19 L 267.56 -63.44 L 269.66 -60.72 L 271.76 -58.05 L 273.83 -55.42 L 275.93 -52.84 L 278.03 -50.32 L 280.13 -47.9 L 282.19 -45.58 L 284.29 -43.4 L 286.39 -41.3 L 288.48 -39.35 L 290.58 -37.53 L 292.65 -35.86 L 294.75 -34.36 L 296.85 -32.99 L 298.95 -31.78 L 301.01 -30.7 L 303.11 -29.76 L 305.21 -28.97 L 307.31 -28.29 L 309.38 -27.72 L 311.47 -27.27 L 313.57 -26.9 L 315.67 -26.62 L 317.74 -26.39 L 319.84 -26.22 L 321.94 -26.08 L 324.03 -25.99 L 326.13 -25.94 L 328.2 -25.88 L 330.3 -25.85 L 332.39 -25.85 L 334.49 -25.82 L 370.04 -25.82 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 </g>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 244.41 -92.98 C 244.41 -90.58 242.43 -88.64 239.98 -88.64 C 237.54 -88.64 235.56 -90.58 235.56 -92.98 C 235.56 -95.37 237.54 -97.31 239.98 -97.31 C 242.43 -97.31 244.41 -95.37 244.41 -92.98 Z M 244.41 -92.98 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 251.52 -89.43 C 251.52 -87.04 249.54 -85.1 247.1 -85.1 C 244.66 -85.1 242.68 -87.04 242.68 -89.43 C 242.68 -91.83 244.66 -93.77 247.1 -93.77 C 249.54 -93.77 251.52 -91.83 251.52 -89.43 Z M 251.52 -89.43 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.604)"/>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-0" x="30.582" y="163.495"/>
 <use xlink:href="#glyph-0-1" x="34.741" y="163.495"/>
@@ -241,20 +241,20 @@
 <use xlink:href="#glyph-0-23" x="261.935" y="175.372"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="247.673" y="97.547"/>
-<use xlink:href="#glyph-0-16" x="250.499" y="97.547"/>
-<use xlink:href="#glyph-0-5" x="255.312" y="97.547"/>
+<use xlink:href="#glyph-0-13" x="254.743" y="94.012"/>
+<use xlink:href="#glyph-0-16" x="257.569" y="94.012"/>
+<use xlink:href="#glyph-0-5" x="262.382" y="94.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="261.547" y="97.547"/>
-<use xlink:href="#glyph-0-7" x="265.375" y="97.547"/>
+<use xlink:href="#glyph-0-12" x="268.616" y="94.012"/>
+<use xlink:href="#glyph-0-7" x="272.445" y="94.012"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="268.64" y="97.547"/>
-<use xlink:href="#glyph-0-15" x="273.148" y="97.547"/>
-<use xlink:href="#glyph-0-15" x="276.637" y="97.547"/>
-<use xlink:href="#glyph-0-17" x="280.125" y="97.547"/>
-<use xlink:href="#glyph-0-4" x="282.55" y="97.547"/>
-<use xlink:href="#glyph-0-24" x="287.398" y="97.547"/>
+<use xlink:href="#glyph-0-9" x="275.71" y="94.012"/>
+<use xlink:href="#glyph-0-15" x="280.218" y="94.012"/>
+<use xlink:href="#glyph-0-15" x="283.707" y="94.012"/>
+<use xlink:href="#glyph-0-17" x="287.195" y="94.012"/>
+<use xlink:href="#glyph-0-4" x="289.619" y="94.012"/>
+<use xlink:href="#glyph-0-24" x="294.468" y="94.012"/>
 </g>
 </svg>

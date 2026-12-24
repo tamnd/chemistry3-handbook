@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure o2-08-three-views-thiol from figs/O2/o2-08-three-views-thiol.py, function views; fig:mic-three-views -->
-<metadata id="m3-figure">{"name": "o2-08-three-views-thiol", "source": "figs/O2/o2-08-three-views-thiol.py", "function": "views", "labels": ["fig:mic-three-views"], "sha256": "3945b73a5938ac8f7f4c4e441336b4415fb751c1f98d65fe2877aa4d2802ec0e", "kind": "three-views", "alt": "Three fields. What you see: a red eye with a tear, an arrow down, and a clear eye. What the molecules do: a chain R with a yellow ball of sulfur and a ball of hydrogen beside a model of propenal, an arrow down, and one model in which the sulfur ball sits on the carbon atom farthest from oxygen. What we write: RSH and CH2=CH-CHO, an arrow, and RS-CH2-CH2-CHO, with the same count of atoms above and below."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-three-views-thiol", "source": "figs/O2/o2-08-three-views-thiol.py", "function": "views", "labels": ["fig:mic-three-views"], "sha256": "8b70c52e281887ae0b977ec9a1b25a1bc235d93410c9a51f81cd3d6eba80ff43", "kind": "three-views", "alt": "Three fields. What you see: a red eye with a tear, an arrow down, and a clear eye. What the molecules do: a chain R with a yellow ball of sulfur and a ball of hydrogen beside a model of propenal, an arrow down, and one model in which the sulfur ball sits on the carbon atom farthest from oxygen. What we write: RSH and CH2=CH-CHO, an arrow, and RS-CH2-CH2-CHO, with the same count of atoms above and below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="109.52pt" viewBox="0 0 386.72 109.52">
 <!-- figure o2-08-check-mark-the-doors from figs/O2/o2-08-check-mark-the-doors.py, function four; fig:mic-check-doors -->
-<metadata id="m3-figure">{"name": "o2-08-check-mark-the-doors", "source": "figs/O2/o2-08-check-mark-the-doors.py", "function": "four", "labels": ["fig:mic-check-doors"], "sha256": "d0b5d71c203caf2a61e1dd46bb3dc2df76bd6f07cac49e4c5a16ef436bd989b1", "kind": "structure", "alt": "Four fields. A: CH3-CH=CH-CHO. B: a ring of five carbon atoms with C=O and a C=C directly beside it. C: CH2=CH-CH2-CHO. D: a chain with two CH3 groups at one end of a C=C, and beside it a C=O with a CH3 group."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-check-mark-the-doors", "source": "figs/O2/o2-08-check-mark-the-doors.py", "function": "four", "labels": ["fig:mic-check-doors"], "sha256": "07381d132d19e864e2f520fe24e1b74a954c0754abb08442fec4e56cd9c53fe1", "kind": "structure", "alt": "Four fields. A: CH3-CH=CH-CHO. B: a ring of five carbon atoms with C=O and a C=C directly beside it. C: CH2=CH-CH2-CHO. D: a chain with two CH3 groups at one end of a C=C, and beside it a C=O with a CH3 group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
