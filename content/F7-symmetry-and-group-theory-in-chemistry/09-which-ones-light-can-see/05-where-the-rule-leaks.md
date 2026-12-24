@@ -52,7 +52,7 @@ The shape of rest belongs to a molecule with no neighbours. In a crystal it has 
 A molecule with a centre, by itself and between neighbours that have none. What counts is the symmetry of the place in which it sits.
 :::
 
-Even nitrogen gives way. Under the pressure of the air you find nothing. But in nitrogen gas at high pressure, and in liquid nitrogen, there is a band at 2331 cm⁻¹ [@lofthus1977]. The molecules hit each other so often that some are being hit at each moment. While two of them touch, the cloud of each is pressed to one side. For this short time there is a small dipole, and it changes with the vibration. The pair does not have the centre that each of the two had.
+Even nitrogen gives way. In a tube of air on a table you find nothing. But in nitrogen gas at high pressure, and in liquid nitrogen, there is a band at 2331 cm⁻¹ [@lofthus1977]. The molecules hit each other so often that some are being hit at each moment. While two of them touch, the cloud of each is pressed to one side. For this short time there is a small dipole, and it changes with the vibration. The pair does not have the centre that each of the two had.
 
 A different kind of atom can take the centre away as well. In one of the rare molecules of carbon dioxide with two different kinds of oxygen, one light and one heavy, the ends are no longer equal. The inversion does not carry the molecule to itself, and the stretch at 1333 is no longer forbidden. How strong is it then? You know by now that the table is silent on this.
 
@@ -72,5 +72,5 @@ Do not take this count for a blind test. The people who made the table used the 
 1. A trans complex with a centre shows a weak second band in the infrared of its crystal powder, and not in a solution. What do you think of first?
 2. The double step of a vibration in a molecule with a centre: can it ever take infrared light? What about one step of a u together with one step of a g?
 3. Two vibrations of water have the row $\mathrm{A_1}$, at 1595 and 3657 cm⁻¹. Why do we hear nothing of a pair like that of carbon dioxide?
-4. An instrument draws hills with a width of 4 cm⁻¹. Can it show the two bands of the complex with 344 and 339 cm⁻¹ apart?
+4. An instrument draws hills with a width of 4 cm⁻¹. Can it show the two bands of the complex at 344 and 339 cm⁻¹ apart from each other?
 :::

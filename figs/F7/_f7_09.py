@@ -80,7 +80,7 @@ def bars(c, x, y, values, up=True, color=INFRARED, height=0.75, gap=0.86, lo=0.6
     for k, (v, q) in enumerate(zip(values, at, strict=True)):
         c.segment((x(v), y), (x(v), y + s * height), color=color, width=wide)
         c.segment((x(v), y + s * (height + 0.04)), (q, y + s * (height + 0.3)), color="muted", width=0.6)
-        c.label((q, y + s * (height + 0.5)), words[k] if words else f"{v:.{digits}f}", pos="center", size="small", color=color)
+        c.label((q, y + s * (height + 0.5)), words[k] if words else f"{v:.{digits}f}" if digits else str(math.floor(v + 0.5)), pos="center", size="small", color=color)
 
 
 def two_lights(c, x, y, infrared, raman, ends=(0.6, 13.0), names=True, **kw):

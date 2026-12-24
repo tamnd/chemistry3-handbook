@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:see-raman
-1. A cannot have a centre. Five pairs of places agree: 1590 with 1587, 1183 with 1179, 714 with 711, 571 with 563, and 3072 with 3077. The last pair agrees by chance. The old table says that these are two different vibrations, with the rows $\mathrm{B_1}$ and $\mathrm{A_1}$. Four true pairs stay, and one is enough. In B no pair lies within 10 cm⁻¹. The nearest are 3090 with 3073 and 846 with 828, which are 17 and 18 apart. This fits a centre and does not prove one. A is the cis form, and B is the trans form.
+1. A cannot have a centre. Five pairs of places agree: 1590 with 1587, 1183 with 1179, 714 with 711, 571 with 563, and 3072 with 3077. The last pair agrees by chance. The old table says that these are two different vibrations, with two different rows. Four true pairs stay, and one is enough. In B no pair lies within 10 cm⁻¹. The nearest are 3090 with 3073 and 846 with 828, which are 17 and 18 apart. This fits a centre and does not prove one. A is the cis form, and B is the trans form.
 2. The breath has the first row. The sum $x^2 + y^2 + z^2$ has the first row in every group, so this row is always in the Raman column.
 3. Yes. Their one vibration is a breath, and it has the first row.
 4. At $18{,}797 - 2330 = 16{,}467$ cm⁻¹. The light at $18{,}797 + 2330 = 21{,}127$ cm⁻¹ has *more* energy than the light that came in. It met a molecule that was already shaking and took one step away from it. In a cool gas few molecules shake, so this light is much weaker.
@@ -178,7 +178,7 @@ title: Solutions
 :::
 
 ::: solution exr:see-overtone-of-a-pair
-(a) $2 \times 2 = 4$, $(-1)(-1) = 1$, $0 \times 0 = 0$. For $\mathrm{A_1}$: $(4 + 2 \times 1 + 0)/6 = 1$. For $\mathrm{A_2}$ the same, 1. For $\mathrm{E}$: $(2 \times 4 - 2 \times 1)/6 = 1$. The dimensions fit: $1 + 1 + 2 = 4$.
+(a) $2 \times 2 = 4$, $(-1)(-1) = 1$, $0 \times 0 = 0$. For $\mathrm{A_1}$: $(4 + 2 \times 1 + 0)/6 = 1$. For $\mathrm{A_2}$ the same, 1. For $\mathrm{E}$: $(2 \times 4 - 2 \times 1)/6 = 1$. The dimensions fit: $1 + 1 + 2 = 4$. (The product counts $q_1q_2$ and $q_2q_1$ as two things. In a double step of *one* pair they are the same, and the part $\mathrm{A_2}$ falls away. Chapter 7 shows how to see this. For our question it changes nothing.)
 
 (b) Square both lines and add. The terms with $2q_1q_2\cos\theta\sin\theta$ have opposite signs and cancel, and $\cos^2\theta + \sin^2\theta = 1$ does the rest: $q_1'^2 + q_2'^2 = q_1^2 + q_2^2$. The mirror squares away its minus. It is the same sum as $x^2 + y^2$, the square of a distance.
 

@@ -60,6 +60,6 @@ A silent vibration of sulfur hexafluoride. Two fluorine atoms that stand opposit
 
 **What you did not predict.** Your sheet has no wavenumber on it. The count did not know that the breath of sulfur hexafluoride lies at 774 and not at 400. It also says nothing on which band is strong. If somebody tells you that symmetry "gives the spectrum", show them your sheet.
 
-**It did not work?** If you have four places in the infrared for sulfur hexafluoride, you counted all rows with a u. A row must be *in the column*, and $\mathrm{T_{2u}}$ is not. If you have six infrared vibrations in place of two bands, you counted vibrations and not places. Both numbers are right, but an instrument draws places.
+**It did not work?** If you have three places in the infrared for sulfur hexafluoride, you counted all rows with a u. A row must be *in the column*, and $\mathrm{T_{2u}}$ is not. If you have six infrared vibrations in place of two bands, you counted vibrations and not places. Both numbers are right, but an instrument draws places.
 
 **Change one thing.** Do the same with methane, $\mathrm{A_1} + \mathrm{E} + 2\mathrm{T_2}$ in $\mathrm{T_d}$. Write your four numbers. The table has 3018.9, 1306.2 and a weak 1533 in the infrared, and 3019.5, 2917.0 and 1533.6 in Raman light. One band is too many and one is missing. Find both, and find for each of them a reason in the section on leaks.

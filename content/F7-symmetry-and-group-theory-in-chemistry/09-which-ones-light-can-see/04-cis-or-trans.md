@@ -60,7 +60,7 @@ The same count works for more than two bonds. The molecule carbon monoxide is a 
 Eight complexes with carbon monoxide, counted. L is any other partner, taken as a ball.
 :::
 
-Look at the two forms of $\ce{M(CO)4L2}$. Trans has one infrared band and cis has four. This is a wide gap, much wider than one against two, and one weak band more or less does not close it. Now look at the row of $\ce{M(CO)6}$. Six bonds of carbon monoxide, and *one* infrared band. A student who counts bonds expects six. The high symmetry forbids five of them.
+Look at the two forms of $\ce{M(CO)4L2}$. Trans has one infrared band and cis has four. This is a wide gap, much wider than one against two, and one weak band more or less does not close it. Now look at the row of $\ce{M(CO)6}$. Six bonds of carbon monoxide, and *one* infrared band. A student who counts bonds expects six. The high symmetry forbids three of the six, the one of $\mathrm{A_{1g}}$ and the pair of $\mathrm{E_g}$. The three others are allowed, but they form one row, $\mathrm{T_{1u}}$, so they lie at one place.
 
 ::: check chk:see-forms
 1. A complex $\ce{M(CO)4L2}$ shows four infrared bands in the region of carbon monoxide. Which form is refuted? Is the other one proved?
