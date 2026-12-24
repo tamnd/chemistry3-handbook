@@ -26,15 +26,15 @@ Hãy dành ra bốn mươi phút. Bạn cần hai tờ giấy cứng khổ A4, m
 - **Ai ở trong phòng:** không có trẻ dưới sáu tuổi và không có con vật nào ở trong phòng, từ bước đầu tiên cho đến khi mọi thứ đã cất xong.
 - **Mắt:** với giấy thì không cần kính bảo hộ. Kính dành cho mọi bài thực hành có thứ gì có thể bắn lên, bật ra hoặc vỡ.
 - **Bỏ đi:** mẩu giấy có dính băng dính thì bỏ vào thùng rác, giấy sạch thì bỏ vào thùng giấy.
-- **Nếu có chuyện không ổn:** bị đứt tay thì ấn một miếng vải sạch lên vết thương. Nếu máu không ngừng chảy, hãy gọi người lớn, hoặc gọi số cấp cứu của nước bạn. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Nếu có người nuốt phải thứ gì, hãy gọi trung tâm chống độc. Ghi cả hai số vào đây trước khi bắt đầu: ______ và ______
+- **Nếu có chuyện không ổn:** bị đứt tay thì ấn một miếng vải sạch lên vết thương. Nếu máu không ngừng chảy, hãy gọi người lớn, hoặc gọi số cấp cứu ở nơi bạn sống. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Nếu có người nuốt phải thứ gì, hãy gọi trung tâm chống độc. Ghi cả hai số vào đây trước khi bắt đầu: ______ và ______
 
 :::
 
 **Băng giấy cho xoắn.**
 
-1. Cắt một băng giấy dài 29 cm, rộng 4 cm. Kẻ một đường bút chì dọc giữa băng. Chấm một điểm trên đường ấy, cách đầu trái 1 cm, rồi chấm thêm bảy điểm, mỗi điểm cách điểm trước 3,8 cm. Tám điểm này là các carbon α.
-2. Qua mỗi điểm trong sáu điểm ở giữa, kẻ một nếp gấp từ mép này sang mép kia, làm với đường giữa một góc 66°, đầu trên ngả sang phải. Bây giờ bạn có bảy tấm thẻ.
-3. Trên mỗi thẻ, đánh dấu bốn nguyên tử như trong @fig:pep-lab-strip. Đo từ điểm bên trái của thẻ: C ở 1,4 cm dọc theo đường giữa và 0,5 cm lên trên, O ở 1,6 cm dọc theo và 1,7 cm lên trên, N ở 2,4 cm dọc theo và 0,4 cm xuống dưới, H ở 2,2 cm dọc theo và 1,4 cm xuống dưới. Tô O màu đỏ, N màu xanh. Vẽ các liên kết.
+1. Cắt một băng giấy dài 29 cm, rộng 4 cm. Kẻ một vạch bút chì dọc giữa băng. Chấm một điểm trên vạch ấy, cách đầu trái 1 cm, rồi chấm thêm bảy điểm, mỗi điểm cách điểm trước 3,8 cm. Tám điểm này là các carbon α.
+2. Qua mỗi điểm trong sáu điểm ở giữa, kẻ một nếp gấp từ mép này sang mép kia, làm với vạch giữa một góc 66°, đầu trên ngả sang phải. Bây giờ bạn có bảy tấm thẻ.
+3. Trên mỗi thẻ, đánh dấu bốn nguyên tử như trong @fig:pep-lab-strip. Đo từ điểm bên trái của thẻ: C ở 1,4 cm dọc theo vạch giữa và 0,5 cm lên trên, O ở 1,6 cm dọc theo và 1,7 cm lên trên, N ở 2,4 cm dọc theo và 0,4 cm xuống dưới, H ở 2,2 cm dọc theo và 1,4 cm xuống dưới. Tô O màu đỏ, N màu xanh. Vẽ các liên kết.
 4. Cắt một cái cữ từ phần giấy còn lại: một hình tam giác có một góc 81°.
 5. Gấp mỗi nếp *ra xa bạn*, để mặt có hình vẽ nằm ở bên ngoài. Giữ cái cữ ở phía trong nếp gấp và gấp cho đến khi hai thẻ nằm sát hai cạnh của nó. Làm như vậy với cả sáu nếp.
 6. Nhìn dọc theo băng giấy. Những nguyên tử nào đã lại gần nhau? Đo từ O của thẻ 1 đến H của thẻ 4. Rồi thử cặp tiếp theo, 2 và 5. Khi khoảng cách đã đúng, dùng một mẩu băng dính giữ hình lại.
@@ -42,7 +42,7 @@ Hãy dành ra bốn mươi phút. Bạn cần hai tờ giấy cứng khổ A4, m
 
 **Băng giấy cho dải.**
 
-8. Cắt một băng thứ hai theo cùng cách, nhưng các nếp gấp làm với đường giữa một góc 90°. Đánh dấu các thẻ 1, 3, 5 và 7 như trước. Trên các thẻ 2, 4 và 6, hãy đánh dấu các nguyên tử lộn ngược: cái gì ở trên thì nay ở dưới.
+8. Cắt một băng thứ hai theo cùng cách, nhưng các nếp gấp làm với vạch giữa một góc 90°. Đánh dấu các thẻ 1, 3, 5 và 7 như trước. Trên các thẻ 2, 4 và 6, hãy đánh dấu các nguyên tử lộn ngược: cái gì ở trên thì nay ở dưới.
 9. Cắt cái cữ thứ hai có một góc 119°. Gấp nếp thứ nhất ra xa bạn, nếp thứ hai về phía bạn, cứ lần lượt như thế, như gấp một chiếc quạt.
 10. Đo từ điểm đầu đến điểm cuối. Bây giờ các O và các H chỉ về đâu?
 
