@@ -53,7 +53,7 @@ Three arrows and the box on them. Under a turn they keep their order: from the t
 
 The sign multiplies as the moves do. Minus times minus is plus: two mirrors make a turn. You have seen the pattern already, in the four coloured blocks of @fig:mtb-colours. If you write only the sign in place of the matrix, you have again a set that multiplies as the moves. Its matrices have one row and one column. So the definition covers it, and you have your second set for the same group.
 
-::: figure fig:mtx-find-error {fig=f7-05-check-find-the-error width=1}
+::: figure fig:mtx-find-error {fig=f7-05-check-find-the-error width=0.85}
 For the check: three products. One of them is wrong.
 :::
 
