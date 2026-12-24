@@ -48,7 +48,7 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 
 - *What does one single collision do?* Volume P14, Chemical Reaction Dynamics, shoots one molecule at another and looks where the pieces fly.
 - *What does light do with a molecule?* Volume P9, Photochemistry, has the ozone of the air with all its steps.
-- *How does a metal make a gas react?* Volume P8, Surface Chemistry, counts the places before any reaction begins.
+- *How does a metal make a gas react?* Volume P8, Surface and Colloid Chemistry, counts the places before any reaction begins.
 - *And with a voltage in place of warmth?* Volume P7, Electrochemistry, moves the pass with an electrode.
 - *What if there are a hundred steps?* Volume P17 asks which networks can swing and which cannot.
 - *How does an enzyme do it?* Volumes B1 and B6 open the pocket.

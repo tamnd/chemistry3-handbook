@@ -23,10 +23,10 @@ readout:
 say:
   equal:
     en: "Equal amounts. This is no excess at all: the curve is of order two, and one constant for a line through its logarithm means nothing."
-    vi: "Hai lượng bằng nhau. Đây không phải là dư: đường cong có bậc hai, và một hằng số lấy từ đường thẳng qua logarit của nó không có nghĩa."
+    vi: "Hai lượng bằng nhau. Như thế không phải là lấy dư: đường cong có bậc hai, và một hằng số lấy từ đường thẳng qua logarit của nó không có nghĩa."
   small:
     en: "A small excess. B falls to {left} percent on the way, and the constant comes out {low} percent too small."
-    vi: "Dư ít. Trên đường đi B giảm còn {left} phần trăm, và hằng số đọc được nhỏ hơn {low} phần trăm."
+    vi: "Dư ít. Dọc đường B giảm còn {left} phần trăm, và hằng số đọc được nhỏ hơn giá trị đúng {low} phần trăm."
   ten:
     en: "To the eye the two curves are one. The constant is still {low} percent too small, and nothing in this run tells you so."
     vi: "Nhìn bằng mắt, hai đường là một. Hằng số vẫn nhỏ hơn {low} phần trăm, và không gì trong lần chạy này cho bạn biết điều đó."

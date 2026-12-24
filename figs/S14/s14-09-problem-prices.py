@@ -10,7 +10,7 @@ FOUR = (("A", CLCL, leave("chlorine")), ("B", NN, leave("nitrogen")), ("C", OH, 
 
 @figure("s14-09-problem-prices", size=(FULL, 3.1), kind="graph",
         alt="Two bars for each of four substances. The upper bar, on the upper scale from 0 to 10 eV, is one bond: A 2.5, B 9.8, C 4.8, D 4.3. The lower bar, on the lower "
-            "scale from 0 to 0.5 eV, is the price to leave the liquid: A 0.21, B 0.06, C 0.46, D 0.09.")
+            "scale from 0 to 0.5 eV, is the price to leave the liquid: A 0.21, B 0.06, C 0.46, D 0.08.")
 def prices(c):
     page(c, FULL, 3.1)
     x0, long = 1.3, 9.6
