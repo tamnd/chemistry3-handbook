@@ -108,7 +108,7 @@ Các con số do chúng tôi đặt ra. Ba cốc A dùng 2,012; 2,055 và 1,986 
 
 Các trung bình là 2,018 và 2,166, và tỉ số là 1,073. Vậy nước cốt có $0{,}0476 \times 1{,}073 = 0{,}0511$ g acid trong một gam, tức là 5,1 phần trăm.
 
-Các độ lệch chuẩn là 0,035 và 0,033, cả hai khoảng 1,6 phần trăm. Trung bình của ba lần có $1{,}6/\sqrt{3} = 0{,}9$ phần trăm. Hai trung bình như thế được chia cho nhau, nên các bình phương cộng lại: $\sqrt{0{,}9^2 + 0{,}9^2} = 1{,}3$ phần trăm. Kết quả là $5{,}11 \pm 0{,}07$ phần trăm, tính riêng cho độ tản mát.
+Các độ lệch chuẩn là 0,035 và 0,033, cả hai khoảng 1,6 phần trăm. Trung bình của ba lần có $1{,}6/\sqrt{3} = 0{,}9$ phần trăm. Hai trung bình như thế được chia cho nhau, nên các bình phương cộng lại: $\sqrt{0{,}9^2 + 0{,}9^2} = 1{,}3$ phần trăm. Kết quả là $5{,}11 \pm 0{,}07$ phần trăm, tính riêng cho độ phân tán.
 :::
 
 Trong nước cốt chanh tươi, một nhóm ở Wisconsin tìm thấy 1,44 g citric acid trong một ounce chất lỏng [@penniston2008]. Đó là 49 g trong một lít. Một lít nước cốt nặng hơn một kilôgam một chút, nên như vậy là gần 5 phần trăm theo khối lượng. (Chúng tôi chỉ đọc phần tóm tắt.)
@@ -122,10 +122,10 @@ Trong nước cốt chanh tươi, một nhóm ở Wisconsin tìm thấy 1,44 g c
 - *Màu vàng của nước cốt chanh.* Cái này chỉ có trong các cốc 4, 5 và 6. Nó làm màu xanh lam trông hơi ngả sang xanh lục. Nó ở lại.
 - *Các acid khác trong quả chanh.* Base đếm proton chứ không đếm tên. Malic acid được đếm như thể nó là citric acid. Cái này cũng ở lại, và một báo cáo trung thực ghi "acid, tính theo citric acid".
 
-**Độ tản mát có phải do con mắt không?** Các cốc 1, 2 và 3 là cùng một chất lỏng. Vậy độ tản mát của chúng là độ tản mát của điểm cuối và của việc cân. Nếu các cốc chanh tản mát cũng bằng thế thì quả chanh không thêm gì vào.
+**Độ phân tán có phải do con mắt không?** Các cốc 1, 2 và 3 là cùng một chất lỏng. Vậy độ phân tán của chúng là độ phân tán của điểm cuối và của việc cân. Nếu các cốc chanh tản mát cũng bằng thế thì quả chanh không thêm gì vào.
 
 **Thứ tự ấy để làm gì.** Các màu của bắp cải phai dần, và khí vẫn tiếp tục rời khỏi cốc 1. Với thứ tự 1, 4, 5, 2, 3, 6, cả hai loại cốc đều có cốc làm sớm và cốc làm muộn, nên một sự trôi chậm đụng đến cả hai loại như nhau.
 
 ## Thay đổi một điều {#sec:abt-lab-change}
 
-Hãy lấy một nửa lượng nước cốt chanh, khoảng 5,00 g, trong một cái cốc thứ bảy, và đưa nó đến màu của cốc 1. Cả hai khung an toàn cũng áp dụng cho cốc này. Bạn chờ đợi bao nhiêu gam W? Hãy tính trước khi bắt đầu. Kết quả cho một gam nước cốt phải giống như trước. Nếu nó thấp hơn hoặc cao hơn nhiều hơn độ tản mát của bạn, thì trong cốc có thứ gì đó không thuộc về nước cốt. Đó có thể là gì? Hãy nhìn lại danh sách ở trên: lượng hydrogencarbonate của nước trong cốc thứ bảy vẫn như cũ, còn acid thì chỉ có một nửa.
+Hãy lấy một nửa lượng nước cốt chanh, khoảng 5,00 g, trong một cái cốc thứ bảy, và đưa nó đến màu của cốc 1. Cả hai khung an toàn cũng áp dụng cho cốc này. Bạn chờ đợi bao nhiêu gam W? Hãy tính trước khi bắt đầu. Kết quả cho một gam nước cốt phải giống như trước. Nếu nó thấp hơn hoặc cao hơn nhiều hơn độ phân tán của bạn, thì trong cốc có thứ gì đó không thuộc về nước cốt. Đó có thể là gì? Hãy nhìn lại danh sách ở trên: lượng hydrogencarbonate của nước trong cốc thứ bảy vẫn như cũ, còn acid thì chỉ có một nửa.

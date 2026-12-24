@@ -29,7 +29,10 @@ def word_of(c):
     draw(c, 4, 8.4, yb, ())
     for x, y, back, letter, say in ((6.0, ya, True, "A", "add"), (12.3, ya, False, "L", "leave"), (6.35, yb, False, "", "a proton moves")):
         ink = "ink" if letter else TRAFFIC
-        molecules.reaction_arrow(c, (x, y), "<=>" if back else "->", 1.0)
+        if letter:
+            molecules.reaction_arrow(c, (x, y), "<=>" if back else "->", 1.0)
+        else:
+            c.path([(x, y), (x + 1.0, y)], arrow="->", color=TRAFFIC, width=0.7)
         if letter:
             move(c, letter, x + 0.5, y + 0.6)
         c.text((x + 0.5, y - 0.45), STRUT + say, color=ink)

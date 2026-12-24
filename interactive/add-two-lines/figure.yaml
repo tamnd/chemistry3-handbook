@@ -33,13 +33,13 @@ readout:
 say:
   up:
     en: "On the way to CO at 1 bar the sum is above zero. By this way no metal comes out."
-    vi: "Theo đường tạo ra CO ở 1 bar, tổng lớn hơn không. Đi đường này thì không thu được kim loại."
+    vi: "Theo đường tạo ra CO ở 1 bar, tổng lớn hơn 0. Đi đường này thì không thu được kim loại."
   near:
     en: "The sum is near zero, and K is near 1. A small change of the temperature decides."
-    vi: "Tổng gần bằng không và K gần bằng 1. Chỉ cần nhiệt độ thay đổi một chút là phản ứng đổi chiều."
+    vi: "Tổng gần bằng 0 và K gần bằng 1. Chỉ cần nhiệt độ thay đổi một chút là phản ứng đổi chiều."
   down:
     en: "The sum is below zero. By itself the oxide would not split. On the way to CO the metal can come out."
-    vi: "Tổng nhỏ hơn không. Riêng oxide thì không tự tách. Theo đường tạo ra CO thì kim loại có thể sinh ra."
+    vi: "Tổng nhỏ hơn 0. Riêng oxide thì không tự tách. Theo đường tạo ra CO thì kim loại có thể sinh ra."
 # By hand for tin at 1000 K: 367.3 - 399.8 = -32.5 kJ/mol, and 32.5 / (8.314 x 1000 x 2.303 / 1000) = 1.70, so K is 50.
 checks:
   - in: {ore: 2, T: 1000}

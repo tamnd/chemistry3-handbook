@@ -13,7 +13,7 @@ This page tells how a laboratory works. Silver nitrate burns skin and eyes, and 
 A curve in Chapter 5 went along an axis of pH, because the question was how much $\ce{H+}$ is left. Here the question is how much silver and how much chloride are left, so we take the same kind of number for them:
 $$ \mathrm{pAg} = -\lg \frac{[\ce{Ag+}]}{\unit{mol/L}}, \qquad \mathrm{pCl} = -\lg \frac{[\ce{Cl-}]}{\unit{mol/L}} . $$
 As long as solid silver chloride is there, the two numbers have a fixed sum. From $K_\mathrm{sp} = 1.8 \times 10^{-10}$ (@law:sto-ksp) it follows that
-$$ \mathrm{pAg} + \mathrm{pCl} = 9.74 . $$ {#eq:grv-sum}
+$$ \mathrm{pAg} + \mathrm{pCl} = \qty{9.74}{} . $$ {#eq:grv-sum}
 If one of them goes up, the other one goes down by the same amount.
 
 ::: example ex:grv-silver-curve (Four points of a silver curve)
@@ -56,11 +56,11 @@ Each solid begins when the product of its two concentrations reaches its own $K_
 A solution holds 0.0500 mol/L of iodide and 0.0500 mol/L of chloride. Silver comes in slowly. At which concentration of silver does each solid begin? How much iodide is still dissolved when the chloride begins? Leave out that the volume grows a little.
 
 Silver iodide begins at
-$$ [\ce{Ag+}] = \frac{8.5 \times 10^{-17}}{0.0500} = \qty{1.7e-15}{mol/L} $$
+$$ [\ce{Ag+}] = \frac{\qty{8.5}{} \times 10^{-17}}{\qty{0.0500}{}} = \qty{1.7e-15}{mol/L} $$
 and silver chloride at
-$$ [\ce{Ag+}] = \frac{1.8 \times 10^{-10}}{0.0500} = \qty{3.6e-9}{mol/L} . $$
+$$ [\ce{Ag+}] = \frac{\qty{1.8}{} \times 10^{-10}}{\qty{0.0500}{}} = \qty{3.6e-9}{mol/L} . $$
 At this second moment there is still solid silver iodide in the flask, so its product holds too:
-$$ [\ce{I-}] = \frac{8.5 \times 10^{-17}}{3.6 \times 10^{-9}} = \qty{2.4e-8}{mol/L} . $$
+$$ [\ce{I-}] = \frac{\qty{8.5}{} \times 10^{-17}}{\qty{3.6}{} \times 10^{-9}} = \qty{2.4e-8}{mol/L} . $$
 *Look back.* Of two million iodide ions one is left. The chloride waits until nearly all of the iodide is gone.
 :::
 

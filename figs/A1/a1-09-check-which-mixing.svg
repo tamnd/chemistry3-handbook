@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a1-09-check-which-mixing from figs/A1/a1-09-check-which-mixing.py, function recipes; fig:grv-check-mixing -->
-<metadata id="m3-figure">{"name": "a1-09-check-which-mixing", "source": "figs/A1/a1-09-check-which-mixing.py", "function": "recipes", "labels": ["fig:grv-check-mixing"], "sha256": "5d818ba9f85216c6440b1f02692eeb4321fa5d5f0f1a1696e990905a511d662d", "kind": "drawing", "alt": "A table with four rows: A: solutions of 0.01 mol/L, warm, the second one goes in in drops, stirred, filtered at once. B: solutions of 0.1 mol/L, cold, the second one goes in in one pour, filtered at once. C: solutions of 0.01 mol/L, warm, the second one goes in in drops, stirred, filtered after a night. D: solutions of 0.1 mol/L, cold, the second one goes in in drops, stirred, filtered at once."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-check-which-mixing", "source": "figs/A1/a1-09-check-which-mixing.py", "function": "recipes", "labels": ["fig:grv-check-mixing"], "sha256": "80ba72db59bfc03f676ab1141ad7f539c99491ee4247b244f10244e4d0148c80", "kind": "drawing", "alt": "A table with four rows: A: solutions of 0.01 mol/L, warm, the second one goes in in drops, stirred, filtered at once. B: solutions of 0.1 mol/L, cold, the second one goes in in one pour, filtered at once. C: solutions of 0.01 mol/L, warm, the second one goes in in drops, stirred, filtered after a night. D: solutions of 0.1 mol/L, cold, the second one goes in in drops, stirred, filtered at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
