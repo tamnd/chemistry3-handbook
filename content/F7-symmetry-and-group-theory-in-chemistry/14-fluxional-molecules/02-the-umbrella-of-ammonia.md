@@ -19,7 +19,7 @@ The nitrogen atom goes through the plane of the three hydrogen atoms. In the mid
 How hard is the way? In the middle all four atoms lie in one plane, and there the energy is highest. This height is 24.2 kJ/mol [@wikipediapyramidal2026], or about 2020 cm⁻¹ in the unit of Chapter 8. The strongest umbrella movement that ammonia does at rest is far below this (@fig:flx-valleys). You would expect that the molecule stays on its side for a long time.
 
 ::: figure fig:flx-valleys {fig=f7-14-curve-with-two-valleys width=1}
-The energy along the way of the nitrogen atom. The curve has two valleys and a hill between them. The lines are the lowest levels, computed for this curve.
+The energy along the way of the nitrogen atom. The curve has two valleys and a hill between them. The lines are the lowest levels, computed for this curve. The lower pair comes out 1.4 cm⁻¹ wide, and the measured one has 0.79 cm⁻¹: this simple curve is a model.
 :::
 
 It does not stay. Atoms are not only balls, they are waves too, and a wave does not end sharply where a hill begins. It reaches into the hill, gets weaker, and a little of it comes out on the other side. This is the tunnel effect. You met it at hydrogen peroxide (@sec:fbd-wobble). It works well here because the three hydrogen atoms, which do most of the moving, are light, and the hill is thin.
