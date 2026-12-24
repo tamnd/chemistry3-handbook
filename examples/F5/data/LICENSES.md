@@ -23,3 +23,4 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | `08-robertson.txt` | 8 | invented | the three steps of A, B and C of Table E of the plan of this volume; the constants are those of a known test for programs, and no reaction has them |
 | `08-swing.txt` | 8 | invented | three steps in which X and Y swing, for a problem; no fault |
 | `08-tanks.txt` | 8 | invented | three decays one after the other, for a problem; no fault |
+| `11-fifty-lines.txt` | 11 | invented | fifty molecules as SMILES, each with its name and the formula that it should have; one line has a digit without a partner, and one line has an atom too few |
