@@ -41,7 +41,7 @@ def sorting(c):
     say(c, 2.15, 0.85, ["solution of both together:", "the light is not turned"], color=GREY)
     for y0, m, words in ((2.95, 1, "to the right"), (0.05, -1, "to the left")):
         card(c, 6.1, y0, 10.0, y0 + 2.35, HANDS[m], 0.95)
-        heap(c, 8.05, y0 + 0.65, [m] * 8, 1.4)
+        heap(c, 8.05, y0 + 0.65, [m] * MIXED.count(m), 1.4)
         arrow(c, (4.4, 2.9), (6.0, y0 + 1.2), INK)
         arrow(c, (10.1, y0 + 1.2), (10.75, y0 + 1.2), INK)
         dial(c, 11.7, y0 + 1.45, m)

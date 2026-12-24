@@ -13,7 +13,7 @@ Which shape gives as many forms as the shelf has bottles? You build a carbon ato
 You need about 50 minutes, three sheets of thick paper of the size A4, scissors with round ends, a ruler, clear tape, and pens in four colours: red, blue, yellow and green. Two people can share the folding.
 
 ::: safety
-- **Scissors:** use scissors with round ends, cut away from your hand, and lay them down closed. An adult cuts the paper for a child who cannot do it safely.
+- **Scissors:** use scissors with round ends, cut away from your hand, and lay them down closed. A child cuts only beside an adult.
 - **Small children:** no child under six is in the room, because small pieces of paper and tape can go into a mouth.
 - **Eyes:** you need no safety glasses for this lab, because there is no liquid and nothing that breaks. Keep the points of scissors and pencils away from faces.
 - **Throw away:** the paper goes to the waste paper.

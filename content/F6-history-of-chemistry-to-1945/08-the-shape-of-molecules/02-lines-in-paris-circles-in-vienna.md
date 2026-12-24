@@ -34,7 +34,7 @@ The same acid on two scales. The mass of oxygen is the same, and only the size o
 
 Who was first? In this story the days count, so let us put them on a line (@fig:smo-spring).
 
-Early in 1858 Couper gives his paper to Adolphe Wurtz, in whose laboratory he works, and asks him to have it read before the Academy of Sciences in Paris. Wurtz is not a member himself, and he needs a member for it. He lets it lie [@dsbcouper]. On 19 May a paper by August Kekulé, who works in Germany, is ready, and it appears soon after. It says that carbon holds four and that carbon atoms can hold each other. On 14 June the paper of Couper is at last read to the Academy, by Jean-Baptiste Dumas. In August the long version appears in English and in French.
+Early in 1858 Couper gives his paper to Adolphe Wurtz, in whose laboratory he works, and asks him to have it read before the Academy of Sciences in Paris. Wurtz is not a member himself, and he needs a member for it. He lets it lie [@dsbcouper]. In May comes a paper by August Kekulé, who works in Germany. One source gives it the date of 19 May [@dsbcouper], and another says that it was in print in May [@wikipediacouper2026]. It says that carbon holds four and that carbon atoms can hold each other. On 14 June the paper of Couper is at last read to the Academy, by Jean-Baptiste Dumas. In August the long version appears in English and in French.
 
 ::: figure fig:smo-spring {fig=f6-08-spring-of-1858 width=1}
 Spring and summer of 1858. The day on which Couper gave his paper away is not known to us. The page only says "early in 1858", and so the bar begins with grey dashes.
