@@ -122,7 +122,7 @@ For @exr:exh-three-amines. The molecular ions after the bath. Computed for this 
 ## Three stars
 
 ::: exercise exr:exh-too-hot {level=3 kind=data}
-Here is the whole hill of *N*,*N*-dimethylmethanamide in one problem. Use the six values of @tbl:exh-dmf-rates [@rabinovitz1969]. @fig:exh-too-hot shows computed sheets for five of them.
+Here is the whole hill of *N*,*N*-dimethylmethanamide in one problem. Use the six values of the table in @sec:exh-height [@rabinovitz1969]. @fig:exh-too-hot shows computed sheets for five of them.
 
 1. Compute $\Delta G^\ddagger$ for 80 and for 128 °C.
 2. Compute $1/T$ and $\ln k$ for all six, and draw them on paper. What does a straight line tell you?

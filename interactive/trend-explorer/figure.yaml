@@ -4,7 +4,7 @@
 # electronegativities on the scale of Pauling. The still picture is figs/P1/p1-08-trend-explorer.py.
 inputs:
   - key: p
-    label: {en: "Property (1 radius, 2 effective charge, 3 ionization energy, 4 electron affinity, 5 electronegativity)", vi: "Tính chất (1 bán kính, 2 điện tích hiệu dụng, 3 năng lượng ion hóa, 4 ái lực electron, 5 độ âm điện)"}
+    label: {en: "Property (1 radius, 2 effective charge, 3 ionization energy, 4 electron affinity, 5 electronegativity)", vi: "Tính chất (1 bán kính, 2 điện tích hiệu dụng, 3 năng lượng ion hoá, 4 ái lực electron, 5 độ âm điện)"}
     min: 1
     max: 5
     step: 1
@@ -31,7 +31,7 @@ say:
     vi: "Đi xuống một nhóm, điện tích này tăng chậm hoặc không tăng. Lớp electron rộng ra, và điều đó quyết định."
   few:
     en: "Helium, neon and argon have no value on this scale, because it is made from bonds."
-    vi: "Heli, neon và argon không có giá trị trên thang này, vì thang được lập từ các liên kết."
+    vi: "Helium, neon và argon không có giá trị trên thang này, vì thang được lập từ các liên kết."
 # By hand: Al 5.986 < Mg 7.646 and S 10.360 < P 10.487; O 13.618 < N; Cl 3.613 > F 3.401; Ga 1.81 > Al 1.61.
 checks:
   - in: {p: 3, w: 2}

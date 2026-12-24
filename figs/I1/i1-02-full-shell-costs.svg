@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="189.61pt" viewBox="0 0 339.92 189.61">
 <!-- figure i1-02-full-shell-costs from figs/I1/i1-02-the-salt-that-is-not-there.py, function full_shell_costs; fig:cyc-full-shell-costs -->
-<metadata id="m3-figure">{"name": "i1-02-full-shell-costs", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "full_shell_costs", "labels": ["fig:cyc-full-shell-costs"], "sha256": "d78f33a89a13307eb3f9e4acb442e3fb30530067c731b6ea85209dbfa77bfb87", "kind": "energy-profile", "alt": "Left, crossed out: a magnesium atom rolls down by itself to an ion with a full shell. Right, to scale: the ion with its two electrons gone lies 2201 kJ/mol above the atom. Only with two chloride ions does it go down again, by 2524 kJ/mol, into the crystal."}</metadata>
+<metadata id="m3-figure">{"name": "i1-02-full-shell-costs", "source": "figs/I1/i1-02-the-salt-that-is-not-there.py", "function": "full_shell_costs", "labels": ["fig:cyc-full-shell-costs"], "sha256": "59b3cbaa091e1954d81402967fb869e1ee2c39029fd1d7b2e1e77e421f7fb2f2", "kind": "energy-profile", "alt": "Left, crossed out: a magnesium atom rolls down by itself to an ion with a full shell. Right, to scale: the ion with its two electrons gone lies 2201 kJ/mol above the atom. Only with two chloride ions does it go down again, by 2524 kJ/mol, into the crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

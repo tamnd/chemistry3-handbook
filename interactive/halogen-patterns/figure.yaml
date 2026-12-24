@@ -27,21 +27,21 @@ readout:
     unit: "%"
     digits: 1
   - key: bars
-    label: {en: "Number of bars", vi: "Số vạch"}
+    label: {en: "Number of bars", vi: "Số cột"}
     digits: 0
 say:
   empty:
     en: "No halogen atom, and one bar. Add an atom and watch the bar split."
-    vi: "Không có nguyên tử halogen nào, và chỉ có một vạch. Hãy thêm một nguyên tử và xem vạch tách ra."
+    vi: "Không có nguyên tử halogen nào, và chỉ có một cột. Hãy thêm một nguyên tử và xem cột tách ra."
   chlorine:
     en: "Only chlorine. The light weight is three times as common as the heavy one, so the first bars are the tall ones. With four atoms the second bar passes the first."
-    vi: "Chỉ có chlorine. Loại nhẹ nhiều gấp ba loại nặng, nên các vạch đầu là các vạch cao. Với bốn nguyên tử, vạch thứ hai vượt vạch thứ nhất."
+    vi: "Chỉ có chlorine. Loại nhẹ nhiều gấp ba loại nặng, nên các cột đầu là các cột cao. Với bốn nguyên tử, cột thứ hai vượt cột thứ nhất."
   bromine:
     en: "Only bromine. Both weights are nearly equally common, so the left half and the right half of the pattern are nearly the same."
-    vi: "Chỉ có bromine. Hai loại nặng và nhẹ nhiều gần bằng nhau, nên nửa trái và nửa phải của dãy vạch gần như giống nhau."
+    vi: "Chỉ có bromine. Hai loại nặng và nhẹ nhiều gần bằng nhau, nên nửa trái và nửa phải của cụm pic gần như giống nhau."
   mixed:
     en: "Both halogens. The bars stand two units apart as before, and chlorine pulls the pattern to the light side."
-    vi: "Có cả hai halogen. Các vạch vẫn cách nhau hai đơn vị, và chlorine kéo dãy vạch về phía nhẹ."
+    vi: "Có cả hai halogen. Các cột vẫn cách nhau hai đơn vị, và chlorine kéo cụm pic về phía nhẹ."
 checks:
   - in: {cl: 0, br: 0}
     out: {m0: 100, m2: 0, m4: 0, bars: 1, say: empty}

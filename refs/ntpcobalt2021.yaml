@@ -1,0 +1,11 @@
+key: ntpcobalt2021
+type: report
+title: "Report on Carcinogens, Fifteenth Edition: Cobalt-Related Exposures"
+publisher: National Toxicology Program, U.S. Department of Health and Human Services
+year: 2021
+url: https://ntp.niehs.nih.gov/ntp/roc/content/profiles/cobalt.pdf
+accessed: 2026-12-24
+open: true
+note: "The profile was read. Cobalt and cobalt compounds that release cobalt ions in the body are listed as reasonably anticipated to be human carcinogens; the class was first listed in the Fourteenth Report of 2016."
+uses:
+  I2/01: "The hazard line of the page with the four salts, and of the notes."
