@@ -69,7 +69,7 @@ Có. Xếp từ dưới lên, mỗi số là một giới hạn trên cho mức 
 :::
 
 ::: figure fig:gue-next-levels {fig=q1-07-next-levels width=1}
-Mọi năng lượng của ma trận cho cái hộp có bậc, với 1, 2, 3, 4 và 6 viên gạch, phần thấp hơn $20\,E_1$. Các đường nét đứt là các mức đúng. Trong mỗi cột, các mức đứng trên đường nét đứt hoặc ngay tại đó, theo đúng thứ tự.
+Mọi năng lượng của ma trận cho cái hộp có bậc, với 1, 2, 3, 4 và 6 viên gạch, phần thấp hơn $20\,E_1$. Các đường nét đứt là các mức đúng. Trong mỗi cột, các mức đều nằm ngay tại đường nét đứt hoặc cao hơn, theo đúng thứ tự.
 :::
 
 Một giới hạn trên chưa chắc đã là một giới hạn tốt. Bốn hình chuông của hydrogen đã được chỉnh cho trạng thái thấp nhất. Năng lượng thứ hai của chúng là +0,11 $E_\mathrm{h}$, còn mức đúng tiếp theo thuộc loại này nằm ở −0,125. Đó là một giới hạn đúng, và vô dụng. Nếu bạn muốn một trạng thái kích thích, bạn phải đưa cho ma trận những viên gạch trông giống nó.

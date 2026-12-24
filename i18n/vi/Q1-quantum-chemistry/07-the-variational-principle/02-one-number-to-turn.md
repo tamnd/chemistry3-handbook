@@ -68,7 +68,7 @@ Hình chuông tốt nhất và hàm đúng của hydrogen, cả hai đã chuẩn
 
 *Ở rất xa*, mật độ đúng giảm đi cùng một số lần sau mỗi bohr. Hình chuông thì giảm mỗi lúc một nhanh. Ở 4 bohr, nó có 8 phần trăm mật độ đúng, và ở 6 bohr thì gần như không còn gì.
 
-*Ở giữa*, hình chuông phải đặt vào những gì nó đã bỏ sót ở hai đầu. Vì vậy ở 2 bohr nó thừa một phần ba.
+*Ở giữa*, hình chuông phải nhét vào đây những gì nó đã bỏ sót ở hai đầu. Vì vậy ở 2 bohr nó thừa một phần ba.
 
 Vặn núm thế nào cũng không chữa được chỗ này. Hình chuông có bề rộng khác thì vẫn là hình chuông. Cái núm tìm ra thành viên tốt nhất của họ, và trong họ không có thành viên nào có đỉnh nhọn.
 
@@ -113,7 +113,7 @@ Hydrogen từ một, hai, ba và bốn hình chuông. Bên trái: các hàm ở 
 
 Mỗi hình chuông mới lấy đi khoảng bốn phần năm sai số còn lại. Với bốn hình chuông, năng lượng chỉ còn cách 0,02 eV. Trong @fig:gue-three-ways, hàm cũng bò dần lên phía đỉnh nhọn, nhưng nó thong thả. Cột cuối của bảng chậm hơn năng lượng nhiều, và ta sẽ trở lại chuyện này ở @sec:gue-what-energy-hides.
 
-Nhưng hãy xem máy tính đã phải làm gì. Với bốn hình chuông, nó vặn bảy cái núm cùng một lúc: bốn bề rộng và ba tỉ số của các độ cao. Các bề rộng khó vặn, vì chúng nằm trong số mũ. Các độ cao thì dễ, và bạn sẽ thấy rằng chúng chẳng cần vặn chút nào. Với chúng có một con đường thẳng.
+Nhưng hãy xem máy tính đã phải làm gì. Với bốn hình chuông, nó vặn bảy cái núm cùng một lúc: bốn bề rộng và ba tỉ số của các độ cao. Các bề rộng khó vặn, vì chúng nằm trong số mũ. Các độ cao thì dễ, và bạn sẽ thấy rằng chúng chẳng cần vặn chút nào. Với chúng có một cách làm trực tiếp.
 
 ::: check chk:gue-knob
 1. Có người dùng một hình chuông với $g$ = 1 cho hydrogen. Hãy tính cả hai khoản và tổng. Khoản nào trong hai khoản quá lớn?
