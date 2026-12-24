@@ -7,7 +7,7 @@ $R = 8.3145$ J/(K mol). The other constants of nature are in the front of the vo
 ::: exercise exr:lef-row-of-three {level=1 kind=derivation}
 **Count it first.** Three water molecules stand in a row: A, B and C. A and B share one line, and so do B and C. The other lines end in the air, and their hydrogen atoms may be near or far.
 
-*(a)* How many ways has A alone?
+*(a)* How many ways has A before B and C are there?
 
 *(b)* A is set. In how many ways can B be put in? Treat both cases for the line between them.
 
@@ -59,7 +59,7 @@ A molecule has the form of a tetrahedron with four arms. Three of them are alike
 
 *(c)* Suppose that the fourth arm sits in the best direction with the share $p$, and in each of the other three with the share $(1-p)/3$. Show that $p = 0.5$ gives about 10.3 J/(K mol).
 
-*(d)* Why can you not say from the gap alone that (c) is the right picture?
+*(d)* Why can you not say from the gap by itself that (c) is the right picture?
 :::
 
 ::: exercise exr:lef-other-heat {level=2 kind=data}
@@ -135,7 +135,7 @@ Take the sheet of the lab with four points and eight lines A to H (@fig:lef-lab-
 :::
 
 ::: exercise exr:lef-count-as-mean {level=3 kind=derivation}
-The short count as a mean over all settings. By the first rule alone, a sheet with $N$ points has $2^{2N}$ settings. Take one of them by chance.
+The short count as a mean over all settings. By the first rule, a sheet with $N$ points has $2^{2N}$ settings. Take one of them by chance.
 
 *(a)* Show that the chance for one given point to be good is exactly 3/8.
 
@@ -179,5 +179,5 @@ Ice with a trace of potassium hydroxide is kept in the cold for a long time and 
 
 *(c)* How much entropy did this sample still keep near 0 K? How many ways is this for each molecule?
 
-*(d)* The authors say that a part of the ice did not find its order, because it finds the way only very slowly. What would you do with the sample to test this?
+*(d)* The authors say that a part of the ice did not find its order, because it finds the way only slowly. What would you do with the sample to test this?
 :::

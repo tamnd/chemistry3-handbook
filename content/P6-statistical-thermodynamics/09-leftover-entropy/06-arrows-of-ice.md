@@ -6,7 +6,7 @@ Eighteen ways of 256 are good. Can you find them all by hand? And do they turn u
 
 **Not yet tested by a person.** A program has done the throws and the count.
 
-::: lab lab:lef-arrows-of-ice (Eighteen ways to be ice) {kind=home kit=kitchen materials="paper 1 piece"}
+::: lab lab:lef-arrows-of-ice (Eighteen ways to be ice) {kind=home kit=kitchen materials="paper 1 piece, coin 1 piece"}
 
 You need one sheet of paper, a pencil with an eraser, and one coin.
 

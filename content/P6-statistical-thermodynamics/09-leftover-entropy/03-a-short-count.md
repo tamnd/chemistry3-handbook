@@ -38,7 +38,7 @@ $$ S_0 = R\ln\tfrac32 = \qty{3.37}{J/(K mol)}. $$
 The short count in three steps. Two lines belong to each molecule, and each line has two places: four settings for each molecule. Of these, six of sixteen pass at each oxygen atom.
 :::
 
-Follow the steps in @fig:lef-step-by-step. A molecule has four lines, but it shares each of them with a neighbour. So a crystal of $N$ molecules has $2N$ lines, and by the first rule alone it has $2^{2N}$ settings, *four for each molecule*. Now comes the second rule. At one oxygen atom three of eight settings are good. If the atoms did not know of each other, the share of good settings in the whole crystal would be $3/8$ to the power $N$. And $4\times\tfrac38 = \tfrac32$.
+Follow the steps in @fig:lef-step-by-step. A molecule has four lines, but it shares each of them with a neighbour. So a crystal of $N$ molecules has $2N$ lines, and by the first rule it has $2^{2N}$ settings, *four for each molecule*. Now comes the second rule. At one oxygen atom three of eight settings are good. If the atoms did not know of each other, the share of good settings in the whole crystal would be $3/8$ to the power $N$. And $4\times\tfrac38 = \tfrac32$.
 
 The ways of a crystal *multiply*. One and a half ways for each molecule sounds little. For a snow crystal of $10^{18}$ molecules, which weighs 0.03 mg, it means a number with $1.8\times10^{17}$ digits.
 

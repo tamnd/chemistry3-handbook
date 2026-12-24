@@ -7,7 +7,7 @@ Two sentences that sound right. Answer each question before you read on.
 ::: misconception mis:lef-all-zero (At 0 K each crystal has entropy zero)
 The third law says that the entropy is zero at 0 K. So is it zero for each crystal?
 
-No. The law speaks of a sample that ends with *one* way (@law:lef-third-law). Ice ends with $1.5^N$ ways, and carbon monoxide with nearly as many as it could have. They are cold, they are solid, and nothing moves there. But "nothing moves" and "only one way" are two different things. @fig:lef-error-zero shows both. We found no study about this one.
+No. The law speaks of a sample that ends with *one* way (@law:lef-third-law). Ice ends with $1.5^N$ ways, and carbon monoxide with nearly as many as it could have. They are cold, they are solid, and nothing moves there. But "nothing moves" and "only one way" are two different things. @fig:lef-error-zero shows both, and @sec:lef-third-law has the reason. We found no study about this one.
 :::
 
 ::: figure fig:lef-error-zero {fig=p6-09-error-all-crystals-are-zero width=1}

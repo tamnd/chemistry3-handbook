@@ -92,13 +92,13 @@ The line between the first and the second molecule of the upper row has two hydr
 
 *(c)* One arrow in and one out at each point means that all arrows run the same way round. This makes 2 good settings, for a ring of any length. For each point it is $2^{1/N}$, and this goes to 1 for a long ring. It agrees.
 
-*(d)* $152^{1/4} = 3.51$, and the short count has 2.5. With joined edges four points of this net are so close together that each pair is joined by two lines. So there are very many short rings, and there the short count is at its worst. A large net would come much closer.
+*(d)* $152^{1/4} = 3.51$, and the short count has 2.5. With joined edges four points of this net are so close together that each pair is joined by two lines. So there is a crowd of short rings, and there the short count is at its worst. A large net would come much closer.
 :::
 
 ::: solution exr:lef-mixed-salt
 *(a)* $-R\left[0.3\ln0.3 + 0.7\ln0.7\right] = 5.08$ J/(K mol).
 
-*(b)* 1.12 J/(K mol). This is more than a fifth of (a). The first few strangers have very many places to choose from, so each of them brings much entropy.
+*(b)* 1.12 J/(K mol). This is more than a fifth of (a). The first few strangers have nearly the whole crystal to choose from, so each of them brings much entropy.
 
 *(c)* Zero, or nearly so: one pattern is one way. The composition is the same. The leftover entropy belongs to the *history* of a crystal and not to its formula.
 :::

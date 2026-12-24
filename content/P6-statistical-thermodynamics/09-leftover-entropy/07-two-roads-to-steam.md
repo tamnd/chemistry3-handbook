@@ -46,4 +46,4 @@ Table: The two accounts at six temperatures, all entropies in J/(K mol). A progr
 
 **What does not fit.** The gap shrinks a little, always in the same direction. That is no scatter. @eq:ice-cc takes steam for an ideal gas, and in warm, denser steam the molecules pull at each other. So the formula gives a heat that is slightly too large, and the fault grows with the pressure. At 55 °C it is about 0.2 kJ/mol. Chapter 10 has the reason.
 
-**Be honest with it.** With these six rows alone you could not shut out a fault of 2 % in all six heats. It would move all gaps by nearly the same amount. The heaters shut it out. One set of data seldom closes a case. Two that were made in different ways can.
+**Be honest with it.** With only these six rows you could not shut out a fault of 2 % in all six heats. It would move all gaps by nearly the same amount. The heaters shut it out. One set of data seldom closes a case. Two that were made in different ways can.

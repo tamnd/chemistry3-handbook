@@ -224,3 +224,8 @@
   dim: 1
   unit: 1
   home: P6/01-why-do-big-numbers-behave
+- symbol: w
+  name: ways for each molecule of a crystal
+  dim: 1
+  unit: 1
+  home: P6/09-leftover-entropy

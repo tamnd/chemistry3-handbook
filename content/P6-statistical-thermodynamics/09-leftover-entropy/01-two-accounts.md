@@ -32,7 +32,7 @@ Look at the lower left corner of @fig:lef-stairs. The account begins there with 
 
 ## The account from the molecule {#sec:lef-molecule}
 
-The other account needs no heater. You did it in Chapter 5 with the mass of the molecule and the constants of its spectrum.
+The other account needs no heater. You did it in Chapter 5, with a [[partition-function|partition function]] for each kind of motion. It took only the mass of the molecule and the constants of its spectrum.
 
 ::: example ex:lef-account-from-the-molecule (From the spectrum to steam)
 The molecules of steam fly, turn and shake (@ex:stp-water). At 25 °C and 1 bar:
@@ -54,7 +54,7 @@ Tables that take more care with the stretched molecule have 188.83 [@janaf1998].
 Now be hard on the accounts. Suppose that just one line is wrong, and that this closes the gap. How wrong must it be?
 
 ::: figure fig:lef-which-line {fig=p6-09-which-line-could-hide-it width=1}
-By how many percent each measured number must be off, if it alone closes the gap of 3.27 J/(K mol). For the pressure the number is the change of the pressure itself.
+By how many percent each measured number must be off, if it closes by itself the gap of 3.27 J/(K mol). For the pressure the number is the change of the pressure itself.
 :::
 
 @fig:lef-which-line gives the answers. The heat capacities of ice would all have to be 9 % too low. The heat of melting would have to be 15 % too low, and the heat capacity of water 50 %. The pressure of the steam would have to be 4.70 kPa and not 3.17. Such faults do not hide for ninety years.

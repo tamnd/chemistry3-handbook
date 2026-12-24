@@ -9,7 +9,7 @@ Two accounts leave a gap, two rules leave a choice, and the count of the choices
 :::
 
 - *A gap.* Heats bring 185.4 J/(K mol) into steam, and its spectrum gives 188.7 (@ex:lef-account-from-heats, @ex:lef-account-from-the-molecule). No single line of the first account can hide 3.3 (@sec:lef-which-line).
-- *Two rules.* In ice there is one hydrogen atom on each line and two near each oxygen atom (@def:lef-ice-rules). One molecule alone has six ways.
+- *Two rules.* In ice there is one hydrogen atom on each line and two near each oxygen atom (@def:lef-ice-rules). One molecule by itself has six ways.
 - *A short count.* Four settings for each molecule, and three of eight are good: $W \approx 1.5^N$, or 3.37 J/(K mol) (@law:lef-pauling). It cheats where lines close to rings (@sec:lef-cheat).
 - *A full count.* The smallest flat sheet has 18 good ways of 256. Larger ones go from 2.06 ways for each molecule down towards 1.5396 (@law:lef-flat-ice). For flat ice the short count is 2.6 % too low, and for real ice about 0.5 %.
 - *Others.* A crystal remembers when the wrong way costs little and the hill between the ways is high (@sec:lef-two-ends). Two ways to lie give 5.76 J/(K mol) at most.
