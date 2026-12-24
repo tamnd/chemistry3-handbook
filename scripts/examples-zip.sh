@@ -21,7 +21,7 @@ pack() { # commit, zip file
   data="$(folders "$1")"
   # shellcheck disable=SC2086 # one word for each folder
   git archive --format=zip --prefix="$name/" \
-    --add-virtual-file="README.md:$(git show "$1:examples/README.md")" \
+    --add-virtual-file="$name/README.md:$(git show "$1:examples/README.md")" \
     -o "$2" "$1" LICENSE LICENSE-CODE examples ':(exclude)examples/README.md' $data
 }
 
