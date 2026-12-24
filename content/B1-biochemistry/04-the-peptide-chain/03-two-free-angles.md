@@ -63,7 +63,7 @@ Which pairs of angles fit. *Left:* a residue with a carbon as its side chain. *R
 
 For a residue with a side chain 31 % of all pairs fit, and with the usual limits it is only 12 %. The windows are where the two cards turn their edges away from each other *and* from the side chain. It is a map of a country in which most of the land is under water.
 
-A graph of φ against ψ is called a **Ramachandran plot**. Its left edge and its right edge are the same line, since $-180°$ and $+180°$ are the same angle. The upper and the lower edge are also one line. So a window at the upper left can go on at the lower left.
+A graph of φ against ψ is called a **Ramachandran plot** [@wikipediaramachandran2026]. Its left edge and its right edge are the same line, since $-180°$ and $+180°$ are the same angle. The upper and the lower edge are also one line. So a window at the upper left can go on at the lower left.
 
 ## The measured angles {#sec:pep-measured}
 
