@@ -1,0 +1,49 @@
+# O2, chapter 5. The ladder of acyl compounds as a direction. The numbers are the pKa of the acid of each group, rounded as in the table of Section "The one who
+# has to go": HCl -7, a carboxylic acid 5, a thiol 10.6, an alcohol 16, ammonia 35, water 14. R is any chain. No reagent and no named substance: the figure is no
+# plan for a synthesis. The still picture is figs/O2/o2-05-acyl-stairs.py.
+inputs:
+  - key: from
+    label: {en: "Start: 1 acid chloride, 2 anhydride, 3 thioester, 4 ester, 5 amide", vi: "Bắt đầu: 1 acid chloride, 2 anhydride, 3 thioester, 4 ester, 5 amide"}
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: to
+    label: {en: "End: 1 to 5 as above, 6 carboxylate", vi: "Kết thúc: 1 đến 5 như trên, 6 carboxylate"}
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+readout:
+  - key: old
+    label: {en: "Number of the old group", vi: "Số của nhóm cũ"}
+    digits: 1
+  - key: next
+    label: {en: "Number of the new group", vi: "Số của nhóm mới"}
+    digits: 1
+say:
+  down:
+    en: "Down. The old group has the lower number, so it leaves more easily, and the new one stays."
+    vi: "Đi xuống. Nhóm cũ có số nhỏ hơn nên dễ rời đi hơn, và nhóm mới ở lại."
+  up:
+    en: "Up. The new group has the lower number. It goes out again, and you have the start back."
+    vi: "Đi lên. Nhóm mới có số nhỏ hơn. Nó lại rời đi, và bạn quay về chất ban đầu."
+  same:
+    en: "The same step. Here the two numbers do not decide, and you need an equilibrium constant."
+    vi: "Cùng một bậc. Ở đây hai con số không quyết định được, và bạn cần một hằng số cân bằng."
+  caught:
+    en: "A surprise: the new OH has the lower number, and most middles turn back. But each acid that forms gives its proton to the base and does not return. So it goes down all the same."
+    vi: "Một bất ngờ: nhóm OH mới có số nhỏ hơn, và phần lớn trạng thái giữa quay lại. Nhưng mỗi phân tử acid tạo ra đều cho base proton của nó và không trở lại. Vì vậy phản ứng vẫn đi xuống."
+# By hand: from the thioester (10.6) to the ester (16) the old number is lower, so the old group leaves. From the ester (16) to the acid chloride (-7) the
+# new one is lower. From the ester (16) to the carboxylate the partner is OH (14).
+checks:
+  - in: {from: 3, to: 4}
+    out: {old: 10.6, next: 16, say: down}
+  - in: {from: 4, to: 1}
+    out: {old: 16, next: -7, say: up}
+  - in: {from: 4, to: 6}
+    out: {old: 16, next: 14, say: caught}
+  - in: {from: 1, to: 6}
+    out: {old: -7, next: 14, say: down}
+  - in: {from: 5, to: 5}
+    out: {old: 35, next: 35, say: same}
