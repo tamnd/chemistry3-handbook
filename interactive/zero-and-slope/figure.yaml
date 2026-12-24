@@ -9,7 +9,7 @@ inputs:
     step: 0.1
     start: 4
   - key: shift
-    label: {en: "The zero has moved by, mV", vi: "Điểm không đã lệch, mV"}
+    label: {en: "The zero has moved by, mV", vi: "Điểm 0 đã dời đi, mV"}
     min: -30
     max: 30
     step: 1
@@ -21,14 +21,14 @@ inputs:
     step: 1
     start: 100
   - key: again
-    label: {en: "Both buffers measured again (0 no, 1 yes)", vi: "Đo lại hai dung dịch đệm (0 không, 1 có)"}
+    label: {en: "Both buffers measured again (0 no, 1 yes)", vi: "Đo lại hai dung dịch đệm (0: không, 1: có)"}
     min: 0
     max: 1
     step: 1
     start: 0
 readout:
   - key: volts
-    label: {en: "Voltage of the stick", vi: "Điện áp của điện cực"}
+    label: {en: "Voltage of the stick", vi: "Điện áp của cái que"}
     unit: "mV"
     digits: 1
   - key: shown
@@ -36,29 +36,29 @@ readout:
     unit: ""
     digits: 2
   - key: error
-    label: {en: "Error of the pH", vi: "Sai số của pH"}
+    label: {en: "Error of the pH", vi: "Sai lệch của pH"}
     unit: ""
     digits: 2
   - key: factor
-    label: {en: "Acid shown, times the true one", vi: "Acid máy hiện, so với giá trị thật"}
+    label: {en: "Acid shown, times the true one", vi: "Lượng acid máy hiện, gấp mấy lần lượng thật"}
     unit: ""
     digits: 2
 say:
   right:
     en: "The stick is as it was on the first day. The meter is right."
-    vi: "Điện cực vẫn như ngày đầu. Máy đo đúng."
+    vi: "Cái que vẫn như ngày đầu. Máy đo đúng."
   zero:
     en: "Only the zero has moved. The meter is wrong by the same amount at each pH."
-    vi: "Chỉ điểm không bị lệch. Máy đo sai một lượng như nhau ở mọi pH."
+    vi: "Chỉ có điểm 0 dời đi. Máy đo sai một lượng như nhau ở mọi pH."
   flat:
     en: "Only the slope has changed. The meter is right at 6.86, and the error grows with the distance from there."
-    vi: "Chỉ độ dốc thay đổi. Máy đo đúng ở 6,86, và càng xa điểm đó sai số càng lớn."
+    vi: "Chỉ có độ dốc thay đổi. Máy đo đúng ở 6,86, và càng xa chỗ đó thì sai lệch càng lớn."
   both:
     en: "Zero and slope have both changed. Somewhere the two errors cancel, and there a check with one buffer would find nothing."
-    vi: "Cả điểm không lẫn độ dốc đều thay đổi. Ở một chỗ nào đó hai sai số triệt tiêu nhau, và nếu chỉ kiểm bằng một dung dịch đệm tại đó thì không thấy gì sai."
+    vi: "Cả điểm 0 lẫn độ dốc đều thay đổi. Ở một chỗ nào đó hai sai lệch bù cho nhau, và ai kiểm tra chỉ với một dung dịch đệm ở chỗ ấy thì không thấy gì sai."
   again:
     en: "The meter has met both buffers again and has the line of today. An old stick gives the right pH, too."
-    vi: "Máy đo đã gặp lại hai dung dịch đệm và có đường thẳng của hôm nay. Điện cực già vẫn cho pH đúng."
+    vi: "Máy đo đã gặp lại hai dung dịch đệm và có đường thẳng của hôm nay. Một cái que già vẫn cho pH đúng."
 checks:
   - in: {ph: 4, shift: 0, slope: 100, again: 0}
     out: {volts: 172.59560000000002, shown: 4.0, error: 0.0, factor: 1.0, say: right}

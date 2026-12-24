@@ -1,0 +1,40 @@
+title: "Michaelis-Menten Kinetics"
+budget: 44
+concepts: [michaelis-constant, turnover-number]
+figures:
+  - b1-08-opening-five-runs
+  - b1-08-three-views-invertase
+  - b1-08-seats-and-queue
+  - b1-08-scheme-of-four
+  - b1-08-field-saturation-curve
+  - b1-08-straight-start-flat-end
+  - b1-08-slide-the-substrate
+  - b1-08-check-read-multiple
+  - b1-08-start-of-a-run
+  - b1-08-first-guess
+  - b1-08-straight-line-plot
+  - b1-08-runs-bend-early
+  - b1-08-products-in-the-pocket
+  - b1-08-slide-the-products
+  - b1-08-fit-with-products
+  - b1-08-slide-the-fit
+  - b1-08-valley-of-the-fit
+  - b1-08-check-which-fit
+  - b1-08-acts-in-a-second
+  - b1-08-speed-limit
+  - b1-08-two-substrates-one-seat
+  - b1-08-check-better-enzyme
+  - b1-08-dose-and-response
+  - b1-08-four-ways-to-fail
+  - b1-08-slow-start
+  - b1-08-dying-enzyme
+  - b1-08-check-which-failure
+  - b1-08-lab-tray-of-discs
+  - b1-08-lab-discs-curve
+  - b1-08-error-km-is-binding
+  - b1-08-problem-twice-the-enzyme
+  - b1-08-problem-beet-juice
+  - b1-08-summary-two-numbers
+sims: []
+data: [michaelis-menten-1913]
+sources: []

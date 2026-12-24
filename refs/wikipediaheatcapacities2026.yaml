@@ -1,0 +1,11 @@
+key: wikipediaheatcapacities2026
+type: web
+title: "Heat capacities of the elements (data page)"
+publisher: "Wikipedia, the free encyclopedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Heat_capacities_of_the_elements_(data_page)
+accessed: 2026-12-24
+open: true
+note: "We read the lines of the 13 substances of 1819 and those of beryllium, boron, carbon and silicon. The page names its four handbooks. The year is the year of reading."
+uses:
+  F6/06: "The specific heats of today for the 13 substances of 1819 and for the light elements."

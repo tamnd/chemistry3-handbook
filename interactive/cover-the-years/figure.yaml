@@ -15,7 +15,7 @@ readout:
     unit: ""
     digits: 0
   - key: up
-    label: {en: "Above the middle", vi: "Nằm trên đường giữa"}
+    label: {en: "Above the middle", vi: "Nằm phía trên đường giữa"}
     unit: ""
     digits: 0
   - key: out
@@ -25,16 +25,16 @@ readout:
 say:
   start:
     en: "These years set the lines. Uncover one year more. Would you go on with the work?"
-    vi: "Những năm này đặt ra các đường. Hãy mở thêm một năm. Bạn có cho làm tiếp không?"
+    vi: "Các đường lấy từ những năm này. Hãy mở thêm một năm. Bạn có làm tiếp không?"
   one:
     en: "No point is outside. Two of three lie above the middle. Would you stop?"
-    vi: "Không điểm nào nằm ngoài. Hai phần ba nằm trên đường giữa. Bạn có dừng lại không?"
+    vi: "Không điểm nào nằm ngoài. Hai phần ba nằm phía trên đường giữa. Bạn có dừng lại không?"
   two:
     en: "One point rings. Now count the points on each side of the middle."
     vi: "Một điểm báo động. Bây giờ hãy đếm số điểm ở mỗi bên đường giữa."
   three:
     en: "Two of the points are outside, and nearly all of this year lie above. The kilogram, or the work, has changed."
-    vi: "Hai điểm nằm ngoài, và gần như cả năm nay nằm phía trên. Quả cân, hoặc cách làm, đã thay đổi."
+    vi: "Hai điểm nằm ngoài, và gần như cả năm nay nằm phía trên. Quả kilôgam, hoặc cách làm, đã thay đổi."
   all:
     en: "All years are open. When did you stop, and which point told you?"
     vi: "Mọi năm đã mở. Bạn đã dừng lại khi nào, và điểm nào báo cho bạn?"

@@ -1,0 +1,13 @@
+key: werner1911
+type: article
+authors: [A. Werner]
+title: "Zur Kenntnis des asymmetrischen Kobaltatoms. I"
+journal: Berichte der deutschen chemischen Gesellschaft
+volume: 44
+year: 1911
+pages: "1887-1898"
+doi: 10.1002/cber.19110440297
+open: false
+note: "Only the title and the pages were read, at Crossref."
+uses:
+  I2/03: "The year of the first paper on hands at a cobalt atom."
