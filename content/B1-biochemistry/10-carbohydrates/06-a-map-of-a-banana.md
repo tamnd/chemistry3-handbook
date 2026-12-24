@@ -4,7 +4,7 @@ title: A map of a banana
 
 **Not yet tested by a person.** The expected picture comes from what others have measured in bananas. No person has done this lab yet.
 
-::: lab lab:swe-banana-map (A map of a banana) {kind=home kit=kitchen,pharmacy adult=true materials="banana 3 pieces, iodine-tincture 0.2 mL 2 %, vitamin-c 1 tablet, water 100 mL, paper 4 pieces, gloves 2 pieces, safety-glasses 2 pieces"}
+::: lab lab:swe-banana-map (A map of a banana) {kind=home kit=kitchen,pharmacy adult=true materials="fruit 400 g, iodine-tincture 0.2 mL 2 %, vitamin-c 1 tablet, water 100 mL, paper 4 pieces, gloves 2 pieces, safety-glasses 2 pieces"}
 
 **The question.** Iodine makes a dark blue on a slice of banana. What happens to the blue when the banana gets ripe? Guess first. The slice of the green banana gets ______ , the yellow one ______ , the one with brown spots ______ . In the ripe slice the last blue will be in the ______ (middle, flesh, edge).
 
