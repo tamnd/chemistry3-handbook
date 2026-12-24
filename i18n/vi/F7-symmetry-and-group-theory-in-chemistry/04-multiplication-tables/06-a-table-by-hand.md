@@ -28,14 +28,14 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 
 **Chuẩn bị.**
 
-1. Trên mảnh bìa thứ nhất, vẽ một tam giác có ba cạnh bằng nhau, mỗi cạnh 8 cm, mỗi góc 60°. Cắt lấy nó.
+1. Trên mảnh bìa thứ nhất, vẽ một tam giác có ba cạnh bằng nhau, mỗi cạnh 8 cm, mỗi góc 60°. Cắt tam giác ấy ra.
 2. Viết a, b và c vào ba đỉnh. Lật mảnh bìa, và viết đúng chữ ấy vào mặt sau của mỗi đỉnh. Chấm một chấm ở giữa mặt trước, để bạn phân biệt mặt trước với mặt sau.
-3. Đặt tam giác lên tờ giấy thứ nhất, một đỉnh hướng sang phải, và vẽ một đường viền quanh nó. Viết 1 cạnh đỉnh bên phải, 2 cạnh đỉnh phía trên bên trái và 3 cạnh đỉnh phía dưới bên trái. Đó là các chỗ. Nhấc mảnh bìa ra, và vẽ ba đường thẳng, mỗi đường đi từ một chỗ qua tâm.
+3. Đặt tam giác lên tờ giấy thứ nhất, một đỉnh hướng sang phải, và vẽ một nét quanh mép tấm bìa. Viết 1 cạnh đỉnh bên phải, 2 cạnh đỉnh phía trên bên trái và 3 cạnh đỉnh phía dưới bên trái. Đó là các chỗ. Nhấc mảnh bìa ra, và vẽ ba vạch thẳng, mỗi vạch đi từ một chỗ qua tâm.
 4. Trên tờ giấy thứ hai, vẽ một cái bảng sáu hàng sáu cột. Viết $E$, $C_3$, $C_3^2$, $\sigma_1$, $\sigma_2$, $\sigma_3$ lên đầu các cột và bên cạnh các hàng.
 
 **Điền bảng.**
 
-5. Đặt mảnh bìa vào đường viền, a ở 1, b ở 2 và c ở 3. Ô nào cũng bắt đầu từ đây.
+5. Đặt mảnh bìa vào khung vừa vẽ, a ở 1, b ở 2 và c ở 3. Ô nào cũng bắt đầu từ đây.
 6. Làm phép của cột trước. Phép quay $C_3$ đi ngược chiều kim đồng hồ thêm một chỗ. Với phép gương, hãy cầm mảnh bìa ở đỉnh nằm tại chỗ ấy và ở điểm giữa của cạnh đối diện, rồi lật nó.
 7. Sau đó làm phép của hàng. Hãy theo các chỗ trên giấy chứ đừng theo các chữ: $\sigma_1$ giữ chỗ 1.
 8. Đọc các chữ ở 1, 2, 3, và tìm phép duy nhất cho cùng kết quả từ lúc đầu. Viết nó vào ô.

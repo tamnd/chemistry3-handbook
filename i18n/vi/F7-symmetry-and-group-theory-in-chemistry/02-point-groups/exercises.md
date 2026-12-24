@@ -37,7 +37,7 @@ Một hình lập phương có các cạnh 5 cm. Khối thứ hai là 5 cm × 5 
 
 (b) Hãy gọi tên ba ô, và cho biết số phép.
 
-(c) Khối thứ hai là một hình lập phương dài thừa một centimét. Trong 48 phép có bao nhiêu phép đã mất? Hãy nêu một phép đã mất và một phép còn lại.
+(c) Khối thứ hai là một hình lập phương dài thừa một xentimét. Trong 48 phép có bao nhiêu phép đã mất? Hãy nêu một phép đã mất và một phép còn lại.
 :::
 
 ::: figure fig:knd-kitchen {fig=f7-02-problem-kitchen-page width=1}

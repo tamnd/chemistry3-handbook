@@ -38,7 +38,7 @@ Mũi tên, tay và tiếng "tách". Với mỗi thứ, hình gọi tên những 
 | $\mathrm{S_4}$ | ô của tờ giấy bốn cánh | @sec:fbd-four-flaps |
 | $\mathrm{D_3}$ | lớp của thạch anh | @sec:fbd-quartz |
 | $\mathrm{O}$ | 24 phép quay của hình lập phương, không có phép nào soi gương | @sec:fbd-classes |
-| pC/N, pm/V | điện tích ứng với mỗi newton, và độ dài thay đổi ứng với mỗi vôn; con số thì như nhau | @sec:fbd-watch |
+| pC/N, pm/V | điện tích ứng với mỗi niutơn, và độ dài thay đổi ứng với mỗi vôn; con số thì như nhau | @sec:fbd-watch |
 
 ## Sáu câu hỏi cho ngày mai
 

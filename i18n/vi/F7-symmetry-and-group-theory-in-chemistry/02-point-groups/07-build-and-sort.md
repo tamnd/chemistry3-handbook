@@ -35,7 +35,7 @@ Bạn đọc nhỏ tuổi làm bài này cùng một người lớn.
 
 **Chuẩn bị.**
 
-1. Đếm ba mươi cây tăm. Vo ba viên đất nặn to, màu thứ nhất, rộng bằng ngón tay cái, và thêm một viên to màu thứ hai. Vo chừng hai mươi viên nhỏ, bằng hạt đậu.
+1. Đếm ba mươi cây tăm. Vo ba viên đất nặn to, màu thứ nhất, rộng bằng ngón tay cái, và thêm một viên to màu thứ hai. Vo chừng hai mươi viên nhỏ, chỉ bằng nửa đầu ngón tay út.
 2. Cắt mười sáu lá cờ giấy nhỏ, khoảng 1 cm × 2 cm. Viết "trục 3" lên hai lá, "trục 2" lên sáu lá và "gương" lên tám lá.
 
 **Ammonia.**

@@ -167,9 +167,9 @@ reviewed_by: ""
 
 (b) Cũng năng lượng ấy trên quãng đường 0,1 mm: $\qty{0.062}{J} / \qty{0.0001}{m} = \qty{620}{N}$. Quãng đường này là phỏng đoán. Nếu nó chỉ bằng một nửa thì lực lớn gấp đôi.
 
-(c) $620 \times 466 \times 10^{-12} = 2{,}9 \times 10^{-7}$ coulomb.
+(c) $620 \times 466 \times 10^{-12} = 2{,}9 \times 10^{-7}$ culông.
 
-(d) $\frac{1}{2} \times 2{,}9 \times 10^{-7} \times 5000 = 7{,}2 \times 10^{-4}$ joule. Đó là 0,72 mJ trong 62 mJ, tức 1,2%. Nghiên cứu đo được 1,5%. Hai con số gần nhau đến thế một phần là do may, vì quãng đường ở (b) là phỏng đoán và loại gốm khác thì có con số khác. Điều bạn có thể giữ lại: phần lớn năng lượng của ngón tay cái cuối cùng thành nhiệt và âm thanh.
+(d) $\frac{1}{2} \times 2{,}9 \times 10^{-7} \times 5000 = 7{,}2 \times 10^{-4}$ jun. Đó là 0,72 mJ trong 62 mJ, tức 1,2%. Nghiên cứu đo được 1,5%. Hai con số gần nhau đến thế một phần là do may, vì quãng đường ở (b) là phỏng đoán và loại gốm khác thì có con số khác. Điều bạn có thể giữ lại: phần lớn năng lượng của ngón tay cái cuối cùng thành nhiệt và âm thanh.
 :::
 
 ::: answer exr:fbd-tartaric
@@ -191,7 +191,7 @@ reviewed_by: ""
 ::: solution exr:fbd-quartz-plate
 (a) $10 \times 2{,}31 = 23{,}1$ pC. Hãy chia cho điện tích của một electron: $2{,}31 \times 10^{-11} / 1{,}602 \times 10^{-19} = 1{,}44 \times 10^8$.
 
-(b) $C = 8{,}854 \times 10^{-12} \times 4{,}5 \times 1{,}0 \times 10^{-4} / 1{,}0 \times 10^{-3} = 3{,}98 \times 10^{-12}$ farad. $V = Q/C = 2{,}31 \times 10^{-11} / 3{,}98 \times 10^{-12} = 5{,}8$ V. Một máy đo có dây nối lấy đi phần lớn điện áp này, vì dây nối cũng là một tụ điện.
+(b) $C = 8{,}854 \times 10^{-12} \times 4{,}5 \times 1{,}0 \times 10^{-4} / 1{,}0 \times 10^{-3} = 3{,}98 \times 10^{-12}$ fara. $V = Q/C = 2{,}31 \times 10^{-11} / 3{,}98 \times 10^{-12} = 5{,}8$ V. Một máy đo có dây nối lấy đi phần lớn điện áp này, vì dây nối cũng là một tụ điện.
 
 (c) Theo @ex:fbd-quartz-numbers, phép quay nửa vòng quanh một trục ngang giữ nguyên lực ép dọc theo trục chính, còn mũi tên thì sẽ bị lật ngược.
 
