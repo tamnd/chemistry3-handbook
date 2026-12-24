@@ -19,7 +19,7 @@ The crossed bubble is a piece cut out of the liquid. The other one is what comes
 ::: misconception mis:fls-half-full-is-half-strong (Half full is not half as strong)
 A cartridge has lost half of its liquid. What does a gauge show, compared with the beginning?
 
-"Half of it." No. If the liquid is *pure* and as warm as before, the gauge shows exactly the same until the last drop is gone. The vapour does not know how deep the liquid under it is. In a *mixture* the pressure does fall, but for another reason: the liquid has got poorer in the light one. In @fig:fls-cartridge-empties it goes from 2.14 to 1.35 bar while half of the liquid leaves, and not to 1.07.
+"Half of it." No. If the liquid is *pure* and as warm as before, the gauge shows exactly the same until the last drop is gone. The vapour does not know how deep the liquid under it is. In a *mixture* the pressure does fall, but for another reason: the liquid has got poorer in the light one. In @fig:fls-cartridge-empties it goes from 2.14 to 1.34 bar while half of the liquid leaves, and not to 1.07.
 
 The idea comes from a tyre or a ball. They have only gas in them, and there half the gas does mean half the pressure.
 :::

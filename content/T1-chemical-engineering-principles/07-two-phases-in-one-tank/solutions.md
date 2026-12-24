@@ -14,7 +14,7 @@ title: Solutions
 ::: answer chk:fls-pressure
 1. For 60 percent it is $0.60 \times 4.74 + 0.40 \times 1.03 = 3.26$ bar. For 2.0 bar it is $(2.0 - 1.03)/(4.74 - 1.03) = 0.26$, so 26 percent.
 2. $0.26 \times 4.74/2.0 = 0.62$.
-3. No. At half of the liquid the line has 1.35 bar, and it began at 2.14. That is 63 percent. It depends on the mixture and not on how full the cartridge is.
+3. No. At half of the liquid the line has 1.34 bar, and it began at 2.14. That is 63 percent. It depends on the mixture and not on how full the cartridge is.
 4. They hold each other less than they hold themselves. The equation is for alike molecules, so you may not use it here. You need a measurement.
 :::
 
