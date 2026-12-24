@@ -23,7 +23,7 @@ A fuel cell with hydrogen and oxygen works at 0.75 V and gives 1.0 A. How much h
 :::
 
 ::: exercise exr:ent-which-gets-cold {level=1 kind=computation}
-Three cells with one electron have $\mathrm{d}E/\mathrm{d}T$ of −0.40, 0 and +0.25 mV/K. For each one say: does it take or give heat when it works with a tiny current? How many joules are it for one mole of electrons? What changes when you charge it with a tiny current?
+Three cells with one electron have $\mathrm{d}E/\mathrm{d}T$ of −0.40, 0 and +0.25 mV/K. For each one say: does it take or give heat when it works with a tiny current? How many joules is it for one mole of electrons? What changes when you charge it with a tiny current?
 :::
 
 ## Two ideas in each {#sec:ent-two-ideas}

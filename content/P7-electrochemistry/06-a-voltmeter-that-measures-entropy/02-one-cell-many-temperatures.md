@@ -18,7 +18,7 @@ What is left when you subtract a fit from the thirteen voltages. Dashed: a strai
 
 A bow is not an error of reading. Errors jump up and down, and a bow has an order. The voltage *bends*. So the slope changes with the temperature, and with it the entropy of the reaction: at 0 °C it is −48 J/(K mol), at 25 °C −62 and at 60 °C −81.
 
-You know this from Volume P3. The entropy of a reaction changes when the two sides have different heat capacities. So the bend is a heat capacity. The dots have three stories to tell: how high, how steep, how bent.
+You know this from Volume P3. The entropy of a reaction changes when the two sides have different heat capacities. So the bend is a heat capacity. The dots have three stories to tell: how high (a Gibbs energy), how steep (an entropy) and how bent (a heat capacity).
 
 ## Four quantities from one curve {#sec:ent-four-quantities}
 

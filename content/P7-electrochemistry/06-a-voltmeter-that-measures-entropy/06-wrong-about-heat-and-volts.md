@@ -32,6 +32,6 @@ But no such cell runs for ever. It needs lead and acid, and it changes them. A m
 
 ## Two smaller traps {#sec:ent-smaller-traps}
 
-"A warm battery has a higher voltage, everybody knows that." At *rest* it depends on the sign of $\Delta S$, and it is a matter of millivolts. Under load a warm battery often does better, and by much more. But that is because ions walk faster and borders are quicker. It is the price of haste that falls.
+"A warm battery has a higher voltage, everybody knows that." At *rest* it depends on the sign of $\Delta S$, and it is a matter of millivolts. Under load a warm battery often does better, and by much more. Do not warm a battery to try this: it can leak or burst. But that is because ions walk faster and borders are quicker. It is the price of haste that falls.
 
 "I put the temperature in °C into $T\,\mathrm{d}E/\mathrm{d}T$." The slope is the same in °C and in K, but the $T$ in front of it is not. With 25 in the place of 298 the entropy part nearly disappears, and nothing in the result looks strange. Write the unit.
