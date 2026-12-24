@@ -23,7 +23,7 @@ After the First World War Germany had to pay large sums. The chemist Fritz Haber
 - The volume of one mole of sugar in a litre of water was computed from the densities of the printed table [@nbs1914]. Between two lines of the table we took a straight line.
 - The limits for drinking water are those of one country on the day when we read them [@epadrinking2026]. Limits change.
 - 1 L of drinking water is a little less than 1 kg at room temperature. The difference is below one part in a hundred.
-- The sentence about parts per million and parts per billion follows @wikipediapartsper2026.
+- The sentence about parts per million and parts per billion follows an article of Wikipedia [@wikipediapartsper2026].
 
 ## For teachers {#sec:mlr-for-teachers}
 
