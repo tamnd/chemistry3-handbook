@@ -25,7 +25,7 @@ Mười hai trong ba mươi đồ vật.
 | 1 cốc có quai, trơn | 11 vỏ ốc | 21 đồng hồ treo tường có số |
 | 2 cốc có quai và một chữ trên thành | 12 chiếc tất trơn | 22 con xúc xắc có chấm |
 | 3 thìa cà phê | 13 chiếc giày | 23 bàn cờ vua không có quân |
-| 4 cái nĩa | 14 chiếc găng tay | 24 cái thang |
+| 4 cái nĩa | 14 chiếc găng | 24 cái thang |
 | 5 cái mở nút chai xoắn | 15 áo sơ mi có cúc | 25 cặp kính |
 | 6 cái kéo | 16 áo phông không có hình in | 26 sợi thừng bện ba |
 | 7 chai có nắp vặn | 17 tờ tiền | 27 viên gạch |

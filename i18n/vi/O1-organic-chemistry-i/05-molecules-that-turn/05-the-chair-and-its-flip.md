@@ -1,7 +1,7 @@
 ---
 title: Chiếc ghế và cú đảo của nó
 source: content/O1-organic-chemistry-i/05-molecules-that-turn/05-the-chair-and-its-flip.md
-source_hash: bd00c134
+source_hash: c5c21019
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

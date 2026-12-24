@@ -1,7 +1,7 @@
 ---
 title: Tính các phần
 source: content/O1-organic-chemistry-i/05-molecules-that-turn/03-count-the-shares.md
-source_hash: 4e54be0b
+source_hash: 2fd78cdb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
