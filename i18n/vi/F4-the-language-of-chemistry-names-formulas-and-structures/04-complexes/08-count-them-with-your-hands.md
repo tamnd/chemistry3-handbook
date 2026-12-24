@@ -1,7 +1,7 @@
 ---
 title: Đếm bằng chính tay mình
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/04-complexes/08-count-them-with-your-hands.md
-source_hash: 34637948
+source_hash: a77a8be0
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hãy viết dự đoán trước khi bắt đầu. Với mỗi loại hai cái, 
 
 Hình vẽ có thể giấu việc hai dạng thật ra là một. Mô hình thì không giấu được, vì bạn xoay được nó và đặt nó cạnh một mô hình khác. Muốn vậy, bạn cần có nhiều mô hình cùng lúc. Ở đây bạn dựng đến sáu cái.
 
-::: lab lab:cpx-models (Bạn dựng được bao nhiêu?) {kind=home kit=models,pharmacy adult=true materials="clay 200 g, toothpicks 40 pieces, safety-glasses 2 pieces"}
+::: lab lab:cpx-models (Bạn dựng được bao nhiêu?) {kind=home kit=kitchen,models,pharmacy adult=true materials="clay 200 g, toothpicks 40 pieces, safety-glasses 2 pieces, dice 1 piece"}
 
 Hãy làm bài này cùng một người lớn ngồi bên bàn. Nếu bạn là người lớn thì có thêm một người nữa sẽ dễ hơn, vì một người cầm và người kia so sánh. Cả bài mất khoảng hai giờ, và bạn có thể dừng sau bước 9. Bạn cần 40 cây tăm, 200 g đất nặn màu nào cũng được, một tờ giấy to để lót bàn, một tờ giấy nữa có góc còn vuông, một cây bút chì, một cái cốc và một con xúc xắc.
 
@@ -24,7 +24,7 @@ Hãy làm bài này cùng một người lớn ngồi bên bàn. Nếu bạn là
 
 - **Đeo:** kính bảo hộ, cho tất cả mọi người ở bàn, từ cây tăm đầu tiên đến khi cây tăm cuối cùng đã trở lại trong cốc. Phần lớn thời gian có một đầu nhọn để trần, và mặt người thì ghé sát mô hình.
 - **Đầu nhọn.** Khi ấn tăm, chỉ cầm vào giữa cây tăm bằng hai ngón tay, và không bao giờ để ngón tay lên đầu tăm. Giữ viên đất nặn ở hai bên, để không có ngón tay nào nằm sau chỗ đầu nhọn đi vào. Không bao giờ đặt viên đất trong lòng bàn tay khi ấn.
-- **Trong phòng không có trẻ nhỏ, và không có trẻ nào dưới sáu tuổi.** Viên đất nặn nhỏ và mẩu gỗ có thể làm trẻ nghẹt thở. Vật nuôi cũng ở ngoài.
+- **Trong phòng không có trẻ nhỏ, và không có trẻ nào dưới sáu tuổi.** Viên đất nặn nhỏ, mẩu gỗ và con xúc xắc có thể làm trẻ nghẹt thở. Vật nuôi cũng ở ngoài.
 - **Ở đây không có gì để ăn.** Đất nặn không phải là thức ăn, dù trông giống kẹo, và không cây tăm nào của bài này được đưa vào miệng. Nếu có người ở bàn bị dị ứng, hãy đọc nhãn của đất nặn trước. Làm xong thì rửa tay.
 - **Không có nhiệt.** Không cho mô hình vào lò nướng, và không để ngọn lửa nào ở gần, vì tăm cháy được.
 - **Tháo mô hình ngay trong ngày.** Hãy đếm tăm: phải có đủ 40 cây. Đừng để mô hình trên ghế, trên sàn hay trên giường.
