@@ -1778,7 +1778,7 @@
     vi: biểu diễn bất khả quy
   forms:
     en: [irreducible representations]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [matrix-representation]
 - id: character-table
   term:
@@ -1786,7 +1786,7 @@
     vi: bảng đặc biểu
   forms:
     en: [character tables]
-  home: F7/06-the-character-table
+  home: F7/06-the-character-table/01-ways-to-behave
   prerequisites: [irreducible-representation, character-of-a-move, class-of-moves]
 - id: reduction-formula
   term:
