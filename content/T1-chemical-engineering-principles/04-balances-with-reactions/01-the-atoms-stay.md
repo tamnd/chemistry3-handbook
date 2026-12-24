@@ -75,7 +75,7 @@ So you have a choice in each task. Balance the *atoms*, and the two inner arrows
 *The question.* 1.000 kg of methane burns with exactly the oxygen that it needs. How much oxygen is this, and how much carbon dioxide and water come out? We take natural gas as pure methane, which is a simplification.
 
 *The line* goes round the flame. *The basis* is 1.000 kg of methane:
-$$ n = \frac{\qty{1.000}{kg}}{\qty{0.016043}{kg\per mol}} = \qty{62.33}{mol} . $$
+$$ n = \frac{\qty{1.000}{kg}}{\qty{0.016043}{kg/mol}} = \qty{62.33}{mol} . $$
 
 *Atom by atom.* The carbon leaves as $\ce{CO2}$, so there are 62.33 mol of it. The hydrogen leaves as water. There are $4 \times 62.33$ mol of H atoms and two in each water, so there are 124.7 mol of water. These two need $2 \times 62.33 + 124.7 = 249.3$ mol of O atoms, which are 124.7 mol of $\ce{O2}$.
 

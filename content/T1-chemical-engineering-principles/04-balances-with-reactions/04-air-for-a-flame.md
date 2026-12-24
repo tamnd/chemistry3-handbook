@@ -31,7 +31,7 @@ An excess of 20 percent means 1.2 times the needed air. The same number holds fo
 
 Why not take a lot more air, to be on the safe side? All of this air goes in cold and leaves hot. It carries heat up the chimney. Chapter 9 counts the heat, and there you will see that too much air costs money, and too little costs more than money.
 
-::: safety {title="Never close an opening for air"}
+::: remark rem:rxb-opening-for-air (Never close an opening for air)
 **Never close, cover or tape an opening for air, a vent or a chimney to save heat, and burn nothing indoors that is made for outdoors.** A flame that gets too little air makes carbon monoxide. This gas has no colour and no smell, and it kills people in closed rooms. Its first signs are headache, dizziness and feeling sick, and they may get better when you go out [@nhscarbonmonoxide2025].
 
 If the alarm sounds, or if several people in one home get a headache or feel sick together: **everybody goes out at once. Then call the emergency number from outside. Nobody goes back in before the helpers say so.** Only a trained person opens a boiler or changes the way it gets its air. Volume F2 has a page about this gas and its alarm.

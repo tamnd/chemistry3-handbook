@@ -15,7 +15,7 @@ title: Answers
 1. The hydrogen is the steep line that falls. It loses 2 mol for each step of the extent, and the oxygen loses only 1. The hydrogen lands first, at the extent 3 mol/s.
 2. $6 = 2\dot\xi$, so $\dot\xi = 3$ mol/s. Then $10 - 6 = 4$ mol/s of $\ce{CO}$ and $10 - 3 = 7$ mol/s of $\ce{O2}$ come out. The carbon closes: $4 + 6 = 10$.
 3. 5 mol/s, when the last $\ce{CO}$ is gone. The oxygen would be enough for 10.
-4. You have written different equations. With $\ce{2CO + O2 -> 2CO2}$ the extent is 3 mol/s, and with $\ce{CO + \frac{1}{2}O2 -> CO2}$ it is 6 mol/s. The streams are the same.
+4. You have written different equations. With $\ce{2CO + O2 -> 2CO2}$ the extent is 3 mol/s, and with $\ce{CO + 1/2 O2 -> CO2}$ it is 6 mol/s. The streams are the same.
 :::
 
 ::: answer chk:rxb-three-words
@@ -218,7 +218,7 @@ The equation is $\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$.
 
 *(b)* The three rows are independent, so $6 - 3 = 3$.
 
-*(c)* Take half of reaction 2 and half of reaction 3: $\ce{CH4 + \frac{3}{2}O2 -> CO + 2H2O}$ and $\ce{CO + \frac{1}{2}O2 -> CO2}$. In the sum the carbon monoxide cancels, and reaction 1 is left.
+*(c)* Take half of reaction 2 and half of reaction 3: $\ce{CH4 + 3/2 O2 -> CO + 2H2O}$ and $\ce{CO + 1/2 O2 -> CO2}$. In the sum the carbon monoxide cancels, and reaction 1 is left.
 
 *(d)* Reaction 5 is half of reaction 3 minus half of reaction 4. Reaction 6 is half of reaction 2 minus three halves of reaction 4. "Minus" means that you write the equation from right to left and add it.
 

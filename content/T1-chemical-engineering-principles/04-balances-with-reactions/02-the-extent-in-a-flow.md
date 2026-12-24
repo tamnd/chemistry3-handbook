@@ -37,7 +37,7 @@ What leaves the box against the extent. Each substance has a straight line, and 
 :::
 
 In @fig:rxb-extent-lines the extent grows from left to right. The nitrogen falls slowly, the hydrogen falls three times as fast, and the ammonia rises. Where does the picture end? At the point where the first line meets zero. A stream cannot be less than nothing. The hydrogen gets there first, at
-$$ \dot\xi_\mathrm{max} = \frac{\qty{240}{mol\per s}}{3} = \qty{80}{mol\per s} . $$
+$$ \dot\xi_\mathrm{max} = \frac{\qty{240}{mol/s}}{3} = \qty{80}{mol/s} . $$
 So the hydrogen is the limiting reactant, although there is much more of it than of nitrogen. You can see it in the picture without a sum: look which falling line lands first.
 
 Real plants often stop long before. How far a reaction can go is a question for Volume P2, and how fast it goes is a question for a volume on reactors. The balance does not care. It takes the extent that the plant has, and says what follows from it.
@@ -50,7 +50,7 @@ Real plants often stop long before. How far a reaction can go is a question for 
 *Count.* Two flows that leave are unknown, and the extent is unknown. That makes three. There are three balances, one for each substance. Nothing is free.
 
 *Solve.* Begin with the substance that has the meter: $40 = 2\dot\xi$, so $\dot\xi = 20$ mol/s. Now the others:
-$$ \begin{aligned} \dot n_{\ce{N2}} &= 100 - 20 = \qty{80}{mol\per s} \\ \dot n_{\ce{H2}} &= 240 - 3 \times 20 = \qty{180}{mol\per s} . \end{aligned} $$
+$$ \begin{aligned} \dot n_{\ce{N2}} &= 100 - 20 = \qty{80}{mol/s} \\ \dot n_{\ce{H2}} &= 240 - 3 \times 20 = \qty{180}{mol/s} . \end{aligned} $$
 
 *Check* with the atoms, which we have not used. Nitrogen: $2 \times 80 + 40 = 200$, as in the feed. Hydrogen: $2 \times 180 + 3 \times 40 = 480$, as in the feed.
 :::
@@ -61,7 +61,7 @@ One number is measured, and the whole table follows. The numbers in the pale box
 
 This is why one meter can be enough for a pipe with three gases (@fig:rxb-one-measured-stream). You need one measured number for each reaction, and @sec:rxb-how-many-new will make a rule of it.
 
-A warning belongs to the sign. The extent has a meaning only together with its *equation*. Somebody writes $\ce{\frac{1}{2}N2 + \frac{3}{2}H2 -> NH3}$ for the same reaction, and this is allowed. Then the same plant has an extent of 40 mol/s and not of 20. The streams are the same, and only the count of the recipes has changed. So write the equation beside each extent, always.
+A warning belongs to the sign. The extent has a meaning only together with its *equation*. Somebody writes $\ce{1/2 N2 + 3/2 H2 -> NH3}$ for the same reaction, and this is allowed. Then the same plant has an extent of 40 mol/s and not of 20. The streams are the same, and only the count of the recipes has changed. So write the equation beside each extent, always.
 
 The extent can be negative, too. This means that the reaction runs backwards: ammonia goes in, and nitrogen and hydrogen come out. The formula needs no change.
 

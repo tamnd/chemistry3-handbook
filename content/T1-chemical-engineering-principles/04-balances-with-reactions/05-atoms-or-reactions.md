@@ -8,7 +8,7 @@ You have two ways to balance a box now. One uses the extents, the other one the 
 
 ::: example ex:rxb-two-reactions (Two reactions, solved twice)
 *The question.* 100 mol of methane and 300 mol of steam go into a box. Two reactions run:
-$$ \begin{aligned} \ce{CH4 + H2O} &\ce{-> CO + 3H2} \\ \ce{CO + H2O} &\ce{-> CO2 + H2} . \end{aligned} $$
+$$ \begin{aligned} &\ce{CH4 + H2O -> CO + 3H2} \\ &\ce{CO + H2O -> CO2 + H2} . \end{aligned} $$
 What comes out (@fig:rxb-reformer-sheet) has 22 mol of methane and 30 mol of carbon dioxide. Find the steam, the carbon monoxide and the hydrogen. The numbers are ours, and the box is a model.
 
 *First way, with the extents.* Call them $\xi_1$ and $\xi_2$, in moles for this basis.
@@ -34,8 +34,8 @@ Both ways give the same numbers (@fig:rxb-two-ways-one-answer). This is no luck.
 
 Which one is better? It depends on what you know.
 
-- Take the **atoms** if you know the streams, but not what happens inside. In the example the second way never used the equations. You do not even need to know which reactions run.
-- Take the **extents** if you know the reactions, and if you want to know what a change does. "What happens to the hydrogen if the second reaction runs twice as far?" is a question for the extents. The atoms cannot answer it.
+- Take the *atoms* if you know the streams, but not what happens inside. In the example the second way never used the equations. You do not even need to know which reactions run.
+- Take the *extents* if you know the reactions, and if you want to know what a change does. "What happens to the hydrogen if the second reaction runs twice as far?" is a question for the extents. The atoms cannot answer it.
 
 ## How many reactions are new? {#sec:rxb-how-many-new}
 

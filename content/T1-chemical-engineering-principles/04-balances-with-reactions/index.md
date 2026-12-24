@@ -28,6 +28,7 @@ After this chapter you can:
 
 ## Are you ready?
 
+<!-- chb:allow Q002 the reader has to balance this line -->
 1. Balance $\ce{C3H8 + O2 -> CO2 + H2O}$. How many moles of oxygen does one mole of propane need?
 2. 6 mol of hydrogen meet 2 mol of oxygen and make water. What is left over, and how much water is there?
 3. A stream has five substances, and you know two of its numbers. How many are missing?
