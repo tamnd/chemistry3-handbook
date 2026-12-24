@@ -26,7 +26,7 @@ You need no computer for the curve. Three points and one idea are enough: before
 **A little before the end, 12.40 mL.** 0.0010 mmol are left in 62.40 mL. pCa = 4.80.
 
 **At the end, 12.50 mL.** Nothing is left over on either side. The complex has $0.125/62.50 = 2.00$ mmol/L. A few complexes are open, and each open one gives one calcium and one free claw, so $[\ce{Ca^2+}] = [\mathrm{Y}'] = x$. From @eq:edt-conditional
-$$ x = \sqrt{\frac{0.00200}{10^{10.25}}} = 3.4 \times 10^{-7}\ \mathrm{mol/L}, \qquad \mathrm{pCa} = 6.48 . $$
+$$ x = \sqrt{\frac{\qty{0.00200}{}}{10^{\qty{10.25}{}}}} = \qty{3.4}{} \times 10^{-7}\ \mathrm{mol/L}, \qquad \mathrm{pCa} = \qty{6.48}{} . $$
 
 **A little after the end, 12.60 mL.** Now 0.0010 mmol of EDTA are too much, against 0.125 mmol of complex. That is 1 to 125. So $[\ce{Ca^2+}] = 125/K'$ and pCa = 10.25 − 2.10 = 8.15.
 

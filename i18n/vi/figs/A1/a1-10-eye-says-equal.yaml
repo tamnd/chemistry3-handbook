@@ -1,0 +1,3 @@
+"absorbance of the known glass": "độ hấp thụ của cốc đã biết"
+"depth error, percent": "sai số độ sâu, \\%"
+"A curve of the error in percent against the absorbance. It falls from more than 30 percent at 0.07 through 22 at 0.1 and 4 at 0.6 to 2 at 1.4. Above it three round fields at 0.1, 0.6 and 1.4 whose halves differ by 10 percent in depth. The border shows in the darker ones and not in the pale one.": "Một đường cong của sai số, tính bằng phần trăm, theo độ hấp thụ. Nó xuống từ hơn 30 phần trăm ở 0,07, qua 22 ở 0,1 và 4 ở 0,6, đến 2 ở 1,4. Phía trên là ba hình tròn ở 0,1; 0,6 và 1,4, mỗi hình có hai nửa khác nhau 10 phần trăm về độ sâu. Đường ranh hiện ra ở các hình tối hơn và không hiện ra ở hình nhạt."

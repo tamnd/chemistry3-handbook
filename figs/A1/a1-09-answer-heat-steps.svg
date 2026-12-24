@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-answer-heat-steps from figs/A1/a1-09-answer-heat-steps.py, function answer; fig:grv-heat-steps-answer -->
-<metadata id="m3-figure">{"name": "a1-09-answer-heat-steps", "source": "figs/A1/a1-09-answer-heat-steps.py", "function": "answer", "labels": ["fig:grv-heat-steps-answer"], "sha256": "172c22f0d0ab6b6d86a96ed19d6d2f1f264a7f14f15ae56341803de03272b23f", "kind": "graph", "alt": "The curve of the problem with words. The flat pieces are copper sulfate with five waters, with three waters, with one water, and without water. At the slopes two waters, two waters and one water leave."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-answer-heat-steps", "source": "figs/A1/a1-09-answer-heat-steps.py", "function": "answer", "labels": ["fig:grv-heat-steps-answer"], "sha256": "5b30b36ce505c738636a07bd18a7d645c51fad981e19ad84c3799929af20207a", "kind": "graph", "alt": "The curve of the problem with words. The flat pieces are copper sulfate with five waters, with three waters, with one water, and without water. At the slopes two waters, two waters and one water leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

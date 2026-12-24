@@ -1,0 +1,41 @@
+# B1, chapter 10. The turn of light of a mixture of the two forms of glucose, 112.2 for α, 18.7 for β and 52.6 at the end, and the energy that
+# would go with a share if it were the end (RT = 2.479 kJ/mol at 25 °C). The still picture is figs/B1/b1-10-slide-the-mixture.py.
+inputs:
+  - key: share
+    label: {en: "Share of α", vi: "Phần α"}
+    unit: "%"
+    min: 1
+    max: 99
+    step: 1
+    start: 90
+readout:
+  - key: turn
+    label: {en: "Turn of light, degrees", vi: "Góc quay của ánh sáng, độ"}
+    digits: 1
+  - key: energy
+    label: {en: "α above β, if this were the end", vi: "α cao hơn β, nếu đây là điểm cuối"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  less:
+    en: "There is less α here than at the end. The solution slides up to 52.6, and some β turns into α."
+    vi: "Ở đây ít α hơn so với điểm cuối. Dung dịch trượt lên 52,6, và một phần β chuyển thành α."
+  end:
+    en: "This is the end, for each start. About 36 of 100 rings are α."
+    vi: "Đây là điểm cuối, dù bắt đầu từ đâu. Khoảng 36 trong 100 vòng là α."
+  half:
+    en: "If the solution stayed here, the two forms would have the same energy. It does not stay. It slides down to 52.6."
+    vi: "Nếu dung dịch dừng ở đây, hai dạng sẽ có cùng năng lượng. Nó không dừng. Nó trượt xuống 52,6."
+  more:
+    en: "There is more α here than at the end. The solution slides down to 52.6, and some α turns into β."
+    vi: "Ở đây nhiều α hơn so với điểm cuối. Dung dịch trượt xuống 52,6, và một phần α chuyển thành β."
+# From a second program (Python): the mean of the two turns, and the difference of two logarithms.
+checks:
+  - in: {share: 20}
+    out: {turn: 37.4, energy: 3.43662372122, say: less}
+  - in: {share: 36}
+    out: {turn: 52.36, energy: 1.42632771522, say: end}
+  - in: {share: 50}
+    out: {turn: 65.45, energy: 0, say: half}
+  - in: {share: 90}
+    out: {turn: 102.85, energy: -5.44691972722, say: more}

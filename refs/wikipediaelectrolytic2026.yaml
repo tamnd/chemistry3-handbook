@@ -1,0 +1,11 @@
+key: wikipediaelectrolytic2026
+type: web
+title: "Conductivity (electrolytic)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Conductivity_(electrolytic)
+accessed: 2026-12-23
+open: true
+note: "Typical conductivities of pure water, drinking water and sea water. The sources that the page cites were not opened."
+uses:
+  P7/01: "The scale of conductivities from pure water to the sea."

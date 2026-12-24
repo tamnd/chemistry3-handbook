@@ -15,13 +15,13 @@ readout:
 say:
   bond:
     en: "Here a bond opens. It takes some hundred femtoseconds, and only two flashes and a mirror come this far."
-    vi: "Ở đây một liên kết mở ra. Việc đó mất vài trăm femto giây, và chỉ hai chớp sáng cùng một tấm gương tới được đây."
+    vi: "Ở đây một liên kết mở ra. Việc đó mất vài trăm femtôgiây, và chỉ hai chớp sáng cùng một tấm gương tới được đây."
   packet:
     en: "Here the atoms of sodium iodide run apart and come back, in step, after a flash."
-    vi: "Ở đây các nguyên tử của sodium iodide chạy ra xa rồi quay lại, cùng nhịp, sau một chớp sáng."
+    vi: "Ở đây các nguyên tử của sodium iodide chạy ra xa rồi quay lại, đều nhịp, sau một chớp sáng."
   meet:
     en: "Two partners in water that react at each meeting are half gone in this time, when each starts with {start} mmol/L."
-    vi: "Hai chất trong nước phản ứng ở mỗi lần gặp nhau sẽ hết một nửa trong thời gian này, khi mỗi chất bắt đầu với {start} mmol/L."
+    vi: "Hai chất trong nước phản ứng ở mỗi lần gặp sẽ hết một nửa trong thời gian này, khi mỗi chất bắt đầu với {start} mmol/L."
   ions:
     en: "Here the extra ions of pure water find each other after a jump. It takes 36 millionths of a second."
     vi: "Ở đây các ion dư của nước tinh khiết tìm thấy nhau sau một cú nhảy nhiệt độ. Việc đó mất 36 phần triệu giây."

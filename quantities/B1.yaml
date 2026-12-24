@@ -58,7 +58,7 @@
   unit: 1/s
   home: B1/07-what-an-enzyme-does
 - symbol: k_\mathrm{cat}
-  name: turnover number
+  name: rate constant with the enzyme (from Chapter 8 on, the turnover number)
   dim: T^-1
   unit: 1/s
   home: B1/07-what-an-enzyme-does

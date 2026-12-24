@@ -1,0 +1,68 @@
+# B1, chapter 3. The twenty amino acids in space, in the form at pH 7, one at a time. The places are the ideal ones of the Chemical Component
+# Dictionary of the Protein Data Bank (refs/wwpdbccd2026.yaml), one shape of many, and they are the same as in figs/B1/_b1_03_space.py. The volume is
+# that of the part in a chain (refs/wikipediaproteinogenic2026.yaml). The still picture is figs/B1/b1-03-pick-a-side-chain.py.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Side chain, 1 to 20", vi: "Mạch bên, từ 1 đến 20"}
+    min: 1
+    max: 20
+    step: 1
+    start: 10
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: atoms
+    label: {en: "Atoms in the side chain", vi: "Số nguyên tử trong mạch bên"}
+    digits: 0
+  - key: arm
+    label: {en: "From the α carbon to the farthest of them", vi: "Từ cacbon α đến nguyên tử xa nhất trong số đó"}
+    unit: "Å"
+    digits: 1
+  - key: size
+    label: {en: "Volume of the whole part in a chain", vi: "Thể tích của cả gốc trong chuỗi"}
+    unit: "Å³"
+    digits: 0
+say:
+  none:
+    en: "Glycine. The side chain is one hydrogen atom, so there are two H on the α carbon and no left or right hand."
+    vi: "Glycine. Mạch bên chỉ là một nguyên tử hydrogen, nên cacbon α có hai H và phân tử không có dạng tay trái hay tay phải."
+  oily:
+    en: "An oily side chain. Look at its atoms: carbon, hydrogen, in methionine a sulfur, in tryptophan one NH. Water can hold hardly any of it."
+    vi: "Mạch bên kị nước. Hãy nhìn các nguyên tử: cacbon, hydrogen, ở methionine có một lưu huỳnh, ở tryptophan có một nhóm NH. Nước hầu như không giữ được nó."
+  ring:
+    en: "Proline. The side chain turns back and holds on to the nitrogen, so the two form a ring of five atoms. Find the ring."
+    vi: "Proline. Mạch bên quay ngược lại và nối với nitơ, nên hai phần tạo thành một vòng năm nguyên tử. Hãy tìm vòng đó."
+  polar:
+    en: "A polar side chain. It has an O, an N or an S that can take part in a hydrogen bond, and no full charge at pH 7."
+    vi: "Mạch bên phân cực. Nó có một O, N hoặc S có thể tham gia liên kết hydrogen, và không mang điện tích nguyên ở pH 7."
+  plus:
+    en: "A positive side chain at pH 7: a long arm, and nitrogen at its end holds one proton more than in the neutral form."
+    vi: "Mạch bên mang điện dương ở pH 7: một nhánh dài, nitơ ở đầu giữ thêm một proton so với dạng trung hoà."
+  minus:
+    en: "A negative side chain at pH 7: its two oxygen atoms at the end share one minus charge."
+    vi: "Mạch bên mang điện âm ở pH 7: hai nguyên tử oxygen ở đầu chia nhau một điện tích âm."
+# By another way: numpy reads the list of places again and takes the largest distance; the atoms are counted in the list.
+checks:
+  - in: {which: 1, turn: 20, tilt: 0}
+    out: {size: 48, atoms: 1, arm: 1.09000045872, say: none}
+  - in: {which: 3, turn: 20, tilt: 0}
+    out: {size: 90, atoms: 9, arm: 3.29104876901, say: ring}
+  - in: {which: 9, turn: 20, tilt: 0}
+    out: {size: 163, atoms: 18, arm: 7.03239795518, say: oily}
+  - in: {which: 10, turn: 20, tilt: 0}
+    out: {size: 73, atoms: 5, arm: 3.24428929043, say: polar}
+  - in: {which: 17, turn: 20, tilt: 0}
+    out: {size: 91, atoms: 6, arm: 3.65497879611, say: minus}
+  - in: {which: 20, turn: 20, tilt: 0}
+    out: {size: 148, atoms: 18, arm: 7.58279110882, say: plus}
