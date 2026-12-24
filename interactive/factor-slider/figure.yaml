@@ -1,0 +1,71 @@
+# O2, chapter 10. The speed of a ring and the shares of the three products give the factor of one place: f = 6 r x / n, with n = 2, 2, 1 equal places. The
+# reader sets numbers and no substance. The still picture is figs/O2/o2-10-factor-slider.py.
+inputs:
+  - key: power
+    label: {en: "Speed of the ring as a power of ten, benzene is 0", vi: "Tốc độ của vòng, tính theo luỹ thừa của mười, benzene là 0"}
+    min: -3
+    max: 5
+    step: 0.01
+    start: 2.18
+  - key: ortho
+    label: {en: "Share of ortho, %", vi: "Phần ortho, %"}
+    min: 0
+    max: 100
+    step: 1
+    start: 48
+  - key: meta
+    label: {en: "Share of meta, %", vi: "Phần meta, %"}
+    min: 0
+    max: 100
+    step: 1
+    start: 2
+readout:
+  - key: speed
+    label: {en: "Speed, benzene is 1", vi: "Tốc độ, benzene là 1"}
+    digits: 3
+  - key: para
+    label: {en: "Para: the rest", vi: "Para: phần còn lại"}
+    unit: "%"
+    digits: 0
+  - key: fo
+    label: {en: "Factor of one ortho place", vi: "Hệ số của một vị trí ortho"}
+    digits: 3
+  - key: fm
+    label: {en: "Factor of one meta place", vi: "Hệ số của một vị trí meta"}
+    digits: 3
+  - key: fp
+    label: {en: "Factor of the para place", vi: "Hệ số của vị trí para"}
+    digits: 3
+say:
+  full:
+    en: "Ortho and meta together are more than 100 %. The figure keeps your ortho and cuts meta, and nothing is left for para."
+    vi: "Ortho và meta cộng lại hơn 100 %. Hình giữ nguyên phần ortho và cắt bớt phần meta, và không còn gì cho para."
+  even:
+    en: "All five places are nearly alike. The guest does not choose, as if it were one more hydrogen atom."
+    vi: "Cả năm vị trí gần như giống nhau. Nhóm thế không chọn vị trí nào, như thể nó cũng là một nguyên tử hydrogen."
+  fast-near:
+    en: "Fast, and ortho or para leads. This is a guest that helps, such as CH₃ or OCH₃."
+    vi: "Nhanh, và ortho hoặc para dẫn đầu. Đây là một nhóm thế giúp phản ứng, như CH₃ hoặc OCH₃."
+  slow-near:
+    en: "Slow, and ortho or para leads. This is a halogen: it pulls at all places and helps at some."
+    vi: "Chậm, và ortho hoặc para dẫn đầu. Đây là một halogen: nó hút electron ở mọi vị trí và giúp ở một số vị trí."
+  slow-meta:
+    en: "Slow, and meta leads. This is a guest that harms, and it harms least at meta."
+    vi: "Chậm, và meta dẫn đầu. Đây là một nhóm thế gây hại, và nó gây hại ít nhất ở meta."
+  fast-meta:
+    en: "Fast, and meta leads. No guest of this chapter does it: a guest that helps, helps most at ortho and para."
+    vi: "Nhanh, và meta dẫn đầu. Không nhóm thế nào trong chương này làm được: nhóm nào giúp thì giúp nhiều nhất ở ortho và para."
+# By hand with f = 6 r x / n. The first line is toluene with the speed 150 as a power of ten; the shares are rounded.
+checks:
+  - in: {power: 2.17609125905568, ortho: 48, meta: 2}
+    out: {speed: 150, para: 50, fo: 216, fm: 9, fp: 450, say: fast-near}
+  - in: {power: 0, ortho: 40, meta: 40}
+    out: {speed: 1, para: 20, fo: 1.2, fm: 1.2, fp: 1.2, say: even}
+  - in: {power: -1, ortho: 30, meta: 1}
+    out: {speed: 0.1, para: 69, fo: 0.09, fm: 0.003, fp: 0.414, say: slow-near}
+  - in: {power: -2, ortho: 10, meta: 85}
+    out: {speed: 0.01, para: 5, fo: 0.003, fm: 0.0255, fp: 0.003, say: slow-meta}
+  - in: {power: 2, ortho: 10, meta: 85}
+    out: {speed: 100, para: 5, fo: 30, fm: 255, fp: 30, say: fast-meta}
+  - in: {power: 0, ortho: 70, meta: 60}
+    out: {speed: 1, para: 0, fo: 2.1, fm: 0.9, fp: 0, say: full}

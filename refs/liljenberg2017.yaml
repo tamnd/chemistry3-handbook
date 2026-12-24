@@ -1,0 +1,13 @@
+key: liljenberg2017
+type: thesis
+authors: [Magnus Liljenberg]
+title: "Quantum Chemical Studies of Aromatic Substitution Reactions"
+publisher: "KTH Royal Institute of Technology, Stockholm"
+year: 2017
+isbn: "978-91-7729-324-8"
+url: https://kth.diva-portal.org/smash/get/diva2:1094572/FULLTEXT01.pdf
+accessed: 2026-12-23
+open: true
+note: "TRITA-CHE-Report 2017:11. We read the introduction on the mechanism and its history."
+uses:
+  O2/10: "The history of the two steps, and what the exchange of a heavy hydrogen says about them."

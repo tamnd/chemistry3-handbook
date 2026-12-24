@@ -5518,6 +5518,11 @@ entries:
     vi: tính thơm
     home: O2
     source: university textbooks
+  - en: resonance energy
+    vi: năng lượng cộng hưởng
+    home: O2
+    source: choice of this project
+    note: "the heat that is missing when a ring with a closed cloud takes up hydrogen. No textbook was opened for this term yet"
   - en: carbonyl group
     vi: nhóm carbonyl
     home: O2
@@ -5628,6 +5633,21 @@ entries:
     home: O2
     source: choice of this project
     note: "the cation after the electrophile came to the ring. No textbook was opened for this term yet"
+  - en: acylium ion
+    vi: ion acylium
+    home: O2
+    source: choice of this project
+    note: "the cation R-C-O with a plus that brings an acyl group to a ring. No textbook was opened for this term yet"
+  - en: hydrogen exchange
+    vi: sự trao đổi hydrogen
+    home: O2
+    source: choice of this project
+    note: "a hydrogen of the ring goes and another hydrogen comes. No textbook was opened for this term yet"
+  - en: partial rate factor
+    vi: hệ số tốc độ của một vị trí
+    home: O2
+    source: choice of this project
+    note: "the speed of one place of a ring, with one place of benzene as 1. No textbook was opened for this term yet"
   - en: directing group
     vi: nhóm định hướng
     home: O2

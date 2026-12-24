@@ -1,0 +1,53 @@
+# O2, chapter 10. Two groups on benzene in either order. The list has these four pairs and no free choice, and no pair has a third step. The answers are
+# those of Section 10.5. The still picture is figs/O2/o2-10-which-first.py.
+inputs:
+  - key: pair
+    label: {en: "Pair: 1 Br and benzoyl, 2 Br and SO₃H, 3 tert-butyl and Br, 4 tert-butyl and benzoyl", vi: "Cặp nhóm: 1 Br và benzoyl, 2 Br và SO₃H, 3 tert-butyl và Br, 4 tert-butyl và benzoyl"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: order
+    label: {en: "Order: 1 as written, 2 the other way round", vi: "Thứ tự: 1 như đã viết, 2 đảo lại"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: works
+    label: {en: "Steps that work", vi: "Số bước thực hiện được"}
+    digits: 0
+  - key: apart
+    label: {en: "Places from one group to the other", vi: "Số vị trí từ nhóm này tới nhóm kia"}
+    digits: 0
+say:
+  para:
+    en: "The first group sends to para, so the main product has the two groups opposite each other. A smaller part goes to ortho."
+    vi: "Nhóm vào trước hướng nhóm sau tới vị trí para, nên ở sản phẩm chính hai nhóm nằm đối diện nhau. Một phần nhỏ hơn đi tới ortho."
+  meta:
+    en: "The first group harms ortho and para more than meta, so the second one goes to meta."
+    vi: "Nhóm vào trước gây hại ở ortho và para nhiều hơn ở meta, nên nhóm sau đi tới meta."
+  same:
+    en: "Both groups send to para, so both orders give the same main product."
+    vi: "Cả hai nhóm đều hướng tới para, nên hai thứ tự cho cùng một sản phẩm chính."
+  stop:
+    en: "Stop. The ring with C=O is too slow for an alkyl cation. The groups must go on the other way round."
+    vi: "Dừng lại. Vòng mang C=O phản ứng quá chậm với cation alkyl. Hai nhóm phải được gắn theo thứ tự ngược lại."
+# Written by hand from Section 10.5, all eight cases. A step to para is three places away, and a step to meta two.
+checks:
+  - in: {pair: 1, order: 1}
+    out: {works: 2, apart: 3, say: para}
+  - in: {pair: 1, order: 2}
+    out: {works: 2, apart: 2, say: meta}
+  - in: {pair: 2, order: 1}
+    out: {works: 2, apart: 3, say: para}
+  - in: {pair: 2, order: 2}
+    out: {works: 2, apart: 2, say: meta}
+  - in: {pair: 3, order: 1}
+    out: {works: 2, apart: 3, say: same}
+  - in: {pair: 3, order: 2}
+    out: {works: 2, apart: 3, say: same}
+  - in: {pair: 4, order: 1}
+    out: {works: 2, apart: 3, say: para}
+  - in: {pair: 4, order: 2}
+    out: {works: 1, apart: 0, say: stop}
