@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure f7-02-opening-drawer-of-models from figs/F7/f7-02-opening-drawer-of-models.py, function drawer; fig:knd-drawer -->
-<metadata id="m3-figure">{"name": "f7-02-opening-drawer-of-models", "source": "figs/F7/f7-02-opening-drawer-of-models.py", "function": "drawer", "labels": ["fig:knd-drawer"], "sha256": "a0237dc56df897c03c506e5bd9283d14895c21435257b3734092b990b9b41508", "kind": "drawing", "alt": "An open drawer from above with forty small models of molecules in ten columns and four rows. The ones with red balls lie at the left, those with green balls in the middle, and the others at the right. Each model has a small number from 1 to 40."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-opening-drawer-of-models", "source": "figs/F7/f7-02-opening-drawer-of-models.py", "function": "drawer", "labels": ["fig:knd-drawer"], "sha256": "ab9eb91fa63fff476baf3b3dc1c72d6c25020c52850966235369b86e72fc5334", "kind": "drawing", "alt": "An open drawer from above with forty small models of molecules in ten columns and four rows. The ones with red balls lie at the left, those with green balls in the middle, and the others at the right. Each model has a small number from 1 to 40."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

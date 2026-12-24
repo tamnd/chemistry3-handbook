@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure f7-02-n-h-or-n-d from figs/F7/f7-02-n-h-or-n-d.py, function four; fig:knd-n-h-or-n-d -->
-<metadata id="m3-figure">{"name": "f7-02-n-h-or-n-d", "source": "figs/F7/f7-02-n-h-or-n-d.py", "function": "four", "labels": ["fig:knd-n-h-or-n-d"], "sha256": "837fbfc791abf177236df7f13e6110bef09b999a713150f6bec5044409db4967", "kind": "drawing", "alt": "Four pairs of plates, at a slant and from the top. Two triangles with corners over corners: the box D3h. Two triangles turned by 60 degrees: D3d. Two squares with corners over corners: D4h. Two squares turned by 45 degrees: D4d. In the straight pairs the blue axes across and the orange mirrors lie on the same lines. In the turned pairs the mirrors stand halfway between the axes."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-n-h-or-n-d", "source": "figs/F7/f7-02-n-h-or-n-d.py", "function": "four", "labels": ["fig:knd-n-h-or-n-d"], "sha256": "0e08c02de932d4e0fffdebf1df0bf6677439134b577dbddc8b8aa12a7d3b7b62", "kind": "drawing", "alt": "Four pairs of plates, at a slant and from the top. Two triangles with corners over corners: the box D3h. Two triangles turned by 60 degrees: D3d. Two squares with corners over corners: D4h. Two squares turned by 45 degrees: D4d. In the straight pairs the blue axes across and the orange mirrors lie on the same lines. In the turned pairs the mirrors stand halfway between the axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

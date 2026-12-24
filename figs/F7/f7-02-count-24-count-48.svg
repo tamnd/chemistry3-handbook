@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="221.12pt" viewBox="0 0 386.72 221.12">
 <!-- figure f7-02-count-24-count-48 from figs/F7/f7-02-count-24-count-48.py, function lists; fig:knd-count -->
-<metadata id="m3-figure">{"name": "f7-02-count-24-count-48", "source": "figs/F7/f7-02-count-24-count-48.py", "function": "lists", "labels": ["fig:knd-count"], "sha256": "b329a57a807685dc1b2aa16686b44e0b4a4902275d8f38180bfc5910104b66ca", "kind": "drawing", "alt": "Two lists. Methane: E, 8 C3 through a hydrogen atom, 3 C2 between two hydrogen atoms, 6 S4 on the same lines, 6 sigma d through two hydrogen atoms; together 24. Sulfur hexafluoride: E, 8 C3 and 6 C2 prime through corners and edges of the cube, 6 C4 and 3 C2 through fluorine atoms, i at the sulfur atom, 8 S6, 6 sigma d, 6 S4 and 3 sigma h; together 48."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-count-24-count-48", "source": "figs/F7/f7-02-count-24-count-48.py", "function": "lists", "labels": ["fig:knd-count"], "sha256": "8606f39c218bc1f5ef6aff1cc4bdff089fba74e6cbc27c72cbd773cb89f27dc6", "kind": "drawing", "alt": "Two lists. Methane: E, 8 C3 through a hydrogen atom, 3 C2 between two hydrogen atoms, 6 S4 on the same lines, 6 sigma d through two hydrogen atoms; together 24. Sulfur hexafluoride: E, 8 C3 and 6 C2 prime through corners and edges of the cube, 6 C4 and 3 C2 through fluorine atoms, i at the sulfur atom, 8 S6, 6 sigma d, 6 S4 and 3 sigma h; together 48."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

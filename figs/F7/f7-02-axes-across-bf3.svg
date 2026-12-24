@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f7-02-axes-across-bf3 from figs/F7/f7-02-axes-across-bf3.py, function both; fig:knd-axes-across-bf3 -->
-<metadata id="m3-figure">{"name": "f7-02-axes-across-bf3", "source": "figs/F7/f7-02-axes-across-bf3.py", "function": "both", "labels": ["fig:knd-axes-across-bf3"], "sha256": "12b9c30b30881343779348b3198316a62daeca2e9bf360979b77f2b5b008292d", "kind": "molecule-3d", "alt": "Left: flat boron trifluoride seen at a slant, with an upright blue axis of order 3 and three blue half-turn axes in the plane of the molecule. Right: the same from the top. Each half-turn axis goes in at a fluorine atom and comes out between the two others. Neighbours stand at 60 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-axes-across-bf3", "source": "figs/F7/f7-02-axes-across-bf3.py", "function": "both", "labels": ["fig:knd-axes-across-bf3"], "sha256": "5e0856a41d59d63df9ea489e73f1f4622dedc0a0fa65adb0c8e54283852f5e48", "kind": "molecule-3d", "alt": "Left: flat boron trifluoride seen at a slant, with an upright blue axis of order 3 and three blue half-turn axes in the plane of the molecule. Right: the same from the top. Each half-turn axis goes in at a fluorine atom and comes out between the two others. Neighbours stand at 60 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="134.72pt" viewBox="0 0 386.72 134.72">
 <!-- figure f7-02-check-one-axis from figs/F7/f7-02-check-one-axis.py, function five; fig:knd-one-axis -->
-<metadata id="m3-figure">{"name": "f7-02-check-one-axis", "source": "figs/F7/f7-02-check-one-axis.py", "function": "five", "labels": ["fig:knd-one-axis"], "sha256": "c11f0a7b06c6efb2d55682653a0b6b25d1851a66d2ab44a86423ab53f1ea91fa", "kind": "molecule-3d", "alt": "Five molecules without axes: methanal, trichloromethane, sulfur chloride pentafluoride with the chlorine atom at the top, boric acid, which is flat with three OH groups bent the same way round, and ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-check-one-axis", "source": "figs/F7/f7-02-check-one-axis.py", "function": "five", "labels": ["fig:knd-one-axis"], "sha256": "840bd6d4930904d1fe843c53030f7b5247af10427b4ffe4465778b43d672f452", "kind": "molecule-3d", "alt": "Five molecules without axes: methanal, trichloromethane, sulfur chloride pentafluoride with the chlorine atom at the top, boric acid, which is flat with three OH groups bent the same way round, and ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

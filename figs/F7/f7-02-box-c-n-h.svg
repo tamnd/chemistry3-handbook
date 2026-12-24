@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="170.72pt" viewBox="0 0 311.12 170.72">
 <!-- figure f7-02-box-c-n-h from figs/F7/f7-02-box-c-n-h.py, function flat; fig:knd-c-n-h -->
-<metadata id="m3-figure">{"name": "f7-02-box-c-n-h", "source": "figs/F7/f7-02-box-c-n-h.py", "function": "flat", "labels": ["fig:knd-c-n-h"], "sha256": "6b423db8088cc26e8f335ed1e8519481ab5c8dff30b6f083c4ab342fb43c1e2b", "kind": "molecule-3d", "alt": "A flat molecule lies in an orange plane: two carbon atoms with a double bond, and at each of them one hydrogen and one chlorine atom, the chlorine atoms on opposite sides. A blue half-turn axis stands on the plane in the middle of the bond. A purple ring in the middle marks the centre."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-box-c-n-h", "source": "figs/F7/f7-02-box-c-n-h.py", "function": "flat", "labels": ["fig:knd-c-n-h"], "sha256": "5f8921f9e3650e8cb248790c3a48fe9313e276829dbec31dd69152715e48d17b", "kind": "molecule-3d", "alt": "A flat molecule lies in an orange plane: two carbon atoms with a double bond, and at each of them one hydrogen and one chlorine atom, the chlorine atoms on opposite sides. A blue half-turn axis stands on the plane in the middle of the bond. A purple ring in the middle marks the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

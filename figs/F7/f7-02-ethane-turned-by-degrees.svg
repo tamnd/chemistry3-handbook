@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure f7-02-ethane-turned-by-degrees from figs/F7/f7-02-ethane-turned-by-degrees.py, function three; fig:knd-ethane-turned -->
-<metadata id="m3-figure">{"name": "f7-02-ethane-turned-by-degrees", "source": "figs/F7/f7-02-ethane-turned-by-degrees.py", "function": "three", "labels": ["fig:knd-ethane-turned"], "sha256": "2a9d7dc33acf0dbf33d311da32c7a962e7e2c5b7a6c22b36404683bda96267cf", "kind": "molecule-3d", "alt": "Three positions of ethane, from the side and along the bond. At 0 degrees each back hydrogen atom hides behind a front one, and there are three axes across and three mirrors along, on the same lines. At 30 degrees there are three axes across and no mirror. At 60 degrees there are three axes across, and three mirrors between them."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-ethane-turned-by-degrees", "source": "figs/F7/f7-02-ethane-turned-by-degrees.py", "function": "three", "labels": ["fig:knd-ethane-turned"], "sha256": "157000a9c8da86a477f1b2196eba3a8624a270cd97904841b2f0ab3a4598934d", "kind": "molecule-3d", "alt": "Three positions of ethane, from the side and along the bond. At 0 degrees each back hydrogen atom hides behind a front one, and there are three axes across and three mirrors along, on the same lines. At 30 degrees there are three axes across and no mirror. At 60 degrees there are three axes across, and three mirrors between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

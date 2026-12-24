@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f7-02-line-molecules from figs/F7/f7-02-line-molecules.py, function two; fig:knd-lines -->
-<metadata id="m3-figure">{"name": "f7-02-line-molecules", "source": "figs/F7/f7-02-line-molecules.py", "function": "two", "labels": ["fig:knd-lines"], "sha256": "21b106eec760feac424527bbaa92a81e61392113e08d305b2eef00d1e29b305f", "kind": "molecule-3d", "alt": "Left: hydrogen chloride upright on a blue line with a bent arrow around it, and one of the orange planes that contain the line. Right: carbon dioxide with the same, and in addition an orange plane across the middle, a purple ring as centre, and a blue half-turn axis across."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-line-molecules", "source": "figs/F7/f7-02-line-molecules.py", "function": "two", "labels": ["fig:knd-lines"], "sha256": "2e69a97c377d47b65f3c1d2429d06d697636dab864b5fafabd214b4dca4f2251", "kind": "molecule-3d", "alt": "Left: hydrogen chloride upright on a blue line with a bent arrow around it, and one of the orange planes that contain the line. Right: carbon dioxide with the same, and in addition an orange plane across the middle, a purple ring as centre, and a blue half-turn axis across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

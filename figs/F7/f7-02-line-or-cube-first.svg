@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure f7-02-line-or-cube-first from figs/F7/f7-02-line-or-cube-first.py, function three; fig:knd-line-or-cube -->
-<metadata id="m3-figure">{"name": "f7-02-line-or-cube-first", "source": "figs/F7/f7-02-line-or-cube-first.py", "function": "three", "labels": ["fig:knd-line-or-cube"], "sha256": "62a382916975d0fbad83dbb74172a151fd2d83a3598aa9b16a09e4de31200eb0", "kind": "molecule-3d", "alt": "Three molecules side by side. Carbon dioxide stands upright on a line with a bent arrow around it: any angle fits. Methane has four blue axes with filled triangles, one through each hydrogen atom. Ammonia has one such axis: it goes on to question 3."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-line-or-cube-first", "source": "figs/F7/f7-02-line-or-cube-first.py", "function": "three", "labels": ["fig:knd-line-or-cube"], "sha256": "316b9891e97a89e1cfc25044167ae299e38ecffa4c3df9bbcaf32789e3bd36c3", "kind": "molecule-3d", "alt": "Three molecules side by side. Carbon dioxide stands upright on a line with a bent arrow around it: any angle fits. Methane has four blue axes with filled triangles, one through each hydrogen atom. Ammonia has one such axis: it goes on to question 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f7-02-axes-across-hidden from figs/F7/f7-02-axes-across-hidden.py, function both; fig:knd-axes-across-hidden -->
-<metadata id="m3-figure">{"name": "f7-02-axes-across-hidden", "source": "figs/F7/f7-02-axes-across-hidden.py", "function": "both", "labels": ["fig:knd-axes-across-hidden"], "sha256": "ae6b1a083b02b9b2374c6d64b9434e617b7d2d0367a350b8f6d7cd6bd68c1823", "kind": "molecule-3d", "alt": "Left: allene upright, with a blue axis along the three carbon atoms and two blue half-turn axes across, through the middle carbon atom. Right: the molecule from the top. The upper hydrogen atoms are filled dots at 0 and 180 degrees, the lower ones are rings at 90 and 270 degrees. The two axes stand at 45 and 135 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-axes-across-hidden", "source": "figs/F7/f7-02-axes-across-hidden.py", "function": "both", "labels": ["fig:knd-axes-across-hidden"], "sha256": "3fe3bf1e72382a1306914a426d5c1a9bdfed33d69b0d2bbe33b996c2ff9b8674", "kind": "molecule-3d", "alt": "Left: allene upright, with a blue axis along the three carbon atoms and two blue half-turn axes across, through the middle carbon atom. Right: the molecule from the top. The upper hydrogen atoms are filled dots at 0 and 180 degrees, the lower ones are rings at 90 and 270 degrees. The two axes stand at 45 and 135 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

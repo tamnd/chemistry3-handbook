@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="192.32pt" viewBox="0 0 311.12 192.32">
 <!-- figure f7-02-error-stopped-at-the-first-axis from figs/F7/f7-02-error-stopped-at-the-first-axis.py, function stopped; fig:knd-error-axis -->
-<metadata id="m3-figure">{"name": "f7-02-error-stopped-at-the-first-axis", "source": "figs/F7/f7-02-error-stopped-at-the-first-axis.py", "function": "stopped", "labels": ["fig:knd-error-axis"], "sha256": "df9535c0623b58beee81d8e72a43b4a8d848581520d23c3c49c2c552459fe93b", "kind": "molecule-3d", "alt": "Left, with a red cross: allene from the side with an upright half-turn axis and two orange mirrors, and the name C2v with a question mark. Right, with a green hook: the molecule along the axis, with two blue axes across, halfway between the two orange mirrors, and the name D2d."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-error-stopped-at-the-first-axis", "source": "figs/F7/f7-02-error-stopped-at-the-first-axis.py", "function": "stopped", "labels": ["fig:knd-error-axis"], "sha256": "e824cdd4d3f4ead05459c7e465ad2a0dfd12677d910264161f096661fe99874c", "kind": "molecule-3d", "alt": "Left, with a red cross: allene from the side with an upright half-turn axis and two orange mirrors, and the name C2v with a question mark. Right, with a green hook: the molecule along the axis, with two blue axes across, halfway between the two orange mirrors, and the name D2d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

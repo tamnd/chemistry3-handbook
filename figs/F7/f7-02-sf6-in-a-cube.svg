@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure f7-02-sf6-in-a-cube from figs/F7/f7-02-sf6-in-a-cube.py, function three; fig:knd-sf6-cube -->
-<metadata id="m3-figure">{"name": "f7-02-sf6-in-a-cube", "source": "figs/F7/f7-02-sf6-in-a-cube.py", "function": "three", "labels": ["fig:knd-sf6-cube"], "sha256": "74c894c6378bd4b1743bd1a848044e2c1308e1882e40adde99e850a33970b729", "kind": "molecule-3d", "alt": "Sulfur hexafluoride in three cubes, with the fluorine atoms at the middles of the faces. First: three axes with squares go through the fluorine atoms. Second: four axes with triangles go through the corners. Third: six axes with lenses go through the middles of the edges."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-sf6-in-a-cube", "source": "figs/F7/f7-02-sf6-in-a-cube.py", "function": "three", "labels": ["fig:knd-sf6-cube"], "sha256": "c507ab835b121604d90a1c89637f4fb7feb397134833a280178a959a424efda5", "kind": "molecule-3d", "alt": "Sulfur hexafluoride in three cubes, with the fluorine atoms at the middles of the faces. First: three axes with squares go through the fluorine atoms. Second: four axes with triangles go through the corners. Third: six axes with lenses go through the middles of the edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

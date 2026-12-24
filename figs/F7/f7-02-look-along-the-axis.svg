@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.66pt" height="147.67pt" viewBox="0 0 293.66 147.67">
 <!-- figure f7-02-look-along-the-axis from figs/F7/f7-02-look-along-the-axis.py, function two; fig:knd-look-along -->
-<metadata id="m3-figure">{"name": "f7-02-look-along-the-axis", "source": "figs/F7/f7-02-look-along-the-axis.py", "function": "two", "labels": ["fig:knd-look-along"], "sha256": "814f21fa692d2b3da082bba37b25c17c288fde7282c93b8aa2551eab262adb1b", "kind": "drawing", "alt": "Two drawings along the main axis. Allene: two filled dots at the left and right, two rings at the top and bottom, and two dashed lines halfway between them. Ethane: three filled dots and three rings by turns around a circle, every 60 degrees, and three dashed lines, each halfway between a dot and a ring."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-look-along-the-axis", "source": "figs/F7/f7-02-look-along-the-axis.py", "function": "two", "labels": ["fig:knd-look-along"], "sha256": "ff80fbfc69d807633a40eede996e83a7831686e503d5fd2a7a5cf76be09f19d4", "kind": "drawing", "alt": "Two drawings along the main axis. Allene: two filled dots at the left and right, two rings at the top and bottom, and two dashed lines halfway between them. Ethane: three filled dots and three rings by turns around a circle, every 60 degrees, and three dashed lines, each halfway between a dot and a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

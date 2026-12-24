@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure f7-02-check-which-cube from figs/F7/f7-02-check-which-cube.py, function four; fig:knd-which-cube -->
-<metadata id="m3-figure">{"name": "f7-02-check-which-cube", "source": "figs/F7/f7-02-check-which-cube.py", "function": "four", "labels": ["fig:knd-which-cube"], "sha256": "30f30d0b15c16f6cb68e23dc4dcaaf3b1b8a60e7ec8d2deae077d8d566210158", "kind": "molecule-3d", "alt": "Four molecules without axes: tetrachloromethane, adamantane, which is a small cage of ten carbon atoms, sulfur hexafluoride, and sulfur chloride pentafluoride."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-check-which-cube", "source": "figs/F7/f7-02-check-which-cube.py", "function": "four", "labels": ["fig:knd-which-cube"], "sha256": "9bf5a0c7c241942d040279263e5507e83d1bf9c1b9ebf35f9ce568c7979ab1fc", "kind": "molecule-3d", "alt": "Four molecules without axes: tetrachloromethane, adamantane, which is a small cage of ten carbon atoms, sulfur hexafluoride, and sulfur chloride pentafluoride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

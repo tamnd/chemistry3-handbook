@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f7-02-box-c-n from figs/F7/f7-02-box-c-n.py, function two; fig:knd-c-n -->
-<metadata id="m3-figure">{"name": "f7-02-box-c-n", "source": "figs/F7/f7-02-box-c-n.py", "function": "two", "labels": ["fig:knd-c-n"], "sha256": "458c17b70c7caa5c0c77d439875908d74d5ec413b851e2ac649d7c35117408f5", "kind": "molecule-3d", "alt": "Left: hydrogen peroxide with an upright blue axis through the middle of the O-O bond, with the filled lens of order 2. A bent arrow leads around it. Right: the molecule along the O-O bond. The front hydrogen atom points up to the right, the back one up to the left, and the axis runs upright between them. The angle between the two bonds is about 112 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-box-c-n", "source": "figs/F7/f7-02-box-c-n.py", "function": "two", "labels": ["fig:knd-c-n"], "sha256": "03b21979e821ee1f1374139a5c4f56bbae04f98870fbe72c22e8cee5b71e8109", "kind": "molecule-3d", "alt": "Left: hydrogen peroxide with an upright blue axis through the middle of the O-O bond, with the filled lens of order 2. A bent arrow leads around it. Right: the molecule along the O-O bond. The front hydrogen atom points up to the right, the back one up to the left, and the axis runs upright between them. The angle between the two bonds is about 112 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

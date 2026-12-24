@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure f7-02-box-c-n-v from figs/F7/f7-02-box-c-n-v.py, function three; fig:knd-c-n-v -->
-<metadata id="m3-figure">{"name": "f7-02-box-c-n-v", "source": "figs/F7/f7-02-box-c-n-v.py", "function": "three", "labels": ["fig:knd-c-n-v"], "sha256": "987a3c90c540c2060ec68a1390a615d75529ad85987d5686a68508a3c8bbe7dc", "kind": "molecule-3d", "alt": "Water, ammonia and bromine pentafluoride, each with an upright blue axis and with orange planes that contain it. Water has two planes, ammonia three and bromine pentafluoride four."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-box-c-n-v", "source": "figs/F7/f7-02-box-c-n-v.py", "function": "three", "labels": ["fig:knd-c-n-v"], "sha256": "c6bbd4a39b560ba385a388c6e7dcce3060015ff2c1c60ba78227af696408b2da", "kind": "molecule-3d", "alt": "Water, ammonia and bromine pentafluoride, each with an upright blue axis and with orange planes that contain it. Water has two planes, ammonia three and bromine pentafluoride four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

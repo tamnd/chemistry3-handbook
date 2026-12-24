@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f7-02-box-poor from figs/F7/f7-02-box-poor.py, function three; fig:knd-poor -->
-<metadata id="m3-figure">{"name": "f7-02-box-poor", "source": "figs/F7/f7-02-box-poor.py", "function": "three", "labels": ["fig:knd-poor"], "sha256": "6e533ac28bae68f2583d9fad414ad1aeeb7febb0bfd271ec88e9a3834155e2c3", "kind": "molecule-3d", "alt": "Three molecules side by side. A carbon atom with one hydrogen, one fluorine, one chlorine and one bromine atom has nothing drawn in: the box C1, 1 move. Methanol has an orange plane through carbon, oxygen and two hydrogen atoms: the box Cs, 2 moves. A chain of two carbon atoms with equal atoms opposite has a purple ring in the middle: the box Ci, 2 moves."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-box-poor", "source": "figs/F7/f7-02-box-poor.py", "function": "three", "labels": ["fig:knd-poor"], "sha256": "8ab0c3c93a774cc876df5725aab0724575723fa0492d88403af771825afc782c", "kind": "molecule-3d", "alt": "Three molecules side by side. A carbon atom with one hydrogen, one fluorine, one chlorine and one bromine atom has nothing drawn in: the box C1, 1 move. Methanol has an orange plane through carbon, oxygen and two hydrogen atoms: the box Cs, 2 moves. A chain of two carbon atoms with equal atoms opposite has a purple ring in the middle: the box Ci, 2 moves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

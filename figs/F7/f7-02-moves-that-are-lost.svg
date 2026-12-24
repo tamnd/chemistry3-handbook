@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="206.72pt" viewBox="0 0 386.72 206.72">
 <!-- figure f7-02-moves-that-are-lost from figs/F7/f7-02-moves-that-are-lost.py, function stair; fig:knd-lost -->
-<metadata id="m3-figure">{"name": "f7-02-moves-that-are-lost", "source": "figs/F7/f7-02-moves-that-are-lost.py", "function": "stair", "labels": ["fig:knd-lost"], "sha256": "d039d30381795b28669007542ed4db5685ab359dcf1324d371c1022788328269", "kind": "drawing", "alt": "Methane at the top with 24 moves: E, 8 C3, 3 C2, 6 S4, 6 sigma d. An arrow leads down to the left to chloromethane, with E, 2 C3 and 3 sigma v, 6 moves. Another arrow leads down to the right to dichloromethane, with E, C2 and 2 sigma v, 4 moves. No arrow connects the two."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-moves-that-are-lost", "source": "figs/F7/f7-02-moves-that-are-lost.py", "function": "stair", "labels": ["fig:knd-lost"], "sha256": "4a1a1081ba12fb04372458aca2970f00206d6f9a2b50089db5979f8f5b39514f", "kind": "drawing", "alt": "Methane at the top with 24 moves: E, 8 C3, 3 C2, 6 S4, 6 sigma d. An arrow leads down to the left to chloromethane, with E, 2 C3 and 3 sigma v, 6 moves. Another arrow leads down to the right to dichloromethane, with E, C2 and 2 sigma v, 4 moves. No arrow connects the two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

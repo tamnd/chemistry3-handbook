@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="177.92pt" viewBox="0 0 311.12 177.92">
 <!-- figure f7-02-v-h-and-d from figs/F7/f7-02-v-h-and-d.py, function kinds; fig:knd-v-h-d -->
-<metadata id="m3-figure">{"name": "f7-02-v-h-and-d", "source": "figs/F7/f7-02-v-h-and-d.py", "function": "kinds", "labels": ["fig:knd-v-h-d"], "sha256": "d83dc5ef99343df7444e10c8f2194404721fdd51ae80ffc1acb972804179f7ce", "kind": "drawing", "alt": "Left: a square of four atoms from the top, with a blue square in the middle for the axis. Two broken orange lines run through the atoms and carry the letter v. Two more run between the atoms and carry the letter d. Right: the same square from the side. The orange plane that contains the four atoms carries the letter h."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-v-h-and-d", "source": "figs/F7/f7-02-v-h-and-d.py", "function": "kinds", "labels": ["fig:knd-v-h-d"], "sha256": "e9d932036495e39d2e178f26fbb101e131f8b91161d61e4688220397b5566e5e", "kind": "drawing", "alt": "Left: a square of four atoms from the top, with a blue square in the middle for the axis. Two broken orange lines run through the atoms and carry the letter v. Two more run between the atoms and carry the letter d. Right: the same square from the side. The orange plane that contains the four atoms carries the letter h."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

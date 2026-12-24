@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure f7-02-ball-of-sixty from figs/F7/f7-02-ball-of-sixty.py, function ball; fig:knd-ball -->
-<metadata id="m3-figure">{"name": "f7-02-ball-of-sixty", "source": "figs/F7/f7-02-ball-of-sixty.py", "function": "ball", "labels": ["fig:knd-ball"], "sha256": "b3a7b808a0fe62842ab0f8d76870f8e1cc660b99c241b6019fcec3290b604d82", "kind": "molecule-3d", "alt": "Left: a cage of sixty atoms like a football, with six blue axes. Each axis ends in a five-sided sign and goes through the middles of two opposite five-sided faces. Right: the front half of the cage along one of the axes, with a five-sided face in the middle and five six-sided faces around it."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-ball-of-sixty", "source": "figs/F7/f7-02-ball-of-sixty.py", "function": "ball", "labels": ["fig:knd-ball"], "sha256": "a0dda67eae635d79176478f2d920a459fae3ef438ad7a271e9606a87b273b945", "kind": "molecule-3d", "alt": "Left: a cage of sixty atoms like a football, with six blue axes. Each axis ends in a five-sided sign and goes through the middles of two opposite five-sided faces. Right: the front half of the cage along one of the axes, with a five-sided face in the middle and five six-sided faces around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

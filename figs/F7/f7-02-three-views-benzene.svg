@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f7-02-three-views-benzene from figs/F7/f7-02-three-views-benzene.py, function views; fig:knd-three-views -->
-<metadata id="m3-figure">{"name": "f7-02-three-views-benzene", "source": "figs/F7/f7-02-three-views-benzene.py", "function": "views", "labels": ["fig:knd-three-views"], "sha256": "c29420f1b5048417b32c7ee0103c546878766b5b81c9426899a4296c5c7792c6", "kind": "three-views", "alt": "Three views of benzene. What you see: a photograph of a closed bottle of benzene with a label. What the particles do: a flat ring of six carbon atoms, each with one hydrogen atom, with an upright axis of order 6. What the symbols say: twelve classes of moves, together 24."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-three-views-benzene", "source": "figs/F7/f7-02-three-views-benzene.py", "function": "views", "labels": ["fig:knd-three-views"], "sha256": "e07d8d08e68a0e214d803365e7786fed866b3c1fa4c0bba69d8f1db3a41c79fa", "kind": "three-views", "alt": "Three views of benzene. What you see: a photograph of a closed bottle of benzene with a label. What the particles do: a flat ring of six carbon atoms, each with one hydrogen atom, with an upright axis of order 6. What the symbols say: twelve classes of moves, together 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.12pt" height="163.52pt" viewBox="0 0 311.12 163.52">
 <!-- figure f7-02-check-axes-across from figs/F7/f7-02-check-axes-across.py, function two; fig:knd-check-across -->
-<metadata id="m3-figure">{"name": "f7-02-check-axes-across", "source": "figs/F7/f7-02-check-axes-across.py", "function": "two", "labels": ["fig:knd-check-across"], "sha256": "48547369cd4001b904b437630b1722edd9ef2055445ddb4da6ae4a6642d99386", "kind": "molecule-3d", "alt": "Left: flat xenon tetrafluoride with its upright axis of order 4. Right: staggered ethane with its upright axis of order 3. No axis across is drawn."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-check-axes-across", "source": "figs/F7/f7-02-check-axes-across.py", "function": "two", "labels": ["fig:knd-check-across"], "sha256": "1bfe4a60846c5df1cb8803259e1c553efdcbd7904eabf63ccc428a8c4d355d8e", "kind": "molecule-3d", "alt": "Left: flat xenon tetrafluoride with its upright axis of order 4. Right: staggered ethane with its upright axis of order 3. No axis across is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure f7-02-check-first-question from figs/F7/f7-02-check-first-question.py, function six; fig:knd-first-question -->
-<metadata id="m3-figure">{"name": "f7-02-check-first-question", "source": "figs/F7/f7-02-check-first-question.py", "function": "six", "labels": ["fig:knd-first-question"], "sha256": "2bce384331b904c4345e2e392e14536da65973064131bec481e169fd5fb00f0b", "kind": "molecule-3d", "alt": "Six molecules in a row, without axes: carbon dioxide, sulfur hexafluoride, trichloromethane, hydrogen cyanide, tetrachloromethane and xenon tetrafluoride."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-check-first-question", "source": "figs/F7/f7-02-check-first-question.py", "function": "six", "labels": ["fig:knd-first-question"], "sha256": "c3f09d4462f91420462ea49a2f19e34e92597ff5ebddadbea86af41081a11869", "kind": "molecule-3d", "alt": "Six molecules in a row, without axes: carbon dioxide, sulfur hexafluoride, trichloromethane, hydrogen cyanide, tetrachloromethane and xenon tetrafluoride."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

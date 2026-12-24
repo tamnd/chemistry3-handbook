@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f7-02-methane-in-a-cube from figs/F7/f7-02-methane-in-a-cube.py, function two; fig:knd-methane-cube -->
-<metadata id="m3-figure">{"name": "f7-02-methane-in-a-cube", "source": "figs/F7/f7-02-methane-in-a-cube.py", "function": "two", "labels": ["fig:knd-methane-cube"], "sha256": "49ce2e2b46246ab64c229957f736745e813818065b774e8fee405e3a97824050", "kind": "molecule-3d", "alt": "The same molecule of methane in two cubes. Four of the eight corners hold a hydrogen atom, the four others are empty rings. Left: four blue axes with triangles, each through one hydrogen atom and the free corner opposite. Right: three axes through the middles of the faces, each with a filled blue lens at one end and an open green square at the other."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-methane-in-a-cube", "source": "figs/F7/f7-02-methane-in-a-cube.py", "function": "two", "labels": ["fig:knd-methane-cube"], "sha256": "12abacc046d8551590b90eaf2851b8482677b542b2b8b52a80147e66cb2461ee", "kind": "molecule-3d", "alt": "The same molecule of methane in two cubes. Four of the eight corners hold a hydrogen atom, the four others are empty rings. Left: four blue axes with triangles, each through one hydrogen atom and the free corner opposite. Right: three axes through the middles of the faces, each with a filled blue lens at one end and an open green square at the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

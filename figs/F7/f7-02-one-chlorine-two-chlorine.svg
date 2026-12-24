@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure f7-02-one-chlorine-two-chlorine from figs/F7/f7-02-one-chlorine-two-chlorine.py, function five; fig:knd-chlorine -->
-<metadata id="m3-figure">{"name": "f7-02-one-chlorine-two-chlorine", "source": "figs/F7/f7-02-one-chlorine-two-chlorine.py", "function": "five", "labels": ["fig:knd-chlorine"], "sha256": "3f0a301f3c0eae5704cb8ed76904374824c59867e480567f8246dc12d6669994", "kind": "molecule-3d", "alt": "Five molecules in a row, with 0, 1, 2, 3 and 4 chlorine atoms. The outer two have four blue axes of order three and 24 moves. The ones with one and with three chlorine atoms have one axis of order three, three orange mirrors and 6 moves. The one in the middle has a half-turn axis, two mirrors and 4 moves."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-one-chlorine-two-chlorine", "source": "figs/F7/f7-02-one-chlorine-two-chlorine.py", "function": "five", "labels": ["fig:knd-chlorine"], "sha256": "0e6044b8b612d394a7feb2dc58d1232212d9f6f80c7be2059541493fcb0bd986", "kind": "molecule-3d", "alt": "Five molecules in a row, with 0, 1, 2, 3 and 4 chlorine atoms. The outer two have four blue axes of order three and 24 moves. The ones with one and with three chlorine atoms have one axis of order three, three orange mirrors and 6 moves. The one in the middle has a half-turn axis, two mirrors and 4 moves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

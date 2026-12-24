@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure f7-02-find-the-main-axis from figs/F7/f7-02-find-the-main-axis.py, function five; fig:knd-main-axis -->
-<metadata id="m3-figure">{"name": "f7-02-find-the-main-axis", "source": "figs/F7/f7-02-find-the-main-axis.py", "function": "five", "labels": ["fig:knd-main-axis"], "sha256": "11469cdec5af07bd2d71b729aa36ef6c928bf957cc3ecf40b4364de956b8bceb", "kind": "molecule-3d", "alt": "Five molecules, each with an upright blue axis. Water with the filled lens of order 2, ammonia with a triangle, bromine pentafluoride with a square, benzene with a hexagon. Allene has three axes of order 2: one along its three carbon atoms, drawn upright, and two thinner ones across."}</metadata>
+<metadata id="m3-figure">{"name": "f7-02-find-the-main-axis", "source": "figs/F7/f7-02-find-the-main-axis.py", "function": "five", "labels": ["fig:knd-main-axis"], "sha256": "3f784373bcbfd62db9238bbc993a792f3133b6f6a50eaf241889ca0e1540a0c7", "kind": "molecule-3d", "alt": "Five molecules, each with an upright blue axis. Water with the filled lens of order 2, ammonia with a triangle, bromine pentafluoride with a square, benzene with a hexagon. Allene has three axes of order 2: one along its three carbon atoms, drawn upright, and two thinner ones across."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
