@@ -10,3 +10,5 @@ pages: 698-707
 doi: 10.1080/14786441008636955
 open: false
 note: With a mathematical note by H. Bateman. Pages 698 to 704 read in a scan at McGill University. Page 700 has the counts of five minutes, and the table on page 701 the 2608 intervals.
+uses:
+  P6/01: "The four parts of the table on page 701 and the five minutes on page 700 test for pure chance."
