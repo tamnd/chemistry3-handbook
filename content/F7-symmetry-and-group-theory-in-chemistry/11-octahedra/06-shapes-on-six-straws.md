@@ -73,7 +73,7 @@ The model with six straws, the five cards, and the map of the six corners.
 | $x^2-y^2$ | $x$, $-x$, $y$, $-y$ | itself, opposite signs | no card: a leaf on $y$ and $z$ |
 | $z^2$ | $z$, $-z$, and the ring at the four others | itself | no card: the long lobes lie on $x$ |
 
-The first three cards change places with each other, and they never land on one of the two others. This is $\mathrm t_{2g}$. The last two can become shapes that are on no card. These shapes are mixtures of the two cards (@eq:oct-third-leaf). This is $\mathrm e_g$.
+The first three cards change places with each other, and they never land on one of the two others. This is $\mathrm t_{2g}$. The last two can become shapes that are on no card. These shapes are mixtures of the two cards @eq:oct-third-leaf. This is $\mathrm e_g$.
 
 The card $z^2$ shows only a cut through the cloud. After the quarter turn it stands in another plane. The ring goes all the way round, so the whole cloud is the same.
 
