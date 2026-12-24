@@ -353,7 +353,7 @@ symbols:
     meaning: "Mayr's number of a nucleophile in one solvent"
     concept: nucleophilicity
     volume: O3/10-nucleophiles-on-one-scale
-    local: false
+    local: true
   - latex: 's_\mathrm{N}'
     macro: ""
     meaning: "second number of Mayr for a nucleophile, a slope"
@@ -377,7 +377,7 @@ symbols:
     meaning: "how much a substrate feels the ionising power; 1 for tert-butyl chloride"
     concept: ionizing-power
     volume: O3/11-solvents-and-ion-pairs
-    local: false
+    local: true
   - latex: 'k_\mathrm{HA}'
     macro: ""
     meaning: "rate constant with a weak acid HA as the catalyst, in L/(mol s)"
