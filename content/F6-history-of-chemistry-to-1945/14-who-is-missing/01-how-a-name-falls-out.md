@@ -21,7 +21,7 @@ At each door there is a different reason to stay outside. At the first one you n
 Note what the definition does not say. It does not say that credit is a reward. Whether somebody *deserves* a statue is a question on which good people disagree. Whether somebody *did the weighing* is a question that a source can answer.
 
 ::: figure fig:wim-where-falls {fig=f6-14-where-the-name-falls-out width=1 interactive=where-the-name-falls-out}
-Six people of this volume at the four doors. A full dot means that the name stands there in a source that we opened. A ring in dashes means that it is missing there. The last door has a question mark, because the schoolbook is yours. In the moving figure you follow one person at a time.
+Five people of this volume at the four doors. A full dot means that a source has the work, or at the later doors the name. An orange ring means only sometimes, or late. A ring in dashes means that it is missing there. The last door has a question mark, because the schoolbook is yours. In the moving figure you follow one person at a time.
 :::
 
 ## Alice Ball, door by door {#sec:wim-ball-doors}
@@ -55,7 +55,7 @@ Hollmann's sentence of 1922 is worth reading slowly. We have it from two authors
 
 He does not call her a helper. He says who had the problem, and who solved it. One sentence of this kind, in print, was enough to bring the name back. In the 1970s two people in Hawaii, Stanley Ali and Kathryn Waddell Takara, came upon her independently of each other, and both told others about her, without much success. The plaque came in 2000. It gave credit to Dean too [@caldbick2026].
 
-Now the difficult part. *What exactly did Dean do?* One of our two sources says that he "published her discoveries as his own" [@caldbick2026]. The other one says that she could not print any of it, so "it is not certain exactly how far she got on the problem" [@parascandola2003, page 13]. Do these two contradict each other? Not quite. That he left out her name is a fact, and you can check it on the page. How much of the finished method was hers is a second question, and for this one the strongest witness is Hollmann, who had been there. He wrote that he could not see "any improvement whatsoever over the original technic as worked out by Miss Ball" [@caldbick2026]. We tell you both sentences, and who said them.
+Now the difficult part. *What exactly did Dean do?* One of our two sources says that he "published her discoveries as his own" [@caldbick2026]. The other one says that she could not print any of it, so "it is not certain exactly how far she got on the problem" [@parascandola2003, page 13]. Do these two contradict each other? Look closely. That he left out her name is a fact, and you can check it on the page. How much of the finished method was hers is a second question, and for this one the strongest witness is Hollmann, who had been there. He wrote that he could not see "any improvement whatsoever over the original technic as worked out by Miss Ball" [@caldbick2026]. We tell you both sentences, and who said them.
 
 ## Stefanie Horovitz, half named {#sec:wim-horovitz}
 

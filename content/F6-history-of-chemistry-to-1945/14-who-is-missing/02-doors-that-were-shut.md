@@ -9,7 +9,7 @@ We go back to London, to the year 1904. The Chemical Society is 63 years old and
 The society has just elected Marie Curie, as a fellow from abroad. Now nineteen women sign a letter to the President and the Council and ask to be let in as well [@raynercanham2003, pages 113 to 117]. (A *fellow* is what the society calls a full member.)
 
 ::: figure fig:wim-nineteen {fig=f6-14-nineteen-names width=1}
-The nineteen who signed in 1904, with the names under which they signed, and the later names of those who married. Seven of them are known to have become fellows of the society, and each of them has a full dot.
+The nineteen who signed in 1904, in alphabetical order. A married name stands in brackets. Seven of them are known to have become fellows of the society, and each of them has a full dot.
 :::
 
 You can see what kind of people sign such a letter. Ida Freund taught chemistry at a college for women in Cambridge. Edith Humphrey had written her thesis in Zurich. Millicent Taylor worked at a school in Cheltenham and did research in Bristol in her free time. At least once a week she rode there on her bicycle and back again, 80 miles together.
@@ -47,7 +47,7 @@ Read this twice. He does not say that they cannot do chemistry. He says that the
 
 People say "women were not allowed". It is worth asking each time: who did not allow it, and where was it written? There are three kinds of shut doors, and they open in different ways.
 
-A **law** or a charter stands on paper with a date and a seal. A parliament or a king must change it. A **rule** belongs to a house: a university, a society, a firm. A vote of the house is enough. A **habit** is written nowhere. "We have never done it" is a habit, and it can fall on one afternoon, when somebody simply comes in. Or it can last longer than any law, because there is nothing that you could strike out.
+A *law* or a charter stands on paper with a date and a seal. A parliament or a king must change it. A *rule* belongs to a house: a university, a society, a firm. A vote of the house is enough. A *habit* is written nowhere. "We have never done it" is a habit, and it can fall on one afternoon, when somebody simply comes in. Or it can last longer than any law, because there is nothing that you could strike out.
 
 The Chemical Society shows how thin the line is. In 1880 it asked a lawyer whether its charter shut women out. He said no, women could be admitted. The society did not admit them. In 1904 it asked another lawyer, and he said that for British women a new charter was needed [@raynercanham2003, pages 112 to 114]. The same charter, two lawyers, two answers. So was it a law? Mostly it was a habit that had looked for a law.
 

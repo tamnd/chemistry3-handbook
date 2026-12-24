@@ -46,7 +46,7 @@ And there is more in the same paper. In 1902 and in 1904 two other pupils of Wer
 *Check:* the test took nothing away from her that she had ever claimed. It gave two men a name, Zinggeler and Larisch. Had you ever heard of them?
 :::
 
-You see what the kind story had done. In order to give her a prize that she did not win, it had made *her* the one who did not look. Her real work, the careful making of a new substance, had become the prelude to a mishap.
+You see what the kind story had done. To give her a prize that she did not win, it had made *her* the one who did not look. Her real work, the careful making of a new substance, had become the prelude to a mishap.
 
 ::: remark rem:wim-two-errors (Two errors that are twins)
 To leave somebody out is an error. To say "she did it all" without a source is an error too, and it is the *same* one: both times somebody has written down what he expected, and not what he found. The second one feels better. That makes it more dangerous. When it comes to light, people stop believing the true stories as well.
@@ -64,13 +64,13 @@ And so it looks in the end. First the four lines, then the text.
 
 *Gap:* her work in industry.
 
-> **Edith Humphrey, chemist**
+> *Edith Humphrey, chemist*
 >
 > In October 1898 Edith Humphrey from London enrolled in Zurich, because in England no university gave a doctorate for her subject to a woman who
 
 Stop. We have crossed this sentence out. It sounds right, and we have no source for it. Clare de Brereton Evans had become a doctor of science in London at just about this time [@raynercanham2003, page 115]. That is how quickly it happens. Once more:
 
-> **Edith Humphrey, chemist**
+> *Edith Humphrey, chemist*
 >
 > In October 1898 Edith Humphrey from London enrolled in Zurich. There Alfred Werner worked in cellar rooms on compounds of cobalt. He made her his assistant, with a salary, the first woman in this post [@wikipediahumphrey2026]. In 1901 her thesis was accepted. In it she describes new salts. In them, as we would say today, one atom of cobalt holds four atoms of nitrogen of one kind and two of another. The bottles with her crystals are still in Zurich, and in 2015 they were studied with X-rays [@blacqueberke2015].
 >
@@ -81,7 +81,7 @@ Stop. We have crossed this sentence out. It sounds right, and we have no source 
 Read the last sentence again. It is not weak. It tells the next one where to dig: perhaps the firm has kept its laboratory books. A page with a gap in it is an invitation. A page without one is a wall.
 
 ::: check chk:wim-claim
-Which of these sentences is a claim that can be tested? (a) "He was far ahead of the others." (b) "Her name stands on the paper of 1914, and not in the lecture of 1919." (c) "She must have been very disappointed." (d) "Nobody before her had made this salt."
+Which of these sentences is a claim that can be tested? (a) "He was far ahead of the others." (b) "Her name stands on the paper of 1914, and not in the lecture of 1919." (c) "She must have been so disappointed." (d) "Nobody before her had made this salt."
 :::
 
 ## Now yours {#sec:wim-yours}

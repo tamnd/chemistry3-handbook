@@ -16,7 +16,7 @@ The hard part comes before you start. You think that a name is a name, and then 
 
 You need about 60 minutes, a chemistry book, two sheets like the one below, a pencil each, and a second person.
 
-1. *Write the rule.* Answer these five questions with yes or no, and write the answers on top of both sheets. Does a law with a name count (Boyle's law)? Does a unit count (the joule)? Does a thing count (the Bunsen burner)? Does somebody count who stands only below a picture? If a name comes back on another page, does it count again?
+1. *Write the rule.* Answer these five questions with yes or no, and write the answers on top of both sheets. Does a law with a name count (Boyle's law)? Does a unit count (the joule)? Does a thing count (a flask, a burner)? Does somebody count who stands only below a picture? If a name comes back on another page, does it count again?
 2. *Pick twenty pages by lot.* Do not take the pages that look good. Open the book twenty times with closed eyes, and write down the right-hand page each time.
 3. *Count on your own.* Go through the twenty pages. For each named person make one line: name, page, woman or man or not known, place of work if the book gives it, and what the person is named *for*.
 4. *The second person* takes the same twenty pages and the same rule. Do not talk while you count.

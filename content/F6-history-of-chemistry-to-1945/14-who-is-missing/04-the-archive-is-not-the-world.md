@@ -48,7 +48,7 @@ Is silence worth nothing, then? That would be too easy as well. Sometimes silenc
 
 So there is one good question, and with it you can weigh any silence: **If it had been so, would this source have told us?** If yes, the silence speaks. If no, it says nothing at all.
 
-Try it. The list of the fellows of the Chemical Society of 1904 has no woman. Would the list have told us? Certainly, because it is there to name every fellow. So there was none. *Good.* Now somebody goes further: "So there were no women in British chemistry." Would the list of the fellows have told us of them? No, because they were not allowed in. The conclusion goes too far, and the petition of the same year shows how far: about 150 women had printed papers in the journal of this very society.
+Try it. The list of the fellows of the Chemical Society of 1904 has no woman. Would the list have told us? Certainly, because it is there to name every fellow. So there was none. *Good.* Now somebody goes further: "So there were no women in British chemistry." Would the list of the fellows have told us of them? No, because they were not allowed in. The conclusion goes too far, and the petition of the same year shows how far: about 150 women had printed papers in the journal of this same society.
 
 It can be worse than silence. A paper can say something and be wrong. The birth certificate of Alice Ball and her death certificate have the word "white". The marriage paper of her parents says "Black" [@caldbick2026]. Somebody filled in these forms, and we do not know who told him what. Her family lived from photography, and yet only three pictures of her are known. Imagine a historian who had found nothing but the two certificates. He would never have known that he had before him the first African American with a master's degree of her college.
 
@@ -120,7 +120,7 @@ For the United States somebody has counted all doctor's degrees, in all fields t
 
 Put it into the figure. With 6.5 percent the chance of two or fewer is 46 percent, as good as a coin. With 13.5 percent, the number for all fields, it is 6 percent.
 
-What follows? If you want to know why there are two and not ten, the committee in Stockholm is the wrong place to look *first*. If the numbers of the United States are any guide, the list has more or less the share that the lecture halls had let in. The doors had shut long before (@sec:wim-when). This acquits nobody. A committee can still pass over somebody, and you would have to show it case by case, with the letters. But the number alone cannot show it.
+What follows? If you want to know why there are two and not ten, the committee in Stockholm is the wrong place to look *first*. If the numbers of the United States are any guide, the list has more or less the share that the lecture halls had let in. The doors had shut long before (@sec:wim-when). This acquits nobody. A committee can still pass over somebody, and you would have to show it case by case, with the letters. But the number by itself cannot show it.
 
 Take care on the other side too. "Not surprising" is not the same as "fair". The number is not surprising *because* so few were let in.
 
@@ -134,4 +134,4 @@ Two pairs of numbers for the United States, from the same study. The upper pair 
 
 In the same time real women came into the lecture halls: 19 percent of the first degrees in chemistry in 1966, and 48 percent in 2015. The picture in the head follows the world, but it limps behind. And it seems to be learnt, because small children do not have it as strongly as older ones.
 
-A group of biologists looked at textbooks of biology with the same question. The share of women who are named there grows in step with the share of women in the field, says their summary, and people of colour are still very rarely named [@wood2020]. For chemistry books we have not found an open study of this kind. Do you know what this means? The count that you will make in @sec:wim-count-your-book may be the first one of your book.
+A group of biologists looked at textbooks of biology with the same question. The share of women who are named there grows in step with the share of women in the field, says their summary, and people of colour are still seldom named [@wood2020]. For chemistry books we have not found an open study of this kind. Do you know what this means? The count that you will make in @sec:wim-count-your-book may be the first one of your book.
