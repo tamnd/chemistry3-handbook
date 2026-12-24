@@ -44,7 +44,7 @@ And the 1700 workplaces of @sec:cos-rule-ends? The plant of 1940 had 1800 people
 
 Can one bring an arrow from outside into the account of the firm? Yes: somebody makes a bill for it. A state can ask for money for each tonne of carbon dioxide. Let us see what this does to our tonne of ammonia.
 
-First the balance. Our 30 GJ of gas are $30/0.890 = 33.7$ kmol of methane. Each molecule of $\ce{CH4}$ has one atom of carbon, and in the end each one leaves as $\ce{CO2}$:
+First the balance. Our 30 GJ of gas are $30/0.890 = 33.7$ kmol of methane, counted as the gas is sold: one kilomole gives 0.890 GJ when the water condenses. Each molecule of $\ce{CH4}$ has one atom of carbon, and in the end each one leaves as $\ce{CO2}$:
 $$ \qty{33.7}{kmol} \times \qty{44.0}{kg/kmol} = \qty{1480}{kg} . $$
 So 1.48 t of carbon dioxide go with each tonne of ammonia.
 

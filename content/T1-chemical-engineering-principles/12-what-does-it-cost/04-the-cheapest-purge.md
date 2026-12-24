@@ -34,7 +34,7 @@ Go down the last column. It falls, it stands nearly still, and it rises again. T
 Two costs and their sum, for 100 mol of fresh gas. The unit is the price of one mole of fresh gas. The lost gas falls to the right, the pumping grows, and the sum has a lowest point.
 :::
 
-In Chapter 5 we took 10 percent. It was a good number to compute with, and it is a dear one to run with: 12.9 against 7.8. For our plant with its 1000 t in a day the difference is about 8 dollars for each tonne. That is nearly 3 million dollars in a year, for a valve that is open too wide.
+In Chapter 5 we took 10 percent. It was a good number to compute with, and it is a dear one to run with: 12.9 against 7.8. For our plant with its 1000 t in a day, and with a kilomole of fresh gas at 1.15 dollars, the difference is about 8.5 dollars for each tonne. That is nearly 3 million dollars in a year, for a valve that is open too wide.
 
 ## The last bit {#sec:cos-last-bit}
 

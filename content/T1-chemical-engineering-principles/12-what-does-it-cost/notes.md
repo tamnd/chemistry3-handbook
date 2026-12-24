@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The plant of this chapter does not exist. 1000 t in a day, 500 million dollars, 20 years, 10 percent, 30 GJ of gas and 17.5 million dollars for people and repairs are our round numbers, chosen so that the sums stay easy. The prices of pumping, of steam, of one more pan and of plant B are ours, too. The recycle and the lost gas come from the loop of Chapter 5, and the steam of the pans comes from @sec:enf-second-pan.
+The plant of this chapter does not exist. 1000 t in a day, 500 million dollars, 20 years, 10 percent, 30 GJ of gas and 17.5 million dollars for people and repairs are our round numbers, chosen so that the sums stay easy. The 30 GJ are counted as gas is sold, with the heat of the water that condenses. The 21.3, 18.6 and 28 GJ of @ex:cos-hydrogen-in-ammonia count the water as vapour, as the paper of 1997 does. The factor between the two is 1.11 for methane. The prices of pumping, of steam, of one more pan and of plant B are ours, too. The recycle and the lost gas come from the loop of Chapter 5, and the steam of the pans comes from @sec:enf-second-pan.
 
 The prices of ammonia, metals and stones are estimates and means of the U.S. Geological Survey, and the prices of European gas are from Eurostat [@eurostatgas2026]. They belong to their years. No number of this chapter is a price of today, and none of them tells you to buy or to sell.
 

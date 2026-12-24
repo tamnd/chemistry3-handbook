@@ -10,7 +10,7 @@ Four questions for any plant, any machine and any offer: paid once or again and 
 
 - *Price and cost* are two numbers from two places. A price has a currency, a year and a source (@sec:cos-price-and-cost).
 - *A tonne is a bar* with gas, people and plant in it. When a price moves, ask which part moves (@sec:cos-bar-of-a-tonne).
-- *Gas makes ammonia dear*, because its hydrogen comes from the gas: 21.3 GJ of the 30 (@ex:cos-hydrogen-in-ammonia).
+- *Gas makes ammonia dear*, because its hydrogen comes from the gas: 21.3 GJ, three quarters of what a good plant takes (@ex:cos-hydrogen-in-ammonia).
 - *Once and every year* are two units. The yearly share puts them on one axis (@thm:cos-yearly-share).
 - *A plant that stands still* still costs its share. Stop at once only when the price falls below the cost of what goes in (@sec:cos-hours).
 - *A larger size* costs less for each tonne, about with the power 0.6. This is a rule of thumb (@rem:cos-size).

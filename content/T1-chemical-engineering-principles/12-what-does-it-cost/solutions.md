@@ -5,7 +5,7 @@ title: Answers
 ## The questions of the sections
 
 ::: answer chk:cos-tonne
-1. In A the gas has grown: it got dearer, or the plant got older and needs more of it. In B the plant itself: it was dearer, or it stood still for some months, so fewer tonnes carry it. In C the people and repairs: a machine broke, or wages rose.
+1. In A the gas has grown: it got dearer, or the plant got older and needs more of it. In B the plant itself: it was dearer to build, or the loan has a higher rate. (A plant that stood still for some months does not fit. Then fewer tonnes carry the people too, and their part would be larger as well.) In C the people and repairs: a machine broke, or wages rose.
 2. Five hundred of *what* (dollars, euros), for how much (a tonne or a short ton), and in which year? And you ask for the source.
 3. The gas is 75 dollars now, so the tonne costs $75 + 50 + 168 = 293$ dollars. It fell by 20 percent, although the gas fell by half.
 4. The word "cost". The 1179 dollars are the *price*. What the maker spent was another number.

@@ -55,7 +55,7 @@ The same tonne in three views. What a visitor sees from the road, what the flow 
 
 ## Why gas? {#sec:cos-why-gas}
 
-30 GJ of gas for one tonne is a lot. It is the energy of nearly 900 L of petrol. Is this waste? Are the plants badly made? The balance of the hydrogen has the answer.
+30 GJ of gas for one tonne is a lot. It is the energy of about 900 L of petrol. Is this waste? Are the plants badly made? The balance of the hydrogen has the answer.
 
 ::: example ex:cos-hydrogen-in-ammonia (The hydrogen in a tonne)
 *The question.* How much hydrogen is in 1000 kg of ammonia? How much heat could this hydrogen give, if somebody burned it?
@@ -69,7 +69,9 @@ $$ \qty{88.1}{kmol} \times \qty{241.8}{MJ/kmol} = \qty{21.3}{GJ} . $$
 
 *Is there a floor?* Yes. The ammonia itself still gives 18.6 GJ when it burns. (That is 58.7 kmol with 316.8 MJ each. The rest of the 21.3 GJ left as heat when the hydrogen became ammonia.) A plant that took less than 18.6 GJ of gas would make energy out of nothing.
 
-*Look back.* A good plant of the 1990s took about 28 GJ for a tonne [@appl1997]. So the hydrogen is three quarters of it. The rest drives the machines and makes up for what is lost. Our 30 GJ are a round number for a plant that is good and not new.
+*Look back.* A good plant of the 1990s took about 28 GJ for a tonne [@appl1997]. So the hydrogen is three quarters of it. The rest drives the machines and makes up for what is lost.
+
+*Two ways of counting.* All three numbers of this example count heat with the water as vapour. The gas bill counts otherwise. It adds the heat that comes when the water condenses, and for the methane of natural gas this is $0.890/0.802 = 1.11$ times as much. So the 28 GJ of the good plant are 31 GJ on the bill. Our 30 GJ are paid by the bill. They are a round number for a good plant, counted as the gas is sold.
 :::
 
 So the ammonia plant is, seen from far away, a machine that turns gas into another form. When the price of gas moves, the price of ammonia must follow sooner or later. Does it? @fig:cos-gas-and-ammonia has eleven years of both.
