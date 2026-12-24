@@ -21,10 +21,10 @@ A flame needs grams of a pure substance, and most molecules have never been near
 Small rings are not only a toy of chemists. Many plants build them.
 
 ::: figure fig:str-nature {fig=o3-02-strained-rings-in-nature width=1}
-Three hydrocarbons from plants, each with a small ring in it. α-Pinene has a ring of four, 3-carene and sabinene have a ring of three. The rings of six and five share a side with them.
+Three hydrocarbons from plants, each with a small ring in it. α-Pinene has a ring of four, 3-carene and sabinene have a ring of three. In 3-carene and sabinene the larger ring shares one side with the small one, and in α-pinene two.
 :::
 
-α-Pinene is found in conifers [@wikipediapinene2026], and 3-carene smells of fir needles [@wikipediacarene2026]. Sabinene is one of the substances that make black pepper spicy [@wikipediasabinene2026]. The pure liquids catch fire easily, irritate the skin, and can kill when they are swallowed and get into the lungs [@pubchem2026]. The tree makes them with a ring that costs it about 100 kJ/mol. Nobody told it that such rings are uncomfortable.
+α-Pinene is found in conifers [@wikipediapinene2026], and 3-carene smells of fir needles [@wikipediacarene2026]. Sabinene is found in black pepper [@wikipediasabinene2026]. The pure liquids catch fire easily, irritate the skin, and can kill when they are swallowed and get into the lungs [@pubchem2026]. The tree makes them with a ring that costs it about 100 kJ/mol. Nobody told it that such rings are uncomfortable.
 
 ## Where it goes
 

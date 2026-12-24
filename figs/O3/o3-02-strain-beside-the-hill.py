@@ -11,9 +11,12 @@ from _o3_02_draw import FULL, page, axes, POINT, words, figure
 def strain_beside_the_hill(c):
     page(c, FULL, 2.95)
     at = axes(c, (1.5, 12.9, 1.3, 6.7), (60, 300), (130, 290), [100, 150, 200, 250, 300], [150, 200, 250], "strain, kJ/mol", "hill for the opening, kJ/mol")
-    side = {"cyclobutane": "left", "cyclopropane": "right", "bicyclo[3.1.0]hexane": "right", "bicyclo[2.1.1]hexane": "right", "bicyclo[2.2.0]hexane": "left", "bicyclo[2.1.0]pentane": "right", "spiropentane": "left"}
+    side = {"cyclobutane": "left", "cyclopropane": "right", "bicyclo[3.1.0]hexane": "right", "bicyclo[2.2.0]hexane": "left", "bicyclo[2.1.0]pentane": "right"}
     for n in HILLS:
         s, h = hill(n)
         x, y = at(s, h)
         c.circle((x, y), 0.1, fill=POINT, color=POINT, width=0.6)
-        words(c, x + (0.22 if side[n] == "right" else -0.22), y, n, pos="right" if side[n] == "right" else "left")
+        if n in ("spiropentane", "bicyclo[2.1.1]hexane"):
+            words(c, x, y + (0.32 if n == "spiropentane" else -0.34), n)
+        else:
+            words(c, x + (0.22 if side[n] == "right" else -0.22), y, n, pos="right" if side[n] == "right" else "left")

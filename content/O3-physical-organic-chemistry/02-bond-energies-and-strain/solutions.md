@@ -60,7 +60,7 @@ title: Answers and Solutions
 :::
 
 ::: answer exr:str-isomers
-1. All four burn to the same six $\ce{CO2}$ and seven $\ce{H2O}$. So the one that starts highest gives most: hexane has the tallest bar, then 2-methylpentane, 2,3-dimethylbutane and 2,2-dimethylbutane.
+1. All four burn to the same six $\ce{CO2}$ and seven $\ce{H2O}$. So the one that starts highest gives most: hexane has the tallest bar, B, then come 2-methylpentane (D), 2,3-dimethylbutane (A) and 2,2-dimethylbutane (C).
 2. $185.6 - 167.2 = 18.4$ kJ/mol of about 4190, or 0.4 percent.
 3. As four bars of the same height, for all four have five C−C and fourteen C−H bonds.
 :::
@@ -68,7 +68,7 @@ title: Answers and Solutions
 ## Two ideas at once
 
 ::: solution exr:str-fused
-1. Bicyclo[2.1.0]pentane has three $\ce{CH2}$ and two $\ce{CH}$. The bill is $-62.1 - 15.9 = -78.0$, so the strain is $158.0 + 78.0 = 236.0$. In the same way bicyclo[3.1.0]hexane has 137.7, and bicyclo[4.1.0]heptane 121.5 or 130.5. Spiropentane has four $\ce{CH2}$ and one $\ce{C}$: $-82.8 + 2.1 = -80.7$, and the strain is 265.8.
+1. Bicyclo[2.1.0]pentane has three $\ce{CH2}$ and two $\ce{CH}$. The bill is $-62.1 - 15.9 = -78.0$, so the strain is $158.0 + 78.0 = 236.0$. In the same way bicyclo[3.1.0]hexane has 137.7, and bicyclo[4.1.0]heptane 121.5 or 130.5. Spiropentane has four $\ce{CH2}$ and one $\ce{C}$: $-82.84 + 2.09 = -80.75$, and the strain is 265.9.
 2. The sums are $115.4 + 109.4 = 224.8$, $115.4 + 27.1 = 142.5$, $115.4 + 1.1 = 116.5$ and $2 \times 115.4 = 230.8$. The first three are off by 11, −5, and 5 or 14. @fig:str-answer-fused shows them. Nearest are the two larger molecules, but with two flames that differ by 9 nobody can say which of the two.
 3. The sum is 35 too small. In cyclopropane each carbon atom gives less s to the ring and more to its two hydrogen atoms (@ex:str-share-of-s). The middle atom of spiropentane has no hydrogen atoms. All four of its bonds are in small rings, and none can take the s that the others do not need.
 
