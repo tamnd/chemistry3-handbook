@@ -40,6 +40,10 @@ Một mẫu có nồng độ $c_0$ của một chất. Tín hiệu tỉ lệ v�
 3. Nó bằng 0 khi $k\,(c_0 + x) = 0$. Vì $k$ khác 0 nên $x = -c_0$.
 :::
 
+::: lean der:cal-crossing
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng đường thẳng cắt trục tại $-c_0$ và không cắt ở chỗ nào khác, với mọi độ dốc $k$ khác không. Nó cũng kiểm tra rằng hai phần mẫu có lượng thêm khác nhau là đủ: hai tín hiệu của chúng cho ra $c_0$, và không cần biết $k$. Điều tín hiệu tỉ lệ với nồng độ tổng, với cùng một $k$ trong mọi phần mẫu, thì đưa vào làm giả thiết. Chỉ thí nghiệm của bạn mới kiểm tra được điều đó.
+:::
+
 @fig:cal-additions-slider cho bạn thấy điều đó. Bạn làm món súp đặc hơn, đường thẳng ngày càng thoải, và chỗ cắt không nhúc nhích.
 
 ::: figure fig:cal-additions-slider {fig=a1-11-additions-slider interactive=additions-slider width=1}

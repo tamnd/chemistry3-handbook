@@ -24,6 +24,10 @@ $$ \text{phần của không khí} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{
 và với hai hộp kia cũng như vậy. Bạn không cần biết đã cho vào bao nhiêu. Bạn đã đổi mỗi hộp lấy lượng nước chứa được bằng ấy, như trong @sec:mvl-size-counts.
 :::
 
+::: lean der:mvl-three-boxes
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần của không khí đúng như công thức ở đây. Nó cũng kiểm tra điều đó cho số hộp bất kì: tổng lượng biến mất khỏi mỗi phần, và các phần cộng lại bằng 1. Điều mỗi hộp chứa một lượng tỉ lệ với $c$ thì đưa vào làm giả thiết. Điều này cần một căn phòng kín và đủ thời gian.
+:::
+
 ::: example ex:mvl-small-world (DDT và benzene trong thế giới nhỏ)
 Hãy lấy DDT với $K_\mathrm{aw} = 3{,}4\times 10^{-4}$ và $K_\mathrm{d} = 3030$ L/kg, và benzene với $K_\mathrm{aw} = 0{,}22$ và $K_\mathrm{d} = 1{,}4$ L/kg. Chúng ở đâu?
 
