@@ -1,0 +1,11 @@
+key: wikipediagraphcanonization2026
+type: web
+title: Graph canonization
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Graph_canonization
+accessed: 2026-12-24
+open: true
+note: "What a canonical form of a graph is, and that nobody knows yet whether there is an algorithm for all graphs whose time grows only as a power of their size."
+uses:
+  F5/11: "The canonical form, and the open question behind it."

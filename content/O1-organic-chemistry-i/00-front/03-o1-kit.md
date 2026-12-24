@@ -13,7 +13,7 @@ The kit of the home labs. A dot means that a home lab of this chapter uses the t
 :::
 
 | Kit | What it holds for this volume | Our estimate |
-| --- | ------------------------------------ | --- |
+| ------------ | ------------------------------------ | ------------ |
 | Models | modelling clay in four colours, wooden toothpicks, two pipe cleaners, dry beans. A box of plastic models from a shop is good to have, and no lab needs it | from 0 US dollars |
 | Kitchen | sugar, salt, butter, vegetable oil, turmeric, a carrot, a lemon, food vinegar with 5 % acid, plain hand soap, coffee filters, a paper bag, clear glasses, three clear plastic cups with lids, a kitchen scale | it is there |
 | Measuring | a measuring jug, a thermometer without mercury, a ruler, rubber bands of one kind, safety glasses for everybody at the table | 25 US dollars |

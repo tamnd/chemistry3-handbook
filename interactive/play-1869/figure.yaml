@@ -1,0 +1,74 @@
+# F6, chapter 9. The 63 cards are laid in the order of the weights of 1869, each on its place on the sheet of 1869. The table marks
+# the cards whose behaviour does not go with the place. The still picture is figs/F6/f6-09-wrong-places.py.
+inputs:
+  - key: step
+    label: {en: "Lay the next card", vi: "Đặt lá bài tiếp theo"}
+    min: 1
+    max: 63
+    step: 1
+    start: 1
+readout:
+  - key: weight
+    label: {en: "Weight of this card in 1869", vi: "Khối lượng của lá bài này năm 1869"}
+    digits: 1
+  - key: cry
+    label: {en: "Cards that cry out so far", vi: "Số lá bài sai chỗ cho đến nay"}
+    digits: 0
+  - key: rare
+    label: {en: "Rare earths for the sheet of doubt", vi: "Số đất hiếm phải để riêng vì còn nghi ngờ"}
+    digits: 0
+say:
+  easy:
+    en: "The card goes under its friends. The first cards are easy."
+    vi: "Lá bài nằm cùng hàng với các nguyên tố giống nó. Những lá đầu tiên rất dễ."
+  fits:
+    en: "The card sits with its friends."
+    vi: "Lá bài nằm cùng các nguyên tố giống nó."
+  rare:
+    en: "A rare earth. It has no friends in its line. Lay it on the sheet of doubt and go on."
+    vi: "Một đất hiếm. Trong hàng của nó không có nguyên tố nào giống nó. Hãy để riêng và chơi tiếp."
+  in:
+    en: "Indium, 75.6. Arsenic already has the place at 75, and indium is a soft metal. It lands at the foot of the sheet."
+    vi: "Indi, 75,6. Arsenic đã giữ chỗ ở 75, còn indi là một kim loại mềm. Nó bị đặt ở cuối tờ giấy."
+  u:
+    en: "Uranium, 116. One of the heaviest metals sits in the line of aluminium, one of the lightest."
+    vi: "Urani, 116. Một trong những kim loại nặng nhất nằm cùng hàng với nhôm, một trong những kim loại nhẹ nhất."
+  th:
+    en: "Thorium, 118. Tin has 118 as well. Two cards, one chair."
+    vi: "Thori, 118. Thiếc cũng có 118. Hai lá bài, một chỗ ngồi."
+  te:
+    en: "Tellurium, 128. It sits well, but iodine with 127 is lighter and comes after it. The order runs backwards."
+    vi: "Teluri, 128. Nó ngồi đúng họ, nhưng iod với 127 lại nhẹ hơn mà đứng sau. Thứ tự bị đảo ngược."
+  au:
+    en: "Gold, 197. It sits with aluminium, and its friends copper and silver are two lines higher."
+    vi: "Vàng, 197. Nó nằm cùng nhôm, còn các bạn của nó là đồng và bạc ở trên đó hai hàng."
+  hg:
+    en: "Mercury, 200. It took the chair of gold behind silver. Its own chair behind cadmium is empty."
+    vi: "Thủy ngân, 200. Nó chiếm chỗ của vàng sau bạc. Chỗ của chính nó sau cadmi thì trống."
+  tl:
+    en: "Thallium, 204. It sits with lithium, sodium and potassium."
+    vi: "Tali, 204. Nó nằm cùng lithi, natri và kali."
+  pb:
+    en: "Lead, 207. It sits with calcium and barium, and the chair behind tin is empty."
+    vi: "Chì, 207. Nó nằm cùng calci và bari, còn chỗ sau thiếc thì trống."
+  end:
+    en: "All 63 cards lie. Eight cry out, and five rare earths are in doubt. Would you still believe the pattern?"
+    vi: "Cả 63 lá đã nằm trên bàn. Tám lá sai chỗ, năm đất hiếm còn nghi ngờ. Bạn có còn tin vào quy luật này không?"
+# Counted in Python from data/F6/cards-1869/extract/cards.csv.
+checks:
+  - in: {step: 1}
+    out: {weight: 1, cry: 0, rare: 0, say: easy}
+  - in: {step: 17}
+    out: {weight: 40, cry: 0, rare: 0, say: easy}
+  - in: {step: 18}
+    out: {weight: 50, cry: 0, rare: 0, say: fits}
+  - in: {step: 22}
+    out: {weight: 56, cry: 0, rare: 1, say: rare}
+  - in: {step: 30}
+    out: {weight: 75.6, cry: 1, rare: 2, say: in}
+  - in: {step: 51}
+    out: {weight: 128, cry: 4, rare: 5, say: te}
+  - in: {step: 62}
+    out: {weight: 207, cry: 8, rare: 5, say: pb}
+  - in: {step: 63}
+    out: {weight: 210, cry: 8, rare: 5, say: end}

@@ -1,0 +1,11 @@
+key: wikipediafastfourier2026
+type: web
+title: "Fast Fourier transform"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Fast_Fourier_transform
+accessed: 2026-12-24
+open: true
+note: "Read for the history: Gauss in 1805 with the paths of Pallas and Juno, Danielson and Lanczos in 1942, Cooley and Tukey in 1965, and the talk about sensors for nuclear tests."
+uses:
+  F5/07: "The history of the fast way."
