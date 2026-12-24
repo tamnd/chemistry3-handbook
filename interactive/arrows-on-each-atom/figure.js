@@ -70,7 +70,7 @@ chbFigure("arrows-on-each-atom", (function () {
       return n;
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 130, scale: 118 }, d = DIAGONAL[v.move - 1], now = SPOTS.map(function (p) { return room(go(p, d)); });
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 130, scale: 110 }, d = DIAGONAL[v.move - 1], now = SPOTS.map(function (p) { return room(go(p, d)); });
       var mol = { atoms: now.map(function (p, i) { return [SPOTS[i][0]].concat(p); }), bonds: [[0, 1, 1], [0, 2, 1]] }, pieces = S.molecule(mol, o, t.f2);
       var k = [[d[0], 0, 0], [0, d[1], 0], [0, 0, d[2]]];
       now.forEach(function (p, i) {

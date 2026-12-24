@@ -70,7 +70,7 @@ chbFigure("box-c-n-h", (function () {
       return { miss: miss, say: miss ? "wrong" : ["start", "turn", "mirror", "centre"][v.do] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 145, scale: 62 }, one = LIST[v.pick - 1], s = SIGNS[v.do];
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 145, scale: 54 }, one = LIST[v.pick - 1], s = SIGNS[v.do];
       function f(p) { return [s[0] * p[0], s[1] * p[1], s[2] * p[2]]; }
       var pieces = model(f, one.atoms, one.bonds, o, t).concat([dot(f(one.atoms[0].slice(1)), o, t)]);
       if (v.do === 1) pieces = pieces.concat(axis([0, 1, 0], 1.7, 2, o, t, false, BLUE));

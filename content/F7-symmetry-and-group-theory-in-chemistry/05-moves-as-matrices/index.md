@@ -8,7 +8,7 @@ A photograph, and what a phone makes of it with four numbers. The first two sets
 
 You took a photograph and the head lies on its side. One touch, and the picture stands upright. A photograph of 4000 by 3000 points has twelve million points, and each of them went to a new place. How did the phone know where?
 
-It does not know what a head is. It has four numbers. For a point that lies $x$ to the right and $y$ above the middle, it does two small sums: the new $x$ is the first number times $x$ plus the second times $y$, and the new $y$ is the third times $x$ plus the fourth times $y$. Then it takes the next point and does the same with the same four numbers, twelve million times.
+For this it need not know what a head is. It has four numbers. For a point that lies $x$ to the right and $y$ above the middle, it does two small sums: the new $x$ is the first number times $x$ plus the second times $y$, and the new $y$ is the third times $x$ plus the fourth times $y$. Then it takes the next point and does the same with the same four numbers, twelve million times.
 
 For a quarter turn the four numbers are 0, −1, 1, 0. For a mirror that exchanges above and below they are 1, 0, 0, −1. Now somebody gives you 0.8, −0.6, 0.6, 0.8. Does the face turn? Is it mirrored? Does it get longer or thinner? You could take a pencil and try a few points. At the end of the first section you will see the answer by looking at the four numbers.
 

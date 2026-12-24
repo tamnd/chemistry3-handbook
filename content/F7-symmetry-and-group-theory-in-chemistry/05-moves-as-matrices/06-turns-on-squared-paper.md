@@ -29,7 +29,7 @@ You need five sheets of squared paper, a pencil, an eraser and a ruler. The lab 
 
 3. Here are four matrices, by their rows. A: (0, −1) and (1, 0). B: (−1, 0) and (0, 1). C: (0, 1) and (1, 0). D: (0.8, −0.6) and (0.6, 0.8).
 4. For each matrix, compute the new places of P, Q and R. Row on column: the first new number is the first row times the old numbers, the second is the second row times the old numbers.
-5. Draw the new triangle on a sheet of its own. Write the letter of the matrix on the *back* of the sheet and nothing on the front.
+5. Draw the new triangle on a sheet of its own, and write P, Q and R at its new corners. Write the letter of the matrix on the *back* of the sheet and no other word on the front.
 
 **Test before you go on.**
 
