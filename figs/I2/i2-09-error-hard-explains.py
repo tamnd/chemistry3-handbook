@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 
 @figure("i2-09-error-hard-explains", size=(FULL, 2.15), aspect="auto", kind="drawing",
         alt="Left, two boxes with arrows that go round: it holds iodide, because it is soft; it is soft, because it holds iodide. Right, a box with the words charge, size, loose "
-            "cloud, heat, and an arrow from it to a box it holds iodide.")
+            "cloud, and an arrow from it to a box it holds iodide.")
 def circle(c):
     page(c, FULL, 2.15)
 
@@ -31,4 +31,4 @@ def circle(c):
     box(10.0, 4.05, 3.3, ("it holds iodide",))
     c.arrow((10.0, 2.2), (10.0, 3.6), color=HARD, width=1.8)
     c.text((10.2, 2.9), STRUT + "because", pos="right", gap=0, color=HARD)
-    box(10.0, 1.4, 5.4, ("charge, size, loose cloud, heat:", "measured without any halide"), HARD, tint(HARD, 0.86))
+    box(10.0, 1.4, 5.4, ("charge, size, loose cloud:", "measured without any halide"), HARD, tint(HARD, 0.86))

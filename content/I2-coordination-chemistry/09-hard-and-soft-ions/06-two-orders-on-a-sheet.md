@@ -59,4 +59,6 @@ Now your borders. Did you put manganese(II) with the hard ions or into the middl
 
 Sort the ions again, this time by the fluoride column only. Which three stand at the top? What does the charge of an ion do to its place in this order, and what does it do to its place in yours?
 
+*Our answer, for the time after yours.* At the top stand C, B and J, that is, iron(III), lead and copper. By fluoride the charge decides: the only ion with 3+ is far ahead with 6.04, the eight ions with 2+ lie between 1.20 and 1.85, and silver with 1+ is last with 0.40. In your order by $s$ iron(III) stands at one end as well. But silver and mercury stand together at the other end, with 1+ and 2+, and the ions with 2+ are spread from $-1.60$ to $+5.73$. There the charge no longer decides.
+
 *What was measured here, and by whom.* The constants were measured by many people and judged by a few. You did not measure anything. You asked a table a question that nobody had written into it.

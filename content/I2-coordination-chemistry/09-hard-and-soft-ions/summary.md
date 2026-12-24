@@ -16,9 +16,9 @@ Hard and soft on one page: how to know them, what they are found with, what push
 - *One element, two classes.* Iron(III) is hard, iron(II) is in the middle.
 - *In the ground* hard metals come with oxygen and soft ones with sulfur. In the middle both occur.
 - *Two shares.* $T\Delta S^\circ = \Delta H^\circ - \Delta G^\circ$. Fluorides take in heat and go by freedom. The iodide of mercury goes by heat.
-- *Heating* makes hard pairs a little stronger and soft pairs weaker.
+- *Heating* makes a step stronger that takes in heat, and a step weaker that gives heat. Aluminium with fluoride gains a little, mercury with iodide loses.
 - *Hard does not mean strong.* Sodium with fluoride has a constant of 0.63.
-- *The liquid belongs to the constant.* Zinc with iodide goes from 0.03 in water to 30,000 in acetonitrile.
+- *The liquid belongs to the constant.* Zinc with iodide goes from 0.03 in water to 30,000 in acetonitrile, in the numbers of one paper.
 - *The rule sorts and does not explain.* Use it for a guess, then ask for a number.
 
 ## What goes wrong, and what helps

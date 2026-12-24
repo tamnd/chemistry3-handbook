@@ -53,6 +53,8 @@ They stand in a data file of a program of the U.S. Geological Survey. The file w
 The road of one number, from a bottle to this page. At the fourth station it was changed: the makers of the file computed what the constant would be without other ions in the water. The two numbers under the picture are for aluminium(III) with fluoride.
 :::
 
+For three metals we did a sum ourselves. The file starts from mercury(II), chromium(III) and tin(II) that already hold hydroxide from the water, and we want to start from the ion with water only. So for these three each number of ours is a difference of two lines of the file.
+
 One thing was changed on the way. An ion in water is surrounded by all the other ions, and they weaken the pull between M and X. The more salt is in the water, the more. (The amount of salt is counted as the *ionic strength*, @def:act-ionic-strength.) So a constant belongs to one ionic strength, as it belongs to one temperature. The makers of the file moved each number to an ionic strength of 0, that is, to water without any other ions, with a formula.
 
 Many printed tables use 0.1 mol/L instead, because one can measure there. The two kinds do not agree, and must not:
@@ -107,7 +109,7 @@ Lead(II) has 1.85, 1.55, 1.70 and 2.00 for the four halides. If you try to read 
 | cadmium(II) | +0.78 | +0.88 | no fluoride |
 | silver(I) | +2.91 | +2.91 | +3.46 |
 
-*What does it say?* For iron, zinc, cadmium and silver the three agree about the sign, and nearly about the size. For lead they do not agree about the sign. A step of 0.3 is smaller than the difference between two good tables. So the honest sentence is: *lead shows no order that we can see.*
+*What does it say?* For iron, zinc and silver the three agree about the sign, and nearly about the size. So do the two that have cadmium. For lead they do not agree about the sign. A step of 0.3 is smaller than the difference between two good tables. So the honest sentence is: *lead shows no order that we can see.*
 
 *One more thing.* Two of the tables can have a number from the same paper. That they agree is less than two votes.
 :::

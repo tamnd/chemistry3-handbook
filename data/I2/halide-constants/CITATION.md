@@ -30,6 +30,6 @@ Three data files of the program PHREEQC, by D. L. Parkhurst and C. A. J. Appelo,
 ## Uncertainty
 
 - The file gives no errors. Two tables can differ by some tenths, and in a few rows by one or two. The three files stand side by side for this reason.
-- The manual says that the way to an ionic strength of 0 becomes less reliable above 0.5. Rows that were measured at 0.5 or more are drawn hollow in the figures of the chapter.
+- The manual says that the way to an ionic strength of 0 becomes less reliable above 0.5. Rows that were measured at more than 0.5 are drawn hollow in the figures of the chapter, and so are rows for which the file does not say it. Three rows of mercury(II), measured at 0.5, are drawn full.
 - The heats of chromium(III) do not agree with each other, and the chapter does not use them. The heat of silver with fluoride has the opposite sign in the two other files.
 - `fetch.py --check` compares the csv files with their checksums, and `fetch.py DIR` makes them again from the three files. A program did this on 2026-12-24 with no fault. No person has compared the rows.
