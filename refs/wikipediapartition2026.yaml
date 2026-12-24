@@ -1,0 +1,11 @@
+key: wikipediapartition2026
+type: web
+title: "Partition function (statistical mechanics)"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Partition_function_(statistical_mechanics)
+accessed: 2026-12-24
+open: true
+note: The letter Z stands for the German word Zustandssumme, the sum over states. We used only this sentence. The year is the year of reading.
+uses:
+  P6/03: "Where the letter Z comes from."
