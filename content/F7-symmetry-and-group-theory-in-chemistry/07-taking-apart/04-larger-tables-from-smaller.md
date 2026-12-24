@@ -40,7 +40,7 @@ Two things with eight moves in five classes: a pyramid on a square, and allene. 
 
 *And allene.* It has no quarter turn. It has the improper turn $S_4$, two half turns $C_2'$ across the axis and two mirrors $\sigma_\mathrm{d}$ (@ex:knd-allene). Again two improper turns make $C_2$, and $S_4$ with a $C_2'$ makes a $\sigma_\mathrm{d}$. The table of the moves has the same pattern, so $\mathrm{D_{2d}}$ has the numbers of $\mathrm{C_{4v}}$. You will find the places of $x$, $y$ and $z$ in @exr:apt-d2d-from-c4v.
 
-*The flat square*, like xenon tetrafluoride, has the turns of the pyramid, four half turns across and a centre. The turns make $\mathrm{D_4}$, again with the same numbers. The centre doubles it: $\mathrm{D_{4h}}$ has ten rows.
+*The flat square*, like xenon tetrafluoride, has the turns of the pyramid, four half turns across and a centre. The turns make $\mathrm{D_4}$, again with the same numbers. The centre doubles it: $\mathrm{D_{4h}}$ has ten rows. Take care with the pair. Its numbers under the turns come from the arrows $x$ and $y$. The centre reverses both arrows, so $x$ and $y$ themselves are in $\mathrm{E_u}$ and not in $\mathrm{E_g}$.
 
 ::: figure fig:apt-square-table {fig=f7-07-table-of-the-square width=1}
 The table of the flat square with the tool that gave each row. The right half and the lower half are copies, and only the block of the u rows has the opposite sign.

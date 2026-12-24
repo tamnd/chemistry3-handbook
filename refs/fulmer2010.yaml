@@ -13,3 +13,4 @@ open: true
 note: "We read only the supplement with its tables, in the copy of the Caltech library, http://authors.library.caltech.edu/18475/2/om100106e_si_001.pdf. The paper itself was not opened."
 uses:
   A2/09: "The line of HOD in heavy water, 4.79 ppm."
+  O2/09: "The line of benzene, 7.36 ppm."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o2-05-base-ends-it from figs/O2/o2-05-base-ends-it.py, function base; fig:acy-base-ends-it -->
-<metadata id="m3-figure">{"name": "o2-05-base-ends-it", "source": "figs/O2/o2-05-base-ends-it.py", "function": "base", "labels": ["fig:acy-base-ends-it"], "sha256": "e2ad9a4ce7a260b6c11f81a24547212730c28cea911b8c2b7db0d6c34301c1b4", "kind": "mechanism", "alt": "Four states in two rows. One: hydroxide goes to the carbon atom of C=O in ethyl acetate: move A. Two: the middle, with four single bonds; the pair comes back and ethoxide leaves: move L. Three: acetic acid and an ethoxide ion; the ethoxide takes the proton of the acid. The arrow to state four is a single one. Four: an acetate ion and ethanol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-base-ends-it", "source": "figs/O2/o2-05-base-ends-it.py", "function": "base", "labels": ["fig:acy-base-ends-it"], "sha256": "4aa00dc625eba489c4e4810c4d541bde389b58373ae6e9fa3298298d4250470c", "kind": "mechanism", "alt": "Four states in two rows. One: hydroxide goes to the carbon atom of C=O in ethyl acetate: move A. Two: the middle, with four single bonds; the pair comes back and ethoxide leaves: move L. Three: acetic acid and an ethoxide ion; the ethoxide takes the proton of the acid. The arrow to state four is a single one. Four: an acetate ion and ethanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

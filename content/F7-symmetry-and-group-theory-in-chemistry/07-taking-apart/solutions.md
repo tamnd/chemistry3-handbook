@@ -196,7 +196,7 @@ title: Solutions
 
 (c) $(256 + 8\times16 + 6\times16 + 6\times4 + 3\times16)/24 = 552/24 = 23$. The estimate of 10.7 is less than half of it.
 
-(d) Closer. With many colors, most drawings have no two equal faces in the right places, and only $E$ leaves them. For ten colors there are $10^6$ drawings, and $10^6/24 = 41\,667$. The true number is 43 450, which is about 4 % more (@exr:apt-cube-two-colors).
+(d) Closer. With many colors, most drawings have no two equal faces in the right places, and only $E$ leaves them. For ten colors there are $10^6$ drawings, and $10^6/24 = 41\,667$. The true number is $43\,450$, which is about 4 % more (@exr:apt-cube-two-colors).
 :::
 
 ::: answer exr:apt-group-and-subgroup

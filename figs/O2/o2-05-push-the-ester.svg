@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o2-05-push-the-ester from figs/O2/o2-05-push-the-ester.py, function push; fig:acy-push -->
-<metadata id="m3-figure">{"name": "o2-05-push-the-ester", "source": "figs/O2/o2-05-push-the-ester.py", "function": "push", "labels": ["fig:acy-push"], "sha256": "ea6e53f7a0fbb80c780596791594e84b3894a245d2ddc27074db724a5e6b007d", "kind": "graph", "alt": "Left, a curve: the share of ester against the parts of alcohol from 0 to 20 for a constant of 4, with a dot at 3 parts and 0.90. Right, four blocks for this dot: acid 0.10, alcohol 2.10, ester 0.90 and water 0.90."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-push-the-ester", "source": "figs/O2/o2-05-push-the-ester.py", "function": "push", "labels": ["fig:acy-push"], "sha256": "5490d638227ad1e362b0e5268f447aa86a3cc277e395e2ba88b229f7a7dcc938", "kind": "graph", "alt": "Left, a curve: the share of ester against the parts of alcohol from 0 to 20 for a constant of 4, with a dot at 3 parts and 0.90. Right, four blocks for this dot: acid 0.10, alcohol 2.10, ester 0.90 and water 0.90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

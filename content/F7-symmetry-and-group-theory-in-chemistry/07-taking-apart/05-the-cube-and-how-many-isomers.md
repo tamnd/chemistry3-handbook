@@ -2,7 +2,7 @@
 title: The cube, and how many isomers
 ---
 
-Methane, a cube and an octahedron have more moves than anything else in this volume. Their tables look long, and they come out of the same four tools.
+Methane, a cube and an octahedron have more moves than the other molecules of this chapter. Their tables look long, and they come out of the same four tools.
 
 ## The tetrahedron {#sec:apt-tetrahedron}
 
@@ -59,7 +59,7 @@ Here is a surprise: this is a question about the first row of the table. Give ea
 $$ \text{number of different things} = \frac1h \sum_R (\text{number of drawings that } R \text{ leaves as they are}) . $$ {#eq:apt-things}
 :::
 
-*This is proved for each group*, because @der:apt-count-of-ones is. No table is needed, only the moves. Now you have to look at five drawings, one for each class, and not at ninety.
+*This is proved for each group*, because @der:apt-count-of-ones is. No table is needed, only the moves. Now you need only five turns, one for each class. For each of them you count the drawings that stay, among the ninety.
 
 ::: example ex:apt-octahedron-two-red (Two red, four blue)
 A turn leaves a drawing as it is if each ball goes to a place with its own color.

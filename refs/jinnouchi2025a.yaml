@@ -1,0 +1,18 @@
+key: jinnouchi2025a
+type: article
+authors:
+  - "Ryosuke Jinnouchi"
+  - "Ferenc Karsai"
+  - "Georg Kresse"
+title: "Correction: Absolute standard hydrogen electrode potential and redox potentials of atoms and molecules: machine learning aided first principles calculations"
+journal: "Chemical Science"
+volume: "16"
+year: 2025
+pages: "10061-10062"
+doi: "10.1039/d5sc90103k"
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12093154/
+accessed: 2026-12-24
+open: true
+note: "CC BY 3.0. Read as the full text of Europe PMC. A logarithm to the base ten stood in the place of the natural one in a small term; the corrected Table 1 is the table of the data lab."
+uses:
+  P7/14: "The corrected table of the cycle in seven ways, and 4.42 V with 0.09 V for the best computation."

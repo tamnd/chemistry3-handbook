@@ -24,16 +24,16 @@ readout:
 say:
   right:
     en: "Your floor lies on the dashed one. This is the area of the peak."
-    vi: "Nền đã chọn trùng với đường nét đứt. Đây là diện tích của đỉnh."
+    vi: "Nền đã chọn trùng với vạch đứt. Đây là diện tích của pic."
   luck:
     en: "The number is right and the floor is wrong. What it takes too much on one side it gives back on the other. With other limits this does not hold."
     vi: "Con số đúng nhưng nền sai. Phần lấy thừa ở bên này được trả lại ở bên kia. Với giới hạn khác thì không còn đúng."
   much:
     en: "Too much area. A part of the floor is counted as peak."
-    vi: "Diện tích quá lớn. Một phần của nền bị tính vào đỉnh."
+    vi: "Diện tích quá lớn. Một phần của nền bị tính vào pic."
   little:
     en: "Too little area. A part of the peak is counted as floor."
-    vi: "Diện tích quá nhỏ. Một phần của đỉnh bị tính vào nền."
+    vi: "Diện tích quá nhỏ. Một phần của pic bị tính vào nền."
 # By hand: the true floor has 30 times 7 = 210 mV s under it, a straight one from l to r has 15 (l + r). The bell between 0 and 30 s
 # has 40 times 3 times the root of 2 pi, 300.7954, less what lies more than 5 sigma away.
 checks:

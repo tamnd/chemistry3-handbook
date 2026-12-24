@@ -1,0 +1,15 @@
+key: lucido2016
+type: article
+authors: [Michael J. Lucido, Benjamin J. Orlando, Alex J. Vecchio, Michael G. Malkowski]
+title: "Crystal Structure of Aspirin-Acetylated Human Cyclooxygenase-2: Insight into the Formation of Products with Reversed Stereochemistry"
+journal: Biochemistry
+volume: 55
+year: 2016
+pages: 1226-1238
+doi: 10.1021/acs.biochem.5b01378
+url: https://doi.org/10.1021/acs.biochem.5b01378
+accessed: 2026-12-24
+open: true
+note: "The abstract was read, and the file 5F19 of the protein library was used for the places of the atoms."
+uses:
+  O2/14: "The acetyl group on serine 530."
