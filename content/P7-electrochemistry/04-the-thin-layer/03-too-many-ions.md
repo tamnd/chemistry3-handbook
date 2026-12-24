@@ -77,7 +77,7 @@ The partner also saves the cloud from the 240 mol/L. Put 0.5 V across the border
 The potential from the metal into the water, for a step of 0.2 V in three concentrations. The straight part is the hard layer and the bent part is the cloud. In thin salt most of the fall is far from the metal. Computed.
 :::
 
-For Chapter 7 this figure is a warning. A reaction at the metal feels only the part of the voltage that lies between the metal and the place of the ion. In 0.1 mol/L that is nearly all of it. In thin salt it is a small part. This is one reason why people add much salt before they measure a rate.
+For Chapter 7 this figure is a warning. A reaction at the metal feels only the part of the voltage that lies between the metal and the place of the ion. In 0.1 mol/L that is nearly all of it. In thin salt, and at a small voltage, it is a small part. This is one reason why people add much salt before they measure a rate.
 
 ::: figure fig:lay-check-who-decides {fig=p7-04-check-who-decides width=1}
 Four borders for the question below, with the hard layer and the cloud as numbers. Two of the four numbers for both in a row are missing.

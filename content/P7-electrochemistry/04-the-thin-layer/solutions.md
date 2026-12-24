@@ -62,9 +62,9 @@ $C = 20 \times 0.50 = 10\ \text{µF}$ and $RC = 50 \times 10\times10^{-6} = \qty
 ## Two ideas in each
 
 ::: solution exr:lay-half-of-the-acid
-$\lambda_\mathrm{D} = 0.304/\sqrt{5.0\times10^{-5}} = \qty{43}{nm}$. The cloud has $69.4/43 = 1.6\ \text{µF/cm}^2$, and both in a row have 1.5. Against 0.1 mmol/L the cloud falls by $\sqrt2$, from 2.3 to 1.6.
+$\lambda_\mathrm{D} = 0.304/\sqrt{5.0\times10^{-5}} = \qty{43}{nm}$. The cloud has $69.4/43 = 1.6\ \text{µF/cm}^2$, and both in a row have 1.5. Against 0.1 mmol/L the cloud falls by $\sqrt2 = 1.4$, from 2.3 to 1.6. Both in a row fall by $2.05/1.49$, which is 1.4 too, because the cloud decides here.
 
-*Troubles.* The water conducts half as well. So the layer is twice as late, and the voltage that is lost in the water doubles. And at such a small concentration each trace of a salt that comes out of the glass counts.
+*Troubles.* The water conducts half as well. So the voltage that is lost in the water doubles. The layer is late by $RC$. In the model that is $2/1.4 = 1.4$ times as much. On the platinum the capacitance hardly changes with the acid, and then it is nearly twice as much. And at such a small concentration each trace of a salt that comes out of the glass counts.
 :::
 
 ::: solution exr:lay-pore-for-a-cloud

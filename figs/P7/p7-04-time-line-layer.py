@@ -5,13 +5,13 @@ from _p7 import STRUT, page
 from chb.figlib import FULL, figure
 
 LINES = ((1853, 1, 0.4, "Helmholtz:", "two rigid sheets"), (1910, -1, -1.35, "Gouy: the sheet", "in the water is a haze"), (1913, 1, -0.75, "Chapman:", "the same idea"),
-         (1924, -1, 1.75, "Stern: a hard", "layer and a haze"), (1947, 1, 0.2, "Grahame: slope 1", "on mercury"), (2022, -1, -0.5, "Leiden: six curves", "on platinum"))
+         (1924, -1, 1.75, "Stern: a hard", "layer and a haze"), (1954, 1, 0.2, "Grahame: slope 1", "on mercury"), (2022, -1, -0.5, "Leiden: six curves", "on platinum"))
 assert LINES[-1][0] - LINES[0][0] == 169
 
 
 @figure("p7-04-time-line-layer", size=(FULL, 1.8), kind="drawing",
         alt="A line of years from 1850 to 2030 with six dots. 1853, Helmholtz: two rigid sheets. 1910, Gouy: the sheet in the water is a haze. 1913, Chapman: the same, on his "
-            "own. 1924, Stern: a hard layer and a haze. 1947, Grahame: slope 1 on mercury. 2022, a group in Leiden: six curves on platinum.")
+            "own. 1924, Stern: a hard layer and a haze. 1954, Grahame: slope 1 on mercury. 2022, a group in Leiden: six curves on platinum.")
 def years(c):
     page(c, FULL, 1.8)
     y = 2.25

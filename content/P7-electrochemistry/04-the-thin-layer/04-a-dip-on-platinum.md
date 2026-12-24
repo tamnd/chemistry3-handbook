@@ -4,7 +4,7 @@ title: A dip on platinum
 
 So much for the pencil. Take question 3 from the last page to a real metal. The bottom of the dip, measured for many concentrations, must give a line with the slope one. Nothing in this slope can be fitted. Few theories can be tested so sharply.
 
-For mercury it works. David Grahame measured the layer at drops of mercury in the forties, and his numbers give a slope close to one [@ojha2020]. Mercury is a liquid, so its skin is clean and smooth, and for a wide range of voltages nothing reacts at it. For platinum nobody had seen the dip at all until 2020. Then a group in Leiden made the acid thin enough.
+For mercury it works. David Grahame measured the layer at mercury, and his numbers of 1954 give a slope close to one [@ojha2020]. Mercury is a liquid, so its skin is clean and smooth, and for a wide range of voltages nothing reacts at it. For platinum nobody had seen the dip at all until 2020. Then a group in Leiden made the acid thin enough.
 
 ## The whole curve {#sec:lay-whole-curve}
 

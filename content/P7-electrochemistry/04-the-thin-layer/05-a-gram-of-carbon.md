@@ -52,7 +52,7 @@ A film breaks when a spark goes through it. A layer does not break. It starts to
 How far one cell can be charged before its liquid reacts, and how many cells in a row stand behind the 5.5 V on the disc. The numbers for the organic liquid come from [@wikipediasupercapacitor2026].
 :::
 
-Now read the disc again. It says 5.5 V. No single layer bears that. So there must be several cells in a row inside, two of them with an organic liquid or five with water. The photograph does not tell which. And if there are two, then each cell has 2 F and not 1, because two in a row give half.
+Now read the disc again. It says 5.5 V. No single layer bears that. So there must be several cells in a row inside, two of them with an organic liquid or five with water. (Two times 2.7 is 5.4. Newer cells bear a bit more, as the one with 2.85 V at the end of this section.) The photograph does not tell which. And if there are two, then each cell has 2 F and not 1, because two in a row give half.
 
 Above its limit such a cell does not fail with a flash. It makes gas in a closed case, and it gets warm. This is why the number on the case is a limit and not advice.
 

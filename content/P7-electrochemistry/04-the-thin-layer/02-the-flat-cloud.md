@@ -51,7 +51,7 @@ $$ \sigma = \sqrt{8\,\varepsilon_\mathrm{r}\varepsilon_0\,RT\,c}\;\sinh\!\left(\
 Here $c$ is in mol/m³. The ions are points, and the water is a smooth stuff.
 :::
 
-The function sinh is half of $\mathrm{e}^x - \mathrm{e}^{-x}$. For small $x$ it is $x$ itself, and for large $x$ it runs away like $\mathrm{e}^x/2$. So the charge starts as a straight line and turns into a wall (@fig:lay-charge-grows-too-fast). In 0.1 mol/L the front factor is 3.7 µC/cm². At 50 mV the cloud holds 4.2 µC/cm², and at 100 mV 12.7. At 200 mV it would hold 91.
+The function sinh is half of $\mathrm{e}^x - \mathrm{e}^{-x}$. For small $x$ it is $x$ itself, and for large $x$ it grows like $\mathrm{e}^x/2$. So the charge starts as a straight line and then runs up steeply (@fig:lay-charge-grows-too-fast). In 0.1 mol/L the front factor is 3.7 µC/cm². At 50 mV the cloud holds 4.2 µC/cm², and at 100 mV 12.7. At 200 mV it would hold 91.
 
 ::: figure fig:lay-charge-grows-too-fast {fig=p7-04-charge-grows-too-fast width=1}
 Charge against the voltage of the wall for the cloud of points, for three concentrations. The grey line at 16 µC/cm² is one single charge for each square nanometre. Computed.

@@ -25,7 +25,7 @@ An electrode of 0.50 cm² with 20 µF/cm² stands in water with a resistance of 
 ## Two ideas in each {#sec:lay-two-ideas}
 
 ::: exercise exr:lay-half-of-the-acid {level=2 kind=computation}
-The Leiden group could try even thinner acid, 0.05 mmol/L with no salt. How thick is the cloud? What does the model give for the bottom of the dip, for the cloud and for both in a row? By what factor does the bottom fall against 0.1 mmol/L? Name two troubles that they would meet in the cell.
+The Leiden group could try even thinner acid, 0.05 mmol/L with no salt. How thick is the cloud? What does the model give for the bottom of the dip, for the cloud and for both in a row? By what factor does each of them fall against 0.1 mmol/L? Name two troubles that they would meet in the cell.
 :::
 
 ::: exercise exr:lay-pore-for-a-cloud {level=2 kind=estimation}
