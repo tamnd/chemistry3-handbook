@@ -4,8 +4,8 @@ from _f6_14 import CREAM, FULL, GREY, INK, SLIP, WOOD, bold, box, figure, page, 
 
 TOP = ((3.55, "keeps the mould alive", ["Alexander Fleming*"]), (2.9, "leads the group", ["Howard Florey*"]), (3.3, "gets the substance out", ["Ernst Chain*", "Norman Heatley"]),
        (3.65, "vessels, the night watch", ["Norman Heatley"]))
-LOW = ((3.15, "tests on animals", ["Margaret Jennings"]), (3.1, "gives it to patients", ["Mary Ethel Florey"]),
-       (4.55, "grow the mould", ["Ruth Callow, Claire Inayat,", "Betty Cooke, Peggy Gardner,", "Megan Lancaster,", "Patricia McKegney"]), (2.6, "burn the vessels", ["potters,", "no name found"]))
+LOW = ((3.07, "tests on animals", ["Margaret Jennings"]), (3.03, "gives it to patients", ["Mary Ethel Florey"]),
+       (4.8, "grow the mould", ["Ruth Callow, Claire Inayat,", "Betty Cooke, Peggy Gardner,", "Megan Lancaster,", "Patricia McKegney"]), (2.5, "burn the vessels", ["potters,", "no name", "found"]))
 
 
 @figure("f6-14-hands-of-one-experiment", size=(FULL, 2.0), aspect="auto", kind="story",
