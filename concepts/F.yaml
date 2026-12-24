@@ -1358,6 +1358,7 @@
 - id: baseline
   term:
     en: baseline
+    vi: đường nền
   forms:
     en: [baselines]
   home: F5/06-peaks/02-the-floor
@@ -1365,6 +1366,7 @@
 - id: perpendicular-drop
   term:
     en: perpendicular drop
+    vi: đường hạ thẳng đứng
   forms:
     en: [perpendicular drops]
   home: F5/06-peaks/03-two-that-touch
@@ -1372,6 +1374,7 @@
 - id: peak-asymmetry
   term:
     en: peak asymmetry
+    vi: độ bất đối xứng của pic
   home: F5/06-peaks/04-a-peak-with-a-tail
   prerequisites: [peak-area]
 - id: discrete-fourier-transform
