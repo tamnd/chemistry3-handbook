@@ -47,7 +47,7 @@ Bạn làm bài này cùng một người lớn. Người lớn rót cồn và �
 - Hai cái cốc nhỏ, mỗi cái ghi một tên, *nước* và *cồn, chất độc*. Một cái cốc rỗng, rộng và nặng, làm giá đỡ.
 - Nước, đã để trong phòng một giờ trong cốc của nó. Chai cồn đóng kín cũng đã đứng bên cạnh chừng ấy lâu.
 - Kính bảo hộ cho cả hai người.
-- Cái chai: cồn y tế 70 % mua ở hiệu thuốc, trong chai gốc còn nguyên nhãn. Người lớn đọc nhãn trước. Trên nhãn phải ghi 2-propanol, isopropanol hoặc isopropyl alcohol. Không dùng cồn mạnh hơn, không dùng loại cồn bán để đun nấu, và không dùng chai nào không có nhãn.
+- Cái chai: cồn y tế 70 % mua ở hiệu thuốc, trong chai gốc còn nguyên nhãn. Người lớn đọc nhãn trước. Trên nhãn phải ghi 2-propanol, isopropanol hoặc isopropyl alcohol. Không dùng cồn mạnh hơn, không dùng loại cồn bán để đun nấu, và không dùng chai nào không có nhãn. Nhiều chai cồn y tế bán ở Việt Nam là ethanol; những chai ấy không dùng cho bài này.
 
 ::: figure fig:gec-lab-cloth {fig=s14-09-lab-cooling-cloth width=1}
 Miếng vải quấn một vòng quanh đầu mút của đầu đo. Đầu đo gác ngang miệng một cái cốc rỗng, để không khí đến được miếng vải từ mọi phía. Chai đóng kín và ở xa.

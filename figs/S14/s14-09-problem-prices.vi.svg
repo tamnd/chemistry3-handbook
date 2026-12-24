@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure s14-09-problem-prices from figs/S14/s14-09-problem-prices.py, function prices; fig:gec-problem-prices -->
-<metadata id="m3-figure">{"name": "s14-09-problem-prices", "source": "figs/S14/s14-09-problem-prices.py", "function": "prices", "labels": ["fig:gec-problem-prices"], "sha256": "4628769caf546a0a0437d1db4f6c5e48042113b0bfc3399f213d8780491a7e98", "kind": "graph", "sidecar": "f0543833f64711698eb7554a2064a0e668dcfc069febd89075ba0b1038c697b7", "alt": "Two bars for each of four substances. The upper bar, on the upper scale from 0 to 10 eV, is one bond: A 2.5, B 9.8, C 4.8, D 4.3. The lower bar, on the lower scale from 0 to 0.5 eV, is the price to leave the liquid: A 0.21, B 0.06, C 0.46, D 0.09."}</metadata>
+<metadata id="m3-figure">{"name": "s14-09-problem-prices", "source": "figs/S14/s14-09-problem-prices.py", "function": "prices", "labels": ["fig:gec-problem-prices"], "sha256": "67ceee822cc40603ee9b9c6d2131c2796e6de6a1053f279156e613e11599937e", "kind": "graph", "sidecar": "39f3e8e8bb5026a22d36065005f00b6db80af0b72dfbde692c221d1ad724000b", "alt": "Two bars for each of four substances. The upper bar, on the upper scale from 0 to 10 eV, is one bond: A 2.5, B 9.8, C 4.8, D 4.3. The lower bar, on the lower scale from 0 to 0.5 eV, is the price to leave the liquid: A 0.21, B 0.06, C 0.46, D 0.08."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: note {for=history}
 Năm 1873, Johannes van der Waals cần đến một lực hút giữa các phân tử cho định luật của ông về chất khí, và ông không hề biết lực ấy từ đâu ra. Trong bài diễn văn nhận giải Nobel năm 1910, ông nhìn lại chuyện này [@vanderwaals1910]. Về sau người ta chấp nhận rằng một phân tử có hai đầu là một lí do. Nhưng argon không có hai đầu, mà nó cũng thành chất lỏng. Khoảng năm 1930, Fritz London tìm ra câu trả lời nhờ lí thuyết mới về electron: lực hút vẫn có, ngay cả khi tính trung bình cả hai nguyên tử đều tròn. Vì vậy một số sách gọi lực phân tán là lực London.
 
-Bàn chân tắc kè đã được mô tả từ gần một thế kỉ trước khi có người đo lực kéo của một sợi lông. Nhóm quanh Kellar Autumn làm việc này năm 2000 bằng một dụng cụ đo lực bé tí [@autumn2000], và so các bề mặt khác nhau năm 2002 [@autumn2002]. Với bài báo đầu, chúng tôi chỉ đọc phần tóm tắt.
+Bàn chân tắc kè đã được mô tả gần một thế kỉ trước khi có người đo lực kéo của một sợi lông. Nhóm quanh Kellar Autumn làm việc này năm 2000 bằng một dụng cụ đo lực bé tí [@autumn2000], và so các bề mặt khác nhau năm 2002 [@autumn2002]. Với bài báo đầu, chúng tôi chỉ đọc phần tóm tắt.
 :::
 
 ## Những gì câu chuyện đơn giản bỏ qua

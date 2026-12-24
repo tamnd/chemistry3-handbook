@@ -48,7 +48,7 @@ Và sau một mạch có hàng trăm hay hàng nghìn nguyên tử carbon thì s
 
 Bây giờ bạn đã có đủ những gì cần cho cái trần nhà. Lực phân tán tác dụng giữa mọi nguyên tử, nên cũng tác dụng giữa một bàn chân và một tấm kính. Nó yếu, và chỉ với tới một khoảng ngắn. Vậy bàn chân phải chạm vào kính ở càng nhiều chỗ càng tốt.
 
-Một miếng đệm phẳng không làm được việc đó. Dưới kính hiển vi, bề mặt nào cũng có đồi và thung lũng, và một miếng đệm cứng chỉ chạm vào các đỉnh đồi. Bàn chân tắc kè làm việc ấy bằng những sợi lông. Một bàn chân có gần 500 000 sợi. Mỗi sợi mảnh bằng khoảng một phần mười sợi tóc người, và ở đầu nó tẽ ra thành hàng trăm chóp nhỏ. Mỗi chóp rộng từ 0,2 đến 0,5 µm [@autumn2000]. Như vậy là chưa đến một phần trăm bề rộng của sợi tóc người. Một chóp mảnh như thế uốn được vào các thung lũng và đến sát mặt kính.
+Một miếng đệm phẳng không làm được việc đó. Dưới kính hiển vi, bề mặt nào cũng có đồi và thung lũng, và một miếng đệm cứng chỉ chạm vào các đỉnh đồi. Bàn chân tắc kè làm việc ấy bằng những sợi lông. Một bàn chân có gần 500 000 sợi. Mỗi sợi mảnh bằng khoảng một phần mười sợi tóc người, và ở đầu nó tách ra thành hàng trăm chóp nhỏ. Mỗi chóp rộng từ 0,2 đến 0,5 µm [@autumn2000]. Như vậy là chưa đến một phần trăm bề rộng của sợi tóc người. Một chóp mảnh như thế uốn được vào các thung lũng và đến sát mặt kính.
 
 ::: figure fig:gec-foot-hair-tip {fig=s14-09-foot-hair-tip width=1}
 Từ ngón chân đến mặt kính qua bốn bước. Mỗi hình vẽ một phần nhỏ của hình trước nó. Các kích cỡ theo [@autumn2000; @autumn2002], còn hình dạng đã được làm cho đơn giản.

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-bonding-and-structure/09-weak-forces-big-results/solutions.md
-source_hash: 66c00ef8
+source_hash: af37cb6f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -148,7 +148,7 @@ Bốn cặp với nhiệt độ sôi của chúng [@rossini1952] và câu hỏi 
 ::: solution exr:gec-bars-without-names
 (a) Liên kết đắt nhất, 9,80 eV, là liên kết ba của nitơ: B. O-H giá 4,80 eV và C-H giá 4,31 eV, nên C là nước và D là methane. Liên kết trong chlorine rẻ nhất, 2,51 eV: A.
 
-(b) và (c) Các thanh dưới là 0,06 eV cho nitơ, 0,09 cho methane, 0,21 cho chlorine và 0,46 cho nước. Chúng sôi theo đúng thứ tự này: −196; −161; −34 và 100 °C [@rossini1952]. Các thanh trên sẽ cho một thứ tự khác, và thứ tự ấy sai.
+(b) và (c) Các thanh dưới là 0,06 eV cho nitơ, 0,08 cho methane, 0,21 cho chlorine và 0,46 cho nước. Chúng sôi theo đúng thứ tự này: −196; −161; −34 và 100 °C [@rossini1952]. Các thanh trên sẽ cho một thứ tự khác, và thứ tự ấy sai.
 :::
 
 ::: answer exr:gec-liquid-neon
