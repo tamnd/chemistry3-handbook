@@ -1,0 +1,47 @@
+title: "Random Molecules"
+budget: 42
+concepts: [pseudorandom-number, random-seed, monte-carlo-method, metropolis-rule]
+figures:
+  - f5-10-opening-twenty-cells
+  - f5-10-three-views-thirty
+  - f5-10-wheel-of-sixteen
+  - f5-10-bad-wheel
+  - f5-10-pairs-in-planes
+  - f5-10-same-seed-same-story
+  - f5-10-true-coin-or-rule
+  - f5-10-check-rule
+  - f5-10-one-step-one-chance
+  - f5-10-k-times-dt-is-too-much
+  - f5-10-stairs-and-curve
+  - f5-10-thirty-dots
+  - f5-10-how-often-fifteen
+  - f5-10-more-copies-less-noise
+  - f5-10-error-half-means-fifteen
+  - f5-10-check-how-often
+  - f5-10-who-goes-next
+  - f5-10-waits-get-longer
+  - f5-10-no-empty-steps
+  - f5-10-time-of-the-last
+  - f5-10-error-due
+  - f5-10-check-wait
+  - f5-10-points-in-a-circle
+  - f5-10-fan-of-answers
+  - f5-10-add-more-trials
+  - f5-10-answer-with-scatter
+  - f5-10-check-trials
+  - f5-10-two-steps-of-a-stair
+  - f5-10-accept-or-stay
+  - f5-10-stay-counts-too
+  - f5-10-balance-of-moves
+  - f5-10-always-accept
+  - f5-10-warm-the-two-levels
+  - f5-10-ladder-of-levels
+  - f5-10-check-metropolis
+  - f5-10-lab-thirty-cards
+  - f5-10-lab-class-histogram
+  - f5-10-problem-boxes
+  - f5-10-answer-boxes
+  - f5-10-summary-random
+sims: []
+data: []
+sources: [goblogchacha2024, goblogrand2024, gorand2026, metropolis1953, poisoncontrolfirstaid2026, taniguchi2010, trcek2018, tversky1971]

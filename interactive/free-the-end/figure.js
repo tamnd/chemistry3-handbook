@@ -71,7 +71,7 @@ chbFigure("free-the-end", (function () {
       both.forEach(function (F, i) {
         var y = i ? 156 : 106, c = i ? "#0F6868" : "#BE123C", on = (i === 0) === (v.free === 1), a = Math.max(0.08, F.k - F.u), b = Math.min(0.1, F.k + F.u);
         out.push('<g opacity="' + (on ? 1 : 0.35) + '">' + line("", g.X(a), y, g.X(b), y, ' stroke-width="2.4" ' + ink("stroke", c)) + dot(g.X(F.k), y, 4, c) + "</g>");
-        out.push(text("lab", 280, y - 14, i ? (vi ? "giữ điểm cuối ở " : "end held at ") + t.num(END, 1) : vi ? "thả điểm cuối" : "end free", "start"));
+        out.push(text("lab", 280, y - 14, i ? (vi ? "giữ giá trị cuối ở " : "end held at ") + t.num(END, 1) : vi ? "thả giá trị cuối" : "end free", "start"));
       });
       return out.join("");
     },

@@ -209,7 +209,7 @@ Call $e_i = \mathrm{e}^{-kt_i}$. For a line $c = c_0 e$ through zero the best sl
 For $k$ = 0.090 you get $c_0$ = 337.34 and $Q$ = 2.53. For 0.091 it is 339.44 and 0.58, and for 0.092 it is 341.55 and 1.10, all in mmHg and mmHg². Keep five digits on the way, because $Q$ is made of small differences.
 
 The parabola has its lowest place at
-$$ 0.091 + \frac{0.001\,(2.53 - 1.10)}{2\,(2.53 - 1.16 + 1.10)} = 0.0913. $$
+$$ \qty{0.091}{} + \frac{\qty{0.001}{}\,(\qty{2.53}{} - \qty{1.10}{})}{2\,(\qty{2.53}{} - \qty{1.16}{} + \qty{1.10}{})} = \qty{0.0913}{}. $$
 A program finds 0.09128, with $c_0$ = 340.0 and $Q$ = 0.48. Four points and a calculator give the constant of 16 points to 0.1 percent. That is luck in part, because the ± from four points is wider.
 :::
 

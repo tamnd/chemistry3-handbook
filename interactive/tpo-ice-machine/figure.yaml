@@ -1,0 +1,52 @@
+# F6, chapter 5. The ice machine of 1783 in simple shapes, to turn and to open: a cage, the inner ice and the outer ice, one inside the other.
+# The order of the three rooms follows Plate VI and the words of the book; the sizes are ours. The still picture is figs/F6/f6-05-ice-machine-3d.py.
+uses: space
+inputs:
+  - key: open
+    label: {en: "Cut the walls open, degrees", vi: "Mở các thành bình, độ"}
+    min: 0
+    max: 180
+    step: 20
+    start: 120
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -20
+    max: 80
+    step: 2
+    start: 16
+readout:
+  - key: gone
+    label: {en: "Part of the walls that is cut away", vi: "Phần thành bình đã cắt bỏ"}
+    unit: "%"
+    digits: 0
+say:
+  closed:
+    en: "From outside one sees only a tall vessel with two taps. All that matters is inside."
+    vi: "Từ ngoài chỉ thấy một bình cao có hai vòi. Mọi thứ quan trọng đều ở bên trong."
+  inside:
+    en: "From the middle to the outside: the cage, the blue inner ice, the grey outer ice. The heat of the cage meets blue ice first, and the heat of the room meets grey ice first."
+    vi: "Từ giữa ra ngoài: cái lồng, lớp băng trong màu xanh, lớp băng ngoài màu xám. Nhiệt của lồng gặp băng xanh trước, còn nhiệt của căn phòng gặp băng xám trước."
+  behind:
+    en: "The cut is on the other side now. Turn the vessel to look in."
+    vi: "Vết cắt giờ ở phía bên kia. Hãy xoay bình để nhìn vào trong."
+  top:
+    en: "From the top you see three rings, as in Fig. 2 of the plate."
+    vi: "Nhìn từ trên xuống, bạn thấy ba vòng, giống hình 2 của bản khắc."
+# By hand: 180 of 360 degrees are 50 percent, 120 of 360 are 33.3 percent.
+checks:
+  - in: {open: 0, turn: 0, tilt: 16}
+    out: {gone: 0, say: closed}
+  - in: {open: 180, turn: 0, tilt: 16}
+    out: {gone: 50, say: inside}
+  - in: {open: 120, turn: 30, tilt: 0}
+    out: {gone: 33.3333333333, say: inside}
+  - in: {open: 120, turn: 180, tilt: 0}
+    out: {gone: 33.3333333333, say: behind}
+  - in: {open: 60, turn: 0, tilt: 74}
+    out: {gone: 16.6666666667, say: top}

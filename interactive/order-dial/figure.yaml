@@ -9,26 +9,26 @@ inputs:
     start: 1.5
 readout:
   - key: ratio
-    label: {en: "Second half-life over the first", vi: "Chu kỳ bán huỷ thứ hai chia cho thứ nhất"}
+    label: {en: "Second half-life over the first", vi: "Chu kì bán huỷ thứ hai chia cho thứ nhất"}
     digits: 2
   - key: two
-    label: {en: "Left after two first half-lives", vi: "Còn lại sau hai chu kỳ bán huỷ đầu"}
+    label: {en: "Left after two first half-lives", vi: "Còn lại sau hai chu kì bán huỷ đầu"}
     unit: "%"
     digits: 1
   - key: five
-    label: {en: "Left after five", vi: "Còn lại sau năm chu kỳ"}
+    label: {en: "Left after five", vi: "Còn lại sau năm chu kì"}
     unit: "%"
     digits: 1
 say:
   ends:
     en: "Below order one each half takes less time than the one before. The curve comes to an end after {end} first half-lives."
-    vi: "Dưới bậc một, mỗi lần giảm một nửa mất ít thời gian hơn lần trước. Đường cong kết thúc sau {end} chu kỳ bán huỷ đầu."
+    vi: "Khi bậc nhỏ hơn một, mỗi lần giảm một nửa mất ít thời gian hơn lần trước. Đường cong kết thúc sau {end} chu kì bán huỷ đầu."
   one:
     en: "Order one: each half takes the same time. This is the only place on the dial where a half-life belongs to the substance."
-    vi: "Bậc một: mỗi lần giảm một nửa mất cùng một thời gian. Đây là chỗ duy nhất trên thang mà chu kỳ bán huỷ thuộc về chất."
+    vi: "Bậc một: mỗi lần giảm một nửa mất cùng một thời gian. Đây là chỗ duy nhất trên thang mà chu kì bán huỷ là của riêng chất ấy."
   tail:
     en: "Above order one each half takes longer than the one before, here {ratio} times as long. The curve never ends."
-    vi: "Trên bậc một, mỗi lần giảm một nửa lâu hơn lần trước, ở đây gấp {ratio} lần. Đường cong không bao giờ kết thúc."
+    vi: "Khi bậc lớn hơn một, mỗi lần giảm một nửa lâu hơn lần trước, ở đây gấp {ratio} lần. Đường cong không bao giờ kết thúc."
 # By hand at n = 1.5: 2^0.5 = 1.414214, and after two half-lives (1 + 0.414214 * 2)^-2 = 0.299118.
 checks:
   - in: {n: 1.5}
