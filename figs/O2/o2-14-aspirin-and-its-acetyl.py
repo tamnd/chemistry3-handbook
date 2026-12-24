@@ -32,4 +32,4 @@ def aspirin(c):
     panel(c, 6.8, 0.15, 13.25, 3.95, OUT, 0.94)
     general(c, REST, RING, 8.85, 1.75, bond=0.74, anchor=4, colours={3: OUT}, h={3: "right"})
     words(c, 10.0, 2.95, "salicylic acid", OUT, "right")
-    words(c, 10.0, 2.45, "stays behind", pos="right") if False else words(c, 10.4, 1.2, "stays behind", pos="right")
+    words(c, 10.4, 1.2, "stays behind", pos="right")

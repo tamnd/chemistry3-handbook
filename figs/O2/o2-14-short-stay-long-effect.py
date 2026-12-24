@@ -37,6 +37,6 @@ def clocks(c):
         c.circle(p, 0.09, n=30, color=ink, fill=ink)
         words(c, p[0] + dx, p[1] + dy, f"{100 * share:.0f} %", ink, side)
     words(c, 8.2, 6.45, "changed platelets", pos="right")
-    words(c, 11.1, 4.75, "a tenth", CENTRE, "right")
-    words(c, 11.1, 4.3, "of the rest", CENTRE, "right")
+    words(c, 11.45, 4.95, "a tenth", CENTRE, "right")
+    words(c, 11.45, 4.5, "of the rest", CENTRE, "right")
     words(c, 9.6, 2.35, "ten days each", OUT, "center")

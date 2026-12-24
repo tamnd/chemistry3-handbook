@@ -1,19 +1,20 @@
 """O2, Chapter 14, fig:ser-530. Serine 530 with its acetyl group at the places of the file 5F19, and the idea of a cork."""
 
-from _o2_14 import CENTRE, ENZYME, IN, NOTE, OUT, balls, np, page, smooth, table, tint, words
+from _o2_14 import BALL, CENTRE, ENZYME, IN, NOTE, OUT, balls, np, page, smooth, table, tint, words
 
 from chb.figlib import FULL, figure
 from chb.figlib.tikz import FILL
 
 H = 2.95
-VIEW = (200, 10)
-OWN = {"N", "CA", "C", "O", "CB", "OG", "C1A", "OAC", "C2A"}
+VIEW = (84, 24)
+BACK = {"N", "CA", "C", "O"}                 # the chain is left out at the four neighbours
 NEAR = (("TYR", "385"), ("TYR", "348"), ("VAL", "349"), ("LEU", "534"))
 RADIUS = {"C": 0.77, "N": 0.75, "O": 0.73}
 
 
 def places():
-    rows = [r for r in table("serines-at-work", "channel") if r["chain"] == "A" and (r["residue"], r["number"]) in (("OAS", "530"), *NEAR)]
+    rows = [r for r in table("serines-at-work", "channel") if r["chain"] == "A" and (r["residue"], r["number"]) in (("OAS", "530"), *NEAR)
+            and (r["number"] == "530" or r["atom"] not in BACK)]
     return {(r["number"], r["atom"]): (r["element"], np.array([float(r[k]) for k in "xyz"])) for r in rows}
 
 
@@ -27,10 +28,15 @@ def channel(c):
     bonds = [(a, b) for i, a in enumerate(atoms) for b in atoms[i + 1:]
              if a[0] == b[0] and np.linalg.norm(p[a][1] - p[b][1]) < 1.15 * (RADIUS[p[a][0]] + RADIUS[p[b][0]])]
     ink = {k: "#9CA3AF" for k in atoms if k[0] != "530"} | {("530", "C1A"): CENTRE, ("530", "C2A"): CENTRE, ("530", "OG"): IN}
-    at, _ = balls(c, p, bonds, 4.2, 3.85, 0.56, *VIEW, near=[("530", k) for k in ("CB", "OG", "C1A", "C2A")], colours=ink, size=0.13, stick=1.1)
-    for (n, a), name, dx, dy, colour in ((("530", "CA"), "serine 530", 0, 0.4, IN), (("530", "C2A"), "acetyl", 0, -0.4, CENTRE), (("385", "CZ"), "Tyr 385", 0, 0.4, "muted"),
-                                         (("348", "CZ"), "Tyr 348", 0, 0.4, "muted"), (("349", "CB"), "Val 349", 0, 0.4, "muted"), (("534", "CG"), "Leu 534", 0, 0.4, "muted")):
-        words(c, *(at[n, a] + (dx, dy)), name, colour)
+    own = [("530", k) for k in ("N", "O", "OG", "OAC")]
+    at, _ = balls(c, p, bonds, 4.0, 4.05, 0.54, *VIEW, near=[("530", k) for k in ("CB", "OG", "C1A", "C2A")], colours=ink, size=0.17, stick=1.1, letters=own)
+    for k in own:
+        words(c, *at[k], p[k][0], ink.get(k, BALL[p[k][0]]))
+    words(c, *(at["530", "CA"] + (0.4, 0.25)), "serine 530", IN, "right")
+    words(c, *(at["530", "C2A"] + (0, -0.42)), "acetyl", CENTRE)
+    for n, dx, dy, side in (("385", 0.75, 0, "right"), ("348", 0.75, 0, "right"), ("349", 0.35, -0.6, "center"), ("534", 0.3, 0.5, "center")):
+        name = {"385": "Tyr", "348": "Tyr", "349": "Val", "534": "Leu"}[n]
+        words(c, *(np.mean([at[k] for k in atoms if k[0] == n], axis=0) + (dx, dy)), f"{name} {n}", "muted", side)
     # the idea
     x0, x1 = 9.3, 13.2
     wall = smooth([(10.35, 0.2), (10.6, 1.2), (10.75, 2.4), (10.6, 3.6), (10.75, 4.6), (10.2, 5.6), (9.9, 6.3)])
@@ -46,4 +52,4 @@ def channel(c):
     words(c, 11.25, 6.85, "fatty acid", NOTE)
     words(c, 10.0, 3.15, "cork", CENTRE)
     words(c, 11.3, 1.35, "work", OUT)
-    words(c, 4.2, 7.15, "true places of the atoms")
+    words(c, 0.2, 0.4, "true places of the atoms", pos="right")

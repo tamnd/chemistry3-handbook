@@ -1,6 +1,6 @@
 """O2, Chapter 14, fig:ser-check-holder. One acetyl group in four stations."""
 
-from _o2_14 import CENTRE, NOTE, floor, general, mark, page, serine, tag, way, words
+from _o2_14 import CENTRE, NOTE, floor, general, mark, page, serine, tag, words
 
 from chb.figlib import FULL, figure
 
@@ -23,7 +23,7 @@ def stations(c):
     mark(c, at(2), CENTRE, k=0.6, r=0.24)
     for x in (5.6, 11.55):
         floor(c, x - 1.25, x + 1.6, 1.25, 0.8, name="serine 530")
-        _, at = serine(c, x, 2.15, b, acyl="CH3" if False else "")
+        _, at = serine(c, x, 2.15, b, acyl="")
         mark(c, at(2), CENTRE, k=0.6, r=0.24)
     _, at = general(c, "[CH3:1][C:2](=[O:3])[OH:4]", {1: (-R3, -0.5), 2: (0, 0), 3: (0, 1), 4: (R3, -0.5)}, 8.7, 2.8, bond=b, anchor=2)
     mark(c, at(2), CENTRE, k=0.6, r=0.24)
@@ -32,5 +32,3 @@ def stations(c):
     c.path([(x - 0.55, y + 0.25), (x + 0.55, y + 0.25)], color=NOTE, width=1.0)
     for j in range(5):
         c.path([(x - 0.4 + 0.2 * j - 0.05, y - 0.1), (x - 0.4 + 0.2 * j + 0.05, y + 0.1)], color=NOTE, width=1.0)
-    words(c, x, y - 0.28, "days") if False else None
-    assert way
