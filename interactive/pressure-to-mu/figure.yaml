@@ -29,13 +29,13 @@ readout:
 say:
   start:
     en: "At 1 bar the gas is at its start, and the logarithm is zero."
-    vi: "Ở 1 bar, khí ở mức gốc, và logarit bằng không."
+    vi: "Ở 1 bar, chất khí ở điểm xuất phát, và logarit bằng không."
   low:
     en: "Under 1 bar the gas lies under its start. On the left the curve falls away, on the right it is the same line as before."
-    vi: "Dưới 1 bar, khí nằm dưới mức gốc. Ở hình trái, đường cong rơi rất dốc; ở hình phải vẫn là đường thẳng cũ."
+    vi: "Dưới 1 bar, chất khí nằm dưới điểm xuất phát. Ở hình trái, đường cong rơi rất dốc; ở hình phải vẫn là đường thẳng cũ."
   high:
     en: "Above 1 bar the gas lies above its start. The next bar costs less than the last one, the next factor costs the same."
-    vi: "Trên 1 bar, khí nằm trên mức gốc. Thêm một bar nữa thì tốn ít hơn bar trước; nhân thêm một lần nữa thì tốn như cũ."
+    vi: "Trên 1 bar, chất khí nằm trên điểm xuất phát. Thêm một bar nữa thì tốn ít hơn bar trước; nhân thêm một lần nữa thì tốn như cũ."
 # By hand at 25 °C: 0.008314463 x 298.15 x ln 10 = 2.47896 x 2.302585 = 5.708.
 checks:
   - in: {s: 0, T: 25}

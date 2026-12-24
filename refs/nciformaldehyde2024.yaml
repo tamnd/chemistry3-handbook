@@ -8,4 +8,5 @@ accessed: 2026-12-24
 open: true
 note: "What formaldehyde is, how people breathe it in, and the cancers that it causes in workers."
 uses:
+  O2/01: "The warning about methanal."
   O2/04: "The hazard of methanal, in one sentence."

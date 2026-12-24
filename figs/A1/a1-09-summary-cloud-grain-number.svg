@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.27pt" height="194.47pt" viewBox="0 0 367.27 194.47">
 <!-- figure a1-09-summary-cloud-grain-number from figs/A1/a1-09-summary-cloud-grain-number.py, function steps; fig:grv-summary -->
-<metadata id="m3-figure">{"name": "a1-09-summary-cloud-grain-number", "source": "figs/A1/a1-09-summary-cloud-grain-number.py", "function": "steps", "labels": ["fig:grv-summary"], "sha256": "ada020b8799b129925af341cb63de1a600e72aa767515f82b7c82d525c0473bb", "kind": "drawing", "alt": "Five boxes with arrows between them: cloud, grain, clean grain, mass, number. Below them stands what can go wrong: some of the ion stays in the water; too small, it runs through the filter; a guest is still in the crystal; some water has not left yet; the formula is not the right one."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-summary-cloud-grain-number", "source": "figs/A1/a1-09-summary-cloud-grain-number.py", "function": "steps", "labels": ["fig:grv-summary"], "sha256": "5fdb6bf8e87b02298276712400402a9ce184515200b673dda00c04a3082c5b5e", "kind": "drawing", "alt": "Five boxes with arrows between them: cloud, grain, clean grain, mass, number. Below them stands what can go wrong: some of the ion stays in the water; too small, it runs through the filter; a guest is still in the crystal; some water has not left yet; the formula is not the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

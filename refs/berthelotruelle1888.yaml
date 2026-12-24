@@ -1,0 +1,12 @@
+key: berthelotruelle1888
+type: book
+authors: [Marcellin Berthelot, Charles-Émile Ruelle]
+title: "Collection des anciens alchimistes grecs, seconde livraison: Les œuvres de Zosime"
+publisher: "Georges Steinheil, Paris"
+year: 1888
+url: https://archive.org/details/collectiondesanc23bert
+accessed: 2026-12-24
+open: true
+note: "The Greek texts under the name of Zosimos with a French translation. The pages that we cite are pages of the translation, which has its own numbers. The volume on the web also has the third part. We read parts of it."
+uses:
+  F6/02: "What Zosimos writes on Maria, on vessels, on Theosebeia, on the kings of Egypt and on his dreams, and the six lines of the riddle."

@@ -1,6 +1,6 @@
 /* F7, chapter 1: one point of a brick and its partner on the other side of the middle; see figure.yaml. In space x goes right, y up and z toward the reader. */
 chbFigure("inversion-of-a-brick", (function () {
-  var S = chbSpace, W = 400, H = 260, PURPLE = "#86198F";
+  var S = chbSpace, W = 400, H = 300, PURPLE = "#86198F";
 
   function seg(p, q, o, t, look) {                              // a line in space in short pieces, so that a ball hides only what is behind it
     var out = [], k, n = 12, a, b;
@@ -43,7 +43,7 @@ chbFigure("inversion-of-a-brick", (function () {
       return { px: 0 - v.x, py: 0 - v.y, pz: 0 - v.z, apart: far, say: far === 0 ? "centre" : ["inside", "face", "edge", "corner"][ends] };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 130, scale: 40 }, p = [v.x, v.y, v.z], q = [m.px, m.py, m.pz];
+      var o = { turn: v.turn, tilt: v.tilt, cx: 200, cy: 148, scale: 33 }, p = [v.x, v.y, v.z], q = [m.px, m.py, m.pz];
       var pieces = cube([3, 1, 2], o, t).concat(seg(p, q, o, t, 'stroke="' + PURPLE + '" stroke-width="2" stroke-dasharray="3 3"'));
       pieces.push(ring([0, 0, 0], 0.13, o, t, 'fill="#fff" stroke="' + PURPLE + '" stroke-width="2.4"'), ring(p, 0.15, o, t, 'fill="#334155"'), ring(q, 0.15, o, t, 'fill="' + PURPLE + '"'));
       if (m.apart > 0) pieces.push(word(p, "point", o, t, 0, -11), word(q, "partner", o, t, 0, 19));

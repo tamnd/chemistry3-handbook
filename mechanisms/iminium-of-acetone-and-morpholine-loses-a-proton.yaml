@@ -1,0 +1,15 @@
+# The iminium ion of acetone and morpholine has no hydrogen atom on nitrogen, so water takes a proton from the neighbour carbon atom (move H).
+# The product is an enamine. Evidence: Wikipedia, Enamine (refs/wikipediaenamine2026.yaml), read, for the way from a ketone and a secondary
+# amine; the numbers of the atoms go through both states.
+id: iminium-of-acetone-and-morpholine-loses-a-proton
+name: the iminium ion of acetone and morpholine
+states:
+  - smiles: "[H:4][CH2:1][C:2]([CH3:3])=[N+:5]1[CH2:6][CH2:7][O:8][CH2:9][CH2:10]1.[O:11]([H:12])[H:13]"
+    xy: {4: [-0.866, 1.5], 1: [0, 1], 2: [0, 0], 3: [-0.866, -0.5], 5: [0.866, -0.5], 6: [1.732, 0], 7: [2.598, -0.5], 8: [2.598, -1.5], 9: [1.732, -2], 10: [0.866, -1.5], 11: [-2.15, 1.35], 12: [-2.6, 2.24], 13: [-2.95, 0.75]}
+    arrows:
+      - {from: 11, to: 11-4}
+      - {from: 1-4, to: 1-2}
+      - {from: 2-5, to: 5}
+    then: "<=>"
+  - smiles: "[CH2:1]=[C:2]([CH3:3])[N:5]1[CH2:6][CH2:7][O:8][CH2:9][CH2:10]1.[O+:11]([H:4])([H:12])[H:13]"
+    xy: {1: [0, 1], 2: [0, 0], 3: [-0.866, -0.5], 5: [0.866, -0.5], 6: [1.732, 0], 7: [2.598, -0.5], 8: [2.598, -1.5], 9: [1.732, -2], 10: [0.866, -1.5], 11: [-2.5, 1], 4: [-1.6, 1.45], 12: [-2.6, 2], 13: [-3.3, 0.4]}

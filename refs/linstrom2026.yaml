@@ -18,6 +18,7 @@ uses:
   I1/12: "The ionization energy of the oxygen molecule, 12.0697 eV, give or take 0.0002 (Tonkyn and co-authors 1989). Read on 2026-12-23."
   O1/02: The boiling points of the alkanes C1 to C12, the alcohols C1 to C10 and the acids C1 to C6, the melting points of the alkanes C5 to C12, of stearic acid and of oleic acid, the boiling points of the molecules of its problems, and the heats of formation of ethanol and methoxymethane as gases. The table is in data/O1/families-nist. Read on 2026-12-23.
   O1/05: The heats of formation of 27 gases from ethane to ethanol and of liquid cyclobutane and cycloheptane, which are in data/O1/gas-heats-o1. Read on 2026-12-23.
+  O2/01: "The heats of formation of acetone, 2-propanol, propene and propane as gases, for the heat of adding hydrogen to C=O and to C=C. Read on 2026-12-24."
   O2/04: "Heats of formation of acetone, butanone, two alcohols, two alkenes and two alkanes, and of ethene, water, methanal and methane for a test of our calculation. Read on 2026-12-24."
   P1/05: The heats of formation of the atoms Cl and O at 298 K.
   P1/08: The electron affinities of B, C, O, F, Al, Si, P, S, Br and Ca.

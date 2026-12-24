@@ -1,0 +1,45 @@
+# O2, chapter 6. A line that the reader moves over the acid numbers of seven C-H acids. The figure gives the distance to methane (about 56, an
+# estimate) in powers of ten and as an energy, with RT ln 10 = 5.708 kJ/mol at 25 °C. The still picture is figs/O2/o2-06-forty-powers.py.
+inputs:
+  - key: v
+    label: {en: "The line stands at", vi: "Vị trí của vạch"}
+    min: 8
+    max: 56
+    step: 0.1
+    start: 19.3
+readout:
+  - key: powers
+    label: {en: "Powers of ten up to methane", vi: "Số bậc lũy thừa của mười đến methane"}
+    digits: 1
+  - key: energy
+    label: {en: "Energy", vi: "Năng lượng"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  between:
+    en: "Here are the C−H acids between two C=O groups. A mild base takes their proton."
+    vi: "Ở đây là các acid C−H nằm giữa hai nhóm C=O. Một base yếu cũng lấy được proton của chúng."
+  beside:
+    en: "Here are aldehydes and ketones. One C=O beside the carbon atom is enough for more than 35 powers of ten."
+    vi: "Ở đây là aldehyde và ketone. Chỉ một nhóm C=O bên cạnh nguyên tử carbon đã đủ cho hơn 35 bậc lũy thừa của mười."
+  ester:
+    en: "Here are esters and amides. The pair of O or N already shares with C=O, so there is less room for the new pair."
+    vi: "Ở đây là ester và amide. Cặp electron của O hoặc N đã liên hợp với C=O, nên còn ít chỗ hơn cho cặp electron mới."
+  empty:
+    en: "None of our seven acids stands near this place."
+    vi: "Không có acid nào trong bảy acid của chúng ta đứng gần chỗ này."
+  methane:
+    en: "Here is methane. Nobody can measure it in water, so 56 is an estimate."
+    vi: "Đây là methane. Không ai đo được giá trị này trong nước, nên 56 là một ước lượng."
+# 56 minus the place of the line, and that times 5.708, computed by hand.
+checks:
+  - in: {v: 19.3}
+    out: {powers: 36.7, energy: 209.4836, say: beside}
+  - in: {v: 9}
+    out: {powers: 47, energy: 268.276, say: between}
+  - in: {v: 25.6}
+    out: {powers: 30.4, energy: 173.5232, say: ester}
+  - in: {v: 40}
+    out: {powers: 16, energy: 91.328, say: empty}
+  - in: {v: 56}
+    out: {powers: 0, energy: 0, say: methane}
