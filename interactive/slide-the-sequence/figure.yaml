@@ -1,0 +1,43 @@
+# B1, chapter 12. The melting temperature of six invented strands of eight letters, each with a copy of itself, in much salt.
+# The still picture is figs/B1/b1-12-slide-the-sequence.py.
+inputs:
+  - key: strand
+    label: {en: "Strand, 1 to 6", vi: "Mạch, từ 1 đến 6"}
+    min: 1
+    max: 6
+    step: 1
+    start: 4
+  - key: power
+    label: {en: "Amount in µmol/L, as a power of ten", vi: "Lượng mạch tính bằng µmol/L, dạng lũy thừa của 10"}
+    min: -1
+    max: 2
+    step: 0.5
+    start: 0
+readout:
+  - key: melt
+    label: {en: "Melting temperature", vi: "Nhiệt độ nóng chảy"}
+    unit: "°C"
+    digits: 1
+say:
+  same:
+    en: "Strands 1 and 2 have only A and T, and both have eight pairs. But their steps differ, so they melt about 12 degrees apart."
+    vi: "Mạch 1 và 2 chỉ có A và T, và cả hai đều có tám cặp. Nhưng các bước chồng khác nhau, nên chúng nóng chảy cách nhau khoảng 12 độ."
+  mixed:
+    en: "Strand 3 has two pairs of G with C, and strand 4 has four. With more G and C the steps stack better and the pairs hold better. Ten times more strands raise the melting temperature too."
+    vi: "Mạch 3 có hai cặp G với C, mạch 4 có bốn. Nhiều G và C hơn thì xếp chồng tốt hơn và các cặp giữ chặt hơn. Lượng mạch gấp mười cũng làm nhiệt độ nóng chảy tăng."
+  strong:
+    en: "Strands 5 and 6 have only G and C, and the same number of hydrogen bonds. They do not melt together, for their steps differ."
+    vi: "Mạch 5 và 6 chỉ có G và C, và cùng số liên kết hydrogen. Chúng không nóng chảy cùng lúc, vì các bước chồng khác nhau."
+  cold:
+    en: "The number lies below 0 °C, where water freezes. With so few strands this helix holds in no liquid water."
+    vi: "Con số này nằm dưới 0 °C, nơi nước đóng băng. Với ít mạch như vậy, chuỗi xoắn này không bền trong nước lỏng."
+# From a second program (Python): the sums over neighbours of the chapter.
+checks:
+  - in: {strand: 4, power: 0}
+    out: {melt: 35.57095668671, say: mixed}
+  - in: {strand: 2, power: 0}
+    out: {melt: 14.22012533385, say: same}
+  - in: {strand: 6, power: 1.5}
+    out: {melt: 68.77150053027, say: strong}
+  - in: {strand: 1, power: -1}
+    out: {melt: -5.04360353415, say: cold}

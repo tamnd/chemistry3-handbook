@@ -1,0 +1,15 @@
+id: diethylenetriamine
+name: N-(2-aminoethyl)ethane-1,2-diamine
+formula: C4H13N3
+charge: 0
+smiles: "NCCNCCN"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-2.598, 0.214]
+    - [-1.732, -0.286]
+    - [-0.866, 0.214]
+    - [0, -0.286]
+    - [0.866, 0.214]
+    - [1.732, -0.286]
+    - [2.598, 0.214]

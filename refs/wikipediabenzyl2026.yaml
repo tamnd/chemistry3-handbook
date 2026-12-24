@@ -7,3 +7,6 @@ url: https://en.wikipedia.org/wiki/Benzyl_group
 accessed: 2026-12-23
 open: true
 note: "Read for the difference between benzyl, phenyl and benzoyl."
+uses:
+  F4/10: "The difference between benzyl, phenyl and benzoyl."
+  O2/11: "Which positions a ring makes weak, and which side chains an oxidant can not open."

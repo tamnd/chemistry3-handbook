@@ -1,0 +1,62 @@
+# F7, chapter 8. Water with nine arrows that turns about its axis, with the old arrows in grey. The still picture is figs/F7/f7-08-half-turn-of-nine-arrows.py.
+# The checks: the trace of a turn matrix, and the distance of a turned hydrogen atom to the nearest old place.
+uses: space
+inputs:
+  - key: by
+    label: {en: "Turn the molecule by, degrees", vi: "Quay phân tử một góc, độ"}
+    min: 0
+    max: 360
+    step: 15
+    start: 180
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 18
+readout:
+  - key: sum
+    label: {en: "Sum of the diagonal for the three arrows of the oxygen atom", vi: "Tổng đường chéo của ba mũi tên ở nguyên tử oxygen"}
+    digits: 2
+  - key: gap
+    label: {en: "H1 is away from the nearest old place by, Å", vi: "H1 cách chỗ cũ gần nhất, Å"}
+    digits: 2
+say:
+  start:
+    en: "The start. All nine arrows are at their places, and the sum of the nine is 9."
+    vi: "Lúc bắt đầu. Cả chín mũi tên ở chỗ của chúng, và tổng của chín là 9."
+  half:
+    en: "The half turn. H1 stands where H2 was, so its arrows add nothing. The three arrows of the oxygen atom give -1."
+    vi: "Nửa vòng. H1 đứng ở chỗ cũ của H2, nên các mũi tên của nó không thêm gì. Ba mũi tên của nguyên tử oxygen cho -1."
+  between:
+    en: "The molecule does not lie on itself. This turn is no move of water."
+    vi: "Phân tử không trùng với chính nó. Phép quay này không phải phép đối xứng của nước."
+checks:
+  - in: {by: 0, turn: 28, tilt: 18}
+    out: {sum: 3, gap: 0, say: start}
+  - in: {by: 15, turn: 28, tilt: 18}
+    out: {sum: 2.931851652578, gap: 0.197721075975, say: between}
+  - in: {by: 45, turn: 28, tilt: 18}
+    out: {sum: 2.414213562373, gap: 0.579688863347, say: between}
+  - in: {by: 60, turn: 28, tilt: 18}
+    out: {sum: 2, gap: 0.7574, say: between}
+  - in: {by: 90, turn: 28, tilt: 18}
+    out: {sum: 1, gap: 0.957994947795, say: between}
+  - in: {by: 120, turn: 28, tilt: 18}
+    out: {sum: 0, gap: 0.7574, say: between}
+  - in: {by: 150, turn: 28, tilt: 18}
+    out: {sum: -0.732050807569, gap: 0.392059089521, say: between}
+  - in: {by: 165, turn: 28, tilt: 18}
+    out: {sum: -0.931851652578, gap: 0.197721075975, say: between}
+  - in: {by: 180, turn: 28, tilt: 18}
+    out: {sum: -1, gap: 0, say: half}
+  - in: {by: 270, turn: 28, tilt: 18}
+    out: {sum: 1, gap: 0.957994947795, say: between}
+  - in: {by: 360, turn: 28, tilt: 18}
+    out: {sum: 3, gap: 0, say: start}

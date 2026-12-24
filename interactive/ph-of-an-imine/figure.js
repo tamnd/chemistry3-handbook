@@ -24,8 +24,8 @@ chbFigure("ph-of-an-imine", (function () {
       out += '<path class="axis" d="M36 40V176H244"/>';
       for (k = 0; k <= 240; k++) d += (k ? "L" : "M") + t.f2(X(k / 20)) + " " + t.f2(Y(rate(k / 20, n) / best));
       out += '<path class="line" style="fill:none" d="' + d + '"/><line class="ref" x1="' + t.f2(X(v.ph)) + '" x2="' + t.f2(X(v.ph)) + '" y1="176" y2="' + t.f2(Y(r)) + '"/><circle class="dot" cx="' + t.f2(X(v.ph)) + '" cy="' + t.f2(Y(r)) + '" r="5"/>';
-      out += '<text class="lab" x="20" y="24">' + (vi ? "tốc độ, theo phần của đỉnh" : "rate, in parts of the top") + '</text><text class="lab" text-anchor="middle" x="140" y="212">pH</text>';
-      out += '<text class="lab" x="262" y="24">pH ' + t.num(v.ph, 1) + ", " + (vi ? "chỉ số " : "number ") + t.num(n, 1) + '</text><text class="lab" x="262" y="62">' + (vi ? "phần thời gian" : "part of the time") + "</text>";
+      out += '<text class="lab" x="20" y="24">' + (vi ? "tốc độ, tính theo đỉnh" : "rate, in parts of the top") + '</text><text class="lab" text-anchor="middle" x="140" y="212">pH</text>';
+      out += '<text class="lab" x="262" y="24">pH ' + t.num(v.ph, 1) + ", " + (vi ? "số " : "number ") + t.num(n, 1) + '</text><text class="lab" x="262" y="62">' + (vi ? "phần thời gian" : "part of the time") + "</text>";
       [[104, share, IN, vi ? "amine tấn công" : "attack of the amine"], [156, 1 - share, OUT, vi ? "nước rời đi" : "water leaves"]].forEach(function (b) {
         out += '<text class="lab" x="262" y="' + (b[0] - 8) + '">' + b[3] + '</text><rect x="262" y="' + b[0] + '" width="124" height="12" style="fill:none;stroke:var(--ink-3, #6b6b6b);stroke-width:1"/>' +
           '<rect x="262" y="' + b[0] + '" width="' + t.f2(124 * b[1]) + '" height="12" style="fill:' + b[2] + '"/><text class="lab" x="392" y="' + (b[0] + 11) + '">' + t.num(100 * b[1], 0) + " %</text>";

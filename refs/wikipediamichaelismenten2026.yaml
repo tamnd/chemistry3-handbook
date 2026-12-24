@@ -9,3 +9,4 @@ open: true
 note: "A table with the constants of six enzymes. The papers behind it were not opened."
 uses:
   P4/12: "Three constants of enzymes in a problem."
+  B1/08: "The constants of six enzymes, and Victor Henri before 1913."

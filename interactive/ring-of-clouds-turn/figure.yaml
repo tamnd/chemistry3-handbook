@@ -1,0 +1,54 @@
+# O2, chapter 9. The flat ring of benzene with six p orbitals that grow into one cloud above and one below. The clouds are a sketch: each orbital is a
+# round body, and it is drawn at more places along the ring when it grows. The still picture is figs/O2/o2-09-ring-of-clouds-turn.py.
+uses: space
+inputs:
+  - key: grow
+    label: {en: "From six orbitals (0) to one cloud (1)", vi: "Từ sáu orbital (0) đến một đám mây (1)"}
+    min: 0
+    max: 1
+    step: 0.1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: angle
+    label: {en: "Your line of sight and the plane of the ring", vi: "Góc giữa hướng nhìn và mặt phẳng vòng"}
+    unit: "°"
+    digits: 0
+say:
+  six:
+    en: "Six p orbitals stand on the ring, one on each carbon atom, with one electron from each. Let them grow."
+    vi: "Sáu orbital p đứng trên vòng, mỗi nguyên tử carbon có một orbital và góp một electron. Hãy cho chúng lớn lên."
+  half:
+    en: "Each orbital touches its neighbours on both sides in the same way. No pair of atoms is special."
+    vi: "Mỗi orbital chạm vào hai orbital bên cạnh theo cùng một cách. Không có cặp nguyên tử nào đặc biệt."
+  one:
+    en: "One cloud above the ring and one below, for all six electrons. Tilt the ring until you look from the edge."
+    vi: "Một đám mây ở trên vòng và một ở dưới, chung cho cả sáu electron. Hãy nghiêng vòng đến khi nhìn từ cạnh."
+  edge:
+    en: "From the edge. The atoms lie in one plane, and in this plane the cloud has nothing."
+    vi: "Nhìn từ cạnh. Các nguyên tử nằm trong một mặt phẳng, và trong mặt phẳng này không có đám mây."
+  face:
+    en: "From the face of the ring you see only the cloud on your side. The other one, with the other sign, is behind the ring."
+    vi: "Nhìn thẳng vào mặt vòng, chỉ thấy đám mây ở phía mình. Đám mây kia, mang dấu ngược lại, nằm sau vòng."
+checks:
+  - in: {grow: 0, tilt: 30}
+    out: {angle: 30, say: six}
+  - in: {grow: 0.5, tilt: -30}
+    out: {angle: 30, say: half}
+  - in: {grow: 1, tilt: 45}
+    out: {angle: 45, say: one}
+  - in: {grow: 1, tilt: 0}
+    out: {angle: 0, say: edge}
+  - in: {grow: 0, tilt: -90}
+    out: {angle: 90, say: face}
