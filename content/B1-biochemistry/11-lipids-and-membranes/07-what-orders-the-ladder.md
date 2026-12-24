@@ -4,12 +4,6 @@ title: What orders the ladder?
 
 **A lab on paper.** You need ten slips of paper, a pencil and the table below. No person has done this lab yet.
 
-::: lab lab:lip-ladder (What orders the ladder?) {kind=data data=B1/lipid-ladder}
-
-**The question.** Which property of a molecule tells best how fast it crosses a sheet of lipids: its size, or its love of oil? Guess first. I think it is ______ .
-
-**The data.** Anne Walter and John Gutknecht measured the permeability of one kind of sheet for many small molecules at 25 °C [@walter1986]. The sheet was made of the lipids of egg yolk. All ten molecules are in their form without a charge. The number $K$ says how much goes into an oil, hexadecane, for one part in the water.
-
 | Substance | Molar mass, g/mol | $P$, cm/s | $K$ |
 | ------------------ | ------------ | ------------ | ------------ |
 | ammonia | 17.03 | 0.13 | 0.0022 |
@@ -23,7 +17,13 @@ title: What orders the ladder?
 | hexanoic acid | 116.16 | 1.1 | 0.14 |
 | benzoic acid | 122.12 | 0.55 | 0.053 |
 
-Table: Ten substances and one sheet. The rows are ordered by mass. {#tbl:lip-ten}
+Table: Ten substances and one sheet. The rows are ordered by mass.
+
+::: lab lab:lip-ladder (What orders the ladder?) {kind=data data=B1/lipid-ladder}
+
+**The question.** Which property of a molecule tells best how fast it crosses a sheet of lipids: its size, or its love of oil? Guess first. I think it is ______ .
+
+**The data.** Anne Walter and John Gutknecht measured the permeability of one kind of sheet for many small molecules at 25 °C [@walter1986]. The table above has ten of them. The sheet was made of the lipids of egg yolk. All ten are in their form without a charge. The number $K$ says how much goes into an oil, hexadecane, for one part in the water.
 
 **Your work.**
 
@@ -51,7 +51,7 @@ If $P = KD/l$, then $P/K$ is $D/l$. With $l = 3 \times 10^{-7}$ cm and $P/K = 10
 
 ## What the table can and cannot say {#sec:lip-ladder-limits}
 
-*Nobody asked about charge.* All ten molecules are neutral. Put a slip for Na⁺ with $1.6 \times 10^{-13}$ cm/s and 22.99 g/mol beside them [@vorobyov2014]. By size it comes third, after ammonia and water. In truth it comes last, seven powers of ten below urea. One charge beats everything else in this table.
+*Nobody asked about charge.* All ten are neutral. Put a slip for Na⁺ with $1.6 \times 10^{-13}$ cm/s and 22.99 g/mol beside them [@vorobyov2014]. By size it comes third, after ammonia and water. In truth it comes last, seven powers of ten below urea. One charge beats everything else in this table.
 
 *Ten is few.* Four of the ten are acids of one family. In a family the longer chain is both larger and oilier, and this makes size look worse than it is.
 

@@ -65,7 +65,7 @@ Cool a sheet of one pure lipid. At a certain temperature the tails line up, and 
 | 18 carbon atoms, one *cis* double bond | 1 °C |
 | 18 carbon atoms, two *cis* double bonds | −53 °C |
 
-Table: Where a sheet of one lipid changes from fluid to stiff [@wikipediabilayerphase2026]. {#tbl:lip-stiff}
+Table: Where a sheet of one lipid changes from fluid to stiff [@wikipediabilayerphase2026].
 
 Two more carbon atoms are worth 14 to 18 degrees. One bend is worth 54 degrees in the other direction, nearly the same number as for the free acids in @fig:lip-fats. The first bend does most of the work, again.
 

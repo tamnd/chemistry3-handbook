@@ -94,7 +94,7 @@ For @exr:lip-raisin. Three glasses with one raisin each, at the start. Nobody me
 :::
 
 ::: exercise exr:lip-one-double-bond {level=2 kind=context views=true}
-**Change one bond, on paper.** A phospholipid has two straight tails with 18 carbon atoms. Its sheet turns stiff at 55 °C (@tbl:lip-stiff).
+**Change one bond, on paper.** A phospholipid has two straight tails with 18 carbon atoms. Its sheet turns stiff at 55 °C (the table in @sec:lip-cold).
 
 1. Put a *cis* double bond into the middle of each tail. Draw both molecules as signs. How many hydrogen atoms are missing, and by how much does the molar mass change?
 2. At which temperature does the new sheet turn stiff, by the table?
@@ -115,8 +115,8 @@ For @exr:lip-raisin. Three glasses with one raisin each, at the start. Nobody me
 | benzoic acid | $5.5 \times 10^{-9}$ |
 
 1. Turn the six into cm/s.
-2. Which value is wrong? Find it without @tbl:lip-ten, from what you know about oily molecules.
-3. Now use @tbl:lip-ten. By which factor is it wrong? What did somebody probably do when copying it?
+2. Which value is wrong? Find it without the table of @lab:lip-ladder, from what you know about oily molecules.
+3. Now use the table that stands before @lab:lip-ladder. By which factor is it wrong? What did somebody probably do when copying it?
 4. Water and urea have a range and not one value. Give two reasons why two laboratories can measure different numbers without a mistake.
 :::
 
