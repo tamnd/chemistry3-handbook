@@ -62,7 +62,7 @@ with $U$ in volts and $j$ in A/cm². It misses the dots by up to 4.6 mV.
 The curve of a fuel cell with its parts. Dots: measured, mean of the way down and up. Lines: @eq:pwr-whole-curve. Each band is one loss, counted down from 1.18 V. Data: Fensterle and others, 2026, CC BY 4.0 [@fensterle2026]; means and fit are ours.
 :::
 
-Most people guess that the resistance is the main loss, because they know the law of Ohm. @fig:pwr-stack-of-losses says something else. The step leads everywhere, from the first dot to the last one. At 0.033 A/cm² it has already taken 0.304 V, and the other two together about one millivolt.
+Most people guess that the resistance is the main loss, because they know the law of Ohm. @fig:pwr-stack-of-losses says something else. The step leads everywhere, from the first dot to the last one. At 0.033 A/cm² it has already taken 0.304 V, and the other two together less than two millivolts. A part of the step was gone before any current flowed: at rest the stack showed only 0.955 V (@lab:btv-logarithm-in-a-fuel-cell).
 
 ::: figure fig:pwr-volts-in-a-row-again {fig=p7-13-volts-in-a-row-again width=1}
 **Where are the volts?** The same cell at three currents. Each row is 1.18 V long, and each block is one part of it. Computed from the fit.

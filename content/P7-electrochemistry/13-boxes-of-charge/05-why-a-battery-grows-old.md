@@ -73,7 +73,7 @@ The left end of the curve moves from 0.29 to 0.31 ohm. The arc grows from 0.42 t
 
 *How many volts?* The two ends together have grown by 0.58 ohm. At 90 mA that is $0.090\times0.58 = \qty{0.052}{V}$.
 
-*Is it enough?* The voltage of this cell slopes. 52 mV less let it reach its lower limit somewhat sooner. But the cell lost nearly two thirds of its charge. So most of the loss is not in these ohms. *Fewer travellers or rooms* is the better guess, and the spectrum gives no proof of it.
+*Is it enough?* The voltage of this cell slopes. 52 mV less let it reach its lower limit somewhat sooner. But the cell lost nearly two thirds of its charge. So most of the loss is not in these ohms. *Fewer travellers or rooms* is the better guess, and the spectrum gives no proof of it. A part of the loss may only be slowness: in the same cycle 22.4 mAh went in at 45 mA, and 14.4 mAh came out at 90 mA.
 :::
 
 So the spectrum answers one question well and leaves the other one open. This is the lesson of @sec:imp-fit-is-no-photo again.
@@ -101,7 +101,7 @@ The window of a lithium-ion cell with an oxide. In the middle ions commute. Abov
 :::
 
 ::: pitfall pit:pwr-window (The window is not yours to test)
-The electronics in the case keep the cell in its window, and only they do. A lithium battery that is swollen, hot or damaged is not charged, pressed, pierced or opened any more [@usfabattery2026]. If it is hot, smells, hisses or smokes, everybody leaves, and somebody calls the emergency number. An old one goes to a collection place, with tape on its ends [@epabattery2026]. A swallowed button cell is an emergency at once, also without any sign [@poisoncontrolbattery2026].
+The electronics in the case keep the cell in its window, and only they do. A lithium battery that is swollen, hot or damaged is not charged, pressed, pierced or opened any more [@usfabattery2026]. A swollen one that is cool lies away from everything that burns, and an adult asks the maker, the shop or the collection place how to bring it [@epabatteryfaq2026]. If it is hot, smells, hisses or smokes, everybody leaves, and somebody calls the emergency number. An old one goes to a collection place, with tape on its ends [@epabattery2026]. A swallowed button cell is an emergency at once, also without any sign [@poisoncontrolbattery2026].
 :::
 
 ::: check chk:why-a-battery-grows-old

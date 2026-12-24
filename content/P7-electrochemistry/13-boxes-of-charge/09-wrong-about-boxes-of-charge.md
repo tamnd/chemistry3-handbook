@@ -2,7 +2,7 @@
 title: Wrong about boxes of charge
 ---
 
-The first idea below is known from studies with students [@garnett1992], and Volume E1 has it with a phone (@mis:led-battery-is-a-tank). For the other three we looked for studies with learners and found none. They come from the argument of this chapter and not from a count of students.
+We looked for studies with learners on the four ideas below and found none that carries them. Volume E1 has the first one with a phone (@mis:led-battery-is-a-tank). The four come from the argument of this chapter and not from a count of students.
 
 ## Four wrong ideas {#sec:pwr-four-wrong-ideas}
 
@@ -15,7 +15,7 @@ Count them. For each electron that leaves at the negative pole, one comes in at 
 :::
 
 ::: figure fig:pwr-wrong-stores-electrons {fig=p7-13-wrong-stores-electrons width=1}
-Left: the wrong picture, a box of electrons that gets empty. Right: the count for a full and an empty cell. The electrons are as many as before. The lithium has changed its side.
+Left: the wrong picture, a box of electrons that gets empty. Right: the count for a full and an empty cell. Six balls of lithium and six electrons have changed their side, the electrons through the wire. The sum is 12 both times.
 :::
 
 ::: misconception mis:pwr-higher-voltage (A higher voltage means more energy)

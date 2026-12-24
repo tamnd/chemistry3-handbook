@@ -28,7 +28,7 @@ title: Solutions
 ::: answer chk:two-hosts-one-guest
 1. Flat. Full regions and empty regions stand side by side, and when guests come in only the sizes of the regions change.
 2. You cannot say. It can be anything between about 10 and 90 percent.
-3. $3.805 - 3.40 = \qty{0.4}{V}$. No: it is as heavy as before and gives an eighth of the energy.
+3. $3.805 - 3.40 = \qty{0.4}{V}$. No: it is as heavy as before and gives about a ninth of the energy.
 4. More lithium makes the next one less welcome in the oxide, so its voltage against lithium falls. Out of the graphite the same rule works backward: its curve climbs. The distance between the two curves gets smaller from both sides.
 :::
 

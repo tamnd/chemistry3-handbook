@@ -4,8 +4,8 @@ from _p7_13 import MARK, STRUT, bead, box, electron, page
 
 from chb.figlib import FULL, figure
 
-FULL_CELL, EMPTY_CELL = (6, 0), (0, 6)
-ELECTRONS = 12
+FULL_CELL, EMPTY_CELL = (6, 0), (0, 6)  # balls of lithium, left and right
+ELECTRONS = 12  # nine and three, then three and nine: six went through the wire
 
 
 def places(n, x0, y0, cols, dx, dy):
@@ -13,7 +13,7 @@ def places(n, x0, y0, cols, dx, dy):
 
 
 @figure("p7-13-wrong-stores-electrons", size=(FULL, 2.8), kind="drawing",
-        alt="Left, crossed out: a box with many electrons and a second box with only two. Right: a full cell and an empty cell, each with two halves. Each cell has twelve electrons. In the full cell six balls of lithium are in the left half, and in the empty cell all six are in the right half.")
+        alt="Left, crossed out: a box with many electrons and a second box with only two. Right: a full cell and an empty cell, each with two halves. The full cell has six balls of lithium and nine electrons in the left half, and three electrons in the right half. In the empty cell all six balls and nine electrons are in the right half, and three electrons are in the left half. Each cell has twelve electrons.")
 def stores(c):
     page(c, FULL, 2.8)
     c.text((2.2, 6.4), STRUT + r"\textbf{wrong}")
@@ -28,11 +28,13 @@ def stores(c):
     c.segment((5.1, 0.6), (5.1, 6.5), color="muted", width=0.6)
     for (left, right), y, words in ((FULL_CELL, 3.7, "full"), (EMPTY_CELL, 0.8, "empty")):
         assert left + right == 6
-        for x, n in ((5.7, left), (8.7, right)):
+        crowd = (3 + left, 3 + right)
+        assert sum(crowd) == ELECTRONS
+        for x, n, e in ((5.7, left, crowd[0]), (8.7, right, crowd[1])):
             box(c, x, y, x + 2.8, y + 2.0)
-            for p in places(6, x + 0.35, y + 0.4, 6, 0.42, 0.5):
+            for p in places(e, x + 0.4, y + 0.27, 5, 0.5, 0.38):
                 electron(c, *p, 0.14)
-            for p in places(n, x + 0.6, y + 1.05, 3, 0.8, 0.5):
+            for p in places(n, x + 0.6, y + 1.12, 3, 0.8, 0.5):
                 bead(c, *p, 0.17)
         c.segment((8.5, y), (8.7, y), color="muted", width=0.6)
         c.segment((8.5, y + 2.0), (8.7, y + 2.0), color="muted", width=0.6)

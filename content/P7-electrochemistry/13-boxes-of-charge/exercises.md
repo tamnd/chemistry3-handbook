@@ -37,7 +37,7 @@ A car with a fuel cell needs 16 kWh of electricity for 100 km, as the car of the
 :::
 
 ::: exercise exr:pwr-build-a-pack {level=2 kind=estimation}
-A pack for a car shall have about 400 V and 60 kWh. The cells have 3.7 V and 5.0 Ah each. How many stand in a row, and how many rows stand side by side? How many cells is that? One cell weighs 70 g, and the pack weighs 400 kg. Which share of the weight are the cells? What happens to the voltage and to the charge of the pack when one row has a bad contact?
+A pack for a car shall have about 400 V and 60 kWh. The cells have 3.7 V and 5.0 Ah each. How many stand in a row, and how many rows stand side by side? How many cells is that? One cell weighs 70 g, and the pack weighs 400 kg. Which share of the weight are the cells? What happens to the voltage and to the charge of the pack when one row has a bad contact? This is arithmetic only: 400 V of direct current can kill, and only trained people build or open such a pack.
 :::
 
 ::: exercise exr:pwr-five-hundred {level=2 kind=computation}
