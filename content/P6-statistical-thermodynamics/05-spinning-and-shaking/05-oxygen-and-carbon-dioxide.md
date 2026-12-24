@@ -70,7 +70,7 @@ $$ \frac{C_p}{R} = 3.5 + 2\times0.3907 + 0.0441 + 0.0007 = \qty{4.326}{}. $$
 | the two bends | 0.626 | 0.781 | 1.006 | 1.152 |
 | the slow stretch, 1333 cm⁻¹ | 0.023 | 0.044 | 0.094 | 0.143 |
 | the fast stretch, 2349 cm⁻¹ | 0.000 | 0.001 | 0.003 | 0.008 |
-| by hand, with $\tfrac72$ | 4.149 | 4.326 | 4.603 | 4.804 |
+| by hand, with $\tfrac72$ | 4.149 | 4.326 | 4.603 | 4.803 |
 | measured | 4.148 | 4.324 | 4.604 | 4.804 |
 
 Table: The heat capacity $C_p$ of carbon dioxide in units of $R$. Measured values from [@masi1952].
@@ -91,7 +91,7 @@ Carbon dioxide. The line is computed from three wave numbers, and the points are
 Computed less measured, in percent, for both gases. The grey band is the doubt that the authors give.
 :::
 
-All seven numbers lie in the band of 0.15 %. The four of carbon dioxide miss by 0.05 % at most. Is the count then right to 0.05 %? No. We left out that the bond stretches when the molecule turns, and that the steps shrink. We also left out that the motions of $\ce{CO2}$ disturb each other a little. In the paper two other people computed the same heats from the spectrum in more detail. At 90 °C one of them has 4.800 and the other 4.799 [@masi1952], and we have 4.8035. So our own errors are about 0.1 %. *That we lie nearer to the heater than they do is luck.*
+All seven numbers lie in the band of 0.15 %. The four of carbon dioxide miss by 0.05 % at most. Is the count then right to 0.05 %? No. We left out that the bond stretches when the molecule turns, and that the steps shrink. We also left out that the motions of $\ce{CO2}$ disturb each other a little. In the paper two other people computed the same heats from the spectrum in more detail. At 90 °C one of them has 4.800 and the other 4.799 [@masi1952], and we have 4.803. So our own errors are about 0.1 %. *That we lie nearer to the heater than they do is luck.*
 
 **Is this a test?** Yes, and a good one. The levels came from light, the Boltzmann factor came from counting, and the heat came from a heater. A wrong factor in the ladder would show at once. A turning with three axes in place of two would show, too.
 
