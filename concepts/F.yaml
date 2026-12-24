@@ -1500,6 +1500,7 @@
 - id: checksum
   term:
     en: checksum
+    vi: tổng kiểm tra
   forms:
     en: [checksums]
   home: F5/13-one-command/03-a-number-for-a-file
@@ -1507,11 +1508,13 @@
 - id: version-control
   term:
     en: version control
+    vi: quản lí phiên bản
   home: F5/13-one-command/02-a-history-that-nobody-has-to-remember
   prerequisites: []
 - id: provenance
   term:
     en: provenance
+    vi: lai lịch
   home: F5/13-one-command/01-a-folder-that-explains-itself
   prerequisites: [raw-data, metadata]
 
@@ -1558,14 +1561,14 @@
     en: primary source
   forms:
     en: [primary sources]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/01-read-the-page
   prerequisites: []
 - id: principle-of-bodies
   term:
     en: principle of bodies
   forms:
     en: [principles of bodies]
-  home: F6/03-the-sceptic
+  home: F6/03-the-sceptic/02-three-or-four-or-none
   prerequisites: []
 - id: phlogiston
   term:
@@ -1673,14 +1676,14 @@
   term:
     en: fractional crystallisation
     vi: kết tinh phân đoạn
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/02-a-ton-for-a-tenth-of-a-gram
   prerequisites: []
 - id: x-ray-line
   term:
     en: X-ray line
   forms:
     en: [X-ray lines]
-  home: F6/11-ions-rays-and-bonds
+  home: F6/11-ions-rays-and-bonds/03-the-roll-call
   prerequisites: [proton-number]
 - id: dual-use
   term:

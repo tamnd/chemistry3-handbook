@@ -1,0 +1,11 @@
+key: wikipediaedta2026
+type: web
+title: "Ethylenediaminetetraacetic acid"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ethylenediaminetetraacetic_acid
+accessed: 2026-12-24
+open: true
+note: "Read for the uses and for the number of neighbours of iron with this ligand."
+uses:
+  I2/02: "A sequestering agent in shampoos, which keeps them stable in air; the iron(III) complex with one water has seven neighbours."

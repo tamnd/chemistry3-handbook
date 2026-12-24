@@ -1,0 +1,5 @@
+"The dissolved share in percent against the hours from 0 to 12. The first two hours are in acid. Curve P reaches almost 100 within an hour. Curve Q stays at 2 percent for two hours and then climbs to 100 within an hour and a half. Curve R climbs evenly, to 23 at two hours and about 79 at twelve.": "Phần đã tan, tính bằng phần trăm, theo giờ từ 0 đến 12. Hai giờ đầu là trong acid. Đường P lên gần đến 100 trong vòng một giờ. Đường Q ở 2 phần trăm trong hai giờ, rồi lên đến 100 trong vòng một giờ rưỡi. Đường R lên đều, đến 23 lúc hai giờ và khoảng 79 lúc mười hai giờ."
+"acid": "acid"
+"liquid with the pH of the gut": "chất lỏng có pH của ruột"
+"dissolved, percent": "đã tan, phần trăm"
+"hours": "giờ"

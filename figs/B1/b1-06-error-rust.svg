@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure b1-06-error-rust from figs/B1/b1-06-error-rust.py, function f; fig:hbn-error-rust -->
-<metadata id="m3-figure">{"name": "b1-06-error-rust", "source": "figs/B1/b1-06-error-rust.py", "function": "f", "labels": ["fig:hbn-error-rust"], "sha256": "d117d22eede842e0b0014d49efbb5273385bc2f3f776cffc7f7dd5c9594e4af8", "kind": "mechanism", "alt": "Above: a haem with iron(II) and an oxygen molecule, a double arrow, and the haem with the molecule on its iron, still able to give it back. Below: four atoms of iron metal and three oxygen molecules, a single arrow with electrons that go over, and four iron(III) with six separate oxygen atoms between them, which is rust."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-error-rust", "source": "figs/B1/b1-06-error-rust.py", "function": "f", "labels": ["fig:hbn-error-rust"], "sha256": "3e45baf7b7b7f208e25e4a5eda723b4863a9e82b72d9990e10553e2aabf738b7", "kind": "mechanism", "alt": "Above: a haem with iron(II) and an oxygen molecule, a double arrow, and the haem with the molecule on its iron, still able to give it back. Below: four atoms of iron metal and three oxygen molecules, a single arrow with electrons that go over, and four iron(III) with six separate oxygen atoms between them, which is rust."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

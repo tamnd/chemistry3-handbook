@@ -9,4 +9,5 @@ open: true
 note: "An estimate of 56 for the pKa of methane. CC BY-SA 4.0."
 uses:
   O2/01: "The number for methane in Section 1.4."
+  O2/04: "A second estimate of the pKa of methane."
   O2/06: "The top of the ladder in Section 6.1."
