@@ -8,7 +8,7 @@ title: Why fifty-nine?
 
 Look at the factor in the law. There is no silver in it, no water and no concentration:
 $$ \frac{RT}{F} = \frac{\qty{8.314}{J/(K mol)} \times \qty{298.15}{K}}{\qty{96485}{C/mol}} = \qty{25.69}{mV}. $$
-Divide $R$ and $F$ by the number of Avogadro, and it is $k_\mathrm{B}T/e$: the mean energy of heat for a particle, divided by the charge of an electron. It is the voltage that can push a single charge as strongly as heat does. We met it in the ion cloud (@eq:com-chance) and in the double layer (@law:lay-flat-cloud).
+Divide $R$ and $F$ by the number of Avogadro, and it is $k_\mathrm{B}T/e$: the mean energy of heat for a particle, divided by the charge of an electron. It is the voltage that can push a single charge as strongly as heat does. We met it in the ion cloud, in @eq:com-chance, and in the double layer (@law:lay-flat-cloud).
 
 ::: figure fig:nst-heat-against-volts {fig=p7-05-heat-against-volts width=1}
 How many single charges climb a step in the potential by their heat. At 25.7 mV it is one of 2.7. At 59.2 mV it is one of ten. Computed for 25 °C.

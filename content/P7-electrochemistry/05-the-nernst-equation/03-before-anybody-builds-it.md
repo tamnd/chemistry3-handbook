@@ -50,7 +50,7 @@ What does the cell show with 0.0100 mol/kg at 25 °C?
 *In the laboratory.* 464.12 mV [@bates1954].
 :::
 
-Five hundredths of a millivolt. The test is not free yet, because $E^\circ$ comes from the same page. @sec:nst-seventy-seven repeats it with the top row only.
+Five hundredths of a millivolt. The test is not free yet, because $E^\circ$ comes from the same page. The end of this section repeats it with the top row only.
 
 ::: figure fig:nst-prediction-first {fig=p7-05-prediction-first width=1}
 The prediction, before the points. The voltage of the cell at 25 °C against the molality. Three theories: no cloud, the limiting law, and a cloud with a size of 0.50 nm. Computed.
