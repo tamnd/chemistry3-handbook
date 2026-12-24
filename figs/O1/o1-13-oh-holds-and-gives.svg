@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="185.12pt" viewBox="0 0 310.41 185.12">
 <!-- figure o1-13-oh-holds-and-gives from figs/O1/o1-13-oh-holds-and-gives.py, function oh_holds; fig:oxy-holds -->
-<metadata id="m3-figure">{"name": "o1-13-oh-holds-and-gives", "source": "figs/O1/o1-13-oh-holds-and-gives.py", "function": "oh_holds", "labels": ["fig:oxy-holds"], "sha256": "80595fc7fca7ec64af7f916978919fd035c852ee96477ebdf70028c4b19c3704", "kind": "particles", "alt": "A molecule of ethanol in the middle. A dashed line goes from its hydrogen atom on oxygen to the oxygen atom of a neighbour on the right, with the word gives. Two dashed lines come to its oxygen atom from the hydrogen atoms of two neighbours below, with the word takes."}</metadata>
+<metadata id="m3-figure">{"name": "o1-13-oh-holds-and-gives", "source": "figs/O1/o1-13-oh-holds-and-gives.py", "function": "oh_holds", "labels": ["fig:oxy-holds"], "sha256": "4c24b61d4a43d4689388b3fd2100f65f18b396d136fb67c7a7ec33f8ead43923", "kind": "particles", "alt": "A molecule of ethanol in the middle. A dashed line goes from its hydrogen atom on oxygen to the oxygen atom of a neighbour on the right, with the word gives. Two dashed lines come to its oxygen atom from the hydrogen atoms of two neighbours below, with the word takes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

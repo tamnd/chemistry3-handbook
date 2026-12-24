@@ -32,7 +32,7 @@ Chương này không có thí nghiệm nào với hydrogen hay với một hydri
 
 ## Các con số từ đâu ra
 
-- *Nhiệt ở 25 °C.* Các giá trị đơn lấy từ bảng năm 1982 của Cục Tiêu chuẩn Quốc gia Mỹ [@wagman1982]: các hydride, ion, nguyên tử, và cả hai thứ nước. Bảng của CODATA [@cox1989] cho −273,3 kJ/mol với $\ce{HF}$, còn bảng cũ hơn, mà chúng tôi dùng cho dãy các lượng nhiệt, cho −271,1. Vì thế năng lượng liên kết của $\ce{HF}$ ở đây là 571, còn theo bảng kia sẽ là 568.
+- *Nhiệt ở 25 °C.* Các giá trị đơn lấy từ bảng năm 1982 của Cục Tiêu chuẩn Quốc gia Hoa Kỳ [@wagman1982]: các hydride, ion, nguyên tử, và cả hai thứ nước. Bảng của CODATA [@cox1989] cho −273,3 kJ/mol với $\ce{HF}$, còn bảng cũ hơn, mà chúng tôi dùng cho dãy các lượng nhiệt, cho −271,1. Vì thế năng lượng liên kết của $\ce{HF}$ ở đây là 571, còn theo bảng kia sẽ là 568.
 - *Cái giá và khoản thu ở 0 K.* Năng lượng ion hoá [@kramida2024] và ái lực electron [@linstrom2026]. Chiếc thang của $\ce{LiH}$ tính ở 25 °C, nên các con số của nó khác đi 6,2 kJ/mol.
 - *Kích thước ion hydride.* Lấy cạnh ô mạng trừ đi kích thước ion kim loại của Chương 2. Sách khác bắt đầu từ một kích thước khác cho oxide hay fluoride, và được một ion hydride khác. Khoảng cách giữa các hạt nhân là số đo, còn chỗ cắt là do người ta thoả thuận.
 - *Các hydride trong bảng.* Loại hydride của các nhóm 1, 2 và 13 đến 17 là cách xếp thông thường [@libretextssaito2026]. Chúng tôi đánh dấu ba trường hợp trên ranh giới. Các tác giả khác đánh dấu nhiều hơn.

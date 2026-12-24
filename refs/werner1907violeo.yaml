@@ -1,0 +1,13 @@
+key: werner1907violeo
+type: article
+authors: [A. Werner]
+title: "Über 1.2-Dichloro-tetrammin-kobaltisalze (Ammoniak-violeosalze)"
+journal: Berichte der deutschen chemischen Gesellschaft
+volume: 40
+year: 1907
+pages: "4817-4825"
+doi: 10.1002/cber.190704004139
+open: false
+note: "Only the title and the pages were read, at Crossref."
+uses:
+  I2/03: "The year in which the violet salt with four ammonia was described."

@@ -20,7 +20,7 @@ The tables for reactions at 25 °C count the same step a little differently, wit
 
 ::: example ex:hal-affinities (The same step from another table)
 The tables of 1982 give the heat of formation of the atom and of the ion, both as gases [@wagman1982]. For fluorine these are 78.99 and −255.39 kJ/mol. From atom to ion:
-$$ -255.39 - 78.99 = \qty{-334.4}{kJ/mol}. $$
+$$ -\qty{255.39}{} - \qty{78.99}{} = \qty{-334.4}{kJ/mol}. $$
 The same for the others: chlorine −354.8, bromine −331.0, iodine −304. Take $\tfrac52RT = \qty{6.2}{kJ/mol}$ off for the free electron, and the first three become 328.2, 348.6 and 324.8. They agree with the numbers of the figure within half a unit. For iodine 298 is left where the figure has 295. The tables print the ion of iodine without a decimal, and that is a warning in itself.
 :::
 

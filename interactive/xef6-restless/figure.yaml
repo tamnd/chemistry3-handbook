@@ -5,7 +5,7 @@
 uses: space
 inputs:
   - key: way
-    label: {en: "Way of the lone pair, from one valley to the next", vi: "Đường đi của cặp electron riêng, từ vùng trũng này sang vùng trũng kế"}
+    label: {en: "Way of the lone pair, from one valley to the next", vi: "Đường đi của cặp electron riêng, từ thung lũng này sang thung lũng kế"}
     unit: "%"
     min: 0
     max: 100
@@ -34,13 +34,13 @@ readout:
 say:
   valley:
     en: "In a valley: the lone pair sits in the middle of three bonds and pushes them apart."
-    vi: "Ở vùng trũng: cặp electron riêng nằm giữa ba liên kết và đẩy chúng ra."
+    vi: "Ở thung lũng: cặp electron riêng nằm giữa ba liên kết và đẩy chúng ra."
   easy:
     en: "On the way, and the heat of the surroundings pays for it. The molecule goes through such shapes all the time."
     vi: "Đang trên đường đi, và nhiệt của môi trường đủ trả. Phân tử đi qua những hình dạng như thế suốt."
   hard:
     en: "At this temperature such a shape is rare. The molecule stays longer in one valley."
-    vi: "Ở nhiệt độ này hình dạng như vậy hiếm gặp. Phân tử ở lâu hơn trong một vùng trũng."
+    vi: "Ở nhiệt độ này hình dạng như vậy hiếm gặp. Phân tử ở lâu hơn trong một thung lũng."
 # From a second program (Python). By hand at 300 K in the middle: RT = 2.494, exp(-4.5/2.494) = 0.165.
 checks:
   - in: {way: 0, temp: 300}

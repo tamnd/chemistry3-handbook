@@ -1,0 +1,54 @@
+# B1, chapter 8. The splitting of sucrose with the two numbers of 1913 (16.45 mmol/L and 0.7635 mmol/(L min)) and the binding constants of Michaelis and Menten for the
+# two products (58.8 and 91 mmol/L). Computed runs, not samples. The still picture is figs/B1/b1-08-slide-the-products.py.
+inputs:
+  - key: sugar
+    label: {en: "Sucrose at the start, mmol/L", vi: "Sucrose lúc đầu, mmol/L"}
+    min: 20
+    max: 330
+    step: 1
+    start: 83
+  - key: brake
+    label: {en: "Products in the pocket: 0 is no, 1 is yes", vi: "Sản phẩm vào hốc: 0 là không, 1 là có"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: ten
+    label: {en: "Split after 10 minutes", vi: "Đã tách sau 10 phút"}
+    unit: "%"
+    digits: 1
+  - key: ninety
+    label: {en: "Time until 90 percent is split", vi: "Thời gian để tách 90 phần trăm"}
+    unit: {en: "min", vi: "phút"}
+    digits: 0
+  - key: later
+    label: {en: "Minutes that the products cost until then", vi: "Số phút mà sản phẩm làm chậm lại đến lúc đó"}
+    unit: {en: "min", vi: "phút"}
+    digits: 0
+say:
+  "off":
+    en: "The products stay out of the pocket here. Read the first ten minutes, then switch the brake on."
+    vi: "Ở đây sản phẩm không vào hốc. Hãy đọc mười phút đầu, rồi bật phanh lên."
+  "on":
+    en: "The run and the dashed line begin together. The coloured space between them grows as the products pile up."
+    vi: "Đường chạy và đường đứt nét bắt đầu cùng nhau. Khoảng tô màu giữa chúng rộng dần khi sản phẩm tích lại."
+  thick:
+    en: "Much sugar holds the products out for a long time. The space opens late, but much product is made, so the delay is long."
+    vi: "Nhiều đường giữ sản phẩm ở ngoài hốc trong một thời gian dài. Khoảng hở mở ra muộn, nhưng sản phẩm sinh ra nhiều, nên thời gian chậm lại dài."
+# By another way: the time as a numerical integral of dP/r, and the share by Newton steps on that integral (Python).
+checks:
+  - in: {sugar: 83, brake: 1}
+    out: {ten: 7.513794191, ninety: 217.668704, later: 70.2194247, say: "on"}
+  - in: {sugar: 83, brake: 0}
+    out: {ten: 7.626525553, ninety: 147.4492793, later: 70.2194247, say: "off"}
+  - in: {sugar: 20, brake: 1}
+    out: {ten: 19.41781585, ninety: 90.10636135, later: 16.9203433, say: "on"}
+  - in: {sugar: 20, brake: 0}
+    out: {ten: 19.91193497, ninety: 73.18601805, later: 16.9203433, say: "off"}
+  - in: {sugar: 330, brake: 1}
+    out: {ten: 2.191929125, ninety: 717.7940794, later: 279.1856645, say: thick}
+  - in: {sugar: 330, brake: 0}
+    out: {ten: 2.202612227, ninety: 438.6084149, later: 279.1856645, say: "off"}
+  - in: {sugar: 200, brake: 1}
+    out: {ten: 3.495991542, ninety: 454.5701976, later: 169.203433, say: "on"}

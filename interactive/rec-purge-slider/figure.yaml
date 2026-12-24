@@ -1,0 +1,50 @@
+# T1, chapter 5. The valve of the purge: 100 mol of fresh gas with 1 mol of argon, 20 percent in each pass. The still picture is figs/T1/t1-05-four-curves-of-the-purge.py.
+inputs:
+  - key: purge
+    label: {en: "Purge", vi: "Dòng xả"}
+    unit: "mol"
+    min: 2
+    max: 50
+    step: 0.5
+    start: 10
+readout:
+  - key: ammonia
+    label: {en: "Ammonia", vi: "Amoniac"}
+    unit: "mol"
+    digits: 1
+  - key: back
+    label: {en: "Recycle", vi: "Dòng tuần hoàn"}
+    unit: "mol"
+  - key: used
+    label: {en: "Used by the plant, percent", vi: "Cả nhà máy dùng được, phần trăm"}
+    digits: 1
+  - key: argon
+    label: {en: "Argon before the reactor, percent", vi: "Argon trước thiết bị phản ứng, phần trăm"}
+    digits: 1
+  - key: share
+    label: {en: "Argon in the purge, percent", vi: "Argon trong dòng xả, phần trăm"}
+    digits: 1
+say:
+  tight:
+    en: "The valve is nearly closed. A little more ammonia comes out, and far more gas goes round, with much argon in it."
+    vi: "Van gần như đóng. Được thêm chút ít amoniac, nhưng lượng khí phải đi vòng tăng rất nhiều, trong đó có nhiều argon."
+  middle:
+    en: "Between the two ends. Each step to the left gives less ammonia than the one before it, and costs more gas in the loop."
+    vi: "Khoảng giữa. Mỗi bước sang trái cho thêm ít amoniac hơn bước trước, và phải trả bằng nhiều khí đi vòng hơn."
+  wide:
+    en: "The valve is wide open. The loop is small and has little argon, but much good gas leaves with it."
+    vi: "Van mở rộng. Vòng tuần hoàn nhỏ và có ít argon, nhưng nhiều khí tốt bị thải theo."
+# The numbers of the checks come from loop() in figs/T1/_t1_numbers.py, which goes another way: it begins at the nitrogen in the purge.
+checks:
+  - in: {purge: 2}
+    out: {ammonia: 49, back: 782, used: 98.98989899, argon: 44.44444444, share: 50, say: tight}
+  - in: {purge: 4}
+    out: {ammonia: 48, back: 508, used: 96.96969697, argon: 21.05263158, share: 25, say: tight}
+  - in: {purge: 5}
+    out: {ammonia: 47.5, back: 470, used: 95.95959596, argon: 16.66666667, share: 20, say: middle}
+  - in: {purge: 10}
+    out: {ammonia: 45, back: 390, used: 90.90909091, argon: 8.163265306, share: 10, say: middle}
+  - in: {purge: 20}
+    out: {ammonia: 40, back: 316.8421053, used: 80.80808081, argon: 4.04040404, share: 5, say: wide}
+  - in: {purge: 50}
+    out: {ammonia: 25, back: 154.0816327, used: 50.50505051, argon: 1.606425703, share: 2, say: wide}

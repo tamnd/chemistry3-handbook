@@ -55,7 +55,7 @@ Do not make this substance. Bromine and hydrogen bromide burn the skin and the l
 ## The formula for the steps {#sec:whl-step-formula}
 
 The law in the units of the table, with $x$ in place of the three concentrations, is
-$$ \frac{\mathrm{d}x}{\mathrm{d}t} = \frac{k\,(a - x)(b - x)^{1/2}}{1 + \dfrac{x}{5(b - x)}}, \qquad k = \frac{0.0856}{5} = 0.0171. $$ {#eq:whl-in-x}
+$$ \frac{\mathrm{d}x}{\mathrm{d}t} = \frac{k\,(a - x)(b - x)^{1/2}}{1 + \dfrac{x}{5(b - x)}}, \qquad k = \frac{\qty{0.0856}{}}{5} = \qty{0.0171}{}. $$ {#eq:whl-in-x}
 There is a 5 and no 10, because each $x$ gives *two* molecules of bromide. For a small step $h$ in time, the new $x$ is the old $x$ plus $h$ times the right side. In a spreadsheet this is one line, copied 299 times.
 
 Try the first line. With series 1 the right side at $x = 0$ is $0.0171 \times 0.5637 \times \sqrt{0.2947}$ = 0.00524 per minute. So after half a minute $x$ = 0.0026.
