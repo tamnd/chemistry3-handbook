@@ -38,11 +38,11 @@ Một dao động cần gì: một chỗ ở xa trạng thái nghỉ, một th�
 | $a$, $b$ | nồng độ của nhiên liệu và chất tiếp sức | mol/L |
 | $c_0$ | $a_0 + b_0$, tổng giữ nguyên | mol/L |
 | $t_\mathrm{s}$ | thời điểm dốc nhất | s |
-| $x$, $y$ | hai chất ẩn, tính theo lượng của chúng ở điểm nghỉ | không |
-| $x$, $z$ | chất tiếp sức và tín hiệu trong mô hình của Field và Noyes | không |
-| $\tau$ | thời gian trong mô hình | không |
-| $f$ | tín hiệu tạo ra bao nhiêu phanh mới | không |
-| $\varepsilon$, $q$ | hai số nhỏ của mô hình | không |
+| $x$, $y$ | hai chất ẩn, tính theo lượng của chúng ở điểm nghỉ | không có |
+| $x$, $z$ | chất tiếp sức và tín hiệu trong mô hình của Field và Noyes | không có |
+| $\tau$ | thời gian trong mô hình | không có |
+| $f$ | tín hiệu tạo ra bao nhiêu phanh mới | không có |
+| $\varepsilon$, $q$ | hai số nhỏ của mô hình | không có |
 
 ## Sáu câu hỏi cho ngày mai
 

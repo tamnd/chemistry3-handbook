@@ -22,10 +22,10 @@ readout:
 say:
   valley:
     en: "Chlorine lies in a valley here: its two neighbours can become chlorine. This is why no acid may ever meet bleach."
-    vi: "Ở đây chlorine nằm trong thung lũng: hai tiểu phân bên cạnh có thể thành chlorine. Vì thế không acid nào được gặp thuốc tẩy."
+    vi: "Ở đây chlorine nằm trong thung lũng: hai láng giềng của nó có thể thành chlorine. Vì thế không acid nào được gặp thuốc tẩy."
   hill:
     en: "Chlorine stands on a hill here and can fall apart into its two neighbours. The border is for 1 mol/L on paper. It is no safe limit for anything in a bottle."
-    vi: "Ở đây chlorine đứng trên đồi và có thể tách thành hai tiểu phân bên cạnh. Ranh giới này tính cho 1 mol/L trên giấy. Nó không phải mức an toàn cho bất cứ chai nào."
+    vi: "Ở đây chlorine đứng trên đồi và có thể tách ra thành hai láng giềng của nó. Ranh giới này tính cho 1 mol/L trên giấy. Nó không phải mức an toàn cho bất cứ chai nào."
 # From a second program (Python, over the data set). By hand at pH 14: 2.076 - 2 x 0.05916 x 14 = 0.420.
 checks:
   - in: {ph: 0}

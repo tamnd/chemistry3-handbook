@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="249.92pt" viewBox="0 0 386.72 249.92">
 <!-- figure o2-05-check-draw-the-middle from figs/O2/o2-05-check-draw-the-middle.py, function draw_it; fig:acy-check-middle -->
-<metadata id="m3-figure">{"name": "o2-05-check-draw-the-middle", "source": "figs/O2/o2-05-check-draw-the-middle.py", "function": "draw_it", "labels": ["fig:acy-check-middle"], "sha256": "8bdf0dd1a8d687ff7148e3004080fa29b4547866a8307ac66683f165a3055479", "kind": "structure", "alt": "Three rows, each with an acyl compound, its partner, an arrow and an empty frame. A: phenyl acetate and a hydroxide ion. B: benzoic anhydride and ethanol. C: ethyl propanoate and ammonia. The frame is for the middle that you draw."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-check-draw-the-middle", "source": "figs/O2/o2-05-check-draw-the-middle.py", "function": "draw_it", "labels": ["fig:acy-check-middle"], "sha256": "9bf2adef742eb6667a72c51b23b6224a206f7a8cbe2ffa2e4ee2af7b3eccb539", "kind": "structure", "alt": "Three rows, each with an acyl compound, its partner, an arrow and an empty frame. A: phenyl acetate and a hydroxide ion. B: benzoic anhydride and ethanol. C: ethyl propanoate and ammonia. The frame is for the middle that you draw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure o1-09-two-alkenes-two-hills from figs/O1/o1-09-two-alkenes-two-hills.py, function hills; fig:eli-two-hills -->
-<metadata id="m3-figure">{"name": "o1-09-two-alkenes-two-hills", "source": "figs/O1/o1-09-two-alkenes-two-hills.py", "function": "hills", "labels": ["fig:eli-two-hills"], "sha256": "33cc072be3ada21432c7aadefc254fac4266e63830f3faa63f6e755af6feb1a9", "kind": "energy-profile", "sidecar": "8b408b78697632a8e41232ebce0e9ee25b556839a10f19213c352239b8f6d7ea", "alt": "From one valley in the middle a curve goes to the left over a pass down to 2-methylbut-2-ene and to the right over a higher pass down to 2-methylbut-1-ene. The passes differ by 5.0 kJ/mol and the two alkenes by 6.4 kJ/mol. The left way has 71 percent, the right one 29."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-two-alkenes-two-hills", "source": "figs/O1/o1-09-two-alkenes-two-hills.py", "function": "hills", "labels": ["fig:eli-two-hills"], "sha256": "40ab6f9812b1084f9a025a0bbafbdbf0c3fd5d0688c11dc28c94e3c694baffdb", "kind": "energy-profile", "sidecar": "8b408b78697632a8e41232ebce0e9ee25b556839a10f19213c352239b8f6d7ea", "alt": "From one valley in the middle a curve goes to the left over a pass down to 2-methylbut-2-ene and to the right over a higher pass down to 2-methylbut-1-ene. The passes differ by 5.0 kJ/mol and the two alkenes by 6.4 kJ/mol. The left way has 71 percent, the right one 29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
