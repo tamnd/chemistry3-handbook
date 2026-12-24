@@ -132,6 +132,7 @@
 - id: catenation
   term:
     en: catenation
+    vi: sự tạo mạch
   home: I1/08-carbon-to-lead/02-one-element-many-faces
   prerequisites: [bond-energy]
 - id: oxoacid
