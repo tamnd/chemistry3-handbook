@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: lab lab:hbn-four-seats (Một phân tử bốn đồng xu) {kind=activity materials="coin 4 pieces" kit=kitchen adult=true}
 
-**Câu hỏi.** Quy tắc "cả bốn hoặc không cái nào" làm gì với một đường cong liên kết? Trước hết hãy đoán. Với những đồng xu hoạt động riêng rẽ, phần số chỗ có khách đi từ một phần ba lên hai phần ba khi áp suất tăng bốn lần. Với quy tắc "tất cả hoặc không gì cả", nó đi từ ______ lên ______.
+**Câu hỏi.** Quy tắc "cả bốn hoặc không chỗ nào" làm gì với một đồ thị liên kết? Trước hết hãy đoán. Với những đồng xu hoạt động riêng rẽ, phần số chỗ có khách đi từ một phần ba lên hai phần ba khi áp suất tăng bốn lần. Với quy tắc "cả bốn hoặc không chỗ nào", nó đi từ ______ lên ______.
 
 ::: safety
 - *Vật nhỏ* có thể làm trẻ nhỏ nghẹt thở. Không có trẻ dưới sáu tuổi và không có con vật nào ở trong phòng. Dùng bốn đồng xu và sáu thẻ giấy cứng. Làm xong thì đếm lại.
@@ -46,7 +46,7 @@ Bạn cần bốn đồng xu, một cái cốc, một cây bút chì, một tờ
 2. Làm như vậy cho mười phân tử. Cộng các mặt ngửa rồi chia cho 40. Đó là $Y$.
 3. Làm lại cho *đúng bằng* và cho *gấp đôi*.
 4. Lấy quy tắc hai. Làm hai mươi phân tử ở mỗi áp suất. Với mỗi phân tử, ghi 0 hoặc 4. Cộng các mặt ngửa rồi chia cho 80.
-5. Vẽ một đồ thị có áp suất trên trục ngang (0,5; 1 và 2) và $Y$ trên trục đứng. Với mỗi quy tắc, chấm ba điểm của bạn. Kẻ một đường trơn từ gốc qua mỗi bộ ba điểm.
+5. Vẽ một đồ thị có áp suất trên trục ngang (0,5; 1 và 2) và $Y$ trên trục đứng. Với mỗi quy tắc, chấm ba điểm của bạn. Kẻ một nét trơn từ gốc qua mỗi bộ ba điểm.
 6. Trở lại danh sách cho áp suất *đúng bằng*. Có bao nhiêu phân tử có hai mặt ngửa theo quy tắc một, và bao nhiêu theo quy tắc hai?
 7. Đếm lại bốn đồng xu và sáu thẻ.
 
