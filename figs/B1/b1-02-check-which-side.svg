@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.24pt" height="176.47pt" viewBox="0 0 350.24 176.47">
-<!-- figure b1-02-check-which-side from figs/B1/b1-02-oil.py, function which; no label -->
-<metadata id="m3-figure">{"name": "b1-02-check-which-side", "source": "figs/B1/b1-02-oil.py", "function": "which", "labels": [], "sha256": "38fc33397d0a9ffda96f12617deed1a85db55e454d5a81454aaf987a241c2803", "kind": "structure", "alt": "Four line drawings. A: a chain of eleven carbon atoms that ends in NH3 plus. B: three carbon atoms, each with an OH. C: a chain of seven carbon atoms that ends in one OH. D: a chain of seven carbon atoms and nothing else."}</metadata>
+<!-- figure b1-02-check-which-side from figs/B1/b1-02-oil.py, function which; fig:wat-which-side -->
+<metadata id="m3-figure">{"name": "b1-02-check-which-side", "source": "figs/B1/b1-02-oil.py", "function": "which", "labels": ["fig:wat-which-side"], "sha256": "f38b9d4d968df4e0ba9c4f5a6a8bc3a236366a00a7e2247d6ec0fd6a7d24a704", "kind": "structure", "alt": "Four line drawings. A: a chain of eleven carbon atoms that ends in NH3 plus. B: three carbon atoms, each with an OH. C: a chain of seven carbon atoms that ends in one OH. D: a chain of seven carbon atoms and nothing else."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

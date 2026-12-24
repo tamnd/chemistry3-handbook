@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
-<!-- figure b1-02-ways-of-a-water from figs/B1/b1-02-oil.py, function cage; no label -->
-<metadata id="m3-figure">{"name": "b1-02-ways-of-a-water", "source": "figs/B1/b1-02-oil.py", "function": "cage", "labels": [], "sha256": "38fc33397d0a9ffda96f12617deed1a85db55e454d5a81454aaf987a241c2803", "kind": "particles", "alt": "Left, a molecule of water with six arrows, sixty degrees apart, and a pale molecule of water at the end of each. Below stands 6 ways. Right, the same molecule with an oily wall on its right side. Three arrows point away from the wall. Three directions that would point into the wall are crossed out. Below stands 3 ways."}</metadata>
+<!-- figure b1-02-ways-of-a-water from figs/B1/b1-02-oil.py, function cage; fig:wat-cage -->
+<metadata id="m3-figure">{"name": "b1-02-ways-of-a-water", "source": "figs/B1/b1-02-oil.py", "function": "cage", "labels": ["fig:wat-cage"], "sha256": "f38b9d4d968df4e0ba9c4f5a6a8bc3a236366a00a7e2247d6ec0fd6a7d24a704", "kind": "particles", "alt": "Left, a molecule of water with six arrows, sixty degrees apart, and a pale molecule of water at the end of each. Below stands 6 ways. Right, the same molecule with an oily wall on its right side. Three arrows point away from the wall. Three directions that would point into the wall are crossed out. Below stands 3 ways."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

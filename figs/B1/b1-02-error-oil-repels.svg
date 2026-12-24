@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.58pt" height="108.07pt" viewBox="0 0 339.58 108.07">
-<!-- figure b1-02-error-oil-repels from figs/B1/b1-02-oil.py, function error; no label -->
-<metadata id="m3-figure">{"name": "b1-02-error-oil-repels", "source": "figs/B1/b1-02-oil.py", "function": "error", "labels": [], "sha256": "38fc33397d0a9ffda96f12617deed1a85db55e454d5a81454aaf987a241c2803", "kind": "drawing", "alt": "Left, a round ball of oil that touches the surface of the water at one point, with a cross. Right, a wide and thin film of oil that lies on the water, with a hook."}</metadata>
+<!-- figure b1-02-error-oil-repels from figs/B1/b1-02-oil.py, function error; fig:wat-error-oil -->
+<metadata id="m3-figure">{"name": "b1-02-error-oil-repels", "source": "figs/B1/b1-02-oil.py", "function": "error", "labels": ["fig:wat-error-oil"], "sha256": "f38b9d4d968df4e0ba9c4f5a6a8bc3a236366a00a7e2247d6ec0fd6a7d24a704", "kind": "drawing", "alt": "Left, a round ball of oil that touches the surface of the water at one point, with a cross. Right, a wide and thin film of oil that lies on the water, with a hook."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.28pt" height="192.06pt" viewBox="0 0 341.28 192.06">
-<!-- figure b1-02-with-and-without from figs/B1/b1-02-graphs.py, function with_without; no label -->
-<metadata id="m3-figure">{"name": "b1-02-with-and-without", "source": "figs/B1/b1-02-graphs.py", "function": "with_without", "labels": [], "sha256": "0703be16e1f6250d3f843aa3d72519b6dba2f2507c27b6352a1b21dac32dc21d", "kind": "graph", "alt": "A graph with the pH from 2 to 8 against the acid that was added, from 0 to 1 mmol. Both curves begin near pH 7.4. The one for water drops at once to 4 and ends at 3.0. The one for the buffer falls slowly to 7.2."}</metadata>
+<!-- figure b1-02-with-and-without from figs/B1/b1-02-graphs.py, function with_without; fig:wat-with-without -->
+<metadata id="m3-figure">{"name": "b1-02-with-and-without", "source": "figs/B1/b1-02-graphs.py", "function": "with_without", "labels": ["fig:wat-with-without"], "sha256": "0703be16e1f6250d3f843aa3d72519b6dba2f2507c27b6352a1b21dac32dc21d", "kind": "graph", "alt": "A graph with the pH from 2 to 8 against the acid that was added, from 0 to 1 mmol. Both curves begin near pH 7.4. The one for water drops at once to 4 and ends at 3.0. The one for the buffer falls slowly to 7.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

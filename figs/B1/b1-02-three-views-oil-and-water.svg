@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure b1-02-three-views-oil-and-water from figs/B1/b1-02-oil.py, function views; no label -->
-<metadata id="m3-figure">{"name": "b1-02-three-views-oil-and-water", "source": "figs/B1/b1-02-oil.py", "function": "views", "labels": [], "sha256": "38fc33397d0a9ffda96f12617deed1a85db55e454d5a81454aaf987a241c2803", "kind": "drawing", "alt": "Three frames. In the bowl: two round drops of oil, and below them one larger drop. Among the molecules: water beside an oily edge, and the molecules at the edge lie along it. In numbers: ten molecules of water have 59,049 ways at the oil and 60,466,176 ways in the open."}</metadata>
+<!-- figure b1-02-three-views-oil-and-water from figs/B1/b1-02-oil.py, function views; fig:wat-three-views -->
+<metadata id="m3-figure">{"name": "b1-02-three-views-oil-and-water", "source": "figs/B1/b1-02-oil.py", "function": "views", "labels": ["fig:wat-three-views"], "sha256": "f38b9d4d968df4e0ba9c4f5a6a8bc3a236366a00a7e2247d6ec0fd6a7d24a704", "kind": "drawing", "alt": "Three frames. In the bowl: two round drops of oil, and below them one larger drop. Among the molecules: water beside an oily edge, and the molecules at the edge lie along it. In numbers: ten molecules of water have 59,049 ways at the oil and 60,466,176 ways in the open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.01pt" height="122.47pt" viewBox="0 0 325.01 122.47">
-<!-- figure b1-02-check-form-at-ph from figs/B1/b1-02-charges.py, function forms; no label -->
-<metadata id="m3-figure">{"name": "b1-02-check-form-at-ph", "source": "figs/B1/b1-02-charges.py", "function": "forms", "labels": [], "sha256": "7f39106453da418be4a7c5648b11303365c7007096d8e5ea109ee53dd5e8e34d", "kind": "structure", "alt": "Three groups on an edge. A: COOH, pKa 4.3. B: NH3 plus, pKa 10.4. C: a ring of five with two nitrogen atoms that each carry a hydrogen, and a plus, pKa 6.5."}</metadata>
+<!-- figure b1-02-check-form-at-ph from figs/B1/b1-02-charges.py, function forms; fig:wat-form -->
+<metadata id="m3-figure">{"name": "b1-02-check-form-at-ph", "source": "figs/B1/b1-02-charges.py", "function": "forms", "labels": ["fig:wat-form"], "sha256": "09bae02c6738fa4e4866e43abc5976b162bbc20dbed262b21ce19db4fbf2dd33", "kind": "structure", "alt": "Three groups on an edge. A: COOH, pKa 4.3. B: NH3 plus, pKa 10.4. C: a ring of five with two nitrogen atoms that each carry a hydrogen, and a plus, pKa 6.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
-<!-- figure b1-02-summary-forces-in-water from figs/B1/b1-02-holds.py, function card; no label -->
-<metadata id="m3-figure">{"name": "b1-02-summary-forces-in-water", "source": "figs/B1/b1-02-holds.py", "function": "card", "labels": [], "sha256": "78918aad18cab40eeb30b88429526b31b99cdc397b04af768222df8938507809", "kind": "drawing", "alt": "A card with five rows and four columns: the hold, how strong, how far, and in water. Contact: about 1 kJ/mol for two atoms, short, nearly the same. Hydrogen bond: 6 to 30, short and with a direction, a trade. Charge and dipole: tens, longer, the coat of a charge. Two charges: 116 at a permittivity of 4, long, 20 times weaker. Oily surface: 10 for 1 nm², short, only there in water."}</metadata>
+<!-- figure b1-02-summary-forces-in-water from figs/B1/b1-02-holds.py, function card; fig:wat-summary -->
+<metadata id="m3-figure">{"name": "b1-02-summary-forces-in-water", "source": "figs/B1/b1-02-holds.py", "function": "card", "labels": ["fig:wat-summary"], "sha256": "78918aad18cab40eeb30b88429526b31b99cdc397b04af768222df8938507809", "kind": "drawing", "alt": "A card with five rows and four columns: the hold, how strong, how far, and in water. Contact: about 1 kJ/mol for two atoms, short, nearly the same. Hydrogen bond: 6 to 30, short and with a direction, a trade. Charge and dipole: tens, longer, the coat of a charge. Two charges: 116 at a permittivity of 4, long, 20 times weaker. Oily surface: 10 for 1 nm², short, only there in water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

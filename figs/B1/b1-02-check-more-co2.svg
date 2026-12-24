@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.13pt" height="100.87pt" viewBox="0 0 285.13 100.87">
-<!-- figure b1-02-check-more-co2 from figs/B1/b1-02-charges.py, function more; no label -->
-<metadata id="m3-figure">{"name": "b1-02-check-more-co2", "source": "figs/B1/b1-02-charges.py", "function": "more", "labels": [], "sha256": "7f39106453da418be4a7c5648b11303365c7007096d8e5ea109ee53dd5e8e34d", "kind": "graph", "alt": "Two rows of bars on one scale. Before: HCO3 minus 24 mmol/L and CO2 1.2 mmol/L. Now: HCO3 minus 24 mmol/L and CO2 1.5 mmol/L."}</metadata>
+<!-- figure b1-02-check-more-co2 from figs/B1/b1-02-charges.py, function more; fig:wat-more-co2 -->
+<metadata id="m3-figure">{"name": "b1-02-check-more-co2", "source": "figs/B1/b1-02-charges.py", "function": "more", "labels": ["fig:wat-more-co2"], "sha256": "09bae02c6738fa4e4866e43abc5976b162bbc20dbed262b21ce19db4fbf2dd33", "kind": "graph", "alt": "Two rows of bars on one scale. Before: HCO3 minus 24 mmol/L and CO2 1.2 mmol/L. Now: HCO3 minus 24 mmol/L and CO2 1.5 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
