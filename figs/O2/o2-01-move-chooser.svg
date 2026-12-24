@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="246.32pt" viewBox="0 0 386.72 246.32">
 <!-- figure o2-01-move-chooser from figs/O2/o2-01-move-chooser.py, function chooser; fig:mov-chooser -->
-<metadata id="m3-figure">{"name": "o2-01-move-chooser", "source": "figs/O2/o2-01-move-chooser.py", "function": "chooser", "labels": ["fig:mov-chooser"], "sha256": "1dc3152fa04c55921a85a75406f3e5859c6f7c5127cdc7196fd66fbc47ae7ebd", "kind": "mechanism", "alt": "Four panels, each with curved arrows. A: hydroxide gives its pair to the carbon atom of C=O of methyl acetate. L: from the addition product the methoxide ion leaves. H: the methoxide ion takes a proton of the CH3 group beside C=O. E: the enolate of methyl acetate gives a pair to the carbon atom of C=O of a second molecule."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-move-chooser", "source": "figs/O2/o2-01-move-chooser.py", "function": "chooser", "labels": ["fig:mov-chooser"], "sha256": "2a91693c46e394a55a604fa5452bb0862b61917976a7d6adaae08d9a652c0dc7", "kind": "mechanism", "alt": "Four panels, each with curved arrows. A: hydroxide gives its pair to the carbon atom of C=O of methyl acetate. L: from the addition product the methoxide ion leaves. H: the methoxide ion takes a proton of the CH3 group beside C=O. E: the enolate of methyl acetate gives a pair to the carbon atom of C=O of a second molecule."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

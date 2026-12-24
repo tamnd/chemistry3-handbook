@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure o1-08-branch-one-away from figs/O1/o1-08-branch-one-away.py, function branch_one_away; fig:sub-one-away -->
-<metadata id="m3-figure">{"name": "o1-08-branch-one-away", "source": "figs/O1/o1-08-branch-one-away.py", "function": "branch_one_away", "labels": ["fig:sub-one-away"], "sha256": "aa1609b02fe7a95936e01e76aab3ec0a7bfacaa1e8c0559c8d49b1560ab91ea4", "kind": "structure", "sidecar": "aa880eab43d95f8d00ad5045259fa5c8693eb90e100633c2d9597be10c99c49e", "alt": "Three views along a carbon-carbon bond, with bromine at the top of the front atom and a blue arrow of the nucleophile from below. In the first and the second view a hydrogen atom of the back carbon points down to the arrow. In the third view a CH3 group points down and stands in the way."}</metadata>
+<metadata id="m3-figure">{"name": "o1-08-branch-one-away", "source": "figs/O1/o1-08-branch-one-away.py", "function": "branch_one_away", "labels": ["fig:sub-one-away"], "sha256": "f67947a13012d5057bfd7b2fc55414fecf7f5ca7541115c4fbe3134c44d8f55e", "kind": "structure", "sidecar": "aa880eab43d95f8d00ad5045259fa5c8693eb90e100633c2d9597be10c99c49e", "alt": "Three views along a carbon-carbon bond, with bromine at the top of the front atom and a blue arrow of the nucleophile from below. In the first and the second view a hydrogen atom of the back carbon points down to the arrow. In the third view a CH3 group points down and stands in the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

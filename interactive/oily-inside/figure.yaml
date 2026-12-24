@@ -1,0 +1,57 @@
+# B1, chapter 5. Ubiquitin from 1UBQ (data/B1/ubiquitin-backbone): the smooth way through the α carbons, and the 17 side chains that lie nearest to the
+# centre of the molecule, in the order of their distance. 28 of the 76 side chains are oily. The still picture is figs/B1/b1-05-oily-inside.py.
+uses: space
+inputs:
+  - key: count
+    label: {en: "Side chains drawn, from the centre", vi: "Số mạch bên được vẽ, tính từ tâm"}
+    min: 0
+    max: 17
+    step: 1
+    start: 17
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: oily
+    label: {en: "Oily ones among them", vi: "Số mạch bên kị nước trong đó"}
+    digits: 0
+  - key: lot
+    label: {en: "Expected if the places were given by lot", vi: "Số dự kiến nếu các vị trí được bốc thăm"}
+    digits: 1
+say:
+  none:
+    en: "Only the path of the chain. The middle looks empty, but it is not. Draw the side chains one after another."
+    vi: "Chỉ có đường đi của chuỗi. Phần giữa trông như trống rỗng, nhưng không phải vậy. Hãy vẽ lần lượt từng mạch bên."
+  oily:
+    en: "The last side chain drawn is oily, and so are most of the others. Watch how the heap in the middle grows."
+    vi: "Mạch bên cuối cùng kị nước, giống phần lớn các mạch trước nó. Hãy xem đống ở giữa lớn dần."
+  lysine:
+    en: "Lysine 27 is not oily at its end. Its plus lies beside the minus of aspartate 52, so it can stay inside."
+    vi: "Lysine 27 không kị nước ở đầu mút. Điện tích dương của nó nằm cạnh điện tích âm của aspartat 52, nên nó ở được bên trong."
+  glutamine:
+    en: "Glutamine 41 is the second one in the middle that is not oily. Before and after it come oily ones."
+    vi: "Glutamine 41 là mạch thứ hai ở giữa không kị nước. Trước và sau nó đều là mạch kị nước."
+  all:
+    en: "The 17 innermost side chains, and 15 of them are oily. Turn the molecule: the heap fills the space inside the path from every side."
+    vi: "17 mạch bên trong cùng, và 15 mạch trong số đó kị nước. Hãy xoay phân tử: nhìn từ phía nào, đống này cũng lấp đầy khoảng trống bên trong."
+# By hand: 15 of 17, 28/76 of the number drawn.
+checks:
+  - in: {count: 17, turn: 0, tilt: 0}
+    out: {oily: 15, lot: 6.263157895, say: all}
+  - in: {count: 0, turn: 45, tilt: -30}
+    out: {oily: 0, lot: 0.0, say: none}
+  - in: {count: 5, turn: 90, tilt: 90}
+    out: {oily: 5, lot: 1.842105263, say: oily}
+  - in: {count: 6, turn: -90, tilt: 20}
+    out: {oily: 5, lot: 2.210526316, say: lysine}
+  - in: {count: 9, turn: 10, tilt: 10}
+    out: {oily: 7, lot: 3.315789474, say: glutamine}

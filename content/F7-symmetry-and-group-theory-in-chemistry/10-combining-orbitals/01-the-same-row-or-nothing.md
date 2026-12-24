@@ -23,10 +23,10 @@ Two pairs that can meet. A ball with a p cloud along the line, and two p clouds 
 
 What happens between the two positions? Let the ball go round the p cloud on a circle. A p orbital is an arrow, and an arrow at the angle $\theta$ has the part $\cos\theta$ along the line and the part $\sin\theta$ across it. The part across gives nothing. So the overlap is
 $$ S(\theta) = S_0 \cos\theta , $$ {#eq:cmb-cosine}
-where $S_0$ is the overlap on the axis. It is zero at one place only, at 90°. Two degrees away from there it is 3 percent of $S_0$. This is small, but it is not nothing.
+where $S_0$ is the overlap on the axis. On the way from the plus end of the arrow to its minus end it is zero at one place only, at 90°. On the way back it is zero once more, at 270°. Two degrees away from such a place it is 3 percent of $S_0$. This is small, but it is not nothing.
 
 ::: figure fig:cmb-round-the-p {fig=f7-10-overlap-of-equal-rows width=1 interactive=overlap-of-equal-rows}
-A ball goes round a p cloud at a fixed distance. The overlap follows the cosine. At 90° a mirror holds the ball and exchanges plus and minus of the p cloud, and only there the overlap is zero.
+A ball goes round a p cloud at a fixed distance. The overlap follows the cosine. At 90° and at 270° a mirror holds the ball and exchanges plus and minus of the p cloud. Only at these two places the overlap is zero.
 :::
 
 What is special about 90°? At this place there is a mirror plane that contains the ball and cuts the p cloud between its halves. The ball does not change under this mirror, and the p cloud changes its sign. The two behave differently under one move. That is the whole reason.

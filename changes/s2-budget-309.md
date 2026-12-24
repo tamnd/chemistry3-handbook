@@ -1,0 +1,1 @@
+- Changed: The page budget of S2 is counted in the draft of the whole volume: 309 pages, of which 252 are the eleven chapters, 31 the front matter, the back matter and the index, and 26 the solutions.

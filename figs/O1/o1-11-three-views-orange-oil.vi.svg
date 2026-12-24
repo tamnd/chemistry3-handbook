@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.87pt" viewBox="0 0 378.07 131.87">
 <!-- figure o1-11-three-views-orange-oil from figs/O1/o1-11-three-views-orange-oil.py, function three_views; fig:cjg-three-views -->
-<metadata id="m3-figure">{"name": "o1-11-three-views-orange-oil", "source": "figs/O1/o1-11-three-views-orange-oil.py", "function": "three_views", "labels": ["fig:cjg-three-views"], "sha256": "81dd72cd5673f138daacca3eed5e024769c6ce94df0f024783aff6221d8c083b", "kind": "three-views", "sidecar": "ff592403b09e9969bda7df735b49eaa39ec89bc12bb588fbba5a134f88527b60", "alt": "Three views of the orange oil. What you see: a glass with orange oil. What the particles do: two long flat orange bodies lie among pale molecules of oil with three chains each. What the symbols say: the skeleton of beta-carotene, a long zigzag with eleven double bonds and a ring at each end, C40H56."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-three-views-orange-oil", "source": "figs/O1/o1-11-three-views-orange-oil.py", "function": "three_views", "labels": ["fig:cjg-three-views"], "sha256": "0b74954f9b3272cb3536263442c6281811816ee325524ccc1b9f1adc74ed4466", "kind": "three-views", "sidecar": "ff592403b09e9969bda7df735b49eaa39ec89bc12bb588fbba5a134f88527b60", "alt": "Three views of the orange oil. What you see: a glass with orange oil. What the particles do: two long flat orange bodies lie among pale molecules of oil with three chains each. What the symbols say: the skeleton of beta-carotene, a long zigzag with eleven double bonds and a ring at each end, C40H56."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

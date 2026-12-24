@@ -1,0 +1,78 @@
+# F7, chapter 8. The nine ways of water: three to travel, three to turn and three to shake. The still picture is figs/F7/f7-08-travel-turn-and-shake.py.
+# The checks: the places after a shift, a turn matrix or a pattern of the spring model, and then two lengths and an angle.
+uses: space
+inputs:
+  - key: way
+    label: {en: "Way (1 to 3 travel, 4 to 6 turn, 7 to 9 shake)", vi: "Kiểu (1 đến 3 đi, 4 đến 6 quay, 7 đến 9 dao động)"}
+    min: 1
+    max: 9
+    step: 1
+    start: 9
+  - key: swing
+    label: {en: "How far, percent", vi: "Đi bao xa, phần trăm"}
+    min: -100
+    max: 100
+    step: 10
+    start: 60
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 28
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 18
+readout:
+  - key: one
+    label: {en: "Bond O-H1, Å", vi: "Liên kết O-H1, Å"}
+    digits: 3
+  - key: two
+    label: {en: "Bond O-H2, Å", vi: "Liên kết O-H2, Å"}
+    digits: 3
+  - key: bend
+    label: {en: "Angle, degrees", vi: "Góc, độ"}
+    digits: 1
+say:
+  rest:
+    en: "The molecule at rest: two bonds of 0.958 Å and an angle of 104.5 degrees."
+    vi: "Phân tử đứng yên: hai liên kết 0,958 Å và một góc 104,5 độ."
+  travel:
+    en: "All atoms take the same step. No number has changed, so no spring pulls back. This is no vibration."
+    vi: "Mọi nguyên tử đi cùng một bước. Không số nào đổi, nên không lò xo nào kéo lại. Đây không phải dao động."
+  turning:
+    en: "The molecule turns as a whole. The bonds and the angle are as before. This is no vibration either."
+    vi: "Cả phân tử quay. Các liên kết và góc vẫn như trước. Đây cũng không phải dao động."
+  shake:
+    en: "Now a bond or the angle has changed. The springs pull back, and the molecule can shake this way."
+    vi: "Bây giờ một liên kết hay góc đã đổi. Các lò xo kéo lại, và phân tử có thể dao động theo kiểu này."
+checks:
+  - in: {way: 1, swing: 0, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: rest}
+  - in: {way: 1, swing: 60, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: travel}
+  - in: {way: 2, swing: -100, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: travel}
+  - in: {way: 3, swing: 40, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: travel}
+  - in: {way: 4, swing: 100, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: turning}
+  - in: {way: 5, swing: -50, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: turning}
+  - in: {way: 6, swing: 80, turn: 28, tilt: 18}
+    out: {one: 0.957994947795, two: 0.957994947795, bend: 104.485031720381, say: turning}
+  - in: {way: 7, swing: 100, turn: 28, tilt: 18}
+    out: {one: 1.006410083862, two: 1.006410083862, bend: 67.228868951273, say: shake}
+  - in: {way: 7, swing: -60, turn: 28, tilt: 18}
+    out: {one: 0.979754069062, two: 0.979754069062, bend: 127.192834603901, say: shake}
+  - in: {way: 8, swing: 50, turn: 28, tilt: 18}
+    out: {one: 0.800878726853, two: 0.800878726853, bend: 106.105818875041, say: shake}
+  - in: {way: 8, swing: -100, turn: 28, tilt: 18}
+    out: {one: 1.272589269364, two: 1.272589269364, bend: 102.444971705952, say: shake}
+  - in: {way: 9, swing: 100, turn: 28, tilt: 18}
+    out: {one: 1.281760973817, two: 0.634622415299, bend: 103.651788105208, say: shake}
+  - in: {way: 9, swing: -20, turn: 28, tilt: 18}
+    out: {one: 0.893275279452, two: 1.022728625629, bend: 104.455356536318, say: shake}

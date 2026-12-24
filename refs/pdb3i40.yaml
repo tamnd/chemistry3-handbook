@@ -1,0 +1,12 @@
+key: pdb3i40
+type: dataset
+authors: [V. I. Timofeev, R. N. Chuprov-Netochin, V. R. Samigina, V. V. Bezuglov, K. A. Miroshnikov, I. P. Kuranova]
+title: "3I40: Insulin at 1.85 angstrom"
+publisher: Protein Data Bank
+year: 2010
+url: https://www.rcsb.org/structure/3I40
+accessed: 2026-12-24
+open: true
+note: "The paper is doi 10.1107/S1744309110000461 and was not read. Lengths and turns of the 49 links were computed from the file. CC0."
+uses:
+  O2/14: "How flat the links of insulin are."
