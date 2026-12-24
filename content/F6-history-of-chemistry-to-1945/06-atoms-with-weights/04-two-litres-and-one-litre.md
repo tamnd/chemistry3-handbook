@@ -106,7 +106,7 @@ A chemist of 1815 could have told you.
 
 *It is a guess on a guess.* Equal numbers in equal volumes is one thing that nobody can see. Little groups that split in halves is a second one, and it was made to save the first. Into how many parts does a group split: two, four, eight? He leaves it open, since the volumes do not tell.
 
-*It works for gases, and most things are none.* Nobody had a flask with gaseous iron. When Avogadro goes on to the metals in the same paper, he has to guess their formulas from the oxides, as everybody did. He gets 94 for iron and 123 for copper: twice too much, as Berzelius did.
+*It works for gases, and most things are none.* Nobody had a flask with gaseous iron. When Avogadro goes on to the metals in the same paper, he has to guess their formulas from the oxides, as everybody did. He gets 94 for iron and 123 for copper: about twice too much, as Berzelius did.
 
 *It is hard to read.* He never says "atom". He says *molecule* for everything, with one word or another before it, and he was in Turin, far from Paris, London and Stockholm.
 

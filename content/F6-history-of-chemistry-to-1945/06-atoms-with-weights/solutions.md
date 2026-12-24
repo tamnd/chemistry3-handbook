@@ -61,7 +61,7 @@ $0.031 \times 97 = 3.0$, $0.031 \times 194 = 6.0$, and $0.031 \times 388 = 12.0$
 2. $3850/(25 \times 10) = 15.4$ mol, and $15.4 \times 6.022 \times 10^{23} = 9.27 \times 10^{24}$ atoms.
 3. $1000/63.55 = 15.74$ mol, or $9.48 \times 10^{24}$ atoms. The thermometer is 2 percent too low.
 4. Copper: $3850/(9.48 \times 10^{24}) = 4.06 \times 10^{-22}$ J. Lead has $1000/207.2 = 4.83$ mol, or $2.91 \times 10^{24}$ atoms, and each takes $1290/(2.91 \times 10^{24}) = 4.44 \times 10^{-22}$ J. That is nearly the same.
-5. Its atoms are heavier, so there are fewer of them in a kilogram, and each atom wants its share.
+5. Its atoms are heavier, so there are fewer of them in a kilogram, and each atom takes about the same share.
 :::
 
 ::: solution exr:atw-read-mrs-b
@@ -80,7 +80,7 @@ $0.031 \times 97 = 3.0$, $0.031 \times 194 = 6.0$, and $0.031 \times 388 = 12.0$
 :::
 
 ::: solution exr:atw-prout-by-chance
-1. 0.06, 0.03, 0.03, 0.08, 0.00, 0.37, 0.28, 0.40, 0.20, 0.28, 0.28, 0.40, 0.03. The sum is 2.44, and the mean is 0.19.
+1. 0.06, 0.03, 0.03, 0.08, 0.00, 0.37, 0.28, 0.40, 0.20, 0.28, 0.28, 0.40, 0.03. The sum is 2.44, and the mean is 0.19. (Prout himself did not always go to the nearest whole number. For sodium, zinc, chlorine, potassium and iodine he took the one on the other side, as @fig:atw-prout shows.)
 2. The distance lies between 0 and 0.5, and with nothing but chance each value is as likely as the next one. So the mean is 0.25.
 3. No. 0.19 is smaller than 0.25 by one and a half times 0.04. Mere chance does that about once in 15 times. It is a hint and no more.
 4. The distances are 0.008, 0.011, 0.007, 0.026, 0.060, 0.078, 0.010, 0.155, 0.380, 0.450, 0.098, 0.330 and 0.100. The mean is 0.13. This is three times 0.04 away from 0.25. So something is behind it, although chlorine, zinc and barium do not take part. Better numbers have made the case for a hidden rule stronger, and the case for *all are whole* weaker.
@@ -162,7 +162,7 @@ $f$ = 1/2, 2/3, 3/4, 1, 4/3, 3/2 and 2. About 17 percent of all errors hide. Of 
 ::: solution exr:atw-errors-that-hide
 1. The true heat $c$ and the true weight $A$ have the product 6.0. The law picks $A'$ with $f c A' = 6.0 = c A$, so $A' = A/f$.
 2. The product looks perfect if $1/f$ is one of the allowed fractions, so for $f$ = 2, 3/2, 4/3, 1, 3/4, 2/3 and 1/2. These are the same seven numbers.
-3. The whole way from 1/2 to 2 is $\ln 4 = 1.386$. Each band is $2 \ln 1.02 = 0.040$ wide. There are five whole bands and two halves, together $6 \times 0.040 = 0.24$. So $0.24/1.386 = 0.17$, or one in six. (A small part of it is the band at $f = 1$, where there is no large error.) @fig:atw-answer-table shows the bands.
+3. The whole way from 1/2 to 2 is $\ln 4 = 1.386$. Each band is $2 \ln 1.02 = 0.040$ wide. There are five whole bands and two halves, together $6 \times 0.040 = 0.24$. So $0.24/1.386 = 0.17$, or one in six. (A small part of it is the band at $f = 1$, where there is no large error.) @fig:atw-answer-table shows the bands. Tellurium stands a little outside its band, at 1.89, and it hid all the same. The products of the real elements are not all 6.0, and that of tellurium is 6.16 today. So its product in 1819 was 5.9, inside the spread of the table.
 4. $4 \times 0.17 = 0.7$. So it is no great wonder that one or two have hidden.
 5. Nickel and cobalt make compounds that are alike, so their formulas should be alike, and Berzelius gave them nearly the same weight, 733.8 and 732.6. The law made of them 59 and 39. Two such neighbours cannot have fractions of 1/2 and 1/3. Whoever sees this has to doubt one of the two heats.
 
