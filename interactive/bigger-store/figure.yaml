@@ -1,0 +1,38 @@
+# P6, chapter 2. A store of N places with N packets gives away a packet, then a second, a third and a fourth. The bars are the
+# shares of its ways that it keeps each time. The still picture is figs/P6/p6-02-bigger-store.py.
+inputs:
+  - key: places
+    label: {en: "Places in the store", vi: "Số chỗ trong kho"}
+    min: 5
+    max: 500
+    step: 5
+    start: 5
+readout:
+  - key: first
+    label: {en: "Share kept at the first packet", vi: "Phần còn giữ ở gói thứ nhất"}
+    digits: 3
+  - key: fourth
+    label: {en: "Share kept at the fourth packet", vi: "Phần còn giữ ở gói thứ tư"}
+    digits: 3
+  - key: left
+    label: {en: "Share left after four packets", vi: "Phần còn lại sau bốn gói"}
+    digits: 4
+say:
+  small:
+    en: "A small store gets poorer with each packet, and each packet costs a larger part of its ways."
+    vi: "Kho nhỏ nghèo đi sau mỗi gói, và mỗi gói lấy đi một phần lớn hơn trong số cách của nó."
+  middle:
+    en: "The bars are nearly equal. The store still feels each packet a little."
+    vi: "Các cột gần bằng nhau. Kho vẫn còn cảm thấy mỗi gói một chút."
+  large:
+    en: "A large store keeps the same share each time. Four packets leave about one sixteenth of its ways."
+    vi: "Kho lớn lần nào cũng giữ lại cùng một phần. Sau bốn gói còn khoảng một phần mười sáu số cách."
+checks:
+  - in: {places: 5}
+    out: {first: 0.5555555555555556, fourth: 0.3333333333333333, left: 0.03968253968253968, say: small}
+  - in: {places: 20}
+    out: {first: 0.5128205128205128, fourth: 0.4722222222222222, left: 0.0589050589050589, say: middle}
+  - in: {places: 100}
+    out: {first: 0.5025125628140703, fourth: 0.49489795918367346, left: 0.06185751090477769, say: large}
+  - in: {places: 500}
+    out: {first: 0.5005005005005005, fourth: 0.49899598393574296, left: 0.06237431011753981, say: large}

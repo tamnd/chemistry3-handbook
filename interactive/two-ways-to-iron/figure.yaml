@@ -3,13 +3,13 @@
 # Way 1 is CO, way 2 is H2. The still picture is figs/S15/s15-08-two-ways-to-iron.py.
 inputs:
   - key: way
-    label: {en: "Way, 1 or 2", vi: "Con đường, 1 hoặc 2"}
+    label: {en: "Way, 1 or 2", vi: "Cách, 1 hoặc 2"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: k
-    label: {en: "Atoms of oxygen taken away", vi: "Số nguyên tử oxi đã lấy đi"}
+    label: {en: "Atoms of oxygen taken away", vi: "Số nguyên tử oxygen đã lấy đi"}
     min: 0
     max: 3
     step: 1
@@ -20,22 +20,22 @@ readout:
     unit: "g"
     digits: 1
   - key: ae
-    label: {en: "Atom economy", vi: "Hiệu suất nguyên tử"}
+    label: {en: "Atom economy", vi: "Mức tiết kiệm nguyên tử"}
     unit: "%"
     digits: 1
 say:
   begin:
     en: "Eleven atoms on each way. Guess before you go on: which way makes the heavier gas?"
-    vi: "Mỗi con đường có mười một nguyên tử. Hãy đoán trước: con đường nào tạo ra khí nặng hơn?"
+    vi: "Mỗi cách có mười một nguyên tử. Hãy đoán trước: cách nào sinh ra khí nặng hơn?"
   some:
     en: "One molecule of the gas carries one atom of oxygen away. The iron is not free yet."
-    vi: "Một phân tử khí mang đi một nguyên tử oxi. Sắt vẫn chưa được tự do."
+    vi: "Một phân tử khí mang đi một nguyên tử oxygen. Sắt vẫn chưa được tự do."
   carbon:
     en: "Two atoms are in the metal and nine in the gas. This gas is carbon dioxide. Now try way 2."
-    vi: "Hai nguyên tử nằm trong kim loại, chín nguyên tử nằm trong khí. Khí này là cacbon đioxit. Bây giờ hãy thử con đường 2."
+    vi: "Hai nguyên tử nằm trong kim loại, chín nguyên tử nằm trong khí. Khí này là carbon dioxide. Bây giờ hãy thử cách 2."
   water:
     en: "Again two atoms in the metal and nine in the gas. But hydrogen is light, so much less mass leaves, and it is water."
-    vi: "Vẫn hai nguyên tử trong kim loại và chín trong khí. Nhưng hiđro nhẹ, nên khối lượng rời đi ít hơn nhiều, và đó là nước."
+    vi: "Vẫn hai nguyên tử trong kim loại và chín trong khí. Nhưng hydrogen nhẹ, nên khối lượng rời đi ít hơn nhiều, và đó là nước."
 # By hand: 3 x 44.009 = 132.027 and 3 x 18.015 = 54.045. 111.690/243.717 = 0.458277 and 111.690/165.735 = 0.673907.
 checks:
   - in: {way: 1, k: 0}

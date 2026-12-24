@@ -24,16 +24,16 @@ chbFigure("net-slider", (function () {
       var n = LIST.filter(function (p) { return inside(p, v.net); }).length;
       return { half: MASS * v.net * 1e-6, n: n, say: n > 1 ? "more" : "one" };
     },
-    draw: function (v, m) {
+    draw: function (v, m, t) {
       var out = ['<rect class="bg" x="0" y="0" width="540" height="280"/>'], k, a = px(MASS - m.half), b = px(MASS + m.half);
       out.push('<rect x="' + a.toFixed(1) + '" y="' + (TOP - 6) + '" width="' + (b - a).toFixed(1) + '" height="' + (AXIS - TOP + 6) + '" fill-opacity="0.16" stroke-width="1.2" stroke="none" ' + ink("fill", ACCENT) + "/>");
       LIST.forEach(function (p) { var on = inside(p, v.net); out.push(line(px(p[0]), AXIS, px(p[0]), TOP + 22, on ? INK : GREY, on ? 3 : 1.4, on ? "" : 'opacity="0.7"')); });
       out.push(line(px(MASS), AXIS, px(MASS), TOP - 6, MARK, 1.6, 'stroke-dasharray="4 3"'));
-      out.push(text(px(MASS), TOP - 12, "166.0623", MARK, "middle"));
+      out.push(text(px(MASS), TOP - 12, t.num(MASS, 4), MARK, "middle"));
       out.push(line(X0, AXIS, X1, AXIS, INK, 1.2));
       for (k = 0; k < 6; k++) {
-        var t = A + 0.01 * k;
-        out.push(line(px(t), AXIS, px(t), AXIS + 5, INK, 1.2), text(px(t), AXIS + 19, t.toFixed(2), INK, "middle"));
+        var u = A + 0.01 * k;
+        out.push(line(px(u), AXIS, px(u), AXIS + 5, INK, 1.2), text(px(u), AXIS + 19, t.num(u, 2), INK, "middle"));
       }
       // the list below, from the small mass to the large one; a struck out name stays, grey and with a line through it
       LIST.forEach(function (p, i) {
