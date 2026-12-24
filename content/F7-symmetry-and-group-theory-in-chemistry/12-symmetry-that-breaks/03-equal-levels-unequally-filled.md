@@ -53,7 +53,7 @@ Let a shape have moves, and take a pattern of small shifts that is not in the fi
 *Now the pair.* For one member of the pair the argument stops at the third step. A move carries $z^2$ into something else, and nobody can say that the slopes are equal. Only the mean is flat. So if one member has a slope, the other one has the opposite slope. The two curves cross at the regular shape.
 
 ::: figure fig:brk-slope {fig=f7-12-slope-at-the-start width=1}
-Left: a single level is flat where the shape is regular. Right: the two members of a pair have opposite slopes there, and their mean is flat. Drawn with the strengths of the text for $a = 0.2$.
+Left: a single level is flat where the shape is regular. Right: the two members of a pair have opposite slopes there, and their mean is flat. Drawn for a push that gets weaker by the same factor with each step, with $a = 0.2$. For small steps this gives @eq:brk-two-slopes.
 :::
 
 *Do they have one?* Put numbers to it. A ligand that goes out by a small step counts $a$ less, and one that comes in by a step counts $a$ more. The two on $z$ go two steps out, so they count $1 - 2aq$ each. The four others count $1 + aq$. The strengths are

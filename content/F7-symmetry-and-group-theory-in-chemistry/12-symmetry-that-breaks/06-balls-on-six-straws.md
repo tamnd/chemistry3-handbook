@@ -43,7 +43,7 @@ The small balls are the ligands. The middle of each one is now about 6 cm from t
 7. Which moves are left? In how many other ways could you have pushed in two opposite small balls? Write both numbers down.
 8. Push all small balls back to the outer marks. Do the same for one small ball, then for two neighbors, then for three small balls that belong to one face.
 
-| Beads pushed in | twelve lengths, in heaps | moves left | ways |
+| Small balls pushed in | twelve lengths, in heaps | moves left | ways |
 | ---------------- | ------------------------ | ---------- | ------ |
 | none | | 48 | 1 |
 | two opposite ones | | | |
@@ -61,7 +61,7 @@ One half straw with its two marks, the model with all small balls outside, and t
 
 **What you should find.** The middle of the ball and two neighbors make a triangle with a right angle. So the length between two neighbors is the root of the sum of two squares. There are three lengths: $\sqrt{6^2 + 6^2} = 8.5$ cm, $\sqrt{6^2 + 4^2} = 7.2$ cm and $\sqrt{4^2 + 4^2} = 5.7$ cm.
 
-| Beads pushed in | twelve lengths, in heaps | moves left | ways |
+| Small balls pushed in | twelve lengths, in heaps | moves left | ways |
 | ---------------- | ------------------------ | ---------- | ------ |
 | none | 12 of 8.5 cm | 48 | 1 |
 | two opposite ones | 8 of 7.2 cm, 4 of 8.5 cm | 16 | 3 |
