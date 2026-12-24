@@ -68,7 +68,7 @@ Một điểm lạc ra ngoài là một câu hỏi, không phải một lời k�
 
 Bây giờ đến công việc hay gặp nhất. Bạn có hai danh sách và muốn có một. Một danh sách có lượng chloride trong 50 mẫu nước. Danh sách kia có nhiệt độ của 50 mẫu nước. Dòng nào thuộc về dòng nào?
 
-Dùng tên của nơi lấy mẫu thì thật hấp dẫn. "Cây cầu" có trong cả hai danh sách. Nhưng người ta đã lấy mười hai mẫu ở cây cầu, vào những ngày khác nhau. Cây cầu nào cũng khớp với cây cầu nào.
+Dùng tên của nơi lấy mẫu thì thật hấp dẫn. "Cây cầu" có trong cả hai danh sách. Nhưng người ta đã lấy mười hai mẫu ở cây cầu, vào những ngày khác nhau. Dòng "cây cầu" nào cũng khớp với mọi dòng "cây cầu".
 
 ::: figure fig:dbs-join {fig=f5-12-join-by-key width=1}
 Cùng hai danh sách ngắn ấy, ghép theo tên của nơi lấy mẫu và ghép theo số của mẫu. Ghép theo tên, hai dòng và hai dòng thành bốn cặp, mà hai cặp trong đó chưa bao giờ có thật.
