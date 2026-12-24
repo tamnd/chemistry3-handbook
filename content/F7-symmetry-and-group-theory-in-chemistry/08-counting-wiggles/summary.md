@@ -12,7 +12,7 @@ From the shape to the rows of the vibrations, for a molecule of your choice.
 2. *A vibration belongs to the whole molecule.* Two equal bonds do not have two bands of their own. They have a pattern "together" and a pattern "against each other" (@mis:wig-one-bond-one-band).
 3. *Only who stays counts.* Count the atoms that keep their places, and multiply by the number of the move (@prop:wig-who-stays).
 4. *Letters are not vibrations.* A row $\mathrm{E}$ is two vibrations at one place, and a row $\mathrm{T}$ is three (@mis:wig-pair-once). They must have the same frequency, because a move of the molecule mixes them.
-5. *Bonds can be counted too.* What is left after the stretches are the bends. If all angles at an atom cannot open together, one combination of them does not exist (@prop:wig-one-angle-too-many).
+5. *Bonds can be counted too.* What is left after the stretches are the bends. With three bonds in a plane or four bonds in a tetrahedron, all angles cannot open together, and one combination of them does not exist (@prop:wig-one-angle-too-many).
 6. *The count has no numbers with a unit.* It gives no place and no strength, and no exact pattern when a row comes twice.
 
 There is one more thing that a table of characters can do. It can say that a band is *not* there at all, although the molecule shakes at this place. For this you need the zero that hides in Chapter 9.

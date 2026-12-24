@@ -1,0 +1,12 @@
+# The step of the way back in which the hemiacetal of ethanal, with a proton on its OR group, loses ethanol.
+id: hemiacetal-loses-ethanol
+name: 1-ethoxyethan-1-ol with a proton on its OR group loses ethanol
+states:
+  - smiles: "[CH3:1][CH:2]([O:3][H:4])[O+:21]([H:22])[CH2:23][CH3:24]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [-0.866, 1.5], 21: [0.95, -0.5], 22: [0.95, -1.5], 23: [1.816, 0], 24: [2.682, -0.5]}
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 2-21, to: 21}
+    then: "<=>"
+  - smiles: "[CH3:1][CH:2]=[O+:3][H:4].[O:21]([H:22])[CH2:23][CH3:24]"
+    xy: {1: [-0.866, -0.5], 2: [0, 0], 3: [0, 1], 4: [-0.866, 1.5], 21: [2.1, -0.5], 22: [2.1, -1.5], 23: [2.966, 0], 24: [3.832, -0.5]}

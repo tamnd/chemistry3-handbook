@@ -1,0 +1,62 @@
+# O2, chapter 2. From ethanal to its acetal with ethanol, one state at a time. The atoms, the bonds and the electron arrows are those
+# of mechanisms/ethanal-and-ethanol-in-acid.yaml. The still picture is figs/O2/o2-02-acetal-frame-by-frame.py.
+inputs:
+  - key: step
+    label: {en: "The step", vi: "Bước số"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+readout:
+  - key: charge
+    label: {en: "Charge of the whole field", vi: "Điện tích của cả khung"}
+    digits: 0
+  - key: bonds
+    label: {en: "Bonds from the old C=O carbon atom to oxygen", vi: "Số liên kết từ carbon của C=O cũ đến oxygen"}
+    digits: 0
+  - key: arrows
+    label: {en: "Pairs of electrons that move next", vi: "Số cặp electron di chuyển tiếp theo"}
+    digits: 0
+say:
+  s1:
+    en: "Step 1. A proton goes on the oxygen atom of C=O. The C=O group is poorer now."
+    vi: "Bước 1. Một proton gắn vào nguyên tử oxygen của C=O. Nhóm C=O bây giờ nghèo electron hơn."
+  s2:
+    en: "Step 2, move A. Ethanol gives a pair to the carbon atom, and the second line of C=O goes to oxygen."
+    vi: "Bước 2, bước đi A. Ethanol đưa một cặp electron đến nguyên tử carbon, và gạch thứ hai của C=O đi về oxygen."
+  s3:
+    en: "Step 3. The oxygen atom that came in gives its proton away. What is left is the hemiacetal."
+    vi: "Bước 3. Nguyên tử oxygen vừa vào nhường proton đi. Chất còn lại là hemiacetal."
+  s4:
+    en: "Step 4. A proton goes on the OH group. Now it can leave as water."
+    vi: "Bước 4. Một proton gắn vào nhóm OH. Bây giờ nhóm này có thể rời đi dưới dạng nước."
+  s5:
+    en: "Step 5, move L. Water leaves with the pair of its bond, and the other oxygen atom helps with a pair of its own."
+    vi: "Bước 5, bước đi L. Nước rời đi cùng cặp electron của liên kết, và nguyên tử oxygen kia giúp bằng một cặp của mình."
+  s6:
+    en: "Step 6, move A. A second ethanol molecule gives a pair to the carbon atom."
+    vi: "Bước 6, bước đi A. Phân tử ethanol thứ hai đưa một cặp electron đến nguyên tử carbon."
+  s7:
+    en: "Step 7. The oxygen atom that came in gives its proton away."
+    vi: "Bước 7. Nguyên tử oxygen vừa vào nhường proton đi."
+  s8:
+    en: "The end: the acetal, and the acid is there again. Go back with the slider and read the way to the aldehyde."
+    vi: "Kết thúc: acetal, và acid lại có mặt như lúc đầu. Hãy kéo thanh trượt trở lại và đọc con đường về aldehyde."
+# Counted by hand in the seven frames of the still picture. A double line counts as two bonds.
+checks:
+  - in: {step: 1}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s1}
+  - in: {step: 2}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s2}
+  - in: {step: 3}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s3}
+  - in: {step: 4}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s4}
+  - in: {step: 5}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s5}
+  - in: {step: 6}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s6}
+  - in: {step: 7}
+    out: {charge: 1, bonds: 2, arrows: 2, say: s7}
+  - in: {step: 8}
+    out: {charge: 1, bonds: 2, arrows: 0, say: s8}

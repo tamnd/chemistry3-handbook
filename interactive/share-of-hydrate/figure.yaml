@@ -1,0 +1,50 @@
+# O2, chapter 2. The share of the hydrate for a constant K of the balance with water, and the energy of the hydrate over the form
+# with C=O, at 25 degrees Celsius. The law is share = K/(1 + K), and the energy is -RT ln K with RT = 2.479 kJ/mol. The still
+# picture is figs/O2/o2-02-share-against-k.py.
+inputs:
+  - key: lg
+    label: {en: "The constant, as a power of ten", vi: "Hằng số, viết theo số mũ của mười"}
+    min: -4
+    max: 4
+    step: 0.1
+    start: 0
+readout:
+  - key: k
+    label: {en: "The constant K", vi: "Hằng số K"}
+    digits: 4
+  - key: share
+    label: {en: "Share of the hydrate", vi: "Phần của hydrate"}
+    unit: "%"
+    digits: 2
+  - key: dg
+    label: {en: "Energy of the hydrate over the form with C=O", vi: "Năng lượng của hydrate so với dạng có C=O"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  none:
+    en: "Nearly every molecule has C=O. Acetone is in this region, at the power -2.7. The share falls, but it never becomes zero."
+    vi: "Hầu như mọi phân tử đều có C=O. Acetone nằm ở vùng này, tại số mũ -2,7. Phần hydrate giảm dần nhưng không bao giờ bằng không."
+  some:
+    en: "Some molecules are hydrates. Here each step of the slider changes the share by a similar factor."
+    vi: "Một số phân tử là hydrate. Ở đây mỗi nấc của thanh trượt làm phần này đổi gần như cùng một số lần."
+  half:
+    en: "The middle. Near K = 1 a small change of energy moves many molecules. Ethanal is here, at the power 0.08."
+    vi: "Vùng giữa. Gần K = 1, một thay đổi nhỏ về năng lượng làm nhiều phân tử đổi dạng. Ethanal nằm ở đây, tại số mũ 0,08."
+  most:
+    en: "Most molecules are hydrates. Look at the open rings: each of them is a molecule that still has C=O."
+    vi: "Phần lớn phân tử là hydrate. Hãy nhìn các vòng rỗng: mỗi vòng là một phân tử còn C=O."
+  all:
+    en: "Nearly every molecule is a hydrate. Methanal is here, at the power 3.3. One hundred dots are too few to show the rest."
+    vi: "Hầu như mọi phân tử là hydrate. Methanal nằm ở đây, tại số mũ 3,3. Một trăm chấm là quá ít để thấy phần còn lại."
+# From a program in Python: share = 100 K/(1 + K) and -8.314462618 x 298.15 x ln K / 1000.
+checks:
+  - in: {lg: -4}
+    out: {k: 0.0001, share: 0.00999900009999, dg: 22.8320380097, say: none}
+  - in: {lg: -1}
+    out: {k: 0.1, share: 9.09090909091, dg: 5.70800950243, say: some}
+  - in: {lg: 0}
+    out: {k: 1, share: 50, dg: 0, say: half}
+  - in: {lg: 1}
+    out: {k: 10, share: 90.9090909091, dg: -5.70800950243, say: most}
+  - in: {lg: 3.3}
+    out: {k: 1995.26231497, share: 99.9499063829, dg: -18.836431358, say: all}

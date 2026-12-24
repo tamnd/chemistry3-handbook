@@ -22,7 +22,7 @@ For argon the curve has a formula. The heat capacity is $\tfrac32R = 12.47$ J/K,
 
 Lay a ruler along the curve at 300 K and follow it to the left, down to the axis where $S$ is zero. Where does it hit? It goes down by 300 J for each J/K, and it has 13.70 J/K to go:
 
-$$ 3742 - 300\times13.70 = \qty{-368}{J}. $$ {#eq:gib-foot}
+$$ 3742 - 300\times\qty{13.70}{} = \qty{-368}{J}. $$ {#eq:gib-foot}
 
 With more digits it is −369 J. The height of the foot is $U - TS$. This is $A$. The Helmholtz energy is not a new substance in the flask. It is the place where a ruler hits the axis. @fig:gib-tangent-legendre has the points and their feet.
 
