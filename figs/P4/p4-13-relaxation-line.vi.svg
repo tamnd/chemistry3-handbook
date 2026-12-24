@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p4-13-relaxation-line from figs/P4/p4-13-relaxation-line.py, function line; fig:jum-relaxation-line -->
-<metadata id="m3-figure">{"name": "p4-13-relaxation-line", "source": "figs/P4/p4-13-relaxation-line.py", "function": "line", "labels": ["fig:jum-relaxation-line"], "sha256": "a355b0d85ccd7474ec606eae838f7644dde900f5ff1ce645ab6fd4c123f53a84", "kind": "graph", "sidecar": "4a5c33ee6ac974df132fc79dd9b21f86439918f7abd784e202d197544cbef9c7", "alt": "A straight line of one over tau against the sum of A and B from zero to 1.2 millimoles in a litre. It starts at 1000 per second and goes through three open rings at 1100, 1300 and 2000 per second. A step under the line shows the slope."}</metadata>
+<metadata id="m3-figure">{"name": "p4-13-relaxation-line", "source": "figs/P4/p4-13-relaxation-line.py", "function": "line", "labels": ["fig:jum-relaxation-line"], "sha256": "a355b0d85ccd7474ec606eae838f7644dde900f5ff1ce645ab6fd4c123f53a84", "kind": "graph", "sidecar": "eed3a74f0c94de5818b6353107bb9658ec9c8ceaad99bd76b97a3d2689300266", "alt": "A straight line of one over tau against the sum of A and B from zero to 1.2 millimoles in a litre. It starts at 1000 per second and goes through three open rings at 1100, 1300 and 2000 per second. A step under the line shows the slope."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -346,35 +346,45 @@
 <use xlink:href="#glyph-2-21" x="207.372" y="98.311"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-22" x="110.257" y="145.652"/>
-<use xlink:href="#glyph-2-11" x="114.732" y="145.652"/>
-<use xlink:href="#glyph-2-12" x="119.244" y="145.652"/>
-<use xlink:href="#glyph-2-13" x="123.075" y="145.652"/>
+<use xlink:href="#glyph-2-19" x="110.257" y="145.652"/>
+<use xlink:href="#glyph-2-18" x="113.085" y="145.652"/>
+<use xlink:href="#glyph-2-21" x="117.839" y="145.652"/>
+<use xlink:href="#glyph-2-22" x="122.69" y="145.652"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-8" x="128.172" y="145.652"/>
+<use xlink:href="#glyph-2-8" x="129.404" y="145.652"/>
+<use xlink:href="#glyph-2-9" x="133.934" y="145.652"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-1" x="132.021" y="147.532"/>
-<use xlink:href="#glyph-3-0" x="135.888" y="147.532"/>
+<use xlink:href="#glyph-2-22" x="140.683" y="145.652"/>
+<use xlink:href="#glyph-2-11" x="145.159" y="145.652"/>
+<use xlink:href="#glyph-2-12" x="149.671" y="145.652"/>
+<use xlink:href="#glyph-2-13" x="153.502" y="145.652"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-14" x="139.161" y="145.652"/>
+<use xlink:href="#glyph-1-8" x="158.599" y="145.652"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-12" x="143.368" y="145.652"/>
-<use xlink:href="#glyph-2-15" x="147.199" y="145.652"/>
-<use xlink:href="#glyph-2-16" x="152.015" y="145.652"/>
-<use xlink:href="#glyph-2-17" x="154.441" y="145.652"/>
-<use xlink:href="#glyph-2-18" x="158.443" y="145.652"/>
+<use xlink:href="#glyph-3-1" x="162.448" y="147.532"/>
+<use xlink:href="#glyph-3-0" x="166.315" y="147.532"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-2-21" x="165.434" y="145.652"/>
-<use xlink:href="#glyph-2-22" x="170.286" y="145.652"/>
-<use xlink:href="#glyph-2-15" x="174.762" y="145.652"/>
-<use xlink:href="#glyph-2-23" x="179.578" y="145.652"/>
-<use xlink:href="#glyph-2-12" x="182.004" y="145.652"/>
-<use xlink:href="#glyph-2-15" x="185.835" y="145.652"/>
+<use xlink:href="#glyph-2-14" x="169.588" y="145.652"/>
+</g>
+<g fill="#be123c">
+<use xlink:href="#glyph-2-12" x="173.795" y="145.652"/>
+<use xlink:href="#glyph-2-15" x="177.626" y="145.652"/>
+<use xlink:href="#glyph-2-16" x="182.442" y="145.652"/>
+<use xlink:href="#glyph-2-17" x="184.868" y="145.652"/>
+<use xlink:href="#glyph-2-18" x="188.87" y="145.652"/>
+</g>
+<g fill="#be123c">
+<use xlink:href="#glyph-2-21" x="195.861" y="145.652"/>
+<use xlink:href="#glyph-2-22" x="200.713" y="145.652"/>
+<use xlink:href="#glyph-2-15" x="205.189" y="145.652"/>
+<use xlink:href="#glyph-2-23" x="210.005" y="145.652"/>
+<use xlink:href="#glyph-2-12" x="212.431" y="145.652"/>
+<use xlink:href="#glyph-2-15" x="216.262" y="145.652"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-2-24" x="80.315" y="47.107"/>

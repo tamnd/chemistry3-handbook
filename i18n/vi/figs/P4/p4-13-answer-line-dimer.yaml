@@ -1,4 +1,4 @@
 "$[\\mathrm{A}]\\;(\\mathrm{µmol/L})$": "$[\\mathrm{A}]\\;(\\mathrm{µmol/L})$"
 "slope: $4k_1$": "độ dốc: $4k_1$"
-"start: $k_{-1}$": "gốc: $k_{-1}$"
+"start: $k_{-1}$": "tung độ gốc: $k_{-1}$"
 "A straight line of one over tau against the concentration of A at rest, through four open rings at 40, 60, 100 and 180 thousand per second. It starts at 20 thousand per second.": "Một đường thẳng của một chia cho tau theo nồng độ của A lúc nghỉ, qua bốn vòng rỗng ở 40, 60, 100 và 180 nghìn mỗi giây. Nó bắt đầu ở 20 nghìn mỗi giây."

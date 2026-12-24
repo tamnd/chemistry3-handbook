@@ -140,7 +140,7 @@ Dưới 6 phần trăm. Nửa cuối của đường cong cho $\tau$ của đị
 
 *(c)* Gần như im lặng. $K$ có thay đổi, nhưng lúc nghỉ có ít A và B đến mức lượng của chúng chỉ thay đổi một chút xíu. Hãy pha loãng hỗn hợp cho đến khi một phần kha khá đã rã ra. Tín hiệu lớn nhất đến từ một hỗn hợp trong đó không bên nào hiếm.
 
-*(d)* Một bản ghi tốt. Nhiệt làm nó dời đi, các ion mang dòng điện, và nửa này nửa kia là một chỗ tốt. Điện trường cũng có tác dụng với nó.
+*(d)* Một bản ghi tốt. Nhiệt làm nó dời đi, các ion mang dòng điện, và mỗi bên một nửa là một chỗ tốt. Điện trường cũng có tác dụng với nó.
 :::
 
 ::: answer exr:jum-two-parents

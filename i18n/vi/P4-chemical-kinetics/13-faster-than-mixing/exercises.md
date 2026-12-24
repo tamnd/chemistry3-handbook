@@ -140,7 +140,7 @@ Bốn phản ứng đến phòng thí nghiệm của bạn. Với mỗi phản �
 
 - *(a)* Hai chất lỏng trong suốt cho một chất lỏng màu vàng. Sau năm phút thì được một nửa.
 - *(b)* Một enzyme gặp bạn cặp của nó, và một ánh phát ra tắt đi. Việc này mất khoảng 20 ms. Có một miligam enzyme.
-- *(c)* Hai ion kết hợp rồi rời nhau, nửa này nửa kia. Một dụng cụ trộn không cho thấy gì: ở lần nhìn đầu tiên, hỗn hợp luôn đã ở trạng thái nghỉ.
+- *(c)* Hai ion kết hợp rồi rời nhau, mỗi bên một nửa. Một dụng cụ trộn không cho thấy gì: ở lần nhìn đầu tiên, hỗn hợp luôn đã ở trạng thái nghỉ.
 - *(d)* Một liên kết mở ra sau khi nhận ánh sáng, và các mảnh có màu khác. Một đèn chớp cho thấy các mảnh ngay lập tức, và không bao giờ cho thấy phân tử ở giữa.
 :::
 
