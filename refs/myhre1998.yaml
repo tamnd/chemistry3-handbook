@@ -1,0 +1,18 @@
+key: myhre1998
+type: article
+authors:
+  - "Gunnar Myhre"
+  - "Eleanor J. Highwood"
+  - "Keith P. Shine"
+  - "Frode Stordal"
+title: "New estimates of radiative forcing due to well mixed greenhouse gases"
+journal: "Geophysical Research Letters"
+volume: "25"
+number: "14"
+year: 1998
+pages: "2715-2718"
+doi: "10.1029/98GL01908"
+open: false
+note: "Only the abstract was read. The number 5.35 of this paper is given in the page of the NOAA index and in Etminan and colleagues (2016)."
+uses:
+  E2/06: "The logarithm with the number 5.35."
