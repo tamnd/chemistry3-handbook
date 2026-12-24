@@ -125,7 +125,7 @@ The counts 33 and 29 are not from a real afternoon. No person has done this lab 
 
 ::: example ex:day-doubt (The doubt in 46)
 *The drops.* One drop is 1/29 or 3.45 percent of the standard, and 1/33 or 3.03 percent of the juice. Doubts that have nothing to do with each other add as squares (@sec:bud-small-lines):
-$$ \sqrt{3.45^2 + 3.03^2} = 4.6 \text{ percent for one run of each.} $$
+$$ \sqrt{\qty{3.45}{}^2 + \qty{3.03}{}^2} = \qty{4.6}{} \text{ percent for one run of each.} $$
 With three runs of each you divide by $\sqrt{3}$, and 2.7 percent are left.
 
 *The syringe.* You read it to about 0.1 mL. Three readings go into the result: 5.0 mL of the strong vitamin C (0.1 in 5.0, or 2 percent), 20 mL of the standard (0.5 percent) and 5.0 mL of juice (2 percent again). As squares they add up to about 3 percent.
@@ -133,7 +133,7 @@ With three runs of each you divide by $\sqrt{3}$, and 2.7 percent are left.
 *The tablet.* Is it 1000 mg to the milligram? We say 2 percent. This is our guess, and we found no open source for it.
 
 All together (@fig:day-doubt):
-$$ \sqrt{2.7^2 + 3^2 + 2^2} = 4.5 \text{ percent.} $$
+$$ \sqrt{\qty{2.7}{}^2 + 3^2 + 2^2} = \qty{4.5}{} \text{ percent.} $$
 This is 2 mg of 46. So the result is **46 ± 2 mg in 100 mL**.
 :::
 
