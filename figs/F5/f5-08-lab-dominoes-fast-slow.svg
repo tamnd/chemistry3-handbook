@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure f5-08-lab-dominoes-fast-slow from figs/F5/f5-08-lab.py, function dominoes; fig:mny-dominoes -->
-<metadata id="m3-figure">{"name": "f5-08-lab-dominoes-fast-slow", "source": "figs/F5/f5-08-lab.py", "function": "dominoes", "labels": ["fig:mny-dominoes"], "sha256": "2eea2074ad78c2c8da7ef1147fe64d6beef3c2835b54e55c1dab6f9c53557fca", "kind": "drawing", "alt": "A row of dominoes. One large slow domino stands first. After it come many small ones that fall in a moment. Then the row waits for the next large one."}</metadata>
+<metadata id="m3-figure">{"name": "f5-08-lab-dominoes-fast-slow", "source": "figs/F5/f5-08-lab.py", "function": "dominoes", "labels": ["fig:mny-dominoes"], "sha256": "e52395fdce5e5b14c2e1d576eff31ba6d0100610e3e344c8214d8a2ad587010b", "kind": "drawing", "alt": "A row of dominoes. One large slow domino stands first. After it come many small ones that fall in a moment. Then the row waits for the next large one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

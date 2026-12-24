@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure f5-06-real-three-floors from figs/F5/f5-06-lab.py, function real; fig:pks-real-three-floors -->
-<metadata id="m3-figure">{"name": "f5-06-real-three-floors", "source": "figs/F5/f5-06-lab.py", "function": "real", "labels": ["fig:pks-real-three-floors"], "sha256": "87ee1c18eab8c6e577856ce760fa482b28eada825c690b80cc26f5d5a5cc8e23", "kind": "graph", "alt": "Left: the real peak at 0.10 milligram per millilitre from 4.6 to 5.4 minutes, cut off at 40 thousand counts, with a straight, a level and a zero floor between 4.7 and 5.2 minutes. The areas are 11699, 12902 and 18530. Right: area divided by concentration for the four standards. With the straight floor the four values stay between 117 and 124 thousand. With zero they climb from 132 to 185 thousand for the weakest solution."}</metadata>
+<metadata id="m3-figure">{"name": "f5-06-real-three-floors", "source": "figs/F5/f5-06-lab.py", "function": "real", "labels": ["fig:pks-real-three-floors"], "sha256": "31b127996b41a1cd8a3c41cf98391de3d104a2173afad17d8feae5d50074defd", "kind": "graph", "alt": "Left: the real peak at 0.10 milligram per millilitre from 4.6 to 5.4 minutes, cut off at 40 thousand counts, with a straight, a level and a zero floor between 4.7 and 5.2 minutes. The areas are 11699, 12902 and 18530. Right: area divided by concentration for the four standards. With the straight floor the four values stay between 117 and 124 thousand. With zero they climb from 132 to 185 thousand for the weakest solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

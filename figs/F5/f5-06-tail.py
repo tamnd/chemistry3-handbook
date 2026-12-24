@@ -111,7 +111,7 @@ def height_area(c):
         x += 3.0 * w
         tops.append(x)
         x += 3.0 * w
-    p = Plot(c, (0.6, 1.9, 13.2, 5.6), (0, x), (0, 42))
+    p = Plot(c, (1.0, 1.9, 13.2, 5.6), (0, x), (0, 42))
     for w, t in zip(widths, tops, strict=True):
         h = 100 / (w * ROOT2PI)
         p.fill(bell(h, t, w), None, t - 3 * w, t + 3 * w, CHOSEN, 0.8)

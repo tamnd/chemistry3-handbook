@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure o2-03-check-three-glasses from figs/O2/o2-03-check-three-glasses.py, function glasses; fig:imi-check-glasses -->
-<metadata id="m3-figure">{"name": "o2-03-check-three-glasses", "source": "figs/O2/o2-03-check-three-glasses.py", "function": "glasses", "labels": ["fig:imi-check-glasses"], "sha256": "c46bc668e95541bd9b4fe712df4c120869bec5a67fdd69f162a02f9f6617504e", "kind": "drawing", "alt": "Three glasses in a row with the words pH 4, pH 5 and pH 6. Beside them are three cards with the letters P, Q and R, and with the number 9 on P, the number 5 on Q and the number 7 on R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-03-check-three-glasses", "source": "figs/O2/o2-03-check-three-glasses.py", "function": "glasses", "labels": ["fig:imi-check-glasses"], "sha256": "0b2e56ec331f5c6172a97d6ed040792e740f83d4815fce5e654230df3d91f9be", "kind": "drawing", "alt": "Three glasses in a row with the words pH 4, pH 5 and pH 6. Beside them are three cards with the letters P, Q and R, and with the number 9 on P, the number 5 on Q and the number 7 on R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
