@@ -32,7 +32,7 @@ The data labs and many figures use measurements of other people. Each set stands
 | `dienone-bands` | where chains of double bonds with a C=O group take up light | [@vasconcelos2025] |
 | `hydration-constants` | how much hydrate is in water | [@doussin2013] |
 
-The volume also uses sets of O1 in the folder `data/O1`: the charge maps, the boiling points of families, and the shares of alkenes from papers of 1948.
+Some charge maps come from volume O1, from the folder `data/O1/charges-o1`.
 
 Many measurements that this volume leans on are older than most of its readers. We are in debt to the people who made them.
 
