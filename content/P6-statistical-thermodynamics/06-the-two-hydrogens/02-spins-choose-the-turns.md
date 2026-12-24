@@ -76,5 +76,5 @@ A molecule of hydrogen has its two spins opposed, as a singlet. May it turn with
 :::
 
 ::: figure fig:oph-check-j {fig=p6-06-check-which-j width=1}
-Three molecules and three wishes.
+Three molecules, each with a turn that somebody asks for.
 :::

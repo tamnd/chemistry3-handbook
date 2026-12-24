@@ -24,7 +24,7 @@ One step from ortho to para, in the units of four trades: for one molecule and f
 Fresh cold hydrogen is three quarters ortho. If all of it steps down, one mole of hydrogen sets free
 $$ \tfrac34\times\qty{1419}{J/mol} = \qty{1064}{J/mol}. $$
 
-*Look back.* Is this much? To boil one mole of the liquid takes 903 J [@woolley1948]. *The hydrogen has more heat inside than it needs to boil away.*
+*Look back.* Is this much? To boil one mole of the liquid takes 903 J [@woolley1948]. *The hydrogen can set more heat free than it needs to boil away.*
 :::
 
 ::: figure fig:oph-boiling {fig=p6-06-heat-against-boiling width=1}

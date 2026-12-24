@@ -13,7 +13,7 @@ Opposed spins change their sign, so the turning must keep it. $J = 3$ is forbidd
 :::
 
 ::: answer chk:oph-read-kind
-Look at 150 K. The highest curve, with 1.4 $R$, is the nearly pure para gas. The lowest one, with 0.55 $R$, is normal hydrogen. The one in the middle was half para. All three come together above 300 K, so a warm measurement could not tell them apart.
+Look at 150 K. The highest curve, with 1.4 $R$, is the nearly pure para gas. The lowest one, with 0.54 $R$, is normal hydrogen. The one in the middle was half para. All three come together above 300 K, so a warm measurement could not tell them apart.
 :::
 
 ::: answer chk:oph-warm-storage
