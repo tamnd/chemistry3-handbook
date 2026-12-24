@@ -1,0 +1,12 @@
+key: commonsacac2020
+type: web
+authors: [Hugo]
+title: "1H-300-acac.png"
+publisher: Wikimedia Commons
+year: 2020
+url: https://commons.wikimedia.org/wiki/File:1H-300-acac.png
+accessed: 2026-12-24
+open: true
+note: "A proton spectrum of pentane-2,4-dione at 300 MHz by the user Hugo, 17 December 2020, licence CC BY-SA 4.0. The page does not name the solvent. We read the places and the heights of five lines and do not print the picture. The numbers are in data/O2/acac-proton-spectrum."
+uses:
+  O2/06: "The figure of the spectrum and the second tube of the data lab."

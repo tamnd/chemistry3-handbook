@@ -1,0 +1,64 @@
+# B1, chapter 4. An alanine between two flat links, with ideal lengths and angles. Two atoms are too close when their distance is under a limit of
+# Ramachandran, Ramakrishnan and Sasisekharan (refs/ramachandran1963.yaml). The same model draws the map figs/B1/b1-04-bump-map.py. The still picture is
+# figs/B1/b1-04-turn-phi-psi.py.
+uses: space
+inputs:
+  - key: phi
+    label: {en: "φ, degrees", vi: "φ, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -65
+  - key: psi
+    label: {en: "ψ, degrees", vi: "ψ, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -140
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -80
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -30
+readout:
+  - key: usual
+    label: {en: "Pairs under the usual limit", vi: "Số cặp dưới giới hạn thường gặp"}
+    digits: 0
+  - key: outer
+    label: {en: "Of these, under the outer limit (thick red line)", vi: "Trong đó, dưới giới hạn ngoài (đường đỏ đậm)"}
+    digits: 0
+say:
+  fits:
+    en: "All atoms have room. This pair of angles lies in the dark area of the map."
+    vi: "Mọi nguyên tử đều đủ chỗ. Cặp góc này nằm trong vùng đậm của bản đồ."
+  tight:
+    en: "It is tight, but it fits the outer limits. This pair of angles lies in the light area of the map."
+    vi: "Khá chật, nhưng vẫn thỏa các giới hạn ngoài. Cặp góc này nằm trong vùng nhạt của bản đồ."
+  bump:
+    en: "At least two atoms are too close to each other. Turn one of the two angles until no thick line is left."
+    vi: "Có ít nhất hai nguyên tử ở quá gần nhau. Hãy xoay một trong hai góc cho đến khi không còn đường đậm nào."
+# By another way: the model at 0, 0 is turned about the two bonds as two stiff bodies, with the formula of Rodrigues.
+checks:
+  - in: {phi: -65, psi: -40, turn: 0, tilt: 0}
+    out: {usual: 0, outer: 0, say: fits}
+  - in: {phi: -120, psi: 135, turn: 0, tilt: 0}
+    out: {usual: 1, outer: 0, say: tight}
+  - in: {phi: 60, psi: -60, turn: 0, tilt: 0}
+    out: {usual: 4, outer: 2, say: bump}
+  - in: {phi: -65, psi: -140, turn: 0, tilt: 0}
+    out: {usual: 2, outer: 1, say: bump}
+  - in: {phi: 0, psi: 180, turn: 0, tilt: 0}
+    out: {usual: 3, outer: 3, say: bump}
+  - in: {phi: 60, psi: 45, turn: 0, tilt: 0}
+    out: {usual: 0, outer: 0, say: fits}
+  - in: {phi: -90, psi: 0, turn: 0, tilt: 0}
+    out: {usual: 1, outer: 1, say: bump}
+  - in: {phi: 180, psi: 180, turn: 0, tilt: 0}
+    out: {usual: 1, outer: 0, say: tight}

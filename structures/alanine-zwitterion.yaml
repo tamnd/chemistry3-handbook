@@ -1,0 +1,14 @@
+id: alanine-zwitterion
+name: L-alanine, the form at pH 7
+formula: C3H7NO2
+charge: 0
+smiles: "C[C@H]([NH3+])C(=O)[O-]"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [1.299, 0.25]
+    - [0.433, -0.25]
+    - [0.433, -1.25]
+    - [-0.433, 0.25]
+    - [-0.433, 1.25]
+    - [-1.299, -0.25]

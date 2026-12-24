@@ -1,0 +1,11 @@
+key: wwpdbccd2026
+type: web
+title: "Chemical Component Dictionary"
+publisher: Worldwide Protein Data Bank
+year: 2026
+url: https://www.wwpdb.org/data/ccd
+accessed: 2026-12-24
+open: true
+note: "The page and the ideal places of the twenty amino acids were read (files.rcsb.org, one file for each). The data of the archive are free to use."
+uses:
+  B1/03: "The places of the atoms in the drawings of single amino acids in space."

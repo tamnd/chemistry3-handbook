@@ -1,0 +1,22 @@
+# The chain grows at the alpha carbon: a base takes the proton between two C=O groups (move H), and the enolate attacks a haloalkane (move E, an SN2).
+# Evidence: the general article on enolates (en.wikipedia.org/wiki/Enolate), read. Arrows only: this record has no conditions.
+id: oxobutanoate-and-bromoethane
+name: methyl 3-oxobutanoate, methoxide and bromoethane
+states:
+  - smiles: "[CH3:12][O-:11].[CH3:1][C:2](=[O:3])[CH:4]([H:5])[C:6](=[O:7])[O:8][CH3:9]"
+    xy: {12: [-3.1, -2.05], 11: [-2.2, -1.75], 1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 5: [0, -1.5], 6: [0.866, 0], 7: [0.866, 1], 8: [1.732, -0.5], 9: [2.598, 0]}
+    arrows:
+      - {from: 11, to: 5-11}
+      - {from: 4-5, to: 2-4}
+      - {from: 2-3, to: 3}
+    then: "<=>"
+  - smiles: "[CH3:1][C:2]([O-:3])=[CH:4][C:6](=[O:7])[O:8][CH3:9].[CH2:13]([CH3:14])[Br:15]"
+    enters: [13, 14, 15]
+    leaves: [5, 11, 12]
+    xy: {1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 6: [0.866, 0], 7: [0.866, 1], 8: [1.732, -0.5], 9: [2.598, 0], 13: [0, -2.4], 14: [-0.95, -2.75], 15: [0.3, -3.45]}
+    arrows:
+      - {from: 3, to: 2-3}
+      - {from: 2-4, to: 4-13}
+      - {from: 13-15, to: 15}
+  - smiles: "[CH3:1][C:2](=[O:3])[CH:4]([CH2:13][CH3:14])[C:6](=[O:7])[O:8][CH3:9].[Br-:15]"
+    xy: {1: [-1.732, -0.5], 2: [-0.866, 0], 3: [-0.866, 1], 4: [0, -0.5], 6: [0.866, 0], 7: [0.866, 1], 8: [1.732, -0.5], 9: [2.598, 0], 13: [0, -1.5], 14: [-0.866, -2.0], 15: [1.5, -2.6]}
