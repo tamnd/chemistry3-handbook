@@ -27,10 +27,10 @@ say:
     vi: "Tế bào còn nhiều nhất: {most} bản. Còn ít nhất: {least} bản. Mỗi tế bào có câu chuyện riêng."
   half:
     en: "One half-life. The law says 15, and the five cells have between {least} and {most}."
-    vi: "Một chu kì bán rã. Định luật nói 15, còn năm tế bào có từ {least} đến {most} bản."
+    vi: "Một chu kì bán huỷ. Định luật nói 15, còn năm tế bào có từ {least} đến {most} bản."
   late:
     en: "Empty cells: {empty} of 5. The smooth curve is never at zero, but a cell can be."
-    vi: "Số tế bào đã hết: {empty} trên 5. Đường cong trơn không bao giờ chạm số không, nhưng một tế bào thì có thể."
+    vi: "Số tế bào đã hết: {empty} trên 5. Đường cong trơn không bao giờ xuống đến 0, nhưng một tế bào thì có thể."
 # Counted in the runs with the seeds 10 to 14: after 10 minutes 14, 14, 17, 13, 11; after 30 minutes 5, 3, 2, 4, 0; after an hour
 # 1, 0, 0, 2, 0. The law is 30 times one half to the power t/10.
 checks:

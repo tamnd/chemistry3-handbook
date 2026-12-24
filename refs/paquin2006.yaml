@@ -1,0 +1,16 @@
+key: paquin2006
+type: article
+authors: [Raphaël Paquin, Philippe Colomban]
+title: "Nanomechanics of single keratin fibres: A Raman study of the α-helix → β-sheet transition and the effect of water"
+journal: "Journal of Raman Spectroscopy"
+volume: "38"
+number: "5"
+year: 2006
+pages: "504-514"
+doi: "10.1002/jrs.1672"
+url: "https://arxiv.org/abs/0706.0776"
+accessed: 2026-12-24
+open: true
+note: "Read in the open copy of the authors. Stiffness and strength of a hair in air and in water, how much of a stretch stays, and the range of stretch in which helices open."
+uses:
+  B1/04: "The numbers for hair in the opening, and how the helices give."

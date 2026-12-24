@@ -1,0 +1,18 @@
+id: acetyl-alanine-methylamide
+name: N-acetyl-L-alanine N-methylamide
+formula: C6H12N2O2
+charge: 0
+smiles: "CC(=O)N[C@@H](C)C(=O)NC"
+layout:
+  by: rdkit 2026.09.3
+  xy:
+    - [-1.992, 1.25]
+    - [-1.126, 0.75]
+    - [-0.26, 1.25]
+    - [-1.126, -0.25]
+    - [-0.26, -0.75]
+    - [-0.26, -1.75]
+    - [0.606, -0.25]
+    - [0.606, 0.75]
+    - [1.472, -0.75]
+    - [2.338, -0.25]

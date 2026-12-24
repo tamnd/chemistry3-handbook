@@ -2,7 +2,7 @@
 title: Words
 ---
 
-Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. No chapter of this volume is in Vietnamese yet, and nobody who teaches in Vietnamese has checked these words. Where the cell is empty, no word is fixed. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or F1.
+Each line has the plain meaning of a word and the section that explains it. The exact definition is there. The last column has the word of our Vietnamese pages. An AI agent chose these words, and nobody who teaches in Vietnamese has checked them. A word that you do not find here is in the index, or it belongs to Volume P1, P2 or F1.
 
 ## The account of energy {#sec:p3-words-account}
 
@@ -34,7 +34,7 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
 | critical point | the end of the line between liquid and gas | @sec:fug-map | điểm tới hạn |
 | virial coefficient, $B$ | how much the first neighbour changes the room of a gas | @sec:fug-first-slope | hệ số virial |
-| fugacity, $f$ | the pressure that makes the formula of an ideal gas right for a real one | @sec:fug-p-fails | |
+| fugacity, $f$ | the pressure that makes the formula of an ideal gas right for a real one | @sec:fug-p-fails | hoạt áp |
 | phase | a part of a substance or a mixture that is the same everywhere inside | @sec:ice-phase | pha |
 | phase diagram | a map that says which phase is stable at each temperature and pressure | @sec:ice-three-lines | giản đồ pha |
 | Clapeyron equation | the slope of a line of the map, from a heat and a change of volume | @sec:ice-clapeyron | phương trình Clapeyron |
@@ -47,15 +47,15 @@ Each line has the plain meaning of a word and the section that explains it. The 
 | activity, $a$ | the number that belongs under the logarithm of $\mu$ | @sec:mix-keep-the-form | hoạt độ |
 | activity coefficient, $\gamma$ | the activity divided by the share or the strength | @sec:mix-two-choices | hệ số hoạt độ |
 | molality, $b$ | moles for one kilogram of the *solvent* | @sec:osm-strength | nồng độ molan |
-| colligative property | an effect that counts the particles and does not ask what they are | @sec:osm-how-far | |
-| eutectic | the mixture, and the point, at which the last liquid freezes | @sec:osm-two-curves | |
+| colligative property | an effect that counts the particles and does not ask what they are | @sec:osm-how-far | tính chất tập hợp |
+| eutectic | the mixture, and the point, at which the last liquid freezes | @sec:osm-two-curves | eutecti |
 | osmotic pressure, $\Pi$ | the extra pressure on a solution that stops the water from coming in | @sec:osm-stop | áp suất thẩm thấu |
 
 ## Reactions {#sec:p3-words-reactions}
 
 | Word | Its meaning | Read | In Vietnamese |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| coupled reactions | two reactions that share a substance, so that one can pull the other | @sec:cou-condition | |
+| coupled reactions | two reactions that share a substance, so that one can pull the other | @sec:cou-condition | các phản ứng ghép |
 | Ellingham diagram | $\Delta G^\circ$ of many oxides against the temperature, all for one mole of oxygen | @sec:cou-same-mole | giản đồ Ellingham |
 
 Gibbs energy, entropy, enthalpy and equilibrium have their first definitions in Volume P2. This volume derives them again, and you find the place in the index.

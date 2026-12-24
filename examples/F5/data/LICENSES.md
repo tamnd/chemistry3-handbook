@@ -27,3 +27,4 @@ The licence of all files in this table is CC BY 4.0, as for the text of the book
 | `11-fifty-lines.txt` | 11 | invented | fifty molecules as SMILES, each with its name and the formula that it should have; one line has a digit without a partner, and one line has an atom too few |
 | `12-chloride.csv` | 12 | invented | the chloride in 50 water samples, one row for each sample, no fault |
 | `12-warmth.csv` | 12 | invented | the temperature of the same 50 samples; the numbers of the samples 7, 23 and 41 were typed in another way (`W-7`, `W23`, `w-41`) |
+| `13-made.txt` | 13 | computed | the SHA-256 checksums of the five files that `cmd/13-rebuild` makes from `data/P4/frere-enzyme` with the seed 1921 |

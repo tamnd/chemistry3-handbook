@@ -36,7 +36,7 @@ $$ \ce{2Cu2O(s) <=> 4Cu(s) + O2(g)}, \qquad K = \frac{p(\ce{O2})}{p^\circ}. $$
 <!-- chb:allow N007 the value at 1000 K is from the tables named in the line before -->
 The tables give −95.5 kJ/mol for the formation of $\ce{Cu2O}$ at 1000 K [@robie1995]. The reaction undoes it twice, so $\Delta G^\circ = \qty{+191.0}{kJ/mol}$, and
 <!-- chb:allow N007 the value at 1000 K is from the tables named in the line before -->
-$$ \ln K = -\frac{191.0}{8.314} = -22.97, \qquad p(\ce{O2}) = \qty{1.1e-10}{bar}. $$
+$$ \ln K = -\frac{\qty{191.0}{}}{\qty{8.314}{}} = -\qty{22.97}{}, \qquad p(\ce{O2}) = \qty{1.1e-10}{bar}. $$
 
 *Second way.* Ask for the prices. Oxygen at the pressure $p$ costs $RT\ln(p/p^\circ)$, because an element at 1 bar has the price zero. It must be as cheap as the 191.0 kJ/mol that the metal pays for it. So $8.314\,\ln(p/p^\circ) = -191.0$, and that is the same equation. The metal and the oxide set a price for oxygen, and the gas has to meet it.
 :::
@@ -64,9 +64,9 @@ Which humidity does the box have?
 
 An old table gives the Gibbs energies of formation in kilocalories per mole [@wagman1968; @wagman1969]. The salt with five waters has −449.344 and the one with three −334.65. Water vapour has −54.634 and liquid water −56.687. For two moles of vapour
 <!-- chb:allow N007 the values are those of the old NBS table, printed in the line before -->
-$$ \Delta G^\circ = -334.65 - 2 \times 54.634 + 449.344 = \qty{5.426}{kcal/mol} = \qty{22.70}{kJ/mol}. $$
+$$ \Delta G^\circ = -\qty{334.65}{} - 2 \times \qty{54.634}{} + \qty{449.344}{} = \qty{5.426}{kcal/mol} = \qty{22.70}{kJ/mol}. $$
 <!-- chb:allow N007 the values are those of the old NBS table, printed in the line before -->
-$$ \ln K = -\frac{22.70}{2.479} = -9.158, \qquad \frac{p(\ce{H2O})}{p^\circ} = \sqrt{K} = \mathrm{e}^{-4.579} = 0.0103. $$
+$$ \ln K = -\frac{\qty{22.70}{}}{\qty{2.479}{}} = -\qty{9.158}{}, \qquad \frac{p(\ce{H2O})}{p^\circ} = \sqrt{K} = \mathrm{e}^{-\qty{4.579}{}} = \qty{0.0103}{}. $$
 
 <!-- chb:allow N007 the values are those of the old NBS table, printed in the line before -->
 The air is full when liquid water stands in balance with it. For that step $\Delta G^\circ = 56.687 - 54.634 = \qty{2.053}{kcal/mol} = \qty{8.59}{kJ/mol}$, which gives 0.0313 bar. So the humidity in the box is $0.0103/0.0313 = 0.33$, or 33 percent.
@@ -93,7 +93,7 @@ $$ K = \frac{[\ce{H2CO3}]}{[\ce{CO2}]}. $$
 The system is water at 25 °C that is in balance with $\ce{CO2}$ at 1 bar. It holds 0.033 mol/L of dissolved gas. A paper of 1960, quoted in a review of 2024, has the ratio $[\ce{CO2}]/[\ce{H2CO3}] = 588$ [@dolago2024]. What is $\Delta G^\circ$, and how much of the acid is there?
 
 <!-- chb:allow N007 the number comes from a measured ratio, not from a table of Gibbs energies -->
-$$ \Delta G^\circ = -RT\ln\frac{1}{588} = 2.479 \times 6.377 = \qty{+15.8}{kJ/mol}. $$
+$$ \Delta G^\circ = -RT\ln\frac{1}{588} = \qty{2.479}{} \times \qty{6.377}{} = \qty{+15.8}{kJ/mol}. $$
 Of 589 molecules one is $\ce{H2CO3}$. So $[\ce{H2CO3}] = 0.033/589 = \qty{5.6e-5}{mol/L}$, or $3.4 \times 10^{19}$ molecules in a litre.
 
 *Second way.* Look at the slope at the start. With one $\ce{H2CO3}$ among $10^6$ of $\ce{CO2}$, $\Delta G = 15.8 + 2.479\ln 10^{-6} = \qty{-18.4}{kJ/mol}$. That is steeply downhill. So the acid has to form, and it stops when the logarithm has eaten up the 15.8.
@@ -108,7 +108,7 @@ Dissolved carbon dioxide and carbonic acid in balance at 25 °C: 588 to 1. Each 
 There is the answer to the opening page. The step is uphill for one mole of each at 1 mol/L, and downhill in the glass, where the acid is rare.
 
 Now you may ask how so little acid can make the water sour. It gives its protons away readily. Volume P2 counted all the dissolved gas as if it were the acid, and it used $\mathrm{p}K_\mathrm{a} = 6.37$ (@sec:pro-two-steps). But only one in 589 is an acid molecule. If the few do all the work, each of them must be 589 times as strong as the average:
-$$ \mathrm{p}K_\mathrm{a}(\ce{H2CO3}) = 6.37 - \log_{10} 589 = 6.37 - 2.77 = 3.60. $$
+$$ \mathrm{p}K_\mathrm{a}(\ce{H2CO3}) = \qty{6.37}{} - \log_{10} 589 = \qty{6.37}{} - \qty{2.77}{} = \qty{3.60}{}. $$
 Carbonic acid is a stronger acid than the ethanoic acid in vinegar, with 4.76. An experiment with flashes of light looked at the acid itself, during the short time that it lives, and found $3.45 \pm 0.15$ [@dolago2024]. The two agree within the error. @fig:ext-two-ways-to-count-an-acid does the sum for the glass in both ways.
 
 ::: figure fig:ext-two-ways-to-count-an-acid {fig=p3-12-two-ways-to-count-an-acid width=1}
@@ -122,7 +122,7 @@ Does $\ce{CO2}$ go through $\ce{H2CO3}$ on its way to $\ce{HCO3-}$, or does it t
 ## Same mixture, other start {#sec:ext-standard-states}
 
 Volume P2 split $\ce{N2O4}$ into $\ce{NO2}$, a poisonous gas, sealed in glass. It had $\Delta G^\circ = \qty{+4.73}{kJ/mol}$ and $K = 0.148$. Suppose that a colleague measures gases in mol/L and takes 1 mol/L as the standard state. An ideal gas with 1 mol/L at 25 °C has the pressure $c^\circ RT = \qty{24.8}{bar}$. So each partial pressure in bar is 24.8 times the number in mol/L. The reaction $\ce{N2O4 <=> 2NO2}$ makes two out of one, and therefore
-$$ K_p = \frac{(24.8\,c_{\ce{NO2}})^2}{24.8\,c_{\ce{N2O4}}} = 24.8\,K_c, \qquad K_c = \frac{0.148}{24.8} = 0.0060. $$
+$$ K_p = \frac{(\qty{24.8}{}\,c_{\ce{NO2}})^2}{\qty{24.8}{}\,c_{\ce{N2O4}}} = \qty{24.8}{}\,K_c, \qquad K_c = \frac{\qty{0.148}{}}{\qty{24.8}{}} = \qty{0.0060}{}. $$
 The colleague will say $\Delta G^\circ = -2.479 \times \ln 0.0060 = \qty{+12.7}{kJ/mol}$, and we say +4.73. Who is right? @fig:ext-solution-or-gas puts both beside each other.
 
 ::: figure fig:ext-solution-or-gas {fig=p3-12-solution-or-gas width=1}

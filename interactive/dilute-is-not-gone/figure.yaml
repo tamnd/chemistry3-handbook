@@ -15,7 +15,7 @@ readout:
     label: {en: "pH", vi: "pH"}
     digits: 2
   - key: amount
-    label: {en: "Acid in the box (mol)", vi: "Acid trong hộp (mol)"}
+    label: {en: "Acid in the box (mol)", vi: "Acid trong bể (mol)"}
     digits: 2
 say:
   start:
