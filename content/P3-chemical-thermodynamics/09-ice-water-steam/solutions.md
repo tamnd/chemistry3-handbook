@@ -58,7 +58,7 @@ title: Solutions
 
 ::: solution exr:ice-mexico
 $\ln(0.783/1.013) = -0.258$. So
-$$ \frac{1}{T} = \frac{1}{373.12} + \frac{8.314 \times 0.258}{40650} = \qty{2.7329e-3}{1/K}, $$
+$$ \frac{1}{T} = \frac{1}{\qty{373.12}{}} + \frac{\qty{8.314}{} \times \qty{0.258}{}}{\qty{40650}{}} = \qty{2.7329e-3}{1/K}, $$
 and $T = 365.9$ K, or 92.8 °C. This is 7 K less than at the sea. The table of water gives 93.0 °C.
 :::
 
@@ -91,7 +91,7 @@ This is 0.69 kg, about three large glasses. Most people guess less, because the 
 ::: solution exr:ice-sulfur-melts
 1. The line climbs by 31 K over 1287 atm, so 0.0241 K for each atmosphere and 2.4 K for 100 atm.
 2. $\Delta S = 1720/393.15 = 4.37$ J/(mol K). Then
-$$ \Delta V = \Delta S\,\frac{\mathrm{d}T}{\mathrm{d}p} = 4.37 \times \frac{0.0241}{101{,}325} = \qty{1.04e-6}{m^3/mol}, $$
+$$ \Delta V = \Delta S\,\frac{\mathrm{d}T}{\mathrm{d}p} = \qty{4.37}{} \times \frac{\qty{0.0241}{}}{101{,}325} = \qty{1.04e-6}{m^3/mol}, $$
 so 1.04 cm³ for one mole of atoms.
 3. Ice loses 1.63 cm³, sulfur gains 1.04. The volume change of ice is larger, and it has the other sign. The entropy change of ice is larger too, 22.0 against 4.4 J/(mol K). So sulfur moves by 0.024 K for 1 atm and ice by only 0.0075 K. The quotient decides, and not the volume by itself.
 :::
@@ -232,7 +232,7 @@ On your paper monoclinic sulfur is a flat line at zero. The slope of another lin
 ::: answer exr:ice-hidden-corner
 1. Rhombic: $\mu_\mathrm{r} = 1.09\,(T - 368.3)$ in J/mol. Liquid: $\Delta S = 1720/393.15 = 4.375$ J/(mol K), so $\mu_\mathrm{l} = 4.375\,(393.15 - T)$. At 350 K they have −20 and +189 J/mol, at 400 K +35 and −30 J/mol.
 2. Set them equal: $1.09\,(T - 368.3) = 4.375\,(393.15 - T)$. Then
-$$ T = \frac{4.375 \times 393.15 + 1.09 \times 368.3}{4.375 + 1.09} = \qty{388.2}{K}, $$
+$$ T = \frac{\qty{4.375}{} \times \qty{393.15}{} + \qty{1.09}{} \times \qty{368.3}{}}{\qty{4.375}{} + \qty{1.09}{}} = \qty{388.2}{K}, $$
 or 115.0 °C.
 3. $1.09 \times (388.2 - 368.3) = 22$ J/mol. Both rhombic and liquid sulfur are higher than monoclinic sulfur there, so this melting point is metastable.
 4. Findlay has 114.5 °C. The half degree is as small as one may hope with constant entropies.

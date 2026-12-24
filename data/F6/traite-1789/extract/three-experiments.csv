@@ -1,0 +1,4 @@
+experiment,year_printed,what,heavier_grains,lighter_grains,gas_low_cubic_inches,gas_high_cubic_inches,source,page,remark
+A,1789,red powder of mercury turned back into the metal,45,41.5,7,8,lavoisier1789,volume 1 pages 37 and 38,the powder is the heavier one
+B,1778,red powder of mercury turned back into the metal,576,522,78,78,lavoisier1775,the paper of 1775 as it was printed in 1778,printed as 1 ounce and as 7 gros and 18 grains; the author lays the whole loss of weight on the gas
+C,1789,iron turned into a black calx,135,100,70,70,lavoisier1789,volume 1 pages 46 and 47,the calx is the heavier one; the page gives 135 to 136 grains

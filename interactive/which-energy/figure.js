@@ -2,7 +2,7 @@
    See figure.yaml. */
 chbFigure("which-energy", (function () {
   var W = 400, H = 225, STEEL = "#334155", WATER = "#0E7490", HEAT = "#BE123C", FREE = "#0F766E", SUM = "#7E22CE", COAT = "#CA8A04";
-  var WORDS = { en: ["held", "falls", "rises", "bath", "coat"], vi: ["gi\u1eef c\u1ed1 \u0111\u1ecbnh", "gi\u1ea3m", "t\u0103ng", "b\u1ec3", "l\u1edbp c\u00e1ch nhi\u1ec7t"] };
+  var WORDS = { en: ["held", "falls", "rises", "bath", "coat"], vi: ["gi\u1eef c\u1ed1 \u0111\u1ecbnh", "gi\u1ea3m", "t\u0103ng", "b\u1ec3", "l\u1edbp b\u1ecdc"] };
   var CASES = { uv: ["U, V", "S"], hp: ["H, p", "S"], tv: ["T, V", "A"], tp: ["T, p", "G"] };
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }

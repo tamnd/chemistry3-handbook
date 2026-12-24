@@ -1,0 +1,7 @@
+"COSY": "COSY"
+"HSQC": "HSQC"
+"HMBC": "HMBC"
+"H with H: two or three bonds": "H với H: hai hoặc ba liên kết"
+"H with its own C: one bond": "H với C của nó: một liên kết"
+"H with C: two or three bonds": "H với C: hai hoặc ba liên kết"
+"Three frames with the same chain of three carbon atoms and hydrogen atoms on them. COSY: a blue solid thread between two hydrogen atoms, three bonds. HSQC: a green thread from a hydrogen atom to its own carbon atom, one bond. HMBC: dashed orange arrows from a hydrogen atom to the next carbon atom and to the one after it, two and three bonds.": "Ba khung có cùng một mạch ba nguyên tử carbon và các hydrogen trên đó. COSY: một sợi chỉ xanh lam nét liền giữa hai hydrogen, ba liên kết. HSQC: một sợi chỉ xanh lục từ một hydrogen đến nguyên tử carbon của chính nó, một liên kết. HMBC: các mũi tên nét đứt màu cam từ một hydrogen đến nguyên tử carbon kế bên và đến nguyên tử sau đó, hai và ba liên kết."

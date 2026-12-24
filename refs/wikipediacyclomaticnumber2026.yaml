@@ -1,0 +1,11 @@
+key: wikipediacyclomaticnumber2026
+type: web
+title: Cyclomatic number
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cyclomatic_number
+accessed: 2026-12-24
+open: true
+note: "Read through the address /wiki/Circuit_rank, which leads to this article. The number is edges minus vertices plus components, the smallest number of edges whose removal breaks all cycles. The article says that Gustav Kirchhoff introduced the idea and the name."
+uses:
+  F5/11: "The other names of the ring count, and Kirchhoff."

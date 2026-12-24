@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure a1-09-error-white-is-pure from figs/A1/a1-09-error-white-is-pure.py, function powders; fig:grv-error-white -->
-<metadata id="m3-figure">{"name": "a1-09-error-white-is-pure", "source": "figs/A1/a1-09-error-white-is-pure.py", "function": "powders", "labels": ["fig:grv-error-white"], "sha256": "32cf2fba2814c7b85acef6ff83741a7fe8942793143db95f16c573780eb321f6", "kind": "particles", "alt": "Two watch glasses with the same white heap. A lens on the left powder shows chloride and silver ions that take turns. A lens on the right powder shows the same crystal with a hole, and in the hole are two nitrate ions, two silver ions and three water molecules."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-error-white-is-pure", "source": "figs/A1/a1-09-error-white-is-pure.py", "function": "powders", "labels": ["fig:grv-error-white"], "sha256": "915cf429eb7bb0bdc3f00007ad3669c6074ff72f96994ee5adb649202482e576", "kind": "particles", "alt": "Two watch glasses with the same white heap. A lens on the left powder shows chloride and silver ions that take turns. A lens on the right powder shows the same crystal with a hole, and in the hole are two nitrate ions, two silver ions and three water molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,12 +32,12 @@ say:
     vi: "Thêm rất nhiều bước để sai số nhỏ hơn. Bạn có cần những chữ số ấy không?"
 checks:
   - in: {p: 1}
-    out: {steps: 45, refused: 0, a: 0.7180120009957, miss: 2184.931995741, say: rough}
+    out: {steps: 45, refused: 0, a: 0.7180120009957, miss: 2184.931996, say: rough}
   - in: {p: 2}
-    out: {steps: 102, refused: 3, a: 0.7164283630902, miss: 601.2940902004, say: rough}
+    out: {steps: 102, refused: 3, a: 0.7164283630902, miss: 601.29409, say: rough}
   - in: {p: 3}
-    out: {steps: 285, refused: 3, a: 0.7159260938278, miss: 99.02482780866, say: figure}
+    out: {steps: 285, refused: 3, a: 0.7159260938278, miss: 99.024828, say: figure}
   - in: {p: 4}
-    out: {steps: 867, refused: 4, a: 0.7158386760404, miss: 11.60704044012, say: fine}
+    out: {steps: 867, refused: 4, a: 0.7158386760404, miss: 11.60704, say: fine}
   - in: {p: 5}
-    out: {steps: 2712, refused: 3, a: 0.7158282793934, miss: 1.210393368756, say: fine}
+    out: {steps: 2712, refused: 3, a: 0.7158282793934, miss: 1.210393, say: fine}

@@ -1350,9 +1350,396 @@
   prerequisites: [autocatalysis, oscillating-reaction]
 
 # P7 Electrochemistry
+- id: ionic-mobility
+  term:
+    en: ionic mobility
+    vi: độ linh động của ion
+  forms:
+    en: [ionic mobilities, mobility of an ion]
+  home: P7/01-can-water-carry-a-current/04-how-fast-and-how-large
+  prerequisites: [ion]
+- id: molar-conductivity
+  term:
+    en: molar conductivity
+    vi: độ dẫn điện mol
+  forms:
+    en: [molar conductivities]
+  home: P7/01-can-water-carry-a-current/02-from-a-resistance-to-one-mole
+  prerequisites: [ion]
+- id: transport-number
+  term:
+    en: transport number
+    vi: số tải của ion
+  forms:
+    en: [transport numbers]
+  home: P7/01-can-water-carry-a-current/05-why-the-proton-wins
+  prerequisites: [ionic-mobility]
+- id: electrochemical-potential
+  term:
+    en: electrochemical potential
+    vi: thế điện hoá
+  forms:
+    en: [electrochemical potentials]
+  home: P7/02-where-the-voltage-sits/03-electrochemical-potential
+  prerequisites: [chemical-potential]
+- id: liquid-junction-potential
+  term:
+    en: liquid junction potential
+    vi: thế tiếp xúc lỏng
+  forms:
+    en: [liquid junction potentials]
+  home: P7/02-where-the-voltage-sits/06-where-two-waters-meet
+  prerequisites: [transport-number, electrochemical-potential]
+- id: debye-huckel-theory
+  term:
+    en: Debye-Hückel theory
+    vi: thuyết Debye-Hückel
+  forms:
+    en: [theory of Debye and Hückel]
+  home: P7/03-ions-are-never-alone/03-what-the-cloud-pays
+  prerequisites: [ionic-atmosphere, activity-coefficient, ionic-strength, debye-length]
+- id: debye-length
+  term:
+    en: Debye length
+    vi: độ dài Debye
+  forms:
+    en: [Debye lengths]
+  home: P7/03-ions-are-never-alone/02-how-thick-is-the-cloud
+  prerequisites: [ionic-atmosphere, ionic-strength]
+- id: double-layer
+  term:
+    en: double layer
+    vi: lớp điện kép
+  forms:
+    en: [double layers, electric double layer]
+  home: P7/04-the-thin-layer
+  prerequisites: [debye-length, electrochemical-potential]
+- id: double-layer-capacitance
+  term:
+    en: double-layer capacitance
+    vi: điện dung của lớp điện kép
+  forms:
+    en: [capacitance of the double layer]
+  home: P7/04-the-thin-layer
+  prerequisites: [double-layer]
 - id: nernst-equation
   term:
     en: Nernst equation
     vi: phương trình Nernst
   home: P7/05-the-nernst-equation
   prerequisites: [galvanic-cell, chemical-potential]
+
+# P6 Statistical Thermodynamics
+- id: microstate
+  term:
+    en: microstate
+    vi: trạng thái vi mô
+  forms:
+    en: [microstates]
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [binomial-distribution]
+- id: macrostate
+  term:
+    en: macrostate
+    vi: trạng thái vĩ mô
+  forms:
+    en: [macrostates]
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [microstate]
+- id: most-probable-distribution
+  term:
+    en: most probable distribution
+    vi: phân bố có xác suất lớn nhất
+  home: P6/01-why-do-big-numbers-behave/01-a-way-and-a-distribution
+  prerequisites: [macrostate]
+- id: boltzmann-factor
+  term:
+    en: Boltzmann factor
+    vi: thừa số Boltzmann
+  forms:
+    en: [Boltzmann factors]
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
+  prerequisites: [microstate, entropy, energy-level]
+- id: boltzmann-distribution
+  term:
+    en: Boltzmann distribution
+    vi: phân bố Boltzmann
+  home: P6/02-the-boltzmann-factor/03-the-store-pays
+  prerequisites: [boltzmann-factor, most-probable-distribution]
+- id: canonical-ensemble
+  term:
+    en: canonical ensemble
+    vi: tập hợp chính tắc
+  home: P6/03-one-sum-that-knows-everything/04-entropy-and-helmholtz
+  prerequisites: [microstate, boltzmann-factor]
+- id: partition-function
+  term:
+    en: partition function
+    vi: tổng thống kê
+  forms:
+    en: [partition functions]
+  home: P6/03-one-sum-that-knows-everything/01-how-many-doors-are-open
+  prerequisites: [boltzmann-factor, degeneracy]
+- id: translational-partition-function
+  term:
+    en: translational partition function
+    vi: tổng thống kê tịnh tiến
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
+  prerequisites: [partition-function]
+- id: thermal-wavelength
+  term:
+    en: thermal wavelength
+    vi: bước sóng nhiệt
+  forms:
+    en: [thermal wavelengths]
+  home: P6/04-a-gas-from-its-mass/02-the-thermal-wavelength
+  prerequisites: [partition-function]
+- id: indistinguishable-particles
+  term:
+    en: indistinguishable particles
+    vi: các hạt đồng nhất
+  home: P6/04-a-gas-from-its-mass/03-atoms-have-no-names
+  prerequisites: [microstate, antisymmetry]
+- id: characteristic-temperature
+  term:
+    en: characteristic temperature
+    vi: nhiệt độ đặc trưng
+  forms:
+    en: [characteristic temperatures]
+  home: P6/05-spinning-and-shaking/01-the-staircase
+  prerequisites: [partition-function, energy-level]
+- id: equipartition
+  term:
+    en: equipartition
+    vi: sự phân bố đều năng lượng
+  home: P6/05-spinning-and-shaking/04-a-molecule-that-shakes
+  prerequisites: [heat-capacity, partition-function]
+- id: symmetry-number
+  term:
+    en: symmetry number
+    vi: số đối xứng
+  forms:
+    en: [symmetry numbers]
+  home: P6/05-spinning-and-shaking/03-equal-ends
+  prerequisites: [partition-function, rigid-rotor]
+- id: ortho-and-para-hydrogen
+  term:
+    en: ortho and para hydrogen
+    vi: hydrogen ortho và hydrogen para
+  home: P6/06-the-two-hydrogens
+  prerequisites: [rigid-rotor, antisymmetry]
+- id: nuclear-spin-isomers
+  term:
+    en: nuclear spin isomers
+    vi: đồng phân spin hạt nhân
+  home: P6/06-the-two-hydrogens
+  prerequisites: [ortho-and-para-hydrogen]
+- id: einstein-model
+  term:
+    en: Einstein model
+    vi: mô hình Einstein
+  home: P6/08-solids-that-go-quiet
+  prerequisites: [heat-capacity, harmonic-oscillator, partition-function]
+- id: debye-model
+  term:
+    en: Debye model
+    vi: mô hình Debye
+  home: P6/08-solids-that-go-quiet
+  prerequisites: [einstein-model]
+- id: pair-potential
+  term:
+    en: pair potential
+    vi: thế tương tác cặp
+  forms:
+    en: [pair potentials]
+  home: P6/10-when-molecules-feel-each-other
+  prerequisites: [virial-coefficient]
+- id: configurational-integral
+  term:
+    en: configurational integral
+    vi: tích phân cấu hình
+  forms:
+    en: [configurational integrals]
+  home: P6/10-when-molecules-feel-each-other
+  prerequisites: [partition-function, pair-potential]
+- id: pair-distribution-function
+  term:
+    en: pair distribution function
+    vi: hàm phân bố cặp
+  forms:
+    en: [pair distribution functions]
+  home: P6/11-the-structure-of-a-liquid
+  prerequisites: [pair-potential]
+- id: potential-of-mean-force
+  term:
+    en: potential of mean force
+    vi: thế của lực trung bình
+  home: P6/11-the-structure-of-a-liquid
+  prerequisites: [pair-distribution-function]
+- id: fluctuation
+  term:
+    en: fluctuation
+    vi: thăng giáng
+  forms:
+    en: [fluctuations]
+  home: P6/12-ups-and-downs
+  prerequisites: [standard-deviation, boltzmann-distribution]
+- id: ideal-chain
+  term:
+    en: ideal chain
+    vi: chuỗi lí tưởng
+  forms:
+    en: [ideal chains]
+  home: P6/12-ups-and-downs
+  prerequisites: [microstate]
+- id: jarzynski-equality
+  term:
+    en: Jarzynski equality
+    vi: đẳng thức Jarzynski
+  home: P6/12-ups-and-downs
+  prerequisites: [fluctuation, helmholtz-energy]
+- id: ising-model
+  term:
+    en: Ising model
+    vi: mô hình Ising
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [boltzmann-factor, partition-function]
+- id: lattice-gas
+  term:
+    en: lattice gas
+    vi: khí mạng
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model]
+- id: order-parameter
+  term:
+    en: order parameter
+    vi: tham số trật tự
+  forms:
+    en: [order parameters]
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model, critical-point]
+- id: mean-field
+  term:
+    en: mean field
+    vi: trường trung bình
+  forms:
+    en: [mean fields]
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [ising-model]
+- id: cooperativity
+  term:
+    en: cooperativity
+    vi: tính hợp tác
+  home: P6/13-neighbours-on-a-grid
+  prerequisites: [lattice-gas]
+
+- id: overpotential
+  term:
+    en: overpotential
+    vi: quá thế
+  forms:
+    en: [overpotentials]
+  home: P7/07-how-fast-does-an-electron-cross
+  prerequisites: [electrode-potential]
+- id: exchange-current
+  term:
+    en: exchange current
+    vi: dòng trao đổi
+  forms:
+    en: [exchange currents, exchange current density]
+  home: P7/07-how-fast-does-an-electron-cross
+  prerequisites: [overpotential, rate-of-reaction]
+- id: butler-volmer-equation
+  term:
+    en: Butler-Volmer equation
+    vi: phương trình Butler-Volmer
+  forms:
+    en: [equation of Butler and Volmer]
+  home: P7/07-how-fast-does-an-electron-cross
+  prerequisites: [exchange-current, gibbs-energy-of-activation]
+- id: tafel-equation
+  term:
+    en: Tafel equation
+    vi: phương trình Tafel
+  forms:
+    en: [Tafel line, Tafel lines]
+  home: P7/07-how-fast-does-an-electron-cross
+  prerequisites: [butler-volmer-equation]
+- id: donnan-equilibrium
+  term:
+    en: Donnan equilibrium
+    vi: cân bằng Donnan
+  home: P7/08-walls-that-choose
+  prerequisites: [electrochemical-potential]
+- id: membrane-potential
+  term:
+    en: membrane potential
+    vi: thế màng
+  forms:
+    en: [membrane potentials]
+  home: P7/08-walls-that-choose
+  prerequisites: [electrochemical-potential]
+- id: limiting-current
+  term:
+    en: limiting current
+    vi: dòng giới hạn
+  forms:
+    en: [limiting currents, limiting current density]
+  home: P7/09-the-way-to-the-electrode
+  prerequisites: [diffusion]
+- id: cottrell-equation
+  term:
+    en: Cottrell equation
+    vi: phương trình Cottrell
+  forms:
+    en: [Cottrell's law]
+  home: P7/09-the-way-to-the-electrode
+  prerequisites: [limiting-current]
+- id: cyclic-voltammogram
+  term:
+    en: cyclic voltammogram
+    vi: đường von-ampe vòng
+  forms:
+    en: [cyclic voltammograms]
+  home: P7/10-the-curve-with-two-peaks
+  prerequisites: [nernst-equation, cottrell-equation]
+- id: electrochemical-impedance
+  term:
+    en: electrochemical impedance
+    vi: tổng trở điện hoá
+  forms:
+    en: [impedance of an electrode]
+  home: P7/11-listening-to-an-electrode
+  prerequisites: [double-layer-capacitance, butler-volmer-equation]
+- id: pourbaix-diagram
+  term:
+    en: Pourbaix diagram
+    vi: giản đồ Pourbaix
+  forms:
+    en: [Pourbaix diagrams]
+  home: P7/12-rust-and-its-map
+  prerequisites: [nernst-equation, ph]
+- id: mixed-potential
+  term:
+    en: mixed potential
+    vi: thế hỗn hợp
+  forms:
+    en: [mixed potentials]
+  home: P7/12-rust-and-its-map
+  prerequisites: [tafel-equation, corrosion]
+- id: fuel-cell
+  term:
+    en: fuel cell
+    vi: pin nhiên liệu
+  forms:
+    en: [fuel cells]
+  home: P7/13-boxes-of-charge
+  prerequisites: [galvanic-cell, overpotential]
+- id: absolute-electrode-potential
+  term:
+    en: absolute electrode potential
+    vi: thế điện cực tuyệt đối
+  forms:
+    en: [absolute electrode potentials]
+  home: P7/14-the-absolute-question
+  prerequisites: [electrode-potential]

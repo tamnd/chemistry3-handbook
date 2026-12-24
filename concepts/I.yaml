@@ -8,6 +8,7 @@
 - id: diagonal-relationship
   term:
     en: diagonal relationship
+    vi: quan hệ đường chéo
   forms:
     en: [diagonal relationships]
   home: I1/01-the-table-as-a-map/03-one-step-right-one-step-down
@@ -15,6 +16,7 @@
 - id: secondary-periodicity
   term:
     en: secondary periodicity
+    vi: tính tuần hoàn thứ cấp
   home: I1/01-the-table-as-a-map/04-two-steps-forward-one-back
   prerequisites: [periodic-law, shielding]
 - id: born-haber-cycle
@@ -130,6 +132,7 @@
 - id: catenation
   term:
     en: catenation
+    vi: sự tạo mạch
   home: I1/08-carbon-to-lead/02-one-element-many-faces
   prerequisites: [bond-energy]
 - id: oxoacid
@@ -186,7 +189,7 @@
     vi: phức chất
   forms:
     en: [coordination complexes]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [oxidation-number]
 - id: ligand
   term:
@@ -200,7 +203,7 @@
   term:
     en: crystal field splitting
     vi: sự tách mức trong trường tinh thể
-  home: I2/04-the-crystal-field
+  home: I2/04-the-crystal-field/03-the-middle-does-not-move
   prerequisites: [coordination-complex, orbital]
 - id: spectrochemical-series
   term:
@@ -230,7 +233,7 @@
     vi: số phối trí
   forms:
     en: [coordination numbers]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [coordination-complex]
 - id: inner-sphere
   term:
@@ -238,7 +241,7 @@
     vi: cầu nội
   forms:
     en: [inner spheres]
-  home: I2/01-werner-against-jorgensen
+  home: I2/01-werner-against-jorgensen/05-six-places
   prerequisites: [coordination-complex]
 - id: donor-atom
   term:

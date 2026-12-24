@@ -1,0 +1,11 @@
+key: cod2026
+type: web
+title: "Crystallography Open Database"
+publisher: Crystallography Open Database, Vilnius University
+year: 2026
+url: https://www.crystallography.net/cod/
+accessed: 2026-12-24
+open: true
+note: "The first page on this day has 535,110 entries and the sentence that all data are placed in the public domain. The file of entry 1538173, ordinary ice, was last changed on 27 September 2018. The address /robots.txt gives a 404. The wiki of the site was not read, because its certificate was not valid for our computer."
+uses:
+  F5/12: "The number of entries, the licence, and the record of ice."

@@ -1,0 +1,41 @@
+# F5, chapter 10. Points thrown into a square, and the answer for pi from the share in the quarter circle. The counts for 100, 200, ...
+# 3200 points come from the dice of the chapter with the seed 10 and stand in figure.js. The scatter is 1.642 divided by the root of the
+# number of points. The still picture is figs/F5/f5-10-add-more-trials.py.
+inputs:
+  - key: n
+    label: {en: "Points", vi: "Số điểm"}
+    min: 100
+    max: 3200
+    step: 100
+    start: 400
+readout:
+  - key: answer
+    label: {en: "Answer for π", vi: "Câu trả lời cho π"}
+    digits: 3
+  - key: u
+    label: {en: "Scatter of the answer", vi: "Độ xê dịch của câu trả lời"}
+    digits: 3
+  - key: away
+    label: {en: "Distance from π, in scatters", vi: "Khoảng cách đến π, tính bằng độ xê dịch"}
+    digits: 1
+say:
+  few:
+    en: "Few points and a wide band. Go to four times as many points, and look at the band again."
+    vi: "Ít điểm nên dải còn rộng. Hãy tăng số điểm lên gấp bốn rồi nhìn lại dải."
+  in:
+    en: "The true value lies in the band. In about two of three runs it does."
+    vi: "Giá trị đúng nằm trong dải. Khoảng hai trong ba lần chạy thì như vậy."
+  out:
+    en: "The true value lies outside the band. That happens in about one run of three, and it is no fault."
+    vi: "Giá trị đúng nằm ngoài dải. Điều này xảy ra trong khoảng một trên ba lần chạy, và không phải là lỗi."
+# By hand: 80 of 100 points give 3.2; 315 of 400 give 3.15; 1268 of 1600 give 3.17; 2540 of 3200 give 3.175. The scatter is
+# 4 times the root of 0.7854 times 0.2146, divided by the root of n.
+checks:
+  - in: {n: 100}
+    out: {answer: 3.2, u: 0.1642183367736324, away: 0.35566884647430674, say: few}
+  - in: {n: 400}
+    out: {answer: 3.15, u: 0.0821091683868162, away: 0.10239229766156924, say: in}
+  - in: {n: 1600}
+    out: {answer: 3.17, u: 0.0410545841934081, away: 0.6919409115527717, say: in}
+  - in: {n: 3200}
+    out: {answer: 3.175, u: 0.029029974881952914, away: 1.150787988830644, say: out}

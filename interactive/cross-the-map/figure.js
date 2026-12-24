@@ -36,8 +36,8 @@ chbFigure("cross-the-map", (function () {
       out.push(town(2, v.thing === 3 ? (vi ? "số cặp" : "pairs") : v.thing === 4 ? (vi ? "số nguyên tử" : "atoms") : vi ? "số phân tử" : "molecules",
         v.step > 1 ? t.num(N / Math.pow(10, e), 1) + " \u00d7 10" + up(e) : "?", v.step === 2));
       out.push(road(0, v.step > 0) + road(1, v.step > 1));
-      if (v.step > 0) out.push(text("lab", 126, Y - 32, "\u00f7 " + t.num(a[1], a[1] < 100 ? 2 : 1)) + text("lab", 126, Y + 40, vi ? "đường thứ nhất" : "first road"));
-      if (v.step > 1) out.push(text("lab", 274, Y - 32, "\u00d7 " + t.num(6.02, 2) + " \u00d7 10" + up(23)) + text("lab", 274, Y + 40, vi ? "đường thứ hai" : "second road"));
+      if (v.step > 0) out.push(text("lab", 126, Y - 32, "\u00f7 " + t.num(a[1], a[1] < 100 ? 2 : 1)) + text("lab", 126, Y + 40, vi ? "lối thứ nhất" : "first road"));
+      if (v.step > 1) out.push(text("lab", 274, Y - 32, "\u00d7 " + t.num(6.02, 2) + " \u00d7 10" + up(23)) + text("lab", 274, Y + 40, vi ? "lối thứ hai" : "second road"));
       return out.join("");
     },
   };

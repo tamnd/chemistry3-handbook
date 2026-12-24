@@ -11,7 +11,7 @@
     vi: cân bằng vật chất
   forms:
     en: [mass balances]
-  home: T1/03-the-balance
+  home: T1/03-the-balance/01-what-goes-in-comes-out
   prerequisites: [conservation-of-mass]
 - id: conversion
   term:
@@ -29,6 +29,258 @@
     en: [selectivities]
   home: T1/04-balances-with-reactions
   prerequisites: [conversion]
+- id: flow-sheet
+  term:
+    en: flow sheet
+    vi: sơ đồ công nghệ
+  forms:
+    en: [flow sheets]
+  home: T1/01-reading-a-plant/02-the-flow-sheet
+  prerequisites: []
+- id: unit-operation
+  term:
+    en: unit operation
+    vi: quá trình đơn vị
+  forms:
+    en: [unit operations]
+  home: T1/01-reading-a-plant/03-five-families-of-boxes
+  prerequisites: [flow-sheet]
+- id: control-volume
+  term:
+    en: control volume
+    vi: thể tích kiểm soát
+  forms:
+    en: [control volumes]
+  home: T1/01-reading-a-plant/04-the-dotted-line
+  prerequisites: [flow-sheet]
+- id: mass-flow
+  term:
+    en: mass flow
+    vi: lưu lượng khối lượng
+  forms:
+    en: [mass flows]
+  home: T1/02-units-flow-and-composition/01-how-much-each-hour
+  prerequisites: []
+- id: molar-flow
+  term:
+    en: molar flow
+    vi: lưu lượng mol
+  forms:
+    en: [molar flows]
+  home: T1/02-units-flow-and-composition/03-moles-in-a-pipe
+  prerequisites: [mass-flow, amount-of-substance]
+- id: basis-of-calculation
+  term:
+    en: basis of a calculation
+    vi: cơ sở tính toán
+  forms:
+    en: [bases of a calculation]
+  home: T1/02-units-flow-and-composition/05-choose-a-basis
+  prerequisites: [mass-flow]
+- id: steady-state
+  term:
+    en: steady state
+    vi: trạng thái dừng
+  forms:
+    en: [steady states]
+  home: T1/03-the-balance/02-steady-and-stored
+  prerequisites: [control-volume, mass-flow]
+- id: accumulation
+  term:
+    en: accumulation
+    vi: sự tích luỹ
+  home: T1/03-the-balance/02-steady-and-stored
+  prerequisites: [mass-balance]
+- id: degrees-of-freedom-of-a-balance
+  term:
+    en: degrees of freedom of a balance
+    vi: số bậc tự do của bài toán cân bằng
+  home: T1/03-the-balance/04-count-before-you-calculate
+  prerequisites: [mass-balance]
+- id: excess-air
+  term:
+    en: excess air
+    vi: không khí dư
+  home: T1/04-balances-with-reactions
+  prerequisites: [limiting-reagent]
+- id: atom-balance
+  term:
+    en: atom balance
+    vi: cân bằng nguyên tử
+  forms:
+    en: [atom balances]
+  home: T1/04-balances-with-reactions
+  prerequisites: [mass-balance, atom-matrix]
+- id: recycle
+  term:
+    en: recycle
+    vi: dòng tuần hoàn
+  forms:
+    en: [recycles]
+  home: T1/05-recycle-bypass-and-purge
+  prerequisites: [mass-balance, flow-sheet]
+- id: single-pass-conversion
+  term:
+    en: single-pass conversion
+    vi: độ chuyển hoá một lượt
+  forms:
+    en: [single-pass conversions]
+  home: T1/05-recycle-bypass-and-purge
+  prerequisites: [conversion, recycle]
+- id: purge
+  term:
+    en: purge
+    vi: dòng xả
+  forms:
+    en: [purges]
+  home: T1/05-recycle-bypass-and-purge
+  prerequisites: [recycle]
+- id: bypass
+  term:
+    en: bypass
+    vi: dòng đi tắt
+  forms:
+    en: [bypasses]
+  home: T1/05-recycle-bypass-and-purge
+  prerequisites: [mass-balance, flow-sheet]
+- id: relative-humidity
+  term:
+    en: relative humidity
+    vi: độ ẩm tương đối
+  home: T1/06-gases-liquids-and-vapour-pressure
+  prerequisites: [vapour-pressure]
+- id: humidity-ratio
+  term:
+    en: humidity ratio
+    vi: dung ẩm
+  forms:
+    en: [humidity ratios]
+  home: T1/06-gases-liquids-and-vapour-pressure
+  prerequisites: [relative-humidity]
+- id: dew-point
+  term:
+    en: dew point
+    vi: điểm sương
+  forms:
+    en: [dew points]
+  home: T1/06-gases-liquids-and-vapour-pressure
+  prerequisites: [relative-humidity]
+- id: bubble-point
+  term:
+    en: bubble point
+    vi: điểm sôi bọt
+  forms:
+    en: [bubble points]
+  home: T1/07-two-phases-in-one-tank
+  prerequisites: [vapour-pressure]
+- id: flash-separation
+  term:
+    en: flash separation
+    vi: bay hơi tức thời
+  forms:
+    en: [flash separations]
+  home: T1/07-two-phases-in-one-tank
+  prerequisites: [bubble-point, mass-balance]
+- id: energy-balance
+  term:
+    en: energy balance
+    vi: cân bằng năng lượng
+  forms:
+    en: [energy balances]
+  home: T1/08-energy-in-a-flow/01-a-second-book
+  prerequisites: [mass-balance, enthalpy]
+- id: specific-enthalpy
+  term:
+    en: specific enthalpy
+    vi: enthalpy riêng
+  forms:
+    en: [specific enthalpies]
+  home: T1/08-energy-in-a-flow/02-warm-streams
+  prerequisites: [enthalpy]
+- id: sensible-heat
+  term:
+    en: sensible heat
+    vi: nhiệt hiện
+  home: T1/08-energy-in-a-flow/02-warm-streams
+  prerequisites: [specific-enthalpy]
+- id: latent-heat
+  term:
+    en: latent heat
+    vi: nhiệt ẩn
+  forms:
+    en: [latent heats]
+  home: T1/08-energy-in-a-flow/03-steam-carries-heat
+  prerequisites: [specific-enthalpy]
+- id: shaft-work
+  term:
+    en: shaft work
+    vi: công trên trục
+  home: T1/08-energy-in-a-flow/05-pumps-and-compressors
+  prerequisites: [energy-balance]
+- id: heating-value
+  term:
+    en: heating value
+    vi: nhiệt trị
+  forms:
+    en: [heating values]
+  home: T1/09-energy-with-reactions
+  prerequisites: [enthalpy-of-formation]
+- id: adiabatic-flame-temperature
+  term:
+    en: adiabatic flame temperature
+    vi: nhiệt độ ngọn lửa đoạn nhiệt
+  forms:
+    en: [adiabatic flame temperatures]
+  home: T1/09-energy-with-reactions
+  prerequisites: [heating-value, energy-balance]
+- id: mean-time-in-a-tank
+  term:
+    en: mean time in a tank
+    vi: thời gian lưu trung bình
+  forms:
+    en: [mean times in a tank]
+  home: T1/10-balances-in-time
+  prerequisites: [accumulation]
+- id: tear-stream
+  term:
+    en: tear stream
+    vi: dòng cắt
+  forms:
+    en: [tear streams]
+  home: T1/11-the-whole-flow-sheet
+  prerequisites: [recycle]
+- id: fixed-point-iteration
+  term:
+    en: fixed-point iteration
+    vi: phép lặp điểm bất động
+  forms:
+    en: [fixed-point iterations]
+  home: T1/11-the-whole-flow-sheet
+  prerequisites: [tear-stream]
+- id: capital-cost
+  term:
+    en: capital cost
+    vi: chi phí đầu tư
+  forms:
+    en: [capital costs]
+  home: T1/12-what-does-it-cost
+  prerequisites: []
+- id: operating-cost
+  term:
+    en: operating cost
+    vi: chi phí vận hành
+  forms:
+    en: [operating costs]
+  home: T1/12-what-does-it-cost
+  prerequisites: []
+- id: external-cost
+  term:
+    en: external cost
+    vi: chi phí ngoại ứng
+  forms:
+    en: [external costs]
+  home: T1/12-what-does-it-cost
+  prerequisites: [operating-cost]
 
 # T2 Transport Phenomena and Unit Operations
 - id: equilibrium-stage

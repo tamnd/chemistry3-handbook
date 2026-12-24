@@ -56,11 +56,11 @@ Inside the border are 2 mol of zinc and 1 mol of $\ce{O2}$, which become 2 mol o
 
 *From the entropies.* The report has 43.20 for $\ce{ZnO}$, 41.63 for zinc and 205.15 for $\ce{O2}$, all in J/(mol K). So
 <!-- chb:allow N007 the values come from the report at 298 K, in data/P3/oxides, and not from the table of the volume -->
-$$ \Delta S^\circ = 2 \times 43.20 - 2 \times 41.63 - 205.15 = \qty{-202.0}{J/K}, $$
+$$ \Delta S^\circ = 2 \times \qty{43.20}{} - 2 \times \qty{41.63}{} - \qty{205.15}{} = \qty{-202.0}{J/K}, $$
 and the line rises by 0.2020 kJ/mol for each kelvin.
 
 *From the map.* The values at 298.15 K and 400 K are −640.8 and −620.2 kJ/mol. The slope is
-$$ \frac{-620.2 + 640.8}{400 - 298.15} = \qty{0.202}{kJ/K}. $$
+$$ \frac{-\qty{620.2}{} + \qty{640.8}{}}{400 - \qty{298.15}{}} = \qty{0.202}{kJ/K}. $$
 
 The two agree. The first number comes from heat capacities, measured from near 0 K upwards (Chapter 5). The second one has the heat of burning zinc in it.
 :::
