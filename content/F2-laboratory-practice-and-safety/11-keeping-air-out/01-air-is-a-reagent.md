@@ -22,10 +22,10 @@ How much oxygen and how much water are in one litre of air at 25 °C, when the h
 At 25 °C and normal pressure one litre of any gas holds 40.9 mmol of molecules.
 
 First the water. Air at 25 °C can hold water vapour up to a pressure of 3.17 kPa [@nistwatervapour2026]. Half of this is 1.58 kPa, and the whole air has 101.3 kPa. So the share of the water is
-$$ \frac{\qty{1.58}{kPa}}{\qty{101.3}{kPa}} = 0.0156, \qquad 0.0156 \times \qty{40.9}{mmol} = \qty{0.64}{mmol}. $$
+$$ \frac{\qty{1.58}{kPa}}{\qty{101.3}{kPa}} = \qty{0.0156}{}, \qquad \qty{0.0156}{} \times \qty{40.9}{mmol} = \qty{0.64}{mmol}. $$
 
 The rest, 40.2 mmol, is dry air, and 20.95 percent of it is oxygen:
-$$ 0.2095 \times \qty{40.2}{mmol} = \qty{8.4}{mmol}. $$
+$$ \qty{0.2095}{} \times \qty{40.2}{mmol} = \qty{8.4}{mmol}. $$
 
 A second way gives the same size. A litre of this air has a mass of 1.18 g, and 23 percent of it is oxygen. That is 0.27 g, and with 32 g/mol it is 8.5 mmol.
 :::

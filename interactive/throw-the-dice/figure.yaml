@@ -25,7 +25,7 @@ inputs:
     step: 0.1
     start: 0.6
   - key: glass
-    label: {en: "Glass, percent", vi: "Thủy tinh, phần trăm"}
+    label: {en: "Glass, percent", vi: "Thuỷ tinh, phần trăm"}
     min: 0
     max: 1
     step: 0.1

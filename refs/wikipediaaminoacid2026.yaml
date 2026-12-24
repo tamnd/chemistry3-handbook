@@ -1,0 +1,11 @@
+key: wikipediaaminoacid2026
+type: web
+title: "Amino acid"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Amino_acid
+accessed: 2026-12-24
+open: true
+note: "A table with the hydropathy index of Kyte and Doolittle for the twenty amino acids. The article of 1982 was not read."
+uses:
+  B1/03: "The upright direction of the map of the twenty."
