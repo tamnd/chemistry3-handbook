@@ -62,7 +62,7 @@ Each data set has a fetch script, checksums, a licence and a citation in `data/<
 | A2 | ¹H and ¹³C NMR, infrared and mass spectra of unknowns | NMRShiftDB, MassBank |
 | A6, M2 | Crystal structures | Crystallography Open Database |
 | B1, B9 | Protein structures | Protein Data Bank, AlphaFold Database |
-| E2, E5 | Carbon dioxide, methane, ozone and particles in air | NOAA, NASA, OpenAQ |
+| E2, E5 | Carbon dioxide, methane, ozone and particles in air | Scripps, NOAA, NASA, one public network for a street |
 | E8 | Carbon in the sea | GLODAP |
 | Q3, Q9 | Energies of small molecules | QM9, published benchmark sets |
 | T4, T20 | Production of ammonia, plastics, cement and steel | USGS and other public statistics |
