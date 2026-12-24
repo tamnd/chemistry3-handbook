@@ -38,7 +38,7 @@ Sao không lấy thật nhiều không khí cho chắc? Toàn bộ không khí �
 ::: remark rem:rxb-opening-for-air (Đừng bao giờ bịt lối vào của không khí)
 **Đừng bao giờ đóng, che hay dán kín lối lấy không khí, lỗ thông gió hay ống khói để giữ nhiệt, và đừng đốt trong nhà bất cứ thứ gì được làm để dùng ngoài trời.** Ngọn lửa thiếu không khí sẽ sinh ra carbon monoxide. Khí này không màu, không mùi, và nó giết người trong phòng kín. Những dấu hiệu đầu tiên là đau đầu, chóng mặt và buồn nôn, và chúng có thể đỡ đi khi bạn ra ngoài [@nhscarbonmonoxide2025].
 
-Nếu thiết bị báo động kêu, hoặc nếu nhiều người trong một nhà cùng bị đau đầu hay buồn nôn: **tất cả ra ngoài ngay lập tức. Sau đó gọi số cấp cứu từ bên ngoài. Không ai quay vào trước khi đội cứu hộ cho phép.** Chỉ người được đào tạo mới được mở nồi hơi hoặc thay đổi cách nó lấy không khí. Tập F2 có một trang về khí này và thiết bị báo động dành cho nó.
+Nếu thiết bị báo động kêu, hoặc nếu nhiều người trong một nhà cùng bị đau đầu hay buồn nôn: **tất cả ra ngoài ngay lập tức. Sau đó, từ bên ngoài, hãy gọi số cấp cứu: ở Việt Nam là 115, và nếu không gọi được thì gọi 113. Không ai quay vào trước khi đội cứu hộ cho phép.** Chỉ người được đào tạo mới được mở nồi hơi hoặc thay đổi cách nó lấy không khí. Tập F2 có một trang về khí này và thiết bị báo động dành cho nó.
 :::
 
 ## Cái gì bay lên ống khói {#sec:rxb-chimney}
