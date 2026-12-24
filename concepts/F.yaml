@@ -1619,7 +1619,7 @@
 - id: vapour-density-method
   term:
     en: vapour density method
-  home: F6/07-karlsruhe
+  home: F6/07-karlsruhe/02-half-a-molecule-of-hydrogen
   prerequisites: [relative-gas-density]
 - id: type-theory
   term:
