@@ -12,7 +12,7 @@ A person who knows which glass is blue will see it. This is not a lie, the eye i
 
 Write down your guess: I can still see ______ drops of food colour in a bath tub of 100 litres.
 
-::: lab lab:cal-last-drop (The last drop) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, water, syringe 1 piece, safety-glasses 2 pieces, paper 1 piece"}
+::: lab lab:cal-last-drop (The last drop) {kind=home kit=kitchen,pharmacy,measuring materials="food-colour 1 mL, water, syringe 1 piece, safety-glasses 2 pieces, paper 1 piece, dice 1 piece"}
 
 You need a second person, a die and about an hour. You can do it on the same day as @lab:cal-the-blue-unknown, with what is left of the thin blue.
 
