@@ -1,0 +1,15 @@
+key: enmark2026
+type: article
+authors: [Martin Enmark, Eivor Örnskov, Patrik Forssén, Jörgen Samuelsson, Torgny Fornstedt]
+title: Peak integration errors and analyst interaction in pharmaceutical quality control using LC-UV
+journal: Journal of Pharmaceutical and Biomedical Analysis
+volume: 283
+year: 2027
+pages: "117740"
+doi: 10.1016/j.jpba.2026.117740
+url: https://www.diva-portal.org/smash/get/diva2:2110524/FULLTEXT01.pdf
+accessed: 2026-12-24
+open: true
+note: "CC BY 4.0, online since 21 September 2026. We read the abstract, the methods and parts of the results. One analyst did the work, and the paper says that it did not study how much analysts differ."
+uses:
+  F5/06: "A small peak on the tail of a large one, where the cut at the valley was wrong by more than 100 percent."

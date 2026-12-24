@@ -3,11 +3,11 @@
 chbFigure("formula-to-number", (function () {
   var W = 420, H = 178, X = 16, MARK = "#0F6868", COUNT = "#B45309", MINUS = "#BE123C";
   // formulas of substances that the volume names, each with C, H, N and O as in its record in structures/
-  var KNOWN = { "6-14-0-0": ["hexane", "hexan"], "6-12-0-0": ["cyclohexane, or hex-1-ene", "cyclohexan, hoặc hex-1-en"],
+  var KNOWN = { "6-14-0-0": ["hexane", "hexane"], "6-12-0-0": ["cyclohexane, or hex-1-ene", "cyclohexane, hoặc hex-1-ene"],
     "8-10-4-2": ["caffeine", "caffeine"], "9-8-0-4": ["aspirin", "aspirin"], "13-18-0-2": ["ibuprofen", "ibuprofen"],
-    "8-9-1-2": ["paracetamol", "paracetamol"], "20-30-0-1": ["retinol", "retinol"], "6-6-0-0": ["benzene", "benzen"],
-    "10-16-0-0": ["limonene", "limonen"], "8-8-0-3": ["vanillin", "vanillin"], "2-6-0-1": ["ethanol", "ethanol"], "10-16-0-1": ["camphor", "camphor"],
-    "18-36-0-2": ["stearic acid", "acid stearic"], "5-5-1-0": ["pyridine", "pyridin"], "1-4-0-0": ["methane", "methan"], "10-20-0-1": ["menthol", "menthol"] };
+    "8-9-1-2": ["paracetamol", "paracetamol"], "20-30-0-1": ["retinol", "retinol"], "6-6-0-0": ["benzene", "benzene"],
+    "10-16-0-0": ["limonene", "limonene"], "8-8-0-3": ["vanillin", "vanillin"], "2-6-0-1": ["ethanol", "ethanol"], "10-16-0-1": ["camphor", "camphor"],
+    "18-36-0-2": ["stearic acid", "stearic acid"], "5-5-1-0": ["pyridine", "pyridine"], "1-4-0-0": ["methane", "methane"], "10-20-0-1": ["menthol", "menthol"] };
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 76%, var(--ink, #1a1a1a))"'; }
   function box(x, w, hex, solid) {
@@ -30,7 +30,7 @@ chbFigure("formula-to-number", (function () {
       });
       out.push('<text class="lab" x="' + X + '" y="34" font-size="140%">' + parts.join("") + "</text>");
       if (name) out.push(words(X + 170, 34, vi ? name[1] : name[0], ink("fill", MARK)));
-      out.push(words(X, 68, vi ? "hydro có trong công thức" : "hydrogens in the formula", ink("fill", MARK)));
+      out.push(words(X, 68, vi ? "hydrogen có trong công thức" : "hydrogens in the formula", ink("fill", MARK)));
       out.push(box(X, u * Math.min(v.h, m.most), MARK, true));
       x += u * Math.min(v.h, m.most);
       if (m.number < 0) out.push(box(x, u * (v.h - m.most), MINUS, true));
