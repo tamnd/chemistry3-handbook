@@ -16,7 +16,7 @@ The second does the same to the ion that the first one left behind, and so on to
 Nickel with ammonia in three views. (a) What you see: a solution with one colour. The colour of the drawing is no measured one. (b) What is in it: ions with different numbers of ammonia, side by side. (c) What the symbols say: six steps, each with its own constant.
 :::
 
-The water that leaves is one more water molecule among very many. Its amount hardly changes, so nobody writes it into the constant. For short one leaves it out of the formula too, and writes M for the metal ion with its water and L for the ligand.
+The water that leaves is one more water molecule among a great many. Its amount hardly changes, so nobody writes it into the constant. For short one leaves it out of the formula too, and writes M for the metal ion with its water and L for the ligand.
 
 <!-- chb:allow Q003 M stands for any metal ion and L for any ligand -->
 ::: definition def:stb-stepwise-constant (Stepwise constant) {lean="none: a definition, with nothing to prove"}

@@ -389,13 +389,13 @@
     vi: hằng số bền từng nấc
   forms:
     en: [stepwise constants]
-  home: I2/10-stability-constants
+  home: I2/10-stability-constants/01-one-hand-after-the-other
   prerequisites: [stability-constant]
 - id: irving-williams-series
   term:
     en: Irving-Williams series
     vi: dãy Irving-Williams
-  home: I2/10-stability-constants
+  home: I2/10-stability-constants/05-a-row-that-is-always-the-same
   prerequisites: [stability-constant]
 - id: macrocyclic-effect
   term:

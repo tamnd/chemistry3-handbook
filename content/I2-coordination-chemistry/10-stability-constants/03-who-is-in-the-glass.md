@@ -86,7 +86,7 @@ So of ten nickel ions about four have exactly three.
 Ten nickel ions that hold ten, twenty, thirty, forty or fifty ammonia molecules together, each molecule drawn as a dot at one of six places. The numbers of the ions are the shares, rounded to whole ions. A model, and the water is left out.
 :::
 
-Compare this with the game of chips. There 31 of 100 had exactly three, by chance alone. Here it is 44. The rest of the fall that was not counting makes the difference: when each further ammonia is held a bit less firmly than by chance, a nickel ion with two gets the next one sooner than an ion with three. The numbers gather closer round the mean. But they do not gather on it.
+Compare this with the game of chips. There 31 of 100 had exactly three, by mere chance. Here it is 44. The rest of the fall that was not counting makes the difference: when each further ammonia is held a bit less firmly than by chance, a nickel ion with two gets the next one sooner than an ion with three. The numbers gather closer round the mean. But they do not gather on it.
 
 ::: figure fig:stb-no-pure {fig=i2-10-no-pure-three width=1}
 The highest share that each ion of nickel ever gets, at the best concentration of free ammonia for it. No ion in the middle gets past 52 percent. The two ends can come as near to 100 percent as you like, if you take ammonia away or if there were no limit to it.

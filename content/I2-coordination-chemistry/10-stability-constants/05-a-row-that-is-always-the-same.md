@@ -76,7 +76,7 @@ For nickel the gap grows from $\qty{8500}{cm^-1}$ with water to 11,200 with en (
 | cobalt | 30 kJ/mol | 26 kJ/mol |
 | nickel | 50 kJ/mol | 39 kJ/mol |
 
-The order of size is right, and the numbers from the shelves are too small, more so to the right. Nothing was fitted here. Do not make too much of it either: the straight line is our own invention, and nobody has measured how the size alone would act.
+The order of size is right, and the numbers from the shelves are too small, more so to the right. Nothing was fitted here. Do not make too much of it either: the straight line is our own invention, and nobody has measured how the size would act by itself.
 :::
 
 ## Copper does not play fair {#sec:stb-copper-high}
@@ -134,4 +134,4 @@ One molecule and several metals. A grass gives it off to fetch iron, and in this
 
 If you had to choose a rival among the ions with charge 2+, you would have named copper as well. The authors name nickel, zinc and cobalt behind it, the right end of our row, and they found less of manganese.
 
-But the rule alone does not settle such a contest. Iron in this soil is iron(III), so it does not even stand in the row. And a constant says nothing about how much of each metal is there, or how much of it is free. *Who wins depends on the constant and on the amount, and you need both.* How little iron is free in such a soil, @exr:stb-iron-in-soil lets you compute.
+But the rule by itself does not settle such a contest. Iron in this soil is iron(III), so it does not even stand in the row. And a constant says nothing about how much of each metal is there, or how much of it is free. *Who wins depends on the constant and on the amount, and you need both.* How little iron is free in such a soil, @exr:stb-iron-in-soil lets you compute.

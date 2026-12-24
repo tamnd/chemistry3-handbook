@@ -56,7 +56,7 @@ The five falls of nickel with ammonia. The dark part of each bar is what countin
 
 What is in the rest? It is 0.17 to 0.34 powers of ten for each step, one or two kJ/mol. That is little. It says that a nickel ion with five ammonia pulls the sixth a bit less than the bare one pulled the first. Each donor has pushed some electrons towards the metal, and a metal with more electrons round it asks for fewer. This is the usual reading, and it is a sensible one. The table does not show it. The table shows a rest.
 
-Jannik Bjerrum made this very comparison in 1931, for copper with *four* places: counted 0.43, 0.35 and 0.43, found 0.64, 0.63 and 0.74 [@bjerrum1931]. The rest is of the same size there.
+Jannik Bjerrum made this same comparison in 1931, for copper with *four* places: counted 0.43, 0.35 and 0.43, found 0.64, 0.63 and 0.74 [@bjerrum1931]. The rest is of the same size there.
 
 ## A game with chips {#sec:stb-game}
 
@@ -72,7 +72,7 @@ After a while about half of the 36 fields are taken. So each metal should have t
 A computed game, repeated 1000 times with a computer's dice. The bars show how many of 100 metals carry 0 to 6 chips. The dots are the count of ways. Only 31 of 100 have exactly three.
 :::
 
-Nobody pushed, nobody was choosy, and still more than two thirds of the metals do not have the mean number. Chance alone spreads them out. Keep this picture for the next section, because it is half of the answer to the question at the start of the chapter.
+Nobody pushed, nobody was choosy, and still more than two thirds of the metals do not have the mean number. Chance by itself spreads them out. Keep this picture for the next section, because it is half of the answer to the question at the start of the chapter.
 
 ::: check chk:stb-four-seats
 Copper(II) holds four ammonia molecules firmly. Take four equal places (@fig:stb-check-seats).
@@ -95,7 +95,7 @@ Now zinc(II) with ammonia, from the same table [@bjerrum1945]:
 | --- | --- | --- | --- | --- |
 | $\log K_n$ | 2.37 | 2.44 | 2.50 | 2.15 |
 
-It goes *up*. The third ammonia is held better than the first. No count of equal places can do that, because by counting alone each step must be weaker than the one before.
+It goes *up*. The third ammonia is held better than the first. No count of equal places can do that, because by mere counting each step must be weaker than the one before.
 
 So something changes on the way, and the formula has told us so by failing. That is the best use of a simple formula: *it does not have to be right, it has to show where to look.* What could it be? Zinc in water has six water molecules. In solutions with much ammonia Bjerrum counts four ammonia round it, in a tetrahedron. Somewhere between the two the ion must go from six neighbours to four, and then more than one water molecule goes free for one ammonia that comes. You know from @sec:hsb-cold-bond what free water does for a constant.
 

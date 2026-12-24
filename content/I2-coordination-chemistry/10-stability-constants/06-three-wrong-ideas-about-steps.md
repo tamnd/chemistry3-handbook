@@ -15,7 +15,7 @@ The mean is three, and that is all you know. Of the ten about four have three, f
 ::: misconception mis:stb-bad-last-place (The last place is a bad place)
 "$K_6$ of nickel is only 1.07, and $K_1$ is 624. So the sixth ammonia has a weak bond."
 
-A factor of 36 between the two is counting. The first guest has six free chairs, and the last has one. By this count alone $K_1 = 624$ would make $K_6 = 17$. What is left is a factor of 16 over five steps, or 7 kJ/mol in all. Spread over the steps this is between one and two kJ/mol for each. And there is no "sixth place" at which the last one sits. All six are alike, and each of the six ammonia molecules may be the next to leave.
+A factor of 36 between the two is counting. The first guest has six free chairs, and the last has one. By this count $K_1 = 624$ would make $K_6 = 17$. What is left is a factor of 16 over five steps, or 7 kJ/mol in all. Spread over the steps this is between one and two kJ/mol for each. And there is no "sixth place" at which the last one sits. All six are alike, and each of the six ammonia molecules may be the next to leave.
 
 A small constant is a statement about coming *and* going. Look at the count first, and at the bond after it.
 :::
