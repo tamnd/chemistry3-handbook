@@ -9,9 +9,10 @@ title: A square of a cell on your table
 **The question.** How full is a cell? "A quarter" sounds like much free room. Here you lay out a piece of the cell in paper and look for a place for one more. First a guess. Thirty-five small circles lie on a sheet without touching. Will a circle of 84 mm still fit between them, if you may not move them: always, often, or almost never? ______
 
 ::: safety
-- *Scissors and the point of a compass* cut and prick. Sit while you cut, and pass the scissors with the handle first. A child under ten cuts only beside an adult.
-- *Small things* can choke a small child. No child under six years is in the room while circles, a coin or rice lie about. Count the circles at the end: thirty-six small ones and a large one.
+- *Scissors and the point of a compass* cut and prick. Sit while you cut, and pass the scissors with the handle first. A child cuts only beside an adult. Put scissors and compass away before anybody closes the eyes.
+- *Small things* can choke a small child. No child under six years and no animal is in the room, from the first step until all is put away. Count the circles at the end: thirty-six small ones and a large one.
 - *Afterwards* the paper goes into the paper bin and the rice into the waste.
+- *If something goes wrong:* if somebody chokes or cannot breathe, call the emergency number at once. If something else was swallowed, call the poison centre. Write both numbers here before you start: ______
 :::
 
 You need two sheets of paper, a compass or a coin about 17 mm wide to draw round, a ruler, a pencil, scissors and one grain of rice. The lab takes about 40 minutes.
