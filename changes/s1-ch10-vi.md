@@ -1,1 +1,0 @@
-- Added: Chapter 10 of S1, "From the Ground, from Plants, from Animals", in Vietnamese, with the Vietnamese labels of 16 figures. The moving picture "three baskets" spells "thuỷ tinh" as the book does.

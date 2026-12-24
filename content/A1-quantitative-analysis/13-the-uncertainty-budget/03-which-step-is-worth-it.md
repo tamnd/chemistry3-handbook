@@ -8,7 +8,7 @@ Four numbers are on the table: 0.30 percent for the iodine, 0.60 for the end poi
 
 ::: example ex:ubg-four-sources (Four sources, one total)
 The result is a product of its inputs, and no source knows of another. So the squares add:
-$$ u = \sqrt{0.30^2 + 0.60^2 + 0.10^2 + 0.40^2} = \sqrt{0.62} = 0.79 \text{ percent.} $$
+$$ u = \sqrt{\qty{0.30}{}^2 + \qty{0.60}{}^2 + \qty{0.10}{}^2 + \qty{0.40}{}^2} = \sqrt{\qty{0.62}{}} = \qty{0.79}{} \text{ percent.} $$
 
 | Source | $u_i$, percent | $u_i^2$ | Share |
 | --- | --- | --- | --- |

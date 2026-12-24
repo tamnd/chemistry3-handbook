@@ -1,11 +1,11 @@
 title: Vũng nước mất tích
-budget: 16
+budget: 22
 concepts: [evaporation]
 figures: [s2-01-cat-puddle, s2-01-four-suspects, s2-01-tray-and-yard, s2-01-ring-by-ring, s2-01-up-into-the-air, s2-01-four-wet-things, s2-01-sock-in-three-places, s2-01-heap-and-sheet, s2-01-washing-day, s2-01-lab-star-steps-1, s2-01-lab-star-steps-2, s2-01-lab-star-chart, s2-01-problem-which-first, s2-01-problem-three-rings, s2-01-problem-mixed-story, s2-01-problem-true-or-silly]
 sims: []
 data: []
 sources: [poisoncontrolfirstaid2026, wikipediaevaporation2026, dfescience2013]
 source: content/S2-water-ice-and-steam/01-the-lost-puddle/chapter.yaml
-source_hash: d662922e
+source_hash: b27f4c47
 translator: agent:vi-2026-12
 reviewed_by: ""

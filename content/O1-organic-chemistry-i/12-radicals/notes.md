@@ -9,7 +9,7 @@ Moses Gomberg looked for a molecule of six rings and found half of it [@gomberg1
 
 Helen Rafsky wrote a dissertation in 1922 about bromine compounds at the "wrong" end of a chain [@rafsky1922]. Eleven years later Morris Kharasch and Frank Mayo found out why bottles gave different answers [@kharaschmayo1933]. They did not trust one good result. They closed the tubes with air and without it, and changed one thing at a time. We could open only the first page of their paper, and we have the numbers from a later page about Kharasch [@wikipediakharasch2026].
 
-The five web pages about 2-methylpropane in @sec:rad-printed are history too, of a small kind. Someone exchanged two numbers, and others copied them.
+The four web pages about 2-methylpropane in @sec:rad-printed are history too, of a small kind. Someone exchanged two numbers, and others copied them.
 :::
 
 ## Where it is used today

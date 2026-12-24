@@ -1,0 +1,41 @@
+# T1, chapter 6. How much gas is in 50 L at 25 °C: by the simple law, and for methane with a curve through values of NIST. The still picture is figs/T1/t1-06-cylinder-slider.py.
+inputs:
+  - key: p
+    label: {en: "Whole pressure", vi: "Áp suất toàn phần"}
+    unit: "bar"
+    min: 10
+    max: 400
+    step: 10
+    start: 100
+readout:
+  - key: ideal
+    label: {en: "The simple law says", vi: "Định luật đơn giản nói"}
+    unit: "mol"
+    digits: 0
+  - key: real
+    label: {en: "Methane in the bottle", vi: "Methane trong bình"}
+    unit: "mol"
+    digits: 0
+  - key: z
+    label: {en: "Z of methane", vi: "Z của methane"}
+    digits: 3
+say:
+  away:
+    en: "Methane needs less room than the simple law thinks, so more of it is in the bottle. The molecules attract each other."
+    vi: "Methane cần ít chỗ hơn định luật đơn giản tưởng, nên trong bình có nhiều methane hơn. Các phân tử hút nhau."
+  back:
+    en: "There is still more methane than the law allows, but the two bottles come closer again. The molecules themselves begin to need the room."
+    vi: "Methane vẫn nhiều hơn mức định luật cho, nhưng hai bình đang tiến lại gần nhau. Bản thân các phân tử bắt đầu chiếm chỗ."
+  behind:
+    en: "Now there is less methane than the law says. So close together, the molecules can hardly be pressed any further."
+    vi: "Giờ methane ít hơn mức định luật nói. Khi đã sát nhau như thế, các phân tử khó mà ép thêm được nữa."
+# By hand: 100 bar x 50 L / (0.0831446 x 298.15 L bar/mol) = 201.70 mol, and 201.70 / 0.8516 = 236.85 mol.
+checks:
+  - in: {p: 100}
+    out: {ideal: 201.69772772923483, real: 236.84382460537978, z: 0.851606446, say: away}
+  - in: {p: 10}
+    out: {ideal: 20.169772772923483, real: 20.52652149813606, z: 0.9826201080760336, say: away}
+  - in: {p: 300}
+    out: {ideal: 605.093183, real: 662.739137, z: 0.9130186360000003, say: back}
+  - in: {p: 400}
+    out: {ideal: 806.790911, real: 773.562037, z: 1.0429556679999994, say: behind}

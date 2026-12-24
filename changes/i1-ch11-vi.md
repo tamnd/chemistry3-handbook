@@ -1,0 +1,2 @@
+- Added: Chapter 11 of I1, "The halogens", in Vietnamese, with the Vietnamese labels of 43 figures.
+- Changed: I1 Chapter 11, displayed equations write their numbers with `\qty`. The values are the same.

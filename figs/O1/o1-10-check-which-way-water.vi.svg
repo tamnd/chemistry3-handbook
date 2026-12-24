@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o1-10-check-which-way-water from figs/O1/o1-10-check-which-way-water.py, function check; fig:alk-check-water -->
-<metadata id="m3-figure">{"name": "o1-10-check-which-way-water", "source": "figs/O1/o1-10-check-which-way-water.py", "function": "check", "labels": ["fig:alk-check-water"], "sha256": "1022703e45949e1b985230addb2e17a2320da5db6681bdaefdaa6aeea77d531d", "kind": "drawing", "sidecar": "84c556d506bf2449b4255b0e1eee1e24701382d2e001e4baff7fac96d3869b50", "alt": "Three lines, each with an alkene, an arrow with a question mark and an alcohol: 2-methylpropene to 2-methylpropan-2-ol, 2-methylpropene to 2-methylpropan-1-ol, and (E)-but-2-ene to butan-2-ol."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-check-which-way-water", "source": "figs/O1/o1-10-check-which-way-water.py", "function": "check", "labels": ["fig:alk-check-water"], "sha256": "f3818983daa612e56b95a5f17622c72d5192a7992c9dda15172f44d2423c02d3", "kind": "drawing", "sidecar": "84c556d506bf2449b4255b0e1eee1e24701382d2e001e4baff7fac96d3869b50", "alt": "Three lines, each with an alkene, an arrow with a question mark and an alcohol: 2-methylpropene to 2-methylpropan-2-ol, 2-methylpropene to 2-methylpropan-1-ol, and (E)-but-2-ene to butan-2-ol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

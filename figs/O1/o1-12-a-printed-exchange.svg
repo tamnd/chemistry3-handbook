@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o1-12-a-printed-exchange from figs/O1/o1-12-a-printed-exchange.py, function a_printed_exchange; fig:rad-printed -->
-<metadata id="m3-figure">{"name": "o1-12-a-printed-exchange", "source": "figs/O1/o1-12-a-printed-exchange.py", "function": "a_printed_exchange", "labels": ["fig:rad-printed"], "sha256": "e3d475d0ef6e156ea3e1b14c3d6e4d66237856076aabeabddcfd98689f4142f7", "kind": "drawing", "alt": "Three bars of 100 percent for 2-methylpropane and chlorine. Four pages print 35 percent on an outer carbon and 65 percent on the middle carbon. A lecture gives 64 and 36. The count of nine hydrogens at rate 1 and one at rate 5 gives 64 and 36. The rate for the one tertiary hydrogen is then 16.7, 5.1 and 5.0."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-a-printed-exchange", "source": "figs/O1/o1-12-a-printed-exchange.py", "function": "a_printed_exchange", "labels": ["fig:rad-printed"], "sha256": "370a9a8b27f4cfa43aa3d605955ef17bacc02fc6298c47c90529cd6b784882c5", "kind": "drawing", "alt": "Three bars of 100 percent for 2-methylpropane and chlorine. Four pages print 35 percent on an outer carbon and 65 percent on the middle carbon. A lecture gives 64 and 36. The count of nine hydrogens at rate 1 and one at rate 5 gives 64 and 36. The rate for the one tertiary hydrogen is then 16.7, 5.1 and 5.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

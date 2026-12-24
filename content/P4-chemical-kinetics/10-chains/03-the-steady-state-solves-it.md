@@ -91,7 +91,7 @@ One number was measured with a thermometer and a clock. The other two come from 
 ## How few they are {#sec:whl-how-few}
 
 With $K$ you can now do what nobody in 1907 could do: count the hidden atoms. The tables of heats and entropies give $K$ = $\qty{1.8e-14}{mol/L}$ at 301 °C. (F1 and P2 show how to come from a table to a constant.) In the first series the bromine at the start is 0.0131 mol/L. So
-$$ [\mathrm{Br}] = \sqrt{1.8 \times 10^{-14} \times 0.0131} = \qty{1.5e-8}{mol/L}, $$
+$$ [\mathrm{Br}] = \sqrt{\qty{1.8e-14}{} \times \qty{0.0131}{}} = \qty{1.5e-8}{mol/L}, $$
 about one atom for 860,000 molecules of bromine. And $k_2 = k/K^{1/2}$ is about $\qty{1.0e4}{L/(mol.s)}$. With the hydrogen of the run, 0.0251 mol/L, a bromine atom waits $1/(k_2[\mathrm{H_2}])$ = 4 milliseconds until a meeting succeeds. For its small world this is a long time, with some tens of millions of meetings.
 
 The hydrogen atom that it leaves behind lives about a nanosecond. The same time ratio is the ratio of their numbers, and that is @fig:whl-which-end. All this was hidden in 1907, and @fig:whl-thirteen shows how long it took.

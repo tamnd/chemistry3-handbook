@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.12pt" viewBox="0 0 386.72 257.12">
 <!-- figure o2-05-summary-the-ladder from figs/O2/o2-05-summary-the-ladder.py, function ladder; fig:acy-summary -->
-<metadata id="m3-figure">{"name": "o2-05-summary-the-ladder", "source": "figs/O2/o2-05-summary-the-ladder.py", "function": "ladder", "labels": ["fig:acy-summary"], "sha256": "a9dfacf528d327fc9dac3bb2a3d0b258786002d4d1dc415f3a77a2500bb1ce8e", "kind": "structure", "alt": "A table with six rows, each a little further to the right, like a ladder: acid chloride, anhydride, thioester, ester, amide, carboxylate. Columns: the formula with R, the group that leaves, and the half-life in water of pH 7. Ester has 2 years for ethyl acetate, amide has 3,950 years for acetamide, the other four have the word open."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-summary-the-ladder", "source": "figs/O2/o2-05-summary-the-ladder.py", "function": "ladder", "labels": ["fig:acy-summary"], "sha256": "938765a6dc2b38667c6b63c2325f19ef55ae089eea431645eb7407f032b016fa", "kind": "structure", "alt": "A table with six rows, each a little further to the right, like a ladder: acid chloride, anhydride, thioester, ester, amide, carboxylate. Columns: the formula with R, the group that leaves, and the half-life in water of pH 7. Ester has 2 years for ethyl acetate, amide has 3,950 years for acetamide, the other four have the word open."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
