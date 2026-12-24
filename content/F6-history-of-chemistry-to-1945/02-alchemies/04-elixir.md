@@ -29,7 +29,7 @@ Did nobody notice? People noticed early. A medical book of the third century alr
 >
 > [@zhaoyi]
 
-In the eighteenth century the historian Zhao Yi went through the old dynastic histories. He counted six rulers of the Tang dynasty (618 to 907) who took such a medicine and were harmed by it. A study of the year 2020 says "at least five" died of it. The two numbers do not have the same meaning. Zhao Yi counts those who took it, and of one of the six, Jingzong, he does not say that he died of it. We give both numbers.
+In the eighteenth century the historian Zhao Yi went through the old dynastic histories. He counted six rulers of the Tang dynasty (618 to 907) who took such a medicine. A study of the year 2020 says "at least five" died of it. The two numbers do not have the same meaning. Zhao Yi counts those who took it, and of one of the six, Jingzong, he does not say that he died of it. We give both numbers.
 
 What strikes us in Zhao Yi's report is how much they *knew*.
 

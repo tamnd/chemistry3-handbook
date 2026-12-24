@@ -87,7 +87,7 @@ Al-Khazini gives a list of nine metals. He tells how much water has the same vol
 | iron | 7.74 | 7.88 |
 | tin | 7.32 | 7.29 |
 
-: Densities from the *Book of the Balance of Wisdom*, computed by us from its list of water weights [@khanikoff1860, page 56], and values of today [@robie1995]. The list also has bronze, 8.82.
+: Densities from the *Book of the Balance of Wisdom*, computed by us from its list of water weights [@khanikoff1860, page 56], and values of today [@robie1995]. The list also has bronze, 8.82. The translator computed the weights of iron and tin back from later tables of the same book.
 
 The largest gap in the table is that of copper, three percent. Perhaps his copper was not pure, or it had small holes inside. For gold the gap is a little more than one percent. This is good enough to find ten percent of silver in a coin, because that would change the density by eight percent.
 
@@ -121,7 +121,7 @@ A small bar of 100.0 g looks like gold. In the water it gives 5.18 cm³. What do
 A bar that was cut open, and beside it two boxes with the same density. The atoms of tungsten have less mass than the atoms of gold, but they sit closer together, and so a cube of either metal has the same mass.
 :::
 
-This is no invented story. Bars with holes that were filled with rods of tungsten have been found since the 1980s [@wikipediatungsten2026].
+This is no invented story. Bars of tungsten with a coat of gold have been seen since the 1980s. Other bars were of real gold, with drilled holes and rods of tungsten in them [@wikipediatungsten2026].
 
 So a density is good at saying *no*. It is weak at saying *yes*. Many tests in chemistry are like this, and one uses several of them, one after the other.
 

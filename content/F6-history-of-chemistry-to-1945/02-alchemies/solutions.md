@@ -64,7 +64,7 @@ More than one answer is right here. What counts is the reason.
 
 ::: solution exr:alc-bubble
 1. $V = \frac{\pi}{6}d^3 = \frac{\pi}{6}(0.3\ \text{cm})^3 = 0.014$ cm³.
-2. The bubble takes the place of water. The scale shows $0.560 + 0.014 = 0.574$, so 0.57 g. The density is $5.00/0.57 = 8.8$ g/cm³ in place of 8.9.
+2. The bubble takes the place of water. The scale shows $0.560 + 0.014 = 0.574$, so 0.57 g. The density is $5.00/0.57 = 8.8$ g/cm³ in place of 8.9. (With 0.574 one gets 8.7. The scale has rounded, and this rounding is as large as a part of the effect.)
 3. One step is 0.01 cm³. $d = \sqrt[3]{6 \times 0.01/\pi} = 0.27$ cm, so a little less than 3 mm. A smaller bubble does harm, too, but it hides below the last digit.
 4. For 8.0 g/cm³ the volume is $5.00/8.0 = 0.625$ cm³. The bubble has 0.065 cm³, and its diameter is 5 mm. You would see it, if you looked. It can also be five or six small ones.
 :::
@@ -186,6 +186,6 @@ What would have to be true so that a failed trial says something on *all* ways t
 ::: solution exr:alc-no-proof
 1. "If it were possible, then one of these people would have done it. But nobody did. So it is not possible." The second step is a fact, as far as we know. The first step is weak. It assumes that the trials cover all the ways.
 2. Flying over an ocean, seeing a germ, talking to somebody on the other side of the Earth. And the change of one element into another is itself a good example. Today it is done, with nuclei.
-3. The failures are worth a lot *for what was tried*: fire, acids, mixing. But then we have to know what was tried, with which amounts, and with which test at the end. Of trials that were kept secret we know none of this, and so each new person tried the same thing again.
+3. The failures are worth much *for what was tried*: fire, acids, mixing. But then we have to know what was tried, with which amounts, and with which test at the end. Of trials that were kept secret we know none of this, and so each new person tried the same thing again.
 4. Somebody had to find what makes gold gold, the nucleus, and that fire does not reach it. Then "it does not work" follows from a *reason* and no longer from the number of the failures. This took until the twentieth century.
 :::

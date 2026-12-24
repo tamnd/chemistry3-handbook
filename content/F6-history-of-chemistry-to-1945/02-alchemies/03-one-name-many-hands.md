@@ -104,7 +104,7 @@ People carried them, and people translated them. From Greek into Syriac, the lan
 The roads of the books, much simplified. Each arrow is a change of language. The word *alchemy* took this road itself: Greek or Egyptian, then Arabic *al-kimiya*, then Latin *alchimia*.
 :::
 
-One of the first Latin books on alchemy has a foreword by the translator, Robert. "Your Latin world does not yet know what alchemy is", he writes, and so he decided to translate this book. It has a date, the eleventh of February 1182 [@berthelot1893, pages 68 and 235]. That sounds good. But other books give the year 1144 for a translation by a Robert [@plessnerjabir]. The gap is 38 years, and this is just the gap between two ways in which people in Spain counted the years. Even a date with a day and a month needs a historian.
+One of the first Latin books on alchemy has a foreword by the translator, Robert. "Your Latin world does not yet know what alchemy is", he writes, and so he decided to translate this book. It has a date, the eleventh of February 1182 [@berthelot1893, pages 68 and 235]. That sounds good. But a reference book of today gives the year 1144 for a translation by a Robert [@worlderasjabir]. The gap is 38 years, and this is just the gap between two ways in which people in Spain counted the years. Even a date with a day and a month needs a historian.
 
 At each border something got lost, and something was added. A Greek word that nobody understood was simply written in Arabic letters. A joke became a rule. A copyist put in a remark, and the next one took it for a part of the text.
 

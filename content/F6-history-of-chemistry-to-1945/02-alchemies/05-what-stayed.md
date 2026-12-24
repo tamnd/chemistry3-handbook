@@ -4,7 +4,7 @@ title: What Stayed
 
 ## A cellar in the sea {#sec:alc-cellar}
 
-In 1576 the king of Denmark gave an island to the astronomer Tycho Brahe. Brahe built a house on it that was a palace and an observatory at once. If a guest went down the stairs next to the wine cellar, he came into a large vault. There stood sixteen furnaces. A visitor of the year 1589 speaks of "many unusual furnaces and apparatus, various large flasks", all bought for a lot of money. Some of the copper tubes went out through a window and came in again through another, so that the cold air of the sea could cool them [@tycho2024].
+In 1576 the king of Denmark gave an island to the astronomer Tycho Brahe. Brahe built a house on it that was a palace and an observatory at once. If a guest went down the stairs next to the wine cellar, he came into a large vault. There stood sixteen furnaces. A visitor of the year 1589 speaks of "many unusual furnaces and apparatus, various large flasks", all bought for much money. Some of the copper tubes went out through a window and came in again through another, so that the cold air of the sea could cool them [@tycho2024].
 
 After Brahe's death the house was pulled down. In 2024 chemists published what they had found on five shards from its garden, four of glass and one of clay. They measured which elements are more common on the surface of a shard than inside it. Nine elements were. Four of them, copper, antimony, gold and mercury, belong to medicines that Brahe is known to have made. Among the other five is tungsten, of all things. Nobody in his time had a name for it [@tycho2024]. Mercury and antimony are poisons, and @rem:alc-no-medicine holds for this cellar too.
 
@@ -50,7 +50,7 @@ Not only learned people had to do with alchemy. In the fifth year of King Henry 
 
 Why does one forbid something that is impossible? From the point of view of the king there are two cases. If it is a fraud, false money comes into the country. If it is *not* a fraud, it is even worse: then anybody can make money, and the money of the king is worth nothing. The law makes sense in both cases. So it does not prove that the parliament believed in the art.
 
-The law stood for 285 years. In 1689 it was taken back, with a reason. People had learned a lot about melting and refining ores, says the new act, but they "dare not exercise their said Skill within this Realme for feare" of the old law, and they do it abroad. From now on they may work at home. The gold and silver that they get has to go to the mint in the Tower of London, and it is paid for at its full value [@statutes1689].
+The law stood for 285 years. In 1689 it was taken back, with a reason. People had learned much about melting and refining ores, says the new act, but they "dare not exercise their said Skill within this Realme for feare" of the old law, and they do it abroad. From now on they may work at home. The gold and silver that they get has to go to the mint in the Tower of London, and it is paid for at its full value [@statutes1689].
 
 See what has happened to the word. In 1404 it is about people who want to make gold *from something else*. In 1689 it is about people who get gold *out of ore*. The furnaces are the same.
 

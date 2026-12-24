@@ -48,7 +48,7 @@ You need about 20 minutes, by yourself or with a friend.
 
 *The dream.* Zosimos himself says that he slept. And as soon as he wakes up, he asks himself whether the dream was about his waters (@sec:alc-day). So the first person who tried a key on this door was the dreamer. He took the key of the workshop. But a dream that is told to teach something may never have been dreamed at all.
 
-Which one is right? Most readers find that each key opens at least four of the six lines. We did, too. This is why the question is still in doubt: a riddle that fits three keys does not say which of them is the right one. You know this from the ring with the density 15.0. *One result, several causes.* For the ring we had a second test, the colour. For the text the second test would be a sentence in which Zosimos says plainly what he means. Historians look for such sentences in his other works, and the study of 2021 did just this.
+Which one is right? The writer of this chapter counted that each key opens at least four of the six lines. That is one count, and yours may be another. This is why the question is still in doubt: a riddle that fits three keys does not say which of them is the right one. You know this from the ring with the density 15.0. *One result, several causes.* For the ring we had a second test, the colour. For the text the second test would be a sentence in which Zosimos says plainly what he means. Historians look for such sentences in his other works, and the study of 2021 did just this.
 
 Perhaps the question is also too short, once more. We ask "metal *or* soul?". You saw in @sec:alc-four-kinds that he put no wall between the boxes.
 
