@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b1-07-same-ends-lower-hill from figs/B1/b1-07-same-ends-lower-hill.py, function draw; fig:enz-same-ends, fig:enz-slide -->
-<metadata id="m3-figure">{"name": "b1-07-same-ends-lower-hill", "source": "figs/B1/b1-07-same-ends-lower-hill.py", "function": "draw", "labels": ["fig:enz-same-ends", "fig:enz-slide"], "sha256": "637e67b8d012277e9b23a5c417524643cb81654d9ab77ff0d05bfde7c9304bbd", "kind": "graph", "alt": "Energy against the way of the reaction. Both curves begin at the same height S and end at the same lower height P. The grey curve without an enzyme goes over a high top. The green curve with the enzyme goes through a small valley ES and over a lower top. At the left and at the right an arrow of the same length shows by how much the climb is shorter."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-same-ends-lower-hill", "source": "figs/B1/b1-07-same-ends-lower-hill.py", "function": "draw", "labels": ["fig:enz-same-ends", "fig:enz-slide"], "sha256": "0a604489056a1b209fe0e9c07c3f9a871cac248947b3a28b7ccbe14244a1e961", "kind": "graph", "alt": "Energy against the way of the reaction. Both curves begin at the same height S and end at the same lower height P. The grey curve without an enzyme goes over a high top. The green curve with the enzyme goes through a small valley ES and over a lower top. At the left and at the right an arrow of the same length shows by how much the climb is shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,22 +181,22 @@
 <use xlink:href="#glyph-0-8" x="205.319" y="18.624"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-0" x="156.005" y="102.419"/>
-<use xlink:href="#glyph-0-10" x="162.698" y="102.419"/>
-<use xlink:href="#glyph-0-5" x="165.127" y="102.419"/>
-<use xlink:href="#glyph-0-6" x="167.958" y="102.419"/>
+<use xlink:href="#glyph-0-0" x="166.826" y="114.6"/>
+<use xlink:href="#glyph-0-10" x="173.52" y="114.6"/>
+<use xlink:href="#glyph-0-5" x="175.948" y="114.6"/>
+<use xlink:href="#glyph-0-6" x="178.779" y="114.6"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-5" x="175.019" y="102.419"/>
-<use xlink:href="#glyph-0-6" x="177.85" y="102.419"/>
-<use xlink:href="#glyph-0-7" x="182.671" y="102.419"/>
+<use xlink:href="#glyph-0-5" x="185.84" y="114.6"/>
+<use xlink:href="#glyph-0-6" x="188.671" y="114.6"/>
+<use xlink:href="#glyph-0-7" x="193.492" y="114.6"/>
 </g>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-7" x="188.916" y="102.419"/>
-<use xlink:href="#glyph-0-11" x="192.921" y="102.419"/>
-<use xlink:href="#glyph-0-19" x="197.778" y="102.419"/>
-<use xlink:href="#glyph-0-2" x="201.577" y="102.419"/>
-<use xlink:href="#glyph-0-18" x="206.192" y="102.419"/>
-<use xlink:href="#glyph-0-7" x="213.27" y="102.419"/>
+<use xlink:href="#glyph-0-7" x="199.737" y="114.6"/>
+<use xlink:href="#glyph-0-11" x="203.743" y="114.6"/>
+<use xlink:href="#glyph-0-19" x="208.599" y="114.6"/>
+<use xlink:href="#glyph-0-2" x="212.398" y="114.6"/>
+<use xlink:href="#glyph-0-18" x="217.013" y="114.6"/>
+<use xlink:href="#glyph-0-7" x="224.091" y="114.6"/>
 </g>
 </svg>

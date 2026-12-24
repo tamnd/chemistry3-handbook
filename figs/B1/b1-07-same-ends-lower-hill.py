@@ -33,4 +33,4 @@ def draw(c):
     c.text((1.95, (high + low) / 2), STRUT + "shorter", pos="right", color="accent", gap=3)
     c.text((11.65, (high + low) / 2), STRUT + "by the same", pos="left", color="accent", gap=3)
     c.text((7.05, high + 0.02), STRUT + "in water", pos="above", color=GREY, gap=3)
-    c.text((7.45, low - 0.75), STRUT + "with the enzyme", pos="below", color=RIGHT, gap=3)
+    c.text((7.2, low - 0.75), STRUT + "with the enzyme", pos="below", color=RIGHT, gap=3)
