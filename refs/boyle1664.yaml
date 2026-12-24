@@ -1,0 +1,12 @@
+key: boyle1664
+type: book
+authors: [Robert Boyle]
+title: "Experiments and Considerations Touching Colours"
+publisher: "Printed for Henry Herringman, London"
+year: 1664
+url: https://www.gutenberg.org/ebooks/14504
+accessed: 2026-12-24
+open: true
+note: "Read in part, as the typed text of Project Gutenberg, which has no page numbers. So we cite by the number of the experiment. We did not see a picture of the printed pages."
+uses:
+  F6/03: "The syrup of violets with acids and with alkalis, Experiments XX, XXI and XL, and the spirit of oak that was two liquids."

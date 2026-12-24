@@ -487,7 +487,7 @@
     vi: tác nhân cơ kim
   forms:
     en: [organometallic reagents]
-  home: O2/04-carbon-and-hydride
+  home: O2/04-carbon-and-hydride/01-a-carbon-that-is-rich
   prerequisites: [carbonyl-group]
 - id: ylide
   term:
@@ -495,7 +495,7 @@
     vi: ylide
   forms:
     en: [ylides]
-  home: O2/04-carbon-and-hydride
+  home: O2/04-carbon-and-hydride/05-an-oxygen-for-a-carbon
   prerequisites: [formal-charge]
 - id: tetrahedral-intermediate
   term:
@@ -547,7 +547,7 @@
     vi: phản ứng aldol
   forms:
     en: [aldol reactions]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/01-the-aldol-atom-by-atom
   prerequisites: [enolate]
 - id: claisen-condensation
   term:
@@ -555,7 +555,7 @@
     vi: phản ứng ngưng tụ Claisen
   forms:
     en: [Claisen condensations]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/04-the-claisen-and-its-last-step
   prerequisites: [enolate, acyl-substitution]
 - id: decarboxylation
   term:
@@ -563,7 +563,7 @@
     vi: phản ứng decarboxyl hoá
   forms:
     en: [decarboxylations]
-  home: O2/07-aldol-and-claisen
+  home: O2/07-aldol-and-claisen/05-the-cell-does-both
   prerequisites: [enol]
 - id: conjugate-addition
   term:

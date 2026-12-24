@@ -1,0 +1,11 @@
+key: cod2300557
+type: web
+title: "Crystallography Open Database, entry 2300557: sucrose"
+publisher: Crystallography Open Database
+year: 2015
+url: https://www.crystallography.net/cod/2300557.html
+accessed: 2026-12-24
+open: true
+note: "The space group is P 1 21 1, so the crystal class has one half turn and nothing else. The entry takes the data from Dmitrienko and Bushmarinov, Journal of Applied Crystallography 48, 2015."
+uses:
+  F7/03: "The crystal class of table sugar."

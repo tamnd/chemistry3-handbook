@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-06-lab-dice-seats from figs/B1/b1-06-lab-dice-seats.py, function f; fig:hbn-lab-coins -->
-<metadata id="m3-figure">{"name": "b1-06-lab-dice-seats", "source": "figs/B1/b1-06-lab-dice-seats.py", "function": "f", "labels": ["fig:hbn-lab-coins"], "sha256": "7904d244b5b0e0bba78830f8972e00a600f5eb199874ddd2a6b0c3759c222b8f", "kind": "graph", "alt": "Two graphs of the share of heads against the pressure, at half, one and two times the half pressure. Left, each coin by itself: three points near a curve through 0.33, 0.50 and 0.67. Right, all four together: three points near a steep S curve through 0.06, 0.50 and 0.94. Each point has a short bar."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-lab-dice-seats", "source": "figs/B1/b1-06-lab-dice-seats.py", "function": "f", "labels": ["fig:hbn-lab-coins"], "sha256": "b995ca7b59c14301b3788d51daa71fe60e2815eb01107e6dda91d60d8a7bf8ec", "kind": "graph", "alt": "Two graphs of the share of heads against the pressure, at half, one and two times the half pressure. Left, each coin by itself: three points near a curve through 0.33, 0.50 and 0.67. Right, all four together: three points near a steep S curve through 0.06, 0.50 and 0.94. Each point has a short bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
