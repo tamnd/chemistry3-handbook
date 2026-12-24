@@ -1,0 +1,2 @@
+- Added: F5 Chapter 9, "Equilibrium by Computer", in Vietnamese, with its figures and the words of equilibrium by computer in the glossary.
+- Fixed: descriptions of pictures of this chapter say what the pictures show.

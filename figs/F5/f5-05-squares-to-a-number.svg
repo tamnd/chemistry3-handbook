@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure f5-05-squares-to-a-number from figs/F5/f5-05-walk.py, function squares; fig:cur-squares -->
-<metadata id="m3-figure">{"name": "f5-05-squares-to-a-number", "source": "figs/F5/f5-05-walk.py", "function": "squares", "labels": ["fig:cur-squares"], "sha256": "145171ce3cd2b32117a30522ec44f804d4a6860d3ec8274e911440bfe99db70b", "kind": "graph", "alt": "Four invented points at 1, 0.6, 0.4 and 0.2 and the curve for k 0.3, which runs above the last three. From each of these a square hangs between the point and the curve, with sides of 0.141, 0.149 and 0.207. An arrow leads to the sum of the areas, S 0.0846."}</metadata>
+<metadata id="m3-figure">{"name": "f5-05-squares-to-a-number", "source": "figs/F5/f5-05-walk.py", "function": "squares", "labels": ["fig:cur-squares"], "sha256": "3ed0c26ea5ff2de4b171a60adbf85a767bd6aaef637d82a29abdc7bf5ac6bf41", "kind": "graph", "alt": "Four invented points at 1, 0.6, 0.4 and 0.2 and the curve for k 0.3, which runs above the last three. From each of these a square hangs between the point and the curve, with sides of 0.141, 0.149 and 0.207. An arrow leads to the sum of the areas, S 0.0846."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

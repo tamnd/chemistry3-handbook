@@ -47,7 +47,7 @@ say:
     vi: "Không kim loại nào được giữ đủ chặt. Ở pH này không có vách đứng."
   hydroxide:
     en: "Zinc falls out as its hydroxide in this water. A laboratory adds ammonia, or it stays at a lower pH."
-    vi: "Kẽm kết tủa thành hydroxide trong nước này. Phòng thí nghiệm thêm amoniac, hoặc dùng pH thấp hơn."
+    vi: "Kẽm kết tủa thành hydroxide trong nước này. Phòng thí nghiệm thêm ammonia, hoặc dùng pH thấp hơn."
 # By another way: the share of each of the seven forms of EDTA from the constants multiplied out, with 50 digits; the words by the
 # rules of the chapter, by hand.
 checks:

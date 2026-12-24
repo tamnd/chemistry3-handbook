@@ -1,0 +1,14 @@
+key: trcek2018
+type: chapter
+authors: [Tatjana Trcek, Samir Rahman, Daniel Zenklusen]
+title: "Measuring mRNA Decay in Budding Yeast Using Single Molecule FISH"
+booktitle: "mRNA Decay (Methods in Molecular Biology 1720)"
+pages: "35-54"
+year: 2018
+doi: 10.1007/978-1-4939-7540-2_4
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10773531/
+accessed: 2026-12-24
+open: true
+note: "We read the author's copy at PMC."
+uses:
+  F5/10: "The message of the gene MDN1 of yeast: 4.65 ± 1.2 finished copies in a cell, and a half-life of 13.5 minutes by this method and 26 minutes by an older one."

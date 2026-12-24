@@ -9,30 +9,30 @@ inputs:
     start: 1.5
 readout:
   - key: forward
-    label: {en: "Factor of a forward step", vi: "Hệ số của một bước tiến"}
+    label: {en: "Factor of a forward step", vi: "Thừa số của một bước tiến"}
     unit: ""
     digits: 2
   - key: backward
-    label: {en: "Factor of a backward step", vi: "Hệ số của một bước lùi"}
+    label: {en: "Factor of a backward step", vi: "Thừa số của một bước lùi"}
     unit: ""
     digits: 2
   - key: truth
-    label: {en: "True factor", vi: "Hệ số đúng"}
+    label: {en: "True factor", vi: "Thừa số đúng"}
     unit: ""
     digits: 2
 say:
   calm:
     en: "Both walks come down without a swing. Make the step longer."
-    vi: "Cả hai cách đều đi xuống êm. Hãy tăng độ dài bước."
+    vi: "Cả hai cách đều đi xuống êm ả. Hãy cho bước dài thêm."
   swing:
     en: "The forward walk jumps over zero in each step, and the jumps get smaller."
-    vi: "Bước tiến nhảy qua số không mỗi lần, và các bước nhảy nhỏ dần."
+    vi: "Mỗi bước tiến nhảy qua đường không, và các cú nhảy nhỏ dần."
   edge:
     en: "The forward walk jumps between 1 and minus 1 for ever."
-    vi: "Bước tiến nhảy mãi giữa 1 và âm 1."
+    vi: "Các bước tiến nhảy mãi giữa 1 và trừ 1."
   burst:
     en: "Each forward jump is larger than the one before. The backward walk stays calm."
-    vi: "Mỗi bước tiến lớn hơn bước trước. Bước lùi vẫn êm."
+    vi: "Mỗi cú nhảy của bước tiến lớn hơn cú trước. Bước lùi vẫn êm ả."
 # By hand: the forward factor is 1 - x and the backward factor is 1/(1 + x).
 checks:
   - in: {product: 0.5}

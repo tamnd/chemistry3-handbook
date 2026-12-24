@@ -19,7 +19,7 @@ readout:
     unit: "g"
     digits: 2
   - key: gas
-    label: {en: "Carbon dioxide with enough acid", vi: "Carbon dioxide khi đủ axit"}
+    label: {en: "Carbon dioxide with enough acid", vi: "Carbon dioxide khi đủ acid"}
     unit: "g"
     digits: 2
 say:

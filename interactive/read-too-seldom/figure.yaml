@@ -1,0 +1,57 @@
+# F5, chapter 7. A wave of 9 turns in a second, read so many times in a second, looks like 9 minus a whole number of rates.
+# The still picture is figs/F5/f5-07-length.py.
+inputs:
+  - key: rate
+    label: {en: "Readings in a second", vi: "Số lần đọc trong một giây"}
+    min: 4
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: half
+    label: {en: "Half the rate", vi: "Một nửa tần số đọc"}
+    unit: "Hz"
+    digits: 1
+  - key: seen
+    label: {en: "Turns in a second that you see", vi: "Số vòng trong một giây mà bạn thấy"}
+    unit: "Hz"
+    digits: 0
+say:
+  still:
+    en: "Each reading catches the wave at the same place of its turn. It seems to stand still."
+    vi: "Mỗi lần đọc bắt gặp sóng ở cùng một chỗ của vòng. Sóng như đứng yên."
+  edge:
+    en: "Half the rate falls on the wave, or on its false copy. All readings catch a zero, and the wave is lost."
+    vi: "Một nửa tần số đọc rơi đúng vào sóng, hoặc vào bản sao giả của nó. Mọi lần đọc đều gặp số không, và sóng bị mất."
+  back:
+    en: "Too few readings. In place of 9 turns forwards you see {seen} backwards."
+    vi: "Quá ít lần đọc. Bạn thấy {seen} vòng trong một giây, và chúng quay ngược."
+  slow:
+    en: "Too few readings. In place of 9 turns you see {seen}."
+    vi: "Quá ít lần đọc. Bạn thấy {seen} vòng trong một giây thay vì 9."
+  right:
+    en: "More than two readings for each turn. The wave stands at its true place."
+    vi: "Hơn hai lần đọc cho mỗi vòng. Sóng đứng đúng chỗ của nó."
+checks:
+  - in: {rate: 4}
+    out: {half: 2.0, seen: 1, say: slow}
+  - in: {rate: 5}
+    out: {half: 2.5, seen: 1, say: back}
+  - in: {rate: 6}
+    out: {half: 3.0, seen: 0, say: edge}
+  - in: {rate: 7}
+    out: {half: 3.5, seen: 2, say: slow}
+  - in: {rate: 9}
+    out: {half: 4.5, seen: 0, say: still}
+  - in: {rate: 10}
+    out: {half: 5.0, seen: 1, say: back}
+  - in: {rate: 12}
+    out: {half: 6.0, seen: 3, say: back}
+  - in: {rate: 17}
+    out: {half: 8.5, seen: 8, say: back}
+  - in: {rate: 18}
+    out: {half: 9.0, seen: 0, say: edge}
+  - in: {rate: 19}
+    out: {half: 9.5, seen: 9, say: right}
+  - in: {rate: 40}
+    out: {half: 20.0, seen: 9, say: right}

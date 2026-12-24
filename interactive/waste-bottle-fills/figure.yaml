@@ -8,7 +8,7 @@ inputs:
     step: 1
     start: 24
   - key: each
-    label: {en: "Acetone for each student (mL)", vi: "Axeton cho mỗi sinh viên (mL)"}
+    label: {en: "Acetone for each student (mL)", vi: "Acetone cho mỗi sinh viên (mL)"}
     min: 5
     max: 50
     step: 5
@@ -32,16 +32,16 @@ readout:
 say:
   none:
     en: "Not even one day fits under the line. This class needs a larger bottle, or a smaller rinse."
-    vi: "Chưa đủ chỗ cho một ngày. Lớp này cần chai lớn hơn, hoặc tráng với ít axeton hơn."
+    vi: "Chưa đủ chỗ cho một ngày. Lớp này cần chai lớn hơn, hoặc tráng với ít acetone hơn."
   week:
     en: "The bottle is full before the week is over. Who fetches it, and on which day?"
     vi: "Chai đầy trước khi hết tuần. Ai sẽ đến lấy, và vào ngày nào?"
   fair:
     en: "The bottle lasts for one week or more. Halve the rinse and look at the days."
-    vi: "Chai dùng được một tuần hoặc hơn. Hãy giảm một nửa lượng axeton rồi xem số ngày."
+    vi: "Chai dùng được một tuần hoặc hơn. Hãy giảm một nửa lượng acetone rồi xem số ngày."
   long:
     en: "Three weeks of lessons or more. Small rinses do this, and nobody had to sort anything."
-    vi: "Ba tuần học hoặc hơn. Đó là nhờ tráng với ít axeton, và không ai phải phân loại thêm gì."
+    vi: "Ba tuần học hoặc hơn. Đó là nhờ tráng với ít acetone, và không ai phải phân loại thêm gì."
 # By hand: 24 x 20 mL = 0.48 L and 4 L/0.48 L = 8.3; with 10 mL 0.24 L and 16.7; 60 x 50 mL = 3 L does not fit under 0.8 L;
 # 40 x 25 mL = 1 L fits exactly four times under 4 L.
 checks:

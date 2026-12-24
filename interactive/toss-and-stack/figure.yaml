@@ -29,16 +29,16 @@ readout:
 say:
   ten:
     en: "Ten molecules. Change the run number: the bars jump, and often one of them is empty."
-    vi: "Mười phân tử. Hãy đổi số lần chạy: các vạch nhảy lên xuống, và nhiều khi có một vạch trống."
+    vi: "Mười phân tử. Hãy đổi số lần chạy: các cột nhảy lên xuống, và nhiều khi có một cột trống."
   hundred:
     en: "A hundred molecules. The order of the bars is right in most runs, and the heights still miss the rings by several percent."
-    vi: "Một trăm phân tử. Ở hầu hết các lần chạy, thứ tự của các vạch đã đúng, nhưng chiều cao vẫn lệch khỏi vòng tròn vài phần trăm."
+    vi: "Một trăm phân tử. Ở hầu hết các lần chạy, thứ tự của các cột đã đúng, nhưng chiều cao vẫn lệch khỏi vòng tròn vài phần trăm."
   thousand:
     en: "A thousand molecules. The bars miss the rings by about 1 or 2 percent."
-    vi: "Một nghìn phân tử. Các vạch lệch khỏi vòng tròn khoảng 1 hoặc 2 phần trăm."
+    vi: "Một nghìn phân tử. Các cột lệch khỏi vòng tròn khoảng 1 hoặc 2 phần trăm."
   many:
     en: "Ten thousand molecules. The bars reach the rings within about half a percent, in run after run."
-    vi: "Mười nghìn phân tử. Các vạch tới sát vòng tròn, chỉ lệch khoảng nửa phần trăm, hết lần chạy này đến lần chạy khác."
+    vi: "Mười nghìn phân tử. Các cột tới sát vòng tròn, chỉ lệch khoảng nửa phần trăm, hết lần chạy này đến lần chạy khác."
 checks:
   - in: {stage: 1, run: 1}
     out: {light: 80, mixed: 20, heavy: 0, say: ten}

@@ -184,7 +184,7 @@ def battery(c):
 
 @figure("i1-05-brine-and-rock", size=(0.9 * FULL, 3.3), kind="photograph",
         alt="A picture from a satellite. In a brown desert lie three groups of ponds with straight edges, white, pale blue, green and "
-            "yellow. A bar shows five kilometres.")
+            "yellow. A bar shows ten kilometres.")
 def brine(c):
     page(c, 0.9 * FULL, 3.3)
     p = photo.show(c, photo.read("photos/atacama-lithium-ponds"), width=9.0, at=(0.05, 8.2), credit=False)

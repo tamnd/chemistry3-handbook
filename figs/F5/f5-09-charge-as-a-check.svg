@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure f5-09-charge-as-a-check from figs/F5/f5-09-totals.py, function charge; fig:eqc-charge-check -->
-<metadata id="m3-figure">{"name": "f5-09-charge-as-a-check", "source": "figs/F5/f5-09-totals.py", "function": "charge", "labels": ["fig:eqc-charge-check"], "sha256": "cd28957fdf536739665f1d2d232c62d794f70ee3c6c92b511fba8cdf8df56a53", "kind": "graph", "alt": "Two pairs of bars. For the whole recipe the plus charges and the minus charges are both 4.4 mmol/L. For the recipe without the ammonium the plus charges end 0.2 mmol/L lower than the minus charges, and the gap is marked."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-charge-as-a-check", "source": "figs/F5/f5-09-totals.py", "function": "charge", "labels": ["fig:eqc-charge-check"], "sha256": "21e717199143dd72274e35ce0fe2190dbe787122984e61dba81bda8599adf150", "kind": "graph", "alt": "Two pairs of bars. For the whole recipe the plus charges and the minus charges are both 3.98 mmol/L. Without the ammonium the plus charges are only 3.78 mmol/L, and the gap of 0.2 is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure f5-09-lab-buffer-table from figs/F5/f5-09-doubt.py, function buffers; fig:eqc-lab-table -->
-<metadata id="m3-figure">{"name": "f5-09-lab-buffer-table", "source": "figs/F5/f5-09-doubt.py", "function": "buffers", "labels": ["fig:eqc-lab-table"], "sha256": "ba4ab7a84623d198976107841076085554ce76536e9ef536064c951ce57d5bf2", "kind": "graph", "alt": "Four buffers on one axis of pH from 6.6 to 7.3. For A1, with ionic strength 0.45, the measured pH is 6.634, with salt it is computed as 6.794 and without as 7.201. For A5 6.793, 6.844 and 7.201. For A11 6.854, 6.887 and 7.199. For A16, the thinnest, 7.003, 7.016 and 7.199."}</metadata>
+<metadata id="m3-figure">{"name": "f5-09-lab-buffer-table", "source": "figs/F5/f5-09-doubt.py", "function": "buffers", "labels": ["fig:eqc-lab-table"], "sha256": "c423116fe1f88db85e07c313fde2ca699c1a626d3227f8811fff5d32d7ceeed0", "kind": "graph", "alt": "Four buffers on one axis of pH from 6.6 to 7.3. For A1, with ionic strength 0.45, the measured pH is 6.634, with salt it is computed as 6.794 and without as 7.201. For A5 6.793, 6.844 and 7.201. For A11 6.854, 6.887 and 7.199. For A16, the thinnest, 7.003, 7.016 and 7.199."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

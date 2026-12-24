@@ -56,7 +56,7 @@ chbFigure("ray-bends", (function () {
         pts.map(function (p) { return t.f2(p[0]) + "," + t.f2(p[1]); }).join(" ") + '"/>');
       out.push('<circle r="4.5" ' + ink("fill", GLOW) + ' cx="' + t.f2(x) + '" cy="' + t.f2(Y - k * (x - mid)) + '"/>');
       var vi = t.lang === "vi";
-      out.push(text("lab", 30, Y + 44, vi ? "catôt" : "cathode"));
+      out.push(text("lab", 30, Y + 44, vi ? "cathode" : "cathode"));
       if (v.b > 0) out.push(text("lab", mid, Y + 62, vi ? "cuộn dây" : "coils"));
       return out.join("");
     },

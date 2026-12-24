@@ -1,8 +1,8 @@
 /* S13, chapter 11: one halogen in water and one salt of a halogen, before and after. */
 chbFigure("displacement-chooser", (function () {
   var W = 400, H = 230, SYM = ["Cl", "Br", "I"], WATER = ["#ECFCCB", "#FDBA74", "#B45309"], CLEAR = "#EFF6FF", BALL = ["#BBF7D0", "#FDBA74", "#D8B4FE"];
-  var NAME = { en: ["chlorine water", "bromine water", "iodine water"], vi: ["nước chlor", "nước brom", "nước iod"] };
-  var SALT = { en: ["sodium chloride", "sodium bromide", "sodium iodide"], vi: ["natri chloride", "natri bromide", "natri iodide"] };
+  var NAME = { en: ["chlorine water", "bromine water", "iodine water"], vi: ["nước chlorine", "nước bromine", "nước iodine"] };
+  var SALT = { en: ["sodium chloride", "sodium bromide", "sodium iodide"], vi: ["sodium chloride", "sodium bromide", "sodium iodide"] };
 
   function text(c, x, y, s, anchor, extra) {
     return '<text class="' + c + '" x="' + x + '" y="' + y + '" text-anchor="' + (anchor || "middle") + '"' + (extra || "") + ">" + s + "</text>";
@@ -32,7 +32,7 @@ chbFigure("displacement-chooser", (function () {
         var free = Math.max(a, b), bound = Math.min(a, b);
         out.push(text("lab", 325, 26, lang === "vi" ? "sau đó" : "afterwards"), glass(325, WATER[free]), ions(325, 150, bound), pair(325, 184, free));
       }
-      out.push(text("num", 122, 214, lang === "vi" ? "Ion natri không được vẽ." : "The sodium ions are not drawn."));
+      out.push(text("num", 122, 214, lang === "vi" ? "Ion sodium không được vẽ." : "The sodium ions are not drawn."));
       return out.join("");
     },
   };
