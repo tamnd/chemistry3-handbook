@@ -5,7 +5,7 @@ title: Summary
 @fig:ups-summary has the chapter in four pictures. Tell the story from left to right, with one number for each picture.
 
 ::: figure fig:ups-summary {fig=p6-12-summary-wobble-and-work width=1}
-What a wobble tells: a number of grains, a heat capacity, the pull of a chain, and a free energy.
+What a wobble tells: the number of grains, a heat capacity, the pull of a chain, and a free energy.
 :::
 
 - *A count.* Things that come and go by chance wobble by the root of their mean (@law:ups-count). Less means order, more means groups. With $m$ looks the variance itself strays by $\sqrt{2/m}$.
