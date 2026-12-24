@@ -1,0 +1,61 @@
+# O2, chapter 6. Three bases and four C-H acids: a closed list of 12 pairs, with no name of a product. Ethoxide and the amide base stand at equal
+# amounts with the acid. Hydroxide stands in water, with 0.1 mol/L of it at rest, as in the equation of Section 6.3. The still picture is
+# figs/O2/o2-06-enolate-base-chooser.py.
+inputs:
+  - key: base
+    label: {en: "Base: 1 hydroxide in water, 2 ethoxide, 3 a large amide base", vi: "Base: 1 hydroxide trong nước, 2 ethoxide, 3 một base amide lớn"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: acid
+    label: {en: "C−H acid: 1 pentane-2,4-dione, 2 ethanal, 3 acetone, 4 ethyl acetate", vi: "Acid C−H: 1 pentane-2,4-dione, 2 ethanal, 3 acetone, 4 ethyl acetate"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+readout:
+  - key: power
+    label: {en: "Number of the base minus number of the C−H acid", vi: "Chỉ số của base trừ chỉ số của acid C−H"}
+    digits: 2
+  - key: share
+    label: {en: "Share of enolate", vi: "Tỉ lệ enolate"}
+    unit: "%"
+    digits: 4
+say:
+  all:
+    en: "The proton goes far down. Nearly all of the C−H acid is an enolate."
+    vi: "Proton đi xuống rất xa. Gần như toàn bộ acid C−H đã thành enolate."
+  part:
+    en: "The two numbers are near each other. Both forms are there in amounts that you can see."
+    vi: "Hai chỉ số gần nhau. Cả hai dạng đều có mặt với lượng thấy được."
+  trace:
+    en: "The proton would have to go up. Only a trace is an enolate, and it is made again when something catches it."
+    vi: "Proton phải đi lên. Chỉ có một lượng vết enolate, và nó được tạo lại mỗi khi có chất bắt lấy nó."
+# The number of the base minus the number of the acid, and the share: for ethoxide and the amide base r = 10^(difference / 2), for hydroxide
+# r = 0.1 * 10^difference, and the share r / (1 + r). A second program computed all twelve pairs.
+checks:
+  - in: {base: 1, acid: 1}
+    out: {power: 5.05, share: 99.99108828487611, say: all}
+  - in: {base: 1, acid: 2}
+    out: {power: -2.7, share: 0.019948642872153068, say: trace}
+  - in: {base: 1, acid: 3}
+    out: {power: -5.3, share: 5.0118698243875313e-05, say: trace}
+  - in: {base: 1, acid: 4}
+    out: {power: -11.6, share: 2.5118864315089303e-11, say: trace}
+  - in: {base: 2, acid: 1}
+    out: {power: 6.95, share: 99.96651467251165, say: all}
+  - in: {base: 2, acid: 2}
+    out: {power: -0.8, share: 28.474724895080165, say: part}
+  - in: {base: 2, acid: 3}
+    out: {power: -3.4, share: 1.9562303872579507, say: trace}
+  - in: {base: 2, acid: 4}
+    out: {power: -9.7, share: 0.0014125175922814364, say: trace}
+  - in: {base: 3, acid: 1}
+    out: {power: 27.05, share: 99.99999999999703, say: all}
+  - in: {base: 3, acid: 2}
+    out: {power: 19.3, share: 99.9999999776128, say: all}
+  - in: {base: 3, acid: 3}
+    out: {power: 16.7, share: 99.9999995533164, say: all}
+  - in: {base: 3, acid: 4}
+    out: {power: 10.4, share: 99.99936904663656, say: all}

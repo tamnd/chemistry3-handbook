@@ -1,0 +1,31 @@
+code: P6
+title: Statistical Thermodynamics
+description: >-
+  Thirty squares of paper fall on a table, and each has a mark on one side. You cannot say how one of them will land. For all thirty you can say it, and for the molecules in a cup of air you can say it to ten digits. From these squares the volume builds the bridge between two descriptions of matter that do not mention each other: molecules with their energy levels, and heat with its entropy. The bridge is made of counting. You find the factor that decides how molecules share energy, you put all of it in one sum, and from this sum you compute what a calorimeter measures: the entropy of a gas from its mass, the heat that diamond does not take, and the entropy that ice keeps at the coldest temperature. At the end you compute an equilibrium constant of hydrogen from nothing but its spectra, set it beside a number that was measured in the 1930s, and say which of your agreements is a test and which is not.
+slug: statistical-thermodynamics
+level: undergraduate
+year: 3
+budget: 420                      # the number of the catalogue; the plan counts 694, and Chapters 2 and 5 are built and counted first (docs/plan/volumes/P6.md, Section 2.3)
+prerequisites: [P3, Q1]
+math3: [P1]
+phys3: [T2]
+cas: [69]
+units: SI
+lean_lib: P6
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-why-do-big-numbers-behave
+  - 02-the-boltzmann-factor
+  - 03-one-sum-that-knows-everything
+  - 04-a-gas-from-its-mass
+  - 05-spinning-and-shaking
+  - 06-the-two-hydrogens
+  - 07-equilibrium-from-spectra
+  - 08-solids-that-go-quiet
+  - 09-leftover-entropy
+  - 10-when-molecules-feel-each-other
+  - 11-the-structure-of-a-liquid
+  - 12-ups-and-downs
+  - 13-neighbours-on-a-grid
+  - 14-rates-from-counting

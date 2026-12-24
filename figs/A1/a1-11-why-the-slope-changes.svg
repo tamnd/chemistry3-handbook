@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure a1-11-why-the-slope-changes from figs/A1/a1-11-why-the-slope-changes.py, function slope; fig:cal-why-slope -->
-<metadata id="m3-figure">{"name": "a1-11-why-the-slope-changes", "source": "figs/A1/a1-11-why-the-slope-changes.py", "function": "slope", "labels": ["fig:cal-why-slope"], "sha256": "f118068990a2865b25d6716b78d0fa24dbd3517b48cf52c962947743f741c0c9", "kind": "particles", "alt": "Three boxes. In water twenty yellow dye molecules, all free. In the soup twenty dye molecules and many grey partners in the form of a crescent: sixteen dyes are free and four pale ones lie in a partner. Below, the soup with forty dye molecules: thirty-two are free and eight are held. Four of five are free in both."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-why-the-slope-changes", "source": "figs/A1/a1-11-why-the-slope-changes.py", "function": "slope", "labels": ["fig:cal-why-slope"], "sha256": "5e46451741c30d92de541310ee6cadd96189d7a1295dbfba00497a97c6c55d3a", "kind": "particles", "alt": "Three boxes. In water twenty yellow dye molecules, all free. In the soup twenty dye molecules and many grey partners in the form of a crescent: sixteen dyes are free and four pale ones lie in a partner. Below, the soup with forty dye molecules: thirty-two are free and eight are held. Four of five are free in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

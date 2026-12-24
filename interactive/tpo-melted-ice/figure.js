@@ -1,7 +1,7 @@
 /* F6, chapter 5: pounds of melted ice become heat along a straight line. See figure.yaml. */
 chbFigure("tpo-melted-ice", (function () {
   var W = 460, H = 262, X0 = 44, X1 = 330, Y0 = 212, Y1 = 26, MELT = 0.334, BLUE = "#1D4ED8", FIRE = "#D9480F", COAL = "#6B7280", ICE = "#7FB3D5";
-  var FUEL = [["charcoal", "than củi", COAL, 96.5, 32.762], ["phosphorus", "phốt pho", FIRE, 100, 24.3], ["hydrogen", "hydro", BLUE, 295.59, 141.766]];
+  var FUEL = [["charcoal", "than củi", COAL, 96.5, 32.762], ["phosphorus", "phosphorus", FIRE, 100, 24.3], ["hydrogen", "hydrogen", BLUE, 295.59, 141.766]];
 
   function ink(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }
   function x(u) { return X0 + u / 450 * (X1 - X0); }

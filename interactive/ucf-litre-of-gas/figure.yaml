@@ -1,0 +1,47 @@
+# T1, chapter 2. The room of one mole of a thin gas: V = R T / p with R = 0.08314462618 L bar / (mol K). The cube is drawn to scale against a cube of one litre;
+# the twelve molecules in it are not. The mass is that of 100 m3 of dry air with 28.97 g/mol. The still picture is figs/T1/t1-02-gas-needs-its-weather.py.
+inputs:
+  - key: celsius
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: -50
+    max: 200
+    step: 5
+    start: 25
+  - key: p
+    label: {en: "Pressure, bar", vi: "Áp suất, bar"}
+    min: 1
+    max: 10
+    step: 0.5
+    start: 1
+readout:
+  - key: vm
+    label: {en: "Volume of one mole", vi: "Thể tích của một mol"}
+    unit: "L"
+    digits: 1
+  - key: air
+    label: {en: "Air in 100 m³", vi: "Khối lượng không khí trong 100 m³"}
+    unit: "kg"
+    digits: 0
+say:
+  cold:
+    en: "Cold air is packed closer. The same 100 cubic metres hold more of it."
+    vi: "Không khí lạnh nằm sát nhau hơn. Cùng 100 mét khối ấy chứa nhiều không khí hơn."
+  room:
+    en: "At this pressure and temperature a mole of a thin gas fills about as much as two large buckets. It does not matter which gas it is."
+    vi: "Ở áp suất và nhiệt độ này, một mol khí loãng chiếm chỗ cỡ hai xô lớn. Là khí nào cũng vậy."
+  hot:
+    en: "Heat makes the gas wider. A cubic metre of it now holds fewer molecules."
+    vi: "Nóng lên thì khí nở ra. Một mét khối khí giờ chứa ít phân tử hơn."
+  pressed:
+    en: "Pressure makes the gas smaller. Twice the pressure gives half the volume."
+    vi: "Áp suất làm khí co lại. Áp suất gấp đôi thì thể tích còn một nửa."
+# By hand: 0.0831446 x 298.15 = 24.790 L at 1 bar; 100,000 L / 24.790 L x 28.97 g = 116.9 kg.
+checks:
+  - in: {celsius: 25, p: 1}
+    out: {vm: 24.789570295567, air: 116.86366344631865, say: room}
+  - in: {celsius: 0, p: 1}
+    out: {vm: 22.710954641066998, air: 127.55958724700682, say: cold}
+  - in: {celsius: 100, p: 1}
+    out: {vm: 31.025417259066998, air: 93.37505361522152, say: hot}
+  - in: {celsius: 25, p: 10}
+    out: {vm: 2.4789570295567, air: 1168.6366344631865, say: pressed}

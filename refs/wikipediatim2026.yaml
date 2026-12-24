@@ -1,0 +1,11 @@
+key: wikipediatim2026
+type: web
+title: "Triosephosphate isomerase"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Triosephosphate_isomerase
+accessed: 2026-12-24
+open: true
+note: "The enzyme turns a ketone into an aldehyde through an enol with two OH groups. CC BY-SA 4.0."
+uses:
+  O2/06: "One sentence in the notes."

@@ -49,11 +49,11 @@ Where does @eq:sul-ring-share come from? In balance the constant of @eq:sul-one-
 
 ::: example ex:sul-floor (How much is in chains at 200 °C?)
 The liquid begins to stiffen at 159 °C, or 432 K. With $\Delta H = 16.0$ kJ/mol the entropy of one step is
-$$ \Delta S = \frac{\Delta H}{T_\mathrm{f}} = \frac{16000}{432} = 37.0\ \text{J/(mol K)}. $$
+$$ \Delta S = \frac{\Delta H}{T_\mathrm{f}} = \frac{16000}{432} = \qty{37.0}{}\ \text{J/(mol K)}. $$
 At 200 °C, or 473 K, one step has
 <!-- chb:allow N007 the energies are printed in this block and in the text before it; the volume names no table of its own -->
-$$ \Delta G = 16000 - 473 \times 37.0 = \qty{-1500}{J/mol}, $$
-$$ r = \mathrm{e}^{-1500/(8.314 \times 473)} = \mathrm{e}^{-0.381} = 0.68. $$
+$$ \Delta G = 16000 - 473 \times \qty{37.0}{} = \qty{-1500}{J/mol}, $$
+$$ r = \mathrm{e}^{-1500/(\qty{8.314}{} \times 473)} = \mathrm{e}^{-\qty{0.381}{}} = \qty{0.68}{}. $$
 So 68 percent of the sulfur is still in rings and 32 percent in chains. A third of the liquid as noodles is enough to make it stiff.
 :::
 

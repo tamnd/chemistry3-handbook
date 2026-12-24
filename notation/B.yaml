@@ -129,8 +129,8 @@ symbols:
     local: false
   - latex: 'k_\mathrm{cat}'
     macro: ""
-    meaning: "turnover number: how many molecules one enzyme changes in a second when it is full"
-    concept: turnover-number
+    meaning: "rate constant with the enzyme; Chapter 8 gives it the name turnover number: how many molecules one enzyme changes in a second when it is full"
+    concept: rate-constant
     volume: B1/07-what-an-enzyme-does
     local: false
   - latex: 'r'

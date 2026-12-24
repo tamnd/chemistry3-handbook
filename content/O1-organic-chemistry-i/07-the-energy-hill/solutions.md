@@ -138,7 +138,7 @@ The ratios are 24 and 7.3. The heights differ by 7.2 kJ/mol at 0 °C and by 6.2 
 1. $96/4 = 24$ and $88/12 = 7.33$.
 2. $2.271 \times \ln 24 = 7.2$ and $3.103 \times \ln 7.33 = \qty{6.2}{kJ/mol}$. A height as a Gibbs energy may change with the temperature: it counts how narrow a pass is, and this part grows with $T$.
 3. For two lines of Arrhenius $\ln(\text{ratio}) = \ln(A_1/A_2) + \Delta/RT$. Subtract the two equations:
-$$ \Delta = \frac{R\,(\ln 24 - \ln 7.33)}{1/273.15 - 1/373.15} = \frac{\qty{0.0083145}{} \times 1.186}{\qty{9.81e-4}{}} = \qty{10.0}{kJ/mol}. $$
+$$ \Delta = \frac{R\,(\ln 24 - \ln \qty{7.33}{})}{1/\qty{273.15}{} - 1/\qty{373.15}{}} = \frac{\qty{0.0083145}{} \times \qty{1.186}{}}{\qty{9.81e-4}{}} = \qty{10.0}{kJ/mol}. $$
 Then $A_1/A_2 = 24\,e^{-10.05/2.271} = 0.29$. The lower way is also the narrower one.
 :::
 
@@ -204,7 +204,7 @@ Three days are how many times ten minutes? The ratio of the two times is the rat
 
 ::: solution exr:hil-boiled-egg
 Three days are 4320 minutes, so the reaction would be 432 times slower at 60 °C. Then
-$$ E_\mathrm{a} = \frac{R \ln 432}{1/333.15 - 1/373.15} = \frac{\qty{0.0083145}{} \times 6.068}{\qty{3.217e-4}{}} = \qty{157}{kJ/mol}. $$
+$$ E_\mathrm{a} = \frac{R \ln 432}{1/\qty{333.15}{} - 1/\qty{373.15}{}} = \frac{\qty{0.0083145}{} \times \qty{6.068}{}}{\qty{3.217e-4}{}} = \qty{157}{kJ/mol}. $$
 With 430 kJ/mol the same step from 100 to 60 °C is a factor of $e^{430 \times 3.217 \times 10^{-4}/0.0083145} = 1.7 \times 10^7$, and ten minutes become 320 years.
 
 What went wrong? First, an egg in boiling water is not at 100 °C at once. Most of the ten minutes is the time in which the warmth creeps inside. So they are not the time of a reaction. Second, an egg has more than one protein, and they do not all need the same warmth. What gets firm at 60 °C need not be the ovalbumin. Third, "hard" is a word of the tongue, and the two eggs may not be equally hard. A height from two times is only as good as the claim that both times measure the same thing.

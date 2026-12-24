@@ -29,7 +29,7 @@ The tables give the heat of formation of ammonia as −45.90 kJ/mol [@janaf1998]
 
 ::: example ex:sqz-uncertainty (What the table does not know)
 The system is once more the mixture at 450 °C and 100 atmospheres. How far may its share of ammonia lie from our answer, if $\Delta_\mathrm{f}H^\circ$ of ammonia is uncertain by 0.35 kJ/mol? The equation makes two molecules, so $\Delta G^\circ$ is uncertain by 0.70 kJ/mol. In $K$ this is the factor
-$$ \mathrm{e}^{0.70/6.013} = 1.12. $$
+$$ \mathrm{e}^{\qty{0.70}{}/\qty{6.013}{}} = \qty{1.12}{}. $$
 So $K$ lies between $4.4 \times 10^{-5}$ and $5.5 \times 10^{-5}$. @eq:sqz-root gives 15.5 to 16.9 percent for ideal gases. For real gases it is 16.2 to 17.6 percent.
 
 *Second way.* The share goes with $\sqrt{K}$, so 12 percent in $K$ are 6 percent in $q$. The curve bends and leaves seven tenths of it, 4.2 percent of 16.9, which is 0.7. The band is $16.9 \pm 0.7$.

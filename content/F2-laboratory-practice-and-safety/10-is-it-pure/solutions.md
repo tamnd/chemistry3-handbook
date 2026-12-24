@@ -72,7 +72,7 @@ With the numbers there is more to say. The bought acid is clear at 122.6 °C, so
 :::
 ::: solution exr:mel-three-kelvin
 The fall is $122.4 - 119.4 = 3.0$ K. The straight law gives $x = 3.0/72.3 = 0.041$. For the other one, put $T = 392.55$ K and $T_0 = 395.55$ K into it:
-$$ \ln(1-x) = -\frac{\qty{18000}{J/mol}}{\const[4]{R}}\left(\frac{1}{\qty{392.55}{K}} - \frac{1}{\qty{395.55}{K}}\right) = -0.0418, $$
+$$ \ln(1-x) = -\frac{\qty{18000}{J/mol}}{\const[4]{R}}\left(\frac{1}{\qty{392.55}{K}} - \frac{1}{\qty{395.55}{K}}\right) = -\qty{0.0418}{}, $$
 so $x = 1 - e^{-0.0418} = 0.041$. For such a small share it does not matter which one you use.
 
 The real number can be larger, because the law sees only the strangers in the melt. Sand, or a stranger that sits in the crystal, lowers nothing and is still not benzoic acid. It can hardly be smaller, because no stranger counts for more than one. The exceptions are a stranger that falls apart into two pieces, and a thermometer that reads too low.
@@ -173,7 +173,7 @@ Water 4.9 K, salicylic acid 0.64 K, wax 0.22 K. A stranger that falls apart into
 :::
 ::: solution exr:mel-worst-stranger
 One gram of the stranger is $n = 1/M$ mol, with $M$ in g/mol, and 100 g of benzoic acid are $100/122.1 = 0.819$ mol. If $n$ is small beside this, then
-$$ x \approx \frac{1/M}{0.819} = \frac{1.221}{M}. $$
+$$ x \approx \frac{1/M}{\qty{0.819}{}} = \frac{\qty{1.221}{}}{M}. $$
 Multiply by 72.3 K, and you have the formula. For water $72.3 \times 1.221/18.0 = 4.9$ K. For salicylic acid the same sum gives 0.64 K, and for the wax 0.22 K, if it dissolves in the melt at all.
 
 So one percent of wax moves the number by less than you can read, and one percent of water moves it by five degrees. Water is light, it is in the air and in most solvents, and it cannot be seen between white grains. The wax is seen by the eye and hardly by the thermometer. This is why you trust neither of them by itself. (For water the sum with small $x$ is a little too high: the exact fraction is 0.063, and not 0.068.) A stranger that falls apart into two pieces brings two particles for each molecule, so $x$ is twice as large, and so is the fall.

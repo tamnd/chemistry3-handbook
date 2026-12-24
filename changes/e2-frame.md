@@ -1,0 +1,1 @@
+- Added: the frame of volume E2, Environmental Chemistry (`status: draft`), with 38 new concepts, its signs and quantities, 38 Vietnamese terms that no textbook has confirmed yet, and the shared helpers for its figures: the four boxes of nature with their colours and signs, the arrows of a source and of a sink, and maps of ideas.

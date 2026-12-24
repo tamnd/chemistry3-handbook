@@ -1,0 +1,42 @@
+# I2, chapter 4. Six charges come to a nickel(II) ion. The gap at 205 pm is the measured one of [Ni(H2O)6]2+, 8500 per centimetre; the law of point
+# charges then gives 8500 (205/R)^5: by hand 301 at 400 pm, 1266 at 300 pm and 3151 at 250 pm. One per centimetre is 0.0119627 kJ/mol. The lift of
+# all five levels is that of one electron at the nucleus beside six charges of 1-: 6 x 138935/R = 833612/R kJ/mol with R in pm: 4066 at 205 pm.
+inputs:
+  - key: pm
+    label: {en: "Distance of the six charges, pm", vi: "Khoảng cách của sáu điện tích, pm"}
+    min: 205
+    max: 400
+    step: 5
+    start: 400
+readout:
+  - key: gap
+    label: {en: "Gap, per centimetre", vi: "Độ tách mức, cm⁻¹"}
+    unit: "cm⁻¹"
+    digits: 0
+  - key: kj
+    label: {en: "The same gap", vi: "Cùng độ tách đó"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: lift
+    label: {en: "Lift of all five together", vi: "Mức nâng chung của cả năm mức"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  far:
+    en: "The charges are far away. All five clouds are still nearly equal."
+    vi: "Các điện tích còn ở xa. Năm đám mây vẫn gần như bằng nhau."
+  opens:
+    en: "The gap opens. At half the distance it would be 32 times as large, because it goes with the fifth power."
+    vi: "Độ tách tăng dần. Nếu khoảng cách còn một nửa thì độ tách lớn gấp 32 lần, vì nó tỉ lệ với lũy thừa bậc năm."
+  there:
+    en: "Now the charges stand where water stands round nickel. Look at the two last numbers: the lift is forty times the gap."
+    vi: "Bây giờ các điện tích ở đúng vị trí của nước quanh nickel. Hãy so sánh hai số cuối: mức nâng chung lớn gấp bốn mươi lần độ tách."
+checks:
+  - in: {pm: 400}
+    out: {gap: 301, kj: 3.6, lift: 2084, say: far}
+  - in: {pm: 300}
+    out: {gap: 1266, kj: 15.1, lift: 2779, say: opens}
+  - in: {pm: 250}
+    out: {gap: 3151, kj: 37.7, lift: 3334, say: opens}
+  - in: {pm: 205}
+    out: {gap: 8500, kj: 101.7, lift: 4066, say: there}

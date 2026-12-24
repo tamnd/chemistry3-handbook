@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-1. A book of \qty{2.0}{kg} lies on a board of 10 cm by 10 cm. How large is the pressure under the board? Volume S14 of the school books has force and pressure.
+1. A book of \qty{2.0}{kg} lies on a board of 10 cm by 10 cm. How large is the pressure under the board? Volume physics3:S9 has force and pressure.
 2. How many moles are \qty{14.0}{g} of $\ce{N2}$, and how many molecules? Chapter 2 of this volume has the mole.
 3. A ball of \qty{0.15}{kg} flies at \qty{20}{m/s}. How large is its kinetic energy?
 4. The product of two numbers stays at 12. One of them becomes three times as large. What does the other do?
