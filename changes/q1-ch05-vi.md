@@ -1,0 +1,3 @@
+- Added: Q1 Chapter 5, "The Hydrogen Atom", in Vietnamese, with its 43 figures.
+- Changed: Q1 Chapter 5, displayed equations write their numbers with `\qty`. The values are the same.
+- Fixed: the moving figures of Q1 Chapter 5 use the Vietnamese words of the chapter, and "radial distribution" is "phân bố xuyên tâm" in all lists.

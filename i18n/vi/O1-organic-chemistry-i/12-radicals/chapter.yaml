@@ -1,0 +1,55 @@
+title: Gốc tự do
+budget: 52   # the pages of the built draft of 23 December 2026, with the empty last page if there is one
+concepts: [homolysis, radical, chain-reaction, antioxidant]
+figures:
+  - o1-12-opening-two-bands
+  - o1-12-three-views-crack
+  - o1-12-even-and-uneven
+  - o1-12-bond-energy-map
+  - o1-12-ch-energies
+  - o1-12-weakest-bond-finder
+  - o1-12-gomberg-1900
+  - o1-12-crowd-keeps-it-alive
+  - o1-12-check-weakest-bond
+  - o1-12-light-splits-chlorine
+  - o1-12-chain-as-a-wheel
+  - o1-12-turn-the-wheel
+  - o1-12-three-ways-to-end
+  - o1-12-account-of-a-turn
+  - o1-12-four-chlorines-in-turn
+  - o1-12-check-which-kind-of-step
+  - o1-12-inside-and-outside
+  - o1-12-chance-chlorine-bromine
+  - o1-12-share-from-hydrogens
+  - o1-12-early-chlorine-late-bromine
+  - o1-12-radical-lies-lower
+  - o1-12-a-printed-exchange
+  - o1-12-check-main-bromide
+  - o1-12-story-1933
+  - o1-12-first-comes-bromine
+  - o1-12-two-ways-of-hbr
+  - o1-12-only-hbr
+  - o1-12-check-which-hbr
+  - o1-12-oxygen-has-two-singles
+  - o1-12-between-two-double-bonds
+  - o1-12-rancid-in-four-steps
+  - o1-12-oil-in-light-and-dark
+  - o1-12-vitamin-e-steps-in
+  - o1-12-quiet-radical
+  - o1-12-more-is-not-better
+  - o1-12-check-stop-the-chain
+  - o1-12-lab-four-bands
+  - o1-12-lab-two-possible-results
+  - o1-12-error-new-radical-each-time
+  - o1-12-error-full-arrow
+  - o1-12-problem-shares-2-methylbutane
+  - o1-12-problem-chain-of-an-old-refrigerant
+  - o1-12-answer-shares
+  - o1-12-summary-chain
+sims: []
+data: [O1/halogen-shares, O1/halogen-heats]
+sources: [godfrey2017, wikipediarubber2026, blanksby2003, wikipediatrityl2026, gomberg1900, reusch2023, malik2026, liu2021, openstaxhalogenation2024, clark2024, morsch2019, potsdamradicals2026, njchlorine2015, njbromine2017, wikipediachloromethane2026, kharaschmayo1933, lamberson2014, nccih2023, pratt2011, rafsky1922, sahinbodur2025, wikipediadryingoil2026, wikipediakharasch2026, wikipediaphotooxidation2026, wikipediarancidification2026, wikipediasunfloweroil2026, wikipediatocopherol2026, providenceradicals2026, saleh2019, nhsanaphylaxis2026, wikipediabeerbottle2026, wikipediaradicalclock2026, wikipediaozonecracking2026, epaozonelayer2026, nhseye2026, poisoncontrolbattery2026]
+source: content/O1-organic-chemistry-i/12-radicals/chapter.yaml
+source_hash: 69f86748
+translator: agent:vi-2026-12
+reviewed_by: ""

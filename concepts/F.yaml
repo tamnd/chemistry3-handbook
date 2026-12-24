@@ -1586,21 +1586,21 @@
   term:
     en: phlogiston
     vi: phlogiston
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/01-ten-pages-of-belief
   prerequisites: []
 - id: calx
   term:
     en: calx
   forms:
     en: [calces]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/02-the-metal-that-comes-back
   prerequisites: [phlogiston]
 - id: crucial-experiment
   term:
     en: crucial experiment
   forms:
     en: [crucial experiments]
-  home: F6/04-phlogiston
+  home: F6/04-phlogiston/05-why-good-chemists-stayed
   prerequisites: []
 - id: priority
   term:
@@ -1618,18 +1618,20 @@
     vi: đương lượng
   forms:
     en: [equivalent weights]
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/03-dalton-or-the-balance
   prerequisites: []
 - id: rule-of-simplicity
   term:
-    en: rule of greatest simplicity
-  home: F6/06-atoms-with-weights
+    en: rule of simplicity
+  forms:
+    en: [rule of greatest simplicity]
+  home: F6/06-atoms-with-weights/02-one-to-one
   prerequisites: [chemical-formula]
 - id: law-of-dulong-and-petit
   term:
     en: law of Dulong and Petit
     vi: định luật Dulong-Petit
-  home: F6/06-atoms-with-weights
+  home: F6/06-atoms-with-weights/05-warm-metal-weighs-atoms
   prerequisites: [relative-atomic-mass]
 - id: vapour-density-method
   term:
@@ -1854,13 +1856,13 @@
   term:
     en: rule of the zero integral
     vi: quy tắc tích phân bằng 0
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/01-zero-unless
   prerequisites: [direct-product]
 - id: mutual-exclusion-rule
   term:
     en: rule of mutual exclusion
     vi: quy tắc loại trừ lẫn nhau
-  home: F7/09-which-ones-light-can-see
+  home: F7/09-which-ones-light-can-see/03-raman-light-and-the-centre
   prerequisites: [zero-integral-rule, inversion-centre]
 - id: projection-operator
   term:
@@ -1868,7 +1870,7 @@
     vi: toán tử chiếu
   forms:
     en: [projection operators]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [reduction-formula]
 - id: symmetry-adapted-combination
   term:
@@ -1876,7 +1878,7 @@
     vi: tổ hợp thích ứng đối xứng
   forms:
     en: [symmetry-adapted combinations]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [projection-operator]
 - id: ligand-group-orbital
   term:
