@@ -8,18 +8,18 @@ inputs:
     step: 1
     start: 4
   - key: s
-    label: {en: "The step that gets faster by 1 percent", vi: "Bước được làm nhanh hơn 1 phần trăm"}
+    label: {en: "The step that gets faster by 1 percent", vi: "Giai đoạn được làm nhanh hơn 1 phần trăm"}
     min: 1
     max: 2
     step: 1
     start: 2
 readout:
   - key: old
-    label: {en: "Constant of the whole, before", vi: "Hằng số chung, trước"}
+    label: {en: "Constant of the whole, before", vi: "Hằng số toàn phần, trước"}
     unit: "1/s"
     digits: 5
   - key: new
-    label: {en: "Constant of the whole, after", vi: "Hằng số chung, sau"}
+    label: {en: "Constant of the whole, after", vi: "Hằng số toàn phần, sau"}
     unit: "1/s"
     digits: 5
   - key: gain
@@ -29,13 +29,13 @@ readout:
 say:
   has:
     en: "The whole gains nearly the full percent. This step has the control."
-    vi: "Cả phản ứng nhanh thêm gần trọn một phần trăm. Bước này nắm quyền điều khiển."
+    vi: "Cả phản ứng nhanh thêm gần trọn một phần trăm. Giai đoạn này nắm quyền kiểm soát."
   part:
     en: "The whole gains a part of the percent. The two steps share the control."
-    vi: "Cả phản ứng chỉ nhanh thêm một phần của một phần trăm. Hai bước chia nhau quyền điều khiển."
+    vi: "Cả phản ứng chỉ nhanh thêm một phần của một phần trăm. Hai giai đoạn chia nhau quyền kiểm soát."
   lost:
     en: "The whole hardly gains anything. The control lies in the other step."
-    vi: "Cả phản ứng hầu như không nhanh hơn. Quyền điều khiển nằm ở bước kia."
+    vi: "Cả phản ứng hầu như không nhanh hơn. Quyền kiểm soát nằm ở giai đoạn kia."
 # By hand for the start: 10/40 = 0.25 and 10.1/40.1 = 0.25187, which is 0.748 % more.
 checks:
   - in: {m: 4, s: 2}
