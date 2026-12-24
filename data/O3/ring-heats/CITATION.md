@@ -18,7 +18,7 @@ One value for each molecule stands in `figs/O3/_o3_02.py`. For most molecules it
 ## Uncertainty
 
 - The WebBook prints errors of 0.3 to 2 kJ/mol for the alkanes and the single rings, and up to 8 kJ/mol for the radicals.
-- Cyclopropane has a second value of 39.3 kJ/mol, from 1950. It is 14 kJ/mol away from the first, and the heat of combustion of cyclopropane agrees with the first. The chapter does not use the second.
+- Cyclopropane has a second value of 39.3 kJ/mol, from 1950. It is 14 kJ/mol away from the first, and the heat of combustion of cyclopropane agrees with the first. The chapter takes the first and says why. The data lab asks what the second would do.
 - Bicyclo[4.1.0]heptane has two values that differ by 9 kJ/mol. The chapter says so.
 - Bicyclo[2.1.0]pentane has one value, without a printed error.
 - The liquid of cycloheptane has a value of 1901 that is 10 to 13 kJ/mol away from the others.

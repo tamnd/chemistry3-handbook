@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="181.52pt" viewBox="0 0 386.72 181.52">
 <!-- figure o1-14-card-shuffler from figs/O1/o1-14-card-shuffler.py, function card_shuffler; fig:map-one-card -->
-<metadata id="m3-figure">{"name": "o1-14-card-shuffler", "source": "figs/O1/o1-14-card-shuffler.py", "function": "card_shuffler", "labels": ["fig:map-one-card"], "sha256": "a6c4f9e8fb94d6566986dd6ec704aa09e237ded67a388db91fd78b44c832d066", "kind": "drawing", "alt": "Card 3 with three strips under it. The card: 2-bromo-2-methylpropane and water, an arrow and a question mark. Strip one, which gate decides: 3, charges. Strip two, what comes out: 2-methylpropan-2-ol and 2-methylpropene, much and a little. Strip three, why: the carbon atom is shut from behind, so bromide leaves first; the cation is caught by water or loses a proton."}</metadata>
+<metadata id="m3-figure">{"name": "o1-14-card-shuffler", "source": "figs/O1/o1-14-card-shuffler.py", "function": "card_shuffler", "labels": ["fig:map-one-card"], "sha256": "9b0ec67cf938092e7eb2acbc87c54d4acad2881093b6218ef6463c69aa907990", "kind": "drawing", "alt": "Card 3 with three strips under it. The card: 2-bromo-2-methylpropane and water, an arrow and a question mark. Strip one, which gate decides: 3, charges. Strip two, what comes out: 2-methylpropan-2-ol and 2-methylpropene, much and a little. Strip three, why: the carbon atom is shut from behind, so bromide leaves first; the cation is caught by water or loses a proton."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,13 +9,13 @@ inputs:
     start: 95
 readout:
   - key: cold
-    label: {en: "Half-life at 0 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 0 °C, số mũ của mười (giây)"}
+    label: {en: "Half-life at 0 °C, power of ten of a second", vi: "Chu kì bán huỷ ở 0 °C, luỹ thừa của mười (giây)"}
     digits: 1
   - key: room
-    label: {en: "Half-life at 25 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 25 °C, số mũ của mười (giây)"}
+    label: {en: "Half-life at 25 °C, power of ten of a second", vi: "Chu kì bán huỷ ở 25 °C, luỹ thừa của mười (giây)"}
     digits: 1
   - key: hot
-    label: {en: "Half-life at 100 °C, power of ten of a second", vi: "Thời gian giảm một nửa ở 100 °C, số mũ của mười (giây)"}
+    label: {en: "Half-life at 100 °C, power of ten of a second", vi: "Chu kì bán huỷ ở 100 °C, luỹ thừa của mười (giây)"}
     digits: 1
 say:
   blink:
@@ -26,7 +26,7 @@ say:
     vi: "Ở 25 °C, bạn có thể theo dõi bằng đồng hồ. Cứ thêm 5,7 kJ/mol thì chậm đi mười lần."
   calendar:
     en: "At 25 °C you need a calendar. At 100 °C the same step is much faster: compare the two lines."
-    vi: "Ở 25 °C, bạn cần một cuốn lịch. Ở 100 °C, cùng bước này nhanh hơn nhiều: hãy so hai đường."
+    vi: "Ở 25 °C, bạn cần một cuốn lịch. Ở 100 °C, cùng giai đoạn này nhanh hơn nhiều: hãy so hai đường."
 # By hand at 95 kJ/mol and 25 °C: kB T/h = 6.2124e12 per second, exp(-38.324) = 2.27e-17, k = 1.41e-4 per second, half-life 4.9e3 s.
 checks:
   - in: {g: 80}

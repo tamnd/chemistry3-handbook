@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure f5-11-bond-written-twice from figs/F5/f5-11-lists.py, function twice; fig:gph-written-twice -->
-<metadata id="m3-figure">{"name": "f5-11-bond-written-twice", "source": "figs/F5/f5-11-lists.py", "function": "twice", "labels": ["fig:gph-written-twice"], "sha256": "c89655b9131a033d00011e3bdceda26043915ade98d550fcd92a045cfaac673c", "kind": "drawing", "alt": "Two lines of code append the ends of one bond. Below, the bond between carbon 2 and oxygen 3 of ethanol. A blue arrow goes from the first line to row 2 of a table, where the 3 is written. A green arrow goes from the second line to row 3, where the 2 is written."}</metadata>
+<metadata id="m3-figure">{"name": "f5-11-bond-written-twice", "source": "figs/F5/f5-11-lists.py", "function": "twice", "labels": ["fig:gph-written-twice"], "sha256": "8672920a23b9f0d04f0c75372a8b74ff2912f9958bc2e4c03208b5b1e633e820", "kind": "drawing", "alt": "Two lines of code append the ends of one bond. Below, the bond between carbon 2 and oxygen 3 of ethanol. A blue arrow goes from the first line to row 2 of a table, where the 3 is written. A green arrow goes from the second line to row 3, where the 2 is written."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

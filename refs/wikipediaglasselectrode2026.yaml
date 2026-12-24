@@ -6,6 +6,7 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Glass_electrode"
 accessed: 2026-12-23
 open: true
-note: "The history of the glass electrode."
+note: "The history of the glass electrode, its errors in acid and in base, and its resistance."
 uses:
   A1/12: "Cremer in 1906, and Haber and Klemensiewicz three years later."
+  P7/08: "The errors in acid and in base, and the resistance of the glass."

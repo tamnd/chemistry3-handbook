@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="183.87pt" viewBox="0 0 339.92 183.87">
 <!-- figure o1-06-angle-against-depth from figs/O1/o1-06-angle-against-depth.py, function lines; fig:mir-depth -->
-<metadata id="m3-figure">{"name": "o1-06-angle-against-depth", "source": "figs/O1/o1-06-angle-against-depth.py", "function": "lines", "labels": ["fig:mir-depth"], "sha256": "622b714b1f40b3b0e647e120cd6c95bf9834e1676af39d59dd8df70c3d531f15", "kind": "graph", "sidecar": "45d5fd678854408ba70889d7361fdb6aa56cc0507cff63a4026a745e7c0209af", "alt": "Three straight lines from zero: angle in degrees against the length of the tube from 0 to 20 cm. With 0.50 g in each mL the line reaches 66.5 degrees at 20 cm, with 0.25 g half as much, and with 0.10 g 13.3 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "o1-06-angle-against-depth", "source": "figs/O1/o1-06-angle-against-depth.py", "function": "lines", "labels": ["fig:mir-depth"], "sha256": "622b714b1f40b3b0e647e120cd6c95bf9834e1676af39d59dd8df70c3d531f15", "kind": "graph", "sidecar": "c322185d5ab050c0390093d5468b38130047b31d64f5544635fa410c12c07fcc", "alt": "Three straight lines from zero: angle in degrees against the length of the tube from 0 to 20 cm. With 0.50 g in each mL the line reaches 66.5 degrees at 20 cm, with 0.25 g half as much, and with 0.10 g 13.3 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,17 @@
+key: naik2013
+type: article
+authors:
+  - "Vaishali Naik"
+  - "Apostolos Voulgarakis"
+  - "Arlene M. Fiore"
+  - "others"
+title: "Preindustrial to present-day changes in tropospheric hydroxyl radical and methane lifetime from the Atmospheric Chemistry and Climate Model Intercomparison Project (ACCMIP)"
+journal: "Atmospheric Chemistry and Physics"
+volume: "13"
+year: 2013
+pages: "5277-5298"
+doi: "10.5194/acp-13-5277-2013"
+open: true
+note: "Free to read, licence CC BY 3.0. Read in parts: the abstract, the introduction with the source of OH, and the comparison of the models with the measurements."
+uses:
+  E2/03: "Where OH comes from, its mean of 11.1 x 10^5 in a cubic centimetre in sixteen models for the year 2000, and the lifetime of methane against it, 9.7 years."

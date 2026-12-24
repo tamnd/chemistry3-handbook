@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure o1-04-error-from-the-charge from figs/O1/o1-04-error-from-the-charge.py, function error_from_the_charge; fig:psh-error-charge -->
-<metadata id="m3-figure">{"name": "o1-04-error-from-the-charge", "source": "figs/O1/o1-04-error-from-the-charge.py", "function": "error_from_the_charge", "labels": ["fig:psh-error-charge"], "sha256": "a13389e7f7b15c9a6c84780b2ae361cb0f386556b53ebf99895c158726457262", "kind": "drawing", "alt": "On the left a hydroxide ion: oxygen has three lone pairs and a minus sign, and a ring marks a lone pair. The words are: a pair stands beside the sign. On the right the ion BH4 with a minus sign at boron, four lines to hydrogen and no lone pair. A ring marks one of the lines, and the words are: no pair at the sign, the pairs are in the lines."}</metadata>
+<metadata id="m3-figure">{"name": "o1-04-error-from-the-charge", "source": "figs/O1/o1-04-error-from-the-charge.py", "function": "error_from_the_charge", "labels": ["fig:psh-error-charge"], "sha256": "cb20c9e1e021bb220ab1bef6de69d27a4084c5ee1b158e6de321dc55ca8634f4", "kind": "drawing", "alt": "On the left a hydroxide ion: oxygen has three lone pairs and a minus sign, and a ring marks a lone pair. The words are: a pair stands beside the sign. On the right the ion BH4 with a minus sign at boron, four lines to hydrogen and no lone pair. A ring marks one of the lines, and the words are: no pair at the sign, the pairs are in the lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

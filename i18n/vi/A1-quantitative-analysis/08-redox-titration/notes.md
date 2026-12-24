@@ -22,7 +22,7 @@ Bây giờ các con số của những dòng sông đến từ cảm biến quan
 
 ## Chương này dẫn đến đâu
 
-Chương 12 đọc thế của một dung dịch mà không cho electron đi qua. Chương 13 lập một bảng cân đối: số chỉ nào của dụng cụ nào làm hỏng viên vitamin nhiều nhất? Còn nếu bạn muốn biết chất *nào* đã lấy iodine thì bạn cần một phương pháp tách trước đã, và các tập sau trên kệ sách này có những phương pháp ấy.
+Chương 12 đọc thế của một dung dịch mà không cho electron đi qua. Chương 13 lập một bảng thành phần: số chỉ nào của dụng cụ nào làm hỏng viên vitamin nhiều nhất? Còn nếu bạn muốn biết chất *nào* đã lấy iodine thì bạn cần một phương pháp tách trước đã, và các tập sau trên kệ sách này có những phương pháp ấy.
 
 ## Những cuốn sách khác
 

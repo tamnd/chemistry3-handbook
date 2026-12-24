@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-05-witness-from-the-spectrum from figs/O2/o2-05-witness-from-the-spectrum.py, function witness; fig:acy-witness -->
-<metadata id="m3-figure">{"name": "o2-05-witness-from-the-spectrum", "source": "figs/O2/o2-05-witness-from-the-spectrum.py", "function": "witness", "labels": ["fig:acy-witness"], "sha256": "4c8ffcb1e000f1f65b56258c8b7f6006ffe7d9f33d1b53b057c4e52e4159b3f5", "kind": "spectrum", "alt": "A ruler from 1600 to 1850 per centimetre with four marks for the C=O band: amide 1650, ester 1735, ester of a phenol 1775, anhydride 1820. The general formula stands over each mark. An arrow under the ruler points to the left and says: more patient."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-witness-from-the-spectrum", "source": "figs/O2/o2-05-witness-from-the-spectrum.py", "function": "witness", "labels": ["fig:acy-witness"], "sha256": "9ee5bb58f0778c4345f6cc38abcc5574e8ea71663f8086e13e1ec2570f815c2f", "kind": "spectrum", "alt": "A ruler from 1600 to 1850 per centimetre with four marks for the C=O band: amide 1650, ester 1735, ester of a phenol 1775, anhydride 1820. The general formula stands over each mark. An arrow under the ruler points to the left and says: more patient."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

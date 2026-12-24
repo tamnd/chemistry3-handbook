@@ -1,0 +1,44 @@
+title: "Taking Apart"
+budget: 42
+concepts: [reduction-formula, direct-product]
+figures:
+  - f7-07-opening-slip-with-ten-numbers
+  - f7-07-three-views-sf6
+  - f7-07-prism-for-a-list
+  - f7-07-by-looking-first
+  - f7-07-weights-of-the-classes
+  - f7-07-shadow-on-each-row
+  - f7-07-formula-with-boxes
+  - f7-07-what-is-proved-here
+  - f7-07-check-take-apart
+  - f7-07-three-errors
+  - f7-07-fraction-tells-the-error
+  - f7-07-repair-shop
+  - f7-07-error-fraction-is-fine
+  - f7-07-check-which-error
+  - f7-07-row-times-row
+  - f7-07-table-of-products
+  - f7-07-even-times-odd
+  - f7-07-first-row-only-with-itself
+  - f7-07-check-product
+  - f7-07-same-table-other-moves
+  - f7-07-double-by-a-mirror
+  - f7-07-square-and-allene
+  - f7-07-table-of-the-square
+  - f7-07-two-kinds-of-b
+  - f7-07-check-where-from
+  - f7-07-table-of-the-tetrahedron
+  - f7-07-table-of-the-octahedron
+  - f7-07-two-red-balls
+  - f7-07-what-a-move-leaves
+  - f7-07-mean-number-of-drawings
+  - f7-07-three-and-three
+  - f7-07-two-two-two
+  - f7-07-ring-counts-of-f4
+  - f7-07-check-count-the-square
+  - f7-07-lab-octahedron-to-colour
+  - f7-07-problem-dice-in-the-shop
+  - f7-07-summary-take-apart
+sims: []
+data: [F7/character-tables, F7/colour-counts]
+sources: [nobel1913, poisoncontrolfirstaid2026, wikipediaburnsideslemma2026]

@@ -198,7 +198,7 @@
   term:
     en: ozone layer
     vi: tầng ozone
-  home: E2/04-the-ozone-layer
+  home: E2/04-the-ozone-layer/01-three-millimetres
   prerequisites: [molecule]
   first_met: S12
 - id: greenhouse-effect
@@ -266,19 +266,19 @@
     vi: độ cao đặc trưng
   forms:
     en: [scale heights]
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/02-half-of-it-is-below-you
   prerequisites: [gas-pressure]
 - id: troposphere
   term:
     en: troposphere
     vi: tầng đối lưu
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/03-the-layer-that-mixes
   prerequisites: [gas-pressure]
 - id: stratosphere
   term:
     en: stratosphere
     vi: tầng bình lưu
-  home: E2/03-the-air-we-have
+  home: E2/03-the-air-we-have/03-the-layer-that-mixes
   prerequisites: [troposphere]
 - id: dobson-unit
   term:
@@ -286,7 +286,7 @@
     vi: đơn vị Dobson
   forms:
     en: [Dobson units]
-  home: E2/04-the-ozone-layer
+  home: E2/04-the-ozone-layer/01-three-millimetres
   prerequisites: [ozone-layer]
 - id: chapman-cycle
   term:
@@ -294,7 +294,7 @@
     vi: chu trình Chapman
   forms:
     en: [reactions of Chapman]
-  home: E2/04-the-ozone-layer
+  home: E2/04-the-ozone-layer/02-oxygen-in-the-light
   prerequisites: [ozone-layer, rate-of-reaction]
 - id: catalytic-ozone-loss
   term:
@@ -302,7 +302,7 @@
     vi: sự phân huỷ ozone có xúc tác
   forms:
     en: [catalytic ozone loss]
-  home: E2/04-the-ozone-layer
+  home: E2/04-the-ozone-layer/03-the-same-atom-again
   prerequisites: [ozone-layer, catalyst]
 - id: ozone-hole
   term:
@@ -310,7 +310,7 @@
     vi: lỗ thủng tầng ozone
   forms:
     en: [ozone holes, hole in the ozone layer]
-  home: E2/04-the-ozone-layer
+  home: E2/04-the-ozone-layer/04-why-the-south-why-in-spring
   prerequisites: [ozone-layer, catalytic-ozone-loss, dobson-unit]
 - id: smog
   term:

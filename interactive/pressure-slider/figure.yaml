@@ -17,22 +17,22 @@ readout:
     unit: "°C"
     digits: 1
   - key: wait
-    label: {en: "Mean wait of a molecule", vi: "Thời gian chờ trung bình của một phân tử"}
+    label: {en: "Mean wait of a molecule", vi: "Thời gian đợi trung bình của một phân tử"}
     unit: "h"
     digits: 2
 say:
   ground:
     en: "Near the ground a molecule waits a little more than a minute. Even here the opening is below its limit."
-    vi: "Gần mặt đất, một phân tử chờ hơn một phút. Ngay ở đây, phản ứng mở ra cũng chưa tới giới hạn."
+    vi: "Gần mặt đất, một phân tử đợi hơn một phút một chút. Ngay ở đây, sự mở ra cũng còn dưới giới hạn của nó."
   colder:
     en: "It gets colder and thinner. The cold does the most: fewer hits bring enough energy."
-    vi: "Không khí lạnh hơn và loãng hơn. Cái lạnh có tác dụng lớn nhất: ít va chạm mang đủ năng lượng."
+    vi: "Không khí lạnh hơn và loãng hơn. Cái lạnh có tác dụng lớn nhất: ít cú va mang đủ năng lượng hơn."
   coldest:
     en: "This is the coldest part. A molecule waits for months or longer."
-    vi: "Đây là tầng lạnh nhất. Một phân tử chờ nhiều tháng hoặc lâu hơn."
+    vi: "Đây là phần lạnh nhất. Một phân tử đợi nhiều tháng hoặc lâu hơn."
   warmer:
     en: "It gets warmer again, so the wait falls. The air is thin, and the share of the limit goes on falling."
-    vi: "Không khí ấm trở lại, nên thời gian chờ giảm. Không khí loãng, và phần đạt được của giới hạn tiếp tục giảm."
+    vi: "Không khí ấm trở lại, nên thời gian đợi giảm. Không khí loãng, và phần của giới hạn tiếp tục giảm."
 checks:
   - in: {h: 0}
     out: {p: 1013.25, deg: 15, share: 66.2050900141, wait: 0.0217450679667, say: ground}

@@ -24,7 +24,7 @@ For a short lesson take @sec:mtb-first-box, @sec:mtb-table, @sec:mtb-mattress an
 
 ## Where it goes
 
-Chapter 5 replaces each move by a square of numbers and finds the same table again. Chapter 6 hangs its tables on the classes. Chapter 7 walks down the tree of subgroups when a molecule loses moves. Chapter 14 looks at a larger group: all exchanges of equal atoms. The general theory of groups, without molecules, is in volume math3:A3.
+Chapter 5 replaces each move by a square of numbers and finds the same table again. Chapter 6 hangs its tables on the classes. Chapter 12 walks down the tree of subgroups when a molecule loses moves. Chapter 14 looks at a larger group: all exchanges of equal atoms. The general theory of groups, without molecules, is in volume math3:A3.
 
 ## Talk about it
 
