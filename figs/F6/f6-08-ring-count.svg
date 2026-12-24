@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure f6-08-ring-count from figs/F6/f6-08-ring-count.py, function heaps; fig:smo-ring-count -->
-<metadata id="m3-figure">{"name": "f6-08-ring-count", "source": "figs/F6/f6-08-ring-count.py", "function": "heaps", "labels": ["fig:smo-ring-count"], "sha256": "22ef6aa3222fbdc9b09e85329312053ab62fdb2db3333e371b2db14bf84a22ce", "kind": "drawing", "alt": "Three rows of small rings with two marks. First row, six rings with the marks on neighbours. Second row, six rings with one place between the marks. Third row, three rings with the marks opposite each other. Fifteen rings together, and three kinds."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-ring-count", "source": "figs/F6/f6-08-ring-count.py", "function": "heaps", "labels": ["fig:smo-ring-count"], "sha256": "26768f374c531957b0aeb048de29aa694ee3b8c65500ebc51a2141553cd77a50", "kind": "drawing", "alt": "Three rows of small rings with two marks. First row, six rings with the marks on neighbours. Second row, six rings with one place between the marks. Third row, three rings with the marks opposite each other. Fifteen rings together, and three kinds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

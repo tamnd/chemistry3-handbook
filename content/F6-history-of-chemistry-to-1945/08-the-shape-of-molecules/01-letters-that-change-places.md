@@ -64,6 +64,6 @@ His own way stands a few lines further down.
 >
 > [@couper1858, page 106]
 
-*Viz.* means "namely". The letters are the atoms, and "their powers" is what we call [[valence]] today: how many others an atom can hold. So the plan is to stop comparing substances with each other and to ask each kind of atom what it can do. Do this for carbon, and you should be able to build every substance of carbon on paper.
+*Viz.* means "namely". The letters are the atoms, and "their powers" is what we call *valence* today: how many others an atom can hold. So the plan is to stop comparing substances with each other and to ask each kind of atom what it can do. Do this for carbon, and you should be able to build every substance of carbon on paper.
 
 Was he fair to the types? Not altogether. A pattern that puts a thousand substances into order is worth something, and it had foretold some that were found. It also brought the people who used it close to the idea of valence, because water with its two places says silently that oxygen holds two. Kekulé, whom you will meet in a moment, came to his carbon atom from this side. But Couper had put his finger on the place where a good order was taken for an explanation. The two are easy to mix up, and not only in chemistry. A telephone book has an excellent order. It explains nothing about the people in it.

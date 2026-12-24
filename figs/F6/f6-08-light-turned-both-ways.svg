@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="194.47pt" viewBox="0 0 302.5 194.47">
 <!-- figure f6-08-light-turned-both-ways from figs/F6/f6-08-light-turned-both-ways.py, function line; fig:smo-light -->
-<metadata id="m3-figure">{"name": "f6-08-light-turned-both-ways", "source": "figs/F6/f6-08-light-turned-both-ways.py", "function": "line", "labels": ["fig:smo-light"], "sha256": "0ed8bda2aee0c08e6be4f91b9fe72dc2411c51df9b238150b339f13c62d750dd", "kind": "graph", "alt": "A straight line from minus 12 degrees at 0 percent of the right form to plus 12 degrees at 100 percent. At 50 percent it goes through zero, and there stands: racemic acid. At 75 percent it is at plus 6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-light-turned-both-ways", "source": "figs/F6/f6-08-light-turned-both-ways.py", "function": "line", "labels": ["fig:smo-light"], "sha256": "2b1fd0c72bf3e92a625f871f0fe97e0104d1eded220afa8ffe6a10615805d5bc", "kind": "graph", "alt": "A straight line from minus 12 degrees at 0 percent of the right form to plus 12 degrees at 100 percent. At 50 percent it goes through zero, and there stands: racemic acid. At 75 percent it is at plus 6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

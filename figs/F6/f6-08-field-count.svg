@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f6-08-field-count from figs/F6/f6-08-field-count.py, function field; fig:smo-field -->
-<metadata id="m3-figure">{"name": "f6-08-field-count", "source": "figs/F6/f6-08-field-count.py", "function": "field", "labels": ["fig:smo-field"], "sha256": "d3970cd881710dbb18ca3e12a05cee5dc720e9ab6247b931a78ec023dd322307", "kind": "drawing", "alt": "Fourteen fields in two rows, one for each chapter, with a date and a word. The eighth field is in colour: 1858, count. Below stand three boxes with arrows between them: Choose a shape. Count its patterns. Look at the shelf."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-field-count", "source": "figs/F6/f6-08-field-count.py", "function": "field", "labels": ["fig:smo-field"], "sha256": "88465dbc55241b71245c264815e6205d2ec49ce9ee8a0bb31cb4120951b69e3b", "kind": "drawing", "alt": "Fourteen fields in two rows, one for each chapter, with a date and a word. The eighth field is in colour: 1858, count. Below stand three boxes with arrows between them: Choose a shape. Count its patterns. Look at the shelf."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

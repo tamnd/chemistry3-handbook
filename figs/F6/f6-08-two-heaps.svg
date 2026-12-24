@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.69pt" height="158.47pt" viewBox="0 0 375.69 158.47">
 <!-- figure f6-08-two-heaps from figs/F6/f6-08-two-heaps.py, function sorting; fig:smo-heaps -->
-<metadata id="m3-figure">{"name": "f6-08-two-heaps", "source": "figs/F6/f6-08-two-heaps.py", "function": "sorting", "labels": ["fig:smo-heaps"], "sha256": "200f14fb802cc325ae91bb12446984377b54dfe27408a68f956906ea38f2a681", "kind": "drawing", "alt": "At the left lies one crop with crystals of both forms. Its solution does not turn the light. Two arrows lead to two heaps, one with the right crystals and one with the left ones. The solution of the right heap turns the plane of light to the right, that of the left heap to the left."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-two-heaps", "source": "figs/F6/f6-08-two-heaps.py", "function": "sorting", "labels": ["fig:smo-heaps"], "sha256": "1178804b5aefdfcb6d6b8c84ef6adbe4e35077a03cb5071f1e40eba2bded3cd0", "kind": "drawing", "alt": "At the left lies one crop with crystals of both forms. Its solution does not turn the light. Two arrows lead to two heaps, one with the right crystals and one with the left ones. The solution of the right heap turns the plane of light to the right, that of the left heap to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

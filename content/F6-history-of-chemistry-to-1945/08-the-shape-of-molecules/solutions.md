@@ -49,16 +49,16 @@ There would be two forms, side by side and across, as with the square. The pyram
 
 ## Two ideas at once
 
-::: solution exr:smo-six-acids
+:::: solution exr:smo-six-acids
 1. Put COOH at place 1. For the two $\ce{NH2}$ there are ten ways to choose two of the places 2 to 6. Turning the ring over changes 2 with 6 and 3 with 5. The pairs 2, 6 and 3, 5 stay as they are. The other eight fall together two by two: 2, 3 with 5, 6; 2, 4 with 4, 6; 2, 5 with 3, 6; 3, 4 with 4, 5. This makes $2 + 4 = 6$ acids.
 2. The base that melts at 63 °C comes from three acids, so it is meta. The one at 99 °C is ortho, and the one at 140 °C is para (@fig:smo-answer-tree).
 3. Three is possible only for meta. So this bottle has its label. The other two have one acid each. One of them is para, and the other is ortho with an acid that is still missing, and the numbers do not tell which is which.
 4. Two of the four acids may be the same substance, once clean and once with something else in it. Or a group has moved to another place during the reaction. If neither is so, the ring with six equal places is in trouble. One should look at the first two before one says the third.
-:::
 
 ::: figure fig:smo-answer-tree {fig=f6-08-answer-tree width=1}
 Six acids and three bases. The ring with COOH stands above, and what is left without it stands below. Follow the lines and count.
 :::
+::::
 
 ::: solution exr:smo-vinegar-with-eight
 1. There are 24 g of carbon, 4 g of hydrogen and 32 g of oxygen. The balance does not know Couper, and it does not know us. The masses are the same for all.

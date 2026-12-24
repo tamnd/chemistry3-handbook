@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure f6-08-four-shapes-tested from figs/F6/f6-08-four-shapes-tested.py, function table; fig:smo-four-shapes -->
-<metadata id="m3-figure">{"name": "f6-08-four-shapes-tested", "source": "figs/F6/f6-08-four-shapes-tested.py", "function": "table", "labels": ["fig:smo-four-shapes"], "sha256": "d2bd6c97ed158b5ef773e187bd44292fa97a395bfdbca3c9f47d047b33aa21ad", "kind": "graph", "alt": "A table. The closed ring gives 1 kind with one mark and 3 with two marks: it passes. The open chain gives 3 and 9: it fails. The prism gives 1 and 3: it passes. The ring with fixed double bonds gives 1 and 4: it fails. The last row is the shelf: 1 and 3."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-four-shapes-tested", "source": "figs/F6/f6-08-four-shapes-tested.py", "function": "table", "labels": ["fig:smo-four-shapes"], "sha256": "99b12a5bb37d1d035613976b0d64fdb9d2d949012cca1235d59e7800ae0f166f", "kind": "graph", "alt": "A table. The closed ring gives 1 kind with one mark and 3 with two marks: it passes. The open chain gives 3 and 9: it fails. The prism gives 1 and 3: it passes. The ring with fixed double bonds gives 1 and 4: it fails. The last row is the shelf: 1 and 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

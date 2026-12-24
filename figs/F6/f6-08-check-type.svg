@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="93.67pt" viewBox="0 0 378.1 93.67">
 <!-- figure f6-08-check-type from figs/F6/f6-08-check-type.py, function five; fig:smo-check-type -->
-<metadata id="m3-figure">{"name": "f6-08-check-type", "source": "figs/F6/f6-08-check-type.py", "function": "five", "labels": ["fig:smo-check-type"], "sha256": "e42e6a6958facb51a1a9829f67fb36fd215b918db528ec8e5886d2683bb6f4ab", "kind": "drawing", "alt": "Five cards. A, wood spirit: CH3, O, H. B, ether: C2H5, O, C2H5. C, acetic acid: CH3, CO, O, H. D, acetic ether: CH3, CO, O, C2H5. E, ethyl chloride: C2H5, Cl. At the right stands an empty tower with O and the question: which one does not fit?"}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-check-type", "source": "figs/F6/f6-08-check-type.py", "function": "five", "labels": ["fig:smo-check-type"], "sha256": "c05805e37118e35c7a3016b2a0d659d119a0c070f2aa291807c0040c0104bf9d", "kind": "drawing", "alt": "Five cards. A, wood spirit: CH3, O, H. B, ether: C2H5, O, C2H5. C, acetic acid: CH3, CO, O, H. D, acetic ether: CH3, CO, O, C2H5. E, ethyl chloride: C2H5, Cl. At the right stands an empty tower with O and the question: which one does not fit?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,7 +27,7 @@ The idea has a good root. Ideas do come at the fire and on a walk. But an idea i
 :::
 
 ::: misconception mis:smo-mirror-all-different (A mirror form is a different substance in every way)
-"Left and right tartaric acid are two substances. So they melt at different temperatures, and one can tell them apart like salt and sugar." Pasteur compared the two, property by property. The lustre, the density, how well they dissolve in water: everything was the same, he says, and in the strictest sense of the word [@richardson1901, page 28]. Even the angle by which they turn the light is the same. Different are only the *direction* and the side on which the small faces sit.
+"Left and right tartaric acid are two substances. So they melt at different temperatures, and one can tell them apart like salt and sugar." Pasteur compared the two, property by property. The lustre, the density, how well they dissolve in water: everything was the same, he says, and in the strictest sense of the word [@richardson1901, page 28]. Even the angle by which they turn the light is the same. Different are only the *direction* and the side on which the small faces sit, as you saw in @sec:smo-light.
 
 It must be so. In the mirror each distance between two atoms stays as it was. What depends only on distances is therefore equal for both. A difference shows when something else comes in that has a hand itself, like the light that Biot used, or like quinine, with which Pasteur saw the two acids behave in two different ways. This idea has its home in volume O1, Chapter 6, where you can turn two such molecules.
 

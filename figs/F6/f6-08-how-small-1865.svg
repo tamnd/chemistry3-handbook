@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.86pt" height="122.47pt" viewBox="0 0 362.86 122.47">
 <!-- figure f6-08-how-small-1865 from figs/F6/f6-08-how-small-1865.py, function size; fig:smo-size -->
-<metadata id="m3-figure">{"name": "f6-08-how-small-1865", "source": "figs/F6/f6-08-how-small-1865.py", "function": "size", "labels": ["fig:smo-size"], "sha256": "204f2d95d862ee35e27e17d0b09b2883f94239ab17d356dbc9fb6835d5eb92ff", "kind": "graph", "alt": "A scale of lengths in millimetres from 0.1 to 0.0000001, where each step is ten times smaller. A hair is about 0.1. Far at the right stand 0.00000097, the value of Loschmidt, 0.00000043, with the older path of Maxwell, and between them the value of today, about 0.0000005."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-how-small-1865", "source": "figs/F6/f6-08-how-small-1865.py", "function": "size", "labels": ["fig:smo-size"], "sha256": "735e4fd388d59f0c1561a133b50cbaf4a8a31b65448f95e34a1fe22b20f5766d", "kind": "graph", "alt": "A scale of lengths in millimetres from 0.1 to 0.0000001, where each step is ten times smaller. A hair is about 0.1. Far at the right stand 0.00000097, the value of Loschmidt, 0.00000043, with the older path of Maxwell, and between them the value of today, about 0.0000005."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

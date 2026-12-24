@@ -54,9 +54,9 @@ In it he draws atoms as circles. A large plain circle is carbon, a double one is
 Part of a row from plate 4 of the book of 1861. Number 185 is benzene: a large circle that stands for six carbon atoms, with six small circles for the hydrogen around it. From [@loschmidt1861], in the public domain.
 :::
 
-Look at number 185. A big round with six small ones on the outside: it looks like the ring of today. Did he know it, then, four years before Kekulé? Read what he says himself. It is difficult, he writes, to form a plausible idea of how the six carbon atoms of this kernel are joined. He tries two arrangements in the drawings before it. Then he gives up in a remarkable way.
+Look at number 185. A big round with six small ones on the outside: it looks like the ring of today. Did he know it, then, four years before Kekulé? Read what he says himself. It is difficult, he writes, to form a plausible idea of how the six carbon atoms of this kernel are joined. He tries two arrangements in the drawings before it. Then he gives up, and says it openly.
 
-> In any case it is impossible, after what we have so far, to come to a definite result on this, and we can keep our decision open all the more, as our constructions are quite independent of it. For the kernel C₆ we take the symbol scheme 184, and treat it as if it were an element with six places.
+> In any case it is impossible, after what we have so far, to come to a definite result on this, and we can keep our decision open all the more, as our constructions are wholly independent of it. For the kernel C₆ we take the symbol scheme 184, and treat it as if it were an element with six places.
 >
 > [@loschmidt1861, page 30, our translation]
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure f6-08-three-drawings-one-acid from figs/F6/f6-08-three-drawings-one-acid.py, function three; fig:smo-one-acid -->
-<metadata id="m3-figure">{"name": "f6-08-three-drawings-one-acid", "source": "figs/F6/f6-08-three-drawings-one-acid.py", "function": "three", "labels": ["fig:smo-one-acid"], "sha256": "2221f49626d58daaf8b6ab2d2626a59cbcae5dcebab1565677ac4b7d1324ee80", "kind": "drawing", "alt": "Acetic acid three times. By type: C2H3O and H before a bracket and O. After Couper: two C one below the other, with dotted lines to O H, to O and to three H. After Loschmidt: two large circles for carbon that touch, three small ones for hydrogen, a double circle for oxygen that overlaps with a carbon and has two strokes, and a second double circle with a small one."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-three-drawings-one-acid", "source": "figs/F6/f6-08-three-drawings-one-acid.py", "function": "three", "labels": ["fig:smo-one-acid"], "sha256": "0d9835988361a5839cbcb8e321b0b5358eb2df1ff7f2f5098c19f70988e22392", "kind": "drawing", "alt": "Acetic acid three times. By type: C2H3O and H before a bracket and O. After Couper: two C one below the other, with dotted lines to O H, to O and to three H. After Loschmidt: two large circles for carbon that touch, three small ones for hydrogen, a double circle for oxygen that overlaps with a carbon and has two strokes, and a second double circle with a small one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

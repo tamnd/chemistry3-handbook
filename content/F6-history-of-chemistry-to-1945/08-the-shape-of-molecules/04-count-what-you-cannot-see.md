@@ -27,7 +27,7 @@ All fifteen ways to put two marks on a ring of six, in three heaps: six, six and
 ::::
 
 ::: definition def:smo-isomer-counting (Counting isomers)
-**Counting isomers** means: choose a shape for a molecule, change one, two or more of its atoms on paper, and count the patterns that no turn of the molecule brings together. The count says how many substances there should be if the shape is right. Then compare it with the substances that are known.
+The **counting of isomers** goes like this: choose a shape for a molecule, change one, two or more of its atoms on paper, and count the patterns that no turn of the molecule brings together. The count says how many substances there should be if the shape is right. Then compare it with the substances that are known.
 :::
 
 ::: example ex:smo-three-dibromobenzenes (One, three, three)
@@ -66,7 +66,7 @@ Put a third mark on the ring and count again, but this time for each of the thre
 From two bromines to three. The numbers 2, 3 and 1 are the count of Körner, as Ladenburg reports it [@ladenburg1876, pages 39 and 40].
 :::
 
-Isn't this remarkable? Nobody has seen a ring, and still somebody can write on a bottle: "in here the two sit opposite each other". Peter Griess went the same way in the other direction. He had several acids with three groups on the ring. Each of them loses one group, and then he looked which substance with two groups remained, here the three diamines $\ce{C6H4(NH2)2}$. One of these came from three different acids, one from two and one from a single acid. Three, two, one: meta, ortho, para [@ladenburg1876, pages 42 and 43]. Six acids are possible, and he had all six.
+Stop here for a moment. Nobody has seen a ring, and still somebody can write on a bottle: "in here the two sit opposite each other". Peter Griess went the same way in the other direction. He had several acids with three groups on the ring. Each of them loses one group, and then he looked which substance with two groups remained, here the three diamines $\ce{C6H4(NH2)2}$. One of these came from three different acids, one from two and one from a single acid. Three, two, one: meta, ortho, para [@ladenburg1876, pages 42 and 43]. Six acids are possible, and he had all six.
 
 In the real world this takes years. One has to make each substance pure, and to be sure that two of them are two and not the same thing with some dirt in it. The count takes five minutes. But it says what the years are good for.
 

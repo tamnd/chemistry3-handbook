@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure f6-08-check-heaps from figs/F6/f6-08-check-heaps.py, function mixtures; fig:smo-check-heaps -->
-<metadata id="m3-figure">{"name": "f6-08-check-heaps", "source": "figs/F6/f6-08-check-heaps.py", "function": "mixtures", "labels": ["fig:smo-check-heaps"], "sha256": "0d8ef77ea1ddddb5773e0f2a3b211a96c030966db383bd44685b819e0c5fb336", "kind": "drawing", "alt": "Four bars in two colours. A: 75 right, 25 left. B: 50 right, 50 left. C: 25 right, 75 left. D: 10 right, 90 left. Beside them are three measured angles: plus 6.0 degrees, 0 degrees, and minus 9.6 degrees. The pure right form turns by plus 12.0 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-check-heaps", "source": "figs/F6/f6-08-check-heaps.py", "function": "mixtures", "labels": ["fig:smo-check-heaps"], "sha256": "c3428fb8faa804e53f66dbfd8767c187c1756ebf00238404f862ed377b18eb20", "kind": "drawing", "alt": "Four bars in two colours. A: 75 right, 25 left. B: 50 right, 50 left. C: 25 right, 75 left. D: 10 right, 90 left. Beside them are three measured angles: plus 6.0 degrees, 0 degrees, and minus 9.6 degrees. The pure right form turns by plus 12.0 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,7 @@ All drawings on paper put the four neighbours up, down, left and right. It never
 Flat methane with two hydrogens and two chlorines. The chlorines stand side by side or face to face. No turn makes one out of the other.
 :::
 
-With one chlorine there is one kind. With two there are two, as @fig:smo-square shows. So there should be two substances $\ce{CH2Cl2}$, with two boiling points and two labels. Only one is known. It is the same with each other pair: "clearly greater than the numbers actually known thus far", says the paper about the numbers of the flat drawing [@richardson1901, page 38].
+With one chlorine there is one kind. With two there are two, as @fig:smo-square shows. So there should be two substances $\ce{CH2Cl2}$, with two boiling points and two labels. Only one is known. It is the same with each other pair. The numbers of the flat drawing are greater than the numbers of known substances, says the paper [@richardson1901, page 38].
 
 You see the empty place on the shelf from the first picture of this chapter. And you know by now what it is worth. It is a bottle that nobody has found.
 

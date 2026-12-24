@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure f6-08-water-as-a-type from figs/F6/f6-08-water-as-a-type.py, function types; fig:smo-types -->
-<metadata id="m3-figure">{"name": "f6-08-water-as-a-type", "source": "figs/F6/f6-08-water-as-a-type.py", "function": "types", "labels": ["fig:smo-types"], "sha256": "477de3be0b80cc3145a68a73fa84d5b97697cb9b56245b1eb6d1194cc4e78479", "kind": "drawing", "alt": "Four substances in one pattern: two pieces one above the other, a bracket, and the letter O. Water has H and H. Alcohol has C2H5 and H. Ether has C2H5 and C2H5. Acetic acid has C2H3O and H."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-water-as-a-type", "source": "figs/F6/f6-08-water-as-a-type.py", "function": "types", "labels": ["fig:smo-types"], "sha256": "b1d003b93309a9c918d9446b7412471ee29abbc243d36d250f420c9a30b1fcec", "kind": "drawing", "alt": "Four substances in one pattern: two pieces one above the other, a bracket, and the letter O. Water has H and H. Alcohol has C2H5 and H. Ether has C2H5 and C2H5. Acetic acid has C2H3O and H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure f6-08-koerner-tree from figs/F6/f6-08-koerner-tree.py, function tree; fig:smo-koerner-tree -->
-<metadata id="m3-figure">{"name": "f6-08-koerner-tree", "source": "figs/F6/f6-08-koerner-tree.py", "function": "tree", "labels": ["fig:smo-koerner-tree"], "sha256": "bff8c23565780e578e25d52f8ab8e2ef820a2a682db9b686e044bbc6f241fc1f", "kind": "drawing", "alt": "Above are three rings with two marks: ortho, meta and para. Below are three rings with three marks: three neighbours in a row; two neighbours and one apart; every second place. Two arrows start at ortho, three at meta and one at para."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-koerner-tree", "source": "figs/F6/f6-08-koerner-tree.py", "function": "tree", "labels": ["fig:smo-koerner-tree"], "sha256": "ce537d47c14d78e1319ea605ec762604930a6a95ae7095c125265d0f27c1c231", "kind": "drawing", "alt": "Above are three rings with two marks: ortho, meta and para. Below are three rings with three marks: three neighbours in a row; two neighbours and one apart; every second place. Two arrows start at ortho, three at meta and one at para."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

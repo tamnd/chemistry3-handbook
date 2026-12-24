@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure f6-08-three-views-dibromo from figs/F6/f6-08-three-views-dibromo.py, function views; fig:smo-three-views -->
-<metadata id="m3-figure">{"name": "f6-08-three-views-dibromo", "source": "figs/F6/f6-08-three-views-dibromo.py", "function": "views", "labels": ["fig:smo-three-views"], "sha256": "982927f1fc6b6a5012daabec10c2d9303de3674125d462e61e286c24c78e12ac", "kind": "three-views", "alt": "Three frames. (a) What you see: three bottles without a label. (b) What the particles do: three rings of six places with two marks, as neighbours, with one place between them, and opposite each other. (c) What the symbols say: C6H4Br2 gives C6H3Br3, and how many kinds come out: three empty boxes."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-three-views-dibromo", "source": "figs/F6/f6-08-three-views-dibromo.py", "function": "views", "labels": ["fig:smo-three-views"], "sha256": "d56a50a446fa76f4b4ee4ae744992bf91e3d6e3d307b2301ef30921a84c8eaf1", "kind": "three-views", "alt": "Three frames. (a) What you see: three bottles without a label. (b) What the particles do: three rings of six places with two marks, as neighbours, with one place between them, and opposite each other. (c) What the symbols say: C6H4Br2 gives C6H3Br3, and how many kinds come out: three empty boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

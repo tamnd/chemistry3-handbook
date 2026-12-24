@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f6-08-opening-shelf-with-a-gap from figs/F6/f6-08-opening-shelf-with-a-gap.py, function shelf; fig:smo-opening -->
-<metadata id="m3-figure">{"name": "f6-08-opening-shelf-with-a-gap", "source": "figs/F6/f6-08-opening-shelf-with-a-gap.py", "function": "shelf", "labels": ["fig:smo-opening"], "sha256": "373344eec823f109ca00300184a02d38dcfb587f2840eaaa3d789000183e316f", "kind": "drawing", "alt": "A shelf with bottles. Their labels are CH4, CH3Cl, CH2Cl2, CHCl3 and CCl4. Beside the bottle CH2Cl2 there is an empty place. A dashed outline stands there, with the label CH2Cl2, a second kind."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-opening-shelf-with-a-gap", "source": "figs/F6/f6-08-opening-shelf-with-a-gap.py", "function": "shelf", "labels": ["fig:smo-opening"], "sha256": "9e0109ac9443ebce439b7630b16e61d98dccd6fc42868925ed28a510edf534b7", "kind": "drawing", "alt": "A shelf with bottles. Their labels are CH4, CH3Cl, CH2Cl2, CHCl3 and CCl4. Beside the bottle CH2Cl2 there is an empty place. A dashed outline stands there, with the label CH2Cl2, a second kind."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

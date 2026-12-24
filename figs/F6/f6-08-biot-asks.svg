@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure f6-08-biot-asks from figs/F6/f6-08-biot-asks.py, function steps; fig:smo-biot -->
-<metadata id="m3-figure">{"name": "f6-08-biot-asks", "source": "figs/F6/f6-08-biot-asks.py", "function": "steps", "labels": ["fig:smo-biot"], "sha256": "29c6d4941cb4b3d58eb70dc7a53097a60e096fd9f780eefb89c705ecf3a21ffc", "kind": "drawing", "alt": "Six numbered boxes in two rows. 1, Biot gives his own acid, which he has tested. 2, Biot gives the bases for the salt. 3, Pasteur makes the salt before Biot's eyes. 4, Pasteur sorts, and says it: these right, those left. 5, Biot weighs and dissolves. 6, Biot measures, the left heap first."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-biot-asks", "source": "figs/F6/f6-08-biot-asks.py", "function": "steps", "labels": ["fig:smo-biot"], "sha256": "8b71ed84c36f084d9e9e6560c19d6ca39d7674d7d0ff739afacdd1e0c689ad5f", "kind": "drawing", "alt": "Six numbered boxes in two rows. 1, Biot gives his own acid, which he has tested. 2, Biot gives the bases for the salt. 3, Pasteur makes the salt before Biot's eyes. 4, Pasteur sorts, and says it: these right, those left. 5, Biot weighs and dissolves. 6, Biot measures, the left heap first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

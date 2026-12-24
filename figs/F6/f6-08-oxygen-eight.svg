@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure f6-08-oxygen-eight from figs/F6/f6-08-oxygen-eight.py, function scales; fig:smo-oxygen-eight -->
-<metadata id="m3-figure">{"name": "f6-08-oxygen-eight", "source": "figs/F6/f6-08-oxygen-eight.py", "function": "scales", "labels": ["fig:smo-oxygen-eight"], "sha256": "bc47797c12180d6113f2af663fd4c42873e96809db37495c3fb2b63afb4c4143", "kind": "drawing", "alt": "Acetic acid twice. At the left, after Couper, with the atomic weight 8 for oxygen: four O, drawn as four boxes of 8. At the right with the atomic weight 16: two O, drawn as two boxes of 16. Both rows of boxes are equally long, 32."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-oxygen-eight", "source": "figs/F6/f6-08-oxygen-eight.py", "function": "scales", "labels": ["fig:smo-oxygen-eight"], "sha256": "5d1f251c8b1b5beefabaa696d75094c2dfd2f017f10ca56521ce7ff73cd90f69", "kind": "drawing", "alt": "Acetic acid twice. At the left, after Couper, with the atomic weight 8 for oxygen: four O, drawn as four boxes of 8. At the right with the atomic weight 16: two O, drawn as two boxes of 16. Both rows of boxes are equally long, 32."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

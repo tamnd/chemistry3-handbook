@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.18pt" height="136.87pt" viewBox="0 0 361.18 136.87">
 <!-- figure f6-08-prism-of-ladenburg from figs/F6/f6-08-prism-of-ladenburg.py, function two; fig:smo-prism -->
-<metadata id="m3-figure">{"name": "f6-08-prism-of-ladenburg", "source": "figs/F6/f6-08-prism-of-ladenburg.py", "function": "two", "labels": ["fig:smo-prism"], "sha256": "d0aae49f3bd86f86e2f9a33cd9c3d219879a897d750b3b934193139722f01162", "kind": "drawing", "alt": "Two triangles one above the other, with their corners joined: a prism with six corners. One corner is coloured. Between the two drawings stands an arrow with the word turn. In the second drawing the prism lies on a side face like a tent, and the coloured corner is at another place. Hidden edges are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-prism-of-ladenburg", "source": "figs/F6/f6-08-prism-of-ladenburg.py", "function": "two", "labels": ["fig:smo-prism"], "sha256": "fcdc8e5879a4f1333886d5a2c225829dbc661f454b7b37db561ff55ffa8ede79", "kind": "drawing", "alt": "Two triangles one above the other, with their corners joined: a prism with six corners. One corner is coloured. Between the two drawings stands an arrow with the word turn. In the second drawing the prism lies on a side face like a tent, and the coloured corner is at another place. Hidden edges are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure f6-08-mirror-crystals from figs/F6/f6-08-mirror-crystals.py, function pair; fig:smo-mirror -->
-<metadata id="m3-figure">{"name": "f6-08-mirror-crystals", "source": "figs/F6/f6-08-mirror-crystals.py", "function": "pair", "labels": ["fig:smo-mirror"], "sha256": "fc606380e70ae42953740e1571c15fe250736fe3ff8a278d0385243d881cbe1b", "kind": "drawing", "alt": "Two crystals with a dashed line between them, the mirror. Each is a box that stands upright, and some of its corners are cut off, which gives small coloured faces. In the left crystal the small face of the front is at the left, in the right crystal it is at the right. Each is the mirror image of the other."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-mirror-crystals", "source": "figs/F6/f6-08-mirror-crystals.py", "function": "pair", "labels": ["fig:smo-mirror"], "sha256": "8d296a658fd4c41ea9a569cabfd9ccc810a78767bc4abafc886e7633e278cd06", "kind": "drawing", "alt": "Two crystals with a dashed line between them, the mirror. Each is a box that stands upright, and some of its corners are cut off, which gives small coloured faces. In the left crystal the small face of the front is at the left, in the right crystal it is at the right. Each is the mirror image of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.52pt" height="162.07pt" viewBox="0 0 362.52 162.07">
 <!-- figure f6-08-one-kind-of-hydrogen from figs/F6/f6-08-one-kind-of-hydrogen.py, function one_kind; fig:smo-one-kind -->
-<metadata id="m3-figure">{"name": "f6-08-one-kind-of-hydrogen", "source": "figs/F6/f6-08-one-kind-of-hydrogen.py", "function": "one_kind", "labels": ["fig:smo-one-kind"], "sha256": "fcfc068a01db88b6072a76bff12698e6f993e634c3fc88ecef6afe5bdf60c60b", "kind": "drawing", "alt": "Above, three rings of six places with one mark, each at another place, with an arrow that turns the mark to the top, and then one ring with the mark at the top: one kind. Below, three open chains of six places. The mark is at the end, next to the end, or in the middle: three kinds."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-one-kind-of-hydrogen", "source": "figs/F6/f6-08-one-kind-of-hydrogen.py", "function": "one_kind", "labels": ["fig:smo-one-kind"], "sha256": "a49385e6356307dc7857a1a71884f727fda5c94ec21e0e2ae74636cbdb773b38", "kind": "drawing", "alt": "Above, three rings of six places with one mark, each at another place, with an arrow that turns the mark to the top, and then one ring with the mark at the top: one kind. Below, three open chains of six places. The mark is at the end, next to the end, or in the middle: three kinds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

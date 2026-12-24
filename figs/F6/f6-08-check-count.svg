@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure f6-08-check-count from figs/F6/f6-08-check-count.py, function four; fig:smo-check-count -->
-<metadata id="m3-figure">{"name": "f6-08-check-count", "source": "figs/F6/f6-08-check-count.py", "function": "four", "labels": ["fig:smo-check-count"], "sha256": "b41ea2b40f15bd119a6df2f568291e160b67d4063e132290906a5fa246009be6", "kind": "drawing", "alt": "A square ring with four places, numbered 1 to 4. Beside it is a table with five empty fields: one mark, two marks, three marks, four marks, and red and blue."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-check-count", "source": "figs/F6/f6-08-check-count.py", "function": "four", "labels": ["fig:smo-check-count"], "sha256": "e23bb55666eaa3af139fce0bccf658cdb8e01d5ee42103850d53d676fb3b9741", "kind": "drawing", "alt": "A square ring with four places, numbered 1 to 4. Beside it is a table with five empty fields: one mark, two marks, three marks, four marks, and red and blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

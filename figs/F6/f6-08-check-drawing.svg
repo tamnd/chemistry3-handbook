@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="86.47pt" viewBox="0 0 378.1 86.47">
 <!-- figure f6-08-check-drawing from figs/F6/f6-08-check-drawing.py, function check; fig:smo-check-drawing -->
-<metadata id="m3-figure">{"name": "f6-08-check-drawing", "source": "figs/F6/f6-08-check-drawing.py", "function": "check", "labels": ["fig:smo-check-drawing"], "sha256": "ad2d5b0ce8d8a63f8efb843a29425cd63edd97c8843300b572f81f5b7fff577b", "kind": "drawing", "alt": "Two large circles overlap, with two short strokes in the overlap. Each of them touches two small circles. Beside them are four sentences. (a) Between the carbon atoms there are two bonds. (b) The atoms are round. (c) The molecule is flat. (d) Each carbon atom holds two hydrogen atoms."}</metadata>
+<metadata id="m3-figure">{"name": "f6-08-check-drawing", "source": "figs/F6/f6-08-check-drawing.py", "function": "check", "labels": ["fig:smo-check-drawing"], "sha256": "3e233b28a9f8fbadc4c2a891808318c4feba8fb19a84e71e2bffc1b544a9d235", "kind": "drawing", "alt": "Two large circles overlap, with two short strokes in the overlap. Each of them touches two small circles. Beside them are four sentences. (a) Between the carbon atoms there are two bonds. (b) The atoms are round. (c) The molecule is flat. (d) Each carbon atom holds two hydrogen atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
