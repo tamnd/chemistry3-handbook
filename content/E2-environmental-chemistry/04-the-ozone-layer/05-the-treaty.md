@@ -66,7 +66,7 @@ How much did the treaty do? One cannot measure what did not happen. One can comp
 The mean ozone of the whole earth in two worlds. The line is the model without a treaty, drawn through the values that its authors give in their text [@newman2009]. The dots are our real world, measured [@nasaozonewatch2026].
 :::
 
-In this model 17 percent of the ozone of the earth is gone by 2020, and 67 percent by 2065. The hole over the south lasts all year. In the 2050s the ozone over the tropics falls into a hole of its own. At noon in summer, in the middle north, the ultraviolet index comes near 15 by 2040 and goes above 30 by 2065. The model puts the first redness of the skin after about 5 minutes there, and after about 15 minutes in the air of today. That is no time that anybody may count on, because skins differ.
+In this model 17 percent of the ozone of the earth is gone by 2020, and 67 percent by 2065. The hole over the south lasts all year. In the 2050s the ozone over the tropics falls into a hole of its own. At noon in summer, in the middle north, the ultraviolet index comes near 15 by 2040 and goes above 30 by 2065. The model puts the first redness of the skin after about 5 minutes there, and after about 15 minutes in the air that we have. That is no time that anybody may count on, because skins differ.
 
 A model is no measurement. Its authors assumed 3 percent, and perhaps people would have stopped at some point without a treaty. But the direction is not in doubt, and you can check it in your head. A gas with a lifetime of a century, and a source that doubles every 23 years, has no level at which it stands still.
 
