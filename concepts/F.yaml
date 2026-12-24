@@ -1316,6 +1316,7 @@
 - id: lightness
   term:
     en: lightness
+    vi: độ sáng
   home: F5/04-plots/05-colours-for-all-eyes
   prerequisites: []
 - id: nonlinear-fit
