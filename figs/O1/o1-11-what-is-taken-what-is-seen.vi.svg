@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure o1-11-what-is-taken-what-is-seen from figs/O1/o1-11-what-is-taken-what-is-seen.py, function taken; fig:cjg-taken -->
-<metadata id="m3-figure">{"name": "o1-11-what-is-taken-what-is-seen", "source": "figs/O1/o1-11-what-is-taken-what-is-seen.py", "function": "taken", "labels": ["fig:cjg-taken"], "sha256": "12ce202fca98f1705bda2cdf4cf5873bcbe759529f08259688c3c8d37397e48f", "kind": "spectrum", "sidecar": "f2db56d69faa1f8e780d24083a49a3a50f8e4772172e94968f0a1d0912793838", "alt": "A curve against the wavelength from 380 to 700 nanometres. It is high in the violet, blue and blue-green part, with tops at 451 and 478, and falls to almost nothing at 520. Under it a strip shows the colours: the green, yellow, orange and red part is not touched."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-what-is-taken-what-is-seen", "source": "figs/O1/o1-11-what-is-taken-what-is-seen.py", "function": "taken", "labels": ["fig:cjg-taken"], "sha256": "75b1942b3b51593f359a8a27000e74d8ac86887dd4b3559a0261413ac2f42420", "kind": "spectrum", "sidecar": "f2db56d69faa1f8e780d24083a49a3a50f8e4772172e94968f0a1d0912793838", "alt": "A curve against the wavelength from 380 to 700 nanometres. It is high in the violet, blue and blue-green part, with tops at 451 and 478, and falls to almost nothing at 520. Under it a strip shows the colours: the green, yellow, orange and red part is not touched."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

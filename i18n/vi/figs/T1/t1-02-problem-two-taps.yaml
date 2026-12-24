@@ -1,0 +1,3 @@
+"$time\\;(\\mathrm{s})$": "$\\text{thời gian}\\;(\\mathrm{s})$"
+"$volume\\;(\\mathrm{L})$": "$\\text{thể tích}\\;(\\mathrm{L})$"
+"The water in two jugs in litres against the time in seconds, from 0 to 100. Line A starts at zero and climbs straight to 10 litres at 100 seconds. Line B starts at 3 litres, climbs straight to 7 litres at 80 seconds and stays there. The lines cross at 60 seconds and 6 litres.": "Nước trong hai bình, tính bằng lít, theo thời gian tính bằng giây, từ 0 đến 100. Đường A bắt đầu từ không và đi thẳng lên 10 lít ở 100 giây. Đường B bắt đầu từ 3 lít, đi thẳng lên 7 lít ở 80 giây rồi giữ nguyên. Hai đường cắt nhau ở 60 giây và 6 lít."

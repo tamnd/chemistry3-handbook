@@ -1,0 +1,12 @@
+key: usgsstone2025
+type: report
+authors: [Jason Christopher Willett]
+title: "Mineral Commodity Summaries 2025: Stone (Crushed)"
+publisher: U.S. Geological Survey
+year: 2025
+url: https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-stone-crushed.pdf
+accessed: 2026-12-24
+open: true
+note: "Average unit value of crushed stone in the United States in 2024, an estimate: 17.50 dollars per metric ton."
+uses:
+  T1/12: "One mark on the ruler of prices, an estimate for 2024."

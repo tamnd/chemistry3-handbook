@@ -1,0 +1,74 @@
+# F7, chapter 8. Four molecules and the four steps from the shape to the rows of the vibrations. The still picture is figs/F7/f7-08-summary-count-wiggles.py.
+# The checks: the counts of figs/F7/_f7_08.py, which has them from the matrices of the groups.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Molecule (1 to 4)", vi: "Phân tử (1 đến 4)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: step
+    label: {en: "Step (1 to 4)", vi: "Bước (1 đến 4)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: all
+    label: {en: "All movements, 3N", vi: "Mọi chuyển động, 3N"}
+    digits: 0
+  - key: vib
+    label: {en: "Vibrations", vi: "Dao động"}
+    digits: 0
+  - key: places
+    label: {en: "Different frequencies", vi: "Tần số khác nhau"}
+    digits: 0
+say:
+  stay:
+    en: "Step 1: for each class count the atoms that stay in their places."
+    vi: "Bước 1: với mỗi lớp, đếm các nguyên tử ở lại chỗ của mình."
+  times:
+    en: "Step 2: multiply by the number of the move. This is the character of all movements."
+    vi: "Bước 2: nhân với số của phép. Đây là đặc số của mọi chuyển động."
+  away:
+    en: "Step 3: take away travel and turning."
+    vi: "Bước 3: bớt đi phần đi và phần quay."
+  rows:
+    en: "Step 4: find the rows. Each letter is one frequency, and a pair or a triple shares it."
+    vi: "Bước 4: tìm các hàng. Mỗi chữ là một tần số, và một cặp hay một bộ ba dùng chung nó."
+checks:
+  - in: {which: 1, step: 1, turn: 20, tilt: 20}
+    out: {all: 9, vib: 3, places: 3, say: stay}
+  - in: {which: 1, step: 2, turn: 20, tilt: 20}
+    out: {all: 9, vib: 3, places: 3, say: times}
+  - in: {which: 1, step: 4, turn: 20, tilt: 20}
+    out: {all: 9, vib: 3, places: 3, say: rows}
+  - in: {which: 2, step: 1, turn: 20, tilt: 20}
+    out: {all: 12, vib: 6, places: 4, say: stay}
+  - in: {which: 2, step: 2, turn: 20, tilt: 20}
+    out: {all: 12, vib: 6, places: 4, say: times}
+  - in: {which: 2, step: 4, turn: 20, tilt: 20}
+    out: {all: 12, vib: 6, places: 4, say: rows}
+  - in: {which: 3, step: 1, turn: 20, tilt: 20}
+    out: {all: 15, vib: 9, places: 4, say: stay}
+  - in: {which: 3, step: 2, turn: 20, tilt: 20}
+    out: {all: 15, vib: 9, places: 4, say: times}
+  - in: {which: 3, step: 4, turn: 20, tilt: 20}
+    out: {all: 15, vib: 9, places: 4, say: rows}
+  - in: {which: 4, step: 3, turn: 20, tilt: 20}
+    out: {all: 21, vib: 15, places: 6, say: away}
+  - in: {which: 4, step: 4, turn: 20, tilt: 20}
+    out: {all: 21, vib: 15, places: 6, say: rows}

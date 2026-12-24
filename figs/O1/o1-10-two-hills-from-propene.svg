@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="257.29pt" viewBox="0 0 386.72 257.29">
 <!-- figure o1-10-two-hills-from-propene from figs/O1/o1-10-two-hills-from-propene.py, function hills; fig:alk-two-hills -->
-<metadata id="m3-figure">{"name": "o1-10-two-hills-from-propene", "source": "figs/O1/o1-10-two-hills-from-propene.py", "function": "hills", "labels": ["fig:alk-two-hills"], "sha256": "771cbe2d90f199b3e3bd6323fb3e535c960c75c27aa20bc27b672e361cd53127", "kind": "energy-profile", "alt": "A valley in the middle: propene and hydrogen bromide. To the right a lower first hill, a valley with the secondary cation, a small second hill and the end 2-bromopropane, 82.6 kilojoules per mole below the start. To the left a higher first hill, a higher valley with the primary cation, and the end 1-bromopropane, 76.1 below the start."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-two-hills-from-propene", "source": "figs/O1/o1-10-two-hills-from-propene.py", "function": "hills", "labels": ["fig:alk-two-hills"], "sha256": "7f39063e2d0b2e407a9dbb5d2ab707d88283cdf50bd7efe70a14e4f0b157bce0", "kind": "energy-profile", "alt": "A valley in the middle: propene and hydrogen bromide. To the right a lower first hill, a valley with the secondary cation, a small second hill and the end 2-bromopropane, 82.6 kilojoules per mole below the start. To the left a higher first hill, a higher valley with the primary cation, and the end 1-bromopropane, 76.1 below the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

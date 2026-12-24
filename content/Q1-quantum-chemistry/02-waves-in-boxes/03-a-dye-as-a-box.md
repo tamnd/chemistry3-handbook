@@ -31,7 +31,7 @@ $$ \Delta E = \frac{h^2}{8m_\mathrm{e}L^2}\left[\left(\frac N2 + 1\right)^2 - \l
 Two things fight here. More electrons climb to higher levels, where the steps are longer. A longer box makes all steps shorter. The length wins, because it is squared. So the longer chain asks for a smaller photon, and that is redder light.
 
 With $L$ from @eq:box-dye-length and the wavelength $\lambda = hc/\Delta E$ of the photon, all constants come together in one length:
-$$ \lambda = \frac{8m_\mathrm{e}c\,(139\ \mathrm{pm})^2}{h}\;\frac{N^2}{N + 1} = 63.7\ \mathrm{nm} \times \frac{N^2}{N+1}. $$ {#eq:box-kuhn}
+$$ \lambda = \frac{8m_\mathrm{e}c\,(139\ \mathrm{pm})^2}{h}\;\frac{N^2}{N + 1} = \qty{63.7}{nm} \times \frac{N^2}{N+1}. $$ {#eq:box-kuhn}
 
 ::: example ex:box-four-dyes (Four dyes, no free number)
 For the first dye $N = 6$, so

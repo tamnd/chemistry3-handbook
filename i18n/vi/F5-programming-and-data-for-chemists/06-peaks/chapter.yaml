@@ -1,0 +1,54 @@
+title: "Các pic"
+budget: 44
+concepts: [baseline, perpendicular-drop, peak-asymmetry]
+figures:
+  - f5-06-opening-two-floors
+  - f5-06-three-views-chromatogram
+  - f5-06-strips
+  - f5-06-strip-code
+  - f5-06-share-inside
+  - f5-06-move-the-limits
+  - f5-06-error-area-is-given
+  - f5-06-check-limits
+  - f5-06-kinds-of-floor
+  - f5-06-drag-the-floor
+  - f5-06-foot-to-foot
+  - f5-06-floor-on-a-tail
+  - f5-06-negative-area
+  - f5-06-run-without-sample
+  - f5-06-floor-from-quiet-places
+  - f5-06-error-draw-by-hand
+  - f5-06-check-floor
+  - f5-06-valley-cut
+  - f5-06-who-gives-to-whom
+  - f5-06-push-them-together
+  - f5-06-valley-disappears
+  - f5-06-two-bells-at-once
+  - f5-06-three-bells-or-two
+  - f5-06-skim-the-shoulder
+  - f5-06-check-valley
+  - f5-06-where-a-tail-comes-from
+  - f5-06-front-and-back
+  - f5-06-grow-a-tail
+  - f5-06-top-moves
+  - f5-06-height-or-area
+  - f5-06-check-tail
+  - f5-06-readings-on-a-peak
+  - f5-06-slide-the-readings
+  - f5-06-error-against-step
+  - f5-06-noise-in-strips
+  - f5-06-lab-drop-from-above
+  - f5-06-lab-row-of-pixels
+  - f5-06-lab-wider-and-lower
+  - f5-06-real-three-floors
+  - f5-06-problem-three-peaks
+  - f5-06-problem-two-people
+  - f5-06-answer-three-peaks
+  - f5-06-summary-peaks
+sims: []
+data: [F5/liquid-chromatogram]
+sources: [enmark2026, fischer2023, forssen2026, ohaver2026, wikipediaexgaussian2026]
+source: content/F5-programming-and-data-for-chemists/06-peaks/chapter.yaml
+source_hash: f2e80f97
+translator: agent:vi-2026-12
+reviewed_by: ""

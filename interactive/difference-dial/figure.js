@@ -47,7 +47,7 @@ chbFigure("difference-dial", (function () {
         if (y >= -1) pts.push([x, y]);
       }
       out.push(f.path(pts, hex, 2.2));
-      out.push(text("lab", 414, 192, m.phi < 0 ? (vi ? "có mức dừng" : "there is a level") : (vi ? "không có mức dừng" : "no level"), "end", ' style="fill:' + hex + '"'));
+      out.push(text("lab", 414, 192, m.phi < 0 ? (vi ? "có một mức" : "there is a level") : (vi ? "không có mức nào" : "no level"), "end", ' style="fill:' + hex + '"'));
       return out.join("");
     },
   };

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-05-error-sn2-on-carbonyl from figs/O2/o2-05-error-sn2-on-carbonyl.py, function error; fig:acy-error-sn2 -->
-<metadata id="m3-figure">{"name": "o2-05-error-sn2-on-carbonyl", "source": "figs/O2/o2-05-error-sn2-on-carbonyl.py", "function": "error", "labels": ["fig:acy-error-sn2"], "sha256": "47c174fe89f427b7b4c1a14ea945cb9ea0de17c70fd06298efe0677ea37abf71", "kind": "mechanism", "alt": "Two panels. Left, with a red cross: hydroxide and ethyl acetate with two arrows, one from hydroxide to the carbon atom and one from the bond between carbon and oxygen to the oxygen atom of the OCH2CH3 group; nothing happens at the C=O. Right, with a green hook: the first arrow is the same, and the second one goes from the C=O bond up to its oxygen atom."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-error-sn2-on-carbonyl", "source": "figs/O2/o2-05-error-sn2-on-carbonyl.py", "function": "error", "labels": ["fig:acy-error-sn2"], "sha256": "dc62f5a7b6bd4fd23954737f0b87f65f0c82cd6bc04b19c68ac806ce8da15d56", "kind": "mechanism", "alt": "Two panels. Left, with a red cross: hydroxide and ethyl acetate with two arrows, one from hydroxide to the carbon atom and one from the bond between carbon and oxygen to the oxygen atom of the OCH2CH3 group; nothing happens at the C=O. Right, with a green hook: the first arrow is the same, and the second one goes from the C=O bond up to its oxygen atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

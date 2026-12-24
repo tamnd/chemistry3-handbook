@@ -1,0 +1,72 @@
+# F7, chapter 8. Sulfur hexafluoride under one move of each of its ten classes, with rings at the atoms that stay. The still picture is figs/F7/f7-08-who-stays-in-sf6.py.
+# The checks: the atoms that a matrix from figs/F7/_f7_groups.py leaves in their places, and the trace of the matrix.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Class (1 is E, then in the order of the table)", vi: "Lớp (1 là E, rồi theo thứ tự của bảng)"}
+    min: 1
+    max: 10
+    step: 1
+    start: 4
+  - key: go
+    label: {en: "How much of the move is done, percent", vi: "Đã làm bao nhiêu của phép, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: stay
+    label: {en: "Atoms that stay", vi: "Số nguyên tử ở lại"}
+    digits: 0
+  - key: times
+    label: {en: "Number of the move", vi: "Số của phép"}
+    digits: 0
+  - key: all
+    label: {en: "Product", vi: "Tích"}
+    digits: 0
+say:
+  same:
+    en: "The move E. All seven atoms stay."
+    vi: "Phép E. Cả bảy nguyên tử ở lại."
+  none:
+    en: "Only the sulfur atom stays. It lies on every element of the molecule."
+    vi: "Chỉ nguyên tử sulfur ở lại. Nó nằm trên mọi yếu tố đối xứng của phân tử."
+  three:
+    en: "Three atoms stay: the sulfur atom and two fluorine atoms that lie on the axis or in the mirror."
+    vi: "Ba nguyên tử ở lại: nguyên tử sulfur và hai nguyên tử fluorine nằm trên trục hay trong gương."
+  five:
+    en: "Five atoms stay: this mirror holds the sulfur atom and four fluorine atoms."
+    vi: "Năm nguyên tử ở lại: gương này chứa nguyên tử sulfur và bốn nguyên tử fluorine."
+checks:
+  - in: {which: 1, go: 100, turn: 25, tilt: 20}
+    out: {stay: 7, times: 3, all: 21, say: same}
+  - in: {which: 2, go: 100, turn: 25, tilt: 20}
+    out: {stay: 1, times: 0, all: 0, say: none}
+  - in: {which: 3, go: 100, turn: 25, tilt: 20}
+    out: {stay: 1, times: -1, all: -1, say: none}
+  - in: {which: 4, go: 100, turn: 25, tilt: 20}
+    out: {stay: 3, times: 1, all: 3, say: three}
+  - in: {which: 5, go: 100, turn: 25, tilt: 20}
+    out: {stay: 3, times: -1, all: -3, say: three}
+  - in: {which: 6, go: 100, turn: 25, tilt: 20}
+    out: {stay: 1, times: -3, all: -3, say: none}
+  - in: {which: 7, go: 100, turn: 25, tilt: 20}
+    out: {stay: 1, times: 0, all: 0, say: none}
+  - in: {which: 8, go: 100, turn: 25, tilt: 20}
+    out: {stay: 3, times: 1, all: 3, say: three}
+  - in: {which: 9, go: 100, turn: 25, tilt: 20}
+    out: {stay: 1, times: -1, all: -1, say: none}
+  - in: {which: 10, go: 100, turn: 25, tilt: 20}
+    out: {stay: 5, times: 1, all: 5, say: five}

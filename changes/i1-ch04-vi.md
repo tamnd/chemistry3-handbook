@@ -1,2 +1,0 @@
-- Added: Chapter 4 of I1, "Hydrogen", in Vietnamese, with the Vietnamese labels of 43 figures.
-- Changed: I1 Chapter 4, 8 displayed equations write their numbers with `\qty`. The values are the same.

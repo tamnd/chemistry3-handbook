@@ -1,2 +1,0 @@
-- Added: The plan of volume I1, Main Group Chemistry, with 14 chapters and its two milestone pages.
-- Changed: The roadmap entry of I1 has 753 kJ/mol for the Born-Landé estimate of salt, and home labs with water, salt, food, paper and models only.

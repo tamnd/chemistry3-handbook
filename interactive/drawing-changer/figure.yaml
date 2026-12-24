@@ -1,0 +1,58 @@
+# O2, chapter 13. β-Glucose as a ladder, a flat ring, a chair and a skeleton. Each drawing gives the places of the same atoms. From the ladder to
+# the ring the bonds turn and the chain curls; after that the atoms go in straight lines. The places come from the helper figs/O2/_o2_13.py (stages). The still picture
+# is figs/O2/o2-13-drawing-changer.py.
+inputs:
+  - key: step
+    label: {en: "Drawing: 0 ladder, 1 flat ring, 2 chair, 3 skeleton", vi: "Hình vẽ: 0 thang, 1 vòng phẳng, 2 ghế, 3 khung"}
+    min: 0
+    max: 3
+    step: 0.05
+    start: 0
+  - key: numbers
+    label: {en: "Numbers: 0 hide, 1 show", vi: "Số thứ tự: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: oxygens
+    label: {en: "Oxygen atoms that carbon 1 holds", vi: "Số nguyên tử oxygen mà carbon 1 giữ"}
+    digits: 0
+say:
+  ladder:
+    en: "The ladder. The chain is open, and carbon 1 is at the top with a double bond to oxygen."
+    vi: "Hình thang. Mạch đang mở, và carbon 1 ở trên cùng, có liên kết đôi với oxygen."
+  closing:
+    en: "The chain curls, so what was right goes down. The OH of carbon 5 comes round to carbon 1, and the dotted line is the bond that will form."
+    vi: "Mạch cuộn lại, nên nhóm ở bên phải đi xuống dưới. Nhóm OH của carbon 5 vòng tới carbon 1, và nét chấm là liên kết sắp hình thành."
+  flat:
+    en: "The flat ring. Up and down are true, and the shape of the ring is not."
+    vi: "Vòng phẳng. Phía trên và phía dưới là đúng, còn hình dạng của vòng thì không đúng."
+  bending:
+    en: "The flat ring bends. What was up stays up, and what was down stays down."
+    vi: "Vòng phẳng uốn lại. Nhóm nào ở trên vẫn ở trên, nhóm nào ở dưới vẫn ở dưới."
+  chair:
+    en: "The chair. Now the shape is right too, and all five groups point outward."
+    vi: "Hình ghế. Bây giờ hình dạng cũng đúng, và cả năm nhóm đều hướng ra ngoài."
+  spreading:
+    en: "The chair spreads out into the page. Up and down will become full and broken wedges."
+    vi: "Ghế trải phẳng ra trang giấy. Trên và dưới sẽ trở thành nét nêm liền và nét nêm đứt."
+  skeleton:
+    en: "The skeleton. A full wedge comes toward you, and a broken one goes away from you."
+    vi: "Hình khung. Nét nêm liền hướng về phía bạn, còn nét nêm đứt hướng ra xa bạn."
+# By hand: the C=O of the open chain has one oxygen atom, and carbon 1 of a ring has two.
+checks:
+  - in: {step: 0, numbers: 1}
+    out: {oxygens: 1, say: ladder}
+  - in: {step: 0.5, numbers: 0}
+    out: {oxygens: 1, say: closing}
+  - in: {step: 1, numbers: 1}
+    out: {oxygens: 2, say: flat}
+  - in: {step: 1.5, numbers: 1}
+    out: {oxygens: 2, say: bending}
+  - in: {step: 2, numbers: 1}
+    out: {oxygens: 2, say: chair}
+  - in: {step: 2.5, numbers: 1}
+    out: {oxygens: 2, say: spreading}
+  - in: {step: 3, numbers: 0}
+    out: {oxygens: 2, say: skeleton}

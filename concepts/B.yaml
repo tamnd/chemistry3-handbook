@@ -27,7 +27,7 @@
     vi: protein
   forms:
     en: [proteins]
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [peptide-bond]
 - id: enzyme
   term:
@@ -43,7 +43,7 @@
     vi: hằng số Michaelis
   forms:
     en: [Michaelis constants]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/01-why-more-stops-helping
   prerequisites: [enzyme, rate-constant]
 - id: nucleic-acid
   term:
@@ -51,7 +51,7 @@
     vi: nucleic acid
   forms:
     en: [nucleic acids]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/01-three-parts-of-a-nucleotide
   prerequisites: [molecule]
 - id: biomolecule
   term:
@@ -71,7 +71,7 @@
   term:
     en: hydrophobic effect
     vi: hiệu ứng kị nước
-  home: B1/02-water-weak-bonds-and-ph
+  home: B1/02-water-weak-bonds-and-ph/02-why-oil-hides
   prerequisites: [hydrogen-bond, entropy]
 - id: zwitterion
   term:
@@ -141,13 +141,13 @@
   term:
     en: denaturation
     vi: sự biến tính
-  home: B1/05-folding
+  home: B1/05-folding/01-the-egg-turns-white
   prerequisites: [protein]
 - id: protein-folding
   term:
     en: folding
     vi: sự cuộn gấp protein
-  home: B1/05-folding
+  home: B1/05-folding/02-the-chain-knows
   prerequisites: [protein, hydrophobic-effect]
 - id: ligand-binding-curve
   term:
@@ -213,7 +213,7 @@
     vi: số vòng xúc tác
   forms:
     en: [turnover numbers]
-  home: B1/08-michaelis-menten-kinetics
+  home: B1/08-michaelis-menten-kinetics/03-what-the-two-numbers-say
   prerequisites: [enzyme]
 - id: enzyme-inhibitor
   term:
@@ -257,7 +257,7 @@
     vi: lipid
   forms:
     en: [lipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [biomolecule]
 - id: phospholipid
   term:
@@ -265,7 +265,7 @@
     vi: phospholipid
   forms:
     en: [phospholipids]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/01-tails-and-heads
   prerequisites: [lipid]
 - id: lipid-bilayer
   term:
@@ -273,7 +273,7 @@
     vi: lớp kép lipid
   forms:
     en: [bilayers]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/02-ball-or-sheet
   prerequisites: [phospholipid, hydrophobic-effect]
 - id: membrane-permeability
   term:
@@ -281,7 +281,7 @@
     vi: tính thấm của màng
   forms:
     en: [permeabilities]
-  home: B1/11-lipids-and-membranes
+  home: B1/11-lipids-and-membranes/04-who-may-pass
   prerequisites: [lipid-bilayer]
 - id: nucleotide
   term:
@@ -289,7 +289,7 @@
     vi: nucleotide
   forms:
     en: [nucleotides]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/01-three-parts-of-a-nucleotide
   prerequisites: [nucleic-acid]
 - id: base-pair
   term:
@@ -297,7 +297,7 @@
     vi: cặp base
   forms:
     en: [base pairs]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/02-two-chains-one-shape
   prerequisites: [nucleotide, hydrogen-bond]
 - id: double-helix
   term:
@@ -305,13 +305,13 @@
     vi: chuỗi xoắn kép
   forms:
     en: [double helices]
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/02-two-chains-one-shape
   prerequisites: [base-pair]
 - id: dna-melting
   term:
     en: melting of DNA
     vi: sự nóng chảy DNA
-  home: B1/12-nucleic-acids
+  home: B1/12-nucleic-acids/03-stack-and-melt
   prerequisites: [double-helix]
 - id: specific-activity
   term:

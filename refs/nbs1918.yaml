@@ -8,3 +8,5 @@ year: 1918
 url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular44e2.pdf
 open: true
 note: It gives the specific rotation of sucrose as 66.5 for solutions of 5 to 25 percent and 66.10 at 50 percent, values for five other sugars, and the parts of a polarimeter.
+uses:
+  O2/13: "The specific rotations of sucrose, glucose and fructose at ten percent, and of the mixture that forms when sucrose is cut (Tables 25 and 26, read in the scan)."

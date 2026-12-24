@@ -1,0 +1,78 @@
+# F7, chapter 10. The four filled outer orbitals of water, each after one of the four moves. The still picture is figs/F7/f7-10-clouds-of-water.py.
+# The sizes are only a sketch. The prices are those of the text.
+uses: space
+inputs:
+  - key: level
+    label: {en: "Orbital, counted from the lowest", vi: "Orbital, đếm từ mức thấp nhất"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: do
+    label: {en: "Move (0 none, 1 half turn, 2 mirror in the plane of the molecule, 3 mirror across it)", vi: "Phép (0 không, 1 nửa vòng, 2 gương trong mặt phẳng phân tử, 3 gương cắt ngang)"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: cost
+    label: {en: "Price of one electron, eV", vi: "Giá của một electron, eV"}
+    digits: 1
+  - key: sign
+    label: {en: "Number of the orbital for this move", vi: "Con số của orbital với phép này"}
+    digits: 0
+say:
+  none:
+    en: "Nothing is done yet. Choose a move and watch the signs."
+    vi: "Chưa làm gì cả. Hãy chọn một phép và theo dõi các dấu."
+  same:
+    en: "Each sign stands where the same sign stood. The orbital gets the number 1."
+    vi: "Mỗi dấu nằm ở chỗ của dấu giống nó. Orbital nhận con số 1."
+  opposite:
+    en: "Plus and minus have changed places. The orbital gets the number −1."
+    vi: "Dấu cộng và dấu trừ đã đổi chỗ cho nhau. Orbital nhận con số −1."
+checks:
+  - in: {level: 1, do: 0, turn: 0, tilt: 0}
+    out: {cost: 32.4, sign: 1, say: none}
+  - in: {level: 1, do: 1, turn: 0, tilt: 0}
+    out: {cost: 32.4, sign: 1, say: same}
+  - in: {level: 1, do: 2, turn: 0, tilt: 0}
+    out: {cost: 32.4, sign: 1, say: same}
+  - in: {level: 1, do: 3, turn: 0, tilt: 0}
+    out: {cost: 32.4, sign: 1, say: same}
+  - in: {level: 2, do: 0, turn: 0, tilt: 0}
+    out: {cost: 18.7, sign: 1, say: none}
+  - in: {level: 2, do: 1, turn: 0, tilt: 0}
+    out: {cost: 18.7, sign: -1, say: opposite}
+  - in: {level: 2, do: 2, turn: 0, tilt: 0}
+    out: {cost: 18.7, sign: 1, say: same}
+  - in: {level: 2, do: 3, turn: 0, tilt: 0}
+    out: {cost: 18.7, sign: -1, say: opposite}
+  - in: {level: 3, do: 0, turn: 0, tilt: 0}
+    out: {cost: 14.8, sign: 1, say: none}
+  - in: {level: 3, do: 1, turn: 0, tilt: 0}
+    out: {cost: 14.8, sign: 1, say: same}
+  - in: {level: 3, do: 2, turn: 0, tilt: 0}
+    out: {cost: 14.8, sign: 1, say: same}
+  - in: {level: 3, do: 3, turn: 0, tilt: 0}
+    out: {cost: 14.8, sign: 1, say: same}
+  - in: {level: 4, do: 0, turn: 0, tilt: 0}
+    out: {cost: 12.6, sign: 1, say: none}
+  - in: {level: 4, do: 1, turn: 0, tilt: 0}
+    out: {cost: 12.6, sign: -1, say: opposite}
+  - in: {level: 4, do: 2, turn: 0, tilt: 0}
+    out: {cost: 12.6, sign: -1, say: opposite}
+  - in: {level: 4, do: 3, turn: 0, tilt: 0}
+    out: {cost: 12.6, sign: 1, say: same}
