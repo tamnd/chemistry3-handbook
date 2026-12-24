@@ -35,7 +35,9 @@ Table 3 gives 14961.3 cal/mol for the heat of vaporization at 420 °C. The diffe
 
 The tables were typed two times from an image of page 342, the first time row by row and the second time column by column. The same program typed both, and it knew the first typing. It then compared the typing with the image once more. No person has compared the tables with the paper yet. `fetch.py --check` compares the two typings and tests the columns against each other.
 
-## Uncertainty, in the words of the authors as we understand them
+## Uncertainty
+
+This is what the authors say, as we understand them.
 
 - The probable error of the mean is about 0.02 percent for the enthalpy and 0.1 percent for the heat capacity (page 343). The heat capacity can be uncertain by up to 0.3 percent between 25 and 425 °C, and by more outside.
 - The vapour pressure at the boiling point has 0.03 percent (page 344).
