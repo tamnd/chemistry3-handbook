@@ -1,0 +1,11 @@
+key: wikipediaocean2026
+type: web
+title: "Ocean"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ocean
+accessed: 2026-12-24
+open: true
+note: "The table of the oceans adds up to 1.335 billion cubic kilometres, and the box at the top of the page has 1.37. The year is the year of reading. The papers that the page cites were not opened."
+uses:
+  S15/09: "The volume of all oceans."

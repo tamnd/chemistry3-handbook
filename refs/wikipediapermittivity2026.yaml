@@ -1,0 +1,11 @@
+key: wikipediapermittivity2026
+type: web
+title: "Relative permittivity"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Relative_permittivity"
+accessed: 2026-12-24
+open: true
+note: "78.4 for water at 25 degrees Celsius, and 1.89 for hexane at 20 degrees."
+uses:
+  B1/02: "How much water and hexane weaken the pull between two charges."

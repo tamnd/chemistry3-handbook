@@ -33,7 +33,7 @@ The first part of the word is Greek and means "same". The uneven break has the n
 A chlorine atom has seven outer electrons, three pairs and one single electron. We write the dot and often leave out the pairs. The dot is not a charge, and a radical can be neutral, as both of these are.
 
 Which of the two breaks costs less? In a gas you can compute it. The even break costs the bond energy, for that is how the bond energy was defined (@def:bon-bond-energy). For hydrogen chloride this is 431.6 kJ/mol [@blanksby2003]. To get ions from the two atoms, the electron of the hydrogen atom must also move over to chlorine. Tearing it off costs 1312 kJ/mol, and chlorine gives back 349 (P1, Chapter 8). So the uneven break costs
-$$ 431.6 + 1312 - 349 = \qty{1395}{kJ/mol}. $$
+$$ \qty{431.6}{} + 1312 - 349 = \qty{1395}{kJ/mol}. $$
 That is more than three times as much. In a gas, and also in oil or in rubber, hydrogen chloride would break evenly.
 
 But hydrogen chloride in water gives ions at once and no radicals at all. The reason is the water. It surrounds both ions and holds them, and this pays back more than the 1395. So the place decides which way a bond goes. Water and other polar solvents help ions. Where nothing holds an ion, look for radicals.

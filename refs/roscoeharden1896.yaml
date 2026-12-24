@@ -1,0 +1,12 @@
+key: roscoeharden1896
+type: book
+title: "A New View of the Origin of Dalton's Atomic Theory"
+authors: [Henry E. Roscoe, Arthur Harden]
+publisher: "Macmillan, London and New York"
+year: 1896
+url: https://archive.org/details/newviewoforigino00rosc
+accessed: 2026-12-24
+open: true
+note: "The notebooks of Dalton, printed from the papers of the society in Manchester. We read pages 28 to 31, 47 to 49, 84, 117, 148 and 159 as machine text."
+uses:
+  F6/06: "The table of 6 September 1803, the analyses behind it, and the letter to Berzelius of 1812."

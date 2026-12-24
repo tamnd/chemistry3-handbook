@@ -1,0 +1,12 @@
+key: guardi2025
+type: dataset
+authors: [Giorgia Guardi, Magdalena Seiler, Stefan Wagner, Astrid Pundt]
+title: "Data from \"Applicability range of Potential Step Chronoamperometry for the Determination of the Diffusion Coefficients of Hydrogen and Lithium in Host Materials\""
+publisher: Zenodo
+year: 2025
+url: https://zenodo.org/records/17543696
+accessed: 2026-12-24
+open: true
+note: "Data set, licence CC BY 4.0. The rows that the book uses are in data/P7/palladium-step."
+uses:
+  P7/09: "The current of two palladium foils after steps of the voltage."

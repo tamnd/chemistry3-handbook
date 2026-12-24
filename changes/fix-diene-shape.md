@@ -1,1 +1,0 @@
-- Fixed: the shape of penta-2,3-diene in the figure of O1 Chapter 6 that shows where each test for a hand fails. Both ends lay nearly in one plane; now they stand at right angles, as the text beside the figure says.

@@ -1,0 +1,14 @@
+key: hodgkin1952
+type: article
+authors: [Alan L. Hodgkin, Andrew F. Huxley]
+title: "A quantitative description of membrane current and its application to conduction and excitation in nerve"
+journal: The Journal of Physiology
+volume: 117
+number: 4
+year: 1952
+pages: "500-544"
+doi: 10.1113/jphysiol.1952.sp004764
+open: false
+note: Only the title and the place were read, at Crossref.
+uses:
+  P7/08: "The date and the title of the paper."
