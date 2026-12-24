@@ -3,7 +3,8 @@
 import math
 
 from _f7 import group, page
-from _f7_08 import METHANE, ball_and_stick, counted, formula, rows
+from _f7_08 import rows
+from _f7_09 import METHANE, ball_and_stick, counted, formula
 
 from chb.figlib import FULL, figure
 

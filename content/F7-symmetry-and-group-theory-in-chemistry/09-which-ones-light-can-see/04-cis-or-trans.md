@@ -54,7 +54,7 @@ What should you write in your notebook, then? A sentence with its degree of trus
 
 ## Carbon monoxide on a metal {#sec:see-carbonyls}
 
-The same count works for more than two bonds. The molecule carbon monoxide is a favourite of those who count, because its bond stretches at a high wavenumber where little else lies, and because its bands are strong. Put one arrow on each bond of carbon monoxide and ask which arrows stay (@prop:wig-stretches). Then read the two columns (@fig:see-carbonyls).
+The same count works for more than two bonds. The molecule carbon monoxide is a favourite of those who count, because its bond stretches at a high wavenumber where little else lies, and because its bands are strong. (Such compounds are strong poisons. You find only their numbers here.) Put one arrow on each bond of carbon monoxide and ask which arrows stay (@prop:wig-stretches). Then read the two columns (@fig:see-carbonyls).
 
 ::: figure fig:see-carbonyls {fig=f7-09-carbonyls-counted width=1}
 Eight complexes with carbon monoxide, counted. L is any other partner, taken as a ball.

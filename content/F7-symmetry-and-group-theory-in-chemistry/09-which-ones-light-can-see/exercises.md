@@ -7,7 +7,7 @@ The rows of infrared and of Raman light are in the table of @sec:see-table. In $
 ## First steps
 
 ::: exercise exr:see-four-gases {level=1 kind=context}
-A camera for infrared light looks for gas that leaks out of a pipe. It sees a gas only if the gas takes infrared light.
+A camera for infrared light looks for gas that leaks out of a pipe. It sees a gas only if the gas takes infrared light. (Hydrogen chloride and carbon monoxide are poisonous. This is one reason why people look for leaks with a camera, from far away.)
 
 (a) The pipe can hold oxygen $\ce{O2}$, hydrogen chloride $\ce{HCl}$, dinitrogen oxide $\ce{N2O}$ or carbon monoxide $\ce{CO}$. For which of them is the camera blind?
 
