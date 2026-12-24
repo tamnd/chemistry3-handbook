@@ -86,7 +86,7 @@ $R_\ell$ is the resistance of the vinegar between the strips. We expect that the
 
 **How large is $R_\ell$?** The ions tell you. Vinegar of 5 percent has 0.83 mol/L of acetic acid, but only one molecule in about 220 has given its $\ce{H+}$ away. So there are 3.8 mmol/L of $\ce{H+}$ and as many acetate ions. The bricks of Chapter 1 (@law:mob-independent-ions) give 0.15 S/m, a thirtieth part of what sea water has. Two faces of 5 cm² at a distance of 3 cm would then have 400 ohm between them. The ions also take the way around, past the edges and from the back of the strips. In a glass without walls this would bring the resistance down to about 105 ohm. Your glass lies between the two, and we take 150 ohm.
 
-This is why the five resistors have 1000 ohm and not 100. Behind 100 ohm the current would be three times as large, and the vinegar would take nearly all the volts. The logarithm would be hidden.
+This is why the five resistors have 1000 ohm and not 100. With 100 ohm in each, the currents would be two to seven times as large. Of the whole fall of 365 mV the vinegar would take about 300 mV. The logarithm would be hidden.
 
 ## The analysis
 
