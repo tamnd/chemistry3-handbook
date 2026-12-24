@@ -1853,7 +1853,7 @@
     vi: toán tử chiếu
   forms:
     en: [projection operators]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [reduction-formula]
 - id: symmetry-adapted-combination
   term:
@@ -1861,7 +1861,7 @@
     vi: tổ hợp thích ứng đối xứng
   forms:
     en: [symmetry-adapted combinations]
-  home: F7/10-combining-orbitals
+  home: F7/10-combining-orbitals/02-a-sum-over-moves
   prerequisites: [projection-operator]
 - id: ligand-group-orbital
   term:
