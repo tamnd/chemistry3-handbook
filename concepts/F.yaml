@@ -1716,7 +1716,7 @@
     vi: nhóm điểm
   forms:
     en: [point groups]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-operation]
 - id: principal-axis
   term:
@@ -1724,7 +1724,7 @@
     vi: trục chính
   forms:
     en: [principal axes]
-  home: F7/02-point-groups
+  home: F7/02-point-groups/01-one-question-at-a-time
   prerequisites: [symmetry-element]
 - id: piezoelectricity
   term:
@@ -1738,7 +1738,7 @@
     vi: nhóm (toán học)
   forms:
     en: [mathematical groups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/02-what-makes-a-group
   prerequisites: [symmetry-operation]
 - id: class-of-moves
   term:
@@ -1746,7 +1746,7 @@
     vi: lớp các phép đối xứng
   forms:
     en: [classes of moves]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/05-the-same-from-another-side
   prerequisites: [mathematical-group]
 - id: subgroup
   term:
@@ -1754,7 +1754,7 @@
     vi: nhóm con
   forms:
     en: [subgroups]
-  home: F7/04-multiplication-tables
+  home: F7/04-multiplication-tables/04-groups-in-a-group
   prerequisites: [mathematical-group]
 - id: matrix-representation
   term:
@@ -1762,7 +1762,7 @@
     vi: biểu diễn ma trận
   forms:
     en: [matrix representations]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/02-they-multiply-as-the-moves
   prerequisites: [mathematical-group]
 - id: character-of-a-move
   term:
@@ -1770,7 +1770,7 @@
     vi: đặc biểu
   forms:
     en: [characters of the moves]
-  home: F7/05-moves-as-matrices
+  home: F7/05-moves-as-matrices/04-the-sum-of-the-diagonal
   prerequisites: [matrix-representation]
 - id: irreducible-representation
   term:
@@ -1808,7 +1808,7 @@
     vi: bậc tự do của phân tử
   forms:
     en: [degrees of freedom of a molecule]
-  home: F7/08-counting-wiggles
+  home: F7/08-counting-wiggles/01-three-arrows-on-each-atom
   prerequisites: []
 - id: zero-integral-rule
   term:
