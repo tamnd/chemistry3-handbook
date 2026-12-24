@@ -28,7 +28,7 @@ chbFigure("grams-in-grams-out", (function () {
       return { n: n, g: n * 44.01, say: v.m < 3 ? "little" : v.m <= 5 ? "cup" : "much" };
     },
     draw: function (v, m, t) {
-      var out = [], vi = t.lang === "vi", soda = vi ? "muối nở" : "baking soda", n = t.num(m.n, three(m.n)) + " mol";
+      var out = [], vi = t.lang === "vi", soda = "baking soda", n = t.num(m.n, three(m.n)) + " mol";
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>');
       out.push(bar(X[0], v.m, GREY) + bar(X[1], m.g, COUNTS));
       out.push(town(X[0], 54, soda, t.num(v.m, 1) + " g") + town(X[1], 54, GAS, t.num(m.g, m.g < 1 ? 2 : 1) + " g"));

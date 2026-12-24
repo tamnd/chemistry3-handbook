@@ -24,10 +24,10 @@ say:
     vi: "Nhìn từ bên cạnh, bạn thấy vòng ba nguyên tử. Bromine ở một phía, còn ion bromide đến từ phía kia."
   front:
     en: "One carbon atom stands in front of the other. The bridge is above them, and nothing covers them from below."
-    vi: "Một nguyên tử carbon đứng trước nguyên tử kia. Cầu nối nằm phía trên, còn phía dưới không có gì che."
+    vi: "Một nguyên tử carbon đứng trước nguyên tử kia. Cái cầu nằm phía trên, còn phía dưới không có gì che."
   above:
     en: "From above, the bromine atom of the bridge covers the bond between the carbon atoms. No partner gets in here."
-    vi: "Nhìn từ trên xuống, nguyên tử bromine của cầu che liên kết giữa hai nguyên tử carbon. Không chất nào vào được từ phía này."
+    vi: "Nhìn từ trên xuống, nguyên tử bromine của cái cầu che liên kết giữa hai nguyên tử carbon. Không chất nào vào được từ phía này."
   below:
     en: "From below, both carbon atoms lie open. This is the side from which the bromide ion comes."
     vi: "Nhìn từ dưới lên, cả hai nguyên tử carbon đều để hở. Đây là phía mà ion bromide đi tới."

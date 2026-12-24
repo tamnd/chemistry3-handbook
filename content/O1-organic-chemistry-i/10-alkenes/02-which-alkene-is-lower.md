@@ -62,7 +62,7 @@ The two but-2-enes to the same scale. The dashed line is the shortest way betwee
 *Suppose that an acid lets the two but-2-enes change into each other. In which ratio do they stand at 25 °C, if only the 3.1 kJ/mol count?*
 
 *Solution.* Between two valleys the ratio is $e^{\Delta/RT}$, with $RT = \qty{2.48}{kJ/mol}$ at this temperature. So
-$$ \frac{\text{E form}}{\text{Z form}} = e^{3.1/2.48} = e^{1.25} = 3.5. $$
+$$ \frac{\text{E form}}{\text{Z form}} = e^{\qty{3.1}{}/\qty{2.48}{}} = e^{\qty{1.25}{}} = \qty{3.5}{}. $$
 There are three and a half molecules of the *E* form for one of the *Z* form, or 78 % and 22 %.
 
 *Check.* No difference would give 1 to 1, and 5.7 kJ/mol would give 10 to 1. The number 3.1 lies between them, and so does the ratio.
