@@ -1,0 +1,15 @@
+key: graulich2017
+type: article
+title: "Investigating students' similarity judgments in organic chemistry"
+authors: [Nicole Graulich, Gautam Bhattacharyya]
+journal: Chemistry Education Research and Practice
+volume: "18"
+number: "4"
+pages: 774-784
+year: 2017
+doi: 10.1039/C7RP00055C
+accessed: 2026-12-24
+open: false
+note: "Only the abstract was read."
+uses:
+  O2/01: "Students who sort mechanisms by marks on the surface."

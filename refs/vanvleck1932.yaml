@@ -1,0 +1,14 @@
+key: vanvleck1932
+type: article
+authors: [J. H. Van Vleck]
+title: "Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group"
+journal: Physical Review
+volume: 41
+pages: 208-215
+year: 1932
+doi: 10.1103/PhysRev.41.208
+accessed: 2026-12-24
+open: false
+note: "Only the title was read."
+uses:
+  I2/04: "An early use of the field of a crystal for the salts of the iron group."

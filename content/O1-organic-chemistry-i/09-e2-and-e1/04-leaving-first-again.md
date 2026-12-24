@@ -46,7 +46,7 @@ The right side of @fig:eli-share-cation has something odd. 2-Bromopropane has si
 
 It even holds more strongly. For 2-bromo-2-methylbutane the third bar of @fig:eli-chance has 82 % of the inner alkene. With @eq:eli-preference this is
 
-$$ q = \frac{81.7}{18.3}\cdot\frac{6}{2} = 13.4, $$
+$$ q = \frac{\qty{81.7}{}}{\qty{18.3}{}}\cdot\frac{6}{2} = \qty{13.4}{}, $$
 
 against 7.4 in E2. The other papers of 1948 have more cases, and in each of them the cation is the more choosy one [@dhar1948].
 
@@ -75,7 +75,7 @@ You met the reason in @sec:hil-warm-hand: warmth helps the high hill more. If th
 
 *Solution.* For each molecule that is exchanged, $53.2/46.8 = 1.14$ molecules become alkene at 45 °C, and $63.6/36.4 = 1.75$ at 100 °C. This ratio grows as one rate constant divided by the other. So its logarithm follows the difference $\Delta$ of the two climbs:
 
-$$ \Delta = \frac{R \ln(1.75/1.14)}{1/T_1 - 1/T_2} = \frac{8.314 \times 0.430}{1/318 - 1/373}\ \unit{J/mol} = \qty{7.7}{kJ/mol}. $$
+$$ \Delta = \frac{R \ln(\qty{1.75}{}/\qty{1.14}{})}{1/T_1 - 1/T_2} = \frac{\qty{8.314}{} \times \qty{0.430}{}}{1/318 - 1/373}\ \unit{J/mol} = \qty{7.7}{kJ/mol}. $$
 
 *Check.* The authors also timed each way at several temperatures. In the same solvent they found climbs of 20.8 kcal/mol to the exchange and 22.1 kcal/mol to the alkene [@cooper1948temperature]. The difference is 1.3 kcal/mol, or 5.4 kJ/mol. The shares give one result and the clocks another one. So say "some kJ/mol" and do not trust the digit after the point.
 :::

@@ -1,0 +1,11 @@
+key: bionumbersmetabolites2026
+type: web
+title: "Cell Biology by the Numbers: What are the concentrations of free metabolites in cells?"
+publisher: BioNumbers
+year: 2026
+url: https://book.bionumbers.org/what-are-the-concentrations-of-free-metabolites-in-cells/
+accessed: 2026-12-24
+open: true
+note: "Glutamate about 100 mM and potassium about 200 mM in E. coli."
+uses:
+  B1/01: "Glutamate and potassium in the bacterium."

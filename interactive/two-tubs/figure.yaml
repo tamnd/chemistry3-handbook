@@ -1,0 +1,39 @@
+# E2, chapter 1. Two tubs in a chain, 1 day and 10 days. Both were in a steady state, and the tap is shut at time zero.
+# upper = exp(-t); lower = (exp(-t/10) - 0.1 exp(-t)) / 0.9, each as a share of its old store. The still picture is figs/E2/e2-01-chain.py (two).
+inputs:
+  - key: time
+    label: {en: "Days after the tap was shut", vi: "Số ngày sau khi khóa vòi"}
+    min: 0
+    max: 30
+    step: 0.5
+    start: 3
+readout:
+  - key: upper
+    label: {en: "Upper tub, percent of its old store", vi: "Bồn trên, phần trăm so với lúc đầu"}
+    unit: "%"
+    digits: 1
+  - key: lower
+    label: {en: "Lower tub, percent of its old store", vi: "Bồn dưới, phần trăm so với lúc đầu"}
+    unit: "%"
+    digits: 1
+say:
+  start:
+    en: "The tap is shut now. Both tubs still have their old level."
+    vi: "Vòi vừa khóa. Cả hai bồn còn mức nước cũ."
+  first:
+    en: "The upper tub empties fast, and all its water goes into the lower one."
+    vi: "Bồn trên cạn nhanh, và toàn bộ nước của nó chảy xuống bồn dưới."
+  waits:
+    en: "The upper tub is as good as empty. The lower one sets the time now."
+    vi: "Bồn trên gần như đã cạn. Bây giờ bồn dưới quyết định thời gian."
+checks:
+  - in: {time: 0}
+    out: {upper: 100, lower: 100, say: start}
+  - in: {time: 1}
+    out: {upper: 36.7879441171, lower: 96.4499415465, say: first}
+  - in: {time: 3}
+    out: {upper: 4.97870683679, lower: 81.7599459828, say: waits}
+  - in: {time: 10}
+    out: {upper: 0.00453999297625, lower: 40.8749890198, say: waits}
+  - in: {time: 30}
+    out: {upper: 0.0, lower: 5.53189648532, say: waits}

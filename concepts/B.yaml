@@ -11,7 +11,7 @@
     vi: amino acid
   forms:
     en: [amino acids]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [functional-group]
 - id: peptide-bond
   term:
@@ -19,7 +19,7 @@
     vi: liên kết peptide
   forms:
     en: [peptide bonds]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/01-water-leaves-a-chain-grows
   prerequisites: [amino-acid]
 - id: protein
   term:
@@ -59,13 +59,13 @@
     vi: phân tử sinh học
   forms:
     en: [biomolecules]
-  home: B1/01-the-cell-as-a-chemist-sees-it
+  home: B1/01-the-cell-as-a-chemist-sees-it/01-the-parts-list
   prerequisites: [molecule]
 - id: macromolecular-crowding
   term:
     en: crowding
     vi: sự chật chội phân tử
-  home: B1/01-the-cell-as-a-chemist-sees-it
+  home: B1/01-the-cell-as-a-chemist-sees-it/04-crowded-and-fast
   prerequisites: [biomolecule]
 - id: hydrophobic-effect
   term:
@@ -79,7 +79,7 @@
     vi: ion lưỡng cực
   forms:
     en: [zwitterions]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [amino-acid]
 - id: side-chain
   term:
@@ -87,7 +87,7 @@
     vi: mạch bên
   forms:
     en: [side chains]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/01-one-plan-twenty-ends
   prerequisites: [amino-acid]
 - id: isoelectric-point
   term:
@@ -95,7 +95,7 @@
     vi: điểm đẳng điện
   forms:
     en: [isoelectric points]
-  home: B1/03-amino-acids
+  home: B1/03-amino-acids/04-charge-and-ph
   prerequisites: [zwitterion, acid-constant]
 - id: amino-acid-residue
   term:
@@ -103,7 +103,7 @@
     vi: gốc amino acid
   forms:
     en: [residues]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/01-water-leaves-a-chain-grows
   prerequisites: [peptide-bond]
 - id: disulfide-bond
   term:
@@ -111,7 +111,7 @@
     vi: liên kết disulfide
   forms:
     en: [disulfide bonds]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/05-bridges-of-sulfur
   prerequisites: [side-chain]
 - id: ramachandran-plot
   term:
@@ -119,7 +119,7 @@
     vi: giản đồ Ramachandran
   forms:
     en: [Ramachandran plots]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/03-two-free-angles
   prerequisites: [dihedral-angle, peptide-bond]
 - id: alpha-helix
   term:
@@ -127,7 +127,7 @@
     vi: xoắn α
   forms:
     en: [α helices]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/04-helix-and-sheet
   prerequisites: [peptide-bond, hydrogen-bond]
 - id: beta-sheet
   term:
@@ -135,7 +135,7 @@
     vi: phiến β
   forms:
     en: [β sheets]
-  home: B1/04-the-peptide-chain
+  home: B1/04-the-peptide-chain/04-helix-and-sheet
   prerequisites: [peptide-bond, hydrogen-bond]
 - id: denaturation
   term:
@@ -155,13 +155,13 @@
     vi: đường cong liên kết
   forms:
     en: [binding curves]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/01-one-seat
   prerequisites: [equilibrium-constant]
 - id: cooperative-binding
   term:
     en: cooperative binding
     vi: liên kết hợp tác
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/03-four-seats
   prerequisites: [ligand-binding-curve]
 - id: hill-coefficient
   term:
@@ -169,7 +169,7 @@
     vi: hệ số Hill
   forms:
     en: [Hill numbers]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/03-four-seats
   prerequisites: [cooperative-binding]
 - id: allosteric-effect
   term:
@@ -177,13 +177,13 @@
     vi: hiệu ứng dị lập thể
   forms:
     en: [allosteric effects]
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/04-two-shapes
   prerequisites: [protein]
 - id: bohr-effect
   term:
     en: Bohr effect
     vi: hiệu ứng Bohr
-  home: B1/06-haemoglobin
+  home: B1/06-haemoglobin/05-acid-lets-go
   prerequisites: [allosteric-effect]
 - id: active-site
   term:
@@ -237,11 +237,11 @@
   prerequisites: [enzyme-inhibitor]
 - id: monosaccharide
   term:
-    en: simple sugar
+    en: monosaccharide
     vi: đường đơn
   forms:
-    en: [simple sugars]
-  home: B1/10-carbohydrates
+    en: [monosaccharides, simple sugar, simple sugars]
+  home: B1/10-carbohydrates/01-glucose-as-the-measure
   prerequisites: [functional-group]
 - id: polysaccharide
   term:
@@ -249,7 +249,7 @@
     vi: polysaccharide
   forms:
     en: [polysaccharides]
-  home: B1/10-carbohydrates
+  home: B1/10-carbohydrates/04-starch-and-paper
   prerequisites: [monosaccharide]
 - id: lipid
   term:

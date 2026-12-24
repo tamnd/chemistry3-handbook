@@ -1,0 +1,49 @@
+# E2, chapter 2. Octan-1-ol to turn. The slider shows the whole molecule, its long end or its short end. The places of the atoms are those of
+# structures/octan-1-ol.yaml, a calculated shape, and the masses those of elements.yaml. The still picture is figs/E2/e2-02-molecules.py (octanol).
+uses: space
+inputs:
+  - key: pick
+    label: {en: "Show: 0 all, 1 the long end, 2 the short end", vi: "Hiện: 0 tất cả, 1 đầu dài, 2 đầu ngắn"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 10
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -20
+    max: 20
+    step: 5
+    start: 15
+readout:
+  - key: n
+    label: {en: "Atoms shown", vi: "Số nguyên tử đang hiện"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Their share of the mass", vi: "Phần khối lượng của chúng"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "The whole molecule. Turn it until you look along the chain. Which end is nearer to you?"
+    vi: "Toàn bộ phân tử. Hãy xoay cho đến khi bạn nhìn dọc theo mạch. Đầu nào ở gần bạn hơn?"
+  long:
+    en: "The long end has only carbon and hydrogen, like petrol or the chain of a fat. It forms no hydrogen bond with water."
+    vi: "Đầu dài chỉ có carbon và hydrogen, như xăng hay mạch của chất béo. Nó không tạo liên kết hydrogen với nước."
+  short:
+    en: "The short end is one OH group. It can form hydrogen bonds with water."
+    vi: "Đầu ngắn là một nhóm OH. Nó có thể tạo liên kết hydrogen với nước."
+# By hand: 8 x 12.011 + 18 x 1.008 + 15.999 = 130.231 for the molecule, and 15.999 + 1.008 = 17.007 for OH.
+checks:
+  - in: {pick: 0}
+    out: {n: 27, share: 100, say: all}
+  - in: {pick: 1}
+    out: {n: 25, share: 86.94089732859304, say: long}
+  - in: {pick: 2}
+    out: {n: 2, share: 13.059102671406963, say: short}

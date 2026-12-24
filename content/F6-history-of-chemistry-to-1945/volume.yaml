@@ -5,7 +5,7 @@ description: >-
 slug: history-of-chemistry-to-1945
 level: undergraduate
 year: 2
-budget: 400                      # the plan counts 663; Chapters 5 and 9 are built and counted first (docs/plan/volumes/F6.md, Section 2.3)
+budget: 745                      # 14 chapters 659, solutions 50, index 3, front and back matter 32; from Chapters 5 and 9, which are built and counted (docs/plan/volumes/F6.md, Section 2.3)
 prerequisites: [S20, S21]
 math3: []
 phys3: [F7]
