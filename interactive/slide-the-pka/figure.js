@@ -37,7 +37,7 @@ chbFigure("slide-the-pka", (function () {
         out.push('<circle r="4.2" cx="' + (326 + 11 * (i % 10)) + '" cy="' + (60 + 11 * Math.floor(i / 10)) + '" fill="' + (i < given ? "none" : KEPT) + '" stroke="' + (i < given ? "currentColor" : KEPT) + '" stroke-width="1"/>');
       }
       out.push(text("num", 375, 40, vi ? "một trăm nhóm" : "a hundred groups"));
-      out.push(text("num", 375, 184, vi ? "tô đậm: còn proton" : "filled: with the proton"));
+      out.push(text("num", 375, 184, vi ? "tô đậm: còn proton" : "filled: proton kept"));
       return out.join("");
     }
   };

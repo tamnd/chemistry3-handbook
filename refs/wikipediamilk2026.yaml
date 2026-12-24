@@ -1,0 +1,12 @@
+key: wikipediamilk2026
+type: web
+title: "Milk"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Milk
+accessed: 2026-12-24
+open: true
+note: "About 32 g of protein in a litre of milk of a cow, and the pH."
+uses:
+  B1/02: "The pH and the protein of milk, for the lab with drops of vinegar."
+  B1/03: "The protein and the pH of milk."

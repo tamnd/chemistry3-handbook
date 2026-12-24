@@ -1,0 +1,11 @@
+key: bionumbersph2026
+type: web
+title: "Cell Biology by the Numbers: What is the pH of a cell?"
+publisher: BioNumbers
+year: 2026
+url: "https://book.bionumbers.org/what-is-the-ph-of-a-cell/"
+accessed: 2026-12-24
+open: true
+note: "The page gives 10 to 100 mmol/L for one unit of pH as the buffer of a cell."
+uses:
+  B1/02: "The size of the buffer in a cell, and a page for further reading."
