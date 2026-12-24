@@ -54,7 +54,7 @@ $$ H = \sum s^2. $$ {#eq:cri-concentration}
 Nếu một nước có tất cả thì $H = 1$. Nếu mười nước có bằng nhau thì $H = 10 \times 0{,}1^2 = 0{,}1$. Vậy $1/H$ nói rằng bao nhiêu nước bằng nhau sẽ cho cùng một bức tranh.
 
 ::: figure fig:cri-who-digs {fig=i1-14-who-digs-what width=1}
-Nước đứng đầu và phần của nước ấy trên thế giới, cho mười hai nguyên tố năm 2024, bên cạnh là độ tập trung $H$. Với lithium và iodine, Hoa Kỳ giữ kín con số của mình để bảo vệ từng công ti riêng. Với fluorit thì họ không có con số nào để đưa ra, và ở đó người ta đào rất ít. Vậy ba phần ấy là phần trong số còn lại của thế giới. Số liệu: Cục Khảo sát Địa chất Hoa Kỳ, xem phần ghi chú.
+Nước đứng đầu và phần của nước ấy trên thế giới, cho mười hai nguyên tố năm 2024, bên cạnh là độ tập trung $H$. Với lithium và iodine, Hoa Kỳ giữ kín con số của mình để bảo vệ từng công ty riêng. Với fluorit thì họ không có con số nào để đưa ra, và ở đó người ta đào rất ít. Vậy ba phần ấy là phần trong số còn lại của thế giới. Số liệu: Cục Khảo sát Địa chất Hoa Kỳ, xem phần ghi chú.
 :::
 
 @fig:cri-who-digs có các phần ấy. Trung Quốc làm ra 98 phần trăm gallium mới và 71 phần trăm indium. Với lưu huỳnh, nước đứng đầu có 22 phần trăm. Nếu một nước đóng cửa biên giới, người mua lưu huỳnh đi chỗ khác. Với gallium thì không có chỗ khác. Đây không chỉ là chuyện tưởng tượng: tháng 12 năm 2024, Trung Quốc ngừng xuất khẩu gallium sang Hoa Kỳ [@usgsgallium2025].
@@ -75,7 +75,7 @@ Lưu huỳnh đứng cuối trong mười hai nguyên tố nếu chỉ tính đ�
 
 ## Những nguyên tố đi kèm {#sec:cri-companions}
 
-Không ai có mỏ indium. Quặng kẽm có vài gam indium trong một tấn, và như thế là quá ít để bõ công đào [@nassar2015]. Indium đi kèm kẽm, và gallium đi kèm nhôm. Selenium và tellurium đến từ lớp bùn còn lại khi người ta làm tinh khiết đồng. Trong một lần đếm lớn, 38 trong 62 kim loại có hơn một nửa sản lượng đến theo kiểu đi kèm như vậy [@nassar2015].
+Không ai có mỏ indium. Quặng kẽm có vài gam indium trong một tấn, và như thế là quá ít để bõ công đào [@nassar2015]. Indium đi kèm kẽm, và gallium đi kèm nhôm. Selenium và tellurium đến từ lớp bùn còn lại khi người ta tinh chế đồng. Trong một lần đếm lớn, 38 trong 62 kim loại có hơn một nửa sản lượng đến theo kiểu đi kèm như vậy [@nassar2015].
 
 ::: figure fig:cri-companions {fig=i1-14-companions width=0.95}
 Cái gì đi kèm cái gì. Ở giữa là những nguyên tố trả tiền cho cái mỏ, bên ngoài là những nguyên tố đi nhờ. Không phải kẻ đi nhờ nào cũng được đón xuống tàu: phần lớn gallium ở lại trong chất thải. Theo [@nassar2015].

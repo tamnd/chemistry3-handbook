@@ -27,7 +27,7 @@ Vậy nguyên tố nào làm chiếc điện thoại ngừng lại? Trong các d
 | Công thức | Dùng để làm gì | Khi nào thì sai |
 | ------------------------ | ------------------------ | ------------------------ |
 | $\tau = M/F$ | một nguyên tử ở lại trong một kho bao lâu | khi kho lớn lên hay nhỏ đi; nó là số trung bình và không nói gì về một nguyên tử riêng |
-| $H = \sum s^2$ | bao nhiêu phần của một nguyên tố nằm trong tay vài người; $1/H$ là số bàn tay bằng nhau | khi các phần chỉ là lời đoán, hoặc khi một công ti có mỏ ở nhiều nước |
+| $H = \sum s^2$ | bao nhiêu phần của một nguyên tố nằm trong tay vài người; $1/H$ là số bàn tay bằng nhau | khi các phần chỉ là lời đoán, hoặc khi một công ty có mỏ ở nhiều nước |
 | phần phế liệu $\le (1+g)^{-T}$ | mức nhiều nhất mà tái chế có thể cho khi lượng dùng tăng | khi tuổi thọ $T$ không phải là một con số; mất mát làm phần này nhỏ hơn |
 | muối $= 2{,}54 \times$ natri | so sánh hai cái nhãn | khi natri đến từ thứ khác chứ không phải muối |
 
