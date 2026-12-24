@@ -1428,6 +1428,7 @@
 - id: pseudorandom-number
   term:
     en: pseudorandom number
+    vi: số giả ngẫu nhiên
   forms:
     en: [pseudorandom numbers]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1435,6 +1436,7 @@
 - id: random-seed
   term:
     en: seed
+    vi: hạt giống
   forms:
     en: [seeds]
   home: F5/10-random-molecules/01-chance-from-a-rule
@@ -1442,6 +1444,7 @@
 - id: monte-carlo-method
   term:
     en: Monte Carlo method
+    vi: phương pháp Monte Carlo
   forms:
     en: [Monte Carlo methods]
   home: F5/10-random-molecules/02-thirty-copies
@@ -1449,6 +1452,7 @@
 - id: metropolis-rule
   term:
     en: Metropolis rule
+    vi: quy tắc Metropolis
   home: F5/10-random-molecules/05-up-and-down-two-levels
   prerequisites: [monte-carlo-method]
 - id: adjacency-list
