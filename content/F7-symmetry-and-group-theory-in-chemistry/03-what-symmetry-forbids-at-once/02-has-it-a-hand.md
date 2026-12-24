@@ -42,7 +42,7 @@ The argument in three steps, for a paper with four flaps. Turn it, and take the 
 
 - A mirror in the list: the molecule is its own picture.
 - A centre in the list: the same.
-- An $S_4$ or an $S_6$ in the list: the same, also when there is no mirror and no centre. The next section has such a thing.
+- An $S_4$ in the list: the same, also when there is no mirror and no centre. The next section has such a thing. An $S_6$ always brings a centre with it, because $S_6$ done three times is $i$.
 
 Only the boxes with nothing but turns are left for the chiral molecules: $\mathrm{C}_n$, $\mathrm{D}_n$, and the three rare boxes $\mathrm{T}$, $\mathrm{O}$ and $\mathrm{I}$. $\mathrm{C_1}$ is one of them, with $n = 1$. Most large molecules lie there, and so most large molecules have a hand.
 

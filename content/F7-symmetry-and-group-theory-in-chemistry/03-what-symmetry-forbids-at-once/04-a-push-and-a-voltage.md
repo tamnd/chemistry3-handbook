@@ -112,7 +112,7 @@ What sits in the lighter of a stove? In the igniter of a grill that was studied 
 
 **Do not open a lighter.** It holds gas under pressure or a spring under load, and the ceramic contains lead. The photograph shows all that you need.
 
-The effect works in the other direction too. Put a voltage on the plates, and the crystal becomes a little longer or shorter. It is the same number: 2.31 pC/N is also 2.31 pm/V. One volt changes the thickness of a quartz plate by 2.31 pm. This is about a hundredth of the length of a bond.
+The effect works in the other direction too. Put a voltage on the plates, and the crystal becomes a little longer or shorter. It is the same number: 2.31 pC/N is also 2.31 pm/V. One volt changes the thickness of a quartz plate by 2.31 pm. This is between one and two hundredths of the length of a bond.
 
 That is enough for a watch. In a quartz watch sits a fork of quartz with two arms, a few millimetres long. A voltage bends the arms, and they swing back, like a tuning fork. Each swing makes a voltage again, which tells the watch that one swing is over. The fork is cut so that it swings 32 768 times in a second. This is $2^{15}$. A small circuit halves the number fifteen times, and what is left is one beat per second [@wikipediaquartzclock2026].
 

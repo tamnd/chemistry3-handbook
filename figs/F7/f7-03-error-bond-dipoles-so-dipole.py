@@ -27,7 +27,7 @@ def error(c):
     more = []
     for k in ends:
         p = xyz[k]
-        more += dart(c, v, 1.42 * p, 2.05 * p, RED, 2.2, 0.3)
+        more += dart(c, v, 2.05 * p, 1.42 * p, RED, 2.2, 0.3)
     shown(c, (mol, xyz), v, more)
     c.text((3.2, 1.05), "four polar bonds,")
     c.text((3.2, 0.5), "so a large arrow")
