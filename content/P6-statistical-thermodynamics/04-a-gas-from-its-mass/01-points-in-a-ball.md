@@ -72,7 +72,7 @@ when this number is large.
 2. Its radius is $r = L\sqrt{8m\varepsilon}/h$. So $r^3 = L^3\,(8m\varepsilon)^{3/2}/h^3$.
 3. The cube has the volume $V = L^3$.
 
-A box with three different sides gives the same. Then each direction has its own scale, the ball becomes an egg with three different half axes. The volume of an eighth of it is $\tfrac{\pi}{6}$ times their product. The product of the sides is again $V$.
+A box with three different sides gives the same. Then each direction has its own scale, and the ball becomes an egg with three different half axes. The volume of an eighth of it is $\tfrac{\pi}{6}$ times their product. The product of the sides is again $V$.
 :::
 
 The form of the box is gone. Only its volume is left. Double the volume, and there are twice as many states. This is the room in proportion to $V$ that we put in by hand in Chapter 1.

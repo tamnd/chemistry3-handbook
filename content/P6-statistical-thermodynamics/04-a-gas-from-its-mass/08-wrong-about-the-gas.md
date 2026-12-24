@@ -17,7 +17,7 @@ On the left the wrong idea: the fast atom has more. On the right the count: in t
 ::: misconception mis:mon-names (With a good microscope I could follow each atom)
 Each atom of a gas has its own path. So in principle I could give it a number, and exchanged atoms are something new?
 
-You would have to follow it through each meeting. When two waves have run through each other, nothing tells you which atom went where (@sec:mon-no-names). And the entropy would show the names. A mole of argon would have 447 J/(K mol) more, and the heats of mercury say no (@sec:mon-two-roads). We found no study about this one.
+You would have to follow it through each meeting. When two waves have run through each other, nothing tells you which atom went where (@sec:mon-no-names). The heats of mercury fit when the gas is divided by $N!$ and the crystal counts as one way (@sec:mon-two-roads). Secret names in both would change nothing that you can measure, so we leave them out. We found no study about this one.
 :::
 
 ::: misconception mis:mon-h-only-light (Planck's constant is for light and electrons)

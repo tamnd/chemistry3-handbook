@@ -93,12 +93,12 @@ Take the logarithms with $\ln N! = N\ln N - N$. Before it is $2N\ln(q/N) + 2N$. 
 A wall between two halves is taken away. Upper row: argon on both sides, and nothing happens to the entropy. Lower row: argon and neon, and the entropy of each mole grows by $R\ln2$.
 :::
 
-So the answer is "by nothing". In @fig:mon-mixing-self the lower row has argon on one side and neon on the other. There the entropy grows by $R\ln2$ for each mole, because the neon did not share its room with other neon before. @exr:mon-mixing asks you to do this count.
+So the answer is "by nothing". In @fig:mon-mixing-self the lower row has argon on one side and neon on the other. There the entropy grows by $R\ln2$ for each mole, because each gas gets twice the room and finds no atoms of its own kind there. So its $q/N$ doubles. @exr:mon-mixing asks you to do this count.
 
 But the first chapter was not wrong. There a gas went into an *empty* half. The atoms got more room, and nobody came from the other side.
 
 ::: pitfall pit:mon-not-only-secret (No secret names)
-You may think that the atoms do have names, and that we only cannot read them. Then the entropy would grow when the wall goes away, and we would not notice. A measurement decides against this. The entropy of a gas can be measured with heats, and it fits only when you divide by $N!$. If argon atoms had names, a mole would have about $R\ln(6\times10^{23}) - R = 447$ J/(K mol) more. The fifth section has a test that would see this at once.
+You may think that the atoms do have names, and that we only cannot read them. Then the entropy would grow when the wall goes away, and we would not notice. What speaks against it is the exchange that changes nothing that you can measure. The heats say something smaller. They compare a gas with its crystal. If the crystal counts as one way, the gas must be divided by $N!$. Without the division a mole of argon would have about $R\ln(6\times10^{23}) - R = 447$ J/(K mol) more, and the test in the fifth section would see this at once. But somebody can give secret names to the crystal too. Its $N$ atoms then sit on their $N$ places in $N!$ ways, both entropies get the same $k\ln N!$, and no heat sees the names.
 :::
 
 ::: check chk:mon-divide-or-not

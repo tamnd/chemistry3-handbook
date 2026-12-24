@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.72pt" height="240.93pt" viewBox="0 0 372.72 240.93">
 <!-- figure p6-04-two-roads-to-mercury from figs/P6/p6-04-two-roads-to-mercury.py, function f; fig:mon-two-roads -->
-<metadata id="m3-figure">{"name": "p6-04-two-roads-to-mercury", "source": "figs/P6/p6-04-two-roads-to-mercury.py", "function": "f", "labels": ["fig:mon-two-roads"], "sha256": "537d044e03c1853999653079e590db93f262bf1a4bb4e2cb2c0d8162f0cb6406", "kind": "graph", "alt": "An upright scale of entropy from 0 to 200 joules per kelvin and mole. On the left two arrows go up: heats of the solid, 60.0, and melting, 10.0, to 69.96. On the right the vapour begins at 190.40, and two arrows go down: vaporization 94.10 and cooling 27.24, to 69.06. Both roads end at the liquid at minus 38.88 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "p6-04-two-roads-to-mercury", "source": "figs/P6/p6-04-two-roads-to-mercury.py", "function": "f", "labels": ["fig:mon-two-roads"], "sha256": "8df5fe136b2577050d1ca0f700b1fbe577800422d53d21753be8aa9eeda0cd83", "kind": "graph", "alt": "An upright scale of entropy from 0 to 200 joules per kelvin and mole. On the left two arrows go up: heats of the solid, 60.0, and melting, 10.0, to 69.96. On the right the vapour begins at 190.40, and two arrows go down: vaporization 94.10 and cooling 27.24, to 69.06. Both roads end at the liquid at minus 38.88 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -227,7 +227,7 @@
 <use xlink:href="#glyph-0-18" x="126.249" y="186.891"/>
 <use xlink:href="#glyph-0-4" x="131.069" y="186.891"/>
 </g>
-<g fill="#1f2328">
+<g fill="#57606b">
 <use xlink:href="#glyph-0-20" x="92.399" y="197.273"/>
 <use xlink:href="#glyph-0-8" x="95.893" y="197.273"/>
 <use xlink:href="#glyph-0-16" x="100.409" y="197.273"/>
@@ -235,7 +235,7 @@
 <use xlink:href="#glyph-0-23" x="105.202" y="197.273"/>
 <use xlink:href="#glyph-0-24" x="109.736" y="197.273"/>
 </g>
-<g fill="#1f2328">
+<g fill="#57606b">
 <use xlink:href="#glyph-0-25" x="113.947" y="197.273"/>
 <use xlink:href="#glyph-0-0" x="118.113" y="197.273"/>
 <use xlink:href="#glyph-0-26" x="122.28" y="197.273"/>
@@ -274,7 +274,7 @@
 <use xlink:href="#glyph-0-5" x="354.6" y="72.781"/>
 <use xlink:href="#glyph-0-24" x="359.456" y="72.781"/>
 </g>
-<g fill="#1f2328">
+<g fill="#1d4ed8">
 <use xlink:href="#glyph-0-31" x="313.395" y="84.515"/>
 <use xlink:href="#glyph-0-28" x="318.322" y="84.515"/>
 <use xlink:href="#glyph-0-32" x="322.489" y="84.515"/>
@@ -294,7 +294,7 @@
 <use xlink:href="#glyph-0-27" x="284.137" y="133.41"/>
 <use xlink:href="#glyph-0-24" x="288.617" y="133.41"/>
 </g>
-<g fill="#1f2328">
+<g fill="#57606b">
 <use xlink:href="#glyph-0-31" x="261.559" y="144.947"/>
 <use xlink:href="#glyph-0-3" x="266.487" y="144.947"/>
 <use xlink:href="#glyph-0-34" x="270.653" y="144.947"/>

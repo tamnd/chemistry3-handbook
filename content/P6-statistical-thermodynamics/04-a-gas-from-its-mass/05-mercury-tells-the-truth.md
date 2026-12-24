@@ -41,7 +41,7 @@ And the road up? The heats of solid mercury give 60.0 J/(K mol), and the melting
 The two roads line by line, in J/(K mol). They meet within 0.9.
 :::
 
-*The mass of an atom and Planck's constant, against a heater in the cold: 69.1 and 70.0.* The difference is one part in two hundred of the entropy of the gas. Think of what goes wrong with a wrong count. If atoms had names, the road down would miss by more than 400. If the cell of the gas were twice as large, it would miss by 5.8. The heats see this at once.
+*The mass of an atom and Planck's constant, against a heater in the cold: 69.1 and 70.0.* The difference is one part in two hundred of the entropy of the gas. Think of what goes wrong with a wrong count. If the atoms of the gas had names, and the crystal still counted as one way, the road down would miss by more than 400. If the cell of the gas were twice as large, it would miss by 5.8. The heats see this at once.
 
 ## Who is wrong by one? {#sec:mon-who-is-wrong}
 
@@ -51,9 +51,9 @@ The two numbers do not agree fully. Do not hide this. Look for the weak place.
 The gap between the two roads, beside the changes that single errors would make. The size of the error in each case is our choice, only the first one is an estimate of the authors.
 :::
 
-@fig:mon-who-is-wrong has the candidates. The authors say that their own measurements move the result by a few hundredths of a calorie at the most. The slope of the vapour pressure would have to be wrong by one percent. The road up goes through heats from 3 K to 234 K, measured by several people. The authors think that the error is more likely there, in the heats at low temperature. *We cannot decide it.* We did not look for newer measurements of the solid. @lab:mon-mercury-two-roads gives you the numbers, and you can turn each screw yourself.
+@fig:mon-who-is-wrong has the candidates. The authors say that their result is not off by more than a few hundredths of a calorie, *if* the equation for the vapour pressure is as good as its makers say. The slope of the vapour pressure would have to be wrong by one percent. The road up goes through heats from 3 K to 234 K, measured by several people. The authors think that the error is more likely there, in the heats at low temperature. *We cannot decide it.* A later paper on the heats of mercury from 15 K on exists [@busey1953], but we know only its title. @lab:mon-mercury-two-roads gives you the numbers, and you can turn each screw yourself.
 
-With the two roads tied together, the formula can also do what no gauge could do in 1951. The liquid at −38.88 °C has a known entropy, and so has the vapour at each pressure. In balance the heat of vaporization joins the two. This gives the pressure over the metal in the cold thermometer: 0.0003 Pa, with $9\times10^{10}$ atoms in each cubic centimetre. They are two thousandths of a millimetre apart. This is the number on the first pages. Now you see that it was *computed*, and that it can be no test.
+With the two roads tied together, the formula can also do what no gauge could do in 1951. The liquid at −38.88 °C has a known entropy, and so has the vapour at each pressure. In balance the heat of vaporization joins the two. This gives the pressure over the metal in the cold thermometer: 0.0003 Pa, with $9\times10^{10}$ atoms in each cubic centimetre. They are two thousandths of a millimetre apart. This is the thin vapour of the first pages. Now you see that it was *computed*, and that it can be no test.
 
 ::: check chk:mon-another-metal
 You want to do the same test with zinc, whose vapour consists of single atoms too. Which cards of @fig:mon-check-zinc do you need for the road down, and which for the road up? Which cards do you not need?

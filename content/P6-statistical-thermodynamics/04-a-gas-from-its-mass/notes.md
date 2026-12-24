@@ -22,7 +22,7 @@ All entropies of gases in this chapter come from the masses of the atoms and fro
 
 ## One open question
 
-The two roads to mercury miss each other by about 1 J/(K mol). The authors of 1951 suspected the heats of the solid at low temperatures. Has somebody measured them again, and did the gap close? We did not find an answer that we could read. The answer exists, for later tables give 75.90 J/(K mol) for the liquid at 25 °C with a doubt of 0.12 [@cox1989]. Take the heat of the liquid back to −38.88 °C with the numbers of 1951, and 75.90 becomes 69.13. This is the end of the road down. We do not know which road these tables took.
+The two roads to mercury miss each other by about 1 J/(K mol). The authors of 1951 suspected the heats of the solid at low temperatures. Has somebody measured them again, and did the gap close? The place to look is a paper of 1953 on the heat capacity of mercury from 15 to 330 K [@busey1953]. We read only its title. So we have no answer that we could read. The answer exists, for later tables give 75.90 J/(K mol) for the liquid at 25 °C with a doubt of 0.12 [@cox1989]. Take the heat of the liquid back to −38.88 °C with the numbers of 1951, and 75.90 becomes 69.13. This is the end of the road down. We do not know which road these tables took.
 
 ## Where it goes
 

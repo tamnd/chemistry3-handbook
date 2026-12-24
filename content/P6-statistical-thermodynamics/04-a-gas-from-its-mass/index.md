@@ -16,7 +16,7 @@ Mercury in three views. Left: a thermometer at −39 °C, in which the metal is 
 
 But is the answer true? Paper is patient. @fig:mon-three-views shows a test. An old thermometer hangs in the cold, and its mercury is just liquid. Over the metal stands a vapour of single atoms, so thin that no eye sees it and no scale weighs it. The vapour is a gas like argon, so its entropy comes from the mass of an atom. The metal below it can be measured with heats. The two know each other, for one turns into the other. At the end of the chapter we let them meet.
 
-(The vapour of mercury is a poison, and no lab of this book uses it.)
+(The vapour of mercury is a poison, and no lab of this book uses it. If you have an old mercury thermometer, leave it whole. Do not cool it, heat it or open it.)
 
 ## Goals
 

@@ -17,7 +17,7 @@ Hydrogen is the lightest one, so it has the longest wave, 71 pm. Helium at 25 °
 :::
 
 ::: answer chk:mon-another-metal
-For the road down: the mass of the atom, the vapour pressure at several temperatures near one point, and the heat capacity of the liquid down to the melting point. For the road up: the heat capacity of the solid from the great cold on, and the heat of melting. You do not need the density of the metal, its colour, or the price. If a table offers you the entropy of the vapour, leave it. It was computed with the formula that you want to test.
+For the road down: the mass of the atom, the vapour pressure at several temperatures near one point, and the heat capacity of the liquid down to the melting point. For the road up: the heat capacity of the solid from the great cold on, and the heat of melting. You do not need the density of the metal, or its colour. If a table offers you the entropy of the vapour, leave it. It was computed with the formula that you want to test.
 :::
 
 ## First steps
@@ -105,7 +105,7 @@ For the road down: the mass of the atom, the vapour pressure at several temperat
 
 *(b)* Two states with the same energy double $q$. This adds $R\ln2 = 5.76$ J/(K mol).
 
-*(c)* $147.95 + 5.76 = 153.72$. It fits. (And again it is no test. The table took the same road.)
+*(c)* $147.955 + 5.763 = 153.718$. It fits. (And again it is no test. The table took the same road.)
 
 *(d)* In argon the electrons sit in pairs with opposite spins, and all shells are full. There is only one way to do this. The next level of the electrons is so high that its factor is nothing.
 :::
@@ -157,7 +157,7 @@ Write the entropy of the vapour as $S_\mathrm{m} + \Delta H/T$, and put it into 
 ::: answer exr:mon-pressure-of-a-metal
 *(a)* $R(\ln\frac{kT}{p\Lambda^3} + \tfrac52) = S_\mathrm{m} + \Delta H/T$. So $\ln\frac{p\Lambda^3}{kT} = \tfrac52 - \frac{S_\mathrm{m}}{R} - \frac{\Delta H}{RT}$. Take $\mathrm{e}$ to both sides.
 
-*(b)* $\Lambda = 7.14$ pm, so $kT/\Lambda^3 = 1.13\times10^{13}$ Pa. The exponent is $2.5 - 9.129 - 24.761 = -31.390$. This gives $p = 0.264$ Pa.
+*(b)* $\Lambda = 7.14$ pm, so $kT/\Lambda^3 = 1.13\times10^{13}$ Pa. The exponent is $2.5 - 9.129 - 24.760 = -31.389$. This gives $p = 0.264$ Pa.
 
 *(c)* $1.935\times10^{-3}\times133.32 = 0.258$ Pa. The two differ by 2 %. (The paper used the same formula and other heats. So this compares the heats, and not the formula.)
 

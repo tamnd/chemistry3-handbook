@@ -28,7 +28,7 @@ def f(c):
         arrow(c, (x, at(a)), (x, at(b)), color=color, width=2.4)
         m = at((a + b) / 2)
         words(c, x + 0.25, m + 0.2, name, pos="right", size=SMALL, color=color)
-        words(c, x + 0.25, m - 0.2, value, pos="right", size=SMALL)
+        words(c, x + 0.25, m - 0.2, value, pos="right", size=SMALL, color=color)
     step(2.9, 0, 60.0, STORE, "heats of the", "solid, 60.0")
     arrow(c, (4.6, at(60.0)), (4.6, at(69.96)), color=ENERGY, width=2.4)
     words(c, 4.85, at(63.5), "melting, 9.96", pos="right", size=SMALL, color=ENERGY)

@@ -13,7 +13,7 @@ You need two sheets of paper, a pencil and a ruler. The dots are numbers that yo
 ::: safety {}
 
 - **Paper edges cut.** Lift the sheets at a corner, and do not run a finger along the edge.
-- **The pencil:** put it down when you stand up. Do not carry it in the mouth.
+- **The pencil:** put it down when you stand up. Do not carry it in the mouth. Keep it away from small children.
 - **The floor:** a sheet on a smooth floor is slippery. Pick it up at once.
 - **Eyes:** safety glasses are not needed here. Sit in good light.
 - **Throw away:** the sheets go to the waste paper.
